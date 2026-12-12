@@ -785,7 +785,14 @@ SINA.lectures["biophys1-radioactivity"] = {
     "start": 0,
     "end": 93,
     "caption": "Animation of how a PET scan works, from positron annihilation to the two 511 keV photons detected."
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioactivity/25.jpg",
+     "lec": "Radioactivity: general concepts",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "In electron capture:",
@@ -986,7 +993,14 @@ SINA.lectures["biophys1-radioactivity"] = {
     "paper": "biophys1-tut-exercises-1",
     "label": "Biophysics exercises I"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioactivity/42.jpg",
+     "lec": "Radioactivity: general concepts",
+     "n": 42
+    }
+   ]
   },
   {
    "q": "The radioactive constant λ of a nuclide:",
@@ -2048,7 +2062,14 @@ SINA.lectures["biophys1-interactions"] = {
     "paper": "y1-biophys-23",
     "label": "Biophysics exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/11.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Which radiations are indirectly ionising?",
@@ -2123,7 +2144,24 @@ SINA.lectures["biophys1-interactions"] = {
     "paper": "biophys1-tut-exercises-1",
     "label": "Biophysics exercises I"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/03.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 3
+    },
+    {
+     "src": "files/slides/biophys1-interactions/05.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 5
+    },
+    {
+     "src": "files/slides/biophys1-interactions/09.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "The linear energy transfer of a heavy charged particle is proportional to:",
@@ -2344,7 +2382,19 @@ SINA.lectures["biophys1-interactions"] = {
     "paper": "biophys1-tut-exercises-1",
     "label": "Biophysics exercises I"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/11.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 11
+    },
+    {
+     "src": "files/slides/biophys1-interactions/13.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "A narrow beam of N₀ photons crosses a thickness x of material. The number transmitted is:",
@@ -2470,7 +2520,24 @@ SINA.lectures["biophys1-interactions"] = {
     "paper": "biophys1-tut-exercises-1",
     "label": "Biophysics exercises I"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/15.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 15
+    },
+    {
+     "src": "files/slides/biophys1-interactions/16.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 16
+    },
+    {
+     "src": "files/slides/biophys1-interactions/17.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "The photoelectric effect can occur only if the photon energy:",
@@ -2565,7 +2632,24 @@ SINA.lectures["biophys1-interactions"] = {
     "paper": "biophys1-tut-exercises-1",
     "label": "Biophysics exercises I"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/19.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 19
+    },
+    {
+     "src": "files/slides/biophys1-interactions/20.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 20
+    },
+    {
+     "src": "files/slides/biophys1-interactions/27.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 27
+    }
+   ]
   },
   {
    "q": "In the Compton effect, the incident photon interacts with:",
@@ -2633,7 +2717,24 @@ SINA.lectures["biophys1-interactions"] = {
     "paper": "biophys1-tut-exercises-1",
     "label": "Biophysics exercises I"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/15.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 15
+    },
+    {
+     "src": "files/slides/biophys1-interactions/19.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 19
+    },
+    {
+     "src": "files/slides/biophys1-interactions/21.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "The count rate a detector records with no source present is called its:",
@@ -2802,7 +2903,19 @@ SINA.lectures["biophys1-interactions"] = {
     "start": 0,
     "end": 261,
     "caption": "Animation of the gamma camera: collimator, scintillation crystal and photomultiplier tubes forming the image."
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/29.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 29
+    },
+    {
+     "src": "files/slides/biophys1-interactions/31.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "A whole-body counter is used to:",
@@ -5695,7 +5808,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     "paper": "y1-biophys-23",
     "label": "Biophysics exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/30.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "The colors designating controlled areas are:",

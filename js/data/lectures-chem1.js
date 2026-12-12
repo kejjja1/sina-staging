@@ -10532,6 +10532,13 @@ SINA.lectures["chem1-org-intro"] = {
     "Many organic compounds contain N, but carbon is what defines them.",
     null,
     "That describes many inorganic compounds."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-intro/04.jpg",
+     "lec": "Introduction: carbon, hybridization and formulas",
+     "n": 4
+    }
    ]
   },
   {
@@ -10566,6 +10573,13 @@ SINA.lectures["chem1-org-intro"] = {
     "The number of carbons is the subscript x.",
     "Noble gases are not part of the general organic formula.",
     "The other elements have their own letters: H, O, N."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-intro/04.jpg",
+     "lec": "Introduction: carbon, hybridization and formulas",
+     "n": 4
+    }
    ]
   },
   {
@@ -10600,6 +10614,13 @@ SINA.lectures["chem1-org-intro"] = {
     "That gives ions and an ionic bond.",
     "Protons stay in the nuclei; electrons are shared.",
     "That is ionic bonding."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-intro/11.jpg",
+     "lec": "Introduction: carbon, hybridization and formulas",
+     "n": 11
+    }
    ]
   },
   {
@@ -10647,10 +10668,24 @@ SINA.lectures["chem1-org-intro"] = {
        "Hydrogen bond"
       ],
       "answer": 1,
-      "why": "Head-on overlap along the axis gives σ; π needs sideways overlap of p orbitals (slide 13)."
+      "why": "Head-on overlap along the axis gives σ; π needs sideways overlap of p orbitals (slide 13).",
+      "slides": [
+       {
+        "src": "files/slides/chem1-org-intro/13.jpg",
+        "lec": "Introduction: carbon, hybridization and formulas",
+        "n": 13
+       }
+      ]
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-intro/13.jpg",
+     "lec": "Introduction: carbon, hybridization and formulas",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "A carbon–carbon triple bond is made of:",
@@ -10685,6 +10720,13 @@ SINA.lectures["chem1-org-intro"] = {
     "Every bond between two atoms starts with one σ bond.",
     "Only one σ bond can lie along the axis between two atoms.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-intro/14.jpg",
+     "lec": "Introduction: carbon, hybridization and formulas",
+     "n": 14
+    }
    ]
   },
   {
@@ -10720,6 +10762,13 @@ SINA.lectures["chem1-org-intro"] = {
     null,
     "That is sp², trigonal planar.",
     "No carbon hybridization gives 90° between its bonds."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-intro/15.jpg",
+     "lec": "Introduction: carbon, hybridization and formulas",
+     "n": 15
+    }
    ]
   },
   {
@@ -10755,6 +10804,13 @@ SINA.lectures["chem1-org-intro"] = {
     null,
     "sp has two σ bonds at 180°, linear.",
     "Not a hybridization of carbon."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-intro/16.jpg",
+     "lec": "Introduction: carbon, hybridization and formulas",
+     "n": 16
+    }
    ]
   },
   {
@@ -10790,6 +10846,13 @@ SINA.lectures["chem1-org-intro"] = {
     "sp³ carbons have only single bonds.",
     null,
     "sp² carbons carry one double bond."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-intro/17.jpg",
+     "lec": "Introduction: carbon, hybridization and formulas",
+     "n": 17
+    }
    ]
   },
   {
@@ -10825,6 +10888,23 @@ SINA.lectures["chem1-org-intro"] = {
     "C3 has only single bonds.",
     "sp needs a triple bond or two double bonds.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-intro/14.jpg",
+     "lec": "Introduction: carbon, hybridization and formulas",
+     "n": 14
+    },
+    {
+     "src": "files/slides/chem1-org-intro/15.jpg",
+     "lec": "Introduction: carbon, hybridization and formulas",
+     "n": 15
+    },
+    {
+     "src": "files/slides/chem1-org-intro/16.jpg",
+     "lec": "Introduction: carbon, hybridization and formulas",
+     "n": 16
+    }
    ]
   },
   {
@@ -10860,6 +10940,13 @@ SINA.lectures["chem1-org-intro"] = {
     "It has one double bond, not two.",
     "Hybridization depends on the bonds, not on which atom is attached.",
     "It is not saturated: C=O is a double bond."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-intro/16.jpg",
+     "lec": "Introduction: carbon, hybridization and formulas",
+     "n": 16
+    }
    ]
   },
   {
@@ -10895,6 +10982,13 @@ SINA.lectures["chem1-org-intro"] = {
     "sp³ carbons form none; sp² keeps one p orbital for a π bond.",
     "Two π bonds need two leftover p orbitals: sp.",
     "A carbon forms at most two π bonds."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-intro/14.jpg",
+     "lec": "Introduction: carbon, hybridization and formulas",
+     "n": 14
+    }
    ]
   },
   {
@@ -10930,6 +11024,13 @@ SINA.lectures["chem1-org-intro"] = {
     "One leftover p orbital, as in sp²; sp keeps two.",
     null,
     "No leftover p orbital, as in sp³; sp keeps two."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-intro/17.jpg",
+     "lec": "Introduction: carbon, hybridization and formulas",
+     "n": 17
+    }
    ]
   },
   {
@@ -10964,6 +11065,13 @@ SINA.lectures["chem1-org-intro"] = {
     "Secondary = two carbon neighbours.",
     "Quaternary = four carbon neighbours.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-intro/18.jpg",
+     "lec": "Introduction: carbon, hybridization and formulas",
+     "n": 18
+    }
    ]
   },
   {
@@ -10998,6 +11106,13 @@ SINA.lectures["chem1-org-intro"] = {
     "The CH₃ carbons are the primary ones.",
     "Only the CH₂ carbon is secondary here.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-intro/18.jpg",
+     "lec": "Introduction: carbon, hybridization and formulas",
+     "n": 18
+    }
    ]
   },
   {
@@ -11033,6 +11148,13 @@ SINA.lectures["chem1-org-intro"] = {
     null,
     "2 bonds and 2 lone pairs is oxygen; nitrogen makes 3 bonds and keeps 1 pair.",
     "Four bonds make a positive ammonium nitrogen."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-intro/19.jpg",
+     "lec": "Introduction: carbon, hybridization and formulas",
+     "n": 19
+    }
    ]
   },
   {
@@ -11068,6 +11190,13 @@ SINA.lectures["chem1-org-intro"] = {
     "2 lone pairs is oxygen; a halogen makes 1 bond and keeps 3 pairs.",
     null,
     "That is carbon or hydrogen."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-intro/19.jpg",
+     "lec": "Introduction: carbon, hybridization and formulas",
+     "n": 19
+    }
    ]
   },
   {
@@ -11102,6 +11231,13 @@ SINA.lectures["chem1-org-intro"] = {
     "Adding O makes a hydrocarbon derivative.",
     "Ethanol has C–H bonds but is a derivative.",
     "Carbohydrates are not hydrocarbons."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-intro/21.jpg",
+     "lec": "Introduction: carbon, hybridization and formulas",
+     "n": 21
+    }
    ]
   },
   {
@@ -11137,6 +11273,13 @@ SINA.lectures["chem1-org-intro"] = {
     null,
     "Aromatics are cyclic, planar and conjugated.",
     "Alkanes contain no functional group."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-intro/22.jpg",
+     "lec": "Introduction: carbon, hybridization and formulas",
+     "n": 22
+    }
    ]
   },
   {
@@ -11172,6 +11315,13 @@ SINA.lectures["chem1-org-intro"] = {
     null,
     "Benzene is exactly that.",
     "Planarity is required for aromaticity."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-intro/22.jpg",
+     "lec": "Introduction: carbon, hybridization and formulas",
+     "n": 22
+    }
    ]
   },
   {
@@ -11207,6 +11357,13 @@ SINA.lectures["chem1-org-intro"] = {
     "Alkanes have no functional group.",
     "A hydrocarbon has only C and H; ethanol contains O.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-intro/23.jpg",
+     "lec": "Introduction: carbon, hybridization and formulas",
+     "n": 23
+    }
    ]
   },
   {
@@ -11241,6 +11398,13 @@ SINA.lectures["chem1-org-intro"] = {
     "Functional groups replace hydrogens.",
     "That is just a saturated carbon.",
     "That is the parent chain used in naming."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-intro/24.jpg",
+     "lec": "Introduction: carbon, hybridization and formulas",
+     "n": 24
+    }
    ]
   },
   {
@@ -11275,6 +11439,13 @@ SINA.lectures["chem1-org-intro"] = {
     null,
     "That is a skeletal formula.",
     "That is closer to a condensed formula."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-intro/28.jpg",
+     "lec": "Introduction: carbon, hybridization and formulas",
+     "n": 28
+    }
    ]
   },
   {
@@ -11309,6 +11480,13 @@ SINA.lectures["chem1-org-intro"] = {
     "Chains are drawn as zig-zags.",
     null,
     "That is a Kekulé formula."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-intro/31.jpg",
+     "lec": "Introduction: carbon, hybridization and formulas",
+     "n": 31
+    }
    ]
   },
   {
@@ -11343,6 +11521,13 @@ SINA.lectures["chem1-org-intro"] = {
     "Dots for lone pairs belong to a Lewis structure; condensed formulas show neither bonds nor dots.",
     null,
     "Drawing every bond as a line is the Kekulé formula, not the condensed one."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-intro/29.jpg",
+     "lec": "Introduction: carbon, hybridization and formulas",
+     "n": 29
+    }
    ]
   },
   {
@@ -11377,6 +11562,13 @@ SINA.lectures["chem1-org-intro"] = {
     "Only σ bonds means saturated; unsaturated needs a π bond.",
     "Then it is no longer a hydrocarbon.",
     "Aromatic is a separate family."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-intro/22.jpg",
+     "lec": "Introduction: carbon, hybridization and formulas",
+     "n": 22
+    }
    ]
   }
  ],
@@ -11579,6 +11771,13 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "No such body; the U is Union and the A is Applied.",
     null,
     "The naming authority is the International Union of Pure and Applied Chemistry."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-nomenclature/02.jpg",
+     "lec": "IUPAC nomenclature",
+     "n": 2
+    }
    ]
   },
   {
@@ -11614,6 +11813,13 @@ SINA.lectures["chem1-org-nomenclature"] = {
     null,
     "Names describe structure, not synthesis.",
     "Common names are what IUPAC replaces."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-nomenclature/02.jpg",
+     "lec": "IUPAC nomenclature",
+     "n": 2
+    }
    ]
   },
   {
@@ -11648,6 +11854,13 @@ SINA.lectures["chem1-org-nomenclature"] = {
     null,
     "Drawing position is irrelevant.",
     "Multiple bonds must be included."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-nomenclature/04.jpg",
+     "lec": "IUPAC nomenclature",
+     "n": 4
+    }
    ]
   },
   {
@@ -11682,6 +11895,13 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "Direction is set by the groups, not the drawing.",
     "Numbering starts at the end nearest the main function, not at the carbon with most H.",
     "Substituents come last in the numbering rules."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-nomenclature/05.jpg",
+     "lec": "IUPAC nomenclature",
+     "n": 5
+    }
    ]
   },
   {
@@ -11717,6 +11937,13 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "Alphabetical order is for writing the name, not numbering.",
     "Halogens are ordinary substituents and get the lowest numbers possible, like the others.",
     "C1 is in the parent chain, not a substituent."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-nomenclature/05.jpg",
+     "lec": "IUPAC nomenclature",
+     "n": 5
+    }
    ]
   },
   {
@@ -11752,6 +11979,13 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "Size is not the criterion.",
     "Position does not decide priority.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-nomenclature/04.jpg",
+     "lec": "IUPAC nomenclature",
+     "n": 4
+    }
    ]
   },
   {
@@ -11786,6 +12020,13 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "cyclo- is part of the substituent name and counts in alphabetical order.",
     "iso- is part of the substituent name and counts.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-nomenclature/09.jpg",
+     "lec": "IUPAC nomenclature",
+     "n": 9
+    }
    ]
   },
   {
@@ -11833,10 +12074,29 @@ SINA.lectures["chem1-org-nomenclature"] = {
        "m"
       ],
       "answer": 3,
-      "why": "Multipliers such as di- are ignored, so dimethyl is filed under m (slide 9)."
+      "why": "Multipliers such as di- are ignored, so dimethyl is filed under m (slide 9).",
+      "slides": [
+       {
+        "src": "files/slides/chem1-org-nomenclature/09.jpg",
+        "lec": "IUPAC nomenclature",
+        "n": 9
+       }
+      ]
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-nomenclature/08.jpg",
+     "lec": "IUPAC nomenclature",
+     "n": 8
+    },
+    {
+     "src": "files/slides/chem1-org-nomenclature/09.jpg",
+     "lec": "IUPAC nomenclature",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "In an IUPAC name, numbers are separated from each other by ______ and from words by ______.",
@@ -11870,6 +12130,13 @@ SINA.lectures["chem1-org-nomenclature"] = {
     null,
     "No spaces between locants.",
     "Reversed: commas go between numbers (2,2), hyphens between numbers and words."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-nomenclature/09.jpg",
+     "lec": "IUPAC nomenclature",
+     "n": 9
+    }
    ]
   },
   {
@@ -11917,7 +12184,14 @@ SINA.lectures["chem1-org-nomenclature"] = {
        "The triple bond"
       ],
       "answer": 3,
-      "why": "No main function is present, so the unsaturation gets the lowest locant before the substituent (Tutorial 1 solution slide 13)."
+      "why": "No main function is present, so the unsaturation gets the lowest locant before the substituent (Tutorial 1 solution slide 13).",
+      "slides": [
+       {
+        "src": "files/slides/chem1-org-tutorial-1/13.jpg",
+        "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
+        "n": 13
+       }
+      ]
      },
      {
       "q": "Name CH₂=CH–CH₂–CH(CH₃)–CH₃.",
@@ -11928,10 +12202,29 @@ SINA.lectures["chem1-org-nomenclature"] = {
        "2-methylpent-1-ene"
       ],
       "answer": 0,
-      "why": "The double bond outranks the methyl substituent for the lowest locant, so C1 is the CH₂= end (Tutorial 1 solution slide 13)."
+      "why": "The double bond outranks the methyl substituent for the lowest locant, so C1 is the CH₂= end (Tutorial 1 solution slide 13).",
+      "slides": [
+       {
+        "src": "files/slides/chem1-org-tutorial-1/13.jpg",
+        "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
+        "n": 13
+       }
+      ]
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-1/13.jpg",
+     "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
+     "n": 13
+    },
+    {
+     "src": "files/slides/chem1-org-tutorial-1/18.jpg",
+     "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "The general formula of an alkane is:",
@@ -11966,6 +12259,13 @@ SINA.lectures["chem1-org-nomenclature"] = {
     null,
     "Not a general formula of these families.",
     "That is an alkene or a cycloalkane."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-nomenclature/10.jpg",
+     "lec": "IUPAC nomenclature",
+     "n": 10
+    }
    ]
   },
   {
@@ -11977,7 +12277,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "CnH2n−2"
    ],
    "answer": 0,
-   "why": "Closing a ring removes two H from the alkane formula: CnH2n (slide 12).",
+   "why": "Closing a ring removes two H from the alkane formula: CnH2n (slide 14).",
    "notes": [
     "Closing the ring removes 2 H.",
     "That is an alkyl group, not a molecule.",
@@ -12000,6 +12300,13 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "That is an alkyl group, not a molecule.",
     "That is the open-chain alkane.",
     "That would need a second ring or a double bond."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-nomenclature/14.jpg",
+     "lec": "IUPAC nomenclature",
+     "n": 14
+    }
    ]
   },
   {
@@ -12011,7 +12318,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "CnH2n"
    ],
    "answer": 2,
-   "why": "A triple bond removes 4 H from the alkane formula: CnH2n+2 − 4 = CnH2n−2 (slide 13).",
+   "why": "A triple bond removes 4 H from the alkane formula: CnH2n+2 − 4 = CnH2n−2 (slide 15).",
    "notes": [
     "CnH2n+2 is the alkane formula, the open saturated chain.",
     "That would be two triple bonds.",
@@ -12035,6 +12342,13 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "That would be two triple bonds.",
     null,
     "CnH2n is the alkene or cycloalkane formula."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-nomenclature/15.jpg",
+     "lec": "IUPAC nomenclature",
+     "n": 15
+    }
    ]
   },
   {
@@ -12046,7 +12360,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "C₆H₁₄"
    ],
    "answer": 0,
-   "why": "Alkenes are CnH2n; with n = 6, hexene is C₆H₁₂ (slide 14).",
+   "why": "Alkenes are CnH2n; with n = 6, hexene is C₆H₁₂ (slide 16).",
    "notes": [
     "CnH2n with n = 6.",
     "C₆H₁₀ is CnH2n−2, an alkyne: hexyne.",
@@ -12070,6 +12384,13 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "C₆H₁₀ is CnH2n−2, an alkyne: hexyne.",
     "C₆H₆ is benzene, far fewer H than CnH2n.",
     "C₆H₁₄ is CnH2n+2, an alkane: hexane."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-nomenclature/16.jpg",
+     "lec": "IUPAC nomenclature",
+     "n": 16
+    }
    ]
   },
   {
@@ -12081,7 +12402,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "C₃H₆"
    ],
    "answer": 1,
-   "why": "Alkynes are CnH2n−2; with n = 3, propyne is C₃H₄ (slide 14).",
+   "why": "Alkynes are CnH2n−2; with n = 3, propyne is C₃H₄ (slide 16).",
    "notes": [
     "Too few hydrogens for one triple bond.",
     "CnH2n−2 with n = 3.",
@@ -12105,6 +12426,13 @@ SINA.lectures["chem1-org-nomenclature"] = {
     null,
     "C₃H₈ is propane, CnH2n+2.",
     "C₃H₆ is propene, CnH2n."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-nomenclature/16.jpg",
+     "lec": "IUPAC nomenclature",
+     "n": 16
+    }
    ]
   },
   {
@@ -12116,7 +12444,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "Benzene"
    ],
    "answer": 2,
-   "why": "A ring and a double bond each remove 2 H, so cyclohexane and hexene are both C₆H₁₂ (slides 12 and 13).",
+   "why": "A ring and a double bond each remove 2 H, so cyclohexane and hexene are both C₆H₁₂ (slides 14 and 15).",
    "notes": [
     "Hexane is C₆H₁₄, CnH2n+2: two more H than hexene.",
     "Hexyne is C₆H₁₀, CnH2n−2: two fewer H than hexene.",
@@ -12140,6 +12468,18 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "Hexyne is C₆H₁₀, CnH2n−2: two fewer H than hexene.",
     null,
     "Benzene is C₆H₆: a ring plus three double bonds, far fewer H."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-nomenclature/14.jpg",
+     "lec": "IUPAC nomenclature",
+     "n": 14
+    },
+    {
+     "src": "files/slides/chem1-org-nomenclature/15.jpg",
+     "lec": "IUPAC nomenclature",
+     "n": 15
+    }
    ]
   },
   {
@@ -12151,7 +12491,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "-al"
    ],
    "answer": 2,
-   "why": "An alcohol drops the final -e of the parent and adds -ol: propane → propan-1-ol (slide 17).",
+   "why": "An alcohol drops the final -e of the parent and adds -ol: propane → propan-1-ol (slide 19).",
    "notes": [
     "That is the carboxylic acid ending.",
     "-one is the ketone ending.",
@@ -12174,6 +12514,13 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "-one is the ketone ending.",
     null,
     "-al is the aldehyde ending."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-nomenclature/19.jpg",
+     "lec": "IUPAC nomenclature",
+     "n": 19
+    }
    ]
   },
   {
@@ -12185,7 +12532,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "As the prefix hydroxy-"
    ],
    "answer": 3,
-   "why": "An aldehyde, ketone or acid outranks the alcohol, so the OH becomes the prefix hydroxy- (slide 17).",
+   "why": "An aldehyde, ketone or acid outranks the alcohol, so the OH becomes the prefix hydroxy- (slide 19).",
    "notes": [
     "Every group appears in the name.",
     "Only one main suffix is allowed.",
@@ -12209,6 +12556,13 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "Only one main suffix is allowed.",
     "-ol is used only when the alcohol is the main function.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-nomenclature/19.jpg",
+     "lec": "IUPAC nomenclature",
+     "n": 19
+    }
    ]
   },
   {
@@ -12220,7 +12574,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "The position of OH on the chain"
    ],
    "answer": 0,
-   "why": "Primary, secondary, tertiary = 1, 2 or 3 carbons bonded to the carbon that carries the OH (slide 18).",
+   "why": "Primary, secondary, tertiary = 1, 2 or 3 carbons bonded to the carbon that carries the OH (slide 20).",
    "notes": [
     "Same idea as carbon classification.",
     "That makes diols, triols.",
@@ -12244,6 +12598,13 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "That makes diols, triols.",
     "Chain length does not set the class.",
     "Position gives the locant, not the class."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-nomenclature/20.jpg",
+     "lec": "IUPAC nomenclature",
+     "n": 20
+    }
    ]
   },
   {
@@ -12255,12 +12616,12 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "A phenol"
    ],
    "answer": 3,
-   "why": "An OH on an aromatic ring is called a phenol (slide 18).",
+   "why": "An OH on an aromatic ring is called a phenol (slide 20).",
    "notes": [
     "An ether has O between two carbons.",
     "Benzyl alcohol has OH on a CH₂ attached to the ring.",
     "An aldehyde is –CHO.",
-    "Slide 18."
+    "Slide 20."
    ],
    "tags": [
     "phenol"
@@ -12278,6 +12639,13 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "Benzyl alcohol has OH on a CH₂ attached to the ring.",
     "An aldehyde is –CHO.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-nomenclature/20.jpg",
+     "lec": "IUPAC nomenclature",
+     "n": 20
+    }
    ]
   },
   {
@@ -12289,7 +12657,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "N"
    ],
    "answer": 3,
-   "why": "Groups on the nitrogen of a secondary or tertiary amine are prefixes preceded by N, listed alphabetically with the rest (slides 24 and 25).",
+   "why": "Groups on the nitrogen of a secondary or tertiary amine are prefixes preceded by N, listed alphabetically with the rest (slides 26 and 27).",
    "notes": [
     "Prefixes come before the parent.",
     "amino- is used when the amine is not the main function.",
@@ -12313,6 +12681,18 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "amino- is used when the amine is not the main function.",
     "Numbers are for carbons of the chain.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-nomenclature/26.jpg",
+     "lec": "IUPAC nomenclature",
+     "n": 26
+    },
+    {
+     "src": "files/slides/chem1-org-nomenclature/27.jpg",
+     "lec": "IUPAC nomenclature",
+     "n": 27
+    }
    ]
   },
   {
@@ -12324,7 +12704,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "2-methylpropan-1-amine"
    ],
    "answer": 2,
-   "why": "The parent is the longest chain on N (propyl → propan-1-amine); the methyl on N becomes N-methyl (slide 24).",
+   "why": "The parent is the longest chain on N (propyl → propan-1-amine); the methyl on N becomes N-methyl (slide 26).",
    "notes": [
     "Amines take the -amine suffix when they are the main function.",
     "The parent must be the longest chain bonded to N.",
@@ -12348,6 +12728,13 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "The parent must be the longest chain bonded to N.",
     null,
     "That puts the methyl on carbon 2, a different compound."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-nomenclature/26.jpg",
+     "lec": "IUPAC nomenclature",
+     "n": 26
+    }
    ]
   },
   {
@@ -12359,7 +12746,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "The longest substituent defines the parent chain and the acid is a prefix"
    ],
    "answer": 0,
-   "why": "The carboxylic acid outranks every other group, so it fixes the parent chain and all others are prefixes (slide 28).",
+   "why": "The carboxylic acid outranks every other group, so it fixes the parent chain and all others are prefixes (slide 30).",
    "notes": [
     "It has the highest priority.",
     "Only the main function takes a suffix; every other group becomes a prefix.",
@@ -12383,6 +12770,13 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "Only the main function takes a suffix; every other group becomes a prefix.",
     "Only a higher group would push it to a prefix; there is none.",
     "The main function decides the parent."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-nomenclature/30.jpg",
+     "lec": "IUPAC nomenclature",
+     "n": 30
+    }
    ]
   },
   {
@@ -12394,7 +12788,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "Ethanoyl ethanol"
    ],
    "answer": 2,
-   "why": "Ester = alkyl from the alcohol + -oate from the acid: ethanol + ethanoic acid → ethyl ethanoate (slide 29).",
+   "why": "Ester = alkyl from the alcohol + -oate from the acid: ethanol + ethanoic acid → ethyl ethanoate (slide 31).",
    "notes": [
     "That is an ether, not an ester.",
     "The acid part must become -oate.",
@@ -12417,6 +12811,13 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "The acid part must become -oate.",
     null,
     "Not the ester naming pattern."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-nomenclature/31.jpg",
+     "lec": "IUPAC nomenclature",
+     "n": 31
+    }
    ]
   },
   {
@@ -12428,7 +12829,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
     "Ethyl propanoate"
    ],
    "answer": 0,
-   "why": "Alkyl from the alcohol (propyl) + -oate from the acid (ethanoate) gives propyl ethanoate (slide 29).",
+   "why": "Alkyl from the alcohol (propyl) + -oate from the acid (ethanoate) gives propyl ethanoate (slide 31).",
    "notes": [
     "Alkyl from the alcohol, -oate from the acid.",
     "Esters are named alkyl alkanoate, not as an acyl group on an alcohol.",
@@ -12464,10 +12865,24 @@ SINA.lectures["chem1-org-nomenclature"] = {
        "Methanol and propanol"
       ],
       "answer": 1,
-      "why": "The first word is the alkyl from the alcohol, the second the -oate from the acid (slide 29)."
+      "why": "The first word is the alkyl from the alcohol, the second the -oate from the acid (slide 31).",
+      "slides": [
+       {
+        "src": "files/slides/chem1-org-nomenclature/31.jpg",
+        "lec": "IUPAC nomenclature",
+        "n": 31
+       }
+      ]
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-nomenclature/31.jpg",
+     "lec": "IUPAC nomenclature",
+     "n": 31
+    }
+   ]
   }
  ],
  "cards": [
@@ -12650,6 +13065,13 @@ SINA.lectures["chem1-org-isomerism"] = {
     "Then they would be different compounds, not isomers.",
     null,
     "That is the same compound."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/02.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 2
+    }
    ]
   },
   {
@@ -12685,6 +13107,13 @@ SINA.lectures["chem1-org-isomerism"] = {
     null,
     "Both have a straight three-carbon chain.",
     "The functional groups themselves differ."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/08.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 8
+    }
    ]
   },
   {
@@ -12719,6 +13148,13 @@ SINA.lectures["chem1-org-isomerism"] = {
     "That is chain isomerism.",
     "That is stereoisomerism.",
     "That is function isomerism."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/06.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 6
+    }
    ]
   },
   {
@@ -12753,6 +13189,13 @@ SINA.lectures["chem1-org-isomerism"] = {
     "Neither has a functional group.",
     "No rotation turns one into the other.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/07.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 7
+    }
    ]
   },
   {
@@ -12788,6 +13231,13 @@ SINA.lectures["chem1-org-isomerism"] = {
     "Both have a three-carbon chain.",
     null,
     "Both are enols with the same groups."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/06.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 6
+    }
    ]
   },
   {
@@ -12822,6 +13272,13 @@ SINA.lectures["chem1-org-isomerism"] = {
     "Isomers always share the formula.",
     null,
     "That is constitutional isomerism."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/12.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 12
+    }
    ]
   },
   {
@@ -12856,6 +13313,13 @@ SINA.lectures["chem1-org-isomerism"] = {
     "Triple bonds are what I helps find.",
     null,
     "Oxygen does not appear in the formula."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/10.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 10
+    }
    ]
   },
   {
@@ -12891,6 +13355,13 @@ SINA.lectures["chem1-org-isomerism"] = {
     null,
     "That is what one halogen does.",
     "No single atom adds 2."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/10.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 10
+    }
    ]
   },
   {
@@ -12926,6 +13397,13 @@ SINA.lectures["chem1-org-isomerism"] = {
     "8 − 6 = 2, halved = 1.",
     "The O is not counted.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/10.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 10
+    }
    ]
   },
   {
@@ -12961,6 +13439,13 @@ SINA.lectures["chem1-org-isomerism"] = {
     null,
     "Only σ bonds and no ring means I = 0, not 1.",
     "A triple bond counts 2."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/10.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 10
+    }
    ]
   },
   {
@@ -12996,6 +13481,13 @@ SINA.lectures["chem1-org-isomerism"] = {
     "Each double bond counts 1, so two give I = 2.",
     null,
     "A ring and a double bond each count 1, so together I = 2."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/10.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 10
+    }
    ]
   },
   {
@@ -13030,6 +13522,13 @@ SINA.lectures["chem1-org-isomerism"] = {
     "With x = 4, 2x + 2 = 10; 10 − 6 = 4, halved = 2.",
     "Forgot to halve: I is half of the bracket.",
     "10 − 6 = 4, halved = 2."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/10.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 10
+    }
    ]
   },
   {
@@ -13065,6 +13564,13 @@ SINA.lectures["chem1-org-isomerism"] = {
     null,
     "The halogen is subtracted, not added twice.",
     "Cl is subtracted like one H: 6 − 3 − 1 = 2, halved = 1."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/10.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 10
+    }
    ]
   },
   {
@@ -13112,10 +13618,24 @@ SINA.lectures["chem1-org-isomerism"] = {
        "Counts like an oxygen"
       ],
       "answer": 1,
-      "why": "In I = ½[(2x + 2) − y − n + t] the nitrogen count t is added (slide 10)."
+      "why": "In I = ½[(2x + 2) − y − n + t] the nitrogen count t is added (slide 10).",
+      "slides": [
+       {
+        "src": "files/slides/chem1-org-isomerism/10.jpg",
+        "lec": "Isomerism, projections and conformations",
+        "n": 10
+       }
+      ]
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/10.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Which technique is one of the four used for elemental analysis?",
@@ -13149,6 +13669,13 @@ SINA.lectures["chem1-org-isomerism"] = {
     "Polarimetry measures optical rotation.",
     "A Newman projection is a way of drawing conformations, not an analytical technique.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/09.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 9
+    }
    ]
   },
   {
@@ -13217,6 +13744,13 @@ SINA.lectures["chem1-org-isomerism"] = {
     "That is a plain line.",
     "Wedges show direction, not bond order.",
     "That is the solid wedge."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/14.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 14
+    }
    ]
   },
   {
@@ -13252,6 +13786,18 @@ SINA.lectures["chem1-org-isomerism"] = {
     "Double bonds cannot rotate.",
     "Moving an H between atoms is tautomerism and makes a different compound.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/15.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 15
+    },
+    {
+     "src": "files/slides/chem1-org-isomerism/18.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 18
+    }
    ]
   },
   {
@@ -13287,6 +13833,18 @@ SINA.lectures["chem1-org-isomerism"] = {
     "Conformers are the same compound.",
     "Ethane has only H on each carbon.",
     "Eclipsed forms recur every 120°; 60° gives staggered."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/19.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 19
+    },
+    {
+     "src": "files/slides/chem1-org-isomerism/20.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 20
+    }
    ]
   },
   {
@@ -13322,6 +13880,18 @@ SINA.lectures["chem1-org-isomerism"] = {
     "Eclipsed at 0° is the energy maximum: the groups are closest.",
     "Higher than anti, except with an H bond.",
     "A maximum on the curve."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/21.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 21
+    },
+    {
+     "src": "files/slides/chem1-org-isomerism/22.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 22
+    }
    ]
   },
   {
@@ -13357,6 +13927,13 @@ SINA.lectures["chem1-org-isomerism"] = {
     "Bond length does not change with rotation.",
     "There is no π bond in the rotating C–C.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/22.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 22
+    }
    ]
   },
   {
@@ -13392,6 +13969,13 @@ SINA.lectures["chem1-org-isomerism"] = {
     "Usually anti is lowest.",
     "No bond order changes.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/23.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 23
+    }
    ]
   },
   {
@@ -13427,6 +14011,18 @@ SINA.lectures["chem1-org-isomerism"] = {
     "A flat ring would strain the angles.",
     "The highest point between chair and twist-boat.",
     "The boat has more steric hindrance and higher energy than the chair."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/27.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 27
+    },
+    {
+     "src": "files/slides/chem1-org-isomerism/28.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 28
+    }
    ]
   },
   {
@@ -13462,6 +14058,13 @@ SINA.lectures["chem1-org-isomerism"] = {
     null,
     "Eclipsed describes Newman views, not chair positions.",
     "In a full ring flip axial and equatorial positions swap."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/26.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 26
+    }
    ]
   },
   {
@@ -13496,6 +14099,13 @@ SINA.lectures["chem1-org-isomerism"] = {
     "H atoms sit on the horizontals.",
     "The top position goes to the most oxidized carbon, not the biggest group.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/32.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 32
+    }
    ]
   },
   {
@@ -13543,10 +14153,24 @@ SINA.lectures["chem1-org-isomerism"] = {
        "C2"
       ],
       "answer": 0,
-      "why": "The reference is the last chiral carbon, C5; C6 is CH₂OH and not chiral (slide 33)."
+      "why": "The reference is the last chiral carbon, C5; C6 is CH₂OH and not chiral (slide 33).",
+      "slides": [
+       {
+        "src": "files/slides/chem1-org-isomerism/33.jpg",
+        "lec": "Isomerism, projections and conformations",
+        "n": 33
+       }
+      ]
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/33.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 33
+    }
+   ]
   },
   {
    "q": "For an aldopentose, the reference carbon for D/L is:",
@@ -13581,6 +14205,13 @@ SINA.lectures["chem1-org-isomerism"] = {
     null,
     "C5 is the CH₂OH, not chiral.",
     "C2 is the first chiral carbon."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/33.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 33
+    }
    ]
   },
   {
@@ -13616,6 +14247,13 @@ SINA.lectures["chem1-org-isomerism"] = {
     "COOH goes at the top.",
     "That is the sugar rule.",
     "NH₂ on the right of C2 means D, not L."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/34.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 34
+    }
    ]
   }
  ],
@@ -13822,6 +14460,13 @@ SINA.lectures["chem1-org-stereochemistry"] = {
     "Stereoisomers share connectivity.",
     "They are not chiral.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/37.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 37
+    }
    ]
   },
   {
@@ -13857,6 +14502,13 @@ SINA.lectures["chem1-org-stereochemistry"] = {
     null,
     "That is optical isomerism.",
     "Both double-bond carbons need two different groups, not just one."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/38.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 38
+    }
    ]
   },
   {
@@ -13904,10 +14556,24 @@ SINA.lectures["chem1-org-stereochemistry"] = {
        "CH₃ and H, so E/Z exists"
       ],
       "answer": 3,
-      "why": "Each carbon carries two different groups, CH₃ and H, so (Z)- and (E)-but-2-ene both exist (slide 38)."
+      "why": "Each carbon carries two different groups, CH₃ and H, so (Z)- and (E)-but-2-ene both exist (slide 38).",
+      "slides": [
+       {
+        "src": "files/slides/chem1-org-stereochemistry/38.jpg",
+        "lec": "Stereochemistry: E/Z, chirality and R/S",
+        "n": 38
+       }
+      ]
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/38.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 38
+    }
+   ]
   },
   {
    "q": "CIP priority is first decided by:",
@@ -13954,10 +14620,24 @@ SINA.lectures["chem1-org-stereochemistry"] = {
        "They tie"
       ],
       "answer": 0,
-      "why": "Cl (Z = 17) beats F (Z = 9): CIP uses atomic number, not electronegativity (slide 39)."
+      "why": "Cl (Z = 17) beats F (Z = 9): CIP uses atomic number, not electronegativity (slide 39).",
+      "slides": [
+       {
+        "src": "files/slides/chem1-org-stereochemistry/39.jpg",
+        "lec": "Stereochemistry: E/Z, chirality and R/S",
+        "n": 39
+       }
+      ]
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/39.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 39
+    }
+   ]
   },
   {
    "q": "Which atom has the highest CIP priority?",
@@ -13992,6 +14672,13 @@ SINA.lectures["chem1-org-stereochemistry"] = {
     "O has atomic number 8, below S (16).",
     "F has atomic number 9, below S (16); CIP uses Z, not electronegativity.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/39.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 39
+    }
    ]
   },
   {
@@ -14027,6 +14714,13 @@ SINA.lectures["chem1-org-stereochemistry"] = {
     "I is the highest of the common atoms.",
     "H ranks just above a lone pair.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/39.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 39
+    }
    ]
   },
   {
@@ -14061,6 +14755,13 @@ SINA.lectures["chem1-org-stereochemistry"] = {
     "Each carbon has its own rank-1 group.",
     null,
     "Rank-1 groups on opposite sides is E (entgegen), not Z."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/39.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 39
+    }
    ]
   },
   {
@@ -14095,6 +14796,13 @@ SINA.lectures["chem1-org-stereochemistry"] = {
     "That is fumaric acid.",
     "R/S is for chiral centres.",
     "Meso needs stereocentres."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/39.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 39
+    }
    ]
   },
   {
@@ -14130,6 +14838,13 @@ SINA.lectures["chem1-org-stereochemistry"] = {
     "Length alone is not the rule.",
     "CIP uses atomic numbers, compared atom by atom, not electronegativity.",
     "CIP compares atomic numbers atom by atom, not group mass."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/42.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 42
+    }
    ]
   },
   {
@@ -14165,6 +14880,13 @@ SINA.lectures["chem1-org-stereochemistry"] = {
     "Each carbon has two different groups.",
     "The rank-1 groups are on opposite sides.",
     "Cl (Z = 17) beats C."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/39.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 39
+    }
    ]
   },
   {
@@ -14200,6 +14922,13 @@ SINA.lectures["chem1-org-stereochemistry"] = {
     "The double bond counts twice.",
     "Multiple bonds are counted.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/42.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 42
+    }
    ]
   },
   {
@@ -14235,6 +14964,13 @@ SINA.lectures["chem1-org-stereochemistry"] = {
     "That is allenes and spiranes.",
     "The ring itself blocks rotation.",
     "Two ring carbons must each carry non-identical substituents."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/45.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 45
+    }
    ]
   },
   {
@@ -14270,6 +15006,13 @@ SINA.lectures["chem1-org-stereochemistry"] = {
     null,
     "Both Cl on the same face is the cis isomer.",
     "Substituents point above or below."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/47.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 47
+    }
    ]
   },
   {
@@ -14304,6 +15047,13 @@ SINA.lectures["chem1-org-stereochemistry"] = {
     null,
     "That relates to E/Z.",
     "Most carbons are not chiral centres."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/49.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 49
+    }
    ]
   },
   {
@@ -14338,6 +15088,13 @@ SINA.lectures["chem1-org-stereochemistry"] = {
     "It needs four groups, so sp³.",
     null,
     "Two identical groups remove chirality."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/55.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 55
+    }
    ]
   },
   {
@@ -14372,6 +15129,13 @@ SINA.lectures["chem1-org-stereochemistry"] = {
     null,
     "C1 carries two identical H, so it is not chiral.",
     "Three identical CH₃."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/55.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 55
+    }
    ]
   },
   {
@@ -14407,6 +15171,18 @@ SINA.lectures["chem1-org-stereochemistry"] = {
     "Enantiomers share physical properties.",
     "Enantiomers have the same connectivity; only spatial arrangement differs.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/50.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 50
+    },
+    {
+     "src": "files/slides/chem1-org-stereochemistry/51.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 51
+    }
    ]
   },
   {
@@ -14442,6 +15218,18 @@ SINA.lectures["chem1-org-stereochemistry"] = {
     "Then they would not be distinguishable.",
     null,
     "Enantiomers rotate by the same angle, so 10°, not 20°."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/51.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 51
+    },
+    {
+     "src": "files/slides/chem1-org-stereochemistry/52.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 52
+    }
    ]
   },
   {
@@ -14476,6 +15264,13 @@ SINA.lectures["chem1-org-stereochemistry"] = {
     "Clockwise rotation is written (+), not (−).",
     null,
     "That is levorotatory."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/52.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 52
+    }
    ]
   },
   {
@@ -14511,6 +15306,13 @@ SINA.lectures["chem1-org-stereochemistry"] = {
     "Group 4 must point back, away from you, not lie in the plane.",
     "Position on the page does not matter.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/58.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 58
+    }
    ]
   },
   {
@@ -14545,6 +15347,13 @@ SINA.lectures["chem1-org-stereochemistry"] = {
     "Z/E is for double bonds.",
     "Rotation sign is measured, not read from the drawing.",
     "R needs clockwise 1 → 2 → 3 with group 4 away; this is counterclockwise."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/59.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 59
+    }
    ]
   },
   {
@@ -14592,10 +15401,34 @@ SINA.lectures["chem1-org-stereochemistry"] = {
        "S"
       ],
       "answer": 2,
-      "why": "Horizontal bonds point toward you, so reverse the reading: counterclockwise becomes R (slide 72)."
+      "why": "Horizontal bonds point toward you, so reverse the reading: counterclockwise becomes R (slide 72).",
+      "slides": [
+       {
+        "src": "files/slides/chem1-org-stereochemistry/72.jpg",
+        "lec": "Stereochemistry: E/Z, chirality and R/S",
+        "n": 72
+       }
+      ]
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/60.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 60
+    },
+    {
+     "src": "files/slides/chem1-org-stereochemistry/61.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 61
+    },
+    {
+     "src": "files/slides/chem1-org-stereochemistry/62.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 62
+    }
+   ]
   },
   {
    "q": "Rank the groups on C(OH)(CH₂Cl)(CH₃)H.",
@@ -14630,6 +15463,13 @@ SINA.lectures["chem1-org-stereochemistry"] = {
     "First atoms: O (8) beats C (6).",
     null,
     "Compare first atoms first."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/57.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 57
+    }
    ]
   },
   {
@@ -14664,6 +15504,13 @@ SINA.lectures["chem1-org-stereochemistry"] = {
     "That is two centres.",
     null,
     "6 is 2 × 3; the rule is 2ⁿ, so 2³ = 8."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/67.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 67
+    }
    ]
   },
   {
@@ -14699,6 +15546,13 @@ SINA.lectures["chem1-org-stereochemistry"] = {
     "Diastereoisomers invert some centres, not all.",
     "Connectivity is the same.",
     "Not unless the compound is meso."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/68.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 68
+    }
    ]
   },
   {
@@ -14734,6 +15588,13 @@ SINA.lectures["chem1-org-stereochemistry"] = {
     null,
     "There is no double bond involved.",
     "Rotation cannot change a configuration."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/68.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 68
+    }
    ]
   },
   {
@@ -14780,10 +15641,24 @@ SINA.lectures["chem1-org-stereochemistry"] = {
        "Has a plane of symmetry"
       ],
       "answer": 2,
-      "why": "A racemate is a 50:50 mixture of enantiomers; a meso form is one achiral molecule with stereocentres (slide 69; Tutorial 4 solution slide 5)."
+      "why": "A racemate is a 50:50 mixture of enantiomers; a meso form is one achiral molecule with stereocentres (slide 69; Tutorial 4 solution slide 5).",
+      "slides": [
+       {
+        "src": "files/slides/chem1-org-stereochemistry/69.jpg",
+        "lec": "Stereochemistry: E/Z, chirality and R/S",
+        "n": 69
+       }
+      ]
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/69.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 69
+    }
+   ]
   },
   {
    "q": "A suitably substituted allene is chiral because:",
@@ -14818,6 +15693,13 @@ SINA.lectures["chem1-org-stereochemistry"] = {
     "The central carbon has only two double bonds.",
     null,
     "Each end needs two different groups."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/75.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 75
+    }
    ]
   },
   {
@@ -14852,6 +15734,13 @@ SINA.lectures["chem1-org-stereochemistry"] = {
     "The chirality is axial.",
     "A planar molecule would have a symmetry plane.",
     "That is the allene; spiranes have rings instead."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/78.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 78
+    }
    ]
   },
   {
@@ -14886,6 +15775,18 @@ SINA.lectures["chem1-org-stereochemistry"] = {
     "Both pairs are ranked.",
     "Front and back pairs are ranked separately.",
     "a(R/S) comes from CIP, not from rotation."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-stereochemistry/79.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 79
+    },
+    {
+     "src": "files/slides/chem1-org-stereochemistry/80.jpg",
+     "lec": "Stereochemistry: E/Z, chirality and R/S",
+     "n": 80
+    }
    ]
   }
  ],
@@ -15085,6 +15986,13 @@ SINA.lectures["chem1-org-effects-reactions"] = {
     "O is more electronegative.",
     null,
     "N is more electronegative."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/02.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 2
+    }
    ]
   },
   {
@@ -15119,6 +16027,13 @@ SINA.lectures["chem1-org-effects-reactions"] = {
     "Br is more electronegative than C.",
     "Polarization gives partial charges only.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/02.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 2
+    }
    ]
   },
   {
@@ -15153,6 +16068,13 @@ SINA.lectures["chem1-org-effects-reactions"] = {
     "On the lecture's scale N ranks below O and Cl.",
     null,
     "O ranks above Cl on the lecture's scale."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/02.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 2
+    }
    ]
   },
   {
@@ -15187,6 +16109,13 @@ SINA.lectures["chem1-org-effects-reactions"] = {
     "It runs along the bonds.",
     "Intermolecular, not inductive.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/04.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 4
+    }
    ]
   },
   {
@@ -15222,6 +16151,13 @@ SINA.lectures["chem1-org-effects-reactions"] = {
     null,
     "It is still felt at the second and third carbons.",
     "It decreases with distance."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/04.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 4
+    }
    ]
   },
   {
@@ -15269,10 +16205,24 @@ SINA.lectures["chem1-org-effects-reactions"] = {
        "F > Cl > Br > I"
       ],
       "answer": 2,
-      "why": "CIP ranks by atomic number, I > Br > Cl > F; the inductive effect follows electronegativity (slide 8)."
+      "why": "CIP ranks by atomic number, I > Br > Cl > F; the inductive effect follows electronegativity (slide 8).",
+      "slides": [
+       {
+        "src": "files/slides/chem1-org-effects-reactions/08.jpg",
+        "lec": "Electronic effects and reaction mechanisms",
+        "n": 8
+       }
+      ]
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/08.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Which group shows a +I effect?",
@@ -15306,6 +16256,18 @@ SINA.lectures["chem1-org-effects-reactions"] = {
     "Strongly withdrawing.",
     null,
     "F is more electronegative than C, so halogens are −I."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/06.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 6
+    },
+    {
+     "src": "files/slides/chem1-org-effects-reactions/08.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 8
+    }
    ]
   },
   {
@@ -15341,6 +16303,13 @@ SINA.lectures["chem1-org-effects-reactions"] = {
     "No alkyl to help: least stable.",
     "Primary: only one +I alkyl, less stable than tertiary.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/11.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 11
+    }
    ]
   },
   {
@@ -15388,10 +16357,29 @@ SINA.lectures["chem1-org-effects-reactions"] = {
        "Neither"
       ],
       "answer": 0,
-      "why": "+I donation stabilizes a positive centre and destabilizes a negative one (slides 11 and 12)."
+      "why": "+I donation stabilizes a positive centre and destabilizes a negative one (slides 11 and 12).",
+      "slides": [
+       {
+        "src": "files/slides/chem1-org-effects-reactions/11.jpg",
+        "lec": "Electronic effects and reaction mechanisms",
+        "n": 11
+       },
+       {
+        "src": "files/slides/chem1-org-effects-reactions/12.jpg",
+        "lec": "Electronic effects and reaction mechanisms",
+        "n": 12
+       }
+      ]
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/12.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Which acid is the strongest?",
@@ -15426,6 +16414,13 @@ SINA.lectures["chem1-org-effects-reactions"] = {
     "One −I fluorine helps less than three: CF₃COOH is stronger.",
     "The weakest of the series.",
     "Two F; CF₃COOH has three."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/13.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 13
+    }
    ]
   },
   {
@@ -15461,6 +16456,13 @@ SINA.lectures["chem1-org-effects-reactions"] = {
     "Both acids have two O; the difference is the +I methyl.",
     "Smaller, and size is not the reason.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/13.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 13
+    }
    ]
   },
   {
@@ -15496,6 +16498,13 @@ SINA.lectures["chem1-org-effects-reactions"] = {
     "1.9 pKa units apart.",
     null,
     "A higher pKa means a weaker acid."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-3/16.jpg",
+     "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
+     "n": 16
+    }
    ]
   },
   {
@@ -15531,6 +16540,13 @@ SINA.lectures["chem1-org-effects-reactions"] = {
     null,
     "Reversed: −I NO₂ raises acidity and +I CH₃ lowers it.",
     "−I NO₂ raises acidity above phenol, so p-nitrophenol is first."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/15.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 15
+    }
    ]
   },
   {
@@ -15566,6 +16582,13 @@ SINA.lectures["chem1-org-effects-reactions"] = {
     "Reversed: the aryl group withdraws the lone pair, the alkyl group enriches it.",
     null,
     "The methyl raises basicity."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/16.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 16
+    }
    ]
   },
   {
@@ -15602,6 +16625,13 @@ SINA.lectures["chem1-org-effects-reactions"] = {
     "Aryl groups withdraw.",
     "It has one, but it is delocalized.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/27.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 27
+    }
    ]
   },
   {
@@ -15649,10 +16679,24 @@ SINA.lectures["chem1-org-effects-reactions"] = {
        "Its large groups crowd the nitrogen"
       ],
       "answer": 3,
-      "why": "Crowding around nitrogen makes tertiary amines slightly less basic than expected (slide 28)."
+      "why": "Crowding around nitrogen makes tertiary amines slightly less basic than expected (slide 28).",
+      "slides": [
+       {
+        "src": "files/slides/chem1-org-effects-reactions/28.jpg",
+        "lec": "Electronic effects and reaction mechanisms",
+        "n": 28
+       }
+      ]
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/28.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "Which is the most reactive toward nucleophilic addition?",
@@ -15687,6 +16731,13 @@ SINA.lectures["chem1-org-effects-reactions"] = {
     "Alkyls lower the δ+ on carbon.",
     "Two +I methyls: least reactive.",
     "One +I methyl already lowers the δ+ on carbon, so it is less reactive than HCHO."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/17.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 17
+    }
    ]
   },
   {
@@ -15722,6 +16773,18 @@ SINA.lectures["chem1-org-effects-reactions"] = {
     "Chirality is about 3D arrangement; the mesomeric effect needs conjugation.",
     "Metals give a +I effect; the mesomeric effect needs a conjugated system, not a metal.",
     "σ bonds carry the inductive effect."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/18.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 18
+    },
+    {
+     "src": "files/slides/chem1-org-effects-reactions/20.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 20
+    }
    ]
   },
   {
@@ -15756,6 +16819,18 @@ SINA.lectures["chem1-org-effects-reactions"] = {
     null,
     "The lecture gives priority to M.",
     "Position on the chain does not decide; the mesomeric effect always has priority."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/19.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 19
+    },
+    {
+     "src": "files/slides/chem1-org-effects-reactions/20.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 20
+    }
    ]
   },
   {
@@ -15791,6 +16866,13 @@ SINA.lectures["chem1-org-effects-reactions"] = {
     "That is where −M groups leave density.",
     null,
     "Delocalization favours ortho and para."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/27.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 27
+    }
    ]
   },
   {
@@ -15826,6 +16908,13 @@ SINA.lectures["chem1-org-effects-reactions"] = {
     null,
     "NO₂ withdraws π density, so it is −M and deactivates the ring.",
     "It strongly withdraws."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/30.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 30
+    }
    ]
   },
   {
@@ -15872,10 +16961,29 @@ SINA.lectures["chem1-org-effects-reactions"] = {
        "Can be separated in a flask"
       ],
       "answer": 0,
-      "why": "Tautomers are distinct compounds that exchange a proton; limiting forms are one molecule drawn several ways (slides 20 and 24)."
+      "why": "Tautomers are distinct compounds that exchange a proton; limiting forms are one molecule drawn several ways (slides 20 and 24).",
+      "slides": [
+       {
+        "src": "files/slides/chem1-org-effects-reactions/20.jpg",
+        "lec": "Electronic effects and reaction mechanisms",
+        "n": 20
+       },
+       {
+        "src": "files/slides/chem1-org-effects-reactions/24.jpg",
+        "lec": "Electronic effects and reaction mechanisms",
+        "n": 24
+       }
+      ]
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/24.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "Homolytic cleavage produces:",
@@ -15909,6 +17017,13 @@ SINA.lectures["chem1-org-effects-reactions"] = {
     "That is heterolytic.",
     "Homolysis gives radicals, not ions such as a carbanion.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/32.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 32
+    }
    ]
   },
   {
@@ -15943,6 +17058,13 @@ SINA.lectures["chem1-org-effects-reactions"] = {
     null,
     "Reversed: the more electronegative atom takes both electrons.",
     "Electrons are conserved."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/33.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 33
+    }
    ]
   },
   {
@@ -15977,6 +17099,13 @@ SINA.lectures["chem1-org-effects-reactions"] = {
     "That is substitution.",
     null,
     "The π bond is what opens."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/39.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 39
+    }
    ]
   },
   {
@@ -16011,6 +17140,18 @@ SINA.lectures["chem1-org-effects-reactions"] = {
     "No group takes the OH's place.",
     "Water is removed, not added.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/43.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 43
+    },
+    {
+     "src": "files/slides/chem1-org-effects-reactions/45.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 45
+    }
    ]
   },
   {
@@ -16045,6 +17186,13 @@ SINA.lectures["chem1-org-effects-reactions"] = {
     "Alkyl halides undergo substitution.",
     null,
     "Rings undergo electrophilic substitution."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/41.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 41
+    }
    ]
   },
   {
@@ -16079,6 +17227,13 @@ SINA.lectures["chem1-org-effects-reactions"] = {
     "They take electrophiles.",
     "Electrophilic substitution.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/42.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 42
+    }
    ]
   },
   {
@@ -16114,6 +17269,13 @@ SINA.lectures["chem1-org-effects-reactions"] = {
     "Not a Lewis acid catalyst here.",
     null,
     "NaOH is a base; EAS needs a Lewis acid that accepts electrons."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/37.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 37
+    }
    ]
   },
   {
@@ -16148,6 +17310,13 @@ SINA.lectures["chem1-org-effects-reactions"] = {
     "Alkanes have no π bond and no C=O, so no addition-elimination.",
     "Direct substitution.",
     "They undergo addition."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/48.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 48
+    }
    ]
   },
   {
@@ -16182,6 +17351,13 @@ SINA.lectures["chem1-org-effects-reactions"] = {
     "Electrophilic substitution.",
     "Nucleophilic addition.",
     "Alkenes undergo electrophilic addition, not nucleophilic substitution."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-effects-reactions/36.jpg",
+     "lec": "Electronic effects and reaction mechanisms",
+     "n": 36
+    }
    ]
   }
  ],
@@ -16383,6 +17559,13 @@ SINA.lectures["chem1-org-tutorial-1"] = {
     "sp needs a triple bond or two double bonds.",
     "It carries a double bond.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-1/08.jpg",
+     "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
+     "n": 8
+    }
    ]
   },
   {
@@ -16418,6 +17601,18 @@ SINA.lectures["chem1-org-tutorial-1"] = {
     null,
     "Ring carbons of benzene are sp².",
     "A single C=C gives two sp² carbons."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-1/06.jpg",
+     "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
+     "n": 6
+    },
+    {
+     "src": "files/slides/chem1-org-tutorial-1/08.jpg",
+     "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
+     "n": 8
+    }
    ]
   },
   {
@@ -16453,6 +17648,13 @@ SINA.lectures["chem1-org-tutorial-1"] = {
     "C–OH is a single bond: sp³.",
     "C–N is a single bond, so that carbon is sp³.",
     "Four single bonds: sp³."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-1/08.jpg",
+     "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
+     "n": 8
+    }
    ]
   },
   {
@@ -16488,6 +17690,13 @@ SINA.lectures["chem1-org-tutorial-1"] = {
     null,
     "Aspirin has no free OH or ketone.",
     "Aspirin has no CHO and no ether; its groups are COOH and an ester."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-1/10.jpg",
+     "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
+     "n": 10
+    }
    ]
   },
   {
@@ -16523,6 +17732,13 @@ SINA.lectures["chem1-org-tutorial-1"] = {
     "That is an alcohol or amine.",
     "That is a ketone or aldehyde.",
     "That would be CO₂-like carbon."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-1/10.jpg",
+     "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
+     "n": 10
+    }
    ]
   },
   {
@@ -16558,6 +17774,13 @@ SINA.lectures["chem1-org-tutorial-1"] = {
     null,
     "A ketone carbon has two bonds to O, so it is not zero-valent.",
     "One bond to O is an alcohol."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-1/12.jpg",
+     "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
+     "n": 12
+    }
    ]
   },
   {
@@ -16593,6 +17816,13 @@ SINA.lectures["chem1-org-tutorial-1"] = {
     "The acid is trivalent.",
     null,
     "The amide is trivalent."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-1/11.jpg",
+     "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
+     "n": 11
+    }
    ]
   },
   {
@@ -16628,6 +17858,13 @@ SINA.lectures["chem1-org-tutorial-1"] = {
     "A functional carbon makes at most three bonds to heteroatoms here; amines make one.",
     null,
     "Divalent is the ketone."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-1/12.jpg",
+     "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
+     "n": 12
+    }
    ]
   },
   {
@@ -16663,6 +17900,13 @@ SINA.lectures["chem1-org-tutorial-1"] = {
     null,
     "Numbered from the wrong end.",
     "The parent must be the longest chain: five carbons."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-1/18.jpg",
+     "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
+     "n": 18
+    }
    ]
   },
   {
@@ -16698,6 +17942,13 @@ SINA.lectures["chem1-org-tutorial-1"] = {
     null,
     "Citral is an aldehyde, so the suffix is -al, not the alcohol's -ol.",
     "The parent chain has eight carbons, octa-, not nine."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-1/19.jpg",
+     "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
+     "n": 19
+    }
    ]
   },
   {
@@ -16733,6 +17984,18 @@ SINA.lectures["chem1-org-tutorial-1"] = {
     "Vanillin has CHO, not COOH.",
     "OH and OCH₃ swapped: in vanillin OH is on C4 and OCH₃ on C3.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-1/17.jpg",
+     "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
+     "n": 17
+    },
+    {
+     "src": "files/slides/chem1-org-tutorial-1/20.jpg",
+     "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
+     "n": 20
+    }
    ]
   },
   {
@@ -16768,6 +18031,13 @@ SINA.lectures["chem1-org-tutorial-1"] = {
     null,
     "NH₂ is on C2, next to COOH.",
     "It is an acid, not an aldehyde."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-1/21.jpg",
+     "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
+     "n": 21
+    }
    ]
   },
   {
@@ -16815,10 +18085,24 @@ SINA.lectures["chem1-org-tutorial-1"] = {
        "2"
       ],
       "answer": 1,
-      "why": "62.1 × 58 / 1200 = 3.0015, so three carbons (solution slide 22)."
+      "why": "62.1 × 58 / 1200 = 3.0015, so three carbons (solution slide 22).",
+      "slides": [
+       {
+        "src": "files/slides/chem1-org-tutorial-1/22.jpg",
+        "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
+        "n": 22
+       }
+      ]
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-1/22.jpg",
+     "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "Exercise 4: the unsaturation index of C₃H₆O is:",
@@ -16853,6 +18137,13 @@ SINA.lectures["chem1-org-tutorial-1"] = {
     "Forgot to halve: I is half of the bracket.",
     "3 would need ½[(8) − 6] = 3, which is wrong: the result is 1.",
     "Check: 8 − 6 = 2, halved = 1."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-1/24.jpg",
+     "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
+     "n": 24
+    }
    ]
   },
   {
@@ -16888,6 +18179,13 @@ SINA.lectures["chem1-org-tutorial-1"] = {
     "Propanal and acetone are only the carbonyl ones.",
     "Enols and the ether count too.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-1/25.jpg",
+     "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
+     "n": 25
+    }
    ]
   },
   {
@@ -16922,6 +18220,13 @@ SINA.lectures["chem1-org-tutorial-1"] = {
     "Different connectivity.",
     null,
     "Same three-carbon chain."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-1/26.jpg",
+     "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
+     "n": 26
+    }
    ]
   },
   {
@@ -16956,6 +18261,13 @@ SINA.lectures["chem1-org-tutorial-1"] = {
     "Both have the same three-carbon chain, so not chain isomers.",
     "Each is the enol of a different carbonyl; one proton shift cannot turn one into the other.",
     "Both carry the same enol groups, so not function isomers."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-1/26.jpg",
+     "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
+     "n": 26
+    }
    ]
   }
  ],
@@ -17862,6 +19174,13 @@ SINA.lectures["chem1-org-tutorial-3"] = {
     "That is halogens, O, N.",
     "Alkyl groups have a +I effect: they donate.",
     "Alkyls have no π system to withdraw into."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-3/07.jpg",
+     "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
+     "n": 7
+    }
    ]
   },
   {
@@ -17896,6 +19215,13 @@ SINA.lectures["chem1-org-tutorial-3"] = {
     "Donation is through π, mesomeric.",
     "Inductive loses to mesomeric.",
     "They do not cancel: the mesomeric effect has priority, so OH donates."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-3/05.jpg",
+     "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
+     "n": 5
+    }
    ]
   },
   {
@@ -17931,6 +19257,13 @@ SINA.lectures["chem1-org-tutorial-3"] = {
     null,
     "Two is for the dienes.",
     "Lone-pair donation adds forms beyond the two Kekulé ones."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-3/11.jpg",
+     "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
+     "n": 11
+    }
    ]
   },
   {
@@ -17966,6 +19299,13 @@ SINA.lectures["chem1-org-tutorial-3"] = {
     "The ring carbons react.",
     null,
     "Meta is for −M groups."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-3/11.jpg",
+     "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
+     "n": 11
+    }
    ]
   },
   {
@@ -18001,6 +19341,13 @@ SINA.lectures["chem1-org-tutorial-3"] = {
     "They are electron-depleted.",
     "Substitution happens on ring carbons; nitrogen is not a ring position.",
     "−M depletes ortho and para more."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-3/12.jpg",
+     "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
+     "n": 12
+    }
    ]
   },
   {
@@ -18036,6 +19383,13 @@ SINA.lectures["chem1-org-tutorial-3"] = {
     null,
     "That is propanal, a different compound.",
     "That is propan-2-ol: two H added."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-3/13.jpg",
+     "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
+     "n": 13
+    }
    ]
   },
   {
@@ -18071,6 +19425,13 @@ SINA.lectures["chem1-org-tutorial-3"] = {
     "A nitrile has a different formula, so it cannot be a tautomer of the imine.",
     "Enols pair with ketones.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-3/13.jpg",
+     "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
+     "n": 13
+    }
    ]
   },
   {
@@ -18106,6 +19467,13 @@ SINA.lectures["chem1-org-tutorial-3"] = {
     null,
     "They move in opposite directions.",
     "Reversed: a stronger acid dissociates more, so Ka rises and pKa falls."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-3/14.jpg",
+     "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
+     "n": 14
+    }
    ]
   },
   {
@@ -18141,6 +19509,13 @@ SINA.lectures["chem1-org-tutorial-3"] = {
     "A higher pKa means weaker.",
     "The substituent changes acidity.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-3/16.jpg",
+     "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
+     "n": 16
+    }
    ]
   },
   {
@@ -18176,6 +19551,13 @@ SINA.lectures["chem1-org-tutorial-3"] = {
     null,
     "An aryl group withdraws the lone pair; it is not a +I donor.",
     "Amines accept a proton through the N lone pair: they are bases."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-3/19.jpg",
+     "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
+     "n": 19
+    }
    ]
   },
   {
@@ -18211,6 +19593,13 @@ SINA.lectures["chem1-org-tutorial-3"] = {
     "Ammonia is the least basic.",
     "Tertiary amines are slightly less basic: crowding.",
     "Reversed: ammonia is the least basic, the secondary amine the most."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-3/19.jpg",
+     "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
+     "n": 19
+    }
    ]
   },
   {
@@ -18246,6 +19635,13 @@ SINA.lectures["chem1-org-tutorial-3"] = {
     "The α-H is on carbon, next to C=O, not on oxygen.",
     null,
     "Alkyl groups are +I donors; they do not pull electrons away."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-3/20.jpg",
+     "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
+     "n": 20
+    }
    ]
   },
   {
@@ -18280,6 +19676,13 @@ SINA.lectures["chem1-org-tutorial-3"] = {
     "Sodium amide is listed.",
     null,
     "Sodium hydride is listed."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-3/21.jpg",
+     "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
+     "n": 21
+    }
    ]
   },
   {
@@ -18315,6 +19718,13 @@ SINA.lectures["chem1-org-tutorial-3"] = {
     null,
     "NaH removes H⁺; it does not reduce C=O here.",
     "That would be an elimination."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-3/22.jpg",
+     "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
+     "n": 22
+    }
    ]
   },
   {
@@ -18350,6 +19760,13 @@ SINA.lectures["chem1-org-tutorial-3"] = {
     null,
     "Three +I methyls but no resonance, so below the tertiary allylic cation.",
     "Delocalized but with no alkyl help; it is only about as stable as a secondary cation."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-3/25.jpg",
+     "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
+     "n": 25
+    }
    ]
   },
   {
@@ -18385,6 +19802,13 @@ SINA.lectures["chem1-org-tutorial-3"] = {
     "Two Cl stabilize more than one.",
     null,
     "Reversed: +I destabilizes a carbanion."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-3/26.jpg",
+     "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
+     "n": 26
+    }
    ]
   }
  ],
@@ -18525,6 +19949,13 @@ SINA.lectures["chem1-org-tutorial-4"] = {
     "The addition is regioselective.",
     "Only the two double-bond carbons react.",
     "That is the anti-Markovnikov outcome."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-4/03.jpg",
+     "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
+     "n": 3
+    }
    ]
   },
   {
@@ -18572,10 +20003,24 @@ SINA.lectures["chem1-org-tutorial-4"] = {
        "C1 is more electronegative, so it pulls the H⁺ toward itself"
       ],
       "answer": 2,
-      "why": "The secondary carbocation on C2 is stabilized by two +I alkyl groups, so H⁺ goes to C1 (solution slide 3)."
+      "why": "The secondary carbocation on C2 is stabilized by two +I alkyl groups, so H⁺ goes to C1 (solution slide 3).",
+      "slides": [
+       {
+        "src": "files/slides/chem1-org-tutorial-4/03.jpg",
+        "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
+        "n": 3
+       }
+      ]
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-4/03.jpg",
+     "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Propene + H₂O in acid gives mainly:",
@@ -18610,6 +20055,13 @@ SINA.lectures["chem1-org-tutorial-4"] = {
     null,
     "No oxidation occurs.",
     "That is the hydroboration product."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-4/03.jpg",
+     "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
+     "n": 3
+    }
    ]
   },
   {
@@ -18645,6 +20097,13 @@ SINA.lectures["chem1-org-tutorial-4"] = {
     "The OH is added, not just H.",
     "That is acid-catalysed hydration.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-4/04.jpg",
+     "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
+     "n": 4
+    }
    ]
   },
   {
@@ -18679,6 +20138,13 @@ SINA.lectures["chem1-org-tutorial-4"] = {
     null,
     "Br and OH swapped: OH goes to the more substituted C2.",
     "In water, OH competes with Br⁻."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-4/04.jpg",
+     "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
+     "n": 4
+    }
    ]
   },
   {
@@ -18714,6 +20180,13 @@ SINA.lectures["chem1-org-tutorial-4"] = {
     "Configuration is set at the attack step.",
     "That would give cis addition.",
     "Ionic mechanism through bromonium."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-4/05.jpg",
+     "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
+     "n": 5
+    }
    ]
   },
   {
@@ -18748,6 +20221,13 @@ SINA.lectures["chem1-org-tutorial-4"] = {
     null,
     "No proton exchange is involved.",
     "RR and SS are enantiomers."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-4/05.jpg",
+     "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
+     "n": 5
+    }
    ]
   },
   {
@@ -18783,6 +20263,13 @@ SINA.lectures["chem1-org-tutorial-4"] = {
     "E2 needs H and Br anti-periplanar, not gauche or eclipsed.",
     "E2 needs H and Br anti-periplanar, not gauche or eclipsed.",
     "They leave from adjacent carbons."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-4/06.jpg",
+     "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
+     "n": 6
+    }
    ]
   },
   {
@@ -18818,6 +20305,13 @@ SINA.lectures["chem1-org-tutorial-4"] = {
     "A π bond forms; nothing adds.",
     "Order 1 through a carbocation describes E1; this is E2, order 2.",
     "An alkene forms: elimination."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-4/06.jpg",
+     "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
+     "n": 6
+    }
    ]
   },
   {
@@ -18853,6 +20347,13 @@ SINA.lectures["chem1-org-tutorial-4"] = {
     "NaNH₂ is a strong base that removes H⁺, not an oxidant.",
     "It removes H⁺; it does not add.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-4/07.jpg",
+     "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
+     "n": 7
+    }
    ]
   },
   {
@@ -18900,10 +20401,24 @@ SINA.lectures["chem1-org-tutorial-4"] = {
        "Acid catalysis and heat"
       ],
       "answer": 0,
-      "why": "Primary carbocations are too unstable for SN1; a primary halide with a strong nucleophile reacts SN2 (solution slide 7)."
+      "why": "Primary carbocations are too unstable for SN1; a primary halide with a strong nucleophile reacts SN2 (solution slide 7).",
+      "slides": [
+       {
+        "src": "files/slides/chem1-org-tutorial-4/07.jpg",
+        "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
+        "n": 7
+       }
+      ]
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-4/07.jpg",
+     "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "But-2-yne + H₂O with Hg²⁺ gives:",
@@ -18938,6 +20453,13 @@ SINA.lectures["chem1-org-tutorial-4"] = {
     "Hydration of an internal alkyne gives a ketone.",
     null,
     "That would need an extra H₂."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-4/08.jpg",
+     "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
+     "n": 8
+    }
    ]
   },
   {
@@ -18973,6 +20495,13 @@ SINA.lectures["chem1-org-tutorial-4"] = {
     "That is trans addition.",
     null,
     "The double bond stays at C2."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-4/09.jpg",
+     "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
+     "n": 9
+    }
    ]
   },
   {
@@ -19008,6 +20537,13 @@ SINA.lectures["chem1-org-tutorial-4"] = {
     "Needs Lindlar and one H₂.",
     null,
     "No oxygen in the reagents."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-4/09.jpg",
+     "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
+     "n": 9
+    }
    ]
   },
   {
@@ -19055,10 +20591,24 @@ SINA.lectures["chem1-org-tutorial-4"] = {
        "Butan-2-one"
       ],
       "answer": 0,
-      "why": "Cold dilute KMnO₄ stops at the cis diol; only hot concentrated KMnO₄ cuts the chain (solution slides 10 and 11)."
+      "why": "Cold dilute KMnO₄ stops at the cis diol; only hot concentrated KMnO₄ cuts the chain (solution slides 10 and 11).",
+      "slides": [
+       {
+        "src": "files/slides/chem1-org-tutorial-4/10.jpg",
+        "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
+        "n": 10
+       }
+      ]
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-4/10.jpg",
+     "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "An alkene treated with peroxybenzoic acid gives:",
@@ -19092,6 +20642,13 @@ SINA.lectures["chem1-org-tutorial-4"] = {
     "That is KMnO₄ or acid opening of the epoxide.",
     "A peracid does not cut the C=C, so no acid forms.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-tutorial-4/10.jpg",
+     "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
+     "n": 10
+    }
    ]
   },
   {

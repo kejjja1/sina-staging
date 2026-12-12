@@ -4650,7 +4650,29 @@ SINA.lectures["biochem1-enzymes"] = {
     "start": 0,
     "end": 117,
     "caption": "Enzymes and activation energy"
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem1-enzymes/03.jpg",
+     "lec": "Enzymes and coenzymes",
+     "n": 3
+    },
+    {
+     "src": "files/slides/biochem1-enzymes/04.jpg",
+     "lec": "Enzymes and coenzymes",
+     "n": 4
+    },
+    {
+     "src": "files/slides/biochem1-enzymes/08.jpg",
+     "lec": "Enzymes and coenzymes",
+     "n": 8
+    },
+    {
+     "src": "files/slides/biochem1-enzymes/10.jpg",
+     "lec": "Enzymes and coenzymes",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Which enzyme class sits in the box at the arrow?",
@@ -7386,7 +7408,14 @@ SINA.lectures["biochem1-lipids"] = {
     "paper": "bio1-tut-structural-1",
     "label": "Structural biochemistry tutorial 1"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-lipids/09.jpg",
+     "lec": "Lipids: structure, classes and lipoproteins",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "About fatty acids: (choose all)",
@@ -7706,7 +7735,14 @@ SINA.lectures["biochem1-lipids"] = {
     "paper": "bio1-tut-structural-1",
     "label": "Structural biochemistry tutorial 1"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-lipids/25.jpg",
+     "lec": "Lipids: structure, classes and lipoproteins",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "Lecithin is the phosphoglyceride whose phosphate group is esterified to:",
@@ -9671,7 +9707,14 @@ SINA.lectures["biochem1-nucleotides"] = {
     "paper": "bio1-tut-structural-1",
     "label": "Structural biochemistry tutorial 1"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-nucleotides/10.jpg",
+     "lec": "Nucleotides and nucleic acids",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Physicochemical properties of DNA include: (choose all)",
@@ -11001,7 +11044,14 @@ SINA.lectures["biochem1-carb-metabolism"] = {
     "paper": "bio1-tut-carbs-2026",
     "label": "Biochemistry tutorial 2026"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-carb-metabolism/11.jpg",
+     "lec": "Carbohydrate metabolism",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Pick the correct statements:",
@@ -11154,7 +11204,14 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-carb-metabolism/16.jpg",
+     "lec": "Carbohydrate metabolism",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Per glyceraldehyde-3-phosphate, reactions 6 and 7 of glycolysis yield in turn:",
@@ -11266,7 +11323,14 @@ SINA.lectures["biochem1-carb-metabolism"] = {
     "start": 0,
     "end": 191,
     "caption": "Glycolysis: an overview (NDSU Virtual Cell animation)"
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem1-carb-metabolism/15.jpg",
+     "lec": "Carbohydrate metabolism",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Mutation in which of the following enzymes leads to a glycogen storage disease known as Tarui’s disease?",
@@ -13408,7 +13472,14 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
     "paper": "bio1-tut-lipids",
     "label": "Biochemistry lipids tutorial"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-lipid-metabolism/14.jpg",
+     "lec": "Lipid metabolism",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Which step of each β-oxidation turn releases acetyl-CoA?",
@@ -13538,7 +13609,14 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
     "paper": "bio1-tut-lipids",
     "label": "Biochemistry lipids tutorial"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-lipid-metabolism/18.jpg",
+     "lec": "Lipid metabolism",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Stearic acid, C18:0, is fully broken down by β-oxidation. Using the rules for a fatty acid of 2n carbons, it gives:",
@@ -14222,7 +14300,14 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
     "paper": "bio1-tut-lipids",
     "label": "Biochemistry lipids tutorial"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-lipid-metabolism/27.jpg",
+     "lec": "Lipid metabolism",
+     "n": 27
+    }
+   ]
   },
   {
    "q": "Each turn of fatty acid synthase runs which sequence?",
@@ -15490,7 +15575,19 @@ SINA.lectures["biochem1-aa-metabolism"] = {
     null,
     "melatonin-tyrosine"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-aa-metabolism/10.jpg",
+     "lec": "Amino acid metabolism and the urea cycle",
+     "n": 10
+    },
+    {
+     "src": "files/slides/biochem1-aa-metabolism/11.jpg",
+     "lec": "Amino acid metabolism and the urea cycle",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Serotonin, made by decarboxylating tryptophan, acts as:",
@@ -15519,7 +15616,19 @@ SINA.lectures["biochem1-aa-metabolism"] = {
     "serotonin-pineal",
     "serotonin-catecholamine"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-aa-metabolism/10.jpg",
+     "lec": "Amino acid metabolism and the urea cycle",
+     "n": 10
+    },
+    {
+     "src": "files/slides/biochem1-aa-metabolism/11.jpg",
+     "lec": "Amino acid metabolism and the urea cycle",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Name the reaction shown by the arrow.",

@@ -330,6 +330,13 @@ SINA.lectures["fa-protection"] = {
      "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
     }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/04.jpg",
+     "lec": "Protection and alert",
+     "n": 4
+    }
    ]
   },
   {
@@ -367,6 +374,13 @@ SINA.lectures["fa-protection"] = {
     {
      "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/06.jpg",
+     "lec": "Protection and alert",
+     "n": 6
     }
    ]
   },
@@ -413,6 +427,13 @@ SINA.lectures["fa-protection"] = {
     {
      "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/06.jpg",
+     "lec": "Protection and alert",
+     "n": 6
     }
    ]
   },
@@ -551,6 +572,13 @@ SINA.lectures["fa-protection"] = {
     {
      "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/08.jpg",
+     "lec": "Protection and alert",
+     "n": 8
     }
    ]
   },
@@ -1397,6 +1425,13 @@ SINA.lectures["fa-protection"] = {
      "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
     }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/22.jpg",
+     "lec": "Protection and alert",
+     "n": 22
+    }
    ]
   },
   {
@@ -1549,6 +1584,13 @@ SINA.lectures["fa-protection"] = {
      "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
     }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/32.jpg",
+     "lec": "Protection and alert",
+     "n": 32
+    }
    ]
   },
   {
@@ -1591,6 +1633,13 @@ SINA.lectures["fa-protection"] = {
     {
      "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/34.jpg",
+     "lec": "Protection and alert",
+     "n": 34
     }
    ]
   },
@@ -1995,6 +2044,13 @@ SINA.lectures["fa-protection"] = {
      "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
     }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/31.jpg",
+     "lec": "Protection and alert",
+     "n": 31
+    }
    ]
   },
   {
@@ -2171,6 +2227,13 @@ SINA.lectures["fa-protection"] = {
     {
      "t": "European Resuscitation Council Guidelines 2025 (first aid and basic life support)",
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/38.jpg",
+     "lec": "Protection and alert",
+     "n": 38
     }
    ]
   },
@@ -5779,6 +5842,13 @@ SINA.lectures["fa-bleeding"] = {
     {
      "t": "Wikipedia: Bleeding",
      "u": "https://en.wikipedia.org/wiki/Bleeding"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/fa-bleeding/06.jpg",
+     "lec": "Bleeding",
+     "n": 6
     }
    ]
   },

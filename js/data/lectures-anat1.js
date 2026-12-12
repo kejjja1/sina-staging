@@ -3900,7 +3900,14 @@ SINA.lectures["anat1-scapular"] = {
     "paper": "y1-anat1-s1-exam",
     "label": "Anatomy 1 exam"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-scapular/06.jpg",
+     "lec": "The scapular region and deltoid",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "What are the rotator cuff muscles?",

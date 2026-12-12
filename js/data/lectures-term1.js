@@ -727,23 +727,30 @@ SINA.lectures["term1-intro"] = {
    "answer": 0,
    "why": "Slide 21 (exercise 1.52) circles symptom as the answer, so follow the lecture for the exam. Many textbooks class fever as a sign, because it is measured.",
    "notes": [
-  "",
-  "A prognosis is the predicted course and outcome of a disorder.",
-  "A syndrome is a set of signs and symptoms that occur together.",
-  "Many textbooks call fever a sign because it is measured, but slide 21 circles symptom: follow the lecture."
- ],
+    "",
+    "A prognosis is the predicted course and outcome of a disorder.",
+    "A syndrome is a set of signs and symptoms that occur together.",
+    "Many textbooks call fever a sign because it is measured, but slide 21 circles symptom: follow the lecture."
+   ],
    "tags": [
     "sign vs symptom"
    ],
    "level": "understanding",
    "sec": "s5",
    "miss": [
-  null,
-  "sign-vs-prognosis",
-  "sign-vs-syndrome",
-  "fever-sign-vs-lecture"
- ],
-   "followUps": {}
+    null,
+    "sign-vs-prognosis",
+    "sign-vs-syndrome",
+    "fever-sign-vs-lecture"
+   ],
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/21.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "Inflammation of the stomach and the small intestine is called:",

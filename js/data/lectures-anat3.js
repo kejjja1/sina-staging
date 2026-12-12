@@ -57738,7 +57738,14 @@ SINA.lectures["anat3-brainstem"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-brainstem/18.jpg",
+     "lec": "Anatomy of the brainstem",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Which cavity runs through the midbrain?",

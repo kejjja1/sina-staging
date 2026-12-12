@@ -165,7 +165,14 @@ SINA.lectures["semio-resp-symptoms"] = {
     "start": 0,
     "end": 72,
     "caption": "Common causes of chronic cough."
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/23.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "You can conclude to the existence of an acute cough when the patient has been coughing for less than:",
@@ -714,7 +721,14 @@ SINA.lectures["semio-resp-symptoms"] = {
     "paper": "semio-midterm-2022",
     "label": "Past exam 2022"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/23.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "Indicate extra-pulmonary medical conditions which are most likely associated with chronic cough in adult patients:",
@@ -1307,7 +1321,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/04.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Besides the airways, cough receptors are found in:",
@@ -1465,7 +1486,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/06.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Subacute cough lasts:",
@@ -1620,7 +1648,14 @@ SINA.lectures["semio-resp-symptoms"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/09.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "A cough that comes after meals, with a sour taste in the mouth and heartburn, points to:",
@@ -1689,7 +1724,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/11.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "A cough triggered by exercise suggests:",
@@ -1722,7 +1764,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/11.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "A 19-year-old coughs when she laughs, in cold damp air and near strong perfumes. Which diagnosis fits best?",
@@ -1751,7 +1800,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "vignette",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/11.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "A cough triggered by a change of position suggests:",
@@ -1784,7 +1840,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/11.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Special features of cough:",
@@ -2026,7 +2089,19 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/15.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 15
+    },
+    {
+     "src": "files/slides/semio-resp-symptoms/16.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Causes of a chronic dry cough are:",
@@ -2545,7 +2620,19 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/20.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 20
+    },
+    {
+     "src": "files/slides/semio-resp-symptoms/21.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "Excessive expectoration starts above:",
@@ -2634,7 +2721,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "application",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/21.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "Nasal discharge differs from sputum because it:",
@@ -2663,7 +2757,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/21.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "The mucociliary escalator:",
@@ -2696,7 +2797,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/22.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "How does an aggression of the airways produce sputum?",
@@ -3176,7 +3284,14 @@ SINA.lectures["semio-resp-symptoms"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/31.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "A nummular vomica is:",
@@ -3205,7 +3320,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/31.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "Regarding the colour of a vomica:",
@@ -3278,7 +3400,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/34.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 34
+    }
+   ]
   },
   {
    "q": "Subglottic, bronchial or pulmonary causes of vomica are:",
@@ -3311,7 +3440,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/34.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 34
+    }
+   ]
   },
   {
    "q": "A massive vomica may be accompanied by:",
@@ -3345,7 +3481,19 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/31.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 31
+    },
+    {
+     "src": "files/slides/semio-resp-symptoms/30.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "The bronchopulmonary etiologies of hemoptysis are:",
@@ -3635,7 +3783,19 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/37.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 37
+    },
+    {
+     "src": "files/slides/semio-resp-symptoms/38.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 38
+    }
+   ]
   },
   {
    "q": "The lower respiratory tract, the source of hemoptysis, includes:",
@@ -3872,7 +4032,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/41.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 41
+    }
+   ]
   },
   {
    "q": "Moderate-onset hemoptysis:",
@@ -3906,7 +4073,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/42.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 42
+    }
+   ]
   },
   {
    "q": "After a hemoptysis, the blood count may show:",
@@ -3940,7 +4114,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/43.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 43
+    }
+   ]
   },
   {
    "q": "After a hemoptysis, the chest X-ray shows diffuse nodular opacities. They may be:",
@@ -3973,7 +4154,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/43.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 43
+    }
+   ]
   },
   {
    "q": "Cardiovascular causes of hemoptysis are:",
@@ -4452,7 +4640,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/47.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 47
+    }
+   ]
   },
   {
    "q": "Chronic chest pain is typically:",
@@ -4481,7 +4676,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/51.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 51
+    }
+   ]
   },
   {
    "q": "The pain of acute coronary syndrome:",
@@ -4518,7 +4720,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/53.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 53
+    }
+   ]
   },
   {
    "q": "Pulmonary embolism:",
@@ -4552,7 +4761,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/53.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 53
+    }
+   ]
   },
   {
    "q": "Six days after hip surgery, a 70-year-old woman has a sudden pleural-type chest pain, a little blood in her sputum and a swollen, painful left calf. What is the most likely diagnosis?",
@@ -4581,7 +4797,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "vignette",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/53.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 53
+    }
+   ]
   },
   {
    "q": "Rupture of the oesophagus:",
@@ -4615,7 +4838,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/55.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 55
+    }
+   ]
   },
   {
    "q": "In pneumothorax, chest pain:",
@@ -4649,7 +4879,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/56.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 56
+    }
+   ]
   },
   {
    "q": "Acute pneumonia gives:",
@@ -4686,7 +4923,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/57.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 57
+    }
+   ]
   },
   {
    "q": "The pain of pericarditis:",
@@ -4761,7 +5005,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/59.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 59
+    }
+   ]
   },
   {
    "q": "Digestive causes of acute chest pain are:",
@@ -4798,7 +5049,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/60.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 60
+    }
+   ]
   },
   {
    "q": "Parietal causes of acute chest pain are:",
@@ -4835,7 +5093,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/61.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 61
+    }
+   ]
   },
   {
    "q": "Psychogenic chest pain:",
@@ -4869,7 +5134,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/62.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 62
+    }
+   ]
   },
   {
    "q": "Cardiovascular causes of chronic chest pain are:",
@@ -4906,7 +5178,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/63.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 63
+    }
+   ]
   },
   {
    "q": "Pleural and mediastinal causes of chronic chest pain are:",
@@ -4943,7 +5222,19 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/63.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 63
+    },
+    {
+     "src": "files/slides/semio-resp-symptoms/64.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 64
+    }
+   ]
   },
   {
    "q": "Digestive causes of chronic chest pain are:",
@@ -4980,7 +5271,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/64.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 64
+    }
+   ]
   },
   {
    "q": "Gallstone pain typically radiates to the:",
@@ -5009,7 +5307,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/64.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 64
+    }
+   ]
   },
   {
    "q": "Why does a lung cancer cause chest pain only late?",
@@ -5074,7 +5379,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "vignette",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/65.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 65
+    }
+   ]
   },
   {
    "q": "A 62-year-old diabetic smoker has had a heavy retrosternal pressure for 30 minutes, spreading to both arms and the jaw. What is the most likely diagnosis?",
@@ -5103,7 +5415,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "vignette",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/53.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 53
+    }
+   ]
   },
   {
    "q": "Acute chest pains of pleural type are seen in:",
@@ -5140,7 +5459,19 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/53.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 53
+    },
+    {
+     "src": "files/slides/semio-resp-symptoms/59.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 59
+    }
+   ]
   },
   {
    "q": "Radiation of chest pain:",
@@ -5271,7 +5602,24 @@ SINA.lectures["semio-resp-symptoms"] = {
     "paper": "semio-cr-jan-2023",
     "label": "Past exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/70.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 70
+    },
+    {
+     "src": "files/slides/semio-resp-symptoms/79.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 79
+    },
+    {
+     "src": "files/slides/semio-resp-symptoms/80.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 80
+    }
+   ]
   },
   {
    "q": "Dyspnea (shortness of breath) can also be seen in patients with:",
@@ -5314,7 +5662,14 @@ SINA.lectures["semio-resp-symptoms"] = {
     "paper": "semio-cr-jan-2023",
     "label": "Past exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/70.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 70
+    }
+   ]
   },
   {
    "q": "The bronchial causes of acute dyspnea are:",
@@ -5352,7 +5707,14 @@ SINA.lectures["semio-resp-symptoms"] = {
     "paper": "semio-mock-resp-correction",
     "label": "Mock exam"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/79.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 79
+    }
+   ]
   },
   {
    "q": "What is the normal respiratory rate?",
@@ -5614,7 +5976,19 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "understanding",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/69.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 69
+    },
+    {
+     "src": "files/slides/semio-resp-symptoms/70.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 70
+    }
+   ]
   },
   {
    "q": "Thoracic cage lesions that cause dyspnoea are:",
@@ -5651,7 +6025,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/70.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 70
+    }
+   ]
   },
   {
    "q": "Acute dyspnoea develops over:",
@@ -5680,7 +6061,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/71.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 71
+    }
+   ]
   },
   {
    "q": "Chronic dyspnoea:",
@@ -5714,7 +6102,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/71.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 71
+    }
+   ]
   },
   {
    "q": "Dyspnoea that forces the patient to stop all effort is graded:",
@@ -5743,7 +6138,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/72.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 72
+    }
+   ]
   },
   {
    "q": "A child with acute laryngeal oedema is short of breath. The dyspnoea is mainly:",
@@ -5892,7 +6294,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/76.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 76
+    }
+   ]
   },
   {
    "q": "A 68-year-old hypertensive man wakes at 2 a.m. gasping for breath and has to sit on the edge of the bed to recover. What does this suggest?",
@@ -5921,7 +6330,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "vignette",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/76.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 76
+    }
+   ]
   },
   {
    "q": "Postprandial dyspnoea is seen in:",
@@ -5958,7 +6374,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/76.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 76
+    }
+   ]
   },
   {
    "q": "Precipitating factors of dyspnoea are:",
@@ -5992,7 +6415,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/77.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 77
+    }
+   ]
   },
   {
    "q": "Every spring, a 22-year-old becomes short of breath and wheezy. Which precipitating factor is most likely?",
@@ -6021,7 +6451,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "vignette",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/77.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 77
+    }
+   ]
   },
   {
    "q": "Laryngotracheal causes of acute dyspnoea are:",
@@ -6058,7 +6495,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/79.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 79
+    }
+   ]
   },
   {
    "q": "Pleural causes of acute dyspnoea are:",
@@ -6095,7 +6539,19 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/79.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 79
+    },
+    {
+     "src": "files/slides/semio-resp-symptoms/80.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 80
+    }
+   ]
   },
   {
    "q": "Bronchial causes of chronic dyspnoea are:",
@@ -6132,7 +6588,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/80.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 80
+    }
+   ]
   },
   {
    "q": "Causes of chronic dyspnoea are:",
@@ -6169,7 +6632,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/80.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 80
+    }
+   ]
   },
   {
    "q": "A 3-year-old playing with small toys suddenly starts coughing and is short of breath. What is the most likely cause?",
@@ -6198,7 +6668,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "vignette",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/79.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 79
+    }
+   ]
   },
   {
    "q": "Cardiovascular causes of chronic dyspnoea are:",
@@ -6231,7 +6708,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/80.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 80
+    }
+   ]
   },
   {
    "q": "Cardiovascular causes of acute dyspnoea are:",
@@ -6268,7 +6752,14 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/79.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 79
+    }
+   ]
   },
   {
    "q": "A 57-year-old man with a known peptic ulcer has had fever and a productive cough for 3 days. He says he 'threw up blood' this morning: about a tablespoon of bright red blood, full of small bubbles, that came up during a bout of coughing. He had felt slightly sick just before. Which findings argue for a respiratory source of the blood?",

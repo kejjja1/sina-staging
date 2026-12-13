@@ -20953,7 +20953,7 @@ SINA.lectures["semio-cv-lhf"] = {
    }
   },
   {
-   "q": "A normal left ventricle has an EDV of 135 mL and an ESV of 65 mL. Indicate the correct statements about the compensation shown in the lecture:",
+   "q": "A normal left ventricle has an EDV of 135 mL and an ESV of 65 mL. In the lecture's compensation example, the EDV can rise to 175 mL and the ESV can fall to 25 mL. Indicate the correct statements:",
    "options": [
     "Frank-Starling alone raises the EDV to 175 mL, for a stroke volume of 110 mL",
     "Frank-Starling alone lowers the ESV to 25 mL, for a stroke volume of 110 mL",

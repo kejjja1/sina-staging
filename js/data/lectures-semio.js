@@ -235,7 +235,17 @@ SINA.lectures["semio-resp-symptoms"] = {
       "tags": [
        "cough - duration - acute"
       ],
-      "level": "recall"
+      "level": "recall",
+      "refs": [
+       {
+        "t": "CHEST guideline: classification of cough in adults",
+        "u": "https://pubmed.ncbi.nlm.nih.gov/29080708/"
+       },
+       {
+        "t": "CMAJ: postinfectious cough is a subacute cough",
+        "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10861265/"
+       }
+      ]
      }
     ],
     "4": [
@@ -259,7 +269,17 @@ SINA.lectures["semio-resp-symptoms"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "refs": [
+    {
+     "t": "CHEST guideline: classification of cough in adults",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/29080708/"
+    },
+    {
+     "t": "CMAJ: postinfectious cough is a subacute cough",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10861265/"
+    }
+   ]
   },
   {
    "q": "You can conclude to the existence of a chronic cough when the patient has been coughing for the last:",
@@ -343,7 +363,17 @@ SINA.lectures["semio-resp-symptoms"] = {
       "tags": [
        "cough - duration - chronic threshold"
       ],
-      "level": "recall"
+      "level": "recall",
+      "refs": [
+       {
+        "t": "CHEST guideline: classification of cough in adults",
+        "u": "https://pubmed.ncbi.nlm.nih.gov/29080708/"
+       },
+       {
+        "t": "CMAJ: postinfectious cough is a subacute cough",
+        "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10861265/"
+       }
+      ]
      }
     ],
     "4": [
@@ -364,10 +394,30 @@ SINA.lectures["semio-resp-symptoms"] = {
       "tags": [
        "cough - duration - subacute"
       ],
-      "level": "recall"
+      "level": "recall",
+      "refs": [
+       {
+        "t": "CHEST guideline: classification of cough in adults",
+        "u": "https://pubmed.ncbi.nlm.nih.gov/29080708/"
+       },
+       {
+        "t": "CMAJ: postinfectious cough is a subacute cough",
+        "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10861265/"
+       }
+      ]
      }
     ]
-   }
+   },
+   "refs": [
+    {
+     "t": "CHEST guideline: classification of cough in adults",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/29080708/"
+    },
+    {
+     "t": "CMAJ: postinfectious cough is a subacute cough",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10861265/"
+    }
+   ]
   },
   {
    "q": "Indicate the most common causes of acute cough:",
@@ -680,7 +730,17 @@ SINA.lectures["semio-resp-symptoms"] = {
     "paper": "semio-midterm-2022",
     "label": "Past exam 2022"
    },
-   "followUps": {}
+   "followUps": {},
+   "refs": [
+    {
+     "t": "CDC NIOSH: epidemiology of work-related asthma",
+     "u": "https://www.cdc.gov/niosh/topics/asthma/epidemiology-and-pathophysiology.html"
+    },
+    {
+     "t": "Torén and Blanc: occupational share of adult-onset asthma",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2642762/"
+    }
+   ]
   },
   {
    "q": "Indicate the most likely respiratory diseases diagnosed in a teenager:",
@@ -5559,7 +5619,13 @@ SINA.lectures["semio-resp-symptoms"] = {
     "paper": "semio-cr-jan-2023",
     "label": "Past exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "refs": [
+    {
+     "t": "AMBOSS: signs of increased work of breathing",
+     "u": "https://amboss.com/us/snippet/Signs_of_increased_work_of_breathing"
+    }
+   ]
   },
   {
    "q": "Dyspnea (shortness of breath) is a common feature of:",
@@ -8127,7 +8193,21 @@ SINA.lectures["semio-resp-exam"] = {
     "kind": "past",
     "paper": "semio-midterm-2022",
     "label": "Past exam 2022"
-   }
+   },
+   "refs": [
+    {
+     "t": "Wikipedia: Tripod position",
+     "u": "https://en.wikipedia.org/wiki/Tripod_position"
+    },
+    {
+     "t": "Healthline: tripod position in COPD",
+     "u": "https://www.healthline.com/health/copd/tripod-position-copd"
+    },
+    {
+     "t": "Cleveland Clinic: tripod position",
+     "u": "https://my.clevelandclinic.org/health/treatments/tripod-position"
+    }
+   ]
   },
   {
    "q": "Indicate the clinical signs of severe dyspnoea:",
@@ -8195,6 +8275,10 @@ SINA.lectures["semio-resp-exam"] = {
     {
      "t": "MSD Manual Professional: Dyspnea",
      "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/dyspnea"
+    },
+    {
+     "t": "AMBOSS: signs of increased work of breathing",
+     "u": "https://amboss.com/us/snippet/Signs_of_increased_work_of_breathing"
     }
    ]
   },
@@ -15847,7 +15931,17 @@ SINA.lectures["semio-resp-syndromes"] = {
     "kind": "past",
     "paper": "semio-final-2025",
     "label": "Past exam 2025"
-   }
+   },
+   "refs": [
+    {
+     "t": "StatPearls: Thoracentesis",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK441866/"
+    },
+    {
+     "t": "MSD Manual: Thoracentesis",
+     "u": "https://www.merckmanuals.com/professional/pulmonary-disorders/diagnostic-and-therapeutic-pulmonary-procedures/thoracentesis"
+    }
+   ]
   },
   {
    "q": "Physical signs of air effusion syndrome are:",
@@ -16141,7 +16235,17 @@ SINA.lectures["semio-resp-syndromes"] = {
     "start": 0,
     "end": 247,
     "caption": "Checking that the chest X-ray was taken in full inspiration."
-   }
+   },
+   "refs": [
+    {
+     "t": "Radiology Masterclass: chest X-ray anatomy, diaphragm",
+     "u": "https://www.radiologymasterclass.co.uk/tutorials/chest/chest_home_anatomy/chest_anatomy_page7"
+    },
+    {
+     "t": "RCEM Learning: lung fields, diaphragm and bones",
+     "u": "https://www.rcemlearning.co.uk/modules/chest-and-abdominal-radiographs/lessons/systematic-interpretation-of-the-chest-xray/topic/lung-fields-diaphragm-and-bones/"
+    }
+   ]
   },
   {
    "q": "Indicate the correct propositions regarding the frontal view of a Chest X-ray with acceptable quality and abnormal lung image:",
@@ -16183,7 +16287,17 @@ SINA.lectures["semio-resp-syndromes"] = {
     "kind": "past",
     "paper": "semio-resp-retake",
     "label": "Past exam 2023"
-   }
+   },
+   "refs": [
+    {
+     "t": "Radiology Masterclass: chest X-ray anatomy, diaphragm",
+     "u": "https://www.radiologymasterclass.co.uk/tutorials/chest/chest_home_anatomy/chest_anatomy_page7"
+    },
+    {
+     "t": "RCEM Learning: lung fields, diaphragm and bones",
+     "u": "https://www.rcemlearning.co.uk/modules/chest-and-abdominal-radiographs/lessons/systematic-interpretation-of-the-chest-xray/topic/lung-fields-diaphragm-and-bones/"
+    }
+   ]
   },
   {
    "q": "Indicate the clinical symptoms or radiological characteristics which can be found in patients with either asthma OR chronic obstructive pulmonary disease (COPD) OR pulmonary fibrosis:",
@@ -16226,7 +16340,17 @@ SINA.lectures["semio-resp-syndromes"] = {
     "kind": "past",
     "paper": "semio-cr-jan-2023",
     "label": "Past exam 2023"
-   }
+   },
+   "refs": [
+    {
+     "t": "European Respiratory Review: cough in IPF",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9487209/"
+    },
+    {
+     "t": "CDC NIOSH: work-related asthma symptoms",
+     "u": "https://www.cdc.gov/niosh/topics/asthma/epidemiology-and-pathophysiology.html"
+    }
+   ]
   },
   {
    "q": "Indicate the clinical symptoms or radiological characteristics which can only be found in patients with chronic obstructive pulmonary disease (COPD) and not in patients with pulmonary fibrosis:",
@@ -16267,7 +16391,13 @@ SINA.lectures["semio-resp-syndromes"] = {
     "kind": "past",
     "paper": "semio-cr-jan-2023",
     "label": "Past exam 2023"
-   }
+   },
+   "refs": [
+    {
+     "t": "European Respiratory Review: cough in IPF",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9487209/"
+    }
+   ]
   },
   {
    "q": "Indicate the clinical symptoms or radiological characteristics which can be found in patients with chronic obstructive pulmonary disease (COPD):",
@@ -16363,7 +16493,13 @@ SINA.lectures["semio-resp-syndromes"] = {
     "kind": "past",
     "paper": "semio-resp-retake",
     "label": "Past exam 2023"
-   }
+   },
+   "refs": [
+    {
+     "t": "European Respiratory Review: cough in IPF",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9487209/"
+    }
+   ]
   },
   {
    "q": "Phrenic nerve involvement in a mediastinal syndrome gives:",
@@ -17974,7 +18110,21 @@ SINA.lectures["semio-cv-intro"] = {
     "start": 0,
     "end": 31,
     "caption": "Osler nodes on the fingers, a classic sign of infective endocarditis."
-   }
+   },
+   "refs": [
+    {
+     "t": "StatPearls: Osler nodes and Janeway lesions",
+     "u": "https://ncbi.nlm.nih.gov/books/NBK557621"
+    },
+    {
+     "t": "StatPearls: Xanthelasma palpebrarum",
+     "u": "https://www.statpearls.com/articlelibrary/viewarticle/32797"
+    },
+    {
+     "t": "StatPearls: Jugular venous pressure",
+     "u": "https://www.statpearls.com/point-of-care/23825"
+    }
+   ]
   },
   {
    "q": "Indicate the clinical signs that must be sought in a patient at risk for cardiovascular diseases:",
@@ -18037,6 +18187,20 @@ SINA.lectures["semio-cv-intro"] = {
      "src": "files/slides/semio-cv-intro/16.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 17
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Osler nodes and Janeway lesions",
+     "u": "https://ncbi.nlm.nih.gov/books/NBK557621"
+    },
+    {
+     "t": "StatPearls: Xanthelasma palpebrarum",
+     "u": "https://www.statpearls.com/articlelibrary/viewarticle/32797"
+    },
+    {
+     "t": "StatPearls: Jugular venous pressure",
+     "u": "https://www.statpearls.com/point-of-care/23825"
     }
    ]
   },
@@ -20066,6 +20230,10 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "t": "Wikipedia: Pulmonary edema",
      "u": "https://en.wikipedia.org/wiki/Pulmonary_edema"
+    },
+    {
+     "t": "Diagnosis and treatment of HFpEF: hypertension in 60 to 80%",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6952725/"
     }
    ],
    "followUps": {
@@ -33767,7 +33935,17 @@ SINA.lectures["semio-gi-jaundice"] = {
       "level": "understanding"
      }
     ]
-   }
+   },
+   "refs": [
+    {
+     "t": "StatPearls: Jaundice",
+     "u": "https://ncbi.nlm.nih.gov/books/NBK544252/"
+    },
+    {
+     "t": "MSD Manual: Jaundice",
+     "u": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/jaundice"
+    }
+   ]
   },
   {
    "q": "Jaundice is the clinical sign of:",
@@ -40463,7 +40641,17 @@ SINA.lectures["semio-gi-constipation"] = {
     "kind": "past",
     "label": "Past exam"
    },
-   "sec": "s2"
+   "sec": "s2",
+   "refs": [
+    {
+     "t": "MSD Manual: Constipation",
+     "u": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gi-disorders/constipation"
+    },
+    {
+     "t": "AGA guideline on constipation: rectal examination",
+     "u": "https://guidelinecentral.com/guideline/7817"
+    }
+   ]
   }
  ],
  "cards": [
@@ -45269,7 +45457,17 @@ SINA.lectures["semio-gi-dysentery"] = {
     "kind": "past",
     "label": "Past exam"
    },
-   "sec": "s3"
+   "sec": "s3",
+   "refs": [
+    {
+     "t": "StatPearls: Amebiasis",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK519535/"
+    },
+    {
+     "t": "StatPearls: Amebic colitis",
+     "u": "https://www.statpearls.com/ArticleLibrary/viewarticle/17434"
+    }
+   ]
   }
  ],
  "cards": [
@@ -50268,7 +50466,17 @@ SINA.lectures["semio-endo-thyroid"] = {
     "kind": "past",
     "paper": "semio-midterm-2022",
     "label": "Past exam 2022"
-   }
+   },
+   "refs": [
+    {
+     "t": "Management of thyroid nodules in adults: risk factors table",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2877029/"
+    },
+    {
+     "t": "AAFP: Thyroid nodules",
+     "u": "https://www.aafp.org/pubs/afp/issues/2003/0201/p559.html"
+    }
+   ]
   },
   {
    "slides": [
@@ -50315,7 +50523,17 @@ SINA.lectures["semio-endo-thyroid"] = {
     "kind": "past",
     "paper": "semio-midterm-2022",
     "label": "Past exam 2022"
-   }
+   },
+   "refs": [
+    {
+     "t": "Radiopaedia: ACR TI-RADS",
+     "u": "https://radiopaedia.org/articles/acr-thyroid-imaging-reporting-and-data-system-acr-ti-rads"
+    },
+    {
+     "t": "ACR TI-RADS atlas",
+     "u": "https://ACR.org/-/media/ACR/Files/RADS/TI-RADS/ACR-TI-RADS-Atlas.pdf"
+    }
+   ]
   },
   {
    "slides": [
@@ -57315,7 +57533,17 @@ SINA.lectures["semio-gi-diarrhoea"] = {
     "kind": "past",
     "label": "Past exam"
    },
-   "sec": "s1"
+   "sec": "s1",
+   "refs": [
+    {
+     "t": "NIDDK: definition and facts for diarrhoea",
+     "u": "https://www.niddk.nih.gov/health-information/digestive-diseases/diarrhea/definition-facts"
+    },
+    {
+     "t": "Mayo Clinic: diarrhoea",
+     "u": "https://www.mayoclinic.org/health/diarrhea/MY00149"
+    }
+   ]
   }
  ],
  "cards": [
@@ -59291,7 +59519,17 @@ SINA.lectures["semio-gi-dysphagia"] = {
     "kind": "past",
     "label": "Past exam"
    },
-   "sec": "s0"
+   "sec": "s0",
+   "refs": [
+    {
+     "t": "MSD Manual: Dysphagia",
+     "u": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/esophageal-and-swallowing-disorders/dysphagia"
+    },
+    {
+     "t": "StatPearls: Dysphagia",
+     "u": "https://www.statpearls.com/articlelibrary/viewarticle/20803/"
+    }
+   ]
   }
  ],
  "cards": [
@@ -64274,7 +64512,17 @@ SINA.lectures["semio-gi-bleeding"] = {
     "kind": "past",
     "label": "Past exam"
    },
-   "sec": "s1"
+   "sec": "s1",
+   "refs": [
+    {
+     "t": "MSD Manual: overview of GI bleeding",
+     "u": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastrointestinal-bleeding/overview-of-gastrointestinal-bleeding"
+    },
+    {
+     "t": "StatPearls: Gastrointestinal bleeding",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK537291/"
+    }
+   ]
   }
  ],
  "cards": [

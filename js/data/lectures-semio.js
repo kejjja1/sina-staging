@@ -19881,10 +19881,10 @@ SINA.lectures["semio-cv-lhf"] = {
     }
    ],
    "clip": {
-    "url": "https://www.youtube.com/watch?v=Q0QzIGPnhAE",
-    "start": 0,
-    "end": 29,
-    "caption": "Why left heart failure causes crackles in the lungs."
+    "url": "https://www.youtube.com/watch?v=oRDOUv6dEpE",
+    "start": 148,
+    "end": 182,
+    "caption": "How left heart failure backs blood up into the lungs and causes pulmonary oedema (Osmosis)."
    }
   },
   {

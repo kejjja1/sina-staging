@@ -8091,10 +8091,12 @@ SINA.lectures["semio-resp-exam"] = {
    ],
    "answers": [
     0,
-    2
+    1,
+    2,
+    3
    ],
    "multi": true,
-   "why": "The lecture slides do not cover the diaphragm here; they say only that the tripod position optimises the accessory muscles, especially pectoralis major. In standard physiology, leaning forward pushes the abdominal contents up against a diaphragm flattened by hyperinflation, which restores its dome and improves its function.",
+   "why": "The exam key counts all four. Leaning forward pushes the abdominal contents up against a diaphragm flattened by hyperinflation, which restores its dome. A domed diaphragm contracts better and can move further down with each breath, so the chest cavity gains more volume on inspiration. The slides themselves only say the position optimises the accessory muscles, especially pectoralis major.",
    "slides": [
     {
      "src": "files/slides/semio-resp-exam/13.jpg",
@@ -8103,17 +8105,17 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "",
-    "The gain is in muscle efficiency, not in chest volume: the flattened diaphragm is pushed back into a dome.",
-    "",
-    "Leaning forward pushes the abdominal contents up against the diaphragm; it does not move it down.",
-    "Two statements are true: the position restores the dome of the diaphragm and so improves its function."
+    "The flattened diaphragm is pushed back into its dome.",
+    "With a better diaphragm and fixed shoulders, each breath expands the chest more.",
+    "A domed muscle is at a better length to contract, so it pulls harder.",
+    "Once its dome is restored, the diaphragm has room to descend further on inspiration.",
+    "All four statements are true."
    ],
    "miss": [
     null,
-    "tripod-chest-volume",
     null,
-    "tripod-diaphragm-direction",
+    null,
+    null,
     "none-of-the-above"
    ],
    "tags": [
@@ -40429,6 +40431,39 @@ SINA.lectures["semio-gi-constipation"] = {
      }
     ]
    }
+  },
+  {
+   "q": "In a patient with constipation, what is the key step of the physical examination?",
+   "options": [
+    "Digital rectal examination",
+    "Auscultation of the abdomen",
+    "Examination of the peripheral lymph nodes",
+    "Palpation of the liver"
+   ],
+   "answer": 0,
+   "why": "The lecture calls the digital rectal examination a key part of evaluating constipation. It looks for faecal impaction, checks anal tone and can find a mass.",
+   "notes": [
+    "Faecal impaction, anal tone and masses are all found this way.",
+    "Part of the abdominal exam, but it does not assess the rectum or anal tone.",
+    "Useful when cancer is suspected, but not the key step for constipation.",
+    "The liver plays no direct part in constipation."
+   ],
+   "tags": [
+    "constipation - physical examination"
+   ],
+   "level": "recall",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-constipation/16.jpg",
+     "lec": "Constipation",
+     "n": 16
+    }
+   ],
+   "origin": {
+    "kind": "past",
+    "label": "Past exam"
+   },
+   "sec": "s2"
   }
  ],
  "cards": [
@@ -45198,6 +45233,43 @@ SINA.lectures["semio-gi-dysentery"] = {
      }
     ]
    }
+  },
+  {
+   "q": "What are the etiologies of dysenteric syndrome?",
+   "options": [
+    "Amoebiasis",
+    "Ulcerative colitis",
+    "Coeliac disease",
+    "Lymphoma"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "why": "The lecture lists colorectal cancer and polyps, IBD such as ulcerative colitis or colonic Crohn's disease, infectious proctitis including amoebic dysentery from Entamoeba histolytica, radiation colitis and ischaemic colitis.",
+   "notes": [
+    "Entamoeba histolytica causes amoebic dysentery.",
+    "Ulcerative colitis is an IBD that inflames the colon and rectum.",
+    "Coeliac disease causes chronic malabsorptive diarrhoea without blood.",
+    "Not on the lecture's list of causes of dysentery."
+   ],
+   "tags": [
+    "dysentery - etiologies"
+   ],
+   "level": "recall",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-dysentery/18.jpg",
+     "lec": "Dysentery",
+     "n": 18
+    }
+   ],
+   "origin": {
+    "kind": "past",
+    "label": "Past exam"
+   },
+   "sec": "s3"
   }
  ],
  "cards": [
@@ -57201,6 +57273,49 @@ SINA.lectures["semio-gi-diarrhoea"] = {
      }
     ]
    }
+  },
+  {
+   "q": "Regarding the definition and classification of diarrhoea, which statements are true?",
+   "options": [
+    "Diarrhoea is the passage of loose or watery stools, with a daily weight usually above 300 g",
+    "Acute diarrhoea lasts more than 3 months",
+    "Stool frequency must be above 6 a day to define diarrhoea",
+    "Chronic diarrhoea lasts more than 4 weeks"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "Diarrhoea is loose or watery stool with a weight above 300 g a day, more than 3 stools a day or water above 90% of stool weight. By duration it is acute under 2 weeks, prolonged from 2 to 4 weeks and chronic over 4 weeks.",
+   "notes": [
+    "Stool weight above 300 g a day is one of the criteria.",
+    "Acute diarrhoea lasts under 2 weeks.",
+    "The threshold is more than 3 stools a day.",
+    "Chronic means more than 4 weeks."
+   ],
+   "tags": [
+    "diarrhoea - definition",
+    "diarrhoea - duration"
+   ],
+   "level": "recall",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-diarrhoea/03.jpg",
+     "lec": "Diarrhoea",
+     "n": 3
+    },
+    {
+     "src": "files/slides/semio-gi-diarrhoea/04.jpg",
+     "lec": "Diarrhoea",
+     "n": 4
+    }
+   ],
+   "origin": {
+    "kind": "past",
+    "label": "Past exam"
+   },
+   "sec": "s1"
   }
  ],
  "cards": [
@@ -59135,6 +59250,48 @@ SINA.lectures["semio-gi-dysphagia"] = {
      }
     ]
    }
+  },
+  {
+   "q": "Which statements are true about dysphagia?",
+   "options": [
+    "Dysphagia is difficulty swallowing liquids, solids or both",
+    "Globus sensation corresponds to a true obstruction of the oesophageal lumen",
+    "Dysphagia is always a benign and trivial symptom in adults",
+    "Odynophagia is painful swallowing, often due to inflammation or infection"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "Dysphagia is difficulty or discomfort swallowing food or liquids from mouth to stomach, and odynophagia is pain on swallowing, often from inflammation or infection. Globus is a lump feeling with no true swallowing difficulty. In an adult, dysphagia is an alarm sign that always needs investigation, mainly upper GI endoscopy.",
+   "notes": [
+    "Food or liquids, from mouth to stomach.",
+    "Globus is the feeling of a lump in the throat without any true swallowing difficulty.",
+    "It is an alarm sign that always needs investigation, mainly by upper GI endoscopy, to exclude cancer.",
+    "Pain during swallowing, often from inflammation or infection."
+   ],
+   "tags": [
+    "dysphagia - definitions"
+   ],
+   "level": "recall",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-dysphagia/03.jpg",
+     "lec": "Dysphagia",
+     "n": 3
+    },
+    {
+     "src": "files/slides/semio-gi-dysphagia/05.jpg",
+     "lec": "Dysphagia",
+     "n": 5
+    }
+   ],
+   "origin": {
+    "kind": "past",
+    "label": "Past exam"
+   },
+   "sec": "s0"
   }
  ],
  "cards": [
@@ -64071,6 +64228,53 @@ SINA.lectures["semio-gi-bleeding"] = {
      }
     ]
    }
+  },
+  {
+   "q": "Regarding the clinical presentations of GI bleeding, which statements are true?",
+   "options": [
+    "Haemoptysis is a form of GI bleeding",
+    "Rectal bleeding with bright red blood necessarily comes from the stomach",
+    "Haematemesis is vomiting of red or coffee-ground blood",
+    "Melaena is the passage of black, tarry, foul-smelling stools"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Haematemesis is the vomiting of red or black blood, and coffee-ground vomit is that black, digested blood. Melaena is black, tarry, foul-smelling stool made of digested blood. Haemoptysis comes from the airways and is a differential diagnosis of haematemesis, not a GI bleed.",
+   "notes": [
+    "Haemoptysis is frothy blood coughed up from the airways. The lecture lists it as something to tell apart from haematemesis.",
+    "Fresh red blood through the anus is haematochezia. Blood from the stomach is usually digested on the way down and comes out black, as melaena.",
+    "Red or black blood, and coffee-ground vomit is the black, digested form.",
+    "Digested blood, usually from the upper GI tract."
+   ],
+   "tags": [
+    "GI bleeding - presentations"
+   ],
+   "level": "recall",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-bleeding/04.jpg",
+     "lec": "Gastrointestinal bleeding",
+     "n": 4
+    },
+    {
+     "src": "files/slides/semio-gi-bleeding/06.jpg",
+     "lec": "Gastrointestinal bleeding",
+     "n": 6
+    },
+    {
+     "src": "files/slides/semio-gi-bleeding/07.jpg",
+     "lec": "Gastrointestinal bleeding",
+     "n": 7
+    }
+   ],
+   "origin": {
+    "kind": "past",
+    "label": "Past exam"
+   },
+   "sec": "s1"
   }
  ],
  "cards": [

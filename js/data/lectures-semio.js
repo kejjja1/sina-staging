@@ -290,8 +290,12 @@ SINA.lectures["semio-resp-symptoms"] = {
     "2 weeks",
     "4 weeks"
    ],
-   "answer": 2,
-   "why": "Slide 7: a cough is chronic beyond 8 weeks; 3 to 8 weeks is subacute and under 3 weeks acute.",
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Slide 7: chronic cough = cough lasting > 8 weeks, so 8 weeks is the threshold and 12 weeks, being beyond it, is chronic too. Under 3 weeks is acute, 3 to 8 weeks subacute.",
    "slides": [
     {
      "src": "files/slides/semio-resp-symptoms/07.jpg",
@@ -301,13 +305,13 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "notes": [
     "3 weeks is the upper limit of acute cough.",
-    "12 weeks is chronic, but the threshold is 8 weeks.",
-    "",
+    "Beyond 8 weeks, so also a chronic cough.",
+    "The threshold: chronic cough lasts more than 8 weeks.",
     "2 weeks is an acute cough, under 3 weeks.",
     "4 weeks is a subacute cough, 3 to 8 weeks."
    ],
    "miss": [
-    "acute-vs-chronic-threshold",
+    null,
     "cough-duration-ladder",
     null,
     "cough-duration-ladder",
@@ -812,11 +816,16 @@ SINA.lectures["semio-resp-symptoms"] = {
      "src": "files/slides/semio-resp-symptoms/17.jpg",
      "lec": "Respiratory clinical symptoms",
      "n": 17
+    },
+    {
+     "src": "files/slides/semio-resp-symptoms/11.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 11
     }
    ],
    "notes": [
     "A post-viral cough follows a respiratory infection and lasts 3 to 8 weeks: subacute, and not extra-pulmonary.",
-    "",
+    "Not on the chronic dry cough list (slide 17), but the lecture links left heart failure to cough when lying flat or on exercise (slide 11), a cardiac cause outside the lung.",
     "",
     "",
     ""

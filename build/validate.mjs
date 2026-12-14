@@ -43,7 +43,12 @@ export function validate(lectures, knownPath) {
       const w = (/** @type {string} */ s) => at("card " + (i + 1) + ": " + s);
       if (!c || typeof c !== "object") return w("not a card object (" + JSON.stringify(c).slice(0, 60) + ")");
       if (!isStr(c.front) || !c.front.trim()) w("empty front");
-      if (!isStr(c.back)) w("no back");
+      if (c.type === "cloze") {
+        const ks = [...c.front.matchAll(/\{\{c(\d+)::/g)].map((m) => +m[1]);
+        if (!ks.length) w("cloze card without {{c1::...}}");
+        else if (c.k != null && !ks.includes(c.k)) w("cloze number " + c.k + " not in the text");
+      } else if (!isStr(c.back)) w("no back");
+      if (c.img != null && ![].concat(/** @type {any} */ (c.img)).every((x) => isStr(x) && fs.existsSync(x))) w("picture file missing");
     });
   }
   /** @type {string[]} */

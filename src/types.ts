@@ -29,8 +29,15 @@ export interface Card {
   id: string;
   type: string;
   front: string;
-  back: string;
+  /** not needed for cloze cards: the answer is the {{cN::...}} text */
+  back?: string;
   target?: string;
+  /** cloze number shown on this card (cloze cards) */
+  k?: number;
+  /** "why" list under the answer: a string, or [item, reason] pairs */
+  extra?: string | [string, string][];
+  /** slide picture(s) under the answer, paths under files/ */
+  img?: string | string[];
 }
 
 export interface Lecture {

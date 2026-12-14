@@ -73,3 +73,16 @@ console.log("core", mb(manifest.core.b));
 for (const [sid, p] of Object.entries(manifest.packs)) console.log("pack", sid.padEnd(12), mb(p.b));
 for (const [pid, l] of Object.entries(manifest.programs)) console.log("year", pid, mb(l.reduce((a, s) => a + (manifest.packs[s] ? manifest.packs[s].b : 0), 0)));
 if (hlLeft) console.log("highlights without a lecture:", hlLeft);
+
+/* 5. offline cache name follows the app files' content, so a release never needs a manual version bump
+      and an unchanged app keeps its cache */
+{
+  const swPath = path.join(ROOT, "sw.js"); let sw = fs.readFileSync(swPath, "utf8");
+  const core = JSON.parse(/const CORE = (\[[\s\S]*?\]);/.exec(sw)[1]).filter((u) => u !== "./");
+  const h = crypto.createHash("sha256");
+  core.forEach((u) => { const f = path.join(ROOT, u); if (fs.existsSync(f)) h.update(u).update(fs.readFileSync(f)); });
+  const name = "sina-" + h.digest("hex").slice(0, 10);
+  sw = sw.replace(/const CACHE = "[^"]*";/, 'const CACHE = "' + name + '";');
+  fs.writeFileSync(swPath, sw);
+  console.log("offline cache", name);
+}

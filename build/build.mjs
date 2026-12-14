@@ -74,6 +74,17 @@ for (const [sid, p] of Object.entries(manifest.packs)) console.log("pack", sid.p
 for (const [pid, l] of Object.entries(manifest.programs)) console.log("year", pid, mb(l.reduce((a, s) => a + (manifest.packs[s] ? manifest.packs[s].b : 0), 0)));
 if (hlLeft) console.log("highlights without a lecture:", hlLeft);
 
+/* 5a. cache-busting: every script URL carries a hash of its content, so browsers never mix old and new files */
+{
+  const fh = (f) => crypto.createHash("sha256").update(fs.readFileSync(path.join(ROOT, f))).digest("hex").slice(0, 8);
+  const bootPath = path.join(ROOT, "js/boot.js"); let boot = fs.readFileSync(bootPath, "utf8");
+  boot = boot.replace(/var APP = (\[[^\]]*\]);/, (m, list) => "var APP = " + JSON.stringify(JSON.parse(list).map((u) => u.split("?")[0] + "?v=" + fh(u.split("?")[0]))).replace(/,/g, ", ") + ";");
+  fs.writeFileSync(bootPath, boot);
+  const idxPath = path.join(ROOT, "index.html"); let idx = fs.readFileSync(idxPath, "utf8");
+  idx = idx.replace(/src="js\/(i18n|boot)\.js(\?v=[0-9a-f]+)?"/g, (m, n) => 'src="js/' + n + ".js?v=" + fh("js/" + n + ".js") + '"');
+  fs.writeFileSync(idxPath, idx);
+}
+
 /* 5. offline cache name follows the app files' content, so a release never needs a manual version bump
       and an unchanged app keeps its cache */
 {

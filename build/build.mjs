@@ -10,6 +10,8 @@ import path from "node:path";
 import vm from "node:vm";
 import crypto from "node:crypto";
 import { execFileSync } from "node:child_process";
+import { createRequire } from "node:module";
+const require = createRequire(import.meta.url);
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const ORDER = JSON.parse(fs.readFileSync(path.join(ROOT, "build/data-order.json"), "utf8"));
@@ -20,7 +22,10 @@ ctx.window = ctx; ctx.self = ctx;
 vm.createContext(ctx);
 vm.runInContext("var SINA = window.SINA = { lectures: {} };", ctx);
 for (const f of ORDER) vm.runInContext(fs.readFileSync(path.join(ROOT, f), "utf8"), ctx, { filename: f });
-const S = JSON.parse(JSON.stringify(ctx.SINA));   // plain data only (the build fails loudly if a data file ever adds a function)
+const S = JSON.parse(JSON.stringify(ctx.SINA));
+require("./prep.cjs")(S);   /* same preparation the app used to do on every visit */
+/* papers that took their questions from S.paperQs keep only one copy; js/boot.js points S.paperQs back at it (same array, as before) */
+(S.papers || []).forEach((p) => { if (S.paperQs && S.paperQs[p.id] && JSON.stringify(S.paperQs[p.id]) === JSON.stringify(p.questions)) { p._qs = 1; delete S.paperQs[p.id]; } });   // plain data only (the build fails loudly if a data file ever adds a function)
 for (const k of Object.keys(ctx.SINA)) if (JSON.stringify(ctx.SINA[k]) === undefined) throw new Error("data key " + k + " is not plain data");
 
 /* 2. split lectures (and their highlights) by subject */

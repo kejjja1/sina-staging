@@ -1,1 +1,1 @@
-# sina-staging
+# sina-med

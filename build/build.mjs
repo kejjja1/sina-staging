@@ -14,6 +14,12 @@ import { createRequire } from "node:module";
 const require = createRequire(import.meta.url);
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
+import { validate } from "./validate.mjs";
+import * as esbuild from "esbuild";
+
+/* 0. type check (src/*.ts and the build's own checker): any error stops the build */
+try { execFileSync(path.join(ROOT, "node_modules/.bin/tsc"), ["--noEmit", "-p", ROOT], { stdio: "inherit" }); }
+catch (e) { console.error("Type check failed: nothing was built."); process.exit(1); }
 const ORDER = JSON.parse(fs.readFileSync(path.join(ROOT, "build/data-order.json"), "utf8"));
 
 /* 1. run the data scripts in their original order, in a sandbox, exactly as the page used to */
@@ -27,6 +33,13 @@ require("./prep.cjs")(S);   /* same preparation the app used to do on every visi
 /* papers that took their questions from S.paperQs keep only one copy; js/boot.js points S.paperQs back at it (same array, as before) */
 (S.papers || []).forEach((p) => { if (S.paperQs && S.paperQs[p.id] && JSON.stringify(S.paperQs[p.id]) === JSON.stringify(p.questions)) { p._qs = 1; delete S.paperQs[p.id]; } });   // plain data only (the build fails loudly if a data file ever adds a function)
 for (const k of Object.keys(ctx.SINA)) if (JSON.stringify(ctx.SINA[k]) === undefined) throw new Error("data key " + k + " is not plain data");
+
+/* 1b. content check: broken questions or cards stop the build (see build/validate.mjs) */
+{
+  const { errors, notes } = validate(S.lectures, path.join(ROOT, "build/known-issues.json"));
+  Object.entries(notes).forEach(([k, n]) => console.log("note:", n, k));
+  if (errors.length) { console.error(errors.length + " content error(s), nothing was built:\n  " + errors.slice(0, 40).join("\n  ")); process.exit(1); }
+}
 
 /* 2. split lectures (and their highlights) by subject */
 const subjOf = {}; (S.subjects || []).forEach((s) => (subjOf[s.id] = s));
@@ -79,12 +92,17 @@ for (const [sid, p] of Object.entries(manifest.packs)) console.log("pack", sid.p
 for (const [pid, l] of Object.entries(manifest.programs)) console.log("year", pid, mb(l.reduce((a, s) => a + (manifest.packs[s] ? manifest.packs[s].b : 0), 0)));
 if (hlLeft) console.log("highlights without a lecture:", hlLeft);
 
-/* 5a. cache-busting: every script URL carries a hash of its content, so browsers never mix old and new files */
+/* 5a. the loader is written in TypeScript (src/boot.ts) and compiled here, with the app's script list.
+       Every script URL carries a hash of its content, so browsers never mix old and new files. */
 {
+  const APP = ["js/wardle.js", "js/stats.js", "js/smart-beta.js", "js/reason.js", "js/tour.js", "js/community.js", "js/friends.js", "js/labs.js", "js/app.js", "js/define.js", "js/vendor/gsap.min.js", "js/vendor/lenis.min.js", "js/motion.js"];
   const fh = (f) => crypto.createHash("sha256").update(fs.readFileSync(path.join(ROOT, f))).digest("hex").slice(0, 8);
-  const bootPath = path.join(ROOT, "js/boot.js"); let boot = fs.readFileSync(bootPath, "utf8");
-  boot = boot.replace(/var APP = (\[[^\]]*\]);/, (m, list) => "var APP = " + JSON.stringify(JSON.parse(list).map((u) => u.split("?")[0] + "?v=" + fh(u.split("?")[0]))).replace(/,/g, ", ") + ";");
-  fs.writeFileSync(bootPath, boot);
+  await esbuild.build({
+    entryPoints: [path.join(ROOT, "src/boot.ts")], outfile: path.join(ROOT, "js/boot.js"),
+    bundle: true, format: "iife", target: "es2017", minify: false, legalComments: "none", logLevel: "warning",
+    define: { __APP__: JSON.stringify(APP.map((u) => u + "?v=" + fh(u))) },
+    banner: { js: "/* Generated from src/boot.ts by build/build.mjs. Edit the TypeScript, not this file. */" }
+  });
   const idxPath = path.join(ROOT, "index.html"); let idx = fs.readFileSync(idxPath, "utf8");
   idx = idx.replace(/src="js\/(i18n|boot)\.js(\?v=[0-9a-f]+)?"/g, (m, n) => 'src="js/' + n + ".js?v=" + fh("js/" + n + ".js") + '"');
   fs.writeFileSync(idxPath, idx);

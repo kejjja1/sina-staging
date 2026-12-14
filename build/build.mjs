@@ -95,8 +95,13 @@ if (hlLeft) console.log("highlights without a lecture:", hlLeft);
 /* 5a. the loader is written in TypeScript (src/boot.ts) and compiled here, with the app's script list.
        Every script URL carries a hash of its content, so browsers never mix old and new files. */
 {
-  const APP = ["js/wardle.js", "js/stats.js", "js/smart-beta.js", "js/reason.js", "js/tour.js", "js/community.js", "js/friends.js", "js/labs.js", "js/app.js", "js/define.js", "js/vendor/gsap.min.js", "js/vendor/lenis.min.js", "js/motion.js"];
+  const APP = ["js/fsrs.js", "js/wardle.js", "js/stats.js", "js/smart-beta.js", "js/reason.js", "js/tour.js", "js/community.js", "js/friends.js", "js/labs.js", "js/app.js", "js/define.js", "js/vendor/gsap.min.js", "js/vendor/lenis.min.js", "js/motion.js"];
   const fh = (f) => crypto.createHash("sha256").update(fs.readFileSync(path.join(ROOT, f))).digest("hex").slice(0, 8);
+  /* other TypeScript modules: one browser script each */
+  for (const [src, out] of [["src/fsrs.ts", "js/fsrs.js"]]) {
+    await esbuild.build({ entryPoints: [path.join(ROOT, src)], outfile: path.join(ROOT, out), bundle: true, format: "iife", target: "es2017", legalComments: "none", logLevel: "warning",
+      banner: { js: "/* Generated from " + src + " by build/build.mjs. Edit the TypeScript, not this file. */" } });
+  }
   await esbuild.build({
     entryPoints: [path.join(ROOT, "src/boot.ts")], outfile: path.join(ROOT, "js/boot.js"),
     bundle: true, format: "iife", target: "es2017", minify: false, legalComments: "none", logLevel: "warning",

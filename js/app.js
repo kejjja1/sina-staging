@@ -675,21 +675,13 @@
     setView(html + "</div>", "USMLE prep");
   }
 
-  /* ---------- Anki-style flashcard scheduling, shared by AnKing and lecture flashcards ----------
-     entry = [due day, interval in days (0 = still learning), ease x100, lapses] */
-  function srsNext(e, g) {
-    var d = dayNo(), ivl = e ? e[1] : 0, ease = e ? e[2] : 250, lap = e ? e[3] : 0, n;
-    if (g === 1) { if (ivl > 0) { lap++; ease = Math.max(130, ease - 20); } return [d, 0, ease, lap]; }
-    if (ivl < 1) { if (g === 2) return [d, 0, ease, lap]; n = g === 4 ? 4 : 1; }
-    else if (g === 2) { n = Math.max(ivl + 1, Math.round(ivl * 1.2)); ease = Math.max(130, ease - 15); }
-    else if (g === 3) n = Math.max(ivl + 1, Math.round(ivl * ease / 100));
-    else { n = Math.max(ivl + 2, Math.round(ivl * ease / 100 * 1.3)); ease += 15; }
-    n = Math.min(n, 3650); return [d + n, n, ease, lap];
-  }
-  function srsFmt(n) { return !n ? "<10m" : n < 30 ? n + "d" : n < 365 ? Math.round(n / 30) + "mo" : Math.round(n / 36.5) / 10 + "y"; }
+  /* ---------- flashcard scheduling (FSRS, js/fsrs.js from src/fsrs.ts), shared by AnKing, lecture flashcards and misconception reviews ----------
+     entry = [due day, interval in days (0 = still learning), 250, lapses, fsrs state]; entries saved before FSRS are converted on their next review */
+  function srsNext(e, g) { return window.SinaFSRS.next(e, g, Date.now()); }
   function rateHTML(e) {
+    var pv = window.SinaFSRS.preview(e, Date.now());   /* the real time each button gives, like Anki: <1m, <6m, <10m, 8d */
     return '<div class="fc-rate" role="group" aria-label="How well did you know it?">' + [[1, "Again", "r1"], [2, "Hard", "r2"], [3, "Good", "r3"], [4, "Easy", "r4"]].map(function (b) {
-      return '<button type="button" class="btn ' + b[2] + '" data-g="' + b[0] + '"><span>' + b[1] + "</span><small>" + srsFmt(srsNext(e, b[0])[1]) + "</small></button>";
+      return '<button type="button" class="btn ' + b[2] + '" data-g="' + b[0] + '"><span>' + b[1] + "</span><small>" + window.SinaFSRS.label(pv[b[0] - 1]) + "</small></button>";
     }).join("") + "</div>";
   }
   function akLog(k) { var l = store.get("sina:aklog", {}), d = dayNo(); l[d] = l[d] || [0, 0]; l[d][k]++; var ks = Object.keys(l); if (ks.length > 400) ks.sort().slice(0, ks.length - 400).forEach(function (x) { delete l[x]; }); store.set("sina:aklog", l); }
@@ -737,6 +729,7 @@
   });
   function fcKeys(el, shown, flip, rate) {
     FCK = { el: el, key: function (e) {
+      if ((e.key === "f" || e.key === "F") && document.getElementById("fcfs")) { e.preventDefault(); document.getElementById("fcfs").click(); return; }
       if ((e.key === " " || e.key === "Enter") && !shown()) { if (e.target.closest && e.target.closest("button, a")) return; e.preventDefault(); flip(); }
       else if (shown() && /^[1-4]$/.test(e.key)) { e.preventDefault(); rate(+e.key); }
     } };
@@ -2415,8 +2408,46 @@
     render();
   }
 
+  /* ---------- AnKing-style card faces ----------
+     A card can be { type: "text", front, back } (as before) or carry AnKing fields:
+       type "cloze": front holds {{c1::...}} blanks and k says which number this card asks; the answer shows them filled
+       extra: one line, or a list of [item, reason] shown as "item : reason" under a thin line
+       img: a picture (or list) shown on the answer side
+     Text keeps <b>, <i>, <br>, <sub>, <sup>; everything else is escaped. */
+  function richText(s) {
+    return esc(s).replace(/&lt;(\/?)(b|i|br|sub|sup)\s*\/?&gt;/g, "<$1$2>");
+  }
+  function clozeHTML(t, k, open) {
+    return richText(t).replace(/\{\{c(\d+)::(.*?)(?:::(.*?))?\}\}/g, function (_, n, ans, hint) {
+      if (+n !== k) return ans;
+      return open ? '<span class="cl">' + ans + "</span>" : '<span class="cl">[' + (hint || "...") + "]</span>";
+    });
+  }
+  function extraHTML(x) {
+    if (!x) return "";
+    return '<div class="ak-x">' + (Array.isArray(x) ? "<ul>" + x.map(function (p) { return "<li>" + richText(p[0]) + " : " + richText(p[1]) + "</li>"; }).join("") + "</ul>" : "<p>" + richText(x) + "</p>") + "</div>";
+  }
+  function cardImgs(c) {
+    return [].concat(c.img || []).map(function (src) { return '<img class="ak-img" src="' + esc(src) + '" alt="" loading="lazy">'; }).join("");
+  }
+  function isAnki(c) { return c.type === "cloze" || !!c.extra || !!c.img; }
+  /* full-screen study: the browser's own full screen where allowed (not iPhone Safari), and a focus layout everywhere */
+  function fcFull(on) {
+    document.body.classList.toggle("fc-full", on);
+    try {
+      if (on && document.fullscreenEnabled && !document.fullscreenElement) document.documentElement.requestFullscreen().catch(function () {});
+      if (!on && document.fullscreenElement) document.exitFullscreen().catch(function () {});
+    } catch (e) {}
+  }
+  document.addEventListener("fullscreenchange", function () { if (!document.fullscreenElement) document.body.classList.remove("fc-full"); });
+  window.addEventListener("hashchange", function () { if (document.body.classList.contains("fc-full")) fcFull(false); });
+  var FS_IN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
+  var FS_OUT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>';
+  function fsBtn() { var on = document.body.classList.contains("fc-full"); return '<button type="button" class="btn fc-fs" id="fcfs" aria-pressed="' + on + '" aria-label="' + (on ? "Exit full screen" : "Full screen") + '" title="' + (on ? "Exit full screen (F)" : "Full screen (F)") + '">' + (on ? FS_OUT : FS_IN) + "</button>"; }
+
   /* lecture flashcards, scheduled like Anki (sina:fcsrs, key "lectureId|cardId") */
   function cardsPanel(p, lec) {
+    p.classList.add("fc-panel");
     var filter = "all", cram = false, queue = [], shown = false, done = 0, LK = lec.id + "|";
     var kinds = lec.cards.some(function (x) { return x.type === "image"; }) ? [["all", "All"], ["text", "Text"], ["image", "Pictures"]] : [];
     function pool() { return lec.cards.filter(function (c) { return filter === "all" || c.type === filter; }); }
@@ -2430,9 +2461,13 @@
       queue.forEach(function (c) { var e = sr[LK + c.id]; if (!e) nN++; else if (!e[1]) nL++; else nR++; });
       var learned = L.filter(function (c) { var e = sr[LK + c.id]; return e && e[1] > 0; }).length;
       var tools = '<div class="deck-tools"><div class="chips" role="group" aria-label="Card type">' + kinds.map(function (f) { return '<button data-f="' + f[0] + '" aria-pressed="' + (f[0] === filter) + '">' + f[1] + "</button>"; }).join("") +
-        '</div><span class="progress-line">' + (queue.length ? nN + " new · " + nL + " learning · " + nR + " to review" : learned + " of " + L.length + " cards learned") + "</span></div>";
-      function wireChips() { p.querySelectorAll(".chips button").forEach(function (b) { b.onclick = function () { filter = b.dataset.f; shown = false; build(); render(); }; }); }
+        '</div><span class="progress-line">' + (queue.length ? nN + " new · " + nL + " learning · " + nR + " to review" : learned + " of " + L.length + " cards learned") + "</span>" + (queue.length ? fsBtn() : "") + "</div>";
+      function wireChips() {
+        p.querySelectorAll(".chips button").forEach(function (b) { b.onclick = function () { filter = b.dataset.f; shown = false; build(); render(); }; });
+        var fs = p.querySelector("#fcfs"); if (fs) fs.onclick = function () { fcFull(!document.body.classList.contains("fc-full")); render(); };
+      }
       if (!queue.length) {
+        if (document.body.classList.contains("fc-full")) fcFull(false);
         var nd = null; L.forEach(function (c) { var e = sr[LK + c.id]; if (e && (nd === null || e[0] < nd)) nd = e[0]; });
         var dd = nd === null ? null : nd - d;
         p.innerHTML = tools + '<div class="fc-donebox"><p><strong>' + (done ? "Done for now." : "All caught up on this lecture.") + "</strong> " +
@@ -2451,10 +2486,15 @@
           ? '<div class="diagram-box">' + figureSVG(lec.visual.figure, { mode: "quiz", target: c.target, uid: "fc" }) + "</div>"
           : '<div class="diagram-box">' + orbitSVG({ mode: "quiz", target: c.target, uid: "fc" }) + "</div>";
       }
-      var front = '<div class="kind">' + (c.type === "image" ? "Picture card" : "Text card") + (e ? "" : ' <span class="ak-newtag">New</span>') + '</div><div class="front">' + esc(c.type === "image" && lec.visual && lec.visual.figure ? figQText({ q: c.front, target: c.target }, lec.visual.figure) : c.front) + "</div>" + pic;
+      var anki = isAnki(c);
+      var front = '<div class="kind">' + (c.type === "image" ? "Picture card" : c.type === "cloze" ? "Fill in the blank" : "Text card") + (e ? "" : ' <span class="ak-newtag">New</span>') + '</div><div class="front">' +
+        (c.type === "cloze" ? clozeHTML(c.front, c.k || 1, false) : anki ? richText(c.front) : esc(c.type === "image" && lec.visual && lec.visual.figure ? figQText({ q: c.front, target: c.target }, lec.visual.figure) : c.front)) + "</div>" + pic;
+      var backHTML = c.type === "cloze"
+        ? '<div class="front">' + clozeHTML(c.front, c.k || 1, true) + "</div>" + extraHTML(c.extra) + cardImgs(c)
+        : '<div class="front small">' + (anki ? richText(c.front) : esc(c.front)) + '</div><div class="back"><p>' + (anki ? richText(c.back) : esc(c.back)) + "</p></div>" + extraHTML(c.extra) + cardImgs(c);
       p.innerHTML = tools +
-        '<div class="fc-stage"><div class="fcard flip3d' + (shown ? " flipped" : "") + '" aria-live="polite"><div class="fc-face fc-front">' + front + '<p class="fc-tap">Tap to flip</p></div>' +
-        '<div class="fc-face fc-back"><div class="kind">Answer</div><div class="front small">' + esc(c.front) + '</div><div class="back"><p>' + esc(c.back) + "</p></div></div></div></div>" +
+        '<div class="fc-stage"><div class="fcard flip3d' + (anki ? " anki" : "") + (shown ? " flipped" : "") + '" aria-live="polite"><div class="fc-face fc-front">' + front + '<p class="fc-tap">Tap to flip</p></div>' +
+        '<div class="fc-face fc-back"><div class="kind">Answer</div>' + backHTML + "</div></div></div>" +
         '<div class="fc-actions" id="fcact"></div><p class="fc-swipe">Tap the card to flip it. Then swipe right for Good, left for Again.</p>' +
         '<div class="row" style="margin-top:1rem"><button class="btn" id="shuf">Shuffle</button><button class="btn" id="rst">Reset progress</button></div>';
       centerTarget(p); wireChips();

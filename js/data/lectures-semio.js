@@ -235,7 +235,17 @@ SINA.lectures["semio-resp-symptoms"] = {
       "tags": [
        "cough - duration - acute"
       ],
-      "level": "recall"
+      "level": "recall",
+      "refs": [
+       {
+        "t": "CHEST guideline: classification of cough in adults",
+        "u": "https://pubmed.ncbi.nlm.nih.gov/29080708/"
+       },
+       {
+        "t": "CMAJ: postinfectious cough is a subacute cough",
+        "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10861265/"
+       }
+      ]
      }
     ],
     "4": [
@@ -259,7 +269,17 @@ SINA.lectures["semio-resp-symptoms"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "refs": [
+    {
+     "t": "CHEST guideline: classification of cough in adults",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/29080708/"
+    },
+    {
+     "t": "CMAJ: postinfectious cough is a subacute cough",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10861265/"
+    }
+   ]
   },
   {
    "q": "You can conclude to the existence of a chronic cough when the patient has been coughing for the last:",
@@ -343,7 +363,17 @@ SINA.lectures["semio-resp-symptoms"] = {
       "tags": [
        "cough - duration - chronic threshold"
       ],
-      "level": "recall"
+      "level": "recall",
+      "refs": [
+       {
+        "t": "CHEST guideline: classification of cough in adults",
+        "u": "https://pubmed.ncbi.nlm.nih.gov/29080708/"
+       },
+       {
+        "t": "CMAJ: postinfectious cough is a subacute cough",
+        "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10861265/"
+       }
+      ]
      }
     ],
     "4": [
@@ -364,10 +394,30 @@ SINA.lectures["semio-resp-symptoms"] = {
       "tags": [
        "cough - duration - subacute"
       ],
-      "level": "recall"
+      "level": "recall",
+      "refs": [
+       {
+        "t": "CHEST guideline: classification of cough in adults",
+        "u": "https://pubmed.ncbi.nlm.nih.gov/29080708/"
+       },
+       {
+        "t": "CMAJ: postinfectious cough is a subacute cough",
+        "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10861265/"
+       }
+      ]
      }
     ]
-   }
+   },
+   "refs": [
+    {
+     "t": "CHEST guideline: classification of cough in adults",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/29080708/"
+    },
+    {
+     "t": "CMAJ: postinfectious cough is a subacute cough",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10861265/"
+    }
+   ]
   },
   {
    "q": "Indicate the most common causes of acute cough:",
@@ -680,7 +730,17 @@ SINA.lectures["semio-resp-symptoms"] = {
     "paper": "semio-midterm-2022",
     "label": "Past exam 2022"
    },
-   "followUps": {}
+   "followUps": {},
+   "refs": [
+    {
+     "t": "CDC NIOSH: epidemiology of work-related asthma",
+     "u": "https://www.cdc.gov/niosh/topics/asthma/epidemiology-and-pathophysiology.html"
+    },
+    {
+     "t": "Torén and Blanc: occupational share of adult-onset asthma",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2642762/"
+    }
+   ]
   },
   {
    "q": "Indicate the most likely respiratory diseases diagnosed in a teenager:",
@@ -5559,7 +5619,13 @@ SINA.lectures["semio-resp-symptoms"] = {
     "paper": "semio-cr-jan-2023",
     "label": "Past exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "refs": [
+    {
+     "t": "AMBOSS: signs of increased work of breathing",
+     "u": "https://amboss.com/us/snippet/Signs_of_increased_work_of_breathing"
+    }
+   ]
   },
   {
    "q": "Dyspnea (shortness of breath) is a common feature of:",
@@ -8091,10 +8157,12 @@ SINA.lectures["semio-resp-exam"] = {
    ],
    "answers": [
     0,
-    2
+    1,
+    2,
+    3
    ],
    "multi": true,
-   "why": "The lecture slides do not cover the diaphragm here; they say only that the tripod position optimises the accessory muscles, especially pectoralis major. In standard physiology, leaning forward pushes the abdominal contents up against a diaphragm flattened by hyperinflation, which restores its dome and improves its function.",
+   "why": "The exam key counts all four. Leaning forward pushes the abdominal contents up against a diaphragm flattened by hyperinflation, which restores its dome. A domed diaphragm contracts better and can move further down with each breath, so the chest cavity gains more volume on inspiration. The slides themselves only say the position optimises the accessory muscles, especially pectoralis major.",
    "slides": [
     {
      "src": "files/slides/semio-resp-exam/13.jpg",
@@ -8103,17 +8171,17 @@ SINA.lectures["semio-resp-exam"] = {
     }
    ],
    "notes": [
-    "",
-    "The gain is in muscle efficiency, not in chest volume: the flattened diaphragm is pushed back into a dome.",
-    "",
-    "Leaning forward pushes the abdominal contents up against the diaphragm; it does not move it down.",
-    "Two statements are true: the position restores the dome of the diaphragm and so improves its function."
+    "The flattened diaphragm is pushed back into its dome.",
+    "With a better diaphragm and fixed shoulders, each breath expands the chest more.",
+    "A domed muscle is at a better length to contract, so it pulls harder.",
+    "Once its dome is restored, the diaphragm has room to descend further on inspiration.",
+    "All four statements are true."
    ],
    "miss": [
     null,
-    "tripod-chest-volume",
     null,
-    "tripod-diaphragm-direction",
+    null,
+    null,
     "none-of-the-above"
    ],
    "tags": [
@@ -8125,7 +8193,21 @@ SINA.lectures["semio-resp-exam"] = {
     "kind": "past",
     "paper": "semio-midterm-2022",
     "label": "Past exam 2022"
-   }
+   },
+   "refs": [
+    {
+     "t": "Wikipedia: Tripod position",
+     "u": "https://en.wikipedia.org/wiki/Tripod_position"
+    },
+    {
+     "t": "Healthline: tripod position in COPD",
+     "u": "https://www.healthline.com/health/copd/tripod-position-copd"
+    },
+    {
+     "t": "Cleveland Clinic: tripod position",
+     "u": "https://my.clevelandclinic.org/health/treatments/tripod-position"
+    }
+   ]
   },
   {
    "q": "Indicate the clinical signs of severe dyspnoea:",
@@ -8193,6 +8275,10 @@ SINA.lectures["semio-resp-exam"] = {
     {
      "t": "MSD Manual Professional: Dyspnea",
      "u": "https://www.msdmanuals.com/professional/pulmonary-disorders/symptoms-of-pulmonary-disorders/dyspnea"
+    },
+    {
+     "t": "AMBOSS: signs of increased work of breathing",
+     "u": "https://amboss.com/us/snippet/Signs_of_increased_work_of_breathing"
     }
    ]
   },
@@ -15845,7 +15931,17 @@ SINA.lectures["semio-resp-syndromes"] = {
     "kind": "past",
     "paper": "semio-final-2025",
     "label": "Past exam 2025"
-   }
+   },
+   "refs": [
+    {
+     "t": "StatPearls: Thoracentesis",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK441866/"
+    },
+    {
+     "t": "MSD Manual: Thoracentesis",
+     "u": "https://www.merckmanuals.com/professional/pulmonary-disorders/diagnostic-and-therapeutic-pulmonary-procedures/thoracentesis"
+    }
+   ]
   },
   {
    "q": "Physical signs of air effusion syndrome are:",
@@ -16139,7 +16235,17 @@ SINA.lectures["semio-resp-syndromes"] = {
     "start": 0,
     "end": 247,
     "caption": "Checking that the chest X-ray was taken in full inspiration."
-   }
+   },
+   "refs": [
+    {
+     "t": "Radiology Masterclass: chest X-ray anatomy, diaphragm",
+     "u": "https://www.radiologymasterclass.co.uk/tutorials/chest/chest_home_anatomy/chest_anatomy_page7"
+    },
+    {
+     "t": "RCEM Learning: lung fields, diaphragm and bones",
+     "u": "https://www.rcemlearning.co.uk/modules/chest-and-abdominal-radiographs/lessons/systematic-interpretation-of-the-chest-xray/topic/lung-fields-diaphragm-and-bones/"
+    }
+   ]
   },
   {
    "q": "Indicate the correct propositions regarding the frontal view of a Chest X-ray with acceptable quality and abnormal lung image:",
@@ -16181,7 +16287,17 @@ SINA.lectures["semio-resp-syndromes"] = {
     "kind": "past",
     "paper": "semio-resp-retake",
     "label": "Past exam 2023"
-   }
+   },
+   "refs": [
+    {
+     "t": "Radiology Masterclass: chest X-ray anatomy, diaphragm",
+     "u": "https://www.radiologymasterclass.co.uk/tutorials/chest/chest_home_anatomy/chest_anatomy_page7"
+    },
+    {
+     "t": "RCEM Learning: lung fields, diaphragm and bones",
+     "u": "https://www.rcemlearning.co.uk/modules/chest-and-abdominal-radiographs/lessons/systematic-interpretation-of-the-chest-xray/topic/lung-fields-diaphragm-and-bones/"
+    }
+   ]
   },
   {
    "q": "Indicate the clinical symptoms or radiological characteristics which can be found in patients with either asthma OR chronic obstructive pulmonary disease (COPD) OR pulmonary fibrosis:",
@@ -16224,7 +16340,17 @@ SINA.lectures["semio-resp-syndromes"] = {
     "kind": "past",
     "paper": "semio-cr-jan-2023",
     "label": "Past exam 2023"
-   }
+   },
+   "refs": [
+    {
+     "t": "European Respiratory Review: cough in IPF",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9487209/"
+    },
+    {
+     "t": "CDC NIOSH: work-related asthma symptoms",
+     "u": "https://www.cdc.gov/niosh/topics/asthma/epidemiology-and-pathophysiology.html"
+    }
+   ]
   },
   {
    "q": "Indicate the clinical symptoms or radiological characteristics which can only be found in patients with chronic obstructive pulmonary disease (COPD) and not in patients with pulmonary fibrosis:",
@@ -16265,7 +16391,13 @@ SINA.lectures["semio-resp-syndromes"] = {
     "kind": "past",
     "paper": "semio-cr-jan-2023",
     "label": "Past exam 2023"
-   }
+   },
+   "refs": [
+    {
+     "t": "European Respiratory Review: cough in IPF",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9487209/"
+    }
+   ]
   },
   {
    "q": "Indicate the clinical symptoms or radiological characteristics which can be found in patients with chronic obstructive pulmonary disease (COPD):",
@@ -16361,7 +16493,13 @@ SINA.lectures["semio-resp-syndromes"] = {
     "kind": "past",
     "paper": "semio-resp-retake",
     "label": "Past exam 2023"
-   }
+   },
+   "refs": [
+    {
+     "t": "European Respiratory Review: cough in IPF",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9487209/"
+    }
+   ]
   },
   {
    "q": "Phrenic nerve involvement in a mediastinal syndrome gives:",
@@ -17972,7 +18110,21 @@ SINA.lectures["semio-cv-intro"] = {
     "start": 0,
     "end": 31,
     "caption": "Osler nodes on the fingers, a classic sign of infective endocarditis."
-   }
+   },
+   "refs": [
+    {
+     "t": "StatPearls: Osler nodes and Janeway lesions",
+     "u": "https://ncbi.nlm.nih.gov/books/NBK557621"
+    },
+    {
+     "t": "StatPearls: Xanthelasma palpebrarum",
+     "u": "https://www.statpearls.com/articlelibrary/viewarticle/32797"
+    },
+    {
+     "t": "StatPearls: Jugular venous pressure",
+     "u": "https://www.statpearls.com/point-of-care/23825"
+    }
+   ]
   },
   {
    "q": "Indicate the clinical signs that must be sought in a patient at risk for cardiovascular diseases:",
@@ -18035,6 +18187,20 @@ SINA.lectures["semio-cv-intro"] = {
      "src": "files/slides/semio-cv-intro/16.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 17
+    }
+   ],
+   "refs": [
+    {
+     "t": "StatPearls: Osler nodes and Janeway lesions",
+     "u": "https://ncbi.nlm.nih.gov/books/NBK557621"
+    },
+    {
+     "t": "StatPearls: Xanthelasma palpebrarum",
+     "u": "https://www.statpearls.com/articlelibrary/viewarticle/32797"
+    },
+    {
+     "t": "StatPearls: Jugular venous pressure",
+     "u": "https://www.statpearls.com/point-of-care/23825"
     }
    ]
   },
@@ -19881,10 +20047,10 @@ SINA.lectures["semio-cv-lhf"] = {
     }
    ],
    "clip": {
-    "url": "https://www.youtube.com/watch?v=Q0QzIGPnhAE",
-    "start": 0,
-    "end": 29,
-    "caption": "Why left heart failure causes crackles in the lungs."
+    "url": "https://www.youtube.com/watch?v=oRDOUv6dEpE",
+    "start": 148,
+    "end": 182,
+    "caption": "How left heart failure backs blood up into the lungs and causes pulmonary oedema (Osmosis)."
    }
   },
   {
@@ -20064,6 +20230,10 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "t": "Wikipedia: Pulmonary edema",
      "u": "https://en.wikipedia.org/wiki/Pulmonary_edema"
+    },
+    {
+     "t": "Diagnosis and treatment of HFpEF: hypertension in 60 to 80%",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6952725/"
     }
    ],
    "followUps": {
@@ -20783,7 +20953,7 @@ SINA.lectures["semio-cv-lhf"] = {
    }
   },
   {
-   "q": "A normal left ventricle has an EDV of 135 mL and an ESV of 65 mL. Indicate the correct statements about the compensation shown in the lecture:",
+   "q": "A normal left ventricle has an EDV of 135 mL and an ESV of 65 mL. In the lecture's compensation example, the EDV can rise to 175 mL and the ESV can fall to 25 mL. Indicate the correct statements:",
    "options": [
     "Frank-Starling alone raises the EDV to 175 mL, for a stroke volume of 110 mL",
     "Frank-Starling alone lowers the ESV to 25 mL, for a stroke volume of 110 mL",
@@ -33765,7 +33935,17 @@ SINA.lectures["semio-gi-jaundice"] = {
       "level": "understanding"
      }
     ]
-   }
+   },
+   "refs": [
+    {
+     "t": "StatPearls: Jaundice",
+     "u": "https://ncbi.nlm.nih.gov/books/NBK544252/"
+    },
+    {
+     "t": "MSD Manual: Jaundice",
+     "u": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/jaundice"
+    }
+   ]
   },
   {
    "q": "Jaundice is the clinical sign of:",
@@ -40429,6 +40609,49 @@ SINA.lectures["semio-gi-constipation"] = {
      }
     ]
    }
+  },
+  {
+   "q": "In a patient with constipation, what is the key step of the physical examination?",
+   "options": [
+    "Digital rectal examination",
+    "Auscultation of the abdomen",
+    "Examination of the peripheral lymph nodes",
+    "Palpation of the liver"
+   ],
+   "answer": 0,
+   "why": "The lecture calls the digital rectal examination a key part of evaluating constipation. It looks for faecal impaction, checks anal tone and can find a mass.",
+   "notes": [
+    "Faecal impaction, anal tone and masses are all found this way.",
+    "Part of the abdominal exam, but it does not assess the rectum or anal tone.",
+    "Useful when cancer is suspected, but not the key step for constipation.",
+    "The liver plays no direct part in constipation."
+   ],
+   "tags": [
+    "constipation - physical examination"
+   ],
+   "level": "recall",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-constipation/16.jpg",
+     "lec": "Constipation",
+     "n": 16
+    }
+   ],
+   "origin": {
+    "kind": "past",
+    "label": "Past exam"
+   },
+   "sec": "s2",
+   "refs": [
+    {
+     "t": "MSD Manual: Constipation",
+     "u": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/symptoms-of-gi-disorders/constipation"
+    },
+    {
+     "t": "AGA guideline on constipation: rectal examination",
+     "u": "https://guidelinecentral.com/guideline/7817"
+    }
+   ]
   }
  ],
  "cards": [
@@ -45198,6 +45421,53 @@ SINA.lectures["semio-gi-dysentery"] = {
      }
     ]
    }
+  },
+  {
+   "q": "What are the etiologies of dysenteric syndrome?",
+   "options": [
+    "Amoebiasis",
+    "Ulcerative colitis",
+    "Coeliac disease",
+    "Lymphoma"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "why": "The lecture lists colorectal cancer and polyps, IBD such as ulcerative colitis or colonic Crohn's disease, infectious proctitis including amoebic dysentery from Entamoeba histolytica, radiation colitis and ischaemic colitis.",
+   "notes": [
+    "Entamoeba histolytica causes amoebic dysentery.",
+    "Ulcerative colitis is an IBD that inflames the colon and rectum.",
+    "Coeliac disease causes chronic malabsorptive diarrhoea without blood.",
+    "Not on the lecture's list of causes of dysentery."
+   ],
+   "tags": [
+    "dysentery - etiologies"
+   ],
+   "level": "recall",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-dysentery/18.jpg",
+     "lec": "Dysentery",
+     "n": 18
+    }
+   ],
+   "origin": {
+    "kind": "past",
+    "label": "Past exam"
+   },
+   "sec": "s3",
+   "refs": [
+    {
+     "t": "StatPearls: Amebiasis",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK519535/"
+    },
+    {
+     "t": "StatPearls: Amebic colitis",
+     "u": "https://www.statpearls.com/ArticleLibrary/viewarticle/17434"
+    }
+   ]
   }
  ],
  "cards": [
@@ -50196,7 +50466,17 @@ SINA.lectures["semio-endo-thyroid"] = {
     "kind": "past",
     "paper": "semio-midterm-2022",
     "label": "Past exam 2022"
-   }
+   },
+   "refs": [
+    {
+     "t": "Management of thyroid nodules in adults: risk factors table",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2877029/"
+    },
+    {
+     "t": "AAFP: Thyroid nodules",
+     "u": "https://www.aafp.org/pubs/afp/issues/2003/0201/p559.html"
+    }
+   ]
   },
   {
    "slides": [
@@ -50243,7 +50523,17 @@ SINA.lectures["semio-endo-thyroid"] = {
     "kind": "past",
     "paper": "semio-midterm-2022",
     "label": "Past exam 2022"
-   }
+   },
+   "refs": [
+    {
+     "t": "Radiopaedia: ACR TI-RADS",
+     "u": "https://radiopaedia.org/articles/acr-thyroid-imaging-reporting-and-data-system-acr-ti-rads"
+    },
+    {
+     "t": "ACR TI-RADS atlas",
+     "u": "https://ACR.org/-/media/ACR/Files/RADS/TI-RADS/ACR-TI-RADS-Atlas.pdf"
+    }
+   ]
   },
   {
    "slides": [
@@ -57201,6 +57491,59 @@ SINA.lectures["semio-gi-diarrhoea"] = {
      }
     ]
    }
+  },
+  {
+   "q": "Regarding the definition and classification of diarrhoea, which statements are true?",
+   "options": [
+    "Diarrhoea is the passage of loose or watery stools, with a daily weight usually above 300 g",
+    "Acute diarrhoea lasts more than 3 months",
+    "Stool frequency must be above 6 a day to define diarrhoea",
+    "Chronic diarrhoea lasts more than 4 weeks"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "Diarrhoea is loose or watery stool with a weight above 300 g a day, more than 3 stools a day or water above 90% of stool weight. By duration it is acute under 2 weeks, prolonged from 2 to 4 weeks and chronic over 4 weeks.",
+   "notes": [
+    "Stool weight above 300 g a day is one of the criteria.",
+    "Acute diarrhoea lasts under 2 weeks.",
+    "The threshold is more than 3 stools a day.",
+    "Chronic means more than 4 weeks."
+   ],
+   "tags": [
+    "diarrhoea - definition",
+    "diarrhoea - duration"
+   ],
+   "level": "recall",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-diarrhoea/03.jpg",
+     "lec": "Diarrhoea",
+     "n": 3
+    },
+    {
+     "src": "files/slides/semio-gi-diarrhoea/04.jpg",
+     "lec": "Diarrhoea",
+     "n": 4
+    }
+   ],
+   "origin": {
+    "kind": "past",
+    "label": "Past exam"
+   },
+   "sec": "s1",
+   "refs": [
+    {
+     "t": "NIDDK: definition and facts for diarrhoea",
+     "u": "https://www.niddk.nih.gov/health-information/digestive-diseases/diarrhea/definition-facts"
+    },
+    {
+     "t": "Mayo Clinic: diarrhoea",
+     "u": "https://www.mayoclinic.org/health/diarrhea/MY00149"
+    }
+   ]
   }
  ],
  "cards": [
@@ -59135,6 +59478,58 @@ SINA.lectures["semio-gi-dysphagia"] = {
      }
     ]
    }
+  },
+  {
+   "q": "Which statements are true about dysphagia?",
+   "options": [
+    "Dysphagia is difficulty swallowing liquids, solids or both",
+    "Globus sensation corresponds to a true obstruction of the oesophageal lumen",
+    "Dysphagia is always a benign and trivial symptom in adults",
+    "Odynophagia is painful swallowing, often due to inflammation or infection"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "Dysphagia is difficulty or discomfort swallowing food or liquids from mouth to stomach, and odynophagia is pain on swallowing, often from inflammation or infection. Globus is a lump feeling with no true swallowing difficulty. In an adult, dysphagia is an alarm sign that always needs investigation, mainly upper GI endoscopy.",
+   "notes": [
+    "Food or liquids, from mouth to stomach.",
+    "Globus is the feeling of a lump in the throat without any true swallowing difficulty.",
+    "It is an alarm sign that always needs investigation, mainly by upper GI endoscopy, to exclude cancer.",
+    "Pain during swallowing, often from inflammation or infection."
+   ],
+   "tags": [
+    "dysphagia - definitions"
+   ],
+   "level": "recall",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-dysphagia/03.jpg",
+     "lec": "Dysphagia",
+     "n": 3
+    },
+    {
+     "src": "files/slides/semio-gi-dysphagia/05.jpg",
+     "lec": "Dysphagia",
+     "n": 5
+    }
+   ],
+   "origin": {
+    "kind": "past",
+    "label": "Past exam"
+   },
+   "sec": "s0",
+   "refs": [
+    {
+     "t": "MSD Manual: Dysphagia",
+     "u": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/esophageal-and-swallowing-disorders/dysphagia"
+    },
+    {
+     "t": "StatPearls: Dysphagia",
+     "u": "https://www.statpearls.com/articlelibrary/viewarticle/20803/"
+    }
+   ]
   }
  ],
  "cards": [
@@ -64071,6 +64466,63 @@ SINA.lectures["semio-gi-bleeding"] = {
      }
     ]
    }
+  },
+  {
+   "q": "Regarding the clinical presentations of GI bleeding, which statements are true?",
+   "options": [
+    "Haemoptysis is a form of GI bleeding",
+    "Rectal bleeding with bright red blood necessarily comes from the stomach",
+    "Haematemesis is vomiting of red or coffee-ground blood",
+    "Melaena is the passage of black, tarry, foul-smelling stools"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Haematemesis is the vomiting of red or black blood, and coffee-ground vomit is that black, digested blood. Melaena is black, tarry, foul-smelling stool made of digested blood. Haemoptysis comes from the airways and is a differential diagnosis of haematemesis, not a GI bleed.",
+   "notes": [
+    "Haemoptysis is frothy blood coughed up from the airways. The lecture lists it as something to tell apart from haematemesis.",
+    "Fresh red blood through the anus is haematochezia. Blood from the stomach is usually digested on the way down and comes out black, as melaena.",
+    "Red or black blood, and coffee-ground vomit is the black, digested form.",
+    "Digested blood, usually from the upper GI tract."
+   ],
+   "tags": [
+    "GI bleeding - presentations"
+   ],
+   "level": "recall",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-bleeding/04.jpg",
+     "lec": "Gastrointestinal bleeding",
+     "n": 4
+    },
+    {
+     "src": "files/slides/semio-gi-bleeding/06.jpg",
+     "lec": "Gastrointestinal bleeding",
+     "n": 6
+    },
+    {
+     "src": "files/slides/semio-gi-bleeding/07.jpg",
+     "lec": "Gastrointestinal bleeding",
+     "n": 7
+    }
+   ],
+   "origin": {
+    "kind": "past",
+    "label": "Past exam"
+   },
+   "sec": "s1",
+   "refs": [
+    {
+     "t": "MSD Manual: overview of GI bleeding",
+     "u": "https://www.msdmanuals.com/professional/gastrointestinal-disorders/gastrointestinal-bleeding/overview-of-gastrointestinal-bleeding"
+    },
+    {
+     "t": "StatPearls: Gastrointestinal bleeding",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK537291/"
+    }
+   ]
   }
  ],
  "cards": [

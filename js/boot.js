@@ -5,7 +5,7 @@
   "use strict";
   var S = window.SINA = window.SINA || {};
   S.lectures = S.lectures || {}; S.hl = S.hl || {};
-  var APP = ["js/wardle.js?v=af912d8e", "js/stats.js?v=04d58790", "js/smart-beta.js?v=3406df5b", "js/reason.js?v=ebbf228b", "js/tour.js?v=37ca2cd7", "js/community.js?v=e46fbd12", "js/friends.js?v=71ec627d", "js/labs.js?v=acda381f", "js/app.js?v=7a46e77d", "js/define.js?v=e8b9cbf4", "js/vendor/gsap.min.js?v=3d1bea37", "js/vendor/lenis.min.js?v=cf441c9c", "js/motion.js?v=b1aa49fd"];
+  var APP = ["js/wardle.js?v=af912d8e", "js/stats.js?v=04d58790", "js/smart-beta.js?v=3406df5b", "js/reason.js?v=232fe6cf", "js/tour.js?v=37ca2cd7", "js/community.js?v=e46fbd12", "js/friends.js?v=71ec627d", "js/labs.js?v=acda381f", "js/app.js?v=21c2718a", "js/define.js?v=e8b9cbf4", "js/vendor/gsap.min.js?v=3d1bea37", "js/vendor/lenis.min.js?v=cf441c9c", "js/motion.js?v=b1aa49fd"];
   var box = document.getElementById("boot"), bar = document.getElementById("boot-ecg"), pct = document.getElementById("boot-pct");
   var total = 1, got = 0, shown = false, showT = setTimeout(function () { shown = true; if (box) box.hidden = false; }, 180);
 
@@ -62,13 +62,37 @@
     if (!prog || !M.programs[prog]) {
       if ((m = /^#\/year\/([^/]+)/.exec(h)) && M.programs[m[1]]) prog = m[1];
     }
-    (M.programs[prog] || []).forEach(function (s) { subs[s] = 1; });
+    S.program = prog;
+    /* screens that add up a whole year (review, weak spots, progress, search...) need the year before they draw */
+    if (heavy(h)) (M.programs[prog] || []).forEach(function (s) { subs[s] = 1; });
     var need = needFor(M, h); if (need) subs[need] = 1;
     extra().forEach(function (s) { subs[s] = 1; });
     if (M.packs.misc) subs.misc = 1;
     S.loadedSubjects = subs;
     return Object.keys(subs).filter(function (s) { return M.packs[s]; });
   }
+  /* screens that use every subject of the year */
+  var HEAVY = /^#\/(midterm|prep|progress|mistakes|weak|review|find|practice\/?$|practice$|smart|planner|labs|resume|reminders)(\/|$)/;
+  function heavy(h) { return HEAVY.test(h) && !/^#\/practice\/[^/]+/.test(h); }
+  function yearMissing() {
+    var M = S.manifest; if (!M) return [];
+    return (M.programs[S.program] || []).filter(function (s) { return M.packs[s] && !S.loadedSubjects[s]; });
+  }
+  /* the rest of the year, fetched quietly after the first screen is up */
+  var yearP = null;
+  function loadYear() {
+    if (yearP) return yearP;
+    var M = S.manifest, miss = yearMissing();
+    if (!miss.length) { S.yearReady = true; return (yearP = Promise.resolve()); }
+    yearP = Promise.all(miss.map(function (s) { return getJSON(M.packs[s].f).then(function (d) { return [s, d]; }); })).then(function (all) {
+      all.forEach(function (x) { S.loadedSubjects[x[0]] = 1; merge(x[1]); });
+      S.yearReady = true;
+      try { if (window.SinaBeta && SinaBeta.reindex) SinaBeta.reindex(); if (S._reasonReset) S._reasonReset(); } catch (e) {}
+      document.dispatchEvent(new CustomEvent("sina:data"));
+    });
+    return yearP;
+  }
+  S.whenYear = loadYear;
   /* the subject a link needs: lecture pages, subject pages and practice */
   function needFor(M, h) {
     var m;
@@ -86,7 +110,18 @@
   }
   /* opening a lecture or subject that is not loaded: load it by restarting once on the same link.
      Registered before the app, so the app never draws "not found" first. */
+  var waiting = false;
   window.addEventListener("hashchange", function (e) {
+    if (waiting) { e.stopImmediatePropagation(); return; }
+    if (S.manifest && heavy(location.hash) && !S.yearReady) {
+      e.stopImmediatePropagation(); waiting = true;
+      var t = setTimeout(function () { if (box) { box.hidden = false; box.classList.remove("out"); } }, 150);
+      loadYear().then(function () {
+        clearTimeout(t); waiting = false; if (box) box.hidden = true;
+        window.dispatchEvent(new HashChangeEvent("hashchange"));
+      }, function () { clearTimeout(t); waiting = false; if (box) box.hidden = true; });
+      return;
+    }
     var M = S.manifest, need = M && needFor(M, location.hash);
     if (!need || S.loadedSubjects[need]) return;
     e.stopImmediatePropagation();
@@ -107,6 +142,7 @@
     total = files.reduce(function (a, f) { return a + f.b; }, 0) || 1; got = 0;
     return Promise.all(files.map(function (f) { return getJSON(f.f); })).then(function (all) {
       all.forEach(merge); stubs(M);
+      S.paperQs = S.paperQs || {}; (S.papers || []).forEach(function (p) { if (p._qs) S.paperQs[p.id] = p.questions; });
       /* keep the offline copy tidy: drop packs from older versions */
       if (window.caches) caches.open("sina-data").then(function (c) {
         var keep = {}; files.concat(Object.keys(M.packs).map(function (s) { return M.packs[s]; })).forEach(function (f) { keep[f.f] = 1; });
@@ -118,6 +154,22 @@
   }).then(function () {
     clearTimeout(showT);
     if (box) { if (shown) { box.classList.add("out"); setTimeout(function () { box.hidden = true; }, 350); } else box.hidden = true; }
+    S.yearReady = !yearMissing().length;
+    /* until the whole year is here, year totals (midterm progress, per-lecture scores) stay hidden instead of showing partial numbers */
+    if (!S.yearReady) document.documentElement.classList.add("sina-partial");
+    function unhide() { document.documentElement.classList.remove("sina-partial"); }
+    /* the year is complete: redraw the home screen (if it is showing and the student is not busy), then show the totals */
+    function finishYear() {
+      var home = !location.hash.replace(/^#\/?$/, "");
+      var busy = document.querySelector(".is-open, .rdlg, #welcome:not([hidden])") || (document.activeElement && /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName));
+      if (home && busy) { window.addEventListener("hashchange", function () { setTimeout(unhide, 0); }, { once: true }); return; }
+      if (home) { var y = window.scrollY; window.dispatchEvent(new HashChangeEvent("hashchange")); window.scrollTo(0, y); }
+      unhide();
+    }
+    var later = window.requestIdleCallback || function (f) { setTimeout(f, 300); };
+    later(function () {
+      loadYear().then(finishYear).catch(function (e) { console.error(e); });
+    });
     /* choosing a year that is not loaded yet: load it by restarting once (catches every way the year gets saved) */
     var set = Storage.prototype.setItem;
     Storage.prototype.setItem = function (k, v) {
@@ -125,9 +177,11 @@
       if (this !== window.localStorage || k !== "sina:program") return;
       var id = null; try { id = JSON.parse(v); } catch (e) {}
       var M = S.manifest;
-      if (M && M.programs[id] && M.programs[id].some(function (s) { return !S.loadedSubjects[s]; })) {
-        if (box) { box.hidden = false; box.classList.remove("out"); }
-        setTimeout(function () { location.reload(); }, 60);
+      if (M && M.programs[id] && id !== S.program) {
+        /* a new year: fetch its subjects in the background, then redraw */
+        S.program = id; S.yearReady = false; yearP = null;
+        document.documentElement.classList.add("sina-partial");
+        loadYear().then(finishYear);
       }
     };
   }).catch(fail);

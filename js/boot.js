@@ -118,11 +118,17 @@
   }).then(function () {
     clearTimeout(showT);
     if (box) { if (shown) { box.classList.add("out"); setTimeout(function () { box.hidden = true; }, 350); } else box.hidden = true; }
-    /* choosing a year that is not loaded yet: load it by restarting once */
-    document.addEventListener("sina:program", function (e) {
-      var id = e.detail && e.detail.id, M = S.manifest;
-      if (!M || !M.programs[id]) return;
-      if (M.programs[id].some(function (s) { return !S.loadedSubjects[s]; })) setTimeout(function () { location.reload(); }, 60);
-    });
+    /* choosing a year that is not loaded yet: load it by restarting once (catches every way the year gets saved) */
+    var set = Storage.prototype.setItem;
+    Storage.prototype.setItem = function (k, v) {
+      set.apply(this, arguments);
+      if (this !== window.localStorage || k !== "sina:program") return;
+      var id = null; try { id = JSON.parse(v); } catch (e) {}
+      var M = S.manifest;
+      if (M && M.programs[id] && M.programs[id].some(function (s) { return !S.loadedSubjects[s]; })) {
+        if (box) { box.hidden = false; box.classList.remove("out"); }
+        setTimeout(function () { location.reload(); }, 60);
+      }
+    };
   }).catch(fail);
 })();

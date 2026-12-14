@@ -724,7 +724,9 @@
     });
   }
   function akDue(day) { var a = store.get("sina:aksrs", {}), n = 0; if (day == null) day = dayNo(); Object.keys(a).forEach(function (f) { var m = a[f]; for (var k in m) if (m[k][0] <= day) n++; }); return n; }
-  function fcDue(day) { var a = store.get("sina:fcsrs", {}), n = 0; if (day == null) day = dayNo(); for (var k in a) if (a[k][0] <= day && inProgram(k.split("|")[0])) n++; return n; }
+  /* a saved card that no longer exists (card set replaced) is not counted as due; lectures not loaded yet are trusted */
+  function fcLive(k) { var i = k.indexOf("|"), L = S.lectures[k.slice(0, i)], id = k.slice(i + 1); return !L || L._stub || !L.cards || L.cards.some(function (c) { return c && c.id === id; }); }
+  function fcDue(day) { var a = store.get("sina:fcsrs", {}), n = 0; if (day == null) day = dayNo(); for (var k in a) if (a[k][0] <= day && inProgram(k.split("|")[0]) && fcLive(k)) n++; return n; }
   function allDue(day) { return dueList(day).length + akDue(day) + fcDue(day); }
   var remT; function remindSoon() { clearTimeout(remT); remT = setTimeout(remindSync, 4000); }
   /* keyboard for the card on screen: space or Enter flips, 1-4 rates */
@@ -2979,7 +2981,7 @@
   }
   function fcDueHTML() {
     var a = akDue(), sr = store.get("sina:fcsrs", {}), d = dayNo(), by = {};
-    for (var k in sr) if (sr[k][0] <= d) { var lid = k.split("|")[0]; if (inProgram(lid)) by[lid] = (by[lid] || 0) + 1; }
+    for (var k in sr) if (sr[k][0] <= d && fcLive(k)) { var lid = k.split("|")[0]; if (inProgram(lid)) by[lid] = (by[lid] || 0) + 1; }
     var ls = Object.keys(by);
     if (!a && !ls.length) return "";
     return '<h2 class="rev-h">Flashcards due</h2><ul class="lec-list fc-due-list">' + (a ? '<li><a href="#/anking/review"><span>AnKing Step 1</span><span class="qn">' + a + "</span></a></li>" : "") +

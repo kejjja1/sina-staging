@@ -38,6 +38,8 @@ export interface Card {
   extra?: string | [string, string][];
   /** slide picture(s) under the answer, paths under files/ */
   img?: string | string[];
+  /** fact that came up in past papers */
+  pp?: boolean;
 }
 
 export interface Lecture {

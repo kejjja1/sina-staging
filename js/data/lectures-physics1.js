@@ -10428,7 +10428,7 @@ SINA.lectures["physics1-diffusion"] = {
   "Diffusion: concentration or partial pressure gradient (Fick).",
   "Convection: Φ = K·S·(P₁ − P₂).",
   "Electrical migration: potential gradient; electrochemical: both.",
-  "Equilibrium potential (Nernst): E = (RT/zF) ln(C₁/C₂).",
+  "Equilibrium potential (Nernst): V₁ − V₂ = (RT/zF)·ln(C₂/C₁).",
   "Donnan: impermeant macro-ions unbalance small ions.",
   "Diffusion potential: ions with different mobilities."
  ],
@@ -11527,7 +11527,7 @@ SINA.lectures["physics1-diffusion"] = {
    "id": "x4",
    "type": "text",
    "front": "Equilibrium (Nernst) potential?",
-   "back": "One permeant ion diffuses, charge separates until the potential balances the gradient: E = (RT/zF) ln(C₁/C₂)."
+   "back": "One permeant ion diffuses, charge separates until the potential balances the gradient: V₁ − V₂ = (RT/zF)·ln(C₂/C₁)."
   },
   {
    "id": "x5",
@@ -11535,7 +11535,14 @@ SINA.lectures["physics1-diffusion"] = {
    "front": "Donnan equilibrium vs diffusion potential?",
    "back": "Donnan: impermeant macro-ions cause unequal small-ion distribution. Diffusion potential: ions crossing at different speeds."
   },
-  "Nernst: V₁ − V₂ = (RT/zF)·ln(C₂/C₁); the reverse difference V₂ − V₁ has C₁/C₂. State the sign convention.",
+  {
+   "id": "x-nernst",
+   "type": "cloze",
+   "k": 1,
+   "front": "Nernst, one permeant ion: V₁ − V₂ = (RT/zF)·ln({{c1::C₂/C₁}})",
+   "extra": [["Opposite difference", "V₂ − V₁ = (RT/zF)·ln(C₁/C₂): flip the difference, ==flip the ratio=="], ["Sign check", "cation with C₁ > C₂: ln(C₂/C₁) < 0, so side 1 ends up negative"]],
+   "img": "files/slides/physics1-diffusion/18.jpg"
+  },
   {
    "id": "img-conv",
    "type": "image",

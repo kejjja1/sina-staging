@@ -474,7 +474,7 @@
       });
       (L.cards || []).forEach(function (c) {
         if (c.type === "image") return;
-        out.push({ kind: "Flashcard", deep: 1, title: c.front, sub: it.title, href: "#/find/c/" + it.id + "/" + encodeURIComponent(c.id), hay: c.front + " " + c.back });
+        out.push({ kind: "Flashcard", deep: 1, title: cardPlain(c.front), sub: it.title, href: "#/find/c/" + it.id + "/" + encodeURIComponent(c.id), hay: cardPlain(c.front + " " + (c.back || "")) });
       });
     }); }); });
     (S.papers || []).forEach(function (x) {
@@ -687,7 +687,7 @@
   function akLog(k) { var l = store.get("sina:aklog", {}), d = dayNo(); l[d] = l[d] || [0, 0]; l[d][k]++; var ks = Object.keys(l); if (ks.length > 400) ks.sort().slice(0, ks.length - 400).forEach(function (x) { delete l[x]; }); store.set("sina:aklog", l); }
   function fcLog() { var l = store.get("sina:fclog", {}), d = dayNo(); l[d] = (l[d] || 0) + 1; var ks = Object.keys(l); if (ks.length > 400) ks.sort().slice(0, ks.length - 400).forEach(function (x) { delete l[x]; }); store.set("sina:fclog", l); }
   /* Anki-style review heatmap: the last year, one square per day, darker = more reviews */
-  function heatHTML(cnt, what) {
+  function heatHTML(cnt, what, due) {
     var d = dayNo(), start = d - 364, MS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
     start -= (new Date(start * 864e5).getUTCDay() + 6) % 7;
     var mx = 0, tot = 0, act = 0, first = null, best = 0, run = 0;
@@ -697,9 +697,11 @@
     for (var c = start, ci = 0; c <= d; c += 7, ci++) {
       var col = "";
       for (var k = 0; k < 7; k++) {
-        var day = c + k; if (day > d) { col += '<i class="hm-x"></i>'; continue; }
+        var day = c + k;
+        if (day === d + 1 && due) { var td = new Date(day * 864e5), nd = due(day); col += '<i class="hm-fut" data-h="Tomorrow, ' + td.getUTCDate() + " " + MS[td.getUTCMonth()] + ": " + nd + " due" + '" title="Tomorrow: ' + nd + ' due"></i>'; continue; }
+        if (day > d) { col += '<i class="hm-x"></i>'; continue; }
         var n = cnt[day] || 0, lv = n ? Math.min(4, Math.ceil(n / Math.max(mx, 1) * 4)) : 0, dt = new Date(day * 864e5);
-        col += '<i class="hm-' + lv + (day === d ? " hm-today" : "") + '" data-h="' + dt.getUTCDate() + " " + MS[dt.getUTCMonth()] + " " + dt.getUTCFullYear() + ": " + n + " " + what + '" title="' + dt.getUTCDate() + " " + MS[dt.getUTCMonth()] + ": " + n + '"></i>';
+        col += '<i class="hm-' + lv + (day === d ? " hm-today" : "") + '" data-h="' + (day === d ? "Today: " + n + " " + what + " studied" + (due ? " · " + due(d + 1) + " due tomorrow" : "") : dt.getUTCDate() + " " + MS[dt.getUTCMonth()] + " " + dt.getUTCFullYear() + ": " + n + " " + what) + '" title="' + dt.getUTCDate() + " " + MS[dt.getUTCMonth()] + ": " + n + '"></i>';
       }
       var m0 = new Date(c * 864e5), m6 = new Date(Math.min(c + 6, d) * 864e5);
       months += "<span>" + (ci === 0 || m6.getUTCMonth() !== m0.getUTCMonth() || m0.getUTCDate() === 1 ? MS[m6.getUTCMonth()] : "") + "</span>";
@@ -707,14 +709,18 @@
     }
     var span = first === null ? 0 : d - first + 1;
     return '<div class="hm"><div class="hm-scroll"><div class="hm-months">' + months + '</div><div class="hm-grid">' + cols + "</div></div>" +
-      '<p class="hm-tip" aria-live="polite">' + (tot ? "Tap a day to see its count." : "Each square is a day. It fills in as you study.") + "</p>" +
+      '<p class="hm-tip" aria-live="polite">' + (due && (tot || due(d + 1)) ? "Today: " + (cnt[d] || 0) + " " + what + " studied · " + due(d + 1) + " due tomorrow" : tot ? "Tap a day to see its count." : "Each square is a day. It fills in as you study.") + "</p>" +
       '<div class="hm-stats"><div><b>' + (act ? Math.round(tot / act) : 0) + '</b><span>daily average</span></div><div><b>' + (span ? Math.round(act / span * 100) : 0) + '%</b><span>days studied</span></div><div><b>' + best + '</b><span>longest flashcard streak</span></div><div><b>' + cur + '</b><span>current flashcard streak</span></div></div>' +
       '<div class="hm-key" aria-hidden="true">Less <i class="hm-0"></i><i class="hm-1"></i><i class="hm-2"></i><i class="hm-3"></i><i class="hm-4"></i> More</div></div>';
   }
   function heatWire(root) {
     root.querySelectorAll(".hm").forEach(function (h) {
       var sc = h.querySelector(".hm-scroll"), tip = h.querySelector(".hm-tip"); sc.scrollLeft = sc.scrollWidth;
-      h.querySelector(".hm-grid").addEventListener("click", function (e) { var c = e.target.closest("[data-h]"); if (!c) return; h.querySelectorAll(".hm-sel").forEach(function (x) { x.classList.remove("hm-sel"); }); c.classList.add("hm-sel"); tip.textContent = c.dataset.h; });
+      var g = h.querySelector(".hm-grid"), base = tip.textContent, pick = null;
+      g.addEventListener("click", function (e) { var c = e.target.closest("[data-h]"); if (!c) return; h.querySelectorAll(".hm-sel").forEach(function (x) { x.classList.remove("hm-sel"); }); c.classList.add("hm-sel"); pick = c.dataset.h; tip.textContent = pick; });
+      /* mouse: the line under the grid follows the pointer, and goes back when it leaves */
+      g.addEventListener("mouseover", function (e) { var c = e.target.closest("[data-h]"); if (c) tip.textContent = c.dataset.h; });
+      g.addEventListener("mouseleave", function () { tip.textContent = pick || base; });
     });
   }
   function akDue(day) { var a = store.get("sina:aksrs", {}), n = 0; if (day == null) day = dayNo(); Object.keys(a).forEach(function (f) { var m = a[f]; for (var k in m) if (m[k][0] <= day) n++; }); return n; }
@@ -930,7 +936,7 @@
       ring(learned / tot * 100, "ak-r1", learned.toLocaleString("en") + (learned === 1 ? " card" : " cards") + " learned") + ring(qs / tot * 100, "ak-r2", qs.toLocaleString("en") + (qs === 1 ? " question" : " questions") + " seen") +
       '<div class="ak-stats"><div><b>' + (qs ? Math.round(ok / qs * 100) + "%" : "–") + "</b><span>questions right</span></div><div><b>" + akDue().toLocaleString("en") + "</b><span>cards due today</span></div>" +
       "<div><b>" + (today[0] + today[1]) + "</b><span>done today</span></div><div><b>" + streak + '</b><span>day streak</span></div></div></div>' +
-      (function () { var c = {}; for (var k in log) c[k] = (log[k][0] || 0) + (log[k][1] || 0); return '<div class="ak-heat"><p class="ak-fc-h">Review heatmap</p>' + heatHTML(c, "cards and questions") + "</div>"; })() +
+      (function () { var c = {}; for (var k in log) c[k] = (log[k][0] || 0) + (log[k][1] || 0); return '<div class="ak-heat"><p class="ak-fc-h">Review heatmap</p>' + heatHTML(c, "cards and questions", akDue) + "</div>"; })() +
       (studied ? '<div class="ak-fc"><p class="ak-fc-h">Cards due, next 7 days</p><div class="ak-fc-bars">' + fc.map(function (v, k) { var dt = new Date(now.getTime() + k * 864e5); return '<div class="ak-fc-col" title="' + v + ' due"><span class="ak-fc-v">' + (v || "") + '</span><span class="ak-fc-b" style="height:' + Math.max(v ? 6 : 2, Math.round(v / mx * 56)) + 'px"></span><span class="ak-fc-d">' + (DN[k] || wd[dt.getDay()]) + "</span></div>"; }).join("") + "</div></div>" : "") +
       (rows.length ? '<details class="ak-chaps"><summary>By chapter (' + rows.length + ' started)</summary><ul class="pbars">' + rows.map(function (r) {
         return '<li><a href="#/anking" data-tr="' + r.s.f + '"><span class="pb-name">' + esc(r.s.label) + '</span><span class="pb-num">' + (r.pct ? r.pct : "<1") + "% · " + r.n.toLocaleString("en") + "/" + r.s.n.toLocaleString("en") + '</span><span class="pb-track"><span class="pb-fill ' + (r.pct >= 60 ? "good" : r.pct >= 25 ? "mid" : "low") + '" style="--w:' + Math.max(1, r.pct) + '%"></span></span></a></li>';
@@ -2415,8 +2421,10 @@
        img: a picture (or list) shown on the answer side
      Text keeps <b>, <i>, <br>, <sub>, <sup>; everything else is escaped. */
   function richText(s) {
-    return esc(s).replace(/&lt;(\/?)(b|i|br|sub|sup)\s*\/?&gt;/g, "<$1$2>");
+    return esc(s).replace(/&lt;(\/?)(b|i|br|sub|sup)\s*\/?&gt;/g, "<$1$2>").replace(/==(.+?)==/g, '<b class="hy">$1</b>');
   }
+  /* card text without cloze braces or high-yield marks, for search */
+  function cardPlain(t) { return String(t || "").replace(/\{\{c\d+::(.*?)(?:::.*?)?\}\}/g, "$1").replace(/==(.+?)==/g, "$1").replace(/<[^>]+>/g, ""); }
   function clozeHTML(t, k, open) {
     return richText(t).replace(/\{\{c(\d+)::(.*?)(?:::(.*?))?\}\}/g, function (_, n, ans, hint) {
       if (+n !== k) return ans;
@@ -3227,7 +3235,7 @@
       '<div class="prog-card"><b class="big">' + seen + '</b><span>questions answered</span></div>' +
       '<div class="prog-card"><b class="big">' + streak + '</b><span>day' + (streak === 1 ? "" : "s") + " in a row</span></div>" +
       '<div class="prog-card"><b class="big">' + mk + '</b><span>mistakes to redo</span>' + (mk ? '<a class="btn small primary" href="#/mistakes">Redo them</a>' : "") + "</div></div>" +
-      '<h2>Flashcard heatmap</h2><p class="meta">Lecture flashcards you rated each day. ' + (fcDue() ? '<a href="#/review">' + fcDue() + " due today</a>." : "") + "</p>" + heatHTML(store.get("sina:fclog", {}), "flashcards");
+      '<h2>Flashcard heatmap</h2><p class="meta">Lecture flashcards you rated each day. ' + (fcDue() ? '<a href="#/review">' + fcDue() + " due today</a>." : "") + "</p>" + heatHTML(store.get("sina:fclog", {}), "flashcards", fcDue);
     if (!rows.length) { setView(html + '<p class="empty-note">Nothing yet. Answer some questions and your scores per lecture will appear here.</p></div>', "My progress"); animateRings(); heatWire(app); return; }
     var weak = rows.filter(function (r) { return r.n >= 5; }).sort(function (a, b) { return a.pct - b.pct; }).slice(0, 5);
     if (weak.length) html += '<h2>Weakest lectures</h2><p class="meta">Lowest accuracy, at least 5 questions answered.</p>' + barList(weak);

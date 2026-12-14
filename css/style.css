@@ -2382,3 +2382,8 @@ body.fc-full .site-header, body.fc-full .tabbar, body.fc-full .sl-bar { display:
 /* the page's entrance animation would otherwise pin the full-screen panel inside the page */
 body.fc-full #app, body.fc-full #app > *, body.fc-full .fc-panel { transform: none !important; animation: none !important; filter: none !important; }
 @media (orientation: landscape) and (max-height: 520px) { body.fc-full .fc-panel .fc-actions .fc-show { width: 100%; padding-left: .5rem; padding-right: .5rem; } }
+/* tomorrow on the heatmap: outlined, not filled */
+.hm-fut { background: transparent; box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--ink) 35%, var(--bg)); }
+/* high-yield words on flashcards (==text== in the card) */
+.hy { color: #b42318; }
+[data-theme="dark"] .hy { color: #ff8a80; }

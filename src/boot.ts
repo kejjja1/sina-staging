@@ -88,6 +88,8 @@ const heavy = (h: string): boolean => HEAVY.test(h) && !/^#\/practice\/[^/]+/.te
 function needFor(M: Manifest, h: string): string | null {
   let m: RegExpExecArray | null;
   if ((m = /^#\/lecture\/([^/?]+)/.exec(h)) && M.lec[m[1]]) return M.lec[m[1]][0];
+  /* a single question or flashcard linked from search or the chat */
+  if ((m = /^#\/find\/[qc]\/([^/?]+)/.exec(h)) && M.lec[m[1]]) return M.lec[m[1]][0];
   if ((m = /^#\/(?:subject|practice)\/([^/?]+)/.exec(h)) && M.packs[m[1]]) return m[1];
   return null;
 }

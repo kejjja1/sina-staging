@@ -99,6 +99,7 @@
   function needFor(M, h) {
     let m;
     if ((m = /^#\/lecture\/([^/?]+)/.exec(h)) && M.lec[m[1]]) return M.lec[m[1]][0];
+    if ((m = /^#\/find\/[qc]\/([^/?]+)/.exec(h)) && M.lec[m[1]]) return M.lec[m[1]][0];
     if ((m = /^#\/(?:subject|practice)\/([^/?]+)/.exec(h)) && M.packs[m[1]]) return m[1];
     return null;
   }

@@ -2,6 +2,1510 @@
    Matched by question text; a question that already has notes keeps them. */
 (function () {
   var N = {
+ "history-booklet": {
+  "Ancient Egyptian knowledge of the organs came mainly from:": [
+   "Not then.",
+   "Some, but not the main source.",
+   "Not then.",
+   "Embalming."
+  ],
+  "Galen's anatomical errors arose mainly because he:": [
+   "Not true.",
+   "Not true.",
+   "He did dissect.",
+   "He dissected animals, mainly apes and pigs."
+  ],
+  "Which work, published in 1543, revolutionised anatomical teaching?": [
+   "Vesalius' Fabrica.",
+   "1858.",
+   "Da Vinci drawing.",
+   "Harvey, 1628."
+  ],
+  "Percussion of the chest was introduced in 1761 by:": [
+   "Auenbrugger.",
+   "Stethoscope, 1816.",
+   "Circulation.",
+   "Milieu intérieur."
+  ],
+  "Burke and Hare murdered people in Edinburgh to sell their bodies to:": [
+   "16th century.",
+   "Paris physiologist.",
+   "Gray's illustrator.",
+   "Robert Knox, anatomist."
+  ],
+  "According to Galen, the vital spirit was linked to:": [
+   "Natural spirit.",
+   "The heart and arteries.",
+   "Animal spirit.",
+   "Lungs supplied the air."
+  ],
+  "Who correctly described pulmonary circulation in the thirteenth century?": [
+   "16th century.",
+   "Wrong.",
+   "17th century.",
+   "Ibn al-Nafis."
+  ],
+  "William Harvey challenged Galen's model mainly by showing that:": [
+   "He calculated far more blood than the liver could make.",
+   "Galen's idea.",
+   "Galen's idea.",
+   "Old idea."
+  ],
+  "According to Descartes, the soul interacts with the body through:": [
+   "Not his view.",
+   "The pineal gland.",
+   "Not his view.",
+   "Not his view."
+  ],
+  "The Nuremberg Code of 1947 established as an essential principle:": [
+   "Not in it.",
+   "Voluntary consent.",
+   "Not this.",
+   "Not this."
+  ]
+ },
+ "history-epidemics": {
+  "The first large wave of the Black Death in Europe occurred in:": [
+   "That was Spanish flu.",
+   "Syphilis spread then.",
+   "1347 to 1351, peaking in 1348.",
+   "Jenner's vaccine."
+  ],
+  "The vector of bubonic plague is:": [
+   "Rat fleas.",
+   "Lice carry typhus.",
+   "Ticks carry other diseases.",
+   "Mosquitoes carry malaria."
+  ],
+  "Which control measure was born with the plague?": [
+   "Came in 1798.",
+   "Came later.",
+   "Quarantine, 40 days for ships.",
+   "20th century."
+  ],
+  "Syphilis was nicknamed:": [
+   "Not this.",
+   "Each country blamed a neighbour; 'French disease' was common.",
+   "Another disease.",
+   "Also used, but not the lecture's answer."
+  ],
+  "Leprosy is presented as the main example of:": [
+   "It is not eradicated.",
+   "Stigma and exclusion.",
+   "That is cholera.",
+   "That is plague or malaria."
+  ],
+  "Who linked cholera to drinking water in 1854?": [
+   "Smallpox vaccine.",
+   "Found the germ in 1883.",
+   "John Snow, Broad Street pump.",
+   "Germ theory."
+  ],
+  "Jenner's 1798 experiment used:": [
+   "Came in 1928.",
+   "Cowpox to protect against smallpox.",
+   "Not his method.",
+   "That was variolation."
+  ],
+  "Smallpox was declared eradicated on:": [
+   "Not this.",
+   "Not this.",
+   "COVID-19 pandemic declared.",
+   "Certified 9 December 1979."
+  ],
+  "The most important cause of adult death in the 19th century was:": [
+   "20th century.",
+   "Not the leading one.",
+   "Major but not the leading one.",
+   "Tuberculosis."
+  ],
+  "The 1918 influenza pandemic caused:": [
+   "Europe was hit hard.",
+   "25 to 100 million deaths.",
+   "Worldwide.",
+   "Far more."
+  ],
+  "AIDS was initially called:": [
+   "Another virus.",
+   "Another disease.",
+   "Not this.",
+   "Gay-related immune deficiency."
+  ],
+  "The Moroccan oil tragedy of 1959 caused an epidemic of:": [
+   "Not this.",
+   "Not this.",
+   "Not this.",
+   "Paralysis from oil mixed with industrial oil."
+  ],
+  "Which stage of society's reaction to an epidemic comes first?": [
+   "Comes later.",
+   "Denial comes first.",
+   "Comes later.",
+   "Comes later."
+  ],
+  "Epidemics affect populations at which levels?": [
+   "Not only.",
+   "Not only.",
+   "Not only.",
+   "Economic, social, intellectual and political."
+  ],
+  "Which explanation of the Black Death targeted minorities?": [
+   "Astrology.",
+   "Religion.",
+   "Strangers and minorities were blamed.",
+   "Miasma."
+  ],
+  "Officials responded to plague deaths by:": [
+   "Not done.",
+   "No vaccine.",
+   "Mass graves.",
+   "Not the response."
+  ],
+  "Plague doctors and pesthouses were:": [
+   "Control measures of the plague era.",
+   "Not this.",
+   "Not this.",
+   "Not modern."
+  ],
+  "The cause of the Black Death was verified by:": [
+   "Not this.",
+   "DNA of Yersinia pestis from old skeletons.",
+   "Not this.",
+   "No microscopes then."
+  ],
+  "Early syphilis trials were scandalous because they were performed on:": [
+   "Not the lecture's example.",
+   "Not the lecture's example.",
+   "On prostitutes.",
+   "Not the lecture's example."
+  ],
+  "Syphilis today is:": [
+   "No vaccine.",
+   "Penicillin still works.",
+   "Curable, yet still spreading.",
+   "It is bacterial and curable."
+  ],
+  "Leprosariums and bells were:": [
+   "Isolation that stigmatised.",
+   "Not treatments.",
+   "Not diagnostic.",
+   "Not vaccines."
+  ],
+  "Hansen's disease is:": [
+   "Not this.",
+   "Leprosy, after Hansen who found the bacillus.",
+   "Not this.",
+   "Not this."
+  ],
+  "The WHO global leprosy strategy 2016–2020 was based on:": [
+   "Old stigma.",
+   "Old approach.",
+   "Ending discrimination.",
+   "Not leprosy."
+  ],
+  "Cholera immigrants were:": [
+   "Confined with healthy people in poor conditions.",
+   "That is tuberculosis.",
+   "Not the case.",
+   "No vaccine then."
+  ],
+  "Cholera still spreads where:": [
+   "That is plague.",
+   "Not this.",
+   "Not this.",
+   "Water is contaminated with sewage."
+  ],
+  "Smallpox was used as a biological weapon via:": [
+   "Plague.",
+   "Not the historical example.",
+   "Infected blankets.",
+   "Not the example."
+  ],
+  "Smallpox was controlled without knowing its cause thanks to:": [
+   "Not the principle.",
+   "No antibiotics then.",
+   "Not this.",
+   "Inevitable and survivors immune, so variolation."
+  ],
+  "Vaccinia refers to:": [
+   "Variola.",
+   "Cowpox, hence 'vaccine'.",
+   "Varicella.",
+   "Another virus."
+  ],
+  "What debate surrounds smallpox today?": [
+   "Destroy or keep the last stocks.",
+   "Not this.",
+   "It was identified.",
+   "Not this."
+  ],
+  "Tuberculosis patients in the 19th century were treated in:": [
+   "Sanatoriums.",
+   "For leprosy.",
+   "Not the answer.",
+   "Not only."
+  ],
+  "McKeown (1970) argued that:": [
+   "Not his claim.",
+   "Not his claim.",
+   "Better living, not medicine, cut mortality most.",
+   "The opposite."
+  ],
+  "The 1918 pandemic led to:": [
+   "New institutions and policies.",
+   "For TB.",
+   "It did change things.",
+   "Not eradicated."
+  ],
+  "AIDS spread most heavily in:": [
+   "Africa.",
+   "Less.",
+   "Less.",
+   "No."
+  ],
+  "Cuba's response to AIDS is cited as:": [
+   "Not how the lecture presents it.",
+   "Compulsory isolation: questionable.",
+   "No HIV vaccine.",
+   "Not ignored."
+  ],
+  "Which epidemic is dated to the 1990s in the lecture?": [
+   "Also 1990s in the UK, but not the lecture's answer.",
+   "Ancient.",
+   "2009.",
+   "Ebola."
+  ],
+  "The Moroccan oil tragedy affected:": [
+   "Whole families.",
+   "Not only.",
+   "Not only.",
+   "Not only."
+  ]
+ },
+ "history-medical-art": {
+  "One raised eyebrow, a sideways glance down the nose and a curled lip express:": [
+   "Fear: wide eyes, pale face.",
+   "Surprise: wide eyes, open mouth.",
+   "Contempt.",
+   "Sadness: drooping lids."
+  ],
+  "A wrinkled nose bridge with a curled upper lip exposing the teeth indicates:": [
+   "Disgust.",
+   "Confidence: relaxed eyes, lifted chin.",
+   "Disappointment: downcast eyes.",
+   "Confusion: drawn brows."
+  ],
+  "Wide eyes with dilated pupils, dramatically arched eyebrows and an open mouth show:": [
+   "Anger: clenched jaw.",
+   "Surprise.",
+   "Contempt: one raised brow.",
+   "Sadness: drooping lids."
+  ],
+  "Which is NOT one of the five keys to emotional intelligence?": [
+   "One of the five.",
+   "Memory is not among them.",
+   "One of the five.",
+   "One of the five."
+  ],
+  "A 'humanistic' social style is:": [
+   "Relationship-driven.",
+   "Not this.",
+   "That is pragmatic.",
+   "Not this."
+  ],
+  "Emotional self-regulation aims to:": [
+   "Not the aim.",
+   "Not the aim.",
+   "Act with thought rather than react.",
+   "Not the aim."
+  ],
+  "Which is a LONG-term self-regulation tool?": [
+   "Journaling builds over time.",
+   "Short term.",
+   "Short term.",
+   "Short term."
+  ],
+  "'Perspective-taking' corresponds to which dimension of empathy?": [
+   "Behavioural is compassion.",
+   "Emotional is feeling with.",
+   "Cognitive: seeing their view.",
+   "Not a listed dimension."
+  ],
+  "Which reply is most empathic to a classmate who feels they are 'failing'?": [
+   "Names and validates the feeling.",
+   "Dismisses.",
+   "Judges.",
+   "Blames."
+  ],
+  "When you disagree with someone, you should:": [
+   "Not first.",
+   "Escalates.",
+   "Avoids.",
+   "Treat their feelings as information."
+  ],
+  "The Thomas-Kilmann model balances:": [
+   "Not this.",
+   "Not this.",
+   "Not this.",
+   "Own interests versus cooperation."
+  ],
+  "The correct order of non-violent communication is:": [
+   "Observation, feeling, need, request.",
+   "Wrong order.",
+   "Wrong order.",
+   "Wrong order."
+  ],
+  "'I understand how you feel, but you're wrong' is an example of:": [
+   "The 'but' cancels the empathy.",
+   "Not listening.",
+   "Not this.",
+   "Not NVC."
+  ],
+  "Which cues signal confusion?": [
+   "Anger.",
+   "Fear or surprise.",
+   "Confusion.",
+   "Disgust."
+  ],
+  "A pale face with wide eyes and a tense mouth signals:": [
+   "Not this.",
+   "Fear.",
+   "Not this.",
+   "Not this."
+  ],
+  "A small closed-lip smile with lifted chin and relaxed eyes signals:": [
+   "Not this.",
+   "Confidence.",
+   "Not this.",
+   "Not this."
+  ],
+  "Downcast half-closed eyes and slack downturned lips signal:": [
+   "Not this.",
+   "Not this.",
+   "Disappointment.",
+   "Not this."
+  ],
+  "Watery eyes with drooping lids and a downturned mouth signal:": [
+   "Sadness.",
+   "Not this.",
+   "Not this.",
+   "Not this."
+  ],
+  "The lecture says patients' expressions:": [
+   "Not always.",
+   "They can hide as much as show.",
+   "They matter.",
+   "They change."
+  ],
+  "'Observation is more than eyesight' means:": [
+   "Attention with intention.",
+   "Not this.",
+   "Not this.",
+   "Not this."
+  ],
+  "A pragmatic social style is:": [
+   "Performance-driven.",
+   "That is humanistic.",
+   "Not this.",
+   "Not this."
+  ],
+  "Which component of self-awareness covers what drives you?": [
+   "Not this.",
+   "Values and motivation.",
+   "Not this.",
+   "Not this."
+  ],
+  "The median-nerve scenario in the lecture is used to identify:": [
+   "Not this.",
+   "Not this.",
+   "Your main emotion and how it shows.",
+   "Not this."
+  ],
+  "Mindset in the lecture concerns your attitude toward:": [
+   "Not this.",
+   "Not this.",
+   "Not this.",
+   "Personalities, stress, emotions, relationships."
+  ],
+  "Which is a SHORT-term self-regulation tool?": [
+   "Long term.",
+   "Long term.",
+   "Long term.",
+   "Grounding through the senses works in the moment."
+  ],
+  "'My ideas aren't always chosen; maybe I should get feedback' is an example of:": [
+   "The opposite.",
+   "Negative thought rephrased positively.",
+   "Not this.",
+   "Not NVC."
+  ],
+  "The behavioural dimension of empathy is:": [
+   "Compassion: acting to help.",
+   "A skill.",
+   "Emotional dimension.",
+   "Cognitive dimension."
+  ],
+  "'It's just basic tissues, how did you confuse those?' is:": [
+   "Dismissive and shaming.",
+   "Not empathic.",
+   "Not NVC.",
+   "Not neutral."
+  ],
+  "'Don't be so sensitive; it's part of medicine' fails because it:": [
+   "It does not.",
+   "It dismisses the feeling.",
+   "It does not.",
+   "It does not."
+  ],
+  "Which social skill is listed?": [
+   "Praising.",
+   "Not a social skill.",
+   "Not a social skill.",
+   "Not a social skill."
+  ],
+  "In the Thomas-Kilmann model, the two axes are:": [
+   "Not this.",
+   "Not this.",
+   "Not this.",
+   "Own interests versus cooperation."
+  ],
+  "In NVC, 'because I need to feel listened to' is the:": [
+   "Not the request.",
+   "Not the observation.",
+   "The need.",
+   "Not the feeling."
+  ],
+  "An NVC request should be:": [
+   "Not a demand.",
+   "Concrete, asked willingly.",
+   "Not vague.",
+   "Not silent."
+  ],
+  "'I appreciate what you are telling me, but you're off base' illustrates:": [
+   "Not this.",
+   "Not this.",
+   "Not this.",
+   "The 'but' cancels the empathy."
+  ]
+ },
+ "history-pathology": {
+  "Which of the following is NOT one of the five universal functions of pathology?": [
+   "One of the five.",
+   "Making drugs is pharmacology.",
+   "One of the five.",
+   "One of the five."
+  ],
+  "'Illness' differs from 'disease' in that illness is:": [
+   "That is disease.",
+   "Not this.",
+   "Not this.",
+   "The patient's suffering, the same through history."
+  ],
+  "An ontological theory of disease focuses on:": [
+   "Disease as a thing the patient has.",
+   "That is the physiological theory.",
+   "Not its focus.",
+   "Not its focus."
+  ],
+  "In 'The Sacred Disease', Hippocratic authors attributed epilepsy to:": [
+   "Phlegm blocking the brain.",
+   "They rejected divine causes.",
+   "No germ theory then.",
+   "Not their claim."
+  ],
+  "Who distinguished fevers with and without rash in the 9th century?": [
+   "Galen was 2nd century.",
+   "Rhazes separated smallpox from measles.",
+   "Sydenham was 17th century.",
+   "Morgagni was 18th century."
+  ],
+  "Thomas Sydenham is remembered for describing:": [
+   "Virchow.",
+   "Gout and dropsy.",
+   "Koch.",
+   "Watson and Crick."
+  ],
+  "Morgagni's 1761 treatise marked the birth of:": [
+   "20th century.",
+   "Gall.",
+   "Linking symptoms to organ lesions.",
+   "Pasteur and Koch."
+  ],
+  "Who described leukaemia in 1846 and brought cell theory to pathology?": [
+   "Virchow.",
+   "Germs and vaccines.",
+   "Antisepsis.",
+   "Tuberculosis."
+  ],
+  "Joseph Lister is known for:": [
+   "Watson and Crick.",
+   "Koch.",
+   "Gall.",
+   "Carbolic acid antisepsis."
+  ],
+  "Robert Koch received the Nobel Prize in 1905 for:": [
+   "Virchow.",
+   "His work on tuberculosis.",
+   "Sydenham.",
+   "Pasteur."
+  ],
+  "The triumph of germ theory in the 1880s shifted the concept of disease toward:": [
+   "Older theory.",
+   "Not this.",
+   "Disease came from outside invaders.",
+   "Older theory."
+  ],
+  "Autopsies for retrospective diagnosis date back to the:": [
+   "Too late.",
+   "13th century.",
+   "Too early.",
+   "Too late."
+  ],
+  "Phrenology, proposed by Franz Gall, is presented as an example of:": [
+   "Not this.",
+   "Accepted in its time, later disproved.",
+   "No longer used.",
+   "Not this."
+  ],
+  "Pathology derives from the Greek for the study of:": [
+   "Pathos means suffering.",
+   "That is physiology.",
+   "That is pharmacology.",
+   "Not this."
+  ],
+  "Pathology 'has always been practised' because:": [
+   "People always wondered about illness and death.",
+   "Not true.",
+   "Not true.",
+   "It had no name for long."
+  ],
+  "The concept of normality:": [
+   "Not fixed.",
+   "It shifts as knowledge grows.",
+   "It has changed.",
+   "Not settled."
+  ],
+  "Modern prognosis relies on:": [
+   "Older theory.",
+   "Statistics.",
+   "Renaissance tool.",
+   "Not modern."
+  ],
+  "Through history, therapeutic rationales were usually applied:": [
+   "They had rationales.",
+   "Usually after.",
+   "Explanations came after finding what worked.",
+   "Not only."
+  ],
+  "Malpractice lawsuits are linked to which function of pathology?": [
+   "Not this.",
+   "Not this.",
+   "Proving or refuting an explanation.",
+   "Not this."
+  ],
+  "A physiological theory of disease looks at:": [
+   "That is ontological.",
+   "Not this.",
+   "That is ontological.",
+   "Disease as a state of the person."
+  ],
+  "Under supernatural theories, treatment aimed at:": [
+   "Restoring integrity, righting wrongs.",
+   "Not this.",
+   "Humoral theory.",
+   "Germ theory."
+  ],
+  "Which modern attitude echoes supernatural thinking?": [
+   "Scientific.",
+   "Thinking illness is deserved.",
+   "Scientific.",
+   "Scientific."
+  ],
+  "Job's patience is cited to illustrate:": [
+   "Not this.",
+   "Not this.",
+   "Chronic illness as a trial.",
+   "Not this."
+  ],
+  "Hippocratic pathology had how many themes?": [
+   "Not this.",
+   "Not this.",
+   "Five themes.",
+   "Not this."
+  ],
+  "Symptoms of the Sacred Disease described by Hippocrates include:": [
+   "Suggests TB.",
+   "Not this.",
+   "Not this.",
+   "Falls, shaking, loss of consciousness."
+  ],
+  "Which exception did humoral (physiological) theory admit?": [
+   "It had some.",
+   "No germ theory then.",
+   "Not this.",
+   "Injury and bad air."
+  ],
+  "Uroscopy was:": [
+   "Examining urine to diagnose.",
+   "Not this.",
+   "Not this.",
+   "Not this."
+  ],
+  "Nosologists treated diseases as:": [
+   "Germ theory.",
+   "Not this.",
+   "Anatomical pathology.",
+   "Entries in classification tables."
+  ],
+  "What made anatomy irrelevant at the bedside two centuries ago?": [
+   "Not true.",
+   "Not true.",
+   "Lesions were hidden and could not be fixed.",
+   "Not everywhere."
+  ],
+  "Morgagni's treatise contained:": [
+   "No DNA then.",
+   "Not this.",
+   "Not this.",
+   "An index of diseases and an index of lesions."
+  ],
+  "In the 19th century 'phthisis' or 'consumption' became:": [
+   "Not this.",
+   "Not this.",
+   "Not this.",
+   "Tuberculosis."
+  ],
+  "From the 1830s diseases were classified by:": [
+   "Microscopic tissue changes.",
+   "Older theory.",
+   "Astrology.",
+   "Nosology."
+  ],
+  "'One could have disease even if not feeling sick' follows from:": [
+   "Not this.",
+   "Not this.",
+   "Diagnosis by findings, not feelings.",
+   "Not this."
+  ],
+  "Joseph Meister is associated with:": [
+   "Not him.",
+   "First person given Pasteur's rabies vaccine.",
+   "Not him.",
+   "Not him."
+  ],
+  "'The lab coat' era refers to:": [
+   "Not this.",
+   "Not this.",
+   "Not this.",
+   "Laboratory medicine in hospitals."
+  ],
+  "Why could germ theory not explain everything?": [
+   "The host matters too.",
+   "Not true.",
+   "Not the reason.",
+   "Not true."
+  ],
+  "Paleopathology uses molecular tools to:": [
+   "Not this.",
+   "Not this.",
+   "Study diseases in ancient remains.",
+   "Not this."
+  ],
+  "Epigenetics is presented as:": [
+   "Blending inside and outside causes.",
+   "It is not purely external.",
+   "It is relevant.",
+   "It is not purely internal."
+  ],
+  "Blaming patients and stigmatising communities are dangers of:": [
+   "Not this.",
+   "Not this.",
+   "Not this.",
+   "Pushing today's model too far."
+  ]
+ },
+ "history-pharmacology": {
+  "The Greek word 'pharmakon' means:": [
+   "It also meant poison.",
+   "It also meant remedy.",
+   "One word for drug, remedy and poison.",
+   "Plants were sources, not the meaning."
+  ],
+  "'Similia similibus curantur' is the principle behind:": [
+   "Vaccination uses weakened germs, not this principle.",
+   "'Like cures like': homeopathy.",
+   "Surgery cuts.",
+   "Antibiotics kill germs."
+  ],
+  "Theriac and Mithridate were:": [
+   "Antibiotics came in the 20th century.",
+   "Not hormones.",
+   "Complex mixtures meant to counter poisons.",
+   "Not anaesthetics."
+  ],
+  "In the 15th century, which metal was used to treat syphilis?": [
+   "Mercury, toxic but used for centuries.",
+   "Not the classic one.",
+   "Not the classic one.",
+   "Used as an emetic, not the syphilis classic."
+  ],
+  "Apothecaries were:": [
+   "Barber-surgeons trained that way.",
+   "Alchemists were different.",
+   "They prepared and sold remedies.",
+   "Physicians read the texts."
+  ],
+  "Insulin was first used to treat diabetic children in:": [
+   "Too late.",
+   "Toronto, 1922.",
+   "Too early.",
+   "Too late."
+  ],
+  "Who won the Nobel Prize for insulin in 1923?": [
+   "Banting and Macleod.",
+   "Best and Collip shared the money, not the prize.",
+   "Fleming won for penicillin in 1945.",
+   "Best was left out of the prize."
+  ],
+  "James Lind (1747) is remembered for a trial on:": [
+   "Not Lind.",
+   "Citrus fruit cured scurvy in sailors.",
+   "Not Lind.",
+   "Not Lind."
+  ],
+  "Randomisation of treated and control groups was introduced in the:": [
+   "Too early.",
+   "Too late.",
+   "Untreated controls came then, not randomisation.",
+   "The 1940s (streptomycin trial, 1948)."
+  ],
+  "The thalidomide catastrophe affected about:": [
+   "About 10,000 children in 25 countries.",
+   "Too few.",
+   "Too many.",
+   "Far too few."
+  ],
+  "Frances Oldham Kelsey (1962) is known for:": [
+   "Fleming.",
+   "Collip.",
+   "Hahnemann.",
+   "She blocked thalidomide in the USA."
+  ],
+  "Galenical pharmacology relied on:": [
+   "Metals came with Paracelsus.",
+   "No antibiotics then.",
+   "Rebalancing humours and nature's healing.",
+   "No synthetic drugs then."
+  ],
+  "Which is listed among the 'magic problems' of magic bullets?": [
+   "Drugs do have side effects.",
+   "Not a problem.",
+   "They did not eradicate all.",
+   "Resistance and hospital infections."
+  ],
+  "Which US president's death is used as an opening example in the lecture?": [
+   "Not the example.",
+   "Zachary Taylor, after heavy treatment in 1850.",
+   "Not the lecture's example.",
+   "Not the example."
+  ],
+  "The lecture's opening principle is:": [
+   "Galileo.",
+   "First, do no harm.",
+   "Surgery.",
+   "Homeopathy."
+  ],
+  "Which of these was a way therapies were discovered?": [
+   "Mostly by watching, accident and trial and error.",
+   "Not only.",
+   "Not only.",
+   "Not only."
+  ],
+  "'Contraria contrariis curantur' means:": [
+   "That is primum non nocere.",
+   "Treat by the opposite.",
+   "That is homeopathy.",
+   "That is vis medicatrix naturae."
+  ],
+  "Theriac takes its name from:": [
+   "That is Mithridate, after King Mithridates.",
+   "Not a metal.",
+   "Not a plant.",
+   "Therion: wild beast, for venomous bites."
+  ],
+  "Drug resistance is presented as an example of:": [
+   "Growing awareness of drugs' limits.",
+   "Not this.",
+   "Not this.",
+   "Not this."
+  ],
+  "Non-drug remedies in Greco-Roman medicine included:": [
+   "Not antibiotics.",
+   "Jenner came in 1798.",
+   "Diet, lifestyle, bloodletting, baths, exercise.",
+   "Insulin came in 1922."
+  ],
+  "The Chelsea Physic Garden illustrates:": [
+   "Not this.",
+   "Gardens growing medicinal plants for teaching.",
+   "Not this.",
+   "Lind ran that."
+  ],
+  "Which drug classification is by physiological effect?": [
+   "By form.",
+   "Laxatives, emetics, narcotics: what they do.",
+   "By age.",
+   "By use."
+  ],
+  "The French Revolution's influence on pharmacology was to:": [
+   "The reverse.",
+   "The reverse.",
+   "Not this.",
+   "Simple, pure drugs replaced complex mixtures."
+  ],
+  "'Why give a pill when you can cut and cure?' refers to:": [
+   "Not this.",
+   "Surgery's rise after anaesthesia and antisepsis.",
+   "Not this.",
+   "Not this."
+  ],
+  "Magic bullets were sought after acceptance of:": [
+   "Not this.",
+   "Not this.",
+   "Once germs were known, drugs to hit them were sought.",
+   "Not this."
+  ],
+  "Before insulin, diabetic children were kept alive by:": [
+   "Not metals.",
+   "Near-starvation diets.",
+   "Not surgery.",
+   "Not antibiotics."
+  ],
+  "James Collip's role in the insulin story was:": [
+   "He did not win it.",
+   "Not his role.",
+   "He purified the extract for use.",
+   "Not him."
+  ],
+  "Untreated control groups appeared in the:": [
+   "The 1900s.",
+   "That is randomisation.",
+   "Too late.",
+   "Lind compared treatments, without an untreated group."
+  ],
+  "Blinding and standardisation of trials date from:": [
+   "Lind.",
+   "Helsinki.",
+   "After 1940.",
+   "Too early."
+  ],
+  "Which question does the lecture raise about life expectancy?": [
+   "Not the question.",
+   "Whether drugs really explain its rise.",
+   "It has risen.",
+   "Not the question."
+  ],
+  "Nosocomial infections are:": [
+   "Not rare.",
+   "Not only viral.",
+   "Not this.",
+   "Caught in hospital."
+  ],
+  "Thalidomide harm spread across about:": [
+   "Too many.",
+   "Too few.",
+   "Too few.",
+   "About 25 countries."
+  ],
+  "The lesson from Frances Oldham Kelsey is that:": [
+   "Careful licensing protects patients.",
+   "The opposite.",
+   "Thalidomide proved the opposite.",
+   "Not the lesson."
+  ]
+ },
+ "history-physiology": {
+  "According to Galen, where was the animal spirit located?": [
+   "The lungs added air to make vital spirit.",
+   "The liver made natural spirit.",
+   "Animal spirit was in the brain and nerves.",
+   "The heart held vital spirit."
+  ],
+  "Who first described the pulmonary circulation in the 13th century?": [
+   "Harvey described the whole circulation in 1628.",
+   "Galen thought blood crossed through pores in the heart.",
+   "Ibn al-Nafis, in 13th-century Cairo.",
+   "Descartes came in the 17th century."
+  ],
+  "William Harvey's key contribution was:": [
+   "Not Harvey.",
+   "That was Galvani.",
+   "That was Claude Bernard.",
+   "He showed blood circulates, pumped by the heart (1628)."
+  ],
+  "Descartes placed the human soul in the:": [
+   "Not Descartes.",
+   "Not Descartes.",
+   "The pineal gland.",
+   "Not Descartes."
+  ],
+  "'Iatromechanism' compares the human body to:": [
+   "The body seen as a machine, like a clock.",
+   "Not this.",
+   "That is closer to iatrochemistry.",
+   "Not this."
+  ],
+  "John Mayow's candle-and-mouse experiment supported the idea that:": [
+   "That was Galvani.",
+   "That was Descartes.",
+   "That was Galen.",
+   "Breathing and burning use the same part of air."
+  ],
+  "Animal electricity was discovered by:": [
+   "Galileo measured, not this.",
+   "Galvani, with frog legs.",
+   "Osler was a teacher of medicine.",
+   "Comte founded positivism."
+  ],
+  "The Bell-Magendie law concerns:": [
+   "Harvey.",
+   "Ventral roots are motor, dorsal roots sensory.",
+   "Beaumont.",
+   "Legallois."
+  ],
+  "The concept of the 'milieu intérieur' is attributed to:": [
+   "Claude Bernard.",
+   "His teacher, known for nerve roots.",
+   "Studied digestion.",
+   "Studied circulation."
+  ],
+  "William Beaumont studied digestion thanks to:": [
+   "Not his method.",
+   "Not his method.",
+   "Not his method.",
+   "Alexis St. Martin's gastric fistula."
+  ],
+  "The first Nobel Prize in Physiology or Medicine was awarded in:": [
+   "Too early.",
+   "1901.",
+   "Too late.",
+   "Too late."
+  ],
+  "The first principle of the Nuremberg Code (1947) is:": [
+   "A later principle.",
+   "A later principle.",
+   "Voluntary informed consent comes first.",
+   "A later principle."
+  ],
+  "Positivism in 19th-century physiology is associated with:": [
+   "Descartes was 17th century.",
+   "Servetus was 16th century.",
+   "Galen was antiquity.",
+   "Auguste Comte."
+  ],
+  "Which pair correctly matches a dualism in the history of physiology?": [
+   "Not a pair from the lecture.",
+   "Not a pair from the lecture.",
+   "Thinking versus testing.",
+   "Not a pair from the lecture."
+  ],
+  "Physiology derives from the Greek for:": [
+   "That is surgery (cheirourgia).",
+   "Not this.",
+   "That is pathology.",
+   "Physis means nature."
+  ],
+  "Dividing functions into smaller tasks such as mastication or absorption reflects:": [
+   "Speculation does not test.",
+   "Teleology asks about purpose.",
+   "Physiology studies each task as a process.",
+   "Vitalism invokes life forces."
+  ],
+  "Vitalism holds that:": [
+   "Not its claim.",
+   "Life has its own forces beyond physics.",
+   "That is mechanism.",
+   "That is materialism."
+  ],
+  "Teleology is:": [
+   "Explaining by purpose.",
+   "That is the opposite approach.",
+   "That is speculation.",
+   "That is empiricism."
+  ],
+  "In Galen's scheme, the vital spirit was:": [
+   "That was animal spirit.",
+   "Blood charged with air from the lungs.",
+   "Not the soul itself.",
+   "That was natural spirit."
+  ],
+  "Galen postulated pores in the heart because:": [
+   "He could not see them.",
+   "Harvey came 1,400 years later.",
+   "They do not exist.",
+   "He could not dissect humans."
+  ],
+  "The Galenic faculties of each organ were:": [
+   "These are nerve types.",
+   "Those are humoral qualities.",
+   "Attract, retain, alter, eliminate.",
+   "Not this."
+  ],
+  "Why did Galen's physiology appeal to the medieval church?": [
+   "His life force fitted the idea of a soul.",
+   "Not the reason.",
+   "Not the reason.",
+   "It did not."
+  ],
+  "Michael Servetus was burned alive in 1553 after:": [
+   "Not the reason.",
+   "Not him.",
+   "Not him.",
+   "His heretical book included the pulmonary circulation."
+  ],
+  "Galileo's maxim quoted in the lecture is:": [
+   "Measure what can be measured.",
+   "Harvey's idea.",
+   "Descartes' method.",
+   "Mayow's idea."
+  ],
+  "Descartes claimed the heart:": [
+   "That was Harvey.",
+   "He saw it as a furnace heating blood.",
+   "He put the soul in the pineal gland.",
+   "That was Galen's liver."
+  ],
+  "Critics of Cartesian dualism argued that:": [
+   "Not their argument.",
+   "Not their argument.",
+   "Mind and body clearly interact.",
+   "Not their argument."
+  ],
+  "For Descartes, a sick man is:": [
+   "Not his view.",
+   "A badly made clock, still following natural law.",
+   "Not his view.",
+   "Still under natural law."
+  ],
+  "Mayow found that only some air could:": [
+   "Not his finding.",
+   "Only part of air keeps a flame and life going.",
+   "Not his finding.",
+   "Not his finding."
+  ],
+  "Legallois discovered:": [
+   "That was Bernard.",
+   "That was Galvani.",
+   "The breathing centre in the medulla.",
+   "That was Bell and Magendie."
+  ],
+  "19th-century physiology used:": [
+   "Cadavers for anatomy, live animals for experiments.",
+   "No computers then.",
+   "Live animals were used too.",
+   "Animals were used."
+  ],
+  "Physiology became a separate discipline when:": [
+   "It was already separate.",
+   "Too early.",
+   "Not this.",
+   "It gained its own institutes, chairs and journals."
+  ],
+  "Alexis St. Martin is remembered for:": [
+   "Not him.",
+   "His fistula let Beaumont watch digestion.",
+   "Not him.",
+   "Laennec invented the stethoscope."
+  ],
+  "Historians regard chance in discovery as:": [
+   "Chance helps only a prepared mind.",
+   "Not the only factor.",
+   "It plays some role.",
+   "Not the master."
+  ],
+  "William Osler introduced physiology in medical education as:": [
+   "Not his phrase.",
+   "'The growth of truth'.",
+   "Not his phrase.",
+   "He valued it."
+  ],
+  "Santorio is cited as an example of:": [
+   "Too early for Nobel.",
+   "Not him.",
+   "He weighed himself for years.",
+   "Not him."
+  ],
+  "The Declaration of Helsinki dates from:": [
+   "Too late.",
+   "The lecture gives 1968 (first adopted 1964, often revised).",
+   "First Nobel.",
+   "Nuremberg Code."
+  ],
+  "Neurosciences are given as an example of:": [
+   "Not this.",
+   "Not this.",
+   "Not this.",
+   "20th-century specialisation."
+  ],
+  "Which principle of the Nuremberg Code concerns the researcher?": [
+   "Only qualified scientists may experiment.",
+   "Concerns the subject.",
+   "Concerns the subject.",
+   "Concerns the purpose."
+  ],
+  "Under the Nuremberg Code, an experiment expected to cause death:": [
+   "Not allowed.",
+   "Not allowed.",
+   "It must not be done.",
+   "Consent does not make it allowed."
+  ]
+ },
+ "history-surgery": {
+  "The word 'surgery' derives from the Greek for:": [
+   "Cheir (hand) and ergon (work).",
+   "Not this.",
+   "Not this.",
+   "Not this."
+  ],
+  "The Edwin Smith Papyrus (1600 BC) contains:": [
+   "48 cases with diagnosis and treatment.",
+   "Theriac came later.",
+   "That is Hammurabi's code.",
+   "Ether came in the 1840s."
+  ],
+  "Under the Babylonian code, a surgeon who hurt a free man:": [
+   "Not the penalty.",
+   "His hands were cut off.",
+   "Not the penalty.",
+   "Not for a free man."
+  ],
+  "Medieval surgery was dominated by the work of:": [
+   "Renaissance.",
+   "Al-Zahrawi (Albucasis).",
+   "Antiquity.",
+   "19th century."
+  ],
+  "'I bandage them but God heals them' is attributed to:": [
+   "Heart transplant.",
+   "Thyroid surgery.",
+   "Antisepsis.",
+   "Ambroise Paré."
+  ],
+  "Historically, surgeons were trained by:": [
+   "That was physicians.",
+   "That was physicians.",
+   "Apprenticeship among barbers.",
+   "Not only."
+  ],
+  "The word 'anaesthesia' came with the use of:": [
+   "Old pain relief.",
+   "Ether in the 1840s.",
+   "Chloroform came in 1847.",
+   "Old pain relief."
+  ],
+  "Semmelweis (1847) introduced:": [
+   "Morton, 1846.",
+   "Lister, 1867.",
+   "Halsted era.",
+   "Chlorinated lime hand-washing."
+  ],
+  "Charles McBurney first described:": [
+   "Barnard.",
+   "Not him.",
+   "Acute appendicitis and its point.",
+   "Murray."
+  ],
+  "The first surgeon to win a Nobel Prize (1909) was:": [
+   "16th century.",
+   "Open-heart surgery.",
+   "Kocher, thyroid surgery.",
+   "1990."
+  ],
+  "The first successful heart transplant (1967) was performed by:": [
+   "Open-heart pioneer.",
+   "Thyroid.",
+   "Kidney transplant.",
+   "Barnard, Cape Town."
+  ],
+  "The two main challenges of modern surgery were:": [
+   "Pain and infection.",
+   "Not the main ones.",
+   "Not the main ones.",
+   "Not the main ones."
+  ],
+  "George Ross's quote contrasts:": [
+   "Not this.",
+   "Not this.",
+   "Cutting off a leg versus saving it.",
+   "Not this."
+  ],
+  "Surgery is described as:": [
+   "The oldest medical activity.",
+   "Not this.",
+   "The opposite.",
+   "Far older."
+  ],
+  "Elective surgery differs from urgent surgery by being:": [
+   "Not this.",
+   "Not this.",
+   "Not this.",
+   "A deliberate choice, not a necessity."
+  ],
+  "Tafoughalt (Pigeons' cave) provides evidence of:": [
+   "Not this.",
+   "Not this.",
+   "Prehistoric jaw surgery in Morocco.",
+   "Not this."
+  ],
+  "Army ants were used as:": [
+   "Their jaws closed wounds like sutures.",
+   "Not this.",
+   "Not this.",
+   "Not this."
+  ],
+  "Splints to set fractures date from about:": [
+   "Edwin Smith Papyrus.",
+   "Too early.",
+   "About 2400 BC.",
+   "Too late."
+  ],
+  "The Edwin Smith Papyrus is kept at:": [
+   "Not there.",
+   "Not there.",
+   "Not there.",
+   "New York Academy of Medicine."
+  ],
+  "Egyptian embalming contributed to surgery by:": [
+   "Practice suturing bodies.",
+   "Not this.",
+   "Not this.",
+   "Not this."
+  ],
+  "Al-Zahrawi's work reached Europe through:": [
+   "Latin translation.",
+   "Not this.",
+   "Not this.",
+   "Not this."
+  ],
+  "In the pre-modern era, physicians differed from surgeons by:": [
+   "That described surgeons.",
+   "That was surgeons.",
+   "That was surgeons.",
+   "University study and Greek texts."
+  ],
+  "The Royal College of Physicians of England was founded in:": [
+   "Too late.",
+   "Too late.",
+   "1518.",
+   "Too late."
+  ],
+  "French surgeons rose to eminence during:": [
+   "Too late.",
+   "Napoleonic wars.",
+   "Too early.",
+   "Too early."
+  ],
+  "Before anaesthesia, surgeons used:": [
+   "Some aids existed.",
+   "Alcohol, opium, bleeding to faint.",
+   "Ether came later.",
+   "Chloroform came later."
+  ],
+  "Thomas Eakins's 1875 portrait shows:": [
+   "Not him.",
+   "Not him.",
+   "Not him.",
+   "Samuel Gross operating."
+  ],
+  "Rubber gloves were patented in:": [
+   "1878.",
+   "Semmelweis.",
+   "Kocher's Nobel.",
+   "Lister."
+  ],
+  "The first gall-bladder operation dates from:": [
+   "Too late.",
+   "Too late.",
+   "1867.",
+   "Too late."
+  ],
+  "The first open-heart operation used:": [
+   "Not then.",
+   "Not then.",
+   "Came later.",
+   "Cooling the body slowed the heart."
+  ],
+  "Joseph Murray won the Nobel Prize in:": [
+   "His first kidney transplant year.",
+   "1990.",
+   "Too late.",
+   "Barnard's transplant."
+  ],
+  "Plastic surgery developed mainly because of:": [
+   "Not the main driver.",
+   "War wounds.",
+   "Not this.",
+   "Not this."
+  ],
+  "Less invasive modern procedures include:": [
+   "Laparoscopy, microsurgery, laser.",
+   "Ancient.",
+   "Old.",
+   "Old."
+  ],
+  "Surgical polemics discussed in the lecture include:": [
+   "Settled.",
+   "Cost and aesthetic versus necessary surgery.",
+   "Old debate.",
+   "Old debate."
+  ]
+ },
+ "history-technology": {
+  "Laennec invented the stethoscope in 1816 because:": [
+   "Not the trigger.",
+   "Putting his ear to a young woman's chest was improper.",
+   "He was not deaf.",
+   "X-rays came in 1895."
+  ],
+  "Laennec died of:": [
+   "Not him.",
+   "Not him.",
+   "Not him.",
+   "Tuberculosis, the disease he studied."
+  ],
+  "Who initiated the neuron theory and described synapses?": [
+   "Microbes, 17th century.",
+   "X-rays.",
+   "Ramón y Cajal.",
+   "Electron microscope."
+  ],
+  "The electron microscope dates from:": [
+   "1931, Ruska and Knoll.",
+   "Asilomar.",
+   "Too early.",
+   "Van Leeuwenhoek's era."
+  ],
+  "X-rays were discovered by Röntgen in:": [
+   "Stethoscope.",
+   "1895.",
+   "Electron microscope.",
+   "Asilomar."
+  ],
+  "Chronophotography was mainly used to study:": [
+   "Not this.",
+   "Not this.",
+   "Fast photo series captured movement.",
+   "Not this."
+  ],
+  "The Asilomar conference (1975) addressed:": [
+   "Safe rules for recombinant DNA work.",
+   "1816.",
+   "1979.",
+   "Lister."
+  ],
+  "High blood pressure is cited as an example of:": [
+   "Not contagious.",
+   "Not surgical.",
+   "The cuff turned a number into a disease.",
+   "The opposite."
+  ],
+  "According to Laennec, doctors should listen to:": [
+   "Not his view.",
+   "Not his view.",
+   "Not his view.",
+   "Both the chest and the story."
+  ],
+  "Which was the first diagnostic instrument to achieve international popularity?": [
+   "Research tool first.",
+   "Came later.",
+   "Spread later.",
+   "The stethoscope."
+  ],
+  "Einstein's 1931 quote in the lecture asks technical endeavours to focus on:": [
+   "Man and his fate.",
+   "Not his point.",
+   "Not his point.",
+   "Not his point."
+  ],
+  "Laennec is nicknamed:": [
+   "Not him.",
+   "For his cylinder, the stethoscope.",
+   "Not him.",
+   "Not him."
+  ],
+  "Laennec's first stethoscope was:": [
+   "Later design.",
+   "Later design.",
+   "A rolled-up notebook.",
+   "Not this."
+  ],
+  "The stethoscope allowed:": [
+   "Imaging does that.",
+   "Linking sounds to lesions in the living.",
+   "Microscopy does that.",
+   "The cuff does that."
+  ],
+  "Laennec died at age:": [
+   "45, in 1826.",
+   "Too old.",
+   "Too young.",
+   "Too old."
+  ],
+  "Van Leeuwenhoek was:": [
+   "Dutch, from Delft.",
+   "No.",
+   "No.",
+   "No."
+  ],
+  "Ramón y Cajal received the Nobel Prize in:": [
+   "Too late.",
+   "1906, shared with Golgi.",
+   "First prize year.",
+   "Too late."
+  ],
+  "The electron microscope helped understand:": [
+   "Not this.",
+   "Not this.",
+   "Cells at the molecular level.",
+   "Not this."
+  ],
+  "Photography was invented in the:": [
+   "Too late.",
+   "Too late.",
+   "1820s, Niépce.",
+   "Too early."
+  ],
+  "Modern imaging listed in the lecture includes:": [
+   "Not only.",
+   "Not only.",
+   "Older tools.",
+   "Ultrasound, CT and MRI."
+  ],
+  "Using bacteria to produce human proteins is an application of:": [
+   "Recombinant DNA, e.g. human insulin.",
+   "Not this.",
+   "Not this.",
+   "Not this."
+  ],
+  "Stem-cell use raises questions of:": [
+   "Bioethics.",
+   "Not this.",
+   "Not this.",
+   "Not this."
+  ],
+  "Technology produced a revolution in:": [
+   "Not this.",
+   "How disease itself is defined.",
+   "Not this.",
+   "Diagnosis too."
+  ],
+  "Which paradox does the lecture raise?": [
+   "Progress has side effects and moves 'normal'.",
+   "Not true.",
+   "Not the claim.",
+   "Not the claim."
+  ]
+ },
  "parasito-amoebiasis": {
   "Which amoeba is pathogenic in humans?": [
    "E. coli is harmless.",

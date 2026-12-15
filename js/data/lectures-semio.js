@@ -7086,6 +7086,40 @@ SINA.lectures["semio-resp-symptoms"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Cough by duration</strong>: <strong>acute under 3 weeks</strong>, <strong>subacute 3 to 8</strong> (the post-viral cough lives here), <strong>chronic over 8</strong>. <strong>Chronic bronchitis</strong> is defined as a productive cough <strong>at least 3 months a year for 2 consecutive years</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>When the cough happens tells you the cause</strong>: <strong>nocturnal or supine</strong> → GERD, asthma, left heart failure · <strong>morning</strong> → bronchiectasis, chronic bronchitis · <strong>postprandial</strong> → GERD · <strong>on exercise</strong> → asthma or left heart failure · <strong>bitonal</strong> → <strong>recurrent nerve</strong> compression · painful → pleural or parietal involvement."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Sputum appearance</strong>: <strong>frothy, white, sometimes salmon-pink</strong> → pulmonary oedema · <strong>pearly (Laennec's pearls)</strong> → asthma · purulent → pus · <strong>foul-smelling</strong> → anaerobes. Quantities: <strong>excessive over 30 mL/day</strong>, <strong>bronchorrhoea over 100 mL/day</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>A vomica names its source by what comes up</strong>: <strong>clear liquid</strong> → hydatid cyst · <strong>pus</strong> → abscess · <strong>pus and bile</strong> → liver abscess with a bronchial fistula · <strong>chocolate pus</strong> → amoebic abscess."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Haemoptysis against haematemesis</strong>: coughed up, <strong>bright red and frothy</strong>, on a respiratory history — against vomited, <strong>dark, not aerated, with food debris</strong>, on a digestive one. Volumes: low under 50 mL, medium 300–500, <strong>high over 500 mL</strong> at once or in 24 h — and <strong>whatever the amount it is an emergency</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why a lung lesion can be painless</strong>: <strong>the lung and bronchi are barely sensitive</strong>; the <strong>pleura, mediastinum and chest wall</strong> are intensely so. <strong>A lung lesion hurts only once it reaches the wall</strong> — which is why a sudden stabbing pain suggests pneumothorax and a progressive one bronchial cancer."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Chest pain, the discriminating clues</strong>: <strong>acute coronary syndrome</strong> — retrosternal oppression to both arms, shoulders or jaw · <strong>pulmonary embolism</strong> — phlebitis, bed rest or surgery, pleural pain, haemoptysis · <strong>aortic dissection</strong> — intense, median, <strong>to the back</strong>, older hypertensive man · <strong>pericarditis</strong> — worse on cough and inspiration, <strong>better leaning forward</strong> · <strong>oesophageal rupture</strong> — after vomiting."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Dyspnoea, the words that carry a diagnosis</strong>: <strong>inspiratory</strong> → high, laryngotracheal obstruction · <strong>expiratory</strong> → low obstruction, asthma · <strong>orthopnoea</strong> → lying flat · <strong>platypnoea</strong> → on sitting up · waking the patient and making them sit up → <strong>heart failure</strong>. Normal breathing is about <strong>16/min</strong>."
+  }
+ ],
  "cards": [
   {
    "id": "c0",
@@ -11015,6 +11049,40 @@ SINA.lectures["semio-resp-exam"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Four stages, always in this order</strong>: <strong>inspection, palpation, percussion, auscultation</strong> — compared side to side, then grouped into a syndrome."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Rates</strong>: normal adult <strong>12 to 20</strong> · neonate and infant <strong>30 to 60</strong> · <strong>polypnoea above 20</strong>, <strong>bradypnoea below 12</strong> in an adult. Watching a patient undress can itself reveal <strong>undressing dyspnoea</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Signs of increased work of breathing</strong>: accessory muscles (sternocleidomastoid, scalenes), nasal flaring, <strong>retractions</strong> (intercostal, subcostal, supra-sternal), grunting, pursed lips, and <strong>paradoxical breathing</strong> — the abdomen moving in as the chest moves out. The <strong>tripod position</strong> props the accessory muscles and pushes the abdomen up against a flattened diaphragm."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Digital clubbing, how it is actually tested</strong>: the <strong>Lovibond angle</strong> between nail base and skin reaches <strong>180 degrees or more</strong> (normal about 160), and the <strong>Schamroth test</strong> — nail to nail — <strong>loses its diamond window</strong>. It points to a cause of <strong>chronic hypoxaemia</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Tactile fremitus in one line</strong>: <strong>solid lung carries the voice, air and fluid damp it</strong>. <strong>Increased</strong> in <strong>pneumonia</strong>; <strong>decreased or abolished</strong> in <strong>pleurisy, pneumothorax, atelectasis and an emphysema bulla</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Percussion</strong>: healthy lung is <strong>clear and resonant</strong>; <strong>frank dullness</strong> means fluid or solid (pleurisy, consolidation); <strong>hyperresonance</strong> means excess air (<strong>pneumothorax, emphysema</strong>). Liver and heart are dull, the gastric air sac sonorous."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The four-column table that answers most questions</strong>: <strong>consolidation</strong> — dull, bronchial breathing, coarse crackles, <strong>vocal resonance increased</strong> · <strong>pleural effusion</strong> — dull, <strong>breath sounds abolished</strong>, resonance decreased · <strong>pneumothorax</strong> — <strong>hyperresonant</strong>, abolished, no added sounds · <strong>fibrosis and pulmonary oedema</strong> — normal percussion with <strong>fine crackles</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Added sounds, by what they sound like</strong>: <strong>wheeze</strong> — whistling, narrowed airways · <strong>rhonchi</strong> — low-pitched snoring · <strong>coarse crackles</strong> — ‘rice krispies’, air entering a collapsed airway · <strong>fine crackles</strong> — ‘velcro’, fluid or fibrosis · <strong>pleural rub</strong> — a foot in fresh snow · <strong>stridor</strong> — inspiratory, musical, <strong>monophonic</strong>, from the upper airway."
   }
  ],
  "cards": [
@@ -17152,6 +17220,40 @@ SINA.lectures["semio-resp-syndromes"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The one rule behind the whole table</strong>: <strong>fluid or air between lung and wall damps fremitus and breath sounds; solid lung carries them</strong>. So <strong>consolidation and a cavity raise fremitus</strong>, while <strong>effusion, pneumothorax and emphysema lower it</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Which way the mediastinum moves</strong>: a <strong>large effusion or pneumothorax pushes it away</strong>; a <strong>retracted consolidation pulls it towards</strong> the lesion."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Pleural effusion</strong>: progressive pain, dry cough, dyspnoea · <strong>dullness with reduced fremitus and breath sounds</strong> · X-ray a <strong>homogeneous opacity with a meniscus</strong> and a blunted costophrenic angle. <strong>No opacity, no puncture</strong>. Thoracentesis is taken <strong>shaving the upper edge of the lower rib</strong>, because the intercostal bundle runs under each rib."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Exudate against transudate</strong>: <strong>albumin over 30 g/L is an exudate</strong> and means inflammation; <strong>under 30 g/L is a transudate</strong> and means a mechanical cause."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Pneumothorax</strong>: sudden stabbing sub-mammary pain, dyspnoea, dry cough · a <strong>distended hemithorax</strong> with <strong>hyperresonance</strong>, low fremitus, absent breath sounds · X-ray <strong>lucency with no markings and a thin visceral pleural line</strong> round the collapsed lung. A <strong>mixed effusion</strong> gives a <strong>dull base under a resonant top</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Consolidation on the film</strong>: a dense, homogeneous, <strong>systematised</strong> opacity — one lobe or segment — containing an <strong>air bronchogram</strong>. <strong>Non-retracted</strong> (pneumonia, infarction) leaves the structures in place; <strong>retracted</strong> (bronchial obstruction or compression) pulls them in and crowds the ribs."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The two emphysema phenotypes</strong>: <strong>centrilobular</strong> = <strong>blue bloater</strong>; <strong>panlobular</strong> = <strong>pink puffer</strong>. Both give a barrel chest, <strong>diffuse hyperresonance</strong>, low fremitus and a widened retrosternal space."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Mediastinal syndrome, nerve by nerve</strong>: <strong>sympathetic</strong> → <strong>Horner</strong> (ptosis, miosis, anhidrosis) — with an apex tumour and bone lysis that is <strong>Pancoast-Tobias</strong> · <strong>phrenic</strong> → hiccups and diaphragm paralysis · <strong>recurrent</strong> → <strong>dysphonia and a bitonal voice</strong> · <strong>vagus</strong> → bradycardia, sialorrhoea. Plus the <strong>superior vena cava syndrome</strong>: eyelid oedema and jugular turgor early, facial and thoracic oedema with collateral veins late."
+  }
+ ],
  "cards": [
   {
    "id": "c0",
@@ -19799,6 +19901,32 @@ SINA.lectures["semio-cv-intro"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "clinic",
+   "html": "<strong>How to take a blood pressure properly</strong>: <strong>3 to 5 minutes of rest</strong>, no blood draw first, a <strong>bare arm</strong> and not through clothing — and <strong>never the arm on a mastectomy side</strong>, because the cuff can set off lymphoedema."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The endocarditis signs of the hand</strong>: <strong>Osler nodes</strong> — raised, <strong>painful</strong>, red, from immune complexes · <strong>Janeway lesions</strong> — small, flat, <strong>painless</strong> · <strong>splinter haemorrhages</strong> — short dark lines under the nails, from microemboli. <strong>Painful = Osler</strong> is the way to keep them apart."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Roth spots</strong> — a red retinal ring with a white centre — are <strong>classic for infective endocarditis but present in only about 2%</strong>, and are <strong>not specific</strong>: diabetes, hypertension and vascular disease give them too."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Why anaemia hides hypoxaemia</strong>: cyanosis needs a certain absolute amount of deoxygenated haemoglobin, so <strong>the lower the haemoglobin, the lower the saturation must fall before it shows</strong> — at Hb 10 g/dL, about 70%. <strong>Cyanosis in a severely anaemic patient therefore means critical illness</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Measuring the jugular venous pressure</strong>: the <strong>right internal jugular</strong> (a straight line to the atrium), head up <strong>15 to 45 degrees</strong> and turned left, press the liver for a few seconds, and measure the top of the column above the sternal angle. <strong>Positive is a sustained rise over 4 cm</strong> — a rise that falls back at once is negative. <strong>It is not a sign of dehydration</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Which failure owns which sign</strong>: <strong>orthopnoea and frothy sputum are left-sided</strong>; <strong>distended neck veins, dependent oedema, ascites and hepatomegaly are right-sided</strong>. Right failure caused by chronic lung disease is <strong>cor pulmonale</strong>."
+  }
+ ],
  "cards": [
   {
    "id": "c0",
@@ -21826,6 +21954,32 @@ SINA.lectures["semio-cv-lhf"] = {
    ]
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Systolic against diastolic failure</strong>: <strong>systolic</strong> — cannot <strong>pump</strong>, the ventricle <strong>dilated, thin-walled</strong>, <strong>EF 40% or less (HFrEF)</strong>, commonest cause <strong>ischaemic heart disease</strong> · <strong>diastolic</strong> — cannot <strong>fill</strong>, the ventricle <strong>thick and stiff</strong>, <strong>EF 50% or more (HFpEF)</strong>, commonest cause <strong>long-standing hypertension</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The numbers to be able to produce</strong>: <strong>SV = EDV − ESV</strong> = 135 − 65 = <strong>70 mL</strong> · <strong>CO = SV × HR</strong> = 70 × 70 ≈ <strong>5 L/min</strong> · <strong>EF = SV / EDV</strong> ≈ <strong>64%</strong>. Scale: <strong>40% or less</strong> systolic failure, 40–50 borderline, <strong>50–70 normal</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Frank-Starling against sympathetic drive</strong>: Frank-Starling raises stroke volume by <strong>raising the EDV</strong> (135 → 175, SV 110); sympathetic activation raises it by <strong>lowering the ESV</strong> (65 → 25, SV 110). Together: EDV 175 with ESV 25 gives <strong>150 mL</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>A normal ejection fraction does not exclude heart failure</strong>, and in advanced disease both forms coexist — <strong>examination alone usually cannot tell them apart</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>How hypertension ends in failure</strong>: pressure rises → pumping is harder → the wall <strong>hypertrophies</strong> → the thick wall <strong>squeezes its own coronaries and needs more oxygen</strong> → contraction weakens. Less blood reaches the kidneys → <strong>RAAS</strong> → fluid retention raises preload, but the ventricle cannot handle the volume, <strong>so fluid leaks out of the vessels</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Acute pulmonary oedema</strong>: <strong>pink frothy sputum</strong>, <strong>orthopnoea</strong>, <strong>paroxysmal nocturnal dyspnoea</strong> — waking <strong>1 to 2 hours</strong> after falling asleep with air hunger — inability to finish a sentence, anxiety, pallor and sweating, with <strong>crackles</strong> at the bases. Fever and focal signs would say pneumonia; wheeze would say asthma."
+  }
+ ],
  "cards": [
   {
    "id": "c0",
@@ -23723,6 +23877,24 @@ SINA.lectures["semio-cv-rhf"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The commonest cause of right heart failure is left heart failure</strong> — pulmonary artery pressure rises and the right ventricle fails behind it, which is <strong>biventricular failure</strong>. The other loads: <strong>ASD and VSD</strong> (a volume load from a left-to-right shunt) and <strong>chronic lung disease</strong>, giving pulmonary hypertension — <strong>cor pulmonale</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Two ways a ventricle answers a load</strong>: the wall <strong>stretches and thins (dilatation)</strong> or <strong>thickens (hypertrophy)</strong> — and either way the ischaemic, irritable cells bring <strong>arrhythmias</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Follow the blood</strong>: pulmonary <strong>arteries</strong> carry <strong>oxygen-poor</strong> blood from the right ventricle, pulmonary <strong>veins</strong> carry <strong>oxygen-rich</strong> blood to the left atrium — the one place in the body where the names and the oxygen content do not match."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Where right-sided congestion shows</strong>: <strong>distended neck veins</strong>, <strong>dependent oedema</strong> and ascites, <strong>hepatomegaly with impaired liver function</strong>, and gut congestion giving <strong>anorexia, GI distress and weight loss</strong>."
+  }
+ ],
  "cards": [
   {
    "id": "c0",
@@ -25147,6 +25319,32 @@ SINA.lectures["semio-cv-angina"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The three anginas in one table</strong>: <strong>stable</strong> — fixed plaque, predictable on exertion, relieved by <strong>rest</strong> · <strong>unstable</strong> — <strong>clot on the plaque</strong>, unpredictable and <strong>at rest</strong>, relieved by <strong>neither rest nor drugs</strong> · <strong>vasospastic (Prinzmetal)</strong> — spasm, often <strong>at night</strong>, answers drugs."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The ECG separates them</strong>: stable and unstable give <strong>subendocardial</strong> ischaemia and <strong>ST depression</strong>; <strong>Prinzmetal</strong> gives <strong>transmural</strong> ischaemia and <strong>ST elevation</strong>. <strong>In all three the myocyte injury is still reversible</strong> — that is what separates angina from infarction."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why a plaque only hurts on exertion</strong>: a stenosis <strong>over 70%</strong> can still supply a resting heart; it is <strong>the rise in demand</strong> that cannot be met, which is why rest relieves it. The same imbalance arises without a plaque when the wall is <strong>thicker and hungrier</strong>: hypertrophic cardiomyopathy, aortic stenosis, hypertension."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why the subendocardium suffers first</strong>: the coronary runs on the <strong>epicardium</strong> and branches inward, so the <strong>subendocardium sits at the end of the supply</strong>. Hypoxia stops oxidative ATP resynthesis while use continues — ADP and AMP accumulate, <strong>adenylate kinase</strong> salvages ATP, and the AMP becomes <strong>adenosine</strong>, one of the mediators of the pain."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>How the pain presents differently</strong>: classically squeezing or heavy, to the <strong>neck, jaw, left arm, shoulders or back</strong>, with dyspnoea and sweating — but in the <strong>elderly</strong> it can be <strong>stomach-area discomfort after meals</strong>, and in <strong>women</strong> burning or tenderness."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Treatment by type</strong>: nitroglycerin for all three; <strong>calcium channel blockers are added for Prinzmetal</strong>. Unstable angina is <strong>the emergency</strong>, often the warning before an infarction: the tissue is <strong>alive but ischaemic</strong>."
+  }
+ ],
  "cards": [
   {
    "id": "c0",
@@ -26564,6 +26762,32 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Conduction, in order</strong>: <strong>SA node</strong> → atria → <strong>AV node</strong> → bundle of His → Purkinje fibres → ventricles, from the apex down and to the left. On the ECG: <strong>P</strong> atrial depolarisation, <strong>QRS</strong> ventricular depolarisation, <strong>T</strong> ventricular repolarisation. <strong>Atrial repolarisation is hidden inside the QRS</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Flutter against fibrillation</strong>: <strong>flutter</strong> is an <strong>organised re-entrant circuit</strong> at <strong>250 to 350 bpm</strong> with <strong>sawtooth F waves</strong> and an often <strong>regular</strong> ventricular response; <strong>fibrillation</strong> is <strong>chaotic</strong> at <strong>350 to 600</strong>, with <strong>no distinct P waves</strong> and an <strong>irregularly irregular</strong> pulse."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>How atrial fibrillation causes a stroke</strong>: the atrium no longer contracts, so blood <strong>stagnates in the left atrial appendage</strong> and clots; the embolus travels <strong>aorta → carotid → cerebral artery</strong>. <strong>The risk is about fivefold</strong>, and it applies to <strong>silent AF</strong> too. It stays arterial — only venous or right-heart clots reach the lungs."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Virchow's triad</strong>: <strong>endothelial injury</strong>, <strong>abnormal flow</strong> (stasis or turbulence) and <strong>hypercoagulability</strong>. <strong>In atrial fibrillation the element is stasis</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The causes of AF are all structural</strong>: <strong>hypertension</strong> (atrial enlargement and fibrosis), <strong>coronary disease</strong> (ischaemia and scarring), <strong>valve disease, especially mitral</strong>, and heart failure or cardiomyopathy."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Flutter is not a benign form of AF</strong> — its stroke risk is increased, only <strong>slightly lower</strong>. AF outnumbers flutter about <strong>9 to 1</strong> and both rise with age."
+  }
+ ],
  "cards": [
   {
    "id": "c0",
@@ -27828,6 +28052,32 @@ SINA.lectures["semio-cv-revision"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The whole story in one line</strong>: risk factors → <strong>endothelial dysfunction</strong> → atherosclerosis → <strong>heart attack</strong> (a clot on a plaque) → heart failure."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Q = ΔP / R</strong>, and the endothelium is the brake: it makes <strong>nitric oxide</strong>, which relaxes vascular smooth muscle. <strong>Lose the NO and add vasoconstrictors</strong> — endothelin-1, angiotensin II, thromboxane A2 — <strong>and you get spasm</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>When the coronaries are actually perfused</strong>: cardiac output happens in systole, but <strong>left coronary flow peaks early in diastole</strong> — about <strong>100 mL/min</strong> against about <strong>40 in systole</strong> — because the contracting wall squeezes its own vessels."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Left against right failure, the signs</strong>: <strong>left</strong> — pulmonary oedema, dyspnoea, <strong>orthopnoea</strong>, paroxysmal nocturnal dyspnoea, crackles, frothy sputum · <strong>right</strong> — <strong>jugular distension</strong>, hepatosplenomegaly, ascites, <strong>dependent pitting oedema</strong> (feet, or sacrum when lying). Pitting grades 1 to 4 run <strong>2, 3–4, 5–6 and 8 mm</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why nitroglycerin still works on a damaged artery</strong>: it is an <strong>exogenous NO donor</strong> acting <strong>directly on the smooth muscle</strong>, so it does not need a healthy endothelium to make the NO."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The global picture (PURE, 21 countries)</strong>: cardiovascular disease leads world deaths at <strong>17.7 million</strong>, ahead of cancer — though <strong>cancer kills twice as many in high-income countries</strong>. <strong>Over 70% of cardiovascular disease is due to modifiable risk factors</strong>, the <strong>metabolic</strong> group largest and <strong>hypertension</strong> the single biggest."
   }
  ],
  "cards": [
@@ -29331,6 +29581,36 @@ SINA.lectures["semio-cv-onsite"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Poiseuille, and the only number that matters clinically</strong>: R = 8ηL / πr⁴, so resistance depends on viscosity, length and <strong>radius to the fourth power</strong> — <strong>halving the radius raises resistance 16-fold</strong>. <strong>Diameter is the biggest minute-to-minute control</strong>, and the <strong>arterioles</strong> are where it is exercised."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The acetylcholine experiment</strong>: with a <strong>healthy</strong> endothelium, ACh raises endothelial Ca²⁺ → NO synthase → <strong>NO</strong> → smooth muscle relaxes → <strong>vasodilatation</strong>. With a <strong>damaged</strong> endothelium there is no NO, so ACh acts <strong>directly on the smooth muscle</strong> and <strong>constricts</strong> it."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The two heart sounds</strong>: <strong>S1</strong> is the closure of the <strong>mitral and tricuspid</strong> valves and <strong>starts systole</strong>; <strong>S2</strong> is the closure of the <strong>aortic then pulmonary</strong> valves and <strong>starts diastole</strong>. The pulse is felt <strong>between S1 and S2</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The four listening areas</strong>: <strong>aortic</strong> — 2nd right intercostal space · <strong>pulmonary</strong> — 2nd left · <strong>tricuspid</strong> — lower end of the sternum · <strong>mitral</strong> — apex, 5th left space in the midclavicular line."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The one rule that times every murmur</strong>: a <strong>leaking valve murmurs while it should be shut</strong>; a <strong>narrowed valve murmurs while it should be open</strong>. AV valves are shut in systole, arterial valves in diastole — so <strong>mitral regurgitation and aortic stenosis are systolic</strong>, <strong>mitral stenosis and aortic regurgitation diastolic</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The cardiac borders on a frontal film</strong>: <strong>right</strong> — ascending aorta, right pulmonary artery, right atrium; <strong>left</strong> — aortic arch, aortopulmonary window, left pulmonary artery, left atrium, left ventricle to the apex. <strong>The right ventricle lies in front and forms no border</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Aortic regurgitation on the numbers</strong>: the aortic pressure goes from 120/80 to about <strong>160/60</strong> — a <strong>wide pulse pressure</strong> — because the ventricle <strong>fills from both the atrium and the aorta</strong>, so it is larger with a thicker wall and a rising end-diastolic pressure."
   }
  ],
  "cards": [
@@ -33597,6 +33877,40 @@ SINA.lectures["semio-gi-exam"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The abdomen reverses the chest order</strong>: <strong>inspection, palpation, percussion, auscultation</strong> — and the whole examination runs <strong>mouth → neck → abdomen → proctological</strong>. The <strong>oesophagus is not accessible</strong>; liver and spleen only partly."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Four mouth signs with a digestive meaning</strong>: <strong>aphthous ulcers</strong> → inflammatory bowel disease · <strong>atrophic glossitis</strong> → <strong>vitamin B12 deficiency</strong> · <strong>oral candidiasis</strong> → fungal, favoured by antibiotics · <strong>angular cheilitis</strong> → <strong>iron deficiency</strong>. In the neck, the node that matters is the <strong>left supraclavicular</strong> one, where digestive cancers metastasise."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The nine regions and what lies in them</strong>: <strong>right hypochondriac</strong> liver and gallbladder · <strong>epigastric</strong> stomach, pancreas, duodenum · <strong>left hypochondriac</strong> spleen · <strong>umbilical</strong> small intestine · <strong>right iliac</strong> appendix and caecum · <strong>hypogastric</strong> bladder and sigmoid · <strong>left iliac</strong> descending and sigmoid colon."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Palpate with the knees bent</strong>, superficial before deep, from the patient's right. <strong>A deep breath flattens the diaphragm and brings the liver down onto the fingers</strong>. A normal spleen is <strong>never palpable just under the skin</strong>; once felt, it is enlarged and <strong>moves with breathing</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Percussion of a normal abdomen is tympanic everywhere</strong> except the <strong>right hypochondrium</strong> (liver) and the <strong>hypogastrium when the bladder is full</strong> — and that suprapubic dullness <strong>disappears once the patient passes urine</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Visceral against parietal pain</strong>: visceral travels on <strong>autonomic</strong> nerves and is <strong>dull, diffuse, poorly localised and often midline</strong>; parietal comes from the <strong>parietal peritoneum</strong> with somatic nerves and is <strong>sharp and well localised</strong>. <strong>Appendicitis is the demonstration</strong>: dull and periumbilical first, sharp in the right lower quadrant once the peritoneum is irritated."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Where each pain radiates</strong>: <strong>cholecystitis</strong> → right shoulder tip and the lower angle of the right scapula (phrenic nerve) · <strong>pancreatitis</strong> → <strong>straight through to the back</strong>, relieved by <strong>sitting up and leaning forward</strong> (retroperitoneal) · <strong>ureteric colic</strong> → loin along the ureter <strong>to the groin</strong>. Pancreatitis needs <strong>2 of 3</strong>: typical pain, <strong>lipase over 3 times normal</strong>, imaging."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The scars name the operation</strong>: <strong>Kocher</strong> — under the right costal margin, biliary · <strong>gridiron or Lanz</strong> — right iliac fossa, appendicectomy · <strong>Pfannenstiel</strong> — along the pubic hairline, caesarean or pelvic · <strong>midline laparotomy</strong> — most abdominal operations. An <strong>eventration</strong> is a hernia through a surgical scar."
   }
  ],
  "cards": [

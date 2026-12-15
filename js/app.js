@@ -5035,13 +5035,15 @@
     var nGroups = Object.keys(gset).length;
     var nEx = rows.filter(function (r) { return ex[r.id]; }).length;
     var list = !lm ? '<p class="meta">Choose a subject above to see its lectures.</p>' :
-      '<table class="pp-tbl"><thead><tr><th scope="col">Lecture</th><th scope="col">Revised</th><th scope="col">Questions right</th><th scope="col">Can explain <button type="button" class="pp-q" id="pp-q" aria-label="What Can explain means">?</button></th></tr></thead><tbody>' +
+      '<table class="pp-tbl"><thead><tr><th scope="col">Lecture</th><th scope="col">Revised</th><th scope="col" title="Questions right">Right</th><th scope="col">Explain <button type="button" class="pp-q" id="pp-q" aria-label="What Can explain means">?</button></th></tr></thead><tbody>' +
       rows.map(function (r) {
         var g = grp[r.id], gh = g && g !== lastG && nGroups > 1 ? '<tr class="pp-grp"><th colspan="4" scope="colgroup">' + esc(g) + "</th></tr>" : ""; lastG = g;
         var pct = r.total ? Math.round(r.right / r.total * 100) : 0, sub = (S.lectures[r.id] && S.lectures[r.id].subject) || lm.subject;
         return gh + '<tr><th scope="row"><a href="#/lecture/' + r.id + '">' + esc(r.title) + '</a>' + (pn[r.id] ? '<span class="pp-pn">' + pn[r.id] + " focus session" + (pn[r.id] > 1 ? "s" : "") + "</span>" : "") + '</th>' +
           '<td><button type="button" class="pp-box' + (rev[r.id] ? " on" : "") + '" data-k="revised" data-id="' + r.id + '" role="checkbox" aria-checked="' + !!rev[r.id] + '" aria-label="Revised: ' + esc(r.title) + '"></button></td>' +
-          '<td><a class="pp-bar" href="#/subject/' + sub + "/questions/" + r.id + '" title="' + r.right + " of " + r.total + ' right"><span><i style="width:' + pct + '%"></i></span><em>' + pct + "%</em></a></td>" +
+          '<td>' + (r.right ? '<a class="pp-bar" href="#/subject/' + sub + "/questions/" + r.id + '" title="' + r.right + " of " + r.total + ' right"><span><i style="width:' + pct + '%"></i></span><em>' + pct + '%</em></a>'
+            /* a column of 29 identical "0%" says nothing and takes width from the titles */
+            : '<a class="pp-bar none" href="#/subject/' + sub + "/questions/" + r.id + '" title="No questions right yet in this lecture" aria-label="No questions right yet, practise this lecture">\u2013</a>') + "</td>" +
           '<td><button type="button" class="pp-box' + (ex[r.id] ? " on" : "") + '" data-k="explain" data-id="' + r.id + '" role="checkbox" aria-checked="' + !!ex[r.id] + '" aria-label="Can explain: ' + esc(r.title) + '"></button></td></tr>';
       }).join("") + "</tbody></table>";
     var opts = rows.map(function (r) { return '<option value="' + r.id + '">' + esc(r.title) + "</option>"; }).join("");

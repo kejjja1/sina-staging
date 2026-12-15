@@ -66,7 +66,7 @@
    "id": "ak3153115",
    "type": "text",
    "front": "Cough: when should it be <b>respected</b> vs <b>fought</b>?",
-   "back": "Respected when productive (expels intra-bronchial secretions)<br>Fought when it is a useless dry irritative cough",
+   "back": "==Respected when productive== (expels intra-bronchial secretions)<br>Fought when it is a useless dry irritative cough",
    "extra": [
     [
      "Respected (productive)",
@@ -82,7 +82,7 @@
    "id": "ak3153117",
    "type": "text",
    "front": "Unusual (extra-respiratory) tussigenic zones?",
-   "back": "External auditory canal, pleura, mediastinum, pericardium, diaphragm, oesophagus/stomach, gallbladder area, appendix region, utero-adnexal zone",
+   "back": "==External auditory canal==, pleura, mediastinum, pericardium, diaphragm, oesophagus/stomach, gallbladder area, appendix region, utero-adnexal zone",
    "extra": "Cough receptors follow <b>vagal afferents</b>, so the ear canal (Arnold's nerve), pleura, mediastinum, pericardium, diaphragm and abdominal organs can all trigger it",
    "img": [
     "files/slides/semio-resp-symptoms/05.jpg"
@@ -92,14 +92,14 @@
    "id": "ak3153119",
    "type": "text",
    "front": "Main cough receptor site in the airways (marked +++)?",
-   "back": "Spurs (carinae) of the large bronchi",
+   "back": "==Spurs (carinae)== of the large bronchi",
    "extra": "Particles <b>impact where airways divide</b>, so receptors are densest on the carina and bronchial spurs"
   },
   {
    "id": "ak3153121",
    "type": "text",
    "front": "Cough triggers by type?",
-   "back": "Mechanical: inhaled particles, mucus<br>Chemical: gastric acid (GERD)<br>Thermal: cold air",
+   "back": "Mechanical: inhaled particles, mucus<br>==Chemical: gastric acid (GERD)==<br>Thermal: cold air",
    "extra": [
     [
      "Mechanical",
@@ -151,7 +151,7 @@
    "id": "ak3153127",
    "type": "text",
    "front": "Cough triggered by the <b>supine position</b> → causes?",
-   "back": "GERD, left heart failure (acute pulmonary oedema)",
+   "back": "GERD, ==left heart failure== (acute pulmonary oedema)",
    "extra": [
     [
      "GERD",
@@ -167,7 +167,7 @@
    "id": "ak3153129",
    "type": "text",
    "front": "Cough triggered by <b>exercise</b> → causes?",
-   "back": "Asthma, left heart failure",
+   "back": "Asthma, ==left heart failure==",
    "extra": [
     [
      "Asthma",
@@ -183,21 +183,21 @@
    "id": "ak3153131",
    "type": "text",
    "front": "<b>Bitonal</b> cough suggests?",
-   "back": "Compression or paralysis of the recurrent laryngeal nerve",
+   "back": "Compression or paralysis of the ==recurrent laryngeal nerve==",
    "extra": "The <b>recurrent laryngeal nerve</b> supplies the vocal cords; compression/paralysis (mediastinal tumour, nodes, aneurysm) leaves one cord paralysed → double-toned cough"
   },
   {
    "id": "ak3153133",
    "type": "text",
    "front": "<b>Painful</b> cough suggests?",
-   "back": "Pleural or parietal (chest wall) involvement",
+   "back": "==Pleural or parietal== (chest wall) involvement",
    "extra": "Lung parenchyma has <b>no pain fibres</b>, but the <b>parietal pleura and chest wall do</b> → painful cough = pleural or parietal involvement"
   },
   {
    "id": "ak3153135",
    "type": "text",
    "front": "Permanent vs intermittent cough — examples of each?",
-   "back": "Permanent: sinus infection, bronchial cancer, whooping cough, pulmonary fibrosis<br>Intermittent: allergy, GERD, bronchial hyperreactivity",
+   "back": "Permanent: sinus infection, ==bronchial cancer==, whooping cough, pulmonary fibrosis<br>Intermittent: allergy, GERD, bronchial hyperreactivity",
    "extra": [
     [
      "Permanent",
@@ -213,7 +213,7 @@
    "id": "ak3153137",
    "type": "text",
    "front": "Mechanical complications of cough?",
-   "back": "Loss of consciousness, rupture of aneurysm/emphysema bulla (pneumothorax), rib fracture, urinary incontinence, umbilical/inguinal hernia",
+   "back": "Loss of consciousness, rupture of aneurysm/emphysema bulla (pneumothorax), ==rib fracture==, urinary incontinence, umbilical/inguinal hernia",
    "extra": [
     [
      "Syncope",
@@ -244,7 +244,7 @@
    "id": "ak3153141",
    "type": "text",
    "front": "Causes of chronic <b>dry</b> cough?",
-   "back": "Bronchial cancer, interstitial lung disease, asthma, ENT (rhinitis/rhinosinusitis), GERD, ACE inhibitors, psychogenic",
+   "back": "Bronchial cancer, interstitial lung disease, asthma, ENT (rhinitis/rhinosinusitis), GERD, ==ACE inhibitors==, psychogenic",
    "extra": [
     [
      "Bronchial cancer",
@@ -294,7 +294,7 @@
    "id": "ak3153146",
    "type": "text",
    "front": "Acute cough (< 3 weeks): causes by category?",
-   "back": "Infectious (URTI/LRTI), allergic (asthma exacerbation), pleural (pneumothorax, pleurisy), cardiac (left HF, pulmonary embolism)",
+   "back": "Infectious (URTI/LRTI), allergic (asthma exacerbation), pleural (pneumothorax, pleurisy), cardiac (left HF, ==pulmonary embolism==)",
    "extra": [
     [
      "Infectious",
@@ -332,14 +332,14 @@
    "id": "ak3153151",
    "type": "text",
    "front": "Why may women and children appear to have no sputum?",
-   "back": "They don't spit — they swallow sputum unconsciously",
+   "back": "They don't spit — they ==swallow sputum== unconsciously",
    "extra": "They <b>don't spit — they swallow sputum</b>, so no visible sputum doesn't exclude a productive cough"
   },
   {
    "id": "ak3153153",
    "type": "text",
    "front": "Diseases with reduced mucociliary clearance?",
-   "back": "Acquired: bronchiectasis, chronic bronchitis, smoking (+++)<br>Congenital: cystic fibrosis, primary ciliary dyskinesia, Kartagener syndrome",
+   "back": "Acquired: bronchiectasis, chronic bronchitis, ==smoking (+++)==<br>Congenital: cystic fibrosis, primary ciliary dyskinesia, Kartagener syndrome",
    "extra": [
     [
      "Smoking",
@@ -394,7 +394,7 @@
    "id": "ak3153163",
    "type": "text",
    "front": "Definition of <b>vomica</b>?",
-   "back": "Sudden evacuation through the mouth, during a coughing effort, of an abundant purulent collection",
+   "back": "==Sudden evacuation== through the mouth, during a coughing effort, of an abundant purulent collection",
    "extra": "The key word is <b>sudden</b>: a collection (abscess, cyst, empyema) <b>ruptures into a bronchus</b> and empties at once"
   },
   {
@@ -502,14 +502,14 @@
    "id": "ak3153172",
    "type": "text",
    "front": "Definition of <b>haemoptysis</b>?",
-   "back": "Expectoration of blood from the subglottic (lower) airways during a coughing effort",
+   "back": "Expectoration of blood from the ==subglottic (lower) airways== during a coughing effort",
    "extra": "Bleeding comes from <b>below the glottis</b> and is <b>brought up by coughing</b> — not from mouth, nose or stomach"
   },
   {
    "id": "ak3153174",
    "type": "text",
    "front": "Haemoptysis vs haematemesis — key differences?",
-   "back": "Haemoptysis: respiratory history, cough effort, bright red, aerated/frothy blood<br>Haematemesis: digestive history, vomiting effort, dark non-aerated blood ± food debris",
+   "back": "Haemoptysis: respiratory history, cough effort, ==bright red, aerated/frothy blood==<br>Haematemesis: digestive history, vomiting effort, dark non-aerated blood ± food debris",
    "extra": [
     [
      "Haemoptysis: bright red, frothy",
@@ -528,7 +528,7 @@
    "id": "ak3153176",
    "type": "text",
    "front": "Differential diagnoses excluded by the definition of haemoptysis?",
-   "back": "Gingivorrhagia, pharyngolaryngeal bleeding, swallowed epistaxis, haematemesis",
+   "back": "Gingivorrhagia, pharyngolaryngeal bleeding, swallowed epistaxis, ==haematemesis==",
    "extra": "They bleed <b>above the glottis or from the GI tract</b>, so they don't fit 'lower airways during coughing'"
   },
   {
@@ -595,14 +595,14 @@
    "id": "ak3153182",
    "type": "text",
    "front": "Does the amount of haemoptysis change its significance?",
-   "back": "No — same significance regardless of quantity; always a diagnostic and therapeutic emergency",
+   "back": "No — same significance regardless of quantity; ==always a diagnostic and therapeutic emergency==",
    "extra": "Even a streak can <b>reveal cancer or TB</b> and a small bleed can <b>herald a massive one</b> → always an emergency"
   },
   {
    "id": "ak3153184",
    "type": "text",
    "front": "Prodrome of moderate haemoptysis?",
-   "back": "Vague malaise, anxiety, chest tightness, laryngeal tingling, retrosternal heat, metallic taste",
+   "back": "Vague malaise, anxiety, chest tightness, laryngeal tingling, retrosternal heat, ==metallic taste==",
    "extra": "Blood <b>irritating the larynx/trachea</b> gives tingling, warmth and a metallic taste before it is coughed up"
   },
   {
@@ -616,7 +616,7 @@
    "id": "ak3153188",
    "type": "text",
    "front": "Main bronchopulmonary causes of haemoptysis?",
-   "back": "Bronchial cancer, tuberculosis, bronchiectasis, ruptured hydatid cyst, acute pneumonia, foreign body",
+   "back": "==Bronchial cancer, tuberculosis==, bronchiectasis, ruptured hydatid cyst, acute pneumonia, foreign body",
    "extra": [
     [
      "Bronchial cancer",
@@ -644,7 +644,7 @@
    "id": "ak3153190",
    "type": "text",
    "front": "Which thoracic structures are <b>insensitive</b> to pain vs <b>very sensitive</b>?",
-   "back": "Weak/none: lung parenchyma & tracheobronchial tree<br>Intense: parietal/diaphragmatic pleura, mediastinum, chest wall",
+   "back": "==Weak/none: lung parenchyma== & tracheobronchial tree<br>Intense: parietal/diaphragmatic pleura, mediastinum, chest wall",
    "extra": [
     [
      "Insensitive: lung, bronchi",
@@ -660,7 +660,7 @@
    "id": "ak3153192",
    "type": "text",
    "front": "Afferent nerves of thoracic pain?",
-   "back": "Intercostal nerves and phrenic nerve",
+   "back": "Intercostal nerves and ==phrenic nerve==",
    "extra": [
     [
      "Intercostal nerves",
@@ -683,7 +683,7 @@
    "id": "ak3153196",
    "type": "text",
    "front": "Chest pain of <b>pericarditis</b> — key features?",
-   "back": "Sharp retrosternal pleuritic pain, worse with cough/swallowing/deep inspiration, <b>relieved by sitting and leaning forward</b>, radiates to neck/left shoulder, faint heart sounds",
+   "back": "Sharp retrosternal pleuritic pain, worse with cough/swallowing/deep inspiration, <b>==relieved by sitting and leaning forward==</b>, radiates to neck/left shoulder, faint heart sounds",
    "extra": [
     [
      "Retrosternal, pleuritic",
@@ -703,7 +703,7 @@
    "id": "ak3153198",
    "type": "text",
    "front": "Chest pain of <b>aortic dissection</b>?",
-   "back": "Intense median retrosternal pain radiating to the back; elderly hypertensive atheromatous men",
+   "back": "Intense median retrosternal pain ==radiating to the back==; elderly hypertensive atheromatous men",
    "extra": [
     [
      "Median, radiates to back",
@@ -719,14 +719,14 @@
    "id": "ak3153200",
    "type": "text",
    "front": "Chest pain of <b>acute coronary syndrome</b>?",
-   "back": "Retrosternal oppression radiating to both arms, shoulders or jaw",
+   "back": "Retrosternal oppression ==radiating to both arms, shoulders or jaw==",
    "extra": "Ischaemic visceral pain travels via <b>sympathetic afferents T1–T4</b> → referred to the arms, shoulders and jaw (same dermatomes)"
   },
   {
    "id": "ak3153202",
    "type": "text",
    "front": "Pulmonary embolism: type of pain and associated signs?",
-   "back": "Pleural-type pain + haemoptysis, fever, cough, signs of venous thrombosis (risk: bed rest, recent surgery)",
+   "back": "Pleural-type pain + haemoptysis, fever, cough, ==signs of venous thrombosis== (risk: bed rest, recent surgery)",
    "extra": [
     [
      "Pleural pain, haemoptysis",
@@ -742,21 +742,21 @@
    "id": "ak3153204",
    "type": "text",
    "front": "Oesophageal rupture — typical presentation?",
-   "back": "Retrosternal pain preceded by vomiting, deteriorating general state, usually > 60 years",
+   "back": "Retrosternal pain ==preceded by vomiting==, deteriorating general state, usually > 60 years",
    "extra": "<b>Forceful vomiting tears the oesophagus</b> (Boerhaave) → pain after vomiting and rapid deterioration (mediastinitis)"
   },
   {
    "id": "ak3153206",
    "type": "text",
    "front": "Psychogenic chest pain — characteristics?",
-   "back": "Very localized, migratory, recurrent — diagnosis only after excluding organic causes/emergencies",
+   "back": "Very localized, migratory, recurrent — diagnosis ==only after excluding organic causes/emergencies==",
    "extra": "Organic pain <b>follows anatomy</b>; pin-point, migratory, recurrent pain fits a functional cause — <b>only after excluding emergencies</b>"
   },
   {
    "id": "ak3153208",
    "type": "text",
    "front": "Chronic cardiovascular causes of chest pain?",
-   "back": "Hypertrophic cardiomyopathy, tight aortic stenosis, pulmonary arterial hypertension",
+   "back": "Hypertrophic cardiomyopathy, ==tight aortic stenosis==, pulmonary arterial hypertension",
    "extra": [
     [
      "Hypertrophic cardiomyopathy",
@@ -790,7 +790,7 @@
    "id": "ak3153214",
    "type": "text",
    "front": "Inspiratory vs expiratory dyspnoea → level of obstruction?",
-   "back": "Inspiratory: high obstruction (laryngotracheal)<br>Expiratory: low obstruction (asthma)",
+   "back": "==Inspiratory: high obstruction== (laryngotracheal)<br>Expiratory: low obstruction (asthma)",
    "extra": [
     [
      "Inspiratory → high obstruction",
@@ -806,7 +806,7 @@
    "id": "ak3153216",
    "type": "text",
    "front": "<b>Orthopnoea</b> vs <b>platypnoea</b>?",
-   "back": "Orthopnoea: dyspnoea lying down (decubitus)<br>Platypnoea: dyspnoea on moving from lying to sitting/standing",
+   "back": "Orthopnoea: dyspnoea lying down (decubitus)<br>==Platypnoea: dyspnoea on moving from lying to sitting/standing==",
    "extra": [
     [
      "Orthopnoea",
@@ -822,14 +822,14 @@
    "id": "ak3153218",
    "type": "text",
    "front": "Dyspnoea that wakes the patient, forcing them to sit/stand → underlying cause?",
-   "back": "Heart failure (paroxysmal nocturnal dyspnoea)",
+   "back": "Heart failure (==paroxysmal nocturnal dyspnoea==)",
    "extra": "Lying down <b>reabsorbs leg oedema</b> → ↑ circulating volume → the failing left heart <b>floods the lungs</b> → patient wakes and sits up"
   },
   {
    "id": "ak3153220",
    "type": "text",
    "front": "Postprandial dyspnoea → causes?",
-   "back": "GERD, aspiration, food allergy",
+   "back": "==GERD==, aspiration, food allergy",
    "extra": [
     [
      "GERD",
@@ -849,14 +849,14 @@
    "id": "ak3153222",
    "type": "text",
    "front": "Which dyspnoea grading scale is marked +++ for respiratory disease?",
-   "back": "mMRC (modified Medical Research Council); NYHA is the cardiac scale",
+   "back": "==mMRC== (modified Medical Research Council); NYHA is the cardiac scale",
    "extra": "<b>mMRC is the respiratory scale</b> (COPD); NYHA comes from cardiology"
   },
   {
    "id": "ak3153224",
    "type": "text",
    "front": "NYHA classes?",
-   "back": "I: no limitation<br>II: dyspnoea on ordinary exertion<br>III: dyspnoea on less-than-ordinary exertion<br>IV: dyspnoea at rest",
+   "back": "I: no limitation<br>II: dyspnoea on ordinary exertion<br>III: dyspnoea on less-than-ordinary exertion<br>==IV: dyspnoea at rest==",
    "extra": "Grades <b>how much activity brings on dyspnoea</b>, from none (I) to at rest (IV)",
    "img": [
     "files/slides/semio-resp-symptoms/k73.jpg"
@@ -866,7 +866,7 @@
    "id": "ak3153226",
    "type": "text",
    "front": "mMRC dyspnoea grades 0–4?",
-   "back": "0: only strenuous exercise<br>1: hurrying/walking up slight hill<br>2: walks slower than peers / stops at own pace<br>3: stops after ~100 m or a few minutes<br>4: too breathless to leave house / dressing",
+   "back": "0: only strenuous exercise<br>1: hurrying/walking up slight hill<br>2: walks slower than peers / stops at own pace<br>==3: stops after ~100 m== or a few minutes<br>4: too breathless to leave house / dressing",
    "extra": "Grades <b>effort needed to cause breathlessness</b>; grade ≥ 2 = significant handicap",
    "img": [
     "files/slides/semio-resp-symptoms/74.jpg"
@@ -876,7 +876,7 @@
    "id": "ak3153228",
    "type": "text",
    "front": "Causes of <b>acute</b> dyspnoea by level?",
-   "back": "Laryngotracheal (spasm, oedema, foreign body), bronchial (asthma), pulmonary (massive pneumonia, miliary), pleural (pleurisy, pneumothorax), cardiovascular (PE, HF, acute pulmonary oedema)",
+   "back": "Laryngotracheal (spasm, oedema, foreign body), bronchial (asthma), pulmonary (massive pneumonia, miliary), pleural (pleurisy, pneumothorax), ==cardiovascular (PE, HF, acute== pulmonary oedema)",
    "extra": [
     [
      "Laryngotracheal",
@@ -904,7 +904,7 @@
    "id": "ak3153581",
    "type": "text",
    "front": "Exam trap: acute cough = less than __ ; chronic cough = more than __?",
-   "back": "Acute < 3 weeks; chronic > 8 weeks (= 2 months)",
+   "back": "Acute < 3 weeks; ==chronic > 8 weeks== (= 2 months)",
    "extra": "<b>2 months = 8 weeks</b>, so both wordings give the same cut-off",
    "pp": true
   },
@@ -912,7 +912,7 @@
    "id": "ak3153583",
    "type": "text",
    "front": "Lung diseases causing chronic cough in the <b>elderly (> 60 y)</b>?",
-   "back": "COPD, idiopathic pulmonary fibrosis, tobacco-related lung cancer",
+   "back": "COPD, ==idiopathic pulmonary fibrosis==, tobacco-related lung cancer",
    "extra": [
     [
      "COPD",
@@ -933,7 +933,7 @@
    "id": "ak3153585",
    "type": "text",
    "front": "Lung diseases causing chronic cough in <b>children (< 12 y)</b>?",
-   "back": "Asthma, cystic fibrosis",
+   "back": "Asthma, ==cystic fibrosis==",
    "extra": [
     [
      "Asthma",
@@ -954,7 +954,7 @@
    "id": "ak3153587",
    "type": "text",
    "front": "Causes of <b>acute</b> cough in children (< 12 y)?",
-   "back": "Asthma, acute bronchitis, post-viral cough",
+   "back": "Asthma, acute bronchitis, ==post-viral cough==",
    "extra": [
     [
      "Asthma flare",
@@ -992,7 +992,7 @@
    "id": "ak3153591",
    "type": "text",
    "front": "Most common causes of <b>chronic</b> cough?",
-   "back": "Chronic sinusitis / allergic rhinitis, COPD, cough-variant asthma, GERD, ACE inhibitors",
+   "back": "Chronic sinusitis / allergic rhinitis, COPD, cough-variant asthma, GERD, ==ACE inhibitors==",
    "extra": [
     [
      "Sinusitis/rhinitis",
@@ -1021,7 +1021,7 @@
    "id": "ak3153593",
    "type": "text",
    "front": "<b>Extra-pulmonary</b> conditions causing chronic cough in adults?",
-   "back": "ACE inhibitors, GERD, heart failure, allergic rhinitis",
+   "back": "ACE inhibitors, GERD, ==heart failure==, allergic rhinitis",
    "extra": [
     [
      "ACE inhibitors",
@@ -1046,7 +1046,7 @@
    "id": "ak3153595",
    "type": "text",
    "front": "Acute dyspnoea — signs that must prompt <b>hospitalization</b>?",
-   "back": "Cyanosis, impaired consciousness, intercostal retractions (accessory muscles), tripod position",
+   "back": "Cyanosis, ==impaired consciousness==, intercostal retractions (accessory muscles), tripod position",
    "extra": [
     [
      "Cyanosis",
@@ -1092,7 +1092,7 @@
    "id": "ak3153599",
    "type": "text",
    "front": "Non-cardiopulmonary conditions that can cause dyspnoea?",
-   "back": "Fever, pain, panic attack, hypoxia, hypercapnia",
+   "back": "Fever, pain, ==panic attack==, hypoxia, hypercapnia",
    "extra": [
     [
      "Fever",
@@ -1193,7 +1193,7 @@
    "id": "ak3153239",
    "type": "text",
    "front": "Barrel chest — definition and causes?",
-   "back": "↑ antero-posterior diameter from thoracic distension — emphysema, asthma",
+   "back": "==↑ antero-posterior diameter== from thoracic distension — emphysema, asthma",
    "extra": "<b>Air trapping</b> holds the chest in inspiration → ↑ AP diameter, horizontal ribs",
    "img": [
     "files/slides/semio-resp-exam/08.jpg"
@@ -1203,7 +1203,7 @@
    "id": "ak3153241",
    "type": "text",
    "front": "Unilateral hemithorax distension vs global retraction — classic causes?",
-   "back": "Distension: pleurisy (effusion)<br>Retraction of whole thorax: pachypleuritis",
+   "back": "Distension: pleurisy (effusion)<br>Retraction of whole thorax: ==pachypleuritis==",
    "extra": [
     [
      "Distension (pleurisy)",
@@ -1229,7 +1229,7 @@
    "id": "ak3153245",
    "type": "text",
    "front": "Tripod position — who and why?",
-   "back": "Emphysema/respiratory distress; leaning forward on knees optimises accessory muscles (esp. pectoralis major)",
+   "back": "Emphysema/respiratory distress; leaning forward on knees optimises accessory muscles (esp. ==pectoralis major==)",
    "extra": "Fixing the arms on the knees <b>fixes the shoulder girdle</b>, so the <b>pectorals can pull the ribs up</b> as accessory muscles",
    "img": [
     "files/slides/semio-resp-exam/13.jpg"
@@ -1239,7 +1239,7 @@
    "id": "ak3153247",
    "type": "text",
    "front": "Signs of increased work of breathing?",
-   "back": "Accessory muscle use (SCM, scalenes), nasal flaring, intercostal/subcostal/suprasternal retractions, grunting, pursed lips, paradoxical thoraco-abdominal breathing, expiratory abdominal contraction",
+   "back": "Accessory muscle use (SCM, scalenes), nasal flaring, intercostal/subcostal/suprasternal retractions, grunting, pursed lips, ==paradoxical thoraco-abdominal breathing==, expiratory abdominal contraction",
    "extra": [
     [
      "Accessory muscles",
@@ -1266,7 +1266,7 @@
    "id": "ak3153249",
    "type": "text",
    "front": "Digital clubbing indicates…?",
-   "back": "Underlying pathology causing chronic hypoxaemia",
+   "back": "Underlying pathology causing ==chronic hypoxaemia==",
    "extra": "<b>Chronic hypoxaemia</b> → growth factors (PDGF, VEGF) → <b>soft-tissue proliferation</b> of the fingertips",
    "img": [
     "files/slides/semio-resp-exam/22.jpg"
@@ -1296,7 +1296,7 @@
    "id": "ak3153254",
    "type": "text",
    "front": "Pierre Marie hypertrophic osteoarthropathy — features?",
-   "back": "Painful clubbing, hypertrophy of extremities with synovial effusions, vasomotor disorders, arthralgia; X-ray: periostitis of long bones (hereditary or paraneoplastic)",
+   "back": "Painful clubbing, hypertrophy of extremities with synovial effusions, vasomotor disorders, arthralgia; X-ray: ==periostitis of long bones== (hereditary or paraneoplastic)",
    "extra": "An extension of clubbing with <b>periosteal new bone</b>; most often <b>paraneoplastic (lung cancer)</b>",
    "img": [
     "files/slides/semio-resp-exam/25.jpg"
@@ -1306,7 +1306,7 @@
    "id": "ak3153256",
    "type": "text",
    "front": "Horner syndrome — signs?",
-   "back": "Miosis, ptosis, (apparent) enophthalmos, anhidrosis of the same side of the face",
+   "back": "==Miosis, ptosis==, (apparent) enophthalmos, anhidrosis of the same side of the face",
    "extra": [
     [
      "Miosis",
@@ -1333,7 +1333,7 @@
    "id": "ak3153258",
    "type": "text",
    "front": "How is tactile fremitus tested?",
-   "back": "Both hands on posterior chest; patient says \"toy boat\" (EN) / 44 (AR) / 33 (FR); compare vibrations bilaterally",
+   "back": "Both hands on posterior chest; patient says \"toy boat\" (EN) / 44 (AR) / 33 (FR); ==compare vibrations bilaterally==",
    "extra": "The spoken vibration travels <b>down the airways to the chest wall</b>; comparing sides detects better or worse conduction",
    "img": [
     "files/slides/semio-resp-exam/30.jpg"
@@ -1350,7 +1350,7 @@
    "id": "ak3153262",
    "type": "text",
    "front": "Tactile fremitus <b>decreased/abolished</b> in…?",
-   "back": "Pleurisy, pneumothorax, large-bronchus obstruction (atelectasis), emphysema bulla",
+   "back": "==Pleurisy, pneumothorax==, large-bronchus obstruction (atelectasis), emphysema bulla",
    "extra": [
     [
      "Pleurisy, pneumothorax",
@@ -1370,7 +1370,7 @@
    "id": "ak3153264",
    "type": "text",
    "front": "Percussion: frank dullness vs hyperresonance — causes?",
-   "back": "Dullness: pleurisy, pachypleuritis, consolidation (pneumonia)<br>Hyperresonance: pneumothorax, emphysema",
+   "back": "Dullness: pleurisy, pachypleuritis, consolidation (pneumonia)<br>==Hyperresonance: pneumothorax, emphysema==",
    "extra": [
     [
      "Dullness",
@@ -1386,7 +1386,7 @@
    "id": "ak3153266",
    "type": "text",
    "front": "Normally dull vs resonant organs on percussion?",
-   "back": "Dull: liver, heart<br>Resonant: gastric air bubble, left colic angle",
+   "back": "Dull: liver, heart<br>==Resonant: gastric air bubble==, left colic angle",
    "extra": [
     [
      "Dull: liver, heart",
@@ -1402,14 +1402,14 @@
    "id": "ak3153268",
    "type": "text",
    "front": "Vesicular breathing — where/when heard?",
-   "back": "Over both lungs; air from bronchioles to alveoli; mainly inspiration + beginning of expiration",
+   "back": "Over both lungs; air from bronchioles to alveoli; ==mainly inspiration== + beginning of expiration",
    "extra": "<b>Air entering the alveoli</b> makes the soft rustle — loudest on inspiration"
   },
   {
    "id": "ak3153270",
    "type": "text",
    "front": "Bronchial vs tracheal breathing?",
-   "back": "Bronchial: loud, high-pitched, part of inspiration + all expiration, over sternum<br>Tracheal: very loud, both phases, over the neck",
+   "back": "Bronchial: loud, high-pitched, part of inspiration + ==all expiration==, over sternum<br>Tracheal: very loud, both phases, over the neck",
    "extra": [
     [
      "Bronchial (over sternum)",
@@ -1429,7 +1429,7 @@
    "id": "ak3153272",
    "type": "text",
    "front": "Globally reduced/abolished breath sounds → causes?",
-   "back": "Upper airway obstruction (laryngeal/tracheal stenosis), advanced emphysema, severe asthma (life-threatening), COPD",
+   "back": "Upper airway obstruction (laryngeal/tracheal stenosis), advanced emphysema, ==severe asthma (life-threatening)==, COPD",
    "extra": [
     [
      "Upper airway obstruction, severe asthma",
@@ -1445,7 +1445,7 @@
    "id": "ak3153274",
    "type": "text",
    "front": "Coarse vs fine crackles?",
-   "back": "Coarse (\"rice krispies\"): fluid/infection<br>Fine (\"velcro\"): fibrosis, pulmonary oedema, infection",
+   "back": "Coarse (\"rice krispies\"): fluid/infection<br>==Fine (\"velcro\"): fibrosis==, pulmonary oedema, infection",
    "extra": [
     [
      "Coarse",
@@ -1461,21 +1461,21 @@
    "id": "ak3153276",
    "type": "text",
    "front": "Pleural rub — timing and description?",
-   "back": "End of inspiration (can also be heard in expiration); inflamed pleura; \"creak of foot in fresh snow\"",
+   "back": "End of inspiration (can also be heard in expiration); inflamed pleura; ==\"creak of foot in fresh snow\"==",
    "extra": "<b>Rough inflamed pleural layers grind</b> together; unlike crackles it doesn't clear with coughing"
   },
   {
    "id": "ak3153278",
    "type": "text",
    "front": "Stridor — definition and cause?",
-   "back": "Inspiratory, loud, musical monophonic wheeze; laryngeal spasm/mucosal swelling — upper airway obstruction/infection",
+   "back": "Inspiratory, loud, musical monophonic wheeze; laryngeal spasm/mucosal swelling — ==upper airway obstruction==/infection",
    "extra": "<b>Turbulent flow through a narrowed larynx/trachea</b> → loud inspiratory sound = upper-airway emergency"
   },
   {
    "id": "ak3153280",
    "type": "text",
    "front": "Wheeze vs rhonchi?",
-   "back": "Wheeze: whistling from narrowed airways<br>Rhonchi: low-pitched, snoring",
+   "back": "Wheeze: whistling from narrowed airways<br>==Rhonchi: low-pitched, snoring==",
    "extra": [
     [
      "Wheeze",
@@ -1491,7 +1491,7 @@
    "id": "ak3153282",
    "type": "text",
    "front": "Exam table — <b>consolidation</b>: percussion / breath sounds / added / vocal resonance?",
-   "back": "Dull / bronchial breathing / coarse crackles / increased",
+   "back": "Dull / ==bronchial breathing== / coarse crackles / increased",
    "extra": [
     [
      "Dull",
@@ -1514,7 +1514,7 @@
    "id": "ak3153284",
    "type": "text",
    "front": "Exam table — <b>pleural effusion</b>?",
-   "back": "Dull / abolished breath sounds / ± rub / decreased",
+   "back": "Dull / ==abolished breath sounds== / ± rub / decreased",
    "extra": [
     [
      "Dull",
@@ -1537,7 +1537,7 @@
    "id": "ak3153286",
    "type": "text",
    "front": "Exam table — <b>pneumothorax</b>?",
-   "back": "Hyperresonant / abolished breath sounds / – / decreased",
+   "back": "==Hyperresonant== / abolished breath sounds / – / decreased",
    "extra": [
     [
      "Hyperresonant",
@@ -1556,7 +1556,7 @@
    "id": "ak3153288",
    "type": "text",
    "front": "Exam table — <b>fibrosis</b> and <b>pulmonary oedema</b>?",
-   "back": "Normal percussion, normal breath sounds, fine crackles",
+   "back": "Normal percussion, normal breath sounds, ==fine crackles==",
    "extra": "Both are <b>interstitial/alveolar</b> with no big air or fluid collection → normal percussion and breath sounds; <b>only fine crackles</b> show them",
    "img": [
     "files/slides/semio-resp-exam/42.jpg"
@@ -1566,7 +1566,7 @@
    "id": "ak3153290",
    "type": "text",
    "front": "In pleurisy, which extra findings must always be reported on general exam?",
-   "back": "Presence/absence of pericarditis, ascites and meningeal signs",
+   "back": "Presence/absence of ==pericarditis, ascites and meningeal signs==",
    "extra": [
     [
      "Pericarditis",
@@ -1588,7 +1588,7 @@
    "id": "ak3153292",
    "type": "text",
    "front": "Pleural (fluid) effusion syndrome — triad on exam?",
-   "back": "↓/abolished tactile fremitus, dullness, ↓/abolished vesicular breathing",
+   "back": "↓/abolished tactile fremitus, ==dullness==, ↓/abolished vesicular breathing",
    "extra": [
     [
      "↓ fremitus",
@@ -1608,7 +1608,7 @@
    "id": "ak3153294",
    "type": "text",
    "front": "Pleural effusion — chest X-ray signs?",
-   "back": "Homogeneous opacity with meniscus-shaped upper border, blunted costophrenic angle; large: whole hemithorax opaque + mediastinal/tracheal shift <b>away</b>",
+   "back": "Homogeneous opacity with ==meniscus-shaped upper border==, blunted costophrenic angle; large: whole hemithorax opaque + mediastinal/tracheal shift <b>away</b>",
    "extra": [
     [
      "Meniscus",
@@ -1627,7 +1627,7 @@
    "id": "ak3153296",
    "type": "text",
    "front": "Earliest X-ray sign of a small pleural effusion?",
-   "back": "Blunting of the costophrenic angle",
+   "back": "Blunting of the ==costophrenic angle==",
    "extra": "The <b>costophrenic recess is the lowest point</b>, so a little fluid collects there first",
    "img": [
     "files/slides/semio-resp-syndromes/k08.jpg"
@@ -1637,7 +1637,7 @@
    "id": "ak3153298",
    "type": "text",
    "front": "Thoracentesis technique?",
-   "back": "Sitting, in area of complete dullness, needle along the <b>upper edge of the lower rib</b> (± local anaesthesia)",
+   "back": "Sitting, in area of complete dullness, needle along the <b>==upper edge of the lower rib==</b> (± local anaesthesia)",
    "extra": [
     [
      "Complete dullness",
@@ -1656,7 +1656,7 @@
    "id": "ak3153300",
    "type": "text",
    "front": "3 roles of thoracentesis?",
-   "back": "Confirm effusion, gross (macroscopic) appearance, samples for fluid analysis",
+   "back": "Confirm effusion, gross (macroscopic) appearance, ==samples for fluid analysis==",
    "extra": [
     [
      "Confirm",
@@ -1743,14 +1743,14 @@
    "id": "ak3153307",
    "type": "text",
    "front": "Investigations that confirm the <b>aetiology</b> of a pleurisy?",
-   "back": "Pleural biopsy, thoracoscopy",
+   "back": "==Pleural biopsy==, thoracoscopy",
    "extra": "The tap only shows the fluid type; <b>tissue is needed</b> to find TB granulomas or cancer"
   },
   {
    "id": "ak3153309",
    "type": "text",
    "front": "Two origins of air in the pleural cavity?",
-   "back": "Breach of visceral pleura (alveolus → pleura, e.g. ruptured bulla) or parietal pleura (external, e.g. chest wound)",
+   "back": "Breach of visceral pleura (alveolus → pleura, e.g. ==ruptured bulla==) or parietal pleura (external, e.g. chest wound)",
    "extra": [
     [
      "Visceral breach",
@@ -1766,7 +1766,7 @@
    "id": "ak3153311",
    "type": "text",
    "front": "Primary vs secondary pneumothorax?",
-   "back": "Primary: no detectable lung lesion<br>Secondary: pre-existing lung disease",
+   "back": "Primary: no detectable lung lesion<br>==Secondary: pre-existing lung disease==",
    "extra": [
     [
      "Primary",
@@ -1782,7 +1782,7 @@
    "id": "ak3153313",
    "type": "text",
    "front": "Pneumothorax — physical signs?",
-   "back": "Distended painful hemithorax, ↓ expansion, ↓ fremitus, <b>hyperresonance</b>, ↓/absent breath sounds",
+   "back": "Distended painful hemithorax, ↓ expansion, ↓ fremitus, <b>==hyperresonance==</b>, ↓/absent breath sounds",
    "extra": [
     [
      "Distended, ↓ expansion",
@@ -1802,7 +1802,7 @@
    "id": "ak3153315",
    "type": "text",
    "front": "Pneumothorax — X-ray signs?",
-   "back": "Hyperlucent area without bronchovascular markings, thin visceral pleural line around collapsed lung; ± contralateral mediastinal shift, depressed hemidiaphragm, widened ICS",
+   "back": "Hyperlucent area ==without bronchovascular markings==, thin visceral pleural line around collapsed lung; ± contralateral mediastinal shift, depressed hemidiaphragm, widened ICS",
    "extra": [
     [
      "No markings",
@@ -1825,7 +1825,7 @@
    "id": "ak3153317",
    "type": "text",
    "front": "Mixed (hydro-pneumothorax) effusion — X-ray?",
-   "back": "Pleural opacity with horizontal level surmounted by a hyperlucent area without markings",
+   "back": "Pleural opacity with ==horizontal level== surmounted by a hyperlucent area without markings",
    "extra": "<b>Air rises, fluid falls</b> → a flat horizontal <b>air–fluid level</b>",
    "img": [
     "files/slides/semio-resp-syndromes/34.jpg"
@@ -1835,7 +1835,7 @@
    "id": "ak3153319",
    "type": "text",
    "front": "Mixed effusion: names by pleural fluid type?",
-   "back": "Yellow: hydro-pneumothorax; pus: pyo-; blood: haemo-; milky: chylo-pneumothorax",
+   "back": "Yellow: hydro-pneumothorax; pus: pyo-; blood: haemo-; ==milky: chylo-pneumothorax==",
    "extra": "Named by <b>what the tap brings back along with the air</b>: hydro (yellow), pyo (pus), haemo (blood), chylo (milky)",
    "img": [
     "files/slides/semio-resp-syndromes/35.jpg"
@@ -1845,7 +1845,7 @@
    "id": "ak3153321",
    "type": "text",
    "front": "Consolidation syndrome — physical signs?",
-   "back": "↑ tactile fremitus, dullness, bronchial breath sounds, crackles",
+   "back": "==↑ tactile fremitus==, dullness, bronchial breath sounds, crackles",
    "extra": [
     [
      "↑ fremitus",
@@ -1869,7 +1869,7 @@
    "id": "ak3153323",
    "type": "text",
    "front": "Consolidation — X-ray features?",
-   "back": "Dense, homogeneous, confluent alveolar opacity, ill-defined borders, systematized (lobe/segment), <b>air bronchogram</b>",
+   "back": "Dense, homogeneous, confluent alveolar opacity, ill-defined borders, systematized (lobe/segment), <b>==air bronchogram==</b>",
    "extra": [
     [
      "Dense, homogeneous",
@@ -1892,7 +1892,7 @@
    "id": "ak3153325",
    "type": "text",
    "front": "What is an air bronchogram?",
-   "back": "Translucent bronchi visible inside an opaque area of alveolar consolidation",
+   "back": "==Translucent bronchi== visible inside an opaque area of alveolar consolidation",
    "extra": "Air-filled bronchi <b>stand out against fluid-filled alveoli</b> → proves the opacity is <b>parenchymal</b>, not pleural",
    "img": [
     "files/slides/semio-resp-syndromes/39.jpg"
@@ -1902,7 +1902,7 @@
    "id": "ak3153327",
    "type": "text",
    "front": "Non-retracted vs retracted systematized consolidation — causes?",
-   "back": "Non-retracted: acute pneumonia, pulmonary infarction, TB pneumonia<br>Retracted (atelectasis): intrinsic/extrinsic bronchial obstruction, parenchymal destruction",
+   "back": "Non-retracted: acute pneumonia, pulmonary infarction, TB pneumonia<br>==Retracted (atelectasis)==: intrinsic/extrinsic bronchial obstruction, parenchymal destruction",
    "extra": [
     [
      "Non-retracted",
@@ -1921,7 +1921,7 @@
    "id": "ak3153329",
    "type": "text",
    "front": "Retracted opacity — signs of volume loss?",
-   "back": "Structures pulled <b>toward</b> the lesion, crowded ribs (narrowed ICS)",
+   "back": "Structures pulled <b>==toward==</b> the lesion, crowded ribs (narrowed ICS)",
    "extra": "A lobe losing volume <b>pulls mobile structures toward it</b> (mediastinum, diaphragm, ribs)",
    "img": [
     "files/slides/semio-resp-syndromes/42.jpg"
@@ -1931,7 +1931,7 @@
    "id": "ak3153331",
    "type": "text",
    "front": "Emphysema — physical signs?",
-   "back": "Barrel chest, polypnoea, diffuse hyperresonance, ↓ fremitus, ↓ breath sounds",
+   "back": "Barrel chest, polypnoea, ==diffuse hyperresonance==, ↓ fremitus, ↓ breath sounds",
    "extra": [
     [
      "Barrel chest, hyperresonance",
@@ -1970,7 +1970,7 @@
    "id": "ak3153335",
    "type": "text",
    "front": "Emphysema X-ray?",
-   "back": "Distension: ↑ AP diameter and ↑ retrosternal airspace",
+   "back": "Distension: ↑ AP diameter and ==↑ retrosternal airspace==",
    "extra": "<b>Hyperinflation flattens the diaphragm</b> and widens the retrosternal space",
    "img": [
     "files/slides/semio-resp-syndromes/k48.jpg"
@@ -1980,7 +1980,7 @@
    "id": "ak3153337",
    "type": "text",
    "front": "Cavitary syndrome — 4 causes?",
-   "back": "TB cavern, lung abscess, excavated cancer, ruptured hydatid cyst",
+   "back": "==TB cavern==, lung abscess, excavated cancer, ruptured hydatid cyst",
    "extra": [
     [
      "TB cavern",
@@ -2007,7 +2007,7 @@
    "id": "ak3153339",
    "type": "text",
    "front": "Cavitary syndrome — physical signs?",
-   "back": "Dullness, ↑ tactile fremitus, sub-crackles",
+   "back": "Dullness, ==↑ tactile fremitus==, sub-crackles",
    "extra": [
     [
      "Dullness, ↑ fremitus",
@@ -2023,7 +2023,7 @@
    "id": "ak3153341",
    "type": "text",
    "front": "Acute bronchitis — exam and X-ray?",
-   "back": "Dry then productive cough; exam often normal (± wheeze/rhonchi); X-ray normal",
+   "back": "Dry then productive cough; exam often normal (± wheeze/rhonchi); ==X-ray normal==",
    "extra": "Inflammation is <b>limited to the bronchial mucosa</b> → parenchyma and X-ray stay normal"
   },
   {
@@ -2050,21 +2050,21 @@
    "id": "ak3153346",
    "type": "text",
    "front": "Mediastinal syndrome — definition?",
-   "back": "Clinical/radiological signs from irritation or compression of mediastinal organs",
+   "back": "Clinical/radiological signs from irritation or ==compression of mediastinal organs==",
    "extra": "The mediastinum is <b>packed with vital structures</b> → a mass compresses several; <b>group signs by organ</b>"
   },
   {
    "id": "ak3153348",
    "type": "text",
    "front": "SVC syndrome — most common mechanisms?",
-   "back": "Thrombosis or tumour infiltration of the SVC wall",
+   "back": "Thrombosis or ==tumour infiltration== of the SVC wall",
    "extra": "The SVC is <b>thin-walled and low-pressure</b> → easily invaded by tumour or thrombosed"
   },
   {
    "id": "ak3153350",
    "type": "text",
    "front": "SVC syndrome — early vs late signs?",
-   "back": "Early: dizziness, tinnitus, headache, discreet eyelid oedema, jugular turgor<br>Late: cape oedema (face/neck/thorax), collateral chest veins, telangiectasia, facial cyanosis worse with cough",
+   "back": "Early: dizziness, tinnitus, headache, discreet eyelid oedema, jugular turgor<br>Late: ==cape oedema== (face/neck/thorax), collateral chest veins, telangiectasia, facial cyanosis worse with cough",
    "extra": [
     [
      "Early: headache, tinnitus, eyelid oedema",
@@ -2087,7 +2087,7 @@
    "id": "ak3153352",
    "type": "text",
    "front": "SVC syndrome without mediastinal opacity → consider?",
-   "back": "SVC thrombosis (Behçet) or fibrous mediastinitis",
+   "back": "SVC thrombosis (==Behçet==) or fibrous mediastinitis",
    "extra": [
     [
      "Behçet thrombosis",
@@ -2103,7 +2103,7 @@
    "id": "ak3153354",
    "type": "text",
    "front": "IVC syndrome — signs?",
-   "back": "Hepatomegaly, ascites, lower-limb oedema",
+   "back": "Hepatomegaly, ascites, ==lower-limb oedema==",
    "extra": [
     [
      "Hepatomegaly, ascites",
@@ -2122,7 +2122,7 @@
    "id": "ak3153356",
    "type": "text",
    "front": "Pancoast–Tobias syndrome?",
-   "back": "Apical lung tumour + Horner syndrome + bone (rib) lysis ± C8-T1 neuralgia, hand atrophy",
+   "back": "Apical lung tumour + ==Horner syndrome== + bone (rib) lysis ± C8-T1 neuralgia, hand atrophy",
    "extra": [
     [
      "Horner",
@@ -2145,7 +2145,7 @@
    "id": "ak3153358",
    "type": "text",
    "front": "Mediastinal nerve involvement: phrenic / recurrent / vagus — signs?",
-   "back": "Phrenic: hiccups, diaphragm paralysis<br>Recurrent: dysphonia, bitonal voice<br>Vagus: whooping cough, bradycardia, sialorrhoea",
+   "back": "Phrenic: hiccups, diaphragm paralysis<br>==Recurrent: dysphonia, bitonal voice==<br>Vagus: whooping cough, bradycardia, sialorrhoea",
    "extra": [
     [
      "",
@@ -2165,7 +2165,7 @@
    "id": "ak3153360",
    "type": "text",
    "front": "Oesophageal compression in mediastinum → symptom + classic posterior lesion?",
-   "back": "Dysphagia; posterior mediastinal opacity (neurinoma)",
+   "back": "Dysphagia; posterior mediastinal opacity (==neurinoma==)",
    "extra": [
     [
      "Dysphagia",
@@ -2181,7 +2181,7 @@
    "id": "ak3153601",
    "type": "text",
    "front": "Normal frontal chest X-ray of acceptable quality — criteria?",
-   "back": "No excess rotation, fine vascular markings to the periphery, right hemidiaphragm higher than left, no pneumothorax, cardiothoracic ratio < 50%",
+   "back": "No excess rotation, fine vascular markings to the periphery, ==right hemidiaphragm higher than left==, no pneumothorax, cardiothoracic ratio < 50%",
    "extra": [
     [
      "No rotation",
@@ -2206,7 +2206,7 @@
    "id": "ak3153603",
    "type": "text",
    "front": "Abnormal chest X-ray findings in the MCQs?",
-   "back": "Pneumothorax, pneumomediastinum, pleural effusion, CTR > 50% (e.g. 65%), left hemidiaphragm higher than right",
+   "back": "Pneumothorax, pneumomediastinum, pleural effusion, CTR > 50% (e.g. 65%), ==left hemidiaphragm higher than right==",
    "extra": [
     [
      "Pneumothorax, pneumomediastinum, effusion",
@@ -2227,7 +2227,7 @@
    "id": "ak3153605",
    "type": "text",
    "front": "Features of COPD (symptoms + X-ray)?",
-   "back": "Dyspnoea, chronic cough, wheezing, sputum, hyperinflation on X-ray",
+   "back": "Dyspnoea, chronic cough, wheezing, sputum, ==hyperinflation on X-ray==",
    "extra": [
     [
      "Dyspnoea, wheeze",
@@ -2248,7 +2248,7 @@
    "id": "ak3153607",
    "type": "text",
    "front": "Features of asthma or COPD that are <b>NOT</b> found in pulmonary fibrosis?",
-   "back": "Wheezing, sputum production, hyperinflation (fibrosis shares only dyspnoea and chronic cough)",
+   "back": "==Wheezing, sputum production, hyperinflation== (fibrosis shares only dyspnoea and chronic cough)",
    "extra": [
     [
      "Wheezing",
@@ -2271,7 +2271,7 @@
    "id": "ak3153362",
    "type": "text",
    "front": "Conditions for taking vital signs (BP)?",
-   "back": "Rested 3–5 min, supine or seated, no prior blood draw, bare arm, avoid diseased arm / mastectomy side",
+   "back": "==Rested 3–5 min==, supine or seated, no prior blood draw, bare arm, avoid diseased arm / mastectomy side",
    "extra": [
     [
      "Rest 3–5 min",
@@ -2295,7 +2295,7 @@
    "id": "ak3153364",
    "type": "text",
    "front": "Why avoid the mastectomy-side arm for BP?",
-   "back": "To avoid triggering/aggravating breast-cancer-related lymphoedema",
+   "back": "To avoid triggering/aggravating breast-cancer-related ==lymphoedema==",
    "extra": "<b>Axillary nodes were removed</b> → cuff compression further impairs lymph drainage",
    "img": [
     "files/slides/semio-cv-intro/k04.jpg"
@@ -2305,14 +2305,14 @@
    "id": "ak3153366",
    "type": "text",
    "front": "Vertical sternal scar indicates?",
-   "back": "Prior open-heart surgery",
+   "back": "Prior ==open-heart surgery==",
    "extra": "A <b>median sternotomy</b> is the standard approach for CABG and valve surgery"
   },
   {
    "id": "ak3153368",
    "type": "text",
    "front": "Pectus excavatum/carinatum + ligamentous hypermobility → suggest?",
-   "back": "Marfan syndrome (connective tissue disease)",
+   "back": "==Marfan syndrome== (connective tissue disease)",
    "extra": "Chest deformity + hypermobile joints = <b>connective-tissue disorder (Marfan)</b> → risk of <b>aortic dissection, mitral prolapse</b>",
    "img": [
     "files/slides/semio-cv-intro/k08.jpg"
@@ -2322,7 +2322,7 @@
    "id": "ak3153370",
    "type": "text",
    "front": "Yellow plaques on eyelids (xanthelasma) suggest?",
-   "back": "Hypercholesterolaemia (CV risk factor) — though may occur without hyperlipidaemia",
+   "back": "==Hypercholesterolaemia== (CV risk factor) — though may occur without hyperlipidaemia",
    "extra": "Eyelid lipid deposits often reflect <b>high LDL</b>, a major atherosclerosis risk factor",
    "img": [
     "files/slides/semio-cv-intro/08.jpg"
@@ -2332,7 +2332,7 @@
    "id": "ak3153372",
    "type": "text",
    "front": "Roth spots — appearance, classic association, frequency?",
-   "back": "Retinal haemorrhage with white centre; infective endocarditis (~2% of IE); not specific (diabetes, HTN, autoimmune)",
+   "back": "Retinal haemorrhage with ==white centre==; infective endocarditis (~2% of IE); not specific (diabetes, HTN, autoimmune)",
    "extra": "<b>Ruptured retinal capillaries</b> plugged by fibrin and platelets (the white centre); classic for IE but <b>rare (about 2–5%) and non-specific</b>",
    "img": [
     "files/slides/semio-cv-intro/k10.jpg"
@@ -2342,7 +2342,7 @@
    "id": "ak3153374",
    "type": "text",
    "front": "<b>Osler</b> nodes vs <b>Janeway</b> lesions?",
-   "back": "Osler: raised, <b>painful</b>, red — immune complexes<br>Janeway: small, red, <b>painless</b>",
+   "back": "Osler: raised, <b>==painful==</b>, red — immune complexes<br>Janeway: small, red, <b>painless</b>",
    "extra": [
     [
      "Osler — painful",
@@ -2362,7 +2362,7 @@
    "id": "ak3153376",
    "type": "text",
    "front": "Splinter haemorrhages — appearance and cause?",
-   "back": "Short dark lines under nails — microemboli (IE)",
+   "back": "Short dark lines under nails — ==microemboli (IE)==",
    "extra": "<b>Micro-emboli or capillary damage</b> under the nail → linear haemorrhages",
    "img": [
     "files/slides/semio-cv-intro/k16.jpg"
@@ -2445,21 +2445,21 @@
    "id": "ak3153389",
    "type": "text",
    "front": "Hepatojugular reflux manoeuvre?",
-   "back": "Firm pressure on the right upper quadrant (liver) for a few seconds → IJV fills",
+   "back": "Firm pressure on the ==right upper quadrant== (liver) for a few seconds → IJV fills",
    "extra": "Pressing the liver <b>pushes blood into the right heart</b>; a failing RV can't accept it → jugular stays up"
   },
   {
    "id": "ak3153391",
    "type": "text",
    "front": "JVD evaluates…? (and is it a dehydration sign?)",
-   "back": "Right heart function / central venous pressure — NOT a sign of dehydration",
+   "back": "Right heart function / central venous pressure — ==NOT a sign of dehydration==",
    "extra": "JVP reflects <b>right atrial pressure</b>; a dehydrated patient has <b>flat</b> neck veins"
   },
   {
    "id": "ak3153393",
    "type": "text",
    "front": "Dependent oedema — definition and sites?",
-   "back": "Fluid under the skin in body parts lower than the heart — legs, ankles, arms (sacrum when lying)",
+   "back": "Fluid under the skin in body parts lower than the heart — legs, ankles, arms (==sacrum when lying==)",
    "extra": "<b>Gravity</b> pulls interstitial fluid to the lowest parts: legs upright, sacrum in bed",
    "img": [
     "files/slides/semio-cv-intro/20.jpg"
@@ -2469,7 +2469,7 @@
    "id": "ak3153551",
    "type": "text",
    "front": "Signs to look for in a patient <b>at risk for cardiovascular disease</b> (recurring MCQ)?",
-   "back": "Xanthelasma, Roth spots, Osler nodes, jugular venous distension",
+   "back": "Xanthelasma, Roth spots, Osler nodes, ==jugular venous distension==",
    "extra": [
     [
      "Xanthelasma",
@@ -2490,7 +2490,7 @@
    "id": "ak3153553",
    "type": "text",
    "front": "Which of these is <b>painful</b>: xanthelasma, Roth spots, Janeway lesions, Osler nodes?",
-   "back": "Only <b>Osler nodes</b> (Janeway = painless; Roth spots are retinal, not a skin sign)",
+   "back": "Only <b>==Osler nodes==</b> (Janeway = painless; Roth spots are retinal, not a skin sign)",
    "extra": [
     [
      "Osler — painful",
@@ -2521,7 +2521,7 @@
    "id": "ak3153395",
    "type": "text",
    "front": "Systolic vs diastolic HF in one line each?",
-   "back": "Systolic: weak ventricle — can't pump<br>Diastolic: stiff ventricle — can't fill",
+   "back": "Systolic: weak ventricle — can't pump<br>Diastolic: ==stiff ventricle — can't fill==",
    "extra": [
     [
      "Systolic",
@@ -2540,7 +2540,7 @@
    "id": "ak3153397",
    "type": "text",
    "front": "Systolic HF: ventricle and EF?",
-   "back": "Dilated, weak, thin-walled; EF reduced ≤ 40% (HFrEF)",
+   "back": "Dilated, weak, thin-walled; ==EF reduced ≤ 40%== (HFrEF)",
    "extra": "Lost or weak muscle <b>dilates the chamber</b> → a smaller fraction is ejected → <b>EF ≤ 40%</b>",
    "img": [
     "files/slides/semio-cv-lhf/06.jpg"
@@ -2550,7 +2550,7 @@
    "id": "ak3153399",
    "type": "text",
    "front": "Diastolic HF: ventricle and EF?",
-   "back": "Thick, stiff, small cavity; EF preserved ≥ 50% (HFpEF)",
+   "back": "Thick, stiff, small cavity; ==EF preserved ≥ 50%== (HFpEF)",
    "extra": "A <b>thick stiff wall</b> fills poorly but <b>squeezes normally</b> → EF preserved (≥ 50%)",
    "img": [
     "files/slides/semio-cv-lhf/06.jpg"
@@ -2590,7 +2590,7 @@
    "id": "ak3153405",
    "type": "text",
    "front": "Most typical cause of systolic vs diastolic HF?",
-   "back": "Systolic: ischaemic heart disease / MI (also dilated cardiomyopathy, myocarditis)<br>Diastolic: long-standing hypertension (also ageing, aortic stenosis, obesity, diabetes, hypertrophic/restrictive CM)",
+   "back": "Systolic: ischaemic heart disease / MI (also dilated cardiomyopathy, myocarditis)<br>Diastolic: ==long-standing hypertension== (also ageing, aortic stenosis, obesity, diabetes, hypertrophic/restrictive CM)",
    "extra": [
     [
      "MI → systolic",
@@ -2610,7 +2610,7 @@
    "id": "ak3153407",
    "type": "text",
    "front": "Can clinical examination distinguish systolic from diastolic HF?",
-   "back": "No — signs overlap; advanced disease often has both",
+   "back": "No — ==signs overlap==; advanced disease often has both",
    "extra": "Both give the <b>same congestion signs</b> → you need <b>echocardiography (EF)</b>"
   },
   {
@@ -2645,7 +2645,7 @@
    "id": "ak3153415",
    "type": "text",
    "front": "Two compensatory mechanisms raising SV in HF?",
-   "back": "Frank–Starling (↑ EDV/preload) and sympathetic activation (↓ ESV)",
+   "back": "==Frank–Starling== (↑ EDV/preload) and sympathetic activation (↓ ESV)",
    "extra": [
     [
      "Frank–Starling",
@@ -2664,21 +2664,21 @@
    "id": "ak3153417",
    "type": "text",
    "front": "How does RAAS worsen congestion in HF?",
-   "back": "↓ renal perfusion → renin–angiotensin–aldosterone → fluid retention → ↑ preload",
+   "back": "↓ renal perfusion → renin–angiotensin–aldosterone → ==fluid retention== → ↑ preload",
    "extra": "Low output → <b>kidneys sense hypoperfusion</b> → renin → aldosterone → <b>salt and water retention</b> → ↑ preload → more congestion"
   },
   {
    "id": "ak3153419",
    "type": "text",
    "front": "Left HF → why pulmonary oedema?",
-   "back": "Blood backs up → ↑ pulmonary venous pressure → fluid leaks into lungs",
+   "back": "Blood backs up → ==↑ pulmonary venous pressure== → fluid leaks into lungs",
    "extra": "LV can't empty → <b>↑ LA and pulmonary venous pressure</b> → capillary hydrostatic pressure > oncotic → <b>fluid leaks into alveoli</b>"
   },
   {
    "id": "ak3153421",
    "type": "text",
    "front": "Symptoms of pulmonary oedema?",
-   "back": "Dyspnoea, orthopnoea, PND, crackles, bloody/frothy sputum, can't speak full sentences, anxiety, pallor, sweating",
+   "back": "Dyspnoea, orthopnoea, PND, crackles, ==bloody/frothy sputum==, can't speak full sentences, anxiety, pallor, sweating",
    "extra": [
     [
      "Dyspnoea, can't finish sentences",
@@ -2709,7 +2709,7 @@
    "id": "ak3153425",
    "type": "text",
    "front": "Main causes of congestive HF?",
-   "back": "Coronary artery disease/MI, hypertension, valve disease, cardiomyopathy, myocarditis, arrhythmia, diabetes, obesity",
+   "back": "==Coronary artery disease/MI==, hypertension, valve disease, cardiomyopathy, myocarditis, arrhythmia, diabetes, obesity",
    "extra": [
     [
      "CAD/MI, cardiomyopathy, myocarditis",
@@ -2740,7 +2740,7 @@
    "id": "ak3153557",
    "type": "text",
    "front": "<b>Isolated left</b> HF — which of: ascites, hepatosplenomegaly, crackles, pulmonary oedema?",
-   "back": "Crackles and pulmonary oedema only — <b>NOT</b> ascites or hepatosplenomegaly",
+   "back": "Crackles and pulmonary oedema only — <b>==NOT==</b> ascites or hepatosplenomegaly",
    "extra": [
     [
      "Crackles, pulmonary oedema",
@@ -2760,7 +2760,7 @@
    "id": "ak3153561",
    "type": "text",
    "front": "Acute pulmonary oedema from severe left HF — signs?",
-   "back": "Orthopnoea, PND, cough with frothy sputum, anxiety/restlessness (dependent oedema is a right-sided sign)",
+   "back": "Orthopnoea, PND, cough with frothy sputum, anxiety/restlessness (==dependent oedema is a right-sided sign==)",
    "extra": [
     [
      "Orthopnoea, PND",
@@ -2785,7 +2785,7 @@
    "id": "ak3153565",
    "type": "text",
    "front": "Causes of <b>left</b> HF (recurring MCQ)?",
-   "back": "Long-standing systemic hypertension, aortic stenosis, mitral insufficiency — <b>NOT</b> chronic hypoxic lung disease or pulmonary hypertension (those → right HF)",
+   "back": "Long-standing systemic hypertension, aortic stenosis, mitral insufficiency — <b>==NOT==</b> chronic hypoxic lung disease or pulmonary hypertension (those → right HF)",
    "extra": [
     [
      "Long-standing HTN, aortic stenosis",
@@ -2806,7 +2806,7 @@
    "id": "ak3153567",
    "type": "text",
    "front": "Cardiovascular causes of pulmonary oedema?",
-   "back": "Left HF, severe aortic stenosis, mitral insufficiency, long-standing systemic hypertension (drug toxicity = non-cardiogenic)",
+   "back": "Left HF, severe aortic stenosis, mitral insufficiency, long-standing systemic hypertension (==drug toxicity = non-cardiogenic==)",
    "extra": [
     [
      "Left HF",
@@ -2837,14 +2837,14 @@
    "id": "ak3153427",
    "type": "text",
    "front": "Most common cause of right HF?",
-   "back": "Left heart failure (→ biventricular failure)",
+   "back": "==Left heart failure== (→ biventricular failure)",
    "extra": "Left HF raises <b>pulmonary venous then arterial pressure</b> → the RV pumps against a high load and fails"
   },
   {
    "id": "ak3153429",
    "type": "text",
    "front": "Cor pulmonale — definition?",
-   "back": "Right HF secondary to chronic lung disease",
+   "back": "Right HF secondary to ==chronic lung disease==",
    "extra": "The RV fails from <b>pulmonary hypertension caused by lung disease</b>, not left-heart disease",
    "img": [
     "files/slides/semio-cv-rhf/17.jpg"
@@ -2854,7 +2854,7 @@
    "id": "ak3153431",
    "type": "text",
    "front": "Mechanism: chronic lung disease (COPD) → right HF?",
-   "back": "Hypoxia → hypoxic pulmonary vasoconstriction → ↑ PVR / pulmonary hypertension → RV hypertrophy → failure",
+   "back": "Hypoxia → ==hypoxic pulmonary vasoconstriction== → ↑ PVR / pulmonary hypertension → RV hypertrophy → failure",
    "extra": "Chronic hypoxia <b>constricts and remodels pulmonary arterioles</b> → permanent pulmonary HTN → <b>RV hypertrophy then failure</b>",
    "img": [
     "files/slides/semio-cv-rhf/k12.jpg"
@@ -2864,7 +2864,7 @@
    "id": "ak3153433",
    "type": "text",
    "front": "Benefit of <b>local</b> hypoxic pulmonary vasoconstriction?",
-   "back": "Diverts blood away from hypoxic alveoli → better V/Q matching → better oxygenation (harmful when diffuse/sustained)",
+   "back": "Diverts blood away from hypoxic alveoli → ==better V/Q matching== → better oxygenation (harmful when diffuse/sustained)",
    "extra": "Locally it <b>diverts blood from poorly ventilated alveoli</b> to good ones → better V/Q; harmful only when <b>hypoxia is global</b>",
    "img": [
     "files/slides/semio-cv-rhf/k08.jpg"
@@ -2874,7 +2874,7 @@
    "id": "ak3153435",
    "type": "text",
    "front": "Congenital shunt causes of right HF?",
-   "back": "Left-to-right shunts: ASD, VSD → ↑ right-sided volume",
+   "back": "==Left-to-right shunts==: ASD, VSD → ↑ right-sided volume",
    "extra": "Blood shunts <b>left → right</b> through the defect → <b>extra volume overloads</b> the right heart",
    "img": [
     "files/slides/semio-cv-rhf/k05.jpg"
@@ -2884,7 +2884,7 @@
    "id": "ak3153437",
    "type": "text",
    "front": "Signs of systemic venous congestion (right HF)?",
-   "back": "JVD, painful hepatosplenomegaly, ascites, dependent oedema, weight gain, anorexia/GI distress",
+   "back": "JVD, ==painful hepatosplenomegaly==, ascites, dependent oedema, weight gain, anorexia/GI distress",
    "extra": [
     [
      "JVD",
@@ -2911,7 +2911,7 @@
    "id": "ak3153439",
    "type": "text",
    "front": "Long-term liver complication of right HF?",
-   "back": "Cardiac cirrhosis / liver failure",
+   "back": "==Cardiac cirrhosis== / liver failure",
    "extra": "<b>Chronic hepatic venous congestion</b> → centrilobular necrosis → fibrosis"
   },
   {
@@ -2958,14 +2958,14 @@
    "id": "ak3153446",
    "type": "text",
    "front": "Where does oedema collect standing vs lying?",
-   "back": "Standing: legs/feet<br>Lying: sacrum",
+   "back": "Standing: legs/feet<br>==Lying: sacrum==",
    "extra": "<b>Gravity</b>: dependent parts collect fluid → check the <b>sacrum in bedbound</b> patients"
   },
   {
    "id": "ak3153448",
    "type": "text",
    "front": "Right vs left HF: which gives pulmonary congestion and which gives peripheral congestion?",
-   "back": "Left: pulmonary (dyspnoea, orthopnoea, PND, frothy sputum)<br>Right: peripheral (oedema, ascites, hepatomegaly, JVD)",
+   "back": "Left: pulmonary (dyspnoea, orthopnoea, PND, frothy sputum)<br>==Right: peripheral== (oedema, ascites, hepatomegaly, JVD)",
    "extra": [
     [
      "Left → lungs",
@@ -2984,7 +2984,7 @@
    "id": "ak3153450",
    "type": "text",
    "front": "Symptoms of severe hypoxia?",
-   "back": "Tachycardia, tachypnoea, (later) bradycardia, extreme restlessness, cyanosis",
+   "back": "Tachycardia, tachypnoea, ==(later) bradycardia==, extreme restlessness, cyanosis",
    "extra": [
     [
      "Tachycardia, tachypnoea, restlessness",
@@ -3007,7 +3007,7 @@
    "id": "ak3153555",
    "type": "text",
    "front": "<b>Isolated right</b> HF — which of: ascites, hepatosplenomegaly, dependent oedema, pulmonary oedema?",
-   "back": "Ascites, enlarged liver & spleen, dependent oedema — <b>NOT</b> pulmonary oedema",
+   "back": "Ascites, enlarged liver & spleen, dependent oedema — <b>==NOT==</b> pulmonary oedema",
    "extra": [
     [
      "Ascites, hepatosplenomegaly, oedema",
@@ -3027,7 +3027,7 @@
    "id": "ak3153559",
    "type": "text",
    "front": "<b>Biventricular</b> HF — which signs can be present?",
-   "back": "All of them: dependent oedema, hepatosplenomegaly, JVD and crackles",
+   "back": "==All of them==: dependent oedema, hepatosplenomegaly, JVD and crackles",
    "extra": "<b>Both ventricles fail</b> → pulmonary (crackles) AND systemic (oedema, hepatosplenomegaly, JVD) signs",
    "img": [
     "files/slides/semio-cv-rhf/k20.jpg"
@@ -3038,7 +3038,7 @@
    "id": "ak3153563",
    "type": "text",
    "front": "Causes of <b>right</b> HF (recurring MCQ)?",
-   "back": "Chronic hypoxic lung disease, left-to-right shunt, severe left HF, severe pulmonary hypertension — <b>NOT</b> mild systemic hypertension",
+   "back": "Chronic hypoxic lung disease, left-to-right shunt, severe left HF, severe pulmonary hypertension — <b>==NOT==</b> mild systemic hypertension",
    "extra": [
     [
      "Chronic hypoxic lung disease",
@@ -3069,14 +3069,14 @@
    "id": "ak3153452",
    "type": "text",
    "front": "Angina pectoris — definition?",
-   "back": "Chest pain from myocardial ischaemia (reduced coronary flow) — Latin \"strangling of the chest\"",
+   "back": "Chest pain from ==myocardial ischaemia== (reduced coronary flow) — Latin \"strangling of the chest\"",
    "extra": "<b>Myocardial O₂ demand exceeds coronary supply</b> → ischaemic pain"
   },
   {
    "id": "ak3153454",
    "type": "text",
    "front": "Angina vs infarction?",
-   "back": "Angina: transient, reversible ischaemia, no necrosis<br>Infarction: permanent damage (necrosis)",
+   "back": "Angina: transient, reversible ischaemia, ==no necrosis==<br>Infarction: permanent damage (necrosis)",
    "extra": [
     [
      "Angina",
@@ -3095,7 +3095,7 @@
    "id": "ak3153456",
    "type": "text",
    "front": "Atypical angina presentation in elderly and in women?",
-   "back": "Elderly: epigastric pain (after meals)<br>Women: burning sensation or tenderness",
+   "back": "Elderly: epigastric pain (after meals)<br>==Women: burning sensation or tenderness==",
    "extra": "<b>Altered visceral pain perception</b> → epigastric/burning instead of crushing pain → diagnosis delayed"
   },
   {
@@ -3169,21 +3169,21 @@
    "id": "ak3153464",
    "type": "text",
    "front": "Mediators of anginal pain?",
-   "back": "Adenosine and bradykinin (released by ischaemic myocardium)",
+   "back": "==Adenosine and bradykinin== (released by ischaemic myocardium)",
    "extra": "Ischaemic cells release <b>adenosine (ATP breakdown) and bradykinin</b>, which stimulate cardiac afferents"
   },
   {
    "id": "ak3153466",
    "type": "text",
    "front": "Why does hypoxia produce adenosine?",
-   "back": "↓ oxidative phosphorylation → ATP use > production → ADP/AMP accumulate (2 ADP ⇌ ATP + AMP) → AMP degraded to adenosine",
+   "back": "↓ oxidative phosphorylation → ATP use > production → ADP/AMP accumulate (2 ADP ⇌ ATP + AMP) → ==AMP degraded to adenosine==",
    "extra": "ATP use continues but <b>resynthesis stops</b> → AMP accumulates → <b>degraded to adenosine</b> (a vasodilating distress signal)"
   },
   {
    "id": "ak3153468",
    "type": "text",
    "front": "Unstable angina — mechanism and features?",
-   "back": "Thrombus on plaque; pain at rest or minimal effort, not relieved; EMERGENCY — high risk of MI",
+   "back": "Thrombus on plaque; pain at rest or minimal effort, not relieved; ==EMERGENCY== — high risk of MI",
    "extra": [
     [
      "Thrombus on plaque",
@@ -3206,7 +3206,7 @@
    "id": "ak3153470",
    "type": "text",
    "front": "Prinzmetal (vasospastic) angina — mechanism?",
-   "back": "Coronary artery vasospasm (± no atherosclerosis); likely vasoconstrictors e.g. thromboxane A2",
+   "back": "Coronary artery ==vasospasm== (± no atherosclerosis); likely vasoconstrictors e.g. thromboxane A2",
    "extra": "<b>Smooth-muscle spasm</b> closes the artery transiently, even in normal coronaries; <b>thromboxane A2</b> is a likely trigger",
    "img": [
     "files/slides/semio-cv-angina/k20.jpg"
@@ -3216,7 +3216,7 @@
    "id": "ak3153472",
    "type": "text",
    "front": "Prinzmetal angina — timing and triggers?",
-   "back": "At rest, often at night; triggers: emotional stress, smoking, cocaine",
+   "back": "At rest, ==often at night==; triggers: emotional stress, smoking, cocaine",
    "extra": [
     [
      "At night/rest",
@@ -3236,7 +3236,7 @@
    "id": "ak3153474",
    "type": "text",
    "front": "ECG: stable/unstable angina vs Prinzmetal?",
-   "back": "Stable/unstable: ST <b>depression</b> (subendocardial ischaemia)<br>Prinzmetal: ST <b>elevation</b> (transmural ischaemia)",
+   "back": "Stable/unstable: ST <b>depression</b> (subendocardial ischaemia)<br>Prinzmetal: ST <b>==elevation==</b> (transmural ischaemia)",
    "extra": [
     [
      "Stable/unstable → ST depression",
@@ -3255,14 +3255,14 @@
    "id": "ak3153476",
    "type": "text",
    "front": "Provocative test for vasospastic angina?",
-   "back": "Ergonovine or acetylcholine",
+   "back": "Ergonovine or ==acetylcholine==",
    "extra": "They <b>induce spasm</b> in susceptible arteries to reproduce the attack under monitoring"
   },
   {
    "id": "ak3153478",
    "type": "text",
    "front": "Treatment of Prinzmetal angina?",
-   "back": "Nitroglycerin + calcium channel blockers",
+   "back": "Nitroglycerin + ==calcium channel blockers==",
    "extra": [
     [
      "Nitroglycerin",
@@ -3288,7 +3288,7 @@
    "id": "ak3153482",
    "type": "text",
    "front": "Investigations in angina?",
-   "back": "ECG during attack, stress test, imaging (coronary angiography)",
+   "back": "ECG during attack, ==stress test==, imaging (coronary angiography)",
    "extra": [
     [
      "ECG",
@@ -3311,7 +3311,7 @@
    "id": "ak3153484",
    "type": "text",
    "front": "Drug treatment of angina?",
-   "back": "Sublingual nitroglycerin, long-acting nitrates, aspirin, beta-blockers, calcium channel blockers",
+   "back": "Sublingual nitroglycerin, long-acting nitrates, aspirin, ==beta-blockers==, calcium channel blockers",
    "extra": [
     [
      "Nitrates",
@@ -3338,7 +3338,7 @@
    "id": "ak3153486",
    "type": "text",
    "front": "Revascularisation options?",
-   "back": "Coronary angioplasty, coronary artery bypass",
+   "back": "Coronary angioplasty, coronary artery ==bypass==",
    "extra": [
     [
      "Angioplasty",
@@ -3354,7 +3354,7 @@
    "id": "ak3153488",
    "type": "text",
    "front": "How do nitrates work?",
-   "back": "Exogenous NO donors → vascular smooth muscle relaxation (vasodilation)",
+   "back": "Exogenous ==NO donors== → vascular smooth muscle relaxation (vasodilation)",
    "extra": "They release <b>NO → guanylate cyclase → cGMP</b> → smooth muscle relaxation, mimicking endothelial NO",
    "img": [
     "files/slides/semio-cv-revision/k28.jpg"
@@ -3373,7 +3373,7 @@
    "id": "ak3153492",
    "type": "text",
    "front": "Normal conduction sequence?",
-   "back": "SA node → atria → AV node → bundle of His → Purkinje fibres → ventricles",
+   "back": "SA node → atria → ==AV node== → bundle of His → Purkinje fibres → ventricles",
    "extra": [
     [
      "SA node leads",
@@ -3396,7 +3396,7 @@
    "id": "ak3153494",
    "type": "text",
    "front": "P wave represents?",
-   "back": "Atrial depolarization (right atrium slightly before left)",
+   "back": "Atrial depolarization (==right atrium slightly before left==)",
    "extra": "The SA node is in the <b>right atrium</b> → RA depolarises first, then LA; the P wave is their <b>sum</b>",
    "img": [
     "files/slides/semio-cv-arrhythmia/k11.jpg"
@@ -3426,7 +3426,7 @@
    "id": "ak3153499",
    "type": "text",
    "front": "AF — ECG hallmark?",
-   "back": "No distinct P waves; irregularly irregular QRS",
+   "back": "No distinct P waves; ==irregularly irregular QRS==",
    "extra": [
     [
      "No P waves",
@@ -3445,7 +3445,7 @@
    "id": "ak3153501",
    "type": "text",
    "front": "Atrial flutter — ECG hallmark?",
-   "back": "\"Sawtooth\" F (flutter) waves; often regular ventricular response",
+   "back": "==\"Sawtooth\"== F (flutter) waves; often regular ventricular response",
    "extra": [
     [
      "Sawtooth F waves",
@@ -3502,7 +3502,7 @@
    "id": "ak3153506",
    "type": "text",
    "front": "Electrical mechanism: flutter vs AF?",
-   "back": "Flutter: organized rapid re-entrant circuit<br>AF: chaotic migrating wavelets of re-entry",
+   "back": "Flutter: organized rapid re-entrant circuit<br>AF: ==chaotic migrating wavelets== of re-entry",
    "extra": [
     [
      "",
@@ -3518,7 +3518,7 @@
    "id": "ak3153508",
    "type": "text",
    "front": "Underlying structural causes of AF?",
-   "back": "Hypertension (atrial enlargement/fibrosis), coronary artery disease, valvular disease (esp. mitral), heart failure/cardiomyopathy",
+   "back": "Hypertension (atrial enlargement/fibrosis), coronary artery disease, ==valvular disease (esp. mitral)==, heart failure/cardiomyopathy",
    "extra": [
     [
      "Hypertension",
@@ -3565,7 +3565,7 @@
    "id": "ak3153513",
    "type": "text",
    "front": "Virchow's triad?",
-   "back": "Endothelial injury, abnormal blood flow (stasis/turbulence), hypercoagulability",
+   "back": "Endothelial injury, ==abnormal blood flow (stasis/turbulence)==, hypercoagulability",
    "extra": [
     [
      "Endothelial injury",
@@ -3588,7 +3588,7 @@
    "id": "ak3153515",
    "type": "text",
    "front": "Is atrial flutter benign compared with AF?",
-   "back": "No — AF has higher thromboembolic risk, but flutter still raises stroke risk and must not be considered benign",
+   "back": "No — AF has higher thromboembolic risk, but ==flutter still raises stroke risk== and must not be considered benign",
    "extra": "AF carries more embolic risk, but flutter <b>also has poor atrial contraction</b> and often <b>converts to AF</b> → anticoagulate both"
   },
   {
@@ -3605,7 +3605,7 @@
    "id": "ak3153519",
    "type": "text",
    "front": "Symptoms of arrhythmia?",
-   "back": "Palpitations/flutter, tachycardia, chest pain, dyspnoea, fatigue, dizziness/syncope, confusion — or none",
+   "back": "Palpitations/flutter, tachycardia, chest pain, dyspnoea, fatigue, dizziness/syncope, confusion — ==or none==",
    "extra": [
     [
      "Palpitations, tachycardia",
@@ -3629,7 +3629,7 @@
    "id": "ak3153569",
    "type": "text",
    "front": "Arrhythmia vs fibrillation — definitions?",
-   "back": "Arrhythmia: uncoordinated atrial/ventricular contractions from a conduction-system defect<br>Fibrillation: rapid, irregular, out-of-phase contraction where the SA node no longer controls rate",
+   "back": "Arrhythmia: uncoordinated atrial/ventricular contractions from a conduction-system defect<br>Fibrillation: rapid, irregular, out-of-phase contraction where the ==SA node no== longer controls rate",
    "extra": [
     [
      "",
@@ -3646,7 +3646,7 @@
    "id": "ak3153571",
    "type": "text",
    "front": "True/false: AF never causes clotting in the atrium; VF is life-threatening; AV-node damage → heart block?",
-   "back": "False (AF causes atrial clots → stroke); True; True",
+   "back": "==False== (AF causes atrial clots → stroke); True; True",
    "extra": [
     [
      "AF never clots — FALSE",
@@ -3699,7 +3699,7 @@
    "id": "ak3153526",
    "type": "text",
    "front": "3 determinants of vascular resistance?",
-   "back": "Blood viscosity, vessel length, vessel radius",
+   "back": "Blood viscosity, vessel length, ==vessel radius==",
    "extra": [
     [
      "Viscosity",
@@ -3719,7 +3719,7 @@
    "id": "ak3153528",
    "type": "text",
    "front": "Main minute-to-minute regulator of resistance?",
-   "back": "Vessel diameter (vasoconstriction/vasodilation)",
+   "back": "==Vessel diameter== (vasoconstriction/vasodilation)",
    "extra": "Because R ∝ <b>1/r⁴</b>, tiny diameter changes from vasomotor tone produce <b>large resistance changes</b>",
    "img": [
     "files/slides/semio-cv-onsite/08.jpg"
@@ -3729,14 +3729,14 @@
    "id": "ak3153530",
    "type": "text",
    "front": "Which vessels have the highest resistance?",
-   "back": "Arterioles (small diameter)",
+   "back": "==Arterioles== (small diameter)",
    "extra": "Arterioles are <b>small and muscular</b> → they control resistance and <b>most of the pressure drop</b> occurs there"
   },
   {
    "id": "ak3153532",
    "type": "text",
    "front": "Endothelium-dependent vasodilation pathway?",
-   "back": "ACh → endothelial Ca²⁺ → NO synthase → NO (EDRF) → smooth muscle relaxation",
+   "back": "ACh → endothelial Ca²⁺ → NO synthase → ==NO (EDRF)== → smooth muscle relaxation",
    "extra": "ACh → <b>endothelial Ca²⁺ ↑ → eNOS → NO</b> → diffuses to smooth muscle → cGMP → relaxation",
    "img": [
     "files/slides/semio-cv-onsite/09.jpg"
@@ -3756,7 +3756,7 @@
    "id": "ak3153536",
    "type": "text",
    "front": "Leaky (regurgitant) valve murmurs: mitral and aortic — systolic or diastolic?",
-   "back": "Mitral regurgitation: systolic<br>Aortic regurgitation: diastolic",
+   "back": "==Mitral regurgitation: systolic==<br>Aortic regurgitation: diastolic",
    "extra": [
     [
      "Mitral regurgitation — systolic",
@@ -3775,7 +3775,7 @@
    "id": "ak3153538",
    "type": "text",
    "front": "Stenotic valve murmurs: aortic and mitral — systolic or diastolic?",
-   "back": "Aortic stenosis: systolic<br>Mitral stenosis: diastolic",
+   "back": "Aortic stenosis: systolic<br>==Mitral stenosis: diastolic==",
    "extra": [
     [
      "Aortic stenosis — systolic",
@@ -3794,7 +3794,7 @@
    "id": "ak3153540",
    "type": "text",
    "front": "S1 and S2 correspond to?",
-   "back": "S1: closure of mitral & tricuspid (start of systole)<br>S2: closure of aortic & pulmonary (start of diastole)",
+   "back": "==S1: closure of mitral & tricuspid== (start of systole)<br>S2: closure of aortic & pulmonary (start of diastole)",
    "extra": [
     [
      "S1 'lub'",
@@ -3823,7 +3823,7 @@
    "id": "ak3153544",
    "type": "text",
    "front": "Leading cause of death worldwide — and exception?",
-   "back": "Cardiovascular disease (≈17.7 million deaths); in high-income countries cancer causes twice as many deaths",
+   "back": "Cardiovascular disease (≈17.7 million deaths); in high-income countries ==cancer causes twice as many deaths==",
    "extra": "CVD kills most worldwide, but as <b>CV care improves in rich countries</b>, cancer has overtaken it there",
    "img": [
     "files/slides/semio-cv-revision/k29.jpg"
@@ -3847,7 +3847,7 @@
    "id": "ak3153549",
    "type": "text",
    "front": "Main modifiable CV risk factors?",
-   "back": "Hypertension, diabetes, cholesterol, waist-to-hip ratio, tobacco, alcohol, poor diet, low physical activity, air pollution, depression",
+   "back": "==Hypertension==, diabetes, cholesterol, waist-to-hip ratio, tobacco, alcohol, poor diet, low physical activity, air pollution, depression",
    "extra": [
     [
      "Hypertension",
@@ -3879,7 +3879,7 @@
    "id": "ak3153573",
    "type": "text",
    "front": "Why are heart murmurs heard?",
-   "back": "Smooth (laminar) flow is silent; flow hitting an obstruction becomes turbulent and makes sound. Most murmurs are from valve problems (adults and children)",
+   "back": "Smooth (laminar) flow is silent; flow hitting an obstruction becomes ==turbulent== and makes sound. Most murmurs are from valve problems (adults and children)",
    "extra": "<b>Laminar flow is silent</b>; obstruction or backflow creates <b>turbulence</b>, heard as a murmur",
    "pp": true
   },
@@ -3887,7 +3887,7 @@
    "id": "ak3153575",
    "type": "text",
    "front": "<b>Incompetent</b> (leaky) vs <b>stenotic</b> valve — definitions? (exam swaps them as a trap)",
-   "back": "Incompetent: doesn't close fully → blood flows backward<br>Stenotic: narrowed, doesn't open fully → impedes forward flow",
+   "back": "==Incompetent: doesn't close fully== → blood flows backward<br>Stenotic: narrowed, doesn't open fully → impedes forward flow",
    "extra": [
     [
      "",
@@ -3912,7 +3912,7 @@
    "id": "ak3153577",
    "type": "text",
    "front": "Mitral insufficiency — direction of flow and murmur timing?",
-   "back": "LV → LA regurgitation; systolic murmur",
+   "back": "LV → LA regurgitation; ==systolic murmur==",
    "extra": "In systole <b>LV pressure peaks</b> and the leaky mitral valve lets blood flow <b>back into the LA</b>",
    "img": [
     "files/slides/semio-cv-onsite/k20.jpg"
@@ -3923,7 +3923,7 @@
    "id": "ak3153579",
    "type": "text",
    "front": "Risk factors for essential (primary) hypertension?",
-   "back": "Old age, obesity, salt-heavy diet, sedentary lifestyle",
+   "back": "Old age, obesity, ==salt-heavy diet==, sedentary lifestyle",
    "extra": [
     [
      "Old age",

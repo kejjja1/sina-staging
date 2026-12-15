@@ -2213,6 +2213,27 @@
     return '<figure class="ansfig"><a class="slide-open" href="' + esc(f.src) + '" data-cap="' + esc(f.cap) + '" title="Open full size"><img src="' + esc(f.src) + '" alt="' + esc("The arrow points to the " + f.cap.replace(/^The /, "").toLowerCase()) + '" loading="lazy" decoding="async"></a>' +
       '<figcaption><b>The arrow shows ' + esc("the " + f.cap.replace(/^the /i, "").charAt(0).toLowerCase() + f.cap.replace(/^the /i, "").slice(1)) + '.</b> Tap to enlarge.<span class="ansfig-cr">Image: <a href="' + esc(f.link) + '" target="_blank" rel="noopener">' + esc(f.credit) + '</a>, cropped, arrow added.</span></figcaption></figure>';
   }
+  /* real, licensed photographs of a clinical sign; each keeps its own credit and link back.
+     Nothing is drawn if the sign has no picture yet, so a half-filled catalogue is safe to ship. */
+  function signHTML(ids) {
+    if (!SINA.signs || !ids) return "";
+    return [].concat(ids).map(function (id) {
+      var g = SINA.signs[id]; if (!g || !g.imgs || !g.imgs.length) return "";
+      var pics = g.imgs.map(function (im) {
+        return '<figure class="sign-pic"><a class="slide-open" href="' + esc(im.src) + '" data-cap="' + esc(g.cap) + '" title="Open full size">' +
+          '<img src="' + esc(im.src) + '" alt="' + esc(g.cap + ". " + g.look) + '" loading="lazy" decoding="async"></a>' +
+          '<figcaption>' + (im.tone ? '<span class="sign-tone">Skin type ' + esc(im.tone) + "</span>" : "") +
+          '<a href="' + esc(im.link) + '" target="_blank" rel="noopener">' + esc(im.credit) + "</a> \u00b7 " + esc(im.lic) + "</figcaption></figure>";
+      }).join("");
+      var body = '<div class="sign-row">' + pics + "</div>";
+      if (g.graphic) body = '<div class="sign-hide"><button type="button" class="btn small-btn sign-show">Show the photo</button><div class="sign-wrap" hidden>' + body + "</div></div>";
+      return '<section class="signbox"><p class="sign-h">' + esc(g.cap) + "</p><p class=\"sign-look\">" + esc(g.look) + "</p>" + body + "</section>";
+    }).join("");
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest(".sign-show"); if (!b) return;
+    var w = b.nextElementSibling; if (w) { w.hidden = false; b.remove(); }
+  });
   function whyHTML(q) {
     if (!q.why || !(q.notes && q.notes.some(function (x) { return x; })) || q.notes.indexOf(q.why) > -1) return linksHTML(q);
     return '<div class="q-why"><p class="q-why-h">How it works</p><p>' + esc(q.why) + "</p></div>" + linksHTML(q);
@@ -2548,7 +2569,7 @@
       return ans.map(function (n) { return LET[n] + ". " + q.options[n]; }).join(" and ");
     }
     function feedback(q, ok, skipped, pts) {
-      return whyHTML(q) + ansFigHTML(q) + qClipHTML(q) + prepLinksHTML(q, lec.id) + slidesHTML(q) + refsHTML(q) + '<div class="rep-line q-acts"><button type="button" class="ico-btn q-rep" id="rep" aria-label="Report a mistake in this question" data-tip="Report a mistake in this question"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>';
+      return whyHTML(q) + signHTML(q.sign) + ansFigHTML(q) + qClipHTML(q) + prepLinksHTML(q, lec.id) + slidesHTML(q) + refsHTML(q) + '<div class="rep-line q-acts"><button type="button" class="ico-btn q-rep" id="rep" aria-label="Report a mistake in this question" data-tip="Report a mistake in this question"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>';
     }
     function render() {
       if (i >= qs.length) {
@@ -2587,7 +2608,7 @@
                 q.options.map(function (o, n) {
                   var om = optMark(ans, w.chosen || [], n), cls = om.cls, tag = om.tag;
                   return '<div class="opt static' + cls + '"><span class="letter">' + LET[n].toUpperCase() + "</span><span>" + esc(o) + "</span>" + tag + (optNote(q, n) ? '<span class="onote">' + esc(optNote(q, n)) + "</span>" : "") + "</div>";
-                }).join("") + whyHTML(q) + ansFigHTML(q) + slidesHTML(q) + "</div>";
+                }).join("") + whyHTML(q) + signHTML(q.sign) + ansFigHTML(q) + slidesHTML(q) + "</div>";
             }).join("");
             box.scrollIntoView({ behavior: "smooth", block: "start" });
           };
@@ -2717,7 +2738,7 @@
     return '<div class="ak-x">' + (Array.isArray(x) ? "<ul>" + x.map(function (p) { return "<li>" + richText(p[0]) + " : " + richText(p[1]) + "</li>"; }).join("") + "</ul>" : "<p>" + richText(x) + "</p>") + "</div>";
   }
   function cardImgs(c) {
-    return [].concat(c.img || []).map(function (src) { return '<img class="ak-img" src="' + esc(src) + '" alt="" loading="lazy">'; }).join("");
+    return [].concat(c.img || []).map(function (src) { return '<img class="ak-img" src="' + esc(src) + '" alt="" loading="lazy">'; }).join("") + signHTML(c.sign);
   }
   function isAnki(c) { return c.type === "cloze" || !!c.extra || !!c.img || !!c.mine; }
   /* full-screen study: the browser's own full screen where allowed (not iPhone Safari), and a focus layout everywhere */
@@ -3791,7 +3812,7 @@
           return '<div class="rev-item"><p class="qhead">Question ' + (k + 1) + (s.length ? "" : " · not answered") + '</p>' + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, q._fig)) + "</p>" + (q.flow ? flowHTML(q, true) : q.occ ? occHTML(q, true) : "") +
             q.options.map(function (o, m) { var om = optMark(ans, s, m), cls = om.cls, tag = om.tag;
               return '<div class="opt static' + cls + '"><span class="letter">' + LET[m].toUpperCase() + "</span><span>" + esc(o) + "</span>" + tag + (optNote(q, m) ? '<span class="onote">' + esc(optNote(q, m)) + "</span>" : "") + "</div>"; }).join("") +
-            whyHTML(q) + ansFigHTML(q) + slidesHTML(q) + "</div>";
+            whyHTML(q) + signHTML(q.sign) + ansFigHTML(q) + slidesHTML(q) + "</div>";
         }).join("") || '<p class="src">No wrong answers. Well done.</p>';
       }
       p.querySelector("#xr-wrong").onclick = function () { review(true); };
@@ -4274,7 +4295,7 @@
         this.remove();
         if (!ok) picked.forEach(function (n) { if (fa.indexOf(n) < 0) missTag(key, (fq.miss || [])[n] || mis); });
         var more = !ok && step + 1 < chain.length;
-        w.querySelector(".fu-fb").innerHTML = whyHTML(fq) + slidesHTML(fq) +
+        w.querySelector(".fu-fb").innerHTML = whyHTML(fq) + signHTML(fq.sign) + slidesHTML(fq) +
           '<p class="fu-end">' + (ok ? "Right. Back to the main questions." : more ? "Not yet. One more on the same idea." : "That was the last follow-up. It is on your missed list and will come back.") + "</p>" +
           '<div class="row">' + (more ? '<button class="btn primary" type="button" data-dr="more">Next follow-up</button>' : "") + '<button class="btn' + (more ? "" : " primary") + '" type="button" data-dr="next">Next question &rarr;</button></div>';
         var m = w.querySelector("[data-dr=more]"); if (m) m.onclick = function () { step++; show(); };

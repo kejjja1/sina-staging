@@ -2439,3 +2439,14 @@ body.fc-full #app, body.fc-full #app > *, body.fc-full .fc-panel { transform: no
 .qmenu-p button:disabled{cursor:default;color:var(--muted)}
 .qmenu-p button:disabled:hover{background:none}
 .qmenu-p button[data-a="ign"]{border-top:1px solid var(--line);border-radius:0 0 8px 8px;margin-top:.2rem}
+/* photographs of clinical signs: real, licensed, credited */
+.signbox{margin:.9rem 0;padding:.7rem .8rem;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.sign-h{margin:0;font-weight:600}
+.sign-look{margin:.15rem 0 .6rem;color:var(--muted);font-size:.92rem}
+.sign-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.sign-pic{margin:0;flex:1 1 150px;max-width:260px}
+.sign-pic img{width:100%;height:auto;border-radius:8px;display:block;background:var(--line)}
+.sign-pic figcaption{margin-top:.25rem;font-size:.72rem;line-height:1.35;color:var(--muted)}
+.sign-pic figcaption a{color:inherit;text-decoration:underline}
+.sign-tone{display:block;font-weight:600;color:var(--ink)}
+.sign-hide .sign-show{margin:0}

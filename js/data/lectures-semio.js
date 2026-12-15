@@ -8535,6 +8535,7 @@ SINA.lectures["semio-resp-exam"] = {
   },
   {
    "q": "Digital clubbing:",
+   "sign": "clubbing",
    "options": [
     "Is a painless swelling of the soft tissue of the distal phalanges",
     "Is painful and comes with periostitis of the long bones",

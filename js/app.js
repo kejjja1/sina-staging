@@ -1275,7 +1275,7 @@
         (midSubs(m).length === 1 && (S.papers || []).some(function (x) { return x.subject === m.subject; }) ? '<a class="btn" href="#/practice/' + m.subject + '/papers">Past papers as quizzes</a>' : "") + "</div></div>" + midWidgets(m) + shiftStrip(m) + (cram ? cramPlan(m, dl) : "") + "</div>";
     });
     if (!mids.length) midHTML = revCardHTML();
-    var html = '<div class="wrap wide"><section class="hero slim"><div class="hero-grid"><div class="hero-text"><h1 class="hero-brand">Sina<span>.</span></h1>' +
+    var html = '<div class="wrap wide"><section class="hero slim"><div class="hero-grid"><div class="hero-text"><h1 class="hero-brand"><span class="hb-s">S</span>ina<span class="hb-dot">.</span></h1>' +
       '<div class="home-search"><input id="home-search" type="search" placeholder="Search a lecture, subject or past paper" aria-label="Search lectures, subjects and past papers" autocomplete="off"><div class="home-results" id="home-results" hidden></div></div></div>' + heroSide() + "</div>" +
       (heatMini() ? "" : todayStrip()) + midHTML + quickTiles() + "</section>" +
       '<h2 id="subjects">' + esc(T("home.subjects")) + ' <span class="prog-tag">' + esc(progName()) + '</span></h2>' +
@@ -5641,6 +5641,7 @@
     if (!isOpen() && !svOpen && !document.querySelector(".rdlg") && !document.querySelector("#welcome:not([hidden]):not(.leaving)")) document.body.classList.remove("noscroll");
     setTimeout(function () { rememberPlace(); updateNewsDot(); }, 0);
     var parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
+    document.body.setAttribute("data-route", parts[0] || "home");   /* lets CSS tell Home from the rest */
     if (parts[0] !== "year") setTimeout(trackView, 0);
     if (isOpen()) closeDrawer();
     closePhoneSearch();

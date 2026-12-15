@@ -2387,3 +2387,7 @@ body.fc-full #app, body.fc-full #app > *, body.fc-full .fc-panel { transform: no
 /* high-yield words on flashcards (==text== in the card) */
 .hy { color: #b42318; }
 [data-theme="dark"] .hy { color: #ff8a80; }
+/* the "why" under the answer, styled like the AnKing note type: navy italic, magenta at night */
+.fcard.anki .ak-x { color: #1e3a8a; font-style: italic; font-size: .92rem; }
+.fcard.anki .ak-x b { font-style: italic; }
+[data-theme="dark"] .fcard.anki .ak-x { color: #e879f9; }

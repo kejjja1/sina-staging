@@ -213,7 +213,9 @@ html { scrollbar-color: var(--line-strong) transparent; overflow-x: clip; }
   margin: 0;
   display: block;
 }
-.hero-brand span { color: var(--accent); }
+/* Colour the S and the dot by their own classes, never by a bare "span": motion.js splits the wordmark into
+   spans to animate it, so a descendant rule here turns the whole word green instead of just the dot. */
+.hero-brand .hb-s, .hero-brand .hb-dot { color: var(--accent); }
 .hero-grid .hero-brand { text-transform: none; }
 /* on Home the search is the full width of the hero, from under the wordmark to the end of the heatmap */
 .hero-grid .home-search { max-width: none; }
@@ -523,3 +525,7 @@ html.lenis, html.lenis body { height: auto; }
 /* phones: the header holds at most what fits. Light/dark moves to the settings menu, the online counter to the site menu */
 @media (max-width: 480px) { .site-header .theme-dot { display: none; } }
 @media (max-width: 374px) { .site-header .online-btn { display: none; } }
+
+/* Home already carries the wordmark large in the hero, so the header's small one would be the same name twice
+   on the one page where its link goes nowhere. Hidden on Home only; every other page keeps it. */
+body[data-route="home"] header .wordmark { display: none; }

@@ -2,6 +2,936 @@
    Matched by question text; a question that already has notes keeps them. */
 (function () {
   var N = {
+ "anat2-abdominal-wall": {
+  "Which fascia is the deep membranous layer of superficial fascia?": [
+   "The fatty layer above it.",
+   "Lines the abdominal wall, deeper still.",
+   "Thoracic.",
+   "Scarpa's is the membranous layer, continuous with Colles' fascia."
+  ],
+  "The three flat muscles, superficial to deep, are:": [
+   "Rectus is not flat or lateral.",
+   "Wrong order.",
+   "External oblique, internal oblique, transversus abdominis.",
+   "Reversed."
+  ],
+  "The inguinal ligament is formed by the:": [
+   "It encloses rectus.",
+   "Its lower border rolls back between the spine and the pubic tubercle.",
+   "Forms part of the conjoint tendon.",
+   "Forms part of the conjoint tendon."
+  ],
+  "The cremaster muscle derives mainly from the:": [
+   "Not involved.",
+   "Not involved.",
+   "Internal oblique fibres sweep down over the cord.",
+   "Forms the external spermatic fascia."
+  ],
+  "Below the arcuate line, behind rectus abdominis lies:": [
+   "All three aponeuroses pass in front, leaving only fascia behind.",
+   "Not there.",
+   "That is above the arcuate line.",
+   "It passes in front."
+  ],
+  "The umbilical vein becomes the:": [
+   "From the umbilical arteries.",
+   "From the ductus arteriosus.",
+   "From the urachus.",
+   "Ligamentum teres, in the falciform ligament."
+  ],
+  "Superficial lymph below the umbilicus drains to:": [
+   "Deeper drainage.",
+   "The watershed is at the umbilicus.",
+   "Above the umbilicus.",
+   "Not the territory."
+  ],
+  "A Spigelian hernia occurs at the:": [
+   "Through the aponeurosis at the lateral edge of rectus.",
+   "Indirect inguinal.",
+   "Femoral hernia.",
+   "Umbilical hernia."
+  ],
+  "The deep inguinal ring is an opening in the:": [
+   "Lies behind.",
+   "Contributes to the roof.",
+   "That is the superficial ring.",
+   "An outpouching of transversalis fascia."
+  ],
+  "The floor of the inguinal canal is the:": [
+   "The roof.",
+   "Part of the roof.",
+   "The posterior wall.",
+   "The in-rolled inguinal ligament."
+  ],
+  "In females, the inguinal canal contains the:": [
+   "It carries the round ligament to the labium majus.",
+   "Retroperitoneal.",
+   "That is the male canal.",
+   "Retroperitoneal."
+  ],
+  "An indirect inguinal hernia passes:": [
+   "Epigastric hernia.",
+   "It follows the cord through the deep ring, lateral to the vessels.",
+   "That is a direct hernia.",
+   "Below the inguinal ligament."
+  ],
+  "Which muscle lies laterally in the posterior abdominal wall?": [
+   "More medial, with psoas.",
+   "Medial, along the vertebrae.",
+   "Anterior wall.",
+   "Quadratus lumborum fills the gap between the 12th rib and the iliac crest."
+  ]
+ },
+ "anat2-biliary": {
+  "How much bile does the liver produce per day?": [
+   "Far too much.",
+   "Too little.",
+   "Around 1 litre, concentrated in the gallbladder.",
+   "Far too much."
+  ],
+  "Which hepatic duct has a long extrahepatic course?": [
+   "One does.",
+   "The left duct runs longer outside the liver, used in surgery.",
+   "They differ.",
+   "Shorter."
+  ],
+  "The common bile duct is formed by the union of the:": [
+   "They form the common hepatic duct.",
+   "They join at the ampulla.",
+   "Not the union.",
+   "Common hepatic plus cystic duct."
+  ],
+  "The common bile duct passes through the:": [
+   "Not its course.",
+   "Not its course.",
+   "It runs in a groove in the pancreatic head, so a tumour there obstructs it.",
+   "Not its course."
+  ],
+  "The ampulla opens into the:": [
+   "Beyond.",
+   "At the major papilla of the second part.",
+   "Before.",
+   "Not its opening."
+  ],
+  "Which sphincter controls bile and pancreatic juice release?": [
+   "Oesophagus.",
+   "Stomach outlet.",
+   "It surrounds the ampulla of Vater.",
+   "Small to large bowel."
+  ],
+  "The gallbladder lies under which liver segments?": [
+   "Caudate lobe.",
+   "Left lateral.",
+   "Right posterior.",
+   "In the fossa between segments 4b and 5."
+  ],
+  "The valve of Heister is found in the:": [
+   "Not there.",
+   "Spiral folds in the cystic duct keep it patent.",
+   "Not there.",
+   "Not there."
+  ],
+  "Which artery crosses the hepatocystic triangle?": [
+   "Calot's triangle must be dissected to find it before clipping.",
+   "Not there.",
+   "Not there.",
+   "Not there."
+  ],
+  "Gallbladder pain referred to the right shoulder involves the:": [
+   "Local pain.",
+   "Visceral pain, felt in the epigastrium.",
+   "Visceral afferents.",
+   "Diaphragmatic irritation refers to C3 to C5 dermatomes."
+  ],
+  "Bilirubin comes from the breakdown of:": [
+   "A plasma protein.",
+   "Haem from senescent red cells.",
+   "Made from cholesterol.",
+   "Makes bile acids."
+  ],
+  "Bile salts are reabsorbed mainly in the:": [
+   "Active uptake in the terminal ileum: the enterohepatic circulation.",
+   "Little.",
+   "Little.",
+   "Little."
+  ]
+ },
+ "anat2-colon": {
+  "Which is NOT a function of the colon?": [
+   "It stores.",
+   "Pancreatic enzymes act in the small intestine.",
+   "It does.",
+   "Gut bacteria make it."
+  ],
+  "Taeniae coli are:": [
+   "Lymphoid.",
+   "Appendices epiploicae.",
+   "Three bands of the outer longitudinal layer.",
+   "Haustra."
+  ],
+  "The caecum is usually located in the:": [
+   "In the right iliac fossa, below the ileocaecal junction.",
+   "It can be pelvic, but usually not.",
+   "Not its side.",
+   "Not its site."
+  ],
+  "The appendix base is found where:": [
+   "Not a landmark.",
+   "The three bands meet at its base, a reliable surgical guide.",
+   "Not a landmark.",
+   "Not a landmark."
+  ],
+  "The appendix is about how long?": [
+   "Too short.",
+   "Too long.",
+   "Too long.",
+   "Usually 6 to 10 cm, though variable."
+  ],
+  "Why does appendicitis pain vary in location?": [
+   "Not the mechanism.",
+   "Retrocaecal, pelvic or subcaecal tips give different signs.",
+   "Not the main reason.",
+   "The nerve supply is the same."
+  ],
+  "Which colon segment has a mesentery and is mobile?": [
+   "Suspended by the transverse mesocolon.",
+   "Retroperitoneal.",
+   "Retroperitoneal.",
+   "Retroperitoneal."
+  ],
+  "The root of the sigmoid mesocolon lies over the:": [
+   "Partly, but the key relation is the ureter.",
+   "The left ureter lies beneath it, at risk in surgery.",
+   "Not the relation.",
+   "Other side."
+  ],
+  "The middle colic artery comes from the:": [
+   "Not its origin.",
+   "It supplies the transverse colon.",
+   "Supplies the left colon.",
+   "Foregut."
+  ],
+  "The sigmoid arteries come from the:": [
+   "Foregut.",
+   "Not its origin.",
+   "The IMA supplies the hindgut.",
+   "Midgut."
+  ],
+  "The superior rectal artery is the continuation of the:": [
+   "Gives the middle rectal.",
+   "Midgut.",
+   "The IMA continues as the superior rectal artery.",
+   "Transverse colon."
+  ],
+  "The marginal artery:": [
+   "Not its territory.",
+   "It is an artery.",
+   "Not its course.",
+   "The artery of Drummond runs along the colon, joining the two territories."
+  ]
+ },
+ "anat2-liver": {
+  "The liver weighs about what proportion of adult body weight?": [
+   "Far too much.",
+   "Far too much.",
+   "About 1.5 kg, roughly 2%.",
+   "Too little."
+  ],
+  "The liver's double inflow consists of:": [
+   "Outflow.",
+   "Bile is an outflow.",
+   "Not the liver.",
+   "Three quarters of the blood is portal, a quarter arterial."
+  ],
+  "The upper border of the liver reaches the:": [
+   "Too low.",
+   "Too low.",
+   "Far too high.",
+   "Just below the nipple on the right, under the dome of the diaphragm."
+  ],
+  "The bare area of the liver is found on its:": [
+   "Between the layers of the coronary ligament, in contact with the diaphragm.",
+   "Covered by peritoneum.",
+   "Not the site.",
+   "Covered."
+  ],
+  "The round ligament of the liver is the remnant of the:": [
+   "Becomes the medial umbilical ligaments.",
+   "Becomes the ligamentum venosum.",
+   "Ligamentum teres, running in the falciform ligament.",
+   "In the thorax."
+  ],
+  "Which lobe lies between the IVC and the ligamentum venosum?": [
+   "Further left.",
+   "Right of the gallbladder fossa.",
+   "The caudate lobe, segment 1, drains directly into the IVC.",
+   "Between the gallbladder and the round ligament."
+  ],
+  "The portal triad runs in the:": [
+   "Stomach to colon.",
+   "In its free edge, the anterior border of the epiploic foramen.",
+   "Round ligament.",
+   "Peritoneal reflection."
+  ],
+  "Which is NOT a portosystemic anastomosis?": [
+   "It is one.",
+   "A systemic artery, not a portal connection.",
+   "It is one, giving caput medusae.",
+   "It is one, giving varices."
+  ],
+  "'Caput medusae' reflects dilation of which anastomosis?": [
+   "Veins around the umbilicus engorge and radiate.",
+   "Retroperitoneal veins are not visible.",
+   "Gives haemorrhoids.",
+   "Gives varices."
+  ],
+  "How many Couinaud segments does the liver have?": [
+   "Eight, each with its own inflow and outflow.",
+   "Too many.",
+   "That is the classic lobes.",
+   "Too few."
+  ],
+  "The right and left hemilivers are separated by the plane of the:": [
+   "Divides the left hemiliver.",
+   "Cantlie's line, from the gallbladder fossa to the IVC.",
+   "Divides the left hemiliver into sectors.",
+   "A surface marking only."
+  ],
+  "Segment 1 corresponds to the:": [
+   "Segments 2 and 3.",
+   "Segments 5 to 8.",
+   "Segment 4b.",
+   "The caudate lobe, autonomous in its blood supply and drainage."
+  ],
+  "Glisson's capsule pain is carried by the:": [
+   "Visceral only.",
+   "The capsule is somatically innervated, so stretch causes sharp pain.",
+   "Diaphragmatic surface only.",
+   "Carries visceral fibres."
+  ]
+ },
+ "anat2-lymph-nerves": {
+  "The thoracic duct empties into the:": [
+   "That drains the right upper quadrant of the body.",
+   "Not venous return for lymph.",
+   "Not venous.",
+   "At the junction of the left subclavian and internal jugular veins."
+  ],
+  "Visceral lymphatics generally follow the:": [
+   "Not the route.",
+   "Not the route.",
+   "They run back along the arteries to the pre-aortic nodes.",
+   "Arteries, not veins."
+  ],
+  "Lymph from the midgut drains to the:": [
+   "Foregut.",
+   "Around the origin of the SMA.",
+   "Lower limb and perineum.",
+   "Hindgut."
+  ],
+  "The cisterna chyli lies in front of:": [
+   "Higher.",
+   "Lower.",
+   "Behind and right of the aorta, at the upper lumbar vertebrae.",
+   "Lower."
+  ],
+  "Lymph from the lower third of the oesophagus drains to the:": [
+   "Following the left gastric artery, hence gastric spread.",
+   "Not the territory.",
+   "Upper third.",
+   "Not the territory."
+  ],
+  "Why can oesophageal cancer spread far along the organ?": [
+   "Not the reason.",
+   "It has a rich network.",
+   "Not the reason.",
+   "A dense longitudinal submucosal plexus carries tumour cells far from the primary."
+  ],
+  "Which nerve passes through the inguinal canal?": [
+   "Higher.",
+   "L1 nerve, entering through the canal and leaving at the superficial ring.",
+   "Thigh.",
+   "Above the canal."
+  ],
+  "The genital branch of the genitofemoral nerve supplies the:": [
+   "It carries the cremasteric reflex.",
+   "Not its territory.",
+   "Phrenic.",
+   "Lumbar plexus."
+  ],
+  "The greater splanchnic nerve (T5-T9) synapses in the:": [
+   "Lesser and least splanchnics go lower.",
+   "Lesser splanchnic.",
+   "Least splanchnic.",
+   "It supplies foregut structures through the coeliac ganglion."
+  ],
+  "Parasympathetic supply to the descending colon comes from:": [
+   "The vagus stops at the splenic flexure, so the hindgut takes sacral supply.",
+   "Sympathetic.",
+   "Stops earlier.",
+   "Sympathetic."
+  ],
+  "The vagus supplies the gut as far as:": [
+   "Up to the left colic flexure, roughly the midgut.",
+   "Sacral outflow.",
+   "Much further.",
+   "Much further."
+  ],
+  "Sympathetic stimulation of the gut:": [
+   "It reduces it.",
+   "Fight or flight slows the gut and contracts sphincters.",
+   "The opposite.",
+   "It contracts them."
+  ],
+  "The myenteric plexus is also called:": [
+   "Pelvic.",
+   "That is the submucosal plexus.",
+   "Prevertebral.",
+   "Auerbach's plexus, between the muscle layers."
+  ]
+ },
+ "anat2-pancreas": {
+  "The pancreas lies in front of:": [
+   "Too low.",
+   "Far too low.",
+   "At the transpyloric plane.",
+   "Too high."
+  ],
+  "The pancreatic islets secrete:": [
+   "Exocrine.",
+   "Liver.",
+   "Stomach.",
+   "Insulin, glucagon and somatostatin into the blood."
+  ],
+  "Which part of the pancreas lies in the C of the duodenum?": [
+   "Behind the pylorus.",
+   "To the left.",
+   "Reaches the spleen.",
+   "The head sits within the duodenal curve."
+  ],
+  "The uncinate process lies behind the:": [
+   "It hooks behind the SMA and SMV.",
+   "Further right.",
+   "Above.",
+   "Above."
+  ],
+  "The portal vein forms behind the:": [
+   "Too far left.",
+   "Too far right.",
+   "Splenic vein and SMV meet behind the pancreatic neck.",
+   "Behind the vessels."
+  ],
+  "The pancreatic tail lies in the:": [
+   "Liver.",
+   "Not its ligament.",
+   "It reaches the splenic hilum within the splenorenal ligament.",
+   "Stomach to colon."
+  ],
+  "The main pancreatic duct is named after:": [
+   "The accessory duct.",
+   "Wirsung's duct joins the bile duct at the ampulla.",
+   "The ampulla.",
+   "The sphincter."
+  ],
+  "The accessory pancreatic duct opens at the:": [
+   "Not its site.",
+   "Santorini's duct opens above the major papilla.",
+   "That is the main duct.",
+   "Not its site."
+  ],
+  "An annular pancreas results from failure of:": [
+   "The ventral bud fails to swing round, so a ring encircles the duodenum.",
+   "Not the cause.",
+   "Not the cause.",
+   "Not involved."
+  ],
+  "Pancreas divisum means:": [
+   "The ventral and dorsal ducts fail to fuse, so most drainage goes through the minor papilla.",
+   "There is one.",
+   "Not the defect.",
+   "It is one gland."
+  ],
+  "The inferior pancreaticoduodenal arteries arise from the:": [
+   "Supplies body and tail.",
+   "The SMA supplies the lower head and duodenum.",
+   "Indirectly.",
+   "That gives the superior branches."
+  ],
+  "The body and tail are supplied mainly by the:": [
+   "Head.",
+   "Stomach.",
+   "Kidney.",
+   "Branches of the splenic artery along the upper border."
+  ],
+  "Venous blood from the pancreatic body drains into the:": [
+   "Thoracic.",
+   "Running along the back of the pancreas to the portal vein.",
+   "Kidney.",
+   "Not the route."
+  ]
+ },
+ "anat2-pelvic-vessels": {
+  "The common iliac artery divides at the level of the:": [
+   "Too high.",
+   "Too high.",
+   "In front of the sacroiliac joint.",
+   "Too low."
+  ],
+  "The external iliac artery becomes the:": [
+   "Internal iliac branch.",
+   "Internal iliac branch.",
+   "Once it passes under the inguinal ligament.",
+   "Internal iliac branch."
+  ],
+  "Which branch belongs to the posterior division of the internal iliac?": [
+   "Anterior.",
+   "Anterior.",
+   "Anterior.",
+   "With the iliolumbar and lateral sacral arteries."
+  ],
+  "The obliterated umbilical artery forms the:": [
+   "It runs under the peritoneal fold on each side.",
+   "From the urachus.",
+   "From the ductus venosus.",
+   "From the umbilical vein."
+  ],
+  "The uterine artery crosses:": [
+   "Not its course.",
+   "'Water under the bridge': the ureter is at risk in hysterectomy.",
+   "Not the route.",
+   "The other way round."
+  ],
+  "The internal pudendal artery leaves the pelvis through the:": [
+   "Below piriformis, then re-enters through the lesser foramen.",
+   "Not the route.",
+   "It leaves through the greater foramen first.",
+   "Obturator artery."
+  ],
+  "The middle rectal artery anastomoses with the:": [
+   "Not its territory.",
+   "Not its territory.",
+   "Not its territory.",
+   "Superior and inferior rectal arteries form a rich network."
+  ],
+  "The superior rectal vein drains into the:": [
+   "Through the IMV first.",
+   "Portal drainage, the site of portosystemic anastomosis.",
+   "Middle and inferior rectal do that.",
+   "Not the route."
+  ],
+  "Which nodes are key for prostate and cervical cancer staging?": [
+   "Breast.",
+   "Foregut.",
+   "External genitalia.",
+   "Obturator nodes receive drainage from the pelvic organs."
+  ],
+  "The superior hypogastric plexus lies in front of:": [
+   "Lower.",
+   "In front of the aortic bifurcation and sacral promontory.",
+   "Higher.",
+   "Lower."
+  ],
+  "The pelvic splanchnic nerves arise from:": [
+   "Sympathetic.",
+   "Nervi erigentes, the sacral parasympathetic outflow.",
+   "Phrenic.",
+   "Somatic."
+  ],
+  "Ejaculation is mainly mediated by:": [
+   "Somatic.",
+   "'Point and shoot': erection is parasympathetic.",
+   "Not involved.",
+   "Sympathetic L1 to L2 fibres close the bladder neck and drive emission."
+  ],
+  "A lesion of S2-S4 typically causes:": [
+   "Not the effect.",
+   "Micturition is impaired.",
+   "Lower motor neuron damage gives an areflexic, overflowing bladder.",
+   "That follows a cord lesion above the sacral centre."
+  ],
+  "Erection is mainly mediated by:": [
+   "'Point and shoot': the pelvic splanchnic nerves drive erection.",
+   "Sympathetic fibres drive ejaculation.",
+   "Not involved.",
+   "Somatic, for the bulbospongiosus contractions."
+  ]
+ },
+ "anat2-perineum": {
+  "The pelvic floor is formed mainly by the:": [
+   "A gluteal muscle.",
+   "Together they form the pelvic diaphragm.",
+   "A lateral wall muscle.",
+   "Posterior abdominal wall."
+  ],
+  "The perineum lies:": [
+   "Below the pelvic diaphragm.",
+   "That is the pelvic cavity.",
+   "Between the pelvic diaphragm and the skin.",
+   "Not its position."
+  ],
+  "The perineum is divided into two triangles by a line joining the:": [
+   "Too high.",
+   "Mark the anterior angle.",
+   "A line between the tuberosities separates the urogenital and anal triangles.",
+   "Marks the posterior angle."
+  ],
+  "Which muscle lies in the superficial perineal space?": [
+   "Forms the pelvic floor.",
+   "Deep space.",
+   "Deep space.",
+   "With ischiocavernosus and the superficial transverse perineal muscle."
+  ],
+  "The external urethral sphincter lies in the:": [
+   "That holds the erectile tissue.",
+   "Fat-filled space of the anal triangle.",
+   "The other triangle.",
+   "Between the two layers of the perineal membrane."
+  ],
+  "The anal triangle contains the:": [
+   "Striated sphincter, with the ischioanal fossae.",
+   "Urogenital triangle.",
+   "Urogenital triangle.",
+   "Urogenital triangle."
+  ],
+  "Which part of the levator ani forms a sling around the anorectal junction?": [
+   "Lateral part.",
+   "A related part, but not the sling.",
+   "Posterior part.",
+   "It maintains the anorectal angle for continence."
+  ],
+  "Weakness of the pelvic floor can cause:": [
+   "Different site.",
+   "Bladder, uterus or rectum descend through the weakened floor.",
+   "Not related.",
+   "Abdominal wall."
+  ],
+  "The greater vestibular glands are found in the:": [
+   "Bartholin's glands lie beside the vaginal opening.",
+   "Deeper.",
+   "Other triangle.",
+   "Below the diaphragm."
+  ],
+  "The perineal body is:": [
+   "Several muscles converge on it, not only levator ani.",
+   "Not a gland.",
+   "A fibromuscular node where the perineal muscles meet, torn in childbirth.",
+   "Not a ligament."
+  ]
+ },
+ "anat2-small-intestine": {
+  "The small intestine is about how long?": [
+   "About 6 m in life.",
+   "Too long.",
+   "Too short.",
+   "That is the duodenum."
+  ],
+  "The ileum makes up about what fraction of the jejunoileum?": [
+   "That is the jejunum.",
+   "Not the proportion.",
+   "Far too little.",
+   "The distal three fifths."
+  ],
+  "Most of the duodenum is:": [
+   "Only the first 2 cm are intraperitoneal.",
+   "Not in the pelvis.",
+   "Only the start.",
+   "Abdominal."
+  ],
+  "Bile and pancreatic juice enter the duodenum in its:": [
+   "Before the papilla.",
+   "At the major papilla, in the descending part.",
+   "After the papilla.",
+   "After the papilla."
+  ],
+  "Which vessels cross in front of the 3rd part of the duodenum?": [
+   "Behind.",
+   "Above and behind.",
+   "The SMA and SMV, which can compress it.",
+   "Above."
+  ],
+  "The ligament of Treitz suspends the:": [
+   "Not its attachment.",
+   "Not its attachment.",
+   "The suspensory muscle marks the duodenojejunal junction.",
+   "Not its attachment."
+  ],
+  "Brunner's glands are characteristic of the:": [
+   "Peyer's patches.",
+   "Not present.",
+   "Not present.",
+   "Submucosal glands making alkaline mucus."
+  ],
+  "Peyer's patches are characteristic of the:": [
+   "Few.",
+   "Not present.",
+   "Large lymphoid aggregates, most numerous distally.",
+   "Brunner's glands."
+  ],
+  "Compared with the ileum, the jejunum is:": [
+   "That is the ileum.",
+   "Thicker walls, larger lumen, longer vasa recta.",
+   "Both are intraperitoneal.",
+   "Plicae are more prominent in the jejunum."
+  ],
+  "Jejunal and ileal arteries arise from the:": [
+   "Foregut.",
+   "Not directly.",
+   "Hindgut.",
+   "The SMA supplies the midgut."
+  ],
+  "Vasa recta are:": [
+   "They are arteries.",
+   "Not nerves.",
+   "Not lymphatics.",
+   "The straight terminal branches from the arcades to the bowel."
+  ],
+  "Which cells of the small intestine are antimicrobial?": [
+   "They secrete defensins and lysozyme from the crypt base.",
+   "Absorb.",
+   "Mucus.",
+   "Gastric."
+  ]
+ },
+ "anat2-spleen": {
+  "A normal adult spleen weighs about:": [
+   "Far too heavy.",
+   "Far too light.",
+   "About 150 g, the size of a fist.",
+   "Enlarged."
+  ],
+  "The spleen is:": [
+   "Abdominal.",
+   "Covered by peritoneum except at the hilum.",
+   "Upper abdomen.",
+   "It is intraperitoneal."
+  ],
+  "A spleen palpable below the left costal margin is usually:": [
+   "Not the finding.",
+   "It must about double in size before it is felt.",
+   "Normally not palpable.",
+   "It is present."
+  ],
+  "Which ligament carries the short gastric vessels?": [
+   "Attaches the splenic flexure.",
+   "Carries splenic vessels and the pancreatic tail.",
+   "Liver.",
+   "From the greater curvature to the splenic hilum."
+  ],
+  "Which ligament contains the tail of the pancreas?": [
+   "The lienorenal ligament, with the splenic vessels.",
+   "Not this one.",
+   "Short gastric vessels.",
+   "Portal triad."
+  ],
+  "The splenic artery is the largest branch of the:": [
+   "Its largest branch, running along the pancreas.",
+   "Not direct.",
+   "Hindgut.",
+   "Midgut."
+  ],
+  "The splenic artery runs along the:": [
+   "Not its course.",
+   "Not its course.",
+   "A tortuous course along the superior border of the pancreas.",
+   "Not its course."
+  ],
+  "Segmental branching of the splenic artery allows:": [
+   "Different organ.",
+   "It permits partial removal.",
+   "Different organ.",
+   "End arteries define segments, so part can be preserved."
+  ],
+  "The splenic vein joins the SMV to form the:": [
+   "Systemic.",
+   "Behind the pancreatic neck.",
+   "It receives the IMV.",
+   "Separate."
+  ],
+  "The spleen is separated from the ribs by the diaphragm and the:": [
+   "The pleural recess lies between, so a rib fracture can injure both.",
+   "Lies in front.",
+   "Thoracic.",
+   "Not adjacent."
+  ],
+  "The spleen lies against which ribs?": [
+   "Behind the left 9th to 11th ribs.",
+   "Liver side.",
+   "Too high.",
+   "Too low."
+  ]
+ },
+ "anat2-stomach-oesophagus": {
+  "The oesophagus is about how long?": [
+   "Too long.",
+   "Too short.",
+   "Far too long.",
+   "About 25 cm from the cricoid to the cardia."
+  ],
+  "The oesophagus begins at the level of:": [
+   "That is the hiatus.",
+   "Too high.",
+   "At the lower border of the cricoid cartilage.",
+   "That is the arch of the aorta."
+  ],
+  "The oesophagus crosses the diaphragm at:": [
+   "That is the IVC.",
+   "Below the diaphragm.",
+   "Below.",
+   "T10, with the vagus trunks."
+  ],
+  "Achalasia is:": [
+   "A complication of portal hypertension.",
+   "That is reflux.",
+   "The sphincter fails to open, so the oesophagus dilates.",
+   "Not oesophageal."
+  ],
+  "The oesophageal epithelium is:": [
+   "Non-keratinised stratified squamous, for abrasion.",
+   "Not keratinised.",
+   "That is the stomach.",
+   "That is the bladder."
+  ],
+  "The upper third of the oesophageal muscularis is:": [
+   "There is muscle.",
+   "Striated muscle, continuous with the pharynx.",
+   "Not here.",
+   "That is the lower third."
+  ],
+  "Which structure lies directly in front of the lower thoracic oesophagus?": [
+   "Higher up.",
+   "An enlarged left atrium indents the oesophagus.",
+   "Not adjacent.",
+   "Higher up."
+  ],
+  "The left gastric vein drains into the:": [
+   "A tributary, not the destination.",
+   "Not the route.",
+   "Azygos drains the thoracic part.",
+   "Directly into the portal vein, hence oesophageal varices."
+  ],
+  "The hepatoduodenal ligament contains the:": [
+   "In the splenorenal ligament.",
+   "Portal vein, hepatic artery and bile duct.",
+   "Gastrosplenic ligament.",
+   "Gastrocolic ligament."
+  ],
+  "The Pringle manoeuvre compresses the:": [
+   "Clamping its free edge stops hepatic inflow.",
+   "Not involved.",
+   "Not the manoeuvre.",
+   "Not involved."
+  ],
+  "The short gastric vessels run in the:": [
+   "Between the stomach's greater curvature and the spleen.",
+   "The lesser omentum.",
+   "To the transverse colon.",
+   "No vessels of this kind."
+  ],
+  "The right gastric artery arises from the:": [
+   "Supplies the other side.",
+   "Not its origin.",
+   "Not its origin.",
+   "Usually from the common hepatic or proper hepatic artery."
+  ],
+  "The right gastroepiploic artery arises from the:": [
+   "Not its origin.",
+   "Gives the left gastroepiploic.",
+   "Not its origin.",
+   "A branch of the gastroduodenal artery."
+  ],
+  "Parasympathetic supply of the stomach is via the:": [
+   "Anterior and posterior vagal trunks.",
+   "To the diaphragm.",
+   "Carries sympathetic fibres.",
+   "Sympathetic."
+  ]
+ },
+ "anat2-vessels": {
+  "The abdominal aorta bifurcates at the level of:": [
+   "Higher.",
+   "Where it enters the abdomen.",
+   "Lower.",
+   "At L4, about the level of the iliac crests."
+  ],
+  "The coeliac trunk arises at:": [
+   "Too low.",
+   "Too high.",
+   "Just below the aortic hiatus.",
+   "Too low."
+  ],
+  "The superior mesenteric artery arises at:": [
+   "Too high.",
+   "That is the IMA.",
+   "Too low.",
+   "Just below the coeliac trunk."
+  ],
+  "The inferior mesenteric artery arises at:": [
+   "Too low.",
+   "Coeliac.",
+   "About 3 to 4 cm above the bifurcation.",
+   "SMA."
+  ],
+  "Which is NOT a branch of the coeliac trunk?": [
+   "A branch of the SMA, supplying the midgut.",
+   "One of the three.",
+   "One of the three.",
+   "One of the three."
+  ],
+  "The SMA supplies all of the small intestine except the:": [
+   "Supplied by the SMA.",
+   "Its proximal part is foregut, supplied by the coeliac trunk.",
+   "Supplied.",
+   "Supplied."
+  ],
+  "The renal arteries arise:": [
+   "Too low.",
+   "At about L1 to L2.",
+   "Below.",
+   "From the aorta."
+  ],
+  "The gonadal arteries arise:": [
+   "Not their origin.",
+   "Not their origin.",
+   "Not their origin.",
+   "Directly from the aorta at about L2, reflecting their embryonic position."
+  ],
+  "The IVC begins at the level of:": [
+   "Too low.",
+   "The common iliac veins join at L5.",
+   "Too high.",
+   "That is the aortic hiatus level."
+  ],
+  "The IVC passes through the diaphragm at:": [
+   "Through the central tendon, with the right phrenic nerve.",
+   "Aortic hiatus.",
+   "Oesophageal hiatus.",
+   "Below."
+  ],
+  "The left gonadal vein drains into the:": [
+   "At a right angle, hence left-sided varicocele.",
+   "That is the right side.",
+   "Portal.",
+   "Portal."
+  ],
+  "Which veins do NOT drain into the IVC?": [
+   "They do.",
+   "They do.",
+   "They do.",
+   "Gut and splenic blood goes to the portal vein and liver first."
+  ],
+  "The inferior mesenteric vein usually drains into the:": [
+   "Not its route.",
+   "Portal, not systemic.",
+   "Not its route.",
+   "It joins the splenic vein behind the pancreas."
+  ],
+  "TIPS is a treatment for:": [
+   "A shunt from the portal to the hepatic vein lowers portal pressure.",
+   "Different treatment.",
+   "Different treatment.",
+   "Different treatment."
+  ]
+ },
  "bacterio1-antibiotics": {
   "An antibiotic differs from an antiseptic by its:": [
    "Not the difference.",
@@ -2678,6 +3608,98 @@
    "For mycobacteria."
   ]
  },
+ "hemato1-lymphadenopathy": {
+  "A lymphadenopathy is usually defined as a node larger than:": [
+   "Below the usual threshold.",
+   "Above 1 cm, though the threshold varies by site.",
+   "That is a biopsy criterion.",
+   "Clearly abnormal."
+  ],
+  "Generalized lymphadenopathy means:": [
+   "That is localised.",
+   "Still regional.",
+   "At least two separate, non-adjacent areas.",
+   "Size does not define it."
+  ],
+  "In primary care, the proportion of malignant nodes is:": [
+   "Under 1%: most are reactive.",
+   "Far too high.",
+   "Far too high.",
+   "Far too high."
+  ],
+  "Axillary nodes drain the:": [
+   "Cervical nodes.",
+   "Arm, chest wall and breast.",
+   "Inguinal nodes.",
+   "Not their territory."
+  ],
+  "A left supraclavicular node points first to a cancer of the:": [
+   "A possible source, but the classic one is abdominal.",
+   "Virchow's node drains via the thoracic duct from the abdomen.",
+   "Possible, but not first.",
+   "Not the classic source."
+  ],
+  "A fistulising node suggests:": [
+   "Rarely fistulises.",
+   "Cold abscess discharging through the skin: scrofula.",
+   "Not fistulising.",
+   "Not fistulising."
+  ],
+  "Mediastinal nodes can cause:": [
+   "Hepatic veins.",
+   "Compression of the SVC: facial swelling and dilated veins.",
+   "Portal system.",
+   "Needs sympathetic chain involvement."
+  ],
+  "Which is a biopsy criterion?": [
+   "Reassuring.",
+   "Large, hard, fixed or persistent nodes need a biopsy.",
+   "Usually normal.",
+   "Reassuring."
+  ],
+  "A neck swelling that moves up on swallowing is likely:": [
+   "Nodes do not move with swallowing.",
+   "The thyroid is bound to the larynx by the pretracheal fascia.",
+   "Does not move.",
+   "Does not move."
+  ],
+  "An inguinal swelling to differentiate from a node:": [
+   "Possible, but hernia is the key one.",
+   "A reducible swelling with a cough impulse.",
+   "Midline neck.",
+   "Skin infection."
+  ],
+  "Drugs that can cause generalized lymphadenopathy:": [
+   "Not a cause.",
+   "Anticonvulsants can cause a DRESS-type reaction.",
+   "Not a cause.",
+   "Not a cause."
+  ],
+  "Reactive lymphocytes on the CBC with nodes suggest:": [
+   "Mature small lymphocytes.",
+   "Large activated lymphocytes with EBV.",
+   "Blasts instead.",
+   "No typical change."
+  ],
+  "In children, lymphadenopathy is mostly:": [
+   "Rare at this age.",
+   "Viral or bacterial infection explains most.",
+   "Less common.",
+   "Less common."
+  ],
+  "Metastatic colonisation of a node is by:": [
+   "That is lymphoma, arising in the node.",
+   "A carcinoma or melanoma reaching the node through lymphatics.",
+   "Normal residents.",
+   "Normal residents."
+  ],
+  "Whatever the site of an unexplained node, always examine the skin for:": [
+   "Not a cause.",
+   "A small melanoma can present with nodal spread.",
+   "Not a cause.",
+   "Not a cause."
+  ]
+ },
  "hemato1-platelets": {
   "Thrombocytopenia is a platelet count below:": [
    "Bleeding risk, not the definition.",
@@ -2946,6 +3968,98 @@
    "Not the cells.",
    "The spleen's macrophages recognise aged cells.",
    "Not a site."
+  ]
+ },
+ "hemato1-splenomegaly": {
+  "A normal adult spleen is:": [
+   "It must roughly double before it can be felt.",
+   "Not palpable in health.",
+   "It does move with breathing, but is not felt.",
+   "Grossly enlarged."
+  ],
+  "Normal spleen weight is below about:": [
+   "Normal is around 150 g; the threshold is higher.",
+   "Above about 250 g counts as splenomegaly.",
+   "Already enlarged.",
+   "Massively enlarged."
+  ],
+  "The spleen lies along the left ribs:": [
+   "Too high.",
+   "Behind the 9th to 11th ribs, in the left hypochondrium.",
+   "Too low.",
+   "Too high."
+  ],
+  "Two examination signs that identify the spleen:": [
+   "That suits the kidney.",
+   "It descends on inspiration and has a notched anterior border.",
+   "Not its features.",
+   "That suits the kidney."
+  ],
+  "Hypersplenism anaemia is typically:": [
+   "The marrow responds well.",
+   "Destruction and pooling, with an active marrow.",
+   "That suggests B12 or folate deficiency.",
+   "Not the mechanism."
+  ],
+  "In hypersplenism the bone marrow is:": [
+   "It is working hard.",
+   "It responds to the peripheral destruction.",
+   "That is myelofibrosis.",
+   "That is leukaemia."
+  ],
+  "Which is NOT a differential diagnosis of a left upper quadrant mass?": [
+   "A real differential.",
+   "The gallbladder lies on the right.",
+   "A real differential.",
+   "A real differential."
+  ],
+  "CBC with film plus abdominal ultrasound explain about:": [
+   "Too few.",
+   "Too few.",
+   "These two simple tests settle most cases.",
+   "Some remain unexplained."
+  ],
+  "Mediterranean origin and consanguinity suggest:": [
+   "Travel history matters more.",
+   "An inherited haemoglobin disorder fits the origin and family link.",
+   "Not suggested by origin.",
+   "Not suggested by origin."
+  ],
+  "A widened portal vein with ascites on ultrasound suggests:": [
+   "Infiltration, not congestion.",
+   "Congestive splenomegaly from raised portal pressure.",
+   "Haemolysis, no ascites.",
+   "Not the picture."
+  ],
+  "Reactive lymphocytes on the film point to:": [
+   "Myeloid cells.",
+   "EBV infection, with splenomegaly.",
+   "Target cells instead.",
+   "No typical film change."
+  ],
+  "Budd-Chiari syndrome causes splenomegaly by:": [
+   "Not the mechanism.",
+   "Hepatic vein obstruction backs up pressure into the portal system.",
+   "Not the mechanism.",
+   "Not the mechanism."
+  ],
+  "Gaucher disease is a cause of:": [
+   "Not congestive.",
+   "Glucocerebroside-laden macrophages fill the spleen.",
+   "Not infectious.",
+   "Not immune."
+  ],
+  "Felty's syndrome associates splenomegaly with:": [
+   "Different condition.",
+   "The triad is rheumatoid arthritis, splenomegaly and neutropenia.",
+   "Different cause.",
+   "Different cause."
+  ],
+  "Which proportion of platelets is pooled in the spleen?": [
+   "Too little.",
+   "Too little.",
+   "About a third, which rises sharply when it enlarges.",
+   "Only with marked splenomegaly."
   ]
  },
  "hemato1-transfusion": {
@@ -12102,6 +13216,1666 @@
    "Comes after review.",
    "A last resort.",
    "Comes later."
+  ]
+ },
+ "physio1-absorption": {
+  "Glucose is absorbed across the apical membrane by:": [
+   "Fructose.",
+   "Sodium-glucose cotransport, powered by the sodium gradient.",
+   "Basolateral exit.",
+   "Carrier-mediated."
+  ],
+  "Fructose enters the enterocyte via:": [
+   "Glucose and galactose.",
+   "Facilitated diffusion through GLUT5.",
+   "Muscle and fat.",
+   "Not the route."
+  ],
+  "All monosaccharides leave the enterocyte via:": [
+   "Basolateral GLUT2 passes them to the blood.",
+   "Apical entry.",
+   "Apical entry.",
+   "Chloride channel."
+  ],
+  "Lactose is split into:": [
+   "That is sucrose.",
+   "Lactase gives glucose and galactose.",
+   "That is maltose.",
+   "Not the products."
+  ],
+  "Vitamin B12 is absorbed in the:": [
+   "Not there.",
+   "Not there.",
+   "Specific receptors for the IF complex.",
+   "Not there."
+  ],
+  "Chylomicrons enter the circulation through:": [
+   "Too large for capillaries.",
+   "They enter lymph, bypassing the liver at first.",
+   "Not a route.",
+   "Too large."
+  ],
+  "Micelles are formed with the help of:": [
+   "Protein.",
+   "Bile salts carry fat breakdown products to the brush border.",
+   "Starch.",
+   "B12."
+  ],
+  "The fat-soluble vitamins are:": [
+   "Water soluble.",
+   "They need bile and fat for absorption.",
+   "Water soluble.",
+   "Only K."
+  ],
+  "Calcium absorption in the duodenum requires:": [
+   "Calcitriol drives calbindin and the active transport of calcium.",
+   "Helps iron.",
+   "B12.",
+   "Fat-soluble vitamins."
+  ],
+  "Iron is absorbed mainly in the:": [
+   "The duodenum and upper jejunum.",
+   "Not there.",
+   "Not there.",
+   "Prepares iron, does not absorb it."
+  ],
+  "Total absorptive surface of the small intestine is about:": [
+   "Far too little.",
+   "Too little.",
+   "Folds, villi and microvilli give about 200 m².",
+   "Too much."
+  ],
+  "Coeliac disease is caused by an immune reaction to:": [
+   "Lactose intolerance is an enzyme deficiency.",
+   "Gliadin in wheat, rye and barley.",
+   "Not immune.",
+   "Not coeliac."
+  ],
+  "Water absorption in the gut is:": [
+   "It follows solutes.",
+   "Water follows sodium and nutrients osmotically.",
+   "Mostly small intestine.",
+   "It helps in the colon only."
+  ],
+  "Stool water per day is normally about:": [
+   "Far too much.",
+   "Of about 9 L entering, only a little is lost in stool.",
+   "Too much.",
+   "Diarrhoea."
+  ],
+  "Before binding intrinsic factor, B12 is freed from R protein by:": [
+   "It helps release B12 from food.",
+   "Pancreatic enzymes degrade R protein in the duodenum.",
+   "Not involved.",
+   "Not involved."
+  ],
+  "Bilirubin is converted to urobilinogen by:": [
+   "They conjugate it.",
+   "Gut bacteria reduce conjugated bilirubin.",
+   "Not involved.",
+   "Not involved."
+  ],
+  "Bile salts are reabsorbed mainly in the:": [
+   "Little.",
+   "Active uptake there returns them to the liver.",
+   "Little.",
+   "None."
+  ]
+ },
+ "physio1-anorectal": {
+  "Most resting anal tone comes from the:": [
+   "Adds voluntary squeeze.",
+   "The smooth internal sphincter gives 70 to 85% of resting pressure.",
+   "Maintains the angle.",
+   "Not the sphincter."
+  ],
+  "The external anal sphincter is:": [
+   "That is the internal sphincter.",
+   "Striated muscle under pudendal control.",
+   "It is striated.",
+   "A separate muscle."
+  ],
+  "The puborectalis maintains the anorectal angle at about:": [
+   "Too acute.",
+   "A sling pulls the rectum forward at about 90°.",
+   "Too open.",
+   "That is during defecation."
+  ],
+  "The recto-anal inhibitory reflex relaxes the:": [
+   "It contracts.",
+   "Rectal distension relaxes the internal sphincter, allowing sampling.",
+   "It contracts.",
+   "Not involved."
+  ],
+  "The recto-anal excitatory reflex contracts the:": [
+   "It relaxes.",
+   "The external sphincter contracts to hold continence.",
+   "Not the sphincter.",
+   "Not involved."
+  ],
+  "Rectal compliance means:": [
+   "The rectum stretches to store stool without urgency.",
+   "Not compliance.",
+   "Separate.",
+   "Not compliance."
+  ],
+  "Voluntary control of the EAS travels in the:": [
+   "Parasympathetic.",
+   "Somatic fibres from S2 to S4.",
+   "Sympathetic.",
+   "Not this far down."
+  ],
+  "During defecation the anorectal angle:": [
+   "That holds continence.",
+   "Squatting and puborectalis relaxation straighten the passage.",
+   "It changes.",
+   "It opens, not vanishes."
+  ],
+  "Resting anal canal pressure is about:": [
+   "Too low.",
+   "Mostly from the internal sphincter.",
+   "Too high.",
+   "There is tone."
+  ],
+  "The RAIR is absent in:": [
+   "No ganglion cells, so the reflex cannot occur.",
+   "Present.",
+   "Present, though painful.",
+   "Present."
+  ]
+ },
+ "physio1-cardiac-cycle": {
+  "Systole corresponds to:": [
+   "That is diastole.",
+   "The ventricles contract and eject blood.",
+   "Part of diastole.",
+   "An event, not the phase."
+  ],
+  "The first heart sound is due to closure of the:": [
+   "That is S2.",
+   "Mitral and tricuspid closing at the start of systole.",
+   "Fetal.",
+   "Fetal."
+  ],
+  "A murmur is caused by:": [
+   "Silent.",
+   "Turbulence makes audible vibrations.",
+   "Not a cause.",
+   "Not a cause."
+  ],
+  "Mitral regurgitation is heard during:": [
+   "It leaks when the ventricle contracts.",
+   "Blood leaks back into the atrium during contraction.",
+   "Not respiratory.",
+   "It is audible."
+  ],
+  "Aortic stenosis is heard during:": [
+   "The ventricle forces blood through the narrowed valve.",
+   "The valve is shut then.",
+   "Louder on effort.",
+   "Any age."
+  ],
+  "Cardiac output equals:": [
+   "They multiply.",
+   "Stroke volume times heart rate.",
+   "That is stroke volume.",
+   "That is ejection fraction."
+  ],
+  "Resting cardiac output is about:": [
+   "Too low.",
+   "About 70 mL × 70/min.",
+   "On exercise.",
+   "Elite exercise."
+  ],
+  "Stroke volume equals:": [
+   "Not a sum.",
+   "What is ejected: filled minus left behind.",
+   "Upside down.",
+   "Not the formula."
+  ],
+  "According to Starling's law, stroke volume depends mainly on:": [
+   "Opposes ejection.",
+   "More filling stretches the fibres, so they contract harder.",
+   "Affects filling time.",
+   "Not the law."
+  ],
+  "Preload is mainly determined by:": [
+   "That is afterload.",
+   "What comes back fills the ventricle.",
+   "It affects filling time.",
+   "Not preload."
+  ],
+  "Sympathetic stimulation increases stroke volume mainly by:": [
+   "The opposite.",
+   "Stronger contraction empties the ventricle further.",
+   "Filling is maintained.",
+   "It speeds it."
+  ],
+  "Ejection fraction is:": [
+   "Upside down.",
+   "The fraction of the filled volume ejected, normally over 55%.",
+   "The residual fraction.",
+   "That is stroke volume."
+  ],
+  "With EDV 165 mL and ESV 35 mL, stroke volume is:": [
+   "Not the figures.",
+   "Not the figures.",
+   "165 − 35 = 130 mL.",
+   "Not the figures."
+  ],
+  "A negative chronotropic influence is:": [
+   "Speeds the heart.",
+   "Vagal stimulation slows the sinus node.",
+   "Speeds it.",
+   "Speeds it."
+  ],
+  "If stroke volume falls, cardiac output is maintained by:": [
+   "Would lower output.",
+   "A faster rate compensates, up to a point.",
+   "Would lower it further.",
+   "Not the compensation."
+  ]
+ },
+ "physio1-cardiovascular": {
+  "The pulmonary arteries carry:": [
+   "That is the systemic arteries.",
+   "The only arteries carrying deoxygenated blood.",
+   "That is the pulmonary veins.",
+   "Lymphatics carry lymph."
+  ],
+  "How many pulmonary veins enter the left atrium?": [
+   "Too few.",
+   "Too few.",
+   "Two from each lung.",
+   "Too many."
+  ],
+  "The systemic circulation holds about what share of blood volume?": [
+   "That is the pulmonary circulation.",
+   "Too little.",
+   "Most blood sits in the systemic veins.",
+   "Too much."
+  ],
+  "The basic haemodynamic equation is:": [
+   "Resistance divides, not multiplies.",
+   "Flow equals pressure difference divided by resistance.",
+   "Upside down.",
+   "Not a sum."
+  ],
+  "According to Poiseuille, resistance is inversely proportional to:": [
+   "Not enough.",
+   "Not enough.",
+   "A small change in calibre changes resistance enormously.",
+   "Resistance is proportional to length."
+  ],
+  "If a vessel's radius halves, its resistance:": [
+   "Far too little.",
+   "Far too little.",
+   "2⁴ = 16 times higher.",
+   "It rises."
+  ],
+  "The main resistance vessels are the:": [
+   "Low resistance, a conduit.",
+   "Their muscular walls set systemic resistance.",
+   "Exchange vessels.",
+   "Capacitance vessels."
+  ],
+  "Blood viscosity mainly depends on the:": [
+   "Minor.",
+   "The haematocrit is the main factor.",
+   "Minor.",
+   "Not viscosity."
+  ],
+  "Blood velocity is lowest in the:": [
+   "Fastest.",
+   "The huge total cross-section slows flow for exchange.",
+   "Faster again.",
+   "Fast."
+  ],
+  "Typical aortic pressure is about:": [
+   "That is the pulmonary artery.",
+   "Normal systemic pressure.",
+   "Hypertensive.",
+   "Not systemic."
+  ],
+  "Pulmonary artery pressure is about:": [
+   "That is systemic.",
+   "A low-pressure circuit.",
+   "Pulmonary hypertension.",
+   "Too low."
+  ],
+  "EDRF was identified as:": [
+   "A vasoconstrictor.",
+   "Furchgott and Ignarro showed EDRF was nitric oxide.",
+   "Also a dilator, but not EDRF.",
+   "A constrictor."
+  ],
+  "Without endothelium, acetylcholine makes an aortic ring:": [
+   "Only with endothelium, through NO.",
+   "Without NO, it acts directly on the muscle.",
+   "It responds.",
+   "Not a vessel response."
+  ],
+  "Nitric oxide causes vascular smooth muscle to:": [
+   "The opposite.",
+   "It raises cGMP, lowering calcium.",
+   "Not its action.",
+   "Not its action."
+  ],
+  "A stimulus for endothelial NO release is:": [
+   "Flowing blood dragging on the endothelium.",
+   "Not a stimulus.",
+   "It can, but shear stress is the classic one.",
+   "Calcium entry is needed."
+  ]
+ },
+ "physio1-colon-motility": {
+  "The longitudinal muscle of the colon forms:": [
+   "Formed by circular contractions.",
+   "Three bands, shorter than the colon, which gather it into pouches.",
+   "Small intestine.",
+   "Small intestine."
+  ],
+  "Water absorption occurs mostly in the:": [
+   "Caecum and ascending colon do most of it.",
+   "Storage.",
+   "Storage.",
+   "No absorption."
+  ],
+  "Haustral contractions are:": [
+   "Mass movements are.",
+   "Slow, local contractions that mix and expose contents to the wall.",
+   "Not their direction.",
+   "Not their site."
+  ],
+  "Mass movements are also called:": [
+   "Not the term.",
+   "High-amplitude propagated contractions, a few times a day.",
+   "Non-propulsive.",
+   "Small intestine."
+  ],
+  "The reflex that increases colonic activity after a meal is:": [
+   "Not the term.",
+   "Food in the stomach triggers colonic mass movements.",
+   "Defecation reflex.",
+   "Slows gastric emptying."
+  ],
+  "Colonic slow waves are generated by:": [
+   "Absorb water.",
+   "Interstitial cells of Cajal, as in the stomach.",
+   "Secrete mucus.",
+   "Small intestine."
+  ],
+  "Hirschsprung disease is due to:": [
+   "Neural crest cells fail to reach the distal bowel, so it cannot relax.",
+   "Not the defect.",
+   "Muscle is present.",
+   "Not the defect."
+  ],
+  "Colonic inertia is:": [
+   "Transit through the colon is very slow despite treatment.",
+   "The opposite.",
+   "It causes constipation.",
+   "Different condition."
+  ],
+  "Colonic secretion is mainly:": [
+   "Digestion is complete.",
+   "Mucus and bicarbonate lubricate and protect.",
+   "Gastric.",
+   "Hepatic."
+  ]
+ },
+ "physio1-ecg": {
+  "The P wave represents:": [
+   "QRS.",
+   "Atrial depolarisation spreading from the SA node.",
+   "T wave.",
+   "PR segment."
+  ],
+  "The QRS complex represents:": [
+   "P wave.",
+   "Depolarisation of the ventricular mass.",
+   "T wave.",
+   "Hidden in the QRS."
+  ],
+  "The T wave represents:": [
+   "P wave.",
+   "Ventricles recovering.",
+   "PR segment.",
+   "Part of the QRS."
+  ],
+  "The normal PR interval is:": [
+   "Too short.",
+   "Three to five small squares.",
+   "Too long.",
+   "Far too long."
+  ],
+  "A PR interval above 0.20 s suggests:": [
+   "No P waves at all.",
+   "Delayed AV conduction, every beat still conducted.",
+   "Voltage criteria.",
+   "Peaked T waves."
+  ],
+  "At 25 mm/s, one small square (1 mm) equals:": [
+   "That is half a small square.",
+   "25 mm per second, so 1 mm is 0.04 s.",
+   "A large square is 0.2 s.",
+   "A large square."
+  ],
+  "Einthoven's relation is:": [
+   "Wrong arrangement.",
+   "Lead II equals lead I plus lead III.",
+   "Wrong arrangement.",
+   "Not the relation."
+  ],
+  "Lead DII measures between:": [
+   "That is DI.",
+   "Right arm negative, left leg positive.",
+   "That is DIII.",
+   "Not a limb lead."
+  ],
+  "V1 is placed at the:": [
+   "Right of the sternum, fourth intercostal space.",
+   "That is V4.",
+   "That is V6.",
+   "Too high."
+  ],
+  "An electrode that sees depolarisation approaching records:": [
+   "That is moving away.",
+   "Towards the electrode gives an upward deflection.",
+   "It records.",
+   "Only if perpendicular."
+  ],
+  "Phase 0 of the myocardial action potential is due to:": [
+   "Phase 3.",
+   "A fast sodium influx.",
+   "Not involved.",
+   "Calcium enters in phase 2."
+  ],
+  "The plateau (phase 2) is characteristic of:": [
+   "No plateau.",
+   "Calcium entry prolongs the action potential, preventing tetany.",
+   "No plateau.",
+   "Not excitable."
+  ],
+  "Normal resting heart rate in adults is:": [
+   "Bradycardia.",
+   "60 to 100 beats a minute.",
+   "Tachycardia.",
+   "Marked bradycardia."
+  ],
+  "The inferior territory is seen in leads:": [
+   "Anteroseptal.",
+   "The leads looking at the inferior wall.",
+   "Lateral.",
+   "Lateral."
+  ],
+  "A necrotic Q wave suggests:": [
+   "ST elevation instead.",
+   "A deep, wide Q marks transmural scar.",
+   "Normal septal q waves are small.",
+   "Not an ECG sign."
+  ]
+ },
+ "physio1-endocrine-intro": {
+  "Which hormone acts on a nuclear receptor despite being amino acid-derived?": [
+   "Acts on surface receptors.",
+   "Made from tyrosine, yet it enters the nucleus like a steroid.",
+   "Surface receptors.",
+   "Surface receptors."
+  ],
+  "Peptide hormones are released by:": [
+   "They are water soluble.",
+   "Stored in vesicles, released when calcium rises.",
+   "Those carry steroids in blood.",
+   "Not a release route."
+  ],
+  "Growth hormone and prolactin signal through:": [
+   "Insulin uses that.",
+   "The receptor has no kinase of its own; JAK2 does the work.",
+   "Steroids.",
+   "Neurotransmitters."
+  ],
+  "Insulin acts through a:": [
+   "Adrenaline does.",
+   "Its own β subunits phosphorylate IRS proteins.",
+   "Steroids and thyroid hormone.",
+   "GH and prolactin."
+  ],
+  "Dopamine inhibits prolactin through:": [
+   "Would stimulate.",
+   "D2 receptors lower cAMP, keeping prolactin in check.",
+   "Not the pathway.",
+   "Not the pathway."
+  ],
+  "In pregnancy, raised TBG leads to:": [
+   "Free hormone is unchanged.",
+   "More carrier means more bound hormone, with free T4 normal.",
+   "It rises.",
+   "It stays normal."
+  ],
+  "A high TSH with low free T4 indicates:": [
+   "TSH would be low or normal.",
+   "The gland fails, so the pituitary pushes harder.",
+   "TSH would be low.",
+   "Free T4 would be normal."
+  ],
+  "Low ACTH with low cortisol indicates:": [
+   "ACTH would be high.",
+   "The pituitary is failing to drive the adrenal.",
+   "Cortisol would be high.",
+   "Not the pattern."
+  ],
+  "An example of positive feedback is:": [
+   "Negative.",
+   "Rising oestradiol flips to stimulate the LH surge.",
+   "Negative.",
+   "That is a direct substrate response."
+  ],
+  "The adrenal medulla derives from:": [
+   "That is the cortex.",
+   "Chromaffin cells are modified sympathetic neurons.",
+   "Not its origin.",
+   "Not its origin."
+  ],
+  "To diagnose hormone excess you mostly use:": [
+   "Those test deficiency.",
+   "If the hormone does not suppress, the secretion is autonomous.",
+   "Hormones are pulsatile.",
+   "Imaging follows biochemistry."
+  ],
+  "Pulsatile GnRH secretion is important because it:": [
+   "Continuous GnRH downregulates the receptor, which is how agonists suppress.",
+   "Not the reason.",
+   "Feedback continues.",
+   "Pulses sustain LH."
+  ],
+  "Thyroid hormone increases cardiac responsiveness by:": [
+   "More receptors, hence the adrenergic signs of thyrotoxicosis.",
+   "The opposite.",
+   "Not the mechanism.",
+   "It raises it."
+  ],
+  "Which is mainly regulated by a substrate rather than a tropic hormone?": [
+   "Driven by ACTH.",
+   "Blood glucose itself controls insulin release.",
+   "Driven by TSH.",
+   "Driven by LH."
+  ]
+ },
+ "physio1-gastric-motility": {
+  "The gastric pacemaker cells are the:": [
+   "Acid.",
+   "Cajal cells set the three-per-minute slow wave.",
+   "Gastrin.",
+   "Pepsinogen."
+  ],
+  "Phase III of the migrating motor complex is triggered by:": [
+   "Fed state.",
+   "Motilin, released in the fasting state.",
+   "Pancreatic bicarbonate.",
+   "Not involved."
+  ],
+  "The MMC cycle lasts about:": [
+   "Too short.",
+   "It recurs every 90 to 120 minutes while fasting.",
+   "Too long.",
+   "Too long."
+  ],
+  "Receptive relaxation is mediated by:": [
+   "Not the mediator.",
+   "Vagal non-adrenergic non-cholinergic fibres release NO and VIP.",
+   "Acid secretion.",
+   "Acid secretion."
+  ],
+  "Liquid emptying mainly depends on:": [
+   "Mainly for solids.",
+   "The fundus squeezes liquids out passively.",
+   "Fasting only.",
+   "Resists solids."
+  ],
+  "During feeding the pylorus allows particles of about:": [
+   "Only small particles pass; larger ones are ground back.",
+   "Too large.",
+   "Far too large.",
+   "Only in phase III."
+  ],
+  "Which hormone does NOT slow gastric emptying?": [
+   "It does.",
+   "It does.",
+   "It does.",
+   "Motilin drives phase III and speeds emptying."
+  ],
+  "Erythromycin speeds gastric emptying because it:": [
+   "That is metoclopramide.",
+   "It is a motilin receptor agonist.",
+   "Not its effect.",
+   "Not the mechanism."
+  ],
+  "A classic cause of gastroparesis is:": [
+   "Speeds emptying.",
+   "Autonomic neuropathy slows the stomach.",
+   "Not a cause.",
+   "Not a cause."
+  ],
+  "The ¹³C-octanoic acid breath test measures:": [
+   "Different test.",
+   "Labelled CO₂ in breath tracks how fast solids empty.",
+   "Urea breath test.",
+   "Faecal elastase."
+  ],
+  "Metoclopramide and domperidone are:": [
+   "That is erythromycin.",
+   "Blocking D2 receptors removes dopamine's brake on motility.",
+   "Acid.",
+   "The opposite effect."
+  ],
+  "Large indigestible solids leave the stomach:": [
+   "Too big to pass then.",
+   "The housekeeper wave sweeps them out between meals.",
+   "Not only.",
+   "They do."
+  ],
+  "Retropulsion occurs when:": [
+   "The contents are forced back and ground.",
+   "Swallowing.",
+   "Receptive relaxation.",
+   "Not the mechanism."
+  ],
+  "Dumping syndrome results from:": [
+   "The opposite.",
+   "Concentrated chyme reaching the small bowel draws in fluid.",
+   "Not the cause.",
+   "Achalasia."
+  ]
+ },
+ "physio1-gastric-secretion": {
+  "Intrinsic factor is secreted by:": [
+   "Pepsinogen.",
+   "The same cell that makes acid.",
+   "Gastrin.",
+   "Somatostatin."
+  ],
+  "Pepsinogen is secreted by:": [
+   "Acid and intrinsic factor.",
+   "Chief cells, activated by acid into pepsin.",
+   "Histamine.",
+   "Mucus."
+  ],
+  "Gastrin is secreted by G cells located in the:": [
+   "Acid-secreting.",
+   "The antrum, plus some in the duodenum.",
+   "Not a site.",
+   "A small share only."
+  ],
+  "The proton pump exchanges H⁺ for:": [
+   "Not the exchange.",
+   "H⁺/K⁺ ATPase pumps acid out and potassium in.",
+   "Follows separately.",
+   "Not involved."
+  ],
+  "After a meal, blood leaving the stomach is alkaline because:": [
+   "The alkaline tide: bicarbonate enters the blood as acid is secreted.",
+   "Not absorbed.",
+   "Not alkaline.",
+   "Potassium is recycled."
+  ],
+  "Histamine stimulates the parietal cell through:": [
+   "Allergy.",
+   "H2 receptors raise cAMP, hence H2 blockers.",
+   "Acetylcholine.",
+   "Gastrin."
+  ],
+  "Acetylcholine acts on the parietal cell via:": [
+   "At ganglia.",
+   "M3 receptors raise calcium.",
+   "Histamine.",
+   "Not involved."
+  ],
+  "The main inhibitor of gastrin release is:": [
+   "Acts on the pancreas.",
+   "D cells release somatostatin when the antrum becomes acidic.",
+   "Stimulates acid.",
+   "Stimulates gastrin."
+  ],
+  "The phase responsible for most acid secretion is:": [
+   "About 30%.",
+   "Food in the stomach drives about 60% of the response.",
+   "Mostly inhibitory.",
+   "Low secretion."
+  ],
+  "Vitamin B12-intrinsic factor complex is absorbed in the:": [
+   "Not there.",
+   "Not there.",
+   "Specific receptors in the terminal ileum.",
+   "Not there."
+  ],
+  "NSAIDs damage the gastric mucosa mainly by:": [
+   "Prostaglandins protect the mucosa; blocking COX removes that.",
+   "Not the mechanism.",
+   "That is omeprazole.",
+   "Not the mechanism."
+  ],
+  "Omeprazole works by blocking:": [
+   "That is ranitidine.",
+   "It irreversibly blocks the final common step of acid secretion.",
+   "Not its target.",
+   "Not its target."
+  ],
+  "Zollinger-Ellison syndrome is caused by a tumour secreting:": [
+   "Insulinoma.",
+   "A gastrinoma drives relentless acid and multiple ulcers.",
+   "Somatostatinoma.",
+   "VIPoma."
+  ],
+  "In autoimmune atrophic gastritis, serum gastrin is:": [
+   "It rises.",
+   "Without acid, the negative feedback on G cells is lost.",
+   "It rises.",
+   "It is high."
+  ],
+  "As secretion rate rises, the H⁺ concentration of gastric juice:": [
+   "Parietal secretion is always about 150 mmol/L; volume changes, not strength.",
+   "It does not double.",
+   "It stays acid.",
+   "It stays acid."
+  ],
+  "Gastric lipase accounts for about what share of fat digestion?": [
+   "Important in infants, modest in adults.",
+   "Pancreatic lipase does most.",
+   "Pancreatic lipase does most.",
+   "It contributes."
+  ],
+  "Vagal fibres stimulate G cells through:": [
+   "From ECL cells.",
+   "GRP, not acetylcholine, acts on the G cell, so atropine does not block it.",
+   "Inhibits.",
+   "Inhibits."
+  ],
+  "Which does gastric acid NOT do?": [
+   "It does.",
+   "It does.",
+   "Bile does that.",
+   "It does, by keeping iron reduced."
+  ]
+ },
+ "physio1-gi-intro": {
+  "Most nutrient absorption takes place in the:": [
+   "Little absorption.",
+   "Its villi and length give a huge surface.",
+   "Water and salts.",
+   "Transit only."
+  ],
+  "The myenteric plexus mainly controls:": [
+   "Submucosal plexus.",
+   "Auerbach's plexus drives contraction between the muscle layers.",
+   "Submucosal plexus.",
+   "Submucosal plexus."
+  ],
+  "The submucosal plexus mainly controls:": [
+   "Meissner's plexus governs glands and local flow.",
+   "Not its role.",
+   "Not its role.",
+   "Not its role."
+  ],
+  "Bile contributes to digestion by:": [
+   "Proteases do that.",
+   "Bile salts break fat into droplets for lipase.",
+   "Amylase does that.",
+   "The stomach does that."
+  ],
+  "Which organ secretes enzymes for carbohydrates, proteins and fats?": [
+   "Pepsin only.",
+   "Amylase, proteases and lipase.",
+   "Bile, not enzymes.",
+   "No digestive enzymes."
+  ],
+  "The main role of the colon is:": [
+   "Done upstream.",
+   "It recovers water and salts from the residue.",
+   "That is the pancreas.",
+   "That is the stomach."
+  ],
+  "The parasympathetic supply to most of the gut is carried by the:": [
+   "Diaphragm.",
+   "The vagus supplies as far as the transverse colon.",
+   "Sympathetic.",
+   "The tongue."
+  ],
+  "Seeing and smelling food starts secretion in the:": [
+   "Chyme in the duodenum.",
+   "Sight, smell and thought act through the vagus before eating.",
+   "Food in the stomach.",
+   "Not a phase."
+  ],
+  "Secretin mainly stimulates:": [
+   "It inhibits it.",
+   "Acid in the duodenum triggers secretin, which calls for bicarbonate.",
+   "That is CCK.",
+   "Not its role."
+  ],
+  "Breaking polymers into monomers is called:": [
+   "Movement.",
+   "Chemical breakdown into absorbable units.",
+   "Taking them into the body.",
+   "Releasing fluids."
+  ],
+  "The sympathetic system generally:": [
+   "The opposite.",
+   "Fight or flight slows motility and secretion.",
+   "Somatic.",
+   "Not its role."
+  ]
+ },
+ "physio1-heart": {
+  "The layer of the heart that contracts is the:": [
+   "Outer, with fat and vessels.",
+   "The thick muscle layer.",
+   "The inner lining.",
+   "The sac around the heart."
+  ],
+  "The endocardium is continuous with the:": [
+   "The outer sac.",
+   "It is continuous with the endothelium.",
+   "Not continuous.",
+   "A separate layer."
+  ],
+  "The normal pacemaker of the heart is the:": [
+   "A backup, slower.",
+   "Its cells depolarise fastest, about 70 to 100 a minute.",
+   "A backup.",
+   "The slowest backup."
+  ],
+  "The AV node delays conduction by about:": [
+   "Too short.",
+   "About 0.1 s, letting the atria empty first.",
+   "Too long.",
+   "Too long."
+  ],
+  "If the SA and AV nodes fail, the Purkinje fibres pace at about:": [
+   "That is the SA node.",
+   "That is the AV node.",
+   "Ventricular escape, 20 to 40 a minute.",
+   "Too fast."
+  ],
+  "The pacemaker potential is driven partly by:": [
+   "A mixed sodium and potassium current that slowly depolarises the cell.",
+   "It maintains gradients.",
+   "Not involved.",
+   "They spread the signal."
+  ],
+  "Cells of the conducting system communicate through:": [
+   "Mechanical only.",
+   "Gap junctions in the intercalated discs let ions pass.",
+   "Not in the heart.",
+   "Not between cardiac cells."
+  ],
+  "Noradrenaline acts on cardiac muscle mainly via:": [
+   "Mainly vascular.",
+   "β1 receptors raise rate and force.",
+   "That is acetylcholine.",
+   "At ganglia."
+  ],
+  "Vagal acetylcholine acts on cardiac:": [
+   "Sympathetic.",
+   "M2 receptors slow the heart.",
+   "Not in the heart.",
+   "Presynaptic."
+  ],
+  "The parasympathetic system mainly innervates:": [
+   "Sparse vagal supply there.",
+   "Mainly the SA and AV nodes and the atria.",
+   "Not the vagus.",
+   "Not innervated so."
+  ],
+  "ANP is secreted by:": [
+   "BNP comes from there.",
+   "Stretched atrial cells release ANP.",
+   "Adrenaline.",
+   "EPO and renin."
+  ],
+  "ANP promotes:": [
+   "The opposite.",
+   "It raises sodium and water loss, lowering volume.",
+   "It dilates.",
+   "It suppresses renin."
+  ],
+  "A risk of atrial fibrillation is:": [
+   "Not immediate.",
+   "Stagnant atrial blood forms clots that can embolise.",
+   "Not caused by it.",
+   "Not caused by it."
+  ],
+  "Ventricular fibrillation is treated by:": [
+   "Not for VF.",
+   "Immediate defibrillation and CPR.",
+   "For bradycardia.",
+   "It is fatal within minutes."
+  ],
+  "Approximately what share of cardiomyocytes is renewed per year?": [
+   "About 1% at young age, falling with age.",
+   "Far too much.",
+   "Far too much.",
+   "The heart barely regenerates."
+  ]
+ },
+ "physio1-hypothalamus-pituitary": {
+  "ADH and oxytocin are synthesised in the:": [
+   "It only stores and releases them.",
+   "Hypothalamic neurons send axons to the posterior lobe.",
+   "Makes releasing hormones.",
+   "A transit point."
+  ],
+  "The main stimulus of ADH release is:": [
+   "Suppresses it.",
+   "Osmoreceptors respond to a rise of only 1 to 2%.",
+   "Inhibits it.",
+   "Suppresses it."
+  ],
+  "ADH increases water reabsorption through:": [
+   "Vasoconstriction.",
+   "Aquaporin-2 channels are inserted into the collecting duct.",
+   "Not its receptor.",
+   "Not the channel."
+  ],
+  "Vasoconstriction by ADH is mediated by:": [
+   "V1A on vascular smooth muscle, through Gq.",
+   "Water reabsorption.",
+   "Pituitary ACTH.",
+   "Not its receptor."
+  ],
+  "Lithium causes:": [
+   "It acts on the kidney.",
+   "It blocks the V2 response, so the kidney cannot concentrate urine.",
+   "The opposite.",
+   "Not its effect."
+  ],
+  "SIADH produces:": [
+   "The opposite.",
+   "Water is retained, diluting sodium while urine stays concentrated.",
+   "Not typical.",
+   "The opposite."
+  ],
+  "Milk ejection is caused by:": [
+   "It drives milk production.",
+   "It contracts the myoepithelial cells of the alveoli.",
+   "Not its role.",
+   "Not its role."
+  ],
+  "Prolactin is tonically inhibited by:": [
+   "Stimulates it.",
+   "Only prolactin is under inhibitory control, so a stalk lesion raises it.",
+   "Not its regulator.",
+   "Not its regulator."
+  ],
+  "The growth hormone receptor signals via:": [
+   "Not its pathway.",
+   "A cytokine receptor using associated JAK2 kinase.",
+   "It has no intrinsic kinase.",
+   "Not its pathway."
+  ],
+  "GH is described as diabetogenic because it:": [
+   "The opposite.",
+   "It opposes insulin, raising glucose and free fatty acids.",
+   "It raises it.",
+   "It mobilises fuel."
+  ],
+  "Which stimulates GH secretion?": [
+   "Suppresses it.",
+   "Low glucose, exercise, sleep and fasting all stimulate it.",
+   "Suppress it.",
+   "Inhibits it."
+  ],
+  "IGF-1 is mainly produced by the:": [
+   "Makes GH itself.",
+   "GH acts on the liver, which makes IGF-1 and feeds back.",
+   "Not the source.",
+   "Not the source."
+  ],
+  "TSH, LH and FSH share:": [
+   "The β subunit gives each its specificity.",
+   "The common α subunit explains hCG's thyroid cross-reactivity.",
+   "That is ACTH.",
+   "That is GH."
+  ],
+  "ACTH is derived from:": [
+   "Thyroid.",
+   "POMC also yields MSH, hence pigmentation in Addison's disease.",
+   "Separate hormone.",
+   "Carries ADH and oxytocin."
+  ],
+  "Hypophysiotropic hormones reach the anterior pituitary via:": [
+   "That is the posterior lobe.",
+   "The hypophyseal portal system carries them from the median eminence.",
+   "Not the route.",
+   "Not the route."
+  ]
+ },
+ "physio1-lung-volumes": {
+  "Tidal volume is about:": [
+   "That is dead space.",
+   "About 500 mL at rest.",
+   "That is IRV.",
+   "That is total lung capacity."
+  ],
+  "Air left in the lungs after a maximal expiration is the:": [
+   "Extra air that can be blown out.",
+   "It cannot be exhaled, so a spirometer cannot measure it.",
+   "That plus ERV.",
+   "Normal breath."
+  ],
+  "Vital capacity equals:": [
+   "All the air that can be moved voluntarily.",
+   "Not the sum.",
+   "That is FRC.",
+   "Not a formula."
+  ],
+  "Functional residual capacity equals:": [
+   "That is IC.",
+   "What remains after a quiet breath out.",
+   "That is TLC.",
+   "Not FRC."
+  ],
+  "Inspiratory capacity equals:": [
+   "All that can be breathed in from rest.",
+   "That is FRC.",
+   "Not the formula.",
+   "Not the formula."
+  ],
+  "Which cannot be measured with a simple spirometer?": [
+   "Measured.",
+   "Measured.",
+   "It never leaves the lungs, so it needs helium dilution or plethysmography.",
+   "Measured."
+  ],
+  "During inspiration, alveolar pressure is:": [
+   "That is expiration.",
+   "The chest expands, so pressure falls and air enters.",
+   "Pleural pressure is more negative.",
+   "Only at the end of a breath."
+  ],
+  "Intrapleural pressure at rest is:": [
+   "It is subatmospheric.",
+   "About −5 cmH₂O, from opposing recoil forces.",
+   "It is negative.",
+   "It becomes positive only on forced expiration."
+  ],
+  "In obstructive lung disease, residual volume usually:": [
+   "It rises.",
+   "Air is trapped behind narrowed airways.",
+   "It changes.",
+   "It rises."
+  ],
+  "Air trapping leads to:": [
+   "The opposite.",
+   "The lungs stay overinflated, flattening the diaphragm.",
+   "It rises.",
+   "It can rise."
+  ],
+  "COPD combines:": [
+   "Separate conditions.",
+   "Chronic bronchitis and emphysema, usually together.",
+   "Different diseases.",
+   "Different diseases."
+  ],
+  "The main cause of COPD is:": [
+   "Alpha-1 antitrypsin deficiency is rare.",
+   "Tobacco smoke causes most cases.",
+   "Worsens it.",
+   "Not a cause."
+  ],
+  "Minute volume equals:": [
+   "Tidal volume times breaths per minute.",
+   "Not the formula.",
+   "Not the formula.",
+   "That is alveolar volume."
+  ],
+  "If IRV = 3,000, VT = 500, ERV = 1,200 mL, vital capacity is:": [
+   "Not the sum.",
+   "3,000 + 500 + 1,200 = 4,700 mL.",
+   "Not the sum.",
+   "That would need residual volume."
+  ],
+  "Total lung capacity equals:": [
+   "Everything the lungs can hold.",
+   "Not the sum.",
+   "Not the sum.",
+   "Not the sum."
+  ]
+ },
+ "physio1-microbiota": {
+  "The dominant microorganisms of the gut microbiota are:": [
+   "The mycobiota is a small part.",
+   "Around 10¹⁴ bacteria, mainly Firmicutes and Bacteroidetes.",
+   "Phages are present, but bacteria dominate.",
+   "Minor."
+  ],
+  "Bacterial density is highest in the:": [
+   "Acid keeps it low.",
+   "Low.",
+   "Up to 10¹¹ to 10¹² per gram.",
+   "Moderate."
+  ],
+  "The main energy source of colonocytes is:": [
+   "Used by other cells.",
+   "A short-chain fatty acid from fibre fermentation.",
+   "Goes mainly to the liver and periphery.",
+   "Used by the liver."
+  ],
+  "A vitamin produced by gut bacteria is:": [
+   "Dietary.",
+   "Menaquinone, plus some B vitamins.",
+   "Dietary.",
+   "Made in skin."
+  ],
+  "Methanobrevibacter smithii belongs to the:": [
+   "A separate domain, producing methane in the colon.",
+   "Different kingdom.",
+   "A bacterial phylum.",
+   "Different kingdom."
+  ],
+  "Saccharomyces boulardii is used as a:": [
+   "A fibre.",
+   "A live yeast given for its benefit.",
+   "Not an antibiotic.",
+   "Combines both."
+  ],
+  "The main indication for faecal microbiota transplantation is:": [
+   "Studied, not an indication.",
+   "Cure rates above 85% in recurrent cases.",
+   "Not an indication.",
+   "Not an indication."
+  ],
+  "A factor shaping the newborn microbiota is:": [
+   "Vaginal delivery seeds different flora than caesarean section.",
+   "Not a factor.",
+   "Not a factor.",
+   "Not a factor."
+  ],
+  "Prebiotics are:": [
+   "Those are probiotics.",
+   "Non-digestible fibres that feed beneficial bacteria.",
+   "Not antibiotics.",
+   "That is a transplant."
+  ]
+ },
+ "physio1-oral": {
+  "Final saliva compared with plasma is:": [
+   "The ducts remove more salt than water.",
+   "Ducts reabsorb sodium and chloride without water.",
+   "Only at high flow rates.",
+   "It differs."
+  ],
+  "Primary saliva secreted by acinar cells is:": [
+   "That is the final saliva.",
+   "The acinar fluid starts isotonic, then the ducts modify it.",
+   "Not at the start.",
+   "It contains them."
+  ],
+  "The salivary ducts secrete:": [
+   "They reabsorb those.",
+   "They take up Na⁺ and Cl⁻ and give back K⁺ and HCO₃⁻.",
+   "Not secreted.",
+   "They are water-impermeable."
+  ],
+  "The main stimulus of salivary secretion is:": [
+   "Gives small amounts of thick saliva.",
+   "Parasympathetic stimulation gives copious watery saliva.",
+   "Gastric.",
+   "Not involved."
+  ],
+  "The enzyme in saliva that begins starch digestion is:": [
+   "Gastric.",
+   "Ptyalin starts breaking starch in the mouth.",
+   "Pancreatic.",
+   "Intestinal."
+  ],
+  "The muscles of mastication are supplied by:": [
+   "Facial expression.",
+   "The mandibular division of the trigeminal nerve.",
+   "Tongue muscles.",
+   "Pharynx and larynx."
+  ],
+  "Which phase of swallowing is voluntary?": [
+   "The bolus is pushed back under conscious control.",
+   "Reflex.",
+   "Reflex.",
+   "Only the first."
+  ],
+  "The swallowing centre is in the:": [
+   "Initiates voluntarily.",
+   "The medullary centre coordinates the reflex.",
+   "Not the centre.",
+   "Not the centre."
+  ],
+  "During the pharyngeal phase, the airway is protected by:": [
+   "It closes.",
+   "The larynx rises and the epiglottis tips over it.",
+   "That is the oesophageal phase.",
+   "Breathing stops."
+  ],
+  "Xerostomia is typical of:": [
+   "Autoimmune destruction of salivary and lacrimal glands.",
+   "A swallowing disorder.",
+   "One gland only.",
+   "Not typical."
+  ],
+  "Zenker's diverticulum lies:": [
+   "A pouch through Killian's dehiscence, above the upper sphincter.",
+   "Not its site.",
+   "Not its site.",
+   "Epiphrenic diverticulum."
+  ],
+  "Aldosterone acts on salivary ducts to:": [
+   "Like the kidney, it takes back sodium.",
+   "The opposite.",
+   "Not its action.",
+   "The ducts stay water-impermeable."
+  ],
+  "At high flow rates saliva becomes:": [
+   "The opposite.",
+   "Fluid passes too fast for the ducts to remove the salt.",
+   "It becomes alkaline.",
+   "Enzymes are still present."
+  ]
+ },
+ "physio1-pancreas": {
+  "Bicarbonate in pancreatic juice is secreted mainly by:": [
+   "Enzymes.",
+   "Duct cells, through CFTR.",
+   "Insulin.",
+   "Somatostatin."
+  ],
+  "The main stimulus for pancreatic bicarbonate secretion is:": [
+   "Drives enzymes.",
+   "Acid in the duodenum releases secretin.",
+   "Gastric.",
+   "Inhibits."
+  ],
+  "CCK is released in response to:": [
+   "That is secretin.",
+   "Fat and protein digestion products in the duodenum.",
+   "Not the trigger.",
+   "Not the trigger."
+  ],
+  "Trypsinogen is converted to trypsin by:": [
+   "Gastric.",
+   "The brush-border enzyme enterokinase starts the cascade.",
+   "Different enzyme.",
+   "Not an activator."
+  ],
+  "The pancreas avoids autodigestion partly through:": [
+   "Zymogens, inhibitors and alkaline juice protect it.",
+   "The ducts are alkaline.",
+   "Gastric.",
+   "It is well supplied."
+  ],
+  "As pancreatic flow rises, bicarbonate concentration:": [
+   "It rises.",
+   "Bicarbonate and chloride exchange reciprocally.",
+   "It is present.",
+   "They move oppositely."
+  ],
+  "The duct protein defective in cystic fibrosis is:": [
+   "CFTR carries chloride and bicarbonate; without it the secretions are thick.",
+   "Gastric.",
+   "Intestinal glucose.",
+   "Not the defect."
+  ],
+  "The most specific blood test for acute pancreatitis is:": [
+   "Rises too, but less specific and shorter-lived.",
+   "Lipase stays raised longer and is more specific.",
+   "Liver.",
+   "Liver."
+  ],
+  "Faecal elastase is used to detect:": [
+   "A blood test is used.",
+   "A low level shows the pancreas is not making enough enzyme.",
+   "Gastrin.",
+   "Serology."
+  ],
+  "Chronic pancreatitis may cause diabetes because:": [
+   "Repeated inflammation destroys the endocrine islets too.",
+   "Not the reason.",
+   "Not the reason.",
+   "Not the reason."
+  ],
+  "Which phase contributes most to pancreatic secretion?": [
+   "About 20%.",
+   "About 10%.",
+   "Chyme in the duodenum drives 70 to 80%.",
+   "Low."
+  ],
+  "A gene linked to hereditary pancreatitis is:": [
+   "A cationic trypsinogen mutation makes trypsin resistant to inactivation.",
+   "Breast and ovarian cancer.",
+   "Haemochromatosis.",
+   "Colorectal polyposis."
+  ],
+  "Which pancreatic enzyme is secreted in active form?": [
+   "A zymogen.",
+   "Lipase and amylase are active on secretion; proteases are not.",
+   "A zymogen.",
+   "A zymogen."
+  ]
+ },
+ "physio1-pulmonary-vascular": {
+  "Hypoxic pulmonary vasoconstriction is triggered by low:": [
+   "Not the trigger.",
+   "Low oxygen in the alveolus itself.",
+   "A modifier.",
+   "Not the trigger."
+  ],
+  "In hypoxia, systemic arteries generally:": [
+   "Pulmonary vessels are the exception.",
+   "Dilation brings more blood to a short-of-oxygen tissue.",
+   "They respond.",
+   "Not a response."
+  ],
+  "Locally, HPV helps by:": [
+   "Not its effect.",
+   "Blood is shifted away from poorly ventilated alveoli.",
+   "It reduces wasted perfusion.",
+   "It raises it."
+  ],
+  "Global chronic HPV (e.g. severe COPD) causes:": [
+   "Pulmonary.",
+   "All vessels constrict, raising pulmonary pressure and straining the right heart.",
+   "Different condition.",
+   "Different condition."
+  ],
+  "HPV involves closure of:": [
+   "Not the trigger.",
+   "Closing K⁺ channels depolarises the cell, letting calcium in.",
+   "Not involved.",
+   "Not involved."
+  ],
+  "In the fetus, pulmonary resistance is high partly because of:": [
+   "The fetal lung has low oxygen, so the vessels stay constricted.",
+   "It is low.",
+   "Present but not the reason.",
+   "It is open."
+  ],
+  "Pulmonary embolism produces alveoli that are:": [
+   "That is a shunt.",
+   "Dead space: air arrives but no blood.",
+   "One is present.",
+   "Not normal."
+  ],
+  "In asthma, affected alveoli are:": [
+   "That is embolism.",
+   "Blood passes poorly ventilated alveoli: a shunt effect.",
+   "They are.",
+   "They are perfused."
+  ],
+  "A poorly perfused lung region responds with:": [
+   "The opposite.",
+   "Low CO₂ in that area narrows the airways, matching ventilation to flow.",
+   "That is the hypoxic response.",
+   "Not the response."
+  ],
+  "Pulmonary artery pressure is normally about:": [
+   "Systemic.",
+   "A low-pressure, high-compliance circuit.",
+   "Pulmonary hypertension.",
+   "Too low."
+  ],
+  "Blood passing through pneumonic alveoli is an example of:": [
+   "That is the opposite.",
+   "Perfusion without ventilation, so blood stays deoxygenated.",
+   "Not normal.",
+   "Not the mechanism."
+  ],
+  "The fetal structures bypassing the lungs are:": [
+   "Bypasses the liver.",
+   "Right-to-left shunts around the unused lungs.",
+   "Urinary remnants.",
+   "Not shunts."
+  ],
+  "The logic of HPV resembles insulin release, where K⁺ channel closure causes:": [
+   "The opposite.",
+   "The cell depolarises, calcium enters, and the response follows.",
+   "Not the effect.",
+   "Not the mechanism."
+  ],
+  "Increased local airflow leads to:": [
+   "The opposite.",
+   "Better ventilated areas attract more blood flow.",
+   "Not the response.",
+   "That is the opposite."
+  ],
+  "The aim of ventilation-perfusion coupling is a regional V/Q near:": [
+   "Shunt.",
+   "Matching air to blood gives the best gas exchange.",
+   "Dead space.",
+   "Dead space."
+  ]
+ },
+ "physio1-respiratory": {
+  "Inspired PO₂ at sea level is about:": [
+   "That is alveolar.",
+   "(760 − 47) × 0.21 ≈ 150 mmHg.",
+   "Dry air at 760 mmHg.",
+   "Venous blood."
+  ],
+  "The 47 mmHg subtracted from barometric pressure is:": [
+   "Separate.",
+   "Air is saturated with water vapour at body temperature.",
+   "Not subtracted.",
+   "Not subtracted."
+  ],
+  "Normal alveolar PO₂ is about:": [
+   "That is venous.",
+   "Lower than inspired, because oxygen is taken up and CO₂ added.",
+   "That is inspired.",
+   "Atmospheric."
+  ],
+  "Mixed venous PCO₂ is about:": [
+   "Not possible.",
+   "That is arterial.",
+   "Venous blood carries the CO₂ picked up in tissue.",
+   "That is PO₂."
+  ],
+  "At 5,500 m with Patm 360 mmHg, PIO₂ is about:": [
+   "Sea level.",
+   "Alveolar at sea level.",
+   "(360 − 47) × 0.21 ≈ 65 mmHg.",
+   "Too low."
+  ],
+  "On Everest (Patm 250 mmHg), PIO₂ is about:": [
+   "Too high.",
+   "Too high.",
+   "(250 − 47) × 0.21 ≈ 42 mmHg.",
+   "Too low."
+  ],
+  "A patient with PaCO₂ 50 mmHg has alveolar PCO₂ about:": [
+   "Normal.",
+   "Normal.",
+   "CO₂ equilibrates fully, so alveolar and arterial match.",
+   "Alveolar equals arterial."
+  ],
+  "By Fick's law, gas diffusion is inversely proportional to:": [
+   "Directly proportional.",
+   "A thicker barrier slows diffusion, as in fibrosis.",
+   "Directly proportional.",
+   "Directly proportional."
+  ],
+  "Which is part of the respiratory zone?": [
+   "Conducting.",
+   "The last conducting airway.",
+   "Alveoli begin on its walls.",
+   "Conducting."
+  ],
+  "The conducting zone does NOT:": [
+   "It does.",
+   "No alveoli, so no gas exchange: it is anatomical dead space.",
+   "It does.",
+   "It does."
+  ],
+  "With VT 500 mL and VD 150 mL, alveolar volume per breath is:": [
+   "Not a sum.",
+   "500 − 150 = 350 mL reaches the alveoli.",
+   "That is dead space.",
+   "That is the tidal volume."
+  ],
+  "With VT 500 mL and 15 breaths/min, minute ventilation is:": [
+   "That is alveolar ventilation.",
+   "500 × 15 = 7,500 mL/min.",
+   "Not the figures.",
+   "Not the figures."
+  ],
+  "Alveolar ventilation in the lecture example is:": [
+   "That is minute ventilation.",
+   "350 × 15 = 5,250 mL/min.",
+   "Not the figures.",
+   "Not the figures."
+  ],
+  "Pulmonary blood flow equals:": [
+   "Different quantity.",
+   "The whole output passes through the lungs.",
+   "Different quantity.",
+   "Part of ventilation."
+  ],
+  "The overall ventilation/perfusion ratio is about:": [
+   "Shunt.",
+   "About 0.8 to 1 overall, around 4 L air to 5 L blood.",
+   "Dead space.",
+   "Dead space."
+  ]
+ },
+ "physio1-small-intestine-motility": {
+  "The MMC recurs about every:": [
+   "Too short.",
+   "Every 90 to 120 minutes during fasting.",
+   "Too long.",
+   "Too long."
+  ],
+  "The hormone that initiates the MMC is:": [
+   "Fed state.",
+   "Motilin from the duodenum.",
+   "Bicarbonate.",
+   "Fed state."
+  ],
+  "Which phase of the MMC is the 'housekeeper'?": [
+   "Quiescent.",
+   "Irregular contractions.",
+   "Strong propagating contractions sweep debris and bacteria onward.",
+   "Not a phase."
+  ],
+  "The MMC is interrupted by:": [
+   "It continues.",
+   "Eating switches the gut to the fed pattern.",
+   "It runs then.",
+   "It starts it."
+  ],
+  "Segmentation mainly serves to:": [
+   "Peristalsis does that.",
+   "Alternating ring contractions mix chyme with enzymes.",
+   "That is the MMC.",
+   "Not its role."
+  ],
+  "In peristalsis, ahead of the bolus the gut:": [
+   "Behind it.",
+   "Descending relaxation lets the bolus advance.",
+   "Not involved.",
+   "It changes."
+  ],
+  "Motor activity of the gut is controlled mainly by the:": [
+   "Secretion.",
+   "The myenteric plexus between the muscle layers.",
+   "Diaphragm.",
+   "Modulates only."
+  ],
+  "Sympathetic stimulation of the small intestine:": [
+   "The opposite.",
+   "It slows motility and constricts sphincters.",
+   "Motilin does.",
+   "Enteric."
+  ],
+  "A mediator of peristaltic contraction is:": [
+   "Relaxes.",
+   "Serotonin from enterochromaffin cells triggers the reflex.",
+   "Relaxes.",
+   "Inhibits."
+  ],
+  "Loss of the MMC predisposes to:": [
+   "Not related.",
+   "Without the housekeeper sweep, bacteria accumulate.",
+   "Not related.",
+   "Not related."
+  ],
+  "Postoperative loss of intestinal motility is called:": [
+   "A twist.",
+   "Paralytic ileus after surgery or peritonitis.",
+   "Telescoping.",
+   "Pouches."
+  ],
+  "The longest part of the small intestine is the:": [
+   "Shortest.",
+   "About 2.5 m.",
+   "About 3.5 m, the longest segment.",
+   "Large bowel."
+  ]
+ },
+ "physio1-thyroid": {
+  "Iodide enters the thyrocyte through the:": [
+   "Moves iodide into the follicular lumen.",
+   "NIS pumps iodide in against its gradient, using the sodium gradient.",
+   "Oxidises iodide at the apex.",
+   "The scaffold protein in colloid."
+  ],
+  "The enzyme that oxidises iodide and couples iodotyrosines is:": [
+   "Converts T4 to T3 in tissues.",
+   "TPO organifies iodide and couples MIT and DIT; the target of thionamides.",
+   "Not involved.",
+   "Supplies the peroxide TPO needs."
+  ],
+  "The most potent thyroid hormone at the receptor is:": [
+   "Mostly a prohormone.",
+   "T3 binds the nuclear receptor about ten times more strongly.",
+   "Inactive.",
+   "Not a hormone."
+  ],
+  "Most circulating T4 is bound to:": [
+   "Carries a small share.",
+   "About 70% is on thyroxine-binding globulin.",
+   "Carries a smaller share.",
+   "Only about 0.03% is free."
+  ],
+  "In pregnancy, raised TBG gives:": [
+   "It stays normal.",
+   "Oestrogen raises TBG, so total hormone rises while free stays normal.",
+   "hCG lowers TSH early, but this is about TBG.",
+   "The woman stays euthyroid."
+  ],
+  "Deiodinases require:": [
+   "Not the cofactor.",
+   "They are selenoenzymes, so selenium deficiency impairs T3 production.",
+   "Not the cofactor.",
+   "Not the cofactor."
+  ],
+  "The deiodinase that inactivates thyroid hormone is:": [
+   "Activates.",
+   "Activates, locally.",
+   "D3 makes reverse T3 and inactive T2.",
+   "A different enzyme."
+  ],
+  "The best single screening test of thyroid function is:": [
+   "Affected by binding proteins.",
+   "Its logarithmic response to small T4 changes makes it the most sensitive test.",
+   "For follow-up of thyroid cancer.",
+   "Not a routine test."
+  ],
+  "Primary hypothyroidism shows:": [
+   "That is secondary.",
+   "The failing gland releases the pituitary brake.",
+   "Hyperthyroidism.",
+   "Resistance or a TSH-secreting tumour."
+  ],
+  "Which tissue does NOT increase oxygen use with thyroid hormone?": [
+   "It does.",
+   "It does.",
+   "Brain, gonads and spleen are exceptions to the calorigenic effect.",
+   "It does."
   ]
  },
  "toxico-experimental": {

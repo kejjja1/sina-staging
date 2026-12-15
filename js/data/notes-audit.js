@@ -2,6 +2,1620 @@
    Matched by question text; a question that already has notes keeps them. */
 (function () {
   var N = {
+ "parasito-amoebiasis": {
+  "Which amoeba is pathogenic in humans?": [
+   "E. coli is harmless.",
+   "E. dispar looks identical but is harmless.",
+   "Endolimax nana is harmless.",
+   "E. histolytica is the only invasive one."
+  ],
+  "What proportion of E. histolytica infections are asymptomatic?": [
+   "Some cause disease.",
+   "Too low.",
+   "About 90% carry it without symptoms.",
+   "Too low."
+  ],
+  "The haematophagous invasive form is:": [
+   "The histolytica form invades and eats red cells.",
+   "The cyst is the resting form.",
+   "Chromatoid bodies sit inside cysts.",
+   "Minuta lives in the lumen without invading."
+  ],
+  "The infective form of E. histolytica is:": [
+   "Minuta dies outside the body.",
+   "The invasive form dies outside the body.",
+   "The mature cyst survives outside and infects.",
+   "Amoebae have no eggs."
+  ],
+  "E. histolytica cysts are resistant to:": [
+   "Chlorine at usual doses does not kill them.",
+   "Heat kills them.",
+   "Drying kills them.",
+   "Not the key resistance."
+  ],
+  "Which is a route of amoebiasis transmission?": [
+   "It does not cross the placenta.",
+   "Oral-anal contact passes cysts.",
+   "Not mosquitoes.",
+   "Not through skin."
+  ],
+  "The cycle of E. histolytica is:": [
+   "Humans complete the cycle.",
+   "No outside maturation.",
+   "Cysts are infective as soon as passed.",
+   "No intermediate host."
+  ],
+  "Amoebic dysentery stools are:": [
+   "Watery stools suggest cholera.",
+   "Black stools suggest upper GI bleeding.",
+   "Greasy stools suggest giardiasis.",
+   "Mucus and blood, the 'rectal sputum'."
+  ],
+  "Hepatic amoebiasis occurs within 5 months of dysentery in:": [
+   "Too low.",
+   "Almost all liver cases appear within 5 months.",
+   "Too low.",
+   "Too low."
+  ],
+  "Fontan's triad is:": [
+   "Fever, painful big liver, right upper pain.",
+   "That is dysentery.",
+   "That is pneumonia.",
+   "That is obstructive jaundice."
+  ],
+  "The pus of an amoebic liver abscess is described as:": [
+   "Brownish, like anchovy sauce.",
+   "Green pus suggests bacteria.",
+   "Not clear.",
+   "Not this description."
+  ],
+  "Which test diagnoses hepatic amoebiasis?": [
+   "Urine does not show it.",
+   "Thick drop is for malaria.",
+   "Stools are often negative by then.",
+   "Serology finds tissue amoebiasis."
+  ],
+  "First-line tissue amoebicide is:": [
+   "Paromomycin acts only in the gut lumen.",
+   "Albendazole treats worms.",
+   "Praziquantel treats flukes and tapeworms.",
+   "Metronidazole kills tissue amoebae."
+  ],
+  "Why add paromomycin after metronidazole?": [
+   "It clears the gut lumen forms and cysts.",
+   "Not for fever.",
+   "Metronidazole treats the abscess.",
+   "Not malaria."
+  ],
+  "Chocolate-brown vomica suggests:": [
+   "TB gives caseous material.",
+   "A liver abscess has burst into a bronchus.",
+   "Not the classic sign.",
+   "Not the classic sign."
+  ]
+ },
+ "parasito-aspergillosis": {
+  "The most common pathogenic Aspergillus species is:": [
+   "A. fumigatus.",
+   "Less common.",
+   "Less common.",
+   "Less common."
+  ],
+  "Aspergillus hyphae are:": [
+   "That is Candida.",
+   "Clear and septate.",
+   "It forms hyphae.",
+   "Aseptate suggests Mucorales."
+  ],
+  "How does Aspergillus usually infect humans?": [
+   "Not sexual.",
+   "Breathing in spores.",
+   "Not insects.",
+   "Not ingestion."
+  ],
+  "Which hospital event can cause aspergillosis outbreaks?": [
+   "Not this.",
+   "Not this.",
+   "Building work spreads spores in the air.",
+   "Not this."
+  ],
+  "The major risk factor for invasive pulmonary aspergillosis is:": [
+   "Not the main risk.",
+   "Not a risk.",
+   "Not a risk.",
+   "Long, deep neutropenia."
+  ],
+  "An aspergilloma develops:": [
+   "A fungus ball grows in an old cavity.",
+   "Needs a cavity.",
+   "Not this.",
+   "Not this."
+  ],
+  "The treatment of choice for pulmonary aspergilloma is:": [
+   "Steroids do not treat it.",
+   "Fluconazole does not cover Aspergillus.",
+   "Bleeding risk calls for more.",
+   "Surgical removal."
+  ],
+  "Extrinsic allergic alveolitis (farmer's lung) is diagnosed by:": [
+   "IgE points to ABPA.",
+   "Precipitating antibodies in a non-atopic person.",
+   "Galactomannan is invasive disease.",
+   "Not this."
+  ],
+  "Which is typical of ABPA?": [
+   "Very high eosinophils and IgE.",
+   "That is invasive risk.",
+   "That is invasive disease.",
+   "IgE is high."
+  ],
+  "When should IPA be suspected in a neutropenic patient?": [
+   "Too short.",
+   "Fever over 4 days despite antibiotics.",
+   "Too short.",
+   "Not typical."
+  ],
+  "The early CT sign of IPA in neutropenic patients is:": [
+   "Fibrosis.",
+   "Halo of ground glass around a nodule.",
+   "Hydatid cyst sign.",
+   "Small airways infection."
+  ],
+  "Galactomannan antigen detection:": [
+   "It can turn positive early.",
+   "Not always.",
+   "It detects antigen.",
+   "It is most useful there."
+  ],
+  "A false-positive galactomannan can be caused by:": [
+   "Not this.",
+   "Not this.",
+   "Not this.",
+   "Piperacillin-tazobactam."
+  ],
+  "The reference treatment of invasive aspergillosis is:": [
+   "Voriconazole.",
+   "Not alone.",
+   "Fluconazole does not cover Aspergillus.",
+   "Not absorbed."
+  ],
+  "Which Aspergillus species is resistant to amphotericin B?": [
+   "Not typical.",
+   "Not typical.",
+   "A. terreus.",
+   "Usually sensitive."
+  ]
+ },
+ "parasito-bilharzia": {
+  "Schistosomes live in:": [
+   "Not the lumen.",
+   "Fasciola lives there.",
+   "Paragonimus lives there.",
+   "In venous plexuses."
+  ],
+  "How do humans become infected with Schistosoma?": [
+   "That is Taenia.",
+   "That is Fasciola.",
+   "Cercariae pierce the skin in fresh water.",
+   "Not mosquitoes."
+  ],
+  "Which species exists in Morocco?": [
+   "Not Morocco.",
+   "East Asia.",
+   "Central Africa.",
+   "S. haematobium, urinary bilharzia."
+  ],
+  "The intermediate host of S. haematobium is:": [
+   "Oncomelania hosts S. japonicum.",
+   "Lymnaea hosts Fasciola.",
+   "Bulinus.",
+   "Biomphalaria hosts S. mansoni."
+  ],
+  "The S. haematobium egg has:": [
+   "A large spine at one end.",
+   "Small knob is S. japonicum.",
+   "Lateral spine is S. mansoni.",
+   "It has a spine."
+  ],
+  "What explains the pathology of schistosomiasis?": [
+   "Not the adults.",
+   "Eggs trapped in tissue cause granulomas and fibrosis.",
+   "Not toxins.",
+   "Not the main cause."
+  ],
+  "Which phase features fever, cough and very high eosinophilia?": [
+   "Late is fibrosis.",
+   "The invasion phase.",
+   "The state phase gives haematuria.",
+   "Penetration gives itch."
+  ],
+  "The key symptom of urogenital schistosomiasis is:": [
+   "Not this.",
+   "Not this.",
+   "Not this.",
+   "Blood at the end of urination."
+  ],
+  "Chronic S. mansoni infection can lead to:": [
+   "That is S. haematobium.",
+   "Liver fibrosis and portal hypertension.",
+   "Not this.",
+   "Not this."
+  ],
+  "When do eggs appear in urine or stool?": [
+   "6 to 8 weeks.",
+   "Too late.",
+   "Eggs appear.",
+   "Too early."
+  ],
+  "When should urine be collected for S. haematobium eggs?": [
+   "Around noon, after exercise, end of urine.",
+   "Wrong time.",
+   "Wrong part.",
+   "Timing matters."
+  ],
+  "A live egg on urine exam indicates:": [
+   "Not contamination.",
+   "Not false.",
+   "Old infection shows dead eggs.",
+   "Active disease."
+  ],
+  "Which test can diagnose the invasion phase?": [
+   "No eggs yet.",
+   "No eggs yet.",
+   "No eggs yet.",
+   "Serology turns positive first."
+  ],
+  "Treatment of schistosomiasis is:": [
+   "Praziquantel for one day.",
+   "For protozoa.",
+   "Not for schistosomes.",
+   "Not for schistosomes."
+  ]
+ },
+ "parasito-candidiasis": {
+  "Candida albicans is normally:": [
+   "Most healthy people carry it.",
+   "That describes Aspergillus.",
+   "Candida is a yeast.",
+   "It lives harmlessly in the gut and mucosae."
+  ],
+  "Candida yeasts are:": [
+   "That is Cryptococcus.",
+   "That describes soil fungi such as Histoplasma.",
+   "Yeasts that bud and have no capsule.",
+   "That is Aspergillus."
+  ],
+  "Which is an iatrogenic factor for candidiasis?": [
+   "Antibiotics kill the bacteria that hold Candida back.",
+   "Not a factor.",
+   "Not a factor.",
+   "Not a factor."
+  ],
+  "Oesophageal candidiasis in HIV typically occurs when CD4 fall below:": [
+   "Too high.",
+   "Far too high.",
+   "Below 100 CD4.",
+   "Too high."
+  ],
+  "What proportion of women have at least one episode of vulvovaginal candidiasis?": [
+   "About 3 in 4 women.",
+   "Too low.",
+   "Not every woman.",
+   "Too low."
+  ],
+  "Typical discharge in vulvovaginal candidiasis is:": [
+   "Not bloody.",
+   "White and curd-like.",
+   "Not typical.",
+   "Frothy green is Trichomonas."
+  ],
+  "Candidal intertrigo shows:": [
+   "Black eschar suggests mucormycosis.",
+   "Lines of blisters suggest herpes zoster.",
+   "Shiny, oozing redness with satellite pustules.",
+   "A ring with a clear centre is tinea."
+  ],
+  "Candida nail infection usually starts with:": [
+   "That is dermatophyte nail infection.",
+   "Pitting suggests psoriasis.",
+   "Not typical.",
+   "Painful swelling around the nail."
+  ],
+  "Which host criterion suggests invasive fungal infection?": [
+   "Too short.",
+   "Fever over 4 days despite antibiotics.",
+   "Too short.",
+   "Not a criterion."
+  ],
+  "On a mucosal sample, Candida is significant when:": [
+   "Abundant yeasts point to disease, since it is normally present.",
+   "It is normally present.",
+   "The direct exam counts.",
+   "It can be significant."
+  ],
+  "The reference culture medium is:": [
+   "Sabouraud with chloramphenicol.",
+   "TCBS is for Vibrio.",
+   "Not the fungal reference.",
+   "For mycobacteria."
+  ],
+  "Which test rapidly identifies C. albicans?": [
+   "For mycobacteria.",
+   "For typhoid.",
+   "For Cryptococcus.",
+   "C. albicans forms germ tubes in serum."
+  ],
+  "Which antigen is detected in invasive candidiasis?": [
+   "Galactomannan is Aspergillus.",
+   "HRP2 is malaria.",
+   "p24 is HIV.",
+   "Mannan."
+  ],
+  "Oral thrush can be treated with:": [
+   "Local nystatin or miconazole.",
+   "An antibiotic.",
+   "For worms.",
+   "For nail dermatophytes."
+  ],
+  "Which drugs treat disseminated candidiasis?": [
+   "Not absorbed.",
+   "Echinocandins, fluconazole or amphotericin B.",
+   "Topical only.",
+   "For dermatophytes."
+  ]
+ },
+ "parasito-coccidiosis": {
+  "Coccidia are:": [
+   "They are protozoa, not fungi.",
+   "They live inside cells and have no flagella.",
+   "They live inside intestinal cells.",
+   "Helminths are worms."
+  ],
+  "The infective form of coccidia is:": [
+   "A 4-nucleus cyst is Giardia or E. histolytica.",
+   "Trophozoites are the active forms.",
+   "Merozoites spread inside the host.",
+   "The oocyst is passed and infects the next host."
+  ],
+  "Why does Cryptosporidium cause waterborne epidemics?": [
+   "It does not multiply in water.",
+   "Boiling kills it.",
+   "No mosquito.",
+   "Its oocysts survive chlorine."
+  ],
+  "Which Cryptosporidium species infects both humans and mammals?": [
+   "C. parvum infects humans and animals.",
+   "C. felis is mainly in cats.",
+   "C. hominis is mainly human.",
+   "C. muris is mainly in rodents."
+  ],
+  "Severe chronic cryptosporidiosis occurs mainly in AIDS with CD4 below:": [
+   "Risk rises, but severe chronic disease is lower.",
+   "Too high.",
+   "Below 100 CD4 it becomes severe and chronic.",
+   "Far too high."
+  ],
+  "In immunocompetent people, cryptosporidiosis is usually:": [
+   "Chronic disease is the AIDS picture.",
+   "Not fatal in healthy people.",
+   "Watery diarrhoea that clears in 1 to 2 weeks.",
+   "It is watery, not bloody."
+  ],
+  "Which stain reveals coccidian oocysts?": [
+   "Gram is for bacteria.",
+   "Oocysts are acid-fast: red on green.",
+   "India ink shows Cryptococcus.",
+   "Lugol is for cysts."
+  ],
+  "The key to treating cryptosporidiosis in AIDS is:": [
+   "Surgery is not used.",
+   "Restoring immunity clears it.",
+   "Albendazole is for worms.",
+   "Metronidazole does not work."
+  ],
+  "Cyclospora is classically linked to eating:": [
+   "Outbreaks came from berries and basil.",
+   "Not fish.",
+   "Pork is linked to Toxoplasma and trichinella.",
+   "Not milk."
+  ],
+  "Cyclosporiasis is treated with:": [
+   "Cotrimoxazole treats Cyclospora.",
+   "An antifungal.",
+   "For worms.",
+   "Not effective here."
+  ],
+  "Isospora belli diarrhoea is typically accompanied by:": [
+   "Not typically bloody.",
+   "High fever, as the lecture describes.",
+   "That is pinworm.",
+   "Not jaundice."
+  ],
+  "Blastocystis hominis is considered significant when:": [
+   "It can matter when numerous.",
+   "It has several forms.",
+   "One is not enough.",
+   "More than 5 per field with diarrhoea."
+  ],
+  "First-line treatment of Blastocystis is:": [
+   "For flukes and tapeworms.",
+   "Metronidazole.",
+   "For Strongyloides and others.",
+   "An alternative, not first line."
+  ]
+ },
+ "parasito-cryptococcosis": {
+  "Cryptococcus neoformans is characterised by:": [
+   "That is Aspergillus.",
+   "That is Candida.",
+   "That is mycobacteria.",
+   "A thick polysaccharide capsule."
+  ],
+  "The main environmental reservoir is:": [
+   "Not mosquitoes.",
+   "Not meat.",
+   "Pigeon droppings.",
+   "Not water."
+  ],
+  "How is Cryptococcus acquired?": [
+   "Not person to person.",
+   "Not ingestion.",
+   "Not mosquitoes.",
+   "Breathing in spores."
+  ],
+  "Cryptococcosis in HIV typically occurs when CD4 are below:": [
+   "Too high.",
+   "Far too high.",
+   "Below 100 CD4.",
+   "Too high."
+  ],
+  "Why does Cryptococcus favour the CNS?": [
+   "CSF feeds it and has weaker defences.",
+   "Not congenital.",
+   "Not along nerves.",
+   "It reaches the brain through the blood."
+  ],
+  "Cryptococcal meningoencephalitis typically begins:": [
+   "Not rash.",
+   "Slowly, with headache and fever.",
+   "Purpura suggests meningococcus.",
+   "Not diarrhoea."
+  ],
+  "Raised intracranial pressure in cryptococcal meningitis is managed by:": [
+   "It needs treatment.",
+   "Repeated lumbar punctures drain CSF.",
+   "Steroids worsen outcome.",
+   "Not first line."
+  ],
+  "Which test gives an emergency diagnosis on CSF?": [
+   "Not for fungi.",
+   "For mycobacteria.",
+   "Not the best.",
+   "India ink shows the capsule as a halo."
+  ],
+  "CSF in cryptococcal meningitis is typically:": [
+   "Not bloody.",
+   "Clear, lymphocytes, low glucose.",
+   "Pus suggests bacteria.",
+   "Can look near-normal in AIDS, but not always."
+  ],
+  "Which is the method of choice for indirect diagnosis?": [
+   "Capsular antigen detection.",
+   "Antibodies are unreliable.",
+   "For typhoid.",
+   "Not used."
+  ],
+  "Cryptococcus grows on Sabouraud:": [
+   "Without actidione, at 37 °C.",
+   "It grows.",
+   "It grows at body temperature.",
+   "Actidione inhibits it."
+  ],
+  "A rapid identification test for Cryptococcus is:": [
+   "For bacteria.",
+   "For staphylococci.",
+   "For C. albicans.",
+   "Cryptococcus is urease positive."
+  ],
+  "Induction treatment of cryptococcal meningitis in HIV is:": [
+   "Fluconazole is for later phases.",
+   "For worms.",
+   "Echinocandins do not work on Cryptococcus.",
+   "Amphotericin B with flucytosine for 2 weeks."
+  ],
+  "If Cryptococcus is found in sputum, you should:": [
+   "Look for spread, starting with a lumbar puncture.",
+   "The brain may be infected too.",
+   "It is significant.",
+   "Too late."
+  ]
+ },
+ "parasito-diagnosis": {
+  "Why prescribe three stool examinations?": [
+   "Not about cost.",
+   "Not separate parasites.",
+   "Not a legal rule.",
+   "Shedding is intermittent, so one negative exam is not enough."
+  ],
+  "Before a stool exam, the patient should follow:": [
+   "Fibre leaves residue that hides parasites.",
+   "Fat leaves residue.",
+   "Three days of low-residue food keeps the slide clear.",
+   "Fasting is not required."
+  ],
+  "Diarrhoeal stools should be examined within:": [
+   "Within an hour, before trophozoites die.",
+   "Too late for moving forms.",
+   "Too late.",
+   "Far too late."
+  ],
+  "Lugol staining shows:": [
+   "That is modified Ziehl for Cryptosporidium.",
+   "Not Lugol.",
+   "Iodine stains cysts yellow-brown and nuclei dark.",
+   "It is useful."
+  ],
+  "Flotation and sedimentation techniques are useful mainly for:": [
+   "They concentrate helminth eggs and larvae.",
+   "Lecture says they do not suit protozoa.",
+   "Viruses are not seen this way.",
+   "Bacteria are not seen this way."
+  ],
+  "Ritchie's method is a:": [
+   "That is salt flotation.",
+   "Formalin-ether, two phases, concentrates eggs and cysts.",
+   "It concentrates, not stains.",
+   "Blood parasites use smears."
+  ],
+  "Which stain detects Cryptosporidium?": [
+   "Giemsa is for blood parasites.",
+   "Gram is for bacteria.",
+   "Oocysts are acid-fast: red on green.",
+   "Lugol is for cysts."
+  ],
+  "The Baermann technique extracts:": [
+   "Pinworm eggs use the scotch test.",
+   "Amoebae are seen directly.",
+   "Giardia cysts are seen directly.",
+   "Live Strongyloides larvae swim out of the stool into warm water."
+  ],
+  "Pinworm eggs are best found by:": [
+   "Not in blood.",
+   "Tape on the anal margin picks up the eggs.",
+   "Serology is not used.",
+   "Eggs are rarely in stool."
+  ],
+  "The WHO reference technique for malaria diagnosis is:": [
+   "The thick drop concentrates parasites.",
+   "Serology does not show current infection.",
+   "Culture is not routine.",
+   "The thin smear names the species."
+  ],
+  "When should blood be drawn for Plasmodium?": [
+   "Parasites are most numerous at fever peaks.",
+   "Timing matters.",
+   "Midnight is for night microfilariae.",
+   "Meals do not matter."
+  ],
+  "Which technique is used for trypanosomes?": [
+   "Baermann is for Strongyloides.",
+   "Scotch test is for pinworm.",
+   "Kato is for helminth eggs.",
+   "Spinning three times concentrates trypanosomes."
+  ],
+  "Serology is indicated when:": [
+   "Seeing the worm is direct diagnosis.",
+   "Direct exams come first.",
+   "It has a place.",
+   "When the parasite cannot be seen directly."
+  ],
+  "Which antibody crosses the placenta?": [
+   "IgG crosses the placenta.",
+   "IgE does not.",
+   "IgA does not.",
+   "IgM is too large."
+  ],
+  "Good serological practice requires:": [
+   "One test can be wrong.",
+   "Two techniques, two samples 15 days apart.",
+   "IgE alone is not enough.",
+   "Serum is needed."
+  ]
+ },
+ "parasito-distomatosis": {
+  "Flukes belong to:": [
+   "Protozoa are single-celled.",
+   "Nematodes are roundworms.",
+   "Flukes are trematodes.",
+   "Cestodes are tapeworms."
+  ],
+  "A distinctive anatomical feature of flukes is:": [
+   "They have suckers.",
+   "They have no anus.",
+   "Tapeworms are segmented.",
+   "Their gut ends blindly, with no anus."
+  ],
+  "The intermediate host of Fasciola hepatica is:": [
+   "Dogs host Echinococcus.",
+   "Fish carry Clonorchis.",
+   "No mosquito.",
+   "Freshwater snail Lymnaea."
+  ],
+  "Humans usually acquire fasciolosis by eating:": [
+   "Watercress carrying larval cysts.",
+   "Not milk.",
+   "Beef carries Taenia saginata.",
+   "Pork carries Taenia solium."
+  ],
+  "The definitive hosts of Fasciola hepatica are mainly:": [
+   "Humans are occasional hosts.",
+   "Not rodents.",
+   "Sheep and cattle.",
+   "Not dogs."
+  ],
+  "Where do adult Fasciola live?": [
+   "Schistosomes live in veins.",
+   "Paragonimus lives in lungs.",
+   "In the bile ducts.",
+   "Not the intestine."
+  ],
+  "The invasion phase of fasciolosis causes:": [
+   "Cholangitis comes later, from adults.",
+   "Larvae burrow through the liver: hepatitis.",
+   "Not Fasciola.",
+   "Not this phase."
+  ],
+  "When do eggs appear in the stool?": [
+   "Too early.",
+   "About 3 months, once adults reach the bile ducts.",
+   "Too early.",
+   "Eggs are shed."
+  ],
+  "Which test is useful in the invasion phase?": [
+   "Serology turns positive before eggs.",
+   "Not urine.",
+   "No eggs yet.",
+   "Later, when adults lay eggs."
+  ],
+  "After effective treatment, serology:": [
+   "It rises, then becomes negative within a year.",
+   "Too fast.",
+   "It changes.",
+   "Not IgE."
+  ],
+  "The F. hepatica egg is:": [
+   "Hooks are tapeworm embryos.",
+   "Oval with a lid, not embryonated.",
+   "A spine is schistosomes.",
+   "Plugs are whipworm."
+  ],
+  "Which fluke can mimic pulmonary tuberculosis?": [
+   "Clonorchis lives in bile ducts.",
+   "Dicrocoelium lives in bile ducts.",
+   "Fasciola lives in bile ducts.",
+   "Paragonimus lives in the lungs."
+  ],
+  "Dicrocoelium eggs in human stool may reflect:": [
+   "Not a lung fluke.",
+   "Eggs passing through after eating infected liver.",
+   "Not contamination.",
+   "Not necessarily."
+  ]
+ },
+ "parasito-flagellates": {
+  "Which intestinal flagellate is pathogenic?": [
+   "Harmless.",
+   "Harmless.",
+   "Harmless.",
+   "Giardia causes disease."
+  ],
+  "Where does Giardia multiply?": [
+   "Not the liver.",
+   "Not the colon.",
+   "It sticks to the upper small bowel.",
+   "Not the stomach."
+  ],
+  "Giardia is the commonest cause of:": [
+   "Bacterial dysentery comes from bacteria.",
+   "Not anaemia.",
+   "Liver abscess suggests amoebae.",
+   "Commonest parasitic, non-bacterial diarrhoea."
+  ],
+  "The Giardia trophozoite has:": [
+   "Too few.",
+   "The trophozoite has no wall.",
+   "Two nuclei and four pairs of flagella.",
+   "That describes the cyst minus flagella."
+  ],
+  "The Giardia cyst has:": [
+   "The cyst has 4 nuclei.",
+   "Two is the trophozoite.",
+   "It has nuclei.",
+   "Too many."
+  ],
+  "How does Giardia cause malabsorption?": [
+   "It does not ulcerate.",
+   "Flattened villi and captured bile acids.",
+   "Not by blocking ducts.",
+   "It does not invade."
+  ],
+  "Which presentation suggests giardiasis in a child?": [
+   "That is pinworm.",
+   "Recurrent fatty diarrhoea and poor growth.",
+   "Not giardiasis.",
+   "Bloody stools suggest amoebae or bacteria."
+  ],
+  "If stool exams are negative but giardiasis is strongly suspected:": [
+   "Not in blood.",
+   "Keep looking.",
+   "Serology is not the test.",
+   "Sample the duodenum, where it lives."
+  ],
+  "Drug of choice for giardiasis:": [
+   "Praziquantel is for flukes.",
+   "Metronidazole, or a single dose of tinidazole.",
+   "Fluconazole is an antifungal.",
+   "Not first choice here."
+  ],
+  "Trichomonas vaginalis differs from Giardia by:": [
+   "It has no cyst; the trophozoite is passed sexually.",
+   "It lives in the genital tract.",
+   "It has no cyst.",
+   "It causes disease."
+  ],
+  "Typical discharge in trichomoniasis is:": [
+   "Frothy, greenish and smelly.",
+   "Normal discharge.",
+   "Not typical.",
+   "Curdy white suggests Candida."
+  ],
+  "How does T. vaginalis move on a fresh exam?": [
+   "It moves.",
+   "Not gliding.",
+   "Falling-leaf motion is Giardia.",
+   "It spins with its flagella and undulating membrane."
+  ],
+  "How should a vaginal swab for Trichomonas be taken?": [
+   "Lubricant can stop it moving.",
+   "Not stool.",
+   "Not blood.",
+   "Speculum without lubricant."
+  ],
+  "A key rule in treating trichomoniasis is:": [
+   "Treat both partners to avoid reinfection.",
+   "The partner must be treated too.",
+   "It needs treatment.",
+   "Drugs cure it."
+  ]
+ },
+ "parasito-hookworm-strongyloides": {
+  "How do hookworms enter the body?": [
+   "Eggs hatch in soil; larvae infect.",
+   "Not mosquitoes.",
+   "Not inhaled.",
+   "L3 larvae pierce the skin."
+  ],
+  "Ancylostoma duodenale is characterised by:": [
+   "Cutting plates are Necator.",
+   "Whip shape is Trichuris.",
+   "Two pairs of hooked teeth.",
+   "It has a mouth."
+  ],
+  "Which workers are classically exposed to hookworm?": [
+   "Not exposed.",
+   "Not exposed.",
+   "Not exposed.",
+   "Bare skin on warm, damp soil."
+  ],
+  "The main consequence of chronic hookworm infection is:": [
+   "That is whipworm.",
+   "That is pinworm.",
+   "Blood loss causes iron-deficiency anaemia.",
+   "That is amoebiasis."
+  ],
+  "Löffler syndrome in hookworm infection occurs during:": [
+   "Larvae passing through the lungs.",
+   "Skin penetration causes a rash.",
+   "Adults cause anaemia.",
+   "Not treatment."
+  ],
+  "Treatment of hookworm infection is:": [
+   "An antifungal.",
+   "Albendazole plus iron for the anaemia.",
+   "For flukes.",
+   "For protozoa."
+  ],
+  "In Strongyloides, the intestinal adult is:": [
+   "Adults are present.",
+   "A female reproducing without a male.",
+   "No male in the gut.",
+   "No cyst."
+  ],
+  "Why can strongyloidiasis persist for over 30 years?": [
+   "Not resistance.",
+   "Reinfection is not needed.",
+   "No cysts.",
+   "Larvae re-infect from inside the gut."
+  ],
+  "Larva currens is:": [
+   "That is pinworm.",
+   "Fast, winding tracks under the skin.",
+   "That is Löffler.",
+   "Not this."
+  ],
+  "Malignant strongyloidiasis is typically triggered by:": [
+   "Steroids allow massive autoinfection.",
+   "Not iron.",
+   "Not usual.",
+   "Not vaccines."
+  ],
+  "The eosinophilia of strongyloidiasis is typically:": [
+   "High, rising and falling in waves.",
+   "It fluctuates.",
+   "Usually present.",
+   "It is raised."
+  ],
+  "Which technique detects light Strongyloides infections?": [
+   "For pinworm.",
+   "For helminth eggs.",
+   "For malaria.",
+   "Live larvae swim out into warm water."
+  ],
+  "Which larvae are seen in the stool in strongyloidiasis?": [
+   "Microfilariae are in blood.",
+   "Infective larvae form in soil or in autoinfection.",
+   "Larvae are seen.",
+   "Rhabditoid L1 larvae."
+  ],
+  "A single-dose treatment for strongyloidiasis is:": [
+   "Ivermectin 200 µg/kg.",
+   "Not effective.",
+   "Less effective here.",
+   "For flukes."
+  ]
+ },
+ "parasito-hydatidosis": {
+  "The definitive host of Echinococcus granulosus is:": [
+   "Humans are accidental hosts.",
+   "Sheep are intermediate hosts.",
+   "Not cats.",
+   "The dog carries the adult worm."
+  ],
+  "Humans are, for E. granulosus:": [
+   "Not a reservoir.",
+   "Dogs carry adults.",
+   "Humans catch the cyst by chance; the cycle ends.",
+   "Not vectors."
+  ],
+  "How do humans become infected?": [
+   "Meat carries cysts that infect dogs, not people.",
+   "Swallowing eggs from dog faeces.",
+   "Not through skin.",
+   "Not mosquitoes."
+  ],
+  "How do dogs become infected?": [
+   "Not water.",
+   "Not skin.",
+   "Eating sheep offal with cysts.",
+   "Not from humans."
+  ],
+  "Which layer of the hydatid cyst is NOT parasitic?": [
+   "The pericyst is the host's own fibrous wall.",
+   "Made by the parasite.",
+   "Made by the parasite.",
+   "Made by the parasite."
+  ],
+  "Which layer produces protoscolices and hydatid fluid?": [
+   "The outer laminated layer.",
+   "The germinal layer.",
+   "The host's wall.",
+   "Sand is its product."
+  ],
+  "The most common location of the hydatid cyst is:": [
+   "Less common.",
+   "Second most common.",
+   "The liver.",
+   "Rare."
+  ],
+  "A feared immediate complication of cyst rupture is:": [
+   "Not typical.",
+   "Not typical.",
+   "Not typical.",
+   "Hydatid fluid can cause anaphylactic shock."
+  ],
+  "A pulmonary hydatid cyst rupturing into a bronchus causes:": [
+   "Not this.",
+   "Coughing up cyst contents: a vomica.",
+   "Not this.",
+   "Not this."
+  ],
+  "The main imaging test that guides treatment is:": [
+   "Ultrasound classifies the cyst stage.",
+   "Not routine.",
+   "Not routine.",
+   "Helps for lung cysts only."
+  ],
+  "A CE5 cyst is:": [
+   "Calcified and inactive.",
+   "Not CE5.",
+   "That is CE2.",
+   "That is CE1."
+  ],
+  "Which Western blot band is specific to E. granulosus?": [
+   "Not specific.",
+   "Not specific.",
+   "Shared by all Echinococcus species.",
+   "The 16 to 18 kDa band is specific."
+  ],
+  "A negative hydatid serology:": [
+   "It can be negative with a cyst.",
+   "Not proof of cure.",
+   "It happens.",
+   "It does not exclude a cyst."
+  ],
+  "PAIR stands for:": [
+   "Puncture, Aspiration, Injection, Re-aspiration.",
+   "Not this.",
+   "Not this.",
+   "It does stand for something."
+  ],
+  "Albendazole is contraindicated in:": [
+   "It treats liver cysts.",
+   "Early pregnancy.",
+   "Children can take it.",
+   "Not a contraindication."
+  ],
+  "Which measure prevents hydatidosis?": [
+   "Not milk.",
+   "Not mosquitoes.",
+   "No human vaccine.",
+   "Deworm dogs, destroy offal."
+  ]
+ },
+ "parasito-intro": {
+  "A parasite is distinguished from bacteria by being:": [
+   "Akaryotic means no cell at all, like viruses.",
+   "Bacteria are prokaryotic.",
+   "Parasites are cells.",
+   "Parasites have a true nucleus, like our cells."
+  ],
+  "Which is written correctly?": [
+   "The species name takes a lower-case first letter.",
+   "The genus takes a capital letter.",
+   "Genus capitalised, species lower case, in italics.",
+   "Capitals throughout are not used."
+  ],
+  "Helminths belong to:": [
+   "Protozoa are single-celled.",
+   "Worms are many-celled animals: Metazoa.",
+   "Bacteria are prokaryotes.",
+   "Fungi are a separate kingdom."
+  ],
+  "Candida albicans in the human gut is an example of:": [
+   "Predation kills the prey.",
+   "Parasitism harms the host; gut Candida usually does not.",
+   "One partner benefits, the other is unaffected.",
+   "Symbiosis benefits both."
+  ],
+  "Humans are an accidental host of:": [
+   "Humans catch the larval cyst by chance; the dog is the definitive host.",
+   "Humans are the normal host of Ascaris.",
+   "Humans are the normal host of pinworm.",
+   "Humans are the normal host of E. histolytica."
+  ],
+  "Larva migrans is an example of:": [
+   "Symbiosis benefits both.",
+   "The larva wanders in the wrong host and never matures.",
+   "Commensalism causes no harm.",
+   "The cycle cannot be completed."
+  ],
+  "An anthropozoonosis is:": [
+   "Not limited to arthropods.",
+   "Human-only disease is an anthroponosis.",
+   "An animal disease humans can catch.",
+   "Not plants."
+  ],
+  "Schistosoma enters the body by:": [
+   "Not by inhalation.",
+   "Mosquitoes carry malaria and filariae.",
+   "Cysts are swallowed in amoebiasis and giardiasis.",
+   "Cercariae pierce the skin in fresh water."
+  ],
+  "Toxoplasma can be transmitted:": [
+   "Not through the skin.",
+   "It crosses the placenta to the fetus.",
+   "Not mainly sexual.",
+   "Mosquitoes do not carry it."
+  ],
+  "The definitive host harbours:": [
+   "Adult or sexual forms live in the definitive host.",
+   "Eggs come from adults.",
+   "It carries the adult stage.",
+   "Larvae live in the intermediate host."
+  ],
+  "Anopheles in malaria is:": [
+   "Plasmodium's sexual stage happens in the mosquito.",
+   "It transmits the parasite onwards.",
+   "It is more than a reservoir.",
+   "Humans carry the asexual stages."
+  ],
+  "Ancylostoma has a:": [
+   "Humans are its normal host.",
+   "No snail is needed.",
+   "Its eggs must mature outside first.",
+   "One host, but eggs mature in the soil."
+  ],
+  "Taenia has an indirect cycle because it needs:": [
+   "It needs two hosts.",
+   "No insect vector.",
+   "Soil alone is not enough.",
+   "The larva develops in pig or cattle."
+  ],
+  "Evening anal pruritus in a child suggests:": [
+   "Female pinworms lay eggs at the anus in the evening.",
+   "Giardiasis causes fatty diarrhoea.",
+   "Malaria causes fever.",
+   "Ascariasis rarely itches."
+  ],
+  "How is pinworm treated?": [
+   "One dose alone misses newly hatched worms.",
+   "Repeat the dose after 2 to 3 weeks to catch new worms.",
+   "Antibiotics do not kill worms.",
+   "Surgery is not needed."
+  ],
+  "Toxoplasma cysts in meat are destroyed by cooking above:": [
+   "Proper cooking kills them.",
+   "Too low.",
+   "More than needed.",
+   "About 65 °C kills the cysts."
+  ]
+ },
+ "parasito-leishmaniasis": {
+  "Leishmania is transmitted by:": [
+   "Tsetse flies carry sleeping sickness.",
+   "Anopheles carry malaria.",
+   "Ticks carry other diseases.",
+   "Sandfly bites."
+  ],
+  "The form of Leishmania found in human macrophages is:": [
+   "Promastigotes live in the sandfly.",
+   "Amastigotes live in macrophages.",
+   "Trypomastigotes are trypanosomes.",
+   "No cyst."
+  ],
+  "The reservoir of L. infantum is:": [
+   "Not only humans.",
+   "Not birds.",
+   "Dogs.",
+   "Rodents carry L. major."
+  ],
+  "The reservoir of L. major is:": [
+   "Rodents.",
+   "Not cattle.",
+   "Dogs carry L. infantum.",
+   "Humans carry L. tropica."
+  ],
+  "Since when has leishmaniasis been notifiable in Morocco?": [
+   "Too early.",
+   "Too late.",
+   "It is notifiable.",
+   "Since 1995."
+  ],
+  "The classic triad of infant visceral leishmaniasis is:": [
+   "Suggests TB.",
+   "Not the triad.",
+   "Fever, pallor and a big spleen.",
+   "Gastroenteritis."
+  ],
+  "Which protein pattern is typical of visceral leishmaniasis?": [
+   "Monoclonal suggests myeloma.",
+   "Suggests cirrhosis.",
+   "They rise, not fall.",
+   "Broad rise in gammaglobulins."
+  ],
+  "The reference sample for VL diagnosis in adults is:": [
+   "Bone marrow shows amastigotes.",
+   "Not stool.",
+   "Not CSF.",
+   "Not urine."
+  ],
+  "The rK39 rapid test detects:": [
+   "PCR finds DNA.",
+   "Not parasites.",
+   "Antibodies against rK39.",
+   "Not parasites."
+  ],
+  "Which species causes urban 'dry' cutaneous leishmaniasis?": [
+   "L. major is rural and wet.",
+   "L. infantum is mainly visceral.",
+   "L. braziliensis is mucocutaneous.",
+   "L. tropica, urban and dry."
+  ],
+  "L. major lesions are typically:": [
+   "That is L. tropica.",
+   "Several, inflamed, heal within 6 months.",
+   "Not typical.",
+   "Mucosal is braziliensis."
+  ],
+  "A characteristic feature of cutaneous leishmaniasis ulcers is:": [
+   "They do not hurt.",
+   "Painless.",
+   "Not typical.",
+   "They are on exposed skin."
+  ],
+  "Mucocutaneous leishmaniasis (espundia) is caused mainly by:": [
+   "L. braziliensis.",
+   "Cutaneous.",
+   "Visceral.",
+   "Visceral."
+  ],
+  "Where is the skin sample taken for diagnosis?": [
+   "At the lesion edge, where parasites live.",
+   "Not blood.",
+   "The centre is necrotic.",
+   "No parasites there."
+  ],
+  "In Morocco, intralesional Glucantime is used for:": [
+   "Many lesions need injections into the muscle.",
+   "Systemic treatment.",
+   "Systemic treatment.",
+   "Few, small lesions."
+  ],
+  "Which is a contraindication to Glucantime?": [
+   "Not a contraindication.",
+   "Not a contraindication.",
+   "Not a contraindication.",
+   "Pregnancy."
+  ],
+  "What must be monitored during antimony treatment?": [
+   "Not needed.",
+   "Not needed.",
+   "Antimony can disturb the heart rhythm.",
+   "Not needed."
+  ],
+  "Liposomal amphotericin B is used in:": [
+   "Not amoebiasis.",
+   "Visceral leishmaniasis.",
+   "Not giardiasis.",
+   "Not pinworm."
+  ]
+ },
+ "parasito-malaria": {
+  "Malaria is transmitted by:": [
+   "Ticks carry other diseases.",
+   "Culex carries other diseases.",
+   "Sandflies carry Leishmania.",
+   "Only female Anopheles bite and transmit."
+  ],
+  "Premunition in malaria is:": [
+   "It is acquired.",
+   "Built by repeated infection, lost without exposure.",
+   "Not a drug.",
+   "Not a vaccine."
+  ],
+  "Most malaria deaths occur:": [
+   "Most deaths are not in Asia.",
+   "Not mainly in Europe.",
+   "Africa, mainly young children.",
+   "Morocco is malaria-free."
+  ],
+  "Morocco was certified malaria-free by WHO in:": [
+   "2010.",
+   "Too early.",
+   "Too late.",
+   "Too early."
+  ],
+  "Which species causes cerebral malaria?": [
+   "Causes kidney disease.",
+   "Relapses but rarely kills.",
+   "Relapses but rarely cerebral.",
+   "P. falciparum causes cerebral malaria."
+  ],
+  "Late relapses months after return are due to:": [
+   "Gametocytes infect mosquitoes.",
+   "Knowlesi does not relapse.",
+   "Dormant liver forms of vivax and ovale wake up.",
+   "Falciparum has no dormant forms."
+  ],
+  "P. malariae causes fever every:": [
+   "48 h is vivax and ovale.",
+   "24 h fits knowlesi.",
+   "Not this.",
+   "Every 72 hours: quartan fever."
+  ],
+  "P. knowlesi is found in:": [
+   "In South-East Asia, from macaques.",
+   "Not here.",
+   "Not here.",
+   "Not here."
+  ],
+  "The incubation of a primary attack is:": [
+   "Too long for a primary attack.",
+   "Too short.",
+   "Usually 7 to 21 days.",
+   "Too long."
+  ],
+  "Which biological sign is a clue to malaria?": [
+   "Not typical.",
+   "Eosinophilia suggests worms.",
+   "Platelets fall, not rise.",
+   "Low platelets are a strong clue."
+  ],
+  "Which is a WHO criterion of severe malaria?": [
+   "Too mild.",
+   "Coma with Glasgow ≤9.",
+   "Not severe.",
+   "Too low; the threshold is higher."
+  ],
+  "Results of a malaria test should be given within:": [
+   "Too slow for a possible emergency.",
+   "Within 2 hours.",
+   "Far too slow.",
+   "Far too slow."
+  ],
+  "Which test identifies the Plasmodium species best?": [
+   "The thin smear shows the species.",
+   "Serology does not.",
+   "The thick drop finds parasites but is poorer for species.",
+   "An RDT alone is limited."
+  ],
+  "Rapid diagnostic tests for malaria:": [
+   "Always confirm with microscopy.",
+   "They detect antigens.",
+   "They do not replace it.",
+   "They do not measure density."
+  ],
+  "Uncomplicated falciparum malaria in Morocco is treated with:": [
+   "Mefloquine is for prevention.",
+   "Too short.",
+   "Falciparum resists chloroquine.",
+   "Artemether-lumefantrine for 3 days."
+  ],
+  "Primaquine is added for P. vivax to:": [
+   "Not its role.",
+   "Not its role.",
+   "Not its role.",
+   "It kills liver hypnozoites, preventing relapse."
+  ],
+  "Severe malaria is treated with:": [
+   "Oral drugs are too slow.",
+   "Not alone.",
+   "Intravenous artesunate.",
+   "Not for blood forms."
+  ],
+  "Is serology useful for acute malaria diagnosis?": [
+   "Not for diagnosis at any age.",
+   "It is used for donors and surveys.",
+   "It does not measure parasites.",
+   "Not first line."
+  ]
+ },
+ "parasito-malassezioses": {
+  "Malassezia yeasts are:": [
+   "They live on skin.",
+   "No capsule.",
+   "They need fat and keratin.",
+   "They are yeasts."
+  ],
+  "Why is pityriasis versicolor rare before puberty?": [
+   "No vaccine.",
+   "Children make little sebum.",
+   "Not congenital.",
+   "Not immunity."
+  ],
+  "Which is a favouring factor for malassezioses?": [
+   "Heat and sweating.",
+   "Cold and dry weather do not favour it.",
+   "Not this.",
+   "Not the main factor."
+  ],
+  "Which hormonal state favours malassezioses?": [
+   "Not this.",
+   "Excess corticosteroids.",
+   "Not this.",
+   "Not this."
+  ],
+  "The 'chip sign' (signe du copeau) refers to:": [
+   "Not this.",
+   "Not this.",
+   "Not this.",
+   "Scratching lifts fine scales."
+  ],
+  "After treatment of pityriasis versicolor, the skin:": [
+   "Not permanent.",
+   "Colour returns.",
+   "Colour returns slowly over months.",
+   "No scarring."
+  ],
+  "Under Wood's lamp, pityriasis versicolor shows:": [
+   "Yellow-green fluorescence.",
+   "Red is erythrasma.",
+   "It does fluoresce.",
+   "Not this."
+  ],
+  "The direct exam of Malassezia shows:": [
+   "That is a mould.",
+   "That is Candida.",
+   "Clustered spores and short hyphae: 'spaghetti and meatballs'.",
+   "That is Cryptococcus."
+  ],
+  "Is culture needed to diagnose pityriasis versicolor?": [
+   "Not blood.",
+   "Not needed in children either.",
+   "Not needed.",
+   "The direct exam is enough."
+  ],
+  "Seborrhoeic dermatitis typically affects:": [
+   "Not palms.",
+   "Oily areas: nose folds, eyebrows, ears.",
+   "Not mucosae.",
+   "Not nails."
+  ],
+  "What should patients be told about pityriasis versicolor?": [
+   "Not contagious; it often comes back.",
+   "No surgery.",
+   "Not contagious.",
+   "Not cancer."
+  ],
+  "A single-application topical treatment option is:": [
+   "Nystatin does not work on skin Malassezia.",
+   "Oral terbinafine does not work here.",
+   "Far too strong.",
+   "Ketoconazole foaming gel, once."
+  ]
+ },
+ "parasito-nematodes": {
+  "Which nematode has eggs embryonated at laying?": [
+   "Hookworm eggs hatch in soil.",
+   "Ascaris eggs mature in soil.",
+   "Pinworm eggs are infective within hours.",
+   "Whipworm eggs mature in soil."
+  ],
+  "Where do female pinworms lay their eggs?": [
+   "Not the lungs.",
+   "They live in the gut but lay outside it.",
+   "Not soil.",
+   "Around the anus at night."
+  ],
+  "Pinworm is diagnosed by:": [
+   "Not serology.",
+   "Not blood.",
+   "Eggs are rarely in stool.",
+   "Tape on the anal margin picks up the eggs."
+  ],
+  "Why repeat albendazole 15-21 days later for pinworm?": [
+   "The second dose kills worms that hatched since.",
+   "It is given once, then repeated.",
+   "Not resistance.",
+   "Pinworm has no lung stage."
+  ],
+  "Where do adult Ascaris live?": [
+   "They can wander there but live in the bowel.",
+   "Not the colon.",
+   "The small intestine.",
+   "Not the caecum."
+  ],
+  "Ascaris eggs are:": [
+   "That is pinworm.",
+   "That is whipworm.",
+   "They mature in soil before they can infect.",
+   "That is flukes."
+  ],
+  "Löffler syndrome in ascariasis is due to:": [
+   "Not drugs.",
+   "Larvae pass through the lungs.",
+   "Adults cause gut symptoms.",
+   "Not eggs."
+  ],
+  "How long until Ascaris adults appear after infection?": [
+   "Too long.",
+   "About 2 to 3 months.",
+   "Too short.",
+   "Too short."
+  ],
+  "Is autoinfestation possible with Ascaris?": [
+   "No: eggs must mature in soil first.",
+   "No.",
+   "No.",
+   "It is not possible."
+  ],
+  "Trichuris eggs are recognised by:": [
+   "A mamillated coat is Ascaris.",
+   "Lemon shape with two plugs.",
+   "A lateral spine is S. mansoni.",
+   "A lid is a fluke egg."
+  ],
+  "Heavy whipworm infection can cause:": [
+   "Not whipworm.",
+   "Löffler is from migrating larvae; whipworm has none.",
+   "That is pinworm.",
+   "Rectal prolapse and anaemia."
+  ],
+  "Which drugs treat Ascaris?": [
+   "For protozoa.",
+   "Albendazole or mebendazole.",
+   "For flukes and tapeworms.",
+   "For malaria."
+  ]
+ },
+ "parasito-pneumocystosis": {
+  "Pneumocystosis is caused by:": [
+   "Not a virus.",
+   "Once thought a protozoan, now known to be a fungus.",
+   "Pneumocystis jirovecii, a fungus.",
+   "Not a bacterium."
+  ],
+  "In HIV, pneumocystosis typically occurs when CD4 fall below:": [
+   "Far too high.",
+   "Below 200 CD4.",
+   "Too low.",
+   "Too high."
+  ],
+  "How is Pneumocystis transmitted?": [
+   "By air.",
+   "Not blood.",
+   "Not faecal-oral.",
+   "Not mosquitoes."
+  ],
+  "Which non-HIV factor predisposes to pneumocystosis?": [
+   "Not this.",
+   "Steroids.",
+   "Not this.",
+   "Not this."
+  ],
+  "Typical symptoms are:": [
+   "Suggests bacterial pneumonia.",
+   "Not typical.",
+   "Suggests asthma.",
+   "Breathlessness, dry cough, fever, low oxygen."
+  ],
+  "Lung auscultation in pneumocystosis is often:": [
+   "Not typical.",
+   "Suggests consolidation.",
+   "Often normal despite low oxygen.",
+   "Not typical."
+  ],
+  "The typical CT finding is:": [
+   "Ground glass on both sides.",
+   "Suggests bacteria.",
+   "Not typical.",
+   "Not typical."
+  ],
+  "Which biological marker is often raised?": [
+   "Not this.",
+   "Not this.",
+   "LDH.",
+   "Not this."
+  ],
+  "How is Pneumocystis demonstrated?": [
+   "Serology is not used.",
+   "Not in stool.",
+   "It does not grow in culture.",
+   "Lavage fluid exam or PCR."
+  ],
+  "First-line treatment is:": [
+   "Not first line.",
+   "Cotrimoxazole for 21 days.",
+   "Fluconazole does not work.",
+   "An antibiotic for bacteria."
+  ],
+  "Corticosteroids are added when PaO₂ is below:": [
+   "Below 70 mmHg.",
+   "They help severe cases.",
+   "Too low.",
+   "Too high."
+  ],
+  "Secondary prophylaxis is given:": [
+   "Not only.",
+   "It is useful.",
+   "Not only.",
+   "After any episode, whatever the CD4."
+  ]
+ },
+ "parasito-toxoplasmosis": {
+  "The definitive host of Toxoplasma gondii is:": [
+   "Sheep are intermediate hosts.",
+   "Humans are intermediate hosts.",
+   "Cats shed oocysts.",
+   "Dogs are not."
+  ],
+  "Humans are, for Toxoplasma:": [
+   "Only cats shed oocysts.",
+   "Humans carry tissue cysts and do not pass it on.",
+   "Humans are infected.",
+   "Not vectors."
+  ],
+  "The form that crosses the placenta is:": [
+   "Cysts stay in tissue.",
+   "Oocysts are in cat faeces.",
+   "Sporozoites are inside oocysts.",
+   "Fast-dividing tachyzoites in the blood cross."
+  ],
+  "Tissue cysts contain:": [
+   "Oocysts are in cat faeces.",
+   "Merozoites are in the cat gut.",
+   "Tachyzoites are the active form.",
+   "Slow-growing bradyzoites."
+  ],
+  "Tissue cysts in meat are destroyed by:": [
+   "Freezing at −20 °C or heating kills them.",
+   "The fridge does not kill them.",
+   "Not reliable.",
+   "Washing does not kill them."
+  ],
+  "Freshly passed cat oocysts are:": [
+   "They infect many animals.",
+   "They must mature first.",
+   "They become infective after sporulating in soil.",
+   "They survive a long time."
+  ],
+  "Transmission to the fetus is most frequent in:": [
+   "It can cross.",
+   "Before conception rarely.",
+   "Early infection crosses less often but causes severe lesions.",
+   "Late pregnancy, when the placenta lets more through."
+  ],
+  "Acquired toxoplasmosis in immunocompetent people is most often:": [
+   "Encephalitis is an AIDS picture.",
+   "Not fatal.",
+   "Most infections cause no symptoms.",
+   "Not the usual form."
+  ],
+  "Which triad suggests severe congenital toxoplasmosis?": [
+   "That is congenital rubella.",
+   "Hydrocephalus, calcifications and chorioretinitis.",
+   "Not specific.",
+   "Not toxoplasmosis."
+  ],
+  "IgG+ IgM− in a pregnant woman means:": [
+   "Seroconversion needs IgM.",
+   "Past infection: protected.",
+   "She is immune.",
+   "Recent infection has IgM."
+  ],
+  "IgG− IgM− in a pregnant woman requires:": [
+   "Not immune: monthly tests and hygiene advice.",
+   "Not needed.",
+   "She needs follow-up.",
+   "No infection to treat."
+  ],
+  "An IgG avidity index above 0.5 means:": [
+   "High avidity: infection over 4 months old.",
+   "Low avidity means recent.",
+   "Avidity does not show this.",
+   "Avidity needs IgG."
+  ],
+  "Antenatal diagnosis of fetal infection uses:": [
+   "IgE is not used.",
+   "PCR on amniotic fluid.",
+   "Not culture.",
+   "Not CD4."
+  ],
+  "A newborn is infected congenitally if it has:": [
+   "Normal imaging does not rule it out.",
+   "Not this.",
+   "Maternal IgG crosses anyway.",
+   "The baby makes its own IgM."
+  ],
+  "Maternal seroconversion with negative antenatal diagnosis is treated with:": [
+   "Spiramycin, to protect the placenta.",
+   "Used when the fetus is infected.",
+   "She is treated.",
+   "Not the standard."
+  ],
+  "Primary toxoplasmosis prophylaxis in AIDS starts when CD4 fall below:": [
+   "Too high.",
+   "Too low.",
+   "Below 100 CD4.",
+   "Too high."
+  ],
+  "The typical presentation in AIDS is:": [
+   "Not typical.",
+   "Brain abscesses: focal encephalitis.",
+   "Not typical.",
+   "Not typical."
+  ]
+ },
  "pathanat-adaptation": {
   "Cardiac muscle responds to chronic pressure overload (e.g. aortic stenosis) mainly by:": [
    "Adult cardiac myocytes cannot divide, so they cannot add cells.",

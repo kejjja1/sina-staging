@@ -615,7 +615,14 @@ SINA.lectures["physics1-units"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-units/08.jpg",
+     "lec": "Quantities, units and measurement uncertainties",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Which dimensional formula corresponds to a force?",
@@ -960,7 +967,14 @@ SINA.lectures["physics1-units"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-units/08.jpg",
+     "lec": "Quantities, units and measurement uncertainties",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "A concentration C = n / V is calculated from n = 0.20 ± 0.01 mol and V = 2.0 ± 0.04 L. What is the absolute uncertainty of C?",
@@ -1246,7 +1260,14 @@ SINA.lectures["physics1-units"] = {
     "prefix-factor-swap",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-units/15.jpg",
+     "lec": "Quantities, units and measurement uncertainties",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "100 mL of water at 25 °C is mixed with 200 mL of water at 25 °C. What does the mixture have?",
@@ -1317,7 +1338,14 @@ SINA.lectures["physics1-units"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-units/08.jpg",
+     "lec": "Quantities, units and measurement uncertainties",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "The concentration of a solute is 0.5 mol·L⁻¹ on one side of a membrane and 0.1 mol·L⁻¹ on the other, across a thickness of 2 mm. What is the size of the concentration gradient?",
@@ -1478,7 +1506,14 @@ SINA.lectures["physics1-units"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-units/08.jpg",
+     "lec": "Quantities, units and measurement uncertainties",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Which measurement is NOT affected by measurement imprecision, according to the lecture?",
@@ -2128,7 +2163,14 @@ SINA.lectures["physics1-states"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-states/09.jpg",
+     "lec": "Physical states of matter",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "A major function of water evaporation from the body (via perspiration and breathing) is its role in:",
@@ -2667,7 +2709,14 @@ SINA.lectures["physics1-states"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-states/20.jpg",
+     "lec": "Physical states of matter",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Which states of matter have a determinate volume?",
@@ -2839,7 +2888,14 @@ SINA.lectures["physics1-states"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-states/07.jpg",
+     "lec": "Physical states of matter",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "A plasma-like aqueous solution has an osmolality of 0.5 mol/kg. Taking K = 1.86 for water, by how much does its freezing point fall below that of the pure solvent?",
@@ -3761,7 +3817,14 @@ SINA.lectures["physics1-water"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-water/04.jpg",
+     "lec": "Biophysics of water and solutions",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "When measuring the volume of a fluid compartment in the body using the dilution principle, a good tracer must possess which property?",
@@ -4008,7 +4071,14 @@ SINA.lectures["physics1-water"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-water/04.jpg",
+     "lec": "Biophysics of water and solutions",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Ice floats on liquid water because the density of ice is:",
@@ -4264,7 +4334,14 @@ SINA.lectures["physics1-water"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-water/04.jpg",
+     "lec": "Biophysics of water and solutions",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "A biological solution contains 100 mmol/L of Na⁺, 100 mmol/L of Cl⁻ and 50 mmol/L of glucose. What is its osmolarity?",
@@ -4498,7 +4575,14 @@ SINA.lectures["physics1-water"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-water/04.jpg",
+     "lec": "Biophysics of water and solutions",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Which statements about a supersaturated solution are correct?",
@@ -4718,7 +4802,14 @@ SINA.lectures["physics1-water"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-water/04.jpg",
+     "lec": "Biophysics of water and solutions",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "What effect does electrolytic dissociation of a salt such as NaCl have on water?",
@@ -4747,7 +4838,14 @@ SINA.lectures["physics1-water"] = {
     "dissociation-neutral",
     "conductivity-direction"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-water/31.jpg",
+     "lec": "Biophysics of water and solutions",
+     "n": 31
+    }
+   ]
   }
  ],
  "cards": [
@@ -5379,7 +5477,14 @@ SINA.lectures["physics1-gases"] = {
     "hydrostatic-calc",
     "hydrostatic-calc"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-gases/07.jpg",
+     "lec": "Biophysics of the gaseous state",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "A blood vessel has an inside pressure of 8 mmHg and an outside pressure of 12 mmHg. What is its transmural pressure and the consequence?",
@@ -5517,7 +5622,14 @@ SINA.lectures["physics1-gases"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-gases/11.jpg",
+     "lec": "Biophysics of the gaseous state",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "A gas of 3 L at 27 °C is heated at constant pressure to 177 °C. Taking 0 °C as 273 K, what is its new volume?",
@@ -5987,7 +6099,14 @@ SINA.lectures["physics1-gases"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-gases/14.jpg",
+     "lec": "Biophysics of the gaseous state",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "If the temperature of a liquid increases, the solubility coefficient of a gas in it:",
@@ -6987,6 +7106,13 @@ SINA.lectures["physics1-energetics"] = {
     "work-fluid-formula",
     null,
     "unit-conversion"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-energetics/11.jpg",
+     "lec": "Energetics: work, potentials and chemical potential",
+     "n": 11
+    }
    ]
   },
   {
@@ -7650,7 +7776,14 @@ SINA.lectures["physics1-energetics"] = {
     "gravitational potential"
    ],
    "level": "recall",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physics1-energetics/15.jpg",
+     "lec": "Energetics: work, potentials and chemical potential",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "The arrow points to which quantity?",
@@ -7742,7 +7875,14 @@ SINA.lectures["physics1-energetics"] = {
     "fundamental property of potentials"
    ],
    "level": "recall",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physics1-energetics/14.jpg",
+     "lec": "Energetics: work, potentials and chemical potential",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "The arrow marks which relation?",
@@ -8117,7 +8257,14 @@ SINA.lectures["physics1-viscosity"] = {
     null,
     "newton-vs-units"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/08.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Which law is at the arrow?",
@@ -8147,7 +8294,14 @@ SINA.lectures["physics1-viscosity"] = {
     "newton-vs-einstein",
     "newton-vs-einstein"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/15.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "The arrow in the figure marks which fluid?",
@@ -8244,7 +8398,14 @@ SINA.lectures["physics1-viscosity"] = {
     "newton-formula",
     "newton-formula"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/07.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Two layers of area 0.5 m² are 0.01 m apart and differ in velocity by 0.1 m/s. If η = 2 × 10⁻³ Pa·s, the friction force is:",
@@ -8273,7 +8434,14 @@ SINA.lectures["physics1-viscosity"] = {
     "newton-calculation",
     "newton-calculation"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/07.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "If the distance dx between two layers is doubled, with S, dv and η unchanged, the friction force:",
@@ -8331,7 +8499,14 @@ SINA.lectures["physics1-viscosity"] = {
     "unit-dimensions",
     "unit-dimensions"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/08.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "The pascal-second replaced which earlier SI name for the unit of viscosity?",
@@ -8360,7 +8535,14 @@ SINA.lectures["physics1-viscosity"] = {
     null,
     "unit-names"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/08.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Honey has a viscosity of about 10 Pa·s at 20 °C. In poise this is about:",
@@ -8389,7 +8571,14 @@ SINA.lectures["physics1-viscosity"] = {
     "unit-conversion",
     "unit-conversion"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/08.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Honey has η ≈ 10 Pa·s and water η ≈ 10⁻³ Pa·s at 20 °C. Honey is about how many times more viscous?",
@@ -8513,7 +8702,14 @@ SINA.lectures["physics1-viscosity"] = {
     null,
     "macromolecule-vs-suspension"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/19.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "A suspension of spheres with k = 2.6 has relative volume φ = 0.50 in a solvent of viscosity 2 × 10⁻³ Pa·s. Its viscosity by Einstein's law is:",
@@ -8542,7 +8738,14 @@ SINA.lectures["physics1-viscosity"] = {
     "einstein-calculation",
     "einstein-calculation"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/15.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "In Einstein's law, the shape coefficient k increases with the particle's:",
@@ -8571,7 +8774,14 @@ SINA.lectures["physics1-viscosity"] = {
     "einstein-k",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/15.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Which of these raise blood viscosity? Choose all that apply.",
@@ -8637,7 +8847,14 @@ SINA.lectures["physics1-viscosity"] = {
     null,
     "temperature-viscosity"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/18.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "In η_plasma = η_water·(1 + kφ), the relative volume φ is that of the:",
@@ -8724,7 +8941,14 @@ SINA.lectures["physics1-viscosity"] = {
     "non-newtonian-blood",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/21.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "Why does honey flow more slowly than water under the same pressure and temperature?",
@@ -10273,7 +10497,14 @@ SINA.lectures["physics1-migration"] = {
     "diffusion"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physics1-migration/03.jpg",
+     "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
+     "n": 3
+    }
+   ]
   }
  ],
  "cards": [
@@ -10607,7 +10838,14 @@ SINA.lectures["physics1-diffusion"] = {
     "diffusion-vs-migration",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-diffusion/08.jpg",
+     "lec": "Membranes and simple elementary phenomena",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Identify the box the arrow points to.",
@@ -10881,7 +11119,14 @@ SINA.lectures["physics1-diffusion"] = {
     null,
     "membrane-types"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-diffusion/05.jpg",
+     "lec": "Membranes and simple elementary phenomena",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "A membrane lets water through and holds back every dissolved substance, ions included. It is a:",
@@ -10910,7 +11155,14 @@ SINA.lectures["physics1-diffusion"] = {
     "membrane-types",
     "membrane-types"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-diffusion/05.jpg",
+     "lec": "Membranes and simple elementary phenomena",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Which of these transfers across a cell membrane are passive? Choose all that apply.",
@@ -10944,7 +11196,14 @@ SINA.lectures["physics1-diffusion"] = {
     "passive-vs-active",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-diffusion/06.jpg",
+     "lec": "Membranes and simple elementary phenomena",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Two compartments hold the same solution. With K·S = 2 in arbitrary units, the hydrostatic pressures are P1 = 30 mmHg and P2 = 10 mmHg. The convective flow from 1 to 2 is:",
@@ -11060,7 +11319,14 @@ SINA.lectures["physics1-diffusion"] = {
     "charge-separation",
     "charge-separation"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-diffusion/15.jpg",
+     "lec": "Membranes and simple elementary phenomena",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "In the one-permeant-ion membrane, why does net H⁺ flow stop?",
@@ -11540,7 +11806,16 @@ SINA.lectures["physics1-diffusion"] = {
    "type": "cloze",
    "k": 1,
    "front": "Nernst, one permeant ion: V₁ − V₂ = (RT/zF)·ln({{c1::C₂/C₁}})",
-   "extra": [["Opposite difference", "V₂ − V₁ = (RT/zF)·ln(C₁/C₂): flip the difference, ==flip the ratio=="], ["Sign check", "cation with C₁ > C₂: ln(C₂/C₁) < 0, so side 1 ends up negative"]],
+   "extra": [
+    [
+     "Opposite difference",
+     "V₂ − V₁ = (RT/zF)·ln(C₁/C₂): flip the difference, ==flip the ratio=="
+    ],
+    [
+     "Sign check",
+     "cation with C₁ > C₂: ln(C₂/C₁) < 0, so side 1 ends up negative"
+    ]
+   ],
    "img": "files/slides/physics1-diffusion/18.jpg"
   },
   {
@@ -11907,7 +12182,14 @@ SINA.lectures["physics1-osmosis"] = {
     "vanthoff-vs-structure",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-osmosis/08.jpg",
+     "lec": "Osmotic phenomena and oncotic pressure",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Which concept does the arrow indicate?",
@@ -11937,7 +12219,14 @@ SINA.lectures["physics1-osmosis"] = {
     "oncotic-vs-structure",
     "vanthoff-vs-oncotic"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-osmosis/16.jpg",
+     "lec": "Osmotic phenomena and oncotic pressure",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Compartment 1 holds an aqueous solution of osmolarity C and compartment 2 holds pure water, separated by a semipermeable membrane. The solvent flows toward compartment 1 because its chemical potential is:",
@@ -11966,7 +12255,14 @@ SINA.lectures["physics1-osmosis"] = {
     "chemical-potential-direction",
     "chemical-potential-direction"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-osmosis/05.jpg",
+     "lec": "Osmotic phenomena and oncotic pressure",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Compartments of 300 mmol/L and 600 mmol/L of impermeant solute are separated by a semipermeable membrane. The net movement is of:",
@@ -12053,7 +12349,14 @@ SINA.lectures["physics1-osmosis"] = {
     null,
     "vanthoff-calculation"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-osmosis/08.jpg",
+     "lec": "Osmotic phenomena and oncotic pressure",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "The osmolarity of an impermeant solute is doubled at constant temperature. According to Van't Hoff's law, the osmotic pressure:",
@@ -12082,7 +12385,14 @@ SINA.lectures["physics1-osmosis"] = {
     "vanthoff-calculation",
     "vanthoff-calculation"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-osmosis/08.jpg",
+     "lec": "Osmotic phenomena and oncotic pressure",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "A solution contains 0.1 mol/L of impermeant solute and 0.2 mol/L of a solute that crosses the membrane freely. The C to use in Van't Hoff's law is:",
@@ -12231,7 +12541,14 @@ SINA.lectures["physics1-osmosis"] = {
     null,
     "oncotic-direction"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-osmosis/16.jpg",
+     "lec": "Osmotic phenomena and oncotic pressure",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Which alternative name is used for the oncotic pressure?",
@@ -12260,7 +12577,14 @@ SINA.lectures["physics1-osmosis"] = {
     "oncotic-vs-donnan",
     "vanthoff-vs-oncotic"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-osmosis/16.jpg",
+     "lec": "Osmotic phenomena and oncotic pressure",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "The kidney makes urine of 600 mmol/L from plasma of 300 mmol/L. For n = 0.600 mol of solute at 310 K and R = 8.31 J/mol/K, the work ΔE = nRT·ln(C2/C1) is about:",
@@ -12962,7 +13286,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     "capillary-ends",
     "capillary-ends"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/12.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Name the part of the capillary exchange the arrow shows.",
@@ -12992,7 +13323,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     "capillary-ends",
     "capillary-ends"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/13.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "The arrow in the figure indicates which compartment?",
@@ -13081,7 +13419,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     "body-water-volumes",
     "body-water-volumes"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/04.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Compared with an adult, total body water as a share of body weight is, in an infant:",
@@ -13110,7 +13455,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     "body-water-age",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/04.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Between two compartments separated by a dialysis-like membrane, P1 = 30, P2 = 10, π1 = 5 and π2 = 20 mmHg, with K·S = 1. The flow from 1 to 2 is:",
@@ -13234,7 +13586,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     "starling-calculation",
     "starling-calculation"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/09.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "During digestion the lumen pressure reaches 100 mmHg, with P2 = 20, π1 = 0 and π2 = 28 mmHg. Φ1→2 divided by K·S is:",
@@ -13263,7 +13622,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     "starling-calculation",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/10.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "The lumen has P1 = 2 and π1 = 0 mmHg, and plasma has π2 = 28 mmHg. Absorption stops when the capillary pressure P2 exceeds:",
@@ -13321,7 +13687,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     null,
     "congestion-mechanism"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/11.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "In a capillary with venous P = 20, interstitial P = 6 and π = 6 mmHg, plasma oncotic pressure falls to 20 mmHg. Φ at the venous end, divided by K·S, becomes:",
@@ -13412,7 +13785,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     "edema-causes",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/15.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Which of these favour oedema? Choose all that apply.",
@@ -15266,7 +15646,14 @@ SINA.lectures["physics1-circulation"] = {
     "Bernoulli's theorem"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physics1-circulation/13.jpg",
+     "lec": "Biophysics of the blood circulation",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "The arrow marks which quantity?",
@@ -16926,7 +17313,14 @@ SINA.lectures["physics1-respiration"] = {
     "partial pressures - atmosphere"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physics1-respiration/09.jpg",
+     "lec": "Biophysics of respiration and gas transport",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "The arrow points to which part of the gas path?",
@@ -16949,7 +17343,14 @@ SINA.lectures["physics1-respiration"] = {
     "partial pressures - alveolus"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physics1-respiration/09.jpg",
+     "lec": "Biophysics of respiration and gas transport",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Which site does the arrow indicate on the diagram?",

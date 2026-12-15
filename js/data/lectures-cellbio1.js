@@ -1751,7 +1751,14 @@ SINA.lectures["cellbio1-methods"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-methods/07.jpg",
+     "lec": "Cell study methods: microscopy, histology and cell culture",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Name the instrument the arrow points to.",
@@ -1901,7 +1908,14 @@ SINA.lectures["cellbio1-methods"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-methods/28.jpg",
+     "lec": "Cell study methods: microscopy, histology and cell culture",
+     "n": 28
+    }
+   ]
   }
  ],
  "cards": [
@@ -3359,7 +3373,14 @@ SINA.lectures["cellbio1-membrane"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-membrane/04.jpg",
+     "lec": "The plasma membrane: structure, exchanges and signalling",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Cholesterol in the plasma membrane:",
@@ -3928,7 +3949,14 @@ SINA.lectures["cellbio1-membrane"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-membrane/24.jpg",
+     "lec": "The plasma membrane: structure, exchanges and signalling",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "Which label belongs at the arrow?",
@@ -3958,7 +3986,14 @@ SINA.lectures["cellbio1-membrane"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-membrane/25.jpg",
+     "lec": "The plasma membrane: structure, exchanges and signalling",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "During a heart attack, cells cut off from blood quickly run out of ATP. Which exchanges are directly stopped by the lack of ATP?",
@@ -5736,7 +5771,14 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
     null,
     "diagram-filament-mixup"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-cytoskeleton/08.jpg",
+     "lec": "The cytosol and the cytoskeleton",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Name the filament shown in the box the arrow points to.",
@@ -7803,7 +7845,14 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
     "cycle-diagram-phase-vs-checkpoint",
     "cycle-diagram-phase-vs-checkpoint"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-cycle-nucleus/05.jpg",
+     "lec": "The cell cycle and the nucleus",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Name the checkpoint the arrow points to.",
@@ -7833,7 +7882,14 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
     null,
     "cycle-diagram-phase-vs-checkpoint"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-cycle-nucleus/05.jpg",
+     "lec": "The cell cycle and the nucleus",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "The box at the arrow shows which checkpoint?",

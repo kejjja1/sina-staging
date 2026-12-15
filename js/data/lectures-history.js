@@ -1020,7 +1020,14 @@ SINA.lectures["history-physiology"] = {
     "John Mayow"
    ],
    "answer": 0,
-   "why": "The arrow points to: William Harvey. Showed blood circulates and the heart is a pump: the start of experimental physiology."
+   "why": "The arrow points to: William Harvey. Showed blood circulates and the heart is a pump: the start of experimental physiology.",
+   "slides": [
+    {
+     "src": "files/slides/history-physiology/18.jpg",
+     "lec": "History of physiology",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2307,7 +2314,14 @@ SINA.lectures["history-pathology"] = {
     "Pathology moves to the morgue"
    ],
    "answer": 1,
-   "why": "The arrow points to: Supernatural causes. Illness as punishment or test from higher powers; treatment by restoring faith."
+   "why": "The arrow points to: Supernatural causes. Illness as punishment or test from higher powers; treatment by restoring faith.",
+   "slides": [
+    {
+     "src": "files/slides/history-pathology/14.jpg",
+     "lec": "History of pathology",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2319,7 +2333,14 @@ SINA.lectures["history-pathology"] = {
     "Five functions of pathology"
    ],
    "answer": 2,
-   "why": "The arrow points to: Pathology at the bedside. Greco-Roman humoral imbalance, Hippocratic observation, nosology of symptoms."
+   "why": "The arrow points to: Pathology at the bedside. Greco-Roman humoral imbalance, Hippocratic observation, nosology of symptoms.",
+   "slides": [
+    {
+     "src": "files/slides/history-pathology/16.jpg",
+     "lec": "History of pathology",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2355,7 +2376,14 @@ SINA.lectures["history-pathology"] = {
     "Pathology at the bedside"
    ],
    "answer": 2,
-   "why": "The arrow points to: Current model. Physiological and ontological causes blended by epigenetics."
+   "why": "The arrow points to: Current model. Physiological and ontological causes blended by epigenetics.",
+   "slides": [
+    {
+     "src": "files/slides/history-pathology/34.jpg",
+     "lec": "History of pathology",
+     "n": 34
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2379,7 +2407,14 @@ SINA.lectures["history-pathology"] = {
     "Heredity strikes back"
    ],
    "answer": 0,
-   "why": "The arrow points to: Illness. The patient's individual suffering, constant in time and space."
+   "why": "The arrow points to: Illness. The patient's individual suffering, constant in time and space.",
+   "slides": [
+    {
+     "src": "files/slides/history-pathology/11.jpg",
+     "lec": "History of pathology",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2391,7 +2426,14 @@ SINA.lectures["history-pathology"] = {
     "Heredity strikes back"
    ],
    "answer": 0,
-   "why": "The arrow points to: Disease. The changing medical idea about illness, involving patient, observer and illness."
+   "why": "The arrow points to: Disease. The changing medical idea about illness, involving patient, observer and illness.",
+   "slides": [
+    {
+     "src": "files/slides/history-pathology/11.jpg",
+     "lec": "History of pathology",
+     "n": 11
+    }
+   ]
   }
  ],
  "cards": [
@@ -3496,7 +3538,14 @@ SINA.lectures["history-pharmacology"] = {
     "Evidence-based medicine"
    ],
    "answer": 0,
-   "why": "The arrow points to: Galenical pharmacology. Balance of humours, about 300 medications, mithridate and theriac."
+   "why": "The arrow points to: Galenical pharmacology. Balance of humours, about 300 medications, mithridate and theriac.",
+   "slides": [
+    {
+     "src": "files/slides/history-pharmacology/19.jpg",
+     "lec": "History of pharmacology",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -3544,7 +3593,14 @@ SINA.lectures["history-pharmacology"] = {
     "Apothecaries"
    ],
    "answer": 1,
-   "why": "The arrow points to: Insulin. Banting, Best, Macleod and Collip; children woke from coma; patent sold for one dollar."
+   "why": "The arrow points to: Insulin. Banting, Best, Macleod and Collip; children woke from coma; patent sold for one dollar.",
+   "slides": [
+    {
+     "src": "files/slides/history-pharmacology/31.jpg",
+     "lec": "History of pharmacology",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -4741,7 +4797,14 @@ SINA.lectures["history-epidemics"] = {
     "Syphilis"
    ],
    "answer": 3,
-   "why": "The arrow points to: Syphilis. The 'French disease' of the 1490s; sexually transmitted; penicillin."
+   "why": "The arrow points to: Syphilis. The 'French disease' of the 1490s; sexually transmitted; penicillin.",
+   "slides": [
+    {
+     "src": "files/slides/history-epidemics/09.jpg",
+     "lec": "Epidemics in history",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -4753,7 +4816,14 @@ SINA.lectures["history-epidemics"] = {
     "Smallpox"
    ],
    "answer": 3,
-   "why": "The arrow points to: Smallpox. Jenner's cowpox experiment 1798; eradicated 9 December 1979."
+   "why": "The arrow points to: Smallpox. Jenner's cowpox experiment 1798; eradicated 9 December 1979.",
+   "slides": [
+    {
+     "src": "files/slides/history-epidemics/15.jpg",
+     "lec": "Epidemics in history",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -4801,7 +4871,14 @@ SINA.lectures["history-epidemics"] = {
     "COVID-19"
    ],
    "answer": 0,
-   "why": "The arrow points to: AIDS. USA 1981, first called GRID; innocent/guilty victims; antiretrovirals."
+   "why": "The arrow points to: AIDS. USA 1981, first called GRID; innocent/guilty victims; antiretrovirals.",
+   "slides": [
+    {
+     "src": "files/slides/history-epidemics/19.jpg",
+     "lec": "Epidemics in history",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -4825,7 +4902,14 @@ SINA.lectures["history-epidemics"] = {
     "Moroccan oil tragedy"
    ],
    "answer": 3,
-   "why": "The arrow points to: Moroccan oil tragedy. 1959 epidemic of four-limb paralysis, Meknes then the Rif."
+   "why": "The arrow points to: Moroccan oil tragedy. 1959 epidemic of four-limb paralysis, Meknes then the Rif.",
+   "slides": [
+    {
+     "src": "files/slides/history-epidemics/22.jpg",
+     "lec": "Epidemics in history",
+     "n": 22
+    }
+   ]
   }
  ],
  "cards": [
@@ -5737,7 +5821,14 @@ SINA.lectures["history-technology"] = {
     "The microscope"
    ],
    "answer": 3,
-   "why": "The arrow points to: The microscope. Van Leeuwenhoek 1670: microscopic pathology begins."
+   "why": "The arrow points to: The microscope. Van Leeuwenhoek 1670: microscopic pathology begins.",
+   "slides": [
+    {
+     "src": "files/slides/history-technology/06.jpg",
+     "lec": "History of medical technology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -5761,7 +5852,14 @@ SINA.lectures["history-technology"] = {
     "X-rays"
    ],
    "answer": 0,
-   "why": "The arrow points to: Photography. 1820s: used in teaching pathology and studying movement."
+   "why": "The arrow points to: Photography. 1820s: used in teaching pathology and studying movement.",
+   "slides": [
+    {
+     "src": "files/slides/history-technology/09.jpg",
+     "lec": "History of medical technology",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -5785,7 +5883,14 @@ SINA.lectures["history-technology"] = {
     "The microscope"
    ],
    "answer": 2,
-   "why": "The arrow points to: Neuron theory. Ramón y Cajal described synapses; Nobel 1906."
+   "why": "The arrow points to: Neuron theory. Ramón y Cajal described synapses; Nobel 1906.",
+   "slides": [
+    {
+     "src": "files/slides/history-technology/06.jpg",
+     "lec": "History of medical technology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6897,7 +7002,14 @@ SINA.lectures["history-surgery"] = {
     "Edwin Smith Papyrus"
    ],
    "answer": 3,
-   "why": "The arrow points to: Edwin Smith Papyrus. Egyptian surgical treatise, 48 case reports, interpreted 1930."
+   "why": "The arrow points to: Edwin Smith Papyrus. Egyptian surgical treatise, 48 case reports, interpreted 1930.",
+   "slides": [
+    {
+     "src": "files/slides/history-surgery/11.jpg",
+     "lec": "History of surgery",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6909,7 +7021,14 @@ SINA.lectures["history-surgery"] = {
     "Babylonian code"
    ],
    "answer": 3,
-   "why": "The arrow points to: Babylonian code. Malpractice law: hands cut off for harming a free man."
+   "why": "The arrow points to: Babylonian code. Malpractice law: hands cut off for harming a free man.",
+   "slides": [
+    {
+     "src": "files/slides/history-surgery/10.jpg",
+     "lec": "History of surgery",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6921,7 +7040,14 @@ SINA.lectures["history-surgery"] = {
     "Edwin Smith Papyrus"
    ],
    "answer": 2,
-   "why": "The arrow points to: Al-Zahrawi (Abulcasis). Dominated medieval surgery: bloodletting, cautery, instruments."
+   "why": "The arrow points to: Al-Zahrawi (Abulcasis). Dominated medieval surgery: bloodletting, cautery, instruments.",
+   "slides": [
+    {
+     "src": "files/slides/history-surgery/13.jpg",
+     "lec": "History of surgery",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6933,7 +7059,14 @@ SINA.lectures["history-surgery"] = {
     "Al-Zahrawi"
    ],
    "answer": 1,
-   "why": "The arrow points to: Ambroise Paré. 1510–1590, father of surgery: 'I bandage them but God heals them'."
+   "why": "The arrow points to: Ambroise Paré. 1510–1590, father of surgery: 'I bandage them but God heals them'.",
+   "slides": [
+    {
+     "src": "files/slides/history-surgery/14.jpg",
+     "lec": "History of surgery",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6957,7 +7090,14 @@ SINA.lectures["history-surgery"] = {
     "Anaesthesia"
    ],
    "answer": 2,
-   "why": "The arrow points to: Antisepsis and asepsis. Semmelweis 1847, Lister 1867, rubber gloves 1878."
+   "why": "The arrow points to: Antisepsis and asepsis. Semmelweis 1847, Lister 1867, rubber gloves 1878.",
+   "slides": [
+    {
+     "src": "files/slides/history-surgery/22.jpg",
+     "lec": "History of surgery",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -8131,7 +8271,14 @@ SINA.lectures["history-medical-art"] = {
     "Non-violent communication"
    ],
    "answer": 3,
-   "why": "The arrow points to: Non-violent communication. Observation → feeling → need → request."
+   "why": "The arrow points to: Non-violent communication. Observation → feeling → need → request.",
+   "slides": [
+    {
+     "src": "files/slides/history-medical-art/64.jpg",
+     "lec": "The art of medicine: emotions, self-care and understanding others",
+     "n": 64
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -9255,7 +9402,14 @@ SINA.lectures["history-booklet"] = {
     "Ancient Egypt"
    ],
    "answer": 3,
-   "why": "The arrow points to: Ancient Egypt. Embalming gave practical knowledge of the organs, but for religious and funerary purposes, not anatomical science."
+   "why": "The arrow points to: Ancient Egypt. Embalming gave practical knowledge of the organs, but for religious and funerary purposes, not anatomical science.",
+   "slides": [
+    {
+     "src": "files/slides/history-booklet/08.jpg",
+     "lec": "History of medicine booklet: why study it, anatomy and physiology",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -9267,7 +9421,14 @@ SINA.lectures["history-booklet"] = {
     "René Descartes"
    ],
    "answer": 0,
-   "why": "The arrow points to: Ancient Greece. Surface anatomy in sculpture, little human dissection; the Hippocratic theory of the four humours."
+   "why": "The arrow points to: Ancient Greece. Surface anatomy in sculpture, little human dissection; the Hippocratic theory of the four humours.",
+   "slides": [
+    {
+     "src": "files/slides/history-booklet/08.jpg",
+     "lec": "History of medicine booklet: why study it, anatomy and physiology",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -9291,7 +9452,14 @@ SINA.lectures["history-booklet"] = {
     "Luigi Galvani"
    ],
    "answer": 0,
-   "why": "The arrow points to: Ibn al-Nafis. 13th-century Syrian physician who correctly described pulmonary circulation."
+   "why": "The arrow points to: Ibn al-Nafis. 13th-century Syrian physician who correctly described pulmonary circulation.",
+   "slides": [
+    {
+     "src": "files/slides/history-booklet/18.jpg",
+     "lec": "History of medicine booklet: why study it, anatomy and physiology",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -9303,7 +9471,14 @@ SINA.lectures["history-booklet"] = {
     "Ancient Greece"
    ],
    "answer": 2,
-   "why": "The arrow points to: Andreas Vesalius. De humani corporis fabrica (1543) revolutionised anatomical teaching."
+   "why": "The arrow points to: Andreas Vesalius. De humani corporis fabrica (1543) revolutionised anatomical teaching.",
+   "slides": [
+    {
+     "src": "files/slides/history-booklet/10.jpg",
+     "lec": "History of medicine booklet: why study it, anatomy and physiology",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -9315,7 +9490,14 @@ SINA.lectures["history-booklet"] = {
     "René Descartes"
    ],
    "answer": 1,
-   "why": "The arrow points to: William Harvey. Showed by experiment and calculation that blood circulates; the heart is a pump."
+   "why": "The arrow points to: William Harvey. Showed by experiment and calculation that blood circulates; the heart is a pump.",
+   "slides": [
+    {
+     "src": "files/slides/history-booklet/19.jpg",
+     "lec": "History of medicine booklet: why study it, anatomy and physiology",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -9327,7 +9509,14 @@ SINA.lectures["history-booklet"] = {
     "Luigi Galvani"
    ],
    "answer": 1,
-   "why": "The arrow points to: René Descartes. Mechanism and mind-body dualism; the soul meets the body at the pineal gland."
+   "why": "The arrow points to: René Descartes. Mechanism and mind-body dualism; the soul meets the body at the pineal gland.",
+   "slides": [
+    {
+     "src": "files/slides/history-booklet/19.jpg",
+     "lec": "History of medicine booklet: why study it, anatomy and physiology",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -9339,7 +9528,14 @@ SINA.lectures["history-booklet"] = {
     "William Harvey"
    ],
    "answer": 2,
-   "why": "The arrow points to: Luigi Galvani. Electrical stimulation contracts frog muscle: the start of bioelectricity."
+   "why": "The arrow points to: Luigi Galvani. Electrical stimulation contracts frog muscle: the start of bioelectricity.",
+   "slides": [
+    {
+     "src": "files/slides/history-booklet/20.jpg",
+     "lec": "History of medicine booklet: why study it, anatomy and physiology",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -9351,7 +9547,14 @@ SINA.lectures["history-booklet"] = {
     "René Descartes"
    ],
    "answer": 2,
-   "why": "The arrow points to: Bell-Magendie law. Sensory roots carry information to the cord; motor roots carry commands to muscles."
+   "why": "The arrow points to: Bell-Magendie law. Sensory roots carry information to the cord; motor roots carry commands to muscles.",
+   "slides": [
+    {
+     "src": "files/slides/history-booklet/21.jpg",
+     "lec": "History of medicine booklet: why study it, anatomy and physiology",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -9363,7 +9566,14 @@ SINA.lectures["history-booklet"] = {
     "Andreas Vesalius"
    ],
    "answer": 1,
-   "why": "The arrow points to: Claude Bernard. Founder of experimental physiology; the internal environment, basis of homeostasis."
+   "why": "The arrow points to: Claude Bernard. Founder of experimental physiology; the internal environment, basis of homeostasis.",
+   "slides": [
+    {
+     "src": "files/slides/history-booklet/22.jpg",
+     "lec": "History of medicine booklet: why study it, anatomy and physiology",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -9375,7 +9585,14 @@ SINA.lectures["history-booklet"] = {
     "Bell-Magendie law"
    ],
    "answer": 1,
-   "why": "The arrow points to: Nuremberg Code. 1947: voluntary consent becomes essential in human experimentation."
+   "why": "The arrow points to: Nuremberg Code. 1947: voluntary consent becomes essential in human experimentation.",
+   "slides": [
+    {
+     "src": "files/slides/history-booklet/23.jpg",
+     "lec": "History of medicine booklet: why study it, anatomy and physiology",
+     "n": 23
+    }
+   ]
   }
  ],
  "cards": [

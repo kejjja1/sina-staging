@@ -509,7 +509,14 @@ SINA.lectures["immuno1-lymphoid"] = {
     "Lymph nodes"
    ],
    "answer": 0,
-   "why": "The arrow points to: Spleen. Filters blood; protects the vascular compartment; IgG and IgM responses."
+   "why": "The arrow points to: Spleen. Filters blood; protects the vascular compartment; IgG and IgM responses.",
+   "slides": [
+    {
+     "src": "files/slides/immuno1-lymphoid/30.jpg",
+     "lec": "Lymphoid organs and lymphocyte selection",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -1133,7 +1140,14 @@ SINA.lectures["immuno1-cells"] = {
     "Myeloid progenitor"
    ],
    "answer": 2,
-   "why": "The arrow points to: Hematopoietic stem cell. Pluripotent, self-renewing; gives lymphoid and myeloid progenitors; 10¹¹-10¹² blood cells a day."
+   "why": "The arrow points to: Hematopoietic stem cell. Pluripotent, self-renewing; gives lymphoid and myeloid progenitors; 10¹¹-10¹² blood cells a day.",
+   "slides": [
+    {
+     "src": "files/slides/immuno1-cells/05.jpg",
+     "lec": "Hematopoiesis and cells of the immune system",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -1169,7 +1183,14 @@ SINA.lectures["immuno1-cells"] = {
     "Adaptive lymphocytes"
    ],
    "answer": 2,
-   "why": "The arrow points to: Granulocytes. Neutrophils (60% of WBC, 36 h, phagocytosis), eosinophils (2-5%, allergy and parasites), basophils (< 1%, histamine, heparin; mast cells in tissues)."
+   "why": "The arrow points to: Granulocytes. Neutrophils (60% of WBC, 36 h, phagocytosis), eosinophils (2-5%, allergy and parasites), basophils (< 1%, histamine, heparin; mast cells in tissues).",
+   "slides": [
+    {
+     "src": "files/slides/immuno1-cells/15.jpg",
+     "lec": "Hematopoiesis and cells of the immune system",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2439,7 +2460,14 @@ SINA.lectures["immuno1-immunoglobulins"] = {
     "Heavy chains"
    ],
    "answer": 0,
-   "why": "The arrow points to: Fab fragments. Variable domains (VH, VL); hypervariable loops (CDR1-3) on a framework contact the epitope."
+   "why": "The arrow points to: Fab fragments. Variable domains (VH, VL); hypervariable loops (CDR1-3) on a framework contact the epitope.",
+   "slides": [
+    {
+     "src": "files/slides/immuno1-immunoglobulins/36.jpg",
+     "lec": "Immunoglobulins and antibody functions",
+     "n": 36
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -3161,7 +3189,14 @@ SINA.lectures["immuno1-complement"] = {
     "C5 convertase"
    ],
    "answer": 2,
-   "why": "The arrow points to: Membrane attack complex. C5b recruits C6, C7, C8 and polymerised C9, forming a pore that lyses the pathogen."
+   "why": "The arrow points to: Membrane attack complex. C5b recruits C6, C7, C8 and polymerised C9, forming a pore that lyses the pathogen.",
+   "slides": [
+    {
+     "src": "files/slides/immuno1-complement/13.jpg",
+     "lec": "The complement system",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -3755,7 +3790,14 @@ SINA.lectures["immuno1-dynamics"] = {
     "Signal 3"
    ],
    "answer": 2,
-   "why": "The arrow points to: Th1. Induced by IL-12; secretes IL-2 and IFN-γ; cellular immunity against intracellular pathogens."
+   "why": "The arrow points to: Th1. Induced by IL-12; secretes IL-2 and IFN-γ; cellular immunity against intracellular pathogens.",
+   "slides": [
+    {
+     "src": "files/slides/immuno1-dynamics/14.jpg",
+     "lec": "Dynamics of the immune response",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -3767,7 +3809,14 @@ SINA.lectures["immuno1-dynamics"] = {
     "Th1"
    ],
    "answer": 2,
-   "why": "The arrow points to: Th2. Secretes IL-4, IL-5, IL-10, IL-13; humoral immunity against extracellular pathogens."
+   "why": "The arrow points to: Th2. Secretes IL-4, IL-5, IL-10, IL-13; humoral immunity against extracellular pathogens.",
+   "slides": [
+    {
+     "src": "files/slides/immuno1-dynamics/14.jpg",
+     "lec": "Dynamics of the immune response",
+     "n": 14
+    }
+   ]
   }
  ],
  "cards": [
@@ -4440,7 +4489,14 @@ SINA.lectures["immuno1-anti-infectious"] = {
     "Helminths"
    ],
    "answer": 1,
-   "why": "The arrow points to: Intracellular bacteria. Th1 cells secrete IFN-γ and TNF to activate macrophages; cytotoxic lysis of infected cells."
+   "why": "The arrow points to: Intracellular bacteria. Th1 cells secrete IFN-γ and TNF to activate macrophages; cytotoxic lysis of infected cells.",
+   "slides": [
+    {
+     "src": "files/slides/immuno1-anti-infectious/24.jpg",
+     "lec": "Anti-infectious immunity",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -5033,7 +5089,14 @@ SINA.lectures["immuno1-innate"] = {
     "Physiological barriers"
    ],
    "answer": 1,
-   "why": "The arrow points to: Mechanical barriers. Skin delays entry and its acidity inhibits growth; mucus traps microbes and cilia sweep them out."
+   "why": "The arrow points to: Mechanical barriers. Skin delays entry and its acidity inhibits growth; mucus traps microbes and cilia sweep them out.",
+   "slides": [
+    {
+     "src": "files/slides/immuno1-innate/09.jpg",
+     "lec": "Innate immunity",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -5045,7 +5108,14 @@ SINA.lectures["immuno1-innate"] = {
     "Physiological barriers"
    ],
    "answer": 3,
-   "why": "The arrow points to: Physiological barriers. Body temperature and gastric acidity kill or restrain microbes."
+   "why": "The arrow points to: Physiological barriers. Body temperature and gastric acidity kill or restrain microbes.",
+   "slides": [
+    {
+     "src": "files/slides/immuno1-innate/12.jpg",
+     "lec": "Innate immunity",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -5057,7 +5127,14 @@ SINA.lectures["immuno1-innate"] = {
     "Commensal flora"
    ],
    "answer": 0,
-   "why": "The arrow points to: Antimicrobial molecules. Lysozyme breaks bacterial walls; lactoferrin chelates iron; cationic defensins and cathelicidins form pores; surfactant proteins act as opsonins."
+   "why": "The arrow points to: Antimicrobial molecules. Lysozyme breaks bacterial walls; lactoferrin chelates iron; cationic defensins and cathelicidins form pores; surfactant proteins act as opsonins.",
+   "slides": [
+    {
+     "src": "files/slides/immuno1-innate/15.jpg",
+     "lec": "Innate immunity",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6255,7 +6332,14 @@ SINA.lectures["immuno1-phagocytosis"] = {
     "Capture"
    ],
    "answer": 0,
-   "why": "The arrow points to: Chemotaxis. Phagocytes follow gradients of bacterial N-formyl peptides, PAF, leukotriene B4, anaphylatoxins (C3a, C5a) and chemokines."
+   "why": "The arrow points to: Chemotaxis. Phagocytes follow gradients of bacterial N-formyl peptides, PAF, leukotriene B4, anaphylatoxins (C3a, C5a) and chemokines.",
+   "slides": [
+    {
+     "src": "files/slides/immuno1-phagocytosis/12.jpg",
+     "lec": "Phagocytosis and microbicidal processes",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -7522,7 +7606,14 @@ SINA.lectures["immuno1-testing"] = {
     "Agglutination"
    ],
    "answer": 2,
-   "why": "The arrow points to: Immunofluorescence. Fluorochrome-labelled antibody; read under a fluorescence microscope or by flow cytometry; under 3 hours."
+   "why": "The arrow points to: Immunofluorescence. Fluorochrome-labelled antibody; read under a fluorescence microscope or by flow cytometry; under 3 hours.",
+   "slides": [
+    {
+     "src": "files/slides/immuno1-testing/18.jpg",
+     "lec": "Immunological testing: diagnostic techniques",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -7534,7 +7625,14 @@ SINA.lectures["immuno1-testing"] = {
     "Precipitation"
    ],
    "answer": 2,
-   "why": "The arrow points to: Immunoenzymology. Enzyme converts a colourless substrate into a coloured product read as optical density; includes ELISA and Western blot."
+   "why": "The arrow points to: Immunoenzymology. Enzyme converts a colourless substrate into a coloured product read as optical density; includes ELISA and Western blot.",
+   "slides": [
+    {
+     "src": "files/slides/immuno1-testing/18.jpg",
+     "lec": "Immunological testing: diagnostic techniques",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -7546,7 +7644,14 @@ SINA.lectures["immuno1-testing"] = {
     "Radioimmunoassay"
    ],
    "answer": 3,
-   "why": "The arrow points to: Radioimmunoassay. Radioactive isotope label; rarely used today."
+   "why": "The arrow points to: Radioimmunoassay. Radioactive isotope label; rarely used today.",
+   "slides": [
+    {
+     "src": "files/slides/immuno1-testing/18.jpg",
+     "lec": "Immunological testing: diagnostic techniques",
+     "n": 18
+    }
+   ]
   }
  ],
  "cards": [

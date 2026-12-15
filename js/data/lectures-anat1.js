@@ -1144,7 +1144,14 @@ SINA.lectures["anat1-upper-skeleton"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-upper-skeleton/07.jpg",
+     "lec": "The skeleton of the upper limb",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Which part of the upper limb skeleton does the arrow mark?",
@@ -1174,7 +1181,14 @@ SINA.lectures["anat1-upper-skeleton"] = {
     "diagram-forearm",
     "diagram-hand"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-upper-skeleton/01.jpg",
+     "lec": "The skeleton of the upper limb",
+     "n": 1
+    }
+   ]
   },
   {
    "q": "Name the segment of the limb at the arrow.",
@@ -1234,7 +1248,14 @@ SINA.lectures["anat1-upper-skeleton"] = {
     null,
     "diagram-humerus"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-upper-skeleton/01.jpg",
+     "lec": "The skeleton of the upper limb",
+     "n": 1
+    }
+   ]
   },
   {
    "q": "Identify the bone described in the box at the arrow.",
@@ -1301,7 +1322,14 @@ SINA.lectures["anat1-upper-skeleton"] = {
     3,
     4
    ],
-   "multi": true
+   "multi": true,
+   "slides": [
+    {
+     "src": "files/slides/anat1-upper-skeleton/02.jpg",
+     "lec": "The skeleton of the upper limb",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "The radial groove on the posterior surface of the humerus:",
@@ -1402,7 +1430,14 @@ SINA.lectures["anat1-upper-skeleton"] = {
     1,
     2
    ],
-   "multi": true
+   "multi": true,
+   "slides": [
+    {
+     "src": "files/slides/anat1-upper-skeleton/06.jpg",
+     "lec": "The skeleton of the upper limb",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which muscle inserts on the radial tuberosity?",
@@ -1430,7 +1465,14 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "answer": 1
+   "answer": 1,
+   "slides": [
+    {
+     "src": "files/slides/anat1-upper-skeleton/06.jpg",
+     "lec": "The skeleton of the upper limb",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "The pisiform bone:",
@@ -1467,7 +1509,14 @@ SINA.lectures["anat1-upper-skeleton"] = {
     2,
     3
    ],
-   "multi": true
+   "multi": true,
+   "slides": [
+    {
+     "src": "files/slides/anat1-upper-skeleton/07.jpg",
+     "lec": "The skeleton of the upper limb",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "The distal end of the ulna shows the:",
@@ -1502,7 +1551,14 @@ SINA.lectures["anat1-upper-skeleton"] = {
     0,
     4
    ],
-   "multi": true
+   "multi": true,
+   "slides": [
+    {
+     "src": "files/slides/anat1-upper-skeleton/06.jpg",
+     "lec": "The skeleton of the upper limb",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "The extensor carpi radialis brevis inserts on the posterior base of the:",
@@ -1530,7 +1586,14 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "answer": 0
+   "answer": 0,
+   "slides": [
+    {
+     "src": "files/slides/anat1-upper-skeleton/07.jpg",
+     "lec": "The skeleton of the upper limb",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "The supinator inserts on the:",
@@ -1621,7 +1684,14 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "answer": 2
+   "answer": 2,
+   "slides": [
+    {
+     "src": "files/slides/anat1-upper-skeleton/03.jpg",
+     "lec": "The skeleton of the upper limb",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "The long head of the triceps brachii arises from the:",
@@ -1649,7 +1719,14 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "answer": 0
+   "answer": 0,
+   "slides": [
+    {
+     "src": "files/slides/anat1-upper-skeleton/03.jpg",
+     "lec": "The skeleton of the upper limb",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "The intertubercular groove of the humerus lodges the:",
@@ -1677,7 +1754,14 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "answer": 3
+   "answer": 3,
+   "slides": [
+    {
+     "src": "files/slides/anat1-upper-skeleton/04.jpg",
+     "lec": "The skeleton of the upper limb",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "The olecranon fossa of the humerus:",
@@ -1890,7 +1974,14 @@ SINA.lectures["anat1-upper-skeleton"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-upper-skeleton/02.jpg",
+     "lec": "The skeleton of the upper limb",
+     "n": 2
+    }
+   ]
   }
  ],
  "cards": [
@@ -3048,7 +3139,14 @@ SINA.lectures["anat1-shoulder"] = {
     "diagram-medial-wall",
     "diagram-lateral-wall"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-shoulder/05.jpg",
+     "lec": "The shoulder: pectoral region and axilla",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Name the element of this axilla schematic at the arrow.",
@@ -3078,7 +3176,14 @@ SINA.lectures["anat1-shoulder"] = {
     null,
     "diagram-anterior-wall"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-shoulder/05.jpg",
+     "lec": "The shoulder: pectoral region and axilla",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "What does the arrowed box of the axilla plan stand for?",
@@ -3108,7 +3213,14 @@ SINA.lectures["anat1-shoulder"] = {
     "diagram-lateral-wall",
     "diagram-medial-wall"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-shoulder/06.jpg",
+     "lec": "The shoulder: pectoral region and axilla",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "The anterolateral cord of the brachial plexus gives:",
@@ -3143,7 +3255,14 @@ SINA.lectures["anat1-shoulder"] = {
     0,
     1
    ],
-   "multi": true
+   "multi": true,
+   "slides": [
+    {
+     "src": "files/slides/anat1-shoulder/06.jpg",
+     "lec": "The shoulder: pectoral region and axilla",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "The subclavius muscle:",
@@ -3179,7 +3298,14 @@ SINA.lectures["anat1-shoulder"] = {
     1,
     4
    ],
-   "multi": true
+   "multi": true,
+   "slides": [
+    {
+     "src": "files/slides/anat1-shoulder/04.jpg",
+     "lec": "The shoulder: pectoral region and axilla",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "The pectoralis minor muscle:",
@@ -3215,7 +3341,14 @@ SINA.lectures["anat1-shoulder"] = {
     2,
     3
    ],
-   "multi": true
+   "multi": true,
+   "slides": [
+    {
+     "src": "files/slides/anat1-shoulder/04.jpg",
+     "lec": "The shoulder: pectoral region and axilla",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Which nerve perforates the coracobrachialis muscle?",
@@ -3243,7 +3376,14 @@ SINA.lectures["anat1-shoulder"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "answer": 1
+   "answer": 1,
+   "slides": [
+    {
+     "src": "files/slides/anat1-shoulder/06.jpg",
+     "lec": "The shoulder: pectoral region and axilla",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "A 48-year-old woman has her axillary lymph nodes removed for breast cancer. The surgeon worked along the medial wall of the axilla. Afterwards she cannot push her arm forward against a wall as strongly as before, because her scapula no longer moves forward on the chest. Which nerve was cut, and which muscle lost its supply?",
@@ -3300,7 +3440,14 @@ SINA.lectures["anat1-shoulder"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-shoulder/05.jpg",
+     "lec": "The shoulder: pectoral region and axilla",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "A 55-year-old man has a tumour at the apex of the axilla. Nerve studies show that it compresses only the anteromedial cord of the brachial plexus. Which statements are correct? (choose all)",
@@ -3362,7 +3509,14 @@ SINA.lectures["anat1-shoulder"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-shoulder/06.jpg",
+     "lec": "The shoulder: pectoral region and axilla",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "A 30-year-old man needs a long catheter passed toward his heart from the cephalic vein on the anterolateral side of his right arm. The catheter moves easily up the arm and then catches near the top of the deltopectoral groove. Which route must it follow from there?",
@@ -4640,7 +4794,14 @@ SINA.lectures["anat1-scapular"] = {
     "diagram-triangular-interval",
     "diagram-long-head-of-triceps"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-scapular/06.jpg",
+     "lec": "The scapular region and deltoid",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Name the space at the arrow, which transmits the axillary nerve.",
@@ -4670,7 +4831,14 @@ SINA.lectures["anat1-scapular"] = {
     "diagram-triangular-space",
     "diagram-teres-minor"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-scapular/06.jpg",
+     "lec": "The scapular region and deltoid",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "What does the arrow point to on this plan of the spaces?",
@@ -4700,7 +4868,14 @@ SINA.lectures["anat1-scapular"] = {
     "diagram-long-head-of-triceps",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-scapular/06.jpg",
+     "lec": "The scapular region and deltoid",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which muscle is shown in the box at the arrow?",
@@ -4730,7 +4905,14 @@ SINA.lectures["anat1-scapular"] = {
     null,
     "diagram-triangular-space"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-scapular/06.jpg",
+     "lec": "The scapular region and deltoid",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "The omotricipital triangle transmits the:",
@@ -4758,7 +4940,14 @@ SINA.lectures["anat1-scapular"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "answer": 0
+   "answer": 0,
+   "slides": [
+    {
+     "src": "files/slides/anat1-scapular/06.jpg",
+     "lec": "The scapular region and deltoid",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "A 35-year-old volleyball player has a cyst that compresses the suprascapular nerve above the scapula. Which findings are expected? (choose all)",
@@ -4876,7 +5065,14 @@ SINA.lectures["anat1-scapular"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-scapular/05.jpg",
+     "lec": "The scapular region and deltoid",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "A 28-year-old man is stabbed in the back of the shoulder. The blade enters just below the lower border of teres major, between the long head of triceps and the humerus. Which structure passes through this gap and is most at risk?",
@@ -4933,7 +5129,14 @@ SINA.lectures["anat1-scapular"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-scapular/06.jpg",
+     "lec": "The scapular region and deltoid",
+     "n": 6
+    }
+   ]
   }
  ],
  "cards": [
@@ -5336,7 +5539,14 @@ SINA.lectures["anat1-arm"] = {
     "brachialis-vs-biceps-insertion",
     "brachialis-vs-coracobrachialis"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-arm/03.jpg",
+     "lec": "The arm: compartments and brachial canal",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Biceps brachii:",
@@ -7324,7 +7534,14 @@ SINA.lectures["anat1-cubital-fold"] = {
     "diagram-medial-bicipital-groove",
     "diagram-lateral-group"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-cubital-fold/03.jpg",
+     "lec": "The cubital fold (antecubital fossa)",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "The ulnar nerve passes behind the elbow in the:",
@@ -8676,7 +8893,14 @@ SINA.lectures["anat1-forearm"] = {
     null,
     "diagram-posterior-compartment"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-forearm/01.jpg",
+     "lec": "Topographic anatomy of the forearm",
+     "n": 1
+    }
+   ]
   },
   {
    "q": "The arrow points to which part of the forearm section?",
@@ -8706,7 +8930,14 @@ SINA.lectures["anat1-forearm"] = {
     "diagram-lateral-compartment",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-forearm/01.jpg",
+     "lec": "Topographic anatomy of the forearm",
+     "n": 1
+    }
+   ]
   },
   {
    "q": "Identify the element at the arrow.",
@@ -8736,7 +8967,14 @@ SINA.lectures["anat1-forearm"] = {
     null,
     "diagram-skeleton"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-forearm/01.jpg",
+     "lec": "Topographic anatomy of the forearm",
+     "n": 1
+    }
+   ]
   },
   {
    "q": "Pronator quadratus is supplied by the:",
@@ -8828,7 +9066,14 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "answer": 1
+   "answer": 1,
+   "slides": [
+    {
+     "src": "files/slides/anat1-forearm/08.jpg",
+     "lec": "Topographic anatomy of the forearm",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Which deep posterior muscle inserts on the base of the first metacarpal?",
@@ -8856,7 +9101,14 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "answer": 0
+   "answer": 0,
+   "slides": [
+    {
+     "src": "files/slides/anat1-forearm/08.jpg",
+     "lec": "Topographic anatomy of the forearm",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "The superficial layer of the posterior compartment of the forearm contains:",
@@ -8920,7 +9172,14 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "answer": 0
+   "answer": 0,
+   "slides": [
+    {
+     "src": "files/slides/anat1-forearm/08.jpg",
+     "lec": "Topographic anatomy of the forearm",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Palmaris longus inserts on the:",
@@ -9032,7 +9291,14 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "answer": 2
+   "answer": 2,
+   "slides": [
+    {
+     "src": "files/slides/anat1-forearm/05.jpg",
+     "lec": "Topographic anatomy of the forearm",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "The anconeus muscle:",
@@ -9096,7 +9362,14 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "answer": 0
+   "answer": 0,
+   "slides": [
+    {
+     "src": "files/slides/anat1-forearm/05.jpg",
+     "lec": "Topographic anatomy of the forearm",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "The extensor pollicis longus inserts on the base of the:",
@@ -9124,7 +9397,14 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "answer": 2
+   "answer": 2,
+   "slides": [
+    {
+     "src": "files/slides/anat1-forearm/08.jpg",
+     "lec": "Topographic anatomy of the forearm",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "A 34-year-old man is stabbed at the front of the elbow and his median nerve is divided. He cannot bend the tips of his index and middle fingers, but he can still bend the tips of his ring and little fingers. What explains the difference?",
@@ -11488,7 +11768,14 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
     null,
     "diagram-deep-palmar-arch"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-hand-vessels-nerves/02.jpg",
+     "lec": "Vascularisation and innervation of the hand",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "What does the arrow mark on this schematic of the hand?",
@@ -11518,7 +11805,14 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
     "diagram-carpal-tunnel",
     "diagram-superficial-palmar-arch"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-hand-vessels-nerves/02.jpg",
+     "lec": "Vascularisation and innervation of the hand",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "Identify the passage at the arrow.",
@@ -11548,7 +11842,14 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
     null,
     "diagram-superficial-palmar-arch"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-hand-vessels-nerves/03.jpg",
+     "lec": "Vascularisation and innervation of the hand",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Which wrist passage is arrowed here?",
@@ -12753,7 +13054,14 @@ SINA.lectures["anat1-thorax-overview"] = {
     "rib1-lateral-vs-medial-margin",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/17.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "Because the first ribs slope down from T1 to the manubrium, the plane of the superior thoracic aperture:",
@@ -12905,7 +13213,14 @@ SINA.lectures["anat1-thorax-overview"] = {
     "manubrium-in-axillary-inlet",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/30.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "At the root of the neck, in the midline, the trachea lies:",
@@ -15549,6 +15864,13 @@ SINA.lectures["anat1-thorax-osteology"] = {
     null,
     "structure-vs-rule",
     "nerve-vs-artery"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/25.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 25
+    }
    ]
   },
   {
@@ -15607,6 +15929,13 @@ SINA.lectures["anat1-thorax-osteology"] = {
     "classes-vs-groove",
     null,
     "classes-vs-nerve"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/19.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 19
+    }
    ]
   },
   {
@@ -17300,7 +17629,14 @@ SINA.lectures["anat1-thorax-myology"] = {
     "caval-vs-oesophageal",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/25.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "The arrow indicates which aperture, at T10?",
@@ -17390,7 +17726,14 @@ SINA.lectures["anat1-thorax-myology"] = {
     null,
     "origins-vs-oesophageal"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/23.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "Which element of the diaphragm schematic is shown at the arrow?",
@@ -17546,7 +17889,14 @@ SINA.lectures["anat1-thorax-myology"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/26.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 26
+    }
+   ]
   },
   {
    "q": "During surgery, a 55-year-old woman's 4th intercostal space is opened right beside the sternum. Under pectoralis major, the most superficial intercostal layer turns out to be a thin membrane with no muscle fibres. What is this layer, and which muscle lies just deep to it?",
@@ -18821,7 +19171,14 @@ SINA.lectures["anat1-thorax-walls"] = {
    ],
    "level": "vignette",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-walls/22.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "Lymphatic drainage of the breast:",
@@ -18858,7 +19215,14 @@ SINA.lectures["anat1-thorax-walls"] = {
    ],
    "level": "understanding",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-walls/22.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 22
+    }
+   ]
   },
   {
    "followUps": {},
@@ -19442,7 +19806,14 @@ SINA.lectures["anat1-thorax-walls"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-walls/22.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "A 58-year-old woman has a hard lump in her breast. With her arms relaxed the lump slides over the chest wall, but when she presses her hands on her hips to tighten pectoralis major, it no longer moves. What does this suggest?",
@@ -20858,7 +21229,14 @@ SINA.lectures["anat1-heart"] = {
     "paper": "y1-anat1-s1-exam",
     "label": "Anatomy 1 exam"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-heart/25.jpg",
+     "lec": "Thorax part 5: the heart",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "The posterior descending artery supplies the:",
@@ -21245,7 +21623,14 @@ SINA.lectures["anat1-heart"] = {
    ],
    "level": "recall",
    "sec": "s6",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-heart/17.jpg",
+     "lec": "Thorax part 5: the heart",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "Name the element at the arrow.",
@@ -21275,7 +21660,14 @@ SINA.lectures["anat1-heart"] = {
    ],
    "level": "recall",
    "sec": "s6",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-heart/19.jpg",
+     "lec": "Thorax part 5: the heart",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Which element of the circuit is arrowed here?",
@@ -22717,7 +23109,14 @@ SINA.lectures["anat1-aorta"] = {
     "diagram-brachiocephalic-veins",
     "diagram-pulmonary-trunk"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-aorta/09.jpg",
+     "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "The arrow points to which great vessel?",
@@ -22834,7 +23233,14 @@ SINA.lectures["anat1-aorta"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-aorta/09.jpg",
+     "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "A 30-year-old man is stabbed just behind the upper edge of his right sternoclavicular joint, where the brachiocephalic trunk divides. Which arteries arise from the trunk there and are at risk? (choose all)",
@@ -22895,7 +23301,14 @@ SINA.lectures["anat1-aorta"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-aorta/07.jpg",
+     "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "A 58-year-old man with long-standing vascular disease develops a sudden tearing chest pain. Imaging shows a dissection, a split between the intima and media, starting in the ascending aorta just above the aortic valve. Minutes later his ECG shows a myocardial infarction. Why can a dissection at this site cause an infarction?",
@@ -23782,7 +24195,14 @@ SINA.lectures["anat1-respiratory"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/08.jpg",
+     "lec": "Thorax part 8: lungs and respiratory system",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "At which vertebral level does the trachea begin in the lower neck?",
@@ -24398,7 +24818,14 @@ SINA.lectures["anat1-respiratory"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/09.jpg",
+     "lec": "Thorax part 8: lungs and respiratory system",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Which thin fold of pleura hangs below the root of the lung and may stabilize the inferior lobe?",
@@ -24532,7 +24959,14 @@ SINA.lectures["anat1-respiratory"] = {
     "lpa-vein-relation",
     "lpa-aorta-relation"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/25.jpg",
+     "lec": "Thorax part 8: lungs and respiratory system",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "The parietal pleura:",
@@ -24593,7 +25027,14 @@ SINA.lectures["anat1-respiratory"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/08.jpg",
+     "lec": "Thorax part 8: lungs and respiratory system",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "The suprapleural membrane is attached:",
@@ -26521,7 +26962,14 @@ SINA.lectures["anat1-intro"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-intro/49.jpg",
+     "lec": "Introduction to anatomy",
+     "n": 49
+    }
+   ]
   },
   {
    "q": "The arrow marks which element of the planes-and-axes scheme?",
@@ -26611,7 +27059,14 @@ SINA.lectures["anat1-intro"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-intro/66.jpg",
+     "lec": "Introduction to anatomy",
+     "n": 66
+    }
+   ]
   },
   {
    "q": "What does the arrowed box of the scheme represent?",
@@ -28352,7 +28807,14 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "answer": 1
+   "answer": 1,
+   "slides": [
+    {
+     "src": "files/slides/anat1-surface-joints/07.jpg",
+     "lec": "Surface anatomy and joints of the upper limb",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Which are interosseous diastasis of the carpus?",
@@ -28528,7 +28990,14 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "answer": 0
+   "answer": 0,
+   "slides": [
+    {
+     "src": "files/slides/anat1-surface-joints/03.jpg",
+     "lec": "Surface anatomy and joints of the upper limb",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "A 9-year-old girl falls on her hand and her right elbow is swollen and painful. The doctor feels the olecranon and the two epicondyles on both sides, first with the elbow bent to 90° and then straight. Which finding points to an elbow dislocation?",
@@ -28704,7 +29173,14 @@ SINA.lectures["anat1-surface-joints"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-surface-joints/07.jpg",
+     "lec": "Surface anatomy and joints of the upper limb",
+     "n": 7
+    }
+   ]
   }
  ],
  "cards": [

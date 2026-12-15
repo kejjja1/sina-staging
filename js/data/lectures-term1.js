@@ -1095,7 +1095,14 @@ SINA.lectures["term1-intro"] = {
     "paper": "y1-term-exam",
     "label": "Terminology exam S1"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/29.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "Check the correct answer(s) concerning the word “pericardium”:",
@@ -1166,7 +1173,14 @@ SINA.lectures["term1-intro"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/15.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "What is the arrow pointing at in this diagram of pericardiectomy?",
@@ -1262,7 +1276,14 @@ SINA.lectures["term1-intro"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/08.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "What does the box at the arrow give for pericardiectomy?",
@@ -1286,7 +1307,14 @@ SINA.lectures["term1-intro"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/11.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 11
+    }
+   ]
   }
  ],
  "cards": [
@@ -1896,7 +1924,14 @@ SINA.lectures["term1-cardio"] = {
     "angina-vs-mi",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/67.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 67
+    }
+   ]
   },
   {
    "q": "Bradycardia is an arrhythmia in which the heart beats:",
@@ -1925,7 +1960,14 @@ SINA.lectures["term1-cardio"] = {
     null,
     "brady-vs-asystole"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/69.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 69
+    }
+   ]
   },
   {
    "q": "Taking the vital signs measures temperature, pulse and respirations, abbreviated TPR, and also:",
@@ -1954,7 +1996,14 @@ SINA.lectures["term1-cardio"] = {
     "vitals-vs-labs",
     "vitals-vs-labs"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/68.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 68
+    }
+   ]
   },
   {
    "q": "Fluid compressing the heart and preventing it from beating in pericarditis is called:",
@@ -1983,7 +2032,14 @@ SINA.lectures["term1-cardio"] = {
     "tamponade-vs-chf",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/69.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 69
+    }
+   ]
   },
   {
    "q": "Intraventricular means:",
@@ -2070,7 +2126,14 @@ SINA.lectures["term1-cardio"] = {
     "drug-class-swap",
     "drug-class-swap"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/75.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 75
+    }
+   ]
   },
   {
    "q": "CABG is performed to:",
@@ -2099,7 +2162,14 @@ SINA.lectures["term1-cardio"] = {
     "cabg-vs-valve",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/76.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 76
+    }
+   ]
   },
   {
    "q": "Check the correct meanings:",
@@ -2175,7 +2245,14 @@ SINA.lectures["term1-cardio"] = {
     "paper": "y1-term-exam",
     "label": "Terminology exam S1"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/69.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 69
+    }
+   ]
   },
   {
    "q": "Phlebitis means:",
@@ -2255,7 +2332,14 @@ SINA.lectures["term1-cardio"] = {
     "paper": "y1-term-exam",
     "label": "Terminology exam S1"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/39.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 39
+    }
+   ]
   },
   {
    "q": "Asystole is:",
@@ -2297,7 +2381,14 @@ SINA.lectures["term1-cardio"] = {
     "paper": "y1-term-exam",
     "label": "Terminology exam S1"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/69.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 69
+    }
+   ]
   },
   {
    "q": "Veinous means :",
@@ -2424,7 +2515,14 @@ SINA.lectures["term1-cardio"] = {
     "start": 0,
     "end": 48,
     "caption": "3D animation of a heart attack: a blocked coronary artery and the infarcted muscle."
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/67.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 67
+    }
+   ]
   },
   {
    "q": "Check the correct answer(s):",
@@ -2466,7 +2564,14 @@ SINA.lectures["term1-cardio"] = {
     "paper": "y1-term-exam",
     "label": "Terminology exam S1"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/70.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 70
+    }
+   ]
   },
   {
    "q": "Check the correct answer(s) concerning the word “electrocardiogram”:",
@@ -2531,7 +2636,14 @@ SINA.lectures["term1-cardio"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/39.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 39
+    }
+   ]
   },
   {
    "q": "Name the structure the arrow points to.",
@@ -2555,7 +2667,14 @@ SINA.lectures["term1-cardio"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/39.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 39
+    }
+   ]
   },
   {
    "q": "The arrow in this diagram marks:",
@@ -2579,7 +2698,14 @@ SINA.lectures["term1-cardio"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/43.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 43
+    }
+   ]
   },
   {
    "q": "What do atri/o and ventricul/o refer to in the part marked by the arrow?",
@@ -3160,7 +3286,14 @@ SINA.lectures["term1-resp"] = {
     "phon-vs-pleur",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/09.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "An otolaryngologist, also called an ENT physician, treats disorders of the:",
@@ -3823,7 +3956,14 @@ SINA.lectures["term1-resp"] = {
     "disease-vs-procedure",
     "otomy-vs-ostomy"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/10.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Check the correct meanings:",
@@ -3940,7 +4080,14 @@ SINA.lectures["term1-resp"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/25.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "Name the airway the arrow is pointing at.",
@@ -3964,7 +4111,14 @@ SINA.lectures["term1-resp"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/10.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "The arrow marks the structure named by bronch/o. What is it?",
@@ -3988,7 +4142,14 @@ SINA.lectures["term1-resp"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/31.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "Which organ do pneum/o, pneumon/o and pulmon/o refer to, as marked?",
@@ -4060,7 +4221,14 @@ SINA.lectures["term1-resp"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/24.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 24
+    }
+   ]
   }
  ],
  "cards": [
@@ -5475,7 +5643,14 @@ SINA.lectures["term1-gi"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-gi/14.jpg",
+     "lec": "Digestive system terminology",
+     "n": 14
+    }
+   ]
   }
  ],
  "cards": [
@@ -6812,7 +6987,14 @@ SINA.lectures["term1-endocrine"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/06.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which gland is indicated by the arrow?",
@@ -8130,7 +8312,14 @@ SINA.lectures["term1-nervous"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/06.jpg",
+     "lec": "Nervous system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "The arrow on the schematic indicates the:",
@@ -8154,7 +8343,14 @@ SINA.lectures["term1-nervous"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/06.jpg",
+     "lec": "Nervous system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "What is shown at the arrow?",
@@ -8178,7 +8374,14 @@ SINA.lectures["term1-nervous"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/06.jpg",
+     "lec": "Nervous system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Identify the meningeal element at the arrow.",
@@ -8202,7 +8405,14 @@ SINA.lectures["term1-nervous"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/06.jpg",
+     "lec": "Nervous system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which part of the diagram does the arrow point to?",
@@ -8226,7 +8436,14 @@ SINA.lectures["term1-nervous"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/06.jpg",
+     "lec": "Nervous system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "The arrow marks which of these?",
@@ -8250,7 +8467,14 @@ SINA.lectures["term1-nervous"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/06.jpg",
+     "lec": "Nervous system terminology",
+     "n": 6
+    }
+   ]
   }
  ],
  "cards": [
@@ -8604,7 +8828,14 @@ SINA.lectures["term1-immune"] = {
     null,
     "lacteal-function"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/05.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "The lymphatic circulatory system is often called the:",
@@ -8633,7 +8864,14 @@ SINA.lectures["term1-immune"] = {
     "lymph-vs-blood",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/06.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Lymphatic capillaries are:",
@@ -8666,7 +8904,14 @@ SINA.lectures["term1-immune"] = {
     "capillary-vs-vessel",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/06.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Lymphatic vessels have valves in order to:",
@@ -8695,7 +8940,14 @@ SINA.lectures["term1-immune"] = {
     "valve-function",
     "valve-function"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/06.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "The lymphatic ducts return filtered lymph to the:",
@@ -8753,7 +9005,14 @@ SINA.lectures["term1-immune"] = {
     "specialist-mixup",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/07.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "In 'immunologist', the root immun means:",
@@ -8782,7 +9041,14 @@ SINA.lectures["term1-immune"] = {
     null,
     "root-mixup"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/07.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "An antigen is:",
@@ -8811,7 +9077,14 @@ SINA.lectures["term1-immune"] = {
     "antigen-definition",
     "antigen-vs-antibody"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/09.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Which are specialised lymphocytes that produce antibodies?",
@@ -8840,7 +9113,14 @@ SINA.lectures["term1-immune"] = {
     "bcell-vs-bacilli",
     "bcell-vs-platelet"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/13.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "An autoimmune disorder is one in which:",
@@ -8898,7 +9178,14 @@ SINA.lectures["term1-immune"] = {
     "tolerance-meaning",
     "tolerance-meaning"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/09.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Which prefix and meaning pairs are correct?",
@@ -8960,7 +9247,14 @@ SINA.lectures["term1-immune"] = {
     null,
     "pathogen-vs-malignant"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/08.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "The suffix '-poiesis' means:",
@@ -9308,7 +9602,14 @@ SINA.lectures["term1-immune"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/06.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Name the structure the arrow marks.",
@@ -9332,7 +9633,14 @@ SINA.lectures["term1-immune"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/06.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which part of the lymphatic pathway is shown at the arrow?",
@@ -9356,7 +9664,14 @@ SINA.lectures["term1-immune"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/06.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "The arrow on the schematic identifies:",
@@ -9380,7 +9695,14 @@ SINA.lectures["term1-immune"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/06.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which element of the immune diagram is at the arrow?",
@@ -9404,7 +9726,14 @@ SINA.lectures["term1-immune"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/09.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "What is happening at the arrow?",
@@ -9428,7 +9757,14 @@ SINA.lectures["term1-immune"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/09.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 9
+    }
+   ]
   }
  ],
  "cards": [
@@ -10799,7 +11135,14 @@ SINA.lectures["term1-repro"] = {
     null,
     "picture-confusion"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/07.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "What does the arrow indicate?",
@@ -10829,7 +11172,14 @@ SINA.lectures["term1-repro"] = {
     "picture-confusion",
     "picture-confusion"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/07.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Name the element marked in this diagram.",
@@ -10859,7 +11209,14 @@ SINA.lectures["term1-repro"] = {
     "picture-confusion",
     "picture-confusion"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/13.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Which part of the reproductive tract is highlighted?",
@@ -10919,7 +11276,14 @@ SINA.lectures["term1-repro"] = {
     null,
     "picture-confusion"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/07.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 7
+    }
+   ]
   }
  ],
  "cards": [
@@ -12178,7 +12542,14 @@ SINA.lectures["term1-msk"] = {
     "picture-confusion",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/05.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Identify the structure highlighted here.",
@@ -12238,7 +12609,14 @@ SINA.lectures["term1-msk"] = {
     "picture-confusion",
     "picture-confusion"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/05.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Name the element marked in this diagram.",
@@ -12298,7 +12676,14 @@ SINA.lectures["term1-msk"] = {
     "picture-confusion",
     "picture-confusion"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/05.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "The arrow points to which element?",
@@ -13661,7 +14046,14 @@ SINA.lectures["term1-skin"] = {
     "picture-confusion",
     "picture-confusion"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/05.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Which structures are highlighted in this diagram?",
@@ -13691,7 +14083,14 @@ SINA.lectures["term1-skin"] = {
     null,
     "picture-confusion"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/05.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 5
+    }
+   ]
   }
  ],
  "cards": [

@@ -6437,7 +6437,14 @@ SINA.lectures["physio-myotatic"] = {
     "Reflex arc diagram - integrating centre"
    ],
    "level": "recall",
-   "sec": "spindle"
+   "sec": "spindle",
+   "slides": [
+    {
+     "src": "files/slides/physio-myotatic/35.jpg",
+     "lec": "The myotatic reflexes",
+     "n": 35
+    }
+   ]
   },
   {
    "q": "Which part of the reflex arc is at the arrow?",
@@ -6466,7 +6473,14 @@ SINA.lectures["physio-myotatic"] = {
     "Reflex arc diagram - dorsal root ganglion"
    ],
    "level": "recall",
-   "sec": "spindle"
+   "sec": "spindle",
+   "slides": [
+    {
+     "src": "files/slides/physio-myotatic/53.jpg",
+     "lec": "The myotatic reflexes",
+     "n": 53
+    }
+   ]
   },
   {
    "q": "Which part of the reflex arc is at the arrow?",
@@ -6639,7 +6653,14 @@ SINA.lectures["physio-myotatic"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physio-myotatic/35.jpg",
+     "lec": "The myotatic reflexes",
+     "n": 35
+    }
+   ]
   },
   {
    "q": "A 45-year-old woman has back pain spreading down the back of her left leg, and her left ankle jerk is diminished. Electrical stimulation at her left popliteal fossa gives a normal early M wave over the soleus, but no later H wave. Where is the problem most likely?",
@@ -6753,7 +6774,14 @@ SINA.lectures["physio-myotatic"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physio-myotatic/35.jpg",
+     "lec": "The myotatic reflexes",
+     "n": 35
+    }
+   ]
   }
  ],
  "cards": [
@@ -15771,7 +15799,14 @@ SINA.lectures["physio-vision"] = {
     "Eye diagram - retina"
    ],
    "level": "recall",
-   "sec": "s5"
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/physio-vision/29.jpg",
+     "lec": "Physiology of vision",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "Which structure is at the arrow?",
@@ -15800,7 +15835,14 @@ SINA.lectures["physio-vision"] = {
     "Eye diagram - optic nerve"
    ],
    "level": "recall",
-   "sec": "s5"
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/physio-vision/31.jpg",
+     "lec": "Physiology of vision",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "After a blow to the right side of the head, a 30-year-old man's pupils are equal in dim light. Light shone into his right eye constricts neither pupil; light shone into his left eye constricts both. Where is the lesion?",
@@ -23393,7 +23435,14 @@ SINA.lectures["physio-chemical"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physio-chemical/18.jpg",
+     "lec": "Synapses and chemical communication",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "What does the arrow point to in the sequence of synaptic events?",
@@ -23483,7 +23532,14 @@ SINA.lectures["physio-chemical"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physio-chemical/18.jpg",
+     "lec": "Synapses and chemical communication",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Name the step indicated by the arrow.",
@@ -25559,7 +25615,14 @@ SINA.lectures["physio-muscle-1"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-1/27.jpg",
+     "lec": "Muscle physiology, part I: skeletal muscle structure",
+     "n": 27
+    }
+   ]
   },
   {
    "q": "Which level of organization is at the arrow?",
@@ -25589,7 +25652,14 @@ SINA.lectures["physio-muscle-1"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-1/20.jpg",
+     "lec": "Muscle physiology, part I: skeletal muscle structure",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Identify the element at the arrow.",
@@ -25619,7 +25689,14 @@ SINA.lectures["physio-muscle-1"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-1/19.jpg",
+     "lec": "Muscle physiology, part I: skeletal muscle structure",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "A 70-year-old man is rebuilding his quadriceps after knee surgery. First he presses his straight leg hard against a fixed strap without moving it; then he straightens his knee to lift a light weight; then he lowers the weight slowly. Which statements about his quadriceps are right?",
@@ -25681,7 +25758,14 @@ SINA.lectures["physio-muscle-1"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-1/33.jpg",
+     "lec": "Muscle physiology, part I: skeletal muscle structure",
+     "n": 33
+    }
+   ]
   },
   {
    "q": "An electron micrograph of a muscle biopsy from a 30-year-old woman shows relaxed sarcomeres 2.4 µm long, with A bands of 1.6 µm and H zones of 0.4 µm. In a second sample fixed during contraction, the sarcomeres are 2.0 µm long. If the sliding filament mechanism works normally, what should the I band and H zone measure now?",
@@ -29104,7 +29188,14 @@ SINA.lectures["physio-renal-nephron"] = {
     "Nephron diagram - glomerulus"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-nephron/05.jpg",
+     "lec": "Renal physiology 2: physiology of the nephron",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Name the structure the arrow marks.",
@@ -29143,7 +29234,14 @@ SINA.lectures["physio-renal-nephron"] = {
     "Nephron diagram - proximal tubule"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-nephron/05.jpg",
+     "lec": "Renal physiology 2: physiology of the nephron",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "What does the arrow point to?",
@@ -29182,7 +29280,14 @@ SINA.lectures["physio-renal-nephron"] = {
     "Nephron diagram - descending limb"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-nephron/05.jpg",
+     "lec": "Renal physiology 2: physiology of the nephron",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Identify the labelled part of the nephron.",
@@ -29221,7 +29326,14 @@ SINA.lectures["physio-renal-nephron"] = {
     "Nephron diagram - ascending limb"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-nephron/05.jpg",
+     "lec": "Renal physiology 2: physiology of the nephron",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Which part of the nephron is labelled?",
@@ -29260,7 +29372,14 @@ SINA.lectures["physio-renal-nephron"] = {
     "Nephron diagram - distal tubule"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-nephron/05.jpg",
+     "lec": "Renal physiology 2: physiology of the nephron",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Name the labelled structure.",
@@ -29299,7 +29418,14 @@ SINA.lectures["physio-renal-nephron"] = {
     "Nephron diagram - collecting duct"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-nephron/05.jpg",
+     "lec": "Renal physiology 2: physiology of the nephron",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "A 35-year-old man passes about 10 L of dilute urine a day. His plasma vasopressin is high and his pituitary is normal, yet his urine stays dilute. Which defects in his collecting-duct cells could explain this?",
@@ -30989,7 +31115,14 @@ SINA.lectures["physio-renal-gfr-reg"] = {
     "RAAS diagram - fall in blood pressure"
    ],
    "level": "recall",
-   "sec": "s5"
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-gfr-reg/20.jpg",
+     "lec": "Renal physiology 4: regulation of GFR",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Name the step the arrow marks.",
@@ -31047,7 +31180,14 @@ SINA.lectures["physio-renal-gfr-reg"] = {
     "RAAS diagram - angiotensin I"
    ],
    "level": "recall",
-   "sec": "s5"
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-gfr-reg/20.jpg",
+     "lec": "Renal physiology 4: regulation of GFR",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Which step of the pathway is labelled?",
@@ -31134,7 +31274,14 @@ SINA.lectures["physio-renal-gfr-reg"] = {
     "RAAS diagram - salt and water retention"
    ],
    "level": "recall",
-   "sec": "s5"
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-gfr-reg/25.jpg",
+     "lec": "Renal physiology 4: regulation of GFR",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "A 72-year-old man takes a drug that blocks angiotensin-converting enzyme. After three days of severe diarrhoea his blood pressure is low, and his GFR has fallen much further than in other patients with the same fluid loss. Which explains the extra fall?",
@@ -34660,7 +34807,14 @@ SINA.lectures["physio-renal-acidbase"] = {
     "Carbonic acid equilibrium - CO2 and water"
    ],
    "level": "recall",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio-renal-acidbase/25.jpg",
+     "lec": "Renal physiology 6: acid-base balance",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "What does the arrow point to?",
@@ -36278,7 +36432,14 @@ SINA.lectures["physio-bioen-intro"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-intro/12.jpg",
+     "lec": "Bioenergetics 1: introduction",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Which box does the arrow point to?",
@@ -36318,7 +36479,14 @@ SINA.lectures["physio-bioen-intro"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-intro/04.jpg",
+     "lec": "Bioenergetics 1: introduction",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Name the element at the arrow.",
@@ -36358,7 +36526,14 @@ SINA.lectures["physio-bioen-intro"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-intro/11.jpg",
+     "lec": "Bioenergetics 1: introduction",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Which part of the chain is at the arrow?",
@@ -36614,7 +36789,14 @@ SINA.lectures["physio-bioen-intro"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-intro/17.jpg",
+     "lec": "Bioenergetics 1: introduction",
+     "n": 17
+    }
+   ]
   }
  ],
  "cards": [
@@ -38688,7 +38870,14 @@ SINA.lectures["physio-bioen-regulation"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-regulation/16.jpg",
+     "lec": "Bioenergetics 2: regulation of energy metabolism",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Name the part of the diagram at the arrow.",
@@ -38808,7 +38997,14 @@ SINA.lectures["physio-bioen-regulation"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-regulation/34.jpg",
+     "lec": "Bioenergetics 2: regulation of energy metabolism",
+     "n": 34
+    }
+   ]
   },
   {
    "q": "A 24-year-old woman gets bloating, gas, cramps and diarrhoea within two hours of drinking milk, yet table sugar, bread and fruit cause her no trouble. Which explanation fits?",
@@ -40124,7 +40320,14 @@ SINA.lectures["physio-bioen-lipids"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-lipids/14.jpg",
+     "lec": "Bioenergetics 3: lipid metabolism",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "On this lipoprotein pathway, what does the arrow mark?",
@@ -40164,7 +40367,14 @@ SINA.lectures["physio-bioen-lipids"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-lipids/14.jpg",
+     "lec": "Bioenergetics 3: lipid metabolism",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Name the lipoprotein the arrow points to.",
@@ -40244,7 +40454,14 @@ SINA.lectures["physio-bioen-lipids"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-lipids/14.jpg",
+     "lec": "Bioenergetics 3: lipid metabolism",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Identify the element at the arrow.",
@@ -40284,7 +40501,14 @@ SINA.lectures["physio-bioen-lipids"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-lipids/14.jpg",
+     "lec": "Bioenergetics 3: lipid metabolism",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "A 70 kg woman with the average body fat for women starts a hunger strike, drinking only water. She spends about 1 800 kcal a day. Using the lecture's values, about how many days of her energy needs does her fat hold?",
@@ -40459,7 +40683,14 @@ SINA.lectures["physio-bioen-lipids"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-lipids/14.jpg",
+     "lec": "Bioenergetics 3: lipid metabolism",
+     "n": 14
+    }
+   ]
   }
  ],
  "cards": [
@@ -43708,7 +43939,14 @@ SINA.lectures["physio-bioen-balance"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-balance/32.jpg",
+     "lec": "Bioenergetics 5: energy balance",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "Name the box the arrow points to.",
@@ -43738,7 +43976,14 @@ SINA.lectures["physio-bioen-balance"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-balance/32.jpg",
+     "lec": "Bioenergetics 5: energy balance",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "Identify the element at the arrow.",
@@ -45251,7 +45496,14 @@ SINA.lectures["physio-bioen-revision"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-revision/05.jpg",
+     "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "A 40-year-old woman is 1.60 m tall and weighs 70 kg. The recommended weight for her age, sex and height is 55 kg. Which statements are right?",
@@ -45312,7 +45564,14 @@ SINA.lectures["physio-bioen-revision"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-revision/02.jpg",
+     "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "A 58-year-old woman had a myocardial infarction last year. Her results, in mmol/L: total cholesterol 4.9, LDL 2.8, HDL 1.1, triglycerides 2.0. Which statements are right?",
@@ -45374,7 +45633,14 @@ SINA.lectures["physio-bioen-revision"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-revision/20.jpg",
+     "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "A 45-year-old man has long-standing obesity. His leptin and his insulin are both very high, yet his appetite is unchecked and his glucose control is worsening. He has no ob gene mutation. Which single mechanism in his hypothalamic neurons could blunt both his leptin and his insulin signals?",
@@ -48617,7 +48883,14 @@ SINA.lectures["physio-muscle-workshop"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/70.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 70
+    }
+   ]
   }
  ],
  "cards": [

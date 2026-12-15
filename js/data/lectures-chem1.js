@@ -2406,7 +2406,14 @@ SINA.lectures["chem1-bohr"] = {
     "energy-ratio-inverted",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bohr/07.jpg",
+     "lec": "Models of the atom: Rutherford, quantum theory and Bohr",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "The hydrogen emission spectrum shown in the lecture is obtained by:",
@@ -2717,7 +2724,14 @@ SINA.lectures["chem1-bohr"] = {
     "level-as-gap",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bohr/13.jpg",
+     "lec": "Models of the atom: Rutherford, quantum theory and Bohr",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "How much energy must a hydrogen atom absorb to go from its first excited state to the ionised state?",
@@ -2746,7 +2760,14 @@ SINA.lectures["chem1-bohr"] = {
     "excitation-as-ionisation",
     "wrong-level"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bohr/13.jpg",
+     "lec": "Models of the atom: Rutherford, quantum theory and Bohr",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Concerning the series of the hydrogen spectrum:",
@@ -6849,7 +6870,14 @@ SINA.lectures["chem1-periodic"] = {
    ],
    "level": "understanding",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-periodic/13.jpg",
+     "lec": "The periodic table",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Along period 6, the subshells fill in the order:",
@@ -6907,7 +6935,14 @@ SINA.lectures["chem1-periodic"] = {
    ],
    "level": "understanding",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-periodic/13.jpg",
+     "lec": "The periodic table",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Phosphorus, Z = 15, has the outer configuration 3s² 3p³. It belongs to:",
@@ -7773,7 +7808,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/45.jpg",
+     "lec": "Chemical bonds",
+     "n": 45
+    }
+   ]
   },
   {
    "q": "Which interaction is marked by the arrow?",
@@ -7803,7 +7845,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/43.jpg",
+     "lec": "Chemical bonds",
+     "n": 43
+    }
+   ]
   },
   {
    "q": "The arrow points to which idea about stable electron shells?",
@@ -7833,7 +7882,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/50.jpg",
+     "lec": "Chemical bonds",
+     "n": 50
+    }
+   ]
   },
   {
    "q": "Identify the model shown in the arrowed panel.",
@@ -7965,7 +8021,14 @@ SINA.lectures["chem1-bonds"] = {
     "paper": "chem1-mcq1",
     "label": "General chemistry MCQ practice"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/39.jpg",
+     "lec": "Chemical bonds",
+     "n": 39
+    }
+   ]
   },
   {
    "q": "In a polar covalent bond, the atom with the higher electronegativity will:",
@@ -8067,7 +8130,14 @@ SINA.lectures["chem1-bonds"] = {
     "paper": "chem1-mcq2",
     "label": "General chemistry MCQ practice 2"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/41.jpg",
+     "lec": "Chemical bonds",
+     "n": 41
+    }
+   ]
   },
   {
    "q": "The energy required to remove the most loosely bound electron from a neutral gaseous atom is called:",
@@ -8101,7 +8171,14 @@ SINA.lectures["chem1-bonds"] = {
     "paper": "chem1-mcq2",
     "label": "General chemistry MCQ practice 2"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/45.jpg",
+     "lec": "Chemical bonds",
+     "n": 45
+    }
+   ]
   },
   {
    "q": "Forming a chemical bond:",
@@ -8134,7 +8211,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "understanding",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/36.jpg",
+     "lec": "Chemical bonds",
+     "n": 36
+    }
+   ]
   },
   {
    "q": "In Lewis's model of the atom, the kernel is:",
@@ -8163,7 +8247,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/37.jpg",
+     "lec": "Chemical bonds",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "Oxygen's Lewis symbol shows 6 dots. How many covalent bonds does oxygen usually form?",
@@ -8192,7 +8283,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "application",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/37.jpg",
+     "lec": "Chemical bonds",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "According to Kossel's theory:",
@@ -8225,7 +8323,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/39.jpg",
+     "lec": "Chemical bonds",
+     "n": 39
+    }
+   ]
   },
   {
    "q": "In a water molecule, the partial negative charge sits on:",
@@ -8287,7 +8392,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/43.jpg",
+     "lec": "Chemical bonds",
+     "n": 43
+    }
+   ]
   },
   {
    "q": "The formation of an ionic bond is favoured by:",
@@ -8320,7 +8432,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "understanding",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/45.jpg",
+     "lec": "Chemical bonds",
+     "n": 45
+    }
+   ]
   },
   {
    "q": "Which bonds are polar covalent?",
@@ -8382,7 +8501,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "application",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/47.jpg",
+     "lec": "Chemical bonds",
+     "n": 47
+    }
+   ]
   },
   {
    "q": "How many valence electrons are counted for the Lewis structure of the carbonate ion, CO₃²⁻?",
@@ -8440,7 +8566,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/48.jpg",
+     "lec": "Chemical bonds",
+     "n": 48
+    }
+   ]
   },
   {
    "q": "In the Lewis structure of carbon monoxide, CO:",
@@ -8473,7 +8606,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "application",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/49.jpg",
+     "lec": "Chemical bonds",
+     "n": 49
+    }
+   ]
   },
   {
    "q": "A hydrogen atom reaches a stable structure by:",
@@ -8502,7 +8642,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/50.jpg",
+     "lec": "Chemical bonds",
+     "n": 50
+    }
+   ]
   },
   {
    "q": "Which ions show the limits of the octet model?",
@@ -8535,7 +8682,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "understanding",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/50.jpg",
+     "lec": "Chemical bonds",
+     "n": 50
+    }
+   ]
   },
   {
    "q": "Valence is defined as:",
@@ -8597,7 +8751,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/53.jpg",
+     "lec": "Chemical bonds",
+     "n": 53
+    }
+   ]
   },
   {
    "q": "Side overlap of two 2px orbitals gives:",
@@ -9185,7 +9346,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/15.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "What does the arrowed box stand for?",
@@ -9304,7 +9472,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/04.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "In tincture of iodine, the solvent is:",
@@ -9333,7 +9508,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/06.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Classified by the physical states of solute and solvent, solutions fall into how many types?",
@@ -9362,7 +9544,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "understanding",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/07.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "A true solution:",
@@ -9395,7 +9584,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/09.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "In a dilute aqueous solution, 1 ppm equals:",
@@ -9540,7 +9736,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "application",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/15.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Which concentration expressions do not depend on temperature?",
@@ -9602,7 +9805,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "application",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/14.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "The normality of a 0.5 M H₂SO₄ solution is:",
@@ -9631,7 +9841,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "application",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/15.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "10 g of glucose is dissolved in 90 g of water. The mass percentage of glucose is:",
@@ -9784,7 +10001,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/20.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "About what share of the human body is water?",
@@ -9813,7 +10037,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/21.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "Which solutes give an aqueous solution that conducts electricity?",
@@ -9846,7 +10077,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "understanding",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/22.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "A supersaturated solution:",
@@ -9879,7 +10117,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "understanding",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/24.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "Water is called amphoteric because it:",
@@ -9937,7 +10182,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "application",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/32.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "What is the pH of a 0.01 M HCl solution?",
@@ -10024,7 +10276,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "application",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/51.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 51
+    }
+   ]
   },
   {
    "q": "The pH of a 10⁻⁸ M HCl solution is not 8 because:",

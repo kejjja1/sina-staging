@@ -563,7 +563,14 @@ SINA.lectures["parasito-intro"] = {
     "Short direct cycle"
    ],
    "answer": 1,
-   "why": "The arrow points to: Long direct cycle. Monoxenous but eggs or larvae must mature in the environment: Ancylostoma."
+   "why": "The arrow points to: Long direct cycle. Monoxenous but eggs or larvae must mature in the environment: Ancylostoma.",
+   "slides": [
+    {
+     "src": "files/slides/parasito-intro/32.jpg",
+     "lec": "Introduction to parasitology",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -587,7 +594,14 @@ SINA.lectures["parasito-intro"] = {
     "Long direct cycle"
    ],
    "answer": 0,
-   "why": "The arrow points to: Parasitic dead end. The parasite reaches an unusual host where it cannot complete its cycle."
+   "why": "The arrow points to: Parasitic dead end. The parasite reaches an unusual host where it cannot complete its cycle.",
+   "slides": [
+    {
+     "src": "files/slides/parasito-intro/09.jpg",
+     "lec": "Introduction to parasitology",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -611,7 +625,14 @@ SINA.lectures["parasito-intro"] = {
     "Parasitic dead end"
    ],
    "answer": 2,
-   "why": "The arrow points to: Intermediate host. Carries larval or asexual forms that become infective for the definitive host."
+   "why": "The arrow points to: Intermediate host. Carries larval or asexual forms that become infective for the definitive host.",
+   "slides": [
+    {
+     "src": "files/slides/parasito-intro/21.jpg",
+     "lec": "Introduction to parasitology",
+     "n": 21
+    }
+   ]
   }
  ],
  "cards": [
@@ -1233,7 +1254,14 @@ SINA.lectures["parasito-diagnosis"] = {
     "Parasitological stool exam"
    ],
    "answer": 3,
-   "why": "The arrow points to: Parasitological stool exam. Gold standard for intestinal parasites: macroscopy, fresh exam, Lugol/MIF staining, two concentration methods; repeat 3 times."
+   "why": "The arrow points to: Parasitological stool exam. Gold standard for intestinal parasites: macroscopy, fresh exam, Lugol/MIF staining, two concentration methods; repeat 3 times.",
+   "slides": [
+    {
+     "src": "files/slides/parasito-diagnosis/23.jpg",
+     "lec": "Diagnosis in parasitology",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -1281,7 +1309,14 @@ SINA.lectures["parasito-diagnosis"] = {
     "Immunology"
    ],
    "answer": 0,
-   "why": "The arrow points to: Thick drop. Concentration technique; WHO reference for malaria; also trypanosomes and microfilariae."
+   "why": "The arrow points to: Thick drop. Concentration technique; WHO reference for malaria; also trypanosomes and microfilariae.",
+   "slides": [
+    {
+     "src": "files/slides/parasito-diagnosis/41.jpg",
+     "lec": "Diagnosis in parasitology",
+     "n": 41
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -1943,7 +1978,14 @@ SINA.lectures["parasito-amoebiasis"] = {
     "Histolytica form"
    ],
    "answer": 1,
-   "why": "The arrow points to: Amoebic dysentery. 10-15 mucous, bloody stools a day with colic (épreinte) and tenesmus; incubation 1-4 weeks."
+   "why": "The arrow points to: Amoebic dysentery. 10-15 mucous, bloody stools a day with colic (épreinte) and tenesmus; incubation 1-4 weeks.",
+   "slides": [
+    {
+     "src": "files/slides/parasito-amoebiasis/18.jpg",
+     "lec": "Amoebiasis",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -1955,7 +1997,14 @@ SINA.lectures["parasito-amoebiasis"] = {
     "Amoebic dysentery"
    ],
    "answer": 0,
-   "why": "The arrow points to: Hepatic amoebiasis. Via the portal vein, within 5 months of dysentery in 95%: fever 39-40 °C, painful hepatomegaly, right upper pain."
+   "why": "The arrow points to: Hepatic amoebiasis. Via the portal vein, within 5 months of dysentery in 95%: fever 39-40 °C, painful hepatomegaly, right upper pain.",
+   "slides": [
+    {
+     "src": "files/slides/parasito-amoebiasis/19.jpg",
+     "lec": "Amoebiasis",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -1967,7 +2016,14 @@ SINA.lectures["parasito-amoebiasis"] = {
     "Histolytica form"
    ],
    "answer": 2,
-   "why": "The arrow points to: Pulmonary amoebiasis. Spread through the diaphragm from a liver abscess; vomica of chocolate-brown material."
+   "why": "The arrow points to: Pulmonary amoebiasis. Spread through the diaphragm from a liver abscess; vomica of chocolate-brown material.",
+   "slides": [
+    {
+     "src": "files/slides/parasito-amoebiasis/22.jpg",
+     "lec": "Amoebiasis",
+     "n": 22
+    }
+   ]
   }
  ],
  "cards": [
@@ -2561,7 +2617,14 @@ SINA.lectures["parasito-flagellates"] = {
     "Trichomonas vaginalis"
    ],
    "answer": 2,
-   "why": "The arrow points to: Giardia cyst. Oval, thick-walled, 4 nuclei; resists bleach; the infective form."
+   "why": "The arrow points to: Giardia cyst. Oval, thick-walled, 4 nuclei; resists bleach; the infective form.",
+   "slides": [
+    {
+     "src": "files/slides/parasito-flagellates/05.jpg",
+     "lec": "Intestinal and urogenital flagellates",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2585,7 +2648,14 @@ SINA.lectures["parasito-flagellates"] = {
     "Giardia cyst"
    ],
    "answer": 1,
-   "why": "The arrow points to: Trichomonas vaginalis. Pear-shaped, 4 anterior flagella and an undulating membrane; no cyst; sexually transmitted."
+   "why": "The arrow points to: Trichomonas vaginalis. Pear-shaped, 4 anterior flagella and an undulating membrane; no cyst; sexually transmitted.",
+   "slides": [
+    {
+     "src": "files/slides/parasito-flagellates/13.jpg",
+     "lec": "Intestinal and urogenital flagellates",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2597,7 +2667,14 @@ SINA.lectures["parasito-flagellates"] = {
     "Trichomonas vaginalis"
    ],
    "answer": 0,
-   "why": "The arrow points to: Trichomoniasis. Women: vaginitis with frothy greenish foul discharge, pruritus, dysuria, dyspareunia; men often asymptomatic urethritis."
+   "why": "The arrow points to: Trichomoniasis. Women: vaginitis with frothy greenish foul discharge, pruritus, dysuria, dyspareunia; men often asymptomatic urethritis.",
+   "slides": [
+    {
+     "src": "files/slides/parasito-flagellates/14.jpg",
+     "lec": "Intestinal and urogenital flagellates",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -3195,7 +3272,14 @@ SINA.lectures["parasito-coccidiosis"] = {
     "Cryptosporidium"
    ],
    "answer": 3,
-   "why": "The arrow points to: Cryptosporidium. C. hominis and C. parvum; oocysts infective at once, resist chlorination; waterborne epidemics; chronic in AIDS (CD4 < 100)."
+   "why": "The arrow points to: Cryptosporidium. C. hominis and C. parvum; oocysts infective at once, resist chlorination; waterborne epidemics; chronic in AIDS (CD4 < 100).",
+   "slides": [
+    {
+     "src": "files/slides/parasito-coccidiosis/05.jpg",
+     "lec": "Intestinal coccidioses and blastocystosis",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -3207,7 +3291,14 @@ SINA.lectures["parasito-coccidiosis"] = {
     "Blastocystis hominis"
    ],
    "answer": 2,
-   "why": "The arrow points to: Cyclospora cayetanensis. Tropical; oocysts must mature outside; raspberries, strawberries, basil; watery traveller's diarrhoea; cotrimoxazole."
+   "why": "The arrow points to: Cyclospora cayetanensis. Tropical; oocysts must mature outside; raspberries, strawberries, basil; watery traveller's diarrhoea; cotrimoxazole.",
+   "slides": [
+    {
+     "src": "files/slides/parasito-coccidiosis/15.jpg",
+     "lec": "Intestinal coccidioses and blastocystosis",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -3992,7 +4083,14 @@ SINA.lectures["parasito-malaria"] = {
     "Malaria attack"
    ],
    "answer": 1,
-   "why": "The arrow points to: Erythrocytic cycle. Merozoites invade red cells, feed on haemoglobin and multiply; P. falciparum infects red cells of all ages."
+   "why": "The arrow points to: Erythrocytic cycle. Merozoites invade red cells, feed on haemoglobin and multiply; P. falciparum infects red cells of all ages.",
+   "slides": [
+    {
+     "src": "files/slides/parasito-malaria/13.jpg",
+     "lec": "Malaria",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -4774,7 +4872,14 @@ SINA.lectures["parasito-toxoplasmosis"] = {
     "Congenital transmission"
    ],
    "answer": 1,
-   "why": "The arrow points to: Oocyst. Sporulates in soil (2 sporocysts × 4 sporozoites) and stays infective for about a year."
+   "why": "The arrow points to: Oocyst. Sporulates in soil (2 sporocysts × 4 sporozoites) and stays infective for about a year.",
+   "slides": [
+    {
+     "src": "files/slides/parasito-toxoplasmosis/07.jpg",
+     "lec": "Toxoplasmosis",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -4786,7 +4891,14 @@ SINA.lectures["parasito-toxoplasmosis"] = {
     "Congenital transmission"
    ],
    "answer": 1,
-   "why": "The arrow points to: Tissue cyst. Bradyzoites in brain, muscle and eye; destroyed by 50 °C for 30 min or freezing at −20 °C for 24 h."
+   "why": "The arrow points to: Tissue cyst. Bradyzoites in brain, muscle and eye; destroyed by 50 °C for 30 min or freezing at −20 °C for 24 h.",
+   "slides": [
+    {
+     "src": "files/slides/parasito-toxoplasmosis/06.jpg",
+     "lec": "Toxoplasmosis",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -4798,7 +4910,14 @@ SINA.lectures["parasito-toxoplasmosis"] = {
     "Congenital transmission"
    ],
    "answer": 0,
-   "why": "The arrow points to: Intermediate host. Only the asexual cycle; humans are a parasitic dead end."
+   "why": "The arrow points to: Intermediate host. Only the asexual cycle; humans are a parasitic dead end.",
+   "slides": [
+    {
+     "src": "files/slides/parasito-toxoplasmosis/08.jpg",
+     "lec": "Toxoplasmosis",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -5588,7 +5707,14 @@ SINA.lectures["parasito-leishmaniasis"] = {
     "Amastigote"
    ],
    "answer": 1,
-   "why": "The arrow points to: Reservoirs. Dogs (L. infantum), rodents (L. major), humans (L. tropica, L. donovani)."
+   "why": "The arrow points to: Reservoirs. Dogs (L. infantum), rodents (L. major), humans (L. tropica, L. donovani).",
+   "slides": [
+    {
+     "src": "files/slides/parasito-leishmaniasis/42.jpg",
+     "lec": "Leishmaniasis",
+     "n": 42
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -5600,7 +5726,14 @@ SINA.lectures["parasito-leishmaniasis"] = {
     "Reservoirs"
    ],
    "answer": 0,
-   "why": "The arrow points to: Visceral leishmaniasis. L. infantum in children around the Mediterranean: fever, pallor, splenomegaly, pancytopenia; fatal without treatment."
+   "why": "The arrow points to: Visceral leishmaniasis. L. infantum in children around the Mediterranean: fever, pallor, splenomegaly, pancytopenia; fatal without treatment.",
+   "slides": [
+    {
+     "src": "files/slides/parasito-leishmaniasis/51.jpg",
+     "lec": "Leishmaniasis",
+     "n": 51
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6230,7 +6363,14 @@ SINA.lectures["parasito-nematodes"] = {
     "Ascaris lumbricoides"
    ],
    "answer": 3,
-   "why": "The arrow points to: Ascaris lumbricoides. Large worm (15-35 cm) of the small intestine; eggs mature in soil; larvae migrate through the lungs."
+   "why": "The arrow points to: Ascaris lumbricoides. Large worm (15-35 cm) of the small intestine; eggs mature in soil; larvae migrate through the lungs.",
+   "slides": [
+    {
+     "src": "files/slides/parasito-nematodes/14.jpg",
+     "lec": "Intestinal nematodes: pinworm, Ascaris, whipworm",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -7508,7 +7648,14 @@ SINA.lectures["parasito-distomatosis"] = {
     "Egg"
    ],
    "answer": 0,
-   "why": "The arrow points to: Adult fluke. Leaf-shaped hermaphrodite with oral and ventral suckers, attached in the bile ducts."
+   "why": "The arrow points to: Adult fluke. Leaf-shaped hermaphrodite with oral and ventral suckers, attached in the bile ducts.",
+   "slides": [
+    {
+     "src": "files/slides/parasito-distomatosis/06.jpg",
+     "lec": "Distomatoses (flukes)",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -7532,7 +7679,14 @@ SINA.lectures["parasito-distomatosis"] = {
     "Invasion phase"
    ],
    "answer": 2,
-   "why": "The arrow points to: Intermediate host. The freshwater snail Lymnaea truncatula, where larval stages multiply."
+   "why": "The arrow points to: Intermediate host. The freshwater snail Lymnaea truncatula, where larval stages multiply.",
+   "slides": [
+    {
+     "src": "files/slides/parasito-distomatosis/02.jpg",
+     "lec": "Distomatoses (flukes)",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -8224,7 +8378,14 @@ SINA.lectures["parasito-bilharzia"] = {
     "Intermediate host"
    ],
    "answer": 1,
-   "why": "The arrow points to: Egg. Embryonated, spined: terminal spine (S. haematobium), lateral spine (S. mansoni)."
+   "why": "The arrow points to: Egg. Embryonated, spined: terminal spine (S. haematobium), lateral spine (S. mansoni).",
+   "slides": [
+    {
+     "src": "files/slides/parasito-bilharzia/07.jpg",
+     "lec": "Schistosomiasis (bilharzia)",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -8236,7 +8397,14 @@ SINA.lectures["parasito-bilharzia"] = {
     "Egg"
    ],
    "answer": 2,
-   "why": "The arrow points to: Miracidium. Ciliated embryo hatching in warm, lit fresh water to find its snail."
+   "why": "The arrow points to: Miracidium. Ciliated embryo hatching in warm, lit fresh water to find its snail.",
+   "slides": [
+    {
+     "src": "files/slides/parasito-bilharzia/07.jpg",
+     "lec": "Schistosomiasis (bilharzia)",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -9059,7 +9227,14 @@ SINA.lectures["parasito-hydatidosis"] = {
     "Intermediate host"
    ],
    "answer": 0,
-   "why": "The arrow points to: Hydatid cyst. Pericyst (host tissue), ectocyst (cuticle), germinal endocyst making brood capsules and protoscolices; hydatid fluid and sand."
+   "why": "The arrow points to: Hydatid cyst. Pericyst (host tissue), ectocyst (cuticle), germinal endocyst making brood capsules and protoscolices; hydatid fluid and sand.",
+   "slides": [
+    {
+     "src": "files/slides/parasito-hydatidosis/22.jpg",
+     "lec": "Hydatidosis (hydatid cyst)",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -11779,7 +11954,14 @@ SINA.lectures["parasito-aspergillosis"] = {
     "Invasive pulmonary aspergillosis"
    ],
    "answer": 2,
-   "why": "The arrow points to: Immunoallergic forms. Aspergillary asthma (IgE), ABPA in asthma or cystic fibrosis, extrinsic allergic alveolitis (precipitins)."
+   "why": "The arrow points to: Immunoallergic forms. Aspergillary asthma (IgE), ABPA in asthma or cystic fibrosis, extrinsic allergic alveolitis (precipitins).",
+   "slides": [
+    {
+     "src": "files/slides/parasito-aspergillosis/18.jpg",
+     "lec": "Aspergillosis",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -12391,7 +12573,14 @@ SINA.lectures["parasito-pneumocystosis"] = {
     "Risk factors"
    ],
    "answer": 3,
-   "why": "The arrow points to: Risk factors. HIV with CD4 < 200, cancers, haemopathies, malnutrition, prematurity, T-cell deficiency, steroids, chemotherapy, immunosuppressants."
+   "why": "The arrow points to: Risk factors. HIV with CD4 < 200, cancers, haemopathies, malnutrition, prematurity, T-cell deficiency, steroids, chemotherapy, immunosuppressants.",
+   "slides": [
+    {
+     "src": "files/slides/parasito-pneumocystosis/02.jpg",
+     "lec": "Pneumocystosis",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",

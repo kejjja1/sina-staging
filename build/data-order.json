@@ -47,6 +47,7 @@
  "js/data/slidenotes.js",
  "js/data/qalias.js",
  "js/data/stepq.js",
+ "js/data/stepslides.js",
  "js/data/wardle.js",
  "js/data/wardle-slides.js",
  "js/data/wardle-more.js",

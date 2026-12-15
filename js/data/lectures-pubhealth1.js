@@ -329,7 +329,14 @@ SINA.lectures["pubhealth1-intro"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/16.jpg",
+     "lec": "Introduction to public health",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "In the emergency room case of the 17-year-old with a cut hand, which actions address his social health?",
@@ -583,7 +590,14 @@ SINA.lectures["pubhealth1-intro"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/16.jpg",
+     "lec": "Introduction to public health",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "In a community where many adults have hypertension and diabetes, a health centre launches blood pressure screening in workplaces and community centres. The lecture uses this as an example of:",
@@ -1001,7 +1015,14 @@ SINA.lectures["pubhealth1-intro"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/21.jpg",
+     "lec": "Introduction to public health",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "What change does the lecture place in 1870, at the end of the environmental approach?",
@@ -1222,7 +1243,14 @@ SINA.lectures["pubhealth1-intro"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/22.jpg",
+     "lec": "Introduction to public health",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "Which are criteria for calling a health issue a public health problem, according to the lecture?",
@@ -3949,7 +3977,14 @@ SINA.lectures["pubhealth1-approaches"] = {
     "accreditation-as-approach",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-approaches/34.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 34
+    }
+   ]
   },
   {
    "q": "According to the WHO definition, disease prevention includes measures that aim to:",
@@ -4530,7 +4565,14 @@ SINA.lectures["pubhealth1-approaches"] = {
     "pic-clinical-disease",
     "pic-consequences"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-approaches/11.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Characteristics of health promotion include:",
@@ -4668,7 +4710,14 @@ SINA.lectures["pubhealth1-approaches"] = {
     null,
     "pic-primary-prevention"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-approaches/10.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "A medical association lobbies members of parliament to vote a tax on sugary drinks. Which tool for building healthy public policy is this?",
@@ -4840,7 +4889,14 @@ SINA.lectures["pubhealth1-approaches"] = {
     "pic-consequences",
     "pic-subclinical-phase"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-approaches/14.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Health workers help residents of a neighbourhood identify their shared concerns and organise to address them. Which Ottawa pillar is this?",
@@ -6158,7 +6214,14 @@ SINA.lectures["pubhealth1-indicators"] = {
     "pic-prevalence",
     "pic-recovery"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-indicators/13.jpg",
+     "lec": "Health indicators and measures of disease frequency",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "In a survey, people are asked \"Have you ever had asthma?\" The proportion answering yes is:",
@@ -6301,7 +6364,14 @@ SINA.lectures["pubhealth1-indicators"] = {
     null,
     "pic-relationship"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-indicators/13.jpg",
+     "lec": "Health indicators and measures of disease frequency",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Cumulative incidence:",
@@ -6338,7 +6408,14 @@ SINA.lectures["pubhealth1-indicators"] = {
     "ci-as-density",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-indicators/23.jpg",
+     "lec": "Health indicators and measures of disease frequency",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "In city X, 50 breast cancers developed during 2010 among the 10,000 women over 40 years of age. The incidence is:",
@@ -6684,7 +6761,14 @@ SINA.lectures["pubhealth1-indicators"] = {
     null,
     "pic-death"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-indicators/28.jpg",
+     "lec": "Health indicators and measures of disease frequency",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "During an outbreak in a district of 60,000 people, 400 cases are diagnosed and 30 of them die within a month. The case fatality is:",
@@ -8274,7 +8358,14 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-epidemiology/34.jpg",
+     "lec": "Introduction to epidemiology",
+     "n": 34
+    }
+   ]
   },
   {
    "q": "Which aims does the 'application to prevention and control' in Last's definition refer to?",
@@ -8539,7 +8630,14 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-epidemiology/35.jpg",
+     "lec": "Introduction to epidemiology",
+     "n": 35
+    }
+   ]
   },
   {
    "q": "Participants with diabetes receive either a new medication or a placebo, and their blood sugar levels are compared. What makes this an experimental rather than a cohort study?",
@@ -8645,7 +8743,14 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-epidemiology/36.jpg",
+     "lec": "Introduction to epidemiology",
+     "n": 36
+    }
+   ]
   },
   {
    "q": "A district usually records 100 to 130 cases of diarrhoeal disease A each month and almost none of disease B. This month there are 120 cases of A and 9 of B. Which statements are correct?",
@@ -9290,7 +9395,14 @@ SINA.lectures["pubhealth1-biostat"] = {
     "paper": "y1-pubhealth-mock-biostat",
     "label": "Public health mock"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-biostat/05.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "If the p-value is less than 0.05, we:",
@@ -10192,7 +10304,14 @@ SINA.lectures["pubhealth1-biostat"] = {
    ],
    "level": "application",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-biostat/18.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Which statements about the interquartile range are correct?",
@@ -10256,7 +10375,14 @@ SINA.lectures["pubhealth1-biostat"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-biostat/05.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Systolic blood pressure in a sample has mean = 120 mmHg and SD = 12 mmHg. What is the coefficient of variation?",
@@ -10319,7 +10445,14 @@ SINA.lectures["pubhealth1-biostat"] = {
    ],
    "level": "application",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-biostat/16.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Which elements can be read from a boxplot?",
@@ -10617,7 +10750,14 @@ SINA.lectures["pubhealth1-biostat"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-biostat/05.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "A ward records these lengths of stay in days: 3, 4, 4, 5, 5, 6, 43. The manager reports a typical stay of 10 days. Which statements are correct?",

@@ -660,7 +660,14 @@ SINA.lectures["pharma-dynamics"] = {
     "Drug-receptor binding"
    ],
    "answer": 3,
-   "why": "The arrow points to: Drug-receptor binding. Usually reversible via hydrogen, ionic and van der Waals bonds; occasionally covalent and irreversible."
+   "why": "The arrow points to: Drug-receptor binding. Usually reversible via hydrogen, ionic and van der Waals bonds; occasionally covalent and irreversible.",
+   "slides": [
+    {
+     "src": "files/slides/pharma-dynamics/13.jpg",
+     "lec": "Pharmacodynamics",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -672,7 +679,14 @@ SINA.lectures["pharma-dynamics"] = {
     "Irreversible antagonist"
    ],
    "answer": 2,
-   "why": "The arrow points to: Full agonist. Binds and activates the receptor to give the maximal response (e.g. morphine)."
+   "why": "The arrow points to: Full agonist. Binds and activates the receptor to give the maximal response (e.g. morphine).",
+   "slides": [
+    {
+     "src": "files/slides/pharma-dynamics/46.jpg",
+     "lec": "Pharmacodynamics",
+     "n": 46
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -684,7 +698,14 @@ SINA.lectures["pharma-dynamics"] = {
     "Competitive antagonist"
    ],
    "answer": 2,
-   "why": "The arrow points to: Partial agonist. Lower efficacy at full occupancy (e.g. pentazocine, buprenorphine)."
+   "why": "The arrow points to: Partial agonist. Lower efficacy at full occupancy (e.g. pentazocine, buprenorphine).",
+   "slides": [
+    {
+     "src": "files/slides/pharma-dynamics/46.jpg",
+     "lec": "Pharmacodynamics",
+     "n": 46
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -720,7 +741,14 @@ SINA.lectures["pharma-dynamics"] = {
     "Full agonist"
    ],
    "answer": 2,
-   "why": "The arrow points to: Inverse agonist. Prefers the inactive state, reduces constitutive activity (nalmefene)."
+   "why": "The arrow points to: Inverse agonist. Prefers the inactive state, reduces constitutive activity (nalmefene).",
+   "slides": [
+    {
+     "src": "files/slides/pharma-dynamics/23.jpg",
+     "lec": "Pharmacodynamics",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -1584,7 +1612,14 @@ SINA.lectures["pharma-biotransformation"] = {
     "Parent drug"
    ],
    "answer": 0,
-   "why": "The arrow points to: CYP inducers. Speed metabolism: rifampin, phenytoin, carbamazepine, barbiturates, St John's wort, smoking (CYP1A), ethanol (CYP2E1)."
+   "why": "The arrow points to: CYP inducers. Speed metabolism: rifampin, phenytoin, carbamazepine, barbiturates, St John's wort, smoking (CYP1A), ethanol (CYP2E1).",
+   "slides": [
+    {
+     "src": "files/slides/pharma-biotransformation/16.jpg",
+     "lec": "Biotransformation (drug metabolism)",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2338,7 +2373,14 @@ SINA.lectures["pharma-trials"] = {
     "Phase 2"
    ],
    "answer": 2,
-   "why": "The arrow points to: Phase 1. 20-100 usually healthy volunteers; safety, dose-finding and pharmacokinetics; months to a year."
+   "why": "The arrow points to: Phase 1. 20-100 usually healthy volunteers; safety, dose-finding and pharmacokinetics; months to a year.",
+   "slides": [
+    {
+     "src": "files/slides/pharma-trials/42.jpg",
+     "lec": "Clinical trials and new drug development",
+     "n": 42
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2362,7 +2404,14 @@ SINA.lectures["pharma-trials"] = {
     "Phase 2"
    ],
    "answer": 0,
-   "why": "The arrow points to: Phase 3. Hundreds to thousands of patients, multicentre, usually double-blind against the standard treatment."
+   "why": "The arrow points to: Phase 3. Hundreds to thousands of patients, multicentre, usually double-blind against the standard treatment.",
+   "slides": [
+    {
+     "src": "files/slides/pharma-trials/44.jpg",
+     "lec": "Clinical trials and new drug development",
+     "n": 44
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2926,7 +2975,14 @@ SINA.lectures["pharma-vigilance"] = {
     "Expedited reporting"
    ],
    "answer": 1,
-   "why": "The arrow points to: Review. The regulator analyses data and identifies new, unexpected effects."
+   "why": "The arrow points to: Review. The regulator analyses data and identifies new, unexpected effects.",
+   "slides": [
+    {
+     "src": "files/slides/pharma-vigilance/09.jpg",
+     "lec": "Pharmacovigilance",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2938,7 +2994,14 @@ SINA.lectures["pharma-vigilance"] = {
     "Respond"
    ],
    "answer": 3,
-   "why": "The arrow points to: Respond. New warnings, label changes, safety announcements or withdrawal."
+   "why": "The arrow points to: Respond. New warnings, label changes, safety announcements or withdrawal.",
+   "slides": [
+    {
+     "src": "files/slides/pharma-vigilance/09.jpg",
+     "lec": "Pharmacovigilance",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2950,7 +3013,14 @@ SINA.lectures["pharma-vigilance"] = {
     "Collect"
    ],
    "answer": 1,
-   "why": "The arrow points to: Expedited reporting. Serious unexpected ADRs within 15 days; fatal or life-threatening ones within 7 calendar days."
+   "why": "The arrow points to: Expedited reporting. Serious unexpected ADRs within 15 days; fatal or life-threatening ones within 7 calendar days.",
+   "slides": [
+    {
+     "src": "files/slides/pharma-vigilance/12.jpg",
+     "lec": "Pharmacovigilance",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2962,7 +3032,14 @@ SINA.lectures["pharma-vigilance"] = {
     "Review"
    ],
    "answer": 2,
-   "why": "The arrow points to: Periodic reporting. Non-serious ADRs such as headache go into periodic safety reports."
+   "why": "The arrow points to: Periodic reporting. Non-serious ADRs such as headache go into periodic safety reports.",
+   "slides": [
+    {
+     "src": "files/slides/pharma-vigilance/12.jpg",
+     "lec": "Pharmacovigilance",
+     "n": 12
+    }
+   ]
   }
  ],
  "cards": [
@@ -3723,7 +3800,14 @@ SINA.lectures["pharma-interactions"] = {
     "Absorption interactions"
    ],
    "answer": 0,
-   "why": "The arrow points to: Distribution interactions. Displacement from plasma proteins; transporters at the blood-brain and other barriers."
+   "why": "The arrow points to: Distribution interactions. Displacement from plasma proteins; transporters at the blood-brain and other barriers.",
+   "slides": [
+    {
+     "src": "files/slides/pharma-interactions/15.jpg",
+     "lec": "Drug interactions",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -3747,7 +3831,14 @@ SINA.lectures["pharma-interactions"] = {
     "Absorption interactions"
    ],
    "answer": 2,
-   "why": "The arrow points to: Elimination interactions. Probenecid blocks OAT (longer penicillin half-life); gemfibrozil blocks OATP (more rosuvastatin)."
+   "why": "The arrow points to: Elimination interactions. Probenecid blocks OAT (longer penicillin half-life); gemfibrozil blocks OATP (more rosuvastatin).",
+   "slides": [
+    {
+     "src": "files/slides/pharma-interactions/15.jpg",
+     "lec": "Drug interactions",
+     "n": 15
+    }
+   ]
   }
  ],
  "cards": [
@@ -4519,7 +4610,14 @@ SINA.lectures["pharma-asthma"] = {
     "SMART therapy"
    ],
    "answer": 2,
-   "why": "The arrow points to: Leukotriene modifiers. Montelukast blocks cysteinyl leukotriene receptors: prophylaxis, exercise-induced bronchospasm."
+   "why": "The arrow points to: Leukotriene modifiers. Montelukast blocks cysteinyl leukotriene receptors: prophylaxis, exercise-induced bronchospasm.",
+   "slides": [
+    {
+     "src": "files/slides/pharma-asthma/48.jpg",
+     "lec": "Drugs for asthma and COPD",
+     "n": 48
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -4531,7 +4629,14 @@ SINA.lectures["pharma-asthma"] = {
     "Biologics"
    ],
    "answer": 0,
-   "why": "The arrow points to: PDE inhibitors. Theophylline (narrow window, TDM) and roflumilast (PDE4, COPD)."
+   "why": "The arrow points to: PDE inhibitors. Theophylline (narrow window, TDM) and roflumilast (PDE4, COPD).",
+   "slides": [
+    {
+     "src": "files/slides/pharma-asthma/50.jpg",
+     "lec": "Drugs for asthma and COPD",
+     "n": 50
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",

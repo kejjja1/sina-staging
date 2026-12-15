@@ -6946,7 +6946,14 @@ SINA.lectures["semio-resp-symptoms"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-symptoms/58.jpg",
+     "lec": "Respiratory clinical symptoms",
+     "n": 58
+    }
+   ]
   },
   {
    "q": "A 63-year-old smoker has coughed up mucous sputum every morning for years. Over the last 2 months his cough has changed: it is now there all day, it has a double tone, and his voice is hoarse. He has lost 5 kg. How should the change be read?",
@@ -13449,7 +13456,14 @@ SINA.lectures["semio-resp-syndromes"] = {
     "consolidation - definition"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/37.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "The alveolar opacity of a lung consolidation is:",
@@ -15787,7 +15801,14 @@ SINA.lectures["semio-resp-syndromes"] = {
     "mediastinal syndrome - circulatory signs"
    ],
    "level": "recall",
-   "sec": "s5"
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/65.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 65
+    }
+   ]
   },
   {
    "q": "Nervous signs of a mediastinal syndrome include:",
@@ -21786,7 +21807,14 @@ SINA.lectures["semio-cv-lhf"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-lhf/06.jpg",
+     "lec": "Left heart failure",
+     "n": 6
+    }
+   ]
   }
  ],
  "cards": [
@@ -37873,7 +37901,14 @@ SINA.lectures["semio-gi-hepatomegaly"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-hepatomegaly/23.jpg",
+     "lec": "Hepatomegaly",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "A 66-year-old has a firm mass in the epigastrium that moves down when he breathes in. A colleague calls it an enlarged left lobe of the liver, but you are not sure the mass belongs to the liver at all. Which test comes first?",
@@ -45301,7 +45336,14 @@ SINA.lectures["semio-gi-dysentery"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-dysentery/14.jpg",
+     "lec": "Dysentery",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "A 69-year-old man has had frequent small evacuations of mucus and blood with false urges for 3 months, and has lost 6 kg. He has no fever, has not travelled and has taken no antibiotics. On digital rectal examination there is a hard, irregular mass about 6 cm from the anus. Which test comes next?",
@@ -56445,7 +56487,14 @@ SINA.lectures["semio-gi-diarrhoea"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-diarrhoea/03.jpg",
+     "lec": "Diarrhoea",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Classification of diarrhoea by duration:",
@@ -56509,7 +56558,14 @@ SINA.lectures["semio-gi-diarrhoea"] = {
     "diarrhoea - false diarrhoea"
    ],
    "level": "vignette",
-   "sec": "s0"
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-diarrhoea/05.jpg",
+     "lec": "Diarrhoea",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Mechanisms of acute infectious diarrhoea:",
@@ -56545,7 +56601,14 @@ SINA.lectures["semio-gi-diarrhoea"] = {
     "acute diarrhoea - choleriform vs dysenteric"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-diarrhoea/08.jpg",
+     "lec": "Diarrhoea",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Clinical signs of dehydration in acute diarrhoea:",
@@ -56645,7 +56708,14 @@ SINA.lectures["semio-gi-diarrhoea"] = {
     "acute diarrhoea - indications for tests"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-diarrhoea/11.jpg",
+     "lec": "Diarrhoea",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Clinical examination in chronic diarrhoea:",
@@ -56678,7 +56748,14 @@ SINA.lectures["semio-gi-diarrhoea"] = {
     "chronic diarrhoea - physical examination"
    ],
    "level": "recall",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-diarrhoea/15.jpg",
+     "lec": "Diarrhoea",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "First-line tests in chronic diarrhoea:",
@@ -56714,7 +56791,14 @@ SINA.lectures["semio-gi-diarrhoea"] = {
     "chronic diarrhoea - first-line tests"
    ],
    "level": "recall",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-diarrhoea/16.jpg",
+     "lec": "Diarrhoea",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "A 34-year-old woman has had 2 months of post-prandial, imperious diarrhoea with food debris in the stools, weight loss despite a good appetite, palpitations and a fine tremor. Which second-line test targets the likely cause?",
@@ -56827,7 +56911,14 @@ SINA.lectures["semio-gi-diarrhoea"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-diarrhoea/17.jpg",
+     "lec": "Diarrhoea",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "Motor diarrhoea:",
@@ -56888,7 +56979,14 @@ SINA.lectures["semio-gi-diarrhoea"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-diarrhoea/18.jpg",
+     "lec": "Diarrhoea",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Osmotic diarrhoea:",
@@ -56924,7 +57022,14 @@ SINA.lectures["semio-gi-diarrhoea"] = {
     "chronic diarrhoea - osmotic"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-diarrhoea/18.jpg",
+     "lec": "Diarrhoea",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Exudative diarrhoea:",
@@ -56985,7 +57090,14 @@ SINA.lectures["semio-gi-diarrhoea"] = {
       "level": "vignette"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-diarrhoea/19.jpg",
+     "lec": "Diarrhoea",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "About the etiologies of chronic diarrhoea, all the following are true, EXCEPT:",
@@ -57161,7 +57273,14 @@ SINA.lectures["semio-gi-diarrhoea"] = {
     "diagram - osmotic diarrhoea"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-diarrhoea/18.jpg",
+     "lec": "Diarrhoea",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -57190,7 +57309,14 @@ SINA.lectures["semio-gi-diarrhoea"] = {
     "diagram - secretory diarrhoea"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-diarrhoea/19.jpg",
+     "lec": "Diarrhoea",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -57219,7 +57345,14 @@ SINA.lectures["semio-gi-diarrhoea"] = {
     "diagram - malabsorptive diarrhoea"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-diarrhoea/17.jpg",
+     "lec": "Diarrhoea",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -57248,7 +57381,14 @@ SINA.lectures["semio-gi-diarrhoea"] = {
     "diagram - motor diarrhoea"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-diarrhoea/18.jpg",
+     "lec": "Diarrhoea",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "A 41-year-old has had profuse watery diarrhoea for 3 months, without blood. Admitted for tests, he is kept fasting for 48 hours and still passes about 2 litres of watery stool a day. Which mechanism and cause fit best?",
@@ -59034,7 +59174,14 @@ SINA.lectures["semio-gi-dysphagia"] = {
     "diagram - oral phase"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-dysphagia/04.jpg",
+     "lec": "Dysphagia",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -59063,7 +59210,14 @@ SINA.lectures["semio-gi-dysphagia"] = {
     "diagram - pharyngeal phase"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-dysphagia/04.jpg",
+     "lec": "Dysphagia",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -59092,7 +59246,14 @@ SINA.lectures["semio-gi-dysphagia"] = {
     "diagram - oesophageal phase"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-dysphagia/04.jpg",
+     "lec": "Dysphagia",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -59121,7 +59282,14 @@ SINA.lectures["semio-gi-dysphagia"] = {
     "diagram - oropharyngeal dysphagia"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-dysphagia/06.jpg",
+     "lec": "Dysphagia",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -59150,7 +59318,14 @@ SINA.lectures["semio-gi-dysphagia"] = {
     "diagram - oesophageal dysphagia"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-dysphagia/06.jpg",
+     "lec": "Dysphagia",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -59208,7 +59383,14 @@ SINA.lectures["semio-gi-dysphagia"] = {
     "diagram - motor dysphagia"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-dysphagia/16.jpg",
+     "lec": "Dysphagia",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -61696,7 +61878,14 @@ SINA.lectures["semio-gi-gerd"] = {
     "diagram - alarm signs"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-gerd/12.jpg",
+     "lec": "Gastro-oesophageal reflux disease",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "A 56-year-old man has had a burning that rises behind his sternum after meals, with acid regurgitation, for 4 months. He has no difficulty or pain on swallowing, no bleeding, no weight loss and no anaemia. Which approach fits?",
@@ -61812,7 +62001,14 @@ SINA.lectures["semio-gi-gerd"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-gerd/15.jpg",
+     "lec": "Gastro-oesophageal reflux disease",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "A 39-year-old man has had typical reflux for 2 years, well controlled on treatment. At today's visit he lists some new complaints. Which of them call for upper GI endoscopy?",
@@ -62597,7 +62793,14 @@ SINA.lectures["semio-gi-bleeding"] = {
     "diagram - melaena"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-bleeding/07.jpg",
+     "lec": "Gastrointestinal bleeding",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",

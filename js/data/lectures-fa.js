@@ -647,7 +647,14 @@ SINA.lectures["fa-protection"] = {
    "tags": [
     "first aid sequence"
    ],
-   "level": "recall"
+   "level": "recall",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/08.jpg",
+     "lec": "Protection and alert",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Which does the lecture list as scene hazards? (choose all)",
@@ -1856,7 +1863,14 @@ SINA.lectures["fa-protection"] = {
    "tags": [
     "first aid sequence"
    ],
-   "level": "recall"
+   "level": "recall",
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/27.jpg",
+     "lec": "Protection and alert",
+     "n": 27
+    }
+   ]
   },
   {
    "q": "How are the hands placed for a head tilt with chin lift?",
@@ -4888,7 +4902,14 @@ SINA.lectures["fa-cardiac-arrest"] = {
     "bls-sequence",
     "bls-sequence"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-cardiac-arrest/22.jpg",
+     "lec": "Cardiac arrest",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "What does the arrowed box stand for?",
@@ -8160,7 +8181,14 @@ SINA.lectures["fa-trauma-burns"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-trauma-burns/04.jpg",
+     "lec": "Trauma injuries and burns",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "When should a first aider suspect a cervical spine injury?",
@@ -8354,7 +8382,14 @@ SINA.lectures["fa-trauma-burns"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-trauma-burns/06.jpg",
+     "lec": "Trauma injuries and burns",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "General splinting guidelines:",
@@ -8519,7 +8554,14 @@ SINA.lectures["fa-trauma-burns"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-trauma-burns/15.jpg",
+     "lec": "Trauma injuries and burns",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Why should motorcycle and motorsport helmets be removed in the prehospital setting?",
@@ -9750,7 +9792,14 @@ SINA.lectures["fa-trauma-burns"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/fa-trauma-burns/05.jpg",
+     "lec": "Trauma injuries and burns",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Two trained first aiders start to remove the full-face helmet of a motorcyclist who is breathing and drowsy. The second rescuer has cut the strap and holds the head in line from below. As the first spreads the helmet over the ears, the rider says that both his arms are tingling. What now?",
@@ -14717,7 +14766,14 @@ SINA.lectures["fa-cardiovascular"] = {
     "shock-diagram",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-cardiovascular/28.jpg",
+     "lec": "Cardiovascular function: shock",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "Which family of shock does the arrowed box show?",
@@ -14807,7 +14863,14 @@ SINA.lectures["fa-cardiovascular"] = {
     "shock-diagram",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-cardiovascular/34.jpg",
+     "lec": "Cardiovascular function: shock",
+     "n": 34
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -14837,7 +14900,14 @@ SINA.lectures["fa-cardiovascular"] = {
     "shock-diagram",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-cardiovascular/20.jpg",
+     "lec": "Cardiovascular function: shock",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "A 25-year-old with a closed femur fracture after a motorbike crash has a blood pressure of 118/76 mmHg, a heart rate of 124 a minute, cold pale hands, a capillary refill of 4 seconds and a lactate of 3.6 mmol/L. His neck veins are flat. A colleague says his normal pressure rules out shock. What is the right reading?",
@@ -16022,7 +16092,14 @@ SINA.lectures["fa-respiratory"] = {
     "Airways: obstruction"
    ],
    "answer": 0,
-   "why": "The arrow points to: alveoli and capillaries. Pneumonia, pulmonary oedema, fibrosis, embolism."
+   "why": "The arrow points to: alveoli and capillaries. Pneumonia, pulmonary oedema, fibrosis, embolism.",
+   "slides": [
+    {
+     "src": "files/slides/fa-respiratory/03.jpg",
+     "lec": "Respiratory function: hypoxaemia and hypercapnia",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -16046,7 +16123,14 @@ SINA.lectures["fa-respiratory"] = {
     "Control and pump: hypoventilation"
    ],
    "answer": 2,
-   "why": "The arrow points to: the A–a gradient. Normal → hypoventilation; high → V/Q mismatch, shunt or diffusion."
+   "why": "The arrow points to: the A–a gradient. Normal → hypoventilation; high → V/Q mismatch, shunt or diffusion.",
+   "slides": [
+    {
+     "src": "files/slides/fa-respiratory/67.jpg",
+     "lec": "Respiratory function: hypoxaemia and hypercapnia",
+     "n": 67
+    }
+   ]
   },
   {
    "q": "A patient with Guillain–Barré syndrome becomes hypoxaemic. Which blood gas pattern fits the failing component?",
@@ -17857,7 +17941,14 @@ SINA.lectures["fa-renal"] = {
     "gfr-formula",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-renal/14.jpg",
+     "lec": "Renal function: acute kidney injury",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Which forces oppose glomerular filtration?",
@@ -19474,7 +19565,14 @@ SINA.lectures["fa-renal"] = {
     "diagram-box",
     "diagram-box"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-renal/15.jpg",
+     "lec": "Renal function: acute kidney injury",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Which label belongs at the arrow?",
@@ -19504,7 +19602,14 @@ SINA.lectures["fa-renal"] = {
     "diagram-box",
     "diagram-box"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-renal/14.jpg",
+     "lec": "Renal function: acute kidney injury",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Identify the box marked by the arrow.",
@@ -21875,7 +21980,14 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-endocrine/31.jpg",
+     "lec": "Endocrine function: endocrine crises",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "Which element of the figure does the arrow mark?",
@@ -21935,7 +22047,14 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-endocrine/25.jpg",
+     "lec": "Endocrine function: endocrine crises",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "Which label is at the arrow?",
@@ -22725,7 +22844,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "understanding",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/44.jpg",
+     "lec": "Immune function",
+     "n": 44
+    }
+   ]
   },
   {
    "q": "Innate immunity: (choose all)",
@@ -22759,7 +22885,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/24.jpg",
+     "lec": "Immune function",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "The two principal types of innate immune reaction are: (choose all)",
@@ -22792,7 +22925,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/10.jpg",
+     "lec": "Immune function",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Inflammation brings leukocytes and plasma proteins to a site of infection. Against which targets does it act mainly?",
@@ -22821,7 +22961,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "understanding",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/10.jpg",
+     "lec": "Immune function",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Innate defence against intracellular viruses relies on: (choose all)",
@@ -22854,7 +23001,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/10.jpg",
+     "lec": "Immune function",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "At the portals of entry of microbes, the earliest innate defences are: (choose all)",
@@ -22950,7 +23104,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/14.jpg",
+     "lec": "Immune function",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Pattern recognition receptors are located: (choose all)",
@@ -22984,7 +23145,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/14.jpg",
+     "lec": "Immune function",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "The phagocytes recruited to sites of infection are: (choose all)",
@@ -23050,7 +23218,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "understanding",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/24.jpg",
+     "lec": "Immune function",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "How long do effective adaptive immune responses take to develop?",
@@ -23079,7 +23254,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/24.jpg",
+     "lec": "Immune function",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "In immune homeostasis, macrophages clear dead or altered cells through: (choose all)",
@@ -23208,7 +23390,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/30.jpg",
+     "lec": "Immune function",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "Selective IgA deficiency: (choose all)",
@@ -23242,7 +23431,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "understanding",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/30.jpg",
+     "lec": "Immune function",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "A 3-month-old infant has had repeated severe infections since birth. Blood tests show almost no T or B lymphocytes. Which statements are correct? (choose all)",
@@ -23275,7 +23471,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "vignette",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/30.jpg",
+     "lec": "Immune function",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "Treatments of primary immunodeficiencies listed in the lecture include: (choose all)",
@@ -23308,7 +23511,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/30.jpg",
+     "lec": "Immune function",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "Causes of secondary immunodeficiency include: (choose all)",
@@ -23370,7 +23580,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/31.jpg",
+     "lec": "Immune function",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "A transplant recipient on long-term immunosuppressants is followed for secondary immunodeficiency. Which clinical consequences should be expected? (choose all)",
@@ -23404,7 +23621,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "application",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/32.jpg",
+     "lec": "Immune function",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "Management of a secondary immunodeficiency includes: (choose all)",
@@ -23437,7 +23661,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/32.jpg",
+     "lec": "Immune function",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "A personal or familial tendency to produce IgE in response to low doses of allergens, with asthma, eczema or dermatitis, is called:",
@@ -23466,7 +23697,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/33.jpg",
+     "lec": "Immune function",
+     "n": 33
+    }
+   ]
   },
   {
    "q": "In type I hypersensitivity, what happens at the second exposure to the allergen?",
@@ -23495,7 +23733,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "understanding",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/34.jpg",
+     "lec": "Immune function",
+     "n": 34
+    }
+   ]
   },
   {
    "q": "A woman eats a cake containing peanuts. Within minutes she has urticaria, wheezing and a falling blood pressure. She has received intramuscular adrenaline in the thigh and lies supine with her legs raised. What else does her immediate treatment include? (choose all)",
@@ -23529,7 +23774,14 @@ SINA.lectures["fa-immune"] = {
     2,
     3
    ],
-   "multi": true
+   "multi": true,
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/35.jpg",
+     "lec": "Immune function",
+     "n": 35
+    }
+   ]
   },
   {
    "q": "Clinical signs of anaphylaxis include: (choose all)",
@@ -23563,7 +23815,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/35.jpg",
+     "lec": "Immune function",
+     "n": 35
+    }
+   ]
   },
   {
    "q": "Immediate management steps in anaphylaxis include:",
@@ -23607,7 +23866,14 @@ SINA.lectures["fa-immune"] = {
     "start": 0,
     "end": 120,
     "caption": "Giving intramuscular adrenaline with an auto-injector in anaphylaxis"
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/35.jpg",
+     "lec": "Immune function",
+     "n": 35
+    }
+   ]
   },
   {
    "q": "Regarding the autoimmune diseases described in the lecture: (choose all)",
@@ -23641,7 +23907,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/37.jpg",
+     "lec": "Immune function",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "Autoimmune diseases involve:",
@@ -23679,7 +23952,14 @@ SINA.lectures["fa-immune"] = {
     "paper": "fa-vital-mock-2",
     "label": "Vital Functions mock 2"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/36.jpg",
+     "lec": "Immune function",
+     "n": 36
+    }
+   ]
   },
   {
    "q": "In anti-tumour immune surveillance: (choose all)",
@@ -23712,7 +23992,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "understanding",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/38.jpg",
+     "lec": "Immune function",
+     "n": 38
+    }
+   ]
   },
   {
    "q": "Tumour immune escape mechanisms include:",
@@ -23750,7 +24037,14 @@ SINA.lectures["fa-immune"] = {
     "paper": "fa-vital-mock-2",
     "label": "Vital Functions mock 2"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/39.jpg",
+     "lec": "Immune function",
+     "n": 39
+    }
+   ]
   },
   {
    "q": "Immunotherapies that follow from tumour escape mechanisms include: (choose all)",
@@ -23784,7 +24078,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/39.jpg",
+     "lec": "Immune function",
+     "n": 39
+    }
+   ]
   },
   {
    "q": "Vaccination: (choose all)",
@@ -23879,7 +24180,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "understanding",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/41.jpg",
+     "lec": "Immune function",
+     "n": 41
+    }
+   ]
   },
   {
    "q": "A kidney graft turns dark and thromboses within minutes of being connected to the recipient's circulation. What causes this rejection?",
@@ -23941,7 +24249,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/42.jpg",
+     "lec": "Immune function",
+     "n": 42
+    }
+   ]
   },
   {
    "q": "Regarding immunosuppressive drugs: (choose all)",
@@ -23974,7 +24289,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/43.jpg",
+     "lec": "Immune function",
+     "n": 43
+    }
+   ]
   },
   {
    "q": "Risks of long-term immunosuppression include: (choose all)",
@@ -24008,7 +24330,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/43.jpg",
+     "lec": "Immune function",
+     "n": 43
+    }
+   ]
   },
   {
    "q": "In the immune function figure, which element is at the arrow?",
@@ -25076,7 +25405,14 @@ SINA.lectures["fa-digestive"] = {
     null,
     "gi-vs-liver-function"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-digestive/48.jpg",
+     "lec": "Digestive and nutrition function",
+     "n": 48
+    }
+   ]
   },
   {
    "q": "Which stimuli trigger thirst?",
@@ -26533,7 +26869,14 @@ SINA.lectures["fa-digestive"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-digestive/12.jpg",
+     "lec": "Digestive and nutrition function",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Which box of the figure is at the arrow?",
@@ -26563,7 +26906,14 @@ SINA.lectures["fa-digestive"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-digestive/21.jpg",
+     "lec": "Digestive and nutrition function",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "Name the element the arrow points to.",

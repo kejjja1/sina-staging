@@ -2336,7 +2336,14 @@ SINA.lectures["anat2-colon"] = {
     "Superior mesenteric artery"
    ],
    "answer": 3,
-   "why": "The arrow points to: Superior mesenteric artery. Supplies the caecum, appendix, ascending colon and proximal two thirds of the transverse colon."
+   "why": "The arrow points to: Superior mesenteric artery. Supplies the caecum, appendix, ascending colon and proximal two thirds of the transverse colon.",
+   "slides": [
+    {
+     "src": "files/slides/anat2-colon/17.jpg",
+     "lec": "The colon and appendix",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -3081,7 +3088,14 @@ SINA.lectures["anat2-liver"] = {
     "Main portal fissure"
    ],
    "answer": 0,
-   "why": "The arrow points to: Right hepatic vein. Runs in the right portal fissure between right sectors."
+   "why": "The arrow points to: Right hepatic vein. Runs in the right portal fissure between right sectors.",
+   "slides": [
+    {
+     "src": "files/slides/anat2-liver/51.jpg",
+     "lec": "The liver",
+     "n": 51
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -3749,7 +3763,14 @@ SINA.lectures["anat2-biliary"] = {
     "Gallbladder"
    ],
    "answer": 2,
-   "why": "The arrow points to: Ampulla. Joins the pancreatic duct and opens at the major duodenal papilla; the sphincter of Oddi controls release."
+   "why": "The arrow points to: Ampulla. Joins the pancreatic duct and opens at the major duodenal papilla; the sphincter of Oddi controls release.",
+   "slides": [
+    {
+     "src": "files/slides/anat2-biliary/33.jpg",
+     "lec": "The biliary system",
+     "n": 33
+    }
+   ]
   }
  ],
  "cards": [
@@ -4109,7 +4130,14 @@ SINA.lectures["anat2-pancreas"] = {
     "T8-T9"
    ],
    "answer": 2,
-   "why": "Retroperitoneal."
+   "why": "Retroperitoneal.",
+   "slides": [
+    {
+     "src": "files/slides/anat2-pancreas/02.jpg",
+     "lec": "The pancreas",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "The pancreatic islets secrete:",
@@ -4357,7 +4385,14 @@ SINA.lectures["anat2-pancreas"] = {
     "Neck"
    ],
    "answer": 0,
-   "why": "The arrow points to: Head. Embraced by the C of the duodenum, right of the SMV; rests on the IVC and left renal vein; the bile duct grooves its posterosuperior surface."
+   "why": "The arrow points to: Head. Embraced by the C of the duodenum, right of the SMV; rests on the IVC and left renal vein; the bile duct grooves its posterosuperior surface.",
+   "slides": [
+    {
+     "src": "files/slides/anat2-pancreas/08.jpg",
+     "lec": "The pancreas",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -4381,7 +4416,14 @@ SINA.lectures["anat2-pancreas"] = {
     "Tail"
    ],
    "answer": 2,
-   "why": "The arrow points to: Neck. Short; the portal vein forms behind it from the SMV and splenic vein."
+   "why": "The arrow points to: Neck. Short; the portal vein forms behind it from the SMV and splenic vein.",
+   "slides": [
+    {
+     "src": "files/slides/anat2-pancreas/13.jpg",
+     "lec": "The pancreas",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -4985,7 +5027,14 @@ SINA.lectures["anat2-spleen"] = {
     "Spleen"
    ],
    "answer": 1,
-   "why": "The arrow points to: Gastrosplenic ligament. From the greater curvature; carries the short gastric and left gastroepiploic vessels."
+   "why": "The arrow points to: Gastrosplenic ligament. From the greater curvature; carries the short gastric and left gastroepiploic vessels.",
+   "slides": [
+    {
+     "src": "files/slides/anat2-spleen/14.jpg",
+     "lec": "The spleen",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -4997,7 +5046,14 @@ SINA.lectures["anat2-spleen"] = {
     "Splenorenal ligament"
    ],
    "answer": 3,
-   "why": "The arrow points to: Splenorenal ligament. From the left kidney; carries the splenic vessels and the tail of the pancreas."
+   "why": "The arrow points to: Splenorenal ligament. From the left kidney; carries the splenic vessels and the tail of the pancreas.",
+   "slides": [
+    {
+     "src": "files/slides/anat2-spleen/14.jpg",
+     "lec": "The spleen",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -5009,7 +5065,14 @@ SINA.lectures["anat2-spleen"] = {
     "Splenocolic and phrenicocolic ligaments"
    ],
    "answer": 2,
-   "why": "The arrow points to: Splenophrenic ligament. To the diaphragm."
+   "why": "The arrow points to: Splenophrenic ligament. To the diaphragm.",
+   "slides": [
+    {
+     "src": "files/slides/anat2-spleen/14.jpg",
+     "lec": "The spleen",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -5021,7 +5084,14 @@ SINA.lectures["anat2-spleen"] = {
     "Splenorenal ligament"
    ],
    "answer": 0,
-   "why": "The arrow points to: Splenocolic and phrenicocolic ligaments. Parts of the greater omentum; the phrenicocolic ligament supports the lower pole."
+   "why": "The arrow points to: Splenocolic and phrenicocolic ligaments. Parts of the greater omentum; the phrenicocolic ligament supports the lower pole.",
+   "slides": [
+    {
+     "src": "files/slides/anat2-spleen/14.jpg",
+     "lec": "The spleen",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -5033,7 +5103,14 @@ SINA.lectures["anat2-spleen"] = {
     "Splenorenal ligament"
    ],
    "answer": 2,
-   "why": "The arrow points to: Pancreatic ligaments. Pancreaticosplenic and pancreaticocolic (mesocolon) folds."
+   "why": "The arrow points to: Pancreatic ligaments. Pancreaticosplenic and pancreaticocolic (mesocolon) folds.",
+   "slides": [
+    {
+     "src": "files/slides/anat2-spleen/14.jpg",
+     "lec": "The spleen",
+     "n": 14
+    }
+   ]
   }
  ],
  "cards": [
@@ -5650,7 +5727,14 @@ SINA.lectures["anat2-vessels"] = {
     "Inferior mesenteric artery"
    ],
    "answer": 1,
-   "why": "The arrow points to: Coeliac trunk. Short, thick artery at T12; left gastric, common hepatic, splenic arteries; foregut."
+   "why": "The arrow points to: Coeliac trunk. Short, thick artery at T12; left gastric, common hepatic, splenic arteries; foregut.",
+   "slides": [
+    {
+     "src": "files/slides/anat2-vessels/06.jpg",
+     "lec": "Blood vessels of the abdomen",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -5674,7 +5758,14 @@ SINA.lectures["anat2-vessels"] = {
     "Lateral paired branches"
    ],
    "answer": 2,
-   "why": "The arrow points to: Inferior mesenteric artery. At L3; left colic, sigmoid, superior rectal; hindgut."
+   "why": "The arrow points to: Inferior mesenteric artery. At L3; left colic, sigmoid, superior rectal; hindgut.",
+   "slides": [
+    {
+     "src": "files/slides/anat2-vessels/10.jpg",
+     "lec": "Blood vessels of the abdomen",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6297,7 +6388,14 @@ SINA.lectures["anat2-lymph-nerves"] = {
     "Vagus nerve"
    ],
    "answer": 1,
-   "why": "The arrow points to: Greater splanchnic nerve. Preganglionic sympathetic fibres from T5-T9 synapsing in the coeliac ganglion (foregut)."
+   "why": "The arrow points to: Greater splanchnic nerve. Preganglionic sympathetic fibres from T5-T9 synapsing in the coeliac ganglion (foregut).",
+   "slides": [
+    {
+     "src": "files/slides/anat2-lymph-nerves/43.jpg",
+     "lec": "Lymphatics and innervation of the abdomen",
+     "n": 43
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6309,7 +6407,14 @@ SINA.lectures["anat2-lymph-nerves"] = {
     "Vagus nerve"
    ],
    "answer": 1,
-   "why": "The arrow points to: Lesser and least splanchnic nerves. T10-T11 to the superior mesenteric ganglion (midgut); T12 to the aorticorenal ganglion (kidney)."
+   "why": "The arrow points to: Lesser and least splanchnic nerves. T10-T11 to the superior mesenteric ganglion (midgut); T12 to the aorticorenal ganglion (kidney).",
+   "slides": [
+    {
+     "src": "files/slides/anat2-lymph-nerves/43.jpg",
+     "lec": "Lymphatics and innervation of the abdomen",
+     "n": 43
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6321,7 +6426,14 @@ SINA.lectures["anat2-lymph-nerves"] = {
     "Greater splanchnic nerve"
    ],
    "answer": 2,
-   "why": "The arrow points to: Lumbar splanchnic nerves. L1-L2 to the inferior mesenteric ganglion and hypogastric plexuses (hindgut, pelvis)."
+   "why": "The arrow points to: Lumbar splanchnic nerves. L1-L2 to the inferior mesenteric ganglion and hypogastric plexuses (hindgut, pelvis).",
+   "slides": [
+    {
+     "src": "files/slides/anat2-lymph-nerves/43.jpg",
+     "lec": "Lymphatics and innervation of the abdomen",
+     "n": 43
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6333,7 +6445,14 @@ SINA.lectures["anat2-lymph-nerves"] = {
     "Lumbar splanchnic nerves"
    ],
    "answer": 2,
-   "why": "The arrow points to: Vagus nerve. Parasympathetic to the foregut and midgut up to the proximal two thirds of the transverse colon."
+   "why": "The arrow points to: Vagus nerve. Parasympathetic to the foregut and midgut up to the proximal two thirds of the transverse colon.",
+   "slides": [
+    {
+     "src": "files/slides/anat2-lymph-nerves/45.jpg",
+     "lec": "Lymphatics and innervation of the abdomen",
+     "n": 45
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6345,7 +6464,14 @@ SINA.lectures["anat2-lymph-nerves"] = {
     "Pelvic splanchnic nerves"
    ],
    "answer": 3,
-   "why": "The arrow points to: Pelvic splanchnic nerves. S2-S4 parasympathetic to the distal transverse colon, descending and sigmoid colon, rectum, bladder and reproductive organs."
+   "why": "The arrow points to: Pelvic splanchnic nerves. S2-S4 parasympathetic to the distal transverse colon, descending and sigmoid colon, rectum, bladder and reproductive organs.",
+   "slides": [
+    {
+     "src": "files/slides/anat2-lymph-nerves/45.jpg",
+     "lec": "Lymphatics and innervation of the abdomen",
+     "n": 45
+    }
+   ]
   }
  ],
  "cards": [
@@ -6928,7 +7054,14 @@ SINA.lectures["anat2-pelvic-vessels"] = {
     "Anterior division, visceral branches"
    ],
    "answer": 1,
-   "why": "The arrow points to: Internal iliac artery. Arises at the sacroiliac joint (L5/S1), about 4 cm long, and divides into anterior and posterior divisions."
+   "why": "The arrow points to: Internal iliac artery. Arises at the sacroiliac joint (L5/S1), about 4 cm long, and divides into anterior and posterior divisions.",
+   "slides": [
+    {
+     "src": "files/slides/anat2-pelvic-vessels/05.jpg",
+     "lec": "Pelvic vessels, lymphatics and autonomic nerves",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6952,7 +7085,14 @@ SINA.lectures["anat2-pelvic-vessels"] = {
     "Anterior division, visceral branches"
    ],
    "answer": 0,
-   "why": "The arrow points to: Anterior division, other branches. Obturator (through the obturator canal to the medial thigh), internal pudendal (out through the greater, back through the lesser sciatic foramen to the perineum), inferior gluteal."
+   "why": "The arrow points to: Anterior division, other branches. Obturator (through the obturator canal to the medial thigh), internal pudendal (out through the greater, back through the lesser sciatic foramen to the perineum), inferior gluteal.",
+   "slides": [
+    {
+     "src": "files/slides/anat2-pelvic-vessels/13.jpg",
+     "lec": "Pelvic vessels, lymphatics and autonomic nerves",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",

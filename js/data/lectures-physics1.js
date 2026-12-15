@@ -19845,3 +19845,1057 @@ SINA.lectures["physics1-acid-base"] = {
   "styleNote": "Short stems with four options, single-answer and choose-all mixed. Wrong lines are near-true: pH direction reversed, acidosis and alkalosis swapped, respiratory and metabolic swapped, compensation and correction swapped, open and closed buffers swapped, a wrong limit. Case items give pH, PCO2 and HCO3 with clean values and Henderson-Hasselbalch calculations. No past papers exist for Physics."
  }
 };
+SINA.lectures["physics1-convection"] = {
+ "id": "physics1-convection",
+ "subject": "physics1",
+ "group": "Free displacements of matter",
+ "title": "Convection: movement of fluids, Bernoulli and Poiseuille",
+ "sourceFile": "Free movement of matter: Convection movements of fluids (Physics, Pr. I. Ghfir, 2025-26)",
+ "sourceUrl": "https://drive.google.com/file/d/1GG3OZp3s0HA9urodPGDohsN6YxFPxViH/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> In the first exercise the slide rounds the velocity to 0.06 m/s and finds 103.36 N/m². With the unrounded 0.067 m/s the pressure is about 102.9 N/m². If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Fluids",
+   "html": "<ul><li>A fluid flows under external pressure because its molecules attract each other weakly. It takes the shape of its container.</li><li><strong>Perfect fluid</strong>: theoretical, no viscosity, no friction. <strong>Real fluid</strong>: internal friction (viscosity) opposes movement and loses energy as heat.</li><li><strong>Convection</strong>: movement of the whole mass of a fluid.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Flow, pressure and velocity",
+   "html": "<ul><li><strong>Flow rate Q = dV/dt</strong>, in m³/s (L³T⁻¹). For a perfect fluid Q is the same whatever the section.</li><li><strong>Pressure P = F/S</strong>, in pascals (1 Pa = 1 N/m², ML⁻¹T⁻²). In a still fluid, <strong>P + ρgh = constant</strong>, so <strong>ΔP = −ρgΔh</strong> (Pascal's law).</li><li><strong>Q = S × v</strong>. In a single pipe Q is constant, so <strong>velocity rises in a narrowing and falls in a widening</strong>.</li><li>In a branched pipe, <strong>Q = Q₁ + Q₂ + Q₃ ...</strong></li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Bernoulli",
+   "html": "<ul><li>For a fluid of negligible viscosity: total energy = potential (mgh) + kinetic (½mv²) + pressure (PV), and stays constant.</li><li>Divided by volume: <strong>ρgh + ½ρv² + P = constant</strong> (Bernoulli's theorem).</li><li>In a horizontal pipe: a <strong>widening</strong> lowers velocity and <strong>raises pressure</strong>. A <strong>narrowing</strong> raises velocity and <strong>lowers pressure</strong>.</li><li>Worked example: horizontal cerebral artery, 20 mm² then a 30 mm² dilation, v = 0.1 m/s, P = 100 N/m², ρ = 1050 kg/m³. In the dilation v = 20 × 0.1 / 30 ≈ 0.067 m/s and P = ½ρ(v₁² − v₂²) + P₁ ≈ 103 N/m².</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Flow regimes",
+   "html": "<ul><li>Perfect fluid: velocity vectors parallel, same velocity everywhere: <strong>laminar</strong>.</li><li>Real fluid: at low velocity, concentric layers slide on each other (laminar). At high velocity, for example in a narrowing, eddies appear: <strong>turbulent</strong>.</li><li><strong>Reynolds number R = ρvr/η</strong>. <strong>R ≤ 2000 laminar</strong>, <strong>R > 4000 turbulent</strong>, between them transitional.</li><li><strong>Anaemia</strong>: lower haematocrit and viscosity, faster flow, turbulence: <strong>anaemic murmurs</strong>. A <strong>stenosis</strong> (renal artery) also speeds flow and gives a murmur.</li><li>Example: water pipe, diameter 0.01 m, v = 0.4 m/s, η = 10⁻³ Pa·s: R = 1000 × 0.4 × 0.005 / 10⁻³ = 2000, laminar. Halving the diameter makes v four times higher: 1.6 m/s.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "Poiseuille",
+   "html": "<ul><li>In a viscous fluid flowing in a horizontal pipe, pressure falls along the pipe: P<sub>A</sub> > P<sub>B</sub> > P<sub>C</sub>.</li><li>For laminar flow, <strong>P<sub>A</sub> − P<sub>B</sub> = 8ηlQ / πr⁴</strong>: proportional to length, flow and viscosity, inversely to r⁴.</li><li>So <strong>Q = ΔP·πr⁴ / 8ηl</strong> and the resistance <strong>R = 8ηl / πr⁴</strong>, with Q = ΔP/R.</li><li>Narrowing a vessel sharply raises resistance and lowers flow: halving the radius multiplies resistance by 16.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Q = dV/dt = S·v.",
+  "P + ρgh = constant.",
+  "Narrowing: faster, lower pressure.",
+  "Bernoulli: ρgh + ½ρv² + P = constant.",
+  "Reynolds R = ρvr/η: ≤ 2000 laminar, > 4000 turbulent.",
+  "Anaemia and stenosis: murmurs.",
+  "Poiseuille: ΔP = 8ηlQ/πr⁴."
+ ],
+ "mcqs": [
+  {
+   "q": "A perfect fluid is:",
+   "options": [
+    "A theoretical fluid without viscosity",
+    "A fluid with high viscosity",
+    "Blood",
+    "A fluid that loses heat by friction"
+   ],
+   "why": "Real fluids have viscosity.",
+   "tags": [
+    "fluids"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physics1-convection/04.jpg",
+     "lec": "Convection",
+     "n": 4
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Real.",
+    "Real fluid.",
+    "Real fluid."
+   ]
+  },
+  {
+   "q": "Flow rate is:",
+   "options": [
+    "Volume per unit time",
+    "Force per unit area",
+    "Distance per unit time",
+    "Mass per volume"
+   ],
+   "why": "Q = dV/dt, m³/s.",
+   "tags": [
+    "flow"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physics1-convection/05.jpg",
+     "lec": "Convection",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Pressure.",
+    "Velocity.",
+    "Density."
+   ]
+  },
+  {
+   "q": "In a still fluid, Pascal's law gives:",
+   "options": [
+    "ΔP = −ρgΔh",
+    "ΔP = ½ρv²",
+    "ΔP = 8ηlQ/πr⁴",
+    "ΔP = Q/S"
+   ],
+   "why": "P + ρgh is constant.",
+   "tags": [
+    "Pascal"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physics1-convection/06.jpg",
+     "lec": "Convection",
+     "n": 6
+    },
+    {
+     "src": "files/slides/physics1-convection/07.jpg",
+     "lec": "Convection",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Kinetic term.",
+    "Poiseuille.",
+    "No."
+   ]
+  },
+  {
+   "q": "Blood passes from a 4 cm² section at 0.2 m/s into a 2 cm² narrowing. Its velocity becomes:",
+   "options": [
+    "0.4 m/s",
+    "0.1 m/s",
+    "0.2 m/s",
+    "0.8 m/s"
+   ],
+   "why": "Q = S·v is constant.",
+   "tags": [
+    "continuity"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physics1-convection/08.jpg",
+     "lec": "Convection",
+     "n": 8
+    },
+    {
+     "src": "files/slides/physics1-convection/09.jpg",
+     "lec": "Convection",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Halved section doubles velocity.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "In a branched pipe, the flow of the main pipe equals:",
+   "options": [
+    "The sum of the branch flows",
+    "The flow of the largest branch",
+    "The average branch flow",
+    "Zero"
+   ],
+   "why": "Q = Q₁ + Q₂ + ...",
+   "tags": [
+    "branching"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physics1-convection/10.jpg",
+     "lec": "Convection",
+     "n": 10
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Bernoulli's theorem states that, for a non-viscous fluid:",
+   "options": [
+    "ρgh + ½ρv² + P is constant",
+    "P × V is constant",
+    "Q × R is constant",
+    "v is constant"
+   ],
+   "why": "No energy is lost as heat.",
+   "tags": [
+    "Bernoulli"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physics1-convection/12.jpg",
+     "lec": "Convection",
+     "n": 12
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Boyle.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "In a narrowing of a horizontal pipe:",
+   "options": [
+    "Velocity rises and pressure falls",
+    "Velocity falls and pressure rises",
+    "Both rise",
+    "Both fall"
+   ],
+   "why": "In a widening, the reverse.",
+   "tags": [
+    "Bernoulli"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physics1-convection/13.jpg",
+     "lec": "Convection",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Widening.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "A horizontal artery widens from 20 to 30 mm². Entry velocity 0.1 m/s. Velocity in the widening:",
+   "options": [
+    "About 0.067 m/s",
+    "0.15 m/s",
+    "0.1 m/s",
+    "0.3 m/s"
+   ],
+   "why": "v₂ = S₁v₁/S₂. The slide rounds to 0.06 m/s.",
+   "tags": [
+    "exercise"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physics1-convection/14.jpg",
+     "lec": "Convection",
+     "n": 14
+    },
+    {
+     "src": "files/slides/physics1-convection/18.jpg",
+     "lec": "Convection",
+     "n": 18
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Inverted.",
+    "No change only if section is constant.",
+    "No."
+   ]
+  },
+  {
+   "q": "In that same widening, the pressure compared with the entry pressure is:",
+   "options": [
+    "Slightly higher",
+    "Lower",
+    "Equal",
+    "Zero"
+   ],
+   "why": "Lower velocity, higher pressure: about 103 N/m² instead of 100.",
+   "tags": [
+    "exercise"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physics1-convection/17.jpg",
+     "lec": "Convection",
+     "n": 17
+    },
+    {
+     "src": "files/slides/physics1-convection/18.jpg",
+     "lec": "Convection",
+     "n": 18
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Narrowing.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Reynolds number is:",
+   "options": [
+    "ρvr/η",
+    "η/ρvr",
+    "8ηl/πr⁴",
+    "ρgh"
+   ],
+   "why": "Laminar at or below 2000.",
+   "tags": [
+    "Reynolds"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physics1-convection/21.jpg",
+     "lec": "Convection",
+     "n": 21
+    },
+    {
+     "src": "files/slides/physics1-convection/22.jpg",
+     "lec": "Convection",
+     "n": 22
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Inverted.",
+    "Poiseuille resistance.",
+    "Pressure."
+   ]
+  },
+  {
+   "q": "Flow is turbulent when Reynolds number is:",
+   "options": [
+    "Above 4000",
+    "At or below 2000",
+    "Exactly 1",
+    "Negative"
+   ],
+   "why": "Between 2000 and 4000 it is transitional.",
+   "tags": [
+    "Reynolds"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physics1-convection/22.jpg",
+     "lec": "Convection",
+     "n": 22
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Laminar.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Water, ρ 1000 kg/m³, η 10⁻³ Pa·s, v 0.4 m/s, pipe radius 0.005 m. Reynolds number:",
+   "options": [
+    "2000, laminar",
+    "4000, turbulent",
+    "200, laminar",
+    "20,000, turbulent"
+   ],
+   "why": "1000 × 0.4 × 0.005 / 0.001.",
+   "tags": [
+    "Reynolds"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physics1-convection/24.jpg",
+     "lec": "Convection",
+     "n": 24
+    },
+    {
+     "src": "files/slides/physics1-convection/25.jpg",
+     "lec": "Convection",
+     "n": 25
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Uses the diameter twice.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Why can anaemia cause a heart murmur?",
+   "options": [
+    "Lower viscosity speeds flow and creates turbulence",
+    "Higher viscosity slows flow",
+    "More red cells block vessels",
+    "Pressure becomes zero"
+   ],
+   "why": "Reynolds number rises.",
+   "tags": [
+    "clinic"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physics1-convection/23.jpg",
+     "lec": "Convection",
+     "n": 23
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Reversed.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Halving a pipe's diameter at constant flow multiplies velocity by:",
+   "options": [
+    "4",
+    "2",
+    "8",
+    "16"
+   ],
+   "why": "Section depends on r².",
+   "tags": [
+    "narrowing"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physics1-convection/25.jpg",
+     "lec": "Convection",
+     "n": 25
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "That is resistance."
+   ]
+  },
+  {
+   "q": "By Poiseuille's law, pressure drop is inversely proportional to:",
+   "options": [
+    "r⁴",
+    "r",
+    "Length",
+    "Viscosity"
+   ],
+   "why": "ΔP = 8ηlQ/πr⁴.",
+   "tags": [
+    "Poiseuille"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physics1-convection/28.jpg",
+     "lec": "Convection",
+     "n": 28
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Proportional.",
+    "Proportional."
+   ]
+  },
+  {
+   "q": "Halving a vessel's radius multiplies its resistance by:",
+   "options": [
+    "16",
+    "2",
+    "4",
+    "8"
+   ],
+   "why": "R = 8ηl/πr⁴.",
+   "tags": [
+    "Poiseuille"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physics1-convection/29.jpg",
+     "lec": "Convection",
+     "n": 29
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Flow rate?",
+   "back": "Q = dV/dt = S·v."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Pascal's law?",
+   "back": "ΔP = −ρgΔh."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Bernoulli?",
+   "back": "ρgh + ½ρv² + P = constant."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Narrowing in a horizontal pipe?",
+   "back": "Velocity up, pressure down."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Reynolds?",
+   "back": "R = ρvr/η. ≤ 2000 laminar, > 4000 turbulent."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Anaemic murmur?",
+   "back": "Low viscosity, fast flow, turbulence."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Poiseuille?",
+   "back": "ΔP = 8ηlQ/πr⁴, R = 8ηl/πr⁴."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 16,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["physics1-bioelectric"] = {
+ "id": "physics1-bioelectric",
+ "subject": "physics1",
+ "group": "Membranes and major functions",
+ "title": "Bioelectric potentials: resting and action potentials",
+ "sourceFile": "Physical phenomena of membranes: Bioelectric Potentials (Physics, Pr. I. Ghfir, 2025-26)",
+ "sourceUrl": "https://drive.google.com/file/d/1ekOiQp3tUq2bruR75k4C9b-VoTEDDOgs/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Membrane potential",
+   "html": "<ul><li>Every living cell keeps an electrical potential difference across its membrane: the <strong>membrane (transmembrane) potential</strong>, from an unequal distribution of ions.</li><li>Passive transport: Na⁺ and K⁺ move through channels down their gradients. Active transport: the <strong>Na⁺/K⁺-ATPase</strong> moves <strong>3 Na⁺ out and 2 K⁺ in</strong> per ATP.</li><li><strong>Vm = V<sub>int</sub> − V<sub>ext</sub></strong>. At rest: resting potential. After a stimulus: action potential.</li><li>Recording: an intracellular <strong>microelectrode</strong> with a micrometre tip and an extracellular <strong>reference electrode</strong>, connected to a voltmeter.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Resting potential",
+   "html": "<ul><li>Always <strong>negative</strong>: the inside is negative relative to the outside.</li><li>Due to the unequal distribution of K⁺ and Na⁺, from different membrane mobilities (<strong>U<sub>K⁺</sub> 50 to 100 times U<sub>Na⁺</sub></strong>) and the active Na⁺/K⁺ pump.</li><li>Concentrations: <strong>K⁺ 150 mmol/L inside, 5 outside</strong>. <strong>Na⁺ 15 inside, 150 outside</strong>. Protein anions about 65 inside.</li><li><strong>Goldman equation</strong>: Vi − Ve = (RT/q₀) ln[(U<sub>K</sub>[K]e + U<sub>Na</sub>[Na]e) / (U<sub>K</sub>[K]i + U<sub>Na</sub>[Na]i)].</li><li>At rest U<sub>Na</sub> is negligible, so Vi − Ve ≈ (RT/q₀) ln([K]e/[K]i) = ln(5/150): <strong>about −70 mV</strong>.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Action potential",
+   "html": "<ul><li>On excitation, <strong>U<sub>Na⁺</sub> rises sharply</strong> and U<sub>K⁺</sub> becomes negligible: Vi − Ve ≈ (RT/q₀) ln([Na]e/[Na]i), positive.</li><li><strong>Depolarisation</strong> (AB): Na⁺ channels open, potential goes from −70 to about <strong>+30 mV</strong>.</li><li><strong>Repolarisation</strong> (BC): Na⁺ channels close, K⁺ channels open, K⁺ leaves.</li><li><strong>Hyperpolarisation</strong> (CD): prolonged K⁺ opening takes the potential to about <strong>−80 mV</strong>. The Na⁺/K⁺ pump then restores −70 mV.</li><li><strong>Refractory period</strong>: while Na⁺ channels are open the membrane cannot respond to a new stimulus.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Propagation",
+   "html": "<ul><li><strong>Unmyelinated axon</strong>: step by step, by charge transfer between excited and resting parts.</li><li><strong>Myelinated axon</strong>: faster <strong>saltatory conduction</strong>, jumping from one <strong>node of Ranvier</strong> to the next. Myelin acts as an electrical insulator.</li><li>Propagation is generally <strong>one-way</strong> along the axon.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Vm = Vint − Vext, negative at rest.",
+  "Na⁺/K⁺-ATPase: 3 Na⁺ out, 2 K⁺ in.",
+  "K⁺ 150 in / 5 out. Na⁺ 15 in / 150 out.",
+  "UK 50-100 × UNa at rest. RP ≈ −70 mV.",
+  "AP: Na⁺ in to +30 mV, K⁺ out, hyperpolarisation −80 mV.",
+  "Saltatory conduction at nodes of Ranvier."
+ ],
+ "mcqs": [
+  {
+   "q": "Each cycle of the Na⁺/K⁺-ATPase moves:",
+   "options": [
+    "3 Na⁺ out and 2 K⁺ in",
+    "2 Na⁺ out and 3 K⁺ in",
+    "3 K⁺ out and 2 Na⁺ in",
+    "1 Na⁺ and 1 K⁺"
+   ],
+   "why": "Using ATP hydrolysis.",
+   "tags": [
+    "pump"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physics1-bioelectric/05.jpg",
+     "lec": "Bioelectric potentials",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Reversed.",
+    "Reversed.",
+    "No."
+   ]
+  },
+  {
+   "q": "The membrane potential is defined as:",
+   "options": [
+    "V internal minus V external",
+    "V external minus V internal",
+    "The sum of both potentials",
+    "The Na⁺ concentration"
+   ],
+   "why": "Vm = Vint − Vext.",
+   "tags": [
+    "definition"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physics1-bioelectric/06.jpg",
+     "lec": "Bioelectric potentials",
+     "n": 6
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Inverted.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "To record the resting potential you need:",
+   "options": [
+    "An intracellular microelectrode and an extracellular reference electrode",
+    "Two extracellular electrodes only",
+    "A light microscope",
+    "A Geiger counter"
+   ],
+   "why": "Connected to a voltmeter.",
+   "tags": [
+    "recording"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physics1-bioelectric/07.jpg",
+     "lec": "Bioelectric potentials",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Would not see the inside.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The resting potential is:",
+   "options": [
+    "Negative, about −70 mV",
+    "Positive, about +30 mV",
+    "Zero",
+    "About −150 mV"
+   ],
+   "why": "Inside negative.",
+   "tags": [
+    "resting"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physics1-bioelectric/10.jpg",
+     "lec": "Bioelectric potentials",
+     "n": 10
+    },
+    {
+     "src": "files/slides/physics1-bioelectric/13.jpg",
+     "lec": "Bioelectric potentials",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Peak of AP.",
+    "No.",
+    "Too negative."
+   ]
+  },
+  {
+   "q": "Intracellular K⁺ concentration is about:",
+   "options": [
+    "150 mmol/L",
+    "5 mmol/L",
+    "15 mmol/L",
+    "1 mmol/L"
+   ],
+   "why": "Extracellular K⁺ is about 5.",
+   "tags": [
+    "concentrations"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physics1-bioelectric/11.jpg",
+     "lec": "Bioelectric potentials",
+     "n": 11
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Extracellular.",
+    "Intracellular Na⁺.",
+    "No."
+   ]
+  },
+  {
+   "q": "The resting potential is close to the K⁺ value because:",
+   "options": [
+    "K⁺ mobility is 50 to 100 times that of Na⁺ at rest",
+    "Na⁺ mobility is higher",
+    "Proteins cross freely",
+    "The pump stops at rest"
+   ],
+   "why": "So Na⁺ mobility is negligible in the Goldman equation.",
+   "tags": [
+    "mobility"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physics1-bioelectric/10.jpg",
+     "lec": "Bioelectric potentials",
+     "n": 10
+    },
+    {
+     "src": "files/slides/physics1-bioelectric/12.jpg",
+     "lec": "Bioelectric potentials",
+     "n": 12
+    },
+    {
+     "src": "files/slides/physics1-bioelectric/13.jpg",
+     "lec": "Bioelectric potentials",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Reversed.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "During depolarisation:",
+   "options": [
+    "Na⁺ channels open and Na⁺ enters",
+    "K⁺ channels open and K⁺ leaves",
+    "The pump moves Na⁺ in",
+    "Cl⁻ leaves"
+   ],
+   "why": "Potential goes to about +30 mV.",
+   "tags": [
+    "AP"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physics1-bioelectric/09.jpg",
+     "lec": "Bioelectric potentials",
+     "n": 9
+    },
+    {
+     "src": "files/slides/physics1-bioelectric/15.jpg",
+     "lec": "Bioelectric potentials",
+     "n": 15
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Repolarisation.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The peak of the action potential is about:",
+   "options": [
+    "+30 mV",
+    "−70 mV",
+    "−80 mV",
+    "+150 mV"
+   ],
+   "why": "On the slide.",
+   "tags": [
+    "AP"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physics1-bioelectric/15.jpg",
+     "lec": "Bioelectric potentials",
+     "n": 15
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Rest.",
+    "Hyperpolarisation.",
+    "Too high."
+   ]
+  },
+  {
+   "q": "Hyperpolarisation after an action potential is caused by:",
+   "options": [
+    "Prolonged opening of K⁺ channels",
+    "Prolonged opening of Na⁺ channels",
+    "The Na⁺/K⁺ pump stopping",
+    "Cl⁻ entry"
+   ],
+   "why": "It reaches about −80 mV.",
+   "tags": [
+    "AP"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physics1-bioelectric/09.jpg",
+     "lec": "Bioelectric potentials",
+     "n": 9
+    },
+    {
+     "src": "files/slides/physics1-bioelectric/15.jpg",
+     "lec": "Bioelectric potentials",
+     "n": 15
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "The pump restores rest.",
+    "Not on the slides."
+   ]
+  },
+  {
+   "q": "The refractory period exists because:",
+   "options": [
+    "While Na⁺ channels are open the membrane cannot respond to a new stimulus",
+    "The cell is dead",
+    "K⁺ is all outside",
+    "The myelin blocks it"
+   ],
+   "why": "On the slide.",
+   "tags": [
+    "refractory"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physics1-bioelectric/20.jpg",
+     "lec": "Bioelectric potentials",
+     "n": 20
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Saltatory conduction:",
+   "options": [
+    "Jumps from node of Ranvier to node in myelinated axons",
+    "Happens in unmyelinated axons",
+    "Is slower than step by step conduction",
+    "Goes both ways along the axon"
+   ],
+   "why": "Myelin insulates.",
+   "tags": [
+    "propagation"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physics1-bioelectric/18.jpg",
+     "lec": "Bioelectric potentials",
+     "n": 18
+    },
+    {
+     "src": "files/slides/physics1-bioelectric/20.jpg",
+     "lec": "Bioelectric potentials",
+     "n": 20
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Step by step there.",
+    "Faster.",
+    "Generally one-way."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Na⁺/K⁺-ATPase?",
+   "back": "3 Na⁺ out, 2 K⁺ in."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Ion concentrations?",
+   "back": "K⁺ 150 in, 5 out. Na⁺ 15 in, 150 out."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Resting potential?",
+   "back": "About −70 mV, set by K⁺."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Action potential phases?",
+   "back": "Na⁺ in to +30, K⁺ out, hyperpolarisation −80."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Saltatory conduction?",
+   "back": "Node to node in myelinated axons."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 11,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};

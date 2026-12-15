@@ -13869,3 +13869,9107 @@ SINA.lectures["physio1-thyroid"] = {
  ],
  "verified": "26 Sep 2026"
 };
+SINA.lectures["physio1-lung-compliance"] = {
+ "id": "physio1-lung-compliance",
+ "subject": "physio1",
+ "group": "Cardiovascular and respiratory physiology",
+ "title": "Lung compliance and surfactant",
+ "sourceFile": "Lung Compliance (Physiology, Pr. A. T. Dinh-Xuan, lecture 4)",
+ "sourceUrl": "https://drive.google.com/file/d/1wRV_v3EQa_dcbcGijQ60856JduiX7fHW/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Pressures of ventilation",
+   "html": "<ul><li>Air flows from high to low pressure: <strong>F = (P<sub>alv</sub> − P<sub>atm</sub>) / R</strong>.</li><li>At rest, atmospheric and alveolar pressure are both 760 mmHg, so no flow.</li><li><strong>Inspiration</strong>: the diaphragm contracts, alveolar pressure falls to about 757 mmHg, air flows in.</li><li><strong>Expiration</strong>: alveolar pressure rises to about 763 mmHg, air flows out.</li><li><strong>Intrapleural pressure</strong> stays below atmospheric, about 756 mmHg or −4 mmHg, because the lung recoils inward and the chest wall recoils outward.</li><li><strong>Transpulmonary pressure</strong> = P<sub>alv</sub> − P<sub>ip</sub>, about 4 mmHg at rest. It keeps the lung open.</li><li><strong>Pneumothorax</strong>: air enters the pleural space, intrapleural pressure equals atmospheric, the lung collapses and the chest wall springs outward.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Compliance",
+   "html": "<ul><li><strong>Compliance = ΔV / ΔP<sub>tp</sub></strong>: the change in lung volume for a change in transpulmonary pressure. It is the inverse of stiffness.</li><li>The greater the compliance, the easier it is to expand the lungs.</li><li><strong>Increased in emphysema</strong> (elastic tissue destroyed). <strong>Reduced in pulmonary fibrosis</strong> (stiff lung).</li><li>Two determinants: the <strong>stretchability of lung tissue</strong> (elastic fibres) and the <strong>surface tension</strong> at the air-water interface in the alveoli.</li><li><strong>Hysteresis</strong>: the inspiration and expiration curves differ. For the same pressure change, more volume comes out than goes in, and a given volume needs less pressure in expiration. <strong>Expiration is easier</strong>, thanks to the elastic recoil of the lung.</li><li>A lung filled with saline has almost no hysteresis and is much more compliant: surface tension is a major part of lung stiffness.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Surface tension and surfactant",
+   "html": "<ul><li>Water molecules at the alveolar surface attract each other: surface tension pulls the alveolus inward and tends to collapse it.</li><li><strong>Laplace law</strong>: P = 2T / r. With the same tension, a small alveolus has a higher pressure than a large one and would empty into it. This is incompatible with life.</li><li><strong>Surfactant</strong>, secreted by <strong>type II alveolar cells</strong>, is a detergent-like substance that lowers surface tension. It raises compliance and makes the lungs easier to expand.</li><li>Its effect is greater in small alveoli, so T/r stays roughly constant and alveoli of different sizes stay stable.</li><li><strong>Infant respiratory distress syndrome</strong>: surfactant is made only in the last two months in utero, so premature babies lack it. Alveoli collapse and must re-inflate each breath, an energy drain. Treatment: steroids before birth when possible, ventilation and artificial surfactant.</li></ul>"
+  }
+ ],
+ "exam": [
+  "F = (Palv − Patm)/R.",
+  "Intrapleural pressure about −4 mmHg. Transpulmonary = Palv − Pip.",
+  "Compliance = ΔV/ΔP, the inverse of stiffness.",
+  "Up in emphysema, down in fibrosis.",
+  "Hysteresis: expiration is easier.",
+  "Laplace P = 2T/r. Surfactant from type II cells lowers T.",
+  "No surfactant in premature babies: IRDS."
+ ],
+ "mcqs": [
+  {
+   "q": "During quiet inspiration, alveolar pressure is about:",
+   "options": [
+    "757 mmHg",
+    "760 mmHg",
+    "763 mmHg",
+    "740 mmHg"
+   ],
+   "why": "It falls below atmospheric pressure so air flows in.",
+   "tags": [
+    "pressures"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-lung-compliance/02.jpg",
+     "lec": "Lung compliance",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "That is atmospheric, at rest.",
+    "That is expiration.",
+    "Too low for quiet breathing."
+   ]
+  },
+  {
+   "q": "Air flow into the lungs is given by:",
+   "options": [
+    "Alveolar minus atmospheric pressure, divided by resistance",
+    "Resistance divided by the pressure difference",
+    "Alveolar pressure times atmospheric pressure",
+    "Change in volume divided by change in pressure"
+   ],
+   "why": "Flow is a pressure difference divided by airway resistance.",
+   "tags": [
+    "pressures"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-lung-compliance/03.jpg",
+     "lec": "Lung compliance",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Inverted.",
+    "Not a flow law.",
+    "That is compliance."
+   ]
+  },
+  {
+   "q": "At rest, intrapleural pressure relative to the atmosphere is about:",
+   "options": [
+    "−4 mmHg",
+    "0 mmHg",
+    "+4 mmHg",
+    "−40 mmHg"
+   ],
+   "why": "About 756 mmHg, 4 mmHg below atmospheric.",
+   "tags": [
+    "intrapleural"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-lung-compliance/07.jpg",
+     "lec": "Lung compliance",
+     "n": 7
+    },
+    {
+     "src": "files/slides/physio1-lung-compliance/08.jpg",
+     "lec": "Lung compliance",
+     "n": 8
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "That is what happens in a pneumothorax.",
+    "It is negative.",
+    "Far too negative."
+   ]
+  },
+  {
+   "q": "Why is intrapleural pressure negative?",
+   "options": [
+    "The lung recoils inward while the chest wall recoils outward",
+    "The diaphragm pushes the pleura",
+    "Air leaks out of the pleura",
+    "Surfactant sucks the pleura"
+   ],
+   "why": "The two opposite elastic recoils pull the pleural layers apart.",
+   "tags": [
+    "intrapleural"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-lung-compliance/04.jpg",
+     "lec": "Lung compliance",
+     "n": 4
+    },
+    {
+     "src": "files/slides/physio1-lung-compliance/05.jpg",
+     "lec": "Lung compliance",
+     "n": 5
+    },
+    {
+     "src": "files/slides/physio1-lung-compliance/06.jpg",
+     "lec": "Lung compliance",
+     "n": 6
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "In a pneumothorax:",
+   "options": [
+    "The lung collapses and the chest wall springs outward",
+    "The lung over-inflates",
+    "Intrapleural pressure becomes more negative",
+    "Compliance rises to infinity"
+   ],
+   "why": "Intrapleural pressure equals atmospheric, so the lung recoils freely.",
+   "tags": [
+    "pneumothorax"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-lung-compliance/09.jpg",
+     "lec": "Lung compliance",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "It collapses.",
+    "It rises to atmospheric.",
+    "No."
+   ]
+  },
+  {
+   "q": "Transpulmonary pressure is:",
+   "options": [
+    "Alveolar pressure minus intrapleural pressure",
+    "Atmospheric minus alveolar pressure",
+    "Intrapleural minus atmospheric pressure",
+    "Arterial minus venous pressure"
+   ],
+   "why": "About 4 mmHg at rest. It keeps the lung open.",
+   "tags": [
+    "transpulmonary"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-lung-compliance/08.jpg",
+     "lec": "Lung compliance",
+     "n": 8
+    },
+    {
+     "src": "files/slides/physio1-lung-compliance/12.jpg",
+     "lec": "Lung compliance",
+     "n": 12
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Drives flow, not distension.",
+    "Not this.",
+    "Not respiratory."
+   ]
+  },
+  {
+   "q": "Lung compliance is defined as:",
+   "options": [
+    "ΔV / ΔP",
+    "ΔP / ΔV",
+    "Flow × resistance",
+    "2T / r"
+   ],
+   "why": "The change in volume per change in transpulmonary pressure.",
+   "tags": [
+    "compliance"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-lung-compliance/12.jpg",
+     "lec": "Lung compliance",
+     "n": 12
+    },
+    {
+     "src": "files/slides/physio1-lung-compliance/13.jpg",
+     "lec": "Lung compliance",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "That is elastance, stiffness.",
+    "Not compliance.",
+    "Laplace law."
+   ]
+  },
+  {
+   "q": "High compliance means:",
+   "options": [
+    "The lung expands easily",
+    "The lung is stiff",
+    "Expiration is impossible",
+    "Surface tension is high"
+   ],
+   "why": "Compliance is the inverse of stiffness.",
+   "tags": [
+    "compliance"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-lung-compliance/13.jpg",
+     "lec": "Lung compliance",
+     "n": 13
+    },
+    {
+     "src": "files/slides/physio1-lung-compliance/18.jpg",
+     "lec": "Lung compliance",
+     "n": 18
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Low compliance.",
+    "No.",
+    "High surface tension lowers compliance."
+   ]
+  },
+  {
+   "q": "Compliance is increased in:",
+   "options": [
+    "Emphysema",
+    "Pulmonary fibrosis",
+    "Respiratory distress of the newborn",
+    "Pulmonary oedema"
+   ],
+   "why": "Emphysema destroys elastic tissue.",
+   "tags": [
+    "disease"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-lung-compliance/14.jpg",
+     "lec": "Lung compliance",
+     "n": 14
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Reduced.",
+    "Reduced, no surfactant.",
+    "Reduced, stiff wet lung."
+   ]
+  },
+  {
+   "q": "Compliance is reduced in:",
+   "options": [
+    "Pulmonary fibrosis",
+    "Emphysema",
+    "Normal ageing of the airways",
+    "A healthy athlete"
+   ],
+   "why": "Fibrous tissue makes the lung stiff.",
+   "tags": [
+    "disease"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-lung-compliance/14.jpg",
+     "lec": "Lung compliance",
+     "n": 14
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Increased.",
+    "Not on the slide.",
+    "Normal."
+   ]
+  },
+  {
+   "q": "Hysteresis of the pressure-volume curve means:",
+   "options": [
+    "Expiration needs less pressure than inspiration for the same volume",
+    "Inspiration and expiration follow the same curve",
+    "Inspiration is easier than expiration",
+    "Lung volume never changes"
+   ],
+   "why": "Elastic recoil makes expiration easier.",
+   "tags": [
+    "hysteresis"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-lung-compliance/15.jpg",
+     "lec": "Lung compliance",
+     "n": 15
+    },
+    {
+     "src": "files/slides/physio1-lung-compliance/16.jpg",
+     "lec": "Lung compliance",
+     "n": 16
+    },
+    {
+     "src": "files/slides/physio1-lung-compliance/17.jpg",
+     "lec": "Lung compliance",
+     "n": 17
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "They differ.",
+    "The reverse.",
+    "No."
+   ]
+  },
+  {
+   "q": "The two major determinants of lung compliance are:",
+   "options": [
+    "Stretchability of lung tissue and alveolar surface tension",
+    "Heart rate and blood pressure",
+    "Airway resistance and flow",
+    "Haemoglobin and PO2"
+   ],
+   "why": "Elastic fibres and the air-water interface.",
+   "tags": [
+    "determinants"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-lung-compliance/18.jpg",
+     "lec": "Lung compliance",
+     "n": 18
+    },
+    {
+     "src": "files/slides/physio1-lung-compliance/19.jpg",
+     "lec": "Lung compliance",
+     "n": 19
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Not respiratory mechanics.",
+    "Resistance concerns flow.",
+    "Gas transport."
+   ]
+  },
+  {
+   "q": "Surfactant is secreted by:",
+   "options": [
+    "Type II alveolar cells",
+    "Type I alveolar cells",
+    "Alveolar macrophages",
+    "Goblet cells"
+   ],
+   "why": "Type II pneumocytes.",
+   "tags": [
+    "surfactant"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-lung-compliance/20.jpg",
+     "lec": "Lung compliance",
+     "n": 20
+    },
+    {
+     "src": "files/slides/physio1-lung-compliance/25.jpg",
+     "lec": "Lung compliance",
+     "n": 25
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Gas exchange cells.",
+    "Clear debris.",
+    "Make mucus."
+   ]
+  },
+  {
+   "q": "Surfactant increases compliance because it:",
+   "options": [
+    "Lowers surface tension",
+    "Raises surface tension",
+    "Stiffens elastic fibres",
+    "Raises intrapleural pressure"
+   ],
+   "why": "It reduces cohesive forces between water molecules.",
+   "tags": [
+    "surfactant"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-lung-compliance/20.jpg",
+     "lec": "Lung compliance",
+     "n": 20
+    },
+    {
+     "src": "files/slides/physio1-lung-compliance/22.jpg",
+     "lec": "Lung compliance",
+     "n": 22
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "The reverse.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Without surfactant, by Laplace's law, small alveoli would:",
+   "options": [
+    "Empty into larger ones",
+    "Grow larger than big ones",
+    "Stay exactly the same",
+    "Fill with blood"
+   ],
+   "why": "P = 2T/r: a smaller radius gives a higher pressure.",
+   "tags": [
+    "Laplace"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-lung-compliance/26.jpg",
+     "lec": "Lung compliance",
+     "n": 26
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "The reverse.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Laplace's law for an alveolus is:",
+   "options": [
+    "P = 2T / r",
+    "P = T × r",
+    "P = r / 2T",
+    "P = ΔV / ΔT"
+   ],
+   "why": "Pressure rises as radius falls for a given tension.",
+   "tags": [
+    "Laplace"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-lung-compliance/26.jpg",
+     "lec": "Lung compliance",
+     "n": 26
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "A baby born at 28 weeks is at risk of respiratory distress mainly because:",
+   "options": [
+    "Surfactant is made only in the last two months in utero",
+    "Its type I cells are absent",
+    "Its diaphragm is paralysed",
+    "Its haemoglobin is fetal"
+   ],
+   "why": "Lack of surfactant lets alveoli collapse.",
+   "tags": [
+    "IRDS"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-lung-compliance/28.jpg",
+     "lec": "Lung compliance",
+     "n": 28
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Not the cause.",
+    "No.",
+    "Not the cause."
+   ]
+  },
+  {
+   "q": "Treatments for infant respiratory distress syndrome include:",
+   "options": [
+    "Artificial surfactant and ventilation",
+    "Antibiotics alone",
+    "Diuretics",
+    "Bronchodilators only"
+   ],
+   "why": "Steroids before birth when possible, then ventilation and artificial surfactant.",
+   "tags": [
+    "IRDS"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-lung-compliance/28.jpg",
+     "lec": "Lung compliance",
+     "n": 28
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Not the cause.",
+    "No.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Compliance?",
+   "back": "ΔV/ΔP, the inverse of stiffness."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Compliance in emphysema and fibrosis?",
+   "back": "Up in emphysema, down in fibrosis."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Intrapleural pressure at rest?",
+   "back": "About −4 mmHg, 756 mmHg."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Transpulmonary pressure?",
+   "back": "Palv − Pip, about 4 mmHg."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Hysteresis?",
+   "back": "Inspiration and expiration curves differ. Expiration is easier."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Determinants of compliance?",
+   "back": "Elastic tissue and surface tension."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Laplace law?",
+   "back": "P = 2T/r."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Surfactant made by?",
+   "back": "Type II alveolar cells."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "IRDS?",
+   "back": "Premature baby lacks surfactant: alveoli collapse."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 18,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["physio1-gas-transport"] = {
+ "id": "physio1-gas-transport",
+ "subject": "physio1",
+ "group": "Cardiovascular and respiratory physiology",
+ "title": "Transport of O₂ and CO₂ in the blood",
+ "sourceFile": "Gas (O2 & CO2) transport (Physiology, Pr. A. T. Dinh-Xuan, lecture 5)",
+ "sourceUrl": "https://drive.google.com/file/d/1z0-cEGkOHzyCyWvtaR7cbdsNjBL7b3n9/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Why haemoglobin",
+   "html": "<ul><li>Dissolved O₂ is tiny: 0.003 mL per mmHg PO₂, so 0.3 mL/100 mL at 100 mmHg. In strenuous exercise we need about 3,000 mL O₂/min: with dissolved O₂ alone the heart would have to beat about 30,000 times a minute.</li><li>About <strong>1.5%</strong> of O₂ is dissolved in plasma, about <strong>98%</strong> is bound to haemoglobin as <strong>oxyhaemoglobin</strong>.</li><li>Haemoglobin: <strong>4 globin chains (2 α, 2 β) and 4 iron-containing haems</strong>, so up to <strong>4 O₂</strong> per molecule. About 280 million Hb per red cell, over a billion O₂ per cell.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Forms and saturation",
+   "html": "<ul><li><strong>Oxy/deoxyhaemoglobin</strong>: iron reduced, <strong>Fe²⁺</strong>, can bind O₂.</li><li><strong>Methaemoglobin</strong>: iron oxidised, <strong>Fe³⁺</strong>, cannot bind O₂. Abnormal, some drugs cause it.</li><li><strong>Carboxyhaemoglobin</strong>: bound to CO, which binds more strongly than O₂.</li><li>Each form has its own colour and absorption spectrum. % oxyhaemoglobin saturation is measured by pulse oximeter or blood gas.</li><li>Normal <strong>SaO₂ 95 to 98%</strong>. Venous blood returning to the lungs is still about <strong>75%</strong> saturated (3 of 4 sites occupied).</li><li>O₂-carrying capacity depends on <strong>haemoglobin concentration</strong>, not red cell count. Anaemia: low Hb. Polycythaemia: high Hb, for example at altitude.</li><li><strong>Erythropoietin</strong> from the kidneys stimulates red cell production when O₂ is low, up to more than 100-fold in severe hypoxia. The 2019 Nobel Prize (Kaelin, Ratcliffe, Semenza) rewarded how cells sense oxygen.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "The dissociation curve",
+   "html": "<ul><li><strong>Loading</strong> in the lungs, <strong>unloading</strong> in the tissues. The curve is sigmoid.</li><li>Arteries: PO₂ 100 mmHg, 95 to 98% saturation, about 20 mL O₂/100 mL. Veins at rest: PO₂ 40 mmHg, 75%, about 15.5 mL. About <strong>22%</strong> is unloaded at rest.</li><li><strong>P50</strong>: PO₂ at which Hb is 50% saturated, about 26.6 mmHg.</li><li><strong>High P50, right shift</strong>: lower affinity, easier O₂ release. Caused by fever, more CO₂, acidosis (more H⁺).</li><li><strong>Low P50, left shift</strong>: higher affinity, less release. Caused by hypothermia, less CO₂, alkalosis.</li><li><strong>Myoglobin</strong>: in skeletal and cardiac muscle, 1 haem, carries 1 O₂, much higher affinity. It stores O₂ and releases it only when PO₂ is very low, passing O₂ from blood to mitochondria.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "CO₂ transport",
+   "html": "<ul><li>Three forms: <strong>dissolved 10%</strong> (more soluble than O₂), <strong>carbaminohaemoglobin 20%</strong> (on amino acids of Hb), <strong>bicarbonate 70%</strong>.</li><li><strong>Carbonic anhydrase</strong> in red cells: CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻.</li><li><strong>Chloride shift</strong> in the tissues: HCO₃⁻ leaves the red cell in exchange for Cl⁻. H⁺ binds Hb.</li><li><strong>Bohr effect</strong>: H⁺ binding lowers Hb affinity for O₂ and helps unloading, and lets blood carry more CO₂.</li><li><strong>Reverse chloride shift</strong> in the lungs: high PO₂ forms oxyhaemoglobin, H⁺ leaves Hb and joins HCO₃⁻, which re-enters the cell as Cl⁻ leaves. Carbonic anhydrase turns H₂CO₃ back into CO₂, which is exhaled.</li></ul>"
+  }
+ ],
+ "exam": [
+  "98% of O₂ on Hb, 1.5% dissolved.",
+  "Hb: 2α 2β, 4 haems, 4 O₂.",
+  "Fe²⁺ binds O₂, Fe³⁺ (methaemoglobin) cannot. CO binds more strongly.",
+  "SaO₂ 95-98%, venous 75%.",
+  "Capacity depends on Hb concentration. EPO from kidney.",
+  "P50 about 26.6 mmHg. Right shift: fever, CO₂, acid.",
+  "Myoglobin: 1 haem, high affinity.",
+  "CO₂: 70% bicarbonate, 20% carbamino, 10% dissolved.",
+  "Chloride shift, Bohr effect."
+ ],
+ "mcqs": [
+  {
+   "q": "What fraction of blood O₂ is carried bound to haemoglobin?",
+   "options": [
+    "About 98%",
+    "About 50%",
+    "About 10%",
+    "About 1.5%"
+   ],
+   "why": "Only about 1.5% is dissolved.",
+   "tags": [
+    "dissolved O2"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gas-transport/04.jpg",
+     "lec": "Gas transport",
+     "n": 4
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Too low.",
+    "Too low.",
+    "That is the dissolved part."
+   ]
+  },
+  {
+   "q": "Why is dissolved O₂ alone not enough to keep us alive?",
+   "options": [
+    "Only about 0.3 mL O₂ dissolves per 100 mL at PO₂ 100 mmHg",
+    "O₂ is not soluble at all",
+    "Plasma destroys O₂",
+    "Dissolved O₂ cannot cross capillaries"
+   ],
+   "why": "The heart would need to beat about 30,000 times a minute in exercise.",
+   "tags": [
+    "dissolved O2"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gas-transport/02.jpg",
+     "lec": "Gas transport",
+     "n": 2
+    },
+    {
+     "src": "files/slides/physio1-gas-transport/03.jpg",
+     "lec": "Gas transport",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "It is slightly soluble.",
+    "No.",
+    "It crosses."
+   ]
+  },
+  {
+   "q": "A haemoglobin molecule contains:",
+   "options": [
+    "2 α chains, 2 β chains and 4 haems",
+    "1 chain and 1 haem",
+    "4 α chains and 2 haems",
+    "2 chains and 2 haems"
+   ],
+   "why": "So it carries up to 4 O₂.",
+   "tags": [
+    "haemoglobin"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gas-transport/05.jpg",
+     "lec": "Gas transport",
+     "n": 5
+    },
+    {
+     "src": "files/slides/physio1-gas-transport/06.jpg",
+     "lec": "Gas transport",
+     "n": 6
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "That is myoglobin.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Methaemoglobin cannot carry O₂ because its iron is:",
+   "options": [
+    "Oxidised, Fe³⁺",
+    "Reduced, Fe²⁺",
+    "Bound to CO",
+    "Missing"
+   ],
+   "why": "Only Fe²⁺ binds O₂. Some drugs cause methaemoglobin.",
+   "tags": [
+    "forms"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gas-transport/07.jpg",
+     "lec": "Gas transport",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Fe²⁺ binds O₂.",
+    "That is carboxyhaemoglobin.",
+    "No."
+   ]
+  },
+  {
+   "q": "Carboxyhaemoglobin is dangerous because:",
+   "options": [
+    "CO binds haemoglobin more strongly than O₂",
+    "CO oxidises iron to Fe³⁺",
+    "CO destroys red cells",
+    "CO dissolves in plasma"
+   ],
+   "why": "CO takes the binding sites.",
+   "tags": [
+    "forms"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gas-transport/07.jpg",
+     "lec": "Gas transport",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "That is methaemoglobin.",
+    "No.",
+    "Not the point."
+   ]
+  },
+  {
+   "q": "Normal arterial SaO₂ is:",
+   "options": [
+    "95 to 98%",
+    "75%",
+    "50%",
+    "100% always"
+   ],
+   "why": "Venous blood is about 75%.",
+   "tags": [
+    "saturation"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gas-transport/09.jpg",
+     "lec": "Gas transport",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Venous.",
+    "P50.",
+    "Not exactly."
+   ]
+  },
+  {
+   "q": "Blood O₂-carrying capacity is best measured by:",
+   "options": [
+    "Haemoglobin concentration",
+    "Red cell count",
+    "Plasma PO₂ alone",
+    "White cell count"
+   ],
+   "why": "Anaemia is low Hb, polycythaemia high Hb.",
+   "tags": [
+    "capacity"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gas-transport/10.jpg",
+     "lec": "Gas transport",
+     "n": 10
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Not the measure.",
+    "Mostly reflects dissolved O₂.",
+    "Unrelated."
+   ]
+  },
+  {
+   "q": "Erythropoietin is made mainly by:",
+   "options": [
+    "The kidneys",
+    "The liver of adults",
+    "The bone marrow",
+    "The lungs"
+   ],
+   "why": "It stimulates red cell production when O₂ is low, up to 100-fold in severe hypoxia.",
+   "tags": [
+    "EPO"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gas-transport/10.jpg",
+     "lec": "Gas transport",
+     "n": 10
+    },
+    {
+     "src": "files/slides/physio1-gas-transport/12.jpg",
+     "lec": "Gas transport",
+     "n": 12
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Not the main source in adults.",
+    "It acts there.",
+    "No."
+   ]
+  },
+  {
+   "q": "At rest, systemic venous blood has a PO₂ of about:",
+   "options": [
+    "40 mmHg",
+    "100 mmHg",
+    "26 mmHg",
+    "5 mmHg"
+   ],
+   "why": "With about 75% saturation, 15.5 mL O₂/100 mL.",
+   "tags": [
+    "curve"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gas-transport/19.jpg",
+     "lec": "Gas transport",
+     "n": 19
+    },
+    {
+     "src": "files/slides/physio1-gas-transport/20.jpg",
+     "lec": "Gas transport",
+     "n": 20
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Arterial.",
+    "Near P50.",
+    "Too low at rest."
+   ]
+  },
+  {
+   "q": "At rest, about how much of arterial O₂ is unloaded in the tissues?",
+   "options": [
+    "22%",
+    "75%",
+    "98%",
+    "50%"
+   ],
+   "why": "From about 20 to 15.5 mL O₂/100 mL.",
+   "tags": [
+    "curve"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gas-transport/19.jpg",
+     "lec": "Gas transport",
+     "n": 19
+    },
+    {
+     "src": "files/slides/physio1-gas-transport/20.jpg",
+     "lec": "Gas transport",
+     "n": 20
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Remains on Hb.",
+    "Too high.",
+    "Too high at rest."
+   ]
+  },
+  {
+   "q": "P50 is:",
+   "options": [
+    "The PO₂ at which Hb is 50% saturated",
+    "Half of arterial PO₂",
+    "50% of blood volume",
+    "The pressure at 50 m depth"
+   ],
+   "why": "About 26.6 mmHg on the slide.",
+   "tags": [
+    "P50"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gas-transport/23.jpg",
+     "lec": "Gas transport",
+     "n": 23
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which shifts the curve to the right?",
+   "options": [
+    "Fever",
+    "Hypothermia",
+    "Alkalosis",
+    "Low CO₂"
+   ],
+   "why": "Heat, CO₂ and acid lower affinity and help unloading.",
+   "tags": [
+    "shift"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gas-transport/26.jpg",
+     "lec": "Gas transport",
+     "n": 26
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Left shift.",
+    "Left shift.",
+    "Left shift."
+   ]
+  },
+  {
+   "q": "A high P50 means:",
+   "options": [
+    "Lower affinity and easier O₂ release",
+    "Higher affinity and less release",
+    "No change in release",
+    "Hb cannot load O₂"
+   ],
+   "why": "The curve moves right.",
+   "tags": [
+    "shift"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gas-transport/24.jpg",
+     "lec": "Gas transport",
+     "n": 24
+    },
+    {
+     "src": "files/slides/physio1-gas-transport/25.jpg",
+     "lec": "Gas transport",
+     "n": 25
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Low P50.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Compared with haemoglobin, myoglobin:",
+   "options": [
+    "Has 1 haem and a higher affinity for O₂",
+    "Has 4 haems and lower affinity",
+    "Carries CO₂",
+    "Is found in red cells"
+   ],
+   "why": "It releases O₂ only at very low PO₂.",
+   "tags": [
+    "myoglobin"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gas-transport/27.jpg",
+     "lec": "Gas transport",
+     "n": 27
+    },
+    {
+     "src": "files/slides/physio1-gas-transport/28.jpg",
+     "lec": "Gas transport",
+     "n": 28
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Reversed.",
+    "No.",
+    "Muscle."
+   ]
+  },
+  {
+   "q": "Most CO₂ is carried in the blood as:",
+   "options": [
+    "Bicarbonate",
+    "Dissolved CO₂",
+    "Carbaminohaemoglobin",
+    "Carbonic acid"
+   ],
+   "why": "70% bicarbonate, 20% carbamino, 10% dissolved.",
+   "tags": [
+    "CO2"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gas-transport/30.jpg",
+     "lec": "Gas transport",
+     "n": 30
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "10%.",
+    "20%.",
+    "Transient."
+   ]
+  },
+  {
+   "q": "Which enzyme converts CO₂ and water into carbonic acid?",
+   "options": [
+    "Carbonic anhydrase",
+    "Catalase",
+    "Lipase",
+    "Carboxylase"
+   ],
+   "why": "In red cells, at high PCO₂.",
+   "tags": [
+    "CO2"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gas-transport/31.jpg",
+     "lec": "Gas transport",
+     "n": 31
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "In tissue capillaries, the chloride shift is:",
+   "options": [
+    "HCO₃⁻ leaving the red cell in exchange for Cl⁻",
+    "Cl⁻ leaving the red cell with H⁺",
+    "Na⁺ entering the red cell",
+    "CO₂ leaving the plasma"
+   ],
+   "why": "In the lungs it reverses.",
+   "tags": [
+    "chloride shift"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gas-transport/32.jpg",
+     "lec": "Gas transport",
+     "n": 32
+    },
+    {
+     "src": "files/slides/physio1-gas-transport/34.jpg",
+     "lec": "Gas transport",
+     "n": 34
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The Bohr effect is:",
+   "options": [
+    "H⁺ binding to Hb lowers its O₂ affinity",
+    "O₂ binding raises CO₂ affinity",
+    "CO displacing O₂",
+    "Myoglobin releasing O₂"
+   ],
+   "why": "It helps unloading in the tissues.",
+   "tags": [
+    "Bohr"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gas-transport/33.jpg",
+     "lec": "Gas transport",
+     "n": 33
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Not the Bohr effect.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "In the pulmonary capillaries:",
+   "options": [
+    "Oxyhaemoglobin forms, H⁺ leaves Hb and CO₂ is re-formed and exhaled",
+    "HCO₃⁻ leaves red cells for Cl⁻",
+    "Hb binds more H⁺",
+    "Carbonic anhydrase stops"
+   ],
+   "why": "Reverse chloride shift.",
+   "tags": [
+    "lungs"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gas-transport/34.jpg",
+     "lec": "Gas transport",
+     "n": 34
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "That is the tissue side.",
+    "It releases H⁺.",
+    "It works the other way."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "O₂ dissolved vs bound?",
+   "back": "About 1.5% dissolved, 98% on Hb."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Haemoglobin structure?",
+   "back": "2α, 2β, 4 haems, up to 4 O₂."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Methaemoglobin?",
+   "back": "Fe³⁺, cannot bind O₂."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Normal SaO₂ and venous saturation?",
+   "back": "95-98% and about 75%."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "P50?",
+   "back": "PO₂ at 50% saturation, about 26.6 mmHg."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Right shift causes?",
+   "back": "Fever, high CO₂, acidosis."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Myoglobin?",
+   "back": "1 haem, high affinity, stores O₂ in muscle."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "CO₂ transport forms?",
+   "back": "70% bicarbonate, 20% carbamino, 10% dissolved."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Chloride shift?",
+   "back": "HCO₃⁻ out of red cell, Cl⁻ in."
+  },
+  {
+   "id": "x9",
+   "type": "text",
+   "front": "Bohr effect?",
+   "back": "H⁺ on Hb lowers O₂ affinity."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 19,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["physio1-chronic-resp-failure"] = {
+ "id": "physio1-chronic-resp-failure",
+ "subject": "physio1",
+ "group": "Cardiovascular and respiratory physiology",
+ "title": "Physiology of chronic respiratory failure (COPD)",
+ "sourceFile": "Chronic Respiratory Failure (Physiology, Pr. A. T. Dinh-Xuan, lecture 6)",
+ "sourceUrl": "https://drive.google.com/file/d/1OXXLvF9okvkja4a_-PsPnp9Yu946podZ/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Blood gases",
+   "html": "<ul><li>Normal: alveolar PO₂ 100, PCO₂ 40 mmHg. Venous blood PO₂ 40, PCO₂ 45. Arterial blood PaO₂ 100, PaCO₂ 40 mmHg.</li><li><strong>Chronic respiratory failure</strong>: alveolar PO₂ falls and PCO₂ rises, so arterial <strong>PaO₂ falls (hypoxaemia)</strong> and <strong>PaCO₂ rises (hypercapnia)</strong>.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Lung volumes and spirometry",
+   "html": "<ul><li>Static volumes: tidal volume, inspiratory and expiratory reserve volumes, residual volume. Capacities: <strong>FRC = ERV + RV</strong>, <strong>VC = IRV + VT + ERV</strong>, <strong>TLC = VC + RV</strong>.</li><li><strong>FRC</strong> is the equilibrium of the respiratory system: the volume at the end of a quiet expiration, needing no energy.</li><li><strong>FEV1</strong>: volume forcibly expired in the first second. Healthy <strong>FEV1/FVC about 0.75</strong>.</li><li><strong>Flow-volume loop</strong>: peak expiratory flow (PEF) and MEF25. In COPD and asthma, PEF and MEF25 fall and the expiratory curve becomes concave.</li><li>Two mechanisms of respiratory failure: <strong>obstructive</strong> (narrowed airways) and <strong>restrictive</strong> (smaller lung volumes).</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "COPD",
+   "html": "<ul><li>Chronic inflammation, narrowing of the airways and alveolar destruction. <strong>COPD = chronic bronchitis + emphysema</strong> (chronic obstructive bronchiolitis).</li><li>Accelerated fall in FEV1. Inflammation by macrophages, neutrophils and cytotoxic T cells. Excess mucus triggered by smoking.</li><li>Most patients smoke (about 80% of cases are due to tobacco). Smoking also remodels airways and lung vessels, leading to <strong>pulmonary hypertension</strong> and <strong>cor pulmonale</strong>: right ventricular hypertrophy and failure.</li><li>No cure. <strong>3rd leading cause of death</strong>, 3.2 million deaths worldwide in 2015.</li><li><strong>Emphysema</strong>: alveoli destroyed, less gas exchange surface. With fewer alveolar attachments pulling on them, <strong>bronchioles collapse during expiration</strong>. Smoking is the most common cause.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Air trapping and hyperinflation",
+   "html": "<ul><li>Narrow airways and lost elastic recoil trap air: <strong>RV and FRC rise</strong>, the lung is distended.</li><li>At rest, the COPD patient's tidal breathing already touches the maximal expiratory flow curve.</li><li>In exercise, a healthy person <strong>lowers FRC</strong> to raise tidal volume. A COPD patient cannot breathe out fully in time, so air is trapped and <strong>FRC rises</strong>: <strong>dynamic hyperinflation</strong>. Breathing becomes costly and dyspnoea limits exercise.</li></ul>"
+  }
+ ],
+ "exam": [
+  "CRF: PaO₂ falls, PaCO₂ rises.",
+  "FRC = ERV + RV. TLC = VC + RV.",
+  "FEV1/FVC about 0.75 in health.",
+  "COPD = bronchitis + emphysema. Tobacco. 3rd cause of death.",
+  "Cor pulmonale: pulmonary hypertension, right heart failure.",
+  "Emphysema: bronchioles collapse in expiration.",
+  "Exercise: FRC falls in health, rises in COPD."
+ ],
+ "mcqs": [
+  {
+   "q": "Normal arterial blood gases are:",
+   "options": [
+    "PaO₂ 100 mmHg, PaCO₂ 40 mmHg",
+    "PaO₂ 40 mmHg, PaCO₂ 45 mmHg",
+    "PaO₂ 60 mmHg, PaCO₂ 60 mmHg",
+    "PaO₂ 150 mmHg, PaCO₂ 20 mmHg"
+   ],
+   "why": "Venous blood is PO₂ 40 and PCO₂ 45.",
+   "tags": [
+    "gases"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-chronic-resp-failure/02.jpg",
+     "lec": "Chronic respiratory failure",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Venous.",
+    "Failure.",
+    "No."
+   ]
+  },
+  {
+   "q": "Chronic respiratory failure in the slides means:",
+   "options": [
+    "Hypoxaemia with hypercapnia",
+    "Hyperoxia with hypocapnia",
+    "Normal gases at rest",
+    "High PaO₂ and high PaCO₂"
+   ],
+   "why": "Alveolar PO₂ falls and PCO₂ rises.",
+   "tags": [
+    "gases"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-chronic-resp-failure/03.jpg",
+     "lec": "Chronic respiratory failure",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Reversed.",
+    "No.",
+    "PaO₂ falls."
+   ]
+  },
+  {
+   "q": "Functional residual capacity equals:",
+   "options": [
+    "ERV + RV",
+    "IRV + VT",
+    "VC + RV",
+    "VT + ERV"
+   ],
+   "why": "FRC is the volume left after a quiet expiration.",
+   "tags": [
+    "volumes"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-chronic-resp-failure/06.jpg",
+     "lec": "Chronic respiratory failure",
+     "n": 6
+    },
+    {
+     "src": "files/slides/physio1-chronic-resp-failure/07.jpg",
+     "lec": "Chronic respiratory failure",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Inspiratory capacity.",
+    "TLC.",
+    "No."
+   ]
+  },
+  {
+   "q": "FRC is called the equilibrium of the respiratory system because:",
+   "options": [
+    "At FRC the inward lung recoil and outward chest recoil balance, with no energy spent",
+    "It is the largest volume",
+    "It equals vital capacity",
+    "Muscles are maximally contracted"
+   ],
+   "why": "The end of a quiet expiration is passive.",
+   "tags": [
+    "volumes"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-chronic-resp-failure/07.jpg",
+     "lec": "Chronic respiratory failure",
+     "n": 7
+    },
+    {
+     "src": "files/slides/physio1-chronic-resp-failure/08.jpg",
+     "lec": "Chronic respiratory failure",
+     "n": 8
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "TLC is largest.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "In a healthy subject the FEV1/FVC ratio is about:",
+   "options": [
+    "0.75",
+    "0.25",
+    "0.5",
+    "1.5"
+   ],
+   "why": "A low ratio suggests obstruction.",
+   "tags": [
+    "FEV1"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-chronic-resp-failure/10.jpg",
+     "lec": "Chronic respiratory failure",
+     "n": 10
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Too low.",
+    "Obstructive range.",
+    "Impossible."
+   ]
+  },
+  {
+   "q": "In the flow-volume loop of COPD:",
+   "options": [
+    "PEF and MEF25 fall and the expiratory curve is concave",
+    "PEF rises",
+    "The loop is normal",
+    "Only inspiration changes"
+   ],
+   "why": "Airflow limitation in expiration.",
+   "tags": [
+    "loop"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-chronic-resp-failure/11.jpg",
+     "lec": "Chronic respiratory failure",
+     "n": 11
+    },
+    {
+     "src": "files/slides/physio1-chronic-resp-failure/12.jpg",
+     "lec": "Chronic respiratory failure",
+     "n": 12
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Falls.",
+    "No.",
+    "Expiration changes."
+   ]
+  },
+  {
+   "q": "COPD combines:",
+   "options": [
+    "Chronic bronchitis and emphysema",
+    "Asthma and pneumonia",
+    "Fibrosis and oedema",
+    "Tuberculosis and cancer"
+   ],
+   "why": "Chronic obstructive bronchiolitis plus emphysema.",
+   "tags": [
+    "COPD"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-chronic-resp-failure/13.jpg",
+     "lec": "Chronic respiratory failure",
+     "n": 13
+    },
+    {
+     "src": "files/slides/physio1-chronic-resp-failure/16.jpg",
+     "lec": "Chronic respiratory failure",
+     "n": 16
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Restrictive.",
+    "No."
+   ]
+  },
+  {
+   "q": "The main cause of COPD is:",
+   "options": [
+    "Smoking",
+    "Air travel",
+    "Asthma in childhood",
+    "Obesity"
+   ],
+   "why": "About 80% of cases.",
+   "tags": [
+    "COPD"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-chronic-resp-failure/14.jpg",
+     "lec": "Chronic respiratory failure",
+     "n": 14
+    },
+    {
+     "src": "files/slides/physio1-chronic-resp-failure/15.jpg",
+     "lec": "Chronic respiratory failure",
+     "n": 15
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Cor pulmonale is:",
+   "options": [
+    "Pulmonary hypertension with right ventricular hypertrophy and failure",
+    "Left heart failure with lung oedema",
+    "A lung tumour",
+    "An infection of the heart"
+   ],
+   "why": "Smoking remodels lung vessels.",
+   "tags": [
+    "cor pulmonale"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-chronic-resp-failure/14.jpg",
+     "lec": "Chronic respiratory failure",
+     "n": 14
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which cells drive the inflammation of COPD?",
+   "options": [
+    "Macrophages, neutrophils and cytotoxic T cells",
+    "Eosinophils only",
+    "Platelets",
+    "Mast cells only"
+   ],
+   "why": "On the slide.",
+   "tags": [
+    "COPD"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-chronic-resp-failure/13.jpg",
+     "lec": "Chronic respiratory failure",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Typical of asthma.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "In emphysema, bronchioles collapse during expiration because:",
+   "options": [
+    "Fewer alveoli pull on their walls",
+    "They are filled with mucus only",
+    "The diaphragm is weak",
+    "Surfactant is absent"
+   ],
+   "why": "Lost alveolar attachments.",
+   "tags": [
+    "emphysema"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-chronic-resp-failure/19.jpg",
+     "lec": "Chronic respiratory failure",
+     "n": 19
+    },
+    {
+     "src": "files/slides/physio1-chronic-resp-failure/20.jpg",
+     "lec": "Chronic respiratory failure",
+     "n": 20
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Mucus is the bronchitis part.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "COPD is ranked in the slides as the:",
+   "options": [
+    "3rd leading cause of death",
+    "1st leading cause of death",
+    "10th leading cause",
+    "A rare disease"
+   ],
+   "why": "3.2 million deaths in 2015.",
+   "tags": [
+    "statistics"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-chronic-resp-failure/14.jpg",
+     "lec": "Chronic respiratory failure",
+     "n": 14
+    },
+    {
+     "src": "files/slides/physio1-chronic-resp-failure/15.jpg",
+     "lec": "Chronic respiratory failure",
+     "n": 15
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Air trapping in COPD raises:",
+   "options": [
+    "Residual volume and FRC",
+    "FEV1",
+    "Vital capacity",
+    "PEF"
+   ],
+   "why": "The lung is distended.",
+   "tags": [
+    "air trapping"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-chronic-resp-failure/25.jpg",
+     "lec": "Chronic respiratory failure",
+     "n": 25
+    },
+    {
+     "src": "files/slides/physio1-chronic-resp-failure/26.jpg",
+     "lec": "Chronic respiratory failure",
+     "n": 26
+    },
+    {
+     "src": "files/slides/physio1-chronic-resp-failure/27.jpg",
+     "lec": "Chronic respiratory failure",
+     "n": 27
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Falls.",
+    "Falls.",
+    "Falls."
+   ]
+  },
+  {
+   "q": "During exercise, FRC in a COPD patient:",
+   "options": [
+    "Rises",
+    "Falls as in healthy subjects",
+    "Stays at zero",
+    "Equals TLC immediately"
+   ],
+   "why": "Dynamic hyperinflation: no time to breathe out.",
+   "tags": [
+    "exercise"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-chronic-resp-failure/37.jpg",
+     "lec": "Chronic respiratory failure",
+     "n": 37
+    },
+    {
+     "src": "files/slides/physio1-chronic-resp-failure/38.jpg",
+     "lec": "Chronic respiratory failure",
+     "n": 38
+    },
+    {
+     "src": "files/slides/physio1-chronic-resp-failure/39.jpg",
+     "lec": "Chronic respiratory failure",
+     "n": 39
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Healthy subjects lower FRC.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Why does a healthy subject lower FRC in exercise?",
+   "options": [
+    "To raise tidal volume using expiratory reserve",
+    "To trap air",
+    "To rest the diaphragm",
+    "Because PaCO₂ falls"
+   ],
+   "why": "Active expiration uses the expiratory reserve.",
+   "tags": [
+    "exercise"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-chronic-resp-failure/37.jpg",
+     "lec": "Chronic respiratory failure",
+     "n": 37
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The two mechanisms of respiratory insufficiency are:",
+   "options": [
+    "Obstructive and restrictive",
+    "Acute and chronic",
+    "Arterial and venous",
+    "Central and peripheral"
+   ],
+   "why": "Narrowed airways versus reduced lung volumes.",
+   "tags": [
+    "mechanisms"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-chronic-resp-failure/23.jpg",
+     "lec": "Chronic respiratory failure",
+     "n": 23
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Time course, not mechanism.",
+    "No.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Chronic respiratory failure gases?",
+   "back": "Hypoxaemia and hypercapnia."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "FRC?",
+   "back": "ERV + RV, the equilibrium of the system."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Healthy FEV1/FVC?",
+   "back": "About 0.75."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "COPD = ?",
+   "back": "Chronic bronchitis + emphysema."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Cor pulmonale?",
+   "back": "Pulmonary hypertension with right heart hypertrophy and failure."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Emphysema mechanism of expiratory collapse?",
+   "back": "Lost alveolar attachments on bronchioles."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "FRC in exercise?",
+   "back": "Falls in health, rises in COPD: dynamic hyperinflation."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 16,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["physio1-coronary"] = {
+ "id": "physio1-coronary",
+ "subject": "physio1",
+ "group": "Cardiovascular and respiratory physiology",
+ "title": "Physiology of the coronary circulation",
+ "sourceFile": "Physiology of the Coronary Circulation (Physiology, Pr. A. T. Dinh-Xuan, cardiovascular lecture 4)",
+ "sourceUrl": "https://drive.google.com/file/d/1AKYThoLf8tUqMvfX3CO7ucd_7fnbydQ6/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> The slides are mostly diagrams, so the summary describes what they show. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Coronary arteries and flow",
+   "html": "<ul><li>The <strong>left coronary artery</strong> supplies the <strong>left ventricle and left atrium</strong>.</li><li>The <strong>right coronary artery</strong> supplies the <strong>right ventricle and the posterior part of the heart</strong>.</li><li>They arise from the aorta just above the aortic valve.</li><li>Coronary blood flow at rest is about <strong>250 mL/min, 5% of cardiac output</strong>.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "A pulsatile flow, mostly in diastole",
+   "html": "<ul><li>Like cardiac output, coronary flow is <strong>pulsatile</strong>, not continuous.</li><li><strong>Systolic compression</strong>: the contracting left ventricle squeezes the coronary vessels in its wall, so left coronary flow drops in systole.</li><li><strong>Diastolic filling</strong>: when the muscle relaxes, the vessels open and most left coronary flow happens in <strong>diastole</strong>.</li><li>A fast heart rate shortens diastole and so shortens the time for coronary filling.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "The three layers of the myocardium",
+   "html": "<ul><li>The wall has a <strong>sub-epicardial</strong>, a <strong>median</strong> and a <strong>sub-endocardial</strong> layer.</li><li>The <strong>sub-epicardial</strong> layer, near the surface, is little compressed and receives flow in systole and diastole.</li><li>The <strong>sub-endocardial</strong> layer, near the cavity, is squeezed hardest in systole (the rugby scrum image) and is perfused <strong>only in diastole</strong>. It is the most vulnerable to ischaemia.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Endothelium and coronary disease",
+   "html": "<ul><li><strong>Coronary artery disease</strong>: plaque narrows the artery, a clot can block it, and the muscle downstream lacks blood.</li><li>The <strong>endothelium</strong> releases factors that set the tone of the vascular smooth muscle.</li><li><strong>Flow-mediated vasodilation</strong>: more flow makes a healthy endothelium dilate the artery. With plaque and endothelial dysfunction this response is impaired.</li><li><strong>Healthy endothelium</strong>: dilatation, growth inhibition, antithrombotic, anti-inflammatory, antioxidant. <strong>Pathological endothelium</strong>: constriction, growth promotion, prothrombotic, pro-inflammatory, pro-oxidant.</li><li>Endothelial dysfunction leads to smooth muscle migration, foam cells, T cell activation, platelet adhesion and leukocyte entry: the steps of atherosclerosis.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Left coronary: LV and LA. Right coronary: RV and posterior heart.",
+  "Flow at rest 250 mL/min, 5% of CO.",
+  "Pulsatile. Systolic compression, diastolic filling.",
+  "Sub-endocardium perfused only in diastole: most vulnerable.",
+  "Healthy endothelium dilates, is antithrombotic and anti-inflammatory."
+ ],
+ "mcqs": [
+  {
+   "q": "The left coronary artery supplies mainly:",
+   "options": [
+    "The left ventricle and left atrium",
+    "The right ventricle",
+    "The posterior part of the heart only",
+    "The pulmonary artery"
+   ],
+   "why": "The right coronary supplies the right ventricle and the posterior heart.",
+   "tags": [
+    "anatomy"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-coronary/02.jpg",
+     "lec": "Coronary circulation",
+     "n": 2
+    },
+    {
+     "src": "files/slides/physio1-coronary/03.jpg",
+     "lec": "Coronary circulation",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Right coronary.",
+    "Right coronary.",
+    "No."
+   ]
+  },
+  {
+   "q": "The right coronary artery supplies:",
+   "options": [
+    "The right ventricle and the posterior part of the heart",
+    "The left atrium",
+    "The left ventricle only",
+    "The aorta"
+   ],
+   "why": "On the slide.",
+   "tags": [
+    "anatomy"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-coronary/03.jpg",
+     "lec": "Coronary circulation",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Left coronary.",
+    "Left coronary.",
+    "No."
+   ]
+  },
+  {
+   "q": "Coronary blood flow at rest is about:",
+   "options": [
+    "250 mL/min, 5% of cardiac output",
+    "1 L/min, 20%",
+    "50 mL/min, 1%",
+    "2.5 L/min, 50%"
+   ],
+   "why": "On the pie chart of cardiac output at rest.",
+   "tags": [
+    "flow"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-coronary/05.jpg",
+     "lec": "Coronary circulation",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Too high.",
+    "Too low.",
+    "Too high."
+   ]
+  },
+  {
+   "q": "Left coronary flow is lowest during:",
+   "options": [
+    "Systole",
+    "Diastole",
+    "Both equally",
+    "Atrial contraction only"
+   ],
+   "why": "Systolic compression squeezes the vessels.",
+   "tags": [
+    "pulsatile"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-coronary/07.jpg",
+     "lec": "Coronary circulation",
+     "n": 7
+    },
+    {
+     "src": "files/slides/physio1-coronary/08.jpg",
+     "lec": "Coronary circulation",
+     "n": 8
+    },
+    {
+     "src": "files/slides/physio1-coronary/09.jpg",
+     "lec": "Coronary circulation",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Most flow happens in diastole.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Most left coronary flow occurs in diastole because:",
+   "options": [
+    "The relaxed muscle no longer compresses the vessels",
+    "The aortic valve is open",
+    "Pressure in the aorta is highest",
+    "Blood is pushed by the atria"
+   ],
+   "why": "Diastolic filling.",
+   "tags": [
+    "pulsatile"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-coronary/10.jpg",
+     "lec": "Coronary circulation",
+     "n": 10
+    },
+    {
+     "src": "files/slides/physio1-coronary/11.jpg",
+     "lec": "Coronary circulation",
+     "n": 11
+    },
+    {
+     "src": "files/slides/physio1-coronary/12.jpg",
+     "lec": "Coronary circulation",
+     "n": 12
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "It is closed in diastole.",
+    "It is highest in systole.",
+    "No."
+   ]
+  },
+  {
+   "q": "Why can tachycardia threaten the heart muscle?",
+   "options": [
+    "It shortens diastole, the main time of coronary filling",
+    "It lengthens diastole",
+    "It stops systolic compression",
+    "It raises coronary flow without limit"
+   ],
+   "why": "Shorter diastole, less perfusion time.",
+   "tags": [
+    "heart rate"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-coronary/11.jpg",
+     "lec": "Coronary circulation",
+     "n": 11
+    },
+    {
+     "src": "files/slides/physio1-coronary/12.jpg",
+     "lec": "Coronary circulation",
+     "n": 12
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "The reverse.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The three layers of the myocardium in the lecture are:",
+   "options": [
+    "Sub-epicardial, median and sub-endocardial",
+    "Epicardium, pericardium and pleura",
+    "Intima, media and adventitia",
+    "Atrial, ventricular and septal"
+   ],
+   "why": "From surface to cavity.",
+   "tags": [
+    "layers"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-coronary/14.jpg",
+     "lec": "Coronary circulation",
+     "n": 14
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Coverings, not muscle layers.",
+    "Vessel layers.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which layer is perfused only in diastole?",
+   "options": [
+    "Sub-endocardial",
+    "Sub-epicardial",
+    "Median",
+    "All three equally"
+   ],
+   "why": "It is compressed hardest in systole.",
+   "tags": [
+    "layers"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-coronary/15.jpg",
+     "lec": "Coronary circulation",
+     "n": 15
+    },
+    {
+     "src": "files/slides/physio1-coronary/16.jpg",
+     "lec": "Coronary circulation",
+     "n": 16
+    },
+    {
+     "src": "files/slides/physio1-coronary/17.jpg",
+     "lec": "Coronary circulation",
+     "n": 17
+    },
+    {
+     "src": "files/slides/physio1-coronary/18.jpg",
+     "lec": "Coronary circulation",
+     "n": 18
+    },
+    {
+     "src": "files/slides/physio1-coronary/19.jpg",
+     "lec": "Coronary circulation",
+     "n": 19
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Perfused in both phases.",
+    "Intermediate.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which part of the left ventricle is most vulnerable to ischaemia?",
+   "options": [
+    "The sub-endocardial layer",
+    "The sub-epicardial layer",
+    "The epicardial fat",
+    "The pericardium"
+   ],
+   "why": "It only receives flow in diastole.",
+   "tags": [
+    "layers"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-coronary/18.jpg",
+     "lec": "Coronary circulation",
+     "n": 18
+    },
+    {
+     "src": "files/slides/physio1-coronary/19.jpg",
+     "lec": "Coronary circulation",
+     "n": 19
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Better perfused.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "In coronary artery disease, myocardial ischaemia results from:",
+   "options": [
+    "Plaque narrowing and clots reducing flow",
+    "Too much coronary flow",
+    "Excess surfactant",
+    "Low heart rate only"
+   ],
+   "why": "Lack of blood flow downstream.",
+   "tags": [
+    "CAD"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-coronary/22.jpg",
+     "lec": "Coronary circulation",
+     "n": 22
+    },
+    {
+     "src": "files/slides/physio1-coronary/23.jpg",
+     "lec": "Coronary circulation",
+     "n": 23
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Flow-mediated vasodilation is:",
+   "options": [
+    "Dilation of a healthy artery when flow increases",
+    "Constriction when flow increases",
+    "Dilation by a drug",
+    "A plaque rupture"
+   ],
+   "why": "Impaired with endothelial dysfunction.",
+   "tags": [
+    "endothelium"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-coronary/26.jpg",
+     "lec": "Coronary circulation",
+     "n": 26
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Abnormal.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "A healthy endothelium is:",
+   "options": [
+    "Vasodilating, antithrombotic and anti-inflammatory",
+    "Vasoconstricting and prothrombotic",
+    "Pro-oxidant",
+    "Growth promoting"
+   ],
+   "why": "The pathological endothelium does the opposite.",
+   "tags": [
+    "endothelium"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-coronary/28.jpg",
+     "lec": "Coronary circulation",
+     "n": 28
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Pathological.",
+    "Pathological.",
+    "Pathological."
+   ]
+  },
+  {
+   "q": "The endothelium controls vascular tone through:",
+   "options": [
+    "Factors acting on vascular smooth muscle",
+    "The cardiac conduction system",
+    "Skeletal muscle",
+    "The pericardium"
+   ],
+   "why": "Endothelial-derived factors.",
+   "tags": [
+    "endothelium"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-coronary/25.jpg",
+     "lec": "Coronary circulation",
+     "n": 25
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Left coronary supplies?",
+   "back": "LV and LA."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Right coronary supplies?",
+   "back": "RV and posterior heart."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Coronary flow at rest?",
+   "back": "250 mL/min, 5% of CO."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "When does left coronary flow mainly occur?",
+   "back": "In diastole."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Most vulnerable layer?",
+   "back": "Sub-endocardium, perfused only in diastole."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Healthy vs pathological endothelium?",
+   "back": "Dilating, antithrombotic, anti-inflammatory vs constricting, prothrombotic, pro-inflammatory."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 13,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["physio1-vascular"] = {
+ "id": "physio1-vascular",
+ "subject": "physio1",
+ "group": "Cardiovascular and respiratory physiology",
+ "title": "The vascular system",
+ "sourceFile": "The Vascular System (Physiology, Pr. A. T. Dinh-Xuan, cardiovascular lecture 5)",
+ "sourceUrl": "https://drive.google.com/file/d/1b5uoPt_7F01UtzoHcMSxiWXpNYlLEL2j/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Vessels and compliance",
+   "html": "<ul><li>Arteries and veins all have <strong>endothelial cells, vascular smooth muscle cells and adventitial fibroblasts</strong>, in different amounts.</li><li><strong>Compliance = ΔV/ΔP</strong>. The higher it is, the more easily a vessel stretches. Veins are more compliant than arteries.</li><li>Pressure is high and pulsatile in arteries, falls most across the arterioles and is low in capillaries, venules and veins. Pulmonary pressures are much lower than systemic ones.</li><li>Vessel types: elastic arteries, muscular arteries, arterioles, capillaries, venules, veins.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Arteries",
+   "html": "<ul><li><strong>Elastic (conduit) arteries</strong>, such as the aorta: near the heart, large lumen, low resistance, more elastin. They are <strong>pressure reservoirs</strong>: they stretch when the heart ejects and recoil, so flow is continuous. Atherosclerosis and arteriosclerosis impair this. Under long high pressure the wall remodels or weakens and can burst.</li><li><strong>Muscular arteries</strong> deliver blood to organs (mesenteric, renal). They have proportionally the <strong>thickest media</strong>, are very active in vasoconstriction and help regulate blood pressure. The mesenteric artery carries about 25% of cardiac output.</li><li>With age, systolic pressure keeps rising while diastolic pressure levels off or falls.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Blood pressure",
+   "html": "<ul><li>Average <strong>120/80 mmHg</strong>. Hypertension: about <strong>140/90 mmHg</strong>, or 135/85 at home. Systolic or diastolic can rise alone.</li><li><strong>Pulse pressure</strong> = SP − DP, 40 mmHg in the example. It depends on <strong>stroke volume, speed of ejection and arterial compliance</strong>. Stiff arteries (arteriosclerosis) widen it.</li><li><strong>MAP = DP + 1/3 (SP − DP)</strong>: 80 + 40/3 = 93.3 mmHg. At 140/90, MAP = 106.7 mmHg.</li><li>Also: <strong>SVR = (MAP − CVP) / CO</strong>, so <strong>MAP = CO × SVR + CVP</strong>.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Arterioles and flow control",
+   "html": "<ul><li><strong>Arterioles</strong> are the smallest arteries. Controlled by nerves, hormones and local chemicals, they set minute-to-minute flow into capillary beds and affect blood pressure.</li><li><strong>F = ΔP / R</strong>: vasoconstriction with the same pressure lowers flow. To raise flow, raise pressure or vasodilate.</li><li><strong>Local control</strong>: active hyperaemia (more metabolism, less O₂ and more metabolites, arteriolar dilation, more flow) and flow autoregulation (lower pressure, less flow, metabolites and less stretch dilate the arteriole, flow returns to normal).</li><li><strong>Extrinsic control</strong>: sympathetic noradrenaline on α receptors causes vasoconstriction. Adrenaline from the adrenal medulla on β₂ receptors in skeletal muscle arterioles causes vasodilation.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "Capillaries",
+   "html": "<ul><li>The smallest vessels, where gases and nutrients cross by diffusion.</li><li><strong>Continuous</strong>: skin, muscle, the commonest, with tight junctions.</li><li><strong>Fenestrated</strong>: more permeable, in intestines, endocrine tissues, kidneys.</li><li><strong>Sinusoidal</strong>: the only one with an incomplete basement membrane, in liver, bone marrow and lymphoid tissue.</li><li>Flow Q = velocity × cross-sectional area. Capillary beds have the largest total area, so <strong>blood is slowest in the capillaries</strong>, which favours exchange.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Compliance = ΔV/ΔP. Veins more compliant.",
+  "Elastic arteries: pressure reservoirs. Muscular arteries: thickest media.",
+  "120/80 normal, 140/90 hypertension.",
+  "PP = SP − DP: stroke volume, ejection speed, compliance.",
+  "MAP = DP + PP/3.",
+  "SVR = (MAP − CVP)/CO.",
+  "α vasoconstriction, β₂ dilation in muscle.",
+  "Continuous, fenestrated, sinusoidal capillaries.",
+  "Velocity lowest in capillaries."
+ ],
+ "mcqs": [
+  {
+   "q": "Arteries and veins both contain:",
+   "options": [
+    "Endothelial cells, smooth muscle cells and adventitial fibroblasts",
+    "Only endothelium",
+    "Cardiac muscle",
+    "Skeletal muscle"
+   ],
+   "why": "In different amounts.",
+   "tags": [
+    "wall"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-vascular/02.jpg",
+     "lec": "Vascular system",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which vessels are the most compliant?",
+   "options": [
+    "Veins",
+    "Elastic arteries",
+    "Arterioles",
+    "Muscular arteries"
+   ],
+   "why": "Arteries are less compliant than veins.",
+   "tags": [
+    "compliance"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-vascular/04.jpg",
+     "lec": "Vascular system",
+     "n": 4
+    },
+    {
+     "src": "files/slides/physio1-vascular/09.jpg",
+     "lec": "Vascular system",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Less compliant.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Elastic arteries are called pressure reservoirs because:",
+   "options": [
+    "They stretch at ejection and recoil, keeping flow continuous",
+    "They store red cells",
+    "They have the thickest media",
+    "They control capillary flow minute to minute"
+   ],
+   "why": "Like the aorta.",
+   "tags": [
+    "elastic"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-vascular/06.jpg",
+     "lec": "Vascular system",
+     "n": 6
+    },
+    {
+     "src": "files/slides/physio1-vascular/09.jpg",
+     "lec": "Vascular system",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Muscular arteries.",
+    "Arterioles."
+   ]
+  },
+  {
+   "q": "Which arteries have proportionally the thickest media?",
+   "options": [
+    "Muscular arteries",
+    "Elastic arteries",
+    "Capillaries",
+    "Venules"
+   ],
+   "why": "They are very active in vasoconstriction.",
+   "tags": [
+    "muscular"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-vascular/11.jpg",
+     "lec": "Vascular system",
+     "n": 11
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "More elastin.",
+    "No media.",
+    "No."
+   ]
+  },
+  {
+   "q": "Hypertension in the lecture is a pressure of about:",
+   "options": [
+    "140/90 mmHg, or 135/85 at home",
+    "120/80 mmHg",
+    "100/60 mmHg",
+    "160/110 only"
+   ],
+   "why": "Systolic or diastolic can rise alone.",
+   "tags": [
+    "BP"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-vascular/15.jpg",
+     "lec": "Vascular system",
+     "n": 15
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Normal.",
+    "Normal or low.",
+    "Too strict."
+   ]
+  },
+  {
+   "q": "BP 120/80 mmHg. The MAP is about:",
+   "options": [
+    "93 mmHg",
+    "100 mmHg",
+    "80 mmHg",
+    "120 mmHg"
+   ],
+   "why": "80 + 40/3 = 93.3.",
+   "tags": [
+    "MAP"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-vascular/15.jpg",
+     "lec": "Vascular system",
+     "n": 15
+    },
+    {
+     "src": "files/slides/physio1-vascular/17.jpg",
+     "lec": "Vascular system",
+     "n": 17
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Simple average, wrong.",
+    "That is DP.",
+    "That is SP."
+   ]
+  },
+  {
+   "q": "BP 140/90 mmHg. The MAP is about:",
+   "options": [
+    "107 mmHg",
+    "115 mmHg",
+    "90 mmHg",
+    "140 mmHg"
+   ],
+   "why": "90 + 50/3 = 106.7.",
+   "tags": [
+    "MAP"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-vascular/15.jpg",
+     "lec": "Vascular system",
+     "n": 15
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Simple average.",
+    "DP.",
+    "SP."
+   ]
+  },
+  {
+   "q": "Which does NOT determine pulse pressure?",
+   "options": [
+    "Capillary type",
+    "Stroke volume",
+    "Speed of ejection",
+    "Arterial compliance"
+   ],
+   "why": "The three listed factors are SV, ejection speed and compliance.",
+   "tags": [
+    "pulse pressure"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-vascular/16.jpg",
+     "lec": "Vascular system",
+     "n": 16
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Listed.",
+    "Listed.",
+    "Listed."
+   ]
+  },
+  {
+   "q": "Stiff arteries in arteriosclerosis:",
+   "options": [
+    "Lower compliance and widen pulse pressure",
+    "Raise compliance",
+    "Narrow pulse pressure",
+    "Do not change pressure"
+   ],
+   "why": "A decrease in arterial compliance.",
+   "tags": [
+    "pulse pressure"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-vascular/16.jpg",
+     "lec": "Vascular system",
+     "n": 16
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "The reverse.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Systemic vascular resistance equals:",
+   "options": [
+    "MAP minus CVP, divided by CO",
+    "CO times MAP",
+    "MAP plus CVP",
+    "CO divided by MAP"
+   ],
+   "why": "So MAP = CO × SVR + CVP.",
+   "tags": [
+    "SVR"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-vascular/18.jpg",
+     "lec": "Vascular system",
+     "n": 18
+    },
+    {
+     "src": "files/slides/physio1-vascular/19.jpg",
+     "lec": "Vascular system",
+     "n": 19
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "If an arteriole constricts and pressure stays the same, flow to the tissue:",
+   "options": [
+    "Falls",
+    "Rises",
+    "Is unchanged",
+    "Reverses"
+   ],
+   "why": "F = ΔP/R.",
+   "tags": [
+    "flow"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-vascular/22.jpg",
+     "lec": "Vascular system",
+     "n": 22
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Active hyperaemia is:",
+   "options": [
+    "More flow to an organ when its metabolism rises",
+    "Less flow when pressure rises",
+    "Vasoconstriction by noradrenaline",
+    "Fainting"
+   ],
+   "why": "Metabolites dilate arterioles.",
+   "tags": [
+    "local control"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-vascular/23.jpg",
+     "lec": "Vascular system",
+     "n": 23
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "That is autoregulation.",
+    "Extrinsic.",
+    "No."
+   ]
+  },
+  {
+   "q": "Adrenaline on β₂ receptors of skeletal muscle arterioles causes:",
+   "options": [
+    "Vasodilation",
+    "Vasoconstriction",
+    "No effect",
+    "Capillary closure"
+   ],
+   "why": "Noradrenaline on α causes constriction.",
+   "tags": [
+    "extrinsic"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-vascular/24.jpg",
+     "lec": "Vascular system",
+     "n": 24
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "α receptors.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The only capillary with an incomplete basement membrane is:",
+   "options": [
+    "Sinusoidal",
+    "Continuous",
+    "Fenestrated",
+    "None"
+   ],
+   "why": "Liver, bone marrow, lymphoid tissue.",
+   "tags": [
+    "capillaries"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio1-vascular/25.jpg",
+     "lec": "Vascular system",
+     "n": 25
+    },
+    {
+     "src": "files/slides/physio1-vascular/27.jpg",
+     "lec": "Vascular system",
+     "n": 27
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Tight junctions.",
+    "Pores but complete membrane.",
+    "No."
+   ]
+  },
+  {
+   "q": "Fenestrated capillaries are found in:",
+   "options": [
+    "Intestines, endocrine glands and kidneys",
+    "Skin and muscle",
+    "Brain only",
+    "Liver sinusoids"
+   ],
+   "why": "More permeable.",
+   "tags": [
+    "capillaries"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio1-vascular/25.jpg",
+     "lec": "Vascular system",
+     "n": 25
+    },
+    {
+     "src": "files/slides/physio1-vascular/27.jpg",
+     "lec": "Vascular system",
+     "n": 27
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Continuous.",
+    "Continuous.",
+    "Sinusoidal."
+   ]
+  },
+  {
+   "q": "Blood velocity is lowest in the capillaries because:",
+   "options": [
+    "Their total cross-sectional area is the largest",
+    "Their pressure is highest",
+    "They are the longest vessels",
+    "They have valves"
+   ],
+   "why": "Q = velocity × area.",
+   "tags": [
+    "velocity"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio1-vascular/29.jpg",
+     "lec": "Vascular system",
+     "n": 29
+    },
+    {
+     "src": "files/slides/physio1-vascular/30.jpg",
+     "lec": "Vascular system",
+     "n": 30
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Compliance?",
+   "back": "ΔV/ΔP. Veins > arteries."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Elastic arteries?",
+   "back": "Pressure reservoirs, like the aorta."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Muscular arteries?",
+   "back": "Thickest media, organ delivery, BP regulation."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "MAP formula?",
+   "back": "DP + 1/3 (SP − DP)."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Pulse pressure determinants?",
+   "back": "Stroke volume, ejection speed, arterial compliance."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "SVR?",
+   "back": "(MAP − CVP)/CO."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Three capillary types?",
+   "back": "Continuous, fenestrated, sinusoidal."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Where is blood slowest?",
+   "back": "Capillaries: largest total area."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 16,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["physio1-cv-overview"] = {
+ "id": "physio1-cv-overview",
+ "subject": "physio1",
+ "group": "Cardiovascular and respiratory physiology",
+ "title": "Overview of the cardiovascular system (revision)",
+ "sourceFile": "Overview of the cardiovascular system (Physiology, Pr. A. T. Dinh-Xuan, cardiovascular lecture 6)",
+ "sourceUrl": "https://drive.google.com/file/d/1IOtRJTAkwS7RMkkNZDisIUcOWeaDsRXW/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Excitation of the heart",
+   "html": "<ul><li>About <strong>1% of cardiac cells</strong> are not contractile myocytes but form the <strong>conducting system</strong>, linked to muscle cells by gap junctions. It starts the beat and spreads it fast.</li><li>Pacemaker potential: a <strong>hyperpolarisation-induced inward Na⁺ current</strong>, then <strong>Ca²⁺ channels</strong>, then <strong>K⁺ channels</strong> repolarise.</li><li>Intrinsic rates: <strong>SA node 70/min</strong>, <strong>AV node 50/min</strong>, <strong>Purkinje 30/min</strong>. The fastest sets the pace: engines and wagons.</li><li>The wave travels from the SA node through internodal pathways to the AV node.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Nerves and the heart",
+   "html": "<ul><li><strong>Sympathetic</strong>: noradrenaline on mainly <strong>β-adrenergic</strong> receptors. Adrenaline from the adrenal medulla acts on the same receptors. More Ca²⁺ influx: faster rate and stronger contraction.</li><li><strong>Parasympathetic</strong> (vagus): acetylcholine on <strong>muscarinic</strong> receptors, mainly on the atria. More K⁺ efflux: slower rate.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Stroke volume, EF and output",
+   "html": "<ul><li>Systole: contraction and ejection. Diastole: relaxation and filling. <strong>SV = EDV − ESV</strong>.</li><li>Normal: EDV 135, ESV 65, <strong>SV 70 mL</strong>. <strong>Frank-Starling</strong>: more filling, EDV 165, ESV 65, SV 100. <strong>Sympathetic activation</strong>: EDV 135, ESV 35, SV 100. Both: SV 130 mL.</li><li><strong>Ejection fraction = SV/EDV</strong>, normally <strong>50 to 75%</strong> at rest. It rises with contractility.</li><li><strong>CO = HR × SV</strong> = 70 × 70 mL, about <strong>5 L/min</strong>.</li><li><strong>Preload</strong>: fibre stretch before systole, proportional to EDV. <strong>Afterload</strong>: pressure the ventricle must overcome to open the aortic or pulmonary valve, raised by hypertension.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Pressure, flow and resistance",
+   "html": "<ul><li><strong>Q = ΔP/R</strong>. More resistance, same pressure: less flow.</li><li><strong>Poiseuille</strong>: R = 8ηL / πr⁴. Resistance depends on <strong>viscosity</strong> (red cells), <strong>vessel length</strong> and <strong>radius</strong>. Radius is the main minute-to-minute control. Small arterioles have high resistance.</li><li><strong>Endothelium</strong>: shear stress, ACh, 5-HT or ADP raise Ca²⁺ in endothelial cells, activating <strong>NO synthase</strong>. <strong>NO (EDRF)</strong> relaxes smooth muscle. NO donors act directly on the muscle.</li><li>Without endothelium, ACh makes the smooth muscle <strong>contract</strong>. Normal physiology gives vasodilation, pathology gives vasoconstriction.</li><li>Coronary narrowing causes <strong>angina pectoris</strong>, occlusion by clot on plaque causes <strong>myocardial infarction</strong>. Coronary flow is pulsatile: systolic compression, diastolic filling.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Conducting system: 1% of cells.",
+  "Pacemaker: If Na⁺, then Ca²⁺, then K⁺.",
+  "SA 70, AV 50, Purkinje 30/min.",
+  "β1 sympathetic, muscarinic vagal.",
+  "SV = EDV − ESV. EF = SV/EDV, 50-75%.",
+  "CO = HR × SV ≈ 5 L/min.",
+  "Preload = EDV. Afterload = pressure to open valve.",
+  "R = 8ηL/πr⁴.",
+  "ACh + endothelium: NO, relaxation. Without endothelium: contraction."
+ ],
+ "mcqs": [
+  {
+   "q": "What share of cardiac cells form the conducting system?",
+   "options": [
+    "About 1%",
+    "About 50%",
+    "About 10%",
+    "None"
+   ],
+   "why": "They are linked to myocytes by gap junctions.",
+   "tags": [
+    "conduction"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-cv-overview/03.jpg",
+     "lec": "Cardiovascular overview",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Too many.",
+    "Too many.",
+    "No."
+   ]
+  },
+  {
+   "q": "The slow depolarisation of the pacemaker potential starts with:",
+   "options": [
+    "A hyperpolarisation-induced inward Na⁺ current",
+    "K⁺ efflux",
+    "Cl⁻ influx",
+    "Fast Na⁺ channels"
+   ],
+   "why": "Then Ca²⁺ channels, then K⁺ channels repolarise.",
+   "tags": [
+    "pacemaker"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-cv-overview/04.jpg",
+     "lec": "Cardiovascular overview",
+     "n": 4
+    },
+    {
+     "src": "files/slides/physio1-cv-overview/09.jpg",
+     "lec": "Cardiovascular overview",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Repolarises.",
+    "No.",
+    "Not in pacemaker cells."
+   ]
+  },
+  {
+   "q": "Intrinsic rates of the SA node, AV node and Purkinje fibres are:",
+   "options": [
+    "70, 50 and 30/min",
+    "30, 50 and 70/min",
+    "100, 80 and 60/min",
+    "70, 70 and 70/min"
+   ],
+   "why": "The fastest is the pacemaker.",
+   "tags": [
+    "rates"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-cv-overview/05.jpg",
+     "lec": "Cardiovascular overview",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Reversed.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Cardiac receptors for noradrenaline are mainly:",
+   "options": [
+    "β-adrenergic",
+    "Muscarinic",
+    "Nicotinic",
+    "α-adrenergic"
+   ],
+   "why": "Adrenaline acts on the same receptors.",
+   "tags": [
+    "nerves"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-cv-overview/07.jpg",
+     "lec": "Cardiovascular overview",
+     "n": 7
+    },
+    {
+     "src": "files/slides/physio1-cv-overview/10.jpg",
+     "lec": "Cardiovascular overview",
+     "n": 10
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "For acetylcholine.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Parasympathetic stimulation slows the heart by:",
+   "options": [
+    "Increasing K⁺ efflux",
+    "Increasing Ca²⁺ influx",
+    "Blocking K⁺ channels",
+    "Activating β receptors"
+   ],
+   "why": "The cell is more hyperpolarised.",
+   "tags": [
+    "nerves"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-cv-overview/08.jpg",
+     "lec": "Cardiovascular overview",
+     "n": 8
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Sympathetic.",
+    "No.",
+    "Sympathetic."
+   ]
+  },
+  {
+   "q": "EDV 135 mL, ESV 65 mL. Stroke volume is:",
+   "options": [
+    "70 mL",
+    "200 mL",
+    "65 mL",
+    "135 mL"
+   ],
+   "why": "SV = EDV − ESV.",
+   "tags": [
+    "SV"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-cv-overview/12.jpg",
+     "lec": "Cardiovascular overview",
+     "n": 12
+    },
+    {
+     "src": "files/slides/physio1-cv-overview/13.jpg",
+     "lec": "Cardiovascular overview",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Sum.",
+    "ESV.",
+    "EDV."
+   ]
+  },
+  {
+   "q": "By the Frank-Starling mechanism, SV rises because:",
+   "options": [
+    "EDV rises while ESV stays the same",
+    "ESV falls with EDV unchanged",
+    "Heart rate rises",
+    "Afterload rises"
+   ],
+   "why": "EDV 165, ESV 65, SV 100.",
+   "tags": [
+    "Frank-Starling"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-cv-overview/13.jpg",
+     "lec": "Cardiovascular overview",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "That is sympathetic activation.",
+    "Not SV.",
+    "Would lower SV."
+   ]
+  },
+  {
+   "q": "Sympathetic activation raises SV mainly by:",
+   "options": [
+    "Lowering ESV through stronger contraction",
+    "Raising EDV",
+    "Lowering heart rate",
+    "Raising afterload"
+   ],
+   "why": "EDV 135, ESV 35, SV 100.",
+   "tags": [
+    "sympathetic"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-cv-overview/13.jpg",
+     "lec": "Cardiovascular overview",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Frank-Starling.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "EDV 140 mL, SV 70 mL. The ejection fraction is:",
+   "options": [
+    "50%",
+    "70%",
+    "20%",
+    "200%"
+   ],
+   "why": "EF = SV/EDV.",
+   "tags": [
+    "EF"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-cv-overview/14.jpg",
+     "lec": "Cardiovascular overview",
+     "n": 14
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Normal cardiac output is about:",
+   "options": [
+    "5 L/min",
+    "1 L/min",
+    "15 L/min",
+    "70 mL/min"
+   ],
+   "why": "70 beats × 70 mL.",
+   "tags": [
+    "CO"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-cv-overview/15.jpg",
+     "lec": "Cardiovascular overview",
+     "n": 15
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Too low.",
+    "Exercise.",
+    "That is SV per beat."
+   ]
+  },
+  {
+   "q": "Afterload is:",
+   "options": [
+    "The pressure the ventricle must overcome to open its outflow valve",
+    "The stretch of fibres before systole",
+    "The heart rate",
+    "The volume in the atrium"
+   ],
+   "why": "Raised by hypertension.",
+   "tags": [
+    "load"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-cv-overview/16.jpg",
+     "lec": "Cardiovascular overview",
+     "n": 16
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Preload.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The main minute-to-minute control of vascular resistance is:",
+   "options": [
+    "Vessel radius",
+    "Blood viscosity",
+    "Vessel length",
+    "Heart rate"
+   ],
+   "why": "R = 8ηL/πr⁴: radius to the fourth power.",
+   "tags": [
+    "resistance"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-cv-overview/18.jpg",
+     "lec": "Cardiovascular overview",
+     "n": 18
+    },
+    {
+     "src": "files/slides/physio1-cv-overview/19.jpg",
+     "lec": "Cardiovascular overview",
+     "n": 19
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Changes slowly.",
+    "Fixed.",
+    "Not resistance."
+   ]
+  },
+  {
+   "q": "With an intact endothelium, acetylcholine causes:",
+   "options": [
+    "Vasodilation through NO",
+    "Vasoconstriction",
+    "No effect",
+    "Platelet aggregation"
+   ],
+   "why": "Without endothelium it causes contraction.",
+   "tags": [
+    "endothelium"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-cv-overview/22.jpg",
+     "lec": "Cardiovascular overview",
+     "n": 22
+    },
+    {
+     "src": "files/slides/physio1-cv-overview/23.jpg",
+     "lec": "Cardiovascular overview",
+     "n": 23
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Without endothelium.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "EDRF is:",
+   "options": [
+    "Nitric oxide",
+    "Endothelin",
+    "Adrenaline",
+    "ADP"
+   ],
+   "why": "Made by NO synthase.",
+   "tags": [
+    "endothelium"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-cv-overview/22.jpg",
+     "lec": "Cardiovascular overview",
+     "n": 22
+    },
+    {
+     "src": "files/slides/physio1-cv-overview/23.jpg",
+     "lec": "Cardiovascular overview",
+     "n": 23
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "A constrictor.",
+    "No.",
+    "A trigger."
+   ]
+  },
+  {
+   "q": "Occlusion of a coronary artery by a clot on plaque causes:",
+   "options": [
+    "Myocardial infarction",
+    "Angina pectoris only",
+    "Hypertension",
+    "Heart block"
+   ],
+   "why": "Narrowing alone causes angina.",
+   "tags": [
+    "CAD"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-cv-overview/24.jpg",
+     "lec": "Cardiovascular overview",
+     "n": 24
+    },
+    {
+     "src": "files/slides/physio1-cv-overview/25.jpg",
+     "lec": "Cardiovascular overview",
+     "n": 25
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Narrowing.",
+    "No.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Pacemaker currents?",
+   "back": "If Na⁺, then Ca²⁺, then K⁺."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Intrinsic rates?",
+   "back": "SA 70, AV 50, Purkinje 30/min."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "SV?",
+   "back": "EDV − ESV, about 70 mL."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "EF?",
+   "back": "SV/EDV, 50-75%."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "CO?",
+   "back": "HR × SV ≈ 5 L/min."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Preload and afterload?",
+   "back": "Preload ~ EDV. Afterload = pressure to open outflow valve."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Poiseuille resistance?",
+   "back": "R = 8ηL/πr⁴."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "ACh without endothelium?",
+   "back": "Contraction."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 15,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["physio1-spirometry-tutorial"] = {
+ "id": "physio1-spirometry-tutorial",
+ "subject": "physio1",
+ "group": "Tutorials",
+ "title": "Tutorial: spirometry and functional respiratory exploration",
+ "sourceFile": "Tutorial: Functional Respiratory Exploration, Spirometry (Physiology, Pr L. Khalki, 2025-26)",
+ "sourceUrl": "https://drive.google.com/file/d/1gCuUDlwLmx4E38LpRqsVO9vZv-YjNgKf/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the tutorial slides.</strong> Note that the slides give two cut-offs for the Tiffeneau ratio: above 80% as normal and below 70% as obstruction. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Why and how",
+   "html": "<ul><li>Respiratory function tests, with the clinic and the chest X-ray, are essential in pulmonology.</li><li>Aims: assess respiratory symptoms (dyspnoea, chronic cough), <strong>separate obstructive from restrictive disorders</strong>, grade severity and prognosis, guide and evaluate treatment, assess before surgery.</li><li><strong>Spirometry</strong> measures mobilisable volumes and flows. <strong>Plethysmography</strong> (airtight box) measures total lung capacity and the non-mobilisable volumes.</li><li>Main aim of spirometry: confirm a <strong>bronchial obstruction</strong> and point towards a restriction.</li><li><strong>Bell (volumetric) spirometer</strong>: measures volumes directly, cheap, but bulky, leaks, manual calculation. <strong>Pneumotachograph (flow spirometer)</strong>: portable, measures flow directly and volumes indirectly, gives the flow-volume curve, but needs frequent calibration.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Before the test",
+   "html": "<ul><li>History: age, height, weight, job (miners: silicosis, asbestos), smoking quantified, personal and family history.</li><li><strong>Contraindications</strong>: no cooperation, unstable heart disease (recent infarction), aortic aneurysm, pulmonary embolism, recent thoracic, abdominal or brain surgery, recent pneumothorax, contagious tuberculosis, acute infection, acute asthma.</li><li>Stop <strong>short-acting bronchodilators 6 h</strong> before, <strong>long-acting 12 to 24 h</strong>, <strong>antihistamines 48 h</strong>. No smoking, eating or exercise in the hours before.</li><li>Seated, nose clip, deep breath in, tight lips on the mouthpiece, blow <strong>as hard, as fast and as long as possible</strong>, ending with a <strong>plateau of 5 to 6 s</strong>. <strong>Three tests, keep the best</strong>, expressed as % of predicted (age, sex, height, weight).</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "What is measured",
+   "html": "<ul><li>Tidal volume about <strong>500 mL</strong>, IRV, ERV. <strong>FVC</strong>: forced vital capacity. <strong>SVC</strong>: slow vital capacity.</li><li>RV, FRC and TLC are not mobilisable and need <strong>plethysmography</strong>.</li><li><strong>FEV1</strong>: maximum volume forcibly expired in the first second after a full breath in, about <strong>80% of VC</strong>.</li><li><strong>Tiffeneau index</strong> = FEV1/VC, normally above 80%. Healthy adults blow 70 to 80% of VC in the first second.</li><li>MEF25, MEF50, MEF75, MEF25-75 and <strong>peak flow</strong> (L/s).</li><li>A good curve: steep start without hesitation, sharp peak flow, smooth end, no cough, leak or early stop.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Interpreting",
+   "html": "<ul><li><strong>Obstructive</strong>: low FEV1, <strong>low Tiffeneau ratio (below 70%)</strong>, normal VC, <strong>concave flow-volume curve</strong>, long expiration. COPD or asthma.</li><li><strong>Reversibility test</strong>: short-acting bronchodilator. Significant if FEV1 or FVC improves <strong>by more than 12% and more than 200 mL</strong>. Reversible suggests <strong>asthma</strong>, less reversible suggests COPD.</li><li>Severity by FEV1 % predicted: <strong>mild above 70</strong>, moderate 60 to 69, moderately severe 50 to 59, severe 35 to 49, <strong>very severe below 35</strong>.</li><li><strong>Restrictive</strong>: a smaller curve with the same shape, <strong>VC below 80%</strong>, all volumes reduced, <strong>Tiffeneau ratio preserved</strong>. Confirm with plethysmography (TLC). Causes: muscle disease, infections, tuberculosis.</li><li><strong>Mixed</strong>: all values lowered, for example tuberculosis or cystic fibrosis.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Spirometry: obstruction. Plethysmography: TLC, RV, FRC.",
+  "Stop SABA 6 h, LABA 12-24 h, antihistamines 48 h.",
+  "Best of 3 tests, 5-6 s plateau.",
+  "FEV1 ≈ 80% VC. Tiffeneau normal > 80%, obstruction < 70%.",
+  "Reversible: > 12% and > 200 mL.",
+  "Severity by FEV1: mild > 70, very severe < 35.",
+  "Restrictive: VC < 80%, ratio preserved."
+ ],
+ "mcqs": [
+  {
+   "q": "Which test measures total lung capacity and residual volume?",
+   "options": [
+    "Plethysmography",
+    "Spirometry",
+    "Peak flow meter",
+    "Pulse oximetry"
+   ],
+   "why": "These volumes are not mobilisable.",
+   "tags": [
+    "methods"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-spirometry-tutorial/06.jpg",
+     "lec": "Spirometry tutorial",
+     "n": 6
+    },
+    {
+     "src": "files/slides/physio1-spirometry-tutorial/22.jpg",
+     "lec": "Spirometry tutorial",
+     "n": 22
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Mobilisable volumes only.",
+    "Flow only.",
+    "Saturation."
+   ]
+  },
+  {
+   "q": "An advantage of the pneumotachograph over the bell spirometer is:",
+   "options": [
+    "It measures instantaneous flow and gives the flow-volume curve",
+    "It measures volume directly without calculation",
+    "It never needs calibration",
+    "It is bulkier"
+   ],
+   "why": "It needs frequent calibration.",
+   "tags": [
+    "methods"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-spirometry-tutorial/09.jpg",
+     "lec": "Spirometry tutorial",
+     "n": 9
+    },
+    {
+     "src": "files/slides/physio1-spirometry-tutorial/10.jpg",
+     "lec": "Spirometry tutorial",
+     "n": 10
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "The bell does that.",
+    "Needs frequent calibration.",
+    "No."
+   ]
+  },
+  {
+   "q": "The main objective of spirometry is to:",
+   "options": [
+    "Confirm a bronchial obstruction",
+    "Measure residual volume",
+    "Measure diffusion capacity",
+    "Measure blood gases"
+   ],
+   "why": "And point towards a restriction.",
+   "tags": [
+    "aims"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-spirometry-tutorial/08.jpg",
+     "lec": "Spirometry tutorial",
+     "n": 8
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Plethysmography.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which is a contraindication to spirometry?",
+   "options": [
+    "Recent pneumothorax",
+    "Chronic cough",
+    "Smoking history",
+    "Mild stable hypertension"
+   ],
+   "why": "Also recent infarction, aneurysm, contagious TB, acute asthma.",
+   "tags": [
+    "contraindications"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-spirometry-tutorial/13.jpg",
+     "lec": "Spirometry tutorial",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "An indication.",
+    "Not a contraindication.",
+    "Not listed."
+   ]
+  },
+  {
+   "q": "Short-acting bronchodilators should be stopped before spirometry by at least:",
+   "options": [
+    "6 hours",
+    "48 hours",
+    "1 week",
+    "They are not stopped"
+   ],
+   "why": "Long-acting 12 to 24 h, antihistamines 48 h.",
+   "tags": [
+    "preparation"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-spirometry-tutorial/14.jpg",
+     "lec": "Spirometry tutorial",
+     "n": 14
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Antihistamines.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "A valid forced expiration should end with:",
+   "options": [
+    "A plateau of 5 to 6 seconds",
+    "A cough",
+    "A breath-hold of 1 minute",
+    "An inspiration through the nose"
+   ],
+   "why": "Blow hard, fast and long.",
+   "tags": [
+    "procedure"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-spirometry-tutorial/15.jpg",
+     "lec": "Spirometry tutorial",
+     "n": 15
+    },
+    {
+     "src": "files/slides/physio1-spirometry-tutorial/16.jpg",
+     "lec": "Spirometry tutorial",
+     "n": 16
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "An artefact.",
+    "No.",
+    "Nose clip is on."
+   ]
+  },
+  {
+   "q": "How many manoeuvres are done and which is kept?",
+   "options": [
+    "Three, keep the best",
+    "One only",
+    "Five, keep the average",
+    "Two, keep the worst"
+   ],
+   "why": "Expressed as % of predicted.",
+   "tags": [
+    "procedure"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-spirometry-tutorial/17.jpg",
+     "lec": "Spirometry tutorial",
+     "n": 17
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "FEV1 normally represents about:",
+   "options": [
+    "80% of vital capacity",
+    "50% of vital capacity",
+    "100% of TLC",
+    "20% of vital capacity"
+   ],
+   "why": "On the slide.",
+   "tags": [
+    "FEV1"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-spirometry-tutorial/24.jpg",
+     "lec": "Spirometry tutorial",
+     "n": 24
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Too low.",
+    "No.",
+    "Too low."
+   ]
+  },
+  {
+   "q": "The Tiffeneau index is:",
+   "options": [
+    "FEV1 / vital capacity",
+    "FVC / TLC",
+    "PEF / FEV1",
+    "RV / TLC"
+   ],
+   "why": "Normally above 80%.",
+   "tags": [
+    "Tiffeneau"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-spirometry-tutorial/26.jpg",
+     "lec": "Spirometry tutorial",
+     "n": 26
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "An obstructive disorder shows:",
+   "options": [
+    "Low FEV1, low Tiffeneau ratio and normal VC",
+    "Low VC with preserved ratio",
+    "All volumes equally reduced and normal FEV1",
+    "High FEV1"
+   ],
+   "why": "Concave flow-volume curve.",
+   "tags": [
+    "obstructive"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-spirometry-tutorial/31.jpg",
+     "lec": "Spirometry tutorial",
+     "n": 31
+    },
+    {
+     "src": "files/slides/physio1-spirometry-tutorial/32.jpg",
+     "lec": "Spirometry tutorial",
+     "n": 32
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Restrictive.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "A Tiffeneau ratio below which value indicates obstruction?",
+   "options": [
+    "70%",
+    "90%",
+    "50%",
+    "100%"
+   ],
+   "why": "Suggests COPD or asthma.",
+   "tags": [
+    "obstructive"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-spirometry-tutorial/32.jpg",
+     "lec": "Spirometry tutorial",
+     "n": 32
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Normal.",
+    "Too strict.",
+    "No."
+   ]
+  },
+  {
+   "q": "After salbutamol, FEV1 rises from 1.50 to 1.80 L. This is:",
+   "options": [
+    "Significant reversibility, suggesting asthma",
+    "Not significant",
+    "Restrictive disorder",
+    "Mixed disorder"
+   ],
+   "why": "+300 mL and +20%: above 12% and 200 mL.",
+   "tags": [
+    "reversibility"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-spirometry-tutorial/33.jpg",
+     "lec": "Spirometry tutorial",
+     "n": 33
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Both thresholds are passed.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "FEV1 rises from 1.88 to 1.96 L after a bronchodilator. This is:",
+   "options": [
+    "Not significant",
+    "Significant reversibility",
+    "Proof of asthma",
+    "A restrictive pattern"
+   ],
+   "why": "+80 mL and about +4%: below both thresholds.",
+   "tags": [
+    "reversibility"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-spirometry-tutorial/33.jpg",
+     "lec": "Spirometry tutorial",
+     "n": 33
+    },
+    {
+     "src": "files/slides/physio1-spirometry-tutorial/41.jpg",
+     "lec": "Spirometry tutorial",
+     "n": 41
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "FEV1 at 45% of predicted in obstruction is:",
+   "options": [
+    "Severe",
+    "Mild",
+    "Moderate",
+    "Very severe"
+   ],
+   "why": "Severe is 35 to 49%.",
+   "tags": [
+    "severity"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-spirometry-tutorial/35.jpg",
+     "lec": "Spirometry tutorial",
+     "n": 35
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Above 70.",
+    "60 to 69.",
+    "Below 35."
+   ]
+  },
+  {
+   "q": "A restrictive disorder shows:",
+   "options": [
+    "VC below 80% with a preserved Tiffeneau ratio",
+    "A low Tiffeneau ratio",
+    "A concave curve",
+    "Normal TLC"
+   ],
+   "why": "Confirm with plethysmography.",
+   "tags": [
+    "restrictive"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-spirometry-tutorial/36.jpg",
+     "lec": "Spirometry tutorial",
+     "n": 36
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Obstructive.",
+    "Obstructive.",
+    "TLC is low."
+   ]
+  },
+  {
+   "q": "FEV1 1.88 L and FVC 2.67 L give a Tiffeneau ratio of about:",
+   "options": [
+    "70%",
+    "142%",
+    "50%",
+    "88%"
+   ],
+   "why": "1.88 ÷ 2.67 ≈ 0.70.",
+   "tags": [
+    "calculation"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-spirometry-tutorial/40.jpg",
+     "lec": "Spirometry tutorial",
+     "n": 40
+    },
+    {
+     "src": "files/slides/physio1-spirometry-tutorial/41.jpg",
+     "lec": "Spirometry tutorial",
+     "n": 41
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Inverted.",
+    "No.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Spirometry vs plethysmography?",
+   "back": "Mobilisable volumes and flows vs TLC, RV, FRC."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Drug stops before test?",
+   "back": "SABA 6 h, LABA 12-24 h, antihistamines 48 h."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Tiffeneau index?",
+   "back": "FEV1/VC, normal > 80%, obstruction < 70%."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Reversibility?",
+   "back": "> 12% and > 200 mL after bronchodilator."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Obstructive severity?",
+   "back": "Mild > 70, moderate 60-69, mod. severe 50-59, severe 35-49, very severe < 35."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Restrictive pattern?",
+   "back": "VC < 80%, ratio preserved."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 16,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["physio1-bile"] = {
+ "id": "physio1-bile",
+ "subject": "physio1",
+ "group": "Digestive physiology",
+ "title": "Biliary secretion and excretion",
+ "sourceFile": "Biliary secretion and excretion (Physiology, Prof. W. Khannoussi, 2025-26)",
+ "sourceUrl": "https://drive.google.com/file/d/1NsS09YUp0qiKaGrA4oItiheLd3ectGqY/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Bile and where it comes from",
+   "html": "<ul><li>Bile secretion (<strong>choleresis</strong>) serves digestion and detoxification.</li><li><strong>80%</strong> is secreted by <strong>hepatocytes</strong> at their biliary pole, <strong>20%</strong> by <strong>cholangiocytes</strong>. The hepatic lobule is the functional unit.</li><li>Bile flows through the bile ducts to the duodenum. Main components: <strong>bile salts</strong>, <strong>bilirubin</strong>, <strong>cholesterol</strong>.</li><li>Yellow-green-brown, <strong>0.5 to 0.7 L/day</strong>, <strong>pH 7.6 to 8.6</strong>. <strong>97% water</strong>, electrolytes (Na⁺, K⁺, Ca²⁺, Mg²⁺ as in plasma, Cl⁻ and HCO₃⁻ variable) and organic substances.</li><li><strong>Bicarbonate</strong> makes bile alkaline and protects cholangiocytes from the detergent effect of bile acids.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Bile salts and lipids",
+   "html": "<ul><li><strong>Bile salts, 74%</strong> of bile lipids: <strong>amphiphilic</strong> molecules that act as detergents and solubilise lipids in <strong>micelles</strong>.</li><li><strong>Primary</strong> bile acids are made only by the liver from cholesterol, then turned into <strong>secondary</strong> and <strong>tertiary</strong> bile acids.</li><li><strong>Enterohepatic cycle</strong>: <strong>6 to 10 cycles a day</strong>. <strong>95% are reabsorbed</strong> in the ileum and return by the portal vein, <strong>5% lost in stool</strong>, replaced by 5% new synthesis.</li><li>Roles of bile salts: absorption of cholesterol, fatty acids and <strong>fat-soluble vitamins</strong>, keeping cholesterol and phospholipids dissolved in bile, triggering bile secretion (<strong>choleretic effect</strong>), and reducing water and electrolyte reabsorption in the colon.</li><li><strong>Cholesterol, 6%</strong>, insoluble, kept in solution by bile salts. <strong>Phospholipids, 20%</strong> (lecithins), amphiphilic.</li><li><strong>Admirand triangle</strong>: only a small area keeps cholesterol in micelles. Outside it bile is <strong>lithogenic</strong> and forms cholesterol stones.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Transporters, bilirubin and secretion",
+   "html": "<ul><li>Each bile component has its own membrane transporter. A gene mutation can cause disease: <strong>Crigler-Najjar and Gilbert</strong> (bilirubin conjugation), <strong>Dubin-Johnson</strong>, <strong>Rotor</strong>. A CFTR defect (cystic fibrosis) affects cholangiocyte secretion.</li><li><strong>Bilirubin</strong> is an organic anion, the waste of haem metabolism.</li><li>Secretion is <strong>continuous</strong>: <strong>70% bile-salt dependent</strong>, <strong>30% bile-salt independent</strong>.</li><li>Regulation: the <strong>vagus</strong> stimulates secretion, <strong>secretin</strong> stimulates HCO₃⁻ secretion, and bile salts give <strong>negative feedback</strong>: the fewer in the portal vein, the more secretion.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Gallbladder and excretion",
+   "html": "<ul><li>The gallbladder is a <strong>reservoir</strong>. It concentrates bile by reabsorbing water, Na⁺ and Cl⁻, and secretes mucus.</li><li><strong>Between meals</strong>: secretion pressure about 30 cmH₂O, <strong>sphincter of Oddi closed</strong> at about 25 cmH₂O, gallbladder pressure about 10 cmH₂O. The gallbladder fills passively with receptive relaxation (VIP, PP).</li><li><strong>After a meal</strong>: fatty acids and amino acids in the duodenum release <strong>CCK</strong>. CCK and the vagus <strong>contract the gallbladder</strong> and <strong>relax the sphincter of Oddi</strong>. Emotion, pain and drugs also act.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "Clinical applications",
+   "html": "<ul><li>Tests: bilirubin, ALP, GGT, 5'-nucleotidase, bile salts. Imaging: ultrasound, MRCP, CT. Endoscopy: ERCP, cholangioscopy, endoscopic ultrasound. Liver biopsy.</li><li><strong>Gallstones</strong>: lithogenic bile from poor cholesterol solubilisation gives <strong>cholesterol stones</strong>. Excess bilirubin or stasis, with or without infection, gives <strong>pigment stones</strong>.</li><li><strong>Cholestasis</strong>: defective secretion or excretion causes poor fat digestion, malabsorption of vitamins <strong>A, D, E, K</strong>, and jaundice.</li><li><strong>Ursodeoxycholic acid</strong>, a tertiary bile acid, is protective. Used in primary biliary cholangitis, primary sclerosing cholangitis and LPAC syndrome.</li></ul>"
+  }
+ ],
+ "exam": [
+  "80% hepatocytes, 20% cholangiocytes.",
+  "0.5-0.7 L/day, pH 7.6-8.6, 97% water.",
+  "Bile salts 74%, phospholipids 20%, cholesterol 6%.",
+  "Enterohepatic cycle: 6-10/day, 95% reabsorbed, 5% in stool.",
+  "Secretion 70% bile-salt dependent.",
+  "Vagus and secretin stimulate. Bile salts: negative feedback.",
+  "CCK contracts gallbladder, relaxes Oddi.",
+  "Cholesterol vs pigment stones. Cholestasis: A, D, E, K.",
+  "UDCA: tertiary bile acid."
+ ],
+ "mcqs": [
+  {
+   "q": "Most bile is secreted by:",
+   "options": [
+    "Hepatocytes, about 80%",
+    "Cholangiocytes, about 80%",
+    "The gallbladder",
+    "The pancreas"
+   ],
+   "why": "Cholangiocytes give about 20%.",
+   "tags": [
+    "origin"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-bile/05.jpg",
+     "lec": "Bile physiology",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "20%.",
+    "Stores and concentrates.",
+    "No."
+   ]
+  },
+  {
+   "q": "Daily bile volume is about:",
+   "options": [
+    "0.5 to 0.7 L",
+    "2 to 3 L",
+    "50 mL",
+    "5 L"
+   ],
+   "why": "pH 7.6 to 8.6.",
+   "tags": [
+    "composition"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-bile/11.jpg",
+     "lec": "Bile physiology",
+     "n": 11
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Too high.",
+    "Too low.",
+    "Too high."
+   ]
+  },
+  {
+   "q": "Bicarbonate in bile:",
+   "options": [
+    "Makes it alkaline and protects cholangiocytes from bile acids",
+    "Digests proteins",
+    "Makes bile acidic",
+    "Forms micelles"
+   ],
+   "why": "Against the detergent effect.",
+   "tags": [
+    "bicarbonate"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-bile/12.jpg",
+     "lec": "Bile physiology",
+     "n": 12
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Alkaline.",
+    "Bile salts."
+   ]
+  },
+  {
+   "q": "Bile salts solubilise lipids because they are:",
+   "options": [
+    "Amphiphilic and form micelles",
+    "Purely hydrophobic",
+    "Enzymes",
+    "Proteins"
+   ],
+   "why": "Hydrophilic and lipophilic parts.",
+   "tags": [
+    "bile salts"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-bile/13.jpg",
+     "lec": "Bile physiology",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Primary bile acids are made by:",
+   "options": [
+    "The liver only",
+    "Gut bacteria",
+    "The gallbladder",
+    "The pancreas"
+   ],
+   "why": "Then modified into secondary and tertiary.",
+   "tags": [
+    "bile salts"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-bile/13.jpg",
+     "lec": "Bile physiology",
+     "n": 13
+    },
+    {
+     "src": "files/slides/physio1-bile/14.jpg",
+     "lec": "Bile physiology",
+     "n": 14
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "They make secondary acids.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "In the enterohepatic cycle, the share of bile salts reabsorbed is:",
+   "options": [
+    "95%",
+    "50%",
+    "5%",
+    "100%"
+   ],
+   "why": "5% lost in stool, replaced by synthesis.",
+   "tags": [
+    "enterohepatic"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-bile/16.jpg",
+     "lec": "Bile physiology",
+     "n": 16
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Lost.",
+    "No."
+   ]
+  },
+  {
+   "q": "Bile salts cycle through the enterohepatic circulation about:",
+   "options": [
+    "6 to 10 times a day",
+    "Once a week",
+    "100 times a day",
+    "Once a day"
+   ],
+   "why": "On the slide.",
+   "tags": [
+    "enterohepatic"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-bile/16.jpg",
+     "lec": "Bile physiology",
+     "n": 16
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which is NOT a role of bile salts?",
+   "options": [
+    "Digesting proteins",
+    "Absorbing fat-soluble vitamins",
+    "Keeping cholesterol in solution",
+    "Stimulating bile secretion"
+   ],
+   "why": "Bile salts act on lipids.",
+   "tags": [
+    "roles"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-bile/18.jpg",
+     "lec": "Bile physiology",
+     "n": 18
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "A role.",
+    "A role.",
+    "Choleretic effect."
+   ]
+  },
+  {
+   "q": "Outside the micellar zone of the Admirand triangle, bile is:",
+   "options": [
+    "Lithogenic, forming cholesterol stones",
+    "Perfectly stable",
+    "Free of cholesterol",
+    "Acidic"
+   ],
+   "why": "Too much cholesterol for the bile salts and phospholipids.",
+   "tags": [
+    "Admirand"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-bile/19.jpg",
+     "lec": "Bile physiology",
+     "n": 19
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The lipids of bile are, by share:",
+   "options": [
+    "Bile salts 74%, phospholipids 20%, cholesterol 6%",
+    "Cholesterol 74%, bile salts 20%, phospholipids 6%",
+    "Phospholipids 74%",
+    "Equal thirds"
+   ],
+   "why": "On the slides.",
+   "tags": [
+    "lipids"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-bile/13.jpg",
+     "lec": "Bile physiology",
+     "n": 13
+    },
+    {
+     "src": "files/slides/physio1-bile/19.jpg",
+     "lec": "Bile physiology",
+     "n": 19
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Gilbert and Crigler-Najjar diseases concern:",
+   "options": [
+    "Bilirubin handling by the hepatocyte",
+    "Bile salt synthesis",
+    "Gallbladder contraction",
+    "Pancreatic secretion"
+   ],
+   "why": "Mutated transporter or enzyme proteins.",
+   "tags": [
+    "disease"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-bile/21.jpg",
+     "lec": "Bile physiology",
+     "n": 21
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Bile secretion is:",
+   "options": [
+    "Continuous, 70% bile-salt dependent",
+    "Only during meals",
+    "100% bile-salt independent",
+    "Stopped at night"
+   ],
+   "why": "30% is bile-salt independent.",
+   "tags": [
+    "secretion"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-bile/23.jpg",
+     "lec": "Bile physiology",
+     "n": 23
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Excretion is meal-linked.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Secretin mainly stimulates:",
+   "options": [
+    "HCO₃⁻ secretion into bile",
+    "Gallbladder contraction",
+    "Bile salt synthesis",
+    "Closure of the sphincter of Oddi"
+   ],
+   "why": "The vagus stimulates secretion.",
+   "tags": [
+    "regulation"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-bile/26.jpg",
+     "lec": "Bile physiology",
+     "n": 26
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "CCK.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Fewer bile salts returning in the portal vein lead to:",
+   "options": [
+    "More bile secretion",
+    "Less bile secretion",
+    "No change",
+    "Gallbladder contraction"
+   ],
+   "why": "Negative feedback.",
+   "tags": [
+    "feedback"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-bile/26.jpg",
+     "lec": "Bile physiology",
+     "n": 26
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Reversed.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The gallbladder concentrates bile by:",
+   "options": [
+    "Reabsorbing water, Na⁺ and Cl⁻",
+    "Adding bile salts",
+    "Secreting bicarbonate only",
+    "Secreting enzymes"
+   ],
+   "why": "And it secretes mucus.",
+   "tags": [
+    "gallbladder"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-bile/28.jpg",
+     "lec": "Bile physiology",
+     "n": 28
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "After a fatty meal, CCK:",
+   "options": [
+    "Contracts the gallbladder and relaxes the sphincter of Oddi",
+    "Relaxes the gallbladder and closes Oddi",
+    "Stops bile secretion",
+    "Is released by the stomach"
+   ],
+   "why": "Triggered by fatty acids and amino acids in the duodenum.",
+   "tags": [
+    "CCK"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-bile/30.jpg",
+     "lec": "Bile physiology",
+     "n": 30
+    },
+    {
+     "src": "files/slides/physio1-bile/32.jpg",
+     "lec": "Bile physiology",
+     "n": 32
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Reversed.",
+    "No.",
+    "Duodenum."
+   ]
+  },
+  {
+   "q": "Between meals, the sphincter of Oddi is:",
+   "options": [
+    "Closed, about 25 cmH₂O",
+    "Open",
+    "Closed at 100 cmH₂O",
+    "Absent"
+   ],
+   "why": "Bile fills the gallbladder.",
+   "tags": [
+    "interdigestive"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-bile/29.jpg",
+     "lec": "Bile physiology",
+     "n": 29
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Pigment stones come from:",
+   "options": [
+    "Excess bilirubin or stasis",
+    "Too much cholesterol for bile salts",
+    "Too much bicarbonate",
+    "Excess CCK"
+   ],
+   "why": "Cholesterol stones come from lithogenic bile.",
+   "tags": [
+    "stones"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio1-bile/35.jpg",
+     "lec": "Bile physiology",
+     "n": 35
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Cholesterol stones.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Cholestasis causes malabsorption of vitamins:",
+   "options": [
+    "A, D, E and K",
+    "B and C",
+    "B12 only",
+    "None"
+   ],
+   "why": "Fat-soluble vitamins need bile salts.",
+   "tags": [
+    "cholestasis"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio1-bile/35.jpg",
+     "lec": "Bile physiology",
+     "n": 35
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Water-soluble.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Ursodeoxycholic acid is:",
+   "options": [
+    "A protective tertiary bile acid",
+    "A primary bile acid toxic to cells",
+    "An enzyme",
+    "A gallstone"
+   ],
+   "why": "Used in PBC, PSC and LPAC.",
+   "tags": [
+    "UDCA"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio1-bile/37.jpg",
+     "lec": "Bile physiology",
+     "n": 37
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Bile source?",
+   "back": "80% hepatocytes, 20% cholangiocytes."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Bile volume and pH?",
+   "back": "0.5-0.7 L/day, pH 7.6-8.6."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Bile lipid shares?",
+   "back": "Bile salts 74%, phospholipids 20%, cholesterol 6%."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Enterohepatic cycle?",
+   "back": "6-10/day, 95% reabsorbed, 5% in stool."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Secretion regulation?",
+   "back": "Vagus +, secretin + HCO₃⁻, bile salts negative feedback."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "CCK?",
+   "back": "Contracts gallbladder, relaxes Oddi."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Cholestasis?",
+   "back": "Fat malabsorption, A D E K deficiency, jaundice."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "UDCA?",
+   "back": "Tertiary bile acid, protective."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 20,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["physio1-oesophagus"] = {
+ "id": "physio1-oesophagus",
+ "subject": "physio1",
+ "group": "Digestive physiology",
+ "title": "Oesophageal motility",
+ "sourceFile": "Oesophagus Motility (Physiology, Pr W. Khannoussi and Pr A. Taiymi, 2025-26)",
+ "sourceUrl": "https://drive.google.com/file/d/1OFSe6A7Rxp10xsw-v7XAIG3j3u-qUPQU/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Role and anatomy",
+   "html": "<ul><li>The oesophagus propels swallowed food into the stomach by <strong>sequential contraction of circular muscle</strong>. Peristalsis and mucosal defences also clear refluxed gastric contents and help prevent reflux.</li><li>A muscular tube closed by two sphincters: the <strong>UES, striated muscle</strong>, and the <strong>LES, smooth muscle</strong>.</li><li>Body: <strong>proximal third striated</strong>, <strong>distal half to two thirds smooth</strong>, with inner circular and outer longitudinal layers.</li><li>Intrinsic innervation: <strong>myenteric (Auerbach) plexus</strong> between the two muscle layers controls peristalsis. <strong>Submucosal (Meissner) plexus</strong> regulates local blood flow.</li><li>Extrinsic: the <strong>vagus</strong> controls peristalsis and LES tone. Sympathetic fibres from <strong>T5-T6</strong> modulate blood flow and reduce motility.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "At rest",
+   "html": "<ul><li><strong>UES</strong>: closed by tonic contraction of striated muscle, about <strong>60 cmH₂O</strong>. Keeps air out during breathing and protects the airway from pharyngeal reflux.</li><li><strong>Body</strong>: relaxed, about <strong>−5 cmH₂O</strong>. Pressure falls in inspiration and rises in expiration.</li><li><strong>LES</strong>: closed with a basal tone of <strong>10 to 30 cmH₂O</strong> from tonic smooth muscle contraction, modulated by the enteric system and the vagus. It is the barrier against reflux.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Swallowing and peristalsis",
+   "html": "<ul><li><strong>Oral phase</strong>: voluntary. Chewing, bolus formation, push to the oropharynx, soft palate rises to close the nasopharynx.</li><li><strong>Pharyngeal phase</strong>: involuntary reflex run by the <strong>swallowing centre in the medulla</strong>. Larynx closes, breathing stops, the UES relaxes reflexively.</li><li><strong>Oesophageal phase</strong>: involuntary, autonomic and enteric control, <strong>8 to 10 seconds</strong>. Peristalsis, LES relaxation, then LES closes again.</li><li>UES sequence: relaxation by <strong>inhibition of vagal input</strong>, bolus pushed through by the pharyngeal constrictors, rapid re-closure.</li><li><strong>Primary peristalsis</strong>: the first wave, triggered by swallowing, started by the brainstem swallowing centre. Contraction behind the bolus, relaxation in front of it, from top to bottom, then the LES opens.</li><li><strong>Secondary peristalsis</strong>: independent of swallowing, a reflex to <strong>distension</strong> by residue, run by the <strong>enteric nervous system</strong>, starting at the site of distension.</li><li>Circular muscle contraction behind the bolus pushes it and stops it going back. Longitudinal contraction shortens the oesophagus above the bolus.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "The LES",
+   "html": "<ul><li><strong>Early relaxation</strong>: begins with the start of the peristaltic wave, before the bolus arrives, and lasts <strong>8 to 10 seconds</strong>.</li><li>Re-contraction after the bolus enters the stomach restores the barrier.</li><li><strong>Transient LES relaxations (TLESRs)</strong>: brief, spontaneous, not linked to swallowing. They allow belching and are the <strong>main mechanism of physiological reflux</strong>.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "Control of motility",
+   "html": "<ul><li>Swallowing starts voluntarily in the <strong>cerebral cortex</strong>. Later phases are reflexes of the brainstem centre. Sensory input from mouth and pharynx travels in <strong>CN IX and CN V</strong>.</li><li><strong>Upper (striated) oesophagus</strong>: depends entirely on the vagus. Somatic motor neurons of the <strong>nucleus ambiguus</strong>, ACh. Enteric nerves play a minor role, and there are no inhibitory NO/VIP neurons.</li><li><strong>Mid and lower (smooth) oesophagus</strong>: vagal control from the <strong>dorsal motor nucleus</strong>, enteric control and myogenic control. Vagus causes contraction, the enteric system propagates it.</li><li>Excitatory neurons release <strong>ACh and substance P</strong> (contraction above the bolus). Inhibitory neurons release <strong>NO and VIP</strong> (relaxation below the bolus and of the LES).</li><li>Myogenic: smooth muscle contracts on its own, with <strong>interstitial cells of Cajal</strong> as pacemakers.</li><li>Cold liquids slow peristalsis, warm food enhances it. Metoclopramide enhances motility. Atropine, opioids and sedatives slow it.</li></ul>"
+  },
+  {
+   "id": "s5",
+   "title": "Tests and disorders",
+   "html": "<ul><li>Tests: upper GI endoscopy, <strong>high-resolution manometry</strong>, barium swallow.</li><li><strong>Achalasia</strong>: <strong>impaired LES relaxation and absent peristalsis</strong>. Progressive dysphagia for solids and liquids, regurgitation of undigested food, chest pain, weight loss. Diagnosed by high-resolution manometry.</li><li><strong>GERD</strong>: reflux of gastric contents from TLESRs or a hypotensive LES. Heartburn, regurgitation, chest discomfort. Manometry before surgery, endoscopy for oesophagitis or Barrett's oesophagus.</li></ul>"
+  }
+ ],
+ "exam": [
+  "UES striated, LES smooth. Upper third striated.",
+  "Myenteric plexus: peristalsis. Submucosal: blood flow.",
+  "UES 60, body −5, LES 10-30 cmH₂O.",
+  "Oral voluntary, pharyngeal and oesophageal involuntary.",
+  "Primary peristalsis: swallow. Secondary: distension, ENS.",
+  "TLESRs: main mechanism of physiological reflux.",
+  "Excitatory ACh, substance P. Inhibitory NO, VIP.",
+  "Achalasia: no LES relaxation, no peristalsis."
+ ],
+ "mcqs": [
+  {
+   "q": "The upper oesophageal sphincter is made of:",
+   "options": [
+    "Striated muscle",
+    "Smooth muscle",
+    "Cardiac muscle",
+    "Elastic tissue"
+   ],
+   "why": "The LES is smooth muscle.",
+   "tags": [
+    "anatomy"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-oesophagus/05.jpg",
+     "lec": "Oesophagus motility",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "LES.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The proximal third of the oesophageal body is:",
+   "options": [
+    "Striated muscle",
+    "Smooth muscle",
+    "Cartilage",
+    "Elastic tissue"
+   ],
+   "why": "The distal half to two thirds is smooth.",
+   "tags": [
+    "anatomy"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-oesophagus/05.jpg",
+     "lec": "Oesophagus motility",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Distal part.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Oesophageal peristalsis is controlled locally by:",
+   "options": [
+    "The myenteric plexus",
+    "The submucosal plexus",
+    "The phrenic nerve",
+    "The sympathetic chain alone"
+   ],
+   "why": "Meissner's plexus regulates blood flow.",
+   "tags": [
+    "innervation"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-oesophagus/06.jpg",
+     "lec": "Oesophagus motility",
+     "n": 6
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Blood flow.",
+    "No.",
+    "Reduces motility."
+   ]
+  },
+  {
+   "q": "At rest, UES pressure is about:",
+   "options": [
+    "60 cmH₂O",
+    "−5 cmH₂O",
+    "10 cmH₂O",
+    "0 cmH₂O"
+   ],
+   "why": "Keeps air out of the oesophagus.",
+   "tags": [
+    "rest"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-oesophagus/07.jpg",
+     "lec": "Oesophagus motility",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Body.",
+    "Too low.",
+    "No."
+   ]
+  },
+  {
+   "q": "At rest, the oesophageal body pressure is:",
+   "options": [
+    "About −5 cmH₂O",
+    "About 60 cmH₂O",
+    "About 30 cmH₂O",
+    "Equal to gastric pressure"
+   ],
+   "why": "It follows intrathoracic pressure.",
+   "tags": [
+    "rest"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-oesophagus/07.jpg",
+     "lec": "Oesophagus motility",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "UES.",
+    "LES range.",
+    "No."
+   ]
+  },
+  {
+   "q": "Basal LES tone is:",
+   "options": [
+    "10 to 30 cmH₂O",
+    "60 cmH₂O",
+    "−5 cmH₂O",
+    "100 cmH₂O"
+   ],
+   "why": "The barrier against reflux.",
+   "tags": [
+    "rest"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-oesophagus/08.jpg",
+     "lec": "Oesophagus motility",
+     "n": 8
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "UES.",
+    "Body.",
+    "Too high."
+   ]
+  },
+  {
+   "q": "Which phase of swallowing is voluntary?",
+   "options": [
+    "Oral phase",
+    "Pharyngeal phase",
+    "Oesophageal phase",
+    "All three"
+   ],
+   "why": "The others are reflexes.",
+   "tags": [
+    "phases"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-oesophagus/09.jpg",
+     "lec": "Oesophagus motility",
+     "n": 9
+    },
+    {
+     "src": "files/slides/physio1-oesophagus/10.jpg",
+     "lec": "Oesophagus motility",
+     "n": 10
+    },
+    {
+     "src": "files/slides/physio1-oesophagus/11.jpg",
+     "lec": "Oesophagus motility",
+     "n": 11
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Reflex.",
+    "Reflex.",
+    "No."
+   ]
+  },
+  {
+   "q": "The pharyngeal phase is run by:",
+   "options": [
+    "The swallowing centre of the medulla",
+    "The cerebral cortex",
+    "The enteric nervous system only",
+    "The cerebellum"
+   ],
+   "why": "It closes the larynx and relaxes the UES.",
+   "tags": [
+    "phases"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-oesophagus/10.jpg",
+     "lec": "Oesophagus motility",
+     "n": 10
+    },
+    {
+     "src": "files/slides/physio1-oesophagus/23.jpg",
+     "lec": "Oesophagus motility",
+     "n": 23
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Starts swallowing only.",
+    "Oesophageal phase.",
+    "No."
+   ]
+  },
+  {
+   "q": "The UES opens during swallowing by:",
+   "options": [
+    "Inhibition of its vagal input",
+    "Contraction of its fibres",
+    "Release of NO",
+    "Sympathetic activation"
+   ],
+   "why": "Its striated muscle has no inhibitory neurons.",
+   "tags": [
+    "UES"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-oesophagus/12.jpg",
+     "lec": "Oesophagus motility",
+     "n": 12
+    },
+    {
+     "src": "files/slides/physio1-oesophagus/25.jpg",
+     "lec": "Oesophagus motility",
+     "n": 25
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No NO/VIP neurons there.",
+    "No."
+   ]
+  },
+  {
+   "q": "Secondary peristalsis is:",
+   "options": [
+    "Triggered by oesophageal distension and run by the enteric system",
+    "Triggered by every swallow",
+    "A voluntary act",
+    "Only in the stomach"
+   ],
+   "why": "It starts at the site of distension.",
+   "tags": [
+    "peristalsis"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-oesophagus/16.jpg",
+     "lec": "Oesophagus motility",
+     "n": 16
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Primary.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "During peristalsis, behind the bolus:",
+   "options": [
+    "Circular muscle contracts",
+    "Circular muscle relaxes",
+    "Longitudinal muscle relaxes",
+    "The LES closes"
+   ],
+   "why": "It pushes the bolus and stops back-flow.",
+   "tags": [
+    "peristalsis"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-oesophagus/15.jpg",
+     "lec": "Oesophagus motility",
+     "n": 15
+    },
+    {
+     "src": "files/slides/physio1-oesophagus/21.jpg",
+     "lec": "Oesophagus motility",
+     "n": 21
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "In front of it.",
+    "It shortens above the bolus.",
+    "No."
+   ]
+  },
+  {
+   "q": "LES relaxation during a swallow begins:",
+   "options": [
+    "With the start of the peristaltic wave, before the bolus arrives",
+    "Only when the bolus touches it",
+    "After the bolus enters the stomach",
+    "Never"
+   ],
+   "why": "It stays open 8 to 10 seconds.",
+   "tags": [
+    "LES"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-oesophagus/22.jpg",
+     "lec": "Oesophagus motility",
+     "n": 22
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Earlier.",
+    "Re-contraction then.",
+    "No."
+   ]
+  },
+  {
+   "q": "The main mechanism of physiological reflux is:",
+   "options": [
+    "Transient LES relaxations",
+    "A permanently open UES",
+    "Strong peristalsis",
+    "High LES tone"
+   ],
+   "why": "They also allow belching.",
+   "tags": [
+    "TLESR"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-oesophagus/22.jpg",
+     "lec": "Oesophagus motility",
+     "n": 22
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Sensory input from mouth and pharynx for swallowing travels in:",
+   "options": [
+    "CN IX and CN V",
+    "CN VII only",
+    "CN XII",
+    "The phrenic nerve"
+   ],
+   "why": "Glossopharyngeal and trigeminal.",
+   "tags": [
+    "control"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio1-oesophagus/23.jpg",
+     "lec": "Oesophagus motility",
+     "n": 23
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Motor to the tongue.",
+    "No."
+   ]
+  },
+  {
+   "q": "The striated upper oesophagus differs from the smooth lower part because:",
+   "options": [
+    "It depends entirely on the vagus with no inhibitory NO/VIP neurons",
+    "It is controlled mainly by the enteric system",
+    "It uses VIP to contract",
+    "It has interstitial cells of Cajal as main pacemaker"
+   ],
+   "why": "Nucleus ambiguus, ACh.",
+   "tags": [
+    "control"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio1-oesophagus/25.jpg",
+     "lec": "Oesophagus motility",
+     "n": 25
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Minor role there.",
+    "No.",
+    "Smooth muscle part."
+   ]
+  },
+  {
+   "q": "Relaxation of the LES is caused by:",
+   "options": [
+    "NO and VIP",
+    "ACh and substance P",
+    "Noradrenaline only",
+    "Histamine"
+   ],
+   "why": "Inhibitory neurons.",
+   "tags": [
+    "transmitters"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio1-oesophagus/27.jpg",
+     "lec": "Oesophagus motility",
+     "n": 27
+    },
+    {
+     "src": "files/slides/physio1-oesophagus/28.jpg",
+     "lec": "Oesophagus motility",
+     "n": 28
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Excitatory.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Pacemaker cells of oesophageal smooth muscle are:",
+   "options": [
+    "Interstitial cells of Cajal",
+    "Purkinje cells",
+    "Kupffer cells",
+    "Goblet cells"
+   ],
+   "why": "Myogenic control.",
+   "tags": [
+    "myogenic"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio1-oesophagus/29.jpg",
+     "lec": "Oesophagus motility",
+     "n": 29
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Heart.",
+    "Liver.",
+    "Mucus."
+   ]
+  },
+  {
+   "q": "Which slows oesophageal peristalsis?",
+   "options": [
+    "Atropine",
+    "Metoclopramide",
+    "Warm food",
+    "Acetylcholine"
+   ],
+   "why": "It blocks ACh. Opioids and sedatives also slow it.",
+   "tags": [
+    "drugs"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio1-oesophagus/30.jpg",
+     "lec": "Oesophagus motility",
+     "n": 30
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Prokinetic.",
+    "Enhances.",
+    "Contracts."
+   ]
+  },
+  {
+   "q": "Achalasia combines:",
+   "options": [
+    "Impaired LES relaxation and absent peristalsis",
+    "Hypotensive LES and strong peristalsis",
+    "UES spasm only",
+    "Excess TLESRs"
+   ],
+   "why": "Diagnosed by high-resolution manometry.",
+   "tags": [
+    "achalasia"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/physio1-oesophagus/33.jpg",
+     "lec": "Oesophagus motility",
+     "n": 33
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "That fits reflux.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "GERD is caused by:",
+   "options": [
+    "Transient LES relaxations or a hypotensive LES",
+    "An LES that never relaxes",
+    "Absent UES",
+    "Fast gastric emptying"
+   ],
+   "why": "Endoscopy looks for oesophagitis or Barrett's.",
+   "tags": [
+    "GERD"
+   ],
+   "level": "understanding",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/physio1-oesophagus/34.jpg",
+     "lec": "Oesophagus motility",
+     "n": 34
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Achalasia.",
+    "No.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "UES and LES muscle?",
+   "back": "UES striated, LES smooth."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Resting pressures?",
+   "back": "UES 60, body −5, LES 10-30 cmH₂O."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Swallowing phases?",
+   "back": "Oral voluntary, pharyngeal and oesophageal reflex."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Primary vs secondary peristalsis?",
+   "back": "Primary: swallow. Secondary: distension, enteric."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "TLESRs?",
+   "back": "Spontaneous LES relaxations: belching and physiological reflux."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Excitatory vs inhibitory transmitters?",
+   "back": "ACh, substance P vs NO, VIP."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Achalasia?",
+   "back": "No LES relaxation, no peristalsis."
+  }
+ ],
+ "deeper": [
+  {
+   "title": "Is primary peristalsis voluntary?",
+   "html": "<p>The slide on primary peristalsis calls it voluntary because it is started by a swallow, which begins voluntarily. The peristaltic wave itself is run by the brainstem swallowing centre and is involuntary, as the slides on the pharyngeal and oesophageal phases say. <em>Beyond the course</em>: standard physiology texts describe primary peristalsis as a reflex. Answer the way your professor taught it.</p>"
+  }
+ ],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 20,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["physio1-adrenal"] = {
+ "id": "physio1-adrenal",
+ "subject": "physio1",
+ "group": "Endocrine physiology",
+ "title": "Adrenal gland physiology",
+ "sourceFile": "Endocrine Physiology: Adrenal gland (Physiology, Pr. M. Covasa)",
+ "sourceUrl": "https://drive.google.com/file/d/1fYR-274_p9mNfS4Qs5Hw98y81mJ4BRUv/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> The slides end with practice questions without an answer key. The answers here follow the slide content. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Zones and hormones",
+   "html": "<ul><li>Cortex, three zones: <strong>glomerulosa</strong>: mineralocorticoids (aldosterone). <strong>Fasciculata</strong>: glucocorticoids (and androgens). <strong>Reticularis</strong>: androgens such as DHEA (and glucocorticoids).</li><li>Cortical hormones derive from <strong>cholesterol</strong>. Medullary <strong>catecholamines</strong> (adrenaline, noradrenaline, dopamine) derive from <strong>tyrosine</strong>.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Adrenal medulla",
+   "html": "<ul><li><strong>Adrenaline is the majority</strong>. The specific enzyme <strong>PNMT</strong> makes adrenaline from noradrenaline and is regulated by glucocorticoids.</li><li>Release: <strong>ACh from preganglionic sympathetic neurons on nicotinic receptors</strong> of chromaffin cells, raising intracellular Ca²⁺. Half-life about 2 min.</li><li>Breakdown by <strong>COMT and MAO</strong> to <strong>vanillylmandelic acid (VMA)</strong>.</li><li><strong>β1</strong>: faster heart, stronger contraction. <strong>α1</strong>: vasoconstriction. <strong>β2</strong>: vasodilation in liver and skeletal muscle.</li><li><strong>Adrenaline</strong>: modest rise in systolic, <strong>fall in diastolic</strong> pressure (lower peripheral resistance), more heart rate and output. <strong>Noradrenaline</strong> (mainly α1): raises systolic, diastolic and TPR, and the baroreflex gives <strong>reflex bradycardia</strong>.</li><li>Metabolic, <strong>anti-insulin</strong>: more hepatic glucose output, glycogenolysis, lipolysis. More glucagon, less insulin. <strong>Hypoglycaemia</strong> strongly stimulates adrenaline release.</li><li>Excess: hypertension, tachycardia, sweating, headache, weight loss, hyperglycaemia. <strong>Phaeochromocytoma</strong>: tumour of chromaffin cells, high urinary VMA and metanephrines.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Glucocorticoids",
+   "html": "<ul><li><strong>StAR</strong> protein brings cholesterol into mitochondria, the first step of steroid synthesis.</li><li>Plasma cortisol: total 13.5 µg/dL, free 0.5 µg/dL. Half-life <strong>60 to 90 min</strong>. About <strong>90% bound to transcortin (CBG)</strong> from the liver, 5% to albumin. High CBG (pregnancy, oral oestrogen) raises total but not free cortisol.</li><li>Metabolised by liver and kidney to 17-hydroxycorticosteroids, measured in 24-h urine.</li><li><strong>Circadian rhythm</strong>: about <strong>75% of daily cortisol between 4 and 10 am</strong>, following ACTH. Driven by the <strong>suprachiasmatic nucleus</strong>. AVP also stimulates ACTH.</li><li><strong>CRH → ACTH → cortisol</strong>. Cortisol is the main inhibitor of CRH and ACTH.</li><li>Effects: <strong>anti-insulin</strong> (raises glucose), permissive for glucagon and catecholamines, vascular effects, water excretion, <strong>anti-inflammatory</strong>, osteoporosis when chronic.</li><li><strong>Cushing syndrome</strong>: central obesity, buffalo hump, high glucose and insulin, high fatty acids, cholesterol and triglycerides. <strong>ACTH-independent</strong>: adrenal tumour or hyperplasia, exogenous steroids. <strong>ACTH-dependent</strong>: pituitary tumour (<strong>Cushing disease</strong>) or ectopic ACTH, often from lung tumours.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Aldosterone",
+   "html": "<ul><li>Glomerulosa cells have <strong>aldosterone synthase (CYP11B2)</strong> and lack 17α-hydroxylase.</li><li>Mostly free in plasma, half-life about 20 min, metabolised in liver and kidney.</li><li>Actions: <strong>more renal Na⁺ reabsorption, more K⁺ and H⁺ excretion</strong>. Long-term blood pressure control.</li><li>Mechanisms: more <strong>ENaC</strong> synthesis in principal cells, <strong>sgk</strong> reduces ENaC removal by Nedd4-2, more basolateral <strong>Na⁺/K⁺-ATPase</strong>, and more H⁺-ATPase and Cl⁻/HCO₃⁻ exchange in intercalated cells.</li><li>Stimulated by <strong>angiotensin II</strong> (AT1 receptor), <strong>high K⁺</strong> (voltage-gated Ca²⁺ channels), a transient effect of large ACTH doses, noradrenaline and endothelins. Inhibited by <strong>ANP</strong>.</li><li><strong>Renin</strong> from the JGA is released by low renal perfusion, low NaCl at the macula densa and sympathetic activity. Renin: angiotensinogen → Ang I. <strong>ACE</strong>: Ang I → Ang II, which stimulates aldosterone and AVP, constricts arterioles and boosts sympathetic activity.</li><li><strong>Excess (primary aldosteronism)</strong>: hypertension, hypernatraemia, <strong>hypokalaemia</strong>, <strong>metabolic alkalosis</strong>, <strong>low renin</strong>. <strong>Deficiency</strong>: hyponatraemia, salt wasting, hypotension, <strong>hyperkalaemia</strong>, metabolic acidosis, high renin.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "Adrenal insufficiency",
+   "html": "<ul><li><strong>Primary</strong> (adrenal): severe, lacks cortisol and aldosterone. <strong>Hyperpigmentation</strong> from high ACTH.</li><li><strong>Secondary</strong> (pituitary) and <strong>tertiary</strong> (hypothalamus): milder, less hypotension and hyperkalaemia because aldosterone is spared. No hyperpigmentation, ACTH is low.</li><li>Signs: low blood pressure, fatigue, weight loss, hyponatraemia, hyperkalaemia, hypoglycaemia, eosinophilia. Androgen deficiency in women: loss of libido and body hair.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Glomerulosa: aldosterone. Fasciculata: cortisol. Reticularis: androgens.",
+  "Medulla: adrenaline mostly, PNMT, ACh on nicotinic receptors.",
+  "Adrenaline lowers diastolic. Noradrenaline: reflex bradycardia.",
+  "VMA and metanephrines: phaeochromocytoma.",
+  "Cortisol 90% on CBG, peak 4-10 am.",
+  "Cushing disease = pituitary ACTH.",
+  "Aldosterone: Na⁺ in, K⁺ and H⁺ out. Ang II and K⁺ stimulate.",
+  "Primary aldosteronism: hypokalaemia, alkalosis, low renin.",
+  "Primary insufficiency: hyperpigmentation."
+ ],
+ "mcqs": [
+  {
+   "q": "Aldosterone is made in the:",
+   "options": [
+    "Zona glomerulosa",
+    "Zona fasciculata",
+    "Zona reticularis",
+    "Adrenal medulla"
+   ],
+   "why": "It is the zone elevated in primary aldosteronism.",
+   "tags": [
+    "zones"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-adrenal/04.jpg",
+     "lec": "Adrenal physiology",
+     "n": 4
+    },
+    {
+     "src": "files/slides/physio1-adrenal/47.jpg",
+     "lec": "Adrenal physiology",
+     "n": 47
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Glucocorticoids.",
+    "Androgens.",
+    "Catecholamines."
+   ]
+  },
+  {
+   "q": "Catecholamines are derived from:",
+   "options": [
+    "Tyrosine",
+    "Cholesterol",
+    "Tryptophan",
+    "Arachidonic acid"
+   ],
+   "why": "Cortical steroids come from cholesterol.",
+   "tags": [
+    "zones"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-adrenal/05.jpg",
+     "lec": "Adrenal physiology",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Cortex.",
+    "Serotonin.",
+    "Prostaglandins."
+   ]
+  },
+  {
+   "q": "The enzyme specific to adrenaline synthesis, regulated by glucocorticoids, is:",
+   "options": [
+    "PNMT",
+    "COMT",
+    "MAO",
+    "Aldosterone synthase"
+   ],
+   "why": "PNMT methylates noradrenaline.",
+   "tags": [
+    "medulla"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-adrenal/07.jpg",
+     "lec": "Adrenal physiology",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Breakdown.",
+    "Breakdown.",
+    "Cortex."
+   ]
+  },
+  {
+   "q": "Catecholamine release from chromaffin cells is triggered by:",
+   "options": [
+    "ACh from preganglionic sympathetic neurons on nicotinic receptors",
+    "ACTH",
+    "Angiotensin II",
+    "Noradrenaline on β receptors"
+   ],
+   "why": "Ca²⁺ rises and granules are released.",
+   "tags": [
+    "medulla"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-adrenal/07.jpg",
+     "lec": "Adrenal physiology",
+     "n": 7
+    },
+    {
+     "src": "files/slides/physio1-adrenal/08.jpg",
+     "lec": "Adrenal physiology",
+     "n": 8
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Cortex.",
+    "Aldosterone.",
+    "No."
+   ]
+  },
+  {
+   "q": "Adrenaline lowers diastolic pressure because of:",
+   "options": [
+    "β2 vasodilation in muscle and liver",
+    "α1 vasoconstriction",
+    "Reflex bradycardia",
+    "β1 on the heart"
+   ],
+   "why": "Peripheral resistance falls.",
+   "tags": [
+    "receptors"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-adrenal/12.jpg",
+     "lec": "Adrenal physiology",
+     "n": 12
+    },
+    {
+     "src": "files/slides/physio1-adrenal/13.jpg",
+     "lec": "Adrenal physiology",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Raises pressure.",
+    "Noradrenaline.",
+    "Raises output."
+   ]
+  },
+  {
+   "q": "An infusion of noradrenaline slows the heart because:",
+   "options": [
+    "It raises pressure and triggers the baroreceptor reflex",
+    "It acts on muscarinic receptors",
+    "It blocks β1 receptors",
+    "It lowers diastolic pressure"
+   ],
+   "why": "Mainly α1 binding raises systolic, diastolic and TPR.",
+   "tags": [
+    "receptors"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-adrenal/12.jpg",
+     "lec": "Adrenal physiology",
+     "n": 12
+    },
+    {
+     "src": "files/slides/physio1-adrenal/13.jpg",
+     "lec": "Adrenal physiology",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "It raises it."
+   ]
+  },
+  {
+   "q": "Catecholamines raise blood glucose by:",
+   "options": [
+    "Hepatic glucose output, glycogenolysis and less insulin",
+    "More insulin release",
+    "Less glucagon",
+    "Muscle glucose uptake"
+   ],
+   "why": "Anti-insulin effects.",
+   "tags": [
+    "metabolism"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-adrenal/15.jpg",
+     "lec": "Adrenal physiology",
+     "n": 15
+    },
+    {
+     "src": "files/slides/physio1-adrenal/17.jpg",
+     "lec": "Adrenal physiology",
+     "n": 17
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Less insulin.",
+    "More glucagon.",
+    "No."
+   ]
+  },
+  {
+   "q": "Headaches, sweating, palpitations, paroxysmal hypertension and high urinary VMA and metanephrines suggest:",
+   "options": [
+    "Phaeochromocytoma",
+    "Cushing disease",
+    "Primary aldosteronism",
+    "Addison disease"
+   ],
+   "why": "A tumour of chromaffin cells.",
+   "tags": [
+    "pheo"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-adrenal/18.jpg",
+     "lec": "Adrenal physiology",
+     "n": 18
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Cortisol.",
+    "Hypokalaemia, low renin.",
+    "Low pressure."
+   ]
+  },
+  {
+   "q": "Most plasma cortisol is bound to:",
+   "options": [
+    "Transcortin, CBG",
+    "Albumin",
+    "Haemoglobin",
+    "Free in plasma"
+   ],
+   "why": "About 90%. Albumin about 5%.",
+   "tags": [
+    "cortisol"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-adrenal/22.jpg",
+     "lec": "Adrenal physiology",
+     "n": 22
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "5%.",
+    "No.",
+    "Free about 0.5 µg/dL."
+   ]
+  },
+  {
+   "q": "A woman on oral oestrogens has high total cortisol. Her free cortisol is most likely:",
+   "options": [
+    "Normal",
+    "Very high",
+    "Very low",
+    "Zero"
+   ],
+   "why": "High CBG raises bound, not free, cortisol.",
+   "tags": [
+    "CBG"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-adrenal/22.jpg",
+     "lec": "Adrenal physiology",
+     "n": 22
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Most daily cortisol is secreted:",
+   "options": [
+    "Between 4 and 10 am",
+    "Between 6 and 10 pm",
+    "Evenly all day",
+    "Only after meals"
+   ],
+   "why": "About 75%, following ACTH.",
+   "tags": [
+    "rhythm"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-adrenal/23.jpg",
+     "lec": "Adrenal physiology",
+     "n": 23
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Low then.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The main inhibitor of CRH and ACTH secretion is:",
+   "options": [
+    "Circulating cortisol",
+    "Aldosterone",
+    "Adrenaline",
+    "Insulin"
+   ],
+   "why": "Negative feedback.",
+   "tags": [
+    "axis"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-adrenal/24.jpg",
+     "lec": "Adrenal physiology",
+     "n": 24
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Cushing disease is:",
+   "options": [
+    "An ACTH-secreting pituitary tumour",
+    "An adrenal tumour",
+    "Exogenous steroid use",
+    "Ectopic ACTH from the lung"
+   ],
+   "why": "ACTH-dependent.",
+   "tags": [
+    "Cushing"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-adrenal/27.jpg",
+     "lec": "Adrenal physiology",
+     "n": 27
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "ACTH-independent.",
+    "ACTH-independent.",
+    "Ectopic ACTH syndrome."
+   ]
+  },
+  {
+   "q": "Which is most likely decreased in Cushing syndrome?",
+   "options": [
+    "Muscle glucose uptake",
+    "Blood glucose",
+    "Lipolysis",
+    "Blood insulin"
+   ],
+   "why": "Cortisol is anti-insulin: glucose, insulin and lipolysis rise.",
+   "tags": [
+    "Cushing"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-adrenal/25.jpg",
+     "lec": "Adrenal physiology",
+     "n": 25
+    },
+    {
+     "src": "files/slides/physio1-adrenal/26.jpg",
+     "lec": "Adrenal physiology",
+     "n": 26
+    },
+    {
+     "src": "files/slides/physio1-adrenal/28.jpg",
+     "lec": "Adrenal physiology",
+     "n": 28
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Rises.",
+    "Rises.",
+    "Rises."
+   ]
+  },
+  {
+   "q": "Cortisol acts on glucose metabolism by:",
+   "options": [
+    "Promoting hepatic glucose production and reducing peripheral uptake",
+    "Increasing peripheral uptake",
+    "Enhancing insulin sensitivity",
+    "Decreasing gluconeogenesis"
+   ],
+   "why": "Anti-insulin effect.",
+   "tags": [
+    "cortisol"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-adrenal/25.jpg",
+     "lec": "Adrenal physiology",
+     "n": 25
+    },
+    {
+     "src": "files/slides/physio1-adrenal/46.jpg",
+     "lec": "Adrenal physiology",
+     "n": 46
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Aldosterone increases:",
+   "options": [
+    "Na⁺ reabsorption and K⁺ and H⁺ excretion",
+    "K⁺ reabsorption",
+    "H⁺ reabsorption",
+    "Na⁺ excretion"
+   ],
+   "why": "In principal and intercalated cells.",
+   "tags": [
+    "aldosterone"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-adrenal/32.jpg",
+     "lec": "Adrenal physiology",
+     "n": 32
+    },
+    {
+     "src": "files/slides/physio1-adrenal/33.jpg",
+     "lec": "Adrenal physiology",
+     "n": 33
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Besides angiotensin II, a strong stimulus for aldosterone is:",
+   "options": [
+    "High plasma K⁺",
+    "Low plasma K⁺",
+    "ANP",
+    "High NaCl at the macula densa"
+   ],
+   "why": "K⁺ opens voltage-gated Ca²⁺ channels.",
+   "tags": [
+    "aldosterone"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-adrenal/34.jpg",
+     "lec": "Adrenal physiology",
+     "n": 34
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Inhibits.",
+    "Lowers renin."
+   ]
+  },
+  {
+   "q": "Renin release is stimulated by:",
+   "options": [
+    "Low renal perfusion and low NaCl at the macula densa",
+    "High blood pressure",
+    "ANP",
+    "High aldosterone"
+   ],
+   "why": "And sympathetic activity.",
+   "tags": [
+    "RAAS"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-adrenal/35.jpg",
+     "lec": "Adrenal physiology",
+     "n": 35
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Inhibits.",
+    "Inhibits.",
+    "Feedback inhibits."
+   ]
+  },
+  {
+   "q": "Hypertension, K⁺ 3.2, HCO₃⁻ 32 and low renin suggest:",
+   "options": [
+    "Primary aldosteronism",
+    "Addison disease",
+    "Phaeochromocytoma",
+    "Secondary hypoaldosteronism"
+   ],
+   "why": "Na⁺ retention, K⁺ and H⁺ wasting, renin suppressed by feedback.",
+   "tags": [
+    "excess"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-adrenal/36.jpg",
+     "lec": "Adrenal physiology",
+     "n": 36
+    },
+    {
+     "src": "files/slides/physio1-adrenal/37.jpg",
+     "lec": "Adrenal physiology",
+     "n": 37
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Hyperkalaemia.",
+    "No hypokalaemia pattern.",
+    "No."
+   ]
+  },
+  {
+   "q": "Aldosterone deficiency causes:",
+   "options": [
+    "Hyperkalaemia and metabolic acidosis",
+    "Hypokalaemia and alkalosis",
+    "Hypertension",
+    "Low renin"
+   ],
+   "why": "Plus hyponatraemia, hypotension, high renin.",
+   "tags": [
+    "deficiency"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-adrenal/36.jpg",
+     "lec": "Adrenal physiology",
+     "n": 36
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Excess.",
+    "Excess.",
+    "Renin rises."
+   ]
+  },
+  {
+   "q": "Hyperpigmentation occurs in:",
+   "options": [
+    "Primary adrenal insufficiency",
+    "Secondary adrenal insufficiency",
+    "Tertiary adrenal insufficiency",
+    "All forms"
+   ],
+   "why": "High ACTH in primary disease.",
+   "tags": [
+    "insufficiency"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio1-adrenal/38.jpg",
+     "lec": "Adrenal physiology",
+     "n": 38
+    },
+    {
+     "src": "files/slides/physio1-adrenal/39.jpg",
+     "lec": "Adrenal physiology",
+     "n": 39
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "ACTH low.",
+    "ACTH low.",
+    "No."
+   ]
+  },
+  {
+   "q": "After pituitary infarction, which hormone is least affected?",
+   "options": [
+    "Aldosterone",
+    "Cortisol",
+    "Thyroxine",
+    "Growth hormone"
+   ],
+   "why": "Aldosterone is mainly controlled by renin-angiotensin and K⁺.",
+   "tags": [
+    "insufficiency"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio1-adrenal/40.jpg",
+     "lec": "Adrenal physiology",
+     "n": 40
+    },
+    {
+     "src": "files/slides/physio1-adrenal/42.jpg",
+     "lec": "Adrenal physiology",
+     "n": 42
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Needs ACTH.",
+    "Needs TSH.",
+    "Pituitary."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Adrenal zones?",
+   "back": "Glomerulosa aldosterone, fasciculata cortisol, reticularis androgens."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Main medullary hormone?",
+   "back": "Adrenaline. PNMT regulated by cortisol."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Catecholamine breakdown product?",
+   "back": "VMA, via COMT and MAO."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Adrenaline vs noradrenaline on BP?",
+   "back": "Adrenaline lowers diastolic. Noradrenaline raises both, reflex bradycardia."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Cortisol carrier?",
+   "back": "Transcortin, CBG, 90%."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Cortisol peak?",
+   "back": "4-10 am."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Cushing disease?",
+   "back": "Pituitary ACTH tumour."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Aldosterone stimuli?",
+   "back": "Ang II, high K⁺."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Primary aldosteronism?",
+   "back": "Hypertension, hypokalaemia, alkalosis, low renin."
+  },
+  {
+   "id": "x9",
+   "type": "text",
+   "front": "Primary insufficiency sign?",
+   "back": "Hyperpigmentation."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 22,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["physio1-endocrine-pancreas"] = {
+ "id": "physio1-endocrine-pancreas",
+ "subject": "physio1",
+ "group": "Endocrine physiology",
+ "title": "Endocrine pancreas: insulin and glucagon",
+ "sourceFile": "Endocrine Pancreas: Physiology (Physiology, Pr. M. Covasa)",
+ "sourceUrl": "https://drive.google.com/file/d/1HMxWT-h_E0InjBj0SeBve9dj5Wza-NxT/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> The slides include practice questions without an answer key. The answers here follow the slide content. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Islets and hormones",
+   "html": "<ul><li>Normal blood glucose about <strong>4 to 7 mmol/L</strong>. <strong>Insulin lowers</strong> it. <strong>Glucagon and adrenaline</strong> raise it, helped by cortisol and growth hormone (counter-regulatory hormones).</li><li>Exocrine pancreas about 80%, endocrine only <strong>1 to 2%</strong>.</li><li>Islet cells: <strong>β 55 to 75%</strong> (insulin, C-peptide, IAPP, GABA), <strong>α 20 to 25%</strong> (glucagon), <strong>δ 10%</strong> (somatostatin), <strong>PP/F 5%</strong> (pancreatic polypeptide), <strong>ε 3%</strong> (ghrelin).</li><li>Insulin gene on <strong>chromosome 11</strong>. Preproinsulin → proinsulin in the ER. In granules, PCSK1 and PCSK2 cut off <strong>C-peptide</strong>, carboxypeptidase E finishes insulin.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Insulin secretion",
+   "html": "<ul><li><strong>30 to 40 U/day</strong> into the portal vein. C-peptide is equimolar. Insulin half-life <strong>3 to 8 min</strong>, C-peptide about <strong>35 min</strong>, so <strong>C-peptide best reflects β-cell function</strong>.</li><li>Oral glucose gives a bigger response than IV glucose: gut hormones (incretins) potentiate it.</li><li>Clearance: <strong>liver 50%</strong> in one pass, kidney 30%, muscle most of the rest.</li><li><strong>Glucose-stimulated secretion is biphasic</strong>. Mechanism: glucose enters by <strong>GLUT2</strong>, <strong>glucokinase</strong>, more ATP, <strong>ATP-sensitive K⁺ channels close</strong>, depolarisation opens Ca²⁺ channels, <strong>Ca²⁺ triggers release</strong>.</li><li>Amino acids and keto acids also raise ATP. ACh (M3, Gq) raises Ca²⁺. Glucagon and GLP-1 (Gs, cAMP) stimulate.</li><li>Adrenaline and noradrenaline on <strong>α2 (Gi)</strong> inhibit, which dominates. β2 stimulates. <strong>Somatostatin</strong> inhibits.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Glucagon secretion",
+   "html": "<ul><li>Plasma 50 to 100 pg/mL, half-life 5 to 10 min.</li><li>Stimulated by <strong>hypoglycaemia</strong>, <strong>amino acids</strong> (especially glucogenic ones: alanine, serine, glycine, cysteine, threonine), the autonomic system, exercise, stress, cortisol.</li><li>Inhibited by <strong>glucose, insulin, somatostatin, GLP-1, free fatty acids and ketones</strong>.</li><li>A protein meal raises both insulin and glucagon: insulin stores the amino acids, glucagon prevents hypoglycaemia.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Actions of insulin",
+   "html": "<ul><li>Insulin is the <strong>storage hormone</strong>. Its receptor is a <strong>receptor tyrosine kinase</strong>.</li><li>Muscle and fat: <strong>GLUT4</strong> insertion into the membrane, glucose uptake. Endurance training increases GLUT4.</li><li>More glycogen, triglyceride and protein synthesis, amino acid uptake. Less glycogenolysis, gluconeogenesis and lipolysis. Less glucagon release.</li><li><strong>K⁺ moves into cells</strong> (Na⁺/K⁺-ATPase): insulin treats hyperkalaemia, and treating diabetic ketoacidosis with insulin can cause <strong>hypokalaemia</strong>. It also increases renal Na⁺ retention.</li><li><strong>Insulin-independent uptake</strong>: brain (GLUT1, GLUT3), red cells (GLUT1), intestine (GLUT2, GLUT5, SGLT), kidney, liver (GLUT2), β cells (GLUT2), placenta, cornea. Mnemonic BRICK LIPS.</li><li>Infant GLUT1 deficiency: normal blood glucose but low CSF glucose.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "Insulin deficiency and glucagon",
+   "html": "<ul><li>Insulin deficiency: <strong>glycosuria</strong> above the renal threshold of <strong>180 mg/dL</strong>, <strong>polyuria</strong> (osmotic), <strong>polydipsia</strong>, dehydration, <strong>hyperphagia</strong>, weight loss from protein and fat breakdown, high <strong>HbA1c</strong>.</li><li><strong>Glucagon</strong> uses a GPCR and is catabolic. In the liver: <strong>glycogenolysis, gluconeogenesis, fatty acid oxidation and ketogenesis</strong>. It induces glucose-6-phosphatase, suppresses glucokinase, activates glycogen phosphorylase and inhibits glycogen synthase. It stimulates insulin and somatostatin secretion.</li><li><strong>Diabetogenic hormones</strong>: thyroid hormones, glucocorticoids, growth hormone.</li></ul>"
+  },
+  {
+   "id": "s5",
+   "title": "Hypoglycaemia",
+   "html": "<ul><li>Counter-regulation: glucagon and adrenaline first, cortisol and growth hormone later.</li><li>Symptoms: <strong>autonomic</strong> (tremor, palpitations, anxiety, sweating, hunger) and <strong>neuroglycopenic</strong> (confusion, diplopia, behaviour change, seizures, coma). Nocturnal: night sweats, nightmares, morning headaches.</li><li><strong>Insulinoma</strong>: β-cell tumour, high insulin, C-peptide and proinsulin. <strong>Whipple triad</strong>: fasting hypoglycaemic symptoms, glucose under 50 mg/dL, relief with glucose.</li><li><strong>Factitious hypoglycaemia</strong> (injected insulin): high insulin but <strong>low C-peptide</strong>.</li><li>Type 1 diabetes: high glucose, low insulin and C-peptide, ketoacidosis.</li></ul>"
+  }
+ ],
+ "exam": [
+  "β 55-75% insulin, α 20-25% glucagon, δ somatostatin.",
+  "C-peptide best marker of β-cell function.",
+  "GLUT2, glucokinase, KATP closes, Ca²⁺ in.",
+  "α2 adrenergic inhibits insulin.",
+  "Insulin: GLUT4, K⁺ into cells, storage.",
+  "Glucagon: glycogenolysis, gluconeogenesis, ketogenesis.",
+  "Renal glucose threshold 180 mg/dL.",
+  "Insulinoma: high C-peptide. Factitious: low C-peptide."
+ ],
+ "mcqs": [
+  {
+   "q": "The most numerous islet cells are:",
+   "options": [
+    "β cells, 55 to 75%",
+    "α cells",
+    "δ cells",
+    "ε cells"
+   ],
+   "why": "They make insulin.",
+   "tags": [
+    "islets"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/07.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "20 to 25%.",
+    "10%.",
+    "3%."
+   ]
+  },
+  {
+   "q": "Somatostatin is made by:",
+   "options": [
+    "δ cells",
+    "α cells",
+    "β cells",
+    "PP cells"
+   ],
+   "why": "About 10% of islet cells.",
+   "tags": [
+    "islets"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/07.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Glucagon.",
+    "Insulin.",
+    "Pancreatic polypeptide."
+   ]
+  },
+  {
+   "q": "C-peptide is:",
+   "options": [
+    "Cut from proinsulin in the secretory granules",
+    "Part of mature insulin",
+    "Made by α cells",
+    "A glucagon precursor"
+   ],
+   "why": "By PCSK1 and PCSK2.",
+   "tags": [
+    "synthesis"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/09.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Removed.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The best indicator of β-cell function is:",
+   "options": [
+    "C-peptide",
+    "Insulin",
+    "IGF-1",
+    "Proinsulin"
+   ],
+   "why": "Equimolar with insulin, half-life 35 min, not cleared by the liver first pass like insulin.",
+   "tags": [
+    "C-peptide"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/12.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 12
+    },
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/13.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Short half-life, half removed by the liver.",
+    "Not a β-cell product.",
+    "Only 3 to 10%."
+   ]
+  },
+  {
+   "q": "On a single pass, the liver clears about:",
+   "options": [
+    "50% of insulin",
+    "5%",
+    "100%",
+    "30%"
+   ],
+   "why": "Kidney about 30%.",
+   "tags": [
+    "clearance"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/15.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 15
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "Kidney."
+   ]
+  },
+  {
+   "q": "Which are critical for glucose-stimulated insulin release?",
+   "options": [
+    "GLUT2 and calcium",
+    "GLUT4 and calcium",
+    "GLUT4 only",
+    "Glucagon only"
+   ],
+   "why": "GLUT2, glucokinase, KATP closure, Ca²⁺ influx.",
+   "tags": [
+    "GSIS"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/17.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 17
+    },
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/18.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 18
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "GLUT4 is the muscle transporter.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Glucose triggers insulin release because ATP:",
+   "options": [
+    "Closes ATP-sensitive K⁺ channels",
+    "Opens K⁺ channels",
+    "Blocks Ca²⁺ channels",
+    "Activates somatostatin"
+   ],
+   "why": "Depolarisation opens Ca²⁺ channels.",
+   "tags": [
+    "GSIS"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/18.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 18
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Reversed.",
+    "Opens them.",
+    "No."
+   ]
+  },
+  {
+   "q": "During stress, adrenaline mainly:",
+   "options": [
+    "Inhibits insulin release through α2 receptors",
+    "Stimulates insulin through α2",
+    "Has no islet effect",
+    "Stimulates somatostatin to raise insulin"
+   ],
+   "why": "The α2 effect dominates over β2.",
+   "tags": [
+    "adrenergic"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/18.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 18
+    },
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/19.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 19
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Inhibits.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Oral glucose releases more insulin than IV glucose because:",
+   "options": [
+    "Gut hormones potentiate secretion",
+    "The liver absorbs IV glucose",
+    "IV glucose is inactive",
+    "Oral glucose is sweeter"
+   ],
+   "why": "GIP and GLP-1.",
+   "tags": [
+    "incretins"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/12.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 12
+    },
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/19.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 19
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Glucagon secretion is inhibited by:",
+   "options": [
+    "Glucose, insulin and somatostatin",
+    "Hypoglycaemia",
+    "Amino acids",
+    "Exercise"
+   ],
+   "why": "Also GLP-1, fatty acids and ketones.",
+   "tags": [
+    "glucagon"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/20.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 20
+    },
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/21.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 21
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Stimulates.",
+    "Stimulate.",
+    "Stimulates."
+   ]
+  },
+  {
+   "q": "After a protein-rich meal:",
+   "options": [
+    "Both insulin and glucagon rise",
+    "Only insulin rises",
+    "Only glucagon rises",
+    "Both fall"
+   ],
+   "why": "Glucagon prevents hypoglycaemia while insulin stores amino acids.",
+   "tags": [
+    "glucagon"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/22.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 22
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The insulin receptor is a:",
+   "options": [
+    "Receptor tyrosine kinase",
+    "G protein-coupled receptor",
+    "Nuclear receptor",
+    "Ion channel"
+   ],
+   "why": "Glucagon uses a GPCR.",
+   "tags": [
+    "insulin"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/26.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 26
+    },
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/48.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 48
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Glucagon.",
+    "Steroids.",
+    "No."
+   ]
+  },
+  {
+   "q": "Insulin raises glucose uptake in muscle mainly by:",
+   "options": [
+    "Inserting GLUT4 into the plasma membrane",
+    "Inserting GLUT2",
+    "Activating SGLT1",
+    "Opening KATP channels"
+   ],
+   "why": "Also in adipose tissue.",
+   "tags": [
+    "GLUT4"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/28.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 28
+    },
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/29.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 29
+    },
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/33.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 33
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "β cells and liver.",
+    "Intestine.",
+    "β cells."
+   ]
+  },
+  {
+   "q": "Insulin with glucose is used in hyperkalaemia because insulin:",
+   "options": [
+    "Moves K⁺ into cells",
+    "Increases renal K⁺ excretion",
+    "Binds K⁺ in plasma",
+    "Blocks K⁺ absorption"
+   ],
+   "why": "Via Na⁺/K⁺-ATPase. Insulin for ketoacidosis can cause hypokalaemia.",
+   "tags": [
+    "potassium"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/27.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 27
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which tissue takes up glucose independently of insulin?",
+   "options": [
+    "Brain",
+    "Skeletal muscle at rest",
+    "Adipose tissue",
+    "Heart muscle via GLUT4"
+   ],
+   "why": "GLUT1 and GLUT3. BRICK LIPS.",
+   "tags": [
+    "GLUT"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/32.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 32
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Insulin dependent.",
+    "Insulin dependent.",
+    "Insulin dependent."
+   ]
+  },
+  {
+   "q": "Glucose appears in urine above a plasma level of about:",
+   "options": [
+    "180 mg/dL",
+    "100 mg/dL",
+    "50 mg/dL",
+    "400 mg/dL"
+   ],
+   "why": "Renal threshold.",
+   "tags": [
+    "deficiency"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/34.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 34
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Normal.",
+    "Hypoglycaemia.",
+    "Too high."
+   ]
+  },
+  {
+   "q": "A boy with weight loss, polyphagia, polydipsia and 7 L of urine a day most likely has increased:",
+   "options": [
+    "Serum glucose",
+    "Serum C-peptide",
+    "Serum bicarbonate",
+    "Serum proinsulin"
+   ],
+   "why": "Type 1 diabetes: insulin and C-peptide low.",
+   "tags": [
+    "deficiency"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/34.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 34
+    },
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/36.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 36
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Low.",
+    "Low in ketoacidosis.",
+    "Low."
+   ]
+  },
+  {
+   "q": "In the liver, glucagon stimulates:",
+   "options": [
+    "Glycogenolysis, gluconeogenesis and ketogenesis",
+    "Glycogen synthesis",
+    "Glycolysis",
+    "Lipid synthesis"
+   ],
+   "why": "It is catabolic.",
+   "tags": [
+    "glucagon"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/38.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 38
+    },
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/39.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 39
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Inhibited.",
+    "Inhibited.",
+    "Inhibited."
+   ]
+  },
+  {
+   "q": "Which hormones are diabetogenic?",
+   "options": [
+    "Thyroid hormones, glucocorticoids and growth hormone",
+    "Insulin and somatostatin",
+    "GLP-1 only",
+    "Oxytocin"
+   ],
+   "why": "They raise glucose.",
+   "tags": [
+    "diabetogenic"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/41.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 41
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which is a neuroglycopenic symptom?",
+   "options": [
+    "Confusion",
+    "Tremor",
+    "Sweating",
+    "Palpitations"
+   ],
+   "why": "The others are autonomic.",
+   "tags": [
+    "hypo"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/44.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 44
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Autonomic.",
+    "Autonomic.",
+    "Autonomic."
+   ]
+  },
+  {
+   "q": "Low glucose, high insulin and low C-peptide suggest:",
+   "options": [
+    "Factitious hypoglycaemia from injected insulin",
+    "Insulinoma",
+    "Type 1 diabetes",
+    "Type 2 diabetes"
+   ],
+   "why": "Injected insulin has no C-peptide.",
+   "tags": [
+    "insulinoma"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/45.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 45
+    },
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/47.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 47
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "C-peptide high.",
+    "Glucose high.",
+    "Glucose high."
+   ]
+  },
+  {
+   "q": "The Whipple triad includes:",
+   "options": [
+    "Fasting hypoglycaemic symptoms, glucose under 50 mg/dL and relief with glucose",
+    "Polyuria, polydipsia, polyphagia",
+    "Hypertension, hypokalaemia, alkalosis",
+    "Fever, jaundice, pain"
+   ],
+   "why": "Typical of insulinoma.",
+   "tags": [
+    "insulinoma"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/physio1-endocrine-pancreas/46.jpg",
+     "lec": "Endocrine pancreas",
+     "n": 46
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Diabetes.",
+    "Hyperaldosteronism.",
+    "Cholangitis."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Islet cells?",
+   "back": "β 55-75% insulin, α 20-25% glucagon, δ 10% somatostatin, PP 5%, ε 3% ghrelin."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Best β-cell marker?",
+   "back": "C-peptide."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "GSIS steps?",
+   "back": "GLUT2, glucokinase, ATP closes KATP, Ca²⁺ in, release."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Adrenaline on insulin?",
+   "back": "α2: inhibits."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Insulin on muscle glucose?",
+   "back": "GLUT4 insertion."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Insulin and K⁺?",
+   "back": "Moves K⁺ into cells."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Renal glucose threshold?",
+   "back": "180 mg/dL."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Glucagon in liver?",
+   "back": "Glycogenolysis, gluconeogenesis, ketogenesis."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Factitious vs insulinoma?",
+   "back": "Both high insulin. C-peptide low vs high."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 22,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["physio1-gonads"] = {
+ "id": "physio1-gonads",
+ "subject": "physio1",
+ "group": "Endocrine physiology",
+ "title": "Physiology of the gonads: female and male",
+ "sourceFile": "Physiology of the Gonads: Female and Male (Physiology, Pr. M. Covasa)",
+ "sourceUrl": "https://drive.google.com/file/d/1hnNNOBGoxsyoq-tlmXg5vl2MMz8q4dA6/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "The gonadotropic axis",
+   "html": "<ul><li>Hypothalamus, pituitary gonadotropic cells and gonads. A regular menstrual cycle needs every level intact.</li><li><strong>GnRH neurons</strong> arise in the <strong>olfactory placode</strong> and migrate to the hypothalamus. Failed migration: <strong>Kallmann syndrome</strong>, hypogonadism with anosmia.</li><li>Before puberty GnRH pulses are mainly nocturnal, slow (every 2 to 3 h) and small. At puberty they speed up to <strong>every 60 to 90 min</strong>, day and night.</li><li><strong>LH and FSH</strong> are glycoproteins. Half-life: FSH hours, LH 20 to 30 min. <strong>FSH</strong> drives follicle development. <strong>LH</strong> triggers ovulation and forms the corpus luteum.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Oogenesis and follicles",
+   "html": "<ul><li>Fetal life: oogonia multiply by mitosis, become <strong>primary oocytes</strong> that start meiosis and <strong>stall in prophase I</strong>, wrapped in flat cells: the <strong>primordial follicle</strong>.</li><li>At birth: <strong>200,000 to 400,000</strong> primordial follicles per ovary. Only <strong>300 to 400</strong> will ovulate. The rest undergo atresia.</li><li>Resting stock: primordial, intermediate and primary follicles, 95% of follicles. The primary follicle has cubic cells and a basement membrane.</li><li>Each month about <strong>600</strong> follicles start growing under <strong>AMH</strong>. Growth lasts about <strong>2.5 months</strong>: recruitment, selection, ovulation. One follicle remains.</li><li><strong>Secondary (pre-antral)</strong>: FSH rescues 1 to 15 follicles from atresia, the granulosa thickens, the <strong>internal theca makes androgens</strong>.</li><li><strong>Tertiary (antral)</strong>: an antrum forms, <strong>aromatase</strong> in granulosa raises oestrogen, FSH falls, granulosa cells gain <strong>LH receptors</strong>.</li><li><strong>De Graaf follicle</strong>: about 2 cm. The oocyte finishes meiosis I and gives a polar body.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Ovulation and the corpus luteum",
+   "html": "<ul><li>When oestradiol reaches a threshold of about <strong>300 to 350 pg/mL</strong>, it triggers the <strong>LH surge</strong>. Ovulation follows <strong>36 to 48 h</strong> after the start of the surge.</li><li>Meiosis II is completed only if a sperm enters the oocyte.</li><li>The emptied follicle becomes the <strong>corpus luteum</strong>. Without implantation it degenerates over 14 days and by day 28 becomes the <strong>corpus albicans</strong>.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Ovarian hormones",
+   "html": "<ul><li><strong>Two-cell system</strong>: theca makes androgens (androstenedione, testosterone), <strong>granulosa aromatises</strong> them into oestradiol (E2) and oestrone (E1) under <strong>FSH</strong>.</li><li>Oestrogen rises slowly, then fast after selection, peaks before ovulation, dips, then plateaus in the luteal phase.</li><li><strong>Progesterone</strong>: mainly from the corpus luteum, peak around <strong>day 21</strong>.</li><li><strong>AMH</strong> from secondary follicles drives recruitment from the stock. <strong>Inhibin B</strong> from antral follicles.</li><li>Oestrogen actions: secondary sexual characteristics, cervical mucus, proliferative endometrium, genital trophicity, <strong>triggers the LH surge</strong>, breast ducts, bone growth and mineralisation (osteoporosis after menopause).</li><li>Progesterone actions: prepares the endometrium for implantation, breast development, <strong>raises the temperature set point</strong> after ovulation (36.8 °C before, higher after; stays high if pregnant).</li><li>Oestradiol: <strong>negative feedback</strong> on gonadotropins, except a <strong>positive feedback</strong> at the ovulatory peak. Progesterone: boosts gonadotropin peaks before ovulation, inhibits GnRH and LH in the luteal phase.</li><li>Endometrium: <strong>proliferative</strong> (oestrogen), <strong>secretory</strong> (progesterone), <strong>menstrual</strong> when both fall: vasoconstriction, ischaemia, necrosis.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "The testis",
+   "html": "<ul><li>Double function: <strong>Leydig cells</strong> in the interstitium make <strong>testosterone</strong>. <strong>Seminiferous tubules</strong> (Sertoli and germ cells, 90% of volume) make about <strong>30 million sperm a day</strong>.</li><li><strong>LH</strong> stimulates testosterone. <strong>FSH</strong> supports spermatogenesis and Sertoli secretion of <strong>ABP</strong>, inhibin and paracrine factors.</li><li>Testosterone: high in the fetus (under hCG), low in childhood, rises to age 19 to 20, steady in adults, falls in old age. Carried free (active), on TEBG or on albumin. Catabolism: <strong>DHT in target tissues 6 to 8%</strong>, <strong>oestrogen 2 to 4%</strong>, <strong>liver 90%</strong>.</li><li>Fetal life: <strong>SRY</strong> makes the testis. Testosterone develops the <strong>Wolffian duct</strong> (epididymis, vas deferens, seminal vesicles). <strong>DHT</strong> forms the external genitalia, prostate and urethra. Neonatal peak at 2 months.</li><li>Puberty: genital growth, growth spurt with GH, voice change. Adult: spermatogenesis, sexual characteristics, anabolic on bone and muscle. Andropause: fatigue, erectile dysfunction, gynaecomastia.</li><li>Sertoli cells: <strong>AMH</strong> in fetal life (Müllerian duct regression), <strong>ABP</strong> (keeps androgens in tubules), <strong>inhibins</strong> (inhibit FSH), <strong>activins</strong> (stimulate FSH).</li><li><strong>Hyperprolactinaemia</strong> lowers GnRH pulsatility: hypogonadotropic hypogonadism.</li><li>Spermatogenesis: primary spermatocyte, meiosis I, secondary spermatocytes, meiosis II, haploid <strong>spermatids</strong> (23 chromosomes). <strong>Spermiogenesis</strong>: acrosome from the Golgi, flagellum, nuclear condensation. Sertoli cells phagocytose the residual body.</li><li>Clinical: hypogonadotropic (central) and hypergonadotropic (gonadal) hypogonadism, chronic hyperandrogenism.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Kallmann: hypogonadism + anosmia.",
+  "GnRH pulses every 60-90 min at puberty.",
+  "FSH: follicles. LH: ovulation, corpus luteum.",
+  "Primary oocyte stalled in prophase I. 300-400 ovulate.",
+  "Theca androgens, granulosa aromatase.",
+  "E2 300-350 pg/mL triggers LH surge, ovulation 36-48 h later.",
+  "Progesterone peak day 21, raises temperature.",
+  "E2 negative feedback, positive at ovulatory peak.",
+  "Leydig testosterone (LH), Sertoli ABP and inhibin (FSH).",
+  "DHT: external genitalia, prostate."
+ ],
+ "mcqs": [
+  {
+   "q": "Kallmann syndrome combines hypogonadism with:",
+   "options": [
+    "Anosmia",
+    "Deafness",
+    "Blindness",
+    "Diabetes"
+   ],
+   "why": "GnRH neurons fail to migrate from the olfactory placode.",
+   "tags": [
+    "GnRH"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gonads/05.jpg",
+     "lec": "Gonads physiology",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "At puberty, GnRH pulses occur about every:",
+   "options": [
+    "60 to 90 minutes",
+    "2 to 3 hours, at night only",
+    "24 hours",
+    "5 minutes"
+   ],
+   "why": "Day and night.",
+   "tags": [
+    "GnRH"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gonads/06.jpg",
+     "lec": "Gonads physiology",
+     "n": 6
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Before puberty.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "LH in the female:",
+   "options": [
+    "Triggers ovulation and forms the corpus luteum",
+    "Controls early follicle development",
+    "Inhibits oestrogen",
+    "Is made by the ovary"
+   ],
+   "why": "FSH controls follicle development.",
+   "tags": [
+    "gonadotropins"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gonads/09.jpg",
+     "lec": "Gonads physiology",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "FSH.",
+    "No.",
+    "Pituitary."
+   ]
+  },
+  {
+   "q": "Primary oocytes in the fetus stop at:",
+   "options": [
+    "Prophase I",
+    "Metaphase II",
+    "Anaphase I",
+    "Telophase II"
+   ],
+   "why": "Until just before ovulation.",
+   "tags": [
+    "oogenesis"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gonads/12.jpg",
+     "lec": "Gonads physiology",
+     "n": 12
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Waits for fertilisation.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Of the follicles present, how many ovulate in a lifetime?",
+   "options": [
+    "300 to 400",
+    "200,000",
+    "About 50",
+    "All of them"
+   ],
+   "why": "The others become atretic.",
+   "tags": [
+    "follicles"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gonads/13.jpg",
+     "lec": "Gonads physiology",
+     "n": 13
+    },
+    {
+     "src": "files/slides/physio1-gonads/16.jpg",
+     "lec": "Gonads physiology",
+     "n": 16
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Per ovary at birth.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Each month, follicle growth from the stock is started under:",
+   "options": [
+    "AMH",
+    "LH surge",
+    "Progesterone",
+    "Prolactin"
+   ],
+   "why": "About 600 follicles, growth lasting 2.5 months.",
+   "tags": [
+    "recruitment"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gonads/17.jpg",
+     "lec": "Gonads physiology",
+     "n": 17
+    },
+    {
+     "src": "files/slides/physio1-gonads/30.jpg",
+     "lec": "Gonads physiology",
+     "n": 30
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Ovulation.",
+    "Luteal.",
+    "No."
+   ]
+  },
+  {
+   "q": "In the ovary, androgens are made by the theca and converted to oestrogen by:",
+   "options": [
+    "Aromatase in granulosa cells under FSH",
+    "5α-reductase in theca",
+    "The corpus albicans",
+    "The adrenal medulla"
+   ],
+   "why": "Two-cell system.",
+   "tags": [
+    "two-cell"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gonads/18.jpg",
+     "lec": "Gonads physiology",
+     "n": 18
+    },
+    {
+     "src": "files/slides/physio1-gonads/20.jpg",
+     "lec": "Gonads physiology",
+     "n": 20
+    },
+    {
+     "src": "files/slides/physio1-gonads/27.jpg",
+     "lec": "Gonads physiology",
+     "n": 27
+    },
+    {
+     "src": "files/slides/physio1-gonads/28.jpg",
+     "lec": "Gonads physiology",
+     "n": 28
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "DHT pathway.",
+    "No function.",
+    "No."
+   ]
+  },
+  {
+   "q": "As the follicle becomes antral, granulosa cells acquire:",
+   "options": [
+    "LH receptors",
+    "Insulin receptors only",
+    "Prolactin",
+    "Androgen synthesis"
+   ],
+   "why": "FSH falls and oestrogen rises.",
+   "tags": [
+    "antral"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gonads/20.jpg",
+     "lec": "Gonads physiology",
+     "n": 20
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "Theca."
+   ]
+  },
+  {
+   "q": "Ovulation occurs about how long after the start of the LH surge?",
+   "options": [
+    "36 to 48 hours",
+    "14 days",
+    "2 hours",
+    "7 days"
+   ],
+   "why": "Triggered by oestradiol above about 300 pg/mL.",
+   "tags": [
+    "ovulation"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gonads/22.jpg",
+     "lec": "Gonads physiology",
+     "n": 22
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Luteal phase.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The LH surge is triggered by:",
+   "options": [
+    "Positive feedback from high oestradiol",
+    "Negative feedback from progesterone",
+    "Falling FSH",
+    "Inhibin B"
+   ],
+   "why": "Oestradiol is normally inhibitory except at the ovulatory peak.",
+   "tags": [
+    "feedback"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gonads/22.jpg",
+     "lec": "Gonads physiology",
+     "n": 22
+    },
+    {
+     "src": "files/slides/physio1-gonads/34.jpg",
+     "lec": "Gonads physiology",
+     "n": 34
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Without implantation, the corpus luteum becomes by day 28 the:",
+   "options": [
+    "Corpus albicans",
+    "De Graaf follicle",
+    "Primordial follicle",
+    "Antrum"
+   ],
+   "why": "It loses its endocrine function.",
+   "tags": [
+    "corpus luteum"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gonads/24.jpg",
+     "lec": "Gonads physiology",
+     "n": 24
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Progesterone peaks around:",
+   "options": [
+    "Day 21",
+    "Day 1",
+    "Day 14",
+    "Day 28"
+   ],
+   "why": "After the corpus luteum forms.",
+   "tags": [
+    "progesterone"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gonads/29.jpg",
+     "lec": "Gonads physiology",
+     "n": 29
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Ovulation.",
+    "Falls then."
+   ]
+  },
+  {
+   "q": "Body temperature rises after ovulation because of:",
+   "options": [
+    "Progesterone raising the thermoregulatory set point",
+    "Oestrogen peak",
+    "LH surge",
+    "FSH"
+   ],
+   "why": "Stays high if pregnant.",
+   "tags": [
+    "temperature"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gonads/32.jpg",
+     "lec": "Gonads physiology",
+     "n": 32
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which is an action of oestrogens?",
+   "options": [
+    "Bone mineralisation",
+    "Secretory endometrium",
+    "Raising body temperature",
+    "Inhibiting cervical mucus"
+   ],
+   "why": "Low oestrogen after menopause causes osteoporosis.",
+   "tags": [
+    "oestrogen"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gonads/31.jpg",
+     "lec": "Gonads physiology",
+     "n": 31
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Progesterone.",
+    "Progesterone.",
+    "Stimulates it."
+   ]
+  },
+  {
+   "q": "Menstruation starts because:",
+   "options": [
+    "Oestrogen and progesterone fall together",
+    "LH rises",
+    "FSH rises",
+    "Progesterone rises"
+   ],
+   "why": "Vasoconstriction, ischaemia and endometrial necrosis.",
+   "tags": [
+    "menses"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gonads/38.jpg",
+     "lec": "Gonads physiology",
+     "n": 38
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Testosterone is made by:",
+   "options": [
+    "Leydig cells",
+    "Sertoli cells",
+    "Spermatids",
+    "Myoid cells"
+   ],
+   "why": "Under LH.",
+   "tags": [
+    "testis"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gonads/45.jpg",
+     "lec": "Gonads physiology",
+     "n": 45
+    },
+    {
+     "src": "files/slides/physio1-gonads/47.jpg",
+     "lec": "Gonads physiology",
+     "n": 47
+    },
+    {
+     "src": "files/slides/physio1-gonads/50.jpg",
+     "lec": "Gonads physiology",
+     "n": 50
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "ABP, inhibin, AMH.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which is secreted by Sertoli cells?",
+   "options": [
+    "Inhibin",
+    "Testosterone",
+    "LH",
+    "GnRH"
+   ],
+   "why": "Also ABP, AMH and activins.",
+   "tags": [
+    "Sertoli"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gonads/62.jpg",
+     "lec": "Gonads physiology",
+     "n": 62
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Leydig.",
+    "Pituitary.",
+    "Hypothalamus."
+   ]
+  },
+  {
+   "q": "The external genitalia and prostate develop under:",
+   "options": [
+    "DHT",
+    "Testosterone alone",
+    "AMH",
+    "Oestrogen"
+   ],
+   "why": "Testosterone develops the Wolffian duct.",
+   "tags": [
+    "DHT"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gonads/53.jpg",
+     "lec": "Gonads physiology",
+     "n": 53
+    },
+    {
+     "src": "files/slides/physio1-gonads/56.jpg",
+     "lec": "Gonads physiology",
+     "n": 56
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Wolffian duct.",
+    "Müllerian regression.",
+    "No."
+   ]
+  },
+  {
+   "q": "Most testosterone is cleared by:",
+   "options": [
+    "The liver, 90%",
+    "Conversion to DHT",
+    "Conversion to oestrogen",
+    "The kidney unchanged"
+   ],
+   "why": "DHT 6 to 8%, oestrogen 2 to 4%.",
+   "tags": [
+    "catabolism"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gonads/53.jpg",
+     "lec": "Gonads physiology",
+     "n": 53
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "6 to 8%.",
+    "2 to 4%.",
+    "No."
+   ]
+  },
+  {
+   "q": "Hyperprolactinaemia causes hypogonadism by:",
+   "options": [
+    "Lowering GnRH pulsatility",
+    "Destroying Leydig cells",
+    "Raising testosterone",
+    "Blocking AMH"
+   ],
+   "why": "Hypogonadotropic hypogonadism.",
+   "tags": [
+    "prolactin"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gonads/63.jpg",
+     "lec": "Gonads physiology",
+     "n": 63
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Spermatids are formed after:",
+   "options": [
+    "Meiosis II of secondary spermatocytes",
+    "Mitosis of spermatogonia",
+    "Meiosis I",
+    "Spermiogenesis"
+   ],
+   "why": "They are haploid, 23 chromosomes.",
+   "tags": [
+    "spermatogenesis"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gonads/64.jpg",
+     "lec": "Gonads physiology",
+     "n": 64
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Gives secondary spermatocytes.",
+    "Turns spermatids into sperm."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Kallmann syndrome?",
+   "back": "Hypogonadism + anosmia, GnRH neuron migration failure."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "FSH vs LH in women?",
+   "back": "FSH follicles. LH ovulation and corpus luteum."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Follicles at birth and ovulated?",
+   "back": "200,000-400,000 per ovary, 300-400 ovulate."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Two-cell system?",
+   "back": "Theca androgens, granulosa aromatase (FSH)."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "LH surge trigger?",
+   "back": "E2 300-350 pg/mL, positive feedback."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Ovulation timing?",
+   "back": "36-48 h after LH surge onset."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Progesterone peak?",
+   "back": "Day 21."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Leydig vs Sertoli?",
+   "back": "Leydig testosterone. Sertoli ABP, inhibin, AMH."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Testosterone fate?",
+   "back": "Liver 90%, DHT 6-8%, oestrogen 2-4%."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 21,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["physio1-calcium"] = {
+ "id": "physio1-calcium",
+ "subject": "physio1",
+ "group": "Endocrine physiology",
+ "title": "Parathyroid hormone, vitamin D and calcium homeostasis",
+ "sourceFile": "Hormonal Control of Calcium & Phosphate Metabolism (Physiology, Pr. M. Covasa)",
+ "sourceUrl": "https://drive.google.com/file/d/1H7riWRJN6yHfJ9W2S9PX3GjMbJtDC-aJ/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> The slides include practice questions without an answer key. The answers here follow the slide content. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Calcium in the body",
+   "html": "<ul><li>Total serum calcium <strong>8.5 to 10.5 mg/dL (2.1 to 2.6 mmol/L)</strong>. <strong>Ionised 4.4 to 5.2 mg/dL</strong> (the active part), protein-bound 4.0 to 4.6, complexed 0.7. Intracellular free Ca²⁺ is tiny, about 180 nmol/L.</li><li>H⁺ competes with Ca²⁺ on albumin. <strong>Alkalosis</strong> (for example hyperventilation) raises protein-bound Ca²⁺ and <strong>lowers free Ca²⁺</strong>, raising neuromuscular excitability: <strong>hypocalcaemic tetany</strong>. Acidosis does the reverse.</li><li>Intestinal absorption: paracellular, and transcellular through <strong>TRPV6</strong>, <strong>calbindin-D9k</strong> and basolateral <strong>PMCA1b and NCX1</strong>, all upregulated by 1,25(OH)₂D.</li><li>Kidney reabsorbs about <strong>99%</strong>: 60% passively in the proximal tubule, <strong>40% hormone-dependent in the distal tubule</strong>.</li><li><strong>Osteoblasts</strong> (Runx2) build bone and secrete type I collagen. <strong>Osteoclasts</strong> (monocyte family) resorb bone. Osteoclast differentiation needs <strong>RANKL</strong> (on osteoblasts) binding RANK, and <strong>M-CSF</strong>. <strong>Osteoprotegerin (OPG)</strong> blocks RANKL.</li><li>Osteoclasts seal onto bone with integrins, pump H⁺ through the ruffled border to dissolve hydroxyapatite, and digest collagen with cathepsins.</li><li>Phosphorus: 85 to 90% in bone. The kidney reabsorbs 85 to 90% of filtered Pi, mostly by Na⁺-Pi cotransporters in the proximal tubule.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Parathyroid hormone",
+   "html": "<ul><li>Made by <strong>chief cells</strong>: 84 amino acids, plasma 10 to 55 pg/mL, half-life about 10 min. Intact PTH is measured as the active form.</li><li>Receptor <strong>PTHR1</strong> (GPCR) in bone and kidney.</li><li>Effects: <strong>more bone resorption</strong>, <strong>more renal Ca²⁺ reabsorption</strong> (TRPV5 insertion), <strong>more 1,25(OH)₂D</strong>, <strong>more renal Pi excretion</strong> (removal of NaPi-IIa) and more HCO₃⁻ excretion.</li><li>Chronic high PTH resorbs bone via <strong>RANKL</strong>. <strong>Intermittent PTH builds bone</strong> more than it resorbs.</li><li><strong>PTHrP</strong> mimics PTH on PTHR1 and causes the <strong>humoral hypercalcaemia of malignancy</strong>: high Ca²⁺, low Pi and <strong>suppressed PTH</strong>.</li><li>Primary hyperparathyroidism: <strong>hypercalcaemia, hypophosphataemia</strong>, hyperchloraemic acidosis, high urinary cAMP, high ALP, kidney stones, bone disease. Faulty receptors cause <strong>pseudohypoparathyroidism</strong>.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Control of PTH",
+   "html": "<ul><li><strong>High Ca²⁺</strong> activates the <strong>Ca²⁺-sensing receptor (CaSR)</strong>, a GPCR, and lowers PTH. Low Ca²⁺ raises PTH.</li><li><strong>1,25(OH)₂D inhibits</strong> PTH synthesis. <strong>High phosphate stimulates</strong> PTH (less degradation, lower Ca²⁺, less 1,25(OH)₂D).</li><li>Mg²⁺: a <strong>moderate fall stimulates</strong> PTH, a <strong>very low Mg²⁺ inhibits</strong> it, causing hypocalcaemia.</li><li>Catecholamines increase PTH release.</li><li>CaSR loss of function: <strong>familial hypocalciuric hypercalcaemia</strong>. Gain of function: <strong>autosomal dominant hypercalciuric hypocalcaemia</strong>.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Vitamin D and calcitonin",
+   "html": "<ul><li>Skin: provitamin D → <strong>cholecalciferol (D3)</strong>. Liver: <strong>25(OH)D</strong>, the main circulating form, half-life about 15 days. <strong>Proximal tubule</strong>: <strong>1α-hydroxylase</strong> makes <strong>1,25(OH)₂D (calcitriol)</strong>, stimulated by PTH. High Ca²⁺ favours 24-hydroxylase and a less active metabolite.</li><li>Calcitriol raises intestinal Ca²⁺ and Pi absorption and renal Ca²⁺ reabsorption (calbindin-D28K), and helps both osteoblasts and osteoclasts (via RANKL).</li><li>Deficiency: <strong>rickets</strong> in children, <strong>osteomalacia</strong> in adults: poor mineralisation.</li><li><strong>Calcitonin</strong>: 32 amino acids from <strong>parafollicular C cells</strong> of the thyroid, released when Ca²⁺ is above about 9 mg/dL. It <strong>lowers plasma Ca²⁺</strong> by reducing bone resorption and renal reabsorption. Gastrin also stimulates it (high in Zollinger-Ellison).</li><li>Oestrogens and androgens reduce bone loss (more OPG). GH and IGF-1 build bone. Thyroid hormone increases resorption.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "Hypocalcaemia and hypercalcaemia",
+   "html": "<ul><li>Low Ca²⁺ makes Na⁺ channels open more easily: nerves fire spontaneously. A fall of 50% can cause spontaneous discharge.</li><li>Signs of hypocalcaemia: paraesthesias, cramps, carpopedal spasm, <strong>Chvostek and Trousseau signs</strong>, seizures, <strong>prolonged QT</strong>, cataracts.</li><li>Accidental parathyroidectomy in thyroid surgery: falling Ca²⁺, rising phosphate, tetany.</li><li>Primary hyperparathyroidism: weakness, kidney stones, polyuria, bone pain, constipation, depression, <strong>shortened QT</strong>. Stones, bones, groans.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Total Ca 8.5-10.5 mg/dL, ionised 4.4-5.2.",
+  "Alkalosis lowers free Ca²⁺: tetany.",
+  "Kidney reabsorbs 99%, 40% hormone-dependent distally.",
+  "RANKL + M-CSF make osteoclasts. OPG blocks.",
+  "PTH: bone resorption, Ca²⁺ reabsorption, calcitriol, Pi excretion.",
+  "PTHrP: high Ca²⁺, low Pi, low PTH.",
+  "CaSR: high Ca²⁺ lowers PTH. Very low Mg²⁺ blocks PTH.",
+  "1α-hydroxylase in proximal tubule, stimulated by PTH.",
+  "Calcitonin from C cells lowers Ca²⁺.",
+  "Hypocalcaemia: long QT. Hypercalcaemia: short QT."
+ ],
+ "mcqs": [
+  {
+   "q": "Normal total serum calcium is:",
+   "options": [
+    "8.5 to 10.5 mg/dL",
+    "4.4 to 5.2 mg/dL",
+    "1 to 2 mg/dL",
+    "15 to 20 mg/dL"
+   ],
+   "why": "2.1 to 2.6 mmol/L.",
+   "tags": [
+    "levels"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-calcium/04.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 4
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Ionised.",
+    "Too low.",
+    "Too high."
+   ]
+  },
+  {
+   "q": "Hyperventilation can cause tetany because alkalosis:",
+   "options": [
+    "Increases protein-bound Ca²⁺ and lowers free Ca²⁺",
+    "Raises total calcium",
+    "Increases PTH",
+    "Raises free Ca²⁺"
+   ],
+   "why": "Fewer H⁺ compete with Ca²⁺ on albumin.",
+   "tags": [
+    "alkalosis"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-calcium/06.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 6
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Total is unchanged.",
+    "No.",
+    "Reversed."
+   ]
+  },
+  {
+   "q": "Intestinal Ca²⁺ transporters TRPV6, calbindin-D9k and PMCA1b are upregulated by:",
+   "options": [
+    "Calcitriol",
+    "Calcitonin",
+    "PTH directly",
+    "Cortisol"
+   ],
+   "why": "Calcitriol.",
+   "tags": [
+    "gut"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-calcium/08.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 8
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Indirect via calcitriol.",
+    "No."
+   ]
+  },
+  {
+   "q": "The hormone-dependent part of renal Ca²⁺ reabsorption takes place in:",
+   "options": [
+    "The distal convoluted tubule",
+    "The proximal tubule",
+    "The loop of Henle only",
+    "The collecting duct only"
+   ],
+   "why": "About 40%. The proximal 60% is passive.",
+   "tags": [
+    "kidney"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-calcium/09.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Passive part.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Osteoclast differentiation requires:",
+   "options": [
+    "RANKL binding RANK and M-CSF",
+    "Osteoprotegerin",
+    "Calcitonin",
+    "Type I collagen"
+   ],
+   "why": "OPG blocks RANKL.",
+   "tags": [
+    "bone"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-calcium/11.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 11
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Inhibits.",
+    "Inhibits resorption.",
+    "Made by osteoblasts."
+   ]
+  },
+  {
+   "q": "PTH is made by:",
+   "options": [
+    "Chief cells of the parathyroid",
+    "Parafollicular C cells",
+    "Follicular thyroid cells",
+    "Osteoblasts"
+   ],
+   "why": "84 amino acids.",
+   "tags": [
+    "PTH"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-calcium/16.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 16
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Calcitonin.",
+    "Thyroid hormones.",
+    "No."
+   ]
+  },
+  {
+   "q": "PTH acts on the kidney to:",
+   "options": [
+    "Raise Ca²⁺ reabsorption and Pi excretion",
+    "Lower Ca²⁺ reabsorption",
+    "Raise Pi reabsorption",
+    "Inhibit 1α-hydroxylase"
+   ],
+   "why": "TRPV5 inserted, NaPi-IIa removed.",
+   "tags": [
+    "PTH"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-calcium/17.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 17
+    },
+    {
+     "src": "files/slides/physio1-calcium/19.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 19
+    },
+    {
+     "src": "files/slides/physio1-calcium/20.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 20
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Reversed.",
+    "Reversed.",
+    "Stimulates it."
+   ]
+  },
+  {
+   "q": "Intermittent PTH administration:",
+   "options": [
+    "Stimulates bone formation more than resorption",
+    "Always causes bone loss",
+    "Has no effect on bone",
+    "Blocks osteoblasts"
+   ],
+   "why": "Chronic high PTH resorbs bone.",
+   "tags": [
+    "PTH"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-calcium/18.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 18
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Chronic only.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "With PTHrP-secreting cancer, expected labs are:",
+   "options": [
+    "High Ca²⁺, low Pi, low PTH",
+    "High Ca²⁺, Pi and PTH",
+    "Low Ca²⁺, Pi and PTH",
+    "High Ca²⁺ and PTH, low Pi"
+   ],
+   "why": "PTHrP acts on PTHR1, and high Ca²⁺ suppresses PTH.",
+   "tags": [
+    "PTHrP"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-calcium/17.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 17
+    },
+    {
+     "src": "files/slides/physio1-calcium/26.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 26
+    },
+    {
+     "src": "files/slides/physio1-calcium/27.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 27
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "That is primary hyperparathyroidism."
+   ]
+  },
+  {
+   "q": "Ca²⁺ 14 mg/dL, phosphate 2 mg/dL and high urine cAMP suggest:",
+   "options": [
+    "Primary hyperparathyroidism",
+    "Primary hypoparathyroidism",
+    "Vitamin D deficiency",
+    "Pseudohypoparathyroidism"
+   ],
+   "why": "High PTH acts via cAMP.",
+   "tags": [
+    "hyperpara"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-calcium/21.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 21
+    },
+    {
+     "src": "files/slides/physio1-calcium/28.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 28
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Low Ca²⁺.",
+    "Low Ca²⁺.",
+    "Low Ca²⁺."
+   ]
+  },
+  {
+   "q": "High plasma Ca²⁺ lowers PTH through:",
+   "options": [
+    "The Ca²⁺-sensing receptor, a GPCR",
+    "PTHR1",
+    "Calbindin",
+    "TRPV6"
+   ],
+   "why": "CaSR.",
+   "tags": [
+    "CaSR"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-calcium/22.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 22
+    },
+    {
+     "src": "files/slides/physio1-calcium/29.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 29
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "PTH target receptor.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Severe Mg²⁺ deficiency with Ca²⁺ 7 mg/dL and Trousseau sign is most likely due to:",
+   "options": [
+    "Low PTH",
+    "Low phosphate",
+    "High calcitonin",
+    "Vitamin D toxicity"
+   ],
+   "why": "Very low Mg²⁺ inhibits PTH secretion.",
+   "tags": [
+    "magnesium"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-calcium/23.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 23
+    },
+    {
+     "src": "files/slides/physio1-calcium/25.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 25
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "Would raise Ca²⁺."
+   ]
+  },
+  {
+   "q": "High plasma phosphate:",
+   "options": [
+    "Stimulates PTH release",
+    "Inhibits PTH release",
+    "Raises calcitriol",
+    "Raises plasma Ca²⁺"
+   ],
+   "why": "Less degradation, lower Ca²⁺, less calcitriol.",
+   "tags": [
+    "phosphate"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-calcium/23.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 23
+    },
+    {
+     "src": "files/slides/physio1-calcium/24.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 24
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Lowers it.",
+    "Lowers it."
+   ]
+  },
+  {
+   "q": "Loss-of-function CaSR mutations cause:",
+   "options": [
+    "Familial hypocalciuric hypercalcaemia",
+    "Hypercalciuric hypocalcaemia",
+    "Rickets",
+    "Osteoporosis"
+   ],
+   "why": "Gain of function causes ADHH.",
+   "tags": [
+    "CaSR"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-calcium/29.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 29
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Gain of function.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "1α-hydroxylase, which makes calcitriol, is located in:",
+   "options": [
+    "The renal proximal tubule",
+    "The liver",
+    "The skin",
+    "The parathyroid"
+   ],
+   "why": "Stimulated by PTH.",
+   "tags": [
+    "vitamin D"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-calcium/32.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 32
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "25-hydroxylation.",
+    "Cholecalciferol.",
+    "No."
+   ]
+  },
+  {
+   "q": "The main circulating form of vitamin D is:",
+   "options": [
+    "Calcidiol, 25-hydroxyvitamin D",
+    "Calcitriol, 1,25-dihydroxyvitamin D",
+    "Cholecalciferol",
+    "24,25-dihydroxyvitamin D"
+   ],
+   "why": "Half-life about 15 days.",
+   "tags": [
+    "vitamin D"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-calcium/32.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 32
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Active, short-lived.",
+    "Precursor.",
+    "Less active."
+   ]
+  },
+  {
+   "q": "Vitamin D deficiency in children causes:",
+   "options": [
+    "Rickets",
+    "Osteomalacia",
+    "Osteoporosis",
+    "Gout"
+   ],
+   "why": "Osteomalacia in adults.",
+   "tags": [
+    "vitamin D"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-calcium/31.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 31
+    },
+    {
+     "src": "files/slides/physio1-calcium/40.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 40
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Adults.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Calcitonin:",
+   "options": [
+    "Is made by C cells and lowers plasma Ca²⁺",
+    "Is made by chief cells",
+    "Raises plasma Ca²⁺",
+    "Increases bone resorption"
+   ],
+   "why": "Released when Ca²⁺ is above about 9 mg/dL.",
+   "tags": [
+    "calcitonin"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio1-calcium/35.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 35
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "PTH.",
+    "No.",
+    "Reduces it."
+   ]
+  },
+  {
+   "q": "Hypocalcaemia raises neuromuscular excitability because:",
+   "options": [
+    "Na⁺ channels open with a smaller depolarisation",
+    "K⁺ channels close",
+    "ACh release stops",
+    "Ca²⁺ blocks Na⁺ channels more"
+   ],
+   "why": "Nerves may fire spontaneously.",
+   "tags": [
+    "hypocalcaemia"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio1-calcium/37.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 37
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "Less Ca²⁺ means less block."
+   ]
+  },
+  {
+   "q": "Hypocalcaemia on the ECG shows:",
+   "options": [
+    "Prolonged QT",
+    "Shortened QT",
+    "Peaked T waves",
+    "Delta waves"
+   ],
+   "why": "Hypercalcaemia shortens QT.",
+   "tags": [
+    "ECG"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio1-calcium/38.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 38
+    },
+    {
+     "src": "files/slides/physio1-calcium/41.jpg",
+     "lec": "Calcium homeostasis",
+     "n": 41
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Hypercalcaemia.",
+    "Hyperkalaemia.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Serum Ca?",
+   "back": "Total 8.5-10.5, ionised 4.4-5.2 mg/dL."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Alkalosis and Ca²⁺?",
+   "back": "Lower free Ca²⁺: tetany."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Osteoclast signals?",
+   "back": "RANKL + M-CSF. OPG blocks."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "PTH effects?",
+   "back": "Bone resorption, Ca²⁺ reabsorption, calcitriol, Pi excretion."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "PTHrP labs?",
+   "back": "High Ca²⁺, low Pi, low PTH."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "CaSR?",
+   "back": "GPCR: high Ca²⁺ lowers PTH."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Mg²⁺ and PTH?",
+   "back": "Moderate fall stimulates, very low inhibits."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "1α-hydroxylase site?",
+   "back": "Proximal tubule, stimulated by PTH."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Calcitonin?",
+   "back": "C cells, lowers Ca²⁺."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 20,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};

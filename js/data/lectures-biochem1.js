@@ -16723,3 +16723,790 @@ SINA.lectures["biochem1-aa-metabolism"] = {
   "styleNote": "Final exam: a single 5-option item on ammonia handling (glutamine synthetase feedback) with 'All the above statements are wrong' as the last line. No tutorial on this chapter; the bank mixes 'pick the correct statements' with 5 lines and 2 to 3 right and short recall items: exogenous vs endogenous proteolysis, decarboxylation products, ALT/AST reactions and the urea cycle."
  }
 };
+SINA.lectures["biochem1-mcq-tutorials"] = {
+ "id": "biochem1-mcq-tutorials",
+ "subject": "biochem1",
+ "group": "Metabolic biochemistry",
+ "title": "Biochemistry MCQ tutorials: practice set",
+ "sourceFile": "Structural and metabolic biochemistry MCQ tutorials (Biochemistry, Pr. F. A. Lahlou, 2025-26)",
+ "sourceUrl": "https://drive.google.com/drive/folders/1ahxTXOfuN5tUtbrvgAXPLRDycbjy4g5v",
+ "buildNote": "<strong>A practice set built on the topics of Pr Lahlou's three MCQ tutorial sheets.</strong> The sheets have no answer key. The questions here are rewritten so each has one clear answer, and the answers follow the biochemistry lectures. Practise the original sheets with your professor's corrections too.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "What the tutorials cover",
+   "html": "<ul><li><strong>Carbohydrate metabolism</strong>: glycolysis, ATP yield, glucose transport, insulin, fate of pyruvate, gluconeogenesis, Krebs cycle, pentose phosphate pathway.</li><li><strong>Lipid metabolism</strong>: triglyceride hydrolysis, fatty acid synthesis (Wakil) and β-oxidation (Lynen), odd-chain fatty acids, ketone bodies, cholesterol.</li><li><strong>Structural biochemistry</strong>: amino acids, peptide bond, proteins, enzymes and coenzymes, sugars, lipids, lipoproteins, nucleotides.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Key points to know",
+   "html": "<ul><li>Glycolysis happens in the <strong>cytosol</strong>, works without O₂, and its first step (hexokinase) is irreversible. Full oxidation of one glucose gives about <strong>30 to 32 ATP</strong> in current counts (older counts give 36 to 38).</li><li>Glucose enters cells by <strong>GLUT</strong> (facilitated diffusion) and by <strong>SGLT</strong> (active, with Na⁺). Insulin is a hypoglycaemic protein from <strong>β cells</strong> that stimulates glycogenesis.</li><li>Anaerobically, pyruvate becomes <strong>lactate</strong>, regenerating NAD⁺. Yeasts make ethanol and CO₂. Fermentation yields little ATP.</li><li>Gluconeogenesis substrates: pyruvate, lactate, glycerol, glucogenic amino acids. Not fatty acids.</li><li>The Krebs cycle runs in the <strong>mitochondrial matrix</strong>: 2 CO₂, 3 NADH, 1 FADH₂ and 1 GTP per acetyl-CoA. O₂ is not used directly.</li><li><strong>Pentose phosphate pathway</strong>: makes <strong>NADPH</strong> and <strong>ribose-5-phosphate</strong>. G6PD deficiency causes <strong>favism</strong>.</li><li>Fatty acid synthesis (<strong>Wakil</strong> helix) in the cytosol uses <strong>NADPH, biotin and CoA</strong>. β-oxidation (<strong>Lynen</strong> helix) in mitochondria repeats dehydrogenation, hydration, dehydrogenation, thiolysis. Unsaturated fatty acids need an <strong>isomerase</strong>. Odd-chain fatty acids end in <strong>propionyl-CoA</strong>.</li><li><strong>Ketone bodies</strong>: acetoacetate, β-hydroxybutyrate, acetone, made in <strong>liver mitochondria</strong>. Cholesterol gives bile acids, steroid hormones and vitamin D.</li><li>Lipids give <strong>9 kcal/g</strong>. <strong>HDL</strong> is the good cholesterol.</li><li>Glutamine and asparagine have amide side chains. Proteins contain <strong>L-amino acids</strong>. Glycine has no asymmetric carbon. Purines: <strong>adenine and guanine</strong>.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Glycolysis: cytosol, anaerobic, ~30-32 ATP total.",
+  "PPP: NADPH + ribose-5-P. G6PD: favism.",
+  "FA synthesis: NADPH, biotin. β-oxidation: isomerase for unsaturated.",
+  "Odd-chain FA → propionyl-CoA.",
+  "Ketone bodies in liver mitochondria.",
+  "Lipids 9 kcal/g. HDL good.",
+  "Purines A and G. L-amino acids."
+ ],
+ "mcqs": [
+  {
+   "q": "Glycolysis takes place in the:",
+   "options": [
+    "Cytosol",
+    "Mitochondrial matrix",
+    "Nucleus",
+    "Lysosome"
+   ],
+   "why": "It does not need oxygen.",
+   "tags": [
+    "glycolysis"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem1-mcq-tutorials/01.jpg",
+     "lec": "Biochemistry MCQ tutorials",
+     "n": 1
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Krebs cycle.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Complete oxidation of one glucose yields, in current counts, about:",
+   "options": [
+    "30 to 32 ATP",
+    "2 ATP",
+    "12 ATP",
+    "100 ATP"
+   ],
+   "why": "Older textbooks give 36 to 38.",
+   "tags": [
+    "ATP"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem1-mcq-tutorials/01.jpg",
+     "lec": "Biochemistry MCQ tutorials",
+     "n": 1
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Glycolysis alone.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Glucose can enter cells:",
+   "options": [
+    "Passively by GLUT and actively by SGLT",
+    "Only by active transport",
+    "Only by simple diffusion",
+    "Only with insulin in every tissue"
+   ],
+   "why": "Insulin acts on GLUT4 in muscle and fat.",
+   "tags": [
+    "transport"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem1-mcq-tutorials/01.jpg",
+     "lec": "Biochemistry MCQ tutorials",
+     "n": 1
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "The brain is insulin-independent."
+   ]
+  },
+  {
+   "q": "Insulin:",
+   "options": [
+    "Is made by β cells and stimulates glycogenesis",
+    "Is hyperglycaemic",
+    "Is made by the liver",
+    "Is a steroid"
+   ],
+   "why": "A hypoglycaemic protein hormone.",
+   "tags": [
+    "insulin"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem1-mcq-tutorials/01.jpg",
+     "lec": "Biochemistry MCQ tutorials",
+     "n": 1
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Lactic fermentation is useful because it:",
+   "options": [
+    "Regenerates NAD⁺ for glycolysis",
+    "Produces much ATP",
+    "Makes acetyl-CoA",
+    "Needs oxygen"
+   ],
+   "why": "Yeasts make ethanol and CO₂.",
+   "tags": [
+    "pyruvate"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem1-mcq-tutorials/02.jpg",
+     "lec": "Biochemistry MCQ tutorials",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Little ATP.",
+    "Aerobic route.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which is NOT a substrate of gluconeogenesis?",
+   "options": [
+    "Even-chain fatty acids",
+    "Lactate",
+    "Glycerol",
+    "Alanine"
+   ],
+   "why": "Acetyl-CoA cannot give net glucose.",
+   "tags": [
+    "gluconeogenesis"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem1-mcq-tutorials/02.jpg",
+     "lec": "Biochemistry MCQ tutorials",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Substrate.",
+    "Substrate.",
+    "Substrate."
+   ]
+  },
+  {
+   "q": "Each turn of the Krebs cycle releases:",
+   "options": [
+    "2 CO₂ and 1 FADH₂",
+    "3 CO₂ and 2 FADH₂",
+    "O₂",
+    "Glucose"
+   ],
+   "why": "Also 3 NADH and 1 GTP.",
+   "tags": [
+    "Krebs"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem1-mcq-tutorials/02.jpg",
+     "lec": "Biochemistry MCQ tutorials",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "It uses no O₂ directly.",
+    "No."
+   ]
+  },
+  {
+   "q": "The pentose phosphate pathway produces:",
+   "options": [
+    "NADPH and ribose-5-phosphate",
+    "ATP mainly",
+    "Glucose from amino acids",
+    "Ketone bodies"
+   ],
+   "why": "Its deficiency, G6PD, causes favism.",
+   "tags": [
+    "PPP"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem1-mcq-tutorials/02.jpg",
+     "lec": "Biochemistry MCQ tutorials",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Gluconeogenesis.",
+    "No."
+   ]
+  },
+  {
+   "q": "Hydrolysis of one triglyceride releases:",
+   "options": [
+    "1 glycerol and 3 fatty acids",
+    "3 glycerol and 1 fatty acid",
+    "Only glycerol",
+    "Cholesterol"
+   ],
+   "why": "Phosphatidic acid is common to TG and phospholipid synthesis.",
+   "tags": [
+    "TG"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biochem1-mcq-tutorials/03.jpg",
+     "lec": "Biochemistry MCQ tutorials",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The helix of fatty acid synthesis is the:",
+   "options": [
+    "Wakil helix",
+    "Lynen helix",
+    "Cori cycle",
+    "Urea cycle"
+   ],
+   "why": "Lynen is β-oxidation.",
+   "tags": [
+    "synthesis"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biochem1-mcq-tutorials/03.jpg",
+     "lec": "Biochemistry MCQ tutorials",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Oxidation.",
+    "Glucose.",
+    "Nitrogen."
+   ]
+  },
+  {
+   "q": "The order of reactions in each turn of β-oxidation is:",
+   "options": [
+    "Dehydrogenation, hydration, dehydrogenation",
+    "Hydration, dehydrogenation, hydration",
+    "Hydrogenation, dehydration, dehydration",
+    "Dehydrogenation, dehydrogenation, hydration"
+   ],
+   "why": "Then thiolysis.",
+   "tags": [
+    "β-oxidation"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biochem1-mcq-tutorials/03.jpg",
+     "lec": "Biochemistry MCQ tutorials",
+     "n": 3
+    },
+    {
+     "src": "files/slides/biochem1-mcq-tutorials/04.jpg",
+     "lec": "Biochemistry MCQ tutorials",
+     "n": 4
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "β-oxidation of a monounsaturated fatty acid needs an extra:",
+   "options": [
+    "Isomerase",
+    "Kinase",
+    "Oxidase",
+    "Ligase"
+   ],
+   "why": "Moves the double bond.",
+   "tags": [
+    "unsaturated"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biochem1-mcq-tutorials/03.jpg",
+     "lec": "Biochemistry MCQ tutorials",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "β-oxidation of an odd-chain fatty acid ends in:",
+   "options": [
+    "Propionyl-CoA",
+    "Malonyl-CoA",
+    "Malate",
+    "Fumarate"
+   ],
+   "why": "Then converted to succinyl-CoA.",
+   "tags": [
+    "odd chain"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biochem1-mcq-tutorials/04.jpg",
+     "lec": "Biochemistry MCQ tutorials",
+     "n": 4
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Synthesis.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Fatty acid synthesis uses:",
+   "options": [
+    "NADPH, biotin and CoA",
+    "FADH₂ and NAD⁺",
+    "ATP only",
+    "NADH from the PPP"
+   ],
+   "why": "NADPH comes from the PPP.",
+   "tags": [
+    "coenzymes"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biochem1-mcq-tutorials/04.jpg",
+     "lec": "Biochemistry MCQ tutorials",
+     "n": 4
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Oxidation.",
+    "No.",
+    "The PPP makes NADPH."
+   ]
+  },
+  {
+   "q": "Ketogenesis takes place in:",
+   "options": [
+    "Liver mitochondria",
+    "Brain cytosol",
+    "Muscle",
+    "Red cells"
+   ],
+   "why": "The liver cannot use them.",
+   "tags": [
+    "ketones"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biochem1-mcq-tutorials/04.jpg",
+     "lec": "Biochemistry MCQ tutorials",
+     "n": 4
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Uses them.",
+    "Uses them.",
+    "No mitochondria."
+   ]
+  },
+  {
+   "q": "Cholesterol is a precursor of:",
+   "options": [
+    "Bile acids",
+    "Adrenaline",
+    "Vitamin C",
+    "Ketone bodies"
+   ],
+   "why": "Also steroid hormones and vitamin D.",
+   "tags": [
+    "cholesterol"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biochem1-mcq-tutorials/05.jpg",
+     "lec": "Biochemistry MCQ tutorials",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "From tyrosine.",
+    "No.",
+    "From acetyl-CoA."
+   ]
+  },
+  {
+   "q": "Which amino acid has an amide side chain?",
+   "options": [
+    "Glutamine",
+    "Serine",
+    "Aspartate",
+    "Isoleucine"
+   ],
+   "why": "Asparagine too.",
+   "tags": [
+    "amino acids"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem1-mcq-tutorials/06.jpg",
+     "lec": "Biochemistry MCQ tutorials",
+     "n": 6
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Hydroxyl.",
+    "Acid.",
+    "Aliphatic."
+   ]
+  },
+  {
+   "q": "The number of asymmetric carbons in glycine is:",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "4"
+   ],
+   "why": "Its side chain is H.",
+   "tags": [
+    "amino acids"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem1-mcq-tutorials/07.jpg",
+     "lec": "Biochemistry MCQ tutorials",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Proteins are built from:",
+   "options": [
+    "L-amino acids",
+    "D-amino acids",
+    "Both equally",
+    "Neither"
+   ],
+   "why": "On the tutorial sheet.",
+   "tags": [
+    "amino acids"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem1-mcq-tutorials/07.jpg",
+     "lec": "Biochemistry MCQ tutorials",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The peptide bond is formed by:",
+   "options": [
+    "Condensation between a carboxyl and an amine, releasing water",
+    "Hydrolysis",
+    "Two peptides joining",
+    "Disulfide bridging"
+   ],
+   "why": "An amide function.",
+   "tags": [
+    "peptide"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem1-mcq-tutorials/07.jpg",
+     "lec": "Biochemistry MCQ tutorials",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Breaks it.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Oxidation of 1 g of lipid releases about:",
+   "options": [
+    "9 kcal",
+    "4 kcal",
+    "1 kcal",
+    "100 kcal"
+   ],
+   "why": "Sugars and proteins about 4.",
+   "tags": [
+    "lipids"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem1-mcq-tutorials/09.jpg",
+     "lec": "Biochemistry MCQ tutorials",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Sugars, proteins.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The good cholesterol is carried by:",
+   "options": [
+    "HDL",
+    "LDL",
+    "VLDL",
+    "Chylomicrons"
+   ],
+   "why": "Reverse transport to the liver.",
+   "tags": [
+    "lipoproteins"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem1-mcq-tutorials/09.jpg",
+     "lec": "Biochemistry MCQ tutorials",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Bad.",
+    "No.",
+    "Dietary fat."
+   ]
+  },
+  {
+   "q": "The purine bases are:",
+   "options": [
+    "Adenine and guanine",
+    "Cytosine and thymine",
+    "Uracil and cytosine",
+    "Thymine and uracil"
+   ],
+   "why": "The others are pyrimidines.",
+   "tags": [
+    "nucleotides"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem1-mcq-tutorials/11.jpg",
+     "lec": "Biochemistry MCQ tutorials",
+     "n": 11
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Pyrimidines.",
+    "Pyrimidines.",
+    "Pyrimidines."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Glycolysis site?",
+   "back": "Cytosol, anaerobic."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "PPP products?",
+   "back": "NADPH and ribose-5-P."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Wakil vs Lynen?",
+   "back": "Synthesis vs β-oxidation."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "β-oxidation steps?",
+   "back": "Dehydrogenation, hydration, dehydrogenation, thiolysis."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Odd-chain FA end?",
+   "back": "Propionyl-CoA."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Ketogenesis?",
+   "back": "Liver mitochondria."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Lipid energy?",
+   "back": "9 kcal/g."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Purines?",
+   "back": "Adenine and guanine."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 23,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};

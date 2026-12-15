@@ -7796,3 +7796,665 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
  ],
  "verified": "26 Sep 2026"
 };
+SINA.lectures["viro1-coronaviridae"] = {
+ "id": "viro1-coronaviridae",
+ "subject": "viro1",
+ "group": "Respiratory viruses",
+ "title": "Coronaviridae: human coronaviruses, SARS, MERS and COVID-19",
+ "sourceFile": "Coronaviridae (Virology, Pr. Sayeh Ezzikouri, 2025-26)",
+ "sourceUrl": "https://drive.google.com/file/d/1q-ICDTZftPd_st25JkJPPeBkxvZaI2ag/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "The virus",
+   "html": "<ul><li>Order <strong>Nidovirales</strong>. Four genera: <strong>alpha, beta, gamma, delta</strong> coronavirus.</li><li>Named for the <strong>crown</strong> look in electron microscopy. <strong>Spherical, enveloped</strong>, 60 to 220 nm.</li><li>Genome: <strong>single-stranded positive-sense RNA</strong>, <strong>27 to 32 kb</strong>, 6 to 11 ORFs. The <strong>spike</strong> glycoprotein decides host specificity.</li><li>Human coronaviruses come from animals (bats, rodents, then intermediate hosts).</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Seven human coronaviruses",
+   "html": "<ul><li>Discovery: <strong>229E (1966)</strong>, <strong>OC43 (1967)</strong>, <strong>SARS-CoV (2002-2003, China)</strong>, <strong>NL63 (2004, Netherlands)</strong>, <strong>HKU1 (2005, Hong Kong)</strong>, <strong>MERS-CoV (2012, Saudi Arabia)</strong>, <strong>SARS-CoV-2 (2019, China)</strong>.</li><li><strong>α-CoV</strong>: 229E, NL63. <strong>β-CoV</strong>: OC43, HKU1, SARS-CoV, MERS-CoV, SARS-CoV-2.</li><li><strong>Four common HCoVs</strong> (229E, NL63, OC43, HKU1): upper respiratory tract, <strong>15 to 30% of colds</strong>, worse in infants, the elderly and immunocompromised. Seasonal.</li><li>Receptors: <strong>229E: aminopeptidase N</strong>. <strong>NL63: ACE2</strong>. <strong>OC43 and HKU1: 9-O-acetylated sialic acid</strong>.</li><li>Diagnosis: <strong>multiplex real-time RT-PCR</strong>. Treatment supportive, no specific antiviral. <strong>No vaccine</strong>. Prevention by hand hygiene and avoiding close contact.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "SARS-CoV and MERS-CoV",
+   "html": "<ul><li><strong>SARS</strong>: first serious communicable disease of the 21st century. Started in <strong>Guangdong, November 2002</strong>, spread in 2003: <strong>8,096 cases, 774 deaths</strong> in 27 countries. Nosocomial spread.</li><li>Reservoir: an <strong>insectivorous bat</strong>. Intermediate host: the <strong>masked palm civet</strong>. Human and civet strains differ by four amino acids in the spike's ACE2-binding domain, changing affinity over 1,000-fold.</li><li>Atypical pneumonia with diffuse alveolar damage, may progress to <strong>ARDS</strong>. Incubation 2 to 14 days, average 5. High fever, dry cough, dyspnoea, myalgia, diarrhoea. Case fatality about <strong>15%</strong>, over 50% after 65.</li><li>Spread by <strong>droplets</strong> and contaminated objects. Diagnosis: RT-PCR on nasopharyngeal aspirate, EIA with Western blot. Contained by isolation and quarantine. Supportive care, <strong>no vaccine</strong>. SARS-CoV is now extinct.</li><li><strong>MERS-CoV</strong>: zoonosis linked to the <strong>dromedary</strong>, almost restricted to the Arabian Peninsula. RT-PCR on throat swab, ELISA. Supportive care, no vaccine.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "SARS-CoV-2 and COVID-19",
+   "html": "<ul><li>Pandemic viral zoonosis starting in <strong>Wuhan, December 2019</strong>.</li><li>Incubation <strong>2 to 14 days</strong>, most around <strong>4 to 5 days</strong>. Average recovery about 25 days. Reinfection possible.</li><li>Main complication: <strong>ARDS</strong>. Severe forms evolve over 2 to 4 weeks. <strong>Rare and mild in children</strong>. Long COVID raises 6-month mortality.</li><li>Mutates at every replication: many variants. Enveloped and not stable outside, highly contagious (<strong>R0 about 3.3</strong>), not very immunising.</li><li>Diagnosis: direct by <strong>RT-PCR</strong> or antigen tests, indirect by IgM and IgG. Chest CT is the most sensitive imaging test.</li><li>Treatment: supportive care plus antivirals: <strong>nirmatrelvir-ritonavir (Paxlovid)</strong>, <strong>remdesivir</strong>, molnupiravir, sotrovimab.</li><li>Vaccines: <strong>adenovirus</strong> (AstraZeneca, Sputnik V, Janssen, 2 to 8 °C), <strong>mRNA</strong> (Pfizer, Moderna, −70 °C), <strong>inactivated</strong> (Sinopharm, Sinovac, Covaxin). First-generation vaccines were less effective against Delta and Omicron.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Enveloped, +ssRNA, 27-32 kb, spike.",
+  "7 HCoVs: α 229E, NL63. β OC43, HKU1, SARS, MERS, SARS-2.",
+  "Common HCoVs: 15-30% of colds.",
+  "229E APN, NL63 ACE2, OC43/HKU1 sialic acid.",
+  "SARS 2002-03: 8,096 cases, 774 deaths. Bat, civet.",
+  "MERS: dromedary, Arabian Peninsula.",
+  "COVID-19: incubation 4-5 days, ARDS, R0 ≈ 3.3."
+ ],
+ "mcqs": [
+  {
+   "q": "The coronavirus genome is:",
+   "options": [
+    "Single-stranded positive-sense RNA",
+    "Double-stranded DNA",
+    "Segmented negative-sense RNA",
+    "Single-stranded DNA"
+   ],
+   "why": "27 to 32 kb.",
+   "tags": [
+    "structure"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/viro1-coronaviridae/08.jpg",
+     "lec": "Coronaviridae",
+     "n": 8
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Influenza.",
+    "No."
+   ]
+  },
+  {
+   "q": "Coronaviruses are:",
+   "options": [
+    "Enveloped spherical viruses",
+    "Naked icosahedral viruses",
+    "Bacteria",
+    "Prions"
+   ],
+   "why": "60 to 220 nm with a crown of spikes.",
+   "tags": [
+    "structure"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/viro1-coronaviridae/05.jpg",
+     "lec": "Coronaviridae",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The main determinant of coronavirus host specificity is the:",
+   "options": [
+    "Spike glycoprotein",
+    "Nucleocapsid protein",
+    "RNA polymerase",
+    "Envelope lipid"
+   ],
+   "why": "It binds the cell receptor.",
+   "tags": [
+    "spike"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/viro1-coronaviridae/22.jpg",
+     "lec": "Coronaviridae",
+     "n": 22
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "How many coronaviruses are known to infect humans?",
+   "options": [
+    "7",
+    "4",
+    "2",
+    "12"
+   ],
+   "why": "4 common and 3 emerging.",
+   "tags": [
+    "HCoVs"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/viro1-coronaviridae/07.jpg",
+     "lec": "Coronaviridae",
+     "n": 7
+    },
+    {
+     "src": "files/slides/viro1-coronaviridae/52.jpg",
+     "lec": "Coronaviridae",
+     "n": 52
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Common ones only.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which human coronavirus is an alphacoronavirus?",
+   "options": [
+    "HCoV-NL63",
+    "SARS-CoV-2",
+    "MERS-CoV",
+    "HCoV-OC43"
+   ],
+   "why": "229E and NL63 are α.",
+   "tags": [
+    "HCoVs"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/viro1-coronaviridae/07.jpg",
+     "lec": "Coronaviridae",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "β.",
+    "β.",
+    "β."
+   ]
+  },
+  {
+   "q": "The four common HCoVs cause about what share of colds?",
+   "options": [
+    "15 to 30%",
+    "1%",
+    "50 to 70%",
+    "90%"
+   ],
+   "why": "Mild in immunocompetent people.",
+   "tags": [
+    "common"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/viro1-coronaviridae/10.jpg",
+     "lec": "Coronaviridae",
+     "n": 10
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Too low.",
+    "Too high.",
+    "Too high."
+   ]
+  },
+  {
+   "q": "The receptor of HCoV-229E is:",
+   "options": [
+    "Aminopeptidase N",
+    "ACE2",
+    "Sialic acid",
+    "CD4"
+   ],
+   "why": "NL63 uses ACE2.",
+   "tags": [
+    "receptors"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/viro1-coronaviridae/12.jpg",
+     "lec": "Coronaviridae",
+     "n": 12
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "NL63, SARS.",
+    "OC43, HKU1.",
+    "HIV."
+   ]
+  },
+  {
+   "q": "There is no vaccine against the four common HCoVs because:",
+   "options": [
+    "The illnesses they cause are mild",
+    "They do not infect humans",
+    "They have no proteins",
+    "They are bacteria"
+   ],
+   "why": "Hand hygiene reduces risk.",
+   "tags": [
+    "prevention"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/viro1-coronaviridae/16.jpg",
+     "lec": "Coronaviridae",
+     "n": 16
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The intermediate host that passed SARS-CoV to humans was the:",
+   "options": [
+    "Masked palm civet",
+    "Dromedary",
+    "Pangolin only",
+    "Pig"
+   ],
+   "why": "The reservoir is a bat.",
+   "tags": [
+    "SARS"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/viro1-coronaviridae/21.jpg",
+     "lec": "Coronaviridae",
+     "n": 21
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "MERS.",
+    "Not on the slide.",
+    "No."
+   ]
+  },
+  {
+   "q": "The 2003 SARS epidemic caused about:",
+   "options": [
+    "8,096 cases and 774 deaths",
+    "1 million deaths",
+    "100 cases",
+    "No deaths"
+   ],
+   "why": "In 27 countries.",
+   "tags": [
+    "SARS"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/viro1-coronaviridae/20.jpg",
+     "lec": "Coronaviridae",
+     "n": 20
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The SARS epidemic was contained mainly by:",
+   "options": [
+    "Isolation and quarantine",
+    "A vaccine",
+    "Specific antivirals",
+    "Antibiotics"
+   ],
+   "why": "No vaccine existed.",
+   "tags": [
+    "SARS"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/viro1-coronaviridae/20.jpg",
+     "lec": "Coronaviridae",
+     "n": 20
+    },
+    {
+     "src": "files/slides/viro1-coronaviridae/28.jpg",
+     "lec": "Coronaviridae",
+     "n": 28
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "None.",
+    "Supportive care only.",
+    "Not for viruses."
+   ]
+  },
+  {
+   "q": "MERS-CoV is linked to which animal host?",
+   "options": [
+    "Dromedary",
+    "Civet",
+    "Mosquito",
+    "Chicken"
+   ],
+   "why": "Mostly Arabian Peninsula.",
+   "tags": [
+    "MERS"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/viro1-coronaviridae/31.jpg",
+     "lec": "Coronaviridae",
+     "n": 31
+    },
+    {
+     "src": "files/slides/viro1-coronaviridae/52.jpg",
+     "lec": "Coronaviridae",
+     "n": 52
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "SARS.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Most COVID-19 cases appear how long after exposure?",
+   "options": [
+    "About 4 to 5 days",
+    "1 day",
+    "3 weeks",
+    "2 months"
+   ],
+   "why": "Range 2 to 14 days.",
+   "tags": [
+    "COVID"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/viro1-coronaviridae/36.jpg",
+     "lec": "Coronaviridae",
+     "n": 36
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The main complication of COVID-19 is:",
+   "options": [
+    "Acute respiratory distress syndrome",
+    "Hepatitis",
+    "Meningitis",
+    "Haemorrhagic fever"
+   ],
+   "why": "Severe forms evolve over 2 to 4 weeks.",
+   "tags": [
+    "COVID"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/viro1-coronaviridae/38.jpg",
+     "lec": "Coronaviridae",
+     "n": 38
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "SARS-CoV-2 basic reproduction number R0 is about:",
+   "options": [
+    "3.3",
+    "0.5",
+    "15",
+    "1"
+   ],
+   "why": "Highly contagious.",
+   "tags": [
+    "COVID"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/viro1-coronaviridae/49.jpg",
+     "lec": "Coronaviridae",
+     "n": 49
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Measles range.",
+    "No."
+   ]
+  },
+  {
+   "q": "Direct diagnosis of SARS-CoV-2 is by:",
+   "options": [
+    "RT-PCR of the viral genome",
+    "IgG serology",
+    "Chest X-ray only",
+    "Blood culture"
+   ],
+   "why": "Serology is indirect.",
+   "tags": [
+    "diagnosis"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/viro1-coronaviridae/46.jpg",
+     "lec": "Coronaviridae",
+     "n": 46
+    },
+    {
+     "src": "files/slides/viro1-coronaviridae/47.jpg",
+     "lec": "Coronaviridae",
+     "n": 47
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Indirect.",
+    "Imaging.",
+    "Bacteria."
+   ]
+  },
+  {
+   "q": "Which is an antiviral used in COVID-19?",
+   "options": [
+    "Nirmatrelvir with ritonavir",
+    "Amoxicillin",
+    "Oseltamivir",
+    "Acyclovir"
+   ],
+   "why": "Also remdesivir, molnupiravir.",
+   "tags": [
+    "treatment"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/viro1-coronaviridae/50.jpg",
+     "lec": "Coronaviridae",
+     "n": 50
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Antibiotic.",
+    "Influenza.",
+    "Herpes."
+   ]
+  },
+  {
+   "q": "mRNA COVID-19 vaccines needed storage at about:",
+   "options": [
+    "−70 °C",
+    "2 to 8 °C",
+    "Room temperature",
+    "−4 °C"
+   ],
+   "why": "Adenovirus vaccines at 2 to 8 °C.",
+   "tags": [
+    "vaccines"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/viro1-coronaviridae/51.jpg",
+     "lec": "Coronaviridae",
+     "n": 51
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Adenovirus vaccines.",
+    "No.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Coronavirus genome?",
+   "back": "+ssRNA, 27-32 kb, enveloped."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "7 HCoVs?",
+   "back": "229E, NL63 (α); OC43, HKU1, SARS, MERS, SARS-2 (β)."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Common HCoV receptors?",
+   "back": "229E APN, NL63 ACE2, OC43/HKU1 sialic acid."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "SARS 2003?",
+   "back": "8,096 cases, 774 deaths. Bat reservoir, civet intermediate."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "MERS host?",
+   "back": "Dromedary."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "COVID-19 incubation?",
+   "back": "2-14 days, mostly 4-5."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "SARS-CoV-2 R0?",
+   "back": "About 3.3."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "COVID antivirals?",
+   "back": "Paxlovid, remdesivir, molnupiravir, sotrovimab."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 18,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};

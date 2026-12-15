@@ -2410,3 +2410,7 @@ body.fc-full #app, body.fc-full #app > *, body.fc-full .fc-panel { transform: no
 .ig-list { list-style: none; padding: 0; margin: 1rem 0; }
 .ig-list li { border-top: 1px solid var(--line-strong); padding: .8rem 0; }
 .ig-q { margin: 0 0 .2rem; font-weight: 600; }
+/* explanation under the answer: centred like the answer above it */
+.fcard.anki .ak-x { text-align: center; }
+.fcard.anki .ak-x ul { list-style: none; padding: 0; }
+.fcard.anki .ak-x li { margin: .35rem 0; }

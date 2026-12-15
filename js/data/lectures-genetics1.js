@@ -1295,7 +1295,14 @@ SINA.lectures["genetics1-intro"] = {
     "diagram-label",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-intro/20.jpg",
+     "lec": "Introduction to molecular genetics: nucleic acids",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Which molecule of the central dogma is at the arrow?",
@@ -1325,7 +1332,14 @@ SINA.lectures["genetics1-intro"] = {
     "diagram-label",
     "diagram-label"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-intro/13.jpg",
+     "lec": "Introduction to molecular genetics: nucleic acids",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Identify the molecule marked by the arrow.",
@@ -1355,7 +1369,14 @@ SINA.lectures["genetics1-intro"] = {
     null,
     "diagram-label"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-intro/13.jpg",
+     "lec": "Introduction to molecular genetics: nucleic acids",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Which label belongs in the arrowed box?",
@@ -3344,7 +3365,14 @@ SINA.lectures["genetics1-genome"] = {
     "diagram-label",
     "diagram-label"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-genome/30.jpg",
+     "lec": "The human genome: DNA structure and organisation",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "What does the arrowed box stand for?",
@@ -3374,7 +3402,14 @@ SINA.lectures["genetics1-genome"] = {
     "diagram-label",
     "diagram-label"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-genome/31.jpg",
+     "lec": "The human genome: DNA structure and organisation",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "Which stage of chromatin folding is the arrow pointing to?",
@@ -3464,7 +3499,14 @@ SINA.lectures["genetics1-genome"] = {
     null,
     "diagram-label"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-genome/34.jpg",
+     "lec": "The human genome: DNA structure and organisation",
+     "n": 34
+    }
+   ]
   },
   {
    "q": "In a paternity test, one STR locus gives the child 5 and 7 repeats, the mother 5 and 9 repeats, and the alleged father 6 and 8 repeats. What does this locus show?",
@@ -5121,7 +5163,14 @@ SINA.lectures["genetics1-replication"] = {
     "diagram-label",
     "diagram-label"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-replication/14.jpg",
+     "lec": "DNA replication",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Name the factor at the arrow.",
@@ -5181,7 +5230,14 @@ SINA.lectures["genetics1-replication"] = {
     null,
     "diagram-label"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-replication/13.jpg",
+     "lec": "DNA replication",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Which part of the replication fork is the arrow pointing to?",
@@ -5241,7 +5297,14 @@ SINA.lectures["genetics1-replication"] = {
     "diagram-label",
     "diagram-label"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-replication/20.jpg",
+     "lec": "DNA replication",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Which label belongs in the arrowed box?",
@@ -5301,7 +5364,14 @@ SINA.lectures["genetics1-replication"] = {
     null,
     "diagram-label"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-replication/17.jpg",
+     "lec": "DNA replication",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "Which step of lagging-strand maturation is at the arrow?",
@@ -7507,7 +7577,14 @@ SINA.lectures["genetics1-transcription"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/genetics1-transcription/26.jpg",
+     "lec": "DNA transcription",
+     "n": 26
+    }
+   ]
   }
  ],
  "cards": [
@@ -8639,7 +8716,14 @@ SINA.lectures["genetics1-rna-processing"] = {
     null,
     "diagram-label"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-rna-processing/06.jpg",
+     "lec": "Post-transcriptional RNA processing",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Name the processing step at the arrow.",
@@ -8729,7 +8813,14 @@ SINA.lectures["genetics1-rna-processing"] = {
     "diagram-label",
     "diagram-label"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-rna-processing/09.jpg",
+     "lec": "Post-transcriptional RNA processing",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Identify the step marked by the arrow.",
@@ -8759,7 +8850,14 @@ SINA.lectures["genetics1-rna-processing"] = {
     "diagram-label",
     "diagram-label"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-rna-processing/19.jpg",
+     "lec": "Post-transcriptional RNA processing",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Which label belongs in the arrowed box?",
@@ -8905,7 +9003,14 @@ SINA.lectures["genetics1-rna-processing"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/genetics1-rna-processing/12.jpg",
+     "lec": "Post-transcriptional RNA processing",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Tumour cells from a 60-year-old man resist apoptosis. Their BCL2L1 gene carries no mutation, but its pre-mRNA is spliced differently from that of his normal cells. Which change best explains the tumour cells' survival?",
@@ -10552,7 +10657,14 @@ SINA.lectures["genetics1-translation"] = {
     "diagram-element",
     "diagram-element"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-translation/23.jpg",
+     "lec": "Gene expression: translation",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "The arrow marks which step of the elongation cycle?",
@@ -10582,7 +10694,14 @@ SINA.lectures["genetics1-translation"] = {
     "diagram-element",
     "diagram-element"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-translation/23.jpg",
+     "lec": "Gene expression: translation",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "What does the arrow point to in this diagram?",
@@ -10612,7 +10731,14 @@ SINA.lectures["genetics1-translation"] = {
     "diagram-element",
     "diagram-element"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-translation/23.jpg",
+     "lec": "Gene expression: translation",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "Which event of translation is shown at the arrow?",
@@ -10642,7 +10768,14 @@ SINA.lectures["genetics1-translation"] = {
     null,
     "diagram-element"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-translation/24.jpg",
+     "lec": "Gene expression: translation",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "A child makes a secreted protein whose signal peptide carries a mutation that stops it from being recognised; the rest of the protein is normal. Where does most of the protein end up?",
@@ -10696,7 +10829,14 @@ SINA.lectures["genetics1-translation"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/genetics1-translation/28.jpg",
+     "lec": "Gene expression: translation",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "In an experiment, a mutant aminoacyl-tRNA synthetase attaches alanine to a tRNA whose anticodon pairs with cysteine codons. When this charged tRNA reaches the ribosome, what happens at the cysteine codons?",
@@ -11858,7 +11998,14 @@ SINA.lectures["genetics1-mutation"] = {
     "dn-hypermorph",
     "dn-conditional"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-mutation/24.jpg",
+     "lec": "Gene mutations",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "Regarding the functional classes of mutations:",
@@ -11968,7 +12115,14 @@ SINA.lectures["genetics1-mutation"] = {
     "splice-sites-swapped",
     "splice-donor"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-mutation/36.jpg",
+     "lec": "Gene mutations",
+     "n": 36
+    }
+   ]
   },
   {
    "q": "A mutation in the 3' UTR of a gene most likely causes:",
@@ -12498,7 +12652,14 @@ SINA.lectures["genetics1-mutation"] = {
     "diagram-box",
     "diagram-box"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-mutation/29.jpg",
+     "lec": "Gene mutations",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "The arrow marks which type of mutation?",
@@ -12528,7 +12689,14 @@ SINA.lectures["genetics1-mutation"] = {
     null,
     "diagram-box"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-mutation/24.jpg",
+     "lec": "Gene mutations",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "A child with Tay-Sachs disease carries an insertion of 4 nucleotides in an exon of his HEXA gene. What does this do to the protein the gene encodes?",
@@ -13684,7 +13852,14 @@ SINA.lectures["genetics1-chromosomal"] = {
     null,
     "balanced-not-inherited"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-chromosomal/32.jpg",
+     "lec": "Chromosomal anomalies: detection and characterisation",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "A terminal deletion results from:",
@@ -14330,7 +14505,14 @@ SINA.lectures["genetics1-chromosomal"] = {
     null,
     "diagram-box"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-chromosomal/36.jpg",
+     "lec": "Chromosomal anomalies: detection and characterisation",
+     "n": 36
+    }
+   ]
   },
   {
    "q": "Name the method the arrow points to.",
@@ -14390,7 +14572,14 @@ SINA.lectures["genetics1-chromosomal"] = {
     "diagram-box",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-chromosomal/38.jpg",
+     "lec": "Chromosomal anomalies: detection and characterisation",
+     "n": 38
+    }
+   ]
   },
   {
    "q": "The arrow marks which detection method?",
@@ -14420,7 +14609,14 @@ SINA.lectures["genetics1-chromosomal"] = {
     null,
     "diagram-box"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-chromosomal/39.jpg",
+     "lec": "Chromosomal anomalies: detection and characterisation",
+     "n": 39
+    }
+   ]
   },
   {
    "q": "What does the arrow point to in this diagram?",
@@ -15050,7 +15246,14 @@ SINA.lectures["genetics1-heredity"] = {
     "morocco-xl",
     "morocco-mito"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/05.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Correct definitions in genetics:",
@@ -15124,7 +15327,14 @@ SINA.lectures["genetics1-heredity"] = {
     "codominance-vs-incomplete",
     "dominant-homozygote-only"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/10.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "A congenital disease:",
@@ -15161,7 +15371,14 @@ SINA.lectures["genetics1-heredity"] = {
     null,
     "congenital-genetic"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/11.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Two heterozygous parents, Aa x Aa, are both affected by the same autosomal dominant disease. Assuming homozygotes are viable, what is the probability that a child is affected?",
@@ -15219,7 +15436,14 @@ SINA.lectures["genetics1-heredity"] = {
     "penetrance-squared",
     "penetrance-inverted"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/19.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "A man heterozygous for a retinoblastoma allele with 90% penetrance has a child with an unaffected non-carrier woman. What is the risk that the child develops retinoblastoma?",
@@ -15277,7 +15501,14 @@ SINA.lectures["genetics1-heredity"] = {
     "consanguinity-ad",
     "upd-ad"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/18.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "De novo mutations:",
@@ -15314,7 +15545,14 @@ SINA.lectures["genetics1-heredity"] = {
     null,
     "de-novo-maternal"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/18.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "In one family, the same mutation causes severe disease in one member and only mild signs in another. This is:",
@@ -15343,7 +15581,14 @@ SINA.lectures["genetics1-heredity"] = {
     "expressivity-vs-mosaicism",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/20.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "In cleidocranial dysostosis, one mutation causes dental anomalies, delayed closure of the fontanel and hypoplastic clavicles. This illustrates:",
@@ -15372,7 +15617,14 @@ SINA.lectures["genetics1-heredity"] = {
     null,
     "pleiotropy-vs-mosaicism"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/20.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Autosomal dominant diseases include:",
@@ -15644,7 +15896,14 @@ SINA.lectures["genetics1-heredity"] = {
     "xlr-father-son",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/28.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "A healthy man and a woman who carries haemophilia A plan a child. What is the probability that their child is an affected boy?",
@@ -15731,7 +15990,14 @@ SINA.lectures["genetics1-heredity"] = {
     "haemophilia-frequency",
     "haemophilia-factor"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/30.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "A woman heterozygous for an X-linked dominant disease has children with an unaffected man. Expected outcome:",
@@ -15789,7 +16055,14 @@ SINA.lectures["genetics1-heredity"] = {
     "xld-vs-xlr-lesch",
     "xld-vs-xlr-dmd"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/34.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 34
+    }
+   ]
   },
   {
    "q": "Holandric inheritance:",
@@ -15863,7 +16136,14 @@ SINA.lectures["genetics1-heredity"] = {
     "mito-males-only",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/38.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 38
+    }
+   ]
   },
   {
    "q": "A man with a mitochondrial disease and an unaffected woman have four children. How many are expected to inherit his mitochondrial mutation?",
@@ -15966,7 +16246,14 @@ SINA.lectures["genetics1-heredity"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/42.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 42
+    }
+   ]
   },
   {
    "q": "Prader-Willi syndrome can result from:",
@@ -16209,7 +16496,14 @@ SINA.lectures["genetics1-heredity"] = {
     "diagram-box",
     "diagram-box"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/28.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "The arrow marks which inheritance pattern?",

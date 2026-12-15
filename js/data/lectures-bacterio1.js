@@ -483,7 +483,14 @@ SINA.lectures["bacterio1-structure"] = {
     "Gram-positive result"
    ],
    "answer": 0,
-   "why": "The arrow points to: Gram-positive wall. Thick peptidoglycan with teichoic and lipoteichoic acids and no outer membrane."
+   "why": "The arrow points to: Gram-positive wall. Thick peptidoglycan with teichoic and lipoteichoic acids and no outer membrane.",
+   "slides": [
+    {
+     "src": "files/slides/bacterio1-structure/21.jpg",
+     "lec": "Bacterial structure, nutrition and metabolism",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -495,7 +502,14 @@ SINA.lectures["bacterio1-structure"] = {
     "Gram-negative wall"
    ],
    "answer": 3,
-   "why": "The arrow points to: Gram-negative wall. Thin peptidoglycan in a periplasmic space, covered by an outer membrane with lipopolysaccharide (endotoxin) and porins."
+   "why": "The arrow points to: Gram-negative wall. Thin peptidoglycan in a periplasmic space, covered by an outer membrane with lipopolysaccharide (endotoxin) and porins.",
+   "slides": [
+    {
+     "src": "files/slides/bacterio1-structure/21.jpg",
+     "lec": "Bacterial structure, nutrition and metabolism",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -1710,7 +1724,14 @@ SINA.lectures["bacterio1-host"] = {
     "Toxins"
    ],
    "answer": 1,
-   "why": "The arrow points to: Adhesins. Surface structures that attach bacteria to host cells, such as type 1 pili of E. coli on bladder epithelium or protein F of streptococci binding fibronectin."
+   "why": "The arrow points to: Adhesins. Surface structures that attach bacteria to host cells, such as type 1 pili of E. coli on bladder epithelium or protein F of streptococci binding fibronectin.",
+   "slides": [
+    {
+     "src": "files/slides/bacterio1-host/20.jpg",
+     "lec": "Host-pathogen interactions",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2384,7 +2405,14 @@ SINA.lectures["bacterio1-antibiotics"] = {
     "50S ribosomal subunit"
    ],
    "answer": 2,
-   "why": "The arrow points to: 30S ribosomal subunit. Aminoglycosides (bactericidal, cause misreading) and tetracyclines (bacteriostatic) bind the small subunit."
+   "why": "The arrow points to: 30S ribosomal subunit. Aminoglycosides (bactericidal, cause misreading) and tetracyclines (bacteriostatic) bind the small subunit.",
+   "slides": [
+    {
+     "src": "files/slides/bacterio1-antibiotics/51.jpg",
+     "lec": "Antibiotics",
+     "n": 51
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2408,7 +2436,14 @@ SINA.lectures["bacterio1-antibiotics"] = {
     "Cell membrane"
    ],
    "answer": 3,
-   "why": "The arrow points to: Cell membrane. Polymyxins (colistin) disrupt the Gram-negative membranes; daptomycin acts on Gram-positive membranes."
+   "why": "The arrow points to: Cell membrane. Polymyxins (colistin) disrupt the Gram-negative membranes; daptomycin acts on Gram-positive membranes.",
+   "slides": [
+    {
+     "src": "files/slides/bacterio1-antibiotics/51.jpg",
+     "lec": "Antibiotics",
+     "n": 51
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -3727,7 +3762,14 @@ SINA.lectures["bacterio1-pneumoniae"] = {
     "Nasopharyngeal carriage"
    ],
    "answer": 0,
-   "why": "The arrow points to: Virulence factors. The polysaccharide capsule blocks C3b binding (antiphagocytic, >90 serotypes); pneumolysin lyses cells; autolysin releases it; IgA protease, neuraminidase and surface proteins aid colonisation."
+   "why": "The arrow points to: Virulence factors. The polysaccharide capsule blocks C3b binding (antiphagocytic, >90 serotypes); pneumolysin lyses cells; autolysin releases it; IgA protease, neuraminidase and surface proteins aid colonisation.",
+   "slides": [
+    {
+     "src": "files/slides/bacterio1-pneumoniae/08.jpg",
+     "lec": "Streptococcus pneumoniae",
+     "n": 8
+    }
+   ]
   }
  ],
  "cards": [
@@ -4335,7 +4377,14 @@ SINA.lectures["bacterio1-haemophilus"] = {
     "V factor"
    ],
    "answer": 1,
-   "why": "The arrow points to: Chocolate agar. Blood agar heated to lyse red cells, releasing X and V factors and inactivating the NADases: the standard medium for Haemophilus, incubated in 5-10% CO₂."
+   "why": "The arrow points to: Chocolate agar. Blood agar heated to lyse red cells, releasing X and V factors and inactivating the NADases: the standard medium for Haemophilus, incubated in 5-10% CO₂.",
+   "slides": [
+    {
+     "src": "files/slides/bacterio1-haemophilus/08.jpg",
+     "lec": "Haemophilus influenzae type b",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -4359,7 +4408,14 @@ SINA.lectures["bacterio1-haemophilus"] = {
     "V factor"
    ],
    "answer": 2,
-   "why": "The arrow points to: Plain blood agar. Intact red cells keep V factor locked in and NADases destroy free NAD, so H. influenzae fails to grow; MacConkey lacks both factors."
+   "why": "The arrow points to: Plain blood agar. Intact red cells keep V factor locked in and NADases destroy free NAD, so H. influenzae fails to grow; MacConkey lacks both factors.",
+   "slides": [
+    {
+     "src": "files/slides/bacterio1-haemophilus/08.jpg",
+     "lec": "Haemophilus influenzae type b",
+     "n": 8
+    }
+   ]
   }
  ],
  "cards": [
@@ -5391,7 +5447,14 @@ SINA.lectures["bacterio1-chlamydia"] = {
     "Soil"
    ],
    "answer": 1,
-   "why": "C. psittaci is avian."
+   "why": "C. psittaci is avian.",
+   "slides": [
+    {
+     "src": "files/slides/bacterio1-chlamydia/05.jpg",
+     "lec": "Chlamydia pneumoniae",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "The preferred specimen for C. pneumoniae PCR is a:",
@@ -5570,7 +5633,14 @@ SINA.lectures["bacterio1-chlamydia"] = {
     "Elementary body"
    ],
    "answer": 3,
-   "why": "The arrow points to: Elementary body. The small, metabolically inactive, infectious form that survives outside cells and attaches to host cells."
+   "why": "The arrow points to: Elementary body. The small, metabolically inactive, infectious form that survives outside cells and attaches to host cells.",
+   "slides": [
+    {
+     "src": "files/slides/bacterio1-chlamydia/05.jpg",
+     "lec": "Chlamydia pneumoniae",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6182,7 +6252,14 @@ SINA.lectures["bacterio1-bordetella"] = {
     "Paroxysmal stage"
    ],
    "answer": 2,
-   "why": "The arrow points to: Catarrhal stage. One to two weeks of coryza, low fever and a mild worsening cough; bacteria are most abundant and transmission is highest."
+   "why": "The arrow points to: Catarrhal stage. One to two weeks of coryza, low fever and a mild worsening cough; bacteria are most abundant and transmission is highest.",
+   "slides": [
+    {
+     "src": "files/slides/bacterio1-bordetella/11.jpg",
+     "lec": "Bordetella pertussis",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6194,7 +6271,14 @@ SINA.lectures["bacterio1-bordetella"] = {
     "Paroxysmal stage"
    ],
    "answer": 3,
-   "why": "The arrow points to: Paroxysmal stage. Two to six weeks or more of rapid repeated coughs ending in an inspiratory whoop, post-tussive vomiting, exhaustion and, in infants, apnoea; worse at night."
+   "why": "The arrow points to: Paroxysmal stage. Two to six weeks or more of rapid repeated coughs ending in an inspiratory whoop, post-tussive vomiting, exhaustion and, in infants, apnoea; worse at night.",
+   "slides": [
+    {
+     "src": "files/slides/bacterio1-bordetella/11.jpg",
+     "lec": "Bordetella pertussis",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6206,7 +6290,14 @@ SINA.lectures["bacterio1-bordetella"] = {
     "Convalescent stage"
    ],
    "answer": 3,
-   "why": "The arrow points to: Convalescent stage. Gradual recovery over weeks to months as the cough becomes less frequent and milder."
+   "why": "The arrow points to: Convalescent stage. Gradual recovery over weeks to months as the cough becomes less frequent and milder.",
+   "slides": [
+    {
+     "src": "files/slides/bacterio1-bordetella/11.jpg",
+     "lec": "Bordetella pertussis",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6218,7 +6309,14 @@ SINA.lectures["bacterio1-bordetella"] = {
     "Paroxysmal stage"
    ],
    "answer": 0,
-   "why": "The arrow points to: Diagnosis by stage. PCR on a posterior nasopharyngeal swab is first line, most sensitive early; culture is the gold standard but slow and insensitive; serology is only retrospective."
+   "why": "The arrow points to: Diagnosis by stage. PCR on a posterior nasopharyngeal swab is first line, most sensitive early; culture is the gold standard but slow and insensitive; serology is only retrospective.",
+   "slides": [
+    {
+     "src": "files/slides/bacterio1-bordetella/11.jpg",
+     "lec": "Bordetella pertussis",
+     "n": 11
+    }
+   ]
   }
  ],
  "cards": [
@@ -7462,7 +7560,14 @@ SINA.lectures["bacterio1-enterobacteria-1"] = {
     "Enteroinvasive E. coli"
    ],
    "answer": 3,
-   "why": "The arrow points to: Enteroinvasive E. coli. Closely related to Shigella: invades colonic cells via M cells with invasion plasmid antigens, spreads cell to cell, causing dysentery with fever and leucocytes in stools."
+   "why": "The arrow points to: Enteroinvasive E. coli. Closely related to Shigella: invades colonic cells via M cells with invasion plasmid antigens, spreads cell to cell, causing dysentery with fever and leucocytes in stools.",
+   "slides": [
+    {
+     "src": "files/slides/bacterio1-enterobacteria-1/29.jpg",
+     "lec": "Enterobacteriaceae I: E. coli and Klebsiella",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",

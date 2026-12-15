@@ -1422,7 +1422,14 @@ SINA.lectures["biochem1-amino-acids"] = {
     "aa-structure-part",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-amino-acids/19.jpg",
+     "lec": "Introduction to biochemistry and amino acids",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Name the group the arrow points to.",
@@ -3106,7 +3113,14 @@ SINA.lectures["biochem1-proteins"] = {
     "structure-level",
     "structure-level"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-proteins/13.jpg",
+     "lec": "Peptides and proteins",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Which box of the diagram is marked by the arrow?",
@@ -3878,7 +3892,14 @@ SINA.lectures["biochem1-enzymes"] = {
     "common-name-as-ec",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-enzymes/08.jpg",
+     "lec": "Enzymes and coenzymes",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "In the code E.C. X.X.X.X, the first digit gives:",
@@ -4732,7 +4753,14 @@ SINA.lectures["biochem1-enzymes"] = {
     null,
     "ec-class-diagram"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-enzymes/09.jpg",
+     "lec": "Enzymes and coenzymes",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Which enzyme class is shown at the arrow?",
@@ -10378,7 +10406,14 @@ SINA.lectures["biochem1-nucleotides"] = {
     "nucleic-acid-diagram",
     "nucleic-acid-diagram"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-nucleotides/21.jpg",
+     "lec": "Nucleotides and nucleic acids",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "Which part of the map does the arrow indicate?",
@@ -12390,7 +12425,14 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-carb-metabolism/40.jpg",
+     "lec": "Carbohydrate metabolism",
+     "n": 40
+    }
+   ]
   },
   {
    "q": "Pentose phosphate pathway is:",

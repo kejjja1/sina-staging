@@ -1269,7 +1269,14 @@ SINA.lectures["viro1-diagnosis"] = {
     "Antibody classes"
    ],
    "answer": 1,
-   "why": "The arrow points to: Virus isolation. Cell culture is the historical gold standard: specimens are inoculated and cytopathic effect is observed over days to weeks."
+   "why": "The arrow points to: Virus isolation. Cell culture is the historical gold standard: specimens are inoculated and cytopathic effect is observed over days to weeks.",
+   "slides": [
+    {
+     "src": "files/slides/viro1-diagnosis/15.jpg",
+     "lec": "Laboratory diagnosis of viral infections",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -1305,7 +1312,14 @@ SINA.lectures["viro1-diagnosis"] = {
     "Specimen"
    ],
    "answer": 1,
-   "why": "The arrow points to: Real-time PCR. Fluorescence is read every cycle; the Ct (threshold cycle) is inversely proportional to the amount of target: low Ct = high viral load."
+   "why": "The arrow points to: Real-time PCR. Fluorescence is read every cycle; the Ct (threshold cycle) is inversely proportional to the amount of target: low Ct = high viral load.",
+   "slides": [
+    {
+     "src": "files/slides/viro1-diagnosis/35.jpg",
+     "lec": "Laboratory diagnosis of viral infections",
+     "n": 35
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -1317,7 +1331,14 @@ SINA.lectures["viro1-diagnosis"] = {
     "Virus isolation"
    ],
    "answer": 2,
-   "why": "The arrow points to: Antibody classes. IgM appears after 7-14 days and indicates recent infection; IgG appears after 10-14 days and may persist for life."
+   "why": "The arrow points to: Antibody classes. IgM appears after 7-14 days and indicates recent infection; IgG appears after 10-14 days and may persist for life.",
+   "slides": [
+    {
+     "src": "files/slides/viro1-diagnosis/44.jpg",
+     "lec": "Laboratory diagnosis of viral infections",
+     "n": 44
+    }
+   ]
   }
  ],
  "cards": [
@@ -2088,7 +2109,14 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
     "Reassortment"
    ],
    "answer": 0,
-   "why": "The arrow points to: Point mutations. The error-prone polymerase introduces mutations, mostly in the HA gene."
+   "why": "The arrow points to: Point mutations. The error-prone polymerase introduces mutations, mostly in the HA gene.",
+   "slides": [
+    {
+     "src": "files/slides/viro1-orthomyxo-paramyxo/20.jpg",
+     "lec": "Influenza, measles, RSV and parainfluenza",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2112,7 +2140,14 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
     "Reassortment"
    ],
    "answer": 3,
-   "why": "The arrow points to: Reassortment. When two strains infect the same cell (often in pigs), whole segments are exchanged."
+   "why": "The arrow points to: Reassortment. When two strains infect the same cell (often in pigs), whole segments are exchanged.",
+   "slides": [
+    {
+     "src": "files/slides/viro1-orthomyxo-paramyxo/20.jpg",
+     "lec": "Influenza, measles, RSV and parainfluenza",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2124,7 +2159,14 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
     "Segmented genome"
    ],
    "answer": 0,
-   "why": "The arrow points to: Antigenic shift. A new HA and/or NA subtype to which humans have no immunity: pandemics (1918, 1957, 1968, 2009)."
+   "why": "The arrow points to: Antigenic shift. A new HA and/or NA subtype to which humans have no immunity: pandemics (1918, 1957, 1968, 2009).",
+   "slides": [
+    {
+     "src": "files/slides/viro1-orthomyxo-paramyxo/20.jpg",
+     "lec": "Influenza, measles, RSV and parainfluenza",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2136,7 +2178,14 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
     "Antigenic drift"
    ],
    "answer": 2,
-   "why": "The arrow points to: Annual vaccine. Composition is updated each year on WHO surveillance data, so vaccination must be repeated every autumn."
+   "why": "The arrow points to: Annual vaccine. Composition is updated each year on WHO surveillance data, so vaccination must be repeated every autumn.",
+   "slides": [
+    {
+     "src": "files/slides/viro1-orthomyxo-paramyxo/31.jpg",
+     "lec": "Influenza, measles, RSV and parainfluenza",
+     "n": 31
+    }
+   ]
   }
  ],
  "cards": [
@@ -2952,7 +3001,14 @@ SINA.lectures["viro1-hepatitis"] = {
     "Anti-HBe"
    ],
    "answer": 0,
-   "why": "The arrow points to: Anti-HBs. Neutralising antibody: recovery from infection, or the only marker after vaccination."
+   "why": "The arrow points to: Anti-HBs. Neutralising antibody: recovery from infection, or the only marker after vaccination.",
+   "slides": [
+    {
+     "src": "files/slides/viro1-hepatitis/42.jpg",
+     "lec": "Viral hepatitis",
+     "n": 42
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2964,7 +3020,14 @@ SINA.lectures["viro1-hepatitis"] = {
     "Anti-HBs"
    ],
    "answer": 0,
-   "why": "The arrow points to: Anti-HBc IgM. Marker of acute (recent) infection; useful in the window period when HBsAg has gone and anti-HBs is not yet detectable."
+   "why": "The arrow points to: Anti-HBc IgM. Marker of acute (recent) infection; useful in the window period when HBsAg has gone and anti-HBs is not yet detectable.",
+   "slides": [
+    {
+     "src": "files/slides/viro1-hepatitis/42.jpg",
+     "lec": "Viral hepatitis",
+     "n": 42
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2976,7 +3039,14 @@ SINA.lectures["viro1-hepatitis"] = {
     "Anti-HBc IgG"
    ],
    "answer": 3,
-   "why": "The arrow points to: Anti-HBc IgG. The main marker of contact with HBV, whether resolved or chronic; absent after vaccination alone."
+   "why": "The arrow points to: Anti-HBc IgG. The main marker of contact with HBV, whether resolved or chronic; absent after vaccination alone.",
+   "slides": [
+    {
+     "src": "files/slides/viro1-hepatitis/42.jpg",
+     "lec": "Viral hepatitis",
+     "n": 42
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2988,7 +3058,14 @@ SINA.lectures["viro1-hepatitis"] = {
     "HBeAg"
    ],
    "answer": 3,
-   "why": "The arrow points to: HBeAg. Marker of active replication and usually high viral load (≥10,000 IU/mL); high infectivity."
+   "why": "The arrow points to: HBeAg. Marker of active replication and usually high viral load (≥10,000 IU/mL); high infectivity.",
+   "slides": [
+    {
+     "src": "files/slides/viro1-hepatitis/42.jpg",
+     "lec": "Viral hepatitis",
+     "n": 42
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -3000,7 +3077,14 @@ SINA.lectures["viro1-hepatitis"] = {
     "HBV DNA"
    ],
    "answer": 2,
-   "why": "The arrow points to: Anti-HBe. Mutually exclusive with HBeAg; usually a low-replication phase (except with pre-core mutants)."
+   "why": "The arrow points to: Anti-HBe. Mutually exclusive with HBeAg; usually a low-replication phase (except with pre-core mutants).",
+   "slides": [
+    {
+     "src": "files/slides/viro1-hepatitis/42.jpg",
+     "lec": "Viral hepatitis",
+     "n": 42
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -3012,7 +3096,14 @@ SINA.lectures["viro1-hepatitis"] = {
     "HBV DNA"
    ],
    "answer": 3,
-   "why": "The arrow points to: HBV DNA. Most accurate measure of replication; used to decide and monitor treatment."
+   "why": "The arrow points to: HBV DNA. Most accurate measure of replication; used to decide and monitor treatment.",
+   "slides": [
+    {
+     "src": "files/slides/viro1-hepatitis/42.jpg",
+     "lec": "Viral hepatitis",
+     "n": 42
+    }
+   ]
   }
  ],
  "cards": [
@@ -4607,7 +4698,14 @@ SINA.lectures["viro1-herpesviruses"] = {
     "Latency"
    ],
    "answer": 0,
-   "why": "The arrow points to: Primary infection. Usually limited to skin and mucous membranes; HSV-1 mostly in childhood (oral), HSV-2 mostly sexual (genital)."
+   "why": "The arrow points to: Primary infection. Usually limited to skin and mucous membranes; HSV-1 mostly in childhood (oral), HSV-2 mostly sexual (genital).",
+   "slides": [
+    {
+     "src": "files/slides/viro1-herpesviruses/09.jpg",
+     "lec": "Herpesviruses",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -4631,7 +4729,14 @@ SINA.lectures["viro1-herpesviruses"] = {
     "Triggers"
    ],
    "answer": 2,
-   "why": "The arrow points to: Latency. The viral DNA persists for life as an episome in the neuron nucleus, without replication or protein expression, hidden from immunity."
+   "why": "The arrow points to: Latency. The viral DNA persists for life as an episome in the neuron nucleus, without replication or protein expression, hidden from immunity.",
+   "slides": [
+    {
+     "src": "files/slides/viro1-herpesviruses/11.jpg",
+     "lec": "Herpesviruses",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6054,7 +6159,14 @@ SINA.lectures["viro1-rabies"] = {
     "Vaccination"
    ],
    "answer": 0,
-   "why": "The arrow points to: Category I. Touching or feeding the animal, licks on intact skin: no exposure."
+   "why": "The arrow points to: Category I. Touching or feeding the animal, licks on intact skin: no exposure.",
+   "slides": [
+    {
+     "src": "files/slides/viro1-rabies/19.jpg",
+     "lec": "Rabies",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6066,7 +6178,14 @@ SINA.lectures["viro1-rabies"] = {
     "Category III"
    ],
    "answer": 0,
-   "why": "The arrow points to: Category II. Nibbling of uncovered skin, minor scratches or abrasions without bleeding: exposure."
+   "why": "The arrow points to: Category II. Nibbling of uncovered skin, minor scratches or abrasions without bleeding: exposure.",
+   "slides": [
+    {
+     "src": "files/slides/viro1-rabies/19.jpg",
+     "lec": "Rabies",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6078,7 +6197,14 @@ SINA.lectures["viro1-rabies"] = {
     "Exposure"
    ],
    "answer": 2,
-   "why": "The arrow points to: Category III. Single or multiple transdermal bites or scratches, saliva on mucosa or broken skin, any direct contact with bats: severe exposure."
+   "why": "The arrow points to: Category III. Single or multiple transdermal bites or scratches, saliva on mucosa or broken skin, any direct contact with bats: severe exposure.",
+   "slides": [
+    {
+     "src": "files/slides/viro1-rabies/19.jpg",
+     "lec": "Rabies",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6090,7 +6216,14 @@ SINA.lectures["viro1-rabies"] = {
     "Exposure"
    ],
    "answer": 1,
-   "why": "The arrow points to: Washing only. Wash the exposed skin; no vaccine needed."
+   "why": "The arrow points to: Washing only. Wash the exposed skin; no vaccine needed.",
+   "slides": [
+    {
+     "src": "files/slides/viro1-rabies/19.jpg",
+     "lec": "Rabies",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6553,7 +6686,14 @@ SINA.lectures["viro1-gastroenteritis"] = {
     "Wrong: Astroviridae is astrovirus.",
     "Wrong: Parvoviridae is a DNA family."
    ],
-   "why": "Norovirus belongs to the Caliciviridae."
+   "why": "Norovirus belongs to the Caliciviridae.",
+   "slides": [
+    {
+     "src": "files/slides/viro1-gastroenteritis/07.jpg",
+     "lec": "Viral gastroenteritis",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Enteric adenoviruses are serotypes:",

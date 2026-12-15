@@ -3059,29 +3059,69 @@
     if (po) return '<li><a href="#/paper/' + esc(x.id) + '"><span>' + esc(x.title) + (x.year ? " (" + esc(x.year) + ")" : "") + '<span class="paper-off">' + (po.off.length === x.questions.length ? "None of it is on the midterm" : po.off.length + " of " + x.questions.length + " questions not on the midterm") + '</span></span><span class="pill">' + esc(tags || "Open") + "</span></a></li>";
     return '<li><a href="#/paper/' + esc(x.id) + '"><span>' + esc(x.title) + (x.year ? " (" + esc(x.year) + ")" : "") + '</span><span class="pill">' + esc(tags || "Open") + "</span></a></li>";
   }
+  /* Inside a subject, "Sina mock: ENT 1", "Sina mock: ENT 2"… repeat the same prefix on every row and
+     push the titles onto two lines. A prefix shared by three or more papers becomes a small heading and
+     comes off the rows; everything else is left exactly as it is. */
+  function paperGroups(list) {
+    var seen = [], count = {};
+    list.forEach(function (x) {
+      var m = /^([^:]{2,40}):\s+\S/.exec(x.title || "");
+      var k = m ? m[1] : null;
+      if (k) { if (!count[k]) { count[k] = 0; seen.push(k); } count[k]++; }
+    });
+    var heads = seen.filter(function (k) { return count[k] >= 3; });
+    if (!heads.length) return '<ul class="lec-list">' + list.map(paperRow).join("") + "</ul>";
+    var out = "", open = null, buf = [];
+    function flush() {
+      if (!buf.length) return;
+      out += (open ? '<p class="pp-sub">' + esc(open) + "</p>" : "") + '<ul class="lec-list">' + buf.join("") + "</ul>";
+      buf = [];
+    }
+    list.forEach(function (x) {
+      var m = /^([^:]{2,40}):\s+(\S.*)$/.exec(x.title || ""), k = m && heads.indexOf(m[1]) > -1 ? m[1] : null;
+      if (k !== open) { flush(); open = k; }
+      if (k) { var c = {}; for (var f in x) c[f] = x[f]; c.title = m[2]; buf.push(paperRow(c)); }
+      else buf.push(paperRow(x));
+    });
+    flush();
+    return out;
+  }
   function papersView(subjectId) {
     var sb0 = subjectId && subjectById(subjectId);
     if (sb0 && sb0.groups) { location.replace("#/subject/" + subjectId + "/papers"); return; }
     var all = S.papers || [];
     var html = '<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / Past papers</p><h1>Past papers</h1>';
     var any = false;
+    /* 74 papers in one flat list was twelve phone screens of near-identical rows. The page is now an
+       index: one line per subject, opened on tap, and what you open stays open on this device. */
+    function block(key, name, list, link) {
+      var head = link ? '<a class="h-link" href="' + esc(link) + '">' + esc(name) + "</a>" : esc(name);
+      var body = paperGroups(list);
+      var open = false; try { open = localStorage.getItem("sinaui:pp" + key) === "1"; } catch (e) {}
+      return '<details class="sem-fold" data-pp="' + esc(key) + '"' + (open ? " open" : "") + '><summary><span class="sf-t">' + head +
+        '</span><span class="sf-n">' + list.length + " paper" + (list.length === 1 ? "" : "s") +
+        '</span><svg class="sf-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>' + body + "</details>";
+    }
     progSubjects().forEach(function (sb) {
       var list = all.filter(function (x) { return x.subject === sb.id; });
       if (!list.length) return;
       any = true;
-      html += "<h2>" + (sb.groups ? '<a class="h-link" href="#/subject/' + sb.id + '/papers">' + esc(sb.name) + "</a>" : esc(sb.name)) + '</h2><ul class="lec-list">' + list.map(paperRow).join("") + "</ul>";
+      html += block(sb.id, sb.name, list, sb.groups ? "#/subject/" + sb.id + "/papers" : "");
     });
     var others = all.filter(function (x) { return x.program === PROG && !subjectById(x.subject); });
     var groups = [];
     others.forEach(function (x) { if (groups.indexOf(x.subject) < 0) groups.push(x.subject); });
     groups.forEach(function (g) {
       any = true;
-      html += "<h2>" + esc((S.otherPaperGroups || {})[g] || "Other") + '</h2><ul class="lec-list">' + others.filter(function (x) { return x.subject === g; }).map(paperRow).join("") + "</ul>";
+      html += block(g, (S.otherPaperGroups || {})[g] || "Other", others.filter(function (x) { return x.subject === g; }), "");
     });
     var folder = (S.papersFolders || {})[PROG] || (PROG === S.DEFAULT_PROGRAM ? S.papersFolder : "");
     if (!any) html += "<p>Past papers will be added here soon.</p>" + (folder ? '<p class="src">Meanwhile, see <a href="' + esc(folder) + '" target="_blank" rel="noopener">the Google Drive folder</a>.</p>' : "");
     else if (folder) html += '<p class="src" style="margin-top:1.6rem">All the past papers are also in <a href="' + esc(folder) + '" target="_blank" rel="noopener">this Google Drive folder</a>.</p>';
     setView(html + "</div>", "Past papers");
+    document.querySelectorAll("details.sem-fold[data-pp]").forEach(function (dd) {
+      dd.addEventListener("toggle", function () { try { localStorage.setItem("sinaui:pp" + dd.dataset.pp, dd.open ? "1" : "0"); } catch (e) {} });
+    });
   }
   function paperView(id) {
     var x = (S.papers || []).filter(function (q) { return q.id === id; })[0];

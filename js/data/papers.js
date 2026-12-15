@@ -1,6 +1,14 @@
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.papers = [
  {
+  "id": "semio-midterm-dec-2026",
+  "subject": "semio",
+  "title": "Semio Pneumo/Cardio Dec 15, 2026",
+  "year": "2026",
+  "note": "20 MCQs: left and right heart failure, hypertension risk factors, endocarditis signs, murmurs, cardiovascular inspection, Horner, cough triggers, consolidation, mediastinal and superior vena cava syndromes, vomica, fremitus, percussion, effusion. Key from a student correction, checked against the lectures by Sina.",
+  "links": []
+ },
+ {
   "id": "anat3-sina-ent-mock-1",
   "subject": "anat3",
   "title": "Sina mock: ENT 1",

@@ -215,7 +215,10 @@ html { scrollbar-color: var(--line-strong) transparent; overflow-x: clip; }
 }
 /* Colour the S and the dot by their own classes, never by a bare "span": motion.js splits the wordmark into
    spans to animate it, so a descendant rule here turns the whole word green instead of just the dot. */
-.hero-brand .hb-s, .hero-brand .hb-dot { color: var(--accent); }
+.hero-brand .hb-s { color: var(--accent); }
+/* the dot is the signal colour everywhere else on the site: the header wordmark's dot and the dot that ends
+   the trace right below this one. Red on light, orange on dark, and it follows the mode on its own. */
+.hero-brand .hb-dot { color: var(--signal); }
 /* style.css also paints every span inside the wordmark green, and motion.js wraps each part in spans to
    animate it, so those wrappers have to take the colour of the part they sit in, not that rule's. */
 .hero-brand .hw, .hero-brand .hw > span { color: inherit; }

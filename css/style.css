@@ -2450,3 +2450,18 @@ body.fc-full #app, body.fc-full #app > *, body.fc-full .fc-panel { transform: no
 .sign-pic figcaption a{color:inherit;text-decoration:underline}
 .sign-tone{display:block;font-weight:600;color:var(--ink)}
 .sign-hide .sign-show{margin:0}
+
+/* Home: the brand line is the page heading, so it must not take the big headline size */
+.hero.slim h1.hero-brand { font-size: 1.35rem; margin: 0 0 .45rem; line-height: 1.2; }
+@media (max-width: 560px) { .hero.slim h1.hero-brand { font-size: 1.2rem; } }
+
+/* Home: semesters the student is not in yet fold away */
+details.sem-fold { border-top: 1px solid var(--line); margin: 1.4rem 0 0; }
+details.sem-fold > summary { display: flex; align-items: center; gap: .6rem; padding: .95rem .1rem; cursor: pointer; list-style: none; color: var(--ink); }
+details.sem-fold > summary::-webkit-details-marker { display: none; }
+details.sem-fold > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+.sem-fold .sf-t { font-family: var(--serif, Georgia, serif); font-size: 1.05rem; }
+.sem-fold .sf-n { margin-left: auto; font-size: .85rem; color: var(--muted); }
+.sem-fold .sf-chev { width: 12px; height: 12px; flex: none; color: var(--muted); transition: transform .18s ease; }
+details.sem-fold[open] .sf-chev { transform: rotate(180deg); }
+details.sem-fold[open] > summary { padding-bottom: .4rem; }

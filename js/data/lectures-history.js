@@ -8453,6 +8453,36 @@ SINA.lectures["history-medical-art"] = {
    "why": "The arrow points to: The human side of care. Emotional intelligence in the service of patients and colleagues."
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The five keys to emotional intelligence</strong>: <strong>self-awareness, self-regulation, empathy, social skills and motivation</strong>. The lecture's line for the first of them: “<strong>observation is attention with intention; when we slow down to see, we begin to understand</strong>”."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three dimensions of empathy</strong>: <strong>cognitive</strong> — <strong>perspective-taking</strong>, knowing what the other thinks · <strong>emotional</strong> — <strong>standing in their shoes</strong>, feeling what they feel · <strong>behavioural</strong> — <strong>compassion</strong>, the willingness to act. <strong>Knowing is not feeling, and feeling is not yet helping</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>What an empathic reply does</strong>: it <strong>names the feeling and offers presence</strong>, without dismissal (“stop overreacting”, “just manage your time better”) and without <strong>false empathy that ends in “but you're wrong”</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Non-violent communication, in four steps</strong>: <strong>observation</strong> (what happened, without judgement) → <strong>feeling</strong> → <strong>need</strong> → <strong>request</strong>. “When you looked at your phone … I felt unheard … because I need to feel listened to … would you put it aside for ten minutes?”"
+  },
+  {
+   "t": "note",
+   "html": "<strong>The art of disagreeing</strong>: it is fine to disagree, but <strong>do not try to convince the other that you are right</strong> — <strong>try to understand how they feel, and treat their feelings as information to process</strong>. Conflicts are read with the <strong>Thomas-Kilmann</strong> model, balancing <strong>your own interests against the motivation to cooperate</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Self-regulation has a short game and a long game</strong>: <strong>short term</strong> — mindfulness, <strong>conscious breathing</strong>, postural change, <strong>sensory grounding</strong>, positive self-talk; <strong>long term</strong> — proactive thinking, <strong>emotional journaling</strong>, emotional hygiene, <strong>self-compassion</strong>. The aim is “<strong>acting rather than reacting</strong>”."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Contempt is the composite one</strong> — <strong>a mix of anger and disgust</strong>: <strong>one raised eyebrow, a sideways narrowed glance, a curled lip, the head tilted back</strong>. And the warning that goes with the whole list: <strong>a patient's expression can conceal as much as it reveals</strong>."
+  }
+ ],
  "cards": [
   {
    "id": "c0",

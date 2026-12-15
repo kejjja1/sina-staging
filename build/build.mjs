@@ -87,7 +87,7 @@ fs.writeFileSync(path.join(OUT, "manifest.json"), JSON.stringify(manifest));
 /* 4. audit database (stays in the build folder, never published) */
 const rows = { lec: [], q: [], opt: [], card: [] };
 for (const [sid, p] of Object.entries(packs)) for (const [lid, L] of Object.entries(p.lectures)) {
-  rows.lec.push([lid, sid, L.title || "", (L.mcqs || []).length, (L.cards || []).length]);
+  rows.lec.push([lid, sid, L.title || "", (L.mcqs || []).length, (L.cards || []).length, (L.highYield || []).length]);
   (L.mcqs || []).forEach((q, i) => {
     rows.q.push([lid, i, q.q || "", JSON.stringify(q.answer), (q.why || "").length, q.notes ? 1 : 0, q.slides ? (Array.isArray(q.slides) ? q.slides.length : 1) : 0, JSON.stringify(q.sources || q.src || null)]);
     (q.options || []).forEach((o, j) => rows.opt.push([lid, i, j, o, q.notes && q.notes[j] ? String(q.notes[j]) : ""]));
@@ -102,7 +102,15 @@ const mb = (b) => (b / 1e6).toFixed(2) + " MB";
 console.log("core", mb(manifest.core.b));
 for (const [sid, p] of Object.entries(manifest.packs)) console.log("pack", sid.padEnd(12), mb(p.b));
 for (const [pid, l] of Object.entries(manifest.programs)) console.log("year", pid, mb(l.reduce((a, s) => a + (manifest.packs[s] ? manifest.packs[s].b : 0), 0)));
-if (hlLeft) console.log("highlights without a lecture:", hlLeft);
+/* A highlight that matches no lecture lands in a pack no year loads, so its slide shows with no lines on
+   it and nothing says so. This printed 73 for weeks and shipped: stop the build instead. */
+if (hlLeft) {
+  console.error("Build stopped: " + hlLeft + " highlight" + (hlLeft === 1 ? "" : "s") + " match no lecture, so " +
+    "they would load for nobody. Each one's first slide path is files/slides/<folder>/, and that folder is " +
+    "neither a lecture id nor a folder any lecture's questions point at. Fix the folder name or the question's " +
+    "slide path, then build again.");
+  process.exit(1);
+}
 
 /* 5a. the loader is written in TypeScript (src/boot.ts) and compiled here, with the app's script list.
        Every script URL carries a hash of its content, so browsers never mix old and new files. */

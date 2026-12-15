@@ -3683,6 +3683,32 @@ SINA.lectures["biochem-preanalytical"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "The literature puts <strong>68% of result errors in the pre-analytical phase</strong> — everything before the sample reaches the laboratory, and mostly outside it. The analytical phase is secured by the <strong>GBEA</strong>, which is law, so applying it is mandatory."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Five steps, five chances to spoil a result</strong>: the prescription · the patient's precautions · the equipment · the sampling procedure · the transport and conservation of the sample."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Nycthemeral rhythm</strong>: cortisol peaks in the morning (<strong>5–8 h</strong>) and troughs at night (21–3 h), varying by <strong>180 to 200% of the mean</strong>. <strong>Growth hormone swings most</strong> (300–400%); TSH peaks in the evening and night, T4 in the morning. This is why the time of sampling goes on the prescription."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Never sample the perfused vein</strong> — use the opposite arm. If the infused side cannot be avoided: stop the infusion, <strong>wait 2 minutes</strong>, sample <strong>below</strong> the site with the tourniquet below it, <strong>discard a first pilot tube of 3 to 5 mL</strong>, and write on the prescription that the sample came from an infusion site and what was running."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Four patient factors</strong>: <strong>position</strong> — sample after <strong>15 minutes</strong> at rest; lying to upright raises proteins and calcium by up to <strong>20%</strong> and hormones by up to <strong>50%</strong> · <strong>activity</strong> — <strong>12 hours</strong> of rest; after a jog creatine kinase is <strong>multiplied by about 4</strong> · <strong>fasting</strong> — at least <strong>8 hours</strong>, sampled <strong>between 7 and 9 a.m.</strong>; a meal raises triglycerides by <strong>10 to 21%</strong> · <strong>stress</strong> — prolactin, adrenaline and cortisol."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Normal values that are not pathology</strong>: <strong>ALP is higher in children</strong> (growing bone) and <strong>in pregnancy</strong> (heat-stable placental isoenzyme); in pregnancy <strong>proteins fall by haemodilution</strong> and <strong>iron and ferritin fall</strong> to meet the fetus's needs. An <strong>opalescent serum</strong> that is not marked “non-fasting” is read as pathological."
+  }
+ ],
  "cards": [
   {
    "id": "c0",
@@ -7273,6 +7299,36 @@ SINA.lectures["biochem-adrenal-medulla"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The synthesis chain</strong>: phenylalanine → tyrosine → <strong>dopa</strong> → dopamine → noradrenaline → adrenaline. <strong>Tyrosine hydroxylase is the rate-limiting, feedback-controlled step</strong>; <strong>PNMT</strong> makes the last one, adrenaline."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Adrenaline is 80% of what the medulla secretes</strong>, but <strong>plasma noradrenaline is higher</strong>, because most of it spills over from sympathetic nerve endings rather than the gland."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The medulla is a sympathetic ganglion with endocrine evolution</strong>: it comes from the <strong>neural crest</strong>, its chromaffin cells sit in clusters around capillaries, and its catecholamines are also neurotransmitters."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The receptor map</strong>: <strong>β1</strong> heart (rate and force), lipolysis, renin · <strong>β2</strong> hepatic glycogenolysis and smooth muscle relaxation (bronchi, gut, uterus, bladder) · <strong>α1</strong> vasoconstriction, sphincter contraction, <strong>mydriasis</strong> (iris dilator) · <strong>α2</strong> inhibits noradrenaline release at the axon terminal."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Catabolism and the 24-hour urine</strong>: <strong>COMT</strong> methylates about <strong>70%</strong> (circulating catecholamines), <strong>MAO</strong> deaminates about <strong>20%</strong> (noradrenaline at nerve endings). In the urine: <strong>VMA 80%</strong> (2 to 4 mg), metanephrine and normetanephrine 10 to 15%, free catecholamines 5%."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Pheochromocytoma against neuroblastoma</strong>: <strong>benign in 90%</strong>, adrenal in 90%, adults 20 to 50, hypertension permanent in 70% — first-line <strong>plasma metanephrine and normetanephrine</strong>. Against: <strong>malignant</strong>, early childhood, one third adrenal, first-line <strong>24-hour urine</strong> for dopamine and VMA, with <strong>NSE</strong> as the marker."
+  },
+  {
+   "t": "note",
+   "html": "Potassium gives a <strong>brief rise then hypokalaemia</strong>, because β2 drives K⁺ into the cells. (The slide says hyperkalaemia.) Glycaemia rises through <strong>hepatic</strong> glycogenolysis — muscle glycogen releases no glucose."
+  }
+ ],
  "cards": [
   {
    "id": "c0",
@@ -10251,6 +10307,32 @@ SINA.lectures["biochem-insulin"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "Insulin is the <strong>only hypoglycaemic hormone</strong>, made by the <strong>beta cells of the islets of Langerhans</strong>. Chain <strong>A has 21 amino acids</strong>, chain <strong>B has 30</strong>, held by <strong>two interchain and one intrachain disulphide bridges</strong>; the gene sits on the <strong>short arm of chromosome 11</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "The <strong>C-peptide</strong> is cut out of proinsulin and secreted with the insulin, mole for mole. <strong>Injected insulin carries none</strong>, so <strong>plasma C-peptide measures what a treated patient still makes themselves</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The secretion cascade</strong>: glucose enters → metabolism raises <strong>ATP</strong> → <strong>K-ATP channels close</strong> → the membrane depolarises → <strong>voltage-gated Ca²⁺ channels open</strong> → intracellular Ca²⁺ rises → exocytosis. A drug that closes the same K⁺ channels does the same thing."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Insulin stores fuel and blocks its release</strong>. Activates: glycogenesis, glycolysis, the pentose phosphate pathway, triglyceride synthesis, amino acid uptake. Inhibits: <strong>gluconeogenesis, glycogenolysis, lipolysis</strong> and protein catabolism. Without it, free fatty acids reach the liver and become <strong>ketone bodies</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>What is measured, and how often</strong>: <strong>HbA1c</strong> every <strong>2 to 3 months</strong> (the mean glycaemia of that period), <strong>fructosamines</strong> every <strong>15 days</strong> when a haemoglobinopathy makes HbA1c unusable, glycosuria above the renal threshold of <strong>1.7 g/L</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The glucose thresholds</strong>: normal fasting <strong>0.70 to 1.10 g/L</strong>, pre-diabetic <strong>1.10 to 1.25</strong>, and by the standard criterion <strong>diabetes at a fasting glucose of 1.26 g/L or more, twice</strong>."
   }
  ],
  "cards": [
@@ -14011,6 +14093,36 @@ SINA.lectures["biochem-hepatic"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Three syndromes, three sets of tests</strong>: <strong>cytolysis</strong> → AST, ALT, LDH · <strong>cholestasis</strong> → ALP, GGT, bilirubin · <strong>hepatocellular insufficiency</strong> → ammonium, albumin, coagulation factors. The tests are <strong>sensitive but not specific</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>AST against ALT</strong>: <strong>ALT is the more liver-specific</strong>; AST sits mainly in heart and muscle and rises alone in infarction or muscle damage. Reference AST <strong>under 45 IU/L in men, under 35 in women</strong>. <strong>Avoid haemolysis</strong> — red cells hold about <strong>20 times</strong> the plasma AST."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The liver in numbers</strong>: <strong>1.5 kg</strong>, afferent flow <strong>1500 mL/min</strong> — <strong>75% portal vein, 25% hepatic artery</strong> — and about <strong>1 L of bile a day</strong>, stored in the gallbladder between meals behind a closed sphincter of Oddi and released when <strong>CCK</strong> contracts it."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Cholestasis, read in two directions</strong>. What is missing from the gut: <strong>steatorrhoea</strong>, malabsorption of <strong>vitamins A, D, E and K</strong> with a bleeding tendency, pale stools. What backs up into the blood: bile acids → <strong>pruritus</strong>, conjugated bilirubin → <strong>jaundice</strong>, cholesterol → can <strong>double</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>GGT is the most sensitive indicator</strong> of liver and bile duct disease, and an <strong>isolated rise means chronic alcoholism</strong>. <strong>ALP</strong> is physiologically high in children and adolescents (bone fraction up to <strong>90%</strong>) and in pregnancy <strong>from week 20</strong>, normal again 2 to 3 weeks after delivery."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Bilirubin</strong>: the one pre-analytical rule is to <strong>protect the sample from light</strong>, because it photo-oxidises. Jaundice becomes visible in the <strong>conjunctiva above 30 µmol/L</strong> and in the <strong>skin above 50 µmol/L</strong>. Total 2–10 mg/L, conjugated 0–2."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three tests of what the liver still does</strong>: <strong>ammonium</strong> 0.3–0.7 mg/L (the liver is the only site of urea synthesis) · <strong>albumin</strong> 35–50 g/L, <strong>made only by the liver</strong> · <strong>prothrombin time</strong>, prolonged both by insufficiency and by cholestasis — <strong>3 seconds over means a risk of haemorrhage</strong>. The vitamin K-dependent factors are <strong>II, VII, IX and X</strong>."
   }
  ],
  "cards": [
@@ -19942,6 +20054,36 @@ SINA.lectures["biochem-steroids"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>All four types come from cholesterol</strong>, through the one precursor <strong>pregnenolone</strong>. Which steroid a tissue makes is decided by <strong>its enzyme equipment</strong>, not by the precursor."
+  },
+  {
+   "t": "note",
+   "html": "<strong>One zone, one product</strong>: <strong>glomerulosa</strong> is the <strong>only</strong> site of mineralocorticoids (aldosterone); <strong>fasciculata</strong> the <strong>only</strong> site of cortisol; <strong>reticularis</strong> makes androgens from <strong>DHEA</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Classification by carbons</strong>: <strong>C18 oestrogens</strong> — E1 oestrone (menopause), <strong>E2 oestradiol</strong> (the genitally active woman), E3 oestriol (<strong>pregnancy only</strong>, feto-placental unit) · <strong>C19 androgens</strong> — DHEA, androstenedione, testosterone, DHT · <strong>C21</strong> — progesterone, cortisol, aldosterone."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The key enzyme</strong> is <strong>cholesterol 20-22 desmolase</strong>, which cuts cholesterol to pregnenolone in the mitochondria. <strong>ACTH</strong> stimulates it in the adrenal cortex, <strong>LH and FSH</strong> in the gonads."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>21-hydroxylase deficiency</strong>: 17α-OH progesterone cannot go on, so it <strong>accumulates and is diverted into androgens</strong>. No cortisol means <strong>no negative feedback</strong> → ACTH is hypersecreted → the cortex <strong>hypertrophies</strong>. Signs: <strong>ambiguous genitalia in a newborn girl</strong>, early virilisation in boys, and <strong>dehydration that does not answer rehydration</strong> because aldosterone is missing and sodium is lost."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The two block comparison</strong>: <strong>21-hydroxylase</strong> accumulates 17α-OH progesterone and loses salt, so the <strong>blood pressure is low</strong>; <strong>11β-hydroxylase</strong> accumulates <strong>DOC</strong>, so the <strong>blood pressure is high</strong>. Both raise the androgens."
+  },
+  {
+   "t": "note",
+   "html": "Cortisol output is about <strong>20 mg a day</strong>. <strong>11β-dehydrogenase turns it into cortisone, which is inactive</strong> — mainly in the kidney — and cortisone is anti-inflammatory only once it is turned back into cortisol."
+  }
+ ],
  "cards": [
   {
    "id": "c0",
@@ -22314,6 +22456,36 @@ SINA.lectures["biochem-cardiac"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Three questions, three markers</strong>: is this an infarction → <strong>troponins T and I</strong> · is this heart failure → <strong>BNP or NT-proBNP</strong> · what is the coronary risk → <strong>ultrasensitive CRP</strong>. The five old markers (myoglobin, CPK, CK-MB, ASAT, LDH) are <strong>no longer routine</strong> because none is specific."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Only two of the three subunits are useful</strong>: troponin T and troponin I each have a cardiac isoform (cTnT, cTnI); <strong>troponin C has a single isoform common to all striated muscle</strong>, so it has no place in cardiology."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Troponin kinetics</strong>: rises at <strong>2 hours</strong> on a hypersensitive assay, <strong>4 hours</strong> on a classic one; peaks around the <strong>14th hour</strong>; stays high <strong>75 to 140 hours for cTnI</strong> and <strong>more than ten days for cTnT</strong> — which is what allows the infarction to be followed. <strong>A negative test taken too early excludes nothing</strong>: repeat it."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>A raised troponin is not always ischaemia</strong>: myocarditis, drug toxicity and chemotherapy, acute ventricular failure and pericarditis all raise it. Read it with the chest pain and the ECG."
+  },
+  {
+   "t": "note",
+   "html": "<strong>BNP against NT-proBNP</strong>: both come from proBNP and have the <strong>same diagnostic value</strong>, but <strong>BNP is the active one</strong> — diuretic, natriuretic, vasodilator, opposing the renin-angiotensin-aldosterone system — and <strong>NT-proBNP is the inactive fragment</strong>. Both rise <strong>with age</strong> and in women, and are <strong>lower in overweight people</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>CRP in acute inflammation</strong>: rises at <strong>6 to 7 hours</strong>, peaks at <strong>48 to 72 hours</strong>, back under 6 mg/L after a week. A level that <strong>stays below 10 mg/L</strong> once the inflammation has settled means dull persistent inflammation and <strong>cardiovascular risk</strong> — and only the <strong>ultrasensitive</strong> assay can measure down there."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Follow one patient with one assay in one laboratory</strong>: troponin assays are <strong>not standardised</strong>, and the same caution applies to the natriuretic peptides, where renal insufficiency also interferes with NT-proBNP."
   }
  ],
  "cards": [
@@ -26016,6 +26188,36 @@ SINA.lectures["biochem-renal"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Creatinine against urea</strong>: creatinine is the catabolite of muscle creatine and is <strong>independent of diet and hydration</strong>, which is why it is the main filtration parameter. <strong>Urea</strong> depends on diuresis, fluid intake, dietary protein and catabolism as well as the GFR."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Cystatin C</strong> is made by all cells and is <strong>little affected by age, sex or muscle mass</strong>. It is more accurate than creatinine but costs more, so it is second-line: <strong>low muscle mass</strong> (children, cirrhotics, the elderly, the malnourished), <strong>early acute renal failure</strong>, and tubulopathies."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Osmolality</strong> = <strong>[(Na + K) × 2] + urea + glucose</strong>, everything in mmol/L, giving <strong>290 ± 5 mOsm/L</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Hyperkalaemia is common in acute renal failure</strong> — the kidney cannot excrete it and the acidosis shifts it out of the cells. <strong>Above 6.5 mmol/L the vital prognosis is engaged</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Urine volumes</strong>: normal diuresis <strong>0.75 to 2 L</strong> · polyuria <strong>over 2.5 L</strong> · oliguria <strong>under 0.6 L</strong> · anuria <strong>under 0.1 L</strong>. <strong>A normal diuresis does not mean normal renal function</strong>: water excretion can hold up while filtration falls."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Proteinuria</strong>: physiological <strong>50 to 150 mg/24 h</strong>; pathological <strong>over 150 mg/24 h and permanent</strong>. <strong>Microalbuminuria, 30 to 300 mg/24 h</strong>, sits between the two: it signals glomerular damage and <strong>predicts nephropathy</strong>, notably in diabetes."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Clearance = U × V / P</strong>. Normal creatinine clearance <strong>130 ± 20 mL/min in men, 110 ± 20 in women</strong>, related to 1.73 m². <strong>The main error is the urine collection</strong>: an incomplete 24 hours gives a falsely low result, which is why formulas such as MDRD have replaced it. By clearance: <strong>50–70 moderate, 20–50 significant, 5–20 severe, under 5 end stage</strong>."
   }
  ],
  "cards": [
@@ -31511,6 +31713,28 @@ SINA.lectures["biochem-spe"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The liver makes every serum protein except the gamma globulins</strong>, which come from lymphoid tissue — which is why a change in one fraction points at the organ behind it. <strong>PEP orients; it does not confirm</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why everything runs one way</strong>: proteins are <strong>amphoteric</strong>, and the buffer is <strong>alkaline, pH 8.2 to 8.6</strong>, so <strong>every serum protein is an anion</strong> and all migrate <strong>towards the anode</strong>. <strong>Albumin goes fastest and farthest</strong>; the <strong>gamma globulins stay nearest the cathode</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Serum, never plasma</strong>: plasma keeps <strong>fibrinogen</strong>, which is then read as an <strong>extra band</strong>. <strong>Never a haemolysed serum</strong> either: the haemoglobin, absent from normal serum, gives another extra band — and haemolysis is a fault of the sampling, not of the patient."
+  },
+  {
+   "t": "note",
+   "html": "If the analysis is deferred, keep the blood at <strong>4 °C for up to one week</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The gel run</strong>: serum deposited on the alkaline buffer, migration of about <strong>20 minutes</strong>, staining with <strong>amido black</strong>, giving <strong>five fractions</strong> on agarose, read by a <strong>densitometer</strong> — the optical density of each band is proportional to the percentage of protein in it, drawn as a peak."
+  }
+ ],
  "cards": [
   {
    "id": "c0",
@@ -36010,6 +36234,36 @@ SINA.lectures["biochem-lipids"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>One gradient explains the table</strong>: from <strong>chylomicrons to HDL</strong> the particles get <strong>less fatty, smaller and denser</strong>. Chylomicrons have the greatest diameter and the lowest density; <strong>HDL is the densest</strong>. IDL sits between VLDL and LDL."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Apoproteins do two jobs</strong>: structural (they keep the complex soluble) and metabolic (they bind receptors and activate enzymes). <strong>Apo AI activates LCAT</strong>, which esterifies HDL cholesterol. <strong>Apo B100</strong> marks VLDL and LDL, <strong>apo B48</strong> the chylomicrons."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The two cascades</strong>: <strong>lipoprotein lipase</strong>, on the capillary endothelium, strips the triglycerides from chylomicrons and VLDL. Chylomicrons become <strong>remnants</strong>, cleared by hepatic <strong>apo B/E receptors</strong>; VLDL become <strong>IDL</strong>, which hepatic triglyceride lipase turns into <strong>LDL</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why HDL is the good one</strong>: it captures free cholesterol and <strong>esterifies it with LCAT</strong>, so free cholesterol cannot accumulate in the vascular lumen — then unloads to the liver or to steroidogenic tissue. <strong>LDL</strong> does the opposite journey, into the liver and the peripheral tissues."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Sampling rules that change the result</strong>: fast of <strong>at least 12 hours</strong>, <strong>15 minutes</strong> of rest, and <strong>far from any acute condition</strong> — after a myocardial infarction, <strong>wait 3 to 4 months</strong>. Report the <strong>serum appearance</strong>: clear is normal; <strong>lactescent with a creamy layer</strong> = chylomicrons; <strong>cloudy</strong> = VLDL or IDL; cloudy <strong>with</strong> a creamy supernatant = both."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Friedewald</strong>: <strong>LDL = total cholesterol − HDL − TG/5</strong> in g/L (or TG/2.2 in mmol/L). <strong>Valid only below 3.5 g/L of triglycerides</strong> (4 mmol/L); above that, measure the LDL or use Planella's formula."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Fredrickson in one line</strong>: <strong>I</strong> chylomicrons (familial LPL deficiency) · <strong>IIa</strong> LDL (familial hypercholesterolaemia) · <strong>IIb</strong> LDL + VLDL · <strong>III</strong> IDL and remnants · <strong>IV</strong> VLDL · <strong>V</strong> VLDL + chylomicrons."
+  }
+ ],
  "cards": [
   {
    "id": "c0",
@@ -39705,6 +39959,36 @@ SINA.lectures["biochem-calcium"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Three organs, three hormones</strong>: bone, intestine and kidney, run by <strong>PTH, calcitonin and vitamin D</strong> — with liver and skin joining in through vitamin D."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Where the calcium is</strong>: about <strong>1 kg</strong> in the body, <strong>99% in bone</strong>. Serum calcium about <strong>100 mg/L (2.5 mmol/L)</strong>, half <strong>diffusible</strong> (45% ionised, 5% complexed) and half <strong>protein-bound</strong>, of which 80% on albumin."
+  },
+  {
+   "t": "note",
+   "html": "<strong>pH shifts the ionised fraction</strong>: <strong>acidosis raises it</strong>, <strong>alkalosis lowers it</strong> — which is why a patient can have a normal total calcium and a symptomatic ionised one."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The net effect of each hormone</strong>: <strong>PTH → Ca up, P down</strong> · <strong>calcitonin → Ca down, P down</strong> · <strong>calcitriol → Ca up, P up</strong>. So high Ca with low P points at PTH excess; high Ca with high P at calcitriol excess; low Ca with high P at the parathyroids being gone."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Where vitamin D is built</strong>: the <strong>skin</strong> makes D3, the <strong>liver</strong> hydroxylates carbon <strong>25</strong>, the <strong>kidney</strong> carbon <strong>1</strong> — giving calcitriol, the most active metabolite."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Calcaemia pre-analytics</strong>: morning, fasting, and the <strong>tourniquet neither tight nor prolonged</strong> — stasis concentrates the proteins and <strong>falsely raises the calcium</strong>. <strong>No EDTA, citrate or oxalate</strong>, which complex calcium; heparin is fine."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Corrected calcium</strong> = measured + <strong>(40 − albumin in g/L) / 40</strong>, neutral at an albumin of 40 g/L. <strong>Low proteins raise the corrected value, high proteins lower it</strong>. Phosphataemia: adult <strong>30 to 40 mg/L</strong>, child 40 to 60; the kidney reabsorbs <strong>90%</strong> of filtered phosphate in the proximal tubule, in competition with glucose."
   }
  ],
  "cards": [
@@ -43704,6 +43988,36 @@ SINA.lectures["biochem-iron"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Four grams, in order of size</strong>: haemoglobin <strong>2.4 g (60%)</strong> · reserves, ferritin and haemosiderin, <strong>1.4 g (35%)</strong> · myoglobin 0.2 g (5%) · plasma 0.05 g · respiratory enzymes 0.01 g. <strong>Haem iron is Fe²⁺</strong>, non-haem iron Fe³⁺."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Needs and absorption</strong>: <strong>1 mg/day in men, 2 in women</strong>, <strong>3 in early pregnancy and 10 in the third trimester</strong>. Only about <strong>10% of intake is absorbed</strong>, in the <strong>duodenum and upper jejunum</strong>, so the diet must carry ten times the need. <strong>Vitamin C</strong> and an acid medium help; <strong>animal haem iron is better absorbed</strong> than plant iron."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Transferrin</strong> binds <strong>two ferric atoms</strong> and is normally about <strong>one third saturated</strong>. The liver makes more of it as <strong>reserves fall</strong> and less in overload — so a low transferrin with a high iron points at overload."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Ferritin against haemosiderin</strong>: ferritin is the <strong>readily available</strong> store, measured in plasma; haemosiderin is the <strong>stable</strong> store that gives up iron only very slowly and is shown by the <strong>Perls (Prussian blue)</strong> stain."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Hepcidin</strong> is the storage hormone: it <strong>controls the exit of iron from enterocytes and macrophages</strong>. Excess circulating iron <strong>induces</strong> it, so iron is held in the cells and plasma iron falls; low iron lowers it and releases cellular iron."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The two formulas</strong>: <strong>TIBC (µmol/L) = transferrin (g/L) × 25</strong> and <strong>transferrin saturation = iron / TIBC × 100</strong>. Normal TS <strong>20 to 40% in men, 15 to 35% in women</strong>; serum ferritin 30–300 µg/L in men, 20–200 in women, with <strong>no nycthemeral cycle</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Which test for which question</strong>. Deficiency: <strong>ferritin first-line</strong> — under <strong>30 µg/L</strong> with anaemia is enough, while TS falls below 16% only late and is a poor diagnostic test. Overload: <strong>TS over 45%</strong> screens, confirmed with ferritin over <strong>200 µg/L in women, 300 in men</strong>. <strong>Isolated serum iron is of no interest</strong>."
   }
  ],
  "cards": [
@@ -48098,6 +48412,36 @@ SINA.lectures["biochem-water"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Water is about 60% of body weight</strong> — 42 L at 70 kg — but <strong>50% in women, 75% in infants</strong> and under 60% in the elderly. By tissue: muscle <strong>75%</strong>, bone 22%, <strong>adipose tissue only 10%</strong>, which is why a fatter body holds proportionally less water."
+  },
+  {
+   "t": "note",
+   "html": "<strong>In equals out, about 2.5 L a day</strong>: in, food and drink 2.2 L plus <strong>metabolic water 0.3 L</strong>; out, <strong>urine 1.5 L</strong>, insensible losses through skin and lungs <strong>0.9 L</strong>, stools 0.1 L."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The compartments</strong>: <strong>intracellular 40 to 50%</strong> of body weight — <strong>two thirds of body water</strong> — and <strong>extracellular 20%</strong>, split into <strong>interstitial 15%</strong> and <strong>plasma 5%</strong>. Interstitial fluid is a plasma ultrafiltrate: the same ions, minus the proteins."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Who rules which sector</strong>: in plasma, <strong>Na⁺</strong> is the main cation and <strong>Cl⁺</strong> the main anion; inside the cell, <strong>K⁺</strong> is the main cation and <strong>phosphates</strong> the main anions. Every compartment is <strong>electrically neutral</strong>, and proteins count among the anions."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Units</strong>: for a <strong>monovalent</strong> ion <strong>mEq = mmol</strong> (natraemia 142 mmol/L = 142 mEq/L); for a <strong>bivalent</strong> ion <strong>mEq = mmol × 2</strong> (calcaemia 2.50 mmol/L = 5 mEq/L)."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Starling at the two ends of the capillary</strong>: at the <strong>arterial</strong> end hydrostatic beats oncotic, so water leaves for the interstitium; at the <strong>venous</strong> end oncotic beats hydrostatic, so it returns. <strong>Low plasma proteins lower the oncotic pressure, less water comes back, and oedema forms</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Three renal effectors</strong>: <strong>ADH</strong> — made in the hypothalamus, released by the pituitary — reabsorbs <strong>water alone</strong> in the collecting tubes · <strong>aldosterone</strong>, at the end of the renin-angiotensin chain, reabsorbs <strong>water and sodium</strong> · <strong>ANF</strong>, from the cardiac atrium, is <strong>diuretic, natriuretic and vasodilator</strong>."
+  }
+ ],
  "cards": [
   {
    "id": "c0",
@@ -51932,6 +52276,36 @@ SINA.lectures["biochem-acid-base"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The numbers</strong>: plasma pH <strong>7.37 to 7.43</strong>, because [H⁺] is only <strong>38 to 42 nmol/L</strong> (40 at pH 7.40). Inside the cell [H⁺] is 100 nmol/L, pH 7."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Three lines, in this order</strong>: <strong>buffers</strong> — immediate · <strong>lungs</strong> — rapid, setting PaCO₂ · <strong>kidneys</strong> — delayed, but more effective and lasting."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Henderson-Hasselbalch for the bicarbonate buffer</strong>: <strong>pH = 6.1 + log [HCO₃⁻] / (0.03 × PCO₂)</strong>. With HCO₃⁻ 24 and PCO₂ 40: 24/1.2 = 20, log 20 = 1.3, pH 7.40. <strong>The pH follows the ratio</strong>, not either number alone — which is what compensation restores."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Volatile against fixed</strong>: <strong>CO₂</strong> is the volatile acid, abundant and cleared <strong>by the lungs</strong>; the <strong>fixed acids</strong> (lactic, ketone bodies, phosphoric, sulphuric) are scarcer but <strong>highly dissociated and aggressive</strong>, and go out <strong>through the kidney</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>How the kidney does it</strong>: bicarbonate is reabsorbed in the <strong>proximal</strong> tubule; the <strong>distal</strong> tubule and collecting duct excrete H⁺ — <strong>free H⁺</strong> sets the urine pH, down to <strong>4.4</strong>; <strong>titratable acidity one third</strong> and <strong>ammonium two thirds</strong> of the bound load. <strong>Each mmol of bound H⁺ regenerates one mmol of bicarbonate</strong>. The H⁺/K⁺ exchange is why <strong>acidosis gives hyperkalaemia</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Blood gases are a technical emergency</strong>: heparinised single-use syringe, hermetically sealed, <strong>strictly anaerobic</strong>, analysed <strong>within 1 hour, on ice</strong>, mixed gently. A sample that is <strong>late, warm or air-exposed is redrawn</strong> — not re-assayed."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Anion gap = (Na⁺ + K⁺) − (Cl⁻ + HCO₃⁻)</strong>, about <strong>12 ± 2</strong>. <strong>Raised in ketoacidosis</strong> (unmeasured anions); <strong>normal in diarrhoea</strong>, because Cl⁻ simply replaces the lost bicarbonate. For the four disorders: the <strong>pH names</strong> the acidosis or alkalosis, the parameter that explains it is the <strong>primary</strong> one, and <strong>compensation moves the other one the same way</strong> — opposite directions mean a <strong>mixed</strong> disorder."
   }
  ],
  "cards": [
@@ -56071,6 +56445,36 @@ SINA.lectures["biochem-thyroid"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>TPO does three of the seven steps</strong>: oxidation of iodide, iodination of the tyrosines, and coupling. <strong>Deiodinase, not TPO</strong>, converts T4 to T3."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The coupling rule</strong>: <strong>DIT + DIT = T4</strong> (4 iodines), <strong>DIT + MIT = T3</strong> (3). T4 is <strong>90% of what is secreted</strong>, but <strong>T3 is about 10 times more active</strong> and most of it is made in the peripheral tissues from T4."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Do not confuse the two globulins</strong>: <strong>thyroglobulin</strong> is the storage protein inside the colloid; <strong>TBG</strong> is the dominant plasma carrier, made by the liver. The others are <strong>TBPA (transthyretin)</strong> and albumin. <strong>Only the free fraction is active</strong>, so FT4 and FT3 are what is measured."
+  },
+  {
+   "t": "note",
+   "html": "The follicular cell takes up iodide by <strong>active transport, to 30 times the blood concentration</strong> — the step that makes a radioactive iodine scan possible."
+  },
+  {
+   "t": "note",
+   "html": "<strong>TSH has two chains</strong>: an <strong>alpha chain shared with LH, FSH and hCG</strong>, and a <strong>specific beta chain</strong> — which is what modern assays measure, to avoid false positives. TSH drives every step of synthesis."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Hyper against hypo</strong>: weight loss with the appetite kept, heat intolerance, <strong>hand tremor</strong> (the sign strongly in favour), tachycardia — against weight gain, feeling cold, intellectual slowing, constipation, dry pale skin and puffy eyes."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Proptosis is autoimmune inflammation and swelling of the retro-orbital tissues</strong>, not contraction of the orbital muscles as the slide says. A <strong>goitre can go with either</strong> hyper- or hypothyroidism: the morphological and the endocrine problem are independent."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -56986,6 +57390,32 @@ SINA.lectures["biochem-tutorial-1"] = {
    "followUps": {}
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The order of draw</strong>: <strong>1 red</strong> dry · <strong>2 sky blue</strong> citrate · <strong>3 yellow</strong> gel or clot activator · <strong>4 green</strong> heparin · <strong>5 purple</strong> EDTA · 6 grey antiglycolytic · 7 thrombin last. The order exists to stop carry-over: <strong>EDTA carried into the next tube gives a falsely high potassium and a falsely low calcium</strong>."
+  },
+  {
+   "t": "note",
+   "html": "The <strong>citrate tube must be filled</strong>: the ratio is <strong>1 volume of citrate to 4 volumes of blood</strong>, so an underfilled tube changes the result. <strong>EDTA is forbidden for the ionogram</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Pseudo-hyperkalaemia</strong>: a tube left overnight in a car, unseparated and cold, leaks potassium out of the cells — the cold stops the Na⁺/K⁺ pump and speeds the leak. <strong>Potassium above 6.5 mmol/L is life-threatening</strong>, so the biochemist telephones at once, <strong>and the sample is taken again</strong> — re-assaying the same tube only repeats the false value."
+  },
+  {
+   "t": "note",
+   "html": "<strong>What causes haemolysis</strong>: a tourniquet <strong>too tight, too close or on too long</strong>; sampling <strong>with a syringe</strong> instead of the vacuum system; a <strong>small, distal or multi-punctured vein</strong>; shaking instead of mixing calmly; long transport. <strong>A short tourniquet time is not a cause</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The equipment is an in vitro diagnostic device</strong>: it needs a <strong>CE marking</strong> (FDA in the United States), it must meet <strong>norm EN/MN 14820</strong>, it is <strong>single-use</strong>, and it must be used within its stated conditions and limits, including the expiry date."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Transport and storage</strong>: analyse <strong>within 2 hours</strong>; <strong>4 to 8 °C</strong> if delayed; protect <strong>bilirubin from light</strong>; tubes travel <strong>upright</strong>. <strong>Internal quality control checks only the analytical phase</strong>, so it never catches a pre-analytical error."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -57728,6 +58158,32 @@ SINA.lectures["biochem-tutorial-2"] = {
    "level": "vignette",
    "sec": "s5",
    "followUps": {}
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Read FT4 and TSH together, always</strong>: <strong>FT4 low, TSH high</strong> → primary (peripheral) hypothyroidism · <strong>both low</strong> → <strong>central</strong> hypothyroidism · <strong>FT4 high, TSH low</strong> → peripheral hyperthyroidism · <strong>both high</strong> → central hyperthyroidism. <strong>Both moving the same way means the problem is above the thyroid</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The TRH test separates the two central causes</strong>: inject TRH and assay TSH. <strong>TSH rises → tertiary</strong> (hypothalamic, the response delayed and still climbing at 60 min); <strong>flat → secondary</strong> (pituitary)."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Why hypothyroidism raises cholesterol</strong>: the basal metabolic rate falls, <strong>acetyl-CoA is no longer used in the Krebs cycle</strong>, and the excess is diverted into <strong>cholesterol synthesis</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Graves against Hashimoto</strong>: hyper against hypo, and <strong>anti-TSH receptor antibodies</strong> against <strong>anti-thyroglobulin, anti-microsomal and anti-peroxidase</strong>. FT3 or FT4 alone can never show an autoimmune cause."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Amiodarone contains iodine</strong> and can cause hyper- or hypothyroidism <strong>at any time</strong>. Check TSH <strong>before starting, every six months on treatment, and for up to a year after stopping</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Congenital hypothyroidism explains both signs</strong>: the <strong>dwarfism is disharmonious</strong>, because thyroid hormone activates GH transcription at the growth plate and drives bone mineralisation; the <strong>cretinism</strong> follows from its role in neuron formation, brain maturation from fetal life, and myelination."
   }
  ],
  "cards": [
@@ -58559,6 +59015,28 @@ SINA.lectures["biochem-tutorial-3"] = {
    "level": "application",
    "sec": "s5",
    "followUps": {}
+  }
+ ],
+ "highYield": [
+  {
+   "t": "clinic",
+   "html": "<strong>Every Cushing sign is one cortisol action</strong>: central obesity and buffalo hump = fat redistributed · <strong>hypertension</strong> = <strong>cortisol's own</strong> sodium and water retention · diabetes = its hyperglycaemic effect · <strong>amyotrophy</strong> = its proteolytic effect. For the positive diagnosis: <strong>plasma cortisol and the blood ionogram</strong>; ACTH comes afterwards, to find the cause."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Addison in five results</strong>: cortisol <strong>low</strong>, aldosterone <strong>low</strong>, urinary 17-ketosteroids and 17-hydroxysteroids low, <strong>ACTH high</strong>, <strong>Na⁺ low and K⁺ high</strong> — the missing aldosterone also explaining the hypotension."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why Addison pigments and Sheehan does not</strong>: low cortisol raises ACTH, and ACTH shares the precursor <strong>POMC</strong> with <strong>α-MSH</strong>, so more ACTH means more α-MSH. <strong>A pituitary failure has a low ACTH and no pigmentation</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Diagnosing 21-hydroxylase deficiency</strong>: assay <strong>17-hydroxyprogesterone</strong>, which accumulates upstream of the block — a high level strongly suggests it and the <strong>gene analysis confirms</strong> it. <strong>Cortisol and aldosterone assays are not needed</strong>. The androgens feed back only on FSH and LH, so <strong>ACTH keeps rising and the cortex hypertrophies</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Hormone-dependent breast cancer</strong>: about <strong>70%</strong> carry oestrogen receptors. <strong>After the menopause the only source of oestrogen is aromatase</strong> in peripheral tissue turning adrenal androgens into oestrogens — which is why <strong>only an anti-aromatase</strong> reaches it then."
   }
  ],
  "cards": [
@@ -59644,6 +60122,32 @@ SINA.lectures["biochem-tutorial-4"] = {
     "label": "Tutorial 4"
    },
    "followUps": {}
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The fractions and what sits in them</strong>: prealbumin ahead of albumin · <strong>alpha-1</strong> orosomucoid and α₁-antitrypsin · <strong>alpha-2</strong> haptoglobin and α₂-macroglobulin · <strong>beta-1</strong> haemopexin and <strong>transferrin</strong> · <strong>beta-2</strong> complement C3 and C4 · <strong>gamma</strong> immunoglobulins."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>A low alpha-2</strong> points at haptoglobin: assay it, and a result <strong>below 0.1 g/L</strong> means <strong>intravascular haemolysis</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Hypoalbuminaemia with a beta-gamma block</strong> is <strong>cirrhosis</strong>: albumin falls with hepatic synthesis while <strong>polyclonal IgA fills the trough</strong> between the beta and gamma peaks."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>A narrow peak in gamma with the polyclonal immunoglobulins falling</strong> is a <strong>monoclonal component</strong> — type it by <strong>immunofixation</strong>. <strong>IgG, IgA or light chains alone → myeloma</strong>; <strong>IgM → Waldenström disease or non-Hodgkin lymphoma</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>CRP appears on a trace only from 100 to 150 mg/L</strong>, in the gamma zone — so an ordinary inflammatory CRP is invisible there, and a <strong>broad polyclonal gamma dome</strong> is what inflammation actually looks like."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Sample rules</strong>: <strong>fresh serum</strong>, kept <strong>less than a week at 4 °C</strong>, <strong>never haemolysed</strong>. Capillary zone electrophoresis is the newer technique — fast, fully automated, each serum run independently."
   }
  ],
  "cards": [
@@ -60790,6 +61294,24 @@ SINA.lectures["biochem-tutorial-6"] = {
    "level": "vignette",
    "sec": "s8",
    "followUps": {}
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Where the two transaminases live</strong>: <strong>AST</strong> in liver, heart, muscle and kidney, in both <strong>cytoplasm and mitochondria</strong>; <strong>ALT</strong> in the liver, in the <strong>cytoplasm</strong> only — which is what makes ALT the more liver-specific of the pair."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Cytolysis: what to consider first</strong> — acute viral hepatitis, cirrhosis, liver cancer. What settles it: a <strong>low albumin with a beta-gamma block</strong>, a <strong>normal alpha-fetoprotein</strong> and a <strong>negative serology</strong> together point at <strong>cirrhosis</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>A cholestatic picture without alcohol or drugs</strong>: GGT <strong>30 times</strong> normal against transaminases only 4 to 5 times, conjugated bilirubin and a high cholesterol. With <strong>no dilated bile duct</strong>, raised beta and gamma globulins and <strong>negative B and C serology</strong>, the answer is <strong>primary biliary cirrhosis</strong>, now called primary biliary cholangitis."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The reading order for any liver case</strong>: is the picture <strong>cytolytic</strong> (transaminases dominant) or <strong>cholestatic</strong> (GGT and ALP dominant)? Then ask what the liver still <strong>makes</strong> — albumin and prothrombin time — before naming a disease."
   }
  ],
  "cards": [

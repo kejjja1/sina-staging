@@ -243,8 +243,9 @@
 
   /* ---------- what a message carries ----------
      Links travel at the start of the text, so the room rules need no new field:
-     ⟦r:key⟧ a reply to that message, ⟦q:lectureId:questionKey⟧ a Sina question, ⟦p:id⟧ a picture stored under pics/id. */
-  var TAG = /^⟦([qrp]):([\w:-]{1,100})⟧\s*/, PENDING = "sina:chatQ";
+     ⟦r:key⟧ a reply to that message, ⟦q:lectureId:questionKey⟧ a Sina question, ⟦p:id⟧ a picture stored under pics/id,
+     ⟦d:id⟧ a set of flashcards stored under decks/id. */
+  var TAG = /^⟦([qrpd]):([\w:-]{1,100})⟧\s*/, PENDING = "sina:chatQ";
   function parse(x) {
     var o = { rest: String(x || "") }, m;
     while ((m = TAG.exec(o.rest))) { if (!o[m[1]]) o[m[1]] = m[2]; o.rest = o.rest.slice(m[0].length); }
@@ -252,7 +253,7 @@
     return o;
   }
   /* one line for a reply excerpt or a report */
-  function gist(x) { var P = parse(x), t = P.rest.replace(/\s+/g, " ").trim(); return t ? (t.length > 90 ? t.slice(0, 87) + "…" : t) : P.p ? "Picture" : P.q ? "Question" : ""; }
+  function gist(x) { var P = parse(x), t = P.rest.replace(/\s+/g, " ").trim(); return t ? (t.length > 90 ? t.slice(0, 87) + "…" : t) : P.p ? "Picture" : P.q ? "Question" : P.d ? "Flashcards" : ""; }
   function qKeyOf(q) { var S = window.SINA || {}, t = (q.q || "") + "|" + (q.options || []).join("|"), h = 5381; for (var i = 0; i < t.length; i++) h = ((h * 33) ^ t.charCodeAt(i)) >>> 0; var k = h.toString(36); return (S.qAlias && S.qAlias[k]) || k; }
   function findQ(lid, key) {
     var S = window.SINA || {}, L = S.lectures && S.lectures[lid], P = !L && (S.papers || []).filter(function (x) { return x.id === lid; })[0];   /* a lecture, or a past paper */
@@ -283,11 +284,12 @@
     var P = parse(x);
     return (P.q ? qCard(P.q[0], P.q[1], "a") : "") +
       (P.p ? '<button type="button" class="cm-pic" data-p="' + esc(P.p) + '" aria-label="Open the picture"><span class="cm-pic-st">Loading picture…</span></button>' : "") +
-      (P.rest || (!P.q && !P.p) ? '<p class="cm-x">' + linkify(esc(P.rest)) + "</p>" : "");
+      (P.d ? '<button type="button" class="cm-deck" data-d="' + esc(P.d) + '"><span class="cd-k">Flashcards</span><span class="cd-t">Opening…</span></button>' : "") +
+      (P.rest || (!P.q && !P.p && !P.d) ? '<p class="cm-x">' + linkify(esc(P.rest)) + "</p>" : "");
   }
   function msgHTML(m, key, parentHTML) {
     var mine = m.u === uid, P = parse(m.x), more = plus();
-    return '<li class="cm' + (mine ? " mine" : "") + '" data-k="' + esc(key) + '" data-u="' + esc(m.u || "") + '"' + (P.p ? ' data-p="' + esc(P.p) + '"' : "") + '><p class="cm-h"><span class="cm-n">' + esc(m.n || "?") + "</span>" + (m.a ? '<span class="cm-acc" title="Sina account">✓</span>' : "") + '<time>' + (m.t ? fmtTime(m.t) : "") + "</time>" +
+    return '<li class="cm' + (mine ? " mine" : "") + '" data-k="' + esc(key) + '" data-u="' + esc(m.u || "") + '"' + (P.p ? ' data-p="' + esc(P.p) + '"' : "") + (P.d ? ' data-d="' + esc(P.d) + '"' : "") + '><p class="cm-h"><span class="cm-n">' + esc(m.n || "?") + "</span>" + (m.a ? '<span class="cm-acc" title="Sina account">✓</span>' : "") + '<time>' + (m.t ? fmtTime(m.t) : "") + "</time>" +
       (isMod() ? '<button type="button" class="cm-del" aria-label="Delete this message" title="Delete">&times;</button>' : "") + "</p>" +
       (P.r ? '<button type="button" class="cm-par" data-to="' + esc(P.r) + '">' + parentHTML(P.r) + "</button>" : "") +
       bodyHTML(m.x) +
@@ -351,9 +353,138 @@
   }
   function watchPics(root) {
     var io = "IntersectionObserver" in window ? new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { io.unobserve(e.target); fillPic(e.target); } }); }, { root: root, rootMargin: "200px" }) : null;
-    return function (el) { el.querySelectorAll(".cm-pic").forEach(function (b) { if (io) io.observe(b); else fillPic(b); }); };
+    return function (el) {
+      el.querySelectorAll(".cm-pic").forEach(function (b) { if (io) io.observe(b); else fillPic(b); });
+      el.querySelectorAll(".cm-deck").forEach(function (b) { deckFill(b); });
+    };
   }
   /* full size, over the page; Escape or the button closes it and focus goes back */
+  /* ---------- shared flashcards ----------
+     A student can put their own cards for one lecture into a thread. The set is written to decks/<id>; the post
+     carries ⟦d:<id>⟧, the same way a picture is carried. Anyone reading the thread can look through the cards and
+     add them to their own, where they are scheduled like any card they wrote themselves.
+     Caps match community/chat-rules.json, so the database refuses anything this lets through: 100 cards,
+     front 300, back 600, extra 600, title 90. */
+  var DECK_MAX = 100, DF = 300, DB_ = 600;
+  var deckCache = {};
+
+  function deckFill(btn) {
+    var id = btn.dataset.d; if (!id) return;
+    var put = function (d) {
+      if (!d || !d.c) { btn.innerHTML = '<span class="cd-k">Flashcards</span><span class="cd-t">These cards were removed</span>'; btn.disabled = true; btn.classList.add("gone"); return; }
+      var n = deckCards(d).length;
+      btn.innerHTML = '<span class="cd-k">Flashcards · ' + esc(d.n || "?") + "</span><span class=\"cd-t\">" + esc(d.ti || "Cards") + '</span><span class="cd-n">' + n + " card" + (n === 1 ? "" : "s") + "</span>";
+    };
+    if (deckCache[id]) return put(deckCache[id]);
+    ready().then(function () { return db.ref("decks/" + id).once("value"); })
+      .then(function (sn) { var v = sn.val(); if (v) deckCache[id] = v; put(v); },
+            function () { btn.innerHTML = '<span class="cd-k">Flashcards</span><span class="cd-t">Could not load these cards</span>'; });
+  }
+  function deckCards(d) {
+    var out = [], c = (d && d.c) || [];
+    (c.length === undefined ? Object.keys(c).map(function (k) { return c[k]; }) : c).forEach(function (x) {
+      if (x && x.f && x.b) out.push({ f: String(x.f), b: String(x.b), x: String(x.x || "") });
+    });
+    return out.slice(0, DECK_MAX);
+  }
+  /* the sheet that opens from a shared set, and the preview before sending: the same cards, the same look */
+  function deckSheet(d, opt) {
+    opt = opt || {};
+    var cards = deckCards(d), A = window.SinaApp || {}, known = !A.hasLecture || A.hasLecture(d.lid);
+    var v = document.createElement("div");
+    v.className = "ch-lb deck"; v.setAttribute("role", "dialog"); v.setAttribute("aria-modal", "true"); v.setAttribute("aria-label", "Shared flashcards");
+    v.innerHTML = '<div class="dk-box"><button type="button" class="ch-lb-x" aria-label="Close">&times;</button>' +
+      '<p class="dk-k">' + (opt.preview ? "Ready to send" : "Flashcards from " + esc(d.n || "a student")) + "</p>" +
+      "<h2>" + esc(d.ti || "Cards") + "</h2>" +
+      '<p class="meta">' + cards.length + " card" + (cards.length === 1 ? "" : "s") + (function () {
+        var lec = (A.lectureTitle && A.lectureTitle(d.lid)) || d.lid;
+        if (!known) return " · this lecture is not in your year";
+        return lec && String(lec) !== String(d.ti) ? " · " + esc(lec) : "";   /* the title is usually the lecture's own name already */
+      })() + "</p>" +
+      '<ol class="dk-list">' + cards.map(function (c) {
+        return "<li><p class=\"dk-f\">" + esc(c.f) + '</p><p class="dk-b">' + esc(c.b) + "</p>" + (c.x ? '<p class="dk-x">' + esc(c.x) + "</p>" : "") + "</li>";
+      }).join("") + "</ol>" +
+      '<div class="dk-foot">' + (opt.preview ? '<button type="button" class="btn primary" id="dk-ok">Looks right</button><button type="button" class="btn" id="dk-no">Remove</button>'
+        : known ? '<button type="button" class="btn primary" id="dk-add">Add to my cards</button>' : '<p class="meta">You can read them here. Adding them needs the lecture to be in your year.</p>') +
+      "</div></div>";
+    document.body.appendChild(v);
+    var close = function () { v.remove(); document.removeEventListener("keydown", key); };
+    var key = function (e) { if (e.key === "Escape") close(); };
+    document.addEventListener("keydown", key);
+    v.onclick = function (e) { if (e.target === v || e.target.closest(".ch-lb-x")) close(); };
+    var add = v.querySelector("#dk-add");
+    if (add) add.onclick = function () {
+      var r = (A.takeCards && A.takeCards({ lid: d.lid, c: cards })) || { added: 0, skipped: 0 };
+      close();
+      toast(r.added ? r.added + " card" + (r.added === 1 ? "" : "s") + " added to " + ((A.lectureTitle && A.lectureTitle(d.lid)) || "that lecture") + (r.skipped ? ", " + r.skipped + " you already had" : "") + "."
+        : r.skipped ? "You already have " + (r.skipped === 1 ? "that card" : "all of these cards") + "." : "Nothing to add.");
+    };
+    var ok = v.querySelector("#dk-ok"); if (ok) { ok.onclick = close; ok.focus(); }
+    var no = v.querySelector("#dk-no"); if (no) no.onclick = function () { close(); if (opt.onRemove) opt.onRemove(); };
+    if (!ok) (add || v.querySelector(".ch-lb-x")).focus();
+  }
+  function deckOpen(btn) {
+    var id = btn.dataset.d; if (!id) return;
+    if (deckCache[id]) return deckSheet(deckCache[id]);
+    ready().then(function () { return db.ref("decks/" + id).once("value"); }).then(function (sn) {
+      var v = sn.val(); if (!v) { toast("These cards were removed."); return; }
+      deckCache[id] = v; deckSheet(v);
+    }, function () { toast("Could not open these cards. Try again in a moment."); });
+  }
+  /* choosing what to share: one lecture, then the cards within it */
+  function deckPicker(onPick) {
+    var A = window.SinaApp || {}, groups = (A.myDecks && A.myDecks()) || [];
+    if (!groups.length) { toast("You have no cards of your own yet. Make one from a lecture's flashcards first."); return; }
+    var v = document.createElement("div");
+    v.className = "ch-lb deck"; v.setAttribute("role", "dialog"); v.setAttribute("aria-modal", "true"); v.setAttribute("aria-label", "Share your flashcards");
+    var step = 1, g = null, picked = {};
+    function draw() {
+      if (step === 1) {
+        v.innerHTML = '<div class="dk-box"><button type="button" class="ch-lb-x" aria-label="Close">&times;</button><p class="dk-k">Share your flashcards</p><h2>Which lecture?</h2>' +
+          '<p class="meta">Only cards you wrote yourself. The lecture\u2019s own cards are already on Sina for everyone.</p>' +
+          '<ul class="dk-pick">' + groups.map(function (x, i) {
+            return '<li><button type="button" data-g="' + i + '"><span class="dp-t">' + esc(x.title) + '</span><span class="dp-n">' + x.cards.length + " card" + (x.cards.length === 1 ? "" : "s") + "</span></button></li>";
+          }).join("") + "</ul></div>";
+      } else {
+        var on = g.cards.filter(function (c) { return picked[c.id]; }).length;
+        v.innerHTML = '<div class="dk-box"><button type="button" class="ch-lb-x" aria-label="Close">&times;</button><p class="dk-k">' + esc(g.title) + "</p><h2>Which cards?</h2>" +
+          '<p class="meta">' + on + " of " + g.cards.length + " chosen" + (g.cards.length > DECK_MAX ? " · at most " + DECK_MAX + " can be shared at once" : "") + "</p>" +
+          '<ul class="dk-pick cards">' + g.cards.map(function (c) {
+            return '<li><label><input type="checkbox" data-c="' + esc(c.id) + '"' + (picked[c.id] ? " checked" : "") + '><span class="dp-t">' + esc(c.f) + '</span><span class="dp-b">' + esc(c.b) + "</span></label></li>";
+          }).join("") + "</ul>" +
+          '<div class="dk-foot"><button type="button" class="btn primary" id="dk-go"' + (on ? "" : " disabled") + ">Attach " + on + " card" + (on === 1 ? "" : "s") + '</button><button type="button" class="btn" id="dk-back">Back</button></div></div>';
+      }
+    }
+    draw(); document.body.appendChild(v);
+    var close = function () { v.remove(); document.removeEventListener("keydown", key); };
+    var key = function (e) { if (e.key === "Escape") close(); };
+    document.addEventListener("keydown", key);
+    v.addEventListener("change", function (e) {
+      var cb = e.target.closest && e.target.closest("[data-c]"); if (!cb) return;
+      if (cb.checked && g.cards.filter(function (c) { return picked[c.id]; }).length >= DECK_MAX) { cb.checked = false; toast("At most " + DECK_MAX + " cards at a time."); return; }
+      picked[cb.dataset.c] = cb.checked; var f = v.querySelector("#dk-go");
+      var on = g.cards.filter(function (c) { return picked[c.id]; }).length;
+      if (f) { f.disabled = !on; f.textContent = "Attach " + on + " card" + (on === 1 ? "" : "s"); }
+      var m = v.querySelector(".meta"); if (m) m.textContent = on + " of " + g.cards.length + " chosen";
+    });
+    v.addEventListener("click", function (e) {
+      if (e.target === v || e.target.closest(".ch-lb-x")) return close();
+      var gb = e.target.closest && e.target.closest("[data-g]");
+      if (gb) { g = groups[+gb.dataset.g]; picked = {}; g.cards.slice(0, DECK_MAX).forEach(function (c) { picked[c.id] = true; }); step = 2; draw(); return; }
+      if (e.target.closest("#dk-back")) { step = 1; g = null; draw(); return; }
+      if (e.target.closest("#dk-go")) {
+        var cards = g.cards.filter(function (c) { return picked[c.id]; }).slice(0, DECK_MAX).map(function (c) {
+          return { f: String(c.f).slice(0, DF), b: String(c.b).slice(0, DB_), x: String(c.x || "").slice(0, DB_) };
+        });
+        if (!cards.length) return;
+        var bad = cards.some(function (c) { return hasLink(c.f) || hasLink(c.b) || hasLink(c.x); });
+        if (bad) { toast("Cards with web addresses in them cannot be shared."); return; }
+        close(); onPick({ lid: g.lid, ti: String(g.title).slice(0, 90), c: cards });
+      }
+    });
+    (v.querySelector("[data-g]") || v.querySelector(".ch-lb-x")).focus();
+  }
+
   function lightbox(src, from) {
     var d = document.createElement("div"); d.className = "ch-lb"; d.setAttribute("role", "dialog"); d.setAttribute("aria-modal", "true"); d.setAttribute("aria-label", "Picture");
     d.innerHTML = '<button type="button" class="ch-lb-x" aria-label="Close">&times;</button><img alt="Picture sent in the chat">';
@@ -434,7 +565,7 @@
       var el = t.closest(".cm"); if (!el) return; var k = el.dataset.k, m = msgs[k] || {};
       if (t.closest(".cm-del") && isMod()) {
         if (!confirm("Delete this message for everyone?")) return;
-        var up = {}; up[o.base + "/" + k] = null; if (el.dataset.p) up["pics/" + el.dataset.p] = null;
+        var up = {}; up[o.base + "/" + k] = null; if (el.dataset.p) up["pics/" + el.dataset.p] = null; if (el.dataset.d) up["decks/" + el.dataset.d] = null;
         db.ref().update(up).catch(function () { db.ref(o.base + "/" + k).remove().catch(function () { alert("Could not delete: this account is not allowed to."); }); });
         return;
       }
@@ -443,6 +574,7 @@
       if (t.closest(".cm-rc")) { var r = (kids[k] || [])[0], re = r && li(r); if (re) flash(re); return; }
       if (t.closest(".cm-rep") && o.onReply) { o.onReply(k, m); return; }
       if (t.closest(".cm-rpt")) { report(o.base + "/" + k, m); return; }
+      var dk = t.closest(".cm-deck"); if (dk) { deckOpen(dk); return; }
       var pic = t.closest(".cm-pic"); if (pic) { var img = pic.querySelector("img"); if (img) lightbox(img.src, pic); }
     });
     return { msgs: msgs };
@@ -452,7 +584,7 @@
      o: { form, base, room, label, extra(up, now), sent(), askQ: true for "I'm confused" questions } */
   function composer(o) {
     var form = o.form, ta = form.querySelector("textarea"), err = form.querySelector(".ch-err"), att = form.querySelector(".ch-att"), btn = form.querySelector("[type=submit]");
-    var DRAFT = "sina:chatDraft:" + o.base, reply = null, pic = null, lastSend = 0;
+    var DRAFT = "sina:chatDraft:" + o.base, reply = null, pic = null, deck = null, lastSend = 0;
     try { ta.value = sessionStorage.getItem(DRAFT) || ""; } catch (e) {}
     function grow() { ta.style.height = "auto"; ta.style.height = Math.min(ta.scrollHeight, 140) + "px"; }
     ta.addEventListener("input", function () { grow(); try { sessionStorage.setItem(DRAFT, ta.value); } catch (e) {} });
@@ -464,13 +596,16 @@
       if (pq && !findQ(pq.l, pq.k)) pq = null;
       if (reply) h += '<div class="ch-chip"><span class="cp-k">Replying to ' + esc(reply.n || "?") + '</span><span class="cp-x">' + esc(gist(reply.x)) + '</span><button type="button" class="ch-att-x" data-x="r" aria-label="Cancel the reply">&times;</button></div>';
       if (pq) h += '<div class="ch-chip q">' + qCard(pq.l, pq.k, "div") + '<button type="button" class="ch-att-x" data-x="q" aria-label="Remove the question">&times;</button></div>';
+      if (deck) h += '<div class="ch-chip dk"><span class="cp-k">' + deck.c.length + ' flashcard' + (deck.c.length === 1 ? "" : "s") + '</span><span class="cp-x">' + esc(deck.ti) + '</span><button type="button" class="ch-att-see" data-see="d">See them</button><button type="button" class="ch-att-x" data-x="d" aria-label="Remove the cards">&times;</button></div>';
       if (pic) h += '<div class="ch-chip pic"><img alt="Picture to send" src="' + pic.d + '"><span class="cp-x">Picture, ' + Math.round(pic.d.length * 0.75 / 1024) + ' KB</span><button type="button" class="ch-att-x" data-x="p" aria-label="Remove the picture">&times;</button></div>';
       att.innerHTML = h; att.hidden = !h;
-      ta.placeholder = reply ? "Reply to " + (reply.n || "?") : pq ? "What confuses you about it?" : pic ? "Add a caption (optional)" : "Message " + o.label;
+      ta.placeholder = reply ? "Reply to " + (reply.n || "?") : pq ? "What confuses you about it?" : pic || deck ? "Add a note (optional)" : "Message " + o.label;
     }
     att.onclick = function (e) {
+      var see = e.target.closest && e.target.closest(".ch-att-see");
+      if (see) { if (deck) deckSheet(deck, { preview: true, onRemove: function () { deck = null; show(); ta.focus(); } }); return; }
       var x = e.target.closest && e.target.closest(".ch-att-x"); if (!x) return;
-      if (x.dataset.x === "r") reply = null; else if (x.dataset.x === "q") setPending(null); else pic = null;
+      if (x.dataset.x === "r") reply = null; else if (x.dataset.x === "q") setPending(null); else if (x.dataset.x === "d") deck = null; else pic = null;
       show(); ta.focus();
     };
     show();
@@ -486,46 +621,58 @@
       shrink(f).then(function (p) { pic = p; show(); ta.focus(); }, function (e2) { err.textContent = e2.message; }).then(function () { if (pb) pb.disabled = false; });
     }
     if (pf) pf.onchange = function () { var f = pf.files && pf.files[0]; pf.value = ""; take(f); };
+    var dbtn = form.querySelector(".ch-deck-btn");
+    if (dbtn) dbtn.onclick = function () {
+      if (!hasAcct()) { err.textContent = "Sharing cards is for students logged in to a Sina account."; return; }
+      err.textContent = "";
+      deckPicker(function (d) { deck = d; show(); ta.focus(); });
+    };
     /* a picture can also be pasted into the box or dropped on it */
     if (pb) picIn(form, ta, take);
     form.onsubmit = function (e) {
       e.preventDefault(); err.textContent = "";
       var text = ta.value.trim(), pq = o.askQ ? pending() : null;
       if (pq && !findQ(pq.l, pq.k)) pq = null;
-      if (!text && !pq && !pic) return;
+      if (!text && !pq && !pic && !deck) return;
       if (Date.now() - lastSend < 3000) { err.textContent = "Wait a few seconds between messages."; return; }
       if (hasLink(text) && !isMod() && !/^tposts\//.test(o.base)) { err.textContent = "Links can’t be posted in the chat. Name the lecture, page or resource instead."; return; }
       if (o.room && myRooms().indexOf(o.room) < 0) { err.textContent = "Log in to your Sina account to write here."; return; }
       if (pic && !hasAcct()) { err.textContent = "Pictures are for students logged in to a Sina account."; return; }
+      if (deck && !hasAcct()) { err.textContent = "Sharing cards is for students logged in to a Sina account."; return; }
       btn.disabled = true;
-      var sending = pic;
+      var sending = pic, sendDeck = deck;
       ready().then(function () {
         var now = fb.database.ServerValue.TIMESTAMP, key = db.ref(o.base).push().key, up = {}, picId = sending ? db.ref("pics").push().key : "";
-        var tags = (reply ? "⟦r:" + reply.k + "⟧ " : "") + (pq ? "⟦q:" + pq.l + ":" + pq.k + "⟧ " : "") + (picId ? "⟦p:" + picId + "⟧ " : "");
+        var dkId = sendDeck ? db.ref("decks").push().key : "";
+        var tags = (reply ? "⟦r:" + reply.k + "⟧ " : "") + (pq ? "⟦q:" + pq.l + ":" + pq.k + "⟧ " : "") + (picId ? "⟦p:" + picId + "⟧ " : "") + (dkId ? "⟦d:" + dkId + "⟧ " : "");
         up[o.base + "/" + key] = { u: uid, n: myName(), x: tags + text.slice(0, MAX - tags.length), t: now, a: hasAcct() };
         up["lastPost/" + uid] = now;   /* the database rules use this to refuse floods */
         if (picId) { up["pics/" + picId] = { u: uid, d: sending.d, w: sending.w, h: sending.h, t: now }; up["lastPic/" + uid] = now; }
+        if (dkId) up["decks/" + dkId] = { u: uid, n: myName(), ti: sendDeck.ti, lid: sendDeck.lid, c: sendDeck.c, t: now };
         if (o.extra) o.extra(up, now);
         return db.ref().update(up);
       }).then(function () {
-        lastSend = Date.now(); if (pq) setPending(null); reply = null; pic = null; show();
+        lastSend = Date.now(); if (pq) setPending(null); reply = null; pic = null; deck = null; show();
         ta.value = ""; grow(); try { sessionStorage.removeItem(DRAFT); } catch (e2) {}
         ta.focus(); var nm = document.getElementById("ch-name"); if (nm) nm.textContent = myName();
         if (o.sent) o.sent();
       }, function () {
         /* nothing was written: the text, reply and picture stay, so Send again retries the same message */
-        err.textContent = sending ? "Not sent. Pictures need about 15 seconds between them, so try again shortly." : "Not sent. Wait a few seconds and try again.";
+        err.textContent = sending ? "Not sent. Pictures need about 15 seconds between them, so try again shortly."
+          : sendDeck ? "Not sent. The cards stay attached, so try Send again in a moment."
+          : "Not sent. Wait a few seconds and try again.";
       }).then(function () { btn.disabled = false; });
     };
     return { reply: function (k, m) { reply = { k: k, n: m.n, x: m.x }; show(); ta.focus(); } };
   }
-  function formHTML(label, room) {
+  function formHTML(label, room, decks) {
     var pics = plus();
     return '<form class="ch-form" id="ch-form"><div class="ch-me">Posting as <b id="ch-name">' + esc(myName()) + '</b> <button type="button" class="linkbtn" id="ch-rename">change</button></div>' +
       '<div class="ch-att" hidden></div>' +
       '<div class="ch-row">' + (pics ? '<button type="button" class="ch-pic-btn" aria-label="Add a picture" title="' + (hasAcct() ? "Add a picture" : "Pictures: Sina accounts only") + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3l1.6-2.2h6.8L17 7h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="12.5" r="3.4" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></button><input type="file" class="ch-file" accept="image/*" hidden>' : "") +
+      (decks && pics ? '<button type="button" class="ch-deck-btn" aria-label="Share flashcards" title="' + (hasAcct() ? "Share your flashcards" : "Sharing cards: Sina accounts only") + '"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="13" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 4h11a2 2 0 0 1 2 2v10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>' : "") +
       '<textarea rows="1" maxlength="' + MAX + '" placeholder="Message ' + esc(label) + '" aria-label="Message"></textarea><button class="btn primary" type="submit" id="ch-send">Send</button></div>' +
-      '<p class="ch-rules">Please keep it respectful and kind!' + (pics ? " Pictures are for Sina accounts only, and the moderator can remove any of them." : "") + '</p><p class="ch-err" role="alert"></p></form>';
+      '<p class="ch-rules">Please keep it respectful and kind!' + (pics ? " Pictures are for Sina accounts only, and the moderator can remove any of them." : "") + (decks && pics ? " Cards you share can be added by anyone reading the thread." : "") + '</p><p class="ch-err" role="alert"></p></form>';
   }
 
   /* ---------- threads: one topic per thread, for example what a teacher said about the midterm ---------- */
@@ -652,7 +799,7 @@
 
   function threadView(setView, room, tid, head, tabs) {
     setView(head + tabs + '<p class="crumbs th-back"><a href="#/chat/' + room + '/threads">All threads</a></p><div id="th-head"><h2 class="th-h">Loading…</h2></div>' +
-      '<div class="ch-wrap"><ul class="ch-list th-posts" id="ch-list" aria-live="polite"><li class="ch-empty">Loading…</li></ul></div>' + formHTML("this thread") + "</div>", "Thread");
+      '<div class="ch-wrap"><ul class="ch-list th-posts" id="ch-list" aria-live="polite"><li class="ch-empty">Loading…</li></ul></div>' + formHTML("this thread", null, true) + "</div>", "Thread");
     var hd = document.getElementById("th-head"), base = "tposts/" + room + "/" + tid, form = document.getElementById("ch-form");
     form.hidden = true;
     var rn = document.getElementById("ch-rename"); if (rn) rn.onclick = function () { renaming = true; window.dispatchEvent(new Event("hashchange")); };

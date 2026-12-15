@@ -2805,6 +2805,41 @@
     Object.keys(all).forEach(function (id) { var c = all[id]; if (c && !c.del && c.lid === lid) out.push({ id: id, type: "text", front: c.front, back: c.back, extra: c.extra || "", mine: 1, t: c.t }); });
     return out.sort(function (a, b) { return a.t - b.t; });
   }
+  /* ---------- sharing a set of your own cards in a thread (js/community.js writes it to the database) ----------
+     myDecks() lists what you could share, one group per lecture; takeCards() puts a shared set into your own cards.
+     An imported card is an ordinary personal card from then on: you can edit it, delete it, and it is scheduled like the rest. */
+  function myDecks() {
+    var all = myCardsAll(), by = {};
+    Object.keys(all).forEach(function (id) {
+      var c = all[id]; if (!c || c.del || !c.lid || !c.front || !c.back) return;
+      (by[c.lid] = by[c.lid] || []).push({ id: id, f: c.front, b: c.back, x: c.extra || "", t: c.t || 0 });
+    });
+    return Object.keys(by).map(function (lid) {
+      return { lid: lid, title: lectureTitle(lid) || (S.lectures[lid] || {}).title || lid, cards: by[lid].sort(function (a, b) { return a.t - b.t; }) };
+    }).sort(function (a, b) { return b.cards.length - a.cards.length; });
+  }
+  /* the same card shared twice, or shared back to the student who wrote it, must not pile up: a card already in
+     this lecture with the same front and back is skipped, whoever it came from */
+  function takeCards(deck) {
+    var lid = deck && deck.lid, list = (deck && deck.c) || [];
+    if (!lid || !S.lectures[lid] || !list.length) return { added: 0, skipped: 0 };
+    var all = myCardsAll(), have = {}, added = 0, skipped = 0;
+    var norm = function (t) { return String(t || "").replace(/\s+/g, " ").trim().toLowerCase(); };
+    Object.keys(all).forEach(function (id) { var c = all[id]; if (c && !c.del && c.lid === lid) have[norm(c.front) + "|" + norm(c.back)] = 1; });
+    list.forEach(function (c) {
+      var f = String(c && c.f || "").trim(), b = String(c && c.b || "").trim();
+      if (!f || !b) return;
+      var k = norm(f) + "|" + norm(b);
+      if (have[k]) { skipped++; return; }
+      have[k] = 1;
+      all["my-" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6)] = {
+        lid: lid, front: f.slice(0, 300), back: b.slice(0, 600), extra: String(c.x || "").slice(0, 600), t: Date.now() + added
+      };
+      added++;
+    });
+    if (added) store.set("sina:mycards", all);
+    return { added: added, skipped: skipped };
+  }
   function myCardDialog(lid, init, onDone) {
     var v = document.createElement("div"), isNew = !init || !init.id;
     init = init || {};
@@ -3702,6 +3737,8 @@
     subjects: function () { return progSubjects(); }, midterms: function () { return progMidterms(); },
     lectureTitle: function (id) { return lectureTitle(id) || (S.lectures[id] || {}).title || id; },
     qKey: function (q) { return qKey(q); }, toast: function (m, ms) { toast(m, ms); }, redraw: function () { try { renderDrawer(); } catch (e) {} },
+    myDecks: function () { return myDecks(); }, takeCards: function (d) { return takeCards(d); },
+    hasLecture: function (lid) { return !!S.lectures[lid]; },
     clinidle: function () { try { if (!wlOn()) return null; var n = wlDay(), st = wlAll()[n]; return st && st.done && st.live ? { day: n, score: st.score, squares: wlSquares(st) } : null; } catch (e) { return null; } }
   };
   function ringSVG(pct, label) {
@@ -5160,9 +5197,34 @@
     if (gone >= 1e4) toast("You were away for " + (gone < 6e4 ? Math.round(gone / 1e3) + " seconds" : Math.round(gone / 6e4) + " min") + ". Your focus session is still running.", 5000);
   });
 
+  /* ---------- the January 2027 timetable ----------
+     One paper covers several subjects, so more than one subject can share a date: Chemistry and Biochemistry are
+     examined together on the 12th, Cell Biology and Genetics on the 15th, and so on. Dates from the faculty's
+     own schedule. Month is 0-based, so 0 is January. */
+  var EXAM_DATES = {
+    anat1: [2027, 0, 4], pubhealth1: [2027, 0, 6], physics1: [2027, 0, 8], biophys1: [2027, 0, 8],
+    chem1: [2027, 0, 12], biochem1: [2027, 0, 12], cellbio1: [2027, 0, 15], genetics1: [2027, 0, 15], term1: [2027, 0, 18],
+    anat3: [2027, 0, 4], firstaid: [2027, 0, 6], physio: [2027, 0, 8], semio: [2027, 0, 12],
+    biochem: [2027, 0, 15], history: [2027, 0, 18]
+  };
+  function examDate(sid) { var d = EXAM_DATES[sid]; return d ? new Date(d[0], d[1], d[2]) : null; }
+  /* "until Anatomy 3", or "until 4 January" when two subjects share the paper */
+  function examWhich(when) {
+    var on = examSubjects().filter(function (x) { var d = examDate(x.id); return d && +d === +when; });
+    if (on.length === 1) return on[0].name || on[0].id;
+    return when.getDate() + " " + ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][when.getMonth()];
+  }
+  /* the next paper this student sits, or the last one once they are all behind them */
+  function nextExam() {
+    var t0 = new Date(); t0.setHours(0, 0, 0, 0);
+    var mine = examSubjects().map(function (x) { return examDate(x.id); }).filter(Boolean).sort(function (a, b) { return a - b; });
+    if (!mine.length) return null;
+    var soon = mine.filter(function (d) { return d >= t0; })[0];
+    return soon || mine[mine.length - 1];
+  }
   function prepView(which) {
     if (prepStop) { prepStop(); prepStop = null; }
-    var EXAMS = new Date(2027, 0, 8), t0 = new Date(); t0.setHours(0, 0, 0, 0);
+    var EXAMS = nextExam() || new Date(2027, 0, 4), t0 = new Date(); t0.setHours(0, 0, 0, 0);
     var dEx = Math.round((EXAMS - t0) / 864e5);
     var tabs = "";
     var subs = examSubjects();
@@ -5173,7 +5235,7 @@
       subs.map(function (x) { return '<option value="' + x.id + '"' + (chosen === x ? " selected" : "") + ">" + esc(x.name || x.id) + "</option>"; }).join("") + "</select></label>";
     var rows = lm ? midRows(lm) : [], rev = store.get("sina:revised", {}), ex = store.get("sina:explain", {}), pn = store.get("sina:pomoN", {});
     var head = '<div class="pp-head"><h1>Exam preparation</h1>' +
-      (dEx >= 0 ? '<div class="pp-when"><b>' + (dEx === 0 ? "Today" : dEx === 1 ? "1 day" : dEx + " days") + "</b><span>" + (dEx === 0 ? "exams start" : "until exams start") + "</span></div>" : "") + "</div>";
+      (dEx >= 0 ? '<div class="pp-when"><b>' + (dEx === 0 ? "Today" : dEx === 1 ? "1 day" : dEx + " days") + "</b><span>" + (dEx === 0 ? "next paper" : "until " + examWhich(EXAMS)) + "</span></div>" : "") + "</div>";
     var grp = {}, lastG = null, gset = {};
     if (chosen) subLectures(chosen).forEach(function (x) { grp[x.id] = x.group; gset[x.group] = 1; });
     var nGroups = Object.keys(gset).length;

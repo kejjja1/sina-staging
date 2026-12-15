@@ -201,19 +201,28 @@ html { scrollbar-color: var(--line-strong) transparent; overflow-x: clip; }
   from { -webkit-mask-position: 0 0, 0 0; mask-position: 0 0, 0 0; }
   to { -webkit-mask-position: 64px 110.85px, 0 0; mask-position: 64px 110.85px, 0 0; }
 }
+/* Home carries the wordmark again, large, with the trace running underneath it and the heatmap beside it.
+   The header keeps its own small wordmark, so the two are deliberately different sizes and dot colours. */
 .hero-brand {
-  font-family: var(--mono);
-  font-size: .82rem;
-  font-weight: 500;
-  letter-spacing: .14em;
-  color: var(--muted);
-  display: none; /* the wordmark already sits in the header */
+  font-family: var(--serif);
+  font-size: clamp(2.4rem, 6vw, 3.6rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1;
+  color: var(--ink);
+  margin: 0;
+  display: block;
 }
+.hero-brand span { color: var(--accent); }
+.hero-grid .hero-brand { text-transform: none; }
+/* on Home the search is the full width of the hero, from under the wordmark to the end of the heatmap */
+.hero-grid .home-search { max-width: none; }
 .hero.slim h1 { font-size: clamp(2.3rem, 6.2vw, 4.4rem); max-width: 14ch; margin-bottom: 1.4rem; }
-.hero-grid { grid-template-areas: "brand art" "h art" "e art" "s art"; }
+/* the search runs the whole width, from under the wordmark to the end of the heatmap */
+.hero-grid { grid-template-areas: "brand art" "h art" "e art" "s s"; }
 .hero-grid h1 { margin-bottom: 0; }
 .hero-grid .home-search { margin-top: 1.6rem; }
-.ecg-row { grid-area: e; display: flex; align-items: center; gap: .8rem; margin-top: .7rem; max-width: 30rem; }
+.ecg-row { grid-area: e; display: flex; align-items: center; gap: .8rem; margin-top: .35rem; max-width: 30rem; }
 .hero-ecg { display: block; flex: 1 1 auto; min-width: 0; width: 100%; max-width: 26rem; height: 34px; overflow: visible; }
 .hero-ecg path { fill: none; stroke: var(--signal); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .hero-ecg .ecg-base { opacity: .45; }

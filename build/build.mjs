@@ -52,10 +52,19 @@ for (const [id, L] of Object.entries(S.lectures)) {
   (packs[sid] = packs[sid] || { lectures: {}, hl: {} }).lectures[id] = L;
 }
 const lecSub = {}, lecIdx = {}; Object.entries(S.lectures).forEach(([id, L]) => { lecSub[id] = subjOf[L.subject] ? L.subject : "misc"; lecIdx[id] = [lecSub[id], L.title || id]; });
+/* A slide folder is usually named after its lecture, but not always: a re-uploaded deck can sit in
+   its own folder (fa-neural-26). So also map every folder a lecture's own questions point at, or
+   that lecture's highlights would land in the misc pack, which no year loads, and the lines on the
+   slide would never show. */
+const slideSub = {};
+for (const [id, L] of Object.entries(S.lectures)) {
+  const re = /files\/slides\/([^/"]+)\//g; const s = JSON.stringify(L.mcqs || []); let m;
+  while ((m = re.exec(s))) if (!slideSub[m[1]]) slideSub[m[1]] = lecSub[id];
+}
 let hlLeft = 0;
 for (const [k, v] of Object.entries(S.hl || {})) {
   const m = /files\/slides\/([^/]+)\//.exec(Object.keys(v)[0] || "");
-  const sid = m && lecSub[m[1]];
+  const sid = m && (lecSub[m[1]] || slideSub[m[1]]);
   if (sid) packs[sid].hl[k] = v; else { (packs.misc = packs.misc || { lectures: {}, hl: {} }).hl[k] = v; hlLeft++; }
 }
 delete S.lectures; delete S.hl;

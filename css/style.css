@@ -2414,3 +2414,13 @@ body.fc-full #app, body.fc-full #app > *, body.fc-full .fc-panel { transform: no
 .fcard.anki .ak-x { text-align: center; }
 .fcard.anki .ak-x ul { list-style: none; padding: 0; }
 .fcard.anki .ak-x li { margin: .35rem 0; }
+/* home: this week in one line */
+.today-strip { display: flex; align-items: center; justify-content: space-between; gap: .8rem; flex-wrap: wrap; margin: .6rem 0 .2rem; padding: .55rem .8rem; border: 1px solid var(--line-strong); border-radius: 12px; color: var(--ink); text-decoration: none; font-size: .92rem; }
+.today-strip:hover { border-color: var(--ink); }
+.ts-w { display: inline-flex; gap: 4px; }
+.ts-d { width: 13px; height: 13px; border-radius: 3px; background: color-mix(in srgb, var(--ink) 8%, var(--bg)); }
+.ts-d.l1 { background: color-mix(in srgb, var(--good) 55%, var(--bg)); }
+.ts-d.l2 { background: var(--good); }
+.ts-d.fut { background: transparent; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 18%, var(--bg)); }
+.ts-d.now { outline: 1.5px solid var(--ink); outline-offset: 1px; }
+.hero a.today-strip, a.today-strip, [data-theme="dark"] a.today-strip { color: var(--ink); background: color-mix(in srgb, var(--bg) 82%, transparent); }

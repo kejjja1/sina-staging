@@ -1186,6 +1186,23 @@
     for (var i = 0; i < subs.length; i++) for (var j = 0; j < subs[i].groups.length; j++) for (var k = 0; k < subs[i].groups[j].items.length; k++) { var id = subs[i].groups[j].items[k].id; if (S.lectures[id]) return id; }
     return "";
   }
+  /* home: one slim line, streak · cards today · due tomorrow, and this week as 7 squares; tap for My progress.
+     Hidden until the student has studied at least once, so a new visitor never sees an empty grid. */
+  function todayStrip() {
+    var days = store.get("sina:days", []), fl = store.get("sina:fclog", {}), al = store.get("sina:aklog", {}), d = dayNo();
+    function cardsOn(x) { var a = al[x] || [0, 0]; return (fl[x] || 0) + (a[0] || 0) + (a[1] || 0); }
+    function dateOf(x) { var t = new Date(x * 864e5); return t.getUTCFullYear() + "-" + ("0" + (t.getUTCMonth() + 1)).slice(-2) + "-" + ("0" + t.getUTCDate()).slice(-2); }
+    var any = days.length || Object.keys(fl).length || Object.keys(al).length; if (!any) return "";
+    var stk = streakDays(), today0 = cardsOn(d), due = fcDue(d + 1) + akDue(d + 1);
+    var mon = d - ((new Date(d * 864e5).getUTCDay() + 6) % 7), DN = ["M", "T", "W", "T", "F", "S", "S"], sq = "";
+    for (var i = 0; i < 7; i++) {
+      var x = mon + i, n = cardsOn(x) + (days.indexOf(dateOf(x)) > -1 ? 1 : 0);
+      sq += '<i class="ts-d' + (x > d ? " fut" : n ? (n >= 20 ? " l2" : " l1") : "") + (x === d ? " now" : "") + '" title="' + DN[i] + '"></i>';
+    }
+    return '<a class="today-strip" href="#/progress" aria-label="Your week: ' + stk + " day streak, " + today0 + " cards today, " + due + ' due tomorrow. Open My progress.">' +
+      '<span class="ts-t">' + (stk ? '<b>' + stk + "-day streak</b> · " : "") + today0 + " card" + (today0 === 1 ? "" : "s") + " today · " + due + " due tomorrow</span>" +
+      '<span class="ts-w" aria-hidden="true">' + sq + "</span></a>";
+  }
   function homeView() {
     var sems = {}, semList = progSemesters();
     semList.forEach(function (k) { sems[k] = []; });
@@ -1219,7 +1236,7 @@
     if (!mids.length) midHTML = revCardHTML();
     var html = '<div class="wrap wide"><section class="hero slim"><div class="hero-grid"><div class="hero-text"><p class="hero-brand">Sina<span>.</span></p><h1>Study each lecture, then <em>test yourself</em> on it.</h1>' +
       '<div class="home-search"><input id="home-search" type="search" placeholder="Search a lecture, subject or past paper" aria-label="Search lectures, subjects and past papers" autocomplete="off"><div class="home-results" id="home-results" hidden></div></div></div>' + caduceusHTML() + "</div>" +
-      quickTiles() + midHTML + "</section>" +
+      todayStrip() + quickTiles() + midHTML + "</section>" +
       '<h2 id="subjects">' + esc(T("home.subjects")) + ' <span class="prog-tag">' + esc(progName()) + '</span></h2>' +
       (semList.length ? semList.map(function (k) { return '<h3 class="sem-title">' + esc(T("home.semester", { n: k.replace(/^S/, "") })) + '</h3><ul class="subject-list">' + sems[k].map(row).join("") + "</ul>"; }).join("")
         : '<div class="empty-prog"><h3>' + esc(T("home.empty.title", { name: progName() })) + '</h3><p>' + esc(T("home.empty.body")) + '</p></div>') +

@@ -11258,7 +11258,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
  "subject": "cellbio1",
  "group": "Tutorials",
  "title": "Cell biology practice MCQs: chapters 1 to 4",
- "sourceFile": "Total CMQ Cell Biology 25, with the Practice MCQs for Midterm, Self assessment chap1, Others CMQ Chap1 and Review Chap1 & 2 (Cell Biology, Pr. T. Aboussaouira, 2025)",
+ "sourceFile": "Total CMQ Cell Biology 25, with the Practice MCQs for Midterm, Self assessment chap1, Others CMQ Chap1, Others MCQs Midterm 2024 and Review Chap1 & 2 (Cell Biology, Pr. T. Aboussaouira, 2025)",
  "sourceUrl": "https://drive.google.com/file/d/1GcemnwJktFWLIad9d2HWPlhQdZ1FwTmM/view?usp=drivesdk",
  "buildNote": "<strong>A practice set built from Pr Aboussaouira's practice MCQ files.</strong> The files have no answer key. The questions are reworded so every option has a clear answer from the lectures, and each tells you how many to pick. If your professor says something different, trust your professor.",
  "summary": [
@@ -12259,6 +12259,380 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
     "Yes.",
     "Defence."
    ]
+  },
+  {
+   "q": "The inverted microscope includes:",
+   "options": [
+    "A light lamp",
+    "Modified objectives",
+    "An electron converter",
+    "A vacuum pump"
+   ],
+   "why": "Electron converters and vacuum pumps belong to electron microscopes.",
+   "tags": [
+    "Midterm 2024"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Light microscope.",
+    "Placed under the stage.",
+    "Electron microscope.",
+    "Electron microscope."
+   ]
+  },
+  {
+   "q": "Biopsy fixation for the light microscope uses:",
+   "options": [
+    "Bouin liquid",
+    "Eosin",
+    "Paraffin"
+   ],
+   "answer": 0,
+   "why": "Eosin is a stain, paraffin is for inclusion.",
+   "notes": [
+    "",
+    "Staining.",
+    "Inclusion."
+   ],
+   "tags": [
+    "Midterm 2024"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {}
+  },
+  {
+   "q": "The confocal microscope includes:",
+   "options": [
+    "An objective",
+    "A photomultiplier",
+    "A pinhole",
+    "An electron beam",
+    "A vacuum pump"
+   ],
+   "why": "It is a laser light microscope.",
+   "tags": [
+    "Midterm 2024"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Detects the light.",
+    "Removes out-of-focus light.",
+    "Electron microscope.",
+    "Electron microscope."
+   ]
+  },
+  {
+   "q": "The scanning electron microscope shows:",
+   "options": [
+    "3D images of cells",
+    "Cell surface relief",
+    "Organelles",
+    "Living cultured cells"
+   ],
+   "why": "Organelles need the TEM, living cells the inverted microscope.",
+   "tags": [
+    "Midterm 2024"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "TEM.",
+    "Inverted microscope."
+   ]
+  },
+  {
+   "q": "Steps of a blood smear include:",
+   "options": [
+    "Spreading blood on the slide",
+    "Air drying",
+    "MGG staining",
+    "Paraffin embedding"
+   ],
+   "why": "Smears are not embedded.",
+   "tags": [
+    "Midterm 2024"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "May-Grünwald Giemsa.",
+    "Biopsies only."
+   ]
+  },
+  {
+   "q": "HES staining of a section:",
+   "options": [
+    "Stains the cytoplasm pink",
+    "Stains the nucleus blue",
+    "Is a special stain"
+   ],
+   "why": "It is a routine stain.",
+   "tags": [
+    "Midterm 2024"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Eosin.",
+    "Haematein.",
+    "Routine."
+   ]
+  },
+  {
+   "q": "Cell culture needs:",
+   "options": [
+    "A nutrient medium",
+    "37 °C",
+    "A laminar flow hood",
+    "An acidic pH",
+    "Low sterility"
+   ],
+   "why": "Neutral pH and strict sterility.",
+   "tags": [
+    "Midterm 2024"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Neutral.",
+    "Strict."
+   ]
+  },
+  {
+   "q": "Cell culture steps include:",
+   "options": [
+    "Trypsinisation of the tissue",
+    "Cell counting",
+    "Adding culture medium",
+    "Cell fixation",
+    "PAS staining"
+   ],
+   "why": "Fixation and PAS are for dead tissue.",
+   "tags": [
+    "Midterm 2024"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Kills cells.",
+    "Histology."
+   ]
+  },
+  {
+   "q": "The cell membrane contains:",
+   "options": [
+    "Phospholipids",
+    "Carbohydrates",
+    "Integral proteins",
+    "Calcium",
+    "Water"
+   ],
+   "why": "Lipids, proteins and the sugar coat.",
+   "tags": [
+    "Midterm 2024"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Cell coat.",
+    "Yes.",
+    "Not a component.",
+    "Not a component."
+   ]
+  },
+  {
+   "q": "Passive transport:",
+   "options": [
+    "Uses the gradient's energy",
+    "Can use permeases",
+    "Deforms the membrane",
+    "Uses vesicles",
+    "Uses an ATPase"
+   ],
+   "why": "Vesicles and ATPases are other mechanisms.",
+   "tags": [
+    "Midterm 2024"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Facilitated diffusion.",
+    "Vesicular.",
+    "Vesicular.",
+    "Active."
+   ]
+  },
+  {
+   "q": "Active transport involves:",
+   "options": [
+    "ATP",
+    "An ATPase",
+    "Aquaporins"
+   ],
+   "why": "Aquaporins are passive.",
+   "tags": [
+    "Midterm 2024"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Pump.",
+    "Passive."
+   ]
+  },
+  {
+   "q": "The Na⁺/K⁺-ATPase:",
+   "options": [
+    "Is phosphorylated and dephosphorylated",
+    "Changes conformation",
+    "Uses ATP",
+    "Pushes K⁺ out of the cell",
+    "Deforms the membrane"
+   ],
+   "why": "It brings 2 K⁺ in and sends 3 Na⁺ out.",
+   "tags": [
+    "Midterm 2024"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "K⁺ goes in.",
+    "No."
+   ]
+  },
+  {
+   "q": "Exocytosis and endocytosis:",
+   "options": [
+    "Involve vesicles",
+    "Deform the plasma membrane",
+    "Concern small molecules",
+    "Use pumps",
+    "Use the gradient's energy"
+   ],
+   "why": "They move macromolecules and use ATP.",
+   "tags": [
+    "Midterm 2024"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Macromolecules.",
+    "No.",
+    "ATP."
+   ]
   }
  ],
  "cards": [
@@ -12300,7 +12674,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
  "verified": "15 Dec 2026",
  "examProfile": {
   "weight": 0,
-  "target": 28,
+  "target": 41,
   "styleNote": "Single-answer and choose-all questions on the slide content."
  }
 };

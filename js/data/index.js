@@ -15,7 +15,8 @@ SINA.subjects = [
         { id: "anat3-eyeball-1", title: "Anatomy of the eyeball I" },
         { id: "anat3-ocular-muscles", title: "Anatomy of the eyeball II" },
         { id: "anat3-eye-innervation", title: "Motor and sensory innervation of the eye and its appendages" },
-        { id: "anat3-ocular-clinical", title: "Vascular supply and applied anatomy of the eye" }
+        { id: "anat3-ocular-clinical", title: "Vascular supply and applied anatomy of the eye" },
+        { id: "anat3-face-orbit-practice", title: "Practice MCQs: face, eyeball, orbit and eye muscles" }
       ]},
       { name: "ENT", items: [
         { id: "anat3-nasal-cavity", title: "Anatomy of the nasal cavity" },
@@ -176,7 +177,8 @@ SINA.subjects = [
       ]},
       { name: "Case studies", items: [
         { id: "fa-case-gi-bleeding", title: "Case study: massive upper GI bleeding" },
-        { id: "fa-case-dyspnea", title: "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)" }
+        { id: "fa-case-dyspnea", title: "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)" },
+        { id: "fa-case-brain-abscess", title: "Interactive case: brain abscess and raised intracranial pressure" }
       ]}
     ] },
   { id: "pathanat", name: "Pathological Anatomy", semester: "S4", status: "live",
@@ -373,7 +375,8 @@ SINA.subjects.push(
       { name: "Tutorials", items: [
         { id: "cellbio1-tutorial-1", title: "Tutorial 1: study methods and plasma membrane" },
         { id: "cellbio1-practical-1", title: "Practical work 1: oral smear and onion epidermis" },
-        { id: "cellbio1-tutorial-2", title: "Tutorial 2: cytoskeleton, organelles, cell cycle and nucleus" }
+        { id: "cellbio1-tutorial-2", title: "Tutorial 2: cytoskeleton, organelles, cell cycle and nucleus" },
+        { id: "cellbio1-practice-mcqs", title: "Cell biology practice MCQs: chapters 1 to 4" }
       ]}
     ]},
   { id: "physics1", name: "Physics", semester: "S1", program: "y1-anglo", status: "live",
@@ -386,7 +389,8 @@ SINA.subjects.push(
         { id: "physics1-states", title: "Physical states of matter" },
         { id: "physics1-water", title: "Biophysics of water and solutions" },
         { id: "physics1-gases", title: "Biophysics of the gaseous state" },
-        { id: "physics1-energetics", title: "Energetics: work, potentials and chemical potential" }
+        { id: "physics1-energetics", title: "Energetics: work, potentials and chemical potential" },
+        { id: "physics1-exercises", title: "Physics exercises: gases, solutions and diving" }
       ]},
       { name: "Free displacements of matter", items: [
         { id: "physics1-viscosity", title: "Viscosity applied to biological fluids" },
@@ -400,7 +404,8 @@ SINA.subjects.push(
         { id: "physics1-bioelectric", title: "Bioelectric potentials: resting and action potentials" },
         { id: "physics1-circulation", title: "Biophysics of the blood circulation" },
         { id: "physics1-respiration", title: "Biophysics of respiration" },
-        { id: "physics1-acid-base", title: "Acid-base balance" }
+        { id: "physics1-acid-base", title: "Acid-base balance" },
+        { id: "physics1-acid-base-exercises", title: "Acid-base balance exercises" }
       ]}
     ]},
   { id: "biophys1", name: "Biophysics", semester: "S1", program: "y1-anglo", status: "live",
@@ -411,11 +416,13 @@ SINA.subjects.push(
         { id: "biophys1-interactions", title: "Radiation-matter interactions, detection and dosimetry" },
         { id: "biophys1-radiobiology", title: "Radiobiology: biological effects of ionising radiation" },
         { id: "biophys1-radioprotection", title: "Radiation protection and safety in the medical sector" },
-        { id: "biophys1-ir-applications", title: "Medical applications of ionising radiation" }
+        { id: "biophys1-ir-applications", title: "Medical applications of ionising radiation" },
+        { id: "biophys1-practice-qcm", title: "Biophysics practice QCM: radiation, nuclear medicine and vision" }
       ]},
       { name: "Senses", items: [
         { id: "biophys1-optics", title: "Geometrical optics applied to vision" },
-        { id: "biophys1-hearing", title: "Biophysics of hearing" }
+        { id: "biophys1-hearing", title: "Biophysics of hearing" },
+        { id: "biophys1-hearing-exercises", title: "Hearing exercises: biophysics of sound and the ear" }
       ]}
     ]},
   { id: "chem1", name: "Chemistry", semester: "S1", program: "y1-anglo", status: "live",
@@ -671,7 +678,10 @@ SINA.subjects.push(
         { id: "physio1-calcium", title: "Parathyroid hormone, vitamin D and calcium homeostasis" }
       ]},
       { name: "Tutorials", items: [
-        { id: "physio1-spirometry-tutorial", title: "Tutorial: spirometry and functional respiratory exploration" }
+        { id: "physio1-spirometry-tutorial", title: "Tutorial: spirometry and functional respiratory exploration" },
+        { id: "physio1-tuto-malabsorption", title: "Tutorial: chronic diarrhoea and malabsorption after ileal resection" },
+        { id: "physio1-tuto-jaundice", title: "Tutorial: jaundice and bilirubin" },
+        { id: "physio1-tuto-achalasia", title: "Tutorial: dysphagia and achalasia" }
       ]}
     ]
   },

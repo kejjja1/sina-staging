@@ -13,7 +13,7 @@ SINA.subjects = [
         { id: "anat3-orbit", title: "The orbit: osteology and myology" },
         { id: "anat3-orbital-appendages", title: "Anatomy of the orbital appendages" },
         { id: "anat3-eyeball-1", title: "Anatomy of the eyeball I" },
-        { id: "anat3-ocular-muscles", title: "Anatomy of the eyeball II: extraocular muscles and eye movement" },
+        { id: "anat3-ocular-muscles", title: "Anatomy of the eyeball II" },
         { id: "anat3-eye-innervation", title: "Motor and sensory innervation of the eye and its appendages" },
         { id: "anat3-ocular-clinical", title: "Vascular supply and applied anatomy of the eye" }
       ]},
@@ -27,18 +27,21 @@ SINA.subjects = [
         { id: "anat3-thyroid", title: "Anatomy of the thyroid gland" },
         { id: "anat3-neck-triangles", title: "The forgotten triangles of the neck" }
       ]},
+      /* Order given by the department (Saad, 15 Dec); the files on Canvas are not numbered to match.
+         Their list also has "Blood supply of the CNS" between the ventricles and the descending tracts,
+         which has no lecture here yet. */
       { name: "Neuroanatomy", items: [
         { id: "anat3-neuro-intro", title: "Introduction and embryological development of the CNS" },
-        { id: "anat3-spinal-cord", title: "Anatomy of the spinal cord" },
-        { id: "anat3-brainstem", title: "Anatomy of the brainstem" },
-        { id: "anat3-cerebellum", title: "Anatomy of the cerebellum" },
         { id: "anat3-cerebrum", title: "Anatomy of the cerebrum" },
         { id: "anat3-diencephalon", title: "Anatomy of the diencephalon" },
+        { id: "anat3-brainstem", title: "Anatomy of the brainstem" },
+        { id: "anat3-cerebellum", title: "Anatomy of the cerebellum" },
+        { id: "anat3-spinal-cord", title: "Anatomy of the spinal cord" },
+        { id: "anat3-skull-tutorial", title: "Neuroanatomy tutorial: osteology of the skull" },
         { id: "anat3-ventricles", title: "Anatomy of the ventricles and CSF" },
         { id: "anat3-descending-tracts", title: "Anatomy of the descending tracts" },
-        { id: "anat3-pns", title: "The peripheral nervous system" },
-        { id: "anat3-skull-tutorial", title: "Neuroanatomy tutorial: osteology of the skull" },
-        { id: "anat3-ascending-tracts", title: "Functional anatomy: the ascending tracts" }
+        { id: "anat3-ascending-tracts", title: "Functional anatomy: the ascending tracts" },
+        { id: "anat3-pns", title: "The peripheral nervous system" }
       ]}
     ]},
   { id: "physio", name: "Physiology", semester: "S3", status: "live",

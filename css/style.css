@@ -2391,3 +2391,9 @@ body.fc-full #app, body.fc-full #app > *, body.fc-full .fc-panel { transform: no
 .fcard.anki .ak-x { color: #1e3a8a; font-style: italic; font-size: .92rem; }
 .fcard.anki .ak-x b { font-style: italic; }
 [data-theme="dark"] .fcard.anki .ak-x { color: #e879f9; }
+/* warm-up before a quiz */
+.wu-start { padding: .4rem 0 1rem; }
+.wu-start h2 { margin: .2rem 0 .3rem; }
+.wu-sizes { display: flex; flex-wrap: wrap; gap: .5rem; margin: .9rem 0 .6rem; }
+.wu-top { display: flex; justify-content: space-between; align-items: center; gap: .6rem; flex-wrap: wrap; margin-bottom: .6rem; }
+.wu-cal { margin: .8rem 0; }

@@ -1600,6 +1600,7 @@
         });
       });
       if (which !== "all") { var stq = qState(), kept = pool.filter(function (q) { return keep(q, stq); }); if (kept.length) pool = kept; }
+      var cand = pool.slice();
       pool = pickFresh(pool, count === "all" ? pool.length : Math.max(1, +count || 20));
       var seenKey = "sina:seen:" + picked.slice().sort().join("+");
       pool = pool.map(shuffleQ); store.set(seenKey, true);   /* always mix the option order, so the right answer is not always in the same place */
@@ -1628,6 +1629,22 @@
       var nMiss = missedDue(picked, lecQs).length;
       if (nMiss && !exam) { var qtm = p.querySelector(".quiz-top"), mb2 = document.createElement("button"); mb2.className = "btn small-btn"; mb2.type = "button"; mb2.textContent = "Review missed (" + nMiss + ")"; mb2.addEventListener("click", startMissed); qtm.insertBefore(mb2, qtm.querySelector(".meta")); }
       var set = { id: "mix:" + picked.slice().sort().join("+") + ":" + count + (with3d ? "" : ":no3d") + (which !== "all" ? ":" + which : ""), mcqs: pool };
+      /* warm-up: only for practice (never an exam), and only when the lectures have enough flashcards */
+      var nCards = 0; picked.forEach(function (id) { (S.lectures[id].cards || []).forEach(function (c) { if (c && (c.type === "text" || c.type === "cloze")) nCards++; }); });
+      if (!exam && nCards >= 4 && cand.length >= 4) {
+        var qtw = p.querySelector(".quiz-top"), wb = document.createElement("button");
+        wb.className = "btn small-btn"; wb.type = "button"; wb.id = "wubtn"; wb.textContent = "Warm up first";
+        wb.addEventListener("click", function () {
+          wb.remove();
+          warmUp(p.querySelector("#quiz"), picked, cand, pool.length, function (wpool) {
+            if (!wpool) { questionsPanel(p.querySelector("#quiz"), set); return; }
+            questionsPanel(p.querySelector("#quiz"), { id: "warm:" + picked.slice().sort().join("+"), _title: "Quiz after warm-up", mcqs: wpool });
+            window.scrollTo(0, 0);
+          });
+          window.scrollTo(0, 0);
+        });
+        qtw.insertBefore(wb, qtw.querySelector(".meta"));
+      }
       if (exam) examIntro(p.querySelector("#quiz"), set, picker); else questionsPanel(p.querySelector("#quiz"), set);
       window.scrollTo(0, 0);
     }
@@ -2271,6 +2288,110 @@
     var l = b.parentNode.querySelector(".qrep-l"), on = l.hidden;
     l.hidden = !on; b.setAttribute("aria-expanded", String(on));
   });
+
+  /* ---------- warm-up: a few flashcards before a quiz; how each card goes decides which questions come first ----------
+     links: a card and a question are linked when they share enough rare words of the lecture (worked out on the spot) */
+  var WU_STOP = " the and for with from that this which what when where into than then them they their there these those have been being does doing also only most more less very each both other such some your over under after before about between because cause causes caused due during while true false following patient patients sign signs disease diseases syndrome type types case cases most least main often usually lecture slide slides question answer right wrong ";
+  function wuTok(t) {
+    var out = {}, m = String(t || "").toLowerCase().replace(/<\/?[a-z][^>]*>|\{\{c\d+::|\}\}|==/gi, " ").match(/[a-z0-9à-ÿα-ω]{3,}/g) || [];
+    m.forEach(function (w) { if (WU_STOP.indexOf(" " + w + " ") < 0 && !/^\d+$/.test(w)) out[w.length > 6 ? w.slice(0, 6) : w] = 1; });
+    return out;
+  }
+  function wuCardText(c) { return [c.front, c.back, typeof c.extra === "string" ? c.extra : (c.extra || []).map(function (x) { return x.join(" "); }).join(" ")].join(" "); }
+  function wuLinks(cards, qs) {
+    var df = {}, qt = qs.map(function (q) { var t = wuTok([q.q, (q.answers || [q.answer]).map(function (n) { return q.options[n]; }).join(" "), q.why].join(" ")); for (var w in t) df[w] = (df[w] || 0) + 1; return t; });
+    var N = qs.length || 1, links = {};
+    cards.forEach(function (c) {
+      var ct = wuTok(wuCardText(c)), sc = [];
+      qt.forEach(function (t, n) { var s = 0, k = 0; for (var w in ct) if (t[w]) { s += Math.log(1 + N / df[w]); k++; } if (k >= 2 && s >= 4) sc.push([n, s]); });
+      sc.sort(function (a, b) { return b[1] - a[1]; });
+      links[c._key] = sc.slice(0, 4).map(function (x) { return x[0]; });
+    });
+    return links;
+  }
+  /* box: where the warm-up runs; lids: the lectures of the quiz; cand: every question the quiz could use; n: quiz length; go(pool, label) starts the quiz */
+  function warmUp(box, lids, cand, n, go) {
+    var cards = [], byNote = {};
+    lids.forEach(function (lid) {
+      (S.lectures[lid].cards || []).forEach(function (c) {
+        if (!c || (c.type !== "text" && c.type !== "cloze")) return;
+        var note = lid + "|" + String(c.id).replace(/-c\d+$/, "");
+        var cc = {}; for (var k in c) cc[k] = c[k]; cc._lid = lid; cc._key = lid + "|" + c.id;
+        (byNote[note] = byNote[note] || []).push(cc);
+      });
+    });
+    Object.keys(byNote).forEach(function (k) { var a = byNote[k]; cards.push(a[Math.floor(Math.random() * a.length)]); });
+    var links = wuLinks(cards, cand), sr = store.get("sina:fcsrs", {}), d = dayNo();
+    /* cards that lead to questions first; among them, due and new cards first; lectures taken in turn */
+    var pri = function (c) { var e = sr[c._key]; return (links[c._key].length ? 0 : 2) + (!e || e[0] <= d ? 0 : 1); };
+    cards = shuffle(cards).sort(function (a, b) { return pri(a) - pri(b); });
+    var max = cards.length, sizes = [5, 10, 20].filter(function (x) { return x < max; }).concat([max]).filter(function (x, i, a) { return a.indexOf(x) === i; });
+    var want = +store.get("sina:warmn", 10) || 10;
+    box.innerHTML = '<div class="wu-start"><h2>Warm up first</h2><p class="meta">Flip a few flashcards. The ones you struggle with decide which questions come first.</p>' +
+      '<div class="wu-sizes" role="group" aria-label="How many cards">' + sizes.map(function (x) { return '<button type="button" class="btn' + (x === Math.min(want, max) ? " primary" : "") + '" data-n="' + x + '">' + (x === max && x > 20 ? "All " + x + " cards" : x + " card" + (x === 1 ? "" : "s")) + "</button>"; }).join("") + "</div>" +
+      '<p><button type="button" class="btn small-btn" id="wuskip">Skip, start the quiz</button></p></div>';
+    box.querySelector("#wuskip").onclick = function () { go(null); };
+    box.querySelectorAll("[data-n]").forEach(function (b) { b.onclick = function () { store.set("sina:warmn", +b.dataset.n); run(cards.slice(0, +b.dataset.n)); }; });
+    function run(list) {
+      var i = 0, rated = {}, shown = false;
+      function render() {
+        if (i >= list.length) return finish(list, rated);
+        var c = list[i], e = store.get("sina:fcsrs", {})[c._key];
+        var front = c.type === "cloze" ? clozeHTML(c.front, c.k || 1, false) : richText(c.front);
+        var back = c.type === "cloze" ? '<div class="front">' + clozeHTML(c.front, c.k || 1, true) + "</div>" : '<div class="front small">' + richText(c.front) + '</div><div class="back"><p>' + richText(c.back) + "</p></div>";
+        box.innerHTML = '<div class="wu-top"><span class="meta">Warm-up · card ' + (i + 1) + " of " + list.length + (lids.length > 1 ? " · " + esc(lectureTitle(c._lid)) : "") + '</span><button type="button" class="btn small-btn" id="wuend">Start the quiz now</button></div>' +
+          '<div class="fc-stage"><div class="fcard flip3d anki' + (shown ? " flipped" : "") + '" aria-live="polite"><div class="fc-face fc-front"><div class="kind">' + (c.type === "cloze" ? "Fill in the blank" : "Text card") + '</div><div class="front">' + front + '</div><p class="fc-tap">Tap to flip</p></div>' +
+          '<div class="fc-face fc-back"><div class="kind">Answer</div>' + back + extraHTML(c.extra) + cardImgs(c) + "</div></div></div>" +
+          '<div class="fc-actions" id="wuact"></div>';
+        var card = box.querySelector(".fcard"), act = box.querySelector("#wuact");
+        box.querySelector("#wuend").onclick = function () { finish(list.slice(0, i), rated); };
+        function acts() {
+          act.innerHTML = shown ? rateHTML(e) : '<button class="btn primary fc-show" id="fcshow" type="button">Show answer</button>';
+          act.querySelectorAll("[data-g]").forEach(function (b) { b.onclick = function () { rate(+b.dataset.g); }; });
+          var sb = act.querySelector("#fcshow"); if (sb) sb.onclick = flip;
+        }
+        function flip() { shown = !shown; card.classList.toggle("flipped", shown); acts(); if (shown) { var g = act.querySelector(".r3"); if (g) g.focus({ preventScroll: true }); } }
+        function rate(g) {
+          /* a warm-up rating is a real review: the card's schedule moves exactly as in the flashcards tab */
+          var s2 = store.get("sina:fcsrs", {}); s2[c._key] = srsNext(e, g); store.set("sina:fcsrs", s2); fcLog();
+          rated[c._key] = g; i++;
+          fcOut(card, g === 1 ? -1 : 1, function () { shown = false; render(); });
+        }
+        acts();
+        fcWire(card, function () { return shown; }, flip, function (dir) { rate(dir > 0 ? 3 : 1); });
+        fcKeys(card, function () { return shown; }, flip, rate);
+      }
+      render();
+    }
+    function finish(list, rated) {
+      if (!Object.keys(rated).length) { go(null); return; }
+      /* each question takes the weakest rating among the warm-up cards linked to it */
+      var tier = {}, per = {};
+      list.forEach(function (c) {
+        var g = rated[c._key]; if (!g) return;
+        links[c._key].forEach(function (qn) { if (tier[qn] == null || g < tier[qn]) tier[qn] = g; });
+      });
+      var weak = [], med = [], strong = [], rest = [];
+      cand.forEach(function (q, qn) { var g = tier[qn]; (g == null ? rest : g <= 2 ? weak : g === 3 ? med : strong).push(qn); });
+      var N = Math.min(n, cand.length), take = [], used = {};
+      function pick(arr, k) { shuffle(arr).forEach(function (qn) { if (k > 0 && !used[qn]) { used[qn] = 1; take.push(qn); k--; } }); }
+      pick(weak, Math.round(N * 0.6)); pick(med, Math.min(N - take.length, Math.round(N * 0.25))); pick(strong, N - take.length);
+      pick(rest, N - take.length); pick(weak.concat(med, strong), N - take.length);
+      var pool = shuffle(take).map(function (qn) { var q = shuffleQ(cand[qn]); q._wu = tier[qn] == null ? 0 : tier[qn]; return q; });
+      go(pool);
+    }
+  }
+  /* after a warm-up quiz: how the questions went for the cards that felt hard versus the ones that felt easy */
+  document.addEventListener("sina:quizend", function (ev) {
+    var dt = ev.detail; if (!dt || !/^warm:/.test(dt.lec)) return;
+    var hard = [0, 0], easy = [0, 0];
+    dt.qs.forEach(function (q, n) { var ok = dt.done[n] && dt.done[n].ok ? 1 : 0; if (q._wu && q._wu <= 2) { hard[0] += ok; hard[1]++; } else if (q._wu >= 3) { easy[0] += ok; easy[1]++; } });
+    if (!hard[1] && !easy[1]) return;
+    var el = document.createElement("p"); el.className = "wu-cal";
+    el.innerHTML = (hard[1] ? "Questions on cards you found hard: <b>" + hard[0] + " of " + hard[1] + "</b> right. " : "") + (easy[1] ? "On cards you knew: <b>" + easy[0] + " of " + easy[1] + "</b> right." : "") +
+      (hard[1] ? " The cards you missed come back in your flashcards." : "");
+    var sr = dt.panel.querySelector(".recap"); if (sr) sr.parentNode.insertBefore(el, sr.nextSibling); else dt.panel.appendChild(el);
+  });
   function questionsPanel(p, lec, resume) {
     var drafts = {};
     var all = lec.mcqs, qs = all, fullRun = true, i = 0, score = 0, wrong = [], done = [], marked = {}, key = "sina:best:" + lec.id, LET = "abcdefgh", streak = 0;
@@ -2426,7 +2547,7 @@
     return esc(s).replace(/&lt;(\/?)(b|i|br|sub|sup)\s*\/?&gt;/g, "<$1$2>").replace(/==(.+?)==/g, '<b class="hy">$1</b>');
   }
   /* card text without cloze braces or high-yield marks, for search */
-  function cardPlain(t) { return String(t || "").replace(/\{\{c\d+::(.*?)(?:::.*?)?\}\}/g, "$1").replace(/==(.+?)==/g, "$1").replace(/<[^>]+>/g, ""); }
+  function cardPlain(t) { return String(t || "").replace(/\{\{c\d+::(.*?)(?:::.*?)?\}\}/g, "$1").replace(/==(.+?)==/g, "$1").replace(/<\/?[a-z][^>]*>/gi, ""); }
   function clozeHTML(t, k, open) {
     return richText(t).replace(/\{\{c(\d+)::(.*?)(?:::(.*?))?\}\}/g, function (_, n, ans, hint) {
       if (+n !== k) return ans;

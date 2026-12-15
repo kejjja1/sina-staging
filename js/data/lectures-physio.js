@@ -51114,3 +51114,1974 @@ SINA.lectures["physio-muscle-workshop"] = {
   "styleNote": "No past or mock paper question is linked to this workshop. Physiology 2 papers use single-answer stems with 4 or 5 options, often short vignettes, plus choose-all items. Expect gym cases on the elbow flexors (biceps, brachialis, brachioradialis, triceps; eccentric lowering), NMJ disease and drugs (Lambert-Eaton, myasthenia, botulinum, curare, succinylcholine, organophosphates), twitch, summation and tetanus, the fibre-type table, fuel use in a sprint versus a long jog, hitting the wall, carbohydrate loading and training effects."
  }
 };
+SINA.lectures["physio-hearing"] = {
+ "id": "physio-hearing",
+ "subject": "physio",
+ "group": "Special senses",
+ "title": "Physiology of hearing",
+ "sourceFile": "Covasa Physiology of Hearing.pdf (Neurophysiology, Prof. M. Covasa, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1bZZxfl2JiAtyQdpScgb7wf0CikaQHTJS/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "The stimulus and the journey",
+   "html": "<ul><li>Sound is a <strong>pressure wave in air</strong>. <strong>Frequency</strong> gives pitch, <strong>amplitude</strong> gives loudness.</li><li>Three parts, one journey: the <strong>outer ear</strong> collects sound (air), the <strong>middle ear</strong> amplifies it (air), the <strong>inner ear</strong> (cochlea) transduces it into nerve signals (fluid).</li><li>In one line: <strong>air, bone, fluid, bending, nerve impulse</strong>.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Outer and middle ear",
+   "html": "<ul><li><strong>Pinna</strong>: gathers sound and helps localise it. <strong>Ear canal</strong>: resonates and boosts <strong>1 to 4 kHz</strong>, the speech range.</li><li>The problem: sound must pass from air into cochlear fluid, and most of it would be <strong>reflected</strong>.</li><li>The solution, <strong>impedance matching</strong>: the <strong>ossicles</strong> (malleus, incus, stapes) act as a lever, and the <strong>area ratio</strong> between the large eardrum and the small oval window raises pressure about <strong>20 times</strong>. Little energy is lost.</li><li><strong>Attenuation reflex</strong>: <strong>tensor tympani</strong> and <strong>stapedius</strong> contract with loud sound, the chain stiffens and sound is damped.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "The cochlea",
+   "html": "<ul><li>A fluid-filled spiral of about <strong>2½ turns</strong>. Vibration now travels through fluid.</li><li><strong>Scala vestibuli</strong> and <strong>scala tympani</strong> contain <strong>perilymph</strong>. The <strong>scala media</strong> contains <strong>endolymph</strong>, rich in <strong>K⁺</strong>.</li><li>The K⁺-rich endolymph creates the <strong>endocochlear potential</strong>, the battery that drives transduction.</li><li>The <strong>organ of Corti</strong> sits on the <strong>basilar membrane</strong>.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Hair cells and transduction",
+   "html": "<ul><li><strong>One row of inner hair cells</strong> carries about <strong>95% of the afferent signal</strong>.</li><li><strong>Three rows of outer hair cells</strong> amplify and sharpen.</li><li>Stereocilia tips contact the <strong>tectorial membrane</strong>.</li><li>Transduction: stereocilia bend, <strong>K⁺ channels open</strong>, the cell depolarises, <strong>voltage-gated Ca²⁺</strong> enters, and <strong>glutamate</strong> is released onto the auditory nerve.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "Tonotopy and the central pathway",
+   "html": "<ul><li>A <strong>travelling wave</strong> peaks at one place on the basilar membrane, then fades. Where it peaks encodes the pitch.</li><li>The <strong>base</strong> is stiff: <strong>high frequencies</strong>. The <strong>apex</strong> is floppy: <strong>low frequencies</strong>.</li><li>Pathway: hair cell, spiral ganglion, <strong>cochlear nerve (CN VIII)</strong>, <strong>cochlear nuclei</strong>, brainstem relays, <strong>auditory cortex</strong>.</li><li><strong>Tonotopy is preserved at every relay</strong>: the cortex has its own frequency map.</li><li>Above the cochlear nuclei the pathways are <strong>bilateral</strong>.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Frequency gives pitch, amplitude gives loudness.",
+  "Ear canal boosts 1 to 4 kHz.",
+  "Ossicular lever plus area ratio: about 20 times pressure gain. Impedance matching.",
+  "Attenuation reflex: tensor tympani and stapedius.",
+  "Perilymph in the scala vestibuli and tympani, K⁺-rich endolymph in the scala media.",
+  "Inner hair cells: 95% of afferent signal. Outer hair cells: amplify.",
+  "Bending opens K⁺ channels, then Ca²⁺ entry, then glutamate.",
+  "Base: high frequency. Apex: low frequency.",
+  "Tonotopy preserved to the cortex. Bilateral above the cochlear nuclei."
+ ],
+ "mcqs": [
+  {
+   "q": "The pitch of a sound is set by its:",
+   "options": [
+    "Frequency",
+    "Amplitude",
+    "Duration",
+    "Speed in air"
+   ],
+   "answer": 0,
+   "why": "Frequency gives pitch, amplitude gives loudness.",
+   "notes": [
+    "",
+    "Gives loudness.",
+    "Not a property on the slide.",
+    "Constant in air, it does not code pitch."
+   ],
+   "tags": [
+    "stimulus"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/03.jpg",
+     "lec": "Physiology of hearing",
+     "n": 3
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The loudness of a sound depends mainly on its:",
+   "options": [
+    "Amplitude",
+    "Frequency",
+    "Wavelength",
+    "Number of turns of the cochlea"
+   ],
+   "answer": 0,
+   "why": "Amplitude, the size of the pressure change, gives loudness.",
+   "notes": [
+    "",
+    "Gives pitch.",
+    "Tied to frequency, so to pitch.",
+    "An anatomical feature, not a property of sound."
+   ],
+   "tags": [
+    "stimulus"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/03.jpg",
+     "lec": "Physiology of hearing",
+     "n": 3
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which part of the ear transduces sound into nerve signals?",
+   "options": [
+    "The inner ear",
+    "The outer ear",
+    "The middle ear",
+    "The ear canal"
+   ],
+   "answer": 0,
+   "why": "The cochlea of the inner ear transduces. The outer ear collects and the middle ear amplifies.",
+   "notes": [
+    "",
+    "Collects.",
+    "Amplifies.",
+    "Part of the outer ear: resonates."
+   ],
+   "tags": [
+    "overall pathway"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/04.jpg",
+     "lec": "Physiology of hearing",
+     "n": 4
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The ear canal resonates and boosts frequencies of about:",
+   "options": [
+    "1 to 4 kHz",
+    "20 to 50 Hz",
+    "10 to 20 kHz",
+    "100 to 200 Hz"
+   ],
+   "answer": 0,
+   "why": "Its resonance boosts 1 to 4 kHz, the speech range.",
+   "notes": [
+    "",
+    "Too low.",
+    "Too high.",
+    "Too low."
+   ],
+   "tags": [
+    "outer ear"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/05.jpg",
+     "lec": "Physiology of hearing",
+     "n": 5
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Without the middle ear, most sound energy would be lost because:",
+   "options": [
+    "Sound passing from air into fluid is largely reflected",
+    "The eardrum cannot vibrate",
+    "Fluid does not carry sound",
+    "The cochlea is too small"
+   ],
+   "answer": 0,
+   "why": "Air and cochlear fluid have very different impedances, so most energy would bounce off. The middle ear matches them.",
+   "notes": [
+    "",
+    "It vibrates with the incoming wave.",
+    "Fluid carries sound well, the problem is the transfer.",
+    "Size is not the problem."
+   ],
+   "tags": [
+    "impedance matching"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/05.jpg",
+     "lec": "Physiology of hearing",
+     "n": 5
+    },
+    {
+     "src": "files/slides/physio-hearing/06.jpg",
+     "lec": "Physiology of hearing",
+     "n": 6
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "By how much does the middle ear raise pressure at the oval window?",
+   "options": [
+    "About 20 times",
+    "About 2 times",
+    "About 200 times",
+    "It lowers it"
+   ],
+   "answer": 0,
+   "why": "The ossicular lever and the area ratio together give about a 20-fold gain.",
+   "notes": [
+    "",
+    "Too small.",
+    "Too large.",
+    "It amplifies."
+   ],
+   "tags": [
+    "impedance matching"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/05.jpg",
+     "lec": "Physiology of hearing",
+     "n": 5
+    },
+    {
+     "src": "files/slides/physio-hearing/06.jpg",
+     "lec": "Physiology of hearing",
+     "n": 6
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Impedance matching in the middle ear relies on:",
+   "options": [
+    "The lever action of the ossicles",
+    "The area ratio between eardrum and oval window",
+    "The resonance of the ear canal",
+    "Contraction of the stapedius",
+    "The endocochlear potential"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "why": "The ossicular lever and the large eardrum to small oval window ratio recover the energy that would be lost at the air to fluid boundary.",
+   "notes": [
+    "Slide 6.",
+    "Slide 5: large eardrum, small oval window.",
+    "Resonance is in the outer ear, a separate boost.",
+    "The stapedius damps sound, the opposite.",
+    "That is the cochlear battery for transduction."
+   ],
+   "tags": [
+    "impedance matching"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/05.jpg",
+     "lec": "Physiology of hearing",
+     "n": 5
+    },
+    {
+     "src": "files/slides/physio-hearing/06.jpg",
+     "lec": "Physiology of hearing",
+     "n": 6
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which muscles take part in the attenuation reflex?",
+   "options": [
+    "Tensor tympani and stapedius",
+    "Stapedius and levator palpebrae",
+    "Tensor veli palatini and stylopharyngeus",
+    "Masseter and temporalis"
+   ],
+   "answer": 0,
+   "why": "Loud sound makes the tensor tympani and stapedius contract, stiffening the chain and damping sound.",
+   "notes": [
+    "",
+    "The levator lifts the eyelid.",
+    "Muscles of the palate and pharynx.",
+    "Muscles of mastication."
+   ],
+   "tags": [
+    "attenuation reflex"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/07.jpg",
+     "lec": "Physiology of hearing",
+     "n": 7
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The attenuation reflex:",
+   "options": [
+    "Damps loud sounds by stiffening the ossicular chain",
+    "Amplifies soft sounds",
+    "Opens K⁺ channels in hair cells",
+    "Shifts the travelling wave to the apex"
+   ],
+   "answer": 0,
+   "why": "With loud sound the muscles contract, the chain stiffens and transmission is reduced.",
+   "notes": [
+    "",
+    "It does the opposite.",
+    "That is transduction.",
+    "That depends on frequency."
+   ],
+   "tags": [
+    "attenuation reflex"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/07.jpg",
+     "lec": "Physiology of hearing",
+     "n": 7
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The order of the ossicles from eardrum to oval window is:",
+   "options": [
+    "Malleus, incus, stapes",
+    "Stapes, incus, malleus",
+    "Incus, malleus, stapes",
+    "Malleus, stapes, incus"
+   ],
+   "answer": 0,
+   "why": "Malleus on the eardrum, incus in the middle, stapes in the oval window.",
+   "notes": [
+    "",
+    "Reversed.",
+    "Wrong order.",
+    "Wrong order."
+   ],
+   "tags": [
+    "ossicles"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/05.jpg",
+     "lec": "Physiology of hearing",
+     "n": 5
+    },
+    {
+     "src": "files/slides/physio-hearing/07.jpg",
+     "lec": "Physiology of hearing",
+     "n": 7
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Endolymph is found in:",
+   "options": [
+    "The scala media",
+    "The scala vestibuli",
+    "The scala tympani",
+    "The ear canal"
+   ],
+   "answer": 0,
+   "why": "The scala media contains K⁺-rich endolymph. The scala vestibuli and tympani contain perilymph.",
+   "notes": [
+    "",
+    "Perilymph.",
+    "Perilymph.",
+    "Air."
+   ],
+   "tags": [
+    "cochlea - fluids"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/08.jpg",
+     "lec": "Physiology of hearing",
+     "n": 8
+    },
+    {
+     "src": "files/slides/physio-hearing/09.jpg",
+     "lec": "Physiology of hearing",
+     "n": 9
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "What makes endolymph special?",
+   "options": [
+    "It is rich in K⁺",
+    "It is rich in Na⁺ like plasma",
+    "It contains air",
+    "It is identical to perilymph"
+   ],
+   "answer": 0,
+   "why": "Endolymph is rich in K⁺, which creates the endocochlear potential driving transduction.",
+   "notes": [
+    "",
+    "That describes perilymph better.",
+    "It is a fluid.",
+    "They differ: perilymph surrounds endolymph."
+   ],
+   "tags": [
+    "cochlea - fluids"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/08.jpg",
+     "lec": "Physiology of hearing",
+     "n": 8
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The endocochlear potential acts as:",
+   "options": [
+    "The battery that drives hair cell transduction",
+    "A reflex that damps loud sound",
+    "The pitch code",
+    "The pressure gain of the middle ear"
+   ],
+   "answer": 0,
+   "why": "The K⁺-rich endolymph creates the endocochlear potential, which drives K⁺ into hair cells when channels open.",
+   "notes": [
+    "",
+    "That is the attenuation reflex.",
+    "Pitch is coded by place.",
+    "That is impedance matching."
+   ],
+   "tags": [
+    "endocochlear potential"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/08.jpg",
+     "lec": "Physiology of hearing",
+     "n": 8
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The cochlea makes about how many turns?",
+   "options": [
+    "2½",
+    "1",
+    "4",
+    "7"
+   ],
+   "answer": 0,
+   "why": "A fluid-filled spiral of about 2½ turns.",
+   "notes": [
+    "",
+    "Too few.",
+    "Too many.",
+    "Too many."
+   ],
+   "tags": [
+    "cochlea"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/08.jpg",
+     "lec": "Physiology of hearing",
+     "n": 8
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The organ of Corti sits on:",
+   "options": [
+    "The basilar membrane",
+    "The tectorial membrane",
+    "The oval window",
+    "The tympanic membrane"
+   ],
+   "answer": 0,
+   "why": "Hair cell receptors sit on the basilar membrane. Their stereocilia touch the tectorial membrane above.",
+   "notes": [
+    "",
+    "Lies above the hair cells.",
+    "An opening of the inner ear.",
+    "The eardrum."
+   ],
+   "tags": [
+    "organ of Corti"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/08.jpg",
+     "lec": "Physiology of hearing",
+     "n": 8
+    },
+    {
+     "src": "files/slides/physio-hearing/09.jpg",
+     "lec": "Physiology of hearing",
+     "n": 9
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which hair cells carry most of the afferent signal?",
+   "options": [
+    "Inner hair cells, about 95%",
+    "Outer hair cells, about 95%",
+    "Both equally",
+    "Neither: the tectorial membrane does"
+   ],
+   "answer": 0,
+   "why": "One row of inner hair cells carries about 95% of the afferent signal. Three rows of outer hair cells amplify and sharpen.",
+   "notes": [
+    "",
+    "Outer hair cells amplify.",
+    "Not equal.",
+    "It is a membrane, not a receptor."
+   ],
+   "tags": [
+    "hair cells"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/10.jpg",
+     "lec": "Physiology of hearing",
+     "n": 10
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "How many rows of outer hair cells are there?",
+   "options": [
+    "Three",
+    "One",
+    "Five",
+    "Ten"
+   ],
+   "answer": 0,
+   "why": "Three rows of outer hair cells, one row of inner hair cells.",
+   "notes": [
+    "",
+    "That is the inner hair cells.",
+    "Too many.",
+    "Too many."
+   ],
+   "tags": [
+    "hair cells"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/10.jpg",
+     "lec": "Physiology of hearing",
+     "n": 10
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "When stereocilia bend toward the tallest ones, the first event is:",
+   "options": [
+    "K⁺ channels open",
+    "Glutamate is released",
+    "The eardrum vibrates",
+    "Ca²⁺ channels close"
+   ],
+   "answer": 0,
+   "why": "Bending opens mechanically gated K⁺ channels. K⁺ enters from the endolymph and depolarises the cell, then voltage-gated Ca²⁺ channels open and glutamate is released.",
+   "notes": [
+    "",
+    "Comes last.",
+    "Comes long before.",
+    "They open, after depolarisation."
+   ],
+   "tags": [
+    "transduction"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/11.jpg",
+     "lec": "Physiology of hearing",
+     "n": 11
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Hair cells release which transmitter onto the auditory nerve?",
+   "options": [
+    "Glutamate",
+    "Acetylcholine",
+    "GABA",
+    "Dopamine"
+   ],
+   "answer": 0,
+   "why": "Ca²⁺ entry triggers glutamate release onto the auditory nerve fibres.",
+   "notes": [
+    "",
+    "Not on the slide for hair cell output.",
+    "Inhibitory.",
+    "Not in the cochlea."
+   ],
+   "tags": [
+    "transduction"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/11.jpg",
+     "lec": "Physiology of hearing",
+     "n": 11
+    },
+    {
+     "src": "files/slides/physio-hearing/13.jpg",
+     "lec": "Physiology of hearing",
+     "n": 13
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Put together, transduction in a hair cell involves:",
+   "options": [
+    "Bending of stereocilia",
+    "Opening of K⁺ channels",
+    "Depolarisation",
+    "Voltage-gated Ca²⁺ entry",
+    "Hyperpolarisation causing glutamate release"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Bending opens K⁺ channels, K⁺ enters and depolarises, voltage-gated Ca²⁺ enters, glutamate is released.",
+   "notes": [
+    "Slide 11.",
+    "Slide 11.",
+    "Slide 11.",
+    "Slide 11.",
+    "Release follows depolarisation, not hyperpolarisation."
+   ],
+   "tags": [
+    "transduction"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/11.jpg",
+     "lec": "Physiology of hearing",
+     "n": 11
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "High-frequency sounds peak near:",
+   "options": [
+    "The base of the cochlea",
+    "The apex of the cochlea",
+    "The middle of the cochlea",
+    "The oval window membrane only"
+   ],
+   "answer": 0,
+   "why": "The base is stiff and responds to high frequencies, the apex is floppy and responds to low frequencies.",
+   "notes": [
+    "",
+    "Low frequencies.",
+    "Middle frequencies.",
+    "The base is near the oval window, but the peak is on the basilar membrane."
+   ],
+   "tags": [
+    "tonotopy"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/12.jpg",
+     "lec": "Physiology of hearing",
+     "n": 12
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A patient loses hearing for low-pitched sounds only. Which part of the basilar membrane is most likely damaged?",
+   "options": [
+    "The apex",
+    "The base",
+    "The oval window",
+    "The ossicles"
+   ],
+   "answer": 0,
+   "why": "Low frequencies peak at the floppy apex.",
+   "notes": [
+    "",
+    "Base: high frequencies.",
+    "Not part of the basilar membrane.",
+    "Ossicle damage dampens all frequencies."
+   ],
+   "tags": [
+    "tonotopy"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/12.jpg",
+     "lec": "Physiology of hearing",
+     "n": 12
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The cochlea codes pitch mainly by:",
+   "options": [
+    "Where the travelling wave peaks",
+    "How many hair cells exist",
+    "The amplitude of the wave",
+    "Which ear hears it first"
+   ],
+   "answer": 0,
+   "why": "Place codes frequency: the travelling wave peaks at one place, then fades.",
+   "notes": [
+    "",
+    "Fixed by anatomy.",
+    "Codes loudness.",
+    "Helps localise, not pitch."
+   ],
+   "tags": [
+    "tonotopy"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/12.jpg",
+     "lec": "Physiology of hearing",
+     "n": 12
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The first relay in the brainstem for auditory fibres is:",
+   "options": [
+    "The cochlear nuclei",
+    "The lateral geniculate body",
+    "The vestibular nuclei",
+    "The red nucleus"
+   ],
+   "answer": 0,
+   "why": "Cochlear nerve fibres end in the cochlear nuclei, then relays carry the signal to the auditory cortex.",
+   "notes": [
+    "",
+    "Visual relay.",
+    "Balance.",
+    "Motor."
+   ],
+   "tags": [
+    "central pathway"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/13.jpg",
+     "lec": "Physiology of hearing",
+     "n": 13
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Why does damage to one auditory cortex rarely cause deafness in one ear?",
+   "options": [
+    "Pathways are bilateral above the cochlear nuclei",
+    "There is only one auditory cortex",
+    "Each ear sends fibres only to the same side",
+    "Hearing needs no cortex"
+   ],
+   "answer": 0,
+   "why": "Above the cochlear nuclei the pathways are bilateral, so each cortex receives from both ears.",
+   "notes": [
+    "",
+    "There are two.",
+    "They cross and go to both sides.",
+    "The cortex recognises pitch."
+   ],
+   "tags": [
+    "central pathway"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/13.jpg",
+     "lec": "Physiology of hearing",
+     "n": 13
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Tonotopy in the auditory pathway is:",
+   "options": [
+    "Preserved at every relay up to the cortex",
+    "Lost at the cochlear nuclei",
+    "Only present in the cortex",
+    "Only present in the outer ear"
+   ],
+   "answer": 0,
+   "why": "Tonotopy is preserved at every relay. The cortex holds its own frequency map.",
+   "notes": [
+    "",
+    "It is kept.",
+    "It starts in the cochlea.",
+    "There is no tonotopy there."
+   ],
+   "tags": [
+    "central pathway"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/13.jpg",
+     "lec": "Physiology of hearing",
+     "n": 13
+    }
+   ],
+   "followUps": {}
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Pitch and loudness come from?",
+   "back": "Frequency and amplitude."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "What does each part of the ear do?",
+   "back": "Outer collects, middle amplifies, inner transduces."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Ear canal resonance?",
+   "back": "Boosts 1 to 4 kHz, the speech range."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Impedance matching?",
+   "back": "Ossicular lever plus large eardrum to small oval window: about 20 times pressure gain."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Attenuation reflex muscles?",
+   "back": "Tensor tympani and stapedius."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Fluids of the cochlea?",
+   "back": "Perilymph in the scala vestibuli and tympani. K⁺-rich endolymph in the scala media."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Endocochlear potential?",
+   "back": "Created by K⁺-rich endolymph, it drives transduction."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Inner vs outer hair cells?",
+   "back": "Inner: one row, 95% of afferent signal. Outer: three rows, amplify and sharpen."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Transduction steps?",
+   "back": "Bending, K⁺ channels open, depolarisation, Ca²⁺ entry, glutamate release."
+  },
+  {
+   "id": "x9",
+   "type": "text",
+   "front": "Tonotopy?",
+   "back": "Base stiff: high frequencies. Apex floppy: low frequencies."
+  },
+  {
+   "id": "x10",
+   "type": "text",
+   "front": "Central pathway?",
+   "back": "Spiral ganglion, CN VIII, cochlear nuclei, relays, auditory cortex. Bilateral above the cochlear nuclei."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 26,
+  "styleNote": "Physiology 2 papers use single-answer stems with 4 or 5 options, often short vignettes, plus choose-all items. Expect impedance matching, the attenuation reflex, endolymph and the endocochlear potential, hair cell roles, transduction and tonotopy."
+ }
+};
+SINA.lectures["physio-bioen-onsite"] = {
+ "id": "physio-bioen-onsite",
+ "subject": "physio",
+ "group": "Bioenergetics",
+ "title": "Bioenergetics 7: on-site revision (appetite and nutrients)",
+ "sourceFile": "Bioenergetics 7 (On site revision).pdf (Physiology, sub-module Bioenergetics, lecture 7, Prof. A.T. Dinh-Xuan, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1mxldRmvuO753P3gybjDMPhuvaL_kQA7l/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the revision slides.</strong> The first ten questions are the professor's own revision questions with his key. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Short-term and long-term appetite control",
+   "html": "<ul><li>Weight control relies on <strong>gut-brain peptides</strong>: chemical signals from the gut and fat to the brain.</li><li><strong>Short-term regulators</strong> act over minutes to hours: they start and end a meal.</li><li><strong>Long-term regulators</strong> govern intake and expenditure over weeks to years.</li></ul><table><tr><th>Signal</th><th>Source</th><th>Effect</th><th>Term</th></tr><tr><td>Ghrelin</td><td>Empty stomach (fundus)</td><td>Hunger, orexigenic. Also stimulates GH</td><td>Short</td></tr><tr><td>Peptide YY</td><td>Intestine</td><td>Satiety, anorexigenic</td><td>Short</td></tr><tr><td>CCK</td><td>Intestine</td><td>Satiety, anorexigenic</td><td>Short</td></tr><tr><td>GLP-1</td><td>Intestine</td><td>Satiety</td><td>Short</td></tr><tr><td>Leptin</td><td>Adipocytes</td><td>Satiety, anorexigenic</td><td>Long</td></tr><tr><td>Insulin</td><td>Pancreatic beta cells</td><td>Satiety, weaker than leptin</td><td>Long</td></tr></table>"
+  },
+  {
+   "id": "s1",
+   "title": "Leptin",
+   "html": "<ul><li>Secreted by <strong>adipocytes</strong>. Its level is <strong>proportional to fat stores</strong>, so it tells the brain how much fat we have. It is also an <strong>inflammatory adipokine</strong>.</li><li><strong>ob/ob mice</strong> lack leptin: no satiety, always hungry, obese. A boy with an <strong>Ob gene mutation</strong> and low leptin lost weight on <strong>recombinant leptin</strong>.</li><li>Ways leptin signalling fails: a gene mutation with low leptin, an <strong>abnormal receptor (Ob-R)</strong>, an <strong>abnormal transporter</strong> into the brain, or <strong>leptin resistance</strong> with <strong>hyperleptinaemia</strong>, the common form in obesity.</li><li>Insulin stimulates leptin secretion from fat, and leptin inhibits insulin synthesis and secretion from beta cells. In leptin-resistant overweight people this loop fails: leptin and insulin both rise, towards diabetes.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Ghrelin and the arcuate nucleus",
+   "html": "<ul><li><strong>Ghrelin</strong>: from the fundus of the <strong>empty stomach</strong>, produces <strong>hunger</strong>, stimulates <strong>growth hormone</strong> through the GHS-R receptor, and stops within an hour of eating.</li><li>In the <strong>arcuate nucleus</strong>, two neuron groups compete. <strong>NPY/AgRP neurons</strong> drive hunger (orexigenic). <strong>POMC/CART neurons</strong> drive satiety (anorexigenic) through <strong>α-MSH</strong> on <strong>melanocortin-3 and -4 receptors</strong> in the <strong>paraventricular nucleus</strong>.</li><li>NPY and AgRP are released by the same neurons. AgRP blocks the melanocortin receptors.</li><li>Ghrelin stimulates NPY/AgRP neurons. Leptin inhibits them and stimulates POMC neurons. PYY and GLP-1 reach the arcuate nucleus as satiety signals. The median eminence is where the blood-brain barrier is permeable.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Nutrients",
+   "html": "<ul><li><strong>Nutrient</strong>: any ingested chemical used for growth, repair or maintenance.</li><li><strong>Macronutrients</strong>, needed in large amounts: water, carbohydrates, lipids, proteins. <strong>Micronutrients</strong>, small amounts: vitamins and minerals. They must be in the daily diet and can be harmful in excess.</li><li><strong>Carbohydrates</strong>: major energy source, cell structure, backbone of nucleic acids, signalling. Sucrose, maltose and starch are digested. <strong>Cellulose</strong> is not, as humans lack the enzyme: it slows digestion, prevents constipation and fills the stomach.</li><li><strong>Lipids</strong>: fats are only one subgroup, the <strong>triglycerides</strong> (glycerol plus 3 fatty acids). Others: waxes, sterols, fat-soluble vitamins A, D, E and K, phospholipids.</li><li>Average body fat: <strong>15% in men, 25% in women</strong>. A well-nourished adult meets <strong>80 to 90%</strong> of resting energy needs from fat. Fat is better for storage: it is <strong>hydrophobic</strong> and compact, and gives <strong>9 kcal/g</strong> against 4 kcal/g for carbohydrates.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "Cellular respiration",
+   "html": "<ul><li>Glucose + O₂ to CO₂ + H₂O + ATP, in four steps: <strong>glycolysis</strong>, formation of <strong>acetyl-CoA</strong>, the <strong>Krebs cycle</strong>, the <strong>electron transport chain</strong>.</li><li><strong>Glycolysis</strong> happens in the <strong>cytoplasm</strong>. The <strong>Krebs cycle</strong> in the <strong>mitochondrial matrix</strong>. The electron transport chain in the <strong>inner mitochondrial membrane</strong>.</li><li>Aerobic respiration: pyruvic acid enters the mitochondria, matrix reactions then membrane reactions, <strong>oxygen is the final electron acceptor</strong>, and <strong>most ATP is made in the mitochondria</strong>.</li><li>Glycogenesis is storage, not a step of respiration.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Short term: ghrelin (hunger), PYY, CCK, GLP-1 (satiety). Long term: leptin, insulin.",
+  "Leptin from adipocytes, proportional to fat. Obesity usually means leptin resistance with high leptin.",
+  "Ghrelin from the empty stomach: hunger and GH.",
+  "Arcuate nucleus: NPY/AgRP hunger, POMC/α-MSH satiety via MC3/MC4 receptors in the PVN.",
+  "Macronutrients: water, carbohydrates, lipids, proteins. Micronutrients: vitamins, minerals.",
+  "Cellulose is not digested.",
+  "Glycolysis in cytoplasm, Krebs in matrix, ETC in inner membrane. O₂ is the final electron acceptor.",
+  "Body fat 15% men, 25% women. Fat gives 9 kcal/g, carbohydrate 4."
+ ],
+ "mcqs": [
+  {
+   "q": "Macronutrients include:",
+   "options": [
+    "Carbohydrates",
+    "Carbon dioxide",
+    "Proteins",
+    "Vitamins"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "Revision question 1. Macronutrients are needed in large amounts: water, carbohydrates, lipids and proteins.",
+   "notes": [
+    "Correct.",
+    "A waste product, not a nutrient.",
+    "Correct.",
+    "Micronutrients."
+   ],
+   "tags": [
+    "nutrients - macronutrients"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/36.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 36
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/38.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 38
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/40.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 40
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Micronutrients include:",
+   "options": [
+    "Vitamins",
+    "Carbohydrates",
+    "Minerals",
+    "Fats"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "Revision question 2. Micronutrients are vitamins and minerals.",
+   "notes": [
+    "Correct.",
+    "Macronutrient.",
+    "Correct.",
+    "Macronutrient."
+   ],
+   "tags": [
+    "nutrients - micronutrients"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/38.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 38
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/41.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 41
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/42.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 42
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Micronutrients:",
+   "options": [
+    "Must be present in the daily diet but only in small amounts",
+    "Include water",
+    "Are micromolecules",
+    "Can be harmful if ingested in large quantities"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "Revision question 3. Small daily amounts, harmful in excess. Water is a macronutrient, and 'micro' refers to the amount needed, not the size of the molecule.",
+   "notes": [
+    "Correct.",
+    "Water is a macronutrient.",
+    "The name refers to the quantity needed.",
+    "Correct."
+   ],
+   "tags": [
+    "nutrients - micronutrients"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/43.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 43
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/44.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 44
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Carbohydrates are needed as:",
+   "options": [
+    "The major source of energy",
+    "The major source of vitamin D",
+    "Cellular structural components",
+    "Backbone of nucleic acid"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Revision question 4. Carbohydrates give energy, structure, the sugar backbone of nucleic acids, and signalling.",
+   "notes": [
+    "Correct.",
+    "Vitamin D is a lipid made in the skin.",
+    "Correct.",
+    "Correct: ribose and deoxyribose."
+   ],
+   "tags": [
+    "carbohydrates - roles"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/45.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 45
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/46.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 46
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/47.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 47
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Glucose-containing carbohydrates that humans can digest:",
+   "options": [
+    "Sucrose",
+    "Maltose",
+    "Cellulose",
+    "Starch"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Revision question 5. Humans lack the enzyme for cellulose, so it stays as fibre.",
+   "notes": [
+    "Correct.",
+    "Correct.",
+    "Not digested.",
+    "Correct."
+   ],
+   "tags": [
+    "carbohydrates - digestion"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/48.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 48
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/51.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 51
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/52.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 52
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Cellular respiration includes:",
+   "options": [
+    "Glycolysis",
+    "Krebs cycle",
+    "Glycogenesis",
+    "Mitochondrial electron transport chain"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Revision question 6. Four steps: glycolysis, acetyl-CoA formation, Krebs cycle, electron transport chain. Glycogenesis makes glycogen.",
+   "notes": [
+    "Correct.",
+    "Correct.",
+    "Storage, not respiration.",
+    "Correct."
+   ],
+   "tags": [
+    "respiration - steps"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/53.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 53
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/54.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 54
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/55.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 55
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "During aerobic respiration:",
+   "options": [
+    "Pyruvic acid enters the mitochondria and is oxidised to give ATP",
+    "It occurs in two steps, matrix and membrane reactions",
+    "Oxygen is the final electron acceptor",
+    "Most ATP is generated outside the mitochondria"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Revision question 7. Most ATP is made in the mitochondria.",
+   "notes": [
+    "Correct.",
+    "Correct.",
+    "Correct.",
+    "Most ATP is made inside."
+   ],
+   "tags": [
+    "respiration - aerobic"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/56.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 56
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/58.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 58
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/60.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 60
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Steps of ATP formation that take place in mitochondria:",
+   "options": [
+    "Krebs cycle",
+    "Glycolysis",
+    "Production of pyruvic acid",
+    "Electron transport chain"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "Revision question 8. Glycolysis, which produces pyruvic acid, happens in the cytoplasm.",
+   "notes": [
+    "Correct: matrix.",
+    "Cytoplasm.",
+    "End product of glycolysis, in the cytoplasm.",
+    "Correct: inner membrane."
+   ],
+   "tags": [
+    "respiration - location"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/59.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 59
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/61.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 61
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/63.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 63
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Lipids are made of various types of molecules, including:",
+   "options": [
+    "Fatty acids",
+    "Glycerol",
+    "Triglycerides",
+    "Cholesterol"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Revision question 9, with the professor's key. Glycerol is water-soluble and is not itself a lipid, though it forms the backbone of triglycerides.",
+   "notes": [
+    "Correct.",
+    "Marked wrong in the professor's key: glycerol is water-soluble.",
+    "Correct.",
+    "Correct: a sterol."
+   ],
+   "tags": [
+    "lipids - composition"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/64.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 64
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/66.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 66
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/67.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 67
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "About lipids:",
+   "options": [
+    "Fat accounts for 25% of body weight in men and 15% in women",
+    "A well-nourished adult meets 80 to 90% of resting energy needs from fat",
+    "Fat is superior to carbohydrates for energy storage",
+    "Fat is hydrophilic, so it absorbs water and takes more space than carbohydrates"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Revision question 10. Men about 15% and women about 25% body fat. Fat is hydrophobic and compact, with 9 kcal/g.",
+   "notes": [
+    "Reversed: men 15%, women 25%.",
+    "Correct.",
+    "Correct.",
+    "Carbohydrates are the hydrophilic ones."
+   ],
+   "tags": [
+    "lipids - energy"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/68.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 68
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/69.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 69
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/70.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 70
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which is a long-term regulator of appetite?",
+   "options": [
+    "Leptin",
+    "Ghrelin",
+    "Peptide YY",
+    "Cholecystokinin"
+   ],
+   "answer": 0,
+   "why": "Leptin and insulin act over weeks to years. Ghrelin, PYY and CCK act over minutes to hours.",
+   "notes": [
+    "",
+    "Short term.",
+    "Short term.",
+    "Short term."
+   ],
+   "tags": [
+    "appetite - short vs long"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/21.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 21
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/31.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 31
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/32.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 32
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which hormone causes hunger?",
+   "options": [
+    "Ghrelin",
+    "Leptin",
+    "Peptide YY",
+    "GLP-1"
+   ],
+   "answer": 0,
+   "why": "Ghrelin is orexigenic. The others promote satiety.",
+   "notes": [
+    "",
+    "Satiety.",
+    "Satiety.",
+    "Satiety."
+   ],
+   "tags": [
+    "appetite - ghrelin"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/18.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 18
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/21.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 21
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Ghrelin secretion stops:",
+   "options": [
+    "Within an hour of eating",
+    "After a week of eating",
+    "Only during sleep",
+    "When fat stores rise"
+   ],
+   "answer": 0,
+   "why": "Ghrelin comes from the empty stomach and stops within an hour of eating.",
+   "notes": [
+    "",
+    "Too long.",
+    "Not on the slide.",
+    "That describes leptin rising."
+   ],
+   "tags": [
+    "ghrelin"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/18.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 18
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Besides hunger, ghrelin stimulates secretion of:",
+   "options": [
+    "Growth hormone",
+    "Insulin",
+    "Leptin",
+    "Cortisol"
+   ],
+   "answer": 0,
+   "why": "Ghrelin acts on the growth hormone secretagogue receptor, GHS-R, and stimulates GH.",
+   "notes": [
+    "",
+    "Not on the slide.",
+    "Leptin comes from fat.",
+    "Not on the slide."
+   ],
+   "tags": [
+    "ghrelin - GH"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/17.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 17
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/18.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 18
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/19.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 19
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Leptin is secreted by:",
+   "options": [
+    "Adipocytes",
+    "Parietal cells",
+    "Beta cells",
+    "Neurons of the arcuate nucleus"
+   ],
+   "answer": 0,
+   "why": "Leptin comes from adipocytes, in proportion to fat stores.",
+   "notes": [
+    "",
+    "The lecture places ghrelin there.",
+    "Insulin.",
+    "Its target, not its source."
+   ],
+   "tags": [
+    "leptin - source"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/08.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 8
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Most obese people have high blood leptin. Why are they still hungry?",
+   "options": [
+    "Leptin resistance",
+    "Lack of leptin",
+    "Too much ghrelin only",
+    "Too little adipose tissue"
+   ],
+   "answer": 0,
+   "why": "Common obesity is leptin resistance with hyperleptinaemia: the brain does not respond to high leptin.",
+   "notes": [
+    "",
+    "Rare, as in the Ob mutation.",
+    "Not the explanation on the slides.",
+    "They have more."
+   ],
+   "tags": [
+    "leptin - obesity"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/14.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 14
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/35.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 35
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which patient would improve with recombinant leptin?",
+   "options": [
+    "A child with an Ob gene mutation and low leptin",
+    "An obese adult with high leptin",
+    "A patient with an abnormal leptin receptor",
+    "A patient with a defective leptin transporter"
+   ],
+   "answer": 0,
+   "why": "Only a true lack of leptin responds to replacement, as in the boy on the slide.",
+   "notes": [
+    "",
+    "Resistant, more leptin won't help.",
+    "The receptor cannot respond.",
+    "Leptin cannot reach the brain."
+   ],
+   "tags": [
+    "leptin - ob/ob"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/10.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 10
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/11.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 11
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/12.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 12
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/13.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 13
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which neurons of the arcuate nucleus drive hunger?",
+   "options": [
+    "NPY/AgRP neurons",
+    "POMC neurons",
+    "CART neurons",
+    "α-MSH neurons"
+   ],
+   "answer": 0,
+   "why": "NPY and AgRP are released by the same orexigenic neurons.",
+   "notes": [
+    "",
+    "Satiety.",
+    "Satiety.",
+    "α-MSH is a POMC product, satiety."
+   ],
+   "tags": [
+    "arcuate - orexigenic"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/26.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 26
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/28.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 28
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "α-MSH produces satiety by acting on:",
+   "options": [
+    "Melanocortin-3 and -4 receptors in the paraventricular nucleus",
+    "GHS-R in the stomach",
+    "Leptin receptors in fat",
+    "Insulin receptors in muscle"
+   ],
+   "answer": 0,
+   "why": "POMC neurons release α-MSH onto MC3R and MC4R in the paraventricular nucleus. AgRP blocks these receptors.",
+   "notes": [
+    "",
+    "Ghrelin receptor.",
+    "Not α-MSH's target.",
+    "Not α-MSH's target."
+   ],
+   "tags": [
+    "arcuate - receptors"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/26.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 26
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/28.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 28
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which pair are both satiety signals from the intestine?",
+   "options": [
+    "Peptide YY and CCK",
+    "Ghrelin and PYY",
+    "Ghrelin and NPY",
+    "Leptin and ghrelin"
+   ],
+   "answer": 0,
+   "why": "PYY and CCK are short-term anorexigenic signals.",
+   "notes": [
+    "",
+    "Ghrelin causes hunger.",
+    "Both hunger.",
+    "Leptin comes from fat, ghrelin causes hunger."
+   ],
+   "tags": [
+    "appetite - satiety"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/21.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 21
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/22.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 22
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/23.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 23
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In healthy people, leptin and insulin:",
+   "options": [
+    "Insulin stimulates leptin, and leptin inhibits insulin",
+    "Both stimulate each other",
+    "Both inhibit each other",
+    "Are unrelated"
+   ],
+   "answer": 0,
+   "why": "Insulin stimulates leptin secretion from fat, and leptin inhibits insulin synthesis and secretion. This loop fails in leptin resistance.",
+   "notes": [
+    "",
+    "Leptin inhibits insulin.",
+    "Insulin stimulates leptin.",
+    "They form a loop."
+   ],
+   "tags": [
+    "leptin - insulin"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/34.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 34
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "How many kcal per gram does fat give?",
+   "options": [
+    "9",
+    "4",
+    "7",
+    "2"
+   ],
+   "answer": 0,
+   "why": "Fat gives 9 kcal/g, carbohydrates 4 kcal/g.",
+   "notes": [
+    "",
+    "Carbohydrate.",
+    "Alcohol, not on the slide.",
+    "Too low."
+   ],
+   "tags": [
+    "lipids - energy"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/69.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 69
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Where is the electron transport chain?",
+   "options": [
+    "Inner mitochondrial membrane",
+    "Mitochondrial matrix",
+    "Cytoplasm",
+    "Outer cell membrane"
+   ],
+   "answer": 0,
+   "why": "The cytochromes of the electron transport chain are embedded in the inner mitochondrial membrane.",
+   "notes": [
+    "",
+    "Krebs cycle.",
+    "Glycolysis.",
+    "Not here."
+   ],
+   "tags": [
+    "respiration - location"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/59.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 59
+    }
+   ],
+   "followUps": {}
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Short-term appetite regulators?",
+   "back": "Ghrelin (hunger), PYY, CCK and GLP-1 (satiety)."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Long-term appetite regulators?",
+   "back": "Leptin and insulin."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Leptin?",
+   "back": "From adipocytes, proportional to fat. Satiety. Obesity: leptin resistance with high leptin."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Ghrelin?",
+   "back": "Empty stomach. Hunger, stimulates GH. Stops within an hour of eating."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Arcuate nucleus neurons?",
+   "back": "NPY/AgRP: hunger. POMC/CART: satiety via α-MSH on MC3/MC4 receptors in the PVN."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Leptin and insulin loop?",
+   "back": "Insulin stimulates leptin. Leptin inhibits insulin."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Macro vs micronutrients?",
+   "back": "Macro: water, carbohydrates, lipids, proteins. Micro: vitamins, minerals."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Which carbohydrate can't humans digest?",
+   "back": "Cellulose."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Where are the steps of respiration?",
+   "back": "Glycolysis: cytoplasm. Krebs: matrix. ETC: inner membrane."
+  },
+  {
+   "id": "x9",
+   "type": "text",
+   "front": "Body fat and energy of fat?",
+   "back": "Men 15%, women 25%. 9 kcal/g against 4 for carbohydrate."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 23,
+  "styleNote": "Dinh-Xuan style: a short stem and four statements, choose all that are right, as in the ten revision questions. Expect short against long-term appetite regulators, leptin and its failures, the arcuate nucleus, macro and micronutrients, digestible carbohydrates, where each step of respiration happens, and the energy values of fat."
+ }
+};

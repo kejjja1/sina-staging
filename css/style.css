@@ -2461,7 +2461,7 @@ details.sem-fold > summary { display: flex; align-items: center; gap: .6rem; pad
 details.sem-fold > summary::-webkit-details-marker { display: none; }
 details.sem-fold > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
 .sem-fold .sf-t { font-family: var(--serif, Georgia, serif); font-size: 1.05rem; }
-.sem-fold .sf-n { margin-left: auto; font-size: .85rem; color: var(--muted); }
+.sem-fold .sf-n { margin-left: auto; font-family: var(--sans); font-size: .82rem; color: var(--muted); font-variant-numeric: tabular-nums; }
 .sem-fold .sf-chev { width: 12px; height: 12px; flex: none; color: var(--muted); transition: transform .18s ease; }
 details.sem-fold[open] .sf-chev { transform: rotate(180deg); }
 details.sem-fold[open] > summary { padding-bottom: .4rem; }

@@ -2500,3 +2500,18 @@ details.sem-fold[data-pp] { margin: 0; }
 details.sem-fold[data-pp] > summary { padding: .8rem .1rem; }
 details.sem-fold[data-pp][open] { padding-bottom: .6rem; }
 .pp-sub { margin: .9rem 0 .2rem; font-size: .8rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+
+/* Clinidle long shift: pick a subject, then how many patients */
+.wl-h2 { font-size: 1.05rem; margin: 1.6rem 0 .5rem; }
+.wl-subs { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; }
+.wl-subs button { display: flex; align-items: center; gap: .8rem; width: 100%; text-align: left; padding: .85rem 1rem; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); font: inherit; cursor: pointer; transition: border-color var(--t-fast) ease, background var(--t-fast) ease; }
+.wl-subs button:hover { border-color: var(--accent); background: var(--surface-2); }
+.wl-subs .ws-n { font-weight: 600; }
+.wl-subs .ws-c { margin-left: auto; font-size: .85rem; color: var(--muted); }
+.wl-resume { border: 1px solid var(--line); border-radius: 12px; padding: .9rem 1rem; margin: 1rem 0 0; background: var(--surface); }
+.wl-resume p { margin: 0 0 .7rem; }
+.wl-tot { font-size: 1.05rem; }
+.wl-run-list { list-style: none; margin: 1rem 0 0; padding: 0; }
+.wl-run-list li { display: flex; align-items: center; gap: .7rem; padding: .6rem .1rem; border-bottom: 1px solid var(--line); }
+.wl-run-list li > span:first-child { flex: 1; min-width: 0; }
+.wl-run-list .wl-sq { letter-spacing: -1px; }

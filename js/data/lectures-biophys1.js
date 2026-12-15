@@ -1582,6 +1582,40 @@ SINA.lectures["biophys1-radioactivity"] = {
    "followUps": {}
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Disintegration against de-excitation</strong>: in <strong>disintegration</strong> the nucleus has an <strong>excess of nucleons</strong> and becomes a <strong>chemically different atom</strong>; in <strong>de-excitation</strong> it keeps the same Z and A and only <strong>releases excess energy as γ photons</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The four families</strong>: <strong>isotopes</strong> — same <strong>Z</strong> · <strong>isobars</strong> — same <strong>A</strong> · <strong>isotones</strong> — same <strong>N</strong> · <strong>isomers</strong> — the same nucleus in a different <strong>energy state</strong> (⁹⁹ᵐTc and ⁹⁹Tc). Remember that <strong>Z defines the chemical element</strong> and A the physical properties."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Which decay, and why</strong>: <strong>β⁻</strong> — excess of <strong>neutrons</strong>, n → p + e⁻, <strong>Z + 1</strong> · <strong>β⁺</strong> — excess of <strong>protons</strong> <strong>above 1.022 MeV</strong>, <strong>Z − 1</strong> · <strong>electron capture</strong> — excess of protons <strong>below 1.022 MeV</strong>, heavy nuclei, also Z − 1 · <strong>α</strong> — heavy nucleus, <strong>Z − 2 and A − 4</strong> · <strong>γ</strong> — excited nucleus, <strong>Z and A unchanged</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why the β⁺ threshold is exactly 1.022 MeV</strong>: the reaction must create a positron <strong>and</strong> account for an electron, each <strong>0.511 MeV</strong> — so <strong>2 × 0.511</strong>. The positron then <strong>annihilates with an electron into two 0.511 MeV photons at 180°</strong>, and detecting that pair in coincidence <strong>is PET</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The decay law</strong>: <strong>N(t) = N₀e^(−λt)</strong> and <strong>A(t) = A₀e^(−λt)</strong>, with <strong>T = ln2/λ = 0.693/λ</strong>. <strong>λ is independent of physical and chemical conditions and of the atom's age</strong>. After <strong>10 half-lives</strong> the activity is <strong>A₀/1024</strong> — no further exposure risk."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Effective half-life</strong>: <strong>1/Te = 1/Tp + 1/Tb</strong>, so <strong>Te is always shorter than either</strong> — physical decay and biological elimination both remove activity."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Units</strong>: <strong>1 Bq = 1 disintegration per second</strong> (SI) · <strong>1 Ci = 3.7 × 10¹⁰ Bq</strong> · <strong>1 mCi = 37 MBq</strong>. And <strong>1 u ≈ 931 MeV/c²</strong>, the electron being <strong>511 keV</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The molybdenum generator</strong>: <strong>⁹⁹Mo (T = 67 h) → ⁹⁹ᵐTc (T = 6 h)</strong>. Because <strong>the parent's half-life is the longer</strong>, the ratio settles and the daughter <strong>decays with the parent's half-life</strong> — a <strong>transient equilibrium</strong>, which is what lets a hospital milk the generator for days."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -3548,6 +3582,44 @@ SINA.lectures["biophys1-interactions"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Directly against indirectly ionising</strong>: <strong>charged particles</strong> (β⁻, β⁺, α, protons, fission fragments) ionise <strong>directly</strong>; <strong>photons (X and γ) and neutrons</strong> ionise <strong>indirectly</strong>, having <strong>no charge</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Where the photons come from</strong>: <strong>X</strong> photons are <strong>electronic</strong> — Bremsstrahlung and fluorescence; <strong>γ</strong> photons are <strong>nuclear</strong>, or come from <strong>annihilation</strong> after β⁺ emission."
+  },
+  {
+   "t": "note",
+   "html": "<strong>LET</strong> = K·q²·n·Z/v² — so it rises with <strong>the square of the charge</strong> and falls with <strong>the square of the velocity</strong>: <strong>doubling the charge at the same speed multiplies LET by four</strong>, and <strong>a slower particle deposits more</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The Bragg peak is the whole argument for particle therapy</strong>: the deposit is <strong>small at the start, maximal and very localised near the end of the range</strong>, then nothing. <strong>Choosing the kinetic energy sets the depth</strong>, so the peak falls on the tumour and spares what lies beyond."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>α particles are harmless outside and dangerous inside</strong>: a <strong>few cm of air, a sheet of paper or the surface layer of skin</strong> stops them — but <strong>inhaled or ingested they keep emitting</strong> into the tissue around them."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Photon attenuation</strong>: <strong>Nₓ = N₀e^(−µx)</strong>, <strong>X½ = ln2/µ</strong>. Attenuation <strong>falls</strong> as photon energy rises and <strong>rises</strong> with the density and Z of the material — which is why <strong>calcified structures attenuate far more than fat, muscle or gas</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three photon interactions</strong>: <strong>photoelectric</strong> — a <strong>strongly bound (K)</strong> electron, the <strong>photon disappears</strong> · <strong>Compton</strong> — a <strong>loosely bound outer</strong> electron, the photon is <strong>scattered with less energy</strong> · <strong>materialisation</strong> — <strong>above 1.022 MeV</strong>, an <strong>electron-positron pair</strong> in the field of a nucleus."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The gas detector by voltage</strong>: <strong>ionisation chamber</strong> (above 200 V) — all charges collected, used for the <strong>dose calibrator</strong> · <strong>proportional counter</strong> (300–1000 V) — surface contamination · <strong>Geiger-Müller</strong> (above 1100 V) — <strong>counts but neither quantifies nor sorts energies</strong>, with a dead time near 200 µs."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Energy resolution decides what you can separate</strong>: <strong>NaI about 5–10%</strong>, <strong>semiconductors about 1%</strong>. Co-57 at <strong>122 keV</strong> and ⁹⁹ᵐTc at <strong>140 keV</strong> overlap when the resolution is poor."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -5451,6 +5523,44 @@ SINA.lectures["biophys1-radiobiology"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The three dose quantities</strong>: <strong>absorbed dose D</strong> in <strong>gray (J/kg)</strong> — energy per unit mass · <strong>equivalent dose H = D × W_R</strong> in <strong>sievert</strong> — weighted by <strong>the kind of radiation</strong> · <strong>effective dose E = Σ H × W_T</strong> — weighted by <strong>which tissue</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The weighting factors worth memorising</strong>: <strong>W_R</strong> — photons and electrons <strong>1</strong>, protons 5, <strong>α and heavy nuclei 20</strong>, neutrons 5 to 20 by energy. <strong>W_T</strong> — <strong>gonads 0.20</strong>; <strong>red marrow, colon, lung, stomach 0.12</strong> each; bladder, liver, oesophagus, thyroid 0.04; skin, bone surface, brain 0.01."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The timescale of injury</strong>: ionisation at <strong>10⁻¹⁵ s</strong> → free radicals at <strong>10⁻⁵ s</strong> → molecular lesions in seconds to minutes → <strong>cell death in days to weeks</strong> → <strong>cancer and heritable mutations in years</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why water is the main target</strong>: it is about <strong>65% of body mass</strong>, and its radiolysis gives <strong>•OH, a strong oxidant</strong>, and •H, a reductant. <strong>High-LET</strong> radiation packs the ionisations close, so <strong>OH• + OH• gives toxic H₂O₂</strong>; <strong>low-LET</strong> radiation spreads them, and more simply recombine to water."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Oxygen raises radiosensitivity</strong> by forming strong oxidants (O₂•⁻, ROO•). The defences: <strong>superoxide dismutase</strong> turns <strong>O₂•⁻</strong> into H₂O₂ and O₂, then <strong>catalase and peroxidases</strong> break the H₂O₂ down to water."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The DNA lesions, by repairability</strong>: <strong>double-strand break</strong> — <strong>irreparable when the two breaks are opposite</strong>, so cell death · <strong>single-strand break</strong> — usually repaired · base and sugar damage — mutations · <strong>cross-links</strong> — blocked replication. <strong>Chromosomal aberrations are detectable from 0.1 Gy</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Radiosensitivity by tissue and by cycle phase</strong>: <strong>actively dividing and less differentiated cells are the most sensitive</strong> — marrow, spermatogonia, mucosae, basal epidermis; liver, kidney and neurons repair well and show <strong>late</strong> effects. Across the cycle, sensitivity is <strong>highest in M and lowest in S</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Deterministic against stochastic</strong>: <strong>deterministic</strong> — <strong>a threshold</strong>, <strong>severity</strong> rising with dose, early and often reversible · <strong>stochastic</strong> — <strong>no threshold</strong>, <strong>probability</strong> rising with dose, long latency, irreversible. <strong>Somatic</strong> mutations give cancer in the person; <strong>germ-cell</strong> ones give genetic effects in the offspring."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Acute whole-body irradiation, by band</strong>: <strong>under 0.3 Gy</strong> nothing · <strong>1–2</strong> malaise and vomiting at 3 to 6 h · <strong>2–4</strong> the three blood lines fall over 3 weeks · <strong>4–6</strong> marrow aplasia, <strong>LD50 at 4 to 4.5 Gy</strong> · <strong>6–7</strong> gastrointestinal, death without transplant · <strong>above 10</strong> cerebral, <strong>death in 14 to 36 hours</strong>."
   }
  ],
  "cards": [
@@ -7374,6 +7484,36 @@ SINA.lectures["biophys1-radioprotection"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The definition carries the idea</strong>: radiation protection balances <strong>risk against expected benefit</strong> — it does not forbid exposure, it allows the <strong>controlled, justified</strong> use of it."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Where the dose comes from, per year</strong>: <strong>natural is the largest</strong> — cosmic <strong>0.2 mSv at sea level</strong>, soil <strong>0.3–0.5</strong>, body <strong>potassium-40 about 0.25</strong> · <strong>medical about 1 mSv</strong> · <strong>artificial about 0.1 mSv</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three modes of exposure</strong>: <strong>external</strong> — source outside, <strong>no intake</strong>, countered by <strong>time, distance, shielding</strong> · <strong>external contamination</strong> — material <strong>deposited</strong> on surfaces or skin · <strong>internal contamination</strong> — <strong>inhalation, ingestion or wounds</strong>, and the <strong>chemical form decides the organ</strong>: <strong>I-131 to the thyroid, Sr-90 to bone</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three principles</strong>: <strong>justification</strong> — a net benefit, and <strong>a useful exam is one whose result, positive or negative, changes management</strong> · <strong>optimisation</strong> — <strong>ALARA</strong>, as low as reasonably achievable · <strong>limitation</strong> — individual doses below the limits."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The limits</strong>: <strong>category A</strong> workers <strong>20 mSv/year</strong> whole body, 500 to the extremities, 150 to the lens · <strong>category B</strong> 6 / 150 / 45 · <strong>public 1 mSv/year</strong> · <strong>pregnant worker: abdomen below 1 mSv</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Zoning follows the same fractions</strong>: a <strong>controlled</strong> area is where a worker could receive <strong>more than 3/10</strong> of a limit — which is also what defines a <strong>category A</strong> worker — and a <strong>supervised</strong> area where exposure could exceed <strong>1/10</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Who watches</strong>: internationally the <strong>ICRP (founded 1928)</strong>, <strong>UNSCEAR</strong> and the <strong>IAEA</strong>; in Europe <strong>Euratom</strong>; in Morocco the <strong>CNRP</strong> and <strong>AMSSNuR</strong>."
   }
  ],
  "cards": [
@@ -9415,6 +9555,40 @@ SINA.lectures["biophys1-optics"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The two formulas of a diopter</strong>: <strong>n₁ sin i₁ = n₂ sin i₂</strong> for the direction, and <strong>P = (n₂ − n₁)/r</strong> for the power, in <strong>dioptres</strong>. <strong>Positive is converging, negative is diverging</strong>, and <strong>n = c/v</strong> — the higher the index, the slower the light and the stronger the bending."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The eye's power adds up to 64 D at rest</strong>: anterior cornea <strong>+48</strong>, posterior cornea <strong>−6</strong>, anterior lens <strong>+8</strong>, posterior lens <strong>+14</strong>. <strong>Most of the eye's power is the air-cornea interface, not the lens</strong> — but <strong>only the lens can change</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Accommodation, in order</strong>: the <strong>ciliary muscle contracts</strong> → the <strong>zonular fibres relax</strong> → the <strong>lens becomes more convex</strong> and its power rises. It is needed because <strong>the retina is fixed</strong>, so near vision demands more power."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The two conjugate points</strong>: the <strong>punctum remotum</strong> — clear <strong>without</strong> accommodation, <strong>at infinity in the normal eye</strong> — and the <strong>punctum proximum</strong> — the closest sharp point <strong>with maximal</strong> accommodation, about <strong>10 cm in a young child and 25 cm in an adult</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Presbyopia</strong> is amplitude of accommodation <strong>below 4 D</strong>, from <strong>hardening of the lens</strong>, pushing the near point <strong>beyond 25 cm</strong>; it is corrected with <strong>converging lenses</strong> and <strong>appears later in myopes</strong>, whose over-powerful eye is already suited to near work."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Myopia against hyperopia</strong>: <strong>myopia</strong> — image <strong>in front of</strong> the retina, eye <strong>too powerful or too long</strong>, far point <strong>real</strong> at a finite distance, corrected by a <strong>diverging</strong> lens · <strong>hyperopia</strong> — image <strong>behind</strong>, eye <strong>not powerful enough or too short</strong>, far point <strong>virtual, behind the eye</strong>, <strong>always accommodating</strong>, corrected by a <strong>converging</strong> lens."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Amblyopia is a deadline, not just a diagnosis</strong>: when diplopia persists the brain <strong>suppresses the deviating eye</strong>. It is <strong>treatable before age 6 and irreversible after about 10</strong>, and <strong>glasses alone cannot restore it</strong> — treat the strabismus and <strong>patch the healthy eye</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Acuity and astigmatism</strong>: <strong>VA = 1/α</strong> with α in minutes, so <strong>1′ = 10/10</strong> and 5′ = 2/10. <strong>Astigmatism</strong> is loss of rotational symmetry, <strong>most often corneal</strong>: the rays focus along <strong>two focal lines</strong> rather than a point, corrected by a <strong>cylindrical</strong> lens, or a <strong>spherocylindrical</strong> one when neither line reaches the retina."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -11415,6 +11589,36 @@ SINA.lectures["biophys1-hearing"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The decibel scale and what it feels like</strong>: <strong>dB = 20·log₁₀(P/P_ref)</strong> with <strong>P_ref = 20 µPa</strong>. <strong>+10 dB is ten times the intensity but only about twice as loud</strong>; +20 dB is <strong>100× the intensity, about four times as loud</strong> — the <strong>Weber-Fechner</strong> compression."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Intensity goes as the square of the pressure</strong>, so <strong>doubling the pressure gives four times the intensity</strong>. And <strong>SPL is physical, loudness is perceptual</strong>: at 60 dB a 3 kHz tone sounds louder than a 50 Hz one."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why the ear peaks at 2 to 4 kHz</strong>: the <strong>ear canal resonates near 2.5 to 3 kHz</strong> — exactly the band of the <strong>speech consonants</strong>. The <strong>pinna</strong> filters by direction (HRTF), which is how the brain tells above from below and front from back."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The middle ear exists for impedance matching</strong>: without it about <strong>99% of the energy would be reflected</strong> at the air-fluid boundary. The <strong>malleus → incus → stapes</strong> lever raises the pressure about <strong>22×</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Tonotopy</strong>: the <strong>base</strong> of the basilar membrane is <strong>stiff and narrow</strong> — <strong>high</strong> frequencies; the <strong>apex</strong> is <strong>floppy and wide</strong> — <strong>low</strong> frequencies. And in the organ of Corti the <strong>inner</strong> hair cells <strong>detect</strong> while the <strong>outer</strong> ones <strong>amplify and fine-tune</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The air-bone comparison is the whole audiogram</strong>: <strong>air down, bone normal</strong> → <strong>conductive</strong>, the lesion <strong>before the cochlea</strong> (wax, otitis media, otosclerosis); <strong>both down equally</strong> → <strong>sensorineural</strong>, cochlea or nerve (noise, presbycusis, aminoglycosides); both components → <strong>mixed</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Hearing aid against cochlear implant</strong>: the <strong>aid</strong> boosts the poorly heard frequencies and <strong>needs a partly functional cochlea</strong> — mild to moderate sensorineural loss; the <strong>implant</strong> <strong>bypasses the destroyed hair cells</strong> and stimulates the auditory nerve directly."
   }
  ],
  "cards": [

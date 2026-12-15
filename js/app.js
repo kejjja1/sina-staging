@@ -3315,11 +3315,20 @@
     if (due) h += t("#/review", "cards", "Review due", due + " review" + (due > 1 ? "s" : "") + " for today", "qt-hot");
     else {   /* nothing due yet: point at the cards of whatever they are reading, so the tile is never missing */
       /* flashcards of the lecture being studied, else of the first lecture of the year */
+      var hasCards = function (id) { return id && S.lectures[id] && (S.lectures[id].cards || []).length; };
       var lm = last && last.h && /^#\/lecture\/([^/]+)/.exec(last.h), fcId = lm && S.lectures[lm[1]] && inProgram(lm[1]) ? lm[1] : firstLecture();
-      if (fcId && S.lectures[fcId] && (S.lectures[fcId].cards || []).length) {
+      /* the lecture being read, or the first of the year, can have no cards of its own: fall back to the first
+         one in the year that has some, so the tile is there on the first visit like every other tile */
+      if (!hasCards(fcId)) {
+        var subs2 = progSubjects().filter(function (x) { return x.groups; });
+        for (var si = 0; si < subs2.length && !hasCards(fcId); si++)
+          for (var gi = 0; gi < subs2[si].groups.length && !hasCards(fcId); gi++)
+            for (var ii = 0; ii < subs2[si].groups[gi].items.length; ii++) { var cid = subs2[si].groups[gi].items[ii].id; if (hasCards(cid)) { fcId = cid; break; } }
+      }
+      if (hasCards(fcId)) {
         var fcSub = subjectOfLecture(fcId);   /* the lecture alone does not say which subject the cards are from */
         h += t("#/lecture/" + fcId + "/cards", "cards", "Flashcards", (fcSub ? esc(fcSub.name) + " \u00b7 " : "") + esc(lectureTitle(fcId) || S.lectures[fcId].title), "");
-      }
+      } else h += t("#/review", "cards", "Flashcards", "Spaced repetition, built from the lectures", "");
     }
     var pids = progSubjects().map(function (x) { return x.id; }), pq = (S.papers || []).filter(function (x) { return pids.indexOf(x.subject) > -1 && x.questions && x.questions.length; }).length;
     if (pq) h += t("#/papers", "paper", "Past papers", pq + " paper" + (pq > 1 ? "s" : "") + " as quizzes", "");
@@ -3338,7 +3347,7 @@
     return h + "</nav>";
   }
   function newBadge() {
-    var latest = (S.updates && S.updates[0] && S.updates[0].date) || null;
+    var u0 = S.updates && S.updates[0]; var latest = u0 ? (u0.id || u0.date) : null;
     return latest ? store.get("sina:seenUpdate", null) !== latest : false;
   }
   function updatesView() {

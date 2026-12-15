@@ -2482,3 +2482,13 @@ details.sem-fold[open] > summary { padding-bottom: .4rem; }
   .hero-art.hero-side { width: 100%; margin-top: .75rem; }
   .hero-heat .hm-g { gap: 1.5px; }
 }
+
+/* Past papers: the "Quiz and PDF" badge repeats on nearly every row, so it stops competing with the
+   title for width and reads as a quiet note instead */
+.lec-list li .pill { background: none; padding: 0; font-weight: 600; font-size: .78rem; color: var(--muted); }
+/* Past papers: the folds are stacked one after another, so they share one line instead of each
+   carrying its own margin */
+details.sem-fold[data-pp] { margin: 0; }
+details.sem-fold[data-pp] > summary { padding: .8rem .1rem; }
+details.sem-fold[data-pp][open] { padding-bottom: .6rem; }
+.pp-sub { margin: .9rem 0 .2rem; font-size: .8rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }

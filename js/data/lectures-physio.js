@@ -31872,6 +31872,36 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Three controls, one lever</strong>: <strong>autoregulation</strong> (myogenic and tubuloglomerular feedback), <strong>nervous</strong> (sympathetic only) and <strong>hormonal</strong> (renin-angiotensin-aldosterone against ANP and BNP). <strong>All three work by changing the diameter of the afferent and efferent arterioles</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The myogenic mechanism</strong> rests on smooth muscle <strong>contracting when stretched</strong>. Pressure up → the afferent arteriole is stretched, then <strong>constricts</strong>, so flow does not change; pressure down → it <strong>dilates</strong>. <strong>Both mechanisms are intrinsic</strong> — they still work in a denervated kidney with no circulating hormones."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The autoregulation plateau</strong>: renal blood flow is <strong>flat between about 70 and 175 mmHg</strong>. Below 70 the arteriole is <strong>already fully dilated</strong>; above 175 it <strong>cannot constrict further</strong> — outside that window, flow simply follows pressure."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The juxtaglomerular apparatus, three cell types</strong>: the <strong>macula densa</strong> — chemoreceptors for NaCl in the filtrate, which secrete <strong>ATP</strong> · the <strong>granular (juxtaglomerular) cells</strong> — mechanoreceptors for afferent pressure, holding the <strong>renin</strong> granules · the <strong>mesangial cells</strong>, which convert <strong>ATP to adenosine</strong>. It sits where the thick ascending limb returns to the cortex and touches the arterioles."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Tubuloglomerular feedback, step by step</strong>: GFR high → more NaCl past the <strong>macula densa</strong> → it secretes <strong>ATP</strong> → mesangial cells make <strong>adenosine</strong> → adenosine makes the granular cells <strong>contract</strong> → the <strong>afferent arteriole constricts</strong> → GFR falls back. <strong>Negative feedback</strong>, and it runs in reverse when GFR falls."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The RAAS chain and its lengths</strong>: renin cuts <strong>angiotensinogen (453 aa, liver)</strong> into <strong>angiotensin I (10 aa)</strong>; <strong>ACE</strong>, in the endothelium of <strong>lungs and kidneys</strong>, makes <strong>angiotensin II (8 aa)</strong>; angiotensin II drives aldosterone from the adrenal <strong>cortex</strong>. Renin rises with <strong>sympathetic activity, less stretch of the granular cells, and less NaCl at the macula densa</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Angiotensin II against ANP, the mirror</strong>: angiotensin II <strong>constricts the efferent arteriole</strong>, holding GFR up despite a low pressure, and <strong>retains Na⁺ and water</strong> (plus ADH and thirst). ANP, released by <strong>cardiac distension</strong>, <strong>dilates the afferent and constricts the efferent</strong>, <strong>raising GFR</strong> and <strong>excreting Na⁺</strong> while lowering renin, angiotensin II and aldosterone."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -33753,6 +33783,36 @@ SINA.lectures["physio-renal-reabs"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Why reabsorption is the sensitive number</strong>: filtration 120 mL/min, reabsorption <strong>119</strong>, urine <strong>1 mL/min</strong> — about 1.5 L a day. <strong>Drop reabsorption to 117 and urine becomes 3 mL/min, about 4.3 L a day</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Where the water is taken back</strong>: the <strong>proximal tubule 65%</strong> of salt and water, <strong>not hormonally controlled</strong> · the <strong>descending limb a further 20%</strong>, unregulated · <strong>only the last 15% is hormonal</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Two kinds of nephron</strong>: <strong>cortical, 85%</strong>, short loops, efferent arteriole into peritubular capillaries; <strong>juxtamedullary, 15%</strong>, <strong>very long loops</strong> into the medulla with <strong>vasa recta</strong> — these are the ones that <strong>maintain the medullary gradient and make concentrated urine</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Apical against basolateral</strong>: the apical (brush-border) side carries the <strong>secondary active</strong> carriers — <strong>Na⁺-glucose SGLT</strong>, the <strong>Na⁺-H⁺ antiport</strong>, aquaporins — which <strong>use no ATP of their own</strong> and run on the gradient made by the <strong>basolateral Na⁺-K⁺ pump</strong>, the <strong>primary active</strong> step. <strong>Block the pump and apical transport fails</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The proximal tubule is built for the job</strong>: prominent microvilli, great length, abundant mitochondria — <strong>the PCTs alone use about 6% of resting ATP</strong>. The fluid leaving it is <strong>one third of the volume but still isosmotic</strong>: what enters the loop of Henle is <strong>isotonic</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The countercurrent multiplier in one rule</strong>: the <strong>descending limb is permeable to water and not to solutes</strong>; the <strong>ascending limb is the opposite</strong>. The ascending limb pumps NaCl out, creating a <strong>200 mOsm difference at every level</strong>, and repetition <strong>multiplies</strong> that into a gradient from <strong>300 mOsm in the cortex to about 1,200–1,400 at the tip</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>What leaves the loop</strong>: fluid exits the ascending limb at about <strong>100 mOsm</strong> — <strong>hypo-osmotic</strong>, because salt left but water could not follow. <strong>Block the ascending limb's NaCl transport</strong> (what a loop diuretic does) <strong>and the medulla loses its saltiness</strong>, so less water can leave the descending limb."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -35492,6 +35552,36 @@ SINA.lectures["physio-renal-acidbase"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The one sentence that explains renal acid-base</strong>: <strong>every H⁺ secreted goes with one HCO₃⁻ reabsorbed</strong>, so <strong>acidifying the urine alkalinises the blood</strong>. Arterial pH is held at <strong>7.35 to 7.45</strong>; death comes below about 7 and above about 7.8."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Three lines, slowest last</strong>: <strong>chemical buffers</strong> are fastest but <strong>excrete nothing</strong> — they only hide the ions · the <strong>lungs</strong> handle CO₂ · the <strong>kidneys</strong> are slowest but are <strong>the only route for any acid other than carbonic acid</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Henderson-Hasselbalch, and who owns each term</strong>: <strong>pH = 6.1 + log [HCO₃⁻] / (0.03 × PCO₂)</strong>. The <strong>kidneys</strong> own the numerator, the <strong>respiratory system</strong> the denominator, and <strong>pH follows the ratio</strong> — change both by the same factor and the pH does not move. At the pK of 6.1 the buffer is half and half; the body works <strong>above</strong> it, where most of the buffer is bicarbonate."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Why acidosis gives hyperkalaemia</strong>: H⁺ enters the cell; the low intracellular pH <strong>inhibits the Na⁺-K⁺ pump</strong>, so less K⁺ is taken up; and H⁺ <strong>binds intracellular proteins and displaces K⁺</strong>, which leaves the cell. Signs: palpitations, weakness, nausea, arrhythmia."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Bicarbonate reabsorption needs carbonic anhydrase twice</strong>: in the <strong>lumen</strong>, filtered HCO₃⁻ plus secreted H⁺ becomes H₂CO₃, split into CO₂ and water; in the <strong>cell</strong>, the reaction runs the other way to make H⁺ (secreted again) and HCO₃⁻, which leaves basolaterally with Na⁺. <strong>Block the enzyme and bicarbonate is lost in the urine</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Where the bicarbonate is reclaimed</strong>: <strong>proximal tubule 85%</strong>, thick ascending limb <strong>10%</strong>, distal tubule and collecting duct the rest — of about <strong>4,320 mEq filtered a day</strong>, roughly <strong>1 mEq</strong> is excreted."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Urine cannot go below pH 4.5</strong>, so to keep secreting H⁺ the urine must be buffered: <strong>phosphate</strong> (HPO₄²⁻ + H⁺ → H₂PO₄⁻), which arrives by filtration, and <strong>ammonia</strong> (NH₃ + H⁺ → NH₄⁺), made by <strong>deamination of amino acids</strong>."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -37209,6 +37299,32 @@ SINA.lectures["physio-bioen-intro"] = {
      "n": 17
     }
    ]
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Catabolism against anabolism</strong>: catabolism breaks down, gives out <strong>more energy than it consumes</strong> (<strong>exergonic, exothermic</strong>) and <strong>charges ATP</strong>; anabolism builds up, <strong>consumes more than it gives</strong> (<strong>endergonic, endothermic</strong>) and <strong>spends ATP</strong>. <strong>ATP is what couples the two</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The energy per gram</strong>, the line every calculation uses: <strong>protein 4 kcal/g</strong>, <strong>carbohydrate 4</strong>, <strong>fat 9</strong>, <strong>alcohol 7</strong>. So 20 g protein + 50 g carbohydrate + 10 g fat = 80 + 200 + 90 = <strong>370 kcal</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Essential means the body cannot make it</strong>: <strong>nine amino acids</strong> (histidine, isoleucine, leucine, lysine, methionine, phenylalanine, threonine, tryptophan, valine), <strong>two fatty acids</strong> — linoleic (omega-6) and alpha-linolenic (omega-3) — most vitamins, the minerals, and <strong>water</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Essential nutrients against RDAs</strong>: the first is a <strong>biological</strong> idea — <strong>which</strong> nutrients are necessary, <strong>the same for every human</strong>; the second a <strong>public health</strong> guideline — <strong>how much</strong>, varying with age, sex and pregnancy."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The high-energy bonds of ATP lie between the phosphates</strong> — first to second and second to third. AMP, ADP and ATP differ only in how many phosphates hang off the adenine and ribose."
+  },
+  {
+   "t": "note",
+   "html": "<strong>A calorie is the heat that raises 1 g of water by 1 °C</strong>; <strong>1,000 calories = 1 kcal = 1 dietetic Calorie</strong>, and kcal × 4.18 gives kilojoules. <strong>Sugar and alcohol are empty calories</strong>: few nutrients, and they suppress appetite."
   }
  ],
  "cards": [
@@ -39595,6 +39711,36 @@ SINA.lectures["physio-bioen-regulation"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The ATP tally per glucose</strong>: glycolysis <strong>net 2 ATP</strong> + 2 NADH · acetyl-CoA formation 2 NADH · Krebs (two turns) <strong>2 ATP</strong>, 6 NADH, 2 FADH₂ · electron transport <strong>10 NADH × 2.5 = 25</strong> and <strong>2 FADH₂ × 1.5 = 3</strong>, so <strong>28</strong> from the chain. <strong>Total 32 ATP</strong> — not the older 36 to 38."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why the first step of glycolysis matters twice</strong>: hexokinase makes <strong>glucose 6-phosphate</strong>, which <strong>keeps intracellular glucose low so more diffuses in</strong> and <strong>traps it</strong>, since phosphorylated compounds cannot cross the membrane. G6P can then go to glycogen, to fat or amino acids, or on to be oxidised."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The chain, and where FADH₂ joins</strong>: NADH → complex 1 → <strong>coenzyme Q</strong> → complex 2 → cytochrome c → complex 3 → O₂. <strong>FADH₂ enters at coenzyme Q, skipping complex 1</strong> — fewer complexes, fewer protons, <strong>1.5 ATP instead of 2.5</strong>. <strong>Oxygen is the final electron acceptor</strong> and the water formed is the body's main metabolic water."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Two coenzymes, two vitamins</strong>: <strong>NAD⁺</strong> comes from <strong>niacin</strong> and takes <strong>2 electrons but only 1 proton</strong> (NADH + H⁺); <strong>FAD</strong> comes from <strong>riboflavin</strong> and takes <strong>2 electrons and 2 protons</strong> (FADH₂)."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The four glucose verbs</strong>: <strong>glycogenesis</strong> (glucose → glycogen, <strong>insulin</strong>) · <strong>glycogenolysis</strong> (glycogen → glucose, <strong>glucagon and adrenaline</strong>) · <strong>gluconeogenesis</strong> (new glucose from <strong>lactate, amino acids and glycerol</strong>, driven by <strong>cortisol and glucagon</strong>) · <strong>glycolysis</strong> (glucose → 2 pyruvate)."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why only some cells can release glucose</strong>: <strong>hexokinase is in every cell</strong> and traps glucose, but <strong>glucose 6-phosphatase exists only in liver, kidney and intestine</strong> — so only those can free glucose into the blood. <strong>Glycogen is about 500 g, 75% of it in skeletal muscle</strong>, and muscle glycogen cannot leave the muscle."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Lactose intolerance</strong>: with no lactase the lactose is <strong>neither split nor absorbed</strong> in the small intestine, so it reaches the colon where <strong>bacterial fermentation makes gas and acids</strong> — bloating, cramps, diarrhoea. <strong>Cellulose</strong> is the other indigestible sugar, but by design: it <strong>supplies no glucose</strong> and works as fibre."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -41103,6 +41249,36 @@ SINA.lectures["physio-bioen-lipids"] = {
      "n": 14
     }
    ]
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Why the body stores fat and not carbohydrate</strong>: fat is <strong>hydrophobic and compact</strong> while carbohydrate <strong>absorbs water and expands</strong>, and fat holds <strong>more than twice the energy, 9 against 4 kcal/g</strong>. A 60 kg man at 15% body fat carries 9,000 g, about <strong>81,000 kcal</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The two sparings</strong>: <strong>glucose-sparing</strong> — burning fat keeps glucose for the cells that cannot use it, above all <strong>neurons</strong>; <strong>protein-sparing</strong> — so protein is not broken down for fuel. A well-nourished adult takes <strong>80 to 90% of resting energy from fat</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Under 20 g of fat a day risks deficiency of vitamins A, D, E and K</strong>, which are absorbed with dietary fat. The water-soluble vitamins (B group and C) do not depend on it."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Cis against trans</strong>: in a <strong>cis</strong> fatty acid the hydrogens sit on the <strong>same side</strong> of the double bond and the chain is <strong>bent</strong>; in a <strong>trans</strong> one they are opposite and the chain is <strong>straight, like a saturated one</strong>. Fatty acids are 4 to 24 carbons and never carry triple bonds."
+  },
+  {
+   "t": "note",
+   "html": "<strong>As lipoprotein density rises, size falls and protein share rises</strong> — 2, 8, 20, 50%. <strong>Chylomicrons</strong> 75–1,200 nm, <strong>90% triglyceride</strong> · <strong>VLDL</strong> 30–80 nm, 55% TG · <strong>LDL</strong> 18–25 nm, <strong>53% cholesterol</strong> · <strong>HDL</strong> 5–12 nm, <strong>50% protein</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Who makes what</strong>: <strong>chylomicrons are made in the small intestine</strong>, not the liver; the liver makes <strong>VLDL</strong> and <strong>empty HDL shells</strong>. LDL <strong>delivers</strong> cholesterol to cells; HDL <strong>removes</strong> the excess back to the liver, which turns it into <strong>bile salts</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Fatty acids against cholesterol</strong>: triglycerides are <strong>fuel and storage</strong> and the precursors of <strong>eicosanoids</strong>; cholesterol is <strong>never used for energy</strong> — it gives membranes <strong>rigidity</strong> and is the precursor of the <strong>steroid hormones and vitamin D</strong>."
   }
  ],
  "cards": [
@@ -42763,6 +42939,36 @@ SINA.lectures["physio-bioen-atp"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>One principle, everywhere</strong>: electron transport builds a <strong>proton gradient</strong> and the protons flowing back through <strong>ATP synthase</strong> make the ATP — in mitochondria, in the <strong>thylakoid membrane</strong> of plants, and in the <strong>cytoplasmic membrane</strong> of bacteria, which have no mitochondria."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The sodium-potassium pump is 3:2</strong>: one ATP moves <strong>3 Na⁺ out and 2 K⁺ in</strong>, both against their gradients. The concentrations to quote: Na⁺ <strong>140 outside, 15 inside</strong>; K⁺ <strong>5 outside, 140 inside</strong> mM."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The pump does not make the action potential</strong> — it <strong>restores the gradients</strong> afterwards. The spike itself is <strong>Na⁺ in, then K⁺ out</strong> through voltage-gated channels that are <strong>all closed at rest</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>How digoxin works, in order</strong>: it blocks the <strong>Na⁺/K⁺-ATPase</strong> → cell Na⁺ rises → the Na⁺ gradient shrinks → the <strong>Na⁺/Ca²⁺ exchanger</strong> expels less Ca²⁺ → cell Ca²⁺ rises → more binds <strong>troponin C</strong> → <strong>inotropy rises</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The cross-bridge cycle in four states</strong>: at rest the bridge is <strong>already energised</strong> holding ADP and Pi → <strong>Ca²⁺ rises and it binds actin</strong> → it moves and <strong>releases ADP + Pi</strong> → <strong>ATP binds and it detaches</strong> → hydrolysis re-energises it."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Rigor mortis is step 3 failing</strong>: with no ATP made after death, <strong>ATP cannot bind to detach the bridge</strong>, so myosin stays locked on actin."
+  },
+  {
+   "t": "note",
+   "html": "<strong>In the proximal tubule the same pump pays for everything</strong>: the <strong>basolateral Na⁺/K⁺-ATPase</strong> keeps cell Na⁺ low, so apically <strong>SGLT</strong> can bring glucose in with Na⁺ and <strong>NHE3</strong> can push H⁺ out — <strong>neither using ATP directly</strong>. Glucose then leaves through basolateral <strong>GLUT</strong>."
   }
  ],
  "cards": [
@@ -44601,6 +44807,32 @@ SINA.lectures["physio-bioen-balance"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Cyanide against DNP, the classic pair</strong>: <strong>cyanide</strong> inhibits <strong>complex IV</strong>, so electron transport and O₂ consumption <strong>fall</strong>; <strong>DNP</strong> is a <strong>protonophore</strong> that lets H⁺ leak back, so transport and O₂ consumption <strong>rise</strong> while the energy is <strong>lost as heat</strong>. <strong>Both lower ATP</strong>; one inhibits respiration, the other uncouples it."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Short-term against long-term appetite signals</strong>: <strong>ghrelin</strong> from the stomach is the <strong>short-term hunger</strong> signal; <strong>leptin</strong> from adipocytes and <strong>insulin</strong> are the <strong>long-term</strong> satiety signals, both <strong>proportional to fat stores</strong>. PYY, CCK and GLP-1 are the meal-by-meal satiety signals."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The arcuate nucleus has two networks</strong>: <strong>hunger</strong> — <strong>NPY and AgRP</strong>, stimulated by ghrelin, inhibited by leptin, insulin, PYY and CCK; <strong>satiety</strong> — <strong>POMC → α-MSH</strong> with CART, stimulated by leptin. In the <strong>paraventricular nucleus</strong> NPY acts on <strong>Y1R and Y5R</strong> and α-MSH on <strong>MC3R and MC4R</strong> — which <strong>AgRP blocks</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why blood-borne hormones can reach the arcuate nucleus</strong>: the <strong>median eminence</strong> beneath it is a <strong>circumventricular organ outside the blood-brain barrier</strong>, so leptin and ghrelin get in there."
+  },
+  {
+   "t": "note",
+   "html": "<strong>PYY is released as soon as food reaches the stomach</strong> — long before chyme reaches the ileum where its cells live — and <strong>in proportion to the calories</strong>. <strong>DPP-4</strong> cuts it to <strong>PYY3-36</strong>, which acts on Y2R."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Ghrelin reaches the brain by two routes</strong>: <strong>the blood</strong>, to the pituitary, and <strong>the vagus nerve</strong>, whose fibres carry ghrelin receptors and relay through the <strong>nucleus of the solitary tract</strong>."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -46110,6 +46342,28 @@ SINA.lectures["physio-bioen-revision"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The two definitions</strong>: <strong>obesity</strong> is a weight <strong>more than 20% above the recommended norm</strong> for age, sex and height — so 72 kg for a 60 kg norm. <strong>BMI = weight in kg ÷ height in metres squared</strong>: <strong>20 to 25 optimal</strong>, <strong>over 25 overweight</strong>, <strong>over 30 obese</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Three ways leptin signalling fails</strong>: <strong>ob/ob</strong> — no leptin at all, so <strong>no satiety</strong>, correctable with recombinant leptin · <strong>leptin resistance</strong> — leptin is <strong>high</strong> but the <strong>receptor or the transporter across the blood-brain barrier</strong> is abnormal, so more leptin does little · <strong>loss of MC4R</strong>, which removes the satiety arm."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The leptin-insulin loop</strong>: in a healthy person <strong>leptin inhibits insulin</strong> secretion and <strong>insulin stimulates leptin</strong> secretion. In leptin resistance the <strong>brake on insulin is lost</strong> — insulin rises towards diabetes — while insulin keeps <strong>driving leptin higher</strong>, and the brain still reads <strong>leptin insufficiency</strong>, so the appetite stays unchecked."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The two signalling arms converge</strong>: leptin through <strong>LepRb → JAK2 → STAT3</strong>, insulin through <strong>IRS → PI3K → AKT</strong>, both reaching <strong>FOXO1</strong> to raise POMC and lower NPY. <strong>STAT3 induces SOCS3</strong>, which inhibits JAK2 and the insulin receptor — negative feedback on both."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The lipid targets in mmol/L</strong>: total cholesterol <strong>desirable under 5.0</strong>, high over 6.2 · <strong>HDL</strong> too low under 1.0 in men and 1.2 in women, <strong>desirable over 1.6</strong> · LDL <strong>normal under 2.6</strong> · triglycerides <strong>normal under 1.7</strong>. <strong>With established heart disease or diabetes the targets tighten</strong>: total no more than <strong>4.5</strong>, LDL no more than <strong>2.5</strong>."
   }
  ],
  "cards": [

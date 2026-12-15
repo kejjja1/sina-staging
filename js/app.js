@@ -1203,6 +1203,32 @@
       '<span class="ts-t">' + (stk ? '<b>' + stk + "-day streak</b> · " : "") + today0 + " card" + (today0 === 1 ? "" : "s") + " today · " + due + " due tomorrow</span>" +
       '<span class="ts-w" aria-hidden="true">' + sq + "</span></a>";
   }
+  /* Home hero, right-hand side. Four shapes are being compared on staging:
+     a = nothing, b = the week strip, c = a 10-week heatmap, d = the caduceus at half size.
+     Set sinaui:hero in the browser to switch; the chosen one becomes the only code path. */
+  function heroVariant() { var v = "c"; try { v = localStorage.getItem("sinaui:hero") || "c"; } catch (e) {} return v; }
+  function heatMini() {
+    var days = store.get("sina:days", []), fl = store.get("sina:fclog", {}), al = store.get("sina:aklog", {}), d = dayNo();
+    function cardsOn(x) { var a = al[x] || [0, 0]; return (fl[x] || 0) + (a[0] || 0) + (a[1] || 0); }
+    function dateOf(x) { var t = new Date(x * 864e5); return t.getUTCFullYear() + "-" + ("0" + (t.getUTCMonth() + 1)).slice(-2) + "-" + ("0" + t.getUTCDate()).slice(-2); }
+    if (!(days.length || Object.keys(fl).length || Object.keys(al).length)) return "";
+    var WK = 10, mon = d - ((new Date(d * 864e5).getUTCDay() + 6) % 7), start = mon - (WK - 1) * 7, cells = "", tot = 0;
+    for (var w = 0; w < WK; w++) for (var i = 0; i < 7; i++) {
+      var x = start + w * 7 + i, n = cardsOn(x) + (days.indexOf(dateOf(x)) > -1 ? 1 : 0);
+      if (x <= d) tot += n;
+      cells += '<i class="hm-d' + (x > d ? " fut" : n ? (n >= 20 ? " l3" : n >= 8 ? " l2" : " l1") : "") + (x === d ? " now" : "") + '" style="grid-column:' + (w + 1) + ";grid-row:" + (i + 1) + '"></i>';
+    }
+    var due = fcDue(d + 1) + akDue(d + 1), tod = cardsOn(d);
+    return '<a class="hero-heat" href="#/progress" aria-label="Your last ' + WK + ' weeks of flashcards. Open My progress."><span class="hm-g">' + cells + "</span>" +
+      '<span class="hm-c">' + (streakDays() ? "<b>" + streakDays() + "-day streak</b> \u00b7 " : "") + tod + " card" + (tod === 1 ? "" : "s") + " today \u00b7 " + due + " due tomorrow</span></a>";
+  }
+  function heroSide() {
+    var v = heroVariant();
+    if (v === "a") return "";
+    if (v === "b") return '<div class="hero-art hero-side">' + todayStrip() + "</div>";
+    if (v === "c") { var h = heatMini(); return h ? '<div class="hero-art hero-side">' + h + "</div>" : ""; }
+    return caduceusHTML().replace('class="hero-art"', 'class="hero-art small"');
+  }
   function homeView() {
     var sems = {}, semList = progSemesters();
     semList.forEach(function (k) { sems[k] = []; });
@@ -1235,8 +1261,8 @@
     });
     if (!mids.length) midHTML = revCardHTML();
     var html = '<div class="wrap wide"><section class="hero slim"><div class="hero-grid"><div class="hero-text"><h1 class="hero-brand">Sina<span>.</span></h1>' +
-      '<div class="home-search"><input id="home-search" type="search" placeholder="Search a lecture, subject or past paper" aria-label="Search lectures, subjects and past papers" autocomplete="off"><div class="home-results" id="home-results" hidden></div></div></div>' + caduceusHTML() + "</div>" +
-      todayStrip() + midHTML + quickTiles() + "</section>" +
+      '<div class="home-search"><input id="home-search" type="search" placeholder="Search a lecture, subject or past paper" aria-label="Search lectures, subjects and past papers" autocomplete="off"><div class="home-results" id="home-results" hidden></div></div></div>' + heroSide() + "</div>" +
+      (/^[bc]$/.test(heroVariant()) ? "" : todayStrip()) + midHTML + quickTiles() + "</section>" +
       '<h2 id="subjects">' + esc(T("home.subjects")) + ' <span class="prog-tag">' + esc(progName()) + '</span></h2>' +
       (semList.length ? semList.map(function (k, si) {
         /* the semester being studied is open; the others fold away, so the page does not end in a long list

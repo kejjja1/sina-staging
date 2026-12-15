@@ -2465,3 +2465,24 @@ details.sem-fold > summary:focus-visible { outline: 2px solid var(--accent); out
 .sem-fold .sf-chev { width: 12px; height: 12px; flex: none; color: var(--muted); transition: transform .18s ease; }
 details.sem-fold[open] .sf-chev { transform: rotate(180deg); }
 details.sem-fold[open] > summary { padding-bottom: .4rem; }
+
+/* Home hero: the shapes being compared for the space the caduceus used to take */
+.hero-art.small { width: 112px; height: 183px; }
+@media (max-width: 560px) { .hero-art.small { width: 68px; height: 111px; } }
+.hero-art.hero-side { width: auto; height: auto; align-self: center; }
+.hero-art.hero-side .today-strip { margin: 0; }
+.hero-heat { display: flex; flex-direction: column; gap: .45rem; padding: .7rem .85rem; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: inherit; text-decoration: none; }
+.hero-heat .hm-g { display: grid; grid-auto-flow: column; grid-template-rows: repeat(7, 9px); grid-auto-columns: 9px; gap: 3px; }
+.hero-heat .hm-d { width: 9px; height: 9px; border-radius: 2px; background: var(--line); }
+.hero-heat .hm-d.l1 { background: color-mix(in srgb, var(--good, #14753f) 35%, var(--line)); }
+.hero-heat .hm-d.l2 { background: color-mix(in srgb, var(--good, #14753f) 65%, var(--line)); }
+.hero-heat .hm-d.l3 { background: var(--good, #14753f); }
+.hero-heat .hm-d.fut { background: transparent; }
+.hero-heat .hm-d.now { outline: 1.5px solid var(--accent); outline-offset: 1px; }
+.hero-heat .hm-c { font-size: .8rem; color: var(--muted); }
+@media (max-width: 560px) {
+  .hero-grid:has(.hero-side) { display: block; }
+  .hero-art.hero-side { margin-top: .7rem; }
+  .hero-heat .hm-g { grid-template-rows: repeat(7, 8px); grid-auto-columns: 8px; gap: 2.5px; }
+  .hero-heat .hm-d { width: 8px; height: 8px; }
+}

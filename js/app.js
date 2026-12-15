@@ -1456,7 +1456,7 @@
     var which = store.get("sina:pwhich", "all"), mode = store.get("sina:pmode", "practice");
     if (["10", "20", "40", "all"].indexOf(count) < 0) count = "20";
     function qState() { return { rt: store.get("sina:right", {}), asked: store.get("sina:asked", {}) }; }
-    function keep(q, st) { var k = qKey(q); return which === "new" ? !st.asked[k] : which === "wrong" ? !!st.asked[k] && !st.rt[k] : true; }
+    function keep(q, st) { var k = qKey(q); if (qIgnored(k)) return false; return which === "new" ? !st.asked[k] : which === "wrong" ? !!st.asked[k] && !st.rt[k] : which === "rep" ? !!(S.repeatSeen || {})[k] : true; }
     function lecStat(id, st) { var r = { total: 0, right: 0, asked: 0 }, seen = new Set(); qsOf(id).forEach(function (q) { if (seen.has(q)) return; seen.add(q); var k = qKey(q); r.total++; if (st.rt[k]) r.right++; if (st.asked[k]) r.asked++; }); return r; }
     function picker() {
       var st = qState(), stats = {}, ids = lecs.map(function (x) { return x.id; });
@@ -1479,7 +1479,7 @@
       h += '</div><aside class="pq-panel" id="pq-panel" aria-label="Practice options"><div class="pq-sh"><strong>Practice options</strong><button type="button" class="pq-x" aria-label="Close">&times;</button></div>' +
         '<p class="pq-sum"><strong id="pq-n"></strong><span id="pq-q"></span></p>' +
         '<p class="pq-k">Pick</p><div class="pq-chips">' + (mid ? '<button type="button" data-q="mid">Midterm</button>' : "") + '<button type="button" data-q="weak">Weak</button><button type="button" data-q="new">Not started</button><button type="button" data-q="all">All</button></div>' +
-        '<p class="pq-k">Questions to include</p>' + seg("which", [["all", "All"], ["new", "Not seen"], ["wrong", "Still wrong"]], which) +
+        '<p class="pq-k">Questions to include</p>' + seg("which", [["all", "All"], ["new", "Not seen"], ["wrong", "Still wrong"], ["rep", "Repeated in past papers"]], which) +
         '<p class="pq-k">How many</p>' + seg("count", [["10", "10"], ["20", "20"], ["40", "40"], ["all", "All"]], count) +
         '<p class="pq-k">Mode</p>' + seg("mode", [["practice", "Practice"], ["exam", "Exam"]], mode) +
         '<button class="btn primary pq-go" id="qstart" type="button">Start</button><p class="pq-hint" id="pq-hint" role="status"></p>' +
@@ -1502,7 +1502,7 @@
         var pool = uniq(picked), n = pool.length, right = 0, avail = 0; pool.forEach(function (q) { var k = qKey(q); if (st.rt[k]) right++; if (keep(q, st)) avail++; });
         var go = count === "all" ? avail : Math.min(avail, +count);
         q$("#pq-n").textContent = picked.length ? picked.length + " lecture" + (picked.length > 1 ? "s" : "") : "No lecture picked";
-        q$("#pq-q").textContent = picked.length ? n + " questions · " + right + " right" + (which !== "all" ? " · " + avail + (which === "new" ? " not seen" : " still wrong") : "") : "Tick lectures on the left, or use a quick pick.";
+        q$("#pq-q").textContent = picked.length ? n + " questions · " + right + " right" + (which !== "all" ? " · " + avail + (which === "new" ? " not seen" : which === "rep" ? " repeated in past papers" : " still wrong") : "") : "Tick lectures on the left, or use a quick pick.";
         q$("#qstart").textContent = !picked.length ? "Pick a lecture first" : !avail ? "No questions match" : (mode === "exam" ? "Start exam: " : "Start ") + go + " question" + (go === 1 ? "" : "s");
         p.querySelector("#pq-bt").textContent = picked.length ? picked.length + " lecture" + (picked.length > 1 ? "s" : "") + " · " + (which === "all" ? n : avail) + " questions" : "No lecture picked";
         var nm = picked.length ? missedDue(picked, lecQs).length : 0, qm = q$("#qmiss"); qm.hidden = !nm; qm.textContent = "Review missed (" + nm + ")";
@@ -1591,6 +1591,7 @@
         lecQs(id).forEach(function (q) {
           if (q.target && !fig) return;
           if (seenQ.has(q)) return; seenQ.add(q);
+          if (qIgnored(qKey(q))) return;
           if (q.m3d && !with3d) return;
           var off = ML[id] && qOffMid(id, q);
           if (off && midOnly) return;
@@ -2392,9 +2393,100 @@
       (hard[1] ? " The cards you missed come back in your flashcards." : "");
     var sr = dt.panel.querySelector(".recap"); if (sr) sr.parentNode.insertBefore(el, sr.nextSibling); else dt.panel.appendChild(el);
   });
+  /* ---------- a student's own view of a question: ignore it, or keep an edited copy (sina:qmine, synced with the account) ----------
+     { key: { ig: "course" | "wrong" | "easy", ed: { q, options, answers, why }, txt, lid, t } }
+     Ignored questions leave every quiz; edited copies are shown instead of the original and never count toward
+     progress, leagues, duels or the planner. Settings → Ignored questions lists both, with undo and reset. */
+  function qMine() { return store.get("sina:qmine", {}); }
+  function qMineSet(k, v) { var m = qMine(); if (v) m[k] = v; else m[k] = { t: Date.now(), off: 1 }; store.set("sina:qmine", m); }
+  function qIgnored(k) { var e = qMine()[k]; return !!(e && !e.off && e.ig); }
+  function qApply(q) {
+    var k = q._k || qKey(q), e = qMine()[k];
+    if (!e || e.off || !e.ed) return q;
+    var c = {}; for (var x in q) c[x] = q[x];
+    c.q = e.ed.q; c.options = e.ed.options.slice(); c.why = e.ed.why || "";
+    if (e.ed.answers.length > 1 || q.multi) { c.answers = e.ed.answers.slice(); c.multi = true; delete c.answer; } else { c.answer = e.ed.answers[0]; delete c.answers; }
+    delete c.notes; delete c.order; c._k = k; c._ed = 1;
+    return c;
+  }
+  var IG_WHY = [["course", "Not in my course"], ["wrong", "It is wrong"], ["easy", "Too easy"]];
+  function ignoreDialog(q, src, done) {
+    var v = document.createElement("div"), k = q._k || qKey(q);
+    v.className = "rdlg"; v.setAttribute("role", "dialog"); v.setAttribute("aria-modal", "true"); v.setAttribute("aria-label", "Ignore this question");
+    v.innerHTML = '<div class="rdlg-box"><h2>Ignore this question?</h2><p class="meta">It will not come up in your quizzes again. Undo any time in Settings, Ignored questions.</p><p class="rdlg-l">Why?</p>' +
+      '<div class="anki-ch">' + IG_WHY.map(function (w) { return '<button type="button" class="btn" data-w="' + w[0] + '">' + w[1] + "</button>"; }).join("") + '</div>' +
+      '<p class="meta">"It is wrong" also sends an anonymous note so the question gets checked.</p><div class="row"><button class="btn" id="ig-x" type="button">Cancel</button></div></div>';
+    document.body.appendChild(v); document.body.classList.add("noscroll");
+    var close = function () { v.remove(); document.body.classList.remove("noscroll"); };
+    v.querySelector("#ig-x").onclick = close;
+    v.addEventListener("click", function (e) { if (e.target === v) close(); });
+    v.querySelectorAll("[data-w]").forEach(function (b) {
+      b.onclick = function () {
+        var m = qMine(), cur = m[k] && !m[k].off ? m[k] : {};
+        cur.ig = b.dataset.w; cur.txt = String(q.q || "").slice(0, 160); cur.lid = q._lid || src; cur.t = Date.now(); delete cur.off;
+        m[k] = cur; store.set("sina:qmine", m);
+        if (b.dataset.w === "wrong" && S.api) {
+          try { fetch(S.api, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain" }, body: JSON.stringify({ type: "report", src: q._lid || src, k: k, q: q.q, options: q.options, answer: q.answers || [q.answer], note: "[ignored as wrong]", img: "" }) }); } catch (e) {}
+        }
+        ev("q-ignore", b.dataset.w); close(); toast("Ignored. It won't come up again.");
+        if (done) done();
+      };
+    });
+  }
+  function editQDialog(q, src, done) {
+    var v = document.createElement("div"), k = q._k || qKey(q), m = qMine(), had = m[k] && !m[k].off && m[k].ed;
+    var base = had ? m[k].ed : { q: q.q, options: q.options.slice(), answers: (q.answers || [q.answer]).slice(), why: q.why || "" };
+    v.className = "rdlg"; v.setAttribute("role", "dialog"); v.setAttribute("aria-modal", "true"); v.setAttribute("aria-label", "Edit your copy");
+    v.innerHTML = '<div class="rdlg-box"><h2>Edit your copy</h2><p class="meta">Only you see it, and it no longer counts toward your progress, leagues or duels.</p>' +
+      '<label class="rdlg-l" for="eq-q">Question</label><textarea id="eq-q" rows="3" maxlength="600"></textarea><p class="rdlg-l">Options (tick the right ones)</p>' +
+      base.options.map(function (o, n) { return '<div class="eq-opt"><input type="checkbox" id="eq-c' + n + '"' + (base.answers.indexOf(n) > -1 ? " checked" : "") + ' aria-label="Option ' + "ABCDEFGH"[n] + ' is right"><input type="text" id="eq-o' + n + '" maxlength="300" aria-label="Option ' + "ABCDEFGH"[n] + '"></div>'; }).join("") +
+      '<label class="rdlg-l" for="eq-w">Explanation</label><textarea id="eq-w" rows="3" maxlength="1200"></textarea>' +
+      '<div class="row"><button class="btn primary" id="eq-s" type="button">Save my copy</button>' + (had ? '<button class="btn" id="eq-r" type="button">Reset to original</button>' : "") + '<button class="btn" id="eq-x" type="button">Cancel</button></div></div>';
+    document.body.appendChild(v); document.body.classList.add("noscroll");
+    v.querySelector("#eq-q").value = base.q; v.querySelector("#eq-w").value = base.why || "";
+    base.options.forEach(function (o, n) { v.querySelector("#eq-o" + n).value = o; });
+    var close = function () { v.remove(); document.body.classList.remove("noscroll"); };
+    v.querySelector("#eq-x").onclick = close;
+    v.addEventListener("click", function (e) { if (e.target === v) close(); });
+    var rs = v.querySelector("#eq-r");
+    if (rs) rs.onclick = function () { var mm = qMine(); if (mm[k]) { delete mm[k].ed; if (!mm[k].ig) mm[k] = { t: Date.now(), off: 1 }; store.set("sina:qmine", mm); } close(); toast("Back to the original."); if (done) done(); };
+    v.querySelector("#eq-s").onclick = function () {
+      var ed = { q: v.querySelector("#eq-q").value.trim(), options: base.options.map(function (o, n) { return v.querySelector("#eq-o" + n).value.trim(); }), answers: [], why: v.querySelector("#eq-w").value.trim() };
+      base.options.forEach(function (o, n) { if (v.querySelector("#eq-c" + n).checked) ed.answers.push(n); });
+      if (!ed.q || ed.options.some(function (o) { return !o; })) { toast("Fill in the question and every option."); return; }
+      if (!ed.answers.length) { toast("Tick at least one right option."); return; }
+      var mm = qMine(), cur = mm[k] && !mm[k].off ? mm[k] : {};
+      cur.ed = ed; cur.txt = String(q.q || "").slice(0, 160); cur.lid = q._lid || src; cur.t = Date.now(); delete cur.off;
+      mm[k] = cur; store.set("sina:qmine", mm); ev("q-edit");
+      /* offer to send the change as a report, prefilled */
+      var orig = { q: q.q, options: q.options, answers: q.answers || [q.answer] };
+      var diff = [];
+      if (ed.q !== orig.q) diff.push("Question: " + ed.q);
+      ed.options.forEach(function (o, n) { if (o !== orig.options[n]) diff.push("Option " + "ABCDEFGH"[n] + ": " + o); });
+      if (ed.answers.join(",") !== orig.answers.slice().sort().join(",")) diff.push("Right answer(s): " + ed.answers.map(function (n) { return "ABCDEFGH"[n]; }).join(", "));
+      v.querySelector(".rdlg-box").innerHTML = '<h2>Saved</h2><p class="meta">Your copy replaces this question in your quizzes.</p>' + (diff.length ? "<p>Send this change as a report too, so the question can be fixed for everyone?</p>" : "") +
+        '<div class="row">' + (diff.length ? '<button class="btn primary" id="eq-rep" type="button">Send as a report</button>' : "") + '<button class="btn" id="eq-ok" type="button">' + (diff.length ? "No thanks" : "Close") + "</button></div>";
+      v.querySelector("#eq-ok").onclick = function () { close(); if (done) done(); };
+      var rp = v.querySelector("#eq-rep");
+      if (rp) rp.onclick = function () { close(); reportDialog(q, src, orig.answers); var nt = document.getElementById("rd-note"); if (nt) nt.value = "My correction:\n" + diff.join("\n"); if (done) done(); };
+    };
+  }
+  function ignoredView() {
+    var m = qMine(), keys = Object.keys(m).filter(function (k) { return m[k] && !m[k].off && (m[k].ig || m[k].ed); }).sort(function (a, b) { return m[b].t - m[a].t; });
+    var WHY = {}; IG_WHY.forEach(function (w) { WHY[w[0]] = w[1]; });
+    var html = '<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / Ignored questions</p><h1>Ignored and edited questions</h1><p class="meta">Questions you ignored never come up in your quizzes. Edited ones show your copy and do not count toward your progress.</p>';
+    html += keys.length ? '<ul class="ig-list">' + keys.map(function (k) {
+      var e = m[k];
+      return '<li><p class="ig-q">' + esc(e.txt || "Question") + '</p><p class="meta">' + esc(srcTitle(e.lid || "") || "") + (e.ig ? " · Ignored: " + esc(WHY[e.ig] || "") : "") + (e.ed ? " · Edited copy" : "") + "</p>" +
+        '<div class="row">' + (e.ig ? '<button type="button" class="btn small-btn" data-un="' + esc(k) + '">Bring it back</button>' : "") + (e.ed ? '<button type="button" class="btn small-btn" data-rs="' + esc(k) + '">Reset to original</button>' : "") + "</div></li>";
+    }).join("") + "</ul>" : '<p class="empty-note">Nothing here. Under any answered question, "Ignore" and "Edit" add it to this list.</p>';
+    setView(html + "</div>", "Ignored questions");
+    app.querySelectorAll("[data-un]").forEach(function (b) { b.onclick = function () { var mm = qMine(), e = mm[b.dataset.un]; if (e) { delete e.ig; if (!e.ed) mm[b.dataset.un] = { t: Date.now(), off: 1 }; store.set("sina:qmine", mm); } ignoredView(); }; });
+    app.querySelectorAll("[data-rs]").forEach(function (b) { b.onclick = function () { var mm = qMine(), e = mm[b.dataset.rs]; if (e) { delete e.ed; if (!e.ig) mm[b.dataset.rs] = { t: Date.now(), off: 1 }; store.set("sina:qmine", mm); } ignoredView(); }; });
+  }
   function questionsPanel(p, lec, resume) {
     var drafts = {};
-    var all = lec.mcqs, qs = all, fullRun = true, i = 0, score = 0, wrong = [], done = [], marked = {}, key = "sina:best:" + lec.id, LET = "abcdefgh", streak = 0;
+    var all = lec.mcqs.length > 1 ? lec.mcqs.filter(function (q) { return !qIgnored(q._k || qKey(q)); }).map(qApply) : lec.mcqs.map(qApply), qs = all, fullRun = true, i = 0, score = 0, wrong = [], done = [], marked = {}, key = "sina:best:" + lec.id, LET = "abcdefgh", streak = 0;
     if (resume) { qs = resume.qs; all = resume.full ? resume.qs : all; fullRun = !!resume.full; done = resume.done || []; i = 0; while (i < qs.length && done[i]) i++; if (i >= qs.length) i = qs.length - 1; }
     /* resume: the unfinished quiz is saved after every answer (one at a time, the most recent) */
     var smartBeta = /:smart$/.test(lec.id); /* Smart MCQ beta sessions never touch the student's saved quiz (sina:resume is synced) */
@@ -2409,7 +2501,7 @@
       return ans.map(function (n) { return LET[n] + ". " + q.options[n]; }).join(" and ");
     }
     function feedback(q, ok, skipped, pts) {
-      return whyHTML(q) + ansFigHTML(q) + qClipHTML(q) + prepLinksHTML(q, lec.id) + slidesHTML(q) + refsHTML(q) + '<div class="rep-line q-acts"><button type="button" class="btn small-btn q-mkcard" id="mkcard">Make a flashcard</button><button type="button" class="ico-btn q-rep" id="rep" aria-label="Report a mistake in this question" data-tip="Report a mistake in this question"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>';
+      return whyHTML(q) + ansFigHTML(q) + qClipHTML(q) + prepLinksHTML(q, lec.id) + slidesHTML(q) + refsHTML(q) + '<div class="rep-line q-acts"><button type="button" class="btn small-btn q-mkcard" id="mkcard">Make a flashcard</button><button type="button" class="linkbtn" id="qign">Ignore</button><button type="button" class="linkbtn" id="qedit">Edit</button><button type="button" class="ico-btn q-rep" id="rep" aria-label="Report a mistake in this question" data-tip="Report a mistake in this question"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>';
     }
     function render() {
       if (i >= qs.length) {
@@ -2470,10 +2562,14 @@
         var ok = chosen.length === ans.length && chosen.every(function (n) { return ans.indexOf(n) > -1; }), pts = qPoints(q, chosen);
         var fresh = !done[i];
         if (fresh) {
-          done[i] = { chosen: chosen, ok: ok, pts: pts, skipped: !!skipped }; trackAnswer(q, lec.id, ok);
-          if (!skipped && !smartBeta) missRecord(q, chosen, ok, q._lid || lec.id);
-          /* Smart MCQ beta hook (js/smart-beta.js listens only when the beta is switched on) */
-          try { document.dispatchEvent(new CustomEvent("sina:answer", { detail: { q: q, lec: lec.id, chosen: chosen.slice(), ok: ok, skipped: !!skipped } })); } catch (e) {}
+          done[i] = { chosen: chosen, ok: ok, pts: pts, skipped: !!skipped };
+          /* an edited copy is the student's own question: it never counts toward progress, leagues, duels or the planner */
+          if (!q._ed) {
+            trackAnswer(q, lec.id, ok);
+            if (!skipped && !smartBeta) missRecord(q, chosen, ok, q._lid || lec.id);
+            /* Smart MCQ beta hook (js/smart-beta.js listens only when the beta is switched on) */
+            try { document.dispatchEvent(new CustomEvent("sina:answer", { detail: { q: q, lec: lec.id, chosen: chosen.slice(), ok: ok, skipped: !!skipped } })); } catch (e) {}
+          }
           var was = streak; streak = ok ? streak + 1 : 0;
           var fl = p.querySelector(".streak"); if (fl) fl.outerHTML = flameHTML(streak, streak === 5 || (was >= 5 && !ok), was);
           else if (streak >= 5) p.querySelector(".qhead").insertAdjacentHTML("beforeend", flameHTML(streak, streak === 5));
@@ -2493,11 +2589,13 @@
         if (!skipped) followMount(document.getElementById("fb"), q);
         if (!skipped && !ok) drillMount(document.getElementById("fb"), q, chosen, q._lid || lec.id, function () { p.querySelector("#fwd").click(); });
         p.querySelector("#rep").onclick = function () { reportMistake(q, lec.id); };
+        p.querySelector("#qign").onclick = function () { ignoreDialog(q, lec.id); };
+        p.querySelector("#qedit").onclick = function () { editQDialog(q, lec.id); };
         var mk = p.querySelector("#mkcard"), mlid = q._lid || lec.id;
         if (mk && S.lectures[mlid] && !S.lectures[mlid]._stub) mk.onclick = function () { var ans = q.answers || [q.answer]; myCardDialog(mlid, { front: q.q, back: ans.map(function (n) { return q.options[n]; }).join("; "), extra: q.why || "" }); };
         else if (mk) mk.remove();
         /* optional written reasoning (js/reason.js): adds its box to the feedback, never touches score or progress */
-        try { document.dispatchEvent(new CustomEvent("sina:feedback", { detail: { q: q, key: q._k || qKey(q), lec: q._lid || lec.id, quiz: lec.id, ok: ok, skipped: !!skipped, fresh: fresh, el: document.getElementById("fb") } })); } catch (e) {}
+        try { document.dispatchEvent(new CustomEvent("sina:feedback", { detail: { q: q, key: q._k || qKey(q), lec: q._lid || lec.id, quiz: lec.id, ed: !!q._ed, ok: ok, skipped: !!skipped, fresh: fresh, el: document.getElementById("fb") } })); } catch (e) {}
         saveResume();
         var qe = p.querySelector(".qecg"); if (qe) qe.outerHTML = ecgProgress(done.filter(Boolean).length / qs.length);
         var fw = p.querySelector("#fwd"); fw.classList.add("primary"); fw.innerHTML = (i + 1 < qs.length ? "Next" : "See score") + " &rarr;";
@@ -5119,6 +5217,7 @@
     if (parts[0] === "weak") return weakView(parts[1]);
     if (parts[0] === "review") return reviewView();
     if (parts[0] === "reminders") return remindersView();
+    if (parts[0] === "ignored") return ignoredView();
     if (parts[0] === "leaderboard") return leaderboardView(parts[1]);
     if (parts[0] === "clinidle" && parts[1] === "shift") return shiftView(parts[2]);
     if (parts[0] === "clinidle" || parts[0] === "curdle" || parts[0] === "cura" || parts[0] === "wardle" || parts[0] === "rounds") return wardleView(parts[1]);

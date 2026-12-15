@@ -17022,7 +17022,7 @@ SINA.lectures["anat3-ocular-muscles"] = {
  "id": "anat3-ocular-muscles",
  "subject": "anat3",
  "group": "Faciomaxillary",
- "title": "Anatomy of the eyeball II: extraocular muscles and eye movement",
+ "title": "Anatomy of the eyeball II",
  "sourceFile": "4. Anatomy of the Eye Ball-II (Facio-Maxillary Module, Dr Zehra Jamil)",
  "sourceUrl": "https://drive.google.com/file/d/14z5iJ2zh1qp9piAPRjQkq6P4cdEuTqrY/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> This page follows the lecture: the extraocular muscles with their origins, insertions, nerves and actions, the neural layer of the retina, the visual pathway with its lesion sites, and the pupillary light reflex. Every fact was cross-checked against at least two references, listed at the bottom. If your professor says something different, trust your professor.",
@@ -18462,7 +18462,7 @@ SINA.lectures["anat3-ocular-muscles"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-muscles/33.jpg",
-     "lec": "Anatomy of the eyeball II: extraocular muscles and eye movement",
+     "lec": "Anatomy of the eyeball II",
      "n": 33
     }
    ]
@@ -18507,7 +18507,7 @@ SINA.lectures["anat3-ocular-muscles"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-muscles/33.jpg",
-     "lec": "Anatomy of the eyeball II: extraocular muscles and eye movement",
+     "lec": "Anatomy of the eyeball II",
      "n": 33
     }
    ]
@@ -18573,7 +18573,7 @@ SINA.lectures["anat3-ocular-muscles"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-muscles/33.jpg",
-     "lec": "Anatomy of the eyeball II: extraocular muscles and eye movement",
+     "lec": "Anatomy of the eyeball II",
      "n": 33
     }
    ]
@@ -18643,7 +18643,7 @@ SINA.lectures["anat3-ocular-muscles"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-muscles/34.jpg",
-     "lec": "Anatomy of the eyeball II: extraocular muscles and eye movement",
+     "lec": "Anatomy of the eyeball II",
      "n": 34
     }
    ]
@@ -18713,7 +18713,7 @@ SINA.lectures["anat3-ocular-muscles"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-muscles/34.jpg",
-     "lec": "Anatomy of the eyeball II: extraocular muscles and eye movement",
+     "lec": "Anatomy of the eyeball II",
      "n": 34
     }
    ]
@@ -18759,7 +18759,7 @@ SINA.lectures["anat3-ocular-muscles"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-muscles/34.jpg",
-     "lec": "Anatomy of the eyeball II: extraocular muscles and eye movement",
+     "lec": "Anatomy of the eyeball II",
      "n": 34
     }
    ]
@@ -18941,7 +18941,7 @@ SINA.lectures["anat3-ocular-muscles"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-muscles/32.jpg",
-     "lec": "Anatomy of the eyeball II: extraocular muscles and eye movement",
+     "lec": "Anatomy of the eyeball II",
      "n": 32
     }
    ]
@@ -19005,7 +19005,7 @@ SINA.lectures["anat3-ocular-muscles"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-muscles/33.jpg",
-     "lec": "Anatomy of the eyeball II: extraocular muscles and eye movement",
+     "lec": "Anatomy of the eyeball II",
      "n": 33
     }
    ]

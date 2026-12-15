@@ -21,6 +21,15 @@
     if (window.SinaSync && SinaSync.on()) { clearTimeout(syncTimer); syncTimer = setTimeout(function () { SinaSync.run(); }, 15000); }
   }
   function subjectById(id) { return S.subjects.filter(function (s) { return s.id === id; })[0]; }
+  /* which subject a lecture belongs to, so a card or a tile can say where it comes from */
+  function subjectOfLecture(lid) {
+    var subs = S.subjects || [];
+    for (var i = 0; i < subs.length; i++) {
+      var g = subs[i].groups || [];
+      for (var j = 0; j < g.length; j++) for (var k = 0; k < g[j].items.length; k++) if (g[j].items[k].id === lid) return subs[i];
+    }
+    return null;
+  }
   var T = S.t || function (k) { return k; };
   /* ---------- year / program ---------- */
   var PROGS = S.programs || [{ id: "y3-anglo" }];
@@ -361,14 +370,26 @@
     if (practiceSubs.length) g += mrow("#/practice", "Practice questions", "", i++);
     g += mrow("#/papers", T("nav.papers"), "", i++);
     if (wlOn()) g += mrow("#/clinidle", "Clinidle", wlCase(wlDay()) ? "Today" : "", i++);
+    if (wlOn()) g += mrow("#/clinidle/run", "Long shift", "", i++);
     if (smartOpen()) g += mrow("#/smart/enable/sina-smart-beta", "Smart practice", "Beta", i++);
     h += mgroup("Study", g, gi);
+    /* My work: the pages a student keeps coming back to. They used to be reachable only through a Home tile,
+       and the tiles only appear when they have something in them, so a student with no mistakes yet had no way
+       to reach their progress at all. */
+    gi = i++; g = "";
+    var dueN = allDue(), mkN = mistakeList().length;
+    g += mrow("#/review", "Flashcards due", dueN ? String(dueN) : "", i++);
+    g += mrow("#/mistakes", "Redo my mistakes", mkN ? String(mkN) : "", i++);
+    g += mrow("#/weak", "Weak spots", "", i++);
+    g += mrow("#/progress", "My progress", "", i++);
+    h += mgroup("My work", g, gi);
     gi = i++; g = "";
     if (window.SinaFriends && SinaFriends.on()) g += mrow("#/friends", "Friends", SinaFriends.badge() ? "New" : "", i++);
     if (window.SinaChat && SinaChat.configured()) { var oc = (SinaChat.counts() || {}).all || 0; g += mrow("#/chat", "Chat", oc ? oc + " online" : "", i++); }
     h += mgroup("Together", g, gi);
     gi = i++; g = mrow("#/apps", T("nav.apps"), "", i++);
     if (S.usmle) g += mrow("#/usmle", "USMLE prep", "", i++);
+    g += mrow("#/account", (window.SinaSync && SinaSync.acc && SinaSync.acc()) ? "My account" : "Create an account", "", i++);
     g += mrow("#/updates", T("nav.updates"), newBadge() ? "New" : "", i++);
     h += mgroup("More", g, gi);
     var subj = '<button class="mback" type="button" data-go="mv-main">← Back</button>', j = 0;
@@ -1761,11 +1782,31 @@
     p.querySelectorAll(".exp button").forEach(function (b) { b.addEventListener("click", function () { p.querySelectorAll(".lec-acc").forEach(function (d) { d.open = b.dataset.x === "1"; }); }); });
     if (arg) { var t = document.getElementById("acc-" + arg); if (t) setTimeout(function () { t.scrollIntoView({ block: "start" }); }, 30); }
   }
+  /* High yield: one lecture at a time. The list is an index of lectures that have notes; opening one shows that
+     lecture's notes on their own, instead of every lecture's notes stacked on one page. */
   function subHighYieldPanel(p, s, arg) {
-    perLecture(p, s, arg, '<p class="lede-s">Quick revision notes for each lecture: key facts, clinical links and memory aids. Open a lecture to see its notes.</p>',
-      function (l) { return l.highYield && l.highYield.length; },
-      function (b, l) { highYieldPanel(b, l, true); },
-      function (l) { return l.highYield.length + " notes"; });
+    var lecs = subLectures(s).filter(function (x) { var l = S.lectures[x.id]; return l && l.highYield && l.highYield.length; });
+    var one = arg && lecs.filter(function (x) { return x.id === arg; })[0];
+    if (one) {
+      var lec = S.lectures[one.id], i = lecs.indexOf(one), prev = lecs[i - 1], next = lecs[i + 1];
+      var back = "#/subject/" + s.id + "/highyield";
+      p.innerHTML = '<p class="hy-back"><a href="' + back + '">\u2190 All high yield in ' + esc(s.name || s.id) + "</a></p>" +
+        '<h2 class="hy-h">' + esc(one.title) + "</h2>" +
+        '<p class="meta hy-sub">' + lec.highYield.length + " note" + (lec.highYield.length === 1 ? "" : "s") +
+          ' \u00b7 <a href="#/lecture/' + esc(one.id) + '">Open the lecture</a></p>' +
+        '<div id="hy-one"></div>' +
+        '<nav class="hy-nav">' + (prev ? '<a class="btn" href="#/subject/' + s.id + "/highyield/" + esc(prev.id) + '">\u2190 ' + esc(prev.title) + "</a>" : "") +
+          (next ? '<a class="btn" href="#/subject/' + s.id + "/highyield/" + esc(next.id) + '">' + esc(next.title) + " \u2192</a>" : "") + "</nav>";
+      highYieldPanel(p.querySelector("#hy-one"), lec, true);
+      return;
+    }
+    var lastG = null, h = '<p class="lede-s">Quick revision notes, one lecture at a time: key facts, clinical links and memory aids.</p><ul class="hy-index">';
+    lecs.forEach(function (x) {
+      if (x.group !== lastG) { h += '</ul><h2 class="group-title">' + esc(x.group) + '</h2><ul class="hy-index">'; lastG = x.group; }
+      var n = S.lectures[x.id].highYield.length;
+      h += '<li><a href="#/subject/' + s.id + "/highyield/" + esc(x.id) + '"><span class="hyi-t">' + esc(x.title) + '</span><span class="qn">' + n + " note" + (n === 1 ? "" : "s") + "</span></a></li>";
+    });
+    p.innerHTML = h + "</ul>";
   }
   function resCard(r, kind) {
     return '<li class="rcard"><a class="rlink" href="' + esc(r.url) + '" target="_blank" rel="noopener"><span class="rthumb" data-host="' + esc(hostOf(r.url)) + '"><img loading="lazy" alt="" src="' + esc(previewSrc(r)) + '"><span class="rkind">' + esc(kind || r.kind) + '</span></span>' +
@@ -1838,14 +1879,14 @@
       '<div class="lec-head"><h1>' + esc(lec.title) + '</h1><div class="more"><button class="more-btn" id="more-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Lecture options">' + ICON.dots + '</button><div class="more-menu" id="more-menu" role="menu" hidden>' + more.join("") + "</div></div></div>" +
       /* the Revised button sits on its own line, so joining it with a middot left a separator dangling
          at the end of the professor's name */
-      '<p class="meta lec-meta">' + [who ? esc(who) : "", onMidterm(id) ? '<span class="pill mid">Midterm</span>' : ""].filter(Boolean).join(" &middot; ") + revisedHTML(id, false) + "</p>" +
+      '<p class="meta lec-meta">' + [who ? '<span class="lm-who">' + esc(who) + "</span>" : "", onMidterm(id) ? '<span class="pill mid">Midterm</span>' : ""].filter(Boolean).join("") + revisedHTML(id, false) + "</p>" +
       '<div class="tabs sticky" role="tablist" aria-label="Lecture sections">' + TABS.map(function (t) {
         return '<button class="tab" role="tab" id="tab-' + t[0] + '" aria-selected="' + (t[0] === tab) + '" data-tab="' + t[0] + '">' + t[1] + "</button>";
       }).join("") + '</div><div id="panel" role="tabpanel" aria-labelledby="tab-' + tab + '"></div>' + prevNextHTML(sub, id) + psaHTML() + "</div>";
     setView(html, lec.title);
     wireTabs(app); wireRevised(app.querySelector(".lec-meta"), id);
     var panel = document.getElementById("panel");
-    ({ summary: summaryPanel, cards: cardsPanel, deeper: deeperPanel })[tab](panel, lec);
+    ({ summary: summaryPanel, cards: cardsPanel, deeper: deeperPanel })[tab](panel, lec, secN);
     if (tab !== "cards") readingLine(panel);
     if (tab === "summary" && secN != null && document.getElementById("sec-" + secN)) setTimeout(function () { var h = document.getElementById("sec-" + secN); window.scrollTo(0, h.getBoundingClientRect().top + window.scrollY - 130); h.classList.add("sec-flash"); }, 60);
     else if (tab === "summary") readPos(id, panel);
@@ -1881,11 +1922,12 @@
     var order = ["note", "clinic", "mnemo"];
     var counts = {}; lec.highYield.forEach(function (x) { counts[x.t] = (counts[x.t] || 0) + 1; });
     var h = (noIntro ? "" : '<p class="hy-intro">Quick notes to help you revise this lecture: key facts, clinical links and a few memory aids. Nothing here is extra to learn by heart; the Summary tab has the full explanation.</p>') +
-      '<div class="hy-filter" role="group" aria-label="Show">' +
-      '<button class="chip hy-f" data-f="all" aria-pressed="true">All (' + lec.highYield.length + ')</button>' +
-      order.filter(function (t) { return counts[t]; }).map(function (t) {
-        return '<button class="chip hy-f" data-f="' + t + '" aria-pressed="false"><span class="hy-dot hy-' + t + '"></span>' + HYT[t] + " (" + counts[t] + ")</button>";
-      }).join("") + "</div>" +
+      /* the filter only earns its place when there is more than one kind of note to filter */
+      (Object.keys(counts).length > 1 ? '<div class="hy-filter" role="group" aria-label="Show">' +
+        '<button class="chip hy-f" data-f="all" aria-pressed="true">All (' + lec.highYield.length + ')</button>' +
+        order.filter(function (t) { return counts[t]; }).map(function (t) {
+          return '<button class="chip hy-f" data-f="' + t + '" aria-pressed="false"><span class="hy-dot hy-' + t + '"></span>' + HYT[t] + " (" + counts[t] + ")</button>";
+        }).join("") + "</div>" : "") +
       '<ul class="hy-list">' + lec.highYield.map(function (x) {
         return '<li data-t="' + esc(x.t) + '"><span class="hy-tag hy-' + esc(x.t) + '">' + esc(HYT[x.t] || x.t) + "</span> " + x.html + "</li>";
       }).join("") + "</ul>";
@@ -2849,20 +2891,32 @@
       '<label class="rdlg-l" for="mc-b">Back (answer)</label><textarea id="mc-b" rows="3" maxlength="600"></textarea>' +
       '<label class="rdlg-l" for="mc-x">Why (optional)</label><textarea id="mc-x" rows="2" maxlength="800"></textarea>' +
       '<p class="meta">Tip: write <b>==key fact==</b> to mark it in red.</p>' +
-      '<div class="row"><button class="btn primary" id="mc-s" type="button">Save card</button>' + (isNew ? "" : '<button class="btn" id="mc-d" type="button">Delete</button>') + '<button class="btn" id="mc-c" type="button">Cancel</button></div></div>';
+      '<div class="row"><button class="btn primary" id="mc-s" type="button">Save card</button>' + (isNew ? '<button class="btn" id="mc-o" type="button">Save and open</button>' : '<button class="btn" id="mc-d" type="button">Delete</button>') + '<button class="btn" id="mc-c" type="button">Cancel</button></div></div>';
     document.body.appendChild(v); document.body.classList.add("noscroll");
     v.querySelector("#mc-f").value = init.front || ""; v.querySelector("#mc-b").value = init.back || ""; v.querySelector("#mc-x").value = typeof init.extra === "string" ? init.extra : "";
     var close = function () { v.remove(); document.body.classList.remove("noscroll"); };
     v.querySelector("#mc-c").onclick = close;
     v.addEventListener("click", function (e) { if (e.target === v) close(); });
     v.querySelector("#mc-f").focus();
-    v.querySelector("#mc-s").onclick = function () {
+    function saveCard() {
       var f = v.querySelector("#mc-f").value.trim(), b = v.querySelector("#mc-b").value.trim();
-      if (!f || !b) { toast("Write a front and a back."); return; }
+      if (!f || !b) { toast("Write a front and a back."); return false; }
       var all = myCardsAll(), id = init.id || "my-" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
       all[id] = { lid: lid, front: f, back: b, extra: v.querySelector("#mc-x").value.trim(), t: (all[id] && all[id].t) || Date.now() };
-      store.set("sina:mycards", all); close(); toast(isNew ? "Card saved. It is in this lecture's flashcards." : "Card updated.");
+      store.set("sina:mycards", all); close();
+      return true;
+    }
+    v.querySelector("#mc-s").onclick = function () {
+      if (!saveCard()) return;
+      toast(isNew ? "Card saved. It is in this lecture's flashcards." : "Card updated.");
       if (onDone) onDone();
+    };
+    /* "Save and open" goes straight to the lecture's flashcards, showing the cards this student wrote */
+    var open = v.querySelector("#mc-o");
+    if (open) open.onclick = function () {
+      if (!saveCard()) return;
+      var want = "#/lecture/" + lid + "/cards/mine";
+      if (location.hash === want) { if (onDone) onDone(); } else location.hash = want;
     };
     var del = v.querySelector("#mc-d");
     if (del) del.onclick = function () {
@@ -2915,9 +2969,9 @@
     });
   }
   /* lecture flashcards, scheduled like Anki (sina:fcsrs, key "lectureId|cardId") */
-  function cardsPanel(p, lec) {
+  function cardsPanel(p, lec, start) {
     p.classList.add("fc-panel");
-    var filter = "all", cram = false, queue = [], shown = false, done = 0, LK = lec.id + "|";
+    var filter = start === "mine" && myCards(lec.id).length ? "mine" : "all", cram = false, queue = [], shown = false, done = 0, LK = lec.id + "|";
     var kinds = [];
     function setKinds() {
       var pics = lec.cards.some(function (x) { return x.type === "image"; }), mine = myCards(lec.id).length;
@@ -3250,7 +3304,10 @@
     else {
       /* flashcards of the lecture being studied, else of the first lecture of the year */
       var lm = last && last.h && /^#\/lecture\/([^/]+)/.exec(last.h), fcId = lm && S.lectures[lm[1]] && inProgram(lm[1]) ? lm[1] : firstLecture();
-      if (fcId && S.lectures[fcId] && (S.lectures[fcId].cards || []).length) h += t("#/lecture/" + fcId + "/cards", "cards", "Flashcards", esc(lectureTitle(fcId) || S.lectures[fcId].title), "");
+      if (fcId && S.lectures[fcId] && (S.lectures[fcId].cards || []).length) {
+        var fcSub = subjectOfLecture(fcId);   /* the lecture alone does not say which subject the cards are from */
+        h += t("#/lecture/" + fcId + "/cards", "cards", "Flashcards", (fcSub ? esc(fcSub.name) + " \u00b7 " : "") + esc(lectureTitle(fcId) || S.lectures[fcId].title), "");
+      }
     }
     var pids = progSubjects().map(function (x) { return x.id; }), pq = (S.papers || []).filter(function (x) { return pids.indexOf(x.subject) > -1 && x.questions && x.questions.length; }).length;
     if (pq) h += t("#/papers", "paper", "Past papers", pq + " paper" + (pq > 1 ? "s" : "") + " as quizzes", "");
@@ -4822,7 +4879,7 @@
     }
     var c = wlCase(n), all = wlAll(), st = all[n] || { live: n === today, t0: Date.now() }, streak = wlStreak();
     function save() { var a = wlAll(); a[n] = st; store.set(wlTrack().key, a); }
-    setView('<div class="wrap narrow wl-host"><p class="crumbs"><a href="#/">Home</a> / Clinidle · ' + (n === today ? "today's patient" : "past patient, not counted") + (streak ? " · " + streak + "-day streak" : "") + ' · <a href="#/clinidle/archive">Past patients</a> · <a href="#/clinidle/run">Long shift</a>' + (shiftFor() ? ' · <a href="#/clinidle/shift">On-call shift</a>' : "") + '</p><div id="wl-box"></div>' + shiftCardHTML() + '</div>', "Clinidle");
+    setView('<div class="wrap narrow wl-host"><p class="crumbs"><a href="#/">Home</a> / Clinidle · ' + (n === today ? "today's patient" : "past patient, not counted") + (streak ? " · " + streak + "-day streak" : "") + ' · <a href="#/clinidle/archive">Past patients</a> · <a class="cl-hl" href="#/clinidle/run">Long shift</a>' + (shiftFor() ? ' · <a href="#/clinidle/shift">On-call shift</a>' : "") + '</p><div id="wl-box"></div>' + shiftCardHTML() + '</div>', "Clinidle");
     function post(nick, then) {
       nick = nick.replace(/[^\p{L}\p{N} ._-]/gu, "").trim().slice(0, 20); if (!nick || !S.api) return;
       store.set("sina:nick", nick);

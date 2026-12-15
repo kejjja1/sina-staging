@@ -5328,21 +5328,23 @@
       }).join("");
     });
   }
-  /* ---------- a one-time note from Saad, shown on Home after the welcome and the first tour; X closes it for good ---------- */
-  var NOTE_KEY = "sina:note:threads-dec26";
+  /* ---------- a one-time note from Saad, shown on Home after the welcome and the first tour; X closes it for good ----------
+     A new note needs a new NOTE_KEY, or students who closed the last one never see it. */
+  var NOTE_KEY = "sina:note:bigupdate-dec26";
   function homeNote() {
     if (store.get(NOTE_KEY, null) || !store.get("sina:welcomed", null) || !store.get("sina:tourDone", null)) return;
     if (document.getElementById("note-dlg") || document.getElementById("welcome")) return;
-    var y = String(PROG || "").split("-")[0], X = typeof shiftFor === "function" && shiftFor();
     var h = '<div class="rdlg note-dlg" id="note-dlg" role="dialog" aria-modal="true" aria-labelledby="note-h"><div class="rdlg-box note-box">' +
-      '<button type="button" class="note-x" id="note-x" aria-label="Close and don’t show again">×</button>' +
+      '<button type="button" class="note-x" id="note-x" aria-label="Close and don\u2019t show again">\u00d7</button>' +
       '<h2 id="note-h" tabindex="-1">A quick note</h2>' +
-      "<p>Hey everyone, hope you're all doing well.</p>" +
-      "<p><b>Threads</b> are now open to everyone! They were meant to come out last week but I forgot lol. They're a place for older students to pass on what helped them, so the year ahead feels a bit easier. You can also share notes, video links, articles or anything else you think could help others.</p>" +
-      (X ? "<p><b>On-call shift</b> is a new Clinidle mode built on your next midterm. It's there to check your general understanding of the lectures: you work through patients step by step and figure out the causes. Anyone you miss comes back next shift.</p>" : "") +
-      "<p>" + (y === "y2" ? "Good luck with next week's midterm and the exams after it!" : "Good luck with the upcoming exams!") + "</p>" +
+      "<p>Hey everyone, hope revision is going alright.</p>" +
+      "<p>Sina has had its biggest update yet, in time for January. It <b>opens in about two seconds</b> now instead of sixteen, and works with no signal.</p>" +
+      "<p><b>Every option of every question</b> now explains itself, not just the right one, and <b>1,499 more questions show the slide</b> behind the answer, with the important lines highlighted.</p>" +
+      "<p><b>Flashcards</b> have been rebuilt: proper spaced repetition, full screen, a warm-up before a quiz, your own cards, and an Anki download. You can now <b>share a set of your cards in a thread</b> for anyone to add to theirs.</p>" +
+      "<p>There is also a new <b>Long shift</b> in Clinidle, a new <b>Blood supply of the CNS</b> lecture, and Exam prep now counts down to your next paper.</p>" +
+      "<p>Good luck in January.</p>" +
       '<p class="note-sign">- sd</p>' +
-      '<div class="row"><a class="btn primary" href="#/chat/' + y + '/threads" data-go>Open Threads</a>' + (X ? '<a class="btn" href="#/clinidle/shift" data-go>Try On-call shift</a>' : "") + "</div></div></div>";
+      '<div class="row"><a class="btn primary" href="#/updates" data-go>See what changed</a><a class="btn" href="#/prep" data-go>Exam prep</a></div></div></div>';
     document.body.insertAdjacentHTML("beforeend", h);
     var d = document.getElementById("note-dlg"), x = document.getElementById("note-x");
     function close() { store.set(NOTE_KEY, 1); d.remove(); document.removeEventListener("keydown", esc2); }

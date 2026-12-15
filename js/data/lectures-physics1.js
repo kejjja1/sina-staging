@@ -18062,7 +18062,7 @@ SINA.lectures["physics1-acid-base"] = {
   {
    "id": "s0",
    "title": "pH, acids and bases",
-   "html": "<p>Acid-base balance is the set of mechanisms that keep the concentration of H⁺ in the internal environment constant; deviations can be incompatible with life. <strong>pH = −log [H⁺] = log 1/[H⁺]</strong> (decimal logarithm), so <strong>[H⁺] = 10⁻ᵖᴴ mol/L</strong>: one pH unit is a tenfold change in [H⁺] (pH 7.4 to 6.4 means ten times more H⁺).</p><table><tr><th>pH</th><th>Solution</th></tr><tr><td>7.00</td><td>Neutral</td></tr><tr><td>Below 7.00</td><td>Acidic</td></tr><tr><td>Above 7.00</td><td>Basic</td></tr></table><table><tr><th>Normal pH</th><th>Value</th></tr><tr><td>Arterial blood</td><td>7.38 to 7.42</td></tr><tr><td>Venous blood</td><td>7.36 to 7.41</td></tr><tr><td>Range compatible with life</td><td>7.00 to 7.80</td></tr></table><p>An <strong>acid</strong> releases H⁺; a <strong>base</strong> captures H⁺. A conjugate pair is linked by A ⇌ B + H⁺. A <strong>strong acid</strong> dissociates easily: <strong>high Ka, low pKa</strong> (pKa = −log Ka). A <strong>weak acid</strong> is little dissociated: low Ka, high pKa.</p>"
+   "html": "<p>Acid-base balance is the set of mechanisms that keep the concentration of H⁺ in the internal environment constant; deviations can be incompatible with life. <strong>pH = −log [H⁺] = log 1/[H⁺]</strong> (decimal logarithm), so <strong>[H⁺] = 10 to the power −pH mol/L</strong>: one pH unit is a tenfold change in [H⁺] (pH 7.4 to 6.4 means ten times more H⁺).</p><table><tr><th>pH</th><th>Solution</th></tr><tr><td>7.00</td><td>Neutral</td></tr><tr><td>Below 7.00</td><td>Acidic</td></tr><tr><td>Above 7.00</td><td>Basic</td></tr></table><table><tr><th>Normal pH</th><th>Value</th></tr><tr><td>Arterial blood</td><td>7.38 to 7.42</td></tr><tr><td>Venous blood</td><td>7.36 to 7.41</td></tr><tr><td>Range compatible with life</td><td>7.00 to 7.80</td></tr></table><p>An <strong>acid</strong> releases H⁺; a <strong>base</strong> captures H⁺. A conjugate pair is linked by A ⇌ B + H⁺. A <strong>strong acid</strong> dissociates easily: <strong>high Ka, low pKa</strong> (pKa = −log Ka). A <strong>weak acid</strong> is little dissociated: low Ka, high pKa.</p>"
   },
   {
    "id": "s1",
@@ -18289,7 +18289,7 @@ SINA.lectures["physics1-acid-base"] = {
     "The H⁺ concentration multiplied by ten"
    ],
    "answer": 0,
-   "why": "pH = −log [H⁺] = log 1/[H⁺], so [H⁺] = 10⁻ᵖᴴ mol/L.",
+   "why": "pH = −log [H⁺] = log 1/[H⁺], so [H⁺] = 10 to the power −pH mol/L.",
    "notes": [
     "",
     "The sign is wrong: pH = −log [H⁺], so a higher [H⁺] gives a lower pH.",
@@ -18317,11 +18317,11 @@ SINA.lectures["physics1-acid-base"] = {
     "Increases tenfold"
    ],
    "answer": 3,
-   "why": "[H⁺] = 10⁻ᵖᴴ; one pH unit down means ten times more H⁺.",
+   "why": "[H⁺] = 10 to the power −pH; one pH unit down means ten times more H⁺.",
    "notes": [
     "A lower pH means a higher [H⁺].",
     "A fall of one pH unit is a tenfold change.",
-    "[H⁺] = 10⁻ᵖᴴ, so a unit of pH is a factor of ten, not an addition.",
+    "[H⁺] = 10 to the power −pH, so a unit of pH is a factor of ten, not an addition.",
     ""
    ],
    "tags": [
@@ -19688,7 +19688,7 @@ SINA.lectures["physics1-acid-base"] = {
  "highYield": [
   {
    "t": "note",
-   "html": "<strong>One pH unit is a tenfold change in [H⁺]</strong>: pH = −log[H⁺], so <strong>[H⁺] = 10⁻ᵖᴴ</strong> — going from 7.4 to 6.4 means <strong>ten times more H⁺</strong>. Arterial blood is <strong>7.38 to 7.42</strong>, and the range <strong>compatible with life is 7.00 to 7.80</strong>."
+   "html": "<strong>One pH unit is a tenfold change in [H⁺]</strong>: pH = −log[H⁺], so <strong>[H⁺] = 10 to the power −pH</strong> — going from 7.4 to 6.4 means <strong>ten times more H⁺</strong>. Arterial blood is <strong>7.38 to 7.42</strong>, and the range <strong>compatible with life is 7.00 to 7.80</strong>."
   },
   {
    "t": "note",

@@ -4,14 +4,14 @@
   var N = {
  "history-booklet": {
   "Ancient Egyptian knowledge of the organs came mainly from:": [
-   "Not then.",
+   "Dissection for teaching began in Alexandria, later (Herophilus).",
    "Some, but not the main source.",
-   "Not then.",
+   "Egyptian knowledge came from removing organs for mummies, not animal work.",
    "Embalming."
   ],
   "Galen's anatomical errors arose mainly because he:": [
-   "Not true.",
-   "Not true.",
+   "Dissecting criminals came later, in the Renaissance.",
+   "He built on Greek, not Egyptian, texts.",
    "He did dissect.",
    "He dissected animals, mainly apes and pigs."
   ],
@@ -52,16 +52,16 @@
    "Old idea."
   ],
   "According to Descartes, the soul interacts with the body through:": [
-   "Not his view.",
+   "Descartes saw the heart as a furnace heating blood.",
    "The pineal gland.",
-   "Not his view.",
-   "Not his view."
+   "Galen tied the liver to natural spirit, not the soul.",
+   "Descartes chose a single, unpaired brain structure instead."
   ],
   "The Nuremberg Code of 1947 established as an essential principle:": [
-   "Not in it.",
+   "It requires prior animal studies, but as a step, not a welfare rule.",
    "Voluntary consent.",
-   "Not this.",
-   "Not this."
+   "Publication is not one of its 10 principles.",
+   "Access to care is not one of its principles."
   ]
  },
  "history-epidemics": {
@@ -84,7 +84,7 @@
    "20th century."
   ],
   "Syphilis was nicknamed:": [
-   "Not this.",
+   "No disease in the lecture had this name.",
    "Each country blamed a neighbour; 'French disease' was common.",
    "Another disease.",
    "Also used, but not the lecture's answer."
@@ -104,18 +104,18 @@
   "Jenner's 1798 experiment used:": [
    "Came in 1928.",
    "Cowpox to protect against smallpox.",
-   "Not his method.",
+   "Quarantine dates from the plague era.",
    "That was variolation."
   ],
   "Smallpox was declared eradicated on:": [
-   "Not this.",
-   "Not this.",
+   "Smallpox was still spreading in 1945.",
+   "In 1900 smallpox still killed millions.",
    "COVID-19 pandemic declared.",
    "Certified 9 December 1979."
   ],
   "The most important cause of adult death in the 19th century was:": [
    "20th century.",
-   "Not the leading one.",
+   "Influenza killed most in the 1918 pandemic, 20th century.",
    "Major but not the leading one.",
    "Tuberculosis."
   ],
@@ -128,13 +128,13 @@
   "AIDS was initially called:": [
    "Another virus.",
    "Another disease.",
-   "Not this.",
+   "No disease in the lecture had this name.",
    "Gay-related immune deficiency."
   ],
   "The Moroccan oil tragedy of 1959 caused an epidemic of:": [
-   "Not this.",
-   "Not this.",
-   "Not this.",
+   "The toxic oil attacked nerves, not mainly skin.",
+   "Vision was not the main damage.",
+   "Gut symptoms were not the main damage; paralysis was.",
    "Paralysis from oil mixed with industrial oil."
   ],
   "Which stage of society's reaction to an epidemic comes first?": [
@@ -144,9 +144,9 @@
    "Comes later."
   ],
   "Epidemics affect populations at which levels?": [
-   "Not only.",
-   "Not only.",
-   "Not only.",
+   "Trade suffers, but so do society, ideas and politics.",
+   "Faith is touched, but so are economy, society and politics.",
+   "Hospitals change, but so do economy, society and politics.",
    "Economic, social, intellectual and political."
   ],
   "Which explanation of the Black Death targeted minorities?": [
@@ -156,28 +156,28 @@
    "Miasma."
   ],
   "Officials responded to plague deaths by:": [
-   "Not done.",
+   "Far too many dead for autopsies.",
    "No vaccine.",
    "Mass graves.",
-   "Not the response."
+   "Houses were shut and marked, not burned as treatment."
   ],
   "Plague doctors and pesthouses were:": [
    "Control measures of the plague era.",
-   "Not this.",
-   "Not this.",
+   "No vaccine against plague existed then.",
+   "Sanatoria were 19th-century, for tuberculosis.",
    "Not modern."
   ],
   "The cause of the Black Death was verified by:": [
-   "Not this.",
+   "Autopsy cannot name a 14th-century germ.",
    "DNA of Yersinia pestis from old skeletons.",
-   "Not this.",
+   "Animal experiments cannot prove what killed people in 1348.",
    "No microscopes then."
   ],
   "Early syphilis trials were scandalous because they were performed on:": [
-   "Not the lecture's example.",
-   "Not the lecture's example.",
+   "The lecture names prostitutes as the trial subjects.",
+   "The lecture names prostitutes as the trial subjects.",
    "On prostitutes.",
-   "Not the lecture's example."
+   "The lecture names prostitutes as the trial subjects."
   ],
   "Syphilis today is:": [
    "No vaccine.",
@@ -192,10 +192,10 @@
    "Not vaccines."
   ],
   "Hansen's disease is:": [
-   "Not this.",
+   "Plague is caused by Yersinia pestis.",
    "Leprosy, after Hansen who found the bacillus.",
-   "Not this.",
-   "Not this."
+   "Cholera is caused by Vibrio cholerae.",
+   "Syphilis is caused by Treponema pallidum."
   ],
   "The WHO global leprosy strategy 2016–2020 was based on:": [
    "Old stigma.",
@@ -206,25 +206,25 @@
   "Cholera immigrants were:": [
    "Confined with healthy people in poor conditions.",
    "That is tuberculosis.",
-   "Not the case.",
+   "They were confined, often in poor conditions.",
    "No vaccine then."
   ],
   "Cholera still spreads where:": [
    "That is plague.",
-   "Not this.",
-   "Not this.",
+   "Vaccination limits cholera.",
+   "Cholera spreads through water, not air.",
    "Water is contaminated with sewage."
   ],
   "Smallpox was used as a biological weapon via:": [
    "Plague.",
-   "Not the historical example.",
+   "Aerosol weapons belong to the 20th century.",
    "Infected blankets.",
-   "Not the example."
+   "Poisoned wells were a plague-era accusation against minorities."
   ],
   "Smallpox was controlled without knowing its cause thanks to:": [
-   "Not the principle.",
+   "Quarantine was the plague's measure; smallpox relied on variolation.",
    "No antibiotics then.",
-   "Not this.",
+   "Religion did not stop smallpox; variolation did.",
    "Inevitable and survivors immune, so variolation."
   ],
   "Vaccinia refers to:": [
@@ -235,19 +235,19 @@
   ],
   "What debate surrounds smallpox today?": [
    "Destroy or keep the last stocks.",
-   "Not this.",
+   "No routine vaccination since eradication.",
    "It was identified.",
-   "Not this."
+   "Smallpox scars are found on ancient mummies."
   ],
   "Tuberculosis patients in the 19th century were treated in:": [
    "Sanatoriums.",
    "For leprosy.",
-   "Not the answer.",
-   "Not only."
+   "Many were nursed at home, but sanatoriums were the model.",
+   "Sanatoriums, with rest and fresh air, were the typical setting."
   ],
   "McKeown (1970) argued that:": [
-   "Not his claim.",
-   "Not his claim.",
+   "TB was not eradicated; it is still common.",
+   "BCG came after most of the decline; that was his point.",
    "Better living, not medicine, cut mortality most.",
    "The opposite."
   ],
@@ -261,7 +261,7 @@
    "Africa.",
    "Less.",
    "Less.",
-   "No."
+   "No population to infect."
   ],
   "Cuba's response to AIDS is cited as:": [
    "Not how the lecture presents it.",
@@ -277,9 +277,9 @@
   ],
   "The Moroccan oil tragedy affected:": [
    "Whole families.",
-   "Not only.",
-   "Not only.",
-   "Not only."
+   "Whole families who ate the oil, at every age.",
+   "Whole families who ate the oil, both sexes.",
+   "Whole families who ate the oil, adults too."
   ]
  },
  "history-medical-art": {
@@ -309,15 +309,15 @@
   ],
   "A 'humanistic' social style is:": [
    "Relationship-driven.",
-   "Not this.",
+   "Rules are not the driver of either style.",
    "That is pragmatic.",
-   "Not this."
+   "Not one of the styles in the lecture."
   ],
   "Emotional self-regulation aims to:": [
-   "Not the aim.",
-   "Not the aim.",
+   "Emotions are felt, then handled; not suppressed.",
+   "Regulation helps you face hard talks, not avoid them.",
    "Act with thought rather than react.",
-   "Not the aim."
+   "Regulation helps you take in hard feedback."
   ],
   "Which is a LONG-term self-regulation tool?": [
    "Journaling builds over time.",
@@ -329,7 +329,7 @@
    "Behavioural is compassion.",
    "Emotional is feeling with.",
    "Cognitive: seeing their view.",
-   "Not a listed dimension."
+   "The three dimensions are cognitive, emotional and behavioural."
   ],
   "Which reply is most empathic to a classmate who feels they are 'failing'?": [
    "Names and validates the feeling.",
@@ -338,15 +338,15 @@
    "Blames."
   ],
   "When you disagree with someone, you should:": [
-   "Not first.",
+   "Evidence comes after understanding how they feel.",
    "Escalates.",
    "Avoids.",
    "Treat their feelings as information."
   ],
   "The Thomas-Kilmann model balances:": [
-   "Not this.",
-   "Not this.",
-   "Not this.",
+   "Its axes are assertiveness and cooperation.",
+   "These are surgery's two old challenges.",
+   "Its axes are assertiveness and cooperation.",
    "Own interests versus cooperation."
   ],
   "The correct order of non-violent communication is:": [
@@ -358,7 +358,7 @@
   "'I understand how you feel, but you're wrong' is an example of:": [
    "The 'but' cancels the empathy.",
    "Not listening.",
-   "Not this.",
+   "Self-compassion is kindness to oneself.",
    "Not NVC."
   ],
   "Which cues signal confusion?": [
@@ -368,63 +368,63 @@
    "Disgust."
   ],
   "A pale face with wide eyes and a tense mouth signals:": [
-   "Not this.",
+   "Confidence: relaxed eyes, lifted chin, small smile.",
    "Fear.",
-   "Not this.",
-   "Not this."
+   "Disappointment: downcast eyes, slack lips.",
+   "Contempt: one raised brow, curled lip."
   ],
   "A small closed-lip smile with lifted chin and relaxed eyes signals:": [
-   "Not this.",
+   "Disgust: wrinkled nose, curled upper lip.",
    "Confidence.",
-   "Not this.",
-   "Not this."
+   "Surprise: wide eyes, open mouth.",
+   "Sadness: watery eyes, drooping lids."
   ],
   "Downcast half-closed eyes and slack downturned lips signal:": [
-   "Not this.",
-   "Not this.",
+   "Anger: clenched jaw, narrowed eyes.",
+   "Confidence: relaxed eyes, lifted chin.",
    "Disappointment.",
-   "Not this."
+   "Surprise: wide eyes, raised brows."
   ],
   "Watery eyes with drooping lids and a downturned mouth signal:": [
    "Sadness.",
-   "Not this.",
-   "Not this.",
-   "Not this."
+   "Confidence: relaxed eyes, lifted chin.",
+   "Contempt: one raised brow, curled lip.",
+   "Disgust: wrinkled nose, curled upper lip."
   ],
   "The lecture says patients' expressions:": [
-   "Not always.",
+   "Faces can also hide feelings.",
    "They can hide as much as show.",
    "They matter.",
    "They change."
   ],
   "'Observation is more than eyesight' means:": [
    "Attention with intention.",
-   "Not this.",
-   "Not this.",
-   "Not this."
+   "Rushing misses cues.",
+   "It is about attention, not sharper sight.",
+   "Faces carry information too."
   ],
   "A pragmatic social style is:": [
    "Performance-driven.",
    "That is humanistic.",
-   "Not this.",
-   "Not this."
+   "Values belong to self-awareness, not the style.",
+   "Emotions are not its driver."
   ],
   "Which component of self-awareness covers what drives you?": [
-   "Not this.",
+   "Emotions are what you feel.",
    "Values and motivation.",
-   "Not this.",
-   "Not this."
+   "Personality is how you tend to behave.",
+   "Social style is how you work with others."
   ],
   "The median-nerve scenario in the lecture is used to identify:": [
-   "Not this.",
-   "Not this.",
+   "Not a surgery lesson.",
+   "Social style is found differently.",
    "Your main emotion and how it shows.",
-   "Not this."
+   "The scenario explores your emotion, not a diagnosis."
   ],
   "Mindset in the lecture concerns your attitude toward:": [
-   "Not this.",
-   "Not this.",
-   "Not this.",
+   "Mindset here means how you handle people, stress and emotions.",
+   "Mindset here means how you handle people, stress and emotions.",
+   "Mindset here means how you handle people, stress and emotions.",
    "Personalities, stress, emotions, relationships."
   ],
   "Which is a SHORT-term self-regulation tool?": [
@@ -436,7 +436,7 @@
   "'My ideas aren't always chosen; maybe I should get feedback' is an example of:": [
    "The opposite.",
    "Negative thought rephrased positively.",
-   "Not this.",
+   "Contempt looks down on others.",
    "Not NVC."
   ],
   "The behavioural dimension of empathy is:": [
@@ -459,14 +459,14 @@
   ],
   "Which social skill is listed?": [
    "Praising.",
-   "Not a social skill.",
-   "Not a social skill.",
-   "Not a social skill."
+   "A clinical skill, not a social one.",
+   "A clinical skill, not a social one.",
+   "A clinical skill, not a social one."
   ],
   "In the Thomas-Kilmann model, the two axes are:": [
-   "Not this.",
-   "Not this.",
-   "Not this.",
+   "Its axes are assertiveness and cooperation.",
+   "Its axes are assertiveness and cooperation.",
+   "Emotions are not its axes.",
    "Own interests versus cooperation."
   ],
   "In NVC, 'because I need to feel listened to' is the:": [
@@ -482,9 +482,9 @@
    "Not silent."
   ],
   "'I appreciate what you are telling me, but you're off base' illustrates:": [
-   "Not this.",
-   "Not this.",
-   "Not this.",
+   "Active listening does not dismiss.",
+   "Praise is not followed by 'but'.",
+   "The 'but' undoes the empathy.",
    "The 'but' cancels the empathy."
   ]
  },
@@ -497,21 +497,21 @@
   ],
   "'Illness' differs from 'disease' in that illness is:": [
    "That is disease.",
-   "Not this.",
-   "Not this.",
+   "Autopsy defines lesions, not suffering.",
+   "Germs are one theory of disease.",
    "The patient's suffering, the same through history."
   ],
   "An ontological theory of disease focuses on:": [
    "Disease as a thing the patient has.",
    "That is the physiological theory.",
-   "Not its focus.",
-   "Not its focus."
+   "It sees disease as an entity the patient has.",
+   "Feelings are illness; this theory looks at the disease entity."
   ],
   "In 'The Sacred Disease', Hippocratic authors attributed epilepsy to:": [
    "Phlegm blocking the brain.",
    "They rejected divine causes.",
    "No germ theory then.",
-   "Not their claim."
+   "They mention heredity, but blamed phlegm blocking the brain."
   ],
   "Who distinguished fevers with and without rash in the 9th century?": [
    "Galen was 2nd century.",
@@ -551,7 +551,7 @@
   ],
   "The triumph of germ theory in the 1880s shifted the concept of disease toward:": [
    "Older theory.",
-   "Not this.",
+   "Heredity is an internal cause.",
    "Disease came from outside invaders.",
    "Older theory."
   ],
@@ -562,21 +562,21 @@
    "Too late."
   ],
   "Phrenology, proposed by Franz Gall, is presented as an example of:": [
-   "Not this.",
+   "It read skull bumps, not molecules.",
    "Accepted in its time, later disproved.",
    "No longer used.",
-   "Not this."
+   "Germ theory came from Pasteur and Koch."
   ],
   "Pathology derives from the Greek for the study of:": [
    "Pathos means suffering.",
    "That is physiology.",
    "That is pharmacology.",
-   "Not this."
+   "Death is thanatos."
   ],
   "Pathology 'has always been practised' because:": [
    "People always wondered about illness and death.",
-   "Not true.",
-   "Not true.",
+   "Human dissection was often banned.",
+   "Microscopes came in the 17th century.",
    "It had no name for long."
   ],
   "The concept of normality:": [
@@ -595,23 +595,23 @@
    "They had rationales.",
    "Usually after.",
    "Explanations came after finding what worked.",
-   "Not only."
+   "Explanations usually came after a remedy was found to work."
   ],
   "Malpractice lawsuits are linked to which function of pathology?": [
-   "Not this.",
-   "Not this.",
+   "Diagnosis is a different function.",
+   "Prognosis is a different function.",
    "Proving or refuting an explanation.",
-   "Not this."
+   "Explaining suffering is a different function."
   ],
   "A physiological theory of disease looks at:": [
    "That is ontological.",
-   "Not this.",
+   "That is the supernatural theory.",
    "That is ontological.",
    "Disease as a state of the person."
   ],
   "Under supernatural theories, treatment aimed at:": [
    "Restoring integrity, righting wrongs.",
-   "Not this.",
+   "Surgery is not a supernatural remedy.",
    "Humoral theory.",
    "Germ theory."
   ],
@@ -622,57 +622,57 @@
    "Scientific."
   ],
   "Job's patience is cited to illustrate:": [
-   "Not this.",
-   "Not this.",
+   "Uroscopy is a separate topic.",
+   "Nosology is a separate topic.",
    "Chronic illness as a trial.",
-   "Not this."
+   "Germ theory is a separate topic."
   ],
   "Hippocratic pathology had how many themes?": [
-   "Not this.",
-   "Not this.",
+   "Five themes, not organ-based.",
    "Five themes.",
-   "Not this."
+   "Five themes.",
+   "Five themes."
   ],
   "Symptoms of the Sacred Disease described by Hippocrates include:": [
    "Suggests TB.",
-   "Not this.",
-   "Not this.",
+   "That suggests liver disease.",
+   "That suggests an infectious rash.",
    "Falls, shaking, loss of consciousness."
   ],
   "Which exception did humoral (physiological) theory admit?": [
    "It had some.",
    "No germ theory then.",
-   "Not this.",
+   "Heredity was not its exception.",
    "Injury and bad air."
   ],
   "Uroscopy was:": [
    "Examining urine to diagnose.",
-   "Not this.",
-   "Not this.",
-   "Not this."
+   "Germ stains came in the 19th century.",
+   "Not surgery.",
+   "Not an autopsy."
   ],
   "Nosologists treated diseases as:": [
    "Germ theory.",
-   "Not this.",
+   "Feelings are illness, not disease.",
    "Anatomical pathology.",
    "Entries in classification tables."
   ],
   "What made anatomy irrelevant at the bedside two centuries ago?": [
-   "Not true.",
-   "Not true.",
+   "Anatomy was studied long before.",
+   "Autopsies date from the 13th century.",
    "Lesions were hidden and could not be fixed.",
    "Not everywhere."
   ],
   "Morgagni's treatise contained:": [
    "No DNA then.",
-   "Not this.",
-   "Not this.",
+   "Germs were found a century later.",
+   "Not a pharmacopoeia.",
    "An index of diseases and an index of lesions."
   ],
   "In the 19th century 'phthisis' or 'consumption' became:": [
-   "Not this.",
-   "Not this.",
-   "Not this.",
+   "Gout was described by Sydenham.",
+   "Cholera is a diarrhoeal disease.",
+   "Not cancer.",
    "Tuberculosis."
   ],
   "From the 1830s diseases were classified by:": [
@@ -682,34 +682,34 @@
    "Nosology."
   ],
   "'One could have disease even if not feeling sick' follows from:": [
-   "Not this.",
-   "Not this.",
+   "Humoral disease is felt as imbalance.",
+   "Nosology classified by symptoms.",
    "Diagnosis by findings, not feelings.",
-   "Not this."
+   "Supernatural theory centres on suffering."
   ],
   "Joseph Meister is associated with:": [
-   "Not him.",
+   "That was Franz Gall.",
    "First person given Pasteur's rabies vaccine.",
-   "Not him.",
-   "Not him."
+   "That was Watson and Crick.",
+   "A Renaissance tool."
   ],
   "'The lab coat' era refers to:": [
-   "Not this.",
-   "Not this.",
-   "Not this.",
+   "That is the surgical era.",
+   "That was 18th century.",
+   "That is ancient medicine.",
    "Laboratory medicine in hospitals."
   ],
   "Why could germ theory not explain everything?": [
    "The host matters too.",
-   "Not true.",
-   "Not the reason.",
-   "Not true."
+   "Germs caused huge epidemics.",
+   "Microscopes did reveal germs; the host's role was the gap.",
+   "It was not banned."
   ],
   "Paleopathology uses molecular tools to:": [
-   "Not this.",
-   "Not this.",
+   "That is modern pathology.",
+   "That is genetics.",
    "Study diseases in ancient remains.",
-   "Not this."
+   "It studies the past, not vaccine-making."
   ],
   "Epigenetics is presented as:": [
    "Blending inside and outside causes.",
@@ -718,9 +718,9 @@
    "It is not purely internal."
   ],
   "Blaming patients and stigmatising communities are dangers of:": [
-   "Not this.",
-   "Not this.",
-   "Not this.",
+   "Autopsy does not blame.",
+   "Vaccination does not blame.",
+   "Statistics do not blame.",
    "Pushing today's model too far."
   ]
  },
@@ -745,8 +745,8 @@
   ],
   "In the 15th century, which metal was used to treat syphilis?": [
    "Mercury, toxic but used for centuries.",
-   "Not the classic one.",
-   "Not the classic one.",
+   "Gold was not the syphilis remedy.",
+   "Copper was not the syphilis remedy.",
    "Used as an emetic, not the syphilis classic."
   ],
   "Apothecaries were:": [
@@ -768,10 +768,10 @@
    "Best was left out of the prize."
   ],
   "James Lind (1747) is remembered for a trial on:": [
-   "Not Lind.",
+   "Insulin story, 1920s.",
    "Citrus fruit cured scurvy in sailors.",
-   "Not Lind.",
-   "Not Lind."
+   "Treated with mercury, later penicillin.",
+   "Streptomycin trial, 1948."
   ],
   "Randomisation of treated and control groups was introduced in the:": [
    "Too early.",
@@ -799,15 +799,15 @@
   ],
   "Which is listed among the 'magic problems' of magic bullets?": [
    "Drugs do have side effects.",
-   "Not a problem.",
+   "Costs rose rather than fell.",
    "They did not eradicate all.",
    "Resistance and hospital infections."
   ],
   "Which US president's death is used as an opening example in the lecture?": [
-   "Not the example.",
+   "The lecture opens with Zachary Taylor (died 1850).",
    "Zachary Taylor, after heavy treatment in 1850.",
-   "Not the lecture's example.",
-   "Not the example."
+   "Washington was heavily bled, but the lecture uses Taylor.",
+   "Lincoln was shot; the lecture uses Taylor."
   ],
   "The lecture's opening principle is:": [
    "Galileo.",
@@ -817,9 +817,9 @@
   ],
   "Which of these was a way therapies were discovered?": [
    "Mostly by watching, accident and trial and error.",
-   "Not only.",
-   "Not only.",
-   "Not only."
+   "Most came from observation and trial.",
+   "Statistics came late, with trials.",
+   "Synthesis came late, in the 19th century."
   ],
   "'Contraria contrariis curantur' means:": [
    "That is primum non nocere.",
@@ -835,9 +835,9 @@
   ],
   "Drug resistance is presented as an example of:": [
    "Growing awareness of drugs' limits.",
-   "Not this.",
-   "Not this.",
-   "Not this."
+   "Placebo is a separate topic.",
+   "Homeopathy is 'like cures like'.",
+   "Alchemy is a separate topic."
   ],
   "Non-drug remedies in Greco-Roman medicine included:": [
    "Not antibiotics.",
@@ -846,9 +846,9 @@
    "Insulin came in 1922."
   ],
   "The Chelsea Physic Garden illustrates:": [
-   "Not this.",
+   "Metals came from Paracelsus.",
    "Gardens growing medicinal plants for teaching.",
-   "Not this.",
+   "Homeopathy came from Hahnemann.",
    "Lind ran that."
   ],
   "Which drug classification is by physiological effect?": [
@@ -860,20 +860,20 @@
   "The French Revolution's influence on pharmacology was to:": [
    "The reverse.",
    "The reverse.",
-   "Not this.",
+   "Drugs were not banned.",
    "Simple, pure drugs replaced complex mixtures."
   ],
   "'Why give a pill when you can cut and cure?' refers to:": [
-   "Not this.",
+   "Homeopathy uses tiny doses.",
    "Surgery's rise after anaesthesia and antisepsis.",
-   "Not this.",
-   "Not this."
+   "Apothecaries made pills.",
+   "Vaccination prevents."
   ],
   "Magic bullets were sought after acceptance of:": [
-   "Not this.",
-   "Not this.",
+   "Mind-body philosophy.",
+   "Treated by rebalancing.",
    "Once germs were known, drugs to hit them were sought.",
-   "Not this."
+   "Skull bumps."
   ],
   "Before insulin, diabetic children were kept alive by:": [
    "Not metals.",
@@ -883,9 +883,9 @@
   ],
   "James Collip's role in the insulin story was:": [
    "He did not win it.",
-   "Not his role.",
+   "Macleod ran the laboratory.",
    "He purified the extract for use.",
-   "Not him."
+   "The pancreas was known since antiquity."
   ],
   "Untreated control groups appeared in the:": [
    "The 1900s.",
@@ -900,15 +900,15 @@
    "Too early."
   ],
   "Which question does the lecture raise about life expectancy?": [
-   "Not the question.",
+   "The question is about drugs in general.",
    "Whether drugs really explain its rise.",
    "It has risen.",
-   "Not the question."
+   "Cost is not the question raised."
   ],
   "Nosocomial infections are:": [
    "Not rare.",
    "Not only viral.",
-   "Not this.",
+   "Nosocomial means from the hospital (nosokomeion).",
    "Caught in hospital."
   ],
   "Thalidomide harm spread across about:": [
@@ -921,7 +921,7 @@
    "Careful licensing protects patients.",
    "The opposite.",
    "Thalidomide proved the opposite.",
-   "Not the lesson."
+   "Trials and review caught a rare, terrible effect."
   ]
  },
  "history-physiology": {
@@ -938,22 +938,22 @@
    "Descartes came in the 17th century."
   ],
   "William Harvey's key contribution was:": [
-   "Not Harvey.",
+   "Journals came in the 19th century.",
    "That was Galvani.",
    "That was Claude Bernard.",
    "He showed blood circulates, pumped by the heart (1628)."
   ],
   "Descartes placed the human soul in the:": [
-   "Not Descartes.",
-   "Not Descartes.",
+   "Galen's seat of natural spirit.",
+   "Legallois' respiratory centre.",
    "The pineal gland.",
-   "Not Descartes."
+   "Descartes saw the heart as a furnace."
   ],
   "'Iatromechanism' compares the human body to:": [
    "The body seen as a machine, like a clock.",
-   "Not this.",
+   "It compared the body to a machine.",
    "That is closer to iatrochemistry.",
-   "Not this."
+   "It compared the body to a machine."
   ],
   "John Mayow's candle-and-mouse experiment supported the idea that:": [
    "That was Galvani.",
@@ -980,9 +980,9 @@
    "Studied circulation."
   ],
   "William Beaumont studied digestion thanks to:": [
-   "Not his method.",
-   "Not his method.",
-   "Not his method.",
+   "He studied one human patient.",
+   "He watched digestion through the fistula.",
+   "He watched the living stomach directly.",
    "Alexis St. Martin's gastric fistula."
   ],
   "The first Nobel Prize in Physiology or Medicine was awarded in:": [
@@ -1004,14 +1004,14 @@
    "Auguste Comte."
   ],
   "Which pair correctly matches a dualism in the history of physiology?": [
-   "Not a pair from the lecture.",
-   "Not a pair from the lecture.",
+   "Not a pair from the lecture; vitalism is paired with mechanism.",
+   "Not a pair from the lecture; vitalism is paired with mechanism.",
    "Thinking versus testing.",
    "Not a pair from the lecture."
   ],
   "Physiology derives from the Greek for:": [
    "That is surgery (cheirourgia).",
-   "Not this.",
+   "Physis is nature; logos is study.",
    "That is pathology.",
    "Physis means nature."
   ],
@@ -1022,7 +1022,7 @@
    "Vitalism invokes life forces."
   ],
   "Vitalism holds that:": [
-   "Not its claim.",
+   "Vitalists did experiment; they claimed a special life force.",
    "Life has its own forces beyond physics.",
    "That is mechanism.",
    "That is materialism."
@@ -1036,7 +1036,7 @@
   "In Galen's scheme, the vital spirit was:": [
    "That was animal spirit.",
    "Blood charged with air from the lungs.",
-   "Not the soul itself.",
+   "The church later linked his life force to the soul.",
    "That was natural spirit."
   ],
   "Galen postulated pores in the heart because:": [
@@ -1049,18 +1049,18 @@
    "These are nerve types.",
    "Those are humoral qualities.",
    "Attract, retain, alter, eliminate.",
-   "Not this."
+   "Pulse qualities, not faculties."
   ],
   "Why did Galen's physiology appeal to the medieval church?": [
    "His life force fitted the idea of a soul.",
-   "Not the reason.",
-   "Not the reason.",
+   "He relied a lot on reasoning and animal work.",
+   "He was Greek; Arabic scholars preserved him later.",
    "It did not."
   ],
   "Michael Servetus was burned alive in 1553 after:": [
-   "Not the reason.",
-   "Not him.",
-   "Not him.",
+   "He was condemned for heresy in a theological book.",
+   "Journals came much later.",
+   "That was Galvani, 18th century.",
    "His heretical book included the pulmonary circulation."
   ],
   "Galileo's maxim quoted in the lecture is:": [
@@ -1076,22 +1076,22 @@
    "That was Galen's liver."
   ],
   "Critics of Cartesian dualism argued that:": [
-   "Not their argument.",
-   "Not their argument.",
+   "Descartes held animals were machines; critics focused on mind and body.",
+   "They did not deny the soul.",
    "Mind and body clearly interact.",
-   "Not their argument."
+   "That was Harvey against Descartes, not a critique of dualism."
   ],
   "For Descartes, a sick man is:": [
-   "Not his view.",
+   "He explained illness by nature, not punishment.",
    "A badly made clock, still following natural law.",
-   "Not his view.",
+   "For him the body is a machine.",
    "Still under natural law."
   ],
   "Mayow found that only some air could:": [
-   "Not his finding.",
+   "His finding was about burning and life.",
    "Only part of air keeps a flame and life going.",
-   "Not his finding.",
-   "Not his finding."
+   "His finding was about burning and life.",
+   "His finding was about burning and life."
   ],
   "Legallois discovered:": [
    "That was Bernard.",
@@ -1108,32 +1108,32 @@
   "Physiology became a separate discipline when:": [
    "It was already separate.",
    "Too early.",
-   "Not this.",
+   "Galen's teaching ruled for 1,400 years.",
    "It gained its own institutes, chairs and journals."
   ],
   "Alexis St. Martin is remembered for:": [
-   "Not him.",
+   "Priestley and Lavoisier.",
    "His fistula let Beaumont watch digestion.",
-   "Not him.",
+   "He was a patient, not a scientist.",
    "Laennec invented the stethoscope."
   ],
   "Historians regard chance in discovery as:": [
    "Chance helps only a prepared mind.",
-   "Not the only factor.",
+   "Chance helps a prepared mind only.",
    "It plays some role.",
-   "Not the master."
+   "Chance is a bit player."
   ],
   "William Osler introduced physiology in medical education as:": [
-   "Not his phrase.",
+   "He called it 'the growth of truth'.",
    "'The growth of truth'.",
-   "Not his phrase.",
+   "He called it 'the growth of truth'.",
    "He valued it."
   ],
   "Santorio is cited as an example of:": [
    "Too early for Nobel.",
-   "Not him.",
+   "He was a physician.",
    "He weighed himself for years.",
-   "Not him."
+   "He lived in the 17th century."
   ],
   "The Declaration of Helsinki dates from:": [
    "Too late.",
@@ -1142,9 +1142,9 @@
    "Nuremberg Code."
   ],
   "Neurosciences are given as an example of:": [
-   "Not this.",
-   "Not this.",
-   "Not this.",
+   "It illustrates specialisation.",
+   "It illustrates specialisation.",
+   "It is built on experiment.",
    "20th-century specialisation."
   ],
   "Which principle of the Nuremberg Code concerns the researcher?": [
@@ -1154,8 +1154,8 @@
    "Concerns the purpose."
   ],
   "Under the Nuremberg Code, an experiment expected to cause death:": [
-   "Not allowed.",
-   "Not allowed.",
+   "The Code forbids it; committees came later.",
+   "Usefulness does not justify expected death.",
    "It must not be done.",
    "Consent does not make it allowed."
   ]
@@ -1163,9 +1163,9 @@
  "history-surgery": {
   "The word 'surgery' derives from the Greek for:": [
    "Cheir (hand) and ergon (work).",
-   "Not this.",
-   "Not this.",
-   "Not this."
+   "Cheir is hand, ergon is work.",
+   "Cheir is hand, ergon is work.",
+   "Cheir is hand, ergon is work."
   ],
   "The Edwin Smith Papyrus (1600 BC) contains:": [
    "48 cases with diagnosis and treatment.",
@@ -1174,9 +1174,9 @@
    "Ether came in the 1840s."
   ],
   "Under the Babylonian code, a surgeon who hurt a free man:": [
-   "Not the penalty.",
+   "Hammurabi's code cut off his hands.",
    "His hands were cut off.",
-   "Not the penalty.",
+   "No licences then.",
    "Not for a free man."
   ],
   "Medieval surgery was dominated by the work of:": [
@@ -1195,7 +1195,7 @@
    "That was physicians.",
    "That was physicians.",
    "Apprenticeship among barbers.",
-   "Not only."
+   "Many learned in war, but by apprenticeship."
   ],
   "The word 'anaesthesia' came with the use of:": [
    "Old pain relief.",
@@ -1211,7 +1211,7 @@
   ],
   "Charles McBurney first described:": [
    "Barnard.",
-   "Not him.",
+   "First done by Bobbs, 1867.",
    "Acute appendicitis and its point.",
    "Murray."
   ],
@@ -1229,39 +1229,39 @@
   ],
   "The two main challenges of modern surgery were:": [
    "Pain and infection.",
-   "Not the main ones.",
-   "Not the main ones.",
-   "Not the main ones."
+   "Pain and infection held surgery back.",
+   "Pain and infection held surgery back.",
+   "Pain and infection held surgery back."
   ],
   "George Ross's quote contrasts:": [
-   "Not this.",
-   "Not this.",
+   "It is about amputating versus saving a leg.",
+   "It is about amputating versus saving a leg.",
    "Cutting off a leg versus saving it.",
-   "Not this."
+   "It is about amputating versus saving a leg."
   ],
   "Surgery is described as:": [
    "The oldest medical activity.",
-   "Not this.",
+   "Pharmacology uses drugs.",
    "The opposite.",
    "Far older."
   ],
   "Elective surgery differs from urgent surgery by being:": [
-   "Not this.",
-   "Not this.",
-   "Not this.",
+   "Often neither; it is chosen.",
+   "Emergencies came first in history.",
+   "Elective decisions are often harder.",
    "A deliberate choice, not a necessity."
   ],
   "Tafoughalt (Pigeons' cave) provides evidence of:": [
-   "Not this.",
-   "Not this.",
+   "Much older, prehistoric.",
+   "Egypt, not Morocco.",
    "Prehistoric jaw surgery in Morocco.",
-   "Not this."
+   "Not this site."
   ],
   "Army ants were used as:": [
    "Their jaws closed wounds like sutures.",
-   "Not this.",
-   "Not this.",
-   "Not this."
+   "Their jaws closed wounds.",
+   "Their jaws closed wounds.",
+   "Their jaws closed wounds."
   ],
   "Splints to set fractures date from about:": [
    "Edwin Smith Papyrus.",
@@ -1270,22 +1270,22 @@
    "Too late."
   ],
   "The Edwin Smith Papyrus is kept at:": [
-   "Not there.",
-   "Not there.",
-   "Not there.",
+   "It is in New York.",
+   "It is in New York.",
+   "It is in New York.",
    "New York Academy of Medicine."
   ],
   "Egyptian embalming contributed to surgery by:": [
    "Practice suturing bodies.",
-   "Not this.",
-   "Not this.",
-   "Not this."
+   "Embalming was not a ban.",
+   "Ether came in the 1840s.",
+   "Germs came in the 19th century."
   ],
   "Al-Zahrawi's work reached Europe through:": [
    "Latin translation.",
-   "Not this.",
-   "Not this.",
-   "Not this."
+   "It was written.",
+   "A museum.",
+   "Too late."
   ],
   "In the pre-modern era, physicians differed from surgeons by:": [
    "That described surgeons.",
@@ -1312,9 +1312,9 @@
    "Chloroform came later."
   ],
   "Thomas Eakins's 1875 portrait shows:": [
-   "Not him.",
-   "Not him.",
-   "Not him.",
+   "16th century.",
+   "British, not painted by Eakins.",
+   "Stethoscope inventor.",
    "Samuel Gross operating."
   ],
   "Rubber gloves were patented in:": [
@@ -1330,8 +1330,8 @@
    "Too late."
   ],
   "The first open-heart operation used:": [
-   "Not then.",
-   "Not then.",
+   "Robots came much later.",
+   "Lasers came later.",
    "Came later.",
    "Cooling the body slowed the heart."
   ],
@@ -1342,10 +1342,10 @@
    "Barnard's transplant."
   ],
   "Plastic surgery developed mainly because of:": [
-   "Not the main driver.",
+   "War facial wounds drove it.",
    "War wounds.",
-   "Not this.",
-   "Not this."
+   "War facial wounds drove it.",
+   "Cosmetic use came later."
   ],
   "Less invasive modern procedures include:": [
    "Laparoscopy, microsurgery, laser.",
@@ -1362,15 +1362,15 @@
  },
  "history-technology": {
   "Laennec invented the stethoscope in 1816 because:": [
-   "Not the trigger.",
+   "Teaching use came after.",
    "Putting his ear to a young woman's chest was improper.",
    "He was not deaf.",
    "X-rays came in 1895."
   ],
   "Laennec died of:": [
-   "Not him.",
-   "Not him.",
-   "Not him.",
+   "He died of tuberculosis.",
+   "He died of tuberculosis.",
+   "He died of tuberculosis.",
    "Tuberculosis, the disease he studied."
   ],
   "Who initiated the neuron theory and described synapses?": [
@@ -1392,10 +1392,10 @@
    "Asilomar."
   ],
   "Chronophotography was mainly used to study:": [
-   "Not this.",
-   "Not this.",
+   "DNA was too small.",
+   "Measured with the cuff.",
    "Fast photo series captured movement.",
-   "Not this."
+   "Seen with microscopes."
   ],
   "The Asilomar conference (1975) addressed:": [
    "Safe rules for recombinant DNA work.",
@@ -1410,9 +1410,9 @@
    "The opposite."
   ],
   "According to Laennec, doctors should listen to:": [
-   "Not his view.",
-   "Not his view.",
-   "Not his view.",
+   "He valued both chest and story.",
+   "He valued the story too.",
+   "He valued the chest too.",
    "Both the chest and the story."
   ],
   "Which was the first diagnostic instrument to achieve international popularity?": [
@@ -1423,21 +1423,21 @@
   ],
   "Einstein's 1931 quote in the lecture asks technical endeavours to focus on:": [
    "Man and his fate.",
-   "Not his point.",
-   "Not his point.",
-   "Not his point."
+   "He asked to focus on man and his fate.",
+   "He asked to focus on man and his fate.",
+   "He asked to focus on man and his fate."
   ],
   "Laennec is nicknamed:": [
-   "Not him.",
+   "He was 'the cylindromaniac' for his tube.",
    "For his cylinder, the stethoscope.",
-   "Not him.",
-   "Not him."
+   "Iatromechanism used the clock.",
+   "He was 'the cylindromaniac' for his tube."
   ],
   "Laennec's first stethoscope was:": [
    "Later design.",
    "Later design.",
    "A rolled-up notebook.",
-   "Not this."
+   "He later used a wooden tube."
   ],
   "The stethoscope allowed:": [
    "Imaging does that.",
@@ -1453,9 +1453,9 @@
   ],
   "Van Leeuwenhoek was:": [
    "Dutch, from Delft.",
-   "No.",
-   "No.",
-   "No."
+   "He was Dutch.",
+   "He was Dutch.",
+   "He was Dutch."
   ],
   "Ramón y Cajal received the Nobel Prize in:": [
    "Too late.",
@@ -1464,10 +1464,10 @@
    "Too late."
   ],
   "The electron microscope helped understand:": [
-   "Not this.",
-   "Not this.",
+   "A lab instrument, not an ethics tool.",
+   "Pressure is studied with cuffs.",
    "Cells at the molecular level.",
-   "Not this."
+   "Acoustics, not microscopy."
   ],
   "Photography was invented in the:": [
    "Too late.",
@@ -1476,34 +1476,1066 @@
    "Too early."
   ],
   "Modern imaging listed in the lecture includes:": [
-   "Not only.",
-   "Not only.",
+   "Ultrasound, CT and MRI.",
+   "Ultrasound, CT and MRI.",
    "Older tools.",
    "Ultrasound, CT and MRI."
   ],
   "Using bacteria to produce human proteins is an application of:": [
    "Recombinant DNA, e.g. human insulin.",
-   "Not this.",
-   "Not this.",
-   "Not this."
+   "Imaging shows the body.",
+   "Photographs of movement.",
+   "Listening to the body."
   ],
   "Stem-cell use raises questions of:": [
    "Bioethics.",
-   "Not this.",
-   "Not this.",
-   "Not this."
+   "It raises ethical questions.",
+   "It raises ethical questions.",
+   "It raises ethical questions."
   ],
   "Technology produced a revolution in:": [
-   "Not this.",
+   "It changed the concept of disease.",
    "How disease itself is defined.",
-   "Not this.",
+   "It changed the concept of disease.",
    "Diagnosis too."
   ],
   "Which paradox does the lecture raise?": [
    "Progress has side effects and moves 'normal'.",
-   "Not true.",
-   "Not the claim.",
-   "Not the claim."
+   "They do have side effects.",
+   "Not the paradox discussed.",
+   "Not the paradox discussed."
+  ]
+ },
+ "infect-antifungals": {
+  "Systemic antifungals are indicated for:": [
+   "Local treatment is enough.",
+   "Topical treatment works.",
+   "Not fungi.",
+   "Invasive or recurrent fungal disease."
+  ],
+  "Amphotericin B acts by:": [
+   "That is azoles.",
+   "That is flucytosine.",
+   "It binds ergosterol and pierces the membrane.",
+   "That is echinocandins."
+  ],
+  "Echinocandins inhibit:": [
+   "They block β-D-glucan in the wall.",
+   "That is azoles.",
+   "That is flucytosine.",
+   "Not their target."
+  ],
+  "What is the oral bioavailability of amphotericin B?": [
+   "Far too high.",
+   "Far too high.",
+   "Not absorbed by mouth.",
+   "Far too high."
+  ],
+  "The main delayed toxicity of amphotericin B is:": [
+   "Kidney damage.",
+   "Not its main toxicity.",
+   "Voriconazole.",
+   "Not its main toxicity."
+  ],
+  "Which electrolyte disorders does amphotericin B cause?": [
+   "Not these.",
+   "Low potassium and magnesium.",
+   "Not these.",
+   "The opposite."
+  ],
+  "5-Flucytosine is always used:": [
+   "Not topical.",
+   "Resistance comes fast alone.",
+   "In combination, to avoid resistance.",
+   "Adults too."
+  ],
+  "The main toxicity of 5-flucytosine is on:": [
+   "Not main.",
+   "Voriconazole affects vision.",
+   "Amphotericin is the kidney drug.",
+   "Bone marrow."
+  ],
+  "Fluconazole does NOT cover:": [
+   "Covered.",
+   "Aspergillus resists fluconazole.",
+   "Covered.",
+   "Covered."
+  ],
+  "Which azoles cover Mucorales?": [
+   "Posaconazole and isavuconazole.",
+   "Voriconazole misses Mucorales.",
+   "Two azoles do.",
+   "They miss Mucorales."
+  ],
+  "Voriconazole should be taken:": [
+   "Away from meals.",
+   "Food lowers absorption.",
+   "Not needed.",
+   "Oral works."
+  ],
+  "Which is a typical adverse effect of voriconazole?": [
+   "Not its effect.",
+   "Not its effect.",
+   "That is ciclosporin or phenytoin.",
+   "Visual effects and photosensitivity."
+  ],
+  "Which azole shortens rather than prolongs the QT interval?": [
+   "Prolongs.",
+   "Prolongs.",
+   "Prolongs.",
+   "Isavuconazole shortens QT."
+  ],
+  "Echinocandins are NOT active against:": [
+   "Cryptococcus resists echinocandins.",
+   "Active.",
+   "Active.",
+   "Active."
+  ],
+  "A key advantage of echinocandins is:": [
+   "They miss Cryptococcus.",
+   "Few interactions.",
+   "IV only.",
+   "Poor CSF entry."
+  ]
+ },
+ "infect-antivirals": {
+  "Acyclovir is most active against:": [
+   "Weak against EBV.",
+   "CMV lacks the kinase; ganciclovir is used.",
+   "Not a herpesvirus.",
+   "Most active on HSV-1 and 2."
+  ],
+  "Which enzyme first phosphorylates acyclovir?": [
+   "It is the target, not the activator.",
+   "Cellular kinases add the next phosphates.",
+   "UL97 activates ganciclovir in CMV.",
+   "Viral thymidine kinase starts it."
+  ],
+  "Valaciclovir reaches plasma levels about how many times those of acyclovir?": [
+   "Too high.",
+   "It is better absorbed.",
+   "About 3 to 5 times higher.",
+   "Too low."
+  ],
+  "Famciclovir is a prodrug of:": [
+   "Penciclovir.",
+   "Valaciclovir is acyclovir's prodrug.",
+   "Valganciclovir is its prodrug.",
+   "Not a prodrug link."
+  ],
+  "HHV-5 is:": [
+   "HHV-8.",
+   "Cytomegalovirus.",
+   "HHV-3.",
+   "HHV-4."
+  ],
+  "Ganciclovir's main toxicity is:": [
+   "That is foscarnet and cidofovir.",
+   "Not its main toxicity.",
+   "Not its main toxicity.",
+   "Not its main toxicity."
+  ],
+  "Valganciclovir is:": [
+   "The oral prodrug of ganciclovir.",
+   "HBV uses tenofovir or entecavir.",
+   "That is oseltamivir.",
+   "Foscarnet is separate."
+  ],
+  "Which is a side effect of foscarnet?": [
+   "Neutropenia is ganciclovir.",
+   "Uveitis is cidofovir.",
+   "Also renal failure.",
+   "Renal failure and genital ulcers."
+  ],
+  "Cidofovir can be given every 14 days because:": [
+   "Its long half-life.",
+   "It is not a prodrug.",
+   "It is kidney-toxic.",
+   "It is IV."
+  ],
+  "First-line treatment of chronic HBV with high viral load is:": [
+   "Resistance comes fast.",
+   "Older option.",
+   "Resistance-prone.",
+   "Tenofovir or entecavir."
+  ],
+  "Which HBV drug develops resistance within 1-2 years?": [
+   "High barrier.",
+   "High barrier.",
+   "Lamivudine.",
+   "High barrier."
+  ],
+  "A drug ending in '-asvir' inhibits:": [
+   "Those end in '-buvir'.",
+   "NS5A.",
+   "Those end in '-previr'.",
+   "Those end in '-gravir'."
+  ],
+  "Sofosbuvir is a:": [
+   "Those end in '-previr'.",
+   "Those end in '-asvir'.",
+   "HIV drug class.",
+   "Nucleotide polymerase inhibitor."
+  ],
+  "NRTIs block HIV by:": [
+   "Integrase inhibitors do that.",
+   "They stop the DNA chain.",
+   "Maraviroc does that.",
+   "NNRTIs do that."
+  ],
+  "Which class has a low genetic barrier to resistance?": [
+   "One mutation can defeat them.",
+   "High barrier.",
+   "Moderate.",
+   "Dolutegravir has a high barrier."
+  ],
+  "Dolutegravir belongs to:": [
+   "Those end in '-navir'.",
+   "Integrase inhibitors.",
+   "Maraviroc.",
+   "Tenofovir, lamivudine."
+  ],
+  "Maraviroc is an:": [
+   "Not this.",
+   "Not this.",
+   "Not this.",
+   "It blocks the CCR5 co-receptor."
+  ],
+  "Oseltamivir reduces influenza severity if started within:": [
+   "Even better, but 48 h is the limit.",
+   "Too late.",
+   "Within 48 hours.",
+   "Too late."
+  ],
+  "Why are amantadine and rimantadine no longer recommended?": [
+   "Not the reason.",
+   "Oral drugs.",
+   "Flu A widely resists them.",
+   "They do not act on flu B."
+  ]
+ },
+ "infect-atb-principles": {
+  "Antibiotics are indicated for:": [
+   "Colds are viral; antibiotics do nothing.",
+   "Fever has many causes, often viral.",
+   "Fungi need antifungals.",
+   "Antibiotics act only on bacteria."
+  ],
+  "A bactericidal antibiotic leaves fewer than:": [
+   "Too many survivors to count as bactericidal.",
+   "Even bactericidal drugs leave a few.",
+   "At most 1 in 100,000 (a 99.99% kill).",
+   "Halving is not killing."
+  ],
+  "The efficacy of β-lactams depends mainly on:": [
+   "Time above the MIC drives β-lactam killing.",
+   "A big single dose wastes β-lactams.",
+   "Peak/MIC drives aminoglycosides.",
+   "Bile levels matter for biliary infection only."
+  ],
+  "How should a time-dependent antibiotic be given?": [
+   "Levels fall below the MIC between doses.",
+   "Oral once daily lets levels drop.",
+   "Keeps levels above the MIC.",
+   "Far too spaced out."
+  ],
+  "Which antibiotic class is concentration-dependent?": [
+   "Higher peaks kill more.",
+   "Time-dependent.",
+   "Mostly time-dependent.",
+   "Time-dependent."
+  ],
+  "Why can aminoglycosides be given once daily?": [
+   "True but not the reason.",
+   "High peaks and a post-antibiotic effect.",
+   "They are concentration-dependent.",
+   "They are toxic to kidney and ear."
+  ],
+  "Empiric treatment of a UTI targets mainly:": [
+   "Rare in UTI.",
+   "Rare in UTI.",
+   "E. coli and other gut Gram-negatives.",
+   "Less common."
+  ],
+  "Which germs require antibiotics with intracellular diffusion?": [
+   "Lives outside cells.",
+   "Mostly outside cells.",
+   "Mostly outside cells.",
+   "They live inside cells."
+  ],
+  "Which germ is classically multiresistant?": [
+   "Still sensitive to penicillin.",
+   "Pseudomonas resists many drugs.",
+   "Usually sensitive.",
+   "Still sensitive to penicillin."
+  ],
+  "Which antibiotics should be avoided in pregnancy?": [
+   "Cyclins (teeth), aminoglycosides (ear), quinolones (cartilage).",
+   "Safe in pregnancy.",
+   "Safe in pregnancy.",
+   "Safe in pregnancy."
+  ],
+  "Parenteral antibiotics are indicated when:": [
+   "Poor absorption or severe infection.",
+   "Oral is fine for mild cases.",
+   "Not a medical reason.",
+   "Oral is often enough."
+  ],
+  "Which situation calls for an antibiotic combination?": [
+   "One drug is enough.",
+   "One drug is enough.",
+   "One drug is enough.",
+   "Combinations prevent TB resistance."
+  ],
+  "Which laboratory marker helps judge response to treatment?": [
+   "Not a marker of infection.",
+   "Not a marker of infection.",
+   "Suggests kidney harm.",
+   "Falling CRP means response."
+  ],
+  "Which is advice to patients to limit resistance?": [
+   "Finish the course.",
+   "Sharing spreads misuse.",
+   "Colds are viral.",
+   "Stopping early breeds resistance."
+  ],
+  "In renal dysfunction, antibiotic dosing should:": [
+   "Doubling causes toxicity.",
+   "Reduce the dose or space doses out.",
+   "Drugs build up.",
+   "Treatment still needed."
+  ]
+ },
+ "infect-cholera": {
+  "Cholera is caused by:": [
+   "Causes dysentery.",
+   "Causes bloody diarrhoea.",
+   "Vibrio cholerae.",
+   "Causes typhoid."
+  ],
+  "The main virulence factor of V. cholerae is:": [
+   "The toxin matters most.",
+   "The toxin makes the gut pour out water.",
+   "Vibrio does not invade.",
+   "Not the main factor."
+  ],
+  "How much fluid can cholera stools contain per day?": [
+   "Up to 15 litres.",
+   "Far too little.",
+   "Far too little.",
+   "Too much."
+  ],
+  "Cholera is transmitted mainly by:": [
+   "Not mosquitoes.",
+   "Water and food.",
+   "Not airborne.",
+   "Not blood."
+  ],
+  "The incubation period of cholera is:": [
+   "Too long.",
+   "Too long.",
+   "Too short.",
+   "Hours to 5 days."
+  ],
+  "Typical cholera stools are:": [
+   "Rice-water, no fever.",
+   "Shigella.",
+   "Upper GI bleed.",
+   "Malabsorption."
+  ],
+  "Untreated severe cholera leads to:": [
+   "Shock and kidney failure.",
+   "Not cholera.",
+   "Not cholera.",
+   "Not cholera."
+  ],
+  "Which culture medium confirms cholera?": [
+   "Mycobacteria.",
+   "Fungi.",
+   "TCBS.",
+   "Not selective for Vibrio."
+  ],
+  "What is the cornerstone of cholera treatment?": [
+   "Not recommended.",
+   "Shorten illness, but fluids save lives.",
+   "Prevention only.",
+   "Replacing water and salts."
+  ],
+  "First-line antibiotic for cholera is:": [
+   "Not used.",
+   "Single-dose doxycycline.",
+   "Not first line.",
+   "Not for Vibrio."
+  ],
+  "Which is an oral cholera vaccine?": [
+   "Dukoral.",
+   "For hepatitis B.",
+   "Measles, mumps, rubella.",
+   "For TB."
+  ]
+ },
+ "infect-hiv-manifestations": {
+  "Which triad suggests oesophageal candidiasis in HIV?": [
+   "Suggests liver or drug reaction.",
+   "Suggests bacterial pneumonia.",
+   "Painful swallowing, chest pain and white plaques.",
+   "Suggests meningitis."
+  ],
+  "First-line treatment of oesophageal candidiasis is:": [
+   "For herpes.",
+   "Oral fluconazole.",
+   "Topical: does not reach the oesophagus well.",
+   "Kept for resistant cases."
+  ],
+  "What is the most frequent opportunistic infection during AIDS?": [
+   "TB is the most frequent.",
+   "Appears only at very low CD4.",
+   "Common, but less than TB.",
+   "Common, but less than TB."
+  ],
+  "What share of HIV deaths is due to TB?": [
+   "TB is the top killer in HIV.",
+   "About one third.",
+   "Too high.",
+   "Too low."
+  ],
+  "How does HIV increase TB risk?": [
+   "IFN-γ falls.",
+   "It strongly does.",
+   "TNF loss is a biologic-drug risk.",
+   "Fewer Th1 cells, less IFN-γ."
+  ],
+  "In severe immunodepression, TB tends to be:": [
+   "The reverse.",
+   "It is common.",
+   "Widespread and more often resistant.",
+   "Often spreads beyond the lungs."
+  ],
+  "CMV disease typically appears below:": [
+   "Below 50 CD4.",
+   "Too high.",
+   "Far too high.",
+   "That is PCP."
+  ],
+  "The fundus in CMV retinitis shows:": [
+   "Raised pressure sign.",
+   "It is abnormal.",
+   "Exudates with haemorrhage: 'pizza' look.",
+   "HIV retinopathy alone."
+  ],
+  "Biliary cryptosporidiosis causes:": [
+   "Not its effect.",
+   "Not its effect.",
+   "Not its effect.",
+   "It narrows the bile ducts."
+  ],
+  "Kaposi sarcoma is caused by:": [
+   "EBV drives lymphomas.",
+   "HHV-8.",
+   "HIV helps, but HHV-8 causes it.",
+   "HPV causes cervical and anal cancer."
+  ],
+  "EBV is associated in AIDS with:": [
+   "Non-Hodgkin lymphoma.",
+   "HBV, HCV.",
+   "HHV-8.",
+   "HPV."
+  ],
+  "How is Kaposi sarcoma confirmed?": [
+   "Not diagnostic.",
+   "Can show lung lesions only.",
+   "Shows immune state.",
+   "Biopsy confirms it."
+  ]
+ },
+ "infect-hiv": {
+  "Which statement about HIV today is correct?": [
+   "Not curable.",
+   "No vaccine yet.",
+   "With treatment, near-normal life.",
+   "Stopping brings the virus back."
+  ],
+  "HIV-2 is found mainly in:": [
+   "HIV-1 dominates.",
+   "West Africa.",
+   "HIV-1 dominates.",
+   "HIV-1 dominates."
+  ],
+  "The main HIV target cells are:": [
+   "Not infected.",
+   "Not the main target.",
+   "Not infected.",
+   "CD4 T cells."
+  ],
+  "The HIV epidemic in Morocco is described as:": [
+   "Low in the general population.",
+   "It is present.",
+   "Mainly sexual.",
+   "Concentrated in key populations."
+  ],
+  "The dominant mode of HIV transmission in Morocco is:": [
+   "Heterosexual sex.",
+   "A key population, not the dominant route.",
+   "Less common.",
+   "Rare, blood is screened."
+  ],
+  "PrEP uses:": [
+   "Treatment, not PrEP.",
+   "Treatment, not PrEP.",
+   "Tenofovir/emtricitabine.",
+   "Old drug."
+  ],
+  "Post-exposure prophylaxis should start ideally within:": [
+   "Too late; 72 h is the limit.",
+   "Too late.",
+   "Too late.",
+   "Within 4 hours, max 72."
+  ],
+  "How long does post-exposure prophylaxis last?": [
+   "Not lifelong.",
+   "Too short.",
+   "Four weeks.",
+   "Too long."
+  ],
+  "Without treatment, mother-to-child transmission risk is:": [
+   "Too high.",
+   "About 25-40%.",
+   "Too low; that is with partial measures.",
+   "That is with full treatment."
+  ],
+  "Fourth-generation ELISA detects:": [
+   "Not a test result.",
+   "Antibodies plus p24 antigen.",
+   "That is PCR.",
+   "That is older generations."
+  ],
+  "Which test confirms a positive screening test in Morocco?": [
+   "Viral load.",
+   "Not enough.",
+   "Shows severity, not diagnosis.",
+   "Not a test for HIV."
+  ],
+  "Which is NOT one of the 5 Cs of HIV testing?": [
+   "Testing is voluntary.",
+   "One of the five.",
+   "One of the five.",
+   "One of the five."
+  ],
+  "Extensive shingles in a young adult should prompt:": [
+   "Shingles is viral.",
+   "It suggests immune deficiency.",
+   "Needs checking.",
+   "Not enough."
+  ],
+  "Pneumocystis pneumonia and cerebral toxoplasmosis typically appear below:": [
+   "Too high.",
+   "Too low.",
+   "Far too high.",
+   "Below 200 CD4 (toxoplasmosis usually below 100)."
+  ],
+  "CDC category C includes:": [
+   "AIDS-defining illnesses.",
+   "Category B.",
+   "Category A.",
+   "Category A."
+  ],
+  "A standard ART regimen contains:": [
+   "Needs an NRTI backbone.",
+   "Monotherapy breeds resistance.",
+   "Two NRTIs plus a third drug.",
+   "Not standard."
+  ],
+  "Why is ART lifelong?": [
+   "They work well.",
+   "Proviral DNA hides in cells.",
+   "CD4 do rise.",
+   "Resistance is possible."
+  ]
+ },
+ "infect-leptospirosis": {
+  "Leptospirosis is caused by:": [
+   "Candida is a yeast.",
+   "That is dengue or yellow fever.",
+   "Leptospira, a spirochete.",
+   "That is malaria."
+  ],
+  "In Morocco, the most common human serotype is:": [
+   "Pigs and cattle.",
+   "Carried by dogs.",
+   "A harmless free-living species.",
+   "L. icterohaemorrhagiae, from rats."
+  ],
+  "The main reservoir of leptospirosis is:": [
+   "Humans are dead ends.",
+   "Not a vector here.",
+   "Not the reservoir.",
+   "Rodents, especially rats."
+  ],
+  "Humans are usually infected through:": [
+   "Water or soil soiled by urine.",
+   "Mosquitoes carry malaria.",
+   "Not the usual route.",
+   "Not spread person to person."
+  ],
+  "Which profession is particularly exposed?": [
+   "Low exposure.",
+   "Low exposure.",
+   "Sewers carry rat urine.",
+   "Low exposure."
+  ],
+  "The icteric form combines fever with:": [
+   "Not typical.",
+   "Not typical.",
+   "Jaundice, kidney failure, bleeding: Weil's disease.",
+   "Not typical."
+  ],
+  "The anicteric form is:": [
+   "Most stay anicteric.",
+   "A flu-like illness that settles.",
+   "Usually benign.",
+   "Fever is present."
+  ],
+  "Which test is positive earliest?": [
+   "IgM appears after about a week.",
+   "PCR in the first days.",
+   "Slow and insensitive.",
+   "Antibodies come later."
+  ],
+  "The reference serological method is:": [
+   "Microscopic agglutination test.",
+   "For typhoid.",
+   "Older method.",
+   "Not standard here."
+  ],
+  "Why are two serum samples taken 15 days apart?": [
+   "Antibodies appear late; a rise confirms it.",
+   "Serology finds antibodies.",
+   "Not its purpose.",
+   "Not its purpose."
+  ],
+  "Which antibiotic is used for leptospirosis?": [
+   "Not used.",
+   "Penicillin G or amoxicillin.",
+   "Antifungal.",
+   "Anaerobes and protozoa."
+  ],
+  "Renal failure in severe leptospirosis may require:": [
+   "Not enough.",
+   "Not fungal.",
+   "Not standard.",
+   "Dialysis."
+  ],
+  "Vaccination against leptospirosis is indicated for:": [
+   "Not a target.",
+   "Workers at risk, such as sewer staff.",
+   "Not routine.",
+   "Not indicated."
+  ]
+ },
+ "infect-meningitis": {
+  "Which bacteria are the main causes of meningitis in adults?": [
+   "Mainly children, now rare after vaccine.",
+   "Pneumococcus and meningococcus.",
+   "Newborns.",
+   "Newborns and elderly."
+  ],
+  "Which organisms are typical in newborns?": [
+   "Older ages.",
+   "GBS, E. coli and Listeria.",
+   "Older ages.",
+   "Children before vaccination."
+  ],
+  "Kernig's sign is:": [
+   "That is purpura fulminans.",
+   "That is Brudzinski.",
+   "Pain on extending the knee with hip flexed.",
+   "General symptoms."
+  ],
+  "Which is a sign of severity in meningitis?": [
+   "Not severe.",
+   "Common, not a severity sign.",
+   "Spreading purpura is an emergency.",
+   "Common, not a severity sign."
+  ],
+  "What should happen if LP must be delayed?": [
+   "Antibiotics are needed.",
+   "Delays treatment.",
+   "Delay costs lives.",
+   "Start antibiotics now."
+  ],
+  "Which is a contraindication to lumbar puncture?": [
+   "Raised pressure risks brain herniation.",
+   "Not a contraindication.",
+   "Not a contraindication.",
+   "Not a contraindication."
+  ],
+  "Normal CSF glucose ratio (CSF/serum) is about:": [
+   "Far too high.",
+   "Far too low.",
+   "Too high.",
+   "About half of blood glucose."
+  ],
+  "Turbid CSF with neutrophils and low glucose suggests:": [
+   "Normal CSF is clear.",
+   "Bacterial meningitis.",
+   "TB is clear and lymphocytic.",
+   "Viral has normal glucose."
+  ],
+  "Clear lymphocytic CSF with normal glucose suggests:": [
+   "Viral.",
+   "TB has low glucose.",
+   "Pneumococcus gives pus.",
+   "Listeria can be mixed, often low glucose."
+  ],
+  "Which feature strongly suggests tuberculous meningitis?": [
+   "Suggests pneumococcus.",
+   "Basal meningitis hits the eye nerves.",
+   "TB starts slowly.",
+   "Suggests meningococcus."
+  ],
+  "Purpura in meningitis particularly suggests:": [
+   "Gives brainstem signs.",
+   "No purpura.",
+   "Meningococcus.",
+   "Less often."
+  ],
+  "The usual entry points for pneumococcal meningitis are:": [
+   "Ear, sinus or lung infections.",
+   "Staphylococcus.",
+   "Gram-negatives.",
+   "Listeria."
+  ],
+  "Listeria meningitis typically causes:": [
+   "Meningococcus.",
+   "Cholera.",
+   "Not only children.",
+   "Brainstem involvement with cranial nerve palsies."
+  ],
+  "First-line treatment of community bacterial meningitis in adults is:": [
+   "IV ceftriaxone or cefotaxime.",
+   "Not alone.",
+   "Misses many causes.",
+   "Not first line."
+  ],
+  "Listeria meningitis is treated with:": [
+   "Not alone.",
+   "Listeria resists cephalosporins.",
+   "Not for Listeria.",
+   "Amoxicillin plus gentamicin."
+  ],
+  "Preferred prophylaxis for contacts of meningococcal meningitis is:": [
+   "Not for prophylaxis.",
+   "Not preferred.",
+   "Close contacts need it.",
+   "Rifampicin for 2 days."
+  ]
+ },
+ "infect-prolonged-fever": {
+  "Prolonged fever is defined as a temperature above 38.3 °C lasting at least:": [
+   "Too long.",
+   "Too short.",
+   "Too short.",
+   "At least 3 weeks."
+  ],
+  "About what proportion of prolonged fevers remain undiagnosed?": [
+   "About a quarter.",
+   "Too low.",
+   "Too high.",
+   "Too high."
+  ],
+  "The first cause of prolonged fever in developing countries is:": [
+   "An inflammatory cause.",
+   "A tumour cause.",
+   "Less common.",
+   "Tuberculosis."
+  ],
+  "Inflammatory diseases account for about:": [
+   "Too high.",
+   "About a quarter to a third.",
+   "Too high.",
+   "Too low."
+  ],
+  "Prolonged fever in an elderly patient suggests especially:": [
+   "Travel history.",
+   "Giant cell arteritis and cancers.",
+   "Exposure history.",
+   "Young adults."
+  ],
+  "Still disease typically affects:": [
+   "Not typical.",
+   "Not typical.",
+   "Young adults.",
+   "Not typical."
+  ],
+  "Fever with no tachycardia and normal tests suggests:": [
+   "Raises heart rate and CRP.",
+   "Fever made up by the patient.",
+   "Raises markers.",
+   "Typhoid gives relative bradycardia but abnormal tests."
+  ],
+  "Fresh-water swimming points towards:": [
+   "Ticks.",
+   "Leptospirosis and schistosomiasis.",
+   "Milk and food.",
+   "Mosquitoes."
+  ],
+  "Which patient with prolonged fever should be admitted?": [
+   "Severe immune deficiency or a valve prosthesis.",
+   "Some must be.",
+   "Can be seen as an outpatient.",
+   "Not all."
+  ],
+  "How many blood cultures are recommended in the first wave?": [
+   "Too few.",
+   "Needed.",
+   "Too many.",
+   "At least three."
+  ],
+  "Hypereosinophilia on the CBC suggests:": [
+   "Parasites or allergy.",
+   "Not typical.",
+   "Not typical.",
+   "Not typical."
+  ],
+  "Which investigation is systematic in the second wave, even without a murmur?": [
+   "Not systematic.",
+   "Echocardiography for endocarditis.",
+   "Not systematic.",
+   "Not systematic."
+  ],
+  "Which drug can cause drug fever?": [
+   "Lowers fever.",
+   "Not a cause.",
+   "Not a cause.",
+   "Carbamazepine."
+  ]
+ },
+ "infect-rabies": {
+  "Once symptoms appear, rabies is:": [
+   "It does not settle.",
+   "No effective antiviral.",
+   "Antibiotics do not work on viruses.",
+   "Almost always fatal."
+  ],
+  "Rabies is transmitted mainly by:": [
+   "Not mosquitoes.",
+   "Not usual.",
+   "Saliva, through bites.",
+   "Not usual."
+  ],
+  "Which human-to-human transmission is documented?": [
+   "Not documented.",
+   "Not documented.",
+   "Not documented.",
+   "Corneal and organ transplants."
+  ],
+  "In Morocco, the biting animal is most often:": [
+   "Rare in Morocco.",
+   "Less common.",
+   "Dogs.",
+   "Less common."
+  ],
+  "How does rabies virus reach the brain?": [
+   "Along nerves.",
+   "Not this route.",
+   "Not this route.",
+   "Not airborne."
+  ],
+  "The usual incubation period of rabies is:": [
+   "Rarely that long.",
+   "Usually 20 to 60 days.",
+   "Too short.",
+   "Varies."
+  ],
+  "Which bite has the shortest incubation?": [
+   "No risk on intact skin.",
+   "Face and head are close to the brain.",
+   "Far from the brain.",
+   "Far from the brain."
+  ],
+  "A typical prodromal sign is:": [
+   "Not typical.",
+   "Not typical.",
+   "Not typical.",
+   "Tingling or itching at the bite."
+  ],
+  "Hydrophobia is characteristic of:": [
+   "Not this.",
+   "Furious rabies.",
+   "Paralytic rabies lacks it.",
+   "Tetanus causes spasms, not fear of water."
+  ],
+  "In furious rabies, consciousness is:": [
+   "Normal between attacks.",
+   "Kept until late.",
+   "It matters.",
+   "Coma comes at the end."
+  ],
+  "Paralytic rabies presents with:": [
+   "Ascending flaccid paralysis.",
+   "Not typical.",
+   "Not typical.",
+   "Furious rabies."
+  ],
+  "The first and simplest measure after a suspect bite is:": [
+   "Not first.",
+   "Avoid early closure.",
+   "Delay is dangerous.",
+   "Wash with soap and water."
+  ],
+  "Why can vaccination work after exposure?": [
+   "It is deadly.",
+   "It stimulates immunity.",
+   "It is given after exposure too.",
+   "Long incubation lets immunity form first."
+  ],
+  "A dog can shed rabies virus in saliva before showing signs for about:": [
+   "About 3 days before signs.",
+   "It can.",
+   "Too long.",
+   "Too long."
+  ]
+ },
+ "infect-rickettsiosis": {
+  "Mediterranean spotted fever is caused by:": [
+   "Lyme disease.",
+   "Leptospirosis.",
+   "Rickettsia conorii.",
+   "Q fever."
+  ],
+  "The vector and reservoir is:": [
+   "Carries Leishmania.",
+   "The brown dog tick.",
+   "Carries malaria.",
+   "Carries Lyme disease."
+  ],
+  "In Morocco the disease occurs mainly:": [
+   "Summer, when ticks are active.",
+   "Peaks in summer.",
+   "Ticks less active.",
+   "Peaks in summer."
+  ],
+  "How long must the tick feed to transmit the infection?": [
+   "It must feed.",
+   "At least about 20 hours.",
+   "Too short.",
+   "Far longer than needed."
+  ],
+  "Why is the tick bite usually unnoticed?": [
+   "Can be anywhere.",
+   "They do bite.",
+   "It leaves an eschar.",
+   "Its saliva numbs the skin."
+  ],
+  "The pathognomonic sign is:": [
+   "Typhoid.",
+   "Lyme disease.",
+   "The black eschar (tache noire).",
+   "Measles."
+  ],
+  "The diagnostic triad is:": [
+   "Fever, rash and black eschar.",
+   "Meningitis.",
+   "Not this.",
+   "Pneumonia."
+  ],
+  "Which is a risk factor for a complicated form?": [
+   "Not a risk factor.",
+   "Older age is the risk.",
+   "G6PD deficiency.",
+   "Season of the disease, not a risk factor."
+  ],
+  "Which serological threshold supports the diagnosis?": [
+   "For typhoid.",
+   "Too low.",
+   "Would argue against.",
+   "IFA titre of 1/128 or more."
+  ],
+  "First-line treatment of Mediterranean spotted fever is:": [
+   "Rickettsiae are intracellular.",
+   "Doxycycline.",
+   "Not active.",
+   "Not active."
+  ],
+  "What is given to a pregnant woman with rickettsiosis?": [
+   "Josamycin, a macrolide safe in pregnancy.",
+   "Avoided in pregnancy.",
+   "Avoided in pregnancy.",
+   "Avoided in pregnancy."
+  ],
+  "Which is a prevention measure?": [
+   "For waterborne disease.",
+   "For TB.",
+   "Ticks, not mosquitoes.",
+   "Remove ticks early."
+  ]
+ },
+ "infect-tiac": {
+  "A TIAC is defined as at least:": [
+   "Fewer are enough.",
+   "A single case is not an outbreak.",
+   "Two linked cases.",
+   "Not enough."
+  ],
+  "A TIAC must be:": [
+   "Always reported.",
+   "Reported.",
+   "Reporting comes first.",
+   "Often not needed."
+  ],
+  "Vomiting 2-4 hours after a dairy dessert, without fever, suggests:": [
+   "Fever after 12-24 h.",
+   "Fever after 2-5 days.",
+   "Staph toxin.",
+   "Fever after 1-3 days."
+  ],
+  "Isolated diarrhoea without fever after collective catering suggests:": [
+   "C. perfringens, from reheated dishes.",
+   "Fever and bloody stools.",
+   "Fever.",
+   "Rice-water stools."
+  ],
+  "Febrile diarrhoea 12-24 hours after eating undercooked eggs suggests:": [
+   "No fever.",
+   "Vomiting, no fever.",
+   "Salmonella.",
+   "Rice or vomiting, short incubation."
+  ],
+  "Campylobacter and Shigella typically have an incubation of:": [
+   "Too long.",
+   "Too long.",
+   "That is toxin.",
+   "48-72 hours."
+  ],
+  "What is the priority treatment in a TIAC?": [
+   "Rehydration.",
+   "Not needed.",
+   "Only selected cases.",
+   "Avoid in invasive diarrhoea."
+  ],
+  "Why avoid loperamide-type drugs in invasive diarrhoea?": [
+   "Not the reason.",
+   "Germs stay longer in the gut.",
+   "Not the reason.",
+   "Not the reason."
+  ],
+  "Antibiotics in a TIAC are indicated when:": [
+   "After 48-72 h or risk factors.",
+   "Toxin, not germ.",
+   "Not always.",
+   "Sometimes needed."
+  ],
+  "Which is part of the collective response?": [
+   "Not needed.",
+   "No vaccine.",
+   "Too broad.",
+   "Check kitchen staff for carriers."
+  ],
+  "Prepared dishes should not stay unrefrigerated for more than:": [
+   "Two hours.",
+   "Stricter than needed.",
+   "Too long.",
+   "Too long."
   ]
  },
  "parasito-amoebiasis": {
@@ -1535,7 +2567,7 @@
    "Chlorine at usual doses does not kill them.",
    "Heat kills them.",
    "Drying kills them.",
-   "Not the key resistance."
+   "Chlorine resistance is the key point."
   ],
   "Which is a route of amoebiasis transmission?": [
    "It does not cross the placenta.",
@@ -1594,8 +2626,8 @@
   "Chocolate-brown vomica suggests:": [
    "TB gives caseous material.",
    "A liver abscess has burst into a bronchus.",
-   "Not the classic sign.",
-   "Not the classic sign."
+   "Cancer cavities do not give chocolate-brown pus.",
+   "Aspergilloma gives haemoptysis."
   ]
  },
  "parasito-aspergillosis": {
@@ -1618,22 +2650,22 @@
    "Not ingestion."
   ],
   "Which hospital event can cause aspergillosis outbreaks?": [
-   "Not this.",
-   "Not this.",
+   "No spores released.",
+   "Air filters failing can matter, but works are the classic cause.",
    "Building work spreads spores in the air.",
-   "Not this."
+   "Building dust carries spores."
   ],
   "The major risk factor for invasive pulmonary aspergillosis is:": [
-   "Not the main risk.",
-   "Not a risk.",
-   "Not a risk.",
+   "Diabetes is classic for mucormycosis.",
+   "No immune effect.",
+   "No major immune effect.",
    "Long, deep neutropenia."
   ],
   "An aspergilloma develops:": [
    "A fungus ball grows in an old cavity.",
    "Needs a cavity.",
-   "Not this.",
-   "Not this."
+   "That is invasive disease.",
+   "Skin infection is a different form."
   ],
   "The treatment of choice for pulmonary aspergilloma is:": [
    "Steroids do not treat it.",
@@ -1645,7 +2677,7 @@
    "IgE points to ABPA.",
    "Precipitating antibodies in a non-atopic person.",
    "Galactomannan is invasive disease.",
-   "Not this."
+   "It is allergic, not an infection."
   ],
   "Which is typical of ABPA?": [
    "Very high eosinophils and IgE.",
@@ -1657,7 +2689,7 @@
    "Too short.",
    "Fever over 4 days despite antibiotics.",
    "Too short.",
-   "Not typical."
+   "Persistent fever is the clue."
   ],
   "The early CT sign of IPA in neutropenic patients is:": [
    "Fibrosis.",
@@ -1667,25 +2699,25 @@
   ],
   "Galactomannan antigen detection:": [
    "It can turn positive early.",
-   "Not always.",
+   "False positives happen, not always.",
    "It detects antigen.",
    "It is most useful there."
   ],
   "A false-positive galactomannan can be caused by:": [
-   "Not this.",
-   "Not this.",
-   "Not this.",
+   "Classic cause is pip-tazo.",
+   "Classic cause is pip-tazo.",
+   "Classic cause is pip-tazo.",
    "Piperacillin-tazobactam."
   ],
   "The reference treatment of invasive aspergillosis is:": [
    "Voriconazole.",
-   "Not alone.",
+   "Flucytosine does not treat Aspergillus.",
    "Fluconazole does not cover Aspergillus.",
    "Not absorbed."
   ],
   "Which Aspergillus species is resistant to amphotericin B?": [
-   "Not typical.",
-   "Not typical.",
+   "Usually sensitive.",
+   "Usually sensitive.",
    "A. terreus.",
    "Usually sensitive."
   ]
@@ -1725,7 +2757,7 @@
    "Not the adults.",
    "Eggs trapped in tissue cause granulomas and fibrosis.",
    "Not toxins.",
-   "Not the main cause."
+   "Can happen, but eggs cause the disease."
   ],
   "Which phase features fever, cough and very high eosinophilia?": [
    "Late is fibrosis.",
@@ -1734,16 +2766,16 @@
    "Penetration gives itch."
   ],
   "The key symptom of urogenital schistosomiasis is:": [
-   "Not this.",
-   "Not this.",
-   "Not this.",
+   "Liver disease, not bladder.",
+   "Intestinal schistosomiasis.",
+   "Pinworm.",
    "Blood at the end of urination."
   ],
   "Chronic S. mansoni infection can lead to:": [
    "That is S. haematobium.",
    "Liver fibrosis and portal hypertension.",
-   "Not this.",
-   "Not this."
+   "Bacteria cause meningitis.",
+   "Toxoplasmosis."
   ],
   "When do eggs appear in urine or stool?": [
    "6 to 8 weeks.",
@@ -1791,9 +2823,9 @@
   ],
   "Which is an iatrogenic factor for candidiasis?": [
    "Antibiotics kill the bacteria that hold Candida back.",
-   "Not a factor.",
-   "Not a factor.",
-   "Not a factor."
+   "Antibiotics are the classic one.",
+   "Antibiotics are the classic one.",
+   "Antibiotics are the classic one."
   ],
   "Oesophageal candidiasis in HIV typically occurs when CD4 fall below:": [
    "Too high.",
@@ -1810,7 +2842,7 @@
   "Typical discharge in vulvovaginal candidiasis is:": [
    "Not bloody.",
    "White and curd-like.",
-   "Not typical.",
+   "Candida gives thick white discharge.",
    "Frothy green is Trichomonas."
   ],
   "Candidal intertrigo shows:": [
@@ -1822,14 +2854,14 @@
   "Candida nail infection usually starts with:": [
    "That is dermatophyte nail infection.",
    "Pitting suggests psoriasis.",
-   "Not typical.",
+   "It starts at the nail fold.",
    "Painful swelling around the nail."
   ],
   "Which host criterion suggests invasive fungal infection?": [
    "Too short.",
    "Fever over 4 days despite antibiotics.",
    "Too short.",
-   "Not a criterion."
+   "Persistent fever is the criterion."
   ],
   "On a mucosal sample, Candida is significant when:": [
    "Abundant yeasts point to disease, since it is normally present.",
@@ -1840,7 +2872,7 @@
   "The reference culture medium is:": [
    "Sabouraud with chloramphenicol.",
    "TCBS is for Vibrio.",
-   "Not the fungal reference.",
+   "For bacteria.",
    "For mycobacteria."
   ],
   "Which test rapidly identifies C. albicans?": [
@@ -1989,12 +3021,12 @@
    "It needs treatment.",
    "Repeated lumbar punctures drain CSF.",
    "Steroids worsen outcome.",
-   "Not first line."
+   "A shunt is a last resort."
   ],
   "Which test gives an emergency diagnosis on CSF?": [
    "Not for fungi.",
    "For mycobacteria.",
-   "Not the best.",
+   "India ink is the classic test.",
    "India ink shows the capsule as a halo."
   ],
   "CSF in cryptococcal meningitis is typically:": [
@@ -2007,7 +3039,7 @@
    "Capsular antigen detection.",
    "Antibodies are unreliable.",
    "For typhoid.",
-   "Not used."
+   "Antigen detection is used."
   ],
   "Cryptococcus grows on Sabouraud:": [
    "Without actidione, at 37 °C.",
@@ -2038,7 +3070,7 @@
   "Why prescribe three stool examinations?": [
    "Not about cost.",
    "Not separate parasites.",
-   "Not a legal rule.",
+   "It is about sensitivity.",
    "Shedding is intermittent, so one negative exam is not enough."
   ],
   "Before a stool exam, the patient should follow:": [
@@ -2200,7 +3232,7 @@
    "Paragonimus lives in the lungs."
   ],
   "Dicrocoelium eggs in human stool may reflect:": [
-   "Not a lung fluke.",
+   "Dicrocoelium lives in bile ducts.",
    "Eggs passing through after eating infected liver.",
    "Not contamination.",
    "Not necessarily."
@@ -2214,9 +3246,9 @@
    "Giardia causes disease."
   ],
   "Where does Giardia multiply?": [
-   "Not the liver.",
-   "Not the colon.",
-   "It sticks to the upper small bowel.",
+   "Giardia does not invade the liver.",
+   "Giardia lives higher up, in the small bowel.",
+   "Acid kills trophozoites.",
    "Not the stomach."
   ],
   "Giardia is the commonest cause of:": [
@@ -2259,7 +3291,7 @@
    "Praziquantel is for flukes.",
    "Metronidazole, or a single dose of tinidazole.",
    "Fluconazole is an antifungal.",
-   "Not first choice here."
+   "An alternative; metronidazole is first choice."
   ],
   "Trichomonas vaginalis differs from Giardia by:": [
    "It has no cyst; the trophozoite is passed sexually.",
@@ -2270,7 +3302,7 @@
   "Typical discharge in trichomoniasis is:": [
    "Frothy, greenish and smelly.",
    "Normal discharge.",
-   "Not typical.",
+   "Discharge is frothy green.",
    "Curdy white suggests Candida."
   ],
   "How does T. vaginalis move on a fresh exam?": [
@@ -2345,7 +3377,7 @@
    "That is pinworm.",
    "Fast, winding tracks under the skin.",
    "That is Löffler.",
-   "Not this."
+   "Tracks are on the trunk and buttocks."
   ],
   "Malignant strongyloidiasis is typically triggered by:": [
    "Steroids allow massive autoinfection.",
@@ -2386,7 +3418,7 @@
    "The dog carries the adult worm."
   ],
   "Humans are, for E. granulosus:": [
-   "Not a reservoir.",
+   "Dogs and sheep keep the cycle going.",
    "Dogs carry adults.",
    "Humans catch the cyst by chance; the cycle ends.",
    "Not vectors."
@@ -2422,16 +3454,16 @@
    "Rare."
   ],
   "A feared immediate complication of cyst rupture is:": [
-   "Not typical.",
-   "Not typical.",
-   "Not typical.",
+   "Rupture causes allergic shock.",
+   "Rupture causes allergic shock.",
+   "Rupture causes allergic shock.",
    "Hydatid fluid can cause anaphylactic shock."
   ],
   "A pulmonary hydatid cyst rupturing into a bronchus causes:": [
-   "Not this.",
+   "Not from a lung cyst.",
    "Coughing up cyst contents: a vomica.",
-   "Not this.",
-   "Not this."
+   "Urinary tract.",
+   "Liver cyst into bile ducts."
   ],
   "The main imaging test that guides treatment is:": [
    "Ultrasound classifies the cyst stage.",
@@ -2459,15 +3491,15 @@
   ],
   "PAIR stands for:": [
    "Puncture, Aspiration, Injection, Re-aspiration.",
-   "Not this.",
-   "Not this.",
+   "Not drugs.",
+   "PAIR is a drainage technique.",
    "It does stand for something."
   ],
   "Albendazole is contraindicated in:": [
    "It treats liver cysts.",
    "Early pregnancy.",
    "Children can take it.",
-   "Not a contraindication."
+   "Age alone is not a contraindication."
   ],
   "Which measure prevents hydatidosis?": [
    "Not milk.",
@@ -2588,7 +3620,7 @@
    "No cyst."
   ],
   "The reservoir of L. infantum is:": [
-   "Not only humans.",
+   "Dogs are the main reservoir.",
    "Not birds.",
    "Dogs.",
    "Rodents carry L. major."
@@ -2607,7 +3639,7 @@
   ],
   "The classic triad of infant visceral leishmaniasis is:": [
    "Suggests TB.",
-   "Not the triad.",
+   "Fever, pallor and splenomegaly.",
    "Fever, pallor and a big spleen.",
    "Gastroenteritis."
   ],
@@ -2638,13 +3670,13 @@
   "L. major lesions are typically:": [
    "That is L. tropica.",
    "Several, inflamed, heal within 6 months.",
-   "Not typical.",
+   "They ulcerate.",
    "Mucosal is braziliensis."
   ],
   "A characteristic feature of cutaneous leishmaniasis ulcers is:": [
    "They do not hurt.",
    "Painless.",
-   "Not typical.",
+   "They are painless crusted ulcers.",
    "They are on exposed skin."
   ],
   "Mucocutaneous leishmaniasis (espundia) is caused mainly by:": [
@@ -2667,8 +3699,8 @@
   ],
   "Which is a contraindication to Glucantime?": [
    "Not a contraindication.",
-   "Not a contraindication.",
-   "Not a contraindication.",
+   "Children can be treated.",
+   "Pregnancy, not sex.",
    "Pregnancy."
   ],
   "What must be monitored during antimony treatment?": [
@@ -2694,7 +3726,7 @@
   "Premunition in malaria is:": [
    "It is acquired.",
    "Built by repeated infection, lost without exposure.",
-   "Not a drug.",
+   "That is chemoprophylaxis.",
    "Not a vaccine."
   ],
   "Most malaria deaths occur:": [
@@ -2724,7 +3756,7 @@
   "P. malariae causes fever every:": [
    "48 h is vivax and ovale.",
    "24 h fits knowlesi.",
-   "Not this.",
+   "No Plasmodium has a weekly cycle.",
    "Every 72 hours: quartan fever."
   ],
   "P. knowlesi is found in:": [
@@ -2740,7 +3772,7 @@
    "Too long."
   ],
   "Which biological sign is a clue to malaria?": [
-   "Not typical.",
+   "Platelets fall in malaria.",
    "Eosinophilia suggests worms.",
    "Platelets fall, not rise.",
    "Low platelets are a strong clue."
@@ -2776,14 +3808,14 @@
    "Artemether-lumefantrine for 3 days."
   ],
   "Primaquine is added for P. vivax to:": [
-   "Not its role.",
-   "Not its role.",
-   "Not its role.",
+   "It kills hypnozoites.",
+   "It kills hypnozoites.",
+   "It kills hypnozoites.",
    "It kills liver hypnozoites, preventing relapse."
   ],
   "Severe malaria is treated with:": [
    "Oral drugs are too slow.",
-   "Not alone.",
+   "Only as an add-on.",
    "Intravenous artesunate.",
    "Not for blood forms."
   ],
@@ -2791,7 +3823,7 @@
    "Not for diagnosis at any age.",
    "It is used for donors and surveys.",
    "It does not measure parasites.",
-   "Not first line."
+   "Thick drop and thin smear come first."
   ]
  },
  "parasito-malassezioses": {
@@ -2810,19 +3842,19 @@
   "Which is a favouring factor for malassezioses?": [
    "Heat and sweating.",
    "Cold and dry weather do not favour it.",
-   "Not this.",
-   "Not the main factor."
+   "Skin oil matters, not diet.",
+   "Heat and sweat are the main factor."
   ],
   "Which hormonal state favours malassezioses?": [
-   "Not this.",
+   "Not listed.",
    "Excess corticosteroids.",
-   "Not this.",
-   "Not this."
+   "Not listed.",
+   "Not listed."
   ],
   "The 'chip sign' (signe du copeau) refers to:": [
-   "Not this.",
-   "Not this.",
-   "Not this.",
+   "Nail sign.",
+   "Blistering disease.",
+   "Scalp ringworm.",
    "Scratching lifts fine scales."
   ],
   "After treatment of pityriasis versicolor, the skin:": [
@@ -2835,7 +3867,7 @@
    "Yellow-green fluorescence.",
    "Red is erythrasma.",
    "It does fluoresce.",
-   "Not this."
+   "It glows yellow-green."
   ],
   "The direct exam of Malassezia shows:": [
    "That is a mould.",
@@ -2876,7 +3908,7 @@
    "Whipworm eggs mature in soil."
   ],
   "Where do female pinworms lay their eggs?": [
-   "Not the lungs.",
+   "Pinworm has no lung phase.",
    "They live in the gut but lay outside it.",
    "Not soil.",
    "Around the anus at night."
@@ -2895,9 +3927,9 @@
   ],
   "Where do adult Ascaris live?": [
    "They can wander there but live in the bowel.",
-   "Not the colon.",
+   "Whipworm lives in the colon.",
    "The small intestine.",
-   "Not the caecum."
+   "Pinworm lives near the caecum."
   ],
   "Ascaris eggs are:": [
    "That is pinworm.",
@@ -2919,8 +3951,8 @@
   ],
   "Is autoinfestation possible with Ascaris?": [
    "No: eggs must mature in soil first.",
-   "No.",
-   "No.",
+   "Eggs need weeks in soil whatever the time.",
+   "Eggs need soil at any age.",
    "It is not possible."
   ],
   "Trichuris eggs are recognised by:": [
@@ -2944,10 +3976,10 @@
  },
  "parasito-pneumocystosis": {
   "Pneumocystosis is caused by:": [
-   "Not a virus.",
+   "It is a fungus.",
    "Once thought a protozoan, now known to be a fungus.",
    "Pneumocystis jirovecii, a fungus.",
-   "Not a bacterium."
+   "It is a fungus."
   ],
   "In HIV, pneumocystosis typically occurs when CD4 fall below:": [
    "Far too high.",
@@ -2962,34 +3994,34 @@
    "Not mosquitoes."
   ],
   "Which non-HIV factor predisposes to pneumocystosis?": [
-   "Not this.",
+   "No immune effect.",
    "Steroids.",
-   "Not this.",
-   "Not this."
+   "No immune effect.",
+   "Unless treated with steroids."
   ],
   "Typical symptoms are:": [
    "Suggests bacterial pneumonia.",
-   "Not typical.",
+   "Dry cough and breathlessness.",
    "Suggests asthma.",
    "Breathlessness, dry cough, fever, low oxygen."
   ],
   "Lung auscultation in pneumocystosis is often:": [
-   "Not typical.",
+   "Often normal.",
    "Suggests consolidation.",
    "Often normal despite low oxygen.",
-   "Not typical."
+   "Often normal."
   ],
   "The typical CT finding is:": [
    "Ground glass on both sides.",
    "Suggests bacteria.",
-   "Not typical.",
-   "Not typical."
+   "Ground glass is typical.",
+   "Ground glass is typical."
   ],
   "Which biological marker is often raised?": [
-   "Not this.",
-   "Not this.",
+   "Liver marker.",
+   "LDH rises.",
    "LDH.",
-   "Not this."
+   "Not typical; fungi rarely raise them."
   ],
   "How is Pneumocystis demonstrated?": [
    "Serology is not used.",
@@ -2998,7 +4030,7 @@
    "Lavage fluid exam or PCR."
   ],
   "First-line treatment is:": [
-   "Not first line.",
+   "Antifungals like this do not work.",
    "Cotrimoxazole for 21 days.",
    "Fluconazole does not work.",
    "An antibiotic for bacteria."
@@ -3010,9 +4042,9 @@
    "Too high."
   ],
   "Secondary prophylaxis is given:": [
-   "Not only.",
+   "Whatever the CD4.",
    "It is useful.",
-   "Not only.",
+   "Adults too.",
    "After any episode, whatever the CD4."
   ]
  },
@@ -3063,7 +4095,7 @@
    "Encephalitis is an AIDS picture.",
    "Not fatal.",
    "Most infections cause no symptoms.",
-   "Not the usual form."
+   "Possible but uncommon."
   ],
   "Which triad suggests severe congenital toxoplasmosis?": [
    "That is congenital rubella.",
@@ -3097,7 +4129,7 @@
   ],
   "A newborn is infected congenitally if it has:": [
    "Normal imaging does not rule it out.",
-   "Not this.",
+   "It would carry maternal IgG.",
    "Maternal IgG crosses anyway.",
    "The baby makes its own IgM."
   ],
@@ -3105,7 +4137,7 @@
    "Spiramycin, to protect the placenta.",
    "Used when the fetus is infected.",
    "She is treated.",
-   "Not the standard."
+   "Spiramycin is used."
   ],
   "Primary toxoplasmosis prophylaxis in AIDS starts when CD4 fall below:": [
    "Too high.",
@@ -3114,10 +4146,10 @@
    "Too high."
   ],
   "The typical presentation in AIDS is:": [
-   "Not typical.",
+   "Brain lesions are typical.",
    "Brain abscesses: focal encephalitis.",
-   "Not typical.",
-   "Not typical."
+   "Brain lesions are typical.",
+   "Brain lesions are typical."
   ]
  },
  "pathanat-adaptation": {
@@ -3438,7 +4470,7 @@
   "Which is the dominant antitumour immune mechanism?": [
    "Neutrophils are not the main antitumour defence.",
    "Antibodies play a smaller role.",
-   "Not the dominant mechanism.",
+   "CD8 T cells dominate.",
    "CD8+ T cells kill tumour cells showing antigens on MHC I."
   ],
   "Carcinomas preferentially metastasise via:": [
@@ -3499,7 +4531,7 @@
    "Not radiation.",
    "Not synthetic.",
    "Made by Aspergillus moulds on food.",
-   "Not a virus."
+   "Made by Aspergillus flavus."
   ],
   "Promoters differ from initiators because they:": [
    "Promoters push growth without damaging DNA.",
@@ -3509,13 +4541,13 @@
   ],
   "Radiation carcinogens include:": [
    "These are not ionising.",
-   "Not only X-rays.",
-   "Not only sunlight.",
+   "UV, fission and radionuclides too.",
+   "X-rays and radionuclides too.",
    "UV and all forms of ionising radiation."
   ],
   "LMP1 of EBV promotes B-cell proliferation via:": [
    "That is HPV E6.",
-   "Not its mechanism.",
+   "It acts via NF-κB and JAK/STAT.",
    "That is HPV E7.",
    "LMP1 switches on NF-κB and JAK/STAT and raises BCL2."
   ],
@@ -3533,7 +4565,7 @@
   ],
   "Tumour suppressor 'governors' act by:": [
    "That is the guardians, such as TP53.",
-   "Not their role.",
+   "They brake growth.",
    "Governors such as RB brake proliferation.",
    "That is DNA repair genes."
   ],
@@ -3577,7 +4609,7 @@
    "Amplification is NMYC in neuroblastoma.",
    "t(8;14) puts MYC under the immunoglobulin heavy-chain enhancers.",
    "Not methylation.",
-   "Not a deletion."
+   "A translocation, not a deletion."
   ],
   "Ewing sarcoma carries:": [
    "t(8;14) is Burkitt.",
@@ -3836,7 +4868,7 @@
   "Breast cytosteatonecrosis is typically caused by:": [
    "It is not an infection.",
    "Pregnancy does not cause it.",
-   "Not the typical cause in the lecture.",
+   "Possible, but trauma is classic.",
    "A blow such as a seatbelt injury causes fat necrosis in the breast."
   ],
   "Gangrenous necrosis is linked to the combined effects of:": [
@@ -4290,7 +5322,7 @@
   "Leukocyte function defects cause:": [
    "Patients get repeated, sometimes fatal infections.",
    "Fibrosis is not the main problem.",
-   "Not only allergy.",
+   "Infections are the problem.",
    "Weak defences mean more infection."
   ],
   "External spontaneous debridement occurs by:": [
@@ -4617,7 +5649,7 @@
   ],
   "In the TNM system, 'N' refers to:": [
    "N stands for regional lymph nodes.",
-   "Not the number of tumours.",
+   "N is for nodes.",
    "Nuclear grade belongs to grading.",
    "Not necrosis."
   ],
@@ -4696,12 +5728,12 @@
   "Neoplasm literally means:": [
    "Swelling is tumour.",
    "Neo means new; plasm means growth.",
-   "Not its meaning.",
+   "Neo is new; plasma is growth.",
    "Neo means new."
   ],
   "Screening can detect cancer at:": [
    "Screening is for people without symptoms.",
-   "Not only men over 50.",
+   "Screening covers many groups.",
    "It can find disease before it invades.",
    "The aim is to find it earlier."
   ],
@@ -4718,7 +5750,7 @@
    "UV causes skin cancer."
   ],
   "Obesity and oestrogen exposure are linked to:": [
-   "Not their main link.",
+   "Benzene and radiation for leukaemia.",
    "Tobacco is linked to these.",
    "Oestrogen drives breast and endometrial cancer.",
    "Asbestos causes mesothelioma."
@@ -4761,7 +5793,7 @@
   ],
   "Basal cell carcinoma of the skin illustrates:": [
    "It invades locally but rarely metastasises.",
-   "Not a teratoma.",
+   "Teratomas come from germ cells.",
    "It affects adults.",
    "It is malignant and can recur."
   ],
@@ -4797,7 +5829,7 @@
   ],
   "Dysplasia is confined to:": [
    "Not lymph nodes.",
-   "Not the stroma.",
+   "Crossing into stroma is invasion.",
    "Dysplasia stays in the epithelium.",
    "Not vessels."
   ],
@@ -4852,8 +5884,8 @@
   "Adrenal cells beneath the renal capsule are an example of:": [
    "The cells are normal.",
    "Normal tissue in an abnormal place is heterotopia.",
-   "Not a malignant tumour.",
-   "Not a tumour."
+   "Normal cells, not a tumour.",
+   "Normal cells, not a tumour."
   ],
   "Adenomas rarely exceed:": [
    "Usually under 5 cm or 50 g.",
@@ -4892,8 +5924,8 @@
    "Psammoma bodies are in meningioma."
   ],
   "Liposarcoma commonly arises in:": [
-   "Not the nervous system.",
-   "Not the face.",
+   "Gliomas arise there.",
+   "Not its site.",
    "Retroperitoneum and thigh.",
    "Long bones host osteosarcoma."
   ],
@@ -4918,7 +5950,7 @@
   "Extra-gonadal teratomas occur mainly:": [
    "Not lymph nodes.",
    "Not the trunk skin.",
-   "Not the limbs.",
+   "They follow the midline.",
    "Along the midline of the body."
   ],
   "Blastomas usually present:": [
@@ -5215,8 +6247,8 @@
   ],
   "The internal elastic lamina separates:": [
    "It separates the intima from the media.",
-   "Not its role.",
-   "Not its role.",
+   "Adventitia meets tissue.",
+   "These have no lamina.",
    "The external elastic lamina separates media from adventitia."
   ],
   "Capillaries have:": [
@@ -5286,7 +6318,7 @@
    "Heart failure causes generalised oedema."
   ],
   "Symptoms of generalised oedema include:": [
-   "Not only the ankles.",
+   "The whole body swells.",
    "Blurred central vision is macular oedema.",
    "The whole body swells and weight rises.",
    "Seizures and coma point to cerebral oedema."
@@ -5295,7 +6327,7 @@
    "Facial oedema suggests a renal cause.",
    "Gravity pools fluid in the lower legs and ankles.",
    "The brain is not peripheral.",
-   "Not the hands only."
+   "Gravity pulls fluid to the legs."
   ],
   "Microscopy of inflammatory oedema shows:": [
    "Inflamed vessels are dilated with cells.",
@@ -5312,8 +6344,1144 @@
   "Macular oedema affects:": [
    "Fluid collects in the macula of the retina.",
    "The cornea is at the front of the eye.",
-   "Not the optic nerve only.",
+   "The retina is affected.",
    "The lens is not involved."
+  ]
+ },
+ "pharma-asthma": {
+  "How many people have asthma worldwide?": [
+   "Too low.",
+   "Too high.",
+   "Over 300 million.",
+   "Far too low."
+  ],
+  "T2-high asthma is characterised by:": [
+   "It is inflammatory.",
+   "That is T2-low.",
+   "That is T2-low.",
+   "Eosinophils, allergy and high IgE."
+  ],
+  "Which drug is first line for an acute asthma attack?": [
+   "Biologic, for long-term control.",
+   "Long-acting.",
+   "Preventer.",
+   "Salbutamol, a fast-acting reliever."
+  ],
+  "β₂ agonists relax airway smooth muscle by:": [
+   "Montelukast does that.",
+   "Antimuscarinics do that.",
+   "cAMP rises and muscle relaxes.",
+   "Omalizumab does that."
+  ],
+  "Which is a long-acting β₂ agonist?": [
+   "Formoterol, long-acting and fast-onset.",
+   "A methylxanthine.",
+   "Short-acting.",
+   "Short-acting antimuscarinic."
+  ],
+  "Tiotropium is a:": [
+   "It is antimuscarinic.",
+   "Not a steroid.",
+   "That is roflumilast.",
+   "A long-acting antimuscarinic."
+  ],
+  "Which condition calls for caution with inhaled antimuscarinics?": [
+   "Not affected.",
+   "They can worsen urinary retention and glaucoma.",
+   "Not affected.",
+   "Not affected."
+  ],
+  "What is first-line long-term control for persistent asthma?": [
+   "Relievers alone do not control inflammation.",
+   "Inhaled corticosteroid.",
+   "Narrow safety margin.",
+   "Weaker than an inhaled steroid."
+  ],
+  "Montelukast acts by:": [
+   "Omalizumab does that.",
+   "Roflumilast does that.",
+   "β₂ agonists do that.",
+   "It blocks leukotriene receptors."
+  ],
+  "Which drug requires therapeutic drug monitoring because of its narrow window?": [
+   "Wide margin.",
+   "Theophylline: toxic levels are close to useful ones.",
+   "Wide margin.",
+   "Wide margin."
+  ],
+  "Smoking affects theophylline by:": [
+   "It raises clearance.",
+   "Induced CYP1A2 clears it faster, so more is needed.",
+   "Levels fall, so the dose must rise.",
+   "It has a clear effect."
+  ],
+  "Roflumilast is a:": [
+   "Montelukast.",
+   "A selective PDE4 inhibitor used in COPD.",
+   "Omalizumab.",
+   "Theophylline is non-selective."
+  ],
+  "SMART therapy uses:": [
+   "Not SMART.",
+   "Not SMART.",
+   "No steroid, so no control.",
+   "One ICS-formoterol inhaler as both preventer and reliever."
+  ],
+  "Why formoterol in SMART rather than salmeterol?": [
+   "It works within minutes, so it can relieve.",
+   "It is a β₂ agonist.",
+   "Not the reason.",
+   "It is a bronchodilator."
+  ],
+  "Omalizumab targets:": [
+   "It binds IgE.",
+   "Tezepelumab.",
+   "Dupilumab.",
+   "Mepolizumab."
+  ],
+  "Dupilumab blocks:": [
+   "Omalizumab.",
+   "Mepolizumab.",
+   "Montelukast.",
+   "It blocks the shared IL-4 receptor."
+  ],
+  "What is the purpose of a spacer?": [
+   "That is a nebuliser.",
+   "It helps the drug reach the lungs and cuts mouth deposits.",
+   "That is a peak flow meter.",
+   "It is used with the inhaler."
+  ],
+  "The main local adverse effect of inhaled corticosteroids is:": [
+   "Thrush; rinse the mouth after use.",
+   "Antimuscarinics.",
+   "β₂ agonists.",
+   "β₂ agonists."
+  ]
+ },
+ "pharma-biotransformation": {
+  "Which is an example of toxification by metabolism?": [
+   "Inactivation.",
+   "Redistribution ends its effect.",
+   "Activation of a prodrug, not toxification.",
+   "NAPQI damages the liver in overdose."
+  ],
+  "Which routes undergo first-pass metabolism?": [
+   "Oral, and partly rectal.",
+   "Bypasses the liver.",
+   "Bypasses the liver.",
+   "Bypasses the liver."
+  ],
+  "Where is most CYP450 activity located?": [
+   "Some enzymes, not CYP450 drug metabolism.",
+   "Smooth ER of liver cells (microsomes).",
+   "No drug metabolism.",
+   "Digest material."
+  ],
+  "What does CYP450 require for drug oxidation?": [
+   "For acetylation.",
+   "More is needed.",
+   "For glucuronidation.",
+   "NADPH, P450 reductase and oxygen."
+  ],
+  "Which enzyme metabolises about half of all drugs?": [
+   "Codeine, tamoxifen.",
+   "Alcohol, paracetamol.",
+   "CYP3A4.",
+   "Caffeine, theophylline."
+  ],
+  "Grapefruit juice increases the bioavailability of some drugs by inhibiting:": [
+   "Not its target.",
+   "Not its target.",
+   "It blocks gut-wall CYP3A4.",
+   "Not its target."
+  ],
+  "Which enzyme metabolises S-warfarin and phenytoin?": [
+   "CYP2C9.",
+   "Handles most drugs, not these.",
+   "Alcohol.",
+   "Smoking induces it."
+  ],
+  "Smoking induces:": [
+   "Proton pump inhibitors.",
+   "Smoke induces CYP1A.",
+   "Not induced.",
+   "Acetylation."
+  ],
+  "Which is a CYP450 inducer?": [
+   "Inhibitor.",
+   "Rifampin induces strongly.",
+   "Inhibitor.",
+   "Inhibitor."
+  ],
+  "Why do some patients get no pain relief from codeine?": [
+   "Codeine needs CYP2D6 to become morphine.",
+   "Affects isoniazid.",
+   "They have them.",
+   "Not the usual reason."
+  ],
+  "An ultra-rapid CYP2D6 metaboliser given codeine risks:": [
+   "Not this.",
+   "That is cholinesterase deficiency.",
+   "The opposite.",
+   "Too much morphine too fast."
+  ],
+  "Why should a patient on tamoxifen avoid fluoxetine?": [
+   "Not the issue.",
+   "Not the issue.",
+   "Tamoxifen needs CYP2D6 to work.",
+   "It inhibits."
+  ],
+  "Most of the variation in warfarin dose comes from polymorphism in:": [
+   "Not the main one.",
+   "VKORC1, warfarin's target.",
+   "Not warfarin.",
+   "Isoniazid."
+  ],
+  "Ultra-rapid CYP2C19 metabolisers more often fail treatment with:": [
+   "CYP2C9 and VKORC1.",
+   "NAT2.",
+   "PPIs are cleared too fast.",
+   "CYP2D6."
+  ],
+  "Which enzyme is responsible for Gilbert's syndrome?": [
+   "Acetylation.",
+   "Codeine.",
+   "Azathioprine.",
+   "Reduced UGT1A1 raises bilirubin."
+  ],
+  "Isoniazid, hydralazine and procainamide are metabolised by:": [
+   "N-acetyltransferase 2.",
+   "Different pathway.",
+   "Different pathway.",
+   "Different pathway."
+  ],
+  "Roughly what proportion of Middle Eastern people are slow acetylators?": [
+   "Too low.",
+   "About 70%.",
+   "Closer to European figures.",
+   "Closer to East Asian figures."
+  ],
+  "Deficiency of plasma cholinesterase causes:": [
+   "Overdose does that.",
+   "CYP2D6.",
+   "VKORC1.",
+   "Succinylcholine is not broken down, so paralysis lasts."
+  ],
+  "Which enzyme metabolises ethanol at low to moderate concentrations?": [
+   "Breaks down amines.",
+   "Alcohol dehydrogenase.",
+   "Isoniazid.",
+   "Takes over at high levels."
+  ]
+ },
+ "pharma-dynamics": {
+  "Pharmacodynamics describes:": [
+   "What the drug does to the body.",
+   "That is pharmacokinetics.",
+   "That is pharmacokinetics.",
+   "That is pharmacokinetics."
+  ],
+  "Which bond type is usually irreversible?": [
+   "Covalent bonds last, as with aspirin on COX.",
+   "Weak and reversible.",
+   "Reversible.",
+   "Very weak."
+  ],
+  "Drugs larger than about which molecular weight do not diffuse readily?": [
+   "Too high.",
+   "Above about 1,000 Da diffusion is poor.",
+   "Albumin size.",
+   "Small drugs diffuse well."
+  ],
+  "Which enantiomer of carvedilol is the potent β-blocker?": [
+   "One is active.",
+   "The (S)(-) form blocks β receptors.",
+   "It blocks α receptors.",
+   "They differ."
+  ],
+  "A lower Kd means:": [
+   "Kd measures affinity.",
+   "Lower Kd means tighter binding.",
+   "Less drug needed to fill half the receptors.",
+   "Related, but Kd is affinity."
+  ],
+  "Potency refers to:": [
+   "That is efficacy.",
+   "Not potency.",
+   "Not potency.",
+   "The dose giving half the maximal effect."
+  ],
+  "Efficacy refers to:": [
+   "That is affinity.",
+   "That is potency.",
+   "That is the therapeutic index.",
+   "The biggest effect the drug can produce."
+  ],
+  "Buprenorphine is a:": [
+   "Partial agonist at µ receptors.",
+   "It activates the receptor.",
+   "It has partial agonist activity.",
+   "It cannot reach full effect."
+  ],
+  "An inverse agonist:": [
+   "That is an antagonist.",
+   "Not its mechanism.",
+   "That is an agonist.",
+   "It pushes activity below baseline."
+  ],
+  "A competitive antagonist shifts the agonist curve:": [
+   "That is a non-competitive antagonist.",
+   "It shifts the curve.",
+   "Right shift, same maximum.",
+   "Left shift means more potent."
+  ],
+  "Phenoxybenzamine is:": [
+   "It blocks α, irreversibly.",
+   "It binds α receptors for good, lowering the maximum.",
+   "It is an antagonist.",
+   "Not allosteric."
+  ],
+  "Why can exercise overcome propranolol's effect on heart rate?": [
+   "Not the reason.",
+   "More adrenaline outcompetes the blocker.",
+   "It is competitive.",
+   "It is an antagonist."
+  ],
+  "Benzodiazepines act on GABA-A receptors as:": [
+   "They boost GABA at a separate site.",
+   "They need GABA present.",
+   "They do the opposite.",
+   "They enhance, not block."
+  ],
+  "Acetylcholine lowering heart rate against noradrenaline is an example of:": [
+   "No irreversible binding.",
+   "Different receptors.",
+   "Two systems with opposite effects.",
+   "Not inverse agonism."
+  ],
+  "Insulin and EGF act through:": [
+   "That is nicotinic receptors.",
+   "That is steroids.",
+   "Receptors with built-in kinase activity.",
+   "That is adrenaline."
+  ],
+  "Which ligands act on intracellular receptors?": [
+   "Surface receptors.",
+   "Surface receptors.",
+   "Surface enzyme-linked receptors.",
+   "They cross the membrane and act on genes."
+  ],
+  "Therapeutic index is:": [
+   "Not the formula.",
+   "Not the formula.",
+   "The wrong way round.",
+   "Toxic dose divided by effective dose."
+  ],
+  "If TD₅₀ is 200 mg and ED₅₀ 20 mg, the TI is:": [
+   "That is the difference.",
+   "200 divided by 20.",
+   "That is the product.",
+   "Upside down."
+  ],
+  "Which drug has a narrow therapeutic index?": [
+   "Wide margin.",
+   "Wide margin.",
+   "Wide margin.",
+   "Lithium needs blood level monitoring."
+  ],
+  "Rapidly developing loss of response is called:": [
+   "Response falls fast, after a few doses.",
+   "An odd, unexpected reaction.",
+   "Excess response.",
+   "Builds slowly."
+  ],
+  "If 1 mg lorazepam matches 10 mg diazepam, then lorazepam is:": [
+   "Same maximal effect.",
+   "Less drug is needed.",
+   "Both are agonists.",
+   "Less drug for the same effect."
+  ],
+  "GABA-A activation reduces neuronal excitability by:": [
+   "Steroid receptors do that.",
+   "Chloride enters and hyperpolarises the cell.",
+   "GABA-B does that.",
+   "That would excite the cell."
+  ]
+ },
+ "pharma-interactions": {
+  "Pharmacokinetic interactions affect:": [
+   "Not only toxicity.",
+   "That is pharmacodynamic.",
+   "Not only efficacy.",
+   "How the body handles the drug."
+  ],
+  "Ibuprofen plus paracetamol for pain is an example of:": [
+   "They work together.",
+   "Two painkillers adding up usefully.",
+   "No induction here.",
+   "No chelation."
+  ],
+  "Sedatives combined with alcohol are an example of:": [
+   "Not chelation.",
+   "Harmful, not helpful.",
+   "Both depress the brain: dangerous.",
+   "They do interact."
+  ],
+  "Naloxone reversing an opioid overdose is:": [
+   "A blocker used on purpose, to help.",
+   "They oppose each other.",
+   "They oppose each other.",
+   "No induction."
+  ],
+  "Omeprazole taken with atazanavir causes:": [
+   "It changes a lot.",
+   "Levels fall, so treatment fails.",
+   "Levels fall.",
+   "Atazanavir needs acid to be absorbed."
+  ],
+  "Why should tetracyclines not be taken with milk or antacids?": [
+   "Not induction.",
+   "Not the reason.",
+   "Metal ions bind the drug in the gut.",
+   "Not the reason."
+  ],
+  "Quinidine increases digoxin absorption because it:": [
+   "No chelation.",
+   "Not induction.",
+   "Not the mechanism.",
+   "Blocking P-gp lets more digoxin in."
+  ],
+  "How long does enzyme induction take to develop?": [
+   "New enzyme must be made: 1 to 2 weeks.",
+   "Far too long.",
+   "Inhibition is immediate; induction is slow.",
+   "Far too fast."
+  ],
+  "Enzyme induction works through which nuclear receptors?": [
+   "Adrenergic.",
+   "Brain receptors.",
+   "PXR and CAR switch on CYP genes.",
+   "Histamine."
+  ],
+  "Grapefruit juice inhibits CYP3A4 by:": [
+   "Not chelation.",
+   "It inhibits.",
+   "It destroys the enzyme, so the effect lasts days.",
+   "It inactivates the enzyme itself."
+  ],
+  "A woman on phenytoin has an unplanned pregnancy despite the pill. Why?": [
+   "Not chelation.",
+   "Induction clears the hormones faster.",
+   "Not the mechanism.",
+   "It induces, not inhibits."
+  ],
+  "Chronic alcohol use increases paracetamol toxicity by:": [
+   "It induces it.",
+   "More of the toxic metabolite is made.",
+   "Not chelation.",
+   "Not the main route."
+  ],
+  "St John's wort combined with an SSRI risks:": [
+   "Too much serotonin.",
+   "Not the risk.",
+   "Not the main risk.",
+   "Not the risk."
+  ],
+  "Which drug depends mainly on CYP3A4 and is very sensitive to its inhibition?": [
+   "Midazolam levels soar with CYP3A4 inhibitors.",
+   "Renally cleared.",
+   "Mainly OATP transport.",
+   "An inhibitor itself."
+  ],
+  "Probenecid prolongs penicillin's half-life by inhibiting:": [
+   "Not the route.",
+   "Liver uptake.",
+   "Not the route.",
+   "It blocks penicillin secretion by the kidney."
+  ],
+  "Gemfibrozil raises rosuvastatin levels by inhibiting:": [
+   "Not the route.",
+   "Not its route.",
+   "Not its route.",
+   "Less statin is taken into the liver."
+  ],
+  "Why does a 50% rise in atorvastatin rarely matter?": [
+   "Mainly biliary.",
+   "It is absorbed.",
+   "A wide safety margin absorbs the rise.",
+   "It has some."
+  ],
+  "Therapeutic duplication means:": [
+   "Not the meaning.",
+   "Two similar drugs doubling the same effect.",
+   "Not the meaning.",
+   "That is combination therapy."
+  ]
+ },
+ "pharma-trials": {
+  "Which drugs follow zero-order kinetics at high doses?": [
+   "Phenytoin, ethanol and aspirin saturate their enzymes.",
+   "First order.",
+   "First order.",
+   "First order."
+  ],
+  "In zero-order kinetics:": [
+   "That is first order.",
+   "It lengthens as the dose rises.",
+   "A fixed amount per hour, whatever the level.",
+   "That is first order."
+  ],
+  "Half-life increases when:": [
+   "Shortens it.",
+   "Shortens it.",
+   "Bigger volume or slower clearance.",
+   "Dose does not change half-life."
+  ],
+  "After 4-5 half-lives, about how much drug is eliminated?": [
+   "About 97%.",
+   "Never quite complete.",
+   "One half-life.",
+   "Two half-lives."
+  ],
+  "At urine pH 8, the ratio of ionised to unionised salicylate (pKa 3) is:": [
+   "Too low.",
+   "Too low.",
+   "Too low.",
+   "Five pH units above the pKa: 10^5."
+  ],
+  "Forced alkaline diuresis is used mainly for overdose of:": [
+   "Not removed this way.",
+   "Naloxone is used.",
+   "Antidotes exist.",
+   "Weak acids: salicylate and phenobarbital."
+  ],
+  "Why are new compounds screened on hERG channels?": [
+   "hERG block lengthens QT and risks torsades.",
+   "Not its purpose.",
+   "Not its purpose.",
+   "Not its purpose."
+  ],
+  "How high can the placebo response be?": [
+   "It exists.",
+   "Often 30 to 40%.",
+   "Too low.",
+   "Too high."
+  ],
+  "Phase 1 trials usually involve:": [
+   "20 to 100, usually healthy.",
+   "Phase 4.",
+   "Phase 3.",
+   "Rarely, and later."
+  ],
+  "The main goal of phase 1 is:": [
+   "Phase 4.",
+   "Phase 2.",
+   "Phase 3.",
+   "Safety and finding the dose."
+  ],
+  "Which phase has the highest failure rate?": [
+   "Fewer fail here.",
+   "Phase 2, where efficacy is first tested.",
+   "Fewer fail.",
+   "After approval."
+  ],
+  "Phase 3 trials typically compare the new drug with:": [
+   "Humans by then.",
+   "The standard treatment, double-blind.",
+   "Patients with the disease.",
+   "There is a comparator."
+  ],
+  "A toxicity with incidence 1 in 10,000 is usually found in:": [
+   "Too few patients.",
+   "Too few patients.",
+   "Rare effects show after marketing.",
+   "Too few patients."
+  ],
+  "In a crossover trial:": [
+   "Humans.",
+   "Each patient is their own control.",
+   "Each subject gets each treatment in turn.",
+   "That is a parallel trial."
+  ],
+  "Why does pregnancy shorten the half-life of aminoglycosides?": [
+   "Not for water-soluble drugs.",
+   "Affects bound drugs.",
+   "Not the main reason.",
+   "The kidney filters faster."
+  ],
+  "Which drug property favours crossing the placenta?": [
+   "Fat-soluble drugs cross easily.",
+   "Ionised drugs cross poorly.",
+   "Large molecules cross poorly.",
+   "Bound drug stays in the mother."
+  ],
+  "The placenta inactivates:": [
+   "The reverse.",
+   "Not inactivated there.",
+   "Not inactivated there.",
+   "It turns active prednisolone back into prednisone."
+  ],
+  "Thalidomide's critical exposure window is:": [
+   "Before limb formation.",
+   "Days 34 to 50, when limbs form.",
+   "Limbs are formed.",
+   "After birth."
+  ]
+ },
+ "pharma-vigilance": {
+  "Which organisation's definition of pharmacovigilance does the lecture use?": [
+   "Economic body.",
+   "US regulator.",
+   "The WHO definition.",
+   "European regulator."
+  ],
+  "Roughly how many US drugs have safety issues after approval?": [
+   "Too low.",
+   "About one in three.",
+   "Too low.",
+   "Many do."
+  ],
+  "Which is one of the 'five too's' of clinical trials?": [
+   "Trials are too brief, not too long.",
+   "Not one of them.",
+   "Too few patients to catch rare effects.",
+   "Too few elderly, not too many."
+  ],
+  "Why do trials miss rare adverse effects?": [
+   "A few thousand patients cannot show a 1-in-10,000 effect.",
+   "Not the reason.",
+   "They are too short.",
+   "They usually exclude them."
+  ],
+  "An ADR is defined as occurring at:": [
+   "That is poisoning.",
+   "Animal doses.",
+   "At normal human doses.",
+   "Human doses."
+  ],
+  "Which is a serious ADR?": [
+   "Usually minor.",
+   "Usually minor.",
+   "Usually minor.",
+   "Admission to hospital makes it serious."
+  ],
+  "Non-serious ADRs are reported:": [
+   "Serious ones go within 15 days.",
+   "In the periodic safety report.",
+   "They are reported.",
+   "Not the rule."
+  ],
+  "The 1937 sulfanilamide disaster was caused by:": [
+   "A toxic solvent killed over 100 people.",
+   "Not the cause.",
+   "Not the cause.",
+   "The solvent, not the dose."
+  ],
+  "The sulfanilamide disaster led to:": [
+   "Founded 1948.",
+   "1947, after the war trials.",
+   "1964.",
+   "The 1938 US law requiring safety testing."
+  ],
+  "What is the first step of pharmacovigilance?": [
+   "Gathering reports comes first.",
+   "Comes after review.",
+   "A last resort.",
+   "Comes later."
+  ]
+ },
+ "toxico-experimental": {
+  "Why was thalidomide withdrawn?": [
+   "Not the reason.",
+   "It caused limb malformations in babies.",
+   "Not the reason.",
+   "Not the reason."
+  ],
+  "Thalidomide is used today in:": [
+   "Not used.",
+   "Myeloma and erythema nodosum leprosum, under strict control.",
+   "Not used.",
+   "Not used."
+  ],
+  "LD₅₀ is:": [
+   "Not therapeutic.",
+   "That is NOAEL.",
+   "The dose killing half the animals.",
+   "Different measure."
+  ],
+  "A lower LD₅₀ means a substance is:": [
+   "A separate property.",
+   "The opposite.",
+   "Less is needed to kill.",
+   "Everything is toxic at some dose."
+  ],
+  "For inhalation toxicity, the parameter used is:": [
+   "From repeated dosing.",
+   "Different measure.",
+   "Used for oral or dermal.",
+   "LC50, a concentration in air."
+  ],
+  "How long are animals observed after a single-dose study?": [
+   "14 days, to catch delayed deaths.",
+   "Too short.",
+   "Carcinogenicity studies.",
+   "Too long."
+  ],
+  "The 3Rs principle stands for:": [
+   "Not the principle.",
+   "Not the principle.",
+   "Not the principle.",
+   "Replace, Reduce, Refine."
+  ],
+  "A subchronic repeated-dose study lasts:": [
+   "Chronic.",
+   "90 days.",
+   "Acute.",
+   "Short repeated dose."
+  ],
+  "The main output of repeated-dose studies used for risk assessment is:": [
+   "The highest dose with no adverse effect.",
+   "Acute lethality.",
+   "Mutagenicity.",
+   "Inhalation lethality."
+  ],
+  "The Ames test uses:": [
+   "Used in the chromosome test.",
+   "Salmonella that cannot make histidine.",
+   "A different assay.",
+   "Teratogenicity studies."
+  ],
+  "Why is S9 mix added in the Ames test?": [
+   "Not a stain.",
+   "Bacteria must stay histidine-starved.",
+   "Not its role.",
+   "Liver enzymes can turn a chemical into a mutagen."
+  ],
+  "A clastogenic effect is:": [
+   "Breaking chromosomes.",
+   "That is aneugenic.",
+   "That is a gene mutation.",
+   "An outcome, not the effect."
+  ],
+  "The micronucleus test detects:": [
+   "Not teratogenicity.",
+   "Not directly.",
+   "Not point mutations.",
+   "Both breakage and whole-chromosome loss."
+  ],
+  "In the chromosomal aberration test, colchicine is used to:": [
+   "It stops the spindle, so chromosomes can be seen.",
+   "Not a stain.",
+   "It is not the test agent.",
+   "It blocks division."
+  ],
+  "Which IARC group contains tobacco smoke and asbestos?": [
+   "Group 1: carcinogenic to humans.",
+   "Possibly carcinogenic.",
+   "Probably carcinogenic.",
+   "Not classifiable."
+  ],
+  "How long do rodent carcinogenicity studies last?": [
+   "Subchronic.",
+   "Short repeated dose.",
+   "Longer than a rodent lifespan.",
+   "18 to 24 months, most of the animal's life."
+  ],
+  "Which OECD guideline covers embryo-fetal development (teratogenicity)?": [
+   "TG 414.",
+   "Chronic toxicity.",
+   "Micronucleus.",
+   "Ames test."
+  ]
+ },
+ "toxico-intro": {
+  "Who is often called the father of toxicology?": [
+   "Wrote the Canon of Medicine.",
+   "Took small doses of poison to resist them.",
+   "Paracelsus: the dose makes the poison.",
+   "Father of medicine."
+  ],
+  "A toxin differs from a toxicant in that a toxin is:": [
+   "Toxicants are man-made.",
+   "Any state.",
+   "Made by a living organism.",
+   "Both depend on dose."
+  ],
+  "Toxicokinetics studies:": [
+   "That is toxicodynamics.",
+   "That is treatment.",
+   "That is LD50 work.",
+   "What the body does to the toxicant."
+  ],
+  "Mithridatism is:": [
+   "Taking rising small doses to build resistance.",
+   "That was Socrates.",
+   "Not this.",
+   "Theriac was that."
+  ],
+  "Socrates was executed with:": [
+   "Not used.",
+   "Not used.",
+   "Hemlock.",
+   "Not used."
+  ],
+  "For a functional toxicant:": [
+   "That describes a morphological toxicant.",
+   "Function is disturbed, not structure.",
+   "That is morphological.",
+   "Blood level and severity rise and fall together."
+  ],
+  "Paracetamol overdose is an example of a:": [
+   "It has a specific target.",
+   "It damages liver tissue, after a silent phase.",
+   "Not immune-mediated.",
+   "Damage lasts after levels fall."
+  ],
+  "The Rumack-Matthew nomogram can be used from:": [
+   "Too early; absorption is incomplete.",
+   "Any time is not valid.",
+   "From 4 hours, up to 24.",
+   "Too late."
+  ],
+  "Paraquat causes:": [
+   "Not its effect.",
+   "Not its main effect.",
+   "Possible, but lungs are the target.",
+   "Progressive lung fibrosis."
+  ],
+  "Alkali ingestion typically causes:": [
+   "It causes necrosis.",
+   "That is acids.",
+   "That is acids.",
+   "Alkalis liquefy tissue and go deeper."
+  ],
+  "Organophosphates act by:": [
+   "That is CO.",
+   "Acetylcholine builds up.",
+   "Not their target.",
+   "Not their target."
+  ],
+  "Which drug reactivates acetylcholinesterase after organophosphate poisoning?": [
+   "For benzodiazepines.",
+   "For opioids.",
+   "It blocks the effects but does not reactivate the enzyme.",
+   "Pralidoxime frees the enzyme before ageing."
+  ],
+  "How much greater is CO's affinity for haemoglobin than oxygen's?": [
+   "About 210 to 250 times.",
+   "Far too low.",
+   "Too high.",
+   "Too low."
+  ],
+  "A carboxyhaemoglobin of 60-70% is:": [
+   "At this level death is likely.",
+   "That is around 10 to 20%.",
+   "Low levels.",
+   "Smokers reach about 5 to 10%."
+  ],
+  "The antidote treatment of CO poisoning is:": [
+   "For organophosphates.",
+   "Oxygen pushes CO off haemoglobin.",
+   "For warfarin.",
+   "For methaemoglobinaemia."
+  ],
+  "Benzodiazepines act on:": [
+   "They boost GABA.",
+   "That is CO.",
+   "That is organophosphates.",
+   "Not their target."
+  ],
+  "'Takaout Roumia' refers to:": [
+   "Not this.",
+   "Not this.",
+   "Takaout Beldia is the natural plant.",
+   "Paraphenylenediamine, a hair-dye poison."
+  ],
+  "Which is a feature of PPD ingestion?": [
+   "Face and throat swelling, muscle breakdown, kidney failure.",
+   "That is paraquat.",
+   "Not typical.",
+   "Not typical."
+  ],
+  "The basis of antidote treatment is:": [
+   "That worsens.",
+   "Antidotes oppose the poison.",
+   "Not a treatment basis.",
+   "Not the basis."
+  ],
+  "Which is a cumulative toxicant?": [
+   "Lead builds up in bone over years.",
+   "Cleared.",
+   "Cleared fast.",
+   "Cleared."
+  ]
+ },
+ "toxico-kinetics": {
+  "What is the main mechanism by which xenobiotics cross membranes?": [
+   "Rare.",
+   "For a few drugs.",
+   "Minor.",
+   "Passive diffusion, driven by the gradient."
+  ],
+  "According to Fick's law, diffusion is faster when:": [
+   "Bigger area, steeper gradient, thinner membrane.",
+   "The opposite.",
+   "Ionised molecules cross poorly.",
+   "A steep gradient speeds it."
+  ],
+  "Which transport requires ATP and works against a gradient?": [
+   "Needs no energy.",
+   "Needs no energy.",
+   "Needs no energy.",
+   "Active transport uses ATP."
+  ],
+  "P-glycoprotein is:": [
+   "An efflux pump that keeps toxicants out of the brain.",
+   "Not an enzyme.",
+   "It pumps out.",
+   "It sits in membranes."
+  ],
+  "A weak acid in the stomach (low pH) is:": [
+   "It survives.",
+   "Acid keeps it un-ionised, so it crosses.",
+   "pH matters.",
+   "The opposite."
+  ],
+  "Paraquat shows tropism for:": [
+   "Lung cells take it up actively.",
+   "Not its target.",
+   "Involved, but lungs are the target.",
+   "Not its target."
+  ],
+  "A high volume of distribution means:": [
+   "Then Vd is small.",
+   "Not necessarily.",
+   "Binding keeps it in plasma.",
+   "Most of it sits in tissues, not blood."
+  ],
+  "Isoniazid is metabolised mainly by:": [
+   "Not the main route.",
+   "Not the main route.",
+   "NAT2 acetylation, fast or slow by genetics.",
+   "Not the main route."
+  ],
+  "Alkalinising the urine increases excretion of:": [
+   "Not affected.",
+   "They ionise and cannot be reabsorbed.",
+   "Not filtered.",
+   "Acidifying helps those."
+  ],
+  "Half-life equals:": [
+   "Not the formula.",
+   "0.693 × Vd / CL.",
+   "Upside down.",
+   "That is clearance."
+  ],
+  "Steady state is reached after about:": [
+   "Too few.",
+   "Too few.",
+   "More than needed.",
+   "4 to 5 half-lives."
+  ],
+  "Bioavailability is calculated as:": [
+   "Not the formula.",
+   "Oral AUC over IV AUC.",
+   "Not the formula.",
+   "Upside down."
+  ],
+  "What is the net effect of plasma protein binding?": [
+   "It has an effect.",
+   "Not the effect.",
+   "Bound drug is inactive but released slowly.",
+   "The opposite."
+  ],
+  "Ion trapping makes which compounds accumulate in cells?": [
+   "Not trapped.",
+   "Trapped in alkaline fluid.",
+   "Weak bases are trapped in the acidic cell interior.",
+   "Too big."
+  ],
+  "Which phase I product of paracetamol is hepatotoxic?": [
+   "Safe route.",
+   "Different drug.",
+   "NAPQI, normally neutralised by glutathione.",
+   "Safe route."
+  ],
+  "Which is an enzyme inducer?": [
+   "Inhibitor.",
+   "Inhibitor.",
+   "Inhibitor.",
+   "Rifampicin is a strong inducer."
+  ],
+  "How fast does hair grow, allowing it to date exposures?": [
+   "About 1 cm a month.",
+   "Far too fast.",
+   "Too slow.",
+   "Far too slow."
+  ],
+  "Which substance follows zero-order kinetics?": [
+   "Ethanol saturates its enzyme.",
+   "First order.",
+   "First order at normal doses.",
+   "First order."
+  ],
+  "Which post-mortem sample best reflects ante-mortem blood levels?": [
+   "Concentrates some drugs.",
+   "Not blood.",
+   "Femoral blood, away from organs that leak.",
+   "Redistribution raises levels there."
+  ],
+  "Why can post-mortem ethanol be falsely positive?": [
+   "Not the cause.",
+   "Would lower it.",
+   "Not the cause.",
+   "Bacteria make alcohol after death."
+  ]
+ },
+ "toxico-systemic": {
+  "In methaemoglobinaemia, haem iron is:": [
+   "Iron is present.",
+   "Oxidised to Fe³⁺, which cannot carry oxygen.",
+   "That is normal haemoglobin.",
+   "That is carboxyhaemoglobin."
+  ],
+  "Which is a classic sign of methaemoglobinaemia?": [
+   "That is CO.",
+   "Not typical.",
+   "Not typical.",
+   "Dark brown blood and cyanosis that oxygen does not fix."
+  ],
+  "Which drug can cause methaemoglobinaemia?": [
+   "Not a cause.",
+   "Causes lactic acidosis.",
+   "Causes liver damage.",
+   "Benzocaine and other local anaesthetics."
+  ],
+  "The first-line antidote for methaemoglobinaemia is:": [
+   "It reduces Fe³⁺ back to Fe²⁺.",
+   "For opioids.",
+   "For organophosphates.",
+   "For warfarin."
+  ],
+  "Methylene blue is contraindicated in:": [
+   "It can cause haemolysis without G6PD.",
+   "Not a contraindication.",
+   "Not a contraindication.",
+   "Used when needed."
+  ],
+  "In CO poisoning, pulse oximetry is:": [
+   "It reads high.",
+   "It cannot tell COHb from oxyhaemoglobin.",
+   "It is misleading.",
+   "It reads near normal despite severe poisoning."
+  ],
+  "What is the COHb half-life on 100% oxygen?": [
+   "That is on room air.",
+   "60 to 90 minutes on 100% oxygen.",
+   "Far too long.",
+   "Too short."
+  ],
+  "Hyperbaric oxygen is indicated in a pregnant woman when COHb exceeds:": [
+   "Too high a threshold.",
+   "That is the usual adult threshold.",
+   "Too low.",
+   "Above 15%: the fetus is more vulnerable."
+  ],
+  "Which solvent is metabolised to CO?": [
+   "Not metabolised to CO.",
+   "Not metabolised to CO.",
+   "The liver turns it into carbon monoxide.",
+   "Causes marrow damage."
+  ],
+  "Basophilic stippling with microcytic anaemia suggests:": [
+   "Gives bite cells.",
+   "Lead poisoning.",
+   "No stippling.",
+   "Macrocytic."
+  ],
+  "Nitrous oxide abuse causes which anaemia?": [
+   "Not its effect.",
+   "Not its effect.",
+   "It inactivates B12.",
+   "Not its effect."
+  ],
+  "Bite cells and Heinz bodies point to:": [
+   "Not its picture.",
+   "Oxidative haemolysis in G6PD deficiency.",
+   "No Heinz bodies.",
+   "Basophilic stippling."
+  ],
+  "Which is a classic trigger of favism?": [
+   "Fava beans, in G6PD deficiency.",
+   "Not a trigger.",
+   "Not a trigger.",
+   "Not a trigger."
+  ],
+  "Which antipsychotic causes agranulocytosis?": [
+   "Not this risk.",
+   "Clozapine needs blood count monitoring.",
+   "Not this risk.",
+   "Not this risk."
+  ],
+  "Chloramphenicol is classically associated with:": [
+   "The opposite.",
+   "The opposite.",
+   "Aplastic anaemia, rare and unpredictable.",
+   "The opposite."
+  ],
+  "Aspirin causes platelet dysfunction by:": [
+   "Platelets survive.",
+   "That is clopidogrel.",
+   "That is DIC.",
+   "It blocks COX-1 for the platelet's life."
+  ],
+  "Warfarin and anticoagulant rodenticides act by:": [
+   "Vitamin K factors cannot be recycled.",
+   "Not their action.",
+   "That is dabigatran.",
+   "Not their action."
+  ],
+  "Which toxicant causes a high anion gap acidosis with visual disturbances?": [
+   "Formic acid attacks the optic nerve.",
+   "Normal anion gap.",
+   "Normal anion gap.",
+   "Normal anion gap."
+  ],
+  "Ethylene glycol poisoning features:": [
+   "That is methanol.",
+   "Oxalate crystals block the kidneys.",
+   "That is CO.",
+   "The gap is raised."
+  ],
+  "Which toxicant gives a normal anion gap acidosis?": [
+   "Toluene gives hippuric acid, which is excreted.",
+   "Raised gap.",
+   "Raised gap.",
+   "Raised gap."
+  ],
+  "Early salicylate poisoning typically causes:": [
+   "Breathing speeds up.",
+   "Gases are abnormal.",
+   "Not the early picture.",
+   "It stimulates breathing, blowing off CO₂."
+  ],
+  "Which CK level suggests rhabdomyolysis?": [
+   "CK rises.",
+   "Not enough.",
+   "Above 5 times normal.",
+   "It rises."
+  ],
+  "The key treatment of toxic rhabdomyolysis is:": [
+   "Fluids come first.",
+   "Fluids are needed.",
+   "Not the treatment.",
+   "Plenty of fluids to protect the kidneys."
+  ],
+  "Statins can cause:": [
+   "Not their effect.",
+   "Not their effect.",
+   "Muscle breakdown, worse with interacting drugs.",
+   "Not their effect."
   ]
  }
 };

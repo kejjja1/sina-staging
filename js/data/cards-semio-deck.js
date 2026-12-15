@@ -10,15 +10,15 @@
    "extra": [
     [
      "Acute < 3 wk",
-     "because most <b>viral infections resolve</b> within 3 weeks"
+     "Most <b>viral infections resolve</b> within 3 weeks"
     ],
     [
      "Subacute 3–8 wk",
-     "because this is the <b>post-infectious</b> grey zone"
+     "This is the <b>post-infectious</b> grey zone"
     ],
     [
      "Chronic > 8 wk",
-     "because a cough this long has a <b>persistent cause</b> (asthma, GERD, ENT, COPD, drugs, cancer)"
+     "A cough this long has a <b>persistent cause</b> (asthma, GERD, ENT, COPD, drugs, cancer)"
     ]
    ]
   },
@@ -30,15 +30,15 @@
    "extra": [
     [
      "Acute < 3 wk",
-     "because most <b>viral infections resolve</b> within 3 weeks"
+     "Most <b>viral infections resolve</b> within 3 weeks"
     ],
     [
      "Subacute 3–8 wk",
-     "because this is the <b>post-infectious</b> grey zone"
+     "This is the <b>post-infectious</b> grey zone"
     ],
     [
      "Chronic > 8 wk",
-     "because a cough this long has a <b>persistent cause</b> (asthma, GERD, ENT, COPD, drugs, cancer)"
+     "A cough this long has a <b>persistent cause</b> (asthma, GERD, ENT, COPD, drugs, cancer)"
     ]
    ]
   },
@@ -50,15 +50,15 @@
    "extra": [
     [
      "Acute < 3 wk",
-     "because most <b>viral infections resolve</b> within 3 weeks"
+     "Most <b>viral infections resolve</b> within 3 weeks"
     ],
     [
      "Subacute 3–8 wk",
-     "because this is the <b>post-infectious</b> grey zone"
+     "This is the <b>post-infectious</b> grey zone"
     ],
     [
      "Chronic > 8 wk",
-     "because a cough this long has a <b>persistent cause</b> (asthma, GERD, ENT, COPD, drugs, cancer)"
+     "A cough this long has a <b>persistent cause</b> (asthma, GERD, ENT, COPD, drugs, cancer)"
     ]
    ]
   },
@@ -70,11 +70,11 @@
    "extra": [
     [
      "Respected (productive)",
-     "because it <b>clears secretions</b>; suppressing it traps mucus and infection"
+     "<b>Clears secretions</b>; suppressing it traps mucus and infection"
     ],
     [
      "Fought (dry)",
-     "because it <b>clears nothing</b> and only exhausts the patient"
+     "<b>Clears nothing</b> and only exhausts the patient"
     ]
    ]
   },
@@ -103,15 +103,15 @@
    "extra": [
     [
      "Mechanical",
-     "because particles and mucus <b>physically touch</b> the receptors"
+     "Particles and mucus <b>physically touch</b> the receptors"
     ],
     [
      "Chemical",
-     "because <b>refluxed acid</b> irritates the larynx/airways"
+     "<b>Refluxed acid</b> irritates the larynx/airways"
     ],
     [
      "Thermal",
-     "because <b>cold air</b> irritates airways and triggers bronchospasm"
+     "<b>Cold air</b> irritates airways and triggers bronchospasm"
     ]
    ]
   },
@@ -123,11 +123,11 @@
    "extra": [
     [
      "GERD",
-     "because <b>lying flat lets acid reflux</b> up to the larynx/airways"
+     "<b>Lying flat lets acid reflux</b> up to the larynx/airways"
     ],
     [
      "Asthma",
-     "because <b>airway tone and inflammation peak at night</b> (circadian ↓ cortisol)"
+     "<b>Airway tone and inflammation peak at night</b> (circadian ↓ cortisol)"
     ]
    ]
   },
@@ -139,11 +139,11 @@
    "extra": [
     [
      "Bronchiectasis",
-     "because <b>secretions pool overnight</b> in dilated bronchi and are mobilised on waking"
+     "<b>Secretions pool overnight</b> in dilated bronchi and are mobilised on waking"
     ],
     [
      "Chronic bronchitis",
-     "because <b>hypersecreted mucus accumulates overnight</b> and is cleared in the morning"
+     "<b>Hypersecreted mucus accumulates overnight</b> and is cleared in the morning"
     ]
    ]
   },
@@ -155,11 +155,11 @@
    "extra": [
     [
      "GERD",
-     "because <b>acid refluxes more easily</b> lying flat"
+     "<b>Acid refluxes more easily</b> lying flat"
     ],
     [
      "Left HF",
-     "because lying down <b>↑ venous return</b> → ↑ pulmonary capillary pressure → interstitial oedema"
+     "Lying down <b>↑ venous return</b> → ↑ pulmonary capillary pressure → interstitial oedema"
     ]
    ]
   },
@@ -171,11 +171,11 @@
    "extra": [
     [
      "Asthma",
-     "because hyperventilating <b>cold, dry air triggers bronchospasm</b>"
+     "Hyperventilating <b>cold, dry air triggers bronchospasm</b>"
     ],
     [
      "Left HF",
-     "because exercise <b>↑ demand → ↑ LA and pulmonary pressure</b> → congestion"
+     "Exercise <b>↑ demand → ↑ LA and pulmonary pressure</b> → congestion"
     ]
    ]
   },
@@ -201,11 +201,11 @@
    "extra": [
     [
      "Permanent",
-     "because the cause is <b>constant</b> (tumour, chronic infection, fibrosis)"
+     "The cause is <b>constant</b> (tumour, chronic infection, fibrosis)"
     ],
     [
      "Intermittent",
-     "because the cause <b>comes and goes with triggers</b> (allergen, reflux episodes, hyperreactivity)"
+     "The cause <b>comes and goes with triggers</b> (allergen, reflux episodes, hyperreactivity)"
     ]
    ]
   },
@@ -217,19 +217,19 @@
    "extra": [
     [
      "Syncope",
-     "because high intrathoracic pressure <b>↓ venous return</b>"
+     "High intrathoracic pressure <b>↓ venous return</b>"
     ],
     [
      "Bulla rupture / pneumothorax, aneurysm rupture",
-     "because of <b>pressure spikes</b> on weak walls"
+     "<b>Pressure spikes</b> on weak walls"
     ],
     [
      "Rib fracture",
-     "because of <b>repeated violent muscle contraction</b>"
+     "<b>Repeated violent muscle contraction</b>"
     ],
     [
      "Incontinence, hernias",
-     "because of <b>↑ abdominal pressure</b>"
+     "<b>↑ abdominal pressure</b>"
     ]
    ]
   },
@@ -248,31 +248,31 @@
    "extra": [
     [
      "Bronchial cancer",
-     "because of <b>endobronchial irritation</b>"
+     "<b>Endobronchial irritation</b>"
     ],
     [
      "ILD",
-     "because the <b>stiff lung stimulates receptors</b> without mucus"
+     "The <b>stiff lung stimulates receptors</b> without mucus"
     ],
     [
      "Asthma",
-     "because of <b>airway hyperreactivity</b> (cough-variant)"
+     "<b>Airway hyperreactivity</b> (cough-variant)"
     ],
     [
      "Rhinitis/sinusitis",
-     "because of <b>post-nasal drip</b>"
+     "<b>Post-nasal drip</b>"
     ],
     [
      "GERD",
-     "because of <b>acid irritating the larynx</b>"
+     "<b>Acid irritating the larynx</b>"
     ],
     [
      "ACE inhibitors",
-     "because of <b>bradykinin accumulation</b>"
+     "<b>Bradykinin accumulation</b>"
     ],
     [
      "Psychogenic",
-     "after <b>organic causes are excluded</b>"
+     "After <b>organic causes are excluded</b>"
     ]
    ]
   },
@@ -298,19 +298,19 @@
    "extra": [
     [
      "Infectious",
-     "because <b>infections are the commonest</b> short-lived cause"
+     "<b>Infections are the commonest</b> short-lived cause"
     ],
     [
      "Allergic",
-     "because an <b>asthma exacerbation</b> starts suddenly"
+     "An <b>asthma exacerbation</b> starts suddenly"
     ],
     [
      "Pleural",
-     "because pneumothorax/pleurisy <b>irritate pleural receptors</b>"
+     "Pneumothorax/pleurisy <b>irritate pleural receptors</b>"
     ],
     [
      "Cardiac",
-     "because left HF and PE cause <b>sudden congestion/pleural irritation</b>"
+     "Left HF and PE cause <b>sudden congestion/pleural irritation</b>"
     ]
    ]
   },
@@ -343,19 +343,19 @@
    "extra": [
     [
      "Smoking",
-     "because it <b>paralyses and destroys cilia</b>"
+     "<b>Paralyses and destroys cilia</b>"
     ],
     [
      "Bronchiectasis, chronic bronchitis",
-     "because they <b>destroy the escalator</b>"
+     "<b>Destroy the escalator</b>"
     ],
     [
      "Cystic fibrosis",
-     "because the CFTR defect makes <b>thick mucus</b>"
+     "The CFTR defect makes <b>thick mucus</b>"
     ],
     [
      "PCD / Kartagener",
-     "because the <b>cilia are immotile</b>"
+     "The <b>cilia are immotile</b>"
     ]
    ],
    "img": [
@@ -405,15 +405,15 @@
    "extra": [
     [
      "Clear fluid → hydatid cyst",
-     "because <b>cyst fluid is clear</b> ('rock water')"
+     "<b>Cyst fluid is clear</b> ('rock water')"
     ],
     [
      "Pus + bile → liver abscess",
-     "because it <b>fistulised through the diaphragm</b> into a bronchus"
+     "<b>Fistulised through the diaphragm</b> into a bronchus"
     ],
     [
      "Chocolate pus → amoebic abscess",
-     "because amoebic liver pus is <b>'anchovy-sauce'</b> brown"
+     "Amoebic liver pus is <b>'anchovy-sauce'</b> brown"
     ]
    ],
    "img": [
@@ -428,15 +428,15 @@
    "extra": [
     [
      "Clear fluid → hydatid cyst",
-     "because <b>cyst fluid is clear</b> ('rock water')"
+     "<b>Cyst fluid is clear</b> ('rock water')"
     ],
     [
      "Pus + bile → liver abscess",
-     "because it <b>fistulised through the diaphragm</b> into a bronchus"
+     "<b>Fistulised through the diaphragm</b> into a bronchus"
     ],
     [
      "Chocolate pus → amoebic abscess",
-     "because amoebic liver pus is <b>'anchovy-sauce'</b> brown"
+     "Amoebic liver pus is <b>'anchovy-sauce'</b> brown"
     ]
    ],
    "img": [
@@ -451,15 +451,15 @@
    "extra": [
     [
      "Clear fluid → hydatid cyst",
-     "because <b>cyst fluid is clear</b> ('rock water')"
+     "<b>Cyst fluid is clear</b> ('rock water')"
     ],
     [
      "Pus + bile → liver abscess",
-     "because it <b>fistulised through the diaphragm</b> into a bronchus"
+     "<b>Fistulised through the diaphragm</b> into a bronchus"
     ],
     [
      "Chocolate pus → amoebic abscess",
-     "because amoebic liver pus is <b>'anchovy-sauce'</b> brown"
+     "Amoebic liver pus is <b>'anchovy-sauce'</b> brown"
     ]
    ],
    "img": [
@@ -474,11 +474,11 @@
    "extra": [
     [
      "Massive > 100 ml",
-     "because a large collection <b>empties at once</b> (asphyxia risk)"
+     "A large collection <b>empties at once</b> (asphyxia risk)"
     ],
     [
      "Nummular",
-     "because the collection <b>drains in small repeated discharges</b>"
+     "The collection <b>drains in small repeated discharges</b>"
     ]
    ]
   },
@@ -490,11 +490,11 @@
    "extra": [
     [
      "Massive > 100 ml",
-     "because a large collection <b>empties at once</b> (asphyxia risk)"
+     "A large collection <b>empties at once</b> (asphyxia risk)"
     ],
     [
      "Nummular",
-     "because the collection <b>drains in small repeated discharges</b>"
+     "The collection <b>drains in small repeated discharges</b>"
     ]
    ]
   },
@@ -513,11 +513,11 @@
    "extra": [
     [
      "Haemoptysis: bright red, frothy",
-     "because it is <b>bronchial arterial blood mixed with air</b>"
+     "<b>Bronchial arterial blood mixed with air</b>"
     ],
     [
      "Haematemesis: dark, with food",
-     "because it is <b>altered by gastric acid</b> and brought up by vomiting"
+     "<b>Altered by gastric acid</b> and brought up by vomiting"
     ]
    ],
    "img": [
@@ -539,15 +539,15 @@
    "extra": [
     [
      "Low < 50 ml",
-     "a <b>trickle/streaks</b>"
+     "A <b>trickle/streaks</b>"
     ],
     [
      "Medium 300–500 ml",
-     "enough blood to threaten the airway; cut-offs for \"massive\" vary between sources"
+     "Enough blood to threaten the airway; cut-offs for \"massive\" vary between sources"
     ],
     [
      "High > 500 ml",
-     "at once or in 24 h — the danger is <b>asphyxia from airway flooding</b>"
+     "At once or in 24 h — the danger is <b>asphyxia from airway flooding</b>"
     ]
    ]
   },
@@ -559,15 +559,15 @@
    "extra": [
     [
      "Low < 50 ml",
-     "a <b>trickle/streaks</b>"
+     "A <b>trickle/streaks</b>"
     ],
     [
      "Medium 300–500 ml",
-     "enough blood to threaten the airway; cut-offs for \"massive\" vary between sources"
+     "Enough blood to threaten the airway; cut-offs for \"massive\" vary between sources"
     ],
     [
      "High > 500 ml",
-     "at once or in 24 h — the danger is <b>asphyxia from airway flooding</b>"
+     "At once or in 24 h — the danger is <b>asphyxia from airway flooding</b>"
     ]
    ]
   },
@@ -579,15 +579,15 @@
    "extra": [
     [
      "Low < 50 ml",
-     "a <b>trickle/streaks</b>"
+     "A <b>trickle/streaks</b>"
     ],
     [
      "Medium 300–500 ml",
-     "enough blood to threaten the airway; cut-offs for \"massive\" vary between sources"
+     "Enough blood to threaten the airway; cut-offs for \"massive\" vary between sources"
     ],
     [
      "High > 500 ml",
-     "at once or in 24 h — the danger is <b>asphyxia from airway flooding</b>"
+     "At once or in 24 h — the danger is <b>asphyxia from airway flooding</b>"
     ]
    ]
   },
@@ -620,23 +620,23 @@
    "extra": [
     [
      "Bronchial cancer",
-     "because the <b>tumour invades vessels</b>"
+     "The <b>tumour invades vessels</b>"
     ],
     [
      "TB",
-     "because cavities <b>erode vessels</b> (Rasmussen aneurysm)"
+     "Cavities <b>erode vessels</b> (Rasmussen aneurysm)"
     ],
     [
      "Bronchiectasis",
-     "because of <b>hypertrophied bronchial arteries</b>"
+     "<b>Hypertrophied bronchial arteries</b>"
     ],
     [
      "Hydatid cyst rupture, pneumonia",
-     "because of <b>wall necrosis</b>"
+     "<b>Wall necrosis</b>"
     ],
     [
      "Foreign body",
-     "because of <b>mucosal erosion</b>"
+     "<b>Mucosal erosion</b>"
     ]
    ]
   },
@@ -648,11 +648,11 @@
    "extra": [
     [
      "Insensitive: lung, bronchi",
-     "because they <b>lack somatic pain fibres</b> (big tumours can be painless)"
+     "<b>Lack somatic pain fibres</b> (big tumours can be painless)"
     ],
     [
      "Sensitive: parietal pleura, mediastinum, chest wall",
-     "because they are <b>richly innervated</b>"
+     "<b>Richly innervated</b>"
     ]
    ]
   },
@@ -664,11 +664,11 @@
    "extra": [
     [
      "Intercostal nerves",
-     "because they carry <b>chest wall and costal pleura</b> pain (well localised)"
+     "Carry <b>chest wall and costal pleura</b> pain (well localised)"
     ],
     [
      "Phrenic nerve (C3–C5)",
-     "because it carries <b>central diaphragm/mediastinal pleura</b> pain → referred to the shoulder"
+     "Carries <b>central diaphragm/mediastinal pleura</b> pain → referred to the shoulder"
     ]
    ]
   },
@@ -687,15 +687,15 @@
    "extra": [
     [
      "Retrosternal, pleuritic",
-     "because the <b>inflamed pericardium rubs</b> with movement"
+     "The <b>inflamed pericardium rubs</b> with movement"
     ],
     [
      "Better sitting forward",
-     "because the heart <b>moves away from the inflamed posterior pericardium</b>"
+     "The heart <b>moves away from the inflamed posterior pericardium</b>"
     ],
     [
      "Faint heart sounds",
-     "because the <b>effusion muffles</b> them"
+     "The <b>effusion muffles</b> them"
     ]
    ]
   },
@@ -707,11 +707,11 @@
    "extra": [
     [
      "Median, radiates to back",
-     "because the <b>tear runs along the aorta</b>"
+     "The <b>tear runs along the aorta</b>"
     ],
     [
      "Elderly hypertensive men",
-     "because <b>HTN + atheroma weaken the wall</b>"
+     "<b>HTN + atheroma weaken the wall</b>"
     ]
    ]
   },
@@ -730,11 +730,11 @@
    "extra": [
     [
      "Pleural pain, haemoptysis",
-     "because the <b>clot infarcts lung near the pleura</b>"
+     "The <b>clot infarcts lung near the pleura</b>"
     ],
     [
      "Bed rest, surgery",
-     "because they cause <b>DVT (Virchow's triad)</b>"
+     "Cause <b>DVT (Virchow's triad)</b>"
     ]
    ]
   },
@@ -760,15 +760,15 @@
    "extra": [
     [
      "Hypertrophic cardiomyopathy",
-     "because the <b>thick muscle outgrows its supply</b>"
+     "The <b>thick muscle outgrows its supply</b>"
     ],
     [
      "Tight aortic stenosis",
-     "because of <b>high LV pressure + low output</b>"
+     "<b>High LV pressure + low output</b>"
     ],
     [
      "Pulmonary arterial HTN",
-     "because of <b>RV ischaemia</b>"
+     "<b>RV ischaemia</b>"
     ]
    ]
   },
@@ -794,11 +794,11 @@
    "extra": [
     [
      "Inspiratory → high obstruction",
-     "because inspiration <b>collapses the extrathoracic airway</b> further"
+     "Inspiration <b>collapses the extrathoracic airway</b> further"
     ],
     [
      "Expiratory → low obstruction",
-     "because <b>intrathoracic airways narrow on expiration</b> (asthma)"
+     "<b>Intrathoracic airways narrow on expiration</b> (asthma)"
     ]
    ]
   },
@@ -810,11 +810,11 @@
    "extra": [
     [
      "Orthopnoea",
-     "because lying flat <b>↑ venous return</b> and congests the lungs in left HF"
+     "Lying flat <b>↑ venous return</b> and congests the lungs in left HF"
     ],
     [
      "Platypnoea",
-     "is the opposite — worse <b>upright</b> (e.g. shunts)"
+     "Is the opposite — worse <b>upright</b> (e.g. shunts)"
     ]
    ]
   },
@@ -833,15 +833,15 @@
    "extra": [
     [
      "GERD",
-     "because <b>reflux irritates the airways</b> after meals"
+     "<b>Reflux irritates the airways</b> after meals"
     ],
     [
      "Aspiration",
-     "because <b>food/acid enters the airways</b>"
+     "<b>Food/acid enters the airways</b>"
     ],
     [
      "Food allergy",
-     "because it causes <b>bronchospasm</b>"
+     "Causes <b>bronchospasm</b>"
     ]
    ]
   },
@@ -880,23 +880,23 @@
    "extra": [
     [
      "Laryngotracheal",
-     "because of <b>sudden upper-airway obstruction</b> (spasm, oedema, FB)"
+     "<b>Sudden upper-airway obstruction</b> (spasm, oedema, FB)"
     ],
     [
      "Bronchial",
-     "because of <b>acute bronchospasm</b> (asthma)"
+     "<b>Acute bronchospasm</b> (asthma)"
     ],
     [
      "Pulmonary",
-     "because of <b>sudden alveolar filling</b> (pneumonia, miliary)"
+     "<b>Sudden alveolar filling</b> (pneumonia, miliary)"
     ],
     [
      "Pleural",
-     "because <b>air/fluid compresses the lung</b>"
+     "<b>Air/fluid compresses the lung</b>"
     ],
     [
      "Cardiovascular",
-     "because of <b>acute congestion or perfusion loss</b> (APO, PE)"
+     "<b>Acute congestion or perfusion loss</b> (APO, PE)"
     ]
    ]
   },
@@ -916,15 +916,15 @@
    "extra": [
     [
      "COPD",
-     "because of <b>cumulative smoking</b>"
+     "<b>Cumulative smoking</b>"
     ],
     [
      "Idiopathic pulmonary fibrosis",
-     "because it is a <b>disease of older adults</b>"
+     "A <b>disease of older adults</b>"
     ],
     [
      "Lung cancer",
-     "because of <b>age + tobacco exposure</b>"
+     "<b>Age + tobacco exposure</b>"
     ]
    ],
    "pp": true
@@ -937,15 +937,15 @@
    "extra": [
     [
      "Asthma",
-     "because it is the <b>commonest chronic airway disease of children</b>"
+     "The <b>commonest chronic airway disease of children</b>"
     ],
     [
      "Cystic fibrosis",
-     "because it is <b>genetic and presents in childhood</b>"
+     "<b>Genetic and presents in childhood</b>"
     ],
     [
      "NOT COPD / smoking cancer",
-     "because children <b>don't have smoking-related disease</b>"
+     "Children <b>don't have smoking-related disease</b>"
     ]
    ],
    "pp": true
@@ -958,15 +958,15 @@
    "extra": [
     [
      "Asthma flare",
-     "because of <b>viral/allergen-triggered bronchospasm</b>"
+     "<b>Viral/allergen-triggered bronchospasm</b>"
     ],
     [
      "Acute bronchitis, post-viral",
-     "because <b>viral infections are frequent</b> in children"
+     "<b>Viral infections are frequent</b> in children"
     ],
     [
      "NOT IPF/COPD",
-     "because they are <b>adult diseases</b>"
+     "<b>Adult diseases</b>"
     ]
    ],
    "pp": true
@@ -979,11 +979,11 @@
    "extra": [
     [
      "URTI, acute bronchitis",
-     "because <b>infection is the commonest</b> acute cause"
+     "<b>Infection is the commonest</b> acute cause"
     ],
     [
      "Post-viral cough",
-     "because of <b>airway hyperreactivity after a cold</b>"
+     "<b>Airway hyperreactivity after a cold</b>"
     ]
    ],
    "pp": true
@@ -996,23 +996,23 @@
    "extra": [
     [
      "Sinusitis/rhinitis",
-     "because of <b>post-nasal drip</b>"
+     "<b>Post-nasal drip</b>"
     ],
     [
      "Cough-variant asthma",
-     "because of <b>hyperreactive airways</b>"
+     "<b>Hyperreactive airways</b>"
     ],
     [
      "COPD",
-     "because of <b>smoking-related mucus</b>"
+     "<b>Smoking-related mucus</b>"
     ],
     [
      "GERD",
-     "because of <b>acid reaching the larynx</b>"
+     "<b>Acid reaching the larynx</b>"
     ],
     [
      "ACE inhibitors",
-     "because of <b>bradykinin accumulation</b>"
+     "<b>Bradykinin accumulation</b>"
     ]
    ],
    "pp": true
@@ -1025,19 +1025,19 @@
    "extra": [
     [
      "ACE inhibitors",
-     "because of <b>bradykinin</b>"
+     "<b>Bradykinin</b>"
     ],
     [
      "GERD",
-     "because of <b>acid reflux</b>"
+     "<b>Acid reflux</b>"
     ],
     [
      "Heart failure",
-     "because of <b>pulmonary congestion</b>"
+     "<b>Pulmonary congestion</b>"
     ],
     [
      "Allergic rhinitis",
-     "because of <b>post-nasal drip</b>"
+     "<b>Post-nasal drip</b>"
     ]
    ],
    "pp": true
@@ -1050,15 +1050,15 @@
    "extra": [
     [
      "Cyanosis",
-     "because it means <b>desaturation</b>"
+     "Means <b>desaturation</b>"
     ],
     [
      "Impaired consciousness",
-     "because <b>hypoxia/hypercapnia affect the brain</b>"
+     "<b>Hypoxia/hypercapnia affect the brain</b>"
     ],
     [
      "Intercostal retractions, tripod",
-     "because they mean <b>maximal respiratory effort</b>"
+     "Mean <b>maximal respiratory effort</b>"
     ]
    ],
    "pp": true
@@ -1071,19 +1071,19 @@
    "extra": [
     [
      "Asthma",
-     "because of <b>bronchospasm</b>"
+     "<b>Bronchospasm</b>"
     ],
     [
      "COPD",
-     "because of <b>airflow obstruction</b>"
+     "<b>Airflow obstruction</b>"
     ],
     [
      "Pulmonary fibrosis",
-     "because of <b>stiff lungs</b>"
+     "<b>Stiff lungs</b>"
     ],
     [
      "Pulmonary oedema",
-     "because of <b>fluid-filled alveoli</b>"
+     "<b>Fluid-filled alveoli</b>"
     ]
    ],
    "pp": true
@@ -1096,15 +1096,15 @@
    "extra": [
     [
      "Fever",
-     "because of <b>↑ metabolism</b>"
+     "<b>↑ metabolism</b>"
     ],
     [
      "Pain, panic attack",
-     "because they <b>drive ventilation</b>"
+     "<b>Drive ventilation</b>"
     ],
     [
      "Hypoxia, hypercapnia",
-     "because they <b>stimulate chemoreceptors</b>"
+     "<b>Stimulate chemoreceptors</b>"
     ]
    ],
    "pp": true
@@ -1133,11 +1133,11 @@
    "extra": [
     [
      "Infants faster",
-     "because of <b>higher metabolic rate and small tidal volumes</b>"
+     "<b>Higher metabolic rate and small tidal volumes</b>"
     ],
     [
      "Polypnoea / bradypnoea",
-     "defined by the <b>adult limits</b> (> 20, < 12)"
+     "Defined by the <b>adult limits</b> (> 20, < 12)"
     ]
    ]
   },
@@ -1149,11 +1149,11 @@
    "extra": [
     [
      "Infants faster",
-     "because of <b>higher metabolic rate and small tidal volumes</b>"
+     "<b>Higher metabolic rate and small tidal volumes</b>"
     ],
     [
      "Polypnoea / bradypnoea",
-     "defined by the <b>adult limits</b> (> 20, < 12)"
+     "Defined by the <b>adult limits</b> (> 20, < 12)"
     ]
    ]
   },
@@ -1165,11 +1165,11 @@
    "extra": [
     [
      "Infants faster",
-     "because of <b>higher metabolic rate and small tidal volumes</b>"
+     "<b>Higher metabolic rate and small tidal volumes</b>"
     ],
     [
      "Polypnoea / bradypnoea",
-     "defined by the <b>adult limits</b> (> 20, < 12)"
+     "Defined by the <b>adult limits</b> (> 20, < 12)"
     ]
    ]
   },
@@ -1181,11 +1181,11 @@
    "extra": [
     [
      "Infants faster",
-     "because of <b>higher metabolic rate and small tidal volumes</b>"
+     "<b>Higher metabolic rate and small tidal volumes</b>"
     ],
     [
      "Polypnoea / bradypnoea",
-     "defined by the <b>adult limits</b> (> 20, < 12)"
+     "Defined by the <b>adult limits</b> (> 20, < 12)"
     ]
    ]
   },
@@ -1207,11 +1207,11 @@
    "extra": [
     [
      "Distension (pleurisy)",
-     "because <b>fluid adds volume</b> to one side"
+     "<b>Fluid adds volume</b> to one side"
     ],
     [
      "Retraction (pachypleuritis)",
-     "because <b>pleural fibrosis shrinks</b> and pulls the wall in"
+     "<b>Pleural fibrosis shrinks</b> and pulls the wall in"
     ]
    ]
   },
@@ -1243,19 +1243,19 @@
    "extra": [
     [
      "Accessory muscles",
-     "because they <b>add inspiratory force</b>"
+     "<b>Add inspiratory force</b>"
     ],
     [
      "Retractions",
-     "because of <b>strong negative intrathoracic pressure</b>"
+     "<b>Strong negative intrathoracic pressure</b>"
     ],
     [
      "Grunting, pursed lips",
-     "because they <b>create PEEP</b> to keep airways open"
+     "<b>Create PEEP</b> to keep airways open"
     ],
     [
      "Paradoxical breathing",
-     "because the <b>diaphragm is fatiguing</b>"
+     "The <b>diaphragm is fatiguing</b>"
     ]
    ],
    "img": [
@@ -1310,19 +1310,19 @@
    "extra": [
     [
      "Miosis",
-     "because the <b>pupil dilator loses sympathetic input</b>"
+     "The <b>pupil dilator loses sympathetic input</b>"
     ],
     [
      "Ptosis",
-     "because <b>Müller's muscle is denervated</b>"
+     "<b>Müller's muscle is denervated</b>"
     ],
     [
      "Anhidrosis",
-     "because <b>sweat glands lose sympathetic supply</b>"
+     "<b>Sweat glands lose sympathetic supply</b>"
     ],
     [
      "In chest disease",
-     "think <b>apical tumour (Pancoast)</b>"
+     "Think <b>apical tumour (Pancoast)</b>"
     ]
    ],
    "img": [
@@ -1354,15 +1354,15 @@
    "extra": [
     [
      "Pleurisy, pneumothorax",
-     "because <b>fluid/air separates lung from wall</b>"
+     "<b>Fluid/air separates lung from wall</b>"
     ],
     [
      "Atelectasis",
-     "because the <b>blocked bronchus stops transmission</b>"
+     "The <b>blocked bronchus stops transmission</b>"
     ],
     [
      "Emphysema bulla",
-     "because <b>air conducts poorly</b>"
+     "<b>Air conducts poorly</b>"
     ]
    ]
   },
@@ -1374,11 +1374,11 @@
    "extra": [
     [
      "Dullness",
-     "because <b>fluid and solid absorb sound</b> (effusion, consolidation)"
+     "<b>Fluid and solid absorb sound</b> (effusion, consolidation)"
     ],
     [
      "Hyperresonance",
-     "because <b>excess air resonates</b> (pneumothorax, emphysema)"
+     "<b>Excess air resonates</b> (pneumothorax, emphysema)"
     ]
    ]
   },
@@ -1390,11 +1390,11 @@
    "extra": [
     [
      "Dull: liver, heart",
-     "because they are <b>solid</b>"
+     "<b>Solid</b>"
     ],
     [
      "Resonant: gastric bubble, colon",
-     "because they are <b>gas-filled</b>"
+     "<b>Gas-filled</b>"
     ]
    ]
   },
@@ -1413,15 +1413,15 @@
    "extra": [
     [
      "Bronchial (over sternum)",
-     "because you hear the <b>large airway directly</b>"
+     "You hear the <b>large airway directly</b>"
     ],
     [
      "Tracheal (over neck)",
-     "because it is the <b>loudest, most turbulent</b> airway"
+     "The <b>loudest, most turbulent</b> airway"
     ],
     [
      "Heard over the periphery",
-     "means <b>consolidation is conducting it</b>"
+     "Means <b>consolidation is conducting it</b>"
     ]
    ]
   },
@@ -1433,11 +1433,11 @@
    "extra": [
     [
      "Upper airway obstruction, severe asthma",
-     "because <b>little air is moving</b> (silent chest)"
+     "<b>Little air is moving</b> (silent chest)"
     ],
     [
      "Advanced emphysema/COPD",
-     "because there is <b>little lung to make sound</b>"
+     "There is <b>little lung to make sound</b>"
     ]
    ]
   },
@@ -1449,11 +1449,11 @@
    "extra": [
     [
      "Coarse",
-     "because of <b>fluid bubbling in larger airways</b>"
+     "<b>Fluid bubbling in larger airways</b>"
     ],
     [
      "Fine (velcro)",
-     "because <b>small airways/alveoli snap open</b> at end-inspiration"
+     "<b>Small airways/alveoli snap open</b> at end-inspiration"
     ]
    ]
   },
@@ -1479,11 +1479,11 @@
    "extra": [
     [
      "Wheeze",
-     "because <b>small airways are narrowed</b> (high-pitched)"
+     "<b>Small airways are narrowed</b> (high-pitched)"
     ],
     [
      "Rhonchi",
-     "because <b>larger airways are narrowed</b>, often by secretions (low-pitched, may clear on coughing)"
+     "<b>Larger airways are narrowed</b>, often by secretions (low-pitched, may clear on coughing)"
     ]
    ]
   },
@@ -1495,15 +1495,15 @@
    "extra": [
     [
      "Dull",
-     "because the lung is <b>solid</b>"
+     "The lung is <b>solid</b>"
     ],
     [
      "Bronchial breathing, ↑ resonance",
-     "because <b>solid tissue conducts sound</b> with bronchi still open"
+     "<b>Solid tissue conducts sound</b> with bronchi still open"
     ],
     [
      "Coarse crackles",
-     "because of <b>alveolar exudate</b>"
+     "<b>Alveolar exudate</b>"
     ]
    ],
    "img": [
@@ -1518,15 +1518,15 @@
    "extra": [
     [
      "Dull",
-     "because <b>fluid is dense</b>"
+     "<b>Fluid is dense</b>"
     ],
     [
      "↓ sounds and resonance",
-     "because <b>fluid blocks transmission</b>"
+     "<b>Fluid blocks transmission</b>"
     ],
     [
      "Rub",
-     "at the <b>upper edge</b> where pleura still rubs"
+     "At the <b>upper edge</b> where pleura still rubs"
     ]
    ],
    "img": [
@@ -1541,11 +1541,11 @@
    "extra": [
     [
      "Hyperresonant",
-     "because of <b>pleural air</b>"
+     "<b>Pleural air</b>"
     ],
     [
      "↓ sounds and resonance",
-     "because <b>air blocks transmission</b>"
+     "<b>Air blocks transmission</b>"
     ]
    ],
    "img": [
@@ -1570,15 +1570,15 @@
    "extra": [
     [
      "Pericarditis",
-     "because pleurisy can be part of a <b>polyserositis</b> (TB, lupus)"
+     "Pleurisy can be part of a <b>polyserositis</b> (TB, lupus)"
     ],
     [
      "Ascites",
-     "because <b>liver/heart failure</b> may cause both effusions"
+     "<b>Liver/heart failure</b> may cause both effusions"
     ],
     [
      "Meningeal signs",
-     "because of <b>TB spread</b>"
+     "<b>TB spread</b>"
     ]
    ]
   }
@@ -1592,15 +1592,15 @@
    "extra": [
     [
      "↓ fremitus",
-     "because <b>fluid blocks vibration</b>"
+     "<b>Fluid blocks vibration</b>"
     ],
     [
      "Dullness",
-     "because <b>fluid is dense</b>"
+     "<b>Fluid is dense</b>"
     ],
     [
      "↓ breath sounds",
-     "because <b>fluid blocks sound</b>"
+     "<b>Fluid blocks sound</b>"
     ]
    ]
   },
@@ -1612,11 +1612,11 @@
    "extra": [
     [
      "Meniscus",
-     "because fluid <b>climbs the chest wall</b> by gravity/capillarity"
+     "Fluid <b>climbs the chest wall</b> by gravity/capillarity"
     ],
     [
      "Mediastinal shift away",
-     "because a <b>large volume pushes</b> the mediastinum"
+     "A <b>large volume pushes</b> the mediastinum"
     ]
    ],
    "img": [
@@ -1641,11 +1641,11 @@
    "extra": [
     [
      "Complete dullness",
-     "because you are <b>sure to hit fluid</b>"
+     "You are <b>sure to hit fluid</b>"
     ],
     [
      "Upper border of the lower rib",
-     "because the <b>intercostal bundle runs under each rib</b>"
+     "The <b>intercostal bundle runs under each rib</b>"
     ]
    ],
    "img": [
@@ -1660,15 +1660,15 @@
    "extra": [
     [
      "Confirm",
-     "that there <b>is fluid</b>"
+     "That there <b>is fluid</b>"
     ],
     [
      "Macroscopic appearance",
-     "<b>serous, pus, blood, milky</b> → orientates the cause"
+     "<b>Serous, pus, blood, milky</b> → orientates the cause"
     ],
     [
      "Samples",
-     "for <b>biochemistry, cytology, microbiology</b>"
+     "For <b>biochemistry, cytology, microbiology</b>"
     ]
    ],
    "img": [
@@ -1683,11 +1683,11 @@
    "extra": [
     [
      "Exudate (> 30 g/L)",
-     "because <b>inflammation makes the pleura leaky to protein</b> (infection, TB, cancer)"
+     "<b>Inflammation makes the pleura leaky to protein</b> (infection, TB, cancer)"
     ],
     [
      "Transudate (< 30 g/L)",
-     "because <b>pressure pushes fluid across an intact membrane</b> (HF, cirrhosis)"
+     "<b>Pressure pushes fluid across an intact membrane</b> (HF, cirrhosis)"
     ]
    ]
   },
@@ -1699,11 +1699,11 @@
    "extra": [
     [
      "Exudate (> 30 g/L)",
-     "because <b>inflammation makes the pleura leaky to protein</b> (infection, TB, cancer)"
+     "<b>Inflammation makes the pleura leaky to protein</b> (infection, TB, cancer)"
     ],
     [
      "Transudate (< 30 g/L)",
-     "because <b>pressure pushes fluid across an intact membrane</b> (HF, cirrhosis)"
+     "<b>Pressure pushes fluid across an intact membrane</b> (HF, cirrhosis)"
     ]
    ]
   },
@@ -1715,11 +1715,11 @@
    "extra": [
     [
      "Exudate (> 30 g/L)",
-     "because <b>inflammation makes the pleura leaky to protein</b> (infection, TB, cancer)"
+     "<b>Inflammation makes the pleura leaky to protein</b> (infection, TB, cancer)"
     ],
     [
      "Transudate (< 30 g/L)",
-     "because <b>pressure pushes fluid across an intact membrane</b> (HF, cirrhosis)"
+     "<b>Pressure pushes fluid across an intact membrane</b> (HF, cirrhosis)"
     ]
    ]
   },
@@ -1731,11 +1731,11 @@
    "extra": [
     [
      "Exudate (> 30 g/L)",
-     "because <b>inflammation makes the pleura leaky to protein</b> (infection, TB, cancer)"
+     "<b>Inflammation makes the pleura leaky to protein</b> (infection, TB, cancer)"
     ],
     [
      "Transudate (< 30 g/L)",
-     "because <b>pressure pushes fluid across an intact membrane</b> (HF, cirrhosis)"
+     "<b>Pressure pushes fluid across an intact membrane</b> (HF, cirrhosis)"
     ]
    ]
   },
@@ -1754,11 +1754,11 @@
    "extra": [
     [
      "Visceral breach",
-     "because the <b>lung surface tears</b> (ruptured bulla)"
+     "The <b>lung surface tears</b> (ruptured bulla)"
     ],
     [
      "Parietal breach",
-     "because of a <b>wound from outside</b>"
+     "A <b>wound from outside</b>"
     ]
    ]
   },
@@ -1770,11 +1770,11 @@
    "extra": [
     [
      "Primary",
-     "because it occurs in <b>apparently healthy lungs</b> (apical blebs)"
+     "Occurs in <b>apparently healthy lungs</b> (apical blebs)"
     ],
     [
      "Secondary",
-     "because it <b>complicates lung disease</b> → more dangerous"
+     "<b>Complicates lung disease</b> → more dangerous"
     ]
    ]
   },
@@ -1786,15 +1786,15 @@
    "extra": [
     [
      "Distended, ↓ expansion",
-     "because the <b>hemithorax is full of air</b>"
+     "The <b>hemithorax is full of air</b>"
     ],
     [
      "↓ fremitus, ↓ sounds",
-     "because <b>air blocks transmission</b>"
+     "<b>Air blocks transmission</b>"
     ],
     [
      "Hyperresonance",
-     "because of <b>excess air</b>"
+     "<b>Excess air</b>"
     ]
    ]
   },
@@ -1806,15 +1806,15 @@
    "extra": [
     [
      "No markings",
-     "because <b>no lung beyond the collapsed edge</b>"
+     "<b>No lung beyond the collapsed edge</b>"
     ],
     [
      "Pleural line",
-     "is the <b>visceral pleura at the lung edge</b>"
+     "Is the <b>visceral pleura at the lung edge</b>"
     ],
     [
      "Mediastinal shift away",
-     "because of <b>tension</b>"
+     "<b>Tension</b>"
     ]
    ],
    "img": [
@@ -1849,19 +1849,19 @@
    "extra": [
     [
      "↑ fremitus",
-     "because <b>solid lung conducts vibration</b>"
+     "<b>Solid lung conducts vibration</b>"
     ],
     [
      "Dullness",
-     "because the lung is <b>solid</b>"
+     "The lung is <b>solid</b>"
     ],
     [
      "Bronchial breathing",
-     "because <b>open bronchi conduct through solid lung</b>"
+     "<b>Open bronchi conduct through solid lung</b>"
     ],
     [
      "Crackles",
-     "because of <b>alveolar exudate</b>"
+     "<b>Alveolar exudate</b>"
     ]
    ]
   },
@@ -1873,15 +1873,15 @@
    "extra": [
     [
      "Dense, homogeneous",
-     "because <b>alveoli are filled</b>"
+     "<b>Alveoli are filled</b>"
     ],
     [
      "Systematised",
-     "because it <b>spreads along airways</b> (lobe/segment)"
+     "<b>Spreads along airways</b> (lobe/segment)"
     ],
     [
      "Air bronchogram",
-     "because <b>bronchi stay air-filled</b>"
+     "<b>Bronchi stay air-filled</b>"
     ]
    ],
    "img": [
@@ -1906,11 +1906,11 @@
    "extra": [
     [
      "Non-retracted",
-     "because alveoli fill but <b>volume is kept</b> (pneumonia, infarct)"
+     "Alveoli fill but <b>volume is kept</b> (pneumonia, infarct)"
     ],
     [
      "Retracted",
-     "because air beyond a <b>blocked bronchus is absorbed</b> → collapse (atelectasis)"
+     "Air beyond a <b>blocked bronchus is absorbed</b> → collapse (atelectasis)"
     ]
    ],
    "img": [
@@ -1935,11 +1935,11 @@
    "extra": [
     [
      "Barrel chest, hyperresonance",
-     "because of <b>air trapping</b>"
+     "<b>Air trapping</b>"
     ],
     [
      "↓ fremitus and sounds",
-     "because there is <b>less tissue to conduct</b>"
+     "There is <b>less tissue to conduct</b>"
     ]
    ]
   },
@@ -1951,15 +1951,15 @@
    "extra": [
     [
      "Centrilobular = blue bloater",
-     "because it is <b>smoking-related, bronchitic and hypoxic</b>"
+     "<b>Smoking-related, bronchitic and hypoxic</b>"
     ],
     [
      "Panlobular = pink puffer",
-     "because the patient <b>hyperventilates to keep O₂</b> (α1-antitrypsin)"
+     "The patient <b>hyperventilates to keep O₂</b> (α1-antitrypsin)"
     ],
     [
      "Careful",
-     "many textbooks use <b>pink puffer</b> for emphysema in general and <b>blue bloater</b> for chronic bronchitis"
+     "Many textbooks use <b>pink puffer</b> for emphysema in general and <b>blue bloater</b> for chronic bronchitis"
     ]
    ],
    "img": [
@@ -1984,19 +1984,19 @@
    "extra": [
     [
      "TB cavern",
-     "because of <b>caseous necrosis</b>"
+     "<b>Caseous necrosis</b>"
     ],
     [
      "Abscess",
-     "because of <b>suppurative necrosis</b>"
+     "<b>Suppurative necrosis</b>"
     ],
     [
      "Excavated cancer",
-     "because of <b>tumour necrosis</b>"
+     "<b>Tumour necrosis</b>"
     ],
     [
      "Ruptured hydatid cyst",
-     "because the <b>emptied cyst leaves a cavity</b>"
+     "The <b>emptied cyst leaves a cavity</b>"
     ]
    ],
    "img": [
@@ -2011,11 +2011,11 @@
    "extra": [
     [
      "Dullness, ↑ fremitus",
-     "because the <b>wall around the cavity is consolidated</b>"
+     "The <b>wall around the cavity is consolidated</b>"
     ],
     [
      "Sub-crackles",
-     "because <b>air bubbles through fluid in the cavity</b>"
+     "<b>Air bubbles through fluid in the cavity</b>"
     ]
    ]
   },
@@ -2068,15 +2068,15 @@
    "extra": [
     [
      "Early: headache, tinnitus, eyelid oedema",
-     "because of <b>head venous congestion</b>"
+     "<b>Head venous congestion</b>"
     ],
     [
      "Late: cape oedema, cyanosis",
-     "because of <b>severe venous stasis</b>"
+     "<b>Severe venous stasis</b>"
     ],
     [
      "Collateral chest veins",
-     "because blood <b>finds another way back</b>"
+     "Blood <b>finds another way back</b>"
     ]
    ],
    "img": [
@@ -2091,11 +2091,11 @@
    "extra": [
     [
      "Behçet thrombosis",
-     "because the <b>obstruction is inside the vein</b>"
+     "The <b>obstruction is inside the vein</b>"
     ],
     [
      "Fibrous mediastinitis",
-     "because <b>fibrosis encases the SVC</b> without a mass"
+     "<b>Fibrosis encases the SVC</b> without a mass"
     ]
    ]
   },
@@ -2107,11 +2107,11 @@
    "extra": [
     [
      "Hepatomegaly, ascites",
-     "because of <b>liver venous congestion</b>"
+     "<b>Liver venous congestion</b>"
     ],
     [
      "Leg oedema",
-     "because of <b>blocked lower-body return</b>"
+     "<b>Blocked lower-body return</b>"
     ]
    ],
    "img": [
@@ -2126,15 +2126,15 @@
    "extra": [
     [
      "Horner",
-     "because the tumour invades the <b>stellate ganglion</b>"
+     "The tumour invades the <b>stellate ganglion</b>"
     ],
     [
      "Arm pain, hand atrophy",
-     "because it invades the <b>brachial plexus (C8–T1)</b>"
+     "Invades the <b>brachial plexus (C8–T1)</b>"
     ],
     [
      "Bone lysis",
-     "because it invades the <b>ribs</b>"
+     "Invades the <b>ribs</b>"
     ]
    ],
    "img": [
@@ -2169,11 +2169,11 @@
    "extra": [
     [
      "Dysphagia",
-     "because the <b>oesophagus is in the posterior mediastinum</b>"
+     "The <b>oesophagus is in the posterior mediastinum</b>"
     ],
     [
      "Neurinoma",
-     "because neurogenic tumours <b>arise from posterior paravertebral nerves</b>"
+     "Neurogenic tumours <b>arise from posterior paravertebral nerves</b>"
     ]
    ]
   },
@@ -2185,19 +2185,19 @@
    "extra": [
     [
      "No rotation",
-     "because rotation <b>distorts the mediastinum</b>"
+     "Rotation <b>distorts the mediastinum</b>"
     ],
     [
      "Vessels to periphery",
-     "because <b>normal lung is perfused</b> to the edge"
+     "<b>Normal lung is perfused</b> to the edge"
     ],
     [
      "Right dome higher",
-     "because the <b>liver pushes it up</b>"
+     "The <b>liver pushes it up</b>"
     ],
     [
      "CTR < 50%",
-     "because that is the <b>normal heart size</b>"
+     "That is the <b>normal heart size</b>"
     ]
    ],
    "pp": true
@@ -2210,15 +2210,15 @@
    "extra": [
     [
      "Pneumothorax, pneumomediastinum, effusion",
-     "because of <b>air/fluid where it shouldn't be</b>"
+     "<b>Air/fluid where it shouldn't be</b>"
     ],
     [
      "CTR > 50%",
-     "because the <b>heart is enlarged</b>"
+     "The <b>heart is enlarged</b>"
     ],
     [
      "Left dome higher",
-     "because the <b>normal level is inverted</b>"
+     "The <b>normal level is inverted</b>"
     ]
    ],
    "pp": true
@@ -2231,15 +2231,15 @@
    "extra": [
     [
      "Dyspnoea, wheeze",
-     "because of <b>airflow obstruction</b>"
+     "<b>Airflow obstruction</b>"
     ],
     [
      "Hyperinflation",
-     "because of <b>air trapping</b>"
+     "<b>Air trapping</b>"
     ],
     [
      "Cough, sputum",
-     "because of <b>mucus hypersecretion</b>"
+     "<b>Mucus hypersecretion</b>"
     ]
    ],
    "pp": true
@@ -2252,15 +2252,15 @@
    "extra": [
     [
      "Wheezing",
-     "because fibrosis has <b>no bronchospasm</b>"
+     "Fibrosis has <b>no bronchospasm</b>"
     ],
     [
      "Sputum",
-     "because fibrosis has <b>no mucus hypersecretion</b>"
+     "Fibrosis has <b>no mucus hypersecretion</b>"
     ],
     [
      "Hyperinflation",
-     "because fibrosis is <b>restrictive (small stiff lungs)</b>"
+     "Fibrosis is <b>restrictive (small stiff lungs)</b>"
     ]
    ],
    "pp": true
@@ -2275,19 +2275,19 @@
    "extra": [
     [
      "Rest 3–5 min",
-     "because <b>exertion and stress</b> raise BP/HR"
+     "<b>Exertion and stress</b> raise BP/HR"
     ],
     [
      "No blood draw",
-     "because <b>pain alters vitals</b>"
+     "<b>Pain alters vitals</b>"
     ],
     [
      "Bare arm",
-     "because <b>clothing distorts</b> the cuff reading"
+     "<b>Clothing distorts</b> the cuff reading"
     ],
     [
      "Avoid mastectomy arm",
-     "because of <b>lymphoedema risk</b>"
+     "<b>Lymphoedema risk</b>"
     ]
    ]
   },
@@ -2346,11 +2346,11 @@
    "extra": [
     [
      "Osler — painful",
-     "classically explained by <b>immune-complex vasculitis</b> in finger pads ('Ouch')"
+     "Classically explained by <b>immune-complex vasculitis</b> in finger pads ('Ouch')"
     ],
     [
      "Janeway — painless",
-     "classically explained by <b>septic micro-emboli</b> on palms/soles"
+     "Classically explained by <b>septic micro-emboli</b> on palms/soles"
     ]
    ],
    "img": [
@@ -2376,11 +2376,11 @@
    "extra": [
     [
      "Central",
-     "because <b>arterial blood is desaturated</b> (lungs/heart failing) → systemic threat"
+     "<b>Arterial blood is desaturated</b> (lungs/heart failing) → systemic threat"
     ],
     [
      "Peripheral",
-     "because of <b>slow flow at the extremities</b> with normal SaO₂"
+     "<b>Slow flow at the extremities</b> with normal SaO₂"
     ]
    ],
    "img": [
@@ -2473,15 +2473,15 @@
    "extra": [
     [
      "Xanthelasma",
-     "because it reflects <b>dyslipidaemia</b>"
+     "Reflects <b>dyslipidaemia</b>"
     ],
     [
      "Roth spots, Osler nodes",
-     "because they are <b>endocarditis</b> signs"
+     "<b>Endocarditis</b> signs"
     ],
     [
      "JVD",
-     "because it shows <b>right-heart pressure</b>"
+     "Shows <b>right-heart pressure</b>"
     ]
    ],
    "pp": true
@@ -2494,19 +2494,19 @@
    "extra": [
     [
      "Osler — painful",
-     "because of <b>immune-complex inflammation</b>"
+     "<b>Immune-complex inflammation</b>"
     ],
     [
      "Janeway — painless",
-     "because they are <b>septic emboli</b>"
+     "<b>Septic emboli</b>"
     ],
     [
      "Xanthelasma — painless",
-     "because it is <b>lipid</b>"
+     "<b>Lipid</b>"
     ],
     [
      "Roth spots — painless",
-     "because they are <b>retinal</b>, not skin"
+     "<b>Retinal</b>, not skin"
     ]
    ],
    "img": [
@@ -2525,11 +2525,11 @@
    "extra": [
     [
      "Systolic",
-     "because <b>contraction fails</b> → low output"
+     "<b>Contraction fails</b> → low output"
     ],
     [
      "Diastolic",
-     "because <b>relaxation/filling fails</b> → high filling pressure"
+     "<b>Relaxation/filling fails</b> → high filling pressure"
     ]
    ],
    "img": [
@@ -2594,15 +2594,15 @@
    "extra": [
     [
      "MI → systolic",
-     "because it <b>destroys contractile muscle</b>"
+     "<b>Destroys contractile muscle</b>"
     ],
     [
      "HTN → diastolic",
-     "because <b>pressure overload thickens and stiffens</b> the wall"
+     "<b>Pressure overload thickens and stiffens</b> the wall"
     ],
     [
      "DCM, myocarditis → systolic",
-     "because they <b>weaken the muscle</b>"
+     "<b>Weaken the muscle</b>"
     ]
    ]
   },
@@ -2649,11 +2649,11 @@
    "extra": [
     [
      "Frank–Starling",
-     "because <b>more stretch → stronger contraction</b> (↑ EDV)"
+     "<b>More stretch → stronger contraction</b> (↑ EDV)"
     ],
     [
      "Sympathetic",
-     "because <b>inotropy empties the ventricle more</b> (↓ ESV)"
+     "<b>Inotropy empties the ventricle more</b> (↓ ESV)"
     ]
    ],
    "img": [
@@ -2682,19 +2682,19 @@
    "extra": [
     [
      "Dyspnoea, can't finish sentences",
-     "because <b>alveolar fluid impairs gas exchange</b>"
+     "<b>Alveolar fluid impairs gas exchange</b>"
     ],
     [
      "Crackles, frothy pink sputum",
-     "because <b>fluid and red cells fill alveoli</b>"
+     "<b>Fluid and red cells fill alveoli</b>"
     ],
     [
      "Orthopnoea, PND",
-     "because <b>lying ↑ venous return</b>"
+     "<b>Lying ↑ venous return</b>"
     ],
     [
      "Sweating, pallor, anxiety",
-     "because of <b>sympathetic drive</b>"
+     "<b>Sympathetic drive</b>"
     ]
    ]
   },
@@ -2713,23 +2713,23 @@
    "extra": [
     [
      "CAD/MI, cardiomyopathy, myocarditis",
-     "because they <b>damage muscle</b>"
+     "<b>Damage muscle</b>"
     ],
     [
      "Hypertension",
-     "because of <b>pressure overload</b>"
+     "<b>Pressure overload</b>"
     ],
     [
      "Valve disease",
-     "because of <b>pressure/volume overload</b>"
+     "<b>Pressure/volume overload</b>"
     ],
     [
      "Arrhythmia",
-     "because it <b>disturbs filling and output</b>"
+     "<b>Disturbs filling and output</b>"
     ],
     [
      "Diabetes, obesity",
-     "because of <b>metabolic stress</b> on the myocardium"
+     "<b>Metabolic stress</b> on the myocardium"
     ]
    ],
    "img": [
@@ -2744,11 +2744,11 @@
    "extra": [
     [
      "Crackles, pulmonary oedema",
-     "because the LV <b>backs blood into pulmonary veins</b>"
+     "The LV <b>backs blood into pulmonary veins</b>"
     ],
     [
      "NOT ascites/hepatosplenomegaly",
-     "because those need the <b>right side to fail</b>"
+     "Those need the <b>right side to fail</b>"
     ]
    ],
    "img": [
@@ -2764,19 +2764,19 @@
    "extra": [
     [
      "Orthopnoea, PND",
-     "because <b>lying ↑ venous return</b> to the failing LV"
+     "<b>Lying ↑ venous return</b> to the failing LV"
     ],
     [
      "Frothy sputum",
-     "because <b>oedema fluid mixes with air</b>"
+     "<b>Oedema fluid mixes with air</b>"
     ],
     [
      "Anxiety",
-     "because of <b>hypoxia + sympathetic drive</b>"
+     "<b>Hypoxia + sympathetic drive</b>"
     ],
     [
      "NOT dependent oedema",
-     "because that is a <b>right-sided</b> sign"
+     "That is a <b>right-sided</b> sign"
     ]
    ],
    "pp": true
@@ -2789,15 +2789,15 @@
    "extra": [
     [
      "Long-standing HTN, aortic stenosis",
-     "because of <b>LV pressure overload</b>"
+     "<b>LV pressure overload</b>"
     ],
     [
      "Mitral insufficiency",
-     "because of <b>LV volume overload</b>"
+     "<b>LV volume overload</b>"
     ],
     [
      "NOT chronic lung disease / pulmonary HTN",
-     "because they load the <b>right</b> ventricle"
+     "Load the <b>right</b> ventricle"
     ]
    ],
    "pp": true
@@ -2810,23 +2810,23 @@
    "extra": [
     [
      "Left HF",
-     "because the <b>failing LV backs up</b> into the lungs"
+     "The <b>failing LV backs up</b> into the lungs"
     ],
     [
      "Severe aortic stenosis",
-     "because of <b>outflow obstruction</b>"
+     "<b>Outflow obstruction</b>"
     ],
     [
      "Mitral insufficiency",
-     "because <b>regurgitant volume ↑ LA pressure</b>"
+     "<b>Regurgitant volume ↑ LA pressure</b>"
     ],
     [
      "Long-standing HTN",
-     "because of a <b>stiff hypertrophied LV</b>"
+     "A <b>stiff hypertrophied LV</b>"
     ],
     [
      "NOT drug toxicity",
-     "because it damages the <b>capillary membrane</b> (non-cardiogenic)"
+     "Damages the <b>capillary membrane</b> (non-cardiogenic)"
     ]
    ],
    "pp": true
@@ -2888,19 +2888,19 @@
    "extra": [
     [
      "JVD",
-     "because <b>RA pressure rises</b>"
+     "<b>RA pressure rises</b>"
     ],
     [
      "Painful hepatosplenomegaly",
-     "because of <b>capsule stretch from congestion</b>"
+     "<b>Capsule stretch from congestion</b>"
     ],
     [
      "Ascites, dependent oedema",
-     "because of <b>fluid leaking from congested veins</b>"
+     "<b>Fluid leaking from congested veins</b>"
     ],
     [
      "Anorexia, GI distress",
-     "because of <b>gut congestion</b>"
+     "<b>Gut congestion</b>"
     ]
    ],
    "img": [
@@ -2969,11 +2969,11 @@
    "extra": [
     [
      "Left → lungs",
-     "because the LV <b>backs blood into pulmonary veins</b>"
+     "The LV <b>backs blood into pulmonary veins</b>"
     ],
     [
      "Right → systemic veins",
-     "because the RV <b>backs blood into the vena cavae</b>"
+     "The RV <b>backs blood into the vena cavae</b>"
     ]
    ],
    "img": [
@@ -2988,15 +2988,15 @@
    "extra": [
     [
      "Tachycardia, tachypnoea, restlessness",
-     "because of <b>sympathetic activation</b>"
+     "<b>Sympathetic activation</b>"
     ],
     [
      "Bradycardia (late)",
-     "because of <b>myocardial depression</b> — pre-arrest"
+     "<b>Myocardial depression</b> — pre-arrest"
     ],
     [
      "Cyanosis",
-     "because of <b>desaturated Hb</b>"
+     "<b>Desaturated Hb</b>"
     ]
    ],
    "img": [
@@ -3011,11 +3011,11 @@
    "extra": [
     [
      "Ascites, hepatosplenomegaly, oedema",
-     "because the RV <b>backs blood into systemic veins</b>"
+     "The RV <b>backs blood into systemic veins</b>"
     ],
     [
      "NOT pulmonary oedema",
-     "because that needs the <b>left side to fail</b>"
+     "That needs the <b>left side to fail</b>"
     ]
    ],
    "img": [
@@ -3042,23 +3042,23 @@
    "extra": [
     [
      "Chronic hypoxic lung disease",
-     "because of <b>hypoxic pulmonary vasoconstriction</b>"
+     "<b>Hypoxic pulmonary vasoconstriction</b>"
     ],
     [
      "L→R shunt",
-     "because of <b>extra right-sided volume</b>"
+     "<b>Extra right-sided volume</b>"
     ],
     [
      "Severe left HF",
-     "because of <b>back-pressure</b> into the pulmonary circulation"
+     "<b>Back-pressure</b> into the pulmonary circulation"
     ],
     [
      "Severe pulmonary HTN",
-     "because of <b>RV pressure load</b>"
+     "<b>RV pressure load</b>"
     ],
     [
      "NOT mild systemic HTN",
-     "because it loads the <b>left</b> ventricle"
+     "Loads the <b>left</b> ventricle"
     ]
    ],
    "pp": true
@@ -3080,11 +3080,11 @@
    "extra": [
     [
      "Angina",
-     "because ischaemia is <b>transient and reversible</b> (no necrosis)"
+     "Ischaemia is <b>transient and reversible</b> (no necrosis)"
     ],
     [
      "Infarction",
-     "because <b>cells die</b> (troponin rises)"
+     "<b>Cells die</b> (troponin rises)"
     ]
    ],
    "img": [
@@ -3106,11 +3106,11 @@
    "extra": [
     [
      "> 70% stenosis",
-     "because flow is <b>enough at rest but not on exertion</b>"
+     "Flow is <b>enough at rest but not on exertion</b>"
     ],
     [
      "Relieved by rest",
-     "because stopping effort <b>restores supply/demand balance</b>"
+     "Stopping effort <b>restores supply/demand balance</b>"
     ]
    ],
    "img": [
@@ -3125,11 +3125,11 @@
    "extra": [
     [
      "> 70% stenosis",
-     "because flow is <b>enough at rest but not on exertion</b>"
+     "Flow is <b>enough at rest but not on exertion</b>"
     ],
     [
      "Relieved by rest",
-     "because stopping effort <b>restores supply/demand balance</b>"
+     "Stopping effort <b>restores supply/demand balance</b>"
     ]
    ],
    "img": [
@@ -3144,11 +3144,11 @@
    "extra": [
     [
      "> 70% stenosis",
-     "because flow is <b>enough at rest but not on exertion</b>"
+     "Flow is <b>enough at rest but not on exertion</b>"
     ],
     [
      "Relieved by rest",
-     "because stopping effort <b>restores supply/demand balance</b>"
+     "Stopping effort <b>restores supply/demand balance</b>"
     ]
    ],
    "img": [
@@ -3187,15 +3187,15 @@
    "extra": [
     [
      "Thrombus on plaque",
-     "because the <b>plaque ruptures</b>"
+     "The <b>plaque ruptures</b>"
     ],
     [
      "Pain at rest",
-     "because <b>flow can drop even without effort</b>"
+     "<b>Flow can drop even without effort</b>"
     ],
     [
      "Emergency",
-     "because the clot can <b>progress to occlusion (MI)</b>"
+     "The clot can <b>progress to occlusion (MI)</b>"
     ]
    ],
    "img": [
@@ -3220,15 +3220,15 @@
    "extra": [
     [
      "At night/rest",
-     "because of <b>high vagal tone</b>"
+     "<b>High vagal tone</b>"
     ],
     [
      "Smoking, cocaine",
-     "because they are <b>sympathomimetic vasoconstrictors</b>"
+     "<b>Sympathomimetic vasoconstrictors</b>"
     ],
     [
      "Emotional stress",
-     "because of <b>catecholamine surge</b>"
+     "<b>Catecholamine surge</b>"
     ]
    ]
   },
@@ -3240,11 +3240,11 @@
    "extra": [
     [
      "Stable/unstable → ST depression",
-     "because a partial narrowing makes only the <b>subendocardium</b> ischaemic"
+     "A partial narrowing makes only the <b>subendocardium</b> ischaemic"
     ],
     [
      "Prinzmetal → ST elevation",
-     "because spasm closes the lumen → <b>transmural</b> ischaemia"
+     "Spasm closes the lumen → <b>transmural</b> ischaemia"
     ]
    ],
    "img": [
@@ -3266,11 +3266,11 @@
    "extra": [
     [
      "Nitroglycerin",
-     "because it is a <b>NO donor</b> → relaxes spasm"
+     "A <b>NO donor</b> → relaxes spasm"
     ],
     [
      "Ca²⁺ channel blockers",
-     "because they <b>block smooth-muscle contraction</b>"
+     "<b>Block smooth-muscle contraction</b>"
     ]
    ]
   },
@@ -3292,15 +3292,15 @@
    "extra": [
     [
      "ECG",
-     "because it shows <b>ischaemic ST changes</b> during attacks"
+     "Shows <b>ischaemic ST changes</b> during attacks"
     ],
     [
      "Stress test",
-     "because it <b>provokes ischaemia</b> under monitoring"
+     "<b>Provokes ischaemia</b> under monitoring"
     ],
     [
      "Angiography",
-     "because it <b>shows the stenosis</b>"
+     "<b>Shows the stenosis</b>"
     ]
    ],
    "img": [
@@ -3315,19 +3315,19 @@
    "extra": [
     [
      "Nitrates",
-     "because they <b>dilate veins (↓ preload) and coronaries</b>"
+     "<b>Dilate veins (↓ preload) and coronaries</b>"
     ],
     [
      "Aspirin",
-     "because it <b>prevents thrombosis</b>"
+     "<b>Prevents thrombosis</b>"
     ],
     [
      "Beta-blockers",
-     "because they <b>↓ HR and contractility</b> (↓ O₂ demand)"
+     "<b>↓ HR and contractility</b> (↓ O₂ demand)"
     ],
     [
      "Ca²⁺ blockers",
-     "because they <b>vasodilate</b> (some ↓ HR)"
+     "<b>Vasodilate</b> (some ↓ HR)"
     ]
    ],
    "img": [
@@ -3342,11 +3342,11 @@
    "extra": [
     [
      "Angioplasty",
-     "because it <b>reopens</b> the narrowed artery (stent)"
+     "<b>Reopens</b> the narrowed artery (stent)"
     ],
     [
      "Bypass",
-     "because grafts <b>route blood around</b> the blockage"
+     "Grafts <b>route blood around</b> the blockage"
     ]
    ]
   },
@@ -3377,15 +3377,15 @@
    "extra": [
     [
      "SA node leads",
-     "because it <b>fires fastest</b>"
+     "<b>Fires fastest</b>"
     ],
     [
      "AV node delays",
-     "so the <b>atria empty first</b>"
+     "So the <b>atria empty first</b>"
     ],
     [
      "His–Purkinje",
-     "spreads the impulse <b>fast</b> through the ventricles"
+     "Spreads the impulse <b>fast</b> through the ventricles"
     ]
    ],
    "img": [
@@ -3430,11 +3430,11 @@
    "extra": [
     [
      "No P waves",
-     "because atrial activity is <b>chaotic</b>"
+     "Atrial activity is <b>chaotic</b>"
     ],
     [
      "Irregularly irregular QRS",
-     "because the <b>AV node conducts impulses randomly</b>"
+     "The <b>AV node conducts impulses randomly</b>"
     ]
    ],
    "img": [
@@ -3449,11 +3449,11 @@
    "extra": [
     [
      "Sawtooth F waves",
-     "because <b>one regular re-entry loop</b> runs in the RA"
+     "<b>One regular re-entry loop</b> runs in the RA"
     ],
     [
      "Regular pulse",
-     "because the <b>AV node conducts in a fixed ratio</b> (e.g. 2:1)"
+     "The <b>AV node conducts in a fixed ratio</b> (e.g. 2:1)"
     ]
    ],
    "img": [
@@ -3468,11 +3468,11 @@
    "extra": [
     [
      "Flutter slower (250–350)",
-     "because it is <b>one organised loop</b>"
+     "<b>One organised loop</b>"
     ],
     [
      "AF faster (350–600)",
-     "because of <b>many chaotic wavelets</b>"
+     "<b>Many chaotic wavelets</b>"
     ]
    ],
    "img": [
@@ -3487,11 +3487,11 @@
    "extra": [
     [
      "Flutter slower (250–350)",
-     "because it is <b>one organised loop</b>"
+     "<b>One organised loop</b>"
     ],
     [
      "AF faster (350–600)",
-     "because of <b>many chaotic wavelets</b>"
+     "<b>Many chaotic wavelets</b>"
     ]
    ],
    "img": [
@@ -3522,19 +3522,19 @@
    "extra": [
     [
      "Hypertension",
-     "because of <b>atrial enlargement and fibrosis</b>"
+     "<b>Atrial enlargement and fibrosis</b>"
     ],
     [
      "CAD",
-     "because of <b>ischaemic scarring</b>"
+     "<b>Ischaemic scarring</b>"
     ],
     [
      "Mitral valve disease",
-     "because of <b>LA dilation</b>"
+     "<b>LA dilation</b>"
     ],
     [
      "HF/cardiomyopathy",
-     "because of <b>high filling pressures stretching the atria</b>"
+     "<b>High filling pressures stretching the atria</b>"
     ]
    ],
    "img": [
@@ -3569,15 +3569,15 @@
    "extra": [
     [
      "Endothelial injury",
-     "because a <b>damaged wall</b> exposes pro-coagulant surfaces"
+     "A <b>damaged wall</b> exposes pro-coagulant surfaces"
     ],
     [
      "Abnormal flow",
-     "because <b>stasis/turbulence</b> lets clotting factors accumulate (AF)"
+     "<b>Stasis/turbulence</b> lets clotting factors accumulate (AF)"
     ],
     [
      "Hypercoagulability",
-     "because <b>blood itself clots more easily</b>"
+     "<b>Blood itself clots more easily</b>"
     ]
    ],
    "img": [
@@ -3609,19 +3609,19 @@
    "extra": [
     [
      "Palpitations, tachycardia",
-     "because of <b>irregular/fast beats</b>"
+     "<b>Irregular/fast beats</b>"
     ],
     [
      "Fatigue, dizziness, confusion, chest pain",
-     "because of <b>low cardiac output</b>"
+     "<b>Low cardiac output</b>"
     ],
     [
      "Leg swelling",
-     "because of <b>right-sided congestion</b>"
+     "<b>Right-sided congestion</b>"
     ],
     [
      "No symptoms",
-     "especially in the <b>elderly</b>"
+     "Especially in the <b>elderly</b>"
     ]
    ]
   },
@@ -3650,15 +3650,15 @@
    "extra": [
     [
      "AF never clots — FALSE",
-     "because <b>atrial stasis forms clots</b>"
+     "<b>Atrial stasis forms clots</b>"
     ],
     [
      "VF life-threatening — TRUE",
-     "because there is <b>no cardiac output</b>"
+     "There is <b>no cardiac output</b>"
     ],
     [
      "AV-node damage → block — TRUE",
-     "because it is the <b>only atria→ventricle path</b>"
+     "The <b>only atria→ventricle path</b>"
     ]
    ],
    "pp": true
@@ -3703,15 +3703,15 @@
    "extra": [
     [
      "Viscosity",
-     "because <b>more cells = thicker blood</b>"
+     "<b>More cells = thicker blood</b>"
     ],
     [
      "Length",
-     "because <b>longer tubing = more friction</b>"
+     "<b>Longer tubing = more friction</b>"
     ],
     [
      "Radius",
-     "because R ∝ <b>1/r⁴</b>"
+     "R ∝ <b>1/r⁴</b>"
     ]
    ]
   },
@@ -3760,11 +3760,11 @@
    "extra": [
     [
      "Mitral regurgitation — systolic",
-     "because in systole the <b>LV pushes blood back into the LA</b>"
+     "In systole the <b>LV pushes blood back into the LA</b>"
     ],
     [
      "Aortic regurgitation — diastolic",
-     "because in diastole <b>blood leaks back from the aorta</b>"
+     "In diastole <b>blood leaks back from the aorta</b>"
     ]
    ],
    "img": [
@@ -3779,11 +3779,11 @@
    "extra": [
     [
      "Aortic stenosis — systolic",
-     "because blood is <b>ejected through the narrow valve</b> in systole"
+     "Blood is <b>ejected through the narrow valve</b> in systole"
     ],
     [
      "Mitral stenosis — diastolic",
-     "because the LV <b>fills through the narrow valve</b> in diastole"
+     "The LV <b>fills through the narrow valve</b> in diastole"
     ]
    ],
    "img": [
@@ -3798,11 +3798,11 @@
    "extra": [
     [
      "S1 'lub'",
-     "because the <b>AV valves close</b> as ventricles contract"
+     "The <b>AV valves close</b> as ventricles contract"
     ],
     [
      "S2 'dub'",
-     "because the <b>semilunar valves close</b> as ventricles relax"
+     "The <b>semilunar valves close</b> as ventricles relax"
     ]
    ],
    "img": [
@@ -3851,27 +3851,27 @@
    "extra": [
     [
      "Hypertension",
-     "because of <b>pressure injury</b> to vessels and heart"
+     "<b>Pressure injury</b> to vessels and heart"
     ],
     [
      "Diabetes",
-     "because of <b>glycation/endothelial damage</b>"
+     "<b>Glycation/endothelial damage</b>"
     ],
     [
      "Cholesterol",
-     "because it <b>builds plaque</b>"
+     "<b>Builds plaque</b>"
     ],
     [
      "Central obesity",
-     "because of <b>metabolic syndrome</b>"
+     "<b>Metabolic syndrome</b>"
     ],
     [
      "Smoking",
-     "because of <b>oxidative endothelial damage</b>"
+     "<b>Oxidative endothelial damage</b>"
     ],
     [
      "Diet, inactivity, alcohol, pollution, depression",
-     "<b>behavioural/environmental</b> drivers"
+     "<b>Behavioural/environmental</b> drivers"
     ]
    ]
   },
@@ -3899,7 +3899,7 @@
     ],
     [
      "Trap",
-     "the exam <b>swaps the two definitions</b>"
+     "The exam <b>swaps the two definitions</b>"
     ]
    ],
    "img": [
@@ -3927,19 +3927,19 @@
    "extra": [
     [
      "Old age",
-     "because <b>arteries stiffen</b>"
+     "<b>Arteries stiffen</b>"
     ],
     [
      "Obesity",
-     "because of <b>↑ volume and sympathetic tone</b>"
+     "<b>↑ volume and sympathetic tone</b>"
     ],
     [
      "Salt",
-     "because it <b>expands blood volume</b>"
+     "<b>Expands blood volume</b>"
     ],
     [
      "Sedentary lifestyle",
-     "because it worsens <b>weight and vascular function</b>"
+     "Worsens <b>weight and vascular function</b>"
     ]
    ],
    "pp": true

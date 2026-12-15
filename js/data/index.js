@@ -28,8 +28,7 @@ SINA.subjects = [
         { id: "anat3-neck-triangles", title: "The forgotten triangles of the neck" }
       ]},
       /* Order given by the department (Saad, 15 Dec); the files on Canvas are not numbered to match.
-         Their list also has "Blood supply of the CNS" between the ventricles and the descending tracts,
-         which has no lecture here yet. */
+         Their list places "Blood supply of the CNS" between the ventricles and the descending tracts. */
       { name: "Neuroanatomy", items: [
         { id: "anat3-neuro-intro", title: "Introduction and embryological development of the CNS" },
         { id: "anat3-cerebrum", title: "Anatomy of the cerebrum" },
@@ -39,6 +38,7 @@ SINA.subjects = [
         { id: "anat3-spinal-cord", title: "Anatomy of the spinal cord" },
         { id: "anat3-skull-tutorial", title: "Neuroanatomy tutorial: osteology of the skull" },
         { id: "anat3-ventricles", title: "Anatomy of the ventricles and CSF" },
+        { id: "anat3-blood-supply-cns", title: "Blood supply of the central nervous system" },
         { id: "anat3-descending-tracts", title: "Anatomy of the descending tracts" },
         { id: "anat3-ascending-tracts", title: "Functional anatomy: the ascending tracts" },
         { id: "anat3-pns", title: "The peripheral nervous system" }

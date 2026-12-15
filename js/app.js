@@ -2427,6 +2427,24 @@
     return c;
   }
   var IG_WHY = [["course", "Not in my course"], ["wrong", "It is wrong"], ["easy", "Too easy"]];
+  /* top-right menu on a practice question: ignore (any time) and report; Edit stays under the answer because it shows the key */
+  function qMenuHTML() {
+    return '<div class="qmenu-w"><button type="button" class="ico-btn qmenu" id="qmenu" aria-haspopup="menu" aria-expanded="false" aria-controls="qmenu-p" aria-label="More options for this question"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.9"/><circle cx="12" cy="12" r="1.9"/><circle cx="19" cy="12" r="1.9"/></svg></button>' +
+      '<div class="qmenu-p" id="qmenu-p" role="menu" hidden><button type="button" role="menuitem" data-a="ign">Ignore this question</button><button type="button" role="menuitem" data-a="rep">Report a problem</button></div></div>';
+  }
+  function qMenuWire(root, q, src, onIgnore) {
+    var b = root.querySelector("#qmenu"), m = root.querySelector("#qmenu-p"); if (!b || !m) return;
+    var shut = function () { m.hidden = true; b.setAttribute("aria-expanded", "false"); document.removeEventListener("click", out, true); document.removeEventListener("keydown", esc_); };
+    var out = function (e) { if (!m.contains(e.target) && e.target !== b && !b.contains(e.target)) shut(); };
+    var esc_ = function (e) { if (e.key === "Escape") { shut(); b.focus(); } };
+    b.onclick = function () {
+      if (!m.hidden) { shut(); return; }
+      m.hidden = false; b.setAttribute("aria-expanded", "true"); m.querySelector("button").focus();
+      document.addEventListener("click", out, true); document.addEventListener("keydown", esc_);
+    };
+    m.querySelector('[data-a="ign"]').onclick = function () { shut(); ignoreDialog(q, src, onIgnore); };
+    m.querySelector('[data-a="rep"]').onclick = function () { shut(); reportMistake(q, src); };
+  }
   function ignoreDialog(q, src, done) {
     var v = document.createElement("div"), k = q._k || qKey(q);
     v.className = "rdlg"; v.setAttribute("role", "dialog"); v.setAttribute("aria-modal", "true"); v.setAttribute("aria-label", "Ignore this question");
@@ -2570,7 +2588,7 @@
       var pic = qph ? qph : (q.target && qfig)
         ? '<div class="diagram-box qfig">' + figureSVG(qfig, { mode: "quiz", target: q.target, uid: "q" + i }) + "</div>"
         : "";
-      p.innerHTML = qbarHTML(i, qs.length, marked, i + 1 < qs.length ? "Next" : "Finish", false, false) + '<p class="qhead">' + (q.src && srcSection(q, lec.id) < 0 ? '<span class="qsrc">' + esc(q.src) + "</span>" : "") + (q._from || q.seen ? '<span class="qfrom">' + esc(q._from || q.seen) + "</span>" : "") + (q._off ? '<span class="qoff">Not on the midterm</span>' : "") + (q.extra ? '<span class="qoff qextra">' + esc(q.extra) + "</span>" : "") + flameHTML(streak, false) + repeatHTML(q) + '</p>' + ecgProgress(done.filter(Boolean).length / qs.length) + caseHTML(q) + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, qfig)) + "</p>" + pic +
+      p.innerHTML = qbarHTML(i, qs.length, marked, i + 1 < qs.length ? "Next" : "Finish", false, false) + qMenuHTML() + '<p class="qhead">' + (q.src && srcSection(q, lec.id) < 0 ? '<span class="qsrc">' + esc(q.src) + "</span>" : "") + (q._from || q.seen ? '<span class="qfrom">' + esc(q._from || q.seen) + "</span>" : "") + (q._off ? '<span class="qoff">Not on the midterm</span>' : "") + (q.extra ? '<span class="qoff qextra">' + esc(q.extra) + "</span>" : "") + flameHTML(streak, false) + repeatHTML(q) + '</p>' + ecgProgress(done.filter(Boolean).length / qs.length) + caseHTML(q) + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, qfig)) + "</p>" + pic +
         (q._fmt ? '<p class="src">' + (q._fmt === "single" ? "Choose one answer" : "Select all that apply") + "</p>" : "") + q.options.map(function (o, n) { return '<button class="opt" data-n="' + n + '" aria-pressed="false"><span class="letter">' + LET[n].toUpperCase() + "</span><span>" + esc(o) + "</span></button>"; }).join("") + '<div id="fb"></div>' + (multi ? '<div class="qdock"><button class="btn primary" id="chk" type="button" disabled>Check</button></div>' : "");
       centerTarget(p); m3dMount(p, q);
       var opts = p.querySelectorAll(".opt");
@@ -2630,6 +2648,16 @@
       function toTop() { window.scrollTo(0, p.getBoundingClientRect().top + window.scrollY - 120); }
       qbarWire(p, { i: i, n: qs.length, marked: marked, state: function (k) { var x = done[k]; return x ? (x.ok ? "ok" : "bad") : ""; }, go: function (k) { i = k; render(); toTop(); } });
       p.querySelector("#prev").onclick = function () { if (i > 0) { i--; render(); toTop(); } };
+      qMenuWire(p, q, lec.id, function () {
+        /* ignored before answering: take it out of this quiz and show the next one */
+        if (done[i]) return;
+        var k = q._k || qKey(q), shift = function (o) { var n = {}; Object.keys(o).forEach(function (x) { x = +x; if (x < i) n[x] = o[x]; else if (x > i) n[x - 1] = o[x]; }); return n; };
+        all = all.filter(function (x) { return (x._k || qKey(x)) !== k; });
+        qs = qs.slice(); qs.splice(i, 1); done.splice(i, 1); drafts = shift(drafts); marked = shift(marked);
+        if (!qs.length) { history.back(); return; }
+        if (i >= qs.length) i = qs.length - 1;
+        render(); toTop();
+      });
       p.querySelector("#fwd").onclick = function () {
         if (done[i]) { i++; render(); toTop(); return; }
         /* moving on without answering: keep any ticked options and come back to it later */

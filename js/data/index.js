@@ -417,12 +417,15 @@ SINA.subjects.push(
         { id: "biophys1-radiobiology", title: "Radiobiology: biological effects of ionising radiation" },
         { id: "biophys1-radioprotection", title: "Radiation protection and safety in the medical sector" },
         { id: "biophys1-ir-applications", title: "Medical applications of ionising radiation" },
-        { id: "biophys1-practice-qcm", title: "Biophysics practice QCM: radiation, nuclear medicine and vision" }
+        { id: "biophys1-practice-qcm", title: "Biophysics practice QCM: radiation, nuclear medicine and vision" },
+        { id: "biophys1-exercises-radioactivity", title: "Biophysics exercises 1: radioactivity, decay and attenuation" },
+        { id: "biophys1-exercises-radiobiology", title: "Biophysics exercises 2: X-rays, radiobiology and radiation protection" }
       ]},
       { name: "Senses", items: [
         { id: "biophys1-optics", title: "Geometrical optics applied to vision" },
         { id: "biophys1-hearing", title: "Biophysics of hearing" },
-        { id: "biophys1-hearing-exercises", title: "Hearing exercises: biophysics of sound and the ear" }
+        { id: "biophys1-hearing-exercises", title: "Hearing exercises: biophysics of sound and the ear" },
+        { id: "biophys1-exercises-optics", title: "Biophysics exercises 3: optics of the eye" }
       ]}
     ]},
   { id: "chem1", name: "Chemistry", semester: "S1", program: "y1-anglo", status: "live",

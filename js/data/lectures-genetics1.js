@@ -15061,7 +15061,7 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
  "group": "Molecular genetics",
  "title": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
  "sourceFile": "Chapter 9 Techniques for Detection & Characterization.pdf (Molecular Genetics, Pr. Amal Oudghiri)",
- "sourcePdf": "files/src/genetics1-diagnostic-techniques.pdf",
+ "sourceUrl": "https://drive.google.com/file/d/1rDGTLbwBxCuAhLX9Bn2Td0I1CTE6vMMA/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> Slides that only show pictures are covered in outline. If your professor says something different, trust your professor.",
  "summary": [
   {

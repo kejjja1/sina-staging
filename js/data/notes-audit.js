@@ -2,6 +2,4142 @@
    Matched by question text; a question that already has notes keeps them. */
 (function () {
   var N = {
+ "bacterio1-antibiotics": {
+  "An antibiotic differs from an antiseptic by its:": [
+   "Not the difference.",
+   "It harms the microbe while sparing human cells.",
+   "Antibiotics work systemically.",
+   "Not the difference."
+  ],
+  "β-lactams act by binding:": [
+   "Aminoglycosides.",
+   "Transpeptidases that cross-link the wall.",
+   "Quinolones.",
+   "Rifampicin."
+  ],
+  "MRSA is resistant to methicillin because of:": [
+   "Methicillin resists β-lactamase.",
+   "mecA makes PBP2a, which β-lactams cannot bind.",
+   "Not the mechanism.",
+   "Gram-positive, no porins."
+  ],
+  "Clavulanic acid is:": [
+   "Very weak alone.",
+   "It sacrifices itself to the enzyme, protecting amoxicillin.",
+   "Different class.",
+   "Different class."
+  ],
+  "Third-generation cephalosporins are inactive against:": [
+   "Covered.",
+   "Both are naturally resistant.",
+   "Covered.",
+   "Covered."
+  ],
+  "Carbapenems are notable for:": [
+   "Very broad.",
+   "They resist most β-lactamases, including ESBLs.",
+   "Intravenous.",
+   "They cover anaerobes."
+  ],
+  "Vancomycin is active only against:": [
+   "Too big to cross the outer membrane.",
+   "It binds D-Ala-D-Ala in the Gram-positive wall.",
+   "No wall.",
+   "Gram-negative."
+  ],
+  "Aminoglycosides bind the:": [
+   "Macrolides do.",
+   "They cause misreading at the 30S subunit.",
+   "Polymyxins.",
+   "Quinolones."
+  ],
+  "A major toxicity of aminoglycosides is:": [
+   "Chloramphenicol.",
+   "Kidney and inner ear damage, so levels are monitored.",
+   "Fluoroquinolones.",
+   "Vancomycin."
+  ],
+  "Macrolides are mainly:": [
+   "They act on the ribosome.",
+   "They block the 50S subunit, stopping growth.",
+   "Not their target.",
+   "Not their target."
+  ],
+  "Tetracyclines are useful against:": [
+   "Naturally resistant.",
+   "They enter cells, reaching Chlamydia, Rickettsia and Mycoplasma.",
+   "Metronidazole is better.",
+   "Not reliable."
+  ],
+  "Chloramphenicol's feared adverse effect is:": [
+   "Aminoglycosides.",
+   "Rare, unpredictable and often fatal aplasia.",
+   "Not its hallmark.",
+   "Not its hallmark."
+  ],
+  "Fluoroquinolones inhibit:": [
+   "Rifampicin.",
+   "They block the enzymes that unwind and separate DNA.",
+   "Sulphonamides.",
+   "β-lactams."
+  ],
+  "Rifampicin must be combined in tuberculosis because:": [
+   "It is very active.",
+   "Resistant mutants are already present and would take over.",
+   "Not the reason.",
+   "It is bactericidal."
+  ],
+  "A synergistic combination is:": [
+   "Antagonistic.",
+   "The β-lactam opens the wall, letting gentamicin in.",
+   "Antagonistic.",
+   "Both bacteriostatic."
+  ]
+ },
+ "bacterio1-bordetella": {
+  "Bordetella pertussis is:": [
+   "Gram-negative.",
+   "A tiny Gram-negative coccobacillus.",
+   "Mycobacteria.",
+   "Different shape."
+  ],
+  "B. pertussis colonises the:": [
+   "Not its site.",
+   "It binds ciliated cells of the trachea and bronchi.",
+   "Not its site.",
+   "Not its site."
+  ],
+  "The stage of highest contagiousness is the:": [
+   "The early cold-like stage spreads it most.",
+   "Less contagious by then.",
+   "Not contagious.",
+   "Before symptoms."
+  ],
+  "The inspiratory whoop occurs in the:": [
+   "Cold-like symptoms.",
+   "Fits of coughing end in a crowing intake of breath.",
+   "Coughing fades.",
+   "No symptoms."
+  ],
+  "A typical blood finding in pertussis is:": [
+   "The opposite.",
+   "Pertussis toxin keeps lymphocytes in the blood.",
+   "Not typical.",
+   "Not typical."
+  ],
+  "Tracheal cytotoxin causes:": [
+   "Pertussis toxin does that.",
+   "It paralyses and kills ciliated cells, so mucus is not cleared.",
+   "Not its effect.",
+   "Pertussis toxin does that."
+  ],
+  "An adhesin of B. pertussis is:": [
+   "Streptococcal.",
+   "FHA binds the cilia.",
+   "Staphylococcal.",
+   "Pneumococcal."
+  ],
+  "The swab for pertussis should be taken from the:": [
+   "Too superficial.",
+   "A flexible swab through the nose to the back of the nasopharynx.",
+   "Low yield.",
+   "Not a site."
+  ],
+  "The first-line diagnostic test for pertussis is:": [
+   "Too late.",
+   "PCR is sensitive and fast in the first weeks.",
+   "It stains poorly.",
+   "Not found in blood."
+  ],
+  "The reference culture medium is:": [
+   "It is inhibited.",
+   "Charcoal agar with blood and cephalexin.",
+   "Not selective for it.",
+   "For mycobacteria."
+  ],
+  "Pertussis colonies are described as:": [
+   "Pneumococcus.",
+   "Small, shiny and domed like drops of mercury.",
+   "Mycoplasma.",
+   "Anthrax."
+  ],
+  "Serology for pertussis is:": [
+   "PCR is.",
+   "Antibodies rise late, so it only confirms afterwards.",
+   "It has a place.",
+   "Too early."
+  ],
+  "First-line treatment of pertussis is:": [
+   "Not effective.",
+   "Azithromycin or clarithromycin, to cut transmission.",
+   "Not active.",
+   "Not active."
+  ],
+  "The alternative when macrolides cannot be used is:": [
+   "Not active.",
+   "Co-trimoxazole, avoided under 2 months.",
+   "Not active.",
+   "Not active."
+  ],
+  "In Morocco, the primary pertussis doses are given at:": [
+   "No pertussis vaccine then.",
+   "Three doses with boosters later.",
+   "Too late.",
+   "Booster age."
+  ]
+ },
+ "bacterio1-chlamydia": {
+  "Chlamydia pneumoniae is:": [
+   "It cannot grow alone.",
+   "It needs host cells for ATP.",
+   "It is a bacterium with DNA and RNA.",
+   "It is a bacterium."
+  ],
+  "The infectious form of Chlamydia is the:": [
+   "Grows but does not infect new cells.",
+   "The small, tough EB enters the cell.",
+   "A persistent form.",
+   "It makes none."
+  ],
+  "The replicative form is the:": [
+   "Infectious, not dividing.",
+   "The larger RB divides inside the inclusion.",
+   "Not a form.",
+   "The vacuole holding them."
+  ],
+  "Chlamydia is called an energy parasite because it:": [
+   "It makes little.",
+   "It takes ATP from the host cell.",
+   "Not its source.",
+   "Not its source."
+  ],
+  "β-lactams are ineffective against Chlamydia mainly because it:": [
+   "Not the reason.",
+   "Its wall lacks the peptidoglycan these drugs target.",
+   "Not the reason.",
+   "It is a bacterium."
+  ],
+  "The reservoir of C. pneumoniae is:": [
+   "That is C. psittaci.",
+   "Spread person to person by droplets.",
+   "Not a reservoir.",
+   "Not a reservoir."
+  ],
+  "The preferred specimen for C. pneumoniae PCR is a:": [
+   "It is not in blood.",
+   "The nasopharynx holds the organism.",
+   "Not found there.",
+   "Not found there."
+  ],
+  "In MIF serology, IgM appears about:": [
+   "Too early.",
+   "IgM takes about 3 weeks, so serology is retrospective.",
+   "Too late.",
+   "It does appear."
+  ],
+  "First-line treatment of C. pneumoniae is:": [
+   "No wall to attack.",
+   "Macrolides reach inside cells.",
+   "Gram-positive.",
+   "Gram-negative."
+  ],
+  "A condition associated with chronic C. pneumoniae infection is:": [
+   "Group A strep.",
+   "A debated link with arterial plaques.",
+   "Group A strep.",
+   "Group A strep."
+  ],
+  "Most C. pneumoniae infections are:": [
+   "Rarely.",
+   "Most people have antibodies without recalling illness.",
+   "Often mild upper airway illness.",
+   "Not its picture."
+  ],
+  "Chlamydia avoids destruction in cells by:": [
+   "It makes none.",
+   "The inclusion does not fuse with lysosomes.",
+   "Staphylococcal.",
+   "Not its defence."
+  ],
+  "Persistent Chlamydia forms under interferon-γ are:": [
+   "Infectious form.",
+   "Large, non-dividing forms that persist.",
+   "It makes none.",
+   "That is other bacteria."
+  ],
+  "Compared with typical pneumonia, treatment of C. pneumoniae is:": [
+   "Longer.",
+   "Intracellular organisms need 10 to 14 days or more.",
+   "It is needed.",
+   "Systemic."
+  ],
+  "A vaccine against C. pneumoniae:": [
+   "None exists.",
+   "No vaccine is available.",
+   "None exists.",
+   "That is for TB."
+  ]
+ },
+ "bacterio1-enterobacteria-1": {
+  "All Enterobacteriaceae are:": [
+   "That is Pseudomonas and Vibrio.",
+   "No cytochrome oxidase: a key screening test.",
+   "They are facultative.",
+   "Gram-negative."
+  ],
+  "The flagellar antigen of enterobacteria is the:": [
+   "Wall LPS.",
+   "H for flagella, from the German Hauch.",
+   "Capsular.",
+   "A capsular antigen of S. Typhi."
+  ],
+  "E. coli on MacConkey agar gives:": [
+   "Non-fermenters.",
+   "Acid from lactose turns the colonies pink.",
+   "Salmonella on other media.",
+   "Proteus."
+  ],
+  "The commonest cause of urinary tract infection is:": [
+   "Less common.",
+   "About 80% of community UTIs.",
+   "Less common.",
+   "Less common."
+  ],
+  "Neonatal meningitis by E. coli is linked to the capsular antigen:": [
+   "The K1 capsule mimics host sugars.",
+   "EHEC.",
+   "EHEC.",
+   "Salmonella."
+  ],
+  "ETEC causes diarrhoea through:": [
+   "EIEC does that.",
+   "Heat-labile and heat-stable toxins drive water out.",
+   "EHEC.",
+   "EPEC."
+  ],
+  "The E. coli pathotype that behaves like Shigella is:": [
+   "Toxins only.",
+   "Attaching and effacing.",
+   "EIEC invades the colonic mucosa, giving dysentery.",
+   "Aggregative."
+  ],
+  "Haemolytic uraemic syndrome is associated with:": [
+   "Travellers' diarrhoea.",
+   "Shiga toxin damages endothelium: anaemia, low platelets, kidney failure.",
+   "Infant diarrhoea.",
+   "Urinary."
+  ],
+  "For uncomplicated cystitis with resistant E. coli, a good option is:": [
+   "Reserved, toxic.",
+   "A single oral dose concentrates in urine.",
+   "Gram-positive.",
+   "Gram-positive."
+  ],
+  "Severe infections by ESBL-producing enterobacteria are treated with:": [
+   "Destroyed.",
+   "Carbapenems resist ESBLs.",
+   "Destroyed by ESBL.",
+   "Not active."
+  ],
+  "Klebsiella pneumoniae colonies are typically:": [
+   "Proteus.",
+   "Its thick capsule makes sticky, glistening colonies.",
+   "Not its look.",
+   "Salmonella."
+  ],
+  "Klebsiella is:": [
+   "It has no flagella.",
+   "Non-motile, with a prominent capsule.",
+   "No spores.",
+   "Not acid-fast."
+  ],
+  "Klebsiella is naturally resistant to:": [
+   "Acquired resistance.",
+   "A chromosomal β-lactamase gives natural ampicillin resistance.",
+   "Usually active.",
+   "Usually active."
+  ],
+  "Hypervirulent K. pneumoniae typically causes:": [
+   "Classic strains.",
+   "Liver abscess with spread to eye or brain, often in healthy people.",
+   "Not its picture.",
+   "Staphylococcal."
+  ],
+  "The single most important measure against hospital spread of Klebsiella is:": [
+   "Worsens resistance.",
+   "Hands carry it from patient to patient.",
+   "No vaccine.",
+   "Not the route."
+  ]
+ },
+ "bacterio1-enterobacteria-2": {
+  "Salmonella colonies on Hektoen or SS agar have:": [
+   "E. coli on EMB.",
+   "Hydrogen sulphide turns the centre black.",
+   "Proteus.",
+   "Klebsiella."
+  ],
+  "Salmonella are:": [
+   "They do not ferment lactose.",
+   "Pale colonies on MacConkey.",
+   "Enterobacteria are oxidase negative.",
+   "Proteus is."
+  ],
+  "The reservoir of S. Typhi is:": [
+   "Non-typhoidal strains.",
+   "Only humans, so carriers keep it going.",
+   "Non-typhoidal.",
+   "Non-typhoidal."
+  ],
+  "Non-typhoidal Salmonella usually cause:": [
+   "That is S. Typhi.",
+   "Food-borne diarrhoea, settling in days.",
+   "Rare.",
+   "Not their picture."
+  ],
+  "S. Typhi survives and spreads by living inside:": [
+   "Not its niche.",
+   "It multiplies in macrophages and spreads through lymphatics.",
+   "Not its niche.",
+   "Not its niche."
+  ],
+  "Chronic typhoid carriers harbour the bacteria in the:": [
+   "Not the site.",
+   "Gallstones shelter it, and it is shed in stool.",
+   "Not the usual site.",
+   "Not the site."
+  ],
+  "The best test in the first week of typhoid is:": [
+   "Positive later.",
+   "Bacteraemia is present in week 1.",
+   "Non-specific, late.",
+   "Later."
+  ],
+  "A feared complication of typhoid is:": [
+   "Group A strep.",
+   "Peyer's patch ulcers can perforate in week 3.",
+   "Group A strep.",
+   "Not typical."
+  ],
+  "The oral live typhoid vaccine is:": [
+   "Injectable.",
+   "A live attenuated oral strain.",
+   "For TB.",
+   "Not typhoid."
+  ],
+  "Enterobacter cloacae is intrinsically resistant to amoxicillin-clavulanate because of:": [
+   "Acquired.",
+   "Its inducible AmpC is not blocked by clavulanate.",
+   "Acquired.",
+   "Not the main reason."
+  ],
+  "Enterobacter aerogenes has been renamed:": [
+   "Not the genus.",
+   "Genetic studies placed it in Klebsiella.",
+   "Not the genus.",
+   "Not the genus."
+  ],
+  "Proteus is recognised on blood agar by:": [
+   "Salmonella.",
+   "Flagella drive a spreading film across the plate.",
+   "Group B strep.",
+   "Klebsiella."
+  ],
+  "Proteus causes urinary stones through:": [
+   "It does not ferment lactose.",
+   "Urease raises urine pH, so salts precipitate.",
+   "Not the mechanism.",
+   "Not the mechanism."
+  ],
+  "Struvite stones are made of:": [
+   "The common stone, not infection-related.",
+   "Magnesium ammonium phosphate, from urease activity.",
+   "Not infection stones.",
+   "Metabolic."
+  ],
+  "Proteus is naturally resistant to:": [
+   "Usually active.",
+   "Its LPS lacks the target, so colistin does not work.",
+   "Usually active.",
+   "Usually active."
+  ]
+ },
+ "bacterio1-genetics": {
+  "Plasmids are:": [
+   "Bacteria survive without them.",
+   "Small circular DNA copying itself apart from the chromosome.",
+   "Only episomes can integrate.",
+   "They are DNA."
+  ],
+  "Genes enabling a plasmid to transfer itself are the:": [
+   "Lactose use.",
+   "tra genes build the pilus and drive transfer.",
+   "Amino acid synthesis.",
+   "Recombination."
+  ],
+  "A non-conjugative plasmid can move by:": [
+   "It cannot do this alone.",
+   "A conjugative plasmid in the same cell can carry it across.",
+   "Not a mechanism here.",
+   "It can, with help."
+  ],
+  "Transposons are best described as:": [
+   "They cannot replicate alone.",
+   "DNA segments that move within or between replicons.",
+   "Separate thing.",
+   "Not mobile."
+  ],
+  "Gene cassettes are integrated by:": [
+   "Moves transposons.",
+   "The integron's integrase inserts cassettes at attI.",
+   "Replication.",
+   "Not bacterial here."
+  ],
+  "Phenotypic variation is:": [
+   "It is not passed on genetically.",
+   "The genes do not change; expression adapts to conditions.",
+   "That is genotypic.",
+   "That transfers genes."
+  ],
+  "The spontaneous mutation rate is about:": [
+   "Far too high.",
+   "Per gene, roughly.",
+   "About one error per billion bases copied.",
+   "Far too low."
+  ],
+  "Antibiotics and resistance mutations:": [
+   "They do not create them.",
+   "Resistant mutants exist before exposure; the drug lets them grow.",
+   "They do occur.",
+   "It can also be chromosomal."
+  ],
+  "Combination therapy in tuberculosis works because mutations are:": [
+   "They are rare.",
+   "A mutant resistant to one drug is still killed by the other.",
+   "Not reliably.",
+   "They arise spontaneously."
+  ],
+  "Griffith's experiment demonstrated:": [
+   "Needs contact.",
+   "Dead virulent pneumococci transformed live harmless ones.",
+   "Needs a phage.",
+   "Different mechanism."
+  ],
+  "Transformation requires bacteria that are:": [
+   "Not needed.",
+   "Competent cells can take up free DNA.",
+   "Not needed.",
+   "Not needed."
+  ],
+  "Transduction uses:": [
+   "Conjugation.",
+   "A bacteriophage carries bacterial DNA to a new cell.",
+   "Transformation.",
+   "Not a transfer mechanism."
+  ],
+  "Conjugation requires:": [
+   "Donor and recipient must touch through the pilus.",
+   "Transduction.",
+   "Transformation.",
+   "Not involved."
+  ],
+  "Hfr bacteria have:": [
+   "They have one, integrated.",
+   "The F plasmid has inserted, so chromosomal genes transfer at high frequency.",
+   "Not so.",
+   "That is a lysogen."
+  ],
+  "Which is a natural transformable bacterium?": [
+   "Needs laboratory treatment.",
+   "Naturally competent, as in Griffith's work.",
+   "Not typical.",
+   "Not typical."
+  ]
+ },
+ "bacterio1-haemophilus": {
+  "On Gram stain, H. influenzae appears as:": [
+   "Gram-negative.",
+   "Small, variable Gram-negative rods.",
+   "Mycobacteria.",
+   "Neisseria."
+  ],
+  "X factor is:": [
+   "That is V factor.",
+   "Haemin, needed for cytochromes.",
+   "Not required.",
+   "Not a growth factor here."
+  ],
+  "V factor is:": [
+   "That is X factor.",
+   "NAD, heat-labile, released from lysed red cells.",
+   "Not required.",
+   "Not required."
+  ],
+  "H. influenzae grows on:": [
+   "Red cells are intact, so V factor is unavailable.",
+   "Heating lyses red cells and releases both factors.",
+   "It is inhibited.",
+   "For mycobacteria."
+  ],
+  "Satellitism of H. influenzae occurs around:": [
+   "Does not release V factor.",
+   "Staphylococcal haemolysis frees NAD, so colonies grow close by.",
+   "Not relevant.",
+   "Not relevant."
+  ],
+  "The Hib capsule is made of:": [
+   "Group A strep.",
+   "PRP, the basis of the conjugate vaccine.",
+   "Anthrax.",
+   "Gram-positive."
+  ],
+  "Hib invasive disease mainly affects children aged:": [
+   "Maternal antibody protects then.",
+   "After maternal antibody fades and before their own response matures.",
+   "Mostly protected.",
+   "Rare."
+  ],
+  "Acute epiglottitis presents with:": [
+   "Sudden and severe.",
+   "A child who cannot swallow, sits forward and has noisy breathing.",
+   "Not this.",
+   "Not this."
+  ],
+  "Non-typeable H. influenzae typically causes:": [
+   "That is Hib.",
+   "Mucosal infections: ear, sinus and chest.",
+   "That is Hib.",
+   "That is Hib."
+  ],
+  "Samples for Haemophilus should be:": [
+   "Cold kills it.",
+   "It is fragile; send it quickly at room temperature.",
+   "Kills it.",
+   "Kills it."
+  ],
+  "Serological diagnosis of H. influenzae infection is:": [
+   "Not used.",
+   "Culture and PCR are used instead.",
+   "Culture is.",
+   "That is streptococcal."
+  ],
+  "First-line treatment of Hib meningitis is:": [
+   "Resistance is common.",
+   "A third-generation cephalosporin crosses into the CSF.",
+   "Poor CNS cover.",
+   "For Gram-positives."
+  ],
+  "Ampicillin resistance in H. influenzae is mainly due to:": [
+   "A minority mechanism.",
+   "Most resistant strains make a β-lactamase.",
+   "Minor.",
+   "Not resistance."
+  ],
+  "Chemoprophylaxis for contacts of Hib disease is:": [
+   "Not used.",
+   "Rifampicin clears nasopharyngeal carriage.",
+   "Avoided in children.",
+   "Not used."
+  ],
+  "The Hib vaccine is immunogenic in infants because the PRP is:": [
+   "Not live.",
+   "Linking sugar to protein recruits T-cell help.",
+   "Not a toxoid.",
+   "Injected."
+  ]
+ },
+ "bacterio1-host": {
+  "A relationship in which both bacterium and host benefit is:": [
+   "One gains, the other is unaffected.",
+   "Both partners gain, as with gut flora making vitamin K.",
+   "One gains at the other's cost.",
+   "Living on dead matter."
+  ],
+  "Staphylococcus epidermidis on the skin is an example of:": [
+   "It does not harm healthy skin.",
+   "It gains, the host is unaffected.",
+   "Not on living skin.",
+   "No harm, no mutual gain."
+  ],
+  "Transient flora differs from resident flora because it:": [
+   "It sits on the surface.",
+   "Hand washing removes it; resident flora returns.",
+   "Resident flora does that.",
+   "It can be."
+  ],
+  "Which is normally sterile?": [
+   "Densely colonised.",
+   "Blood has no normal flora.",
+   "Colonised.",
+   "Colonised."
+  ],
+  "Virulence is best measured by:": [
+   "Only identifies.",
+   "The fewer organisms needed to infect, the more virulent.",
+   "Not a measure.",
+   "One factor only."
+  ],
+  "Staphylococcal protein A inhibits phagocytosis by:": [
+   "Leucocidin does that.",
+   "It grabs IgG the wrong way round, so phagocytes cannot read it.",
+   "Different mechanism.",
+   "Not its action."
+  ],
+  "Mycobacteria survive in macrophages by:": [
+   "Staphylococcal enzyme.",
+   "They stop the phagosome maturing and acidifying.",
+   "Not their mechanism.",
+   "Gram-negative."
+  ],
+  "E. coli adheres to bladder epithelium with:": [
+   "Movement.",
+   "FimH on type 1 pili binds bladder receptors.",
+   "Antiphagocytic.",
+   "Gram-positive."
+  ],
+  "IgA protease is produced by:": [
+   "Not its enzyme.",
+   "Mucosal pathogens that must get past secretory IgA.",
+   "No wall, different strategy.",
+   "Commensal."
+  ],
+  "A toxoid is:": [
+   "That is a live vaccine.",
+   "Formalin-treated toxin: no longer toxic, still immunogenic.",
+   "Not an antibody.",
+   "Endotoxin cannot be made into a toxoid."
+  ],
+  "The toxic part of endotoxin is:": [
+   "Gives the serotype.",
+   "Lipid A anchors LPS and triggers the toxic response.",
+   "Gram-positive wall.",
+   "Gram-positive."
+  ],
+  "Endotoxin is recognised by:": [
+   "TLR4 with CD14 and MD-2 binds lipid A.",
+   "Viral RNA.",
+   "Needs presentation.",
+   "Allergy."
+  ],
+  "A nosocomial infection appears:": [
+   "Then it is community-acquired.",
+   "48 hours or more after admission.",
+   "Any hospital care.",
+   "Any ward."
+  ],
+  "BCG is an example of vaccine made of:": [
+   "Tetanus and diphtheria.",
+   "A weakened strain of M. bovis.",
+   "Not killed.",
+   "Not a subunit."
+  ],
+  "A disease spreading across several continents is:": [
+   "Constantly present in an area.",
+   "Limited to one area or population.",
+   "A worldwide epidemic.",
+   "Isolated cases."
+  ]
+ },
+ "bacterio1-mycobacteria": {
+  "Mycobacteria are called acid-fast because they:": [
+   "Not their requirement.",
+   "Their waxy mycolic acids hold the stain against acid-alcohol.",
+   "Not their feature.",
+   "They are hardy."
+  ],
+  "The classic stain for mycobacteria is:": [
+   "They stain poorly.",
+   "Carbol fuchsin, then acid-alcohol, then methylene blue.",
+   "For blood parasites.",
+   "For Cryptococcus."
+  ],
+  "M. tuberculosis is:": [
+   "It needs oxygen.",
+   "It favours the well-ventilated lung apices.",
+   "Not its requirement.",
+   "Not its requirement."
+  ],
+  "The medium used to culture M. tuberculosis is:": [
+   "For Haemophilus.",
+   "An egg-based medium with malachite green.",
+   "For enterobacteria.",
+   "For Neisseria."
+  ],
+  "Colonies of M. tuberculosis appear after:": [
+   "Far too fast.",
+   "It divides every 18 to 24 hours, so culture is slow.",
+   "Far too fast.",
+   "Too long."
+  ],
+  "Transmission of tuberculosis is mainly:": [
+   "Not the route.",
+   "Droplet nuclei from coughing stay suspended in air.",
+   "Not the route.",
+   "Not the route."
+  ],
+  "In latent TB the bacilli are contained in a:": [
+   "Not the structure.",
+   "Macrophages, lymphocytes and giant cells wall it off.",
+   "Not its structure.",
+   "Not its structure."
+  ],
+  "A major virulence lipid of M. tuberculosis is:": [
+   "Gram-negative.",
+   "A cell-wall lipid that helps it resist killing.",
+   "Gram-positive.",
+   "Streptococcal."
+  ],
+  "Sputum for TB diagnosis is collected:": [
+   "Yield is too low.",
+   "Several early-morning samples give the best yield.",
+   "Not the method.",
+   "Only if sputum fails."
+  ],
+  "GeneXpert detects M. tuberculosis and resistance to:": [
+   "Not covered.",
+   "It finds rpoB mutations in under two hours.",
+   "Not covered.",
+   "Not covered."
+  ],
+  "The standard regimen for drug-susceptible TB is:": [
+   "Wrong order.",
+   "Four drugs for 2 months, then two for 4 months.",
+   "Prophylaxis only.",
+   "Far too short."
+  ],
+  "TB drugs are always combined to:": [
+   "Not the reason.",
+   "Combination kills the mutants resistant to each single drug.",
+   "Six months at least.",
+   "They still occur."
+  ],
+  "An indirect test for TB infection is:": [
+   "Direct.",
+   "It measures interferon-γ from the patient's own T cells.",
+   "Direct.",
+   "Direct."
+  ],
+  "MDR-TB treatment lasts at least:": [
+   "Far too short.",
+   "Standard regimen.",
+   "Long regimens run 15 months or more.",
+   "Too long."
+  ],
+  "BCG is given in Morocco:": [
+   "Too late.",
+   "At birth, before exposure.",
+   "Too late.",
+   "Too late."
+  ]
+ },
+ "bacterio1-mycoplasma": {
+  "Mycoplasmas are defined by:": [
+   "They have none.",
+   "No peptidoglycan, so they are pleomorphic and β-lactam resistant.",
+   "They form none.",
+   "Not acid-fast."
+  ],
+  "The mycoplasma membrane is unusual because it contains:": [
+   "They have none.",
+   "Cholesterol from the host stiffens the membrane.",
+   "Gram-positive.",
+   "Gram-negative."
+  ],
+  "Mycoplasmas are the smallest:": [
+   "They are cells.",
+   "The smallest free-living bacteria, about 0.3 µm.",
+   "Not fungi.",
+   "Not protozoa."
+  ],
+  "Mycoplasmas are naturally resistant to:": [
+   "They work.",
+   "No wall means no target.",
+   "They work.",
+   "They work."
+  ],
+  "M. pneumoniae typically causes:": [
+   "That is pneumococcus.",
+   "Mild, drawn-out pneumonia in young people.",
+   "Rare.",
+   "Ureaplasma."
+  ],
+  "An autoimmune phenomenon linked to M. pneumoniae is:": [
+   "Group A strep.",
+   "Cold agglutinins can cause haemolysis.",
+   "Group A strep.",
+   "One of several, but not the classic one."
+  ],
+  "Ureaplasma urealyticum causes:": [
+   "Not its site.",
+   "Urethritis, and chorioamnionitis in pregnancy.",
+   "Rare.",
+   "Rare."
+  ],
+  "M. hominis is associated with:": [
+   "Not its site.",
+   "Genital tract infections and postpartum fever.",
+   "Not its site.",
+   "Group A strep."
+  ],
+  "The gold standard diagnosis for M. pneumoniae is:": [
+   "Slow and difficult.",
+   "PCR on a respiratory sample.",
+   "It has no wall to stain.",
+   "Not diagnostic."
+  ],
+  "Culture of M. pneumoniae is rarely done because it:": [
+   "It takes weeks.",
+   "Weeks of growth on special media, with poor yield.",
+   "It needs special media.",
+   "It is not dangerous."
+  ],
+  "A medium used for mycoplasmas is:": [
+   "For enterobacteria.",
+   "SP-4 and PPLO media contain sterols.",
+   "For mycobacteria.",
+   "For Bordetella."
+  ],
+  "Serology for mycoplasma needs:": [
+   "One sample cannot show a rise.",
+   "A fourfold rise between two samples.",
+   "Not the sample.",
+   "Not the sample."
+  ],
+  "The mycoplasma toxin that ADP-ribosylates host proteins is:": [
+   "Pneumococcal.",
+   "CARDS toxin damages the airway epithelium.",
+   "Different organism.",
+   "E. coli."
+  ],
+  "Mycoplasmas attach to epithelium with:": [
+   "They have none.",
+   "A tip structure with P1 adhesin.",
+   "They have none.",
+   "They have none."
+  ],
+  "An effective drug for M. pneumoniae is:": [
+   "No wall to target.",
+   "Macrolides are first line, tetracyclines in adults.",
+   "No wall to target.",
+   "No wall to target."
+  ]
+ },
+ "bacterio1-pneumoniae": {
+  "On Gram stain, pneumococci appear as:": [
+   "Meningococci.",
+   "Pointed, in pairs, with a capsule halo.",
+   "Staphylococci.",
+   "Different shape."
+  ],
+  "Pneumococcal colonies on blood agar are:": [
+   "Group A strep.",
+   "Green discoloration around the colony.",
+   "Enterococci can be.",
+   "Not on blood agar."
+  ],
+  "A test separating pneumococcus from viridans streptococci is:": [
+   "Both negative.",
+   "Pneumococcus is inhibited by optochin; viridans is not.",
+   "For staphylococci.",
+   "For group B."
+  ],
+  "Bile solubility of pneumococcus is due to:": [
+   "Not the cause.",
+   "Bile salts activate its own autolysin, which dissolves it.",
+   "A toxin.",
+   "An enzyme."
+  ],
+  "The capsule protects pneumococcus by:": [
+   "Pneumolysin does that.",
+   "Without C3b, phagocytes cannot grip it.",
+   "Different enzyme.",
+   "It forms no spores."
+  ],
+  "Pneumococcal serotypes number more than:": [
+   "Far more.",
+   "Far more.",
+   "Over 90 capsular types, which is why vaccines cover a selection.",
+   "Too many."
+  ],
+  "C-reactive protein got its name from reacting with the pneumococcal:": [
+   "Type-specific.",
+   "CRP was found binding the C polysaccharide of the wall.",
+   "A toxin.",
+   "Streptococcal."
+  ],
+  "Pneumolysin is a:": [
+   "Separate.",
+   "A pore-forming toxin released on autolysis.",
+   "Not an adhesin.",
+   "Not iron uptake."
+  ],
+  "The commonest cause of community-acquired pneumonia is:": [
+   "Rare.",
+   "The leading bacterial cause at all ages.",
+   "Hospital.",
+   "Skin commensal."
+  ],
+  "Growth of pneumococcus is improved by:": [
+   "It is facultative.",
+   "A candle jar or CO₂ incubator helps it grow.",
+   "Inhibits it.",
+   "Dissolves it."
+  ],
+  "The pneumococcal urinary antigen test detects:": [
+   "That is PCR.",
+   "The C polysaccharide excreted in urine.",
+   "Not detected.",
+   "It detects antigen."
+  ],
+  "PCR for pneumococcus commonly targets:": [
+   "Staphylococcal.",
+   "The autolysin gene, specific to pneumococcus.",
+   "Group A.",
+   "E. coli."
+  ],
+  "Empirical treatment of pneumococcal meningitis is:": [
+   "Resistance is possible.",
+   "Cover for reduced penicillin susceptibility until sensitivity is known.",
+   "Poor CNS cover.",
+   "Poor CNS cover."
+  ],
+  "Penicillin resistance in pneumococcus is due to:": [
+   "It makes none.",
+   "Mosaic PBP genes lower the drug's affinity.",
+   "Not the mechanism.",
+   "Gram-positive."
+  ],
+  "The infant pneumococcal vaccine is:": [
+   "Not live.",
+   "Polysaccharide joined to a protein, so infants respond.",
+   "Not a toxoid.",
+   "Not whole cells."
+  ]
+ },
+ "bacterio1-pyogenes": {
+  "Streptococci differ from staphylococci by being:": [
+   "That is staphylococci.",
+   "No catalase, so no bubbles with peroxide.",
+   "Both are Gram-positive.",
+   "Only S. aureus is."
+  ],
+  "Lancefield grouping is based on:": [
+   "Used for pneumococcal typing.",
+   "The C carbohydrate in the cell wall.",
+   "That is emm typing.",
+   "A separate classification."
+  ],
+  "α-haemolysis is due to:": [
+   "That is β-haemolysis.",
+   "Partial lysis turns the agar green.",
+   "That is gamma.",
+   "Causes β-haemolysis."
+  ],
+  "S. pyogenes belongs to Lancefield group:": [
+   "Group A streptococcus.",
+   "S. agalactiae.",
+   "Animal strains mostly.",
+   "Enterococci."
+  ],
+  "S. pyogenes is sensitive to:": [
+   "Separates pneumococcus.",
+   "The bacitracin disc separates group A.",
+   "Separates staphylococci.",
+   "Gram-negative agent."
+  ],
+  "A CAMP-positive β-haemolytic streptococcus is:": [
+   "Bacitracin sensitive.",
+   "Group B: its CAMP factor enlarges staphylococcal haemolysis.",
+   "Alpha-haemolytic.",
+   "Group D."
+  ],
+  "The main antiphagocytic factor of S. pyogenes is:": [
+   "It has one, but M protein matters more.",
+   "M protein blocks complement deposition.",
+   "Staphylococcal.",
+   "Pneumococcal."
+  ],
+  "Scarlet fever is caused by:": [
+   "Antiphagocytic.",
+   "Superantigen toxins give the rash and strawberry tongue.",
+   "Breaks down clots.",
+   "Spreads infection."
+  ],
+  "Streptococcal toxic shock is driven by:": [
+   "Gram-negative.",
+   "Superantigens trigger a massive cytokine release.",
+   "Not the cause.",
+   "Not the cause."
+  ],
+  "Acute rheumatic fever follows untreated:": [
+   "Skin infection leads to nephritis, not rheumatic fever.",
+   "Only throat infection leads to rheumatic fever.",
+   "Not the trigger.",
+   "Not the trigger."
+  ],
+  "Post-streptococcal glomerulonephritis is due to:": [
+   "The bacteria are gone.",
+   "Complexes lodge in the glomeruli weeks later.",
+   "Not the mechanism.",
+   "That is rheumatic fever."
+  ],
+  "The drug of choice for S. pyogenes is:": [
+   "Not needed.",
+   "Still fully sensitive after decades.",
+   "Not first line.",
+   "Not active alone."
+  ],
+  "Pharyngitis is treated for 10 days mainly to:": [
+   "Fever settles sooner.",
+   "Full eradication prevents rheumatic fever.",
+   "A secondary benefit.",
+   "Already present if it occurs."
+  ],
+  "Clindamycin is added in necrotising fasciitis because it:": [
+   "It does not.",
+   "Blocking protein synthesis shuts down toxin production.",
+   "It acts on ribosomes.",
+   "It has some."
+  ],
+  "A rapid antigen test for GAS detects:": [
+   "That is PCR.",
+   "The group A carbohydrate from the swab.",
+   "Takes weeks to rise.",
+   "Not detected."
+  ]
+ },
+ "bacterio1-structure": {
+  "Bacterial ribosomes are:": [
+   "Eukaryotic.",
+   "70S, from 30S and 50S subunits; the target of many antibiotics.",
+   "A eukaryotic subunit.",
+   "Not a real size."
+  ],
+  "Prokaryotes lack:": [
+   "They have a chromosome.",
+   "Their DNA lies free in the cytoplasm.",
+   "They have 70S ribosomes.",
+   "They have one."
+  ],
+  "Bacteria divide by:": [
+   "Eukaryotic.",
+   "One cell splits into two identical cells.",
+   "Eukaryotic, for gametes.",
+   "Yeasts do that."
+  ],
+  "The bacterial capsule mainly helps bacteria to:": [
+   "Flagella do that.",
+   "Its slippery surface stops phagocytes gripping.",
+   "Pili do that.",
+   "Different structure."
+  ],
+  "The Hib and pneumococcal vaccines are based on:": [
+   "Flagellar protein.",
+   "Capsular sugars, conjugated to a protein for infants.",
+   "Gram-negative endotoxin.",
+   "Wall polymer."
+  ],
+  "Lipopolysaccharide (endotoxin) is found in:": [
+   "They have no outer membrane.",
+   "Only Gram-negative bacteria have LPS.",
+   "Not there.",
+   "Different molecule."
+  ],
+  "Teichoic acids are characteristic of:": [
+   "They have LPS instead.",
+   "They run through the thick peptidoglycan.",
+   "It has no wall.",
+   "Not cells."
+  ],
+  "β-lactam antibiotics act by binding:": [
+   "Aminoglycosides and macrolides do.",
+   "They block the enzymes that cross-link peptidoglycan.",
+   "Quinolones do.",
+   "Sulphonamides do."
+  ],
+  "The structure used to transfer plasmids is the:": [
+   "Movement.",
+   "The F pilus joins donor and recipient in conjugation.",
+   "Adhesion.",
+   "Protection."
+  ],
+  "Endospores are produced by:": [
+   "Gram-negative, no spores.",
+   "Gram-positive rods: Bacillus and Clostridium.",
+   "No spores.",
+   "No spores."
+  ],
+  "Strict anaerobes die in oxygen because they lack:": [
+   "They have those.",
+   "Without these enzymes, oxygen radicals kill them.",
+   "Many have one.",
+   "Not the reason."
+  ],
+  "MacConkey agar is:": [
+   "It is not enriched.",
+   "Bile salts select Gram-negatives; lactose separates them by colour.",
+   "For transport.",
+   "It has additives."
+  ],
+  "Chocolate agar is an example of:": [
+   "It selects nothing.",
+   "Heated blood releases X and V factors for fastidious bacteria.",
+   "Not for transport.",
+   "Not differential."
+  ],
+  "Semi-solid media are used to study:": [
+   "Blood agar does that.",
+   "Motile bacteria spread out from the stab line.",
+   "Needs lactose and an indicator.",
+   "Needs discs or dilutions."
+  ],
+  "The phase of fastest division is the:": [
+   "Adapting, little division.",
+   "Log phase: numbers double at a constant rate.",
+   "Growth balances death.",
+   "Numbers fall."
+  ]
+ },
+ "embryo1-fetal-period": {
+  "The embryo becomes a fetus at the end of week (after fertilisation):": [
+   "Still embryonic.",
+   "End of week 8, once organs are formed.",
+   "Already fetal.",
+   "Already fetal."
+  ],
+  "Pregnancy counted from fertilisation lasts about:": [
+   "Too short.",
+   "38 weeks from fertilisation, 40 from the last period.",
+   "From the last period.",
+   "Post-term."
+  ],
+  "Growth in length is fastest during months:": [
+   "Organ formation.",
+   "Months 3 to 5 for length.",
+   "Weight gain.",
+   "Weight gain."
+  ],
+  "At birth the head is about what fraction of body length?": [
+   "That is the early fetus.",
+   "Mid-fetal.",
+   "About a quarter at birth, an eighth in adults.",
+   "Adult-like."
+  ],
+  "Quickening is first felt around:": [
+   "Too early to feel.",
+   "Around 17 to 20 weeks, month 5.",
+   "Felt earlier.",
+   "Felt earlier."
+  ],
+  "Vernix caseosa is:": [
+   "That is lanugo.",
+   "A greasy layer protecting the skin from amniotic fluid.",
+   "That is meconium.",
+   "Different tissue."
+  ],
+  "Brown fat serves to:": [
+   "Not its role.",
+   "Non-shivering heat production in the newborn.",
+   "Lung cells do that.",
+   "Not its role."
+  ],
+  "Surfactant production begins around weeks:": [
+   "Too early.",
+   "From about week 20 to 24, adequate near term.",
+   "Amounts rise then.",
+   "Already present."
+  ],
+  "The age of viability is reached around weeks:": [
+   "Too early.",
+   "Too early.",
+   "About 26 to 28 weeks with modern care.",
+   "Well past it."
+  ],
+  "The bone marrow takes over haematopoiesis from the spleen by about:": [
+   "Liver phase.",
+   "Still liver and spleen.",
+   "Around week 28 the marrow takes over.",
+   "Already dominant."
+  ],
+  "Preterm birth is defined as birth before:": [
+   "That is very preterm.",
+   "Before 37 completed weeks.",
+   "Term.",
+   "Post-term."
+  ],
+  "Low birth weight is below:": [
+   "Very low birth weight.",
+   "Under 2,500 g.",
+   "Normal.",
+   "Macrosomia."
+  ],
+  "Small for gestational age means weight below the:": [
+   "Severely small.",
+   "Below the 10th percentile for age.",
+   "Not the cut-off.",
+   "Average."
+  ],
+  "Which is a cause of IUGR?": [
+   "Causes large babies.",
+   "A poorly working placenta starves the fetus.",
+   "Not a cause.",
+   "Not a cause."
+  ],
+  "Chorionic villus sampling mainly detects:": [
+   "Ultrasound does that.",
+   "It gives fetal cells for karyotype and genetic tests.",
+   "Ultrasound.",
+   "Ultrasound."
+  ]
+ },
+ "embryo1-folding": {
+  "The first sign of segmentation in the embryo is the formation of:": [
+   "Not segmental.",
+   "Paired blocks of paraxial mesoderm.",
+   "Also segmental, but later.",
+   "Later."
+  ],
+  "The number of somites is used to:": [
+   "Not possible.",
+   "Somite count dates the embryo in weeks 4 and 5.",
+   "Not a count.",
+   "Not a predictor."
+  ],
+  "Somites give rise to:": [
+   "From endoderm.",
+   "Sclerotome, myotome and dermatome.",
+   "From ectoderm.",
+   "From neural crest."
+  ],
+  "Which is a mesodermal derivative?": [
+   "Ectoderm.",
+   "The cortex is mesodermal; the medulla is neural crest.",
+   "Ectoderm.",
+   "Endoderm."
+  ],
+  "After the head fold, the septum transversum lies:": [
+   "Before folding.",
+   "Folding carries the heart forward, leaving the septum behind it.",
+   "Not its position.",
+   "Ventral."
+  ],
+  "The tail fold brings which structure ventrally?": [
+   "The head fold does that.",
+   "The stalk and allantois swing to the ventral side.",
+   "Head end.",
+   "Stays axial."
+  ],
+  "The midgut communicates with the umbilical vesicle through the:": [
+   "Runs in the stalk.",
+   "The vitelline (omphaloenteric) duct.",
+   "From the allantois.",
+   "Carries vessels."
+  ],
+  "The intraembryonic coelom gives the:": [
+   "From the epiblast.",
+   "Pericardial, pleural and peritoneal cavities.",
+   "Extraembryonic.",
+   "Extraembryonic."
+  ],
+  "The first site of haematopoiesis is the:": [
+   "Takes over later.",
+   "The yolk sac, from week 3.",
+   "Later still.",
+   "Last."
+  ],
+  "The liver produces blood from:": [
+   "Yolk sac period.",
+   "Week 6 until birth, with the spleen helping.",
+   "Bone marrow takes over then.",
+   "It stops around birth."
+  ],
+  "Physiological umbilical herniation appears in week:": [
+   "Too early.",
+   "Week 6, when the gut outgrows the abdomen.",
+   "It returns then.",
+   "Already back."
+  ],
+  "The heart starts pumping in week:": [
+   "Too early.",
+   "Around day 21 to 22, in week 4.",
+   "Already beating.",
+   "Already beating."
+  ],
+  "The period most sensitive to teratogens is:": [
+   "All or nothing then.",
+   "Weeks 3 to 8, while organs form.",
+   "Growth, less malformation.",
+   "Organs are formed."
+  ],
+  "Fetal alcohol syndrome includes:": [
+   "The opposite.",
+   "Small head, poor growth and typical facial features.",
+   "Not typical.",
+   "Not typical."
+  ],
+  "Folding in the horizontal plane forms the:": [
+   "Longitudinal plane.",
+   "The lateral folds close the ventral body wall.",
+   "Longitudinal plane.",
+   "From ectoderm."
+  ]
+ },
+ "embryo1-gametogenesis": {
+  "Gametes are the only cells that are:": [
+   "Body cells are diploid.",
+   "Meiosis halves the number: 23 chromosomes.",
+   "Abnormal.",
+   "Abnormal."
+  ],
+  "Crossing-over occurs during:": [
+   "Homologues pair and swap segments.",
+   "Chromatids separate.",
+   "Chromatids separate.",
+   "No pairing then."
+  ],
+  "Homologous chromosomes separate in:": [
+   "Mitosis separates chromatids.",
+   "Anaphase I separates the pairs.",
+   "Separates sister chromatids.",
+   "DNA is copied."
+  ],
+  "Spermatogenesis begins:": [
+   "Spermatogonia rest until puberty.",
+   "At puberty, and continues for life.",
+   "It waits for puberty.",
+   "Oogenesis starts then, not this."
+  ],
+  "Sperm become motile and able to fertilise in the:": [
+   "Made there, but not yet motile.",
+   "They mature in the epididymis.",
+   "Just a passage.",
+   "Adds fluid only."
+  ],
+  "The primary spermatocyte has:": [
+   "That is a spermatid.",
+   "Diploid, with DNA already doubled.",
+   "That is a secondary spermatocyte.",
+   "That is a spermatogonium before S phase."
+  ],
+  "Spermiogenesis involves:": [
+   "Those come earlier.",
+   "The round spermatid reshapes into a sperm, with no division.",
+   "Comes before.",
+   "That is oogenesis."
+  ],
+  "Residual cytoplasm of spermatids is phagocytosed by:": [
+   "Make testosterone.",
+   "Sertoli cells nurse the germ cells.",
+   "Contract the tubule.",
+   "Not their role."
+  ],
+  "Primary oocytes are arrested in:": [
+   "The secondary oocyte waits there.",
+   "Held in prophase I from fetal life until ovulation.",
+   "Not an arrest point.",
+   "Not an arrest point."
+  ],
+  "The ovulated cell is a:": [
+   "Meiosis I finishes before ovulation.",
+   "A secondary oocyte, blocked in metaphase II.",
+   "Meiosis II ends only if fertilised.",
+   "Oogonia are gone before birth."
+  ],
+  "The follicle with a single antrum is the:": [
+   "No antrum.",
+   "No antrum.",
+   "Small spaces fuse into one antrum in the mature follicle.",
+   "After ovulation."
+  ],
+  "One primary oocyte gives:": [
+   "That is spermatogenesis.",
+   "One ovum keeps the cytoplasm; polar bodies are discarded.",
+   "Only one ovum.",
+   "Only one ovum."
+  ],
+  "Capacitation takes place in the:": [
+   "Maturation, not capacitation.",
+   "Secretions there strip the sperm surface.",
+   "Before ejaculation.",
+   "Adds fluid."
+  ],
+  "The acrosome reaction allows the sperm to:": [
+   "Motility is separate.",
+   "Released enzymes digest a path through the zona.",
+   "Sperm do not divide.",
+   "Already haploid."
+  ],
+  "Fertilisation usually occurs in the:": [
+   "Too late; the blastocyst arrives there.",
+   "In the ampulla of the tube.",
+   "Ovulation happens there.",
+   "Only a passage."
+  ]
+ },
+ "embryo1-gastrulation": {
+  "The first sign of gastrulation is the:": [
+   "Comes after.",
+   "A groove appears on the epiblast.",
+   "Comes later.",
+   "Come later."
+  ],
+  "Gastrulation forms:": [
+   "Two existed before.",
+   "Ectoderm, mesoderm and endoderm.",
+   "That is neurulation.",
+   "From trophoblast."
+  ],
+  "The primitive node lies at the:": [
+   "The streak grows from caudal to cranial.",
+   "The node sits at the cranial end.",
+   "A separate structure.",
+   "A separate structure."
+  ],
+  "The germ layer made by the epiblast left on the surface is the:": [
+   "Replaces the hypoblast.",
+   "Comes from migrating cells.",
+   "The surface epiblast becomes ectoderm.",
+   "Displaced by endoderm."
+  ],
+  "Which region stays bilaminar?": [
+   "Mesoderm structure.",
+   "No mesoderm there, so it stays two-layered.",
+   "Ectoderm thickens.",
+   "Mesoderm."
+  ],
+  "The most common tumour of newborns is:": [
+   "Common, but not the first.",
+   "Sacrococcygeal teratoma, from primitive streak remnants.",
+   "Later in childhood.",
+   "Later."
+  ],
+  "The primary inducer of the neural plate is the:": [
+   "Not the inducer.",
+   "The notochord signals the overlying ectoderm.",
+   "Not the inducer.",
+   "Not the inducer."
+  ],
+  "The notochord persists in the adult as the:": [
+   "From the neural tube.",
+   "Only as the nucleus pulposus of the discs.",
+   "From mesenchyme.",
+   "Not from the notochord."
+  ],
+  "The neural tube forms the:": [
+   "From the neural crest.",
+   "The central nervous system.",
+   "From mesoderm.",
+   "From ectoderm, not the tube."
+  ],
+  "Which derives from the neural crest?": [
+   "From mesoderm.",
+   "The medulla's chromaffin cells.",
+   "From surface ectoderm.",
+   "From neural tube (optic cup)."
+  ],
+  "Schwann cells and melanocytes come from the:": [
+   "Not their origin.",
+   "Neural crest cells migrate widely.",
+   "Not their origin.",
+   "Not their origin."
+  ],
+  "Anencephaly results from failure of closure of the:": [
+   "That gives spina bifida.",
+   "The brain end stays open.",
+   "Not involved.",
+   "Not involved."
+  ],
+  "Abortion is defined as termination of pregnancy before:": [
+   "Early abortion.",
+   "Before 20 weeks (or under 500 g).",
+   "Already viable.",
+   "Preterm birth."
+  ],
+  "The embryonic period extends from implantation to:": [
+   "Organs are still forming.",
+   "Week 8; the fetal period follows.",
+   "Already fetal.",
+   "Already fetal."
+  ],
+  "The prechordal plate is a signalling centre for the:": [
+   "The node governs the tail end.",
+   "It induces the forebrain and eyes.",
+   "Limb fields signal separately.",
+   "Not its role."
+  ]
+ },
+ "embryo1-git": {
+  "The stomodeum is separated from the pharynx by the:": [
+   "At the other end.",
+   "The oropharyngeal membrane breaks down in week 4.",
+   "Not a membrane.",
+   "Divides the cloaca."
+  ],
+  "Oesophageal atresia is most often associated with:": [
+   "A separate defect.",
+   "Over 85% have a fistula to the trachea.",
+   "Wall defect.",
+   "Vitelline remnant."
+  ],
+  "Oesophageal atresia in pregnancy typically causes:": [
+   "Renal causes.",
+   "The fetus cannot swallow fluid, so it builds up.",
+   "Not related.",
+   "Not related."
+  ],
+  "The greater curvature of the stomach forms because the:": [
+   "Becomes the lesser curvature.",
+   "The dorsal border grows faster.",
+   "Not the cause.",
+   "Not the cause."
+  ],
+  "The stomach rotates around its long axis by:": [
+   "90° clockwise, so the left side faces forward.",
+   "Not the rotation.",
+   "That is the midgut.",
+   "Not enough."
+  ],
+  "The duodenum becomes:": [
+   "It loses its mesentery.",
+   "Pressed against the back wall as the stomach rotates.",
+   "Partly foregut, partly midgut.",
+   "Not hindgut."
+  ],
+  "The hepatic diverticulum grows into the:": [
+   "Not its site.",
+   "It grows into the septum transversum.",
+   "Hindgut end.",
+   "Not its site."
+  ],
+  "Bile secretion by the fetal liver begins around week:": [
+   "Liver bud forms.",
+   "Still forming.",
+   "Bile from about week 12 colours meconium.",
+   "Already secreting."
+  ],
+  "The spleen develops in the:": [
+   "Liver and lesser omentum.",
+   "Mesenchyme of the dorsal mesogastrium.",
+   "Liver.",
+   "Not its site."
+  ],
+  "The physiological umbilical hernia returns by week:": [
+   "It is leaving then.",
+   "Still outside.",
+   "The gut returns in week 10.",
+   "Already back."
+  ],
+  "The midgut rotates in total:": [
+   "That is the stomach.",
+   "Part of the total.",
+   "270° anticlockwise around the superior mesenteric artery.",
+   "Too much."
+  ],
+  "Meckel's diverticulum is a remnant of the:": [
+   "Gives the urachus.",
+   "The vitelline duct, in about 2% of people.",
+   "From the allantois.",
+   "Hindgut end."
+  ],
+  "The epithelium of the urinary bladder comes from the:": [
+   "Upper gut.",
+   "Mid gut.",
+   "From the hindgut's urogenital sinus.",
+   "Gives the muscle, not the lining."
+  ],
+  "A defect with gut herniating through a membrane-covered umbilical sac is:": [
+   "No covering membrane.",
+   "Covered by amnion and peritoneum, at the umbilicus.",
+   "Skin-covered, later.",
+   "Vitelline remnant."
+  ],
+  "Hirschsprung disease results from failure of migration of:": [
+   "Not involved.",
+   "No ganglion cells, so the segment cannot relax.",
+   "Lining only.",
+   "Not involved."
+  ]
+ },
+ "embryo1-implantation": {
+  "The first cleavage stage with a cavity is the:": [
+   "A single cell.",
+   "Solid ball of cells.",
+   "Too general.",
+   "The blastocyst has a cavity, the blastocoele."
+  ],
+  "Which structure prevents implantation in the uterine tube?": [
+   "Supports the endometrium.",
+   "The zona keeps the embryo from sticking until it hatches.",
+   "Prepares the endometrium.",
+   "Maintains the corpus luteum."
+  ],
+  "The trophoblast layer that forms new cells is the:": [
+   "Part of the embryo.",
+   "Part of the embryo.",
+   "Has no cell borders and does not divide.",
+   "Cytotrophoblast cells divide and feed the syncytium."
+  ],
+  "β-hCG is secreted by the:": [
+   "More precisely, one layer.",
+   "It divides but does not make hCG.",
+   "The syncytiotrophoblast makes hCG.",
+   "Not its role."
+  ],
+  "The main function of the decidual reaction is:": [
+   "Trophoblast does that.",
+   "Glycogen-rich cells feed the embryo and shield it from the mother's immunity.",
+   "Part of it, not the main point.",
+   "Amnion comes from the epiblast."
+  ],
+  "The cavity that forms the fetus's water bag is the:": [
+   "The amniotic cavity fills with fluid around the fetus.",
+   "Becomes obliterated.",
+   "Yolk sac.",
+   "Becomes the yolk sac."
+  ],
+  "Progesterone given to prevent miscarriage acts on receptors in the:": [
+   "It keeps the endometrium ready.",
+   "Not the target.",
+   "Not the target.",
+   "Not the target."
+  ],
+  "Which is a result of fertilisation?": [
+   "The zygote is diploid.",
+   "The sperm brings X or Y.",
+   "Meiosis I is already finished.",
+   "That comes later."
+  ],
+  "Immediately after sperm entry:": [
+   "The zona reaction blocks other sperm.",
+   "Meiosis II is completed.",
+   "It is maintained by hCG.",
+   "That takes days."
+  ],
+  "The bilaminar disc is made of:": [
+   "Those come at gastrulation.",
+   "Epiblast above, hypoblast below.",
+   "Those are trophoblast.",
+   "Membranes, not the disc."
+  ],
+  "The uteroplacental circulation begins when:": [
+   "Eroded vessels fill the lacunae in week 2.",
+   "Week 4.",
+   "Week 12.",
+   "Later."
+  ],
+  "At the end of week 2 the only connection between embryo and trophoblast is the:": [
+   "Forms later from the stalk.",
+   "The connecting stalk, future umbilical cord.",
+   "Appears later.",
+   "Forms at gastrulation."
+  ],
+  "The most common site of ectopic pregnancy is the:": [
+   "Rare.",
+   "About 95% are tubal, mostly in the ampulla.",
+   "Rare.",
+   "Rare."
+  ],
+  "Implantation begins around:": [
+   "Fertilisation day.",
+   "About day 6, when the blastocyst hatches.",
+   "Already complete.",
+   "Far too late."
+  ],
+  "A missed period with low β-hCG raises suspicion of:": [
+   "Raises hCG.",
+   "Low or slow-rising hCG suggests an ectopic.",
+   "Very high hCG.",
+   "hCG rises steadily."
+  ]
+ },
+ "embryo1-membranes": {
+  "Which is NOT a fetal membrane?": [
+   "Fetal.",
+   "Fetal.",
+   "Fetal.",
+   "Maternal tissue."
+  ],
+  "Amniotic fluid volume at 37 weeks is about:": [
+   "Early pregnancy.",
+   "Mid pregnancy.",
+   "About 800 to 1,000 mL at term.",
+   "Too much."
+  ],
+  "Polyhydramnios is defined as more than:": [
+   "Normal.",
+   "Upper normal.",
+   "Above 2,000 mL.",
+   "Far too much."
+  ],
+  "Oligohydramnios is typical of:": [
+   "Causes polyhydramnios.",
+   "No fetal urine, so little fluid.",
+   "Polyhydramnios.",
+   "Polyhydramnios."
+  ],
+  "A major complication of oligohydramnios is:": [
+   "Not related.",
+   "Without fluid, the lungs cannot grow.",
+   "Not related.",
+   "Not related."
+  ],
+  "Primordial germ cells first appear in the:": [
+   "They migrate there later.",
+   "In the yolk sac wall, then migrate.",
+   "Not their site.",
+   "Not their site."
+  ],
+  "The allantois becomes the:": [
+   "Those carry the obliterated umbilical arteries.",
+   "The urachus, then the median umbilical ligament.",
+   "From the umbilical vein.",
+   "From the ductus venosus."
+  ],
+  "In the first trimester fetal age is best estimated by:": [
+   "Used later.",
+   "Crown-rump length is most accurate early.",
+   "Used later.",
+   "Not used."
+  ],
+  "Chorionic villus sampling is performed at:": [
+   "Too early, risk of limb defects.",
+   "10 to 12 weeks.",
+   "That is amniocentesis.",
+   "Too late."
+  ],
+  "Amniocentesis is usually performed at:": [
+   "Too little fluid.",
+   "15 to 18 weeks.",
+   "Too late for most tests.",
+   "Too late."
+  ],
+  "A raised amniotic AFP suggests:": [
+   "Lowers AFP.",
+   "Leaking fetal AFP from an open defect.",
+   "Raises it, but not the key answer.",
+   "AFP would be normal."
+  ],
+  "Low maternal serum AFP is associated with:": [
+   "Raises AFP.",
+   "Low AFP is part of the Down screening profile.",
+   "Raises AFP.",
+   "Raises AFP."
+  ],
+  "Cordocentesis samples:": [
+   "Amniocentesis.",
+   "Fetal blood from the umbilical vein.",
+   "CVS.",
+   "Not the fetus."
+  ],
+  "Spectrophotometric study of amniotic fluid assesses:": [
+   "Different test.",
+   "Bilirubin in the fluid shows how severe the haemolysis is.",
+   "Different test.",
+   "AFP does that."
+  ],
+  "The amniochorionic membrane is formed by fusion of:": [
+   "The yolk sac shrinks.",
+   "Amnion and chorion fuse as the amniotic cavity expands.",
+   "They appose, not fuse to form it.",
+   "Not the pair."
+  ]
+ },
+ "embryo1-placenta": {
+  "The placenta and fetal membranes develop from the:": [
+   "Becomes the embryo.",
+   "Trophoblast forms the placenta and membranes.",
+   "Part of the embryo.",
+   "Part of the embryo."
+  ],
+  "The fetal part of the placenta is the:": [
+   "Maternal.",
+   "The villous chorion under the implantation site.",
+   "The smooth chorion regresses.",
+   "Maternal."
+  ],
+  "The maternal part of the placenta is the:": [
+   "The decidua under the embryo.",
+   "Lines the rest of the uterus.",
+   "Fetal.",
+   "Fetal."
+  ],
+  "The placenta is fully developed by week:": [
+   "Still forming.",
+   "Still forming.",
+   "Fully formed and working by about week 12.",
+   "Already complete."
+  ],
+  "The umbilical vein carries:": [
+   "That is the arteries.",
+   "One vein carries oxygen-rich blood to the fetus.",
+   "Blood stays separate.",
+   "Not lymph."
+  ],
+  "How many umbilical arteries are normally present?": [
+   "A single artery suggests malformations.",
+   "Two arteries and one vein.",
+   "Not normal.",
+   "Not normal."
+  ],
+  "Maternal blood enters the intervillous space through the:": [
+   "Fetal vessels.",
+   "Eroded spiral arteries of the endometrium.",
+   "Fetal vessels.",
+   "Drain it."
+  ],
+  "The volume of maternal blood in the intervillous space at term is about:": [
+   "Too little.",
+   "About 150 mL, replaced several times a minute.",
+   "Too much.",
+   "Too much."
+  ],
+  "The umbilical vessels are embedded in:": [
+   "Maternal tissue.",
+   "Wharton's jelly stops the cord kinking.",
+   "Surrounds the cord.",
+   "Membrane."
+  ],
+  "hCG is produced by the:": [
+   "It divides, but does not secrete hCG.",
+   "The syncytiotrophoblast.",
+   "Maternal.",
+   "Not its role."
+  ],
+  "Which is NOT a layer of the early placental barrier?": [
+   "A layer.",
+   "A layer early on.",
+   "Maternal tissue, outside the barrier.",
+   "A layer."
+  ],
+  "A hydatidiform mole can become:": [
+   "Germ cell tumour.",
+   "A malignant trophoblastic tumour.",
+   "Neural crest tumour.",
+   "Lymphoid."
+  ],
+  "Dizygotic twins have:": [
+   "Monozygotic pattern.",
+   "Two eggs, two sets of membranes.",
+   "Monozygotic.",
+   "Not the pattern."
+  ],
+  "The commonest arrangement in monozygotic twins is:": [
+   "Splitting in the first 3 days.",
+   "About two thirds: split between days 4 and 8.",
+   "Rare, late split.",
+   "Very rare."
+  ],
+  "Haemolytic disease of the newborn is caused by maternal:": [
+   "IgM does not cross.",
+   "IgG anti-D crosses and destroys fetal red cells.",
+   "Not involved.",
+   "Not the cause."
+  ]
+ },
+ "hemato1-anaemias": {
+  "According to WHO, anaemia in an adult woman is Hb below:": [
+   "Too high.",
+   "That is pregnancy.",
+   "12 g/dL in non-pregnant women.",
+   "That is men."
+  ],
+  "The most noticeable symptom of anaemia is:": [
+   "Tiredness, with pallor and breathlessness on effort.",
+   "Suggests infection.",
+   "Not typical.",
+   "Not typical."
+  ],
+  "The reticulocyte count reflects:": [
+   "It rises in haemolysis, but it measures production.",
+   "High means the marrow is responding; low means it is not.",
+   "Ferritin does.",
+   "Measured directly."
+  ],
+  "Which tests suggest haemolysis?": [
+   "LDH and bilirubin rise, haptoglobin falls.",
+   "Not related.",
+   "Iron studies.",
+   "Vitamin levels."
+  ],
+  "A microcytic anaemia has an MCV below:": [
+   "Normal.",
+   "Clearly below.",
+   "Below 80 fL.",
+   "Macrocytic."
+  ],
+  "Which is a cause of microcytic anaemia?": [
+   "Macrocytic.",
+   "Usually normocytic.",
+   "Normocytic.",
+   "Reduced globin chains make small, pale cells."
+  ],
+  "Which is a cause of macrocytic anaemia?": [
+   "Impaired DNA synthesis makes large red cells.",
+   "Microcytic.",
+   "Microcytic.",
+   "Microcytic."
+  ],
+  "The most common nutritional deficiency in the world is:": [
+   "Less common.",
+   "Less common.",
+   "Common, but iron leads.",
+   "Iron deficiency affects about a quarter of the world."
+  ],
+  "Which lab profile fits iron deficiency anaemia?": [
+   "Not the picture.",
+   "Small, pale cells with empty stores.",
+   "B12 deficiency.",
+   "Not the picture."
+  ],
+  "Pica is:": [
+   "Not pica.",
+   "Not pica.",
+   "Not pica.",
+   "Craving ice, clay or starch, classic in iron deficiency."
+  ],
+  "The usual adult oral iron dose is:": [
+   "Too low.",
+   "A paediatric dose.",
+   "100 to 200 mg of elemental iron daily.",
+   "Too high."
+  ],
+  "Oral iron should be taken:": [
+   "Antacids block absorption.",
+   "Acid and vitamin C help absorption.",
+   "Calcium blocks it.",
+   "Tannins block it."
+  ],
+  "After Hb normalises, iron should be continued for:": [
+   "Stores are still empty.",
+   "To refill the stores.",
+   "Too short.",
+   "Too long."
+  ],
+  "Folate stores in the liver last about:": [
+   "That is B12, roughly.",
+   "Too short.",
+   "Too long.",
+   "Only a few months, so deficiency appears fast."
+  ],
+  "The most frequent cause of B12 deficiency is:": [
+   "Raises folate needs.",
+   "Can contribute.",
+   "Autoimmune loss of intrinsic factor.",
+   "A cause, but less frequent."
+  ]
+ },
+ "hemato1-b9-b12": {
+  "B9 and B12 are essential for the synthesis of:": [
+   "Not their role.",
+   "Indirectly.",
+   "Not their role.",
+   "Thymidine synthesis needs folate; B12 recycles folate."
+  ],
+  "Deficiency causes which type of anaemia?": [
+   "Nuclear maturation lags behind the cytoplasm, so cells are large.",
+   "Marrow failure.",
+   "Red cell destruction.",
+   "Iron deficiency."
+  ],
+  "The main dietary sources of folate are:": [
+   "Also, but greens are richest.",
+   "Little folate.",
+   "None.",
+   "Green vegetables, liver and legumes."
+  ],
+  "Daily folate needs in pregnancy are about:": [
+   "Non-pregnant need.",
+   "Needs roughly double in pregnancy.",
+   "Far too much.",
+   "That is a treatment dose."
+  ],
+  "Folate supplementation in pregnancy prevents:": [
+   "Not its main role.",
+   "Taken before conception and early on, it prevents spina bifida.",
+   "Not its role.",
+   "It does that too, but the key point is prevention of defects."
+  ],
+  "Folate is absorbed mainly in the:": [
+   "No absorption.",
+   "No absorption.",
+   "The upper small bowel.",
+   "That is B12."
+  ],
+  "Folate circulates in plasma as:": [
+   "The active intracellular form.",
+   "Methyl-THF, which needs B12 to be freed.",
+   "A DNA precursor.",
+   "The synthetic supplement form."
+  ],
+  "Which enzyme needs vitamin B12?": [
+   "It transfers the methyl group, linking B12 and folate.",
+   "Pentose pathway.",
+   "Folate dependent.",
+   "Folate dependent."
+  ],
+  "Vitamin B12 contains which metal?": [
+   "Not present.",
+   "Cobalamin has cobalt at its centre.",
+   "Not present.",
+   "In haem, not B12."
+  ],
+  "Intrinsic factor is secreted by:": [
+   "Gastric parietal cells, which also make acid.",
+   "Mucus.",
+   "Not a source.",
+   "Pepsinogen."
+  ],
+  "B12 is absorbed in the:": [
+   "No absorption.",
+   "Not there.",
+   "Not there.",
+   "The IF-B12 complex binds receptors in the terminal ileum."
+  ],
+  "Pernicious anaemia is caused by:": [
+   "Different anaemia.",
+   "Autoimmune gastritis destroys parietal cells, so B12 cannot be absorbed.",
+   "A cause of deficiency, but not pernicious anaemia.",
+   "Not a cause."
+  ],
+  "Why does B12 deficiency take years to develop?": [
+   "Stores last 3 to 5 years.",
+   "It must come from food.",
+   "Liver stores.",
+   "Absorption is slow and limited."
+  ],
+  "Which feature distinguishes B12 from folate deficiency?": [
+   "Both.",
+   "Both.",
+   "Both.",
+   "Only B12 deficiency damages the cord and nerves."
+  ]
+ },
+ "hemato1-bleeding": {
+  "The best predictor of a bleeding disorder is:": [
+   "Can be normal.",
+   "A careful bleeding history outperforms screening tests.",
+   "Can be normal.",
+   "Poorly reproducible."
+  ],
+  "Haemarthrosis suggests:": [
+   "Gives mucosal bleeding.",
+   "Bleeding into joints points to haemophilia.",
+   "Not typical.",
+   "Not normal."
+  ],
+  "Petechiae and gum bleeding suggest:": [
+   "Deep bleeding.",
+   "Platelet or vessel problems bleed into skin and mucosae.",
+   "Rare.",
+   "Causes mixed defects."
+  ],
+  "Bleeding after circumcision or from the umbilical stump suggests:": [
+   "Appears later in life.",
+   "Bleeding from the first days points to an inherited disorder.",
+   "Not in a newborn.",
+   "Not normal."
+  ],
+  "The ISTH-BAT is:": [
+   "A questionnaire.",
+   "A standard scored bleeding questionnaire.",
+   "Not a drug.",
+   "Not a factor."
+  ],
+  "History and examination together detect a haemostatic disorder with about:": [
+   "Better than that.",
+   "They pick up most disorders before any test.",
+   "Nothing is perfect.",
+   "Far better."
+  ],
+  "Tranexamic acid works by:": [
+   "Factor concentrate does.",
+   "It blocks lysine sites on plasminogen, so the clot is not dissolved.",
+   "Not its action.",
+   "Warfarin does."
+  ],
+  "Von Willebrand disease affects about:": [
+   "Too common.",
+   "About 1 in 1,000 are symptomatic.",
+   "Too rare.",
+   "Too rare."
+  ],
+  "The most common type of VWD is:": [
+   "About 75%: partial quantitative deficiency.",
+   "Qualitative defects.",
+   "Complete deficiency, rare.",
+   "Does not exist."
+  ],
+  "The most severe VWD type is:": [
+   "Mild.",
+   "A qualitative defect.",
+   "No VWF at all, with very low factor VIII.",
+   "Mild, binds factor VIII poorly."
+  ],
+  "Bleeding disorders rank as which cause of haematology consultation?": [
+   "Anaemia leads.",
+   "Second after anaemia.",
+   "Higher.",
+   "Common."
+  ],
+  "Which is a first-line screening test?": [
+   "Second line.",
+   "Specific test.",
+   "PT, aPTT, fibrinogen and platelet count come first.",
+   "Specialised."
+  ],
+  "Which drugs should VWD patients avoid?": [
+   "Safe, and preferred.",
+   "Aspirin and NSAIDs worsen bleeding.",
+   "Used to treat it.",
+   "Used to treat it."
+  ]
+ },
+ "hemato1-cbc": {
+  "A CBC sample is collected in a tube containing:": [
+   "The blood would clot.",
+   "For coagulation tests.",
+   "EDTA preserves cell shape and prevents clotting.",
+   "For other tests."
+  ],
+  "A CBC sample is rejected if it is:": [
+   "Clots give false low counts, and old samples distort cells.",
+   "Required.",
+   "A normal volume.",
+   "Correct."
+  ],
+  "Anaemia in an adult man is Hb below:": [
+   "WHO threshold for men.",
+   "Too low.",
+   "Too high.",
+   "That is for women."
+  ],
+  "The normal MCV is:": [
+   "Macrocytic.",
+   "Far too high.",
+   "The normocytic range.",
+   "Microcytic."
+  ],
+  "An MCV above 120 fL suggests:": [
+   "Microcytic.",
+   "Microcytic.",
+   "Clearly raised.",
+   "Marked macrocytosis points to B12 or folate deficiency."
+  ],
+  "Hypochromia is defined by an MCHC below:": [
+   "Below 32 g/dL the cells look pale.",
+   "Above normal.",
+   "Normal.",
+   "That is MCH."
+  ],
+  "An RDW above 15% indicates:": [
+   "That is MCHC.",
+   "That is shape.",
+   "Only one direction.",
+   "RDW measures variation in cell size."
+  ],
+  "Variation in red cell shape is called:": [
+   "Pale cells.",
+   "Varied shapes: sickle, tear-drop, schistocytes.",
+   "Too many red cells.",
+   "Varied size."
+  ],
+  "The normal WBC count is:": [
+   "Platelets.",
+   "Leukopenia.",
+   "Leukocytosis.",
+   "4 to 10 × 10⁹/L."
+  ],
+  "Agranulocytosis is a neutrophil count below:": [
+   "That is neutropenia.",
+   "Normal.",
+   "Below 0.5 G/L the infection risk is severe.",
+   "Mild neutropenia."
+  ],
+  "The white cell differential should be interpreted as:": [
+   "A percentage can mislead if the total is abnormal.",
+   "Multiply the percentage by the total count.",
+   "Not done.",
+   "Not done."
+  ],
+  "Eosinophilia is defined as eosinophils above:": [
+   "Marked.",
+   "Above 0.4 to 0.5 G/L.",
+   "Normal.",
+   "Far above."
+  ],
+  "The normal platelet count is:": [
+   "Raised.",
+   "Low.",
+   "That is white cells.",
+   "150 to 400 × 10⁹/L."
+  ],
+  "During pregnancy, the accepted lower Hb limit is about:": [
+   "Too low.",
+   "Too high.",
+   "Plasma volume rises, so the threshold is lower.",
+   "Non-pregnant threshold."
+  ],
+  "When is a blood smear mandatory?": [
+   "At any age.",
+   "Abnormal counts or analyser flags need a human look.",
+   "It is needed.",
+   "Any abnormality."
+  ]
+ },
+ "hemato1-coagulation": {
+  "Coagulation ends with the conversion of:": [
+   "Thrombin cuts fibrinogen; fibrin forms the mesh.",
+   "Fibrinolysis.",
+   "Wrong order.",
+   "An early step."
+  ],
+  "Which factors are called labile?": [
+   "Stable.",
+   "V and VIII lose activity in stored plasma.",
+   "Contact factors.",
+   "Stable."
+  ],
+  "Which are vitamin K-dependent factors?": [
+   "Not vitamin K dependent.",
+   "Contact factors.",
+   "Plus proteins C and S.",
+   "Not vitamin K dependent."
+  ],
+  "Warfarin works by:": [
+   "Fibrinolytics do.",
+   "Heparin does.",
+   "Antiplatelets do.",
+   "It blocks vitamin K epoxide reductase, so factors cannot be carboxylated."
+  ],
+  "The tenase complex consists of:": [
+   "Factor IXa with VIIIa on a phospholipid surface activates factor X.",
+   "The final step.",
+   "Extrinsic tenase.",
+   "Prothrombinase."
+  ],
+  "The prothrombinase complex converts:": [
+   "Fibrinolysis.",
+   "Thrombin does that.",
+   "Tenase does that.",
+   "Xa with Va turns prothrombin into thrombin."
+  ],
+  "Which factor cross-links fibrin?": [
+   "Initiates.",
+   "Factor XIIIa, activated by thrombin, stabilises the mesh.",
+   "Contact factor.",
+   "Cofactor."
+  ],
+  "Deficiency of factor XII causes:": [
+   "It lengthens the aPTT but does not cause bleeding.",
+   "Not related.",
+   "It does not bleed.",
+   "Different factor."
+  ],
+  "Haemophilia A is a deficiency of:": [
+   "That is haemophilia B.",
+   "X-linked factor VIII deficiency.",
+   "Rare.",
+   "Milder, rarer."
+  ],
+  "Antithrombin activity is greatly enhanced by:": [
+   "It opposes warfarin's target.",
+   "Heparin speeds antithrombin a thousandfold.",
+   "The opposite effect.",
+   "Needed by the factors, not here."
+  ],
+  "Activated protein C inactivates:": [
+   "Not its targets.",
+   "It cuts the cofactors Va and VIIIa, slowing clotting.",
+   "A different inhibitor.",
+   "Not its target."
+  ],
+  "The citrate tube ratio of blood to anticoagulant should be:": [
+   "Far too much citrate.",
+   "Too much citrate.",
+   "Too little.",
+   "Nine parts blood to one part citrate; underfilling prolongs the times."
+  ],
+  "The prothrombin time (PT) explores the:": [
+   "Factor VII, then X, V, II and fibrinogen.",
+   "A separate count.",
+   "That is the aPTT.",
+   "Separate tests."
+  ],
+  "Heparin contamination from a central line typically prolongs the:": [
+   "Not affected directly.",
+   "Measured separately.",
+   "Heparin acts mainly on the intrinsic and common pathways.",
+   "Less affected."
+  ],
+  "The main initiator of coagulation in vivo is:": [
+   "Amplifies.",
+   "Exposed tissue factor binds factor VIIa.",
+   "Contact pathway, minor in vivo.",
+   "A cofactor throughout."
+  ]
+ },
+ "hemato1-haematopoiesis": {
+  "How many blood cells are produced daily?": [
+   "Too few.",
+   "Too many.",
+   "Far too few.",
+   "Hundreds of billions, to replace losses."
+  ],
+  "The life span of a red blood cell is about:": [
+   "About 4 months.",
+   "Too short.",
+   "Too long.",
+   "Platelets live about that long."
+  ],
+  "When does haematopoiesis begin?": [
+   "Long before.",
+   "Long before.",
+   "Later than the start.",
+   "In the yolk sac, about week 3."
+  ],
+  "The main site of haematopoiesis in the early fetus is the:": [
+   "Not a site.",
+   "From weeks 6 to 7 until birth.",
+   "T cells only.",
+   "Takes over later."
+  ],
+  "In adults, haematopoiesis is mainly confined to the:": [
+   "Only in disease.",
+   "Vertebrae, sternum, ribs, pelvis and skull.",
+   "Fatty yellow marrow in adults.",
+   "Only in disease."
+  ],
+  "Extramedullary haematopoiesis in thalassaemia causes:": [
+   "Also happens, but not the question.",
+   "It has consequences.",
+   "Blood formation restarts in liver and spleen, enlarging them.",
+   "Not typical."
+  ],
+  "Which property belongs to HSCs?": [
+   "They divide slowly.",
+   "They renew themselves and make all lineages.",
+   "They are multipotent.",
+   "They look like lymphocytes."
+  ],
+  "Progenitor cells are:": [
+   "Committed to one lineage and dividing fast.",
+   "They cannot self-renew.",
+   "They are not.",
+   "They still mature."
+  ],
+  "Precursor (blast) cells are:": [
+   "They cannot.",
+   "Blasts can be told apart on a marrow smear.",
+   "Already committed.",
+   "They are."
+  ],
+  "Stem cells and progenitors are identified by:": [
+   "CD34 and other markers on flow cytometry.",
+   "For iron.",
+   "They look like lymphocytes.",
+   "A result, not identification."
+  ],
+  "Thrombopoietin (TPO) stimulates:": [
+   "It drives megakaryocytes and platelets.",
+   "Not its target.",
+   "Not its target.",
+   "Not its target."
+  ],
+  "Which growth factor acts early on many lineages?": [
+   "Late, neutrophils.",
+   "Stem cell factor acts on the earliest cells.",
+   "Late, monocytes.",
+   "Late, red cells."
+  ],
+  "Which test is the simplest exploration of haematopoiesis?": [
+   "Specialised.",
+   "Invasive.",
+   "Specialised.",
+   "The full blood count shows the output of the marrow."
+  ],
+  "Which growth factor acts specifically on red cell production?": [
+   "Lymphoid.",
+   "Platelets.",
+   "Neutrophils.",
+   "Erythropoietin, from the kidney."
+  ]
+ },
+ "hemato1-haemostasis": {
+  "The first step of haemostasis after injury is:": [
+   "Last.",
+   "Second.",
+   "The vessel narrows at once, reducing flow.",
+   "Later."
+  ],
+  "Primary haemostasis refers to:": [
+   "A separate first reflex.",
+   "Platelets adhere, activate and aggregate into a plug.",
+   "Secondary.",
+   "Fibrinolysis."
+  ],
+  "Secondary haemostasis converts:": [
+   "Thrombin cuts fibrinogen into fibrin, which stabilises the plug.",
+   "Not involved.",
+   "Fibrinolysis.",
+   "Wrong order."
+  ],
+  "Which is an inherited thrombophilia?": [
+   "Bleeding risk.",
+   "Factor V resists activated protein C, raising clot risk.",
+   "Bleeding.",
+   "Bleeding."
+  ],
+  "Platelets are fragments of:": [
+   "Different lineage.",
+   "Red cell line.",
+   "Different lineage.",
+   "Cytoplasm shed by marrow megakaryocytes."
+  ],
+  "Endomitosis means:": [
+   "Cell death.",
+   "The reverse.",
+   "The nucleus duplicates without the cell dividing, so it becomes polyploid.",
+   "A later step."
+  ],
+  "One megakaryocyte produces about:": [
+   "Roughly 1,000 to 3,000 platelets.",
+   "Far too many.",
+   "Too many.",
+   "Far too few."
+  ],
+  "The main regulator of platelet production is:": [
+   "Eosinophils.",
+   "Red cells.",
+   "Thrombopoietin, mainly from the liver.",
+   "Neutrophils."
+  ],
+  "Which platelet granules contain ADP and serotonin?": [
+   "Not platelets.",
+   "Enzymes.",
+   "Fibrinogen, VWF, growth factors.",
+   "Dense granules hold ADP, ATP, serotonin and calcium."
+  ],
+  "Von Willebrand factor circulates bound to:": [
+   "Not its partner.",
+   "It protects factor VIII from degradation.",
+   "Not its partner.",
+   "Separate."
+  ],
+  "The normal, uninjured endothelium is:": [
+   "It actively prevents clotting with NO, prostacyclin and thrombomodulin.",
+   "Hidden until injury.",
+   "The opposite.",
+   "It is present."
+  ],
+  "About what share of platelets is held in the spleen?": [
+   "Too much.",
+   "Some are.",
+   "Some are.",
+   "About a third, exchangeable with the circulation."
+  ]
+ },
+ "hemato1-intro": {
+  "'Haima' in Greek means:": [
+   "Haematology is the study of blood.",
+   "Kardia.",
+   "Kytos.",
+   "Osteon."
+  ],
+  "Who described the four humours?": [
+   "Circulation, 1628.",
+   "Cell theory.",
+   "Blood, phlegm, yellow and black bile.",
+   "He developed the theory further."
+  ],
+  "Who is associated with the introduction of the microscope to study blood?": [
+   "Intrinsic factor.",
+   "He first saw red cells with his lenses.",
+   "Staining and cell classification.",
+   "Humours."
+  ],
+  "Pernicious anaemia was first treated with:": [
+   "Raw liver supplied the missing B12, before it was identified.",
+   "Scurvy.",
+   "Made it worse.",
+   "Different anaemia."
+  ],
+  "Blood volume represents about what share of body weight?": [
+   "Far too much.",
+   "Too little.",
+   "Too much.",
+   "About 8%, roughly 5 litres."
+  ],
+  "Normal blood pH is:": [
+   "Tightly held slightly alkaline.",
+   "Acidosis, incompatible with life.",
+   "Far too alkaline.",
+   "Too alkaline."
+  ],
+  "Blood viscosity compared with water is about:": [
+   "Far too thick.",
+   "Cells and proteins make it thicker.",
+   "It is thicker.",
+   "Cells and proteins make it about 5 times thicker."
+  ],
+  "Plasma makes up about what share of blood?": [
+   "Too little.",
+   "About 55%, the rest being cells.",
+   "Far too little.",
+   "Too much."
+  ],
+  "Which formed element is mainly responsible for haemostasis?": [
+   "Defence.",
+   "Immunity.",
+   "Platelets plug the injured vessel.",
+   "Oxygen transport."
+  ],
+  "Blood osmolarity is about:": [
+   "Too low.",
+   "About 290 to 300 mOsm/L.",
+   "Too high.",
+   "Far too high."
+  ]
+ },
+ "hemato1-iron": {
+  "Total body iron in an adult is about:": [
+   "Far too little.",
+   "Too little.",
+   "Far too much.",
+   "About 4 g, two thirds in haemoglobin."
+  ],
+  "Most body iron is found in:": [
+   "About 65 to 70% is in haemoglobin.",
+   "A small share.",
+   "Storage, a smaller share.",
+   "Transport, tiny."
+  ],
+  "How much iron is absorbed per day from a normal diet?": [
+   "Far too much.",
+   "Only 1 to 2 mg of the 15 to 20 mg eaten.",
+   "Far too little.",
+   "That is the intake, not the uptake."
+  ],
+  "Which dietary iron is best absorbed?": [
+   "From meat; absorbed 15 to 35%.",
+   "Poorly absorbed non-haem iron.",
+   "Must be reduced first.",
+   "Low in iron."
+  ],
+  "Absorption of non-haem iron is increased by:": [
+   "Inhibits it.",
+   "Inhibits it.",
+   "It reduces Fe³⁺ to the absorbable Fe²⁺.",
+   "Inhibits it."
+  ],
+  "Iron is absorbed mainly in the:": [
+   "Minor.",
+   "The duodenum and upper jejunum.",
+   "No absorption.",
+   "No absorption."
+  ],
+  "Which transporter imports iron into the enterocyte?": [
+   "Transports it in plasma.",
+   "DMT1 takes Fe²⁺ across the apical membrane.",
+   "Exports it.",
+   "Takes transferrin into cells."
+  ],
+  "Iron leaves the enterocyte through:": [
+   "Stores it.",
+   "Controls ferroportin.",
+   "Ferroportin exports iron to the blood.",
+   "Imports it."
+  ],
+  "Transferrin binds iron in the form:": [
+   "Storage protein.",
+   "Transferrin carries ferric iron.",
+   "Must be oxidised first.",
+   "Not bound as haem."
+  ],
+  "Hepcidin acts by:": [
+   "Not its target.",
+   "Not its role.",
+   "It binds ferroportin and has it destroyed, trapping iron.",
+   "It lowers it."
+  ],
+  "Hepcidin levels rise in:": [
+   "Falls.",
+   "Falls.",
+   "Falls.",
+   "It rises to withhold iron from microbes and limit overload."
+  ],
+  "The best laboratory marker of iron stores is:": [
+   "Red cell size.",
+   "Varies through the day.",
+   "Falls late.",
+   "Ferritin mirrors the body's iron stores."
+  ],
+  "Which stain detects marrow iron?": [
+   "Prussian blue stains iron granules.",
+   "For bacteria.",
+   "Routine blood stain.",
+   "For mycobacteria."
+  ]
+ },
+ "hemato1-platelets": {
+  "Thrombocytopenia is a platelet count below:": [
+   "Bleeding risk, not the definition.",
+   "Below the lower normal limit.",
+   "Normal.",
+   "Moderate."
+  ],
+  "Life-threatening spontaneous bleeding risk appears below:": [
+   "Safe for most procedures.",
+   "Usually safe.",
+   "Below 10 × 10⁹/L spontaneous bleeding becomes likely.",
+   "Normal."
+  ],
+  "Which bleeding pattern is typical of platelet disorders?": [
+   "Factor deficiency.",
+   "Petechiae, bruising, nose and gum bleeding.",
+   "Factor deficiency.",
+   "Factor deficiency."
+  ],
+  "Which is a mechanism of increased platelet destruction?": [
+   "Reduced production.",
+   "Antibodies coat platelets, which the spleen removes.",
+   "Sequestration.",
+   "Reduced production."
+  ],
+  "Hypersplenism causes thrombocytopenia by:": [
+   "Production is normal.",
+   "An enlarged spleen pools platelets.",
+   "That is immune.",
+   "Not the mechanism."
+  ],
+  "DIC causes:": [
+   "Both occur.",
+   "Clotting consumes factors and platelets, so bleeding follows.",
+   "The opposite.",
+   "Not the picture."
+  ],
+  "Pancytopenia with thrombocytopenia suggests:": [
+   "Platelets alone.",
+   "All lines fall when the marrow is replaced or fails.",
+   "Isolated artefact.",
+   "Does not cause pancytopenia."
+  ],
+  "Schistocytes on the smear suggest:": [
+   "Platelet function.",
+   "Fragmented red cells point to DIC, TTP or HUS.",
+   "Not the picture.",
+   "Not the picture."
+  ],
+  "First-line treatment of ITP is:": [
+   "Platelets are destroyed too.",
+   "Steroids, with IVIG if bleeding is urgent.",
+   "Later line.",
+   "Not relevant."
+  ],
+  "The platelet transfusion threshold before neurosurgery is:": [
+   "Too low for the brain.",
+   "For most surgery.",
+   "Bleeding in a closed space is catastrophic, so aim higher.",
+   "Prophylaxis only."
+  ],
+  "Prophylactic platelet transfusion in a stable patient is given below:": [
+   "The usual stable threshold.",
+   "Higher, with risk factors.",
+   "For procedures.",
+   "Normal."
+  ],
+  "Most thrombocytosis is:": [
+   "A minority.",
+   "Secondary to infection, iron deficiency, inflammation or surgery.",
+   "Rare.",
+   "Rare."
+  ],
+  "Howell-Jolly bodies on the smear point to:": [
+   "Not the finding.",
+   "Nuclear remnants persist when no spleen removes them.",
+   "Not specific.",
+   "Not the finding."
+  ],
+  "Reactive thrombocytosis is managed by:": [
+   "Not needed.",
+   "It carries little thrombotic risk; treat the underlying cause.",
+   "For essential thrombocythaemia.",
+   "Would worsen it."
+  ],
+  "What must be ruled out first in low platelets?": [
+   "Considered after.",
+   "EDTA clumping gives a false low count; check the smear.",
+   "Considered after.",
+   "Considered after."
+  ]
+ },
+ "hemato1-primary": {
+  "The two main functions of haemostasis are:": [
+   "Only half.",
+   "Only part.",
+   "Different systems.",
+   "Stop bleeding, yet keep blood flowing elsewhere."
+  ],
+  "Primary haemostasis forms:": [
+   "The platelet plug, enough for small vessels.",
+   "Fibrinolysis.",
+   "Immunity.",
+   "That is secondary."
+  ],
+  "Platelet adhesion depends on:": [
+   "Fibrinolysis.",
+   "That is aggregation.",
+   "Coagulation.",
+   "GPIb binds VWF on exposed collagen."
+  ],
+  "Aggregation depends on:": [
+   "Collagen is for adhesion.",
+   "Fibrinogen bridges GPIIb/IIIa on neighbouring platelets.",
+   "A granule product.",
+   "That is adhesion."
+  ],
+  "Which granules contain ADP and serotonin?": [
+   "Enzymes.",
+   "Dense granules.",
+   "Not a granule.",
+   "Fibrinogen and growth factors."
+  ],
+  "Von Willebrand factor protects which clotting factor?": [
+   "Not its partner.",
+   "Not its partner.",
+   "VWF carries factor VIII, so VWD lowers factor VIII too.",
+   "Not its partner."
+  ],
+  "The intact endothelium:": [
+   "Only on injury.",
+   "Nitric oxide, prostacyclin and heparan keep platelets away.",
+   "The opposite.",
+   "Only on injury."
+  ],
+  "After adhesion, platelets change shape from:": [
+   "Spreading increases the surface for reactions.",
+   "The other way round.",
+   "Not the shape.",
+   "They do."
+  ],
+  "Thromboxane A2 is produced via:": [
+   "A different pathway.",
+   "COX-1 on arachidonic acid; aspirin blocks it.",
+   "Fibrinolysis.",
+   "A separate activator."
+  ],
+  "Aspirin inhibits platelets for about:": [
+   "It blocks COX-1 for the platelet's whole life.",
+   "Far too short.",
+   "Too long.",
+   "Too short."
+  ],
+  "Phosphatidylserine exposure on activated platelets serves to:": [
+   "Granule release is separate.",
+   "Adhesion.",
+   "Fibrinolysis.",
+   "The negative surface assembles the clotting complexes."
+  ],
+  "Glanzmann thrombasthenia is a deficiency of:": [
+   "Platelets adhere but cannot aggregate.",
+   "Von Willebrand disease.",
+   "Haemophilia A.",
+   "Bernard-Soulier."
+  ],
+  "Bernard-Soulier syndrome is a deficiency of:": [
+   "Aspirin effect.",
+   "Without GPIb, platelets cannot adhere; they are also large and few.",
+   "Glanzmann.",
+   "Afibrinogenaemia."
+  ],
+  "PF4 released by platelets:": [
+   "Not its action.",
+   "Not its action.",
+   "Not its action.",
+   "Platelet factor 4 binds heparin, and is the target in HIT."
+  ]
+ },
+ "hemato1-rbc": {
+  "Normal red cell count is about:": [
+   "About 5 million per cubic millimetre.",
+   "Far too low.",
+   "That is platelets.",
+   "Too high."
+  ],
+  "Why can red cells not divide?": [
+   "Not the reason.",
+   "They lose the nucleus on maturing.",
+   "Not the reason.",
+   "A consequence."
+  ],
+  "The normal MCV is about:": [
+   "Far too high.",
+   "Normocytic range, 80 to 100 fL.",
+   "Microcytic.",
+   "Macrocytic."
+  ],
+  "Which protein belongs to the red cell cytoskeleton?": [
+   "A membrane transport protein.",
+   "A membrane protein.",
+   "Spectrin forms the mesh under the membrane.",
+   "A plasma protein."
+  ],
+  "Blood-group antigens are carried mainly by:": [
+   "Links spectrin to band 3.",
+   "Cytoskeleton.",
+   "Inside the cell.",
+   "Glycophorins carry the sugar antigens."
+  ],
+  "One haemoglobin molecule can carry how many O₂?": [
+   "One per haem, four haems.",
+   "Too many.",
+   "Four haems.",
+   "Four haems."
+  ],
+  "Adult haemoglobin A is:": [
+   "That is HbA2.",
+   "That is HbF.",
+   "That is HbH, abnormal.",
+   "Two alpha and two beta chains."
+  ],
+  "The β-globin gene cluster is on chromosome:": [
+   "Not there.",
+   "Chromosome 11; alpha is on 16.",
+   "Alpha cluster.",
+   "MHC."
+  ],
+  "β-thalassaemia usually becomes apparent at about:": [
+   "As HbF falls and HbA should take over.",
+   "HbF still predominates.",
+   "Too late.",
+   "Too late."
+  ],
+  "Methaemoglobin contains iron in the form:": [
+   "Not a form.",
+   "Oxidised iron cannot bind oxygen.",
+   "That is normal haemoglobin.",
+   "Normal."
+  ],
+  "Anaemia in an adult woman is defined as Hb below:": [
+   "Too low a threshold.",
+   "WHO threshold for non-pregnant women.",
+   "Too high.",
+   "That is for men."
+  ],
+  "The key enzyme of red cell glycolysis is:": [
+   "Its deficiency causes haemolytic anaemia.",
+   "Also glycolysis, but not the key regulator here.",
+   "Pentose phosphate pathway.",
+   "Antioxidant enzyme."
+  ],
+  "G6PD in red cells produces:": [
+   "From haem breakdown.",
+   "From glycolysis.",
+   "From glycolysis.",
+   "NADPH keeps glutathione reduced against oxidative stress."
+  ],
+  "Erythropoietin is produced mainly by the:": [
+   "Peritubular cells sense oxygen.",
+   "It responds to EPO.",
+   "Not a source.",
+   "A small share only."
+  ],
+  "Aged red cells are removed mainly by:": [
+   "Not a site.",
+   "Not the cells.",
+   "The spleen's macrophages recognise aged cells.",
+   "Not a site."
+  ]
+ },
+ "hemato1-transfusion": {
+  "A person of group A has in plasma:": [
+   "They would destroy their own cells.",
+   "Antibodies against the antigen they lack.",
+   "That is group O.",
+   "Group AB."
+  ],
+  "ABO natural antibodies are mainly of class:": [
+   "Immune antibodies, as anti-D.",
+   "IgM, so they agglutinate at room temperature and fix complement.",
+   "Not the class.",
+   "Allergy."
+  ],
+  "Anti-D antibodies are:": [
+   "There are no natural anti-D.",
+   "They appear after exposure and cross the placenta.",
+   "They are immune.",
+   "Not the class."
+  ],
+  "The Beth-Vincent test identifies:": [
+   "That is Simonin.",
+   "Known antisera test the patient's red cells.",
+   "Different system.",
+   "Needs a screening panel."
+  ],
+  "The Simonin test uses:": [
+   "That is Beth-Vincent.",
+   "The patient's plasma is tested against known A and B cells.",
+   "Not the test.",
+   "That is the Coombs test."
+  ],
+  "ABO genes are located on chromosome:": [
+   "Not there.",
+   "MHC.",
+   "Chromosome 9, the Rh genes on chromosome 1.",
+   "Not there."
+  ],
+  "The Kell antigen K is:": [
+   "It is strongly immunogenic.",
+   "After D, K is the most likely to immunise.",
+   "On red cells.",
+   "It is immune, not natural."
+  ],
+  "Proportion of Rh D positive people in the lecture:": [
+   "That is D negative.",
+   "Too low.",
+   "About 85% carry D.",
+   "Too high."
+  ],
+  "Red cell concentrates are stored:": [
+   "That is platelets.",
+   "Up to 42 days refrigerated with additive solution.",
+   "Only for frozen units.",
+   "Not the conditions."
+  ],
+  "Platelet concentrates are stored:": [
+   "They would lose function.",
+   "Room temperature with gentle agitation, hence the infection risk.",
+   "Not standard.",
+   "Not storage."
+  ],
+  "Irradiation of blood components prevents:": [
+   "Leucodepletion helps there.",
+   "It stops donor lymphocytes dividing in the recipient.",
+   "Chelation.",
+   "Not its purpose."
+  ],
+  "Washed red cells are indicated for:": [
+   "Standard units are used.",
+   "Washing removes the plasma proteins that trigger anaphylaxis.",
+   "Not an indication.",
+   "Oral iron."
+  ],
+  "A Rh-negative recipient should receive red cells that are:": [
+   "Would immunise them.",
+   "To avoid forming anti-D.",
+   "Not acceptable for D.",
+   "The ABO group must still match."
+  ],
+  "The universal red cell donor is group:": [
+   "Carries A antigen.",
+   "Carries B antigen.",
+   "Carries both.",
+   "Group O red cells have no A or B antigen to be attacked."
+  ],
+  "The universal recipient is group:": [
+   "Has both antibodies.",
+   "Has anti-B.",
+   "Group AB plasma has neither anti-A nor anti-B.",
+   "Has anti-A."
+  ]
+ },
+ "hemato1-wbc-1": {
+  "Which cells belong to the myeloid lineage?": [
+   "Lymphoid.",
+   "Lymphoid.",
+   "Lymphoid.",
+   "Granulocytes, monocytes, red cells and platelets."
+  ],
+  "A total WBC of 3,500 with 90% lymphocytes means:": [
+   "3,500 × 0.9 ≈ 3,150, within normal limits.",
+   "Not from this alone.",
+   "Neutrophils are low in proportion.",
+   "The absolute count is normal."
+  ],
+  "Leukopenia in adults is a WBC below:": [
+   "That is severe neutropenia.",
+   "That is neutropenia.",
+   "That is leukocytosis.",
+   "Below 4 × 10⁹/L."
+  ],
+  "The main growth factor for neutrophils is:": [
+   "Platelets.",
+   "G-CSF, used after chemotherapy.",
+   "Red cells.",
+   "Eosinophils."
+  ],
+  "Neutrophils and monocytes share which progenitor?": [
+   "Eosinophils.",
+   "The granulocyte-monocyte progenitor.",
+   "Red cells and platelets.",
+   "Lymphoid."
+  ],
+  "Agranulocytosis is an ANC below:": [
+   "Moderate neutropenia.",
+   "Even lower.",
+   "Below 0.5 × 10⁹/L.",
+   "Mild."
+  ],
+  "Tonsillitis in severe neutropenia typically shows:": [
+   "Pus needs neutrophils.",
+   "Without neutrophils there is no pus, only ulceration.",
+   "Not typical.",
+   "There are lesions."
+  ],
+  "Pseudoneutropenia is due to:": [
+   "Cells shift to the vessel wall, so fewer are counted.",
+   "Real neutropenia.",
+   "Real neutropenia.",
+   "Real neutropenia."
+  ],
+  "Hypersegmented neutrophils suggest:": [
+   "Left shift instead.",
+   "Five or more lobes point to B12 or folate deficiency.",
+   "Not typical.",
+   "Eosinophils."
+  ],
+  "Neutrophilia in bacterial infection is typically:": [
+   "A moderate rise with a left shift.",
+   "Suggests leukaemia or a leukemoid reaction.",
+   "Neutropenia.",
+   "Normal or low."
+  ],
+  "The main cytokine for eosinophil production is:": [
+   "Neutrophils.",
+   "Lymphoid.",
+   "Red cells.",
+   "IL-5, target of anti-asthma biologics."
+  ],
+  "The most common cause of reactive eosinophilia is:": [
+   "Tissue-invading helminths, plus allergy.",
+   "Not a cause.",
+   "Usually lowers them.",
+   "Usually lowers them."
+  ],
+  "Hypereosinophilic syndrome is defined by eosinophils persistently above:": [
+   "Higher than needed.",
+   "Above 1.5 × 10⁹/L for over 6 months, with organ damage.",
+   "Just above normal.",
+   "Normal."
+  ],
+  "Basophil granules contain mainly:": [
+   "Not stored there.",
+   "In neutrophils.",
+   "In red cells.",
+   "Histamine and heparin, like mast cells."
+  ]
+ },
+ "hemato1-wbc-2": {
+  "The largest mature cell in peripheral blood is the:": [
+   "Smaller.",
+   "Smaller.",
+   "12 to 20 µm, the biggest circulating cell.",
+   "Smallest."
+  ],
+  "Monocytes have a nucleus that is typically:": [
+   "Indented and folded.",
+   "Multilobed.",
+   "Eosinophil.",
+   "Lymphocyte."
+  ],
+  "How long do monocytes stay in the blood?": [
+   "Too long.",
+   "Then they enter tissue and become macrophages.",
+   "Too long.",
+   "Too long."
+  ],
+  "The main growth factor for monocytes is:": [
+   "M-CSF drives the monocyte line.",
+   "Red cells.",
+   "Eosinophils.",
+   "Neutrophils."
+  ],
+  "Kupffer cells are macrophages of the:": [
+   "Microglia.",
+   "Osteoclasts.",
+   "Kupffer cells line the hepatic sinusoids.",
+   "Alveolar macrophages."
+  ],
+  "Which is a housekeeping function of macrophages?": [
+   "Plasma cells.",
+   "Red cells.",
+   "Platelets.",
+   "They clear aged red cells and recycle iron."
+  ],
+  "Monocytosis is defined as monocytes above:": [
+   "Above 0.8 × 10⁹/L.",
+   "Higher than the threshold.",
+   "Normal.",
+   "Far above."
+  ],
+  "Gaucher disease involves accumulation of:": [
+   "Glycogen storage disease.",
+   "Niemann-Pick.",
+   "Haemochromatosis.",
+   "Glucocerebrosidase deficiency fills macrophages."
+  ],
+  "B, T and NK lymphocytes are distinguished by:": [
+   "They look alike.",
+   "Flow cytometry reads CD19, CD3, CD56.",
+   "Not a criterion.",
+   "Not reliable."
+  ],
+  "Large granular lymphocytes are mainly:": [
+   "Different.",
+   "Different lineage.",
+   "Small.",
+   "NK cells and some cytotoxic T cells."
+  ],
+  "Antigen-dependent lymphopoiesis takes place in the:": [
+   "Antigen-independent.",
+   "Fetal.",
+   "Lymph nodes and spleen, after meeting antigen.",
+   "Antigen-independent."
+  ],
+  "The main causes of reactive lymphocytosis are:": [
+   "Not a cause.",
+   "EBV, CMV and other viruses.",
+   "Usually neutrophilia.",
+   "Eosinophils."
+  ],
+  "Infectious mononucleosis is caused by:": [
+   "Causes a similar picture, but EBV is the classic cause.",
+   "EBV, with atypical lymphocytes.",
+   "Not a cause.",
+   "Causes lymphopenia."
+  ],
+  "Which bacterial infection classically causes lymphocytosis?": [
+   "Neutrophilia.",
+   "Neutrophilia.",
+   "Neutrophilia.",
+   "Pertussis toxin keeps lymphocytes in the blood."
+  ],
+  "CLL is characterised by accumulation of:": [
+   "Myeloid.",
+   "Myeloma.",
+   "Mature-looking B cells co-expressing CD5.",
+   "Rare variants."
+  ]
+ },
+ "histo1-blood": {
+  "Blood makes up about what percentage of body weight?": [
+   "Too little.",
+   "About 7 to 8%, roughly 5 litres in an adult.",
+   "Too much.",
+   "Far too much."
+  ],
+  "Plasma is about what percentage water?": [
+   "Too low.",
+   "Too low.",
+   "About 90% water, 10% solutes.",
+   "Too high."
+  ],
+  "The plasma protein chiefly responsible for oncotic pressure is:": [
+   "Clotting protein.",
+   "Albumin, the most abundant plasma protein.",
+   "Mostly antibodies.",
+   "Inside red cells."
+  ],
+  "After centrifugation, the buffy coat contains:": [
+   "Form the bottom layer.",
+   "A thin pale band of white cells and platelets.",
+   "In the plasma above.",
+   "Not present in anticoagulated blood."
+  ],
+  "The haematocrit is the percentage of:": [
+   "The rest of the volume.",
+   "Red cells as a share of blood volume.",
+   "Less than 1%.",
+   "Not measured so."
+  ],
+  "The biconcave shape of red cells is maintained by:": [
+   "Part of it, with spectrin.",
+   "A spectrin network under the membrane.",
+   "Not in red cells.",
+   "Extracellular."
+  ],
+  "Red cell life span is about:": [
+   "Too short.",
+   "Too short.",
+   "About 120 days, then removed by the spleen.",
+   "Too long."
+  ],
+  "The most numerous leucocyte is the:": [
+   "Second.",
+   "40 to 75% of white cells.",
+   "Few per cent.",
+   "Few per cent."
+  ],
+  "A leucocyte with a bilobed nucleus and red granules is the:": [
+   "Granules hide the nucleus.",
+   "Bilobed nucleus with eosin-red granules.",
+   "Multilobed, fine granules.",
+   "No granules of that kind."
+  ],
+  "The rarest leucocyte is the:": [
+   "More common.",
+   "Under 1% of white cells.",
+   "Several per cent.",
+   "Very common."
+  ],
+  "The largest leucocyte, with a kidney-shaped nucleus, is the:": [
+   "Small, round nucleus.",
+   "The biggest white cell; it becomes a macrophage.",
+   "Smaller, lobed.",
+   "Smaller."
+  ],
+  "B lymphocytes differentiate into:": [
+   "From monocytes.",
+   "Antibody-secreting plasma cells.",
+   "Different lineage.",
+   "Different lineage."
+  ],
+  "Azurophilic granules are:": [
+   "Found in all leucocytes.",
+   "Primary granules, which are lysosomes.",
+   "Basophil granules.",
+   "Not granules."
+  ],
+  "The granular central part of a platelet is the:": [
+   "The pale outer zone.",
+   "The central zone holding the granules.",
+   "Platelets have none.",
+   "Not the name."
+  ],
+  "Platelet life span is about:": [
+   "Too short.",
+   "About 8 to 10 days.",
+   "That is red cells.",
+   "Too long."
+  ]
+ },
+ "histo1-bone": {
+  "The main collagen of bone is type:": [
+   "Type I gives bone its tensile strength.",
+   "Cartilage.",
+   "Reticular.",
+   "Basement membrane."
+  ],
+  "Removing the mineral from bone makes it:": [
+   "Mineral gives hardness; losing it leaves flexibility.",
+   "Only collagen is left, so it bends.",
+   "The opposite.",
+   "It changes a lot."
+  ],
+  "The cell that synthesises osteoid is the:": [
+   "A trapped osteoblast, maintaining bone.",
+   "Osteoblasts lay down unmineralised matrix.",
+   "Resorbs bone.",
+   "Makes cartilage."
+  ],
+  "Osteocytes communicate through:": [
+   "Carry vessels across.",
+   "Tiny channels hold their processes and gap junctions.",
+   "Where osteoclasts sit.",
+   "Anchor the periosteum."
+  ],
+  "Osteoclasts derive from:": [
+   "Those become osteoblasts.",
+   "Monocyte lineage cells fuse into giant multinucleated cells.",
+   "Different lineage.",
+   "Cartilage line."
+  ],
+  "Osteoclasts lie in:": [
+   "Carry vessels.",
+   "Shallow pits they have eroded.",
+   "Hold osteocyte processes.",
+   "Boundary of an osteon."
+  ],
+  "Sharpey's fibres anchor the:": [
+   "Not their role.",
+   "Collagen bundles running from periosteum into bone.",
+   "Not their role.",
+   "Not their role."
+  ],
+  "Haversian canals are connected transversely by:": [
+   "Hold cell processes.",
+   "Volkmann's canals run across, carrying vessels.",
+   "Hold cells.",
+   "Boundaries."
+  ],
+  "Remnants of old osteons are the:": [
+   "Current osteons.",
+   "Leftover wedges between osteons after remodelling.",
+   "Around the whole bone.",
+   "Spongy bone."
+  ],
+  "Woven bone is characterised by:": [
+   "That is lamellar bone.",
+   "Random collagen, many osteocytes: fast but weak.",
+   "It has cells.",
+   "Lamellar bone."
+  ],
+  "Flat bones of the skull vault form by:": [
+   "Long bones.",
+   "Bone forms directly in mesenchyme, with no cartilage model.",
+   "Not for bone.",
+   "Not the mechanism."
+  ],
+  "Lengthening of long bones depends mainly on the:": [
+   "Resting cartilage.",
+   "Dividing chondrocytes stack in columns and push the ends apart.",
+   "Adds width.",
+   "Skull bone."
+  ],
+  "In the zone of calcification of the growth plate:": [
+   "That is the proliferative zone.",
+   "Matrix mineralises and the chondrocytes die, leaving spicules.",
+   "They resorb bone.",
+   "Marrow invades."
+  ],
+  "Vitamin D deficiency in children causes:": [
+   "Vitamin C.",
+   "Soft, undermineralised bone: rickets.",
+   "Osteoclast failure.",
+   "Growth hormone excess."
+  ],
+  "Excess vitamin A can cause:": [
+   "Vitamin D deficiency.",
+   "Plates close early, so growth stops short.",
+   "Vitamin C.",
+   "That is osteopetrosis."
+  ]
+ },
+ "histo1-cartilage": {
+  "Cartilage is nourished by:": [
+   "It has no vessels.",
+   "Nutrients diffuse from the perichondrium.",
+   "Those are in bone.",
+   "No lymphatics either."
+  ],
+  "The main collagen of cartilage matrix is type:": [
+   "Bone.",
+   "Type II in hyaline and elastic cartilage.",
+   "Reticular.",
+   "Basement membrane."
+  ],
+  "Chondrocytes lie in spaces called:": [
+   "Bone channels.",
+   "Lacunae within the matrix.",
+   "Where osteoclasts sit.",
+   "In bone."
+  ],
+  "An isogenous group is:": [
+   "They share one parent.",
+   "Cells from one chondrocyte dividing: a nest.",
+   "Outside the matrix.",
+   "Bone cells."
+  ],
+  "Growth by chondrocytes dividing inside the cartilage is:": [
+   "Adds from the surface.",
+   "Cells divide within the matrix and push it apart.",
+   "Bone formation.",
+   "Bone formation."
+  ],
+  "Appositional growth occurs from the:": [
+   "That is interstitial.",
+   "Chondrogenic cells of the perichondrium add new matrix.",
+   "Not involved.",
+   "Not involved."
+  ],
+  "The most abundant type of cartilage is:": [
+   "Ear and epiglottis.",
+   "Hyaline: joints, ribs, airways, growth plates.",
+   "Discs and menisci.",
+   "Not cartilage."
+  ],
+  "The external ear contains:": [
+   "Rigid.",
+   "Elastic cartilage keeps the shape yet bends.",
+   "Tough, for pressure.",
+   "Not in the pinna."
+  ],
+  "Which cartilage lacks a perichondrium?": [
+   "Has one.",
+   "Has one.",
+   "Fibrocartilage has no perichondrium.",
+   "Has one."
+  ],
+  "The intervertebral disc's annulus fibrosus is:": [
+   "Not hyaline.",
+   "Not elastic.",
+   "Fibrocartilage resists compression and pull.",
+   "Nucleus pulposus is different."
+  ],
+  "Epiphyseal growth plates are made of:": [
+   "Not the plate.",
+   "Hyaline cartilage, replaced by bone as it grows.",
+   "Not the plate.",
+   "Not cartilage."
+  ],
+  "Hyaline matrix looks homogeneous because collagen fibres:": [
+   "They are present.",
+   "Fibres and ground substance bend light alike, so they are invisible.",
+   "Type II, not IV.",
+   "Not calcified normally."
+  ],
+  "The inner layer of the perichondrium is:": [
+   "That is the outer layer.",
+   "The inner layer holds cells that become chondroblasts.",
+   "Not normal.",
+   "Not its nature."
+  ],
+  "Proteoglycans of cartilage contain:": [
+   "Mast cells.",
+   "Chondroitin and keratan sulphate hold water.",
+   "Elastic fibres.",
+   "Bone mineral."
+  ],
+  "The epiglottis is made of:": [
+   "Not the epiglottis.",
+   "Elastic cartilage, so it bends and springs back.",
+   "Not the epiglottis.",
+   "Not bone."
+  ]
+ },
+ "histo1-connective": {
+  "All connective tissues arise from:": [
+   "Gives epidermis and nervous tissue.",
+   "Embryonic mesenchyme, mostly from mesoderm.",
+   "Gives gut lining.",
+   "Contributes to some head tissues only."
+  ],
+  "Which connective tissue is avascular?": [
+   "Richly vascular.",
+   "Cartilage has no vessels; it feeds by diffusion.",
+   "Vascular.",
+   "Vascular."
+  ],
+  "The main cell of connective tissue proper is the:": [
+   "Fewer, near vessels.",
+   "Fibroblasts make fibres and ground substance.",
+   "Immune cell.",
+   "Immune cell."
+  ],
+  "Mast cell granules contain:": [
+   "Lysosomes elsewhere.",
+   "Histamine, heparin and other mediators.",
+   "Plasma cells make those.",
+   "Fibroblasts make it."
+  ],
+  "A clock-face nucleus is typical of the:": [
+   "Oval, pale nucleus.",
+   "Dense chromatin in a wheel pattern.",
+   "Granule-filled cytoplasm.",
+   "Nucleus pushed aside."
+  ],
+  "Tissue macrophages derive from:": [
+   "Different lineage.",
+   "Monocytes leave the blood and mature in tissue.",
+   "Different lineage.",
+   "From B cells."
+  ],
+  "The most abundant and strongest collagen is type:": [
+   "Type I: skin, bone, tendon.",
+   "Cartilage.",
+   "Reticular.",
+   "Basement membrane."
+  ],
+  "Reticular fibres consist of collagen type:": [
+   "Thick bundles.",
+   "Cartilage.",
+   "Type III forms fine networks in lymphoid organs.",
+   "Basement membrane."
+  ],
+  "Hydroxylation of proline during collagen synthesis requires:": [
+   "Not needed.",
+   "Without vitamin C, collagen is unstable: scurvy.",
+   "For calcium.",
+   "For clotting."
+  ],
+  "Tropocollagen is formed:": [
+   "Procollagen is made in the ER.",
+   "Propeptides are cut off outside the cell.",
+   "Not there.",
+   "Still procollagen."
+  ],
+  "Elastic fibres are abundant in the:": [
+   "Collagen.",
+   "The aorta recoils with each beat.",
+   "Regular collagen.",
+   "Mineralised."
+  ],
+  "Tendons are made of:": [
+   "Too weak.",
+   "Parallel collagen bundles take pull in one direction.",
+   "Fibres run in all directions.",
+   "Embryonic."
+  ],
+  "The dermis is an example of:": [
+   "Tendons.",
+   "Collagen runs in many directions, taking stress from all sides.",
+   "Lymphoid organs.",
+   "Umbilical cord."
+  ],
+  "Wharton's jelly is:": [
+   "Not elastic tissue.",
+   "Jelly-like mucous tissue in the umbilical cord.",
+   "Not fat.",
+   "Not reticular."
+  ],
+  "Brown adipose tissue is specialised for:": [
+   "White fat does that.",
+   "Uncoupled mitochondria make heat in the newborn.",
+   "Not its role.",
+   "Not its role."
+  ]
+ },
+ "histo1-epithelium": {
+  "Epithelium is characteristically:": [
+   "It has no vessels and little matrix.",
+   "No blood vessels; it sits on a basement membrane.",
+   "It comes from all three germ layers.",
+   "It is full of junctions."
+  ],
+  "Microvilli contain a core of:": [
+   "Cilia have those.",
+   "Actin bundles stiffen each microvillus.",
+   "Keratin is in the cytoskeleton elsewhere.",
+   "Collagen is extracellular."
+  ],
+  "Stereocilia are found in the:": [
+   "Has motile cilia.",
+   "Long branched microvilli in the epididymis and ductus deferens.",
+   "Has microvilli.",
+   "Has cilia."
+  ],
+  "Motile cilia are typical of the:": [
+   "Cilia sweep mucus up the airways.",
+   "Has microvilli.",
+   "Has no cilia.",
+   "Has no cilia."
+  ],
+  "Which junction allows action potentials to spread in the heart?": [
+   "Seals the space.",
+   "Mechanical anchor.",
+   "Channels let ions pass cell to cell.",
+   "Anchors to the basement membrane."
+  ],
+  "The junction that keeps gut bacteria out of the blood is the:": [
+   "Lets molecules pass.",
+   "Zonula occludens seals the space between cells.",
+   "Mechanical only.",
+   "Anchors to the base."
+  ],
+  "The basal lamina is rich in collagen type:": [
+   "Bone and tendon.",
+   "Cartilage.",
+   "Reticular fibres.",
+   "Type IV makes the sheet."
+  ],
+  "Hemidesmosomes attach epithelial cells to:": [
+   "Desmosomes do that.",
+   "Half a desmosome, anchoring to the basal lamina.",
+   "No link.",
+   "No link."
+  ],
+  "Lung alveoli are lined by:": [
+   "Thicker.",
+   "A single flat layer, so gases cross easily.",
+   "Too thick.",
+   "Found in airways."
+  ],
+  "The respiratory passages are lined by:": [
+   "Bladder.",
+   "Respiratory epithelium with cilia and goblet cells.",
+   "Alveoli.",
+   "Rare."
+  ],
+  "The urinary bladder is lined by:": [
+   "Skin and oesophagus.",
+   "Urothelium stretches as the bladder fills.",
+   "Gut.",
+   "Airways."
+  ],
+  "The epidermis is:": [
+   "No cilia.",
+   "Many layers with a dead keratin surface.",
+   "Bladder.",
+   "Airways."
+  ],
+  "A unicellular exocrine gland is the:": [
+   "Secretes acid.",
+   "A single cell secreting mucus.",
+   "Secretes pepsinogen.",
+   "Kidney cell."
+  ],
+  "A gland with a branched duct is called:": [
+   "Unbranched duct.",
+   "Compound glands have branched ducts.",
+   "No duct at all.",
+   "A mode of secretion."
+  ],
+  "In holocrine secretion:": [
+   "That is merocrine.",
+   "The cell dies and becomes the secretion, as in sebaceous glands.",
+   "That is apocrine.",
+   "Secretion occurs."
+  ]
+ },
+ "histo1-git": {
+  "The layer containing most MALT is the:": [
+   "Some, but less.",
+   "Lymphoid tissue sits in the lamina propria.",
+   "Muscle.",
+   "Outer covering."
+  ],
+  "The myenteric plexus lies:": [
+   "That is the mucosa.",
+   "Auerbach's plexus between circular and longitudinal muscle.",
+   "Not its site.",
+   "That is Meissner's plexus."
+  ],
+  "The inner layer of the muscularis externa is:": [
+   "That is the outer layer.",
+   "Inner circular, outer longitudinal.",
+   "Extra layer in the stomach.",
+   "Present."
+  ],
+  "Parts of the gut outside the peritoneal cavity are covered by:": [
+   "Covers intraperitoneal parts.",
+   "Loose connective tissue binding it to the wall.",
+   "Inner lining.",
+   "Part of serosa."
+  ],
+  "The oesophagus is lined by:": [
+   "Stomach.",
+   "Many layers resist abrasion from food.",
+   "Bladder.",
+   "Airways."
+  ],
+  "Longitudinal folds of the empty stomach are called:": [
+   "Small intestine.",
+   "Rugae flatten as the stomach fills.",
+   "Large intestine.",
+   "Small intestine."
+  ],
+  "Gastric glands open into:": [
+   "Intestine.",
+   "Pits in the surface epithelium.",
+   "In villi.",
+   "Duodenum."
+  ],
+  "Plicae circulares are folds of:": [
+   "Both layers.",
+   "Permanent folds of mucosa and submucosa.",
+   "Not involved.",
+   "Not involved."
+  ],
+  "The central lymphatic of a villus is the:": [
+   "Between villi.",
+   "A blind lymphatic that takes up fats.",
+   "In the liver.",
+   "A cell type."
+  ],
+  "Paneth cells are found in the:": [
+   "Not there.",
+   "At the base of the intestinal crypts, making defensins.",
+   "Not there.",
+   "Not there."
+  ],
+  "Brunner's glands are located in the:": [
+   "Not there.",
+   "Submucosal glands secreting alkaline mucus.",
+   "Not there.",
+   "Not there."
+  ],
+  "Peyer's patches are characteristic of the:": [
+   "Few.",
+   "Large lymphoid aggregates in the ileum.",
+   "Not there.",
+   "Not there."
+  ],
+  "Teniae coli are:": [
+   "Not folds.",
+   "Three bands of the outer longitudinal muscle.",
+   "Not lymphoid.",
+   "Those are appendices epiploicae."
+  ],
+  "Which feature is absent in the large intestine?": [
+   "Many, in fact.",
+   "No villi; the surface is flat.",
+   "Present.",
+   "Present."
+  ],
+  "The endocrine part of the pancreas is the:": [
+   "Exocrine.",
+   "Islets secrete insulin and glucagon into blood.",
+   "Exocrine duct.",
+   "Connective tissue."
+  ]
+ },
+ "histo1-intro": {
+  "Microscopic anatomy includes:": [
+   "Gross anatomy is seen with the naked eye.",
+   "Cells, tissues and organs under the microscope.",
+   "A separate discipline.",
+   "Radiology is imaging."
+  ],
+  "The correct order of tissue preparation is:": [
+   "Staining comes last.",
+   "Fix, embed, cut, stain.",
+   "Fixation comes first.",
+   "The block must be made first."
+  ],
+  "The main purpose of fixation is to:": [
+   "That is staining.",
+   "It stops enzymes digesting the tissue and holds structure.",
+   "Embedding gives firmness.",
+   "Dehydration does that, later."
+  ],
+  "A fixative used for electron microscopy is:": [
+   "A stain.",
+   "Glutaraldehyde preserves fine detail.",
+   "Embedding medium.",
+   "A stain."
+  ],
+  "Sections for light microscopy are usually cut at:": [
+   "Far too thick.",
+   "About 1 to 10 µm, a few cells thick.",
+   "Too thick.",
+   "Far too thick."
+  ],
+  "Before paraffin embedding, the tissue is:": [
+   "Staining comes after cutting.",
+   "Water is replaced by alcohol, then a clearing agent.",
+   "That is frozen section.",
+   "Embedding comes first."
+  ],
+  "Haematoxylin stains nuclei because it:": [
+   "That is eosin.",
+   "A basic dye binds acidic DNA and RNA.",
+   "Not its mechanism.",
+   "Not its target."
+  ],
+  "Eosin stains:": [
+   "Haematoxylin does that.",
+   "An acid dye binds basic proteins: pink cytoplasm.",
+   "Haematoxylin does that.",
+   "Needs osmium or Sudan."
+  ],
+  "A structure that stains with haematoxylin is described as:": [
+   "Binds acid dyes.",
+   "It binds the basic dye: basophilic.",
+   "Binds eosin.",
+   "Silver stains."
+  ],
+  "Total magnification of a light microscope equals:": [
+   "They multiply.",
+   "Objective times eyepiece, e.g. 40 × 10 = 400.",
+   "Not the formula.",
+   "Both count."
+  ],
+  "Resolution is:": [
+   "That is magnification.",
+   "The smallest gap still seen as two points.",
+   "That is illumination.",
+   "That is contrast."
+  ],
+  "The best microscope for living unstained cells is:": [
+   "Needs fixed, dead tissue.",
+   "It turns phase shifts into contrast, so live cells show.",
+   "For birefringent material.",
+   "Usually needs fluorescence."
+  ],
+  "Highly ordered molecules such as collagen are best seen with:": [
+   "For live cells.",
+   "Ordered molecules are birefringent.",
+   "Needs labels.",
+   "Little contrast."
+  ],
+  "Electron microscopy cannot be used to:": [
+   "It shows it best.",
+   "Specimens must be fixed and in a vacuum.",
+   "It shows them.",
+   "It shows them."
+  ],
+  "Which is a basic dye?": [
+   "Acid dye.",
+   "Acid dye.",
+   "A basic dye, binding acidic structures.",
+   "Acid dye."
+  ]
+ },
+ "histo1-muscle": {
+  "Skeletal muscle fibres have nuclei that are:": [
+   "That is smooth muscle.",
+   "Many nuclei pushed to the edge, from fused myoblasts.",
+   "They have nuclei.",
+   "Many, not one."
+  ],
+  "Intercalated discs are characteristic of:": [
+   "No discs.",
+   "Step-like junctions joining cardiac cells end to end.",
+   "No discs.",
+   "Only cardiac."
+  ],
+  "Smooth muscle lacks striations because:": [
+   "It has actin.",
+   "Filaments are arranged obliquely, not in rows of sarcomeres.",
+   "It has myosin.",
+   "It has one nucleus."
+  ],
+  "The light band containing only thin filaments is the:": [
+   "Holds the thick filaments.",
+   "The I band holds actin alone, so it looks light.",
+   "Thick filaments only.",
+   "Centre of the H zone."
+  ],
+  "During contraction, which does NOT change in length?": [
+   "It shortens.",
+   "It narrows.",
+   "Thick filaments keep their length, so the A band is fixed.",
+   "It shortens."
+  ],
+  "A sarcomere extends between two:": [
+   "Centre of the sarcomere.",
+   "From one Z line to the next.",
+   "Within the A band.",
+   "Not boundaries."
+  ],
+  "The connective tissue around a fascicle is the:": [
+   "Around each fibre.",
+   "Perimysium wraps a bundle of fibres.",
+   "Around the whole muscle.",
+   "Around bone."
+  ],
+  "Gap junctions in intercalated discs allow:": [
+   "Desmosomes do that.",
+   "Ions pass, so the heart contracts as one.",
+   "Not their role.",
+   "Not their role."
+  ],
+  "After a myocardial infarction, the dead muscle is replaced by:": [
+   "Cardiac cells cannot divide enough.",
+   "Fibroblasts lay down a non-contracting scar.",
+   "Not the replacement.",
+   "Not the replacement."
+  ],
+  "Smooth muscle cells are:": [
+   "Skeletal.",
+   "Spindle-shaped, with one central nucleus.",
+   "Cardiac.",
+   "They have nuclei."
+  ],
+  "The triad of skeletal muscle is made of a T tubule and:": [
+   "Not part of the triad.",
+   "Two terminal cisternae of sarcoplasmic reticulum.",
+   "Not part of it.",
+   "Not part of it."
+  ],
+  "Voluntary muscle is:": [
+   "Involuntary.",
+   "Skeletal muscle is under conscious control.",
+   "Involuntary.",
+   "Involuntary."
+  ],
+  "The sarcoplasmic reticulum stores:": [
+   "In the sarcoplasm.",
+   "Calcium, released on excitation.",
+   "Holds oxygen.",
+   "Not stored there."
+  ],
+  "Branched striated cells with one central nucleus are:": [
+   "Unbranched, many nuclei.",
+   "Cardiac muscle: branched, striated, one or two central nuclei.",
+   "No striations.",
+   "Around glands."
+  ],
+  "Skeletal muscle repair relies on:": [
+   "They make scar.",
+   "Satellite cells beneath the basal lamina divide and fuse.",
+   "Cardiac.",
+   "Around vessels."
+  ]
+ },
+ "histo1-nervous": {
+  "Nissl bodies are:": [
+   "Separate organelles.",
+   "Stacks of rough ER with free ribosomes.",
+   "Different organelle.",
+   "Cytoskeleton."
+  ],
+  "Nissl bodies are absent from the:": [
+   "Rich in them.",
+   "Present.",
+   "The hillock and axon have none.",
+   "Another name for the soma."
+  ],
+  "Impulses are carried towards the cell body by:": [
+   "Carry impulses away.",
+   "Dendrites receive and bring signals in.",
+   "Insulation.",
+   "Gaps in myelin."
+  ],
+  "Most neurons in the body are:": [
+   "Rare.",
+   "Retina and some sensory ganglia.",
+   "One axon and many dendrites: the usual type.",
+   "Sensory ganglia."
+  ],
+  "Sensory neurons of the dorsal root ganglia are:": [
+   "Most CNS neurons.",
+   "Retina.",
+   "One process splitting in two, from a bipolar origin.",
+   "No axon."
+  ],
+  "Bipolar neurons are found in the:": [
+   "Multipolar.",
+   "Retina, olfactory epithelium and some ganglia.",
+   "Pseudounipolar.",
+   "Multipolar."
+  ],
+  "Myelin in the CNS is made by:": [
+   "Peripheral nerves.",
+   "One oligodendrocyte myelinates several axons.",
+   "Support and barrier.",
+   "Phagocytes."
+  ],
+  "A single Schwann cell myelinates:": [
+   "Oligodendrocytes do that.",
+   "One segment of one axon.",
+   "Many cells needed.",
+   "Those it only surrounds."
+  ],
+  "Saltatory conduction occurs because the impulse jumps between:": [
+   "Between neurons.",
+   "Channels are concentrated at the nodes.",
+   "Not along the axon.",
+   "Not conducting."
+  ],
+  "The connective tissue around a fascicle is the:": [
+   "Around each fibre.",
+   "Perineurium wraps each bundle and forms a barrier.",
+   "Around the whole nerve.",
+   "CNS covering."
+  ],
+  "The blood-brain barrier involves the foot processes of:": [
+   "Phagocytes.",
+   "Astrocyte end-feet wrap the capillaries.",
+   "Line ventricles.",
+   "Make myelin."
+  ],
+  "The phagocytes of the CNS are:": [
+   "Support cells.",
+   "Microglia come from the monocyte line.",
+   "Line cavities.",
+   "In ganglia."
+  ],
+  "Ependymal cells line the:": [
+   "Endothelium does.",
+   "Ventricles and the central canal.",
+   "Perineurium.",
+   "Satellite cells."
+  ],
+  "White matter consists mainly of:": [
+   "Grey matter.",
+   "Myelin makes it look white.",
+   "Those are grey.",
+   "Lines cavities."
+  ],
+  "Guillain-Barré syndrome is a:": [
+   "Not a tumour.",
+   "Immune attack on peripheral myelin.",
+   "Muscle disease.",
+   "Not astrocytes."
+  ]
+ },
+ "histo1-urinary": {
+  "The proportion of juxtamedullary nephrons is about:": [
+   "Too few.",
+   "About 15%, with long loops that concentrate urine.",
+   "Too many.",
+   "That is cortical nephrons."
+  ],
+  "The visceral layer of Bowman's capsule is formed by:": [
+   "In the tuft.",
+   "Podocytes wrap the capillaries with their pedicels.",
+   "In the DCT.",
+   "Lines the capillary."
+  ],
+  "The parietal layer of Bowman's capsule is:": [
+   "A single flat layer.",
+   "Bladder.",
+   "Not here.",
+   "Not here."
+  ],
+  "The charge barrier of the glomerular basement membrane is due to:": [
+   "Type IV collagen gives the mesh.",
+   "Negative charges repel albumin.",
+   "Not present.",
+   "Not the charge barrier."
+  ],
+  "Filtration slits lie between:": [
+   "They have fenestrations.",
+   "Between interdigitating foot processes, bridged by a diaphragm.",
+   "In the stalk.",
+   "Not here."
+  ],
+  "Mesangial cells contract in response to:": [
+   "Acts on the DCT.",
+   "Angiotensin II contracts them, lowering filtration surface.",
+   "Collecting duct.",
+   "Not here."
+  ],
+  "A tubule with acidophilic cells and a brush border is the:": [
+   "No brush border.",
+   "The proximal tubule's microvilli form the brush border.",
+   "Clear cell borders.",
+   "Flat cells."
+  ],
+  "The thin descending limb of the loop of Henle is:": [
+   "That is the ascending limb.",
+   "Water leaves here; salt does not.",
+   "Flat cells.",
+   "No brush border."
+  ],
+  "Aldosterone acts on the DCT to:": [
+   "It reabsorbs sodium.",
+   "Sodium in, potassium out.",
+   "Glucose is reabsorbed proximally.",
+   "Not its action."
+  ],
+  "Renin is secreted by:": [
+   "Sense sodium.",
+   "Modified smooth muscle cells of the afferent arteriole.",
+   "Filter.",
+   "Respond to ADH."
+  ],
+  "The macula densa belongs to the:": [
+   "Not there.",
+   "Tall, close-packed cells of the distal tubule at the glomerulus.",
+   "Not there.",
+   "Not there."
+  ],
+  "Intercalated cells of the collecting duct secrete:": [
+   "JG cells do.",
+   "They handle acid-base balance.",
+   "Interstitial cells do.",
+   "Adrenal."
+  ],
+  "Urothelium surface cells are:": [
+   "No cilia.",
+   "Umbrella cells with plaques that unfold as the bladder fills.",
+   "Not keratinised.",
+   "Not here."
+  ],
+  "The ureter's muscle coat is:": [
+   "The other way round.",
+   "Inner longitudinal, outer circular, with a third layer below.",
+   "Smooth muscle.",
+   "Two or three layers."
+  ],
+  "The prostatic urethra is lined by:": [
+   "Near the external meatus.",
+   "Urothelium continues from the bladder.",
+   "Membranous and spongy parts.",
+   "Further along."
+  ]
+ },
  "history-booklet": {
   "Ancient Egyptian knowledge of the organs came mainly from:": [
    "Dissection for teaching began in Alexandria, later (Herophilus).",
@@ -1504,6 +5640,984 @@
    "They do have side effects.",
    "Not the paradox discussed.",
    "Not the paradox discussed."
+  ]
+ },
+ "immuno1-anti-infectious": {
+  "Which is the first line of anti-infectious defence?": [
+   "Adaptive, later.",
+   "Adaptive.",
+   "Adaptive.",
+   "Skin and mucous membranes stop entry."
+  ],
+  "Th1 polarisation is driven by:": [
+   "Th17.",
+   "Treg.",
+   "IL-12 drives Th1.",
+   "Th2."
+  ],
+  "Th17 cells are especially important against:": [
+   "IL-17 recruits neutrophils against fungi and extracellular bacteria.",
+   "Th1 and CD8.",
+   "CD8 and NK.",
+   "Th2."
+  ],
+  "Regulatory T cells express:": [
+   "Th2.",
+   "Th1.",
+   "FoxP3 is the Treg transcription factor.",
+   "Th17."
+  ],
+  "Type I interferons are:": [
+   "Alpha and beta, made by infected cells.",
+   "Type III.",
+   "Type II.",
+   "Not an interferon."
+  ],
+  "Which enzyme blocks viral protein synthesis in IFN-treated cells?": [
+   "Phagocyte enzyme.",
+   "Protein kinase R shuts down translation in infected cells.",
+   "Breaks bacterial walls.",
+   "Antioxidant."
+  ],
+  "Which cells mainly kill virus-infected cells?": [
+   "Allergy.",
+   "Make antibodies.",
+   "NK cells early, CD8 T cells later.",
+   "Mainly antibacterial."
+  ],
+  "Neutralising antibodies act on:": [
+   "They cannot enter.",
+   "Not their target.",
+   "Not their target.",
+   "They block virus before it enters a cell."
+  ],
+  "The main defence against bacteria is:": [
+   "Mainly antiviral.",
+   "Neutrophils and macrophages, helped by antibody and complement.",
+   "Parasites.",
+   "Parasites and allergy."
+  ],
+  "Intracellular bacteria are controlled mainly by:": [
+   "IFN-γ activates macrophages to kill what they hold.",
+   "Not enough.",
+   "Allergy.",
+   "Parasites."
+  ],
+  "Mycobacterium tuberculosis escapes by:": [
+   "It stays in the phagosome and stops it maturing.",
+   "Other organisms do that.",
+   "Trypanosomes and Plasmodium.",
+   "Not its main trick."
+  ],
+  "Helminths trigger mainly a:": [
+   "Intracellular organisms.",
+   "Fungi.",
+   "Intracellular.",
+   "IL-4 and IL-5 drive IgE and eosinophils."
+  ],
+  "Plasmodium escapes immunity by:": [
+   "Not its mechanism.",
+   "Not its mechanism.",
+   "Not its mechanism.",
+   "It changes its surface antigens, e.g. PfEMP1."
+  ],
+  "Extracellular pathogens are eliminated mainly by:": [
+   "Mainly viral.",
+   "Antibodies with complement and phagocytes.",
+   "For intracellular ones.",
+   "Intracellular."
+  ],
+  "Fungal wall components activate which complement pathway?": [
+   "Fungal surfaces activate C3 directly.",
+   "Also possible, but not only.",
+   "Needs antibody.",
+   "It is activated."
+  ]
+ },
+ "immuno1-antigens": {
+  "Immunity is defined as mechanisms that:": [
+   "A mechanism, not the definition.",
+   "It also tolerates and regulates.",
+   "Discriminating self from non-self.",
+   "Only part of it."
+  ],
+  "Immunogenicity means the ability to:": [
+   "Antigenicity is about binding.",
+   "That is antigenicity.",
+   "One possible outcome.",
+   "It can provoke a response in the body."
+  ],
+  "Which statement is correct?": [
+   "Proteins are.",
+   "Haptens are antigens but not immunogens.",
+   "They are not, alone.",
+   "Anything that triggers a response can also be bound."
+  ],
+  "The approximate molecular weight cutoff for immunogenicity is:": [
+   "Below about 3 to 5 kDa, molecules are poorly immunogenic.",
+   "Not the threshold.",
+   "Too small.",
+   "Not the threshold."
+  ],
+  "Rank of immunogenicity by chemical nature:": [
+   "Proteins lead.",
+   "Proteins lead.",
+   "Proteins, then carbohydrates, then lipids and nucleic acids.",
+   "Proteins lead."
+  ],
+  "Very low (ng) antigen doses tend to induce:": [
+   "Needs an optimal dose.",
+   "One outcome, not the rule.",
+   "Very low or very high doses induce tolerance.",
+   "Not the term used."
+  ],
+  "The part of an antibody binding the epitope is the:": [
+   "Links the arms.",
+   "The paratope is in the variable region of the Fab.",
+   "Carries the hapten.",
+   "Effector end."
+  ],
+  "Most protein epitopes are:": [
+   "Not protein.",
+   "They depend on the folded shape, not just sequence.",
+   "Not protein.",
+   "Some are, but most are conformational."
+  ],
+  "T cells recognise antigen:": [
+   "Processed peptides on MHC.",
+   "Not their mode.",
+   "B cells do.",
+   "Rarely."
+  ],
+  "A hapten is:": [
+   "It binds antibody but cannot provoke a response alone.",
+   "It needs a carrier.",
+   "Different thing.",
+   "It needs a carrier."
+  ],
+  "Staphylococcal enterotoxins act as:": [
+   "Self antigens.",
+   "They cross-link TCR and MHC II outside the groove, activating many T cells.",
+   "Too small.",
+   "Enhance a response."
+  ],
+  "ABO blood group antigens are examples of:": [
+   "Small.",
+   "Self antigens.",
+   "From another species.",
+   "Differences between people of the same species."
+  ],
+  "Individuals with the Bombay phenotype lack:": [
+   "A separate system.",
+   "Without H substance, A and B cannot be built.",
+   "They have it.",
+   "Both A and B cannot form."
+  ]
+ },
+ "immuno1-cells": {
+  "A hematopoietic stem cell is characterised by:": [
+   "It makes copies of itself and all blood lineages.",
+   "Plasma cells do that.",
+   "It divides.",
+   "It makes every lineage."
+  ],
+  "Which cells are the first to respond to infection?": [
+   "Need prior exposure.",
+   "Neutrophils and monocytes arrive within hours.",
+   "Take days.",
+   "Take days."
+  ],
+  "Eosinophils are mainly involved in:": [
+   "Lymphocytes.",
+   "B cells.",
+   "Platelets.",
+   "Parasites and allergic reactions."
+  ],
+  "Which cell becomes a mast cell in tissues?": [
+   "Becomes a macrophage.",
+   "Basophils and mast cells share a lineage and mediators.",
+   "Dies in tissue.",
+   "Stays a lymphocyte."
+  ],
+  "Macrophages present antigen to T cells using:": [
+   "A mediator.",
+   "MHC class II molecules.",
+   "Cytotoxic protein.",
+   "An enzyme."
+  ],
+  "Which monocyte product is a pyrogen?": [
+   "An enzyme.",
+   "An enzyme.",
+   "Mast cells.",
+   "IL-1 acts on the hypothalamus to raise temperature."
+  ],
+  "NK cells lack:": [
+   "They have them, for ADCC.",
+   "No rearranged antigen receptor.",
+   "They are cytotoxic.",
+   "They have them."
+  ],
+  "ADCC by NK cells requires:": [
+   "Not needed.",
+   "NK cells have no TCR.",
+   "The NK cell's Fc receptor grips antibody on the target.",
+   "Not needed."
+  ],
+  "NKT cells are especially abundant in the:": [
+   "Few.",
+   "Present but not enriched.",
+   "Few.",
+   "The liver is rich in NKT cells."
+  ],
+  "γδ T cells are abundant in:": [
+   "Few.",
+   "They leave it.",
+   "Few.",
+   "Skin and mucosal epithelia."
+  ],
+  "CD8 T cells mainly:": [
+   "They kill cells displaying foreign peptide on MHC I.",
+   "CD4 cells do that.",
+   "B cells do that.",
+   "Phagocytes do that."
+  ],
+  "In the thymus, immature thymocytes are first:": [
+   "Comes after selection.",
+   "Neither CD4 nor CD8 at first.",
+   "Comes after selection.",
+   "That is the next stage."
+  ],
+  "How many blood cells does hematopoiesis produce daily?": [
+   "Hundreds of billions a day.",
+   "Too few.",
+   "Far too few.",
+   "Too many."
+  ],
+  "Neutrophils represent about what share of circulating WBC?": [
+   "Roughly 60%, the largest share.",
+   "Basophils.",
+   "Too high.",
+   "Monocytes."
+  ]
+ },
+ "immuno1-complement": {
+  "Most complement proteins are synthesised by the:": [
+   "Hepatocytes make most of them.",
+   "Not the main source.",
+   "Not the main source.",
+   "Not the main source."
+  ],
+  "The complement level at birth is about:": [
+   "It is lower.",
+   "About half, rising over the first months.",
+   "It is present.",
+   "It is lower."
+  ],
+  "Genes for C2, C4 and factor B are located in the:": [
+   "The class III region sits between class I and II.",
+   "Holds HLA-A, B, C.",
+   "Not there.",
+   "Not there."
+  ],
+  "The classical pathway is triggered mainly by:": [
+   "Alternative pathway.",
+   "Lectin pathway.",
+   "C1q binds the Fc of antibody in a complex.",
+   "Stabilises the alternative pathway."
+  ],
+  "The lectin pathway uses:": [
+   "Alternative.",
+   "Mannose-binding lectin with MASP proteases.",
+   "Classical.",
+   "Not involved."
+  ],
+  "Properdin stabilises the:": [
+   "Not its role.",
+   "It prolongs the life of the alternative C3 convertase.",
+   "Classical.",
+   "Not its target."
+  ],
+  "The classical C3 convertase is:": [
+   "Alternative.",
+   "The initiating complex.",
+   "C4b2a, formed after C1 activation.",
+   "The membrane attack complex."
+  ],
+  "All complement pathways converge on:": [
+   "Later step.",
+   "C3 cleavage is the common central step.",
+   "Classical only.",
+   "Alternative only."
+  ],
+  "The membrane attack complex is formed by:": [
+   "Anaphylatoxins.",
+   "Alternative pathway.",
+   "C5b through C9 forms the pore.",
+   "Earlier components."
+  ],
+  "C3a and C5a are:": [
+   "They activate.",
+   "C3b is.",
+   "They are not proteases.",
+   "They trigger mast cell release and attract leukocytes."
+  ],
+  "In complement nomenclature, the 'a' fragment is usually:": [
+   "The small piece diffuses away as a mediator.",
+   "That is the 'b' fragment.",
+   "Separate proteins.",
+   "Not an antibody."
+  ],
+  "About how many proteins make up the complement system?": [
+   "Too many.",
+   "Too few.",
+   "Too few.",
+   "About 30 to 35 proteins and regulators."
+  ],
+  "Which fragment is the main opsonin?": [
+   "Pore component.",
+   "Anaphylatoxin.",
+   "Anaphylatoxin.",
+   "C3b coats the target for phagocyte CR1."
+  ]
+ },
+ "immuno1-dynamics": {
+  "Clonal expansion is triggered by:": [
+   "Weak binding is not enough.",
+   "Only the matching clone with strong binding proliferates.",
+   "Not the trigger.",
+   "Not the trigger."
+  ],
+  "Where does the adaptive response start?": [
+   "Development, not response.",
+   "Not lymphoid.",
+   "Lymph nodes, spleen and MALT, where antigen meets lymphocytes.",
+   "Development."
+  ],
+  "CD4 T cells recognise antigen presented by:": [
+   "T cells need presentation.",
+   "Class II on professional antigen-presenting cells.",
+   "CD8 cells do.",
+   "Not presentation."
+  ],
+  "Signal 2 in T-cell activation is:": [
+   "Not a signal to the T cell.",
+   "That is signal 3.",
+   "B7 on the APC binding CD28.",
+   "That is signal 1."
+  ],
+  "Late activation events involve:": [
+   "Early step.",
+   "Early step.",
+   "Not involved.",
+   "Transcription factors switch on the activation genes."
+  ],
+  "Th1 differentiation is driven by:": [
+   "Regulatory.",
+   "Drives Th2.",
+   "Drives Th2.",
+   "IL-12 from macrophages and dendritic cells."
+  ],
+  "Th2 cells mainly secrete:": [
+   "Drives Th1.",
+   "These cytokines help B cells and drive IgE.",
+   "Not typical.",
+   "Th1 cytokines."
+  ],
+  "Cellular immunity mainly targets:": [
+   "Cells infected by viruses or harbouring bacteria.",
+   "Antibodies handle those.",
+   "Th2 and IgE.",
+   "Antibodies neutralise those."
+  ],
+  "T-independent antigens are typically:": [
+   "Repeating sugar units cross-link the BCR directly.",
+   "Need T help.",
+   "Need T help.",
+   "Need a carrier."
+  ],
+  "A T-independent response produces:": [
+   "Needs T help.",
+   "IgM, with little affinity maturation and no memory.",
+   "Needs T help.",
+   "Needs T help."
+  ],
+  "B-T cooperation depends on:": [
+   "CD40 ligand on the T cell plus cytokines drive switching.",
+   "Not involved here.",
+   "Part of T activation, not B help.",
+   "Not involved."
+  ],
+  "Class switching changes:": [
+   "The constant region changes; specificity stays.",
+   "It is kept.",
+   "It is kept.",
+   "Not involved."
+  ]
+ },
+ "immuno1-immunoglobulins": {
+  "An immunoglobulin consists of:": [
+   "Two.",
+   "Two.",
+   "Two of each.",
+   "Two heavy and two light chains, linked by disulfide bonds."
+  ],
+  "The Ig class is determined by the:": [
+   "The constant region of the heavy chain defines IgG, IgM and so on.",
+   "Determines specificity.",
+   "Joins multimers.",
+   "Kappa or lambda, not the class."
+  ],
+  "Papain digestion of IgG yields:": [
+   "Pepsin leaves those.",
+   "Pepsin gives that.",
+   "The other way round.",
+   "Two Fab fragments and one Fc."
+  ],
+  "Antigen recognition is performed by the:": [
+   "Joins the chain in IgA.",
+   "The arms carry the variable regions.",
+   "Binds receptors and complement.",
+   "Joins multimers."
+  ],
+  "The CDRs are:": [
+   "Flexible region.",
+   "Three loops per chain, forming the binding site.",
+   "Fixed.",
+   "Not that."
+  ],
+  "Antigen-antibody bonds are:": [
+   "Not peptide bonds.",
+   "Hold the chains.",
+   "Hydrogen bonds, ionic and hydrophobic forces: reversible.",
+   "Not covalent."
+  ],
+  "The secreted form of IgM is a:": [
+   "Only on the B cell surface.",
+   "Five units joined by a J chain.",
+   "Not its form.",
+   "That is IgA."
+  ],
+  "Which Ig is produced first in a primary response?": [
+   "IgM appears first, then IgG after switching.",
+   "Later.",
+   "After switching.",
+   "After switching."
+  ],
+  "Which Ig is the best activator of the classical complement pathway?": [
+   "Does not activate it.",
+   "Its pentamer gives C1q several binding sites at once.",
+   "Does not.",
+   "Weak or none."
+  ],
+  "Which Ig crosses the placenta?": [
+   "IgG crosses by FcRn, protecting the newborn.",
+   "Too large.",
+   "Does not cross.",
+   "Does not cross."
+  ],
+  "The half-life of IgG1 is about:": [
+   "Too short.",
+   "Too short.",
+   "Too long.",
+   "About 3 weeks, the longest of the classes."
+  ],
+  "Secretory IgA contains:": [
+   "Not part of it.",
+   "Two IgA units, a J chain and a secretory component.",
+   "It has light chains.",
+   "That is IgM and IgE."
+  ],
+  "IgE is mainly involved in:": [
+   "IgG.",
+   "IgM.",
+   "IgA.",
+   "It binds mast cells and defends against parasites."
+  ],
+  "Which Ig predominates in saliva, tears and colostrum?": [
+   "Mostly in blood.",
+   "Secretory IgA guards mucosal surfaces.",
+   "On B cell surfaces.",
+   "Mostly in blood."
+  ]
+ },
+ "immuno1-inflammation": {
+  "The ultimate goal of inflammation is to:": [
+   "Damage is collateral.",
+   "Adaptive does that.",
+   "A systemic effect.",
+   "Clear the cause and repair the tissue."
+  ],
+  "Which is NOT a cause of inflammation?": [
+   "A physical cause.",
+   "Dead cells trigger it.",
+   "Balance, with no injury.",
+   "A microbial cause."
+  ],
+  "Which is a resident (tissue) inflammatory cell?": [
+   "From blood.",
+   "Mast cells live in connective tissue.",
+   "Recruited from blood.",
+   "Recruited from blood."
+  ],
+  "The main producers of cytokines are:": [
+   "Not a main source.",
+   "Not a main source.",
+   "Helper T cells and the macrophage line.",
+   "Make acute-phase proteins."
+  ],
+  "A cytokine acting on the cell that produced it acts in:": [
+   "The cell acts on itself.",
+   "Travels in blood.",
+   "Not a cytokine term.",
+   "Acts on a neighbour."
+  ],
+  "The first phase of the inflammatory response is:": [
+   "Comes second.",
+   "Comes last.",
+   "Not the first phase.",
+   "Recognition and the first mediators."
+  ],
+  "Leukocyte rolling depends on:": [
+   "Pore component.",
+   "Selectins make weak, rolling contacts.",
+   "Firm adhesion comes next.",
+   "Not involved."
+  ],
+  "The correct extravasation order is:": [
+   "Roll, stick firmly, cross the wall, then follow the gradient.",
+   "Diapedesis comes later.",
+   "Comes last.",
+   "Rolling comes first."
+  ],
+  "IL-8 mainly attracts:": [
+   "Other chemokines.",
+   "Other chemokines.",
+   "Eotaxin does that.",
+   "CXCL8 is the neutrophil chemokine."
+  ],
+  "Eotaxin attracts:": [
+   "Its name says it: eosinophils.",
+   "IL-8 does that.",
+   "Not chemotaxis.",
+   "Other chemokines."
+  ],
+  "Redness and heat result from:": [
+   "More blood flows through widened vessels.",
+   "A possible consequence.",
+   "Causes pain.",
+   "Later repair."
+  ],
+  "The 'fifth cardinal sign' is:": [
+   "The opposite of redness.",
+   "Added to redness, heat, swelling and pain.",
+   "Systemic.",
+   "Not a cardinal sign."
+  ],
+  "In the cellular phase, which cells arrive first?": [
+   "At 24 to 48 hours.",
+   "Later.",
+   "Later.",
+   "Neutrophils, within hours."
+  ]
+ },
+ "immuno1-innate": {
+  "Innate immunity appeared about:": [
+   "Far older.",
+   "Not a timescale.",
+   "It is found across plants and animals.",
+   "Far older."
+  ],
+  "Compared with adaptive immunity, innate immunity is:": [
+   "That is adaptive.",
+   "It acts within minutes to hours, with no memory.",
+   "That is adaptive.",
+   "That is adaptive."
+  ],
+  "The pH of the skin surface is about:": [
+   "The acid mantle hinders bacteria.",
+   "Not the skin.",
+   "Stomach.",
+   "Blood."
+  ],
+  "In cystic fibrosis, airway defence fails because:": [
+   "Cilia are present but ineffective.",
+   "Thick mucus is not swept out, so bacteria stay.",
+   "Not the issue.",
+   "Not the issue."
+  ],
+  "Lysozyme acts by:": [
+   "Lactoferrin does that.",
+   "Complement does that.",
+   "Antibodies and C3b do that.",
+   "It cleaves peptidoglycan bonds."
+  ],
+  "Lactoferrin inhibits bacteria by:": [
+   "Not its action.",
+   "Not its action.",
+   "It takes up iron that bacteria need.",
+   "Lysozyme does that."
+  ],
+  "Antimicrobial peptides are mainly:": [
+   "Positively charged, so they bind negative microbial membranes.",
+   "Not typical.",
+   "Not antibodies.",
+   "Not lipids."
+  ],
+  "α-defensins are produced by:": [
+   "Not their source.",
+   "Not their source.",
+   "Neutrophil granules and intestinal Paneth cells.",
+   "Make β-defensins."
+  ],
+  "Which proteins act as primitive opsonins in the lung?": [
+   "Chelates iron.",
+   "Breaks walls.",
+   "Kill directly.",
+   "Surfactant proteins A and D coat microbes."
+  ],
+  "Which is NOT a role of commensal flora?": [
+   "It does compete for space and nutrients.",
+   "Only B cells make antibodies.",
+   "It does train the immune system.",
+   "Some produce bacteriocins."
+  ],
+  "NK cell inhibitory receptors (KIR) recognise:": [
+   "Missing MHC I removes the brake, so the NK cell kills.",
+   "Separate.",
+   "Fc receptors do.",
+   "Not their target."
+  ],
+  "Innate cells recognise microbes through:": [
+   "B cells.",
+   "Adaptive.",
+   "T cells.",
+   "Pattern recognition receptors see conserved microbial patterns."
+  ]
+ },
+ "immuno1-lymphoid": {
+  "Where do B lymphocytes mature?": [
+   "Secondary organ.",
+   "T cells mature there.",
+   "Secondary organ.",
+   "B cells develop in the marrow: B for bone marrow in humans."
+  ],
+  "Which is a secondary lymphoid organ?": [
+   "Primary.",
+   "Not lymphoid.",
+   "The spleen is where lymphocytes meet antigen.",
+   "Primary."
+  ],
+  "Which is NOT a consequence of gene rearrangement?": [
+   "Each cell gets its own receptor.",
+   "DNA is cut and cannot be restored.",
+   "Millions of receptors arise.",
+   "Daughter cells inherit the same rearrangement."
+  ],
+  "A developing B cell whose BCR binds self-antigen first undergoes:": [
+   "Comes later, after antigen.",
+   "Only after maturity.",
+   "It tries a new light chain before being deleted.",
+   "Self-reactive cells are not expanded."
+  ],
+  "About what proportion of B cells die in the bone marrow?": [
+   "About 95% never leave.",
+   "Most die.",
+   "Many more die.",
+   "Far more die."
+  ],
+  "The thymus is located in the:": [
+   "It extends from the neck into the chest.",
+   "Behind the sternum, in front of the great vessels.",
+   "Not there.",
+   "Not there."
+  ],
+  "Positive selection in the thymus ensures:": [
+   "B cells do that.",
+   "Only cells whose TCR can see self-MHC survive.",
+   "B cells do that.",
+   "That is negative selection."
+  ],
+  "Negative selection in the thymus ensures:": [
+   "Not its role.",
+   "Rearrangement does that.",
+   "That is positive selection.",
+   "Cells reacting strongly to self are deleted."
+  ],
+  "Thymic hormones peak at:": [
+   "The thymus has involuted.",
+   "They peak at puberty, then fall as the thymus involutes.",
+   "Rising.",
+   "Falling."
+  ],
+  "The main antibody of mucosal immunity is:": [
+   "Dimeric IgA with a secretory component protects mucosae.",
+   "Allergy and parasites.",
+   "Main in blood.",
+   "On B cell surfaces."
+  ],
+  "The paracortex of a lymph node is rich in:": [
+   "In the cortical follicles.",
+   "In sinuses.",
+   "In the medulla.",
+   "The deep cortex is the T-cell zone."
+  ],
+  "Secondary follicles appear:": [
+   "Primary follicles come first.",
+   "Far too late.",
+   "Lymph nodes and spleen.",
+   "A germinal centre forms within days of antigen."
+  ],
+  "Peyer patches belong to:": [
+   "Gut-associated lymphoid tissue in the ileum.",
+   "Separate organ.",
+   "In the airways.",
+   "Primary organ."
+  ],
+  "T cells represent about what share of blood lymphocytes?": [
+   "About 70 to 80%.",
+   "That is NK cells.",
+   "That is B cells.",
+   "Other lymphocytes are present."
+  ]
+ },
+ "immuno1-mhc": {
+  "In humans, the MHC is called:": [
+   "T-cell receptor.",
+   "Surface markers.",
+   "Human leukocyte antigen.",
+   "That is the mouse MHC."
+  ],
+  "Who described the HLA system in humans?": [
+   "Microbiology.",
+   "Mouse H2.",
+   "Vaccination.",
+   "Jean Dausset, Nobel Prize 1980."
+  ],
+  "MHC class I is expressed on:": [
+   "Class II.",
+   "Class II.",
+   "They have no nucleus.",
+   "Every nucleated cell, so CD8 cells can check it."
+  ],
+  "MHC class II presents peptides to:": [
+   "CD4 binds the class II molecule.",
+   "Class I.",
+   "Not their mode.",
+   "They present, they do not read it."
+  ],
+  "MHC class I associates with:": [
+   "Class II has that.",
+   "With the TCR.",
+   "β2-microglobulin stabilises the class I heavy chain.",
+   "In IgM and IgA."
+  ],
+  "MHC class I binds peptides of about:": [
+   "Too long.",
+   "Class II takes longer peptides.",
+   "A closed groove holds 8 to 10 residues.",
+   "Too short."
+  ],
+  "MHC class III genes code for:": [
+   "Elsewhere.",
+   "C2, C4, factor B and TNF.",
+   "Elsewhere.",
+   "Elsewhere."
+  ],
+  "Codominance of HLA means:": [
+   "Each cell shows the maternal and paternal alleles.",
+   "They are codominant.",
+   "Both are.",
+   "Both are."
+  ],
+  "Dendritic cells are especially abundant in:": [
+   "Epithelia at the body's surfaces.",
+   "Microglia instead.",
+   "Few.",
+   "Few."
+  ],
+  "Endogenous antigens are processed by the:": [
+   "Transport, not degradation.",
+   "Cytosolic proteins are cut by the proteasome for MHC I.",
+   "Exogenous route.",
+   "Not there."
+  ],
+  "A classical co-stimulatory pair is:": [
+   "Signal 1.",
+   "Complement.",
+   "Opsonisation.",
+   "B7 on the APC with CD28 on the T cell."
+  ],
+  "A T cell receiving signal 1 without signal 2 becomes:": [
+   "B cells do.",
+   "It is switched off and cannot respond again.",
+   "Needs full activation.",
+   "Needs both signals."
+  ],
+  "Which gene belongs to MHC class II?": [
+   "Class I.",
+   "DR, DQ and DP are class II.",
+   "Class I.",
+   "Class I."
+  ]
+ },
+ "immuno1-phagocytosis": {
+  "Phagocytosis concerns particles larger than about:": [
+   "Far too big.",
+   "Not the threshold.",
+   "Above about 0.5 µm; smaller goes by pinocytosis.",
+   "Too small."
+  ],
+  "Which antibodies are the best opsonins?": [
+   "IgM needs complement.",
+   "Mucosal.",
+   "Not an opsonin.",
+   "They bind FcγR on phagocytes most strongly."
+  ],
+  "Opsonisation means:": [
+   "Later step.",
+   "Different function.",
+   "Different function.",
+   "Coating a microbe so phagocytes grip it."
+  ],
+  "Which granulocyte is the main phagocyte?": [
+   "Most numerous and most phagocytic.",
+   "Releases mediators.",
+   "Kills parasites.",
+   "Releases mediators."
+  ],
+  "Which is NOT a macrophage function?": [
+   "It does, on MHC II.",
+   "It does.",
+   "Only plasma cells make antibody.",
+   "Its main job."
+  ],
+  "Which is a bacterial chemoattractant?": [
+   "An enzyme.",
+   "Bacteria start proteins with formyl-methionine.",
+   "An antibody.",
+   "A host protein."
+  ],
+  "Engulfment depends on:": [
+   "Not involved.",
+   "Actin drives the pseudopods that surround the particle.",
+   "Not the mechanism.",
+   "That is NETosis."
+  ],
+  "The respiratory burst is driven by:": [
+   "It makes hypochlorite from the burst's product.",
+   "NADPH oxidase makes superoxide.",
+   "Removes peroxide.",
+   "Makes nitric oxide."
+  ],
+  "Nitric oxide belongs to:": [
+   "A separate group.",
+   "Reactive nitrogen species, from iNOS.",
+   "Not a peptide.",
+   "Not an opsonin."
+  ],
+  "NETs are made of:": [
+   "Not the fibres.",
+   "Not antibodies.",
+   "Not their make-up.",
+   "Chromatin threads studded with granule enzymes."
+  ],
+  "NETosis requires the activity of:": [
+   "An antioxidant.",
+   "Neutrophil elastase helps break down the nucleus.",
+   "Not involved.",
+   "Not involved."
+  ],
+  "After about how long in blood do monocytes enter tissues?": [
+   "Too long.",
+   "Too long.",
+   "Monocytes circulate about 8 hours, then become macrophages.",
+   "Too short."
+  ],
+  "Which enzyme protects host cells from ROS?": [
+   "It converts superoxide to peroxide.",
+   "Makes hypochlorite.",
+   "Makes them.",
+   "A protease."
+  ]
+ },
+ "immuno1-testing": {
+  "The antigen-antibody bond is:": [
+   "Not covalent.",
+   "Not that.",
+   "Not that.",
+   "Weak, reversible forces."
+  ],
+  "With a soluble antigen, immune complexes form a:": [
+   "Not the term.",
+   "That needs particles.",
+   "Complexes become visible as a precipitate.",
+   "Needs a label."
+  ],
+  "Maximal precipitation occurs in the:": [
+   "Small complexes stay soluble.",
+   "Antigen and antibody in balance make the biggest lattice.",
+   "Small complexes stay soluble.",
+   "Nothing forms."
+  ],
+  "Double immunodiffusion is the:": [
+   "Both diffuse towards each other in gel.",
+   "Labelled.",
+   "Single diffusion.",
+   "Single diffusion in a tube."
+  ],
+  "ABO blood grouping is based on:": [
+   "Labelled.",
+   "Protein transfer.",
+   "Soluble antigen.",
+   "Red cells clump with the matching antibody."
+  ],
+  "The Coombs test is used in:": [
+   "Different test.",
+   "It detects antibody on red cells.",
+   "Skin test.",
+   "Western blot."
+  ],
+  "Labelled techniques are:": [
+   "They detect far smaller amounts.",
+   "The opposite.",
+   "Widely used.",
+   "They need a reader."
+  ],
+  "Immunofluorescence is read with a:": [
+   "Not visible.",
+   "For ELISA.",
+   "For radioimmunoassay.",
+   "UV light makes the label glow."
+  ],
+  "In ELISA, the signal comes from:": [
+   "The enzyme turns a substrate into colour.",
+   "That is immunofluorescence.",
+   "That is RIA.",
+   "Not used here."
+  ],
+  "In Western blot, proteins are transferred onto:": [
+   "Used in diffusion.",
+   "Separated proteins are blotted onto a membrane.",
+   "Agglutination.",
+   "Immunofluorescence."
+  ],
+  "Why is a positive HIV ELISA confirmed by Western blot?": [
+   "It detects antibodies here.",
+   "It is more expensive.",
+   "It is fast.",
+   "Screening favours sensitivity, so positives must be confirmed."
+  ],
+  "Which technique measures antigen concentration by ring diameter?": [
+   "Protein identification.",
+   "Qualitative.",
+   "Radial immunodiffusion: ring size rises with concentration.",
+   "Red cell antibodies."
+  ],
+  "Detecting anti-HIV antibodies uses which ELISA format?": [
+   "Antigen is coated, patient antibody binds, a labelled anti-human antibody reveals it.",
+   "A format is used.",
+   "Not an ELISA.",
+   "For antigens."
   ]
  },
  "infect-antifungals": {
@@ -7482,6 +12596,266 @@
    "Not their effect.",
    "Muscle breakdown, worse with interacting drugs.",
    "Not their effect."
+  ]
+ },
+ "viro1-diagnosis": {
+  "The gold standard for virus isolation is:": [
+   "Shows particles, does not isolate.",
+   "Growing the virus in cells.",
+   "Detects antibodies, not the virus.",
+   "For bacteria."
+  ],
+  "If a specimen cannot be processed the same day, it should be kept:": [
+   "Freezing at −20 °C damages viruses; −80 °C for long storage.",
+   "4 °C for short delays.",
+   "Virus degrades.",
+   "Virus is destroyed."
+  ],
+  "In real-time PCR, a low Ct value means:": [
+   "Few cycles means plenty of target.",
+   "Fewer cycles needed: more virus.",
+   "Virus is present.",
+   "It is positive."
+  ],
+  "Which is detected as a circulating antigen by ELISA?": [
+   "An antibody.",
+   "HBsAg, the surface antigen in blood.",
+   "An antibody.",
+   "A cell count."
+  ],
+  "To detect an RNA virus by PCR you first need:": [
+   "RNA must be copied into DNA first.",
+   "For analysis, not detection.",
+   "Not needed for PCR.",
+   "Different method."
+  ],
+  "Viral genome sequencing is clinically used to:": [
+   "It finds resistance mutations.",
+   "Serology does that.",
+   "Sequencing does not grow it.",
+   "Culture does that."
+  ],
+  "A significant rise in IgG between two samples indicates:": [
+   "Stable IgG means old immunity.",
+   "A fourfold rise points to recent infection.",
+   "Not what it shows.",
+   "A real rise is meaningful."
+  ]
+ },
+ "viro1-gastroenteritis": {
+  "The Vesikari score measures:": [
+   "More than dehydration.",
+   "How severe the rotavirus illness is.",
+   "Not its purpose.",
+   "Not its purpose."
+  ]
+ },
+ "viro1-hepatitis": {
+  "Chronic HBV is most likely after infection at:": [
+   "About 90% of newborns become chronic carriers.",
+   "Under 5% in adults.",
+   "Low risk.",
+   "Low risk."
+  ]
+ },
+ "viro1-herpesviruses": {
+  "EBV is associated with:": [
+   "HHV-8.",
+   "Burkitt lymphoma, nasopharyngeal carcinoma.",
+   "HPV.",
+   "HTLV-1."
+  ],
+  "CMV latency is mainly in:": [
+   "HSV and VZV hide there.",
+   "Monocytes and secretory glands.",
+   "Not a site.",
+   "Not a site."
+  ]
+ },
+ "viro1-hpv": {
+  "After HPV vaccination, cervical screening:": [
+   "The vaccine misses some types.",
+   "Screening must go on.",
+   "Not the schedule.",
+   "Serology is not used."
+  ]
+ },
+ "viro1-intro": {
+  "The first human disease shown to be caused by a filterable agent was:": [
+   "Pasteur made a vaccine, but the agent was shown later.",
+   "Poliovirus, by Landsteiner and Popper in 1909.",
+   "Known long before, as a disease.",
+   "Shown later."
+  ],
+  "Ivanowski showed that the tobacco mosaic agent:": [
+   "It does not grow on agar.",
+   "It passed filters that hold back bacteria.",
+   "Beijerinck showed it was not a toxin.",
+   "Too small to see with light."
+  ],
+  "The capsid is made of:": [
+   "Lipids make up the envelope.",
+   "Protein subunits called capsomeres.",
+   "That is bacterial cell wall.",
+   "Viruses use host ribosomes but do not build capsids from them."
+  ],
+  "Which is a naked (non-enveloped) virus?": [
+   "Enveloped.",
+   "Hepatitis A is naked, so it resists the environment.",
+   "Enveloped.",
+   "Enveloped."
+  ],
+  "Retroviruses belong to Baltimore class:": [
+   "Positive-sense RNA.",
+   "Negative-sense RNA.",
+   "Class VI: RNA with reverse transcription.",
+   "Class VII is DNA with reverse transcription."
+  ],
+  "Hepatitis B virus belongs to Baltimore class:": [
+   "Double-stranded DNA without reverse transcription.",
+   "Positive-sense RNA.",
+   "Class VI is retroviruses.",
+   "Class VII: DNA with reverse transcription."
+  ],
+  "A cell that allows complete viral replication is called:": [
+   "Susceptible cells only let the virus in.",
+   "Permissive cells support the whole cycle.",
+   "Describes the virus, not the cell.",
+   "The opposite."
+  ],
+  "Hepatitis D virus needs co-infection with:": [
+   "Different virus.",
+   "It borrows HBsAg from hepatitis B.",
+   "Different virus.",
+   "Different virus."
+  ],
+  "The HPV vaccine is made of:": [
+   "No live virus.",
+   "Empty shells of L1 protein, with no DNA.",
+   "No whole virus.",
+   "Toxoids are for bacterial toxins."
+  ],
+  "Emerging viral diseases are most often:": [
+   "Most jump from animals to humans.",
+   "Not infectious.",
+   "These are viruses.",
+   "A different agent."
+  ],
+  "Viroids infect:": [
+   "Not humans.",
+   "Naked RNA circles that infect plants.",
+   "Not bacteria.",
+   "Not insects."
+  ]
+ },
+ "viro1-orthomyxo-paramyxo": {
+  "Annual influenza epidemics are due to:": [
+   "Shift causes pandemics.",
+   "Small mutations each year: drift.",
+   "Reassortment causes shift.",
+   "Influenza does not stay latent."
+  ],
+  "Oseltamivir inhibits:": [
+   "Blocks entry, not this drug.",
+   "Neuraminidase, so new virus cannot leave the cell.",
+   "Amantadine did that.",
+   "Baloxavir targets polymerase."
+  ],
+  "The main cause of influenza deaths is:": [
+   "Rare.",
+   "Viral or bacterial pneumonia.",
+   "Rare.",
+   "Rare."
+  ],
+  "A late, rare complication of measles is:": [
+   "Linked to aspirin in viral illness.",
+   "SSPE, years after measles.",
+   "Mumps.",
+   "Parainfluenza croup."
+  ],
+  "The measles vaccine is:": [
+   "It is live.",
+   "Live attenuated, in MMR.",
+   "Not a subunit.",
+   "For bacterial toxins."
+  ],
+  "Paramyxoviruses characteristically form:": [
+   "They do form inclusions and fusions.",
+   "Fused multinucleated cells.",
+   "Bacteria and fungi.",
+   "Bacteria."
+  ]
+ },
+ "viro1-rabies": {
+  "The rabies virus belongs to the family:": [
+   "Measles and mumps.",
+   "Rhabdoviridae, bullet-shaped.",
+   "Dengue, yellow fever.",
+   "Polio, hepatitis A."
+  ],
+  "Licking of intact skin by a suspect animal requires:": [
+   "For bites and broken skin.",
+   "Not needed for intact skin.",
+   "Category I: wash only.",
+   "Not needed."
+  ],
+  "Rabies can be diagnosed ante-mortem from:": [
+   "Skin biopsy, saliva or CSF, by PCR.",
+   "Not used.",
+   "Not used.",
+   "Not used."
+  ],
+  "The main source of human rabies worldwide is:": [
+   "A source in the Americas.",
+   "Dogs cause about 99% of human cases.",
+   "A source in Europe.",
+   "Rare."
+  ]
+ },
+ "viro1-retroviruses": {
+  "p24 is a product of the gene:": [
+   "Makes gp120 and gp41.",
+   "gag makes the core protein p24.",
+   "Makes the enzymes.",
+   "A regulatory gene."
+  ],
+  "HIV infection in a newborn of an infected mother is diagnosed by:": [
+   "Maternal antibodies persist for months.",
+   "PCR finds the virus itself.",
+   "Also antibody based.",
+   "Also antibody based."
+  ],
+  "HTLV-1 causes:": [
+   "HHV-8.",
+   "Adult T-cell leukaemia/lymphoma.",
+   "EBV.",
+   "EBV linked."
+  ],
+  "During the asymptomatic phase of HIV infection, viral replication is:": [
+   "It continues.",
+   "Replication never stops; CD4 fall slowly.",
+   "Everywhere.",
+   "Everywhere."
+  ]
+ },
+ "viro1-vaccines-antivirals": {
+  "Passive immunisation provides protection that is:": [
+   "Ready-made antibodies act at once but fade.",
+   "Immediate, then gone in weeks.",
+   "It does protect.",
+   "It is antibody based."
+  ],
+  "The antiviral that proved safe, effective antivirals were possible was:": [
+   "Too toxic for systemic use.",
+   "Aciclovir: active only in infected cells.",
+   "Limited and now resisted.",
+   "Not a small molecule."
+  ],
+  "Memory responses alone may not protect against a disease with:": [
+   "There is time to respond.",
+   "Memory cells need days; a short incubation outruns them.",
+   "Not the issue.",
+   "Not the issue."
   ]
  }
 };

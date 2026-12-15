@@ -216,6 +216,9 @@ html { scrollbar-color: var(--line-strong) transparent; overflow-x: clip; }
 /* Colour the S and the dot by their own classes, never by a bare "span": motion.js splits the wordmark into
    spans to animate it, so a descendant rule here turns the whole word green instead of just the dot. */
 .hero-brand .hb-s, .hero-brand .hb-dot { color: var(--accent); }
+/* style.css also paints every span inside the wordmark green, and motion.js wraps each part in spans to
+   animate it, so those wrappers have to take the colour of the part they sit in, not that rule's. */
+.hero-brand .hw, .hero-brand .hw > span { color: inherit; }
 .hero-grid .hero-brand { text-transform: none; }
 /* on Home the search is the full width of the hero, from under the wordmark to the end of the heatmap */
 .hero-grid .home-search { max-width: none; }
@@ -527,8 +530,11 @@ html.lenis, html.lenis body { height: auto; }
 @media (max-width: 374px) { .site-header .online-btn { display: none; } }
 
 /* Home already carries the wordmark large in the hero, so the header's small one would be the same name twice
-   on the one page where its link goes nowhere. Hidden on Home only; every other page keeps it. */
-body[data-route="home"] header .wordmark { display: none; }
+   on the one page where its link goes nowhere. Hidden on Home only; every other page keeps it.
+   It keeps its space rather than being removed: display:none reflowed the header 56px left the moment the page
+   became Home, which slid the year picker under the pointer that had just tapped the wordmark and opened its
+   menu over the hero. Invisible, unclickable, same width. */
+body[data-route="home"] header .wordmark { visibility: hidden; pointer-events: none; }
 
 /* the dot takes the taps for the trace easter egg: a wider hit area on a phone, and no text cursor giving it away */
 .hero-brand .hb-dot { cursor: default; padding: 0 .12em; margin: 0 -.12em; }

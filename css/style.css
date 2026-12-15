@@ -2424,3 +2424,12 @@ body.fc-full #app, body.fc-full #app > *, body.fc-full .fc-panel { transform: no
 .ts-d.fut { background: transparent; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 18%, var(--bg)); }
 .ts-d.now { outline: 1.5px solid var(--ink); outline-offset: 1px; }
 .hero a.today-strip, a.today-strip, [data-theme="dark"] a.today-strip { color: var(--ink); background: color-mix(in srgb, var(--bg) 82%, transparent); }
+/* question menu (top right of a practice question) */
+.qmenu-w{float:right;position:relative;margin:-.15rem 0 .2rem .6rem;z-index:5}
+.qmenu{width:34px;height:34px;border-radius:50%;display:inline-grid;place-items:center;color:var(--muted)}
+.qmenu svg{width:18px;height:18px;fill:currentColor}
+.qmenu:hover,.qmenu[aria-expanded="true"]{color:var(--ink);background:var(--surface)}
+.qmenu-p{position:absolute;right:0;top:calc(100% + 4px);min-width:200px;background:var(--bg);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.14);padding:.3rem;display:flex;flex-direction:column}
+.qmenu-p[hidden]{display:none}
+.qmenu-p button{all:unset;cursor:pointer;padding:.6rem .75rem;border-radius:8px;font-size:.92rem;color:var(--ink)}
+.qmenu-p button:hover,.qmenu-p button:focus-visible{background:var(--surface);outline:none}

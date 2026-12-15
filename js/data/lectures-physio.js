@@ -1972,6 +1972,36 @@ SINA.lectures["physio-intro-neuro"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>CSF route, in order</strong>: choroid plexus → lateral ventricles → <strong>foramen of Monro</strong> → third ventricle → <strong>cerebral aqueduct</strong> → fourth ventricle → <strong>foramen of Magendie</strong> → subarachnoid space → <strong>arachnoid granulations</strong> → superior sagittal sinus. <strong>A block dilates only what is upstream of it</strong>: an aqueduct block dilates the lateral and third ventricles, <strong>not the fourth</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>What CSF does</strong>: <strong>protection</strong> (cushions a blow) · <strong>buoyancy</strong> — the brain's effective weight falls from about <strong>1,400 g to about 50 g</strong> · <strong>excretion</strong> of metabolites and drugs by one-way flow to blood · an <strong>endocrine medium</strong> carrying hormones to distant brain sites."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why cisterns exist</strong>: the <strong>pia follows every fold</strong>, the <strong>arachnoid does not</strong>, so where they separate the subarachnoid space widens into a cistern. Outside both lies the <strong>dura</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Autonomic chemistry in three lines</strong>: <strong>every ganglion</strong>, sympathetic and parasympathetic, uses <strong>acetylcholine on nicotinic</strong> receptors · <strong>parasympathetic organ terminals</strong> use <strong>acetylcholine on muscarinic</strong> receptors · <strong>most sympathetic terminals</strong> use <strong>noradrenaline</strong> on adrenergic receptors."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three sympathetic exceptions</strong>: <strong>sweat glands</strong> — postganglionic fibres release <strong>acetylcholine</strong> · <strong>kidney</strong> — they release <strong>dopamine</strong> · <strong>adrenal gland</strong> — the <strong>preganglionic</strong> fibre skips the ganglion and lands on the gland itself, which pours out adrenaline and noradrenaline in a <strong>4:1</strong> ratio."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The cord in cross-section</strong>: <strong>posterior horn sensory</strong>, <strong>anterior horn motor</strong>, <strong>lateral horn</strong> autonomic preganglionic cell bodies. Ascending: the <strong>spinothalamic</strong> (anterolateral) tract carries pain, temperature, crude touch; the <strong>posterior columns</strong> carry discriminative touch, vibration and conscious proprioception."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The four mechanoreceptors</strong>: <strong>Merkel</strong> — slow, form and texture, the <strong>finest acuity at 0.5 mm</strong> · <strong>Meissner</strong> — rapid, skin motion and grip, the <strong>densest at about 40%</strong> of hand afferents · <strong>Pacinian</strong> — rapid, <strong>vibration (200 Hz)</strong>, a receptive field of the whole finger · <strong>Ruffini</strong> — slow, skin stretch and hand shape."
+  }
+ ],
  "cards": [
   {
    "id": "i1",
@@ -4447,6 +4477,36 @@ SINA.lectures["physio-neurons"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The numbers that every question uses</strong>: rest <strong>−70 mV</strong> · K⁺ equilibrium <strong>−90</strong> · Na⁺ equilibrium <strong>+60</strong> · threshold <strong>−50 to −55</strong> · peak <strong>+30 to +35</strong>. Conduction: <strong>120 m/s</strong> in a large myelinated axon, <strong>0.7 m/s</strong> in a small one."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Graded against action potential</strong>: graded ones start on the <strong>dendrites and cell body</strong>, use ligand- or mechanically gated channels, are <strong>proportional to the stimulus</strong>, <strong>fade with distance</strong> and have <strong>no refractory period</strong>. Action potentials start <strong>only at the axon hillock</strong>, use voltage-gated channels, are <strong>all or none</strong> and <strong>propagate without decrement</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The inactivation gate is the point of the story</strong>: the Na⁺ channel has a separate gate that shuts it after opening. <strong>Without it, Na⁺ would keep entering and the membrane would stay depolarised</strong> — and because the channels behind the impulse are inactivated, the action potential <strong>can only travel one way</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Two refractory periods</strong>: <strong>absolute</strong> — during the rise and repolarisation, when Na⁺ channels are maximally open or inactive, <strong>no second spike at all</strong>; <strong>relative</strong> — during the afterhyperpolarisation, when <strong>only a very large stimulus</strong> will fire one."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Two things set conduction speed</strong>: <strong>myelination</strong> — up to <strong>300 layers</strong>, with the voltage-gated channels <strong>concentrated at the nodes of Ranvier</strong>, so the signal jumps node to node (<strong>saltatory conduction</strong>, also sparing Na⁺/K⁺ pumps) — and <strong>axon diameter</strong>, since a wider axon has lower internal resistance."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The neuron is not an ordinary cell</strong>: it has processes, Nissl granules and neurofibrillae, and <strong>no centrosome, so it cannot divide</strong>. <strong>Every neuron has exactly one axon</strong>; dendrites may be absent, one or many. <strong>Nissl granules are absent from the axon and the axon hillock</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Why hyperkalaemia is dangerous at the membrane</strong>: a high extracellular K⁺, as in kidney failure, <strong>weakens the gradient pushing K⁺ out</strong>, so the resting potential becomes <strong>less negative</strong> — the cell sits depolarised and its excitability is deranged."
+  }
+ ],
  "cards": [
   {
    "id": "n1",
@@ -6782,6 +6842,36 @@ SINA.lectures["physio-myotatic"] = {
      "n": 35
     }
    ]
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Why it is called monosynaptic</strong>: the arc has <strong>two synapses in all</strong> — one <strong>in the cord</strong>, where the Ia afferent lands <strong>directly on the alpha motor neuron</strong> with no interneuron, and the <strong>neuromuscular junction</strong>. Relaxing the antagonist needs one more: an <strong>inhibitory interneuron</strong>, which is reciprocal inhibition."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Tonic against phasic</strong>: the <strong>tonic</strong> phase is the continuous stretch of the anti-gravity extensors under gravity — that is <strong>muscle tone and upright posture</strong>; the <strong>phasic</strong> phase is the brief contraction after a sudden change of length, such as a tendon tap, which <strong>stops overstretch</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The spindle</strong> lies <strong>in parallel</strong> with the muscle fibres, so <strong>stretch excites it and contraction unloads it</strong>. It holds <strong>4 to 8 intrafusal fibres</strong> with contractile poles (gamma endings) and a non-contractile equator (sensory endings). <strong>Ia</strong> afferents report <strong>length and the speed of change</strong>; <strong>group II</strong> report <strong>static length only</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>What the gamma motor neurons are for</strong>: they contract the intrafusal poles, <strong>stretching the equator and keeping the spindle sensitive</strong>. In <strong>alpha-gamma coactivation</strong> both fire together, <strong>so a shortening muscle does not silence its own spindles</strong> — and through gamma output the brain sets tone and sensitivity, highest for precise balance."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>What a reflex change means</strong>: <strong>hyporeflexia</strong> points at the <strong>two-neuron arc</strong> — receptor, root, nerve or segment; <strong>hyperreflexia</strong>, brisk or clonic, points at a <strong>suprasegmental lesion</strong> of the corticospinal or other descending pathways. Reflex changes usually <strong>come before the other signs</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The segments</strong>: patellar <strong>L2 to L4</strong> (quadriceps, leg extension), Achilles <strong>S1 to S2</strong> (triceps surae, plantar flexion), bicipital forearm flexion, tricipital forearm extension. Grading runs <strong>0 absent, 2+ normal, 4+ hyperactive</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Babinski</strong>: stroking the lateral sole extends the great toe. <strong>Normal up to about 1.5 years</strong>, while corticospinal myelination is incomplete; <strong>after that it means a corticospinal lesion</strong>. The normal adult answer is plantar flexion of all the toes."
   }
  ],
  "cards": [
@@ -9144,6 +9234,40 @@ SINA.lectures["physio-muscle-2"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The numbers at the junction</strong>: a vesicle holds about <strong>1,000 ACh</strong> molecules · the cleft is about <strong>50 nm</strong>, crossed in about <strong>0.5 ms</strong> · one vesicle gives an <strong>mEPP of about 0.5 mV</strong>, about 100 vesicles an <strong>EPP of about 50 mV</strong> — far more than needed, which is the <strong>safety factor</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The nicotinic receptor</strong> is a <strong>ligand-gated cation channel</strong> permeable to Na⁺, K⁺ and Ca²⁺; <strong>two ACh molecules bind its two α subunits</strong> to open it, and the net flux depolarises. <strong>AChE is fixed to the end plate membrane and is not regulated</strong>, so longer stimulation simply needs more ACh. <strong>Intact ACh is never taken back — only the choline is</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Excitation-contraction coupling, in order</strong>: action potential down the <strong>T-tubule</strong> → <strong>DHP receptors</strong> (voltage sensors, <strong>not</strong> ACh receptors) → <strong>ryanodine receptors</strong> open → SR releases Ca²⁺ → <strong>Ca²⁺ binds troponin</strong> → cross-bridge cycling → <strong>SERCA</strong> pumps it back. <strong>ACh acts only on the end plate; it never reaches the T-tubule or the SR</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The calcium numbers</strong>: resting cytosolic Ca²⁺ is about <strong>0.1 µmol/L</strong>; the SR holds up to <strong>10,000 times</strong> that, and a release raises the cytosolic level <strong>tenfold or more</strong>. <strong>Rising Ca²⁺ starts contraction, falling Ca²⁺ stops it</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The sarcoplasm's ATP lasts about 8 twitches</strong>. The <strong>creatine kinase shunt</strong> regenerates ATP from creatine phosphate and <strong>keeps the [ADP]/[ATP] ratio low</strong>, with glycolysis and oxidative phosphorylation behind it."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Fibre types</strong>: <strong>I</strong> slow oxidative — mitochondria <strong>50%</strong>, red, fatigue-resistant, used for <strong>hours</strong> · <strong>IIa</strong> fast oxidative-glycolytic — 35%, under <strong>30 minutes</strong> · <strong>IIb</strong> fast glycolytic — 20%, white, large, under <strong>5 minutes</strong>. <strong>The motor neuron's activity sets the type</strong>, and all the fibres of one motor unit are the same type."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Four tension patterns</strong>: a <strong>twitch</strong> from one action potential · <strong>treppe</strong> — full relaxation between stimuli, each twitch stronger than the last · <strong>incomplete tetanus</strong> — partial relaxation between stimuli · <strong>complete tetanus</strong> — no relaxation at all, maximal sustained tension. Whole-muscle force is graded mainly by <strong>recruiting motor units</strong>, then by frequency."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>One disease per step of the chain</strong>: <strong>Lambert-Eaton</strong> — presynaptic <strong>Ca²⁺ channels</strong> · <strong>myasthenia gravis</strong> — postsynaptic <strong>nicotinic receptors</strong>, treated with AChE inhibitors · <strong>McArdle (GSD V)</strong> — muscle <strong>glycogen phosphorylase</strong>, so <strong>lactate does not rise</strong> and there is a characteristic <strong>second wind</strong> · <strong>Tarui (GSD VII)</strong> — <strong>phosphofructokinase</strong> · <strong>Duchenne</strong> — <strong>X-linked Xp21, no dystrophin</strong>, calf hypertrophy, markedly raised CK-MM."
   }
  ],
  "cards": [
@@ -11539,6 +11663,36 @@ SINA.lectures["physio-pain"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Fast against slow pain</strong>: <strong>fast</strong> — sharp and pricking, within about <strong>0.1 s</strong>, carried by <strong>myelinated A-delta</strong> fibres at <strong>6 to 30 m/s</strong>, felt in <strong>skin only</strong>. <strong>Slow</strong> — burning and aching, after <strong>1 s or more</strong>, carried by <strong>unmyelinated C</strong> fibres at <strong>0.5 to 2 m/s</strong>, felt in skin <strong>and almost any deep tissue</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>All pain receptors are free nerve endings</strong>, and they <strong>barely adapt</strong> — for slow pain the excitation can even <strong>grow while the stimulus lasts</strong>, which is what keeps you aware of damage. <strong>TRPV1</strong> opens at about <strong>45 °C</strong> and is the <strong>capsaicin</strong> receptor; <strong>TRPV2</strong> at about <strong>52 °C</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Exciters against sensitisers</strong>: bradykinin, serotonin, histamine, K⁺, acids and proteolytic enzymes <strong>excite</strong> the ending — <strong>bradykinin seems the most painful</strong>. <strong>Prostaglandins and substance P only sensitise</strong> it. PGE₂ is a cyclooxygenase product, which is <strong>why blocking cyclooxygenase reduces the sensitisation</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Where the fibres land</strong>: both branch 1 to 2 segments in <strong>Lissauer's tract</strong>, then <strong>C fibres end in laminae I and II</strong> (II is the substantia gelatinosa) and <strong>A-delta in laminae I and V</strong>. Second-order axons <strong>cross in the anterior commissure</strong> and ascend in the <strong>anterolateral</strong> columns."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Two systems, two kinds of knowing</strong>: the <strong>neospinothalamic</strong> (A-delta, glutamate, mostly to the <strong>ventrobasal thalamus</strong> then the somatosensory cortex) gives <strong>precise localisation</strong>; the <strong>paleospinothalamic</strong> (C, glutamate <strong>and substance P</strong>, mostly to reticular nuclei and the PAG, <strong>only a tenth to a quarter reaching the thalamus</strong>) localises <strong>poorly</strong>, to a limb at best."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Ischaemia and spasm</strong>: ischaemic pain comes on in <strong>15 to 20 seconds</strong> in an exercising forearm under a cuff but takes <strong>3 to 4 minutes</strong> at rest — the faster the metabolism, the sooner it hurts. Muscle spasm hurts twice over: directly, and by <strong>compressing its own vessels</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The gate and the descending system</strong>: <strong>A-beta touch fibres excite an inhibitory interneuron that closes the gate</strong> — which is why rubbing helps and how TENS works. From above: <strong>periaqueductal grey → raphe magnus → dorsal horn</strong>, where <strong>serotonin</strong> makes local neurons release <strong>enkephalin</strong>, cutting Ca²⁺ entry presynaptically and opening K⁺ channels postsynaptically."
+  }
+ ],
  "cards": [
   {
    "id": "p1",
@@ -13720,6 +13874,36 @@ SINA.lectures["physio-stress"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The vocabulary that gets examined</strong>: a <strong>stressor</strong> challenges homeostasis, <strong>stress</strong> is the response to it. <strong>Eustress</strong> improves function, <strong>distress</strong> persists unresolved. <strong>Hardiness</strong> means coping and never suffering the harm; <strong>resilience</strong> means bouncing back <strong>after</strong> the harm."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Selye's triad</strong>, the general alarm reaction: the <strong>adrenal cortex enlarged</strong> and discharged its lipid granules · the <strong>thymus, spleen and lymph nodes severely involuted</strong> · <strong>deep bleeding ulcers</strong> in the stomach and duodenum."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Two phases, two speeds</strong>: the <strong>autonomic</strong> response (sympathetic nervous system and the <strong>sympathetic adrenomedullary</strong> system) is <strong>rapid</strong> — alertness, appraisal, decision; the <strong>HPA axis</strong> is <strong>slow but amplified and protracted</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The HPA chain</strong>: <strong>CRH</strong> from the <strong>paraventricular nucleus</strong> → <strong>ACTH</strong> from the anterior pituitary → <strong>cortisol</strong> from the adrenal cortex. <strong>Circulating cortisol is the major inhibitor of both CRH and ACTH</strong>, so blocking it raises all three."
+  },
+  {
+   "t": "note",
+   "html": "<strong>What cortisol does in stress</strong>: <strong>anti-insulin</strong> and <strong>permissive for glucagon and catecholamines</strong> · <strong>permissive on the vessels by increasing alpha receptors</strong> · <strong>anti-inflammatory</strong> · regulating water excretion."
+  },
+  {
+   "t": "note",
+   "html": "<strong>How the response is switched off</strong>: cortisol inhibits CRH and ACTH <strong>and acts on the hippocampus</strong>, which turns the axis off through its circuit to the PVN. <strong>Hippocampal damage raises glucocorticoids, which damage it further</strong> — a loop worth remembering."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Fight or flight, organ by organ</strong>: heart rate, contractility, cardiac output and arterial pressure <strong>rise</strong>; flow is <strong>redirected to active muscle and heart</strong> and away from <strong>gut, kidneys and inactive organs</strong>; metabolic rate, blood glucose, glycolysis and <strong>coagulation rate</strong> rise — the last one to limit blood loss."
   }
  ],
  "cards": [
@@ -16016,6 +16200,36 @@ SINA.lectures["physio-vision"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Where the refractive power sits</strong>: the <strong>cornea holds two thirds</strong> of it, the <strong>lens the rest</strong> — and <strong>the lens is the only part that can change</strong>. There are <strong>four refraction points</strong>: air to cornea, cornea to aqueous, aqueous to lens, lens to vitreous."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Dioptres = 1 / focal length in metres</strong>, so a 50 cm focal length is <strong>2 D</strong>. <strong>Convex</strong> lenses converge and take a <strong>plus</strong> sign, <strong>concave</strong> lenses diverge and take a <strong>minus</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The light reflex</strong> runs optic nerve → <strong>pretectal area</strong> → <strong>Edinger-Westphal nucleus</strong> → oculomotor nerve → ciliary ganglion → constrictor. It is <strong>parasympathetic</strong> and it <strong>bypasses the lateral geniculate nucleus and the visual cortex</strong>. Because the pathways decussate, light in one eye constricts <strong>both</strong> pupils — the <strong>direct</strong> and the <strong>consensual</strong> reflex."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>A pupil that fails whichever eye is lit</strong> points at <strong>its own third nerve</strong>. A reflex lost after head trauma means <strong>brainstem damage</strong> — fatal if the cardiac, vasomotor or respiratory centres are involved."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Accommodation for near vision</strong>: the <strong>ciliary muscle contracts</strong> (parasympathetic, CN III), the <strong>zonular fibres slacken</strong>, the <strong>lens thickens</strong> and its <strong>power rises</strong>. The whole near response is parasympathetic: <strong>accommodation, miosis and convergence</strong>. <strong>Presbyopia</strong> is the physiological loss of this range, near zero above 70."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The fovea and the disc</strong>: the macula and fovea are <strong>2% of the retinal surface but hold a third of all ganglion cells</strong>, are thinner and <strong>cone-dominated</strong> — the highest acuity. The <strong>optic disc</strong> has <strong>no photoreceptors</strong>, so it is the <strong>blind spot</strong>, unnoticed because the other eye fills it in."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Who fires what in the retina</strong>: <strong>photoreceptors respond with a graded receptor potential</strong>, not an action potential; the <strong>ganglion cells are the first cells to fire action potentials</strong>. Lateral inhibition comes twice: <strong>horizontal cells</strong> at the first synapse, <strong>amacrine cells</strong> at the second — which is what sharpens two-point discrimination."
+  }
+ ],
  "cards": [
   {
    "id": "c0",
@@ -17958,6 +18172,32 @@ SINA.lectures["physio-vestibular"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Two receptor families, two jobs</strong>: the <strong>otolithic organs</strong> (utricle and saccule) carry a <strong>macula with otoconia</strong> and sense <strong>gravity and linear acceleration</strong>; the <strong>semicircular canals</strong> carry a <strong>crista ampullaris with a cupula and no otoconia</strong> and sense <strong>angular acceleration</strong>. Upright, the <strong>utricle lies horizontal and the saccule vertical</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The hair cell is a rheostat, not a switch</strong>: bending the stereocilia <strong>towards the tallest row</strong> opens more channels and <strong>raises</strong> firing; bending away <strong>lowers</strong> it — both from a <strong>resting rate</strong>. Lateral canal afferents sit at about <strong>90 spikes/s</strong> at rest; turning right takes the right side to about <strong>180</strong> and the left down to about <strong>10</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>What the canals actually feel</strong>: at the <strong>start</strong> of a rotation the endolymph lags and tilts the cupula <strong>against</strong> the turn; <strong>at steady speed the cupula returns to rest</strong> — so constant velocity is not sensed; on <strong>stopping</strong>, the cupula tilts <strong>with</strong> the old direction. <strong>Canals work in coplanar pairs</strong>: the two lateral ones, and each anterior with the <strong>opposite</strong> posterior."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The vestibulo-ocular reflex</strong> turns the eyes <strong>opposite to the head</strong> — head left, eyes right — each canal acting <strong>in its own plane</strong>, and it runs through the <strong>medial longitudinal fasciculus</strong> to the oculomotor, trochlear and abducens nuclei. The <strong>cerebellar flocculus</strong> tunes it over time."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Three tests and lesions</strong>: the <strong>caloric test</strong> — water above or below body temperature stimulates the lateral canal and gives nystagmus · <strong>Ménière's disease</strong> — spontaneous high afferent activity, dizziness, nausea by the vagal reflex · <strong>internuclear ophthalmoplegia</strong> — an <strong>MLF</strong> lesion, so adduction fails on the lesion side while the abducting eye shows nystagmus, often demyelination."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Where the nerve goes</strong>: bipolar cell bodies sit in the <strong>vestibular ganglion</strong> in the internal acoustic meatus; axons enter at the <strong>cerebellopontine angle</strong> and end in the vestibular nuclear complex, which projects to brainstem and spinal motor nuclei, the <strong>cerebellum</strong>, and the thalamus."
+  }
+ ],
  "cards": [
   {
    "id": "c0",
@@ -19655,6 +19895,32 @@ SINA.lectures["physio-taste-smell"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Five qualities and what each one is reporting</strong>: <strong>salty</strong> → sodium and osmotic balance · <strong>sweet</strong> and <strong>umami</strong> → energy-rich nutrients · <strong>sour</strong> → acid, aversive · <strong>bitter</strong> → possible toxins, aversive. Fat is only a candidate. The responses are <strong>innate</strong>: newborns pull different faces at bitter and sweet without ever having tasted them."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The nerves by region</strong>: anterior two thirds of the tongue (fungiform papillae) → <strong>chorda tympani, VII</strong> · posterior third (circumvallate) → <strong>glossopharyngeal, IX</strong> · epiglottis → <strong>superior laryngeal, X</strong> · soft palate → greater superficial petrosal, VII. <strong>Texture and temperature travel in the trigeminal, V</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Transduction, two mechanisms, one ending</strong>: <strong>salty and sour are ion channels</strong> (an amiloride-blocked Na⁺ channel; H⁺ through a TRP channel); <strong>sweet, umami and bitter are G-protein receptors</strong> — <strong>T1R2+T1R3</strong>, <strong>T1R1+T1R3</strong> and <strong>T2R with gustducin</strong>. <strong>Every quality ends in a Ca²⁺ influx</strong> that releases transmitter."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The vocabulary of the disorders</strong>, quantitative against qualitative: <strong>ageusia, hypogeusia, hypergeusia</strong> against <strong>parageusia</strong> (a real taste distorted) and <strong>phantogeusia</strong> (a taste with nothing there). For smell: <strong>anosmia, hyposmia, normosmia</strong> against <strong>parosmia, phantosmia, cacosmia</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Olfaction skips the thalamus</strong>: the receptor cells <strong>are neurons</strong>, and their axons run straight to the <strong>olfactory bulb</strong>, the first central relay. Smells <strong>habituate rapidly</strong>. New bulb neurons come from the <strong>subventricular zone</strong> along the <strong>rostral migratory stream</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Smell loss is an early symptom of Parkinson disease and Alzheimer dementia</strong>, and <strong>only nasal causes have a causal treatment</strong> — surgery or corticosteroids. Classic diagnostic odours: <strong>decomposing apples</strong> in diabetic ketosis, <strong>baked bread</strong> in typhoid, boiled cabbage in a methionine defect."
   }
  ],
  "cards": [
@@ -21621,6 +21887,36 @@ SINA.lectures["physio-renal-gfr"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>GFR by sex</strong>: about <strong>125 mL/min and 180 L/day in men</strong>, <strong>105 mL/min and 150 L/day in women</strong>. The <strong>whole plasma volume is filtered 50 to 60 times a day</strong> — two or three times an hour — and the total body water about four times."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The barrier, layer by layer</strong>: <strong>fenestrated endothelium</strong> with <strong>70 to 90 nm</strong> pores · <strong>basement membrane</strong>, a <strong>negatively charged</strong> gel that <strong>repels albumin</strong> and stops anything over <strong>8 nm</strong> · <strong>filtration slits</strong> of about <strong>30 nm</strong>, also negatively charged. <strong>Lose the charge and albumin gets through</strong> — plasma is 7% protein, filtrate only 0.03%."
+  },
+  {
+   "t": "note",
+   "html": "<strong>What is turned back</strong>: blood cells, plasma proteins, large anions, anything over about 8 nm — and <strong>small substances bound to protein</strong>: <strong>calcium, iron and thyroid hormone</strong>. Everything under about 3 nm passes freely."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Net filtration pressure</strong> = <strong>55 − 30 − 15 = 10 mmHg</strong>: glomerular hydrostatic pressure pushes out, <strong>colloid osmotic pressure</strong> and <strong>capsular hydrostatic pressure</strong> push back. <strong>A change in any one shifts the net by the same amount</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>GFR = NFP × Kf</strong>, where <strong>Kf</strong> is set by the barrier's <strong>permeability and surface area</strong> — halve either and GFR halves."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The four arteriolar moves</strong>: <strong>dilate the afferent</strong> → GFR up · <strong>constrict the efferent</strong> → GFR up (the outflow resistance holds the pressure in) · <strong>constrict the afferent</strong> → down · <strong>dilate the efferent</strong> → down. A fall in arterial pressure lowers it too."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Both extremes are harmful</strong>: a GFR <strong>too high</strong> outruns reabsorption — urine output rises, with dehydration and electrolyte loss; <strong>too low</strong> and wastes are retained, giving <strong>azotaemia</strong>. A chronically <strong>high glomerular pressure</strong> ruptures capillaries and scars them: <strong>nephrosclerosis</strong>, then renal failure."
   }
  ],
  "cards": [
@@ -23813,6 +24109,36 @@ SINA.lectures["physio-chemical"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Six events, and calcium is the hinge</strong>: action potential arrives → <strong>voltage-gated Ca²⁺ channels open</strong> → Ca²⁺ triggers exocytosis → transmitter binds the receptor → ions flow → graded potential. <strong>Block the Ca²⁺ channels and release stops even though the action potential arrives normally</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why one EPSP can never fire a neuron</strong>: rest is <strong>−70 mV</strong>, threshold <strong>−50 to −55</strong>, and each PSP is only about <strong>±10 mV</strong>. The <strong>axon hillock sums them algebraically</strong> — EPSPs add, IPSPs subtract — and fires only if the sum reaches threshold. <strong>Neither the largest single input nor the number of active synapses decides it</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Temporal against spatial summation</strong>: <strong>temporal</strong> — <strong>one</strong> presynaptic neuron fires faster, so its EPSPs stack up <strong>in time at the same place</strong>; <strong>spatial</strong> — <strong>several</strong> presynaptic neurons fire together <strong>at different places</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The transmitters to know</strong>: <strong>glutamate</strong> is the main <strong>excitatory</strong> transmitter of the brain, <strong>GABA</strong> the main <strong>inhibitory</strong> one (glycine too). <strong>Acetylcholine is both</strong>, depending on the receptor: <strong>excitatory at the neuromuscular junction (nicotinic)</strong>, <strong>inhibitory in cardiac muscle (muscarinic)</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Direct against indirect receptors</strong>: <strong>direct</strong> — the receptor <strong>is</strong> the ion channel, giving <strong>fast</strong> synapses (acetylcholine, amino acids); <strong>indirect</strong> — a G protein and second messengers (cAMP), giving <strong>slow, long-lasting</strong> effects that can reach gene expression (biogenic amines, peptides, dissolved gases)."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Three ways to end the signal</strong>: <strong>reuptake</strong> into the terminal or nearby glia · <strong>enzymatic breakdown</strong> in the cleft · <strong>diffusion</strong> away. For acetylcholine: <strong>AChE splits it into acetate and choline</strong>, the choline is taken back, and <strong>ChAT</strong> rebuilds ACh from choline and acetyl-CoA."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Tetanus toxin, read correctly</strong>: it blocks transmitter release from the <strong>inhibitory interneurons of the spinal cord</strong> — the ones that release <strong>glycine and GABA</strong>. The motor neurons are then excited <strong>without opposition</strong>, giving spasms and lockjaw. <strong>It does not act at the neuromuscular junction</strong>, and it does not act on AChE."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -25887,6 +26213,36 @@ SINA.lectures["physio-muscle-1"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The wrappings, outside in</strong>: <strong>epimysium</strong> around the whole muscle · <strong>perimysium</strong> around a fascicle · <strong>endomysium</strong> around one fibre. Inside the fibre: myofibrils, then the <strong>sarcomere</strong> — <strong>Z disc to Z disc</strong> — which is the functional unit."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three muscle types, the lines that get asked</strong>: nuclei <strong>many and peripheral</strong> in skeletal, <strong>one and central</strong> in smooth and cardiac · Ca²⁺-binding protein <strong>troponin</strong> in skeletal and cardiac, <strong>calmodulin</strong> in smooth · <strong>gap junctions</strong> in cardiac and single-unit smooth, <strong>never</strong> in skeletal · <strong>pacemaker activity</strong> in cardiac and single-unit smooth only · myosin ATPase <strong>fastest skeletal, slowest smooth</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>T-tubules and the triad</strong>: T-tubules are infoldings of the sarcolemma that carry the action potential <strong>deep into the fibre, so the whole fibre contracts at once</strong>. A <strong>triad</strong> is <strong>one T-tubule plus two terminal cisternae</strong> of the sarcoplasmic reticulum."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The fibre count is fixed at birth</strong>: training enlarges fibres (<strong>hypertrophy</strong>), it <strong>does not add new ones</strong>. One fibre can hold about <strong>100,000 sarcomeres</strong> end to end."
+  },
+  {
+   "t": "note",
+   "html": "<strong>What changes during contraction and what does not</strong>: <strong>the A band stays the same length</strong>; the <strong>I band and H zone shorten</strong> and can disappear. <strong>Actin and myosin themselves never change length</strong> — they slide. I = isotropic and light (thin only); A = anisotropic and dark (the whole thick filament); H = clear (thick only); M line in the middle."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Myosin is a hexamer</strong>: <strong>2 heavy chains and 4 light chains</strong>. The <strong>head</strong> holds all the motor function — the ATP site and the actin site — and the <strong>neck acts as a lever arm</strong>, so a sub-nanometre change at the active site becomes a <strong>5 to 10 nm power stroke</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The four membrane proteins of coupling</strong>: voltage-gated Na⁺ channels on the sarcolemma · the <strong>DHP receptor</strong>, a voltage-gated Ca²⁺ channel in the <strong>T-tubule</strong> · the <strong>ryanodine receptor</strong>, the SR's Ca²⁺ release channel · <strong>SERCA</strong>, which pumps Ca²⁺ back in."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -27797,6 +28153,32 @@ SINA.lectures["physio-renal-intro"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>What the kidney does beyond making urine</strong>: it secretes <strong>erythropoietin</strong>, helps make <strong>calcitriol</strong>, and performs <strong>gluconeogenesis in starvation</strong>. So kidney failure means <strong>fewer red cells and less gut calcium absorption</strong>, on top of retained urea and drugs."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three nitrogenous wastes and where they come from</strong>: <strong>urea</strong> — amino acids lose their NH₂ as ammonia and the <strong>liver</strong> makes urea · <strong>uric acid</strong> — nucleic acids · <strong>creatinine</strong> — creatine phosphate."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The HIF-EPO loop</strong>: <strong>HIF is degraded when oxygen is normal and persists in hypoxia</strong>. Anaemia → low tissue oxygenation → HIF persists → EPO rises, <strong>over a hundredfold</strong> → more red cells → EPO falls back. HIF-1α also drives glycolysis, <strong>VEGF</strong> and angiogenesis, NOS and the carotid body."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The vitamin D relay</strong>: <strong>liver → 25-vitamin D → kidney → calcitriol → gut</strong>, where calcitriol binds VDR and raises the calcium transporters, <strong>calbindin</strong> and the Ca²⁺ pumps. Serum calcium <strong>8.5 to 10.2 mg/dL</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Two hormones, two directions</strong>: a <strong>high</strong> plasma calcium calls <strong>calcitonin</strong> from the thyroid C-cells, which inhibits bone resorption; a <strong>low</strong> one calls <strong>PTH</strong>, which resorbs bone, reabsorbs calcium in the kidney and drives renal calcitriol."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Naming an abnormal urine</strong>: albumin → albuminuria · protein → proteinuria · glucose → glucosuria · ketones → acetonuria · red cells → <strong>haematuria</strong> · white cells → <strong>pyuria</strong>. The kidney itself is <strong>retroperitoneal</strong>, at L1, wrapped in capsule, perirenal fat and renal fascia."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -29602,6 +29984,36 @@ SINA.lectures["physio-renal-nephron"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The nephron is a glomerulus plus a tubule</strong> — <strong>over a million per kidney</strong>, and about <strong>1% lost per year from the age of 30</strong>. Cortex and medulla are regions of the kidney, <strong>not parts of a nephron</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The filtrate's itinerary</strong>: glomerulus filters → <strong>proximal convoluted tubule</strong> reabsorbs ions, water and nutrients → <strong>descending limb</strong> loses water through aquaporins → <strong>ascending limb</strong> loses Na⁺ and Cl⁻ → <strong>distal tubule</strong> trades ions for pH → <strong>collecting duct</strong> reabsorbs water under ADH."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The filter has three layers</strong>: <strong>fenestrated endothelium</strong>, <strong>basement membrane</strong>, <strong>filtration slits</strong> between the podocyte <strong>pedicels</strong>. <strong>Mesangial cells</strong> are the smooth-muscle-like cells that contract to regulate flow and engulf trapped macromolecules."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The arithmetic of a day</strong>: GFR <strong>120 mL/min</strong> = about <strong>170 L/day</strong>. Of the plasma reaching the afferent arteriole, <strong>20% is filtered</strong> and 80% goes on to the peritubular capillaries; <strong>more than 99% of the filtrate is reabsorbed</strong>, leaving about <strong>1 mL/min</strong> of urine — roughly 1.5 L a day."
+  },
+  {
+   "t": "note",
+   "html": "<strong>How ADH actually works</strong>: vasopressin binds a <strong>basolateral</strong> receptor → G protein → adenylate cyclase → cAMP → protein kinase A → vesicles <strong>insert AQP2 into the apical membrane</strong>. Water then follows osmosis out through basolateral AQP3, down the gradient from a 300 mOsm filtrate into a 600 mOsm interstitium."
+  },
+  {
+   "t": "note",
+   "html": "<strong>What ADH is worth, in numbers</strong>: <strong>normal</strong> — 119 mL/min reabsorbed, about 1.5 L of urine · <strong>maximal ADH</strong> — 119.75, about <strong>375 mL</strong> · <strong>no ADH</strong> — 105, about <strong>22 L</strong>. Even with none, <strong>nearly 90% is still reabsorbed upstream</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Three causes of a huge urine output</strong>: <strong>central</strong> diabetes insipidus — no vasopressin · <strong>nephrogenic</strong> — the kidney resists it, so <strong>ADH is high</strong> · <strong>primary polydipsia</strong> — simply drinking too much."
   }
  ],
  "cards": [

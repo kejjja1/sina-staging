@@ -36871,6 +36871,32 @@ SINA.lectures["semio-gi-jaundice"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Jaundice shows above about 35 µmol/L</strong> of total bilirubin — roughly <strong>twice the upper limit of normal</strong> — in the sclera first, then the skin. <strong>The positive diagnosis is clinical</strong>: no test and no imaging are needed to say a patient is jaundiced."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why the urine darkens and the stools go pale</strong>: <strong>conjugated bilirubin is water-soluble, so it is filtered</strong> — dark urine; the <strong>unconjugated</strong> form is albumin-bound and is not. With no bile reaching the gut, no <strong>stercobilinogen</strong> is formed, so the stools are <strong>acholic</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The cholestasis syndrome, head to toe</strong>: <strong>pruritus</strong> (bile acids), <strong>dark urine, pale stools, steatorrhoea</strong>, xanthomas, and deficiency of the <strong>fat-soluble vitamins A, D, E and K</strong>. Labs: conjugated bilirubin, <strong>GGT and ALP</strong> up, hypercholesterolaemia, and a <strong>prolonged prothrombin time</strong> from the missing vitamin K."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Step one is always the same</strong>: separate <strong>cholestatic (conjugated)</strong> from <strong>non-cholestatic (unconjugated)</strong>. Cholestatic → <strong>abdominal ultrasound</strong>: <strong>dilated ducts mean an extrahepatic obstruction</strong> (stone, pancreatic head tumour), <strong>not dilated means intrahepatic</strong>. Non-cholestatic → look for <strong>haemolysis</strong>: LDH up, haptoglobin down."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Charcot's triad</strong> — <strong>pain, fever and jaundice</strong> — is acute cholangitis. By contrast <strong>painless obstructive jaundice with weight loss</strong> suggests malignancy, and a <strong>large palpable gallbladder</strong> points at a distal bile duct obstruction such as a pancreatic head tumour."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The transaminase ratio splits the causes</strong>: <strong>ALT > AST</strong> → <strong>viral hepatitis</strong>, acute injury, toxins and drugs; <strong>AST:ALT > 2</strong> → <strong>alcoholic liver disease</strong>. With normal liver tests and a conjugated bilirubin, think <strong>Dubin-Johnson or Rotor</strong>; with an unconjugated one and low reticulocytes, <strong>Gilbert</strong> or Crigler-Najjar."
+  }
+ ],
  "cards": [
   {
    "id": "c0",
@@ -38294,6 +38320,32 @@ SINA.lectures["semio-gi-hepatomegaly"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>A palpable liver is not always a big liver</strong>: in <strong>liver ptosis</strong> — from hyperinflated lungs, for instance — a normal liver is pushed below the ribs but its <strong>span is normal</strong>. The span on the midclavicular line is <strong>normally under 12 cm</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>How the liver is actually measured</strong>: the <strong>lower border</strong> by palpation with hooked fingers <strong>in deep inspiration</strong> (the liver is mobile), the <strong>upper limit</strong> by <strong>percussing down the chest to the first dull note</strong> — the two together give the span."
+  },
+  {
+   "t": "note",
+   "html": "<strong>A normal liver</strong> is <strong>firm with a regular soft border, smooth and painless</strong>. Abnormal means too soft or too hard, a sharp or nodular border, an irregular surface, or pain."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The orientation table, and its two traps</strong>: <strong>cardiac</strong> and <strong>cholestatic</strong> livers are both diffusely enlarged, smooth and regular — they <strong>differ only by pain</strong>, which the cardiac liver has. <strong>Cirrhosis</strong> and <strong>neoplastic</strong> livers are both <strong>hard and nodular</strong> — but <strong>cirrhosis is painless</strong>. An <strong>abscess</strong> is intensely painful."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>What the company tells you</strong>: with <strong>splenomegaly and collaterals</strong> → cirrhosis with portal hypertension · with <strong>fever and right hypochondrial pain</strong> → liver abscess · with a <strong>hepatojugular reflux</strong> → heart failure — and <strong>no reflux in Budd-Chiari</strong>, where the hepatic veins are blocked · with <strong>neurological signs</strong> → Wilson's disease."
+  },
+  {
+   "t": "note",
+   "html": "<strong>What can imitate each lobe</strong>: on the <strong>left</strong>, masses of the stomach, transverse colon or pancreatic body; on the <strong>right</strong>, <strong>liver ptosis, a Riedel lobe</strong>, masses of the right colic flexure or kidney, and an <strong>enlarged gallbladder</strong>."
   }
  ],
  "cards": [
@@ -41011,6 +41063,32 @@ SINA.lectures["semio-gi-constipation"] = {
      "u": "https://guidelinecentral.com/guideline/7817"
     }
    ]
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Three keys to the definition</strong>: clinical — <strong>fewer than 3 stools a week</strong> · quantitative — <strong>under 100 g of faeces a day</strong> · qualitative — <strong>excessive dehydration of the stool</strong>, giving hard stools."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Primary constipation has two mechanisms</strong>: <strong>slow transit</strong> — the colon moves stool slowly and so <strong>absorbs more water</strong>, giving fewer than 3 hard stools a week with bloating · <strong>defecatory disorder</strong> — the <strong>pelvic floor contracts instead of relaxing</strong>, giving difficult evacuation, digital manoeuvres and <strong>stool in the rectum on examination</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Secondary constipation is the recent one</strong>, and its causes group neatly: <strong>gastrointestinal</strong> (colorectal cancer, strictures, fissures) · <strong>neurological</strong> (Parkinson, MS, spinal cord injury, stroke) · <strong>endocrine and metabolic</strong> (<strong>hypothyroidism</strong>, diabetes, <strong>hypercalcaemia, hypokalaemia</strong>) · <strong>drugs</strong> (<strong>opioids</strong>, tricyclics and SSRIs, antihistamines, <strong>iron</strong>)."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The red flags</strong>: <strong>rectal bleeding, weight loss, anaemia</strong>, severe abdominal pain, and a <strong>family history of colorectal cancer or IBD</strong>. They send the patient to <strong>colonoscopy</strong>, not to functional testing."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The digital rectal examination is the key step</strong>: it finds <strong>impaction</strong>, <strong>anal tone</strong> at squeeze and relaxation, tumours and strictures, and <strong>pelvic floor dysfunction</strong>. A rectal prolapse shows on <strong>squatting and straining</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three functional tests, and what each answers</strong>: <strong>colonic transit study</strong> → is it slow transit? · <strong>anorectal manometry</strong> → is it outlet dysfunction or dyssynergia? · <strong>defecography</strong> → is there a prolapse or a structural defect? On the <strong>Bristol scale</strong>, types <strong>1 and 2</strong> are constipation, 3–4 normal."
   }
  ],
  "cards": [
@@ -44277,6 +44355,36 @@ SINA.lectures["semio-gi-vomiting"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Three words that are not the same thing</strong>: <strong>vomiting</strong> is <strong>forceful and active</strong>, preceded by nausea; <strong>regurgitation</strong> is <strong>passive, with no nausea and no effort</strong>; <strong>retching</strong> is effort without expulsion."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Four inputs to the vomiting centre</strong>: <strong>GI irritation</strong> through <strong>vagal afferents</strong> · <strong>vestibular</strong> disturbance · <strong>higher cortical</strong> centres · the <strong>chemoreceptor trigger zone</strong>, driven by drugs and toxins. The centre then contracts the diaphragm and abdominal muscles while the <strong>lower oesophageal sphincter relaxes</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The timing of the vomit names the cause</strong>: <strong>morning</strong> → pregnancy or alcohol · <strong>early postprandial</strong> → <strong>gastroparesis</strong> · <strong>late postprandial</strong> → <strong>duodenal or pyloric obstruction</strong> · <strong>during meals</strong> → psychogenic."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>And so does the content</strong>: <strong>clear fluid</strong> → reflux · <strong>undigested food</strong> → gastroparesis or outlet obstruction · <strong>bile</strong> → bile reflux or duodenal obstruction · <strong>blood</strong> → active upper GI bleeding · <strong>feculent</strong> → <strong>severe bowel obstruction</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Two tests nobody should forget</strong>: <strong>hCG in every woman of reproductive age</strong>, and electrolytes with renal function — because the complications are <strong>hypokalaemia, hyponatraemia and metabolic alkalosis</strong> on top of dehydration."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The two mechanical complications</strong>: <strong>Mallory-Weiss</strong> is a <strong>mucosal tear</strong> at the gastro-oesophageal junction that bleeds; <strong>Boerhaave</strong> is a <strong>full-thickness rupture</strong> leaking into the mediastinum — <strong>life-threatening</strong>. The third is <strong>aspiration pneumonia</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Alarm symptoms</strong>: inability to keep anything down, severe or progressive pain, <strong>haematemesis</strong>, fever, <strong>neurological symptoms</strong>, dehydration, weight loss, <strong>bilious or feculent vomiting</strong>, and the extremes of age or immunosuppression. Headache with <strong>papilloedema</strong> means raised intracranial pressure."
+  }
+ ],
  "cards": [
   {
    "id": "c0",
@@ -45834,6 +45942,28 @@ SINA.lectures["semio-gi-dysentery"] = {
      "u": "https://www.statpearls.com/ArticleLibrary/viewarticle/17434"
     }
    ]
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Dysentery is a syndrome, not a disease</strong>: diffuse abdominal pain, <strong>frequent evacuations mixed with mucus, blood and/or pus</strong>, and <strong>false bowel urges</strong> — the rectum's reaction to an inflammatory, infectious or neoplastic disorder. <strong>The diagnosis is clinical</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Tenesmus against false bowel urges</strong>: <strong>tenesmus</strong> is a <strong>repeated painful urge to defecate without passing stool</strong>, even with an empty rectum; a <strong>false urge</strong> is the sensation of needing to go with <strong>no faecal matter in the rectum</strong>, even just after a movement. The evacuations themselves are <strong>typically non-faecal</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Five etiological groups</strong>: <strong>neoplastic</strong> (colorectal cancer, polyp) · <strong>inflammatory colitis</strong> (ulcerative colitis, colonic Crohn's) · <strong>infectious proctitis</strong> (<strong>Entamoeba histolytica</strong>, CMV, E. coli, Salmonella, Shigella) · <strong>post-radiation</strong> · <strong>ischaemic</strong> colitis."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Every evaluation needs three things</strong>: a <strong>digital rectal examination</strong>, a <strong>rectosigmoidoscopy</strong> and a <strong>stool examination</strong>. Add a <strong>C. difficile toxin assay</strong> after recent antibiotics, and stool microscopy for <strong>Entamoeba</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>What the vital signs mean here</strong>: <strong>fever</strong> → infection · <strong>tachycardia or tachypnoea</strong> → dehydration or systemic infection · <strong>hypotension</strong> → severe dehydration or <strong>septic shock</strong>. Guarding means a severe or complicated case."
   }
  ],
  "cards": [
@@ -51409,6 +51539,40 @@ SINA.lectures["semio-endo-thyroid"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The normal thyroid is not visible</strong> — only a large goitre is. A <strong>thyroglossal cyst rises when the tongue is stuck out</strong>, and a <strong>bruit</strong>, sometimes with a thrill, means abnormally high flow: hyperthyroidism."
+  },
+  {
+   "t": "note",
+   "html": "<strong>TSH first, always</strong>. <strong>High TSH with a normal T4</strong> is <strong>subclinical hypothyroidism</strong>; <strong>low TSH with a normal T4</strong> is <strong>subclinical hyperthyroidism</strong>. In <strong>primary</strong> disease TSH moves <strong>opposite</strong> to the hormone; in <strong>secondary</strong> disease they move the same way."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The thyrotoxicosis syndrome</strong>: weight loss <strong>with an increased appetite</strong>, resting tachycardia and palpitations, <strong>hot sweaty skin and heat intolerance</strong>, a <strong>fine rhythmic tremor</strong>, hyperreflexia, soft frequent stools, irritability and insomnia. The <strong>ocular signs common to any cause</strong> are <strong>lid retraction and lid lag</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Graves' disease</strong>: commonest cause, women 20 to 40, autoimmune. The <strong>clinical triad</strong> is <strong>thyrotoxicosis + goitre + exophthalmia</strong>; <strong>TRAb</strong> is highly specific, and scintigraphy shows <strong>diffuse homogeneous hyperfixation</strong>. A <strong>toxic adenoma</strong> by contrast has <strong>no ocular signs</strong>, a single <strong>hot nodule</strong> and a suppressed contralateral lobe."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Graves' ophthalmopathy is orbital myositis</strong> with inflammation of the periocular and retro-orbital fat: lid retraction, exophthalmos, chemosis, <strong>diplopia from stiff extraocular muscles</strong> — and the sight-threatening part is <strong>optic neuropathy</strong> with falling acuity."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Thyrotoxicosis without hyperthyroidism</strong> is the trap: <strong>thyroiditis</strong> (subacute de Quervain, silent, postpartum) releases <strong>stored</strong> hormone by cytolysis and <strong>stops when the stock runs out</strong>; also ectopic tissue, trophoblastic tumours and <strong>thyrotoxicosis factitia</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Hypothyroidism</strong>: asthenia of every kind, <strong>weight gain with a poor appetite</strong>, cold intolerance, bradycardia, <strong>delayed reflex relaxation</strong>, dry coarse skin, <strong>loss of the outer eyebrows</strong>, puffy face, hoarseness, constipation. Its lab shadow: <strong>macrocytic anaemia, dilutional hyponatraemia, hypercholesterolaemia and hyperprolactinaemia</strong> — so <strong>check TSH before suspecting a pituitary tumour</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The nodule work-up</strong>: TSH first (<strong>a low TSH suggests a hot nodule</strong>), then ultrasound, then <strong>FNA by U score</strong> — <strong>U3, U4 and U5 always</strong>, U1 and U2 only if high risk. Suspicious on ultrasound: <strong>marked hypoechogenicity, microcalcifications, irregular margins, taller-than-wide</strong>; <strong>spongiform and cystic</strong> nodules reassure."
+  }
+ ],
  "cards": [
   {
    "id": "c0",
@@ -56239,6 +56403,40 @@ SINA.lectures["semio-endo-adrenal"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Zone by zone</strong>: <strong>glomerulosa → aldosterone</strong> (Na⁺ and water retention, K⁺ excretion) · <strong>fasciculata → cortisol</strong> · <strong>reticularis → weak androgens</strong> · <strong>medulla → catecholamines</strong>, about <strong>80% adrenaline</strong>. And the key separation: <strong>ACTH drives cortisol; renin and angiotensin II drive aldosterone</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Cushing, sign by mechanism</strong>: <strong>central obesity, moon face and buffalo hump</strong> from redistributed fat · <strong>proximal myopathy</strong> from protein catabolism · <strong>purple striae over 1 cm wide</strong> and bruising from fragile skin · <strong>resistant hypertension</strong> · osteoporosis with vertebral compression · <strong>diabetes in about 30%</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Cushing syndrome against Cushing disease</strong>: the <strong>syndrome</strong> is the picture <strong>whatever the cause</strong>; the <strong>disease</strong> is specifically the <strong>pituitary</strong> cause — <strong>60 to 70%</strong> of cases. Ectopic ACTH is 5 to 10%, adrenal adenoma 10 to 20%."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Two steps, two questions</strong>. <strong>Step 1, is there excess cortisol?</strong> — 24-hour urinary free cortisol, midnight salivary cortisol, and the <strong>1 mg overnight dexamethasone test</strong>, the best screen. <strong>Step 2, where from?</strong> — <strong>plasma ACTH at 8–9 a.m.</strong>: <strong>low</strong> means an adrenal tumour, <strong>high or inappropriately normal</strong> means an ACTH-secreting neoplasm."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Hyperpigmentation is the key sign of primary adrenal insufficiency</strong>, and it tells you the mechanism: <strong>low cortisol removes feedback → POMC rises → ACTH and α-MSH</strong>. Look at <strong>knuckles, elbows, gums and buccal mucosa, palmar creases, areolae</strong> and <strong>scars formed after onset</strong>. <strong>A secondary insufficiency has no pigmentation</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Confirming adrenal insufficiency</strong>: <strong>8 a.m. cortisol under 5 µg/dL confirms, over 18 excludes</strong>; in between, do the <strong>synacthen test</strong> — 250 µg tetracosactide, cortisol at 0 and 60 minutes, and a <strong>peak under 18 µg/dL</strong> confirms. Then <strong>8 a.m. ACTH</strong>: high means adrenal, low or normal means central."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Acute adrenal insufficiency kills</strong>: collapse, abdominal and lumbar pain, vomiting, drowsiness to coma, with <strong>hyponatraemia, hyperkalaemia</strong> (wide QRS, large T waves), haemoconcentration and <strong>hypoglycaemia</strong>. <strong>Give high-dose hydrocortisone at once</strong> — hormone samples must not delay it."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The two medullary and zona glomerulosa tumours</strong>: an <strong>aldosterone-producing adenoma</strong> gives <strong>hypertension with hypokalaemia</strong> and an <strong>aldosterone/renin ratio over 64</strong> with suppressed renin. A <strong>pheochromocytoma</strong> gives <strong>paroxysmal, severe, resistant hypertension</strong> with the triad <strong>headache, sweating, palpitations</strong>; the key test is <strong>urinary or plasma metanephrines</strong> — <strong>urinary VMA is abandoned</strong>."
+  }
+ ],
  "cards": [
   {
    "id": "c0",
@@ -58008,6 +58206,28 @@ SINA.lectures["semio-gi-diarrhoea"] = {
      "u": "https://www.mayoclinic.org/health/diarrhea/MY00149"
     }
    ]
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The three-part definition</strong>: stool weight <strong>over 300 g/day</strong>, <strong>more than 3 stools a day</strong>, and <strong>water over 90%</strong> of stool weight. By duration: <strong>acute under 2 weeks</strong>, <strong>prolonged 2 to 4</strong>, <strong>chronic over 4 weeks</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Three things that are not diarrhoea</strong>: <strong>false diarrhoea</strong> (small hard stools, under 300 g/day in total), <strong>anal incontinence</strong> (involuntary passage of liquid stool), and <strong>non-faecal discharge</strong> — blood, pus or mucus with no stool."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Secretory against invasive</strong>: <strong>secretory (choleriform)</strong> — an <strong>enterotoxin</strong> drives water out (cholera, enterotoxigenic E. coli), giving <strong>profuse watery stools that persist during fasting</strong> · <strong>invasive (dysenteric)</strong> — <strong>mucosal invasion</strong> (Shigella, Salmonella, Campylobacter), giving <strong>bloody mucous stools with fever and tenesmus</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The fasting test</strong> is the clean way to separate the mechanisms: <strong>a secretory diarrhoea continues when the patient stops eating</strong>, an osmotic one stops."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Who is at risk from an ordinary acute diarrhoea</strong>: <strong>infants, the elderly and the immunocompromised</strong>, and anyone with cardiac, renal or liver comorbidity — because the danger is <strong>dehydration</strong>, not the infection itself. An acute diarrhoea can also be the first sign of a <strong>chronic</strong> disease."
   }
  ],
  "cards": [
@@ -60036,6 +60256,36 @@ SINA.lectures["semio-gi-dysphagia"] = {
      "u": "https://www.statpearls.com/articlelibrary/viewarticle/20803/"
     }
    ]
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Four words to keep apart</strong>: <strong>dysphagia</strong> — difficulty swallowing · <strong>odynophagia</strong> — <strong>pain</strong> on swallowing · <strong>aphagia</strong> — complete inability · <strong>globus</strong> — a lump in the throat <strong>with normal swallowing</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Progressive dysphagia in an adult is oesophageal cancer until proven otherwise</strong>, and <strong>upper GI endoscopy is the gold standard</strong> to exclude it — because it both sees the mucosa and takes the biopsy."
+  },
+  {
+   "t": "note",
+   "html": "<strong>High against low</strong>: <strong>oropharyngeal</strong> — trouble <strong>starting</strong> the swallow, with <strong>cough and nasal regurgitation</strong>, from neurological, muscular or ENT causes · <strong>oesophageal</strong> — food <strong>sticking behind the sternum</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Organic against functional, the discriminating pattern</strong>: <strong>organic (mechanical)</strong> — <strong>solids first, then liquids</strong>, constant and <strong>progressive</strong> · <strong>functional (motor)</strong> — <strong>liquids as much as or more than solids</strong> (<strong>paradoxical dysphagia</strong>) and <strong>intermittent</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The three classic oesophageal causes</strong>: <strong>cancer</strong> — recent, progressive, with weight loss and a smoking and alcohol history · <strong>peptic stricture</strong> — a <strong>long reflux history</strong>, slow, mainly solids, <strong>general condition preserved</strong> · <strong>achalasia</strong> — solids and liquids <strong>from the onset</strong>, capricious, worse with hot or cold food, with <strong>absent peristalsis and a non-relaxing LES</strong> on manometry."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Which test answers which question</strong>: <strong>endoscopy</strong> — mucosa and <strong>biopsy</strong>, first line · <strong>barium swallow</strong> — motility and <strong>Zenker's diverticulum</strong>, but no biopsy · <strong>manometry</strong> — peristaltic amplitude and LES relaxation · <strong>CT or endoscopic ultrasound</strong> — staging and extrinsic compression."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Red flags</strong>: over 50, rapidly progressive, <strong>weight loss over 5 kg</strong>, <strong>iron-deficiency anaemia</strong>, caustic ingestion, long GERD or radiation. Current guidance goes further: <strong>any new dysphagia, at any age, warrants urgent endoscopy</strong>. Complications: <strong>aspiration pneumonia</strong>, malnutrition, aphagia, perforation."
   }
  ],
  "cards": [
@@ -62394,6 +62644,36 @@ SINA.lectures["semio-gi-gerd"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Physiological against pathological reflux</strong>: physiological is <strong>transient, postprandial, asymptomatic</strong> and damages nothing; pathological is <strong>frequent or prolonged</strong> and causes symptoms, inflammation or complications."
+  },
+  {
+   "t": "note",
+   "html": "<strong>What keeps it down</strong>: the <strong>lower oesophageal sphincter</strong> and the <strong>diaphragmatic crura</strong> together. The commonest anatomical failure is a <strong>hiatal hernia</strong>, where the junction rises above the diaphragm and <strong>loses the crural support</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Pyrosis is the most characteristic symptom</strong>: retrosternal burning rising from the epigastrium, <strong>postprandial or nocturnal</strong>, brought on by <strong>bending forward or lying down</strong> and <strong>relieved by antacids</strong>. With <strong>regurgitation</strong> — effortless, with <strong>no nausea and no retching</strong> — it is the typical form."
+  },
+  {
+   "t": "note",
+   "html": "<strong>What lowers the sphincter's tone</strong>: <strong>fats, chocolate, caffeine, alcohol, mint, spicy food</strong>; and among drugs <strong>nitrates, theophylline, anticholinergics, calcium channel blockers, progesterone</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The extra-digestive faces of reflux</strong>: <strong>chronic nocturnal cough</strong>, asthma-like symptoms from micro-aspiration, laryngitis and <strong>hoarseness</strong>, dental erosions, globus, and <strong>non-cardiac chest pain</strong>. <strong>They can occur with no heartburn at all</strong> — which is why GERD belongs in the differential of a chronic cough or dysphonia."
+  },
+  {
+   "t": "note",
+   "html": "<strong>A normal endoscopy does not exclude GERD</strong>: that is <strong>NERD</strong>, non-erosive reflux disease. The reference test is <strong>24-hour pH-metry</strong> — pathological when the <strong>pH is under 4 for more than 5% of the time</strong> — with impedancemetry for non-acid reflux."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Alarm signs that force an endoscopy whatever the age</strong>: <strong>dysphagia, odynophagia</strong>, <strong>haematemesis or melaena</strong>, <strong>iron-deficiency anaemia</strong>, weight loss or anorexia, vomiting or obstruction. Complications: oesophagitis, bleeding, <strong>peptic stricture</strong>, <strong>Barrett's oesophagus</strong>."
   }
  ],
  "cards": [
@@ -65050,6 +65330,36 @@ SINA.lectures["semio-gi-bleeding"] = {
      "u": "https://www.ncbi.nlm.nih.gov/books/NBK537291/"
     }
    ]
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Three levels of diagnosis, in order</strong>: <strong>positive</strong> — is it really digestive? · <strong>topographic</strong> — upper or lower, <strong>split at the angle of Treitz</strong> · <strong>etiological</strong> — which lesion? And before any of them: <strong>assess the severity and resuscitate</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The four presentations</strong>: <strong>haematemesis</strong> — vomited blood, above the angle of Treitz · <strong>melaena</strong> — black, tarry, foul, appearing <strong>6 to 8 hours</strong> after the bleed starts · <strong>haematochezia</strong> — fresh red blood, colonic <strong>or a massive upper bleed with rapid transit</strong> · <strong>occult</strong> — found by a faecal test or a <strong>microcytic anaemia</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>What imitates them</strong>: haemoptysis (frothy, after a cough), swallowed epistaxis and gum bleeding imitate haematemesis; <strong>iron, charcoal, bismuth</strong> and some foods give a <strong>false melaena</strong>. And a <strong>massive non-externalised bleed</strong> presents as <strong>shock with no visible blood</strong> — the gastric tube or the rectal examination reveals it."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>A normal haemoglobin does not rule out a recent bleed</strong>: it falls <strong>hours later</strong>, with haemodilution. <strong>Haematemesis together with melaena or rectal bleeding means an abundant bleed</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The emergency measures</strong>: <strong>two large-bore IV lines</strong>, crystalloids and transfusion as needed, oxygen, gastric tube and urinary catheter, <strong>group and crossmatch</strong> with CBC, ionogram, creatinine and liver enzymes — monitoring blood pressure, pulse, <strong>urine output</strong> and mental status."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Upper causes against lower causes</strong>: upper — <strong>peptic ulcer</strong>, <strong>varices</strong>, <strong>Mallory-Weiss</strong>, erosive gastritis, cancer, NSAID lesions; lower — anal (haemorrhoids, fissure), colorectal (<strong>cancer, polyps, diverticular disease, angiodysplasia, IBD</strong>) and small bowel (<strong>Meckel's diverticulum</strong>, vascular malformations)."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Endoscopy is diagnostic, prognostic and therapeutic</strong> — upper endoscopy <strong>finds the source in over 90%</strong> and allows injection, thermal coagulation, clips or <strong>band ligation</strong> for varices. By age: <strong>ulcers and varices in adults, cancer and polyps in the elderly, Meckel's in the young</strong>."
   }
  ],
  "cards": [
@@ -68433,6 +68743,40 @@ SINA.lectures["semio-endo-pituitary"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Pituitary disease presents in three ways</strong>: <strong>hypersecretion</strong> of one axis, <strong>insufficiency</strong> of one or more, and <strong>mass effect</strong>. <strong>Failure of the target gland itself is primary disease of that gland, not pituitary disease</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why hyperprolactinaemia stops periods</strong>: prolactin <strong>lowers GnRH</strong>, so <strong>FSH and LH fall and ovulation stops</strong> — while on the breast it causes milk. The formula is <strong>sex-hormone dysfunction plus galactorrhoea or gynaecomastia</strong>, and the signs are the same whatever the cause."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Before calling it a prolactinoma</strong>: assay prolactin with <strong>PEG precipitation</strong> to exclude <strong>macroprolactin</strong>, then do the <strong>MRI</strong>. Remember the <strong>stalk effect</strong> — even a <strong>non-secreting</strong> mass pressing the stalk stops dopamine reaching the gland and <strong>raises prolactin mildly</strong> — and that drug causes usually give <strong>25 to 100 ng/mL</strong>. In a young woman with amenorrhoea, <strong>exclude pregnancy first</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Acromegaly, head to hands</strong>: frontal bossing and prominent supraorbital ridges, <strong>prognathism</strong> with separated teeth, macroglossia, a deep voice; <strong>rings and shoes that no longer fit</strong>; <strong>carpal tunnel syndrome in up to half</strong>; visceromegaly, sleep apnoea, colonic polyps, hypertension and left ventricular hypertrophy, and <strong>diabetes or impaired glucose tolerance</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>How acromegaly is confirmed</strong>: <strong>IGF-1 first</strong> — because <strong>GH is secreted in pulses, so a single value proves little</strong> — then GH during a <strong>75 g oral glucose tolerance test</strong>, where <strong>failure of glucose to suppress GH</strong> confirms it. Add prolactin (often co-secreted) and the MRI."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Mass effect by direction</strong>: <strong>sideways</strong> into the cavernous sinus → <strong>cranial nerves III, IV and VI</strong> → diplopia and ptosis. <strong>Upwards</strong> onto the chiasm → the crossing fibres carry the <strong>temporal</strong> fields, so the loss is <strong>bitemporal and starts superiorly</strong>: superior quadrantanopia, then <strong>bitemporal hemianopia</strong>. Behind the chiasm, a <strong>contralateral homonymous hemianopia</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Pituitary apoplexy is an emergency</strong>: haemorrhagic infarction of a pituitary tumour giving <strong>sudden severe headache, visual loss, ophthalmoplegia</strong>, meningismus and altered consciousness. Treatment is <strong>early transsphenoidal decompression</strong>, and it often leaves <strong>partial or total pituitary insufficiency</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Hypopituitarism, deficiency by deficiency</strong>: <strong>TSH</strong> → central hypothyroidism, <strong>low fT4 with a TSH that is not raised</strong> and <strong>no goitre</strong> · <strong>ACTH</strong> → central adrenal insufficiency, like Addison's but <strong>without hyperpigmentation or hyperkalaemia</strong> · <strong>FSH/LH</strong> → central hypogonadism · <strong>prolactin</strong> → failure of postpartum lactation. The triad: <strong>pallor, depilation, depigmentation</strong>."
   }
  ],
  "cards": [
@@ -73515,6 +73859,40 @@ SINA.lectures["semio-endo-diabetes"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The four hyperglycaemia symptoms and their mechanisms</strong>: <strong>polyuria</strong> — glycosuria causes an <strong>osmotic diuresis</strong> · <strong>polydipsia</strong> — follows the polyuria · <strong>weight loss</strong> — the insulin defect allows lipolysis · <strong>polyphagia</strong> — glucose cannot enter the cells, which behave as if fasting."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The four diagnostic criteria</strong>: fasting glucose <strong>≥ 1.26 g/L on two samples</strong> · 2-hour OGTT <strong>≥ 2 g/L</strong> · <strong>HbA1c ≥ 6.5%</strong> · or classic symptoms with a <strong>random glucose ≥ 2 g/L</strong>. Prediabetes: fasting 1.00–1.25, OGTT 1.40–1.99, HbA1c 5.7–6.4%."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>A negative urine strip does not exclude diabetes</strong>: glucose appears in the urine only above the <strong>renal threshold of about 1.8 g/L</strong>. The strip is still worth doing — it shows <strong>glucose, ketones and protein</strong> in one go."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Type 1 against type 2</strong>: <strong>10–15% against 85–90%</strong> · <strong>young against after 40</strong> · <strong>acute against progressive</strong> · thin with weight loss against <strong>overweight</strong> · <strong>ketosis frequent against absent</strong> · autoantibodies against none · <strong>insulin absent and therapy vital</strong> against persistent secretion."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>When to look for chronic complications</strong>: in <strong>type 2, at discovery</strong> — because the clinical diagnosis comes a median <strong>2 to 3 years</strong> after the real onset; in <strong>type 1, after 5 years</strong> of evolution."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Ketoacidosis</strong>: <strong>fruity breath</strong>, abdominal pain and vomiting (ketosis) plus <strong>Kussmaul breathing</strong> (acidosis). The adult criteria: <strong>ketonaemia ≥ 3 mmol/L</strong> or ketonuria over 2+, glucose over <strong>2.50 g/L</strong> or known diabetes, and <strong>pH under 7.3 with bicarbonate under 18 mmol/L</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Hypoglycaemia and the Whipple triad</strong>: <strong>symptoms</strong>, a <strong>glucose under 0.70 g/L</strong>, and <strong>resolution after glucose</strong>. The symptoms split into <strong>adrenergic</strong> (tremor, palpitations, sweating, hunger) and <strong>neuroglucopenic</strong> (confusion, difficulty speaking, blurred vision, then seizures and coma). Level 2 is under 54 mg/dL; <strong>level 3 is defined by needing someone else's help</strong>, not by a number."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Microvascular against macrovascular</strong>: <strong>microvascular</strong> — thickening of the capillary basement membrane, giving <strong>retinopathy, nephropathy and neuropathy</strong> · <strong>macrovascular</strong> — <strong>accelerated atherosclerosis</strong>, giving coronary disease, stroke and peripheral artery disease. <strong>Vision stays normal until a vitreous haemorrhage or a detachment</strong>, which is why screening is by fundus examination."
   }
  ],
  "cards": [

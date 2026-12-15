@@ -1,5 +1,5 @@
-const CACHE = "sina-9dd9e0cbb7";
-const CORE = ["./", "index.html", "js/boot.js", "js/fsrs.js", "css/style.css", "css/remodel.css", "css/community.css", "js/stats.js", "js/smart-beta.js", "js/reason.js", "js/tour.js", "js/community.js", "js/friends.js", "js/labs.js", "js/app.js", "js/define.js", "js/vendor/gsap.min.js", "js/vendor/lenis.min.js", "js/motion.js", "js/wardle.js", "js/i18n.js", "manifest.webmanifest", "icons/apple-touch-icon.png", "icons/favicon.svg", "icons/icon-192.png", "icons/icon-512.png"];
+const CACHE = "sina-b8144b43d7";
+const CORE = ["./", "index.html", "js/boot.js", "js/fsrs.js", "css/style.css", "css/remodel.css", "css/community.css", "fonts/instrument-sans.woff2", "fonts/fraunces.woff2", "js/stats.js", "js/smart-beta.js", "js/reason.js", "js/tour.js", "js/community.js", "js/friends.js", "js/labs.js", "js/app.js", "js/define.js", "js/vendor/gsap.min.js", "js/vendor/lenis.min.js", "js/motion.js", "js/wardle.js", "js/i18n.js", "manifest.webmanifest", "icons/apple-touch-icon.png", "icons/favicon.svg", "icons/icon-192.png", "icons/icon-512.png"];
 const CORE_SET = new Set(CORE.filter((u) => u !== "./"));
 self.addEventListener("install", (e) => {
   /* cache: "reload" skips the browser's HTTP cache, so a new version never stores files from the old one */

@@ -3255,7 +3255,7 @@
     var box = w.querySelector(".wbox"), h1 = box.querySelector("h1");
     /* First Beat: one ECG sweep that ends at the wordmark, then its dot beats once (about 1.2 s). Taps work from the start. */
     h1.outerHTML = '<svg class="w-beat" viewBox="0 0 230 95" aria-hidden="true"><path pathLength="1" d="M8 52H70l12-15 10 26 15-49 13 62 12-24h85"/></svg>' +
-      '<p class="w-brand" aria-label="Sina">Sina<span class="dot">.</span></p><h1 class="w-title">Your study buddy.</h1>';
+      '<p class="w-brand" aria-label="Sina">Sina<span class="dot">.</span></p><h1 class="w-title">Where future doctors study.</h1>';
     var eb = box.querySelector(".weyebrow"), tt = box.querySelector(".w-title"); if (eb && tt) tt.after(eb);
     w.hidden = false; w.classList.add("intro", "beat");
     if (reduce) w.classList.add("skip");

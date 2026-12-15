@@ -2430,7 +2430,8 @@
   /* top-right menu on a practice question: ignore (any time) and report; Edit stays under the answer because it shows the key */
   function qMenuHTML() {
     return '<div class="qmenu-w"><button type="button" class="ico-btn qmenu" id="qmenu" aria-haspopup="menu" aria-expanded="false" aria-controls="qmenu-p" aria-label="More options for this question"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.9"/><circle cx="12" cy="12" r="1.9"/><circle cx="19" cy="12" r="1.9"/></svg></button>' +
-      '<div class="qmenu-p" id="qmenu-p" role="menu" hidden><button type="button" role="menuitem" data-a="ign">Ignore this question</button><button type="button" role="menuitem" data-a="rep">Report a problem</button></div></div>';
+      '<div class="qmenu-p" id="qmenu-p" role="menu" hidden><button type="button" role="menuitem" data-a="mk" disabled>Make a flashcard<small>After you answer</small></button><button type="button" role="menuitem" data-a="ed" disabled>Edit your copy<small>After you answer</small></button>' +
+      '<button type="button" role="menuitem" data-a="ign">Ignore this question</button><button type="button" role="menuitem" data-a="rep">Report a problem</button></div></div>';
   }
   function qMenuWire(root, q, src, onIgnore) {
     var b = root.querySelector("#qmenu"), m = root.querySelector("#qmenu-p"); if (!b || !m) return;
@@ -2439,11 +2440,22 @@
     var esc_ = function (e) { if (e.key === "Escape") { shut(); b.focus(); } };
     b.onclick = function () {
       if (!m.hidden) { shut(); return; }
-      m.hidden = false; b.setAttribute("aria-expanded", "true"); m.querySelector("button").focus();
+      m.hidden = false; b.setAttribute("aria-expanded", "true"); m.querySelector("button:not(:disabled)").focus();
       document.addEventListener("click", out, true); document.addEventListener("keydown", esc_);
     };
     m.querySelector('[data-a="ign"]').onclick = function () { shut(); ignoreDialog(q, src, onIgnore); };
     m.querySelector('[data-a="rep"]').onclick = function () { shut(); reportMistake(q, src); };
+    root._qmShut = shut;
+  }
+  /* once answered, the menu's flashcard and edit items open (they show the answer, so not before) */
+  function qMenuAnswered(root, acts) {
+    var m = root.querySelector("#qmenu-p"); if (!m) return;
+    Object.keys(acts).forEach(function (a) {
+      var it = m.querySelector('[data-a="' + a + '"]'); if (!it) return;
+      if (!acts[a]) { it.remove(); return; }
+      it.disabled = false; var sm = it.querySelector("small"); if (sm) sm.remove();
+      it.onclick = function () { if (root._qmShut) root._qmShut(); acts[a](); };
+    });
   }
   function ignoreDialog(q, src, done) {
     var v = document.createElement("div"), k = q._k || qKey(q);
@@ -2536,7 +2548,7 @@
       return ans.map(function (n) { return LET[n] + ". " + q.options[n]; }).join(" and ");
     }
     function feedback(q, ok, skipped, pts) {
-      return whyHTML(q) + ansFigHTML(q) + qClipHTML(q) + prepLinksHTML(q, lec.id) + slidesHTML(q) + refsHTML(q) + '<div class="rep-line q-acts"><button type="button" class="btn small-btn q-mkcard" id="mkcard">Make a flashcard</button><button type="button" class="linkbtn" id="qign">Ignore</button><button type="button" class="linkbtn" id="qedit">Edit</button><button type="button" class="ico-btn q-rep" id="rep" aria-label="Report a mistake in this question" data-tip="Report a mistake in this question"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>';
+      return whyHTML(q) + ansFigHTML(q) + qClipHTML(q) + prepLinksHTML(q, lec.id) + slidesHTML(q) + refsHTML(q) + '<div class="rep-line q-acts"><button type="button" class="ico-btn q-rep" id="rep" aria-label="Report a mistake in this question" data-tip="Report a mistake in this question"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>';
     }
     function render() {
       if (i >= qs.length) {
@@ -2624,11 +2636,11 @@
         if (!skipped) followMount(document.getElementById("fb"), q);
         if (!skipped && !ok) drillMount(document.getElementById("fb"), q, chosen, q._lid || lec.id, function () { p.querySelector("#fwd").click(); });
         p.querySelector("#rep").onclick = function () { reportMistake(q, lec.id); };
-        p.querySelector("#qign").onclick = function () { ignoreDialog(q, lec.id); };
-        p.querySelector("#qedit").onclick = function () { editQDialog(q, lec.id); };
-        var mk = p.querySelector("#mkcard"), mlid = q._lid || lec.id;
-        if (mk && S.lectures[mlid] && !S.lectures[mlid]._stub) mk.onclick = function () { var ans = q.answers || [q.answer]; myCardDialog(mlid, { front: q.q, back: ans.map(function (n) { return q.options[n]; }).join("; "), extra: q.why || "" }); };
-        else if (mk) mk.remove();
+        var mlid = q._lid || lec.id;
+        qMenuAnswered(p, {
+          mk: S.lectures[mlid] && !S.lectures[mlid]._stub ? function () { var ans = q.answers || [q.answer]; myCardDialog(mlid, { front: q.q, back: ans.map(function (n) { return q.options[n]; }).join("; "), extra: q.why || "" }); } : null,
+          ed: function () { editQDialog(q, lec.id); }
+        });
         /* optional written reasoning (js/reason.js): adds its box to the feedback, never touches score or progress */
         try { document.dispatchEvent(new CustomEvent("sina:feedback", { detail: { q: q, key: q._k || qKey(q), lec: q._lid || lec.id, quiz: lec.id, ed: !!q._ed, ok: ok, skipped: !!skipped, fresh: fresh, el: document.getElementById("fb") } })); } catch (e) {}
         saveResume();

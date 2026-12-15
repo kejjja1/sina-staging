@@ -1,5 +1,6 @@
 [
  "js/data/index.js",
+ "js/data/signs.js",
  "js/data/papers.js",
  "js/data/cases.js",
  "js/data/paperlec.js",

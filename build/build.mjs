@@ -14,7 +14,7 @@ import { createRequire } from "node:module";
 const require = createRequire(import.meta.url);
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
-import { validate } from "./validate.mjs";
+import { validate, validateSigns } from "./validate.mjs";
 import * as esbuild from "esbuild";
 
 /* 0. type check (src/*.ts and the build's own checker): any error stops the build */
@@ -39,6 +39,9 @@ for (const k of Object.keys(ctx.SINA)) if (JSON.stringify(ctx.SINA[k]) === undef
   const { errors, notes } = validate(S.lectures, path.join(ROOT, "build/known-issues.json"));
   Object.entries(notes).forEach(([k, n]) => console.log("note:", n, k));
   if (errors.length) { console.error(errors.length + " content error(s), nothing was built:\n  " + errors.slice(0, 40).join("\n  ")); process.exit(1); }
+  const sErr = validateSigns(S.signs, ROOT, fs, path);
+  if (sErr.length) { console.error(sErr.length + " sign picture error(s), nothing was built:\n  " + sErr.join("\n  ")); process.exit(1); }
+  { const g = Object.values(S.signs || {}); console.log("note:", g.filter((x) => x.imgs && x.imgs.length).length + " of " + g.length + " signs have a picture", "signs"); }
 }
 
 /* 2. split lectures (and their highlights) by subject */

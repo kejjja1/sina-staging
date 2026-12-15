@@ -11,6 +11,29 @@ import fs from "node:fs";
 const isStr = (/** @type {unknown} */ x) => typeof x === "string";
 const isIdx = (/** @type {unknown} */ x, /** @type {number} */ n) => Number.isInteger(x) && /** @type {number} */ (x) >= 0 && /** @type {number} */ (x) < n;
 
+/* Pictures of clinical signs: a photo may never ship without its credit, licence and link,
+   and the file must exist. Keeps the "real, licensed, credited" rule enforced by the build. */
+/**
+ * @param {Record<string, { cap?: string, look?: string, imgs?: Record<string, string>[] }>} signs
+ * @param {string} root
+ * @param {typeof import("node:fs")} fs
+ * @param {typeof import("node:path")} path
+ * @returns {string[]}
+ */
+export function validateSigns(signs, root, fs, path) {
+  /** @type {string[]} */ const errors = [];
+  Object.entries(signs || {}).forEach(([id, g]) => {
+    if (!g.cap || !g.look) errors.push("sign " + id + ": needs cap and look");
+    (g.imgs || []).forEach((im, i) => {
+      const where = "sign " + id + " picture " + (i + 1) + ": ";
+      ["src", "credit", "link", "lic"].forEach((k) => { if (!im[k]) errors.push(where + "missing " + k); });
+      if (im.src && !fs.existsSync(path.join(root, im.src))) errors.push(where + "file not found: " + im.src);
+      if (im.link && !/^https?:\/\//.test(im.link)) errors.push(where + "link must be a full URL");
+    });
+  });
+  return errors;
+}
+
 /**
  * @param {Record<string, Lecture>} lectures
  * @param {string} knownPath

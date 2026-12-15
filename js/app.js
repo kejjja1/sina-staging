@@ -5329,7 +5329,9 @@
     });
   }
   /* ---------- a one-time note from Saad, shown on Home after the welcome and the first tour; X closes it for good ----------
-     A new note needs a new NOTE_KEY, or students who closed the last one never see it. */
+     NOT SHOWN at the moment: nothing calls homeNote. The text below is the last one written, kept as the shape for the next.
+     To bring a note back: rewrite the paragraphs, give NOTE_KEY a new name (or students who closed the last one never see it),
+     and call homeNote from the Home route. */
   var NOTE_KEY = "sina:note:bigupdate-dec26";
   function homeNote() {
     if (store.get(NOTE_KEY, null) || !store.get("sina:welcomed", null) || !store.get("sina:tourDone", null)) return;
@@ -5563,7 +5565,7 @@
     if (parts[0] !== "year") setTimeout(trackView, 0);
     if (isOpen()) closeDrawer();
     closePhoneSearch();
-    if (!parts.length) { homeView(); setTimeout(homeNote, 600); return; }
+    if (!parts.length) { homeView(); return; }   /* no note this release: to show one again, write it in homeNote, give it a fresh NOTE_KEY and call it here */
     if (parts[0] === "updates") return updatesView();
     if (parts[0] === "apps") return appsView();
     if (parts[0] === "usmle") return usmleView();

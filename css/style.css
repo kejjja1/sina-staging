@@ -2397,3 +2397,9 @@ body.fc-full #app, body.fc-full #app > *, body.fc-full .fc-panel { transform: no
 .wu-sizes { display: flex; flex-wrap: wrap; gap: .5rem; margin: .9rem 0 .6rem; }
 .wu-top { display: flex; justify-content: space-between; align-items: center; gap: .6rem; flex-wrap: wrap; margin-bottom: .6rem; }
 .wu-cal { margin: .8rem 0; }
+/* own cards and Anki download */
+.anki-ch { display: flex; flex-direction: column; gap: .5rem; margin: .9rem 0 .4rem; }
+.deck-tools #fcnew, .deck-tools #fcanki { flex: none; }
+.fc-edit { margin-left: .4rem; }
+.q-acts { display: flex; align-items: center; gap: .5rem; }
+.q-mkcard { margin-right: auto; }

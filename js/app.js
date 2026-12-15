@@ -725,7 +725,7 @@
   }
   function akDue(day) { var a = store.get("sina:aksrs", {}), n = 0; if (day == null) day = dayNo(); Object.keys(a).forEach(function (f) { var m = a[f]; for (var k in m) if (m[k][0] <= day) n++; }); return n; }
   /* a saved card that no longer exists (card set replaced) is not counted as due; lectures not loaded yet are trusted */
-  function fcLive(k) { var i = k.indexOf("|"), L = S.lectures[k.slice(0, i)], id = k.slice(i + 1); return !L || L._stub || !L.cards || L.cards.some(function (c) { return c && c.id === id; }); }
+  function fcLive(k) { var i = k.indexOf("|"), L = S.lectures[k.slice(0, i)], id = k.slice(i + 1); return !L || L._stub || !L.cards || L.cards.some(function (c) { return c && c.id === id; }) || (/^my-/.test(id) && myCards(L.id).some(function (c) { return c.id === id; })); }
   function fcDue(day) { var a = store.get("sina:fcsrs", {}), n = 0; if (day == null) day = dayNo(); for (var k in a) if (a[k][0] <= day && inProgram(k.split("|")[0]) && fcLive(k)) n++; return n; }
   function allDue(day) { return dueList(day).length + akDue(day) + fcDue(day); }
   var remT; function remindSoon() { clearTimeout(remT); remT = setTimeout(remindSync, 4000); }
@@ -2409,7 +2409,7 @@
       return ans.map(function (n) { return LET[n] + ". " + q.options[n]; }).join(" and ");
     }
     function feedback(q, ok, skipped, pts) {
-      return whyHTML(q) + ansFigHTML(q) + qClipHTML(q) + prepLinksHTML(q, lec.id) + slidesHTML(q) + refsHTML(q) + '<div class="rep-line q-acts"><button type="button" class="ico-btn q-rep" id="rep" aria-label="Report a mistake in this question" data-tip="Report a mistake in this question"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>';
+      return whyHTML(q) + ansFigHTML(q) + qClipHTML(q) + prepLinksHTML(q, lec.id) + slidesHTML(q) + refsHTML(q) + '<div class="rep-line q-acts"><button type="button" class="btn small-btn q-mkcard" id="mkcard">Make a flashcard</button><button type="button" class="ico-btn q-rep" id="rep" aria-label="Report a mistake in this question" data-tip="Report a mistake in this question"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>';
     }
     function render() {
       if (i >= qs.length) {
@@ -2493,6 +2493,9 @@
         if (!skipped) followMount(document.getElementById("fb"), q);
         if (!skipped && !ok) drillMount(document.getElementById("fb"), q, chosen, q._lid || lec.id, function () { p.querySelector("#fwd").click(); });
         p.querySelector("#rep").onclick = function () { reportMistake(q, lec.id); };
+        var mk = p.querySelector("#mkcard"), mlid = q._lid || lec.id;
+        if (mk && S.lectures[mlid] && !S.lectures[mlid]._stub) mk.onclick = function () { var ans = q.answers || [q.answer]; myCardDialog(mlid, { front: q.q, back: ans.map(function (n) { return q.options[n]; }).join("; "), extra: q.why || "" }); };
+        else if (mk) mk.remove();
         /* optional written reasoning (js/reason.js): adds its box to the feedback, never touches score or progress */
         try { document.dispatchEvent(new CustomEvent("sina:feedback", { detail: { q: q, key: q._k || qKey(q), lec: q._lid || lec.id, quiz: lec.id, ok: ok, skipped: !!skipped, fresh: fresh, el: document.getElementById("fb") } })); } catch (e) {}
         saveResume();
@@ -2561,7 +2564,7 @@
   function cardImgs(c) {
     return [].concat(c.img || []).map(function (src) { return '<img class="ak-img" src="' + esc(src) + '" alt="" loading="lazy">'; }).join("");
   }
-  function isAnki(c) { return c.type === "cloze" || !!c.extra || !!c.img; }
+  function isAnki(c) { return c.type === "cloze" || !!c.extra || !!c.img || !!c.mine; }
   /* full-screen study: the browser's own full screen where allowed (not iPhone Safari), and a focus layout everywhere */
   function fcFull(on) {
     document.body.classList.toggle("fc-full", on);
@@ -2576,12 +2579,100 @@
   var FS_OUT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>';
   function fsBtn() { var on = document.body.classList.contains("fc-full"); return '<button type="button" class="btn fc-fs" id="fcfs" aria-pressed="' + on + '" aria-label="' + (on ? "Exit full screen" : "Full screen") + '" title="' + (on ? "Exit full screen (F)" : "Full screen (F)") + '">' + (on ? FS_OUT : FS_IN) + "</button>"; }
 
+  /* ---------- personal flashcards: made by the student, kept on this device (and in their Sina account), studied with the lecture's cards ----------
+     sina:mycards = { id: { lid, front, back, extra, t, del } }; a deleted card keeps a stub so account sync does not bring it back */
+  function myCardsAll() { return store.get("sina:mycards", {}); }
+  function myCards(lid) {
+    var all = myCardsAll(), out = [];
+    Object.keys(all).forEach(function (id) { var c = all[id]; if (c && !c.del && c.lid === lid) out.push({ id: id, type: "text", front: c.front, back: c.back, extra: c.extra || "", mine: 1, t: c.t }); });
+    return out.sort(function (a, b) { return a.t - b.t; });
+  }
+  function myCardDialog(lid, init, onDone) {
+    var v = document.createElement("div"), isNew = !init || !init.id;
+    init = init || {};
+    v.className = "rdlg"; v.setAttribute("role", "dialog"); v.setAttribute("aria-modal", "true"); v.setAttribute("aria-label", isNew ? "Make a flashcard" : "Edit your card");
+    v.innerHTML = '<div class="rdlg-box"><h2>' + (isNew ? "Make a flashcard" : "Edit your card") + '</h2><p class="meta">Saved in ' + esc(lectureTitle(lid) || (S.lectures[lid] && S.lectures[lid].title) || "this lecture") + ". Only you see it.</p>" +
+      '<label class="rdlg-l" for="mc-f">Front (question)</label><textarea id="mc-f" rows="3" maxlength="600"></textarea>' +
+      '<label class="rdlg-l" for="mc-b">Back (answer)</label><textarea id="mc-b" rows="3" maxlength="600"></textarea>' +
+      '<label class="rdlg-l" for="mc-x">Why (optional)</label><textarea id="mc-x" rows="2" maxlength="800"></textarea>' +
+      '<p class="meta">Tip: write <b>==key fact==</b> to mark it in red.</p>' +
+      '<div class="row"><button class="btn primary" id="mc-s" type="button">Save card</button>' + (isNew ? "" : '<button class="btn" id="mc-d" type="button">Delete</button>') + '<button class="btn" id="mc-c" type="button">Cancel</button></div></div>';
+    document.body.appendChild(v); document.body.classList.add("noscroll");
+    v.querySelector("#mc-f").value = init.front || ""; v.querySelector("#mc-b").value = init.back || ""; v.querySelector("#mc-x").value = typeof init.extra === "string" ? init.extra : "";
+    var close = function () { v.remove(); document.body.classList.remove("noscroll"); };
+    v.querySelector("#mc-c").onclick = close;
+    v.addEventListener("click", function (e) { if (e.target === v) close(); });
+    v.querySelector("#mc-f").focus();
+    v.querySelector("#mc-s").onclick = function () {
+      var f = v.querySelector("#mc-f").value.trim(), b = v.querySelector("#mc-b").value.trim();
+      if (!f || !b) { toast("Write a front and a back."); return; }
+      var all = myCardsAll(), id = init.id || "my-" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+      all[id] = { lid: lid, front: f, back: b, extra: v.querySelector("#mc-x").value.trim(), t: (all[id] && all[id].t) || Date.now() };
+      store.set("sina:mycards", all); close(); toast(isNew ? "Card saved. It is in this lecture's flashcards." : "Card updated.");
+      if (onDone) onDone();
+    };
+    var del = v.querySelector("#mc-d");
+    if (del) del.onclick = function () {
+      var all = myCardsAll(); all[init.id] = { lid: lid, del: 1, t: Date.now() }; store.set("sina:mycards", all);
+      var sr = store.get("sina:fcsrs", {}); delete sr[lid + "|" + init.id]; store.set("sina:fcsrs", sr);
+      close(); toast("Card deleted."); if (onDone) onDone();
+    };
+  }
+  /* ---------- download for Anki: builds an .apkg in the browser (js/apkg.js, from src/apkg.ts, plus sql.js), loaded only on tap ---------- */
+  var apkgLoad = null;
+  function loadApkg() {
+    if (window.SinaApkg && window.initSqlJs) return Promise.resolve();
+    if (apkgLoad) return apkgLoad;
+    var v = (S.manifest && S.manifest.v) || String(Date.now());
+    function one(src) { return new Promise(function (ok, no) { var t = document.createElement("script"); t.src = src + "?v=" + v; t.onload = ok; t.onerror = function () { apkgLoad = null; no(new Error("load")); }; document.head.appendChild(t); }); }
+    apkgLoad = one("js/vendor/sql-asm.js").then(function () { return one("js/apkg.js"); });
+    return apkgLoad;
+  }
+  function ankiDialog(lec) {
+    var sub = subjectById(lec.subject), lids = [];
+    if (sub) sub.groups.forEach(function (g) { g.items.forEach(function (it) { var L = S.lectures[it.id]; if (L && !L._stub && (L.cards || []).some(function (c) { return c && (c.type === "text" || c.type === "cloze"); })) lids.push(it.id); }); });
+    var count = function (ids) { var n = 0; ids.forEach(function (id) { n += (S.lectures[id].cards || []).filter(function (c) { return c && (c.type === "text" || c.type === "cloze"); }).length + myCards(id).length; }); return n; };
+    var v = document.createElement("div");
+    v.className = "rdlg"; v.setAttribute("role", "dialog"); v.setAttribute("aria-modal", "true"); v.setAttribute("aria-label", "Download for Anki");
+    v.innerHTML = '<div class="rdlg-box"><h2>Download for Anki</h2><p class="meta">An .apkg file that opens in Anki, AnkiDroid or AnkiMobile, with the slide pictures. Your own cards are included. Your Sina progress stays here.</p>' +
+      '<div class="anki-ch"><button class="btn primary" type="button" data-s="lec">This lecture (' + count([lec.id]) + " cards)</button>" +
+      (sub && lids.length > 1 ? '<button class="btn" type="button" data-s="sub">All of ' + esc(sub.name) + " (" + count(lids) + " cards)</button>" : "") + "</div>" +
+      '<p class="meta" id="anki-st" aria-live="polite"></p><div class="row"><button class="btn" id="anki-x" type="button">Close</button></div></div>';
+    document.body.appendChild(v); document.body.classList.add("noscroll");
+    var close = function () { v.remove(); document.body.classList.remove("noscroll"); };
+    v.querySelector("#anki-x").onclick = close;
+    v.addEventListener("click", function (e) { if (e.target === v) close(); });
+    var st = v.querySelector("#anki-st");
+    v.querySelectorAll("[data-s]").forEach(function (b) {
+      b.onclick = function () {
+        var ids = b.dataset.s === "sub" ? lids : [lec.id], name = b.dataset.s === "sub" ? sub.name : (lectureTitle(lec.id) || lec.title);
+        v.querySelectorAll("[data-s]").forEach(function (x) { x.disabled = true; });
+        st.textContent = "Preparing the deck…";
+        loadApkg().then(function () {
+          var parts = ids.map(function (id) { var L = S.lectures[id]; return { name: lectureTitle(id) || L.title, key: id, cards: (L.cards || []).concat(myCards(id)) }; });
+          return window.SinaApkg.build("Sina::" + (sub ? sub.name : "Flashcards"), parts, function (t) { st.textContent = t; });
+        }).then(function (blob) {
+          var a = document.createElement("a"), url = URL.createObjectURL(blob);
+          a.href = url; a.download = "Sina - " + name.replace(/[^A-Za-z0-9 _.-]/g, "").trim() + ".apkg"; document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(function () { URL.revokeObjectURL(url); }, 60000);
+          st.textContent = "Done. Open the file with Anki to import it."; ev("anki-download", b.dataset.s);
+          v.querySelectorAll("[data-s]").forEach(function (x) { x.disabled = false; });
+        }, function () { st.textContent = "Could not build the deck. Check your connection and try again."; v.querySelectorAll("[data-s]").forEach(function (x) { x.disabled = false; }); });
+      };
+    });
+  }
   /* lecture flashcards, scheduled like Anki (sina:fcsrs, key "lectureId|cardId") */
   function cardsPanel(p, lec) {
     p.classList.add("fc-panel");
     var filter = "all", cram = false, queue = [], shown = false, done = 0, LK = lec.id + "|";
-    var kinds = lec.cards.some(function (x) { return x.type === "image"; }) ? [["all", "All"], ["text", "Text"], ["image", "Pictures"]] : [];
-    function pool() { return lec.cards.filter(function (c) { return filter === "all" || c.type === filter; }); }
+    var kinds = [];
+    function setKinds() {
+      var pics = lec.cards.some(function (x) { return x.type === "image"; }), mine = myCards(lec.id).length;
+      kinds = pics || mine ? [["all", "All"]].concat(pics ? [["text", "Text"], ["image", "Pictures"]] : [], mine ? [["mine", "Mine (" + mine + ")"]] : []) : [];
+      if (filter === "mine" && !mine) filter = "all";
+    }
+    setKinds();
+    function pool() { return lec.cards.concat(myCards(lec.id)).filter(function (c) { return filter === "all" || (filter === "mine" ? c.mine : c.type === filter && !c.mine); }); }
     function build() {
       var sr = store.get("sina:fcsrs", {}), d = dayNo(), L = pool();
       queue = cram ? shuffle(L.slice()) : shuffle(L.filter(function (c) { var e = sr[LK + c.id]; return e && e[0] <= d; })).concat(L.filter(function (c) { return !sr[LK + c.id]; }));
@@ -2592,10 +2683,13 @@
       queue.forEach(function (c) { var e = sr[LK + c.id]; if (!e) nN++; else if (!e[1]) nL++; else nR++; });
       var learned = L.filter(function (c) { var e = sr[LK + c.id]; return e && e[1] > 0; }).length;
       var tools = '<div class="deck-tools"><div class="chips" role="group" aria-label="Card type">' + kinds.map(function (f) { return '<button data-f="' + f[0] + '" aria-pressed="' + (f[0] === filter) + '">' + f[1] + "</button>"; }).join("") +
-        '</div><span class="progress-line">' + (queue.length ? nN + " new · " + nL + " learning · " + nR + " to review" : learned + " of " + L.length + " cards learned") + "</span>" + (queue.length ? fsBtn() : "") + "</div>";
+        '</div><span class="progress-line">' + (queue.length ? nN + " new · " + nL + " learning · " + nR + " to review" : learned + " of " + L.length + " cards learned") + "</span>" +
+        '<button type="button" class="btn small-btn" id="fcnew" aria-label="Make your own flashcard">+ Card</button><button type="button" class="btn small-btn" id="fcanki" aria-label="Download these flashcards for Anki">Anki</button>' + (queue.length ? fsBtn() : "") + "</div>";
       function wireChips() {
         p.querySelectorAll(".chips button").forEach(function (b) { b.onclick = function () { filter = b.dataset.f; shown = false; build(); render(); }; });
         var fs = p.querySelector("#fcfs"); if (fs) fs.onclick = function () { fcFull(!document.body.classList.contains("fc-full")); render(); };
+        var nb = p.querySelector("#fcnew"); if (nb) nb.onclick = function () { myCardDialog(lec.id, null, function () { setKinds(); build(); render(); }); };
+        var ab = p.querySelector("#fcanki"); if (ab) ab.onclick = function () { ankiDialog(lec); };
       }
       if (!queue.length) {
         if (document.body.classList.contains("fc-full")) fcFull(false);
@@ -2618,7 +2712,7 @@
           : '<div class="diagram-box">' + orbitSVG({ mode: "quiz", target: c.target, uid: "fc" }) + "</div>";
       }
       var anki = isAnki(c);
-      var front = '<div class="kind">' + (c.type === "image" ? "Picture card" : c.type === "cloze" ? "Fill in the blank" : "Text card") + (e ? "" : ' <span class="ak-newtag">New</span>') + '</div><div class="front">' +
+      var front = '<div class="kind">' + (c.mine ? "Your card" : c.type === "image" ? "Picture card" : c.type === "cloze" ? "Fill in the blank" : "Text card") + (e ? "" : ' <span class="ak-newtag">New</span>') + (c.mine ? ' <button type="button" class="linkbtn fc-edit" id="fcedit">Edit</button>' : "") + '</div><div class="front">' +
         (c.type === "cloze" ? clozeHTML(c.front, c.k || 1, false) : anki ? richText(c.front) : esc(c.type === "image" && lec.visual && lec.visual.figure ? figQText({ q: c.front, target: c.target }, lec.visual.figure) : c.front)) + "</div>" + pic;
       var backHTML = c.type === "cloze"
         ? '<div class="front">' + clozeHTML(c.front, c.k || 1, true) + "</div>" + extraHTML(c.extra) + cardImgs(c)
@@ -2646,6 +2740,8 @@
       fcKeys(card, function () { return shown; }, flip, rate);
       p.querySelector("#shuf").onclick = function () { queue = shuffle(queue); shown = false; render(); };
       p.querySelector("#rst").onclick = reset;
+      var ed = p.querySelector("#fcedit");
+      if (ed) ed.onclick = function (ev2) { ev2.stopPropagation(); myCardDialog(lec.id, c, function () { setKinds(); build(); shown = false; render(); }); };
     }
     build(); render();
   }

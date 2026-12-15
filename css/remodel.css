@@ -529,3 +529,6 @@ html.lenis, html.lenis body { height: auto; }
 /* Home already carries the wordmark large in the hero, so the header's small one would be the same name twice
    on the one page where its link goes nowhere. Hidden on Home only; every other page keeps it. */
 body[data-route="home"] header .wordmark { display: none; }
+
+/* the dot takes the taps for the trace easter egg: a wider hit area on a phone, and no text cursor giving it away */
+.hero-brand .hb-dot { cursor: default; padding: 0 .12em; margin: 0 -.12em; }

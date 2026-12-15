@@ -97,6 +97,27 @@
     function beat() {
       gsap.fromTo(dot, { scale: 1 }, { scale: 2, duration: 0.12, yoyo: true, repeat: 1, ease: "power2.out", transformOrigin: "50% 50%" });
     }
+    armTachy(ecg);
+  }
+
+  /* Easter egg: five taps on the green dot of the wordmark and the trace runs tachycardic for a few seconds,
+     then settles back on its own. Nothing says it is there; nothing breaks if the wordmark is not on the page. */
+  function armTachy(ecg) {
+    var hero = ecg.closest(".hero");
+    if (!hero || hero._tachy) return;
+    hero._tachy = true;
+    var n = 0, last = 0, busy = false;
+    hero.addEventListener("click", function (e) {
+      if (!e.target.closest || !e.target.closest(".hb-dot")) return;
+      var now = Date.now();
+      n = now - last > 1200 ? 1 : n + 1;   /* the taps have to be a run, not five across a minute */
+      last = now;
+      if (n < 5 || busy || !ecg._pulse) return;
+      n = 0; busy = true;
+      var tw = ecg._pulse;
+      gsap.to(tw, { timeScale: 4.2, duration: 0.5, ease: "power2.in" });
+      gsap.to(tw, { timeScale: 1, duration: 1.4, ease: "power2.out", delay: 2.4, onComplete: function () { busy = false; } });
+    });
   }
 
   /* ---------- blood smear: real cell types drifting behind the home hero ----------

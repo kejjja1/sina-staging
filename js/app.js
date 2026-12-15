@@ -1681,23 +1681,20 @@
       pool = pickFresh(pool, count === "all" ? pool.length : Math.max(1, +count || 20));
       var seenKey = "sina:seen:" + picked.slice().sort().join("+");
       pool = pool.map(shuffleQ); store.set(seenKey, true);   /* always mix the option order, so the right answer is not always in the same place */
+      /* questions you got wrong and are due again come first in the set, so a session opens with the revision
+         rather than burying it behind twenty new questions */
+      if (!exam) {
+        var dueK = {}; missedDue(picked, lecQs).forEach(function (q) { dueK[qKey(q)] = 1; });
+        if (Object.keys(dueK).length) {
+          var first = [], rest = [];
+          pool.forEach(function (q) { (dueK[qKey(q)] ? first : rest).push(q); });
+          pool = first.concat(rest);
+        }
+      }
       p.innerHTML = '<div class="quiz-top"><button class="btn small-btn" id="qback" type="button">' + (picked.length === 1 ? "+ Add more lectures" : "&larr; Change lectures") + '</button><span class="meta"' + (picked.length > 1 ? ' title="' + esc(picked.map(lectureTitle).join(", ")) + '"' : "") + ">" + (picked.length === 1 ? esc(lectureTitle(picked[0])) : "") + '</span></div><div id="quiz"></div>';
       p.querySelector("#qback").addEventListener("click", function () { lecDialog(exam); });
-      (function () {
-        var qt = p.querySelector(".quiz-top"), total = 0, sel = document.createElement("select");
-        picked.forEach(function (id) { total += qsOf(id).length; });
-        sel.className = "qt-count"; sel.setAttribute("aria-label", "Number of questions");
-        [10, 20, 40, 60, 100].filter(function (n) { return n < total; }).concat(["all"]).forEach(function (n) {
-          var o = document.createElement("option"); o.value = String(n); o.textContent = n === "all" ? "All " + total + " questions" : n + " questions";
-          if (String(n) === String(count) || (n === "all" && !(+count < total))) o.selected = true; sel.appendChild(o);
-        });
-        if (count !== "all" && +count < total && [10, 20, 40, 60, 100].indexOf(+count) < 0) { var o2 = document.createElement("option"); o2.value = count; o2.textContent = count + " questions"; o2.selected = true; sel.insertBefore(o2, sel.firstChild); }
-        sel.addEventListener("change", function () { count = sel.value; store.set("sina:qcount", count); start(exam); });
-        qt.insertBefore(sel, qt.querySelector(".meta"));
-      })();
-      /* The same two settings the picker offers, here in the quiz itself. A student who comes straight from the
-         Exam prep checklist never passes through the picker, so without these they cannot see or change which
-         questions they are getting or whether they are in exam mode — the two paths showed different things. */
+      /* Which questions are in the set, shown in the quiz itself: a student who comes straight from the Exam prep
+         checklist never passes through the picker. How many and which mode are set there and not repeated here. */
       (function () {
         var qt = p.querySelector(".quiz-top");
         var mk = function (cls, label, opts, cur, onPick) {
@@ -1709,8 +1706,6 @@
         };
         mk("qt-count qt-which", "Questions to include", [["all", "All questions"], ["new", "Not seen"], ["wrong", "Still wrong"], ["rep", "Repeated in past papers"]], which,
           function (v) { which = v; store.set("sina:pwhich", v); });
-        mk("qt-count qt-mode", "Mode", [["practice", "Practice mode"], ["exam", "Exam mode"]], mode,
-          function (v) { mode = v; store.set("sina:pmode", v); });
       })();
       /* 3D model questions on or off, from inside the quiz */
       if (picked.some(function (id) { return (S.lectures[id].mcqs || []).some(function (q) { return q.m3d; }); })) {

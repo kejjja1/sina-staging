@@ -2,7 +2,7 @@
 "use strict";
 (() => {
   // <define:__APP__>
-  var define_APP_default = ["js/fsrs.js?v=c91710f9", "js/wardle.js?v=af912d8e", "js/stats.js?v=04d58790", "js/smart-beta.js?v=3406df5b", "js/reason.js?v=232fe6cf", "js/tour.js?v=37ca2cd7", "js/community.js?v=e46fbd12", "js/friends.js?v=9b809ecb", "js/labs.js?v=acda381f", "js/app.js?v=df49425f", "js/define.js?v=e8b9cbf4", "js/vendor/gsap.min.js?v=3d1bea37", "js/vendor/lenis.min.js?v=cf441c9c", "js/motion.js?v=b1aa49fd"];
+  var define_APP_default = ["js/fsrs.js?v=c91710f9", "js/wardle.js?v=af912d8e", "js/stats.js?v=04d58790", "js/smart-beta.js?v=3406df5b", "js/reason.js?v=232fe6cf", "js/tour.js?v=37ca2cd7", "js/community.js?v=e46fbd12", "js/friends.js?v=9b809ecb", "js/labs.js?v=acda381f", "js/app.js?v=73586433", "js/define.js?v=e8b9cbf4", "js/vendor/gsap.min.js?v=3d1bea37", "js/vendor/lenis.min.js?v=cf441c9c", "js/motion.js?v=b1aa49fd"];
 
   // src/boot.ts
   var S = window.SINA = window.SINA || {};

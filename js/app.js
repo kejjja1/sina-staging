@@ -1300,7 +1300,15 @@
 
   /* no midterm coming up for this year: the card lets you pick a subject and shows all its lectures, with how many
      of each lecture's questions you have right (the same counts as the midterm card) */
-  function revSubjects() { return progSubjects().filter(function (s) { return s.groups && s.groups.some(function (g) { return g.items.some(function (it) { return S.lectures[it.id]; }); }); }); }
+  /* The subjects this student sits in the January exams: this semester only, S1 for 1st year and S3
+     for 2nd year. One definition, used by the revise card, the exam-prep checklist and the long shift,
+     so the three cannot drift apart. */
+  function examSubjects(all) {
+    var subs = (all || progSubjects()).filter(function (s) { return subLectures(s).length; });
+    var sem = subs.filter(function (x) { return x.semester === "S1" || x.semester === "S3"; });
+    return sem.length ? sem : subs;
+  }
+  function revSubjects() { return examSubjects(progSubjects().filter(function (s) { return s.groups && s.groups.some(function (g) { return g.items.some(function (it) { return S.lectures[it.id]; }); }); })); }
   function revCardHTML(sid) {
     var subs = revSubjects(); if (!subs.length) return "";
     if (!sid) { try { sid = localStorage.getItem("sinaui:revsub") || ""; } catch (e) {} }
@@ -4638,7 +4646,11 @@
   /* The picker: which subject, and how many patients. Only subjects that actually have cases are offered. */
   function wlRunPick() {
     if (!wlOn()) { location.replace("#/clinidle"); return; }
-    var by = wlSubjects(), subs = Object.keys(by).filter(function (k) { return subjectById(k); })
+    /* only the subjects this student is examined on: a second year has no use for a shift filed under
+       Anatomy 1, even where one of their patients draws on it */
+    var by = wlSubjects(), ok = {};
+    examSubjects().forEach(function (x) { ok[x.id] = 1; });
+    var subs = Object.keys(by).filter(function (k) { return ok[k]; })
       .sort(function (a, b) { return by[b].length - by[a].length; });
     var run = wlRunState();
     var h = '<div class="wrap narrow"><p class="crumbs"><a href="#/">Home</a> / <a href="#/clinidle">Clinidle</a> / Long shift</p>' +
@@ -4695,8 +4707,9 @@
     if (run.i >= run.ns.length) return wlRunEnd(run);
     var n = run.ns[run.i], c = wlCase(n), sb = subjectById(run.sub);
     if (!c) { run.i++; wlRunSave(run); return wlRunPlay(); }
-    setView('<div class="wrap narrow wl-host"><p class="crumbs"><a href="#/">Home</a> / <a href="#/clinidle/run">Long shift</a> · ' +
-      esc(sb ? sb.name : run.sub) + ' · patient ' + (run.i + 1) + " of " + run.ns.length + ' · not counted towards the streak</p>' +
+    /* short crumbs: the subject and the patient number are the kicker and the title right below, and the
+       picker already says a shift does not touch the streak, so repeating all three here only crowded the page */
+    setView('<div class="wrap narrow wl-host"><p class="crumbs"><a href="#/">Home</a> / <a href="#/clinidle">Clinidle</a> / <a href="#/clinidle/run">Long shift</a></p>' +
       '<div id="wl-box"></div></div>', "Long shift");
     window.SinaWardle.play(document.getElementById("wl-box"), c, {
       title: "Patient " + (run.i + 1) + " of " + run.ns.length, kicker: sb ? sb.name : "Long shift",
@@ -5152,9 +5165,7 @@
     var EXAMS = new Date(2027, 0, 8), t0 = new Date(); t0.setHours(0, 0, 0, 0);
     var dEx = Math.round((EXAMS - t0) / 864e5);
     var tabs = "";
-    var subs = progSubjects().filter(function (x) { return subLectures(x).length; });
-    /* the January exams cover this semester only: S1 for 1st year, S3 for 2nd year */
-    var semSubs = subs.filter(function (x) { return x.semester === "S1" || x.semester === "S3"; }); if (semSubs.length) subs = semSubs;
+    var subs = examSubjects();
     var pick = store.get("sinaui:prepSub", ""), chosen = subs[0] || null;
     subs.forEach(function (x) { if (x.id === pick) chosen = x; });
     var lm = chosen ? { subject: chosen.id, groups: [{ items: subLectures(chosen).map(function (x) { return x.id; }) }] } : null;

@@ -98,8 +98,8 @@ if (hlLeft) console.log("highlights without a lecture:", hlLeft);
   const APP = ["js/fsrs.js", "js/wardle.js", "js/stats.js", "js/smart-beta.js", "js/reason.js", "js/tour.js", "js/community.js", "js/friends.js", "js/labs.js", "js/app.js", "js/define.js", "js/vendor/gsap.min.js", "js/vendor/lenis.min.js", "js/motion.js"];
   const fh = (f) => crypto.createHash("sha256").update(fs.readFileSync(path.join(ROOT, f))).digest("hex").slice(0, 8);
   /* other TypeScript modules: one browser script each */
-  for (const [src, out] of [["src/fsrs.ts", "js/fsrs.js"]]) {
-    await esbuild.build({ entryPoints: [path.join(ROOT, src)], outfile: path.join(ROOT, out), bundle: true, format: "iife", target: "es2017", legalComments: "none", logLevel: "warning",
+  for (const [src, out, glob] of [["src/fsrs.ts", "js/fsrs.js"], ["src/apkg.ts", "js/apkg.js", "SinaApkg"]]) {
+    await esbuild.build({ entryPoints: [path.join(ROOT, src)], outfile: path.join(ROOT, out), bundle: true, format: "iife", target: "es2017", legalComments: "none", logLevel: "warning", ...(glob ? { globalName: glob } : {}),
       banner: { js: "/* Generated from " + src + " by build/build.mjs. Edit the TypeScript, not this file. */" } });
   }
   await esbuild.build({

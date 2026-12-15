@@ -1510,6 +1510,36 @@ SINA.lectures["pubhealth1-intro"] = {
    "followUps": {}
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The two definitions to be able to quote</strong>: <strong>health (WHO, 1948)</strong> — “a state of complete <strong>physical, mental and social</strong> well-being, and <strong>not merely the absence of disease</strong> or infirmity”; <strong>public health (Winslow)</strong> — the science and art of <strong>preventing disease, prolonging life and promoting health</strong> through the organised efforts and informed choices of society."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Clinical against public health</strong>: the clinic treats <strong>sick people</strong> <strong>when they consult</strong>, <strong>without counting the cost</strong>, and the doctor holds the power; public health addresses <strong>the whole population</strong>, <strong>whether or not they consult</strong>, <strong>throughout life</strong>, <strong>takes cost into account</strong>, and needs <strong>population participation</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Three pillars</strong>: <strong>prevention</strong> — acting <strong>before the disease fully develops</strong> · <strong>health promotion</strong> — enabling people and <strong>building supportive environments</strong> · <strong>organised efforts</strong> — collaboration across institutions, communities and policies."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three historical eras</strong>: <strong>environmental, 1840–1870</strong> — the <strong>Chadwick Report (1842)</strong>, <strong>John Snow</strong> on cholera, <strong>Virchow</strong> on typhus · <strong>bacteriological, 1880–1930</strong> — <strong>Pasteur</strong> (rabies vaccine 1885) and <strong>Koch</strong> · <strong>therapeutic, from 1930</strong> — sulfonamides then antibiotics, with resources concentrated on hospital curative services."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The public health approach, as Snow did it</strong>: <strong>1 surveillance</strong> — what is the problem? (the 1854 case map) · <strong>2 risk factor identification</strong> — what is the cause? (cases against pump sites) · <strong>3 intervention evaluation</strong> — what works? · <strong>4 implementation</strong> — how do you do it? He is called <strong>the father of modern epidemiology</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Three core functions (Institute of Medicine, 1988)</strong>: <strong>assessment</strong> — collect and make available information on communities' health · <strong>policy development</strong> — put a scientific base into decisions · <strong>assurance</strong> — ensure services reach those in need. <strong>Implementation is a step of the cycle, not a core function</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>What makes something a public health problem</strong>: <strong>inequalities and vulnerabilities</strong> — it hits specific groups hardest, as <strong>tuberculosis</strong> does the disadvantaged — and <strong>social perception or media attention</strong>, as with <strong>HIV/AIDS in the 1980s and 1990s</strong>."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -3275,6 +3305,36 @@ SINA.lectures["pubhealth1-determinants"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Three questions, three families of determinant</strong>: <strong>who they are</strong> → <strong>biological</strong> (age, sex, genes, ethnicity) — <strong>not modifiable</strong> · <strong>what they do</strong> → <strong>behavioural</strong> (diet, smoking, activity, alcohol) — modifiable · <strong>in which conditions</strong> → <strong>social and structural</strong> (education, income, housing, policy) — <strong>modifiable through policy</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The four fields of health</strong> and their weights (Dever, 1976): <strong>lifestyle about 43%</strong> of mortality, <strong>human biology 27%</strong>, <strong>environment 19%</strong>, and the <strong>health care system only 11%</strong> — while about <strong>90% of spending went to health care</strong>. That mismatch is the lecture's argument, and its risk is <strong>blaming the individual</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>A second set of weights, CIAR 2012</strong>: <strong>socio-economic 50%</strong>, health care <strong>up to 25%</strong>, <strong>genetics 15%</strong>, environment 10%. <strong>The contributions are unequal</strong> — that is the point of quoting either set."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Dahlgren and Whitehead (1993), from the centre out</strong>: <strong>age, sex and constitutional factors</strong> → individual lifestyle → <strong>social and community networks</strong> → living and working conditions (education, work, housing, water, health services) → <strong>general socio-economic, cultural and environmental conditions</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Structural against intermediary determinants (WHO CSDH)</strong>: <strong>structural</strong> — governance, macroeconomic and social policies, culture and values, which create <strong>social position</strong> and an <strong>unequal distribution of resources</strong>; these act <strong>through</strong> the <strong>intermediary</strong> ones — material circumstances, psychosocial factors, behaviours, biology and the health system."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Social cohesion is not social capital</strong>: <strong>cohesion</strong> is the <strong>connectedness and solidarity</strong> among groups; <strong>capital</strong> is the <strong>resources</strong> — trust, mutual aid — that people <strong>draw from their networks</strong>. The exam does not accept one definition for the other."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Equality, equity, and the better answer</strong>: <strong>equality</strong> gives everyone <strong>the same</strong> support; <strong>equity</strong> gives <strong>each what they need</strong> for equal access; <strong>best of all is removing the systemic barrier</strong> that created the inequity."
   }
  ],
  "cards": [
@@ -5189,6 +5249,32 @@ SINA.lectures["pubhealth1-approaches"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Four levels of prevention, placed on the natural history of disease</strong>: <strong>primordial</strong> — public policy, keeping the hazard from existing · <strong>primary</strong> — before exposure, <strong>reduces incidence</strong> (immunisation, health education) · <strong>secondary</strong> — <strong>early detection</strong> in high-risk individuals (screening) · <strong>tertiary</strong> — established disease, <strong>reduces the prevalence of disability</strong> (rehabilitation, palliative care)."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Primary prevention is generally the most cost-effective</strong>, because the disease is <strong>largely avoided</strong> rather than managed. Prevention rests on the notion of <strong>risk</strong>: the relative risk of the exposed against the non-exposed."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Three conditions before screening a population</strong>: <strong>a public health interest</strong> — the disease is frequent enough to cause excess, especially <strong>premature</strong>, mortality and excessive cost · <strong>an effective treatment</strong> whose benefit is not minor · and the disease <strong>can be diagnosed at a sufficiently early stage</strong> in a mass population."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Health promotion (Ottawa, 1986)</strong>: “the process of <strong>enabling people to increase control over their health</strong> and its determinants”. Its <strong>prerequisites</strong>: <strong>peace, shelter, education, food, income, a stable ecosystem, sustainable resources, social justice and equity</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The five pillars of the Ottawa Charter</strong>: <strong>build healthy public policy</strong> · <strong>create supportive environments</strong> · <strong>strengthen community action</strong> · <strong>develop personal skills</strong> · <strong>reorient health services</strong>. Its tools: <strong>advocacy</strong>, <strong>health impact assessment</strong> and <strong>intersectoral action</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Prevention against promotion, line by line</strong>: <strong>biomedical</strong> against <strong>bio-psycho-social</strong> model · <strong>vertical by programmes</strong> against <strong>horizontal by living environments</strong> · population as <strong>object</strong> against population as <strong>subject</strong> · <strong>risk factors</strong> against <strong>health determinants</strong> · <strong>individual responsibility</strong> against multifactorial. Promotion is judged <strong>over the long term, by quality of life</strong>, not life expectancy alone."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -7011,6 +7097,36 @@ SINA.lectures["pubhealth1-indicators"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>What an indicator is and is not</strong>: a <strong>quantitative measure reflecting a health condition, trend or factor in a population</strong>. It <strong>describes and monitors</strong>; it <strong>neither diagnoses an individual nor proves causation</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Four uses</strong>: monitor the health status of populations · give <strong>evidence for planning and resource allocation</strong> · <strong>evaluate</strong> policies and programmes · allow <strong>comparison across time and place</strong>. The WHO's four domains: <strong>health status, risk factors, service coverage, health systems</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Proportion, rate, ratio</strong>: a <strong>proportion</strong> is a unitless fraction of a population (<strong>prevalence</strong>) · a <strong>rate</strong> has <strong>time in it</strong> (9 cases in 3,000 people over 2 years = <strong>1.5 per 1,000 person-years</strong>) · a <strong>ratio</strong> is one quantity over another (male to female)."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Prevalence against incidence</strong>: <strong>prevalence</strong> counts <strong>existing</strong> cases at a moment (point) or over a period, and guides <strong>planning of services</strong>; <strong>incidence</strong> counts <strong>new</strong> cases in a population <strong>at risk</strong> — and <strong>people who already have the disease are excluded from the denominator</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Cumulative incidence against incidence rate</strong>: <strong>cumulative incidence (risk)</strong> = new cases / population at risk at the start, for <strong>closed populations</strong>; <strong>incidence rate (density)</strong> = onsets / <strong>sum of disease-free person-time</strong>. When a disease is rare — <strong>incidence proportion under 5%</strong> — the two are nearly equal."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The bathtub</strong>: incidence flows in, <strong>prevalence is the water level</strong>, recovery and death flow out — so <strong>prevalence ≈ incidence × duration</strong> in a stable situation. <strong>Keeping patients alive without curing them raises prevalence</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The mortality measures</strong>: <strong>crude mortality rate</strong> — all deaths / persons at risk · <strong>cause-specific</strong> — deaths from one cause / mid-period population · <strong>case fatality</strong> — <strong>deaths among diagnosed cases</strong>, a percentage, measuring <strong>severity</strong>. Deaths from one cause divided by <strong>all deaths</strong> is a <strong>share of deaths, not a rate</strong>."
   }
  ],
  "cards": [
@@ -8867,6 +8983,36 @@ SINA.lectures["pubhealth1-epidemiology"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Last's definition, element by element</strong>: “the study of the <strong>distribution</strong> and <strong>determinants</strong> of <strong>health-related states or events</strong> in <strong>specified populations</strong>, and the <strong>application</strong> of this study to the prevention and control of health problems.”"
+  },
+  {
+   "t": "note",
+   "html": "<strong>Three objectives</strong>: describe the <strong>distribution and magnitude</strong> of health problems · identify the <strong>etiological or risk factors</strong> · provide <strong>data for planning, implementing and evaluating</strong> services and setting priorities."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The names in the history</strong>: <strong>Hippocrates</strong> (c. 400 BCE), environment and host · <strong>Ibn al-Khatib</strong>, contagion in a plague treatise centuries before Pasteur · <strong>John Graunt</strong> (1662), first quantified mortality data · <strong>James Lind</strong> (1747), one of the first <strong>controlled clinical trials</strong> · <strong>William Farr</strong>, father of modern surveillance · <strong>John Snow</strong>, cholera · <strong>Doll and Hill</strong>, smoking."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Endemic, epidemic, pandemic</strong>: <strong>endemic</strong> — constant presence <strong>at its usual level</strong> · <strong>epidemic</strong> — occurrence <strong>in excess of the usual level</strong> · <strong>pandemic</strong> — an epidemic across a country or worldwide. <strong>Sporadic</strong> is occasional scattered cases."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Descriptive against analytic</strong>: <strong>who, what, where, when</strong> is <strong>descriptive</strong> epidemiology and <strong>generates hypotheses</strong>; <strong>the how — the determinants — is analytic</strong> and <strong>tests</strong> them. The epidemiologist's two moves are <strong>asking questions</strong> and <strong>making comparisons</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The designs and what each yields</strong>: <strong>cross-sectional</strong> → <strong>prevalence</strong> · <strong>cohort</strong> → <strong>incidence and relative risk</strong> · <strong>case-control</strong> → an <strong>odds ratio, never an incidence</strong> · <strong>randomised controlled trial</strong> → the effect of an intervention. <strong>Testing a new drug or vaccine needs an experimental design</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Reading a ratio</strong>: <strong>1 means no difference</strong>, <strong>below 1 a lower risk</strong> in the exposed, above 1 a higher one — and it is <strong>significant when the 95% confidence interval excludes 1</strong>. The <strong>evidence pyramid</strong> runs from systematic reviews and meta-analyses at the top down to opinion and in vitro work."
   }
  ],
  "cards": [
@@ -10876,6 +11022,36 @@ SINA.lectures["pubhealth1-biostat"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Three things to identify before any analysis</strong>: the <strong>type of variables</strong>, the <strong>study design</strong>, and whether the <strong>distribution is normal</strong>. Then the order of work: <strong>collect, clean, describe, then compare and infer</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The variable types, and the two traps</strong>: <strong>qualitative nominal</strong> (sex, blood group) · <strong>qualitative ordinal</strong> (disease stage, pain severity) · <strong>quantitative discrete</strong> (number of children) · <strong>quantitative continuous</strong> (age, BMI, blood pressure). <strong>Sex is nominal, not ordinal</strong>; <strong>number of children is quantitative, not qualitative</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Which summary for which variable</strong>: <strong>qualitative</strong> → counts, percentages and the <strong>mode</strong> · <strong>quantitative and normal</strong> → <strong>mean and standard deviation</strong> · <strong>quantitative and not normal</strong> → <strong>median and interquartile range</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The shape tells you the order of the measures</strong>: <strong>symmetrical</strong> — mean = median = mode, with about <strong>95% of values within 2 SD</strong> · <strong>right-skewed</strong> — <strong>mean > median > mode</strong> · left-skewed, the reverse. <strong>The median and the IQR are not affected by outliers</strong>; the mean and the range are."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The outlier rule</strong>: below <strong>Q1 − 1.5 × IQR</strong> or above <strong>Q3 + 1.5 × IQR</strong>. And the <strong>coefficient of variation</strong> = SD / mean × 100 is <strong>unit-free</strong>, so it compares variability across different scales."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Shapiro-Wilk decides which family of test</strong>: H0 is that the data <strong>are</strong> normal. <strong>p > 0.05 → normality not rejected → parametric tests</strong>; <strong>p ≤ 0.05 → not normal → non-parametric</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Which test to choose</strong>: <strong>two qualitative</strong> → <strong>chi-square</strong>, or <strong>Fisher's exact</strong> in a small sample · <strong>one qualitative (two groups) with one quantitative</strong> → <strong>Student's t-test</strong> if normal, <strong>Mann-Whitney</strong> if not · <strong>two quantitative</strong> → <strong>Pearson</strong> if normal, <strong>Spearman</strong> if not. <strong>More than two groups needs ANOVA</strong>."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -12300,6 +12476,32 @@ SINA.lectures["pubhealth1-health-system"] = {
    "followUps": {}
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>A health system is not a health care system</strong>: the care system is <strong>the institutions, people and resources delivering care</strong>; the health system also covers <strong>promotion and prevention</strong>, including road safety and the environment — and it <strong>includes the population it targets</strong>, not only the supply."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The WHO six building blocks (2010)</strong>: <strong>service delivery</strong> · <strong>health workforce</strong> · <strong>health information systems</strong> · <strong>essential medicines and health products</strong> · <strong>financing</strong> · <strong>leadership and governance</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>What a system is judged on</strong>: better health, <strong>equity</strong>, meeting <strong>legitimate expectations</strong>, <strong>respect for dignity</strong>, and <strong>fair funding</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Governance has three aspects</strong>: setting, applying and monitoring <strong>the rules of the game</strong> · ensuring <strong>adequate treatment of all actors</strong> (purchasers, providers, patients) · defining the <strong>strategic directions</strong> of the whole system. <strong>Roberts' control knobs</strong> are the levers: <strong>financing, payment of providers, regulation, organisation, behaviour change</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The workforce thresholds</strong>: the WHO <strong>2006</strong> threshold of <strong>2.6 health staff per 1,000</strong> inhabitants (the level matching 80% coverage of supervised childbirth), and the <strong>2016</strong> threshold of <strong>4.5 per 1,000</strong> for the Sustainable Development Goals. <strong>Morocco is below both</strong>, with a poor distribution."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Guiding principles of the Moroccan system</strong>: <strong>equal access</strong>, <strong>continuity</strong> of services, <strong>fair territorial distribution</strong>, good governance, a <strong>gender-sensitive</strong> approach, <strong>results-based management</strong> tying responsibility to accountability, <strong>pooling of resources</strong>, and mobilisation of citizens and civil society."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -13088,6 +13290,32 @@ SINA.lectures["pubhealth1-health-system-performance"] = {
    "level": "application",
    "sec": "s4",
    "followUps": {}
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Five measures of a system's performance</strong>: the <strong>general level of health</strong> · its <strong>distribution</strong> in the population · the <strong>level and distribution of responsiveness</strong> · the <strong>distribution of the financial contribution</strong> · <strong>health expenditure per capita</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The five dimensions</strong>: <strong>responsiveness</strong> — meeting legitimate expectations, respect and attention to the patient · <strong>relevance</strong> — the <strong>most important problems</strong> and those who need it most · <strong>quality</strong> — best result at the best cost, <strong>least iatrogenic risk</strong> · <strong>efficiency</strong> — best use of resources · <strong>equity</strong> — access without discrimination."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three classic typologies</strong>: <strong>Bismarckian</strong> (Germany, <strong>1883</strong>) — compulsory insurance <strong>by occupation</strong>, funded by <strong>contributions proportional to salary</strong>, run by decentralised funds · <strong>Beveridgian</strong> (England, proposed <strong>1942</strong>, set up <strong>1948</strong>) — universal, funded by <strong>taxes</strong>, run by the State · <strong>liberal</strong> (United States) — mostly <strong>voluntary private insurance</strong>, part of the population uninsured."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Beveridge's three U</strong>: <strong>Universality</strong>, <strong>Unity</strong> (one national insurance managed by the State) and <strong>Uniformity</strong> of benefits — the same benefit whatever the risk."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Where Moroccan performance is weakest</strong>: <strong>urban-rural gaps</strong> in infant mortality, malnutrition and maternal care · unequal access to primary care through <strong>organisational</strong> barriers (distance, staff, waits) and <strong>cultural</strong> ones · <strong>variable quality with no accreditation programme</strong> · a grown but <strong>poorly regulated private sector</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Hardware against software in an organisation</strong>: <strong>hardware</strong> — hierarchy, staff establishment, technology, finance · <strong>tangible software</strong> — management knowledge and formal processes · <strong>intangible software</strong> — <strong>values and norms, informal rules, relationships</strong>, and the capacity to adapt and self-renew."
   }
  ],
  "cards": [

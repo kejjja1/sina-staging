@@ -1234,17 +1234,27 @@
         (midSubs(m).length === 1 && (S.papers || []).some(function (x) { return x.subject === m.subject; }) ? '<a class="btn" href="#/practice/' + m.subject + '/papers">Past papers as quizzes</a>' : "") + "</div></div>" + midWidgets(m) + shiftStrip(m) + (cram ? cramPlan(m, dl) : "") + "</div>";
     });
     if (!mids.length) midHTML = revCardHTML();
-    var html = '<div class="wrap wide"><section class="hero slim"><div class="hero-grid"><div class="hero-text"><p class="hero-brand">Sina<span>.</span></p><h1>Study each lecture, then <em>test yourself</em> on it.</h1>' +
+    var html = '<div class="wrap wide"><section class="hero slim"><div class="hero-grid"><div class="hero-text"><h1 class="hero-brand">Sina<span>.</span></h1>' +
       '<div class="home-search"><input id="home-search" type="search" placeholder="Search a lecture, subject or past paper" aria-label="Search lectures, subjects and past papers" autocomplete="off"><div class="home-results" id="home-results" hidden></div></div></div>' + caduceusHTML() + "</div>" +
-      todayStrip() + quickTiles() + midHTML + "</section>" +
+      todayStrip() + midHTML + quickTiles() + "</section>" +
       '<h2 id="subjects">' + esc(T("home.subjects")) + ' <span class="prog-tag">' + esc(progName()) + '</span></h2>' +
-      (semList.length ? semList.map(function (k) { return '<h3 class="sem-title">' + esc(T("home.semester", { n: k.replace(/^S/, "") })) + '</h3><ul class="subject-list">' + sems[k].map(row).join("") + "</ul>"; }).join("")
+      (semList.length ? semList.map(function (k, si) {
+        /* the semester being studied is open; the others fold away, so the page does not end in a long list
+           of subjects that are not in front of the student yet (the choice is remembered on this device) */
+        var title = esc(T("home.semester", { n: k.replace(/^S/, "") })), list = '<ul class="subject-list">' + sems[k].map(row).join("") + "</ul>";
+        if (si === 0) return '<h3 class="sem-title">' + title + "</h3>" + list;
+        var open = false; try { open = localStorage.getItem("sinaui:sem" + k) === "1"; } catch (e) {}
+        return '<details class="sem-fold" data-sem="' + esc(k) + '"' + (open ? " open" : "") + '><summary><span class="sf-t">' + title + '</span><span class="sf-n">' + sems[k].length + " subject" + (sems[k].length === 1 ? "" : "s") + '</span><svg class="sf-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>' + list + "</details>";
+      }).join("")
         : '<div class="empty-prog"><h3>' + esc(T("home.empty.title", { name: progName() })) + '</h3><p>' + esc(T("home.empty.body")) + '</p></div>') +
       "</div>";
     setView(html, "");
     startCaduceus(document.getElementById("cad")); animateRings(); flipCountdowns();
     var stk = streakDays(); if (stk >= 2) { try { remindNudge(app.querySelector(".hero"), "home", stk); } catch (e) {} }
     revealOnScroll(app.querySelectorAll(".subject-list > li, .sem-title"));
+    app.querySelectorAll("details.sem-fold").forEach(function (d) {
+      d.addEventListener("toggle", function () { try { localStorage.setItem("sinaui:sem" + d.dataset.sem, d.open ? "1" : "0"); } catch (e) {} });
+    });
     app.querySelectorAll(".sub-toggle").forEach(function (b) { b.onclick = function () { var li = b.closest("li"), o = !li.classList.contains("open"); li.classList.toggle("open", o); b.setAttribute("aria-expanded", String(o)); }; });
     app.querySelectorAll(".mid-next").forEach(function (b) {
       b.onclick = function () {
@@ -3138,11 +3148,16 @@
     var pids = progSubjects().map(function (x) { return x.id; }), pq = (S.papers || []).filter(function (x) { return pids.indexOf(x.subject) > -1 && x.questions && x.questions.length; }).length;
     if (pq) h += t("#/papers", "paper", "Past papers", pq + " paper" + (pq > 1 ? "s" : "") + " as quizzes", "");
     if (wlOn()) { var wd = wlDay(), wS = wlAll()[wd], wNew = !!wlCase(wd); h += t("#/clinidle", "wl", wNew ? "Clinidle #" + wd : "Clinidle", !wNew ? "Replay past patients" : wS && wS.done ? "Done today · " + fmtPts(wS.score) + " / " + wlCase(wd).stages.length : "Today's patient", wNew && !(wS && wS.done) ? "qt-hot" : ""); }
-    h += t("#/mistakes", "redo", "Redo my mistakes", mk ? mk + " question" + (mk > 1 ? "s" : "") + " to redo" : "No mistakes yet", mk ? "qt-hot" : "");
-    h += t("#/weak", "weak", "Weak spots", seen >= 6 ? "Quiz your 5 weakest lectures" : "Shows up as you answer", "");
-    h += t("#/progress", "prog", "My progress", seen ? Math.round(ok / seen * 100) + "% accuracy · " + seen + " answered" : "Start a quiz to track it");
-    if (window.SinaFriends && SinaFriends.on()) { var fs = SinaFriends.summary ? SinaFriends.summary() : { req: 0, n: 0 }; h += t("#/friends", "fr", "Friends", fs.req ? fs.req + " friend request" + (fs.req > 1 ? "s" : "") : fs.n ? fs.n + " friend" + (fs.n > 1 ? "s" : "") + " · duels and leagues" : "Add classmates, duel, leagues", fs.req ? "qt-hot" : ""); }
-    else if (S.api) h += t("#/leaderboard", "lb", "Leaderboard", "Best past paper scores");
+    /* a tile is only shown once it has something of its own to say: an empty "No mistakes yet" tile is
+       noise for a new student, and all of these also live on Practice questions and My progress */
+    if (mk) h += t("#/mistakes", "redo", "Redo my mistakes", mk + " question" + (mk > 1 ? "s" : "") + " to redo", "qt-hot");
+    if (seen >= 6) h += t("#/weak", "weak", "Weak spots", "Quiz your 5 weakest lectures", "");
+    if (seen) h += t("#/progress", "prog", "My progress", Math.round(ok / seen * 100) + "% accuracy · " + seen + " answered");
+    if (window.SinaFriends && SinaFriends.on()) {
+      var fs = SinaFriends.summary ? SinaFriends.summary() : { req: 0, n: 0 };
+      if (fs.req) h += t("#/friends", "fr", "Friends", fs.req + " friend request" + (fs.req > 1 ? "s" : ""), "qt-hot");
+      else if (fs.n) h += t("#/friends", "fr", "Friends", fs.n + " friend" + (fs.n > 1 ? "s" : "") + " · duels and leagues", "");
+    }
     return h + "</nav>";
   }
   function newBadge() {

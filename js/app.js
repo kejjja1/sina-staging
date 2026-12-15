@@ -4650,10 +4650,18 @@
     }
     if (!subs.length) h += "<p>No patients are tagged to a subject yet.</p>";
     else {
-      h += '<h2 class="wl-h2">Pick a subject</h2><ul class="wl-subs">' + subs.map(function (k) {
-        var sb = subjectById(k);
-        return '<li><button type="button" data-sub="' + esc(k) + '"><span class="ws-n">' + esc(sb.name) + '</span><span class="ws-c">' + by[k].length + " patient" + (by[k].length === 1 ? "" : "s") + "</span></button></li>";
-      }).join("") + "</ul>";
+      /* two subjects can share a name across the years (Physiology is both S1 and S3), so the semester
+         is added only where it is needed to tell them apart */
+      var seen = {};
+      subs.forEach(function (k) { var n = subjectById(k).name; seen[n] = (seen[n] || 0) + 1; });
+      function row(k) {
+        var sb = subjectById(k), nm = esc(sb.name) + (seen[sb.name] > 1 && sb.semester ? ' <span class="ws-s">' + esc(sb.semester) + "</span>" : "");
+        return '<li><button type="button" data-sub="' + esc(k) + '"><span class="ws-n">' + nm + '</span><span class="ws-c">' + by[k].length + " patient" + (by[k].length === 1 ? "" : "s") + "</span></button></li>";
+      }
+      /* a one- or two-patient subject is not a shift; those stay out of the way until asked for */
+      var main = subs.filter(function (k) { return by[k].length >= 3; }), rest = subs.filter(function (k) { return by[k].length < 3; });
+      h += '<h2 class="wl-h2">Pick a subject</h2><ul class="wl-subs">' + main.map(row).join("") + "</ul>";
+      if (rest.length) h += '<details class="wl-more"><summary>' + rest.length + ' subject' + (rest.length === 1 ? "" : "s") + ' with one or two patients</summary><ul class="wl-subs">' + rest.map(row).join("") + "</ul></details>";
     }
     setView(h + "</div>", "Long shift");
     var drop = document.getElementById("wl-drop");

@@ -10042,3 +10042,974 @@ SINA.lectures["history-booklet"] = {
   }
  ]
 };
+SINA.lectures["history-art-medicine"] = {
+ "id": "history-art-medicine",
+ "subject": "history",
+ "group": "Medical art",
+ "title": "Art and medicine: observation, storytelling and emotional intelligence",
+ "sourceFile": "Art and Medicine.pdf (Art and Medicine S3, Pr Maryam Fourtassi, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1rAVMxCSkBYxdxO7syZHPkk1xEkSkSC9z/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the 2026-2027 Art and Medicine booklet.</strong> It adds the chapters on observation, storytelling and listening to the older Medical Art handout. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Why study art in medicine",
+   "html": "<ul><li>Medicine is a science, but also an <strong>art of understanding</strong> people. Two patients with the same disease can live it very differently.</li><li><strong>Science explains</strong> mechanisms and tests hypotheses. <strong>Art explores</strong> what it means to live with a disease. They are complementary, not opposites.</li><li>Art never replaces knowledge or clinical reasoning. It trains: a keener eye for detail, deeper listening, understanding of emotions, more authentic empathy, critical reflection, openness to complexity, a more humane relationship and a renewed sense of vocation.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "The art of observation",
+   "html": "<ul><li><strong>Observing</strong> describes what is visible. <strong>Interpreting</strong> gives it a meaning. Avoiding eye contact can mean shyness, shame, anxiety, a cultural habit or just a way of communicating.</li><li><strong>The Doctor</strong> by Samuel Luke Fildes: a physician sits beside a sick child, doing no visible procedure. Lessons: attention can itself be an action, illness affects the whole family, our attention is selective, and the story we build depends on our own experience.</li><li>The same scene seen by a medical student, a worried parent, a physician used to uncertainty and a patient who once felt unheard gives four different readings. Recognising our biases improves both empathy and clinical judgement.</li><li>Facial expressions are clues, <strong>never proof</strong>. A smile does not mean the patient is fine, an expressionless face does not mean indifference.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "The art of storytelling",
+   "html": "<ul><li>Every clinical case is a story. Behind each illness is a person whose habits, relationships, plans and identity are disrupted.</li><li><strong>Narrative medicine</strong>, developed notably by <strong>Rita Charon</strong>, brings patients' stories into practice. Three steps: <strong>listen</strong> without reducing the story too fast, <strong>understand</strong> the emotions and meanings, <strong>respond</strong> by adapting care. It does not replace scientific medicine.</li><li><strong>When Breath Becomes Air</strong>: the memoir of <strong>Paul Kalanithi</strong>, a neurosurgeon diagnosed with advanced lung cancer. Themes: seeing his own scan, losing his authority in a patient's gown, watching his doctor look up his diagnosis, minimising his own symptoms, the support of love, and the loss of an imagined future.</li><li>Lessons: the line between physician and patient is fragile, the power imbalance must be corrected, honesty beats posturing, <strong>denial can be a temporary refuge</strong>, presence is part of care, and patients may grieve their identity and future, not only their health.</li><li>Listen beyond words: voice, metaphors, silences, emotions and priorities. Open questions such as asking how the illness has changed their life.</li><li><strong>Reflective writing</strong> turns an encounter into learning: what happened, what I felt, what surprised me, what I understood, what it taught me, what I would do differently.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Listening, seeing and feeling",
+   "html": "<ul><li>Listening has several dimensions used together: hearing, understanding, interpreting, feeling, being present, welcoming without judgement, putting yourself in their shoes, observing.</li><li><strong>Listening to a patient is like listening to music</strong>: notes are the words, rhythm the speech rate and hesitations, intensity the volume, timbre the tone, silences the pauses, nuances the emotional variations.</li><li>The same sentence said angrily, with a trembling voice, slowly and weakly, or with determination can mean frustration, anxiety, exhaustion or engagement. These clues are not proof and need dialogue.</li><li>Film and theatre act as a <strong>mirror</strong>: of the patient's humanity and of our own reactions. Emotion passes through gaze, posture, voice, silence, music and framing. Art teaches us to <strong>tolerate ambiguity</strong>.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "Emotional intelligence: knowing ourselves",
+   "html": "<ul><li><strong>Emotional intelligence</strong>: recognising, understanding and regulating emotions and using them constructively. It does not mean always being calm or positive. Five dimensions: self-awareness, regulation, motivation, empathy, social skills.</li><li><strong>Social styles</strong>, built on assertiveness and responsiveness: <strong>analytical</strong> (facts, logic, detail, reserved), <strong>driver</strong> (action, decisions, may interrupt), <strong>amiable</strong> (relationships, harmony, dislikes pressure), <strong>expressive</strong> (energy, ideas, may talk a lot). None is superior.</li><li><strong>Big Five</strong>, each a continuum: openness, conscientiousness, extraversion, agreeableness, neuroticism.</li><li>Self-awareness of emotions: irritation with a difficult patient, fear of bad news, discomfort with death, unconscious prejudice. A patient returning a third time without treatment: ask why I am frustrated, then look for real obstacles.</li><li><strong>Reality gap</strong>: the difference between who we think we are and how we behave. <strong>Dunning–Kruger effect</strong>: limited skill can lead to overestimating ability. Knowing our limits is a professional skill.</li></ul>"
+  },
+  {
+   "id": "s5",
+   "title": "Regulation, motivation, empathy and social skills",
+   "html": "<ul><li><strong>Regulation</strong>: feeling an emotion without being controlled by it. Not cold, but professional and human. <strong>STOP</strong>: Stop, Take a breath, Observe, Proceed.</li><li><strong>Motivation</strong>: intrinsic (curiosity, meaning in care) and extrinsic (promotion, recognition) can coexist. Success is not only cure: relief, autonomy and quality of life count too.</li><li><strong>Empathy</strong>: cognitive (understanding), emotional (feeling, kept regulated), behavioural (showing it). <strong>Social awareness</strong> adds the social and cultural context without applying cultural clichés.</li><li><strong>Emotional validation</strong>: acknowledging that feelings are real without agreeing. Not \"you have no reason to worry\" but \"I understand this may be worrying for you\".</li><li><strong>Nonviolent Communication</strong>, by <strong>Marshall Rosenberg</strong>: observation, feeling, need, request.</li><li><strong>Disagreements</strong>: listen first, separate facts from interpretations and emotions, avoid \"you always\", rephrase, look for shared goals.</li><li><strong>Assertiveness</strong> sits between passivity and aggression. Being empathic does not mean having no boundaries.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Observation describes, interpretation gives meaning.",
+  "The Doctor by Luke Fildes: attention as action, the family suffers too, selective attention, our own lens.",
+  "Expressions are clues, never proof.",
+  "Narrative medicine, Rita Charon: listen, understand, respond.",
+  "When Breath Becomes Air, Paul Kalanithi: physician becoming patient.",
+  "Listening like music: words, rhythm, intensity, timbre, silences, nuances.",
+  "EI: self-awareness, regulation, motivation, empathy, social skills.",
+  "Social styles: analytical, driver, amiable, expressive. Big Five: OCEAN.",
+  "STOP: Stop, Take a breath, Observe, Proceed.",
+  "Empathy: cognitive, emotional, behavioural. NVC: observation, feeling, need, request."
+ ],
+ "mcqs": [
+  {
+   "q": "According to the booklet, science and art in medicine are:",
+   "options": [
+    "Complementary ways of seeking meaning",
+    "Opposites",
+    "Interchangeable",
+    "Unrelated"
+   ],
+   "answer": 0,
+   "why": "Science explains mechanisms, art explores what living with a disease means.",
+   "notes": [
+    "",
+    "The booklet says they are not opposites.",
+    "Art never replaces medical knowledge.",
+    "They are linked."
+   ],
+   "tags": [
+    "why art"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/history-art-medicine/04.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 4
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Art in medical training is meant to:",
+   "options": [
+    "Enrich how we use knowledge and clinical reasoning",
+    "Replace clinical reasoning",
+    "Replace technical skills",
+    "Teach drawing for anatomy"
+   ],
+   "answer": 0,
+   "why": "Art never replaces knowledge or skills, it enriches the way we use them.",
+   "notes": [
+    "",
+    "Stated as never.",
+    "Stated as never.",
+    "Not the aim."
+   ],
+   "tags": [
+    "why art"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/history-art-medicine/04.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 4
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "\"The patient avoids eye contact\" is:",
+   "options": [
+    "An observation",
+    "An interpretation",
+    "A diagnosis",
+    "A bias"
+   ],
+   "answer": 0,
+   "why": "It describes what is visible. Saying he is ashamed would be an interpretation.",
+   "notes": [
+    "",
+    "Adding a meaning would be one.",
+    "No.",
+    "Not in itself."
+   ],
+   "tags": [
+    "observation"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/history-art-medicine/06.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 6
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Avoiding eye contact may reflect:",
+   "options": [
+    "Several things, such as shyness, shame, anxiety or a cultural habit",
+    "Always lying",
+    "Always depression",
+    "Always rudeness"
+   ],
+   "answer": 0,
+   "why": "One observation can have several explanations, so avoid jumping to conclusions.",
+   "notes": [
+    "",
+    "Too certain.",
+    "Too certain.",
+    "Too certain."
+   ],
+   "tags": [
+    "observation"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/history-art-medicine/06.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 6
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The painting The Doctor, used in the observation chapter, is by:",
+   "options": [
+    "Samuel Luke Fildes",
+    "Rembrandt",
+    "Frida Kahlo",
+    "Picasso"
+   ],
+   "answer": 0,
+   "why": "Samuel Luke Fildes, a physician watching over a sick child.",
+   "notes": [
+    "",
+    "Painted an anatomy lesson, not this one.",
+    "Not this painting.",
+    "Not this painting."
+   ],
+   "tags": [
+    "The Doctor"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/history-art-medicine/06.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 6
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "What does the physician in The Doctor teach about care?",
+   "options": [
+    "Attentive presence can itself be an action",
+    "Care always needs a procedure",
+    "Families do not matter",
+    "Waiting is always passive"
+   ],
+   "answer": 0,
+   "why": "Attention can be intentional action when it responds to the patient's needs.",
+   "notes": [
+    "",
+    "The point is the opposite.",
+    "Illness affects the whole family.",
+    "The booklet separates attentive observation from passive waiting."
+   ],
+   "tags": [
+    "The Doctor"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/history-art-medicine/07.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 7
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A worried parent may read the physician's stillness in The Doctor as:",
+   "options": [
+    "Helplessness or indecision",
+    "Intense concentration",
+    "Perfect competence",
+    "Indifference to money"
+   ],
+   "answer": 0,
+   "why": "Each observer sees through their own lens. The parent may see a doctor doing nothing.",
+   "notes": [
+    "",
+    "That is the experienced physician's reading.",
+    "That is the medical student's reading.",
+    "Not discussed."
+   ],
+   "tags": [
+    "perspectives"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/history-art-medicine/08.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 8
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which statement fits the booklet on facial expressions?",
+   "options": [
+    "They are clues, never definitive proof",
+    "They always reveal true feelings",
+    "A smile means the patient is well",
+    "An expressionless face means indifference"
+   ],
+   "answer": 0,
+   "why": "Expressions can be concealed, exaggerated or shaped by culture and context.",
+   "notes": [
+    "",
+    "Wrong.",
+    "Explicitly rejected.",
+    "Explicitly rejected."
+   ],
+   "tags": [
+    "emotions"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/history-art-medicine/08.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 8
+    },
+    {
+     "src": "files/slides/history-art-medicine/11.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 11
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Narrative medicine was developed in particular by:",
+   "options": [
+    "Rita Charon",
+    "Marshall Rosenberg",
+    "Daniel Goleman",
+    "Paul Kalanithi"
+   ],
+   "answer": 0,
+   "why": "Rita Charon, an American physician and researcher.",
+   "notes": [
+    "",
+    "Developed Nonviolent Communication.",
+    "Not cited in this booklet.",
+    "Wrote When Breath Becomes Air."
+   ],
+   "tags": [
+    "narrative medicine"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/history-art-medicine/12.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 12
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The three steps of narrative medicine are:",
+   "options": [
+    "Listen, understand, respond",
+    "Observe, feel, request",
+    "Stop, breathe, proceed",
+    "Diagnose, treat, follow up"
+   ],
+   "answer": 0,
+   "why": "Listen without reducing, understand meanings, respond by adapting care.",
+   "notes": [
+    "",
+    "NVC components.",
+    "STOP technique.",
+    "Not narrative medicine."
+   ],
+   "tags": [
+    "narrative medicine"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/history-art-medicine/12.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 12
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "When Breath Becomes Air tells the story of:",
+   "options": [
+    "A neurosurgeon who became a patient with lung cancer",
+    "A nurse in an epidemic",
+    "A painter with epilepsy",
+    "A surgeon inventing anaesthesia"
+   ],
+   "answer": 0,
+   "why": "Paul Kalanithi, a neurosurgeon diagnosed with advanced lung cancer.",
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ],
+   "tags": [
+    "Kalanithi"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/history-art-medicine/13.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 13
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "When Kalanithi minimises his own symptoms, the booklet's lesson is that denial:",
+   "options": [
+    "Can be a temporary refuge to respect while leaving the door open to truth",
+    "Always means ignorance",
+    "Must be confronted at once",
+    "Never happens to doctors"
+   ],
+   "answer": 0,
+   "why": "Denial is not always ignorance. Compassion respects its protective function.",
+   "notes": [
+    "",
+    "Stated as not always.",
+    "The booklet favours respect without judgement.",
+    "His case shows the opposite."
+   ],
+   "tags": [
+    "Kalanithi"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/history-art-medicine/14.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 14
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Seeing his doctor look up his diagnosis shows that:",
+   "options": [
+    "Both sides face uncertainty, and honesty beats posturing",
+    "Doctors must never look things up",
+    "Patients should not see screens",
+    "The doctor was incompetent"
+   ],
+   "answer": 0,
+   "why": "Empathetic medicine favours honesty over posturing.",
+   "notes": [
+    "",
+    "Not the lesson.",
+    "Not the lesson.",
+    "Not the lesson."
+   ],
+   "tags": [
+    "Kalanithi"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/history-art-medicine/14.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 14
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A patient's story is shaped by:",
+   "options": [
+    "Their voice",
+    "Their metaphors",
+    "Their silences",
+    "Their priorities",
+    "Only their lab results"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Voice, metaphors, silences, emotions and priorities.",
+   "notes": [
+    "Listed.",
+    "Listed.",
+    "Listed.",
+    "Listed.",
+    "The story goes beyond data."
+   ],
+   "tags": [
+    "listening"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/history-art-medicine/15.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 15
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Reflective writing is:",
+   "options": [
+    "Exploring an experience to learn from it",
+    "Writing a medical report",
+    "A diary of symptoms",
+    "A legal record"
+   ],
+   "answer": 0,
+   "why": "It is not a medical report: it turns an experience into learning.",
+   "notes": [
+    "",
+    "Explicitly not.",
+    "No.",
+    "No."
+   ],
+   "tags": [
+    "reflective writing"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/history-art-medicine/16.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 16
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In the music analogy, the speech rate and hesitations correspond to:",
+   "options": [
+    "Rhythm",
+    "Timbre",
+    "Notes",
+    "Intensity"
+   ],
+   "answer": 0,
+   "why": "Notes are words, rhythm is speech rate and hesitations, intensity is volume, timbre is tone.",
+   "notes": [
+    "",
+    "Tone and quality of the voice.",
+    "The words spoken.",
+    "Volume and strength."
+   ],
+   "tags": [
+    "music"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/history-art-medicine/18.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 18
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "\"I don't know what to do\" said slowly, weakly, with long pauses may suggest:",
+   "options": [
+    "Discouragement or exhaustion",
+    "Anger",
+    "Determination",
+    "Confidence"
+   ],
+   "answer": 0,
+   "why": "Tone, rhythm and intensity give clues, never proof.",
+   "notes": [
+    "",
+    "Said angrily.",
+    "Said in a determined tone.",
+    "No."
+   ],
+   "tags": [
+    "voice"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/history-art-medicine/18.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 18
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Audiovisual art teaches doctors to:",
+   "options": [
+    "Tolerate ambiguity",
+    "Guess exactly what others feel",
+    "Ignore silences",
+    "Judge quickly"
+   ],
+   "answer": 0,
+   "why": "A character may smile while sad. Art teaches attention, not guessing.",
+   "notes": [
+    "",
+    "The booklet says art does not teach guessing.",
+    "Silence carries emotion.",
+    "The opposite."
+   ],
+   "tags": [
+    "audiovisual"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/history-art-medicine/20.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 20
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A person who values facts, logic and detail and shows few facial expressions has which social style?",
+   "options": [
+    "Analytical",
+    "Driver",
+    "Amiable",
+    "Expressive"
+   ],
+   "answer": 0,
+   "why": "Analytical: precise, structured, may seem distant.",
+   "notes": [
+    "",
+    "Action and decisions, may interrupt.",
+    "Relationships and harmony.",
+    "Energy and many gestures."
+   ],
+   "tags": [
+    "social styles"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/history-art-medicine/22.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 22
+    },
+    {
+     "src": "files/slides/history-art-medicine/23.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 23
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The social styles model is built on:",
+   "options": [
+    "Assertiveness and responsiveness",
+    "Openness and neuroticism",
+    "Intelligence and memory",
+    "Age and gender"
+   ],
+   "answer": 0,
+   "why": "Assertiveness: how we influence. Responsiveness: how we express emotions.",
+   "notes": [
+    "",
+    "Big Five dimensions.",
+    "No.",
+    "No."
+   ],
+   "tags": [
+    "social styles"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/history-art-medicine/22.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 22
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which is NOT a Big Five dimension?",
+   "options": [
+    "Responsiveness",
+    "Openness",
+    "Conscientiousness",
+    "Neuroticism"
+   ],
+   "answer": 0,
+   "why": "The Big Five: openness, conscientiousness, extraversion, agreeableness, neuroticism. Responsiveness belongs to social styles.",
+   "notes": [
+    "",
+    "One of the five.",
+    "One of the five.",
+    "One of the five."
+   ],
+   "tags": [
+    "Big Five"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/history-art-medicine/25.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 25
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Limited skill leading someone to overestimate their ability is:",
+   "options": [
+    "The Dunning–Kruger effect",
+    "The reality gap",
+    "Emotional validation",
+    "Social awareness"
+   ],
+   "answer": 0,
+   "why": "As knowledge grows, we see how much we do not know.",
+   "notes": [
+    "",
+    "Self-image versus behaviour, a related idea.",
+    "No.",
+    "No."
+   ],
+   "tags": [
+    "self-awareness"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/history-art-medicine/26.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 26
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In the STOP technique, the T stands for:",
+   "options": [
+    "Take a breath",
+    "Think twice",
+    "Talk it out",
+    "Trust yourself"
+   ],
+   "answer": 0,
+   "why": "Stop, Take a breath, Observe, Proceed.",
+   "notes": [
+    "",
+    "Not the booklet's word.",
+    "No.",
+    "No."
+   ],
+   "tags": [
+    "regulation"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/history-art-medicine/27.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 27
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Being moved by a patient's distress is which dimension of empathy?",
+   "options": [
+    "Emotional",
+    "Cognitive",
+    "Behavioural",
+    "Social"
+   ],
+   "answer": 0,
+   "why": "Cognitive is understanding, emotional is feeling, behavioural is showing it.",
+   "notes": [
+    "",
+    "Understanding their view.",
+    "Saying or doing something.",
+    "Social awareness is separate."
+   ],
+   "tags": [
+    "empathy"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/history-art-medicine/29.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 29
+    },
+    {
+     "src": "files/slides/history-art-medicine/30.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 30
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which reply validates a worried patient's emotion?",
+   "options": [
+    "I understand this situation may be worrying for you",
+    "You have no reason to worry",
+    "It's not that serious",
+    "You have to be positive"
+   ],
+   "answer": 0,
+   "why": "Validation acknowledges the feeling without minimising it.",
+   "notes": [
+    "",
+    "Invalidating.",
+    "Invalidating.",
+    "Invalidating."
+   ],
+   "tags": [
+    "validation"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/history-art-medicine/31.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 31
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Nonviolent Communication was developed by:",
+   "options": [
+    "Marshall Rosenberg",
+    "Rita Charon",
+    "Kenneth Thomas",
+    "Luke Fildes"
+   ],
+   "answer": 0,
+   "why": "Marshall Rosenberg: observation, feeling, need, request.",
+   "notes": [
+    "",
+    "Narrative medicine.",
+    "Not cited here.",
+    "A painter."
+   ],
+   "tags": [
+    "NVC"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/history-art-medicine/32.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 32
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Assertiveness lies between:",
+   "options": [
+    "Passivity and aggression",
+    "Empathy and sympathy",
+    "Analysis and expression",
+    "Intrinsic and extrinsic motivation"
+   ],
+   "answer": 0,
+   "why": "Expressing needs and boundaries while respecting others.",
+   "notes": [
+    "",
+    "No.",
+    "Social styles.",
+    "Types of motivation."
+   ],
+   "tags": [
+    "assertiveness"
+   ],
+   "level": "understanding",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/history-art-medicine/33.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 33
+    },
+    {
+     "src": "files/slides/history-art-medicine/34.jpg",
+     "lec": "Art and medicine booklet",
+     "n": 34
+    }
+   ],
+   "followUps": {}
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Observation vs interpretation?",
+   "back": "Observation describes what is visible, interpretation gives it a meaning."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "The Doctor, painter?",
+   "back": "Samuel Luke Fildes."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Narrative medicine: who and three steps?",
+   "back": "Rita Charon. Listen, understand, respond."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "When Breath Becomes Air?",
+   "back": "Paul Kalanithi, neurosurgeon with advanced lung cancer: physician becoming patient."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Music analogy of listening?",
+   "back": "Notes = words, rhythm = pace, intensity = volume, timbre = tone, silences = pauses, nuances = emotional variation."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Five dimensions of emotional intelligence?",
+   "back": "Self-awareness, regulation, motivation, empathy, social skills."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Four social styles?",
+   "back": "Analytical, driver, amiable, expressive. Based on assertiveness and responsiveness."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Big Five?",
+   "back": "Openness, conscientiousness, extraversion, agreeableness, neuroticism."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "STOP technique?",
+   "back": "Stop, Take a breath, Observe, Proceed."
+  },
+  {
+   "id": "x9",
+   "type": "text",
+   "front": "Three dimensions of empathy?",
+   "back": "Cognitive (understand), emotional (feel), behavioural (show)."
+  },
+  {
+   "id": "x10",
+   "type": "text",
+   "front": "NVC: who and steps?",
+   "back": "Marshall Rosenberg. Observation, feeling, need, request."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 27,
+  "styleNote": "Short recall and understanding questions on the booklet's concepts, names and examples."
+ }
+};

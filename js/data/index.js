@@ -63,6 +63,7 @@ SINA.subjects = [
       { name: "Special senses", items: [
         { id: "physio-vision", title: "Physiology of vision" },
         { id: "physio-vestibular", title: "The vestibular system" },
+        { id: "physio-hearing", title: "Physiology of hearing" },
         { id: "physio-taste-smell", title: "Taste and olfaction" }
       ]},
       { name: "Renal physiology", items: [
@@ -80,7 +81,8 @@ SINA.subjects = [
         { id: "physio-bioen-lipids", title: "Bioenergetics 3: lipid metabolism" },
         { id: "physio-bioen-atp", title: "Bioenergetics 4: ATP as energy source" },
         { id: "physio-bioen-balance", title: "Bioenergetics 5: energy balance" },
-        { id: "physio-bioen-revision", title: "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)" }
+        { id: "physio-bioen-revision", title: "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)" },
+        { id: "physio-bioen-onsite", title: "Bioenergetics 7: on-site revision (appetite and nutrients)" }
       ]}
     ] },
   { id: "semio", name: "Semiology", semester: "S3", status: "live",
@@ -171,6 +173,10 @@ SINA.subjects = [
         { id: "fa-endocrine", title: "Endocrine function: endocrine crises" },
         { id: "fa-immune", title: "Immune function" },
         { id: "fa-digestive", title: "Digestive and nutrition function" }
+      ]},
+      { name: "Case studies", items: [
+        { id: "fa-case-gi-bleeding", title: "Case study: massive upper GI bleeding" },
+        { id: "fa-case-dyspnea", title: "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)" }
       ]}
     ] },
   { id: "pathanat", name: "Pathological Anatomy", semester: "S4", status: "live",
@@ -211,7 +217,8 @@ SINA.subjects = [
         { id: "history-surgery", title: "History of surgery" }
       ]},
       { name: "Medical art", items: [
-        { id: "history-medical-art", title: "The art of medicine: emotions, self-care and understanding others" }
+        { id: "history-medical-art", title: "The art of medicine: emotions, self-care and understanding others" },
+        { id: "history-art-medicine", title: "Art and medicine: observation, storytelling and emotional intelligence" }
       ]}
     ]},
   { id: "parasito", name: "Parasitology and Mycology", semester: "S4", status: "live",

@@ -22183,3 +22183,1301 @@ SINA.lectures["chem1-org-tutorial-5"] = {
  ],
  "verified": "5 Dec 2026"
 };
+SINA.lectures["chem1-gen-tutorial-1"] = {
+ "id": "chem1-gen-tutorial-1",
+ "subject": "chem1",
+ "group": "Tutorials",
+ "title": "General chemistry tutorial 1: atom, isotopes and binding energy",
+ "sourceFile": "General Chemistry Tutorial 1 and its solutions (Chemistry, Prof. T. Ouchbani, 2025-26)",
+ "sourceUrl": "https://drive.google.com/file/d/1kckDv46CBacD4TckCiBeFuh1jf-frtZs/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the tutorial sheet and the professor's solutions.</strong> The figures show the solution slides. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Reminders",
+   "html": "<ul><li><strong>A</strong> = mass number = nucleons = protons + neutrons. <strong>Z</strong> = atomic number = protons (= electrons in the neutral atom). N = A − Z.</li><li>Proton charge +1.602 × 10⁻¹⁹ C, neutron 0. m<sub>p</sub> ≈ 1836 m<sub>e</sub>, m<sub>n</sub> ≈ 1839 m<sub>e</sub>, m<sub>e</sub> = 9.109 × 10⁻³¹ kg.</li><li>The nucleus always weighs <strong>less</strong> than its separate nucleons. The <strong>mass defect</strong> Δm becomes the <strong>binding (cohesion) energy</strong>: <strong>ΔE = Δm·c²</strong>.</li><li><strong>Isotopes</strong>: same Z, different A, so different numbers of neutrons.</li><li>Molar mass of an element = sum of (abundance × isotope mass).</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Worked answers",
+   "html": "<ul><li><strong>Ca</strong> (Z 20, A 40): 20 protons, 20 neutrons, 20 electrons. <strong>Ca²⁺</strong>: same nucleus, <strong>18 electrons</strong>.</li><li>Isotopes A₁ = 238 and A₂ = 235: N₁ = N₂ + 3. If N₂ = 143, N₁ = 146 and Z = 235 − 143 = <strong>92: uranium</strong>.</li><li><strong>Magnesium</strong>: ²⁴Mg fraction = 1 − 0.101 − 0.113 = 0.786. M ≈ 0.786 × 24 + 0.101 × 25 + 0.113 × 26 ≈ <strong>24.3 g/mol</strong>.</li><li><strong>Potassium</strong> (M 39.102, ⁴⁰K 0.012%): solving gives <strong>⁴¹K ≈ 6.9%</strong> and <strong>³⁹K ≈ 93.1%</strong>.</li><li><strong>Nitrogen-14</strong>: theoretical nucleus mass 7 × 1.007277 + 7 × 1.008665 = 14.111594 u. Real 14.007515 u. <strong>Δm = 0.104079 u</strong>, turned into binding energy by E = Δm·c².</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Tutorial MCQs",
+   "html": "<ul><li>²³⁵₉₂U: <strong>235 nucleons, 92 protons, 92 electrons</strong> (143 neutrons).</li><li>⁹₄Be⁴⁺ has 4 protons, 0 electrons, 5 neutrons. <sup>A</sup>₂₆Fe has 26 protons and A − 26 neutrons. An anion X²⁻ has Z + 2 electrons, a cation X²⁺ has Z − 2.</li><li>The nucleus contains <strong>protons and neutrons</strong>.</li><li>An element is characterised by its <strong>atomic number</strong>, its <strong>number of protons</strong>, its charge number Z.</li><li>⁵⁶₂₆Fe and ⁵⁶₂₅Mn have the <strong>same number of nucleons</strong> but are different elements, not isotopes.</li></ul>"
+  }
+ ],
+ "exam": [
+  "A = Z + N. Isotopes: same Z.",
+  "Mass defect → binding energy E = Δmc².",
+  "Ion charge changes electrons only.",
+  "Molar mass = Σ abundance × mass."
+ ],
+ "mcqs": [
+  {
+   "q": "The mass number A is:",
+   "options": [
+    "The number of protons plus neutrons",
+    "The number of protons",
+    "The number of electrons",
+    "The number of neutrons"
+   ],
+   "why": "Nucleons.",
+   "tags": [
+    "basics"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-1/04.jpg",
+     "lec": "General chemistry tutorial 1",
+     "n": 4
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Z.",
+    "Z in a neutral atom.",
+    "N = A − Z."
+   ]
+  },
+  {
+   "q": "Isotopes have:",
+   "options": [
+    "The same Z and different A",
+    "The same A and different Z",
+    "The same neutrons",
+    "Different numbers of protons"
+   ],
+   "why": "So different numbers of neutrons.",
+   "tags": [
+    "isotopes"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-1/14.jpg",
+     "lec": "General chemistry tutorial 1",
+     "n": 14
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Isobars.",
+    "No.",
+    "Then a different element."
+   ]
+  },
+  {
+   "q": "The mass of a nucleus compared with its separate nucleons is:",
+   "options": [
+    "Always smaller",
+    "Always larger",
+    "Equal",
+    "Zero"
+   ],
+   "why": "The difference is the binding energy.",
+   "tags": [
+    "mass defect"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-1/07.jpg",
+     "lec": "General chemistry tutorial 1",
+     "n": 7
+    },
+    {
+     "src": "files/slides/chem1-gen-tutorial-1/09.jpg",
+     "lec": "General chemistry tutorial 1",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "How many electrons does Ca²⁺ have (Z = 20)?",
+   "options": [
+    "18",
+    "20",
+    "22",
+    "40"
+   ],
+   "why": "It lost 2 electrons.",
+   "tags": [
+    "ions"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-1/10.jpg",
+     "lec": "General chemistry tutorial 1",
+     "n": 10
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Neutral atom.",
+    "Anion.",
+    "Mass number."
+   ]
+  },
+  {
+   "q": "Two isotopes have A = 238 and 235. If the lighter has 143 neutrons, Z is:",
+   "options": [
+    "92",
+    "95",
+    "143",
+    "146"
+   ],
+   "why": "Z = 235 − 143. The element is uranium.",
+   "tags": [
+    "isotopes"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-1/14.jpg",
+     "lec": "General chemistry tutorial 1",
+     "n": 14
+    },
+    {
+     "src": "files/slides/chem1-gen-tutorial-1/15.jpg",
+     "lec": "General chemistry tutorial 1",
+     "n": 15
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Neutrons.",
+    "Neutrons of the heavier."
+   ]
+  },
+  {
+   "q": "Natural magnesium: ²⁵Mg 0.101, ²⁶Mg 0.113, rest ²⁴Mg. Its molar mass is about:",
+   "options": [
+    "24.3 g/mol",
+    "25.0 g/mol",
+    "24.0 g/mol",
+    "26.0 g/mol"
+   ],
+   "why": "0.786 × 24 + 0.101 × 25 + 0.113 × 26.",
+   "tags": [
+    "molar mass"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-1/16.jpg",
+     "lec": "General chemistry tutorial 1",
+     "n": 16
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Simple average.",
+    "Ignores heavier isotopes.",
+    "No."
+   ]
+  },
+  {
+   "q": "For ¹⁴N, theoretical nucleus mass 14.111594 u and real 14.007515 u. The mass defect is:",
+   "options": [
+    "0.104079 u",
+    "14.007515 u",
+    "0.007515 u",
+    "28.12 u"
+   ],
+   "why": "Δm = theoretical − real.",
+   "tags": [
+    "binding"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-1/20.jpg",
+     "lec": "General chemistry tutorial 1",
+     "n": 20
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Real mass.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "²³⁵₉₂U is made of:",
+   "options": [
+    "235 nucleons, 92 protons and 92 electrons",
+    "92 nucleons, 235 protons and 235 electrons",
+    "235 nucleons, 92 protons and 143 electrons",
+    "143 nucleons, 235 protons and 92 electrons"
+   ],
+   "why": "143 is the number of neutrons.",
+   "tags": [
+    "MCQ"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-1/22.jpg",
+     "lec": "General chemistry tutorial 1",
+     "n": 22
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Inverted.",
+    "143 are neutrons.",
+    "No."
+   ]
+  },
+  {
+   "q": "The nucleus of an atom is made of:",
+   "options": [
+    "Protons and neutrons",
+    "Electrons and neutrons",
+    "Protons and electrons",
+    "Electrons only"
+   ],
+   "why": "Electrons are around it.",
+   "tags": [
+    "MCQ"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-1/24.jpg",
+     "lec": "General chemistry tutorial 1",
+     "n": 24
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "⁵⁶₂₆Fe and ⁵⁶₂₅Mn:",
+   "options": [
+    "Have the same number of nucleons",
+    "Are isotopes",
+    "Have the same atomic number",
+    "Have the same number of protons"
+   ],
+   "why": "Different Z, same A.",
+   "tags": [
+    "MCQ"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-1/26.jpg",
+     "lec": "General chemistry tutorial 1",
+     "n": 26
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Different Z.",
+    "No.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "A, Z, N?",
+   "back": "A nucleons, Z protons, N = A − Z."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Isotopes?",
+   "back": "Same Z, different A."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Binding energy?",
+   "back": "ΔE = Δm·c² from the mass defect."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Ca²⁺ electrons?",
+   "back": "18."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Natural Mg molar mass?",
+   "back": "About 24.3 g/mol."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 10,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["chem1-gen-tutorial-2"] = {
+ "id": "chem1-gen-tutorial-2",
+ "subject": "chem1",
+ "group": "Tutorials",
+ "title": "General chemistry tutorial 2: hydrogen spectrum and electron configurations",
+ "sourceFile": "General Chemistry Tutorial 2 and its solutions (Chemistry, Prof. T. Ouchbani, 2025-26)",
+ "sourceUrl": "https://drive.google.com/file/d/1GA8i9tGSSqfV40Hli8Y-_GzzaN9tqp9E/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the tutorial sheet and the professor's solutions.</strong> If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Absorption and emission",
+   "html": "<ul><li>An electron exchanges energy only by jumping between levels (Bohr). The energy exchanged is a quantum: <strong>ΔE = hν = hc/λ</strong>.</li><li><strong>Absorption</strong>: from a lower to a higher level, the electron gains energy. <strong>Emission</strong>: falling back, it emits the same radiation.</li><li>Hydrogen lines: <strong>1/λ = R<sub>H</sub> (1/n² − 1/p²)</strong>, with R<sub>H</sub> = 109,677 cm⁻¹ and p > n.</li><li>Series by lower level n: <strong>Lyman n = 1</strong> (UV), <strong>Balmer n = 2</strong> (visible), <strong>Paschen n = 3</strong> (IR), then n = 4.</li><li>Limits of a series: <strong>λ₁ = n²/R<sub>H</sub></strong> (from infinity, shortest λ). <strong>λ₂</strong> from n + 1 to n (longest λ).</li><li>Lyman about <strong>91 to 122 nm</strong>. Balmer about <strong>365 to 656 nm</strong>. Paschen about 820 to 1875 nm. Series overlap from n = 4.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Energy levels",
+   "html": "<ul><li>Hydrogen ground state <strong>−13.6 eV</strong>. E<sub>n</sub> = −13.6/n² eV.</li><li>From ground to first excited state: 13.6 × (1 − 1/4) = <strong>10.2 eV</strong>. From the first excited state to ionisation: 13.6/4 = <strong>3.4 eV</strong>.</li><li>Emission from ionised state to n = 2: λ ≈ <strong>365 nm</strong>. From n = 2 to n = 1: λ ≈ <strong>122 nm</strong>.</li><li>Hydrogen-like ions: E = −13.6·Z²/n². Ionisation from the ground state: <strong>He⁺ 54.4 eV</strong>, <strong>Li²⁺ 122.4 eV</strong>, <strong>Be³⁺ 217.6 eV</strong>.</li><li>Natural chlorine (75% ³⁵Cl, 25% ³⁷Cl): <strong>35.5 g/mol</strong>. Dichlorine molecules: ³⁵Cl-³⁵Cl, ³⁵Cl-³⁷Cl, ³⁷Cl-³⁷Cl.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Configurations",
+   "html": "<ul><li>O: 1s² 2s² 2p⁴, period 2, group 16. Cr: [Ar] 4s¹ 3d⁵ (half-filled d), period 4, group 6. Kr: [Ar] 4s² 3d¹⁰ 4p⁶, noble gas. Cs: [Xe] 6s¹, period 6, alkali metal.</li><li><strong>Scandium (Z 21)</strong>: [Ar] 4s² 3d¹. Valence electrons 4s² 3d¹, so 3. Transition metal, stable ion <strong>Sc³⁺</strong>.</li><li>Same period as Sc, column 17: <strong>bromine</strong>, [Ar] 4s² 3d¹⁰ 4p⁵. Same group, period 2: <strong>fluorine</strong>, 1s² 2s² 2p⁵.</li></ul>"
+  }
+ ],
+ "exam": [
+  "ΔE = hν = hc/λ.",
+  "1/λ = RH (1/n² − 1/p²).",
+  "Lyman n = 1, Balmer n = 2, Paschen n = 3.",
+  "H ground −13.6 eV. 1→2: 10.2 eV.",
+  "He⁺ ionisation 54.4 eV = 13.6 × Z².",
+  "Cr 4s¹ 3d⁵. Sc → Sc³⁺."
+ ],
+ "mcqs": [
+  {
+   "q": "The Balmer series corresponds to transitions ending on level:",
+   "options": [
+    "n = 2",
+    "n = 1",
+    "n = 3",
+    "n = 4"
+   ],
+   "why": "Lyman ends on n = 1.",
+   "tags": [
+    "spectrum"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-2/11.jpg",
+     "lec": "General chemistry tutorial 2",
+     "n": 11
+    },
+    {
+     "src": "files/slides/chem1-gen-tutorial-2/14.jpg",
+     "lec": "General chemistry tutorial 2",
+     "n": 14
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Lyman.",
+    "Paschen.",
+    "No."
+   ]
+  },
+  {
+   "q": "The shortest wavelength of a series comes from a transition:",
+   "options": [
+    "From infinity to level n",
+    "From n + 1 to n",
+    "From n to infinity",
+    "Between two infinite levels"
+   ],
+   "why": "λ₁ = n²/RH.",
+   "tags": [
+    "spectrum"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-2/12.jpg",
+     "lec": "General chemistry tutorial 2",
+     "n": 12
+    },
+    {
+     "src": "files/slides/chem1-gen-tutorial-2/13.jpg",
+     "lec": "General chemistry tutorial 2",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Longest.",
+    "Absorption.",
+    "No."
+   ]
+  },
+  {
+   "q": "The Lyman series limits are about:",
+   "options": [
+    "91 and 122 nm",
+    "365 and 656 nm",
+    "820 and 1875 nm",
+    "10 and 20 nm"
+   ],
+   "why": "UV.",
+   "tags": [
+    "spectrum"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-2/14.jpg",
+     "lec": "General chemistry tutorial 2",
+     "n": 14
+    },
+    {
+     "src": "files/slides/chem1-gen-tutorial-2/16.jpg",
+     "lec": "General chemistry tutorial 2",
+     "n": 16
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Balmer.",
+    "Paschen.",
+    "No."
+   ]
+  },
+  {
+   "q": "The lines of the hydrogen spectrum come from:",
+   "options": [
+    "Emission of radiation when electrons fall to lower levels",
+    "Nuclear decay",
+    "Electron capture",
+    "Proton jumps"
+   ],
+   "why": "Same energy as absorbed.",
+   "tags": [
+    "spectrum"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-2/03.jpg",
+     "lec": "General chemistry tutorial 2",
+     "n": 3
+    },
+    {
+     "src": "files/slides/chem1-gen-tutorial-2/11.jpg",
+     "lec": "General chemistry tutorial 2",
+     "n": 11
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Energy to excite hydrogen from n = 1 to n = 2:",
+   "options": [
+    "10.2 eV",
+    "13.6 eV",
+    "3.4 eV",
+    "1.5 eV"
+   ],
+   "why": "13.6 × 3/4.",
+   "tags": [
+    "energy"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-2/19.jpg",
+     "lec": "General chemistry tutorial 2",
+     "n": 19
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Ionisation from n = 1.",
+    "From n = 2 to ionisation.",
+    "No."
+   ]
+  },
+  {
+   "q": "Energy to ionise hydrogen from its first excited state:",
+   "options": [
+    "3.4 eV",
+    "10.2 eV",
+    "13.6 eV",
+    "0.85 eV"
+   ],
+   "why": "13.6/4.",
+   "tags": [
+    "energy"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-2/19.jpg",
+     "lec": "General chemistry tutorial 2",
+     "n": 19
+    },
+    {
+     "src": "files/slides/chem1-gen-tutorial-2/20.jpg",
+     "lec": "General chemistry tutorial 2",
+     "n": 20
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "1→2.",
+    "From ground.",
+    "From n = 4."
+   ]
+  },
+  {
+   "q": "Ionisation energy of He⁺ from its ground state:",
+   "options": [
+    "54.4 eV",
+    "13.6 eV",
+    "27.2 eV",
+    "122.4 eV"
+   ],
+   "why": "13.6 × Z², Z = 2.",
+   "tags": [
+    "hydrogenoids"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-2/22.jpg",
+     "lec": "General chemistry tutorial 2",
+     "n": 22
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Hydrogen.",
+    "Z only.",
+    "Li²⁺."
+   ]
+  },
+  {
+   "q": "Natural chlorine is 75% ³⁵Cl and 25% ³⁷Cl. Its molar mass:",
+   "options": [
+    "35.5 g/mol",
+    "36.0 g/mol",
+    "35.0 g/mol",
+    "37.0 g/mol"
+   ],
+   "why": "0.75 × 35 + 0.25 × 37.",
+   "tags": [
+    "chlorine"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-2/10.jpg",
+     "lec": "General chemistry tutorial 2",
+     "n": 10
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Simple average.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The ground-state configuration of chromium is:",
+   "options": [
+    "[Ar] 4s¹ 3d⁵",
+    "[Ar] 4s² 3d⁴",
+    "[Ar] 3d⁶",
+    "[Ar] 4s² 4p⁴"
+   ],
+   "why": "Half-filled d is more stable.",
+   "tags": [
+    "configuration"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-2/24.jpg",
+     "lec": "General chemistry tutorial 2",
+     "n": 24
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Exception.",
+    "No.",
+    "Selenium-like."
+   ]
+  },
+  {
+   "q": "Scandium's most stable ion is:",
+   "options": [
+    "Sc³⁺",
+    "Sc²⁺",
+    "Sc⁺",
+    "Sc³⁻"
+   ],
+   "why": "It loses its 3 valence electrons 4s² 3d¹.",
+   "tags": [
+    "scandium"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-2/25.jpg",
+     "lec": "General chemistry tutorial 2",
+     "n": 25
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The element in the same period as scandium and column 17 is:",
+   "options": [
+    "Bromine",
+    "Chlorine",
+    "Fluorine",
+    "Iodine"
+   ],
+   "why": "Period 4 halogen.",
+   "tags": [
+    "periodic"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-2/26.jpg",
+     "lec": "General chemistry tutorial 2",
+     "n": 26
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Period 3.",
+    "Period 2.",
+    "Period 5."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Photon energy?",
+   "back": "ΔE = hν = hc/λ."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Rydberg formula?",
+   "back": "1/λ = RH (1/n² − 1/p²)."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Series?",
+   "back": "Lyman n = 1, Balmer n = 2, Paschen n = 3."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "H energy levels?",
+   "back": "En = −13.6/n² eV."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Hydrogen-like ionisation?",
+   "back": "13.6 Z² eV: He⁺ 54.4."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Cr configuration?",
+   "back": "[Ar] 4s¹ 3d⁵."
+  }
+ ],
+ "deeper": [
+  {
+   "title": "Two details in the solution slides",
+   "html": "<p>The solution table names the n = 4 series Pfund, but the tutorial sheet calls it Brackett. <em>Beyond the course</em>: in most textbooks n = 4 is the <strong>Brackett</strong> series and n = 5 is Pfund. The solutions also write nickel as 4s¹ 3d⁹, while most textbooks give <strong>[Ar] 4s² 3d⁸</strong>. The questions here avoid both points. Ask your professor which form they expect.</p>"
+  }
+ ],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 11,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["chem1-gen-tutorial-3"] = {
+ "id": "chem1-gen-tutorial-3",
+ "subject": "chem1",
+ "group": "Tutorials",
+ "title": "General chemistry tutorial 3: configurations, quantum numbers and hybridisation",
+ "sourceFile": "General Chemistry Tutorial 3 and its solutions (Chemistry, Prof. T. Ouchbani, 2025-26)",
+ "sourceUrl": "https://drive.google.com/file/d/1GpidXtEVq4H8wJ7P2Z0T8tNXQz_u6wus/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the tutorial sheet and the professor's solutions.</strong> If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Filling rules",
+   "html": "<ul><li>Subshell capacity: <strong>s 2</strong> (1 orbital), <strong>p 6</strong> (3 orbitals), <strong>d 10</strong> (5 orbitals), <strong>f 14</strong>.</li><li>Maximum electrons in level n: <strong>2n²</strong> (n = 3: 18).</li><li><strong>Hund's rule</strong>: electrons occupy orbitals of equal energy singly, with parallel spins, before pairing.</li><li><strong>Pauli</strong>: no two electrons share the same four quantum numbers.</li><li><strong>Aufbau (Klechkowski)</strong>: fill by increasing n + l: 1s 2s 2p 3s 3p 4s 3d 4p 5s 4d 5p 6s 4f 5d 6p 7s.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Configurations",
+   "html": "<ul><li>Cl (17): 1s² 2s² 2p⁶ 3s² 3p⁵. Br (35): [Ar] 4s² 3d¹⁰ 4p⁵. Ta (73): [Xe] 6s² 4f¹⁴ 5d³.</li><li>F⁻: 10 electrons, 1s² 2s² 2p⁶. Si⁺: ...3s² 3p¹. Si²⁺: ...3s². Si³⁺: ...3s¹.</li><li><strong>Molybdenum (42)</strong>: [Kr] <strong>5s¹ 4d⁵</strong>: one 5s electron moves to make a half-filled 4d. Period 5, group 6, a metal.</li><li><strong>Selenium (34)</strong>: period 4, column 16, <strong>p block</strong>. [Ar] 4s² 3d¹⁰ 4p⁴. <strong>6 valence electrons</strong>, <strong>2 unpaired</strong> 4p electrons (n = 4, l = 1).</li><li>Quantum numbers: n (energy level), l from 0 to n − 1 (subshell shape), m<sub>l</sub> from −l to +l (orbital orientation), m<sub>s</sub> ±½ (spin).</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Hybridisation of carbon",
+   "html": "<ul><li>Count n (σ bonds) + m (lone pairs) on the atom: 4 = <strong>sp³</strong> (tetrahedral), 3 = <strong>sp²</strong> (trigonal planar), 2 = <strong>sp</strong> (linear).</li><li><strong>Methane</strong> CH₄: sp³. <strong>Benzene</strong> C₆H₆: sp². <strong>Acetylene</strong> C₂H₂: sp.</li><li><strong>Ethanoic acid</strong> CH₃COOH: the CH₃ carbon is sp³, the carboxyl carbon sp².</li></ul>"
+  }
+ ],
+ "exam": [
+  "s 2, p 6, d 10, f 14. Level n: 2n².",
+  "Hund: single, parallel first.",
+  "Order by n + l.",
+  "Mo [Kr] 5s¹ 4d⁵. Se p block, 2 unpaired.",
+  "4 → sp³, 3 → sp², 2 → sp."
+ ],
+ "mcqs": [
+  {
+   "q": "A d subshell holds at most:",
+   "options": [
+    "10 electrons",
+    "6 electrons",
+    "2 electrons",
+    "14 electrons"
+   ],
+   "why": "5 orbitals × 2.",
+   "tags": [
+    "capacity"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-3/03.jpg",
+     "lec": "General chemistry tutorial 3",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "p.",
+    "s.",
+    "f."
+   ]
+  },
+  {
+   "q": "The maximum number of electrons in level n = 3 is:",
+   "options": [
+    "18",
+    "8",
+    "9",
+    "32"
+   ],
+   "why": "2n².",
+   "tags": [
+    "capacity"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-3/03.jpg",
+     "lec": "General chemistry tutorial 3",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "n².",
+    "n = 4."
+   ]
+  },
+  {
+   "q": "Hund's rule says that in equal-energy orbitals electrons:",
+   "options": [
+    "Occupy orbitals singly with parallel spins before pairing",
+    "Pair up first",
+    "Fill the highest orbital first",
+    "Have identical quantum numbers"
+   ],
+   "why": "Maximum multiplicity.",
+   "tags": [
+    "Hund"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-3/02.jpg",
+     "lec": "General chemistry tutorial 3",
+     "n": 2
+    },
+    {
+     "src": "files/slides/chem1-gen-tutorial-3/03.jpg",
+     "lec": "General chemistry tutorial 3",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Aufbau reversed.",
+    "Pauli forbids it."
+   ]
+  },
+  {
+   "q": "The configuration of F⁻ is:",
+   "options": [
+    "1s² 2s² 2p⁶",
+    "1s² 2s² 2p⁵",
+    "1s² 2s² 2p⁴",
+    "1s² 2s² 2p⁶ 3s¹"
+   ],
+   "why": "10 electrons.",
+   "tags": [
+    "ions"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-3/05.jpg",
+     "lec": "General chemistry tutorial 3",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Neutral F.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The configuration of Si²⁺ ends in:",
+   "options": [
+    "3s²",
+    "3p²",
+    "3s² 3p¹",
+    "3s¹"
+   ],
+   "why": "12 electrons.",
+   "tags": [
+    "ions"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-3/05.jpg",
+     "lec": "General chemistry tutorial 3",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Neutral Si.",
+    "Si⁺.",
+    "Si³⁺."
+   ]
+  },
+  {
+   "q": "Molybdenum (Z 42) has the configuration:",
+   "options": [
+    "[Kr] 5s¹ 4d⁵",
+    "[Kr] 5s² 4d⁴",
+    "[Kr] 4d⁶",
+    "[Ar] 4s² 3d⁴"
+   ],
+   "why": "Half-filled 4d is more stable.",
+   "tags": [
+    "molybdenum"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-3/06.jpg",
+     "lec": "General chemistry tutorial 3",
+     "n": 6
+    },
+    {
+     "src": "files/slides/chem1-gen-tutorial-3/08.jpg",
+     "lec": "General chemistry tutorial 3",
+     "n": 8
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Expected by order only.",
+    "No.",
+    "Chromium-like but wrong period."
+   ]
+  },
+  {
+   "q": "Selenium (period 4, column 16) belongs to the:",
+   "options": [
+    "p block",
+    "s block",
+    "d block",
+    "f block"
+   ],
+   "why": "Columns 13 to 18.",
+   "tags": [
+    "selenium"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-3/11.jpg",
+     "lec": "General chemistry tutorial 3",
+     "n": 11
+    },
+    {
+     "src": "files/slides/chem1-gen-tutorial-3/12.jpg",
+     "lec": "General chemistry tutorial 3",
+     "n": 12
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Columns 1 and 2.",
+    "Transition metals.",
+    "Lanthanides."
+   ]
+  },
+  {
+   "q": "How many unpaired electrons does selenium have?",
+   "options": [
+    "2",
+    "0",
+    "4",
+    "6"
+   ],
+   "why": "4p⁴: one pair, two singles.",
+   "tags": [
+    "selenium"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-3/14.jpg",
+     "lec": "General chemistry tutorial 3",
+     "n": 14
+    },
+    {
+     "src": "files/slides/chem1-gen-tutorial-3/15.jpg",
+     "lec": "General chemistry tutorial 3",
+     "n": 15
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "Valence electrons."
+   ]
+  },
+  {
+   "q": "The quantum number l can take values:",
+   "options": [
+    "From 0 to n − 1",
+    "From −n to +n",
+    "Only ±½",
+    "From 1 to n"
+   ],
+   "why": "It gives the subshell shape.",
+   "tags": [
+    "quantum"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-3/10.jpg",
+     "lec": "General chemistry tutorial 3",
+     "n": 10
+    },
+    {
+     "src": "files/slides/chem1-gen-tutorial-3/15.jpg",
+     "lec": "General chemistry tutorial 3",
+     "n": 15
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Spin.",
+    "No."
+   ]
+  },
+  {
+   "q": "The carbons of benzene are:",
+   "options": [
+    "sp²",
+    "sp³",
+    "sp",
+    "dsp²"
+   ],
+   "why": "Trigonal planar.",
+   "tags": [
+    "hybridisation"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-3/17.jpg",
+     "lec": "General chemistry tutorial 3",
+     "n": 17
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Methane.",
+    "Acetylene.",
+    "No."
+   ]
+  },
+  {
+   "q": "In ethanoic acid CH₃COOH, the carboxyl carbon is:",
+   "options": [
+    "sp²",
+    "sp³",
+    "sp",
+    "Not hybridised"
+   ],
+   "why": "Three σ bonds, no lone pair.",
+   "tags": [
+    "hybridisation"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-3/17.jpg",
+     "lec": "General chemistry tutorial 3",
+     "n": 17
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Methyl carbon.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Acetylene carbons are:",
+   "options": [
+    "sp, linear",
+    "sp², planar",
+    "sp³, tetrahedral",
+    "sp³d"
+   ],
+   "why": "Two σ bonds each.",
+   "tags": [
+    "hybridisation"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/chem1-gen-tutorial-3/17.jpg",
+     "lec": "General chemistry tutorial 3",
+     "n": 17
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Subshell capacities?",
+   "back": "s 2, p 6, d 10, f 14."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Level capacity?",
+   "back": "2n²."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Hund's rule?",
+   "back": "Single, parallel spins before pairing."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Mo configuration?",
+   "back": "[Kr] 5s¹ 4d⁵."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Se block and unpaired e⁻?",
+   "back": "p block, 2 unpaired."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Hybridisation count?",
+   "back": "σ bonds + lone pairs: 4 sp³, 3 sp², 2 sp."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 12,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};

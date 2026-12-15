@@ -11776,3 +11776,743 @@ SINA.lectures["biophys1-hearing"] = {
   "styleNote": "June 2023 exam style: a short stem ending in ' :', five statements, choose all, often three right. Only one item of that exam touched sound, on ultrasound, which these slides do not teach. Wrong lines here swap base and apex, inner and outer hair cells, conductive and sensorineural causes, intensity and loudness, or treat a dB step as additive; short calculations use λ = c / f and dB = 20 log₁₀ (P / 20 µPa)."
  }
 };
+SINA.lectures["biophys1-ir-applications"] = {
+ "id": "biophys1-ir-applications",
+ "subject": "biophys1",
+ "group": "Ionising radiation",
+ "title": "Medical applications of ionising radiation",
+ "sourceFile": "Ionizing radiations applications in medical sector (Biophysics, Pr. Hasnae Guerrouj, 2025-26)",
+ "sourceUrl": "https://drive.google.com/file/d/1_IVGczsC6SnQoJnnFcBzcSeu5Ff1a9EN/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Uses at a glance",
+   "html": "<ul><li><strong>Diagnosis</strong>: <strong>X-rays in radiology</strong>, imaging by attenuation (radiography, CT). <strong>Gamma rays in nuclear medicine</strong>, imaging by emission: <strong>scintigraphy</strong> (single photon, gamma camera: thyroid, bone, kidney, heart, lung, brain, parathyroid) and <strong>PET</strong> (two photons).</li><li><strong>Therapy</strong>: external radiotherapy (source outside), <strong>brachytherapy</strong> (source inside), <strong>targeted radionuclide therapy</strong> (β⁻ or α emitters), interventional radiology (X-ray guided).</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Radiology and X-rays",
+   "html": "<ul><li><strong>1895</strong>: Wilhelm <strong>Röntgen</strong> discovers X-rays (his wife's hand). July 1896: first X-ray treatment. <strong>1972</strong>: <strong>Hounsfield</strong> introduces CT. 1980s helical CT, late 1990s multi-detector CT with 3D volumes.</li><li><strong>X-ray tube</strong> (Coolidge tube): high vacuum glass tube. <strong>Cathode</strong>: heated <strong>tungsten filament</strong> emits electrons. High voltage accelerates them. <strong>Anode</strong> target emits X-rays. Diagnostic voltages about 40 to 150 kV.</li><li>Operator-set parameters: <strong>voltage (kV)</strong> and <strong>charge</strong> (number of electrons). The anode Z is fixed by the maker.</li><li>Attenuation depends on tissue <strong>density, nature (atomic number), thickness</strong> and beam energy.</li><li><strong>Bone</strong> (P 15, Ca 20): high attenuation, <strong>white, opacity</strong>. <strong>Air</strong> (lungs, sinuses, gut): low attenuation, <strong>black, radiolucency</strong>. Fat dark grey, soft tissue and water light grey, metal brilliant white.</li><li><strong>Contrast agents</strong>: <strong>iodine</strong> for vessels, <strong>barium sulfate</strong> for the digestive tract.</li><li>Detection: <strong>film</strong> (Ag⁺ reduced to black metallic silver) or <strong>digital detectors</strong> (better signal to noise, reconstruction, archiving, remote access).</li><li><strong>CT</strong>: multi-slice scanner, 3D, fine sections. <strong>Hounsfield units</strong>: bone +1000, water 0, air −1000. Good spatial resolution and fast, but irradiating.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Nuclear medicine",
+   "html": "<ul><li>A <strong>radiopharmaceutical</strong> is given, usually IV (iodine-131 orally, gases by inhalation). It emits <strong>gamma rays</strong> detected by a <strong>gamma camera</strong>: the image is a <strong>scintigraphy</strong>, showing where the tracer goes.</li><li>A radiopharmaceutical = <strong>tracer (vector)</strong>, a molecule with a physiological function that carries it to the organ, + <strong>marker</strong>, the gamma-emitting radionuclide. Some markers work alone (iodine-131 or 123, thallium-201). Examples: <strong>MAG3-Tc99m</strong> for kidney, <strong>MDP-Tc99m</strong> for bone. Prepared in a shielded, ventilated hot lab under aseptic and radiation protection rules.</li><li><strong>SPECT</strong>: gamma camera with two heads making tomography. <strong>SPECT-CT</strong> fuses functional and anatomical images.</li><li><strong>PET</strong>: β⁺ annihilation gives <strong>two 511 keV photons at 180°</strong>, detected in coincidence by a ring of detectors. β⁺ emitters: <strong>FDG-F18</strong>, O-15 (2 min), N-13 (10 min), C-11 (20 min).</li><li><strong>FDG</strong>: deoxyglucose labelled with <strong>fluorine-18 (half-life 110 min)</strong>, made in a cyclotron. Taken up by sugar-hungry cancer cells. PET-CT for cancer staging, recurrence and treatment response (lymphoma, lung, digestive, breast, ovary).</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Targeted radionuclide therapy",
+   "html": "<ul><li>Uses high-energy <strong>β⁻ and α emitters</strong> (MeV) with <strong>short range in tissue</strong>. About 5 to 10% of indications.</li><li><strong>Radiosynoviorthesis</strong>: yttrium-90, rhenium-186 or erbium-169 colloids injected into a joint destroy the synovium.</li><li>Hepatocellular carcinoma: <strong>¹³¹I-lipiodol</strong> embolisation.</li><li><strong>Iodine-131</strong>: hyperthyroidism and thyroid cancer, using the thyroid's iodine uptake.</li><li>Bone metastases: <strong>radium-223</strong>, strontium-89, samarium-153.</li><li><strong>Radioimmunotherapy</strong>: yttrium-90 anti-CD20 antibody (Zevalin) for relapsed follicular non-Hodgkin lymphoma.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "Radiotherapy",
+   "html": "<ul><li>Delivers a precise dose to the tumour and its extensions (<strong>target volume</strong>), killing cancer cells through <strong>DNA damage</strong> while sparing healthy tissue.</li><li>Radiations: X and gamma photons, electrons, neutrons, protons, alpha particles, 10 keV to 200 MeV. Sources: conventional units, <strong>linear accelerators</strong>, telegammatherapy, brachytherapy sources.</li><li><strong>External</strong> radiotherapy is the most used. <strong>Brachytherapy</strong>: sources placed in or near the tumour (uterus, prostate) for a limited time.</li><li>Choice depends on tumour type, site, size, stage, general condition and symptoms.</li><li><strong>Curative</strong> (eradicate the tumour), <strong>palliative</strong> (slow progression), <strong>symptomatic</strong> (relieve pain, for example bone metastases).</li></ul>"
+  }
+ ],
+ "exam": [
+  "Radiology: attenuation. Nuclear medicine: emission.",
+  "Röntgen 1895, Hounsfield CT 1972.",
+  "Tube: tungsten cathode, high voltage, anode.",
+  "Bone white, air black. Iodine vessels, barium gut.",
+  "HU: bone +1000, water 0, air −1000.",
+  "Radiopharmaceutical = tracer + marker. Tc99m-MDP bone.",
+  "PET: two 511 keV photons at 180°. FDG F-18, 110 min.",
+  "I-131 thyroid, Ra-223 bone metastases.",
+  "Radiotherapy: curative, palliative, symptomatic."
+ ],
+ "mcqs": [
+  {
+   "q": "Radiology images are formed by:",
+   "options": [
+    "Attenuation of X-rays passing through the body",
+    "Gamma emission from the patient",
+    "β⁺ annihilation",
+    "Magnetic resonance"
+   ],
+   "why": "Nuclear medicine uses emission.",
+   "tags": [
+    "overview"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/03.jpg",
+     "lec": "IR applications",
+     "n": 3
+    },
+    {
+     "src": "files/slides/biophys1-ir-applications/04.jpg",
+     "lec": "IR applications",
+     "n": 4
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Nuclear medicine.",
+    "PET.",
+    "Not ionising."
+   ]
+  },
+  {
+   "q": "In brachytherapy, the radioactive source is:",
+   "options": [
+    "Placed inside the body",
+    "Outside the patient",
+    "Injected as FDG",
+    "An X-ray tube"
+   ],
+   "why": "In or near the tumour.",
+   "tags": [
+    "overview"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/05.jpg",
+     "lec": "IR applications",
+     "n": 5
+    },
+    {
+     "src": "files/slides/biophys1-ir-applications/58.jpg",
+     "lec": "IR applications",
+     "n": 58
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "External radiotherapy.",
+    "Diagnosis.",
+    "Radiology."
+   ]
+  },
+  {
+   "q": "X-rays were discovered in 1895 by:",
+   "options": [
+    "Wilhelm Röntgen",
+    "Hounsfield",
+    "Marie Curie",
+    "Becquerel"
+   ],
+   "why": "He imaged his wife's hand.",
+   "tags": [
+    "history"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/07.jpg",
+     "lec": "IR applications",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "CT in 1972.",
+    "Radioactivity work.",
+    "Radioactivity."
+   ]
+  },
+  {
+   "q": "In the X-ray tube, electrons are produced by:",
+   "options": [
+    "A heated tungsten filament at the cathode",
+    "The anode target",
+    "The vacuum",
+    "The detector"
+   ],
+   "why": "Accelerated by high voltage to the anode.",
+   "tags": [
+    "tube"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/10.jpg",
+     "lec": "IR applications",
+     "n": 10
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Emits X-rays.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The operator-dependent parameters of an X-ray exposure are:",
+   "options": [
+    "Voltage in kV and charge",
+    "Anode atomic number",
+    "Tube glass type",
+    "Room temperature"
+   ],
+   "why": "Z is fixed by the maker.",
+   "tags": [
+    "tube"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/11.jpg",
+     "lec": "IR applications",
+     "n": 11
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Fixed.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Bone appears white on a radiograph because:",
+   "options": [
+    "It has a high density and atomic number and absorbs more X-rays",
+    "It absorbs fewer X-rays",
+    "It contains air",
+    "It emits gamma rays"
+   ],
+   "why": "Opacity.",
+   "tags": [
+    "attenuation"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/13.jpg",
+     "lec": "IR applications",
+     "n": 13
+    },
+    {
+     "src": "files/slides/biophys1-ir-applications/14.jpg",
+     "lec": "IR applications",
+     "n": 14
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Radiolucency.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "For radiography of the digestive tract the contrast agent is:",
+   "options": [
+    "Barium sulfate",
+    "Iodine",
+    "FDG",
+    "Technetium"
+   ],
+   "why": "Iodine for vessels.",
+   "tags": [
+    "contrast"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/17.jpg",
+     "lec": "IR applications",
+     "n": 17
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Vessels.",
+    "PET.",
+    "Scintigraphy."
+   ]
+  },
+  {
+   "q": "On the Hounsfield scale, water is:",
+   "options": [
+    "0 HU",
+    "+1000 HU",
+    "−1000 HU",
+    "+100 HU"
+   ],
+   "why": "Bone +1000, air −1000.",
+   "tags": [
+    "CT"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/23.jpg",
+     "lec": "IR applications",
+     "n": 23
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Bone.",
+    "Air.",
+    "No."
+   ]
+  },
+  {
+   "q": "On a radiographic film, the black areas are due to:",
+   "options": [
+    "Metallic silver from reduced Ag⁺",
+    "Bromine",
+    "Unexposed film",
+    "Barium"
+   ],
+   "why": "Ag⁺ + e⁻ → Ag.",
+   "tags": [
+    "film"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/18.jpg",
+     "lec": "IR applications",
+     "n": 18
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Stays clear.",
+    "No."
+   ]
+  },
+  {
+   "q": "A radiopharmaceutical is made of:",
+   "options": [
+    "A tracer carrying a radioactive marker",
+    "Only a stable molecule",
+    "An X-ray tube",
+    "A contrast agent"
+   ],
+   "why": "The tracer targets the organ.",
+   "tags": [
+    "NM"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/34.jpg",
+     "lec": "IR applications",
+     "n": 34
+    },
+    {
+     "src": "files/slides/biophys1-ir-applications/38.jpg",
+     "lec": "IR applications",
+     "n": 38
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "Radiology."
+   ]
+  },
+  {
+   "q": "Bone scintigraphy uses:",
+   "options": [
+    "MDP-Tc99m",
+    "MAG3-Tc99m",
+    "FDG-F18",
+    "Barium"
+   ],
+   "why": "MAG3 for kidney.",
+   "tags": [
+    "NM"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/34.jpg",
+     "lec": "IR applications",
+     "n": 34
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Kidney.",
+    "PET.",
+    "Radiology."
+   ]
+  },
+  {
+   "q": "PET detects:",
+   "options": [
+    "Two 511 keV photons emitted at 180° from β⁺ annihilation",
+    "A single gamma photon",
+    "X-rays transmitted through the body",
+    "α particles"
+   ],
+   "why": "Coincidence detection.",
+   "tags": [
+    "PET"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/43.jpg",
+     "lec": "IR applications",
+     "n": 43
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Scintigraphy.",
+    "Radiology.",
+    "No."
+   ]
+  },
+  {
+   "q": "The half-life of fluorine-18 is about:",
+   "options": [
+    "110 minutes",
+    "8 days",
+    "2 minutes",
+    "6 hours"
+   ],
+   "why": "Made in a cyclotron.",
+   "tags": [
+    "FDG"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/45.jpg",
+     "lec": "IR applications",
+     "n": 45
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Iodine-131.",
+    "Oxygen-15.",
+    "Not on the slide."
+   ]
+  },
+  {
+   "q": "FDG accumulates in tumours because:",
+   "options": [
+    "Cancer cells take up large amounts of glucose",
+    "It binds calcium",
+    "It is a contrast agent",
+    "It emits X-rays"
+   ],
+   "why": "Glucose analogue.",
+   "tags": [
+    "FDG"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/45.jpg",
+     "lec": "IR applications",
+     "n": 45
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "SPECT-CT is useful because it:",
+   "options": [
+    "Fuses functional and anatomical images",
+    "Avoids all radiation",
+    "Uses positrons",
+    "Replaces the gamma camera"
+   ],
+   "why": "Better diagnostic accuracy.",
+   "tags": [
+    "SPECT-CT"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/40.jpg",
+     "lec": "IR applications",
+     "n": 40
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Both irradiate.",
+    "PET.",
+    "It uses one."
+   ]
+  },
+  {
+   "q": "Targeted radionuclide therapy uses β⁻ and α emitters because they:",
+   "options": [
+    "Have a very short range in tissue",
+    "Penetrate deeply",
+    "Are photons",
+    "Are not ionising"
+   ],
+   "why": "Dose stays local.",
+   "tags": [
+    "TRT"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/50.jpg",
+     "lec": "IR applications",
+     "n": 50
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Iodine-131 therapy is used for:",
+   "options": [
+    "Hyperthyroidism and thyroid cancer",
+    "Bone fractures",
+    "Lung infection",
+    "Anaemia"
+   ],
+   "why": "Uses the thyroid's iodine uptake.",
+   "tags": [
+    "TRT"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/52.jpg",
+     "lec": "IR applications",
+     "n": 52
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which treats bone metastases?",
+   "options": [
+    "Radium-223",
+    "Iodine-131 lipiodol",
+    "Yttrium-90 Zevalin",
+    "Technetium-99m"
+   ],
+   "why": "Also strontium-89 and samarium-153.",
+   "tags": [
+    "TRT"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/52.jpg",
+     "lec": "IR applications",
+     "n": 52
+    },
+    {
+     "src": "files/slides/biophys1-ir-applications/53.jpg",
+     "lec": "IR applications",
+     "n": 53
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Liver.",
+    "Lymphoma.",
+    "Diagnostic."
+   ]
+  },
+  {
+   "q": "Radiotherapy kills cancer cells mainly through:",
+   "options": [
+    "DNA damage in their nuclei",
+    "Heating the tumour",
+    "Blocking blood flow",
+    "Hormone effects"
+   ],
+   "why": "Inhibits division.",
+   "tags": [
+    "radiotherapy"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/56.jpg",
+     "lec": "IR applications",
+     "n": 56
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Radiotherapy for pain from bone metastases is:",
+   "options": [
+    "Symptomatic",
+    "Curative",
+    "Diagnostic",
+    "Brachytherapy only"
+   ],
+   "why": "Palliative slows progression, curative eradicates.",
+   "tags": [
+    "radiotherapy"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/60.jpg",
+     "lec": "IR applications",
+     "n": 60
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Radiology vs NM?",
+   "back": "Attenuation of X-rays vs emission of gamma rays."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "X-ray tube?",
+   "back": "Tungsten cathode, high voltage, anode target."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Contrast agents?",
+   "back": "Iodine vessels, barium gut."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Hounsfield units?",
+   "back": "Bone +1000, water 0, air −1000."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Radiopharmaceutical?",
+   "back": "Tracer + marker. MDP-Tc99m bone, MAG3 kidney."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "PET?",
+   "back": "Two 511 keV photons at 180°."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "FDG?",
+   "back": "F-18, 110 min, glucose uptake."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "TRT examples?",
+   "back": "I-131 thyroid, Ra-223 bone, Y-90 Zevalin lymphoma."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Radiotherapy aims?",
+   "back": "Curative, palliative, symptomatic."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 20,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};

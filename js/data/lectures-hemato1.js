@@ -10601,3 +10601,559 @@ SINA.lectures["hemato1-lymphadenopathy"] = {
  ],
  "verified": "26 Sep 2026"
 };
+SINA.lectures["hemato1-fibrinolysis"] = {
+ "id": "hemato1-fibrinolysis",
+ "subject": "hemato1",
+ "group": "Haemostasis",
+ "title": "Fibrinolysis",
+ "sourceFile": "Fibrinolysis: The Body's Clot-Dissolving System (Hematology, Prof. N. Khoubila, 2025-26)",
+ "sourceUrl": "https://drive.google.com/file/d/12FR-GopHGtJRcjB-QIRTuq6-jSxkMAYY/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Where it fits",
+   "html": "<ul><li>Haemostasis in four stages: <strong>vascular constriction</strong>, <strong>platelet plug</strong>, <strong>clot formation</strong> (coagulation, fibrin mesh), <strong>fibrinolysis</strong>.</li><li><strong>Fibrinolysis</strong> is the final stage: the fibrin clot is gradually dissolved as the vessel heals, restoring flow. It starts when the clot forms but progresses slowly, and protects against permanent vessel occlusion.</li><li>Key enzyme: <strong>plasmin</strong>.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "The fibrinolytic system",
+   "html": "<ul><li><strong>Plasminogen</strong>: single-chain glycoprotein of about 90,000 Da, made in the <strong>liver</strong>, circulating as an inactive zymogen. <strong>Plasminogen activators</strong> (tPA, uPA, streptokinase) turn it into <strong>plasmin</strong>.</li><li>Plasmin is a <strong>non-specific protease</strong>: it degrades <strong>fibrin and fibrinogen</strong>, destroys <strong>factors V and VIII</strong>, and produces FDPs that block thrombin.</li><li><strong>Proteins C and S</strong> enhance fibrinolysis by neutralising its inhibitors.</li><li>Four activation pathways: <strong>intrinsic</strong> (contact activation, factor XII), <strong>extrinsic</strong> (the most important: <strong>tPA released by injured vessels</strong>, acting within the clot), <strong>exogenous</strong> (thrombolytic drugs: streptokinase, urokinase, alteplase, for thrombosis, pulmonary embolism, stroke), and <strong>secretory ducts</strong> (<strong>uPA</strong> in urine, milk, tears, saliva).</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Degradation products",
+   "html": "<ul><li>Plasmin cuts fibrin(ogen): <strong>fragment X → fragment Y → fragments D and E plus D-dimer</strong>.</li><li><strong>FDPs</strong> (fibrin(ogen) split products) <strong>block thrombin</strong>, preventing fibrinogen conversion: an <strong>anticoagulant effect</strong>. They are cleared by the reticuloendothelial system, liver, spleen and kidneys.</li><li><strong>D-dimer</strong> is a <strong>specific</strong> marker of fibrinolysis in vivo: fibrin was really formed and then lysed.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Inhibitors and lab tests",
+   "html": "<ul><li>Natural inhibitors act in order: <strong>α₂-antiplasmin</strong> (first and most important, neutralises free plasmin), then <strong>α₂-macroglobulin</strong> when the first is saturated, then <strong>α₁-antitrypsin</strong> as a last resort.</li><li>First-line tests: <strong>fibrinogen</strong> (normal 2 to 4 g/L), <strong>FDPs</strong> (normal under 10 µg/mL, high in active lysis), <strong>D-dimers</strong> (normal under 500 µg/L).</li><li>A <strong>normal D-dimer effectively rules out</strong> an active clot (DVT, PE, DIC): very high negative predictive value.</li><li>Second-line: plasminogen (deficiency: thrombosis risk), tPA, <strong>PAI-1</strong> (high: impaired fibrinolysis, thrombophilia), α₂-antiplasmin (deficiency: bleeding risk).</li></ul>"
+  }
+ ],
+ "exam": [
+  "Fibrinolysis: 4th stage of haemostasis.",
+  "Plasminogen (liver) → plasmin by tPA, uPA, streptokinase.",
+  "Plasmin degrades fibrin, fibrinogen, V and VIII.",
+  "tPA extrinsic pathway is the most important.",
+  "D-dimer: specific marker. Normal D-dimer rules out clot.",
+  "α₂-antiplasmin > α₂-macroglobulin > α₁-antitrypsin.",
+  "High PAI-1: thrombophilia."
+ ],
+ "mcqs": [
+  {
+   "q": "Fibrinolysis is which stage of haemostasis?",
+   "options": [
+    "The fourth and final",
+    "The first",
+    "The second",
+    "The third"
+   ],
+   "why": "After clot formation.",
+   "tags": [
+    "stages"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-fibrinolysis/03.jpg",
+     "lec": "Fibrinolysis",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Vascular constriction.",
+    "Platelet plug.",
+    "Coagulation."
+   ]
+  },
+  {
+   "q": "The key enzyme of fibrinolysis is:",
+   "options": [
+    "Plasmin",
+    "Thrombin",
+    "Factor XIII",
+    "Antithrombin"
+   ],
+   "why": "From plasminogen.",
+   "tags": [
+    "definition"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-fibrinolysis/04.jpg",
+     "lec": "Fibrinolysis",
+     "n": 4
+    },
+    {
+     "src": "files/slides/hemato1-fibrinolysis/05.jpg",
+     "lec": "Fibrinolysis",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Makes fibrin.",
+    "Stabilises fibrin.",
+    "Inhibitor."
+   ]
+  },
+  {
+   "q": "Plasminogen is synthesised in the:",
+   "options": [
+    "Liver",
+    "Bone marrow",
+    "Endothelium",
+    "Spleen"
+   ],
+   "why": "Circulates as an inactive zymogen.",
+   "tags": [
+    "plasminogen"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-fibrinolysis/05.jpg",
+     "lec": "Fibrinolysis",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "tPA source.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which does plasmin degrade?",
+   "options": [
+    "Fibrin",
+    "Fibrinogen",
+    "Factors V and VIII",
+    "Albumin only"
+   ],
+   "why": "It is non-specific.",
+   "tags": [
+    "plasmin"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-fibrinolysis/05.jpg",
+     "lec": "Fibrinolysis",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Not on the slide."
+   ]
+  },
+  {
+   "q": "The most physiologically important pathway of plasminogen activation is:",
+   "options": [
+    "Extrinsic, by tPA from injured vessels",
+    "Intrinsic, by factor XII",
+    "Exogenous, by drugs",
+    "Secretory, by uPA"
+   ],
+   "why": "tPA acts within the clot.",
+   "tags": [
+    "pathways"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-fibrinolysis/06.jpg",
+     "lec": "Fibrinolysis",
+     "n": 6
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Contact activation.",
+    "Therapeutic.",
+    "Glandular."
+   ]
+  },
+  {
+   "q": "Streptokinase and alteplase used in stroke belong to the:",
+   "options": [
+    "Exogenous pathway",
+    "Intrinsic pathway",
+    "Secretory pathway",
+    "Inhibitor system"
+   ],
+   "why": "Thrombolytic therapy.",
+   "tags": [
+    "pathways"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-fibrinolysis/06.jpg",
+     "lec": "Fibrinolysis",
+     "n": 6
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Urokinase-type plasminogen activator predominates in:",
+   "options": [
+    "Glandular secretions such as urine, milk and tears",
+    "The clot only",
+    "Platelets",
+    "The liver"
+   ],
+   "why": "Secretory duct pathway.",
+   "tags": [
+    "uPA"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-fibrinolysis/06.jpg",
+     "lec": "Fibrinolysis",
+     "n": 6
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "tPA.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Proteins C and S enhance fibrinolysis by:",
+   "options": [
+    "Neutralising fibrinolysis inhibitors",
+    "Activating thrombin",
+    "Making fibrin",
+    "Releasing PAI-1"
+   ],
+   "why": "On the slide.",
+   "tags": [
+    "protein C"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-fibrinolysis/05.jpg",
+     "lec": "Fibrinolysis",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "Would inhibit."
+   ]
+  },
+  {
+   "q": "The degradation sequence of fibrin(ogen) by plasmin ends in:",
+   "options": [
+    "Fragments D and E with D-dimer",
+    "Fibrinogen",
+    "Thrombin",
+    "Plasminogen"
+   ],
+   "why": "Through fragments X and Y.",
+   "tags": [
+    "FDP"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-fibrinolysis/07.jpg",
+     "lec": "Fibrinolysis",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "FDPs have an anticoagulant effect because they:",
+   "options": [
+    "Block thrombin",
+    "Activate factor X",
+    "Consume platelets",
+    "Increase fibrinogen"
+   ],
+   "why": "Fibrinogen is not converted to fibrin.",
+   "tags": [
+    "FDP"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-fibrinolysis/07.jpg",
+     "lec": "Fibrinolysis",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "D-dimer is specific of in vivo fibrinolysis because:",
+   "options": [
+    "It comes only from fibrin that was formed and then lysed",
+    "It comes from fibrinogen",
+    "It is made by the liver",
+    "It is a platelet product"
+   ],
+   "why": "Cross-linked fibrin.",
+   "tags": [
+    "D-dimer"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-fibrinolysis/07.jpg",
+     "lec": "Fibrinolysis",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Not specific.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The first and most important inhibitor of plasmin is:",
+   "options": [
+    "α₂-antiplasmin",
+    "α₂-macroglobulin",
+    "α₁-antitrypsin",
+    "PAI-1"
+   ],
+   "why": "Then α₂-macroglobulin, then α₁-antitrypsin.",
+   "tags": [
+    "inhibitors"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-fibrinolysis/08.jpg",
+     "lec": "Fibrinolysis",
+     "n": 8
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Second.",
+    "Third.",
+    "Inhibits activators."
+   ]
+  },
+  {
+   "q": "Normal fibrinogen is:",
+   "options": [
+    "2 to 4 g/L",
+    "10 to 20 g/L",
+    "0.2 to 0.4 g/L",
+    "500 µg/L"
+   ],
+   "why": "First-line test.",
+   "tags": [
+    "lab"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-fibrinolysis/09.jpg",
+     "lec": "Fibrinolysis",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "D-dimer cut-off."
+   ]
+  },
+  {
+   "q": "A patient with suspected DVT has a normal D-dimer. This:",
+   "options": [
+    "Effectively rules out an active clot",
+    "Confirms DVT",
+    "Means fibrinogen is low",
+    "Means PAI-1 is high"
+   ],
+   "why": "Very high negative predictive value.",
+   "tags": [
+    "D-dimer"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-fibrinolysis/09.jpg",
+     "lec": "Fibrinolysis",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "High PAI-1 leads to:",
+   "options": [
+    "Impaired fibrinolysis and thrombophilia",
+    "Bleeding",
+    "High D-dimer",
+    "Low fibrinogen"
+   ],
+   "why": "Second-line test.",
+   "tags": [
+    "PAI-1"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-fibrinolysis/09.jpg",
+     "lec": "Fibrinolysis",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Antiplasmin deficiency.",
+    "No.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Fibrinolysis role?",
+   "back": "Dissolves clot after healing: 4th stage."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Plasminogen?",
+   "back": "Liver, 90 kDa zymogen."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Plasmin targets?",
+   "back": "Fibrin, fibrinogen, V, VIII."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Main activator?",
+   "back": "tPA, extrinsic pathway."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "D-dimer?",
+   "back": "Specific marker of in vivo fibrinolysis."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Inhibitor order?",
+   "back": "α₂-antiplasmin, α₂-macroglobulin, α₁-antitrypsin."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Normal values?",
+   "back": "Fibrinogen 2-4 g/L, FDP < 10 µg/mL, D-dimer < 500 µg/L."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 15,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};

@@ -6785,3 +6785,677 @@ SINA.lectures["histo1-urinary"] = {
  ],
  "verified": "26 Sep 2026"
 };
+SINA.lectures["histo1-circulatory"] = {
+ "id": "histo1-circulatory",
+ "subject": "histo1",
+ "group": "Organ histology",
+ "title": "Histology of the circulatory and lymphatic system",
+ "sourceFile": "Histology of Circulatory System (Histology, Dr Zehra Jamil, 2025)",
+ "sourceUrl": "https://drive.google.com/file/d/1LFcb87lXmvHZKt56sKVSDRRrz4OR4m7m/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> Many slides are micrographs, so the summary describes what to look for. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Overview and wall layers",
+   "html": "<ul><li>The circulatory system has a <strong>blood vascular system</strong> (heart, arteries, arterioles, capillaries, venules, veins) and a <strong>lymphatic vascular system</strong> (blind-ended lymphatic capillaries draining into larger vessels and finally into the large veins of the neck).</li><li>Three tunics from the lumen out: <strong>intima</strong>, <strong>media</strong>, <strong>adventitia</strong>.</li><li><strong>Intima</strong>: thinnest. One layer of endothelium, a little subendothelial connective tissue, and the <strong>internal elastic lamina</strong>.</li><li><strong>Media</strong>: thickest. Smooth muscle, elastic fibres and connective tissue. Vasoconstriction and vasodilation, under autonomic nerves (nervi vasorum) and local factors.</li><li><strong>Adventitia</strong>: connective tissue, <strong>vasa vasorum</strong> and nervi vasorum. Intima and inner media are fed by diffusion from the lumen. Adventitia and outer media are fed by the vasa vasorum.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Arteries",
+   "html": "<ul><li>Walls thicker than veins, for pulsatile high pressure. As arteries get smaller, wall thickness falls but the <strong>wall-to-lumen ratio rises</strong>.</li><li><strong>Large elastic arteries</strong> (aorta, its large branches, pulmonary arteries): media rich in <strong>elastic fibres</strong>, stretching in systole and recoiling in diastole.</li><li><strong>Medium muscular arteries</strong> (coronary, renal): media rich in <strong>smooth muscle</strong>, control regional flow.</li><li><strong>Small arteries and arterioles</strong>: smooth muscle contraction makes large changes in lumen size, controlling <strong>systemic blood pressure</strong> and regional flow.</li><li><strong>Metarterioles</strong>: a discontinuous smooth muscle layer, branching into capillaries.</li><li><strong>Arteriovenous anastomoses</strong>: direct links from arterioles to venules bypassing capillaries, for blood pressure and temperature control.</li><li><strong>Portal systems</strong> in the liver and pituitary: venous blood from one bed feeds a second capillary bed.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Capillaries, venules and veins",
+   "html": "<ul><li><strong>Continuous</strong>: intact basal lamina, no fenestrae. Skeletal muscle.</li><li><strong>Fenestrated</strong>: fenestrae covered by a diaphragm, intact basal lamina. Kidney.</li><li><strong>Discontinuous sinusoidal</strong>: wide, gaps between endothelial cells, fenestrae without diaphragm, <strong>discontinuous basal lamina</strong>, macrophages outside. Liver, spleen, bone marrow.</li><li><strong>Postcapillary (pericyte) venules</strong>: endothelium with pericytes, site of inflammation and cell exchange. <strong>High endothelial venules</strong> have cuboidal endothelium that lets lymphocytes leave the blood.</li><li><strong>Veins</strong>: thinner walls, wider lumen, layers indistinct, very thin intima, elastic laminae absent or thin, <strong>adventitia thicker than media</strong>. Leg veins have thicker walls than arm veins.</li><li>On H&amp;E: artery round, thick wall, crinkled intima, clear layers and internal elastic lamina. Vein flattened, thin wall, smooth intima, weak media.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "The heart",
+   "html": "<ul><li>Three layers: <strong>endocardium</strong> (inner), <strong>myocardium</strong> (cardiac muscle, thicker in the ventricles than the atria) and <strong>epicardium</strong> or visceral pericardium (outer).</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "Lymphatic system and organs",
+   "html": "<ul><li>The lymphatic system monitors body surfaces and fluids and reacts to non-self antigens. It includes lymphocytes (B, T, NK), antigen-presenting cells (dendritic, Langerhans cells, macrophages), lymphatic tissue, organs and vessels.</li><li><strong>Lymphatic capillaries</strong>: start as blind sacs, one layer of overlapping endothelium, <strong>incomplete basal lamina</strong>, held open by <strong>anchoring filaments</strong>. <strong>None in the brain and bone marrow</strong>.</li><li>Lymph flows one way to the heart, helped by muscle contraction. Vessels are like veins but thinner with <strong>more valves</strong>. They end in the <strong>thoracic duct</strong> (left jugulo-subclavian junction) and the <strong>right lymphatic duct</strong> (right junction).</li><li><strong>Bone marrow</strong>: vascular sinuses, reticular cells, haemopoietic cords, adipocytes. Red and yellow marrow.</li><li><strong>Thymus</strong>: capsule, septa, cortex, medulla, <strong>Hassall's corpuscles</strong>.</li><li><strong>Lymph node</strong>: capsule, cortex with primary and secondary follicles, subcapsular sinus, <strong>paracortex with HEVs</strong>, medulla.</li><li><strong>Spleen</strong>: white pulp and red pulp.</li><li><strong>GALT</strong>, for example <strong>Peyer's patches</strong> in the terminal ileum: <strong>M cells</strong> sample luminal antigen and pass it to antigen-presenting cells.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Intima, media, adventitia.",
+  "Internal elastic lamina at intima edge.",
+  "Vasa vasorum feed adventitia and outer media.",
+  "Elastic: aorta. Muscular: coronary, renal.",
+  "Continuous muscle, fenestrated kidney, sinusoidal liver/spleen/marrow.",
+  "HEV: lymphocytes leave blood.",
+  "Veins: adventitia > media.",
+  "Lymphatics: blind sacs, incomplete basal lamina, none in brain and marrow.",
+  "Thymus: Hassall's corpuscles. M cells in Peyer's patches."
+ ],
+ "mcqs": [
+  {
+   "q": "The thickest layer of an artery wall is the:",
+   "options": [
+    "Tunica media",
+    "Tunica intima",
+    "Tunica adventitia",
+    "Internal elastic lamina"
+   ],
+   "why": "Smooth muscle, elastic fibres and connective tissue.",
+   "tags": [
+    "layers"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/histo1-circulatory/11.jpg",
+     "lec": "Circulatory histology",
+     "n": 11
+    },
+    {
+     "src": "files/slides/histo1-circulatory/12.jpg",
+     "lec": "Circulatory histology",
+     "n": 12
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Thinnest.",
+    "Thickest in veins.",
+    "A membrane."
+   ]
+  },
+  {
+   "q": "The internal elastic lamina separates:",
+   "options": [
+    "The intima from the media",
+    "The media from the adventitia",
+    "The endothelium from blood",
+    "The adventitia from fat"
+   ],
+   "why": "A dense elastic membrane.",
+   "tags": [
+    "layers"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/histo1-circulatory/11.jpg",
+     "lec": "Circulatory histology",
+     "n": 11
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "External elastic lamina.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The vasa vasorum supply:",
+   "options": [
+    "The adventitia and outer media",
+    "The intima only",
+    "The lumen",
+    "Capillaries only"
+   ],
+   "why": "The inner layers are fed by diffusion from the lumen.",
+   "tags": [
+    "vasa vasorum"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/histo1-circulatory/13.jpg",
+     "lec": "Circulatory histology",
+     "n": 13
+    },
+    {
+     "src": "files/slides/histo1-circulatory/14.jpg",
+     "lec": "Circulatory histology",
+     "n": 14
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Fed by diffusion.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which is a large elastic artery?",
+   "options": [
+    "The pulmonary artery",
+    "The renal artery",
+    "A coronary artery",
+    "An arteriole"
+   ],
+   "why": "Also the aorta and its large branches.",
+   "tags": [
+    "elastic"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/histo1-circulatory/16.jpg",
+     "lec": "Circulatory histology",
+     "n": 16
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Muscular.",
+    "Muscular.",
+    "Small."
+   ]
+  },
+  {
+   "q": "Medium muscular arteries mainly:",
+   "options": [
+    "Control regional blood flow through smooth muscle",
+    "Recoil to propel blood in diastole",
+    "Exchange gases",
+    "Store blood"
+   ],
+   "why": "Coronary and renal arteries.",
+   "tags": [
+    "muscular"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/histo1-circulatory/16.jpg",
+     "lec": "Circulatory histology",
+     "n": 16
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Elastic arteries.",
+    "Capillaries.",
+    "Veins."
+   ]
+  },
+  {
+   "q": "As arteries get smaller, the ratio of wall thickness to lumen diameter:",
+   "options": [
+    "Increases",
+    "Decreases",
+    "Stays the same",
+    "Becomes zero"
+   ],
+   "why": "Even though the wall itself gets thinner.",
+   "tags": [
+    "arterioles"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/histo1-circulatory/15.jpg",
+     "lec": "Circulatory histology",
+     "n": 15
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Arteriovenous anastomoses:",
+   "options": [
+    "Link arterioles to venules directly, bypassing capillaries",
+    "Link two capillary beds",
+    "Are lymphatic",
+    "Are found only in the brain"
+   ],
+   "why": "They help regulate pressure and temperature.",
+   "tags": [
+    "AV anastomosis"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/histo1-circulatory/17.jpg",
+     "lec": "Circulatory histology",
+     "n": 17
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Portal systems.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Portal systems are found in:",
+   "options": [
+    "The liver and pituitary",
+    "The lung and kidney cortex",
+    "The skin",
+    "Skeletal muscle"
+   ],
+   "why": "Venous blood feeds a second capillary bed.",
+   "tags": [
+    "portal"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/histo1-circulatory/17.jpg",
+     "lec": "Circulatory histology",
+     "n": 17
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Fenestrated capillaries with diaphragms and an intact basal lamina are typical of:",
+   "options": [
+    "The kidney",
+    "Skeletal muscle",
+    "Liver",
+    "Bone marrow"
+   ],
+   "why": "Muscle has continuous capillaries.",
+   "tags": [
+    "capillaries"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/histo1-circulatory/25.jpg",
+     "lec": "Circulatory histology",
+     "n": 25
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Continuous.",
+    "Sinusoidal.",
+    "Sinusoidal."
+   ]
+  },
+  {
+   "q": "Sinusoidal capillaries differ by having:",
+   "options": [
+    "A discontinuous basal lamina and fenestrae without diaphragm",
+    "Tight junctions and no pores",
+    "A thick muscle layer",
+    "Three tunics"
+   ],
+   "why": "Liver, spleen, bone marrow.",
+   "tags": [
+    "capillaries"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/histo1-circulatory/25.jpg",
+     "lec": "Circulatory histology",
+     "n": 25
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Continuous.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "High endothelial venules:",
+   "options": [
+    "Have cuboidal endothelium that lets lymphocytes leave the blood",
+    "Carry lymph",
+    "Are found only in the heart",
+    "Lack endothelium"
+   ],
+   "why": "In lymph node paracortex.",
+   "tags": [
+    "venules"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/histo1-circulatory/18.jpg",
+     "lec": "Circulatory histology",
+     "n": 18
+    },
+    {
+     "src": "files/slides/histo1-circulatory/45.jpg",
+     "lec": "Circulatory histology",
+     "n": 45
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "In a large vein, compared with an artery:",
+   "options": [
+    "The adventitia is thicker than the media",
+    "The media is the thickest layer",
+    "The internal elastic lamina is prominent",
+    "The intima is crinkled"
+   ],
+   "why": "Layers are indistinct.",
+   "tags": [
+    "veins"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/histo1-circulatory/21.jpg",
+     "lec": "Circulatory histology",
+     "n": 21
+    },
+    {
+     "src": "files/slides/histo1-circulatory/22.jpg",
+     "lec": "Circulatory histology",
+     "n": 22
+    },
+    {
+     "src": "files/slides/histo1-circulatory/23.jpg",
+     "lec": "Circulatory histology",
+     "n": 23
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Artery.",
+    "Artery.",
+    "Artery."
+   ]
+  },
+  {
+   "q": "A vessel with a thick wall, crinkled intima and clear internal elastic lamina is:",
+   "options": [
+    "An artery",
+    "A vein",
+    "A lymphatic",
+    "A capillary"
+   ],
+   "why": "Veins are flattened with a smooth intima.",
+   "tags": [
+    "H&E"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/histo1-circulatory/23.jpg",
+     "lec": "Circulatory histology",
+     "n": 23
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Lymphatic capillaries are absent from:",
+   "options": [
+    "The brain and bone marrow",
+    "The skin",
+    "The gut",
+    "The lungs"
+   ],
+   "why": "On the slide.",
+   "tags": [
+    "lymphatics"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/histo1-circulatory/34.jpg",
+     "lec": "Circulatory histology",
+     "n": 34
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Present.",
+    "Present.",
+    "Present."
+   ]
+  },
+  {
+   "q": "Lymphatic capillaries differ from blood capillaries by having:",
+   "options": [
+    "Blind ends, an incomplete basal lamina and anchoring filaments",
+    "A thick media",
+    "Fenestrae with diaphragms",
+    "Red cells inside"
+   ],
+   "why": "Overlapping endothelial cells.",
+   "tags": [
+    "lymphatics"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/histo1-circulatory/34.jpg",
+     "lec": "Circulatory histology",
+     "n": 34
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The thoracic duct drains into the:",
+   "options": [
+    "Junction of the left internal jugular and left subclavian veins",
+    "Right atrium",
+    "Portal vein",
+    "Right subclavian artery"
+   ],
+   "why": "The right lymphatic duct drains on the right.",
+   "tags": [
+    "lymphatics"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/histo1-circulatory/35.jpg",
+     "lec": "Circulatory histology",
+     "n": 35
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Hassall's corpuscles are found in the:",
+   "options": [
+    "Thymus",
+    "Spleen",
+    "Lymph node",
+    "Bone marrow"
+   ],
+   "why": "In the medulla.",
+   "tags": [
+    "organs"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/histo1-circulatory/42.jpg",
+     "lec": "Circulatory histology",
+     "n": 42
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "In Peyer's patches, antigen is sampled from the lumen by:",
+   "options": [
+    "M cells",
+    "Goblet cells",
+    "Paneth cells",
+    "Hassall's corpuscles"
+   ],
+   "why": "Then passed to antigen-presenting cells.",
+   "tags": [
+    "GALT"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/histo1-circulatory/52.jpg",
+     "lec": "Circulatory histology",
+     "n": 52
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Mucus.",
+    "Antimicrobial.",
+    "Thymus."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Three tunics?",
+   "back": "Intima, media, adventitia."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Vasa vasorum?",
+   "back": "Feed adventitia and outer media."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Elastic vs muscular arteries?",
+   "back": "Aorta, pulmonary vs coronary, renal."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Capillary types?",
+   "back": "Continuous muscle, fenestrated kidney, sinusoidal liver/spleen/marrow."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "HEV?",
+   "back": "Cuboidal endothelium, lymphocyte exit."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Artery vs vein on H&E?",
+   "back": "Thick, round, crinkled intima, IEL vs thin, flat, smooth."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Lymphatic capillaries?",
+   "back": "Blind, incomplete basal lamina, anchoring filaments, none in brain/marrow."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "M cells?",
+   "back": "Antigen sampling in Peyer's patches."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 18,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};

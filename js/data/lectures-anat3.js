@@ -113682,3 +113682,1941 @@ SINA.lectures["anat3-ascending-tracts"] = {
   "styleNote": "Pr Rghioui style: a full question, one answer, short parallel options drawn from the same list of tracts (spinothalamic, spinocerebellar, spinotectal, spinoreticular, spino-olivary) or the same relay stations (dorsal horn, internal arcuate fibres, thalamus, superior colliculus). Mostly recall on the three-neuron chain, where each tract crosses and where it ends; the student mocks add lesion sides."
  }
 };
+
+SINA.lectures["anat3-blood-supply-cns"] = {
+ "id": "anat3-blood-supply-cns",
+ "subject": "anat3",
+ "group": "Neuroanatomy",
+ "title": "Blood supply of the central nervous system",
+ "sourceFile": "9. Blood supply of CNS.pdf (Anatomy 3, Neuroanatomy, Prof. F. Fliyou, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/16jAuc_sxr51A_eFoWPwIeT7thYL_23fJ/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> Slides that only show pictures are covered in outline. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s1",
+   "title": "Why the brain needs so much blood",
+   "html": "<p>The brain is about <strong>2% of body weight</strong> but takes <strong>15–20% of the cardiac output</strong>. It stores almost no fuel, so flow has to be continuous: interrupt it for seconds and function fails, interrupt it for minutes and neurones die. That is what a <strong>stroke</strong> is.</p><p>Two arterial systems feed it, and they meet in one ring:</p><table><tr><th>System</th><th>From</th><th>Supplies</th></tr><tr><td><strong>Anterior (carotid)</strong></td><td>Internal carotid arteries</td><td>Most of the cerebral hemispheres, the eye</td></tr><tr><td><strong>Posterior (vertebrobasilar)</strong></td><td>Vertebral → basilar arteries</td><td>Brainstem, cerebellum, occipital lobe</td></tr></table><p>The <strong>circle of Willis</strong> joins the two at the base of the brain, so one blocked neck artery need not cost the brain its supply. Venous blood takes a different road out: cerebral veins → <strong>dural venous sinuses</strong> → <strong>internal jugular veins</strong>.</p>"
+  },
+  {
+   "id": "s2",
+   "title": "The internal carotid artery",
+   "html": "<p>Each <strong>internal carotid artery (ICA)</strong> begins at the bifurcation of the common carotid, at the level of <strong>C4</strong>, and supplies a large part of the anterior and middle brain.</p><p>The lecture divides its path into <strong>four segments</strong>:</p><table><tr><th>Segment</th><th>Where</th></tr><tr><td><strong>C1 cervical</strong></td><td>In the neck</td></tr><tr><td><strong>C2 intrapetrous</strong></td><td>In the base of the skull</td></tr><tr><td><strong>C3 intracavernous</strong></td><td>The carotid siphon, inside the cavernous sinus</td></tr><tr><td><strong>C4 cerebral</strong></td><td>Leaves the cavernous sinus medial to the anterior clinoid process and gives its only collateral branch there, the <strong>ophthalmic artery</strong>, which follows the optic nerve through the optic canal</td></tr></table><p>Its branches: caroticotympanic and Vidian, inferior and superior hypophyseal, <strong>ophthalmic</strong>, <strong>anterior choroidal</strong>, and its two terminal branches, the <strong>anterior cerebral (ACA)</strong> and <strong>middle cerebral (MCA)</strong> arteries.</p><p class='note'><strong>Worth knowing for later:</strong> the four-part division above is the anatomical one (cervical, petrous, cavernous, cerebral). Radiologists and neurosurgeons normally use the seven-segment <strong>Bouthillier</strong> system, C1 cervical, C2 petrous, C3 lacerum, C4 cavernous, C5 clinoid, C6 ophthalmic, C7 communicating — which is what the angiogram on the slide is labelled with. Both are correct; they are answering different questions.</p>"
+  },
+  {
+   "id": "s3",
+   "title": "Anterior cerebral artery and the anterior communicating artery",
+   "html": "<p>The <strong>ACA</strong> starts where the ICA ends, on the medial part of the Sylvian fissure. It runs <strong>anteromedially above the optic nerve (CN II)</strong> towards the longitudinal cerebral fissure, meets its partner through the short <strong>anterior communicating artery (AComm)</strong>, then the pair run forward and over the <strong>genu of the corpus callosum</strong>.</p><p><strong>Central branches</strong> (from the AComm) feed the optic chiasm, lamina terminalis, hypothalamus, para-olfactory areas, cingulate gyrus and the anterior columns of the fornix.</p><p><strong>Cortical branches</strong> are named after what they supply, and between them they cover the <strong>sensory and motor cortex of the lower limb</strong>:</p><ul><li><strong>Frontal</strong> — paracentral lobule, medial frontal and cingulate gyri, corpus callosum</li><li><strong>Parietal</strong> — precuneus</li><li><strong>Orbital</strong> — olfactory cortex, medial orbital gyrus, gyrus rectus</li></ul><p>The <strong>AComm</strong> itself is short and slender, runs horizontally between the two ACAs, sits <strong>in front of the optic chiasm</strong> and posteromedial to the olfactory tracts, and forms the <strong>front of the circle of Willis</strong>.</p>"
+  },
+  {
+   "id": "s4",
+   "title": "Middle cerebral artery",
+   "html": "<p>The <strong>MCA</strong> is the <strong>largest terminal branch of the ICA</strong>. It travels in the <strong>Sylvian (lateral) fissure</strong>, turns posterosuperiorly over the insula, and then fans out over the <strong>lateral surface of the hemisphere</strong>.</p><p><strong>Central branches</strong>: the <strong>lenticulostriate arteries</strong>, to the <strong>lentiform nucleus</strong> and the <strong>posterior limb of the internal capsule</strong>.</p><p><strong>Cortical branches</strong>: frontal (inferior frontal, middle and precentral gyri), lateral orbital, inferior parietal (with the postcentral gyrus), and several temporal branches.</p><p>Because the lateral surface carries the face, the hand and the speech areas, an MCA blockage is the classic stroke of <em>face and arm weakness with speech trouble</em>.</p>"
+  },
+  {
+   "id": "s5",
+   "title": "Anterior choroidal artery",
+   "html": "<p>A thin artery with a territory out of all proportion to its size. It leaves the <strong>posterior wall of the ICA</strong>, just beyond the posterior communicating artery, runs lateral to the <strong>optic tract</strong>, winds around the cerebral peduncle to the <strong>lateral geniculate body</strong>, passes above the uncus and enters the choroidal fissure.</p><table><tr><th>Segment</th><th>Territory</th></tr><tr><td><strong>Cisternal</strong><br>(origin → choroidal fissure)</td><td>Posterior limb and retrolenticular internal capsule (with the optic radiations), lateral thalamus and lateral geniculate nucleus, optic tract, lateral cerebral peduncle, globus pallidus internus, tail of the caudate, uncus, head of the hippocampus, amygdala</td></tr><tr><td><strong>Intraventricular</strong><br>(after the fissure)</td><td>Choroid plexus of the temporal horn of the lateral ventricle</td></tr></table><p>Vision and motor control both run through that list, which is why this small vessel matters.</p>"
+  },
+  {
+   "id": "s6",
+   "title": "The vertebrobasilar system",
+   "html": "<p>The posterior circulation supplies the <strong>brainstem, the cerebellum and the occipital lobe</strong>.</p><p><strong>Vertebral arteries.</strong> From the <strong>subclavian artery</strong>, up through the <strong>transverse foramina of C6 to C1</strong>, then into the skull through the <strong>foramen magnum</strong>. Each gives off the <strong>posterior inferior cerebellar artery (PICA)</strong>, an <strong>anterior spinal</strong> branch (the two meet in the midline in front of the medulla), a <strong>posterior spinal</strong> branch, meningeal branches near the foramen magnum, and medullary arteries.</p><p>The two vertebral arteries then join at the <strong>bulbopontine (pontomedullary) junction</strong> to form the <strong>basilar artery</strong>.</p><p><strong>Basilar artery.</strong> In the pontine cistern, behind the clivus and in front of the pons, in the basilar groove. Three named branches: <strong>anterior inferior cerebellar (AICA)</strong>, <strong>superior cerebellar (SCA)</strong> and the <strong>internal auditory (labyrinthine)</strong> artery. It also gives pontine branches, and supplies the internal ear.</p><p><strong>Posterior cerebral arteries.</strong> The basilar divides behind the dorsum sellae into the two <strong>PCAs</strong>. The <strong>oculomotor nerve (CN III)</strong> runs between the PCA and the SCA. Each PCA runs lateral to the midbrain, alongside CN IV, curls round the cerebral peduncle and supplies the <strong>occipital and temporal lobes</strong>; its central branches reach the anterior thalamus and subthalamus, the lateral wall of the third ventricle and the inferior horn, the choroid plexus of the third and lateral ventricles, the globus pallidus and the geniculate bodies.</p><p><strong>Posterior communicating artery.</strong> Long and slender, from the PCA, medial to the uncus and lateral to the mammillary bodies, closing the circle of Willis behind and sending twigs to the optic tract, cerebral peduncle, internal capsule and thalamus.</p><p><strong>The three cerebellar arteries</strong> are worth keeping as a set:</p><table><tr><th>Artery</th><th>From</th><th>Supplies</th></tr><tr><td><strong>PICA</strong></td><td>Vertebral artery</td><td>Inferior cerebellum, lateral medulla</td></tr><tr><td><strong>AICA</strong></td><td>Basilar artery</td><td>Anterior-inferior cerebellum, lateral pons</td></tr><tr><td><strong>SCA</strong></td><td>Top of the basilar artery</td><td>Superior cerebellum, upper pons</td></tr></table>"
+  },
+  {
+   "id": "s7",
+   "title": "The circle of Willis",
+   "html": "<p>A <strong>polygon at the base of the brain</strong> that unites the carotid and vertebrobasilar systems. It surrounds the <strong>optic chiasm and the infundibulum</strong>, lying in the chiasmatic and interpeduncular cisterns.</p><p>Going round it: the two <strong>anterior cerebral arteries</strong> joined in front by the <strong>anterior communicating artery</strong>; the two <strong>internal carotid arteries</strong>; the two <strong>posterior communicating arteries</strong>; and the two <strong>posterior cerebral arteries</strong> behind.</p><p>What it is for:</p><ul><li>It keeps the brain supplied when a neck artery is injured or blocked.</li><li>It accommodates extra flow when intracranial pressure rises.</li><li><strong>Beyond the circle, the vessels behave as terminal arteries</strong> — no useful anastomoses, only partial superficial communications. That is why a blocked cortical branch kills its territory.</li></ul><p>It is also the <strong>commonest site of aneurysms</strong>: the lecture gives <strong>90% of cerebral aneurysms</strong>. References usually put it as 85–95% of intracranial aneurysms arising on the <em>anterior part</em> of the circle, with 5–10% behind — same picture, stated more precisely.</p>"
+  },
+  {
+   "id": "s8",
+   "title": "Who supplies what",
+   "html": "<p>Territories are the part that gets examined, because they are what turn a scan into a diagnosis.</p><table><tr><th>Artery</th><th>Territory</th><th>If it blocks</th></tr><tr><td><strong>ACA</strong></td><td>Medial surface of the frontal and parietal lobes, including the <strong>leg and foot</strong> motor and sensory areas</td><td>Weak, numb contralateral leg</td></tr><tr><td><strong>MCA</strong></td><td>Lateral surface of the hemisphere, including the <strong>face and upper limb</strong> areas and the <strong>speech areas</strong> (Broca, Wernicke)</td><td>Face and arm weakness, aphasia if the dominant side</td></tr><tr><td><strong>Ophthalmic</strong></td><td>Eye and orbit</td><td>Sudden monocular visual loss</td></tr><tr><td><strong>Basilar</strong></td><td>Pons and midbrain, cerebellum, occipital lobes</td><td>Brainstem signs, coma</td></tr><tr><td><strong>PCA</strong></td><td>Occipital lobe</td><td>Contralateral visual field loss</td></tr></table><p><strong>The deep perforating arteries</strong> are a separate matter. Small vessels, no collateral circulation, and they feed the structures a stroke can least afford to lose:</p><table><tr><th>Perforators</th><th>From</th><th>Supply</th></tr><tr><td><strong>Lenticulostriate</strong></td><td>MCA</td><td>Basal ganglia; <strong>posterior limb</strong> of the internal capsule</td></tr><tr><td><strong>Recurrent artery of Heubner</strong></td><td>ACA</td><td>Head of the caudate, <strong>anterior limb</strong> of the internal capsule, part of the globus pallidus</td></tr><tr><td><strong>Thalamoperforating</strong></td><td>PCA / PComm</td><td>Thalamus; contributes to the posterior limb</td></tr></table><p>Because the internal capsule packs the whole motor and sensory traffic of one side into a few millimetres, a tiny <strong>lacunar infarct</strong> there can cause a dense hemiplegia.</p>"
+  },
+  {
+   "id": "s9",
+   "title": "Venous drainage",
+   "html": "<p><strong>Venous drainage does not follow the arteries.</strong> That single sentence prevents most of the mistakes students make here.</p><p>Cerebral veins are <strong>thin-walled and valveless</strong>. They pierce the arachnoid and the meningeal layer of the dura to empty into the <strong>dural venous sinuses</strong>, which run between the two layers of dura.</p><p>Two groups:</p><ul><li><strong>Superficial cerebral veins</strong> — over the cortex, including the superficial middle cerebral vein</li><li><strong>Deep (internal) cerebral veins</strong> — internal cerebral veins and the <strong>great cerebral vein of Galen</strong>, which drains into the straight sinus</li></ul><p>The sinuses named in the lecture: <strong>superior sagittal</strong>, <strong>inferior sagittal</strong>, <strong>straight</strong>, <strong>transverse</strong>, <strong>sigmoid</strong>, <strong>cavernous</strong>, <strong>sphenoparietal</strong>, <strong>superior and inferior petrosal</strong>, and <strong>occipital</strong>.</p><p>All roads lead one way: the sinuses converge on the <strong>sigmoid sinus</strong>, which becomes the <strong>internal jugular vein</strong>.</p>"
+  },
+  {
+   "id": "s10",
+   "title": "Blood supply of the spinal cord",
+   "html": "<p>Three longitudinal arteries, fed from above and reinforced along the way.</p><table><tr><th>Vessel</th><th>Number</th><th>Territory</th></tr><tr><td><strong>Anterior spinal artery</strong></td><td>One</td><td><strong>Anterior two-thirds</strong> — motor pathways and the spinothalamic tracts</td></tr><tr><td><strong>Posterior spinal arteries</strong></td><td>Two</td><td><strong>Posterior third</strong> — the dorsal columns, so proprioception</td></tr></table><p>Both arise from the <strong>vertebral arteries</strong>. They would not reach far on their own, so <strong>segmental arteries</strong> — deep cervical, ascending cervical, posterior intercostal — give <strong>31 pairs of radicular branches</strong> that supply the nerve roots and reinforce the longitudinal trunks.</p><p>The largest of these is the <strong>artery of Adamkiewicz</strong>: the great anterior segmental medullary artery, usually <strong>left-sided</strong>, usually between <strong>T8 and L2</strong>. It enters through an intervertebral foramen, joins the anterior spinal artery, and supplies the <strong>anterior two-thirds of the cord</strong>, especially the lumbar enlargement. Damage to it — in aortic surgery, for instance — can cause devastating cord ischaemia.</p><p>Veins mirror the arteries: anterior and posterior spinal veins → radicular veins → the internal and external <strong>vertebral venous plexus</strong> → vertebral and segmental veins.</p>"
+  },
+  {
+   "id": "s11",
+   "title": "Clinical applications",
+   "html": "<p><strong>Vascular disease of the CNS</strong></p><ul><li><strong>Stroke</strong> — <strong>ischaemic</strong> (a blockage) or <strong>haemorrhagic</strong> (bleeding)</li><li><strong>Cerebral aneurysm</strong> — an abnormal bulge in a vessel wall, at risk of rupture</li><li><strong>Arteriovenous malformation (AVM)</strong> — abnormal artery-to-vein connections that can bleed</li><li><strong>Vasculitis</strong> — inflammation of the vessel wall, which can restrict flow</li></ul><p><strong>How the vessels are imaged</strong></p><ul><li><strong>CT angiography (CTA)</strong></li><li><strong>MR angiography (MRA)</strong></li><li><strong>Cerebral arteriography</strong> — invasive, and still the <strong>gold standard</strong> for looking at cerebral vessels</li></ul><p><strong>The case from the lecture.</strong> A 68-year-old suddenly cannot speak properly and is weak in the right face and arm. Face and arm, not leg, points to the <strong>lateral surface</strong>; speech points to the <strong>dominant hemisphere</strong>, the left in most people. Weakness on the right means the lesion is on the <strong>left</strong>. Artery: the <strong>left middle cerebral artery</strong>.</p>"
+  }
+ ],
+ "exam": [
+  "Brain: about 2% of body weight, 15–20% of the cardiac output. No fuel reserve, so flow must be continuous.",
+  "Two systems: internal carotid (anterior) and vertebrobasilar (posterior); they meet at the circle of Willis.",
+  "The ICA begins at the bifurcation of the common carotid at C4; its only collateral branch in the cerebral segment is the ophthalmic artery.",
+  "The lecture's ICA segments: C1 cervical, C2 intrapetrous, C3 intracavernous (carotid siphon), C4 cerebral.",
+  "ICA terminal branches: anterior cerebral and middle cerebral. The MCA is the larger of the two.",
+  "ACA: medial surface of the frontal and parietal lobes — the leg and foot areas. It passes above the optic nerve and runs over the genu of the corpus callosum.",
+  "MCA: lateral surface of the hemisphere — face, upper limb and the speech areas. It runs in the Sylvian fissure.",
+  "Lenticulostriate arteries (from the MCA) supply the lentiform nucleus and the posterior limb of the internal capsule.",
+  "The recurrent artery of Heubner (from the ACA) supplies the head of the caudate and the anterior limb of the internal capsule.",
+  "Anterior choroidal artery: from the posterior wall of the ICA, just beyond the PComm; it supplies the posterior limb of the internal capsule, optic tract, lateral geniculate body and the choroid plexus of the temporal horn.",
+  "Vertebral artery: from the subclavian, through the transverse foramina of C6 to C1, into the skull through the foramen magnum.",
+  "The two vertebral arteries join at the pontomedullary (bulbopontine) junction to form the basilar artery.",
+  "Basilar branches to name: AICA, SCA and the internal auditory (labyrinthine) artery.",
+  "Cerebellum: PICA from the vertebral, AICA from the basilar, SCA from the top of the basilar.",
+  "The basilar divides behind the dorsum sellae into the two posterior cerebral arteries; CN III passes between the PCA and the SCA.",
+  "PCA: occipital and temporal lobes. PComm closes the circle of Willis behind.",
+  "The circle of Willis surrounds the optic chiasm and the infundibulum; AComm in front, PComm on each side.",
+  "Beyond the circle of Willis the cerebral vessels are terminal arteries, with no functional anastomoses.",
+  "About 90% of cerebral aneurysms form on the circle of Willis (references: 85–95% on its anterior part).",
+  "Venous drainage does not follow the arteries. Cerebral veins are thin-walled and valveless.",
+  "Cerebral veins → dural venous sinuses → sigmoid sinus → internal jugular vein.",
+  "The great cerebral vein of Galen is the main deep vein; it drains into the straight sinus.",
+  "Spinal cord: one anterior spinal artery (anterior two-thirds) and two posterior spinal arteries (posterior third), all from the vertebral arteries.",
+  "The artery of Adamkiewicz is the largest anterior segmental medullary artery: usually left-sided, usually T8–L2, reinforcing the anterior spinal artery.",
+  "Cerebral arteriography is the gold standard for imaging the cerebral vessels; CTA and MRA are the non-invasive options."
+ ],
+ "mcqs": [
+  {
+   "q": "What share of the cardiac output does the brain receive?",
+   "options": [
+    "15–20%",
+    "2%",
+    "40–50%",
+    "About 5%"
+   ],
+   "answer": 0,
+   "why": "The brain is about 2% of body weight but takes 15–20% of the cardiac output, because it has no fuel reserve.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/04.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 4
+    }
+   ],
+   "notes": [
+    "",
+    "2% is its share of body weight, not of the blood flow.",
+    "Far too high; no single organ takes half the output at rest.",
+    "Too low for an organ with this metabolic rate."
+   ],
+   "level": "apply",
+   "sec": "s1"
+  },
+  {
+   "q": "The brain represents about what fraction of body weight?",
+   "options": [
+    "2%",
+    "10%",
+    "15%",
+    "20%"
+   ],
+   "answer": 0,
+   "why": "About 2% of body weight, while taking 15–20% of the cardiac output.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/04.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 4
+    }
+   ],
+   "notes": [
+    "",
+    "Ten times too much.",
+    "15% is its share of cardiac output, not of body weight.",
+    "20% is the upper figure for cardiac output, not weight."
+   ],
+   "level": "recall",
+   "sec": "s1"
+  },
+  {
+   "q": "The anterior circulation of the brain comes from:",
+   "options": [
+    "The internal carotid arteries",
+    "The vertebral arteries",
+    "The basilar artery",
+    "The external carotid arteries"
+   ],
+   "answer": 0,
+   "why": "Anterior circulation = internal carotid. Posterior circulation = vertebrobasilar.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/07.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 7
+    }
+   ],
+   "notes": [
+    "",
+    "The vertebral arteries feed the posterior circulation.",
+    "The basilar is part of the posterior circulation.",
+    "The external carotid supplies the face, scalp and meninges, not the brain."
+   ],
+   "level": "recall",
+   "sec": "s1"
+  },
+  {
+   "q": "The posterior circulation supplies all of the following EXCEPT:",
+   "options": [
+    "The lateral surface of the frontal lobe",
+    "The brainstem",
+    "The cerebellum",
+    "The occipital lobe"
+   ],
+   "answer": 0,
+   "why": "The vertebrobasilar system supplies the brainstem, cerebellum and occipital lobe. The lateral frontal surface is MCA territory.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/20.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 20
+    }
+   ],
+   "notes": [
+    "",
+    "The brainstem is supplied by the vertebral and basilar arteries.",
+    "The cerebellum is supplied by PICA, AICA and SCA.",
+    "The occipital lobe is PCA territory."
+   ],
+   "level": "apply",
+   "sec": "s1"
+  },
+  {
+   "q": "The internal carotid artery begins at the bifurcation of the common carotid at the level of:",
+   "options": [
+    "C4",
+    "C1",
+    "C6",
+    "T1"
+   ],
+   "answer": 0,
+   "why": "The lecture places the common carotid bifurcation at the fourth cervical vertebra.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/08.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 8
+    }
+   ],
+   "notes": [
+    "",
+    "C1 is where the vertebral artery leaves the transverse foramina.",
+    "C6 is where the vertebral artery enters the transverse foramina.",
+    "T1 is below the bifurcation."
+   ],
+   "level": "recall",
+   "sec": "s2"
+  },
+  {
+   "q": "In the lecture's four-segment division of the internal carotid artery, C3 is the:",
+   "options": [
+    "Intracavernous segment (carotid siphon)",
+    "Cervical segment",
+    "Intrapetrous segment",
+    "Cerebral segment"
+   ],
+   "answer": 0,
+   "why": "C1 cervical, C2 intrapetrous, C3 intracavernous (the carotid siphon), C4 cerebral.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/09.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 9
+    }
+   ],
+   "notes": [
+    "",
+    "The cervical segment is C1.",
+    "The intrapetrous segment is C2.",
+    "The cerebral segment is C4."
+   ],
+   "level": "recall",
+   "sec": "s2"
+  },
+  {
+   "q": "The only collateral branch given by the cerebral segment of the internal carotid artery is the:",
+   "options": [
+    "Ophthalmic artery",
+    "Middle meningeal artery",
+    "Anterior choroidal artery",
+    "Posterior communicating artery"
+   ],
+   "answer": 0,
+   "why": "In the C4 cerebral segment the ICA gives one collateral branch, the ophthalmic artery, which accompanies the optic nerve through the optic canal.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/09.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 9
+    }
+   ],
+   "notes": [
+    "",
+    "The middle meningeal artery is a branch of the maxillary artery, from the external carotid.",
+    "The anterior choroidal artery arises from the posterior wall of the ICA, but the lecture names the ophthalmic as the collateral branch of the cerebral segment.",
+    "The posterior communicating artery is described with the circle of Willis, arising from the posterior cerebral artery."
+   ],
+   "level": "apply",
+   "sec": "s2"
+  },
+  {
+   "q": "The ophthalmic artery reaches the orbit through the:",
+   "options": [
+    "Optic canal",
+    "Superior orbital fissure",
+    "Inferior orbital fissure",
+    "Foramen rotundum"
+   ],
+   "answer": 0,
+   "why": "It accompanies the optic nerve through the optic canal.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/09.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 9
+    }
+   ],
+   "notes": [
+    "",
+    "The superior orbital fissure carries CN III, IV, V1 and VI.",
+    "The inferior orbital fissure carries the infraorbital vessels and nerve.",
+    "The foramen rotundum carries the maxillary nerve."
+   ],
+   "level": "recall",
+   "sec": "s2"
+  },
+  {
+   "q": "The two terminal branches of the internal carotid artery are:",
+   "options": [
+    "The anterior and middle cerebral arteries",
+    "The anterior and posterior cerebral arteries",
+    "The middle and posterior cerebral arteries",
+    "The ophthalmic and anterior choroidal arteries"
+   ],
+   "answer": 0,
+   "why": "The ICA ends by dividing into the anterior cerebral and middle cerebral arteries.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/11.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 11
+    }
+   ],
+   "notes": [
+    "",
+    "The posterior cerebral artery comes from the basilar artery, not the ICA.",
+    "Both wrong for the same reason: the PCA belongs to the posterior circulation.",
+    "Both are branches of the ICA but neither is a terminal branch."
+   ],
+   "level": "recall",
+   "sec": "s2"
+  },
+  {
+   "q": "The anterior cerebral artery passes:",
+   "options": [
+    "Superior to the optic nerve",
+    "Inferior to the optic nerve",
+    "Through the optic canal",
+    "Behind the optic chiasm"
+   ],
+   "answer": 0,
+   "why": "It travels anteromedially, superior to CN II, towards the longitudinal cerebral fissure.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/13.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 13
+    }
+   ],
+   "notes": [
+    "",
+    "It runs above the nerve, not below it.",
+    "The ophthalmic artery goes through the optic canal; the ACA stays inside the skull.",
+    "It passes in front of and above the chiasm, not behind it."
+   ],
+   "level": "apply",
+   "sec": "s3"
+  },
+  {
+   "q": "The two anterior cerebral arteries are joined by the:",
+   "options": [
+    "Anterior communicating artery",
+    "Posterior communicating artery",
+    "Basilar artery",
+    "Anterior choroidal artery"
+   ],
+   "answer": 0,
+   "why": "A short anterior communicating artery joins the two ACAs and forms the front of the circle of Willis.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/15.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 15
+    }
+   ],
+   "notes": [
+    "",
+    "The posterior communicating artery joins the ICA and PCA on each side.",
+    "The basilar artery is formed by the two vertebral arteries.",
+    "The anterior choroidal artery does not join the two sides."
+   ],
+   "level": "recall",
+   "sec": "s3"
+  },
+  {
+   "q": "The anterior communicating artery lies:",
+   "options": [
+    "Anterior to the optic chiasm",
+    "Behind the mammillary bodies",
+    "Inside the cavernous sinus",
+    "On the lateral surface of the temporal lobe"
+   ],
+   "answer": 0,
+   "why": "It runs horizontally between the two ACAs, in front of the optic chiasm and posteromedial to the olfactory tracts.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/15.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 15
+    }
+   ],
+   "notes": [
+    "",
+    "That region belongs to the posterior communicating artery and the interpeduncular fossa.",
+    "The cavernous sinus holds the C3 segment of the ICA.",
+    "The lateral temporal surface is MCA territory."
+   ],
+   "level": "recall",
+   "sec": "s3"
+  },
+  {
+   "q": "The paired anterior cerebral arteries run along the:",
+   "options": [
+    "Genu of the corpus callosum",
+    "Splenium of the corpus callosum",
+    "Floor of the fourth ventricle",
+    "Tentorium cerebelli"
+   ],
+   "answer": 0,
+   "why": "After the anterior communicating artery they travel through the longitudinal cerebral fissure along the genu of the corpus callosum.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/13.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 13
+    }
+   ],
+   "notes": [
+    "",
+    "The splenium is the posterior end, closer to posterior cerebral territory.",
+    "The floor of the fourth ventricle is supplied by vertebrobasilar branches.",
+    "The tentorium is a dural fold, not the ACA's course."
+   ],
+   "level": "apply",
+   "sec": "s3"
+  },
+  {
+   "q": "The cortical branches of the anterior cerebral artery supply the motor and sensory cortex of the:",
+   "options": [
+    "Lower limb",
+    "Face",
+    "Upper limb",
+    "Larynx"
+   ],
+   "answer": 0,
+   "why": "The ACA covers the medial surface, where the leg and foot areas sit.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/14.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 14
+    }
+   ],
+   "notes": [
+    "",
+    "The face area is on the lateral surface, MCA territory.",
+    "The upper limb area is also MCA territory.",
+    "The larynx area lies low on the lateral surface, again MCA."
+   ],
+   "level": "recall",
+   "sec": "s3"
+  },
+  {
+   "q": "Which structure is NOT supplied by the central branches arising from the anterior communicating artery?",
+   "options": [
+    "Occipital cortex",
+    "Optic chiasm",
+    "Hypothalamus",
+    "Lamina terminalis"
+   ],
+   "answer": 0,
+   "why": "The central branches perfuse the optic chiasm, lamina terminalis, hypothalamus, para-olfactory areas, cingulate gyrus and the anterior columns of the fornix. The occipital cortex belongs to the posterior cerebral artery.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/14.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 14
+    }
+   ],
+   "notes": [
+    "",
+    "The optic chiasm is on the list.",
+    "The hypothalamus is on the list.",
+    "The lamina terminalis is on the list."
+   ],
+   "level": "recall",
+   "sec": "s3"
+  },
+  {
+   "q": "The middle cerebral artery:",
+   "options": [
+    "Is the largest terminal branch of the internal carotid artery",
+    "Arises from the basilar artery",
+    "Is the smaller of the two ICA terminal branches",
+    "Runs above the corpus callosum"
+   ],
+   "answer": 0,
+   "why": "The MCA is the largest terminal branch of the ICA and runs in the Sylvian fissure.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/16.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 16
+    }
+   ],
+   "notes": [
+    "",
+    "The basilar artery gives the posterior cerebral arteries.",
+    "It is the larger, not the smaller.",
+    "That is the course of the anterior cerebral artery."
+   ],
+   "level": "apply",
+   "sec": "s4"
+  },
+  {
+   "q": "The middle cerebral artery travels in the:",
+   "options": [
+    "Sylvian (lateral) fissure",
+    "Longitudinal cerebral fissure",
+    "Interpeduncular cistern",
+    "Calcarine sulcus"
+   ],
+   "answer": 0,
+   "why": "It runs in the Sylvian fissure before coursing posterosuperiorly over the insula.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/16.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 16
+    }
+   ],
+   "notes": [
+    "",
+    "The longitudinal fissure carries the anterior cerebral arteries.",
+    "The interpeduncular cistern holds part of the circle of Willis.",
+    "The calcarine sulcus is in posterior cerebral territory."
+   ],
+   "level": "recall",
+   "sec": "s4"
+  },
+  {
+   "q": "The lenticulostriate arteries arise from the middle cerebral artery and supply:",
+   "options": [
+    "The lentiform nucleus and the posterior limb of the internal capsule",
+    "The occipital cortex",
+    "The cerebellar hemispheres",
+    "The choroid plexus of the fourth ventricle"
+   ],
+   "answer": 0,
+   "why": "They are the MCA's central (perforating) branches to the lentiform nucleus and the posterior limb of the internal capsule.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/17.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 17
+    }
+   ],
+   "notes": [
+    "",
+    "The occipital cortex is PCA territory.",
+    "The cerebellum is supplied by PICA, AICA and SCA.",
+    "That plexus is supplied by posterior circulation branches."
+   ],
+   "level": "recall",
+   "sec": "s4"
+  },
+  {
+   "q": "Which cortical areas make an MCA stroke so disabling?",
+   "options": [
+    "The face and upper limb areas and the speech areas",
+    "The leg and foot areas",
+    "The visual cortex",
+    "The cerebellar cortex"
+   ],
+   "answer": 0,
+   "why": "The MCA covers the lateral surface, which carries the face, the upper limb and Broca's and Wernicke's areas.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/40.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 40
+    }
+   ],
+   "notes": [
+    "",
+    "The leg and foot areas are on the medial surface, ACA territory.",
+    "The visual cortex is supplied by the posterior cerebral artery.",
+    "The cerebellar cortex belongs to the posterior circulation."
+   ],
+   "level": "apply",
+   "sec": "s4"
+  },
+  {
+   "q": "The anterior choroidal artery arises from:",
+   "options": [
+    "The posterior wall of the internal carotid artery",
+    "The basilar artery",
+    "The anterior cerebral artery",
+    "The middle meningeal artery"
+   ],
+   "answer": 0,
+   "why": "It leaves the posterior wall of the ICA, just beyond the origin of the posterior communicating artery.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/18.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 18
+    }
+   ],
+   "notes": [
+    "",
+    "The basilar artery supplies the posterior circulation.",
+    "The ACA gives the recurrent artery of Heubner, not the anterior choroidal.",
+    "The middle meningeal artery supplies the dura."
+   ],
+   "level": "recall",
+   "sec": "s5"
+  },
+  {
+   "q": "The anterior choroidal artery runs alongside which structure before reaching the lateral geniculate body?",
+   "options": [
+    "The optic tract",
+    "The olfactory tract",
+    "The oculomotor nerve",
+    "The trigeminal nerve"
+   ],
+   "answer": 0,
+   "why": "It runs lateral to the optic tract, then curves around the cerebral peduncle to reach the lateral geniculate body.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/18.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 18
+    }
+   ],
+   "notes": [
+    "",
+    "The olfactory tract is near the anterior communicating artery.",
+    "CN III separates the PCA from the SCA.",
+    "The trigeminal nerve leaves the pons, away from this course."
+   ],
+   "level": "recall",
+   "sec": "s5"
+  },
+  {
+   "q": "Which of these is in the territory of the cisternal segment of the anterior choroidal artery?",
+   "options": [
+    "Posterior limb of the internal capsule",
+    "Precentral gyrus",
+    "Cerebellar vermis",
+    "Occipital pole"
+   ],
+   "answer": 0,
+   "why": "Its cisternal segment supplies the posterior limb and retrolenticular internal capsule with the optic radiations, the lateral thalamus and lateral geniculate nucleus, the optic tract, lateral cerebral peduncle, globus pallidus internus, tail of the caudate, uncus, hippocampal head and amygdala.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/19.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 19
+    }
+   ],
+   "notes": [
+    "",
+    "The precentral gyrus is cortex, supplied by the MCA and ACA.",
+    "The vermis is supplied by cerebellar arteries.",
+    "The occipital pole is PCA territory."
+   ],
+   "level": "apply",
+   "sec": "s5"
+  },
+  {
+   "q": "The intraventricular segment of the anterior choroidal artery supplies the choroid plexus of the:",
+   "options": [
+    "Temporal horn of the lateral ventricle",
+    "Fourth ventricle",
+    "Third ventricle only",
+    "Cerebral aqueduct"
+   ],
+   "answer": 0,
+   "why": "After entering the choroidal fissure it supplies the choroid plexus of the anterior part of the temporal horn.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/19.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 19
+    }
+   ],
+   "notes": [
+    "",
+    "The fourth ventricle's plexus comes from posterior circulation branches.",
+    "The third ventricle plexus is supplied by posterior choroidal branches of the PCA.",
+    "The aqueduct has no choroid plexus."
+   ],
+   "level": "recall",
+   "sec": "s5"
+  },
+  {
+   "q": "The vertebral artery arises from the:",
+   "options": [
+    "Subclavian artery",
+    "Common carotid artery",
+    "Aortic arch directly",
+    "External carotid artery"
+   ],
+   "answer": 0,
+   "why": "Each vertebral artery is a branch of the subclavian artery.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/21.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 21
+    }
+   ],
+   "notes": [
+    "",
+    "The common carotid divides into internal and external carotid arteries.",
+    "A vertebral artery from the arch is a recognised variant, but the rule is the subclavian.",
+    "The external carotid supplies structures outside the skull."
+   ],
+   "level": "recall",
+   "sec": "s6"
+  },
+  {
+   "q": "In its cervical part the vertebral artery passes through the transverse foramina of:",
+   "options": [
+    "C6 to C1",
+    "C7 to C1",
+    "C5 to C2",
+    "All seven cervical vertebrae"
+   ],
+   "answer": 0,
+   "why": "It enters at C6 and ascends to C1, then passes through the foramen magnum.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/21.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 21
+    }
+   ],
+   "notes": [
+    "",
+    "It usually enters at C6, not C7.",
+    "It runs the whole way from C6 to C1.",
+    "C7 has a transverse foramen but the artery does not normally use it."
+   ],
+   "level": "apply",
+   "sec": "s6"
+  },
+  {
+   "q": "The vertebral artery enters the cranial cavity through the:",
+   "options": [
+    "Foramen magnum",
+    "Jugular foramen",
+    "Carotid canal",
+    "Foramen spinosum"
+   ],
+   "answer": 0,
+   "why": "After C1 it turns medially and forwards and enters through the foramen magnum.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/21.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 21
+    }
+   ],
+   "notes": [
+    "",
+    "The jugular foramen carries the internal jugular vein and CN IX, X, XI.",
+    "The carotid canal carries the internal carotid artery.",
+    "The foramen spinosum carries the middle meningeal artery."
+   ],
+   "level": "recall",
+   "sec": "s6"
+  },
+  {
+   "q": "The two vertebral arteries unite to form the basilar artery at the:",
+   "options": [
+    "Pontomedullary (bulbopontine) junction",
+    "Pontomesencephalic sulcus",
+    "Foramen magnum",
+    "Level of the optic chiasm"
+   ],
+   "answer": 0,
+   "why": "They meet in the midline at the bulbopontine sulcus, the pontomedullary junction.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/23.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 23
+    }
+   ],
+   "notes": [
+    "",
+    "At the pontomesencephalic sulcus the basilar artery divides into the two PCAs.",
+    "They are still separate at the foramen magnum.",
+    "The chiasm is far anterior, at the circle of Willis."
+   ],
+   "level": "recall",
+   "sec": "s6"
+  },
+  {
+   "q": "Which artery is a branch of the vertebral artery?",
+   "options": [
+    "Posterior inferior cerebellar artery (PICA)",
+    "Anterior inferior cerebellar artery (AICA)",
+    "Superior cerebellar artery (SCA)",
+    "Internal auditory artery"
+   ],
+   "answer": 0,
+   "why": "PICA arises from the vertebral artery; AICA, SCA and the internal auditory artery come from the basilar.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/23.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 23
+    }
+   ],
+   "notes": [
+    "",
+    "AICA is a branch of the basilar artery.",
+    "SCA arises from the top of the basilar artery.",
+    "The internal auditory (labyrinthine) artery comes from the basilar artery."
+   ],
+   "level": "apply",
+   "sec": "s6"
+  },
+  {
+   "q": "The three major branches of the basilar artery named in the lecture are:",
+   "options": [
+    "AICA, SCA and the internal auditory artery",
+    "PICA, AICA and SCA",
+    "PICA, SCA and the anterior spinal artery",
+    "AICA, PICA and the posterior spinal artery"
+   ],
+   "answer": 0,
+   "why": "The lecture lists anterior inferior cerebellar, superior cerebellar and internal auditory (labyrinthine) arteries.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/24.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 24
+    }
+   ],
+   "notes": [
+    "",
+    "PICA is a vertebral branch, not a basilar one.",
+    "Both PICA and the anterior spinal artery come from the vertebral artery.",
+    "PICA and the posterior spinal artery are vertebral branches."
+   ],
+   "level": "recall",
+   "sec": "s6"
+  },
+  {
+   "q": "The basilar artery lies:",
+   "options": [
+    "In the pontine cistern, behind the clivus and in front of the pons",
+    "Inside the cavernous sinus",
+    "In the interpeduncular fossa only",
+    "Behind the medulla"
+   ],
+   "answer": 0,
+   "why": "It ascends in the basilar groove, in the pontine cistern, posterior to the clivus and anterior to the pons.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/24.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 24
+    }
+   ],
+   "notes": [
+    "",
+    "The cavernous sinus holds the C3 segment of the internal carotid artery.",
+    "The interpeduncular fossa is where it divides, not where it runs.",
+    "It lies in front of the brainstem, not behind."
+   ],
+   "level": "recall",
+   "sec": "s6"
+  },
+  {
+   "q": "The posterior cerebral artery is separated from the superior cerebellar artery by which nerve?",
+   "options": [
+    "Oculomotor nerve (CN III)",
+    "Trochlear nerve (CN IV)",
+    "Trigeminal nerve (CN V)",
+    "Abducens nerve (CN VI)"
+   ],
+   "answer": 0,
+   "why": "CN III passes between the PCA and the SCA; the PCA then runs lateral to the midbrain adjacent to CN IV.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/25.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 25
+    }
+   ],
+   "notes": [
+    "",
+    "CN IV runs alongside the PCA further along its course, but the nerve between the two arteries is CN III.",
+    "CN V leaves the lateral pons.",
+    "CN VI leaves at the pontomedullary junction."
+   ],
+   "level": "apply",
+   "sec": "s6"
+  },
+  {
+   "q": "The basilar artery divides into the two posterior cerebral arteries behind the:",
+   "options": [
+    "Dorsum sellae",
+    "Foramen magnum",
+    "Crista galli",
+    "Internal acoustic meatus"
+   ],
+   "answer": 0,
+   "why": "The bifurcation lies behind the dorsum sellae, at the pontomesencephalic level.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/25.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 25
+    }
+   ],
+   "notes": [
+    "",
+    "The foramen magnum is where the vertebral arteries enter.",
+    "The crista galli is in the anterior cranial fossa.",
+    "The internal acoustic meatus transmits CN VII and VIII."
+   ],
+   "level": "recall",
+   "sec": "s6"
+  },
+  {
+   "q": "Which cerebellar artery supplies the inferior cerebellum and the lateral medulla?",
+   "options": [
+    "PICA",
+    "AICA",
+    "SCA",
+    "The anterior spinal artery"
+   ],
+   "answer": 0,
+   "why": "PICA, from the vertebral artery, supplies the inferior cerebellum and the lateral medulla.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/36.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 36
+    }
+   ],
+   "notes": [
+    "",
+    "AICA supplies the anterior-inferior cerebellum and the lateral pons.",
+    "SCA supplies the superior cerebellum and the upper pons.",
+    "The anterior spinal artery supplies the cord, not the cerebellum."
+   ],
+   "level": "recall",
+   "sec": "s6"
+  },
+  {
+   "q": "The superior cerebellar artery arises from:",
+   "options": [
+    "The top of the basilar artery",
+    "The vertebral artery",
+    "The posterior cerebral artery",
+    "The posterior communicating artery"
+   ],
+   "answer": 0,
+   "why": "SCA arises near the termination of the basilar artery, just below the PCA.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/36.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 36
+    }
+   ],
+   "notes": [
+    "",
+    "The vertebral artery gives PICA.",
+    "The PCA lies just above the SCA but does not give rise to it.",
+    "The posterior communicating artery connects the ICA to the PCA."
+   ],
+   "level": "apply",
+   "sec": "s6"
+  },
+  {
+   "q": "The posterior communicating artery:",
+   "options": [
+    "Completes the circle of Willis posteriorly",
+    "Joins the two anterior cerebral arteries",
+    "Arises from the middle cerebral artery",
+    "Lies inside the fourth ventricle"
+   ],
+   "answer": 0,
+   "why": "It is a long slender vessel from the posterior cerebral artery, medial to the uncus and lateral to the mammillary bodies, which closes the circle behind.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/27.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 27
+    }
+   ],
+   "notes": [
+    "",
+    "That is the anterior communicating artery.",
+    "It is described as arising from the posterior cerebral artery.",
+    "It lies at the base of the brain, not in a ventricle."
+   ],
+   "level": "recall",
+   "sec": "s6"
+  },
+  {
+   "q": "The circle of Willis surrounds which structures?",
+   "options": [
+    "The optic chiasm and the infundibulum",
+    "The midbrain and the pons",
+    "The corpus callosum",
+    "The fourth ventricle"
+   ],
+   "answer": 0,
+   "why": "It is a polygon around the optic chiasm and the infundibulum, within the chiasmatic and interpeduncular cisterns.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/28.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 28
+    }
+   ],
+   "notes": [
+    "",
+    "The circle lies in front of and around the interpeduncular fossa, not around the whole brainstem.",
+    "The corpus callosum is encircled by the anterior cerebral arteries.",
+    "The fourth ventricle is behind the pons."
+   ],
+   "level": "recall",
+   "sec": "s7"
+  },
+  {
+   "q": "The main function of the circle of Willis is to:",
+   "options": [
+    "Keep the brain supplied if one neck artery is blocked",
+    "Drain venous blood from the brain",
+    "Produce cerebrospinal fluid",
+    "Regulate blood pressure"
+   ],
+   "answer": 0,
+   "why": "It unites the carotid and vertebrobasilar systems, so flow can reach the brain even if one supplying artery is injured or occluded.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/29.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 29
+    }
+   ],
+   "notes": [
+    "",
+    "Venous drainage is by the dural sinuses.",
+    "CSF is made by the choroid plexus.",
+    "Blood pressure control is a systemic, not an anatomical, mechanism."
+   ],
+   "level": "apply",
+   "sec": "s7"
+  },
+  {
+   "q": "Beyond the circle of Willis, the cerebral arteries behave as:",
+   "options": [
+    "Terminal arteries without functional anastomoses",
+    "A rich anastomotic network",
+    "Veins",
+    "Capillary beds with no branches"
+   ],
+   "answer": 0,
+   "why": "Past the circle the vessels are terminal arteries; only partially functional superficial communications exist. That is why a blocked branch infarcts its territory.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/29.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 29
+    }
+   ],
+   "notes": [
+    "",
+    "The anastomotic network is the circle itself, not what lies beyond it.",
+    "They remain arteries.",
+    "They branch extensively before reaching capillaries."
+   ],
+   "level": "recall",
+   "sec": "s7"
+  },
+  {
+   "q": "According to the lecture, what proportion of cerebral aneurysms form on the circle of Willis?",
+   "options": [
+    "About 90%",
+    "About 25%",
+    "About 50%",
+    "Under 10%"
+   ],
+   "answer": 0,
+   "why": "The lecture gives 90%. Published series usually put 85–95% of intracranial aneurysms on the anterior part of the circle, with 5–10% posteriorly.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/29.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 29
+    }
+   ],
+   "notes": [
+    "",
+    "Far too low; the circle is the dominant site.",
+    "Still well below the figure given.",
+    "That is roughly the share of the posterior part alone."
+   ],
+   "level": "recall",
+   "sec": "s7"
+  },
+  {
+   "q": "Which artery supplies the medial surface of the frontal and parietal lobes?",
+   "options": [
+    "Anterior cerebral artery",
+    "Middle cerebral artery",
+    "Posterior cerebral artery",
+    "Anterior choroidal artery"
+   ],
+   "answer": 0,
+   "why": "The ACA covers the medial surface, including the leg and foot motor and sensory areas.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/40.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 40
+    }
+   ],
+   "notes": [
+    "",
+    "The MCA covers the lateral surface.",
+    "The PCA supplies the occipital lobe and the inferior temporal surface.",
+    "The anterior choroidal artery supplies deep structures, not this cortex."
+   ],
+   "level": "apply",
+   "sec": "s8"
+  },
+  {
+   "q": "A patient has sudden weakness of the contralateral leg with little arm involvement. Which artery is most likely involved?",
+   "options": [
+    "Anterior cerebral artery",
+    "Middle cerebral artery",
+    "Posterior cerebral artery",
+    "Basilar artery"
+   ],
+   "answer": 0,
+   "why": "The leg and foot areas lie on the medial surface, in ACA territory.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/40.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 40
+    }
+   ],
+   "notes": [
+    "",
+    "An MCA stroke affects the face and arm far more than the leg.",
+    "A PCA stroke causes visual field loss.",
+    "A basilar stroke causes brainstem signs, not an isolated weak leg."
+   ],
+   "level": "recall",
+   "sec": "s8"
+  },
+  {
+   "q": "Occlusion of the posterior cerebral artery typically causes:",
+   "options": [
+    "Contralateral visual field loss",
+    "Isolated leg weakness",
+    "Monocular blindness",
+    "Facial weakness with aphasia"
+   ],
+   "answer": 0,
+   "why": "The PCA supplies the occipital lobe, so its territory is the visual cortex.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/40.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 40
+    }
+   ],
+   "notes": [
+    "",
+    "Leg weakness points to the anterior cerebral artery.",
+    "Sudden blindness in one eye points to the ophthalmic artery.",
+    "Face weakness with aphasia points to the middle cerebral artery."
+   ],
+   "level": "recall",
+   "sec": "s8"
+  },
+  {
+   "q": "The recurrent artery of Heubner arises from the anterior cerebral artery and supplies:",
+   "options": [
+    "The head of the caudate and the anterior limb of the internal capsule",
+    "The posterior limb of the internal capsule",
+    "The thalamus",
+    "The occipital cortex"
+   ],
+   "answer": 0,
+   "why": "Heubner's artery supplies the head of the caudate nucleus, the anterior limb of the internal capsule and parts of the globus pallidus.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/31.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 31
+    }
+   ],
+   "notes": [
+    "",
+    "The posterior limb is lenticulostriate (MCA) territory.",
+    "The thalamus is supplied by thalamoperforating branches of the PCA and PComm.",
+    "The occipital cortex is PCA territory."
+   ],
+   "level": "apply",
+   "sec": "s8"
+  },
+  {
+   "q": "The thalamoperforating arteries arise from:",
+   "options": [
+    "The posterior cerebral and posterior communicating arteries",
+    "The middle cerebral artery",
+    "The anterior cerebral artery",
+    "The anterior choroidal artery"
+   ],
+   "answer": 0,
+   "why": "They come from the PCA or the posterior communicating artery and supply the thalamus, contributing to the posterior limb of the internal capsule.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/31.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 31
+    }
+   ],
+   "notes": [
+    "",
+    "The MCA gives the lenticulostriate arteries.",
+    "The ACA gives the recurrent artery of Heubner.",
+    "The anterior choroidal artery is a branch of the ICA with its own territory."
+   ],
+   "level": "recall",
+   "sec": "s8"
+  },
+  {
+   "q": "Why can a very small infarct in the internal capsule cause a dense hemiplegia?",
+   "options": [
+    "The whole motor traffic of one side is packed into a few millimetres there",
+    "The internal capsule has no neurones",
+    "The capsule is supplied by a rich anastomotic network",
+    "It lies next to the ventricle"
+   ],
+   "answer": 0,
+   "why": "The internal capsule concentrates the descending motor and ascending sensory fibres, and its perforating arteries are end arteries with little collateral flow.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/32.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 32
+    }
+   ],
+   "notes": [
+    "",
+    "It is a dense bundle of fibres, which is precisely the point.",
+    "The opposite is true: these are end arteries with limited collaterals.",
+    "Its position next to the ventricle is not what makes a lesion disabling."
+   ],
+   "level": "recall",
+   "sec": "s8"
+  },
+  {
+   "q": "Which statement about cerebral venous drainage is correct?",
+   "options": [
+    "It does not follow the arterial supply",
+    "It mirrors the arterial supply exactly",
+    "The veins have many valves",
+    "The veins drain into the external jugular vein"
+   ],
+   "answer": 0,
+   "why": "Venous drainage of the brain does not follow the arteries; the veins are thin-walled and valveless and end in the internal jugular vein.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/34.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 34
+    }
+   ],
+   "notes": [
+    "",
+    "The lecture states the opposite.",
+    "Cerebral veins are valveless.",
+    "They drain into the internal jugular vein, via the sigmoid sinus."
+   ],
+   "level": "apply",
+   "sec": "s9"
+  },
+  {
+   "q": "Cerebral veins empty into the dural venous sinuses after piercing the:",
+   "options": [
+    "Arachnoid mater and the meningeal layer of the dura",
+    "Pia mater only",
+    "Skull",
+    "Choroid plexus"
+   ],
+   "answer": 0,
+   "why": "They pierce the arachnoid and the meningeal layer of the dura to reach the sinuses.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/34.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 34
+    }
+   ],
+   "notes": [
+    "",
+    "They cross the subarachnoid space but must also cross the arachnoid and dura.",
+    "They stay inside the cranial cavity.",
+    "The choroid plexus makes CSF and is not on their route."
+   ],
+   "level": "recall",
+   "sec": "s9"
+  },
+  {
+   "q": "The dural venous sinuses ultimately drain into the:",
+   "options": [
+    "Internal jugular veins",
+    "External jugular veins",
+    "Vertebral venous plexus",
+    "Superior vena cava directly"
+   ],
+   "answer": 0,
+   "why": "The sinuses converge on the sigmoid sinus, which becomes continuous with the internal jugular vein.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/34.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 34
+    }
+   ],
+   "notes": [
+    "",
+    "The external jugular drains superficial structures of the head and neck.",
+    "That plexus drains the spinal cord and vertebral column.",
+    "Blood reaches the SVC only after the internal jugular and brachiocephalic veins."
+   ],
+   "level": "recall",
+   "sec": "s9"
+  },
+  {
+   "q": "Which sinus becomes continuous with the internal jugular vein?",
+   "options": [
+    "The sigmoid sinus",
+    "The superior sagittal sinus",
+    "The cavernous sinus",
+    "The inferior petrosal sinus"
+   ],
+   "answer": 0,
+   "why": "The sigmoid sinus is the last sinus before the internal jugular vein.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/35.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 35
+    }
+   ],
+   "notes": [
+    "",
+    "The superior sagittal sinus drains back towards the confluence of sinuses.",
+    "The cavernous sinus drains onwards through the petrosal sinuses.",
+    "The inferior petrosal sinus drains into the internal jugular, but it is the sigmoid that becomes it."
+   ],
+   "level": "apply",
+   "sec": "s9"
+  },
+  {
+   "q": "The great cerebral vein of Galen is:",
+   "options": [
+    "A deep vein draining into the straight sinus",
+    "A superficial cortical vein",
+    "A branch of the internal carotid artery",
+    "Part of the circle of Willis"
+   ],
+   "answer": 0,
+   "why": "It is one of the major deep veins of the brain, formed by the internal cerebral veins and draining into the straight sinus.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/35.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 35
+    }
+   ],
+   "notes": [
+    "",
+    "It belongs to the deep group, not the superficial one.",
+    "It is a vein, not an artery.",
+    "The circle of Willis is arterial."
+   ],
+   "level": "recall",
+   "sec": "s9"
+  },
+  {
+   "q": "The anterior spinal artery supplies:",
+   "options": [
+    "The anterior two-thirds of the spinal cord",
+    "The posterior third of the cord",
+    "The whole cord",
+    "Only the lumbar enlargement"
+   ],
+   "answer": 0,
+   "why": "One anterior spinal artery supplies the anterior two-thirds, carrying the motor pathways and the spinothalamic tracts.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/41.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 41
+    }
+   ],
+   "notes": [
+    "",
+    "The posterior third is supplied by the two posterior spinal arteries.",
+    "No single vessel supplies the whole cord.",
+    "The lumbar enlargement is reinforced by the artery of Adamkiewicz, but the territory is wider."
+   ],
+   "level": "recall",
+   "sec": "s10"
+  },
+  {
+   "q": "How many posterior spinal arteries are there, and what do they supply?",
+   "options": [
+    "Two, supplying the posterior third including the dorsal columns",
+    "One, supplying the posterior third",
+    "Two, supplying the anterior two-thirds",
+    "Three, supplying the whole cord"
+   ],
+   "answer": 0,
+   "why": "Two posterior spinal arteries supply the posterior third of the cord, including the dorsal columns and therefore proprioception.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/41.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 41
+    }
+   ],
+   "notes": [
+    "",
+    "There are two, not one.",
+    "The anterior two-thirds belong to the single anterior spinal artery.",
+    "There are three longitudinal arteries in total, not three posterior ones."
+   ],
+   "level": "apply",
+   "sec": "s10"
+  },
+  {
+   "q": "The anterior and posterior spinal arteries arise from the:",
+   "options": [
+    "Vertebral arteries",
+    "Internal carotid arteries",
+    "Basilar artery",
+    "Aorta directly"
+   ],
+   "answer": 0,
+   "why": "Both arise from the vertebral arteries and are reinforced further down by segmental radicular branches.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/38.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 38
+    }
+   ],
+   "notes": [
+    "",
+    "The internal carotid supplies the brain, not the cord.",
+    "The basilar artery supplies the brainstem and cerebellum.",
+    "The aorta supplies the cord indirectly, through segmental arteries."
+   ],
+   "level": "recall",
+   "sec": "s10"
+  },
+  {
+   "q": "How many pairs of radicular arterial branches supply the roots of the spinal nerves?",
+   "options": [
+    "31",
+    "12",
+    "8",
+    "5"
+   ],
+   "answer": 0,
+   "why": "Segmental arteries — deep cervical, ascending cervical and posterior intercostal — give 31 pairs of radicular branches.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/38.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 38
+    }
+   ],
+   "notes": [
+    "",
+    "12 is the number of thoracic spinal nerve pairs.",
+    "8 is the number of cervical spinal nerve pairs.",
+    "5 is the number of lumbar spinal nerve pairs."
+   ],
+   "level": "recall",
+   "sec": "s10"
+  },
+  {
+   "q": "The artery of Adamkiewicz is:",
+   "options": [
+    "The largest anterior segmental medullary artery, usually left-sided",
+    "A branch of the internal carotid artery",
+    "A vein of the vertebral plexus",
+    "The largest posterior spinal artery"
+   ],
+   "answer": 0,
+   "why": "It is the great anterior segmental medullary artery, usually on the left, usually between T8 and L2, and it reinforces the anterior spinal artery.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/39.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 39
+    }
+   ],
+   "notes": [
+    "",
+    "It arises from a segmental artery of the trunk, not from the carotid.",
+    "It is an artery.",
+    "It joins the anterior, not the posterior, spinal artery."
+   ],
+   "level": "apply",
+   "sec": "s10"
+  },
+  {
+   "q": "The artery of Adamkiewicz usually arises between which vertebral levels?",
+   "options": [
+    "T8 and L2",
+    "C6 and T1",
+    "L3 and L5",
+    "T1 and T4"
+   ],
+   "answer": 0,
+   "why": "Usually between T8 and L2, most often around T9 to T12, and usually on the left.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/39.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 39
+    }
+   ],
+   "notes": [
+    "",
+    "That is the level of the cervicothoracic junction.",
+    "That is below its usual origin.",
+    "That is above its usual origin."
+   ],
+   "level": "recall",
+   "sec": "s10"
+  },
+  {
+   "q": "Damage to the artery of Adamkiewicz is most dangerous because it supplies:",
+   "options": [
+    "The anterior two-thirds of the cord, especially the lumbar enlargement",
+    "The dorsal columns only",
+    "The cauda equina only",
+    "The cervical cord"
+   ],
+   "answer": 0,
+   "why": "It reinforces the anterior spinal artery, so losing it threatens the anterior two-thirds of the cord and above all the lumbar enlargement.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/39.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 39
+    }
+   ],
+   "notes": [
+    "",
+    "The dorsal columns are posterior spinal artery territory.",
+    "It supplies cord, not only the roots of the cauda equina.",
+    "Its usual origin is thoracolumbar, not cervical."
+   ],
+   "level": "recall",
+   "sec": "s10"
+  },
+  {
+   "q": "Which imaging investigation is described as the gold standard for evaluating cerebral vessels?",
+   "options": [
+    "Cerebral arteriography",
+    "CT angiography",
+    "MR angiography",
+    "Plain skull radiograph"
+   ],
+   "answer": 0,
+   "why": "Cerebral arteriography is invasive but remains the gold standard; CTA and MRA are the non-invasive options.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/46.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 46
+    }
+   ],
+   "notes": [
+    "",
+    "CTA is non-invasive and widely used, but not the gold standard here.",
+    "MRA is non-invasive, and likewise not the gold standard.",
+    "A plain radiograph does not show the vessels."
+   ],
+   "level": "apply",
+   "sec": "s11"
+  },
+  {
+   "q": "An arteriovenous malformation is:",
+   "options": [
+    "An abnormal connection between arteries and veins",
+    "A bulge in an arterial wall",
+    "Inflammation of a vessel wall",
+    "A clot in a dural sinus"
+   ],
+   "answer": 0,
+   "why": "An AVM is an abnormal artery-to-vein connection that can bleed.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/45.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 45
+    }
+   ],
+   "notes": [
+    "",
+    "That describes an aneurysm.",
+    "That describes vasculitis.",
+    "That describes venous sinus thrombosis."
+   ],
+   "level": "recall",
+   "sec": "s11"
+  },
+  {
+   "q": "A 68-year-old suddenly has trouble speaking and weakness of the right face and arm. Which artery should you think of first?",
+   "options": [
+    "The left middle cerebral artery",
+    "The right middle cerebral artery",
+    "The left anterior cerebral artery",
+    "The basilar artery"
+   ],
+   "answer": 0,
+   "why": "Face and arm rather than leg points to the lateral surface; speech points to the dominant hemisphere, usually the left; right-sided weakness means a left-sided lesion. That is the left MCA.",
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply-cns/52.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 52
+    }
+   ],
+   "notes": [
+    "",
+    "Right-sided weakness comes from a left-sided lesion.",
+    "The ACA would weaken the leg more than the face and arm.",
+    "A basilar stroke gives brainstem signs, not this pattern."
+   ],
+   "level": "recall",
+   "sec": "s11"
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Which two arterial systems supply the brain?",
+   "back": "The ==internal carotid== (anterior) system and the ==vertebrobasilar== (posterior) system."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "What share of body weight and of cardiac output does the brain take?",
+   "back": "About ==2% of body weight== but ==15–20% of the cardiac output==."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Where does the internal carotid artery begin?",
+   "back": "At the bifurcation of the common carotid artery, at the level of ==C4==."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Name the four segments of the internal carotid artery as the lecture gives them.",
+   "back": "C1 ==cervical==, C2 ==intrapetrous==, C3 ==intracavernous== (carotid siphon), C4 ==cerebral==."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Which branch does the cerebral segment of the ICA give, and where does it go?",
+   "back": "The ==ophthalmic artery==, which follows the optic nerve through the ==optic canal==."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "What are the two terminal branches of the internal carotid artery?",
+   "back": "The ==anterior cerebral== and ==middle cerebral== arteries."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Which artery runs above the optic nerve towards the longitudinal cerebral fissure?",
+   "back": "The ==anterior cerebral artery==."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "What does the anterior cerebral artery supply on the cortex?",
+   "back": "The medial surface of the frontal and parietal lobes — the ==lower limb== motor and sensory areas."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Which artery is the largest terminal branch of the ICA, and where does it run?",
+   "back": "The ==middle cerebral artery==, in the ==Sylvian (lateral) fissure==."
+  },
+  {
+   "id": "x9",
+   "type": "text",
+   "front": "What does the middle cerebral artery supply on the cortex?",
+   "back": "The lateral surface of the hemisphere — the ==face and upper limb== areas and the ==speech areas== (Broca, Wernicke)."
+  },
+  {
+   "id": "x10",
+   "type": "text",
+   "front": "Which arteries supply the lentiform nucleus and the posterior limb of the internal capsule?",
+   "back": "The ==lenticulostriate arteries==, central branches of the middle cerebral artery."
+  },
+  {
+   "id": "x11",
+   "type": "text",
+   "front": "Which artery supplies the head of the caudate and the anterior limb of the internal capsule?",
+   "back": "The ==recurrent artery of Heubner==, from the anterior cerebral artery."
+  },
+  {
+   "id": "x12",
+   "type": "text",
+   "front": "Where does the anterior choroidal artery arise, and what does it supply?",
+   "back": "From the ==posterior wall of the ICA==, just beyond the PComm. It supplies the ==posterior limb of the internal capsule==, optic tract, lateral geniculate body, globus pallidus internus and the choroid plexus of the temporal horn."
+  },
+  {
+   "id": "x13",
+   "type": "text",
+   "front": "Trace the vertebral artery from its origin into the skull.",
+   "back": "From the ==subclavian artery==, through the transverse foramina of ==C6 to C1==, then through the ==foramen magnum==."
+  },
+  {
+   "id": "x14",
+   "type": "text",
+   "front": "Where do the two vertebral arteries unite, and into what?",
+   "back": "At the ==pontomedullary (bulbopontine) junction==, forming the ==basilar artery==."
+  },
+  {
+   "id": "x15",
+   "type": "text",
+   "front": "Name the three major branches of the basilar artery.",
+   "back": "==AICA== (anterior inferior cerebellar), ==SCA== (superior cerebellar) and the ==internal auditory (labyrinthine)== artery."
+  },
+  {
+   "id": "x16",
+   "type": "text",
+   "front": "Which artery supplies the cerebellum from the vertebral artery?",
+   "back": "==PICA== — the posterior inferior cerebellar artery, to the inferior cerebellum and the ==lateral medulla==."
+  },
+  {
+   "id": "x17",
+   "type": "text",
+   "front": "Which nerve separates the posterior cerebral artery from the superior cerebellar artery?",
+   "back": "The ==oculomotor nerve (CN III)==."
+  },
+  {
+   "id": "x18",
+   "type": "text",
+   "front": "What does the posterior cerebral artery supply?",
+   "back": "The ==occipital== and temporal lobes; its central branches reach the thalamus, geniculate bodies and globus pallidus."
+  },
+  {
+   "id": "x19",
+   "type": "text",
+   "front": "Which arteries form the circle of Willis?",
+   "back": "The two ==anterior cerebral== arteries joined by the ==anterior communicating==; the two ==internal carotid== arteries; the two ==posterior communicating== arteries; and the two ==posterior cerebral== arteries."
+  },
+  {
+   "id": "x20",
+   "type": "text",
+   "front": "What does the circle of Willis surround?",
+   "back": "The ==optic chiasm== and the ==infundibulum==, in the chiasmatic and interpeduncular cisterns."
+  },
+  {
+   "id": "x21",
+   "type": "text",
+   "front": "Why does a blocked cortical branch still infarct its territory, despite the circle of Willis?",
+   "back": "Beyond the circle the vessels are ==terminal arteries== with no functional anastomoses — only partial superficial communications."
+  },
+  {
+   "id": "x22",
+   "type": "text",
+   "front": "Where do most cerebral aneurysms form?",
+   "back": "On the ==circle of Willis== — the lecture gives ==90%==. References put 85–95% on its anterior part."
+  },
+  {
+   "id": "x23",
+   "type": "text",
+   "front": "Does cerebral venous drainage follow the arteries?",
+   "back": "==No.== Venous drainage does not follow arterial supply. The veins are ==thin-walled and valveless==."
+  },
+  {
+   "id": "x24",
+   "type": "text",
+   "front": "Trace venous blood out of the brain.",
+   "back": "Cerebral veins → ==dural venous sinuses== → ==sigmoid sinus== → ==internal jugular vein==."
+  },
+  {
+   "id": "x25",
+   "type": "text",
+   "front": "Which vein is the main deep vein of the brain, and where does it drain?",
+   "back": "The ==great cerebral vein of Galen==, into the ==straight sinus==."
+  },
+  {
+   "id": "x26",
+   "type": "text",
+   "front": "How is the spinal cord supplied, and which part does each artery cover?",
+   "back": "One ==anterior spinal artery== → ==anterior two-thirds== (motor, spinothalamic). Two ==posterior spinal arteries== → ==posterior third== (dorsal columns)."
+  },
+  {
+   "id": "x27",
+   "type": "text",
+   "front": "What is the artery of Adamkiewicz?",
+   "back": "The ==largest anterior segmental medullary artery==, usually ==left-sided==, usually ==T8–L2==, reinforcing the anterior spinal artery and the lumbar enlargement."
+  },
+  {
+   "id": "x28",
+   "type": "text",
+   "front": "A patient has sudden speech trouble and right face and arm weakness. Which artery?",
+   "back": "The ==left middle cerebral artery== — face and arm means lateral surface, speech means dominant hemisphere, right-sided weakness means a left-sided lesion."
+  },
+  {
+   "id": "x29",
+   "type": "text",
+   "front": "Which investigation is the gold standard for cerebral vessels?",
+   "back": "==Cerebral arteriography== (invasive). CTA and MRA are the non-invasive options."
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The two systems</strong>: internal carotid = <strong>anterior</strong> (most of the hemispheres, the eye); vertebrobasilar = <strong>posterior</strong> (brainstem, cerebellum, occipital lobe). They meet at the circle of Willis."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Territory in one line</strong>: ACA = <strong>leg</strong>, MCA = <strong>face, arm and speech</strong>, PCA = <strong>vision</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Internal capsule perforators</strong>: lenticulostriate (MCA) → <strong>posterior limb</strong>; Heubner (ACA) → <strong>anterior limb</strong>; thalamoperforating (PCA/PComm) → thalamus. End arteries, so a tiny infarct causes a big deficit."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Vertebral artery route</strong>: subclavian → transverse foramina <strong>C6 to C1</strong> → <strong>foramen magnum</strong> → joins its partner at the <strong>pontomedullary junction</strong> to form the basilar."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Cerebellar three</strong>: <strong>PICA</strong> from the vertebral, <strong>AICA</strong> from the basilar, <strong>SCA</strong> from the top of the basilar."
+  },
+  {
+   "t": "note",
+   "html": "<strong>CN III</strong> runs between the <strong>PCA</strong> and the <strong>SCA</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Beyond the circle of Willis the cerebral arteries are terminal arteries.</strong> That one fact explains why strokes have sharp territories."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Venous drainage does not follow the arteries.</strong> Veins → dural sinuses → <strong>sigmoid</strong> → <strong>internal jugular</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Spinal cord</strong>: one anterior spinal artery → <strong>anterior two-thirds</strong>; two posterior spinal arteries → <strong>posterior third</strong>. <strong>Adamkiewicz</strong>: usually <strong>left</strong>, usually <strong>T8–L2</strong>."
+  }
+ ],
+ "deeper": [
+  {
+   "title": "Why a tiny stroke can paralyse half the body",
+   "html": "<p>The cortex spreads the motor homunculus over a wide surface, so a cortical infarct usually takes a part of the body: a hand, a face, a leg. The <strong>internal capsule</strong> does the opposite — it funnels the whole corticospinal and thalamocortical traffic of one hemisphere through a few millimetres of white matter.</p><p>Now add the blood supply. The capsule is fed by <strong>perforating end arteries</strong>: lenticulostriate from the MCA to the posterior limb, Heubner from the ACA to the anterior limb, thalamoperforating from the PCA and PComm. None of them has a useful neighbour to borrow from. Block one and its small cylinder of tissue dies completely — a <strong>lacunar infarct</strong>.</p><p>So a lesion a few millimetres across, invisible to the naked eye on an early scan, can cause a complete contralateral hemiplegia, while a far larger cortical infarct leaves the patient walking. Size of lesion and size of deficit are not the same question; what matters is how much traffic was passing through.</p>"
+  },
+  {
+   "title": "Two ways to number the carotid, and why both are right",
+   "html": "<p>Your slides divide the internal carotid into <strong>four</strong> segments: cervical, intrapetrous, intracavernous, cerebral. The angiogram on the same slide is labelled <strong>C1 to C7</strong>. That is not a mistake, it is two different jobs.</p><p>The four-part division is the anatomical one, the one <em>Terminologia Anatomica</em> uses: it describes the compartments the artery passes through. It is what a dissection shows you and what an anatomy exam asks for.</p><p>The seven-segment system is <strong>Bouthillier's</strong> (1996): C1 cervical, C2 petrous, C3 lacerum, C4 cavernous, C5 clinoid, C6 ophthalmic, C7 communicating. It was written for people reading angiograms, who need to say exactly where a stenosis or an aneurysm sits, and it is what neurosurgeons and neuroradiologists use.</p><p>Learn the four for the exam. Recognise the seven, because from your first day on a neurology or neurosurgery ward that is the language in the reports.</p>"
+  }
+ ],
+ "resources": [
+  {
+   "title": "Neuroanatomy, Circle of Willis — StatPearls",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534861/",
+   "kind": "Website",
+   "why": "The circle, its branches and its common variants, with the collateral flow explained."
+  },
+  {
+   "title": "Cerebral arterial territories — Radiopaedia",
+   "url": "https://radiopaedia.org/articles/cerebral-arterial-territories",
+   "kind": "Website",
+   "why": "Territory maps on real scans; useful once you can name the arteries."
+  },
+  {
+   "title": "Anatomy, Back, Spinal Cord Arteries — StatPearls",
+   "url": "https://www.statpearls.com/ArticleLibrary/viewarticle/32147",
+   "kind": "Website",
+   "why": "The anterior and posterior spinal arteries, the radicular supply and Adamkiewicz."
+  }
+ ],
+ "checks": [],
+ "sources": [
+  {
+   "name": "Neuroanatomy, Circle of Willis (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK534861/"
+  },
+  {
+   "name": "Internal carotid artery (Radiopaedia)",
+   "url": "https://radiopaedia.org/articles/internal-carotid-artery"
+  },
+  {
+   "name": "Anatomy, Head and Neck, Internal Carotid Arteries (StatPearls)",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK556061/"
+  },
+  {
+   "name": "Anatomy, Back, Spinal Cord Arteries (StatPearls)",
+   "url": "https://www.statpearls.com/ArticleLibrary/viewarticle/32147"
+  },
+  {
+   "name": "Artery of Adamkiewicz (StatPearls)",
+   "url": "https://statpearls.com/point-of-care/17852"
+  },
+  {
+   "name": "Cerebral autoregulation and cerebral blood flow (PMC3944747)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3944747"
+  },
+  {
+   "name": "Biology, physics and genetics of intracranial aneurysm formation (PMC12912909)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12912909/"
+  }
+ ],
+ "verified": "15 Dec 2026"
+};

@@ -1,0 +1,20 @@
+{
+  "_note": "Candidate DermNet pictures for js/data/signs.js, harvested 15 Dec 2026 through the built-in browser. Not shipped. DermNet watermarked images are CC BY-NC-ND 4.0: keep the watermark, do not crop or edit, credit DermNet and link back to the page the picture came from. Prefix every img with https://dermnetnz.org",
+  "clubbing":        { "page": "https://dermnetnz.org/topics/hypertrophic-osteoarthropathy-and-digital-clubbing", "imgs": ["/assets/Uploads/systemic/clubbing3.jpg", "/assets/Uploads/hair-nails-sweat/schamroth.jpg"] },
+  "splinter":        { "page": "https://dermnetnz.org/topics/splinter-haemorrhage", "imgs": ["/assets/Uploads/splinter-haemorrhage-21.jpg", "/assets/Uploads/splinterhaemorrh2.jpg", "/assets/Uploads/splinter-haemorrhage-19.jpg"] },
+  "palmarerythema":  { "page": "https://dermnetnz.org/topics/palmar-erythema", "imgs": ["/assets/Uploads/vascular/palmar-erythema02.jpg", "/assets/Uploads/vascular/palmar-erythema04.jpg"] },
+  "thrush":          { "page": "https://dermnetnz.org/topics/oral-candidiasis", "imgs": ["/assets/Uploads/fungal/oral-thrush.jpg", "/assets/Uploads/fungal/candor.jpg", "/assets/Uploads/fungal/ocan1.jpg"] },
+  "versicolor":      { "page": "https://dermnetnz.org/topics/pityriasis-versicolor", "imgs": ["/assets/Uploads/fungal/pitver1.jpg", "/assets/Uploads/fungal/pityriasis-versicolor/3481.jpg", "/assets/Uploads/fungal/pityriasis-versicolor/3505.jpg"] },
+  "tinea":           { "page": "https://dermnetnz.org/topics/tinea-corporis", "imgs": ["/assets/Uploads/fungal/tincorp16.jpg", "/assets/Uploads/fungal/tincorp18.jpg", "/assets/Uploads/fungal/tincorp15.jpg"] },
+  "zoster":          { "page": "https://dermnetnz.org/topics/herpes-zoster", "imgs": ["/assets/Uploads/viral/zoster-13.jpg", "/assets/Uploads/viral/zoster-12.jpg", "/assets/Uploads/viral/zoster-14.jpg"] },
+  "erythemanodosum": { "page": "https://dermnetnz.org/topics/erythema-nodosum", "imgs": ["/assets/Uploads/vascular/en1.jpg", "/assets/Uploads/doctors/systemic/images/en2.jpg"] },
+  "measles":         { "page": "https://dermnetnz.org/topics/measles", "imgs": ["/assets/Uploads/viral/measles01.jpg", "/assets/Uploads/viral/measles03.jpg", "/assets/Uploads/viral/w/measles-28.jpg"] },
+  "melanoma":        { "page": "https://dermnetnz.org/topics/melanoma", "imgs": ["/assets/Uploads/melanoma-abcds-23.jpg", "/assets/Uploads/doctors/lesions/images/acrolent.jpg"] },
+  "malar":           { "page": "https://dermnetnz.org/topics/systemic-lupus-erythematosus", "imgs": ["/assets/Uploads/immune/sle-05.jpg", "/assets/Uploads/immune/w/sle-23.jpg"] },
+  "strawberry":      { "page": "https://dermnetnz.org/topics/scarlet-fever", "imgs": ["/assets/Uploads/bacterial/scarlet-fever.jpg", "/assets/Uploads/bacterial/scarlatina2.jpg"] },
+  "_still_to_find": {
+    "no_dermnet_topic": ["jaundice", "xanthelasma", "koilonychia", "spider naevi", "cutaneous leishmaniasis", "glossitis", "gynaecomastia", "cyanosis", "tache noire", "pitting oedema", "Osler nodes", "Janeway lesions", "caput medusae"],
+    "where_to_look": "Wikimedia Commons (CC BY / CC BY-SA / public domain) for the non-skin signs: clubbing, JVP, goitre, barrel chest, exophthalmos, caput medusae, koilonychia. PMC open-access CC BY articles for tache noire and cutaneous leishmaniasis. Check DermNet again by site search in the browser, since its search is client-rendered and cannot be fetched.",
+    "checked_and_404_on_dermnet": ["jaundice", "xanthelasmas", "koilonychia", "subacute-bacterial-endocarditis", "spider-telangiectasia", "cutaneous-leishmaniasis", "glossitis", "gynaecomastia", "cyanosis", "clubbing", "mediterranean-spotted-fever", "rickettsial-infection", "oedema"]
+  }
+}

@@ -338,6 +338,7 @@ SINA.subjects.push(
         { id: "genetics1-translation", title: "Gene expression: translation" },
         { id: "genetics1-mutation", title: "Gene mutation" },
         { id: "genetics1-chromosomal", title: "Chromosomal anomalies: detection and characterisation" },
+        { id: "genetics1-diagnostic-techniques", title: "Genetic diagnostic techniques: cytogenetic and molecular approaches" },
         { id: "genetics1-heredity", title: "Hereditary disease transmission" }
       ]}
     ]},

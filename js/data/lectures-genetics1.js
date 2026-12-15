@@ -1,4 +1,4 @@
-/* genetics1: 9 lectures, merged for upload. Edit the source files, not this one. */
+/* genetics1: 10 lectures, merged for upload. Edit the source files, not this one. */
 window.SINA = window.SINA || {subjects:[], lectures:{}};
 SINA.lectures["genetics1-intro"] = {
  "id": "genetics1-intro",
@@ -14775,6 +14775,1311 @@ SINA.lectures["genetics1-chromosomal"] = {
  }
 };
 window.SINA = window.SINA || {subjects:[], lectures:{}};
+SINA.lectures["genetics1-diagnostic-techniques"] = {
+ "id": "genetics1-diagnostic-techniques",
+ "subject": "genetics1",
+ "group": "Molecular genetics",
+ "title": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+ "sourceFile": "Chapter 9 Techniques for Detection & Characterization.pdf (Molecular Genetics, Pr. Amal Oudghiri)",
+ "sourcePdf": "files/src/genetics1-diagnostic-techniques.pdf",
+ "buildNote": "<strong>Built from the lecture slides.</strong> Slides that only show pictures are covered in outline. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Cytogenetics and why we test",
+   "html": "<p><strong>Cytogenetics</strong> is the study of chromosomes: their <strong>structure</strong>, <strong>function</strong> and <strong>number</strong>. It is used to diagnose and manage <strong>genetic disorders</strong>, <strong>birth defects</strong> and <strong>cancers</strong>. A karyotype is asked for to identify chromosomal abnormalities in genetic disorders, to diagnose certain cancers, to find chromosomal abnormalities during pregnancy, and to investigate <strong>miscarriages or infertility</strong>.</p><table><tr><th>Era</th><th>Landmarks on the slide</th></tr><tr><td>Pre-banding (1879 to 1970)</td><td>1956: human cells have 46 chromosomes. 1959: first numerical anomalies, Down, Turner and Klinefelter syndromes. 1960: Philadelphia chromosome in CML, first human chromosome nomenclature</td></tr><tr><td>Banding (from 1970)</td><td>1970: Q and C banding. 1975: DNA sequencing by dideoxy chain termination. 1976: high-resolution G-banding</td></tr><tr><td>Molecular cytogenetics (from 1986, ongoing)</td><td>1986: interphase FISH. 1990: translocations found by interphase FISH. 1992: CGH. 1996: multicolour FISH. 1998: array CGH, with BAC clones. 2005: whole-genome oligonucleotide array CGH. 2008: next-generation sequencing</td></tr></table><p>The five techniques of the lecture go from the whole chromosome to the single base: <strong>karyotype</strong>, <strong>FISH</strong>, <strong>chromosomal microarray (CMA)</strong>, <strong>MLPA</strong> and <strong>next-generation sequencing (NGS)</strong>.</p>"
+  },
+  {
+   "id": "s1",
+   "title": "Biological samples",
+   "html": "<table><tr><th>Technique</th><th>Common samples</th><th>Prenatal samples</th></tr><tr><td>Karyotype</td><td>Peripheral blood (lymphocytes), <strong>bone marrow</strong>, tissue</td><td rowspan='5'>Amniotic fluid (amniocentesis) and chorionic villi, for every technique</td></tr><tr><td>FISH</td><td>Peripheral blood, <strong>bone marrow</strong>, tissue, tumour cells</td></tr><tr><td>CMA</td><td>DNA extracted from peripheral blood or tissue</td></tr><tr><td>MLPA</td><td>DNA extracted from peripheral blood or other tissues</td></tr><tr><td>NGS</td><td>DNA from peripheral blood, <strong>saliva</strong>, <strong>buccal cells</strong> or tissue, depending on the test</td></tr></table><p>Karyotype and FISH work on <strong>cells</strong>. CMA, MLPA and NGS work on <strong>extracted DNA</strong>. In hemato-oncology, a heparinised <strong>bone marrow aspirate</strong> is centrifuged and its buffy coat (nuclear cells) is cultured for 24, 48 or 72 hours, unstimulated or with B- or T-cell stimulation. Metaphase spreads are karyotyped on <strong>20 to 30 cells</strong> (conventional cytogenetics). Interphase FISH counts about <strong>200 cells</strong> and also works on bone marrow smears and on tissue imprints or paraffin sections (molecular cytogenetics).</p>"
+  },
+  {
+   "id": "s2",
+   "title": "Karyotype",
+   "html": "<ul><li><strong>Low resolution, 5 to 10 Mb</strong>, but a view of the whole genome.</li><li>Detects <strong>numerical</strong> anomalies (trisomies, monosomies, e.g. trisomy 21) and large <strong>structural</strong> ones: inversions, translocations, deletions, duplications. It detects <strong>balanced</strong> rearrangements.</li><li><strong>Requires viable dividing cells</strong> in metaphase, so usually a cell culture.</li><li>Conventional banding gives about <strong>400 to 550</strong> bands per haploid set, high-resolution banding about <strong>550 to 850</strong>.</li></ul><p><strong>Blood karyotype, step by step:</strong> blood with an anticoagulant, culture with a <strong>mitogen for 72 hours at 37 °C</strong>, <strong>colcemid</strong> to arrest division at metaphase, centrifuge, <strong>hypotonic solution</strong> to burst red cells and swell white cells, centrifuge, <strong>methanol and acetic acid</strong> to fix, centrifuge, drops on a slide, dry, stain, then analyse. In the lab: sample reception, processing and Trypsin-Giemsa banding, image capture and analysis, report with genetic counselling recommendations.</p><table><tr><th>Banding</th><th>Principle</th></tr><tr><td>G-banding</td><td>Giemsa, the standard method for routine karyotyping</td></tr><tr><td>Q-banding</td><td>Fluorescent quinacrine, fluorescent bands</td></tr><tr><td>R-banding</td><td>Pattern opposite to G-banding, useful for chromosome ends</td></tr><tr><td>C-banding</td><td>Constitutive heterochromatin, especially centromeric regions</td></tr><tr><td>NOR staining</td><td>Nucleolar organiser regions on certain acrocentric chromosomes</td></tr></table><p><strong>Limits:</strong> misses small alterations under about 5 Mb, usually needs culture, may miss <strong>low-level mosaicism</strong>. <strong>Strength:</strong> finds unexpected abnormalities anywhere in the genome.</p>"
+  },
+  {
+   "id": "s3",
+   "title": "Fluorescence in situ hybridisation (FISH)",
+   "html": "<ul><li><strong>Targeted</strong>: fluorescently labelled DNA probes chosen in advance for a region, so it needs a hypothesis.</li><li><strong>Medium resolution, 100 kb to 1 Mb</strong>, set by the probe design.</li><li>Detects <strong>microdeletions and microduplications</strong>, specific rearrangements such as <strong>gene fusions</strong>, and aneuploidies <strong>rapidly in interphase nuclei</strong>, without culture.</li></ul><p>Steps: prepare the target and denature it, label and denature the probe, <strong>hybridise</strong>, wash, read under the fluorescence microscope. Probes can paint a whole chromosome or a single locus.</p><table><tr><th>Probe</th><th>Example</th><th>Cut-off</th></tr><tr><td>Dual colour</td><td>del(17)(p13), TP53 loss</td><td>15 to 20%</td></tr><tr><td>Dual colour</td><td>Gain of 1q</td><td>3 to 5%</td></tr><tr><td>Break-apart</td><td>MYC rearrangement, t(8;14)</td><td>3 to 5%</td></tr><tr><td>Dual fusion</td><td>t(11;14), CCND1-IGH</td><td>2 to 3%</td></tr></table><p><strong>Limits:</strong> needs specific probes, is not genome-wide, misses everything outside the probed regions, and cannot detect most <strong>point mutations</strong>.</p>"
+  },
+  {
+   "id": "s4",
+   "title": "Chromosomal microarray (CMA)",
+   "html": "<ul><li><strong>Genome-wide</strong> analysis of <strong>copy-number variants (CNVs)</strong>: it measures DNA dosage across the genome.</li><li><strong>High resolution, 10 to 50 kb</strong>, depending on the platform and the region.</li><li>Detects <strong>submicroscopic deletions and duplications</strong>, and with SNP arrays <strong>regions of homozygosity</strong>, which may suggest <strong>uniparental disomy</strong>.</li><li><strong>First-line test</strong> for developmental delay, autism spectrum disorder and intellectual disability.</li><li>Does <strong>not</strong> need dividing cells.</li></ul><p>Patient DNA (green) and reference DNA (red) are fragmented, labelled and hybridised to probes fixed on the array. 2 copies against 2 is normal, 3 against 2 a gain, 1 against 2 a loss, shown as a rise or fall of the log2 ratio along the chromosome.</p><p><strong>Limits:</strong> no balanced translocations or inversions, as the amount of DNA is unchanged. Misses most point mutations, may miss low-level mosaicism, and <strong>cannot tell where a duplicated segment sits</strong>.</p>"
+  },
+  {
+   "id": "s5",
+   "title": "MLPA",
+   "html": "<ul><li><strong>Multiplex ligation-dependent probe amplification</strong>: <strong>targeted</strong> analysis of copy-number changes in selected genes or regions.</li><li>High sensitivity for <strong>exon-level deletions and duplications</strong>.</li><li><strong>Multiplex</strong>: many target sequences in one reaction.</li><li><strong>Rapid and cost-effective</strong>, needs only small amounts of DNA, no cell culture.</li><li>Used in single-gene disorders: copy-number variants of <strong>DMD</strong>, <strong>BRCA1/BRCA2</strong> and <strong>MSH2</strong>. On the slide, exon deletions in a Duchenne muscular dystrophy patient appear as missing peaks.</li></ul><p><strong>Limits:</strong> restricted to probe-covered regions, so it needs prior knowledge of the gene. Does not detect most balanced rearrangements or point mutations. <strong>Variants at probe-binding sites can give false positives.</strong> Cannot define the exact size or location of a deletion or duplication.</p>"
+  },
+  {
+   "id": "s6",
+   "title": "Next-generation sequencing (NGS)",
+   "html": "<ul><li>Detects <strong>single nucleotide variants (SNVs)</strong> and small <strong>indels</strong>, and small CNVs depending on coverage.</li><li><strong>Nucleotide-level</strong> resolution, as targeted panels, whole exome or whole genome.</li><li>Many genes at once, high throughput and sensitivity: helps in <strong>genetically heterogeneous</strong> disorders and can find unsuspected variants.</li><li><strong>Complements</strong> CMA and the karyotype.</li></ul><p>Workflow: DNA extraction, library preparation, sequencing, then analysis (aligning reads and calling variants).</p><p><strong>Limits:</strong> limited for large structural anomalies, structural variant detection depends on the method and pipeline, <strong>variants of uncertain significance (VUS)</strong> complicate interpretation, <strong>repeat expansions</strong> and complex regions are hard, specialised bioinformatics is needed, and it can produce <strong>incidental or secondary findings</strong>, e.g. a hereditary cancer variant found while testing for a neurological disorder.</p>"
+  },
+  {
+   "id": "s7",
+   "title": "Choosing the right test",
+   "html": "<table><tr><th>Technique</th><th>Scope</th><th>Resolution</th><th>Detects</th><th>Misses</th></tr><tr><td>Karyotype</td><td>Whole genome</td><td>Low, 5 to 10 Mb</td><td>Aneuploidy, large rearrangements, balanced ones included</td><td>Changes under 5 Mb, needs dividing cells</td></tr><tr><td>FISH</td><td>Targeted loci</td><td>About 100 kb to 1 Mb</td><td>Aneuploidy, microdeletions, translocations, gene rearrangements, fast on interphase cells</td><td>Anything not probed</td></tr><tr><td>CMA</td><td>Genome-wide</td><td>About 10 to 50 kb</td><td>CNVs, regions of homozygosity</td><td>Balanced rearrangements, low-level mosaicism</td></tr><tr><td>MLPA</td><td>Gene or exon</td><td>Single exons</td><td>Exonic deletions and duplications, fast and cheap</td><td>Novel or genome-wide anomalies</td></tr><tr><td>NGS</td><td>Panel, exome, genome</td><td>1 bp</td><td>SNVs, small indels, small CNVs</td><td>Large rearrangements, balanced translocations, whole-chromosome aneuploidy</td></tr></table><p>The test follows the question: suspected aneuploidy or balanced rearrangement, karyotype. A known region or a fast answer, FISH. Developmental delay or intellectual disability, CMA first. Exon deletions in a known gene, MLPA. Point mutations or many candidate genes, NGS.</p>"
+  }
+ ],
+ "exam": [
+  "Cytogenetics: chromosome structure, function and number, for genetic disorders, birth defects and cancers.",
+  "Prenatal samples for all five techniques: amniotic fluid and chorionic villi.",
+  "Bone marrow for karyotype and FISH. Saliva and buccal cells for NGS.",
+  "Karyotype 5-10 Mb, whole genome, needs metaphase cells, sees balanced rearrangements.",
+  "Culture with mitogen 72 h at 37 °C, colcemid, hypotonic, methanol-acetic acid fixative.",
+  "G-banding routine, Q fluorescent, R opposite of G, C centromeric heterochromatin, NOR acrocentrics.",
+  "FISH 100 kb-1 Mb, targeted, interphase without culture, no point mutations.",
+  "CMA 10-50 kb, genome-wide CNVs, ROH, first line in developmental delay. No balanced rearrangements, no position of a duplication.",
+  "MLPA exon-level, multiplex, cheap. DMD, BRCA1/2, MSH2. Probe-site variants give false positives.",
+  "NGS 1 bp: SNVs, indels. VUS, incidental findings, poor on repeat expansions."
+ ],
+ "mcqs": [
+  {
+   "q": "Cytogenetics :",
+   "options": [
+    "Studies the structure, function and number of chromosomes",
+    "Is used to diagnose and manage cancers",
+    "Only studies the nucleotide sequence of single genes",
+    "Is used to investigate miscarriages and infertility",
+    "Became molecular with the arrival of interphase FISH in the 1980s"
+   ],
+   "answers": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "Cytogenetics is the study of chromosomes, their structure, function and number, used to diagnose and manage genetic disorders, birth defects and cancers. Karyotypes are asked for in pregnancy, cancers, genetic disorders, miscarriages and infertility. The molecular cytogenetics era starts in 1986 with interphase FISH. Reading single-gene sequences is the job of sequencing, not chromosome analysis.",
+   "notes": [
+    "Slide 3 gives exactly these three.",
+    "Slide 3: genetic disorders, birth defects and cancers. Slide 4 adds the diagnosis of certain cancers.",
+    "Base-by-base reading of genes is sequencing, NGS or Sanger, not chromosome study.",
+    "Slide 4 lists investigating miscarriages or infertility as a reason for a karyotype.",
+    "On the timeline the molecular cytogenetics era starts in 1986 with interphase FISH."
+   ],
+   "tags": [
+    "cytogenetics - definition and uses"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/03.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 3
+    },
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/04.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 4
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which event on the timeline came FIRST?",
+   "options": [
+    "The Philadelphia chromosome in chronic myeloid leukaemia",
+    "Interphase FISH",
+    "Array CGH",
+    "Next-generation sequencing"
+   ],
+   "answer": 0,
+   "why": "The pre-banding era gave the first big findings: 46 chromosomes in 1956, Down, Turner and Klinefelter syndromes in 1959, the Philadelphia chromosome in CML in 1960. Interphase FISH followed in 1986, array CGH in 1998 and NGS in 2008.",
+   "notes": [
+    "1960, in the pre-banding era.",
+    "1986, the start of the molecular cytogenetics era.",
+    "1998, with BAC clones.",
+    "2008, the most recent landmark on the slide."
+   ],
+   "tags": [
+    "cytogenetics - timeline"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/03.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 3
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "For prenatal diagnosis, the samples listed in the lecture are :",
+   "options": [
+    "Amniotic fluid",
+    "Chorionic villi",
+    "Maternal saliva",
+    "Buccal cells of the mother",
+    "The same for karyotype, FISH, CMA, MLPA and NGS"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "The samples table gives amniotic fluid and chorionic villi as prenatal samples for every one of the five techniques. Fetal cells come from amniocentesis or a chorionic villus biopsy. Saliva and buccal cells sample the mother herself, not the fetus.",
+   "notes": [
+    "Taken by amniocentesis, picture 2 on slide 6.",
+    "Taken by chorionic villus sampling, picture 3 on slide 6.",
+    "Saliva would test the mother's own DNA, not the fetus.",
+    "Buccal cells are listed for NGS on the patient, not as a prenatal sample.",
+    "Slide 7: the prenatal column is the same on every row."
+   ],
+   "tags": [
+    "samples - prenatal"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/06.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 6
+    },
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/07.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 7
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Saliva or buccal cells are listed as a possible sample for which technique?",
+   "options": [
+    "Next-generation sequencing",
+    "Karyotype",
+    "FISH",
+    "Bone marrow cytogenetics"
+   ],
+   "answer": 0,
+   "why": "Sequencing only needs DNA, and saliva or a cheek swab gives enough of it. A karyotype needs living cells that can divide in culture, and FISH in the lecture is done on blood, bone marrow, tissue or tumour cells.",
+   "notes": [
+    "Slide 7 highlights saliva and buccal cells on the NGS row.",
+    "Needs dividing lymphocytes or marrow cells, not saliva.",
+    "Listed on blood, bone marrow, tissue and tumour cells.",
+    "Bone marrow is a sample, not a test, and it is used for karyotype and FISH."
+   ],
+   "tags": [
+    "samples - NGS"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/07.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 7
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In a patient with a haematological cancer, a bone marrow aspirate :",
+   "options": [
+    "Can be used for a karyotype",
+    "Can be used for FISH",
+    "Gives metaphase spreads after culture",
+    "Is karyotyped on about 200 metaphases",
+    "Is analysed by interphase FISH on about 200 nuclei"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Bone marrow is highlighted as a sample for both karyotype and FISH. On the workflow slide the buffy coat is cultured, metaphase spreads are karyotyped on 20 to 30 cells, and interphase FISH counts about 200 nuclei, also on smears or paraffin sections.",
+   "notes": [
+    "Slide 7, karyotype row.",
+    "Slide 7, FISH row.",
+    "Slide 5: cell culture, harvest, fixation and spreading give the metaphases.",
+    "Metaphase analysis is 20 to 30 cells. 200 is the interphase FISH count.",
+    "Slide 5: interphase FISH analysis, 200 cells."
+   ],
+   "tags": [
+    "samples - bone marrow"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/05.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 5
+    },
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/07.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 7
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A conventional karyotype :",
+   "options": [
+    "Has a resolution of about 5 to 10 Mb",
+    "Usually needs a cell culture",
+    "Can miss low-level mosaicism",
+    "Is a targeted test that needs a hypothesis",
+    "Can identify an unexpected abnormality anywhere in the genome"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "The karyotype looks at all chromosomes, so it can find something nobody suspected, but only large changes, from about 5 to 10 Mb. Metaphases come from dividing cells, so it usually needs culture, and with 20 to 30 cells counted a small abnormal clone can be missed.",
+   "notes": [
+    "Slides 9 and 14.",
+    "Slide 14, limitations.",
+    "Slide 14: may miss low-level mosaicism, because only a limited number of cells is counted.",
+    "That describes FISH or MLPA. The karyotype is genome-wide.",
+    "Slide 14, advantages."
+   ],
+   "tags": [
+    "karyotype - advantages and limits"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/09.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 9
+    },
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/14.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 14
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In a blood karyotype, colcemid is added to :",
+   "options": [
+    "Stop cell division at metaphase",
+    "Stimulate lymphocytes to divide",
+    "Burst the red blood cells",
+    "Fix the cells before spreading"
+   ],
+   "answer": 0,
+   "why": "The order on the slide: a mitogen makes lymphocytes divide over 72 hours at 37 °C, colcemid then blocks them in metaphase when chromosomes are most condensed, a hypotonic solution bursts red cells and swells white cells, and methanol with acetic acid fixes them.",
+   "notes": [
+    "Colcemid blocks the spindle so cells pile up in metaphase.",
+    "That is the mitogen in the culture medium.",
+    "That is the hypotonic solution.",
+    "That is methanol and acetic acid."
+   ],
+   "tags": [
+    "karyotype - workflow"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/11.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 11
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In a blood karyotype, a hypotonic solution is used to :",
+   "options": [
+    "Rupture red cells and swell white cells so the chromosomes spread",
+    "Arrest the cells at metaphase",
+    "Stain the chromosome bands",
+    "Make lymphocytes divide"
+   ],
+   "answer": 0,
+   "why": "Water enters the cells in a hypotonic medium. Red cells burst and white cells swell, which spreads their chromosomes apart when the drops hit the slide. Colcemid arrests metaphase, the mitogen drives division, and Giemsa stains the bands.",
+   "notes": [
+    "Slide 11.",
+    "That is colcemid.",
+    "That is the stain, Giemsa for G-banding.",
+    "That is the mitogen during the 72 hours of culture."
+   ],
+   "tags": [
+    "karyotype - workflow"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/11.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 11
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Before a blood karyotype, lymphocytes are cultured with a mitogen for about :",
+   "options": [
+    "72 hours at 37 °C",
+    "10 minutes at room temperature",
+    "24 days at 4 °C",
+    "2 hours at 56 °C"
+   ],
+   "answer": 0,
+   "why": "Circulating lymphocytes do not divide by themselves. A mitogen stimulates them for about 72 hours at body temperature, 37 °C, so that enough cells reach metaphase.",
+   "notes": [
+    "Slide 11.",
+    "Far too short for cells to enter division.",
+    "Cells do not divide in the cold.",
+    "56 °C would kill the cells."
+   ],
+   "tags": [
+    "karyotype - workflow"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/11.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 11
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The standard banding method for routine karyotyping is :",
+   "options": [
+    "G-banding",
+    "Q-banding",
+    "C-banding",
+    "NOR staining"
+   ],
+   "answer": 0,
+   "why": "G-banding with Giemsa, after trypsin treatment, is the routine method. Q-banding uses fluorescent quinacrine, C-banding stains centromeric heterochromatin, and NOR staining shows the nucleolar organiser regions.",
+   "notes": [
+    "Slide 12: the standard method for routine karyotyping.",
+    "Fluorescent quinacrine bands, not the routine method.",
+    "Only constitutive heterochromatin, mostly centromeric.",
+    "Only nucleolar organiser regions on some acrocentrics."
+   ],
+   "tags": [
+    "karyotype - banding"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/12.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 12
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A banding pattern opposite to G-banding, useful to study the ends of chromosomes, is :",
+   "options": [
+    "R-banding",
+    "Q-banding",
+    "C-banding",
+    "NOR staining"
+   ],
+   "answer": 0,
+   "why": "R stands for reverse: bands that are dark in G-banding are light in R-banding. This makes the usually pale chromosome ends easier to see.",
+   "notes": [
+    "Slide 12.",
+    "Quinacrine fluorescence, similar to G-bands.",
+    "Stains centromeric heterochromatin.",
+    "Stains nucleolar organiser regions."
+   ],
+   "tags": [
+    "karyotype - banding"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/12.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 12
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Regarding banding techniques :",
+   "options": [
+    "C-banding stains constitutive heterochromatin, especially at centromeres",
+    "NOR staining highlights nucleolar organiser regions on certain acrocentric chromosomes",
+    "Q-banding uses fluorescent quinacrine",
+    "Conventional banding gives about 550 to 850 bands per haploid set",
+    "High-resolution banding gives about 550 to 850 bands per haploid set"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "C-banding, NOR and Q-banding are matched to their principle on slide 12. The band count rises with resolution: about 400 to 550 bands with conventional banding, 550 to 850 with high-resolution banding.",
+   "notes": [
+    "Slide 12.",
+    "Slide 12. The acrocentrics are 13, 14, 15, 21 and 22.",
+    "Slide 12.",
+    "Conventional banding is about 400 to 550 bands. 550 to 850 is high resolution.",
+    "Slide 9."
+   ],
+   "tags": [
+    "karyotype - banding"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/09.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 9
+    },
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/12.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 12
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "FISH :",
+   "options": [
+    "Uses fluorescently labelled DNA probes",
+    "Has a resolution of about 100 kb to 1 Mb, set by the probe",
+    "Can be done on interphase nuclei without culture",
+    "Analyses the whole genome in one test",
+    "Can detect most point mutations"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "FISH hybridises a labelled probe to a chosen region, so its resolution depends on the probe, about 100 kb to 1 Mb. Because the probe binds DNA in any cell, interphase nuclei can be read without culture. It only sees the region probed, and a single changed base is far too small for it.",
+   "notes": [
+    "Slide 15.",
+    "Slide 15.",
+    "Slides 15 and 17: interphase FISH, no cell culture.",
+    "Slide 17: does not provide genome-wide analysis.",
+    "Slide 17: cannot detect most point mutations."
+   ],
+   "tags": [
+    "FISH - principle and limits"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/15.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 15
+    },
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/17.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 17
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Why can FISH give an answer faster than a karyotype?",
+   "options": [
+    "It can read nuclei in interphase, so no cell culture is needed",
+    "It analyses the whole genome at once",
+    "It uses a cheaper stain",
+    "It does not need a microscope"
+   ],
+   "answer": 0,
+   "why": "A karyotype has to wait days for cells to divide in culture. FISH probes bind DNA in non-dividing interphase nuclei, so a sample can be read the same day or the next.",
+   "notes": [
+    "Slides 15 and 17.",
+    "FISH is targeted, not genome-wide.",
+    "Speed comes from skipping culture, not from the stain.",
+    "It needs a fluorescence microscope."
+   ],
+   "tags": [
+    "FISH - interphase"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/15.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 15
+    },
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/17.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 17
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "On the FISH slide, which probe design detects a MYC rearrangement such as t(8;14)?",
+   "options": [
+    "Break-apart probe",
+    "Whole chromosome painting probe",
+    "A single colour centromeric probe",
+    "A microarray probe"
+   ],
+   "answer": 0,
+   "why": "A break-apart probe has two colours on either side of one gene. When the gene is rearranged, the two signals split apart in the nucleus, whatever the partner chromosome. Slide 16 uses it for MYC.",
+   "notes": [
+    "Slide 16, break apart DCBA, cut-off 3 to 5%.",
+    "Paints a whole chromosome, not a break in one gene.",
+    "Counts a chromosome, does not show a break inside a gene.",
+    "Not a FISH probe."
+   ],
+   "tags": [
+    "FISH - probe types"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/16.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 16
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "On the FISH slide, which aberration has the HIGHEST cut-off for a positive result?",
+   "options": [
+    "TP53 deletion on 17p, 15 to 20%",
+    "Gain of 1q, 3 to 5%",
+    "MYC break-apart, 3 to 5%",
+    "CCND1-IGH dual fusion, 2 to 3%"
+   ],
+   "answer": 0,
+   "why": "With a deletion, some normal nuclei also show a missing signal by chance, because of overlapping or weak spots, so the cut-off must be high. A fusion signal almost never appears by chance, so its cut-off is the lowest.",
+   "notes": [
+    "Slide 16.",
+    "Slide 16, 3 to 5%.",
+    "Slide 16, 3 to 5%.",
+    "Slide 16, the lowest at 2 to 3%."
+   ],
+   "tags": [
+    "FISH - detection limits"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/16.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 16
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Chromosomal microarray :",
+   "options": [
+    "Analyses copy-number variants across the whole genome",
+    "Has a resolution of about 10 to 50 kb",
+    "Needs dividing cells in metaphase",
+    "Can show regions of homozygosity with SNP arrays",
+    "Can locate where a duplicated segment has been inserted"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "CMA measures DNA dosage genome-wide at 10 to 50 kb, on extracted DNA, so no dividing cells are needed. SNP arrays also show regions of homozygosity, which may suggest uniparental disomy. It counts copies but does not say where an extra copy sits.",
+   "notes": [
+    "Slide 18.",
+    "Slide 18.",
+    "Slide 20: does not require dividing cells.",
+    "Slide 18.",
+    "Slide 20: cannot determine the physical location of duplicated DNA."
+   ],
+   "tags": [
+    "CMA - principle and limits"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/18.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 18
+    },
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/20.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 20
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A long region of homozygosity on a SNP array may suggest :",
+   "options": [
+    "Uniparental disomy",
+    "A balanced translocation",
+    "A point mutation",
+    "A trisomy seen as a gain of 3 against 2"
+   ],
+   "answer": 0,
+   "why": "When both copies of a region come from the same parent, the SNPs along it are all homozygous. The slide says such regions may suggest uniparental disomy.",
+   "notes": [
+    "Slide 18.",
+    "Balanced rearrangements do not change dosage or genotype and are not seen.",
+    "A single changed base is beyond array resolution.",
+    "A gain is a dosage change, not a run of homozygosity."
+   ],
+   "tags": [
+    "CMA - homozygosity"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/18.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 18
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "CMA cannot detect a balanced reciprocal translocation because :",
+   "options": [
+    "The amount of DNA is unchanged",
+    "The resolution is too low",
+    "It needs dividing cells",
+    "It only reads exons"
+   ],
+   "answer": 0,
+   "why": "An array measures how much DNA of each region there is. In a balanced translocation, pieces swap places without gain or loss, so every region still gives 2 against 2.",
+   "notes": [
+    "Slides 18 and 20.",
+    "Its resolution, 10 to 50 kb, is high.",
+    "It does not need dividing cells.",
+    "That is MLPA. CMA is genome-wide."
+   ],
+   "tags": [
+    "CMA - balanced rearrangements"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/18.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 18
+    },
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/20.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 20
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The first-line genetic test for a child with developmental delay, autism spectrum disorder or intellectual disability is :",
+   "options": [
+    "Chromosomal microarray",
+    "MLPA",
+    "FISH",
+    "A standard karyotype only"
+   ],
+   "answer": 0,
+   "why": "These children most often carry submicroscopic deletions or duplications anywhere in the genome. CMA sees them genome-wide at 10 to 50 kb, which the karyotype cannot, and needs no hypothesis, unlike FISH or MLPA.",
+   "notes": [
+    "Slide 18.",
+    "Needs a known gene to target.",
+    "Needs a hypothesis and a chosen probe.",
+    "Misses changes under 5 to 10 Mb."
+   ],
+   "tags": [
+    "CMA - indications"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/18.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 18
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "MLPA :",
+   "options": [
+    "Detects exon-level deletions and duplications",
+    "Tests many target sequences in one reaction",
+    "Needs only small amounts of DNA and no culture",
+    "Screens the whole genome without a hypothesis",
+    "Reliably detects point mutations"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "MLPA is a targeted, multiplex copy-number test. Many probe pairs, each specific for an exon, are ligated and amplified together, so it is rapid, cheap and works on small amounts of DNA. It only sees probe-covered regions and usually misses point mutations.",
+   "notes": [
+    "Slides 21 and 23.",
+    "Slide 21: multiplex testing.",
+    "Slide 23.",
+    "Slide 23: requires prior knowledge of the target gene or region.",
+    "Slide 23: usually does not detect point mutations reliably."
+   ],
+   "tags": [
+    "MLPA - principle and limits"
+   ],
+   "level": "understanding",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/21.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 21
+    },
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/23.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 23
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In MLPA, a sequence variant where a probe binds can :",
+   "options": [
+    "Give a false-positive deletion",
+    "Reveal a balanced translocation",
+    "Show the exact size of a deletion",
+    "Make the test genome-wide"
+   ],
+   "answer": 0,
+   "why": "If a probe cannot bind because the patient has a variant under it, no product is made and the exon looks deleted although it is there. This is why an MLPA deletion of a single exon is usually confirmed by another method.",
+   "notes": [
+    "Slide 23.",
+    "MLPA does not detect most balanced rearrangements.",
+    "Slide 23: cannot reliably define the exact size or location.",
+    "It is restricted to probe-covered regions."
+   ],
+   "tags": [
+    "MLPA - false positives"
+   ],
+   "level": "understanding",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/23.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 23
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which gene does the lecture NOT list as a classic MLPA target?",
+   "options": [
+    "CFTR",
+    "DMD",
+    "BRCA1",
+    "MSH2"
+   ],
+   "answer": 0,
+   "why": "The slide gives DMD, BRCA1/BRCA2 and MSH2 copy-number variants as single-gene examples. CFTR is not on it.",
+   "notes": [
+    "Not on the slide.",
+    "Slide 21, with an example in a Duchenne patient on slide 22.",
+    "Slide 21.",
+    "Slide 21."
+   ],
+   "tags": [
+    "MLPA - examples"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/21.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 21
+    },
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/22.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 22
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Next-generation sequencing :",
+   "options": [
+    "Detects single nucleotide variants and small indels",
+    "Can be a targeted panel, a whole exome or a whole genome",
+    "Is the best test for whole-chromosome aneuploidy",
+    "May produce variants of uncertain significance",
+    "May have difficulty with repeat expansions"
+   ],
+   "answers": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "NGS reads DNA base by base, so it excels at small variants across many genes. That also means VUS it cannot classify, difficult repeat expansions, and the need for bioinformatics. Aneuploidy and large rearrangements are better seen with a karyotype or CMA.",
+   "notes": [
+    "Slide 24.",
+    "Slide 24 and the summary.",
+    "Summary: not optimal for whole-chromosome aneuploidy.",
+    "Slide 25.",
+    "Slide 25."
+   ],
+   "tags": [
+    "NGS - principle and limits"
+   ],
+   "level": "understanding",
+   "sec": "s6",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/24.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 24
+    },
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/25.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 25
+    },
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/26.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 26
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Sequencing a child for a neurological disorder reveals a pathogenic variant linked to hereditary cancer. This is :",
+   "options": [
+    "An incidental or secondary finding",
+    "A variant of uncertain significance",
+    "A false positive due to a probe-binding variant",
+    "A low-level mosaicism"
+   ],
+   "answer": 0,
+   "why": "The variant is clearly pathogenic but unrelated to the reason for the test. Slide 25 gives exactly this example of an incidental or secondary finding, which raises consent and counselling questions.",
+   "notes": [
+    "Slide 25.",
+    "A VUS is a variant whose effect is not known. Here it is known to be pathogenic.",
+    "That is an MLPA problem.",
+    "Mosaicism concerns a fraction of cells, not the reason for the test."
+   ],
+   "tags": [
+    "NGS - incidental findings"
+   ],
+   "level": "application",
+   "sec": "s6",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/25.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 25
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Put the NGS workflow in order :",
+   "options": [
+    "DNA extraction, library preparation, sequencing, analysis",
+    "Library preparation, DNA extraction, analysis, sequencing",
+    "Sequencing, DNA extraction, library preparation, analysis",
+    "DNA extraction, sequencing, library preparation, analysis"
+   ],
+   "answer": 0,
+   "why": "DNA is extracted, cut and given adapters to make a library, the library is sequenced, then reads are aligned and variants called.",
+   "notes": [
+    "Slide 24.",
+    "The library is made from extracted DNA.",
+    "Nothing can be sequenced before extraction.",
+    "Sequencing reads the prepared library."
+   ],
+   "tags": [
+    "NGS - workflow"
+   ],
+   "level": "recall",
+   "sec": "s6",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/24.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 24
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which techniques can detect a BALANCED reciprocal translocation in the lecture?",
+   "options": [
+    "Karyotype",
+    "FISH, with a probe for the right region",
+    "Chromosomal microarray",
+    "MLPA",
+    "Whole-exome NGS as a routine method"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "why": "A balanced translocation changes position, not dosage. The karyotype sees it in all chromosomes, and FISH sees it when the probes span the breakpoint, as with dual fusion probes. CMA and MLPA measure dosage, and NGS is not optimal for balanced translocations.",
+   "notes": [
+    "Summary: detects balanced rearrangements.",
+    "Slides 15 and 16: specific rearrangements such as gene fusions.",
+    "Slide 20: cannot detect balanced translocations or inversions.",
+    "Slide 23: does not detect most balanced rearrangements.",
+    "Summary: not optimal for balanced translocations."
+   ],
+   "tags": [
+    "choosing - balanced rearrangements"
+   ],
+   "level": "application",
+   "sec": "s7",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/16.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 16
+    },
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/20.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 20
+    },
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/23.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 23
+    },
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/26.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 26
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A boy with Duchenne muscular dystrophy is checked for deletions of whole exons of the DMD gene. The fastest and cheapest test is :",
+   "options": [
+    "MLPA",
+    "Karyotype",
+    "Chromosomal microarray",
+    "Whole-genome sequencing"
+   ],
+   "answer": 0,
+   "why": "Exon deletions are too small for a karyotype, and a genome-wide array or genome sequencing is slower and dearer for a single known gene. MLPA tests all DMD exons at once, quickly and cheaply, as on slide 22.",
+   "notes": [
+    "Slides 21 and 22.",
+    "Resolution 5 to 10 Mb, far too low.",
+    "Genome-wide, and exon resolution is not guaranteed.",
+    "Possible, but slower and dearer for one known gene."
+   ],
+   "tags": [
+    "choosing - DMD"
+   ],
+   "level": "vignette",
+   "sec": "s7",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/21.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 21
+    },
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/22.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 22
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A newborn with suspected trisomy 18 needs a quick answer, then a full description. Which statements are right?",
+   "options": [
+    "Interphase FISH with a chromosome 18 probe can answer within a day or two",
+    "FISH also screens the other chromosomes",
+    "A karyotype is still needed to see whether the extra 18 is free or translocated",
+    "CMA could not show any gain of chromosome 18",
+    "NGS is the best test for whole-chromosome aneuploidy"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "Interphase FISH counts signals without culture, so it is fast, but only for the probed chromosome. The karyotype then shows how the extra chromosome is carried. A CMA would show a gain, but not its position. NGS is not optimal for whole-chromosome aneuploidy.",
+   "notes": [
+    "Slides 15 and 17: rapid detection of aneuploidies.",
+    "FISH is targeted, not genome-wide.",
+    "Only the karyotype shows the chromosome physically.",
+    "CMA does detect copy-number gains, though not where the extra copy sits.",
+    "Summary: not optimal for whole-chromosome aneuploidy."
+   ],
+   "tags": [
+    "choosing - aneuploidy"
+   ],
+   "level": "vignette",
+   "sec": "s7",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/15.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 15
+    },
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/17.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 17
+    },
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/26.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 26
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A family suspects a disorder that can be caused by many different genes, and no single gene stands out. The best first approach among these is :",
+   "options": [
+    "An NGS gene panel or exome",
+    "MLPA of one gene",
+    "FISH with one probe",
+    "A karyotype alone"
+   ],
+   "answer": 0,
+   "why": "Genetically heterogeneous disorders need many genes read at once. NGS panels or the exome do this, and the slide lists supporting their diagnosis as an advantage. MLPA and FISH test one chosen target, and a karyotype misses small variants.",
+   "notes": [
+    "Slide 25.",
+    "Requires knowing the gene first.",
+    "Requires a hypothesis and one region.",
+    "Too low resolution for gene variants."
+   ],
+   "tags": [
+    "choosing - heterogeneous disorders"
+   ],
+   "level": "vignette",
+   "sec": "s7",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/25.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 25
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Rank the techniques from LOWEST to HIGHEST resolution :",
+   "options": [
+    "Karyotype, FISH, CMA, MLPA, NGS",
+    "FISH, karyotype, MLPA, CMA, NGS",
+    "Karyotype, CMA, FISH, NGS, MLPA",
+    "NGS, MLPA, CMA, FISH, karyotype"
+   ],
+   "answer": 0,
+   "why": "5 to 10 Mb for the karyotype, 100 kb to 1 Mb for FISH, 10 to 50 kb for CMA, single exons for MLPA and 1 bp for NGS.",
+   "notes": [
+    "Summary slide.",
+    "The karyotype is the lowest.",
+    "FISH is coarser than CMA.",
+    "That is highest to lowest."
+   ],
+   "tags": [
+    "choosing - resolution"
+   ],
+   "level": "recall",
+   "sec": "s7",
+   "slides": [
+    {
+     "src": "files/slides/genetics1-diagnostic-techniques/26.jpg",
+     "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
+     "n": 26
+    }
+   ],
+   "followUps": {}
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "What is cytogenetics, and what is it used for?",
+   "back": "The study of chromosome structure, function and number. Used to diagnose and manage genetic disorders, birth defects and cancers."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Prenatal samples for genetic tests?",
+   "back": "Amniotic fluid and chorionic villi, for karyotype, FISH, CMA, MLPA and NGS alike."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Which tests use bone marrow? Which can use saliva?",
+   "back": "Bone marrow: karyotype and FISH. Saliva or buccal cells: NGS."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Bone marrow cytogenetics: how many cells?",
+   "back": "Metaphase karyotyping 20 to 30 cells. Interphase FISH about 200 nuclei."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Karyotype resolution and key requirement?",
+   "back": "5 to 10 Mb, whole genome. Needs viable dividing cells in metaphase."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Blood karyotype steps?",
+   "back": "Mitogen 72 h at 37 °C, colcemid, hypotonic solution, methanol and acetic acid fixative, slide, stain, analysis."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "G, Q, R, C banding and NOR?",
+   "back": "G: Giemsa, routine. Q: quinacrine fluorescence. R: opposite of G, chromosome ends. C: centromeric heterochromatin. NOR: nucleolar organiser regions of acrocentrics."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Bands per haploid set?",
+   "back": "Conventional about 400 to 550. High resolution about 550 to 850."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "FISH: resolution, strength, limits?",
+   "back": "100 kb to 1 Mb. Fast on interphase nuclei without culture. Needs a probe, not genome-wide, no point mutations."
+  },
+  {
+   "id": "x9",
+   "type": "text",
+   "front": "FISH probe types on the slide?",
+   "back": "Dual colour (deletion, gain), break-apart (MYC), dual fusion (CCND1-IGH). Cut-offs 2 to 20%."
+  },
+  {
+   "id": "x10",
+   "type": "text",
+   "front": "CMA: what it sees, what it misses?",
+   "back": "CNVs genome-wide at 10 to 50 kb, regions of homozygosity. Misses balanced rearrangements, low-level mosaicism, and where a duplication sits."
+  },
+  {
+   "id": "x11",
+   "type": "text",
+   "front": "First-line test for developmental delay or intellectual disability?",
+   "back": "Chromosomal microarray."
+  },
+  {
+   "id": "x12",
+   "type": "text",
+   "front": "MLPA: what and when?",
+   "back": "Targeted, multiplex exon-level copy-number test, fast and cheap. DMD, BRCA1/2, MSH2."
+  },
+  {
+   "id": "x13",
+   "type": "text",
+   "front": "MLPA pitfall?",
+   "back": "A variant at a probe-binding site can mimic a deletion: false positive."
+  },
+  {
+   "id": "x14",
+   "type": "text",
+   "front": "NGS: strengths and limits?",
+   "back": "SNVs and indels at 1 bp, many genes at once. VUS, incidental findings, repeat expansions, large rearrangements."
+  }
+ ],
+ "deeper": [
+  {
+   "title": "Why the karyotype still matters next to sequencing",
+   "html": "<p>Every newer test answers a narrower question better: FISH one region, CMA dosage, MLPA exons, NGS bases. The karyotype is the only one of the five that shows whole chromosomes and their arrangement, so it is still the test that sees balanced translocations and shows whether an extra chromosome is free or attached to another. This is why the lecture calls NGS a complement to CMA and the karyotype, not a replacement.</p><p class='src'>Source: the lecture's summary and NGS slides.</p>"
+  },
+  {
+   "title": "Why cut-offs differ between FISH probes",
+   "html": "<p>In any normal sample a few nuclei look abnormal by chance: two spots overlap and one seems missing, or two colours lie close and seem fused. A missing signal happens often by chance, so a deletion needs a high cut-off, 15 to 20% on the slide. A true fusion of two colours is rare by chance, so 2 to 3% is enough. The lab sets each cut-off from normal controls.</p><p class='src'>The cut-offs are from the lecture's FISH probe slide. The reasoning goes beyond the slide.</p>"
+  }
+ ],
+ "resources": [
+  {
+   "title": "Karyotype (NHGRI glossary)",
+   "url": "https://www.genome.gov/genetics-glossary/Karyotype",
+   "kind": "Article",
+   "why": "What a karyotype shows.",
+   "note": ""
+  },
+  {
+   "title": "Fluorescence in situ hybridization (NHGRI fact sheet)",
+   "url": "https://www.genome.gov/about-genomics/fact-sheets/Fluorescence-In-Situ-Hybridization",
+   "kind": "Article",
+   "why": "How FISH probes work.",
+   "note": ""
+  }
+ ],
+ "checks": [],
+ "sources": [
+  {
+   "name": "Karyotype (NHGRI glossary)",
+   "url": "https://www.genome.gov/genetics-glossary/Karyotype"
+  },
+  {
+   "name": "Fluorescence in situ hybridization (NHGRI fact sheet)",
+   "url": "https://www.genome.gov/about-genomics/fact-sheets/Fluorescence-In-Situ-Hybridization"
+  }
+ ],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0.5,
+  "target": 30,
+  "styleNote": "Molecular biology exam: a short stem ending in ' :', four or five options, choose all with two or three right. Wrong options swap the resolution of two techniques, give a dosage test the power to see balanced rearrangements, or give a targeted test a genome-wide reach. Cases ask for the test that fits."
+ }
+};
 SINA.lectures["genetics1-heredity"] = {
  "id": "genetics1-heredity",
  "subject": "genetics1",

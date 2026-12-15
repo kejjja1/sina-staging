@@ -20899,3 +20899,507 @@ SINA.lectures["physics1-bioelectric"] = {
   "styleNote": "Single-answer and choose-all questions on the slide content."
  }
 };
+SINA.lectures["physics1-exercises"] = {
+ "id": "physics1-exercises",
+ "subject": "physics1",
+ "group": "States of matter and energetics",
+ "title": "Physics exercises: gases, solutions and diving",
+ "sourceFile": "Exercises with correction (Physics, Pr. I. Ghfir, 2025-26)",
+ "sourceUrl": "https://drive.google.com/file/d/15P7UmpyFGYLgH_h6nWHB7d5b8jbjRPGs/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the exercises and the professor's corrections.</strong> On the solutions page the glucose line shows 22/44, a slip: with 90 g and 180 g/mol it is 0.5 mol, as the final answer uses.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "The four exercises",
+   "html": "<ul><li><strong>Mole fractions</strong>: 64 g of O₂ (32 g/mol) = 2 mol, 22 g of CO₂ (44 g/mol) = 0.5 mol. Total 2.5 mol. <strong>x(O₂) = 0.8</strong>, <strong>x(CO₂) = 0.2</strong>.</li><li><strong>STPD</strong>: 10 L at 27 °C (300 K) and 0.5 atm. V(STPD) = 10 × 0.5 × 273 / 300 ≈ <strong>4.55 L</strong>.</li><li><strong>Osmolarity</strong>: 12 g urea (60) = 0.2 mol, 90 g glucose (180) = 0.5 mol, 8 g sulfur (32) = 0.25 mol in 1 L. Osmolarity = sum = <strong>0.95 osmol/L</strong> for these non-dissociating solutes.</li><li><strong>Diver at 100 m</strong> (11 atm) breathing 80% nitrogen: dissolved gas is high. A slow ascent lets the lungs expel it. A <strong>sudden ascent</strong> drops the pressure and forms <strong>gas bubbles</strong>: <strong>gas embolism</strong>.</li><li><strong>Henry's law</strong>: dissolved volume per volume of liquid = s × P. With blood 4.5 L and s = 0.013 L/atm, the lungs must extract about <strong>0.468 L of nitrogen</strong> (STPD).</li></ul>"
+  }
+ ],
+ "exam": [
+  "n = m/M. xi = ni/n.",
+  "PV/T constant: STPD at 273 K, 1 atm.",
+  "Osmolarity = sum of particle concentrations.",
+  "Henry: dissolved gas = s × P.",
+  "Sudden ascent: gas embolism."
+ ],
+ "mcqs": [
+  {
+   "q": "64 g of O₂ and 22 g of CO₂ are mixed. The mole fraction of O₂ is:",
+   "options": [
+    "0.8",
+    "0.2",
+    "0.5",
+    "0.74"
+   ],
+   "why": "2 mol of O₂ out of 2.5 mol.",
+   "tags": [
+    "mole fraction"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physics1-exercises/02.jpg",
+     "lec": "Physics exercises",
+     "n": 2
+    },
+    {
+     "src": "files/slides/physics1-exercises/03.jpg",
+     "lec": "Physics exercises",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "CO₂.",
+    "No.",
+    "Mass fraction."
+   ]
+  },
+  {
+   "q": "10 L of gas at 27 °C and 0.5 atm is, in STPD, about:",
+   "options": [
+    "4.55 L",
+    "20 L",
+    "5 L",
+    "9.1 L"
+   ],
+   "why": "10 × 0.5 × 273/300.",
+   "tags": [
+    "STPD"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physics1-exercises/04.jpg",
+     "lec": "Physics exercises",
+     "n": 4
+    },
+    {
+     "src": "files/slides/physics1-exercises/05.jpg",
+     "lec": "Physics exercises",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Ignores temperature.",
+    "Ignores pressure."
+   ]
+  },
+  {
+   "q": "12 g urea, 90 g glucose and 8 g sulfur in 1 L give an osmolarity of:",
+   "options": [
+    "0.95 osmol/L",
+    "0.5 osmol/L",
+    "110 osmol/L",
+    "0.2 osmol/L"
+   ],
+   "why": "0.2 + 0.5 + 0.25.",
+   "tags": [
+    "osmolarity"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physics1-exercises/06.jpg",
+     "lec": "Physics exercises",
+     "n": 6
+    },
+    {
+     "src": "files/slides/physics1-exercises/07.jpg",
+     "lec": "Physics exercises",
+     "n": 7
+    },
+    {
+     "src": "files/slides/physics1-exercises/08.jpg",
+     "lec": "Physics exercises",
+     "n": 8
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Glucose only.",
+    "Grams.",
+    "Urea only."
+   ]
+  },
+  {
+   "q": "A diver ascending suddenly from 100 m risks:",
+   "options": [
+    "Gas bubbles in the blood, gas embolism",
+    "Hypothermia only",
+    "Too much oxygen",
+    "No problem"
+   ],
+   "why": "Pressure falls faster than gas can be exhaled.",
+   "tags": [
+    "diving"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physics1-exercises/08.jpg",
+     "lec": "Physics exercises",
+     "n": 8
+    },
+    {
+     "src": "files/slides/physics1-exercises/09.jpg",
+     "lec": "Physics exercises",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Henry's law states that dissolved gas volume per volume of liquid equals:",
+   "options": [
+    "Solubility coefficient × partial pressure",
+    "Pressure / volume",
+    "Mass / molar mass",
+    "Density × height"
+   ],
+   "why": "Vi/V = si × Pi.",
+   "tags": [
+    "Henry"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physics1-exercises/10.jpg",
+     "lec": "Physics exercises",
+     "n": 10
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Moles.",
+    "Hydrostatic."
+   ]
+  },
+  {
+   "q": "Why must a diver's lungs extract nitrogen on ascent?",
+   "options": [
+    "Less nitrogen stays dissolved at lower pressure",
+    "Nitrogen is produced by metabolism",
+    "Oxygen turns into nitrogen",
+    "Nitrogen solubility rises at the surface"
+   ],
+   "why": "Henry's law: dissolved gas falls with pressure.",
+   "tags": [
+    "Henry"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physics1-exercises/10.jpg",
+     "lec": "Physics exercises",
+     "n": 10
+    },
+    {
+     "src": "files/slides/physics1-exercises/11.jpg",
+     "lec": "Physics exercises",
+     "n": 11
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Mole fraction?",
+   "back": "ni / n total."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "STPD?",
+   "back": "0 °C, 1 atm, dry."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Osmolarity?",
+   "back": "Sum of osmotically active particle concentrations."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Henry's law?",
+   "back": "Dissolved = s × P."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 6,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["physics1-acid-base-exercises"] = {
+ "id": "physics1-acid-base-exercises",
+ "subject": "physics1",
+ "group": "Membranes and major functions",
+ "title": "Acid-base balance exercises",
+ "sourceFile": "Exercises: Acid-base balance (Physics, Pr. I. Ghfir, 2025-26)",
+ "sourceUrl": "https://drive.google.com/file/d/1AtXP_N37IQxF1Jvfo4fOYYMFFXmDUjuU/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the exercises and the professor's solutions.</strong> On the last solution slide the new bicarbonate is printed as 55 mmol/L, a slip: 0.03 × 32 × 10^1.36 gives about 22 mmol/L.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Method",
+   "html": "<ul><li><strong>Henderson-Hasselbalch</strong>: pH = 6.1 + log([HCO₃⁻] / (0.03 × PCO₂)).</li><li><strong>Exercise 1</strong>: HCO₃⁻ 12 mmol/L, PCO₂ 40 mmHg. pH = 6.1 + log(12/1.2) = <strong>7.10</strong>: <strong>pure metabolic acidosis</strong>. To bring pH back to 7.40 with HCO₃⁻ still 12, the ratio must be 20, so 0.03 × PCO₂ = 0.6: <strong>PCO₂ = 20 mmHg</strong> (full respiratory compensation).</li><li><strong>Exercise 2</strong>: pH 7.30 with normal HCO₃⁻ 26: <strong>respiratory acidosis</strong>. Ratio 10^1.2 ≈ 15.8, so <strong>PCO₂ ≈ 55 mmHg</strong>.</li><li>After assisted ventilation: PCO₂ 32, pH 7.46: <strong>respiratory alkalosis, not yet compensated</strong>. New HCO₃⁻ = 0.03 × 32 × 10^1.36 ≈ <strong>22 mmol/L</strong>.</li></ul>"
+  }
+ ],
+ "exam": [
+  "pH = 6.1 + log(HCO₃⁻ / 0.03 PCO₂).",
+  "Normal ratio 20 at pH 7.4.",
+  "Low pH, low HCO₃⁻: metabolic acidosis.",
+  "Low pH, normal HCO₃⁻, high PCO₂: respiratory acidosis."
+ ],
+ "mcqs": [
+  {
+   "q": "The Henderson-Hasselbalch equation for blood is:",
+   "options": [
+    "pH = 6.1 + log of HCO₃⁻ over 0.03 × PCO₂",
+    "pH = 7.4 − PCO₂",
+    "pH = log of PCO₂",
+    "pH = 6.1 × HCO₃⁻"
+   ],
+   "why": "0.03 converts PCO₂ to dissolved CO₂.",
+   "tags": [
+    "HH"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physics1-acid-base-exercises/03.jpg",
+     "lec": "Acid-base exercises",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "HCO₃⁻ 12 mmol/L and PCO₂ 40 mmHg give a pH of:",
+   "options": [
+    "7.10",
+    "7.40",
+    "7.30",
+    "6.80"
+   ],
+   "why": "6.1 + log 10.",
+   "tags": [
+    "ex1"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physics1-acid-base-exercises/03.jpg",
+     "lec": "Acid-base exercises",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "That patient's disorder is:",
+   "options": [
+    "Pure metabolic acidosis",
+    "Respiratory acidosis",
+    "Metabolic alkalosis",
+    "Compensated respiratory alkalosis"
+   ],
+   "why": "Low HCO₃⁻, normal PCO₂.",
+   "tags": [
+    "ex1"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physics1-acid-base-exercises/03.jpg",
+     "lec": "Acid-base exercises",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "PCO₂ normal.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "With HCO₃⁻ fixed at 12, the PCO₂ needed for pH 7.40 is:",
+   "options": [
+    "20 mmHg",
+    "40 mmHg",
+    "10 mmHg",
+    "60 mmHg"
+   ],
+   "why": "Ratio must be 20: 12 / 0.6.",
+   "tags": [
+    "ex1"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physics1-acid-base-exercises/04.jpg",
+     "lec": "Acid-base exercises",
+     "n": 4
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No change.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "pH 7.30 with HCO₃⁻ 26 mmol/L indicates:",
+   "options": [
+    "Respiratory acidosis with PCO₂ about 55 mmHg",
+    "Metabolic acidosis",
+    "Respiratory alkalosis",
+    "Normal blood"
+   ],
+   "why": "Ratio 15.8.",
+   "tags": [
+    "ex2"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physics1-acid-base-exercises/05.jpg",
+     "lec": "Acid-base exercises",
+     "n": 5
+    },
+    {
+     "src": "files/slides/physics1-acid-base-exercises/06.jpg",
+     "lec": "Acid-base exercises",
+     "n": 6
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "HCO₃⁻ normal.",
+    "pH low.",
+    "pH low."
+   ]
+  },
+  {
+   "q": "After ventilation, PCO₂ 32 and pH 7.46 indicate:",
+   "options": [
+    "Uncompensated respiratory alkalosis",
+    "Metabolic acidosis",
+    "Respiratory acidosis",
+    "Compensated metabolic alkalosis"
+   ],
+   "why": "New HCO₃⁻ about 22 mmol/L.",
+   "tags": [
+    "ex2"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physics1-acid-base-exercises/07.jpg",
+     "lec": "Acid-base exercises",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Henderson-Hasselbalch?",
+   "back": "pH = 6.1 + log(HCO₃⁻/0.03 PCO₂)."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Normal ratio?",
+   "back": "20 at pH 7.4."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 6,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};

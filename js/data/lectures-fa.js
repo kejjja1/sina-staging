@@ -29575,3 +29575,305 @@ SINA.lectures["fa-case-dyspnea"] = {
   "styleNote": "Case-based: vignettes with vital signs and blood gases, then single-answer or choose-all questions on severity, mechanism and first treatment for each patient."
  }
 };
+SINA.lectures["fa-case-brain-abscess"] = {
+ "id": "fa-case-brain-abscess",
+ "subject": "firstaid",
+ "group": "Case studies",
+ "title": "Interactive case: brain abscess and raised intracranial pressure",
+ "sourceFile": "Interactive case: A tooth and a closed box, brain abscess (Vital Functions and First Aid, S3, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1-aepwEDt84JFzOJ8rkgnrIfT0zTaJZqt/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the interactive case on Canvas.</strong> It is a teaching case, not a clinical decision aid. The original page has no slides, so the questions have no slide pictures. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "The case",
+   "html": "<ul><li>A <strong>14-year-old boy</strong>, previously well, arrives with a <strong>sudden profound alteration of consciousness</strong> and has a generalised convulsion in triage. Capillary glucose <strong>1.04 g/L</strong> (normal): reversible causes of coma are checked first.</li><li>Well last week, comatose today: the lesion <strong>grew slowly</strong> and his <strong>compensation failed suddenly</strong>. CSF and venous blood were displaced while pressure stayed near normal on the flat part of the <strong>pressure-volume curve</strong>. When the reserve ran out he crossed the knee of the curve.</li><li>The seizure (90 s, stopped by a benzodiazepine) <strong>raised his ICP</strong>: more cerebral O₂ consumption → more blood flow → more blood volume (Monro-Kellie). Ventilation fails, PaCO₂ rises and dilates vessels. Straining raises intrathoracic pressure and blocks venous drainage. In a patient with a mass, <strong>a seizure is a pressure crisis</strong>.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Examination and numbers",
+   "html": "<ul><li><strong>GCS 6</strong> (E1 V1 M4), stiff neck, rhonchi. <strong>Left pupil 5 mm, right 2 mm</strong>. BP 120/60, <strong>HR 75</strong>, 37.0 °C.</li><li>The <strong>left</strong> pupil dilates because <strong>uncal herniation</strong> pushes the medial temporal lobe over the tentorium and compresses the <strong>same-side third nerve</strong>. Its <strong>parasympathetic fibres run on the outside</strong>, so the pupil dilates before ptosis or eye-movement palsy. A unilateral dilating pupil is a surgical emergency.</li><li>ICP monitor: <strong>30 mmHg</strong>. <strong>MAP</strong> = 60 + (120 − 60)/3 = 80. <strong>CPP = MAP − ICP</strong> = 80 − 30 = <strong>50 mmHg</strong>, marginal (adult target 60 to 70).</li><li>Only two levers: <strong>raise MAP or lower ICP</strong>.</li><li>HR 75 in a post-ictal adolescent is a <strong>relative bradycardia</strong>: with a wide pulse pressure, it is the <strong>Cushing response</strong>. Do not lower his blood pressure: it defends his perfusion.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Scan and treatment",
+   "html": "<ul><li>CT: little without contrast. With contrast, <strong>ring enhancement</strong>. The centre is avascular <strong>pus</strong> (dark). The <strong>capsule</strong> is granulation tissue with leaky new vessels where the <strong>blood-brain barrier is destroyed</strong>, so contrast accumulates there. Around it, <strong>vasogenic oedema</strong>, often larger than the abscess.</li><li>Management: intubation and sedation, <strong>head of bed at 30°</strong>, <strong>hypertonic saline</strong>, normocapnia and normoxia.</li><li><strong>Dexamethasone</strong> is given here, but steroids <strong>increase mortality in head trauma</strong> (CRASH trial). Trauma gives mainly <strong>cytotoxic oedema</strong> (cells swell, barrier intact early). An abscess gives <strong>vasogenic oedema</strong> (leaky barrier), which steroids treat.</li><li>Source: a <strong>dental abscess</strong>. <strong>Urgent surgical drainage</strong> plus antibiotics: the pus is a volume in a closed box, drainage lowers ICP fastest, a walled-off collection is poorly penetrated by antibiotics, and aspiration gives Gram stain and culture.</li><li>Spread: transient bacteraemia to the grey-white junction and <strong>valveless facial and pterygoid veins</strong>. Organisms: <strong>Streptococcus anginosus group</strong>, Fusobacterium, anaerobes. Treatment: <strong>ceftriaxone plus metronidazole</strong> for 6 to 8 weeks.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Slow mass, sudden collapse: compensation fails.",
+  "Seizure with a mass: pressure crisis.",
+  "Dilated pupil same side: uncal herniation, CN III outer parasympathetic fibres.",
+  "CPP = MAP − ICP.",
+  "Cushing response: relative bradycardia, wide pulse pressure.",
+  "Ring enhancement: capsule with broken BBB.",
+  "Steroids: yes for vasogenic oedema, no in trauma.",
+  "Abscess: drain + ceftriaxone and metronidazole."
+ ],
+ "mcqs": [
+  {
+   "q": "He was well last week and is comatose today. This means:",
+   "options": [
+    "The lesion grew slowly and his compensation failed suddenly",
+    "The lesion appeared suddenly",
+    "The seizure caused the coma",
+    "It must be a vascular event"
+   ],
+   "why": "Pressure stayed near normal until the compensatory reserve ran out.",
+   "tags": [
+    "decompensation"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "The history says gradual growth.",
+    "He was comatose with the seizure as part of it.",
+    "Not suggested."
+   ]
+  },
+  {
+   "q": "What does a convulsion do to ICP in a patient with a brain mass?",
+   "options": [
+    "Raises it through more cerebral blood flow and volume",
+    "Lowers it",
+    "Nothing, it is purely electrical",
+    "Raises it only if he desaturates"
+   ],
+   "why": "Also higher PaCO₂ and blocked venous drainage.",
+   "tags": [
+    "seizure"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "It has mechanical effects.",
+    "Not only."
+   ]
+  },
+  {
+   "q": "Why does the pupil on the side of the mass dilate first?",
+   "options": [
+    "Uncal herniation compresses CN III, whose parasympathetic fibres lie on the outside",
+    "The optic nerve is compressed",
+    "It is a post-ictal effect",
+    "The motor cortex is injured"
+   ],
+   "why": "Pupil dilation comes before ptosis or eye-movement palsy.",
+   "tags": [
+    "pupil"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "BP 120/60 mmHg, ICP 30 mmHg. His cerebral perfusion pressure is:",
+   "options": [
+    "50 mmHg",
+    "90 mmHg",
+    "60 mmHg",
+    "30 mmHg"
+   ],
+   "why": "MAP 80, CPP = 80 − 30.",
+   "tags": [
+    "CPP"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Uses SBP − ICP.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "His heart rate of 75 with a wide pulse pressure suggests:",
+   "options": [
+    "The Cushing response to raised ICP",
+    "Good recovery",
+    "Hypovolaemia",
+    "Fever"
+   ],
+   "why": "Do not lower his blood pressure.",
+   "tags": [
+    "Cushing"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Would cause tachycardia.",
+    "No."
+   ]
+  },
+  {
+   "q": "The abscess enhances as a ring because:",
+   "options": [
+    "Contrast collects in the capsule, where the blood-brain barrier is destroyed",
+    "The centre is calcified",
+    "The centre is fresh blood",
+    "It is an artefact"
+   ],
+   "why": "The pus centre has no blood supply.",
+   "tags": [
+    "scan"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Dexamethasone helps here but not in head trauma because:",
+   "options": [
+    "The abscess oedema is vasogenic, trauma oedema mainly cytotoxic",
+    "It is an infection",
+    "He is a child",
+    "He is going to surgery"
+   ],
+   "why": "Steroids restore the barrier.",
+   "tags": [
+    "steroids"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Not the reason.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Why does the abscess need surgical drainage as well as antibiotics?",
+   "options": [
+    "The pus is a volume in a closed skull and drainage lowers pressure fastest",
+    "Antibiotics never cross the barrier",
+    "Oral organisms are always resistant",
+    "Surgery is always preferred in children"
+   ],
+   "why": "Drainage also gives samples for culture.",
+   "tags": [
+    "drainage"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Some do.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Organisms of a dental-source brain abscess include:",
+   "options": [
+    "Streptococcus anginosus group and anaerobes",
+    "Staphylococcus epidermidis only",
+    "Neisseria meningitidis",
+    "Pseudomonas only"
+   ],
+   "why": "Treated with ceftriaxone plus metronidazole.",
+   "tags": [
+    "organisms"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Meningitis.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "CPP?",
+   "back": "MAP − ICP."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Cushing response?",
+   "back": "Hypertension or wide PP with relative bradycardia from high ICP."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Earliest sign of uncal herniation?",
+   "back": "Same-side dilated pupil."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Ring enhancement?",
+   "back": "Capsule with broken BBB."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Steroids in brain oedema?",
+   "back": "Vasogenic yes, trauma no (CRASH)."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Brain abscess treatment?",
+   "back": "Drainage + ceftriaxone and metronidazole."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 9,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};

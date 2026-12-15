@@ -22973,3 +22973,1081 @@ SINA.lectures["physio1-calcium"] = {
   "styleNote": "Single-answer and choose-all questions on the slide content."
  }
 };
+SINA.lectures["physio1-tuto-malabsorption"] = {
+ "id": "physio1-tuto-malabsorption",
+ "subject": "physio1",
+ "group": "Tutorials",
+ "title": "Tutorial: chronic diarrhoea and malabsorption after ileal resection",
+ "sourceFile": "Tuto Physiology: Diarrhea clinical case (Physiology, GI tutorial, 2025-26)",
+ "sourceUrl": "https://drive.google.com/file/d/1jqkuKbaKZlp1rzQI9itYgkai4lE73T9c/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the tutorial case and its answers.</strong> If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "The case",
+   "html": "<ul><li>A 32-year-old woman: <strong>3 months of chronic diarrhoea</strong>, bloating, weight loss, <strong>bulky, foul, greasy stools</strong> that are hard to flush.</li><li>Chronic course, weight loss and greasy stools point to <strong>malabsorption</strong>, not acute infection. Greasy stools mean <strong>steatorrhoea</strong>: lipid digestion, micelles, uptake or chylomicron transport is failing.</li><li>History: <strong>Crohn disease</strong> with <strong>resection of 40 cm of terminal ileum</strong> a year ago. No travel, no antibiotics.</li><li>Labs: Hb 10.8 g/dL, <strong>MCV 104 fL</strong> (macrocytic), ferritin borderline low, <strong>B12 low</strong>, albumin mildly low, <strong>fecal fat increased</strong>.</li><li>Diagnosis: <strong>malabsorption after terminal ileal resection</strong>, with bile salt loss, steatorrhoea and B12 deficiency.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "The terminal ileum",
+   "html": "<ul><li>Two classic functions: <strong>bile salt reabsorption</strong> and <strong>vitamin B12 absorption</strong> (bound to intrinsic factor).</li><li>No bile salt reabsorption → smaller bile salt pool → <strong>fewer micelles</strong> → fatty acids and monoglycerides reach the brush border poorly → <strong>steatorrhoea</strong>, even with a normal pancreas.</li><li><strong>Low B12 with macrocytosis</strong> points specifically to ileal dysfunction. Intrinsic factor is necessary but not sufficient: the IF-B12 complex is taken up by <strong>receptor-mediated endocytosis in the terminal ileum</strong>.</li><li>Risk of deficiency in fat-soluble vitamins <strong>A, D, E, K</strong>. Chronic malabsorption and inflammation lower albumin.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Absorption physiology",
+   "html": "<ul><li>Surface area is multiplied by <strong>plicae, villi and microvilli</strong>. The <strong>brush border</strong> is both anatomy and a functional platform: membrane digestion and transport.</li><li>Carbohydrates: milk now worsens symptoms because of <strong>relative lactase deficiency</strong>. Unabsorbed sugars raise luminal osmolarity: <strong>osmotic diarrhoea</strong>. Bacterial fermentation adds gas and bloating. Transporters: SGLT1, GLUT5.</li><li>Lipids: triglycerides → fatty acids and monoglycerides → <strong>micelles with bile salts</strong> → brush border → enterocyte → <strong>re-esterification</strong> → <strong>chylomicrons</strong>. Chylomicrons are too large for capillaries and leave by <strong>lacteals into lymph</strong>, then the thoracic duct.</li><li>B12: freed from food, binds <strong>intrinsic factor</strong>, reaches the terminal ileum, is endocytosed, then carried in blood by transport proteins.</li><li>Water absorption is mainly <strong>passive</strong>, following solutes, especially Na⁺ and Na⁺-coupled nutrients. If solutes stay in the lumen, water stays too.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Greasy bulky stools: steatorrhoea, malabsorption.",
+  "Terminal ileum: bile salts and IF-B12.",
+  "Ileal resection: bile salt pool falls, fewer micelles.",
+  "Low B12 + macrocytosis: ileal disease.",
+  "Unabsorbed solutes: osmotic diarrhoea.",
+  "Chylomicrons leave by lacteals to lymph.",
+  "Water follows solutes passively."
+ ],
+ "mcqs": [
+  {
+   "q": "Which features point to malabsorption rather than acute infection?",
+   "options": [
+    "Chronic course, weight loss and bulky greasy stools",
+    "Fever and bloody stools for 2 days",
+    "Vomiting after a meal",
+    "Recent travel"
+   ],
+   "why": "Steatorrhoea suggests failing lipid absorption.",
+   "tags": [
+    "malabsorption"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-tuto-malabsorption/02.jpg",
+     "lec": "Malabsorption tutorial",
+     "n": 2
+    },
+    {
+     "src": "files/slides/physio1-tuto-malabsorption/03.jpg",
+     "lec": "Malabsorption tutorial",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Infection.",
+    "Acute.",
+    "Infection risk."
+   ]
+  },
+  {
+   "q": "The two absorptive functions classically linked to the terminal ileum are:",
+   "options": [
+    "Bile salt reabsorption and vitamin B12 absorption",
+    "Iron and calcium absorption",
+    "Glucose and fructose absorption",
+    "Folate and water absorption"
+   ],
+   "why": "Both are lost after ileal resection.",
+   "tags": [
+    "ileum"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-tuto-malabsorption/04.jpg",
+     "lec": "Malabsorption tutorial",
+     "n": 4
+    },
+    {
+     "src": "files/slides/physio1-tuto-malabsorption/05.jpg",
+     "lec": "Malabsorption tutorial",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Duodenum.",
+    "Proximal small bowel.",
+    "Folate is jejunal."
+   ]
+  },
+  {
+   "q": "How can ileal resection cause steatorrhoea with a normal pancreas?",
+   "options": [
+    "Bile salts are lost, so fewer micelles form",
+    "Lipase is destroyed",
+    "Chylomicrons enter portal blood",
+    "Lactase is absent"
+   ],
+   "why": "The bile salt pool falls.",
+   "tags": [
+    "bile salts"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-tuto-malabsorption/05.jpg",
+     "lec": "Malabsorption tutorial",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Pancreas is normal.",
+    "No.",
+    "Causes osmotic diarrhoea."
+   ]
+  },
+  {
+   "q": "Which lab pattern points specifically to ileal dysfunction?",
+   "options": [
+    "Low B12 with a high MCV",
+    "Low ferritin with a low MCV",
+    "High albumin",
+    "Low potassium"
+   ],
+   "why": "B12-IF is absorbed in the terminal ileum.",
+   "tags": [
+    "B12"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-tuto-malabsorption/06.jpg",
+     "lec": "Malabsorption tutorial",
+     "n": 6
+    },
+    {
+     "src": "files/slides/physio1-tuto-malabsorption/07.jpg",
+     "lec": "Malabsorption tutorial",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Iron deficiency.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Why does ileal disease cause B12 deficiency even with intrinsic factor present?",
+   "options": [
+    "The IF-B12 complex is taken up only in the terminal ileum",
+    "Intrinsic factor is destroyed in the ileum",
+    "B12 is absorbed in the stomach",
+    "The liver stops storing B12"
+   ],
+   "why": "Intrinsic factor is necessary but not sufficient.",
+   "tags": [
+    "B12"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-tuto-malabsorption/19.jpg",
+     "lec": "Malabsorption tutorial",
+     "n": 19
+    },
+    {
+     "src": "files/slides/physio1-tuto-malabsorption/20.jpg",
+     "lec": "Malabsorption tutorial",
+     "n": 20
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Absorptive surface area is increased by:",
+   "options": [
+    "Plicae, villi and microvilli",
+    "Haustra",
+    "Taeniae coli",
+    "Rugae only"
+   ],
+   "why": "The brush border is also a functional platform.",
+   "tags": [
+    "surface"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-tuto-malabsorption/08.jpg",
+     "lec": "Malabsorption tutorial",
+     "n": 8
+    },
+    {
+     "src": "files/slides/physio1-tuto-malabsorption/10.jpg",
+     "lec": "Malabsorption tutorial",
+     "n": 10
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Colon.",
+    "Colon.",
+    "Stomach."
+   ]
+  },
+  {
+   "q": "Why can milk trigger her symptoms?",
+   "options": [
+    "Lactase deficiency leaves lactose in the lumen, causing osmotic diarrhoea",
+    "Milk blocks bile salts",
+    "Milk contains B12",
+    "Lactose is absorbed too fast"
+   ],
+   "why": "Fermentation adds gas and bloating.",
+   "tags": [
+    "lactose"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-tuto-malabsorption/11.jpg",
+     "lec": "Malabsorption tutorial",
+     "n": 11
+    },
+    {
+     "src": "files/slides/physio1-tuto-malabsorption/12.jpg",
+     "lec": "Malabsorption tutorial",
+     "n": 12
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Long-chain fat absorption requires, in order:",
+   "options": [
+    "Digestion, micelles, enterocyte uptake, re-esterification, chylomicrons",
+    "Chylomicrons, digestion, micelles",
+    "Direct portal absorption of triglycerides",
+    "Uptake by SGLT1"
+   ],
+   "why": "Then lymph.",
+   "tags": [
+    "lipids"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-tuto-malabsorption/13.jpg",
+     "lec": "Malabsorption tutorial",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Wrong order.",
+    "No.",
+    "Glucose."
+   ]
+  },
+  {
+   "q": "Chylomicrons enter the circulation through:",
+   "options": [
+    "Lacteals and lymph, then the thoracic duct",
+    "The portal vein directly",
+    "The hepatic artery",
+    "Capillaries of the villi"
+   ],
+   "why": "They are too large for capillaries.",
+   "tags": [
+    "chylomicrons"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-tuto-malabsorption/18.jpg",
+     "lec": "Malabsorption tutorial",
+     "n": 18
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Water absorption in the small intestine is mainly:",
+   "options": [
+    "Passive, following absorbed solutes",
+    "Active by a water pump",
+    "Through chylomicrons",
+    "Through bile salts"
+   ],
+   "why": "Unabsorbed solutes keep water in the lumen.",
+   "tags": [
+    "water"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-tuto-malabsorption/21.jpg",
+     "lec": "Malabsorption tutorial",
+     "n": 21
+    },
+    {
+     "src": "files/slides/physio1-tuto-malabsorption/22.jpg",
+     "lec": "Malabsorption tutorial",
+     "n": 22
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Terminal ileum functions?",
+   "back": "Bile salt reabsorption, IF-B12 absorption."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Why steatorrhoea after ileal resection?",
+   "back": "Bile salt pool falls, fewer micelles."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Ileal B12 deficiency sign?",
+   "back": "Macrocytic anaemia."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Osmotic diarrhoea?",
+   "back": "Unabsorbed solutes hold water in lumen."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Chylomicron route?",
+   "back": "Lacteals, lymph, thoracic duct."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 10,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["physio1-tuto-jaundice"] = {
+ "id": "physio1-tuto-jaundice",
+ "subject": "physio1",
+ "group": "Tutorials",
+ "title": "Tutorial: jaundice and bilirubin",
+ "sourceFile": "Tutorial: Clinical case, Jaundice (Physiology, Pr W. Khannoussi, S2 2025-26)",
+ "sourceUrl": "https://drive.google.com/file/d/1LTTLERx-V1cTaNtqjy4WTNwOi6JV5Xej/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the tutorial slides.</strong> Some answers were given orally and are only in outline on the slides. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Bilirubin",
+   "html": "<ul><li><strong>Jaundice</strong>: yellow skin and mucosae from <strong>bilirubin accumulation</strong>.</li><li>Bilirubin comes from the breakdown of <strong>red blood cells</strong> (haem). It has <strong>no role</strong>: it is waste, which colours urine and stool.</li><li>Two types: <strong>unconjugated</strong> (fat-soluble, cannot pass into urine) and <strong>conjugated</strong> by the liver (water-soluble, can pass into urine).</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Case 1: cholestasis",
+   "html": "<ul><li>F.M., 65-year-old woman: jaundice, <strong>dark urine</strong>, <strong>whitish stool</strong>.</li><li>Dark urine and pale stool mean <strong>raised conjugated bilirubin</strong>: <strong>cholestasis</strong>. Bile does not reach the gut, and water-soluble conjugated bilirubin spills into urine.</li><li>Causes: cholangiocytes (<strong>cholangitis</strong>), hepatocytes (<strong>hepatitis</strong>), or an <strong>obstacle on the biliary tree</strong>: intraluminal (<strong>stone</strong>), parietal (cholangitis), extraluminal (compression by <strong>pancreatic cancer</strong>).</li><li>Her ultrasound shows a <strong>common bile duct stone</strong>.</li><li>Most gallstones are <strong>cholesterol stones</strong>. The <strong>Admirand triangle</strong> balances cholesterol, phospholipids (lecithin) and bile salts: the <strong>micellar zone</strong> is stable, the vesicular zone unstable, the <strong>lithogenic zone</strong> (excess cholesterol or too few bile salts and phospholipids) forms crystals and stones.</li><li>The enterohepatic cycle (6 to 10 per day, 95% reabsorbed, 5% lost and resynthesised) keeps bile salts stable.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Case 2: unconjugated jaundice",
+   "html": "<ul><li>M.A., 30-year-old man: jaundice, <strong>normal urine</strong>, <strong>normal stool</strong>, high total and <strong>unconjugated</strong> bilirubin.</li><li>Causes: <strong>excess production</strong> (haemolysis), <strong>no entry into the hepatocyte</strong> (transporter abnormality), or <strong>no conjugation</strong> (enzyme deficiency, as in Gilbert or Crigler-Najjar).</li><li>Urine stays normal because unconjugated bilirubin is fat-soluble and cannot be filtered into urine.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Bilirubin from red cells, no role.",
+  "Unconjugated: fat-soluble, not in urine.",
+  "Conjugated: water-soluble, in urine.",
+  "Dark urine + pale stool: cholestasis.",
+  "Obstacle: stone, cholangitis, pancreatic cancer.",
+  "Unconjugated jaundice: haemolysis, uptake or conjugation defect."
+ ],
+ "mcqs": [
+  {
+   "q": "Jaundice is caused by accumulation of:",
+   "options": [
+    "Bilirubin",
+    "Iron",
+    "Haemoglobin",
+    "Bile salts"
+   ],
+   "why": "Yellow skin and mucosae.",
+   "tags": [
+    "bilirubin"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-tuto-jaundice/03.jpg",
+     "lec": "Jaundice tutorial",
+     "n": 3
+    },
+    {
+     "src": "files/slides/physio1-tuto-jaundice/04.jpg",
+     "lec": "Jaundice tutorial",
+     "n": 4
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "They cause itch, not colour."
+   ]
+  },
+  {
+   "q": "Bilirubin comes mainly from:",
+   "options": [
+    "Breakdown of red blood cells",
+    "Bile salt synthesis",
+    "Dietary fat",
+    "Muscle"
+   ],
+   "why": "It is waste with no role.",
+   "tags": [
+    "bilirubin"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-tuto-jaundice/06.jpg",
+     "lec": "Jaundice tutorial",
+     "n": 6
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Unconjugated bilirubin:",
+   "options": [
+    "Is fat-soluble and cannot pass into urine",
+    "Is water-soluble and passes into urine",
+    "Colours urine dark",
+    "Is made by the kidney"
+   ],
+   "why": "Only conjugated bilirubin reaches urine.",
+   "tags": [
+    "solubility"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-tuto-jaundice/10.jpg",
+     "lec": "Jaundice tutorial",
+     "n": 10
+    },
+    {
+     "src": "files/slides/physio1-tuto-jaundice/11.jpg",
+     "lec": "Jaundice tutorial",
+     "n": 11
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Conjugated.",
+    "Conjugated.",
+    "No."
+   ]
+  },
+  {
+   "q": "Jaundice with dark urine and pale stool suggests:",
+   "options": [
+    "Raised conjugated bilirubin from cholestasis",
+    "Haemolysis",
+    "Gilbert syndrome",
+    "Normal physiology"
+   ],
+   "why": "Bile is blocked and conjugated bilirubin spills into urine.",
+   "tags": [
+    "cholestasis"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-tuto-jaundice/12.jpg",
+     "lec": "Jaundice tutorial",
+     "n": 12
+    },
+    {
+     "src": "files/slides/physio1-tuto-jaundice/13.jpg",
+     "lec": "Jaundice tutorial",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Unconjugated, normal urine.",
+    "Unconjugated.",
+    "No."
+   ]
+  },
+  {
+   "q": "An extraluminal cause of biliary obstruction is:",
+   "options": [
+    "Compression by pancreatic cancer",
+    "A common bile duct stone",
+    "Cholangitis",
+    "Hepatitis"
+   ],
+   "why": "Stones are intraluminal, cholangitis parietal.",
+   "tags": [
+    "obstacle"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-tuto-jaundice/14.jpg",
+     "lec": "Jaundice tutorial",
+     "n": 14
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Intraluminal.",
+    "Parietal.",
+    "Hepatocellular."
+   ]
+  },
+  {
+   "q": "In the Admirand triangle, cholesterol stones form when bile is in the:",
+   "options": [
+    "Lithogenic zone",
+    "Micellar zone",
+    "Bile salt pool",
+    "Portal vein"
+   ],
+   "why": "Excess cholesterol or too few bile salts and phospholipids.",
+   "tags": [
+    "stones"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-tuto-jaundice/17.jpg",
+     "lec": "Jaundice tutorial",
+     "n": 17
+    },
+    {
+     "src": "files/slides/physio1-tuto-jaundice/18.jpg",
+     "lec": "Jaundice tutorial",
+     "n": 18
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Stable.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Jaundice with normal urine and stool and high unconjugated bilirubin may come from:",
+   "options": [
+    "Haemolysis",
+    "A common bile duct stone",
+    "Pancreatic cancer",
+    "Cholangitis"
+   ],
+   "why": "Or uptake and conjugation defects.",
+   "tags": [
+    "unconjugated"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-tuto-jaundice/20.jpg",
+     "lec": "Jaundice tutorial",
+     "n": 20
+    },
+    {
+     "src": "files/slides/physio1-tuto-jaundice/21.jpg",
+     "lec": "Jaundice tutorial",
+     "n": 21
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Conjugated.",
+    "Conjugated.",
+    "Conjugated."
+   ]
+  },
+  {
+   "q": "A lack of the conjugating enzyme raises:",
+   "options": [
+    "Unconjugated bilirubin",
+    "Conjugated bilirubin",
+    "Urinary bilirubin",
+    "Bile salts"
+   ],
+   "why": "No conjugation.",
+   "tags": [
+    "unconjugated"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-tuto-jaundice/21.jpg",
+     "lec": "Jaundice tutorial",
+     "n": 21
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Bilirubin source?",
+   "back": "Red cell breakdown, waste."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Unconjugated vs conjugated?",
+   "back": "Fat-soluble, not in urine vs water-soluble, in urine."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Dark urine + pale stool?",
+   "back": "Cholestasis, conjugated bilirubin."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Causes of obstruction?",
+   "back": "Stone, cholangitis, tumour compression."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Unconjugated jaundice causes?",
+   "back": "Haemolysis, uptake defect, conjugation defect."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 8,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["physio1-tuto-achalasia"] = {
+ "id": "physio1-tuto-achalasia",
+ "subject": "physio1",
+ "group": "Tutorials",
+ "title": "Tutorial: dysphagia and achalasia",
+ "sourceFile": "Tutorial: Clinical case, Esophagus Motility (Physiology, S2 2025-26)",
+ "sourceUrl": "https://drive.google.com/file/d/1OU1WAFiamp4IdECPhbX-oFXWClu2yvJc/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "The case",
+   "html": "<ul><li>A 35-year-old woman with <strong>10 months of dysphagia</strong> and weight loss.</li><li><strong>Dysphagia</strong>: difficulty swallowing, impaired bolus transport from mouth to stomach. Transport needs <strong>peristalsis</strong> and proper opening of the <strong>UES and LES</strong>. So dysphagia is either <strong>mechanical</strong> (obstruction) or <strong>functional</strong> (motility).</li><li>She has <strong>more trouble with liquids than solids</strong> (paradoxical), intermittent symptoms, a feeling of arrest in the lower chest, and night-time <strong>regurgitation of undigested, non-acidic food</strong>. Normal examination.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Reasoning",
+   "html": "<ul><li>Liquids depend almost entirely on <strong>coordinated peristalsis</strong>: they do not distend the oesophagus and gravity alone is not enough. Solids distend it and may pass despite partial motility loss. So liquid-predominant dysphagia suggests a <strong>motility disorder</strong>.</li><li>The <strong>oesophageal phase</strong> is affected: swallowing starts normally and symptoms come during transit.</li><li>Oesophageal phase: involuntary, autonomic and enteric control, 8 to 10 s, peristalsis then LES relaxation, then LES closes.</li><li>Regurgitated undigested, non-acidic food means <strong>retention in the oesophagus</strong>: failed clearance, peristalsis or LES relaxation. It never reached the stomach.</li><li>Effective transport needs: <strong>peristalsis</strong> (ACh contraction behind, NO/VIP relaxation ahead) and <strong>LES relaxation</strong>.</li><li>Roles of peristalsis: <strong>transport</strong>, <strong>clearance</strong> of residue and reflux, <strong>protection</strong> of the mucosa from acid.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Achalasia",
+   "html": "<ul><li><strong>Failure of LES relaxation</strong> and <strong>absent or severely impaired peristalsis</strong>, from <strong>degeneration of inhibitory NO/VIP neurons</strong> in the myenteric plexus.</li><li>It causes paradoxical dysphagia because liquids need peristalsis, which is absent.</li><li><strong>Endoscopy</strong>: rule out pseudo-achalasia (cancer), see a dilated oesophagus with retained food, a tight LES and a \"pop\" on entering the stomach.</li><li><strong>High-resolution manometry</strong>: <strong>raised integrated relaxation pressure</strong> (poor LES relaxation) and <strong>aperistalsis</strong>.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Dysphagia: mechanical or motility.",
+  "Liquids > solids: motility disorder.",
+  "Undigested non-acidic regurgitation: oesophageal retention.",
+  "Achalasia: no LES relaxation, no peristalsis, loss of NO/VIP neurons.",
+  "Manometry: high IRP, aperistalsis. Endoscopy rules out cancer."
+ ],
+ "mcqs": [
+  {
+   "q": "Dysphagia can come from:",
+   "options": [
+    "A mechanical obstruction or a motility disorder",
+    "Only a tumour",
+    "Only anxiety",
+    "Gastric acid alone"
+   ],
+   "why": "Transport needs peristalsis and sphincter opening.",
+   "tags": [
+    "dysphagia"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio1-tuto-achalasia/04.jpg",
+     "lec": "Oesophagus motility tutorial",
+     "n": 4
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Not only.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Why does motility failure affect liquids more than solids?",
+   "options": [
+    "Liquids rely almost entirely on coordinated peristalsis",
+    "Liquids distend the oesophagus more",
+    "Solids need no peristalsis",
+    "Liquids are absorbed in the oesophagus"
+   ],
+   "why": "Solids distend and may still progress.",
+   "tags": [
+    "paradox"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-tuto-achalasia/07.jpg",
+     "lec": "Oesophagus motility tutorial",
+     "n": 7
+    },
+    {
+     "src": "files/slides/physio1-tuto-achalasia/09.jpg",
+     "lec": "Oesophagus motility tutorial",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "They do not distend it.",
+    "They need some.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which phase of swallowing is affected in this patient?",
+   "options": [
+    "The oesophageal phase",
+    "The oral phase",
+    "The pharyngeal phase",
+    "The gastric phase"
+   ],
+   "why": "Initiation is normal, symptoms come during transit.",
+   "tags": [
+    "phase"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-tuto-achalasia/11.jpg",
+     "lec": "Oesophagus motility tutorial",
+     "n": 11
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Normal.",
+    "No oropharyngeal signs.",
+    "Not a swallowing phase."
+   ]
+  },
+  {
+   "q": "Night-time regurgitation of undigested, non-acidic food indicates:",
+   "options": [
+    "Retention of food in the oesophagus",
+    "Gastric reflux",
+    "Pyloric stenosis",
+    "Fast gastric emptying"
+   ],
+   "why": "The food never reached the stomach.",
+   "tags": [
+    "regurgitation"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-tuto-achalasia/16.jpg",
+     "lec": "Oesophagus motility tutorial",
+     "n": 16
+    },
+    {
+     "src": "files/slides/physio1-tuto-achalasia/17.jpg",
+     "lec": "Oesophagus motility tutorial",
+     "n": 17
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "It would be acidic.",
+    "Food would be digested.",
+    "No."
+   ]
+  },
+  {
+   "q": "Behind the bolus, peristaltic contraction is mediated by:",
+   "options": [
+    "Acetylcholine",
+    "NO",
+    "VIP",
+    "Noradrenaline"
+   ],
+   "why": "NO and VIP relax ahead of it.",
+   "tags": [
+    "transport"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio1-tuto-achalasia/19.jpg",
+     "lec": "Oesophagus motility tutorial",
+     "n": 19
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Relaxation.",
+    "Relaxation.",
+    "No."
+   ]
+  },
+  {
+   "q": "Achalasia is due to degeneration of:",
+   "options": [
+    "Inhibitory NO/VIP neurons of the myenteric plexus",
+    "Excitatory cholinergic neurons only",
+    "The UES",
+    "Gastric parietal cells"
+   ],
+   "why": "So the LES cannot relax.",
+   "tags": [
+    "achalasia"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-tuto-achalasia/27.jpg",
+     "lec": "Oesophagus motility tutorial",
+     "n": 27
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "High-resolution manometry in achalasia shows:",
+   "options": [
+    "Raised integrated relaxation pressure and aperistalsis",
+    "Low LES pressure and strong peristalsis",
+    "Normal tracing",
+    "Hypotensive UES only"
+   ],
+   "why": "Poor LES relaxation and no peristalsis.",
+   "tags": [
+    "manometry"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-tuto-achalasia/31.jpg",
+     "lec": "Oesophagus motility tutorial",
+     "n": 31
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "GERD pattern.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Endoscopy is done in suspected achalasia mainly to:",
+   "options": [
+    "Rule out pseudo-achalasia from cancer",
+    "Measure LES pressure",
+    "Diagnose it alone",
+    "Treat reflux"
+   ],
+   "why": "Manometry confirms the diagnosis.",
+   "tags": [
+    "endoscopy"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio1-tuto-achalasia/30.jpg",
+     "lec": "Oesophagus motility tutorial",
+     "n": 30
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Manometry.",
+    "No.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Paradoxical dysphagia?",
+   "back": "Liquids > solids: motility disorder."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Achalasia?",
+   "back": "No LES relaxation, no peristalsis, NO/VIP neuron loss."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Achalasia manometry?",
+   "back": "High IRP, aperistalsis."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Roles of peristalsis?",
+   "back": "Transport, clearance, protection."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 8,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};

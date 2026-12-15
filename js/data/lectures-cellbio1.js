@@ -11253,3 +11253,1054 @@ SINA.lectures["cellbio1-tutorial-2"] = {
   "styleNote": "Single-answer and choose-all questions on the slide content."
  }
 };
+SINA.lectures["cellbio1-practice-mcqs"] = {
+ "id": "cellbio1-practice-mcqs",
+ "subject": "cellbio1",
+ "group": "Tutorials",
+ "title": "Cell biology practice MCQs: chapters 1 to 4",
+ "sourceFile": "Total CMQ Cell Biology 25, with the Practice MCQs for Midterm, Self assessment chap1, Others CMQ Chap1 and Review Chap1 & 2 (Cell Biology, Pr. T. Aboussaouira, 2025)",
+ "sourceUrl": "https://drive.google.com/file/d/1GcemnwJktFWLIad9d2HWPlhQdZ1FwTmM/view?usp=drivesdk",
+ "buildNote": "<strong>A practice set built from Pr Aboussaouira's practice MCQ files.</strong> The files have no answer key. The questions are reworded so every option has a clear answer from the lectures, and each tells you how many to pick. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "How to use it",
+   "html": "<ul><li>These questions follow the professor's own practice files for chapters 1 to 4: <strong>study methods</strong>, <strong>plasma membrane</strong>, <strong>cytoplasm and organelles</strong>, <strong>nucleus and cell cycle</strong>.</li><li>Most are <strong>choose-all</strong> questions, as in the exam. Check every option on its own.</li><li>Quick reminders: inverted microscope for living and cultured cells, TEM for organelles, SEM for 3D. Fixation with Bouin, inclusion in paraffin, HE and HES stains. Culture at 37 °C with 5% CO₂, trypsin to dissociate.</li><li>Membrane: passive transport follows the gradient (channels, permeases), active goes against it (pumps, ATP). MDR pump: ATP, not specific, xenobiotics. Endocytosis uses clathrin, exocytosis uses SNARE.</li><li>Cytoskeleton: actin (Rho, Rac, Cdc42), microtubules (tubulin, γ-TuRC, catastrophe), intermediate filaments typed by tissue: cytokeratin epithelia, desmin muscle, vimentin connective tissue, GFAP glia, neurofilaments neurons.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Choose-all questions: judge each option.",
+  "RM living cells, TEM organelles, SEM 3D.",
+  "Passive: gradient. Active: pumps, ATP.",
+  "IF by tissue: cytokeratin, desmin, vimentin, GFAP, neurofilaments.",
+  "Interphase: G1, S, G2."
+ ],
+ "mcqs": [
+  {
+   "q": "The light microscope includes:",
+   "options": [
+    "A lamp with a condenser",
+    "An ocular",
+    "A modified objective",
+    "A UV lamp"
+   ],
+   "why": "The inverted microscope has the modified objective, the fluorescence microscope the UV lamp.",
+   "tags": [
+    "microscopes"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/01.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 1
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Inverted microscope.",
+    "Fluorescence microscope."
+   ]
+  },
+  {
+   "q": "The inverted microscope is used to observe:",
+   "options": [
+    "Cultured cells",
+    "Living cells",
+    "Cell ultrastructure",
+    "Labelled cells"
+   ],
+   "why": "Ultrastructure needs the TEM.",
+   "tags": [
+    "microscopes"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/02.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "TEM.",
+    "Fluorescence."
+   ]
+  },
+  {
+   "q": "The TEM is used to observe:",
+   "options": [
+    "Organelles",
+    "Cell ultrastructure",
+    "Living cells",
+    "3D cell relief"
+   ],
+   "why": "SEM gives 3D relief.",
+   "tags": [
+    "microscopes"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/03.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Samples are fixed.",
+    "SEM."
+   ]
+  },
+  {
+   "q": "Fixation of a biopsy for light microscopy:",
+   "options": [
+    "Uses Bouin liquid",
+    "Keeps cells life-like",
+    "Replaces water by paraffin",
+    "Uses MGG staining"
+   ],
+   "why": "Paraffin is inclusion, MGG is for smears.",
+   "tags": [
+    "histology"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/04.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 4
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Inclusion.",
+    "Smears."
+   ]
+  },
+  {
+   "q": "Inclusion for light microscopy:",
+   "options": [
+    "Prepares the biopsy for sectioning",
+    "Uses paraffin",
+    "Introduces contrast",
+    "Uses Bouin liquid"
+   ],
+   "why": "Contrast is staining, Bouin is fixation.",
+   "tags": [
+    "histology"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/05.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Staining.",
+    "Fixation."
+   ]
+  },
+  {
+   "q": "Cell culture needs:",
+   "options": [
+    "MEM or RPMI 1640 medium",
+    "A laminar flow hood",
+    "Maximal sterility",
+    "A permease to dissociate cells"
+   ],
+   "why": "Cells are dissociated by trypsin.",
+   "tags": [
+    "culture"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/06.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 6
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Trypsin."
+   ]
+  },
+  {
+   "q": "Cell culture involves:",
+   "options": [
+    "Trypsinisation",
+    "Cell counting",
+    "A CO₂ incubator",
+    "A confocal microscope"
+   ],
+   "why": "An inverted microscope is used, not a confocal one.",
+   "tags": [
+    "culture"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/07.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "5% CO₂.",
+    "No."
+   ]
+  },
+  {
+   "q": "Cell culture conditions include:",
+   "options": [
+    "A neutral pH",
+    "Suitable culture containers",
+    "Sufficient nutrient medium",
+    "A temperature of 34 °C"
+   ],
+   "why": "37 °C.",
+   "tags": [
+    "culture"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/08.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 8
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "37 °C."
+   ]
+  },
+  {
+   "q": "The plasma membrane is made of:",
+   "options": [
+    "Lipids",
+    "Cholesterol",
+    "Polysaccharides",
+    "Free amino acids"
+   ],
+   "why": "Proteins, not free amino acids.",
+   "tags": [
+    "membrane"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/11.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 11
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Cell coat.",
+    "No."
+   ]
+  },
+  {
+   "q": "Passive permeability:",
+   "options": [
+    "Follows the gradient",
+    "Can use a permease",
+    "Concerns ions",
+    "Uses ATP"
+   ],
+   "why": "Facilitated diffusion uses permeases. No ATP.",
+   "tags": [
+    "passive"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/13.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Facilitated.",
+    "Through channels.",
+    "Active transport."
+   ]
+  },
+  {
+   "q": "Active permeability:",
+   "options": [
+    "Works against the gradient",
+    "Uses pumps",
+    "Uses ion channels",
+    "Concerns macromolecules"
+   ],
+   "why": "Macromolecules use vesicles.",
+   "tags": [
+    "active"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/14.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 14
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Passive.",
+    "Vesicular."
+   ]
+  },
+  {
+   "q": "The Na⁺/K⁺-ATPase:",
+   "options": [
+    "Consumes ATP",
+    "Moves ions",
+    "Is non-specific",
+    "Uses the energy of the gradient"
+   ],
+   "why": "It is specific and creates the gradient.",
+   "tags": [
+    "pump"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/17.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 17
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Specific.",
+    "It builds it."
+   ]
+  },
+  {
+   "q": "The MDR pump:",
+   "options": [
+    "Expels xenobiotics",
+    "Consumes ATP",
+    "Is specific to one drug",
+    "Moves only lipids"
+   ],
+   "why": "Not specific.",
+   "tags": [
+    "MDR"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/18.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 18
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Not specific.",
+    "No."
+   ]
+  },
+  {
+   "q": "Vesicular exchanges are:",
+   "options": [
+    "Endocytosis",
+    "Exocytosis",
+    "Osmosis",
+    "Filtration"
+   ],
+   "why": "Osmosis and filtration are permeability.",
+   "tags": [
+    "vesicles"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/19.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 19
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Permeability.",
+    "Permeability."
+   ]
+  },
+  {
+   "q": "Endocytosis involves:",
+   "options": [
+    "Clathrin",
+    "Vesicles",
+    "Aquaporins",
+    "Permeases"
+   ],
+   "why": "Aquaporins and permeases are permeability.",
+   "tags": [
+    "endocytosis"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/20.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 20
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Exocytosis:",
+   "options": [
+    "Consumes ATP",
+    "Uses SNARE proteins",
+    "Releases saliva",
+    "Moves gases"
+   ],
+   "why": "Gases cross by diffusion.",
+   "tags": [
+    "exocytosis"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/21.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 21
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Secretion.",
+    "No."
+   ]
+  },
+  {
+   "q": "The PKA pathway involves:",
+   "options": [
+    "A GPCR",
+    "Adenylate cyclase",
+    "cAMP",
+    "A tyrosine kinase receptor"
+   ],
+   "why": "RTKs are MAPK.",
+   "tags": [
+    "signalling"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/24.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 24
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "MAPK."
+   ]
+  },
+  {
+   "q": "Cell-cell adhesion molecules (CAMs) include:",
+   "options": [
+    "Selectins",
+    "Cadherins",
+    "ICAMs",
+    "Integrins"
+   ],
+   "why": "In the course, integrins are SAMs for the matrix.",
+   "tags": [
+    "adhesion"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/31.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 31
+    },
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/32.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 32
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "SAM."
+   ]
+  },
+  {
+   "q": "Small G proteins linked to the cytoskeleton are:",
+   "options": [
+    "Rho",
+    "Rac",
+    "Cdc42",
+    "Ran"
+   ],
+   "why": "Ran works in nuclear transport.",
+   "tags": [
+    "cytoskeleton"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/37.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 37
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Nucleus."
+   ]
+  },
+  {
+   "q": "Intermediate filament types by tissue:",
+   "options": [
+    "Cytokeratin in epithelia",
+    "Desmin in muscle",
+    "Vimentin in connective tissue",
+    "GFAP in neurons"
+   ],
+   "why": "GFAP marks glial cells.",
+   "tags": [
+    "IF"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/39.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 39
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Glia."
+   ]
+  },
+  {
+   "q": "Microtubules:",
+   "options": [
+    "Are made of tubulin",
+    "Have protofilaments",
+    "Depolymerise in catastrophe",
+    "Form the contractile ring"
+   ],
+   "why": "The contractile ring is actin.",
+   "tags": [
+    "microtubules"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/40.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 40
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "13.",
+    "Yes.",
+    "Actin."
+   ]
+  },
+  {
+   "q": "The RER:",
+   "options": [
+    "Has flattened cisternae",
+    "Carries ribosomes",
+    "Is the site of protein synthesis",
+    "Detoxifies xenobiotics"
+   ],
+   "why": "Detoxification is in the SER.",
+   "tags": [
+    "RER"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/45.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 45
+    },
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/46.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 46
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "SER."
+   ]
+  },
+  {
+   "q": "The lysosome:",
+   "options": [
+    "Is a spherical vesicle",
+    "Contains lytic enzymes",
+    "Contains catalase",
+    "Contains oxidases"
+   ],
+   "why": "Catalase and oxidases are peroxisomal.",
+   "tags": [
+    "lysosome"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/48.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 48
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Peroxisome.",
+    "Peroxisome."
+   ]
+  },
+  {
+   "q": "The mitochondrial genome:",
+   "options": [
+    "Is circular DNA",
+    "Has 5 to 10 copies per mitochondrion",
+    "Codes about 10% of mitochondrial proteins",
+    "Is inherited from the father"
+   ],
+   "why": "It is maternal.",
+   "tags": [
+    "mtDNA"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/52.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 52
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Mother."
+   ]
+  },
+  {
+   "q": "The interphase nucleus contains:",
+   "options": [
+    "A nuclear envelope",
+    "A nucleolus",
+    "Chromatin",
+    "Condensed chromosomes"
+   ],
+   "why": "Chromosomes condense in mitosis.",
+   "tags": [
+    "nucleus"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/54.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 54
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Mitosis."
+   ]
+  },
+  {
+   "q": "The phases of interphase are:",
+   "options": [
+    "G1",
+    "S",
+    "G2",
+    "Anaphase"
+   ],
+   "why": "Anaphase is mitosis.",
+   "tags": [
+    "cycle"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/58.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 58
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Mitosis."
+   ]
+  },
+  {
+   "q": "The nuclear envelope:",
+   "options": [
+    "Has an outer membrane continuous with the RER",
+    "Has an inner membrane lined by the lamina",
+    "Exchanges molecules through pores",
+    "Has no pores"
+   ],
+   "why": "Several thousand pores.",
+   "tags": [
+    "envelope"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/60.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 60
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "No."
+   ]
+  },
+  {
+   "q": "Factors of cell aging are:",
+   "options": [
+    "Protein glycation",
+    "Oxidative stress",
+    "Telomere shortening",
+    "Telomerase activation"
+   ],
+   "why": "Telomerase protects.",
+   "tags": [
+    "aging"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/64.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 64
+    },
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/65.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 65
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Defence."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "RM, TEM, SEM?",
+   "back": "Living cells, organelles, 3D."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Passive vs active?",
+   "back": "Gradient vs pumps and ATP."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Endocytosis vs exocytosis proteins?",
+   "back": "Clathrin vs SNARE."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "IF markers?",
+   "back": "Cytokeratin epithelia, desmin muscle, vimentin connective, GFAP glia, neurofilaments neurons."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Cytoskeleton G proteins?",
+   "back": "Rho, Rac, Cdc42."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 28,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};

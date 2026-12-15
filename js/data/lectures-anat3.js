@@ -115620,3 +115620,837 @@ SINA.lectures["anat3-blood-supply-cns"] = {
  ],
  "verified": "15 Dec 2026"
 };
+SINA.lectures["anat3-face-orbit-practice"] = {
+ "id": "anat3-face-orbit-practice",
+ "subject": "anat3",
+ "group": "Faciomaxillary",
+ "title": "Practice MCQs: face, eyeball, orbit and eye muscles",
+ "sourceFile": "Practice questions and Orbital anatomy MCQs (Anatomy 3, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1F0Tw7TSLMkNYZV403tpSLTdxg9s5LpMr/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the two practice files on Canvas.</strong> Several answers in those files are wrong (for example the superior rectus actions, the cone cell question and the medial rectus explanation). They are corrected here to match the lectures. Questions that relied on uncertain percentages were left out. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Key points",
+   "html": "<ul><li><strong>Facial muscles</strong> are supplied by the <strong>facial nerve, CN VII</strong>. Corrugator supercilii frowns. Orbicularis oculi: <strong>palpebral part blinks gently</strong>, <strong>orbital part closes forcefully</strong>. Frontalis raises the eyebrows. Buccinator presses the cheek against the teeth. A real smile uses zygomaticus major and orbicularis oculi.</li><li><strong>Muscles of mastication</strong> (masseter, temporalis, medial and lateral pterygoid) are all supplied by <strong>CN V3</strong>.</li><li><strong>TMJ</strong>: upper compartment for protrusion and retraction, lower for elevation and depression. The lateral ligament stops posterior dislocation.</li><li><strong>Eyeball</strong>: cornea avascular, very sensitive through CN V1. Aqueous humour from the ciliary body, drained by the trabecular and uveoscleral routes. Sphincter pupillae (parasympathetic, CN III) constricts, dilator pupillae (sympathetic) dilates. Accommodation: ciliary muscle contracts, zonules relax, lens thickens.</li><li><strong>Rods</strong> about 120 million, dim light, rhodopsin. <strong>Cones</strong> about 6 million, colour, iodopsin in three types, fovea.</li><li><strong>Extraocular muscles</strong>: LR6 SO4, the rest CN III. SR: elevation, adduction, intorsion. IR: depression, adduction, extorsion. SO: depression, abduction, intorsion. IO: elevation, abduction, extorsion.</li><li><strong>Orbit</strong>: 7 bones (frontal, sphenoid, ethmoid, maxilla, zygomatic, lacrimal, palatine). Optic canal: optic nerve and ophthalmic artery. Superior orbital fissure: CN III, IV, VI and V1 branches.</li><li><strong>Lacrimal apparatus</strong>: gland superolateral in the frontal bone's lacrimal fossa, parasympathetic from CN VII via the greater petrosal nerve. Drainage: puncta, canaliculi, sac, nasolacrimal duct, inferior meatus.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Face: CN VII. Mastication: CN V3.",
+  "Orbicularis oculi: palpebral gentle, orbital forceful.",
+  "LR6 SO4, rest CN III.",
+  "SR: up, in, intorsion. SO: down, out, intorsion.",
+  "7 orbital bones.",
+  "Lacrimal secretion: CN VII, greater petrosal."
+ ],
+ "mcqs": [
+  {
+   "q": "Corrugator supercilii:",
+   "options": [
+    "Produces frowning with vertical wrinkles above the nose",
+    "Is supplied by the facial nerve",
+    "Raises the eyebrows",
+    "Is supplied by the trigeminal nerve"
+   ],
+   "why": "Frontalis raises the eyebrows.",
+   "tags": [
+    "face"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Its expression of suffering.",
+    "Temporal branch.",
+    "Frontalis.",
+    "Sensory to the face only."
+   ]
+  },
+  {
+   "q": "Orbicularis oculi:",
+   "options": [
+    "Its palpebral part closes the lids gently in blinking",
+    "Its orbital part closes the eye forcefully",
+    "It is supplied by CN VII",
+    "It is supplied by CN III"
+   ],
+   "why": "CN III supplies levator palpebrae, which opens the eye.",
+   "tags": [
+    "face"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Levator palpebrae."
+   ]
+  },
+  {
+   "q": "A genuine smile uses:",
+   "options": [
+    "Zygomaticus major and orbicularis oculi, both supplied by CN VII",
+    "Corrugator and risorius, supplied by CN V",
+    "Mentalis only",
+    "Buccinator and orbicularis oris, supplied by CN V"
+   ],
+   "why": "Orbicularis oculi gives the crow's feet.",
+   "tags": [
+    "face"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Wrong muscles and nerve.",
+    "Raises the chin.",
+    "Wrong nerve."
+   ]
+  },
+  {
+   "q": "The buccinator:",
+   "options": [
+    "Compresses the cheek and keeps food between the teeth",
+    "Helps blowing and whistling",
+    "Is supplied by the buccal branch of CN VII",
+    "Elevates the mandible"
+   ],
+   "why": "Mandible elevation is the masseter, temporalis and medial pterygoid.",
+   "tags": [
+    "face"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Muscles of mastication."
+   ]
+  },
+  {
+   "q": "In a facial nerve palsy, on the affected side:",
+   "options": [
+    "The eyebrow cannot be raised",
+    "The forehead cannot wrinkle",
+    "The eyebrow stays raised",
+    "Chewing muscles are paralysed"
+   ],
+   "why": "Frontalis is paralysed. Chewing muscles are CN V3.",
+   "tags": [
+    "face"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Frontalis.",
+    "Frontalis.",
+    "No.",
+    "CN V3."
+   ]
+  },
+  {
+   "q": "All four muscles of mastication are supplied by:",
+   "options": [
+    "The mandibular nerve, CN V3",
+    "The maxillary nerve, CN V2",
+    "The facial nerve",
+    "CN V3 and CN VII together"
+   ],
+   "why": "Masseter, temporalis, medial and lateral pterygoids.",
+   "tags": [
+    "mastication"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Sensory only.",
+    "Facial expression.",
+    "No."
+   ]
+  },
+  {
+   "q": "In the temporomandibular joint:",
+   "options": [
+    "The upper compartment allows protrusion and retraction",
+    "The lower compartment allows elevation and depression",
+    "The lateral ligament prevents posterior dislocation",
+    "There is only one compartment"
+   ],
+   "why": "The disc divides it in two.",
+   "tags": [
+    "TMJ"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Gliding.",
+    "Hinge.",
+    "Yes.",
+    "Two."
+   ]
+  },
+  {
+   "q": "The cornea:",
+   "options": [
+    "Is avascular",
+    "Is highly sensitive through CN V1",
+    "Gives attachment to the extraocular muscles",
+    "Is opaque"
+   ],
+   "why": "The sclera gives attachment and is opaque.",
+   "tags": [
+    "eyeball"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Corneal reflex.",
+    "Sclera.",
+    "Transparent."
+   ]
+  },
+  {
+   "q": "Aqueous humour:",
+   "options": [
+    "Is made by the ciliary body",
+    "Nourishes the avascular cornea and lens",
+    "Keeps the intraocular pressure",
+    "Is made by the lens epithelium"
+   ],
+   "why": "Ciliary epithelium.",
+   "tags": [
+    "aqueous"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "No."
+   ]
+  },
+  {
+   "q": "About the iris muscles:",
+   "options": [
+    "Sphincter pupillae constricts the pupil",
+    "Dilator pupillae dilates it",
+    "The sphincter is parasympathetic through CN III",
+    "The dilator is parasympathetic"
+   ],
+   "why": "The dilator is sympathetic.",
+   "tags": [
+    "iris"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Sympathetic."
+   ]
+  },
+  {
+   "q": "During accommodation for near vision:",
+   "options": [
+    "The ciliary muscle contracts",
+    "The zonules relax",
+    "The lens thickens",
+    "The lens flattens"
+   ],
+   "why": "It flattens for distance. Accommodation weakens with age as the lens hardens.",
+   "tags": [
+    "accommodation"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Parasympathetic.",
+    "Yes.",
+    "Yes.",
+    "Distance."
+   ]
+  },
+  {
+   "q": "Photoreceptors:",
+   "options": [
+    "Rods work in dim light without colour",
+    "Cones give colour and sharp vision",
+    "Rods outnumber cones",
+    "The fovea is mainly rods"
+   ],
+   "why": "About 120 million rods and 6 million cones. The fovea is cones.",
+   "tags": [
+    "retina"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Scotopic.",
+    "Photopic.",
+    "Yes.",
+    "Cones."
+   ]
+  },
+  {
+   "q": "Which is correct about cones?",
+   "options": [
+    "They contain iodopsin in three types, for red, green and blue",
+    "There are about 120 million in each retina",
+    "They are more sensitive than rods in dim light",
+    "They all share one pigment"
+   ],
+   "why": "The practice file's key gives a wrong option here.",
+   "tags": [
+    "retina"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "That is rods.",
+    "Rods.",
+    "Three types."
+   ]
+  },
+  {
+   "q": "Rods:",
+   "options": [
+    "Have outer-segment discs with rhodopsin",
+    "Rhodopsin bleaches in light to start the signal",
+    "Contain iodopsin",
+    "Work best in bright light"
+   ],
+   "why": "Iodopsin is in cones.",
+   "tags": [
+    "retina"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Cones.",
+    "Dim light."
+   ]
+  },
+  {
+   "q": "Match the condition:",
+   "options": [
+    "Cataract is clouding of the lens",
+    "Scleritis can come with rheumatoid arthritis",
+    "Glaucoma comes from too many tears",
+    "Cataract affects the retina"
+   ],
+   "why": "Glaucoma is raised intraocular pressure.",
+   "tags": [
+    "clinical"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "IOP.",
+    "Lens."
+   ]
+  },
+  {
+   "q": "The lateral rectus:",
+   "options": [
+    "Abducts the eye",
+    "Is supplied by CN VI",
+    "Is supplied by CN III",
+    "Adducts the eye"
+   ],
+   "why": "LR6.",
+   "tags": [
+    "EOM"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "No.",
+    "Medial rectus."
+   ]
+  },
+  {
+   "q": "Actions of the superior rectus are:",
+   "options": [
+    "Elevation",
+    "Adduction",
+    "Intorsion",
+    "Abduction"
+   ],
+   "why": "The practice file's key gives abduction, which is wrong.",
+   "tags": [
+    "EOM"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Main.",
+    "Medial pull.",
+    "Yes.",
+    "No."
+   ]
+  },
+  {
+   "q": "The inferior rectus:",
+   "options": [
+    "Depresses the eye",
+    "Adducts it",
+    "Extorts it",
+    "Is supplied by CN IV"
+   ],
+   "why": "CN III.",
+   "tags": [
+    "EOM"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "CN III."
+   ]
+  },
+  {
+   "q": "The superior oblique:",
+   "options": [
+    "Is supplied by CN IV",
+    "Depresses, abducts and intorts",
+    "Its palsy gives vertical diplopia worse looking down",
+    "Is supplied by CN III"
+   ],
+   "why": "SO4.",
+   "tags": [
+    "EOM"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Stairs, reading.",
+    "No."
+   ]
+  },
+  {
+   "q": "The inferior oblique:",
+   "options": [
+    "Elevates the eye",
+    "Abducts it",
+    "Extorts it",
+    "Is supplied by CN IV"
+   ],
+   "why": "CN III, inferior division.",
+   "tags": [
+    "EOM"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "CN III."
+   ]
+  },
+  {
+   "q": "In convergence:",
+   "options": [
+    "Both medial recti contract",
+    "They are supplied by CN III",
+    "It comes with accommodation and pupil constriction",
+    "Both lateral recti contract"
+   ],
+   "why": "The near triad.",
+   "tags": [
+    "EOM"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "No."
+   ]
+  },
+  {
+   "q": "The orbit is formed by:",
+   "options": [
+    "Seven bones",
+    "Frontal, sphenoid and ethmoid as cranial bones",
+    "Maxilla, zygomatic, lacrimal and palatine as facial bones",
+    "Nine bones"
+   ],
+   "why": "Three cranial, four facial.",
+   "tags": [
+    "orbit"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Seven."
+   ]
+  },
+  {
+   "q": "The optic canal transmits:",
+   "options": [
+    "The optic nerve",
+    "The ophthalmic artery",
+    "CN III",
+    "CN VI"
+   ],
+   "why": "CN III and VI use the superior orbital fissure.",
+   "tags": [
+    "orbit"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Fissure.",
+    "Fissure."
+   ]
+  },
+  {
+   "q": "The superior orbital fissure transmits:",
+   "options": [
+    "CN III",
+    "CN IV",
+    "CN VI",
+    "CN II"
+   ],
+   "why": "CN II uses the optic canal.",
+   "tags": [
+    "orbit"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Optic canal."
+   ]
+  },
+  {
+   "q": "Levator palpebrae superioris:",
+   "options": [
+    "Elevates the upper eyelid",
+    "Inserts on the superior tarsus and eyelid skin",
+    "Is helped by Müller's muscle",
+    "Is supplied by CN VII"
+   ],
+   "why": "CN III. Müller is sympathetic.",
+   "tags": [
+    "eyelid"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "CN III."
+   ]
+  },
+  {
+   "q": "The lacrimal gland:",
+   "options": [
+    "Lies superolaterally in the lacrimal fossa of the frontal bone",
+    "Gets parasympathetic fibres from CN VII via the greater petrosal nerve",
+    "Lies inferomedially",
+    "Is supplied by CN IX"
+   ],
+   "why": "Via the pterygopalatine ganglion.",
+   "tags": [
+    "lacrimal"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Lacrimal sac area.",
+    "Parotid."
+   ]
+  },
+  {
+   "q": "Tears drain through:",
+   "options": [
+    "The puncta and canaliculi",
+    "The lacrimal sac",
+    "The nasolacrimal duct into the inferior meatus",
+    "The nasopharynx directly"
+   ],
+   "why": "The duct runs in a canal of the maxilla and lacrimal bone.",
+   "tags": [
+    "lacrimal"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Nerve of facial muscles?",
+   "back": "CN VII."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Nerve of mastication?",
+   "back": "CN V3."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "LR6 SO4?",
+   "back": "Lateral rectus CN VI, superior oblique CN IV, rest CN III."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Superior rectus actions?",
+   "back": "Elevation, adduction, intorsion."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Optic canal?",
+   "back": "Optic nerve and ophthalmic artery."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Tear drainage?",
+   "back": "Puncta, canaliculi, sac, nasolacrimal duct, inferior meatus."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 27,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};

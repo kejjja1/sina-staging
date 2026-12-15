@@ -12516,3 +12516,1303 @@ SINA.lectures["biophys1-ir-applications"] = {
   "styleNote": "Single-answer and choose-all questions on the slide content."
  }
 };
+SINA.lectures["biophys1-hearing-exercises"] = {
+ "id": "biophys1-hearing-exercises",
+ "subject": "biophys1",
+ "group": "Senses",
+ "title": "Hearing exercises: biophysics of sound and the ear",
+ "sourceFile": "Hearing exercises with answers (Biophysics, Pr. H. Guerrouj, 2025-26)",
+ "sourceUrl": "https://drive.google.com/file/d/1XPsaRH8GLrthzAaSRaTWUfj6I9OpSCzQ/view?usp=drivesdk",
+ "buildNote": "<strong>The professor's hearing exercises, with the professor's answer key.</strong> The notes on each option are added to explain the key.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "What the exercises cover",
+   "html": "<ul><li>Sound is a <strong>mechanical wave</strong> that needs a material medium. <strong>Pitch</strong> depends on <strong>frequency</strong>.</li><li>The ear detects pressures from <strong>20 µPa to 20 Pa</strong>. Intensity ∝ pressure², so <strong>doubling pressure quadruples intensity</strong>. The reference 0 dB is 20 µPa. <strong>+10 dB = 10 × intensity</strong>.</li><li><strong>Weber-Fechner</strong>: loudness grows roughly <strong>logarithmically</strong>: 10 × intensity feels about twice as loud.</li><li>Best sensitivity <strong>2,000 to 4,000 Hz</strong>. The pinna captures and filters sound (HRTF). The ear canal resonates around <strong>2.5 to 3 kHz</strong>, boosting speech.</li><li>Middle ear: <strong>impedance matching</strong> air to fluid, ossicle lever, pressure at the oval window about <strong>22 ×</strong>.</li><li>Cochlea: three fluid-filled scalae, <strong>perilymph and endolymph</strong>. Basilar membrane: <strong>narrow and stiff at the base (high frequencies)</strong>, wide and floppy at the apex.</li><li>Bilateral pathways send each ear to both sides of the brain. <strong>Air conduction</strong> tests the whole ear through earphones. <strong>Bone conduction</strong> uses a vibrator on the mastoid or forehead and bypasses outer and middle ear.</li><li><strong>Conductive loss</strong>: lesion before the cochlea, air conduction down, bone normal. Hearing aids amplify by audiogram. <strong>Cochlear implants stimulate the auditory nerve</strong> when hair cells are badly damaged.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Pitch = frequency.",
+  "20 µPa to 20 Pa. 2 × pressure = 4 × intensity.",
+  "+10 dB = 10 × intensity, feels about 2 × loud.",
+  "Best 2-4 kHz. Canal resonance 2.5-3 kHz.",
+  "Ossicles: about 22 × pressure gain.",
+  "Base: narrow, stiff, high frequencies.",
+  "Conductive loss: air down, bone normal."
+ ],
+ "mcqs": [
+  {
+   "q": "Sound in physics is:",
+   "options": [
+    "A mechanical wave propagating in a medium",
+    "A mechanical wave that needs a material medium",
+    "An electromagnetic wave in vacuum",
+    "A chemical reaction in the cochlea"
+   ],
+   "why": "It cannot travel in vacuum.",
+   "tags": [
+    "sound"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/01.jpg",
+     "lec": "Hearing exercises",
+     "n": 1
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "Light, not sound.",
+    "No."
+   ]
+  },
+  {
+   "q": "The physical quantity that mainly sets the pitch of a sound is:",
+   "options": [
+    "Frequency",
+    "Amplitude",
+    "Intensity",
+    "Phase"
+   ],
+   "why": "Amplitude and intensity set loudness.",
+   "tags": [
+    "pitch"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/01.jpg",
+     "lec": "Hearing exercises",
+     "n": 1
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Loudness.",
+    "Loudness.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which are true about sound pressure and intensity?",
+   "options": [
+    "The ear detects pressures from 20 µPa to 20 Pa",
+    "Doubling pressure quadruples intensity",
+    "Intensity is inversely proportional to pressure squared",
+    "0 dB corresponds to 2 Pa"
+   ],
+   "why": "Intensity is proportional to pressure squared. 0 dB is 20 µPa.",
+   "tags": [
+    "pressure"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/01.jpg",
+     "lec": "Hearing exercises",
+     "n": 1
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "Proportional, not inverse.",
+    "20 µPa."
+   ]
+  },
+  {
+   "q": "Regarding the decibel scale:",
+   "options": [
+    "The hearing reference threshold in air is 20 µPa",
+    "+10 dB is a tenfold increase in intensity",
+    "+10 dB is a tenfold increase in pressure",
+    "SPL is a frequency"
+   ],
+   "why": "+20 dB is tenfold pressure.",
+   "tags": [
+    "decibel"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/01.jpg",
+     "lec": "Hearing exercises",
+     "n": 1
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "That is +20 dB.",
+    "A level in dB."
+   ]
+  },
+  {
+   "q": "By the Weber-Fechner law:",
+   "options": [
+    "Loudness grows roughly logarithmically with intensity",
+    "10 × the intensity feels about twice as loud",
+    "Loudness grows linearly with intensity",
+    "10 × the intensity feels exactly 10 × louder"
+   ],
+   "why": "Perception is logarithmic.",
+   "tags": [
+    "Weber-Fechner"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/01.jpg",
+     "lec": "Hearing exercises",
+     "n": 1
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The human ear is most sensitive to:",
+   "options": [
+    "2,000 to 4,000 Hz",
+    "20 to 100 Hz",
+    "200 to 500 Hz",
+    "10,000 to 20,000 Hz"
+   ],
+   "why": "Where the canal resonance and speech sounds lie.",
+   "tags": [
+    "sensitivity"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/01.jpg",
+     "lec": "Hearing exercises",
+     "n": 1
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Less sensitive.",
+    "Less sensitive.",
+    "Less sensitive."
+   ]
+  },
+  {
+   "q": "Functions of the pinna include:",
+   "options": [
+    "Capturing sound",
+    "Frequency-dependent filtering, HRTF",
+    "Converting sound into nerve signals",
+    "Equalising middle ear pressure"
+   ],
+   "why": "Transduction is cochlear, pressure equalisation is the Eustachian tube.",
+   "tags": [
+    "pinna"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/02.jpg",
+     "lec": "Hearing exercises",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "Cochlea.",
+    "Eustachian tube."
+   ]
+  },
+  {
+   "q": "The ear canal mainly:",
+   "options": [
+    "Resonates around 2.5 to 3 kHz",
+    "Amplifies frequencies important for speech",
+    "Strongly attenuates consonants",
+    "Produces endolymph"
+   ],
+   "why": "It boosts speech frequencies.",
+   "tags": [
+    "canal"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/02.jpg",
+     "lec": "Hearing exercises",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "The reverse.",
+    "Inner ear."
+   ]
+  },
+  {
+   "q": "The main roles of the middle ear are:",
+   "options": [
+    "Impedance matching between air and cochlear fluids",
+    "A lever system through the ossicles",
+    "Producing perilymph and endolymph",
+    "Generating action potentials"
+   ],
+   "why": "Fluids and action potentials belong to the inner ear.",
+   "tags": [
+    "middle ear"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/02.jpg",
+     "lec": "Hearing exercises",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The ossicles:",
+   "options": [
+    "Increase pressure at the oval window about 22 times",
+    "Help overcome the air-fluid impedance mismatch",
+    "Turn mechanical into electrical energy",
+    "Close the round window in loud sound"
+   ],
+   "why": "Hair cells transduce.",
+   "tags": [
+    "ossicles"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/02.jpg",
+     "lec": "Hearing exercises",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "Hair cells.",
+    "No."
+   ]
+  },
+  {
+   "q": "About the cochlea:",
+   "options": [
+    "It contains perilymph and endolymph",
+    "It has three fluid-filled chambers along its spiral",
+    "Sound travels in it as air-borne waves",
+    "Scala vestibuli and tympani are full of endolymph"
+   ],
+   "why": "Those two scalae contain perilymph.",
+   "tags": [
+    "cochlea"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/02.jpg",
+     "lec": "Hearing exercises",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "Fluid waves.",
+    "Perilymph."
+   ]
+  },
+  {
+   "q": "The basilar membrane:",
+   "options": [
+    "Is narrow and stiff at the base",
+    "Is wide and floppy at the apex",
+    "Responds to high frequencies at the base",
+    "Responds to high frequencies at the apex"
+   ],
+   "why": "Low frequencies at the apex.",
+   "tags": [
+    "basilar"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/03.jpg",
+     "lec": "Hearing exercises",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "Key: true.",
+    "Low there."
+   ]
+  },
+  {
+   "q": "Bilateral auditory pathways:",
+   "options": [
+    "Send each ear to both sides of the brain",
+    "Give redundancy if one side is injured",
+    "Prevent sound localisation",
+    "Are unique to humans"
+   ],
+   "why": "They help localisation.",
+   "tags": [
+    "pathways"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/03.jpg",
+     "lec": "Hearing exercises",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Air conduction audiometry:",
+   "options": [
+    "Tests outer, middle and inner ear together",
+    "Uses headphones or insert earphones",
+    "Bypasses outer and middle ear",
+    "Vibrates the skull directly"
+   ],
+   "why": "Those describe bone conduction.",
+   "tags": [
+    "audiometry"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/03.jpg",
+     "lec": "Hearing exercises",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "Bone conduction.",
+    "Bone conduction."
+   ]
+  },
+  {
+   "q": "Bone conduction audiometry:",
+   "options": [
+    "Uses a vibrator on the mastoid or forehead",
+    "Bypasses outer and middle ear",
+    "Stimulates the cochlea through the skull",
+    "Tests only the outer ear"
+   ],
+   "why": "It tests the cochlea.",
+   "tags": [
+    "audiometry"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/03.jpg",
+     "lec": "Hearing exercises",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "Key: true.",
+    "No."
+   ]
+  },
+  {
+   "q": "In conductive hearing loss:",
+   "options": [
+    "The problem is before the cochlea",
+    "Air conduction is reduced, bone conduction normal",
+    "Air and bone are equally reduced",
+    "The lesion is in hair cells or nerve"
+   ],
+   "why": "Equal loss means sensorineural.",
+   "tags": [
+    "hearing loss"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/03.jpg",
+     "lec": "Hearing exercises",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "Sensorineural.",
+    "Sensorineural."
+   ]
+  },
+  {
+   "q": "About hearing aids and cochlear implants:",
+   "options": [
+    "Hearing aids amplify ranges set by the audiogram",
+    "Cochlear implants stimulate the auditory nerve directly",
+    "Implants are used when hair cells are badly damaged",
+    "Both work by amplifying sound in the canal"
+   ],
+   "why": "Implants bypass hair cells.",
+   "tags": [
+    "devices"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/04.jpg",
+     "lec": "Hearing exercises",
+     "n": 4
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "Key: true.",
+    "Only hearing aids."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Pitch?",
+   "back": "Frequency."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Hearing pressure range?",
+   "back": "20 µPa to 20 Pa."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "+10 dB?",
+   "back": "10 × intensity, about 2 × loudness."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Ossicle gain?",
+   "back": "About 22 × pressure."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Basilar membrane base?",
+   "back": "Narrow, stiff, high frequencies."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Conductive loss?",
+   "back": "Air down, bone normal."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 17,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["biophys1-practice-qcm"] = {
+ "id": "biophys1-practice-qcm",
+ "subject": "biophys1",
+ "group": "Ionising radiation",
+ "title": "Biophysics practice QCM: radiation, nuclear medicine and vision",
+ "sourceFile": "Biophysics Exercises QCM (Biophysics, Pr. H. Guerrouj, 2025-26)",
+ "sourceUrl": "https://drive.google.com/file/d/1MepAGYYdCCHPYEq-v2tZWPuBIcTOgq_9/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the professor's practice QCM.</strong> The file has no answer key. A few options that depend on wording were left out, so every option here has a clear answer from the lectures. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Key points",
+   "html": "<ul><li>1 u = <strong>1/12 of a carbon-12 atom</strong>. Electron rest energy <strong>511 keV</strong>.</li><li>Radioactivity is <strong>spontaneous and random</strong>, natural or artificial. λ is a decay probability, characteristic of the nuclide, in s⁻¹. Half-life: time to halve, can be fractions of a second.</li><li><strong>LET</strong>: energy given per unit path, higher with more charge and lower speed.</li><li><strong>Mo-99 from a reactor</strong>, <strong>Tc-99m from a generator</strong>, <strong>F-18 and N-13 from a cyclotron</strong>.</li><li>Detectors: energy resolution, intrinsic noise, dead time. Scintigraphy uses a <strong>gamma camera</strong>. <strong>Curie</strong>: activity of 1 g of radium. <strong>Becquerel</strong>: SI unit, 1 decay per second.</li><li>SPECT detects <strong>140 keV</strong> photons of Tc-99m and can be coupled to CT. PET is a scintillation detector giving 3D images.</li><li>I-131 half-life 8 days. Radiation weighting factor: high for α, used for equivalent dose. Tissue weighting factor: high for gonads, used for effective dose.</li></ul>"
+  }
+ ],
+ "exam": [
+  "1 u = 1/12 of C-12. e⁻: 511 keV.",
+  "λ in s⁻¹, characteristic.",
+  "Mo-99 reactor, Tc-99m generator, F-18 cyclotron.",
+  "Bq = 1 decay/s. Ci = 1 g radium.",
+  "SPECT 140 keV. PET scintillation, 3D.",
+  "wR: equivalent dose. wT: effective dose."
+ ],
+ "mcqs": [
+  {
+   "q": "The atomic mass unit:",
+   "options": [
+    "Is one twelfth of the mass of a carbon-12 atom",
+    "Has an electron energy equivalent of 511 keV for the electron",
+    "Is the mass of one mole of carbon-12",
+    "Corresponds to 140 keV for a proton"
+   ],
+   "why": "A proton is about 938 MeV.",
+   "tags": [
+    "units"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/02.jpg",
+     "lec": "Biophysics QCM",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "That is 12 g.",
+    "No."
+   ]
+  },
+  {
+   "q": "Radioactivity is:",
+   "options": [
+    "Spontaneous",
+    "Random",
+    "Possibly artificial",
+    "Exclusively natural"
+   ],
+   "why": "It can be natural or artificial.",
+   "tags": [
+    "radioactivity"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/03.jpg",
+     "lec": "Biophysics QCM",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "True.",
+    "No."
+   ]
+  },
+  {
+   "q": "The decay constant λ:",
+   "options": [
+    "Is a probability of decay",
+    "Is characteristic of the radionuclide",
+    "Is in s⁻¹",
+    "Depends on the chemical state"
+   ],
+   "why": "Chemistry does not change it.",
+   "tags": [
+    "decay"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/06.jpg",
+     "lec": "Biophysics QCM",
+     "n": 6
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "True.",
+    "No."
+   ]
+  },
+  {
+   "q": "The radioactive half-life:",
+   "options": [
+    "Is the time for the number of atoms to halve",
+    "Can be fractions of a second",
+    "Is influenced by temperature",
+    "Is the time to fall by a factor of 10"
+   ],
+   "why": "Physical constants are not changed by temperature.",
+   "tags": [
+    "half-life"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/07.jpg",
+     "lec": "Biophysics QCM",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Linear energy transfer:",
+   "options": [
+    "Is the energy given per unit path length",
+    "Rises with the particle's charge",
+    "Rises as the particle slows",
+    "Is the number of ion pairs per unit length"
+   ],
+   "why": "Ion pairs per length is the linear ionisation density.",
+   "tags": [
+    "LET"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/08.jpg",
+     "lec": "Biophysics QCM",
+     "n": 8
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "True.",
+    "Ionisation density."
+   ]
+  },
+  {
+   "q": "Regarding radionuclides in nuclear medicine:",
+   "options": [
+    "Mo-99 is produced in a reactor",
+    "F-18 is produced in a cyclotron",
+    "Tc-99m comes from a generator",
+    "I-131 is produced in a cyclotron"
+   ],
+   "why": "I-131 comes from a reactor.",
+   "tags": [
+    "production"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/11.jpg",
+     "lec": "Biophysics QCM",
+     "n": 11
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "True.",
+    "Reactor."
+   ]
+  },
+  {
+   "q": "Characteristics of a detector are:",
+   "options": [
+    "Energy resolution",
+    "Intrinsic noise",
+    "Dead time",
+    "Acoustic impedance"
+   ],
+   "why": "Impedance is ultrasound.",
+   "tags": [
+    "detectors"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/12.jpg",
+     "lec": "Biophysics QCM",
+     "n": 12
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "True.",
+    "No."
+   ]
+  },
+  {
+   "q": "In scintigraphy:",
+   "options": [
+    "Detection uses a gamma camera",
+    "It is transmission imaging",
+    "The tracer emits β⁻",
+    "Tc-99m is used for PET"
+   ],
+   "why": "It is emission imaging with gamma emitters. Tc-99m is used for SPECT.",
+   "tags": [
+    "scintigraphy"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/14.jpg",
+     "lec": "Biophysics QCM",
+     "n": 14
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Emission.",
+    "Gamma.",
+    "SPECT."
+   ]
+  },
+  {
+   "q": "The becquerel:",
+   "options": [
+    "Is the current SI unit of radioactivity",
+    "Equals one disintegration per second",
+    "Is the activity of 1 g of radium",
+    "Is a unit of atomic mass"
+   ],
+   "why": "1 g of radium is the curie.",
+   "tags": [
+    "units"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/15.jpg",
+     "lec": "Biophysics QCM",
+     "n": 15
+    },
+    {
+     "src": "files/slides/biophys1-practice-qcm/16.jpg",
+     "lec": "Biophysics QCM",
+     "n": 16
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "Curie.",
+    "No."
+   ]
+  },
+  {
+   "q": "Radiopharmaceuticals can be:",
+   "options": [
+    "Inhaled",
+    "Injected into a joint",
+    "Given only intravenously",
+    "Never taken orally"
+   ],
+   "why": "I-131 is taken orally.",
+   "tags": [
+    "routes"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/18.jpg",
+     "lec": "Biophysics QCM",
+     "n": 18
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "Radiosynoviorthesis.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The SPECT gamma camera:",
+   "options": [
+    "Detects 140 keV gamma photons",
+    "Can be coupled to CT",
+    "Is gas-filled",
+    "Gives only planar images"
+   ],
+   "why": "It is a scintillation tomograph.",
+   "tags": [
+    "SPECT"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/20.jpg",
+     "lec": "Biophysics QCM",
+     "n": 20
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "No.",
+    "Tomography."
+   ]
+  },
+  {
+   "q": "The PET camera:",
+   "options": [
+    "Is a scintillation detector",
+    "Gives 3D images",
+    "Is an ionisation chamber",
+    "Is a passive dosimeter"
+   ],
+   "why": "Coincidence detection.",
+   "tags": [
+    "PET"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/21.jpg",
+     "lec": "Biophysics QCM",
+     "n": 21
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Nitrogen-13:",
+   "options": [
+    "Has an excess of protons",
+    "Is produced in a cyclotron",
+    "Is used in PET",
+    "Emits two photons at 90°"
+   ],
+   "why": "Annihilation photons go at 180°.",
+   "tags": [
+    "N-13"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/25.jpg",
+     "lec": "Biophysics QCM",
+     "n": 25
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "True.",
+    "180°."
+   ]
+  },
+  {
+   "q": "An I-131 capsule of 200 mCi was calibrated 8 days before use. The activity given is:",
+   "options": [
+    "100 mCi",
+    "200 mCi",
+    "50 mCi",
+    "25 mCi"
+   ],
+   "why": "One half-life of 8 days.",
+   "tags": [
+    "decay calc"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/26.jpg",
+     "lec": "Biophysics QCM",
+     "n": 26
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No decay assumed.",
+    "Two half-lives.",
+    "Three."
+   ]
+  },
+  {
+   "q": "The radiation weighting factor:",
+   "options": [
+    "Is high for α particles",
+    "Reflects the harm of a radiation type",
+    "Is used for the equivalent dose",
+    "Is characteristic of a tissue"
+   ],
+   "why": "The tissue factor is for tissues.",
+   "tags": [
+    "weighting"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/30.jpg",
+     "lec": "Biophysics QCM",
+     "n": 30
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "True.",
+    "Tissue factor."
+   ]
+  },
+  {
+   "q": "The tissue weighting factor:",
+   "options": [
+    "Is high for the gonads",
+    "Is used for the effective dose",
+    "Is characteristic of a radiation type"
+   ],
+   "why": "It describes tissue sensitivity.",
+   "tags": [
+    "weighting"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/29.jpg",
+     "lec": "Biophysics QCM",
+     "n": 29
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "Radiation factor."
+   ]
+  },
+  {
+   "q": "Myopia:",
+   "options": [
+    "Affects distance vision",
+    "Is corrected with diverging lenses",
+    "Is a non-spherical ametropia"
+   ],
+   "why": "It is a spherical ametropia. Astigmatism is non-spherical.",
+   "tags": [
+    "vision"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/32.jpg",
+     "lec": "Biophysics QCM",
+     "n": 32
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "Astigmatism."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "1 u?",
+   "back": "1/12 of a C-12 atom."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Where Tc-99m comes from?",
+   "back": "A Mo-99 generator."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Bq vs Ci?",
+   "back": "1 decay/s vs activity of 1 g radium."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "SPECT energy?",
+   "back": "140 keV."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "I-131 half-life?",
+   "back": "8 days."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "wR vs wT?",
+   "back": "Equivalent dose vs effective dose."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 17,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};

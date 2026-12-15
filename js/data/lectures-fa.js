@@ -3077,6 +3077,32 @@ SINA.lectures["fa-protection"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Three aims of first aid</strong>: preserve life, prevent worsening, promote recovery. Nothing starts before the scene is safe — protect yourself, your team, then the victim."
+  },
+  {
+   "t": "mnemo",
+   "html": "<strong>The three Cs</strong>: <strong>C</strong>heck the victim, <strong>C</strong>all the EMS, <strong>C</strong>are for the victim. The check is the primary survey, <strong>ABCDE</strong>: Airway, Breathing, Circulation, Disability, Exposure."
+  },
+  {
+   "t": "note",
+   "html": "The emergency number taught in the lecture is <strong>15</strong>; the ERC chart on the slides shows the European <strong>112</strong>. Give an exact location."
+  },
+  {
+   "t": "note",
+   "html": "In a supine unresponsive victim the <strong>tongue falls back</strong> and blocks the airway: <strong>head tilt and chin lift</strong>, or a <strong>jaw thrust</strong> when trauma is suspected. <strong>No blind finger sweeps</strong> — remove only an object you can see."
+  },
+  {
+   "t": "clinic",
+   "html": "Breathing adequately but unresponsive → <strong>recovery position</strong>, and keep checking the breathing. In pregnancy turn her onto the <strong>left side</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Partial choking</strong> (can speak or cough forcefully): encourage coughing, do not intervene. <strong>Complete</strong>: 2 to 4 back blows between the shoulder blades, then the <strong>Heimlich manoeuvre</strong>, 2 to 3 sudden squeezes. <strong>Infant</strong>: 5 back blows then 5 chest thrusts. <strong>Obese or pregnant</strong>: chest thrusts on the breastbone."
+  }
+ ],
  "cards": [
   {
    "id": "c0",
@@ -5194,6 +5220,36 @@ SINA.lectures["fa-cardiac-arrest"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "Sudden cardiac arrest is most often <strong>ventricular fibrillation or pulseless VT</strong>; sometimes <strong>PEA or asystole</strong>. The victim is resuscitated where they lie, not after the EMS arrives."
+  },
+  {
+   "t": "note",
+   "html": "<strong>High-quality CPR, the four numbers</strong>: lower half of the sternum · depth <strong>at least 5 cm, not more than 6</strong> · rate <strong>100 to 120 per minute</strong> · <strong>30 compressions to 2 breaths</strong>. Full recoil, firm surface, as few interruptions as possible."
+  },
+  {
+   "t": "note",
+   "html": "Sudden cardiac death is <strong>15 to 20% of overall mortality</strong> in industrialised countries and about <strong>50% of cardiovascular deaths</strong>; in up to <strong>50%</strong> it is the first sign of cardiovascular disease."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Agonal gasping</strong> — slow, irregular, laboured breathing or panting — is arrest, not breathing. A brief seizure can mark the onset. <strong>In any doubt, assume arrest and start CPR</strong>. A pulse check is for health care providers only, <strong>10 seconds at most</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>AED pads</strong>: right upper chest just below the collarbone, left side below the armpit over the lower ribcage. <strong>Pads must not touch or overlap</strong>. Dry a wet chest first."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Shockable</strong> (VF, pulseless VT) → shock, then CPR at once for <strong>2 minutes</strong>. <strong>Non-shockable</strong> (asystole, PEA) → 2 minutes of CPR, <strong>no shock</strong>. Then recheck the rhythm."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Commonest cause by group</strong>: elderly → coronary artery disease; <strong>35 and under</strong> → inherited channelopathies and cardiomyopathies; young athletes in the US → hypertrophic cardiomyopathy and anomalous coronary origin."
   }
  ],
  "cards": [
@@ -7461,6 +7517,32 @@ SINA.lectures["fa-bleeding"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Three steps, in order</strong>: direct pressure → <strong>wound packing</strong> → <strong>tourniquet</strong>, and the tourniquet only for massive, life-threatening limb bleeding when pressure has failed."
+  },
+  {
+   "t": "note",
+   "html": "Losing more than <strong>25% of blood volume</strong> may put the victim into shock."
+  },
+  {
+   "t": "clinic",
+   "html": "Look for the bleeding you cannot see: feel <strong>inside bulky clothing and underneath the patient</strong>, and remember internal as well as external loss."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Tourniquet technique</strong>: a wide, flat, non-stretch band of <strong>7.5 to 10 cm</strong> — never wire or rope — as close above the wound as possible; twist the stick until bleeding stops, secure it, and <strong>note the time</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>A first aider never loosens or removes a tourniquet</strong>; that is left to medical care. (The slides describe loosening at 60 minutes; current guidance does not.)"
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Pelvic sling</strong>: centre the material on the <strong>greater trochanters</strong>, cross it over the front of the pelvis, pull both ends and secure. Remove belts and pocket items first."
   }
  ],
  "cards": [
@@ -9978,6 +10060,36 @@ SINA.lectures["fa-trauma-burns"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "mnemo",
+   "html": "<strong>ABCDE in trauma</strong>: <strong>A</strong>irway with cervical spine stabilisation · <strong>B</strong>reathing · <strong>C</strong>irculation with control of external haemorrhage · <strong>D</strong>isability · <strong>E</strong>xposure: undress completely and prevent hypothermia."
+  },
+  {
+   "t": "note",
+   "html": "<strong>A palpable pulse gives a minimum systolic pressure</strong>: radial <strong>80</strong>, femoral <strong>70</strong>, carotid <strong>60 mmHg</strong>. The lecture adds that studies show these overestimate, so measure the pressure."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Where major haemorrhage hides</strong>: chest, abdomen, retroperitoneum, thigh, external. <strong>Only the external bleeding is visible</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "Suspect a cervical injury from the <strong>mechanism alone</strong>, even with no pain. Minimise movement; <strong>ERC advises first aiders not to apply cervical collars</strong>; never force a position on an uncooperative victim."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Burns, cooling</strong>: cool or tepid <strong>running water</strong>, <strong>never ice</strong>, for <strong>at least 20 minutes</strong>, and still worth starting up to about <strong>3 hours</strong> after the burn. <strong>Chemical</strong>: lots of water for at least 10 minutes, <strong>no neutraliser</strong> (it generates heat). <strong>Hydrofluoric acid</strong>: irrigate, then <strong>2.5% calcium gluconate gel</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Amputated part</strong>: control the bleeding first, then wrap the part in a cloth moistened with saline, seal it in a watertight bag and put that in <strong>ice or ice-water</strong> — <strong>never on bare ice, never frozen</strong>. Remove rings early: a swollen finger turns a ring into a tourniquet."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Splinting</strong>: check the neurovascular status <strong>before and after</strong>, immobilise the <strong>joint above and below</strong> (knee and ankle for a tibia), cool and elevate, reassess often."
   }
  ],
  "cards": [
@@ -12598,6 +12710,36 @@ SINA.lectures["fa-neural"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The two numbers</strong>: normal ICP in a healthy adult is <strong>5 to 15 mmHg</strong>; <strong>20 mmHg or more</strong> is raised."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Monro-Kellie</strong>: the cranium is a fixed volume holding brain, blood and CSF. Any one rising raises the pressure, and <strong>the only way to lower ICP is to lower one of the three</strong> — every treatment works this way."
+  },
+  {
+   "t": "note",
+   "html": "<strong>CPP = MAP − ICP</strong>. The vicious circle: raised ICP → lower CPP → ischaemia → more swelling → ICP higher still → herniation."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Cushing triad</strong>: <strong>raised blood pressure</strong>, <strong>bradycardia</strong>, irregular respiration. The pressure goes <strong>up</strong>, the pulse goes <strong>down</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "Look for <strong>papilloedema</strong>, a <strong>CN VI (abducens) palsy</strong>, projectile vomiting, intense headache and drowsiness — and in an infant a <strong>bulging fontanelle</strong>. A normal-looking head tells you nothing about what is underneath it."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Each treatment drains one volume</strong>: head above 30° → venous blood · short-term hyperventilation → blood (low PaCO₂ <strong>constricts</strong> the vessels and <strong>lowers</strong> cerebral blood flow) · mannitol or hypertonic saline → brain water · acetazolamide → CSF production · ventriculostomy → CSF. <strong>Avoid hypotonic fluids</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Volumes to know</strong>: blood <strong>100 to 150 mL</strong>, CSF <strong>100 to 150 mL</strong>, and about <strong>500 mL of CSF made and reabsorbed a day</strong> — choroid plexus to arachnoid granulations."
+  }
+ ],
  "cards": [
   {
    "id": "c0",
@@ -15134,6 +15276,36 @@ SINA.lectures["fa-cardiovascular"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Shock is a failure of perfusion, not a low blood pressure</strong>. <strong>A normal blood pressure does not rule out shock</strong>: early haemorrhage keeps the pressure up by reflex vasoconstriction while the flow has already fallen."
+  },
+  {
+   "t": "mnemo",
+   "html": "<strong>Four mechanisms, four pictures</strong>: <strong>hypovolaemic</strong> = the tank is empty · <strong>cardiogenic</strong> = the pump fails · <strong>distributive</strong> = the pipes are too wide · <strong>obstructive</strong> = the circuit is blocked."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The fingerprint table</strong>: only <strong>distributive</strong> shock has a <strong>low SVR</strong>; in the other three SVR rises to compensate. Preload tells you whether the tank is empty (low) or the blood is backing up (high)."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Three bedside windows</strong>: skin (cold, mottled, <strong>capillary refill over 3 s</strong>), kidney (<strong>urine under 0.5 mL/kg/h</strong>), brain (confusion, drowsiness). With them: tachycardia, tachypnoea, <strong>lactate over 2 mmol/L</strong>, and — often late — <strong>MAP under 65 mmHg</strong>."
+  },
+  {
+   "t": "mnemo",
+   "html": "<strong>Support = V-I-P</strong>: <strong>V</strong>entilate (oxygen), <strong>I</strong>nfuse (fluids or blood), <strong>P</strong>ump (noradrenaline raises SVR, dobutamine raises contractility, adrenaline does both). Support buys time; <strong>only treating the cause stops the shock</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The oxygen numbers</strong>: <strong>DO₂ = CO × CaO₂</strong>. At rest CO ≈ <strong>5 L/min</strong>, about <strong>1000 mL O₂/min delivered</strong> and <strong>250 mL/min consumed</strong> — roughly <strong>25% extracted</strong>."
+  },
+  {
+   "t": "note",
+   "html": "Veins are <strong>capacitance</strong> vessels holding about <strong>two thirds</strong> of the blood volume; arterioles are the <strong>resistance</strong> vessels that set SVR. <strong>MAP = CO × SVR</strong>."
+  }
+ ],
  "cards": [
   {
    "id": "c0",
@@ -17396,6 +17568,36 @@ SINA.lectures["fa-respiratory"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "Every minute the lungs take up about <strong>250 mL of O₂</strong> and remove about <strong>200 mL of CO₂</strong>, holding PaO₂ ≈ <strong>95 mmHg</strong> and PaCO₂ ≈ <strong>40 mmHg</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Localise the failing level first</strong>: control and pump (hypoventilation, high PaCO₂) · airways (asthma, COPD, foreign body) · alveoli and capillaries (pneumonia, oedema, fibrosis, embolism) · blood (anaemia, CO poisoning, shock — tissue hypoxia with normal lungs)."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Resistance ∝ 1/r⁴</strong>: halving the radius multiplies resistance by <strong>16</strong>. Resistance falls as lung volume rises, which is why obstructed patients breathe hyperinflated."
+  },
+  {
+   "t": "note",
+   "html": "<strong>V/Q</strong>: <strong>shunt (V/Q = 0)</strong> — pneumonia, atelectasis, ARDS — <strong>responds poorly to oxygen</strong>; <strong>low V/Q</strong> — asthma, COPD — improves with oxygen; <strong>dead space (V/Q = ∞)</strong> — pulmonary embolism. <strong>V/Q mismatch is the commonest cause of hypoxaemia</strong>. Standing: ≈ 3 at the apex, ≈ 0.6 at the base."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Dead space ≈ 150 mL</strong>, so fast shallow breathing wastes ventilation: 30 × (250 − 150) = only <strong>3 L/min</strong> of alveolar ventilation, against 15 × (500 − 150) = 5.25. <strong>PaCO₂ mirrors alveolar ventilation</strong>."
+  },
+  {
+   "t": "note",
+   "html": "CO₂ diffuses about <strong>20 times faster</strong> than O₂, so a diffusion problem shows up as <strong>hypoxaemia first</strong> — worse on exercise — with a normal or low PaCO₂."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Stridor is upper airway, wheeze is lower</strong>. Red flags: drooling, stridor at rest, obstruction that is worsening quickly."
   }
  ],
  "cards": [
@@ -19863,6 +20065,36 @@ SINA.lectures["fa-renal"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Three categories</strong>: <strong>prerenal</strong> (hypoperfusion, parenchyma intact) is the commonest at <strong>40 to 55%</strong>; <strong>intrinsic</strong> is most often ischaemic or septic <strong>ATN</strong>; <strong>postrenal</strong> is obstruction. Prolonged prerenal hypoperfusion becomes ATN."
+  },
+  {
+   "t": "note",
+   "html": "The kidneys take <strong>20% of cardiac output</strong>, and the glomerulus is the <strong>only capillary bed flanked by two resistance vessels</strong> — the afferent and efferent arterioles set the filtration pressure."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Normal GFR</strong> ≈ <strong>120 mL/min/1.73 m² in women, 130 in men</strong>, about <strong>180 L/day</strong>, falling about <strong>1 mL/min a year from the age of 40</strong>. Autoregulation holds flow and GFR steady between <strong>80 and 180 mmHg</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The nephrotoxic list</strong>: aminoglycosides, amphotericin B, ciclosporin, tacrolimus, <strong>ACE inhibitors</strong>, <strong>NSAIDs</strong>, IV radiocontrast. Endogenous: free haemoglobin, <strong>myoglobin</strong>, bilirubin, uric acid crystals."
+  },
+  {
+   "t": "clinic",
+   "html": "For obstruction to cause AKI the <strong>ureteric block must be bilateral</strong> — or unilateral in someone with a single functioning kidney."
+  },
+  {
+   "t": "note",
+   "html": "<strong>No drug treats AKI</strong>. Find and fix the cause, avoid further injury, keep volume and electrolytes right. Target urine output <strong>0.5 to 1 mL/kg/h</strong>. <strong>RRT</strong> for refractory fluid overload, <strong>uraemic pericarditis</strong>, or severe electrolyte and acid-base disturbance."
+  },
+  {
+   "t": "note",
+   "html": "A urine output under <strong>400 mL/day</strong> generally carries a worse prognosis."
   }
  ],
  "cards": [
@@ -22341,6 +22573,32 @@ SINA.lectures["fa-endocrine"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The three crises</strong>: <strong>adrenal crisis</strong> — no cortisol, <strong>refractory hypotension</strong>, give hydrocortisone · <strong>DKA</strong> — no insulin, hyperglycaemia with ketones and acidosis, give IV insulin · <strong>thyroid storm</strong> — <strong>heart rate over 140, fever over 41 °C</strong>."
+  },
+  {
+   "t": "mnemo",
+   "html": "<strong>Adrenal cortex, outside in</strong>: <strong>G</strong>lomerulosa → aldosterone, <strong>F</strong>asciculata → cortisol, <strong>R</strong>eticularis → androgens; the <strong>medulla</strong> makes catecholamines. Salt, sugar, sex — then the spark."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Primary (Addison)</strong>: the gland is destroyed, evident once about <strong>90%</strong> of function is lost; <strong>cortisol and aldosterone</strong> both lost, <strong>ACTH high</strong>. <strong>Secondary</strong>: low pituitary ACTH, cortisol lost but <strong>aldosterone usually preserved</strong>; the commonest cause is <strong>prolonged glucocorticoid use</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Potassium in DKA</strong>: the acidosis pushes K⁺ out of the cells, so the <strong>serum potassium looks high</strong> while <strong>whole-body potassium is depleted</strong> in the urine. Insulin drives it straight back in, so <strong>serum potassium can fall fast once treatment starts</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Islet cells</strong>: <strong>alpha</strong> → glucagon (mobilises glucose), <strong>beta</strong> → insulin (drives glucose into cells), <strong>delta</strong> → somatostatin (inhibits both)."
+  },
+  {
+   "t": "clinic",
+   "html": "In DKA the <strong>cells starve despite a high glucose</strong>: fatty acids are burned instead and make ketones. Glucose spills into the urine, causing an <strong>osmotic diuresis</strong> with dehydration and electrolyte loss."
+  }
+ ],
  "cards": [
   {
    "id": "c0",
@@ -24802,6 +25060,36 @@ SINA.lectures["fa-immune"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Innate against adaptive</strong>: innate is <strong>fast</strong>, the first line, with <strong>no memory</strong>; adaptive takes <strong>several days</strong>, brings <strong>specificity and memory</strong> through B and T cells."
+  },
+  {
+   "t": "note",
+   "html": "Phagocytes, dendritic cells and epithelia carry <strong>pattern recognition receptors</strong> that detect <strong>PAMPs and DAMPs</strong> — pathogen- and damage-associated patterns. The <strong>receptors</strong> sit on the surface, in endosomes and in the cytosol."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Type I hypersensitivity</strong> is <strong>IgE-mediated</strong> and comes on within minutes. First exposure = <strong>sensitisation</strong>; second = <strong>degranulation of mast cells and basophils</strong>, releasing <strong>histamine and leukotrienes</strong> → vasodilation, bronchospasm, itching, oedema."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Anaphylaxis</strong>: <strong>intramuscular adrenaline in the thigh, without delay</strong>. <strong>Antihistamines and corticosteroids never replace it</strong>. Then supine with the legs elevated, oxygen, fluids, and hospital monitoring."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Graft rejection by timing</strong>: <strong>hyperacute</strong> minutes to hours, <strong>preformed antibodies</strong> → thrombosis · <strong>acute</strong> days to weeks, <strong>T lymphocytes</strong> · <strong>chronic</strong> months to years, fibrosis and lost function."
+  },
+  {
+   "t": "note",
+   "html": "<strong>IgA deficiency</strong> is the <strong>commonest primary immunodeficiency</strong> and is often asymptomatic. <strong>SCID</strong> is a <strong>medical emergency</strong>: no T and B lymphocytes, severe infection in the first months, bone marrow transplantation essential."
+  },
+  {
+   "t": "note",
+   "html": "<strong>NK cells kill cells that have lost MHC class I</strong> — by perforin and granzyme — and they are <strong>not phagocytes</strong>. The phagocytes are neutrophils and monocytes/macrophages."
   }
  ],
  "cards": [
@@ -27288,6 +27576,36 @@ SINA.lectures["fa-digestive"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "The liver takes the largest share of cardiac output of any organ: <strong>25%</strong>. The <strong>portal vein</strong> brings <strong>75% of the flow but only 50% of the oxygen</strong>; the <strong>hepatic artery</strong> brings <strong>25% of the flow and the other 50% of the oxygen</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The true tests of liver function are PT and albumin</strong>, because albumin is made only in the liver and the clotting factors largely there. <strong>ALT, AST and GGT show damage, not function</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Amylase against lipase in pancreatitis</strong>: amylase rises at <strong>2 to 12 h</strong> and is normal again by <strong>3 to 5 days</strong>; lipase rises at <strong>4 to 8 h</strong> and stays up <strong>8 to 14 days</strong>, so it still finds the late presenter — and it is <strong>more sensitive and more specific</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Drug-induced acute liver failure</strong>: <strong>remove the offending drug</strong> and give <strong>N-acetylcysteine</strong>, the two measures that matter first. <strong>Acetaminophen overdose is the commonest cause</strong>. Then consider transplantation, contacting a centre early."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Acute pancreatitis with biliary obstruction</strong>: <strong>ERCP clears the stone</strong>; <strong>MRCP only images it</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Read the case backwards</strong>: jaundice = bilirubin no longer cleared; <strong>encephalopathy</strong> = ammonia no longer turned into urea; <strong>GI bleeding</strong> = clotting factors no longer made. Three signs, three lost liver jobs."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Acute mesenteric ischaemia</strong>: <strong>restore flow before infarction</strong>. Endovascular treatment while there is <strong>no bowel necrosis</strong>; surgical resection once there is — and infarction carries a poor prognosis."
   }
  ],
  "cards": [

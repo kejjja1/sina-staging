@@ -5,14 +5,12 @@ SINA.updates = [
   { date: "18 December 2026", items: [
     "Added: a slide behind 1,499 more questions, with the lines that carry the answer highlighted.",
     "Added: an explanation on every option of every written question, not only on the right one.",
-    "Added: flashcards rebuilt on FSRS scheduling, with full screen, a warm-up before a quiz, cards students write themselves, and an Anki download.",
+    "Added: flashcards rebuilt on FSRS scheduling, with a warm-up before a quiz, cards students write themselves, and an Anki download.",
     "Added: shared flashcards. A set of a student's own cards can be posted in a thread, and anyone reading it can add them to theirs.",
-    "Added: Long shift in Clinidle. Pick a subject and work through a run of patients, outside the daily game.",
-    "Added: Blood supply of the CNS, with 60 questions and 30 cards. Neuroanatomy now follows the department\u2019s own order.",
+    "Added: Long shift in Clinidle. Pick a subject and work through a run of patients.",
     "Changed: the site loads in about two seconds on a phone instead of sixteen, and works offline.",
     "Changed: Home, Past papers, Exam prep and the lecture pages cut down to what is actually used.",
-    "Changed: the exam countdown follows the January timetable and names the next paper. Exam prep, Revise by subject and Long shift list only the subjects examined in January.",
-    "Changed: fonts are served by Sina instead of Google, so nothing is requested from outside the site."
+    "Changed: the exam countdown follows the January timetable and names the next paper. Exam prep, Revise by subject and Long shift list only the subjects examined in January."
   ]},
   { date: "15 December 2026", items: [
     "Added: a new batch of Clinidle cases for Year 1 and Year 2, one a day until mid-February.",

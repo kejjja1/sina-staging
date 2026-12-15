@@ -2,6 +2,10 @@
    Style: short changelog lines, developer voice (Added / Fixed / Changed), no "you". */
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
+  { date: "15 December 2026", items: [
+    "Added: a new batch of Clinidle cases for Year 1 and Year 2, one a day until mid-February.",
+    "Added: the Semio Pneumo/Cardio midterm (15 December 2026) as a quiz in Past papers."
+  ]},
   { date: "12 December 2026", items: [
     "Added: Threads, a place to share notes, pictures, links and what teachers said with your year. Older students can pass on what helped them too.",
     "Added: On-call shift in Clinidle. Work through patients from your next midterm step by step, and anyone you miss comes back next shift."

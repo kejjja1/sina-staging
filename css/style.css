@@ -2515,3 +2515,8 @@ details.sem-fold[data-pp][open] { padding-bottom: .6rem; }
 .wl-run-list li { display: flex; align-items: center; gap: .7rem; padding: .6rem .1rem; border-bottom: 1px solid var(--line); }
 .wl-run-list li > span:first-child { flex: 1; min-width: 0; }
 .wl-run-list .wl-sq { letter-spacing: -1px; }
+.wl-subs .ws-s { font-size: .78rem; color: var(--muted); font-weight: 500; margin-left: .35rem; }
+.wl-more { margin-top: .9rem; }
+.wl-more > summary { cursor: pointer; font-size: .88rem; color: var(--muted); padding: .4rem .1rem; }
+.wl-more > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+.wl-more > ul { margin-top: .55rem; }

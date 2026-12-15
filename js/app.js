@@ -1695,6 +1695,23 @@
         sel.addEventListener("change", function () { count = sel.value; store.set("sina:qcount", count); start(exam); });
         qt.insertBefore(sel, qt.querySelector(".meta"));
       })();
+      /* The same two settings the picker offers, here in the quiz itself. A student who comes straight from the
+         Exam prep checklist never passes through the picker, so without these they cannot see or change which
+         questions they are getting or whether they are in exam mode — the two paths showed different things. */
+      (function () {
+        var qt = p.querySelector(".quiz-top");
+        var mk = function (cls, label, opts, cur, onPick) {
+          var sel2 = document.createElement("select");
+          sel2.className = cls; sel2.setAttribute("aria-label", label);
+          opts.forEach(function (o) { var e = document.createElement("option"); e.value = o[0]; e.textContent = o[1]; if (o[0] === cur) e.selected = true; sel2.appendChild(e); });
+          sel2.addEventListener("change", function () { onPick(sel2.value); start(mode === "exam"); });
+          qt.insertBefore(sel2, qt.querySelector(".meta"));
+        };
+        mk("qt-count qt-which", "Questions to include", [["all", "All questions"], ["new", "Not seen"], ["wrong", "Still wrong"], ["rep", "Repeated in past papers"]], which,
+          function (v) { which = v; store.set("sina:pwhich", v); });
+        mk("qt-count qt-mode", "Mode", [["practice", "Practice mode"], ["exam", "Exam mode"]], mode,
+          function (v) { mode = v; store.set("sina:pmode", v); });
+      })();
       /* 3D model questions on or off, from inside the quiz */
       if (picked.some(function (id) { return (S.lectures[id].mcqs || []).some(function (q) { return q.m3d; }); })) {
         var qt3 = p.querySelector(".quiz-top"), tb = document.createElement("button");
@@ -3301,7 +3318,7 @@
     else if (last && last.h) h += t(last.h, "go", "Continue", esc(last.t), "qt-go");
     var due = allDue();
     if (due) h += t("#/review", "cards", "Review due", due + " review" + (due > 1 ? "s" : "") + " for today", "qt-hot");
-    else {
+    else {   /* nothing due yet: point at the cards of whatever they are reading, so the tile is never missing */
       /* flashcards of the lecture being studied, else of the first lecture of the year */
       var lm = last && last.h && /^#\/lecture\/([^/]+)/.exec(last.h), fcId = lm && S.lectures[lm[1]] && inProgram(lm[1]) ? lm[1] : firstLecture();
       if (fcId && S.lectures[fcId] && (S.lectures[fcId].cards || []).length) {
@@ -3312,15 +3329,16 @@
     var pids = progSubjects().map(function (x) { return x.id; }), pq = (S.papers || []).filter(function (x) { return pids.indexOf(x.subject) > -1 && x.questions && x.questions.length; }).length;
     if (pq) h += t("#/papers", "paper", "Past papers", pq + " paper" + (pq > 1 ? "s" : "") + " as quizzes", "");
     if (wlOn()) { var wd = wlDay(), wS = wlAll()[wd], wNew = !!wlCase(wd); h += t("#/clinidle", "wl", wNew ? "Clinidle #" + wd : "Clinidle", !wNew ? "Replay past patients" : wS && wS.done ? "Done today · " + fmtPts(wS.score) + " / " + wlCase(wd).stages.length : "Today's patient", wNew && !(wS && wS.done) ? "qt-hot" : ""); }
-    /* a tile is only shown once it has something of its own to say: an empty "No mistakes yet" tile is
-       noise for a new student, and all of these also live on Practice questions and My progress */
-    if (mk) h += t("#/mistakes", "redo", "Redo my mistakes", mk + " question" + (mk > 1 ? "s" : "") + " to redo", "qt-hot");
-    if (seen >= 6) h += t("#/weak", "weak", "Weak spots", "Quiz your 5 weakest lectures", "");
-    if (seen) h += t("#/progress", "prog", "My progress", Math.round(ok / seen * 100) + "% accuracy · " + seen + " answered");
+    /* every tile shows from the first visit, empty or not: a student who has never seen "Weak spots" does not
+       know it exists, and hiding it until they have answered six questions is how a useful page stays unfound.
+       What changes with use is the line underneath: what it says now, or what it is for. */
+    h += t("#/mistakes", "redo", "Redo my mistakes", mk ? mk + " question" + (mk > 1 ? "s" : "") + " to redo" : "Questions you got wrong come back here", mk ? "qt-hot" : "");
+    h += t("#/weak", "weak", "Weak spots", seen >= 6 ? "Quiz your 5 weakest lectures" : "Finds the lectures you score lowest on", "");
+    h += t("#/progress", "prog", "My progress", seen ? Math.round(ok / seen * 100) + "% accuracy · " + seen + " answered" : "Accuracy, streak and flashcard heatmap");
     if (window.SinaFriends && SinaFriends.on()) {
       var fs = SinaFriends.summary ? SinaFriends.summary() : { req: 0, n: 0 };
       if (fs.req) h += t("#/friends", "fr", "Friends", fs.req + " friend request" + (fs.req > 1 ? "s" : ""), "qt-hot");
-      else if (fs.n) h += t("#/friends", "fr", "Friends", fs.n + " friend" + (fs.n > 1 ? "s" : "") + " · duels and leagues", "");
+      else h += t("#/friends", "fr", "Friends", fs.n ? fs.n + " friend" + (fs.n > 1 ? "s" : "") + " \u00b7 duels and leagues" : "Add classmates, duel, league table", "");
     }
     return h + "</nav>";
   }

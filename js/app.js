@@ -4611,6 +4611,127 @@
 
   /* ---------- Wardle: one patient a day (js/wardle.js plays the case; Sina keeps the daily, streak, sharing and leaderboard) ---------- */
   function wlTrack() { var y = String(PROG || "").split("-")[0]; return S.wardle && S.wardle.tracks[y] || null; }   /* one daily series per year */
+  /* ---------- Clinidle: a long run by subject ---------- */
+  /* Every Clinidle case already names the lectures it was written from, stage by stage, so a case's
+     subjects are read off those lectures rather than tagged by hand. A case that draws on two courses
+     shows up under both. */
+  function wlSubjects() {
+    var t = wlTrack(), out = {};
+    if (!t) return out;
+    t.cases.forEach(function (c, i) {
+      var seen = {};
+      (c.stages || []).forEach(function (st) {
+        (st.src || []).forEach(function (r) {
+          var L = S.lectures[r[0]];
+          if (!L || !L.subject || seen[L.subject]) return;
+          seen[L.subject] = 1;
+          (out[L.subject] = out[L.subject] || []).push(i + 1);
+        });
+      });
+    });
+    return out;
+  }
+  function wlRunState() { return store.get("sina:wlrun", null); }
+  function wlRunSave(r) { store.set("sina:wlrun", r); }
+  function wlRunClear() { store.set("sina:wlrun", null); }
+
+  /* The picker: which subject, and how many patients. Only subjects that actually have cases are offered. */
+  function wlRunPick() {
+    if (!wlOn()) { location.replace("#/clinidle"); return; }
+    var by = wlSubjects(), subs = Object.keys(by).filter(function (k) { return subjectById(k); })
+      .sort(function (a, b) { return by[b].length - by[a].length; });
+    var run = wlRunState();
+    var h = '<div class="wrap narrow"><p class="crumbs"><a href="#/">Home</a> / <a href="#/clinidle">Clinidle</a> / Long shift</p>' +
+      '<h1>Long shift</h1><p class="meta">A run of patients from one subject, one after another. It does not touch your daily streak.</p>';
+    if (run && run.ns && run.i < run.ns.length) {
+      var sbr = subjectById(run.sub);
+      h += '<div class="wl-resume"><p><strong>You are part way through a ' + esc(sbr ? sbr.name : run.sub) + ' shift</strong> — patient ' + (run.i + 1) + " of " + run.ns.length + '.</p>' +
+        '<div class="row"><a class="btn primary" href="#/clinidle/run/go">Carry on</a><button class="btn" type="button" id="wl-drop">Start a different one</button></div></div>';
+    }
+    if (!subs.length) h += "<p>No patients are tagged to a subject yet.</p>";
+    else {
+      h += '<h2 class="wl-h2">Pick a subject</h2><ul class="wl-subs">' + subs.map(function (k) {
+        var sb = subjectById(k);
+        return '<li><button type="button" data-sub="' + esc(k) + '"><span class="ws-n">' + esc(sb.name) + '</span><span class="ws-c">' + by[k].length + " patient" + (by[k].length === 1 ? "" : "s") + "</span></button></li>";
+      }).join("") + "</ul>";
+    }
+    setView(h + "</div>", "Long shift");
+    var drop = document.getElementById("wl-drop");
+    if (drop) drop.onclick = function () { wlRunClear(); wlRunPick(); };
+    app.querySelectorAll(".wl-subs button").forEach(function (b) {
+      b.onclick = function () { wlRunLen(b.dataset.sub, by[b.dataset.sub]); };
+    });
+  }
+  function wlRunLen(sub, ns) {
+    var sb = subjectById(sub), max = ns.length;
+    var opts = [3, 5, 10].filter(function (n) { return n < max; }).concat([max]);
+    var h = '<div class="wrap narrow"><p class="crumbs"><a href="#/">Home</a> / <a href="#/clinidle">Clinidle</a> / <a href="#/clinidle/run">Long shift</a></p>' +
+      "<h1>" + esc(sb ? sb.name : sub) + '</h1><p class="meta">' + max + " patient" + (max === 1 ? "" : "s") + ' in this subject. How long a shift?</p>' +
+      '<ul class="wl-subs">' + opts.map(function (n) {
+        return '<li><button type="button" data-len="' + n + '"><span class="ws-n">' + (n === max ? "All " + n : n) + " patient" + (n === 1 ? "" : "s") + '</span><span class="ws-c">' + (n === max ? "the whole subject" : "about " + Math.round(n * 4) + " min") + "</span></button></li>";
+      }).join("") + "</ul></div>";
+    setView(h, "Long shift");
+    app.querySelectorAll(".wl-subs button").forEach(function (b) {
+      b.onclick = function () {
+        var len = +b.dataset.len, pick = ns.slice();
+        for (var i = pick.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = pick[i]; pick[i] = pick[j]; pick[j] = t; }
+        wlRunSave({ sub: sub, ns: pick.slice(0, len), i: 0, done: [], eng: null });
+        location.hash = "#/clinidle/run/go";
+      };
+    });
+  }
+  /* The run itself: the same engine as the daily patient, played back to back. */
+  function wlRunPlay() {
+    var run = wlRunState();
+    if (!wlOn() || !run || !run.ns || !run.ns.length) { location.replace("#/clinidle/run"); return; }
+    if (run.i >= run.ns.length) return wlRunEnd(run);
+    var n = run.ns[run.i], c = wlCase(n), sb = subjectById(run.sub);
+    if (!c) { run.i++; wlRunSave(run); return wlRunPlay(); }
+    setView('<div class="wrap narrow wl-host"><p class="crumbs"><a href="#/">Home</a> / <a href="#/clinidle/run">Long shift</a> · ' +
+      esc(sb ? sb.name : run.sub) + ' · patient ' + (run.i + 1) + " of " + run.ns.length + ' · not counted towards the streak</p>' +
+      '<div id="wl-box"></div></div>', "Long shift");
+    window.SinaWardle.play(document.getElementById("wl-box"), c, {
+      title: "Patient " + (run.i + 1) + " of " + run.ns.length, kicker: sb ? sb.name : "Long shift",
+      lists: S.wardle.lists, attr: S.wardle.attr, slips: S.wardle.slips,
+      load: function () { var r = wlRunState(); return (r && r.eng) || null; },
+      save: function (e) { var r = wlRunState(); if (!r) return; r.eng = e; wlRunSave(r); },
+      beyond: function (list, name) { var W = S.wardle, y = String(PROG || "").split("-")[0]; return (list === "dx" || list === "gdx") && (W.added || []).indexOf(name) > -1 && !((W.inCourse || {})[y] || {})[name]; },
+      inLecture: function (list, name) { var y = String(PROG || "").split("-")[0], id = ((S.wardle.inCourse || {})[y] || {})[name]; return id && S.lectures[id] ? { title: lectureTitle(id) || S.lectures[id].title, href: "#/lecture/" + id } : null; },
+      done: function (res) {
+        var r = wlRunState(); if (!r) return;
+        r.done.push({ n: n, score: res.score, total: c.stages.length, sq: res.squares, title: c.title || c.dx || ("Patient " + n) });
+        r.i++; r.eng = null; wlRunSave(r);
+      },
+      end: function (x) {
+        if (!x) return;
+        var r = wlRunState(), last = r && r.i >= r.ns.length;
+        x.innerHTML = '<button class="wl-btn" id="wl-next" type="button">' + (last ? "See the handover" : "Next patient") + "</button>";
+        x.querySelector("#wl-next").onclick = function () { if (last) wlRunEnd(wlRunState()); else wlRunPlay(); };
+      },
+    });
+  }
+  function wlRunEnd(run) {
+    var sb = subjectById(run.sub), got = 0, tot = 0, lecs = {};
+    run.done.forEach(function (d) {
+      got += d.score; tot += d.total;
+      var c = wlCase(d.n);
+      (c && c.stages || []).forEach(function (st) { (st.src || []).forEach(function (s2) { if (S.lectures[s2[0]]) lecs[s2[0]] = 1; }); });
+    });
+    var ids = Object.keys(lecs);
+    var h = '<div class="wrap narrow"><p class="crumbs"><a href="#/">Home</a> / <a href="#/clinidle/run">Long shift</a> / Handover</p>' +
+      "<h1>Handover</h1>" +
+      '<p class="wl-tot"><strong>' + fmtPts(got) + " of " + tot + '</strong> across ' + run.done.length + " patient" + (run.done.length === 1 ? "" : "s") + " in " + esc(sb ? sb.name : run.sub) + ".</p>" +
+      '<ul class="wl-run-list">' + run.done.map(function (d, i) {
+        return "<li><span>" + (i + 1) + ". " + esc(d.title) + '</span><span class="wl-sq">' + wlSquares(d) + "</span><span>" + fmtPts(d.score) + " / " + d.total + "</span></li>";
+      }).join("") + "</ul>";
+    if (ids.length) h += '<h2 class="wl-h2">The lectures these patients came from</h2><ul class="lec-list">' + ids.map(function (id) {
+      return '<li><a href="#/lecture/' + id + '"><span>' + esc(lectureTitle(id) || S.lectures[id].title) + "</span></a></li>";
+    }).join("") + "</ul>";
+    h += '<div class="row" style="margin-top:1.4rem"><a class="btn primary" href="#/clinidle/run">Another shift</a><a class="btn" href="#/clinidle">Today\'s patient</a></div></div>';
+    setView(h, "Handover");
+    wlRunClear();
+  }
+
   function wlDay() {   /* today's case number, counted from the track's start date in local time */
     var s = wlTrack().start.split("-"), d = new Date();
     return Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(+s[0], s[1] - 1, +s[2])) / 864e5) + 1;
@@ -4638,12 +4759,12 @@
     var n = arg ? parseInt(arg, 10) : today;
     if (!(n >= 1 && n <= today)) { location.replace("#/clinidle"); return; }
     if (!wlCase(n)) {
-      setView('<div class="wrap narrow"><p class="crumbs"><a href="#/">Home</a> / Clinidle</p><h1>Clinidle</h1><p>The next patient is on the way. Meanwhile, replay a past patient.</p><p><a class="btn" href="#/clinidle/archive">Past patients</a></p></div>', "Clinidle");
+      setView('<div class="wrap narrow"><p class="crumbs"><a href="#/">Home</a> / Clinidle</p><h1>Clinidle</h1><p>The next patient is on the way. Meanwhile, take a long shift on one subject, or replay a past patient.</p><p><a class="btn primary" href="#/clinidle/run">Long shift</a></p><p><a class="btn" href="#/clinidle/archive">Past patients</a></p></div>', "Clinidle");
       return;
     }
     var c = wlCase(n), all = wlAll(), st = all[n] || { live: n === today, t0: Date.now() }, streak = wlStreak();
     function save() { var a = wlAll(); a[n] = st; store.set(wlTrack().key, a); }
-    setView('<div class="wrap narrow wl-host"><p class="crumbs"><a href="#/">Home</a> / Clinidle · ' + (n === today ? "today's patient" : "past patient, not counted") + (streak ? " · " + streak + "-day streak" : "") + ' · <a href="#/clinidle/archive">Past patients</a>' + (shiftFor() ? ' · <a href="#/clinidle/shift">On-call shift</a>' : "") + '</p><div id="wl-box"></div>' + shiftCardHTML() + '</div>', "Clinidle");
+    setView('<div class="wrap narrow wl-host"><p class="crumbs"><a href="#/">Home</a> / Clinidle · ' + (n === today ? "today's patient" : "past patient, not counted") + (streak ? " · " + streak + "-day streak" : "") + ' · <a href="#/clinidle/archive">Past patients</a> · <a href="#/clinidle/run">Long shift</a>' + (shiftFor() ? ' · <a href="#/clinidle/shift">On-call shift</a>' : "") + '</p><div id="wl-box"></div>' + shiftCardHTML() + '</div>', "Clinidle");
     function post(nick, then) {
       nick = nick.replace(/[^\p{L}\p{N} ._-]/gu, "").trim().slice(0, 20); if (!nick || !S.api) return;
       store.set("sina:nick", nick);
@@ -5379,6 +5500,7 @@
     if (parts[0] === "ignored") return ignoredView();
     if (parts[0] === "leaderboard") return leaderboardView(parts[1]);
     if (parts[0] === "clinidle" && parts[1] === "shift") return shiftView(parts[2]);
+    if (parts[0] === "clinidle" && parts[1] === "run") return parts[2] === "go" ? wlRunPlay() : wlRunPick();
     if (parts[0] === "clinidle" || parts[0] === "curdle" || parts[0] === "cura" || parts[0] === "wardle" || parts[0] === "rounds") return wardleView(parts[1]);
     if (parts[0] === "resume") return resumeView();
     if (parts[0] === "install") return installView();

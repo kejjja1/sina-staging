@@ -228,8 +228,8 @@ svg.orbit { width: 100%; height: auto; display: block; touch-action: manipulatio
 .chips button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .fcard { background: var(--surface); border: 1px solid var(--line-strong); border-radius: 16px; padding: 1.2rem 1.3rem; min-height: 15rem; }
 .fcard .kind { font-size: 0.85rem; color: var(--muted); font-weight: 600; margin-bottom: 0.6rem; }
-.fcard .front { font-family: var(--serif); font-size: 1.3rem; line-height: 1.35; text-align: center; }
-.fcard .back { margin-top: 1rem; padding-top: 1rem; border-top: 1px dashed var(--line-strong); text-align: center; }
+.fcard .front { font-family: Arial, "Helvetica Neue", sans-serif; font-size: 1.25rem; line-height: 1.45; text-align: center; }
+.fcard .back { font-family: Arial, "Helvetica Neue", sans-serif; margin-top: 1rem; padding-top: 1rem; border-top: 1px dashed var(--line-strong); text-align: center; }
 .fcard .back p { margin: 0; }
 .fcard .diagram-box { border: 0; padding: 0; background: transparent; margin-top: 0.6rem; }
 .progress-line { color: var(--muted); font-size: 0.92rem; }
@@ -2364,9 +2364,6 @@ body:has(.qdock) .to-top { bottom: calc(1.2rem + 4.3rem); }
 .fc-rate .r2 { border-color: #9a6a00; color: #9a6a00; }
 [data-theme="dark"] .fc-rate .r2 { border-color: #e3b341; color: #e3b341; }
 [data-theme="dark"] .fc-rate .r4 { border-color: #7fb2ff; color: #7fb2ff; }
-.fcard.anki .front { font-family: Arial, "Helvetica Neue", sans-serif; font-size: 1.25rem; line-height: 1.45; text-align: center; }
-.fcard.anki .fc-back .front.small { font-size: 1rem; }
-.fcard.anki .back { font-family: Arial, "Helvetica Neue", sans-serif; text-align: center; }
 .fcard .cl { font-weight: 700; color: #1d4ed8; }
 [data-theme="dark"] .fcard .cl { color: #4297f9; }
 .ak-x { border-top: 1px solid var(--line-strong); margin-top: .9rem; padding-top: .7rem; font-size: 1rem; line-height: 1.5; text-align: center; }
@@ -2382,7 +2379,7 @@ body.fc-full .fc-panel { position: fixed; inset: 0; z-index: 300; background: va
 body.fc-full .fc-panel .fc-stage { flex: 1; display: flex; flex-direction: column; justify-content: center; width: 100%; max-width: 46rem; margin: 0 auto; }
 body.fc-full .fc-panel .fc-actions { position: sticky; bottom: 0; background: var(--bg); padding: .7rem 0 .2rem; }
 body.fc-full .fc-panel .fc-swipe, body.fc-full .fc-panel > .row { display: none; }
-@media (min-width: 760px) { body.fc-full .fcard.anki .front { font-size: 1.45rem; } }
+@media (min-width: 760px) { body.fc-full .fcard .front { font-size: 1.45rem; } }
 /* phone turned sideways: card on the left, the four buttons in a column on the right */
 @media (orientation: landscape) and (max-height: 520px) {
   body.fc-full .fc-panel { display: grid; grid-template-columns: minmax(0, 1fr) 9.5rem; grid-template-rows: auto 1fr; column-gap: 14px; }

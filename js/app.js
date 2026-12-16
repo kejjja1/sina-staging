@@ -378,7 +378,7 @@
        to reach their progress at all. */
     gi = i++; g = "";
     var dueN = allDue(), mkN = mistakeList().length;
-    g += mrow("#/review", "Flashcards due", dueN ? String(dueN) : "", i++);
+    g += mrow("#/cards", "Flashcards", dueN ? String(dueN) : "", i++);   /* the badge still counts what is due; the queue itself is one tap further in */
     g += mrow("#/mistakes", "Redo my mistakes", mkN ? String(mkN) : "", i++);
     g += mrow("#/weak", "Weak spots", "", i++);
     g += mrow("#/progress", "My progress", "", i++);
@@ -747,7 +747,28 @@
   function akDue(day) { var a = store.get("sina:aksrs", {}), n = 0; if (day == null) day = dayNo(); Object.keys(a).forEach(function (f) { var m = a[f]; for (var k in m) if (m[k][0] <= day) n++; }); return n; }
   /* a saved card that no longer exists (card set replaced) is not counted as due; lectures not loaded yet are trusted */
   function fcLive(k) { var i = k.indexOf("|"), L = S.lectures[k.slice(0, i)], id = k.slice(i + 1); return !L || L._stub || !L.cards || L.cards.some(function (c) { return c && c.id === id; }) || (/^my-/.test(id) && myCards(L.id).some(function (c) { return c.id === id; })); }
-  function fcDue(day) { var a = store.get("sina:fcsrs", {}), n = 0; if (day == null) day = dayNo(); for (var k in a) if (a[k][0] <= day && inProgram(k.split("|")[0]) && fcLive(k)) n++; return n; }
+  /* Anki-style suspend. One map of "lectureId|cardId" keys; a lecture switch just sets or clears every key
+     for that lecture, so a student who turns one card off costs one entry rather than a list per lecture. */
+  function fcOffMap() { return store.get("sina:fcoff", {}); }
+  function fcOff(k) { return !!fcOffMap()[k]; }
+  function fcCardsOf(lid) { var L = S.lectures[lid]; return (L && L.cards ? L.cards : []).concat(myCards(lid)); }
+  function fcSetCard(lid, cid, off) {
+    var m = fcOffMap(), k = lid + "|" + cid;
+    if (off) m[k] = 1; else delete m[k];
+    store.set("sina:fcoff", m);
+  }
+  function fcSetLecture(lid, off) {
+    var m = fcOffMap();
+    fcCardsOf(lid).forEach(function (c) { var k = lid + "|" + c.id; if (off) m[k] = 1; else delete m[k]; });
+    store.set("sina:fcoff", m);
+  }
+  function fcLecOff(lid) {   /* a lecture counts as off only when every one of its cards is */
+    var cs = fcCardsOf(lid); if (!cs.length) return false;
+    var m = fcOffMap();
+    return cs.every(function (c) { return m[lid + "|" + c.id]; });
+  }
+  function fcOffCount(lid) { var m = fcOffMap(); return fcCardsOf(lid).filter(function (c) { return m[lid + "|" + c.id]; }).length; }
+  function fcDue(day) { var a = store.get("sina:fcsrs", {}), n = 0; if (day == null) day = dayNo(); for (var k in a) if (a[k][0] <= day && inProgram(k.split("|")[0]) && fcLive(k) && !fcOff(k)) n++; return n; }
   function allDue(day) { return dueList(day).length + akDue(day) + fcDue(day); }
   var remT; function remindSoon() { clearTimeout(remT); remT = setTimeout(remindSync, 4000); }
   /* keyboard for the card on screen: space or Enter flips, 1-4 rates */
@@ -2466,6 +2487,7 @@
       });
     });
     Object.keys(byNote).forEach(function (k) { var a = byNote[k]; cards.push(a[Math.floor(Math.random() * a.length)]); });
+    cards = cards.filter(function (c) { return !fcOff(c._key); });   /* a suspended card stays out of the warm-up too */
     var links = wuLinks(cards, cand), sr = store.get("sina:fcsrs", {}), d = dayNo();
     /* cards that lead to questions first; among them, due and new cards first; lectures taken in turn */
     var pri = function (c) { var e = sr[c._key]; return (links[c._key].length ? 0 : 2) + (!e || e[0] <= d ? 0 : 1); };
@@ -3001,7 +3023,7 @@
       if (filter === "mine" && !mine) filter = "all";
     }
     setKinds();
-    function pool() { return lec.cards.concat(myCards(lec.id)).filter(function (c) { return filter === "all" || (filter === "mine" ? c.mine : c.type === filter && !c.mine); }); }
+    function pool() { var m = fcOffMap(); return lec.cards.concat(myCards(lec.id)).filter(function (c) { return !m[LK + c.id] && (filter === "all" || (filter === "mine" ? c.mine : c.type === filter && !c.mine)); }); }
     function build() {
       var sr = store.get("sina:fcsrs", {}), d = dayNo(), L = pool();
       queue = cram ? shuffle(L.slice()) : shuffle(L.filter(function (c) { var e = sr[LK + c.id]; return e && e[0] <= d; })).concat(L.filter(function (c) { return !sr[LK + c.id]; }));
@@ -3585,11 +3607,121 @@
   }
   function fcDueHTML() {
     var a = akDue(), sr = store.get("sina:fcsrs", {}), d = dayNo(), by = {};
-    for (var k in sr) if (sr[k][0] <= d && fcLive(k)) { var lid = k.split("|")[0]; if (inProgram(lid)) by[lid] = (by[lid] || 0) + 1; }
+    for (var k in sr) if (sr[k][0] <= d && fcLive(k) && !fcOff(k)) { var lid = k.split("|")[0]; if (inProgram(lid)) by[lid] = (by[lid] || 0) + 1; }
     var ls = Object.keys(by);
     if (!a && !ls.length) return "";
     return '<h2 class="rev-h">Flashcards due</h2><ul class="lec-list fc-due-list">' + (a ? '<li><a href="#/anking/review"><span>AnKing Step 1</span><span class="qn">' + a + "</span></a></li>" : "") +
       ls.map(function (lid) { return '<li><a href="#/lecture/' + lid + '/cards"><span>' + esc(lectureTitle(lid) || (S.lectures[lid] && S.lectures[lid].title) || lid) + '</span><span class="qn">' + by[lid] + "</span></a></li>"; }).join("") + "</ul>";
+  }
+  /* Flashcards: every deck on the site, the way Anki's browser works. Search over subject and lecture names,
+     year and semester filters, and a switch per lecture. Studying still happens on the lecture's own page. */
+  var FCB = { q: "", prog: "", sem: "" };
+  function fcAllSubjects() { return (S.subjects || []).filter(function (x) { return x.groups; }); }
+  function cardsView(lid) {
+    if (lid) return cardsLectureView(lid);
+    if (!FCB.prog) FCB.prog = PROG;
+    var progs = [];
+    fcAllSubjects().forEach(function (x) { var p = x.program || S.DEFAULT_PROGRAM; if (progs.indexOf(p) < 0) progs.push(p); });
+    progs.sort();
+    var mine = fcAllSubjects().filter(function (x) { return (x.program || S.DEFAULT_PROGRAM) === FCB.prog; });
+    /* the other year's packs are not fetched at boot, so its lectures are title-only stubs with no cards.
+       Ask for them once, then draw again; until they arrive the page says so rather than showing an empty year. */
+    var waitIds = mine.map(function (x) { return x.id; }).filter(function (id) { return !(S.loadedSubjects || {})[id]; });
+    if (waitIds.length && S.loadSubjects && !FCB.waiting) {
+      FCB.waiting = FCB.prog;
+      S.loadSubjects(waitIds).then(function () { FCB.waiting = ""; if ((location.hash || "").indexOf("#/cards") === 0) cardsView(); })
+        .catch(function () { FCB.waiting = ""; });
+    }
+    var loading = waitIds.length && FCB.waiting === FCB.prog;
+    var sems = []; mine.forEach(function (x) { if (sems.indexOf(x.semester) < 0) sems.push(x.semester); }); sems.sort();
+    if (FCB.sem && sems.indexOf(FCB.sem) < 0) FCB.sem = "";
+    var q = FCB.q.trim().toLowerCase();
+    var secs = "", nLec = 0, nCard = 0, nSend = 0, shown = [];
+    mine.forEach(function (sub) {
+      if (FCB.sem && sub.semester !== FCB.sem) return;
+      var subHit = sub.name && sub.name.toLowerCase().indexOf(q) > -1;
+      var rows = "";
+      sub.groups.forEach(function (g) {
+        (g.items || []).forEach(function (it) {
+          var L = S.lectures[it.id]; if (!L) return;
+          var title = lectureTitle(it.id) || L.title || it.id;
+          if (q && !subHit && title.toLowerCase().indexOf(q) < 0) return;
+          var n = fcCardsOf(it.id).length; if (!n) return;
+          var off = fcOffCount(it.id), allOff = off >= n;
+          nLec++; nCard += n - off;
+          var m0 = fcOffMap(), send = fcCardsOf(it.id).filter(function (c) {
+            /* picture cards are drawn by the site itself, so they cannot travel inside an .apkg */
+            return !m0[it.id + "|" + c.id] && (c.type === "text" || c.type === "cloze");
+          });
+          if (send.length) { shown.push({ name: lectureTitle(it.id) || L.title || it.id, key: it.id, cards: send }); nSend += send.length; }
+          rows += '<li class="fcb-row' + (allOff ? " off" : "") + '"><a href="#/cards/' + it.id + '"><span class="fcb-t">' + esc(title) + '</span>' +
+            '<span class="fcb-n">' + (off ? (n - off) + " of " + n : n) + " card" + (n === 1 ? "" : "s") + "</span></a>" +
+            '<button type="button" class="pp-tg fcb-sw' + (allOff ? "" : " on") + '" role="switch" aria-checked="' + (!allOff) + '" data-lec="' + it.id + '" aria-label="Use these cards"></button></li>';
+        });
+      });
+      if (rows) secs += '<section class="fcb-sub"><h2>' + esc(sub.name || sub.id) + ' <span class="prog-tag">' + esc(sub.semester || "") + "</span></h2><ul class=\"fcb-list\">" + rows + "</ul></section>";
+    });
+    var chips = function (name, cur, opts) {
+      return '<div class="chips" role="group" aria-label="' + name + '">' + opts.map(function (o) {
+        return '<button data-fc' + name + '="' + o[0] + '" aria-pressed="' + (o[0] === cur) + '">' + esc(o[1]) + "</button>";
+      }).join("") + "</div>";
+    };
+    var html = '<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / Flashcards</p><h1>Flashcards</h1>' +
+      '<p class="meta">Every deck on the site. Open a lecture to study it, or switch one off to keep it out of your reviews.</p>' +
+      '<div class="fcb-tools"><label class="fcb-find"><span class="sr-only">Search lectures and subjects</span>' +
+      '<input id="fcb-q" type="search" placeholder="Search a lecture or subject" autocomplete="off" value="' + esc(FCB.q) + '"></label>' +
+      chips("prog", FCB.prog, progs.map(function (p2) { return [p2, progName(p2)]; })) +
+      (sems.length > 1 ? '<span class="fcb-sep" aria-hidden="true"></span>' + chips("sem", FCB.sem, [["", "All"]].concat(sems.map(function (x) { return [x, x]; }))) : "") + "</div>" +
+      '<p class="meta fcb-count">' + (nLec ? nLec + " lecture" + (nLec === 1 ? "" : "s") + " · " + nCard + " card" + (nCard === 1 ? "" : "s") + " in use" : "") + "</p>" +
+      (nSend ? '<div class="row fcb-dl"><button type="button" class="btn" id="fcb-anki">Download ' + nSend + " card" + (nSend === 1 ? "" : "s") + ' for Anki</button><span class="meta" id="fcb-st" aria-live="polite"></span></div>' : "") +
+      (secs || '<p class="empty-note">' + (loading ? "Loading this year's cards\u2026" : "No lecture matches that.") + "</p>") + "</div>";
+    setView(html, "Flashcards");
+    var qi = document.getElementById("fcb-q");
+    if (qi) {
+      qi.oninput = function () { FCB.q = qi.value; var at = qi.selectionStart; cardsView(); var n = document.getElementById("fcb-q"); if (n) { n.focus(); try { n.setSelectionRange(at, at); } catch (e) {} } };
+    }
+    var v = document.querySelector("main");
+    v.querySelectorAll("[data-fcprog]").forEach(function (btn) { btn.onclick = function () { FCB.prog = btn.getAttribute("data-fcprog"); FCB.sem = ""; cardsView(); }; });
+    v.querySelectorAll("[data-fcsem]").forEach(function (btn) { btn.onclick = function () { FCB.sem = btn.getAttribute("data-fcsem"); cardsView(); }; });
+    v.querySelectorAll(".fcb-sw").forEach(function (sw) {
+      sw.onclick = function () { var id = sw.getAttribute("data-lec"); fcSetLecture(id, !fcLecOff(id)); cardsView(); };
+    });
+    var dl = document.getElementById("fcb-anki"), st = document.getElementById("fcb-st");
+    if (dl) dl.onclick = function () {
+      dl.disabled = true; st.textContent = "Preparing the deck\u2026";
+      loadApkg().then(function () {
+        return window.SinaApkg.build("Sina::Flashcards", shown, function (t) { st.textContent = t; });
+      }).then(function (blob) {
+        var a = document.createElement("a"), url = URL.createObjectURL(blob);
+        a.href = url; a.download = "Sina - Flashcards.apkg"; document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(function () { URL.revokeObjectURL(url); }, 60000);
+        st.textContent = "Done. Open the file with Anki to import it."; dl.disabled = false; ev("anki-download", "browse");
+      }).catch(function () { st.textContent = "That did not work. Try a smaller set \u2014 one subject or one semester."; dl.disabled = false; });
+    };
+  }
+  /* one lecture's cards, listed, each with its own switch */
+  function cardsLectureView(lid) {
+    var L = S.lectures[lid];
+    if (!L || !L.cards) { setView('<div class="wrap"><p class="crumbs"><a href="#/cards">Flashcards</a></p><p class="empty-note">That lecture has no cards.</p></div>', "Flashcards"); return; }
+    var cs = fcCardsOf(lid), m = fcOffMap(), title = lectureTitle(lid) || L.title || lid;
+    var rows = cs.map(function (c, i) {
+      var off = !!m[lid + "|" + c.id];
+      var face = String(c.q || c.front || c.text || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+      return '<li class="fcc-row' + (off ? " off" : "") + '"><span class="fcc-i">' + (i + 1) + '</span><span class="fcc-q">' + esc(face || "(picture card)") + "</span>" +
+        '<button type="button" class="pp-tg fcc-sw' + (off ? "" : " on") + '" role="switch" aria-checked="' + (!off) + '" data-card="' + esc(c.id) + '" aria-label="Use this card"></button></li>';
+    }).join("");
+    var nOff = fcOffCount(lid), allOff = fcLecOff(lid);   /* the button follows the action it performs, not whether any card is off */
+    setView('<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / <a href="#/cards">Flashcards</a> / ' + esc(title) + "</p>" +
+      "<h1>" + esc(title) + "</h1><p class=\"meta\">" + (cs.length - nOff) + " of " + cs.length + " card" + (cs.length === 1 ? "" : "s") + " in use. Switching one off keeps it out of your reviews and the warm-up; nothing is deleted.</p>" +
+      '<div class="row" style="margin:.2rem 0 1rem"><a class="btn primary" href="#/lecture/' + lid + '/cards">Study these</a>' +
+      '<button type="button" class="btn" id="fcc-all">' + (allOff ? "Turn all on" : "Turn all off") + "</button></div>" +
+      '<ul class="fcc-list">' + rows + "</ul></div>", title + " flashcards");
+    var v = document.querySelector("main");
+    var all = document.getElementById("fcc-all");
+    if (all) all.onclick = function () { fcSetLecture(lid, !fcLecOff(lid)); cardsLectureView(lid); };
+    v.querySelectorAll(".fcc-sw").forEach(function (sw) {
+      sw.onclick = function () { var cid = sw.getAttribute("data-card"); fcSetCard(lid, cid, sw.getAttribute("aria-checked") === "true"); cardsLectureView(lid); };
+    });
   }
   function reviewView() {
     var list = dueList(), sr = store.get("sina:srs", {}), later = Object.keys(sr).length - list.length, fch = fcDueHTML();
@@ -5670,6 +5802,7 @@
     if (parts[0] === "account") return accountView();
     if (parts[0] === "mistakes") return mistakesView();
     if (parts[0] === "weak") return weakView(parts[1]);
+    if (parts[0] === "cards") return cardsView(parts[1]);
     if (parts[0] === "review") return reviewView();
     if (parts[0] === "reminders") return remindersView();
     if (parts[0] === "ignored") return ignoredView();

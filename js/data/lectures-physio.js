@@ -2199,6 +2199,107 @@ SINA.lectures["physio-intro-neuro"] = {
    "type": "text",
    "front": "Old versus new receptors.",
    "back": "Free nerve endings are ancient, unspecialised, in skin, mucosa and viscera, with a high threshold for pain and temperature. Specialised receptors are newer, in the dermis, joints, muscles and tendons, wrapped in modified Schwann cells, with a low threshold for touch, pressure, vibration and stretch."
+  },
+  {
+   "id": "s36vrm5w",
+   "type": "text",
+   "front": "4 lobes of the brain and the landmarks separating them?",
+   "back": "Frontal, parietal, temporal, occipital; central sulcus (frontal|parietal), lateral/Sylvian fissure (temporal below), parieto-occipital sulcus (parietal|occipital)",
+   "extra": "Gyri are the crests, sulci the grooves; their pattern varies but these <b>landmarks are constant</b>"
+  },
+  {
+   "id": "s36vrm5y",
+   "type": "text",
+   "front": "Pyramidal vs extrapyramidal tracts?",
+   "back": "Pyramidal: corticospinal + corticobulbar, through medullary pyramids, directly onto lower motor neurons (voluntary movement)<br>Extrapyramidal: rubrospinal, reticulospinal, vestibulospinal, tectospinal (automatic movement, tone, posture)",
+   "extra": "Pyramidal = <b>direct cortical</b> control; extrapyramidal = <b>brainstem</b> control",
+   "img": "files/cards/physio-intro-neuro/sina_p01_24.jpg"
+  },
+  {
+   "id": "s36vrm60",
+   "type": "text",
+   "front": "Effects of the extrapyramidal tracts?",
+   "back": "Rubrospinal: activates flexors, inhibits extensors<br>Pontine reticulospinal: activates flexors and extensors<br>Medullary reticulospinal: inhibits both<br>Lateral vestibulospinal (Deiters): activates extensors, inhibits flexors (ipsilateral)<br>Tectospinal: neck muscles (superior colliculus)",
+   "extra": "Vestibulospinal is the <b>anti-gravity</b> tract (extensors)"
+  },
+  {
+   "id": "s36vrm62",
+   "type": "text",
+   "front": "CSF circulation?",
+   "back": "Choroid plexus → lateral ventricles → foramen of Monro → 3rd ventricle → cerebral aqueduct → 4th ventricle → foramina (Magendie) → subarachnoid space → arachnoid granulations → superior sagittal sinus",
+   "extra": "A block anywhere along the path causes <b>hydrocephalus</b>"
+  },
+  {
+   "id": "s36vrm64",
+   "type": "text",
+   "front": "4 functions of CSF?",
+   "back": "Protection (cushion), buoyancy (brain 1400 g → ~50 g), excretion of waste, endocrine transport within the brain",
+   "extra": "Buoyancy <b>reduces pressure</b> at the base of the brain"
+  },
+  {
+   "id": "s36vrm66",
+   "type": "text",
+   "front": "Meninges and cisterns?",
+   "back": "Dura (outer), arachnoid (middle, trabeculae), pia (inner, follows every fold); cisterns = enlarged subarachnoid spaces where pia and arachnoid separate",
+   "extra": "Cisterns hold <b>pools of CSF</b>"
+  },
+  {
+   "id": "s36vrm68",
+   "type": "text",
+   "front": "Hydrocephalus?",
+   "back": "Abnormal CSF accumulation in the ventricles → ↑ intracranial pressure; in children enlarges the head; convulsions, tunnel vision, mental disability",
+   "extra": "Production exceeds <b>drainage</b>"
+  },
+  {
+   "id": "s36vrm6a",
+   "type": "text",
+   "front": "Neurotransmitters of the autonomic nervous system?",
+   "back": "ACh at all autonomic ganglia (nicotinic) and all parasympathetic terminals (muscarinic); NE at most sympathetic terminals; adrenaline is a hormone from the adrenal medulla",
+   "extra": "Both sympathetic and parasympathetic <b>preganglionic</b> neurons release ACh onto nicotinic receptors"
+  },
+  {
+   "id": "s36vrm6c",
+   "type": "text",
+   "front": "3 exceptions in the sympathetic nervous system?",
+   "back": "Sweat glands: sympathetic cholinergic (ACh)<br>Renal vessels: dopamine<br>Adrenal medulla: preganglionic fibres synapse directly, ACh → nicotinic → release adrenaline:NE ≈ 4:1",
+   "extra": "So sympathetic postganglionics do <b>not universally</b> release NE"
+  },
+  {
+   "id": "s36vrm6e",
+   "type": "text",
+   "front": "Muscarinic vs nicotinic receptors — where?",
+   "back": "Muscarinic: smooth muscle, heart, glands (parasympathetic targets)<br>Nicotinic: skeletal muscle (NMJ), autonomic ganglia, adrenal medulla",
+   "extra": "Named after the drugs that <b>mimic ACh</b> at each site",
+   "img": "files/cards/physio-intro-neuro/sina_p01_40.jpg"
+  },
+  {
+   "id": "s36vrm6g",
+   "type": "text",
+   "front": "Dermatome vs myotome?",
+   "back": "Dermatome: skin area whose fibres enter one spinal level<br>Myotome: muscles supplied by one spinal level",
+   "extra": "Testing both <b>localises</b> a spinal or root lesion"
+  },
+  {
+   "id": "s36vrm6i",
+   "type": "text",
+   "front": "4 skin mechanoreceptors?",
+   "back": "Merkel (slow, epidermis, fingertips, 25%), Meissner (rapid, 40%), Ruffini (slow, deep, stretch), Pacinian (rapid, deep dermis, vibration, 10–15%)",
+   "extra": "Slow = sustained pressure/shape; rapid = change/vibration",
+   "img": "files/cards/physio-intro-neuro/sina_p01_50.jpg"
+  },
+  {
+   "id": "s36vrm6k",
+   "type": "text",
+   "front": "Spinothalamic vs posterior (dorsal) column?",
+   "back": "Spinothalamic (anterolateral): pain, temperature, itch, crude touch, deep pressure<br>Dorsal columns (gracile, cuneate): fine/discriminative touch, vibration, light pressure, conscious proprioception",
+   "extra": "Two systems = a lesion can lose <b>one sensation but spare the other</b>"
+  },
+  {
+   "id": "s36vrm6m",
+   "type": "text",
+   "front": "Paralysis terms after cord/brain lesions?",
+   "back": "Monoplegia (one limb), diplegia (symmetric pair), paraplegia (both legs), hemiplegia (one side), tetraplegia (all four)",
+   "extra": "Sensory loss in dermatomes <b>below</b> the lesion"
   }
  ],
  "deeper": [
@@ -4711,6 +4812,140 @@ SINA.lectures["physio-neurons"] = {
    "type": "text",
    "front": "Compare the absolute and relative refractory periods.",
    "back": "Absolute: during the rising phase and repolarization, Na+ channels are maximally open or inactive, so no other action potential can occur. Relative: during the afterhyperpolarization, few Na+ channels are available and K+ is still leaving, so only a very large stimulus fires one."
+  },
+  {
+   "id": "s36vrm6o",
+   "type": "text",
+   "front": "Parts of a neuron and their roles?",
+   "back": "Soma (Nissl bodies, neurofibrils, no centrosome → can't divide), dendrites (input, local potentials), axon (one per neuron, from axon hillock, carries APs away), terminals (convert electrical to chemical signal)",
+   "extra": "Dendrites + soma = <b>input zone</b>; axon hillock = trigger zone"
+  },
+  {
+   "id": "s36vrm6q",
+   "type": "text",
+   "front": "Where are Nissl bodies found and not found?",
+   "back": "Soma and dendrites; absent in axon and axon hillock",
+   "extra": "They are rough ER — the axon <b>can't make its own protein</b> and depends on the soma"
+  },
+  {
+   "id": "s36vrm6s",
+   "type": "text",
+   "front": "Motor vs sensory neurons; Golgi type I vs II?",
+   "back": "Motor (efferent): CNS → effector, long axon, short dendrites<br>Sensory (afferent): periphery → CNS<br>Golgi I: long axons; Golgi II: short axons (cortex, cord)",
+   "extra": "Classification by <b>function</b> or by <b>axon length</b>"
+  },
+  {
+   "id": "s36vrm6u",
+   "type": "text",
+   "front": "Properties of ion channels?",
+   "back": "Transmembrane proteins; flux always passive (down electrochemical gradient); up to 10⁶ ions/s; selective (charge and size filters); usually gated",
+   "extra": "Channels don't need a conformational change per ion — once open, ions <b>flow freely</b>"
+  },
+  {
+   "id": "s36vrm6w",
+   "type": "text",
+   "front": "5 types of channel gating?",
+   "back": "Ligand-gated, phosphorylation-gated, voltage-gated, mechanically gated, non-gated (leak)",
+   "extra": "Different gates let the cell respond to <b>chemicals, voltage, stretch</b>",
+   "img": "files/cards/physio-neurons/sina_p02_34.jpg"
+  },
+  {
+   "id": "s36vrm6y",
+   "type": "text",
+   "front": "How can a channel tell Na⁺ from K⁺?",
+   "back": "Its selectivity filter discriminates by the ions' physical characteristics (size/hydration)",
+   "extra": "Both are +1, so <b>charge alone can't</b> separate them"
+  },
+  {
+   "id": "s36vrm70",
+   "type": "text",
+   "front": "What drives ion movement through an open channel?",
+   "back": "The electrochemical gradient (concentration + electrical force)",
+   "extra": "Ions don't follow concentration alone; channels need <b>no ATP</b>"
+  },
+  {
+   "id": "s36vrm72",
+   "type": "text",
+   "front": "What happens when a K⁺ channel opens at the K⁺ equilibrium potential?",
+   "back": "No net K⁺ movement",
+   "extra": "Chemical and electrical forces are <b>exactly balanced</b> at the equilibrium potential"
+  },
+  {
+   "id": "s36vrm74c1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Resting potential ≈ {{c1::−70 mV}}; threshold ≈ {{c2::−50 to −55 mV}}",
+   "extra": "Rest is near E_K because the membrane is <b>mostly permeable to K⁺</b> at rest"
+  },
+  {
+   "id": "s36vrm74c2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Resting potential ≈ {{c1::−70 mV}}; threshold ≈ {{c2::−50 to −55 mV}}",
+   "extra": "Rest is near E_K because the membrane is <b>mostly permeable to K⁺</b> at rest"
+  },
+  {
+   "id": "s36vrm77",
+   "type": "text",
+   "front": "Ionic basis of the neuronal action potential?",
+   "back": "Depolarisation to threshold → voltage-gated Na⁺ channels open (positive feedback) → Na⁺ influx (upstroke) → Na⁺ channels inactivate + K⁺ channels open → repolarisation → K⁺ overshoot (after-hyperpolarisation)",
+   "extra": "Na⁺ entry opens <b>more Na⁺ channels</b> (positive feedback) → all-or-none spike"
+  },
+  {
+   "id": "s36vrm79",
+   "type": "text",
+   "front": "Why does Na⁺ channel inactivation matter?",
+   "back": "It ends the upstroke and causes the refractory period",
+   "extra": "Inactivated channels can't reopen → APs travel <b>one way</b> and can't fuse"
+  },
+  {
+   "id": "s36vrm7b",
+   "type": "text",
+   "front": "Which cells are excitable?",
+   "back": "Neurons and muscle cells (skeletal, cardiac, smooth), some endocrine cells",
+   "extra": "They have <b>voltage-gated channels</b> that make action potentials"
+  },
+  {
+   "id": "s36vrm9n",
+   "type": "text",
+   "front": "Which AP phase is positive feedback and which negative?",
+   "back": "Depolarisation (upstroke) = positive feedback (Na⁺ entry opens more Na⁺ channels)<br>Repolarisation and exit from refractory period = negative feedback",
+   "extra": "Positive feedback makes the spike <b>explosive and all-or-none</b>"
+  },
+  {
+   "id": "s36vrm9p",
+   "type": "text",
+   "front": "Effect of fewer voltage-gated Na⁺ channels on an AP?",
+   "back": "Smaller amplitude because less Na⁺ can enter",
+   "extra": "E_Na itself is unchanged — fewer channels means <b>less current</b>"
+  },
+  {
+   "id": "s36vrm9r",
+   "type": "text",
+   "front": "Absolute vs relative refractory period?",
+   "back": "Absolute: no AP possible (Na⁺ channels open or inactivated)<br>Relative: a stronger stimulus can fire an AP (some Na⁺ channels recovered, K⁺ still high)",
+   "extra": "Limits firing frequency and keeps conduction <b>one-way</b>"
+  },
+  {
+   "id": "s36vrm9t",
+   "type": "text",
+   "front": "Graded potential vs action potential?",
+   "back": "Graded: amplitude ∝ stimulus, decays with distance, summates, from ligand-gated channels<br>AP: all-or-none, fixed amplitude, propagates without decrement, from voltage-gated channels at threshold",
+   "extra": "Graded potentials decide <b>whether</b> an AP fires"
+  },
+  {
+   "id": "s36vrm9v",
+   "type": "text",
+   "front": "How does an end-plate potential trigger an AP away from the end plate?",
+   "back": "Electrotonic (passive) spread of the depolarisation brings neighbouring membrane with voltage-gated Na⁺ channels to threshold",
+   "extra": "The end plate itself has <b>ligand-gated</b>, not voltage-gated, channels"
+  },
+  {
+   "id": "s36vrm9x",
+   "type": "text",
+   "front": "Mechanism of hypocalcaemic tetany?",
+   "back": "Low extracellular Ca²⁺ shifts Na⁺ channel activation to more negative potentials → nerve and muscle fire spontaneously",
+   "extra": "Ca²⁺ normally <b>stabilises</b> the membrane"
   }
  ],
  "deeper": [
@@ -7078,6 +7313,94 @@ SINA.lectures["physio-myotatic"] = {
    "type": "text",
    "front": "Name the paralyses from cord lesions at different levels.",
    "back": "Monoplegia, diplegia, paraplegia, hemiplegia and tetraplegia, with sensory loss in the dermatomes below the lesion."
+  },
+  {
+   "id": "s36vrm87",
+   "type": "text",
+   "front": "Reflex vs automatic activity vs voluntary motricity?",
+   "back": "Reflex: innate, involuntary, stereotyped response to a specific stimulus<br>Automatic: innate rhythmic patterns under voluntary control (breathing, walking, chewing)<br>Voluntary: learned programs modulated by cortex",
+   "extra": "Reflexes are <b>graded</b>: stronger stimulus → bigger response",
+   "img": "files/cards/physio-myotatic/sina_p04_03.jpg"
+  },
+  {
+   "id": "s36vrm89",
+   "type": "text",
+   "front": "Myotatic (stretch) reflex — definition?",
+   "back": "Monosynaptic reflex: sudden passive stretch of a muscle → contraction of that (agonist) muscle with relaxation of the antagonist",
+   "extra": "Two synapses in the arc: Ia → motor neuron, and the neuromuscular junction",
+   "img": "files/cards/physio-myotatic/sina_p04_09.jpg"
+  },
+  {
+   "id": "s36vrm8b",
+   "type": "text",
+   "front": "Tonic vs phasic phase of the stretch reflex?",
+   "back": "Tonic: maintained stretch → postural tone (anti-gravity extensors, e.g. neck)<br>Phasic: sudden length change (tendon tap) → brief contraction via Ia",
+   "extra": "Tonic keeps you <b>upright</b>; phasic prevents <b>overstretch</b>"
+  },
+  {
+   "id": "s36vrm8d",
+   "type": "text",
+   "front": "Roles of the myotatic reflex?",
+   "back": "Maintain muscle tone, posture, adjust during exercise, prevent overstretch injury",
+   "extra": "Example: the waiter's tray — added weight stretches biceps → reflex keeps the tray level"
+  },
+  {
+   "id": "s36vrm8f",
+   "type": "text",
+   "front": "Hyporeflexia vs hyperreflexia?",
+   "back": "Hypo: lesion of the reflex arc itself (nerve, root, cord segment)<br>Hyper (± clonus): lesion of descending (corticospinal) pathways above the segment",
+   "extra": "Descending pathways normally <b>damp</b> spinal reflexes"
+  },
+  {
+   "id": "s36vrm8h",
+   "type": "text",
+   "front": "Main tendon reflexes, muscle and response?",
+   "back": "Patellar: quadriceps → leg extension (L2–L4)<br>Achilles: triceps surae → plantar flexion (S1)<br>Bicipital: biceps → elbow flexion<br>Tricipital: triceps → elbow extension",
+   "extra": "Graded 0 (absent) to 4+ (hyperactive/clonus)",
+   "img": "files/cards/physio-myotatic/sina_p04_21.jpg"
+  },
+  {
+   "id": "s36vrm8j",
+   "type": "text",
+   "front": "H-reflex?",
+   "back": "Electrical stimulation in the popliteal fossa: M wave (direct motor) then later H wave (Ia → motor neuron → soleus)",
+   "extra": "Measures the <b>monosynaptic loop</b> electrically"
+  },
+  {
+   "id": "s36vrm8l",
+   "type": "text",
+   "front": "Babinski sign?",
+   "back": "Stroking the lateral sole → big toe extends (± fanning); normal &lt; 1.5 years; after that = corticospinal tract lesion",
+   "extra": "Before 1.5 years the <b>corticospinal tract isn't fully myelinated</b>"
+  },
+  {
+   "id": "s36vrm8n",
+   "type": "text",
+   "front": "Muscle spindle vs Golgi tendon organ?",
+   "back": "Spindle: in parallel with muscle fibres, senses length and speed of stretch (Ia, II)<br>Golgi tendon organ: in tendons, senses tension (Ib)",
+   "extra": "Spindle → stretch reflex; GTO → inverse (autogenic inhibition) reflex"
+  },
+  {
+   "id": "s36vrm8p",
+   "type": "text",
+   "front": "Intrafusal fibres and spindle afferents?",
+   "back": "Nuclear bag (dynamic, static) and nuclear chain fibres; Ia (primary, 17 µm, 70–110 m/s): length + velocity; II (secondary, 8 µm, 30–70 m/s): static length",
+   "extra": "Ia endings wrap the <b>central region</b> and fire when it's stretched",
+   "img": "files/cards/physio-myotatic/sina_p04_42.jpg"
+  },
+  {
+   "id": "s36vrm8r",
+   "type": "text",
+   "front": "Reciprocal inhibition?",
+   "back": "Stretch reflex contraction of the agonist is paired with inhibition of the antagonist via an inhibitory interneuron",
+   "extra": "Lets the knee extend without the hamstrings <b>fighting</b> it"
+  },
+  {
+   "id": "s36vrm8t",
+   "type": "text",
+   "front": "Role of γ motor neurons and α–γ coactivation?",
+   "back": "γ neurons contract the ends of intrafusal fibres to keep the spindle taut and sensitive as the muscle shortens; brain sets tone through γ output",
+   "extra": "Without γ, a contracting muscle would leave the spindle <b>slack and silent</b>"
   }
  ],
  "deeper": [
@@ -9486,6 +9809,142 @@ SINA.lectures["physio-muscle-2"] = {
    "type": "text",
    "front": "Describe Duchenne muscular dystrophy.",
    "back": "X-linked recessive (Xp21), lacking dystrophin, so fibres lose integrity and are replaced by fat and fibrous tissue. A young boy falls, waddles, pushes up with his arms to stand, with proximal weakness and calf hypertrophy. CK is markedly raised; genetic testing and biopsy confirm. Walking is usually lost by 10, life expectancy is about 25, with cardiomyopathy and respiratory failure. Becker is milder, with partly functional dystrophin."
+  },
+  {
+   "id": "s36vrmap",
+   "type": "text",
+   "front": "Sequence of excitation–contraction coupling in skeletal muscle?",
+   "back": "AP along sarcolemma → down T-tubules → DHP receptor → ryanodine receptor opens → SR Ca²⁺ released → Ca²⁺ binds troponin C → tropomyosin moves → cross-bridges form",
+   "extra": "The <b>T-tubules</b> conduct the depolarisation into the fibre",
+   "img": "files/cards/physio-muscle-2/sina_p08_11.jpg"
+  },
+  {
+   "id": "s36vrmar",
+   "type": "text",
+   "front": "Cross-bridge cycle steps?",
+   "back": "1. Myosin (ADP+Pi) binds actin → 2. Pi release → power stroke → 3. ADP released (rigor state) → 4. ATP binds → myosin detaches → 5. ATP hydrolysis re-cocks head",
+   "extra": "<b>ATP binding</b> (not hydrolysis) detaches myosin; hydrolysis re-cocks",
+   "img": "files/cards/physio-muscle-2/sina_p08_21.jpg"
+  },
+  {
+   "id": "s36vrmat",
+   "type": "text",
+   "front": "What is needed for relaxation?",
+   "back": "Fall in cytosolic Ca²⁺ — actively pumped back into SR by SERCA (ATP) → tropomyosin re-covers sites",
+   "extra": "Relaxation is <b>active</b> (needs ATP)"
+  },
+  {
+   "id": "s36vrmavc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Resting cytosolic Ca²⁺ ≈ {{c1::0.1 µmol/L}}; SR concentration up to {{c2::10 000×}} higher; release raises cytosolic Ca²⁺ ≥ {{c3::10×}}",
+   "extra": "The huge gradient lets Ca²⁺ flood out <b>fast</b> when RyR opens"
+  },
+  {
+   "id": "s36vrmavc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Resting cytosolic Ca²⁺ ≈ {{c1::0.1 µmol/L}}; SR concentration up to {{c2::10 000×}} higher; release raises cytosolic Ca²⁺ ≥ {{c3::10×}}",
+   "extra": "The huge gradient lets Ca²⁺ flood out <b>fast</b> when RyR opens"
+  },
+  {
+   "id": "s36vrmavc3",
+   "type": "cloze",
+   "k": 3,
+   "front": "Resting cytosolic Ca²⁺ ≈ {{c1::0.1 µmol/L}}; SR concentration up to {{c2::10 000×}} higher; release raises cytosolic Ca²⁺ ≥ {{c3::10×}}",
+   "extra": "The huge gradient lets Ca²⁺ flood out <b>fast</b> when RyR opens"
+  },
+  {
+   "id": "s36vrmaz",
+   "type": "text",
+   "front": "Skeletal vs smooth vs cardiac contraction mechanism?",
+   "back": "Skeletal: fast, T-tubules, DHPR–RyR mechanical coupling, troponin<br>Smooth: slow, no T-tubules, Ca²⁺–calmodulin → myosin light-chain kinase; NO relaxes (cGMP)<br>Cardiac: intermediate, Ca²⁺-induced Ca²⁺ release",
+   "extra": "Smooth muscle regulates the <b>myosin</b>, skeletal regulates the <b>actin</b> filament"
+  },
+  {
+   "id": "s36vrmb1",
+   "type": "text",
+   "front": "Energy sources for contraction (fastest → largest capacity)?",
+   "back": "Stored ATP (~8 twitches) → creatine phosphate (keeps ADP/ATP low) → anaerobic glycolysis (lactate) → oxidative phosphorylation (glucose, fatty acids)",
+   "extra": "Speed and capacity are <b>inversely</b> related"
+  },
+  {
+   "id": "s36vrmb3",
+   "type": "text",
+   "front": "Twitch, summation and tetanus?",
+   "back": "One AP → twitch; repeated stimuli before relaxation → summation; high frequency → incomplete then complete (fused) tetanus",
+   "extra": "Complete tetanus: no relaxation between stimuli because <b>Ca²⁺ stays high</b>"
+  },
+  {
+   "id": "s36vrmb5",
+   "type": "text",
+   "front": "Motor unit and recruitment?",
+   "back": "Motor unit = one motor neuron + all fibres it innervates (all same fibre type); force grows by recruiting more units (small/slow first) and firing faster",
+   "extra": "Small units for <b>fine control</b> (eye), large for power (thigh)"
+  },
+  {
+   "id": "s36vrmb7",
+   "type": "text",
+   "front": "Slow oxidative (I) vs fast oxidative (IIA) vs fast glycolytic (IIX) fibres?",
+   "back": "I: slow myosin, many mitochondria, myoglobin (red), fatigue-resistant, posture<br>IIA: fast, oxidative, fatigue-resistant<br>IIX: fastest, glycolytic, white, fatigue quickly (sprint, jumping)",
+   "extra": "Red colour = <b>myoglobin</b> + capillaries for aerobic metabolism"
+  },
+  {
+   "id": "s36vrmb9",
+   "type": "text",
+   "front": "What determines a muscle fibre's type?",
+   "back": "Activity of its motor neuron (cross-innervation can convert type)",
+   "extra": "Fibre type <b>follows the nerve</b>",
+   "img": "files/cards/physio-muscle-2/sina_p08_60.jpg"
+  },
+  {
+   "id": "s36vrmbb",
+   "type": "text",
+   "front": "Strength vs endurance training adaptations?",
+   "back": "Strength (75–90% max force): hypertrophy (more myofibrils), minimal biochemical change<br>Endurance (15–20%): ↑ mitochondria, capillaries, myoglobin, glycogen, oxidative enzymes, GLUT4",
+   "extra": "Endurance improves <b>fat oxidation</b> and blood glucose control"
+  },
+  {
+   "id": "s36vrmbd",
+   "type": "text",
+   "front": "Disuse atrophy?",
+   "back": "Fibres shrink (loss of myofibrils) without loss of fibre number; more marked in type II; reversible in young people",
+   "extra": "'Use it or lose it'"
+  },
+  {
+   "id": "s36vrmbf",
+   "type": "text",
+   "front": "Fatigue vs rigor mortis?",
+   "back": "Fatigue: ~30% ATP loss, ADP/ATP too high for cross-bridges, lactate/H⁺, glycogen depletion, central and peripheral factors<br>Rigor: 100% ATP depletion → myosin can't detach from actin",
+   "extra": "Without ATP the cross-bridge is <b>locked</b>"
+  },
+  {
+   "id": "s36vrmbh",
+   "type": "text",
+   "front": "McArdle vs Tarui disease?",
+   "back": "McArdle: muscle glycogen phosphorylase deficiency → cramps, no lactate rise with exercise, 'second wind', myoglobinuria<br>Tarui: muscle PFK deficiency (glycolysis blocked)",
+   "extra": "Second wind = switch to <b>blood-borne glucose and fatty acids</b>"
+  },
+  {
+   "id": "s36vrmbj",
+   "type": "text",
+   "front": "Myasthenia gravis vs Lambert–Eaton?",
+   "back": "Myasthenia gravis: autoantibodies against postsynaptic nicotinic ACh receptors → fatigable weakness; treat with AChE inhibitors<br>Lambert–Eaton: antibodies against presynaptic voltage-gated Ca²⁺ channels",
+   "extra": "MG is a <b>receptor</b> defect; LEMS a <b>release</b> defect"
+  },
+  {
+   "id": "s36vrmbl",
+   "type": "text",
+   "front": "Amyotrophic lateral sclerosis?",
+   "back": "Degenerative motor neuron disease (upper + lower) → muscle atrophy; ~10% genetic",
+   "extra": "Muscle wastes because it <b>loses its nerve</b>"
+  },
+  {
+   "id": "s36vrmbn",
+   "type": "text",
+   "front": "Duchenne muscular dystrophy (clinical case)?",
+   "back": "X-linked dystrophin absence; boy ~3 years, frequent falls, difficulty rising (Gowers sign), calf pseudohypertrophy, high CK",
+   "extra": "Dystrophin anchors the cytoskeleton to the sarcolemma → fibres <b>tear</b>"
   }
  ],
  "deeper": [
@@ -11855,6 +12314,112 @@ SINA.lectures["physio-pain"] = {
    "type": "text",
    "front": "Discriminative versus affective pain pathways.",
    "back": "Discriminative: spinothalamic tract to the VPL thalamus, then S1 and S2. Affective-motivational: branches to the reticular formation, superior colliculus, PAG, hypothalamus and amygdala, and via midline thalamic nuclei to the anterior cingulate and insular cortex."
+  },
+  {
+   "id": "s36vrm8v",
+   "type": "text",
+   "front": "Pain vs nociception?",
+   "back": "Pain: unpleasant sensory and emotional experience with actual/potential tissue damage (IASP)<br>Nociception: unconscious neural activity from a noxious stimulus",
+   "extra": "You can have nociception without pain (anaesthesia) and pain without nociception"
+  },
+  {
+   "id": "s36vrm8x",
+   "type": "text",
+   "front": "Hyperalgesia vs allodynia?",
+   "back": "Hyperalgesia: exaggerated response to a painful stimulus<br>Allodynia: pain from a normally harmless stimulus (touching sunburn)",
+   "extra": "Both reflect <b>sensitisation</b>"
+  },
+  {
+   "id": "s36vrm8z",
+   "type": "text",
+   "front": "Fast vs slow pain?",
+   "back": "Fast: sharp, pricking, ~0.1 s, Aδ fibres (6–30 m/s), glutamate, well localised, mechanical/thermal<br>Slow: burning, aching, &gt; 1 s, C fibres (0.5–2 m/s), glutamate + substance P, poorly localised, mostly chemical",
+   "extra": "The 'double' pain after a pinprick = <b>Aδ then C</b>"
+  },
+  {
+   "id": "s36vrm91",
+   "type": "text",
+   "front": "Pain receptors and their adaptation?",
+   "back": "Free nerve endings (skin, periosteum, arteries, joints, falx/tentorium); adapt little or not at all (can sensitise)",
+   "extra": "Non-adaptation keeps you <b>aware of ongoing damage</b>",
+   "img": "files/cards/physio-pain/sina_p05_10.jpg"
+  },
+  {
+   "id": "s36vrm93",
+   "type": "text",
+   "front": "TRPV1 vs TRPV2?",
+   "back": "TRPV1 (vanilloid): C and Aδ fibres, activated at ~45 °C and by capsaicin<br>TRPV2: higher threshold (~52 °C), not capsaicin-sensitive",
+   "extra": "That's why chili feels <b>hot</b>"
+  },
+  {
+   "id": "s36vrm95",
+   "type": "text",
+   "front": "3 types of pain stimuli and key chemical mediators?",
+   "back": "Mechanical, thermal, chemical; bradykinin (most painful), serotonin, histamine, K⁺, acids, ACh, proteolytic enzymes; prostaglandins and substance P sensitise without exciting",
+   "extra": "NSAIDs work by blocking <b>prostaglandin</b> sensitisation"
+  },
+  {
+   "id": "s36vrm97",
+   "type": "text",
+   "front": "Why does ischaemia hurt?",
+   "back": "Lactic acid, bradykinin, proteolytic enzymes accumulate; faster with higher metabolism (exercising ischaemic muscle hurts in 15–20 s)",
+   "extra": "Anaerobic metabolism produces <b>acid</b>"
+  },
+  {
+   "id": "s36vrm99",
+   "type": "text",
+   "front": "3 components of pain physiology?",
+   "back": "Transduction, transmission, modulation (at every relay)",
+   "extra": "Modulation explains why the same stimulus hurts <b>differently</b> in different people"
+  },
+  {
+   "id": "s36vrm9b",
+   "type": "text",
+   "front": "Neospinothalamic vs paleospinothalamic tract?",
+   "back": "Neo: fast Aδ pain, lamina I, crosses immediately, to thalamus → cortex (well localised)<br>Paleo: slow C pain, laminae II–III (substantia gelatinosa), mostly ends in brainstem reticular formation, tectum, periaqueductal grey (poorly localised)",
+   "extra": "Paleo pain drives <b>arousal and suffering</b> rather than location"
+  },
+  {
+   "id": "s36vrm9d",
+   "type": "text",
+   "front": "The analgesia system?",
+   "back": "Periaqueductal grey → raphe magnus (serotonin) → dorsal horn inhibitory interneurons (enkephalin) → pre- and postsynaptic inhibition of Aδ/C input",
+   "extra": "Endogenous <b>opioids</b> block pain at the cord entry point"
+  },
+  {
+   "id": "s36vrm9f",
+   "type": "text",
+   "front": "Gate control (touch reduces pain)?",
+   "back": "Stimulating large Aβ touch fibres inhibits pain transmission in the same segment (lateral inhibition)",
+   "extra": "Why <b>rubbing</b> a bump helps; basis of TENS"
+  },
+  {
+   "id": "s36vrm9h",
+   "type": "text",
+   "front": "Referred pain — mechanism?",
+   "back": "Visceral and skin pain fibres converge on the same second-order dorsal horn neurons → brain attributes visceral pain to the skin",
+   "extra": "In many visceral diseases <b>referred pain is the only sign</b>"
+  },
+  {
+   "id": "s36vrm9j",
+   "type": "text",
+   "front": "Characteristics and causes of visceral pain?",
+   "back": "Dull, poorly localised, nauseating, with sweating and BP changes; carried by C fibres via sympathetic/parasympathetic nerves; causes: ischaemia, chemicals, spasm or distension of hollow viscus, stretch of capsules",
+   "extra": "Cutting the gut doesn't hurt, <b>stretching it does</b>"
+  },
+  {
+   "id": "s36vrm9l",
+   "type": "text",
+   "front": "Peripheral vs central sensitisation?",
+   "back": "Peripheral: 'inflammatory soup' (K⁺, bradykinin, PGE2, substance P, CGRP, cytokines) sensitises nociceptors<br>Central: activity-dependent increase in dorsal horn excitability",
+   "extra": "Substance P and CGRP from nerve endings also release <b>histamine</b> and dilate vessels (neurogenic inflammation)"
+  },
+  {
+   "id": "s36vrm9z",
+   "type": "text",
+   "front": "Lesion of the LEFT anterolateral column of the thoracic cord — deficit?",
+   "back": "Loss of pain and temperature on the RIGHT below the lesion; vibration and position sense preserved",
+   "extra": "Second-order pain neurons <b>cross in the cord</b> near entry; dorsal columns travel ipsilaterally"
   }
  ],
  "deeper": [
@@ -14028,6 +14593,69 @@ SINA.lectures["physio-stress"] = {
    "type": "text",
    "front": "What does the biology of resilience show?",
    "back": "Resilience is a dynamic, lifelong continuum involving stress response systems, neural circuits and immune responses interacting with genes and environment. It involves active protective processes, not just the reversal of harm."
+  },
+  {
+   "id": "s36vrmul",
+   "type": "text",
+   "front": "Stressor, stress, hardiness, resilience, eustress, distress?",
+   "back": "Stressor: challenge to homeostasis<br>Stress: the response<br>Hardiness: coping and staying healthy<br>Resilience: bouncing back<br>Eustress: performance-enhancing<br>Distress: persistent, unresolved",
+   "extra": "Selye: stress = the <b>non-specific response</b> to any demand"
+  },
+  {
+   "id": "s36vrmun",
+   "type": "text",
+   "front": "Physical vs psychological stressors?",
+   "back": "Physical (haemorrhage, infection): processed by brainstem/hypothalamus, need immediate response<br>Psychological (anticipated threats): engage limbic circuits (PFC, amygdala, hippocampus)",
+   "extra": "Psychological stressors can trigger the <b>same body response</b> without real danger"
+  },
+  {
+   "id": "s36vrmup",
+   "type": "text",
+   "front": "Two phases of the stress response?",
+   "back": "1. Fast: sympathetic nervous system + sympathetic-adrenomedullary (SAM) → alertness, fight-or-flight<br>2. Slow: HPA axis (CRH → ACTH → cortisol) → amplified, longer response",
+   "extra": "Nerves act in <b>seconds</b>, hormones in minutes to hours"
+  },
+  {
+   "id": "s36vrmur",
+   "type": "text",
+   "front": "Fight-or-flight responses?",
+   "back": "Mental alertness; adrenaline release; ↑ HR and contractility, ↑ CO and BP, blood to muscles, ↓ GI/renal flow; bronchodilation; ↑ glucose and fatty acids; ↓ GI motility; bladder detrusor relaxation; ↑ coagulation",
+   "extra": "All divert resources to <b>muscles, heart and brain</b>"
+  },
+  {
+   "id": "s36vrmut",
+   "type": "text",
+   "front": "HPA axis regulation?",
+   "back": "Hypothalamic CRH → pituitary ACTH → adrenal cortisol; cortisol is the main inhibitor of CRH and ACTH; hippocampus → PVN circuit ends the stress response",
+   "extra": "Chronic stress damages the hippocampus → <b>weaker shut-off</b> → more cortisol"
+  },
+  {
+   "id": "s36vrmuv",
+   "type": "text",
+   "front": "Cortisol effects in stress?",
+   "back": "Anti-insulin (↑ glucose), protein and fat mobilisation, regulates renal water excretion, anti-inflammatory (later sensitises immunity)",
+   "extra": "Provides <b>fuel</b> and limits inflammation during a challenge"
+  },
+  {
+   "id": "s36vrmux",
+   "type": "text",
+   "front": "Stress and immunity?",
+   "back": "Endorphins immunosuppressive; GH and prolactin (immune-enhancing) fall with chronic stress; social stress ↑ pro-inflammatory cytokines and microglial activation",
+   "extra": "Studied by <b>psychoneuroimmunology</b>"
+  },
+  {
+   "id": "s36vrmuz",
+   "type": "text",
+   "front": "Brain–gut–microbiome axis?",
+   "back": "Bidirectional brain–gut communication (neuroendocrine, immune, autonomic); stress disturbs gut flora (IBS); gut makes 95% of body serotonin",
+   "extra": "Explains GI symptoms of <b>chronic stress</b>"
+  },
+  {
+   "id": "s36vrmv1",
+   "type": "text",
+   "front": "Effects of chronic stress by system?",
+   "back": "Nervous: headache, anxiety, depression, cognitive impairment; CV: HTN, CAD, MI, arrhythmia, sudden death; GI: peptic ulcer, GERD; respiratory: asthma, COPD; reproductive: hormone changes, infertility, impotence; skin lesions",
+   "extra": "Sustained catecholamines and cortisol <b>wear down</b> every system (allostatic load)"
   }
  ],
  "deeper": [
@@ -16364,6 +16992,115 @@ SINA.lectures["physio-vision"] = {
    "target": "ciliary",
    "front": "Anatomy link: which structure sets lens shape?",
    "back": "The ciliary body, via its muscle and the zonular fibres; it also makes aqueous humour."
+  },
+  {
+   "id": "s36vrmha",
+   "type": "text",
+   "front": "Requirements for vision?",
+   "back": "An object (light source or reflecting surface), visible light (violet to red; not UV or IR), and an eye whose photoreceptors convert light to action potentials",
+   "extra": "Without light there is <b>no vision</b>"
+  },
+  {
+   "id": "s36vrmhc",
+   "type": "text",
+   "front": "Refraction basics and refractive power?",
+   "back": "Light bends when passing between media of different refractive index (more if indices differ more; none if perpendicular). Power (dioptres) = 1/focal length (m)",
+   "extra": "50 cm focal length = 2 D"
+  },
+  {
+   "id": "s36vrmhe",
+   "type": "text",
+   "front": "Where does refraction occur in the eye?",
+   "back": "4 surfaces (front and back of cornea, front and back of lens); cornea provides ~2/3 of refractive power",
+   "extra": "The air–cornea interface has the <b>largest index difference</b>",
+   "img": "files/cards/physio-vision/sina_p09_08.jpg"
+  },
+  {
+   "id": "s36vrmhg",
+   "type": "text",
+   "front": "Corneal reflex pathway?",
+   "back": "Afferent: trigeminal (V1) → trigeminal nucleus → efferent: facial nerve (VII) → eyelid closure (both eyes)",
+   "extra": "Protects the cornea, which is <b>rich in nerve endings</b>",
+   "img": "files/cards/physio-vision/sina_p09_09.jpg"
+  },
+  {
+   "id": "s36vrmhi",
+   "type": "text",
+   "front": "Pupillary light reflex pathway?",
+   "back": "Retina → optic nerve → pretectal area → Edinger–Westphal (parasympathetic) → oculomotor nerve (III) → ciliary ganglion → sphincter pupillae; both eyes constrict (direct + consensual)",
+   "extra": "Absent reflex after head trauma = <b>brainstem</b> danger",
+   "img": "files/cards/physio-vision/sina_p09_14.jpg"
+  },
+  {
+   "id": "s36vrmhk",
+   "type": "text",
+   "front": "Miosis vs mydriasis and their autonomic control?",
+   "back": "Miosis: constriction (parasympathetic, bright light, near)<br>Mydriasis: dilation (sympathetic, dark)",
+   "extra": "Small pupil also ↑ depth of focus and acuity"
+  },
+  {
+   "id": "s36vrmhm",
+   "type": "text",
+   "front": "Aqueous humour and glaucoma?",
+   "back": "Made by ciliary body epithelium → posterior → anterior chamber → drained via canal of Schlemm; obstruction → ↑ intraocular pressure = glaucoma → optic nerve damage, vision loss",
+   "extra": "Fluid in = fluid out; <b>drainage block</b> raises pressure"
+  },
+  {
+   "id": "s36vrmho",
+   "type": "text",
+   "front": "Vitreous humour and retinal detachment?",
+   "back": "Gel between lens and retina; holds retina against choroid; collagen shrinkage or trauma can pull retina off (emergency)",
+   "extra": "Detached retina loses its <b>blood supply</b> from the choroid",
+   "img": "files/cards/physio-vision/sina_p09_21.jpg"
+  },
+  {
+   "id": "s36vrmhq",
+   "type": "text",
+   "front": "Accommodation mechanism for near vision?",
+   "back": "Parasympathetic → ciliary muscle contracts → zonular fibres relax → lens becomes more spherical → ↑ refractive power",
+   "extra": "Near-point recedes with age (<b>presbyopia</b>) as the lens stiffens"
+  },
+  {
+   "id": "s36vrmhs",
+   "type": "text",
+   "front": "Myopia, hyperopia, astigmatism — focus and correction?",
+   "back": "Myopia: focus in front of retina → concave (−) lens<br>Hyperopia: focus behind retina → convex (+) lens<br>Astigmatism: uneven corneal curvature → cylindrical lens",
+   "extra": "Concave lenses diverge, convex converge"
+  },
+  {
+   "id": "s36vrmhu",
+   "type": "text",
+   "front": "Visual acuity (Snellen)?",
+   "back": "Read at 20 ft (6 m); 20/200 = sees at 20 ft what normal eye sees at 200 ft (1/10); normal 20/20",
+   "extra": "Depends on optics, retina and neural processing"
+  },
+  {
+   "id": "s36vrmhw",
+   "type": "text",
+   "front": "Macula, fovea and optic disc?",
+   "back": "Macula/fovea: centre of retina, cones dense, highest acuity (2% of area, 1/3 of ganglion cells)<br>Optic disc: no photoreceptors → blind spot (filled by other eye); papilloedema = swollen disc from ↑ ICP",
+   "extra": "Fovea is where you look <b>directly</b> at an object"
+  },
+  {
+   "id": "s36vrmhy",
+   "type": "text",
+   "front": "Rods vs cones?",
+   "back": "Rods: scotopic (dim light), black/white, high sensitivity, peripheral<br>Cones: photopic (high threshold), colour, high acuity, fovea",
+   "extra": "Night vision is <b>peripheral</b>; reading needs the fovea"
+  },
+  {
+   "id": "s36vrmi0",
+   "type": "text",
+   "front": "Retinal layers and lateral inhibition?",
+   "back": "Photoreceptors → bipolar cells → ganglion cells (axons form optic nerve); horizontal and amacrine cells provide lateral inhibition",
+   "extra": "Lateral inhibition sharpens <b>contrast</b> and acuity"
+  },
+  {
+   "id": "s36vrmi2",
+   "type": "text",
+   "front": "Visual pathway?",
+   "back": "Optic nerve → optic chiasm (nasal fibres cross) → optic tract → lateral geniculate nucleus → optic radiation → primary visual cortex (occipital)",
+   "extra": "Crossing at the chiasm means each hemisphere sees the <b>opposite visual field</b>"
   }
  ],
  "deeper": [
@@ -18302,6 +19039,56 @@ SINA.lectures["physio-vestibular"] = {
    "target": "utricle",
    "front": "Anatomy link: find a linear acceleration sensor.",
    "back": "The utricle, whose horizontal macula senses linear acceleration and head tilt."
+  },
+  {
+   "id": "s36vrmi4",
+   "type": "text",
+   "front": "3 systems integrated to maintain balance?",
+   "back": "Vestibular, visual, proprioceptive (somatosensory), integrated mainly by the cerebellum",
+   "extra": "The CNS reweights inputs: close your eyes and you rely more on the others"
+  },
+  {
+   "id": "s36vrmi6",
+   "type": "text",
+   "front": "Kinesthesis vs equilibrium?",
+   "back": "Kinesthesis: awareness of relative position and motion of body parts (somatosensory)<br>Equilibrium: balance, mediated by the vestibular system",
+   "extra": "Vestibular system senses the <b>head</b>, not the body"
+  },
+  {
+   "id": "s36vrmi8",
+   "type": "text",
+   "front": "Otolith organs vs semicircular canals?",
+   "back": "Utricle (horizontal macula) and saccule (vertical macula): linear acceleration, gravity, head tilt (pitch, roll)<br>Semicircular canals (3, at right angles): angular (rotational) acceleration",
+   "extra": "Otoliths have <b>crystals</b> weighing down the membrane → sense gravity"
+  },
+  {
+   "id": "s36vrmia",
+   "type": "text",
+   "front": "Hair cell transduction?",
+   "back": "Stereocilia bathed in endolymph; deflection toward the tallest row (kinocilium) opens mechanotransduction channels → depolarisation; away → hyperpolarisation",
+   "extra": "Firing rate goes <b>up or down</b> from a resting discharge, encoding direction"
+  },
+  {
+   "id": "s36vrmic",
+   "type": "text",
+   "front": "How do semicircular canals sense rotation?",
+   "back": "Head rotation → endolymph lags (counter-flow) → deflects cupula of crista ampullaris → bends hair bundles; at constant velocity endolymph catches up and the signal stops",
+   "extra": "Canals detect <b>acceleration</b>, not steady rotation"
+  },
+  {
+   "id": "s36vrmie",
+   "type": "text",
+   "front": "How are the two sides compared?",
+   "back": "Canals work in pairs; turning the head to the right excites the right horizontal canal and inhibits the left",
+   "extra": "Bilateral comparison increases <b>sensitivity</b>"
+  },
+  {
+   "id": "s36vrmiy",
+   "type": "text",
+   "front": "Vestibulo-ocular reflex?",
+   "back": "Head rotation → vestibular input → eye movement in the opposite direction, keeping the visual image stable on the retina",
+   "extra": "Its failure causes <b>oscillopsia</b> (blurring with head movement)",
+   "img": "files/cards/physio-vestibular/sina_p10_25.jpg"
   }
  ],
  "deeper": [
@@ -20019,6 +20806,69 @@ SINA.lectures["physio-taste-smell"] = {
    "type": "text",
    "front": "Give the key messages on olfactory disorders.",
    "back": "They are common and increase with age. Causes: sinonasal disease, viral infection, head injury, toxins, drugs, autoimmune and neurodegenerative disease. Olfactory loss is an early sign of Parkinson's and Alzheimer's. Only nasal causes have causal treatment: surgery or corticosteroids."
+  },
+  {
+   "id": "s36vrmig",
+   "type": "text",
+   "front": "5 basic tastes and what they signal?",
+   "back": "Sweet (energy, sugars), umami (amino acids, MSG), salty (Na⁺, electrolyte balance), sour (acids), bitter (toxins)",
+   "extra": "Sweet/umami are innately <b>pleasant</b>; sour/bitter innately aversive (seen in neonates)"
+  },
+  {
+   "id": "s36vrmii",
+   "type": "text",
+   "front": "Taste bud and taste transduction?",
+   "back": "~100 receptor cells per bud; tastant dissolves in saliva → depolarises cell (ion channels for salty/sour, G-protein receptors for sweet/umami/bitter) → transmitter release → afferent AP",
+   "extra": "Taste cells are not neurons but <b>release transmitter</b> onto gustatory afferents"
+  },
+  {
+   "id": "s36vrmik",
+   "type": "text",
+   "front": "What modifies taste perception?",
+   "back": "Smell (most 'flavour'), temperature, texture, past experiences",
+   "extra": "That's why food is tasteless with a <b>cold</b>"
+  },
+  {
+   "id": "s36vrmim",
+   "type": "text",
+   "front": "Quantitative vs qualitative taste disorders?",
+   "back": "Quantitative: ageusia (total loss), hypogeusia, hypergeusia<br>Qualitative: parageusia/dysgeusia (distorted), phantogeusia (persistent taste without stimulus)",
+   "extra": "Ageusia ≠ anosmia (smell)"
+  },
+  {
+   "id": "s36vrmio",
+   "type": "text",
+   "front": "Causes of taste disorders?",
+   "back": "Drugs, poor dental hygiene, oral infection (candidiasis), Addison's (salt craving), vitamin/zinc deficiency, tumours, radiation, third molar extraction, familial dysautonomia, cancer",
+   "extra": "Many act on the <b>chorda tympani</b> or taste bud turnover"
+  },
+  {
+   "id": "s36vrmiq",
+   "type": "text",
+   "front": "Olfactory disorders?",
+   "back": "Quantitative: hyposmia, anosmia<br>Qualitative: parosmia (distorted), phantosmia (no stimulus), cacosmia (everything unpleasant), olfactory agnosia (can't classify)",
+   "extra": "Causes: sinonasal disease, viral infection, head trauma, toxins, drugs, neurodegeneration"
+  },
+  {
+   "id": "s36vrmis",
+   "type": "text",
+   "front": "Olfaction as an early sign of disease?",
+   "back": "Smell loss is an early symptom of Parkinson's disease and Alzheimer's dementia; only sinonasal causes are treatable (surgery, corticosteroids)",
+   "extra": "Olfactory pathways are hit <b>early</b> by neurodegeneration"
+  },
+  {
+   "id": "s36vrmiu",
+   "type": "text",
+   "front": "Diseases with characteristic odours?",
+   "back": "Diabetic ketoacidosis: fruity (acetone); methionine malabsorption: boiled cabbage; hyperaminoaciduria: dried malt/hops",
+   "extra": "Smell can be a <b>bedside clue</b>"
+  },
+  {
+   "id": "s36vrmiw",
+   "type": "text",
+   "front": "Chorda tympani damage — what is lost?",
+   "back": "Taste from the anterior 2/3 of the tongue (facial nerve VII)",
+   "extra": "Posterior 1/3 = glossopharyngeal (IX); pharynx/epiglottis = vagus (X)"
   }
  ],
  "deeper": [
@@ -21979,6 +22829,56 @@ SINA.lectures["physio-renal-gfr"] = {
    "type": "text",
    "front": "GFR too high versus too low.",
    "back": "Too high: fluid passes the tubules too fast to be reabsorbed, urine output rises, and dehydration and electrolyte depletion threaten. Too low: wastes are retained and azotemia may occur."
+  },
+  {
+   "id": "s36vrmfs",
+   "type": "text",
+   "front": "Body fluid compartments of a 70 kg man?",
+   "back": "Total body water ~60% (~42 L): intracellular 2/3 (~28 L), extracellular 1/3 (~14 L) = interstitial (~3/4) + plasma (~1/4, ~3 L)",
+   "extra": "The kidney filters total body water about <b>4 times a day</b>",
+   "img": "files/cards/physio-renal-gfr/sina_p14_04.jpg"
+  },
+  {
+   "id": "s36vrmfu",
+   "type": "text",
+   "front": "What passes the glomerular filter freely?",
+   "back": "Molecules &lt; 3 nm: water, electrolytes, glucose, amino acids, fatty acids, urea, creatinine, vitamins; blood cells, plasma proteins and protein-bound substances (Ca²⁺, iron, thyroid hormone) are held back",
+   "extra": "Protein-bound substances can't be filtered because their <b>carrier</b> can't"
+  },
+  {
+   "id": "s36vrmfw",
+   "type": "text",
+   "front": "Causes of proteinuria and haematuria?",
+   "back": "Infection, trauma, hypertension damaging the membrane; temporary in distance runners/swimmers (strenuous exercise ↓ renal perfusion → hypoxic glomerulus)",
+   "extra": "Transient exercise proteinuria is <b>benign</b>"
+  },
+  {
+   "id": "s36vrmfy",
+   "type": "text",
+   "front": "Net filtration pressure calculation?",
+   "back": "Glomerular hydrostatic (55 mmHg) − colloid osmotic (30) − capsular hydrostatic (15) = 10 mmHg outward",
+   "extra": "Filtration happens because the efferent arteriole keeps glomerular pressure <b>high</b>"
+  },
+  {
+   "id": "s36vrmg0",
+   "type": "text",
+   "front": "GFR values?",
+   "back": "GFR = NFP × Kf ≈ 125 mL/min (≈ 2 mL/s) ≈ 180 L/day in men",
+   "extra": "Watch units on exams: <b>2 mL/s</b>, not 2 mL/min"
+  },
+  {
+   "id": "s36vrmg2",
+   "type": "text",
+   "front": "Why does hypertension damage the kidneys?",
+   "back": "High glomerular pressure → capillary rupture, nephrosclerosis, renal artery atherosclerosis → renal failure",
+   "extra": "Glomeruli already run at <b>high pressure</b>"
+  },
+  {
+   "id": "s36vrmg4",
+   "type": "text",
+   "front": "Substance filtered and entirely reabsorbed vs filtered and neither reabsorbed nor secreted?",
+   "back": "Entirely reabsorbed: glucose (healthy, normal glycaemia)<br>Filtered only: inulin (→ measures GFR)",
+   "extra": "Inulin clearance = <b>GFR</b>"
   }
  ],
  "deeper": [
@@ -24267,6 +25167,91 @@ SINA.lectures["physio-chemical"] = {
    "target": "off",
    "front": "What is at the arrow, and why does it matter?",
    "back": "Ending the signal. Active reuptake into the terminal or glia, enzymatic breakdown (acetylcholinesterase) and diffusion out of the cleft."
+  },
+  {
+   "id": "s36vrm7d",
+   "type": "text",
+   "front": "Sequence of events at a chemical synapse?",
+   "back": "1. AP reaches terminal → 2. voltage-gated Ca²⁺ channels open → 3. Ca²⁺ triggers vesicle exocytosis → 4. NT binds receptors → 5. postsynaptic channels open → 6. graded postsynaptic potential",
+   "extra": "<b>Ca²⁺ influx</b> is the link between the electrical signal and transmitter release"
+  },
+  {
+   "id": "s36vrm7j",
+   "type": "text",
+   "front": "Main excitatory and inhibitory CNS transmitters?",
+   "back": "Excitatory: glutamate<br>Inhibitory: GABA (brain), glycine (spinal cord)",
+   "extra": "Glutamate opens cation channels; GABA/glycine open Cl⁻ channels"
+  },
+  {
+   "id": "s36vrm7l",
+   "type": "text",
+   "front": "Classes of neurotransmitters?",
+   "back": "Acetylcholine; biogenic amines (catecholamines, serotonin); amino acids (glutamate, glycine, GABA); peptides (endorphins, substance P); ATP and gases (NO)",
+   "extra": "Different classes act on different <b>receptor types and timescales</b>"
+  },
+  {
+   "id": "s36vrm7n",
+   "type": "text",
+   "front": "Why can the same transmitter excite or inhibit?",
+   "back": "The effect depends on the receptor subtype and its intracellular mechanism — e.g. ACh: nicotinic (excitatory, skeletal muscle) vs muscarinic (inhibitory, heart)",
+   "extra": "The <b>receptor</b>, not the transmitter, decides"
+  },
+  {
+   "id": "s36vrm7p",
+   "type": "text",
+   "front": "Direct (fast) vs indirect (slow) receptor mechanisms?",
+   "back": "Direct: NT opens an ion channel (ACh, amino acids) → fast<br>Indirect: second messengers (amines, peptides, gases) → slow, long-lasting",
+   "extra": "Second-messenger cascades <b>amplify and prolong</b> signals",
+   "img": "files/cards/physio-chemical/sina_p03_32.jpg"
+  },
+  {
+   "id": "s36vrm7r",
+   "type": "text",
+   "front": "3 ways transmitter action is terminated?",
+   "back": "Reuptake (active transport into terminal/glia), enzymatic breakdown (e.g. acetylcholinesterase), diffusion away",
+   "extra": "As long as NT stays bound, the potential continues — so it <b>must be removed</b>"
+  },
+  {
+   "id": "s36vrm7t",
+   "type": "text",
+   "front": "Acetylcholine recycling?",
+   "back": "AChE splits ACh → acetate + choline; choline taken back up and re-synthesised with acetyl-CoA by choline acetyltransferase (ChAT)",
+   "extra": "Recycling choline saves the terminal from <b>making it from scratch</b>"
+  },
+  {
+   "id": "s36vrm7v",
+   "type": "text",
+   "front": "Drug/toxin examples acting on synapses?",
+   "back": "SSRIs block serotonin reuptake (longer action); tetanus toxin blocks inhibitory (GABA/glycine) release → spasms",
+   "extra": "Drugs can alter synthesis, release, receptor binding, reuptake or breakdown"
+  },
+  {
+   "id": "s36vrm7x",
+   "type": "text",
+   "front": "Convergence vs divergence?",
+   "back": "Convergence: many neurons → one<br>Divergence: one neuron → many",
+   "extra": "Convergence integrates; divergence spreads a signal"
+  },
+  {
+   "id": "s36vrm7z",
+   "type": "text",
+   "front": "Sensory transduction and receptor potentials?",
+   "back": "Transduction converts stimulus energy into electrical signals; receptor potentials are graded, summate, have no refractory period, and trigger APs (on the afferent's dendrite trigger zone)",
+   "extra": "Stronger stimulus → bigger receptor potential → <b>higher AP frequency</b>"
+  },
+  {
+   "id": "s36vrm81",
+   "type": "text",
+   "front": "Receptor types by stimulus and the 'adequate stimulus'?",
+   "back": "Photo-, mechano-, thermo-, osmo-, chemo-, nociceptors; each is most sensitive to its adequate stimulus (but pressing the eye makes you 'see' light)",
+   "extra": "Specificity is <b>relative</b>, not absolute"
+  },
+  {
+   "id": "s36vrm85",
+   "type": "text",
+   "front": "Habituation vs sensitisation?",
+   "back": "Habituation: ↓ response to repeated stimulus (↓ presynaptic Ca²⁺)<br>Sensitisation: ↑ response after strong/noxious stimulus (serotonin → cAMP → K⁺ channels blocked → longer APs)",
+   "extra": "Simple forms of <b>learning</b> at the synapse"
   }
  ],
  "deeper": [
@@ -26372,6 +27357,92 @@ SINA.lectures["physio-muscle-1"] = {
    "target": "triad",
    "front": "What is at the arrow, and why does it matter?",
    "back": "Triad. One T-tubule between two terminal cisternae of the sarcoplasmic reticulum, which store and release Ca²⁺."
+  },
+  {
+   "id": "s36vrma1",
+   "type": "text",
+   "front": "Skeletal vs cardiac vs smooth muscle — key features?",
+   "back": "Skeletal: multinucleate (peripheral nuclei), striated, voluntary (+ reflexes), fused myoblasts<br>Cardiac: striated, involuntary, intercalated discs + gap junctions, pacemaker<br>Smooth: single central nucleus, non-striated, involuntary, ANS/hormonal control, gap junctions in visceral type",
+   "extra": "Striations come from <b>sarcomeres</b>, which smooth muscle lacks"
+  },
+  {
+   "id": "s36vrma3",
+   "type": "text",
+   "front": "4 functional properties of muscle?",
+   "back": "Contractility (shortens with force; never pushes), excitability (responds to NT with APs), conductivity (propagates APs along sarcolemma), elasticity (recoils to resting length)",
+   "extra": "Muscle can only <b>pull</b>; antagonist pairs give opposite movements"
+  },
+  {
+   "id": "s36vrma5",
+   "type": "text",
+   "front": "Structural hierarchy of skeletal muscle (largest → smallest)?",
+   "back": "Muscle → fasciculus → muscle fibre (cell) → myofibril → myofilaments (actin, myosin) → sarcomere is the functional unit",
+   "extra": "A fibre is a <b>cell</b>; a myofibril is an organelle inside it"
+  },
+  {
+   "id": "s36vrma7",
+   "type": "text",
+   "front": "3 classes of muscle proteins?",
+   "back": "Contractile: actin, myosin<br>Regulatory: tropomyosin, troponin<br>Structural: titin (elastic, thick filament → Z disc), nebulin (non-elastic, along thin filament), CapZ (Z disc)",
+   "extra": "Titin acts as a <b>spring</b> giving passive elasticity"
+  },
+  {
+   "id": "s36vrma9",
+   "type": "text",
+   "front": "Role of tropomyosin?",
+   "back": "At rest it covers the myosin-binding sites on actin; Ca²⁺–troponin shifts it away to allow cross-bridges",
+   "extra": "It's the <b>blocker</b>; troponin is the Ca²⁺ sensor that moves it"
+  },
+  {
+   "id": "s36vrmab",
+   "type": "text",
+   "front": "Sarcolemma, T-tubules, sarcoplasmic reticulum and triad?",
+   "back": "Sarcolemma: muscle cell membrane; T-tubules: invaginations carrying the AP deep into the fibre; SR: stores Ca²⁺ (terminal cisternae); triad = 1 T-tubule + 2 terminal cisternae",
+   "extra": "T-tubules let the <b>whole fibre contract at once</b>"
+  },
+  {
+   "id": "s36vrmad",
+   "type": "text",
+   "front": "Sarcomere bands and zones?",
+   "back": "Z disc to Z disc; A band = length of thick filament (anisotropic, dark); I band = thin only (isotropic, light); H zone = thick only; M line = centre",
+   "extra": "Named by appearance under <b>polarising</b> microscopy"
+  },
+  {
+   "id": "s36vrmaf",
+   "type": "text",
+   "front": "What changes in length during contraction?",
+   "back": "I band and H zone shorten, sarcomere shortens; A band stays constant; actin and myosin themselves do not change length",
+   "extra": "Sliding filament: thin filaments slide <b>over</b> thick ones toward the M line"
+  },
+  {
+   "id": "s36vrmah",
+   "type": "text",
+   "front": "Key membrane proteins of EC coupling?",
+   "back": "Voltage-gated Na⁺ channels (AP), DHP receptor (voltage sensor/L-type Ca²⁺ channel in T-tubule), ryanodine receptor (SR Ca²⁺ release channel), SERCA (pumps Ca²⁺ back into SR), Na⁺/K⁺-ATPase",
+   "extra": "In skeletal muscle DHPR <b>mechanically</b> opens RyR — no Ca²⁺ entry needed"
+  },
+  {
+   "id": "s36vrmaj",
+   "type": "text",
+   "front": "Steps at the neuromuscular junction?",
+   "back": "AP → Ca²⁺ entry → ACh exocytosis → ACh binds nicotinic receptor (2 ACh needed; cation channel, mostly Na⁺ in) → end-plate potential → AP in adjacent sarcolemma → AChE splits ACh, choline taken back up",
+   "extra": "One vesicle = <b>mEPP ~0.5 mV</b>; many sum into an EPP that always reaches threshold (safety factor)",
+   "img": "files/cards/physio-muscle-1/sina_p07_54.jpg"
+  },
+  {
+   "id": "s36vrmal",
+   "type": "text",
+   "front": "Isometric vs isotonic contraction?",
+   "back": "Isometric: tension without shortening (load too great)<br>Isotonic: muscle shortens while tension stays constant",
+   "extra": "Holding a heavy bag = isometric; lifting a cup = isotonic"
+  },
+  {
+   "id": "s36vrman",
+   "type": "text",
+   "front": "Myosin II structure?",
+   "back": "2 heavy chains (heads with ATPase and actin-binding sites + tails) and 4 light chains; ~250 myosins per thick filament",
+   "extra": "The myosin <b>head</b> is the motor with ATPase activity",
+   "img": "files/cards/physio-muscle-1/sina_p07_40.jpg"
   }
  ],
  "deeper": [
@@ -28267,6 +29338,50 @@ SINA.lectures["physio-renal-intro"] = {
    "target": "urt",
    "front": "What is at the arrow, and why does it matter?",
    "back": "Urethra. Carries urine from the bladder to the outside of the body."
+  },
+  {
+   "id": "s36vrmf2",
+   "type": "text",
+   "front": "Components of the urinary system and their roles?",
+   "back": "Kidneys: form urine<br>Ureters: carry urine to bladder<br>Bladder: stores urine<br>Urethra: carries urine out",
+   "extra": "Kidneys are <b>retroperitoneal</b>"
+  },
+  {
+   "id": "s36vrmf4",
+   "type": "text",
+   "front": "Functions of the kidneys?",
+   "back": "Filter plasma and excrete wastes; regulate blood volume, pressure, osmolarity, electrolytes and acid–base; secrete EPO; activate vitamin D (calcitriol); clear hormones; gluconeogenesis in starvation",
+   "extra": "The kidney is both an <b>excretory and endocrine</b> organ"
+  },
+  {
+   "id": "s36vrmf6",
+   "type": "text",
+   "front": "Main nitrogenous wastes and their sources?",
+   "back": "Urea (amino acid NH₂ → ammonia → urea in liver), uric acid (nucleic acid catabolism), creatinine (creatine phosphate catabolism)",
+   "extra": "Glucose and albumin are normally <b>not</b> eliminated"
+  },
+  {
+   "id": "s36vrmf8",
+   "type": "text",
+   "front": "Which substances/cells in urine are abnormal?",
+   "back": "Erythrocytes (haematuria), protein/albumin (proteinuria), glucose (glucosuria)",
+   "extra": "Healthy glomeruli <b>hold back</b> cells and proteins; tubules reclaim all glucose"
+  },
+  {
+   "id": "s36vrmfa",
+   "type": "text",
+   "front": "Erythropoietin regulation?",
+   "back": "Hypoxia (anaemia, altitude) → kidney peritubular cells ↑ EPO (up to 100×, via HIF) → ↑ RBC production → more O₂ carrying capacity",
+   "extra": "Nobel 2019 (Kaelin, Ratcliffe, Semenza): <b>oxygen sensing</b>",
+   "img": "files/cards/physio-renal-intro/sina_p12_16.jpg"
+  },
+  {
+   "id": "s36vrmfc",
+   "type": "text",
+   "front": "Vitamin D activation steps?",
+   "back": "Skin (UV) or diet → cholecalciferol → liver 25-hydroxylase → 25-OH-D → kidney proximal tubule 1α-hydroxylase → 1,25-(OH)₂D (calcitriol)",
+   "extra": "Renal failure → <b>calcitriol deficiency</b> → hypocalcaemia",
+   "img": "files/cards/physio-renal-intro/sina_p12_17.jpg"
   }
  ],
  "deeper": [
@@ -30118,6 +31233,64 @@ SINA.lectures["physio-renal-nephron"] = {
    "target": "cd",
    "front": "What is at the arrow, and why does it matter?",
    "back": "Collecting duct. Reabsorbs solutes and water from the filtrate; water permeability set by ADH."
+  },
+  {
+   "id": "s36vrmfe",
+   "type": "text",
+   "front": "Parts of the nephron in order?",
+   "back": "Renal corpuscle (glomerulus + Bowman's capsule) → proximal convoluted tubule → loop of Henle (descending, thin and thick ascending) → distal convoluted tubule → collecting duct",
+   "extra": "~1 million nephrons per kidney",
+   "img": "files/cards/physio-renal-nephron/sina_p13_05.jpg"
+  },
+  {
+   "id": "s36vrmfg",
+   "type": "text",
+   "front": "Glomerular filtration barrier layers?",
+   "back": "Fenestrated endothelium (70–90 nm pores, stops cells) → negatively charged basement membrane (repels albumin, &gt; 8 nm excluded) → podocyte foot processes with filtration slits (~30 nm)",
+   "extra": "Charge plus size keep plasma 7% protein vs filtrate <b>0.03%</b>",
+   "img": "files/cards/physio-renal-nephron/sina_p13_09.jpg"
+  },
+  {
+   "id": "s36vrmfi",
+   "type": "text",
+   "front": "Mesangial cells?",
+   "back": "Smooth-muscle-like cells in the glomerulus: regulate glomerular blood flow by contraction and phagocytose trapped macromolecules",
+   "extra": "They help <b>clean the filter</b>"
+  },
+  {
+   "id": "s36vrmfk",
+   "type": "text",
+   "front": "4 basic renal processes?",
+   "back": "Glomerular filtration, tubular reabsorption, tubular secretion, water conservation (concentration of urine)",
+   "extra": "Excretion = filtration − reabsorption + secretion"
+  },
+  {
+   "id": "s36vrmfmc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Filtrate formed ≈ {{c1::120–125 mL/min}}; reabsorbed ≈ {{c2::119 mL/min}}; urine ≈ {{c3::1 mL/min (~1.5 L/day)}}",
+   "extra": "About <b>99%</b> of filtered water is reabsorbed"
+  },
+  {
+   "id": "s36vrmfmc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Filtrate formed ≈ {{c1::120–125 mL/min}}; reabsorbed ≈ {{c2::119 mL/min}}; urine ≈ {{c3::1 mL/min (~1.5 L/day)}}",
+   "extra": "About <b>99%</b> of filtered water is reabsorbed"
+  },
+  {
+   "id": "s36vrmfmc3",
+   "type": "cloze",
+   "k": 3,
+   "front": "Filtrate formed ≈ {{c1::120–125 mL/min}}; reabsorbed ≈ {{c2::119 mL/min}}; urine ≈ {{c3::1 mL/min (~1.5 L/day)}}",
+   "extra": "About <b>99%</b> of filtered water is reabsorbed"
+  },
+  {
+   "id": "s36vrmfq",
+   "type": "text",
+   "front": "Central vs nephrogenic diabetes insipidus?",
+   "back": "Central: lack of vasopressin (ADH) production<br>Nephrogenic: renal resistance to vasopressin<br>Both → large volumes of dilute (hypotonic) urine",
+   "extra": "ADH inserts <b>aquaporin-2</b> in the collecting duct"
   }
  ],
  "deeper": [
@@ -32016,6 +33189,51 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "target": "ret",
    "front": "What is at the arrow, and why does it matter?",
    "back": "Salt and water retention. Na+ and H2O reabsorption in the DCT and collecting duct raises plasma volume and blood pressure."
+  },
+  {
+   "id": "s36vrmg6",
+   "type": "text",
+   "front": "3 mechanisms controlling GFR?",
+   "back": "Renal autoregulation, sympathetic nervous control, hormonal control (renin–angiotensin, ANP)",
+   "extra": "All act by changing <b>glomerular blood pressure</b>"
+  },
+  {
+   "id": "s36vrmg8",
+   "type": "text",
+   "front": "Myogenic autoregulation?",
+   "back": "↑ arterial pressure stretches the afferent arteriole → it constricts → glomerular flow and GFR stay stable (and dilates when pressure falls)",
+   "extra": "Smooth muscle <b>contracts when stretched</b>",
+   "img": "files/cards/physio-renal-gfr-reg/sina_p15_07.jpg"
+  },
+  {
+   "id": "s36vrmga",
+   "type": "text",
+   "front": "Juxtaglomerular apparatus components?",
+   "back": "Macula densa (NaCl sensors in the distal loop), granular/juxtaglomerular cells (afferent arteriole, contain renin, sense pressure), extraglomerular mesangial cells",
+   "extra": "Where the tubule <b>touches its own arterioles</b>",
+   "img": "files/cards/physio-renal-gfr-reg/sina_p15_18.jpg"
+  },
+  {
+   "id": "s36vrmge",
+   "type": "text",
+   "front": "Renin–angiotensin–aldosterone sequence?",
+   "back": "↓ BP → sympathetic + granular cells release renin → angiotensinogen → angiotensin I → ACE (lungs, kidney) → angiotensin II → vasoconstriction, aldosterone (Na⁺/water retention), ADH, thirst",
+   "extra": "Raises both <b>vascular tone and volume</b>",
+   "img": "files/cards/physio-renal-gfr-reg/sina_p15_20.jpg"
+  },
+  {
+   "id": "s36vrmgg",
+   "type": "text",
+   "front": "Which hormones raise BP/volume vs lower it?",
+   "back": "Raise (vasoconstriction or ↑ plasma volume): renin, angiotensin II, aldosterone, ADH<br>Lower (vasodilation or ↓ volume): ANP, ACE inhibitors",
+   "extra": "ANP is released when the <b>atria are stretched</b>"
+  },
+  {
+   "id": "s36vrmgi",
+   "type": "text",
+   "front": "Effects of ADH (vasopressin)?",
+   "back": "↓ urine volume by ↑ water reabsorption via aquaporins in the collecting duct; vasoconstriction at high levels; made in hypothalamus, released from posterior pituitary",
+   "extra": "ADH does <b>not</b> change GFR and does not act on the proximal tubule"
   }
  ],
  "deeper": [
@@ -33903,6 +35121,41 @@ SINA.lectures["physio-renal-reabs"] = {
    "target": "top",
    "front": "What is at the arrow, and why does it matter?",
    "back": "Deep medulla. The gradient reaches about 1 200 to 1 400 mOsm at the tip of the loop."
+  },
+  {
+   "id": "s36vrmgm",
+   "type": "text",
+   "front": "Transcellular vs paracellular reabsorption?",
+   "back": "Transcellular: through the cell (apical then basolateral membrane)<br>Paracellular: between cells through leaky tight junctions (lots of water in PCT)",
+   "extra": "Reabsorbed fluid enters <b>peritubular capillaries</b>"
+  },
+  {
+   "id": "s36vrmgq",
+   "type": "text",
+   "front": "How is glucose reabsorbed and when does glucosuria occur?",
+   "back": "Co-transported with Na⁺ by SGLT in the PCT; normally 100% reabsorbed; glucosuria when plasma glucose is HIGH and transporters saturate",
+   "extra": "Low glucose never causes glucosuria — a classic <b>false statement</b>"
+  },
+  {
+   "id": "s36vrmgs",
+   "type": "text",
+   "front": "Proximal convoluted tubule features?",
+   "back": "Reabsorbs ~65% of filtrate; microvilli and many mitochondria; ~6% of resting ATP use; also secretes substances",
+   "extra": "Reabsorption here is <b>unregulated</b> and isosmotic"
+  },
+  {
+   "id": "s36vrmgu",
+   "type": "text",
+   "front": "Where is water reabsorbed along the nephron?",
+   "back": "65% PCT, 20% descending loop of Henle (both obligatory), final ~15% in distal nephron under ADH control",
+   "extra": "Only the last part is <b>adjustable</b>"
+  },
+  {
+   "id": "s36vrmgw",
+   "type": "text",
+   "front": "Countercurrent multiplier?",
+   "back": "Thick ascending limb pumps NaCl out but is impermeable to water → hypertonic medulla; descending limb loses water to it; opposite flows multiply the gradient",
+   "extra": "Water can't be pumped — the kidney builds a <b>salt gradient</b> for osmosis"
   }
  ],
  "deeper": [
@@ -35658,6 +36911,34 @@ SINA.lectures["physio-renal-acidbase"] = {
    "target": "ca",
    "front": "What is at the arrow, and why does it matter?",
    "back": "Carbonic anhydrase. Enzyme that speeds the conversion between CO2 + H2O and H2CO3, in tubule cells and the lumen."
+  },
+  {
+   "id": "s36vrmgy",
+   "type": "text",
+   "front": "Normal arterial pH and the limits?",
+   "back": "7.35–7.45; &lt; 6.8 or &gt; 8.0 is incompatible with life",
+   "extra": "Metabolism constantly produces <b>excess H⁺</b>"
+  },
+  {
+   "id": "s36vrmh0",
+   "type": "text",
+   "front": "3 lines of acid–base defence and their speed?",
+   "back": "1. Chemical buffers (seconds)<br>2. Respiratory (minutes, CO₂)<br>3. Renal (hours–days, slowest but only way to eliminate non-volatile acids)",
+   "extra": "Lungs only remove <b>carbonic acid</b> (as CO₂)"
+  },
+  {
+   "id": "s36vrmh6",
+   "type": "text",
+   "front": "How do the kidneys maintain acid–base balance?",
+   "back": "Secrete H⁺ into urine (Na⁺/H⁺ exchange), reabsorb filtered HCO₃⁻ (via CO₂ and carbonic anhydrase), generate new HCO₃⁻, excrete NH₄⁺ and titratable acid",
+   "extra": "Kidneys do <b>not</b> normally secrete HCO₃⁻ into urine — the wrong option"
+  },
+  {
+   "id": "s36vrmh8",
+   "type": "text",
+   "front": "How is filtered bicarbonate reabsorbed?",
+   "back": "Secreted H⁺ + HCO₃⁻ → H₂CO₃ → CO₂ + H₂O (carbonic anhydrase); CO₂ enters cell → HCO₃⁻ regenerated → to blood",
+   "extra": "HCO₃⁻ can't cross directly, so it's <b>rebuilt</b> inside the cell"
   }
  ],
  "deeper": [
@@ -37416,6 +38697,48 @@ SINA.lectures["physio-bioen-intro"] = {
    "target": "use",
    "front": "What is at the arrow, and why does it matter?",
    "back": "Body functions. Normal function, homeostasis, repair and growth."
+  },
+  {
+   "id": "s36vrmk3",
+   "type": "text",
+   "front": "Macronutrients vs micronutrients?",
+   "back": "Macro (large amounts): carbohydrates, proteins, fats, water<br>Micro (small amounts): vitamins, minerals",
+   "extra": "Micronutrients are needed in <b>small</b> amounts but are still essential"
+  },
+  {
+   "id": "s36vrmk5",
+   "type": "text",
+   "front": "Essential nutrients vs RDA?",
+   "back": "Essential: can't be synthesised (minerals, most vitamins, linoleic and α-linolenic acid, 9 essential amino acids) — same for everyone<br>RDA: recommended amount, varies with age, sex, pregnancy",
+   "extra": "One says <b>what</b>, the other <b>how much</b>"
+  },
+  {
+   "id": "s36vrmk7",
+   "type": "text",
+   "front": "Energy yield per gram?",
+   "back": "Carbohydrate 4 kcal, protein 4 kcal, fat 9 kcal (alcohol 7)",
+   "extra": "1 Calorie (kcal) heats 1 kg water by 1 °C"
+  },
+  {
+   "id": "s36vrmk9",
+   "type": "text",
+   "front": "Metabolic rate and BMR?",
+   "back": "Metabolic rate: rate of energy expenditure (measured by calorimetry, direct or indirect via O₂)<br>BMR: expenditure at rest, awake, thermoneutral, after 12 h fasting",
+   "extra": "Thyroid hormone is the main <b>regulator of BMR</b>"
+  },
+  {
+   "id": "s36vrmkb",
+   "type": "text",
+   "front": "Thermic effect of food and respiratory quotient?",
+   "back": "Thermic effect: heat from digestion, absorption and metabolism of food<br>RQ = CO₂ produced / O₂ consumed (carbs 1.0, fat ~0.7, protein ~0.8)",
+   "extra": "Most food energy ends up as <b>heat</b>"
+  },
+  {
+   "id": "s36vrmkd",
+   "type": "text",
+   "front": "Fever mechanism?",
+   "back": "Pyrogens raise the hypothalamic set-point → vasoconstriction and shivering raise heat production/retention until the new set-point is reached",
+   "extra": "The hypothalamus <b>detects temperature and triggers responses</b>"
   }
  ],
  "deeper": [],
@@ -39836,6 +41159,55 @@ SINA.lectures["physio-bioen-regulation"] = {
    "target": "o2",
    "front": "What is at the arrow, and why does it matter?",
    "back": "Oxygen. Final electron acceptor; each O atom takes 2 electrons and 2 protons to form metabolic water."
+  },
+  {
+   "id": "s36vrmmm",
+   "type": "text",
+   "front": "Functions of carbohydrates?",
+   "back": "Energy (especially in hypoxia via glycolysis), structural components, nucleic acid backbone (ribose, deoxyribose), cell signalling",
+   "extra": "They are <b>not</b> a source of vitamin D"
+  },
+  {
+   "id": "s36vrmmo",
+   "type": "text",
+   "front": "Digestible vs non-digestible carbohydrates?",
+   "back": "Digestible: starch, glycogen, sucrose, lactose, maltose<br>Non-digestible: cellulose (fibre; humans lack the enzyme) — lowers heart disease risk",
+   "extra": "All digestible carbs end up as <b>glucose</b>"
+  },
+  {
+   "id": "s36vrmmqc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Normal fasting blood glucose ≈ {{c1::70–110 mg/dL}}",
+   "extra": "Liver converts galactose and fructose into glucose"
+  },
+  {
+   "id": "s36vrmms",
+   "type": "text",
+   "front": "4 steps of cellular respiration?",
+   "back": "1. Glycolysis (cytosol)<br>2. Pyruvate → acetyl-CoA<br>3. Krebs (citric acid) cycle<br>4. Electron transport chain + chemiosmosis (mitochondria)",
+   "extra": "Steps 2–4 are <b>mitochondrial</b>"
+  },
+  {
+   "id": "s36vrmmu",
+   "type": "text",
+   "front": "Net products of glycolysis?",
+   "back": "2 pyruvate + 2 NADH + 2 ATP (4 made − 2 used) per glucose",
+   "extra": "Most of glucose's energy is still <b>in pyruvate</b>"
+  },
+  {
+   "id": "s36vrmmw",
+   "type": "text",
+   "front": "NAD⁺ and FAD as electron carriers?",
+   "back": "NAD⁺ (from niacin) takes 2 e⁻ + 1 H⁺ → NADH + H⁺<br>FAD (from riboflavin) takes 2 e⁻ + 2 H⁺ → FADH₂",
+   "extra": "They carry energy to the <b>electron transport chain</b>"
+  },
+  {
+   "id": "s36vrmmy",
+   "type": "text",
+   "front": "Chemiosmotic ATP synthesis?",
+   "back": "ETC pumps H⁺ into the intermembrane space; H⁺ flows back through ATP synthase → ATP; O₂ is the final electron acceptor (→ H₂O)",
+   "extra": "~30–32 ATP per glucose"
   }
  ],
  "deeper": [],
@@ -41370,6 +42742,42 @@ SINA.lectures["physio-bioen-lipids"] = {
    "target": "hdl",
    "front": "What is at the arrow, and why does it matter?",
    "back": "HDL. Empty shells from the liver pick up cholesterol from tissues and return it to the liver."
+  },
+  {
+   "id": "s36vrmkf",
+   "type": "text",
+   "front": "Why is fat a better energy store than carbohydrate?",
+   "back": "9 vs 4 kcal/g, hydrophobic and compact (glycogen holds water); glucose- and protein-sparing",
+   "extra": "Fat = ~15% body weight in men, 25% in women"
+  },
+  {
+   "id": "s36vrmkh",
+   "type": "text",
+   "front": "Fat-soluble vitamins and the minimum fat intake?",
+   "back": "A, D, E, K; less than 20 g of fat per day risks deficiency",
+   "extra": "They are absorbed <b>with</b> dietary fat"
+  },
+  {
+   "id": "s36vrmkj",
+   "type": "text",
+   "front": "Which molecules are lipids?",
+   "back": "Fatty acids, triglycerides, phospholipids, sterols (cholesterol, steroid hormones), fat-soluble vitamins, waxes; glycerol alone is not",
+   "extra": "Glycerol is a water-soluble <b>alcohol</b> backbone"
+  },
+  {
+   "id": "s36vrmkl",
+   "type": "text",
+   "front": "Lipoproteins by size?",
+   "back": "Chylomicrons (largest, 75–1200 nm) &gt; VLDL &gt; LDL &gt; HDL (smallest, densest, 5–12 nm)",
+   "extra": "More protein = <b>higher density</b>",
+   "img": "files/cards/physio-bioen-lipids/sina_p21_14.jpg"
+  },
+  {
+   "id": "s36vrmkn",
+   "type": "text",
+   "front": "LDL vs HDL significance?",
+   "back": "High LDL: atherosclerosis risk (raised by saturated fat, smoking, coffee, stress)<br>High HDL: protective, carries cholesterol from arteries to liver",
+   "extra": "Goal: raise <b>HDL:LDL</b> ratio"
   }
  ],
  "deeper": [],
@@ -43077,6 +44485,20 @@ SINA.lectures["physio-bioen-atp"] = {
    "target": "k",
    "front": "What is at the arrow, and why does it matter?",
    "back": "Potassium transport. Two K+ bind outside and are released inside (intracellular K+ about 140 mM, outside 5 mM)."
+  },
+  {
+   "id": "s36vrmkp",
+   "type": "text",
+   "front": "Uses of ATP in the body?",
+   "back": "Muscle contraction (cross-bridge detachment, SERCA), active transport (Na⁺/K⁺-ATPase), synthesis reactions, signalling",
+   "extra": "No ATP → rigor (myosin locked on actin)"
+  },
+  {
+   "id": "s36vrmkr",
+   "type": "text",
+   "front": "Na⁺/K⁺-ATPase stoichiometry and inhibitor?",
+   "back": "3 Na⁺ out, 2 K⁺ in per ATP; inhibited by digoxin",
+   "extra": "It maintains the gradients that drive <b>secondary transport</b> (Skou, Nobel 1997)"
   }
  ],
  "deeper": [],
@@ -44915,6 +46337,41 @@ SINA.lectures["physio-bioen-balance"] = {
    "target": "pomc",
    "front": "What is at the arrow, and why does it matter?",
    "back": "Melanocortin neurons. POMC neurons release α-MSH acting on MC3/MC4 receptors in the paraventricular nucleus to stop eating; leptin stimulates them."
+  },
+  {
+   "id": "s36vrmkt",
+   "type": "text",
+   "front": "DNP vs cyanide on mitochondria?",
+   "back": "DNP: protonophore → H⁺ leak bypassing ATP synthase → heat instead of ATP<br>Cyanide: blocks complex IV (cytochrome c oxidase) → ETC stops",
+   "extra": "Uncoupling makes <b>heat</b>; inhibition makes nothing"
+  },
+  {
+   "id": "s36vrmkv",
+   "type": "text",
+   "front": "Body weight set point?",
+   "back": "Weight is homeostatically regulated; 30–50% of variation is hereditary, the rest environmental",
+   "extra": "Intake = output → stable weight"
+  },
+  {
+   "id": "s36vrmkx",
+   "type": "text",
+   "front": "Ghrelin?",
+   "back": "From parietal (gastric) cells of the empty stomach fundus → hunger, stimulates GHRH; stops within an hour of eating",
+   "extra": "The only major <b>orexigenic</b> gut hormone"
+  },
+  {
+   "id": "s36vrmkz",
+   "type": "text",
+   "front": "Satiety signals?",
+   "back": "Short-term: PYY (ileum/colon), CCK (duodenum; also bile and pancreatic secretion), GLP-1<br>Long-term: leptin (adipocytes, ∝ fat stores), insulin (weaker)",
+   "extra": "Leptin tells the brain <b>how much fat</b> you have"
+  },
+  {
+   "id": "s36vrml1",
+   "type": "text",
+   "front": "Hypothalamic appetite neurons?",
+   "back": "Arcuate nucleus: NPY/AgRP (hunger, inhibited by leptin) vs POMC → α-MSH → melanocortin MC3/MC4 receptors (satiety)",
+   "extra": "Leptin <b>turns down</b> NPY and turns up POMC"
   }
  ],
  "deeper": [],
@@ -46442,6 +47899,20 @@ SINA.lectures["physio-bioen-revision"] = {
    "target": "sat",
    "front": "What is at the arrow, and why does it matter?",
    "back": "Satiety. Wild type: leptin → satiety → food intake regulation."
+  },
+  {
+   "id": "s36vrml3",
+   "type": "text",
+   "front": "BMI and obesity definitions?",
+   "back": "BMI = weight (kg) / height² (m²); 20–25 optimal; obesity = &gt; 20% above recommended weight",
+   "extra": "BMI doesn't distinguish <b>fat from muscle</b>"
+  },
+  {
+   "id": "s36vrml5",
+   "type": "text",
+   "front": "Leptin resistance and leptin–insulin crosstalk?",
+   "back": "Most obese people have high leptin but resistance (defective receptor/transport); leptin inhibits insulin synthesis and secretion, insulin stimulates leptin secretion",
+   "extra": "Obesity is rarely <b>leptin deficiency</b>"
   }
  ],
  "deeper": [],

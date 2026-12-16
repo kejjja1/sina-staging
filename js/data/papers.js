@@ -23100,6 +23100,19 @@ SINA.papers = SINA.papers.concat([
   ]
  },
  {
+  "id": "y1-histo-embryo-midterm",
+  "subject": "histo1",
+  "title": "Histology and embryology midterm, with answers",
+  "year": "Midterm",
+  "note": "16 MCQs with slide images, answers highlighted: gut layers, capillaries, lymph node, bone marrow, podocytes, thyroid C cells, Leydig cells, pituitary, tongue papillae, then lung maturity, spina bifida, AMH, kidney, ductus arteriosus, posterior pituitary, ureter.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1mWOgLOdgSTyXBlOv3xMQV3tsTc7PC3wA/view?usp=drivesdk"
+   }
+  ]
+ },
+ {
   "id": "y1-histo-embryo-sets",
   "subject": "histo1",
   "title": "Histology and embryology practice MCQs, sets 1 to 5",

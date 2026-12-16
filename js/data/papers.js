@@ -23687,6 +23687,19 @@ SINA.papers = SINA.papers.concat([
   ]
  },
  {
+  "id": "fa-medex-jan-2023",
+  "subject": "firstaid",
+  "title": "Experimental medicine, 1st session (January 2023), with correction",
+  "year": "2023",
+  "note": "30 MCQs with the official correction in red: intracranial pressure and cerebral oedema, acute kidney injury, acetaminophen poisoning and acute liver failure, body temperature, acid-base balance in shock, PT and aPTT.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1qSoUOeAyrA2-Dc6na_gJdJ7ytLuPvAs_/view?usp=drivesdk"
+   }
+  ]
+ },
+ {
   "id": "fa-medex-retake",
   "subject": "firstaid",
   "title": "First aid and experimental medicine retake",

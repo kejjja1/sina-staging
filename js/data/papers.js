@@ -12216,7 +12216,793 @@ SINA.papers = [
    }
   ],
   "note": "Same 50 questions in both files: the exam paper first, the correction second.",
-  "part": "Whole course (mixed)"
+  "part": "Whole course (mixed)",
+  "questions": [
+   {
+    "q": "The orbital cavity",
+    "options": [
+     "Has its roof constituted by the lamina cribriformis",
+     "Has its roof constituted by the frontal bone",
+     "Has its internal wall made of the large wing of the sphenoid",
+     "Has its internal wall consisting of the lacrimal bone",
+     "Has at its bottom the upper sphenoidal fissure defined by the greater and the smaller wings of the sphenoid"
+    ],
+    "answers": [
+     1,
+     3,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "The lateral surface of the calvaria",
+    "options": [
+     "Is centered on the temporal fossa",
+     "Exposes among its anatomical reliefs the pterion and the inion",
+     "Exposes among its anatomical reliefs the pterion and asterion",
+     "Exposes the pterion which corresponds to the meeting point between the sphenoidal, frontal, parietal and temporal bones",
+     "Shows among its anatomical reliefs the pterygoid apophysis"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "The posterior surface of the skull vault",
+    "options": [
+     "Is centered on the occipital scale",
+     "Exposes among its anatomical landmarks the nasion",
+     "Exposes among its anatomical landmarks the external occipital protuberance",
+     "Shows among its anatomical landmarks the inion",
+     "Consists of the occipital bone and the two parietals"
+    ],
+    "answers": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "The upper surface of the calvaria",
+    "options": [
+     "Consists of the frontal scale, the two parietal bones and the occipital bone",
+     "Shows among its anatomical reliefs the pterion",
+     "Exposes among its anatomical reliefs the lambdoid suture",
+     "Is concave towards the top",
+     "Is centered on the asterion"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "The anterior surface of the vault",
+    "options": [
+     "Is formed by the temporal scale",
+     "Is centered by the glabella",
+     "Shows among its anatomical reliefs the nasion",
+     "Exposes among its anatomical reliefs the frontal bumps",
+     "Has a rough and concave surface"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "The temporal bone",
+    "options": [
+     "Consists of the temporal scale, the petrous pyramid and the tympanic bone",
+     "Includes the mastoid process among its constituents",
+     "Passes exclusively through the facial nerve",
+     "Straddles the middle and posterior stages",
+     "Provides passage to the internal carotid artery"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "The parietal bone :",
+    "options": [
+     "Is bordered by the lambdoid suture behind, the sagittal suture medially and the coronal suture in front",
+     "Is bordered by the lambdoid suture anteriorly, the sagittal suture medially and the coronal suture posteriorly",
+     "Has on its internal surface the grooves of the middle meningeal artery",
+     "Exposes the superior temporal line on its external surface",
+     "Is related to the crista galli process"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "The cerebellum",
+    "options": [
+     "Derives from the metencephalon",
+     "Is located in the posterior cerebral fossa",
+     "Is located in the middle endocranial fossa",
+     "Is only made of two hemispheres",
+     "Is closely related to the ethmoidal sinus"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "The cerebellum",
+    "options": [
+     "Is attached to the posteiror face of the brainstem via four cerebellar peduncles",
+     "Is attached to the posteiror face of the brainstem via six cerebellar peduncles",
+     "Is in close relationship with the pituitary gland",
+     "Has a smooth surface",
+     "Possesses an anterior face, an inferior face and a superior face"
+    ],
+    "answers": [
+     1,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "Regarding the internal cerebellar organization",
+    "options": [
+     "The cerebellum houses ten nuclei",
+     "The interposed nuclei are the embolifom and globulose nuclei",
+     "The white matter is peripheral, the grey matter is central",
+     "The white matter is central, the grey matter is peripheral",
+     "The cerebellum plays a role in motor coordination"
+    ],
+    "answers": [
+     1,
+     3,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "The brainstem",
+    "options": [
+     "Derives from the prosencephalon",
+     "Is made of four compartments",
+     "Is located in the posterior cerebral fossa",
+     "Is lateral to the anterior clinoid process",
+     "Is closely related to the cribriformis lamina"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "The brainstem",
+    "options": [
+     "Is related to the occipital scale posteriorly",
+     "Is related to the petrosal pyramid posteriorly",
+     "Is related to the clivus anteriorly",
+     "Gives way exclusevely to the descending white matter tracts",
+     "Goes through to the tentorial incisure"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "Regarding the cranial nerves",
+    "options": [
+     "the facial nerve has an exclusively motor function",
+     "the facial nerve has an exclusively sensory function",
+     "The trigeminal nerve merges at the level of the pons",
+     "The cochleo-vestibular nerve emerges from the cerebello-pontine angle",
+     "The oculomotor nerve emerges from the medulla oblongata"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "The anterior of the midbrain includes",
+    "options": [
+     "The quadrigeminal plate",
+     "The pituitary gland",
+     "The emergence of the glossopharyngeal nerve",
+     "The bulbar olive",
+     "The emergence of the oculomotor nerve"
+    ],
+    "answers": [
+     4
+    ]
+   },
+   {
+    "q": "The floor of the fourth ventricle contains",
+    "options": [
+     "The dentate nuclei",
+     "The interposed nuclei",
+     "The superior colliculi",
+     "The facial colliculi",
+     "The stria medullaris"
+    ],
+    "answers": [
+     3,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "The posterior of the midbrain includes",
+    "options": [
+     "The quadrigeminal plate",
+     "The pituitary gland",
+     "The emergence of the glossopharyngeal nerve",
+     "The bulbar olive",
+     "The emergence of the trochlear nerve"
+    ],
+    "answers": [
+     0,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "The cerebellar white matter",
+    "options": [
+     "Is located within the grey matter",
+     "Is located outside the grey matter",
+     "Is located in the anterior funiculus",
+     "Constitutes the cortico-spinal tract",
+     "None of the above is right"
+    ],
+    "answers": [
+     0
+    ]
+   },
+   {
+    "q": "On a phylogenetic level, the cerebellum is divided into",
+    "options": [
+     "Archeocerebellum/paleocerebellum/novocerebellum",
+     "Archeocerebellum/paleocerebellum",
+     "Archeocerebellum/paleocerebellum/neocerebellum",
+     "Archeocerebellum/neocerebellum",
+     "None of the above is right"
+    ],
+    "answers": [
+     2
+    ]
+   },
+   {
+    "q": "Regarding the pons",
+    "options": [
+     "The pons houses ten of the twelve cranial nerves",
+     "The pons is located in the middle cerebral fossa",
+     "The pons is in close relationhip with the cerebellum",
+     "The pons is connected to the cerebellum through the middle cerebellar peduncle",
+     "The pons the smallest compartment of the brainstem"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "Regarding the medulla oblongata",
+    "options": [
+     "The medulla oblongata is also called the bulb",
+     "The medulla oblongata is in contact with greater sphenoidal wing",
+     "The medulla oblongata is in contact with the pars basilaris",
+     "The medulla oblongata has on its anterior face the basilar groove",
+     "The medulla oblongata goes through the foramen magnum"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "The vagus nerve",
+    "options": [
+     "Is also called the pneumogastric nerve",
+     "Emerges from the anterolateral sulcus of the bulb",
+     "Emerges behind the bulbar olive",
+     "Runs through the foramen ovale",
+     "Runs through the jugular foramen"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "The brainstem is made of",
+    "options": [
+     "The subthalamic nucleus",
+     "The pulvinar",
+     "The midbrain",
+     "The pons",
+     "The pituitary gland"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "- the closure of the neural tube will take place around :",
+    "options": [
+     "the 24th day",
+     "The 25th day",
+     "The 26th day",
+     "The 27th day",
+     "The 28th day"
+    ],
+    "answers": [
+     1
+    ]
+   },
+   {
+    "q": "In transversal transformation of the neural tube The ventral wall: (the neuroblasts) will give :",
+    "options": [
+     "Neurovegetative formations",
+     "the motor neurons from which the cranial and spinal nerves leave.",
+     "Sensitive formations",
+     "Sympathic chain",
+     "craniospinal ganglia"
+    ],
+    "answers": [
+     1
+    ]
+   },
+   {
+    "q": "The central nervous system (CNS) is composed of :",
+    "options": [
+     "Brain",
+     "Spinal cord",
+     "Peripheric nerves",
+     "Cranial nerves",
+     "Cerebellum"
+    ],
+    "answers": [
+     0,
+     1,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "The 3 membanes protecting the brain are :",
+    "options": [
+     "Periost",
+     "Dura mater",
+     "Pia mater",
+     "Membrana tectoria",
+     "Arachnoid"
+    ],
+    "answers": [
+     1,
+     2,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "Among the following functions, wich belong to hypothalamus:",
+    "options": [
+     "motricity",
+     "sensitivity",
+     "Balance",
+     "homeostasis",
+     "hearing"
+    ],
+    "answers": [
+     3
+    ]
+   },
+   {
+    "q": "Hypothalamus is in relation with:",
+    "options": [
+     "the 3rd Ventricle",
+     "the 4th Ventricle",
+     "the pituitary",
+     "the corpus callosum",
+     "the spinal cord"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "the roles of the pituitary are",
+    "options": [
+     "Alternating day/night",
+     "regulation of diuresis",
+     "coordination of movement",
+     "regulation of temperature",
+     "the regulation of lactation"
+    ],
+    "answers": [
+     1,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "The pituitary lodge",
+    "options": [
+     "found in the ethmoid bone",
+     "is an osteofibrous compartment",
+     "its bony part is bordered by the crista-galli eminence",
+     "fibrous sheath is composed of dura mater",
+     "encloses the pineal gland"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "the vascularization of the pituitary originates from:",
+    "options": [
+     "the middle cerebral artery",
+     "the anterior cerebral artery",
+     "the posterior cerebral artery",
+     "of the basilar trunk",
+     "directly from the internal carotid artery"
+    ],
+    "answers": [
+     4
+    ]
+   },
+   {
+    "q": "pituitary is in relation with",
+    "options": [
+     "the optic chiasm",
+     "the occipital lobe",
+     "the medulla oblongata",
+     "the 4th ventricle",
+     "the quadrigeminal tubercles"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "the epiphysis cerebri",
+    "options": [
+     "is a neuro-glandular organ",
+     "hanging from the posterior wall of V4",
+     "secretes oxytocin",
+     "also called pituitary gland",
+     "modulates sleep patterns"
+    ],
+    "answers": [
+     0,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "pineal gland is in relation with:",
+    "options": [
+     "the optic chiasm",
+     "pituitary",
+     "the 3rd ventricle",
+     "the corpus callosum",
+     "pallidum"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "pineal gland is made up of:",
+    "options": [
+     "pinealocytes",
+     "astrocytes",
+     "pyramidal cells",
+     "blood capillaries",
+     "collagen fibers"
+    ],
+    "answers": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "the following structures are part of the basal ganglia",
+    "options": [
+     "Caudate nucleus",
+     "Locus Niger",
+     "Lenticular nucleus",
+     "Subthalamic nucleus",
+     "Goll and Burdach"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "the subthalamic nucleus is mainly involved in:",
+    "options": [
+     "The medial lemniscal pathway",
+     "The lateral lemniscus pathway",
+     "the auditory pathways",
+     "the extrapyramidal pathway",
+     "the cerebellar pathways"
+    ],
+    "answers": [
+     3
+    ]
+   },
+   {
+    "q": "the Thalamus is in relation with:",
+    "options": [
+     "the pons",
+     "the medulla oblongata",
+     "The hypothalamus",
+     "the 3rd ventricle",
+     "the internal capsule"
+    ],
+    "answers": [
+     2,
+     3,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "the Pulvinar",
+    "options": [
+     "is the posterior nucleus of the thalamus",
+     "is a visual relay",
+     "is an auditory relay",
+     "is an olfactory relay",
+     "is a taste relay"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "Cerebral arterial vascularization is provided by",
+    "options": [
+     "the 2 external carotid arteries",
+     "the 2 subclavian arteries",
+     "the 2 internal carotid arteries in front",
+     "the 2 vertebral arteries behind",
+     "directly by the arch of the aorta in front"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "the Willis’circle is composed by:",
+    "options": [
+     "the posterior communicating artery",
+     "the anterior communicating artery",
+     "the anterior cerebral artery",
+     "the posterior cerebral artery",
+     "the calloso-marginal artery"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "The Willis’ circle",
+    "options": [
+     "is a vascular support system",
+     "the arteries coming from the circle are collaterals",
+     "presents a single anatomical variety",
+     "is essential for brain resources",
+     "located under the brain in the skull base"
+    ],
+    "answers": [
+     0,
+     3,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "the Pain tract goes in:",
+    "options": [
+     "the medial lemniscal pathway",
+     "the lateral lemniscus pathway",
+     "the extra-lemniscal pathway",
+     "the pyramid way",
+     "the extrapyramidal pathway"
+    ],
+    "answers": [
+     2
+    ]
+   },
+   {
+    "q": "Voluntary motor control is ensured by:",
+    "options": [
+     "the extra-lemniscal apthway",
+     "the medial lemniscal pathway",
+     "the lateral lemniscus pathway",
+     "the pyramid way",
+     "the extrapyramidal way"
+    ],
+    "answers": [
+     3
+    ]
+   },
+   {
+    "q": "the medial lemniscal pathway",
+    "options": [
+     "carries precise tactile sensory impulses",
+     "arises from the nuclei of Goll and Burdach",
+     "crosses the midline at the bulb",
+     "takes over at the Pulvinar",
+     "carries auditory sensory input"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "the vascularization of the cerebellum is ensured by",
+    "options": [
+     "the vertebrobasilar system",
+     "the carotid system",
+     "the anterior communicating arteries",
+     "the external carotid",
+     "the anterior cerebral artery"
+    ],
+    "answers": [
+     0
+    ]
+   },
+   {
+    "q": "The central nervous system is consisted by:",
+    "options": [
+     "The cerebrum",
+     "The spinal cord",
+     "The brainstem",
+     "Cranial nerves",
+     "The cerebellum"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "The frontal lobe is separated from the parietal lobe by:",
+    "options": [
+     "Lateral sulcus",
+     "Calcarine sulcus",
+     "central sulcus",
+     "parieto-occipital sulcus",
+     "Callosal sulcus"
+    ],
+    "answers": [
+     2
+    ]
+   },
+   {
+    "q": "The lobe of the insula is located at the:",
+    "options": [
+     "lateral sulcus",
+     "Calcarine sulcus",
+     "Central sulcus",
+     "Parieto occipital sulcus",
+     "Callosal sulcus"
+    ],
+    "answers": [
+     2
+    ]
+   },
+   {
+    "q": "The lateral ventricle communicates with the third ventricle by",
+    "options": [
+     "Aqueduct of Sylvius",
+     "Foramen of Monro",
+     "Foramen magnum",
+     "Foramen ovale",
+     "Jugular foramen"
+    ],
+    "answers": [
+     1
+    ]
+   }
+  ]
  },
  {
   "id": "anat3-mock-2026",
@@ -14587,6 +15373,461 @@ SINA.papers = [
    {
     "label": "Open the correction (PDF)",
     "url": "https://drive.google.com/file/d/1Pij5LGA-Hv4Sdl7tLUnG74oR7OS2m0OR/view?usp=drivesdk"
+   }
+  ],
+  "questions": [
+   {
+    "q": "The subdural hematoma:",
+    "options": [
+     "Is typically crescent shaped",
+     "Is a collection of blood accumulating between the dura and the arachnoid",
+     "Is usually caused by arterial bleeding",
+     "Can cause a mass effect with herniation"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "Intra-cerebral hemorrhage:",
+    "options": [
+     "Is usually caused by cortical venous bleeding",
+     "It can be non-traumatic",
+     "Can complicate an ischemic stroke",
+     "Can be classified by location"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "The lateral sulcus:",
+    "options": [
+     "Run obliquely from superior to inferior",
+     "Separates the frontal and temporal lobes",
+     "Is seen in the median sagittal plane",
+     "Separates frontal from parietal"
+    ],
+    "answers": [
+     1
+    ]
+   },
+   {
+    "q": "Brodie’s abscess:",
+    "options": [
+     "Is called subacute osteomyelitis",
+     "May persist for many months",
+     "Sequestrum can be seen",
+     "Is a lytic lesion in an oval configuration that is oriented along the axis of the bone"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "Ewing’s sarcoma:",
+    "options": [
+     "Is characterized by the absence of extension towards the soft parts",
+     "Often manifests as pure moth-eaten osteolysis",
+     "Typically has central diaphyseal shape",
+     "Mainly affects boys"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "Incomplete fractures:",
+    "options": [
+     "The cortex can be buckled or bowing",
+     "Can be comminuted",
+     "Are usually encountered in children",
+     "Can be transversal"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "Greenstick fracture:",
+    "options": [
+     "The fracture is incomplete",
+     "Usually encountered in adults",
+     "Usually metaphyseal",
+     "Occur in tandem with angulation"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "Salter-Harris classification:",
+    "options": [
+     "The type 1 is often made at a later date",
+     "The fracture line passes through the physis",
+     "Is a diaphyseal fracture classification",
+     "The fracture type V results from compressive force"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "Salter-Harris type IV:",
+    "options": [
+     "Involved both diaphysis and the growth plate",
+     "Is the most common growth plate fracture",
+     "Most commonly seen in distal humerus and tibia",
+     "Is horizontally oriented fracture"
+    ],
+    "answers": [
+     2
+    ]
+   },
+   {
+    "q": "Chronic osteomyelitis:",
+    "options": [
+     "Manifested by a normal appearance of the bone",
+     "May cause bone deformities",
+     "Does not give skin fistulas",
+     "Accompanied by sequesters on the scanner"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "Depressed skull fractures:",
+    "options": [
+     "Can lead to pneumocephalus",
+     "Rarely need direct management",
+     "Result in skull vault being folded inward to the cerebellar parenchyma",
+     "Usually the result of high energy impact"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "The displacement in a fracture:",
+    "options": [
+     "The off ended is a variant of translation displacement",
+     "Is described in terms of proximal fragments to the body",
+     "Can be specific in a single plane on x-ray",
+     "Rotation is easy to appreciate on an x-ray"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "What is the infratentorial compartment composed of?",
+    "options": [
+     "Prepontine cistern",
+     "Fourth ventricle",
+     "Falx cerebri",
+     "Pineal gland"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "Salter Harris Type 2:",
+    "options": [
+     "Separates two small fragments of bone",
+     "Results of shearing or avulsion force",
+     "Involves both metaphysis and the growth plate",
+     "Usually seen in adults"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "A bone lesion is considered non-aggressive when it:",
+    "options": [
+     "Is osteolytic type 1B",
+     "Is osteolytic type 1C",
+     "Extends to joints",
+     "Does not contain periosteal reaction"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "The lenticular nucleus is:",
+    "options": [
+     "Between internal and external capsule",
+     "Is considered as grey matter",
+     "Composed of the pallidum in the external part",
+     "Is attached to the third ventricle"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "A periosteal reaction is aggressive when it is:",
+    "options": [
+     "Unilamellar",
+     "Multilamellar",
+     "Spiculate",
+     "Compact"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "Osteochondroma:",
+    "options": [
+     "Is most often metaphyseally located",
+     "Located mainly in long bones",
+     "Is topped by radiotransparent cartilaginous cap",
+     "Does not continue with the rest of the bone"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "The swirl sign:",
+    "options": [
+     "Is a collection in the subdural space",
+     "It represents unclotted blood",
+     "Is typically hyperdense and homogenous",
+     "Is a predictor of hematoma expansion"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "Osteoid osteoma:",
+    "options": [
+     "Can be located at the level of the skull and sternum",
+     "The nidus is a centric punctiform calcification",
+     "The nidus must be visible to confirm the diagnosis",
+     "The sclerotic reaction is around the osteolytic image"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "Which of the following are good quality criteria for exploring bone fractures in radiography?",
+    "options": [
+     "Projection should be in two orthogonal planes",
+     "The displacement should be on a single plane",
+     "Projection should include two joints infra and supra",
+     "Projection should include face and profile"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "The extradural hematoma:",
+    "options": [
+     "Is usually caused by cortical venous bleeding",
+     "Is typically biconvex and lentiform",
+     "Is most frequently beneath the squamous part of the temporal bone",
+     "Can cause a mass effect with herniation"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "To study a bone fracture, we have to specify:",
+    "options": [
+     "If the fracture is complete or incomplete",
+     "The location",
+     "Displacement",
+     "If the fracture is recent"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "The prepontine cistern:",
+    "options": [
+     "Is in the supratentorial compartment",
+     "Is a cavity filled with CSF",
+     "Is also called the cisterna magna",
+     "Is a subarachnoid space located in front of the brainstem"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "Osteoarthritis:",
+    "options": [
+     "Plain radiography is the most commonly used modality to assess diagnosis",
+     "The scoring system used to assess the severity is the Salter and Harris classification",
+     "Located mainly in the hands",
+     "The loss of joint cartilage is usually uniform"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "Osteosarcoma:",
+    "options": [
+     "Most often results in mixed type lesions",
+     "May give discontinuous periosteal reaction with Codman’s triangle",
+     "Mainly affects flat bones",
+     "Can cause lung metastases"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "Buckle fracture:",
+    "options": [
+     "Also known as bowing fracture",
+     "Distinct fracture line is seen",
+     "Radiography can show a subtle deformity of the bone marrow",
+     "Also known as torus fracture"
+    ],
+    "answers": [
+     3
+    ]
+   },
+   {
+    "q": "Insufficiency fractures are:",
+    "options": [
+     "Seen when the entire skeleton is weak due to metabolic or genetic abnormalities",
+     "Considered pathological fractures",
+     "Seen in normal bones",
+     "Seen in abnormal stresses like running"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "The Fisher scale:",
+    "options": [
+     "Is useful in predicting the occurrence of cerebral vasospasms",
+     "Is a classification of subarachnoid hemorrhage on CT scan",
+     "There is no intraventricular hemorrhage in grade 3",
+     "The grade 4 is the most severe one"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "Osteomyelitis:",
+    "options": [
+     "Is an infection of the periosteum, cortex, bone marrow from a nearby soft tissue infection",
+     "Is secondary to septicemia",
+     "In the 3rd phase, the interruption of bone vascularity leads to bone necrosis",
+     "The first phase is called subperiosteal abscess"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
    }
   ]
  },
@@ -22481,6 +23722,266 @@ SINA.papers = SINA.papers.concat([
    {
     "label": "Open the correction (PDF)",
     "url": "https://drive.google.com/file/d/13RIgVvpYuLSUwNpCmXNT6BisU1PzhQIT/view?usp=drivesdk"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Which cell type is the most abundant in chronic inflammation?",
+    "options": [
+     "Basophils",
+     "Eosinophils",
+     "Neutrophils",
+     "Macrophages"
+    ],
+    "answers": [
+     3
+    ]
+   },
+   {
+    "q": "Which pigments are classified as endogenous?",
+    "options": [
+     "Melanin",
+     "Carbon particles in smokers",
+     "Hemosiderin (Iron-derived)",
+     "Tattoo Ink"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "What is the role of opsonins in phagocytosis?",
+    "options": [
+     "To enhance pathogen recognition and engulfment",
+     "To degrade the extracellular matrix",
+     "To inhibit neutrophil migration",
+     "To induce fever"
+    ],
+    "answers": [
+     0
+    ]
+   },
+   {
+    "q": "What is the role of caspase enzymes in apoptosis?",
+    "options": [
+     "Repair DNA damage",
+     "Prevent inflammation",
+     "Dismantle the cell into apoptotic bodies",
+     "Promote cell survival"
+    ],
+    "answers": [
+     2
+    ]
+   },
+   {
+    "q": "What is the primary function of phagocytosis in acute inflammation?",
+    "options": [
+     "To induce fever",
+     "To engulf and destroy pathogens",
+     "To produce antibodies",
+     "To activate complement proteins"
+    ],
+    "answers": [
+     1
+    ]
+   },
+   {
+    "q": "What are the two types of complicated atherosclerosis?",
+    "options": [
+     "Plaque rupture with thrombosis",
+     "Plaque ulceration with embolism",
+     "Isolated calcification",
+     "Inflammation without stenosis"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "Which of the following diseases is associated with excessive apoptosis?",
+    "options": [
+     "Cancer",
+     "Viral infections",
+     "Alzheimer’s disease",
+     "Autoimmune diseases"
+    ],
+    "answers": [
+     2
+    ]
+   },
+   {
+    "q": "What are the two main mechanisms of edema in heart failure?",
+    "options": [
+     "Increased hydrostatic pressure",
+     "Decreased capillary permeability",
+     "Decreased oncotic pressure due to hypoalbuminemia",
+     "Lymphatic obstruction"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "What distinguishes benign tumors from malignant tumors?",
+    "options": [
+     "Malignant tumors can invade surrounding tissues",
+     "Benign tumors metastasize",
+     "Benign tumors are well-differentiated",
+     "Malignant tumors have a capsule"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "What are the primary characteristics of chronic inflammation?",
+    "options": [
+     "Prolonged duration with tissue destruction and repair",
+     "Absence of immune cells",
+     "Rapid resolution within days",
+     "Predominance neutrophils"
+    ],
+    "answers": [
+     0
+    ]
+   },
+   {
+    "q": "Features of hypertrophy include:",
+    "options": [
+     "Increase in cell number",
+     "Seen interminable differentiated cells (e.g., cardiomyocytes)",
+     "Always reversible",
+     "Increase in cell size"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "Which cell type is the first to arrive at the site of acute inflammation?",
+    "options": [
+     "Eosinophils",
+     "Lymphocytes",
+     "Neutrophils",
+     "Macrophages"
+    ],
+    "answers": [
+     2
+    ]
+   },
+   {
+    "q": "Which of the following is a common cause of chronic inflammation?",
+    "options": [
+     "Acute viral infection resolving in 7 days",
+     "Persistent infection (e.g. Mycobacterium Tuberculosis)",
+     "Transient allergic reaction",
+     "Minor abrasion"
+    ],
+    "answers": [
+     1
+    ]
+   },
+   {
+    "q": "What are the consequences of cholesterol accumulation in cells?",
+    "options": [
+     "Enhanced mitochondrial function",
+     "Increased collagen synthesis",
+     "Xanthomas in hyperlipidemia",
+     "Formation of foam cells in atherosclerosis"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "Which viruses are linked to cancer?",
+    "options": [
+     "HPV (Human Papilloma Virus)",
+     "Epstein-Barr Virus (EBV)",
+     "Influenza virus",
+     "Hepatitis A virus"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "Which of the following is true about Barrett’s Esophagus?",
+    "options": [
+     "Squamous epithelium replaces columnar epithelium",
+     "Caused by chronic acid reflux",
+     "Always progresses to cancer",
+     "Increased risk of adenocarcinoma"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "What are the key characteristics of a malignant tumor?",
+    "options": [
+     "Slow growth and well-defined borders",
+     "Poor differentiation and rapid growth",
+     "Encapsulation and localized spread",
+     "Invasive growth and metastases"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
+   },
+   {
+    "q": "Which of the following is a key morphological feature of apoptosis?",
+    "options": [
+     "Membrane rupture",
+     "Inflammation",
+     "Cell swelling",
+     "Chromatin condensation"
+    ],
+    "answers": [
+     3
+    ]
+   },
+   {
+    "q": "Tumor suppressor genes:",
+    "options": [
+     "Promote cell growth when mutated",
+     "Are considered “guardians of the genome”",
+     "Include TP53 and RB",
+     "Are dominant in function"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers"
    }
   ]
  },

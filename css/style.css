@@ -228,8 +228,8 @@ svg.orbit { width: 100%; height: auto; display: block; touch-action: manipulatio
 .chips button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .fcard { background: var(--surface); border: 1px solid var(--line-strong); border-radius: 16px; padding: 1.2rem 1.3rem; min-height: 15rem; }
 .fcard .kind { font-size: 0.85rem; color: var(--muted); font-weight: 600; margin-bottom: 0.6rem; }
-.fcard .front { font-family: var(--serif); font-size: 1.3rem; line-height: 1.35; }
-.fcard .back { margin-top: 1rem; padding-top: 1rem; border-top: 1px dashed var(--line-strong); }
+.fcard .front { font-family: var(--serif); font-size: 1.3rem; line-height: 1.35; text-align: center; }
+.fcard .back { margin-top: 1rem; padding-top: 1rem; border-top: 1px dashed var(--line-strong); text-align: center; }
 .fcard .back p { margin: 0; }
 .fcard .diagram-box { border: 0; padding: 0; background: transparent; margin-top: 0.6rem; }
 .progress-line { color: var(--muted); font-size: 0.92rem; }
@@ -2369,11 +2369,11 @@ body:has(.qdock) .to-top { bottom: calc(1.2rem + 4.3rem); }
 .fcard.anki .back { font-family: Arial, "Helvetica Neue", sans-serif; text-align: center; }
 .fcard .cl { font-weight: 700; color: #1d4ed8; }
 [data-theme="dark"] .fcard .cl { color: #4297f9; }
-.ak-x { border-top: 1px solid var(--line-strong); margin-top: .9rem; padding-top: .7rem; font-size: 1rem; line-height: 1.5; text-align: left; }
+.ak-x { border-top: 1px solid var(--line-strong); margin-top: .9rem; padding-top: .7rem; font-size: 1rem; line-height: 1.5; text-align: center; }
 .ak-x p { margin: 0; }
-.ak-x ul { margin: 0; padding-left: 1.1rem; }
+.ak-x ul { display: inline-block; text-align: left; margin: 0; padding-left: 1.1rem; }
 .ak-x li { margin: .2rem 0; }
-.ak-img { display: block; max-width: 100%; max-height: 18rem; margin: .9rem auto 0; border-radius: 8px; background: #fff; }
+.ak-img { display: block; max-width: 100%; max-height: min(520px, 46vh); margin: .9rem auto 0; border: 1px solid var(--line-strong); border-radius: 8px; background: #fff; }
 .deck-tools .fc-fs { width: 44px; min-height: 44px; padding: 0; display: inline-grid; place-items: center; margin-left: auto; }
 .deck-tools .fc-fs svg { width: 18px; height: 18px; }
 body.fc-full { overflow: hidden; }
@@ -2400,6 +2400,8 @@ body.fc-full #app, body.fc-full #app > *, body.fc-full .fc-panel { transform: no
 .hm-fut { background: transparent; box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--ink) 35%, var(--bg)); }
 /* high-yield words on flashcards (==text== in the card) */
 .hy { color: #b42318; }
+.fcard .hy { color: #1d4ed8; }                       /* on a flashcard the emphasis is blue, like the cloze answer */
+[data-theme="dark"] .fcard .hy { color: #4297f9; }
 [data-theme="dark"] .hy { color: #ff8a80; }
 /* the "why" under the answer, styled like the AnKing note type: navy italic, magenta at night */
 .fcard.anki .ak-x { color: #1e3a8a; font-style: italic; font-size: .92rem; }

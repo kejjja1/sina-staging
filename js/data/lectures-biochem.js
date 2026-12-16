@@ -33130,13 +33130,6 @@ SINA.lectures["biochem-spe"] = {
    "front": "Next test after a monoclonal peak?",
    "back": "Immunofixation: anti-G, A, M, κ, λ antibodies on 6 tracks identify the Ig type",
    "extra": "Typing matters because diseases differ (<b>Kahler/myeloma</b>, <b>Waldenström</b>) and so does treatment"
-  },
-  {
-   "id": "s36vrn6o",
-   "type": "text",
-   "front": "Indications for protein electrophoresis?",
-   "back": "High serum protein, unexplained high ESR, recurrent bacterial infections, bone pain/hypercalcaemia (myeloma), suspected inflammation, suspected cirrhosis",
-   "extra": "It <b>orients</b> diagnosis and follow-up; it does not confirm"
   }
  ],
  "deeper": [
@@ -37744,20 +37737,6 @@ SINA.lectures["biochem-lipids"] = {
    "extra": "Apo AI and Apo B are added when TG is high or results are hard to interpret; <b>VLDL is not part</b> of the routine profile"
   },
   {
-   "id": "s36vrmjm",
-   "type": "text",
-   "front": "Sampling conditions for a lipid profile?",
-   "back": "≥ 12 h fast, rest 15 min, no haemolysis, dry or heparin tube, away from acute illness (wait 3–4 months after MI)",
-   "extra": "Meals, acute infection, hepatitis, infarction and surgery all <b>temporarily change lipids</b>"
-  },
-  {
-   "id": "s36vrmjo",
-   "type": "text",
-   "front": "Serum appearance and meaning?",
-   "back": "Clear: normal (but can hide hypercholesterolaemia)<br>Lactescent / creamy layer: chylomicrons<br>Cloudy/opalescent: VLDL or IDL<br>Cloudy + creamy supernatant: VLDL + chylomicrons",
-   "extra": "• Clear : because cholesterol-rich <b>LDL is too small</b> to scatter light <br>• Creamy layer : because <b>chylomicrons float</b> <br>• Opalescent : because <b>VLDL scatter light</b> but stay mixed"
-  },
-  {
    "id": "s36vrmjq",
    "type": "text",
    "front": "Reference values: TG, total cholesterol, HDL?",
@@ -41421,7 +41400,8 @@ SINA.lectures["biochem-calcium"] = {
    "id": "x1",
    "type": "text",
    "front": "Distribution of serum calcium?",
-   "back": "50% diffusible (45% ionised, 5% complexed), 50% protein-bound (80% on albumin)."
+   "back": "50% diffusible (45% ionised, 5% complexed), 50% protein-bound (80% on albumin).",
+   "img": "files/cards/biochem-calcium/sina_b12_06.jpg"
   },
   {
    "id": "x2",
@@ -41496,13 +41476,6 @@ SINA.lectures["biochem-calcium"] = {
    "back": "Kidney. Reabsorbs 95% of filtered calcium and 90% of filtered phosphate."
   },
   {
-   "id": "s36vrn6q",
-   "type": "text",
-   "front": "Vital roles of calcium vs phosphorus (besides bone)?",
-   "back": "Calcium: neuromuscular excitability, enzymes, membrane transport, hormone action, clotting<br>Phosphorus: activating molecules (sugar phosphates), ATP, enzyme regulation, phospholipids/nucleic acids, acid–base buffer",
-   "extra": "Calcium is a <b>signal</b>; phosphate is a <b>building block and energy carrier</b>"
-  },
-  {
    "id": "s36vrn6s",
    "type": "text",
    "front": "3 organs and 3 hormones regulating Ca–P balance?",
@@ -41524,26 +41497,11 @@ SINA.lectures["biochem-calcium"] = {
    "extra": "These periods <b>build or lose bone</b> fast"
   },
   {
-   "id": "s36vrn6x",
-   "type": "text",
-   "front": "Body calcium distribution and forms of serum calcium?",
-   "back": "~1 kg; 99% in bone<br>Serum: 50% diffusible (45% ionised + 5% complexed), 50% protein-bound (80% to albumin)",
-   "extra": "Only the <b>ionised</b> fraction is active; protein-bound calcium is not filtered by the kidney",
-   "img": "files/cards/biochem-calcium/sina_b12_06.jpg"
-  },
-  {
    "id": "s36vrn6z",
    "type": "text",
    "front": "Why does serum calcium change with protein level, and how to correct it?",
    "back": "Half of calcium is protein-bound, so low albumin lowers total calcium; corrected Ca = measured Ca (mmol/L) + (40 − albumin g/L)/40",
    "extra": "Correction stops you treating a <b>falsely low</b> total calcium in hypoalbuminaemia (ionised Ca may be normal)"
-  },
-  {
-   "id": "s36vrn71",
-   "type": "text",
-   "front": "Calcium absorption: site and mechanisms?",
-   "back": "Duodenum; active (saturable, calcitriol-dependent, works at low intake) and passive (gradient, takes over above ~600 mg/day)",
-   "extra": "Acid helps <b>dissolve calcium salts</b>, so absorption is best in the duodenum"
   },
   {
    "id": "s36vrn73",
@@ -41594,13 +41552,6 @@ SINA.lectures["biochem-calcium"] = {
    "front": "Other hormones affecting bone (not true regulators)?",
    "back": "Estrogens: ↑ Ca absorption and mineralisation<br>Thyroid hormones: ↑ absorption and bone turnover<br>Cortisol: ↓ mineralisation and absorption",
    "extra": "Explains <b>post-menopausal and steroid-induced osteoporosis</b>"
-  },
-  {
-   "id": "s36vrn7h",
-   "type": "text",
-   "front": "Pre-analytical rules for calcaemia and calciuria?",
-   "back": "Morning, fasting; short loose tourniquet; no EDTA, citrate, oxalate; 24-h urine in plastic or decalcified glass",
-   "extra": "• Tourniquet : because stasis <b>raises proteins → total Ca</b> <br>• No EDTA/citrate/oxalate : because they <b>chelate calcium</b> <br>• Plastic bottle : because glass can <b>release calcium</b>"
   },
   {
    "id": "s36vrn7j",
@@ -45783,13 +45734,6 @@ SINA.lectures["biochem-iron"] = {
    "front": "Hepcidin — role?",
    "back": "Liver hormone induced by high iron; blocks iron exit from enterocytes and macrophages → ↓ plasma iron; low iron → ↓ hepcidin",
    "extra": "It is the <b>master brake</b> on iron entry into blood"
-  },
-  {
-   "id": "s36vrn8i",
-   "type": "text",
-   "front": "3 stages of iron deficiency and WHO anaemia criteria?",
-   "back": "Latent → proven → anaemia; Hb &lt; 120 g/L (women), &lt; 130 g/L (men), microcytic (MCV &lt; 80 fL), hypochromic",
-   "extra": "Stores (ferritin) fall <b>first</b>; Hb falls <b>last</b>"
   },
   {
    "id": "s36vrn8k",
@@ -54309,20 +54253,6 @@ SINA.lectures["biochem-acid-base"] = {
    "front": "Acid vs base (Brønsted)?",
    "back": "Acid: proton donor (AH ⇌ A⁻ + H⁺)<br>Base: proton acceptor",
    "extra": "pH = −log[H⁺]"
-  },
-  {
-   "id": "s36vrmefc1",
-   "type": "cloze",
-   "k": 1,
-   "front": "Henderson–Hasselbalch for bicarbonate: pH = {{c1::6.1}} + log [HCO₃⁻] / ({{c2::0.03}} × PCO₂)",
-   "extra": "Kidneys control the <b>numerator</b> (HCO₃⁻), lungs the <b>denominator</b> (CO₂)"
-  },
-  {
-   "id": "s36vrmefc2",
-   "type": "cloze",
-   "k": 2,
-   "front": "Henderson–Hasselbalch for bicarbonate: pH = {{c1::6.1}} + log [HCO₃⁻] / ({{c2::0.03}} × PCO₂)",
-   "extra": "Kidneys control the <b>numerator</b> (HCO₃⁻), lungs the <b>denominator</b> (CO₂)"
   },
   {
    "id": "s36vrmei",

@@ -3,6 +3,7 @@
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
   { date: "16 December 2026", items: [
+    "Added: a Flashcards page listing every deck, with search, year and semester filters, switches to keep cards out of reviews, and an Anki download of whatever stays on \u2014 plus 1,013 more cards on the January subjects, most carrying the slide they came from.",
     "Added: a slide behind 1,499 more questions, with the lines that carry the answer highlighted.",
     "Added: an explanation on every option of every written question, not only on the right one.",
     "Added: high yield notes on every lecture of every January subject.",

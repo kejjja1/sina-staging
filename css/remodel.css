@@ -541,3 +541,23 @@ body[data-route="home"] header .wordmark { visibility: hidden; pointer-events: n
 
 /* the dot takes the taps for the trace easter egg: a wider hit area on a phone, and no text cursor giving it away */
 .hero-brand .hb-dot { cursor: default; padding: 0 .12em; margin: 0 -.12em; }
+
+/* Flashcards browser */
+.fcb-tools { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin: .6rem 0 .2rem; }
+.fcb-find { flex: 1 1 16rem; min-width: 0; }
+.fcb-find input { width: 100%; padding: .55rem .8rem; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--ink); font: inherit; }
+.fcb-count { margin: .2rem 0 .8rem; }
+.fcb-sub { margin: 0 0 1.4rem; }
+.fcb-sub h2 { font-size: 1.05rem; margin: 0 0 .4rem; }
+.fcb-list, .fcc-list { list-style: none; margin: 0; padding: 0; }
+.fcb-row, .fcc-row { display: flex; align-items: center; gap: .6rem; border-bottom: 1px solid var(--line); }
+.fcb-row a { flex: 1 1 auto; display: flex; justify-content: space-between; gap: .8rem; padding: .62rem .2rem; text-decoration: none; color: inherit; min-width: 0; }
+.fcb-t { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fcb-n, .fcc-i { color: var(--mute); font-size: .86rem; white-space: nowrap; }
+.fcb-row.off .fcb-t, .fcc-row.off .fcc-q { opacity: .45; text-decoration: line-through; }
+.fcc-row { padding: .55rem .2rem; }
+.fcc-i { width: 2rem; text-align: right; }
+.fcc-q { flex: 1 1 auto; min-width: 0; }
+.fcb-sw, .fcc-sw { flex: 0 0 auto; }
+.fcb-sep { width: 1px; align-self: stretch; margin: .25rem .15rem; background: var(--line); }
+.fcb-dl { align-items: center; gap: .6rem; margin: 0 0 1rem; flex-wrap: wrap; }

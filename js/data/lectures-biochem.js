@@ -3787,6 +3787,247 @@ SINA.lectures["biochem-preanalytical"] = {
    "type": "text",
    "front": "How does plasma differ from serum?",
    "back": "Plasma comes from blood taken on an anticoagulant and keeps fibrinogen and the other clotting factors; serum comes from clotted blood, which has used them up. The slide says plasma is serum plus fibrin."
+  },
+  {
+   "id": "s36vrn46",
+   "type": "text",
+   "front": "3 phases of a biological analysis?",
+   "back": "Pre-analytical → analytical → post-analytical",
+   "extra": "• Pre-analytical = every step <b>before the assay</b> (prescription, patient, sampling, transport) <br>• Analytical = the <b>dosage itself</b>, controlled by the biologist <br>• Post-analytical = <b>results and their interpretation</b>",
+   "img": "files/cards/biochem-preanalytical/sina_b01_12.jpg"
+  },
+  {
+   "id": "s36vrn48c1",
+   "type": "cloze",
+   "k": 1,
+   "front": "About {{c1::68%}} of errors in lab results come from the {{c2::pre-analytical}} phase",
+   "extra": "This phase happens largely <b>outside the lab</b>, with many people involved (doctor, patient, nurse, courier), so it is the <b>hardest to control</b>"
+  },
+  {
+   "id": "s36vrn48c2",
+   "type": "cloze",
+   "k": 2,
+   "front": "About {{c1::68%}} of errors in lab results come from the {{c2::pre-analytical}} phase",
+   "extra": "This phase happens largely <b>outside the lab</b>, with many people involved (doctor, patient, nurse, courier), so it is the <b>hardest to control</b>"
+  },
+  {
+   "id": "s36vrn4b",
+   "type": "text",
+   "front": "What is the GBEA?",
+   "back": "<i>Guide de Bonne Exécution des Analyses</i> — a guide for correct lab analyses that is <b>law</b> (mandatory)",
+   "extra": "It sets the requirements the biologist must follow to <b>avoid errors</b> and guarantee result quality; managing non-conformities is also required by it (and ISO 15189)"
+  },
+  {
+   "id": "s36vrn4d",
+   "type": "text",
+   "front": "Two things the clinician must write on the prescription so results can be interpreted?",
+   "back": "Clinical information and the sampling conditions",
+   "extra": "• Clinical information : because many parameters <b>vary with physiology</b> (time, sex, age, pregnancy) <br>• Sampling conditions : because e.g. an <b>infusion</b> can contaminate the sample"
+  },
+  {
+   "id": "s36vrn4f",
+   "type": "text",
+   "front": "Clinical-context examples: which parameter varies with <b>time of day</b>, <b>sex</b>, <b>age</b>, <b>pregnancy</b>?",
+   "back": "Time: cortisol (also thyroid hormones, adrenaline)<br>Sex: sex hormones (testosterone)<br>Age: alkaline phosphatase<br>Pregnancy: ALP ↑, proteins ↓, iron & ferritin ↓",
+   "extra": "• Cortisol : because of its <b>nycthemeral rhythm</b> (it doubles between daily min and max) <br>• Testosterone : because it is <b>higher in men</b> <br>• ALP in children : because <b>growing bone cells</b> produce it → normal in a child, high in an adult <br>• ALP in pregnancy : because <b>hepatic metabolism accelerates</b> for the fetus <br>• Proteins ↓ in pregnancy : because of <b>haemodilution</b> (not a true hypoproteinaemia) <br>• Iron/ferritin ↓ in pregnancy : because the <b>fetus uses them</b>"
+  },
+  {
+   "id": "s36vrn4h",
+   "type": "text",
+   "front": "Patient on an IV infusion — how should blood be taken?",
+   "back": "From the <b>opposite arm</b>, and write on the prescription that the patient is infused and with what (glucose, NaCl…)",
+   "extra": "Blood from the infused vein is <b>contaminated by the infusion fluid</b> (falsely high glucose or sodium, diluted everything else)"
+  },
+  {
+   "id": "s36vrn4j",
+   "type": "text",
+   "front": "4 patient precautions before blood sampling?",
+   "back": "Position, physical activity, fasting, stress",
+   "extra": "• Position : because going from lying to standing shifts water and changes <b>proteins and calcium</b> → sample after <b>15 min rest</b> in the same position <br>• Physical activity : because exercise raises e.g. <b>creatine kinase (×4 after a jog)</b> → <b>12 h rest</b> before sampling <br>• Fasting : because a meal makes serum <b>opalescent</b> and raises lipids → sample <b>7–9 a.m. after ≥ 8 h fast</b> <br>• Stress : because it releases <b>prolactin, adrenaline, cortisol</b>"
+  },
+  {
+   "id": "s36vrn4lc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Ideal sampling: between {{c1::7 and 9 a.m.}}, after fasting at least {{c2::8 hours}}; lipid results can rise by {{c3::21%}} if fasting isn't respected",
+   "extra": "A recent meal makes serum <b>opalescent (lipaemic)</b>; the biologist can't tell this from a pathological hyperlipidaemia unless the prescription says the patient was not fasting"
+  },
+  {
+   "id": "s36vrn4lc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Ideal sampling: between {{c1::7 and 9 a.m.}}, after fasting at least {{c2::8 hours}}; lipid results can rise by {{c3::21%}} if fasting isn't respected",
+   "extra": "A recent meal makes serum <b>opalescent (lipaemic)</b>; the biologist can't tell this from a pathological hyperlipidaemia unless the prescription says the patient was not fasting"
+  },
+  {
+   "id": "s36vrn4lc3",
+   "type": "cloze",
+   "k": 3,
+   "front": "Ideal sampling: between {{c1::7 and 9 a.m.}}, after fasting at least {{c2::8 hours}}; lipid results can rise by {{c3::21%}} if fasting isn't respected",
+   "extra": "A recent meal makes serum <b>opalescent (lipaemic)</b>; the biologist can't tell this from a pathological hyperlipidaemia unless the prescription says the patient was not fasting"
+  },
+  {
+   "id": "s36vrn4p",
+   "type": "text",
+   "front": "Which hormones rise with stress at the time of sampling?",
+   "back": "Prolactin, adrenaline, cortisol",
+   "extra": "They are <b>stress-response hormones</b>, so a stressed patient's result can be different from their usual level"
+  },
+  {
+   "id": "s36vrn4r",
+   "type": "text",
+   "front": "What markings and standards must blood-collection equipment meet?",
+   "back": "Conformity marking (CE in Europe, FDA in the US); norm EN/MN 14820 for single-use equipment; respect the leaflet's limits (expiry date…)",
+   "extra": "Collection devices are <b>in-vitro diagnostic medical devices</b>: if they are not certified or are expired, additives and vacuum may be faulty → wrong results"
+  },
+  {
+   "id": "s36vrn4tc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Tourniquet: place {{c1::7–10 cm}} above the site, not too tight, release within {{c2::1 minute}}; a badly applied tourniquet can raise results by up to {{c3::10%}}",
+   "extra": "Prolonged stasis <b>concentrates proteins and protein-bound substances</b> and can cause <b>haemolysis</b>. If veins are visible or palpable, skip the tourniquet"
+  },
+  {
+   "id": "s36vrn4tc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Tourniquet: place {{c1::7–10 cm}} above the site, not too tight, release within {{c2::1 minute}}; a badly applied tourniquet can raise results by up to {{c3::10%}}",
+   "extra": "Prolonged stasis <b>concentrates proteins and protein-bound substances</b> and can cause <b>haemolysis</b>. If veins are visible or palpable, skip the tourniquet"
+  },
+  {
+   "id": "s36vrn4tc3",
+   "type": "cloze",
+   "k": 3,
+   "front": "Tourniquet: place {{c1::7–10 cm}} above the site, not too tight, release within {{c2::1 minute}}; a badly applied tourniquet can raise results by up to {{c3::10%}}",
+   "extra": "Prolonged stasis <b>concentrates proteins and protein-bound substances</b> and can cause <b>haemolysis</b>. If veins are visible or palpable, skip the tourniquet"
+  },
+  {
+   "id": "s36vrn4x",
+   "type": "text",
+   "front": "Avoid the tourniquet for which parameters?",
+   "back": "Lactate, ammonium, albumin, calcium",
+   "extra": "• Lactate, ammonium : because <b>stasis + local hypoxia</b> makes muscle produce them <br>• Albumin, calcium : because stasis <b>concentrates proteins</b> (and protein-bound calcium)"
+  },
+  {
+   "id": "s36vrn4z",
+   "type": "text",
+   "front": "Why must the order of tubes be respected?",
+   "back": "To avoid <b>carry-over of additives</b> from one tube to the next; never pour blood from one tube into another",
+   "extra": "E.g. EDTA (K-EDTA) carried into a biochemistry tube falsely <b>raises potassium and lowers calcium</b> (EDTA chelates Ca²⁺)"
+  },
+  {
+   "id": "s36vrn51",
+   "type": "text",
+   "front": "Tube colours: citrate, EDTA, heparin, antiglycolytic (fluoride)?",
+   "back": "Citrate: sky blue<br>EDTA: mauve/purple<br>Heparin: green<br>Antiglycolytic: grey",
+   "extra": "• Citrate (blue) : for <b>haemostasis</b>; reversible Ca²⁺ chelation <br>• EDTA (mauve) : for <b>blood count</b>; chelates Ca²⁺ <br>• Heparin (green) : gives <b>plasma</b> for biochemistry <br>• Antiglycolytic (grey) : <b>stops cells consuming glucose</b> → reliable glycaemia"
+  },
+  {
+   "id": "s36vrn53",
+   "type": "text",
+   "front": "Order of blood-collection tubes?",
+   "back": "1. Dry (red/glass) → 2. Citrate (blue) → 3. Serum gel / clot activator (yellow) → 4. Heparin (green) → 5. EDTA (mauve) → 6. Antiglycolytic (grey)",
+   "extra": "The order stops <b>additives being carried into the next tube</b>: clot activator would ruin the citrate tube, and EDTA (last) would falsely raise K⁺ and lower Ca²⁺ in biochemistry tubes",
+   "img": "files/cards/biochem-preanalytical/sina_b01_44.jpg"
+  },
+  {
+   "id": "s36vrn55",
+   "type": "text",
+   "front": "What is internal quality control (IQC)?",
+   "back": "Running control samples of known value on the analyser (automaton) to check that results are accurate",
+   "extra": "It belongs to the <b>analytical</b> phase: if the control result is off, the run is not reliable and patient results are not released"
+  },
+  {
+   "id": "s36vrn57",
+   "type": "text",
+   "front": "Why use tubes with a separator gel?",
+   "back": "The gel separates serum/plasma from the cells",
+   "extra": "• Glucose : otherwise it is <b>consumed by blood cells</b> → falsely low <br>• Potassium : otherwise it <b>leaks out of cells</b> → falsely high <br>• Transport : haemoglobin from lysed cells <b>stays below the gel</b> <br>• Low volume : it <b>maximises serum</b> available"
+  },
+  {
+   "id": "s36vrn59",
+   "type": "text",
+   "front": "Serum vs plasma?",
+   "back": "Plasma = serum + fibrinogen/fibrin (anticoagulated tube); serum = liquid left after clotting (dry tube)",
+   "extra": "Clotting <b>consumes fibrinogen</b>, so serum lacks it"
+  },
+  {
+   "id": "s36vrn5bc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Citrate tube filling: {{c1::1}} volume of citrate for {{c2::4}} volumes of blood; mix gently {{c3::5–10 times}}",
+   "extra": "Under-filling leaves <b>too much citrate</b> → clotting times falsely prolonged; gentle mixing <b>dissolves the additive</b> without haemolysis"
+  },
+  {
+   "id": "s36vrn5bc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Citrate tube filling: {{c1::1}} volume of citrate for {{c2::4}} volumes of blood; mix gently {{c3::5–10 times}}",
+   "extra": "Under-filling leaves <b>too much citrate</b> → clotting times falsely prolonged; gentle mixing <b>dissolves the additive</b> without haemolysis"
+  },
+  {
+   "id": "s36vrn5bc3",
+   "type": "cloze",
+   "k": 3,
+   "front": "Citrate tube filling: {{c1::1}} volume of citrate for {{c2::4}} volumes of blood; mix gently {{c3::5–10 times}}",
+   "extra": "Under-filling leaves <b>too much citrate</b> → clotting times falsely prolonged; gentle mixing <b>dissolves the additive</b> without haemolysis"
+  },
+  {
+   "id": "s36vrn5f",
+   "type": "text",
+   "front": "Last step after sampling (compliance study)?",
+   "back": "Label the tubes <b>immediately after</b> sampling (identity + ID number) and check they match the prescription",
+   "extra": "<b>Identity errors are not rare</b>; any identification error leads to <b>rejection</b> of the sample"
+  },
+  {
+   "id": "s36vrn5h",
+   "type": "text",
+   "front": "Examples of non-conformities that make the lab reject a sample?",
+   "back": "Missing identity or mismatched request number, no ward/stamp, damaged sample, extra tube, unlabelled tube",
+   "extra": "The lab cannot be sure <b>whose blood it is</b> or that it is intact; non-conformities cost about <b>25% of the annual sampling-material budget</b>"
+  },
+  {
+   "id": "s36vrn5jc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Time from sampling to analysis should not exceed {{c1::2 hours}}; if delayed, store at {{c2::4–8 °C}}",
+   "extra": "• Glucose ↓ : because <b>blood cells keep consuming it</b> (slower when cold) <br>• Potassium, transaminases ↑ : because they <b>leak out of cells</b> over time"
+  },
+  {
+   "id": "s36vrn5jc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Time from sampling to analysis should not exceed {{c1::2 hours}}; if delayed, store at {{c2::4–8 °C}}",
+   "extra": "• Glucose ↓ : because <b>blood cells keep consuming it</b> (slower when cold) <br>• Potassium, transaminases ↑ : because they <b>leak out of cells</b> over time"
+  },
+  {
+   "id": "s36vrn5m",
+   "type": "text",
+   "front": "Why transport tubes upright?",
+   "back": "So the clot stays at the bottom",
+   "extra": "Lying or upside down, the clot spreads along the wall or the stopper and <b>serum is not readily available</b>",
+   "img": "files/cards/biochem-preanalytical/sina_b01_54.jpg"
+  },
+  {
+   "id": "s36vrn5o",
+   "type": "text",
+   "front": "Which analyte must be protected from light, and why?",
+   "back": "Bilirubin",
+   "extra": "Light <b>degrades bilirubin</b> → a jaundiced patient's level can falsely look normal (the same principle as <b>phototherapy</b> for neonatal jaundice)"
+  },
+  {
+   "id": "s36vrn5q",
+   "type": "text",
+   "front": "Causes of in-vitro haemolysis?",
+   "back": "Tight/long tourniquet, syringe sampling (turbulence), patient factors (agitation, anaemia, small difficult veins), long transport/storage",
+   "extra": "• Tourniquet : because of <b>stasis</b> <br>• Syringe : because <b>flow and turbulence</b> through needle and plunger break cells → prefer the <b>vacuum system</b> <br>• Difficult veins : because of <b>repeated punctures</b>"
+  },
+  {
+   "id": "s36vrn5s",
+   "type": "text",
+   "front": "Consequences of a haemolysed sample?",
+   "back": "False results (potassium, intracellular enzymes ↑), re-sampling and delayed care, unnecessary tests, slower lab work",
+   "extra": "Red cells contain <b>lots of K⁺ and enzymes (LDH, AST)</b>; when they burst these flood the serum, and free haemoglobin <b>interferes</b> with assays"
   }
  ],
  "deeper": [
@@ -7383,6 +7624,146 @@ SINA.lectures["biochem-adrenal-medulla"] = {
    "type": "text",
    "front": "Pheochromocytoma versus neuroblastoma.",
    "back": "Pheochromocytoma: 90 percent benign, 90 percent adrenal, adults 20 to 50, hypertension (70 percent permanent, 30 percent in fits), excess catecholamines and metanephrines; test plasma metanephrines. Neuroblastoma: malignant, early childhood, adrenal, abdominal or thoracic, non-specific signs, lacks PNMT so dopamine accumulates; test 24-hour urinary dopamine and VMA, plasma NSE."
+  },
+  {
+   "id": "s36vrmrr",
+   "type": "text",
+   "front": "3 catecholamines and which predominates in adult blood?",
+   "back": "Adrenaline (epinephrine), noradrenaline (norepinephrine), dopamine; adrenaline ≈ 80% of adrenal secretion",
+   "extra": "• Adrenaline : is <b>80%</b> of what chromaffin cells store and release <br>• Noradrenaline : is stored mainly in <b>sympathetic nerve endings</b> <br>• Dopamine : acts mainly in the <b>CNS</b>"
+  },
+  {
+   "id": "s36vrmrt",
+   "type": "text",
+   "front": "Why is the adrenal medulla called a 'sympathetic ganglion with endocrine evolution'?",
+   "back": "Embryology: neural crest origin; histology: chromaffin cells clustered around capillaries; physiology: makes the same transmitters as sympathetic neurons",
+   "extra": "It is a <b>modified sympathetic ganglion</b> whose cells release their transmitter <b>into the blood</b> instead of onto a target"
+  },
+  {
+   "id": "s36vrmrv",
+   "type": "text",
+   "front": "Catecholamine synthesis pathway with enzymes?",
+   "back": "Phenylalanine → (phenylalanine hydroxylase) tyrosine → (tyrosine hydroxylase) DOPA → (decarboxylase) dopamine → (dopamine β-hydroxylase) noradrenaline → (PNMT, N-methyl-transferase) adrenaline",
+   "extra": "• Precursor : <b>phenylalanine</b> (essential amino acid), not cholesterol <br>• Feedback step : <b>tyrosine hydroxylase</b> — the rate-limiting step <br>• Last step : <b>methylation</b> of noradrenaline → adrenaline"
+  },
+  {
+   "id": "s36vrmrx",
+   "type": "text",
+   "front": "At which step does negative feedback limit catecholamine synthesis?",
+   "back": "Tyrosine → DOPA (tyrosine hydroxylase)",
+   "extra": "Controlling the <b>first committed, rate-limiting enzyme</b> shuts down the whole pathway"
+  },
+  {
+   "id": "s36vrmrz",
+   "type": "text",
+   "front": "Stimuli for catecholamine secretion (by type)?",
+   "back": "Reflex: hypotension (baroreceptors), hypoxia/hypercapnia (chemoreceptors)<br>Central: hypoglycaemia, hypothermia<br>Intercentral: pain, emotion, stress, exercise",
+   "extra": "All are <b>threats to vital functions</b> that need an immediate sympathetic response; <b>hyperglycaemia is NOT</b> a stimulus"
+  },
+  {
+   "id": "s36vrms1",
+   "type": "text",
+   "front": "Which hormones stimulate catecholamine-synthesis enzymes?",
+   "back": "ACTH (→ DOPA, noradrenaline) and cortisol (→ adrenaline, noradrenaline)",
+   "extra": "Cortisol from the cortex flows <b>through the medulla</b> and induces the enzyme that makes adrenaline (PNMT) — stress axes work together"
+  },
+  {
+   "id": "s36vrms3",
+   "type": "text",
+   "front": "Where does catecholamine feedback act?",
+   "back": "CNS centres, carotids, and the enzyme tyrosine hydroxylase",
+   "extra": "Direct inhibition at the source and at the rate-limiting enzyme prevents <b>overshoot</b>"
+  },
+  {
+   "id": "s36vrms5",
+   "type": "text",
+   "front": "α vs β receptors: which are more numerous, which have higher affinity for adrenaline?",
+   "back": "α are more numerous; β have higher affinity for adrenaline",
+   "extra": "So low adrenaline levels act mostly via <b>β</b> (e.g. vasodilation in muscle); high levels recruit <b>α</b> (vasoconstriction)"
+  },
+  {
+   "id": "s36vrms7",
+   "type": "text",
+   "front": "β1 receptor effects?",
+   "back": "Heart: ↑ force and rate; adipose tissue: lipolysis",
+   "extra": "• Heart : <b>positive inotropy and chronotropy</b> <br>• Adipose : <b>lipolysis</b> releases fuel"
+  },
+  {
+   "id": "s36vrms9",
+   "type": "text",
+   "front": "β2 receptor effects (as taught)?",
+   "back": "Bronchodilation, uterine relaxation, intestinal/urinary/vascular smooth-muscle relaxation, liver glycogenolysis, renin secretion, mydriasis, bladder wall relaxation",
+   "extra": "• Bronchodilation → <b>β2-agonists in asthma</b> <br>• Uterine relaxation → <b>β2-mimetics for premature labour</b> <br>• Bladder wall relaxation → use in <b>urinary incontinence</b> <br>• Mydriasis, renin : listed under β2 in the lecture (textbooks put mydriasis under α1 and renin under β1)"
+  },
+  {
+   "id": "s36vrmsb",
+   "type": "text",
+   "front": "α1 vs α2 receptor effects?",
+   "back": "α1: vasoconstriction (skin, mucosa, kidney, viscera), sphincter contraction<br>α2: on nerve terminals, inhibits noradrenaline release",
+   "extra": "α2 is a <b>presynaptic brake</b> (negative feedback); α1 is the classic <b>pressor</b> receptor"
+  },
+  {
+   "id": "s36vrmsd",
+   "type": "text",
+   "front": "Cardiovascular effects of catecholamines?",
+   "back": "+ chronotropy, + inotropy, ↑ venous return, vasodilation in active beds (muscle, coronary) and vasoconstriction in inactive beds (splanchnic, renal, skin) → ↑ CO, ↑ BP, ↑ myocardial O₂ use",
+   "extra": "Blood is <b>redirected to where it is needed</b> for fight or flight"
+  },
+  {
+   "id": "s36vrmsf",
+   "type": "text",
+   "front": "Effect of catecholamines on glands?",
+   "back": "Inhibit all secretions (gastric, nasal, salivary, pancreatic…) <b>except sweat</b>",
+   "extra": "That is why fear gives a <b>dry mouth and sweating</b>"
+  },
+  {
+   "id": "s36vrmsh",
+   "type": "text",
+   "front": "Metabolic effects of catecholamines?",
+   "back": "Muscle glycogenolysis, inhibition of insulin, lipolysis, hyperkalaemia, thermogenesis",
+   "extra": "• Muscle &gt; liver glycogenolysis : so <b>little effect on glycaemia</b> <br>• Lipolysis : releases <b>fatty acids</b> as fuel <br>• Thermogenesis : ↑ metabolism + <b>skin vasoconstriction</b> limits heat loss <br>• NOT lipogenesis : catecholamines are <b>catabolic</b>"
+  },
+  {
+   "id": "s36vrmsj",
+   "type": "text",
+   "front": "2 ways catecholamines are inactivated?",
+   "back": "Re-uptake into nerve endings; chemical breakdown by COMT (~70%, methylation) and MAO (~20%, deamination)",
+   "extra": "• Uptake : stores them in vesicles, <b>protected from breakdown</b> <br>• COMT : degrades <b>circulating</b> catecholamines → metanephrine, normetanephrine <br>• MAO : degrades <b>noradrenaline in nerve endings</b>"
+  },
+  {
+   "id": "s36vrmslc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Main urinary catecholamine metabolite: {{c1::VMA (vanillylmandelic acid)}} ≈ {{c2::80%}}; methoxylated derivatives {{c3::10–15%}}; free catecholamines ~5%",
+   "extra": "COMT and MAO products are conjugated in the liver and end mostly as <b>VMA</b>, so VMA dominates 24-h urine"
+  },
+  {
+   "id": "s36vrmslc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Main urinary catecholamine metabolite: {{c1::VMA (vanillylmandelic acid)}} ≈ {{c2::80%}}; methoxylated derivatives {{c3::10–15%}}; free catecholamines ~5%",
+   "extra": "COMT and MAO products are conjugated in the liver and end mostly as <b>VMA</b>, so VMA dominates 24-h urine"
+  },
+  {
+   "id": "s36vrmslc3",
+   "type": "cloze",
+   "k": 3,
+   "front": "Main urinary catecholamine metabolite: {{c1::VMA (vanillylmandelic acid)}} ≈ {{c2::80%}}; methoxylated derivatives {{c3::10–15%}}; free catecholamines ~5%",
+   "extra": "COMT and MAO products are conjugated in the liver and end mostly as <b>VMA</b>, so VMA dominates 24-h urine"
+  },
+  {
+   "id": "s36vrmsp",
+   "type": "text",
+   "front": "Pheochromocytoma vs neuroblastoma?",
+   "back": "Pheo: adults 20–50 y, 90% benign, 90% adrenal medulla, hypertension (70% permanent, 30% paroxysmal)<br>Neuroblastoma: early childhood, malignant, 1/3 adrenal, 1/3 abdominal sympathetic chain, 1/3 thorax/neck",
+   "extra": "• Pheo HTN : because of <b>excess catecholamines</b> and methoxylated metabolites <br>• Neuroblastoma : lacks <b>PNMT</b> → <b>dopamine accumulates</b>; symptoms non-specific"
+  },
+  {
+   "id": "s36vrmsr",
+   "type": "text",
+   "front": "Biological tests: pheochromocytoma vs neuroblastoma?",
+   "back": "Pheo: plasma metanephrines (first line)<br>Neuroblastoma: 24-h urine dopamine + VMA; plasma NSE (tumour marker)",
+   "extra": "Pheo tumours continuously make <b>methoxylated metabolites</b> (high sensitivity); neuroblastoma makes <b>dopamine</b>"
   }
  ],
  "deeper": [
@@ -10377,6 +10758,111 @@ SINA.lectures["biochem-insulin"] = {
    "type": "text",
    "front": "How is diabetes diagnosed and monitored?",
    "back": "Diagnosis: fasting glucose, HbA1c (HPLC), glycosuria and ketonuria, oral glucose tolerance test for prediabetes. Monitoring: fasting and postprandial glucose monthly, HbA1c every 2 to 3 months, fructosamine every 15 days if haemoglobinopathy, urine strips, lipid profile, microalbuminuria, creatinine and urea."
+  },
+  {
+   "id": "s36vrmlw",
+   "type": "text",
+   "front": "Insulin: source and key role?",
+   "back": "β cells of the islets of Langerhans; regulation of energy substrates — the <b>only hypoglycaemic hormone</b>",
+   "extra": "Every other glucose-regulating hormone (glucagon, cortisol, adrenaline, GH) <b>raises</b> glucose"
+  },
+  {
+   "id": "s36vrmlyc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Insulin structure: A chain {{c1::21}} aa, B chain {{c2::30}} aa, {{c3::2}} interchain + {{c4::1}} intrachain (A) disulphide bridges; gene on chromosome {{c5::11}}",
+   "extra": "Three S–S bridges in total hold the two chains in the active shape"
+  },
+  {
+   "id": "s36vrmlyc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Insulin structure: A chain {{c1::21}} aa, B chain {{c2::30}} aa, {{c3::2}} interchain + {{c4::1}} intrachain (A) disulphide bridges; gene on chromosome {{c5::11}}",
+   "extra": "Three S–S bridges in total hold the two chains in the active shape"
+  },
+  {
+   "id": "s36vrmlyc3",
+   "type": "cloze",
+   "k": 3,
+   "front": "Insulin structure: A chain {{c1::21}} aa, B chain {{c2::30}} aa, {{c3::2}} interchain + {{c4::1}} intrachain (A) disulphide bridges; gene on chromosome {{c5::11}}",
+   "extra": "Three S–S bridges in total hold the two chains in the active shape"
+  },
+  {
+   "id": "s36vrmlyc4",
+   "type": "cloze",
+   "k": 4,
+   "front": "Insulin structure: A chain {{c1::21}} aa, B chain {{c2::30}} aa, {{c3::2}} interchain + {{c4::1}} intrachain (A) disulphide bridges; gene on chromosome {{c5::11}}",
+   "extra": "Three S–S bridges in total hold the two chains in the active shape"
+  },
+  {
+   "id": "s36vrmlyc5",
+   "type": "cloze",
+   "k": 5,
+   "front": "Insulin structure: A chain {{c1::21}} aa, B chain {{c2::30}} aa, {{c3::2}} interchain + {{c4::1}} intrachain (A) disulphide bridges; gene on chromosome {{c5::11}}",
+   "extra": "Three S–S bridges in total hold the two chains in the active shape"
+  },
+  {
+   "id": "s36vrmm4",
+   "type": "text",
+   "front": "From gene to secreted insulin?",
+   "back": "Pre-pro-insulin → pro-insulin (A–B–C chains) stored in granules → protease cleaves C-peptide → insulin + C-peptide secreted together",
+   "extra": "C-peptide is released in <b>equal amounts</b> with insulin, so it measures the patient's own insulin production (not affected by injected insulin)"
+  },
+  {
+   "id": "s36vrmm6",
+   "type": "text",
+   "front": "Mechanism of glucose-stimulated insulin secretion?",
+   "back": "Glucose enters β cell → metabolism ↑ ATP → K⁺ channels close → depolarisation → voltage-gated Ca²⁺ channels open → Ca²⁺ entry → granule exocytosis",
+   "extra": "ATP links <b>fuel level to membrane potential</b>; Ca²⁺ drives the contractile system that moves granules to the membrane"
+  },
+  {
+   "id": "s36vrmm8",
+   "type": "text",
+   "front": "Autocrine action of insulin on the β cell?",
+   "back": "Insulin binds its own receptor on the β cell → activates insulin gene transcription → rapid refilling of insulin stores",
+   "extra": "The β cell <b>replenishes what it just released</b>"
+  },
+  {
+   "id": "s36vrmma",
+   "type": "text",
+   "front": "Insulin on carbohydrate metabolism?",
+   "back": "Activates: glycogenesis, glycolysis, pentose phosphate pathway<br>Inhibits: gluconeogenesis, glycogenolysis, glucose output from the liver",
+   "extra": "Insulin is the <b>fed-state hormone</b>: store and burn glucose, stop making or releasing it"
+  },
+  {
+   "id": "s36vrmmc",
+   "type": "text",
+   "front": "Insulin on lipid metabolism?",
+   "back": "Activates fatty-acid entry into adipocytes and triglyceride synthesis, glucose entry and conversion to acetyl-CoA (lipogenesis)<br>Inhibits lipolysis",
+   "extra": "Excess fuel is <b>stored as fat</b>; fat breakdown is switched off"
+  },
+  {
+   "id": "s36vrmme",
+   "type": "text",
+   "front": "Insulin on protein metabolism?",
+   "back": "Stimulates muscle amino-acid uptake and protein anabolism",
+   "extra": "Insulin is <b>anabolic</b>: it builds protein (it does not inhibit amino-acid uptake)"
+  },
+  {
+   "id": "s36vrmmg",
+   "type": "text",
+   "front": "Genes switched on/off by insulin?",
+   "back": "On: fatty-acid synthase (lipogenesis), glucokinase and pyruvate kinase (glycolysis)<br>Off: gluconeogenesis enzymes",
+   "extra": "Long-term effects come from <b>changing enzyme amounts</b>, not just activity"
+  },
+  {
+   "id": "s36vrmmi",
+   "type": "text",
+   "front": "Biological diagnosis of diabetes?",
+   "back": "Fasting glucose, HbA1c, glycosuria/ketonuria, oral glucose tolerance test (pre-diabetes)",
+   "extra": "HbA1c reflects glucose over <b>2–3 months</b>; OGTT unmasks <b>pre-diabetic</b> states"
+  },
+  {
+   "id": "s36vrmmk",
+   "type": "text",
+   "front": "Diabetes follow-up tests and their frequency?",
+   "back": "Fasting & post-prandial glucose: monthly; HbA1c: every 2–3 months; fructosamine: every 15 days (if haemoglobinopathy); strips for glucose/ketones/protein; lipid profile; microalbuminuria, creatinine, urea",
+   "extra": "• Fructosamine : because HbA1c is <b>unreliable with abnormal haemoglobin</b>; reflects ~2–3 weeks <br>• Microalbuminuria, creatinine : to catch <b>diabetic nephropathy</b> early"
   }
  ],
  "deeper": [
@@ -14209,6 +14695,218 @@ SINA.lectures["biochem-hepatic"] = {
    "type": "text",
    "front": "Name the specific liver markers.",
    "back": "Alpha-fetoprotein: main fetal protein, rises in hepatocellular carcinoma; screen cirrhosis and chronic hepatitis. Alpha1-antitrypsin deficiency: hereditary, leads to cirrhosis. Ceruloplasmin: copper transport, acute phase protein; collapses in Wilson's disease and liver failure."
+  },
+  {
+   "id": "s36vrngr",
+   "type": "text",
+   "front": "Strengths and limits of liver blood tests?",
+   "back": "Non-invasive, sensitive, grade severity, distinguish cell damage from bile obstruction — but non-specific",
+   "extra": "Many 'liver' enzymes also come from <b>muscle, heart, bone, red cells</b>, so tests must be read together"
+  },
+  {
+   "id": "s36vrngtc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Liver blood flow ~{{c1::1500 mL/min}}: {{c2::75%}} portal vein, {{c3::25%}} hepatic artery",
+   "extra": "Most liver blood comes <b>straight from the gut</b> (portal vein), so the liver sees absorbed nutrients and toxins first"
+  },
+  {
+   "id": "s36vrngtc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Liver blood flow ~{{c1::1500 mL/min}}: {{c2::75%}} portal vein, {{c3::25%}} hepatic artery",
+   "extra": "Most liver blood comes <b>straight from the gut</b> (portal vein), so the liver sees absorbed nutrients and toxins first"
+  },
+  {
+   "id": "s36vrngtc3",
+   "type": "cloze",
+   "k": 3,
+   "front": "Liver blood flow ~{{c1::1500 mL/min}}: {{c2::75%}} portal vein, {{c3::25%}} hepatic artery",
+   "extra": "Most liver blood comes <b>straight from the gut</b> (portal vein), so the liver sees absorbed nutrients and toxins first"
+  },
+  {
+   "id": "s36vrngx",
+   "type": "text",
+   "front": "4 main functions of the liver?",
+   "back": "Intermediary metabolism (carbs, lipids, proteins, vitamins, iron), synthesis (albumin, transport proteins, clotting factors), detoxification (drugs, alcohol, bilirubin), bile synthesis/excretion",
+   "extra": "Bile secretion is the liver's <b>specific (exocrine) function</b>"
+  },
+  {
+   "id": "s36vrngz",
+   "type": "text",
+   "front": "What does the urea cycle do, and where?",
+   "back": "Converts toxic ammonia into non-toxic urea, in the liver",
+   "extra": "It is a <b>set of chemical reactions</b> of protein (nitrogen) metabolism; urea is then excreted by the kidney"
+  },
+  {
+   "id": "s36vrnh1",
+   "type": "text",
+   "front": "Proteins made by the liver?",
+   "back": "Albumin, transport proteins (transferrin), coagulation factors (fibrinogen, prothrombin…)",
+   "extra": "<b>Immunoglobulins are NOT</b> made by the liver (plasma cells make them)"
+  },
+  {
+   "id": "s36vrnh3",
+   "type": "text",
+   "front": "Bilirubin pathway?",
+   "back": "Red cell breakdown → free (unconjugated) bilirubin → liver conjugates with glucuronic acid → bile → intestine → stercobilinogen (stool); some reabsorbed → enterohepatic cycle or urine urobilinogen",
+   "extra": "Free bilirubin is <b>fat-soluble and toxic to the brain</b>; conjugation makes it water-soluble so it can be excreted",
+   "img": "files/cards/biochem-hepatic/sina_b08_13.jpg"
+  },
+  {
+   "id": "s36vrnh5",
+   "type": "text",
+   "front": "Bile: volume, pH, composition, roles?",
+   "back": "~1 L/day, iso-osmotic, pH 7.6–8.6; bile acids, bilirubin, cholesterol, phospholipids, water, electrolytes (bicarbonate)<br>Roles: neutralise gastric chyme, form micelles for fat absorption",
+   "extra": "• Bicarbonate : <b>neutralises acid chyme</b> <br>• Bile acids : <b>emulsify fats</b> (micelles) → lipid absorption <br>• NOT carbs/protein absorption : bile is about <b>fat</b>"
+  },
+  {
+   "id": "s36vrnh7",
+   "type": "text",
+   "front": "How is bile released during a meal?",
+   "back": "CCK from the small-intestine lining contracts the gallbladder; sphincter of Oddi relaxes",
+   "extra": "Between meals Oddi is closed and bile is <b>stored in the gallbladder</b>"
+  },
+  {
+   "id": "s36vrnh9",
+   "type": "text",
+   "front": "Primary vs secondary bile acids?",
+   "back": "Primary: made from cholesterol in the liver, conjugated with taurine/glycine<br>Secondary: made by intestinal bacteria",
+   "extra": "Most return to the liver by the <b>enterohepatic cycle</b>; bile-acid synthesis is the main way cholesterol leaves the body"
+  },
+  {
+   "id": "s36vrnhb",
+   "type": "text",
+   "front": "3 liver syndromes and their markers?",
+   "back": "Cytolysis: AST, ALT, LDH<br>Cholestasis: ALP, GGT, bilirubin<br>Hepatocellular insufficiency: ammonium, albumin, coagulation factors/PT",
+   "extra": "• Cytolysis : leaky hepatocytes release <b>intracellular enzymes</b> <br>• Cholestasis : bile backs up → <b>membrane enzymes and bile components</b> rise <br>• Insufficiency : the liver <b>fails to make or clear</b> things"
+  },
+  {
+   "id": "s36vrnhd",
+   "type": "text",
+   "front": "AST vs ALT?",
+   "back": "ALT: more liver-specific<br>AST: also heart, muscle, red cells",
+   "extra": "AST rising alone suggests <b>myocardial infarction or muscle damage</b>; both are intracellular enzymes that track cytolysis"
+  },
+  {
+   "id": "s36vrnhf",
+   "type": "text",
+   "front": "Why avoid haemolysis for transaminases?",
+   "back": "Red cells contain ~20× more AST than plasma",
+   "extra": "Lysed red cells falsely <b>raise AST</b>"
+  },
+  {
+   "id": "s36vrnhh",
+   "type": "text",
+   "front": "Transaminase rise: large vs moderate?",
+   "back": "Large: acute hepatitis (viral, toxic, drug, ischaemic)<br>Moderate: chronic hepatitis, cholestasis, most other liver disease",
+   "extra": "The rise reflects <b>how many hepatocytes are dying</b>; they allow monitoring of hepatocellular damage"
+  },
+  {
+   "id": "s36vrnhj",
+   "type": "text",
+   "front": "Physiological causes of raised transaminases?",
+   "back": "Exercise, age, weight (AST); alcohol, contraceptives, antiepileptics (both)",
+   "extra": "Muscle releases <b>AST</b>; drugs and alcohol mildly injure hepatocytes"
+  },
+  {
+   "id": "s36vrnhl",
+   "type": "text",
+   "front": "LDH — why limited for liver diagnosis?",
+   "back": "Present in heart, red cells, kidney, muscle, liver; 5 isoenzymes (LDH5 liver, LDH1 heart, LDH2 red cell) but isoenzymes are not used in practice",
+   "extra": "It is <b>non-specific</b>; imaging and clinical picture localise the problem better"
+  },
+  {
+   "id": "s36vrnhn",
+   "type": "text",
+   "front": "Causes of cholestasis?",
+   "back": "Extrahepatic obstruction (gallstones, bile duct or pancreatic head cancer); intrahepatic (hepatitis, cirrhosis, metastases)",
+   "extra": "Anything that <b>blocks bile flow</b> from hepatocyte to duodenum"
+  },
+  {
+   "id": "s36vrnhp",
+   "type": "text",
+   "front": "Consequences of cholestasis?",
+   "back": "Steatorrhoea, ADEK malabsorption (bleeding), pale stools, pruritus, jaundice, ↑ cholesterol, ↑ ALP and GGT",
+   "extra": "• Steatorrhoea, ADEK : because <b>no bile acids reach the gut</b> <br>• Bleeding : because of <b>vitamin K</b> malabsorption <br>• Pale stools : because <b>no bilirubin reaches the gut</b> <br>• Pruritus : because <b>bile acids accumulate in blood</b> <br>• Jaundice : because <b>conjugated bilirubin refluxes</b>",
+   "img": "files/cards/biochem-hepatic/sina_b08_26.jpg"
+  },
+  {
+   "id": "s36vrnhr",
+   "type": "text",
+   "front": "Markers of cholestasis?",
+   "back": "ALP, GGT, conjugated bilirubin",
+   "extra": "They are <b>bile-duct membrane enzymes and bile components</b>; LDH is not a cholestasis marker"
+  },
+  {
+   "id": "s36vrnht",
+   "type": "text",
+   "front": "ALP: physiological variations?",
+   "back": "Higher in children (bone fraction up to 90%), rises in pregnancy from week 20, higher in men than women",
+   "extra": "• Children : because <b>growing bone</b> makes it <br>• Pregnancy : because of <b>placental and hepatic</b> production <br>• NOT higher in adults than children : it <b>falls</b> from birth to adulthood"
+  },
+  {
+   "id": "s36vrnhv",
+   "type": "text",
+   "front": "Pathological causes of high ALP?",
+   "back": "Cholestasis (main), bone disease (fracture healing ~40 days, osteitis), malignant tumours",
+   "extra": "ALP sits in <b>liver and bone</b> membranes"
+  },
+  {
+   "id": "s36vrnhx",
+   "type": "text",
+   "front": "GGT — key facts?",
+   "back": "Membrane enzyme of hepatic origin; most sensitive marker of liver/bile disease; isolated ↑ GGT → chronic alcoholism; induced by phenobarbital, paracetamol; ↑ with ALP in cholestasis",
+   "extra": "Alcohol and some drugs <b>induce the enzyme</b>, so GGT rises even without cholestasis"
+  },
+  {
+   "id": "s36vrnhz",
+   "type": "text",
+   "front": "Bilirubin reference values and the jaundice thresholds?",
+   "back": "Total 2–10 mg/L (3.4–17.1 µmol/L); conjugated 0–2 mg/L; jaundice in conjunctivae &gt; 30 µmol/L, skin &gt; 50 µmol/L",
+   "extra": "The <b>sclerae show jaundice first</b> because elastin there binds bilirubin"
+  },
+  {
+   "id": "s36vrni1",
+   "type": "text",
+   "front": "Causes of conjugated (direct) hyperbilirubinaemia?",
+   "back": "Bile duct obstruction (stones, cirrhosis), canalicular dysfunction, hepatitis, neoplasia, congenital forms",
+   "extra": "The liver <b>conjugates normally</b> but cannot excrete, so conjugated bilirubin refluxes into blood"
+  },
+  {
+   "id": "s36vrni3",
+   "type": "text",
+   "front": "Neonatal conjugated jaundice — frequency and causes?",
+   "back": "&lt; 1% of neonatal jaundice, often severe and lasting &gt; 1 week; neonatal hepatitis, biliary atresia",
+   "extra": "Most neonatal jaundice is unconjugated; a conjugated one means <b>a bile-flow problem</b> that must be investigated"
+  },
+  {
+   "id": "s36vrni5",
+   "type": "text",
+   "front": "Ammonium: origin, elimination, causes of hyperammonaemia?",
+   "back": "From protein catabolism and gut bacteria (portal blood); eliminated only by the liver as urea<br>↑ in severe liver failure or inherited urea-cycle enzyme defects",
+   "extra": "Ammonium is <b>toxic to the brain</b> → hepatic encephalopathy"
+  },
+  {
+   "id": "s36vrni7",
+   "type": "text",
+   "front": "Albumin: source, share, roles, normal value?",
+   "back": "Made only by the liver; 40–60% of plasma protein; oncotic pressure, amino-acid reserve, transport (bilirubin, fatty acids, hormones, drugs); 35–50 g/L",
+   "extra": "Low albumin → <b>oedema</b> (lost oncotic pressure); falls in liver failure, malnutrition, renal loss"
+  },
+  {
+   "id": "s36vrni9",
+   "type": "text",
+   "front": "Prothrombin time — why prolonged in liver disease?",
+   "back": "Insufficiency: no clotting-factor synthesis<br>Cholestasis: no vitamin K absorption",
+   "extra": "Factors II, V, VII, X are made by the liver (II, VII, X need vitamin K); PT prolonged by 3 s → <b>bleeding risk</b>"
+  },
+  {
+   "id": "s36vrnib",
+   "type": "text",
+   "front": "Specific liver markers: AFP, α1-antitrypsin, ceruloplasmin?",
+   "back": "AFP: hepatocellular carcinoma screening in cirrhosis/chronic hepatitis<br>α1-antitrypsin deficiency: hereditary → cirrhosis<br>Ceruloplasmin (copper carrier) collapses in Wilson's disease and liver failure",
+   "extra": "• AFP : is the <b>fetal albumin</b>, re-expressed by liver cancer <br>• Ceruloplasmin : is low in Wilson's because <b>copper can't be loaded</b> onto it"
   }
  ],
  "deeper": [
@@ -20216,6 +20914,233 @@ SINA.lectures["biochem-steroids"] = {
    "type": "text",
    "front": "What do ovarian menstrual abnormalities point to?",
    "back": "Hypermenorrhoea: dominant hyperoestrogenism. Hypomenorrhoea: oestrogen deficiency, hyperandrogenism or isolated luteal insufficiency. Menometrorrhagia, dysmenorrhoea and premenstrual syndrome: luteal insufficiency. Turner syndrome (XO) is an ovarian dysgenesis."
+  },
+  {
+   "id": "s36vrmst",
+   "type": "text",
+   "front": "4 classes of steroid hormones, their main hormone, common origin and first precursor?",
+   "back": "Glucocorticoids (cortisol), mineralocorticoids (aldosterone), androgens (testosterone), female hormones (estradiol, progesterone); all from <b>cholesterol</b>; first precursor <b>pregnenolone</b>",
+   "extra": "The tissue's <b>enzyme set</b> decides which steroid is made; catecholamines and angiotensin are NOT steroids"
+  },
+  {
+   "id": "s36vrmsv",
+   "type": "text",
+   "front": "Adrenal cortex zones and what each secretes?",
+   "back": "Glomerular: mineralocorticoids<br>Fascicular: glucocorticoids (some androgens)<br>Reticular: androgens (from DHEA)",
+   "extra": "Mnemonic <b>GFR → salt, sugar, sex</b>: aldosterone, cortisol, androgens",
+   "img": "files/cards/biochem-steroids/sina_b06_06.jpg"
+  },
+  {
+   "id": "s36vrmsx",
+   "type": "text",
+   "front": "Ovarian steroidogenesis: theca vs granulosa cells?",
+   "back": "Theca (internal): make androgens; granulosa: convert them to estradiol (aromatase); corpus luteum: progesterone",
+   "extra": "Estrogen synthesis <b>needs androgens first</b> — the 'two-cell' model"
+  },
+  {
+   "id": "s36vrmsz",
+   "type": "text",
+   "front": "Leydig vs Sertoli cells?",
+   "back": "Leydig (interstitium): secrete testosterone (95% of circulating testosterone)<br>Sertoli (inside tubules): support sperm maturation",
+   "extra": "Leydig respond to <b>LH</b>, Sertoli to <b>FSH</b> and testosterone"
+  },
+  {
+   "id": "s36vrmt1",
+   "type": "text",
+   "front": "Steroid classes by number of carbons?",
+   "back": "C18: estrogens<br>C19: androgens<br>C21: progesterone, glucocorticoids, mineralocorticoids",
+   "extra": "Each step (C21 → C19 → C18) <b>removes carbons</b>: estrogens are made from androgens"
+  },
+  {
+   "id": "s36vrmt3",
+   "type": "text",
+   "front": "3 estrogens and when each predominates?",
+   "back": "Estradiol E2: genitally active women (50–70%)<br>Estrone E1: post-menopause (99%)<br>Estriol E3: pregnancy (feto-placental unit)",
+   "extra": "• E2 : made by the <b>ovary</b> from testosterone <br>• E1 : made by <b>adipose tissue</b> from androstenedione after the ovaries stop <br>• E3 : needs the <b>fetal adrenal + liver + placenta</b>"
+  },
+  {
+   "id": "s36vrmt5",
+   "type": "text",
+   "front": "Why is post-menopausal obesity a risk factor for breast cancer?",
+   "back": "Adipose tissue converts androgens to estrone → more estrogen",
+   "extra": "Fat cells <b>take over estrogen production</b> at menopause; more fat = more estrogen to stimulate hormone-dependent tumours"
+  },
+  {
+   "id": "s36vrmt7",
+   "type": "text",
+   "front": "DHT vs testosterone?",
+   "back": "DHT (dihydrotestosterone) is a testosterone metabolite that binds the androgen receptor more strongly",
+   "extra": "DHT drives differentiation of the <b>male external genitalia</b>; lack of its receptor → male pseudohermaphroditism"
+  },
+  {
+   "id": "s36vrmt9",
+   "type": "text",
+   "front": "Key (rate-limiting) enzyme of the common steroid pathway and what stimulates it?",
+   "back": "Cholesterol 20-22 desmolase (side-chain cleavage, mitochondria); stimulated by ACTH (adrenal) and LH/FSH (gonads)",
+   "extra": "It converts cholesterol to <b>pregnenolone</b>, the first step every steroid needs",
+   "img": "files/cards/biochem-steroids/sina_b06_19.jpg"
+  },
+  {
+   "id": "s36vrmtb",
+   "type": "text",
+   "front": "Glucocorticoid synthesis — where and which hydroxylations?",
+   "back": "Fascicular zone microsomes: 17α-OH pathway → 17-OH progesterone → 21-hydroxylase → 11β-hydroxylase → cortisol (~20 mg/day)",
+   "extra": "Cortisol is then <b>inactivated to cortisone</b> in the liver by 11β-dehydrogenase"
+  },
+  {
+   "id": "s36vrmtd",
+   "type": "text",
+   "front": "21-hydroxylase deficiency (congenital adrenal hyperplasia) — mechanism?",
+   "back": "↓ cortisol and aldosterone → no feedback → ↑ ACTH → adrenal hyperplasia; 17-OH progesterone accumulates and is diverted to androgens (DHEA)",
+   "extra": "• Ambiguous genitalia in girls : because of <b>excess adrenal androgens</b> in utero <br>• Salt-losing dehydration refractory to rehydration : because of <b>no aldosterone</b> <br>• Early puberty, hirsutism, primary amenorrhoea : because of <b>androgen excess</b> <br>• NOT hypercorticism : cortisol is <b>low</b>"
+  },
+  {
+   "id": "s36vrmtf",
+   "type": "text",
+   "front": "How can 21-hydroxylase deficiency be prevented in an at-risk pregnancy?",
+   "back": "Corticosteroids before the 6th week of amenorrhoea",
+   "extra": "Exogenous corticosteroid <b>suppresses fetal ACTH</b>, so the adrenal doesn't overproduce androgens"
+  },
+  {
+   "id": "s36vrmth",
+   "type": "text",
+   "front": "11β-hydroxylase deficiency?",
+   "back": "↓ cortisol, corticosterone, aldosterone; ↑ DOC → hypertension; ↑ androstenedione",
+   "extra": "DOC accumulates and has <b>mineralocorticoid activity</b> → hypertension (unlike 21-OH deficiency, which loses salt)"
+  },
+  {
+   "id": "s36vrmtj",
+   "type": "text",
+   "front": "Mineralocorticoid synthesis?",
+   "back": "Glomerular zone only: progesterone → (21-OH) DOC → (11β-OH) corticosterone → 18-OH corticosterone → aldosterone",
+   "extra": "Only the glomerular zone has the <b>18-hydroxylase/dehydrogenase</b> needed for aldosterone"
+  },
+  {
+   "id": "s36vrmtl",
+   "type": "text",
+   "front": "Gestational hypertension from a mutated mineralocorticoid receptor — mechanism?",
+   "back": "Mutated aldosterone receptor recognises <b>progesterone</b> as an agonist",
+   "extra": "Progesterone (normally an <b>anti-mineralocorticoid</b>) rises hugely in pregnancy → activates the receptor → salt retention, hypertension"
+  },
+  {
+   "id": "s36vrmtn",
+   "type": "text",
+   "front": "Adrenal vs gonadal androgens?",
+   "back": "Adrenal: mainly DHEA (circulates as DHEA-S), androstenedione; only 1% of testosterone<br>Gonadal: testosterone (testes &gt; ovaries) from androstenedione",
+   "extra": "Adrenal androgens are <b>weak precursors</b>; real testosterone comes from the testes"
+  },
+  {
+   "id": "s36vrmtp",
+   "type": "text",
+   "front": "Steroid hormone changes in pregnancy?",
+   "back": "↑ estrogens and progesterone (maintain pregnancy), ↑ cortisol (maternal and fetal metabolism), ↑ testosterone (estrogen precursor)",
+   "extra": "Aldosterone is not listed as a physiological rise in the lecture"
+  },
+  {
+   "id": "s36vrmtr",
+   "type": "text",
+   "front": "Who makes estrogen and progesterone in the 1st vs 2nd–3rd trimester?",
+   "back": "1st: ovary (corpus luteum, stimulated by hCG)<br>2nd–3rd: feto-placental unit",
+   "extra": "The placenta needs time to develop, so <b>hCG keeps the corpus luteum alive</b> at first; the placenta is NOT the main source in the 1st trimester"
+  },
+  {
+   "id": "s36vrmtt",
+   "type": "text",
+   "front": "Cortisol actions?",
+   "back": "Catabolism of carbohydrates, fats, proteins (peak in the morning); bone breakdown; salt-water retention; ↑ nerve excitability; anti-inflammatory; fetal development",
+   "extra": "• Morning peak : to provide <b>energy for the day</b> <br>• Fetal lung : drives <b>surfactant</b> production — lack in preterms → hyaline membrane disease <br>• Fetal liver : develops <b>glycogen</b> function"
+  },
+  {
+   "id": "s36vrmtv",
+   "type": "text",
+   "front": "Aldosterone action?",
+   "back": "Distal tubule: Na⁺ retention and K⁺ excretion → ↑ blood volume and BP",
+   "extra": "Na⁺ reabsorbed with water expands volume; K⁺ (and H⁺) are exchanged out"
+  },
+  {
+   "id": "s36vrmtx",
+   "type": "text",
+   "front": "Estrogen actions?",
+   "back": "Hepatic lipid/protein metabolism, osteoblast activity (bone protection), renal water retention, secondary sexual characteristics; in pregnancy: fetal primary sexual differentiation, ↑ uterine excitability; post-partum fall triggers prolactin",
+   "extra": "• Osteoblasts : so menopause → <b>osteoporosis</b> <br>• Water retention → <b>premenstrual oedema</b>, tense breasts <br>• Prolactin : because the <b>sudden drop after birth</b> stimulates it"
+  },
+  {
+   "id": "s36vrmtz",
+   "type": "text",
+   "front": "Progesterone actions?",
+   "back": "Uterus: prepares implantation (luteal phase), ↓ myometrial excitability and nourishes embryo in pregnancy; breast: anti-estrogen, blocks lactogenesis in pregnancy",
+   "extra": "Progesterone = <b>pregnancy-keeping</b> hormone: calm uterus, no milk until birth"
+  },
+  {
+   "id": "s36vrmu1",
+   "type": "text",
+   "front": "Androgen actions?",
+   "back": "Puberty: protein anabolism (muscle, bone), spermatogenesis, male secondary characteristics; pregnancy: estrogen precursors; fetus: genital differentiation",
+   "extra": "Testosterone is both a <b>sex hormone and an anabolic steroid</b>"
+  },
+  {
+   "id": "s36vrmu3",
+   "type": "text",
+   "front": "Regulation of the cortisol axis?",
+   "back": "Hypothalamic CRF → pituitary ACTH → cortisol; cortisol feeds back negatively on ACTH and CRF",
+   "extra": "Classic negative feedback; <b>aldosterone</b> is instead regulated by <b>blood volume via RAAS</b>",
+   "img": "files/cards/biochem-steroids/sina_b06_53.jpg"
+  },
+  {
+   "id": "s36vrmu5",
+   "type": "text",
+   "front": "Regulation of the menstrual cycle hormones?",
+   "back": "GnRH → FSH → estrogens (negative feedback); above a threshold estrogen gives <b>positive feedback</b> → LH surge → ovulation → progesterone (negative feedback on GnRH, LH)",
+   "extra": "The switch from negative to <b>positive feedback</b> is what times ovulation; estrogens predominate in the <b>first half</b> of the cycle"
+  },
+  {
+   "id": "s36vrmu7",
+   "type": "text",
+   "front": "Addison's disease — causes and signs?",
+   "back": "TB or autoimmune destruction of the adrenal cortex; hypotension, asthenia, hypothermia, hypoglycaemia, skin pigmentation; ↓ cortisol, ↓ aldosterone, ↑ K⁺",
+   "extra": "• Pigmentation : because ↑ ACTH shares its precursor (POMC) with <b>MSH</b> <br>• Hyperkalaemia, hypotension : because of <b>no aldosterone</b> <br>• Hypoglycaemia : because of <b>no cortisol</b>"
+  },
+  {
+   "id": "s36vrmu9",
+   "type": "text",
+   "front": "Central hypocorticism — example and lab?",
+   "back": "Sheehan syndrome (pituitary); ↓ cortisol AND ↓ ACTH",
+   "extra": "Low ACTH points to the <b>pituitary/hypothalamus</b>; aldosterone is spared (RAAS-driven)"
+  },
+  {
+   "id": "s36vrmub",
+   "type": "text",
+   "front": "Cushing syndrome (adrenal) vs Cushing disease?",
+   "back": "Syndrome: adrenal tumour, ↑ cortisol (ACTH low)<br>Disease: ACTH-secreting pituitary adenoma (ACTH high)",
+   "extra": "Facio-truncal obesity, hypertension, diabetes in both; <b>ACTH level localises</b> the cause"
+  },
+  {
+   "id": "s36vrmud",
+   "type": "text",
+   "front": "Conn syndrome (primary hyperaldosteronism)?",
+   "back": "Zona glomerulosa adenoma: moderate hypertension, ↑ Na⁺, ↓ K⁺, ↓ H⁺ (alkalosis)",
+   "extra": "Aldosterone <b>retains Na⁺ and wastes K⁺ and H⁺</b>"
+  },
+  {
+   "id": "s36vrmuf",
+   "type": "text",
+   "front": "Primary vs secondary male hypogonadism — hormone profile (biochemistry)?",
+   "back": "Primary (Klinefelter XXY, castration, ectopia): ↑ FSH/LH, ↓ testosterone<br>Secondary (panhypopituitarism): ↓ FSH/LH, ↓ testosterone",
+   "extra": "Primary: testis fails, <b>pituitary shouts louder</b>; secondary: pituitary itself is silent"
+  },
+  {
+   "id": "s36vrmuh",
+   "type": "text",
+   "front": "Male pseudohermaphroditism?",
+   "back": "XY subject with female or mixed genitalia due to absent DHT receptor; ↑ estrogen, FSH, LH, testosterone, DHT",
+   "extra": "Without the DHT receptor the <b>external genitalia can't masculinise</b> despite high hormones"
+  },
+  {
+   "id": "s36vrmuj",
+   "type": "text",
+   "front": "Turner syndrome — karyotype and ovarian defect?",
+   "back": "Ovarian dysgenesis: 45,XO (or mosaic XO/XX, X anomaly)",
+   "extra": "Missing X → <b>streak ovaries</b> → hypoestrogenism"
   }
  ],
  "deeper": [
@@ -22530,6 +23455,76 @@ SINA.lectures["biochem-cardiac"] = {
    "type": "text",
    "front": "Describe CRP and ultrasensitive CRP.",
    "back": "CRP: liver acute phase protein driven by IL-6, promoting phagocyte adhesion and complement. Rises at 6 to 7 h, peaks at 48 to 72 h, normal under 6 mg/L by one week. A persistent low level (under 10 mg/L) signals chronic low-grade inflammation and cardiovascular risk, measured by the ultrasensitive assay (0.01 to tens of mg/L)."
+  },
+  {
+   "id": "s36vrn9e",
+   "type": "text",
+   "front": "Old markers of myocardial infarction — and why abandoned?",
+   "back": "Myoglobin, CPK, CK-MB, AST, LDH — not specific to the heart",
+   "extra": "They also come from <b>skeletal muscle, liver, red cells</b>; troponins replaced them"
+  },
+  {
+   "id": "s36vrn9g",
+   "type": "text",
+   "front": "Most recent cardiac markers?",
+   "back": "Troponins (ACS), BNP/NT-proBNP (chronic heart failure), ultrasensitive CRP (CV risk)",
+   "extra": "CK-MB is an <b>old</b> marker"
+  },
+  {
+   "id": "s36vrn9i",
+   "type": "text",
+   "front": "What are troponins and which are cardiac-specific?",
+   "back": "Structural proteins of the myocyte contractile system (T, C, I); cTnT and cTnI are cardiac isoforms; TnC is common to all striated muscle",
+   "extra": "Specific isoforms make troponin the <b>reference marker</b> for MI (with chest pain + ECG)"
+  },
+  {
+   "id": "s36vrn9kc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Hypersensitive troponin rises from {{c1::2 h}} after chest pain (standard test {{c2::4 h}}), peaks around {{c3::14 h}}; cTnI stays high 75–140 h, cTnT &gt; 10 days",
+   "extra": "A more sensitive assay detects <b>smaller amounts earlier</b>; the long tail lets you follow the infarct"
+  },
+  {
+   "id": "s36vrn9kc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Hypersensitive troponin rises from {{c1::2 h}} after chest pain (standard test {{c2::4 h}}), peaks around {{c3::14 h}}; cTnI stays high 75–140 h, cTnT &gt; 10 days",
+   "extra": "A more sensitive assay detects <b>smaller amounts earlier</b>; the long tail lets you follow the infarct"
+  },
+  {
+   "id": "s36vrn9kc3",
+   "type": "cloze",
+   "k": 3,
+   "front": "Hypersensitive troponin rises from {{c1::2 h}} after chest pain (standard test {{c2::4 h}}), peaks around {{c3::14 h}}; cTnI stays high 75–140 h, cTnT &gt; 10 days",
+   "extra": "A more sensitive assay detects <b>smaller amounts earlier</b>; the long tail lets you follow the infarct"
+  },
+  {
+   "id": "s36vrn9o",
+   "type": "text",
+   "front": "Troponin rises outside acute coronary syndrome?",
+   "back": "Myocarditis, drug toxicity/chemotherapy, acute ventricular failure, pericarditis",
+   "extra": "Any <b>myocyte injury</b> releases troponin, not just ischaemia; assays aren't standardised → follow in the same lab"
+  },
+  {
+   "id": "s36vrn9q",
+   "type": "text",
+   "front": "BNP and NT-proBNP — source, effects, use?",
+   "back": "Cleaved from proBNP, secreted by cardiomyocytes; diuretic, natriuretic, vasodilator (oppose RAAS/ADH); diagnose chronic heart failure",
+   "extra": "Stretched, overloaded ventricles secrete them; they are <b>not vasoconstrictors or aldosterone agonists</b>"
+  },
+  {
+   "id": "s36vrn9s",
+   "type": "text",
+   "front": "Factors affecting natriuretic peptide levels?",
+   "back": "↑ with age, in women, in renal/pulmonary failure, cirrhosis; ↓ in obesity; NT-proBNP is distorted in renal failure",
+   "extra": "Always follow a patient with the <b>same peptide in the same lab</b>"
+  },
+  {
+   "id": "s36vrn9u",
+   "type": "text",
+   "front": "CRP kinetics and why ultrasensitive CRP matters?",
+   "back": "Rises 6–7 h after inflammation starts, peaks 48–72 h, normal (&lt; 6 mg/L) after ~1 week; persistent low CRP (&lt; 10 mg/L) = cardiovascular risk",
+   "extra": "Low-grade chronic inflammation drives <b>atherosclerosis</b>; only an ultrasensitive assay measures 0.01–10 mg/L"
   }
  ],
  "deeper": [
@@ -26304,6 +27299,161 @@ SINA.lectures["biochem-renal"] = {
    "type": "text",
    "front": "Classify proteinuria.",
    "back": "Physiological 50 to 150 mg/24 h. Functional: moderate, intermittent, no renal lesion (orthostatism, effort, hypertension). Pathological: over 150 mg/24 h and permanent."
+  },
+  {
+   "id": "s36vrmbp",
+   "type": "text",
+   "front": "Roles of the nephron?",
+   "back": "Water–electrolyte balance, acid–base balance, toxin elimination, endocrine: renin, erythropoietin, active vitamin D",
+   "extra": "• Renin : regulates <b>blood pressure</b> <br>• EPO : regulates <b>red-cell production</b> (→ anaemia in CKD) <br>• Vitamin D : activates it (1α-hydroxylation) → <b>calcium–phosphate</b> balance",
+   "img": "files/cards/biochem-renal/sina_b09_04.jpg"
+  },
+  {
+   "id": "s36vrmbr",
+   "type": "text",
+   "front": "Creatinine — origin and why it reflects GFR?",
+   "back": "Muscle creatine breakdown product; freely filtered, little affected by diet or hydration",
+   "extra": "Production is <b>steady</b> (depends on muscle mass), so a rise means <b>less filtration</b>; varies with muscle mass, sex, age"
+  },
+  {
+   "id": "s36vrmbt",
+   "type": "text",
+   "front": "Creatinine sampling precautions and reference values?",
+   "back": "Morning, no haemolysis (or bilirubin), moderate fast<br>Men 9–12 mg/L, women 6–11, child 3–8",
+   "extra": "Haemoglobin and bilirubin <b>interfere with the assay</b>; long fasting raises acetoacetate (interference)"
+  },
+  {
+   "id": "s36vrmbv",
+   "type": "text",
+   "front": "Urea — why is it a worse kidney marker than creatinine?",
+   "back": "Depends on GFR but also hydration/diuresis and protein intake/catabolism; 0.15–0.45 g/L, sample fasting",
+   "extra": "• Dehydration : ↑ urea because <b>more is reabsorbed</b> with water <br>• High-protein meal : ↑ urea because the <b>liver makes more</b> from ammonia"
+  },
+  {
+   "id": "s36vrmbx",
+   "type": "text",
+   "front": "Cystatin C — advantages, uses, drawbacks?",
+   "back": "Made by all cells; less affected by age, sex, muscle mass; early marker in acute kidney injury and proximal tubulopathy<br>Costly (second line); raised by corticosteroids; 0.5–1 mg/L",
+   "extra": "Useful when creatinine misleads: <b>low muscle mass</b> (children, elderly, cirrhosis, malnutrition)"
+  },
+  {
+   "id": "s36vrmbz",
+   "type": "text",
+   "front": "Uric acid in kidney exploration?",
+   "back": "Final catabolite of purines; ↑ in renal failure; varies with diet, age, time of day; sample after 3 days purine-free diet, avoid oxalate/fluoride (grey tube)",
+   "extra": "• Purine-free diet : because <b>food purines</b> raise it <br>• No fluoride/oxalate : because they <b>inhibit uricase</b> used in the assay <br>• NOT made by the kidney : it is made by <b>purine catabolism</b> (liver) and excreted by the kidney"
+  },
+  {
+   "id": "s36vrmc1",
+   "type": "text",
+   "front": "Plasma ionogram in renal failure — key points?",
+   "back": "Na⁺: main extracellular cation (osmolality)<br>K⁺: main intracellular cation; hyperkalaemia common in AKI, &gt; 6.5 mmol/L life-threatening<br>HCO₃⁻ ↓ in CKD",
+   "extra": "• Hyperkalaemia : because the kidney <b>can't excrete K⁺</b> and acidosis shifts K⁺ out of cells <br>• Low HCO₃⁻ : because of <b>HCO₃⁻ loss and reduced NH₄⁺ secretion</b>"
+  },
+  {
+   "id": "s36vrmc3c1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Plasma osmolality ≈ {{c1::2 × (Na + K) + urea + glucose}} (mmol/L) = {{c2::290 ± 5}} mOsm/L",
+   "extra": "Sodium (with its anions) carries most osmoles; urea and glucose add their share"
+  },
+  {
+   "id": "s36vrmc3c2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Plasma osmolality ≈ {{c1::2 × (Na + K) + urea + glucose}} (mmol/L) = {{c2::290 ± 5}} mOsm/L",
+   "extra": "Sodium (with its anions) carries most osmoles; urea and glucose add their share"
+  },
+  {
+   "id": "s36vrmc6",
+   "type": "text",
+   "front": "Calcium and phosphate in chronic kidney failure?",
+   "back": "Ca ↓, phosphate ↑, PTH ↑ (secondary hyperparathyroidism) → renal osteodystrophy/osteomalacia",
+   "extra": "• Low calcium : because the kidney <b>can't activate vitamin D</b> <br>• High phosphate : because of <b>reduced excretion</b> <br>• High PTH = <b>secondary hyperparathyroidism</b> (not hypoparathyroidism)"
+  },
+  {
+   "id": "s36vrmc8",
+   "type": "text",
+   "front": "Diuresis: normal, polyuria, oliguria, anuria?",
+   "back": "Normal 0.75–2 L/24 h; polyuria &gt; 2.5 L; oliguria &lt; 0.6 L; anuria &lt; 0.1 L",
+   "extra": "A normal diuresis <b>does not prove normal kidney function</b> (water excretion can be kept while GFR falls); oliguria/polyuria can be physiological with low/high intake"
+  },
+  {
+   "id": "s36vrmca",
+   "type": "text",
+   "front": "Causes of polyuria?",
+   "back": "Acute and chronic renal failure (polyuric phases), diabetes insipidus (ADH problem)",
+   "extra": "The tubules <b>can't concentrate</b> urine"
+  },
+  {
+   "id": "s36vrmcc",
+   "type": "text",
+   "front": "Proteinuria: screening, confirmation, physiological limit, functional vs pathological?",
+   "back": "Screen with dipstick (qualitative) → confirm in 24-h urine; physiological 50–150 mg/24 h<br>Functional: moderate, intermittent, no lesion (orthostatism, effort, HTN)<br>Pathological: &gt; 150 mg/24 h, permanent",
+   "extra": "Proteinuria is the <b>commonest urinary anomaly</b> and can be the only sign of kidney damage"
+  },
+  {
+   "id": "s36vrmcec1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Microalbuminuria = {{c1::30–300}} mg/24 h: an early marker of {{c2::glomerular}} damage (e.g. {{c3::diabetic}} nephropathy)",
+   "extra": "It sits between normal albumin loss (&lt; 30) and frank proteinuria (&gt; 300); it is <b>glomerular, not tubular</b>"
+  },
+  {
+   "id": "s36vrmcec2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Microalbuminuria = {{c1::30–300}} mg/24 h: an early marker of {{c2::glomerular}} damage (e.g. {{c3::diabetic}} nephropathy)",
+   "extra": "It sits between normal albumin loss (&lt; 30) and frank proteinuria (&gt; 300); it is <b>glomerular, not tubular</b>"
+  },
+  {
+   "id": "s36vrmcec3",
+   "type": "cloze",
+   "k": 3,
+   "front": "Microalbuminuria = {{c1::30–300}} mg/24 h: an early marker of {{c2::glomerular}} damage (e.g. {{c3::diabetic}} nephropathy)",
+   "extra": "It sits between normal albumin loss (&lt; 30) and frank proteinuria (&gt; 300); it is <b>glomerular, not tubular</b>"
+  },
+  {
+   "id": "s36vrmci",
+   "type": "text",
+   "front": "Urinary ionogram — what is normal Na/K?",
+   "back": "Na⁺/K⁺ &gt; 1",
+   "extra": "Reflects intake and aldosterone; essential to follow renal failure"
+  },
+  {
+   "id": "s36vrmck",
+   "type": "text",
+   "front": "Definition of clearance and its formula?",
+   "back": "Volume of plasma cleared of a substance per unit time: C = U × V / P",
+   "extra": "If a substance is <b>filtered but neither reabsorbed nor secreted</b>, its clearance equals GFR"
+  },
+  {
+   "id": "s36vrmcm",
+   "type": "text",
+   "front": "Why is creatinine clearance useful, and its normal values?",
+   "back": "Independent of diuresis, directly reflects GFR; women 110 ± 20, men 130 ± 20 mL/min per 1.73 m²",
+   "extra": "Main error source: <b>incomplete 24-h urine collection</b> → now replaced by formulas (MDRD) that use muscle mass"
+  },
+  {
+   "id": "s36vrmco",
+   "type": "text",
+   "front": "CKD grades by creatinine clearance (as taught)?",
+   "back": "50–70 mL/min: moderate<br>20–50: significant<br>5–20: severe<br>&lt; 5: kidney can't maintain homeostasis → dialysis or transplant",
+   "extra": "Most biological disorders appear once clearance falls <b>below 20</b>"
+  },
+  {
+   "id": "s36vrmcq",
+   "type": "text",
+   "front": "Concentration vs dilution test?",
+   "back": "Concentration: water fast 8 p.m.–8 a.m. → morning urine &gt; 800 mOsm/kg<br>Dilution: 20 mL/kg water load → one sample ~100 mOsm/kg; 50% excreted in 2 h, 80% in 5 h",
+   "extra": "They test the <b>tubules'</b> ability to concentrate and dilute (ADH axis)"
+  },
+  {
+   "id": "s36vrmcs",
+   "type": "text",
+   "front": "How does the kidney control acid–base balance?",
+   "back": "HCO₃⁻ reabsorption, titratable acid (H⁺) excretion, ammonia secretion",
+   "extra": "These regenerate bicarbonate and excrete the daily acid load"
   }
  ],
  "deeper": [
@@ -31887,6 +33037,106 @@ SINA.lectures["biochem-spe"] = {
    "target": "mono",
    "front": "What is at the arrow, and why does it matter?",
    "back": "Monoclonal gammopathy. A narrow-based peak: myeloma, lymphoma or benign; confirmed by immunofixation."
+  },
+  {
+   "id": "s36vrn5u",
+   "type": "text",
+   "front": "Which organ makes which serum proteins?",
+   "back": "Liver: all except γ-globulins<br>Lymphoid tissue (plasma cells): γ-globulins",
+   "extra": "So the protein profile reflects <b>liver</b> and <b>immune</b> function"
+  },
+  {
+   "id": "s36vrn5w",
+   "type": "text",
+   "front": "Principle of serum protein electrophoresis?",
+   "back": "At alkaline pH (8.2–8.6) all proteins are negatively charged → migrate to the anode, separated by size and charge into 5 fractions",
+   "extra": "Proteins are <b>amphoteric</b>; at a pH above their isoelectric point they become anions",
+   "img": "files/cards/biochem-spe/sina_b10_06.jpg"
+  },
+  {
+   "id": "s36vrn5y",
+   "type": "text",
+   "front": "Pre-analytical rules for protein electrophoresis?",
+   "back": "Use serum (dry tube or clot activator) — no anticoagulant; no haemolysis; store at 4 °C up to 1 week if delayed",
+   "extra": "• No anticoagulant : because plasma contains <b>fibrinogen</b> → extra band <br>• No haemolysis : because <b>haemoglobin</b> → extra band (splits α2)"
+  },
+  {
+   "id": "s36vrn62",
+   "type": "text",
+   "front": "5 fractions in order from the anode, and normal A/G ratio?",
+   "back": "Albumin (fastest, farthest), α1, α2, β, γ; A/G = 1.2–1.8",
+   "extra": "Albumin is the <b>most abundant and fastest</b>; each globulin band is a group of proteins with <b>similar physicochemical properties</b>",
+   "img": "files/cards/biochem-spe/sina_b10_14.jpg"
+  },
+  {
+   "id": "s36vrn64",
+   "type": "text",
+   "front": "What do the α1/α2 and γ fractions mainly contain?",
+   "back": "α1, α2: inflammatory-reaction proteins<br>γ: immunoglobulins (antibodies)",
+   "extra": "That is why <b>inflammation raises α1 and α2</b>; complement proteins are not in γ"
+  },
+  {
+   "id": "s36vrn66",
+   "type": "text",
+   "front": "Physiological variations on electrophoresis?",
+   "back": "Albumin ↓ pregnancy, elderly; α ↑ pregnancy; β ↑ pregnancy and age 40–70; γ low in infants and elderly",
+   "extra": "Infants have low γ-globulins (immature immunity) → <b>colostrum</b> passes maternal antibodies"
+  },
+  {
+   "id": "s36vrn68",
+   "type": "text",
+   "front": "4 artefacts that can mimic a pathological peak?",
+   "back": "Dye bubble, high CRP (peak in γ zone at 100–150 mg/L), haemoglobin (haemolysis, splits α2), fibrinogen (plasma instead of serum)",
+   "extra": "Each creates an <b>extra band</b> that could be mistaken for a monoclonal peak"
+  },
+  {
+   "id": "s36vrn6a",
+   "type": "text",
+   "front": "Bisalbuminaemia?",
+   "back": "Split albumin peak: hereditary (permanent, harmless) or acquired (temporary, e.g. β-lactams in renal failure)",
+   "extra": "Two albumins of different structure or with bound drug migrate differently"
+  },
+  {
+   "id": "s36vrn6e",
+   "type": "text",
+   "front": "α1 and α2 fraction changes?",
+   "back": "α1 ↓: α1-antitrypsin deficiency; ↑ acute inflammation<br>α2 ↓: intravascular haemolysis (haptoglobin); ↑ inflammation, nephrotic syndrome (α2-macroglobulin)",
+   "extra": "• Haptoglobin ↓ : because it <b>binds free haemoglobin</b> and is cleared <br>• α2-macroglobulin ↑ in nephrotic : because it is <b>too big to leak</b> into urine"
+  },
+  {
+   "id": "s36vrn6g",
+   "type": "text",
+   "front": "β–γ bridging (beta-gamma block) — meaning?",
+   "back": "Alcoholic cirrhosis: polyclonal IgA fills the gap between β and γ",
+   "extra": "Many plasma-cell clones make <b>IgA</b> against abnormal liver tissue; it is not a fall in β"
+  },
+  {
+   "id": "s36vrn6i",
+   "type": "text",
+   "front": "γ-globulin decrease?",
+   "back": "Physiological in infants (and elderly); primary or secondary immune deficiency (chemotherapy, corticosteroids)",
+   "extra": "Recurrent bacterial infections + low γ suggests <b>immune deficiency</b>"
+  },
+  {
+   "id": "s36vrn6k",
+   "type": "text",
+   "front": "Polyclonal vs monoclonal γ increase?",
+   "back": "Polyclonal: broad dome (infection, many Ig)<br>Monoclonal: narrow peak — malignant (myeloma), associated (lymphoma) or benign (elderly)",
+   "extra": "A narrow peak = <b>one plasma-cell clone</b> making one Ig; a monoclonal peak <b>may reveal malignant disease</b>"
+  },
+  {
+   "id": "s36vrn6m",
+   "type": "text",
+   "front": "Next test after a monoclonal peak?",
+   "back": "Immunofixation: anti-G, A, M, κ, λ antibodies on 6 tracks identify the Ig type",
+   "extra": "Typing matters because diseases differ (<b>Kahler/myeloma</b>, <b>Waldenström</b>) and so does treatment"
+  },
+  {
+   "id": "s36vrn6o",
+   "type": "text",
+   "front": "Indications for protein electrophoresis?",
+   "back": "High serum protein, unexplained high ESR, recurrent bacterial infections, bone pain/hypercalcaemia (myeloma), suspected inflammation, suspected cirrhosis",
+   "extra": "It <b>orients</b> diagnosis and follow-up; it does not confirm"
   }
  ],
  "deeper": [
@@ -36421,6 +37671,133 @@ SINA.lectures["biochem-lipids"] = {
    "target": "hdl",
    "front": "What is at the arrow, and why does it matter?",
    "back": "HDL. Apo AI activates LCAT, which esterifies free cholesterol; anti-atherogenic."
+  },
+  {
+   "id": "s36vrmj2",
+   "type": "text",
+   "front": "Origins of triglycerides and cholesterol?",
+   "back": "TG: food (exogenous) or synthesis from sugars/alcohol via acetyl-CoA<br>Cholesterol: 1/3 food, 2/3 liver synthesis (~800 mg/day)",
+   "extra": "That is why <b>alcohol and sugar raise triglycerides</b>, and why diet alone only partly lowers cholesterol"
+  },
+  {
+   "id": "s36vrmj4",
+   "type": "text",
+   "front": "Two roles of apoproteins?",
+   "back": "Structural: keep the lipoprotein soluble for transport<br>Metabolic: bind receptors and activate enzymes (e.g. Apo AI activates LCAT)",
+   "extra": "Apoproteins are the lipoprotein's <b>address label and key</b>"
+  },
+  {
+   "id": "s36vrmj6",
+   "type": "text",
+   "front": "4 lipoprotein classes — which is richest in TG, cholesterol esters, phospholipids?",
+   "back": "Chylomicrons (most TG, 86–94%) &gt; VLDL (TG 55–65%) &gt; LDL (rich in cholesterol esters) &gt; HDL (rich in phospholipids)",
+   "extra": "From chylomicrons to HDL they get <b>less fatty, smaller and denser</b>",
+   "img": "files/cards/biochem-lipids/sina_b07_11.jpg"
+  },
+  {
+   "id": "s36vrmj8",
+   "type": "text",
+   "front": "Main apoproteins of LDL and HDL?",
+   "back": "LDL: Apo B (B100)<br>HDL: Apo A (AI, AII) and C",
+   "extra": "Apo B binds the <b>LDL receptor</b>; Apo AI activates <b>LCAT</b>"
+  },
+  {
+   "id": "s36vrmja",
+   "type": "text",
+   "front": "Densest lipoprotein and largest lipoprotein?",
+   "back": "Densest: HDL<br>Largest/heaviest: chylomicrons",
+   "extra": "More fat = <b>bigger and lighter</b>, so chylomicrons float"
+  },
+  {
+   "id": "s36vrmjc",
+   "type": "text",
+   "front": "Origin of chylomicrons vs VLDL?",
+   "back": "Chylomicrons: intestine, after meals (exogenous TG) → lymph → blood<br>VLDL: liver (endogenous TG; ~20% exogenous)",
+   "extra": "Each carries triglycerides from where they enter or are made to <b>the tissues</b>"
+  },
+  {
+   "id": "s36vrmje",
+   "type": "text",
+   "front": "Fate of chylomicrons and VLDL?",
+   "back": "Lipoprotein lipase (capillary endothelium) hydrolyses their TG → glycerol + fatty acids<br>Chylomicrons → remnants → taken up by liver (Apo B/E receptor)<br>VLDL → IDL → (hepatic lipase) → LDL",
+   "extra": "LPL frees fatty acids for <b>energy or storage in fat</b>; what is left becomes smaller, cholesterol-rich particles"
+  },
+  {
+   "id": "s36vrmjg",
+   "type": "text",
+   "front": "Fate of LDL ('bad cholesterol')?",
+   "back": "Taken up by the liver and peripheral cells via receptors; lysosomes free cholesterol for the cell; excess is picked up by HDL",
+   "extra": "LDL <b>delivers cholesterol to tissues</b>; in excess it deposits in the arterial wall (atherogenic)"
+  },
+  {
+   "id": "s36vrmji",
+   "type": "text",
+   "front": "Role of HDL ('good cholesterol')?",
+   "back": "Collects excess free cholesterol, esterifies it with LCAT, brings it back to the liver or steroidogenic tissues (reverse transport)",
+   "extra": "Removing cholesterol from vessels is <b>anti-atherogenic</b>"
+  },
+  {
+   "id": "s36vrmjk",
+   "type": "text",
+   "front": "Parameters of the lipid profile (Exploration of a Lipid Anomaly)?",
+   "back": "Serum appearance, triglycerides, total cholesterol, HDL-cholesterol, LDL-cholesterol (calculated or measured)",
+   "extra": "Apo AI and Apo B are added when TG is high or results are hard to interpret; <b>VLDL is not part</b> of the routine profile"
+  },
+  {
+   "id": "s36vrmjm",
+   "type": "text",
+   "front": "Sampling conditions for a lipid profile?",
+   "back": "≥ 12 h fast, rest 15 min, no haemolysis, dry or heparin tube, away from acute illness (wait 3–4 months after MI)",
+   "extra": "Meals, acute infection, hepatitis, infarction and surgery all <b>temporarily change lipids</b>"
+  },
+  {
+   "id": "s36vrmjo",
+   "type": "text",
+   "front": "Serum appearance and meaning?",
+   "back": "Clear: normal (but can hide hypercholesterolaemia)<br>Lactescent / creamy layer: chylomicrons<br>Cloudy/opalescent: VLDL or IDL<br>Cloudy + creamy supernatant: VLDL + chylomicrons",
+   "extra": "• Clear : because cholesterol-rich <b>LDL is too small</b> to scatter light <br>• Creamy layer : because <b>chylomicrons float</b> <br>• Opalescent : because <b>VLDL scatter light</b> but stay mixed"
+  },
+  {
+   "id": "s36vrmjq",
+   "type": "text",
+   "front": "Reference values: TG, total cholesterol, HDL?",
+   "back": "TG 0.5–1.5 g/L; total cholesterol 1.5–2 g/L; HDL 0.35–0.65 g/L",
+   "extra": "Total/HDL ratio is a CV risk index: should be <b>&lt; 4.9 in men, &lt; 4.2 in women</b>"
+  },
+  {
+   "id": "s36vrmjsc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Friedewald: LDL = {{c1::TC − HDL − TG/5}} (g/L); valid only if TG &lt; {{c2::3.5 g/L (4 mmol/L)}}",
+   "extra": "TG/5 estimates <b>VLDL-cholesterol</b>; when TG is high that estimate fails → measure LDL directly or use Planella's formula"
+  },
+  {
+   "id": "s36vrmjsc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Friedewald: LDL = {{c1::TC − HDL − TG/5}} (g/L); valid only if TG &lt; {{c2::3.5 g/L (4 mmol/L)}}",
+   "extra": "TG/5 estimates <b>VLDL-cholesterol</b>; when TG is high that estimate fails → measure LDL directly or use Planella's formula"
+  },
+  {
+   "id": "s36vrmjv",
+   "type": "text",
+   "front": "LDL targets by cardiovascular risk?",
+   "back": "No CV risk factor: LDL &lt; 4 mmol/L<br>With risk factors: LDL &lt; 2.6 mmol/L",
+   "extra": "Risk factors: age (M &gt; 50, F &gt; 60), early coronary disease, parental MI, smoking, HTN, type 2 diabetes, HDL &lt; 1 mmol/L, microalbuminuria"
+  },
+  {
+   "id": "s36vrmjx",
+   "type": "text",
+   "front": "Apo B / Apo AI — what do they tell you?",
+   "back": "Most accurate measure of atherogenic risk: risk ↑ with Apo B, ↓ with Apo AI; higher B/AI ratio = higher risk",
+   "extra": "Apo B counts <b>atherogenic particles</b> (one per LDL/VLDL); Apo AI reflects <b>protective HDL</b>"
+  },
+  {
+   "id": "s36vrmjz",
+   "type": "text",
+   "front": "Definition of dyslipidaemia, and causes of secondary hypocholesterolaemia?",
+   "back": "↑ cholesterol and/or TG, or ↑ LDL with ↓ HDL<br>Hypocholesterolaemia (TC &lt; 1.3 g/L): hereditary or secondary (hyperthyroidism, severe liver damage)",
+   "extra": "• Hyperthyroidism : because it <b>speeds up cholesterol breakdown</b> <br>• Liver failure : because the liver <b>makes 2/3 of cholesterol</b>"
   }
  ],
  "deeper": [
@@ -40117,6 +41494,127 @@ SINA.lectures["biochem-calcium"] = {
    "target": "kid",
    "front": "What is at the arrow, and why does it matter?",
    "back": "Kidney. Reabsorbs 95% of filtered calcium and 90% of filtered phosphate."
+  },
+  {
+   "id": "s36vrn6q",
+   "type": "text",
+   "front": "Vital roles of calcium vs phosphorus (besides bone)?",
+   "back": "Calcium: neuromuscular excitability, enzymes, membrane transport, hormone action, clotting<br>Phosphorus: activating molecules (sugar phosphates), ATP, enzyme regulation, phospholipids/nucleic acids, acid–base buffer",
+   "extra": "Calcium is a <b>signal</b>; phosphate is a <b>building block and energy carrier</b>"
+  },
+  {
+   "id": "s36vrn6s",
+   "type": "text",
+   "front": "3 organs and 3 hormones regulating Ca–P balance?",
+   "back": "Organs: bone, intestine, kidney<br>Hormones: PTH, calcitonin, vitamin D (calcitriol)",
+   "extra": "Each hormone changes <b>gut absorption, bone storage and kidney reabsorption</b>; the thyroid (parafollicular C cells) makes calcitonin"
+  },
+  {
+   "id": "s36vrn6uc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Calcium needs: adult {{c1::800–1000 mg/day}}, rising to {{c2::1.2 g/day}} in growth, pregnancy, lactation and menopause",
+   "extra": "These periods <b>build or lose bone</b> fast"
+  },
+  {
+   "id": "s36vrn6uc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Calcium needs: adult {{c1::800–1000 mg/day}}, rising to {{c2::1.2 g/day}} in growth, pregnancy, lactation and menopause",
+   "extra": "These periods <b>build or lose bone</b> fast"
+  },
+  {
+   "id": "s36vrn6x",
+   "type": "text",
+   "front": "Body calcium distribution and forms of serum calcium?",
+   "back": "~1 kg; 99% in bone<br>Serum: 50% diffusible (45% ionised + 5% complexed), 50% protein-bound (80% to albumin)",
+   "extra": "Only the <b>ionised</b> fraction is active; protein-bound calcium is not filtered by the kidney",
+   "img": "files/cards/biochem-calcium/sina_b12_06.jpg"
+  },
+  {
+   "id": "s36vrn6z",
+   "type": "text",
+   "front": "Why does serum calcium change with protein level, and how to correct it?",
+   "back": "Half of calcium is protein-bound, so low albumin lowers total calcium; corrected Ca = measured Ca (mmol/L) + (40 − albumin g/L)/40",
+   "extra": "Correction stops you treating a <b>falsely low</b> total calcium in hypoalbuminaemia (ionised Ca may be normal)"
+  },
+  {
+   "id": "s36vrn71",
+   "type": "text",
+   "front": "Calcium absorption: site and mechanisms?",
+   "back": "Duodenum; active (saturable, calcitriol-dependent, works at low intake) and passive (gradient, takes over above ~600 mg/day)",
+   "extra": "Acid helps <b>dissolve calcium salts</b>, so absorption is best in the duodenum"
+  },
+  {
+   "id": "s36vrn73",
+   "type": "text",
+   "front": "Renal handling of calcium?",
+   "back": "Only ultrafilterable Ca (≈ half) is filtered; ~95% reabsorbed; low calcaemia → all reabsorbed, high → only half",
+   "extra": "Calciuria <b>follows calcaemia</b> to keep blood calcium stable"
+  },
+  {
+   "id": "s36vrn75",
+   "type": "text",
+   "front": "Phosphorus: needs, absorption site, distribution, renal handling?",
+   "back": "Needs 1 g/day (1.2–1.4 in pregnancy/lactation); jejunum–ileum (active calcitriol-dependent + passive); 85% bone, 14% intracellular, 1% plasma; 90% reabsorbed in proximal tubule (competes with glucose)",
+   "extra": "Absorption <b>follows intake</b>, so the kidney does most of the regulation"
+  },
+  {
+   "id": "s36vrn77",
+   "type": "text",
+   "front": "PTH: source, structure, active part, effects?",
+   "back": "Parathyroid cells; 84 aa; N-terminal fragment carries all activity<br>Ca ↑ (bone resorption, gut absorption, renal reabsorption); phosphate ↓",
+   "extra": "PTH is <b>hypercalcaemic and hypophosphataemic</b> (it makes the kidney waste phosphate); not made by parafollicular cells",
+   "img": "files/cards/biochem-calcium/sina_b12_15.jpg"
+  },
+  {
+   "id": "s36vrn79",
+   "type": "text",
+   "front": "Calcitonin: source and effects?",
+   "back": "Thyroid parafollicular (C) cells; fixes Ca and P on bone, ↓ renal reabsorption, no direct gut effect → hypocalcaemic, hypophosphataemic",
+   "extra": "It is the <b>opposite of PTH</b> for calcium"
+  },
+  {
+   "id": "s36vrn7b",
+   "type": "text",
+   "front": "Vitamin D activation — where?",
+   "back": "Liver: 25-hydroxylation → 25-OH-D3; kidney: 1α-hydroxylation → 1,25-(OH)₂D3 (calcitriol, most active)",
+   "extra": "The skin <b>makes</b> D3 from UV light but does not hydroxylate it (the lecture slide swaps C1/C25)"
+  },
+  {
+   "id": "s36vrn7d",
+   "type": "text",
+   "front": "Calcitriol effects?",
+   "back": "↑ gut absorption of Ca and P, ↑ renal reabsorption (↓ calciuria), bone resorption + mineralisation → hypercalcaemic and hyperphosphataemic",
+   "extra": "Unlike PTH, calcitriol <b>raises both</b> calcium and phosphate"
+  },
+  {
+   "id": "s36vrn7f",
+   "type": "text",
+   "front": "Other hormones affecting bone (not true regulators)?",
+   "back": "Estrogens: ↑ Ca absorption and mineralisation<br>Thyroid hormones: ↑ absorption and bone turnover<br>Cortisol: ↓ mineralisation and absorption",
+   "extra": "Explains <b>post-menopausal and steroid-induced osteoporosis</b>"
+  },
+  {
+   "id": "s36vrn7h",
+   "type": "text",
+   "front": "Pre-analytical rules for calcaemia and calciuria?",
+   "back": "Morning, fasting; short loose tourniquet; no EDTA, citrate, oxalate; 24-h urine in plastic or decalcified glass",
+   "extra": "• Tourniquet : because stasis <b>raises proteins → total Ca</b> <br>• No EDTA/citrate/oxalate : because they <b>chelate calcium</b> <br>• Plastic bottle : because glass can <b>release calcium</b>"
+  },
+  {
+   "id": "s36vrn7j",
+   "type": "text",
+   "front": "Reference values: calcaemia and phosphataemia?",
+   "back": "Ca 85–105 mg/L (2.25–2.60 mmol/L)<br>Phosphate adult 30–40 mg/L, child 40–60 mg/L",
+   "extra": "Children have higher phosphate because of <b>bone growth</b>"
+  },
+  {
+   "id": "s36vrn7l",
+   "type": "text",
+   "front": "When to measure PTH vs vitamin D?",
+   "back": "PTH: hypercalcaemia (incl. paraneoplastic PTH-like)<br>Vitamin D: hypocalcaemia",
+   "extra": "Each tests the hormone most likely to <b>explain that direction</b> of change"
   }
  ],
  "deeper": [
@@ -44165,6 +45663,161 @@ SINA.lectures["biochem-iron"] = {
    "target": "hep",
    "front": "What is at the arrow, and why does it matter?",
    "back": "Hepcidin. Liver hormone that blocks iron exit from enterocytes and macrophages when iron is high."
+  },
+  {
+   "id": "s36vrn7n",
+   "type": "text",
+   "front": "Total body iron and its distribution?",
+   "back": "~4 g: heme Fe²⁺ (haemoglobin 60%, myoglobin 5%, enzymes); non-heme Fe³⁺ (stores ferritin + haemosiderin 35%, plasma transferrin iron ~0.05 g)",
+   "extra": "Most iron is <b>in red cells</b>, so blood loss is the main way to lose it"
+  },
+  {
+   "id": "s36vrn7p",
+   "type": "text",
+   "front": "Two storage forms of iron?",
+   "back": "Ferritin (easily mobilised) and haemosiderin (slowly mobilised, Perls/Prussian-blue stain)",
+   "extra": "Haemosiderin comes from <b>digested ferritin aggregates</b>; lactoferrin and hepcidin are not storage forms"
+  },
+  {
+   "id": "s36vrn7r",
+   "type": "text",
+   "front": "Iron cycle?",
+   "back": "Old red cells destroyed by macrophages → iron stored (ferritin/haemosiderin) or carried by transferrin → marrow (erythroblasts), liver stores; losses via urine, desquamation, menstruation, pregnancy",
+   "extra": "The body <b>recycles almost all its iron</b>; there is no active excretion route"
+  },
+  {
+   "id": "s36vrn7tc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Daily iron needs: men {{c1::1 mg}}, women {{c2::2 mg}}, pregnancy {{c3::3 mg}} (2 first trimesters) up to {{c4::10 mg}} (3rd)",
+   "extra": "Women lose iron with <b>menstruation</b>; the fetus takes most in the 3rd trimester"
+  },
+  {
+   "id": "s36vrn7tc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Daily iron needs: men {{c1::1 mg}}, women {{c2::2 mg}}, pregnancy {{c3::3 mg}} (2 first trimesters) up to {{c4::10 mg}} (3rd)",
+   "extra": "Women lose iron with <b>menstruation</b>; the fetus takes most in the 3rd trimester"
+  },
+  {
+   "id": "s36vrn7tc3",
+   "type": "cloze",
+   "k": 3,
+   "front": "Daily iron needs: men {{c1::1 mg}}, women {{c2::2 mg}}, pregnancy {{c3::3 mg}} (2 first trimesters) up to {{c4::10 mg}} (3rd)",
+   "extra": "Women lose iron with <b>menstruation</b>; the fetus takes most in the 3rd trimester"
+  },
+  {
+   "id": "s36vrn7tc4",
+   "type": "cloze",
+   "k": 4,
+   "front": "Daily iron needs: men {{c1::1 mg}}, women {{c2::2 mg}}, pregnancy {{c3::3 mg}} (2 first trimesters) up to {{c4::10 mg}} (3rd)",
+   "extra": "Women lose iron with <b>menstruation</b>; the fetus takes most in the 3rd trimester"
+  },
+  {
+   "id": "s36vrn7y",
+   "type": "text",
+   "front": "Iron absorption: site, fraction, what helps it, how is it regulated?",
+   "back": "Duodenum/upper jejunum; ~10% of intake; helped by vitamin C and acid; heme (animal) iron absorbed better; absorption ↓ with overload, ↑ with erythropoietic demand",
+   "extra": "The body absorbs <b>only what it needs</b> — absorption is the main control point"
+  },
+  {
+   "id": "s36vrn80",
+   "type": "text",
+   "front": "Transferrin: source, binding, saturation, regulation?",
+   "back": "Mainly liver; binds 2 Fe³⁺; ~1/3 saturated; ↑ synthesis when stores ↓, ↓ in overload",
+   "extra": "More transferrin when stores are low = trying to <b>catch more iron</b>"
+  },
+  {
+   "id": "s36vrn82",
+   "type": "text",
+   "front": "Transferrin receptors and soluble TfR?",
+   "back": "On all cells, most on erythroblasts; TfR number controls uptake; sTfR (shed into plasma) correlates with marrow proliferation and rises in iron deficiency",
+   "extra": "sTfR detects <b>iron deficiency even during inflammation</b> (when ferritin is falsely high)",
+   "img": "files/cards/biochem-iron/sina_b13_12.jpg"
+  },
+  {
+   "id": "s36vrn84",
+   "type": "text",
+   "front": "Tissue vs plasma ferritin?",
+   "back": "Tissue: apoferritin + Fe³⁺ in macrophages (first mobilised) and hepatocytes<br>Plasma: tiny amount (~150 µg/L) but reflects stores well (80% from macrophages, glycosylated, iron-poor)",
+   "extra": "Plasma ferritin is <b>quantitatively minor</b> but the best index of reserves"
+  },
+  {
+   "id": "s36vrn86",
+   "type": "text",
+   "front": "Pre-analytical rules for serum iron?",
+   "back": "Fasting, stop iron therapy 1 week before, no haemolysis",
+   "extra": "Isolated serum iron is <b>useless</b> — always pair it with transferrin"
+  },
+  {
+   "id": "s36vrn88c1",
+   "type": "cloze",
+   "k": 1,
+   "front": "TIBC (µmol/L) = transferrin (g/L) × {{c1::25}}; transferrin saturation = serum iron / TIBC × 100 — normal men {{c2::20–40%}}, women {{c3::15–35%}}",
+   "extra": "Each g/L of transferrin can carry about 25 µmol/L of iron; transferrin is measured mainly to <b>calculate TIBC and TS</b>"
+  },
+  {
+   "id": "s36vrn88c2",
+   "type": "cloze",
+   "k": 2,
+   "front": "TIBC (µmol/L) = transferrin (g/L) × {{c1::25}}; transferrin saturation = serum iron / TIBC × 100 — normal men {{c2::20–40%}}, women {{c3::15–35%}}",
+   "extra": "Each g/L of transferrin can carry about 25 µmol/L of iron; transferrin is measured mainly to <b>calculate TIBC and TS</b>"
+  },
+  {
+   "id": "s36vrn88c3",
+   "type": "cloze",
+   "k": 3,
+   "front": "TIBC (µmol/L) = transferrin (g/L) × {{c1::25}}; transferrin saturation = serum iron / TIBC × 100 — normal men {{c2::20–40%}}, women {{c3::15–35%}}",
+   "extra": "Each g/L of transferrin can carry about 25 µmol/L of iron; transferrin is measured mainly to <b>calculate TIBC and TS</b>"
+  },
+  {
+   "id": "s36vrn8c",
+   "type": "text",
+   "front": "Reference values: ferritin and transferrin?",
+   "back": "Ferritin: men 30–300 µg/L, women 20–200 µg/L<br>Transferrin: 2.4–3.8 g/L",
+   "extra": "Ferritin has <b>no daily rhythm</b>"
+  },
+  {
+   "id": "s36vrn8e",
+   "type": "text",
+   "front": "Hepcidin — role?",
+   "back": "Liver hormone induced by high iron; blocks iron exit from enterocytes and macrophages → ↓ plasma iron; low iron → ↓ hepcidin",
+   "extra": "It is the <b>master brake</b> on iron entry into blood"
+  },
+  {
+   "id": "s36vrn8i",
+   "type": "text",
+   "front": "3 stages of iron deficiency and WHO anaemia criteria?",
+   "back": "Latent → proven → anaemia; Hb &lt; 120 g/L (women), &lt; 130 g/L (men), microcytic (MCV &lt; 80 fL), hypochromic",
+   "extra": "Stores (ferritin) fall <b>first</b>; Hb falls <b>last</b>"
+  },
+  {
+   "id": "s36vrn8k",
+   "type": "text",
+   "front": "First-line test for iron deficiency?",
+   "back": "Serum ferritin (&lt; 30 µg/L with anaemia is enough)",
+   "extra": "Low ferritin is <b>diagnostic</b>; TS only falls (&lt; 16%) late and is non-specific"
+  },
+  {
+   "id": "s36vrn8m",
+   "type": "text",
+   "front": "Primary haemochromatosis — genetics, mechanism, signs, labs?",
+   "back": "Autosomal recessive, HFE mutation → ↓ hepcidin → ↑ absorption; melanoderma, hepatomegaly → cirrhosis, diabetes, hypogonadism, heart failure/arrhythmia, arthropathy; ↑ iron, ↓ transferrin, TS very high, ferritin ↑ late",
+   "extra": "Iron not bound to transferrin is taken up by <b>liver, heart and pancreas</b>"
+  },
+  {
+   "id": "s36vrn8o",
+   "type": "text",
+   "front": "Screening and confirmation of haemochromatosis?",
+   "back": "TS &gt; 45% + ferritin &gt; 200 (F) / &gt; 300 (M) µg/L; confirm with HFE genotyping",
+   "extra": "TS is <b>raised in all overloads</b>; isolated high ferritin is not diagnostic but is used to <b>monitor</b> treatment"
+  },
+  {
+   "id": "s36vrn8q",
+   "type": "text",
+   "front": "Causes of secondary iron overload?",
+   "back": "Haemolytic anaemias (ineffective erythropoiesis → ↑ absorption), repeated transfusions, haemodialysis supplementation, liver disease, atransferrinaemia",
+   "extra": "Each <b>adds iron</b> the body cannot excrete"
   }
  ],
  "deeper": [
@@ -48592,6 +50245,182 @@ SINA.lectures["biochem-water"] = {
    "target": "reg",
    "front": "What is at the arrow, and why does it matter?",
    "back": "Regulation. Thirst, ADH (water), RAAS/aldosterone (sodium and water), ANF (natriuresis)."
+  },
+  {
+   "id": "s36vrmcu",
+   "type": "text",
+   "front": "What is an electrolyte, and what rule applies to every fluid?",
+   "back": "A compound that dissociates into ions in water; every compartment stays electrically neutral",
+   "extra": "Water moves <b>with electrolytes</b>, so the two can't be studied apart"
+  },
+  {
+   "id": "s36vrmcw",
+   "type": "text",
+   "front": "Body water content and how it varies?",
+   "back": "~60% of weight (42 L in a 70-kg man); women 50%; infants 75%; elderly &lt; 60%; muscle 75%, bone 22%, fat 10%",
+   "extra": "Fat holds little water, so women and obese people have <b>less water per kg</b>; rapid weight change = water gain or loss"
+  },
+  {
+   "id": "s36vrmd0",
+   "type": "text",
+   "front": "Fluid compartments?",
+   "back": "Intracellular: 40–50% of weight (~28 L, 2/3 of water)<br>Extracellular: 20% (interstitial 15% ~12 L, plasma 5% ~3 L)",
+   "extra": "Interstitial fluid is a <b>plasma ultrafiltrate</b> (low protein)"
+  },
+  {
+   "id": "s36vrmd2",
+   "type": "text",
+   "front": "mmol vs mEq?",
+   "back": "Monovalent ion: mEq = mmol (Na⁺ 142 mmol/L = 142 mEq/L)<br>Divalent: mEq = 2 × mmol (Ca²⁺ 2.5 mmol/L = 5 mEq/L)",
+   "extra": "mEq counts <b>charges</b>, so a 2+ ion counts twice"
+  },
+  {
+   "id": "s36vrmd4",
+   "type": "text",
+   "front": "Main cations/anions: plasma vs intracellular?",
+   "back": "Plasma: Na⁺ (cation), Cl⁻ then HCO₃⁻ and proteins (anions)<br>Intracellular: K⁺ (cation), phosphates then proteins (anions)",
+   "extra": "Na⁺ is the <b>main extracellular</b> and K⁺ the <b>main intracellular</b> cation"
+  },
+  {
+   "id": "s36vrmd6",
+   "type": "text",
+   "front": "Interstitial vs plasma composition (Donnan equilibrium)?",
+   "back": "Same ions minus proteins → anions ×1.05, cations ×0.95",
+   "extra": "Trapped negative proteins in plasma hold <b>extra cations</b> and push anions out",
+   "img": "files/cards/biochem-water/sina_b14_11.jpg"
+  },
+  {
+   "id": "s36vrmd8",
+   "type": "text",
+   "front": "How do Na⁺ and water cross the cell membrane?",
+   "back": "Na⁺ is pumped out by active transport (Na⁺/K⁺-ATPase); water moves freely by osmosis from hypotonic to hypertonic",
+   "extra": "The membrane is <b>semi-permeable</b>; the pump keeps Na⁺ out against its gradient using ATP; K⁺ enters actively, it is not 'released' out"
+  },
+  {
+   "id": "s36vrmda",
+   "type": "text",
+   "front": "Starling forces at the capillary?",
+   "back": "Arterial end: hydrostatic &gt; oncotic → water leaves (with O₂, nutrients)<br>Venous end: oncotic &gt; hydrostatic → water returns (with CO₂, waste)",
+   "extra": "Proteins can't cross the capillary, so they <b>pull water back</b> (oncotic pressure)"
+  },
+  {
+   "id": "s36vrmdc",
+   "type": "text",
+   "front": "Regulation of water/sodium: extra-renal vs renal?",
+   "back": "Extra-renal: shifts between compartments, thirst<br>Renal: ADH (water only, collecting ducts), RAAS (aldosterone: Na⁺ + water), ANF (natriuretic, diuretic, vasodilator)",
+   "extra": "ADH controls <b>concentration</b>; aldosterone controls <b>volume</b>; ANF opposes both"
+  },
+  {
+   "id": "s36vrmde",
+   "type": "text",
+   "front": "Pre-analytical rules for the ionogram?",
+   "back": "Avoid haemolysis and delays (K⁺); no sodium heparin (false Na⁺) or EDTA (false K⁺, as K-EDTA); can store 1 week at 4 °C (separated)",
+   "extra": "Cells leak K⁺; anticoagulant salts <b>add their own cation</b>"
+  },
+  {
+   "id": "s36vrmdg",
+   "type": "text",
+   "front": "Causes of false (pseudo-) hyponatraemia?",
+   "back": "Hypertriglyceridaemia (lactescent serum), hyperproteinaemia",
+   "extra": "Lipids/proteins take up plasma <b>volume</b>, so Na⁺ per litre of plasma looks low while Na⁺ in plasma water is normal"
+  },
+  {
+   "id": "s36vrmdic1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Natraemia {{c1::135–145}} mmol/L; kalaemia {{c2::3.5–5.5}} mmol/L; chloraemia {{c3::95–108}} mmol/L",
+   "extra": "Narrow ranges because these ions set <b>osmolality and excitability</b>"
+  },
+  {
+   "id": "s36vrmdic2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Natraemia {{c1::135–145}} mmol/L; kalaemia {{c2::3.5–5.5}} mmol/L; chloraemia {{c3::95–108}} mmol/L",
+   "extra": "Narrow ranges because these ions set <b>osmolality and excitability</b>"
+  },
+  {
+   "id": "s36vrmdic3",
+   "type": "cloze",
+   "k": 3,
+   "front": "Natraemia {{c1::135–145}} mmol/L; kalaemia {{c2::3.5–5.5}} mmol/L; chloraemia {{c3::95–108}} mmol/L",
+   "extra": "Narrow ranges because these ions set <b>osmolality and excitability</b>"
+  },
+  {
+   "id": "s36vrmdm",
+   "type": "text",
+   "front": "Roles of sodium?",
+   "back": "Main extracellular cation (90% extracellular); maintains extracellular osmotic pressure and water balance; regulated by the kidney",
+   "extra": "Its blood level depends on the <b>body's hydration state</b>; it maintains <b>extracellular</b> (not intracellular) osmotic pressure"
+  },
+  {
+   "id": "s36vrmdo",
+   "type": "text",
+   "front": "Causes of hyponatraemia?",
+   "back": "Sodium loss (renal, digestive); water excess (pure/hypotonic intake, ADH hypersecretion)",
+   "extra": "Low Na⁺ is usually <b>too much water</b> rather than too little salt"
+  },
+  {
+   "id": "s36vrmdq",
+   "type": "text",
+   "front": "Causes of hypernatraemia?",
+   "back": "Na⁺ intake &gt; water (hypertonic infusion); water deficit (no intake) or loss: renal (diuretics, hyperglycaemia, tubulopathy), insensible (fever, hyperventilation, heat), intestinal (diarrhoea)",
+   "extra": "High Na⁺ almost always means <b>not enough water</b>"
+  },
+  {
+   "id": "s36vrmds",
+   "type": "text",
+   "front": "Roles of potassium?",
+   "back": "Main intracellular cation; intracellular osmotic pressure; cell excitability; regulated by the kidney",
+   "extra": "Small changes in plasma K⁺ change the <b>resting membrane potential</b> of heart and muscle"
+  },
+  {
+   "id": "s36vrmdu",
+   "type": "text",
+   "front": "Hypokalaemia: signs and causes?",
+   "back": "K⁺ &lt; 3.5: constipation, cramps, hypotonia, cardiac signs (severity)<br>Causes: digestive loss (vomiting, diarrhoea), renal loss (hyperaldosteronism, tubulopathy), low intake (anorexia, unsupplemented IV nutrition)",
+   "extra": "Low K⁺ <b>hyperpolarises</b> muscle → weakness, ileus, arrhythmias"
+  },
+  {
+   "id": "s36vrmdw",
+   "type": "text",
+   "front": "Hyperkalaemia: danger level and causes?",
+   "back": "K⁺ &gt; 5.5; &gt; 6.5 mmol/L life-threatening (conduction disorders)<br>Causes: IV overload, renal failure, cell lysis (burns)",
+   "extra": "High K⁺ <b>depolarises</b> cardiac cells → conduction block, arrest"
+  },
+  {
+   "id": "s36vrmdy",
+   "type": "text",
+   "front": "Chloride: how does it vary and causes of hyper/hypochloraemia?",
+   "back": "Varies like Na⁺, opposite to HCO₃⁻<br>↑: NaCl/KCl infusion, anion loss, tubulopathy, dehydration<br>↓: vomiting, some diuretics",
+   "extra": "Cl⁻ and HCO₃⁻ <b>swap</b> to keep electrical neutrality; vomiting loses gastric HCl"
+  },
+  {
+   "id": "s36vrme0",
+   "type": "text",
+   "front": "Osmolality vs osmolarity?",
+   "back": "Osmolality: osmotically active particles per kg of water (280–300 mOsm/kg)<br>Osmolarity: per litre of plasma (280–295 mOsm/L)",
+   "extra": "Natraemia is a <b>good reflection</b> of osmolality; calculated = 2(Na + K) + urea + glucose (glucose is part of the formula)"
+  },
+  {
+   "id": "s36vrme2",
+   "type": "text",
+   "front": "Hypertonic vs hypotonic solution?",
+   "back": "Hypertonic: more concentrated than plasma<br>Hypotonic: less concentrated",
+   "extra": "A solution with the <b>same</b> concentration is isotonic (not hypertonic)"
+  },
+  {
+   "id": "s36vrme4",
+   "type": "text",
+   "front": "Causes of extracellular vs intracellular dehydration?",
+   "back": "Extracellular (isotonic loss of water + Na⁺): vomiting, diarrhoea, heat stroke, renal<br>Intracellular (pure water deficit): intubation (respiratory loss), unable to drink (head injury), diabetes insipidus",
+   "extra": "Extracellular = <b>salt and water</b> lost; intracellular = <b>water</b> lost → plasma becomes hypertonic, cells shrink"
+  },
+  {
+   "id": "s36vrme6",
+   "type": "text",
+   "front": "Causes of extracellular vs intracellular hyperhydration?",
+   "back": "Extracellular (oedema, Na⁺ excess): renal failure, heart failure, cirrhosis<br>Intracellular: low plasma osmolarity (Na⁺ loss or dilution)",
+   "extra": "Extra Na⁺ holds water <b>outside</b> cells; low osmolarity drives water <b>into</b> cells"
   }
  ],
  "deeper": [
@@ -52459,6 +54288,104 @@ SINA.lectures["biochem-acid-base"] = {
    "target": "ralk",
    "front": "What is at the arrow, and why does it matter?",
    "back": "Respiratory alkalosis. pH > 7.42, PaCO₂ < 36 mmHg, compensated by lower HCO₃⁻."
+  },
+  {
+   "id": "s36vrme8c1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Plasma pH {{c1::7.37–7.43}}; intracellular pH ≈ {{c2::7}}",
+   "extra": "Regulated by <b>buffers, lungs and kidneys</b> despite a daily acid load (mostly from protein)"
+  },
+  {
+   "id": "s36vrme8c2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Plasma pH {{c1::7.37–7.43}}; intracellular pH ≈ {{c2::7}}",
+   "extra": "Regulated by <b>buffers, lungs and kidneys</b> despite a daily acid load (mostly from protein)"
+  },
+  {
+   "id": "s36vrmeb",
+   "type": "text",
+   "front": "Acid vs base (Brønsted)?",
+   "back": "Acid: proton donor (AH ⇌ A⁻ + H⁺)<br>Base: proton acceptor",
+   "extra": "pH = −log[H⁺]"
+  },
+  {
+   "id": "s36vrmefc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Henderson–Hasselbalch for bicarbonate: pH = {{c1::6.1}} + log [HCO₃⁻] / ({{c2::0.03}} × PCO₂)",
+   "extra": "Kidneys control the <b>numerator</b> (HCO₃⁻), lungs the <b>denominator</b> (CO₂)"
+  },
+  {
+   "id": "s36vrmefc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Henderson–Hasselbalch for bicarbonate: pH = {{c1::6.1}} + log [HCO₃⁻] / ({{c2::0.03}} × PCO₂)",
+   "extra": "Kidneys control the <b>numerator</b> (HCO₃⁻), lungs the <b>denominator</b> (CO₂)"
+  },
+  {
+   "id": "s36vrmei",
+   "type": "text",
+   "front": "What makes a buffer effective, and why is bicarbonate the best extracellular buffer?",
+   "back": "pKa close to the medium's pH and high concentration; bicarbonate: high concentration, pKa near pH, and its CO₂ is regulated by ventilation",
+   "extra": "Bicarbonate acts <b>immediately</b> (first line) but is consumed"
+  },
+  {
+   "id": "s36vrmek",
+   "type": "text",
+   "front": "Other buffers and their importance?",
+   "back": "Proteins (low capacity); phosphate (low in plasma, important in urine); haemoglobin (high, intracellular); bone phosphates/carbamates (acidosis)",
+   "extra": "Haemoglobin binds H⁺ when it <b>releases O₂</b> in tissues"
+  },
+  {
+   "id": "s36vrmem",
+   "type": "text",
+   "front": "Lung response to metabolic acidosis vs alkalosis?",
+   "back": "Acidosis: chemoreceptors → hyperventilation → ↓ PaCO₂<br>Alkalosis: hypoventilation → ↑ PaCO₂",
+   "extra": "Fast (minutes) but <b>limited</b>; it compensates, it doesn't correct"
+  },
+  {
+   "id": "s36vrmeo",
+   "type": "text",
+   "front": "Two renal mechanisms of acid–base control?",
+   "back": "Reabsorb filtered HCO₃⁻ (proximal; excreted above 28 mmol/L)<br>Excrete H⁺ and regenerate HCO₃⁻ (distal): free H⁺ (small, sets urine pH, min 4.4), titratable acid H₂PO₄⁻ (1/3), ammonium NH₄⁺ (2/3)",
+   "extra": "Each H⁺ excreted as titratable acid or NH₄⁺ <b>creates a new HCO₃⁻</b>; slow but powerful and lasting"
+  },
+  {
+   "id": "s36vrmeq",
+   "type": "text",
+   "front": "Why does acidosis cause hyperkalaemia?",
+   "back": "Distal H⁺ and K⁺ exchange/compete: in acidosis cells take up H⁺ and release K⁺, and the kidney excretes H⁺ instead of K⁺",
+   "extra": "Ammoniagenesis is also <b>stimulated by acidosis and hyperkalaemia</b>"
+  },
+  {
+   "id": "s36vrmeu",
+   "type": "text",
+   "front": "Normal blood gas values?",
+   "back": "pH 7.37–7.43; PCO₂ 37–43 mmHg; PO₂ 75–100 mmHg; HCO₃⁻ 22–26 mmol/L; SaO₂ 95–99%; lactate 1–2 mmol/L",
+   "extra": "PCO₂ reflects <b>ventilation</b>, HCO₃⁻ the <b>metabolic</b> side"
+  },
+  {
+   "id": "s36vrmewc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Anion gap = (Na⁺ + K⁺) − (Cl⁻ + HCO₃⁻) = {{c1::12 ± 2}} mEq/L",
+   "extra": "A high gap means <b>unmeasured acids</b> (lactate, ketones) are present"
+  },
+  {
+   "id": "s36vrmey",
+   "type": "text",
+   "front": "4 primary acid–base disorders and their compensation?",
+   "back": "Metabolic acidosis: pH ↓, HCO₃⁻ &lt; 22 → PaCO₂ ↓<br>Respiratory acidosis: PaCO₂ &gt; 42 → HCO₃⁻ ↑<br>Metabolic alkalosis: HCO₃⁻ &gt; 26 → PaCO₂ ↑<br>Respiratory alkalosis: PaCO₂ &lt; 36 → HCO₃⁻ ↓",
+   "extra": "Compensation always moves the other variable <b>in the same direction</b> as the primary change"
+  },
+  {
+   "id": "s36vrmf0",
+   "type": "text",
+   "front": "Mixed acidosis vs mixed alkalosis?",
+   "back": "Mixed acidosis: PaCO₂ ↑ and HCO₃⁻ ↓<br>Mixed alkalosis: PaCO₂ ↓ and HCO₃⁻ ↑",
+   "extra": "Both changes push pH the <b>same way</b> → no compensation, severe pH change"
   }
  ],
  "deeper": [
@@ -56617,6 +58544,236 @@ SINA.lectures["biochem-thyroid"] = {
    "target": "tsh",
    "front": "What is at the arrow, and why does it matter?",
    "back": "TSH. Pituitary glycoprotein (common alpha, specific beta chain) that activates every step of synthesis."
+  },
+  {
+   "id": "s36vrmo4",
+   "type": "text",
+   "front": "Functional unit of the thyroid and its structure?",
+   "back": "The thyroid follicle: a single layer of cubic follicular cells (thyrocytes) around a central cavity of colloid",
+   "extra": "• Apical pole : faces the <b>colloid</b> (where hormones are made on thyroglobulin) <br>• Basal pole : faces the <b>blood vessels</b> (iodide uptake, hormone release)",
+   "img": "files/cards/biochem-thyroid/sina_b02_04.jpg"
+  },
+  {
+   "id": "s36vrmo6",
+   "type": "text",
+   "front": "Steps of thyroid hormone synthesis (in order)?",
+   "back": "1. Iodide uptake + oxidation by TPO<br>2. Thyronine formation<br>3. Thyroglobulin synthesis<br>4. Iodination of tyrosines (MIT, DIT)<br>5. Coupling<br>6. Release from thyroglobulin<br>7. Secretion",
+   "extra": "Hormones are built <b>on thyroglobulin in the colloid</b>, stored there, then cut free in <b>lysosomes</b> when needed"
+  },
+  {
+   "id": "s36vrmo8c1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Iodide is captured by {{c1::active transport}} (intracellular concentration ~{{c2::30×}} plasma) and oxidised to active iodine by {{c3::thyroid peroxidase (TPO)}}",
+   "extra": "Uptake must go <b>against a concentration gradient</b>, so it needs active transport; oxidation makes iodine <b>reactive</b> so it can bind tyrosine"
+  },
+  {
+   "id": "s36vrmo8c2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Iodide is captured by {{c1::active transport}} (intracellular concentration ~{{c2::30×}} plasma) and oxidised to active iodine by {{c3::thyroid peroxidase (TPO)}}",
+   "extra": "Uptake must go <b>against a concentration gradient</b>, so it needs active transport; oxidation makes iodine <b>reactive</b> so it can bind tyrosine"
+  },
+  {
+   "id": "s36vrmo8c3",
+   "type": "cloze",
+   "k": 3,
+   "front": "Iodide is captured by {{c1::active transport}} (intracellular concentration ~{{c2::30×}} plasma) and oxidised to active iodine by {{c3::thyroid peroxidase (TPO)}}",
+   "extra": "Uptake must go <b>against a concentration gradient</b>, so it needs active transport; oxidation makes iodine <b>reactive</b> so it can bind tyrosine"
+  },
+  {
+   "id": "s36vrmocc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Coupling: DIT + DIT = {{c1::T4}}; DIT + MIT = {{c2::T3}}",
+   "extra": "T4 = <b>4 iodines</b> (tetraiodothyronine), T3 = <b>3 iodines</b>; coupling is also done by <b>TPO</b>"
+  },
+  {
+   "id": "s36vrmocc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Coupling: DIT + DIT = {{c1::T4}}; DIT + MIT = {{c2::T3}}",
+   "extra": "T4 = <b>4 iodines</b> (tetraiodothyronine), T3 = <b>3 iodines</b>; coupling is also done by <b>TPO</b>"
+  },
+  {
+   "id": "s36vrmof",
+   "type": "text",
+   "front": "What is reverse T3?",
+   "back": "A form of T3 made and secreted by the thyroid that is <b>inactive</b>",
+   "extra": "Its iodines are on <b>different positions</b>, so it does not fit the T3 receptor"
+  },
+  {
+   "id": "s36vrmoh",
+   "type": "text",
+   "front": "What happens to MIT and DIT left after hormone release?",
+   "back": "Their iodine is removed by <b>deiodinase</b> and recycled",
+   "extra": "Iodine is scarce, so the thyroid <b>saves and reuses</b> it"
+  },
+  {
+   "id": "s36vrmojc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "T4 is about {{c1::90%}} of thyroid secretion, but {{c2::T3}} is the more active hormone (~{{c3::10×}})",
+   "extra": "T3 binds the nuclear receptor with <b>much higher affinity</b>; most T3 is made in <b>peripheral tissues</b> from T4 by deiodinase"
+  },
+  {
+   "id": "s36vrmojc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "T4 is about {{c1::90%}} of thyroid secretion, but {{c2::T3}} is the more active hormone (~{{c3::10×}})",
+   "extra": "T3 binds the nuclear receptor with <b>much higher affinity</b>; most T3 is made in <b>peripheral tissues</b> from T4 by deiodinase"
+  },
+  {
+   "id": "s36vrmojc3",
+   "type": "cloze",
+   "k": 3,
+   "front": "T4 is about {{c1::90%}} of thyroid secretion, but {{c2::T3}} is the more active hormone (~{{c3::10×}})",
+   "extra": "T3 binds the nuclear receptor with <b>much higher affinity</b>; most T3 is made in <b>peripheral tissues</b> from T4 by deiodinase"
+  },
+  {
+   "id": "s36vrmon",
+   "type": "text",
+   "front": "Which fraction of thyroid hormone is active and should be measured?",
+   "back": "The free fraction (FT4, FT3)",
+   "extra": "Only <b>unbound</b> hormone can enter cells; protein-bound hormone is <b>inactive</b> and its level changes with binding proteins (e.g. pregnancy)"
+  },
+  {
+   "id": "s36vrmop",
+   "type": "text",
+   "front": "3 thyroid hormone transport proteins?",
+   "back": "TBG, TBPA (transthyretin/prealbumin), albumin",
+   "extra": "• TBG : the <b>main</b> carrier, made by the liver, very high affinity for T4 <br>• TBPA : binds <b>mainly T3</b>, lower affinity for T4 <br>• Albumin : <b>non-specific</b> carrier"
+  },
+  {
+   "id": "s36vrmor",
+   "type": "text",
+   "front": "Where do T3 receptors sit, and what do they do?",
+   "back": "Cytoplasm (direct effects) and nucleus (gene transcription for enzymes)",
+   "extra": "Thyroid hormones act mainly by <b>switching on genes</b> for metabolic enzymes → slow but broad effects",
+   "img": "files/cards/biochem-thyroid/sina_b02_16.jpg"
+  },
+  {
+   "id": "s36vrmot",
+   "type": "text",
+   "front": "Regulation of thyroid secretion?",
+   "back": "↓ T4 → hypothalamic TRH → pituitary TSH → thyroid T4 secretion; ↑ T4 → negative feedback on hypothalamus and pituitary",
+   "extra": "A classic <b>negative feedback loop</b> keeps free hormone levels stable",
+   "img": "files/cards/biochem-thyroid/sina_b02_17.jpg"
+  },
+  {
+   "id": "s36vrmov",
+   "type": "text",
+   "front": "TSH structure and why assays target the β chain?",
+   "back": "Glycoprotein with α chain (shared with LH, FSH, hCG) + specific β chain",
+   "extra": "The α chain is <b>common to several hormones</b>, so measuring it would give <b>false positives</b>; β is specific"
+  },
+  {
+   "id": "s36vrmox",
+   "type": "text",
+   "front": "Thyroid hormone catabolism — 3 routes?",
+   "back": "Hepatic conjugation (sulfate/glucuronide → bile); deamination/decarboxylation/oxidation → TRIAC, TETRAC; deiodination (kidney)",
+   "extra": "• Conjugation : makes them <b>water-soluble</b> for biliary excretion <br>• TRIAC/TETRAC : inactive acetic-acid derivatives (liver, kidney) <br>• Deiodination : is the <b>main route (80% of T4)</b>; iodine is reused or excreted in urine"
+  },
+  {
+   "id": "s36vrmoz",
+   "type": "text",
+   "front": "Tissue actions of thyroid hormones?",
+   "back": "Reproduction, nervous system development, bone maturation (with GH), ↑ adrenergic receptors",
+   "extra": "• Reproduction : so a <b>thyroid check-up</b> is part of every infertility work-up <br>• Nervous system : build neural structures and connections (<b>alertness</b>) <br>• Bone : GH makes cartilage grow, thyroid hormones <b>mineralise/ossify</b> it <br>• Adrenergic receptors : ↑ <b>heart rate and systolic pressure</b>"
+  },
+  {
+   "id": "s36vrmp1",
+   "type": "text",
+   "front": "Cellular (metabolic) actions of thyroid hormones?",
+   "back": "↑ heat production and O₂ consumption; ↑ basal metabolism: glycolysis/glycogenolysis, lipolysis, proteolysis",
+   "extra": "They speed up every cell's metabolism; proteolysis makes the <b>nitrogen balance negative</b>"
+  },
+  {
+   "id": "s36vrmp3",
+   "type": "text",
+   "front": "Signs of hyperthyroidism — and why?",
+   "back": "Weight loss with preserved appetite, heat intolerance, sweating, tremor, tachycardia, irritability, insomnia, muscle weakness, goitre, proptosis",
+   "extra": "• Weight loss, heat intolerance, sweating : because of <b>hypermetabolism</b> <br>• Tremor, tachycardia : because of <b>↑ adrenergic receptors</b> <br>• Irritability, insomnia : because of <b>nervous hyperexcitability</b> <br>• Muscle weakness : because of <b>protein breakdown</b>",
+   "img": "files/cards/biochem-thyroid/sina_b02_26.jpg"
+  },
+  {
+   "id": "s36vrmp5",
+   "type": "text",
+   "front": "Signs of hypothyroidism — and why?",
+   "back": "Weight gain, cold intolerance, bradycardia, constipation, slowed thinking/depression, dry pale skin, hair loss, puffy eyes, cramps, fatigue",
+   "extra": "• Weight gain, cold : because of <b>low metabolism</b> <br>• Slow thinking, depression : because of <b>↓ CNS excitability</b> <br>• Bradycardia, constipation : because everything <b>slows down</b> <br>• Puffy eyes : because of <b>oedema</b> (myxoedema)",
+   "img": "files/cards/biochem-thyroid/sina_b02_27.jpg"
+  },
+  {
+   "id": "s36vrmp7",
+   "type": "text",
+   "front": "Goitre can occur in both hypo- and hyperthyroidism — give one example of each and the mechanism.",
+   "back": "Hypo: iodine deficiency (peripheral)<br>Hyper: TSH-secreting pituitary adenoma (central)",
+   "extra": "In both, <b>TSH stimulates the gland continuously</b> → it enlarges; morphology (goitre) is independent of hormone level",
+   "img": "files/cards/biochem-thyroid/sina_b02_29.jpg"
+  },
+  {
+   "id": "s36vrmp9",
+   "type": "text",
+   "front": "Graves' disease — mechanism?",
+   "back": "Autoimmune: <b>anti-TSH-receptor antibodies</b> that stimulate the receptor continuously",
+   "extra": "The antibody <b>mimics TSH</b>, so the gland is driven non-stop regardless of feedback → most common hyperthyroidism"
+  },
+  {
+   "id": "s36vrmpb",
+   "type": "text",
+   "front": "Causes of hyperthyroidism?",
+   "back": "Graves', toxic adenoma, toxic multinodular goitre, pregnancy (TSH-receptor mutation binding hCG), iatrogenic iodine (amiodarone, contrast), TSH-secreting adenoma, cancer",
+   "extra": "• Pregnancy : because a mutated receptor <b>binds hCG</b>; resolves when hCG falls <br>• Amiodarone, contrast : because they <b>contain iodine</b> <br>• Pituitary adenoma : because of <b>excess TSH</b> (central)"
+  },
+  {
+   "id": "s36vrmpd",
+   "type": "text",
+   "front": "Amiodarone and the thyroid — what must the clinician do?",
+   "back": "Check thyroid function <b>before</b> prescribing; contraindicated if dysthyroid; re-check <b>every 6 months</b>",
+   "extra": "Amiodarone <b>contains iodine</b> and can cause hyper- or hypothyroidism"
+  },
+  {
+   "id": "s36vrmpf",
+   "type": "text",
+   "front": "Hashimoto's thyroiditis — mechanism and antibodies?",
+   "back": "Autoimmune hypothyroidism with antibodies against: thyroglobulin, microsomal antigen, peroxidase (TPO)",
+   "extra": "Antibodies <b>destroy the thyroid cells</b>; anti-TPO/anti-Tg confirm the cause"
+  },
+  {
+   "id": "s36vrmph",
+   "type": "text",
+   "front": "Causes of hypothyroidism (biochemistry lecture)?",
+   "back": "Hashimoto, iodine deficiency (endemic goitre), TSH-receptor mutation, post-surgery/radiotherapy, congenital agenesis/ectopia, central (pituitary/hypothalamus)",
+   "extra": "• Congenital : causes <b>cretinism and dwarfism</b> if untreated <br>• Iodine deficiency : causes <b>endemic goitre</b> in a region"
+  },
+  {
+   "id": "s36vrmpj",
+   "type": "text",
+   "front": "Which test diagnoses hypo/hyperthyroidism and which localises the cause?",
+   "back": "FT4: positive diagnosis<br>Ultrasensitive TSH: central vs peripheral origin",
+   "extra": "• FT4 : measures the <b>active hormone</b> directly <br>• TSH : high with low FT4 = <b>thyroid (peripheral)</b> failure; low/normal with low FT4 = <b>central</b>"
+  },
+  {
+   "id": "s36vrmplc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Half-life: T3 ≈ {{c1::1 day}}, T4 ≈ {{c2::1 week}} → replacement uses {{c3::T4 once daily}}",
+   "extra": "T4's long half-life gives <b>stable levels with one daily dose</b> (better compliance), and tissues convert it to T3 as needed"
+  },
+  {
+   "id": "s36vrmplc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Half-life: T3 ≈ {{c1::1 day}}, T4 ≈ {{c2::1 week}} → replacement uses {{c3::T4 once daily}}",
+   "extra": "T4's long half-life gives <b>stable levels with one daily dose</b> (better compliance), and tissues convert it to T3 as needed"
+  },
+  {
+   "id": "s36vrmplc3",
+   "type": "cloze",
+   "k": 3,
+   "front": "Half-life: T3 ≈ {{c1::1 day}}, T4 ≈ {{c2::1 week}} → replacement uses {{c3::T4 once daily}}",
+   "extra": "T4's long half-life gives <b>stable levels with one daily dose</b> (better compliance), and tissues convert it to T3 as needed"
   }
  ],
  "deeper": [

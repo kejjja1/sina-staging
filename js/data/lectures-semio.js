@@ -7240,6 +7240,459 @@ SINA.lectures["semio-resp-symptoms"] = {
    "type": "text",
    "front": "List the causes of dyspnoea.",
    "back": "Acute: laryngotracheal (spasm, oedema, foreign body), bronchial (asthma), pulmonary (pneumonia, miliary), pleural (pleurisy, pneumothorax), cardiovascular (embolism, heart failure, pulmonary oedema). Chronic: COPD, asthma, bronchiectasis, tuberculosis, sarcoidosis, chronic pleurisy, recurrent embolism, left heart disease, mediastinal compression."
+  },
+  {
+   "id": "s36vrmx7c1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Cough durations: acute {{c1::&lt; 3 weeks}}, subacute {{c2::3–8 weeks}}, chronic {{c3::> 8 weeks}}",
+   "extra": "• Acute &lt; 3 wk : because most <b>viral infections resolve</b> within 3 weeks <br>• Subacute 3–8 wk : because this is the <b>post-infectious</b> grey zone <br>• Chronic &gt; 8 wk : because a cough this long has a <b>persistent cause</b> (asthma, GERD, ENT, COPD, drugs, cancer)"
+  },
+  {
+   "id": "s36vrmx7c2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Cough durations: acute {{c1::&lt; 3 weeks}}, subacute {{c2::3–8 weeks}}, chronic {{c3::> 8 weeks}}",
+   "extra": "• Acute &lt; 3 wk : because most <b>viral infections resolve</b> within 3 weeks <br>• Subacute 3–8 wk : because this is the <b>post-infectious</b> grey zone <br>• Chronic &gt; 8 wk : because a cough this long has a <b>persistent cause</b> (asthma, GERD, ENT, COPD, drugs, cancer)"
+  },
+  {
+   "id": "s36vrmx7c3",
+   "type": "cloze",
+   "k": 3,
+   "front": "Cough durations: acute {{c1::&lt; 3 weeks}}, subacute {{c2::3–8 weeks}}, chronic {{c3::> 8 weeks}}",
+   "extra": "• Acute &lt; 3 wk : because most <b>viral infections resolve</b> within 3 weeks <br>• Subacute 3–8 wk : because this is the <b>post-infectious</b> grey zone <br>• Chronic &gt; 8 wk : because a cough this long has a <b>persistent cause</b> (asthma, GERD, ENT, COPD, drugs, cancer)"
+  },
+  {
+   "id": "s36vrmxb",
+   "type": "text",
+   "front": "Cough: when should it be <b>respected</b> vs <b>fought</b>?",
+   "back": "Respected when productive (expels intra-bronchial secretions)<br>Fought when it is a useless dry irritative cough",
+   "extra": "• Respected (productive) : because it <b>clears secretions</b>; suppressing it traps mucus and infection <br>• Fought (dry) : because it <b>clears nothing</b> and only exhausts the patient"
+  },
+  {
+   "id": "s36vrmxd",
+   "type": "text",
+   "front": "Unusual (extra-respiratory) tussigenic zones?",
+   "back": "External auditory canal, pleura, mediastinum, pericardium, diaphragm, oesophagus/stomach, gallbladder area, appendix region, utero-adnexal zone",
+   "extra": "Cough receptors follow <b>vagal afferents</b>, so the ear canal (Arnold's nerve), pleura, mediastinum, pericardium, diaphragm and abdominal organs can all trigger it",
+   "img": "files/cards/semio-resp-symptoms/sina_semio_r1_05.jpg"
+  },
+  {
+   "id": "s36vrmxf",
+   "type": "text",
+   "front": "Main cough receptor site in the airways (marked +++)?",
+   "back": "Spurs (carinae) of the large bronchi",
+   "extra": "Particles <b>impact where airways divide</b>, so receptors are densest on the carina and bronchial spurs"
+  },
+  {
+   "id": "s36vrmxh",
+   "type": "text",
+   "front": "Cough triggers by type?",
+   "back": "Mechanical: inhaled particles, mucus<br>Chemical: gastric acid (GERD)<br>Thermal: cold air",
+   "extra": "• Mechanical : because particles and mucus <b>physically touch</b> the receptors <br>• Chemical : because <b>refluxed acid</b> irritates the larynx/airways <br>• Thermal : because <b>cold air</b> irritates airways and triggers bronchospasm"
+  },
+  {
+   "id": "s36vrmxj",
+   "type": "text",
+   "front": "<b>Nocturnal</b> cough → 2 classic causes?",
+   "back": "GERD, asthma",
+   "extra": "• GERD : because <b>lying flat lets acid reflux</b> up to the larynx/airways <br>• Asthma : because <b>airway tone and inflammation peak at night</b> (circadian ↓ cortisol)"
+  },
+  {
+   "id": "s36vrmxl",
+   "type": "text",
+   "front": "<b>Morning</b> productive cough (\"bronchial cleansing\") → causes?",
+   "back": "Bronchiectasis, chronic bronchitis",
+   "extra": "• Bronchiectasis : because <b>secretions pool overnight</b> in dilated bronchi and are mobilised on waking <br>• Chronic bronchitis : because <b>hypersecreted mucus accumulates overnight</b> and is cleared in the morning"
+  },
+  {
+   "id": "s36vrmxn",
+   "type": "text",
+   "front": "Cough triggered by the <b>supine position</b> → causes?",
+   "back": "GERD, left heart failure (acute pulmonary oedema)",
+   "extra": "• GERD : because <b>acid refluxes more easily</b> lying flat <br>• Left HF : because lying down <b>↑ venous return</b> → ↑ pulmonary capillary pressure → interstitial oedema"
+  },
+  {
+   "id": "s36vrmxp",
+   "type": "text",
+   "front": "Cough triggered by <b>exercise</b> → causes?",
+   "back": "Asthma, left heart failure",
+   "extra": "• Asthma : because hyperventilating <b>cold, dry air triggers bronchospasm</b> <br>• Left HF : because exercise <b>↑ demand → ↑ LA and pulmonary pressure</b> → congestion"
+  },
+  {
+   "id": "s36vrmxr",
+   "type": "text",
+   "front": "<b>Bitonal</b> cough suggests?",
+   "back": "Compression or paralysis of the recurrent laryngeal nerve",
+   "extra": "The <b>recurrent laryngeal nerve</b> supplies the vocal cords; compression/paralysis (mediastinal tumour, nodes, aneurysm) leaves one cord paralysed → double-toned cough"
+  },
+  {
+   "id": "s36vrmxt",
+   "type": "text",
+   "front": "<b>Painful</b> cough suggests?",
+   "back": "Pleural or parietal (chest wall) involvement",
+   "extra": "Lung parenchyma has <b>no pain fibres</b>, but the <b>parietal pleura and chest wall do</b> → painful cough = pleural or parietal involvement"
+  },
+  {
+   "id": "s36vrmxv",
+   "type": "text",
+   "front": "Permanent vs intermittent cough — examples of each?",
+   "back": "Permanent: sinus infection, bronchial cancer, whooping cough, pulmonary fibrosis<br>Intermittent: allergy, GERD, bronchial hyperreactivity",
+   "extra": "• Permanent : because the cause is <b>constant</b> (tumour, chronic infection, fibrosis) <br>• Intermittent : because the cause <b>comes and goes with triggers</b> (allergen, reflux episodes, hyperreactivity)"
+  },
+  {
+   "id": "s36vrmxx",
+   "type": "text",
+   "front": "Mechanical complications of cough?",
+   "back": "Loss of consciousness, rupture of aneurysm/emphysema bulla (pneumothorax), rib fracture, urinary incontinence, umbilical/inguinal hernia",
+   "extra": "• Syncope : because high intrathoracic pressure <b>↓ venous return</b> <br>• Bulla rupture / pneumothorax, aneurysm rupture : because of <b>pressure spikes</b> on weak walls <br>• Rib fracture : because of <b>repeated violent muscle contraction</b> <br>• Incontinence, hernias : because of <b>↑ abdominal pressure</b>"
+  },
+  {
+   "id": "s36vrmxz",
+   "type": "text",
+   "front": "Classic drug cause of chronic dry cough?",
+   "back": "ACE inhibitors",
+   "extra": "ACE inhibitors <b>block breakdown of bradykinin and substance P</b>, which accumulate and sensitise the cough reflex"
+  },
+  {
+   "id": "s36vrmy1",
+   "type": "text",
+   "front": "Causes of chronic <b>dry</b> cough?",
+   "back": "Bronchial cancer, interstitial lung disease, asthma, ENT (rhinitis/rhinosinusitis), GERD, ACE inhibitors, psychogenic",
+   "extra": "• Bronchial cancer : because of <b>endobronchial irritation</b> <br>• ILD : because the <b>stiff lung stimulates receptors</b> without mucus <br>• Asthma : because of <b>airway hyperreactivity</b> (cough-variant) <br>• Rhinitis/sinusitis : because of <b>post-nasal drip</b> <br>• GERD : because of <b>acid irritating the larynx</b> <br>• ACE inhibitors : because of <b>bradykinin accumulation</b> <br>• Psychogenic : after <b>organic causes are excluded</b>"
+  },
+  {
+   "id": "s36vrmy3c1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Chronic bronchitis = productive cough with sputum {{c1::at least 3 months a year}} for {{c2::2 consecutive years}}",
+   "extra": "This is the <b>epidemiological definition</b> of chronic bronchitis (part of COPD): based on symptom duration, not imaging"
+  },
+  {
+   "id": "s36vrmy3c2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Chronic bronchitis = productive cough with sputum {{c1::at least 3 months a year}} for {{c2::2 consecutive years}}",
+   "extra": "This is the <b>epidemiological definition</b> of chronic bronchitis (part of COPD): based on symptom duration, not imaging"
+  },
+  {
+   "id": "s36vrmy6",
+   "type": "text",
+   "front": "Acute cough (&lt; 3 weeks): causes by category?",
+   "back": "Infectious (URTI/LRTI), allergic (asthma exacerbation), pleural (pneumothorax, pleurisy), cardiac (left HF, pulmonary embolism)",
+   "extra": "• Infectious : because <b>infections are the commonest</b> short-lived cause <br>• Allergic : because an <b>asthma exacerbation</b> starts suddenly <br>• Pleural : because pneumothorax/pleurisy <b>irritate pleural receptors</b> <br>• Cardiac : because left HF and PE cause <b>sudden congestion/pleural irritation</b>"
+  },
+  {
+   "id": "s36vrmy8c1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Excessive expectoration = {{c1::> 30 ml/day}}; bronchorrhoea = {{c2::> 100 ml/day}}",
+   "extra": "Normal mucus is swallowed unnoticed; <b>> 30 ml/day is abnormal</b>, and <b>> 100 ml/day</b> means large-volume production (bronchiectasis)"
+  },
+  {
+   "id": "s36vrmy8c2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Excessive expectoration = {{c1::> 30 ml/day}}; bronchorrhoea = {{c2::> 100 ml/day}}",
+   "extra": "Normal mucus is swallowed unnoticed; <b>> 30 ml/day is abnormal</b>, and <b>> 100 ml/day</b> means large-volume production (bronchiectasis)"
+  },
+  {
+   "id": "s36vrmyb",
+   "type": "text",
+   "front": "Why may women and children appear to have no sputum?",
+   "back": "They don't spit — they swallow sputum unconsciously",
+   "extra": "They <b>don't spit — they swallow sputum</b>, so no visible sputum doesn't exclude a productive cough"
+  },
+  {
+   "id": "s36vrmyd",
+   "type": "text",
+   "front": "Diseases with reduced mucociliary clearance?",
+   "back": "Acquired: bronchiectasis, chronic bronchitis, smoking (+++)<br>Congenital: cystic fibrosis, primary ciliary dyskinesia, Kartagener syndrome",
+   "extra": "• Smoking : because it <b>paralyses and destroys cilia</b> <br>• Bronchiectasis, chronic bronchitis : because they <b>destroy the escalator</b> <br>• Cystic fibrosis : because the CFTR defect makes <b>thick mucus</b> <br>• PCD / Kartagener : because the <b>cilia are immotile</b>",
+   "img": "files/cards/semio-resp-symptoms/sina_semio_r1_22.jpg"
+  },
+  {
+   "id": "s36vrmyf",
+   "type": "text",
+   "front": "<b>Foul-smelling</b> sputum suggests?",
+   "back": "Anaerobic infection",
+   "extra": "<b>Anaerobic bacteria</b> (aspiration abscess, bronchiectasis) produce foul-smelling metabolites"
+  },
+  {
+   "id": "s36vrmyh",
+   "type": "text",
+   "front": "<b>Frothy, pink (salmon)</b> sputum suggests?",
+   "back": "Acute pulmonary oedema",
+   "extra": "In acute pulmonary oedema <b>transudate mixes with air</b> (froth) and <b>red cells leak</b> from congested capillaries (pink)"
+  },
+  {
+   "id": "s36vrmyj",
+   "type": "text",
+   "front": "<b>Pearly</b> sputum (Laennec) is seen in?",
+   "back": "Asthma",
+   "extra": "Laennec described <b>small pearl-like mucus plugs</b> coughed up at the end of an asthma attack"
+  },
+  {
+   "id": "s36vrmyl",
+   "type": "text",
+   "front": "Haemoptoic sputum has the same value as…?",
+   "back": "Haemoptysis",
+   "extra": "<b>Any blood in sputum gets the full haemoptysis work-up</b> (TB, cancer, bronchiectasis), whatever the amount"
+  },
+  {
+   "id": "s36vrmyn",
+   "type": "text",
+   "front": "Definition of <b>vomica</b>?",
+   "back": "Sudden evacuation through the mouth, during a coughing effort, of an abundant purulent collection",
+   "extra": "The key word is <b>sudden</b>: a collection (abscess, cyst, empyema) <b>ruptures into a bronchus</b> and empties at once"
+  },
+  {
+   "id": "s36vrmypc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Vomica — colour of fluid: clear → {{c1::hydatid cyst}}; pus + bile → {{c2::liver abscess with bronchial fistula}}; chocolate pus → {{c3::amoebic abscess}}",
+   "extra": "• Clear fluid → hydatid cyst : because <b>cyst fluid is clear</b> ('rock water') <br>• Pus + bile → liver abscess : because it <b>fistulised through the diaphragm</b> into a bronchus <br>• Chocolate pus → amoebic abscess : because amoebic liver pus is <b>'anchovy-sauce'</b> brown"
+  },
+  {
+   "id": "s36vrmypc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Vomica — colour of fluid: clear → {{c1::hydatid cyst}}; pus + bile → {{c2::liver abscess with bronchial fistula}}; chocolate pus → {{c3::amoebic abscess}}",
+   "extra": "• Clear fluid → hydatid cyst : because <b>cyst fluid is clear</b> ('rock water') <br>• Pus + bile → liver abscess : because it <b>fistulised through the diaphragm</b> into a bronchus <br>• Chocolate pus → amoebic abscess : because amoebic liver pus is <b>'anchovy-sauce'</b> brown"
+  },
+  {
+   "id": "s36vrmypc3",
+   "type": "cloze",
+   "k": 3,
+   "front": "Vomica — colour of fluid: clear → {{c1::hydatid cyst}}; pus + bile → {{c2::liver abscess with bronchial fistula}}; chocolate pus → {{c3::amoebic abscess}}",
+   "extra": "• Clear fluid → hydatid cyst : because <b>cyst fluid is clear</b> ('rock water') <br>• Pus + bile → liver abscess : because it <b>fistulised through the diaphragm</b> into a bronchus <br>• Chocolate pus → amoebic abscess : because amoebic liver pus is <b>'anchovy-sauce'</b> brown"
+  },
+  {
+   "id": "s36vrmytc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Massive vomica = {{c1::> 100 ml}}; \"nummular\" vomica = {{c2::small amounts \"in coins\" at short intervals}}",
+   "extra": "• Massive &gt; 100 ml : because a large collection <b>empties at once</b> (asphyxia risk) <br>• Nummular : because the collection <b>drains in small repeated discharges</b>"
+  },
+  {
+   "id": "s36vrmytc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Massive vomica = {{c1::> 100 ml}}; \"nummular\" vomica = {{c2::small amounts \"in coins\" at short intervals}}",
+   "extra": "• Massive &gt; 100 ml : because a large collection <b>empties at once</b> (asphyxia risk) <br>• Nummular : because the collection <b>drains in small repeated discharges</b>"
+  },
+  {
+   "id": "s36vrmyw",
+   "type": "text",
+   "front": "Definition of <b>haemoptysis</b>?",
+   "back": "Expectoration of blood from the subglottic (lower) airways during a coughing effort",
+   "extra": "Bleeding comes from <b>below the glottis</b> and is <b>brought up by coughing</b> — not from mouth, nose or stomach"
+  },
+  {
+   "id": "s36vrmyy",
+   "type": "text",
+   "front": "Haemoptysis vs haematemesis — key differences?",
+   "back": "Haemoptysis: respiratory history, cough effort, bright red, aerated/frothy blood<br>Haematemesis: digestive history, vomiting effort, dark non-aerated blood ± food debris",
+   "extra": "• Haemoptysis: bright red, frothy : because it is <b>bronchial arterial blood mixed with air</b> <br>• Haematemesis: dark, with food : because it is <b>altered by gastric acid</b> and brought up by vomiting",
+   "img": "files/cards/semio-resp-symptoms/sina_semio_r1_39.jpg"
+  },
+  {
+   "id": "s36vrmz0",
+   "type": "text",
+   "front": "Differential diagnoses excluded by the definition of haemoptysis?",
+   "back": "Gingivorrhagia, pharyngolaryngeal bleeding, swallowed epistaxis, haematemesis",
+   "extra": "They bleed <b>above the glottis or from the GI tract</b>, so they don't fit 'lower airways during coughing'"
+  },
+  {
+   "id": "s36vrmz2c1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Haemoptysis abundance: low {{c1::&lt; 50 ml}}; medium {{c2::300–500 ml}}; high {{c3::> 500 ml at once or &gt; 500 ml in 24 h}}",
+   "extra": "• Low &lt; 50 ml : a <b>trickle/streaks</b> <br>• Medium 300–500 ml : as given in the lecture <br>• High &gt; 500 ml : at once or in 24 h — the danger is <b>asphyxia from airway flooding</b>"
+  },
+  {
+   "id": "s36vrmz2c2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Haemoptysis abundance: low {{c1::&lt; 50 ml}}; medium {{c2::300–500 ml}}; high {{c3::> 500 ml at once or &gt; 500 ml in 24 h}}",
+   "extra": "• Low &lt; 50 ml : a <b>trickle/streaks</b> <br>• Medium 300–500 ml : as given in the lecture <br>• High &gt; 500 ml : at once or in 24 h — the danger is <b>asphyxia from airway flooding</b>"
+  },
+  {
+   "id": "s36vrmz2c3",
+   "type": "cloze",
+   "k": 3,
+   "front": "Haemoptysis abundance: low {{c1::&lt; 50 ml}}; medium {{c2::300–500 ml}}; high {{c3::> 500 ml at once or &gt; 500 ml in 24 h}}",
+   "extra": "• Low &lt; 50 ml : a <b>trickle/streaks</b> <br>• Medium 300–500 ml : as given in the lecture <br>• High &gt; 500 ml : at once or in 24 h — the danger is <b>asphyxia from airway flooding</b>"
+  },
+  {
+   "id": "s36vrmz6",
+   "type": "text",
+   "front": "Does the amount of haemoptysis change its significance?",
+   "back": "No — same significance regardless of quantity; always a diagnostic and therapeutic emergency",
+   "extra": "Even a streak can <b>reveal cancer or TB</b> and a small bleed can <b>herald a massive one</b> → always an emergency"
+  },
+  {
+   "id": "s36vrmz8",
+   "type": "text",
+   "front": "Prodrome of moderate haemoptysis?",
+   "back": "Vague malaise, anxiety, chest tightness, laryngeal tingling, retrosternal heat, metallic taste",
+   "extra": "Blood <b>irritating the larynx/trachea</b> gives tingling, warmth and a metallic taste before it is coughed up"
+  },
+  {
+   "id": "s36vrmzac1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Haemoptysis is idiopathic in about {{c1::15%}} of cases",
+   "extra": "Even after full work-up, <b>~15% have no cause found</b> (cryptogenic)"
+  },
+  {
+   "id": "s36vrmzc",
+   "type": "text",
+   "front": "Main bronchopulmonary causes of haemoptysis?",
+   "back": "Bronchial cancer, tuberculosis, bronchiectasis, ruptured hydatid cyst, acute pneumonia, foreign body",
+   "extra": "• Bronchial cancer : because the <b>tumour invades vessels</b> <br>• TB : because cavities <b>erode vessels</b> (Rasmussen aneurysm) <br>• Bronchiectasis : because of <b>hypertrophied bronchial arteries</b> <br>• Hydatid cyst rupture, pneumonia : because of <b>wall necrosis</b> <br>• Foreign body : because of <b>mucosal erosion</b>"
+  },
+  {
+   "id": "s36vrmze",
+   "type": "text",
+   "front": "Which thoracic structures are <b>insensitive</b> to pain vs <b>very sensitive</b>?",
+   "back": "Weak/none: lung parenchyma & tracheobronchial tree<br>Intense: parietal/diaphragmatic pleura, mediastinum, chest wall",
+   "extra": "• Insensitive: lung, bronchi : because they <b>lack somatic pain fibres</b> (big tumours can be painless) <br>• Sensitive: parietal pleura, mediastinum, chest wall : because they are <b>richly innervated</b>"
+  },
+  {
+   "id": "s36vrmzg",
+   "type": "text",
+   "front": "Afferent nerves of thoracic pain?",
+   "back": "Intercostal nerves and phrenic nerve",
+   "extra": "• Intercostal nerves : because they carry <b>chest wall and costal pleura</b> pain (well localised) <br>• Phrenic nerve (C3–C5) : because it carries <b>central diaphragm/mediastinal pleura</b> pain → referred to the shoulder"
+  },
+  {
+   "id": "s36vrmzi",
+   "type": "text",
+   "front": "Sudden stabbing (\"like a stab\") chest pain → think?",
+   "back": "Pneumothorax",
+   "extra": "Air bursting into the pleura <b>abruptly stretches the parietal pleura</b>"
+  },
+  {
+   "id": "s36vrmzk",
+   "type": "text",
+   "front": "Chest pain of <b>pericarditis</b> — key features?",
+   "back": "Sharp retrosternal pleuritic pain, worse with cough/swallowing/deep inspiration, <b>relieved by sitting and leaning forward</b>, radiates to neck/left shoulder, faint heart sounds",
+   "extra": "• Retrosternal, pleuritic : because the <b>inflamed pericardium rubs</b> with movement <br>• Better sitting forward : because the heart <b>moves away from the inflamed posterior pericardium</b> <br>• Faint heart sounds : because the <b>effusion muffles</b> them"
+  },
+  {
+   "id": "s36vrmzm",
+   "type": "text",
+   "front": "Chest pain of <b>aortic dissection</b>?",
+   "back": "Intense median retrosternal pain radiating to the back; elderly hypertensive atheromatous men",
+   "extra": "• Median, radiates to back : because the <b>tear runs along the aorta</b> <br>• Elderly hypertensive men : because <b>HTN + atheroma weaken the wall</b>"
+  },
+  {
+   "id": "s36vrmzo",
+   "type": "text",
+   "front": "Chest pain of <b>acute coronary syndrome</b>?",
+   "back": "Retrosternal oppression radiating to both arms, shoulders or jaw",
+   "extra": "Ischaemic visceral pain travels via <b>sympathetic afferents T1–T4</b> → referred to the arms, shoulders and jaw (same dermatomes)"
+  },
+  {
+   "id": "s36vrmzq",
+   "type": "text",
+   "front": "Pulmonary embolism: type of pain and associated signs?",
+   "back": "Pleural-type pain + haemoptysis, fever, cough, signs of venous thrombosis (risk: bed rest, recent surgery)",
+   "extra": "• Pleural pain, haemoptysis : because the <b>clot infarcts lung near the pleura</b> <br>• Bed rest, surgery : because they cause <b>DVT (Virchow's triad)</b>"
+  },
+  {
+   "id": "s36vrmzs",
+   "type": "text",
+   "front": "Oesophageal rupture — typical presentation?",
+   "back": "Retrosternal pain preceded by vomiting, deteriorating general state, usually &gt; 60 years",
+   "extra": "<b>Forceful vomiting tears the oesophagus</b> (Boerhaave) → pain after vomiting and rapid deterioration (mediastinitis)"
+  },
+  {
+   "id": "s36vrmzu",
+   "type": "text",
+   "front": "Psychogenic chest pain — characteristics?",
+   "back": "Very localized, migratory, recurrent — diagnosis only after excluding organic causes/emergencies",
+   "extra": "Organic pain <b>follows anatomy</b>; pin-point, migratory, recurrent pain fits a functional cause — <b>only after excluding emergencies</b>"
+  },
+  {
+   "id": "s36vrmzw",
+   "type": "text",
+   "front": "Chronic cardiovascular causes of chest pain?",
+   "back": "Hypertrophic cardiomyopathy, tight aortic stenosis, pulmonary arterial hypertension",
+   "extra": "• Hypertrophic cardiomyopathy : because the <b>thick muscle outgrows its supply</b> <br>• Tight aortic stenosis : because of <b>high LV pressure + low output</b> <br>• Pulmonary arterial HTN : because of <b>RV ischaemia</b>"
+  },
+  {
+   "id": "s36vrmzy",
+   "type": "text",
+   "front": "Gallstone pain radiates where?",
+   "back": "Right shoulder (hepatic colic)",
+   "extra": "Biliary pain irritates the diaphragm and is referred via the <b>phrenic nerve (C3–C5)</b> to the right shoulder"
+  },
+  {
+   "id": "s36vrn00c1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Normal resting respiratory rate in the dyspnoea lecture: about {{c1::16}} cycles/min",
+   "extra": "The dyspnoea lecture quotes <b>16/min</b>; the examination lecture gives the range <b>12–20/min</b>"
+  },
+  {
+   "id": "s36vrn02",
+   "type": "text",
+   "front": "Inspiratory vs expiratory dyspnoea → level of obstruction?",
+   "back": "Inspiratory: high obstruction (laryngotracheal)<br>Expiratory: low obstruction (asthma)",
+   "extra": "• Inspiratory → high obstruction : because inspiration <b>collapses the extrathoracic airway</b> further <br>• Expiratory → low obstruction : because <b>intrathoracic airways narrow on expiration</b> (asthma)"
+  },
+  {
+   "id": "s36vrn04",
+   "type": "text",
+   "front": "<b>Orthopnoea</b> vs <b>platypnoea</b>?",
+   "back": "Orthopnoea: dyspnoea lying down (decubitus)<br>Platypnoea: dyspnoea on moving from lying to sitting/standing",
+   "extra": "• Orthopnoea : because lying flat <b>↑ venous return</b> and congests the lungs in left HF <br>• Platypnoea : is the opposite — worse <b>upright</b> (e.g. shunts)"
+  },
+  {
+   "id": "s36vrn06",
+   "type": "text",
+   "front": "Dyspnoea that wakes the patient, forcing them to sit/stand → underlying cause?",
+   "back": "Heart failure (paroxysmal nocturnal dyspnoea)",
+   "extra": "Lying down <b>reabsorbs leg oedema</b> → ↑ circulating volume → the failing left heart <b>floods the lungs</b> → patient wakes and sits up"
+  },
+  {
+   "id": "s36vrn08",
+   "type": "text",
+   "front": "Postprandial dyspnoea → causes?",
+   "back": "GERD, aspiration, food allergy",
+   "extra": "• GERD : because <b>reflux irritates the airways</b> after meals <br>• Aspiration : because <b>food/acid enters the airways</b> <br>• Food allergy : because it causes <b>bronchospasm</b>"
+  },
+  {
+   "id": "s36vrn0a",
+   "type": "text",
+   "front": "Which dyspnoea grading scale is marked +++ for respiratory disease?",
+   "back": "mMRC (modified Medical Research Council); NYHA is the cardiac scale",
+   "extra": "<b>mMRC is the respiratory scale</b> (COPD); NYHA comes from cardiology"
+  },
+  {
+   "id": "s36vrn0c",
+   "type": "text",
+   "front": "NYHA classes?",
+   "back": "I: no limitation<br>II: dyspnoea on ordinary exertion<br>III: dyspnoea on less-than-ordinary exertion<br>IV: dyspnoea at rest",
+   "extra": "Grades <b>how much activity brings on dyspnoea</b>, from none (I) to at rest (IV)",
+   "img": "files/cards/semio-resp-symptoms/sina_semio_r1_73.jpg"
+  },
+  {
+   "id": "s36vrn0e",
+   "type": "text",
+   "front": "mMRC dyspnoea grades 0–4?",
+   "back": "0: only strenuous exercise<br>1: hurrying/walking up slight hill<br>2: walks slower than peers / stops at own pace<br>3: stops after ~100 m or a few minutes<br>4: too breathless to leave house / dressing",
+   "extra": "Grades <b>effort needed to cause breathlessness</b>; grade ≥ 2 = significant handicap",
+   "img": "files/cards/semio-resp-symptoms/sina_semio_r1_74.jpg"
+  },
+  {
+   "id": "s36vrn0g",
+   "type": "text",
+   "front": "Causes of <b>acute</b> dyspnoea by level?",
+   "back": "Laryngotracheal (spasm, oedema, foreign body), bronchial (asthma), pulmonary (massive pneumonia, miliary), pleural (pleurisy, pneumothorax), cardiovascular (PE, HF, acute pulmonary oedema)",
+   "extra": "• Laryngotracheal : because of <b>sudden upper-airway obstruction</b> (spasm, oedema, FB) <br>• Bronchial : because of <b>acute bronchospasm</b> (asthma) <br>• Pulmonary : because of <b>sudden alveolar filling</b> (pneumonia, miliary) <br>• Pleural : because <b>air/fluid compresses the lung</b> <br>• Cardiovascular : because of <b>acute congestion or perfusion loss</b> (APO, PE)"
   }
  ],
  "deeper": [
@@ -11181,6 +11634,249 @@ SINA.lectures["semio-resp-exam"] = {
    "type": "text",
    "front": "What does the general exam add?",
    "back": "Cardiovascular: right heart failure, pericarditis (report in pleurisy). Abdominal: ascites, hepato- or splenomegaly (report in pleurisy). ENT infection. Lymph nodes (tuberculosis, lymphoma, sarcoidosis). Urogenital and pelvic. Neurological: meningeal signs in tuberculosis, pleurisy or miliary."
+  },
+  {
+   "id": "s36vrn0i",
+   "type": "text",
+   "front": "4 successive stages of chest examination?",
+   "back": "Inspection → palpation → percussion → auscultation",
+   "extra": "Each step <b>builds on the previous</b>: look, feel (fremitus), percuss (air vs fluid vs solid), listen — then <b>group into syndromes</b>"
+  },
+  {
+   "id": "s36vrn0k",
+   "type": "text",
+   "front": "Most important part of the respiratory physical exam?",
+   "back": "Auscultation",
+   "extra": "Breath-sound changes and <b>added sounds</b> (crackles, wheeze, rub) <b>discriminate most syndromes</b>"
+  },
+  {
+   "id": "s36vrn0mc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Normal adult RR: {{c1::12–20}}/min; infants/neonates {{c2::30–60}}/min. Polypnoea = RR {{c3::> 20}}; bradypnoea = RR {{c4::&lt; 12}}",
+   "extra": "• Infants faster : because of <b>higher metabolic rate and small tidal volumes</b> <br>• Polypnoea / bradypnoea : defined by the <b>adult limits</b> (&gt; 20, &lt; 12)"
+  },
+  {
+   "id": "s36vrn0mc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Normal adult RR: {{c1::12–20}}/min; infants/neonates {{c2::30–60}}/min. Polypnoea = RR {{c3::> 20}}; bradypnoea = RR {{c4::&lt; 12}}",
+   "extra": "• Infants faster : because of <b>higher metabolic rate and small tidal volumes</b> <br>• Polypnoea / bradypnoea : defined by the <b>adult limits</b> (&gt; 20, &lt; 12)"
+  },
+  {
+   "id": "s36vrn0mc3",
+   "type": "cloze",
+   "k": 3,
+   "front": "Normal adult RR: {{c1::12–20}}/min; infants/neonates {{c2::30–60}}/min. Polypnoea = RR {{c3::> 20}}; bradypnoea = RR {{c4::&lt; 12}}",
+   "extra": "• Infants faster : because of <b>higher metabolic rate and small tidal volumes</b> <br>• Polypnoea / bradypnoea : defined by the <b>adult limits</b> (&gt; 20, &lt; 12)"
+  },
+  {
+   "id": "s36vrn0mc4",
+   "type": "cloze",
+   "k": 4,
+   "front": "Normal adult RR: {{c1::12–20}}/min; infants/neonates {{c2::30–60}}/min. Polypnoea = RR {{c3::> 20}}; bradypnoea = RR {{c4::&lt; 12}}",
+   "extra": "• Infants faster : because of <b>higher metabolic rate and small tidal volumes</b> <br>• Polypnoea / bradypnoea : defined by the <b>adult limits</b> (&gt; 20, &lt; 12)"
+  },
+  {
+   "id": "s36vrn0r",
+   "type": "text",
+   "front": "Barrel chest — definition and causes?",
+   "back": "↑ antero-posterior diameter from thoracic distension — emphysema, asthma",
+   "extra": "<b>Air trapping</b> holds the chest in inspiration → ↑ AP diameter, horizontal ribs",
+   "img": "files/cards/semio-resp-exam/sina_semio_r2_08.jpg"
+  },
+  {
+   "id": "s36vrn0t",
+   "type": "text",
+   "front": "Unilateral hemithorax distension vs global retraction — classic causes?",
+   "back": "Distension: pleurisy (effusion)<br>Retraction of whole thorax: pachypleuritis",
+   "extra": "• Distension (pleurisy) : because <b>fluid adds volume</b> to one side <br>• Retraction (pachypleuritis) : because <b>pleural fibrosis shrinks</b> and pulls the wall in"
+  },
+  {
+   "id": "s36vrn0v",
+   "type": "text",
+   "front": "Pectus excavatum vs carinatum vs arcuatum?",
+   "back": "Excavatum: funnel chest (sunken sternum)<br>Carinatum: keel/pigeon chest (protruding)<br>Arcuatum: wave-like chest",
+   "extra": "Three <b>congenital sternal deformities</b>; they can restrict ventilation and suggest <b>connective-tissue disease</b> (Marfan)",
+   "img": "files/cards/semio-resp-exam/sina_semio_r2_09.jpg"
+  },
+  {
+   "id": "s36vrn0x",
+   "type": "text",
+   "front": "Tripod position — who and why?",
+   "back": "Emphysema/respiratory distress; leaning forward on knees optimises accessory muscles (esp. pectoralis major)",
+   "extra": "Fixing the arms on the knees <b>fixes the shoulder girdle</b>, so the <b>pectorals can pull the ribs up</b> as accessory muscles",
+   "img": "files/cards/semio-resp-exam/sina_semio_r2_13.jpg"
+  },
+  {
+   "id": "s36vrn0z",
+   "type": "text",
+   "front": "Signs of increased work of breathing?",
+   "back": "Accessory muscle use (SCM, scalenes), nasal flaring, intercostal/subcostal/suprasternal retractions, grunting, pursed lips, paradoxical thoraco-abdominal breathing, expiratory abdominal contraction",
+   "extra": "• Accessory muscles : because they <b>add inspiratory force</b> <br>• Retractions : because of <b>strong negative intrathoracic pressure</b> <br>• Grunting, pursed lips : because they <b>create PEEP</b> to keep airways open <br>• Paradoxical breathing : because the <b>diaphragm is fatiguing</b>",
+   "img": "files/cards/semio-resp-exam/sina_semio_r2_15.jpg"
+  },
+  {
+   "id": "s36vrn11",
+   "type": "text",
+   "front": "Digital clubbing indicates…?",
+   "back": "Underlying pathology causing chronic hypoxaemia",
+   "extra": "<b>Chronic hypoxaemia</b> → growth factors (PDGF, VEGF) → <b>soft-tissue proliferation</b> of the fingertips",
+   "img": "files/cards/semio-resp-exam/sina_semio_r2_22.jpg"
+  },
+  {
+   "id": "s36vrn13c1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Clubbing: Lovibond angle {{c1::≥ 180°}}; Schamroth test = {{c2::loss of the diamond-shaped window}} between opposed nails",
+   "extra": "Swollen tissue under the nail bed <b>flattens the angle (≥ 180°)</b> and <b>closes the window</b> between opposed nails"
+  },
+  {
+   "id": "s36vrn13c2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Clubbing: Lovibond angle {{c1::≥ 180°}}; Schamroth test = {{c2::loss of the diamond-shaped window}} between opposed nails",
+   "extra": "Swollen tissue under the nail bed <b>flattens the angle (≥ 180°)</b> and <b>closes the window</b> between opposed nails"
+  },
+  {
+   "id": "s36vrn16",
+   "type": "text",
+   "front": "Pierre Marie hypertrophic osteoarthropathy — features?",
+   "back": "Painful clubbing, hypertrophy of extremities with synovial effusions, vasomotor disorders, arthralgia; X-ray: periostitis of long bones (hereditary or paraneoplastic)",
+   "extra": "An extension of clubbing with <b>periosteal new bone</b>; most often <b>paraneoplastic (lung cancer)</b>",
+   "img": "files/cards/semio-resp-exam/sina_semio_r2_25.jpg"
+  },
+  {
+   "id": "s36vrn18",
+   "type": "text",
+   "front": "Horner syndrome — signs?",
+   "back": "Miosis, ptosis, (apparent) enophthalmos, anhidrosis of the same side of the face",
+   "extra": "• Miosis : because the <b>pupil dilator loses sympathetic input</b> <br>• Ptosis : because <b>Müller's muscle is denervated</b> <br>• Anhidrosis : because <b>sweat glands lose sympathetic supply</b> <br>• In chest disease : think <b>apical tumour (Pancoast)</b>",
+   "img": "files/cards/semio-resp-exam/sina_semio_r2_29.jpg"
+  },
+  {
+   "id": "s36vrn1a",
+   "type": "text",
+   "front": "How is tactile fremitus tested?",
+   "back": "Both hands on posterior chest; patient says \"toy boat\" (EN) / 44 (AR) / 33 (FR); compare vibrations bilaterally",
+   "extra": "The spoken vibration travels <b>down the airways to the chest wall</b>; comparing sides detects better or worse conduction",
+   "img": "files/cards/semio-resp-exam/sina_semio_r2_30.jpg"
+  },
+  {
+   "id": "s36vrn1c",
+   "type": "text",
+   "front": "Tactile fremitus <b>increased</b> in…?",
+   "back": "Pneumonia (consolidation)",
+   "extra": "<b>Solid (consolidated) lung conducts vibration better</b> than air-filled lung"
+  },
+  {
+   "id": "s36vrn1e",
+   "type": "text",
+   "front": "Tactile fremitus <b>decreased/abolished</b> in…?",
+   "back": "Pleurisy, pneumothorax, large-bronchus obstruction (atelectasis), emphysema bulla",
+   "extra": "• Pleurisy, pneumothorax : because <b>fluid/air separates lung from wall</b> <br>• Atelectasis : because the <b>blocked bronchus stops transmission</b> <br>• Emphysema bulla : because <b>air conducts poorly</b>"
+  },
+  {
+   "id": "s36vrn1g",
+   "type": "text",
+   "front": "Percussion: frank dullness vs hyperresonance — causes?",
+   "back": "Dullness: pleurisy, pachypleuritis, consolidation (pneumonia)<br>Hyperresonance: pneumothorax, emphysema",
+   "extra": "• Dullness : because <b>fluid and solid absorb sound</b> (effusion, consolidation) <br>• Hyperresonance : because <b>excess air resonates</b> (pneumothorax, emphysema)"
+  },
+  {
+   "id": "s36vrn1i",
+   "type": "text",
+   "front": "Normally dull vs resonant organs on percussion?",
+   "back": "Dull: liver, heart<br>Resonant: gastric air bubble, left colic angle",
+   "extra": "• Dull: liver, heart : because they are <b>solid</b> <br>• Resonant: gastric bubble, colon : because they are <b>gas-filled</b>"
+  },
+  {
+   "id": "s36vrn1k",
+   "type": "text",
+   "front": "Vesicular breathing — where/when heard?",
+   "back": "Over both lungs; air from bronchioles to alveoli; mainly inspiration + beginning of expiration",
+   "extra": "<b>Air entering the alveoli</b> makes the soft rustle — loudest on inspiration"
+  },
+  {
+   "id": "s36vrn1m",
+   "type": "text",
+   "front": "Bronchial vs tracheal breathing?",
+   "back": "Bronchial: loud, high-pitched, part of inspiration + all expiration, over sternum<br>Tracheal: very loud, both phases, over the neck",
+   "extra": "• Bronchial (over sternum) : because you hear the <b>large airway directly</b> <br>• Tracheal (over neck) : because it is the <b>loudest, most turbulent</b> airway <br>• Heard over the periphery : means <b>consolidation is conducting it</b>"
+  },
+  {
+   "id": "s36vrn1o",
+   "type": "text",
+   "front": "Globally reduced/abolished breath sounds → causes?",
+   "back": "Upper airway obstruction (laryngeal/tracheal stenosis), advanced emphysema, severe asthma (life-threatening), COPD",
+   "extra": "• Upper airway obstruction, severe asthma : because <b>little air is moving</b> (silent chest) <br>• Advanced emphysema/COPD : because there is <b>little lung to make sound</b>"
+  },
+  {
+   "id": "s36vrn1q",
+   "type": "text",
+   "front": "Coarse vs fine crackles?",
+   "back": "Coarse (\"rice krispies\"): fluid/infection<br>Fine (\"velcro\"): fibrosis, pulmonary oedema, infection",
+   "extra": "• Coarse : because of <b>fluid bubbling in larger airways</b> <br>• Fine (velcro) : because <b>small airways/alveoli snap open</b> at end-inspiration"
+  },
+  {
+   "id": "s36vrn1s",
+   "type": "text",
+   "front": "Pleural rub — timing and description?",
+   "back": "End of inspiration, inflamed pleura; \"creak of foot in fresh snow\"",
+   "extra": "<b>Rough inflamed pleural layers grind</b> together; unlike crackles it doesn't clear with coughing"
+  },
+  {
+   "id": "s36vrn1u",
+   "type": "text",
+   "front": "Stridor — definition and cause?",
+   "back": "Inspiratory, loud, musical monophonic wheeze; laryngeal spasm/mucosal swelling — upper airway obstruction/infection",
+   "extra": "<b>Turbulent flow through a narrowed larynx/trachea</b> → loud inspiratory sound = upper-airway emergency"
+  },
+  {
+   "id": "s36vrn1w",
+   "type": "text",
+   "front": "Wheeze vs rhonchi?",
+   "back": "Wheeze: whistling from narrowed airways<br>Rhonchi: low-pitched, snoring",
+   "extra": "• Wheeze : because <b>small airways are narrowed</b> (high-pitched) <br>• Rhonchi : because of <b>secretions in larger airways</b> (low-pitched, clear on coughing)"
+  },
+  {
+   "id": "s36vrn1y",
+   "type": "text",
+   "front": "Exam table — <b>consolidation</b>: percussion / breath sounds / added / vocal resonance?",
+   "back": "Dull / bronchial breathing / coarse crackles / increased",
+   "extra": "• Dull : because the lung is <b>solid</b> <br>• Bronchial breathing, ↑ resonance : because <b>solid tissue conducts sound</b> with bronchi still open <br>• Coarse crackles : because of <b>alveolar exudate</b>",
+   "img": "files/cards/semio-resp-exam/sina_semio_r2_42.jpg"
+  },
+  {
+   "id": "s36vrn20",
+   "type": "text",
+   "front": "Exam table — <b>pleural effusion</b>?",
+   "back": "Dull / abolished breath sounds / ± rub / decreased",
+   "extra": "• Dull : because <b>fluid is dense</b> <br>• ↓ sounds and resonance : because <b>fluid blocks transmission</b> <br>• Rub : at the <b>upper edge</b> where pleura still rubs",
+   "img": "files/cards/semio-resp-exam/sina_semio_r2_42.jpg"
+  },
+  {
+   "id": "s36vrn22",
+   "type": "text",
+   "front": "Exam table — <b>pneumothorax</b>?",
+   "back": "Hyperresonant / abolished breath sounds / – / decreased",
+   "extra": "• Hyperresonant : because of <b>pleural air</b> <br>• ↓ sounds and resonance : because <b>air blocks transmission</b>",
+   "img": "files/cards/semio-resp-exam/sina_semio_r2_42.jpg"
+  },
+  {
+   "id": "s36vrn24",
+   "type": "text",
+   "front": "Exam table — <b>fibrosis</b> and <b>pulmonary oedema</b>?",
+   "back": "Normal percussion, normal breath sounds, fine crackles",
+   "extra": "Both are <b>interstitial/alveolar</b> with no big air or fluid collection → normal percussion and breath sounds; <b>only fine crackles</b> show them",
+   "img": "files/cards/semio-resp-exam/sina_semio_r2_42.jpg"
+  },
+  {
+   "id": "s36vrn26",
+   "type": "text",
+   "front": "In pleurisy, which extra findings must always be reported on general exam?",
+   "back": "Presence/absence of pericarditis, ascites and meningeal signs",
+   "extra": "• Pericarditis : because pleurisy can be part of a <b>polyserositis</b> (TB, lupus) <br>• Ascites : because <b>liver/heart failure</b> may cause both effusions <br>• Meningeal signs : because of <b>TB spread</b>"
   }
  ],
  "deeper": [
@@ -17350,6 +18046,282 @@ SINA.lectures["semio-resp-syndromes"] = {
    "type": "text",
    "front": "Name the neurological and digestive mediastinal signs.",
    "back": "Sympathetic: Horner syndrome; with apex tumour and bone lysis, Pancoast-Tobias syndrome. Phrenic: hiccups, girdle neuralgia, diaphragmatic paralysis. Recurrent: dysphonia or aphonia. Vagus: dyspnoea, bradycardia, sialorrhoea. Oesophageal compression: dysphagia, posterior opacity (neurinoma)."
+  },
+  {
+   "id": "s36vrn28",
+   "type": "text",
+   "front": "Pleural (fluid) effusion syndrome — triad on exam?",
+   "back": "↓/abolished tactile fremitus, dullness, ↓/abolished vesicular breathing",
+   "extra": "• ↓ fremitus : because <b>fluid blocks vibration</b> <br>• Dullness : because <b>fluid is dense</b> <br>• ↓ breath sounds : because <b>fluid blocks sound</b>"
+  },
+  {
+   "id": "s36vrn2a",
+   "type": "text",
+   "front": "Pleural effusion — chest X-ray signs?",
+   "back": "Homogeneous opacity with meniscus-shaped upper border, blunted costophrenic angle; large: whole hemithorax opaque + mediastinal/tracheal shift <b>away</b>",
+   "extra": "• Meniscus : because fluid <b>climbs the chest wall</b> by gravity/capillarity <br>• Mediastinal shift away : because a <b>large volume pushes</b> the mediastinum",
+   "img": "files/cards/semio-resp-syndromes/sina_semio_r3_07.jpg"
+  },
+  {
+   "id": "s36vrn2c",
+   "type": "text",
+   "front": "Earliest X-ray sign of a small pleural effusion?",
+   "back": "Blunting of the costophrenic angle",
+   "extra": "The <b>costophrenic recess is the lowest point</b>, so a little fluid collects there first",
+   "img": "files/cards/semio-resp-syndromes/sina_semio_r3_08.jpg"
+  },
+  {
+   "id": "s36vrn2e",
+   "type": "text",
+   "front": "Thoracentesis technique?",
+   "back": "Sitting, in area of complete dullness, needle along the <b>upper edge of the lower rib</b> (± local anaesthesia)",
+   "extra": "• Complete dullness : because you are <b>sure to hit fluid</b> <br>• Upper border of the lower rib : because the <b>intercostal bundle runs under each rib</b>",
+   "img": "files/cards/semio-resp-syndromes/sina_semio_r3_12.jpg"
+  },
+  {
+   "id": "s36vrn2g",
+   "type": "text",
+   "front": "3 roles of thoracentesis?",
+   "back": "Confirm effusion, gross (macroscopic) appearance, samples for fluid analysis",
+   "extra": "• Confirm : that there <b>is fluid</b> <br>• Macroscopic appearance : <b>serous, pus, blood, milky</b> → orientates the cause <br>• Samples : for <b>biochemistry, cytology, microbiology</b>",
+   "img": "files/cards/semio-resp-syndromes/sina_semio_r3_15.jpg"
+  },
+  {
+   "id": "s36vrn2ic1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Pleural fluid albumin {{c1::> 30 g/L}} = exudate ({{c2::inflammatory}}); {{c3::&lt; 30 g/L}} = transudate ({{c4::mechanical}})",
+   "extra": "• Exudate (&gt; 30 g/L) : because <b>inflammation makes the pleura leaky to protein</b> (infection, TB, cancer) <br>• Transudate (&lt; 30 g/L) : because <b>pressure pushes fluid across an intact membrane</b> (HF, cirrhosis)"
+  },
+  {
+   "id": "s36vrn2ic2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Pleural fluid albumin {{c1::> 30 g/L}} = exudate ({{c2::inflammatory}}); {{c3::&lt; 30 g/L}} = transudate ({{c4::mechanical}})",
+   "extra": "• Exudate (&gt; 30 g/L) : because <b>inflammation makes the pleura leaky to protein</b> (infection, TB, cancer) <br>• Transudate (&lt; 30 g/L) : because <b>pressure pushes fluid across an intact membrane</b> (HF, cirrhosis)"
+  },
+  {
+   "id": "s36vrn2ic3",
+   "type": "cloze",
+   "k": 3,
+   "front": "Pleural fluid albumin {{c1::> 30 g/L}} = exudate ({{c2::inflammatory}}); {{c3::&lt; 30 g/L}} = transudate ({{c4::mechanical}})",
+   "extra": "• Exudate (&gt; 30 g/L) : because <b>inflammation makes the pleura leaky to protein</b> (infection, TB, cancer) <br>• Transudate (&lt; 30 g/L) : because <b>pressure pushes fluid across an intact membrane</b> (HF, cirrhosis)"
+  },
+  {
+   "id": "s36vrn2ic4",
+   "type": "cloze",
+   "k": 4,
+   "front": "Pleural fluid albumin {{c1::> 30 g/L}} = exudate ({{c2::inflammatory}}); {{c3::&lt; 30 g/L}} = transudate ({{c4::mechanical}})",
+   "extra": "• Exudate (&gt; 30 g/L) : because <b>inflammation makes the pleura leaky to protein</b> (infection, TB, cancer) <br>• Transudate (&lt; 30 g/L) : because <b>pressure pushes fluid across an intact membrane</b> (HF, cirrhosis)"
+  },
+  {
+   "id": "s36vrn2n",
+   "type": "text",
+   "front": "Investigations that confirm the <b>aetiology</b> of a pleurisy?",
+   "back": "Pleural biopsy, thoracoscopy",
+   "extra": "The tap only shows the fluid type; <b>tissue is needed</b> to find TB granulomas or cancer"
+  },
+  {
+   "id": "s36vrn2p",
+   "type": "text",
+   "front": "Two origins of air in the pleural cavity?",
+   "back": "Breach of visceral pleura (alveolus → pleura, e.g. ruptured bulla) or parietal pleura (external, e.g. chest wound)",
+   "extra": "• Visceral breach : because the <b>lung surface tears</b> (ruptured bulla) <br>• Parietal breach : because of a <b>wound from outside</b>"
+  },
+  {
+   "id": "s36vrn2r",
+   "type": "text",
+   "front": "Primary vs secondary pneumothorax?",
+   "back": "Primary: no detectable lung lesion<br>Secondary: pre-existing lung disease",
+   "extra": "• Primary : because it occurs in <b>apparently healthy lungs</b> (apical blebs) <br>• Secondary : because it <b>complicates lung disease</b> → more dangerous"
+  },
+  {
+   "id": "s36vrn2t",
+   "type": "text",
+   "front": "Pneumothorax — physical signs?",
+   "back": "Distended painful hemithorax, ↓ expansion, ↓ fremitus, <b>hyperresonance</b>, ↓/absent breath sounds",
+   "extra": "• Distended, ↓ expansion : because the <b>hemithorax is full of air</b> <br>• ↓ fremitus, ↓ sounds : because <b>air blocks transmission</b> <br>• Hyperresonance : because of <b>excess air</b>"
+  },
+  {
+   "id": "s36vrn2v",
+   "type": "text",
+   "front": "Pneumothorax — X-ray signs?",
+   "back": "Hyperlucent area without bronchovascular markings, thin visceral pleural line around collapsed lung; ± contralateral mediastinal shift, depressed hemidiaphragm, widened ICS",
+   "extra": "• No markings : because <b>no lung beyond the collapsed edge</b> <br>• Pleural line : is the <b>visceral pleura at the lung edge</b> <br>• Mediastinal shift away : because of <b>tension</b>",
+   "img": "files/cards/semio-resp-syndromes/sina_semio_r3_29.jpg"
+  },
+  {
+   "id": "s36vrn2x",
+   "type": "text",
+   "front": "Mixed (hydro-pneumothorax) effusion — X-ray?",
+   "back": "Pleural opacity with horizontal level surmounted by a hyperlucent area without markings",
+   "extra": "<b>Air rises, fluid falls</b> → a flat horizontal <b>air–fluid level</b>",
+   "img": "files/cards/semio-resp-syndromes/sina_semio_r3_34.jpg"
+  },
+  {
+   "id": "s36vrn2z",
+   "type": "text",
+   "front": "Mixed effusion: names by pleural fluid type?",
+   "back": "Yellow: hydro-pneumothorax; pus: pyo-; blood: haemo-; milky: chylo-pneumothorax",
+   "extra": "Named by <b>what the tap brings back along with the air</b>: hydro (yellow), pyo (pus), haemo (blood), chylo (milky)",
+   "img": "files/cards/semio-resp-syndromes/sina_semio_r3_35.jpg"
+  },
+  {
+   "id": "s36vrn31",
+   "type": "text",
+   "front": "Consolidation syndrome — physical signs?",
+   "back": "↑ tactile fremitus, dullness, bronchial breath sounds, crackles",
+   "extra": "• ↑ fremitus : because <b>solid lung conducts vibration</b> <br>• Dullness : because the lung is <b>solid</b> <br>• Bronchial breathing : because <b>open bronchi conduct through solid lung</b> <br>• Crackles : because of <b>alveolar exudate</b>"
+  },
+  {
+   "id": "s36vrn33",
+   "type": "text",
+   "front": "Consolidation — X-ray features?",
+   "back": "Dense, homogeneous, confluent alveolar opacity, ill-defined borders, systematized (lobe/segment), <b>air bronchogram</b>",
+   "extra": "• Dense, homogeneous : because <b>alveoli are filled</b> <br>• Systematised : because it <b>spreads along airways</b> (lobe/segment) <br>• Air bronchogram : because <b>bronchi stay air-filled</b>",
+   "img": "files/cards/semio-resp-syndromes/sina_semio_r3_39.jpg"
+  },
+  {
+   "id": "s36vrn35",
+   "type": "text",
+   "front": "What is an air bronchogram?",
+   "back": "Translucent bronchi visible inside an opaque area of alveolar consolidation",
+   "extra": "Air-filled bronchi <b>stand out against fluid-filled alveoli</b> → proves the opacity is <b>parenchymal</b>, not pleural",
+   "img": "files/cards/semio-resp-syndromes/sina_semio_r3_39.jpg"
+  },
+  {
+   "id": "s36vrn37",
+   "type": "text",
+   "front": "Non-retracted vs retracted systematized consolidation — causes?",
+   "back": "Non-retracted: acute pneumonia, pulmonary infarction, TB pneumonia<br>Retracted (atelectasis): intrinsic/extrinsic bronchial obstruction, parenchymal destruction",
+   "extra": "• Non-retracted : because alveoli fill but <b>volume is kept</b> (pneumonia, infarct) <br>• Retracted : because air beyond a <b>blocked bronchus is absorbed</b> → collapse (atelectasis)",
+   "img": "files/cards/semio-resp-syndromes/sina_semio_r3_41.jpg"
+  },
+  {
+   "id": "s36vrn39",
+   "type": "text",
+   "front": "Retracted opacity — signs of volume loss?",
+   "back": "Structures pulled <b>toward</b> the lesion, crowded ribs (narrowed ICS)",
+   "extra": "A lobe losing volume <b>pulls mobile structures toward it</b> (mediastinum, diaphragm, ribs)",
+   "img": "files/cards/semio-resp-syndromes/sina_semio_r3_42.jpg"
+  },
+  {
+   "id": "s36vrn3b",
+   "type": "text",
+   "front": "Emphysema — physical signs?",
+   "back": "Barrel chest, polypnoea, diffuse hyperresonance, ↓ fremitus, ↓ breath sounds",
+   "extra": "• Barrel chest, hyperresonance : because of <b>air trapping</b> <br>• ↓ fremitus and sounds : because there is <b>less tissue to conduct</b>"
+  },
+  {
+   "id": "s36vrn3d",
+   "type": "text",
+   "front": "Centrilobular vs panlobular emphysema — classic phenotypes?",
+   "back": "Centrilobular: \"blue bloater\"<br>Panlobular: \"pink puffer\"",
+   "extra": "• Centrilobular = blue bloater : because it is <b>smoking-related, bronchitic and hypoxic</b> <br>• Panlobular = pink puffer : because the patient <b>hyperventilates to keep O₂</b> (α1-antitrypsin)",
+   "img": "files/cards/semio-resp-syndromes/sina_semio_r3_47.jpg"
+  },
+  {
+   "id": "s36vrn3f",
+   "type": "text",
+   "front": "Emphysema X-ray?",
+   "back": "Distension: ↑ AP diameter and ↑ retrosternal airspace",
+   "extra": "<b>Hyperinflation flattens the diaphragm</b> and widens the retrosternal space",
+   "img": "files/cards/semio-resp-syndromes/sina_semio_r3_48.jpg"
+  },
+  {
+   "id": "s36vrn3h",
+   "type": "text",
+   "front": "Cavitary syndrome — 4 causes?",
+   "back": "TB cavern, lung abscess, excavated cancer, ruptured hydatid cyst",
+   "extra": "• TB cavern : because of <b>caseous necrosis</b> <br>• Abscess : because of <b>suppurative necrosis</b> <br>• Excavated cancer : because of <b>tumour necrosis</b> <br>• Ruptured hydatid cyst : because the <b>emptied cyst leaves a cavity</b>",
+   "img": "files/cards/semio-resp-syndromes/sina_semio_r3_53.jpg"
+  },
+  {
+   "id": "s36vrn3j",
+   "type": "text",
+   "front": "Cavitary syndrome — physical signs?",
+   "back": "Dullness, ↑ tactile fremitus, sub-crackles",
+   "extra": "• Dullness, ↑ fremitus : because the <b>wall around the cavity is consolidated</b> <br>• Sub-crackles : because <b>air bubbles through fluid in the cavity</b>"
+  },
+  {
+   "id": "s36vrn3l",
+   "type": "text",
+   "front": "Acute bronchitis — exam and X-ray?",
+   "back": "Dry then productive cough; exam often normal (± wheeze/rhonchi); X-ray normal",
+   "extra": "Inflammation is <b>limited to the bronchial mucosa</b> → parenchyma and X-ray stay normal"
+  },
+  {
+   "id": "s36vrn3nc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Bronchiectasis = permanent, irreversible dilation of bronchi of {{c1::3rd to 8th}} order; main symptom {{c2::bronchorrhoea (morning bronchial cleansing)}}",
+   "extra": "<b>Permanently dilated mid-sized bronchi pool infected mucus</b> → large volumes coughed up each morning"
+  },
+  {
+   "id": "s36vrn3nc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Bronchiectasis = permanent, irreversible dilation of bronchi of {{c1::3rd to 8th}} order; main symptom {{c2::bronchorrhoea (morning bronchial cleansing)}}",
+   "extra": "<b>Permanently dilated mid-sized bronchi pool infected mucus</b> → large volumes coughed up each morning"
+  },
+  {
+   "id": "s36vrn3q",
+   "type": "text",
+   "front": "Mediastinal syndrome — definition?",
+   "back": "Clinical/radiological signs from irritation or compression of mediastinal organs",
+   "extra": "The mediastinum is <b>packed with vital structures</b> → a mass compresses several; <b>group signs by organ</b>"
+  },
+  {
+   "id": "s36vrn3s",
+   "type": "text",
+   "front": "SVC syndrome — most common mechanisms?",
+   "back": "Thrombosis or tumour infiltration of the SVC wall",
+   "extra": "The SVC is <b>thin-walled and low-pressure</b> → easily invaded by tumour or thrombosed"
+  },
+  {
+   "id": "s36vrn3u",
+   "type": "text",
+   "front": "SVC syndrome — early vs late signs?",
+   "back": "Early: dizziness, tinnitus, headache, discreet eyelid oedema, jugular turgor<br>Late: cape oedema (face/neck/thorax), collateral chest veins, telangiectasia, facial cyanosis worse with cough",
+   "extra": "• Early: headache, tinnitus, eyelid oedema : because of <b>head venous congestion</b> <br>• Late: cape oedema, cyanosis : because of <b>severe venous stasis</b> <br>• Collateral chest veins : because blood <b>finds another way back</b>",
+   "img": "files/cards/semio-resp-syndromes/sina_semio_r3_68.jpg"
+  },
+  {
+   "id": "s36vrn3w",
+   "type": "text",
+   "front": "SVC syndrome without mediastinal opacity → consider?",
+   "back": "SVC thrombosis (Behçet) or fibrous mediastinitis",
+   "extra": "• Behçet thrombosis : because the <b>obstruction is inside the vein</b> <br>• Fibrous mediastinitis : because <b>fibrosis encases the SVC</b> without a mass"
+  },
+  {
+   "id": "s36vrn3y",
+   "type": "text",
+   "front": "IVC syndrome — signs?",
+   "back": "Hepatomegaly, ascites, lower-limb oedema",
+   "extra": "• Hepatomegaly, ascites : because of <b>liver venous congestion</b> <br>• Leg oedema : because of <b>blocked lower-body return</b>",
+   "img": "files/cards/semio-resp-syndromes/sina_semio_r3_70.jpg"
+  },
+  {
+   "id": "s36vrn40",
+   "type": "text",
+   "front": "Pancoast–Tobias syndrome?",
+   "back": "Apical lung tumour + Horner syndrome + bone (rib) lysis ± C8-T1 neuralgia, hand atrophy",
+   "extra": "• Horner : because the tumour invades the <b>stellate ganglion</b> <br>• Arm pain, hand atrophy : because it invades the <b>brachial plexus (C8–T1)</b> <br>• Bone lysis : because it invades the <b>ribs</b>",
+   "img": "files/cards/semio-resp-syndromes/sina_semio_r3_72.jpg"
+  },
+  {
+   "id": "s36vrn42",
+   "type": "text",
+   "front": "Mediastinal nerve involvement: phrenic / recurrent / vagus — signs?",
+   "back": "Phrenic: hiccups, diaphragm paralysis<br>Recurrent: dysphonia, bitonal voice<br>Vagus: whooping cough, bradycardia, sialorrhoea",
+   "extra": "• Phrenic → hiccups, <b>diaphragm paralysis</b> <br>• Recurrent laryngeal → <b>vocal cord paralysis</b> (dysphonia, bitonal voice) <br>• Vagus → <b>parasympathetic effects</b> (bradycardia, salivation, cough)"
+  },
+  {
+   "id": "s36vrn44",
+   "type": "text",
+   "front": "Oesophageal compression in mediastinum → symptom + classic posterior lesion?",
+   "back": "Dysphagia; posterior mediastinal opacity (neurinoma)",
+   "extra": "• Dysphagia : because the <b>oesophagus is in the posterior mediastinum</b> <br>• Neurinoma : because neurogenic tumours <b>arise from posterior paravertebral nerves</b>"
   }
  ],
  "deeper": [
@@ -19975,6 +20947,144 @@ SINA.lectures["semio-cv-intro"] = {
    "type": "text",
    "front": "Describe right heart failure signs.",
    "back": "Congestion of peripheral tissues: distended jugular veins, dependent oedema of legs, ankles and arms, ascites, enlarged liver and spleen, anorexia and GI distress, fatigue. It may be secondary to chronic lung disease (cor pulmonale)."
+  },
+  {
+   "id": "s36vrn9w",
+   "type": "text",
+   "front": "Conditions for taking vital signs (BP)?",
+   "back": "Rested 3–5 min, supine or seated, no prior blood draw, bare arm, avoid diseased arm / mastectomy side",
+   "extra": "• Rest 3–5 min : because <b>exertion and stress</b> raise BP/HR <br>• No blood draw : because <b>pain alters vitals</b> <br>• Bare arm : because <b>clothing distorts</b> the cuff reading <br>• Avoid mastectomy arm : because of <b>lymphoedema risk</b>"
+  },
+  {
+   "id": "s36vrn9y",
+   "type": "text",
+   "front": "Why avoid the mastectomy-side arm for BP?",
+   "back": "To avoid triggering/aggravating breast-cancer-related lymphoedema",
+   "extra": "<b>Axillary nodes were removed</b> → cuff compression further impairs lymph drainage",
+   "img": "files/cards/semio-cv-intro/sina_semio_c1_04.jpg"
+  },
+  {
+   "id": "s36vrna0",
+   "type": "text",
+   "front": "Vertical sternal scar indicates?",
+   "back": "Prior open-heart surgery",
+   "extra": "A <b>median sternotomy</b> is the standard approach for CABG and valve surgery"
+  },
+  {
+   "id": "s36vrna2",
+   "type": "text",
+   "front": "Pectus excavatum/carinatum + ligamentous hypermobility → suggest?",
+   "back": "Marfan syndrome (connective tissue disease)",
+   "extra": "Chest deformity + hypermobile joints = <b>connective-tissue disorder (Marfan)</b> → risk of <b>aortic dissection, mitral prolapse</b>",
+   "img": "files/cards/semio-cv-intro/sina_semio_c1_08.jpg"
+  },
+  {
+   "id": "s36vrna4",
+   "type": "text",
+   "front": "Yellow plaques on eyelids (xanthelasma) suggest?",
+   "back": "Hypercholesterolaemia (CV risk factor) — though may occur without hyperlipidaemia",
+   "extra": "Eyelid lipid deposits often reflect <b>high LDL</b>, a major atherosclerosis risk factor",
+   "img": "files/cards/semio-cv-intro/sina_semio_c1_09.jpg"
+  },
+  {
+   "id": "s36vrna6",
+   "type": "text",
+   "front": "Roth spots — appearance, classic association, frequency?",
+   "back": "Retinal haemorrhage with white centre; infective endocarditis (~2% of IE); not specific (diabetes, HTN, autoimmune)",
+   "extra": "<b>Retinal micro-emboli/vasculitis</b> with a fibrin plug centre; classic for IE but <b>rare (~2%) and non-specific</b>",
+   "img": "files/cards/semio-cv-intro/sina_semio_c1_10.jpg"
+  },
+  {
+   "id": "s36vrna8",
+   "type": "text",
+   "front": "<b>Osler</b> nodes vs <b>Janeway</b> lesions?",
+   "back": "Osler: raised, <b>painful</b>, red — immune complexes<br>Janeway: small, red, <b>painless</b>",
+   "extra": "• Osler — painful : because of <b>immune-complex vasculitis</b> in finger pads ('Ouch') <br>• Janeway — painless : because they are <b>septic micro-emboli</b> on palms/soles",
+   "img": [
+    "files/cards/semio-cv-intro/sina_semio_c1_14.jpg",
+    "files/cards/semio-cv-intro/sina_semio_c1_15.jpg"
+   ]
+  },
+  {
+   "id": "s36vrnaa",
+   "type": "text",
+   "front": "Splinter haemorrhages — appearance and cause?",
+   "back": "Short dark lines under nails — microemboli (IE)",
+   "extra": "<b>Micro-emboli or capillary damage</b> under the nail → linear haemorrhages",
+   "img": "files/cards/semio-cv-intro/sina_semio_c1_16.jpg"
+  },
+  {
+   "id": "s36vrnac",
+   "type": "text",
+   "front": "Central vs peripheral cyanosis — which is more serious?",
+   "back": "Central cyanosis",
+   "extra": "• Central : because <b>arterial blood is desaturated</b> (lungs/heart failing) → systemic threat <br>• Peripheral : because of <b>slow flow at the extremities</b> with normal SaO₂",
+   "img": "files/cards/semio-cv-intro/sina_semio_c1_13.jpg"
+  },
+  {
+   "id": "s36vrnaec1",
+   "type": "cloze",
+   "k": 1,
+   "front": "At Hb 10 g/dL cyanosis appears only when SaO₂ falls to about {{c1::70%}}; cyanosis in a severely anaemic patient means {{c2::critical illness}}",
+   "extra": "Cyanosis needs <b>~5 g/dL of deoxygenated Hb</b>; with less total Hb, saturation must <b>fall much lower</b> → late sign meaning severe hypoxaemia"
+  },
+  {
+   "id": "s36vrnaec2",
+   "type": "cloze",
+   "k": 2,
+   "front": "At Hb 10 g/dL cyanosis appears only when SaO₂ falls to about {{c1::70%}}; cyanosis in a severely anaemic patient means {{c2::critical illness}}",
+   "extra": "Cyanosis needs <b>~5 g/dL of deoxygenated Hb</b>; with less total Hb, saturation must <b>fall much lower</b> → late sign meaning severe hypoxaemia"
+  },
+  {
+   "id": "s36vrnah",
+   "type": "text",
+   "front": "Which vein is assessed for JVD?",
+   "back": "Right internal jugular vein",
+   "extra": "The right IJV runs <b>straight into the right atrium without valves</b> → best reflects RA pressure",
+   "img": "files/cards/semio-cv-intro/sina_semio_c1_18.jpg"
+  },
+  {
+   "id": "s36vrnajc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "JVD: head elevated {{c1::15–45°}}; positive if sustained height {{c2::> 4 cm}} above the {{c3::sternal angle}}",
+   "extra": "The sternal angle is <b>~5 cm above the right atrium</b> in any position → a column <b>> 4 cm above it</b> = raised CVP"
+  },
+  {
+   "id": "s36vrnajc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "JVD: head elevated {{c1::15–45°}}; positive if sustained height {{c2::> 4 cm}} above the {{c3::sternal angle}}",
+   "extra": "The sternal angle is <b>~5 cm above the right atrium</b> in any position → a column <b>> 4 cm above it</b> = raised CVP"
+  },
+  {
+   "id": "s36vrnajc3",
+   "type": "cloze",
+   "k": 3,
+   "front": "JVD: head elevated {{c1::15–45°}}; positive if sustained height {{c2::> 4 cm}} above the {{c3::sternal angle}}",
+   "extra": "The sternal angle is <b>~5 cm above the right atrium</b> in any position → a column <b>> 4 cm above it</b> = raised CVP"
+  },
+  {
+   "id": "s36vrnan",
+   "type": "text",
+   "front": "Hepatojugular reflux manoeuvre?",
+   "back": "Firm pressure on the right upper quadrant (liver) for a few seconds → IJV fills",
+   "extra": "Pressing the liver <b>pushes blood into the right heart</b>; a failing RV can't accept it → jugular stays up"
+  },
+  {
+   "id": "s36vrnap",
+   "type": "text",
+   "front": "JVD evaluates…? (and is it a dehydration sign?)",
+   "back": "Right heart function / central venous pressure — NOT a sign of dehydration",
+   "extra": "JVP reflects <b>right atrial pressure</b>; a dehydrated patient has <b>flat</b> neck veins"
+  },
+  {
+   "id": "s36vrnar",
+   "type": "text",
+   "front": "Dependent oedema — definition and sites?",
+   "back": "Fluid under the skin in body parts lower than the heart — legs, ankles, arms (sacrum when lying)",
+   "extra": "<b>Gravity</b> pulls interstitial fluid to the lowest parts: legs upright, sacrum in bed",
+   "img": "files/cards/semio-cv-intro/sina_semio_c1_21.jpg"
   }
  ],
  "deeper": [
@@ -22046,6 +23156,137 @@ SINA.lectures["semio-cv-lhf"] = {
    "type": "text",
    "front": "Why does heart failure cause arrhythmias?",
    "back": "Stretched thin walls or thick ischaemic walls irritate the heart cells, triggering arrhythmias."
+  },
+  {
+   "id": "s36vrnat",
+   "type": "text",
+   "front": "Systolic vs diastolic HF in one line each?",
+   "back": "Systolic: weak ventricle — can't pump<br>Diastolic: stiff ventricle — can't fill",
+   "extra": "• Systolic : because <b>contraction fails</b> → low output <br>• Diastolic : because <b>relaxation/filling fails</b> → high filling pressure",
+   "img": "files/cards/semio-cv-lhf/sina_semio_c2_04.jpg"
+  },
+  {
+   "id": "s36vrnav",
+   "type": "text",
+   "front": "Systolic HF: ventricle and EF?",
+   "back": "Dilated, weak, thin-walled; EF reduced ≤ 40% (HFrEF)",
+   "extra": "Lost or weak muscle <b>dilates the chamber</b> → a smaller fraction is ejected → <b>EF ≤ 40%</b>",
+   "img": "files/cards/semio-cv-lhf/sina_semio_c2_06.jpg"
+  },
+  {
+   "id": "s36vrnax",
+   "type": "text",
+   "front": "Diastolic HF: ventricle and EF?",
+   "back": "Thick, stiff, small cavity; EF preserved ≥ 50% (HFpEF)",
+   "extra": "A <b>thick stiff wall</b> fills poorly but <b>squeezes normally</b> → EF preserved (≥ 50%)",
+   "img": "files/cards/semio-cv-lhf/sina_semio_c2_06.jpg"
+  },
+  {
+   "id": "s36vrnazc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "EF: normal {{c1::50–70%}}, borderline {{c2::40–50%}}, HFrEF {{c3::≤ 40%}}",
+   "extra": "EF = <b>fraction of EDV ejected</b> per beat; ≤ 40% = HFrEF, ≥ 50% = HFpEF"
+  },
+  {
+   "id": "s36vrnazc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "EF: normal {{c1::50–70%}}, borderline {{c2::40–50%}}, HFrEF {{c3::≤ 40%}}",
+   "extra": "EF = <b>fraction of EDV ejected</b> per beat; ≤ 40% = HFrEF, ≥ 50% = HFpEF"
+  },
+  {
+   "id": "s36vrnazc3",
+   "type": "cloze",
+   "k": 3,
+   "front": "EF: normal {{c1::50–70%}}, borderline {{c2::40–50%}}, HFrEF {{c3::≤ 40%}}",
+   "extra": "EF = <b>fraction of EDV ejected</b> per beat; ≤ 40% = HFrEF, ≥ 50% = HFpEF"
+  },
+  {
+   "id": "s36vrnb3",
+   "type": "text",
+   "front": "Most typical cause of systolic vs diastolic HF?",
+   "back": "Systolic: ischaemic heart disease / MI (also dilated cardiomyopathy, myocarditis)<br>Diastolic: long-standing hypertension (also ageing, aortic stenosis, obesity, diabetes, hypertrophic/restrictive CM)",
+   "extra": "• MI → systolic : because it <b>destroys contractile muscle</b> <br>• HTN → diastolic : because <b>pressure overload thickens and stiffens</b> the wall <br>• DCM, myocarditis → systolic : because they <b>weaken the muscle</b>"
+  },
+  {
+   "id": "s36vrnb5",
+   "type": "text",
+   "front": "Can clinical examination distinguish systolic from diastolic HF?",
+   "back": "No — signs overlap; advanced disease often has both",
+   "extra": "Both give the <b>same congestion signs</b> → you need <b>echocardiography (EF)</b>"
+  },
+  {
+   "id": "s36vrnb7c1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Cardiac output = {{c1::heart rate × stroke volume}} (e.g. 70 × 70 mL ≈ {{c2::5 L/min}})",
+   "extra": "<b>Volume per beat × beats per minute</b>: 70 mL × 70 = 4.9 L/min"
+  },
+  {
+   "id": "s36vrnb7c2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Cardiac output = {{c1::heart rate × stroke volume}} (e.g. 70 × 70 mL ≈ {{c2::5 L/min}})",
+   "extra": "<b>Volume per beat × beats per minute</b>: 70 mL × 70 = 4.9 L/min"
+  },
+  {
+   "id": "s36vrnbac1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Stroke volume = {{c1::EDV − ESV}}; ejection fraction = {{c2::SV / EDV}}",
+   "extra": "SV = <b>filled minus left over</b>; EF expresses it <b>as a proportion of filling</b>"
+  },
+  {
+   "id": "s36vrnbac2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Stroke volume = {{c1::EDV − ESV}}; ejection fraction = {{c2::SV / EDV}}",
+   "extra": "SV = <b>filled minus left over</b>; EF expresses it <b>as a proportion of filling</b>"
+  },
+  {
+   "id": "s36vrnbd",
+   "type": "text",
+   "front": "Two compensatory mechanisms raising SV in HF?",
+   "back": "Frank–Starling (↑ EDV/preload) and sympathetic activation (↓ ESV)",
+   "extra": "• Frank–Starling : because <b>more stretch → stronger contraction</b> (↑ EDV) <br>• Sympathetic : because <b>inotropy empties the ventricle more</b> (↓ ESV)",
+   "img": "files/cards/semio-cv-lhf/sina_semio_c2_11.jpg"
+  },
+  {
+   "id": "s36vrnbf",
+   "type": "text",
+   "front": "How does RAAS worsen congestion in HF?",
+   "back": "↓ renal perfusion → renin–angiotensin–aldosterone → fluid retention → ↑ preload",
+   "extra": "Low output → <b>kidneys sense hypoperfusion</b> → renin → aldosterone → <b>salt and water retention</b> → ↑ preload → more congestion"
+  },
+  {
+   "id": "s36vrnbh",
+   "type": "text",
+   "front": "Left HF → why pulmonary oedema?",
+   "back": "Blood backs up → ↑ pulmonary venous pressure → fluid leaks into lungs",
+   "extra": "LV can't empty → <b>↑ LA and pulmonary venous pressure</b> → capillary hydrostatic pressure &gt; oncotic → <b>fluid leaks into alveoli</b>"
+  },
+  {
+   "id": "s36vrnbj",
+   "type": "text",
+   "front": "Symptoms of pulmonary oedema?",
+   "back": "Dyspnoea, orthopnoea, PND, crackles, bloody/frothy sputum, can't speak full sentences, anxiety, pallor, sweating",
+   "extra": "• Dyspnoea, can't finish sentences : because <b>alveolar fluid impairs gas exchange</b> <br>• Crackles, frothy pink sputum : because <b>fluid and red cells fill alveoli</b> <br>• Orthopnoea, PND : because <b>lying ↑ venous return</b> <br>• Sweating, pallor, anxiety : because of <b>sympathetic drive</b>"
+  },
+  {
+   "id": "s36vrnblc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Paroxysmal nocturnal dyspnoea: patient wakes {{c1::1–2 hours}} after falling asleep with \"air hunger\"/\"drowning\" sensation",
+   "extra": "Leg oedema is <b>reabsorbed over 1–2 h lying down</b>, expanding volume until the lungs congest"
+  },
+  {
+   "id": "s36vrnbn",
+   "type": "text",
+   "front": "Main causes of congestive HF?",
+   "back": "Coronary artery disease/MI, hypertension, valve disease, cardiomyopathy, myocarditis, arrhythmia, diabetes, obesity",
+   "extra": "• CAD/MI, cardiomyopathy, myocarditis : because they <b>damage muscle</b> <br>• Hypertension : because of <b>pressure overload</b> <br>• Valve disease : because of <b>pressure/volume overload</b> <br>• Arrhythmia : because it <b>disturbs filling and output</b> <br>• Diabetes, obesity : because of <b>metabolic stress</b> on the myocardium",
+   "img": "files/cards/semio-cv-lhf/sina_semio_c2_17.jpg"
   }
  ],
  "deeper": [
@@ -23949,6 +25190,111 @@ SINA.lectures["semio-cv-rhf"] = {
    "type": "text",
    "front": "Left versus right heart failure.",
    "back": "Left: decreased output and pulmonary congestion: activity intolerance, poor perfusion, cyanosis, orthopnoea, cough with frothy sputum, PND. Right: peripheral congestion: oedema, ascites, liver congestion and impaired liver function, GI congestion with anorexia and weight loss."
+  },
+  {
+   "id": "s36vrnbp",
+   "type": "text",
+   "front": "Most common cause of right HF?",
+   "back": "Left heart failure (→ biventricular failure)",
+   "extra": "Left HF raises <b>pulmonary venous then arterial pressure</b> → the RV pumps against a high load and fails"
+  },
+  {
+   "id": "s36vrnbr",
+   "type": "text",
+   "front": "Cor pulmonale — definition?",
+   "back": "Right HF secondary to chronic lung disease",
+   "extra": "The RV fails from <b>pulmonary hypertension caused by lung disease</b>, not left-heart disease",
+   "img": "files/cards/semio-cv-rhf/sina_semio_c3_17.jpg"
+  },
+  {
+   "id": "s36vrnbt",
+   "type": "text",
+   "front": "Mechanism: chronic lung disease (COPD) → right HF?",
+   "back": "Hypoxia → hypoxic pulmonary vasoconstriction → ↑ PVR / pulmonary hypertension → RV hypertrophy → failure",
+   "extra": "Chronic hypoxia <b>constricts and remodels pulmonary arterioles</b> → permanent pulmonary HTN → <b>RV hypertrophy then failure</b>",
+   "img": "files/cards/semio-cv-rhf/sina_semio_c3_12.jpg"
+  },
+  {
+   "id": "s36vrnbv",
+   "type": "text",
+   "front": "Benefit of <b>local</b> hypoxic pulmonary vasoconstriction?",
+   "back": "Diverts blood away from hypoxic alveoli → better V/Q matching → better oxygenation (harmful when diffuse/sustained)",
+   "extra": "Locally it <b>diverts blood from poorly ventilated alveoli</b> to good ones → better V/Q; harmful only when <b>hypoxia is global</b>",
+   "img": "files/cards/semio-cv-rhf/sina_semio_c3_08.jpg"
+  },
+  {
+   "id": "s36vrnbx",
+   "type": "text",
+   "front": "Congenital shunt causes of right HF?",
+   "back": "Left-to-right shunts: ASD, VSD → ↑ right-sided volume",
+   "extra": "Blood shunts <b>left → right</b> through the defect → <b>extra volume overloads</b> the right heart",
+   "img": "files/cards/semio-cv-rhf/sina_semio_c3_05.jpg"
+  },
+  {
+   "id": "s36vrnbz",
+   "type": "text",
+   "front": "Signs of systemic venous congestion (right HF)?",
+   "back": "JVD, painful hepatosplenomegaly, ascites, dependent oedema, weight gain, anorexia/GI distress",
+   "extra": "• JVD : because <b>RA pressure rises</b> <br>• Painful hepatosplenomegaly : because of <b>capsule stretch from congestion</b> <br>• Ascites, dependent oedema : because of <b>fluid leaking from congested veins</b> <br>• Anorexia, GI distress : because of <b>gut congestion</b>",
+   "img": "files/cards/semio-cv-rhf/sina_semio_c3_15.jpg"
+  },
+  {
+   "id": "s36vrnc1",
+   "type": "text",
+   "front": "Long-term liver complication of right HF?",
+   "back": "Cardiac cirrhosis / liver failure",
+   "extra": "<b>Chronic hepatic venous congestion</b> → centrilobular necrosis → fibrosis"
+  },
+  {
+   "id": "s36vrnc3c1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Pitting oedema grades: 1 = {{c1::2 mm}}, 2 = {{c2::3–4 mm}}, 3 = {{c3::5–6 mm}}, 4 = {{c4::8 mm}}",
+   "extra": "Graded by <b>pit depth</b> after pressing: deeper = more interstitial fluid"
+  },
+  {
+   "id": "s36vrnc3c2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Pitting oedema grades: 1 = {{c1::2 mm}}, 2 = {{c2::3–4 mm}}, 3 = {{c3::5–6 mm}}, 4 = {{c4::8 mm}}",
+   "extra": "Graded by <b>pit depth</b> after pressing: deeper = more interstitial fluid"
+  },
+  {
+   "id": "s36vrnc3c3",
+   "type": "cloze",
+   "k": 3,
+   "front": "Pitting oedema grades: 1 = {{c1::2 mm}}, 2 = {{c2::3–4 mm}}, 3 = {{c3::5–6 mm}}, 4 = {{c4::8 mm}}",
+   "extra": "Graded by <b>pit depth</b> after pressing: deeper = more interstitial fluid"
+  },
+  {
+   "id": "s36vrnc3c4",
+   "type": "cloze",
+   "k": 4,
+   "front": "Pitting oedema grades: 1 = {{c1::2 mm}}, 2 = {{c2::3–4 mm}}, 3 = {{c3::5–6 mm}}, 4 = {{c4::8 mm}}",
+   "extra": "Graded by <b>pit depth</b> after pressing: deeper = more interstitial fluid"
+  },
+  {
+   "id": "s36vrnc8",
+   "type": "text",
+   "front": "Where does oedema collect standing vs lying?",
+   "back": "Standing: legs/feet<br>Lying: sacrum",
+   "extra": "<b>Gravity</b>: dependent parts collect fluid → check the <b>sacrum in bedbound</b> patients"
+  },
+  {
+   "id": "s36vrnca",
+   "type": "text",
+   "front": "Right vs left HF: which gives pulmonary congestion and which gives peripheral congestion?",
+   "back": "Left: pulmonary (dyspnoea, orthopnoea, PND, frothy sputum)<br>Right: peripheral (oedema, ascites, hepatomegaly, JVD)",
+   "extra": "• Left → lungs : because the LV <b>backs blood into pulmonary veins</b> <br>• Right → systemic veins : because the RV <b>backs blood into the vena cavae</b>",
+   "img": "files/cards/semio-cv-rhf/sina_semio_c3_20.jpg"
+  },
+  {
+   "id": "s36vrncc",
+   "type": "text",
+   "front": "Symptoms of severe hypoxia?",
+   "back": "Tachycardia, tachypnoea, (later) bradycardia, extreme restlessness, cyanosis",
+   "extra": "• Tachycardia, tachypnoea, restlessness : because of <b>sympathetic activation</b> <br>• Bradycardia (late) : because of <b>myocardial depression</b> — pre-arrest <br>• Cyanosis : because of <b>desaturated Hb</b>",
+   "img": "files/cards/semio-cv-rhf/sina_semio_c3_14.jpg"
   }
  ],
  "deeper": [
@@ -25393,6 +26739,155 @@ SINA.lectures["semio-cv-angina"] = {
    "type": "text",
    "front": "How is angina treated?",
    "back": "Lifestyle: stop smoking, limit alcohol, healthy weight and diet, regular but not excessive exercise, avoid stress and large meals. Drugs: sublingual nitroglycerin, long-acting nitrates, aspirin, beta blockers, calcium channel blockers. Surgery: angioplasty, bypass."
+  },
+  {
+   "id": "s36vrnce",
+   "type": "text",
+   "front": "Angina pectoris — definition?",
+   "back": "Chest pain from myocardial ischaemia (reduced coronary flow) — Latin \"strangling of the chest\"",
+   "extra": "<b>Myocardial O₂ demand exceeds coronary supply</b> → ischaemic pain"
+  },
+  {
+   "id": "s36vrncg",
+   "type": "text",
+   "front": "Angina vs infarction?",
+   "back": "Angina: transient, reversible ischaemia, no necrosis<br>Infarction: permanent damage (necrosis)",
+   "extra": "• Angina : because ischaemia is <b>transient and reversible</b> (no necrosis) <br>• Infarction : because <b>cells die</b> (troponin rises)",
+   "img": "files/cards/semio-cv-angina/sina_semio_c4_05.jpg"
+  },
+  {
+   "id": "s36vrnci",
+   "type": "text",
+   "front": "Atypical angina presentation in elderly and in women?",
+   "back": "Elderly: epigastric pain (after meals)<br>Women: burning sensation or tenderness",
+   "extra": "<b>Altered visceral pain perception</b> → epigastric/burning instead of crushing pain → diagnosis delayed"
+  },
+  {
+   "id": "s36vrnckc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Stable angina: atherosclerotic stenosis {{c1::> 70%}}; pain on {{c2::exertion/stress}}, relieved by {{c3::rest}}",
+   "extra": "• > 70% stenosis : because flow is <b>enough at rest but not on exertion</b> <br>• Relieved by rest : because stopping effort <b>restores supply/demand balance</b>"
+  },
+  {
+   "id": "s36vrnckc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Stable angina: atherosclerotic stenosis {{c1::> 70%}}; pain on {{c2::exertion/stress}}, relieved by {{c3::rest}}",
+   "extra": "• > 70% stenosis : because flow is <b>enough at rest but not on exertion</b> <br>• Relieved by rest : because stopping effort <b>restores supply/demand balance</b>"
+  },
+  {
+   "id": "s36vrnckc3",
+   "type": "cloze",
+   "k": 3,
+   "front": "Stable angina: atherosclerotic stenosis {{c1::> 70%}}; pain on {{c2::exertion/stress}}, relieved by {{c3::rest}}",
+   "extra": "• > 70% stenosis : because flow is <b>enough at rest but not on exertion</b> <br>• Relieved by rest : because stopping effort <b>restores supply/demand balance</b>"
+  },
+  {
+   "id": "s36vrnco",
+   "type": "text",
+   "front": "Which layer becomes ischaemic first in stable angina?",
+   "back": "Subendocardium",
+   "extra": "The subendocardium is <b>farthest from the epicardial coronaries</b> and <b>most compressed in systole</b>",
+   "img": "files/cards/semio-cv-angina/sina_semio_c4_10.jpg"
+  },
+  {
+   "id": "s36vrncq",
+   "type": "text",
+   "front": "Mediators of anginal pain?",
+   "back": "Adenosine and bradykinin (released by ischaemic myocardium)",
+   "extra": "Ischaemic cells release <b>adenosine (ATP breakdown) and bradykinin</b>, which stimulate cardiac afferents"
+  },
+  {
+   "id": "s36vrncs",
+   "type": "text",
+   "front": "Why does hypoxia produce adenosine?",
+   "back": "↓ oxidative phosphorylation → ATP use &gt; production → ADP/AMP accumulate (2 ADP ⇌ ATP + AMP) → AMP degraded to adenosine",
+   "extra": "ATP use continues but <b>resynthesis stops</b> → AMP accumulates → <b>degraded to adenosine</b> (a vasodilating distress signal)"
+  },
+  {
+   "id": "s36vrncu",
+   "type": "text",
+   "front": "Unstable angina — mechanism and features?",
+   "back": "Thrombus on plaque; pain at rest or minimal effort, not relieved; EMERGENCY — high risk of MI",
+   "extra": "• Thrombus on plaque : because the <b>plaque ruptures</b> <br>• Pain at rest : because <b>flow can drop even without effort</b> <br>• Emergency : because the clot can <b>progress to occlusion (MI)</b>",
+   "img": "files/cards/semio-cv-angina/sina_semio_c4_14.jpg"
+  },
+  {
+   "id": "s36vrncw",
+   "type": "text",
+   "front": "Prinzmetal (vasospastic) angina — mechanism?",
+   "back": "Coronary artery vasospasm (± no atherosclerosis); likely vasoconstrictors e.g. thromboxane A2",
+   "extra": "<b>Smooth-muscle spasm</b> closes the artery transiently, even in normal coronaries; <b>thromboxane A2</b> is a likely trigger",
+   "img": "files/cards/semio-cv-angina/sina_semio_c4_20.jpg"
+  },
+  {
+   "id": "s36vrncy",
+   "type": "text",
+   "front": "Prinzmetal angina — timing and triggers?",
+   "back": "At rest, often at night; triggers: emotional stress, smoking, cocaine",
+   "extra": "• At night/rest : because of <b>high vagal tone</b> <br>• Smoking, cocaine : because they are <b>sympathomimetic vasoconstrictors</b> <br>• Emotional stress : because of <b>catecholamine surge</b>"
+  },
+  {
+   "id": "s36vrnd0",
+   "type": "text",
+   "front": "ECG: stable/unstable angina vs Prinzmetal?",
+   "back": "Stable/unstable: ST <b>depression</b> (subendocardial ischaemia)<br>Prinzmetal: ST <b>elevation</b> (transmural ischaemia)",
+   "extra": "• Stable/unstable → ST depression : because a partial narrowing makes only the <b>subendocardium</b> ischaemic <br>• Prinzmetal → ST elevation : because spasm closes the lumen → <b>transmural</b> ischaemia",
+   "img": "files/cards/semio-cv-angina/sina_semio_c4_25.jpg"
+  },
+  {
+   "id": "s36vrnd2",
+   "type": "text",
+   "front": "Provocative test for vasospastic angina?",
+   "back": "Ergonovine or acetylcholine",
+   "extra": "They <b>induce spasm</b> in susceptible arteries to reproduce the attack under monitoring"
+  },
+  {
+   "id": "s36vrnd4",
+   "type": "text",
+   "front": "Treatment of Prinzmetal angina?",
+   "back": "Nitroglycerin + calcium channel blockers",
+   "extra": "• Nitroglycerin : because it is a <b>NO donor</b> → relaxes spasm <br>• Ca²⁺ channel blockers : because they <b>block smooth-muscle contraction</b>"
+  },
+  {
+   "id": "s36vrnd6",
+   "type": "text",
+   "front": "Microvascular angina is also called?",
+   "back": "Cardiac syndrome X",
+   "extra": "Angina with <b>normal epicardial coronaries</b> — the <b>small vessels</b> are dysfunctional",
+   "img": "files/cards/semio-cv-angina/sina_semio_c4_17.jpg"
+  },
+  {
+   "id": "s36vrnd8",
+   "type": "text",
+   "front": "Investigations in angina?",
+   "back": "ECG during attack, stress test, imaging (coronary angiography)",
+   "extra": "• ECG : because it shows <b>ischaemic ST changes</b> during attacks <br>• Stress test : because it <b>provokes ischaemia</b> under monitoring <br>• Angiography : because it <b>shows the stenosis</b>",
+   "img": "files/cards/semio-cv-angina/sina_semio_c4_16.jpg"
+  },
+  {
+   "id": "s36vrnda",
+   "type": "text",
+   "front": "Drug treatment of angina?",
+   "back": "Sublingual nitroglycerin, long-acting nitrates, aspirin, beta-blockers, calcium channel blockers",
+   "extra": "• Nitrates : because they <b>dilate veins (↓ preload) and coronaries</b> <br>• Aspirin : because it <b>prevents thrombosis</b> <br>• Beta-blockers : because they <b>↓ HR and contractility</b> (↓ O₂ demand) <br>• Ca²⁺ blockers : because they <b>vasodilate</b> (some ↓ HR)",
+   "img": "files/cards/semio-cv-angina/sina_semio_c4_28.jpg"
+  },
+  {
+   "id": "s36vrndc",
+   "type": "text",
+   "front": "Revascularisation options?",
+   "back": "Coronary angioplasty, coronary artery bypass",
+   "extra": "• Angioplasty : because it <b>reopens</b> the narrowed artery (stent) <br>• Bypass : because grafts <b>route blood around</b> the blockage"
+  },
+  {
+   "id": "s36vrnde",
+   "type": "text",
+   "front": "How do nitrates work?",
+   "back": "Exogenous NO donors → vascular smooth muscle relaxation (vasodilation)",
+   "extra": "They release <b>NO → guanylate cyclase → cGMP</b> → smooth muscle relaxation, mimicking endothelial NO",
+   "img": "files/cards/semio-cv-angina/sina_semio_c6_28.jpg"
   }
  ],
  "deeper": [
@@ -26842,6 +28337,131 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "type": "text",
    "front": "How is AFib managed?",
    "back": "The ABC pathway: stroke prevention (anticoagulation), rhythm control, cardiac ablation, and left atrial appendage occlusion when treatment fails."
+  },
+  {
+   "id": "s36vrndg",
+   "type": "text",
+   "front": "Most common clinically significant arrhythmia worldwide?",
+   "back": "Atrial fibrillation",
+   "extra": "AF is <b>age-related</b> and linked to common diseases (HTN, HF, valves) → rising with population ageing"
+  },
+  {
+   "id": "s36vrndi",
+   "type": "text",
+   "front": "Normal conduction sequence?",
+   "back": "SA node → atria → AV node → bundle of His → Purkinje fibres → ventricles",
+   "extra": "• SA node leads : because it <b>fires fastest</b> <br>• AV node delays : so the <b>atria empty first</b> <br>• His–Purkinje : spreads the impulse <b>fast</b> through the ventricles",
+   "img": "files/cards/semio-cv-arrhythmia/sina_semio_c5_09.jpg"
+  },
+  {
+   "id": "s36vrndk",
+   "type": "text",
+   "front": "P wave represents?",
+   "back": "Atrial depolarization (right atrium slightly before left)",
+   "extra": "The SA node is in the <b>right atrium</b> → RA depolarises first, then LA; the P wave is their <b>sum</b>",
+   "img": "files/cards/semio-cv-arrhythmia/sina_semio_c5_11.jpg"
+  },
+  {
+   "id": "s36vrndmc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "QRS = {{c1::ventricular depolarization}}; normal adult duration {{c2::0.08–0.12 s}}",
+   "extra": "His–Purkinje conducts fast → narrow QRS; a <b>wide QRS = slow muscle-to-muscle conduction</b> (BBB, ventricular origin)"
+  },
+  {
+   "id": "s36vrndmc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "QRS = {{c1::ventricular depolarization}}; normal adult duration {{c2::0.08–0.12 s}}",
+   "extra": "His–Purkinje conducts fast → narrow QRS; a <b>wide QRS = slow muscle-to-muscle conduction</b> (BBB, ventricular origin)"
+  },
+  {
+   "id": "s36vrndp",
+   "type": "text",
+   "front": "AF — ECG hallmark?",
+   "back": "No distinct P waves; irregularly irregular QRS",
+   "extra": "• No P waves : because atrial activity is <b>chaotic</b> <br>• Irregularly irregular QRS : because the <b>AV node conducts impulses randomly</b>",
+   "img": "files/cards/semio-cv-arrhythmia/sina_semio_c5_16.jpg"
+  },
+  {
+   "id": "s36vrndr",
+   "type": "text",
+   "front": "Atrial flutter — ECG hallmark?",
+   "back": "\"Sawtooth\" F (flutter) waves; often regular ventricular response",
+   "extra": "• Sawtooth F waves : because <b>one regular re-entry loop</b> runs in the RA <br>• Regular pulse : because the <b>AV node conducts in a fixed ratio</b> (e.g. 2:1)",
+   "img": "files/cards/semio-cv-arrhythmia/sina_semio_c5_26.jpg"
+  },
+  {
+   "id": "s36vrndtc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Atrial rate: flutter {{c1::250–350}} bpm; AF {{c2::350–600}} bpm",
+   "extra": "• Flutter slower (250–350) : because it is <b>one organised loop</b> <br>• AF faster (350–600) : because of <b>many chaotic wavelets</b>"
+  },
+  {
+   "id": "s36vrndtc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Atrial rate: flutter {{c1::250–350}} bpm; AF {{c2::350–600}} bpm",
+   "extra": "• Flutter slower (250–350) : because it is <b>one organised loop</b> <br>• AF faster (350–600) : because of <b>many chaotic wavelets</b>"
+  },
+  {
+   "id": "s36vrndw",
+   "type": "text",
+   "front": "Electrical mechanism: flutter vs AF?",
+   "back": "Flutter: organized rapid re-entrant circuit<br>AF: chaotic migrating wavelets of re-entry",
+   "extra": "• Flutter = <b>one large organised re-entrant circuit</b> <br>• AF = <b>many small random re-entrant wavelets</b>"
+  },
+  {
+   "id": "s36vrndy",
+   "type": "text",
+   "front": "Underlying structural causes of AF?",
+   "back": "Hypertension (atrial enlargement/fibrosis), coronary artery disease, valvular disease (esp. mitral), heart failure/cardiomyopathy",
+   "extra": "• Hypertension : because of <b>atrial enlargement and fibrosis</b> <br>• CAD : because of <b>ischaemic scarring</b> <br>• Mitral valve disease : because of <b>LA dilation</b> <br>• HF/cardiomyopathy : because of <b>high filling pressures stretching the atria</b>",
+   "img": "files/cards/semio-cv-arrhythmia/sina_semio_c5_18.jpg"
+  },
+  {
+   "id": "s36vrne0c1",
+   "type": "cloze",
+   "k": 1,
+   "front": "AF increases stroke risk about {{c1::5}}-fold; clots form in the {{c2::left atrial appendage}}",
+   "extra": "Atria don't contract → <b>blood stagnates in the blind-ended left atrial appendage</b> → clots → brain emboli"
+  },
+  {
+   "id": "s36vrne0c2",
+   "type": "cloze",
+   "k": 2,
+   "front": "AF increases stroke risk about {{c1::5}}-fold; clots form in the {{c2::left atrial appendage}}",
+   "extra": "Atria don't contract → <b>blood stagnates in the blind-ended left atrial appendage</b> → clots → brain emboli"
+  },
+  {
+   "id": "s36vrne3",
+   "type": "text",
+   "front": "Virchow's triad?",
+   "back": "Endothelial injury, abnormal blood flow (stasis/turbulence), hypercoagulability",
+   "extra": "• Endothelial injury : because a <b>damaged wall</b> exposes pro-coagulant surfaces <br>• Abnormal flow : because <b>stasis/turbulence</b> lets clotting factors accumulate (AF) <br>• Hypercoagulability : because <b>blood itself clots more easily</b>",
+   "img": "files/cards/semio-cv-arrhythmia/sina_semio_c5_23.jpg"
+  },
+  {
+   "id": "s36vrne5",
+   "type": "text",
+   "front": "Is atrial flutter benign compared with AF?",
+   "back": "No — AF has higher thromboembolic risk, but flutter still raises stroke risk and must not be considered benign",
+   "extra": "AF carries more embolic risk, but flutter <b>also has poor atrial contraction</b> and often <b>converts to AF</b> → anticoagulate both"
+  },
+  {
+   "id": "s36vrne7c1",
+   "type": "cloze",
+   "k": 1,
+   "front": "AF : flutter prevalence ≈ {{c1::9 : 1}}",
+   "extra": "AF is about <b>nine times more common</b> than flutter"
+  },
+  {
+   "id": "s36vrne9",
+   "type": "text",
+   "front": "Symptoms of arrhythmia?",
+   "back": "Palpitations/flutter, tachycardia, chest pain, dyspnoea, fatigue, dizziness/syncope, confusion — or none",
+   "extra": "• Palpitations, tachycardia : because of <b>irregular/fast beats</b> <br>• Fatigue, dizziness, confusion, chest pain : because of <b>low cardiac output</b> <br>• Leg swelling : because of <b>right-sided congestion</b> <br>• No symptoms : especially in the <b>elderly</b>"
   }
  ],
  "deeper": [
@@ -28128,6 +29748,341 @@ SINA.lectures["semio-cv-revision"] = {
    "type": "text",
    "front": "Revise angina in one card.",
    "back": "Stable: plaque, exertion, relieved by rest, ST depression. Unstable: clot on plaque, rest pain, emergency, ST depression. Prinzmetal: spasm, any time, ST elevation; nitroglycerin and calcium channel blockers."
+  },
+  {
+   "id": "s36vrnebc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Flow equation: {{c1::Q = ΔP / R}} — ↑ resistance → {{c2::↓ flow}} at constant pressure",
+   "extra": "Like <b>Ohm's law</b>: flow is driven by the pressure difference and opposed by resistance"
+  },
+  {
+   "id": "s36vrnebc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Flow equation: {{c1::Q = ΔP / R}} — ↑ resistance → {{c2::↓ flow}} at constant pressure",
+   "extra": "Like <b>Ohm's law</b>: flow is driven by the pressure difference and opposed by resistance"
+  },
+  {
+   "id": "s36vrneec1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Poiseuille: R = {{c1::8ηL / πr⁴}}",
+   "extra": "Resistance rises with <b>viscosity and length</b>, falls with <b>radius⁴</b> → halving the radius ↑ R × 16"
+  },
+  {
+   "id": "s36vrneg",
+   "type": "text",
+   "front": "3 determinants of vascular resistance?",
+   "back": "Blood viscosity, vessel length, vessel radius",
+   "extra": "• Viscosity : because <b>more cells = thicker blood</b> <br>• Length : because <b>longer tubing = more friction</b> <br>• Radius : because R ∝ <b>1/r⁴</b>"
+  },
+  {
+   "id": "s36vrnei",
+   "type": "text",
+   "front": "Main minute-to-minute regulator of resistance?",
+   "back": "Vessel diameter (vasoconstriction/vasodilation)",
+   "extra": "Because R ∝ <b>1/r⁴</b>, tiny diameter changes from vasomotor tone produce <b>large resistance changes</b>",
+   "img": "files/cards/semio-cv-revision/sina_semio_c7_08.jpg"
+  },
+  {
+   "id": "s36vrnek",
+   "type": "text",
+   "front": "Which vessels have the highest resistance?",
+   "back": "Arterioles (small diameter)",
+   "extra": "Arterioles are <b>small and muscular</b> → they control resistance and <b>most of the pressure drop</b> occurs there"
+  },
+  {
+   "id": "s36vrnem",
+   "type": "text",
+   "front": "Endothelium-dependent vasodilation pathway?",
+   "back": "ACh → endothelial Ca²⁺ → NO synthase → NO (EDRF) → smooth muscle relaxation",
+   "extra": "ACh → <b>endothelial Ca²⁺ ↑ → eNOS → NO</b> → diffuses to smooth muscle → cGMP → relaxation",
+   "img": "files/cards/semio-cv-revision/sina_semio_c7_09.jpg"
+  },
+  {
+   "id": "s36vrneo",
+   "type": "text",
+   "front": "When is coronary (left) flow maximal?",
+   "back": "Diastole",
+   "extra": "In systole the contracting LV <b>squeezes intramural coronaries shut</b> → LV perfusion mainly in diastole (tachycardia ↓ coronary flow)",
+   "img": "files/cards/semio-cv-revision/sina_semio_c6_15.jpg"
+  },
+  {
+   "id": "s36vrneq",
+   "type": "text",
+   "front": "Leaky (regurgitant) valve murmurs: mitral and aortic — systolic or diastolic?",
+   "back": "Mitral regurgitation: systolic<br>Aortic regurgitation: diastolic",
+   "extra": "• Mitral regurgitation — systolic : because in systole the <b>LV pushes blood back into the LA</b> <br>• Aortic regurgitation — diastolic : because in diastole <b>blood leaks back from the aorta</b>",
+   "img": "files/cards/semio-cv-revision/sina_semio_c7_25.jpg"
+  },
+  {
+   "id": "s36vrnes",
+   "type": "text",
+   "front": "Stenotic valve murmurs: aortic and mitral — systolic or diastolic?",
+   "back": "Aortic stenosis: systolic<br>Mitral stenosis: diastolic",
+   "extra": "• Aortic stenosis — systolic : because blood is <b>ejected through the narrow valve</b> in systole <br>• Mitral stenosis — diastolic : because the LV <b>fills through the narrow valve</b> in diastole",
+   "img": "files/cards/semio-cv-revision/sina_semio_c7_25.jpg"
+  },
+  {
+   "id": "s36vrneu",
+   "type": "text",
+   "front": "S1 and S2 correspond to?",
+   "back": "S1: closure of mitral & tricuspid (start of systole)<br>S2: closure of aortic & pulmonary (start of diastole)",
+   "extra": "• S1 'lub' : because the <b>AV valves close</b> as ventricles contract <br>• S2 'dub' : because the <b>semilunar valves close</b> as ventricles relax",
+   "img": "files/cards/semio-cv-revision/sina_semio_c7_13.jpg"
+  },
+  {
+   "id": "s36vrnew",
+   "type": "text",
+   "front": "4 auscultation foci?",
+   "back": "Aortic, pulmonary, tricuspid, mitral",
+   "extra": "Each valve is heard best <b>where its blood flow projects</b> on the chest wall, not over the valve itself",
+   "img": "files/cards/semio-cv-revision/sina_semio_c7_19.jpg"
+  },
+  {
+   "id": "s36vrney",
+   "type": "text",
+   "front": "Leading cause of death worldwide — and exception?",
+   "back": "Cardiovascular disease (≈17.7 million deaths); in high-income countries cancer causes twice as many deaths",
+   "extra": "CVD kills most worldwide, but as <b>CV care improves in rich countries</b>, cancer has overtaken it there",
+   "img": "files/cards/semio-cv-revision/sina_semio_c6_29.jpg"
+  },
+  {
+   "id": "s36vrnf0c1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Over {{c1::70%}} of CVD worldwide is attributable to {{c2::modifiable}} risk factors",
+   "extra": "Most CVD comes from risks we <b>can change</b> (BP, glucose, lipids, obesity, smoking) → <b>prevention works</b>"
+  },
+  {
+   "id": "s36vrnf0c2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Over {{c1::70%}} of CVD worldwide is attributable to {{c2::modifiable}} risk factors",
+   "extra": "Most CVD comes from risks we <b>can change</b> (BP, glucose, lipids, obesity, smoking) → <b>prevention works</b>"
+  },
+  {
+   "id": "s36vrnf3",
+   "type": "text",
+   "front": "Main modifiable CV risk factors?",
+   "back": "Hypertension, diabetes, cholesterol, waist-to-hip ratio, tobacco, alcohol, poor diet, low physical activity, air pollution, depression",
+   "extra": "• Hypertension : because of <b>pressure injury</b> to vessels and heart <br>• Diabetes : because of <b>glycation/endothelial damage</b> <br>• Cholesterol : because it <b>builds plaque</b> <br>• Central obesity : because of <b>metabolic syndrome</b> <br>• Smoking : because of <b>oxidative endothelial damage</b> <br>• Diet, inactivity, alcohol, pollution, depression : <b>behavioural/environmental</b> drivers"
+  },
+  {
+   "id": "s36vrnf5",
+   "type": "text",
+   "front": "Signs to look for in a patient <b>at risk for cardiovascular disease</b> (recurring MCQ)?",
+   "back": "Xanthelasma, Roth spots, Osler nodes, jugular venous distension",
+   "extra": "• Xanthelasma : because it reflects <b>dyslipidaemia</b> <br>• Roth spots, Osler nodes : because they are <b>endocarditis</b> signs <br>• JVD : because it shows <b>right-heart pressure</b>"
+  },
+  {
+   "id": "s36vrnf7",
+   "type": "text",
+   "front": "Which of these is <b>painful</b>: xanthelasma, Roth spots, Janeway lesions, Osler nodes?",
+   "back": "Only <b>Osler nodes</b> (Janeway = painless; Roth spots are retinal, not a skin sign)",
+   "extra": "• Osler — painful : because of <b>immune-complex inflammation</b> <br>• Janeway — painless : because they are <b>septic emboli</b> <br>• Xanthelasma — painless : because it is <b>lipid</b> <br>• Roth spots — painless : because they are <b>retinal</b>, not skin",
+   "img": [
+    "files/cards/semio-cv-revision/sina_semio_c1_14.jpg",
+    "files/cards/semio-cv-revision/sina_semio_c1_15.jpg"
+   ]
+  },
+  {
+   "id": "s36vrnf9",
+   "type": "text",
+   "front": "<b>Isolated right</b> HF — which of: ascites, hepatosplenomegaly, dependent oedema, pulmonary oedema?",
+   "back": "Ascites, enlarged liver & spleen, dependent oedema — <b>NOT</b> pulmonary oedema",
+   "extra": "• Ascites, hepatosplenomegaly, oedema : because the RV <b>backs blood into systemic veins</b> <br>• NOT pulmonary oedema : because that needs the <b>left side to fail</b>",
+   "img": "files/cards/semio-cv-revision/sina_semio_c3_20.jpg"
+  },
+  {
+   "id": "s36vrnfb",
+   "type": "text",
+   "front": "<b>Isolated left</b> HF — which of: ascites, hepatosplenomegaly, crackles, pulmonary oedema?",
+   "back": "Crackles and pulmonary oedema only — <b>NOT</b> ascites or hepatosplenomegaly",
+   "extra": "• Crackles, pulmonary oedema : because the LV <b>backs blood into pulmonary veins</b> <br>• NOT ascites/hepatosplenomegaly : because those need the <b>right side to fail</b>",
+   "img": "files/cards/semio-cv-revision/sina_semio_c3_20.jpg"
+  },
+  {
+   "id": "s36vrnfd",
+   "type": "text",
+   "front": "<b>Biventricular</b> HF — which signs can be present?",
+   "back": "All of them: dependent oedema, hepatosplenomegaly, JVD and crackles",
+   "extra": "<b>Both ventricles fail</b> → pulmonary (crackles) AND systemic (oedema, hepatosplenomegaly, JVD) signs",
+   "img": "files/cards/semio-cv-revision/sina_semio_c3_20.jpg"
+  },
+  {
+   "id": "s36vrnff",
+   "type": "text",
+   "front": "Acute pulmonary oedema from severe left HF — signs?",
+   "back": "Orthopnoea, PND, cough with frothy sputum, anxiety/restlessness (dependent oedema is a right-sided sign)",
+   "extra": "• Orthopnoea, PND : because <b>lying ↑ venous return</b> to the failing LV <br>• Frothy sputum : because <b>oedema fluid mixes with air</b> <br>• Anxiety : because of <b>hypoxia + sympathetic drive</b> <br>• NOT dependent oedema : because that is a <b>right-sided</b> sign"
+  },
+  {
+   "id": "s36vrnfh",
+   "type": "text",
+   "front": "Causes of <b>right</b> HF (recurring MCQ)?",
+   "back": "Chronic hypoxic lung disease, left-to-right shunt, severe left HF, severe pulmonary hypertension — <b>NOT</b> mild systemic hypertension",
+   "extra": "• Chronic hypoxic lung disease : because of <b>hypoxic pulmonary vasoconstriction</b> <br>• L→R shunt : because of <b>extra right-sided volume</b> <br>• Severe left HF : because of <b>back-pressure</b> into the pulmonary circulation <br>• Severe pulmonary HTN : because of <b>RV pressure load</b> <br>• NOT mild systemic HTN : because it loads the <b>left</b> ventricle"
+  },
+  {
+   "id": "s36vrnfj",
+   "type": "text",
+   "front": "Causes of <b>left</b> HF (recurring MCQ)?",
+   "back": "Long-standing systemic hypertension, aortic stenosis, mitral insufficiency — <b>NOT</b> chronic hypoxic lung disease or pulmonary hypertension (those → right HF)",
+   "extra": "• Long-standing HTN, aortic stenosis : because of <b>LV pressure overload</b> <br>• Mitral insufficiency : because of <b>LV volume overload</b> <br>• NOT chronic lung disease / pulmonary HTN : because they load the <b>right</b> ventricle"
+  },
+  {
+   "id": "s36vrnfl",
+   "type": "text",
+   "front": "Cardiovascular causes of pulmonary oedema?",
+   "back": "Left HF, severe aortic stenosis, mitral insufficiency, long-standing systemic hypertension (drug toxicity = non-cardiogenic)",
+   "extra": "• Left HF : because the <b>failing LV backs up</b> into the lungs <br>• Severe aortic stenosis : because of <b>outflow obstruction</b> <br>• Mitral insufficiency : because <b>regurgitant volume ↑ LA pressure</b> <br>• Long-standing HTN : because of a <b>stiff hypertrophied LV</b> <br>• NOT drug toxicity : because it damages the <b>capillary membrane</b> (non-cardiogenic)"
+  },
+  {
+   "id": "s36vrnfn",
+   "type": "text",
+   "front": "Arrhythmia vs fibrillation — definitions?",
+   "back": "Arrhythmia: uncoordinated atrial/ventricular contractions from a conduction-system defect<br>Fibrillation: rapid, irregular, out-of-phase contraction where the SA node no longer controls rate",
+   "extra": "• Arrhythmia = any rhythm disorder from a <b>conduction-system defect</b> <br>• Fibrillation = the extreme form where <b>chaos replaces the SA node</b>"
+  },
+  {
+   "id": "s36vrnfp",
+   "type": "text",
+   "front": "True/false: AF never causes clotting in the atrium; VF is life-threatening; AV-node damage → heart block?",
+   "back": "False (AF causes atrial clots → stroke); True; True",
+   "extra": "• AF never clots — FALSE : because <b>atrial stasis forms clots</b> <br>• VF life-threatening — TRUE : because there is <b>no cardiac output</b> <br>• AV-node damage → block — TRUE : because it is the <b>only atria→ventricle path</b>"
+  },
+  {
+   "id": "s36vrnfr",
+   "type": "text",
+   "front": "Why are heart murmurs heard?",
+   "back": "Smooth (laminar) flow is silent; flow hitting an obstruction becomes turbulent and makes sound. Most murmurs are from valve problems (adults and children)",
+   "extra": "<b>Laminar flow is silent</b>; obstruction or backflow creates <b>turbulence</b>, heard as a murmur"
+  },
+  {
+   "id": "s36vrnft",
+   "type": "text",
+   "front": "<b>Incompetent</b> (leaky) vs <b>stenotic</b> valve — definitions? (exam swaps them as a trap)",
+   "back": "Incompetent: doesn't close fully → blood flows backward<br>Stenotic: narrowed, doesn't open fully → impedes forward flow",
+   "extra": "• Stenotic = <b>narrow, opens poorly</b> → forward flow blocked <br>• Incompetent = <b>leaks, closes poorly</b> → backward flow <br>• Trap : the exam <b>swaps the two definitions</b>",
+   "img": [
+    "files/cards/semio-cv-revision/sina_semio_c7_15.jpg",
+    "files/cards/semio-cv-revision/sina_semio_c7_17.jpg"
+   ]
+  },
+  {
+   "id": "s36vrnfv",
+   "type": "text",
+   "front": "Mitral insufficiency — direction of flow and murmur timing?",
+   "back": "LV → LA regurgitation; systolic murmur",
+   "extra": "In systole <b>LV pressure peaks</b> and the leaky mitral valve lets blood flow <b>back into the LA</b>",
+   "img": "files/cards/semio-cv-revision/sina_semio_c7_20.jpg"
+  },
+  {
+   "id": "s36vrnfx",
+   "type": "text",
+   "front": "Risk factors for essential (primary) hypertension?",
+   "back": "Old age, obesity, salt-heavy diet, sedentary lifestyle",
+   "extra": "• Old age : because <b>arteries stiffen</b> <br>• Obesity : because of <b>↑ volume and sympathetic tone</b> <br>• Salt : because it <b>expands blood volume</b> <br>• Sedentary lifestyle : because it worsens <b>weight and vascular function</b>"
+  },
+  {
+   "id": "s36vrnfz",
+   "type": "text",
+   "front": "Exam trap: acute cough = less than __ ; chronic cough = more than __?",
+   "back": "Acute &lt; 3 weeks; chronic &gt; 8 weeks (= 2 months)",
+   "extra": "Matches the lecture cut-offs; the 2023 retake phrased it as '2 months' — <b>2 months = 8 weeks</b>"
+  },
+  {
+   "id": "s36vrng1",
+   "type": "text",
+   "front": "Lung diseases causing chronic cough in the <b>elderly (&gt; 60 y)</b>?",
+   "back": "COPD, idiopathic pulmonary fibrosis, tobacco-related lung cancer",
+   "extra": "• COPD : because of <b>cumulative smoking</b> <br>• Idiopathic pulmonary fibrosis : because it is a <b>disease of older adults</b> <br>• Lung cancer : because of <b>age + tobacco exposure</b>"
+  },
+  {
+   "id": "s36vrng3",
+   "type": "text",
+   "front": "Lung diseases causing chronic cough in <b>children (&lt; 12 y)</b>?",
+   "back": "Asthma, cystic fibrosis",
+   "extra": "• Asthma : because it is the <b>commonest chronic airway disease of children</b> <br>• Cystic fibrosis : because it is <b>genetic and presents in childhood</b> <br>• NOT COPD / smoking cancer : because children <b>don't have smoking-related disease</b>"
+  },
+  {
+   "id": "s36vrng5",
+   "type": "text",
+   "front": "Causes of <b>acute</b> cough in children (&lt; 12 y)?",
+   "back": "Asthma, acute bronchitis, post-viral cough",
+   "extra": "• Asthma flare : because of <b>viral/allergen-triggered bronchospasm</b> <br>• Acute bronchitis, post-viral : because <b>viral infections are frequent</b> in children <br>• NOT IPF/COPD : because they are <b>adult diseases</b>"
+  },
+  {
+   "id": "s36vrng7",
+   "type": "text",
+   "front": "Most common causes of <b>acute</b> cough?",
+   "back": "Upper respiratory infection, acute bronchitis, post-viral cough",
+   "extra": "• URTI, acute bronchitis : because <b>infection is the commonest</b> acute cause <br>• Post-viral cough : because of <b>airway hyperreactivity after a cold</b>"
+  },
+  {
+   "id": "s36vrng9",
+   "type": "text",
+   "front": "Most common causes of <b>chronic</b> cough?",
+   "back": "Chronic sinusitis / allergic rhinitis, COPD, cough-variant asthma, GERD, ACE inhibitors",
+   "extra": "• Sinusitis/rhinitis : because of <b>post-nasal drip</b> <br>• Cough-variant asthma : because of <b>hyperreactive airways</b> <br>• COPD : because of <b>smoking-related mucus</b> <br>• GERD : because of <b>acid reaching the larynx</b> <br>• ACE inhibitors : because of <b>bradykinin accumulation</b>"
+  },
+  {
+   "id": "s36vrngb",
+   "type": "text",
+   "front": "<b>Extra-pulmonary</b> conditions causing chronic cough in adults?",
+   "back": "ACE inhibitors, GERD, heart failure, allergic rhinitis",
+   "extra": "• ACE inhibitors : because of <b>bradykinin</b> <br>• GERD : because of <b>acid reflux</b> <br>• Heart failure : because of <b>pulmonary congestion</b> <br>• Allergic rhinitis : because of <b>post-nasal drip</b>"
+  },
+  {
+   "id": "s36vrngd",
+   "type": "text",
+   "front": "Acute dyspnoea — signs that must prompt <b>hospitalization</b>?",
+   "back": "Cyanosis, impaired consciousness, intercostal retractions (accessory muscles), tripod position",
+   "extra": "• Cyanosis : because it means <b>desaturation</b> <br>• Impaired consciousness : because <b>hypoxia/hypercapnia affect the brain</b> <br>• Intercostal retractions, tripod : because they mean <b>maximal respiratory effort</b>"
+  },
+  {
+   "id": "s36vrngf",
+   "type": "text",
+   "front": "Dyspnoea is a common feature of which lung/heart diseases?",
+   "back": "Asthma, COPD, pulmonary fibrosis, pulmonary oedema",
+   "extra": "• Asthma : because of <b>bronchospasm</b> <br>• COPD : because of <b>airflow obstruction</b> <br>• Pulmonary fibrosis : because of <b>stiff lungs</b> <br>• Pulmonary oedema : because of <b>fluid-filled alveoli</b>"
+  },
+  {
+   "id": "s36vrngh",
+   "type": "text",
+   "front": "Non-cardiopulmonary conditions that can cause dyspnoea?",
+   "back": "Fever, pain, panic attack, hypoxia, hypercapnia",
+   "extra": "• Fever : because of <b>↑ metabolism</b> <br>• Pain, panic attack : because they <b>drive ventilation</b> <br>• Hypoxia, hypercapnia : because they <b>stimulate chemoreceptors</b>"
+  },
+  {
+   "id": "s36vrngj",
+   "type": "text",
+   "front": "Normal frontal chest X-ray of acceptable quality — criteria?",
+   "back": "No excess rotation, fine vascular markings to the periphery, right hemidiaphragm higher than left, no pneumothorax, cardiothoracic ratio &lt; 50%",
+   "extra": "• No rotation : because rotation <b>distorts the mediastinum</b> <br>• Vessels to periphery : because <b>normal lung is perfused</b> to the edge <br>• Right dome higher : because the <b>liver pushes it up</b> <br>• CTR &lt; 50% : because that is the <b>normal heart size</b>"
+  },
+  {
+   "id": "s36vrngl",
+   "type": "text",
+   "front": "Abnormal chest X-ray findings in the MCQs?",
+   "back": "Pneumothorax, pneumomediastinum, pleural effusion, CTR &gt; 50% (e.g. 65%), left hemidiaphragm higher than right",
+   "extra": "• Pneumothorax, pneumomediastinum, effusion : because of <b>air/fluid where it shouldn't be</b> <br>• CTR &gt; 50% : because the <b>heart is enlarged</b> <br>• Left dome higher : because the <b>normal level is inverted</b>"
+  },
+  {
+   "id": "s36vrngn",
+   "type": "text",
+   "front": "Features of COPD (symptoms + X-ray)?",
+   "back": "Dyspnoea, chronic cough, wheezing, sputum, hyperinflation on X-ray",
+   "extra": "• Dyspnoea, wheeze : because of <b>airflow obstruction</b> <br>• Hyperinflation : because of <b>air trapping</b> <br>• Cough, sputum : because of <b>mucus hypersecretion</b>"
+  },
+  {
+   "id": "s36vrngp",
+   "type": "text",
+   "front": "Features of asthma or COPD that are <b>NOT</b> found in pulmonary fibrosis?",
+   "back": "Wheezing, sputum production, hyperinflation (fibrosis shares only dyspnoea and chronic cough)",
+   "extra": "• Wheezing : because fibrosis has <b>no bronchospasm</b> <br>• Sputum : because fibrosis has <b>no mucus hypersecretion</b> <br>• Hyperinflation : because fibrosis is <b>restrictive (small stiff lungs)</b>"
   }
  ],
  "deeper": [
@@ -33967,6 +35922,87 @@ SINA.lectures["semio-gi-exam"] = {
    "type": "text",
    "front": "How is the proctological exam done?",
    "back": "Explain and obtain consent in a private room; knee-chest or lateral (Sims) position; gloves and lubricant; inspect the anal skin, then digital exam of the anal canal, distal rectum and prostate."
+  },
+  {
+   "id": "s36vrnid",
+   "type": "text",
+   "front": "Set-up before examining the abdomen?",
+   "back": "Check identity, explain and get consent, calm private room, warm room, patient flat on the bed, doctor on the patient's right",
+   "extra": "A relaxed, warm patient <b>doesn't tense the abdominal wall</b>, so palpation is reliable"
+  },
+  {
+   "id": "s36vrnif",
+   "type": "text",
+   "front": "Oral cavity clues to digestive disease?",
+   "back": "Aphthous ulcers: IBD<br>Atrophic glossitis: vitamin B12 deficiency<br>Oral candidiasis: white plaques (fungus)<br>Angular cheilitis: iron deficiency anaemia",
+   "extra": "• Aphthae : because <b>Crohn's</b> can affect the whole GI tract, mouth included <br>• Glossitis, cheilitis : because B12/iron are needed for <b>fast-renewing mucosa</b>"
+  },
+  {
+   "id": "s36vrnih",
+   "type": "text",
+   "front": "Which neck lymph node matters most in digestive cancer?",
+   "back": "Left supraclavicular node (Troisier/Virchow)",
+   "extra": "The <b>thoracic duct</b> drains abdominal lymph into the left subclavian region, so GI cancers metastasise there"
+  },
+  {
+   "id": "s36vrnij",
+   "type": "text",
+   "front": "4 steps of abdominal examination and patient position?",
+   "back": "Inspection, palpation, percussion, auscultation; supine with knees bent",
+   "extra": "Bent knees <b>relax the abdominal muscles</b>"
+  },
+  {
+   "id": "s36vrnil",
+   "type": "text",
+   "front": "What to look for on abdominal inspection?",
+   "back": "Surgical scars, hernias/eventration, collateral veins (portal hypertension), bulging/asymmetry, skin lesions",
+   "extra": "• Eventration = a hernia <b>through a surgical scar</b> (incisional) <br>• Collateral veins : because portal hypertension <b>diverts blood</b> through the abdominal wall",
+   "img": "files/cards/semio-gi-exam/sina_g01_12.jpg"
+  },
+  {
+   "id": "s36vrnin",
+   "type": "text",
+   "front": "How to palpate the liver and spleen?",
+   "back": "Liver: flat hand or hooked fingers under the right ribs during deep inspiration<br>Spleen: deep under the left ribs; normal spleen not palpable, splenomegaly moves with breathing",
+   "extra": "Deep breath <b>flattens the diaphragm</b> and pushes liver/spleen down to your fingers",
+   "img": "files/cards/semio-gi-exam/sina_g01_14.jpg"
+  },
+  {
+   "id": "s36vrnip",
+   "type": "text",
+   "front": "Normal abdominal percussion?",
+   "back": "Tympanic everywhere except right hypochondrium (liver dull) and hypogastrium if bladder full",
+   "extra": "Gas-filled bowel is <b>tympanic</b>; solid organs and fluid are <b>dull</b>",
+   "img": "files/cards/semio-gi-exam/sina_g01_16.jpg"
+  },
+  {
+   "id": "s36vrnir",
+   "type": "text",
+   "front": "What does abdominal auscultation assess?",
+   "back": "Bowel sounds and vascular bruits (aorta, renal, iliac arteries — e.g. aortic aneurysm)",
+   "extra": "Bruits mean <b>turbulent flow</b> in narrowed or dilated arteries"
+  },
+  {
+   "id": "s36vrnit",
+   "type": "text",
+   "front": "Rectal (proctological) exam: positions and what it assesses?",
+   "back": "Knee–chest or left lateral (Sims); gloves + lubricant; inspect anal skin, then digital exam of anal canal, distal rectum, prostate (sweep both ways)",
+   "extra": "It reaches the <b>lowest rectum and prostate</b>, which imaging can miss"
+  },
+  {
+   "id": "s36vrnp6",
+   "type": "text",
+   "front": "Abdominal exam: patient exposure and position?",
+   "back": "Supine, relaxed, arms along the body, knees slightly flexed; exposed from the xiphisternum (nipples) to mid-thigh",
+   "extra": "Exposing the groins lets you check <b>hernial orifices</b>",
+   "img": "files/cards/semio-gi-exam/sina_g01_13.jpg"
+  },
+  {
+   "id": "s36vrnp8",
+   "type": "text",
+   "front": "Signs of chronic liver disease on examination?",
+   "back": "Jaundice, spider naevi, palmar erythema, Dupuytren, clubbing, leukonychia, gynaecomastia, caput medusae, ascites, splenomegaly, flapping tremor",
+   "extra": "A large palpable gallbladder is <b>not</b> a sign of chronic liver disease (think pancreatic head cancer)"
   }
  ],
  "deeper": [
@@ -36945,6 +38981,77 @@ SINA.lectures["semio-gi-jaundice"] = {
    "type": "text",
    "front": "Give the aetiological strategy.",
    "back": "First: cholestatic (conjugated) or not (unconjugated). Cholestatic: ultrasound for dilated ducts: yes = extrahepatic obstruction (e.g. biliary stones), no = intrahepatic (e.g. chronic liver disease). Non-cholestatic: think haemolysis, corpuscular (usually extravascular) or extracorpuscular (usually intravascular)."
+  },
+  {
+   "id": "s36vrnivc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Jaundice = bilirubin above ~{{c1::35 µmol/L}}, seen as yellow {{c2::sclera}} and/or skin",
+   "extra": "It is a <b>symptom</b> of many diseases (liver, bile ducts, blood, genetic), not a diagnosis"
+  },
+  {
+   "id": "s36vrnivc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Jaundice = bilirubin above ~{{c1::35 µmol/L}}, seen as yellow {{c2::sclera}} and/or skin",
+   "extra": "It is a <b>symptom</b> of many diseases (liver, bile ducts, blood, genetic), not a diagnosis"
+  },
+  {
+   "id": "s36vrniy",
+   "type": "text",
+   "front": "Bilirubin metabolism in one line?",
+   "back": "Haemoglobin → (macrophage) unconjugated bilirubin → liver conjugates with glucuronic acid → bile → gut: stercobilinogen (stool) and urobilinogen (urine)",
+   "extra": "Understanding this pathway tells you <b>where the block is</b>",
+   "img": "files/cards/semio-gi-jaundice/sina_g02_11.jpg"
+  },
+  {
+   "id": "s36vrnj0",
+   "type": "text",
+   "front": "Symptoms of the cholestasis syndrome?",
+   "back": "Pruritus, dark urine, pale (acholic) stools, steatorrhoea, xanthoma/xanthelasma, ADEK deficiency signs",
+   "extra": "• Dark urine : because <b>water-soluble conjugated bilirubin</b> spills into urine <br>• Pale stools : because <b>no pigment reaches the gut</b> <br>• Pruritus : because of <b>bile-acid retention</b> <br>• Xanthoma : because of <b>raised cholesterol</b>"
+  },
+  {
+   "id": "s36vrnj2",
+   "type": "text",
+   "front": "Lab profile of cholestasis?",
+   "back": "↑ conjugated bilirubin, ↑ GGT, ↑ ALP, ↑ cholesterol, prolonged PT (ratio &lt; 70%) (± 5′-nucleotidase)",
+   "extra": "PT is prolonged because <b>vitamin K isn't absorbed</b> without bile"
+  },
+  {
+   "id": "s36vrnj4",
+   "type": "text",
+   "front": "Acute cholangitis triad (Charcot)?",
+   "back": "Pain, fever, jaundice",
+   "extra": "Infection of an <b>obstructed bile duct</b> — an emergency"
+  },
+  {
+   "id": "s36vrnj6",
+   "type": "text",
+   "front": "Exam findings to look for in a jaundiced patient?",
+   "back": "GCS, asterixis, foetor hepaticus, oedema; skin: scratch marks, purpura, spider angiomas, palmar erythema, gynaecomastia, tattoos; abdomen; lymph nodes",
+   "extra": "• Asterixis, foetor = <b>hepatic encephalopathy</b> <br>• Spider angiomas, palmar erythema, gynaecomastia = <b>chronic liver disease</b> (estrogen excess) <br>• Tattoos = <b>viral hepatitis</b> risk"
+  },
+  {
+   "id": "s36vrnj8",
+   "type": "text",
+   "front": "First step in the etiological strategy for jaundice?",
+   "back": "Decide cholestatic (conjugated) vs non-cholestatic (unconjugated) jaundice",
+   "extra": "Conjugated → bile flow problem; unconjugated → <b>too much bilirubin made</b> (haemolysis) or poor conjugation"
+  },
+  {
+   "id": "s36vrnja",
+   "type": "text",
+   "front": "Cholestatic jaundice: first imaging and how it splits causes?",
+   "back": "Abdominal ultrasound: dilated bile ducts → extrahepatic obstruction (e.g. stone); non-dilated → intrahepatic (e.g. chronic liver disease)",
+   "extra": "A blocked duct <b>dilates upstream</b> of the obstacle"
+  },
+  {
+   "id": "s36vrnjc",
+   "type": "text",
+   "front": "Non-cholestatic jaundice — main mechanism and its subtypes?",
+   "back": "Haemolysis: corpuscular (usually extravascular) vs extracorpuscular (usually intravascular)",
+   "extra": "Red-cell breakdown <b>overloads the liver</b> with unconjugated bilirubin"
   }
  ],
  "deeper": [
@@ -38390,6 +40497,62 @@ SINA.lectures["semio-gi-hepatomegaly"] = {
    "type": "text",
    "front": "Match the clinical clues.",
    "back": "HMG + splenomegaly + collaterals: cirrhosis with portal hypertension. HMG + right upper quadrant pain + fever: abscess. HMG + poor performance status + lower GI bleeding: colorectal cancer with metastases. Painful HMG + hepatojugular reflux: heart failure. HMG + neurological signs: Wilson's disease."
+  },
+  {
+   "id": "s36vrnje",
+   "type": "text",
+   "front": "Definition of hepatomegaly and how it is diagnosed?",
+   "back": "Enlargement of the whole or part of the liver; diagnosis is clinical (inspection, palpation, percussion), etiology needs work-up",
+   "extra": "A palpable liver is not automatically enlarged (e.g. <b>ptosis</b>) — measure the span"
+  },
+  {
+   "id": "s36vrnjgc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Normal liver span on the right mid-clavicular line: &lt; {{c1::12 cm}}",
+   "extra": "Upper limit by <b>percussion</b> (dullness from the chest downward), lower border by <b>palpation</b>"
+  },
+  {
+   "id": "s36vrnji",
+   "type": "text",
+   "front": "Characteristics of the liver edge to describe?",
+   "back": "Consistency, border, surface, tenderness",
+   "extra": "• Normal : firm, sharp regular border, smooth, painless <br>• Abnormal : too soft or hard, irregular/nodular, painful"
+  },
+  {
+   "id": "s36vrnjk",
+   "type": "text",
+   "front": "Differential diagnosis of a right-hypochondrium mass?",
+   "back": "Liver ptosis, Riedel lobe, colon (right flexure), right kidney, enlarged gallbladder; left side: stomach, transverse colon, pancreas",
+   "extra": "Liver masses <b>move with breathing</b> and are dull to percussion"
+  },
+  {
+   "id": "s36vrnjm",
+   "type": "text",
+   "front": "Liver characteristics by cause?",
+   "back": "Cirrhosis: dysmorphic, hard, irregular/nodular, painless<br>Cardiac/congestive: diffuse, soft–firm, regular, painful<br>Neoplastic: hard, irregular, nodular<br>Abscess: localised, intense pain",
+   "extra": "• Cardiac liver painful : because <b>capsule stretches</b> with congestion <br>• Cirrhosis nodular : because of <b>fibrosis and regeneration nodules</b>"
+  },
+  {
+   "id": "s36vrnjo",
+   "type": "text",
+   "front": "Main causes of hepatomegaly by mechanism?",
+   "back": "Tumour (adenoma, cysts, HCC, metastases, lymphoma), metabolic (steatosis, Wilson, haemochromatosis, Gaucher), inflammatory (viral hepatitis, abscess, alcohol, drugs, granulomatosis), congestion (heart failure, Budd–Chiari), cirrhosis",
+   "extra": "Grouping by mechanism makes the list <b>reasonable</b> rather than random"
+  },
+  {
+   "id": "s36vrnjq",
+   "type": "text",
+   "front": "Hepatomegaly clinical clues: + splenomegaly + collaterals? + RUQ pain + fever? + painful + hepatojugular reflux? + neuro signs?",
+   "back": "Cirrhosis/portal hypertension; liver abscess; cardiac liver (right HF); Wilson's disease",
+   "extra": "• Splenomegaly + collaterals = <b>portal hypertension</b> <br>• Pain + fever = <b>infection</b> (abscess) <br>• Hepatojugular reflux = <b>right heart failure</b> <br>• Neurological signs = <b>copper</b> in liver and brain (Wilson)"
+  },
+  {
+   "id": "s36vrnjs",
+   "type": "text",
+   "front": "First-line work-up for hepatomegaly?",
+   "back": "Abdominal ultrasound (then CT, liver tests, viral serologies, biopsy as needed)",
+   "extra": "Ultrasound is cheap, safe and shows <b>size, texture, masses, vessels</b>"
   }
  ],
  "deeper": [
@@ -41139,6 +43302,84 @@ SINA.lectures["semio-gi-constipation"] = {
    "type": "text",
    "front": "List the causes.",
    "back": "Secondary: colorectal tumours, strictures, megacolon, compression, fissures, prolapse, haemorrhoids; Parkinson's, MS, spinal cord injury, stroke; hypothyroidism, diabetes, hypercalcaemia, hypokalaemia, CKD; opioids, antidepressants, antihistamines, iron. Primary: slow transit (colonic inertia, spastic colon) or outlet (anismus, megarectum, rectocele, internal prolapse). IBS-C: pain, bloating, no organic cause."
+  },
+  {
+   "id": "s36vrnkt",
+   "type": "text",
+   "front": "3 ways to define constipation?",
+   "back": "Clinical: &lt; 3 stools/week<br>Quantitative: &lt; 100 g/day<br>Qualitative: hard, dehydrated stools",
+   "extra": "Frequency alone isn't enough — <b>stool quality</b> matters"
+  },
+  {
+   "id": "s36vrnkv",
+   "type": "text",
+   "front": "Primary vs secondary constipation?",
+   "back": "Primary (functional): chronic, isolated — slow transit or defecatory disorder<br>Secondary: recent onset, symptom of another disease",
+   "extra": "New constipation in an older adult = think <b>secondary (cancer)</b> first"
+  },
+  {
+   "id": "s36vrnkx",
+   "type": "text",
+   "front": "Slow transit vs defecatory (outlet) disorder?",
+   "back": "Slow transit: reduced colonic motility / enteric nerve problems → delayed stool<br>Defecatory: pelvic floor contracts or fails to relax → obstructed expulsion, incomplete evacuation",
+   "extra": "Outlet disorders often need <b>manual manoeuvres</b> to evacuate"
+  },
+  {
+   "id": "s36vrnkz",
+   "type": "text",
+   "front": "History points in constipation?",
+   "back": "Duration, frequency, straining, hard stools, incomplete evacuation, anorectal blockage, manual manoeuvres, laxatives; risk factors: age, low fibre, sedentary, pregnancy; drugs (opioids, iron); family CRC",
+   "extra": "These separate <b>transit</b> from <b>outlet</b> problems and flag organic causes"
+  },
+  {
+   "id": "s36vrnl1",
+   "type": "text",
+   "front": "Red flags in constipation?",
+   "back": "Rectal bleeding, weight loss, anaemia, severe abdominal pain, family history of colorectal cancer or IBD",
+   "extra": "They suggest an <b>organic cause</b> (cancer) → colonoscopy"
+  },
+  {
+   "id": "s36vrnl3",
+   "type": "text",
+   "front": "Auscultation in constipation: absent vs hyperactive bowel sounds?",
+   "back": "Absent: ileus<br>Hyperactive: obstruction",
+   "extra": "Obstructed bowel <b>fights the block</b>; paralysed bowel is silent"
+  },
+  {
+   "id": "s36vrnl5",
+   "type": "text",
+   "front": "What does the digital rectal exam look for in constipation?",
+   "back": "Faecal impaction, anal tone (squeeze/relax), masses, strictures, fissure, fistula, haemorrhoids, prolapse (squatting while straining)",
+   "extra": "It can reveal <b>low rectal cancer</b> and pelvic floor dyssynergia",
+   "img": "files/cards/semio-gi-constipation/sina_g05_16.jpg"
+  },
+  {
+   "id": "s36vrnl7",
+   "type": "text",
+   "front": "Initial tests to rule out organic constipation?",
+   "back": "Colonoscopy; CT/MRI if obstruction/tumour; CBC, TSH, electrolytes (Ca²⁺, K⁺), glucose, coeliac serology (tTG + total IgA)",
+   "extra": "• TSH : for <b>hypothyroidism</b> <br>• Calcium, potassium : for <b>hypercalcaemia, hypokalaemia</b> <br>• Glucose : for <b>diabetes</b> (neuropathy)"
+  },
+  {
+   "id": "s36vrnl9",
+   "type": "text",
+   "front": "Functional tests in primary constipation?",
+   "back": "Colonic transit study, defecography (prolapse, rectocele), anorectal manometry (dyssynergia)",
+   "extra": "They tell <b>slow transit</b> from <b>outlet dysfunction</b>"
+  },
+  {
+   "id": "s36vrnlb",
+   "type": "text",
+   "front": "Causes of secondary constipation?",
+   "back": "GI: colorectal cancer, strictures, megacolon, compression, fissure, prolapse<br>Neuro: Parkinson, MS, spinal cord injury, stroke<br>Endocrine/metabolic: hypothyroidism, diabetes, ↑Ca, ↓K, CKD<br>Drugs: opioids, antidepressants, antihistamines, iron",
+   "extra": "Each slows motility or <b>physically blocks</b> the colon"
+  },
+  {
+   "id": "s36vrnld",
+   "type": "text",
+   "front": "IBS with constipation — features?",
+   "back": "Abdominal discomfort, infrequent stools, bloating, cramps, no organic lesion; visceral hypersensitivity, gut–brain dysfunction, worsened by stress",
+   "extra": "A <b>functional</b> disorder — diagnosis after excluding organic causes"
   }
  ],
  "deeper": [
@@ -44481,6 +46722,97 @@ SINA.lectures["semio-gi-vomiting"] = {
    "type": "text",
    "front": "What are the complications of vomiting?",
    "back": "Hydro-electrolytic: dehydration, hypokalaemia, hyponatraemia, metabolic alkalosis. Mechanical: Mallory-Weiss (mucosal tear at the gastro-oesophageal junction, bleeding); Boerhaave (life-threatening oesophageal rupture, leakage into the mediastinum). Infectious: aspiration pneumonia (fever, cough, dyspnoea)."
+  },
+  {
+   "id": "s36vrnnu",
+   "type": "text",
+   "front": "Nausea vs vomiting?",
+   "back": "Nausea: unpleasant urge to vomit<br>Vomiting: forceful expulsion of stomach contents via violent contractions of abdominal muscles, diaphragm, respiratory muscles",
+   "extra": "Vomiting is an <b>active</b> reflex; regurgitation is passive"
+  },
+  {
+   "id": "s36vrnnw",
+   "type": "text",
+   "front": "Triggers of the vomiting centre?",
+   "back": "GI irritation (vagal afferents), vestibular system, higher cortical centres, chemoreceptor trigger zone (drugs, toxins, uraemia, radiation)",
+   "extra": "The CTZ sits <b>outside the blood–brain barrier</b>, so it senses blood-borne toxins"
+  },
+  {
+   "id": "s36vrnny",
+   "type": "text",
+   "front": "Vomiting timing clues?",
+   "back": "Morning: pregnancy, alcohol dependence<br>Early post-prandial: gastric emptying disorder<br>Late post-prandial: pyloric/duodenal obstruction<br>During meals: psychogenic",
+   "extra": "Late vomiting means food <b>sat in the stomach</b> behind a block"
+  },
+  {
+   "id": "s36vrno0",
+   "type": "text",
+   "front": "Vomit content and meaning?",
+   "back": "Clear: reflux/regurgitation<br>Undigested food: gastroparesis/outlet obstruction<br>Bilious: bile reflux (below pylorus)<br>Blood: upper GI bleeding<br>Faeculent: severe bowel obstruction",
+   "extra": "Content tells you <b>where the problem is</b>"
+  },
+  {
+   "id": "s36vrno2",
+   "type": "text",
+   "front": "Bowel sounds in vomiting?",
+   "back": "Hyperactive: obstruction; absent: ileus",
+   "extra": "Same logic as in constipation"
+  },
+  {
+   "id": "s36vrno4",
+   "type": "text",
+   "front": "Alarm signs in vomiting?",
+   "back": "Persistent vomiting, severe pain, haematemesis, fever, neurological signs, dehydration, weight loss, bilious/faeculent vomiting, elderly, immunocompromised",
+   "extra": "These need <b>urgent work-up</b>"
+  },
+  {
+   "id": "s36vrno6",
+   "type": "text",
+   "front": "Neurological signs to look for with vomiting?",
+   "back": "Headache, papilloedema (raised ICP), altered consciousness, dizziness, nystagmus; meningeal syndrome (headache, photophobia)",
+   "extra": "Vomiting can be the first sign of <b>raised intracranial pressure</b>"
+  },
+  {
+   "id": "s36vrno8",
+   "type": "text",
+   "front": "Initial tests in vomiting?",
+   "back": "CBC, electrolytes, renal function, glucose (DKA), hCG in women of reproductive age, TSH if suspected, urinalysis (ketones); then endoscopy, ultrasound/CT, ECG (hypokalaemia), brain CT as needed",
+   "extra": "Pregnancy test because pregnancy is a <b>common, easily missed</b> cause"
+  },
+  {
+   "id": "s36vrnoa",
+   "type": "text",
+   "front": "Differential diagnosis of vomiting?",
+   "back": "Gastro-oesophageal regurgitation, rumination syndrome",
+   "extra": "Both bring food up <b>without nausea or effort</b>"
+  },
+  {
+   "id": "s36vrnoc",
+   "type": "text",
+   "front": "Acute vomiting — non-GI causes?",
+   "back": "Metabolic/endocrine (DKA, adrenal crisis, hyperthyroidism, hypercalcaemia), neuro (raised ICP, meningitis, migraine, vestibular), cardiac (MI, aortic dissection), infection (sepsis, pyelonephritis), pregnancy, electrolytes, toxins/drugs, psychogenic",
+   "extra": "Always think <b>outside the abdomen</b> — e.g. inferior MI presents with vomiting"
+  },
+  {
+   "id": "s36vrnoe",
+   "type": "text",
+   "front": "Acute vomiting — GI causes?",
+   "back": "Gastroenteritis, food poisoning, surgical abdomen (peritonitis, appendicitis, cholecystitis, obstruction), pancreatitis, biliary colic, peptic ulcer, acute gastritis (NSAIDs)",
+   "extra": "Any <b>peritoneal irritation or obstruction</b> triggers vagal vomiting"
+  },
+  {
+   "id": "s36vrnog",
+   "type": "text",
+   "front": "Chronic vomiting causes?",
+   "back": "GI: pyloroduodenal stenosis, GERD, gastroparesis (diabetes), chronic pancreatitis, IBS, pseudo-obstruction, coeliac<br>Non-GI: uraemia, Addison's, chronic migraine, brain tumour, drugs, alcohol, psychiatric",
+   "extra": "Gastroparesis = <b>autonomic neuropathy</b> of diabetes"
+  },
+  {
+   "id": "s36vrnoi",
+   "type": "text",
+   "front": "Complications of vomiting?",
+   "back": "Hypokalaemia, hyponatraemia, metabolic alkalosis, dehydration; Mallory–Weiss tear; Boerhaave rupture; aspiration pneumonia",
+   "extra": "• Metabolic alkalosis : because <b>gastric HCl is lost</b> <br>• Mallory–Weiss = <b>mucosal</b> tear at the gastro-oesophageal junction → bleeding <br>• Boerhaave = <b>full-thickness</b> rupture → mediastinitis (life-threatening)"
   }
  ],
  "deeper": [
@@ -46002,6 +48334,48 @@ SINA.lectures["semio-gi-dysentery"] = {
    "type": "text",
    "front": "List the causes of dysentery.",
    "back": "Colorectal cancer and polyps; IBD (ulcerative colitis, colonic Crohn's); infectious proctitis (Entamoeba histolytica, CMV, E. coli, Salmonella, Shigella); radiation colitis; ischaemic colitis."
+  },
+  {
+   "id": "s36vrnlf",
+   "type": "text",
+   "front": "Definition of dysentery syndrome?",
+   "back": "Diffuse abdominal pain + frequent non-faecal stools of mucus, blood and/or pus + false urges (tenesmus)",
+   "extra": "It is the <b>rectum's reaction</b> to inflammation, infection or tumour"
+  },
+  {
+   "id": "s36vrnlh",
+   "type": "text",
+   "front": "What is tenesmus?",
+   "back": "A repeated, painful urge to defecate with an empty rectum",
+   "extra": "The <b>inflamed rectum</b> sends false 'full' signals"
+  },
+  {
+   "id": "s36vrnlj",
+   "type": "text",
+   "front": "Typical dysenteric pain?",
+   "back": "Severe colonic cramps, often left iliac fossa, with urgency",
+   "extra": "The <b>distal colon/rectum</b> is involved"
+  },
+  {
+   "id": "s36vrnll",
+   "type": "text",
+   "front": "Exam findings in dysentery?",
+   "back": "Dehydration (dry mucosa, skin fold, sunken eyes), fever, tachycardia, hypotension; lower abdominal tenderness, ± guarding, hyperactive bowel sounds; DRE: mass, blood/mucus",
+   "extra": "Assess <b>severity (dehydration, sepsis)</b> as well as the cause"
+  },
+  {
+   "id": "s36vrnln",
+   "type": "text",
+   "front": "Work-up of dysentery?",
+   "back": "CBC, CRP, electrolytes/renal function; HIV if recurrent; C. difficile toxin if recent antibiotics; stool microscopy (RBC, WBC, parasites like E. histolytica) and culture (Shigella, Salmonella, Campylobacter, E. coli); colonoscopy/sigmoidoscopy + biopsy; CT if complicated",
+   "extra": "Rectosigmoidoscopy <b>confirms</b> mucosal inflammation and allows biopsy"
+  },
+  {
+   "id": "s36vrnlp",
+   "type": "text",
+   "front": "Causes of dysentery?",
+   "back": "Colorectal cancer, polyps, IBD (UC, colonic Crohn's), infectious proctitis (amoeba, CMV, E. coli, Salmonella, Shigella), radiation colitis, ischaemic colitis",
+   "extra": "All <b>damage the colorectal mucosa</b> → blood and mucus"
   }
  ],
  "deeper": [
@@ -51639,6 +54013,171 @@ SINA.lectures["semio-endo-thyroid"] = {
    "type": "text",
    "front": "How are goitre and nodules evaluated?",
    "back": "Normal thyroid: height 4 to 6 cm, width and thickness 1.5 to 2.5 cm; goitre if thickness over 2.5 cm or volume over 18 cm³ (women) or 20 cm³ (men). 90 to 95 percent of lumps are benign. Red flags: hoarseness, nodes, stridor. Ultrasound U1 to U5; FNAC for U3 to U5. Cancer work-up: palpation, ultrasound, hormones and calcitonin, FNA, histology."
+  },
+  {
+   "id": "s36vrmpp",
+   "type": "text",
+   "front": "Thyroid inspection — what to look for?",
+   "back": "Localised or diffuse swelling (goitre), inflammatory signs (oedema, redness), dilated neck veins",
+   "extra": "A normal thyroid is <b>not visible</b>",
+   "img": "files/cards/semio-endo-thyroid/sina_e01_07.jpg"
+  },
+  {
+   "id": "s36vrmpr",
+   "type": "text",
+   "front": "Thyroid bruit (auscultation) — meaning?",
+   "back": "High blood flow (± thrill) in hyperthyroidism",
+   "extra": "Graves' gland is <b>hypervascular</b>"
+  },
+  {
+   "id": "s36vrmpt",
+   "type": "text",
+   "front": "Key regulator and first test of thyroid function?",
+   "back": "TSH (then FT4 ± FT3)",
+   "extra": "TSH changes <b>early and amplified</b> because of the feedback loop"
+  },
+  {
+   "id": "s36vrmpvc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Thyroid ultrasound: goitre if thickness &gt; {{c1::2.5 cm}} or volume &gt; {{c2::18 mL}} (women) / {{c3::20 mL}} (men)",
+   "extra": "Ultrasound is the <b>optimal, cheap</b> way to measure the gland and characterise nodules (size, structure, margins, vessels, calcifications, nodes)"
+  },
+  {
+   "id": "s36vrmpvc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Thyroid ultrasound: goitre if thickness &gt; {{c1::2.5 cm}} or volume &gt; {{c2::18 mL}} (women) / {{c3::20 mL}} (men)",
+   "extra": "Ultrasound is the <b>optimal, cheap</b> way to measure the gland and characterise nodules (size, structure, margins, vessels, calcifications, nodes)"
+  },
+  {
+   "id": "s36vrmpvc3",
+   "type": "cloze",
+   "k": 3,
+   "front": "Thyroid ultrasound: goitre if thickness &gt; {{c1::2.5 cm}} or volume &gt; {{c2::18 mL}} (women) / {{c3::20 mL}} (men)",
+   "extra": "Ultrasound is the <b>optimal, cheap</b> way to measure the gland and characterise nodules (size, structure, margins, vessels, calcifications, nodes)"
+  },
+  {
+   "id": "s36vrmpz",
+   "type": "text",
+   "front": "Thyroid scintigraphy — what it shows?",
+   "back": "I-123 or Tc-99m uptake: size, shape, ectopic tissue; hot (hyperfunctioning) vs cold (non-functioning) nodules",
+   "extra": "Uptake = <b>function</b>, so scintigraphy tells you which tissue makes hormone"
+  },
+  {
+   "id": "s36vrmq1",
+   "type": "text",
+   "front": "Cardiovascular and vasomotor signs of thyrotoxicosis?",
+   "back": "Resting tachycardia, palpitations, exertional dyspnoea, loud heart sounds, apical systolic murmur, ↑ systolic BP; warm sweaty skin, heat intolerance",
+   "extra": "Thyroid hormone ↑ <b>adrenergic receptors and metabolism</b>"
+  },
+  {
+   "id": "s36vrmq3",
+   "type": "text",
+   "front": "Neuromuscular, digestive and psychiatric signs of thyrotoxicosis?",
+   "back": "Fine tremor (hands, tongue, eyelids), hyperkinesia, hyperreflexia, amyotrophy, weakness; soft frequent stools; emotional lability, nervousness, insomnia, poor attention",
+   "extra": "Muscle wasting comes from <b>protein catabolism</b>; gut motility is stimulated"
+  },
+  {
+   "id": "s36vrmq5",
+   "type": "text",
+   "front": "Eye signs of thyrotoxicosis (any cause)?",
+   "back": "Lid retraction, lid lag, rare blinking, fine tremor of closed lids",
+   "extra": "Due to <b>sympathetic overactivity</b> on the eyelid muscle — distinct from Graves' ophthalmopathy"
+  },
+  {
+   "id": "s36vrmq7",
+   "type": "text",
+   "front": "Lab profile of hyperthyroidism?",
+   "back": "TSH suppressed, FT4 and/or FT3 high",
+   "extra": "High hormone <b>shuts off TSH</b> by feedback (except rare TSH-secreting adenoma)"
+  },
+  {
+   "id": "s36vrmq9",
+   "type": "text",
+   "front": "Graves' disease — key features?",
+   "back": "Commonest cause; women 20–40; autoimmune (stimulating anti-TSH-receptor antibodies, TRAb); diffuse goitre + thyrotoxicosis + exophthalmos; relapses and remissions",
+   "extra": "TRAbs are <b>highly specific</b>; ultrasound: big hypervascular gland; scintigraphy: diffuse homogeneous uptake"
+  },
+  {
+   "id": "s36vrmqb",
+   "type": "text",
+   "front": "Graves' ophthalmopathy — features?",
+   "back": "Lid retraction, exophthalmos, chemosis, scleral injection, diplopia, extraocular muscle dysfunction, ↓ visual acuity (optic neuropathy)",
+   "extra": "Autoimmune <b>inflammation of orbital muscles and fat</b> pushes the eye forward",
+   "img": "files/cards/semio-endo-thyroid/sina_e01_30.jpg"
+  },
+  {
+   "id": "s36vrmqd",
+   "type": "text",
+   "front": "Toxic adenoma vs toxic multinodular goitre?",
+   "back": "Toxic adenoma: single painless nodule, no eye signs; scintigraphy: hot nodule with suppressed rest of gland<br>Toxic MNG: older patients, long-standing goitre turning toxic, may be retrosternal (compression); multiple hot nodules/patchy uptake",
+   "extra": "Autonomous tissue makes hormone and <b>suppresses TSH</b>, so normal tissue goes quiet"
+  },
+  {
+   "id": "s36vrmqf",
+   "type": "text",
+   "front": "Thyroiditis-induced thyrotoxicosis — mechanism?",
+   "back": "Inflammation (antibodies, post-viral de Quervain, drugs) → cytolysis → release of stored T4/T3 → transient, self-limited hyperthyroid phase then depletion",
+   "extra": "No new hormone is made — it's <b>leakage</b> from a damaged gland"
+  },
+  {
+   "id": "s36vrmqh",
+   "type": "text",
+   "front": "Definition and types of hypothyroidism?",
+   "back": "Thyroid-hormone deficiency → generalised slowing of metabolism; primary (thyroid) or secondary (pituitary)",
+   "extra": "Primary: TSH high; central: TSH low/inappropriately normal"
+  },
+  {
+   "id": "s36vrmqj",
+   "type": "text",
+   "front": "Lab findings in primary hypothyroidism and organ damage?",
+   "back": "TSH ↑↑, FT4/FT3 ↓↓; macrocytic anaemia, dilutional hyponatraemia, hypercholesterolaemia, hyperprolactinaemia; anti-TPO/anti-Tg for cause",
+   "extra": "• Hyperprolactinaemia : because high <b>TRH also stimulates prolactin</b> <br>• Hypercholesterolaemia : because of <b>fewer LDL receptors</b> <br>• Hyponatraemia : because of <b>water retention</b>"
+  },
+  {
+   "id": "s36vrmql",
+   "type": "text",
+   "front": "Causes of hypothyroidism?",
+   "back": "Iatrogenic (thyroidectomy — commonest, radio-iodine, neck irradiation, drugs: amiodarone, lithium, antithyroid drugs, TKIs, checkpoint inhibitors), thyroiditis (Hashimoto, de Quervain, postpartum, Riedel), iodine deficiency, congenital, central",
+   "extra": "Iodine deficiency is the main cause of <b>endemic goitre and cretinism</b>"
+  },
+  {
+   "id": "s36vrmqn",
+   "type": "text",
+   "front": "Myxoedema coma?",
+   "back": "End stage of untreated hypothyroidism, usually elderly: weakness, stupor, hypothermia, hypoglycaemia, hyponatraemia, hypoventilation → shock, death",
+   "extra": "Everything slows until <b>vital functions fail</b>"
+  },
+  {
+   "id": "s36vrmqp",
+   "type": "text",
+   "front": "Cardiovascular complications of hypothyroidism?",
+   "back": "Myxoedema cardiomyopathy (heart failure), pericardial effusion (rarely tamponade), coronary disease (high LDL)",
+   "extra": "Low metabolism and high cholesterol both harm the heart"
+  },
+  {
+   "id": "s36vrmqr",
+   "type": "text",
+   "front": "Thyroid nodules: how common, how often benign, work-up?",
+   "back": "20–60% of adults; 90–95% benign; history (radiation, family), exam, TFTs, ultrasound (U1–U5), FNA cytology for U3–U5",
+   "extra": "U1 normal, U2 benign, U3 indeterminate, U4 suspicious, U5 malignant"
+  },
+  {
+   "id": "s36vrmqt",
+   "type": "text",
+   "front": "Signs suggesting thyroid cancer?",
+   "back": "Nodule/mass, hoarseness, cervical lymphadenopathy, stridor",
+   "extra": "Hoarseness = <b>recurrent laryngeal nerve</b> invasion; stridor = airway compression",
+   "img": "files/cards/semio-endo-thyroid/sina_e01_53.jpg"
+  },
+  {
+   "id": "s36vrmqv",
+   "type": "text",
+   "front": "Thyroid cancer diagnostic algorithm?",
+   "back": "Palpation → ultrasound → TFTs + calcitonin → FNA → histology",
+   "extra": "Calcitonin screens for <b>medullary</b> cancer (C cells)",
+   "img": "files/cards/semio-endo-thyroid/sina_e01_57.jpg"
   }
  ],
  "deeper": [
@@ -56461,6 +59000,164 @@ SINA.lectures["semio-endo-adrenal"] = {
    "type": "text",
    "front": "What does imaging show?",
    "back": "Adrenal CT: gland structure and size, tumour cause, adenoma size and lipid content, tumour extension. MIBG scintigraphy: functional evaluation of catecholamine-secreting tissue, unilateral secretion (adenoma or hyperplasia) or ectopic secretion; paragangliomas are possible along the sympathetic chain."
+  },
+  {
+   "id": "s36vrmv3",
+   "type": "text",
+   "front": "Adrenal zones and their hormones?",
+   "back": "Glomerulosa: aldosterone<br>Fasciculata: cortisol<br>Reticularis: weak androgens<br>Medulla: adrenaline 80%, noradrenaline 20%",
+   "extra": "Remember <b>GFR → salt, sugar, sex</b>, and medulla = catecholamines",
+   "img": "files/cards/semio-endo-adrenal/sina_e03_05.jpg"
+  },
+  {
+   "id": "s36vrmv5",
+   "type": "text",
+   "front": "Imaging of choice for adrenals?",
+   "back": "CT/MRI (normal inverted-Y glands; tumours, hyperplasia, atrophy)",
+   "extra": "Ultrasound is poor (only &gt; 5 cm tumours); scintigraphy maps function"
+  },
+  {
+   "id": "s36vrmv7",
+   "type": "text",
+   "front": "Definition of hypercortisolism (Cushing syndrome)?",
+   "back": "All clinical/biological effects of chronic glucocorticoid excess",
+   "extra": "Most common cause overall: <b>exogenous corticosteroids</b>"
+  },
+  {
+   "id": "s36vrmv9",
+   "type": "text",
+   "front": "Fat distribution and muscle in Cushing?",
+   "back": "Central obesity: moon face, truncal adiposity, buffalo hump, supraclavicular/temporal fat, thin limbs; proximal myopathy (legs)",
+   "extra": "Cortisol <b>redistributes fat</b> to the trunk and breaks down muscle protein",
+   "img": "files/cards/semio-endo-adrenal/sina_e03_22.jpg"
+  },
+  {
+   "id": "s36vrmvb",
+   "type": "text",
+   "front": "Skin signs of Cushing?",
+   "back": "Thin fragile skin, wide (&gt; 1 cm) purple striae (abdomen, axillae, breasts), easy bruising, facial plethora, acne, hirsutism",
+   "extra": "Collagen loss makes skin so thin that <b>dermal vessels show</b> (purple striae, plethora)"
+  },
+  {
+   "id": "s36vrmvd",
+   "type": "text",
+   "front": "Other Cushing features?",
+   "back": "Resistant hypertension, psychiatric (euphoria, mania, depression with suicide risk), osteoporosis/vertebral fractures, menstrual disorders, ↓ libido/impotence, diabetes (30%), hyperlipidaemia, infections, thrombosis",
+   "extra": "Cortisol excess affects <b>every system</b>",
+   "img": "files/cards/semio-endo-adrenal/sina_e03_26.jpg"
+  },
+  {
+   "id": "s36vrmvf",
+   "type": "text",
+   "front": "Cushing: confirmation tests?",
+   "back": "24-h urine free cortisol or midnight salivary cortisol; high midnight serum cortisol (lost rhythm); 1-mg overnight dexamethasone suppression (best screen) or low-dose 2 mg/day × 48 h",
+   "extra": "Normal adrenals are <b>suppressed by dexamethasone</b>; autonomous cortisol isn't"
+  },
+  {
+   "id": "s36vrmvh",
+   "type": "text",
+   "front": "Cushing: finding the cause?",
+   "back": "8–9 a.m. ACTH: low → adrenal (adenoma, carcinoma, hyperplasia) → adrenal imaging<br>Normal/high → pituitary (Cushing disease, 60–70%) or ectopic (small-cell lung cancer, NETs) → high-dose dexamethasone test",
+   "extra": "An adrenal tumour <b>suppresses ACTH</b>; ACTH-driven cases keep it high"
+  },
+  {
+   "id": "s36vrmvj",
+   "type": "text",
+   "front": "Other lab abnormalities in Cushing?",
+   "back": "Glucose intolerance/diabetes, polycythaemia, neutrophilia, lymphopenia, hypokalaemia, hypertriglyceridaemia",
+   "extra": "Cortisol at high levels also acts on the <b>mineralocorticoid receptor</b> → hypokalaemia"
+  },
+  {
+   "id": "s36vrmvl",
+   "type": "text",
+   "front": "Adrenal insufficiency: primary vs secondary origin?",
+   "back": "Primary: both adrenals destroyed<br>Secondary: lack of ACTH (pituitary)",
+   "extra": "Often insidious, but can present as a <b>life-threatening</b> acute crisis"
+  },
+  {
+   "id": "s36vrmvn",
+   "type": "text",
+   "front": "General and functional signs of adrenal insufficiency?",
+   "back": "Asthenia (physical, mental, sexual; worse in evening/effort), weight loss 2–15 kg, anorexia; nausea, abdominal pain, diarrhoea; hypoglycaemia; depression/psychosis; amenorrhoea",
+   "extra": "Cortisol deficiency removes <b>energy mobilisation and stress response</b>"
+  },
+  {
+   "id": "s36vrmvp",
+   "type": "text",
+   "front": "Hyperpigmentation in primary adrenal insufficiency — where?",
+   "back": "Sun-exposed and pressure areas (knuckles, elbows, knees), buccal mucosa, gums, palmar creases, nail beds, nipples, genitals; new scars",
+   "extra": "High ACTH (from POMC, shared with <b>MSH</b>) stimulates melanocytes; old scars stay pale",
+   "img": "files/cards/semio-endo-adrenal/sina_e03_43.jpg"
+  },
+  {
+   "id": "s36vrmvr",
+   "type": "text",
+   "front": "Hypotension in adrenal insufficiency?",
+   "back": "Systolic hypotension in ~90%, orthostatic (dizziness, syncope); positive Schellong test (↓ SBP ≥ 20 or DBP ≥ 10 within 3 min standing)",
+   "extra": "No aldosterone = <b>salt and volume loss</b>; no cortisol = less vascular tone"
+  },
+  {
+   "id": "s36vrmvtc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "8 a.m. cortisol &lt; {{c1::5 µg/dL}} confirms adrenal insufficiency; &gt; {{c2::18 µg/dL}} excludes it; Synacthen 250 µg: peak &lt; {{c3::18 µg/dL}} confirms",
+   "extra": "Intermediate values need a <b>dynamic test</b> to unmask latent insufficiency"
+  },
+  {
+   "id": "s36vrmvtc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "8 a.m. cortisol &lt; {{c1::5 µg/dL}} confirms adrenal insufficiency; &gt; {{c2::18 µg/dL}} excludes it; Synacthen 250 µg: peak &lt; {{c3::18 µg/dL}} confirms",
+   "extra": "Intermediate values need a <b>dynamic test</b> to unmask latent insufficiency"
+  },
+  {
+   "id": "s36vrmvtc3",
+   "type": "cloze",
+   "k": 3,
+   "front": "8 a.m. cortisol &lt; {{c1::5 µg/dL}} confirms adrenal insufficiency; &gt; {{c2::18 µg/dL}} excludes it; Synacthen 250 µg: peak &lt; {{c3::18 µg/dL}} confirms",
+   "extra": "Intermediate values need a <b>dynamic test</b> to unmask latent insufficiency"
+  },
+  {
+   "id": "s36vrmvx",
+   "type": "text",
+   "front": "Labs and etiology work-up in adrenal insufficiency?",
+   "back": "Hyponatraemia, hyperkalaemia, low-normal glucose, normocytic anaemia; ACTH high → primary, low/normal → central; anti-21-hydroxylase antibodies; CT (small glands, calcifications)",
+   "extra": "• Autoimmune Addison's → <b>anti-21-hydroxylase</b> antibodies <br>• TB → <b>calcifications</b> <br>• Others : haemorrhage, metastases, infection"
+  },
+  {
+   "id": "s36vrmvz",
+   "type": "text",
+   "front": "Secondary adrenal insufficiency — how does it differ?",
+   "back": "No hyperpigmentation (pale), more hypoglycaemia, little hypotension/digestive signs, no hyperkalaemia (aldosterone preserved), hyponatraemia; ACTH low/normal with low cortisol",
+   "extra": "Aldosterone is run by <b>RAAS, not ACTH</b>, so it's spared"
+  },
+  {
+   "id": "s36vrmw1",
+   "type": "text",
+   "front": "Acute adrenal crisis — triggers, signs, labs?",
+   "back": "Triggers: infection, trauma, surgery, stopping treatment, diuretics/laxatives, salt-free diet, adrenal haemorrhage<br>Signs: collapse, intense GI pain/vomiting/diarrhoea, confusion → coma, dehydration<br>Labs: ↓Na, ↑K (ECG changes), haemoconcentration, hypoglycaemia",
+   "extra": "Diagnosis is <b>confirmed by response</b> to high-dose hydrocortisone — never delay treatment for tests"
+  },
+  {
+   "id": "s36vrmw3",
+   "type": "text",
+   "front": "Primary hyperaldosteronism (Conn adenoma) — signs and tests?",
+   "back": "Hypertension + hypokalaemia (fatigue, cramps, polyuria/polydipsia, paraesthesia, pseudo-paralysis); aldosterone/renin ratio &gt; 64 (high aldosterone, low renin), on normal salt, off RAS drugs, morning fasting; CT: 1–3 cm hypodense mass",
+   "extra": "Autonomous aldosterone <b>suppresses renin</b> by volume expansion"
+  },
+  {
+   "id": "s36vrmw5",
+   "type": "text",
+   "front": "Pheochromocytoma — definition and typical attack?",
+   "back": "Catecholamine-secreting tumour of chromaffin cells (adrenal) or paraganglioma (extra-adrenal); paroxysmal HTN with triad headache + sweating + palpitations (pallor, cold extremities, anxiety, tremor)",
+   "extra": "A <b>curable</b> cause of hypertension; attacks triggered by tumour compression"
+  },
+  {
+   "id": "s36vrmw7",
+   "type": "text",
+   "front": "Chronic signs and tests of pheochromocytoma?",
+   "back": "Resistant HTN ± orthostatic hypotension, weight loss, fever, heat intolerance, diabetes; urinary/plasma metanephrines (methoxylated derivatives) — VMA no longer used; CT/MRI + MIBG scintigraphy",
+   "extra": "Plasma catecholamines have a <b>short half-life</b>; metanephrines are produced continuously by the tumour"
   }
  ],
  "deeper": [
@@ -58370,6 +61067,91 @@ SINA.lectures["semio-gi-diarrhoea"] = {
    "target": "motor",
    "front": "What is at the arrow, and why does it matter?",
    "back": "Motor diarrhoea. Accelerated transit; post-prandial, urgent, improves with fasting (hyperthyroidism, IBS)."
+  },
+  {
+   "id": "s36vrnlrc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Diarrhoea: stool weight &gt; {{c1::300 g/day}}, frequency &gt; {{c2::3/day}}, water &gt; {{c3::90%}} of stool weight",
+   "extra": "All three describe <b>more water reaching the stool</b>"
+  },
+  {
+   "id": "s36vrnlrc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Diarrhoea: stool weight &gt; {{c1::300 g/day}}, frequency &gt; {{c2::3/day}}, water &gt; {{c3::90%}} of stool weight",
+   "extra": "All three describe <b>more water reaching the stool</b>"
+  },
+  {
+   "id": "s36vrnlrc3",
+   "type": "cloze",
+   "k": 3,
+   "front": "Diarrhoea: stool weight &gt; {{c1::300 g/day}}, frequency &gt; {{c2::3/day}}, water &gt; {{c3::90%}} of stool weight",
+   "extra": "All three describe <b>more water reaching the stool</b>"
+  },
+  {
+   "id": "s36vrnlv",
+   "type": "text",
+   "front": "Acute vs prolonged vs chronic diarrhoea, with typical causes?",
+   "back": "Acute &lt; 2 weeks (infection, food poisoning)<br>Prolonged 2–4 weeks (post-infectious, parasites)<br>Chronic &gt; 4 weeks (IBD, coeliac, pancreatic insufficiency)",
+   "extra": "Duration is the <b>first sorting step</b>: acute is usually infectious and self-limited"
+  },
+  {
+   "id": "s36vrnlz",
+   "type": "text",
+   "front": "Who is at risk of severe acute diarrhoea?",
+   "back": "Infants, elderly, immunocompromised, patients with cardiac/renal disease or cirrhosis",
+   "extra": "They <b>dehydrate faster</b> and tolerate it worse"
+  },
+  {
+   "id": "s36vrnm1",
+   "type": "text",
+   "front": "Secretory (choleriform) vs invasive (dysenteric) acute diarrhoea?",
+   "back": "Secretory: enterotoxin (cholera, ETEC) → profuse watery diarrhoea, dehydration, persists when fasting<br>Invasive: mucosal invasion (Shigella, Salmonella, Campylobacter) → bloody mucus, fever, pain, tenesmus",
+   "extra": "Toxin <b>switches on secretion</b> without damaging mucosa; invasion <b>destroys</b> mucosa → blood"
+  },
+  {
+   "id": "s36vrnm5",
+   "type": "text",
+   "front": "Mechanisms of chronic diarrhoea?",
+   "back": "Malabsorption, secretory, osmotic, motor (accelerated transit), exudative (protein loss)",
+   "extra": "Identifying the mechanism <b>narrows the causes</b>"
+  },
+  {
+   "id": "s36vrnm7",
+   "type": "text",
+   "front": "Malabsorptive diarrhoea: stools, deficiencies, causes?",
+   "back": "Abundant, greasy, pale, foul stools; weight loss, anaemia, bone pain, brittle nails; small bowel disease (coeliac, Crohn's, Whipple, lymphoma, giardiasis), pancreatic insufficiency, bile-salt deficiency",
+   "extra": "Unabsorbed <b>fat</b> makes the stools greasy (steatorrhoea)"
+  },
+  {
+   "id": "s36vrnm9",
+   "type": "text",
+   "front": "Motor diarrhoea: features and causes?",
+   "back": "Post-prandial, urgent, improves with fasting, food debris; hyperthyroidism, diabetes, carcinoid, gastrectomy, IBS",
+   "extra": "Fast transit leaves <b>too little time to absorb</b>"
+  },
+  {
+   "id": "s36vrnmb",
+   "type": "text",
+   "front": "Osmotic vs secretory diarrhoea — key test and causes?",
+   "back": "Osmotic: stops with fasting (lactase deficiency, laxatives, mannitol, lactulose)<br>Secretory: persists with fasting (IBD, endocrine tumours/VIPoma, microscopic colitis, infections, colchicine, digitalis)",
+   "extra": "Fasting removes the <b>osmotic load</b> but not an active <b>secretion</b>"
+  },
+  {
+   "id": "s36vrnmd",
+   "type": "text",
+   "front": "Exudative diarrhoea — test and causes?",
+   "back": "Protein loss into the gut; α1-antitrypsin clearance; lymphangiectasia, lymphoma, cirrhosis, UC",
+   "extra": "α1-antitrypsin <b>resists digestion</b>, so its stool clearance measures protein leak"
+  },
+  {
+   "id": "s36vrnmf",
+   "type": "text",
+   "front": "Chronic diarrhoea work-up?",
+   "back": "1st: CBC, CRP, electrolytes, LFTs, electrophoresis, calcium, vitamin D, ferritin, albumin<br>2nd: TSH, HIV, anti-transglutaminase, stool parasites<br>Endoscopy: EGD with duodenal biopsies, ileocolonoscopy with biopsies; imaging",
+   "extra": "First-line tests show <b>severity and malabsorption</b>; endoscopy finds IBD, coeliac, microscopic colitis",
+   "img": "files/cards/semio-gi-diarrhoea/sina_g07_16.jpg"
   }
  ],
  "deeper": [
@@ -60428,6 +63210,83 @@ SINA.lectures["semio-gi-dysphagia"] = {
    "target": "egd",
    "front": "What is at the arrow, and why does it matter?",
    "back": "Upper GI endoscopy. First-line test: sees the mucosa and takes biopsies to exclude cancer."
+  },
+  {
+   "id": "s36vrnmh",
+   "type": "text",
+   "front": "Key message for any adult with progressive dysphagia?",
+   "back": "It is oesophageal cancer until proven otherwise → upper GI endoscopy",
+   "extra": "Early diagnosis is what <b>saves lives</b> in oesophageal cancer"
+  },
+  {
+   "id": "s36vrnmj",
+   "type": "text",
+   "front": "3 phases of swallowing?",
+   "back": "Oral (voluntary bolus transport), pharyngeal (reflex laryngeal closure, propulsion), oesophageal (involuntary peristalsis)",
+   "extra": "A problem in <b>any phase</b> causes dysphagia"
+  },
+  {
+   "id": "s36vrnml",
+   "type": "text",
+   "front": "Dysphagia vs odynophagia vs aphagia vs globus?",
+   "back": "Dysphagia: difficulty swallowing<br>Odynophagia: painful swallowing (inflammation/infection)<br>Aphagia: complete inability<br>Globus: lump sensation without real difficulty",
+   "extra": "Always clarify <b>what the patient means</b>"
+  },
+  {
+   "id": "s36vrnmp",
+   "type": "text",
+   "front": "Organic vs functional dysphagia — food pattern?",
+   "back": "Organic (mechanical): solids first, then liquids, progressive<br>Functional (motor): liquids ≥ solids from the start (paradoxical), intermittent",
+   "extra": "A fixed narrowing <b>blocks big boluses first</b>; a motor problem affects everything"
+  },
+  {
+   "id": "s36vrnmr",
+   "type": "text",
+   "front": "Dysphagia onset clues?",
+   "back": "Sudden: foreign body, spasm<br>Progressive: cancer, peptic stricture<br>Intermittent: functional/motor",
+   "extra": "Tempo tracks the <b>mechanism</b>"
+  },
+  {
+   "id": "s36vrnmt",
+   "type": "text",
+   "front": "Associated symptoms and what they suggest?",
+   "back": "Odynophagia: infection/ulcer<br>Heartburn, regurgitation: reflux/peptic stricture<br>Cough with meals, nasal regurgitation: oropharyngeal<br>Hoarseness: laryngeal/recurrent nerve<br>Weight loss, anorexia: cancer",
+   "extra": "Each points to a <b>different level or cause</b>"
+  },
+  {
+   "id": "s36vrnmv",
+   "type": "text",
+   "front": "Tests for dysphagia and their roles?",
+   "back": "Upper endoscopy (first line, biopsies); barium swallow (motility, Zenker's); manometry (motor disorders, LES); CT/EUS (staging, extrinsic compression); laryngoscopy (ENT)",
+   "extra": "Endoscopy is the <b>gold standard</b> to exclude cancer"
+  },
+  {
+   "id": "s36vrnmx",
+   "type": "text",
+   "front": "Oesophageal cancer vs peptic stricture vs achalasia?",
+   "back": "Cancer: recent progressive dysphagia solids → liquids, weight loss, smoking/alcohol<br>Peptic stricture: long reflux history, slow, solids, general state kept<br>Achalasia: solids + liquids from onset, paradoxical, capricious (worse with hot/cold), general state kept; manometry: no peristalsis, LES doesn't relax",
+   "extra": "General-state decline points to <b>cancer</b>"
+  },
+  {
+   "id": "s36vrnmz",
+   "type": "text",
+   "front": "Extra-oesophageal causes of dysphagia?",
+   "back": "Extrinsic compression (mediastinal tumour, aortic aneurysm, big left atrium); ENT (tonsillitis, candida, pharynx/larynx/thyroid cancer, Zenker's); neuro (stroke, Parkinson, ALS, MS, myasthenia, myopathies)",
+   "extra": "Neuromuscular causes give <b>oropharyngeal</b> dysphagia"
+  },
+  {
+   "id": "s36vrnn1",
+   "type": "text",
+   "front": "Red flags in dysphagia?",
+   "back": "Age &gt; 50, rapid progression, weight loss &gt; 5 kg, iron-deficiency anaemia, history of caustic ingestion, GERD or radiation",
+   "extra": "Each raises the probability of <b>cancer</b>"
+  },
+  {
+   "id": "s36vrnn3",
+   "type": "text",
+   "front": "Complications of dysphagia?",
+   "back": "Aspiration pneumonia, malnutrition, dehydration, complete obstruction (aphagia), cancer progression/perforation",
+   "extra": "Swallowing failure threatens <b>airway and nutrition</b>"
   }
  ],
  "deeper": [
@@ -62803,6 +65662,98 @@ SINA.lectures["semio-gi-gerd"] = {
    "target": "ph",
    "front": "What is at the arrow, and why does it matter?",
    "back": "pH monitoring. Reference test: GERD confirmed if oesophageal pH is below 4 for more than 5% of the time."
+  },
+  {
+   "id": "s36vrnn5",
+   "type": "text",
+   "front": "GERD definition and physiological vs pathological reflux?",
+   "back": "Reflux of gastric contents into the oesophagus causing symptoms/complications<br>Physiological: transient, post-prandial, asymptomatic, no lesion<br>Pathological: frequent/prolonged with symptoms or damage",
+   "extra": "Some reflux is <b>normal</b>; disease depends on frequency and damage"
+  },
+  {
+   "id": "s36vrnn7",
+   "type": "text",
+   "front": "Anti-reflux barrier and predisposing factors?",
+   "back": "LES + diaphragmatic crura; LES hypotonia, hiatal hernia (commonest anatomical cause), ↑ abdominal pressure (obesity, pregnancy, tight clothes), slow gastric emptying, foods, drugs",
+   "extra": "Anything that <b>weakens the barrier or pushes from below</b> causes reflux",
+   "img": "files/cards/semio-gi-gerd/sina_g09_06.jpg"
+  },
+  {
+   "id": "s36vrnn9",
+   "type": "text",
+   "front": "Foods and drugs that lower LES tone?",
+   "back": "Foods: fat, chocolate, caffeine, alcohol, mint, spicy food<br>Drugs: nitrates, theophylline, anticholinergics, calcium channel blockers, progesterone",
+   "extra": "They <b>relax smooth muscle</b> of the sphincter"
+  },
+  {
+   "id": "s36vrnnb",
+   "type": "text",
+   "front": "Pyrosis — characteristics?",
+   "back": "Retrosternal burning rising from epigastrium to throat, post-prandial/nocturnal, triggered by bending or lying, worse with fatty/acidic food, coffee, alcohol, mint, relieved by antacids",
+   "extra": "Gravity and a full stomach <b>push acid up</b>"
+  },
+  {
+   "id": "s36vrnnd",
+   "type": "text",
+   "front": "Regurgitation — definition?",
+   "back": "Effortless return of acidic gastric contents into the mouth (hot, bitter taste)",
+   "extra": "<b>Effortless</b> distinguishes it from vomiting"
+  },
+  {
+   "id": "s36vrnnh",
+   "type": "text",
+   "front": "GERD alarm signs?",
+   "back": "Dysphagia, odynophagia, GI bleeding, iron-deficiency anaemia, weight loss/anorexia, vomiting/obstruction",
+   "extra": "They suggest <b>stricture, ulcer, Barrett's or cancer</b> → endoscopy"
+  },
+  {
+   "id": "s36vrnnj",
+   "type": "text",
+   "front": "When is GERD diagnosis clinical and when are tests needed?",
+   "back": "Clinical when typical (heartburn + regurgitation); tests for atypical/extra-digestive forms, alarm signs, treatment failure, age &gt; 50 or long-standing reflux",
+   "extra": "Typical symptoms are <b>specific enough</b> to treat without testing"
+  },
+  {
+   "id": "s36vrnnl",
+   "type": "text",
+   "front": "Upper endoscopy in GERD — findings and limit?",
+   "back": "Peptic oesophagitis, stricture, Barrett's oesophagus; a normal endoscopy doesn't exclude GERD (NERD)",
+   "extra": "Many patients have <b>non-erosive</b> reflux disease"
+  },
+  {
+   "id": "s36vrnnnc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "24-h pH-metry confirms GERD when pH &lt; {{c1::4}} for &gt; {{c2::5%}} of the time",
+   "extra": "It is the <b>reference test</b> for acid reflux, useful in atypical forms and NERD"
+  },
+  {
+   "id": "s36vrnnnc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "24-h pH-metry confirms GERD when pH &lt; {{c1::4}} for &gt; {{c2::5%}} of the time",
+   "extra": "It is the <b>reference test</b> for acid reflux, useful in atypical forms and NERD"
+  },
+  {
+   "id": "s36vrnnq",
+   "type": "text",
+   "front": "Other GERD tests?",
+   "back": "Manometry (LES pressure, motility), impedancemetry (non-acid reflux), barium swallow (stricture, hernia)",
+   "extra": "Each answers a <b>different question</b>"
+  },
+  {
+   "id": "s36vrnns",
+   "type": "text",
+   "front": "Complications of GERD?",
+   "back": "Peptic oesophagitis, bleeding, peptic stricture, Barrett's oesophagus (metaplasia, cancer risk), respiratory complications",
+   "extra": "Repeated acid injury → <b>inflammation, scarring, metaplasia</b>"
+  },
+  {
+   "id": "s36vrnpa",
+   "type": "text",
+   "front": "Typical GERD — usual associated features?",
+   "back": "Postprandial/postural heartburn and regurgitation; usually without dysphagia, weight loss or bleeding",
+   "extra": "Those are <b>alarm signs</b> needing endoscopy"
   }
  ],
  "deeper": [
@@ -65501,6 +68452,76 @@ SINA.lectures["semio-gi-bleeding"] = {
    "target": "egd",
    "front": "What is at the arrow, and why does it matter?",
    "back": "Endoscopy. Upper endoscopy finds the source in over 90%; colonoscopy for lower bleeding; treats by injection, coagulation, clips, banding."
+  },
+  {
+   "id": "s36vrnok",
+   "type": "text",
+   "front": "Haematemesis vs melaena vs haematochezia vs occult bleeding?",
+   "back": "Haematemesis: vomiting blood<br>Melaena: black tarry foul stools (digested blood)<br>Haematochezia: bright red blood per anus<br>Occult: only anaemia or positive faecal occult blood",
+   "extra": "Blood turns black when <b>digested</b> on its way down"
+  },
+  {
+   "id": "s36vrnom",
+   "type": "text",
+   "front": "3 levels of diagnosis in GI bleeding?",
+   "back": "Positive (it's digestive), topographic (upper vs lower), etiological (the lesion)",
+   "extra": "Structured reasoning <b>prevents missed causes</b>"
+  },
+  {
+   "id": "s36vrnoo",
+   "type": "text",
+   "front": "Haematemesis — where is the lesion and its differentials?",
+   "back": "Proximal to the angle of Treitz (upper GI)<br>Differentials: haemoptysis (frothy, cough), swallowed epistaxis, gingival bleeding, coloured food/drugs",
+   "extra": "The <b>ligament of Treitz</b> marks the upper/lower GI boundary"
+  },
+  {
+   "id": "s36vrnoq",
+   "type": "text",
+   "front": "Melaena — origin, timing, mimics?",
+   "back": "Usually upper GI (also small bowel or right colon); appears 6–8 h after bleeding starts; mimics: iron, charcoal, bismuth, some foods",
+   "extra": "Blood must stay in the gut long enough to be <b>digested</b>"
+  },
+  {
+   "id": "s36vrnos",
+   "type": "text",
+   "front": "Haematochezia — usual origin and exception?",
+   "back": "Lower GI (colon, rectum, anus); can be a massive upper GI bleed with fast transit",
+   "extra": "Fast transit gives no time to digest the blood"
+  },
+  {
+   "id": "s36vrnow",
+   "type": "text",
+   "front": "Emergency measures in GI bleeding?",
+   "back": "ICU/ER, 2 large-bore IV lines, CBC + group/crossmatch + ionogram/creatinine/LFTs, fluids ± transfusion, oxygen, gastric tube and urinary catheter, continuous monitoring",
+   "extra": "<b>Stabilise first</b>, then find the cause"
+  },
+  {
+   "id": "s36vrnoy",
+   "type": "text",
+   "front": "First-line exam in upper GI bleeding and its yield?",
+   "back": "Urgent upper endoscopy after stabilisation; finds the source in &gt; 90% — diagnostic, prognostic and therapeutic",
+   "extra": "Endoscopy can <b>stop the bleeding</b> (injection, coagulation, clips, band ligation)"
+  },
+  {
+   "id": "s36vrnp0",
+   "type": "text",
+   "front": "Causes of upper GI bleeding?",
+   "back": "Peptic ulcer, oesophageal/gastric varices, Mallory–Weiss, erosive gastritis/duodenitis, cancer, stress ulcers, NSAIDs/aspirin",
+   "extra": "Ask about <b>NSAIDs, anticoagulants, liver disease</b>"
+  },
+  {
+   "id": "s36vrnp2",
+   "type": "text",
+   "front": "Causes of lower GI bleeding?",
+   "back": "Anal (haemorrhoids, fissure, fistula, cancer), colorectal (cancer, polyps, diverticula, angiodysplasia, IBD), small bowel (angiodysplasia, tumours, Meckel's in the young)",
+   "extra": "Colonoscopy is the key exam; capsule/enteroscopy if nothing found"
+  },
+  {
+   "id": "s36vrnp4",
+   "type": "text",
+   "front": "Prognostic factors and causes by age?",
+   "back": "Prognosis: cause (varices, cancer worse), severity, comorbidities, speed of care<br>Age: ulcers/varices in adults, polyps/cancer in elderly, Meckel's in the young",
+   "extra": "Variceal bleeding is worse because of <b>portal hypertension and coagulopathy</b>"
   }
  ],
  "deeper": [
@@ -68839,6 +71860,101 @@ SINA.lectures["semio-endo-pituitary"] = {
    "type": "text",
    "front": "Hypopituitarism: the triad?",
    "back": "Pallor, loss of body hair (axillary and pubic), depigmentation (areolas, genitals). Thin, cold, dry skin. (Not on this midterm.)"
+  },
+  {
+   "id": "s36vrmqx",
+   "type": "text",
+   "front": "Pituitary anatomy and neighbours?",
+   "back": "In the sella turcica; anterior (adenohypophysis) and posterior (neurohypophysis) lobes; ~5×10×15 mm; optic chiasm above, cavernous sinuses (III, IV, VI) on each side",
+   "extra": "These neighbours explain the <b>mass-effect</b> signs",
+   "img": "files/cards/semio-endo-pituitary/sina_e02_04.jpg"
+  },
+  {
+   "id": "s36vrmqz",
+   "type": "text",
+   "front": "3 groups of pituitary semiology?",
+   "back": "Hypersecretion of an axis, hypopituitarism (one or more axes), mass effect",
+   "extra": "A tumour can do all three at once"
+  },
+  {
+   "id": "s36vrmr1",
+   "type": "text",
+   "front": "Hyperprolactinaemia — signs in women vs men?",
+   "back": "Women: galactorrhoea, amenorrhoea/oligomenorrhoea, infertility, low libido<br>Men: low libido (first), erectile dysfunction, gynaecomastia, infertility; mass effect if macroadenoma",
+   "extra": "Prolactin <b>suppresses GnRH</b> → hypogonadism"
+  },
+  {
+   "id": "s36vrmr3",
+   "type": "text",
+   "front": "Investigation of hyperprolactinaemia?",
+   "back": "Prolactin assay (with PEG precipitation for macroprolactin) + pituitary MRI (micro vs macro prolactinoma)",
+   "extra": "PEG removes <b>macroprolactin</b>, which is inactive and causes false highs"
+  },
+  {
+   "id": "s36vrmr7",
+   "type": "text",
+   "front": "Cushing disease — confirmation tests and logic?",
+   "back": "Excess cortisol (24-h urine/salivary cortisol), lost rhythm (high evening cortisol), no suppression by 1-mg dexamethasone, then ACTH level; pituitary MRI (microadenoma)",
+   "extra": "High cortisol + <b>inappropriately normal/high ACTH</b> = Cushing disease"
+  },
+  {
+   "id": "s36vrmr9",
+   "type": "text",
+   "front": "Acromegalic facies?",
+   "back": "Frontal bossing, prominent supraorbital ridges, large nose, prognathism, dental separation/malocclusion, coarse features, deep nasolabial folds, macroglossia, thick lips, deep voice",
+   "extra": "GH/IGF-1 make <b>bone and soft tissue grow</b> after growth plates close",
+   "img": "files/cards/semio-endo-pituitary/sina_e02_15.jpg"
+  },
+  {
+   "id": "s36vrmrb",
+   "type": "text",
+   "front": "Other features of acromegaly?",
+   "back": "Large hands/feet (bigger rings and shoes), oily sweaty skin, visceromegaly, arthropathy, carpal tunnel, sleep apnoea, colonic polyps, HTN, LVH, diabetes, hypertriglyceridaemia, goitre",
+   "extra": "IGF-1 is a <b>growth factor for every tissue</b>"
+  },
+  {
+   "id": "s36vrmrd",
+   "type": "text",
+   "front": "How is acromegaly diagnosed?",
+   "back": "Random GH + IGF-1; GH not suppressed (&lt; 0.4 µg/L) during 75-g OGTT confirms; check prolactin (co-secretion); pituitary MRI",
+   "extra": "Glucose normally <b>suppresses GH</b>; an adenoma doesn't respond",
+   "img": "files/cards/semio-endo-pituitary/sina_e02_18.jpg"
+  },
+  {
+   "id": "s36vrmrf",
+   "type": "text",
+   "front": "TSH-secreting adenoma — labs?",
+   "back": "High FT4/FT3 with normal or high TSH (central hyperthyroidism)",
+   "extra": "TSH should be suppressed in hyperthyroidism; not being suppressed = <b>central source</b>"
+  },
+  {
+   "id": "s36vrmrh",
+   "type": "text",
+   "front": "Mass-effect visual signs of a pituitary tumour?",
+   "back": "Chiasm compression → bitemporal superior quadrantanopia → bitemporal hemianopia; cavernous sinus → III, IV, VI palsies (diplopia, ptosis)",
+   "extra": "The <b>crossing nasal fibres</b> sit in the middle of the chiasm, right above the gland"
+  },
+  {
+   "id": "s36vrmrl",
+   "type": "text",
+   "front": "Hypopituitarism by axis?",
+   "back": "GH: short stature (child), ↓ lean mass, ↑ fat (adult)<br>LH/FSH: amenorrhoea, ↓ libido, ED, loss of sexual hair, osteoporosis<br>TSH: hypothyroidism without goitre<br>ACTH: adrenal insufficiency without pigmentation or hyperkalaemia<br>PRL: failure of lactation<br>ADH: polyuria/polydipsia",
+   "extra": "Central deficits lack the <b>peripheral hallmarks</b>: no goitre, no pigmentation, aldosterone preserved",
+   "img": "files/cards/semio-endo-pituitary/sina_e02_29.jpg"
+  },
+  {
+   "id": "s36vrmrn",
+   "type": "text",
+   "front": "Clinical look of hypopituitarism (classic triad)?",
+   "back": "Pallor, depilation (axillary/pubic hair loss), depigmentation (areolae, genitals); thin cold dry skin, fine wrinkles",
+   "extra": "No ACTH/MSH (pale), no androgens (hair loss)"
+  },
+  {
+   "id": "s36vrmrp",
+   "type": "text",
+   "front": "Posterior pituitary hormones and causes of polyuria–polydipsia?",
+   "back": "Vasopressin (ADH) and oxytocin; AVP deficiency (central DI), AVP resistance (nephrogenic DI), primary polydipsia",
+   "extra": "Polyuria = <b>no ADH, no response to ADH, or too much drinking</b>"
   }
  ],
  "deeper": [
@@ -73955,6 +77071,148 @@ SINA.lectures["semio-endo-diabetes"] = {
    "type": "text",
    "front": "Type 2 diabetes: typical picture?",
    "back": "Over 40, family history, overweight, progressive onset, few symptoms, sometimes found at a complication, no inaugural ketoacidosis, cardiovascular risk factors. 85 to 90%. Check complications at diagnosis."
+  },
+  {
+   "id": "s36vrmn0",
+   "type": "text",
+   "front": "Definition of diabetes?",
+   "back": "Chronic hyperglycaemia from absolute/relative insulin deficiency and/or insulin resistance",
+   "extra": "Normal: fasting &lt; 1.10 g/L, &lt; 1.40 g/L 2 h after OGTT"
+  },
+  {
+   "id": "s36vrmn2",
+   "type": "text",
+   "front": "Diagnostic criteria for diabetes?",
+   "back": "Fasting glucose ≥ 126 mg/dL (7 mmol/L) on 2 samples, OR 2-h OGTT ≥ 200 mg/dL, OR HbA1c ≥ 6.5%, OR random ≥ 200 mg/dL with symptoms",
+   "extra": "Each reflects <b>sustained</b> hyperglycaemia above the micro-vascular risk threshold",
+   "img": "files/cards/semio-endo-diabetes/sina_e06_12.jpg"
+  },
+  {
+   "id": "s36vrmn4",
+   "type": "text",
+   "front": "Classic hyperglycaemia symptoms and their mechanism?",
+   "back": "Polyuria, polydipsia, polyphagia, weight loss (+ blurred vision, paraesthesia)",
+   "extra": "• Polyuria : because <b>glycosuria causes osmotic diuresis</b> <br>• Polydipsia : to <b>replace</b> lost water <br>• Weight loss : because no insulin → <b>lipolysis</b> <br>• Polyphagia : because cells are <b>starving</b> for glucose"
+  },
+  {
+   "id": "s36vrmn6",
+   "type": "text",
+   "front": "Type 1 vs type 2 diabetes?",
+   "back": "T1: young (&lt; 40), acute onset, thin, ketosis at onset, autoimmune, no family history/CV factors, insulin required<br>T2: older, progressive, overweight, family history, CV risk factors, no inaugural ketosis, complications often present at diagnosis",
+   "extra": "T1 = <b>no insulin</b>; T2 = <b>insulin resistance</b> + relative deficiency"
+  },
+  {
+   "id": "s36vrmn8c1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Diabetes is diagnosed on average {{c1::2–3 years}} after its biological onset",
+   "extra": "T2 is <b>silent</b>, so complications may already be there at diagnosis"
+  },
+  {
+   "id": "s36vrmna",
+   "type": "text",
+   "front": "Acute complications of diabetes?",
+   "back": "Diabetic ketoacidosis, hypoglycaemia, hyperosmolar hyperglycaemic state, lactic acidosis",
+   "extra": "Each is a <b>medical emergency</b>"
+  },
+  {
+   "id": "s36vrmnc",
+   "type": "text",
+   "front": "DKA pathophysiology?",
+   "back": "Absolute insulin deficiency + ↑ counter-regulatory hormones → lipolysis → FFA → ketogenesis (acidosis); ↑ gluconeogenesis/glycogenolysis → hyperglycaemia → osmotic diuresis → dehydration",
+   "extra": "Without insulin, fat is burned into <b>ketone acids</b>"
+  },
+  {
+   "id": "s36vrmne",
+   "type": "text",
+   "front": "Signs of DKA?",
+   "back": "Hyperglycaemia symptoms; ketosis (abdominal pain, nausea, vomiting, fruity breath); acidosis: extracellular dehydration, Kussmaul breathing, pseudo-surgical abdomen, drowsiness → coma",
+   "extra": "Kussmaul breathing <b>blows off CO₂</b> to compensate acidosis"
+  },
+  {
+   "id": "s36vrmng",
+   "type": "text",
+   "front": "DKA biochemical criteria?",
+   "back": "Ketonaemia ≥ 3 mmol/L or significant ketonuria, glucose &gt; 250 mg/dL (or known diabetes), acidosis (pH &lt; 7.3 / low HCO₃⁻)",
+   "extra": "Three components: <b>D, K, A</b>"
+  },
+  {
+   "id": "s36vrmni",
+   "type": "text",
+   "front": "Hypoglycaemia: threshold, causes, Whipple triad?",
+   "back": "≤ 70 mg/dL (0.7 g/L); insulin or sulphonylurea excess, missed meal, low intake, intense exercise; triad: symptoms + low glucose + relief with glucose",
+   "extra": "Causes 2–4% of diabetes deaths — <b>emergency</b>"
+  },
+  {
+   "id": "s36vrmnk",
+   "type": "text",
+   "front": "Adrenergic vs neuroglycopenic symptoms of hypoglycaemia?",
+   "back": "Adrenergic: tremor, palpitations, anxiety, sweating, hunger<br>Neuroglycopenic: confusion, drowsiness, speech difficulty, weakness, incoordination, headache, visual changes, behaviour change, seizures, coma",
+   "extra": "Adrenergic = <b>alarm response</b>; neuroglycopenic = brain <b>running out of fuel</b>"
+  },
+  {
+   "id": "s36vrmnm",
+   "type": "text",
+   "front": "Micro- vs macrovascular complications?",
+   "back": "Micro (capillary basement membrane thickening): retinopathy, nephropathy, neuropathy<br>Macro (accelerated atherosclerosis): coronary disease, stroke, peripheral arterial disease",
+   "extra": "Micro relates to <b>glycaemia</b>; macro to glycaemia plus classic CV risk factors"
+  },
+  {
+   "id": "s36vrmno",
+   "type": "text",
+   "front": "Diabetic retinopathy — stages and screening?",
+   "back": "Non-proliferative → pre-proliferative → proliferative (neovessels from ischaemia); vision normal until vitreous haemorrhage/detachment → screen with fundus exam after dilation",
+   "extra": "Ischaemic retina makes <b>VEGF</b> → fragile new vessels"
+  },
+  {
+   "id": "s36vrmnq",
+   "type": "text",
+   "front": "Diabetic neuropathy — mechanism and types?",
+   "back": "Nerve vessel ischaemia + segmental demyelination; symmetric sensory polyneuropathy, mononeuropathy, amyotrophy, autonomic (postural hypotension, resting tachycardia, anhidrosis, gastroparesis, diarrhoea, bladder atony, ED)",
+   "extra": "Amputation risk is <b>15–40×</b> higher — prevention through foot exams"
+  },
+  {
+   "id": "s36vrmns",
+   "type": "text",
+   "front": "How to examine for diabetic neuropathy?",
+   "back": "Pain/temperature (pinprick), vibration (128-Hz tuning fork), 10-g monofilament, reflexes; DN4 questionnaire, Toronto score",
+   "extra": "Lost protective sensation means <b>unnoticed injuries</b> → ulcers"
+  },
+  {
+   "id": "s36vrmnu",
+   "type": "text",
+   "front": "Neuropathic foot features and Charcot foot?",
+   "back": "Warm, dry skin with hyperkeratosis, sensory loss, deformities (hammer/claw toes); Charcot: severe long-standing neuropathy + injury → fractures, gross deformity ('cubic' foot)",
+   "extra": "Without pain, the patient <b>keeps walking on</b> fractures",
+   "img": "files/cards/semio-endo-diabetes/sina_e06_58.jpg"
+  },
+  {
+   "id": "s36vrmnw",
+   "type": "text",
+   "front": "Orthostatic hypotension definition (diabetic autonomic neuropathy)?",
+   "back": "Fall of ≥ 30 mmHg systolic and/or ≥ 10 mmHg diastolic after 3 min standing",
+   "extra": "Denervated vessels <b>can't constrict</b> on standing; silent ischaemia also occurs"
+  },
+  {
+   "id": "s36vrmny",
+   "type": "text",
+   "front": "Diabetic nephropathy — presentation and tests?",
+   "back": "Often asymptomatic; annual screen; HTN, oedema, nephrotic syndrome; urine strip, 24-h urine, albumin/creatinine ratio (morning spot), creatinine/GFR",
+   "extra": "Microalbuminuria is the <b>earliest</b> sign"
+  },
+  {
+   "id": "s36vrmo0",
+   "type": "text",
+   "front": "Peripheral arterial disease signs?",
+   "back": "Absent pulses (dorsalis pedis, posterior tibial), pallor, atrophy, hair loss, cool cyanotic skin, bruit, slow-growing nails; ABI, Doppler, CT/MR angiography",
+   "extra": "Atherosclerosis <b>starves the limb</b> of blood"
+  },
+  {
+   "id": "s36vrmo2",
+   "type": "text",
+   "front": "Coronary disease in diabetics — why different?",
+   "back": "Atypical pain (epigastric, dyspnoea, palpitations), silent ischaemia, presentation as heart failure",
+   "extra": "Autonomic neuropathy <b>blunts pain</b>"
   }
  ],
  "deeper": [
@@ -75812,6 +79070,84 @@ SINA.lectures["semio-endo-parathyroid"] = {
    "type": "text",
    "front": "Signs of latent tetany?",
    "back": "Chvostek and Trousseau signs; long QT."
+  },
+  {
+   "id": "s36vrn8s",
+   "type": "text",
+   "front": "PTH actions on calcium?",
+   "back": "Bone resorption, ↓ urinary calcium loss, ↑ intestinal absorption (via vitamin D) → ↑ blood calcium",
+   "extra": "PTH defends blood calcium <b>at the skeleton's expense</b>"
+  },
+  {
+   "id": "s36vrn8u",
+   "type": "text",
+   "front": "Primary hyperparathyroidism: epidemiology and causes?",
+   "back": "Onset 50–60 y, 3× more women, ~1 in 80 lifetime; adenoma (90%), hyperplasia (10%, think MEN), carcinoma (rare)",
+   "extra": "Most are <b>asymptomatic</b>, found on a routine calcium"
+  },
+  {
+   "id": "s36vrn8w",
+   "type": "text",
+   "front": "Primary vs secondary vs tertiary hyperparathyroidism?",
+   "back": "Primary: autonomous gland (adenoma) — Ca ↑, PTH ↑<br>Secondary: response to low Ca (renal failure, vitamin D deficiency) — Ca low/normal, PTH ↑<br>Tertiary: autonomous hyperplasia after long secondary HPT",
+   "extra": "Secondary is an <b>appropriate</b> response; primary and tertiary are autonomous"
+  },
+  {
+   "id": "s36vrn8y",
+   "type": "text",
+   "front": "Clinical presentation of primary hyperparathyroidism?",
+   "back": "Incidental hypercalcaemia (commonest), renal (stones, nephrocalcinosis, polyuria, renal impairment), bone (pain, osteoporosis, fractures, brown tumours), hypercalcaemia symptoms",
+   "extra": "<b>Bones, stones, abdominal groans, psychic moans</b>"
+  },
+  {
+   "id": "s36vrn90",
+   "type": "text",
+   "front": "Brown tumours?",
+   "back": "Bone swellings (jaw, long bones) from osteoclast proliferation in severe hyperparathyroidism",
+   "extra": "PTH drives <b>osteoclasts</b>"
+  },
+  {
+   "id": "s36vrn92",
+   "type": "text",
+   "front": "Lab profile of primary hyperparathyroidism?",
+   "back": "Hypercalcaemia (fasting, repeated, albumin-corrected), PTH high (80%) or inappropriately normal (20%), hypophosphataemia, hypercalciuria",
+   "extra": "PTH is <b>phosphaturic</b>; a 'normal' PTH with high calcium is still abnormal"
+  },
+  {
+   "id": "s36vrn94",
+   "type": "text",
+   "front": "Differential of hypercalcaemia by PTH?",
+   "back": "PTH high/normal: primary HPT, familial hypocalciuric hypercalcaemia (low urine Ca)<br>PTH low: malignancy (humoral), milk-alkali",
+   "extra": "Low PTH means the glands are <b>appropriately suppressed</b> by another cause"
+  },
+  {
+   "id": "s36vrn96",
+   "type": "text",
+   "front": "Localising a parathyroid adenoma?",
+   "back": "Neck ultrasound (hypoechoic mass behind thyroid) and sestamibi (MIBI) scintigraphy (ectopic, e.g. mediastinal — 10%)",
+   "extra": "Localisation is for <b>surgery</b>, not diagnosis"
+  },
+  {
+   "id": "s36vrn98",
+   "type": "text",
+   "front": "Secondary hyperparathyroidism in CKD — mechanism?",
+   "back": "↓ 1,25-(OH)₂D and ↑ phosphate (↑ FGF23, ↓ Klotho) → low calcium → continuous PTH stimulation → gland hyperplasia",
+   "extra": "Constant demand → <b>diffuse then nodular</b> hyperplasia, very high PTH"
+  },
+  {
+   "id": "s36vrn9a",
+   "type": "text",
+   "front": "Hypoparathyroidism: definition, labs, causes?",
+   "back": "↓ PTH → hypocalcaemia + hyperphosphataemia, low/undetectable PTH, low calciuria; post-surgical (thyroid/parathyroid) most common, infiltration, neonatal, genetic",
+   "extra": "Without PTH the kidney <b>keeps phosphate</b> and loses calcium"
+  },
+  {
+   "id": "s36vrn9c",
+   "type": "text",
+   "front": "Signs of hypocalcaemia?",
+   "back": "Paraesthesia (fingers, lips), cramps, carpopedal spasm, tetany, laryngospasm (stridor), bronchospasm, seizures; Chvostek (facial twitch on tapping facial nerve), Trousseau (carpal spasm with cuff); prolonged QT",
+   "extra": "Low calcium <b>lowers the threshold</b> of nerve and muscle → spontaneous firing",
+   "img": "files/cards/semio-endo-parathyroid/sina_e04_33.jpg"
   }
  ],
  "deeper": [],
@@ -77634,6 +80970,93 @@ SINA.lectures["semio-endo-lipids"] = {
    "type": "text",
    "front": "Stages of gout?",
    "back": "Asymptomatic, acute arthritis, intercritical period, chronic tophaceous gout."
+  },
+  {
+   "id": "s36vrml7",
+   "type": "text",
+   "front": "Definition and complications of dyslipidaemia?",
+   "back": "Any abnormality of lipoprotein metabolism raising or lowering one or more lipid fractions (primary or secondary); mostly asymptomatic; complications: cardiovascular disease, acute pancreatitis",
+   "extra": "Detected mostly by <b>screening</b> people at CV risk"
+  },
+  {
+   "id": "s36vrml9",
+   "type": "text",
+   "front": "Main apoproteins by lipoprotein?",
+   "back": "B-100: LDL, VLDL, IDL, Lp(a)<br>B-48: chylomicrons<br>A-I, A-II: HDL",
+   "extra": "B-48 is the shorter intestinal form of Apo B"
+  },
+  {
+   "id": "s36vrmlb",
+   "type": "text",
+   "front": "Exogenous vs endogenous cholesterol pathway share?",
+   "back": "Exogenous (intestine, chylomicrons): ~25%<br>Endogenous (liver, VLDL → LDL): ~75%",
+   "extra": "Most cholesterol is <b>made by the liver</b>",
+   "img": "files/cards/semio-endo-lipids/sina_e07_06.jpg"
+  },
+  {
+   "id": "s36vrmld",
+   "type": "text",
+   "front": "Eye signs of dyslipidaemia?",
+   "back": "Corneal arcus (in a young person → familial hypercholesterolaemia), xanthelasma, lipaemia retinalis (creamy retinal vessels in severe hypertriglyceridaemia)",
+   "extra": "Lipid deposits where <b>LDL leaks</b> into tissue",
+   "img": "files/cards/semio-endo-lipids/sina_e07_11.jpg"
+  },
+  {
+   "id": "s36vrmlf",
+   "type": "text",
+   "front": "Skin signs of dyslipidaemia?",
+   "back": "Eruptive xanthomas (buttocks/back) in severe hypertriglyceridaemia; tendon xanthomas (hand extensors, Achilles, patellar) in familial hypercholesterolaemia; orange palmar creases",
+   "extra": "Xanthoma type <b>points to the lipid</b> that's high",
+   "img": "files/cards/semio-endo-lipids/sina_e07_13.jpg"
+  },
+  {
+   "id": "s36vrmlh",
+   "type": "text",
+   "front": "Other symptoms of severe hypertriglyceridaemia?",
+   "back": "Asthenia, post-prandial sleepiness, abdominal cramps (pancreatitis risk), hepatosplenomegaly",
+   "extra": "Free fatty acids injure pancreatic acini (<b>detergent and capillary-occlusion</b> hypotheses)"
+  },
+  {
+   "id": "s36vrmlj",
+   "type": "text",
+   "front": "Refrigerated serum test (after 12-h fast)?",
+   "back": "Creamy layer: chylomicron defect<br>Turbid: VLDL disorder<br>Clear: LDL disorder",
+   "extra": "Chylomicrons <b>float</b>; VLDL scatter light; LDL are too small to see"
+  },
+  {
+   "id": "s36vrmll",
+   "type": "text",
+   "front": "Normal lipid panel in a patient without CV risk?",
+   "back": "LDL-c &lt; 1.60 g/L, TG &lt; 1.50 g/L, HDL-c &gt; 0.40 g/L; Friedewald valid if TG &lt; 4 g/L (per this lecture)",
+   "extra": "LDL targets get <b>stricter with higher CV risk</b> (SCORE)"
+  },
+  {
+   "id": "s36vrmln",
+   "type": "text",
+   "front": "Causes of secondary dyslipidaemia?",
+   "back": "Endocrinopathies (Cushing, hypothyroidism), liver disease, infection/inflammation/autoimmunity, drugs (hormones, antivirals, corticosteroids)",
+   "extra": "Treat the <b>cause</b> first"
+  },
+  {
+   "id": "s36vrmlpc1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Hyperuricaemia: serum uric acid &gt; {{c1::6 mg/dL}} in women, &gt; {{c2::7 mg/dL}} in men",
+   "extra": "Above saturation, urate <b>crystallises</b> in joints and kidneys"
+  },
+  {
+   "id": "s36vrmlpc2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Hyperuricaemia: serum uric acid &gt; {{c1::6 mg/dL}} in women, &gt; {{c2::7 mg/dL}} in men",
+   "extra": "Above saturation, urate <b>crystallises</b> in joints and kidneys"
+  },
+  {
+   "id": "s36vrmls",
+   "type": "text",
+   "front": "Causes of hyperuricaemia: overproduction vs underexcretion?",
+   "back": "Overproduction (10%): purine-rich food (meat, seafood, beer), malignancy/tumour lysis, HGPRT deficiency<br>Underexcretion (90%): renal failure, diuretics, alcohol; risk: male, age, obesity",
+   "extra": "Most hyperuricaemia is the kidney <b>not excreting enough</b>"
   }
  ],
  "deeper": [],
@@ -79258,6 +82681,93 @@ SINA.lectures["semio-endo-gonads"] = {
    "type": "text",
    "front": "PCOS features?",
    "back": "Hyperandrogenism, oligomenorrhoea, polycystic ovaries, insulin resistance."
+  },
+  {
+   "id": "s36vrmw9",
+   "type": "text",
+   "front": "Levels of sex?",
+   "back": "Genetic (chromosomes), gonadal (ovaries/testes), hormonal, somatic (anatomy), psychological",
+   "extra": "A disorder at any level gives a <b>different presentation</b>"
+  },
+  {
+   "id": "s36vrmwb",
+   "type": "text",
+   "front": "Male hypogonadism: effects by age of onset?",
+   "back": "1st trimester: ambiguous genitalia<br>Late fetal: micropenis, cryptorchidism<br>Before puberty: no puberty<br>Adult: sexual dysfunction, infertility",
+   "extra": "Testosterone acts at different <b>developmental windows</b>"
+  },
+  {
+   "id": "s36vrmwd",
+   "type": "text",
+   "front": "Symptoms and signs of male hypogonadism?",
+   "back": "Low libido, ED, low motivation, poor concentration, hot flushes, infertility; reduced body hair, gynaecomastia, small testes, obesity, ↓ muscle, anaemia, ↓ bone density",
+   "extra": "Testosterone drives <b>libido, muscle, bone, red cells, hair</b>",
+   "img": "files/cards/semio-endo-gonads/sina_e05_10.jpg"
+  },
+  {
+   "id": "s36vrmwf",
+   "type": "text",
+   "front": "Primary vs secondary male hypogonadism — labs and causes?",
+   "back": "Primary (testicular): LH/FSH ↑, testosterone ↓ — Klinefelter, cryptorchidism, mumps orchitis<br>Secondary (hypothalamus/pituitary): LH/FSH low/normal, testosterone ↓ — Kallmann, pituitary tumour, empty sella",
+   "extra": "If the testis fails, the <b>pituitary shouts louder</b>"
+  },
+  {
+   "id": "s36vrmwl",
+   "type": "text",
+   "front": "Testicular exam — objectives and normal findings?",
+   "back": "Both testes palpable, volume (15–25 mL), pain, consistency/tumours; right often larger, left hangs lower",
+   "extra": "A new hard lump or change in size needs <b>urology</b> review (cancer)",
+   "img": "files/cards/semio-endo-gonads/sina_e05_15.jpg"
+  },
+  {
+   "id": "s36vrmwn",
+   "type": "text",
+   "front": "Undescended testis types?",
+   "back": "Retractile (can be brought down without tension), palpable undescended (with tension), ectopic (off the normal path), non-palpable",
+   "extra": "Retractile is a <b>normal variant</b>; others risk infertility and cancer"
+  },
+  {
+   "id": "s36vrmwp",
+   "type": "text",
+   "front": "Precocious puberty: true vs pseudo?",
+   "back": "Puberty &lt; 8 y; true (central): early hypothalamic maturation, CNS/pituitary tumours<br>Pseudo: peripheral steroid excess (ovarian/adrenal tumours, exogenous)",
+   "extra": "True puberty has <b>high gonadotropins</b>; pseudo has suppressed ones"
+  },
+  {
+   "id": "s36vrmwt",
+   "type": "text",
+   "front": "Signs of hypoestrogenism after puberty?",
+   "back": "Regression of secondary sexual characteristics, vaginal dryness/atrophy, ↓ libido, dysuria, UTIs, stress incontinence; hot flushes, night sweats, mood changes",
+   "extra": "Estrogen maintains <b>genital and urinary epithelium</b>"
+  },
+  {
+   "id": "s36vrmwx",
+   "type": "text",
+   "front": "Hormones at menopause?",
+   "back": "Estradiol falls (0–55 pg/mL), progesterone very low; FSH and LH rise",
+   "extra": "Loss of estrogen removes <b>negative feedback</b>"
+  },
+  {
+   "id": "s36vrmx1",
+   "type": "text",
+   "front": "Amenorrhoea work-up?",
+   "back": "β-hCG; cortisol/ACTH; TSH/FT4; prolactin ± MRI; FSH/LH; free testosterone/DHEAS; CBC, ferritin, glucose/HbA1c, karyotype, bone density, vitamin D, LFTs, lipids",
+   "extra": "Rule out <b>pregnancy first</b>, then each axis"
+  },
+  {
+   "id": "s36vrmx3",
+   "type": "text",
+   "front": "PCOS criteria and features?",
+   "back": "2 of 3: menstrual irregularity, clinical/biochemical hyperandrogenism, polycystic ovaries; hirsutism, acne, alopecia, oligo/amenorrhoea, infertility, overweight, insulin resistance, acanthosis nigricans",
+   "extra": "Insulin resistance drives <b>ovarian androgen</b> production",
+   "img": "files/cards/semio-endo-gonads/sina_e05_37.jpg"
+  },
+  {
+   "id": "s36vrmx5",
+   "type": "text",
+   "front": "Hormonal infertility evaluation?",
+   "back": "Female: FSH, LH, prolactin, estradiol/progesterone; male: testosterone, inhibin B; plus semen analysis, hysteroscopy",
+   "extra": "Always look for <b>gonadal dysfunction</b> in infertility"
   }
  ],
  "deeper": [],
@@ -81595,6 +85105,136 @@ SINA.lectures["semio-gi-ascites"] = {
    "type": "text",
    "front": "Bladder vs ascites?",
    "back": "Bladder: central fixed dullness with downward concavity."
+  },
+  {
+   "id": "s36vrnju",
+   "type": "text",
+   "front": "Definition and most common cause of ascites?",
+   "back": "Pathological fluid in the peritoneal cavity; liver cirrhosis",
+   "extra": "Paracentesis is the <b>fastest, cheapest</b> way to find the cause"
+  },
+  {
+   "id": "s36vrnjw",
+   "type": "text",
+   "front": "Pathophysiology of cirrhotic ascites?",
+   "back": "Portal hypertension → splanchnic vasodilation → ↓ effective arterial volume → RAAS → Na⁺/water retention; + hypoalbuminaemia (↓ oncotic pressure) → fluid leaks into peritoneum",
+   "extra": "The kidneys <b>think the body is dry</b> and keep retaining salt and water",
+   "img": "files/cards/semio-gi-ascites/sina_g04_09.jpg"
+  },
+  {
+   "id": "s36vrnjy",
+   "type": "text",
+   "front": "Symptoms of ascites?",
+   "back": "Progressive abdominal swelling (after bloating), anorexia contrasting with weight gain, dyspnoea (large or with pleural effusion), leg oedema, jaundice",
+   "extra": "Weight goes up from <b>fluid</b>, not food"
+  },
+  {
+   "id": "s36vrnk0",
+   "type": "text",
+   "front": "Inspection signs of ascites?",
+   "back": "Round, distended, symmetric abdomen with bulging flanks, smooth skin, everted umbilicus, hypotonic muscles, hernias, collateral veins",
+   "extra": "Fluid <b>settles in the flanks</b> of a supine patient",
+   "img": "files/cards/semio-gi-ascites/sina_g04_12.jpg"
+  },
+  {
+   "id": "s36vrnk2",
+   "type": "text",
+   "front": "Percussion signs of ascites?",
+   "back": "Flank dullness with upward concavity, shifting dullness (&gt; 500 mL), periumbilical tympany, fluid wave",
+   "extra": "• Upward concavity : because fluid fills the flanks and <b>gas-filled bowel floats</b> to the middle <br>• Shifting dullness : because fluid <b>moves with position</b>",
+   "img": "files/cards/semio-gi-ascites/sina_g04_13.jpg"
+  },
+  {
+   "id": "s36vrnk4",
+   "type": "text",
+   "front": "Rectal and vaginal exam in ascites?",
+   "back": "Pouch of Douglas bulging and tense; uterus abnormally mobile",
+   "extra": "Fluid collects in the <b>lowest pelvic recess</b>",
+   "img": "files/cards/semio-gi-ascites/sina_g04_16.jpg"
+  },
+  {
+   "id": "s36vrnk8",
+   "type": "text",
+   "front": "Role of abdominal ultrasound in ascites?",
+   "back": "Confirms (from ~100 mL), guides paracentesis, finds the cause (liver, portal vein, hepatic veins, kidneys, peritoneal nodules); mandatory before first tap in women and in grade 1",
+   "extra": "In women an <b>ovarian cyst</b> can mimic ascites"
+  },
+  {
+   "id": "s36vrnka",
+   "type": "text",
+   "front": "Paracentesis: aims and site?",
+   "back": "Diagnostic (find cause, rule out infection) and therapeutic (relieve symptoms); left lower quadrant, 2–4 cm above and medial to the ASIS",
+   "extra": "Left side avoids the <b>caecum</b> and an enlarged liver"
+  },
+  {
+   "id": "s36vrnkc",
+   "type": "text",
+   "front": "Ascitic fluid appearance and meaning?",
+   "back": "Yellow-citrine clear: usual<br>Cloudy: infection<br>Haemorrhagic: neoplasia<br>Milky (chylous): lymphatic",
+   "extra": "Colour points to the <b>mechanism</b>"
+  },
+  {
+   "id": "s36vrnkec1",
+   "type": "cloze",
+   "k": 1,
+   "front": "Ascitic protein &gt; {{c1::25 g/L}} = exudate; SAAG ≥ {{c2::11 g/L}} = portal hypertension; neutrophils &gt; {{c3::250/mm³}} = infection; TG &gt; {{c4::2 g/L}} = chylous",
+   "extra": "SAAG (serum − ascites albumin) reflects <b>portal pressure</b>, more reliable than protein alone"
+  },
+  {
+   "id": "s36vrnkec2",
+   "type": "cloze",
+   "k": 2,
+   "front": "Ascitic protein &gt; {{c1::25 g/L}} = exudate; SAAG ≥ {{c2::11 g/L}} = portal hypertension; neutrophils &gt; {{c3::250/mm³}} = infection; TG &gt; {{c4::2 g/L}} = chylous",
+   "extra": "SAAG (serum − ascites albumin) reflects <b>portal pressure</b>, more reliable than protein alone"
+  },
+  {
+   "id": "s36vrnkec3",
+   "type": "cloze",
+   "k": 3,
+   "front": "Ascitic protein &gt; {{c1::25 g/L}} = exudate; SAAG ≥ {{c2::11 g/L}} = portal hypertension; neutrophils &gt; {{c3::250/mm³}} = infection; TG &gt; {{c4::2 g/L}} = chylous",
+   "extra": "SAAG (serum − ascites albumin) reflects <b>portal pressure</b>, more reliable than protein alone"
+  },
+  {
+   "id": "s36vrnkec4",
+   "type": "cloze",
+   "k": 4,
+   "front": "Ascitic protein &gt; {{c1::25 g/L}} = exudate; SAAG ≥ {{c2::11 g/L}} = portal hypertension; neutrophils &gt; {{c3::250/mm³}} = infection; TG &gt; {{c4::2 g/L}} = chylous",
+   "extra": "SAAG (serum − ascites albumin) reflects <b>portal pressure</b>, more reliable than protein alone"
+  },
+  {
+   "id": "s36vrnkj",
+   "type": "text",
+   "front": "Diagnosing tuberculous and malignant ascites?",
+   "back": "TB: lymphocyte-rich exudate, ADA ↑, PCR/culture, laparoscopy with peritoneal biopsy<br>Malignant: tumour cells on cytology (gold standard)",
+   "extra": "TB peritonitis shows <b>granulations</b> on the peritoneum"
+  },
+  {
+   "id": "s36vrnkl",
+   "type": "text",
+   "front": "Differential diagnosis of ascites?",
+   "back": "Distended bladder (central dullness, lower concavity), abdominal mass, large ovarian cyst, pregnancy, obesity, haemoperitoneum",
+   "extra": "A bladder or cyst gives <b>central</b> dullness with flanks tympanic — the reverse of ascites"
+  },
+  {
+   "id": "s36vrnkn",
+   "type": "text",
+   "front": "Causes of transudative vs exudative ascites?",
+   "back": "Transudate (&lt; 25 g/L): cirrhosis (first cause; HBV/HCV, alcohol), heart failure, nephrotic syndrome<br>Exudate: peritoneal TB, carcinomatosis, pancreatic ascites",
+   "extra": "• Nephrotic : because <b>proteinuria &gt; 3 g/24 h</b> → low albumin <br>• TB, cancer : because the <b>peritoneum is inflamed/invaded</b> → protein leaks"
+  },
+  {
+   "id": "s36vrnkp",
+   "type": "text",
+   "front": "Peritoneal carcinomatosis — main primaries?",
+   "back": "GI (stomach, colon, rectum, pancreas), ovary, liver; rarely primary (mesothelioma, pseudomyxoma)",
+   "extra": "Tumour cells <b>seed the peritoneal surface</b>"
+  },
+  {
+   "id": "s36vrnkr",
+   "type": "text",
+   "front": "Pancreatic vs chylous ascites?",
+   "back": "Pancreatic: duct/cyst rupture → amylase-rich exudate<br>Chylous: lymphatic block (lymphoma, trauma) → milky, TG &gt; 2 g/L",
+   "extra": "The fluid <b>carries the marker</b> of its source"
   }
  ],
  "deeper": [],

@@ -1020,7 +1020,14 @@ SINA.lectures["history-physiology"] = {
     "John Mayow"
    ],
    "answer": 0,
-   "why": "The arrow points to: William Harvey. Showed blood circulates and the heart is a pump: the start of experimental physiology."
+   "why": "The arrow points to: William Harvey. Showed blood circulates and the heart is a pump: the start of experimental physiology.",
+   "slides": [
+    {
+     "src": "files/slides/history-physiology/18.jpg",
+     "lec": "History of physiology",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -1093,6 +1100,36 @@ SINA.lectures["history-physiology"] = {
    ],
    "answer": 3,
    "why": "The arrow points to: Nuremberg Code. 1947 rules for human experimentation, starting with informed consent."
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Three dualisms shape the whole history</strong>: on the <strong>concept of life</strong>, <strong>vitalism</strong> (life forces, soul) against <strong>mechanism</strong> (physics and chemistry); on the <strong>method</strong>, <strong>teleology</strong> (purpose) against <strong>empiricism</strong>; on <strong>strategy</strong>, <strong>speculation</strong> (armchair physiology) against <strong>experimentation</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Galen's scheme</strong>: blood <strong>made in the liver</strong> and flowing outward from the heart <strong>like irrigation water</strong>, through <strong>imaginary pores</strong> in the heart — human dissection being forbidden. The <strong>three spirits</strong>: <strong>natural</strong> (liver), <strong>vital</strong> (lungs), <strong>animal</strong> (brain, source of motion)."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Pulmonary circulation was described twice before Harvey</strong>: by <strong>Ibn al-Nafis</strong> in the <strong>13th century</strong>, unknown in Europe until translated, and by <strong>Michael Servetus</strong>, who was <strong>burned alive in 1553</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>William Harvey</strong> (17th century) showed that blood <strong>circulates</strong> rather than being constantly renewed, and that the <strong>heart is a pump</strong> — by <strong>mathematics and experiment</strong>. That was the first serious challenge to Galen and the start of experimental physiology."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Descartes and iatromechanism</strong>: <strong>mind-body dualism</strong>, life explained by <strong>mechanical laws</strong>, the soul <strong>human only</strong> and placed in the <strong>pineal gland</strong>, and <strong>the heart as a heater rather than a pump</strong> — the human as a clock. <strong>Iatrochemistry</strong> answered with life as <strong>combustion</strong> (Mayow's candle and mouse)."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Claude Bernard</strong>: his method is <strong>observe a phenomenon, localise it to a structure, alter it surgically, study the effect</strong>; his idea is the constant <strong>milieu intérieur</strong> — homeostasis; and his motto is “<strong>the great experimental principle is doubt</strong>”."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The Nuremberg Code (1947)</strong>, born of the Nazi experiments: <strong>voluntary informed consent</strong>, results useful to society, grounded in prior animal work, <strong>avoid unnecessary suffering</strong>, no experiment expected to cause death or disability, risk not exceeding the humanitarian importance, <strong>the right to withdraw</strong>, and the duty to stop if harm appears. Then the <strong>Declaration of Helsinki (1968)</strong>."
   }
  ],
  "cards": [
@@ -2307,7 +2344,14 @@ SINA.lectures["history-pathology"] = {
     "Pathology moves to the morgue"
    ],
    "answer": 1,
-   "why": "The arrow points to: Supernatural causes. Illness as punishment or test from higher powers; treatment by restoring faith."
+   "why": "The arrow points to: Supernatural causes. Illness as punishment or test from higher powers; treatment by restoring faith.",
+   "slides": [
+    {
+     "src": "files/slides/history-pathology/14.jpg",
+     "lec": "History of pathology",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2319,7 +2363,14 @@ SINA.lectures["history-pathology"] = {
     "Five functions of pathology"
    ],
    "answer": 2,
-   "why": "The arrow points to: Pathology at the bedside. Greco-Roman humoral imbalance, Hippocratic observation, nosology of symptoms."
+   "why": "The arrow points to: Pathology at the bedside. Greco-Roman humoral imbalance, Hippocratic observation, nosology of symptoms.",
+   "slides": [
+    {
+     "src": "files/slides/history-pathology/16.jpg",
+     "lec": "History of pathology",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2355,7 +2406,14 @@ SINA.lectures["history-pathology"] = {
     "Pathology at the bedside"
    ],
    "answer": 2,
-   "why": "The arrow points to: Current model. Physiological and ontological causes blended by epigenetics."
+   "why": "The arrow points to: Current model. Physiological and ontological causes blended by epigenetics.",
+   "slides": [
+    {
+     "src": "files/slides/history-pathology/34.jpg",
+     "lec": "History of pathology",
+     "n": 34
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2379,7 +2437,14 @@ SINA.lectures["history-pathology"] = {
     "Heredity strikes back"
    ],
    "answer": 0,
-   "why": "The arrow points to: Illness. The patient's individual suffering, constant in time and space."
+   "why": "The arrow points to: Illness. The patient's individual suffering, constant in time and space.",
+   "slides": [
+    {
+     "src": "files/slides/history-pathology/11.jpg",
+     "lec": "History of pathology",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2391,7 +2456,44 @@ SINA.lectures["history-pathology"] = {
     "Heredity strikes back"
    ],
    "answer": 0,
-   "why": "The arrow points to: Disease. The changing medical idea about illness, involving patient, observer and illness."
+   "why": "The arrow points to: Disease. The changing medical idea about illness, involving patient, observer and illness.",
+   "slides": [
+    {
+     "src": "files/slides/history-pathology/11.jpg",
+     "lec": "History of pathology",
+     "n": 11
+    }
+   ]
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Illness against disease</strong>: <strong>illness</strong> is the patient's <strong>individual suffering</strong> — <strong>constant in time and space</strong>, patient-centred; <strong>disease</strong> is the <strong>medical idea about</strong> that illness — it <strong>changes with knowledge</strong> and involves patient, observer and illness together."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The five universal functions of pathology</strong>: <strong>explain</strong> suffering · <strong>identify</strong> the ailment (diagnosis — and defining the abnormal also defines the normal) · <strong>predict</strong> outcomes · <strong>justify</strong> treatment — the rationale usually applied <strong>post hoc</strong> · <strong>prove or refute</strong> an explanation, which is what the autopsy does."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The two families of cause</strong>: <strong>physiological</strong> — the <strong>inside</strong>, what the patient <strong>is</strong>; <strong>ontological</strong> — the <strong>outside</strong>, what the patient <strong>has</strong>. Today's model <strong>blends both</strong>, and <strong>epigenetics mixes them</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>How pathology moved to the morgue</strong>: <strong>Morgagni (1761)</strong>, “The Seats and Causes of Diseases”, with an index of <strong>diseases</strong> and an index of <strong>organic lesions</strong> — anatomical pathology is born. In the 19th century the disease concept shifts <strong>from what the patient feels to the lesion found</strong>, so “phthisis” becomes “tuberculosis”."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The microscope and the cell</strong>: from the 1830s disease is classified by <strong>tissue change</strong>; <strong>Virchow</strong> describes <strong>leukaemia (1846)</strong> and brings <strong>cell theory</strong> to pathology — after which <strong>one can have a disease without feeling sick</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Germ theory and its limit</strong>: <strong>Pasteur</strong> links bacteria to disease, <strong>Lister</strong> brings carbolic acid, <strong>Koch</strong> finds the tubercle bacillus (Nobel 1905). The 1880s triumph gives a new concept of disease as <strong>external invaders</strong> — <strong>yet infection also depends on the host, not only the invader</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Heredity strikes back</strong>: bacteriology → microscopes → cells → chromosomes → <strong>DNA (Watson and Crick, 1952; Nobel 1962)</strong>, then molecular pathology. <strong>Phrenology</strong> is the lecture's warning: a theory <strong>validated by its era</strong> and later refuted."
   }
  ],
  "cards": [
@@ -3496,7 +3598,14 @@ SINA.lectures["history-pharmacology"] = {
     "Evidence-based medicine"
    ],
    "answer": 0,
-   "why": "The arrow points to: Galenical pharmacology. Balance of humours, about 300 medications, mithridate and theriac."
+   "why": "The arrow points to: Galenical pharmacology. Balance of humours, about 300 medications, mithridate and theriac.",
+   "slides": [
+    {
+     "src": "files/slides/history-pharmacology/19.jpg",
+     "lec": "History of pharmacology",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -3544,7 +3653,14 @@ SINA.lectures["history-pharmacology"] = {
     "Apothecaries"
    ],
    "answer": 1,
-   "why": "The arrow points to: Insulin. Banting, Best, Macleod and Collip; children woke from coma; patent sold for one dollar."
+   "why": "The arrow points to: Insulin. Banting, Best, Macleod and Collip; children woke from coma; patent sold for one dollar.",
+   "slides": [
+    {
+     "src": "files/slides/history-pharmacology/31.jpg",
+     "lec": "History of pharmacology",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -3581,6 +3697,32 @@ SINA.lectures["history-pharmacology"] = {
    ],
    "answer": 0,
    "why": "The arrow points to: Thalidomide. About 10,000 children harmed; Frances Oldham Kelsey blocked US approval."
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Pharmakon means drug, remedy and poison at once</strong>. Most therapies were found <strong>empirically</strong> — observation, accident, trial and error — with the <strong>placebo effect</strong> as the constant problem, and the first principle remains “<strong>first, do no harm</strong>”."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The two ancient rationales</strong>: <strong>similia similibus curantur</strong> — <strong>like cures like</strong>, the ancestor of homeopathy — and <strong>contraria contrariis curantur</strong> — <strong>opposite cures opposite</strong>, which heals but brings side effects."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Galen founded galenical pharmacology</strong>: restoring the balance of humours with <strong>non-drug remedies</strong> (diet, lifestyle, bloodletting, baths) and about <strong>300 medications</strong>, trusting <strong>the healing power of nature</strong>. The <strong>apothecaries</strong> were the ancient pharmacists, and the trade was <strong>mostly practised by women</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Two magic bullets</strong>: <strong>penicillin</strong> — Fleming, in wide use <strong>by 1945</strong> — and <strong>insulin</strong> — <strong>Banting and Best</strong> under Macleod at Toronto in <strong>1922</strong>, with Collip's purification; the <strong>patent was sold to the university for one dollar</strong>, and the Nobel went to Banting and Macleod in 1923."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The clinical trial, built one piece at a time</strong>: <strong>1747</strong> Lind's scurvy trial · <strong>early 19th century</strong> formalisation with statistics · <strong>1900s</strong> untreated controls · <strong>1930s</strong> committees · <strong>1940s</strong> <strong>randomisation</strong> · <strong>after 1940</strong> blinding and standardisation · <strong>1947</strong> the Nuremberg Code — the road to <strong>evidence-based medicine</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Thalidomide</strong> harmed about <strong>10,000 children in 25 countries</strong>, while <strong>Frances Oldham Kelsey</strong> blocked its approval in the United States in <strong>1962</strong> — the lecture's argument that <strong>complex licensing should not be blamed for slowing innovation</strong>."
   }
  ],
  "cards": [
@@ -4741,7 +4883,14 @@ SINA.lectures["history-epidemics"] = {
     "Syphilis"
    ],
    "answer": 3,
-   "why": "The arrow points to: Syphilis. The 'French disease' of the 1490s; sexually transmitted; penicillin."
+   "why": "The arrow points to: Syphilis. The 'French disease' of the 1490s; sexually transmitted; penicillin.",
+   "slides": [
+    {
+     "src": "files/slides/history-epidemics/09.jpg",
+     "lec": "Epidemics in history",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -4753,7 +4902,14 @@ SINA.lectures["history-epidemics"] = {
     "Smallpox"
    ],
    "answer": 3,
-   "why": "The arrow points to: Smallpox. Jenner's cowpox experiment 1798; eradicated 9 December 1979."
+   "why": "The arrow points to: Smallpox. Jenner's cowpox experiment 1798; eradicated 9 December 1979.",
+   "slides": [
+    {
+     "src": "files/slides/history-epidemics/15.jpg",
+     "lec": "Epidemics in history",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -4801,7 +4957,14 @@ SINA.lectures["history-epidemics"] = {
     "COVID-19"
    ],
    "answer": 0,
-   "why": "The arrow points to: AIDS. USA 1981, first called GRID; innocent/guilty victims; antiretrovirals."
+   "why": "The arrow points to: AIDS. USA 1981, first called GRID; innocent/guilty victims; antiretrovirals.",
+   "slides": [
+    {
+     "src": "files/slides/history-epidemics/19.jpg",
+     "lec": "Epidemics in history",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -4825,7 +4988,40 @@ SINA.lectures["history-epidemics"] = {
     "Moroccan oil tragedy"
    ],
    "answer": 3,
-   "why": "The arrow points to: Moroccan oil tragedy. 1959 epidemic of four-limb paralysis, Meknes then the Rif."
+   "why": "The arrow points to: Moroccan oil tragedy. 1959 epidemic of four-limb paralysis, Meknes then the Rif.",
+   "slides": [
+    {
+     "src": "files/slides/history-epidemics/22.jpg",
+     "lec": "Epidemics in history",
+     "n": 22
+    }
+   ]
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Society reacts to an epidemic in stages</strong>: <strong>denial</strong> and delayed acceptance → <strong>panic, terror and flight</strong> → <strong>explanatory frameworks</strong> and perceived causes → <strong>control measures</strong> → resumption of normal life with new knowledge and prevention policy."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The agents and the dates</strong>: plague → <strong>Yersinia pestis</strong>, rat and flea, <strong>1348</strong> · syphilis → <strong>Treponema pallidum</strong>, 1490s · leprosy → <strong>Mycobacterium leprae</strong> · cholera → <strong>Vibrio cholerae</strong>, <strong>Snow 1854</strong>, organism 1884 · smallpox → variola, <strong>Jenner 1798</strong>, <strong>eradicated 9 December 1979</strong> · influenza <strong>1918</strong>, 25 to 100 million deaths · AIDS <strong>1981</strong>, first called GRID."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Smallpox was controlled without knowing its cause</strong>, on two observations alone: that it was <strong>inevitable</strong> and that <strong>survivors were immune</strong>. <strong>Jenner (1798)</strong> showed that <strong>cowpox protects against variola</strong> — and it became the <strong>first human disease eradicated</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Leprosy is the lecture's example of induced social prejudice</strong>: <strong>excessive isolation</strong> — leprosaria, bells — for a disease that is only <strong>mildly contagious</strong>, which is why the WHO strategy for 2016–2020 is built on <strong>anti-discrimination</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The blame pattern repeats</strong>: the plague was blamed on <strong>constellations, corrupt priests, travellers and minorities</strong>; cholera was <strong>personified in the poor and immigrants</strong>; AIDS brought “<strong>innocent against guilty victims</strong>”. <strong>Each time the stigma came before the organism</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>McKeown (1970)</strong> asked whether health workers really deserved the credit for the <strong>20th-century decline in mortality</strong> — the lecture's reminder that sanitation and living conditions may matter more than medicine. The <strong>Moroccan oil tragedy (1959)</strong> is its local case: an acute epidemic of <strong>four-limb paralysis</strong> in Meknes, then the Rif."
   }
  ],
  "cards": [
@@ -5737,7 +5933,14 @@ SINA.lectures["history-technology"] = {
     "The microscope"
    ],
    "answer": 3,
-   "why": "The arrow points to: The microscope. Van Leeuwenhoek 1670: microscopic pathology begins."
+   "why": "The arrow points to: The microscope. Van Leeuwenhoek 1670: microscopic pathology begins.",
+   "slides": [
+    {
+     "src": "files/slides/history-technology/06.jpg",
+     "lec": "History of medical technology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -5761,7 +5964,14 @@ SINA.lectures["history-technology"] = {
     "X-rays"
    ],
    "answer": 0,
-   "why": "The arrow points to: Photography. 1820s: used in teaching pathology and studying movement."
+   "why": "The arrow points to: Photography. 1820s: used in teaching pathology and studying movement.",
+   "slides": [
+    {
+     "src": "files/slides/history-technology/09.jpg",
+     "lec": "History of medical technology",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -5785,7 +5995,14 @@ SINA.lectures["history-technology"] = {
     "The microscope"
    ],
    "answer": 2,
-   "why": "The arrow points to: Neuron theory. Ramón y Cajal described synapses; Nobel 1906."
+   "why": "The arrow points to: Neuron theory. Ramón y Cajal described synapses; Nobel 1906.",
+   "slides": [
+    {
+     "src": "files/slides/history-technology/06.jpg",
+     "lec": "History of medical technology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -5834,6 +6051,28 @@ SINA.lectures["history-technology"] = {
    ],
    "answer": 3,
    "why": "The arrow points to: What is normality?. Technology revolutionised the concept of disease, e.g. hypertension."
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The stethoscope was born of modesty</strong>: <strong>Laennec</strong>, in <strong>1816</strong>, could not put his ear to a lady's chest, rolled a notebook into a cylinder, and heard the heartbeat. It became <strong>the first diagnostic instrument to gain international popularity</strong> — and with it <strong>anatomical changes could be detected in the living</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The dates to hold</strong>: <strong>1670</strong> microscope, <strong>Van Leeuwenhoek</strong> · <strong>1816</strong> stethoscope, <strong>Laennec</strong> · 1820s photography · <strong>1895</strong> X-rays, <strong>Röntgen</strong> (Nobel 1901) · <strong>1906</strong> neuron theory, <strong>Ramón y Cajal</strong> · <strong>1931</strong> electron microscope, <strong>Ruska</strong> · <strong>1975</strong> <strong>Asilomar</strong> and the recombinant DNA rules."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Asilomar (1975)</strong> gathered 140 biologists, physicians, lawyers and science writers on the <strong>responsible use of recombinant DNA</strong> — the first time a scientific community <strong>regulated itself</strong> over a technique's risks."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Technology changes the concept of disease</strong>, and the lecture's example is <strong>high blood pressure</strong>: <strong>a disease defined by an instrument</strong>. Hence its closing question — <strong>what is normality?</strong>"
+  },
+  {
+   "t": "note",
+   "html": "<strong>Laennec's own warning</strong>, dying of tuberculosis at 45 and examined with his own invention: listen <strong>not only to patients' chests but to their stories</strong>. Einstein's line beside it: “concern for man himself and his fate must always form the chief interest of all technical endeavors”."
   }
  ],
  "cards": [
@@ -6897,7 +7136,14 @@ SINA.lectures["history-surgery"] = {
     "Edwin Smith Papyrus"
    ],
    "answer": 3,
-   "why": "The arrow points to: Edwin Smith Papyrus. Egyptian surgical treatise, 48 case reports, interpreted 1930."
+   "why": "The arrow points to: Edwin Smith Papyrus. Egyptian surgical treatise, 48 case reports, interpreted 1930.",
+   "slides": [
+    {
+     "src": "files/slides/history-surgery/11.jpg",
+     "lec": "History of surgery",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6909,7 +7155,14 @@ SINA.lectures["history-surgery"] = {
     "Babylonian code"
    ],
    "answer": 3,
-   "why": "The arrow points to: Babylonian code. Malpractice law: hands cut off for harming a free man."
+   "why": "The arrow points to: Babylonian code. Malpractice law: hands cut off for harming a free man.",
+   "slides": [
+    {
+     "src": "files/slides/history-surgery/10.jpg",
+     "lec": "History of surgery",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6921,7 +7174,14 @@ SINA.lectures["history-surgery"] = {
     "Edwin Smith Papyrus"
    ],
    "answer": 2,
-   "why": "The arrow points to: Al-Zahrawi (Abulcasis). Dominated medieval surgery: bloodletting, cautery, instruments."
+   "why": "The arrow points to: Al-Zahrawi (Abulcasis). Dominated medieval surgery: bloodletting, cautery, instruments.",
+   "slides": [
+    {
+     "src": "files/slides/history-surgery/13.jpg",
+     "lec": "History of surgery",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6933,7 +7193,14 @@ SINA.lectures["history-surgery"] = {
     "Al-Zahrawi"
    ],
    "answer": 1,
-   "why": "The arrow points to: Ambroise Paré. 1510–1590, father of surgery: 'I bandage them but God heals them'."
+   "why": "The arrow points to: Ambroise Paré. 1510–1590, father of surgery: 'I bandage them but God heals them'.",
+   "slides": [
+    {
+     "src": "files/slides/history-surgery/14.jpg",
+     "lec": "History of surgery",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6957,7 +7224,14 @@ SINA.lectures["history-surgery"] = {
     "Anaesthesia"
    ],
    "answer": 2,
-   "why": "The arrow points to: Antisepsis and asepsis. Semmelweis 1847, Lister 1867, rubber gloves 1878."
+   "why": "The arrow points to: Antisepsis and asepsis. Semmelweis 1847, Lister 1867, rubber gloves 1878.",
+   "slides": [
+    {
+     "src": "files/slides/history-surgery/22.jpg",
+     "lec": "History of surgery",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6982,6 +7256,32 @@ SINA.lectures["history-surgery"] = {
    ],
    "answer": 3,
    "why": "The arrow points to: Transplantation. Kidney 1954 (Murray), heart 1967 (Barnard)."
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The word and the order of things</strong>: surgery is from the Greek for <strong>work and hand</strong> — medicine the work of the mind, surgery the work of the hand. And <strong>urgent surgery came before elective surgery</strong>: necessity before intention."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The ancient landmarks</strong>: trephinated skulls (<strong>10,000 BC</strong>) and <strong>mandibular surgery at Tafoughalt in Morocco</strong> (12,000 BC) · the <strong>Babylonian code</strong>, which <strong>cut off the surgeon's hands</strong> if a free man was harmed · the <strong>Edwin Smith Papyrus (1600 BC)</strong>, <strong>48 case reports</strong> with diagnosis and management · and <strong>al-Zahrawi (Abulcasis)</strong> in medieval times."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why physicians and surgeons were different men</strong>: physicians were <strong>university-educated scientists reading Greek</strong> who met patients after graduating; surgeons came from the <strong>barber class</strong>, were often <strong>illiterate</strong>, and were <strong>trained by apprenticeship</strong>. The colleges came late: <strong>Physicians 1518, Surgeons of England 1843</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The two challenges of modern surgery were pain and infection</strong>. <strong>Anaesthesia</strong>: <strong>ether</strong> in the 1840s gave the word, <strong>chloroform</strong> in 1845. <strong>Antisepsis</strong>: <strong>Semmelweis (1847)</strong> washing hands with chlorinated lime, <strong>Lister (1867)</strong> with carbolic acid, <strong>rubber gloves patented 1878</strong> — and <strong>asepsis came to be preferred over antisepsis</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The century of the surgeon, by firsts</strong>: <strong>1867</strong> gall-bladder operation · <strong>1889</strong> acute appendicitis described by <strong>McBurney</strong> · <strong>1909</strong> first surgeon Nobel laureate, <strong>Kocher</strong> · <strong>1952</strong> open-heart operation, <strong>Lillehei</strong> · <strong>1954</strong> kidney transplant, <strong>Murray</strong> · <strong>1967</strong> heart transplant, <strong>Barnard</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Paré's line is the lecture's summary of surgical humility</strong>: “<strong>I bandage them but God heals them</strong>” — Ambroise Paré (1510–1590), the father of surgery. <strong>Plastic surgery developed because of wars</strong>."
   }
  ],
  "cards": [
@@ -8131,7 +8431,14 @@ SINA.lectures["history-medical-art"] = {
     "Non-violent communication"
    ],
    "answer": 3,
-   "why": "The arrow points to: Non-violent communication. Observation → feeling → need → request."
+   "why": "The arrow points to: Non-violent communication. Observation → feeling → need → request.",
+   "slides": [
+    {
+     "src": "files/slides/history-medical-art/64.jpg",
+     "lec": "The art of medicine: emotions, self-care and understanding others",
+     "n": 64
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -8144,6 +8451,36 @@ SINA.lectures["history-medical-art"] = {
    ],
    "answer": 2,
    "why": "The arrow points to: The human side of care. Emotional intelligence in the service of patients and colleagues."
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The five keys to emotional intelligence</strong>: <strong>self-awareness, self-regulation, empathy, social skills and motivation</strong>. The lecture's line for the first of them: “<strong>observation is attention with intention; when we slow down to see, we begin to understand</strong>”."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three dimensions of empathy</strong>: <strong>cognitive</strong> — <strong>perspective-taking</strong>, knowing what the other thinks · <strong>emotional</strong> — <strong>standing in their shoes</strong>, feeling what they feel · <strong>behavioural</strong> — <strong>compassion</strong>, the willingness to act. <strong>Knowing is not feeling, and feeling is not yet helping</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>What an empathic reply does</strong>: it <strong>names the feeling and offers presence</strong>, without dismissal (“stop overreacting”, “just manage your time better”) and without <strong>false empathy that ends in “but you're wrong”</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Non-violent communication, in four steps</strong>: <strong>observation</strong> (what happened, without judgement) → <strong>feeling</strong> → <strong>need</strong> → <strong>request</strong>. “When you looked at your phone … I felt unheard … because I need to feel listened to … would you put it aside for ten minutes?”"
+  },
+  {
+   "t": "note",
+   "html": "<strong>The art of disagreeing</strong>: it is fine to disagree, but <strong>do not try to convince the other that you are right</strong> — <strong>try to understand how they feel, and treat their feelings as information to process</strong>. Conflicts are read with the <strong>Thomas-Kilmann</strong> model, balancing <strong>your own interests against the motivation to cooperate</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Self-regulation has a short game and a long game</strong>: <strong>short term</strong> — mindfulness, <strong>conscious breathing</strong>, postural change, <strong>sensory grounding</strong>, positive self-talk; <strong>long term</strong> — proactive thinking, <strong>emotional journaling</strong>, emotional hygiene, <strong>self-compassion</strong>. The aim is “<strong>acting rather than reacting</strong>”."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Contempt is the composite one</strong> — <strong>a mix of anger and disgust</strong>: <strong>one raised eyebrow, a sideways narrowed glance, a curled lip, the head tilted back</strong>. And the warning that goes with the whole list: <strong>a patient's expression can conceal as much as it reveals</strong>."
   }
  ],
  "cards": [
@@ -9255,7 +9592,14 @@ SINA.lectures["history-booklet"] = {
     "Ancient Egypt"
    ],
    "answer": 3,
-   "why": "The arrow points to: Ancient Egypt. Embalming gave practical knowledge of the organs, but for religious and funerary purposes, not anatomical science."
+   "why": "The arrow points to: Ancient Egypt. Embalming gave practical knowledge of the organs, but for religious and funerary purposes, not anatomical science.",
+   "slides": [
+    {
+     "src": "files/slides/history-booklet/08.jpg",
+     "lec": "History of medicine booklet: why study it, anatomy and physiology",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -9267,7 +9611,14 @@ SINA.lectures["history-booklet"] = {
     "René Descartes"
    ],
    "answer": 0,
-   "why": "The arrow points to: Ancient Greece. Surface anatomy in sculpture, little human dissection; the Hippocratic theory of the four humours."
+   "why": "The arrow points to: Ancient Greece. Surface anatomy in sculpture, little human dissection; the Hippocratic theory of the four humours.",
+   "slides": [
+    {
+     "src": "files/slides/history-booklet/08.jpg",
+     "lec": "History of medicine booklet: why study it, anatomy and physiology",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -9291,7 +9642,14 @@ SINA.lectures["history-booklet"] = {
     "Luigi Galvani"
    ],
    "answer": 0,
-   "why": "The arrow points to: Ibn al-Nafis. 13th-century Syrian physician who correctly described pulmonary circulation."
+   "why": "The arrow points to: Ibn al-Nafis. 13th-century Syrian physician who correctly described pulmonary circulation.",
+   "slides": [
+    {
+     "src": "files/slides/history-booklet/18.jpg",
+     "lec": "History of medicine booklet: why study it, anatomy and physiology",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -9303,7 +9661,14 @@ SINA.lectures["history-booklet"] = {
     "Ancient Greece"
    ],
    "answer": 2,
-   "why": "The arrow points to: Andreas Vesalius. De humani corporis fabrica (1543) revolutionised anatomical teaching."
+   "why": "The arrow points to: Andreas Vesalius. De humani corporis fabrica (1543) revolutionised anatomical teaching.",
+   "slides": [
+    {
+     "src": "files/slides/history-booklet/10.jpg",
+     "lec": "History of medicine booklet: why study it, anatomy and physiology",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -9315,7 +9680,14 @@ SINA.lectures["history-booklet"] = {
     "René Descartes"
    ],
    "answer": 1,
-   "why": "The arrow points to: William Harvey. Showed by experiment and calculation that blood circulates; the heart is a pump."
+   "why": "The arrow points to: William Harvey. Showed by experiment and calculation that blood circulates; the heart is a pump.",
+   "slides": [
+    {
+     "src": "files/slides/history-booklet/19.jpg",
+     "lec": "History of medicine booklet: why study it, anatomy and physiology",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -9327,7 +9699,14 @@ SINA.lectures["history-booklet"] = {
     "Luigi Galvani"
    ],
    "answer": 1,
-   "why": "The arrow points to: René Descartes. Mechanism and mind-body dualism; the soul meets the body at the pineal gland."
+   "why": "The arrow points to: René Descartes. Mechanism and mind-body dualism; the soul meets the body at the pineal gland.",
+   "slides": [
+    {
+     "src": "files/slides/history-booklet/19.jpg",
+     "lec": "History of medicine booklet: why study it, anatomy and physiology",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -9339,7 +9718,14 @@ SINA.lectures["history-booklet"] = {
     "William Harvey"
    ],
    "answer": 2,
-   "why": "The arrow points to: Luigi Galvani. Electrical stimulation contracts frog muscle: the start of bioelectricity."
+   "why": "The arrow points to: Luigi Galvani. Electrical stimulation contracts frog muscle: the start of bioelectricity.",
+   "slides": [
+    {
+     "src": "files/slides/history-booklet/20.jpg",
+     "lec": "History of medicine booklet: why study it, anatomy and physiology",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -9351,7 +9737,14 @@ SINA.lectures["history-booklet"] = {
     "René Descartes"
    ],
    "answer": 2,
-   "why": "The arrow points to: Bell-Magendie law. Sensory roots carry information to the cord; motor roots carry commands to muscles."
+   "why": "The arrow points to: Bell-Magendie law. Sensory roots carry information to the cord; motor roots carry commands to muscles.",
+   "slides": [
+    {
+     "src": "files/slides/history-booklet/21.jpg",
+     "lec": "History of medicine booklet: why study it, anatomy and physiology",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -9363,7 +9756,14 @@ SINA.lectures["history-booklet"] = {
     "Andreas Vesalius"
    ],
    "answer": 1,
-   "why": "The arrow points to: Claude Bernard. Founder of experimental physiology; the internal environment, basis of homeostasis."
+   "why": "The arrow points to: Claude Bernard. Founder of experimental physiology; the internal environment, basis of homeostasis.",
+   "slides": [
+    {
+     "src": "files/slides/history-booklet/22.jpg",
+     "lec": "History of medicine booklet: why study it, anatomy and physiology",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -9375,7 +9775,14 @@ SINA.lectures["history-booklet"] = {
     "Bell-Magendie law"
    ],
    "answer": 1,
-   "why": "The arrow points to: Nuremberg Code. 1947: voluntary consent becomes essential in human experimentation."
+   "why": "The arrow points to: Nuremberg Code. 1947: voluntary consent becomes essential in human experimentation.",
+   "slides": [
+    {
+     "src": "files/slides/history-booklet/23.jpg",
+     "lec": "History of medicine booklet: why study it, anatomy and physiology",
+     "n": 23
+    }
+   ]
   }
  ],
  "cards": [

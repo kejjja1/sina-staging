@@ -750,7 +750,14 @@ SINA.lectures["pathanat-intro"] = {
     "Aetiology"
    ],
    "answer": 2,
-   "why": "The arrow points to: Pathogenesis. The mechanism by which the cause produces structural and functional abnormalities."
+   "why": "The arrow points to: Pathogenesis. The mechanism by which the cause produces structural and functional abnormalities.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-intro/42.jpg",
+     "lec": "Introduction to pathology",
+     "n": 42
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -786,7 +793,14 @@ SINA.lectures["pathanat-intro"] = {
     "Clinical manifestations"
    ],
    "answer": 1,
-   "why": "The arrow points to: Anatomo-clinical diagnosis. Correlating the lesion with clinical, biological and imaging data."
+   "why": "The arrow points to: Anatomo-clinical diagnosis. Correlating the lesion with clinical, biological and imaging data.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-intro/53.jpg",
+     "lec": "Introduction to pathology",
+     "n": 53
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -798,7 +812,14 @@ SINA.lectures["pathanat-intro"] = {
     "Morphological changes"
    ],
    "answer": 1,
-   "why": "The arrow points to: Prognosis and treatment. Pathology's roles: diagnosis, prognostic evaluation, response to therapy, research."
+   "why": "The arrow points to: Prognosis and treatment. Pathology's roles: diagnosis, prognostic evaluation, response to therapy, research.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-intro/32.jpg",
+     "lec": "Introduction to pathology",
+     "n": 32
+    }
+   ]
   }
  ],
  "cards": [
@@ -1912,7 +1933,14 @@ SINA.lectures["pathanat-techniques"] = {
     "Frozen section"
    ],
    "answer": 1,
-   "why": "The arrow points to: Section cutting. Microtome sections of 3 to 5 microns floated on a warm water bath."
+   "why": "The arrow points to: Section cutting. Microtome sections of 3 to 5 microns floated on a warm water bath.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-techniques/67.jpg",
+     "lec": "Techniques in pathology",
+     "n": 67
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -4137,7 +4165,14 @@ SINA.lectures["pathanat-cell-injury"] = {
     "Calcium damage"
    ],
    "answer": 3,
-   "why": "The arrow points to: Calcium damage. Poisons mitochondria, damages proteins and DNA, activates enzymes that destroy membranes."
+   "why": "The arrow points to: Calcium damage. Poisons mitochondria, damages proteins and DNA, activates enzymes that destroy membranes.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-cell-injury/39.jpg",
+     "lec": "Cell injury: causes and pathogenesis",
+     "n": 39
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -4173,7 +4208,14 @@ SINA.lectures["pathanat-cell-injury"] = {
     "Irreversible injury"
    ],
    "answer": 0,
-   "why": "The arrow points to: Reversible injury. Membrane blebs, swollen ER and mitochondria, myelin figures."
+   "why": "The arrow points to: Reversible injury. Membrane blebs, swollen ER and mitochondria, myelin figures.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-cell-injury/41.jpg",
+     "lec": "Cell injury: causes and pathogenesis",
+     "n": 41
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6902,7 +6944,14 @@ SINA.lectures["pathanat-inflammation-acute"] = {
     "Chronic inflammation"
    ],
    "answer": 3,
-   "why": "The arrow points to: Chronic inflammation. If the agent persists: mononuclear cells and fibrosis, months to years."
+   "why": "The arrow points to: Chronic inflammation. If the agent persists: mononuclear cells and fibrosis, months to years.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-inflammation-acute/97.jpg",
+     "lec": "Acute inflammation and repair",
+     "n": 97
+    }
+   ]
   }
  ],
  "cards": [
@@ -10840,7 +10889,14 @@ SINA.lectures["pathanat-carcinogenesis"] = {
     "Carcinogenic agents"
    ],
    "answer": 0,
-   "why": "The arrow points to: Clonal expansion. Tumours are monoclonal: one damaged progenitor with a growth advantage."
+   "why": "The arrow points to: Clonal expansion. Tumours are monoclonal: one damaged progenitor with a growth advantage.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-carcinogenesis/06.jpg",
+     "lec": "Carcinogenesis and the hallmarks of cancer",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",

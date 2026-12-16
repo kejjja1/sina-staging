@@ -479,7 +479,14 @@ SINA.lectures["histo1-intro"] = {
     "Embedding"
    ],
    "answer": 2,
-   "why": "The arrow points to: Fixation. Stops autolysis and preserves structure: chemical (formaldehyde; glutaraldehyde and osmium tetroxide for electron microscopy) or physical (rapid freezing)."
+   "why": "The arrow points to: Fixation. Stops autolysis and preserves structure: chemical (formaldehyde; glutaraldehyde and osmium tetroxide for electron microscopy) or physical (rapid freezing).",
+   "slides": [
+    {
+     "src": "files/slides/histo1-intro/29.jpg",
+     "lec": "Introduction to histology",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -491,7 +498,14 @@ SINA.lectures["histo1-intro"] = {
     "Haematoxylin"
    ],
    "answer": 2,
-   "why": "The arrow points to: Embedding. Tissue is dehydrated in graded ethanol, cleared, then infiltrated with paraffin or plastic resin to make a rigid block."
+   "why": "The arrow points to: Embedding. Tissue is dehydrated in graded ethanol, cleared, then infiltrated with paraffin or plastic resin to make a rigid block.",
+   "slides": [
+    {
+     "src": "files/slides/histo1-intro/29.jpg",
+     "lec": "Introduction to histology",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -503,7 +517,14 @@ SINA.lectures["histo1-intro"] = {
     "Staining"
    ],
    "answer": 2,
-   "why": "The arrow points to: Sectioning. A microtome's steel or glass blade cuts sections 1-10 µm thick, floated on water and picked up on glass slides."
+   "why": "The arrow points to: Sectioning. A microtome's steel or glass blade cuts sections 1-10 µm thick, floated on water and picked up on glass slides.",
+   "slides": [
+    {
+     "src": "files/slides/histo1-intro/31.jpg",
+     "lec": "Introduction to histology",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -527,7 +548,14 @@ SINA.lectures["histo1-intro"] = {
     "Haematoxylin"
    ],
    "answer": 3,
-   "why": "The arrow points to: Haematoxylin. With aluminium it acts as a positively charged basic dye binding negatively charged, basophilic structures such as nucleic acids: nuclei stain blue or purple."
+   "why": "The arrow points to: Haematoxylin. With aluminium it acts as a positively charged basic dye binding negatively charged, basophilic structures such as nucleic acids: nuclei stain blue or purple.",
+   "slides": [
+    {
+     "src": "files/slides/histo1-intro/33.jpg",
+     "lec": "Introduction to histology",
+     "n": 33
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -1155,7 +1183,14 @@ SINA.lectures["histo1-epithelium"] = {
     "Transitional epithelium"
    ],
    "answer": 1,
-   "why": "The arrow points to: Simple squamous epithelium. One layer of flat cells with irregular borders; lines vessels (endothelium), lung alveoli and serous cavities (mesothelium); diffusion and filtration."
+   "why": "The arrow points to: Simple squamous epithelium. One layer of flat cells with irregular borders; lines vessels (endothelium), lung alveoli and serous cavities (mesothelium); diffusion and filtration.",
+   "slides": [
+    {
+     "src": "files/slides/histo1-epithelium/33.jpg",
+     "lec": "Epithelial tissue",
+     "n": 33
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -1167,7 +1202,14 @@ SINA.lectures["histo1-epithelium"] = {
     "Stratified squamous epithelium"
    ],
    "answer": 1,
-   "why": "The arrow points to: Simple cuboidal epithelium. One layer of cube-shaped cells; kidney tubules (with microvilli in the proximal tubule) and gland ducts; absorption and secretion."
+   "why": "The arrow points to: Simple cuboidal epithelium. One layer of cube-shaped cells; kidney tubules (with microvilli in the proximal tubule) and gland ducts; absorption and secretion.",
+   "slides": [
+    {
+     "src": "files/slides/histo1-epithelium/33.jpg",
+     "lec": "Epithelial tissue",
+     "n": 33
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -1179,7 +1221,14 @@ SINA.lectures["histo1-epithelium"] = {
     "Simple columnar epithelium"
    ],
    "answer": 3,
-   "why": "The arrow points to: Simple columnar epithelium. One layer of tall cells, often with microvilli or goblet cells; lines the digestive tract; absorption and mucus secretion."
+   "why": "The arrow points to: Simple columnar epithelium. One layer of tall cells, often with microvilli or goblet cells; lines the digestive tract; absorption and mucus secretion.",
+   "slides": [
+    {
+     "src": "files/slides/histo1-epithelium/33.jpg",
+     "lec": "Epithelial tissue",
+     "n": 33
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -1191,7 +1240,14 @@ SINA.lectures["histo1-epithelium"] = {
     "Pseudostratified columnar epithelium"
    ],
    "answer": 3,
-   "why": "The arrow points to: Pseudostratified columnar epithelium. One layer whose nuclei sit at different heights so it looks layered; ciliated with goblet cells in the respiratory passages."
+   "why": "The arrow points to: Pseudostratified columnar epithelium. One layer whose nuclei sit at different heights so it looks layered; ciliated with goblet cells in the respiratory passages.",
+   "slides": [
+    {
+     "src": "files/slides/histo1-epithelium/33.jpg",
+     "lec": "Epithelial tissue",
+     "n": 33
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -1215,7 +1271,14 @@ SINA.lectures["histo1-epithelium"] = {
     "Simple squamous epithelium"
    ],
    "answer": 0,
-   "why": "The arrow points to: Transitional epithelium (urothelium). Stratified epithelium of the urinary passages: dome-shaped surface cells when empty, flattened when stretched; a barrier to urine."
+   "why": "The arrow points to: Transitional epithelium (urothelium). Stratified epithelium of the urinary passages: dome-shaped surface cells when empty, flattened when stretched; a barrier to urine.",
+   "slides": [
+    {
+     "src": "files/slides/histo1-epithelium/33.jpg",
+     "lec": "Epithelial tissue",
+     "n": 33
+    }
+   ]
   }
  ],
  "cards": [
@@ -1789,7 +1852,14 @@ SINA.lectures["histo1-connective"] = {
     "Supporting connective tissue"
    ],
    "answer": 0,
-   "why": "The arrow points to: Connective tissue. About half of body weight; cells scattered in an extracellular matrix of fibres and ground substance; vascular except cartilage; all from mesenchyme."
+   "why": "The arrow points to: Connective tissue. About half of body weight; cells scattered in an extracellular matrix of fibres and ground substance; vascular except cartilage; all from mesenchyme.",
+   "slides": [
+    {
+     "src": "files/slides/histo1-connective/05.jpg",
+     "lec": "Connective tissue",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -1801,7 +1871,14 @@ SINA.lectures["histo1-connective"] = {
     "Supporting connective tissue"
    ],
    "answer": 1,
-   "why": "The arrow points to: Connective tissue proper. Loose (areolar) under epithelia; dense irregular with interwoven collagen (dermis, capsules); dense regular with parallel collagen (tendons, ligaments)."
+   "why": "The arrow points to: Connective tissue proper. Loose (areolar) under epithelia; dense irregular with interwoven collagen (dermis, capsules); dense regular with parallel collagen (tendons, ligaments).",
+   "slides": [
+    {
+     "src": "files/slides/histo1-connective/04.jpg",
+     "lec": "Connective tissue",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -1813,7 +1890,14 @@ SINA.lectures["histo1-connective"] = {
     "Connective tissue with special properties"
    ],
    "answer": 3,
-   "why": "The arrow points to: Connective tissue with special properties. Adipose (white and brown fat), elastic (yellow ligaments), reticular (stroma of haematopoietic and lymphoid organs) and mucous (Wharton's jelly)."
+   "why": "The arrow points to: Connective tissue with special properties. Adipose (white and brown fat), elastic (yellow ligaments), reticular (stroma of haematopoietic and lymphoid organs) and mucous (Wharton's jelly).",
+   "slides": [
+    {
+     "src": "files/slides/histo1-connective/04.jpg",
+     "lec": "Connective tissue",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -1825,7 +1909,14 @@ SINA.lectures["histo1-connective"] = {
     "Connective tissue"
    ],
    "answer": 0,
-   "why": "The arrow points to: Supporting connective tissue. Cartilage and bone, which bear load; blood is a connective tissue with a fluid matrix."
+   "why": "The arrow points to: Supporting connective tissue. Cartilage and bone, which bear load; blood is a connective tissue with a fluid matrix.",
+   "slides": [
+    {
+     "src": "files/slides/histo1-connective/04.jpg",
+     "lec": "Connective tissue",
+     "n": 4
+    }
+   ]
   }
  ],
  "cards": [
@@ -2431,7 +2522,14 @@ SINA.lectures["histo1-cartilage"] = {
     "Hyaline cartilage"
    ],
    "answer": 3,
-   "why": "The arrow points to: Hyaline cartilage. The most abundant type: homogeneous, glassy, basophilic matrix whose fine type II collagen has the same refractive index as the ground substance; isogenous groups; perichondrium except on joint surfaces."
+   "why": "The arrow points to: Hyaline cartilage. The most abundant type: homogeneous, glassy, basophilic matrix whose fine type II collagen has the same refractive index as the ground substance; isogenous groups; perichondrium except on joint surfaces.",
+   "slides": [
+    {
+     "src": "files/slides/histo1-cartilage/25.jpg",
+     "lec": "Cartilage",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2467,7 +2565,14 @@ SINA.lectures["histo1-cartilage"] = {
     "Sites of elastic cartilage"
    ],
    "answer": 2,
-   "why": "The arrow points to: Sites of hyaline cartilage. Fetal skeleton, articular surfaces, costal cartilages, trachea and most laryngeal cartilages, external nose, epiphyseal growth plates."
+   "why": "The arrow points to: Sites of hyaline cartilage. Fetal skeleton, articular surfaces, costal cartilages, trachea and most laryngeal cartilages, external nose, epiphyseal growth plates.",
+   "slides": [
+    {
+     "src": "files/slides/histo1-cartilage/23.jpg",
+     "lec": "Cartilage",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2479,7 +2584,14 @@ SINA.lectures["histo1-cartilage"] = {
     "Sites of elastic cartilage"
    ],
    "answer": 3,
-   "why": "The arrow points to: Sites of elastic cartilage. External ear (auricle), epiglottis, corniculate and cuneiform cartilages of the larynx."
+   "why": "The arrow points to: Sites of elastic cartilage. External ear (auricle), epiglottis, corniculate and cuneiform cartilages of the larynx.",
+   "slides": [
+    {
+     "src": "files/slides/histo1-cartilage/26.jpg",
+     "lec": "Cartilage",
+     "n": 26
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2491,7 +2603,14 @@ SINA.lectures["histo1-cartilage"] = {
     "Sites of elastic cartilage"
    ],
    "answer": 2,
-   "why": "The arrow points to: Sites of fibrocartilage. Intervertebral disc (annulus fibrosus), menisci of the knee, pubic symphysis, some tendon insertions; it has no perichondrium."
+   "why": "The arrow points to: Sites of fibrocartilage. Intervertebral disc (annulus fibrosus), menisci of the knee, pubic symphysis, some tendon insertions; it has no perichondrium.",
+   "slides": [
+    {
+     "src": "files/slides/histo1-cartilage/31.jpg",
+     "lec": "Cartilage",
+     "n": 31
+    }
+   ]
   }
  ],
  "cards": [
@@ -3094,7 +3213,14 @@ SINA.lectures["histo1-bone"] = {
     "Osteocytes"
    ],
    "answer": 0,
-   "why": "The arrow points to: Haversian (central) canal. Central channel of each osteon carrying blood vessels and nerves, lined by endosteum."
+   "why": "The arrow points to: Haversian (central) canal. Central channel of each osteon carrying blood vessels and nerves, lined by endosteum.",
+   "slides": [
+    {
+     "src": "files/slides/histo1-bone/37.jpg",
+     "lec": "Bone",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -3142,7 +3268,14 @@ SINA.lectures["histo1-bone"] = {
     "Haversian canal"
    ],
    "answer": 0,
-   "why": "The arrow points to: Cement line. A layer of mineralised matrix, poor in collagen, marking the outer limit of each osteon."
+   "why": "The arrow points to: Cement line. A layer of mineralised matrix, poor in collagen, marking the outer limit of each osteon.",
+   "slides": [
+    {
+     "src": "files/slides/histo1-bone/38.jpg",
+     "lec": "Bone",
+     "n": 38
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -3699,7 +3832,14 @@ SINA.lectures["histo1-blood"] = {
     "Lymphocyte"
    ],
    "answer": 1,
-   "why": "< 1%."
+   "why": "< 1%.",
+   "slides": [
+    {
+     "src": "files/slides/histo1-blood/28.jpg",
+     "lec": "Blood",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "The largest leucocyte, with a kidney-shaped nucleus, is the:",
@@ -3806,7 +3946,14 @@ SINA.lectures["histo1-blood"] = {
     "Monocyte"
    ],
    "answer": 1,
-   "why": "The arrow points to: Plasma. About 55% of blood: 90% water with electrolytes, nutrients, wastes and proteins (albumin for osmotic pressure, globulins for transport and immunity, fibrinogen for clotting)."
+   "why": "The arrow points to: Plasma. About 55% of blood: 90% water with electrolytes, nutrients, wastes and proteins (albumin for osmotic pressure, globulins for transport and immunity, fibrinogen for clotting).",
+   "slides": [
+    {
+     "src": "files/slides/histo1-blood/08.jpg",
+     "lec": "Blood",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -3854,7 +4001,14 @@ SINA.lectures["histo1-blood"] = {
     "Lymphocyte"
    ],
    "answer": 3,
-   "why": "The arrow points to: Lymphocyte. 20-45% of leucocytes; large round dark nucleus with a thin rim of pale blue cytoplasm; T cells and B cells of adaptive immunity."
+   "why": "The arrow points to: Lymphocyte. 20-45% of leucocytes; large round dark nucleus with a thin rim of pale blue cytoplasm; T cells and B cells of adaptive immunity.",
+   "slides": [
+    {
+     "src": "files/slides/histo1-blood/28.jpg",
+     "lec": "Blood",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -4521,7 +4675,14 @@ SINA.lectures["histo1-muscle"] = {
     "Sarcomere"
    ],
    "answer": 0,
-   "why": "The arrow points to: I band. Light band containing only thin (actin) filaments, bisected by the Z line; it shortens during contraction."
+   "why": "The arrow points to: I band. Light band containing only thin (actin) filaments, bisected by the Z line; it shortens during contraction.",
+   "slides": [
+    {
+     "src": "files/slides/histo1-muscle/16.jpg",
+     "lec": "Muscle tissue",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -5745,7 +5906,14 @@ SINA.lectures["histo1-git"] = {
     "Mucosa"
    ],
    "answer": 3,
-   "why": "The arrow points to: Mucosa. Lining epithelium (absorbs, secretes), lamina propria (loose CT with capillaries and most MALT) and muscularis mucosae (thin muscle for local movements)."
+   "why": "The arrow points to: Mucosa. Lining epithelium (absorbs, secretes), lamina propria (loose CT with capillaries and most MALT) and muscularis mucosae (thin muscle for local movements).",
+   "slides": [
+    {
+     "src": "files/slides/histo1-git/08.jpg",
+     "lec": "Histology of the digestive system",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -5757,7 +5925,14 @@ SINA.lectures["histo1-git"] = {
     "Muscularis externa"
    ],
    "answer": 2,
-   "why": "The arrow points to: Submucosa. Connective tissue with the larger vessels, lymphatics and nerves (submucosal plexus); elastic fibres restore shape; Brunner's glands in the duodenum."
+   "why": "The arrow points to: Submucosa. Connective tissue with the larger vessels, lymphatics and nerves (submucosal plexus); elastic fibres restore shape; Brunner's glands in the duodenum.",
+   "slides": [
+    {
+     "src": "files/slides/histo1-git/11.jpg",
+     "lec": "Histology of the digestive system",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -5769,7 +5944,14 @@ SINA.lectures["histo1-git"] = {
     "Muscularis externa"
    ],
    "answer": 3,
-   "why": "The arrow points to: Muscularis externa. Inner circular layer (squeezes, forms sphincters) and outer longitudinal layer (shortens), with the myenteric plexus between them: peristalsis."
+   "why": "The arrow points to: Muscularis externa. Inner circular layer (squeezes, forms sphincters) and outer longitudinal layer (shortens), with the myenteric plexus between them: peristalsis.",
+   "slides": [
+    {
+     "src": "files/slides/histo1-git/10.jpg",
+     "lec": "Histology of the digestive system",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -5781,7 +5963,14 @@ SINA.lectures["histo1-git"] = {
     "Muscularis externa"
    ],
    "answer": 1,
-   "why": "The arrow points to: Serosa or adventitia. Serosa = mesothelium on loose CT for intraperitoneal parts; adventitia = connective tissue blending with surroundings where there is no peritoneum."
+   "why": "The arrow points to: Serosa or adventitia. Serosa = mesothelium on loose CT for intraperitoneal parts; adventitia = connective tissue blending with surroundings where there is no peritoneum.",
+   "slides": [
+    {
+     "src": "files/slides/histo1-git/11.jpg",
+     "lec": "Histology of the digestive system",
+     "n": 11
+    }
+   ]
   }
  ],
  "cards": [
@@ -6390,7 +6579,14 @@ SINA.lectures["histo1-urinary"] = {
     "Renal corpuscle"
    ],
    "answer": 2,
-   "why": "The arrow points to: Proximal convoluted tubule. Cuboidal cells with acidophilic cytoplasm (many mitochondria), lysosomes and a microvillous brush border; bulk reabsorption."
+   "why": "The arrow points to: Proximal convoluted tubule. Cuboidal cells with acidophilic cytoplasm (many mitochondria), lysosomes and a microvillous brush border; bulk reabsorption.",
+   "slides": [
+    {
+     "src": "files/slides/histo1-urinary/23.jpg",
+     "lec": "Histology of the urinary system",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6402,7 +6598,14 @@ SINA.lectures["histo1-urinary"] = {
     "Juxtaglomerular apparatus"
    ],
    "answer": 2,
-   "why": "The arrow points to: Loop of Henle. U-shaped: thin segments lined by squamous epithelium, thick segments by low cuboidal cells; the thin descending limb is permeable to water, the ascending limb is not."
+   "why": "The arrow points to: Loop of Henle. U-shaped: thin segments lined by squamous epithelium, thick segments by low cuboidal cells; the thin descending limb is permeable to water, the ascending limb is not.",
+   "slides": [
+    {
+     "src": "files/slides/histo1-urinary/23.jpg",
+     "lec": "Histology of the urinary system",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6414,7 +6617,14 @@ SINA.lectures["histo1-urinary"] = {
     "Distal convoluted tubule"
    ],
    "answer": 3,
-   "why": "The arrow points to: Distal convoluted tubule. Shorter cuboidal cells without a brush border; aldosterone-driven Na⁺ reabsorption and K⁺ secretion; where it meets the vascular pole it forms the macula densa."
+   "why": "The arrow points to: Distal convoluted tubule. Shorter cuboidal cells without a brush border; aldosterone-driven Na⁺ reabsorption and K⁺ secretion; where it meets the vascular pole it forms the macula densa.",
+   "slides": [
+    {
+     "src": "files/slides/histo1-urinary/23.jpg",
+     "lec": "Histology of the urinary system",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6438,7 +6648,14 @@ SINA.lectures["histo1-urinary"] = {
     "Juxtaglomerular apparatus"
    ],
    "answer": 3,
-   "why": "The arrow points to: Juxtaglomerular apparatus. Macula densa (senses tubular fluid), juxtaglomerular cells of the afferent arteriole (renin granules) and extraglomerular mesangial cells."
+   "why": "The arrow points to: Juxtaglomerular apparatus. Macula densa (senses tubular fluid), juxtaglomerular cells of the afferent arteriole (renin granules) and extraglomerular mesangial cells.",
+   "slides": [
+    {
+     "src": "files/slides/histo1-urinary/19.jpg",
+     "lec": "Histology of the urinary system",
+     "n": 19
+    }
+   ]
   }
  ],
  "cards": [

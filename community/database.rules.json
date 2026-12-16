@@ -76,6 +76,37 @@
         }
       }
     },
+    "decks": {
+      "$id": {
+        ".read": "auth != null",
+        ".write": "auth != null && ((!data.exists() && newData.child('u').val() === auth.uid) || (!newData.exists() && (data.child('u').val() === auth.uid || auth.uid === 'qrz7YcpRVqQ4izBxCn5upDCg4mg1')))",
+        ".validate": "newData.hasChildren(['u', 'n', 'ti', 'lid', 'c', 't']) && newData.child('n').isString() && newData.child('n').val().length <= 24 && newData.child('lid').isString() && newData.child('lid').val().length <= 80 && newData.child('t').val() === now && root.child('lastPost/' + auth.uid).val() === now",
+        "ti": {
+          ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 90 && (auth.uid === 'qrz7YcpRVqQ4izBxCn5upDCg4mg1' || !(newData.val().matches(/(https?:|www\\.)/i) || newData.val().matches(/[a-z0-9-]+\\.(com|net|org|io|ru|xyz|ly|gl|me|co|info|app|link|site|top|click|biz|tk|live|shop|online|gg|to|cc|us|uk|fr|de|ma|gd|sh|dev|page|club|vip|win|icu|cn|in)[\\/ ]/i) || newData.val().matches(/[a-z0-9-]+\\.(com|net|org|io|ru|xyz|ly|gl|me|co|info|app|link|site|top|click|biz|tk|live|shop|online|gg|to|cc|us|uk|fr|de|ma|gd|sh|dev|page|club|vip|win|icu|cn|in)$/i)))"
+        },
+        "c": {
+          ".validate": "newData.hasChildren()",
+          "$i": {
+            ".validate": "$i.matches(/^[0-9]{1,2}$/) && newData.hasChildren(['f', 'b'])",
+            "f": {
+              ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 300 && (auth.uid === 'qrz7YcpRVqQ4izBxCn5upDCg4mg1' || !(newData.val().matches(/(https?:|www\\.)/i) || newData.val().matches(/[a-z0-9-]+\\.(com|net|org|io|ru|xyz|ly|gl|me|co|info|app|link|site|top|click|biz|tk|live|shop|online|gg|to|cc|us|uk|fr|de|ma|gd|sh|dev|page|club|vip|win|icu|cn|in)[\\/ ]/i) || newData.val().matches(/[a-z0-9-]+\\.(com|net|org|io|ru|xyz|ly|gl|me|co|info|app|link|site|top|click|biz|tk|live|shop|online|gg|to|cc|us|uk|fr|de|ma|gd|sh|dev|page|club|vip|win|icu|cn|in)$/i)))"
+            },
+            "b": {
+              ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 600 && (auth.uid === 'qrz7YcpRVqQ4izBxCn5upDCg4mg1' || !(newData.val().matches(/(https?:|www\\.)/i) || newData.val().matches(/[a-z0-9-]+\\.(com|net|org|io|ru|xyz|ly|gl|me|co|info|app|link|site|top|click|biz|tk|live|shop|online|gg|to|cc|us|uk|fr|de|ma|gd|sh|dev|page|club|vip|win|icu|cn|in)[\\/ ]/i) || newData.val().matches(/[a-z0-9-]+\\.(com|net|org|io|ru|xyz|ly|gl|me|co|info|app|link|site|top|click|biz|tk|live|shop|online|gg|to|cc|us|uk|fr|de|ma|gd|sh|dev|page|club|vip|win|icu|cn|in)$/i)))"
+            },
+            "x": {
+              ".validate": "newData.isString() && newData.val().length <= 600 && (auth.uid === 'qrz7YcpRVqQ4izBxCn5upDCg4mg1' || !(newData.val().matches(/(https?:|www\\.)/i) || newData.val().matches(/[a-z0-9-]+\\.(com|net|org|io|ru|xyz|ly|gl|me|co|info|app|link|site|top|click|biz|tk|live|shop|online|gg|to|cc|us|uk|fr|de|ma|gd|sh|dev|page|club|vip|win|icu|cn|in)[\\/ ]/i) || newData.val().matches(/[a-z0-9-]+\\.(com|net|org|io|ru|xyz|ly|gl|me|co|info|app|link|site|top|click|biz|tk|live|shop|online|gg|to|cc|us|uk|fr|de|ma|gd|sh|dev|page|club|vip|win|icu|cn|in)$/i)))"
+            },
+            "$o": {
+              ".validate": "$o === 'f' || $o === 'b' || $o === 'x'"
+            }
+          }
+        },
+        "$other": {
+          ".validate": "$other === 'u' || $other === 'n' || $other === 'ti' || $other === 'lid' || $other === 't'"
+        }
+      }
+    },
     "reports": {
       ".read": "auth.uid === 'qrz7YcpRVqQ4izBxCn5upDCg4mg1'",
       "$id": {

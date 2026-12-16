@@ -38,6 +38,8 @@
 
   /* how rare each stem is across all explanations (computed once, on first use) */
   var DF = null, NDOC = 0;
+  /* js/boot.js calls this when more subjects arrive, so word weights cover the whole year */
+  if (window.SINA) window.SINA._reasonReset = function () { DF = null; NDOC = 0; };
   function df() {
     if (DF) return DF;
     DF = {};

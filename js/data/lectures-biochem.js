@@ -3683,6 +3683,32 @@ SINA.lectures["biochem-preanalytical"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "The literature puts <strong>68% of result errors in the pre-analytical phase</strong> — everything before the sample reaches the laboratory, and mostly outside it. The analytical phase is secured by the <strong>GBEA</strong>, which is law, so applying it is mandatory."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Five steps, five chances to spoil a result</strong>: the prescription · the patient's precautions · the equipment · the sampling procedure · the transport and conservation of the sample."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Nycthemeral rhythm</strong>: cortisol peaks in the morning (<strong>5–8 h</strong>) and troughs at night (21–3 h), varying by <strong>180 to 200% of the mean</strong>. <strong>Growth hormone swings most</strong> (300–400%); TSH peaks in the evening and night, T4 in the morning. This is why the time of sampling goes on the prescription."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Never sample the perfused vein</strong> — use the opposite arm. If the infused side cannot be avoided: stop the infusion, <strong>wait 2 minutes</strong>, sample <strong>below</strong> the site with the tourniquet below it, <strong>discard a first pilot tube of 3 to 5 mL</strong>, and write on the prescription that the sample came from an infusion site and what was running."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Four patient factors</strong>: <strong>position</strong> — sample after <strong>15 minutes</strong> at rest; lying to upright raises proteins and calcium by up to <strong>20%</strong> and hormones by up to <strong>50%</strong> · <strong>activity</strong> — <strong>12 hours</strong> of rest; after a jog creatine kinase is <strong>multiplied by about 4</strong> · <strong>fasting</strong> — at least <strong>8 hours</strong>, sampled <strong>between 7 and 9 a.m.</strong>; a meal raises triglycerides by <strong>10 to 21%</strong> · <strong>stress</strong> — prolactin, adrenaline and cortisol."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Normal values that are not pathology</strong>: <strong>ALP is higher in children</strong> (growing bone) and <strong>in pregnancy</strong> (heat-stable placental isoenzyme); in pregnancy <strong>proteins fall by haemodilution</strong> and <strong>iron and ferritin fall</strong> to meet the fetus's needs. An <strong>opalescent serum</strong> that is not marked “non-fasting” is read as pathological."
+  }
+ ],
  "cards": [
   {
    "id": "c0",
@@ -7273,6 +7299,36 @@ SINA.lectures["biochem-adrenal-medulla"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The synthesis chain</strong>: phenylalanine → tyrosine → <strong>dopa</strong> → dopamine → noradrenaline → adrenaline. <strong>Tyrosine hydroxylase is the rate-limiting, feedback-controlled step</strong>; <strong>PNMT</strong> makes the last one, adrenaline."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Adrenaline is 80% of what the medulla secretes</strong>, but <strong>plasma noradrenaline is higher</strong>, because most of it spills over from sympathetic nerve endings rather than the gland."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The medulla is a sympathetic ganglion with endocrine evolution</strong>: it comes from the <strong>neural crest</strong>, its chromaffin cells sit in clusters around capillaries, and its catecholamines are also neurotransmitters."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The receptor map</strong>: <strong>β1</strong> heart (rate and force), lipolysis, renin · <strong>β2</strong> hepatic glycogenolysis and smooth muscle relaxation (bronchi, gut, uterus, bladder) · <strong>α1</strong> vasoconstriction, sphincter contraction, <strong>mydriasis</strong> (iris dilator) · <strong>α2</strong> inhibits noradrenaline release at the axon terminal."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Catabolism and the 24-hour urine</strong>: <strong>COMT</strong> methylates about <strong>70%</strong> (circulating catecholamines), <strong>MAO</strong> deaminates about <strong>20%</strong> (noradrenaline at nerve endings). In the urine: <strong>VMA 80%</strong> (2 to 4 mg), metanephrine and normetanephrine 10 to 15%, free catecholamines 5%."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Pheochromocytoma against neuroblastoma</strong>: <strong>benign in 90%</strong>, adrenal in 90%, adults 20 to 50, hypertension permanent in 70% — first-line <strong>plasma metanephrine and normetanephrine</strong>. Against: <strong>malignant</strong>, early childhood, one third adrenal, first-line <strong>24-hour urine</strong> for dopamine and VMA, with <strong>NSE</strong> as the marker."
+  },
+  {
+   "t": "note",
+   "html": "Potassium gives a <strong>brief rise then hypokalaemia</strong>, because β2 drives K⁺ into the cells. (The slide says hyperkalaemia.) Glycaemia rises through <strong>hepatic</strong> glycogenolysis — muscle glycogen releases no glucose."
+  }
+ ],
  "cards": [
   {
    "id": "c0",
@@ -7512,7 +7568,14 @@ SINA.lectures["biochem-insulin"] = {
     "kind": "past",
     "paper": "biochem-kamal-midterm",
     "label": "Pr Kamal midterm (student recall)"
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/03.jpg",
+     "lec": "Insulin",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "About the nature of insulin:",
@@ -7545,7 +7608,14 @@ SINA.lectures["biochem-insulin"] = {
     "Insulin - peptide hormone"
    ],
    "level": "recall",
-   "sec": "s0"
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/03.jpg",
+     "lec": "Insulin",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Energy substrates whose regulation depends largely on insulin:",
@@ -7578,7 +7648,14 @@ SINA.lectures["biochem-insulin"] = {
     "Insulin - energy substrates regulated"
    ],
    "level": "recall",
-   "sec": "s0"
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/03.jpg",
+     "lec": "Insulin",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Insulin secretion depends on:",
@@ -7611,7 +7688,14 @@ SINA.lectures["biochem-insulin"] = {
     "Insulin secretion - nutritional status and activity"
    ],
    "level": "recall",
-   "sec": "s0"
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/03.jpg",
+     "lec": "Insulin",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "The storage sites of dietary glucose:",
@@ -7644,7 +7728,14 @@ SINA.lectures["biochem-insulin"] = {
     "Dietary glucose - storage sites"
    ],
    "level": "recall",
-   "sec": "s0"
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/03.jpg",
+     "lec": "Insulin",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "A total absence of insulin:",
@@ -7730,7 +7821,14 @@ SINA.lectures["biochem-insulin"] = {
     "Pancreas histology - beta cells stain red"
    ],
    "level": "recall",
-   "sec": "s0"
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/04.jpg",
+     "lec": "Insulin",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "The structure of insulin includes:",
@@ -7769,7 +7867,14 @@ SINA.lectures["biochem-insulin"] = {
     "kind": "mock",
     "paper": "biochem-mock-2026",
     "label": "Mock exam 2026"
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/05.jpg",
+     "lec": "Insulin",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "The insulin molecule:",
@@ -7980,7 +8085,14 @@ SINA.lectures["biochem-insulin"] = {
     "Proinsulin - three chains and disulphide bridges"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/06.jpg",
+     "lec": "Insulin",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "The proinsulin-containing secretory granules:",
@@ -8012,7 +8124,14 @@ SINA.lectures["biochem-insulin"] = {
     "Secretory granules - await post-prandial hyperglycaemia"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/06.jpg",
+     "lec": "Insulin",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Stimuli of the insulin secretory granules named in the lecture:",
@@ -8044,7 +8163,14 @@ SINA.lectures["biochem-insulin"] = {
     "Secretory granules - stimuli glucose and glucagon"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/07.jpg",
+     "lec": "Insulin",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "C-peptide is freed from proinsulin by:",
@@ -8143,7 +8269,14 @@ SINA.lectures["biochem-insulin"] = {
     "Beta cell - secretes insulin and C-peptide"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/07.jpg",
+     "lec": "Insulin",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "C-peptide originates from:",
@@ -8171,7 +8304,14 @@ SINA.lectures["biochem-insulin"] = {
     "C-peptide - origin from proinsulin"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/07.jpg",
+     "lec": "Insulin",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "A patient on insulin injections needs an estimate of his own beta-cell secretion. The useful marker:",
@@ -8231,7 +8371,14 @@ SINA.lectures["biochem-insulin"] = {
     "Insulin secretion - glucose entry and ATP"
    ],
    "level": "recall",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/08.jpg",
+     "lec": "Insulin",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "In the beta cell, the rise in ATP inhibits:",
@@ -8259,7 +8406,14 @@ SINA.lectures["biochem-insulin"] = {
     "Insulin secretion - ATP inhibits K+ release"
    ],
    "level": "recall",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/08.jpg",
+     "lec": "Insulin",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "In the beta cell, the step that directly follows membrane depolarisation:",
@@ -8287,7 +8441,14 @@ SINA.lectures["biochem-insulin"] = {
     "Insulin secretion - depolarisation opens VDCC"
    ],
    "level": "recall",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/08.jpg",
+     "lec": "Insulin",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Intracellular calcium in the beta cell:",
@@ -8347,7 +8508,14 @@ SINA.lectures["biochem-insulin"] = {
     "Insulin secretion - sequence of events"
    ],
    "level": "understanding",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/08.jpg",
+     "lec": "Insulin",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "The binding of insulin to its receptor at the level of the Langerhans beta cell of the pancreas:",
@@ -8386,7 +8554,14 @@ SINA.lectures["biochem-insulin"] = {
     "kind": "past",
     "paper": "biochem-final-2324",
     "label": "Final exam 2023-24"
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/09.jpg",
+     "lec": "Insulin",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "A drug closes the ATP-dependent potassium channels of the beta cell. Expected effects:",
@@ -8419,7 +8594,14 @@ SINA.lectures["biochem-insulin"] = {
     "Insulin secretion - K+ channel closure and depolarisation"
    ],
    "level": "application",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/08.jpg",
+     "lec": "Insulin",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "During its metabolism, insulin inhibits:",
@@ -8489,7 +8671,14 @@ SINA.lectures["biochem-insulin"] = {
     "Insulin action - carbohydrate metabolism"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/10.jpg",
+     "lec": "Insulin",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Pathways that insulin activates in both the liver and the muscles:",
@@ -8521,7 +8710,14 @@ SINA.lectures["biochem-insulin"] = {
     "Insulin action - liver and muscle pathways"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/10.jpg",
+     "lec": "Insulin",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Hepatic processes inhibited by insulin:",
@@ -8554,7 +8750,14 @@ SINA.lectures["biochem-insulin"] = {
     "Insulin action - hepatic glucose output"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/10.jpg",
+     "lec": "Insulin",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "The large consumers of glucose named in the lecture:",
@@ -8586,7 +8789,14 @@ SINA.lectures["biochem-insulin"] = {
     "Glucose consumers - liver and muscles"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/10.jpg",
+     "lec": "Insulin",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Insulin:",
@@ -8620,7 +8830,14 @@ SINA.lectures["biochem-insulin"] = {
     "kind": "mock",
     "paper": "biochem-mock-2026",
     "label": "Mock exam 2026"
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/11.jpg",
+     "lec": "Insulin",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "A man ate a carbohydrate-rich meal two hours ago. In his liver, insulin now:",
@@ -8717,7 +8934,14 @@ SINA.lectures["biochem-insulin"] = {
     "Insulin action - glycogenolysis inhibition site"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/10.jpg",
+     "lec": "Insulin",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Insulin and gluconeogenesis:",
@@ -8782,7 +9006,14 @@ SINA.lectures["biochem-insulin"] = {
     "Insulin action - muscle"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/12.jpg",
+     "lec": "Insulin",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "A patient receives too much insulin and his blood glucose falls. Insulin actions that explain the fall:",
@@ -8815,7 +9046,14 @@ SINA.lectures["biochem-insulin"] = {
     "Insulin excess - mechanisms of hypoglycaemia"
    ],
    "level": "application",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/10.jpg",
+     "lec": "Insulin",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Insulin actions:",
@@ -8852,7 +9090,14 @@ SINA.lectures["biochem-insulin"] = {
     "kind": "past",
     "paper": "biochem-kamal-midterm",
     "label": "Pr Kamal midterm (student recall)"
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/11.jpg",
+     "lec": "Insulin",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Action of insulin on the adipocyte:",
@@ -8885,7 +9130,14 @@ SINA.lectures["biochem-insulin"] = {
     "Insulin action - adipocyte"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/11.jpg",
+     "lec": "Insulin",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Glucose entering the adipocyte under insulin is converted into:",
@@ -8913,7 +9165,14 @@ SINA.lectures["biochem-insulin"] = {
     "Insulin action - glucose to acetyl-CoA in fat"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/11.jpg",
+     "lec": "Insulin",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Action of insulin on protein metabolism:",
@@ -8946,7 +9205,14 @@ SINA.lectures["biochem-insulin"] = {
     "Insulin action - protein metabolism"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/12.jpg",
+     "lec": "Insulin",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "On sodium metabolism, insulin:",
@@ -8974,7 +9240,14 @@ SINA.lectures["biochem-insulin"] = {
     "Insulin action - glucose-sodium co-transport"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/12.jpg",
+     "lec": "Insulin",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Storage actions of insulin:",
@@ -9040,7 +9313,14 @@ SINA.lectures["biochem-insulin"] = {
     "Insulin - gene expression activation"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/13.jpg",
+     "lec": "Insulin",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Regarding insulin:",
@@ -9204,7 +9484,14 @@ SINA.lectures["biochem-insulin"] = {
     "Beta cell - granules, VDCC and insulin receptor"
    ],
    "level": "recall",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/08.jpg",
+     "lec": "Insulin",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Biological diagnosis of diabetes:",
@@ -9237,7 +9524,14 @@ SINA.lectures["biochem-insulin"] = {
     "Diabetes - diagnostic tests"
    ],
    "level": "recall",
-   "sec": "s4"
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/14.jpg",
+     "lec": "Insulin",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "HbA1c:",
@@ -9270,7 +9564,14 @@ SINA.lectures["biochem-insulin"] = {
     "HbA1c - HPLC and haemoglobinopathy"
    ],
    "level": "recall",
-   "sec": "s4"
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/14.jpg",
+     "lec": "Insulin",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Fructosamines:",
@@ -9303,7 +9604,14 @@ SINA.lectures["biochem-insulin"] = {
     "Fructosamines - alternative in haemoglobinopathy"
    ],
    "level": "recall",
-   "sec": "s4"
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/14.jpg",
+     "lec": "Insulin",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Monitoring intervals in a treated diabetic patient:",
@@ -9335,7 +9643,14 @@ SINA.lectures["biochem-insulin"] = {
     "Diabetes monitoring - test intervals"
    ],
    "level": "recall",
-   "sec": "s4"
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/14.jpg",
+     "lec": "Insulin",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "A treated diabetic patient's HbA1c gives information on:",
@@ -9396,7 +9711,14 @@ SINA.lectures["biochem-insulin"] = {
     "Diabetes monitoring - test list"
    ],
    "level": "recall",
-   "sec": "s4"
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/14.jpg",
+     "lec": "Insulin",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Renal follow-up of a diabetic patient, as listed in the lecture:",
@@ -9428,7 +9750,14 @@ SINA.lectures["biochem-insulin"] = {
     "Diabetes monitoring - kidney tests"
    ],
    "level": "recall",
-   "sec": "s4"
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/14.jpg",
+     "lec": "Insulin",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Reactive strips used by a diabetic patient for self-monitoring detect:",
@@ -9486,7 +9815,14 @@ SINA.lectures["biochem-insulin"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/14.jpg",
+     "lec": "Insulin",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "A diabetic patient's HPLC run for HbA1c reveals an abnormal haemoglobin. His glycaemic control is best followed with:",
@@ -9514,7 +9850,14 @@ SINA.lectures["biochem-insulin"] = {
     "Fructosamines - alternative in haemoglobinopathy"
    ],
    "level": "vignette",
-   "sec": "s4"
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/14.jpg",
+     "lec": "Insulin",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "A 50-year-old has a fasting blood glucose of 1.18 g/L. The lecture's test for a pre-diabetic state:",
@@ -9542,7 +9885,14 @@ SINA.lectures["biochem-insulin"] = {
     "Pre-diabetes - induced hyperglycaemia per os"
    ],
    "level": "vignette",
-   "sec": "s4"
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/14.jpg",
+     "lec": "Insulin",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Normal fasting blood glucose, as noted on the diabetes slide:",
@@ -9957,6 +10307,32 @@ SINA.lectures["biochem-insulin"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "Insulin is the <strong>only hypoglycaemic hormone</strong>, made by the <strong>beta cells of the islets of Langerhans</strong>. Chain <strong>A has 21 amino acids</strong>, chain <strong>B has 30</strong>, held by <strong>two interchain and one intrachain disulphide bridges</strong>; the gene sits on the <strong>short arm of chromosome 11</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "The <strong>C-peptide</strong> is cut out of proinsulin and secreted with the insulin, mole for mole. <strong>Injected insulin carries none</strong>, so <strong>plasma C-peptide measures what a treated patient still makes themselves</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The secretion cascade</strong>: glucose enters → metabolism raises <strong>ATP</strong> → <strong>K-ATP channels close</strong> → the membrane depolarises → <strong>voltage-gated Ca²⁺ channels open</strong> → intracellular Ca²⁺ rises → exocytosis. A drug that closes the same K⁺ channels does the same thing."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Insulin stores fuel and blocks its release</strong>. Activates: glycogenesis, glycolysis, the pentose phosphate pathway, triglyceride synthesis, amino acid uptake. Inhibits: <strong>gluconeogenesis, glycogenolysis, lipolysis</strong> and protein catabolism. Without it, free fatty acids reach the liver and become <strong>ketone bodies</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>What is measured, and how often</strong>: <strong>HbA1c</strong> every <strong>2 to 3 months</strong> (the mean glycaemia of that period), <strong>fructosamines</strong> every <strong>15 days</strong> when a haemoglobinopathy makes HbA1c unusable, glycosuria above the renal threshold of <strong>1.7 g/L</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The glucose thresholds</strong>: normal fasting <strong>0.70 to 1.10 g/L</strong>, pre-diabetic <strong>1.10 to 1.25</strong>, and by the standard criterion <strong>diabetes at a fasting glucose of 1.26 g/L or more, twice</strong>."
   }
  ],
  "cards": [
@@ -13717,6 +14093,36 @@ SINA.lectures["biochem-hepatic"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Three syndromes, three sets of tests</strong>: <strong>cytolysis</strong> → AST, ALT, LDH · <strong>cholestasis</strong> → ALP, GGT, bilirubin · <strong>hepatocellular insufficiency</strong> → ammonium, albumin, coagulation factors. The tests are <strong>sensitive but not specific</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>AST against ALT</strong>: <strong>ALT is the more liver-specific</strong>; AST sits mainly in heart and muscle and rises alone in infarction or muscle damage. Reference AST <strong>under 45 IU/L in men, under 35 in women</strong>. <strong>Avoid haemolysis</strong> — red cells hold about <strong>20 times</strong> the plasma AST."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The liver in numbers</strong>: <strong>1.5 kg</strong>, afferent flow <strong>1500 mL/min</strong> — <strong>75% portal vein, 25% hepatic artery</strong> — and about <strong>1 L of bile a day</strong>, stored in the gallbladder between meals behind a closed sphincter of Oddi and released when <strong>CCK</strong> contracts it."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Cholestasis, read in two directions</strong>. What is missing from the gut: <strong>steatorrhoea</strong>, malabsorption of <strong>vitamins A, D, E and K</strong> with a bleeding tendency, pale stools. What backs up into the blood: bile acids → <strong>pruritus</strong>, conjugated bilirubin → <strong>jaundice</strong>, cholesterol → can <strong>double</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>GGT is the most sensitive indicator</strong> of liver and bile duct disease, and an <strong>isolated rise means chronic alcoholism</strong>. <strong>ALP</strong> is physiologically high in children and adolescents (bone fraction up to <strong>90%</strong>) and in pregnancy <strong>from week 20</strong>, normal again 2 to 3 weeks after delivery."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Bilirubin</strong>: the one pre-analytical rule is to <strong>protect the sample from light</strong>, because it photo-oxidises. Jaundice becomes visible in the <strong>conjunctiva above 30 µmol/L</strong> and in the <strong>skin above 50 µmol/L</strong>. Total 2–10 mg/L, conjugated 0–2."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three tests of what the liver still does</strong>: <strong>ammonium</strong> 0.3–0.7 mg/L (the liver is the only site of urea synthesis) · <strong>albumin</strong> 35–50 g/L, <strong>made only by the liver</strong> · <strong>prothrombin time</strong>, prolonged both by insufficiency and by cholestasis — <strong>3 seconds over means a risk of haemorrhage</strong>. The vitamin K-dependent factors are <strong>II, VII, IX and X</strong>."
   }
  ],
  "cards": [
@@ -19648,6 +20054,36 @@ SINA.lectures["biochem-steroids"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>All four types come from cholesterol</strong>, through the one precursor <strong>pregnenolone</strong>. Which steroid a tissue makes is decided by <strong>its enzyme equipment</strong>, not by the precursor."
+  },
+  {
+   "t": "note",
+   "html": "<strong>One zone, one product</strong>: <strong>glomerulosa</strong> is the <strong>only</strong> site of mineralocorticoids (aldosterone); <strong>fasciculata</strong> the <strong>only</strong> site of cortisol; <strong>reticularis</strong> makes androgens from <strong>DHEA</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Classification by carbons</strong>: <strong>C18 oestrogens</strong> — E1 oestrone (menopause), <strong>E2 oestradiol</strong> (the genitally active woman), E3 oestriol (<strong>pregnancy only</strong>, feto-placental unit) · <strong>C19 androgens</strong> — DHEA, androstenedione, testosterone, DHT · <strong>C21</strong> — progesterone, cortisol, aldosterone."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The key enzyme</strong> is <strong>cholesterol 20-22 desmolase</strong>, which cuts cholesterol to pregnenolone in the mitochondria. <strong>ACTH</strong> stimulates it in the adrenal cortex, <strong>LH and FSH</strong> in the gonads."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>21-hydroxylase deficiency</strong>: 17α-OH progesterone cannot go on, so it <strong>accumulates and is diverted into androgens</strong>. No cortisol means <strong>no negative feedback</strong> → ACTH is hypersecreted → the cortex <strong>hypertrophies</strong>. Signs: <strong>ambiguous genitalia in a newborn girl</strong>, early virilisation in boys, and <strong>dehydration that does not answer rehydration</strong> because aldosterone is missing and sodium is lost."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The two block comparison</strong>: <strong>21-hydroxylase</strong> accumulates 17α-OH progesterone and loses salt, so the <strong>blood pressure is low</strong>; <strong>11β-hydroxylase</strong> accumulates <strong>DOC</strong>, so the <strong>blood pressure is high</strong>. Both raise the androgens."
+  },
+  {
+   "t": "note",
+   "html": "Cortisol output is about <strong>20 mg a day</strong>. <strong>11β-dehydrogenase turns it into cortisone, which is inactive</strong> — mainly in the kidney — and cortisone is anti-inflammatory only once it is turned back into cortisol."
+  }
+ ],
  "cards": [
   {
    "id": "c0",
@@ -21838,7 +22274,14 @@ SINA.lectures["biochem-cardiac"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem-cardiac/10.jpg",
+     "lec": "Cardiac biochemical exploration",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "A 68-year-old man with chronic heart failure had a BNP of 420 pg/ml in the hospital laboratory in March. In June his family doctor sends an NT-proBNP to a private laboratory: 1,150 pg/ml. He says he feels no worse. What can be concluded about his heart failure?",
@@ -22013,6 +22456,36 @@ SINA.lectures["biochem-cardiac"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Three questions, three markers</strong>: is this an infarction → <strong>troponins T and I</strong> · is this heart failure → <strong>BNP or NT-proBNP</strong> · what is the coronary risk → <strong>ultrasensitive CRP</strong>. The five old markers (myoglobin, CPK, CK-MB, ASAT, LDH) are <strong>no longer routine</strong> because none is specific."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Only two of the three subunits are useful</strong>: troponin T and troponin I each have a cardiac isoform (cTnT, cTnI); <strong>troponin C has a single isoform common to all striated muscle</strong>, so it has no place in cardiology."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Troponin kinetics</strong>: rises at <strong>2 hours</strong> on a hypersensitive assay, <strong>4 hours</strong> on a classic one; peaks around the <strong>14th hour</strong>; stays high <strong>75 to 140 hours for cTnI</strong> and <strong>more than ten days for cTnT</strong> — which is what allows the infarction to be followed. <strong>A negative test taken too early excludes nothing</strong>: repeat it."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>A raised troponin is not always ischaemia</strong>: myocarditis, drug toxicity and chemotherapy, acute ventricular failure and pericarditis all raise it. Read it with the chest pain and the ECG."
+  },
+  {
+   "t": "note",
+   "html": "<strong>BNP against NT-proBNP</strong>: both come from proBNP and have the <strong>same diagnostic value</strong>, but <strong>BNP is the active one</strong> — diuretic, natriuretic, vasodilator, opposing the renin-angiotensin-aldosterone system — and <strong>NT-proBNP is the inactive fragment</strong>. Both rise <strong>with age</strong> and in women, and are <strong>lower in overweight people</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>CRP in acute inflammation</strong>: rises at <strong>6 to 7 hours</strong>, peaks at <strong>48 to 72 hours</strong>, back under 6 mg/L after a week. A level that <strong>stays below 10 mg/L</strong> once the inflammation has settled means dull persistent inflammation and <strong>cardiovascular risk</strong> — and only the <strong>ultrasensitive</strong> assay can measure down there."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Follow one patient with one assay in one laboratory</strong>: troponin assays are <strong>not standardised</strong>, and the same caution applies to the natriuretic peptides, where renal insufficiency also interferes with NT-proBNP."
   }
  ],
  "cards": [
@@ -25715,6 +26188,36 @@ SINA.lectures["biochem-renal"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Creatinine against urea</strong>: creatinine is the catabolite of muscle creatine and is <strong>independent of diet and hydration</strong>, which is why it is the main filtration parameter. <strong>Urea</strong> depends on diuresis, fluid intake, dietary protein and catabolism as well as the GFR."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Cystatin C</strong> is made by all cells and is <strong>little affected by age, sex or muscle mass</strong>. It is more accurate than creatinine but costs more, so it is second-line: <strong>low muscle mass</strong> (children, cirrhotics, the elderly, the malnourished), <strong>early acute renal failure</strong>, and tubulopathies."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Osmolality</strong> = <strong>[(Na + K) × 2] + urea + glucose</strong>, everything in mmol/L, giving <strong>290 ± 5 mOsm/L</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Hyperkalaemia is common in acute renal failure</strong> — the kidney cannot excrete it and the acidosis shifts it out of the cells. <strong>Above 6.5 mmol/L the vital prognosis is engaged</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Urine volumes</strong>: normal diuresis <strong>0.75 to 2 L</strong> · polyuria <strong>over 2.5 L</strong> · oliguria <strong>under 0.6 L</strong> · anuria <strong>under 0.1 L</strong>. <strong>A normal diuresis does not mean normal renal function</strong>: water excretion can hold up while filtration falls."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Proteinuria</strong>: physiological <strong>50 to 150 mg/24 h</strong>; pathological <strong>over 150 mg/24 h and permanent</strong>. <strong>Microalbuminuria, 30 to 300 mg/24 h</strong>, sits between the two: it signals glomerular damage and <strong>predicts nephropathy</strong>, notably in diabetes."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Clearance = U × V / P</strong>. Normal creatinine clearance <strong>130 ± 20 mL/min in men, 110 ± 20 in women</strong>, related to 1.73 m². <strong>The main error is the urine collection</strong>: an incomplete 24 hours gives a falsely low result, which is why formulas such as MDRD have replaced it. By clearance: <strong>50–70 moderate, 20–50 significant, 5–20 severe, under 5 end stage</strong>."
   }
  ],
  "cards": [
@@ -29434,7 +29937,14 @@ SINA.lectures["biochem-spe"] = {
     "SPE diagram - albumin"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-spe/13.jpg",
+     "lec": "Serum protein electrophoresis",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -31201,6 +31711,28 @@ SINA.lectures["biochem-spe"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The liver makes every serum protein except the gamma globulins</strong>, which come from lymphoid tissue — which is why a change in one fraction points at the organ behind it. <strong>PEP orients; it does not confirm</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why everything runs one way</strong>: proteins are <strong>amphoteric</strong>, and the buffer is <strong>alkaline, pH 8.2 to 8.6</strong>, so <strong>every serum protein is an anion</strong> and all migrate <strong>towards the anode</strong>. <strong>Albumin goes fastest and farthest</strong>; the <strong>gamma globulins stay nearest the cathode</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Serum, never plasma</strong>: plasma keeps <strong>fibrinogen</strong>, which is then read as an <strong>extra band</strong>. <strong>Never a haemolysed serum</strong> either: the haemoglobin, absent from normal serum, gives another extra band — and haemolysis is a fault of the sampling, not of the patient."
+  },
+  {
+   "t": "note",
+   "html": "If the analysis is deferred, keep the blood at <strong>4 °C for up to one week</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The gel run</strong>: serum deposited on the alkaline buffer, migration of about <strong>20 minutes</strong>, staining with <strong>amido black</strong>, giving <strong>five fractions</strong> on agarose, read by a <strong>densitometer</strong> — the optical density of each band is proportional to the percentage of protein in it, drawn as a peak."
   }
  ],
  "cards": [
@@ -35240,7 +35772,14 @@ SINA.lectures["biochem-lipids"] = {
     "Lipoprotein pathway diagram - Chylomicron remnants"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-lipids/17.jpg",
+     "lec": "Exploration of a lipid anomaly",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -35269,7 +35808,14 @@ SINA.lectures["biochem-lipids"] = {
     "Lipoprotein pathway diagram - IDL to LDL"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-lipids/17.jpg",
+     "lec": "Exploration of a lipid anomaly",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -35686,6 +36232,36 @@ SINA.lectures["biochem-lipids"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>One gradient explains the table</strong>: from <strong>chylomicrons to HDL</strong> the particles get <strong>less fatty, smaller and denser</strong>. Chylomicrons have the greatest diameter and the lowest density; <strong>HDL is the densest</strong>. IDL sits between VLDL and LDL."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Apoproteins do two jobs</strong>: structural (they keep the complex soluble) and metabolic (they bind receptors and activate enzymes). <strong>Apo AI activates LCAT</strong>, which esterifies HDL cholesterol. <strong>Apo B100</strong> marks VLDL and LDL, <strong>apo B48</strong> the chylomicrons."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The two cascades</strong>: <strong>lipoprotein lipase</strong>, on the capillary endothelium, strips the triglycerides from chylomicrons and VLDL. Chylomicrons become <strong>remnants</strong>, cleared by hepatic <strong>apo B/E receptors</strong>; VLDL become <strong>IDL</strong>, which hepatic triglyceride lipase turns into <strong>LDL</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why HDL is the good one</strong>: it captures free cholesterol and <strong>esterifies it with LCAT</strong>, so free cholesterol cannot accumulate in the vascular lumen — then unloads to the liver or to steroidogenic tissue. <strong>LDL</strong> does the opposite journey, into the liver and the peripheral tissues."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Sampling rules that change the result</strong>: fast of <strong>at least 12 hours</strong>, <strong>15 minutes</strong> of rest, and <strong>far from any acute condition</strong> — after a myocardial infarction, <strong>wait 3 to 4 months</strong>. Report the <strong>serum appearance</strong>: clear is normal; <strong>lactescent with a creamy layer</strong> = chylomicrons; <strong>cloudy</strong> = VLDL or IDL; cloudy <strong>with</strong> a creamy supernatant = both."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Friedewald</strong>: <strong>LDL = total cholesterol − HDL − TG/5</strong> in g/L (or TG/2.2 in mmol/L). <strong>Valid only below 3.5 g/L of triglycerides</strong> (4 mmol/L); above that, measure the LDL or use Planella's formula."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Fredrickson in one line</strong>: <strong>I</strong> chylomicrons (familial LPL deficiency) · <strong>IIa</strong> LDL (familial hypercholesterolaemia) · <strong>IIb</strong> LDL + VLDL · <strong>III</strong> IDL and remnants · <strong>IV</strong> VLDL · <strong>V</strong> VLDL + chylomicrons."
   }
  ],
  "cards": [
@@ -36160,7 +36736,14 @@ SINA.lectures["biochem-calcium"] = {
     "Calcium - biological roles"
    ],
    "level": "recall",
-   "sec": "s0"
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/03.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Phosphorus is involved in:",
@@ -36193,7 +36776,14 @@ SINA.lectures["biochem-calcium"] = {
     "Phosphorus - biological roles"
    ],
    "level": "recall",
-   "sec": "s0"
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/03.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "The most obvious role shared by calcium and phosphorus:",
@@ -36221,7 +36811,14 @@ SINA.lectures["biochem-calcium"] = {
     "Calcium and phosphorus - skeletal mineral load"
    ],
    "level": "recall",
-   "sec": "s0"
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/03.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Calcium and phosphorus metabolisms:",
@@ -36253,7 +36850,14 @@ SINA.lectures["biochem-calcium"] = {
     "Calcium-phosphate metabolism - linked regulation"
    ],
    "level": "recall",
-   "sec": "s0"
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/04.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "The hormones that regulate the calcium-phosphate balance:",
@@ -36318,7 +36922,14 @@ SINA.lectures["biochem-calcium"] = {
     "Phosphocalcic metabolism - organs involved"
    ],
    "level": "recall",
-   "sec": "s0"
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/23.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "The exploration of phosphocalcic metabolism:",
@@ -36350,7 +36961,14 @@ SINA.lectures["biochem-calcium"] = {
     "Phosphocalcic exploration - indications"
    ],
    "level": "recall",
-   "sec": "s0"
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/23.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "Calcium needs:",
@@ -36383,7 +37001,14 @@ SINA.lectures["biochem-calcium"] = {
     "Calcium needs - dietary sources"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/05.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Calcium needs increase to 1.2 g/d in:",
@@ -36416,7 +37041,14 @@ SINA.lectures["biochem-calcium"] = {
     "Calcium needs - periods of increase"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/05.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "The most important electrolyte of the body by mass:",
@@ -36444,7 +37076,14 @@ SINA.lectures["biochem-calcium"] = {
     "Calcium distribution - total body content"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/05.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Total body calcium in a normal adult:",
@@ -36472,7 +37111,14 @@ SINA.lectures["biochem-calcium"] = {
     "Calcium distribution - total body content"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/05.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Distribution of body calcium:",
@@ -36504,7 +37150,14 @@ SINA.lectures["biochem-calcium"] = {
     "Calcium distribution - bone and soft tissues"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/05.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Of the total serum calcium:",
@@ -36537,7 +37190,14 @@ SINA.lectures["biochem-calcium"] = {
     "Serum calcium - diffusible and bound fractions"
    ],
    "level": "understanding",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/06.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Protein-bound serum calcium:",
@@ -36569,7 +37229,14 @@ SINA.lectures["biochem-calcium"] = {
     "Serum calcium - protein-bound fraction"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/06.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "The diffusible, non-ionized fraction of serum calcium is calcium bound to:",
@@ -36601,7 +37268,14 @@ SINA.lectures["biochem-calcium"] = {
     "Serum calcium - complexed fraction"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/06.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Intestinal calcium absorption:",
@@ -36658,7 +37332,14 @@ SINA.lectures["biochem-calcium"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/07.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Calcium absorption in the duodenum is promoted by:",
@@ -36686,7 +37367,14 @@ SINA.lectures["biochem-calcium"] = {
     "Calcium absorption - acidic duodenum"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/07.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Active intestinal transport of calcium:",
@@ -36719,7 +37407,14 @@ SINA.lectures["biochem-calcium"] = {
     "Calcium absorption - active transport"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/07.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Passive intestinal absorption of calcium takes over when daily intake reaches:",
@@ -36747,7 +37442,14 @@ SINA.lectures["biochem-calcium"] = {
     "Calcium absorption - passive transport threshold"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/07.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Calcium elimination:",
@@ -36898,7 +37600,14 @@ SINA.lectures["biochem-calcium"] = {
     "Phosphorus needs - adult and pregnancy values"
    ],
    "level": "recall",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/10.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Dietary sources of phosphorus:",
@@ -36931,7 +37640,14 @@ SINA.lectures["biochem-calcium"] = {
     "Phosphorus needs - dietary sources"
    ],
    "level": "recall",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/10.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Intestinal phosphorus absorption:",
@@ -36964,7 +37680,14 @@ SINA.lectures["biochem-calcium"] = {
     "Phosphorus absorption - site and mechanisms"
    ],
    "level": "recall",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/10.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Passive intestinal absorption of phosphorus:",
@@ -36996,7 +37719,14 @@ SINA.lectures["biochem-calcium"] = {
     "Phosphorus absorption - passive paracellular transport"
    ],
    "level": "recall",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/10.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Body phosphorus:",
@@ -37056,7 +37786,14 @@ SINA.lectures["biochem-calcium"] = {
     "Phosphorus distribution - compartments"
    ],
    "level": "recall",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/11.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Extracellular phosphorus:",
@@ -37089,7 +37826,14 @@ SINA.lectures["biochem-calcium"] = {
     "Phosphorus distribution - plasma forms"
    ],
    "level": "recall",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/11.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Phosphorus elimination:",
@@ -37122,7 +37866,14 @@ SINA.lectures["biochem-calcium"] = {
     "Phosphorus elimination - fecal and renal"
    ],
    "level": "recall",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/12.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "In the proximal tubule, phosphate reabsorption is in competition with:",
@@ -37150,7 +37901,14 @@ SINA.lectures["biochem-calcium"] = {
     "Phosphorus elimination - proximal reabsorption with glucose"
    ],
    "level": "recall",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/12.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Body content of calcium and phosphorus in a normal adult, in moles:",
@@ -37182,7 +37940,14 @@ SINA.lectures["biochem-calcium"] = {
     "Calcium and phosphorus - body content in moles"
    ],
    "level": "recall",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/05.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "The sites regulating phospho-calcium balance are:",
@@ -37253,7 +38018,14 @@ SINA.lectures["biochem-calcium"] = {
     "Calcium-phosphate regulation - action at each organ"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/14.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Parathyroid hormone:",
@@ -37291,7 +38063,14 @@ SINA.lectures["biochem-calcium"] = {
     "kind": "past",
     "paper": "biochem-final-2324",
     "label": "Final exam 2023-24"
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/15.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Parathormone metabolism:",
@@ -37323,7 +38102,14 @@ SINA.lectures["biochem-calcium"] = {
     "PTH - metabolism in liver and kidney"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/15.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Number of amino acids in secreted PTH:",
@@ -37351,7 +38137,14 @@ SINA.lectures["biochem-calcium"] = {
     "PTH - 84 amino acids"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/15.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Effects of PTH on calcium:",
@@ -37384,7 +38177,14 @@ SINA.lectures["biochem-calcium"] = {
     "PTH - effects on bone, intestine and kidney"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/16.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "PTH acts on the renal handling of phosphate by:",
@@ -37445,7 +38245,14 @@ SINA.lectures["biochem-calcium"] = {
     "Calcitonin - hypocalcemic, hypophosphatemic"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/17.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "Effects of calcitonin:",
@@ -37502,7 +38309,14 @@ SINA.lectures["biochem-calcium"] = {
       "level": "understanding"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/17.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "The hormone with no direct action on intestinal calcium absorption:",
@@ -37530,7 +38344,14 @@ SINA.lectures["biochem-calcium"] = {
     "Calcitonin - no direct intestinal action"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/17.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "Calcitriol:",
@@ -37563,7 +38384,14 @@ SINA.lectures["biochem-calcium"] = {
     "Calcitriol - most active vitamin D metabolite"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/18.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Effects of calcitriol:",
@@ -37596,7 +38424,14 @@ SINA.lectures["biochem-calcium"] = {
     "Calcitriol - effects on bone, intestine and kidney"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/18.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "The organs where vitamin D3 hydroxylation occurs are:",
@@ -37693,7 +38528,14 @@ SINA.lectures["biochem-calcium"] = {
     "Calcitriol - active intestinal transport"
    ],
    "level": "understanding",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/10.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Hormones that act on bone mineralization without being regulating hormones of the phosphocalcic balance:",
@@ -37726,7 +38568,14 @@ SINA.lectures["biochem-calcium"] = {
     "Non-regulating hormones - estrogens, thyroid hormones, cortisol"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/19.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Effects on bone and calcium of hormones outside the regulating trio:",
@@ -37758,7 +38607,14 @@ SINA.lectures["biochem-calcium"] = {
     "Non-regulating hormones - effects on bone"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/19.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Long-term corticotherapy acts on bone by:",
@@ -38034,7 +38890,14 @@ SINA.lectures["biochem-calcium"] = {
     "Calcium dosage - pre-analytical precautions"
    ],
    "level": "recall",
-   "sec": "s4"
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/20.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Anticoagulants to avoid for a calcemia:",
@@ -38067,7 +38930,14 @@ SINA.lectures["biochem-calcium"] = {
     "Calcium dosage - forbidden anticoagulants"
    ],
    "level": "recall",
-   "sec": "s4"
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/20.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Prolonged venous stasis at sampling for a calcemia:",
@@ -38095,7 +38965,14 @@ SINA.lectures["biochem-calcium"] = {
     "Calcium dosage - tourniquet and venous stasis"
    ],
    "level": "understanding",
-   "sec": "s4"
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/20.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Reference values of total calcemia in mg/l:",
@@ -38151,7 +39028,14 @@ SINA.lectures["biochem-calcium"] = {
     "Calcium dosage - reference values in mmol/l"
    ],
    "level": "recall",
-   "sec": "s4"
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/20.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Urinary calcium measurement:",
@@ -38183,7 +39067,14 @@ SINA.lectures["biochem-calcium"] = {
     "Calciuria - 24-hour collection"
    ],
    "level": "recall",
-   "sec": "s4"
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/20.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Correction of the total calcemia:",
@@ -38216,7 +39107,14 @@ SINA.lectures["biochem-calcium"] = {
     "Corrected calcium - albumin and protein formulas"
    ],
    "level": "recall",
-   "sec": "s4"
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/21.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "A measured calcemia of 2.16 mmol/l with total proteins of 56 g/l. Corrected with the proteidemia formula, the calcemia is:",
@@ -38244,7 +39142,14 @@ SINA.lectures["biochem-calcium"] = {
     "Corrected calcium - proteidemia formula"
    ],
    "level": "application",
-   "sec": "s4"
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/21.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "A patient has a total calcemia of 1.90 mmol/l with an albumin of 24 g/l:",
@@ -38277,7 +39182,14 @@ SINA.lectures["biochem-calcium"] = {
     "Corrected calcium - hypoalbuminemia"
    ],
    "level": "vignette",
-   "sec": "s4"
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/20.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "A patient has a total calcemia of 2.70 mmol/l with an albumin of 56 g/l:",
@@ -38368,7 +39280,14 @@ SINA.lectures["biochem-calcium"] = {
     "Phosphate dosage - sampling and inorganic phosphorus"
    ],
    "level": "recall",
-   "sec": "s4"
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/22.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "Adult reference values of phosphatemia:",
@@ -38460,7 +39379,14 @@ SINA.lectures["biochem-calcium"] = {
     "Hormonal assays - PTH and vitamin D"
    ],
    "level": "recall",
-   "sec": "s4"
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/22.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "A patient with an albumin of 40 g/l has a total calcemia of 2.10 mmol/l:",
@@ -38542,7 +39468,14 @@ SINA.lectures["biochem-calcium"] = {
     "Regulation diagram - parathyroid hormone"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/15.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -38600,7 +39533,14 @@ SINA.lectures["biochem-calcium"] = {
     "Regulation diagram - calcitonin"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/17.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -39019,6 +39959,36 @@ SINA.lectures["biochem-calcium"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Three organs, three hormones</strong>: bone, intestine and kidney, run by <strong>PTH, calcitonin and vitamin D</strong> — with liver and skin joining in through vitamin D."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Where the calcium is</strong>: about <strong>1 kg</strong> in the body, <strong>99% in bone</strong>. Serum calcium about <strong>100 mg/L (2.5 mmol/L)</strong>, half <strong>diffusible</strong> (45% ionised, 5% complexed) and half <strong>protein-bound</strong>, of which 80% on albumin."
+  },
+  {
+   "t": "note",
+   "html": "<strong>pH shifts the ionised fraction</strong>: <strong>acidosis raises it</strong>, <strong>alkalosis lowers it</strong> — which is why a patient can have a normal total calcium and a symptomatic ionised one."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The net effect of each hormone</strong>: <strong>PTH → Ca up, P down</strong> · <strong>calcitonin → Ca down, P down</strong> · <strong>calcitriol → Ca up, P up</strong>. So high Ca with low P points at PTH excess; high Ca with high P at calcitriol excess; low Ca with high P at the parathyroids being gone."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Where vitamin D is built</strong>: the <strong>skin</strong> makes D3, the <strong>liver</strong> hydroxylates carbon <strong>25</strong>, the <strong>kidney</strong> carbon <strong>1</strong> — giving calcitriol, the most active metabolite."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Calcaemia pre-analytics</strong>: morning, fasting, and the <strong>tourniquet neither tight nor prolonged</strong> — stasis concentrates the proteins and <strong>falsely raises the calcium</strong>. <strong>No EDTA, citrate or oxalate</strong>, which complex calcium; heparin is fine."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Corrected calcium</strong> = measured + <strong>(40 − albumin in g/L) / 40</strong>, neutral at an albumin of 40 g/L. <strong>Low proteins raise the corrected value, high proteins lower it</strong>. Phosphataemia: adult <strong>30 to 40 mg/L</strong>, child 40 to 60; the kidney reabsorbs <strong>90%</strong> of filtered phosphate in the proximal tubule, in competition with glucose."
   }
  ],
  "cards": [
@@ -39496,7 +40466,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/03.jpg",
+     "lec": "Iron balance",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "The martial assessment must always be interpreted according to:",
@@ -39530,7 +40507,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/24.jpg",
+     "lec": "Iron balance",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "When interpreting a martial assessment, the clinical context to look for includes:",
@@ -39564,7 +40548,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/24.jpg",
+     "lec": "Iron balance",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "In a healthy adult, body iron:",
@@ -39598,7 +40589,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/04.jpg",
+     "lec": "Iron balance",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "The iron contained in haemoglobin and myoglobin is in the state:",
@@ -39627,7 +40625,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/04.jpg",
+     "lec": "Iron balance",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Non-haem iron:",
@@ -39685,7 +40690,14 @@ SINA.lectures["biochem-iron"] = {
       "sec": "s1"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/04.jpg",
+     "lec": "Iron balance",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "The iron reserves, ferritin and haemosiderin, of a healthy adult amount to about:",
@@ -39714,7 +40726,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/04.jpg",
+     "lec": "Iron balance",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Ranked from the largest to the smallest amount, the body iron compartments are:",
@@ -39743,7 +40762,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "understanding",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/04.jpg",
+     "lec": "Iron balance",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "In the iron cycle:",
@@ -39777,7 +40803,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/06.jpg",
+     "lec": "Iron balance",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Iron is lost from the body by:",
@@ -39811,7 +40844,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/06.jpg",
+     "lec": "Iron balance",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Daily iron needs:",
@@ -39844,7 +40884,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/08.jpg",
+     "lec": "Iron balance",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Among foods, the richest in iron are:",
@@ -39873,7 +40920,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/08.jpg",
+     "lec": "Iron balance",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Intestinal absorption of iron:",
@@ -39908,7 +40962,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/09.jpg",
+     "lec": "Iron balance",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Intestinal iron absorption increases:",
@@ -39941,7 +41002,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/10.jpg",
+     "lec": "Iron balance",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "A woman needs 2 mg of iron a day and absorbs about 10% of her food iron. Her daily dietary iron intake should be about:",
@@ -40029,7 +41097,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/11.jpg",
+     "lec": "Iron balance",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "When transferrin is completely saturated with iron, iron can be transported by:",
@@ -40062,7 +41137,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/11.jpg",
+     "lec": "Iron balance",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Besides hepatocytes, transferrin is partly synthesised by:",
@@ -40135,7 +41217,14 @@ SINA.lectures["biochem-iron"] = {
     "paper": "biochem-mock-2026",
     "label": "Mock exam 2026"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/11.jpg",
+     "lec": "Iron balance",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Transferrin receptors:",
@@ -40168,7 +41257,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/12.jpg",
+     "lec": "Iron balance",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "The soluble transferrin receptor:",
@@ -40201,7 +41297,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/12.jpg",
+     "lec": "Iron balance",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Iron is stored in the body in two forms:",
@@ -40239,7 +41342,14 @@ SINA.lectures["biochem-iron"] = {
     "paper": "biochem-final-2324",
     "label": "Final exam 2023-24"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/14.jpg",
+     "lec": "Iron balance",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Ferritin:",
@@ -40274,7 +41384,14 @@ SINA.lectures["biochem-iron"] = {
     "paper": "biochem-mock-2026",
     "label": "Mock exam 2026"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/14.jpg",
+     "lec": "Iron balance",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Iron reserves:",
@@ -40307,7 +41424,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/14.jpg",
+     "lec": "Iron balance",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "The iron of ferritin in macrophages of the liver, spleen and bone marrow:",
@@ -40340,7 +41464,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/15.jpg",
+     "lec": "Iron balance",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Haemosiderin:",
@@ -40374,7 +41505,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/14.jpg",
+     "lec": "Iron balance",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "In hepatocytes, haemosiderin can be demonstrated by:",
@@ -40403,7 +41541,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/14.jpg",
+     "lec": "Iron balance",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Tissue ferritin:",
@@ -40436,7 +41581,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/15.jpg",
+     "lec": "Iron balance",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Plasma ferritin:",
@@ -40470,7 +41622,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/16.jpg",
+     "lec": "Iron balance",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "The plasma ferritin coming from the lysis of senescent tissue cells:",
@@ -40503,7 +41662,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/16.jpg",
+     "lec": "Iron balance",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Serum ferritin reference values in women are:",
@@ -40561,7 +41727,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/22.jpg",
+     "lec": "Iron balance",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "Hepcidin:",
@@ -40595,7 +41768,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/23.jpg",
+     "lec": "Iron balance",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "An excess of circulating iron:",
@@ -40628,7 +41808,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/23.jpg",
+     "lec": "Iron balance",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "Hepcidin secretion by liver cells depends on:",
@@ -40657,7 +41844,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/23.jpg",
+     "lec": "Iron balance",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "Mutation of the HFE gene:",
@@ -40691,7 +41885,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/30.jpg",
+     "lec": "Iron balance",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "Iron not bound to transferrin is avidly taken up by:",
@@ -40725,7 +41926,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/30.jpg",
+     "lec": "Iron balance",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "Today, the central element to confirm the diagnosis of primary haemochromatosis is:",
@@ -40754,7 +41962,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/30.jpg",
+     "lec": "Iron balance",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "Recommendations regarding the dosage of iron:",
@@ -40794,7 +42009,14 @@ SINA.lectures["biochem-iron"] = {
     "paper": "biochem-final-2324",
     "label": "Final exam 2023-24"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/19.jpg",
+     "lec": "Iron balance",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "The transferrin dosage makes it possible to:",
@@ -40895,7 +42117,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/18.jpg",
+     "lec": "Iron balance",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Serum iron reference values:",
@@ -41367,7 +42596,14 @@ SINA.lectures["biochem-iron"] = {
     "paper": "biochem-final-2324",
     "label": "Final exam 2023-24"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/27.jpg",
+     "lec": "Iron balance",
+     "n": 27
+    }
+   ]
   },
   {
    "q": "Causes of iron deficiency by losses greater than intake, as the lecture classes them:",
@@ -41426,7 +42662,14 @@ SINA.lectures["biochem-iron"] = {
       "sec": "s5"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/25.jpg",
+     "lec": "Iron balance",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "Causes of iron deficiency by intake deficiency:",
@@ -41460,7 +42703,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/25.jpg",
+     "lec": "Iron balance",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "Iron deficiency by intensive use of iron is seen in:",
@@ -41493,7 +42743,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/25.jpg",
+     "lec": "Iron balance",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "Iron deficiency sets in gradually, in this order:",
@@ -41522,7 +42779,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/26.jpg",
+     "lec": "Iron balance",
+     "n": 26
+    }
+   ]
   },
   {
    "q": "Iron deficiency anaemia, by the WHO criteria:",
@@ -41555,7 +42819,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/26.jpg",
+     "lec": "Iron balance",
+     "n": 26
+    }
+   ]
   },
   {
    "q": "Biological diagnosis of iron deficiency, per HAS 2011:",
@@ -41590,7 +42861,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/27.jpg",
+     "lec": "Iron balance",
+     "n": 27
+    }
+   ]
   },
   {
    "q": "Primary haemochromatosis:",
@@ -41623,7 +42901,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/29.jpg",
+     "lec": "Iron balance",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "Clinical manifestations of primary haemochromatosis include:",
@@ -41656,7 +42941,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/29.jpg",
+     "lec": "Iron balance",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "Biology of primary haemochromatosis:",
@@ -41690,7 +42982,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/29.jpg",
+     "lec": "Iron balance",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "Screening and confirmation of haemochromatosis, per HAS:",
@@ -41723,7 +43022,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/31.jpg",
+     "lec": "Iron balance",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "In iron overloads, an isolated elevated plasma ferritin:",
@@ -41752,7 +43058,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/31.jpg",
+     "lec": "Iron balance",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "Secondary iron overloads are seen in:",
@@ -41785,7 +43098,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/31.jpg",
+     "lec": "Iron balance",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "A 58-year-old man has been on haemodialysis for chronic renal failure for eight years. His transferrin saturation is 62%. The most likely cause of his overload is:",
@@ -41814,7 +43134,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "vignette",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/31.jpg",
+     "lec": "Iron balance",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "In iron overloads, transferrin saturation:",
@@ -41843,7 +43170,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/31.jpg",
+     "lec": "Iron balance",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "Isolated serum iron should be abandoned in favour of:",
@@ -41876,7 +43210,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/32.jpg",
+     "lec": "Iron balance",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "A 60-year-old woman with rheumatoid arthritis and an inflammatory syndrome has anaemia. To show an iron deficiency component of this anaemia, the most useful test is:",
@@ -41905,7 +43246,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "vignette",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/32.jpg",
+     "lec": "Iron balance",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "A 32-year-old woman has Hb 98 g/l, MCV 71 fl and ferritin 9 µg/l. Which statements fit?",
@@ -41973,7 +43321,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "vignette",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/30.jpg",
+     "lec": "Iron balance",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "A 74-year-old man has fatigue, Hb 102 g/l, MCV 72 fl and ferritin 11 µg/l. The most likely cause of his iron deficiency is:",
@@ -42002,7 +43357,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "vignette",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/25.jpg",
+     "lec": "Iron balance",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "A 25-year-old with a chronic haemolytic anaemia treated by repeated transfusions has transferrin saturation 75% and ferritin 1500 µg/l. Which statements fit?",
@@ -42036,7 +43398,14 @@ SINA.lectures["biochem-iron"] = {
    ],
    "level": "vignette",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/31.jpg",
+     "lec": "Iron balance",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "A 29-year-old woman in the third trimester of pregnancy has Hb 104 g/l, MCV 76 fl and ferritin 12 µg/l. Which statements fit?",
@@ -42272,6 +43641,13 @@ SINA.lectures["biochem-iron"] = {
     "id-hepcidin-as-haemoglobin-iron",
     "id-hepcidin-as-transferrin",
     "id-hepcidin-as-iron-stores"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-iron/23.jpg",
+     "lec": "Iron balance",
+     "n": 23
+    }
    ]
   },
   {
@@ -42612,6 +43988,36 @@ SINA.lectures["biochem-iron"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Four grams, in order of size</strong>: haemoglobin <strong>2.4 g (60%)</strong> · reserves, ferritin and haemosiderin, <strong>1.4 g (35%)</strong> · myoglobin 0.2 g (5%) · plasma 0.05 g · respiratory enzymes 0.01 g. <strong>Haem iron is Fe²⁺</strong>, non-haem iron Fe³⁺."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Needs and absorption</strong>: <strong>1 mg/day in men, 2 in women</strong>, <strong>3 in early pregnancy and 10 in the third trimester</strong>. Only about <strong>10% of intake is absorbed</strong>, in the <strong>duodenum and upper jejunum</strong>, so the diet must carry ten times the need. <strong>Vitamin C</strong> and an acid medium help; <strong>animal haem iron is better absorbed</strong> than plant iron."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Transferrin</strong> binds <strong>two ferric atoms</strong> and is normally about <strong>one third saturated</strong>. The liver makes more of it as <strong>reserves fall</strong> and less in overload — so a low transferrin with a high iron points at overload."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Ferritin against haemosiderin</strong>: ferritin is the <strong>readily available</strong> store, measured in plasma; haemosiderin is the <strong>stable</strong> store that gives up iron only very slowly and is shown by the <strong>Perls (Prussian blue)</strong> stain."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Hepcidin</strong> is the storage hormone: it <strong>controls the exit of iron from enterocytes and macrophages</strong>. Excess circulating iron <strong>induces</strong> it, so iron is held in the cells and plasma iron falls; low iron lowers it and releases cellular iron."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The two formulas</strong>: <strong>TIBC (µmol/L) = transferrin (g/L) × 25</strong> and <strong>transferrin saturation = iron / TIBC × 100</strong>. Normal TS <strong>20 to 40% in men, 15 to 35% in women</strong>; serum ferritin 30–300 µg/L in men, 20–200 in women, with <strong>no nycthemeral cycle</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Which test for which question</strong>. Deficiency: <strong>ferritin first-line</strong> — under <strong>30 µg/L</strong> with anaemia is enough, while TS falls below 16% only late and is a poor diagnostic test. Overload: <strong>TS over 45%</strong> screens, confirmed with ferritin over <strong>200 µg/L in women, 300 in men</strong>. <strong>Isolated serum iron is of no interest</strong>."
   }
  ],
  "cards": [
@@ -44033,7 +45439,14 @@ SINA.lectures["biochem-water"] = {
     "Compartment diagram - interstitial fluid"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem-water/11.jpg",
+     "lec": "Hydro-electrolytic balance",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "The small ionic differences between plasma and interstitial fluid, known as the Donnan equilibrium, are explained by:",
@@ -46500,7 +47913,14 @@ SINA.lectures["biochem-water"] = {
     "Compartment diagram - regulation"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-water/17.jpg",
+     "lec": "Hydro-electrolytic balance",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "Intracellular hyperhydration:",
@@ -46990,6 +48410,36 @@ SINA.lectures["biochem-water"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Water is about 60% of body weight</strong> — 42 L at 70 kg — but <strong>50% in women, 75% in infants</strong> and under 60% in the elderly. By tissue: muscle <strong>75%</strong>, bone 22%, <strong>adipose tissue only 10%</strong>, which is why a fatter body holds proportionally less water."
+  },
+  {
+   "t": "note",
+   "html": "<strong>In equals out, about 2.5 L a day</strong>: in, food and drink 2.2 L plus <strong>metabolic water 0.3 L</strong>; out, <strong>urine 1.5 L</strong>, insensible losses through skin and lungs <strong>0.9 L</strong>, stools 0.1 L."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The compartments</strong>: <strong>intracellular 40 to 50%</strong> of body weight — <strong>two thirds of body water</strong> — and <strong>extracellular 20%</strong>, split into <strong>interstitial 15%</strong> and <strong>plasma 5%</strong>. Interstitial fluid is a plasma ultrafiltrate: the same ions, minus the proteins."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Who rules which sector</strong>: in plasma, <strong>Na⁺</strong> is the main cation and <strong>Cl⁺</strong> the main anion; inside the cell, <strong>K⁺</strong> is the main cation and <strong>phosphates</strong> the main anions. Every compartment is <strong>electrically neutral</strong>, and proteins count among the anions."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Units</strong>: for a <strong>monovalent</strong> ion <strong>mEq = mmol</strong> (natraemia 142 mmol/L = 142 mEq/L); for a <strong>bivalent</strong> ion <strong>mEq = mmol × 2</strong> (calcaemia 2.50 mmol/L = 5 mEq/L)."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Starling at the two ends of the capillary</strong>: at the <strong>arterial</strong> end hydrostatic beats oncotic, so water leaves for the interstitium; at the <strong>venous</strong> end oncotic beats hydrostatic, so it returns. <strong>Low plasma proteins lower the oncotic pressure, less water comes back, and oedema forms</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Three renal effectors</strong>: <strong>ADH</strong> — made in the hypothalamus, released by the pituitary — reabsorbs <strong>water alone</strong> in the collecting tubes · <strong>aldosterone</strong>, at the end of the renin-angiotensin chain, reabsorbs <strong>water and sodium</strong> · <strong>ANF</strong>, from the cardiac atrium, is <strong>diuretic, natriuretic and vasodilator</strong>."
   }
  ],
  "cards": [
@@ -50270,7 +51720,14 @@ SINA.lectures["biochem-acid-base"] = {
     "Disorders diagram - metabolic acidosis"
    ],
    "level": "recall",
-   "sec": "s4"
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/biochem-acid-base/13.jpg",
+     "lec": "Acid-base balance",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -50328,7 +51785,14 @@ SINA.lectures["biochem-acid-base"] = {
     "Disorders diagram - metabolic alkalosis"
    ],
    "level": "recall",
-   "sec": "s4"
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/biochem-acid-base/13.jpg",
+     "lec": "Acid-base balance",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -50812,6 +52276,36 @@ SINA.lectures["biochem-acid-base"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The numbers</strong>: plasma pH <strong>7.37 to 7.43</strong>, because [H⁺] is only <strong>38 to 42 nmol/L</strong> (40 at pH 7.40). Inside the cell [H⁺] is 100 nmol/L, pH 7."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Three lines, in this order</strong>: <strong>buffers</strong> — immediate · <strong>lungs</strong> — rapid, setting PaCO₂ · <strong>kidneys</strong> — delayed, but more effective and lasting."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Henderson-Hasselbalch for the bicarbonate buffer</strong>: <strong>pH = 6.1 + log [HCO₃⁻] / (0.03 × PCO₂)</strong>. With HCO₃⁻ 24 and PCO₂ 40: 24/1.2 = 20, log 20 = 1.3, pH 7.40. <strong>The pH follows the ratio</strong>, not either number alone — which is what compensation restores."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Volatile against fixed</strong>: <strong>CO₂</strong> is the volatile acid, abundant and cleared <strong>by the lungs</strong>; the <strong>fixed acids</strong> (lactic, ketone bodies, phosphoric, sulphuric) are scarcer but <strong>highly dissociated and aggressive</strong>, and go out <strong>through the kidney</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>How the kidney does it</strong>: bicarbonate is reabsorbed in the <strong>proximal</strong> tubule; the <strong>distal</strong> tubule and collecting duct excrete H⁺ — <strong>free H⁺</strong> sets the urine pH, down to <strong>4.4</strong>; <strong>titratable acidity one third</strong> and <strong>ammonium two thirds</strong> of the bound load. <strong>Each mmol of bound H⁺ regenerates one mmol of bicarbonate</strong>. The H⁺/K⁺ exchange is why <strong>acidosis gives hyperkalaemia</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Blood gases are a technical emergency</strong>: heparinised single-use syringe, hermetically sealed, <strong>strictly anaerobic</strong>, analysed <strong>within 1 hour, on ice</strong>, mixed gently. A sample that is <strong>late, warm or air-exposed is redrawn</strong> — not re-assayed."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Anion gap = (Na⁺ + K⁺) − (Cl⁻ + HCO₃⁻)</strong>, about <strong>12 ± 2</strong>. <strong>Raised in ketoacidosis</strong> (unmeasured anions); <strong>normal in diarrhoea</strong>, because Cl⁻ simply replaces the lost bicarbonate. For the four disorders: the <strong>pH names</strong> the acidosis or alkalosis, the parameter that explains it is the <strong>primary</strong> one, and <strong>compensation moves the other one the same way</strong> — opposite directions mean a <strong>mixed</strong> disorder."
   }
  ],
  "cards": [
@@ -51372,7 +52866,14 @@ SINA.lectures["biochem-thyroid"] = {
       "sec": "s6"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/03.jpg",
+     "lec": "Thyroid hormones",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "The thyroid follicle:",
@@ -51432,7 +52933,14 @@ SINA.lectures["biochem-thyroid"] = {
       "sec": "s2"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/04.jpg",
+     "lec": "Thyroid hormones",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Follicular cells, or thyreocytes:",
@@ -51495,7 +53003,14 @@ SINA.lectures["biochem-thyroid"] = {
       "sec": "s1"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/05.jpg",
+     "lec": "Thyroid hormones",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "In three dimensions, the thyroid follicle has the shape of:",
@@ -51524,7 +53039,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/05.jpg",
+     "lec": "Thyroid hormones",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "The iodide concentration inside the follicular cell, compared with the blood, is:",
@@ -51553,7 +53075,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/06.jpg",
+     "lec": "Thyroid hormones",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Concerning iodides circulating in the blood:",
@@ -51704,7 +53233,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/20.jpg",
+     "lec": "Thyroid hormones",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Thyronine:",
@@ -51738,7 +53274,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/07.jpg",
+     "lec": "Thyroid hormones",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "T3 and T4 differ from each other by:",
@@ -51767,7 +53310,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/07.jpg",
+     "lec": "Thyroid hormones",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Synthesis of thyroglobulin:",
@@ -51800,7 +53350,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/08.jpg",
+     "lec": "Thyroid hormones",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Thyroglobulin:",
@@ -51875,7 +53432,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/09.jpg",
+     "lec": "Thyroid hormones",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Coupling of the iodotyrosines:",
@@ -51942,7 +53506,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/10.jpg",
+     "lec": "Thyroid hormones",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Release of thyroid hormones from the follicle:",
@@ -51976,7 +53547,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/11.jpg",
+     "lec": "Thyroid hormones",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "After lysosomal hydrolysis of thyroglobulin, MIT and DIT:",
@@ -52009,7 +53587,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/11.jpg",
+     "lec": "Thyroid hormones",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Thyroid hormones that are secreted in the blood are:",
@@ -52082,7 +53667,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/12.jpg",
+     "lec": "Thyroid hormones",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Share of thyroid hormone secretion made up of T4:",
@@ -52140,6 +53732,13 @@ SINA.lectures["biochem-thyroid"] = {
     "id-iodide-capture-as-thyroglobulin",
     null,
     "id-iodide-capture-as-transport-proteins"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/06.jpg",
+     "lec": "Thyroid hormones",
+     "n": 6
+    }
    ]
   },
   {
@@ -52227,6 +53826,13 @@ SINA.lectures["biochem-thyroid"] = {
     "id-iodination-as-secretion",
     "id-iodination-as-thyroglobulin",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/09.jpg",
+     "lec": "Thyroid hormones",
+     "n": 9
+    }
    ]
   },
   {
@@ -52256,6 +53862,13 @@ SINA.lectures["biochem-thyroid"] = {
     "id-coupling-as-iodide-oxidation",
     null,
     "id-coupling-as-release"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/10.jpg",
+     "lec": "Thyroid hormones",
+     "n": 10
+    }
    ]
   },
   {
@@ -52320,7 +53933,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/14.jpg",
+     "lec": "Thyroid hormones",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Thyroxine-binding globulin, TBG:",
@@ -52354,7 +53974,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/14.jpg",
+     "lec": "Thyroid hormones",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "The non-specific transport protein that also carries thyroid hormones is:",
@@ -52383,7 +54010,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/14.jpg",
+     "lec": "Thyroid hormones",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "The enzyme responsible for the transformation of the thyroid hormone T4 into T3 within peripheral tissues is:",
@@ -52457,7 +54091,14 @@ SINA.lectures["biochem-thyroid"] = {
     "paper": "biochem-kamal-midterm",
     "label": "Pr Kamal midterm (student recall)"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/16.jpg",
+     "lec": "Thyroid hormones",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "T3 activity compared with T4:",
@@ -52486,7 +54127,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/16.jpg",
+     "lec": "Thyroid hormones",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "The thyroid hormone triiodothyronine (T3):",
@@ -52525,7 +54173,14 @@ SINA.lectures["biochem-thyroid"] = {
     "paper": "biochem-final-2324",
     "label": "Final exam 2023-24"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/16.jpg",
+     "lec": "Thyroid hormones",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Binding of T3 to its nuclear receptors leads to:",
@@ -52554,7 +54209,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/16.jpg",
+     "lec": "Thyroid hormones",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -52583,6 +54245,13 @@ SINA.lectures["biochem-thyroid"] = {
     null,
     "id-release-as-iodide-oxidation",
     "id-release-as-secretion"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/11.jpg",
+     "lec": "Thyroid hormones",
+     "n": 11
+    }
    ]
   },
   {
@@ -52641,6 +54310,13 @@ SINA.lectures["biochem-thyroid"] = {
     null,
     "id-transport-proteins-as-thyroglobulin",
     "id-transport-proteins-as-iodide-oxidation"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/14.jpg",
+     "lec": "Thyroid hormones",
+     "n": 14
+    }
    ]
   },
   {
@@ -52699,6 +54375,13 @@ SINA.lectures["biochem-thyroid"] = {
     "id-tsh-as-release",
     "id-tsh-as-iodide-capture",
     "id-tsh-as-transport-proteins"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/18.jpg",
+     "lec": "Thyroid hormones",
+     "n": 18
+    }
    ]
   },
   {
@@ -52781,7 +54464,14 @@ SINA.lectures["biochem-thyroid"] = {
       "sec": "s4"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/17.jpg",
+     "lec": "Thyroid hormones",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "Pituitary hormone that acts on thyroid hormone production:",
@@ -52816,7 +54506,14 @@ SINA.lectures["biochem-thyroid"] = {
     "paper": "biochem-kamal-midterm",
     "label": "Pr Kamal midterm (student recall)"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/17.jpg",
+     "lec": "Thyroid hormones",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "Thyrotropin, TSH:",
@@ -52851,7 +54548,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/18.jpg",
+     "lec": "Thyroid hormones",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Modern TSH assays target the beta chain in order to:",
@@ -52880,7 +54584,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "understanding",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/18.jpg",
+     "lec": "Thyroid hormones",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "TSH stimulates:",
@@ -52914,7 +54625,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/18.jpg",
+     "lec": "Thyroid hormones",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Conjugation of thyroid hormones:",
@@ -52998,7 +54716,14 @@ SINA.lectures["biochem-thyroid"] = {
       "sec": "s4"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/19.jpg",
+     "lec": "Thyroid hormones",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "TRIAC and TETRAC:",
@@ -53032,7 +54757,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/20.jpg",
+     "lec": "Thyroid hormones",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Share of T4 degradation carried out by deiodination:",
@@ -53129,7 +54861,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "application",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/22.jpg",
+     "lec": "Thyroid hormones",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "Through the adrenergic receptors of the blood vessels, thyroid hormones:",
@@ -53163,7 +54902,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/23.jpg",
+     "lec": "Thyroid hormones",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "Basal metabolism, the main target of thyroid hormones:",
@@ -53256,7 +55002,14 @@ SINA.lectures["biochem-thyroid"] = {
       "sec": "s5"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/24.jpg",
+     "lec": "Thyroid hormones",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "Signs of hyperthyroidism:",
@@ -53290,7 +55043,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s6",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/26.jpg",
+     "lec": "Thyroid hormones",
+     "n": 26
+    }
+   ]
   },
   {
    "q": "Signs of hypothyroidism:",
@@ -53323,7 +55083,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s6",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/27.jpg",
+     "lec": "Thyroid hormones",
+     "n": 27
+    }
+   ]
   },
   {
    "q": "The sign described as strongly in favour of hyperthyroidism is:",
@@ -53352,7 +55119,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s6",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/26.jpg",
+     "lec": "Thyroid hormones",
+     "n": 26
+    }
+   ]
   },
   {
    "q": "In hyperthyroidism:",
@@ -53386,7 +55160,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "understanding",
    "sec": "s6",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/26.jpg",
+     "lec": "Thyroid hormones",
+     "n": 26
+    }
+   ]
   },
   {
    "q": "In hypothyroidism:",
@@ -53450,7 +55231,14 @@ SINA.lectures["biochem-thyroid"] = {
       "sec": "s5"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/27.jpg",
+     "lec": "Thyroid hormones",
+     "n": 27
+    }
+   ]
   },
   {
    "q": "Goitre:",
@@ -53484,7 +55272,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s6",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/28.jpg",
+     "lec": "Thyroid hormones",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "In a mountain village many inhabitants have a goitre. One of them has low FT4 and high TSH. This goitre:",
@@ -53551,7 +55346,14 @@ SINA.lectures["biochem-thyroid"] = {
     0,
     2
    ],
-   "multi": true
+   "multi": true,
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/29.jpg",
+     "lec": "Thyroid hormones",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "Graves' disease:",
@@ -53585,7 +55387,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s6",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/30.jpg",
+     "lec": "Thyroid hormones",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "A woman has lost weight while eating well, sweats, and has a hand tremor. FT4 is high, TSH is very low, and anti-TSH receptor antibodies are present. The most likely cause:",
@@ -53615,7 +55424,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "vignette",
    "sec": "s7",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/30.jpg",
+     "lec": "Thyroid hormones",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "Causes of hyperthyroidism:",
@@ -53683,7 +55499,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s6",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/34.jpg",
+     "lec": "Thyroid hormones",
+     "n": 34
+    }
+   ]
   },
   {
    "q": "Hyperthyroidism of pregnancy:",
@@ -53716,7 +55539,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "understanding",
    "sec": "s6",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/31.jpg",
+     "lec": "Thyroid hormones",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "Amiodarone:",
@@ -53750,7 +55580,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s6",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/32.jpg",
+     "lec": "Thyroid hormones",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "Iodinated contrast agents:",
@@ -53783,7 +55620,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s6",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/32.jpg",
+     "lec": "Thyroid hormones",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "A testicular tumour can cause hyperthyroidism through:",
@@ -53903,7 +55747,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s6",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/31.jpg",
+     "lec": "Thyroid hormones",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "A woman has weight gain, feels cold, is constipated and has a goitre. FT4 is low, TSH is high, and anti-thyroglobulin antibodies are present. The most likely diagnosis:",
@@ -53967,7 +55818,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s6",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/35.jpg",
+     "lec": "Thyroid hormones",
+     "n": 35
+    }
+   ]
   },
   {
    "q": "The causes of cretinism include:",
@@ -54005,7 +55863,14 @@ SINA.lectures["biochem-thyroid"] = {
     "paper": "biochem-kamal-2026",
     "label": "Kamal exam 2026"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/35.jpg",
+     "lec": "Thyroid hormones",
+     "n": 35
+    }
+   ]
   },
   {
    "q": "A man has a goitre, tremor and tachycardia. FT4 is high and TSH is high. The most likely cause:",
@@ -54064,7 +55929,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "application",
    "sec": "s7",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/36.jpg",
+     "lec": "Thyroid hormones",
+     "n": 36
+    }
+   ]
   },
   {
    "q": "Free T4, FT4:",
@@ -54097,7 +55969,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s7",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/36.jpg",
+     "lec": "Thyroid hormones",
+     "n": 36
+    }
+   ]
   },
   {
    "q": "Ultrasensitive TSH, TSHus, is useful because it can:",
@@ -54126,7 +56005,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s7",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/36.jpg",
+     "lec": "Thyroid hormones",
+     "n": 36
+    }
+   ]
   },
   {
    "q": "Thyroid hormone replacement therapy:",
@@ -54160,7 +56046,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "understanding",
    "sec": "s7",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/37.jpg",
+     "lec": "Thyroid hormones",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "The half-life of T4:",
@@ -54189,7 +56082,14 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s7",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/37.jpg",
+     "lec": "Thyroid hormones",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "A 52-year-old woman has fatigue, weight gain and feels cold. Her FT4 is low, while her ultrasensitive TSH is 1.8 mIU/l, within the reference range. How should these results be read?",
@@ -54543,6 +56443,36 @@ SINA.lectures["biochem-thyroid"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>TPO does three of the seven steps</strong>: oxidation of iodide, iodination of the tyrosines, and coupling. <strong>Deiodinase, not TPO</strong>, converts T4 to T3."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The coupling rule</strong>: <strong>DIT + DIT = T4</strong> (4 iodines), <strong>DIT + MIT = T3</strong> (3). T4 is <strong>90% of what is secreted</strong>, but <strong>T3 is about 10 times more active</strong> and most of it is made in the peripheral tissues from T4."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Do not confuse the two globulins</strong>: <strong>thyroglobulin</strong> is the storage protein inside the colloid; <strong>TBG</strong> is the dominant plasma carrier, made by the liver. The others are <strong>TBPA (transthyretin)</strong> and albumin. <strong>Only the free fraction is active</strong>, so FT4 and FT3 are what is measured."
+  },
+  {
+   "t": "note",
+   "html": "The follicular cell takes up iodide by <strong>active transport, to 30 times the blood concentration</strong> — the step that makes a radioactive iodine scan possible."
+  },
+  {
+   "t": "note",
+   "html": "<strong>TSH has two chains</strong>: an <strong>alpha chain shared with LH, FSH and hCG</strong>, and a <strong>specific beta chain</strong> — which is what modern assays measure, to avoid false positives. TSH drives every step of synthesis."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Hyper against hypo</strong>: weight loss with the appetite kept, heat intolerance, <strong>hand tremor</strong> (the sign strongly in favour), tachycardia — against weight gain, feeling cold, intellectual slowing, constipation, dry pale skin and puffy eyes."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Proptosis is autoimmune inflammation and swelling of the retro-orbital tissues</strong>, not contraction of the orbital muscles as the slide says. A <strong>goitre can go with either</strong> hyper- or hypothyroidism: the morphological and the endocrine problem are independent."
   }
  ],
  "cards": [
@@ -55460,6 +57390,32 @@ SINA.lectures["biochem-tutorial-1"] = {
    "followUps": {}
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The order of draw</strong>: <strong>1 red</strong> dry · <strong>2 sky blue</strong> citrate · <strong>3 yellow</strong> gel or clot activator · <strong>4 green</strong> heparin · <strong>5 purple</strong> EDTA · 6 grey antiglycolytic · 7 thrombin last. The order exists to stop carry-over: <strong>EDTA carried into the next tube gives a falsely high potassium and a falsely low calcium</strong>."
+  },
+  {
+   "t": "note",
+   "html": "The <strong>citrate tube must be filled</strong>: the ratio is <strong>1 volume of citrate to 4 volumes of blood</strong>, so an underfilled tube changes the result. <strong>EDTA is forbidden for the ionogram</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Pseudo-hyperkalaemia</strong>: a tube left overnight in a car, unseparated and cold, leaks potassium out of the cells — the cold stops the Na⁺/K⁺ pump and speeds the leak. <strong>Potassium above 6.5 mmol/L is life-threatening</strong>, so the biochemist telephones at once, <strong>and the sample is taken again</strong> — re-assaying the same tube only repeats the false value."
+  },
+  {
+   "t": "note",
+   "html": "<strong>What causes haemolysis</strong>: a tourniquet <strong>too tight, too close or on too long</strong>; sampling <strong>with a syringe</strong> instead of the vacuum system; a <strong>small, distal or multi-punctured vein</strong>; shaking instead of mixing calmly; long transport. <strong>A short tourniquet time is not a cause</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The equipment is an in vitro diagnostic device</strong>: it needs a <strong>CE marking</strong> (FDA in the United States), it must meet <strong>norm EN/MN 14820</strong>, it is <strong>single-use</strong>, and it must be used within its stated conditions and limits, including the expiry date."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Transport and storage</strong>: analyse <strong>within 2 hours</strong>; <strong>4 to 8 °C</strong> if delayed; protect <strong>bilirubin from light</strong>; tubes travel <strong>upright</strong>. <strong>Internal quality control checks only the analytical phase</strong>, so it never catches a pre-analytical error."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -56202,6 +58158,32 @@ SINA.lectures["biochem-tutorial-2"] = {
    "level": "vignette",
    "sec": "s5",
    "followUps": {}
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Read FT4 and TSH together, always</strong>: <strong>FT4 low, TSH high</strong> → primary (peripheral) hypothyroidism · <strong>both low</strong> → <strong>central</strong> hypothyroidism · <strong>FT4 high, TSH low</strong> → peripheral hyperthyroidism · <strong>both high</strong> → central hyperthyroidism. <strong>Both moving the same way means the problem is above the thyroid</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The TRH test separates the two central causes</strong>: inject TRH and assay TSH. <strong>TSH rises → tertiary</strong> (hypothalamic, the response delayed and still climbing at 60 min); <strong>flat → secondary</strong> (pituitary)."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Why hypothyroidism raises cholesterol</strong>: the basal metabolic rate falls, <strong>acetyl-CoA is no longer used in the Krebs cycle</strong>, and the excess is diverted into <strong>cholesterol synthesis</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Graves against Hashimoto</strong>: hyper against hypo, and <strong>anti-TSH receptor antibodies</strong> against <strong>anti-thyroglobulin, anti-microsomal and anti-peroxidase</strong>. FT3 or FT4 alone can never show an autoimmune cause."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Amiodarone contains iodine</strong> and can cause hyper- or hypothyroidism <strong>at any time</strong>. Check TSH <strong>before starting, every six months on treatment, and for up to a year after stopping</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Congenital hypothyroidism explains both signs</strong>: the <strong>dwarfism is disharmonious</strong>, because thyroid hormone activates GH transcription at the growth plate and drives bone mineralisation; the <strong>cretinism</strong> follows from its role in neuron formation, brain maturation from fetal life, and myelination."
   }
  ],
  "cards": [
@@ -57033,6 +59015,28 @@ SINA.lectures["biochem-tutorial-3"] = {
    "level": "application",
    "sec": "s5",
    "followUps": {}
+  }
+ ],
+ "highYield": [
+  {
+   "t": "clinic",
+   "html": "<strong>Every Cushing sign is one cortisol action</strong>: central obesity and buffalo hump = fat redistributed · <strong>hypertension</strong> = <strong>cortisol's own</strong> sodium and water retention · diabetes = its hyperglycaemic effect · <strong>amyotrophy</strong> = its proteolytic effect. For the positive diagnosis: <strong>plasma cortisol and the blood ionogram</strong>; ACTH comes afterwards, to find the cause."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Addison in five results</strong>: cortisol <strong>low</strong>, aldosterone <strong>low</strong>, urinary 17-ketosteroids and 17-hydroxysteroids low, <strong>ACTH high</strong>, <strong>Na⁺ low and K⁺ high</strong> — the missing aldosterone also explaining the hypotension."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why Addison pigments and Sheehan does not</strong>: low cortisol raises ACTH, and ACTH shares the precursor <strong>POMC</strong> with <strong>α-MSH</strong>, so more ACTH means more α-MSH. <strong>A pituitary failure has a low ACTH and no pigmentation</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Diagnosing 21-hydroxylase deficiency</strong>: assay <strong>17-hydroxyprogesterone</strong>, which accumulates upstream of the block — a high level strongly suggests it and the <strong>gene analysis confirms</strong> it. <strong>Cortisol and aldosterone assays are not needed</strong>. The androgens feed back only on FSH and LH, so <strong>ACTH keeps rising and the cortex hypertrophies</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Hormone-dependent breast cancer</strong>: about <strong>70%</strong> carry oestrogen receptors. <strong>After the menopause the only source of oestrogen is aromatase</strong> in peripheral tissue turning adrenal androgens into oestrogens — which is why <strong>only an anti-aromatase</strong> reaches it then."
   }
  ],
  "cards": [
@@ -58118,6 +60122,32 @@ SINA.lectures["biochem-tutorial-4"] = {
     "label": "Tutorial 4"
    },
    "followUps": {}
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The fractions and what sits in them</strong>: prealbumin ahead of albumin · <strong>alpha-1</strong> orosomucoid and α₁-antitrypsin · <strong>alpha-2</strong> haptoglobin and α₂-macroglobulin · <strong>beta-1</strong> haemopexin and <strong>transferrin</strong> · <strong>beta-2</strong> complement C3 and C4 · <strong>gamma</strong> immunoglobulins."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>A low alpha-2</strong> points at haptoglobin: assay it, and a result <strong>below 0.1 g/L</strong> means <strong>intravascular haemolysis</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Hypoalbuminaemia with a beta-gamma block</strong> is <strong>cirrhosis</strong>: albumin falls with hepatic synthesis while <strong>polyclonal IgA fills the trough</strong> between the beta and gamma peaks."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>A narrow peak in gamma with the polyclonal immunoglobulins falling</strong> is a <strong>monoclonal component</strong> — type it by <strong>immunofixation</strong>. <strong>IgG, IgA or light chains alone → myeloma</strong>; <strong>IgM → Waldenström disease or non-Hodgkin lymphoma</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>CRP appears on a trace only from 100 to 150 mg/L</strong>, in the gamma zone — so an ordinary inflammatory CRP is invisible there, and a <strong>broad polyclonal gamma dome</strong> is what inflammation actually looks like."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Sample rules</strong>: <strong>fresh serum</strong>, kept <strong>less than a week at 4 °C</strong>, <strong>never haemolysed</strong>. Capillary zone electrophoresis is the newer technique — fast, fully automated, each serum run independently."
   }
  ],
  "cards": [
@@ -59264,6 +61294,24 @@ SINA.lectures["biochem-tutorial-6"] = {
    "level": "vignette",
    "sec": "s8",
    "followUps": {}
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Where the two transaminases live</strong>: <strong>AST</strong> in liver, heart, muscle and kidney, in both <strong>cytoplasm and mitochondria</strong>; <strong>ALT</strong> in the liver, in the <strong>cytoplasm</strong> only — which is what makes ALT the more liver-specific of the pair."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Cytolysis: what to consider first</strong> — acute viral hepatitis, cirrhosis, liver cancer. What settles it: a <strong>low albumin with a beta-gamma block</strong>, a <strong>normal alpha-fetoprotein</strong> and a <strong>negative serology</strong> together point at <strong>cirrhosis</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>A cholestatic picture without alcohol or drugs</strong>: GGT <strong>30 times</strong> normal against transaminases only 4 to 5 times, conjugated bilirubin and a high cholesterol. With <strong>no dilated bile duct</strong>, raised beta and gamma globulins and <strong>negative B and C serology</strong>, the answer is <strong>primary biliary cirrhosis</strong>, now called primary biliary cholangitis."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The reading order for any liver case</strong>: is the picture <strong>cytolytic</strong> (transaminases dominant) or <strong>cholestatic</strong> (GGT and ALP dominant)? Then ask what the liver still <strong>makes</strong> — albumin and prothrombin time — before naming a disease."
   }
  ],
  "cards": [

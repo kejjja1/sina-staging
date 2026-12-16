@@ -673,7 +673,14 @@ SINA.lectures["toxico-intro"] = {
     "Immunoallergic action"
    ],
    "answer": 2,
-   "why": "The arrow points to: Organophosphates. Inhibit acetylcholinesterase: cholinergic toxidrome; pralidoxime reactivates the enzyme."
+   "why": "The arrow points to: Organophosphates. Inhibit acetylcholinesterase: cholinergic toxidrome; pralidoxime reactivates the enzyme.",
+   "slides": [
+    {
+     "src": "files/slides/toxico-intro/34.jpg",
+     "lec": "Introduction to toxicology",
+     "n": 34
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -685,7 +692,14 @@ SINA.lectures["toxico-intro"] = {
     "Non-specific action"
    ],
    "answer": 1,
-   "why": "The arrow points to: Carbon monoxide. Binds haemoglobin 210 times more than oxygen, forming carboxyhaemoglobin."
+   "why": "The arrow points to: Carbon monoxide. Binds haemoglobin 210 times more than oxygen, forming carboxyhaemoglobin.",
+   "slides": [
+    {
+     "src": "files/slides/toxico-intro/38.jpg",
+     "lec": "Introduction to toxicology",
+     "n": 38
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -697,7 +711,14 @@ SINA.lectures["toxico-intro"] = {
     "Organophosphates"
    ],
    "answer": 1,
-   "why": "The arrow points to: Benzodiazepines. Act on the GABA receptor, like barbiturates and ethanol."
+   "why": "The arrow points to: Benzodiazepines. Act on the GABA receptor, like barbiturates and ethanol.",
+   "slides": [
+    {
+     "src": "files/slides/toxico-intro/43.jpg",
+     "lec": "Introduction to toxicology",
+     "n": 43
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -1398,7 +1419,14 @@ SINA.lectures["toxico-kinetics"] = {
     "Dose / AUC"
    ],
    "answer": 1,
-   "why": "Also ln2 / K."
+   "why": "Also ln2 / K.",
+   "slides": [
+    {
+     "src": "files/slides/toxico-kinetics/64.jpg",
+     "lec": "Toxicokinetics",
+     "n": 64
+    }
+   ]
   },
   {
    "q": "Which substance follows zero-order kinetics?",
@@ -1516,7 +1544,14 @@ SINA.lectures["toxico-kinetics"] = {
     "Excretion"
    ],
    "answer": 1,
-   "why": "The arrow points to: Metabolism. Phase I functionalisation by CYP450 (may create toxic metabolites) and phase II conjugation."
+   "why": "The arrow points to: Metabolism. Phase I functionalisation by CYP450 (may create toxic metabolites) and phase II conjugation.",
+   "slides": [
+    {
+     "src": "files/slides/toxico-kinetics/44.jpg",
+     "lec": "Toxicokinetics",
+     "n": 44
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -3160,7 +3195,14 @@ SINA.lectures["toxico-systemic"] = {
     "Erythrocyte toxicity"
    ],
    "answer": 0,
-   "why": "The arrow points to: Coagulation. Hypocoagulation (warfarin, rodenticides, liver toxins), hypercoagulation (oestrogens, chemotherapy), DIC (sepsis, venoms)."
+   "why": "The arrow points to: Coagulation. Hypocoagulation (warfarin, rodenticides, liver toxins), hypercoagulation (oestrogens, chemotherapy), DIC (sepsis, venoms).",
+   "slides": [
+    {
+     "src": "files/slides/toxico-systemic/47.jpg",
+     "lec": "Systemic toxicology",
+     "n": 47
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",

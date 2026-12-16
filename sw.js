@@ -1,12 +1,12 @@
-const CACHE = "sina-v367";
-const CORE = ["./", "index.html", "css/style.css", "css/remodel.css", "css/community.css", "js/stats.js", "js/smart-beta.js", "js/data/reason-keys.js", "js/reason.js", "js/tour.js", "js/community.js", "js/friends.js", "js/labs.js", "js/app.js", "js/define.js", "js/vendor/gsap.min.js", "js/vendor/lenis.min.js", "js/motion.js", "js/data/highlights.js", "js/data/midscope.js", "js/data/slidenotes.js", "js/data/qalias.js", "js/data/stepq.js", "js/data/wardle.js", "js/wardle.js", "js/data/wardle-slides.js", "js/data/wardle-more.js", "js/data/wardle-jan.js", "js/data/shift-semio.js", "js/data/photos.js", "js/data/occl.js", "js/i18n.js", "js/data/index.js", "js/data/papers.js", "js/data/cases.js", "js/data/paperlec.js", "js/data/paperqs.js", "js/data/repeats.js", "js/data/mocks1.js", "js/data/updates.js", "js/data/m3d.js", "js/data/extras.js", "js/data/lectures-anat3.js", "js/data/lectures-physio.js", "js/data/lectures-semio.js", "js/data/lectures-biochem.js", "js/data/lectures-fa.js", "js/data/lectures-pathanat.js", "js/data/lectures-history.js", "js/data/lectures-toxico.js", "js/data/lectures-pharma.js", "js/data/lectures-infect.js", "js/data/lectures-parasito.js", "js/data/lectures-term1.js", "js/data/lectures-pubhealth1.js", "js/data/lectures-genetics1.js", "js/data/lectures-chem1.js", "js/data/lectures-cellbio1.js", "js/data/lectures-biophys1.js", "js/data/lectures-physics1.js", "js/data/lectures-biochem1.js", "js/data/lectures-anat1.js", "js/data/lectures-immuno1.js", "js/data/lectures-anat2.js", "js/data/lectures-hemato1.js", "js/data/lectures-embryo1.js", "js/data/lectures-histo1.js", "js/data/lectures-bacterio1.js", "js/data/lectures-physio1.js", "js/data/lectures-viro1.js", "manifest.webmanifest", "icons/apple-touch-icon.png", "icons/favicon.svg", "icons/icon-192.png", "icons/icon-512.png"];
+const CACHE = "sina-29fd910ee8";
+const CORE = ["./", "index.html", "js/boot.js", "js/fsrs.js", "css/style.css", "css/remodel.css", "css/community.css", "fonts/instrument-sans.woff2", "fonts/fraunces.woff2", "js/stats.js", "js/smart-beta.js", "js/reason.js", "js/tour.js", "js/community.js", "js/friends.js", "js/labs.js", "js/app.js", "js/define.js", "js/vendor/gsap.min.js", "js/vendor/lenis.min.js", "js/motion.js", "js/wardle.js", "js/i18n.js", "manifest.webmanifest", "icons/apple-touch-icon.png", "icons/favicon.svg", "icons/icon-192.png", "icons/icon-512.png"];
 const CORE_SET = new Set(CORE.filter((u) => u !== "./"));
 self.addEventListener("install", (e) => {
   /* cache: "reload" skips the browser's HTTP cache, so a new version never stores files from the old one */
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(CORE.map((u) => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting()));
 });
 self.addEventListener("activate", (e) => {
-  e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
+  e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE && k !== "sina-data").map((k) => caches.delete(k)))).then(() => self.clients.claim()));
 });
 self.addEventListener("fetch", (e) => {
   const req = e.request;
@@ -19,6 +19,16 @@ self.addEventListener("fetch", (e) => {
   if (isFont) {
     // fonts: cache first
     e.respondWith(caches.open(CACHE).then((cache) => cache.match(req).then((hit) => hit || fetch(req).then((res) => { if (res && (res.ok || res.type === "opaque")) cache.put(req, res.clone()); return res; }))));
+    return;
+  }
+  // data packs (data/core.<hash>.json, data/p/<subject>.<hash>.json) never change once written: cache first, kept across releases.
+  // data/manifest.json says which packs are current: network first, offline falls back to the last copy.
+  if (sameOrigin && /\/data\/(core\.|p\/)[^/]+\.json$/.test(url.pathname)) {
+    e.respondWith(caches.open("sina-data").then((c) => c.match(req).then((hit) => hit || fetch(req).then((res) => { if (res && res.ok) c.put(req, res.clone()); return res; }))));
+    return;
+  }
+  if (sameOrigin && /\/data\/manifest\.json$/.test(url.pathname)) {
+    e.respondWith(fetch(req).then((res) => { if (res && res.ok) { const copy = res.clone(); caches.open("sina-data").then((c) => c.put("data/manifest.json", copy)); } return res; }).catch(() => caches.open("sina-data").then((c) => c.match("data/manifest.json"))));
     return;
   }
   // the app itself (the page and the files listed in CORE): served from this version's cache at once, with no network wait.

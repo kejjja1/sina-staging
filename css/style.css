@@ -1,4 +1,12 @@
-/* Sina: parchment / clinical editorial. Fraunces + Manrope, terracotta and sage. */
+/* Sina: parchment / clinical editorial. Fraunces + Instrument Sans, terracotta and sage.
+   The fonts are served from this site, not from Google: one less company watching every student
+   who opens a lecture, and no render-blocking request to a third party before the page can draw. */
+@font-face { font-family: "Fraunces"; src: url("../fonts/fraunces.woff2") format("woff2-variations"); font-weight: 300 800; font-style: normal; font-display: swap; }
+@font-face { font-family: "Instrument Sans"; src: url("../fonts/instrument-sans.woff2") format("woff2-variations"); font-weight: 400 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Instrument Sans"; src: url("../fonts/instrument-sans-italic.woff2") format("woff2-variations"); font-weight: 400 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "IBM Plex Mono"; src: url("../fonts/plex-mono-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IBM Plex Mono"; src: url("../fonts/plex-mono-500.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "IBM Plex Mono"; src: url("../fonts/plex-mono-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
 :root {
   --bg: #ffffff;
   --surface: #f5f8f5;
@@ -23,7 +31,7 @@
   --t-fast: .15s; --t-base: .28s; --t-slow: .4s;
   --fs-s: .85rem; --fs-m: 1rem; --fs-l: 1.15rem; --fs-xl: 1.45rem;
   --serif: "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
-  --sans: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --sans: "Instrument Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --radius: 10px;
   color-scheme: light;
 }
@@ -42,7 +50,7 @@
   --alert-soft: #4a2a16;
   --sage: #ff8a3d;            /* orange: links, notes */
   --sage-soft: #3b2a1a;
-  --good: #3ee08f;
+  --good: #4cc38a;
   --bad: #ff6b7d;
   --w1: #4d3819;
   --w2: #3a3e44;
@@ -678,7 +686,9 @@ body.noscroll { overflow: hidden; }
 .more-menu a { display: flex; align-items: center; gap: 0.65rem; padding: 0.6rem 0.75rem; border-radius: 8px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: 0.95rem; }
 .more-menu a:hover, .more-menu a:focus-visible { background: var(--surface-2); }
 .more-menu a svg { color: var(--accent); flex: none; }
-.lec-meta { margin: 0.35rem 0 0; min-height: 0.2rem; }
+/* byline, the Midterm pill and the Revised button on one row at even distances: they used to be concatenated
+   with no separator, so the button sat against the professor's name */
+.lec-meta { display: flex; flex-wrap: wrap; align-items: center; gap: .45rem .7rem; margin: .5rem 0 0; min-height: 0.2rem; }
 .lec-meta:empty { display: none; }
 
 /* summary: one-line note and jump list */
@@ -1340,7 +1350,9 @@ nav.quick { max-width: none; grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .read-ecg .re-fg { stroke-dasharray: none; stroke-dashoffset: 0; transition: none; }
 .read-ecg rect { transition: width var(--t-fast) linear; }
 /* quiz progress heartbeat */
-.qecg { position: relative; height: 14px; margin: .2rem 0 1.1rem; }
+/* the progress trace gets a band of its own: clipped, so the drawing cannot spill over the question stem,
+   and stopped short of the ⋯ menu that sits at the right of the same row */
+.qecg { position: relative; height: 18px; width: calc(100% - 3rem); margin: .2rem 0 1.4rem; overflow: hidden; pointer-events: none; }
 .qecg svg { width: 100%; height: 100%; display: block; overflow: visible; }
 .qecg polyline { fill: none; stroke-width: 1.7; vector-effect: non-scaling-stroke; stroke-linejoin: round; stroke-linecap: round; }
 .qe-bg { stroke: var(--line); }
@@ -2206,7 +2218,9 @@ body:has(.qdock) .to-top { bottom: calc(1.2rem + 4.3rem); }
 /* ---------- practice by subject: lecture groups + options panel (a bottom sheet on phones) ---------- */
 @media (min-width: 900px) { .wrap.pq-page { max-width: 64rem; } }
 .pq-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.2rem; align-items: start; margin-top: .9rem; }
-@media (min-width: 900px) { .pq-grid { grid-template-columns: minmax(0, 1fr) 18rem; } }
+/* the options panel was too narrow for its own labels: "Repeated in past papers" broke over three lines */
+@media (min-width: 900px) { .pq-grid { grid-template-columns: minmax(0, 1fr) 23rem; } }
+@media (min-width: 1200px) { .pq-grid { grid-template-columns: minmax(0, 1fr) 26rem; } }
 .pq-g { border: 1px solid var(--line); border-radius: 12px; background: var(--surface); margin-bottom: .6rem; }
 .pq-gh { display: flex; align-items: center; gap: .55rem; padding: .25rem .5rem .25rem .8rem; }
 .pq-gh input, .pq-l input { width: 1.1rem; height: 1.1rem; accent-color: var(--accent); flex: none; margin: 0; }
@@ -2237,7 +2251,7 @@ body:has(.qdock) .to-top { bottom: calc(1.2rem + 4.3rem); }
 .pq-chips button { border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink); border-radius: 999px; padding: .3rem .75rem; font: inherit; font-size: .84rem; font-weight: 600; cursor: pointer; }
 .pq-chips button:hover { border-color: var(--accent); }
 .pq-seg { display: flex; border: 1px solid var(--line-strong); border-radius: 9px; overflow: hidden; }
-.pq-seg button { flex: 1; border: 0; background: transparent; color: var(--ink); font: inherit; font-size: .84rem; font-weight: 600; padding: .45rem .3rem; cursor: pointer; }
+.pq-seg button { flex: 1; min-width: 0; border: 0; background: transparent; color: var(--ink); font: inherit; font-size: .84rem; font-weight: 600; line-height: 1.2; padding: .5rem .35rem; cursor: pointer; hyphens: auto; }
 .pq-seg button + button { border-left: 1px solid var(--line-strong); }
 .pq-seg button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink, #fff); }
 .pq-chips button:focus-visible, .pq-seg button:focus-visible, .pq-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -2345,3 +2359,187 @@ body:has(.qdock) .to-top { bottom: calc(1.2rem + 4.3rem); }
 .wl-more[open] > summary::after { transform: rotate(-135deg); }
 .wl-more > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
 @media (prefers-reduced-motion: reduce) { .wl-more > summary::after { transition: none; } }
+
+/* ---------- flashcards: AnKing-style faces, full screen, landscape (big update, Dec 2026) ---------- */
+.fc-rate .r2 { border-color: #9a6a00; color: #9a6a00; }
+[data-theme="dark"] .fc-rate .r2 { border-color: #e3b341; color: #e3b341; }
+[data-theme="dark"] .fc-rate .r4 { border-color: #7fb2ff; color: #7fb2ff; }
+.fcard.anki .front { font-family: Arial, "Helvetica Neue", sans-serif; font-size: 1.25rem; line-height: 1.45; text-align: center; }
+.fcard.anki .fc-back .front.small { font-size: 1rem; }
+.fcard.anki .back { font-family: Arial, "Helvetica Neue", sans-serif; text-align: center; }
+.fcard .cl { font-weight: 700; color: #1d4ed8; }
+[data-theme="dark"] .fcard .cl { color: #4297f9; }
+.ak-x { border-top: 1px solid var(--line-strong); margin-top: .9rem; padding-top: .7rem; font-size: 1rem; line-height: 1.5; text-align: left; }
+.ak-x p { margin: 0; }
+.ak-x ul { margin: 0; padding-left: 1.1rem; }
+.ak-x li { margin: .2rem 0; }
+.ak-img { display: block; max-width: 100%; max-height: 18rem; margin: .9rem auto 0; border-radius: 8px; background: #fff; }
+.deck-tools .fc-fs { width: 44px; min-height: 44px; padding: 0; display: inline-grid; place-items: center; margin-left: auto; }
+.deck-tools .fc-fs svg { width: 18px; height: 18px; }
+body.fc-full { overflow: hidden; }
+body.fc-full .fc-panel { position: fixed; inset: 0; z-index: 300; background: var(--bg); overflow: auto; margin: 0;
+  padding: calc(12px + env(safe-area-inset-top)) 16px calc(12px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; }
+body.fc-full .fc-panel .fc-stage { flex: 1; display: flex; flex-direction: column; justify-content: center; width: 100%; max-width: 46rem; margin: 0 auto; }
+body.fc-full .fc-panel .fc-actions { position: sticky; bottom: 0; background: var(--bg); padding: .7rem 0 .2rem; }
+body.fc-full .fc-panel .fc-swipe, body.fc-full .fc-panel > .row { display: none; }
+@media (min-width: 760px) { body.fc-full .fcard.anki .front { font-size: 1.45rem; } }
+/* phone turned sideways: card on the left, the four buttons in a column on the right */
+@media (orientation: landscape) and (max-height: 520px) {
+  body.fc-full .fc-panel { display: grid; grid-template-columns: minmax(0, 1fr) 9.5rem; grid-template-rows: auto 1fr; column-gap: 14px; }
+  body.fc-full .fc-panel .deck-tools { grid-column: 1 / -1; }
+  body.fc-full .fc-panel .fc-stage { grid-column: 1; overflow: auto; justify-content: flex-start; }
+  body.fc-full .fc-panel .fc-actions { grid-column: 2; position: static; align-self: center; }
+  body.fc-full .fc-panel .fc-rate { grid-template-columns: 1fr; }
+  body.fc-full .ak-img { max-height: 12rem; }
+}
+body.fc-full .site-header, body.fc-full .tabbar, body.fc-full .sl-bar { display: none !important; }
+/* the page's entrance animation would otherwise pin the full-screen panel inside the page */
+body.fc-full #app, body.fc-full #app > *, body.fc-full .fc-panel { transform: none !important; animation: none !important; filter: none !important; }
+@media (orientation: landscape) and (max-height: 520px) { body.fc-full .fc-panel .fc-actions .fc-show { width: 100%; padding-left: .5rem; padding-right: .5rem; } }
+/* tomorrow on the heatmap: outlined, not filled */
+.hm-fut { background: transparent; box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--ink) 35%, var(--bg)); }
+/* high-yield words on flashcards (==text== in the card) */
+.hy { color: #b42318; }
+[data-theme="dark"] .hy { color: #ff8a80; }
+/* the "why" under the answer, styled like the AnKing note type: navy italic, magenta at night */
+.fcard.anki .ak-x { color: #1e3a8a; font-style: italic; font-size: .92rem; }
+.fcard.anki .ak-x b { font-style: italic; }
+[data-theme="dark"] .fcard.anki .ak-x { color: #e879f9; }
+/* warm-up before a quiz */
+.wu-start { padding: .4rem 0 1rem; }
+.wu-start h2 { margin: .2rem 0 .3rem; }
+.wu-sizes { display: flex; flex-wrap: wrap; gap: .5rem; margin: .9rem 0 .6rem; }
+.wu-top { display: flex; justify-content: space-between; align-items: center; gap: .6rem; flex-wrap: wrap; margin-bottom: .6rem; }
+.wu-cal { margin: .8rem 0; }
+/* own cards and Anki download */
+.anki-ch { display: flex; flex-direction: column; gap: .5rem; margin: .9rem 0 .4rem; }
+.deck-tools #fcnew, .deck-tools #fcanki { flex: none; }
+.fc-edit { margin-left: .4rem; }
+.q-acts { display: flex; align-items: center; gap: .5rem; }
+.q-mkcard { margin-right: auto; }
+/* ignore / edit a question */
+.eq-opt { display: flex; gap: .5rem; align-items: center; margin: .3rem 0; }
+.eq-opt input[type="text"] { flex: 1; min-width: 0; padding: .45rem .6rem; border: 1px solid var(--line-strong); border-radius: 8px; background: var(--bg); color: var(--ink); font: inherit; }
+.q-acts .linkbtn { font-size: .85rem; }
+.ig-list { list-style: none; padding: 0; margin: 1rem 0; }
+.ig-list li { border-top: 1px solid var(--line-strong); padding: .8rem 0; }
+.ig-q { margin: 0 0 .2rem; font-weight: 600; }
+/* explanation under the answer: centred like the answer above it */
+.fcard.anki .ak-x { text-align: center; }
+.fcard.anki .ak-x ul { list-style: none; padding: 0; }
+.fcard.anki .ak-x li { margin: .35rem 0; }
+/* home: this week in one line */
+.today-strip { display: flex; align-items: center; justify-content: space-between; gap: .8rem; flex-wrap: wrap; margin: .6rem 0 .2rem; padding: .55rem .8rem; border: 1px solid var(--line-strong); border-radius: 12px; color: var(--ink); text-decoration: none; font-size: .92rem; }
+.today-strip:hover { border-color: var(--ink); }
+.ts-w { display: inline-flex; gap: 4px; }
+.ts-d { width: 13px; height: 13px; border-radius: 3px; background: color-mix(in srgb, var(--ink) 8%, var(--bg)); }
+.ts-d.l1 { background: color-mix(in srgb, var(--good) 55%, var(--bg)); }
+.ts-d.l2 { background: var(--good); }
+.ts-d.fut { background: transparent; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 18%, var(--bg)); }
+.ts-d.now { outline: 1.5px solid var(--ink); outline-offset: 1px; }
+.hero a.today-strip, a.today-strip, [data-theme="dark"] a.today-strip { color: var(--ink); background: color-mix(in srgb, var(--bg) 82%, transparent); }
+/* question menu (top right of a practice question) */
+.qmenu-w{float:right;position:relative;margin:-.15rem 0 .2rem .6rem;z-index:5}
+.qmenu-w:has(.qmenu[aria-expanded="true"]){z-index:90}
+.qmenu{width:34px;height:34px;border-radius:50%;display:inline-grid;place-items:center;color:var(--muted)}
+.qmenu svg{width:18px;height:18px;fill:currentColor}
+.qmenu:hover,.qmenu[aria-expanded="true"]{color:var(--ink);background:var(--surface)}
+.qmenu-p{position:absolute;right:0;top:calc(100% + 4px);min-width:200px;background:var(--bg);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.14);padding:.3rem;display:flex;flex-direction:column}
+.qmenu-p[hidden]{display:none}
+.qmenu-p button{all:unset;cursor:pointer;padding:.6rem .75rem;border-radius:8px;font-size:.92rem;color:var(--ink)}
+.qmenu-p button:hover,.qmenu-p button:focus-visible{background:var(--surface);outline:none}
+.qmenu-p button{display:flex;flex-direction:column;gap:.05rem}
+.qmenu-p button small{font-size:.75rem;color:var(--muted)}
+.qmenu-p button:disabled{cursor:default;color:var(--muted)}
+.qmenu-p button:disabled:hover{background:none}
+.qmenu-p button[data-a="ign"]{border-top:1px solid var(--line);border-radius:0 0 8px 8px;margin-top:.2rem}
+/* photographs of clinical signs: real, licensed, credited */
+.signbox{margin:.9rem 0;padding:.7rem .8rem;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.sign-h{margin:0;font-weight:600}
+.sign-look{margin:.15rem 0 .6rem;color:var(--muted);font-size:.92rem}
+.sign-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.sign-pic{margin:0;flex:1 1 150px;max-width:260px}
+.sign-pic img{width:100%;height:auto;border-radius:8px;display:block;background:var(--line)}
+.sign-pic figcaption{margin-top:.25rem;font-size:.72rem;line-height:1.35;color:var(--muted)}
+.sign-pic figcaption a{color:inherit;text-decoration:underline}
+.sign-tone{display:block;font-weight:600;color:var(--ink)}
+.sign-hide .sign-show{margin:0}
+
+/* Home: the brand line is the page heading, so it must not take the big headline size */
+/* sized in remodel.css, which loads after this file; only the grid placement stays here */
+.hero.slim h1.hero-brand { margin: 0; line-height: 1; }
+
+/* Home: semesters the student is not in yet fold away */
+details.sem-fold { border-top: 1px solid var(--line); margin: 1.4rem 0 0; }
+details.sem-fold > summary { display: flex; align-items: center; gap: .6rem; padding: .95rem .1rem; cursor: pointer; list-style: none; color: var(--ink); }
+details.sem-fold > summary::-webkit-details-marker { display: none; }
+details.sem-fold > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+.sem-fold .sf-t { font-family: var(--serif, Georgia, serif); font-size: 1.05rem; }
+.sem-fold .sf-n { margin-left: auto; font-family: var(--sans); font-size: .82rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.sem-fold .sf-chev { width: 12px; height: 12px; flex: none; color: var(--muted); transition: transform .18s ease; }
+details.sem-fold[open] .sf-chev { transform: rotate(180deg); }
+details.sem-fold[open] > summary { padding-bottom: .4rem; }
+
+/* Home hero: half a year of flashcard days, in the space the caduceus used to take */
+.hero-art.hero-side { width: min(100%, 380px); height: auto; align-self: center; }
+.hero-heat { display: flex; flex-direction: column; gap: .5rem; padding: .75rem .85rem; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: inherit; text-decoration: none; }
+.hero-heat .hm-g { display: grid; grid-template-rows: repeat(7, auto); gap: 2px; }
+.hero-heat .hm-d { min-width: 0; width: auto; height: auto; aspect-ratio: 1; border-radius: 2px; background: var(--line); }
+.hero-heat .hm-d.l1 { background: color-mix(in srgb, var(--good, #14753f) 35%, var(--line)); }
+.hero-heat .hm-d.l2 { background: color-mix(in srgb, var(--good, #14753f) 65%, var(--line)); }
+.hero-heat .hm-d.l3 { background: var(--good, #14753f); }
+.hero-heat .hm-d.fut { background: transparent; }
+.hero-heat .hm-d.now { outline: 1.5px solid var(--accent); outline-offset: 1px; }
+.hero-heat .hm-c { font-size: .8rem; color: var(--muted); }
+@media (max-width: 560px) {
+  .hero-grid:has(.hero-side) { display: block; }
+  .hero-art.hero-side { width: 100%; margin-top: .75rem; }
+  .hero-heat .hm-g { gap: 1.5px; }
+}
+
+/* Past papers: the "Quiz and PDF" badge repeats on nearly every row, so it stops competing with the
+   title for width and reads as a quiet note instead */
+.lec-list li .pill { background: none; padding: 0; font-weight: 600; font-size: .78rem; color: var(--muted); }
+/* Past papers: the folds are stacked one after another, so they share one line instead of each
+   carrying its own margin */
+details.sem-fold[data-pp] { margin: 0; }
+details.sem-fold[data-pp] > summary { padding: .8rem .1rem; }
+details.sem-fold[data-pp][open] { padding-bottom: .6rem; }
+.pp-sub { margin: .9rem 0 .2rem; font-size: .8rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+
+/* Clinidle long shift: pick a subject, then how many patients */
+.wl-h2 { font-size: 1.05rem; margin: 1.6rem 0 .5rem; }
+.wl-subs { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; }
+.wl-subs button { display: flex; align-items: center; gap: .8rem; width: 100%; text-align: left; padding: .85rem 1rem; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); font: inherit; cursor: pointer; transition: border-color var(--t-fast) ease, background var(--t-fast) ease; }
+.wl-subs button:hover { border-color: var(--accent); background: var(--surface-2); }
+.wl-subs .ws-n { font-weight: 600; }
+.wl-subs .ws-c { margin-left: auto; font-size: .85rem; color: var(--muted); }
+.wl-resume { border: 1px solid var(--line); border-radius: 12px; padding: .9rem 1rem; margin: 1rem 0 0; background: var(--surface); }
+.wl-resume p { margin: 0 0 .7rem; }
+.wl-tot { font-size: 1.05rem; }
+.wl-run-list { list-style: none; margin: 1rem 0 0; padding: 0; }
+.wl-run-list li { display: flex; align-items: center; gap: .7rem; padding: .6rem .1rem; border-bottom: 1px solid var(--line); }
+.wl-run-list li > span:first-child { flex: 1; min-width: 0; }
+.wl-run-list .wl-sq { letter-spacing: -1px; }
+.wl-subs .ws-s { font-size: .78rem; color: var(--muted); font-weight: 500; margin-left: .35rem; }
+.wl-more { margin-top: .9rem; }
+.wl-more > summary { cursor: pointer; font-size: .88rem; color: var(--muted); padding: .4rem .1rem; }
+.wl-more > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+.wl-more > ul { margin-top: .55rem; }
+
+/* ---------- High yield: an index of lectures, then one lecture's notes on their own ---------- */
+.hy-index { list-style: none; margin: .6rem 0 1.2rem; padding: 0; }
+.hy-index li + li { border-top: 1px solid var(--line); }
+.hy-index a { display: flex; align-items: center; justify-content: space-between; gap: .8rem; padding: .7rem .2rem; color: var(--ink); text-decoration: none; }
+.hy-index a:hover .hyi-t { color: var(--accent); }
+.hyi-t { font-weight: 600; }
+.hy-back { margin: .2rem 0 .6rem; font-size: .88rem; }
+.hy-h { margin: 0 0 .2rem; }
+.hy-sub { margin: 0 0 .9rem; }
+.hy-nav { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.4rem; }
+.hy-nav .btn { flex: 1 1 10rem; text-align: center; }
+
+/* Long shift reads as a thing to tap, not another crumb: green on the light theme, white on the dark one */
+.crumbs a.cl-hl { display: inline-block; padding: .1rem .55rem; border-radius: 999px; background: var(--accent); color: var(--accent-ink); font-weight: 600; text-decoration: none; }
+.crumbs a.cl-hl:hover { filter: brightness(1.08); }
+:root[data-theme="dark"] .crumbs a.cl-hl { background: #ffffff; color: #15201a; }

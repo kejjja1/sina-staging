@@ -62,7 +62,7 @@
   --alert-soft: #4a2a16;
   --sage: #ff8a3d;          /* orange: links, notes */
   --sage-soft: #3b2a1a;
-  --good: #3ee08f;
+  --good: #4cc38a;
   --bad: #ff6b7d;
   --lattice: #ff8a3d;
   --lattice-op: .12;
@@ -201,19 +201,36 @@ html { scrollbar-color: var(--line-strong) transparent; overflow-x: clip; }
   from { -webkit-mask-position: 0 0, 0 0; mask-position: 0 0, 0 0; }
   to { -webkit-mask-position: 64px 110.85px, 0 0; mask-position: 64px 110.85px, 0 0; }
 }
+/* Home carries the wordmark again, large, with the trace running underneath it and the heatmap beside it.
+   The header keeps its own small wordmark, so the two are deliberately different sizes and dot colours. */
 .hero-brand {
-  font-family: var(--mono);
-  font-size: .82rem;
-  font-weight: 500;
-  letter-spacing: .14em;
-  color: var(--muted);
-  display: none; /* the wordmark already sits in the header */
+  font-family: var(--serif);
+  font-size: clamp(2.4rem, 6vw, 3.6rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1;
+  color: var(--ink);
+  margin: 0;
+  display: block;
 }
+/* Colour the S and the dot by their own classes, never by a bare "span": motion.js splits the wordmark into
+   spans to animate it, so a descendant rule here turns the whole word green instead of just the dot. */
+.hero-brand .hb-s { color: var(--accent); }
+/* the dot is the signal colour everywhere else on the site: the header wordmark's dot and the dot that ends
+   the trace right below this one. Red on light, orange on dark, and it follows the mode on its own. */
+.hero-brand .hb-dot { color: var(--signal); }
+/* style.css also paints every span inside the wordmark green, and motion.js wraps each part in spans to
+   animate it, so those wrappers have to take the colour of the part they sit in, not that rule's. */
+.hero-brand .hw, .hero-brand .hw > span { color: inherit; }
+.hero-grid .hero-brand { text-transform: none; }
+/* on Home the search is the full width of the hero, from under the wordmark to the end of the heatmap */
+.hero-grid .home-search { max-width: none; }
 .hero.slim h1 { font-size: clamp(2.3rem, 6.2vw, 4.4rem); max-width: 14ch; margin-bottom: 1.4rem; }
-.hero-grid { grid-template-areas: "brand art" "h art" "e art" "s art"; }
+/* the search runs the whole width, from under the wordmark to the end of the heatmap */
+.hero-grid { grid-template-areas: "brand art" "h art" "e art" "s s"; }
 .hero-grid h1 { margin-bottom: 0; }
 .hero-grid .home-search { margin-top: 1.6rem; }
-.ecg-row { grid-area: e; display: flex; align-items: center; gap: .8rem; margin-top: .7rem; max-width: 30rem; }
+.ecg-row { grid-area: e; display: flex; align-items: center; gap: .8rem; margin-top: .35rem; max-width: 30rem; }
 .hero-ecg { display: block; flex: 1 1 auto; min-width: 0; width: 100%; max-width: 26rem; height: 34px; overflow: visible; }
 .hero-ecg path { fill: none; stroke: var(--signal); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .hero-ecg .ecg-base { opacity: .45; }
@@ -514,3 +531,13 @@ html.lenis, html.lenis body { height: auto; }
 /* phones: the header holds at most what fits. Light/dark moves to the settings menu, the online counter to the site menu */
 @media (max-width: 480px) { .site-header .theme-dot { display: none; } }
 @media (max-width: 374px) { .site-header .online-btn { display: none; } }
+
+/* Home already carries the wordmark large in the hero, so the header's small one would be the same name twice
+   on the one page where its link goes nowhere. Hidden on Home only; every other page keeps it.
+   It keeps its space rather than being removed: display:none reflowed the header 56px left the moment the page
+   became Home, which slid the year picker under the pointer that had just tapped the wordmark and opened its
+   menu over the hero. Invisible, unclickable, same width. */
+body[data-route="home"] header .wordmark { visibility: hidden; pointer-events: none; }
+
+/* the dot takes the taps for the trace easter egg: a wider hit area on a phone, and no text cursor giving it away */
+.hero-brand .hb-dot { cursor: default; padding: 0 .12em; margin: 0 -.12em; }

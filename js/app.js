@@ -1,80 +1,8 @@
 (function () {
   "use strict";
   var S = window.SINA;
-  /* past papers turned into online quizzes live in js/data/paperqs.js */
-  (S.papers || []).forEach(function (p) { var q = S.paperQs && S.paperQs[p.id]; if (q && !(p.questions && p.questions.length)) { p.questions = q; p.keyBy = (S.paperKeyBy || {})[p.id] || p.keyBy; } });
+  /* past-paper quizzes, picture and flowchart questions and covered-label questions are prepared at build time: build/prep.cjs */
   var app = document.getElementById("app");
-  /* Picture (diagram) questions are kept out of quizzes until the new picture-question design is approved.
-     They stay in each lecture as picMcqs, and the Visual tab and picture flashcards are unchanged. */
-  Object.keys(S.lectures || {}).forEach(function (lid) {
-    var L = S.lectures[lid]; if (!L.mcqs) return;
-    L.picMcqs = L.mcqs.filter(function (q) { return q.target; });
-    L.mcqs = L.mcqs.filter(function (q) { return !q.target; });
-  });
-  /* Flowchart questions (model D): box diagrams become a vertical chain of steps with one step blank. */
-  function flowOrder(fig) {
-    if (fig._flow) return fig._flow;
-    var box = {}, keys = Object.keys(fig.parts || {});
-    keys.forEach(function (k) { var m = /x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="([\d.]+)"/.exec(fig.parts[k].shape || ""); if (m) box[k] = [+m[1], +m[2], +m[3], +m[4]]; });
-    function near(x, y) { var best = null, bd = 1e9; keys.forEach(function (k) { var b = box[k]; if (!b) return; var dx = Math.max(b[0] - x, 0, x - b[0] - b[2]), dy = Math.max(b[1] - y, 0, y - b[1] - b[3]), d = dx * dx + dy * dy; if (d < bd) { bd = d; best = k; } }); return bd < 900 ? best : null; }
-    var next = {}, indeg = {}; keys.forEach(function (k) { indeg[k] = 0; next[k] = []; });
-    String(fig.base || "").replace(/<line[^>]*x1="([\d.]+)" y1="([\d.]+)" x2="([\d.]+)" y2="([\d.]+)"/g, function (_, a, b, c, d) { var u = near(+a, +b), v = near(+c, +d); if (u && v && u !== v && next[u].indexOf(v) < 0) { next[u].push(v); indeg[v]++; } });
-    var pos = function (k) { var b = box[k] || [0, 0]; return b[1] * 10 + b[0]; }, order = [], linked = {};
-    keys.forEach(function (k) { if (next[k].length) { linked[k] = 1; next[k].forEach(function (v) { linked[v] = 1; }); } });
-    var q = keys.filter(function (k) { return !indeg[k] && linked[k]; }).sort(function (a, b) { return pos(a) - pos(b); });
-    while (q.length) { var k = q.shift(); order.push(k); next[k].forEach(function (v) { if (--indeg[v] === 0) q.push(v); }); }
-    keys.forEach(function (k) { if (order.indexOf(k) < 0) order.push(k); });
-    fig._next = next; fig._indeg = {}; keys.forEach(function (k) { fig._indeg[k] = 0; }); keys.forEach(function (k) { next[k].forEach(function (v) { fig._indeg[v]++; }); });
-    return (fig._flow = order);
-  }
-  Object.keys(S.lectures || {}).forEach(function (lid) {
-    var L = S.lectures[lid], fig = L.visual && L.visual.figure;
-    if (!fig || !L.picMcqs || !L.picMcqs.length || !isBoxFig(fig)) return;
-    var info = {};
-    L.picMcqs.forEach(function (q) { var a = q.answers ? q.answers[0] : q.answer, m = /^The arrow points to: (.*?)\.\s*(.*)$/.exec(q.why || ""); info[q.target] = { name: q.options[a], desc: m ? m[2] : "" }; });
-    var order = flowOrder(fig).filter(function (k) { return info[k]; });
-    if (order.length < 3) return;
-    L.flow = { title: fig.alt || "", steps: order.map(function (k) { return { k: k, name: info[k].name, desc: info[k].desc }; }) };
-    /* plain text questions: the step's description is given, the student names the step.
-       Stems never name another step, so moving between questions gives nothing away. */
-    var topic = (fig.alt || L.title).replace(/,?\s*step by step\.?$/i, "").replace(/\.$/, ""), names = order.map(function (k) { return info[k].name; });
-    order.forEach(function (u) {
-      var d = info[u].desc; if (!d || d.length < 25) return;
-      var nm = info[u].name, lowd = d.toLowerCase();
-      if (nm.toLowerCase().split(/[^a-z0-9]+/).some(function (w) { return w.length > 3 && lowd.indexOf(w.slice(0, 5)) > -1; })) return;
-      var rnd = seeded(lid + "|" + u), pool = names.filter(function (n) { return n !== nm; });
-      for (var k = pool.length - 1; k > 0; k--) { var j = Math.floor(rnd() * (k + 1)), t = pool[k]; pool[k] = pool[j]; pool[j] = t; }
-      var opts = pool.slice(0, 3).concat([nm]);
-      for (k = opts.length - 1; k > 0; k--) { j = Math.floor(rnd() * (k + 1)); t = opts[k]; opts[k] = opts[j]; opts[j] = t; }
-      if (opts.length < 3) return;
-      /* each of these has a hand-written, specific stem in js/data/stepq.js ("" = dropped); the old generic stem is only a fallback */
-      var sk = lid + "|" + u, own = S.stepQ && S.stepQ[sk];
-      if (own === "") return;
-      var mq = { q: own || (topic + ": which step is this? \u201c" + d.replace(/\.$/, "") + ".\u201d"), options: opts, answer: opts.indexOf(nm), why: own ? "\u201c" + d.replace(/\.$/, "") + ".\u201d This describes " + nm + "." : "This describes " + nm + ".", _sk: sk };
-      /* every option explained: a wrong option is another part of the same diagram, so say what that part is */
-      var byName = {}; order.forEach(function (x) { byName[info[x].name] = info[x].desc; });
-      mq.notes = opts.map(function (o) { return o === nm ? mq.why : (byName[o] ? o + ": " + byName[o].replace(/\.?$/, ".") : ""); });
-      var ssl = S.stepSlides && S.stepSlides[sk];
-      if (ssl) mq.slides = ssl.slice(1).map(function (n) { return { src: "files/slides/" + ssl[0] + "/" + (n < 10 ? "0" : "") + n + ".jpg", lec: L.title, n: n }; });
-      L.mcqs.push(mq);
-    });
-  });
-  /* Covered-label questions (model A): real labelled atlas plates, labels hidden under tiles, one tile asked. */
-  function seeded(str) { var h = 1779033703 ^ str.length; for (var i = 0; i < str.length; i++) { h = Math.imul(h ^ str.charCodeAt(i), 3432918353); h = h << 13 | h >>> 19; } return function () { h = Math.imul(h ^ h >>> 16, 2246822507); h = Math.imul(h ^ h >>> 13, 3266489909); return ((h ^= h >>> 16) >>> 0) / 4294967296; }; }
-  function occBase(t) { return t.replace(/\s*\([^)]*\)\s*$/, "").replace(/,.*$/, "").toLowerCase(); }
-  Object.keys(S.occl || {}).forEach(function (fk) {
-    var f = S.occl[fk], seen = {};
-    f.labels.forEach(function (lb, i) {
-      var t = lb[4]; if (seen[t]) return; seen[t] = 1;
-      var rnd = seeded(fk + "|" + t), pool = f.labels.map(function (x) { return x[4]; }).filter(function (x, j, a) { return a.indexOf(x) === j && occBase(x) !== occBase(t); });
-      for (var k = pool.length - 1; k > 0; k--) { var j = Math.floor(rnd() * (k + 1)), tmp = pool[k]; pool[k] = pool[j]; pool[j] = tmp; }
-      var opts = pool.slice(0, 3).concat([t]);
-      for (k = opts.length - 1; k > 0; k--) { j = Math.floor(rnd() * (k + 1)); tmp = opts[k]; opts[k] = opts[j]; opts[j] = tmp; }
-      if (opts.length < 2) return;
-      var q = { q: "Which structure is under the yellow tile?", options: opts, answer: opts.indexOf(t), occ: { f: fk, i: i }, why: "The yellow tile hides the printed label: " + t + "." };
-      ((f.lecMap && f.lecMap[t]) ? [f.lecMap[t]] : f.lecs).forEach(function (lid) { var L = S.lectures[lid]; if (L && L.mcqs) L.mcqs.push(q); });
-    });
-  });
 
   /* ---------- helpers ---------- */
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
@@ -93,6 +21,15 @@
     if (window.SinaSync && SinaSync.on()) { clearTimeout(syncTimer); syncTimer = setTimeout(function () { SinaSync.run(); }, 15000); }
   }
   function subjectById(id) { return S.subjects.filter(function (s) { return s.id === id; })[0]; }
+  /* which subject a lecture belongs to, so a card or a tile can say where it comes from */
+  function subjectOfLecture(lid) {
+    var subs = S.subjects || [];
+    for (var i = 0; i < subs.length; i++) {
+      var g = subs[i].groups || [];
+      for (var j = 0; j < g.length; j++) for (var k = 0; k < g[j].items.length; k++) if (g[j].items[k].id === lid) return subs[i];
+    }
+    return null;
+  }
   var T = S.t || function (k) { return k; };
   /* ---------- year / program ---------- */
   var PROGS = S.programs || [{ id: "y3-anglo" }];
@@ -433,14 +370,26 @@
     if (practiceSubs.length) g += mrow("#/practice", "Practice questions", "", i++);
     g += mrow("#/papers", T("nav.papers"), "", i++);
     if (wlOn()) g += mrow("#/clinidle", "Clinidle", wlCase(wlDay()) ? "Today" : "", i++);
+    if (wlOn()) g += mrow("#/clinidle/run", "Long shift", "", i++);
     if (smartOpen()) g += mrow("#/smart/enable/sina-smart-beta", "Smart practice", "Beta", i++);
     h += mgroup("Study", g, gi);
+    /* My work: the pages a student keeps coming back to. They used to be reachable only through a Home tile,
+       and the tiles only appear when they have something in them, so a student with no mistakes yet had no way
+       to reach their progress at all. */
+    gi = i++; g = "";
+    var dueN = allDue(), mkN = mistakeList().length;
+    g += mrow("#/review", "Flashcards due", dueN ? String(dueN) : "", i++);
+    g += mrow("#/mistakes", "Redo my mistakes", mkN ? String(mkN) : "", i++);
+    g += mrow("#/weak", "Weak spots", "", i++);
+    g += mrow("#/progress", "My progress", "", i++);
+    h += mgroup("My work", g, gi);
     gi = i++; g = "";
     if (window.SinaFriends && SinaFriends.on()) g += mrow("#/friends", "Friends", SinaFriends.badge() ? "New" : "", i++);
     if (window.SinaChat && SinaChat.configured()) { var oc = (SinaChat.counts() || {}).all || 0; g += mrow("#/chat", "Chat", oc ? oc + " online" : "", i++); }
     h += mgroup("Together", g, gi);
     gi = i++; g = mrow("#/apps", T("nav.apps"), "", i++);
     if (S.usmle) g += mrow("#/usmle", "USMLE prep", "", i++);
+    g += mrow("#/account", (window.SinaSync && SinaSync.acc && SinaSync.acc()) ? "My account" : "Create an account", "", i++);
     g += mrow("#/updates", T("nav.updates"), newBadge() ? "New" : "", i++);
     h += mgroup("More", g, gi);
     var subj = '<button class="mback" type="button" data-go="mv-main">← Back</button>', j = 0;
@@ -546,7 +495,7 @@
       });
       (L.cards || []).forEach(function (c) {
         if (c.type === "image") return;
-        out.push({ kind: "Flashcard", deep: 1, title: c.front, sub: it.title, href: "#/find/c/" + it.id + "/" + encodeURIComponent(c.id), hay: c.front + " " + c.back });
+        out.push({ kind: "Flashcard", deep: 1, title: cardPlain(c.front), sub: it.title, href: "#/find/c/" + it.id + "/" + encodeURIComponent(c.id), hay: cardPlain(c.front + " " + (c.back || "")) });
       });
     }); }); });
     (S.papers || []).forEach(function (x) {
@@ -747,27 +696,19 @@
     setView(html + "</div>", "USMLE prep");
   }
 
-  /* ---------- Anki-style flashcard scheduling, shared by AnKing and lecture flashcards ----------
-     entry = [due day, interval in days (0 = still learning), ease x100, lapses] */
-  function srsNext(e, g) {
-    var d = dayNo(), ivl = e ? e[1] : 0, ease = e ? e[2] : 250, lap = e ? e[3] : 0, n;
-    if (g === 1) { if (ivl > 0) { lap++; ease = Math.max(130, ease - 20); } return [d, 0, ease, lap]; }
-    if (ivl < 1) { if (g === 2) return [d, 0, ease, lap]; n = g === 4 ? 4 : 1; }
-    else if (g === 2) { n = Math.max(ivl + 1, Math.round(ivl * 1.2)); ease = Math.max(130, ease - 15); }
-    else if (g === 3) n = Math.max(ivl + 1, Math.round(ivl * ease / 100));
-    else { n = Math.max(ivl + 2, Math.round(ivl * ease / 100 * 1.3)); ease += 15; }
-    n = Math.min(n, 3650); return [d + n, n, ease, lap];
-  }
-  function srsFmt(n) { return !n ? "<10m" : n < 30 ? n + "d" : n < 365 ? Math.round(n / 30) + "mo" : Math.round(n / 36.5) / 10 + "y"; }
+  /* ---------- flashcard scheduling (FSRS, js/fsrs.js from src/fsrs.ts), shared by AnKing, lecture flashcards and misconception reviews ----------
+     entry = [due day, interval in days (0 = still learning), 250, lapses, fsrs state]; entries saved before FSRS are converted on their next review */
+  function srsNext(e, g) { return window.SinaFSRS.next(e, g, Date.now()); }
   function rateHTML(e) {
+    var pv = window.SinaFSRS.preview(e, Date.now());   /* the real time each button gives, like Anki: <1m, <6m, <10m, 8d */
     return '<div class="fc-rate" role="group" aria-label="How well did you know it?">' + [[1, "Again", "r1"], [2, "Hard", "r2"], [3, "Good", "r3"], [4, "Easy", "r4"]].map(function (b) {
-      return '<button type="button" class="btn ' + b[2] + '" data-g="' + b[0] + '"><span>' + b[1] + "</span><small>" + srsFmt(srsNext(e, b[0])[1]) + "</small></button>";
+      return '<button type="button" class="btn ' + b[2] + '" data-g="' + b[0] + '"><span>' + b[1] + "</span><small>" + window.SinaFSRS.label(pv[b[0] - 1]) + "</small></button>";
     }).join("") + "</div>";
   }
   function akLog(k) { var l = store.get("sina:aklog", {}), d = dayNo(); l[d] = l[d] || [0, 0]; l[d][k]++; var ks = Object.keys(l); if (ks.length > 400) ks.sort().slice(0, ks.length - 400).forEach(function (x) { delete l[x]; }); store.set("sina:aklog", l); }
   function fcLog() { var l = store.get("sina:fclog", {}), d = dayNo(); l[d] = (l[d] || 0) + 1; var ks = Object.keys(l); if (ks.length > 400) ks.sort().slice(0, ks.length - 400).forEach(function (x) { delete l[x]; }); store.set("sina:fclog", l); }
   /* Anki-style review heatmap: the last year, one square per day, darker = more reviews */
-  function heatHTML(cnt, what) {
+  function heatHTML(cnt, what, due) {
     var d = dayNo(), start = d - 364, MS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
     start -= (new Date(start * 864e5).getUTCDay() + 6) % 7;
     var mx = 0, tot = 0, act = 0, first = null, best = 0, run = 0;
@@ -777,9 +718,11 @@
     for (var c = start, ci = 0; c <= d; c += 7, ci++) {
       var col = "";
       for (var k = 0; k < 7; k++) {
-        var day = c + k; if (day > d) { col += '<i class="hm-x"></i>'; continue; }
+        var day = c + k;
+        if (day === d + 1 && due) { var td = new Date(day * 864e5), nd = due(day); col += '<i class="hm-fut" data-h="Tomorrow, ' + td.getUTCDate() + " " + MS[td.getUTCMonth()] + ": " + nd + " due" + '" title="Tomorrow: ' + nd + ' due"></i>'; continue; }
+        if (day > d) { col += '<i class="hm-x"></i>'; continue; }
         var n = cnt[day] || 0, lv = n ? Math.min(4, Math.ceil(n / Math.max(mx, 1) * 4)) : 0, dt = new Date(day * 864e5);
-        col += '<i class="hm-' + lv + (day === d ? " hm-today" : "") + '" data-h="' + dt.getUTCDate() + " " + MS[dt.getUTCMonth()] + " " + dt.getUTCFullYear() + ": " + n + " " + what + '" title="' + dt.getUTCDate() + " " + MS[dt.getUTCMonth()] + ": " + n + '"></i>';
+        col += '<i class="hm-' + lv + (day === d ? " hm-today" : "") + '" data-h="' + (day === d ? "Today: " + n + " " + what + " studied" + (due ? " · " + due(d + 1) + " due tomorrow" : "") : dt.getUTCDate() + " " + MS[dt.getUTCMonth()] + " " + dt.getUTCFullYear() + ": " + n + " " + what) + '" title="' + dt.getUTCDate() + " " + MS[dt.getUTCMonth()] + ": " + n + '"></i>';
       }
       var m0 = new Date(c * 864e5), m6 = new Date(Math.min(c + 6, d) * 864e5);
       months += "<span>" + (ci === 0 || m6.getUTCMonth() !== m0.getUTCMonth() || m0.getUTCDate() === 1 ? MS[m6.getUTCMonth()] : "") + "</span>";
@@ -787,18 +730,24 @@
     }
     var span = first === null ? 0 : d - first + 1;
     return '<div class="hm"><div class="hm-scroll"><div class="hm-months">' + months + '</div><div class="hm-grid">' + cols + "</div></div>" +
-      '<p class="hm-tip" aria-live="polite">' + (tot ? "Tap a day to see its count." : "Each square is a day. It fills in as you study.") + "</p>" +
+      '<p class="hm-tip" aria-live="polite">' + (due && (tot || due(d + 1)) ? "Today: " + (cnt[d] || 0) + " " + what + " studied · " + due(d + 1) + " due tomorrow" : tot ? "Tap a day to see its count." : "Each square is a day. It fills in as you study.") + "</p>" +
       '<div class="hm-stats"><div><b>' + (act ? Math.round(tot / act) : 0) + '</b><span>daily average</span></div><div><b>' + (span ? Math.round(act / span * 100) : 0) + '%</b><span>days studied</span></div><div><b>' + best + '</b><span>longest flashcard streak</span></div><div><b>' + cur + '</b><span>current flashcard streak</span></div></div>' +
       '<div class="hm-key" aria-hidden="true">Less <i class="hm-0"></i><i class="hm-1"></i><i class="hm-2"></i><i class="hm-3"></i><i class="hm-4"></i> More</div></div>';
   }
   function heatWire(root) {
     root.querySelectorAll(".hm").forEach(function (h) {
       var sc = h.querySelector(".hm-scroll"), tip = h.querySelector(".hm-tip"); sc.scrollLeft = sc.scrollWidth;
-      h.querySelector(".hm-grid").addEventListener("click", function (e) { var c = e.target.closest("[data-h]"); if (!c) return; h.querySelectorAll(".hm-sel").forEach(function (x) { x.classList.remove("hm-sel"); }); c.classList.add("hm-sel"); tip.textContent = c.dataset.h; });
+      var g = h.querySelector(".hm-grid"), base = tip.textContent, pick = null;
+      g.addEventListener("click", function (e) { var c = e.target.closest("[data-h]"); if (!c) return; h.querySelectorAll(".hm-sel").forEach(function (x) { x.classList.remove("hm-sel"); }); c.classList.add("hm-sel"); pick = c.dataset.h; tip.textContent = pick; });
+      /* mouse: the line under the grid follows the pointer, and goes back when it leaves */
+      g.addEventListener("mouseover", function (e) { var c = e.target.closest("[data-h]"); if (c) tip.textContent = c.dataset.h; });
+      g.addEventListener("mouseleave", function () { tip.textContent = pick || base; });
     });
   }
   function akDue(day) { var a = store.get("sina:aksrs", {}), n = 0; if (day == null) day = dayNo(); Object.keys(a).forEach(function (f) { var m = a[f]; for (var k in m) if (m[k][0] <= day) n++; }); return n; }
-  function fcDue(day) { var a = store.get("sina:fcsrs", {}), n = 0; if (day == null) day = dayNo(); for (var k in a) if (a[k][0] <= day && inProgram(k.split("|")[0])) n++; return n; }
+  /* a saved card that no longer exists (card set replaced) is not counted as due; lectures not loaded yet are trusted */
+  function fcLive(k) { var i = k.indexOf("|"), L = S.lectures[k.slice(0, i)], id = k.slice(i + 1); return !L || L._stub || !L.cards || L.cards.some(function (c) { return c && c.id === id; }) || (/^my-/.test(id) && myCards(L.id).some(function (c) { return c.id === id; })); }
+  function fcDue(day) { var a = store.get("sina:fcsrs", {}), n = 0; if (day == null) day = dayNo(); for (var k in a) if (a[k][0] <= day && inProgram(k.split("|")[0]) && fcLive(k)) n++; return n; }
   function allDue(day) { return dueList(day).length + akDue(day) + fcDue(day); }
   var remT; function remindSoon() { clearTimeout(remT); remT = setTimeout(remindSync, 4000); }
   /* keyboard for the card on screen: space or Enter flips, 1-4 rates */
@@ -809,6 +758,7 @@
   });
   function fcKeys(el, shown, flip, rate) {
     FCK = { el: el, key: function (e) {
+      if ((e.key === "f" || e.key === "F") && document.getElementById("fcfs")) { e.preventDefault(); document.getElementById("fcfs").click(); return; }
       if ((e.key === " " || e.key === "Enter") && !shown()) { if (e.target.closest && e.target.closest("button, a")) return; e.preventDefault(); flip(); }
       else if (shown() && /^[1-4]$/.test(e.key)) { e.preventDefault(); rate(+e.key); }
     } };
@@ -1009,7 +959,7 @@
       ring(learned / tot * 100, "ak-r1", learned.toLocaleString("en") + (learned === 1 ? " card" : " cards") + " learned") + ring(qs / tot * 100, "ak-r2", qs.toLocaleString("en") + (qs === 1 ? " question" : " questions") + " seen") +
       '<div class="ak-stats"><div><b>' + (qs ? Math.round(ok / qs * 100) + "%" : "–") + "</b><span>questions right</span></div><div><b>" + akDue().toLocaleString("en") + "</b><span>cards due today</span></div>" +
       "<div><b>" + (today[0] + today[1]) + "</b><span>done today</span></div><div><b>" + streak + '</b><span>day streak</span></div></div></div>' +
-      (function () { var c = {}; for (var k in log) c[k] = (log[k][0] || 0) + (log[k][1] || 0); return '<div class="ak-heat"><p class="ak-fc-h">Review heatmap</p>' + heatHTML(c, "cards and questions") + "</div>"; })() +
+      (function () { var c = {}; for (var k in log) c[k] = (log[k][0] || 0) + (log[k][1] || 0); return '<div class="ak-heat"><p class="ak-fc-h">Review heatmap</p>' + heatHTML(c, "cards and questions", akDue) + "</div>"; })() +
       (studied ? '<div class="ak-fc"><p class="ak-fc-h">Cards due, next 7 days</p><div class="ak-fc-bars">' + fc.map(function (v, k) { var dt = new Date(now.getTime() + k * 864e5); return '<div class="ak-fc-col" title="' + v + ' due"><span class="ak-fc-v">' + (v || "") + '</span><span class="ak-fc-b" style="height:' + Math.max(v ? 6 : 2, Math.round(v / mx * 56)) + 'px"></span><span class="ak-fc-d">' + (DN[k] || wd[dt.getDay()]) + "</span></div>"; }).join("") + "</div></div>" : "") +
       (rows.length ? '<details class="ak-chaps"><summary>By chapter (' + rows.length + ' started)</summary><ul class="pbars">' + rows.map(function (r) {
         return '<li><a href="#/anking" data-tr="' + r.s.f + '"><span class="pb-name">' + esc(r.s.label) + '</span><span class="pb-num">' + (r.pct ? r.pct : "<1") + "% · " + r.n.toLocaleString("en") + "/" + r.s.n.toLocaleString("en") + '</span><span class="pb-track"><span class="pb-fill ' + (r.pct >= 60 ? "good" : r.pct >= 25 ? "mid" : "low") + '" style="--w:' + Math.max(1, r.pct) + '%"></span></span></a></li>';
@@ -1257,6 +1207,43 @@
     for (var i = 0; i < subs.length; i++) for (var j = 0; j < subs[i].groups.length; j++) for (var k = 0; k < subs[i].groups[j].items.length; k++) { var id = subs[i].groups[j].items[k].id; if (S.lectures[id]) return id; }
     return "";
   }
+  /* home: one slim line, streak · cards today · due tomorrow, and this week as 7 squares; tap for My progress.
+     Hidden until the student has studied at least once, so a new visitor never sees an empty grid. */
+  function todayStrip() {
+    var days = store.get("sina:days", []), fl = store.get("sina:fclog", {}), al = store.get("sina:aklog", {}), d = dayNo();
+    function cardsOn(x) { var a = al[x] || [0, 0]; return (fl[x] || 0) + (a[0] || 0) + (a[1] || 0); }
+    function dateOf(x) { var t = new Date(x * 864e5); return t.getUTCFullYear() + "-" + ("0" + (t.getUTCMonth() + 1)).slice(-2) + "-" + ("0" + t.getUTCDate()).slice(-2); }
+    var any = days.length || Object.keys(fl).length || Object.keys(al).length; if (!any) return "";
+    var stk = streakDays(), today0 = cardsOn(d), due = fcDue(d + 1) + akDue(d + 1);
+    var mon = d - ((new Date(d * 864e5).getUTCDay() + 6) % 7), DN = ["M", "T", "W", "T", "F", "S", "S"], sq = "";
+    for (var i = 0; i < 7; i++) {
+      var x = mon + i, n = cardsOn(x) + (days.indexOf(dateOf(x)) > -1 ? 1 : 0);
+      sq += '<i class="ts-d' + (x > d ? " fut" : n ? (n >= 20 ? " l2" : " l1") : "") + (x === d ? " now" : "") + '" title="' + DN[i] + '"></i>';
+    }
+    return '<a class="today-strip" href="#/progress" aria-label="Your week: ' + stk + " day streak, " + today0 + " cards today, " + due + ' due tomorrow. Open My progress.">' +
+      '<span class="ts-t">' + (stk ? '<b>' + stk + "-day streak</b> · " : "") + today0 + " card" + (today0 === 1 ? "" : "s") + " today · " + due + " due tomorrow</span>" +
+      '<span class="ts-w" aria-hidden="true">' + sq + "</span></a>";
+  }
+  /* Home hero, right of the search box: half a year of flashcard days (Saad, 15 Dec).
+     It replaces the week strip, so it carries the same line and costs the page almost no height.
+     A student with no history gets nothing here, the same rule the tiles follow. */
+  var HEAT_WEEKS = 26;
+  function heatMini() {
+    var days = store.get("sina:days", []), fl = store.get("sina:fclog", {}), al = store.get("sina:aklog", {}), d = dayNo();
+    function cardsOn(x) { var a = al[x] || [0, 0]; return (fl[x] || 0) + (a[0] || 0) + (a[1] || 0); }
+    function dateOf(x) { var t = new Date(x * 864e5); return t.getUTCFullYear() + "-" + ("0" + (t.getUTCMonth() + 1)).slice(-2) + "-" + ("0" + t.getUTCDate()).slice(-2); }
+    if (!(days.length || Object.keys(fl).length || Object.keys(al).length)) return "";
+    var WK = HEAT_WEEKS, mon = d - ((new Date(d * 864e5).getUTCDay() + 6) % 7), start = mon - (WK - 1) * 7, cells = "", tot = 0;
+    for (var w = 0; w < WK; w++) for (var i = 0; i < 7; i++) {
+      var x = start + w * 7 + i, n = cardsOn(x) + (days.indexOf(dateOf(x)) > -1 ? 1 : 0);
+      if (x <= d) tot += n;
+      cells += '<i class="hm-d' + (x > d ? " fut" : n ? (n >= 20 ? " l3" : n >= 8 ? " l2" : " l1") : "") + (x === d ? " now" : "") + '" style="grid-column:' + (w + 1) + ";grid-row:" + (i + 1) + '"></i>';
+    }
+    var due = fcDue(d + 1) + akDue(d + 1), tod = cardsOn(d);
+    return '<a class="hero-heat" href="#/progress" aria-label="Your last ' + WK + ' weeks of flashcards. Open My progress."><span class="hm-g" style="grid-template-columns:repeat(' + WK + ',minmax(0,1fr))">' + cells + "</span>" +
+      '<span class="hm-c">' + (streakDays() ? "<b>" + streakDays() + "-day streak</b> \u00b7 " : "") + tod + " card" + (tod === 1 ? "" : "s") + " today \u00b7 " + due + " due tomorrow</span></a>";
+  }
+  function heroSide() { var h = heatMini(); return h ? '<div class="hero-art hero-side">' + h + "</div>" : ""; }
   function homeView() {
     var sems = {}, semList = progSemesters();
     semList.forEach(function (k) { sems[k] = []; });
@@ -1288,17 +1275,27 @@
         (midSubs(m).length === 1 && (S.papers || []).some(function (x) { return x.subject === m.subject; }) ? '<a class="btn" href="#/practice/' + m.subject + '/papers">Past papers as quizzes</a>' : "") + "</div></div>" + midWidgets(m) + shiftStrip(m) + (cram ? cramPlan(m, dl) : "") + "</div>";
     });
     if (!mids.length) midHTML = revCardHTML();
-    var html = '<div class="wrap wide"><section class="hero slim"><div class="hero-grid"><div class="hero-text"><p class="hero-brand">Sina<span>.</span></p><h1>Study each lecture, then <em>test yourself</em> on it.</h1>' +
-      '<div class="home-search"><input id="home-search" type="search" placeholder="Search a lecture, subject or past paper" aria-label="Search lectures, subjects and past papers" autocomplete="off"><div class="home-results" id="home-results" hidden></div></div></div>' + caduceusHTML() + "</div>" +
-      quickTiles() + midHTML + "</section>" +
+    var html = '<div class="wrap wide"><section class="hero slim"><div class="hero-grid"><div class="hero-text"><h1 class="hero-brand"><span class="hb-s">S</span>ina<span class="hb-dot">.</span></h1>' +
+      '<div class="home-search"><input id="home-search" type="search" placeholder="Search a lecture, subject or past paper" aria-label="Search lectures, subjects and past papers" autocomplete="off"><div class="home-results" id="home-results" hidden></div></div></div>' + heroSide() + "</div>" +
+      (heatMini() ? "" : todayStrip()) + midHTML + quickTiles() + "</section>" +
       '<h2 id="subjects">' + esc(T("home.subjects")) + ' <span class="prog-tag">' + esc(progName()) + '</span></h2>' +
-      (semList.length ? semList.map(function (k) { return '<h3 class="sem-title">' + esc(T("home.semester", { n: k.replace(/^S/, "") })) + '</h3><ul class="subject-list">' + sems[k].map(row).join("") + "</ul>"; }).join("")
+      (semList.length ? semList.map(function (k, si) {
+        /* the semester being studied is open; the others fold away, so the page does not end in a long list
+           of subjects that are not in front of the student yet (the choice is remembered on this device) */
+        var title = esc(T("home.semester", { n: k.replace(/^S/, "") })), list = '<ul class="subject-list">' + sems[k].map(row).join("") + "</ul>";
+        if (si === 0) return '<h3 class="sem-title">' + title + "</h3>" + list;
+        var open = false; try { open = localStorage.getItem("sinaui:sem" + k) === "1"; } catch (e) {}
+        return '<details class="sem-fold" data-sem="' + esc(k) + '"' + (open ? " open" : "") + '><summary><span class="sf-t">' + title + '</span><span class="sf-n">' + sems[k].length + " subject" + (sems[k].length === 1 ? "" : "s") + '</span><svg class="sf-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>' + list + "</details>";
+      }).join("")
         : '<div class="empty-prog"><h3>' + esc(T("home.empty.title", { name: progName() })) + '</h3><p>' + esc(T("home.empty.body")) + '</p></div>') +
       "</div>";
     setView(html, "");
     startCaduceus(document.getElementById("cad")); animateRings(); flipCountdowns();
     var stk = streakDays(); if (stk >= 2) { try { remindNudge(app.querySelector(".hero"), "home", stk); } catch (e) {} }
     revealOnScroll(app.querySelectorAll(".subject-list > li, .sem-title"));
+    app.querySelectorAll("details.sem-fold").forEach(function (d) {
+      d.addEventListener("toggle", function () { try { localStorage.setItem("sinaui:sem" + d.dataset.sem, d.open ? "1" : "0"); } catch (e) {} });
+    });
     app.querySelectorAll(".sub-toggle").forEach(function (b) { b.onclick = function () { var li = b.closest("li"), o = !li.classList.contains("open"); li.classList.toggle("open", o); b.setAttribute("aria-expanded", String(o)); }; });
     app.querySelectorAll(".mid-next").forEach(function (b) {
       b.onclick = function () {
@@ -1324,7 +1321,25 @@
 
   /* no midterm coming up for this year: the card lets you pick a subject and shows all its lectures, with how many
      of each lecture's questions you have right (the same counts as the midterm card) */
-  function revSubjects() { return progSubjects().filter(function (s) { return s.groups && s.groups.some(function (g) { return g.items.some(function (it) { return S.lectures[it.id]; }); }); }); }
+  /* The subjects this student sits in the January exams: this semester only, S1 for 1st year and S3
+     for 2nd year. One definition, used by the revise card, the exam-prep checklist and the long shift,
+     so the three cannot drift apart. */
+  function examSubjects(all) {
+    var subs = (all || progSubjects()).filter(function (s) { return subLectures(s).length; });
+    var sem = subs.filter(function (x) { return x.semester === "S1" || x.semester === "S3"; });
+    return sem.length ? sem : subs;
+  }
+  /* The card below carries the home page from the last midterm all the way to the January papers, so a fixed
+     "Exam week" is wrong for most of that stretch. Same count and wording as the Exam preparation header. */
+  function examEyebrow() {
+    var when = nextExam(); if (!when) return "Revision";
+    var t0 = new Date(); t0.setHours(0, 0, 0, 0);
+    var d = Math.round((when - t0) / 864e5);
+    if (d < 0) return "Revision";
+    if (d === 0) return "Exam today";
+    return (d === 1 ? "1 day" : d + " days") + " until " + examWhich(when);
+  }
+  function revSubjects() { return examSubjects(progSubjects().filter(function (s) { return s.groups && s.groups.some(function (g) { return g.items.some(function (it) { return S.lectures[it.id]; }); }); })); }
   function revCardHTML(sid) {
     var subs = revSubjects(); if (!subs.length) return "";
     if (!sid) { try { sid = localStorage.getItem("sinaui:revsub") || ""; } catch (e) {} }
@@ -1342,7 +1357,7 @@
       }).join("") + "</ol>";
     }).join("");
     var hasPapers = (S.papers || []).some(function (x) { return x.subject === s.id; });
-    return '<div class="mid-card rev-card" id="rev-card"><div class="mid-main"><p class="mid-eyebrow">Exam week</p><h2>Revise by subject</h2>' +
+    return '<div class="mid-card rev-card" id="rev-card"><div class="mid-main"><p class="mid-eyebrow">' + esc(examEyebrow()) + '</p><h2>Revise by subject</h2>' +
       '<div class="rev-pick"><select id="rev-sub" aria-label="Subject">' + subs.map(function (x) { return '<option value="' + x.id + '"' + (x.id === s.id ? " selected" : "") + ">" + esc(x.name) + "</option>"; }).join("") + '</select><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>' +
       '<p class="meta">' + rows.length + " lecture" + (rows.length === 1 ? "" : "s") + " in " + esc(s.name) + '</p><div class="row"><a class="btn primary" href="#/subject/' + s.id + '">Open ' + esc(s.name) + '</a><a class="btn" href="#/practice/' + s.id + '">Practice questions</a>' + (hasPapers ? '<a class="btn" href="#/practice/' + s.id + '/papers">Past papers as quizzes</a>' : "") + "</div></div>" +
       '<div class="mid-side"><div class="mid-ring">' + heartRing(pct, done) + "<span>" + done + " of " + total + " questions right</span></div></div>" +
@@ -1527,7 +1542,7 @@
     var which = store.get("sina:pwhich", "all"), mode = store.get("sina:pmode", "practice");
     if (["10", "20", "40", "all"].indexOf(count) < 0) count = "20";
     function qState() { return { rt: store.get("sina:right", {}), asked: store.get("sina:asked", {}) }; }
-    function keep(q, st) { var k = qKey(q); return which === "new" ? !st.asked[k] : which === "wrong" ? !!st.asked[k] && !st.rt[k] : true; }
+    function keep(q, st) { var k = qKey(q); if (qIgnored(k)) return false; return which === "new" ? !st.asked[k] : which === "wrong" ? !!st.asked[k] && !st.rt[k] : which === "rep" ? !!(S.repeatSeen || {})[k] : true; }
     function lecStat(id, st) { var r = { total: 0, right: 0, asked: 0 }, seen = new Set(); qsOf(id).forEach(function (q) { if (seen.has(q)) return; seen.add(q); var k = qKey(q); r.total++; if (st.rt[k]) r.right++; if (st.asked[k]) r.asked++; }); return r; }
     function picker() {
       var st = qState(), stats = {}, ids = lecs.map(function (x) { return x.id; });
@@ -1550,7 +1565,7 @@
       h += '</div><aside class="pq-panel" id="pq-panel" aria-label="Practice options"><div class="pq-sh"><strong>Practice options</strong><button type="button" class="pq-x" aria-label="Close">&times;</button></div>' +
         '<p class="pq-sum"><strong id="pq-n"></strong><span id="pq-q"></span></p>' +
         '<p class="pq-k">Pick</p><div class="pq-chips">' + (mid ? '<button type="button" data-q="mid">Midterm</button>' : "") + '<button type="button" data-q="weak">Weak</button><button type="button" data-q="new">Not started</button><button type="button" data-q="all">All</button></div>' +
-        '<p class="pq-k">Questions to include</p>' + seg("which", [["all", "All"], ["new", "Not seen"], ["wrong", "Still wrong"]], which) +
+        '<p class="pq-k">Questions to include</p>' + seg("which", [["all", "All"], ["new", "Not seen"], ["wrong", "Still wrong"], ["rep", "Repeated in past papers"]], which) +
         '<p class="pq-k">How many</p>' + seg("count", [["10", "10"], ["20", "20"], ["40", "40"], ["all", "All"]], count) +
         '<p class="pq-k">Mode</p>' + seg("mode", [["practice", "Practice"], ["exam", "Exam"]], mode) +
         '<button class="btn primary pq-go" id="qstart" type="button">Start</button><p class="pq-hint" id="pq-hint" role="status"></p>' +
@@ -1573,7 +1588,7 @@
         var pool = uniq(picked), n = pool.length, right = 0, avail = 0; pool.forEach(function (q) { var k = qKey(q); if (st.rt[k]) right++; if (keep(q, st)) avail++; });
         var go = count === "all" ? avail : Math.min(avail, +count);
         q$("#pq-n").textContent = picked.length ? picked.length + " lecture" + (picked.length > 1 ? "s" : "") : "No lecture picked";
-        q$("#pq-q").textContent = picked.length ? n + " questions · " + right + " right" + (which !== "all" ? " · " + avail + (which === "new" ? " not seen" : " still wrong") : "") : "Tick lectures on the left, or use a quick pick.";
+        q$("#pq-q").textContent = picked.length ? n + " questions · " + right + " right" + (which !== "all" ? " · " + avail + (which === "new" ? " not seen" : which === "rep" ? " repeated in past papers" : " still wrong") : "") : "Tick lectures on the left, or use a quick pick.";
         q$("#qstart").textContent = !picked.length ? "Pick a lecture first" : !avail ? "No questions match" : (mode === "exam" ? "Start exam: " : "Start ") + go + " question" + (go === 1 ? "" : "s");
         p.querySelector("#pq-bt").textContent = picked.length ? picked.length + " lecture" + (picked.length > 1 ? "s" : "") + " · " + (which === "all" ? n : avail) + " questions" : "No lecture picked";
         var nm = picked.length ? missedDue(picked, lecQs).length : 0, qm = q$("#qmiss"); qm.hidden = !nm; qm.textContent = "Review missed (" + nm + ")";
@@ -1662,6 +1677,7 @@
         lecQs(id).forEach(function (q) {
           if (q.target && !fig) return;
           if (seenQ.has(q)) return; seenQ.add(q);
+          if (qIgnored(qKey(q))) return;
           if (q.m3d && !with3d) return;
           var off = ML[id] && qOffMid(id, q);
           if (off && midOnly) return;
@@ -1671,22 +1687,35 @@
         });
       });
       if (which !== "all") { var stq = qState(), kept = pool.filter(function (q) { return keep(q, stq); }); if (kept.length) pool = kept; }
+      var cand = pool.slice();
       pool = pickFresh(pool, count === "all" ? pool.length : Math.max(1, +count || 20));
       var seenKey = "sina:seen:" + picked.slice().sort().join("+");
       pool = pool.map(shuffleQ); store.set(seenKey, true);   /* always mix the option order, so the right answer is not always in the same place */
+      /* questions you got wrong and are due again come first in the set, so a session opens with the revision
+         rather than burying it behind twenty new questions */
+      if (!exam) {
+        var dueK = {}; missedDue(picked, lecQs).forEach(function (q) { dueK[qKey(q)] = 1; });
+        if (Object.keys(dueK).length) {
+          var first = [], rest = [];
+          pool.forEach(function (q) { (dueK[qKey(q)] ? first : rest).push(q); });
+          pool = first.concat(rest);
+        }
+      }
       p.innerHTML = '<div class="quiz-top"><button class="btn small-btn" id="qback" type="button">' + (picked.length === 1 ? "+ Add more lectures" : "&larr; Change lectures") + '</button><span class="meta"' + (picked.length > 1 ? ' title="' + esc(picked.map(lectureTitle).join(", ")) + '"' : "") + ">" + (picked.length === 1 ? esc(lectureTitle(picked[0])) : "") + '</span></div><div id="quiz"></div>';
       p.querySelector("#qback").addEventListener("click", function () { lecDialog(exam); });
+      /* Which questions are in the set, shown in the quiz itself: a student who comes straight from the Exam prep
+         checklist never passes through the picker. How many and which mode are set there and not repeated here. */
       (function () {
-        var qt = p.querySelector(".quiz-top"), total = 0, sel = document.createElement("select");
-        picked.forEach(function (id) { total += qsOf(id).length; });
-        sel.className = "qt-count"; sel.setAttribute("aria-label", "Number of questions");
-        [10, 20, 40, 60, 100].filter(function (n) { return n < total; }).concat(["all"]).forEach(function (n) {
-          var o = document.createElement("option"); o.value = String(n); o.textContent = n === "all" ? "All " + total + " questions" : n + " questions";
-          if (String(n) === String(count) || (n === "all" && !(+count < total))) o.selected = true; sel.appendChild(o);
-        });
-        if (count !== "all" && +count < total && [10, 20, 40, 60, 100].indexOf(+count) < 0) { var o2 = document.createElement("option"); o2.value = count; o2.textContent = count + " questions"; o2.selected = true; sel.insertBefore(o2, sel.firstChild); }
-        sel.addEventListener("change", function () { count = sel.value; store.set("sina:qcount", count); start(exam); });
-        qt.insertBefore(sel, qt.querySelector(".meta"));
+        var qt = p.querySelector(".quiz-top");
+        var mk = function (cls, label, opts, cur, onPick) {
+          var sel2 = document.createElement("select");
+          sel2.className = cls; sel2.setAttribute("aria-label", label);
+          opts.forEach(function (o) { var e = document.createElement("option"); e.value = o[0]; e.textContent = o[1]; if (o[0] === cur) e.selected = true; sel2.appendChild(e); });
+          sel2.addEventListener("change", function () { onPick(sel2.value); start(mode === "exam"); });
+          qt.insertBefore(sel2, qt.querySelector(".meta"));
+        };
+        mk("qt-count qt-which", "Questions to include", [["all", "All questions"], ["new", "Not seen"], ["wrong", "Still wrong"], ["rep", "Repeated in past papers"]], which,
+          function (v) { which = v; store.set("sina:pwhich", v); });
       })();
       /* 3D model questions on or off, from inside the quiz */
       if (picked.some(function (id) { return (S.lectures[id].mcqs || []).some(function (q) { return q.m3d; }); })) {
@@ -1699,6 +1728,22 @@
       var nMiss = missedDue(picked, lecQs).length;
       if (nMiss && !exam) { var qtm = p.querySelector(".quiz-top"), mb2 = document.createElement("button"); mb2.className = "btn small-btn"; mb2.type = "button"; mb2.textContent = "Review missed (" + nMiss + ")"; mb2.addEventListener("click", startMissed); qtm.insertBefore(mb2, qtm.querySelector(".meta")); }
       var set = { id: "mix:" + picked.slice().sort().join("+") + ":" + count + (with3d ? "" : ":no3d") + (which !== "all" ? ":" + which : ""), mcqs: pool };
+      /* warm-up: only for practice (never an exam), and only when the lectures have enough flashcards */
+      var nCards = 0; picked.forEach(function (id) { (S.lectures[id].cards || []).forEach(function (c) { if (c && (c.type === "text" || c.type === "cloze")) nCards++; }); });
+      if (!exam && nCards >= 4 && cand.length >= 4) {
+        var qtw = p.querySelector(".quiz-top"), wb = document.createElement("button");
+        wb.className = "btn small-btn"; wb.type = "button"; wb.id = "wubtn"; wb.textContent = "Warm up first";
+        wb.addEventListener("click", function () {
+          wb.remove();
+          warmUp(p.querySelector("#quiz"), picked, cand, pool.length, function (wpool) {
+            if (!wpool) { questionsPanel(p.querySelector("#quiz"), set); return; }
+            questionsPanel(p.querySelector("#quiz"), { id: "warm:" + picked.slice().sort().join("+"), _title: "Quiz after warm-up", mcqs: wpool });
+            window.scrollTo(0, 0);
+          });
+          window.scrollTo(0, 0);
+        });
+        qtw.insertBefore(wb, qtw.querySelector(".meta"));
+      }
       if (exam) examIntro(p.querySelector("#quiz"), set, picker); else questionsPanel(p.querySelector("#quiz"), set);
       window.scrollTo(0, 0);
     }
@@ -1759,11 +1804,31 @@
     p.querySelectorAll(".exp button").forEach(function (b) { b.addEventListener("click", function () { p.querySelectorAll(".lec-acc").forEach(function (d) { d.open = b.dataset.x === "1"; }); }); });
     if (arg) { var t = document.getElementById("acc-" + arg); if (t) setTimeout(function () { t.scrollIntoView({ block: "start" }); }, 30); }
   }
+  /* High yield: one lecture at a time. The list is an index of lectures that have notes; opening one shows that
+     lecture's notes on their own, instead of every lecture's notes stacked on one page. */
   function subHighYieldPanel(p, s, arg) {
-    perLecture(p, s, arg, '<p class="lede-s">Quick revision notes for each lecture: key facts, clinical links and memory aids. Open a lecture to see its notes.</p>',
-      function (l) { return l.highYield && l.highYield.length; },
-      function (b, l) { highYieldPanel(b, l, true); },
-      function (l) { return l.highYield.length + " notes"; });
+    var lecs = subLectures(s).filter(function (x) { var l = S.lectures[x.id]; return l && l.highYield && l.highYield.length; });
+    var one = arg && lecs.filter(function (x) { return x.id === arg; })[0];
+    if (one) {
+      var lec = S.lectures[one.id], i = lecs.indexOf(one), prev = lecs[i - 1], next = lecs[i + 1];
+      var back = "#/subject/" + s.id + "/highyield";
+      p.innerHTML = '<p class="hy-back"><a href="' + back + '">\u2190 All high yield in ' + esc(s.name || s.id) + "</a></p>" +
+        '<h2 class="hy-h">' + esc(one.title) + "</h2>" +
+        '<p class="meta hy-sub">' + lec.highYield.length + " note" + (lec.highYield.length === 1 ? "" : "s") +
+          ' \u00b7 <a href="#/lecture/' + esc(one.id) + '">Open the lecture</a></p>' +
+        '<div id="hy-one"></div>' +
+        '<nav class="hy-nav">' + (prev ? '<a class="btn" href="#/subject/' + s.id + "/highyield/" + esc(prev.id) + '">\u2190 ' + esc(prev.title) + "</a>" : "") +
+          (next ? '<a class="btn" href="#/subject/' + s.id + "/highyield/" + esc(next.id) + '">' + esc(next.title) + " \u2192</a>" : "") + "</nav>";
+      highYieldPanel(p.querySelector("#hy-one"), lec, true);
+      return;
+    }
+    var lastG = null, h = '<p class="lede-s">Quick revision notes, one lecture at a time: key facts, clinical links and memory aids.</p><ul class="hy-index">';
+    lecs.forEach(function (x) {
+      if (x.group !== lastG) { h += '</ul><h2 class="group-title">' + esc(x.group) + '</h2><ul class="hy-index">'; lastG = x.group; }
+      var n = S.lectures[x.id].highYield.length;
+      h += '<li><a href="#/subject/' + s.id + "/highyield/" + esc(x.id) + '"><span class="hyi-t">' + esc(x.title) + '</span><span class="qn">' + n + " note" + (n === 1 ? "" : "s") + "</span></a></li>";
+    });
+    p.innerHTML = h + "</ul>";
   }
   function resCard(r, kind) {
     return '<li class="rcard"><a class="rlink" href="' + esc(r.url) + '" target="_blank" rel="noopener"><span class="rthumb" data-host="' + esc(hostOf(r.url)) + '"><img loading="lazy" alt="" src="' + esc(previewSrc(r)) + '"><span class="rkind">' + esc(kind || r.kind) + '</span></span>' +
@@ -1834,14 +1899,16 @@
     if (lec.resources && lec.resources.length) more.push('<a role="menuitem" href="#/subject/' + sub.id + "/resources/" + id + '">' + ICON.r + "Videos and websites</a>");
     var html = '<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / <a href="#/subject/' + sub.id + '">' + esc(sub.name) + "</a></p>" +
       '<div class="lec-head"><h1>' + esc(lec.title) + '</h1><div class="more"><button class="more-btn" id="more-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Lecture options">' + ICON.dots + '</button><div class="more-menu" id="more-menu" role="menu" hidden>' + more.join("") + "</div></div></div>" +
-      '<p class="meta lec-meta">' + [who ? esc(who) : "", onMidterm(id) ? '<span class="pill mid">Midterm</span>' : "", revisedHTML(id, false)].filter(Boolean).join(" &middot; ") + "</p>" +
+      /* the Revised button sits on its own line, so joining it with a middot left a separator dangling
+         at the end of the professor's name */
+      '<p class="meta lec-meta">' + [who ? '<span class="lm-who">' + esc(who) + "</span>" : "", onMidterm(id) ? '<span class="pill mid">Midterm</span>' : ""].filter(Boolean).join("") + revisedHTML(id, false) + "</p>" +
       '<div class="tabs sticky" role="tablist" aria-label="Lecture sections">' + TABS.map(function (t) {
         return '<button class="tab" role="tab" id="tab-' + t[0] + '" aria-selected="' + (t[0] === tab) + '" data-tab="' + t[0] + '">' + t[1] + "</button>";
       }).join("") + '</div><div id="panel" role="tabpanel" aria-labelledby="tab-' + tab + '"></div>' + prevNextHTML(sub, id) + psaHTML() + "</div>";
     setView(html, lec.title);
     wireTabs(app); wireRevised(app.querySelector(".lec-meta"), id);
     var panel = document.getElementById("panel");
-    ({ summary: summaryPanel, cards: cardsPanel, deeper: deeperPanel })[tab](panel, lec);
+    ({ summary: summaryPanel, cards: cardsPanel, deeper: deeperPanel })[tab](panel, lec, secN);
     if (tab !== "cards") readingLine(panel);
     if (tab === "summary" && secN != null && document.getElementById("sec-" + secN)) setTimeout(function () { var h = document.getElementById("sec-" + secN); window.scrollTo(0, h.getBoundingClientRect().top + window.scrollY - 130); h.classList.add("sec-flash"); }, 60);
     else if (tab === "summary") readPos(id, panel);
@@ -1877,11 +1944,12 @@
     var order = ["note", "clinic", "mnemo"];
     var counts = {}; lec.highYield.forEach(function (x) { counts[x.t] = (counts[x.t] || 0) + 1; });
     var h = (noIntro ? "" : '<p class="hy-intro">Quick notes to help you revise this lecture: key facts, clinical links and a few memory aids. Nothing here is extra to learn by heart; the Summary tab has the full explanation.</p>') +
-      '<div class="hy-filter" role="group" aria-label="Show">' +
-      '<button class="chip hy-f" data-f="all" aria-pressed="true">All (' + lec.highYield.length + ')</button>' +
-      order.filter(function (t) { return counts[t]; }).map(function (t) {
-        return '<button class="chip hy-f" data-f="' + t + '" aria-pressed="false"><span class="hy-dot hy-' + t + '"></span>' + HYT[t] + " (" + counts[t] + ")</button>";
-      }).join("") + "</div>" +
+      /* the filter only earns its place when there is more than one kind of note to filter */
+      (Object.keys(counts).length > 1 ? '<div class="hy-filter" role="group" aria-label="Show">' +
+        '<button class="chip hy-f" data-f="all" aria-pressed="true">All (' + lec.highYield.length + ')</button>' +
+        order.filter(function (t) { return counts[t]; }).map(function (t) {
+          return '<button class="chip hy-f" data-f="' + t + '" aria-pressed="false"><span class="hy-dot hy-' + t + '"></span>' + HYT[t] + " (" + counts[t] + ")</button>";
+        }).join("") + "</div>" : "") +
       '<ul class="hy-list">' + lec.highYield.map(function (x) {
         return '<li data-t="' + esc(x.t) + '"><span class="hy-tag hy-' + esc(x.t) + '">' + esc(HYT[x.t] || x.t) + "</span> " + x.html + "</li>";
       }).join("") + "</ul>";
@@ -1906,7 +1974,9 @@
 
   function summaryPanel(p, lec) {
     var h = '<div class="lang-row"><div class="lang-tog" role="group" aria-label="Summary language"><button type="button" data-lang="en" aria-pressed="true">English</button><button type="button" data-lang="fr" aria-pressed="false">Français</button></div><span class="lang-msg" aria-live="polite"></span></div>' +
-      '<div id="sum-body"><p class="buildnote">' + ICON.info + "Built from the lecture slides. If your professor says otherwise, trust your professor.</p>" + slideNotesHTML(lec.id);
+      /* the long note at the foot of the page says this too, so only one of them is shown: the short
+         line takes over once the student has closed that one for good */
+      '<div id="sum-body">' + (store.get("sina:psaDismissed", false) ? '<p class="buildnote">' + ICON.info + "Built from the lecture slides. If your professor says otherwise, trust your professor.</p>" : "") + slideNotesHTML(lec.id);
     if (lec.summary.length > 3) h += '<details class="toc"><summary>On this page</summary><ol>' + lec.summary.map(function (s, i) { return '<li><button type="button" data-to="sec-' + i + '">' + esc(s.title) + "</button></li>"; }).join("") + '<li><button type="button" data-to="sec-key">Key points</button></li></ol></details>';
     lec.summary.forEach(function (s, i) { h += '<h2 id="sec-' + i + '">' + esc(s.title) + "</h2>" + s.html + sumClipsHTML(s); });
     h += "<h2 id='sec-key'>Key points</h2><ul class='exam-list'>" + lec.exam.map(function (e) { return "<li>" + esc(e) + "</li>"; }).join("") + "</ul>";
@@ -2249,6 +2319,27 @@
     return '<figure class="ansfig"><a class="slide-open" href="' + esc(f.src) + '" data-cap="' + esc(f.cap) + '" title="Open full size"><img src="' + esc(f.src) + '" alt="' + esc("The arrow points to the " + f.cap.replace(/^The /, "").toLowerCase()) + '" loading="lazy" decoding="async"></a>' +
       '<figcaption><b>The arrow shows ' + esc("the " + f.cap.replace(/^the /i, "").charAt(0).toLowerCase() + f.cap.replace(/^the /i, "").slice(1)) + '.</b> Tap to enlarge.<span class="ansfig-cr">Image: <a href="' + esc(f.link) + '" target="_blank" rel="noopener">' + esc(f.credit) + '</a>, cropped, arrow added.</span></figcaption></figure>';
   }
+  /* real, licensed photographs of a clinical sign; each keeps its own credit and link back.
+     Nothing is drawn if the sign has no picture yet, so a half-filled catalogue is safe to ship. */
+  function signHTML(ids) {
+    if (!SINA.signs || !ids) return "";
+    return [].concat(ids).map(function (id) {
+      var g = SINA.signs[id]; if (!g || !g.imgs || !g.imgs.length) return "";
+      var pics = g.imgs.map(function (im) {
+        return '<figure class="sign-pic"><a class="slide-open" href="' + esc(im.src) + '" data-cap="' + esc(g.cap) + '" title="Open full size">' +
+          '<img src="' + esc(im.src) + '" alt="' + esc(g.cap + ". " + g.look) + '" loading="lazy" decoding="async"></a>' +
+          '<figcaption>' + (im.tone ? '<span class="sign-tone">Skin type ' + esc(im.tone) + "</span>" : "") +
+          '<a href="' + esc(im.link) + '" target="_blank" rel="noopener">' + esc(im.credit) + "</a> \u00b7 " + esc(im.lic) + "</figcaption></figure>";
+      }).join("");
+      var body = '<div class="sign-row">' + pics + "</div>";
+      if (g.graphic) body = '<div class="sign-hide"><button type="button" class="btn small-btn sign-show">Show the photo</button><div class="sign-wrap" hidden>' + body + "</div></div>";
+      return '<section class="signbox"><p class="sign-h">' + esc(g.cap) + "</p><p class=\"sign-look\">" + esc(g.look) + "</p>" + body + "</section>";
+    }).join("");
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest(".sign-show"); if (!b) return;
+    var w = b.nextElementSibling; if (w) { w.hidden = false; b.remove(); }
+  });
   function whyHTML(q) {
     if (!q.why || !(q.notes && q.notes.some(function (x) { return x; })) || q.notes.indexOf(q.why) > -1) return linksHTML(q);
     return '<div class="q-why"><p class="q-why-h">How it works</p><p>' + esc(q.why) + "</p></div>" + linksHTML(q);
@@ -2342,9 +2433,234 @@
     var l = b.parentNode.querySelector(".qrep-l"), on = l.hidden;
     l.hidden = !on; b.setAttribute("aria-expanded", String(on));
   });
+
+  /* ---------- warm-up: a few flashcards before a quiz; how each card goes decides which questions come first ----------
+     links: a card and a question are linked when they share enough rare words of the lecture (worked out on the spot) */
+  var WU_STOP = " the and for with from that this which what when where into than then them they their there these those have been being does doing also only most more less very each both other such some your over under after before about between because cause causes caused due during while true false following patient patients sign signs disease diseases syndrome type types case cases most least main often usually lecture slide slides question answer right wrong ";
+  function wuTok(t) {
+    var out = {}, m = String(t || "").toLowerCase().replace(/<\/?[a-z][^>]*>|\{\{c\d+::|\}\}|==/gi, " ").match(/[a-z0-9à-ÿα-ω]{3,}/g) || [];
+    m.forEach(function (w) { if (WU_STOP.indexOf(" " + w + " ") < 0 && !/^\d+$/.test(w)) out[w.length > 6 ? w.slice(0, 6) : w] = 1; });
+    return out;
+  }
+  function wuCardText(c) { return [c.front, c.back, typeof c.extra === "string" ? c.extra : (c.extra || []).map(function (x) { return x.join(" "); }).join(" ")].join(" "); }
+  function wuLinks(cards, qs) {
+    var df = {}, qt = qs.map(function (q) { var t = wuTok([q.q, (q.answers || [q.answer]).map(function (n) { return q.options[n]; }).join(" "), q.why].join(" ")); for (var w in t) df[w] = (df[w] || 0) + 1; return t; });
+    var N = qs.length || 1, links = {};
+    cards.forEach(function (c) {
+      var ct = wuTok(wuCardText(c)), sc = [];
+      qt.forEach(function (t, n) { var s = 0, k = 0; for (var w in ct) if (t[w]) { s += Math.log(1 + N / df[w]); k++; } if (k >= 2 && s >= 4) sc.push([n, s]); });
+      sc.sort(function (a, b) { return b[1] - a[1]; });
+      links[c._key] = sc.slice(0, 4).map(function (x) { return x[0]; });
+    });
+    return links;
+  }
+  /* box: where the warm-up runs; lids: the lectures of the quiz; cand: every question the quiz could use; n: quiz length; go(pool, label) starts the quiz */
+  function warmUp(box, lids, cand, n, go) {
+    var cards = [], byNote = {};
+    lids.forEach(function (lid) {
+      (S.lectures[lid].cards || []).forEach(function (c) {
+        if (!c || (c.type !== "text" && c.type !== "cloze")) return;
+        var note = lid + "|" + String(c.id).replace(/-c\d+$/, "");
+        var cc = {}; for (var k in c) cc[k] = c[k]; cc._lid = lid; cc._key = lid + "|" + c.id;
+        (byNote[note] = byNote[note] || []).push(cc);
+      });
+    });
+    Object.keys(byNote).forEach(function (k) { var a = byNote[k]; cards.push(a[Math.floor(Math.random() * a.length)]); });
+    var links = wuLinks(cards, cand), sr = store.get("sina:fcsrs", {}), d = dayNo();
+    /* cards that lead to questions first; among them, due and new cards first; lectures taken in turn */
+    var pri = function (c) { var e = sr[c._key]; return (links[c._key].length ? 0 : 2) + (!e || e[0] <= d ? 0 : 1); };
+    cards = shuffle(cards).sort(function (a, b) { return pri(a) - pri(b); });
+    var max = cards.length, sizes = [5, 10, 20].filter(function (x) { return x < max; }).concat([max]).filter(function (x, i, a) { return a.indexOf(x) === i; });
+    var want = +store.get("sina:warmn", 10) || 10;
+    box.innerHTML = '<div class="wu-start"><h2>Warm up first</h2><p class="meta">Flip a few flashcards. The ones you struggle with decide which questions come first.</p>' +
+      '<div class="wu-sizes" role="group" aria-label="How many cards">' + sizes.map(function (x) { return '<button type="button" class="btn' + (x === Math.min(want, max) ? " primary" : "") + '" data-n="' + x + '">' + (x === max && x > 20 ? "All " + x + " cards" : x + " card" + (x === 1 ? "" : "s")) + "</button>"; }).join("") + "</div>" +
+      '<p><button type="button" class="btn small-btn" id="wuskip">Skip, start the quiz</button></p></div>';
+    box.querySelector("#wuskip").onclick = function () { go(null); };
+    box.querySelectorAll("[data-n]").forEach(function (b) { b.onclick = function () { store.set("sina:warmn", +b.dataset.n); run(cards.slice(0, +b.dataset.n)); }; });
+    function run(list) {
+      var i = 0, rated = {}, shown = false;
+      function render() {
+        if (i >= list.length) return finish(list, rated);
+        var c = list[i], e = store.get("sina:fcsrs", {})[c._key];
+        var front = c.type === "cloze" ? clozeHTML(c.front, c.k || 1, false) : richText(c.front);
+        var back = c.type === "cloze" ? '<div class="front">' + clozeHTML(c.front, c.k || 1, true) + "</div>" : '<div class="front small">' + richText(c.front) + '</div><div class="back"><p>' + richText(c.back) + "</p></div>";
+        box.innerHTML = '<div class="wu-top"><span class="meta">Warm-up · card ' + (i + 1) + " of " + list.length + (lids.length > 1 ? " · " + esc(lectureTitle(c._lid)) : "") + '</span><button type="button" class="btn small-btn" id="wuend">Start the quiz now</button></div>' +
+          '<div class="fc-stage"><div class="fcard flip3d anki' + (shown ? " flipped" : "") + '" aria-live="polite"><div class="fc-face fc-front"><div class="kind">' + (c.type === "cloze" ? "Fill in the blank" : "Text card") + '</div><div class="front">' + front + '</div><p class="fc-tap">Tap to flip</p></div>' +
+          '<div class="fc-face fc-back"><div class="kind">Answer</div>' + back + extraHTML(c.extra) + cardImgs(c) + "</div></div></div>" +
+          '<div class="fc-actions" id="wuact"></div>';
+        var card = box.querySelector(".fcard"), act = box.querySelector("#wuact");
+        box.querySelector("#wuend").onclick = function () { finish(list.slice(0, i), rated); };
+        function acts() {
+          act.innerHTML = shown ? rateHTML(e) : '<button class="btn primary fc-show" id="fcshow" type="button">Show answer</button>';
+          act.querySelectorAll("[data-g]").forEach(function (b) { b.onclick = function () { rate(+b.dataset.g); }; });
+          var sb = act.querySelector("#fcshow"); if (sb) sb.onclick = flip;
+        }
+        function flip() { shown = !shown; card.classList.toggle("flipped", shown); acts(); if (shown) { var g = act.querySelector(".r3"); if (g) g.focus({ preventScroll: true }); } }
+        function rate(g) {
+          /* a warm-up rating is a real review: the card's schedule moves exactly as in the flashcards tab */
+          var s2 = store.get("sina:fcsrs", {}); s2[c._key] = srsNext(e, g); store.set("sina:fcsrs", s2); fcLog();
+          rated[c._key] = g; i++;
+          fcOut(card, g === 1 ? -1 : 1, function () { shown = false; render(); });
+        }
+        acts();
+        fcWire(card, function () { return shown; }, flip, function (dir) { rate(dir > 0 ? 3 : 1); });
+        fcKeys(card, function () { return shown; }, flip, rate);
+      }
+      render();
+    }
+    function finish(list, rated) {
+      if (!Object.keys(rated).length) { go(null); return; }
+      /* each question takes the weakest rating among the warm-up cards linked to it */
+      var tier = {}, per = {};
+      list.forEach(function (c) {
+        var g = rated[c._key]; if (!g) return;
+        links[c._key].forEach(function (qn) { if (tier[qn] == null || g < tier[qn]) tier[qn] = g; });
+      });
+      var weak = [], med = [], strong = [], rest = [];
+      cand.forEach(function (q, qn) { var g = tier[qn]; (g == null ? rest : g <= 2 ? weak : g === 3 ? med : strong).push(qn); });
+      var N = Math.min(n, cand.length), take = [], used = {};
+      function pick(arr, k) { shuffle(arr).forEach(function (qn) { if (k > 0 && !used[qn]) { used[qn] = 1; take.push(qn); k--; } }); }
+      pick(weak, Math.round(N * 0.6)); pick(med, Math.min(N - take.length, Math.round(N * 0.25))); pick(strong, N - take.length);
+      pick(rest, N - take.length); pick(weak.concat(med, strong), N - take.length);
+      var pool = shuffle(take).map(function (qn) { var q = shuffleQ(cand[qn]); q._wu = tier[qn] == null ? 0 : tier[qn]; return q; });
+      go(pool);
+    }
+  }
+  /* after a warm-up quiz: how the questions went for the cards that felt hard versus the ones that felt easy */
+  document.addEventListener("sina:quizend", function (ev) {
+    var dt = ev.detail; if (!dt || !/^warm:/.test(dt.lec)) return;
+    var hard = [0, 0], easy = [0, 0];
+    dt.qs.forEach(function (q, n) { var ok = dt.done[n] && dt.done[n].ok ? 1 : 0; if (q._wu && q._wu <= 2) { hard[0] += ok; hard[1]++; } else if (q._wu >= 3) { easy[0] += ok; easy[1]++; } });
+    if (!hard[1] && !easy[1]) return;
+    var el = document.createElement("p"); el.className = "wu-cal";
+    el.innerHTML = (hard[1] ? "Questions on cards you found hard: <b>" + hard[0] + " of " + hard[1] + "</b> right. " : "") + (easy[1] ? "On cards you knew: <b>" + easy[0] + " of " + easy[1] + "</b> right." : "") +
+      (hard[1] ? " The cards you missed come back in your flashcards." : "");
+    var sr = dt.panel.querySelector(".recap"); if (sr) sr.parentNode.insertBefore(el, sr.nextSibling); else dt.panel.appendChild(el);
+  });
+  /* ---------- a student's own view of a question: ignore it, or keep an edited copy (sina:qmine, synced with the account) ----------
+     { key: { ig: "course" | "wrong" | "easy", ed: { q, options, answers, why }, txt, lid, t } }
+     Ignored questions leave every quiz; edited copies are shown instead of the original and never count toward
+     progress, leagues, duels or the planner. Settings → Ignored questions lists both, with undo and reset. */
+  function qMine() { return store.get("sina:qmine", {}); }
+  function qMineSet(k, v) { var m = qMine(); if (v) m[k] = v; else m[k] = { t: Date.now(), off: 1 }; store.set("sina:qmine", m); }
+  function qIgnored(k) { var e = qMine()[k]; return !!(e && !e.off && e.ig); }
+  function qApply(q) {
+    var k = q._k || qKey(q), e = qMine()[k];
+    if (!e || e.off || !e.ed) return q;
+    var c = {}; for (var x in q) c[x] = q[x];
+    c.q = e.ed.q; c.options = e.ed.options.slice(); c.why = e.ed.why || "";
+    if (e.ed.answers.length > 1 || q.multi) { c.answers = e.ed.answers.slice(); c.multi = true; delete c.answer; } else { c.answer = e.ed.answers[0]; delete c.answers; }
+    delete c.notes; delete c.order; c._k = k; c._ed = 1;
+    return c;
+  }
+  var IG_WHY = [["course", "Not in my course"], ["wrong", "It is wrong"], ["easy", "Too easy"]];
+  /* top-right menu on a practice question: ignore (any time) and report; Edit stays under the answer because it shows the key */
+  function qMenuHTML() {
+    return '<div class="qmenu-w"><button type="button" class="ico-btn qmenu" id="qmenu" aria-haspopup="menu" aria-expanded="false" aria-controls="qmenu-p" aria-label="More options for this question"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.9"/><circle cx="12" cy="12" r="1.9"/><circle cx="19" cy="12" r="1.9"/></svg></button>' +
+      '<div class="qmenu-p" id="qmenu-p" role="menu" hidden><button type="button" role="menuitem" data-a="mk" disabled>Make a flashcard<small>After you answer</small></button><button type="button" role="menuitem" data-a="ed" disabled>Edit your copy<small>After you answer</small></button>' +
+      '<button type="button" role="menuitem" data-a="ign">Ignore this question</button><button type="button" role="menuitem" data-a="rep">Report a problem</button></div></div>';
+  }
+  function qMenuWire(root, q, src, onIgnore) {
+    var b = root.querySelector("#qmenu"), m = root.querySelector("#qmenu-p"); if (!b || !m) return;
+    var shut = function () { m.hidden = true; b.setAttribute("aria-expanded", "false"); document.removeEventListener("click", out, true); document.removeEventListener("keydown", esc_); };
+    var out = function (e) { if (!m.contains(e.target) && e.target !== b && !b.contains(e.target)) shut(); };
+    var esc_ = function (e) { if (e.key === "Escape") { shut(); b.focus(); } };
+    b.onclick = function () {
+      if (!m.hidden) { shut(); return; }
+      m.hidden = false; b.setAttribute("aria-expanded", "true"); m.querySelector("button:not(:disabled)").focus();
+      document.addEventListener("click", out, true); document.addEventListener("keydown", esc_);
+    };
+    m.querySelector('[data-a="ign"]').onclick = function () { shut(); ignoreDialog(q, src, onIgnore); };
+    m.querySelector('[data-a="rep"]').onclick = function () { shut(); reportMistake(q, src); };
+    root._qmShut = shut;
+  }
+  /* once answered, the menu's flashcard and edit items open (they show the answer, so not before) */
+  function qMenuAnswered(root, acts) {
+    var m = root.querySelector("#qmenu-p"); if (!m) return;
+    Object.keys(acts).forEach(function (a) {
+      var it = m.querySelector('[data-a="' + a + '"]'); if (!it) return;
+      if (!acts[a]) { it.remove(); return; }
+      it.disabled = false; var sm = it.querySelector("small"); if (sm) sm.remove();
+      it.onclick = function () { if (root._qmShut) root._qmShut(); acts[a](); };
+    });
+  }
+  function ignoreDialog(q, src, done) {
+    var v = document.createElement("div"), k = q._k || qKey(q);
+    v.className = "rdlg"; v.setAttribute("role", "dialog"); v.setAttribute("aria-modal", "true"); v.setAttribute("aria-label", "Ignore this question");
+    v.innerHTML = '<div class="rdlg-box"><h2>Ignore this question?</h2><p class="meta">It will not come up in your quizzes again. Undo any time in Settings, Ignored questions.</p><p class="rdlg-l">Why?</p>' +
+      '<div class="anki-ch">' + IG_WHY.map(function (w) { return '<button type="button" class="btn" data-w="' + w[0] + '">' + w[1] + "</button>"; }).join("") + '</div>' +
+      '<p class="meta">"It is wrong" also sends an anonymous note so the question gets checked.</p><div class="row"><button class="btn" id="ig-x" type="button">Cancel</button></div></div>';
+    document.body.appendChild(v); document.body.classList.add("noscroll");
+    var close = function () { v.remove(); document.body.classList.remove("noscroll"); };
+    v.querySelector("#ig-x").onclick = close;
+    v.addEventListener("click", function (e) { if (e.target === v) close(); });
+    v.querySelectorAll("[data-w]").forEach(function (b) {
+      b.onclick = function () {
+        var m = qMine(), cur = m[k] && !m[k].off ? m[k] : {};
+        cur.ig = b.dataset.w; cur.txt = String(q.q || "").slice(0, 160); cur.lid = q._lid || src; cur.t = Date.now(); delete cur.off;
+        m[k] = cur; store.set("sina:qmine", m);
+        if (b.dataset.w === "wrong" && S.api) {
+          try { fetch(S.api, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain" }, body: JSON.stringify({ type: "report", src: q._lid || src, k: k, q: q.q, options: q.options, answer: q.answers || [q.answer], note: "[ignored as wrong]", img: "" }) }); } catch (e) {}
+        }
+        ev("q-ignore", b.dataset.w); close(); toast("Ignored. It won't come up again.");
+        if (done) done();
+      };
+    });
+  }
+  function editQDialog(q, src, done) {
+    var v = document.createElement("div"), k = q._k || qKey(q), m = qMine(), had = m[k] && !m[k].off && m[k].ed;
+    var base = had ? m[k].ed : { q: q.q, options: q.options.slice(), answers: (q.answers || [q.answer]).slice(), why: q.why || "" };
+    v.className = "rdlg"; v.setAttribute("role", "dialog"); v.setAttribute("aria-modal", "true"); v.setAttribute("aria-label", "Edit your copy");
+    v.innerHTML = '<div class="rdlg-box"><h2>Edit your copy</h2><p class="meta">Only you see it, and it no longer counts toward your progress, leagues or duels.</p>' +
+      '<label class="rdlg-l" for="eq-q">Question</label><textarea id="eq-q" rows="3" maxlength="600"></textarea><p class="rdlg-l">Options (tick the right ones)</p>' +
+      base.options.map(function (o, n) { return '<div class="eq-opt"><input type="checkbox" id="eq-c' + n + '"' + (base.answers.indexOf(n) > -1 ? " checked" : "") + ' aria-label="Option ' + "ABCDEFGH"[n] + ' is right"><input type="text" id="eq-o' + n + '" maxlength="300" aria-label="Option ' + "ABCDEFGH"[n] + '"></div>'; }).join("") +
+      '<label class="rdlg-l" for="eq-w">Explanation</label><textarea id="eq-w" rows="3" maxlength="1200"></textarea>' +
+      '<div class="row"><button class="btn primary" id="eq-s" type="button">Save my copy</button>' + (had ? '<button class="btn" id="eq-r" type="button">Reset to original</button>' : "") + '<button class="btn" id="eq-x" type="button">Cancel</button></div></div>';
+    document.body.appendChild(v); document.body.classList.add("noscroll");
+    v.querySelector("#eq-q").value = base.q; v.querySelector("#eq-w").value = base.why || "";
+    base.options.forEach(function (o, n) { v.querySelector("#eq-o" + n).value = o; });
+    var close = function () { v.remove(); document.body.classList.remove("noscroll"); };
+    v.querySelector("#eq-x").onclick = close;
+    v.addEventListener("click", function (e) { if (e.target === v) close(); });
+    var rs = v.querySelector("#eq-r");
+    if (rs) rs.onclick = function () { var mm = qMine(); if (mm[k]) { delete mm[k].ed; if (!mm[k].ig) mm[k] = { t: Date.now(), off: 1 }; store.set("sina:qmine", mm); } close(); toast("Back to the original."); if (done) done(); };
+    v.querySelector("#eq-s").onclick = function () {
+      var ed = { q: v.querySelector("#eq-q").value.trim(), options: base.options.map(function (o, n) { return v.querySelector("#eq-o" + n).value.trim(); }), answers: [], why: v.querySelector("#eq-w").value.trim() };
+      base.options.forEach(function (o, n) { if (v.querySelector("#eq-c" + n).checked) ed.answers.push(n); });
+      if (!ed.q || ed.options.some(function (o) { return !o; })) { toast("Fill in the question and every option."); return; }
+      if (!ed.answers.length) { toast("Tick at least one right option."); return; }
+      var mm = qMine(), cur = mm[k] && !mm[k].off ? mm[k] : {};
+      cur.ed = ed; cur.txt = String(q.q || "").slice(0, 160); cur.lid = q._lid || src; cur.t = Date.now(); delete cur.off;
+      mm[k] = cur; store.set("sina:qmine", mm); ev("q-edit");
+      /* offer to send the change as a report, prefilled */
+      var orig = { q: q.q, options: q.options, answers: q.answers || [q.answer] };
+      var diff = [];
+      if (ed.q !== orig.q) diff.push("Question: " + ed.q);
+      ed.options.forEach(function (o, n) { if (o !== orig.options[n]) diff.push("Option " + "ABCDEFGH"[n] + ": " + o); });
+      if (ed.answers.join(",") !== orig.answers.slice().sort().join(",")) diff.push("Right answer(s): " + ed.answers.map(function (n) { return "ABCDEFGH"[n]; }).join(", "));
+      v.querySelector(".rdlg-box").innerHTML = '<h2>Saved</h2><p class="meta">Your copy replaces this question in your quizzes.</p>' + (diff.length ? "<p>Send this change as a report too, so the question can be fixed for everyone?</p>" : "") +
+        '<div class="row">' + (diff.length ? '<button class="btn primary" id="eq-rep" type="button">Send as a report</button>' : "") + '<button class="btn" id="eq-ok" type="button">' + (diff.length ? "No thanks" : "Close") + "</button></div>";
+      v.querySelector("#eq-ok").onclick = function () { close(); if (done) done(); };
+      var rp = v.querySelector("#eq-rep");
+      if (rp) rp.onclick = function () { close(); reportDialog(q, src, orig.answers); var nt = document.getElementById("rd-note"); if (nt) nt.value = "My correction:\n" + diff.join("\n"); if (done) done(); };
+    };
+  }
+  function ignoredView() {
+    var m = qMine(), keys = Object.keys(m).filter(function (k) { return m[k] && !m[k].off && (m[k].ig || m[k].ed); }).sort(function (a, b) { return m[b].t - m[a].t; });
+    var WHY = {}; IG_WHY.forEach(function (w) { WHY[w[0]] = w[1]; });
+    var html = '<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / Ignored questions</p><h1>Ignored and edited questions</h1><p class="meta">Questions you ignored never come up in your quizzes. Edited ones show your copy and do not count toward your progress.</p>';
+    html += keys.length ? '<ul class="ig-list">' + keys.map(function (k) {
+      var e = m[k];
+      return '<li><p class="ig-q">' + esc(e.txt || "Question") + '</p><p class="meta">' + esc(srcTitle(e.lid || "") || "") + (e.ig ? " · Ignored: " + esc(WHY[e.ig] || "") : "") + (e.ed ? " · Edited copy" : "") + "</p>" +
+        '<div class="row">' + (e.ig ? '<button type="button" class="btn small-btn" data-un="' + esc(k) + '">Bring it back</button>' : "") + (e.ed ? '<button type="button" class="btn small-btn" data-rs="' + esc(k) + '">Reset to original</button>' : "") + "</div></li>";
+    }).join("") + "</ul>" : '<p class="empty-note">Nothing here. Under any answered question, "Ignore" and "Edit" add it to this list.</p>';
+    setView(html + "</div>", "Ignored questions");
+    app.querySelectorAll("[data-un]").forEach(function (b) { b.onclick = function () { var mm = qMine(), e = mm[b.dataset.un]; if (e) { delete e.ig; if (!e.ed) mm[b.dataset.un] = { t: Date.now(), off: 1 }; store.set("sina:qmine", mm); } ignoredView(); }; });
+    app.querySelectorAll("[data-rs]").forEach(function (b) { b.onclick = function () { var mm = qMine(), e = mm[b.dataset.rs]; if (e) { delete e.ed; if (!e.ig) mm[b.dataset.rs] = { t: Date.now(), off: 1 }; store.set("sina:qmine", mm); } ignoredView(); }; });
+  }
   function questionsPanel(p, lec, resume) {
     var drafts = {};
-    var all = lec.mcqs, qs = all, fullRun = true, i = 0, score = 0, wrong = [], done = [], marked = {}, key = "sina:best:" + lec.id, LET = "abcdefgh", streak = 0;
+    var all = lec.mcqs.length > 1 ? lec.mcqs.filter(function (q) { return !qIgnored(q._k || qKey(q)); }).map(qApply) : lec.mcqs.map(qApply), qs = all, fullRun = true, i = 0, score = 0, wrong = [], done = [], marked = {}, key = "sina:best:" + lec.id, LET = "abcdefgh", streak = 0;
     if (resume) { qs = resume.qs; all = resume.full ? resume.qs : all; fullRun = !!resume.full; done = resume.done || []; i = 0; while (i < qs.length && done[i]) i++; if (i >= qs.length) i = qs.length - 1; }
     /* resume: the unfinished quiz is saved after every answer (one at a time, the most recent) */
     var smartBeta = /:smart$/.test(lec.id); /* Smart MCQ beta sessions never touch the student's saved quiz (sina:resume is synced) */
@@ -2359,7 +2675,7 @@
       return ans.map(function (n) { return LET[n] + ". " + q.options[n]; }).join(" and ");
     }
     function feedback(q, ok, skipped, pts) {
-      return whyHTML(q) + ansFigHTML(q) + qClipHTML(q) + prepLinksHTML(q, lec.id) + slidesHTML(q) + refsHTML(q) + '<div class="rep-line q-acts"><button type="button" class="ico-btn q-rep" id="rep" aria-label="Report a mistake in this question" data-tip="Report a mistake in this question"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>';
+      return whyHTML(q) + signHTML(q.sign) + ansFigHTML(q) + qClipHTML(q) + prepLinksHTML(q, lec.id) + slidesHTML(q) + refsHTML(q) + '<div class="rep-line q-acts"><button type="button" class="ico-btn q-rep" id="rep" aria-label="Report a mistake in this question" data-tip="Report a mistake in this question"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>';
     }
     function render() {
       if (i >= qs.length) {
@@ -2398,7 +2714,7 @@
                 q.options.map(function (o, n) {
                   var om = optMark(ans, w.chosen || [], n), cls = om.cls, tag = om.tag;
                   return '<div class="opt static' + cls + '"><span class="letter">' + LET[n].toUpperCase() + "</span><span>" + esc(o) + "</span>" + tag + (optNote(q, n) ? '<span class="onote">' + esc(optNote(q, n)) + "</span>" : "") + "</div>";
-                }).join("") + whyHTML(q) + ansFigHTML(q) + slidesHTML(q) + "</div>";
+                }).join("") + whyHTML(q) + signHTML(q.sign) + ansFigHTML(q) + slidesHTML(q) + "</div>";
             }).join("");
             box.scrollIntoView({ behavior: "smooth", block: "start" });
           };
@@ -2411,7 +2727,7 @@
       var pic = qph ? qph : (q.target && qfig)
         ? '<div class="diagram-box qfig">' + figureSVG(qfig, { mode: "quiz", target: q.target, uid: "q" + i }) + "</div>"
         : "";
-      p.innerHTML = qbarHTML(i, qs.length, marked, i + 1 < qs.length ? "Next" : "Finish", false, false) + '<p class="qhead">' + (q.src && srcSection(q, lec.id) < 0 ? '<span class="qsrc">' + esc(q.src) + "</span>" : "") + (q._from || q.seen ? '<span class="qfrom">' + esc(q._from || q.seen) + "</span>" : "") + (q._off ? '<span class="qoff">Not on the midterm</span>' : "") + (q.extra ? '<span class="qoff qextra">' + esc(q.extra) + "</span>" : "") + flameHTML(streak, false) + repeatHTML(q) + '</p>' + ecgProgress(done.filter(Boolean).length / qs.length) + caseHTML(q) + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, qfig)) + "</p>" + pic +
+      p.innerHTML = qbarHTML(i, qs.length, marked, i + 1 < qs.length ? "Next" : "Finish", false, false) + qMenuHTML() + '<p class="qhead">' + (q.src && srcSection(q, lec.id) < 0 ? '<span class="qsrc">' + esc(q.src) + "</span>" : "") + (q._from || q.seen ? '<span class="qfrom">' + esc(q._from || q.seen) + "</span>" : "") + (q._off ? '<span class="qoff">Not on the midterm</span>' : "") + (q.extra ? '<span class="qoff qextra">' + esc(q.extra) + "</span>" : "") + flameHTML(streak, false) + repeatHTML(q) + '</p>' + ecgProgress(done.filter(Boolean).length / qs.length) + caseHTML(q) + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, qfig)) + "</p>" + pic +
         (q._fmt ? '<p class="src">' + (q._fmt === "single" ? "Choose one answer" : "Select all that apply") + "</p>" : "") + q.options.map(function (o, n) { return '<button class="opt" data-n="' + n + '" aria-pressed="false"><span class="letter">' + LET[n].toUpperCase() + "</span><span>" + esc(o) + "</span></button>"; }).join("") + '<div id="fb"></div>' + (multi ? '<div class="qdock"><button class="btn primary" id="chk" type="button" disabled>Check</button></div>' : "");
       centerTarget(p); m3dMount(p, q);
       var opts = p.querySelectorAll(".opt");
@@ -2420,10 +2736,14 @@
         var ok = chosen.length === ans.length && chosen.every(function (n) { return ans.indexOf(n) > -1; }), pts = qPoints(q, chosen);
         var fresh = !done[i];
         if (fresh) {
-          done[i] = { chosen: chosen, ok: ok, pts: pts, skipped: !!skipped }; trackAnswer(q, lec.id, ok);
-          if (!skipped && !smartBeta) missRecord(q, chosen, ok, q._lid || lec.id);
-          /* Smart MCQ beta hook (js/smart-beta.js listens only when the beta is switched on) */
-          try { document.dispatchEvent(new CustomEvent("sina:answer", { detail: { q: q, lec: lec.id, chosen: chosen.slice(), ok: ok, skipped: !!skipped } })); } catch (e) {}
+          done[i] = { chosen: chosen, ok: ok, pts: pts, skipped: !!skipped };
+          /* an edited copy is the student's own question: it never counts toward progress, leagues, duels or the planner */
+          if (!q._ed) {
+            trackAnswer(q, lec.id, ok);
+            if (!skipped && !smartBeta) missRecord(q, chosen, ok, q._lid || lec.id);
+            /* Smart MCQ beta hook (js/smart-beta.js listens only when the beta is switched on) */
+            try { document.dispatchEvent(new CustomEvent("sina:answer", { detail: { q: q, lec: lec.id, chosen: chosen.slice(), ok: ok, skipped: !!skipped } })); } catch (e) {}
+          }
           var was = streak; streak = ok ? streak + 1 : 0;
           var fl = p.querySelector(".streak"); if (fl) fl.outerHTML = flameHTML(streak, streak === 5 || (was >= 5 && !ok), was);
           else if (streak >= 5) p.querySelector(".qhead").insertAdjacentHTML("beforeend", flameHTML(streak, streak === 5));
@@ -2443,8 +2763,13 @@
         if (!skipped) followMount(document.getElementById("fb"), q);
         if (!skipped && !ok) drillMount(document.getElementById("fb"), q, chosen, q._lid || lec.id, function () { p.querySelector("#fwd").click(); });
         p.querySelector("#rep").onclick = function () { reportMistake(q, lec.id); };
+        var mlid = q._lid || lec.id;
+        qMenuAnswered(p, {
+          mk: S.lectures[mlid] && !S.lectures[mlid]._stub ? function () { var ans = q.answers || [q.answer]; myCardDialog(mlid, { front: q.q, back: ans.map(function (n) { return q.options[n]; }).join("; "), extra: q.why || "" }); } : null,
+          ed: function () { editQDialog(q, lec.id); }
+        });
         /* optional written reasoning (js/reason.js): adds its box to the feedback, never touches score or progress */
-        try { document.dispatchEvent(new CustomEvent("sina:feedback", { detail: { q: q, key: q._k || qKey(q), lec: q._lid || lec.id, quiz: lec.id, ok: ok, skipped: !!skipped, fresh: fresh, el: document.getElementById("fb") } })); } catch (e) {}
+        try { document.dispatchEvent(new CustomEvent("sina:feedback", { detail: { q: q, key: q._k || qKey(q), lec: q._lid || lec.id, quiz: lec.id, ed: !!q._ed, ok: ok, skipped: !!skipped, fresh: fresh, el: document.getElementById("fb") } })); } catch (e) {}
         saveResume();
         var qe = p.querySelector(".qecg"); if (qe) qe.outerHTML = ecgProgress(done.filter(Boolean).length / qs.length);
         var fw = p.querySelector("#fwd"); fw.classList.add("primary"); fw.innerHTML = (i + 1 < qs.length ? "Next" : "See score") + " &rarr;";
@@ -2462,6 +2787,16 @@
       function toTop() { window.scrollTo(0, p.getBoundingClientRect().top + window.scrollY - 120); }
       qbarWire(p, { i: i, n: qs.length, marked: marked, state: function (k) { var x = done[k]; return x ? (x.ok ? "ok" : "bad") : ""; }, go: function (k) { i = k; render(); toTop(); } });
       p.querySelector("#prev").onclick = function () { if (i > 0) { i--; render(); toTop(); } };
+      qMenuWire(p, q, lec.id, function () {
+        /* ignored before answering: take it out of this quiz and show the next one */
+        if (done[i]) return;
+        var k = q._k || qKey(q), shift = function (o) { var n = {}; Object.keys(o).forEach(function (x) { x = +x; if (x < i) n[x] = o[x]; else if (x > i) n[x - 1] = o[x]; }); return n; };
+        all = all.filter(function (x) { return (x._k || qKey(x)) !== k; });
+        qs = qs.slice(); qs.splice(i, 1); done.splice(i, 1); drafts = shift(drafts); marked = shift(marked);
+        if (!qs.length) { history.back(); return; }
+        if (i >= qs.length) i = qs.length - 1;
+        render(); toTop();
+      });
       p.querySelector("#fwd").onclick = function () {
         if (done[i]) { i++; render(); toTop(); return; }
         /* moving on without answering: keep any ticked options and come back to it later */
@@ -2487,11 +2822,186 @@
     render();
   }
 
+  /* ---------- AnKing-style card faces ----------
+     A card can be { type: "text", front, back } (as before) or carry AnKing fields:
+       type "cloze": front holds {{c1::...}} blanks and k says which number this card asks; the answer shows them filled
+       extra: one line, or a list of [item, reason] shown as "item : reason" under a thin line
+       img: a picture (or list) shown on the answer side
+     Text keeps <b>, <i>, <br>, <sub>, <sup>; everything else is escaped. */
+  function richText(s) {
+    return esc(s).replace(/&lt;(\/?)(b|i|br|sub|sup)\s*\/?&gt;/g, "<$1$2>").replace(/==(.+?)==/g, '<b class="hy">$1</b>');
+  }
+  /* card text without cloze braces or high-yield marks, for search */
+  function cardPlain(t) { return String(t || "").replace(/\{\{c\d+::(.*?)(?:::.*?)?\}\}/g, "$1").replace(/==(.+?)==/g, "$1").replace(/<\/?[a-z][^>]*>/gi, ""); }
+  function clozeHTML(t, k, open) {
+    return richText(t).replace(/\{\{c(\d+)::(.*?)(?:::(.*?))?\}\}/g, function (_, n, ans, hint) {
+      if (+n !== k) return ans;
+      return open ? '<span class="cl">' + ans + "</span>" : '<span class="cl">[' + (hint || "...") + "]</span>";
+    });
+  }
+  function extraHTML(x) {
+    if (!x) return "";
+    return '<div class="ak-x">' + (Array.isArray(x) ? "<ul>" + x.map(function (p) { return "<li>" + richText(p[0]) + " : " + richText(p[1]) + "</li>"; }).join("") + "</ul>" : "<p>" + richText(x) + "</p>") + "</div>";
+  }
+  function cardImgs(c) {
+    return [].concat(c.img || []).map(function (src) { return '<img class="ak-img" src="' + esc(src) + '" alt="" loading="lazy">'; }).join("") + signHTML(c.sign);
+  }
+  function isAnki(c) { return c.type === "cloze" || !!c.extra || !!c.img || !!c.mine; }
+  /* full-screen study: the browser's own full screen where allowed (not iPhone Safari), and a focus layout everywhere */
+  function fcFull(on) {
+    document.body.classList.toggle("fc-full", on);
+    try {
+      if (on && document.fullscreenEnabled && !document.fullscreenElement) document.documentElement.requestFullscreen().catch(function () {});
+      if (!on && document.fullscreenElement) document.exitFullscreen().catch(function () {});
+    } catch (e) {}
+  }
+  document.addEventListener("fullscreenchange", function () { if (!document.fullscreenElement) document.body.classList.remove("fc-full"); });
+  window.addEventListener("hashchange", function () { if (document.body.classList.contains("fc-full")) fcFull(false); });
+  var FS_IN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>';
+  var FS_OUT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>';
+  function fsBtn() { var on = document.body.classList.contains("fc-full"); return '<button type="button" class="btn fc-fs" id="fcfs" aria-pressed="' + on + '" aria-label="' + (on ? "Exit full screen" : "Full screen") + '" title="' + (on ? "Exit full screen (F)" : "Full screen (F)") + '">' + (on ? FS_OUT : FS_IN) + "</button>"; }
+
+  /* ---------- personal flashcards: made by the student, kept on this device (and in their Sina account), studied with the lecture's cards ----------
+     sina:mycards = { id: { lid, front, back, extra, t, del } }; a deleted card keeps a stub so account sync does not bring it back */
+  function myCardsAll() { return store.get("sina:mycards", {}); }
+  function myCards(lid) {
+    var all = myCardsAll(), out = [];
+    Object.keys(all).forEach(function (id) { var c = all[id]; if (c && !c.del && c.lid === lid) out.push({ id: id, type: "text", front: c.front, back: c.back, extra: c.extra || "", mine: 1, t: c.t }); });
+    return out.sort(function (a, b) { return a.t - b.t; });
+  }
+  /* ---------- sharing a set of your own cards in a thread (js/community.js writes it to the database) ----------
+     myDecks() lists what you could share, one group per lecture; takeCards() puts a shared set into your own cards.
+     An imported card is an ordinary personal card from then on: you can edit it, delete it, and it is scheduled like the rest. */
+  function myDecks() {
+    var all = myCardsAll(), by = {};
+    Object.keys(all).forEach(function (id) {
+      var c = all[id]; if (!c || c.del || !c.lid || !c.front || !c.back) return;
+      (by[c.lid] = by[c.lid] || []).push({ id: id, f: c.front, b: c.back, x: c.extra || "", t: c.t || 0 });
+    });
+    return Object.keys(by).map(function (lid) {
+      return { lid: lid, title: lectureTitle(lid) || (S.lectures[lid] || {}).title || lid, cards: by[lid].sort(function (a, b) { return a.t - b.t; }) };
+    }).sort(function (a, b) { return b.cards.length - a.cards.length; });
+  }
+  /* the same card shared twice, or shared back to the student who wrote it, must not pile up: a card already in
+     this lecture with the same front and back is skipped, whoever it came from */
+  function takeCards(deck) {
+    var lid = deck && deck.lid, list = (deck && deck.c) || [];
+    if (!lid || !S.lectures[lid] || !list.length) return { added: 0, skipped: 0 };
+    var all = myCardsAll(), have = {}, added = 0, skipped = 0;
+    var norm = function (t) { return String(t || "").replace(/\s+/g, " ").trim().toLowerCase(); };
+    Object.keys(all).forEach(function (id) { var c = all[id]; if (c && !c.del && c.lid === lid) have[norm(c.front) + "|" + norm(c.back)] = 1; });
+    list.forEach(function (c) {
+      var f = String(c && c.f || "").trim(), b = String(c && c.b || "").trim();
+      if (!f || !b) return;
+      var k = norm(f) + "|" + norm(b);
+      if (have[k]) { skipped++; return; }
+      have[k] = 1;
+      all["my-" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6)] = {
+        lid: lid, front: f.slice(0, 300), back: b.slice(0, 600), extra: String(c.x || "").slice(0, 600), t: Date.now() + added
+      };
+      added++;
+    });
+    if (added) store.set("sina:mycards", all);
+    return { added: added, skipped: skipped };
+  }
+  function myCardDialog(lid, init, onDone) {
+    var v = document.createElement("div"), isNew = !init || !init.id;
+    init = init || {};
+    v.className = "rdlg"; v.setAttribute("role", "dialog"); v.setAttribute("aria-modal", "true"); v.setAttribute("aria-label", isNew ? "Make a flashcard" : "Edit your card");
+    v.innerHTML = '<div class="rdlg-box"><h2>' + (isNew ? "Make a flashcard" : "Edit your card") + '</h2><p class="meta">Saved in ' + esc(lectureTitle(lid) || (S.lectures[lid] && S.lectures[lid].title) || "this lecture") + ". Only you see it.</p>" +
+      '<label class="rdlg-l" for="mc-f">Front (question)</label><textarea id="mc-f" rows="3" maxlength="600"></textarea>' +
+      '<label class="rdlg-l" for="mc-b">Back (answer)</label><textarea id="mc-b" rows="3" maxlength="600"></textarea>' +
+      '<label class="rdlg-l" for="mc-x">Why (optional)</label><textarea id="mc-x" rows="2" maxlength="800"></textarea>' +
+      '<p class="meta">Tip: write <b>==key fact==</b> to mark it in red.</p>' +
+      '<div class="row"><button class="btn primary" id="mc-s" type="button">Save card</button>' + (isNew ? '<button class="btn" id="mc-o" type="button">Save and open</button>' : '<button class="btn" id="mc-d" type="button">Delete</button>') + '<button class="btn" id="mc-c" type="button">Cancel</button></div></div>';
+    document.body.appendChild(v); document.body.classList.add("noscroll");
+    v.querySelector("#mc-f").value = init.front || ""; v.querySelector("#mc-b").value = init.back || ""; v.querySelector("#mc-x").value = typeof init.extra === "string" ? init.extra : "";
+    var close = function () { v.remove(); document.body.classList.remove("noscroll"); };
+    v.querySelector("#mc-c").onclick = close;
+    v.addEventListener("click", function (e) { if (e.target === v) close(); });
+    v.querySelector("#mc-f").focus();
+    function saveCard() {
+      var f = v.querySelector("#mc-f").value.trim(), b = v.querySelector("#mc-b").value.trim();
+      if (!f || !b) { toast("Write a front and a back."); return false; }
+      var all = myCardsAll(), id = init.id || "my-" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+      all[id] = { lid: lid, front: f, back: b, extra: v.querySelector("#mc-x").value.trim(), t: (all[id] && all[id].t) || Date.now() };
+      store.set("sina:mycards", all); close();
+      return true;
+    }
+    v.querySelector("#mc-s").onclick = function () {
+      if (!saveCard()) return;
+      toast(isNew ? "Card saved. It is in this lecture's flashcards." : "Card updated.");
+      if (onDone) onDone();
+    };
+    /* "Save and open" goes straight to the lecture's flashcards, showing the cards this student wrote */
+    var open = v.querySelector("#mc-o");
+    if (open) open.onclick = function () {
+      if (!saveCard()) return;
+      var want = "#/lecture/" + lid + "/cards/mine";
+      if (location.hash === want) { if (onDone) onDone(); } else location.hash = want;
+    };
+    var del = v.querySelector("#mc-d");
+    if (del) del.onclick = function () {
+      var all = myCardsAll(); all[init.id] = { lid: lid, del: 1, t: Date.now() }; store.set("sina:mycards", all);
+      var sr = store.get("sina:fcsrs", {}); delete sr[lid + "|" + init.id]; store.set("sina:fcsrs", sr);
+      close(); toast("Card deleted."); if (onDone) onDone();
+    };
+  }
+  /* ---------- download for Anki: builds an .apkg in the browser (js/apkg.js, from src/apkg.ts, plus sql.js), loaded only on tap ---------- */
+  var apkgLoad = null;
+  function loadApkg() {
+    if (window.SinaApkg && window.initSqlJs) return Promise.resolve();
+    if (apkgLoad) return apkgLoad;
+    var v = (S.manifest && S.manifest.v) || String(Date.now());
+    function one(src) { return new Promise(function (ok, no) { var t = document.createElement("script"); t.src = src + "?v=" + v; t.onload = ok; t.onerror = function () { apkgLoad = null; no(new Error("load")); }; document.head.appendChild(t); }); }
+    apkgLoad = one("js/vendor/sql-asm.js").then(function () { return one("js/apkg.js"); });
+    return apkgLoad;
+  }
+  function ankiDialog(lec) {
+    var sub = subjectById(lec.subject), lids = [];
+    if (sub) sub.groups.forEach(function (g) { g.items.forEach(function (it) { var L = S.lectures[it.id]; if (L && !L._stub && (L.cards || []).some(function (c) { return c && (c.type === "text" || c.type === "cloze"); })) lids.push(it.id); }); });
+    var count = function (ids) { var n = 0; ids.forEach(function (id) { n += (S.lectures[id].cards || []).filter(function (c) { return c && (c.type === "text" || c.type === "cloze"); }).length + myCards(id).length; }); return n; };
+    var v = document.createElement("div");
+    v.className = "rdlg"; v.setAttribute("role", "dialog"); v.setAttribute("aria-modal", "true"); v.setAttribute("aria-label", "Download for Anki");
+    v.innerHTML = '<div class="rdlg-box"><h2>Download for Anki</h2><p class="meta">An .apkg file that opens in Anki, AnkiDroid or AnkiMobile, with the slide pictures. Your own cards are included. Your Sina progress stays here.</p>' +
+      '<div class="anki-ch"><button class="btn primary" type="button" data-s="lec">This lecture (' + count([lec.id]) + " cards)</button>" +
+      (sub && lids.length > 1 ? '<button class="btn" type="button" data-s="sub">All of ' + esc(sub.name) + " (" + count(lids) + " cards)</button>" : "") + "</div>" +
+      '<p class="meta" id="anki-st" aria-live="polite"></p><div class="row"><button class="btn" id="anki-x" type="button">Close</button></div></div>';
+    document.body.appendChild(v); document.body.classList.add("noscroll");
+    var close = function () { v.remove(); document.body.classList.remove("noscroll"); };
+    v.querySelector("#anki-x").onclick = close;
+    v.addEventListener("click", function (e) { if (e.target === v) close(); });
+    var st = v.querySelector("#anki-st");
+    v.querySelectorAll("[data-s]").forEach(function (b) {
+      b.onclick = function () {
+        var ids = b.dataset.s === "sub" ? lids : [lec.id], name = b.dataset.s === "sub" ? sub.name : (lectureTitle(lec.id) || lec.title);
+        v.querySelectorAll("[data-s]").forEach(function (x) { x.disabled = true; });
+        st.textContent = "Preparing the deck…";
+        loadApkg().then(function () {
+          var parts = ids.map(function (id) { var L = S.lectures[id]; return { name: lectureTitle(id) || L.title, key: id, cards: (L.cards || []).concat(myCards(id)) }; });
+          return window.SinaApkg.build("Sina::" + (sub ? sub.name : "Flashcards"), parts, function (t) { st.textContent = t; });
+        }).then(function (blob) {
+          var a = document.createElement("a"), url = URL.createObjectURL(blob);
+          a.href = url; a.download = "Sina - " + name.replace(/[^A-Za-z0-9 _.-]/g, "").trim() + ".apkg"; document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(function () { URL.revokeObjectURL(url); }, 60000);
+          st.textContent = "Done. Open the file with Anki to import it."; ev("anki-download", b.dataset.s);
+          v.querySelectorAll("[data-s]").forEach(function (x) { x.disabled = false; });
+        }, function () { st.textContent = "Could not build the deck. Check your connection and try again."; v.querySelectorAll("[data-s]").forEach(function (x) { x.disabled = false; }); });
+      };
+    });
+  }
   /* lecture flashcards, scheduled like Anki (sina:fcsrs, key "lectureId|cardId") */
-  function cardsPanel(p, lec) {
-    var filter = "all", cram = false, queue = [], shown = false, done = 0, LK = lec.id + "|";
-    var kinds = lec.cards.some(function (x) { return x.type === "image"; }) ? [["all", "All"], ["text", "Text"], ["image", "Pictures"]] : [];
-    function pool() { return lec.cards.filter(function (c) { return filter === "all" || c.type === filter; }); }
+  function cardsPanel(p, lec, start) {
+    p.classList.add("fc-panel");
+    var filter = start === "mine" && myCards(lec.id).length ? "mine" : "all", cram = false, queue = [], shown = false, done = 0, LK = lec.id + "|";
+    var kinds = [];
+    function setKinds() {
+      var pics = lec.cards.some(function (x) { return x.type === "image"; }), mine = myCards(lec.id).length;
+      kinds = pics || mine ? [["all", "All"]].concat(pics ? [["text", "Text"], ["image", "Pictures"]] : [], mine ? [["mine", "Mine (" + mine + ")"]] : []) : [];
+      if (filter === "mine" && !mine) filter = "all";
+    }
+    setKinds();
+    function pool() { return lec.cards.concat(myCards(lec.id)).filter(function (c) { return filter === "all" || (filter === "mine" ? c.mine : c.type === filter && !c.mine); }); }
     function build() {
       var sr = store.get("sina:fcsrs", {}), d = dayNo(), L = pool();
       queue = cram ? shuffle(L.slice()) : shuffle(L.filter(function (c) { var e = sr[LK + c.id]; return e && e[0] <= d; })).concat(L.filter(function (c) { return !sr[LK + c.id]; }));
@@ -2502,9 +3012,16 @@
       queue.forEach(function (c) { var e = sr[LK + c.id]; if (!e) nN++; else if (!e[1]) nL++; else nR++; });
       var learned = L.filter(function (c) { var e = sr[LK + c.id]; return e && e[1] > 0; }).length;
       var tools = '<div class="deck-tools"><div class="chips" role="group" aria-label="Card type">' + kinds.map(function (f) { return '<button data-f="' + f[0] + '" aria-pressed="' + (f[0] === filter) + '">' + f[1] + "</button>"; }).join("") +
-        '</div><span class="progress-line">' + (queue.length ? nN + " new · " + nL + " learning · " + nR + " to review" : learned + " of " + L.length + " cards learned") + "</span></div>";
-      function wireChips() { p.querySelectorAll(".chips button").forEach(function (b) { b.onclick = function () { filter = b.dataset.f; shown = false; build(); render(); }; }); }
+        '</div><span class="progress-line">' + (queue.length ? nN + " new · " + nL + " learning · " + nR + " to review" : learned + " of " + L.length + " cards learned") + "</span>" +
+        '<button type="button" class="btn small-btn" id="fcnew" aria-label="Make your own flashcard">+ Card</button><button type="button" class="btn small-btn" id="fcanki" aria-label="Download these flashcards for Anki">Anki</button>' + (queue.length ? fsBtn() : "") + "</div>";
+      function wireChips() {
+        p.querySelectorAll(".chips button").forEach(function (b) { b.onclick = function () { filter = b.dataset.f; shown = false; build(); render(); }; });
+        var fs = p.querySelector("#fcfs"); if (fs) fs.onclick = function () { fcFull(!document.body.classList.contains("fc-full")); render(); };
+        var nb = p.querySelector("#fcnew"); if (nb) nb.onclick = function () { myCardDialog(lec.id, null, function () { setKinds(); build(); render(); }); };
+        var ab = p.querySelector("#fcanki"); if (ab) ab.onclick = function () { ankiDialog(lec); };
+      }
       if (!queue.length) {
+        if (document.body.classList.contains("fc-full")) fcFull(false);
         var nd = null; L.forEach(function (c) { var e = sr[LK + c.id]; if (e && (nd === null || e[0] < nd)) nd = e[0]; });
         var dd = nd === null ? null : nd - d;
         p.innerHTML = tools + '<div class="fc-donebox"><p><strong>' + (done ? "Done for now." : "All caught up on this lecture.") + "</strong> " +
@@ -2523,10 +3040,15 @@
           ? '<div class="diagram-box">' + figureSVG(lec.visual.figure, { mode: "quiz", target: c.target, uid: "fc" }) + "</div>"
           : '<div class="diagram-box">' + orbitSVG({ mode: "quiz", target: c.target, uid: "fc" }) + "</div>";
       }
-      var front = '<div class="kind">' + (c.type === "image" ? "Picture card" : "Text card") + (e ? "" : ' <span class="ak-newtag">New</span>') + '</div><div class="front">' + esc(c.type === "image" && lec.visual && lec.visual.figure ? figQText({ q: c.front, target: c.target }, lec.visual.figure) : c.front) + "</div>" + pic;
+      var anki = isAnki(c);
+      var front = '<div class="kind">' + (c.mine ? "Your card" : c.type === "image" ? "Picture card" : c.type === "cloze" ? "Fill in the blank" : "Text card") + (e ? "" : ' <span class="ak-newtag">New</span>') + (c.mine ? ' <button type="button" class="linkbtn fc-edit" id="fcedit">Edit</button>' : "") + '</div><div class="front">' +
+        (c.type === "cloze" ? clozeHTML(c.front, c.k || 1, false) : anki ? richText(c.front) : esc(c.type === "image" && lec.visual && lec.visual.figure ? figQText({ q: c.front, target: c.target }, lec.visual.figure) : c.front)) + "</div>" + pic;
+      var backHTML = c.type === "cloze"
+        ? '<div class="front">' + clozeHTML(c.front, c.k || 1, true) + "</div>" + extraHTML(c.extra) + cardImgs(c)
+        : '<div class="front small">' + (anki ? richText(c.front) : esc(c.front)) + '</div><div class="back"><p>' + (anki ? richText(c.back) : esc(c.back)) + "</p></div>" + extraHTML(c.extra) + cardImgs(c);
       p.innerHTML = tools +
-        '<div class="fc-stage"><div class="fcard flip3d' + (shown ? " flipped" : "") + '" aria-live="polite"><div class="fc-face fc-front">' + front + '<p class="fc-tap">Tap to flip</p></div>' +
-        '<div class="fc-face fc-back"><div class="kind">Answer</div><div class="front small">' + esc(c.front) + '</div><div class="back"><p>' + esc(c.back) + "</p></div></div></div></div>" +
+        '<div class="fc-stage"><div class="fcard flip3d' + (anki ? " anki" : "") + (shown ? " flipped" : "") + '" aria-live="polite"><div class="fc-face fc-front">' + front + '<p class="fc-tap">Tap to flip</p></div>' +
+        '<div class="fc-face fc-back"><div class="kind">Answer</div>' + backHTML + "</div></div></div>" +
         '<div class="fc-actions" id="fcact"></div><p class="fc-swipe">Tap the card to flip it. Then swipe right for Good, left for Again.</p>' +
         '<div class="row" style="margin-top:1rem"><button class="btn" id="shuf">Shuffle</button><button class="btn" id="rst">Reset progress</button></div>';
       centerTarget(p); wireChips();
@@ -2547,6 +3069,8 @@
       fcKeys(card, function () { return shown; }, flip, rate);
       p.querySelector("#shuf").onclick = function () { queue = shuffle(queue); shown = false; render(); };
       p.querySelector("#rst").onclick = reset;
+      var ed = p.querySelector("#fcedit");
+      if (ed) ed.onclick = function (ev2) { ev2.stopPropagation(); myCardDialog(lec.id, c, function () { setKinds(); build(); shown = false; render(); }); };
     }
     build(); render();
   }
@@ -2658,29 +3182,69 @@
     if (po) return '<li><a href="#/paper/' + esc(x.id) + '"><span>' + esc(x.title) + (x.year ? " (" + esc(x.year) + ")" : "") + '<span class="paper-off">' + (po.off.length === x.questions.length ? "None of it is on the midterm" : po.off.length + " of " + x.questions.length + " questions not on the midterm") + '</span></span><span class="pill">' + esc(tags || "Open") + "</span></a></li>";
     return '<li><a href="#/paper/' + esc(x.id) + '"><span>' + esc(x.title) + (x.year ? " (" + esc(x.year) + ")" : "") + '</span><span class="pill">' + esc(tags || "Open") + "</span></a></li>";
   }
+  /* Inside a subject, "Sina mock: ENT 1", "Sina mock: ENT 2"… repeat the same prefix on every row and
+     push the titles onto two lines. A prefix shared by three or more papers becomes a small heading and
+     comes off the rows; everything else is left exactly as it is. */
+  function paperGroups(list) {
+    var seen = [], count = {};
+    list.forEach(function (x) {
+      var m = /^([^:]{2,40}):\s+\S/.exec(x.title || "");
+      var k = m ? m[1] : null;
+      if (k) { if (!count[k]) { count[k] = 0; seen.push(k); } count[k]++; }
+    });
+    var heads = seen.filter(function (k) { return count[k] >= 3; });
+    if (!heads.length) return '<ul class="lec-list">' + list.map(paperRow).join("") + "</ul>";
+    var out = "", open = null, buf = [];
+    function flush() {
+      if (!buf.length) return;
+      out += (open ? '<p class="pp-sub">' + esc(open) + "</p>" : "") + '<ul class="lec-list">' + buf.join("") + "</ul>";
+      buf = [];
+    }
+    list.forEach(function (x) {
+      var m = /^([^:]{2,40}):\s+(\S.*)$/.exec(x.title || ""), k = m && heads.indexOf(m[1]) > -1 ? m[1] : null;
+      if (k !== open) { flush(); open = k; }
+      if (k) { var c = {}; for (var f in x) c[f] = x[f]; c.title = m[2]; buf.push(paperRow(c)); }
+      else buf.push(paperRow(x));
+    });
+    flush();
+    return out;
+  }
   function papersView(subjectId) {
     var sb0 = subjectId && subjectById(subjectId);
     if (sb0 && sb0.groups) { location.replace("#/subject/" + subjectId + "/papers"); return; }
     var all = S.papers || [];
     var html = '<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / Past papers</p><h1>Past papers</h1>';
     var any = false;
+    /* 74 papers in one flat list was twelve phone screens of near-identical rows. The page is now an
+       index: one line per subject, opened on tap, and what you open stays open on this device. */
+    function block(key, name, list, link) {
+      var head = link ? '<a class="h-link" href="' + esc(link) + '">' + esc(name) + "</a>" : esc(name);
+      var body = paperGroups(list);
+      var open = false; try { open = localStorage.getItem("sinaui:pp" + key) === "1"; } catch (e) {}
+      return '<details class="sem-fold" data-pp="' + esc(key) + '"' + (open ? " open" : "") + '><summary><span class="sf-t">' + head +
+        '</span><span class="sf-n">' + list.length + " paper" + (list.length === 1 ? "" : "s") +
+        '</span><svg class="sf-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>' + body + "</details>";
+    }
     progSubjects().forEach(function (sb) {
       var list = all.filter(function (x) { return x.subject === sb.id; });
       if (!list.length) return;
       any = true;
-      html += "<h2>" + (sb.groups ? '<a class="h-link" href="#/subject/' + sb.id + '/papers">' + esc(sb.name) + "</a>" : esc(sb.name)) + '</h2><ul class="lec-list">' + list.map(paperRow).join("") + "</ul>";
+      html += block(sb.id, sb.name, list, sb.groups ? "#/subject/" + sb.id + "/papers" : "");
     });
     var others = all.filter(function (x) { return x.program === PROG && !subjectById(x.subject); });
     var groups = [];
     others.forEach(function (x) { if (groups.indexOf(x.subject) < 0) groups.push(x.subject); });
     groups.forEach(function (g) {
       any = true;
-      html += "<h2>" + esc((S.otherPaperGroups || {})[g] || "Other") + '</h2><ul class="lec-list">' + others.filter(function (x) { return x.subject === g; }).map(paperRow).join("") + "</ul>";
+      html += block(g, (S.otherPaperGroups || {})[g] || "Other", others.filter(function (x) { return x.subject === g; }), "");
     });
     var folder = (S.papersFolders || {})[PROG] || (PROG === S.DEFAULT_PROGRAM ? S.papersFolder : "");
     if (!any) html += "<p>Past papers will be added here soon.</p>" + (folder ? '<p class="src">Meanwhile, see <a href="' + esc(folder) + '" target="_blank" rel="noopener">the Google Drive folder</a>.</p>' : "");
     else if (folder) html += '<p class="src" style="margin-top:1.6rem">All the past papers are also in <a href="' + esc(folder) + '" target="_blank" rel="noopener">this Google Drive folder</a>.</p>';
     setView(html + "</div>", "Past papers");
+    document.querySelectorAll("details.sem-fold[data-pp]").forEach(function (dd) {
+      dd.addEventListener("toggle", function () { try { localStorage.setItem("sinaui:pp" + dd.dataset.pp, dd.open ? "1" : "0"); } catch (e) {} });
+    });
   }
   function paperView(id) {
     var x = (S.papers || []).filter(function (q) { return q.id === id; })[0];
@@ -2759,23 +3323,41 @@
     else if (last && last.h) h += t(last.h, "go", "Continue", esc(last.t), "qt-go");
     var due = allDue();
     if (due) h += t("#/review", "cards", "Review due", due + " review" + (due > 1 ? "s" : "") + " for today", "qt-hot");
-    else {
+    else {   /* nothing due yet: point at the cards of whatever they are reading, so the tile is never missing */
       /* flashcards of the lecture being studied, else of the first lecture of the year */
+      var hasCards = function (id) { return id && S.lectures[id] && (S.lectures[id].cards || []).length; };
       var lm = last && last.h && /^#\/lecture\/([^/]+)/.exec(last.h), fcId = lm && S.lectures[lm[1]] && inProgram(lm[1]) ? lm[1] : firstLecture();
-      if (fcId && S.lectures[fcId] && (S.lectures[fcId].cards || []).length) h += t("#/lecture/" + fcId + "/cards", "cards", "Flashcards", esc(lectureTitle(fcId) || S.lectures[fcId].title), "");
+      /* the lecture being read, or the first of the year, can have no cards of its own: fall back to the first
+         one in the year that has some, so the tile is there on the first visit like every other tile */
+      if (!hasCards(fcId)) {
+        var subs2 = progSubjects().filter(function (x) { return x.groups; });
+        for (var si = 0; si < subs2.length && !hasCards(fcId); si++)
+          for (var gi = 0; gi < subs2[si].groups.length && !hasCards(fcId); gi++)
+            for (var ii = 0; ii < subs2[si].groups[gi].items.length; ii++) { var cid = subs2[si].groups[gi].items[ii].id; if (hasCards(cid)) { fcId = cid; break; } }
+      }
+      if (hasCards(fcId)) {
+        var fcSub = subjectOfLecture(fcId);   /* the lecture alone does not say which subject the cards are from */
+        h += t("#/lecture/" + fcId + "/cards", "cards", "Flashcards", (fcSub ? esc(fcSub.name) + " \u00b7 " : "") + esc(lectureTitle(fcId) || S.lectures[fcId].title), "");
+      } else h += t("#/review", "cards", "Flashcards", "Spaced repetition, built from the lectures", "");
     }
     var pids = progSubjects().map(function (x) { return x.id; }), pq = (S.papers || []).filter(function (x) { return pids.indexOf(x.subject) > -1 && x.questions && x.questions.length; }).length;
     if (pq) h += t("#/papers", "paper", "Past papers", pq + " paper" + (pq > 1 ? "s" : "") + " as quizzes", "");
     if (wlOn()) { var wd = wlDay(), wS = wlAll()[wd], wNew = !!wlCase(wd); h += t("#/clinidle", "wl", wNew ? "Clinidle #" + wd : "Clinidle", !wNew ? "Replay past patients" : wS && wS.done ? "Done today · " + fmtPts(wS.score) + " / " + wlCase(wd).stages.length : "Today's patient", wNew && !(wS && wS.done) ? "qt-hot" : ""); }
-    h += t("#/mistakes", "redo", "Redo my mistakes", mk ? mk + " question" + (mk > 1 ? "s" : "") + " to redo" : "No mistakes yet", mk ? "qt-hot" : "");
-    h += t("#/weak", "weak", "Weak spots", seen >= 6 ? "Quiz your 5 weakest lectures" : "Shows up as you answer", "");
-    h += t("#/progress", "prog", "My progress", seen ? Math.round(ok / seen * 100) + "% accuracy · " + seen + " answered" : "Start a quiz to track it");
-    if (window.SinaFriends && SinaFriends.on()) { var fs = SinaFriends.summary ? SinaFriends.summary() : { req: 0, n: 0 }; h += t("#/friends", "fr", "Friends", fs.req ? fs.req + " friend request" + (fs.req > 1 ? "s" : "") : fs.n ? fs.n + " friend" + (fs.n > 1 ? "s" : "") + " · duels and leagues" : "Add classmates, duel, leagues", fs.req ? "qt-hot" : ""); }
-    else if (S.api) h += t("#/leaderboard", "lb", "Leaderboard", "Best past paper scores");
+    /* every tile shows from the first visit, empty or not: a student who has never seen "Weak spots" does not
+       know it exists, and hiding it until they have answered six questions is how a useful page stays unfound.
+       What changes with use is the line underneath: what it says now, or what it is for. */
+    h += t("#/mistakes", "redo", "Redo my mistakes", mk ? mk + " question" + (mk > 1 ? "s" : "") + " to redo" : "Questions you got wrong come back here", mk ? "qt-hot" : "");
+    h += t("#/weak", "weak", "Weak spots", seen >= 6 ? "Quiz your 5 weakest lectures" : "Finds the lectures you score lowest on", "");
+    h += t("#/progress", "prog", "My progress", seen ? Math.round(ok / seen * 100) + "% accuracy · " + seen + " answered" : "Accuracy, streak and flashcard heatmap");
+    if (window.SinaFriends && SinaFriends.on()) {
+      var fs = SinaFriends.summary ? SinaFriends.summary() : { req: 0, n: 0 };
+      if (fs.req) h += t("#/friends", "fr", "Friends", fs.req + " friend request" + (fs.req > 1 ? "s" : ""), "qt-hot");
+      else h += t("#/friends", "fr", "Friends", fs.n ? fs.n + " friend" + (fs.n > 1 ? "s" : "") + " \u00b7 duels and leagues" : "Add classmates, duel, league table", "");
+    }
     return h + "</nav>";
   }
   function newBadge() {
-    var latest = (S.updates && S.updates[0] && S.updates[0].date) || null;
+    var u0 = S.updates && S.updates[0]; var latest = u0 ? (u0.id || u0.date) : null;
     return latest ? store.get("sina:seenUpdate", null) !== latest : false;
   }
   function updatesView() {
@@ -2805,7 +3387,7 @@
     var box = w.querySelector(".wbox"), h1 = box.querySelector("h1");
     /* First Beat: one ECG sweep that ends at the wordmark, then its dot beats once (about 1.2 s). Taps work from the start. */
     h1.outerHTML = '<svg class="w-beat" viewBox="0 0 230 95" aria-hidden="true"><path pathLength="1" d="M8 52H70l12-15 10 26 15-49 13 62 12-24h85"/></svg>' +
-      '<p class="w-brand" aria-label="Sina">Sina<span class="dot">.</span></p><h1 class="w-title">Your study buddy.</h1>';
+      '<p class="w-brand" aria-label="Sina">Sina<span class="dot">.</span></p><h1 class="w-title">Where future doctors study.</h1>';
     var eb = box.querySelector(".weyebrow"), tt = box.querySelector(".w-title"); if (eb && tt) tt.after(eb);
     w.hidden = false; w.classList.add("intro", "beat");
     if (reduce) w.classList.add("skip");
@@ -3003,7 +3585,7 @@
   }
   function fcDueHTML() {
     var a = akDue(), sr = store.get("sina:fcsrs", {}), d = dayNo(), by = {};
-    for (var k in sr) if (sr[k][0] <= d) { var lid = k.split("|")[0]; if (inProgram(lid)) by[lid] = (by[lid] || 0) + 1; }
+    for (var k in sr) if (sr[k][0] <= d && fcLive(k)) { var lid = k.split("|")[0]; if (inProgram(lid)) by[lid] = (by[lid] || 0) + 1; }
     var ls = Object.keys(by);
     if (!a && !ls.length) return "";
     return '<h2 class="rev-h">Flashcards due</h2><ul class="lec-list fc-due-list">' + (a ? '<li><a href="#/anking/review"><span>AnKing Step 1</span><span class="qn">' + a + "</span></a></li>" : "") +
@@ -3244,6 +3826,8 @@
     subjects: function () { return progSubjects(); }, midterms: function () { return progMidterms(); },
     lectureTitle: function (id) { return lectureTitle(id) || (S.lectures[id] || {}).title || id; },
     qKey: function (q) { return qKey(q); }, toast: function (m, ms) { toast(m, ms); }, redraw: function () { try { renderDrawer(); } catch (e) {} },
+    myDecks: function () { return myDecks(); }, takeCards: function (d) { return takeCards(d); },
+    hasLecture: function (lid) { return !!S.lectures[lid]; },
     clinidle: function () { try { if (!wlOn()) return null; var n = wlDay(), st = wlAll()[n]; return st && st.done && st.live ? { day: n, score: st.score, squares: wlSquares(st) } : null; } catch (e) { return null; } }
   };
   function ringSVG(pct, label) {
@@ -3259,7 +3843,7 @@
       '<div class="prog-card"><b class="big">' + seen + '</b><span>questions answered</span></div>' +
       '<div class="prog-card"><b class="big">' + streak + '</b><span>day' + (streak === 1 ? "" : "s") + " in a row</span></div>" +
       '<div class="prog-card"><b class="big">' + mk + '</b><span>mistakes to redo</span>' + (mk ? '<a class="btn small primary" href="#/mistakes">Redo them</a>' : "") + "</div></div>" +
-      '<h2>Flashcard heatmap</h2><p class="meta">Lecture flashcards you rated each day. ' + (fcDue() ? '<a href="#/review">' + fcDue() + " due today</a>." : "") + "</p>" + heatHTML(store.get("sina:fclog", {}), "flashcards");
+      '<h2>Flashcard heatmap</h2><p class="meta">Lecture flashcards you rated each day. ' + (fcDue() ? '<a href="#/review">' + fcDue() + " due today</a>." : "") + "</p>" + heatHTML(store.get("sina:fclog", {}), "flashcards", fcDue);
     if (!rows.length) { setView(html + '<p class="empty-note">Nothing yet. Answer some questions and your scores per lecture will appear here.</p></div>', "My progress"); animateRings(); heatWire(app); return; }
     var weak = rows.filter(function (r) { return r.n >= 5; }).sort(function (a, b) { return a.pct - b.pct; }).slice(0, 5);
     if (weak.length) html += '<h2>Weakest lectures</h2><p class="meta">Lowest accuracy, at least 5 questions answered.</p>' + barList(weak);
@@ -3441,7 +4025,7 @@
           return '<div class="rev-item"><p class="qhead">Question ' + (k + 1) + (s.length ? "" : " · not answered") + '</p>' + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, q._fig)) + "</p>" + (q.flow ? flowHTML(q, true) : q.occ ? occHTML(q, true) : "") +
             q.options.map(function (o, m) { var om = optMark(ans, s, m), cls = om.cls, tag = om.tag;
               return '<div class="opt static' + cls + '"><span class="letter">' + LET[m].toUpperCase() + "</span><span>" + esc(o) + "</span>" + tag + (optNote(q, m) ? '<span class="onote">' + esc(optNote(q, m)) + "</span>" : "") + "</div>"; }).join("") +
-            whyHTML(q) + ansFigHTML(q) + slidesHTML(q) + "</div>";
+            whyHTML(q) + signHTML(q.sign) + ansFigHTML(q) + slidesHTML(q) + "</div>";
         }).join("") || '<p class="src">No wrong answers. Well done.</p>';
       }
       p.querySelector("#xr-wrong").onclick = function () { review(true); };
@@ -3924,7 +4508,7 @@
         this.remove();
         if (!ok) picked.forEach(function (n) { if (fa.indexOf(n) < 0) missTag(key, (fq.miss || [])[n] || mis); });
         var more = !ok && step + 1 < chain.length;
-        w.querySelector(".fu-fb").innerHTML = whyHTML(fq) + slidesHTML(fq) +
+        w.querySelector(".fu-fb").innerHTML = whyHTML(fq) + signHTML(fq.sign) + slidesHTML(fq) +
           '<p class="fu-end">' + (ok ? "Right. Back to the main questions." : more ? "Not yet. One more on the same idea." : "That was the last follow-up. It is on your missed list and will come back.") + "</p>" +
           '<div class="row">' + (more ? '<button class="btn primary" type="button" data-dr="more">Next follow-up</button>' : "") + '<button class="btn' + (more ? "" : " primary") + '" type="button" data-dr="next">Next question &rarr;</button></div>';
         var m = w.querySelector("[data-dr=more]"); if (m) m.onclick = function () { step++; show(); };
@@ -4161,6 +4745,140 @@
 
   /* ---------- Wardle: one patient a day (js/wardle.js plays the case; Sina keeps the daily, streak, sharing and leaderboard) ---------- */
   function wlTrack() { var y = String(PROG || "").split("-")[0]; return S.wardle && S.wardle.tracks[y] || null; }   /* one daily series per year */
+  /* ---------- Clinidle: a long run by subject ---------- */
+  /* Every Clinidle case already names the lectures it was written from, stage by stage, so a case's
+     subjects are read off those lectures rather than tagged by hand. A case that draws on two courses
+     shows up under both. */
+  function wlSubjects() {
+    var t = wlTrack(), out = {};
+    if (!t) return out;
+    t.cases.forEach(function (c, i) {
+      var seen = {};
+      (c.stages || []).forEach(function (st) {
+        (st.src || []).forEach(function (r) {
+          var L = S.lectures[r[0]];
+          if (!L || !L.subject || seen[L.subject]) return;
+          seen[L.subject] = 1;
+          (out[L.subject] = out[L.subject] || []).push(i + 1);
+        });
+      });
+    });
+    return out;
+  }
+  function wlRunState() { return store.get("sina:wlrun", null); }
+  function wlRunSave(r) { store.set("sina:wlrun", r); }
+  function wlRunClear() { store.set("sina:wlrun", null); }
+
+  /* The picker: which subject, and how many patients. Only subjects that actually have cases are offered. */
+  function wlRunPick() {
+    if (!wlOn()) { location.replace("#/clinidle"); return; }
+    /* only the subjects this student is examined on: a second year has no use for a shift filed under
+       Anatomy 1, even where one of their patients draws on it */
+    var by = wlSubjects(), ok = {};
+    examSubjects().forEach(function (x) { ok[x.id] = 1; });
+    var subs = Object.keys(by).filter(function (k) { return ok[k]; })
+      .sort(function (a, b) { return by[b].length - by[a].length; });
+    var run = wlRunState();
+    var h = '<div class="wrap narrow"><p class="crumbs"><a href="#/">Home</a> / <a href="#/clinidle">Clinidle</a> / Long shift</p>' +
+      '<h1>Long shift</h1><p class="meta">A run of patients from one subject, one after another. It does not touch your daily streak.</p>';
+    if (run && run.ns && run.i < run.ns.length) {
+      var sbr = subjectById(run.sub);
+      h += '<div class="wl-resume"><p><strong>You are part way through a ' + esc(sbr ? sbr.name : run.sub) + ' shift</strong> — patient ' + (run.i + 1) + " of " + run.ns.length + '.</p>' +
+        '<div class="row"><a class="btn primary" href="#/clinidle/run/go">Carry on</a><button class="btn" type="button" id="wl-drop">Start a different one</button></div></div>';
+    }
+    if (!subs.length) h += "<p>No patients are tagged to a subject yet.</p>";
+    else {
+      /* two subjects can share a name across the years (Physiology is both S1 and S3), so the semester
+         is added only where it is needed to tell them apart */
+      var seen = {};
+      subs.forEach(function (k) { var n = subjectById(k).name; seen[n] = (seen[n] || 0) + 1; });
+      function row(k) {
+        var sb = subjectById(k), nm = esc(sb.name) + (seen[sb.name] > 1 && sb.semester ? ' <span class="ws-s">' + esc(sb.semester) + "</span>" : "");
+        return '<li><button type="button" data-sub="' + esc(k) + '"><span class="ws-n">' + nm + '</span><span class="ws-c">' + by[k].length + " patient" + (by[k].length === 1 ? "" : "s") + "</span></button></li>";
+      }
+      /* a one- or two-patient subject is not a shift; those stay out of the way until asked for */
+      var main = subs.filter(function (k) { return by[k].length >= 3; }), rest = subs.filter(function (k) { return by[k].length < 3; });
+      h += '<h2 class="wl-h2">Pick a subject</h2><ul class="wl-subs">' + main.map(row).join("") + "</ul>";
+      if (rest.length) h += '<details class="wl-more"><summary>' + rest.length + ' subject' + (rest.length === 1 ? "" : "s") + ' with one or two patients</summary><ul class="wl-subs">' + rest.map(row).join("") + "</ul></details>";
+    }
+    setView(h + "</div>", "Long shift");
+    var drop = document.getElementById("wl-drop");
+    if (drop) drop.onclick = function () { wlRunClear(); wlRunPick(); };
+    app.querySelectorAll(".wl-subs button").forEach(function (b) {
+      b.onclick = function () { wlRunLen(b.dataset.sub, by[b.dataset.sub]); };
+    });
+  }
+  function wlRunLen(sub, ns) {
+    var sb = subjectById(sub), max = ns.length;
+    var opts = [3, 5, 10].filter(function (n) { return n < max; }).concat([max]);
+    var h = '<div class="wrap narrow"><p class="crumbs"><a href="#/">Home</a> / <a href="#/clinidle">Clinidle</a> / <a href="#/clinidle/run">Long shift</a></p>' +
+      "<h1>" + esc(sb ? sb.name : sub) + '</h1><p class="meta">' + max + " patient" + (max === 1 ? "" : "s") + ' in this subject. How long a shift?</p>' +
+      '<ul class="wl-subs">' + opts.map(function (n) {
+        return '<li><button type="button" data-len="' + n + '"><span class="ws-n">' + (n === max ? "All " + n : n) + " patient" + (n === 1 ? "" : "s") + '</span><span class="ws-c">' + (n === max ? "the whole subject" : "about " + Math.round(n * 4) + " min") + "</span></button></li>";
+      }).join("") + "</ul></div>";
+    setView(h, "Long shift");
+    app.querySelectorAll(".wl-subs button").forEach(function (b) {
+      b.onclick = function () {
+        var len = +b.dataset.len, pick = ns.slice();
+        for (var i = pick.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = pick[i]; pick[i] = pick[j]; pick[j] = t; }
+        wlRunSave({ sub: sub, ns: pick.slice(0, len), i: 0, done: [], eng: null });
+        location.hash = "#/clinidle/run/go";
+      };
+    });
+  }
+  /* The run itself: the same engine as the daily patient, played back to back. */
+  function wlRunPlay() {
+    var run = wlRunState();
+    if (!wlOn() || !run || !run.ns || !run.ns.length) { location.replace("#/clinidle/run"); return; }
+    if (run.i >= run.ns.length) return wlRunEnd(run);
+    var n = run.ns[run.i], c = wlCase(n), sb = subjectById(run.sub);
+    if (!c) { run.i++; wlRunSave(run); return wlRunPlay(); }
+    /* short crumbs: the subject and the patient number are the kicker and the title right below, and the
+       picker already says a shift does not touch the streak, so repeating all three here only crowded the page */
+    setView('<div class="wrap narrow wl-host"><p class="crumbs"><a href="#/">Home</a> / <a href="#/clinidle">Clinidle</a> / <a href="#/clinidle/run">Long shift</a></p>' +
+      '<div id="wl-box"></div></div>', "Long shift");
+    window.SinaWardle.play(document.getElementById("wl-box"), c, {
+      title: "Patient " + (run.i + 1) + " of " + run.ns.length, kicker: sb ? sb.name : "Long shift",
+      lists: S.wardle.lists, attr: S.wardle.attr, slips: S.wardle.slips,
+      load: function () { var r = wlRunState(); return (r && r.eng) || null; },
+      save: function (e) { var r = wlRunState(); if (!r) return; r.eng = e; wlRunSave(r); },
+      beyond: function (list, name) { var W = S.wardle, y = String(PROG || "").split("-")[0]; return (list === "dx" || list === "gdx") && (W.added || []).indexOf(name) > -1 && !((W.inCourse || {})[y] || {})[name]; },
+      inLecture: function (list, name) { var y = String(PROG || "").split("-")[0], id = ((S.wardle.inCourse || {})[y] || {})[name]; return id && S.lectures[id] ? { title: lectureTitle(id) || S.lectures[id].title, href: "#/lecture/" + id } : null; },
+      done: function (res) {
+        var r = wlRunState(); if (!r) return;
+        r.done.push({ n: n, score: res.score, total: c.stages.length, sq: res.squares, title: c.title || c.dx || ("Patient " + n) });
+        r.i++; r.eng = null; wlRunSave(r);
+      },
+      end: function (x) {
+        if (!x) return;
+        var r = wlRunState(), last = r && r.i >= r.ns.length;
+        x.innerHTML = '<button class="wl-btn" id="wl-next" type="button">' + (last ? "See the handover" : "Next patient") + "</button>";
+        x.querySelector("#wl-next").onclick = function () { if (last) wlRunEnd(wlRunState()); else wlRunPlay(); };
+      },
+    });
+  }
+  function wlRunEnd(run) {
+    var sb = subjectById(run.sub), got = 0, tot = 0, lecs = {};
+    run.done.forEach(function (d) {
+      got += d.score; tot += d.total;
+      var c = wlCase(d.n);
+      (c && c.stages || []).forEach(function (st) { (st.src || []).forEach(function (s2) { if (S.lectures[s2[0]]) lecs[s2[0]] = 1; }); });
+    });
+    var ids = Object.keys(lecs);
+    var h = '<div class="wrap narrow"><p class="crumbs"><a href="#/">Home</a> / <a href="#/clinidle/run">Long shift</a> / Handover</p>' +
+      "<h1>Handover</h1>" +
+      '<p class="wl-tot"><strong>' + fmtPts(got) + " of " + tot + '</strong> across ' + run.done.length + " patient" + (run.done.length === 1 ? "" : "s") + " in " + esc(sb ? sb.name : run.sub) + ".</p>" +
+      '<ul class="wl-run-list">' + run.done.map(function (d, i) {
+        return "<li><span>" + (i + 1) + ". " + esc(d.title) + '</span><span class="wl-sq">' + wlSquares(d) + "</span><span>" + fmtPts(d.score) + " / " + d.total + "</span></li>";
+      }).join("") + "</ul>";
+    if (ids.length) h += '<h2 class="wl-h2">The lectures these patients came from</h2><ul class="lec-list">' + ids.map(function (id) {
+      return '<li><a href="#/lecture/' + id + '"><span>' + esc(lectureTitle(id) || S.lectures[id].title) + "</span></a></li>";
+    }).join("") + "</ul>";
+    h += '<div class="row" style="margin-top:1.4rem"><a class="btn primary" href="#/clinidle/run">Another shift</a><a class="btn" href="#/clinidle">Today\'s patient</a></div></div>';
+    setView(h, "Handover");
+    wlRunClear();
+  }
+
   function wlDay() {   /* today's case number, counted from the track's start date in local time */
     var s = wlTrack().start.split("-"), d = new Date();
     return Math.floor((Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) - Date.UTC(+s[0], s[1] - 1, +s[2])) / 864e5) + 1;
@@ -4188,12 +4906,12 @@
     var n = arg ? parseInt(arg, 10) : today;
     if (!(n >= 1 && n <= today)) { location.replace("#/clinidle"); return; }
     if (!wlCase(n)) {
-      setView('<div class="wrap narrow"><p class="crumbs"><a href="#/">Home</a> / Clinidle</p><h1>Clinidle</h1><p>The next patient is on the way. Meanwhile, replay a past patient.</p><p><a class="btn" href="#/clinidle/archive">Past patients</a></p></div>', "Clinidle");
+      setView('<div class="wrap narrow"><p class="crumbs"><a href="#/">Home</a> / Clinidle</p><h1>Clinidle</h1><p>The next patient is on the way. Meanwhile, take a long shift on one subject, or replay a past patient.</p><p><a class="btn primary" href="#/clinidle/run">Long shift</a></p><p><a class="btn" href="#/clinidle/archive">Past patients</a></p></div>', "Clinidle");
       return;
     }
     var c = wlCase(n), all = wlAll(), st = all[n] || { live: n === today, t0: Date.now() }, streak = wlStreak();
     function save() { var a = wlAll(); a[n] = st; store.set(wlTrack().key, a); }
-    setView('<div class="wrap narrow wl-host"><p class="crumbs"><a href="#/">Home</a> / Clinidle · ' + (n === today ? "today's patient" : "past patient, not counted") + (streak ? " · " + streak + "-day streak" : "") + ' · <a href="#/clinidle/archive">Past patients</a>' + (shiftFor() ? ' · <a href="#/clinidle/shift">On-call shift</a>' : "") + '</p><div id="wl-box"></div>' + shiftCardHTML() + '</div>', "Clinidle");
+    setView('<div class="wrap narrow wl-host"><p class="crumbs"><a href="#/">Home</a> / Clinidle · ' + (n === today ? "today's patient" : "past patient, not counted") + (streak ? " · " + streak + "-day streak" : "") + ' · <a href="#/clinidle/archive">Past patients</a> · <a class="cl-hl" href="#/clinidle/run">Long shift</a>' + (shiftFor() ? ' · <a href="#/clinidle/shift">On-call shift</a>' : "") + '</p><div id="wl-box"></div>' + shiftCardHTML() + '</div>', "Clinidle");
     function post(nick, then) {
       nick = nick.replace(/[^\p{L}\p{N} ._-]/gu, "").trim().slice(0, 20); if (!nick || !S.api) return;
       store.set("sina:nick", nick);
@@ -4568,14 +5286,37 @@
     if (gone >= 1e4) toast("You were away for " + (gone < 6e4 ? Math.round(gone / 1e3) + " seconds" : Math.round(gone / 6e4) + " min") + ". Your focus session is still running.", 5000);
   });
 
+  /* ---------- the January 2027 timetable ----------
+     One paper covers several subjects, so more than one subject can share a date: Chemistry and Biochemistry are
+     examined together on the 12th, Cell Biology and Genetics on the 15th, and so on. Dates from the faculty's
+     own schedule. Month is 0-based, so 0 is January. */
+  var EXAM_DATES = {
+    anat1: [2027, 0, 4], pubhealth1: [2027, 0, 6], physics1: [2027, 0, 8], biophys1: [2027, 0, 8],
+    chem1: [2027, 0, 12], biochem1: [2027, 0, 12], cellbio1: [2027, 0, 15], genetics1: [2027, 0, 15], term1: [2027, 0, 18],
+    anat3: [2027, 0, 4], firstaid: [2027, 0, 6], physio: [2027, 0, 8], semio: [2027, 0, 12],
+    biochem: [2027, 0, 15], history: [2027, 0, 18]
+  };
+  function examDate(sid) { var d = EXAM_DATES[sid]; return d ? new Date(d[0], d[1], d[2]) : null; }
+  /* "until Anatomy 3", or "until 4 January" when two subjects share the paper */
+  function examWhich(when) {
+    var on = examSubjects().filter(function (x) { var d = examDate(x.id); return d && +d === +when; });
+    if (on.length === 1) return on[0].name || on[0].id;
+    return when.getDate() + " " + ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"][when.getMonth()];
+  }
+  /* the next paper this student sits, or the last one once they are all behind them */
+  function nextExam() {
+    var t0 = new Date(); t0.setHours(0, 0, 0, 0);
+    var mine = examSubjects().map(function (x) { return examDate(x.id); }).filter(Boolean).sort(function (a, b) { return a - b; });
+    if (!mine.length) return null;
+    var soon = mine.filter(function (d) { return d >= t0; })[0];
+    return soon || mine[mine.length - 1];
+  }
   function prepView(which) {
     if (prepStop) { prepStop(); prepStop = null; }
-    var EXAMS = new Date(2027, 0, 8), t0 = new Date(); t0.setHours(0, 0, 0, 0);
+    var EXAMS = nextExam() || new Date(2027, 0, 4), t0 = new Date(); t0.setHours(0, 0, 0, 0);
     var dEx = Math.round((EXAMS - t0) / 864e5);
     var tabs = "";
-    var subs = progSubjects().filter(function (x) { return subLectures(x).length; });
-    /* the January exams cover this semester only: S1 for 1st year, S3 for 2nd year */
-    var semSubs = subs.filter(function (x) { return x.semester === "S1" || x.semester === "S3"; }); if (semSubs.length) subs = semSubs;
+    var subs = examSubjects();
     var pick = store.get("sinaui:prepSub", ""), chosen = subs[0] || null;
     subs.forEach(function (x) { if (x.id === pick) chosen = x; });
     var lm = chosen ? { subject: chosen.id, groups: [{ items: subLectures(chosen).map(function (x) { return x.id; }) }] } : null;
@@ -4583,19 +5324,21 @@
       subs.map(function (x) { return '<option value="' + x.id + '"' + (chosen === x ? " selected" : "") + ">" + esc(x.name || x.id) + "</option>"; }).join("") + "</select></label>";
     var rows = lm ? midRows(lm) : [], rev = store.get("sina:revised", {}), ex = store.get("sina:explain", {}), pn = store.get("sina:pomoN", {});
     var head = '<div class="pp-head"><h1>Exam preparation</h1>' +
-      (dEx >= 0 ? '<div class="pp-when"><b>' + (dEx === 0 ? "Today" : dEx === 1 ? "1 day" : dEx + " days") + "</b><span>" + (dEx === 0 ? "exams start" : "until exams start") + "</span></div>" : "") + "</div>";
+      (dEx >= 0 ? '<div class="pp-when"><b>' + (dEx === 0 ? "Today" : dEx === 1 ? "1 day" : dEx + " days") + "</b><span>" + (dEx === 0 ? "next paper" : "until " + examWhich(EXAMS)) + "</span></div>" : "") + "</div>";
     var grp = {}, lastG = null, gset = {};
     if (chosen) subLectures(chosen).forEach(function (x) { grp[x.id] = x.group; gset[x.group] = 1; });
     var nGroups = Object.keys(gset).length;
     var nEx = rows.filter(function (r) { return ex[r.id]; }).length;
     var list = !lm ? '<p class="meta">Choose a subject above to see its lectures.</p>' :
-      '<table class="pp-tbl"><thead><tr><th scope="col">Lecture</th><th scope="col">Revised</th><th scope="col">Questions right</th><th scope="col">Can explain <button type="button" class="pp-q" id="pp-q" aria-label="What Can explain means">?</button></th></tr></thead><tbody>' +
+      '<table class="pp-tbl"><thead><tr><th scope="col">Lecture</th><th scope="col">Revised</th><th scope="col" title="Questions right">Right</th><th scope="col">Explain <button type="button" class="pp-q" id="pp-q" aria-label="What Can explain means">?</button></th></tr></thead><tbody>' +
       rows.map(function (r) {
         var g = grp[r.id], gh = g && g !== lastG && nGroups > 1 ? '<tr class="pp-grp"><th colspan="4" scope="colgroup">' + esc(g) + "</th></tr>" : ""; lastG = g;
         var pct = r.total ? Math.round(r.right / r.total * 100) : 0, sub = (S.lectures[r.id] && S.lectures[r.id].subject) || lm.subject;
         return gh + '<tr><th scope="row"><a href="#/lecture/' + r.id + '">' + esc(r.title) + '</a>' + (pn[r.id] ? '<span class="pp-pn">' + pn[r.id] + " focus session" + (pn[r.id] > 1 ? "s" : "") + "</span>" : "") + '</th>' +
           '<td><button type="button" class="pp-box' + (rev[r.id] ? " on" : "") + '" data-k="revised" data-id="' + r.id + '" role="checkbox" aria-checked="' + !!rev[r.id] + '" aria-label="Revised: ' + esc(r.title) + '"></button></td>' +
-          '<td><a class="pp-bar" href="#/subject/' + sub + "/questions/" + r.id + '" title="' + r.right + " of " + r.total + ' right"><span><i style="width:' + pct + '%"></i></span><em>' + pct + "%</em></a></td>" +
+          '<td>' + (r.right ? '<a class="pp-bar" href="#/subject/' + sub + "/questions/" + r.id + '" title="' + r.right + " of " + r.total + ' right"><span><i style="width:' + pct + '%"></i></span><em>' + pct + '%</em></a>'
+            /* a column of 29 identical "0%" says nothing and takes width from the titles */
+            : '<a class="pp-bar none" href="#/subject/' + sub + "/questions/" + r.id + '" title="No questions right yet in this lecture" aria-label="No questions right yet, practise this lecture">\u2013</a>') + "</td>" +
           '<td><button type="button" class="pp-box' + (ex[r.id] ? " on" : "") + '" data-k="explain" data-id="' + r.id + '" role="checkbox" aria-checked="' + !!ex[r.id] + '" aria-label="Can explain: ' + esc(r.title) + '"></button></td></tr>';
       }).join("") + "</tbody></table>";
     var opts = rows.map(function (r) { return '<option value="' + r.id + '">' + esc(r.title) + "</option>"; }).join("");
@@ -4674,21 +5417,25 @@
       }).join("");
     });
   }
-  /* ---------- a one-time note from Saad, shown on Home after the welcome and the first tour; X closes it for good ---------- */
-  var NOTE_KEY = "sina:note:threads-dec26";
+  /* ---------- a one-time note from Saad, shown on Home after the welcome and the first tour; X closes it for good ----------
+     NOT SHOWN at the moment: nothing calls homeNote. The text below is the last one written, kept as the shape for the next.
+     To bring a note back: rewrite the paragraphs, give NOTE_KEY a new name (or students who closed the last one never see it),
+     and call homeNote from the Home route. */
+  var NOTE_KEY = "sina:note:bigupdate-dec26";
   function homeNote() {
     if (store.get(NOTE_KEY, null) || !store.get("sina:welcomed", null) || !store.get("sina:tourDone", null)) return;
     if (document.getElementById("note-dlg") || document.getElementById("welcome")) return;
-    var y = String(PROG || "").split("-")[0], X = typeof shiftFor === "function" && shiftFor();
     var h = '<div class="rdlg note-dlg" id="note-dlg" role="dialog" aria-modal="true" aria-labelledby="note-h"><div class="rdlg-box note-box">' +
-      '<button type="button" class="note-x" id="note-x" aria-label="Close and don’t show again">×</button>' +
+      '<button type="button" class="note-x" id="note-x" aria-label="Close and don\u2019t show again">\u00d7</button>' +
       '<h2 id="note-h" tabindex="-1">A quick note</h2>' +
-      "<p>Hey everyone, hope you're all doing well.</p>" +
-      "<p><b>Threads</b> are now open to everyone! They were meant to come out last week but I forgot lol. They're a place for older students to pass on what helped them, so the year ahead feels a bit easier. You can also share notes, video links, articles or anything else you think could help others.</p>" +
-      (X ? "<p><b>On-call shift</b> is a new Clinidle mode built on your next midterm. It's there to check your general understanding of the lectures: you work through patients step by step and figure out the causes. Anyone you miss comes back next shift.</p>" : "") +
-      "<p>" + (y === "y2" ? "Good luck with next week's midterm and the exams after it!" : "Good luck with the upcoming exams!") + "</p>" +
+      "<p>Hey everyone, hope revision is going alright.</p>" +
+      "<p>Sina has had its biggest update yet, in time for January. It <b>opens in about two seconds</b> now instead of sixteen, and works with no signal.</p>" +
+      "<p><b>Every option of every question</b> now explains itself, not just the right one, and <b>1,499 more questions show the slide</b> behind the answer, with the important lines highlighted.</p>" +
+      "<p><b>Flashcards</b> have been rebuilt: proper spaced repetition, full screen, a warm-up before a quiz, your own cards, and an Anki download. You can now <b>share a set of your cards in a thread</b> for anyone to add to theirs.</p>" +
+      "<p>There is also a new <b>Long shift</b> in Clinidle, a new <b>Blood supply of the CNS</b> lecture, and Exam prep now counts down to your next paper.</p>" +
+      "<p>Good luck in January.</p>" +
       '<p class="note-sign">- sd</p>' +
-      '<div class="row"><a class="btn primary" href="#/chat/' + y + '/threads" data-go>Open Threads</a>' + (X ? '<a class="btn" href="#/clinidle/shift" data-go>Try On-call shift</a>' : "") + "</div></div></div>";
+      '<div class="row"><a class="btn primary" href="#/updates" data-go>See what changed</a><a class="btn" href="#/prep" data-go>Exam prep</a></div></div></div>';
     document.body.insertAdjacentHTML("beforeend", h);
     var d = document.getElementById("note-dlg"), x = document.getElementById("note-x");
     function close() { store.set(NOTE_KEY, 1); d.remove(); document.removeEventListener("keydown", esc2); }
@@ -4904,10 +5651,11 @@
     if (!isOpen() && !svOpen && !document.querySelector(".rdlg") && !document.querySelector("#welcome:not([hidden]):not(.leaving)")) document.body.classList.remove("noscroll");
     setTimeout(function () { rememberPlace(); updateNewsDot(); }, 0);
     var parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
+    document.body.setAttribute("data-route", parts[0] || "home");   /* lets CSS tell Home from the rest */
     if (parts[0] !== "year") setTimeout(trackView, 0);
     if (isOpen()) closeDrawer();
     closePhoneSearch();
-    if (!parts.length) { homeView(); setTimeout(homeNote, 600); return; }
+    if (!parts.length) { homeView(); return; }   /* no note this release: to show one again, write it in homeNote, give it a fresh NOTE_KEY and call it here */
     if (parts[0] === "updates") return updatesView();
     if (parts[0] === "apps") return appsView();
     if (parts[0] === "usmle") return usmleView();
@@ -4924,8 +5672,10 @@
     if (parts[0] === "weak") return weakView(parts[1]);
     if (parts[0] === "review") return reviewView();
     if (parts[0] === "reminders") return remindersView();
+    if (parts[0] === "ignored") return ignoredView();
     if (parts[0] === "leaderboard") return leaderboardView(parts[1]);
     if (parts[0] === "clinidle" && parts[1] === "shift") return shiftView(parts[2]);
+    if (parts[0] === "clinidle" && parts[1] === "run") return parts[2] === "go" ? wlRunPlay() : wlRunPick();
     if (parts[0] === "clinidle" || parts[0] === "curdle" || parts[0] === "cura" || parts[0] === "wardle" || parts[0] === "rounds") return wardleView(parts[1]);
     if (parts[0] === "resume") return resumeView();
     if (parts[0] === "install") return installView();

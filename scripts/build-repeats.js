@@ -63,7 +63,7 @@ const shortName = p => {
   return t;
 };
 
-/* same key as the app (src/app/10-pictures-maps-plates.js) */
+/* same key as the app (js/app.js) */
 function qKey(q) { let t = (q.q || "") + "|" + (q.options || []).join("|"), h = 5381; for (let i = 0; i < t.length; i++) h = ((h * 33) ^ t.charCodeAt(i)) >>> 0; const k = h.toString(36); return (S.qAlias && S.qAlias[k]) || k; }
 const FILL = new Set("a an the of in on to and or is are be by with for as at from that this which what who indicate correct proposition propositions regarding about following statement statements true false choose select can could may patient patients found sign signs clinical there their it its all".split(" "));
 const toks = t => String(t).toLowerCase().replace(/oe/g, "e").replace(/ae/g, "e").replace(/[^a-z0-9]+/g, " ").trim().split(" ").filter(w => w && !FILL.has(w)).map(w => w.replace(/s$/, ""));

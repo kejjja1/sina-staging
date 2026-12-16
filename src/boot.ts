@@ -133,6 +133,19 @@ function loadYear(): Promise<void> {
   return yearP;
 }
 S.whenYear = loadYear;
+/* Any set of subject packs, fetched on request. The flashcard browser lists every year, so a student looking
+   at the year they are not in needs that year's packs before their card counts mean anything. */
+S.loadSubjects = function (ids: string[]): Promise<void> {
+  const M = S.manifest as Manifest | undefined;
+  if (!M) return Promise.resolve();
+  const miss = ids.filter((s) => M.packs[s] && !S.loadedSubjects[s]);
+  if (!miss.length) return Promise.resolve();
+  return Promise.all(miss.map((s) => getJSON<Record<string, unknown>>(M.packs[s].f).then((d) => [s, d] as const))).then((all) => {
+    all.forEach(([s, d]) => { S.loadedSubjects[s] = 1; merge(d); });
+    try { if (window.SinaBeta && window.SinaBeta.reindex) window.SinaBeta.reindex(); } catch (e) { /* the app may not be up yet */ }
+    document.dispatchEvent(new CustomEvent("sina:data"));
+  });
+};
 
 /* every lecture exists in the index, so titles, links and counts of lectures stay right for subjects not loaded */
 function stubs(M: Manifest): void {

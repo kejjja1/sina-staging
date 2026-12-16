@@ -87,6 +87,7 @@ export interface SinaData {
   loadedSubjects: Record<string, 1>;
   yearReady?: boolean;
   whenYear?: () => Promise<void>;
+  loadSubjects?: (ids: string[]) => Promise<void>;
   _reasonReset?: () => void;
   [k: string]: unknown;
 }

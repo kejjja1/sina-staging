@@ -560,3 +560,4 @@ body[data-route="home"] header .wordmark { visibility: hidden; pointer-events: n
 .fcc-q { flex: 1 1 auto; min-width: 0; }
 .fcb-sw, .fcc-sw { flex: 0 0 auto; }
 .fcb-sep { width: 1px; align-self: stretch; margin: .25rem .15rem; background: var(--line); }
+.fcb-dl { align-items: center; gap: .6rem; margin: 0 0 1rem; flex-wrap: wrap; }

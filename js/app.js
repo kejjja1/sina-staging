@@ -3636,7 +3636,7 @@
     var sems = []; mine.forEach(function (x) { if (sems.indexOf(x.semester) < 0) sems.push(x.semester); }); sems.sort();
     if (FCB.sem && sems.indexOf(FCB.sem) < 0) FCB.sem = "";
     var q = FCB.q.trim().toLowerCase();
-    var secs = "", nLec = 0, nCard = 0;
+    var secs = "", nLec = 0, nCard = 0, nSend = 0, shown = [];
     mine.forEach(function (sub) {
       if (FCB.sem && sub.semester !== FCB.sem) return;
       var subHit = sub.name && sub.name.toLowerCase().indexOf(q) > -1;
@@ -3649,6 +3649,11 @@
           var n = fcCardsOf(it.id).length; if (!n) return;
           var off = fcOffCount(it.id), allOff = off >= n;
           nLec++; nCard += n - off;
+          var m0 = fcOffMap(), send = fcCardsOf(it.id).filter(function (c) {
+            /* picture cards are drawn by the site itself, so they cannot travel inside an .apkg */
+            return !m0[it.id + "|" + c.id] && (c.type === "text" || c.type === "cloze");
+          });
+          if (send.length) { shown.push({ name: lectureTitle(it.id) || L.title || it.id, key: it.id, cards: send }); nSend += send.length; }
           rows += '<li class="fcb-row' + (allOff ? " off" : "") + '"><a href="#/cards/' + it.id + '"><span class="fcb-t">' + esc(title) + '</span>' +
             '<span class="fcb-n">' + (off ? (n - off) + " of " + n : n) + " card" + (n === 1 ? "" : "s") + "</span></a>" +
             '<button type="button" class="pp-tg fcb-sw' + (allOff ? "" : " on") + '" role="switch" aria-checked="' + (!allOff) + '" data-lec="' + it.id + '" aria-label="Use these cards"></button></li>';
@@ -3668,6 +3673,7 @@
       chips("prog", FCB.prog, progs.map(function (p2) { return [p2, progName(p2)]; })) +
       (sems.length > 1 ? '<span class="fcb-sep" aria-hidden="true"></span>' + chips("sem", FCB.sem, [["", "All"]].concat(sems.map(function (x) { return [x, x]; }))) : "") + "</div>" +
       '<p class="meta fcb-count">' + (nLec ? nLec + " lecture" + (nLec === 1 ? "" : "s") + " · " + nCard + " card" + (nCard === 1 ? "" : "s") + " in use" : "") + "</p>" +
+      (nSend ? '<div class="row fcb-dl"><button type="button" class="btn" id="fcb-anki">Download ' + nSend + " card" + (nSend === 1 ? "" : "s") + ' for Anki</button><span class="meta" id="fcb-st" aria-live="polite"></span></div>' : "") +
       (secs || '<p class="empty-note">' + (loading ? "Loading this year's cards\u2026" : "No lecture matches that.") + "</p>") + "</div>";
     setView(html, "Flashcards");
     var qi = document.getElementById("fcb-q");
@@ -3680,6 +3686,18 @@
     v.querySelectorAll(".fcb-sw").forEach(function (sw) {
       sw.onclick = function () { var id = sw.getAttribute("data-lec"); fcSetLecture(id, !fcLecOff(id)); cardsView(); };
     });
+    var dl = document.getElementById("fcb-anki"), st = document.getElementById("fcb-st");
+    if (dl) dl.onclick = function () {
+      dl.disabled = true; st.textContent = "Preparing the deck\u2026";
+      loadApkg().then(function () {
+        return window.SinaApkg.build("Sina::Flashcards", shown, function (t) { st.textContent = t; });
+      }).then(function (blob) {
+        var a = document.createElement("a"), url = URL.createObjectURL(blob);
+        a.href = url; a.download = "Sina - Flashcards.apkg"; document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(function () { URL.revokeObjectURL(url); }, 60000);
+        st.textContent = "Done. Open the file with Anki to import it."; dl.disabled = false; ev("anki-download", "browse");
+      }).catch(function () { st.textContent = "That did not work. Try a smaller set \u2014 one subject or one semester."; dl.disabled = false; });
+    };
   }
   /* one lecture's cards, listed, each with its own switch */
   function cardsLectureView(lid) {

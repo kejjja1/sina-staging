@@ -484,7 +484,14 @@ SINA.lectures["physio1-cardiovascular"] = {
     "Left heart"
    ],
    "answer": 2,
-   "why": "The arrow points to: Flow, pressure, resistance. Flow equals driving pressure over resistance; by Poiseuille, resistance rises with viscosity and length and falls with the fourth power of radius."
+   "why": "The arrow points to: Flow, pressure, resistance. Flow equals driving pressure over resistance; by Poiseuille, resistance rises with viscosity and length and falls with the fourth power of radius.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-cardiovascular/16.jpg",
+     "lec": "The cardiovascular system",
+     "n": 16
+    }
+   ]
   }
  ],
  "cards": [
@@ -2395,7 +2402,14 @@ SINA.lectures["physio1-ecg"] = {
     "QT interval"
    ],
    "answer": 2,
-   "why": "The arrow points to: PR interval. Atrioventricular conduction time from the start of P to the start of QRS, 0.12-0.20 s; longer suggests first-degree AV block."
+   "why": "The arrow points to: PR interval. Atrioventricular conduction time from the start of P to the start of QRS, 0.12-0.20 s; longer suggests first-degree AV block.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-ecg/43.jpg",
+     "lec": "Electrocardiography (ECG)",
+     "n": 43
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2407,7 +2421,14 @@ SINA.lectures["physio1-ecg"] = {
     "P wave"
    ],
    "answer": 2,
-   "why": "The arrow points to: QRS complex. Ventricular depolarisation starting in the left side of the septum; Q is the first negative, R the first positive and S the next negative deflection."
+   "why": "The arrow points to: QRS complex. Ventricular depolarisation starting in the left side of the septum; Q is the first negative, R the first positive and S the next negative deflection.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-ecg/43.jpg",
+     "lec": "Electrocardiography (ECG)",
+     "n": 43
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2419,7 +2440,14 @@ SINA.lectures["physio1-ecg"] = {
     "PR interval"
    ],
    "answer": 2,
-   "why": "The arrow points to: ST segment. Isoelectric while the ventricles are fully depolarised; elevation can signal myocardial ischaemia or injury."
+   "why": "The arrow points to: ST segment. Isoelectric while the ventricles are fully depolarised; elevation can signal myocardial ischaemia or injury.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-ecg/31.jpg",
+     "lec": "Electrocardiography (ECG)",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2431,7 +2459,14 @@ SINA.lectures["physio1-ecg"] = {
     "P wave"
    ],
    "answer": 0,
-   "why": "The arrow points to: T wave. Ventricular repolarisation; normally positive except in aVR, V1, V2 and sometimes DIII."
+   "why": "The arrow points to: T wave. Ventricular repolarisation; normally positive except in aVR, V1, V2 and sometimes DIII.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-ecg/47.jpg",
+     "lec": "Electrocardiography (ECG)",
+     "n": 47
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -3839,7 +3874,14 @@ SINA.lectures["physio1-lung-volumes"] = {
     "Functional residual capacity"
    ],
    "answer": 3,
-   "why": "The arrow points to: Functional residual capacity. The gas left after a normal expiration: ERV + RV; increased by air trapping in obstructive disease."
+   "why": "The arrow points to: Functional residual capacity. The gas left after a normal expiration: ERV + RV; increased by air trapping in obstructive disease.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-lung-volumes/40.jpg",
+     "lec": "Lung volumes and capacities",
+     "n": 40
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -8379,7 +8421,14 @@ SINA.lectures["physio1-small-intestine-motility"] = {
     "Segmentation"
    ],
    "answer": 1,
-   "why": "The arrow points to: Fasting state. Between meals the small intestine is not at rest: it runs the migrating motor complex."
+   "why": "The arrow points to: Fasting state. Between meals the small intestine is not at rest: it runs the migrating motor complex.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-small-intestine-motility/06.jpg",
+     "lec": "Small intestine motility",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -8391,7 +8440,14 @@ SINA.lectures["physio1-small-intestine-motility"] = {
     "Migrating motor complex"
    ],
    "answer": 3,
-   "why": "The arrow points to: Migrating motor complex. A cycle every 90-120 minutes in three phases, started by motilin and suppressed by eating."
+   "why": "The arrow points to: Migrating motor complex. A cycle every 90-120 minutes in three phases, started by motilin and suppressed by eating.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-small-intestine-motility/06.jpg",
+     "lec": "Small intestine motility",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -8403,7 +8459,14 @@ SINA.lectures["physio1-small-intestine-motility"] = {
     "Fasting state"
    ],
    "answer": 1,
-   "why": "The arrow points to: Phase III. Intense rhythmic contractions that clear undigested residue and bacteria: the housekeeper."
+   "why": "The arrow points to: Phase III. Intense rhythmic contractions that clear undigested residue and bacteria: the housekeeper.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-small-intestine-motility/06.jpg",
+     "lec": "Small intestine motility",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -8415,7 +8478,14 @@ SINA.lectures["physio1-small-intestine-motility"] = {
     "Fed state"
    ],
    "answer": 3,
-   "why": "The arrow points to: Fed state. After a meal the MMC stops and the gut switches to mixing and slow propulsion."
+   "why": "The arrow points to: Fed state. After a meal the MMC stops and the gut switches to mixing and slow propulsion.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-small-intestine-motility/06.jpg",
+     "lec": "Small intestine motility",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -8427,7 +8497,14 @@ SINA.lectures["physio1-small-intestine-motility"] = {
     "Segmentation"
    ],
    "answer": 3,
-   "why": "The arrow points to: Segmentation. Rhythmic, local ring contractions that mix chyme and increase contact with the mucosa."
+   "why": "The arrow points to: Segmentation. Rhythmic, local ring contractions that mix chyme and increase contact with the mucosa.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-small-intestine-motility/07.jpg",
+     "lec": "Small intestine motility",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -8439,7 +8516,14 @@ SINA.lectures["physio1-small-intestine-motility"] = {
     "Phase III"
    ],
    "answer": 0,
-   "why": "The arrow points to: Peristalsis. Contraction behind the bolus and relaxation ahead of it, moving chyme aborally."
+   "why": "The arrow points to: Peristalsis. Contraction behind the bolus and relaxation ahead of it, moving chyme aborally.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-small-intestine-motility/08.jpg",
+     "lec": "Small intestine motility",
+     "n": 8
+    }
+   ]
   }
  ],
  "cards": [
@@ -9153,7 +9237,14 @@ SINA.lectures["physio1-absorption"] = {
     "GLUT2"
    ],
    "answer": 2,
-   "why": "The arrow points to: Micelles. Bile salts carry lipolysis products to the brush border, where they diffuse into the cell."
+   "why": "The arrow points to: Micelles. Bile salts carry lipolysis products to the brush border, where they diffuse into the cell.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-absorption/22.jpg",
+     "lec": "Intestinal absorption",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -9177,7 +9268,14 @@ SINA.lectures["physio1-absorption"] = {
     "GLUT2"
    ],
    "answer": 2,
-   "why": "The arrow points to: Lymphatic route. Chylomicrons are too large for capillaries: they enter lacteals and reach blood through the thoracic duct."
+   "why": "The arrow points to: Lymphatic route. Chylomicrons are too large for capillaries: they enter lacteals and reach blood through the thoracic duct.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-absorption/24.jpg",
+     "lec": "Intestinal absorption",
+     "n": 24
+    }
+   ]
   }
  ],
  "cards": [
@@ -9792,7 +9890,14 @@ SINA.lectures["physio1-colon-motility"] = {
     "Urge"
    ],
    "answer": 1,
-   "why": "The arrow points to: Haustral contractions. Non-propulsive ring contractions of the proximal colon that mix contents, maximise water absorption and keep contact with the microbiota."
+   "why": "The arrow points to: Haustral contractions. Non-propulsive ring contractions of the proximal colon that mix contents, maximise water absorption and keep contact with the microbiota.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-colon-motility/12.jpg",
+     "lec": "Colon motility",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -9804,7 +9909,14 @@ SINA.lectures["physio1-colon-motility"] = {
     "Retrograde contractions"
    ],
    "answer": 3,
-   "why": "The arrow points to: Retrograde contractions. Start at the ascending-transverse junction and run back towards the caecum, slowing transit and preventing premature rectal filling."
+   "why": "The arrow points to: Retrograde contractions. Start at the ascending-transverse junction and run back towards the caecum, slowing transit and preventing premature rectal filling.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-colon-motility/15.jpg",
+     "lec": "Colon motility",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -9828,7 +9940,14 @@ SINA.lectures["physio1-colon-motility"] = {
     "Mass movements"
    ],
    "answer": 3,
-   "why": "The arrow points to: Mass movements (HAPCs). Mass movements, a few times a day, pushing stool from the ascending colon to the rectosigmoid."
+   "why": "The arrow points to: Mass movements (HAPCs). Mass movements, a few times a day, pushing stool from the ascending colon to the rectosigmoid.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-colon-motility/16.jpg",
+     "lec": "Colon motility",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -9840,7 +9959,14 @@ SINA.lectures["physio1-colon-motility"] = {
     "Propulsive contractions"
    ],
    "answer": 0,
-   "why": "The arrow points to: Gastrocolic reflex. Gastric distension after a meal increases colonic motor activity via vagal and spinal afferents, modulated by gastrin."
+   "why": "The arrow points to: Gastrocolic reflex. Gastric distension after a meal increases colonic motor activity via vagal and spinal afferents, modulated by gastrin.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-colon-motility/22.jpg",
+     "lec": "Colon motility",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -9852,7 +9978,14 @@ SINA.lectures["physio1-colon-motility"] = {
     "Mass movements"
    ],
    "answer": 1,
-   "why": "The arrow points to: Urge. Mass movements filling the rectum precede the sensation of urgency and defecation."
+   "why": "The arrow points to: Urge. Mass movements filling the rectum precede the sensation of urgency and defecation.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-colon-motility/16.jpg",
+     "lec": "Colon motility",
+     "n": 16
+    }
+   ]
   }
  ],
  "cards": [
@@ -10456,7 +10589,14 @@ SINA.lectures["physio1-anorectal"] = {
     "Recto-anal inhibitory reflex"
    ],
    "answer": 0,
-   "why": "The arrow points to: Rectal distension. Stool entering the rectum stretches its wall; signals go through the pelvic nerves to the brain."
+   "why": "The arrow points to: Rectal distension. Stool entering the rectum stretches its wall; signals go through the pelvic nerves to the brain.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-anorectal/18.jpg",
+     "lec": "Anorectal motility",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -10480,7 +10620,14 @@ SINA.lectures["physio1-anorectal"] = {
     "Recto-anal excitatory reflex"
    ],
    "answer": 3,
-   "why": "The arrow points to: Recto-anal excitatory reflex. Reflex contraction of the external sphincter guards continence while the internal sphincter is relaxed."
+   "why": "The arrow points to: Recto-anal excitatory reflex. Reflex contraction of the external sphincter guards continence while the internal sphincter is relaxed.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-anorectal/20.jpg",
+     "lec": "Anorectal motility",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -10516,7 +10663,14 @@ SINA.lectures["physio1-anorectal"] = {
     "Rectal distension"
    ],
    "answer": 2,
-   "why": "The arrow points to: Sphincter and puborectalis relaxation. Voluntary relaxation via the pudendal nerve (S2-S4); the puborectalis relaxes and the anorectal angle straightens."
+   "why": "The arrow points to: Sphincter and puborectalis relaxation. Voluntary relaxation via the pudendal nerve (S2-S4); the puborectalis relaxes and the anorectal angle straightens.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-anorectal/23.jpg",
+     "lec": "Anorectal motility",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -11133,7 +11287,14 @@ SINA.lectures["physio1-microbiota"] = {
     "Microbiota"
    ],
    "answer": 2,
-   "why": "The arrow points to: Colonisation resistance. Competition for nutrients and sites, bacteriocins and organic acids, and mucus support keep pathogens out."
+   "why": "The arrow points to: Colonisation resistance. Competition for nutrients and sites, bacteriocins and organic acids, and mucus support keep pathogens out.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-microbiota/12.jpg",
+     "lec": "Intestinal microbiota",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -12642,7 +12803,14 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
     "Direct release"
    ],
    "answer": 0,
-   "why": "The arrow points to: Magnocellular neurons. Cell bodies in the supraoptic and paraventricular nuclei make ADH and oxytocin with their neurophysins."
+   "why": "The arrow points to: Magnocellular neurons. Cell bodies in the supraoptic and paraventricular nuclei make ADH and oxytocin with their neurophysins.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-hypothalamus-pituitary/03.jpg",
+     "lec": "Hypothalamus and pituitary",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -12654,7 +12822,14 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
     "Hypophysiotropic neurons"
    ],
    "answer": 0,
-   "why": "The arrow points to: Posterior pituitary. Neural lobe: axon terminals store and release ADH and oxytocin."
+   "why": "The arrow points to: Posterior pituitary. Neural lobe: axon terminals store and release ADH and oxytocin.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-hypothalamus-pituitary/03.jpg",
+     "lec": "Hypothalamus and pituitary",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -12666,7 +12841,14 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
     "Hypophyseal portal system"
    ],
    "answer": 2,
-   "why": "The arrow points to: Direct release. The posterior lobe hormones enter systemic blood by exocytosis from nerve endings."
+   "why": "The arrow points to: Direct release. The posterior lobe hormones enter systemic blood by exocytosis from nerve endings.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-hypothalamus-pituitary/03.jpg",
+     "lec": "Hypothalamus and pituitary",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -13119,7 +13301,14 @@ SINA.lectures["physio1-thyroid"] = {
     "Wrong: rT3 is made by deiodinating T4, not by coupling.",
     "Wrong: MIT is a single iodinated tyrosine, not a coupling product."
    ],
-   "why": "Coupling on thyroglobulin: DIT + DIT gives T4; MIT + DIT gives T3."
+   "why": "Coupling on thyroglobulin: DIT + DIT gives T4; MIT + DIT gives T3.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-thyroid/02.jpg",
+     "lec": "Thyroid physiology",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "The most potent thyroid hormone at the receptor is:",
@@ -13494,7 +13683,14 @@ SINA.lectures["physio1-thyroid"] = {
     "Coupling"
    ],
    "answer": 2,
-   "why": "The arrow points to: Colloid storage. Hormone stays attached to thyroglobulin in the colloid, a 2-3 month supply."
+   "why": "The arrow points to: Colloid storage. Hormone stays attached to thyroglobulin in the colloid, a 2-3 month supply.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-thyroid/02.jpg",
+     "lec": "Thyroid physiology",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -13506,7 +13702,14 @@ SINA.lectures["physio1-thyroid"] = {
     "Peripheral activation"
    ],
    "answer": 2,
-   "why": "The arrow points to: Secretion. TSH triggers endocytosis of thyroglobulin; lysosomes free T4 (mostly) and T3; MIT and DIT are deiodinated and recycled."
+   "why": "The arrow points to: Secretion. TSH triggers endocytosis of thyroglobulin; lysosomes free T4 (mostly) and T3; MIT and DIT are deiodinated and recycled.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-thyroid/02.jpg",
+     "lec": "Thyroid physiology",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",

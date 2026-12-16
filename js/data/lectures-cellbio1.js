@@ -1751,7 +1751,14 @@ SINA.lectures["cellbio1-methods"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-methods/07.jpg",
+     "lec": "Cell study methods: microscopy, histology and cell culture",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Name the instrument the arrow points to.",
@@ -1901,7 +1908,44 @@ SINA.lectures["cellbio1-methods"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-methods/28.jpg",
+     "lec": "Cell study methods: microscopy, histology and cell culture",
+     "n": 28
+    }
+   ]
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Resolution decides the word</strong>: light and special microscopes reach about <strong>1,000×</strong> and show <strong>structure</strong>; the <strong>electron</strong> microscope reaches about <strong>100,000×</strong> and shows <strong>ultrastructure</strong> — the organelles. <strong>No light microscope shows organelles</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Which microscope for which question</strong>: <strong>LM</strong> — structure · <strong>fluorescent</strong> — labelled cells (UV lamp replaces the light lamp) · <strong>confocal</strong> — the same, more precisely · <strong>inverted (reverse)</strong> — <strong>living, unstained cultured cells</strong>, with a <strong>phase-contrast</strong> objective · <strong>TEM</strong> — ultrastructure · <strong>SEM</strong> — <strong>3D surface</strong> and topography."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why the TEM needs a vacuum</strong>: to stop the electron beam <strong>colliding with air molecules</strong>. Its three lenses — condenser, objective, ocular — are <strong>magnetic</strong>, and they bend the beam on purpose."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Cytology against histology</strong>: <strong>cytology (smears)</strong> is for <strong>free cells</strong> — blood, marrow, CSF, ascitic fluid — stained with <strong>MGG</strong>; <strong>histology</strong> is for <strong>consistent tissues</strong>, in the order <strong>sampling, fixation, inclusion, sectioning, staining</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>What each step of histology is for</strong>: <strong>fixation</strong> keeps the tissue life-like (Bouin) · <strong>inclusion</strong> replaces intracellular water with <strong>paraffin</strong> so it can be cut · <strong>sectioning</strong> at <strong>3 to 4 µm</strong>, thin enough for photons to cross · <strong>staining</strong> gives contrast, because the refractive indices are too close."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Basic against acidic stains</strong>: <strong>basic (haematoxylin)</strong> colours the <strong>nucleus blue</strong>; <strong>acidic (eosin)</strong> colours the <strong>cytoplasm pink</strong>. <strong>HES</strong> adds saffron, which stains <strong>fibres yellow</strong> — used for fibrosis."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Culture conditions</strong>: <strong>37 °C</strong>, <strong>pH 7 to 7.4 held by a 5% CO₂ atmosphere</strong>, sterility under a laminar flow hood, and a medium (MEM, RPMI 1640) with <strong>fetal calf serum</strong> and growth factors. Cells are transplanted when they pass <strong>10⁶ per 10 mL</strong>."
   }
  ],
  "cards": [
@@ -3359,7 +3403,14 @@ SINA.lectures["cellbio1-membrane"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-membrane/04.jpg",
+     "lec": "The plasma membrane: structure, exchanges and signalling",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Cholesterol in the plasma membrane:",
@@ -3928,7 +3979,14 @@ SINA.lectures["cellbio1-membrane"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-membrane/24.jpg",
+     "lec": "The plasma membrane: structure, exchanges and signalling",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "Which label belongs at the arrow?",
@@ -3958,7 +4016,14 @@ SINA.lectures["cellbio1-membrane"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-membrane/25.jpg",
+     "lec": "The plasma membrane: structure, exchanges and signalling",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "During a heart attack, cells cut off from blood quickly run out of ATP. Which exchanges are directly stopped by the lack of ATP?",
@@ -4129,6 +4194,40 @@ SINA.lectures["cellbio1-membrane"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Fluid mosaic, and why it is not symmetric</strong>: <strong>fluid</strong> because every molecule moves in every direction, <strong>mosaic</strong> because the lipids, proteins and carbohydrates are diverse — and <strong>non-symmetric because the carbohydrates sit only on the extracellular face</strong>. Red cell membrane: <strong>40% lipids, 50% proteins, 10% carbohydrates</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Cholesterol is 25% of the lipids</strong> and, inserted between the phospholipids, it <strong>limits permeability</strong>. <strong>Peripheral</strong> proteins are hydrophilic and sit on one face (clathrin, G proteins, <strong>spectrin</strong>); <strong>integral</strong> ones are amphipathic and buried — pumps, permeases, ion channels."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Three routes, by ATP and gradient</strong>: <strong>simple diffusion</strong> — no ATP, down the gradient, <strong>no transporter</strong> (gases, water, urea, glycerol) · <strong>facilitated diffusion</strong> — no ATP, down the gradient, <strong>with a transporter</strong> (aquaporins, channels, glucose permease) · <strong>active transport</strong> — <strong>ATP, against the gradient</strong> (the ion ATPases)."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The Na⁺/K⁺ ATPase cycle</strong>: intracellular Na⁺ binds → <strong>ATP is hydrolysed and the pump phosphorylated</strong>, changing shape → Na⁺ released outside → extracellular K⁺ binds → <strong>dephosphorylation</strong> → K⁺ released inside. <strong>One ATP per cycle</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>MDR (ABC) pumps explain two resistances</strong>: they are <strong>not specific</strong> and <strong>ATP-dependent</strong>, expelling xenobiotics from normal and cancer cells — which is why <strong>tumours resist chemotherapy</strong> and <strong>Plasmodium-infected cells resist antimalarials</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Endocytosis in four steps</strong>: adsorption on the <strong>clathrins</strong> → invagination → vesicle formation and detachment → fusion with a <strong>lysosome</strong> into a digestive vacuole. <strong>Phagocytosis</strong> takes solids and is <strong>actin-driven, not clathrin-dependent</strong>; <strong>pinocytosis</strong> takes liquids. <strong>Exocytosis</strong> is the reverse, through <strong>SNARE</strong> proteins."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The signalling pathways to know</strong>: <strong>PKA</strong> — GPCR → G protein → adenylyl cyclase → <strong>cAMP</strong> → PKA · <strong>PKC</strong> — GPCR → phospholipase C → <strong>DAG and IP3</strong>, IP3 opening the ER <strong>Ca²⁺</strong> channel · <strong>MAP kinase</strong> — <strong>RTK</strong> (growth factor) → dimerisation and autophosphorylation → <strong>Ras</strong> → cascade → proliferation. <strong>A G protein is switched on when GTP replaces GDP</strong>, and off by hydrolysis."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Adhesion molecules in disease</strong>: <strong>cadherins, then integrins, are cut off during metastasis</strong>; a <strong>platelet integrin deficit</strong> causes continuous bleeding; in <strong>pemphigus</strong> a CAM is mutated. The families: <strong>selectins</strong> (L, P, E), <strong>ICAM/VCAM/NCAM</strong>, <strong>cadherins</strong> (calcium-dependent), <strong>integrins</strong> (αβ heterodimers binding fibronectin, laminin, collagen)."
   }
  ],
  "cards": [
@@ -5736,7 +5835,14 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
     null,
     "diagram-filament-mixup"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-cytoskeleton/08.jpg",
+     "lec": "The cytosol and the cytoskeleton",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Name the filament shown in the box the arrow points to.",
@@ -6056,6 +6162,32 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Three filaments, three diameters</strong>: <strong>actin microfilaments 5–8 nm</strong>, <strong>intermediate filaments 8–10 nm</strong>, <strong>microtubules 20–30 nm</strong>. Together they give shape and drive <strong>motility, chromosome movement and organelle transport</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Actin</strong>: <strong>G-actin</strong> monomers with an ATP groove assemble into <strong>F-actin</strong>, two twisted chains, nucleated by <strong>ARP2/3</strong>. Its jobs: the <strong>cell cortex</strong>, microvilli, vesicle traffic, the <strong>contractile ring of cytokinesis</strong>, <strong>diapedesis</strong> and migration."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Microtubules</strong>: <strong>α- and β-tubulin dimers</strong> with GTP form protofilaments, and <strong>13 protofilaments</strong> assemble on the <strong>γ-TuRC</strong> into a tube, stabilised by <strong>MAP2</strong>. Losing GTP-tubulin or MAP2 causes a “<strong>catastrophe</strong>” — sudden collapse."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The antimitotic drugs split into two kinds</strong>: <strong>colchicine</strong> and the <strong>vinca alkaloids (vinblastine, vincristine)</strong> <strong>block polymerisation</strong>; <strong>taxol (paclitaxel)</strong> does the opposite — it <strong>prevents depolymerisation</strong> of the spindle. Either way the division is blocked."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Defective ciliary or flagellar microtubules</strong> give <strong>impaired airway clearance and male infertility</strong> — the same machinery in two places."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Intermediate filaments identify a tumour's origin</strong> in immunohistochemistry: <strong>cytokeratins</strong> → epithelia → <strong>carcinomas</strong> · <strong>vimentin</strong> → connective tissue → <strong>sarcomas</strong> · <strong>desmin</strong> → muscle · <strong>neurofilaments</strong> → neuroblastoma · <strong>GFAP</strong> → <strong>gliomas</strong>. The <strong>lamins A, B, C</strong> form the nuclear lamina."
   }
  ],
  "cards": [
@@ -7803,7 +7935,14 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
     "cycle-diagram-phase-vs-checkpoint",
     "cycle-diagram-phase-vs-checkpoint"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-cycle-nucleus/05.jpg",
+     "lec": "The cell cycle and the nucleus",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Name the checkpoint the arrow points to.",
@@ -7833,7 +7972,14 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
     null,
     "cycle-diagram-phase-vs-checkpoint"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-cycle-nucleus/05.jpg",
+     "lec": "The cell cycle and the nucleus",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "The box at the arrow shows which checkpoint?",
@@ -7980,6 +8126,32 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Three checkpoints, three questions</strong>: <strong>G1/S</strong> — the <strong>restriction point</strong>: is the environment favourable and the cell large enough? · <strong>G2/M</strong> — <strong>is all the DNA replicated</strong>, in the right quantity and quality? · <strong>metaphase</strong> — are all the chromosomes <strong>aligned and attached to the spindle</strong>? If something is wrong the cycle stops and apoptosis begins; <strong>if it cannot stop, cancer may follow</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The regulators</strong>: <strong>p53 and pRb</strong> guard the first two checkpoints and are <strong>tumour suppressors</strong>. The engine is the <strong>cyclin/CDK</strong> pairs, whose levels oscillate; activators <strong>CDC25</strong>, Polo kinase, CAK; inhibitors <strong>p16, p21, p27, Wee1</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The nuclear envelope</strong>: two membranes with a <strong>30 nm perinuclear space</strong>; the <strong>outer</strong> one bears ribosomes and is <strong>continuous with the rough ER</strong>; the <strong>inner</strong> one is lined by the <strong>nuclear lamina</strong>. <strong>Progeria</strong> is a <strong>lamin A mutation</strong>: chromosomes attach poorly and the nucleus deforms."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Chromatin</strong>: DNA wrapped on <strong>nucleosomes</strong> — a histone octamer of <strong>2 each of H2A, H2B, H3 and H4</strong>. <strong>Euchromatin</strong> is decondensed and transcribed; <strong>heterochromatin</strong> is condensed and silent."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The nucleolus is the ribosome factory</strong>, built on about <strong>10 rDNA loops from chromosomes 13, 14, 15, 21 and 22</strong>. Beside it: Cajal bodies, where <strong>telomerase repairs the TTAGGG telomeres</strong>, and the <strong>Barr body</strong> — the condensed inactive X (<strong>XX gives one, XXX gives two</strong>)."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Nuclear transport</strong>: <strong>2,000 to 4,000 pores</strong> per nucleus, passing molecules up to about <strong>40 nm</strong>. Import needs an <strong>NLS</strong> and <strong>importins α and β</strong>, with <strong>RanGTP</strong> dissociating the complex inside; export needs an <strong>NES</strong> and <strong>exportin-1 (CRM1)</strong> with RanGTP, released when <strong>RanGAP</strong> hydrolyses the GTP in the cytoplasm."
   }
  ],
  "cards": [

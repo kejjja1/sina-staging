@@ -1567,6 +1567,28 @@ SINA.lectures["chem1-matter"] = {
    "followUps": {}
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Z and A, and what each decides</strong>: <strong>Z</strong> counts the protons (and the electrons in a neutral atom) and <strong>identifies the element</strong>; <strong>A</strong> counts the nucleons, so <strong>N = A − Z</strong>. <strong>Isotopes share Z, differ in A, and have the same chemistry</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The nucleus holds almost all the mass</strong>, while <strong>the electron distribution sets the atom's size</strong>. A proton is <strong>1836</strong> electron masses, a neutron <strong>1839</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>1 u</strong> is <strong>one twelfth of a ¹²C atom</strong> = 1/Nₐ gram ≈ <strong>1.66 × 10⁻²⁴ g</strong>, with <strong>Nₐ = 6.023 × 10²³</strong>. So one mole of carbon-12 weighs exactly <strong>12 g</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>A natural element's atomic mass is an abundance-weighted mean</strong> — which is why chlorine is <strong>35.5</strong>: <strong>0.75 × 35 + 0.25 × 37</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The mass defect is the binding energy</strong>: a nucleus always weighs <strong>less</strong> than its free nucleons, and the difference is <strong>ΔE = Δm·c²</strong> — the energy released on forming it, and the energy needed to break it apart."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -2406,7 +2428,14 @@ SINA.lectures["chem1-bohr"] = {
     "energy-ratio-inverted",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bohr/07.jpg",
+     "lec": "Models of the atom: Rutherford, quantum theory and Bohr",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "The hydrogen emission spectrum shown in the lecture is obtained by:",
@@ -2717,7 +2746,14 @@ SINA.lectures["chem1-bohr"] = {
     "level-as-gap",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bohr/13.jpg",
+     "lec": "Models of the atom: Rutherford, quantum theory and Bohr",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "How much energy must a hydrogen atom absorb to go from its first excited state to the ionised state?",
@@ -2746,7 +2782,14 @@ SINA.lectures["chem1-bohr"] = {
     "excitation-as-ionisation",
     "wrong-level"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bohr/13.jpg",
+     "lec": "Models of the atom: Rutherford, quantum theory and Bohr",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Concerning the series of the hydrogen spectrum:",
@@ -2928,6 +2971,28 @@ SINA.lectures["chem1-bohr"] = {
     }
    ],
    "followUps": {}
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Why Rutherford's model had to fail</strong>: by classical physics <strong>an accelerated charge radiates</strong>, so the electron <strong>would spiral into the nucleus and give a continuous spectrum</strong> — but hydrogen's spectrum is <strong>discontinuous</strong>, a set of lines."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The two Bohr postulates</strong>: <strong>mechanical</strong> — the electron moves only on <strong>stationary orbits of quantised energy</strong>; <strong>optical</strong> — a jump between orbits <strong>absorbs or emits a photon of |ΔE| = hν</strong>. Angular momentum is quantised: <strong>mvr = nh/2π</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Hydrogen's energies</strong>: <strong>Eₙ = −13.6/n² eV</strong>, so the <strong>ground state is −13.6 eV</strong> and the <strong>ionisation limit is n = ∞ at E = 0</strong>. For a hydrogen-like ion, <strong>Eₙ = −13.6Z²/n²</strong> — Li²⁺ needs <strong>13.6 × 9 = 122.4 eV</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The series by where they land</strong>: <strong>Lyman n = 1, ultraviolet</strong> · <strong>Balmer n = 2, visible</strong> — the four lines you can see · <strong>Paschen, Brackett, Pfund (n = 3, 4, 5), infrared</strong>. Ritz: <strong>1/λ = R_H[1/n₁² − 1/n₂²]</strong> with n₂ > n₁."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Planck's constant is 6.626 × 10⁻³⁴ J·s</strong> — <strong>joule-seconds, not J/K</strong>. Absorption raises the energy by hν and excites the atom; emission lowers it."
   }
  ],
  "cards": [
@@ -4294,6 +4359,32 @@ SINA.lectures["chem1-quantum"] = {
     }
    ],
    "followUps": {}
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>De Broglie</strong>: <strong>λ = h/mv</strong> — every particle has a wave, and <strong>a larger momentum gives a shorter wavelength</strong>, which is why the wave nature only shows for very light particles."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Heisenberg</strong>: <strong>Δx·Δp ≥ h/4π</strong> — <strong>narrowing the position widens the momentum</strong>. So <strong>the trajectory is replaced by a probability of presence</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Schrödinger</strong>: the electron is a wave function <strong>ψ</strong>, and <strong>ψ² gives the probability of presence</strong> — <strong>ψ² is what defines the atomic orbital</strong>, a region of <strong>high probability, never a certainty</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The four quantum numbers</strong>: <strong>n ≥ 1</strong> — the shell · <strong>l from 0 to n − 1</strong> — the subshell shape (0 s, 1 p, 2 d, 3 f) · <strong>m_l from −l to +l</strong> — the orientation, giving <strong>2l + 1 orbitals</strong> · <strong>m_s = ±½</strong> — the spin."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Because l stays below n, some subshells cannot exist</strong>: <strong>n = 2 allows only 2s and 2p — there is no 2d</strong>. And per shell: <strong>n² orbitals, 2n² electrons</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Pauli against Hund</strong>: <strong>Pauli exclusion</strong> — <strong>no two electrons of an atom share all four numbers</strong>, so an orbital holds two of opposite spin; <strong>Hund</strong> — <strong>every orbital of a subshell is singly filled, same spin, before any pairing</strong>."
   }
  ],
  "cards": [
@@ -5823,6 +5914,28 @@ SINA.lectures["chem1-configuration"] = {
    "followUps": {}
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Orbital capacities</strong>: <strong>s 1 orbital, 2 electrons</strong> · <strong>p 3, 6</strong> · <strong>d 5, 10</strong> · <strong>f 7, 14</strong>. Per level: <strong>n = 1 has 1 orbital, n = 2 has 4, n = 3 has 9, n = 4 has 16</strong> — that is <strong>n²</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The Aufbau order</strong>: rising <strong>n + l</strong>, and at equal n + l the <strong>lower n</strong> first — <strong>1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p, 5s, 4d, 5p, 6s, 4f, 5d, 6p</strong>. <strong>Note 4s before 3d</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The two famous exceptions</strong>: <strong>chromium 4s¹ 3d⁵</strong> and <strong>copper 4s¹ 3d¹⁰</strong> — because a <strong>half-filled or completely filled subshell</strong> is more stable than the plain Aufbau filling."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Where electrons leave from in a cation</strong>: <strong>the highest-energy subshell first</strong>. So <strong>F⁻ becomes 1s² 2s² 2p⁶, like neon</strong>, and K⁺ like argon."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Counting unpaired electrons is a Hund question</strong>: <strong>N (2p³) has three</strong>, <strong>O (2p⁴) has two</strong> — because the fourth electron must pair in an already occupied orbital."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -6849,7 +6962,14 @@ SINA.lectures["chem1-periodic"] = {
    ],
    "level": "understanding",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-periodic/13.jpg",
+     "lec": "The periodic table",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Along period 6, the subshells fill in the order:",
@@ -6907,7 +7027,14 @@ SINA.lectures["chem1-periodic"] = {
    ],
    "level": "understanding",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-periodic/13.jpg",
+     "lec": "The periodic table",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Phosphorus, Z = 15, has the outer configuration 3s² 3p³. It belongs to:",
@@ -7329,6 +7456,32 @@ SINA.lectures["chem1-periodic"] = {
    "level": "application",
    "sec": "s3",
    "followUps": {}
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The modern table is ordered by Z, not atomic mass</strong>, and the place of an element <strong>reflects its electron configuration</strong> — which is why <strong>elements in a column share a valence layer and so behave alike</strong>. <strong>7 periods, 18 columns</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Each period fills in the order ns, (n−2)f, (n−1)d, np</strong> — for period 6 that is <strong>6s, 4f, 5d, 6p</strong>. Hence the blocks: <strong>s</strong> (ns¹⁻²), <strong>p</strong> (ns²npˣ), <strong>d</strong> (ns²(n−1)dˣ), <strong>f</strong> (the balconies: lanthanides and actinides)."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Metals, non-metals and metalloids</strong>: metals are <strong>malleable, ductile, good conductors, electron donors giving cations and basic oxides</strong>; non-metals are <strong>poor conductors</strong>; <strong>metalloids lie on the stepped line between the two — not between metals and noble gases — and are semiconductors whose resistance falls as temperature rises</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The families by outer configuration</strong>: <strong>ns¹ alkali metals</strong> (M⁺, very reactive) · <strong>ns² alkaline earths</strong> (M²⁺) · <strong>ns²np⁴ chalcogens</strong> (O²⁻, usually −2) · <strong>ns²np⁵ halogens</strong> (usually −1, diatomic) · <strong>ns²np⁶ noble gases</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why carbon makes four bonds</strong>: the excited state <strong>ns¹np³</strong> has <strong>four single electrons</strong>, not three. The alkaline earth's excited <strong>ns¹np¹</strong> has two — which is why they are bivalent."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Electronegativity</strong> rises <strong>left to right along a period and falls down a group</strong>, so <strong>fluorine is highest at about 4.0</strong>, then oxygen 3.5 and chlorine 3.0."
   }
  ],
  "cards": [
@@ -7773,7 +7926,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/45.jpg",
+     "lec": "Chemical bonds",
+     "n": 45
+    }
+   ]
   },
   {
    "q": "Which interaction is marked by the arrow?",
@@ -7803,7 +7963,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/43.jpg",
+     "lec": "Chemical bonds",
+     "n": 43
+    }
+   ]
   },
   {
    "q": "The arrow points to which idea about stable electron shells?",
@@ -7833,7 +8000,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/50.jpg",
+     "lec": "Chemical bonds",
+     "n": 50
+    }
+   ]
   },
   {
    "q": "Identify the model shown in the arrowed panel.",
@@ -7965,7 +8139,14 @@ SINA.lectures["chem1-bonds"] = {
     "paper": "chem1-mcq1",
     "label": "General chemistry MCQ practice"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/39.jpg",
+     "lec": "Chemical bonds",
+     "n": 39
+    }
+   ]
   },
   {
    "q": "In a polar covalent bond, the atom with the higher electronegativity will:",
@@ -8067,7 +8248,14 @@ SINA.lectures["chem1-bonds"] = {
     "paper": "chem1-mcq2",
     "label": "General chemistry MCQ practice 2"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/41.jpg",
+     "lec": "Chemical bonds",
+     "n": 41
+    }
+   ]
   },
   {
    "q": "The energy required to remove the most loosely bound electron from a neutral gaseous atom is called:",
@@ -8101,7 +8289,14 @@ SINA.lectures["chem1-bonds"] = {
     "paper": "chem1-mcq2",
     "label": "General chemistry MCQ practice 2"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/45.jpg",
+     "lec": "Chemical bonds",
+     "n": 45
+    }
+   ]
   },
   {
    "q": "Forming a chemical bond:",
@@ -8134,7 +8329,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "understanding",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/36.jpg",
+     "lec": "Chemical bonds",
+     "n": 36
+    }
+   ]
   },
   {
    "q": "In Lewis's model of the atom, the kernel is:",
@@ -8163,7 +8365,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/37.jpg",
+     "lec": "Chemical bonds",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "Oxygen's Lewis symbol shows 6 dots. How many covalent bonds does oxygen usually form?",
@@ -8192,7 +8401,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "application",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/37.jpg",
+     "lec": "Chemical bonds",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "According to Kossel's theory:",
@@ -8225,7 +8441,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/39.jpg",
+     "lec": "Chemical bonds",
+     "n": 39
+    }
+   ]
   },
   {
    "q": "In a water molecule, the partial negative charge sits on:",
@@ -8287,7 +8510,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/43.jpg",
+     "lec": "Chemical bonds",
+     "n": 43
+    }
+   ]
   },
   {
    "q": "The formation of an ionic bond is favoured by:",
@@ -8320,7 +8550,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "understanding",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/45.jpg",
+     "lec": "Chemical bonds",
+     "n": 45
+    }
+   ]
   },
   {
    "q": "Which bonds are polar covalent?",
@@ -8382,7 +8619,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "application",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/47.jpg",
+     "lec": "Chemical bonds",
+     "n": 47
+    }
+   ]
   },
   {
    "q": "How many valence electrons are counted for the Lewis structure of the carbonate ion, CO₃²⁻?",
@@ -8440,7 +8684,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/48.jpg",
+     "lec": "Chemical bonds",
+     "n": 48
+    }
+   ]
   },
   {
    "q": "In the Lewis structure of carbon monoxide, CO:",
@@ -8473,7 +8724,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "application",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/49.jpg",
+     "lec": "Chemical bonds",
+     "n": 49
+    }
+   ]
   },
   {
    "q": "A hydrogen atom reaches a stable structure by:",
@@ -8502,7 +8760,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/50.jpg",
+     "lec": "Chemical bonds",
+     "n": 50
+    }
+   ]
   },
   {
    "q": "Which ions show the limits of the octet model?",
@@ -8535,7 +8800,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "understanding",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/50.jpg",
+     "lec": "Chemical bonds",
+     "n": 50
+    }
+   ]
   },
   {
    "q": "Valence is defined as:",
@@ -8597,7 +8869,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/53.jpg",
+     "lec": "Chemical bonds",
+     "n": 53
+    }
+   ]
   },
   {
    "q": "Side overlap of two 2px orbitals gives:",
@@ -8714,6 +8993,36 @@ SINA.lectures["chem1-bonds"] = {
    "level": "application",
    "sec": "s3",
    "followUps": {}
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>What makes a bond</strong>: <strong>attractive forces lower the energy, repulsive ones raise it</strong> — so a bond is <strong>stabilisation by an overall loss of energy</strong>, and <strong>the stronger the bonding, the more stable the compound</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Octet and duet</strong>: <strong>eight</strong> outer electrons (ns²np⁶) for periods 2 and 3, <strong>two</strong> for hydrogen (like helium). Atoms reach it <strong>by forming ions or by sharing</strong> — and Lewis symbols draw <strong>only the valence electrons</strong>, the valency being <strong>the number of dots, or 8 minus it</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The octet model's limits</strong>: <strong>H⁺, Fe²⁺, Fe³⁺ and Cu²⁺ have no noble-gas configuration</strong> — so the rule describes the second and third periods, not everything."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The hydrogen bond is not the polar covalent bond</strong>: <strong>O−H is polar covalent</strong>; the <strong>hydrogen bond is the weaker attraction of that δ+ hydrogen to a neighbouring O, N or F</strong>. It is <strong>weaker than ionic and covalent bonds</strong> and <strong>responsible for most of water's properties</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three conditions for an ionic bond</strong>: a <strong>low ionisation energy</strong> for the atom that becomes the cation, a <strong>high electron gain enthalpy</strong> for the one that becomes the anion, and a <strong>high negative lattice enthalpy</strong> for the crystal."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Writing a Lewis structure</strong>: <strong>add all the valence electrons</strong>, <strong>add one per negative charge and subtract one per positive</strong>, then <strong>put the least electronegative atom in the centre</strong> with <strong>H and F always terminal</strong>, and use the rest for multiple bonds and lone pairs."
+  },
+  {
+   "t": "note",
+   "html": "<strong>LCAO</strong>: only orbitals of <strong>comparable symmetry and close energy</strong> combine, and <strong>the number of molecular orbitals equals the number of atomic orbitals</strong>. <strong>Axial overlap gives σ and σ*</strong>, <strong>side overlap gives π and π*</strong> — and for A₂ with <strong>Z ≤ 7</strong> the <strong>s-p mixing</strong> puts <strong>πx and πy below σz</strong>."
   }
  ],
  "cards": [
@@ -9185,7 +9494,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/15.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "What does the arrowed box stand for?",
@@ -9304,7 +9620,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/04.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "In tincture of iodine, the solvent is:",
@@ -9333,7 +9656,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/06.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Classified by the physical states of solute and solvent, solutions fall into how many types?",
@@ -9362,7 +9692,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "understanding",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/07.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "A true solution:",
@@ -9395,7 +9732,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/09.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "In a dilute aqueous solution, 1 ppm equals:",
@@ -9540,7 +9884,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "application",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/15.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Which concentration expressions do not depend on temperature?",
@@ -9602,7 +9953,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "application",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/14.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "The normality of a 0.5 M H₂SO₄ solution is:",
@@ -9631,7 +9989,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "application",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/15.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "10 g of glucose is dissolved in 90 g of water. The mass percentage of glucose is:",
@@ -9784,7 +10149,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/20.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "About what share of the human body is water?",
@@ -9813,7 +10185,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/21.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "Which solutes give an aqueous solution that conducts electricity?",
@@ -9846,7 +10225,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "understanding",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/22.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "A supersaturated solution:",
@@ -9879,7 +10265,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "understanding",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/24.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "Water is called amphoteric because it:",
@@ -9937,7 +10330,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "application",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/32.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "What is the pH of a 0.01 M HCl solution?",
@@ -10024,7 +10424,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "application",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/51.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 51
+    }
+   ]
   },
   {
    "q": "The pH of a 10⁻⁸ M HCl solution is not 8 because:",
@@ -10302,6 +10709,44 @@ SINA.lectures["chem1-solutions"] = {
    "level": "recall",
    "sec": "s5",
    "followUps": {}
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>What makes it a solution and not a suspension</strong>: the particles are <strong>under 1 nm</strong>, so they are <strong>invisible, do not scatter light, do not sediment, and cannot be filtered out</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Which units depend on temperature</strong>: <strong>molarity and normality do</strong>, because <strong>volume</strong> changes with temperature; <strong>molality and mole fraction do not</strong>, being based on mass and number."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Normality</strong> = <strong>M × valency</strong> — the number of H⁺ or OH⁻ per molecule. And <strong>1 ppm = 1 mg/L, 1 ppb = 1 µg/L, 1 ppt = 1 ng/L</strong> (<strong>ppt is per trillion</strong>)."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Dilution keeps the moles constant</strong>, so <strong>M₁V₁ = M₂V₂</strong>. And <strong>always add the acid to the water</strong>: the water absorbs the heat of mixing and only warms, while <strong>water poured onto concentrated acid can boil and spatter</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The saturation words</strong>: <strong>solubility</strong> is the maximum at equilibrium · <strong>saturated</strong> is at it · <strong>supersaturated</strong> is <strong>above</strong> it, a <strong>non-equilibrium</strong> state — an open fizzy drink that has not gone flat."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Water's self-ionisation</strong>: <strong>Kw = [H₃O⁺][OH⁻] = 10⁻¹⁴ at 25 °C</strong> and <strong>pH = −log[H₃O⁺]</strong>. A <strong>conjugate pair differs by one proton</strong> — H₃PO₄/H₂PO₄⁻, acetic acid/acetate."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The pH formulas by case</strong>: <strong>strong acid, Ca ≥ 10⁻⁶ → pH = −log Ca</strong> · <strong>weak, weakly dissociated → pH = ½(pKa − log Ca)</strong> · <strong>strong base → pH = 14 + log Cb</strong>. So 0.1 M acetic acid (pKa 4.8) gives <strong>½(4.8 + 1) = 2.9</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why 10⁻⁸ M HCl is not pH 8</strong>: at that dilution <strong>water's own 10⁻⁷ M of H₃O⁺ is no longer negligible</strong> — an acid can never make a solution basic."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The gamma rule</strong>: for two pairs, <strong>K = 10^(pKa₂ − pKa₁)</strong>, so <strong>the stronger acid reacts with the stronger base</strong>."
   }
  ],
  "cards": [
@@ -11570,6 +12015,32 @@ SINA.lectures["chem1-org-intro"] = {
      "n": 22
     }
    ]
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>σ against π</strong>: a <strong>σ</strong> bond is <strong>head-on</strong> overlap along the internuclear axis — <strong>every single bond is one σ</strong>; a <strong>π</strong> bond is <strong>lateral</strong> overlap of parallel p orbitals. So <strong>C=C is 1σ + 1π and C≡C is 1σ + 2π</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why double and triple bonds do not rotate</strong>: the <strong>π overlap is sideways</strong>, so <strong>turning one end would break it</strong>. That single fact is the whole basis of E/Z isomerism."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The hybridisation rule for exams</strong>: look at the carbon's bonds — <strong>only single bonds → sp³, 109°, tetrahedral</strong> · <strong>one double bond → sp², 120°, trigonal planar</strong> · <strong>a triple bond or two double bonds → sp, 180°, linear</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Hybrid orbitals make σ bonds; the p orbitals left out of the mix make π bonds</strong> — which is why <strong>sp² leaves one p (one π) and sp leaves two (two π)</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The valences that catch a wrong structure</strong>: <strong>C 4 bonds, 0 lone pairs</strong> · <strong>N 3 bonds, 1 lone pair</strong> · <strong>O 2 bonds, 2 lone pairs</strong> · <strong>H and halogen 1 bond</strong> (halogen with 3 lone pairs)."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Reading a skeletal formula</strong>: <strong>every vertex and line end is a carbon</strong>, carrying <strong>enough hydrogens to make four bonds</strong>; <strong>heteroatoms and their hydrogens are written out</strong>. Carbons are <strong>primary, secondary, tertiary or quaternary</strong> by how many carbons they are bonded to."
   }
  ],
  "cards": [
@@ -12883,6 +13354,36 @@ SINA.lectures["chem1-org-nomenclature"] = {
      "n": 31
     }
    ]
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Finding the parent chain, in priority order</strong>: the longest chain containing <strong>the highest-priority functional group</strong>, then <strong>the most multiple bonds</strong>, then <strong>the most substituents</strong>. <strong>Multiple bonds must be inside the chain</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Numbering, in the same order</strong>: lowest numbers to <strong>the main function</strong> first, then <strong>the unsaturations</strong>, then <strong>the substituents</strong>. That is why <strong>CH₃−C≡C−CH(Cl)−CH₃ is 4-chloropent-2-yne</strong>: <strong>the triple bond outranks the chlorine</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The priority order of the functions</strong>: <strong>carboxylic acid > ester > amide > nitrile > aldehyde > ketone > alcohol > amine > alkene/alkyne</strong> — the rule behind it being that <strong>the most oxidised carbon gives the suffix</strong>. <strong>Halogens, nitro and alkoxy can only ever be prefixes</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>When a group becomes a prefix</strong>: <strong>−OH becomes hydroxy-</strong> if an aldehyde, ketone or acid is present; <strong>a carboxylic acid outranks everything</strong>, so it always defines the chain and demotes the rest."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Alphabetising</strong>: <strong>di-, tri-, tetra- and hyphenated prefixes (n-, tert-) are ignored</strong>; <strong>iso-, neo- and cyclo- count</strong>. Repeated substituents still get <strong>one number each</strong> — <strong>2,2-dimethyl, never 2-dimethyl</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The general formulas</strong>: <strong>alkane CₙH₂ₙ₊₂</strong> · <strong>cycloalkane and alkene CₙH₂ₙ</strong> · <strong>alkyne CₙH₂ₙ₋₂</strong>. <strong>A ring removes two hydrogens exactly as a double bond does</strong>, which is why <strong>cyclohexane and hexene are both C₆H₁₂</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Naming an ester</strong>: <strong>alkyl (from the alcohol) + alkanoate (from the acid)</strong> — ethanol plus ethanoic acid gives <strong>ethyl ethanoate</strong>. And <strong>an aldehyde carbon is always C1, so it needs no number</strong>."
   }
  ],
  "cards": [
@@ -14255,6 +14756,36 @@ SINA.lectures["chem1-org-isomerism"] = {
      "n": 34
     }
    ]
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The two branches</strong>: <strong>constitutional (structural)</strong> isomers differ in <strong>connectivity</strong> and have <strong>different names</strong> — chain, position, function; <strong>stereoisomers</strong> have <strong>identical connectivity</strong> and differ <strong>only in space</strong>. <strong>Conformations are not isomers</strong>: they interconvert <strong>without breaking a bond</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The unsaturation index</strong>: <strong>I = ½[(2x + 2) − y − n + t]</strong> — <strong>halogens subtract like hydrogens, nitrogen adds one, and oxygen does not appear at all</strong>. <strong>I = 1</strong> means <strong>one double bond or one ring</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The four projections, by what each is for</strong>: <strong>Cram</strong> (wedge and dash) — any stereocentre · <strong>Newman</strong> — <strong>conformations</strong>, looking down a C−C bond · <strong>Fischer</strong> — <strong>several stereocentres</strong>, sugars and amino acids · <strong>perspective</strong> — rings."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why anti is the stable conformer</strong>: at <strong>180°</strong> the two large groups are <strong>as far apart as possible</strong>, so <strong>least steric hindrance</strong>; <strong>eclipsed at 0° is the highest</strong>. <strong>The exception is ethane-1,2-diol</strong>, where the <strong>gauche</strong> form is more stable because <strong>the two OH form an intramolecular hydrogen bond</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Cyclohexane</strong>: <strong>chair, half-chair, twist-boat, boat</strong> — the <strong>chair is the most stable</strong>. <strong>In a ring flip every axial hydrogen becomes equatorial and every equatorial one axial</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Building a Fischer projection</strong>: <strong>longest chain vertical</strong> with the <strong>most oxidised group (CHO, COOH) as C1 at the top</strong>; <strong>the bonds coming toward you become the horizontals</strong>, the ones going away the verticals."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Reading D and L off a Fischer projection</strong>: look at <strong>the last chiral carbon</strong> — <strong>C5 in an aldohexose and in a ketohexose, C4 in an aldopentose</strong> — <strong>OH on the right is D</strong>. For an <strong>amino acid</strong> the reference is <strong>C2, with NH₂ on the right for D</strong>. <strong>D/L says nothing about the direction of rotation, and is not R/S</strong>: natural sugars are mostly <strong>D</strong>, protein amino acids <strong>L</strong>."
   }
  ],
  "cards": [
@@ -15788,6 +16319,44 @@ SINA.lectures["chem1-org-stereochemistry"] = {
      "n": 80
     }
    ]
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The minimum requirement for E/Z</strong>: <strong>each carbon of the double bond must carry two different groups</strong>. <strong>Propene has none</strong>, because C1 carries two hydrogens."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The CIP rules</strong>: rank by the <strong>atomic number of the directly attached atom</strong>; <strong>on a tie, compare the sets one atom further out</strong> — ethyl (C, H, H) beats methyl (H, H, H); and <strong>a multiple bond counts as duplicated atoms</strong> — <strong>C=O reads as C(O, O)</strong>, <strong>C≡N as C(N, N, N)</strong>. A <strong>lone pair ranks lowest</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Z against E</strong>: both rank-1 groups on <strong>the same</strong> side is <strong>Z</strong> (zusammen), on <strong>opposite</strong> sides is <strong>E</strong> (entgegen). <strong>Maleic acid is Z, fumaric acid E</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>What makes a molecule achiral</strong>: a <strong>mirror plane or a centre of symmetry</strong>. <strong>A rotation axis alone does not</strong> — so a chiral molecule can still have one."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Enantiomers differ in exactly one physical property</strong>: they <strong>rotate plane-polarised light by equal angles in opposite directions</strong> — <strong>(+) dextrorotatory, (−) levorotatory</strong>, measured with a <strong>polarimeter</strong>. <strong>The sign of rotation is measured, never deduced from R or S</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Assigning R and S</strong>: rank by CIP, <strong>point group 4 away from you</strong>, and follow <strong>1 → 2 → 3</strong> — <strong>clockwise is R, counterclockwise S</strong>. <strong>If group 4 points toward you, read it as drawn and take the opposite</strong> — which is exactly the case in a <strong>Fischer projection when the H is on a horizontal line</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>With n centres there are at most 2ⁿ stereoisomers</strong>: <strong>enantiomers have every centre inverted</strong>, <strong>diastereoisomers only some</strong>. Two centres give <strong>2 enantiomeric pairs and 4 diastereoisomeric pairs</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>A meso compound breaks the 2ⁿ count</strong>: it has <strong>R and S centres arranged around an internal plane of symmetry</strong>, so it is <strong>superimposable on its mirror image — achiral and optically inactive</strong> despite its stereocentres."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Chirality without a chiral centre</strong>: in an <strong>allene</strong> or a <strong>spirane</strong> the two ends lie <strong>in perpendicular planes</strong>, so with two different groups on each end there is no plane of symmetry. Assign <strong>aR/aS</strong> by viewing along the axis and following <strong>1 → 2 → 1′</strong>."
   }
  ],
  "cards": [
@@ -17361,6 +17930,48 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ]
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The electronegativity order to work from</strong>: <strong>F > O > Cl > N > Br > I > S > C > P ≈ H > B > Si > Al > Mg > Li > Na</strong>. <strong>Metals sit at the end, so in C−Mg or C−Li the carbon is the δ− end</strong> — which is what makes organometallics nucleophilic."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The inductive effect</strong> travels <strong>through σ bonds</strong>, is <strong>permanent</strong>, and <strong>becomes negligible beyond the third carbon</strong>. <strong>−I</strong> (attracting): halogens, <strong>−F > −Cl > −Br > −I</strong>, plus O, N, −NO₂. <strong>+I</strong> (donating): <strong>alkyl groups and metals</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why an alkyl group donates</strong>: in each <strong>C−H</strong> bond the hydrogen is slightly <strong>δ+</strong> and the carbon <strong>δ−</strong>, so <strong>each H acts as a small donor</strong> and the group as a whole pushes electrons."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The mesomeric effect needs conjugation</strong>: <strong>no conjugation, no mesomeric effect</strong>. <strong>+M</strong> groups carry <strong>a lone pair next to the π system</strong> — −OH, −OR, −NH₂, halogens; <strong>−M</strong> groups carry <strong>a π bond to an electronegative atom</strong> — −NO₂, −CHO, −COR, −COOH, −CN. <strong>When both effects act on one group, the mesomeric effect wins</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The ring consequences, in one line each</strong>: <strong>aniline and phenol</strong> — <strong>+M activates</strong> and directs <strong>ortho and para</strong>; <strong>nitrobenzene</strong> — <strong>−M deactivates</strong> and directs <strong>meta</strong>. And the same delocalisation that activates aniline's ring <strong>makes its nitrogen lone pair less available, so aniline is less basic than ammonia</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Tautomerism is not resonance</strong>: <strong>a proton actually moves</strong>, giving two compounds in dynamic equilibrium. <strong>Keto ⇌ enol</strong> and <strong>imine ⇌ enamine</strong> — and <strong>the keto form is usually the more stable</strong>, which is why alkyne hydration ends on a ketone."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Homolytic against heterolytic cleavage</strong>: <strong>homolytic</strong> gives <strong>one electron to each fragment — free radicals</strong>, and needs <strong>light, heat or a peroxide</strong>; <strong>heterolytic</strong> gives <strong>both electrons to the more electronegative atom — a cation and an anion</strong>, and happens in <strong>polar bonds</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Electrophile against nucleophile</strong>: an <strong>electrophile</strong> is <strong>electron-poor</strong> (a cation or an empty orbital) and <strong>seeks electrons</strong>; a <strong>nucleophile</strong> is <strong>electron-rich</strong> (an anion or a lone pair) and <strong>seeks a δ+ centre</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The four reaction types, defined by the π bonds</strong>: <strong>addition</strong> breaks a π bond to form two σ · <strong>elimination</strong> is the reverse · <strong>substitution</strong> swaps a leaving group · <strong>addition-elimination</strong> is a two-step substitution — which is what happens at the <strong>carbonyl of acids and their derivatives</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Which effect drives which reaction</strong>: <strong>nucleophilic substitution</strong> on alkyl halides and <strong>nucleophilic addition</strong> to C=O run on the <strong>direct inductive</strong> effect; <strong>electrophilic addition</strong> to C=C and <strong>elimination</strong> on the <strong>indirect inductive</strong> effect; <strong>electrophilic aromatic substitution</strong> on the <strong>mesomeric</strong> effect of the ring."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -18271,6 +18882,28 @@ SINA.lectures["chem1-org-tutorial-1"] = {
    ]
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>A functional group's valency is how many bonds its carbon makes to heteroatoms</strong>: <strong>monovalent</strong> — alcohol, amine · <strong>divalent</strong> — aldehyde, ketone · <strong>trivalent</strong> — acid, ester, amide. That count is also the priority order."
+  },
+  {
+   "t": "note",
+   "html": "<strong>From percentages to a formula</strong>: for each element, <strong>atoms = (% × M) / (100 × atomic mass)</strong>. <strong>62.1% C, 10.3% H, 27.6% O with M = 58 gives C₃H₆O</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Then the unsaturation index narrows the search</strong>: <strong>C₃H₆O gives I = ½(8 − 6) = 1</strong> — <strong>one double bond or one ring</strong> — and the tutorial finds <strong>9 constitutional isomers</strong>, listing them <strong>by function, then position, then chain</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The benzene parents to know by name</strong>: <strong>benzaldehyde</strong> (−CHO), <strong>benzoic acid</strong> (−COOH), <strong>benzyl alcohol</strong> (−CH₂OH). So <strong>vanillin is 4-hydroxy-3-methoxybenzaldehyde</strong>: the CHO on C1 gives the parent, and OH and OCH₃ are prefixes in alphabetical order."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Citral is the lay-out example</strong>: <strong>3,7-dimethylocta-2,6-dienal</strong> — <strong>locants + prefixes, root, unsaturation locants and suffix, then the main suffix</strong>, the <strong>-al needing no number</strong>."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -19018,6 +19651,28 @@ SINA.lectures["chem1-org-tutorial-2"] = {
     null,
     "CH₃ and H are the lower-ranked group on each end."
    ]
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The worked CIP tie-break</strong>: on a carbon with <strong>OH, CH₂Cl, CH₃ and H</strong> — <strong>O is 1 and H is 4</strong> at once; the two carbons tie, so go one atom further: <strong>(Cl, H, H) beats (H, H, H)</strong>, making <strong>CH₂Cl 2 and CH₃ 3</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Threonine as the template for two centres</strong>: <strong>C2 bears NH₂ and C3 bears OH</strong>, so <strong>2² = 4 stereoisomers</strong> — <strong>2 enantiomeric pairs (RR/SS and RS/SR) and 4 diastereoisomeric pairs</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Erythro against threo</strong>, for two adjacent centres in a Fischer projection: <strong>erythro has the similar groups on the same side</strong>, <strong>threo on opposite sides</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Reading D/L in the exercise</strong>: for the <strong>amino acid</strong>, NH₂ of the first chiral carbon under COOH <strong>on the left is L</strong>; for the <strong>sugar</strong>, OH of the <strong>last</strong> chiral carbon <strong>on the right is D</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Chirality axis, worked</strong>: draw a Newman projection along the axis, rank the <strong>front</strong> pair (1, 2) and the <strong>rear</strong> pair (1′, 2′) separately, then follow <strong>1 → 2 → 1′</strong> — <strong>clockwise aR, counterclockwise aS</strong>."
   }
  ],
  "cards": [
@@ -19810,6 +20465,28 @@ SINA.lectures["chem1-org-tutorial-3"] = {
      "n": 26
     }
    ]
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Which pKa is the stronger acid</strong>: <strong>more dissociation means a higher Ka and a lower pKa</strong>. So <strong>ClCH₂COOH at 2.85 beats CH₃COOH at 4.75</strong> — <strong>Cl is −I and depletes the O−H bond, making it easier to break</strong>, while <strong>CH₃ is +I and enriches it</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The basicity order of the amines</strong>: <strong>CH₃NH₂ > NH₃ > C₆H₅NH₂</strong> — <strong>alkyls (+I) enrich the lone pair, while aniline's is delocalised into the ring (+M) and less available</strong>. Among the aliphatics: <strong>NH₃ < R₃N < RNH₂ < R₂NH</strong>, tertiary amines being crowded."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why an α hydrogen is acidic</strong>, next to C=O or C≡N: two reasons at once — the group's <strong>−I effect makes the H δ+</strong>, and the <strong>anion left behind is stabilised by the mesomeric effect</strong> (an enolate). Removed by <strong>NaH, KH, NaNH₂, LDA or sodium ethanolate</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why limiting forms predict the position of substitution</strong>: a <strong>phenol-type (+M)</strong> ring gives forms with <strong>negative charge at ortho and para</strong> — so the electrophile goes there; a <strong>nitrobenzene-type (−M)</strong> ring puts <strong>positive charge at ortho and para</strong>, leaving <strong>meta the least depleted site</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Ranking carbocations and carbanions</strong>: cations — <strong>mesomerically stabilised > tertiary > secondary > primary</strong>, and <strong>the more delocalised the charge, the more stable and the less reactive</strong>; carbanions — <strong>Cl₂CH⁻ > ClCH₂⁻ > CH₃CH₂⁻</strong>, because <strong>−I stabilises a negative charge and +I destabilises it</strong>."
   }
  ],
  "cards": [
@@ -20687,6 +21364,36 @@ SINA.lectures["chem1-org-tutorial-4"] = {
    ]
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Markovnikov, and the reason behind it</strong>: the <strong>H goes to the carbon that already has more hydrogens</strong> — because <strong>the proton adds so as to leave the more substituted, more stable carbocation</strong>, and the nucleophile then bonds there. <strong>Propene + HCl gives 2-chloropropane</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The anti-Markovnikov route</strong> is <strong>hydroboration-oxidation</strong>: <strong>BH₃, then H₂O₂/HO⁻</strong> — <strong>propene gives propan-1-ol</strong>, the H landing on the carbon with fewer hydrogens."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why Br₂ adds anti</strong>: it first forms a <strong>cyclic bromonium ion on one face</strong>, so <strong>Br⁻ must attack from the opposite face</strong> — the two bromines end up <strong>trans</strong>. <strong>(Z)-but-2-ene gives the racemate, (E) gives the meso compound</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>E2 is stereospecific</strong>: <strong>the H and the leaving group must be anti</strong>, in one plane, so the molecule rotates into that conformation first — and <strong>one geometric isomer only</strong> comes out."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The terminal alkyne C−H is acidic</strong>, so <strong>NaNH₂</strong> deprotonates it; the acetylide then does an <strong>SN2</strong> on an alkyl halide — which is how a chain is lengthened. <strong>Hydration (Hg²⁺) gives an enol that tautomerises to the ketone</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Choosing the hydrogenation catalyst chooses the geometry</strong>: <strong>Lindlar Pd</strong> adds <strong>cis</strong> and stops at the <strong>(Z)-alkene</strong>; <strong>Ni with 2 H₂</strong> goes all the way to the <strong>alkane</strong>; <strong>trans hydrogenation</strong> gives the <strong>(E)-alkene</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The two KMnO₄ conditions are the exam point</strong>: <strong>cold and dilute stops at the cis-diol</strong>; <strong>hot and concentrated breaks the carbon chain</strong> into carbonyl compounds — a terminal =CH₂ ending as CO₂. <strong>Ozonolysis</strong> also cuts the C=C; <strong>peroxybenzoic acid</strong> gives an epoxide."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -21372,6 +22079,32 @@ SINA.lectures["chem1-org-tutorial-5"] = {
     null,
     "Nothing adds to a π bond."
    ]
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Hückel's rule has four conditions, not one</strong>: <strong>cyclic</strong>, <strong>planar</strong>, <strong>every ring atom part of the conjugated system</strong>, and <strong>4n + 2 π electrons</strong>. Benzene's 6 is <strong>4 × 1 + 2</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The mechanism of electrophilic aromatic substitution</strong>: make <strong>E⁺</strong> with a <strong>Lewis or protic acid</strong> → <strong>slow step</strong>, the ring's π electrons attack it, giving the <strong>Wheland intermediate (σ complex)</strong> → <strong>fast step</strong>, <strong>loss of the H⁺ restores aromaticity</strong> → the catalyst is regenerated."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Which electrophile each reaction makes</strong>: <strong>halogenation</strong> X⁺ (X₂ + FeX₃) · <strong>nitration</strong> <strong>NO₂⁺, nitronium</strong> (HNO₃ + H₂SO₄) · <strong>sulfonation</strong> HSO₃⁺ · <strong>Friedel-Crafts alkylation</strong> R⁺ · <strong>acylation</strong> <strong>RC≡O⁺, acylium</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Holleman's rule answers two questions at once</strong>: <strong>donors (−CH₃, −OH, −NH₂) activate and direct ortho/para</strong>; <strong>withdrawers (−NO₂, −COR, −SO₃H) deactivate and direct meta</strong>; and <strong>halogens are the special case — they deactivate by −I but still direct ortho/para by +M</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why para beats ortho for a donor</strong>: <strong>there are two ortho positions, but they sit next to the existing group</strong>, so the incoming group is <strong>crowded</strong> there — <strong>the para position is free</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The side chain reacts without touching the ring</strong>: <strong>toluene + K₂Cr₂O₇ gives benzoic acid</strong>; <strong>toluene + Cl₂ under light or heat gives benzyl chloride by radical substitution</strong> — <strong>no Lewis acid, so no electrophilic substitution on the ring</strong>."
   }
  ],
  "cards": [

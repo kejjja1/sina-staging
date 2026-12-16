@@ -1095,7 +1095,14 @@ SINA.lectures["term1-intro"] = {
     "paper": "y1-term-exam",
     "label": "Terminology exam S1"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/29.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "Check the correct answer(s) concerning the word “pericardium”:",
@@ -1166,7 +1173,14 @@ SINA.lectures["term1-intro"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/15.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "What is the arrow pointing at in this diagram of pericardiectomy?",
@@ -1262,7 +1276,14 @@ SINA.lectures["term1-intro"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/08.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "What does the box at the arrow give for pericardiectomy?",
@@ -1286,7 +1307,44 @@ SINA.lectures["term1-intro"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/11.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 11
+    }
+   ]
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The three joining rules decide every spelling</strong>: a <strong>root</strong> links a suffix beginning with a <strong>vowel</strong> (gastr/itis) · a <strong>combining form</strong> links a suffix beginning with a <strong>consonant</strong> (gastr/o/dynia) · a <strong>combining form</strong> links one root to another, <strong>even when the next root starts with a vowel</strong> (gastr/o/enter/itis)."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Read a term from the end backwards</strong>: <strong>suffix first</strong>, then the beginning, then the middle. The <strong>suffix</strong> usually gives the <strong>procedure or condition</strong> and <strong>always completes the term</strong>; the <strong>prefix</strong> gives <strong>location, time, number or status</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The -rrh- family, which is where marks are lost</strong>: <strong>-rrhage/-rrhagia</strong> bleeding · <strong>-rrhaphy</strong> suturing · <strong>-rrhea</strong> flow or discharge · <strong>-rrhexis</strong> rupture. So <strong>myorrhexis is a torn muscle, myorrhaphy its repair</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>-ostomy against -otomy against -ectomy</strong>: <strong>-ostomy</strong> creates <strong>an artificial opening to the surface</strong> · <strong>-otomy</strong> is merely <strong>an incision</strong> · <strong>-ectomy</strong> is <strong>removal</strong>. And <strong>-plasty</strong> is surgical repair."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The look-alikes the lecture itself flags</strong>: <strong>myopathy</strong> is muscle, <strong>myelopathy</strong> is spinal cord · <strong>arthralgia</strong> is joint pain, <strong>arthritis</strong> joint inflammation · <strong>gastritis</strong> is the stomach alone, <strong>gastroenteritis</strong> stomach and small intestine."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Symptom against sign</strong>: a <strong>symptom is felt by the patient</strong> (pain); a <strong>sign is observed or measured</strong> (a rash). A <strong>syndrome</strong> is a set of both."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The colour roots run through every system</strong>: <strong>cyan/o</strong> blue, <strong>erythr/o</strong> red, <strong>leuk/o</strong> white, <strong>melan/o</strong> black — cyanosis, erythrocyte, leukocyte, melanosis."
   }
  ],
  "cards": [
@@ -1896,7 +1954,14 @@ SINA.lectures["term1-cardio"] = {
     "angina-vs-mi",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/67.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 67
+    }
+   ]
   },
   {
    "q": "Bradycardia is an arrhythmia in which the heart beats:",
@@ -1925,7 +1990,14 @@ SINA.lectures["term1-cardio"] = {
     null,
     "brady-vs-asystole"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/69.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 69
+    }
+   ]
   },
   {
    "q": "Taking the vital signs measures temperature, pulse and respirations, abbreviated TPR, and also:",
@@ -1954,7 +2026,14 @@ SINA.lectures["term1-cardio"] = {
     "vitals-vs-labs",
     "vitals-vs-labs"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/68.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 68
+    }
+   ]
   },
   {
    "q": "Fluid compressing the heart and preventing it from beating in pericarditis is called:",
@@ -1983,7 +2062,14 @@ SINA.lectures["term1-cardio"] = {
     "tamponade-vs-chf",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/69.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 69
+    }
+   ]
   },
   {
    "q": "Intraventricular means:",
@@ -2070,7 +2156,14 @@ SINA.lectures["term1-cardio"] = {
     "drug-class-swap",
     "drug-class-swap"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/75.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 75
+    }
+   ]
   },
   {
    "q": "CABG is performed to:",
@@ -2099,7 +2192,14 @@ SINA.lectures["term1-cardio"] = {
     "cabg-vs-valve",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/76.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 76
+    }
+   ]
   },
   {
    "q": "Check the correct meanings:",
@@ -2175,7 +2275,14 @@ SINA.lectures["term1-cardio"] = {
     "paper": "y1-term-exam",
     "label": "Terminology exam S1"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/69.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 69
+    }
+   ]
   },
   {
    "q": "Phlebitis means:",
@@ -2255,7 +2362,14 @@ SINA.lectures["term1-cardio"] = {
     "paper": "y1-term-exam",
     "label": "Terminology exam S1"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/39.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 39
+    }
+   ]
   },
   {
    "q": "Asystole is:",
@@ -2297,7 +2411,14 @@ SINA.lectures["term1-cardio"] = {
     "paper": "y1-term-exam",
     "label": "Terminology exam S1"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/69.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 69
+    }
+   ]
   },
   {
    "q": "Veinous means :",
@@ -2424,7 +2545,14 @@ SINA.lectures["term1-cardio"] = {
     "start": 0,
     "end": 48,
     "caption": "3D animation of a heart attack: a blocked coronary artery and the infarcted muscle."
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/67.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 67
+    }
+   ]
   },
   {
    "q": "Check the correct answer(s):",
@@ -2466,7 +2594,14 @@ SINA.lectures["term1-cardio"] = {
     "paper": "y1-term-exam",
     "label": "Terminology exam S1"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/70.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 70
+    }
+   ]
   },
   {
    "q": "Check the correct answer(s) concerning the word “electrocardiogram”:",
@@ -2531,7 +2666,14 @@ SINA.lectures["term1-cardio"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/39.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 39
+    }
+   ]
   },
   {
    "q": "Name the structure the arrow points to.",
@@ -2555,7 +2697,14 @@ SINA.lectures["term1-cardio"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/39.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 39
+    }
+   ]
   },
   {
    "q": "The arrow in this diagram marks:",
@@ -2579,7 +2728,14 @@ SINA.lectures["term1-cardio"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/43.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 43
+    }
+   ]
   },
   {
    "q": "What do atri/o and ventricul/o refer to in the part marked by the arrow?",
@@ -2652,6 +2808,36 @@ SINA.lectures["term1-cardio"] = {
    "level": "recall",
    "sec": "s1",
    "followUps": {}
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Of all the vessel roots, only one means vein</strong>: <strong>phleb/o and ven/o are vein</strong>; <strong>angi/o, vascul/o and vas/o are vessel in general</strong>; <strong>arteri/o</strong> artery, <strong>arteriol/o</strong> arteriole, <strong>ather/o</strong> fatty plaque, <strong>thromb/o</strong> clot."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three layers, from inside out</strong>: <strong>endocardium</strong> (endo- within) lines the chambers and valves · <strong>myocardium</strong> (my/o muscle) pumps · <strong>pericardium</strong> (peri- around) is the sac. Its <strong>visceral layer is the epicardium</strong>, next to the heart; the outer wall is the <strong>parietal</strong> layer."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Angina against infarction</strong>: <strong>angina pectoris</strong> is chest pain from <strong>ischaemia</strong> — a <strong>warning sign</strong>, relieved by nitroglycerin; <strong>myocardial infarction</strong> is the <strong>death</strong> of myocardial cells from severe ischaemia. <strong>Acute coronary syndrome</strong> is acute ischaemia from a clot in a coronary artery."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Pericarditis can kill through its fluid</strong>: inflammation of the sac with excess fluid, and <strong>fluid compressing the heart is cardiac tamponade</strong> — drained by <strong>pericardiocentesis</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The rhythm words</strong>: <strong>arrhythmia</strong> is any irregularity · <strong>bradycardia</strong> too slow · <strong>fibrillation</strong> fast, uncoordinated quivering — <strong>ventricular fibrillation is life-threatening</strong> and is treated by <strong>defibrillation</strong> · <strong>asystole</strong> is <strong>no heartbeat at all</strong>, treated by CPR."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The blood tests, by what they answer</strong>: <strong>troponin</strong> — two proteins released when <strong>myocardial cells die</strong> · <strong>CRP</strong> — level of <strong>inflammation</strong> · <strong>lipid profile</strong> — cholesterol, triglycerides and their carriers."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The two operations behind the abbreviations</strong>: <strong>PTCA</strong> — percutaneous transluminal coronary angioplasty, <strong>reopening</strong> a narrowed artery · <strong>CABG</strong> — coronary artery bypass graft, <strong>bypassing</strong> an occluded one."
   }
  ],
  "cards": [
@@ -3160,7 +3346,14 @@ SINA.lectures["term1-resp"] = {
     "phon-vs-pleur",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/09.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "An otolaryngologist, also called an ENT physician, treats disorders of the:",
@@ -3823,7 +4016,14 @@ SINA.lectures["term1-resp"] = {
     "disease-vs-procedure",
     "otomy-vs-ostomy"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/10.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Check the correct meanings:",
@@ -3940,7 +4140,14 @@ SINA.lectures["term1-resp"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/25.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "Name the airway the arrow is pointing at.",
@@ -3964,7 +4171,14 @@ SINA.lectures["term1-resp"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/10.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "The arrow marks the structure named by bronch/o. What is it?",
@@ -3988,7 +4202,14 @@ SINA.lectures["term1-resp"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/31.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "Which organ do pneum/o, pneumon/o and pulmon/o refer to, as marked?",
@@ -4060,7 +4281,44 @@ SINA.lectures["term1-resp"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-resp/24.jpg",
+     "lec": "Respiratory system terminology",
+     "n": 24
+    }
+   ]
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The two roots for nose and the three for lung</strong>: <strong>nas/o and rhin/o</strong> nose; <strong>pneum/o, pneumon/o and pulmon/o</strong> lung. Then <strong>pleur/o</strong> pleura, <strong>ox/o</strong> oxygen, <strong>capn</strong> carbon dioxide, <strong>phon/o</strong> voice, <strong>somn/o</strong> sleep, <strong>-pnea</strong> breathing, <strong>-thorax</strong> chest, <strong>-ectasis</strong> stretching."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The breathing words from eupnea outward</strong>: <strong>eupnea</strong> normal · <strong>apnea</strong> temporary absence · <strong>bradypnea</strong> <strong>under about 10 a minute</strong> · <strong>tachypnea</strong> <strong>over about 20</strong> · <strong>Cheyne-Stokes</strong> — rapid shallow breathing alternating with slow breathing or apnea, in coma or near death."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The blood-gas pair</strong>: <strong>hypercapnia</strong> is <strong>too much CO₂</strong> (capn), <strong>hypoxemia</strong> is <strong>too little oxygen</strong> (ox, -emia). <strong>Cyanosis</strong> is the visible sign of the latter."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Name what is in the pleural space</strong>: <strong>pneumothorax</strong> air · <strong>hemothorax</strong> blood · <strong>pyothorax (empyema)</strong> pus · <strong>pleural effusion</strong> excess fluid. <strong>Atelectasis</strong> is the collapsed lung itself (atel = incomplete)."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Tracheostomy against tracheotomy</strong>: <strong>-ostomy</strong> creates a <strong>stoma</strong> for a breathing tube; <strong>-otomy</strong> is only an <strong>incision</strong>. Same rule gives <strong>thoracotomy</strong>, an incision into the chest."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The voice words</strong>: <strong>aphonia</strong> is <strong>loss</strong> of normal speech sounds (a- without); <strong>dysphonia</strong> is <strong>any impairment</strong> — hoarseness, weakness, a boy's voice cracking. And <strong>hemoptysis</strong> is spitting blood."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Pneumoconiosis is named by the dust</strong>: <strong>anthracosis</strong> coal (black lung), <strong>asbestosis</strong> asbestos, <strong>silicosis</strong> silica. And the <strong>Mantoux PPD</strong> test is <strong>read at 48 to 72 hours</strong>."
   }
  ],
  "cards": [
@@ -5475,7 +5733,40 @@ SINA.lectures["term1-gi"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-gi/14.jpg",
+     "lec": "Digestive system terminology",
+     "n": 14
+    }
+   ]
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The doubled roots, Greek and Latin</strong>: mouth <strong>or/o and stomat/o</strong> · tongue <strong>gloss/o and lingu/o</strong> · teeth <strong>dent/o and odont/o</strong> · saliva <strong>ptyal/o and sial/o</strong> · anus and rectum together <strong>proct/o</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The one combining vowel that is not o</strong>: <strong>chol/e</strong> — bile. Hence <strong>cholelithiasis</strong> (gallstones), <strong>cholecystitis</strong> (gallbladder), <strong>cholangitis</strong> (bile vessel), <strong>choledochoplasty</strong> (bile duct)."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The small intestine in order, with its roots</strong>: <strong>duoden/o</strong> first, <strong>jejun/o</strong> second, <strong>ile/o</strong> third — while <strong>enter/o</strong> means the small intestine in general and <strong>col/o, colon/o</strong> the large."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The suffixes this system adds</strong>: <strong>-emesis</strong> vomiting · <strong>-orexia</strong> appetite · <strong>-pepsia</strong> digestion · <strong>-phagia</strong> swallowing · <strong>-megaly</strong> enlargement · <strong>-lith</strong> stone, <strong>-lithiasis</strong> the condition of stones. So <strong>dysphagia is difficult swallowing and dyspepsia difficult digestion</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Peristalsis then chyme</strong>: the <strong>bolus</strong> is moved by <strong>peristalsis</strong>, and gastric juice with churning turns it into <strong>chyme</strong>. Bile is made by the <strong>liver</strong>, stored in the <strong>gallbladder</strong>, coloured by <strong>bilirubin</strong>, and <strong>emulsifies fats</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Jaundice is a sign, not a disease</strong>: yellow skin and eyes from <strong>hyperbilirubinemia</strong>. And <strong>biliary colic</strong> — the “gallbladder attack” — is <strong>right upper quadrant</strong> pain from obstructing gallstones."
   }
  ],
  "cards": [
@@ -6812,7 +7103,14 @@ SINA.lectures["term1-endocrine"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/06.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which gland is indicated by the arrow?",
@@ -6885,6 +7183,32 @@ SINA.lectures["term1-endocrine"] = {
    "level": "recall",
    "sec": "s1",
    "followUps": {}
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>What makes a gland endocrine</strong>: it secretes <strong>directly into the bloodstream</strong> (endocrin = to secrete within), so its hormone reaches the whole body. Together they hold <strong>homeostasis</strong> — home/o constant + -stasis control."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The pituitary answers to the hypothalamus</strong>, and its hormones each name their target: <strong>ACTH</strong> the adrenal cortex, <strong>TSH</strong> the thyroid, <strong>GH</strong> growth, <strong>FSH and LH</strong> the gonads, <strong>prolactin</strong> the breast, <strong>MSH</strong> melanin. <strong>ADH and oxytocin are made in the hypothalamus and only stored and released by the pituitary</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Glucagon against insulin</strong>: <strong>glucagon</strong> from the <strong>alpha</strong> cells when glucose is <strong>low</strong> — the liver turns <strong>glycogen into glucose</strong>; <strong>insulin</strong> from the <strong>beta</strong> cells when glucose is <strong>high</strong> — glucose enters the cells and the surplus is stored as glycogen."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The -emia and -ia suffixes name the disorder</strong>: <strong>hyperglycemia</strong> high blood sugar, <strong>hypoglycemia</strong> low, <strong>hypercalcemia</strong> high calcium. And the three poly- signs of hyperglycaemia: <strong>polydipsia</strong> thirst, <strong>polyphagia</strong> hunger, <strong>polyuria</strong> urination."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Named adrenal and thyroid diseases</strong>: <strong>Cushing's</strong> — <strong>hypercortisolism</strong>, moon face · <strong>Addison's</strong> — <strong>too little cortisol</strong> · <strong>Conn's</strong> — primary <strong>aldosteronism</strong> · <strong>pheochromocytoma</strong> — adrenaline-secreting tumour · <strong>Graves'</strong> — the commonest <strong>hyperthyroidism</strong> · <strong>Hashimoto's</strong> — autoimmune thyroiditis leading to <strong>hypothyroidism</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Diabetes insipidus against diabetes mellitus</strong>: <strong>insipidus</strong> is <strong>too little ADH</strong> (or kidneys not responding) — thirst and polyuria with <strong>normal sugar</strong>; <strong>mellitus</strong> is the glucose disease. The opposite of insipidus is <strong>SIADH</strong>: too much ADH, water retention, <strong>low blood sodium</strong>."
   }
  ],
  "cards": [
@@ -8130,7 +8454,14 @@ SINA.lectures["term1-nervous"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/06.jpg",
+     "lec": "Nervous system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "The arrow on the schematic indicates the:",
@@ -8154,7 +8485,14 @@ SINA.lectures["term1-nervous"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/06.jpg",
+     "lec": "Nervous system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "What is shown at the arrow?",
@@ -8178,7 +8516,14 @@ SINA.lectures["term1-nervous"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/06.jpg",
+     "lec": "Nervous system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Identify the meningeal element at the arrow.",
@@ -8202,7 +8547,14 @@ SINA.lectures["term1-nervous"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/06.jpg",
+     "lec": "Nervous system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which part of the diagram does the arrow point to?",
@@ -8226,7 +8578,14 @@ SINA.lectures["term1-nervous"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/06.jpg",
+     "lec": "Nervous system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "The arrow marks which of these?",
@@ -8250,7 +8609,40 @@ SINA.lectures["term1-nervous"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-nervous/06.jpg",
+     "lec": "Nervous system terminology",
+     "n": 6
+    }
+   ]
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The meninges from outside in</strong>: <strong>dura mater</strong> (hard mother), <strong>arachnoid</strong> (spiderweb), <strong>pia mater</strong> (tender). And the spaces are <strong>gaps, not membranes</strong>: <strong>epidural</strong> outside the dura, <strong>subdural</strong> between dura and arachnoid, <strong>subarachnoid</strong> — which holds the <strong>CSF</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>myel/o is the great ambiguity</strong>: it means <strong>spinal cord or bone marrow</strong>. So <strong>myeloma is a bone marrow tumour</strong> while <strong>myelopathy and myelitis are the spinal cord</strong> — and <strong>myopathy</strong>, with no “el”, is <strong>muscle</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>-phasia is speech, -phagia is swallowing</strong> — one letter apart. So <strong>aphasia</strong> is absence of speech and <strong>dysphagia</strong> difficulty swallowing."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Paresis against plegia</strong>: <strong>-paresis</strong> is <strong>partial</strong> paralysis, <strong>-plegia</strong> is <strong>complete</strong>. With the number prefixes: <strong>hemi-</strong> one half, <strong>quadri-</strong> all four limbs, <strong>para-</strong> alongside."
+  },
+  {
+   "t": "note",
+   "html": "<strong>CSF</strong> is made by capillaries in the <strong>four ventricles</strong>, and is <strong>clear, colourless and watery</strong>; it cools, cushions and nourishes. It is sampled by <strong>lumbar puncture</strong> into the <strong>subarachnoid space</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Neurology against psychiatry</strong>: <strong>neurology</strong> treats diseases of the <strong>brain, cord and peripheral nerves</strong>; <strong>psychiatry</strong> treats <strong>mental, emotional and behavioural</strong> disorders. Both are branches of medicine."
   }
  ],
  "cards": [
@@ -8604,7 +8996,14 @@ SINA.lectures["term1-immune"] = {
     null,
     "lacteal-function"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/05.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "The lymphatic circulatory system is often called the:",
@@ -8633,7 +9032,14 @@ SINA.lectures["term1-immune"] = {
     "lymph-vs-blood",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/06.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Lymphatic capillaries are:",
@@ -8666,7 +9072,14 @@ SINA.lectures["term1-immune"] = {
     "capillary-vs-vessel",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/06.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Lymphatic vessels have valves in order to:",
@@ -8695,7 +9108,14 @@ SINA.lectures["term1-immune"] = {
     "valve-function",
     "valve-function"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/06.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "The lymphatic ducts return filtered lymph to the:",
@@ -8753,7 +9173,14 @@ SINA.lectures["term1-immune"] = {
     "specialist-mixup",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/07.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "In 'immunologist', the root immun means:",
@@ -8782,7 +9209,14 @@ SINA.lectures["term1-immune"] = {
     null,
     "root-mixup"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/07.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "An antigen is:",
@@ -8811,7 +9245,14 @@ SINA.lectures["term1-immune"] = {
     "antigen-definition",
     "antigen-vs-antibody"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/09.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Which are specialised lymphocytes that produce antibodies?",
@@ -8840,7 +9281,14 @@ SINA.lectures["term1-immune"] = {
     "bcell-vs-bacilli",
     "bcell-vs-platelet"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/13.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "An autoimmune disorder is one in which:",
@@ -8898,7 +9346,14 @@ SINA.lectures["term1-immune"] = {
     "tolerance-meaning",
     "tolerance-meaning"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/09.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Which prefix and meaning pairs are correct?",
@@ -8960,7 +9415,14 @@ SINA.lectures["term1-immune"] = {
     null,
     "pathogen-vs-malignant"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/08.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "The suffix '-poiesis' means:",
@@ -9308,7 +9770,14 @@ SINA.lectures["term1-immune"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/06.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Name the structure the arrow marks.",
@@ -9332,7 +9801,14 @@ SINA.lectures["term1-immune"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/06.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which part of the lymphatic pathway is shown at the arrow?",
@@ -9356,7 +9832,14 @@ SINA.lectures["term1-immune"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/06.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "The arrow on the schematic identifies:",
@@ -9380,7 +9863,14 @@ SINA.lectures["term1-immune"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/06.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which element of the immune diagram is at the arrow?",
@@ -9404,7 +9894,14 @@ SINA.lectures["term1-immune"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/09.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "What is happening at the arrow?",
@@ -9428,7 +9925,40 @@ SINA.lectures["term1-immune"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/09.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 9
+    }
+   ]
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>What the immune system defends against, in four</strong>: <strong>pathogens</strong>, <strong>allergens</strong>, <strong>toxins</strong> and <strong>malignant cells</strong> — <strong>first by preventing entry, then by destroying what gets in</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Natural against acquired, active against passive</strong>: <strong>natural</strong> immunity exists <strong>before any contact</strong> with an antigen (the ABO group); <strong>acquired</strong> arises during life — <strong>active</strong> through <strong>vaccination</strong>, <strong>passive</strong> through an <strong>injection of antibodies</strong> (serotherapy)."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three lymphatic functions</strong>: absorb <strong>fats and fat-soluble vitamins</strong> through the <strong>lacteals</strong> · remove tissue waste and help destroy pathogens · <strong>return filtered lymph to the veins at the base of the neck</strong>. Hence “<strong>secondary circulatory system</strong>”."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Three roots one letter apart</strong>: <strong>lymphaden/o</strong> lymph <strong>node</strong>, <strong>lymphangi/o</strong> lymph <strong>vessel</strong>, <strong>lymph/o</strong> the system. So <strong>lymphadenitis</strong> is nodes and <strong>lymphangitis</strong> is vessels."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Angiogenesis is not metastasis</strong>: <strong>angiogenesis</strong> is a tumour <strong>building its own blood supply</strong>; <strong>metastasis</strong> is its <strong>spread to distant sites</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Plasma against serum</strong>: <strong>plasma</strong> is the liquid fraction of blood; <strong>serum is plasma without the coagulation factors</strong>. And a <strong>blast</strong> is a cell <strong>immature in nucleus and cytoplasm</strong>."
   }
  ],
  "cards": [
@@ -10799,7 +11329,14 @@ SINA.lectures["term1-repro"] = {
     null,
     "picture-confusion"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/07.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "What does the arrow indicate?",
@@ -10829,7 +11366,14 @@ SINA.lectures["term1-repro"] = {
     "picture-confusion",
     "picture-confusion"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/07.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Name the element marked in this diagram.",
@@ -10859,7 +11403,14 @@ SINA.lectures["term1-repro"] = {
     "picture-confusion",
     "picture-confusion"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/13.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Which part of the reproductive tract is highlighted?",
@@ -10919,7 +11470,44 @@ SINA.lectures["term1-repro"] = {
     null,
     "picture-confusion"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/07.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 7
+    }
+   ]
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The doubled roots again</strong>: testicle <strong>orch/o, orchid/o, test/o</strong> · ovary <strong>oophor/o, ovari/o</strong> · uterus <strong>hyster/o, metr/o, uter/o</strong> · vagina <strong>vagin/o, colp/o</strong> · vulva <strong>vulv/o, episi/o</strong>. And <strong>salping/o is the fallopian tube</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The uterine layers, outside in</strong>: <strong>perimetrium</strong>, <strong>myometrium</strong> (the muscle), <strong>endometrium</strong> (the lining shed each month). <strong>Endometriosis</strong> is that tissue <strong>outside</strong> the uterine cavity."
+  },
+  {
+   "t": "note",
+   "html": "<strong>-gravida against -para</strong>: <strong>gravida</strong> counts <strong>pregnancies</strong>, <strong>para</strong> counts <strong>births</strong> — so <strong>nulligravida</strong> has never been pregnant and <strong>nullipara</strong> has never given birth."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Where fertilisation and implantation happen are not the same place</strong>: <strong>fertilisation is in the fallopian tube</strong>, then the zygote travels to the uterus for <strong>implantation</strong>. The stages: <strong>zygote</strong> at conception → <strong>embryo</strong> to the <strong>8th week</strong> → <strong>fetus</strong> from the <strong>9th week to birth</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The menstrual terms built on men/o</strong>: <strong>amenorrhea</strong> none for 90 days or more · <strong>dysmenorrhea</strong> painful · <strong>menorrhagia (hypermenorrhea)</strong> <strong>more than 7 days</strong> · <strong>oligomenorrhea</strong> infrequent or scanty · <strong>menometrorrhagia</strong> heavy <strong>at the usual time and between periods</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The sperm numbers</strong>: normal is <strong>20 to 120 million per mL</strong>; <strong>oligospermia</strong> is <strong>below 20 million</strong> and a common cause of male infertility; <strong>azoospermia</strong> is <strong>none at all</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Scrotal swellings, told apart by content</strong>: <strong>hydrocele</strong> fluid · <strong>spermatocele</strong> a cyst <strong>containing sperm</strong> · <strong>varicocele</strong> varicose veins. <strong>Testicular torsion</strong> is the one that is an emergency — sharp scrotal pain."
   }
  ],
  "cards": [
@@ -12178,7 +12766,14 @@ SINA.lectures["term1-msk"] = {
     "picture-confusion",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/05.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Identify the structure highlighted here.",
@@ -12238,7 +12833,14 @@ SINA.lectures["term1-msk"] = {
     "picture-confusion",
     "picture-confusion"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/05.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Name the element marked in this diagram.",
@@ -12298,7 +12900,14 @@ SINA.lectures["term1-msk"] = {
     "picture-confusion",
     "picture-confusion"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-msk/05.jpg",
+     "lec": "Musculoskeletal system terminology",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "The arrow points to which element?",
@@ -12329,6 +12938,32 @@ SINA.lectures["term1-msk"] = {
     "picture-confusion"
    ],
    "followUps": {}
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The long bone, part by part</strong>: <strong>epiphysis</strong> the ends, <strong>spongy bone with red marrow</strong> · <strong>diaphysis</strong> the shaft, compact bone round the <strong>medullary cavity</strong> with <strong>yellow</strong> marrow · <strong>periosteum</strong> outside, <strong>endosteum</strong> inside · <strong>articular cartilage</strong> on the joint surface. <strong>Blood cells are formed in the red marrow of spongy bone</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three spinal curvatures</strong>: <strong>kyphosis</strong> — increased <strong>outward thoracic</strong> curve (humpback) · <strong>lordosis</strong> — increased <strong>forward lumbar</strong> curve (swayback) · <strong>scoliosis</strong> — <strong>sideways</strong>. Their roots are the words themselves: kyph/o hump, lord/o bent backward, scoli/o curved."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Osteoporosis against osteopenia against osteomalacia</strong>: <strong>osteoporosis</strong> is <strong>marked loss of density with more porosity</strong> · <strong>osteopenia</strong> is <strong>thinner than average, at risk but not yet osteoporotic</strong> · <strong>osteomalacia</strong> is <strong>softening</strong> — adult rickets, from vitamin D, calcium or phosphate deficiency."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The surgical suffixes of this system</strong>: <strong>-desis</strong> fusion (arthrodesis) · <strong>-lysis</strong> freeing (neurolysis, tenolysis) · <strong>-synthesis</strong> connection (osteosynthesis) · <strong>-rrhaphy</strong> suture · <strong>-centesis</strong> puncture · <strong>-plasty</strong> reconstruction · <strong>-penia</strong> deficiency."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The graft prefixes</strong>: <strong>auto-</strong> from the <strong>same person</strong> · <strong>allo-</strong> from <strong>another person</strong> · <strong>xeno-</strong> from a <strong>different species</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The fracture names worth knowing</strong>: <strong>closed</strong> skin intact · <strong>open (compound)</strong> with a wound · <strong>comminuted</strong> splintered · <strong>greenstick</strong> bent and partly broken, <strong>mainly in children</strong> · <strong>pathologic</strong> — <strong>weakened bone breaking under normal strain</strong> · <strong>Colles</strong> — the <strong>distal radius</strong>."
   }
  ],
  "cards": [
@@ -13661,7 +14296,14 @@ SINA.lectures["term1-skin"] = {
     "picture-confusion",
     "picture-confusion"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/05.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Which structures are highlighted in this diagram?",
@@ -13691,7 +14333,44 @@ SINA.lectures["term1-skin"] = {
     null,
     "picture-confusion"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-skin/05.jpg",
+     "lec": "Integumentary system terminology",
+     "n": 5
+    }
+   ]
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The skin is the largest organ</strong>, and its functions are <strong>protective covering, waterproofing, immune barrier, touch and vitamin D</strong> — intact skin being the <strong>first line of defence</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The roots, by structure</strong>: skin <strong>cutane/o, dermat/o, derm/o</strong> · <strong>seb/o</strong> sebum · <strong>hidr/o</strong> sweat · <strong>pil/o</strong> hair (also <strong>trich/o</strong>) · <strong>onych/o, ungu/o</strong> nail. <strong>hidr/o is sweat, hydr/o is water</strong> — one letter apart."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three layers</strong>: <strong>epidermis</strong> outer · <strong>dermis</strong> with the glands, follicles and nerves · <strong>subcutaneous</strong> fat."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The lesions, by size and content</strong>: <strong>macule</strong> flat, <strong>under 1 cm</strong> · <strong>papule</strong> raised solid, <strong>under 0.5 cm</strong> · <strong>vesicle</strong> blister <strong>under 0.5 cm</strong> · <strong>bulla</strong> blister <strong>over 0.5 cm</strong> · <strong>pustule</strong> with pus · <strong>wheal</strong> smooth itchy swelling · <strong>crust</strong> dried serum and debris."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The bleeding-into-skin words, by size</strong>: <strong>petechiae</strong> smallest → <strong>purpura</strong> → <strong>ecchymosis</strong> the large irregular bruise. A <strong>hematoma</strong> is <strong>clotted blood swelling the tissue</strong>, and a <strong>cicatrix</strong> is a normal scar."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The onych- family</strong>: <strong>onychomycosis</strong> fungal · <strong>onychocryptosis</strong> ingrown · <strong>onychophagia</strong> nail biting · <strong>paronychia</strong> infection of the <strong>fold around</strong> the nail · <strong>koilonychia</strong> the spoon nail of <strong>iron deficiency</strong> · <strong>clubbing</strong>, from <strong>chronically low oxygen</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The pigment disorders</strong>: <strong>albinism</strong> is <strong>genetic absence</strong> of pigment · <strong>vitiligo</strong> is <strong>destruction of melanocytes</strong> giving white patches · <strong>chloasma (melasma)</strong> is the brown <strong>mask of pregnancy</strong>."
   }
  ],
  "cards": [

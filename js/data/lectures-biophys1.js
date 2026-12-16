@@ -383,7 +383,14 @@ SINA.lectures["biophys1-radioactivity"] = {
     "isomer-as-isotope",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioactivity/13.jpg",
+     "lec": "Radioactivity: general concepts",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "⁶⁰Zn, ⁶⁰Cu and ⁶⁰Ni are grouped together because they share the same:",
@@ -412,7 +419,14 @@ SINA.lectures["biophys1-radioactivity"] = {
     null,
     "isobar-same-N"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioactivity/12.jpg",
+     "lec": "Radioactivity: general concepts",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Iodine-123, iodine-127 and iodine-131 have:",
@@ -478,7 +492,14 @@ SINA.lectures["biophys1-radioactivity"] = {
     "N-equals-A",
     "N-equals-A-plus-Z"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioactivity/03.jpg",
+     "lec": "Radioactivity: general concepts",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "In Bohr's model of the atom:",
@@ -545,7 +566,14 @@ SINA.lectures["biophys1-radioactivity"] = {
     "eV-vs-curie",
     "eV-vs-amu"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioactivity/15.jpg",
+     "lec": "Radioactivity: general concepts",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "One atomic mass unit corresponds to an energy of about:",
@@ -640,7 +668,14 @@ SINA.lectures["biophys1-radioactivity"] = {
     "neutron-massless",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioactivity/19.jpg",
+     "lec": "Radioactivity: general concepts",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "In β⁻ decay:",
@@ -677,7 +712,14 @@ SINA.lectures["biophys1-radioactivity"] = {
     "beta-minus-Z-falls",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioactivity/23.jpg",
+     "lec": "Radioactivity: general concepts",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "Targeted radionuclide therapy with β⁻ emitters includes:",
@@ -1102,7 +1144,14 @@ SINA.lectures["biophys1-radioactivity"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioactivity/33.jpg",
+     "lec": "Radioactivity: general concepts",
+     "n": 33
+    }
+   ]
   },
   {
    "q": "A source has an activity of 10 mCi. In becquerels this is:",
@@ -1131,7 +1180,14 @@ SINA.lectures["biophys1-radioactivity"] = {
     "mCi-x1",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioactivity/33.jpg",
+     "lec": "Radioactivity: general concepts",
+     "n": 33
+    }
+   ]
   },
   {
    "q": "A ⁹⁹ᵐTc dose has an activity of 400 MBq. Its half-life is 6 h. What is its activity 24 h later?",
@@ -1524,6 +1580,40 @@ SINA.lectures["biophys1-radioactivity"] = {
     "law-as-alpha"
    ],
    "followUps": {}
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Disintegration against de-excitation</strong>: in <strong>disintegration</strong> the nucleus has an <strong>excess of nucleons</strong> and becomes a <strong>chemically different atom</strong>; in <strong>de-excitation</strong> it keeps the same Z and A and only <strong>releases excess energy as γ photons</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The four families</strong>: <strong>isotopes</strong> — same <strong>Z</strong> · <strong>isobars</strong> — same <strong>A</strong> · <strong>isotones</strong> — same <strong>N</strong> · <strong>isomers</strong> — the same nucleus in a different <strong>energy state</strong> (⁹⁹ᵐTc and ⁹⁹Tc). Remember that <strong>Z defines the chemical element</strong> and A the physical properties."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Which decay, and why</strong>: <strong>β⁻</strong> — excess of <strong>neutrons</strong>, n → p + e⁻, <strong>Z + 1</strong> · <strong>β⁺</strong> — excess of <strong>protons</strong> <strong>above 1.022 MeV</strong>, <strong>Z − 1</strong> · <strong>electron capture</strong> — excess of protons <strong>below 1.022 MeV</strong>, heavy nuclei, also Z − 1 · <strong>α</strong> — heavy nucleus, <strong>Z − 2 and A − 4</strong> · <strong>γ</strong> — excited nucleus, <strong>Z and A unchanged</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why the β⁺ threshold is exactly 1.022 MeV</strong>: the reaction must create a positron <strong>and</strong> account for an electron, each <strong>0.511 MeV</strong> — so <strong>2 × 0.511</strong>. The positron then <strong>annihilates with an electron into two 0.511 MeV photons at 180°</strong>, and detecting that pair in coincidence <strong>is PET</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The decay law</strong>: <strong>N(t) = N₀e^(−λt)</strong> and <strong>A(t) = A₀e^(−λt)</strong>, with <strong>T = ln2/λ = 0.693/λ</strong>. <strong>λ is independent of physical and chemical conditions and of the atom's age</strong>. After <strong>10 half-lives</strong> the activity is <strong>A₀/1024</strong> — no further exposure risk."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Effective half-life</strong>: <strong>1/Te = 1/Tp + 1/Tb</strong>, so <strong>Te is always shorter than either</strong> — physical decay and biological elimination both remove activity."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Units</strong>: <strong>1 Bq = 1 disintegration per second</strong> (SI) · <strong>1 Ci = 3.7 × 10¹⁰ Bq</strong> · <strong>1 mCi = 37 MBq</strong>. And <strong>1 u ≈ 931 MeV/c²</strong>, the electron being <strong>511 keV</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The molybdenum generator</strong>: <strong>⁹⁹Mo (T = 67 h) → ⁹⁹ᵐTc (T = 6 h)</strong>. Because <strong>the parent's half-life is the longer</strong>, the ratio settles and the daughter <strong>decays with the parent's half-life</strong> — a <strong>transient equilibrium</strong>, which is what lets a hospital milk the generator for days."
   }
  ],
  "cards": [
@@ -2106,7 +2196,14 @@ SINA.lectures["biophys1-interactions"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/03.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Alpha particles:",
@@ -2314,7 +2411,14 @@ SINA.lectures["biophys1-interactions"] = {
     null,
     "alpha-external"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/09.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "An incident electron passing close to a nucleus is deflected and slowed by its field. The energy it loses is emitted as:",
@@ -2343,7 +2447,14 @@ SINA.lectures["biophys1-interactions"] = {
     "bremsstrahlung-as-auger",
     "bremsstrahlung-as-annihilation"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/11.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "X-rays:",
@@ -2452,7 +2563,14 @@ SINA.lectures["biophys1-interactions"] = {
     "HVL-equals-mu",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/15.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Lead has a half-value layer of 1 cm for a γ beam. About what thickness reduces the beam by a factor of 1000?",
@@ -2566,7 +2684,14 @@ SINA.lectures["biophys1-interactions"] = {
     null,
     "photoelectric-as-pair"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/19.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "A 100 keV photon is absorbed by photoelectric effect on a K electron bound with 30 keV. The photoelectron's kinetic energy is:",
@@ -2595,7 +2720,14 @@ SINA.lectures["biophys1-interactions"] = {
     "photoelectron-equals-binding",
     "photoelectron-add-binding"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/19.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "The photoelectric effect:",
@@ -2678,7 +2810,14 @@ SINA.lectures["biophys1-interactions"] = {
     "compton-nucleus",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/21.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "Photon interactions with matter:",
@@ -2944,7 +3083,14 @@ SINA.lectures["biophys1-interactions"] = {
     null,
     "WBC-as-dose-calibrator"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/31.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "In gas ionisation detectors:",
@@ -3048,7 +3194,14 @@ SINA.lectures["biophys1-interactions"] = {
     "chamber-passive",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/40.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 40
+    }
+   ]
   },
   {
    "q": "A thermoluminescent dosimeter gives the dose from:",
@@ -3077,7 +3230,14 @@ SINA.lectures["biophys1-interactions"] = {
     "TLD-as-film",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/42.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 42
+    }
+   ]
   },
   {
    "q": "Which radiation class does the highlighted box describe?",
@@ -3420,6 +3580,44 @@ SINA.lectures["biophys1-interactions"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Directly against indirectly ionising</strong>: <strong>charged particles</strong> (β⁻, β⁺, α, protons, fission fragments) ionise <strong>directly</strong>; <strong>photons (X and γ) and neutrons</strong> ionise <strong>indirectly</strong>, having <strong>no charge</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Where the photons come from</strong>: <strong>X</strong> photons are <strong>electronic</strong> — Bremsstrahlung and fluorescence; <strong>γ</strong> photons are <strong>nuclear</strong>, or come from <strong>annihilation</strong> after β⁺ emission."
+  },
+  {
+   "t": "note",
+   "html": "<strong>LET</strong> = K·q²·n·Z/v² — so it rises with <strong>the square of the charge</strong> and falls with <strong>the square of the velocity</strong>: <strong>doubling the charge at the same speed multiplies LET by four</strong>, and <strong>a slower particle deposits more</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The Bragg peak is the whole argument for particle therapy</strong>: the deposit is <strong>small at the start, maximal and very localised near the end of the range</strong>, then nothing. <strong>Choosing the kinetic energy sets the depth</strong>, so the peak falls on the tumour and spares what lies beyond."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>α particles are harmless outside and dangerous inside</strong>: a <strong>few cm of air, a sheet of paper or the surface layer of skin</strong> stops them — but <strong>inhaled or ingested they keep emitting</strong> into the tissue around them."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Photon attenuation</strong>: <strong>Nₓ = N₀e^(−µx)</strong>, <strong>X½ = ln2/µ</strong>. Attenuation <strong>falls</strong> as photon energy rises and <strong>rises</strong> with the density and Z of the material — which is why <strong>calcified structures attenuate far more than fat, muscle or gas</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three photon interactions</strong>: <strong>photoelectric</strong> — a <strong>strongly bound (K)</strong> electron, the <strong>photon disappears</strong> · <strong>Compton</strong> — a <strong>loosely bound outer</strong> electron, the photon is <strong>scattered with less energy</strong> · <strong>materialisation</strong> — <strong>above 1.022 MeV</strong>, an <strong>electron-positron pair</strong> in the field of a nucleus."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The gas detector by voltage</strong>: <strong>ionisation chamber</strong> (above 200 V) — all charges collected, used for the <strong>dose calibrator</strong> · <strong>proportional counter</strong> (300–1000 V) — surface contamination · <strong>Geiger-Müller</strong> (above 1100 V) — <strong>counts but neither quantifies nor sorts energies</strong>, with a dead time near 200 µs."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Energy resolution decides what you can separate</strong>: <strong>NaI about 5–10%</strong>, <strong>semiconductors about 1%</strong>. Co-57 at <strong>122 keV</strong> and ⁹⁹ᵐTc at <strong>140 keV</strong> overlap when the resolution is poor."
   }
  ],
  "cards": [
@@ -3990,7 +4188,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     null,
     "rad-equals-gray"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/05.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "The equivalent dose to a tissue is the absorbed dose multiplied by:",
@@ -4019,7 +4224,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     "HT-uses-WT",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/06.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "A tissue absorbs 2 mGy of α radiation. Its equivalent dose is:",
@@ -4085,7 +4297,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     "alpha-WR-10",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/07.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "The effective dose is:",
@@ -4114,7 +4333,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     "E-as-HT",
     "E-as-dose-rate"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/08.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Only the lungs, W_T = 0.12, receive an equivalent dose of 50 mSv. The effective dose is:",
@@ -4238,7 +4464,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     "OH-as-enzyme",
     "OH-reductant"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/11.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "After high-LET radiation such as α particles, the radicals formed in water:",
@@ -4400,7 +4633,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     "sugar-lethal",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/20.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "About DNA lesions after irradiation:",
@@ -4434,7 +4674,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     "DSB-repairable",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/20.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Chromosomal aberrations become detectable from a dose of about:",
@@ -4463,7 +4710,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     null,
     "aberrations-threshold"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/22.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "Irradiated cells look normal and keep their functions, but the cell line dies out after one or a few divisions. This is:",
@@ -4492,7 +4746,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     "mitotic-as-indirect",
     "mitotic-as-apoptosis"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/27.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 27
+    }
+   ]
   },
   {
    "q": "Apoptosis after irradiation:",
@@ -4592,7 +4853,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     "neurons-radiosensitive",
     "liver-radiosensitive"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/31.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "About radiosensitivity and the cell cycle:",
@@ -4625,7 +4893,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/32.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "Deterministic effects:",
@@ -4662,7 +4937,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     null,
     "deterministic-latency"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/36.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 36
+    }
+   ]
   },
   {
    "q": "Stochastic effects:",
@@ -4699,7 +4981,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     "stochastic-specific",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/39.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 39
+    }
+   ]
   },
   {
    "q": "A random mutation in a germ cell leads to:",
@@ -4728,7 +5017,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     "germ-as-marrow",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/40.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 40
+    }
+   ]
   },
   {
    "q": "The LD50 for acute whole-body irradiation is about:",
@@ -4786,7 +5082,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     null,
     "dose-too-high"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/37.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "Three weeks after a whole-body exposure, a patient's white cells, red cells and platelets are falling. With specialised care, counts return to normal in 4 to 6 months. The dose was about:",
@@ -4815,7 +5118,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     "dose-too-high",
     "dose-too-high"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/37.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "Which pairings of acute whole-body dose and outcome are correct?",
@@ -4852,7 +5162,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/37.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "Which stage of radiation action does the highlighted step show?",
@@ -5206,6 +5523,44 @@ SINA.lectures["biophys1-radiobiology"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The three dose quantities</strong>: <strong>absorbed dose D</strong> in <strong>gray (J/kg)</strong> — energy per unit mass · <strong>equivalent dose H = D × W_R</strong> in <strong>sievert</strong> — weighted by <strong>the kind of radiation</strong> · <strong>effective dose E = Σ H × W_T</strong> — weighted by <strong>which tissue</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The weighting factors worth memorising</strong>: <strong>W_R</strong> — photons and electrons <strong>1</strong>, protons 5, <strong>α and heavy nuclei 20</strong>, neutrons 5 to 20 by energy. <strong>W_T</strong> — <strong>gonads 0.20</strong>; <strong>red marrow, colon, lung, stomach 0.12</strong> each; bladder, liver, oesophagus, thyroid 0.04; skin, bone surface, brain 0.01."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The timescale of injury</strong>: ionisation at <strong>10⁻¹⁵ s</strong> → free radicals at <strong>10⁻⁵ s</strong> → molecular lesions in seconds to minutes → <strong>cell death in days to weeks</strong> → <strong>cancer and heritable mutations in years</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why water is the main target</strong>: it is about <strong>65% of body mass</strong>, and its radiolysis gives <strong>•OH, a strong oxidant</strong>, and •H, a reductant. <strong>High-LET</strong> radiation packs the ionisations close, so <strong>OH• + OH• gives toxic H₂O₂</strong>; <strong>low-LET</strong> radiation spreads them, and more simply recombine to water."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Oxygen raises radiosensitivity</strong> by forming strong oxidants (O₂•⁻, ROO•). The defences: <strong>superoxide dismutase</strong> turns <strong>O₂•⁻</strong> into H₂O₂ and O₂, then <strong>catalase and peroxidases</strong> break the H₂O₂ down to water."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The DNA lesions, by repairability</strong>: <strong>double-strand break</strong> — <strong>irreparable when the two breaks are opposite</strong>, so cell death · <strong>single-strand break</strong> — usually repaired · base and sugar damage — mutations · <strong>cross-links</strong> — blocked replication. <strong>Chromosomal aberrations are detectable from 0.1 Gy</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Radiosensitivity by tissue and by cycle phase</strong>: <strong>actively dividing and less differentiated cells are the most sensitive</strong> — marrow, spermatogonia, mucosae, basal epidermis; liver, kidney and neurons repair well and show <strong>late</strong> effects. Across the cycle, sensitivity is <strong>highest in M and lowest in S</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Deterministic against stochastic</strong>: <strong>deterministic</strong> — <strong>a threshold</strong>, <strong>severity</strong> rising with dose, early and often reversible · <strong>stochastic</strong> — <strong>no threshold</strong>, <strong>probability</strong> rising with dose, long latency, irreversible. <strong>Somatic</strong> mutations give cancer in the person; <strong>germ-cell</strong> ones give genetic effects in the offspring."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Acute whole-body irradiation, by band</strong>: <strong>under 0.3 Gy</strong> nothing · <strong>1–2</strong> malaise and vomiting at 3 to 6 h · <strong>2–4</strong> the three blood lines fall over 3 weeks · <strong>4–6</strong> marrow aplasia, <strong>LD50 at 4 to 4.5 Gy</strong> · <strong>6–7</strong> gastrointestinal, death without transplant · <strong>above 10</strong> cerebral, <strong>death in 14 to 36 hours</strong>."
   }
  ],
  "cards": [
@@ -5921,7 +6276,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     "ICRP-1921",
     "ICRP-date"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/05.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Which bodies work at the international level?",
@@ -5958,7 +6320,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     null,
     "AMSSNuR-international"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/06.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "The most significant source of radiation exposure for the population is:",
@@ -5987,7 +6356,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     "medical-largest",
     "artificial-largest"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/08.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Natural irradiation comes from:",
@@ -6053,7 +6429,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     "body-Sr90",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/09.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "The average medical exposure per person is about:",
@@ -6082,7 +6465,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     null,
     "medical-as-artificial"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/11.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Which people are occupationally exposed?",
@@ -6305,7 +6695,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     "Sr90-thyroid",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/22.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "Internal contamination is monitored or treated by:",
@@ -6368,7 +6765,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     null,
     "justification-as-zoning"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/27.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 27
+    }
+   ]
   },
   {
    "q": "A referring physician requests a CT scan, but the doctor due to perform it considers it unjustified. Who takes the final decision?",
@@ -6463,7 +6867,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     "extremity-as-whole-body",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/31.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "The annual effective dose limit for the public is:",
@@ -6492,7 +6903,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     "public-as-artificial",
     "public-as-catB"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/31.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "For a pregnant worker, the dose to the abdomen must stay below:",
@@ -6550,7 +6968,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     "supervised-as-controlled",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/32.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "Controls of sources and facilities include checking:",
@@ -6647,7 +7072,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/39.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 39
+    }
+   ]
   },
   {
    "q": "Medical surveillance of exposed workers:",
@@ -6741,7 +7173,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     null,
     "opt-as-cont"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/29.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "Name the principle in the highlighted box.",
@@ -6831,7 +7270,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     "cont-as-lim",
     "cont-as-ext"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/22.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "The box at the arrow refers to:",
@@ -6861,7 +7307,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     null,
     "zone-as-just"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/32.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "A nuclear medicine technician prepares syringes all day. Her expected annual doses are 4 mSv to the whole body and 180 mSv to the fingers. Category A and B are separated at three tenths of the annual limits: 20 mSv whole body and 500 mSv extremities. How should she be classed?",
@@ -7031,6 +7484,36 @@ SINA.lectures["biophys1-radioprotection"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The definition carries the idea</strong>: radiation protection balances <strong>risk against expected benefit</strong> — it does not forbid exposure, it allows the <strong>controlled, justified</strong> use of it."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Where the dose comes from, per year</strong>: <strong>natural is the largest</strong> — cosmic <strong>0.2 mSv at sea level</strong>, soil <strong>0.3–0.5</strong>, body <strong>potassium-40 about 0.25</strong> · <strong>medical about 1 mSv</strong> · <strong>artificial about 0.1 mSv</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three modes of exposure</strong>: <strong>external</strong> — source outside, <strong>no intake</strong>, countered by <strong>time, distance, shielding</strong> · <strong>external contamination</strong> — material <strong>deposited</strong> on surfaces or skin · <strong>internal contamination</strong> — <strong>inhalation, ingestion or wounds</strong>, and the <strong>chemical form decides the organ</strong>: <strong>I-131 to the thyroid, Sr-90 to bone</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three principles</strong>: <strong>justification</strong> — a net benefit, and <strong>a useful exam is one whose result, positive or negative, changes management</strong> · <strong>optimisation</strong> — <strong>ALARA</strong>, as low as reasonably achievable · <strong>limitation</strong> — individual doses below the limits."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The limits</strong>: <strong>category A</strong> workers <strong>20 mSv/year</strong> whole body, 500 to the extremities, 150 to the lens · <strong>category B</strong> 6 / 150 / 45 · <strong>public 1 mSv/year</strong> · <strong>pregnant worker: abdomen below 1 mSv</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Zoning follows the same fractions</strong>: a <strong>controlled</strong> area is where a worker could receive <strong>more than 3/10</strong> of a limit — which is also what defines a <strong>category A</strong> worker — and a <strong>supervised</strong> area where exposure could exceed <strong>1/10</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Who watches</strong>: internationally the <strong>ICRP (founded 1928)</strong>, <strong>UNSCEAR</strong> and the <strong>IAEA</strong>; in Europe <strong>Euratom</strong>; in Morocco the <strong>CNRP</strong> and <strong>AMSSNuR</strong>."
   }
  ],
  "cards": [
@@ -7547,7 +8030,14 @@ SINA.lectures["biophys1-optics"] = {
     "index-water",
     "index-inverted"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-optics/10.jpg",
+     "lec": "Geometrical optics applied to vision",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Refractive indices :",
@@ -8735,7 +9225,14 @@ SINA.lectures["biophys1-optics"] = {
     "diagram-box",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-optics/21.jpg",
+     "lec": "Geometrical optics applied to vision",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "Name the box the arrow points to.",
@@ -9056,6 +9553,40 @@ SINA.lectures["biophys1-optics"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The two formulas of a diopter</strong>: <strong>n₁ sin i₁ = n₂ sin i₂</strong> for the direction, and <strong>P = (n₂ − n₁)/r</strong> for the power, in <strong>dioptres</strong>. <strong>Positive is converging, negative is diverging</strong>, and <strong>n = c/v</strong> — the higher the index, the slower the light and the stronger the bending."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The eye's power adds up to 64 D at rest</strong>: anterior cornea <strong>+48</strong>, posterior cornea <strong>−6</strong>, anterior lens <strong>+8</strong>, posterior lens <strong>+14</strong>. <strong>Most of the eye's power is the air-cornea interface, not the lens</strong> — but <strong>only the lens can change</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Accommodation, in order</strong>: the <strong>ciliary muscle contracts</strong> → the <strong>zonular fibres relax</strong> → the <strong>lens becomes more convex</strong> and its power rises. It is needed because <strong>the retina is fixed</strong>, so near vision demands more power."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The two conjugate points</strong>: the <strong>punctum remotum</strong> — clear <strong>without</strong> accommodation, <strong>at infinity in the normal eye</strong> — and the <strong>punctum proximum</strong> — the closest sharp point <strong>with maximal</strong> accommodation, about <strong>10 cm in a young child and 25 cm in an adult</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Presbyopia</strong> is amplitude of accommodation <strong>below 4 D</strong>, from <strong>hardening of the lens</strong>, pushing the near point <strong>beyond 25 cm</strong>; it is corrected with <strong>converging lenses</strong> and <strong>appears later in myopes</strong>, whose over-powerful eye is already suited to near work."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Myopia against hyperopia</strong>: <strong>myopia</strong> — image <strong>in front of</strong> the retina, eye <strong>too powerful or too long</strong>, far point <strong>real</strong> at a finite distance, corrected by a <strong>diverging</strong> lens · <strong>hyperopia</strong> — image <strong>behind</strong>, eye <strong>not powerful enough or too short</strong>, far point <strong>virtual, behind the eye</strong>, <strong>always accommodating</strong>, corrected by a <strong>converging</strong> lens."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Amblyopia is a deadline, not just a diagnosis</strong>: when diplopia persists the brain <strong>suppresses the deviating eye</strong>. It is <strong>treatable before age 6 and irreversible after about 10</strong>, and <strong>glasses alone cannot restore it</strong> — treat the strabismus and <strong>patch the healthy eye</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Acuity and astigmatism</strong>: <strong>VA = 1/α</strong> with α in minutes, so <strong>1′ = 10/10</strong> and 5′ = 2/10. <strong>Astigmatism</strong> is loss of rotational symmetry, <strong>most often corneal</strong>: the rays focus along <strong>two focal lines</strong> rather than a point, corrected by a <strong>cylindrical</strong> lens, or a <strong>spherocylindrical</strong> one when neither line reaches the retina."
   }
  ],
  "cards": [
@@ -10709,7 +11240,14 @@ SINA.lectures["biophys1-hearing"] = {
     "diagram-box",
     "diagram-box"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing/14.jpg",
+     "lec": "Biophysics of hearing",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "What does the arrowed box stand for?",
@@ -10799,7 +11337,14 @@ SINA.lectures["biophys1-hearing"] = {
     "diagram-box",
     "diagram-box"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing/24.jpg",
+     "lec": "Biophysics of hearing",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "Identify the box marked by the arrow.",
@@ -10829,7 +11374,14 @@ SINA.lectures["biophys1-hearing"] = {
     null,
     "diagram-box"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing/24.jpg",
+     "lec": "Biophysics of hearing",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "Which stage of the chain does the arrow mark?",
@@ -10921,7 +11473,14 @@ SINA.lectures["biophys1-hearing"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing/31.jpg",
+     "lec": "Biophysics of hearing",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "After a long aminoglycoside course, a man has a profound loss in both ears with air and bone thresholds equally raised. A powerful hearing aid gives him loud noise but almost no speech. Why might a cochlear implant help where the aid failed?",
@@ -11030,6 +11589,36 @@ SINA.lectures["biophys1-hearing"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The decibel scale and what it feels like</strong>: <strong>dB = 20·log₁₀(P/P_ref)</strong> with <strong>P_ref = 20 µPa</strong>. <strong>+10 dB is ten times the intensity but only about twice as loud</strong>; +20 dB is <strong>100× the intensity, about four times as loud</strong> — the <strong>Weber-Fechner</strong> compression."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Intensity goes as the square of the pressure</strong>, so <strong>doubling the pressure gives four times the intensity</strong>. And <strong>SPL is physical, loudness is perceptual</strong>: at 60 dB a 3 kHz tone sounds louder than a 50 Hz one."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why the ear peaks at 2 to 4 kHz</strong>: the <strong>ear canal resonates near 2.5 to 3 kHz</strong> — exactly the band of the <strong>speech consonants</strong>. The <strong>pinna</strong> filters by direction (HRTF), which is how the brain tells above from below and front from back."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The middle ear exists for impedance matching</strong>: without it about <strong>99% of the energy would be reflected</strong> at the air-fluid boundary. The <strong>malleus → incus → stapes</strong> lever raises the pressure about <strong>22×</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Tonotopy</strong>: the <strong>base</strong> of the basilar membrane is <strong>stiff and narrow</strong> — <strong>high</strong> frequencies; the <strong>apex</strong> is <strong>floppy and wide</strong> — <strong>low</strong> frequencies. And in the organ of Corti the <strong>inner</strong> hair cells <strong>detect</strong> while the <strong>outer</strong> ones <strong>amplify and fine-tune</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The air-bone comparison is the whole audiogram</strong>: <strong>air down, bone normal</strong> → <strong>conductive</strong>, the lesion <strong>before the cochlea</strong> (wax, otitis media, otosclerosis); <strong>both down equally</strong> → <strong>sensorineural</strong>, cochlea or nerve (noise, presbycusis, aminoglycosides); both components → <strong>mixed</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Hearing aid against cochlear implant</strong>: the <strong>aid</strong> boosts the poorly heard frequencies and <strong>needs a partly functional cochlea</strong> — mild to moderate sensorineural loss; the <strong>implant</strong> <strong>bypasses the destroyed hair cells</strong> and stimulates the auditory nerve directly."
   }
  ],
  "cards": [

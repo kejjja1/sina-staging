@@ -615,7 +615,14 @@ SINA.lectures["physics1-units"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-units/08.jpg",
+     "lec": "Quantities, units and measurement uncertainties",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Which dimensional formula corresponds to a force?",
@@ -960,7 +967,14 @@ SINA.lectures["physics1-units"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-units/08.jpg",
+     "lec": "Quantities, units and measurement uncertainties",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "A concentration C = n / V is calculated from n = 0.20 ± 0.01 mol and V = 2.0 ± 0.04 L. What is the absolute uncertainty of C?",
@@ -1246,7 +1260,14 @@ SINA.lectures["physics1-units"] = {
     "prefix-factor-swap",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-units/15.jpg",
+     "lec": "Quantities, units and measurement uncertainties",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "100 mL of water at 25 °C is mixed with 200 mL of water at 25 °C. What does the mixture have?",
@@ -1317,7 +1338,14 @@ SINA.lectures["physics1-units"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-units/08.jpg",
+     "lec": "Quantities, units and measurement uncertainties",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "The concentration of a solute is 0.5 mol·L⁻¹ on one side of a membrane and 0.1 mol·L⁻¹ on the other, across a thickness of 2 mm. What is the size of the concentration gradient?",
@@ -1478,7 +1506,14 @@ SINA.lectures["physics1-units"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-units/08.jpg",
+     "lec": "Quantities, units and measurement uncertainties",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Which measurement is NOT affected by measurement imprecision, according to the lecture?",
@@ -1573,6 +1608,32 @@ SINA.lectures["physics1-units"] = {
     "measured-as-uncertainty"
    ],
    "followUps": {}
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The seven base quantities and their dimensions</strong>: length <strong>L</strong>, mass <strong>M</strong>, time <strong>T</strong>, current <strong>I</strong>, temperature <strong>θ</strong>, amount of substance <strong>N</strong>, luminous intensity <strong>J</strong>. Every derived dimension is built from these — and a <strong>dimensional equation is how you check a formula is homogeneous</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The four dimensions worth knowing cold</strong>: velocity <strong>L·T⁻¹</strong> · force <strong>M·L·T⁻²</strong> · energy and work <strong>M·L²·T⁻²</strong> · pressure <strong>M·L⁻¹·T⁻²</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Extensive against intensive</strong>: <strong>extensive</strong> quantities <strong>depend on the amount of matter and are additive</strong> (mass, volume); <strong>intensive</strong> ones are <strong>neither</strong> (temperature, density). <strong>Mix 100 mL and 200 mL at 25 °C: the volume adds to 300 mL, the temperature stays 25 °C</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Systematic against random error</strong>: <strong>systematic</strong> is <strong>always in the same direction</strong>, comes from the <strong>instrument</strong>, and is <strong>removed by recalibration</strong>; <strong>random</strong> varies unpredictably, comes from the <strong>experimenter</strong>, and is <strong>never eliminated</strong> — only reduced by repeating and expressed as the uncertainty."
+  },
+  {
+   "t": "note",
+   "html": "<strong>How uncertainties propagate</strong>: <strong>absolute</strong> uncertainties add for <strong>addition and subtraction</strong> (ΔS = ΔA + ΔB, <strong>even for a difference</strong>); <strong>relative</strong> uncertainties add for <strong>multiplication and division</strong> (ΔP/P = ΔA/A + ΔB/B)."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Getting ΔA for a direct measurement</strong>: it is either the <strong>smallest graduation</strong> of the instrument or, from n repeats, <strong>the largest deviation from the mean</strong>. The <strong>relative</strong> uncertainty ΔA/A has <strong>no unit</strong> and is given as a percentage."
   }
  ],
  "cards": [
@@ -2128,7 +2189,14 @@ SINA.lectures["physics1-states"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-states/09.jpg",
+     "lec": "Physical states of matter",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "A major function of water evaporation from the body (via perspiration and breathing) is its role in:",
@@ -2667,7 +2735,14 @@ SINA.lectures["physics1-states"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-states/20.jpg",
+     "lec": "Physical states of matter",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Which states of matter have a determinate volume?",
@@ -2839,7 +2914,14 @@ SINA.lectures["physics1-states"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-states/07.jpg",
+     "lec": "Physical states of matter",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "A plasma-like aqueous solution has an osmolality of 0.5 mol/kg. Taking K = 1.86 for water, by how much does its freezing point fall below that of the pure solvent?",
@@ -3155,6 +3237,36 @@ SINA.lectures["physics1-states"] = {
    "level": "recall",
    "sec": "s1",
    "followUps": {}
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>A state is a competition</strong>: <strong>attractive forces that gather the particles against thermal agitation that disperses them</strong>. <strong>The molecules are identical in all three states — only their interactions differ</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The four intermolecular forces, by their distance law</strong>: <strong>Coulomb</strong> between ions, <strong>F = kqq′/εd²</strong> · <strong>Van der Waals</strong> between neutral dipoles, <strong>F = k/r⁷</strong>, very short range · <strong>ion-dipole</strong>, which is <strong>solvation</strong> (hydration in water) · <strong>Pauli repulsion</strong>, <strong>F = k/r¹³</strong>, because electron clouds cannot interpenetrate."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The dielectric constant decides whether ions separate</strong>: water's <strong>ε = 78.5</strong> makes the attraction weak, so <strong>ions dissociate</strong>; ethanol's <strong>ε = 24.3</strong> leaves them <strong>about 3.2 times more strongly attracted</strong>, so they stay grouped."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Boiling against evaporation</strong>: <strong>boiling</strong> is <strong>brutal and fast, with bubbles throughout the liquid</strong>, at a temperature set by the pressure; <strong>evaporation</strong> is <strong>slow, at the surface only, with no bubbles</strong>. And <strong>sublimation</strong> goes solid straight to gas, <strong>endothermic</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The two colligative laws</strong>: <strong>cryoscopic depression Δθ = K × osmolality</strong> with <strong>K = 1.86</strong> for water — this is <strong>how the osmolality of a biological fluid is measured</strong>; <strong>ebulliometric elevation</strong> with <strong>Ke = 0.52</strong>. <strong>A solution freezes below and boils above its pure solvent</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>During a change of state the temperature does not move</strong>: while solid and liquid coexist it stays at the substance's own value (<strong>0 °C for water at 1 atm</strong>) and rises again only once the liquid is alone. <strong>Superfusion</strong> is a liquid cooled below its freezing point that has not frozen yet."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Humans are homeotherms</strong>, and the heat leaves by evaporation: about <strong>500 to 800 mL a day through perspiration</strong> and <strong>250 to 300 mL through breathing</strong> — more in heat or exercise, hence rehydration."
   }
  ],
  "cards": [
@@ -3761,7 +3873,14 @@ SINA.lectures["physics1-water"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-water/04.jpg",
+     "lec": "Biophysics of water and solutions",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "When measuring the volume of a fluid compartment in the body using the dilution principle, a good tracer must possess which property?",
@@ -4008,7 +4127,14 @@ SINA.lectures["physics1-water"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-water/04.jpg",
+     "lec": "Biophysics of water and solutions",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Ice floats on liquid water because the density of ice is:",
@@ -4264,7 +4390,14 @@ SINA.lectures["physics1-water"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-water/04.jpg",
+     "lec": "Biophysics of water and solutions",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "A biological solution contains 100 mmol/L of Na⁺, 100 mmol/L of Cl⁻ and 50 mmol/L of glucose. What is its osmolarity?",
@@ -4498,7 +4631,14 @@ SINA.lectures["physics1-water"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-water/04.jpg",
+     "lec": "Biophysics of water and solutions",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Which statements about a supersaturated solution are correct?",
@@ -4718,7 +4858,14 @@ SINA.lectures["physics1-water"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-water/04.jpg",
+     "lec": "Biophysics of water and solutions",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "What effect does electrolytic dissociation of a salt such as NaCl have on water?",
@@ -4747,7 +4894,44 @@ SINA.lectures["physics1-water"] = {
     "dissociation-neutral",
     "conductivity-direction"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-water/31.jpg",
+     "lec": "Biophysics of water and solutions",
+     "n": 31
+    }
+   ]
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The water compartments, as shares of body weight</strong>: <strong>total 60 to 65%</strong> (about <strong>75% in infants</strong>) · <strong>intracellular about 40%</strong> · <strong>extracellular about 20%</strong>, of which <strong>interstitial 15.5%</strong> and <strong>plasma 4.5%</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why water does what it does</strong>: <strong>polar covalent bonds</strong> and <strong>hydrogen bonds</strong> give it an <strong>exceptionally high dielectric constant (78.5)</strong> — hence a universal solvent — a <strong>very high specific heat (4.184 J/g·°C)</strong>, a <strong>high surface tension (72 mN/m)</strong>, and <strong>ice less dense than liquid (0.91 against 1 g/cm³), so it floats</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Molarity against molality</strong>: <strong>molarity</strong> is moles per litre <strong>of solution</strong> — summed over solutes it gives <strong>osmolarity</strong>; <strong>molality</strong> is moles per kg <strong>of solvent</strong> — summed it gives <strong>osmolality</strong>, which is what the cryoscopic method measures."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Equivalents</strong>: <strong>C_Eq = molarity × valence</strong>, so <strong>1 mol of Na⁺ = 1 Eq but 1 mol of Ca²⁺ = 2 Eq</strong>. <strong>Electroneutrality</strong> — total anionic Eq = total cationic Eq — is how an unknown ion is found."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Strong against weak electrolyte</strong>: <strong>strong</strong> dissociates <strong>completely</strong> (HCl, NaOH, NaCl), giving many ions and high conductivity; <strong>weak</strong> only <strong>partially</strong> (acetic acid, H₂CO₃, NH₃). The <strong>degree of dissociation α</strong> depends on solute, solvent, temperature and concentration."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Supersaturation is metastable</strong>: made by dissolving hot then cooling, it holds more than the solubility limit — and <strong>a single added crystal makes the excess crystallise at once</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The dilution principle measures a compartment</strong>: <strong>C₁V₁ = C₂V₂, so V₂ = C₁V₁/C₂</strong>. A good tracer <strong>spreads evenly, does not leave the compartment, is not metabolised, and does not change the volume</strong> — <strong>deuterated water</strong> for total body water, <strong>⁵¹Cr- or ⁵⁹Fe-labelled red cells</strong> for the vascular compartment."
   }
  ],
  "cards": [
@@ -5379,7 +5563,14 @@ SINA.lectures["physics1-gases"] = {
     "hydrostatic-calc",
     "hydrostatic-calc"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-gases/07.jpg",
+     "lec": "Biophysics of the gaseous state",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "A blood vessel has an inside pressure of 8 mmHg and an outside pressure of 12 mmHg. What is its transmural pressure and the consequence?",
@@ -5517,7 +5708,14 @@ SINA.lectures["physics1-gases"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-gases/11.jpg",
+     "lec": "Biophysics of the gaseous state",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "A gas of 3 L at 27 °C is heated at constant pressure to 177 °C. Taking 0 °C as 273 K, what is its new volume?",
@@ -5987,7 +6185,14 @@ SINA.lectures["physics1-gases"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-gases/14.jpg",
+     "lec": "Biophysics of the gaseous state",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "If the temperature of a liquid increases, the solubility coefficient of a gas in it:",
@@ -6378,6 +6583,36 @@ SINA.lectures["physics1-gases"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The pressure conversions</strong>: <strong>1 mmHg = 133.3 Pa</strong> and <strong>1 atm = 760 mmHg ≈ 101 kPa ≈ 10 m of water ≈ 1 bar</strong>. Under water the pressure <strong>rises by about 1 atm every 10 m</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Pascal's law has three parts</strong>: at a point the pressure is <strong>the same in all directions</strong>; on a <strong>horizontal plane</strong> it has the same value; and it <strong>increases linearly with depth, ΔP = ρgΔh</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Transmural pressure</strong> = inside minus outside. <strong>Positive distends</strong> a vessel or alveolus; <strong>negative or zero can let it collapse</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The gas laws by what is held constant</strong>: <strong>Boyle-Mariotte</strong> (n, T) — <strong>PV constant</strong> · <strong>Charles</strong> (n, P) — V linear in T · <strong>Gay-Lussac</strong> (n, V) — <strong>P/T constant</strong>. The state equation is <strong>PV = nRT with R = 8.314 J·mol⁻¹·K⁻¹</strong>, and <strong>1 mol occupies 22.4 L at 1 atm and 0 °C</strong>. A gas is <strong>perfect at low pressure or high temperature</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Partial pressure</strong>: <strong>Pᵢ = xᵢ × P</strong> — the pressure the gas would have if it alone filled the volume. And the <strong>composition by volume equals the molar fraction</strong>, since both reduce to nᵢ/n."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Henry's law</strong>: the dissolved amount is <strong>proportional to the partial pressure above the liquid</strong>, <strong>Cᵢ = aᵢPᵢ</strong> — and <strong>the solubility coefficient falls as temperature rises</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Why divers decompress in stages</strong>: descending raises the partial pressures and more gas dissolves. <strong>A slow ascent lets it leave through the lung with no bubbles; a fast one makes bubbles in the blood — gas embolism</strong>. Hence stops, and a hyperbaric chamber near the site."
   }
  ],
  "cards": [
@@ -6987,6 +7222,13 @@ SINA.lectures["physics1-energetics"] = {
     "work-fluid-formula",
     null,
     "unit-conversion"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-energetics/11.jpg",
+     "lec": "Energetics: work, potentials and chemical potential",
+     "n": 11
+    }
    ]
   },
   {
@@ -7650,7 +7892,14 @@ SINA.lectures["physics1-energetics"] = {
     "gravitational potential"
    ],
    "level": "recall",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physics1-energetics/15.jpg",
+     "lec": "Energetics: work, potentials and chemical potential",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "The arrow points to which quantity?",
@@ -7742,7 +7991,14 @@ SINA.lectures["physics1-energetics"] = {
     "fundamental property of potentials"
    ],
    "level": "recall",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physics1-energetics/14.jpg",
+     "lec": "Energetics: work, potentials and chemical potential",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "The arrow marks which relation?",
@@ -7766,6 +8022,28 @@ SINA.lectures["physics1-energetics"] = {
    ],
    "level": "recall",
    "sec": "s1"
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Work is algebraic</strong>: <strong>dW = F·dl·cos α</strong>, so it is <strong>positive below 90°, zero at 90°, and negative (resistive) above</strong>. A 40 N braking force over 5 m is <strong>−200 J</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>For a fluid the work is PdV</strong>: the force on a surface is <strong>F = PS</strong> and S·dl = dV. With the convention <strong>W = −ΔE</strong>, a <strong>spontaneous</strong> process does <strong>positive</strong> work and the system <strong>loses</strong> energy."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The one rule that governs every potential</strong>: <strong>any spontaneous displacement lowers the potential energy</strong>; a movement that raises it <strong>needs external energy</strong>. And <strong>the potential difference ΔY = ΔE/X does not depend on how much matter is moved</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The chemical potential, case by case</strong>: perfect gas <strong>µ = µ₀ + RT ln P</strong> · gas in a mixture at constant P, <strong>µᵢ = µ + RT ln Xᵢ</strong> · solute, <strong>µᵢ = µ₀ᵢ + RT ln Xᵢ</strong> · <strong>dilute</strong> solute, <strong>µᵢ = µ₀ᵢ + RT ln Cᵢ</strong>. So <strong>doubling the fraction adds RT ln 2, and a tenfold rise in concentration adds RT ln 10</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>An ion needs an electrochemical potential</strong>, because its chemical potential is in <strong>J/mol</strong> and its electrical one in <strong>J/C</strong> — <strong>the common quantity is energy</strong>. Per mole it is <strong>µᵢ + V·zᵢq₀</strong>; per coulomb, <strong>V + µᵢ/(zᵢq₀)</strong>."
   }
  ],
  "cards": [
@@ -8117,7 +8395,14 @@ SINA.lectures["physics1-viscosity"] = {
     null,
     "newton-vs-units"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/08.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Which law is at the arrow?",
@@ -8147,7 +8432,14 @@ SINA.lectures["physics1-viscosity"] = {
     "newton-vs-einstein",
     "newton-vs-einstein"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/15.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "The arrow in the figure marks which fluid?",
@@ -8244,7 +8536,14 @@ SINA.lectures["physics1-viscosity"] = {
     "newton-formula",
     "newton-formula"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/07.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Two layers of area 0.5 m² are 0.01 m apart and differ in velocity by 0.1 m/s. If η = 2 × 10⁻³ Pa·s, the friction force is:",
@@ -8273,7 +8572,14 @@ SINA.lectures["physics1-viscosity"] = {
     "newton-calculation",
     "newton-calculation"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/07.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "If the distance dx between two layers is doubled, with S, dv and η unchanged, the friction force:",
@@ -8331,7 +8637,14 @@ SINA.lectures["physics1-viscosity"] = {
     "unit-dimensions",
     "unit-dimensions"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/08.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "The pascal-second replaced which earlier SI name for the unit of viscosity?",
@@ -8360,7 +8673,14 @@ SINA.lectures["physics1-viscosity"] = {
     null,
     "unit-names"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/08.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Honey has a viscosity of about 10 Pa·s at 20 °C. In poise this is about:",
@@ -8389,7 +8709,14 @@ SINA.lectures["physics1-viscosity"] = {
     "unit-conversion",
     "unit-conversion"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/08.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Honey has η ≈ 10 Pa·s and water η ≈ 10⁻³ Pa·s at 20 °C. Honey is about how many times more viscous?",
@@ -8513,7 +8840,14 @@ SINA.lectures["physics1-viscosity"] = {
     null,
     "macromolecule-vs-suspension"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/19.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "A suspension of spheres with k = 2.6 has relative volume φ = 0.50 in a solvent of viscosity 2 × 10⁻³ Pa·s. Its viscosity by Einstein's law is:",
@@ -8542,7 +8876,14 @@ SINA.lectures["physics1-viscosity"] = {
     "einstein-calculation",
     "einstein-calculation"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/15.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "In Einstein's law, the shape coefficient k increases with the particle's:",
@@ -8571,7 +8912,14 @@ SINA.lectures["physics1-viscosity"] = {
     "einstein-k",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/15.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Which of these raise blood viscosity? Choose all that apply.",
@@ -8637,7 +8985,14 @@ SINA.lectures["physics1-viscosity"] = {
     null,
     "temperature-viscosity"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/18.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "In η_plasma = η_water·(1 + kφ), the relative volume φ is that of the:",
@@ -8724,7 +9079,14 @@ SINA.lectures["physics1-viscosity"] = {
     "non-newtonian-blood",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/21.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "Why does honey flow more slowly than water under the same pressure and temperature?",
@@ -8870,6 +9232,32 @@ SINA.lectures["physics1-viscosity"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Newton's law of viscosity</strong>: <strong>F = η·S·dv/dx</strong> — proportional to the area and the <strong>velocity gradient</strong>, inversely to the separation. The dimension of η is <strong>M·L⁻¹·T⁻¹</strong>, the unit the <strong>pascal-second</strong>, and <strong>1 Pa·s = 10 poise</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Temperature always lowers viscosity</strong> in a pure gas or liquid. At 20 °C water is about <strong>10⁻³ Pa·s</strong> and honey about <strong>10 Pa·s</strong> — <strong>ten thousand times more viscous</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Einstein's law</strong>: <strong>η = η₀(1 + kφ)</strong>, where <strong>φ</strong> is the relative volume of the particles and <strong>k rises with asymmetry</strong> — <strong>2.6 for a sphere, over 1000 for a linear macromolecule</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Blood viscosity is written from Einstein's law</strong>: since red cells are near-spherical (k = 2.6) and <strong>φ is the haematocrit</strong>, <strong>η_blood = η_plasma(1 + 2.6·Ht)</strong>. So it <strong>rises in polycythaemia and falls in anaemia</strong> — and <strong>rises when the temperature falls</strong>, which is why circulation is poor in cold extremities."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Plasma viscosity rises in inflammation</strong>, because the <strong>linear macromolecules (fibrinogen, α₂-globulin)</strong> increase — and <strong>k rises steeply with asymmetry</strong>, so a little linear protein does a lot."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Blood is non-Newtonian</strong>: <strong>at low flow the red cells agglomerate reversibly into rouleaux</strong>, which <strong>raises k by raising asymmetry</strong>; faster flow breaks them up. So <strong>the velocity itself changes the viscosity</strong>."
   }
  ],
  "cards": [
@@ -10273,7 +10661,40 @@ SINA.lectures["physics1-migration"] = {
     "diffusion"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physics1-migration/03.jpg",
+     "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
+     "n": 3
+    }
+   ]
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Stokes' law</strong>: the drag is <strong>R = −kηv</strong>, and for a sphere <strong>R = −6πrηv</strong> — <strong>proportional to viscosity and velocity</strong>. It grows with velocity until it balances the driving force, after which <strong>the speed is constant</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The sedimentation driving force is the apparent weight</strong> — weight minus Archimedes' thrust: <strong>F = ⁴⁄₃πr³g(ρₛ − ρ₀)</strong>. Balancing it against the drag shows the limit velocity <strong>rises with r² and with the density difference, and falls with viscosity</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The ESR</strong> is the <strong>height of plasma freed of red cells after one hour</strong>, with a two-hour control. <strong>Normally below 10 mm at the first hour</strong>, raised in infection and inflammation."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Centrifugation replaces g with γ = ω²R</strong>, which can be far larger — 100 rad/s at 0.1 m already gives <strong>1000 m/s²</strong>, about 100 g."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Fick's laws</strong>: <strong>Φ = −D·S·dC/dx</strong> for solutes and <strong>−D·S·dP/dx</strong> for gases — <strong>the minus sign because flow runs down the gradient</strong>. D depends on the particle and the viscosity, hence on temperature; its unit is <strong>m²·s⁻¹</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>CO₂ is about 20 times more soluble than O₂</strong>, so in a diffusion disorder <strong>the blood CO₂ is affected later than the oxygen</strong> — oxygen fails first."
   }
  ],
  "cards": [
@@ -10428,7 +10849,7 @@ SINA.lectures["physics1-diffusion"] = {
   "Diffusion: concentration or partial pressure gradient (Fick).",
   "Convection: Φ = K·S·(P₁ − P₂).",
   "Electrical migration: potential gradient; electrochemical: both.",
-  "Equilibrium potential (Nernst): E = (RT/zF) ln(C₁/C₂).",
+  "Equilibrium potential (Nernst): V₁ − V₂ = (RT/zF)·ln(C₂/C₁).",
   "Donnan: impermeant macro-ions unbalance small ions.",
   "Diffusion potential: ions with different mobilities."
  ],
@@ -10607,7 +11028,14 @@ SINA.lectures["physics1-diffusion"] = {
     "diffusion-vs-migration",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-diffusion/08.jpg",
+     "lec": "Membranes and simple elementary phenomena",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Identify the box the arrow points to.",
@@ -10881,7 +11309,14 @@ SINA.lectures["physics1-diffusion"] = {
     null,
     "membrane-types"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-diffusion/05.jpg",
+     "lec": "Membranes and simple elementary phenomena",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "A membrane lets water through and holds back every dissolved substance, ions included. It is a:",
@@ -10910,7 +11345,14 @@ SINA.lectures["physics1-diffusion"] = {
     "membrane-types",
     "membrane-types"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-diffusion/05.jpg",
+     "lec": "Membranes and simple elementary phenomena",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Which of these transfers across a cell membrane are passive? Choose all that apply.",
@@ -10944,7 +11386,14 @@ SINA.lectures["physics1-diffusion"] = {
     "passive-vs-active",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-diffusion/06.jpg",
+     "lec": "Membranes and simple elementary phenomena",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Two compartments hold the same solution. With K·S = 2 in arbitrary units, the hydrostatic pressures are P1 = 30 mmHg and P2 = 10 mmHg. The convective flow from 1 to 2 is:",
@@ -11060,7 +11509,14 @@ SINA.lectures["physics1-diffusion"] = {
     "charge-separation",
     "charge-separation"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-diffusion/15.jpg",
+     "lec": "Membranes and simple elementary phenomena",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "In the one-permeant-ion membrane, why does net H⁺ flow stop?",
@@ -11498,6 +11954,36 @@ SINA.lectures["physics1-diffusion"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The two membrane constants</strong>: <strong>Dᵢ = RT·uᵢ</strong>, proportional to mobility, and <strong>permeability Pᵢ = Dᵢ/d</strong>, which <strong>falls as the membrane thickens</strong>, in m/s."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three membrane types, by what they let through</strong>: <strong>hemipermeable (semipermeable)</strong> — <strong>solvent only</strong> · <strong>dialysis</strong> — solvent, <strong>small molecules and ions</strong>, holding back macromolecules · <strong>selective</strong> — certain ions or molecules, each with its own mobility."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The passive phenomena, by their driving force</strong>: <strong>simple diffusion</strong> — a <strong>concentration</strong> difference · <strong>simple convection</strong> — a <strong>hydrostatic pressure</strong> difference, solvent and solutes moving <strong>together</strong> · <strong>electrical migration</strong> — a <strong>potential</strong> difference · <strong>electrochemical migration</strong> — both at once."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The equilibrium potential, and what it does not need</strong>: when only H⁺ can cross, it diffuses, <strong>its anions cannot follow</strong>, and an <strong>electrical double layer</strong> builds until the potential balances the gradient. <strong>Net flow stops while the concentrations stay unequal, and no ATP is involved</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Nernst</strong>: <strong>V₁ − V₂ = (RT/zF)·ln(C₂/C₁)</strong>, with <strong>F = 96,485 C/mol</strong>. It is <strong>proportional to absolute temperature and inversely proportional to the valence</strong>, so <strong>a divalent ion gives half the potential of a monovalent one at the same ratio</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Donnan equilibrium</strong>: with non-diffusible macro-anions in compartment 1, the diffusible ions distribute <strong>unequally</strong> — <strong>[Na⁺]₁ > [Na⁺]₂ but [Cl⁻]₁ < [Cl⁻]₂</strong> — and the products are equal: <strong>[Na⁺]₁[Cl⁻]₁ = [Na⁺]₂[Cl⁻]₂</strong>. The extra particles give a <strong>Donnan pressure on top of the macro-ions' own osmotic pressure</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>A diffusion potential needs unequal mobilities</strong>: when <strong>Cl⁻ moves faster than Na⁺</strong>, compartment 1 loses more Cl⁻ and <strong>turns positive</strong>; the potential then <strong>slows the fast ion and speeds the slow one</strong> so electroneutrality holds. It <strong>disappears once the concentrations equalise</strong>."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -11527,7 +12013,7 @@ SINA.lectures["physics1-diffusion"] = {
    "id": "x4",
    "type": "text",
    "front": "Equilibrium (Nernst) potential?",
-   "back": "One permeant ion diffuses, charge separates until the potential balances the gradient: E = (RT/zF) ln(C₁/C₂)."
+   "back": "One permeant ion diffuses, charge separates until the potential balances the gradient: V₁ − V₂ = (RT/zF)·ln(C₂/C₁)."
   },
   {
    "id": "x5",
@@ -11535,7 +12021,23 @@ SINA.lectures["physics1-diffusion"] = {
    "front": "Donnan equilibrium vs diffusion potential?",
    "back": "Donnan: impermeant macro-ions cause unequal small-ion distribution. Diffusion potential: ions crossing at different speeds."
   },
-  "Nernst: V₁ − V₂ = (RT/zF)·ln(C₂/C₁); the reverse difference V₂ − V₁ has C₁/C₂. State the sign convention.",
+  {
+   "id": "x-nernst",
+   "type": "cloze",
+   "k": 1,
+   "front": "Nernst, one permeant ion: V₁ − V₂ = (RT/zF)·ln({{c1::C₂/C₁}})",
+   "extra": [
+    [
+     "Opposite difference",
+     "V₂ − V₁ = (RT/zF)·ln(C₁/C₂): flip the difference, ==flip the ratio=="
+    ],
+    [
+     "Sign check",
+     "cation with C₁ > C₂: ln(C₂/C₁) < 0, so side 1 ends up negative"
+    ]
+   ],
+   "img": "files/slides/physics1-diffusion/18.jpg"
+  },
   {
    "id": "img-conv",
    "type": "image",
@@ -11900,7 +12402,14 @@ SINA.lectures["physics1-osmosis"] = {
     "vanthoff-vs-structure",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-osmosis/08.jpg",
+     "lec": "Osmotic phenomena and oncotic pressure",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Which concept does the arrow indicate?",
@@ -11930,7 +12439,14 @@ SINA.lectures["physics1-osmosis"] = {
     "oncotic-vs-structure",
     "vanthoff-vs-oncotic"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-osmosis/16.jpg",
+     "lec": "Osmotic phenomena and oncotic pressure",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Compartment 1 holds an aqueous solution of osmolarity C and compartment 2 holds pure water, separated by a semipermeable membrane. The solvent flows toward compartment 1 because its chemical potential is:",
@@ -11959,7 +12475,14 @@ SINA.lectures["physics1-osmosis"] = {
     "chemical-potential-direction",
     "chemical-potential-direction"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-osmosis/05.jpg",
+     "lec": "Osmotic phenomena and oncotic pressure",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Compartments of 300 mmol/L and 600 mmol/L of impermeant solute are separated by a semipermeable membrane. The net movement is of:",
@@ -12046,7 +12569,14 @@ SINA.lectures["physics1-osmosis"] = {
     null,
     "vanthoff-calculation"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-osmosis/08.jpg",
+     "lec": "Osmotic phenomena and oncotic pressure",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "The osmolarity of an impermeant solute is doubled at constant temperature. According to Van't Hoff's law, the osmotic pressure:",
@@ -12075,7 +12605,14 @@ SINA.lectures["physics1-osmosis"] = {
     "vanthoff-calculation",
     "vanthoff-calculation"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-osmosis/08.jpg",
+     "lec": "Osmotic phenomena and oncotic pressure",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "A solution contains 0.1 mol/L of impermeant solute and 0.2 mol/L of a solute that crosses the membrane freely. The C to use in Van't Hoff's law is:",
@@ -12224,7 +12761,14 @@ SINA.lectures["physics1-osmosis"] = {
     null,
     "oncotic-direction"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-osmosis/16.jpg",
+     "lec": "Osmotic phenomena and oncotic pressure",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Which alternative name is used for the oncotic pressure?",
@@ -12253,7 +12797,14 @@ SINA.lectures["physics1-osmosis"] = {
     "oncotic-vs-donnan",
     "vanthoff-vs-oncotic"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-osmosis/16.jpg",
+     "lec": "Osmotic phenomena and oncotic pressure",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "The kidney makes urine of 600 mmol/L from plasma of 300 mmol/L. For n = 0.600 mol of solute at 310 K and R = 8.31 J/mol/K, the work ΔE = nRT·ln(C2/C1) is about:",
@@ -12666,6 +13217,36 @@ SINA.lectures["physics1-osmosis"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Which way osmosis goes, and what moves</strong>: <strong>the solvent</strong> crosses from the <strong>less</strong> concentrated to the <strong>more</strong> concentrated compartment — down the <strong>chemical potential gradient of the solvent</strong>, which is <strong>higher where the solution is dilute</strong>. <strong>The solute never crosses</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Van't Hoff</strong>: <strong>ω = RTC</strong>, linear in the <strong>osmolarity of the non-diffusible particles only</strong>. A freely crossing solute <strong>does not count</strong>: 0.1 mol/L impermeant plus 0.2 mol/L permeant gives <strong>C = 100 mmol/L</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Three corrections above Van't Hoff</strong>: <strong>neutral macromolecules</strong> add a <strong>C² term from the excluded volume</strong>; <strong>macro-ions</strong> add the <strong>Donnan pressure</strong> on top of that. So the measured ω is always a little <strong>above</strong> the ideal value."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Oncotic (Starling) pressure</strong> is the osmotic pressure of the <strong>plasma proteins</strong> — about <strong>28 mmHg at 37 °C</strong>, <strong>some 85% of it albumin</strong>. It <strong>pulls water into the capillary</strong>, balancing the hydrostatic pressure that pushes it out."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Osmotic work</strong>: <strong>ΔE = nRT·ln(C₂/C₁)</strong>. <strong>Dilution is negative and spontaneous; concentration is positive and needs energy</strong> — which is why <strong>the kidney concentrating urine from 300 to 600 mmol/L is an active process</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Red cells in NaCl, by osmolarity</strong>: <strong>310 mmol/L isotonic</strong>, unchanged · <strong>above</strong> — hypertonic, water leaves, cells <strong>shrink (plasmolysis)</strong> · <strong>below</strong> — hypotonic, cells <strong>swell (turgor)</strong> · <strong>below 160</strong> — the <strong>membrane bursts: haemolysis</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The two ends of the capillary, in numbers</strong>: arterial <strong>ΔP 40 − Δπ 25 = +15 mmHg out</strong>; venous <strong>Δπ 25 − ΔP 10 = +15 mmHg in</strong>. <strong>Normally the two balance</strong> — and when outflow wins, water collects in the interstitium: <strong>oedema</strong>."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -12955,7 +13536,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     "capillary-ends",
     "capillary-ends"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/12.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Name the part of the capillary exchange the arrow shows.",
@@ -12985,7 +13573,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     "capillary-ends",
     "capillary-ends"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/13.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "The arrow in the figure indicates which compartment?",
@@ -13074,7 +13669,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     "body-water-volumes",
     "body-water-volumes"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/04.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Compared with an adult, total body water as a share of body weight is, in an infant:",
@@ -13103,7 +13705,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     "body-water-age",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/04.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Between two compartments separated by a dialysis-like membrane, P1 = 30, P2 = 10, π1 = 5 and π2 = 20 mmHg, with K·S = 1. The flow from 1 to 2 is:",
@@ -13227,7 +13836,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     "starling-calculation",
     "starling-calculation"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/09.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "During digestion the lumen pressure reaches 100 mmHg, with P2 = 20, π1 = 0 and π2 = 28 mmHg. Φ1→2 divided by K·S is:",
@@ -13256,7 +13872,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     "starling-calculation",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/10.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "The lumen has P1 = 2 and π1 = 0 mmHg, and plasma has π2 = 28 mmHg. Absorption stops when the capillary pressure P2 exceeds:",
@@ -13314,7 +13937,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     null,
     "congestion-mechanism"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/11.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "In a capillary with venous P = 20, interstitial P = 6 and π = 6 mmHg, plasma oncotic pressure falls to 20 mmHg. Φ at the venous end, divided by K·S, becomes:",
@@ -13405,7 +14035,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     "edema-causes",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/15.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Which of these favour oedema? Choose all that apply.",
@@ -13868,6 +14505,28 @@ SINA.lectures["physics1-fluid-transfers"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The Starling equation across a dialysing membrane</strong>: <strong>Φ₁→₂ = K·S·(P₁ − P₂ − π₁ + π₂)</strong> — a <strong>positive</strong> value means flow from 1 to 2. Across a dialysing membrane the acting osmotic pressure is <strong>the oncotic pressure only</strong>, since the small solutes cross freely."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The compartments in a 70 kg adult</strong>: <strong>intracellular about 28 L (40%)</strong>, <strong>interstitial 10 to 11 L (15%)</strong>, <strong>plasma about 3 L (4%)</strong>, lymph 1 to 2%."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Plasma oncotic pressure is built from three things</strong>: the proteins' <strong>molar concentration</strong> (albumin above all), their <strong>excluded volume</strong>, and their <strong>Donnan pressure</strong> — about <strong>28 mmHg at 37 °C</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Intestinal absorption is Starling again</strong>: between meals <strong>2 − 20 − 0 + 28 = +10</strong>, absorption; during digestion the luminal pressure rises and it becomes <strong>+108</strong>, optimal. But if the <strong>capillary pressure passes about 30 mmHg</strong> the sum turns negative: <strong>no absorption, water exudes — diarrhoea</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The four mechanisms of oedema</strong>: <strong>sodium retention</strong> in kidney failure · <strong>low plasma oncotic pressure</strong> — malnutrition, liver failure, nephrotic syndrome · <strong>high capillary hydrostatic pressure</strong> — venous congestion in heart failure or compression · <strong>raised permeability</strong>, proteins leaking out and raising the interstitial oncotic pressure."
   }
  ],
  "cards": [
@@ -15259,7 +15918,14 @@ SINA.lectures["physics1-circulation"] = {
     "Bernoulli's theorem"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physics1-circulation/13.jpg",
+     "lec": "Biophysics of the blood circulation",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "The arrow marks which quantity?",
@@ -15499,6 +16165,40 @@ SINA.lectures["physics1-circulation"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Poiseuille</strong>: <strong>Q = ΔP·πr⁴/(8ηl)</strong>, so resistance is <strong>8ηl/πr⁴</strong>. The <strong>fourth power</strong> is the point: <strong>halving the radius divides the flow by 16</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Why polycythaemia raises blood pressure</strong>: a sustained rise in viscosity lowers the output, and <strong>to keep the flow the circulation raises the pressure</strong> — which can end in hypertension."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Bernoulli</strong>: <strong>ρgh + ½ρv² + P = constant</strong>. So in a <strong>stenosis</strong> the velocity <strong>rises</strong> and the pressure <strong>falls</strong> — giving turbulence, a <strong>murmur</strong> and a palpable <strong>thrill</strong>; in an <strong>aneurysm</strong> the velocity falls and the pressure rises."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Velocity falls where the total section is greatest</strong>: by <strong>Q = Sv</strong>, and the <strong>total cross-section is maximal at the capillaries</strong> — so velocity is <strong>lowest</strong> there, <strong>which is what makes exchange possible</strong>, then rises again toward the venae cavae."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Laplace for a vessel</strong>: <strong>P = T/r, so T = Pr</strong> — at equal pressure <strong>a wider vessel bears more wall tension</strong>. For the ventricle, <strong>T = P/(1/R₁ + 1/R₂)</strong>: a dilated ventricle needs <strong>more</strong> tension for the same pressure, so <strong>the wall thickens — hypertrophy</strong>, and when that no longer suffices, failure."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The output numbers</strong>: <strong>cardiac output = HR × SV</strong>, about <strong>5 L/min</strong> at rest · <strong>SV = EDV − ESV</strong> · <strong>LVEF = (EDV − ESV)/EDV, normally 55 to 70%</strong>. Mechanical efficiency is only about <strong>3% at rest and 15% in exercise</strong>, total power <strong>1.3 W</strong> at rest."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The Starling curve has a turning point</strong>: below the <strong>critical volume</strong> more filling means more ejection; <strong>beyond it, more filling lowers the stroke volume — decompensation</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Why blood pressure is measured at heart level</strong>: <strong>Δp = ρgΔh</strong> with blood at 1060 kg/m³, so standing the pressure is about <strong>8.3 kPa at the brain, 13.5 at the heart and 27 at the feet</strong>; <strong>lying down the head-to-foot variation is only about 0.1 kPa</strong>."
   }
  ],
  "cards": [
@@ -16919,7 +17619,14 @@ SINA.lectures["physics1-respiration"] = {
     "partial pressures - atmosphere"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physics1-respiration/09.jpg",
+     "lec": "Biophysics of respiration and gas transport",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "The arrow points to which part of the gas path?",
@@ -16942,7 +17649,14 @@ SINA.lectures["physics1-respiration"] = {
     "partial pressures - alveolus"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physics1-respiration/09.jpg",
+     "lec": "Biophysics of respiration and gas transport",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Which site does the arrow indicate on the diagram?",
@@ -17184,6 +17898,44 @@ SINA.lectures["physics1-respiration"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The partial pressures that drive exchange</strong>: alveolar air <strong>PO₂ 100, PCO₂ 40 mmHg</strong>; blood arriving <strong>PO₂ 40, PCO₂ 47</strong>. So <strong>O₂ crosses down a 60 mmHg gradient and CO₂ down only 7</strong> — and CO₂ still keeps up, <strong>because it is about 20 times more soluble</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The diffusion flux</strong>: <strong>Φ = D·s·S·ΔP/(22.4·e)</strong> — it <strong>rises with the gradient, the solubility and the surface</strong>, and <strong>falls as the membrane thickens</strong>. Hence a thickened membrane <strong>affects oxygen first</strong>: <strong>hypoxia with hypocapnia</strong>, because the compensating hyperventilation blows off CO₂."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Compliance against elastance</strong>: <strong>C = dV/dP</strong> is the ease of distension, <strong>E = dP/dV = 1/C</strong> its inverse. Airflow is driven by <strong>ΔP = Palv − Patm</strong> — <strong>alveolar pressure below atmospheric on inspiration, above it on expiration</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Surfactant</strong>, from <strong>type II pneumocytes</strong>, lowers surface tension: it <strong>stabilises alveolar volumes, prevents collapse at end-expiration and reduces inspiratory work</strong>. Its absence in the premature newborn gives <strong>hyaline membrane disease</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>How the oxygen travels</strong>: <strong>only 2% dissolved, 98% on haemoglobin</strong> — <strong>yet the dissolved fraction is the one that diffuses</strong>. The oxyphoric power is <strong>1.39 mL O₂ per g Hb</strong>, so 15 g/100 mL carries about <strong>20.85 mL/100 mL</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why the dissociation curve is sigmoid</strong>: <strong>each bound O₂ raises the affinity for the next</strong> — deoxygenated Hb is the <strong>T (tense), low-affinity</strong> form and binding shifts it to the <strong>R (relaxed), high-affinity</strong> form. <strong>P50 is the PO₂ at 50% saturation, and a higher P50 means lower affinity</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>What shifts the curve right</strong> — lower affinity, <strong>better tissue delivery</strong>: <strong>a fall in pH (Bohr effect)</strong>, <strong>a rise in PCO₂</strong>, <strong>a rise in temperature</strong>, <strong>a rise in 2,3-DPG</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three forms of CO₂</strong>: <strong>bicarbonate the largest share</strong> — made fast in the red cell by <strong>carbonic anhydrase</strong>, with <strong>HCO₃⁻ leaving in exchange for Cl⁻ (the Hamburger or chloride shift)</strong> · <strong>carbamino</strong> compounds on terminal NH₂ groups, <strong>favoured by deoxygenation (Haldane effect)</strong> · <strong>about 5% dissolved</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Carbon monoxide against methaemoglobin</strong>: <strong>CO binds haemoglobin far more avidly than oxygen</strong>; <strong>methaemoglobinaemia</strong> is different — the <strong>iron is oxidised from ferrous to ferric and cannot carry oxygen at all</strong>."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -17310,7 +18062,7 @@ SINA.lectures["physics1-acid-base"] = {
   {
    "id": "s0",
    "title": "pH, acids and bases",
-   "html": "<p>Acid-base balance is the set of mechanisms that keep the concentration of H⁺ in the internal environment constant; deviations can be incompatible with life. <strong>pH = −log [H⁺] = log 1/[H⁺]</strong> (decimal logarithm), so <strong>[H⁺] = 10⁻ᵖᴴ mol/L</strong>: one pH unit is a tenfold change in [H⁺] (pH 7.4 to 6.4 means ten times more H⁺).</p><table><tr><th>pH</th><th>Solution</th></tr><tr><td>7.00</td><td>Neutral</td></tr><tr><td>Below 7.00</td><td>Acidic</td></tr><tr><td>Above 7.00</td><td>Basic</td></tr></table><table><tr><th>Normal pH</th><th>Value</th></tr><tr><td>Arterial blood</td><td>7.38 to 7.42</td></tr><tr><td>Venous blood</td><td>7.36 to 7.41</td></tr><tr><td>Range compatible with life</td><td>7.00 to 7.80</td></tr></table><p>An <strong>acid</strong> releases H⁺; a <strong>base</strong> captures H⁺. A conjugate pair is linked by A ⇌ B + H⁺. A <strong>strong acid</strong> dissociates easily: <strong>high Ka, low pKa</strong> (pKa = −log Ka). A <strong>weak acid</strong> is little dissociated: low Ka, high pKa.</p>"
+   "html": "<p>Acid-base balance is the set of mechanisms that keep the concentration of H⁺ in the internal environment constant; deviations can be incompatible with life. <strong>pH = −log [H⁺] = log 1/[H⁺]</strong> (decimal logarithm), so <strong>[H⁺] = 10 to the power −pH mol/L</strong>: one pH unit is a tenfold change in [H⁺] (pH 7.4 to 6.4 means ten times more H⁺).</p><table><tr><th>pH</th><th>Solution</th></tr><tr><td>7.00</td><td>Neutral</td></tr><tr><td>Below 7.00</td><td>Acidic</td></tr><tr><td>Above 7.00</td><td>Basic</td></tr></table><table><tr><th>Normal pH</th><th>Value</th></tr><tr><td>Arterial blood</td><td>7.38 to 7.42</td></tr><tr><td>Venous blood</td><td>7.36 to 7.41</td></tr><tr><td>Range compatible with life</td><td>7.00 to 7.80</td></tr></table><p>An <strong>acid</strong> releases H⁺; a <strong>base</strong> captures H⁺. A conjugate pair is linked by A ⇌ B + H⁺. A <strong>strong acid</strong> dissociates easily: <strong>high Ka, low pKa</strong> (pKa = −log Ka). A <strong>weak acid</strong> is little dissociated: low Ka, high pKa.</p>"
   },
   {
    "id": "s1",
@@ -17537,7 +18289,7 @@ SINA.lectures["physics1-acid-base"] = {
     "The H⁺ concentration multiplied by ten"
    ],
    "answer": 0,
-   "why": "pH = −log [H⁺] = log 1/[H⁺], so [H⁺] = 10⁻ᵖᴴ mol/L.",
+   "why": "pH = −log [H⁺] = log 1/[H⁺], so [H⁺] = 10 to the power −pH mol/L.",
    "notes": [
     "",
     "The sign is wrong: pH = −log [H⁺], so a higher [H⁺] gives a lower pH.",
@@ -17565,11 +18317,11 @@ SINA.lectures["physics1-acid-base"] = {
     "Increases tenfold"
    ],
    "answer": 3,
-   "why": "[H⁺] = 10⁻ᵖᴴ; one pH unit down means ten times more H⁺.",
+   "why": "[H⁺] = 10 to the power −pH; one pH unit down means ten times more H⁺.",
    "notes": [
     "A lower pH means a higher [H⁺].",
     "A fall of one pH unit is a tenfold change.",
-    "[H⁺] = 10⁻ᵖᴴ, so a unit of pH is a factor of ten, not an addition.",
+    "[H⁺] = 10 to the power −pH, so a unit of pH is a factor of ten, not an addition.",
     ""
    ],
    "tags": [
@@ -18931,6 +19683,40 @@ SINA.lectures["physics1-acid-base"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>One pH unit is a tenfold change in [H⁺]</strong>: pH = −log[H⁺], so <strong>[H⁺] = 10 to the power −pH</strong> — going from 7.4 to 6.4 means <strong>ten times more H⁺</strong>. Arterial blood is <strong>7.38 to 7.42</strong>, and the range <strong>compatible with life is 7.00 to 7.80</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Strong against weak acid, in constants</strong>: <strong>strong</strong> means <strong>high Ka, low pKa</strong>; <strong>weak</strong> means <strong>low Ka, high pKa</strong>. A buffer is a <strong>weak acid with its conjugate base</strong>, and its action is <strong>the fastest of all the defences</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Open against closed buffer</strong>: in an <strong>open</strong> system the total acid plus base <strong>varies through exchange with the outside</strong> — that is <strong>H₂CO₃/HCO₃⁻</strong>, with the lungs removing CO₂ and the kidney regenerating bicarbonate; <strong>closed</strong> systems keep [A] + [B] constant — <strong>phosphate, proteins, haemoglobin</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Henderson-Hasselbalch</strong>: <strong>pH = 6.1 + log [HCO₃⁻]/(0.03 × PCO₂)</strong>. The normal case is <strong>24 mmol/L over 1.2 mmol/L — a ratio of 20 — giving 6.1 + log 20 = 7.40</strong>. <strong>Haemoglobin is the most important erythrocyte buffer</strong>, which is why whole blood buffers better than plasma."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three lines of defence, by speed</strong>: <strong>buffers</strong> immediately · <strong>the lungs</strong> in <strong>a few minutes</strong>, chemoreceptors reading PaCO₂ · <strong>the kidney</strong> over <strong>hours to days</strong>, excreting H⁺ as <strong>titratable acidity and NH₄⁺</strong> and reabsorbing bicarbonate."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The four disorders, by which number moved</strong>: <strong>respiratory acidosis</strong> — <strong>PCO₂ above 43</strong>, from hypoventilation · <strong>respiratory alkalosis</strong> — <strong>PCO₂ below 37</strong>, from hyperventilation · <strong>metabolic acidosis</strong> — <strong>HCO₃⁻ below 24</strong> · <strong>metabolic alkalosis</strong> — <strong>HCO₃⁻ above 28</strong>. <strong>The lungs compensate metabolic disorders and the kidneys respiratory ones</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Why metabolic alkalosis is only partly compensated</strong>: the compensation would be <strong>hypoventilation</strong>, and that <strong>risks hypoxia</strong> — so the body does not go the whole way."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Reading the Davenport diagram</strong>: [HCO₃⁻] against pH, with a <strong>PCO₂ isobar</strong> for each value. The <strong>normal equilibrium line</strong> through pH 7.40 and 24 mmol/L separates <strong>metabolic acidosis (below and left) from metabolic alkalosis (above and right)</strong>; <strong>above the normal isobar is respiratory acidosis, below it respiratory alkalosis</strong>."
   }
  ],
  "cards": [

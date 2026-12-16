@@ -1422,7 +1422,14 @@ SINA.lectures["biochem1-amino-acids"] = {
     "aa-structure-part",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-amino-acids/19.jpg",
+     "lec": "Introduction to biochemistry and amino acids",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Name the group the arrow points to.",
@@ -1788,6 +1795,36 @@ SINA.lectures["biochem1-amino-acids"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The nine essential amino acids</strong>: <strong>Phe, Val, Trp, Thr, Ile, Met, His, Leu, Lys</strong>. <strong>Arginine</strong> is <strong>conditionally essential</strong> — needed from the diet in childhood growth, pregnancy and recovery from trauma."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Glycine and proline are the two exceptions</strong>: <strong>glycine</strong> has <strong>two hydrogens on its α-carbon</strong>, so <strong>no asymmetric carbon and no D or L form</strong> — and it is the smallest; <strong>proline</strong>'s side chain <strong>closes back onto the α-amino nitrogen</strong>, so it breaks the common structure."
+  },
+  {
+   "t": "note",
+   "html": "<strong>How to read D and L</strong>: with the <strong>carboxyl at the top and R at the bottom</strong>, the amino group is <strong>on the left in L and on the right in D</strong>. <strong>Natural amino acids are L</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>At physiological pH they are zwitterions</strong>: <strong>−NH₃⁺ and −COO⁻</strong> at once — they are <strong>amphoteric</strong>. Net charge is a count: <strong>lysine has two −NH₃⁺ and one −COO⁻, so +1</strong> — a basic amino acid."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three aromatics absorb UV</strong>: <strong>Phe</strong> (benzyl), <strong>Tyr</strong> (phenol −OH) and <strong>Trp</strong> (indole, the <strong>largest</strong> amino acid). <strong>Phe and Trp are essential; Tyr is not</strong> — it is made from Phe."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The decarboxylation products are the ones you prescribe against</strong>: <strong>histidine → histamine</strong> (allergy and inflammation, blocked by antihistamines) and <strong>glutamate → GABA</strong>. By <strong>amidation</strong>, <strong>glutamate → glutamine</strong> and <strong>aspartate → asparagine</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Deamination against transamination</strong>: <strong>oxidative deamination</strong> releases the amino group <strong>as free NH₃</strong>, which feeds the <strong>urea cycle</strong>; <strong>transamination</strong> <strong>moves</strong> it onto an α-keto acid, with <strong>no free ammonia</strong>."
   }
  ],
  "cards": [
@@ -3106,7 +3143,14 @@ SINA.lectures["biochem1-proteins"] = {
     "structure-level",
     "structure-level"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-proteins/13.jpg",
+     "lec": "Peptides and proteins",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Which box of the diagram is marked by the arrow?",
@@ -3377,6 +3421,36 @@ SINA.lectures["biochem1-proteins"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The size ladder</strong>: <strong>oligopeptide 2 to 10</strong> · <strong>polypeptide from 10</strong> · <strong>protein over 100</strong>. And <strong>a chain of n amino acids has n − 1 peptide bonds</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Why the peptide bond does not rotate</strong>: it has <strong>partial double-bond character</strong>, so it is <strong>strong, planar and rigid</strong> — the chain bends only at the <strong>α-carbons</strong>. <strong>The bond itself is uncharged</strong>: the charges come from the terminal groups and the side chains."
+  },
+  {
+   "t": "note",
+   "html": "<strong>What holds each level</strong>: <strong>primary</strong> — <strong>peptide bonds</strong> · <strong>secondary</strong> — <strong>hydrogen bonds between backbone C=O and N−H</strong> · <strong>tertiary</strong> — side-chain interactions <strong>including covalent disulfide bridges</strong> · <strong>quaternary</strong> — interactions between subunits."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The secondary structures by their numbers</strong>: <strong>α-helix</strong> — <strong>3.6 residues per turn</strong>, R groups <strong>outward</strong> · <strong>β-sheet</strong> — strands parallel or antiparallel · <strong>β-turn</strong> — reverses the chain over <strong>4 residues</strong>, hydrogen bond between residues <strong>1 and 4</strong>, <strong>rich in proline and glycine</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Glutathione and insulin, by the numbers</strong>: <strong>glutathione</strong> is the tripeptide <strong>γ-Glu-Cys-Gly</strong> — note the <strong>γ-carboxyl</strong> link — an <strong>antioxidant</strong>; <strong>insulin</strong> is <strong>51 amino acids</strong>, <strong>A chain 21 and B chain 30</strong>, joined by <strong>disulfide bridges</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Denaturation leaves the primary structure intact</strong>: the weak bonds break and the protein unfolds, <strong>losing secondary, tertiary and quaternary structure and its activity</strong>, but <strong>the peptide bonds are not broken</strong>. It starts <strong>above 41 °C</strong> — which is why a high fever is dangerous."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Conjugated proteins by their prosthetic group</strong>: <strong>glycoproteins</strong> (blood group antigens) · <strong>lipoproteins</strong> (LDL, HDL) · <strong>nucleoproteins</strong> (histones) · <strong>phosphoproteins</strong> (casein) · <strong>metalloproteins</strong> (haemoglobin, cytochrome)."
   }
  ],
  "cards": [
@@ -3878,7 +3952,14 @@ SINA.lectures["biochem1-enzymes"] = {
     "common-name-as-ec",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-enzymes/08.jpg",
+     "lec": "Enzymes and coenzymes",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "In the code E.C. X.X.X.X, the first digit gives:",
@@ -4732,7 +4813,14 @@ SINA.lectures["biochem1-enzymes"] = {
     null,
     "ec-class-diagram"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-enzymes/09.jpg",
+     "lec": "Enzymes and coenzymes",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Which enzyme class is shown at the arrow?",
@@ -5058,6 +5146,40 @@ SINA.lectures["biochem1-enzymes"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>What an enzyme does and does not change</strong>: it <strong>lowers the activation energy</strong> and so the rate — but <strong>ΔG, the yield and the equilibrium are all unchanged</strong>, since the reactants and products keep their free energies. It is <strong>recycled</strong> and used <strong>at low doses</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Enzymes are proteins, with one exception</strong>: the <strong>ribozymes</strong>, which are catalytic <strong>RNA</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Double specificity</strong>: <strong>substrate</strong> specificity — the <strong>lock and key</strong>, the substrate being the key — and <strong>reaction</strong> specificity: degradation or synthesis."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The six EC classes</strong>: <strong>1 oxidoreductases</strong> · <strong>2 transferases</strong> · <strong>3 hydrolases</strong> (break with <strong>water</strong>) · <strong>4 lyases</strong> (break or form <strong>without</strong> water or oxidation) · <strong>5 isomerases</strong> · <strong>6 ligases</strong> (join, <strong>using ATP</strong>). Names end in <strong>-ase</strong> — except <strong>pepsin and trypsin</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three inhibitions, told apart by what the inhibitor binds</strong>: <strong>competitive</strong> — the <strong>active site of the free enzyme</strong>, so <strong>more substrate restores the rate</strong> · <strong>non-competitive</strong> — a <strong>separate site</strong>, hindering the reaction <strong>whatever the substrate level</strong> · <strong>uncompetitive</strong> — <strong>only the enzyme-substrate complex</strong>, so <strong>more substrate makes it worse</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>pH and temperature act on different things</strong>: <strong>pH</strong> changes the <strong>charge and shape of the substrate</strong>, which then no longer binds; <strong>temperature</strong> damages <strong>the structure of the enzyme</strong>. Optima: <strong>about 2 for pepsin, about 8 for trypsin</strong> — which is why pepsin stops working in the intestine."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Apoenzyme + cofactor = holoenzyme</strong>: the <strong>apoenzyme</strong> is the inactive protein part, the <strong>cofactor</strong> the activator, and only the <strong>holoenzyme</strong> binds the substrate. <strong>Coenzymes are the organic cofactors</strong> — usually vitamins."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Which vitamin for which reaction</strong>: <strong>TPP (B1)</strong> decarboxylation · <strong>FMN/FAD (B2)</strong> and <strong>NAD⁺/NADP⁺ (B3)</strong> oxidation-reduction · <strong>biotin</strong> <strong>carboxylation</strong> · <strong>coenzyme A (B5)</strong> acyl groups · <strong>pyridoxal phosphate (B6)</strong> <strong>transamination</strong>."
   }
  ],
  "cards": [
@@ -6919,6 +7041,40 @@ SINA.lectures["biochem1-carbohydrates"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Aldose against ketose</strong>: the carbonyl is an <strong>aldehyde on C1</strong> in an aldose and a <strong>ketone on C2</strong> in a ketose. Of the hexoses, <strong>glucose, galactose and mannose are aldoses and fructose is the ketose</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Epimers differ at one carbon</strong>: <strong>glucose and galactose at C4</strong>, <strong>glucose and mannose at C2</strong>. And deoxyribose is ribose with <strong>H instead of OH at C2′</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Cyclisation makes a new chiral carbon</strong>: in glucose the <strong>C5 hydroxyl oxygen links to C1</strong> (an intramolecular <strong>hemiacetal</strong>), giving the six-membered ring. The carbonyl carbon becomes the <strong>anomeric</strong> carbon — <strong>OH down is α, OH up is β</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Which disaccharide reduces, and why</strong>: <strong>sucrose does not</strong>, because <strong>both anomeric carbons are tied up in the α1-2β bond</strong>; <strong>lactose (β1-4) and maltose (α1-4) do</strong>, each keeping a free anomeric OH. <strong>Fehling's reagent</strong> turns a reducing sugar into a <strong>brick-red precipitate</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The storage polymers, by their bonds</strong>: <strong>glycogen</strong> — <strong>α1-4 chains with α1-6 branches</strong>, animal, liver and muscle · <strong>starch</strong> — amylose (α1-4) plus amylopectin (branched), plant · <strong>cellulose</strong> — <strong>β1-4, unbranched</strong>, structural and <strong>undigested by humans</strong> because we lack a <strong>β-glycosidase</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Lactose intolerance is one missing bond</strong>: without <strong>lactase</strong> the <strong>β1-4</strong> link is not split, so bloating and diarrhoea follow milk."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The GAGs and where they work</strong>: <strong>hyaluronic acid</strong> — cartilage, vitreous humour, <strong>synovial fluid</strong> · <strong>chondroitin sulfate</strong> — tension resistance in cartilage, tendon and arteries · <strong>heparin</strong> — <strong>natural anticoagulant</strong>. And <strong>peptidoglycan</strong> is the bacterial wall: <strong>N-acetylglucosamine and N-acetylmuramic acid, β1-4</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Proteoglycan against glycoprotein</strong>: a <strong>proteoglycan</strong> is <strong>mostly sugar</strong> with a small protein part; a <strong>glycoprotein</strong> is <strong>mostly protein</strong> with a small sugar part."
   }
  ],
  "cards": [
@@ -9023,6 +9179,32 @@ SINA.lectures["biochem1-lipids"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Amphiphilic against strictly hydrophobic</strong>: <strong>amphiphilic</strong> — fatty acids, mono- and diglycerides, phospholipids, sphingolipids and <strong>free cholesterol</strong>; <strong>strictly hydrophobic</strong> — waxes, <strong>triglycerides</strong> and <strong>esterified cholesterol</strong>. <strong>Esterifying the alcohol group is what removes the polarity</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Fat is the richest fuel</strong>: about <strong>9 kcal/g</strong> against <strong>4 kcal/g</strong> for carbohydrates and proteins, released by <strong>β-oxidation</strong>. Fatty acid chains have <strong>even carbon numbers</strong> in nature."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Cis against trans</strong>: <strong>cis</strong> double bonds are <strong>kinked and natural</strong> and raise the good cholesterol; <strong>trans</strong> are <strong>straight and come from hydrogenated oils</strong> and lead to cardiovascular disease. Shorthand: <strong>Cn:m</strong> — <strong>linoleic C18:2 is ω6 and α-linolenic C18:3 is ω3</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Cholesterol, in figures and in function</strong>: <strong>20% from food, 80% synthesised</strong>; it <strong>regulates membrane fluidity</strong> and is the precursor of the <strong>steroid hormones, vitamin D and the bile salts</strong> — <strong>but not of thyroid hormones (from tyrosine) or insulin (a peptide)</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The prostaglandin pathway is where the analgesics act</strong>: membrane phospholipids → <strong>arachidonic acid</strong> by <strong>phospholipase A2</strong> → <strong>PGG2 → PGH2</strong> by <strong>cyclooxygenase</strong>, which is <strong>what aspirin and the NSAIDs inhibit</strong> → then PGI2, PGD2, PGE2, PGF2α and <strong>thromboxane A2</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The phosphoglyceride head names the lipid</strong>: glycerol + 2 fatty acids + phosphate + an alcohol — <strong>choline, glycerol, inositol, serine or ethanolamine</strong>. <strong>Phosphatidylcholine is lecithin</strong>. <strong>Sphingolipids carry a sugar head and no phosphate</strong>."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -10378,7 +10560,14 @@ SINA.lectures["biochem1-nucleotides"] = {
     "nucleic-acid-diagram",
     "nucleic-acid-diagram"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-nucleotides/21.jpg",
+     "lec": "Nucleotides and nucleic acids",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "Which part of the map does the arrow indicate?",
@@ -10585,6 +10774,36 @@ SINA.lectures["biochem1-nucleotides"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Nucleoside against nucleotide</strong>: <strong>nucleoside = pentose + base</strong>, <strong>nucleotide = that plus phosphate</strong>. On the sugar: <strong>C1′</strong> bears the base, <strong>C5′</strong> the phosphate, and <strong>C2′</strong> is <strong>H in deoxyribose, OH in ribose</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The two bond types, and which heat breaks</strong>: <strong>phosphodiester</strong> bonds run <strong>along</strong> a strand; <strong>hydrogen</strong> bonds hold the <strong>two strands together</strong>. <strong>Heat breaks only the hydrogen bonds — the backbone stays intact</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>260 against 280</strong>: <strong>DNA absorbs maximally at 260 nm</strong>, <strong>proteins at 280 nm</strong> through their aromatic amino acids — which is the basis of the purity ratio."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Tm</strong> is the temperature at which <strong>half the double strands have separated</strong>, and <strong>a high GC content raises it</strong>, because <strong>G-C has three hydrogen bonds to A-T's two</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Exonuclease against endonuclease</strong>: <strong>exonucleases</strong> cut <strong>from the ends</strong>, <strong>endonucleases</strong> cut <strong>inside</strong> the strand. <strong>Ligases join, polymerases build</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Free nucleotides work outside the chains</strong>: <strong>ATP, ADP, GTP</strong> as energy · <strong>cAMP</strong> as second messenger — <strong>one phosphate bridging C3′ and C5′ of the ribose</strong> · <strong>NAD⁺/NADP⁺</strong> as coenzymes, <strong>the nicotinamide ring taking up the hydrogen while the adenine half is unchanged</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The retroviral genome is three genes</strong>: <strong>5′ gag-pol-env 3′</strong> — <strong>gag</strong> the core proteins, <strong>pol</strong> the <strong>reverse transcriptase</strong>, <strong>env</strong> the envelope protein."
   }
  ],
  "cards": [
@@ -12390,7 +12609,14 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-carb-metabolism/40.jpg",
+     "lec": "Carbohydrate metabolism",
+     "n": 40
+    }
+   ]
   },
   {
    "q": "Pentose phosphate pathway is:",
@@ -12744,6 +12970,40 @@ SINA.lectures["biochem1-carb-metabolism"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The glycaemia thresholds</strong>: <strong>hypoglycaemia under 0.7 g/L (3.9 mmol/L)</strong> · <strong>normal 0.7 to 1.1 (3.9 to 5.6)</strong> · <strong>hyperglycaemia above 1.1 (5.6)</strong>. <strong>Insulin</strong> is the only hypoglycaemic hormone; <strong>glucagon and adrenaline</strong> are hyperglycaemic."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three irreversible, regulated steps of glycolysis</strong> — and they are exactly the ones gluconeogenesis must bypass: <strong>1 hexokinase/glucokinase</strong>, <strong>3 phosphofructokinase-1</strong>, <strong>10 pyruvate kinase</strong>. Net per glucose: <strong>2 ATP and 2 NADH</strong> (4 made, 2 spent), <strong>all in the cytoplasm, with or without oxygen</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Glucokinase against hexokinase</strong>: <strong>glucokinase</strong> is in the <strong>liver and pancreas</strong> and acts <strong>on glucose only</strong>; <strong>hexokinase</strong> is everywhere and takes <strong>other hexoses</strong> too. Either way <strong>glucose-6-P is trapped in the cell</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three fates of pyruvate</strong>: <strong>lactic fermentation</strong> in hypoxia · <strong>alcoholic fermentation</strong> in yeast · <strong>aerobic oxidation</strong> to <strong>acetyl-CoA by pyruvate dehydrogenase</strong>. <strong>The fermentations exist to regenerate NAD⁺ so glycolysis can continue</strong> — they add no ATP of their own."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The ATP arithmetic</strong>: <strong>NADH = 2.5 ATP, FADH₂ = 1.5</strong>, so one Krebs turn is <strong>10 ATP</strong> and a glucose gives <strong>32 (or 30 with the glycerol-3-phosphate shuttle)</strong>. The shuttles: <strong>malate-aspartate</strong> in liver, heart and kidney gives 2.5; <strong>glycerol-3-phosphate</strong> in muscle and brain gives 1.5."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Only the liver has glucose-6-phosphatase</strong> — which is why <strong>the liver can release glucose into the blood and muscle cannot</strong>: muscle burns its own glucose-6-P for contraction. <strong>The Cori cycle</strong> closes the loop: muscle lactate → liver gluconeogenesis → glucose back to muscle."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Which amino acids cannot make glucose</strong>: <strong>leucine and lysine</strong>, which are <strong>purely ketogenic</strong>. <strong>Fatty acids give acetyl-CoA, which yields no net glucose</strong> — but <strong>glycerol</strong> from the triglyceride does."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The pentose phosphate pathway makes no ATP</strong>: it starts from <strong>glucose-6-P</strong> in the cytosol, with <strong>G6PD</strong> as key enzyme, and gives <strong>NADPH</strong> (fatty acid and cholesterol synthesis, glutathione reduction, phagocytosis) and <strong>ribose-5-P</strong>. <strong>G6PD deficiency (favism)</strong> leaves no NADPH, so red cells haemolyse under oxidative stress — <strong>fava beans, primaquine, sulfonamides, infection</strong>."
   }
  ],
  "cards": [
@@ -14831,6 +15091,40 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Why fatty acids need carnitine</strong>: <strong>acyl-CoA cannot cross the inner mitochondrial membrane</strong>. <strong>Carnitine acyltransferase I</strong> swaps CoA for carnitine on the outer membrane, the acyl-carnitine crosses, and <strong>carnitine acyltransferase II</strong> rebuilds acyl-CoA in the matrix. <strong>Activation in the cytosol costs 2 ATP</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The four steps of β-oxidation, in order</strong>: <strong>dehydrogenation (FADH₂)</strong> → <strong>hydration</strong> → <strong>dehydrogenation (NADH)</strong> → <strong>thiolysis</strong>, removing <strong>two carbons</strong> each turn. <strong>It makes no ATP directly</strong> — the carriers feed the respiratory chain."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The counting rule</strong>: for <strong>2n</strong> carbons there are <strong>n − 1 turns, n acetyl-CoA, n − 1 NADH and n − 1 FADH₂</strong> — <strong>the last turn splits a 4-carbon piece into two acetyl-CoA</strong>. Palmitate (C16, n = 8) gives <strong>106 ATP after subtracting the 2 for activation</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Odd and unsaturated chains</strong>: <strong>odd</strong> chains end in <strong>propionyl-CoA → succinyl-CoA → Krebs</strong>; <strong>monounsaturated</strong> ones need an <strong>enoyl-CoA isomerase</strong> and <strong>skip one FAD dehydrogenation</strong>; polyunsaturated ones also need a reductase."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The three ketone bodies</strong>: <strong>acetoacetate</strong>, <strong>β-hydroxybutyrate</strong> and <strong>acetone</strong>, which is <strong>exhaled</strong>. Made in <strong>liver mitochondria</strong> (acetyl-CoA → acetoacetyl-CoA → <strong>HMG-CoA</strong> → acetoacetate) and used by <strong>brain, kidney, muscle and heart</strong> — <strong>never by red cells, which have no mitochondria</strong>. Excess gives <strong>ketoacidosis</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Synthesis is the mirror of oxidation, and in another place</strong>: <strong>cytoplasm</strong>, not matrix; <strong>NADPH</strong>, not NAD⁺; the committed step is <strong>acetyl-CoA → malonyl-CoA by acetyl-CoA carboxylase, coenzyme biotin</strong>; and <strong>fatty acid synthase stops at palmitate (C16)</strong>, after which <strong>elongases and desaturases</strong> take over."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>HMG-CoA reductase is the statin target</strong>, and the <strong>key enzyme</strong> of the 43-step cholesterol pathway: <strong>acetyl-CoA → HMG-CoA → mevalonate</strong> → … → <strong>squalene → cholesterol</strong>. <strong>Insulin and T4 raise it; glucagon, AMP kinase, cholesterol itself and statins lower it</strong>. <strong>HMG-CoA is shared with ketogenesis</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Phosphatidic acid is the branch point</strong>: with a phosphatase and then an acyltransferase it becomes a <strong>triglyceride</strong>; with an alcohol instead it becomes a <strong>phospholipid</strong>."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -16274,6 +16568,32 @@ SINA.lectures["biochem1-aa-metabolism"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The two ends of an amino acid's breakdown</strong>: the <strong>amino group ends as urea</strong>, the <strong>carbon skeleton</strong> as <strong>glucose, ketone bodies or fatty acids</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The four endogenous proteolytic systems</strong>: <strong>lysosome</strong> — hydrolases, breaks down all biopolymers · <strong>calpain/calpastatin</strong> — <strong>Ca²⁺-activated</strong>, degrades cytoskeletal proteins, giving apoptosis and muscle wasting · <strong>proteasome</strong> — <strong>selective, for proteins tagged with ubiquitin</strong>, <strong>unfolding them with ATP</strong> and <strong>recycling the ubiquitin</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The biogenic amines, by their precursor</strong>: <strong>histidine → histamine</strong> (vasodilator) · <strong>tryptophan → serotonin → melatonin</strong> · <strong>glutamate → GABA</strong> · <strong>DOPA → dopamine</strong>, the precursor of adrenaline and noradrenaline · <strong>cysteine → taurine</strong>, for the bile acids."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The transaminases are liver biomarkers</strong>: <strong>ALT (GPT)</strong> works on <strong>pyruvate and alanine</strong>, <strong>AST (GOT)</strong> on <strong>oxaloacetate and aspartate</strong>. Both use <strong>pyridoxal phosphate</strong> and both are <strong>reversible, releasing no ammonia</strong> — only <strong>oxidative deamination</strong> frees it."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The urea cycle (ornithine cycle)</strong> runs in the <strong>liver</strong> in <strong>5 steps — 2 mitochondrial, 3 cytoplasmic</strong>, turning <strong>toxic ammonia into urea</strong> for the kidney. <strong>In liver failure urea synthesis fails, blood ammonia rises and the brain suffers</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three carbon-skeleton classes</strong>: <strong>purely ketogenic — leucine and lysine</strong> · <strong>both — phenylalanine, isoleucine, threonine, tryptophan, tyrosine</strong> · <strong>glucogenic — all the rest</strong>."
   }
  ],
  "cards": [

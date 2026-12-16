@@ -869,7 +869,14 @@ SINA.lectures["hemato1-haematopoiesis"] = {
     "Mature cells"
    ],
    "answer": 0,
-   "why": "The arrow points to: Haematopoietic stem cell. Multipotent, self-renewing, low mitotic activity; looks like a large lymphocyte; identified only by surface markers (CD)."
+   "why": "The arrow points to: Haematopoietic stem cell. Multipotent, self-renewing, low mitotic activity; looks like a large lymphocyte; identified only by surface markers (CD).",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-haematopoiesis/12.jpg",
+     "lec": "Haematopoiesis",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -881,7 +888,14 @@ SINA.lectures["hemato1-haematopoiesis"] = {
     "Mature cells"
    ],
    "answer": 2,
-   "why": "The arrow points to: Progenitors. Common myeloid (CMP) and common lymphoid (CLP) progenitors, then MEP, GMP and CFUs; committed, highly mitotic, less self-renewal."
+   "why": "The arrow points to: Progenitors. Common myeloid (CMP) and common lymphoid (CLP) progenitors, then MEP, GMP and CFUs; committed, highly mitotic, less self-renewal.",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-haematopoiesis/13.jpg",
+     "lec": "Haematopoiesis",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -905,7 +919,14 @@ SINA.lectures["hemato1-haematopoiesis"] = {
     "Mature cells"
    ],
    "answer": 3,
-   "why": "The arrow points to: Mature cells. Red cells (120 days), platelets (7-10 days), white cells (days in blood)."
+   "why": "The arrow points to: Mature cells. Red cells (120 days), platelets (7-10 days), white cells (days in blood).",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-haematopoiesis/03.jpg",
+     "lec": "Haematopoiesis",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2157,7 +2178,14 @@ SINA.lectures["hemato1-iron"] = {
     "Transferrin"
    ],
    "answer": 0,
-   "why": "The arrow points to: Dietary iron. Haem iron (meat, Fe²⁺, ~20% absorbed) and non-haem iron (vegetables, Fe³⁺, 1-4% absorbed)."
+   "why": "The arrow points to: Dietary iron. Haem iron (meat, Fe²⁺, ~20% absorbed) and non-haem iron (vegetables, Fe³⁺, 1-4% absorbed).",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-iron/09.jpg",
+     "lec": "Iron metabolism",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -2856,7 +2884,14 @@ SINA.lectures["hemato1-b9-b12"] = {
     "Homocysteine"
    ],
    "answer": 3,
-   "why": "The arrow points to: Homocysteine. Accumulates when B12 or folate is lacking."
+   "why": "The arrow points to: Homocysteine. Accumulates when B12 or folate is lacking.",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-b9-b12/36.jpg",
+     "lec": "Vitamin B9 and B12 metabolism",
+     "n": 36
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -4029,7 +4064,14 @@ SINA.lectures["hemato1-anaemias"] = {
     "Macrocytic"
    ],
    "answer": 2,
-   "why": "The arrow points to: Microcytic, hypochromic. Low MCV, MCH and MCHC; iron deficiency is by far the most common cause; ferritin distinguishes it."
+   "why": "The arrow points to: Microcytic, hypochromic. Low MCV, MCH and MCHC; iron deficiency is by far the most common cause; ferritin distinguishes it.",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-anaemias/16.jpg",
+     "lec": "Anaemias",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -4653,7 +4695,14 @@ SINA.lectures["hemato1-wbc-1"] = {
     "Normal"
    ],
    "answer": 2,
-   "why": "The arrow points to: Moderate neutropenia. Moderate risk of infection."
+   "why": "The arrow points to: Moderate neutropenia. Moderate risk of infection.",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-wbc-1/41.jpg",
+     "lec": "White blood cells, part I: granulocytes",
+     "n": 41
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -4665,7 +4714,14 @@ SINA.lectures["hemato1-wbc-1"] = {
     "Severe neutropenia"
    ],
    "answer": 3,
-   "why": "The arrow points to: Severe neutropenia. High risk: fever above 39-40 °C, chills, necrotic tonsillitis without pus, lung and skin infections: an emergency."
+   "why": "The arrow points to: Severe neutropenia. High risk: fever above 39-40 °C, chills, necrotic tonsillitis without pus, lung and skin infections: an emergency.",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-wbc-1/42.jpg",
+     "lec": "White blood cells, part I: granulocytes",
+     "n": 42
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6498,7 +6554,14 @@ SINA.lectures["hemato1-primary"] = {
     "Aspirin"
    ],
    "answer": 3,
-   "why": "The arrow points to: Aspirin. Acetylates COX-1 permanently; anucleate platelets cannot replace it, so the effect lasts their lifespan."
+   "why": "The arrow points to: Aspirin. Acetylates COX-1 permanently; anucleate platelets cannot replace it, so the effect lasts their lifespan.",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-primary/49.jpg",
+     "lec": "Primary haemostasis",
+     "n": 49
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -7768,7 +7831,14 @@ SINA.lectures["hemato1-platelets"] = {
     "Above 50,000/µL"
    ],
    "answer": 2,
-   "why": "The arrow points to: 20,000-50,000/µL. Risk with trauma or invasive procedures."
+   "why": "The arrow points to: 20,000-50,000/µL. Risk with trauma or invasive procedures.",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-platelets/05.jpg",
+     "lec": "Thrombocytopenia and thrombocytosis",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -9062,7 +9132,14 @@ SINA.lectures["hemato1-transfusion"] = {
     "Red cell concentrate"
    ],
    "answer": 1,
-   "why": "The arrow points to: Fresh frozen plasma. 200-250 mL with fibrinogen and clotting factors, stored 1 year at -30 °C; used when coagulation factors are needed."
+   "why": "The arrow points to: Fresh frozen plasma. 200-250 mL with fibrinogen and clotting factors, stored 1 year at -30 °C; used when coagulation factors are needed.",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-transfusion/02.jpg",
+     "lec": "Blood groups and transfusion",
+     "n": 2
+    }
+   ]
   }
  ],
  "cards": [
@@ -9684,7 +9761,14 @@ SINA.lectures["hemato1-splenomegaly"] = {
     "Infiltration"
    ],
    "answer": 2,
-   "why": "The arrow points to: Congestion. Raised pressure in the portal or splenic vein: cirrhosis, portal or hepatic vein thrombosis (Budd-Chiari), right heart failure."
+   "why": "The arrow points to: Congestion. Raised pressure in the portal or splenic vein: cirrhosis, portal or hepatic vein thrombosis (Budd-Chiari), right heart failure.",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-splenomegaly/32.jpg",
+     "lec": "Splenomegaly",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",

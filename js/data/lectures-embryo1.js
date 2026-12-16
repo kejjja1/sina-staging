@@ -489,7 +489,14 @@ SINA.lectures["embryo1-gametogenesis"] = {
     "Primary spermatocyte"
    ],
    "answer": 2,
-   "why": "The arrow points to: Spermatogonia. Stem cells by the basal lamina of the seminiferous tubule; type A keep dividing, type B go on to become primary spermatocytes."
+   "why": "The arrow points to: Spermatogonia. Stem cells by the basal lamina of the seminiferous tubule; type A keep dividing, type B go on to become primary spermatocytes.",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-gametogenesis/16.jpg",
+     "lec": "Gametogenesis",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -501,7 +508,14 @@ SINA.lectures["embryo1-gametogenesis"] = {
     "Primary spermatocyte"
    ],
    "answer": 3,
-   "why": "The arrow points to: Primary spermatocyte. Largest germ cell (2n chromosomes, 4N DNA); a long prophase I (about 22 days) then meiosis I gives two short-lived secondary spermatocytes."
+   "why": "The arrow points to: Primary spermatocyte. Largest germ cell (2n chromosomes, 4N DNA); a long prophase I (about 22 days) then meiosis I gives two short-lived secondary spermatocytes.",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-gametogenesis/16.jpg",
+     "lec": "Gametogenesis",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -513,7 +527,14 @@ SINA.lectures["embryo1-gametogenesis"] = {
     "Primary oocyte"
    ],
    "answer": 0,
-   "why": "The arrow points to: Spermatids and spermiogenesis. Meiosis II gives four haploid spermatids that transform, without division, into spermatozoa: acrosome, condensed nucleus, flagellum, loss of cytoplasm."
+   "why": "The arrow points to: Spermatids and spermiogenesis. Meiosis II gives four haploid spermatids that transform, without division, into spermatozoa: acrosome, condensed nucleus, flagellum, loss of cytoplasm.",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-gametogenesis/18.jpg",
+     "lec": "Gametogenesis",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -1881,7 +1902,14 @@ SINA.lectures["embryo1-gastrulation"] = {
     "Primitive streak"
    ],
    "answer": 1,
-   "why": "The arrow points to: Neural crest. Cells at the edges of the folds migrate widely: spinal, cranial and autonomic ganglia, Schwann cells, meninges, melanocytes, adrenal medulla, facial bones, odontoblasts, heart septum."
+   "why": "The arrow points to: Neural crest. Cells at the edges of the folds migrate widely: spinal, cranial and autonomic ganglia, Schwann cells, meninges, melanocytes, adrenal medulla, facial bones, odontoblasts, heart septum.",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-gastrulation/32.jpg",
+     "lec": "Gastrulation and neurulation",
+     "n": 32
+    }
+   ]
   }
  ],
  "cards": [
@@ -2511,7 +2539,14 @@ SINA.lectures["embryo1-folding"] = {
     "Intraembryonic coelom"
    ],
    "answer": 0,
-   "why": "The arrow points to: Head fold. Brings the primordial heart, pericardial coelom and oropharyngeal membrane ventrally; the septum transversum ends up caudal to the heart; part of the yolk sac becomes the foregut."
+   "why": "The arrow points to: Head fold. Brings the primordial heart, pericardial coelom and oropharyngeal membrane ventrally; the septum transversum ends up caudal to the heart; part of the yolk sac becomes the foregut.",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-folding/17.jpg",
+     "lec": "Folding, somites and organogenesis",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -3209,7 +3244,14 @@ SINA.lectures["embryo1-placenta"] = {
     "Umbilical arteries"
    ],
    "answer": 0,
-   "why": "The arrow points to: Intervillous space. Formed from fused syncytiotrophoblast lacunae; the mature placenta holds about 150 mL of maternal blood, replaced three to four times a minute."
+   "why": "The arrow points to: Intervillous space. Formed from fused syncytiotrophoblast lacunae; the mature placenta holds about 150 mL of maternal blood, replaced three to four times a minute.",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-placenta/23.jpg",
+     "lec": "The placenta",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -3824,7 +3866,14 @@ SINA.lectures["embryo1-membranes"] = {
     "Chorionic villus sampling"
    ],
    "answer": 3,
-   "why": "The arrow points to: Chorionic villus sampling. Biopsy of trophoblast at 10-12 weeks for karyotype and genetic tests; earlier results than amniocentesis but a slightly higher miscarriage risk."
+   "why": "The arrow points to: Chorionic villus sampling. Biopsy of trophoblast at 10-12 weeks for karyotype and genetic tests; earlier results than amniocentesis but a slightly higher miscarriage risk.",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-membranes/19.jpg",
+     "lec": "Fetal membranes and fetal assessment",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -3836,7 +3885,14 @@ SINA.lectures["embryo1-membranes"] = {
     "Cordocentesis"
    ],
    "answer": 2,
-   "why": "The arrow points to: Amniocentesis. Amniotic fluid taken at 15-18 weeks for chromosomes, neural tube defects and genetic disorders; indications include maternal age, family or parental anomalies, previous spina bifida, inborn errors."
+   "why": "The arrow points to: Amniocentesis. Amniotic fluid taken at 15-18 weeks for chromosomes, neural tube defects and genetic disorders; indications include maternal age, family or parental anomalies, previous spina bifida, inborn errors.",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-membranes/16.jpg",
+     "lec": "Fetal membranes and fetal assessment",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -3848,7 +3904,14 @@ SINA.lectures["embryo1-membranes"] = {
     "Chorionic villus sampling"
    ],
    "answer": 0,
-   "why": "The arrow points to: Cordocentesis. Fetal blood drawn from the umbilical cord after 18 weeks for genetic, blood and infectious conditions."
+   "why": "The arrow points to: Cordocentesis. Fetal blood drawn from the umbilical cord after 18 weeks for genetic, blood and infectious conditions.",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-membranes/21.jpg",
+     "lec": "Fetal membranes and fetal assessment",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -3872,7 +3935,14 @@ SINA.lectures["embryo1-membranes"] = {
     "Cordocentesis"
    ],
    "answer": 1,
-   "why": "The arrow points to: Alpha-fetoprotein. Fetal glycoprotein (liver, yolk sac, gut), peaking in fetal serum at ~14 weeks; high in open neural tube and abdominal wall defects, low in maternal serum in Down syndrome."
+   "why": "The arrow points to: Alpha-fetoprotein. Fetal glycoprotein (liver, yolk sac, gut), peaking in fetal serum at ~14 weeks; high in open neural tube and abdominal wall defects, low in maternal serum in Down syndrome.",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-membranes/17.jpg",
+     "lec": "Fetal membranes and fetal assessment",
+     "n": 17
+    }
+   ]
   }
  ],
  "cards": [
@@ -4506,7 +4576,14 @@ SINA.lectures["embryo1-fetal-period"] = {
     "Weeks 13-16"
    ],
    "answer": 1,
-   "why": "The arrow points to: Weeks 17-20. Quickening (movements felt by the mother), lanugo and eyebrows, skin covered by vernix caseosa, brown fat for heat production, testes begin to descend."
+   "why": "The arrow points to: Weeks 17-20. Quickening (movements felt by the mother), lanugo and eyebrows, skin covered by vernix caseosa, brown fat for heat production, testes begin to descend.",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-fetal-period/16.jpg",
+     "lec": "The fetal period",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -4518,7 +4595,14 @@ SINA.lectures["embryo1-fetal-period"] = {
     "Weeks 26-29"
    ],
    "answer": 1,
-   "why": "The arrow points to: Weeks 21-25. Sucking and rapid eye movements, type II cells begin making surfactant; a baby born now can survive but with a high risk of neurodevelopmental disability."
+   "why": "The arrow points to: Weeks 21-25. Sucking and rapid eye movements, type II cells begin making surfactant; a baby born now can survive but with a high risk of neurodevelopmental disability.",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-fetal-period/17.jpg",
+     "lec": "The fetal period",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -4530,7 +4614,14 @@ SINA.lectures["embryo1-fetal-period"] = {
     "Weeks 21-25"
    ],
    "answer": 1,
-   "why": "The arrow points to: Weeks 26-29. Viable: lungs and CNS can maintain breathing and temperature; the spleen hands blood production over to the bone marrow by about 28 weeks."
+   "why": "The arrow points to: Weeks 26-29. Viable: lungs and CNS can maintain breathing and temperature; the spleen hands blood production over to the bone marrow by about 28 weeks.",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-fetal-period/18.jpg",
+     "lec": "The fetal period",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -5180,7 +5271,14 @@ SINA.lectures["embryo1-git"] = {
     "Foregut buds"
    ],
    "answer": 2,
-   "why": "The arrow points to: Midgut. From the distal duodenum to the proximal two-thirds of the transverse colon (jejunum, ileum, caecum, appendix, ascending colon); supplied by the superior mesenteric artery."
+   "why": "The arrow points to: Midgut. From the distal duodenum to the proximal two-thirds of the transverse colon (jejunum, ileum, caecum, appendix, ascending colon); supplied by the superior mesenteric artery.",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-git/33.jpg",
+     "lec": "Development of the digestive system",
+     "n": 33
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",

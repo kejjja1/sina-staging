@@ -1559,6 +1559,32 @@ SINA.lectures["genetics1-intro"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Nucleoside against nucleotide</strong>: <strong>nucleoside = base + sugar</strong>; <strong>nucleotide = nucleoside + one, two or three phosphates</strong>. The <strong>phosphates give DNA its negative charge</strong>, and the <strong>N-glycosidic bond</strong> joins the sugar's <strong>C1′</strong> to <strong>N1 of a pyrimidine or N9 of a purine</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Purines against pyrimidines</strong>: <strong>A and G are purines</strong> (two rings), <strong>C, T and U pyrimidines</strong> (one ring). <strong>A pairs with T or U by 2 hydrogen bonds, G with C by 3</strong> — and a purine always facing a pyrimidine is what gives the helix its <strong>uniform width</strong>. <strong>Thymine is uracil with a methyl at position 5</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Ribose against deoxyribose</strong>: ribose carries <strong>OH at both 2′ and 3′</strong>; deoxyribose has <strong>H at 2′</strong>. That missing 2′-OH is exactly why <strong>DNA is the more stable of the two</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Polymerisation runs 5′ → 3′</strong>, always: the chain's <strong>3′-OH</strong> attacks the incoming nucleotide's <strong>5′-phosphate</strong>, making a <strong>3′-5′ phosphodiester bond</strong>. A polynucleotide has a <strong>5′ phosphoryl end and a 3′ hydroxyl end</strong>, and the two strands are <strong>antiparallel</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The dates that come up</strong>: <strong>1865</strong> Mendel · <strong>1869</strong> Miescher isolates nuclein · <strong>1928</strong> Griffith's transformation · <strong>1944</strong> Avery, MacLeod and McCarty — DNA is the transforming principle · <strong>1950</strong> Chargaff · <strong>1952</strong> Hershey and Chase · <strong>1953</strong> Watson and Crick · <strong>1961</strong> Jacob and Monod."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The central dogma, with the three verbs</strong>: <strong>replication</strong> DNA → DNA · <strong>transcription</strong> DNA → RNA · <strong>translation</strong> RNA → protein, in the cytoplasm. Of the RNAs, <strong>only mRNA is coding</strong>."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -3636,6 +3662,48 @@ SINA.lectures["genetics1-genome"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Chargaff, and what it does and does not say</strong>: <strong>A = T and G = C</strong>, so <strong>(A+G)/(T+C) = 1</strong> — purines equal pyrimidines. But <strong>(C+G)/(A+T) is not 1</strong>: the <strong>GC content is characteristic of a species</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>A GC-rich stretch is harder to melt</strong>: <strong>G≡C has 3 hydrogen bonds (≈ −63 kJ) against A=T's 2 (≈ −21 kJ)</strong>, so it needs more heat to denature. Denaturation is <strong>reversible</strong> — renaturation or hybridisation."
+  },
+  {
+   "t": "note",
+   "html": "<strong>B-DNA by the numbers</strong>: <strong>right-handed</strong>, <strong>~2.0 nm</strong> wide, <strong>10 bp per turn = 3.4 nm</strong>, so <strong>0.34 nm between consecutive nucleotides</strong>. <strong>A-DNA</strong> is right-handed and dehydrated; <strong>Z-DNA</strong> is the <strong>left-handed</strong> rarity, at high salt with alternating purine-pyrimidine."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The genome in numbers</strong>: <strong>3.055 billion bp</strong>, <strong>about 2.3 m per haploid genome</strong>, <strong>19,969 genes</strong> in only <strong>1 to 5% coding</strong> DNA, and <strong>about 45% repeated sequences</strong>. The <strong>T2T consortium (2022)</strong> gave the first truly complete genome."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The dispersed repeats, by share</strong>: <strong>LINEs ≈ 21%</strong> — autonomous, <strong>encode reverse transcriptase</strong> · <strong>SINEs (Alu) ≈ 13%</strong> — <strong>non-autonomous, under 500 bp, borrow the LINE machinery</strong> · <strong>LTR retrotransposons ≈ 8%</strong> · <strong>DNA transposons ≈ 3%</strong>, cut-and-paste and now inactive."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The tandem repeats and what each is used for</strong>: <strong>microsatellites (STRs)</strong> — <strong>1–6 bp</strong> units, <strong>forensics and paternity</strong> · <strong>minisatellites (VNTRs)</strong> — DNA fingerprinting · <strong>satellite DNA</strong> — <strong>structural</strong> (centromeres), <strong>so hardly polymorphic</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Mitochondrial DNA is different on every count</strong>: <strong>circular, naked, no histones, no repair system</strong>, so its <strong>mutation rate is about ten times the nuclear one</strong>; <strong>polymerase γ</strong>; <strong>UGA codes tryptophan</strong>; and it is <strong>maternally inherited — an affected father transmits to no child</strong>. It encodes <strong>13 oxidative phosphorylation proteins, 22 tRNAs and 2 rRNAs</strong> — hence mitochondrial myopathies, <strong>Leber</strong> and <strong>MELAS</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The compaction ladder</strong>: <strong>nucleosome 10–11 nm (×6–7)</strong> — <strong>146 bp wrapped twice</strong> round the octamer, <strong>55 bp linker</strong>, H1 outside → <strong>solenoid 30 nm (×40)</strong> → <strong>looped domains 300 nm</strong> → <strong>chromatid 700 nm</strong> → <strong>metaphase chromosome ×10,000</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Euchromatin against heterochromatin</strong>: <strong>open, active, light-staining, early-replicating, central</strong> against <strong>dense, silent, dark, late-replicating, at the periphery</strong>. The marks: <strong>high acetylation and H3K4me3</strong> open it; <strong>H3K9me3, H3K27me3 and DNA methylation</strong> close it — <strong>all without altering the sequence</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Telomeres and centromeres</strong>: telomeres are <strong>TTAGGG</strong> tandem repeats, about <strong>1,000 copies</strong>, with a <strong>G-rich 3′ overhang</strong> forming a protective loop; they shorten each replication and after <strong>40 to 60 cycles</strong> the cell goes to apoptosis. <strong>Centromeres</strong> are <strong>satellite DNA</strong> and carry the <strong>kinetochore</strong>."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -5538,6 +5606,40 @@ SINA.lectures["genetics1-replication"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Semi-conservative, and how it was proved</strong>: each daughter keeps <strong>one parental and one new strand</strong>. <strong>Meselson and Stahl</strong>: after <strong>one cycle all the DNA was a single hybrid band</strong> — which kills the <strong>conservative</strong> model at once, and the <strong>dispersive</strong> one at the second cycle."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Initiation, with no polymerase in it</strong>: the <strong>ORC</strong> recognises the <strong>origin</strong>, licensing factors load the <strong>MCM helicase</strong>, the bubble opens and <strong>each origin gives two forks</strong>. Eukaryotes have <strong>many origins, about 40 kb apart</strong>, typically <strong>AT-rich because they open more easily</strong> — and licensing ensures <strong>one replication per cell cycle</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Who does what at the fork</strong>: <strong>helicase</strong> unwinds (ATP) · <strong>primase</strong> lays the RNA-DNA primer — helicase + primase = <strong>primosome</strong> · <strong>RPA</strong> coats and stabilises the single strands · <strong>topoisomerase I</strong> cuts <strong>one</strong> strand, <strong>no ATP</strong> · <strong>topoisomerase II</strong> cuts <strong>both</strong>, <strong>needs ATP</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The polymerases to keep straight</strong>: <strong>Pol α</strong> primes, <strong>no proofreading</strong> · <strong>Pol ε</strong> the <strong>leading</strong> strand · <strong>Pol δ</strong> the <strong>lagging</strong> strand and the gap filling · <strong>Pol β</strong> base excision repair only · <strong>Pol γ</strong> mitochondria, both strands. <strong>All but α and β proofread with a 3′→5′ exonuclease</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>PCNA is the sliding clamp</strong>: a protein ring loaded by <strong>replication factor C</strong> that encircles the DNA and <strong>holds Pol δ or ε on it</strong>, raising <strong>processivity</strong> so thousands of nucleotides go in without the enzyme falling off."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Okazaki maturation, in order</strong>: <strong>Pol δ extends</strong> the fragment → <strong>RNase H removes the RNA primer and FEN1 clears the rest</strong> → <strong>Pol δ fills the gap</strong> → <strong>DNA ligase I seals the nick</strong>. <strong>The primer is not removed by DNase</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The end-replication problem</strong>: the lagging strand <strong>cannot copy the chromosome end</strong> — removing the last primer leaves a gap, so <strong>telomeres shorten every division</strong>. <strong>Telomerase</strong> answers it: a <strong>reverse transcriptase</strong>, an <strong>RNA-dependent DNA polymerase</strong>, adding TTAGGG repeats to the 3′ end."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Prokaryote against eukaryote, term for term</strong>: <strong>Pol III against Pol δ/ε</strong> · <strong>Pol I against RNase H + FEN1 + Pol δ</strong> for primer removal · <strong>DnaB against CMG</strong> · <strong>SSB against RPA</strong> · <strong>DnaG against primase-Pol α</strong> · <strong>β-clamp against PCNA</strong>. <strong>Topoisomerase II decatenates in both</strong>."
   }
  ],
  "cards": [
@@ -7510,6 +7612,32 @@ SINA.lectures["genetics1-transcription"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Which strand is which</strong>: the <strong>sense (coding, non-template)</strong> strand has <strong>the same sequence as the mRNA</strong>, with T for U, and is <strong>not copied</strong>; the <strong>antisense (template)</strong> strand is the one <strong>read 3′→5′</strong>, and the mRNA is <strong>complementary</strong> to it. <strong>RNA is always built 5′→3′</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Tm</strong> is the temperature at which <strong>50% of the base pairs have separated</strong>, and it <strong>rises with GC content, length and cation concentration</strong> — cations shielding the phosphate repulsion. Separation is read off the <strong>hyperchromic effect</strong>: <strong>single-stranded DNA absorbs more UV at 260 nm</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three polymerases and their products</strong>: <strong>Pol I</strong> — in the <strong>nucleolus</strong>, the <strong>47S pre-rRNA</strong> giving <strong>18S, 5.8S and 28S</strong>, from the acrocentric chromosomes <strong>13, 14, 15, 21, 22</strong> · <strong>Pol II</strong> — <strong>mRNA</strong> and regulatory RNAs · <strong>Pol III</strong> — <strong>tRNA, 5S rRNA, U6</strong>. <strong>5S rRNA is the odd one out: Pol III, not Pol I</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The CTD is why Pol II can do more than transcribe</strong>: <strong>52 heptapeptide repeats</strong> on RPB1, <strong>absent from Pol I and Pol III</strong>. <strong>Phosphorylating its serines</strong> drives initiation, elongation and termination and makes it the <strong>platform for capping, splicing and polyadenylation</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>What stabilises the double helix</strong>, in three terms: <strong>hydrogen bonds</strong> (2 for A-T, 3 for G-C), <strong>base stacking</strong> (hydrophobic), and <strong>electrostatic interactions</strong> with the phosphate backbone and ions."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The hairpin (stem-loop) earns its place</strong>: it <strong>pauses RNA polymerase for termination</strong>, helps <strong>splice-site recognition</strong>, regulates <strong>translation initiation from the 5′ UTR</strong>, and <strong>protects the RNA from degradation</strong>."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -8963,6 +9091,40 @@ SINA.lectures["genetics1-rna-processing"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The cap is unique in chemistry</strong>: a <strong>7-methylguanosine</strong> joined by a <strong>5′-5′ triphosphate bond</strong> — the only such link in the cell — added <strong>co-transcriptionally at about 20 to 30 nt</strong>. Order: <strong>triphosphatase → guanylyltransferase → methyltransferase</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>What the cap and the tail each do</strong>: the <strong>cap</strong> protects from <strong>5′→3′</strong> exonucleases, is <strong>required for export</strong>, helps ribosome binding and the splicing of the first intron; the <strong>poly(A) tail</strong> (about <strong>200 adenines</strong>) protects from <strong>3′→5′</strong> exonucleases, aids export and raises translation efficiency and lifespan."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Polyadenylation needs four players</strong>: <strong>CPSF</strong> binds the <strong>AAUAAA</strong> signal, <strong>CstF</strong> the downstream GU-rich region, <strong>poly(A) polymerase</strong> adds the adenines <strong>without a template</strong>, and <strong>PABP</strong> binds and stabilises the tail."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Splicing is two transesterifications</strong>: the <strong>2′-OH of the branch-point adenine</strong> attacks the <strong>5′ splice site</strong>, making the <strong>lariat</strong>; then the <strong>3′-OH of the upstream exon</strong> attacks the <strong>3′ splice site</strong>, joining the exons and releasing the intron. The snRNPs: <strong>U1, U2, U4/U6 and U5</strong>, with <strong>U2 recognising the branch point</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The five mechanisms of alternative splicing</strong>: <strong>exon skipping</strong>, <strong>alternative 5′ or 3′ splice sites</strong>, <strong>intron retention</strong> and <strong>mutually exclusive exons</strong> — regulated by <strong>SR proteins and hnRNPs</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The isoform examples</strong>: <strong>calcitonin in the thyroid, CGRP in the nervous system</strong>, from one gene · <strong>Bcl-xL anti-apoptotic against Bcl-xS pro-apoptotic</strong> · <strong>CD44</strong>, over 20 isoforms in adhesion and metastasis · <strong>SMN1 functional, SMN2 only partially</strong> — spinal muscular atrophy."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Editing against alternative splicing</strong>: editing changes <strong>single nucleotides</strong>, giving <strong>one or a few amino acids</strong> different — <strong>ADAR</strong> does <strong>A to I</strong>, <strong>APOBEC</strong> does <strong>C to U</strong>; splicing includes or skips <strong>exons</strong>, giving <strong>whole different proteins</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Only fully processed mRNA leaves the nucleus</strong> — capped, spliced and polyadenylated. So <strong>processing is itself a level of regulation</strong>: badly spliced or uncapped transcripts are degraded, never exported."
   }
  ],
  "cards": [
@@ -10808,6 +10970,48 @@ SINA.lectures["genetics1-translation"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Why 64</strong>: <strong>4 bases read in threes = 4³ = 64 codons</strong> for 20 amino acids plus stops — hence the code is <strong>degenerate</strong>. Its other properties: <strong>triplet, non-overlapping, universal with exceptions</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The exceptions to universality</strong>: in <strong>human mitochondria</strong>, <strong>UGA is tryptophan instead of stop</strong> and <strong>AUA is methionine instead of isoleucine</strong>; in <strong>ciliates</strong>, <strong>UAA and UAG code glutamine</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Frameshift against in-frame</strong>: an insertion or deletion that is <strong>not a multiple of 3</strong> shifts the reading frame and <strong>changes every codon downstream</strong>; one that <strong>is a multiple of 3</strong> only adds or removes amino acids. Each strand has <strong>three possible reading frames</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>tRNA by its landmarks</strong>: <strong>cloverleaf</strong> in 2D, <strong>L-shaped</strong> in 3D, with the <strong>anticodon loop</strong> and the <strong>CCA 3′ end</strong> where the amino acid attaches. The codon read <strong>5′→3′</strong> pairs <strong>antiparallel</strong> with the anticodon."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Aminoacyl-tRNA synthetases are the real guarantors of the code</strong>: one enzyme per amino acid, <strong>amino acid + ATP → aminoacyl-adenylate</strong>, then transfer to the tRNA's 3′ end. <strong>The ribosome reads the anticodon, not the amino acid</strong>, so a mischarged tRNA inserts the wrong residue."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The three ribosome sites</strong>: <strong>A</strong> — entry of the charged tRNA · <strong>P</strong> — holds the growing chain · <strong>E</strong> — the empty tRNA on its way out. <strong>Peptidyl transferase is in the large subunit and is a ribozyme — rRNA, not protein</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Elongation in three steps</strong>: <strong>eEF1A-GTP</strong> delivers the aa-tRNA to the A site, and correct pairing triggers GTP hydrolysis — <strong>the main fidelity checkpoint</strong> · <strong>peptidyl transfer</strong> · <strong>translocation driven by eEF2-GTP</strong>, moving the ribosome <strong>one codon</strong> on."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Termination</strong>: <strong>all three stop codons — UAA, UAG, UGA — are recognised by the single factor eRF1</strong>, escorted by eRF3-GTP; eRF1's <strong>GGQ motif</strong> enters the peptidyl transferase centre and releases the peptide."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Wobble</strong> is flexibility at the <strong>third codon base</strong> (G-U, for instance), which lets <strong>one tRNA read several codons</strong> — the structural explanation of the code's degeneracy."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Where a protein is made decides where it goes</strong>: <strong>free</strong> ribosomes make cytosolic, nuclear and mitochondrial proteins; <strong>ER-bound</strong> ones make secreted and membrane proteins, the <strong>signal peptide</strong> being caught by the <strong>SRP</strong> for co-translational translocation. And <strong>miRNA</strong> is <strong>partially</strong> complementary and represses, while <strong>siRNA</strong> is <strong>perfectly</strong> complementary and cleaves."
   }
  ],
  "cards": [
@@ -12700,6 +12904,44 @@ SINA.lectures["genetics1-mutation"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The scale decides the discipline</strong>: up to about <strong>1 kb</strong> is <strong>molecular genetics</strong>; <strong>hundreds of kb to 2–5 Mb</strong> is <strong>molecular cytogenetics</strong>; whole chromosomes are <strong>cytogenetics</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Germline against somatic</strong>: a <strong>germline</strong> mutation is in the gametes, is <strong>transmitted</strong>, and is then <strong>present in every cell of the descendant</strong>; a <strong>somatic</strong> one is <strong>not inherited</strong> and is confined to the mutated cell and its clone. <strong>Mosaicism</strong> is dated by its timing — <strong>somatic mosaicism early in embryogenesis, germline mosaicism during gonadal development</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Transition against transversion</strong>: a <strong>transition</strong> swaps <strong>like for like</strong> (purine for purine, pyrimidine for pyrimidine); a <strong>transversion</strong> swaps <strong>purine for pyrimidine</strong>. <strong>Transitions are about twice as common</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The substitution types and their examples</strong>: <strong>synonymous</strong> — same amino acid, usually neutral · <strong>missense</strong> — <strong>HBB Glu to Val in sickle cell disease</strong> · <strong>nonsense</strong> — a stop codon, <strong>DMD in Duchenne</strong>, β-globin codon 39 in β-thalassaemia · <strong>readthrough</strong> — a longer protein · <strong>frameshift</strong> — <strong>HEXA in Tay-Sachs</strong> · <strong>dominant-negative</strong> — <strong>FBN1 in Marfan</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The splice-site rule</strong>: an intron <strong>starts with GT (donor, 5′) and ends with AG (acceptor, 3′)</strong>. <strong>Donor</strong> mutations typically give <strong>intron retention</strong>; <strong>acceptor</strong> mutations give <strong>exon skipping</strong>; cryptic sites may also be used."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The nomenclature prefixes</strong>: <strong>c.</strong> coding DNA · <strong>g.</strong> genomic · <strong>m.</strong> mitochondrial · <strong>r.</strong> RNA, in lower case · <strong>p.</strong> protein. <strong>The prefix is not a base</strong> — c.76A>T means <strong>position 76 of the coding sequence</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Spontaneous damage, by frequency per cell per generation</strong>: <strong>depurination about 10,000 — the most frequent</strong>, leaving an <strong>AP site</strong> · <strong>cytosine deamination 500–600</strong>, <strong>C → U</strong> which pairs with A, so <strong>C-G becomes T-A</strong> · <strong>depyrimidination about 20</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The mutagens, by lesion</strong>: <strong>UV at 260 nm</strong> → <strong>thymine dimers</strong> · <strong>gamma</strong> → <strong>double-strand breaks</strong> · <strong>alkylating agents</strong> → <strong>6-O-methylguanine pairs with T</strong>, so <strong>G-C becomes A-T</strong> · <strong>ROS</strong> → 8-oxoguanine · <strong>intercalators</strong> → blocked unwinding."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Matching the repair pathway to the lesion</strong>: <strong>BER</strong> — <strong>a single damaged base</strong> (glycosylase, AP endonuclease, Pol β) · <strong>NER</strong> — <strong>bulky lesions such as thymine dimers</strong> · <strong>MMR</strong> — <strong>mispairs and small indels after replication</strong> · <strong>homologous recombination</strong> — double-strand breaks, <strong>accurate, uses the sister chromatid</strong> · <strong>non-homologous end joining</strong> — <strong>fast but error-prone</strong>."
   }
  ],
  "cards": [
@@ -14633,6 +14875,44 @@ SINA.lectures["genetics1-chromosomal"] = {
    }
   }
  ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Constitutional against acquired</strong>: <strong>constitutional</strong> anomalies are <strong>in all organs</strong> — the accident was in a gamete or just after fertilisation; <strong>acquired</strong> ones affect <strong>one organ</strong>, arose during life, and often go with <strong>a cancer in that organ</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Where the nondisjunction happened shows in the gametes</strong>: in <strong>meiosis I</strong> (homologues) you get <strong>n+1, n+1, n−1, n−1</strong>; in <strong>meiosis II</strong> (sister chromatids) you get <strong>n+1, n−1, n, n</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The three autosomal trisomies</strong>: <strong>13 Patau</strong> — about <strong>1:10,000 to 1:20,000</strong>, <strong>microphthalmia, cleft lip and palate, polydactyly</strong>, most die within a year · <strong>18 Edwards</strong> — about <strong>1:5,000</strong>, <strong>rocker-bottom feet, overlapping fingers</strong> · <strong>21 Down</strong> — about <strong>1:700</strong>, <strong>hypotonia and AV canal defects</strong>, survival into adulthood common."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The sex-chromosome aneuploidies</strong>: <strong>47,XXY Klinefelter</strong> — 1:500 males, <strong>tall, small testes, infertile</strong> · <strong>47,XXX</strong> — 1:1,000, <strong>only about 10% ever diagnosed</strong> · <strong>47,XYY</strong> — 1:840, <strong>normal fertility</strong> · <strong>45,X Turner</strong> — 1:2,000 females, <strong>short stature, gonadal dysgenesis, primary amenorrhoea</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Polyploidy</strong>: <strong>triploidy (3n = 69) is the commonest</strong> and ends in spontaneous abortion. It comes from <strong>digyny</strong> (a diploid egg, maternal) or <strong>diandry</strong> — either <strong>dispermy</strong> (two sperm) or <strong>diplospermy</strong> (one diploid sperm). <strong>69,XXY with an X and a Y from the father means meiosis I</strong>, since X and Y separate then."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Balanced against unbalanced</strong>: a <strong>balanced</strong> rearrangement loses no material and the <strong>carrier is usually normal</strong> — but can make <strong>unbalanced gametes</strong>, so miscarriage or a malformed child; an <strong>unbalanced</strong> one is a <strong>partial trisomy or monosomy</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The structural anomalies, by mechanism</strong>: <strong>terminal deletion</strong> — one break · <strong>interstitial deletion</strong> — two breaks in one arm · <strong>isochromosome</strong> — one arm lost, the other duplicated (<strong>i(Xq) resembles Turner</strong>) · <strong>ring</strong> — a break on each arm, ends fused, <strong>telomeric fragments lost</strong> · <strong>inversion</strong> — <strong>paracentric excludes the centromere, pericentric includes it</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Robertsonian translocation</strong>: two <strong>acrocentric</strong> chromosomes (<strong>13, 14, 15, 21, 22</strong>) fuse at the centromeres, so <strong>the carrier has 45 chromosomes and is normal</strong>. Of the <strong>six</strong> possible conceptions <strong>only three are viable</strong> — which is why with <strong>t(14;21)</strong> the risk of Down syndrome <strong>among live births is about 1/3</strong>, the rest miscarrying."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Which test finds what</strong>: <strong>karyotype</strong> — genome-wide but only <strong>5–10 Mb</strong>, <strong>the only one that sees balanced translocations and inversions</strong>, and it <strong>needs dividing cells</strong> · <strong>FISH</strong> — <strong>100 kb to 1 Mb</strong>, <strong>needs a prior hypothesis</strong> · <strong>CMA</strong> — <strong>10 to 50 kb</strong>, the <strong>first-line test for developmental delay, autism and intellectual disability</strong>, but <strong>blind to balanced rearrangements</strong> · <strong>MLPA</strong> — single exons · <strong>NGS</strong> — <strong>1 bp</strong>, weak on large structural anomalies."
+  }
+ ],
  "cards": [
   {
    "id": "x0",
@@ -15942,6 +16222,48 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
     }
    ],
    "followUps": {}
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Which techniques need living cells</strong>: <strong>karyotype and FISH work on cells</strong>; <strong>CMA, MLPA and NGS work on extracted DNA</strong>. Only the <strong>karyotype needs dividing cells in metaphase</strong>, so it needs a culture."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Resolution from coarsest to finest</strong>: <strong>karyotype 5–10 Mb</strong> → <strong>FISH 100 kb to 1 Mb</strong> → <strong>CMA 10–50 kb</strong> → <strong>MLPA single exons</strong> → <strong>NGS 1 bp</strong>. Resolution rises as <strong>scope narrows</strong> — except CMA, which is both genome-wide and fine."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>The karyotype's one irreplaceable strength</strong>: it is the <strong>only technique that detects balanced translocations and inversions</strong>, because they change <strong>no amount of DNA</strong> — which is exactly why CMA and MLPA are blind to them. It also <strong>finds the unexpected anywhere in the genome</strong>, needing no hypothesis."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The blood karyotype, step by step</strong>: anticoagulated blood → <strong>culture with a mitogen, 72 h at 37 °C</strong> → <strong>colcemid</strong> to arrest at metaphase → <strong>hypotonic solution</strong> to burst red cells and swell white ones → <strong>methanol and acetic acid</strong> to fix → drops on a slide → <strong>Trypsin-Giemsa banding</strong> → analysis. Banding gives <strong>400–550 bands routinely, 550–850 at high resolution</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The bandings</strong>: <strong>G</strong> — Giemsa, the routine standard · <strong>Q</strong> — fluorescent quinacrine · <strong>R</strong> — the <strong>opposite pattern to G</strong>, good for chromosome ends · <strong>C</strong> — <strong>constitutive heterochromatin</strong>, centromeric · <strong>NOR</strong> — nucleolar organiser regions on the acrocentrics."
+  },
+  {
+   "t": "note",
+   "html": "<strong>FISH is fast because it reads interphase nuclei</strong> — <strong>no culture needed</strong>. But it is <strong>targeted: it needs a hypothesis and the right probe</strong>, sees nothing outside the probed region, and <strong>cannot detect point mutations</strong>. Probe types: <strong>dual colour, break-apart, dual fusion</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>How CMA actually reads out</strong>: patient and reference DNA are labelled differently and hybridised, then copy number is compared per spot — <strong>2 against 2 normal, 3 against 2 a gain, 1 against 2 a loss</strong>, as a shift in the log2 ratio. It is <strong>first-line for developmental delay, autism and intellectual disability</strong>, and an <strong>SNP array also shows regions of homozygosity</strong>, hinting at uniparental disomy."
+  },
+  {
+   "t": "note",
+   "html": "<strong>MLPA's niche</strong>: <strong>exon-level deletions and duplications in a known gene</strong> — <strong>DMD, BRCA1/2, MSH2</strong> — <strong>rapid, cheap, no culture, little DNA</strong>. But it needs <strong>prior knowledge of the gene</strong>, sees no point mutations, and <strong>cannot give the exact size or location</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Pick the test from the question</strong>: suspected <strong>aneuploidy or a balanced rearrangement → karyotype</strong> · a <strong>known region or a fast answer → FISH</strong> · <strong>developmental delay or intellectual disability → CMA first</strong> · <strong>exon deletions in a known gene → MLPA</strong> · <strong>point mutations or many candidate genes → NGS</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>NGS brings a problem the others don't</strong>: <strong>variants of uncertain significance</strong> and <strong>incidental or secondary findings</strong> — a hereditary cancer variant turning up while testing for a neurological disorder — which is why consent and counselling are part of the test."
   }
  ],
  "cards": [
@@ -17781,6 +18103,52 @@ SINA.lectures["genetics1-heredity"] = {
      }
     ]
    }
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>The Moroccan breakdown of genetic disorders</strong>: <strong>autosomal recessive about 74%</strong>, <strong>autosomal dominant about 17%</strong>, <strong>X-linked about 5%</strong>, mitochondrial and Y-linked about <strong>0.4%</strong> each. About <strong>6 to 8% of births worldwide</strong> involve a genetic or partly genetic anomaly."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Congenital is not the same as genetic</strong>: congenital means <strong>present at birth, genetic or not</strong> — congenital rubella and fetal alcohol syndrome are congenital and <strong>not</strong> genetic. And <strong>acquired is not always non-genetic</strong>: susceptibility may still be inherited."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Autosomal dominant</strong>: <strong>one mutated allele is enough</strong>, <strong>both sexes equally</strong>, <strong>vertical</strong> transmission across generations. <strong>a/a × A/a gives a 50% recurrence risk in every pregnancy</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The four AD pitfalls</strong>: <strong>de novo mutation</strong> — absent in both parents, <strong>commoner in the paternal germline with age</strong> (achondroplasia) · <strong>germline mosaicism</strong> — <strong>recurrence risk 2 to 10%, so negative parental testing is not zero risk</strong> · <strong>incomplete penetrance</strong> — R = affected carriers / all carriers, <strong>retinoblastoma about 90%</strong>, so a generation can seem skipped · <strong>variable expressivity</strong> — the same mutation, different severity. <strong>Pleiotropy</strong> is one gene affecting several tissues."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Autosomal recessive</strong>: affected are <strong>a/a</strong>, the <strong>parents are healthy carriers</strong>, and the pattern is <strong>horizontal</strong> — siblings in one generation, often skipping generations. <strong>Aa × Aa gives 25% affected</strong> — and <strong>a healthy child of two carriers has a 2/3 chance of being a carrier</strong>, not 1/2."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Consanguinity</strong> raises the frequency of <strong>homozygotes</strong> and lowers that of heterozygotes — which is why it matters so much for AR disease. <strong>First cousins share a pair of grandparents</strong>, and it is <strong>the child who is consanguineous, not the marriage</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>X-linked recessive</strong>: <strong>males are hemizygous</strong>, so one mutation means disease; <strong>there is never father-to-son transmission</strong>. The classic pattern is <strong>affected grandfather → carrier daughter → affected grandson</strong>. Carrier mother and healthy father: <strong>half the sons affected, half the daughters carriers</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>X-linked dominant</strong>: <strong>both sexes affected, still no father-to-son transmission</strong>, <strong>often more severe in males and sometimes lethal to them</strong>. An <strong>affected father has all daughters affected and no son affected</strong>; an <strong>affected mother passes it to half her children whatever the sex</strong>."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Mitochondrial inheritance</strong>: <strong>16,569 bp, 37 genes</strong>, <strong>transmitted by the mother only — fathers never transmit</strong>, <strong>both sexes affected</strong>, and <strong>heteroplasmy</strong> explains why severity varies between siblings. Males are often more severely affected."
+  },
+  {
+   "t": "note",
+   "html": "<strong>The liability-threshold model</strong> is what makes multifactorial disease look non-Mendelian: many risk alleles plus environment, and the <strong>disease appears once a threshold is crossed</strong> — so there is <strong>familial aggregation without Mendelian ratios</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Prader-Willi against Angelman</strong>, both at <strong>15q11-q13</strong>: <strong>Prader-Willi</strong> is loss of the <strong>paternal</strong> contribution — hypotonia, hyperphagia, early obesity; <strong>Angelman</strong> is loss of the <strong>maternal</strong> one, at <strong>UBE3A</strong> — absent speech, tremulous movements, seizures. <strong>The deletion is silent in the parent who carries it on the already-silenced chromosome: what matters is the parent of origin in the child</strong>."
   }
  ],
  "cards": [

@@ -2251,13 +2251,6 @@ SINA.lectures["physio-intro-neuro"] = {
    "extra": "Production exceeds <b>drainage</b>"
   },
   {
-   "id": "s36vrm6a",
-   "type": "text",
-   "front": "Neurotransmitters of the autonomic nervous system?",
-   "back": "ACh at all autonomic ganglia (nicotinic) and all parasympathetic terminals (muscarinic); NE at most sympathetic terminals; adrenaline is a hormone from the adrenal medulla",
-   "extra": "Both sympathetic and parasympathetic <b>preganglionic</b> neurons release ACh onto nicotinic receptors"
-  },
-  {
    "id": "s36vrm6c",
    "type": "text",
    "front": "3 exceptions in the sympathetic nervous system?",
@@ -19048,13 +19041,6 @@ SINA.lectures["physio-vestibular"] = {
    "extra": "The CNS reweights inputs: close your eyes and you rely more on the others"
   },
   {
-   "id": "s36vrmi6",
-   "type": "text",
-   "front": "Kinesthesis vs equilibrium?",
-   "back": "Kinesthesis: awareness of relative position and motion of body parts (somatosensory)<br>Equilibrium: balance, mediated by the vestibular system",
-   "extra": "Vestibular system senses the <b>head</b>, not the body"
-  },
-  {
    "id": "s36vrmi8",
    "type": "text",
    "front": "Otolith organs vs semicircular canals?",
@@ -25080,7 +25066,8 @@ SINA.lectures["physio-chemical"] = {
    "id": "x6",
    "type": "text",
    "front": "Direct vs indirect receptors?",
-   "back": "Direct = ion channel, fast (ACh, amino acids). Indirect = second messenger, slow and long-lasting (amines, peptides, gases)."
+   "back": "Direct = ion channel, fast (ACh, amino acids). Indirect = second messenger, slow and long-lasting (amines, peptides, gases).",
+   "img": "files/cards/physio-chemical/sina_p03_32.jpg"
   },
   {
    "id": "x7",
@@ -25183,13 +25170,6 @@ SINA.lectures["physio-chemical"] = {
    "extra": "Glutamate opens cation channels; GABA/glycine open Cl⁻ channels"
   },
   {
-   "id": "s36vrm7l",
-   "type": "text",
-   "front": "Classes of neurotransmitters?",
-   "back": "Acetylcholine; biogenic amines (catecholamines, serotonin); amino acids (glutamate, glycine, GABA); peptides (endorphins, substance P); ATP and gases (NO)",
-   "extra": "Different classes act on different <b>receptor types and timescales</b>"
-  },
-  {
    "id": "s36vrm7n",
    "type": "text",
    "front": "Why can the same transmitter excite or inhibit?",
@@ -25197,26 +25177,11 @@ SINA.lectures["physio-chemical"] = {
    "extra": "The <b>receptor</b>, not the transmitter, decides"
   },
   {
-   "id": "s36vrm7p",
-   "type": "text",
-   "front": "Direct (fast) vs indirect (slow) receptor mechanisms?",
-   "back": "Direct: NT opens an ion channel (ACh, amino acids) → fast<br>Indirect: second messengers (amines, peptides, gases) → slow, long-lasting",
-   "extra": "Second-messenger cascades <b>amplify and prolong</b> signals",
-   "img": "files/cards/physio-chemical/sina_p03_32.jpg"
-  },
-  {
    "id": "s36vrm7r",
    "type": "text",
    "front": "3 ways transmitter action is terminated?",
    "back": "Reuptake (active transport into terminal/glia), enzymatic breakdown (e.g. acetylcholinesterase), diffusion away",
    "extra": "As long as NT stays bound, the potential continues — so it <b>must be removed</b>"
-  },
-  {
-   "id": "s36vrm7t",
-   "type": "text",
-   "front": "Acetylcholine recycling?",
-   "back": "AChE splits ACh → acetate + choline; choline taken back up and re-synthesised with acetyl-CoA by choline acetyltransferase (ChAT)",
-   "extra": "Recycling choline saves the terminal from <b>making it from scratch</b>"
   },
   {
    "id": "s36vrm7v",
@@ -41175,13 +41140,6 @@ SINA.lectures["physio-bioen-regulation"] = {
    "extra": "All digestible carbs end up as <b>glucose</b>"
   },
   {
-   "id": "s36vrmmqc1",
-   "type": "cloze",
-   "k": 1,
-   "front": "Normal fasting blood glucose ≈ {{c1::70–110 mg/dL}}",
-   "extra": "Liver converts galactose and fructose into glucose"
-  },
-  {
    "id": "s36vrmms",
    "type": "text",
    "front": "4 steps of cellular respiration?",
@@ -42749,13 +42707,6 @@ SINA.lectures["physio-bioen-lipids"] = {
    "front": "Why is fat a better energy store than carbohydrate?",
    "back": "9 vs 4 kcal/g, hydrophobic and compact (glycogen holds water); glucose- and protein-sparing",
    "extra": "Fat = ~15% body weight in men, 25% in women"
-  },
-  {
-   "id": "s36vrmkh",
-   "type": "text",
-   "front": "Fat-soluble vitamins and the minimum fat intake?",
-   "back": "A, D, E, K; less than 20 g of fat per day risks deficiency",
-   "extra": "They are absorbed <b>with</b> dietary fat"
   },
   {
    "id": "s36vrmkj",

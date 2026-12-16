@@ -7355,13 +7355,6 @@ SINA.lectures["semio-resp-symptoms"] = {
    "extra": "ACE inhibitors <b>block breakdown of bradykinin and substance P</b>, which accumulate and sensitise the cough reflex"
   },
   {
-   "id": "s36vrmy1",
-   "type": "text",
-   "front": "Causes of chronic <b>dry</b> cough?",
-   "back": "Bronchial cancer, interstitial lung disease, asthma, ENT (rhinitis/rhinosinusitis), GERD, ACE inhibitors, psychogenic",
-   "extra": "• Bronchial cancer : because of <b>endobronchial irritation</b> <br>• ILD : because the <b>stiff lung stimulates receptors</b> without mucus <br>• Asthma : because of <b>airway hyperreactivity</b> (cough-variant) <br>• Rhinitis/sinusitis : because of <b>post-nasal drip</b> <br>• GERD : because of <b>acid irritating the larynx</b> <br>• ACE inhibitors : because of <b>bradykinin accumulation</b> <br>• Psychogenic : after <b>organic causes are excluded</b>"
-  },
-  {
    "id": "s36vrmy3c1",
    "type": "cloze",
    "k": 1,
@@ -11567,7 +11560,8 @@ SINA.lectures["semio-resp-exam"] = {
    "id": "c4",
    "type": "text",
    "front": "List the signs of increased work of breathing.",
-   "back": "Tripod position; accessory muscle use (sternocleidomastoid, scalenes); nasal flaring; intercostal, subcostal, suprasternal and supraclavicular retractions; grunting; pursed lips; expiratory abdominal contraction; paradoxical thoracoabdominal breathing."
+   "back": "Tripod position; accessory muscle use (sternocleidomastoid, scalenes); nasal flaring; intercostal, subcostal, suprasternal and supraclavicular retractions; grunting; pursed lips; expiratory abdominal contraction; paradoxical thoracoabdominal breathing.",
+   "img": "files/cards/semio-resp-exam/sina_semio_r2_15.jpg"
   },
   {
    "id": "c5",
@@ -11585,7 +11579,8 @@ SINA.lectures["semio-resp-exam"] = {
    "id": "c7",
    "type": "text",
    "front": "What is Pierre Marie hypertrophic osteoarthropathy?",
-   "back": "A hereditary or paraneoplastic syndrome: painful clubbing, hypertrophy of extremities with synovial effusions, vasomotor disorders, arthralgia, and radiological periostitis of long bones."
+   "back": "A hereditary or paraneoplastic syndrome: painful clubbing, hypertrophy of extremities with synovial effusions, vasomotor disorders, arthralgia, and radiological periostitis of long bones.",
+   "img": "files/cards/semio-resp-exam/sina_semio_r2_25.jpg"
   },
   {
    "id": "c8",
@@ -11709,14 +11704,6 @@ SINA.lectures["semio-resp-exam"] = {
    "img": "files/cards/semio-resp-exam/sina_semio_r2_13.jpg"
   },
   {
-   "id": "s36vrn0z",
-   "type": "text",
-   "front": "Signs of increased work of breathing?",
-   "back": "Accessory muscle use (SCM, scalenes), nasal flaring, intercostal/subcostal/suprasternal retractions, grunting, pursed lips, paradoxical thoraco-abdominal breathing, expiratory abdominal contraction",
-   "extra": "• Accessory muscles : because they <b>add inspiratory force</b> <br>• Retractions : because of <b>strong negative intrathoracic pressure</b> <br>• Grunting, pursed lips : because they <b>create PEEP</b> to keep airways open <br>• Paradoxical breathing : because the <b>diaphragm is fatiguing</b>",
-   "img": "files/cards/semio-resp-exam/sina_semio_r2_15.jpg"
-  },
-  {
    "id": "s36vrn11",
    "type": "text",
    "front": "Digital clubbing indicates…?",
@@ -11737,14 +11724,6 @@ SINA.lectures["semio-resp-exam"] = {
    "k": 2,
    "front": "Clubbing: Lovibond angle {{c1::≥ 180°}}; Schamroth test = {{c2::loss of the diamond-shaped window}} between opposed nails",
    "extra": "Swollen tissue under the nail bed <b>flattens the angle (≥ 180°)</b> and <b>closes the window</b> between opposed nails"
-  },
-  {
-   "id": "s36vrn16",
-   "type": "text",
-   "front": "Pierre Marie hypertrophic osteoarthropathy — features?",
-   "back": "Painful clubbing, hypertrophy of extremities with synovial effusions, vasomotor disorders, arthralgia; X-ray: periostitis of long bones (hereditary or paraneoplastic)",
-   "extra": "An extension of clubbing with <b>periosteal new bone</b>; most often <b>paraneoplastic (lung cancer)</b>",
-   "img": "files/cards/semio-resp-exam/sina_semio_r2_25.jpg"
   },
   {
    "id": "s36vrn18",
@@ -28318,7 +28297,8 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "id": "c5",
    "type": "text",
    "front": "What causes AFib?",
-   "back": "Structural heart disease: hypertension (atrial enlargement and fibrosis), coronary artery disease (ischaemia, scarring), valvular disease (especially mitral), heart failure and cardiomyopathy."
+   "back": "Structural heart disease: hypertension (atrial enlargement and fibrosis), coronary artery disease (ischaemia, scarring), valvular disease (especially mitral), heart failure and cardiomyopathy.",
+   "img": "files/cards/semio-cv-arrhythmia/sina_semio_c5_18.jpg"
   },
   {
    "id": "c6",
@@ -28411,14 +28391,6 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "front": "Electrical mechanism: flutter vs AF?",
    "back": "Flutter: organized rapid re-entrant circuit<br>AF: chaotic migrating wavelets of re-entry",
    "extra": "• Flutter = <b>one large organised re-entrant circuit</b> <br>• AF = <b>many small random re-entrant wavelets</b>"
-  },
-  {
-   "id": "s36vrndy",
-   "type": "text",
-   "front": "Underlying structural causes of AF?",
-   "back": "Hypertension (atrial enlargement/fibrosis), coronary artery disease, valvular disease (esp. mitral), heart failure/cardiomyopathy",
-   "extra": "• Hypertension : because of <b>atrial enlargement and fibrosis</b> <br>• CAD : because of <b>ischaemic scarring</b> <br>• Mitral valve disease : because of <b>LA dilation</b> <br>• HF/cardiomyopathy : because of <b>high filling pressures stretching the atria</b>",
-   "img": "files/cards/semio-cv-arrhythmia/sina_semio_c5_18.jpg"
   },
   {
    "id": "s36vrne0c1",
@@ -35897,7 +35869,8 @@ SINA.lectures["semio-gi-exam"] = {
    "id": "c4",
    "type": "text",
    "front": "What does abdominal inspection look for?",
-   "back": "Surgical scars, hernia or eventration (hernia on a scar), collateral veins (portal hypertension), bulges or asymmetry, and skin lesions."
+   "back": "Surgical scars, hernia or eventration (hernia on a scar), collateral veins (portal hypertension), bulges or asymmetry, and skin lesions.",
+   "img": "files/cards/semio-gi-exam/sina_g01_12.jpg"
   },
   {
    "id": "c5",
@@ -35950,14 +35923,6 @@ SINA.lectures["semio-gi-exam"] = {
    "front": "4 steps of abdominal examination and patient position?",
    "back": "Inspection, palpation, percussion, auscultation; supine with knees bent",
    "extra": "Bent knees <b>relax the abdominal muscles</b>"
-  },
-  {
-   "id": "s36vrnil",
-   "type": "text",
-   "front": "What to look for on abdominal inspection?",
-   "back": "Surgical scars, hernias/eventration, collateral veins (portal hypertension), bulging/asymmetry, skin lesions",
-   "extra": "• Eventration = a hernia <b>through a surgical scar</b> (incisional) <br>• Collateral veins : because portal hypertension <b>diverts blood</b> through the abdominal wall",
-   "img": "files/cards/semio-gi-exam/sina_g01_12.jpg"
   },
   {
    "id": "s36vrnin",
@@ -46738,13 +46703,6 @@ SINA.lectures["semio-gi-vomiting"] = {
    "extra": "The CTZ sits <b>outside the blood–brain barrier</b>, so it senses blood-borne toxins"
   },
   {
-   "id": "s36vrnny",
-   "type": "text",
-   "front": "Vomiting timing clues?",
-   "back": "Morning: pregnancy, alcohol dependence<br>Early post-prandial: gastric emptying disorder<br>Late post-prandial: pyloric/duodenal obstruction<br>During meals: psychogenic",
-   "extra": "Late vomiting means food <b>sat in the stomach</b> behind a block"
-  },
-  {
    "id": "s36vrno0",
    "type": "text",
    "front": "Vomit content and meaning?",
@@ -46792,13 +46750,6 @@ SINA.lectures["semio-gi-vomiting"] = {
    "front": "Acute vomiting — non-GI causes?",
    "back": "Metabolic/endocrine (DKA, adrenal crisis, hyperthyroidism, hypercalcaemia), neuro (raised ICP, meningitis, migraine, vestibular), cardiac (MI, aortic dissection), infection (sepsis, pyelonephritis), pregnancy, electrolytes, toxins/drugs, psychogenic",
    "extra": "Always think <b>outside the abdomen</b> — e.g. inferior MI presents with vomiting"
-  },
-  {
-   "id": "s36vrnoe",
-   "type": "text",
-   "front": "Acute vomiting — GI causes?",
-   "back": "Gastroenteritis, food poisoning, surgical abdomen (peritonitis, appendicitis, cholecystitis, obstruction), pancreatitis, biliary colic, peptic ulcer, acute gastritis (NSAIDs)",
-   "extra": "Any <b>peritoneal irritation or obstruction</b> triggers vagal vomiting"
   },
   {
    "id": "s36vrnog",
@@ -48369,13 +48320,6 @@ SINA.lectures["semio-gi-dysentery"] = {
    "front": "Work-up of dysentery?",
    "back": "CBC, CRP, electrolytes/renal function; HIV if recurrent; C. difficile toxin if recent antibiotics; stool microscopy (RBC, WBC, parasites like E. histolytica) and culture (Shigella, Salmonella, Campylobacter, E. coli); colonoscopy/sigmoidoscopy + biopsy; CT if complicated",
    "extra": "Rectosigmoidoscopy <b>confirms</b> mucosal inflammation and allows biopsy"
-  },
-  {
-   "id": "s36vrnlp",
-   "type": "text",
-   "front": "Causes of dysentery?",
-   "back": "Colorectal cancer, polyps, IBD (UC, colonic Crohn's), infectious proctitis (amoeba, CMV, E. coli, Salmonella, Shigella), radiation colitis, ischaemic colitis",
-   "extra": "All <b>damage the colorectal mucosa</b> → blood and mucus"
   }
  ],
  "deeper": [
@@ -61104,13 +61048,6 @@ SINA.lectures["semio-gi-diarrhoea"] = {
    "extra": "They <b>dehydrate faster</b> and tolerate it worse"
   },
   {
-   "id": "s36vrnm1",
-   "type": "text",
-   "front": "Secretory (choleriform) vs invasive (dysenteric) acute diarrhoea?",
-   "back": "Secretory: enterotoxin (cholera, ETEC) → profuse watery diarrhoea, dehydration, persists when fasting<br>Invasive: mucosal invasion (Shigella, Salmonella, Campylobacter) → bloody mucus, fever, pain, tenesmus",
-   "extra": "Toxin <b>switches on secretion</b> without damaging mucosa; invasion <b>destroys</b> mucosa → blood"
-  },
-  {
    "id": "s36vrnm5",
    "type": "text",
    "front": "Mechanisms of chronic diarrhoea?",
@@ -63217,13 +63154,6 @@ SINA.lectures["semio-gi-dysphagia"] = {
    "front": "Key message for any adult with progressive dysphagia?",
    "back": "It is oesophageal cancer until proven otherwise → upper GI endoscopy",
    "extra": "Early diagnosis is what <b>saves lives</b> in oesophageal cancer"
-  },
-  {
-   "id": "s36vrnmj",
-   "type": "text",
-   "front": "3 phases of swallowing?",
-   "back": "Oral (voluntary bolus transport), pharyngeal (reflex laryngeal closure, propulsion), oesophageal (involuntary peristalsis)",
-   "extra": "A problem in <b>any phase</b> causes dysphagia"
   },
   {
    "id": "s36vrnml",
@@ -68461,13 +68391,6 @@ SINA.lectures["semio-gi-bleeding"] = {
    "extra": "Blood turns black when <b>digested</b> on its way down"
   },
   {
-   "id": "s36vrnom",
-   "type": "text",
-   "front": "3 levels of diagnosis in GI bleeding?",
-   "back": "Positive (it's digestive), topographic (upper vs lower), etiological (the lesion)",
-   "extra": "Structured reasoning <b>prevents missed causes</b>"
-  },
-  {
    "id": "s36vrnoo",
    "type": "text",
    "front": "Haematemesis — where is the lesion and its differentials?",
@@ -68501,20 +68424,6 @@ SINA.lectures["semio-gi-bleeding"] = {
    "front": "First-line exam in upper GI bleeding and its yield?",
    "back": "Urgent upper endoscopy after stabilisation; finds the source in &gt; 90% — diagnostic, prognostic and therapeutic",
    "extra": "Endoscopy can <b>stop the bleeding</b> (injection, coagulation, clips, band ligation)"
-  },
-  {
-   "id": "s36vrnp0",
-   "type": "text",
-   "front": "Causes of upper GI bleeding?",
-   "back": "Peptic ulcer, oesophageal/gastric varices, Mallory–Weiss, erosive gastritis/duodenitis, cancer, stress ulcers, NSAIDs/aspirin",
-   "extra": "Ask about <b>NSAIDs, anticoagulants, liver disease</b>"
-  },
-  {
-   "id": "s36vrnp2",
-   "type": "text",
-   "front": "Causes of lower GI bleeding?",
-   "back": "Anal (haemorrhoids, fissure, fistula, cancer), colorectal (cancer, polyps, diverticula, angiodysplasia, IBD), small bowel (angiodysplasia, tumours, Meckel's in the young)",
-   "extra": "Colonoscopy is the key exam; capsule/enteroscopy if nothing found"
   },
   {
    "id": "s36vrnp4",
@@ -71875,20 +71784,6 @@ SINA.lectures["semio-endo-pituitary"] = {
    "front": "3 groups of pituitary semiology?",
    "back": "Hypersecretion of an axis, hypopituitarism (one or more axes), mass effect",
    "extra": "A tumour can do all three at once"
-  },
-  {
-   "id": "s36vrmr1",
-   "type": "text",
-   "front": "Hyperprolactinaemia — signs in women vs men?",
-   "back": "Women: galactorrhoea, amenorrhoea/oligomenorrhoea, infertility, low libido<br>Men: low libido (first), erectile dysfunction, gynaecomastia, infertility; mass effect if macroadenoma",
-   "extra": "Prolactin <b>suppresses GnRH</b> → hypogonadism"
-  },
-  {
-   "id": "s36vrmr3",
-   "type": "text",
-   "front": "Investigation of hyperprolactinaemia?",
-   "back": "Prolactin assay (with PEG precipitation for macroprolactin) + pituitary MRI (micro vs macro prolactinoma)",
-   "extra": "PEG removes <b>macroprolactin</b>, which is inactive and causes false highs"
   },
   {
    "id": "s36vrmr7",
@@ -81029,13 +80924,6 @@ SINA.lectures["semio-endo-lipids"] = {
    "front": "Normal lipid panel in a patient without CV risk?",
    "back": "LDL-c &lt; 1.60 g/L, TG &lt; 1.50 g/L, HDL-c &gt; 0.40 g/L; Friedewald valid if TG &lt; 4 g/L (per this lecture)",
    "extra": "LDL targets get <b>stricter with higher CV risk</b> (SCORE)"
-  },
-  {
-   "id": "s36vrmln",
-   "type": "text",
-   "front": "Causes of secondary dyslipidaemia?",
-   "back": "Endocrinopathies (Cushing, hypothyroidism), liver disease, infection/inflammation/autoimmunity, drugs (hormones, antivirals, corticosteroids)",
-   "extra": "Treat the <b>cause</b> first"
   },
   {
    "id": "s36vrmlpc1",

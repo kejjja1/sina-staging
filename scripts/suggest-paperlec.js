@@ -9,7 +9,7 @@ const ctx = vm.createContext({ console, localStorage: {} }); ctx.window = ctx;
 for (const f of fs.readdirSync(root).filter(x => x.endsWith(".js"))) { try { vm.runInContext(fs.readFileSync(path.join(root, f), "utf8"), ctx); } catch (e) {} }
 const S = ctx.SINA, SUB = process.argv[2] || "semio";
 (S.papers || []).forEach(p => { const q = S.paperQs && S.paperQs[p.id]; if (q && !(p.questions && p.questions.length)) p.questions = q; });
-/* same key as the app (src/app/10-pictures-maps-plates.js) */
+/* same key as the app (js/app.js) */
 function qKey(q) { let t = (q.q || "") + "|" + (q.options || []).join("|"), h = 5381; for (let i = 0; i < t.length; i++) h = ((h * 33) ^ t.charCodeAt(i)) >>> 0; const k = h.toString(36); return (S.qAlias && S.qAlias[k]) || k; }
 const STOP = new Set("the a an of in on to and or is are was were be by with for as at from that this which what who whose when where how not no all none both above following true false correct incorrect except most least one two three it its into than then their there these those can may may usually often patient patients".split(" "));
 const words = t => String(t || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/ae/g, "e").replace(/oe/g, "e").split(/[^a-z0-9]+/).filter(w => w.length > 2 && !STOP.has(w));

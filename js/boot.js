@@ -2,7 +2,7 @@
 "use strict";
 (() => {
   // <define:__APP__>
-  var define_APP_default = ["js/fsrs.js?v=c91710f9", "js/wardle.js?v=af912d8e", "js/stats.js?v=04d58790", "js/smart-beta.js?v=3406df5b", "js/reason.js?v=232fe6cf", "js/tour.js?v=37ca2cd7", "js/community.js?v=aa7d51df", "js/friends.js?v=9b809ecb", "js/labs.js?v=acda381f", "js/app.js?v=9722a4a3", "js/define.js?v=e8b9cbf4", "js/vendor/gsap.min.js?v=3d1bea37", "js/vendor/lenis.min.js?v=cf441c9c", "js/motion.js?v=aab32f2b"];
+  var define_APP_default = ["js/fsrs.js?v=c91710f9", "js/wardle.js?v=af912d8e", "js/stats.js?v=04d58790", "js/smart-beta.js?v=3406df5b", "js/reason.js?v=232fe6cf", "js/tour.js?v=37ca2cd7", "js/community.js?v=aa7d51df", "js/friends.js?v=9b809ecb", "js/labs.js?v=acda381f", "js/app.js?v=3d81c85c", "js/define.js?v=e8b9cbf4", "js/vendor/gsap.min.js?v=3d1bea37", "js/vendor/lenis.min.js?v=cf441c9c", "js/motion.js?v=aab32f2b"];
 
   // src/boot.ts
   var S = window.SINA = window.SINA || {};
@@ -158,6 +158,23 @@
     return yearP;
   }
   S.whenYear = loadYear;
+  S.loadSubjects = function(ids) {
+    const M = S.manifest;
+    if (!M) return Promise.resolve();
+    const miss = ids.filter((s) => M.packs[s] && !S.loadedSubjects[s]);
+    if (!miss.length) return Promise.resolve();
+    return Promise.all(miss.map((s) => getJSON(M.packs[s].f).then((d) => [s, d]))).then((all) => {
+      all.forEach(([s, d]) => {
+        S.loadedSubjects[s] = 1;
+        merge(d);
+      });
+      try {
+        if (window.SinaBeta && window.SinaBeta.reindex) window.SinaBeta.reindex();
+      } catch (e) {
+      }
+      document.dispatchEvent(new CustomEvent("sina:data"));
+    });
+  };
   function stubs(M) {
     Object.keys(M.lec).forEach((id) => {
       if (!S.lectures[id]) S.lectures[id] = { title: M.lec[id][1], subject: M.lec[id][0], mcqs: [], cards: [], summary: [], _stub: true };

@@ -2,18 +2,20 @@
    Style: short changelog lines, developer voice (Added / Fixed / Changed), no "you". */
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
-  { date: "15 December 2026", id: "2026-12-15-release", items: [
+  { date: "16 December 2026", items: [
     "Added: a slide behind 1,499 more questions, with the lines that carry the answer highlighted.",
     "Added: an explanation on every option of every written question, not only on the right one.",
     "Added: high yield notes on every lecture of every January subject.",
     "Added: flashcards rebuilt on FSRS scheduling, with a warm-up before a quiz, cards students write themselves, and an Anki download.",
     "Added: shared flashcards. A set of a student's own cards can be posted in a thread, and anyone reading it can add them to theirs.",
     "Added: Long shift in Clinidle. Pick a subject and work through a run of patients.",
-    "Added: a new batch of Clinidle cases for Year 1 and Year 2, one a day until mid-February.",
-    "Added: the Semio Pneumo/Cardio midterm (15 December 2026) as a quiz in Past papers.",
     "Changed: the site loads in about two seconds on a phone instead of sixteen, and works offline.",
     "Changed: Home, Past papers, Exam prep and the lecture pages cut down to what is actually used.",
     "Changed: the exam countdown follows the January timetable and names the next paper. Exam prep, Revise by subject and Long shift list only the subjects examined in January."
+  ]},
+  { date: "15 December 2026", items: [
+    "Added: a new batch of Clinidle cases for Year 1 and Year 2, one a day until mid-February.",
+    "Added: the Semio Pneumo/Cardio midterm (15 December 2026) as a quiz in Past papers."
   ]},
   { date: "12 December 2026", items: [
     "Added: Threads, a place to share notes, pictures, links and what teachers said with your year. Older students can pass on what helped them too.",

@@ -14176,6 +14176,55 @@ SINA.papers = [
   ]
  },
  {
+  "id": "physio-renal-neuro-june-2023",
+  "subject": "physio",
+  "title": "Neurophysiology and renal physiology, June 2023",
+  "year": "2023",
+  "note": "25 MCQs: renal filtration, urine, glucose handling, ADH, blood pressure, acid-base balance, prostate, then action potentials, cortical areas, accommodation, hearing, vestibular and taste pathways, CSF, retina.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1bWEQQqLdw3cOUQHdqGrtjiaF1RxIea5y/view?usp=drivesdk"
+   }
+  ]
+ },
+ {
+  "id": "physio-mock-senses-renal",
+  "subject": "physio",
+  "title": "Physiology mock: senses, muscle, kidney and bioenergetics",
+  "note": "25 MCQs: balance, eye and ear, vestibular system, stretch reflex, muscle contraction, kidney filtration and homeostasis, ADH, nutrients, mitochondria, aerobic respiration.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1285Q12MDyrQrcijkXkOKM5Wp4w-00XEr/view?usp=drivesdk"
+   }
+  ]
+ },
+ {
+  "id": "physio-neuro-mcqs",
+  "subject": "physio",
+  "title": "Neurophysiology MCQs",
+  "note": "Several versions of questions 14 to 25: action and graded potentials, sensory and motor cortex, accommodation, auditory and vestibular pathways, taste, smell, CSF, retina.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1ML-YmJzugmvFIWGQsVlRAq2moFEqKfso/view?usp=drivesdk"
+   }
+  ]
+ },
+ {
+  "id": "physio-renal-mcqs",
+  "subject": "physio",
+  "title": "Renal physiology MCQs",
+  "note": "About 28 MCQs: filtration, urine findings, blood and acid-base homeostasis, glucose handling, ADH, substances that change blood pressure, prostate.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1IqjbQhe4ClBniaCIuOWy8wNXm6N2k2P9/view?usp=drivesdk"
+   }
+  ]
+ },
+ {
   "id": "physio-retake",
   "subject": "physio",
   "title": "Neurophysiology and renal physiology, retake",

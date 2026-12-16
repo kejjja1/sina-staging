@@ -14204,7 +14204,7 @@ SINA.papers = [
   "id": "physio-neuro-mcqs",
   "subject": "physio",
   "title": "Neurophysiology MCQs",
-  "note": "Several versions of questions 14 to 25: action and graded potentials, sensory and motor cortex, accommodation, auditory and vestibular pathways, taste, smell, CSF, retina.",
+  "note": "A compilation, not a separate exam. It holds two versions of questions 14 to 25: the first from the June 2023 exam, the second from the neurophysiology and renal retake. Potentials, cortex, accommodation, hearing, balance, taste, smell, CSF, retina.",
   "links": [
    {
     "label": "Open the paper (PDF)",
@@ -14216,7 +14216,7 @@ SINA.papers = [
   "id": "physio-renal-mcqs",
   "subject": "physio",
   "title": "Renal physiology MCQs",
-  "note": "About 28 MCQs: filtration, urine findings, blood and acid-base homeostasis, glucose handling, ADH, substances that change blood pressure, prostate.",
+  "note": "A compilation, not a separate exam. Questions 1 to 12 are from the June 2023 exam, 13 to 18 from the physiology mock, 21 to 28 from the neurophysiology and renal retake. About 28 MCQs on filtration, urine, homeostasis, glucose, ADH, blood pressure and the prostate.",
   "links": [
    {
     "label": "Open the paper (PDF)",

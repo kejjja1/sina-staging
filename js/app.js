@@ -1329,6 +1329,16 @@
     var sem = subs.filter(function (x) { return x.semester === "S1" || x.semester === "S3"; });
     return sem.length ? sem : subs;
   }
+  /* The card below carries the home page from the last midterm all the way to the January papers, so a fixed
+     "Exam week" is wrong for most of that stretch. Same count and wording as the Exam preparation header. */
+  function examEyebrow() {
+    var when = nextExam(); if (!when) return "Revision";
+    var t0 = new Date(); t0.setHours(0, 0, 0, 0);
+    var d = Math.round((when - t0) / 864e5);
+    if (d < 0) return "Revision";
+    if (d === 0) return "Exam today";
+    return (d === 1 ? "1 day" : d + " days") + " until " + examWhich(when);
+  }
   function revSubjects() { return examSubjects(progSubjects().filter(function (s) { return s.groups && s.groups.some(function (g) { return g.items.some(function (it) { return S.lectures[it.id]; }); }); })); }
   function revCardHTML(sid) {
     var subs = revSubjects(); if (!subs.length) return "";
@@ -1347,7 +1357,7 @@
       }).join("") + "</ol>";
     }).join("");
     var hasPapers = (S.papers || []).some(function (x) { return x.subject === s.id; });
-    return '<div class="mid-card rev-card" id="rev-card"><div class="mid-main"><p class="mid-eyebrow">Exam week</p><h2>Revise by subject</h2>' +
+    return '<div class="mid-card rev-card" id="rev-card"><div class="mid-main"><p class="mid-eyebrow">' + esc(examEyebrow()) + '</p><h2>Revise by subject</h2>' +
       '<div class="rev-pick"><select id="rev-sub" aria-label="Subject">' + subs.map(function (x) { return '<option value="' + x.id + '"' + (x.id === s.id ? " selected" : "") + ">" + esc(x.name) + "</option>"; }).join("") + '</select><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>' +
       '<p class="meta">' + rows.length + " lecture" + (rows.length === 1 ? "" : "s") + " in " + esc(s.name) + '</p><div class="row"><a class="btn primary" href="#/subject/' + s.id + '">Open ' + esc(s.name) + '</a><a class="btn" href="#/practice/' + s.id + '">Practice questions</a>' + (hasPapers ? '<a class="btn" href="#/practice/' + s.id + '/papers">Past papers as quizzes</a>' : "") + "</div></div>" +
       '<div class="mid-side"><div class="mid-ring">' + heartRing(pct, done) + "<span>" + done + " of " + total + " questions right</span></div></div>" +

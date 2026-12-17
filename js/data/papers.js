@@ -18212,13 +18212,13 @@ SINA.papers = [
     ],
     "multi": true,
     "notes": [
-     "The insula lies deep in the lateral sulcus. The circulating correction leaves this out.",
+     "",
      "Occipital.",
-     "The central sulcus separates frontal and parietal. The circulating correction marks this right, which is wrong.",
+     "Trap question. This is the option the real exam pushes you toward, but the central sulcus separates the frontal and parietal lobes. The insula is in the lateral sulcus.",
      "Parietal and occipital.",
      "Around the corpus callosum."
     ],
-    "why": "The insula is hidden deep in the lateral sulcus, covered by the opercula.",
+    "why": "Trap question. The insula is hidden deep in the lateral sulcus, covered by the opercula. The real exam offers the central sulcus as a trap, and the correction that circulates falls for it.",
     "hint": "1 or more correct answers"
    },
    {

@@ -20752,14 +20752,14 @@ SINA.papers = [
      3
     ],
     "notes": [
-     "The official key marks this false. The slides say insulin is the only hypoglycemic hormone, so this looks like a key choice, not a fact to unlearn.",
+     "Trap question. Pr. Kamal marks this false: insulin is the only hypoglycemic hormone, and she counts any wording that puts it among hypoglycemic hormones as wrong. Physiologically it does lower blood glucose.",
      "Cleaving proinsulin releases insulin and C-peptide in equal amounts.",
      "Proinsulin is cleaved in the beta cell. Mature insulin circulates.",
      "It steers glucose, fat and protein use and storage."
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Insulin and C-peptide are released together when proinsulin is cleaved, and insulin directs the use and storage of glucose, fat and protein. The official key marks the first option false, though the slides call insulin the only hypoglycemic hormone.",
+    "why": "Insulin and C-peptide are released together when proinsulin is cleaved, and insulin directs the use and storage of glucose, fat and protein. The first option is a trap: Pr. Kamal marks it false because insulin is the only hypoglycemic hormone.",
     "slides": [
      {
       "src": "files/slides/biochem-insulin/03.jpg",
@@ -22997,7 +22997,7 @@ SINA.papers = [
     "options": [
      "Keep collection tubes upright",
      "Shake samples hard",
-     "hard",
+     "Shaken hard",
      "Avoid exposing biological samples to light"
     ],
     "answers": [
@@ -23007,7 +23007,7 @@ SINA.papers = [
     "notes": [
      "",
      "Shaking damages the sample (haemolysis); tubes travel upright and gently.",
-     "The limit is 2 hours between sampling and analysis, then the samples go in the refrigerator at 4 to 8 C.",
+     "Shaking breaks red cells and causes hemolysis, so tubes travel gently.",
      ""
     ],
     "multi": true,

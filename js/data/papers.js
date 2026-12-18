@@ -28689,18 +28689,19 @@ SINA.papers = [
      "Inhibition of renin release by the kidney"
     ],
     "answers": [
+     0,
      1,
      2
     ],
     "notes": [
-     "Mydriasis comes from alpha-1 receptors on the dilator muscle of the iris; the slide gives it to beta-2.",
+     "Slide 11: in the eye, action on beta-2 is responsible for mydriasis. Textbooks give it to alpha-1.",
      "",
      "",
      "Catecholamines stimulate renin secretion by the kidney; the lecture lists it among the beta-2 actions."
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Beta-2 stimulation relaxes smooth muscle: it dilates the bronchi and relaxes the uterus. Mydriasis is an alpha-1 effect, the contraction of the dilator muscle of the iris, so it is not a beta-2 action. The slide gives the eye's mydriasis to beta-2 and the answer recalled from this paper ticked it, so the lecture's version is the one this exam is likely to mark. Catecholamines stimulate renin release, which makes the inhibition line false; the slide lists renin under beta-2, though it is mainly a beta-1 effect.",
+    "why": "Beta-2 stimulation relaxes smooth muscle: it dilates the bronchi and relaxes the uterus. Slide 11 also makes beta-2 responsible for mydriasis, and the answer recalled from this paper ticked it. Textbooks give mydriasis to alpha-1 receptors on the dilator muscle of the iris; here the lecture's answer is kept. Catecholamines stimulate renin release, which makes the inhibition line false; the slide lists renin under beta-2, though it is mainly a beta-1 effect.",
     "slides": [
      {
       "src": "files/slides/biochem-adrenal-medulla/08.jpg",

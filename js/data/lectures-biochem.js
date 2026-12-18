@@ -5449,26 +5449,27 @@ SINA.lectures["biochem-adrenal-medulla"] = {
     "Relaxation of the uterus"
    ],
    "answers": [
+    0,
     2,
     3
    ],
    "multi": true,
-   "why": "Beta-2 stimulation relaxes smooth muscle: it dilates the bronchi and relaxes the uterus. Mydriasis is an alpha-1 effect, the contraction of the dilator muscle of the iris, so it is not a beta-2 action. The slide gives the eye's mydriasis to beta-2 and the answer recalled from this paper ticked it, so the lecture's version is the one this exam is likely to mark. Catecholamines stimulate renin release, which makes the inhibition line false; the slide lists renin under beta-2, though it is mainly a beta-1 effect.",
+   "why": "Beta-2 stimulation relaxes smooth muscle: it dilates the bronchi and relaxes the uterus. Slide 11 also makes beta-2 responsible for mydriasis, and the answer recalled from this paper ticked it. Textbooks give mydriasis to alpha-1 receptors on the dilator muscle of the iris; here the lecture's answer is kept. Catecholamines stimulate renin release, which makes the inhibition line false; the slide lists renin under beta-2, though it is mainly a beta-1 effect.",
    "notes": [
-    "Mydriasis comes from alpha-1 receptors on the dilator muscle of the iris; the slide gives it to beta-2.",
+    "Slide 11: in the eye, action on beta-2 is responsible for mydriasis. Textbooks give it to alpha-1.",
     "Catecholamines stimulate renin secretion by the kidney; the lecture lists it among the beta-2 actions.",
     "",
     ""
    ],
    "tags": [
     "Beta-2 receptors - organ effects",
-    "Catecholamines - eye, mydriasis is alpha-1",
+    "Catecholamines - eye, mydriasis",
     "Catecholamines - renin secretion"
    ],
    "level": "recall",
    "sec": "s2",
    "miss": [
-    "mydriasis-beta2",
+    null,
     "renin-inhibited",
     null,
     null

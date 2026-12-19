@@ -1725,7 +1725,7 @@
       p.innerHTML = '<div class="quiz-top"><button class="btn small-btn" id="qback" type="button">' + (picked.length === 1 ? "+ Add more lectures" : "&larr; Change lectures") + '</button><span class="meta"' + (picked.length > 1 ? ' title="' + esc(picked.map(lectureTitle).join(", ")) + '"' : "") + ">" + (picked.length === 1 ? esc(lectureTitle(picked[0])) : "") + '</span></div><div id="quiz"></div>';
       p.querySelector("#qback").addEventListener("click", function () { lecDialog(exam); });
       /* Which questions are in the set, shown in the quiz itself: a student who comes straight from the Exam prep
-         checklist never passes through the picker. How many and which mode are set there and not repeated here. */
+         checklist never passes through the picker. Which mode is set there and not repeated here. */
       (function () {
         var qt = p.querySelector(".quiz-top");
         var mk = function (cls, label, opts, cur, onPick) {
@@ -1737,6 +1737,8 @@
         };
         mk("qt-count qt-which", "Questions to include", [["all", "All questions"], ["new", "Not seen"], ["wrong", "Still wrong"], ["rep", "Repeated in past papers"]], which,
           function (v) { which = v; store.set("sina:pwhich", v); });
+        mk("qt-count", "How many questions", [["10", "10 questions"], ["20", "20 questions"], ["40", "40 questions"], ["all", "All questions"]], count,
+          function (v) { count = v; store.set("sina:qcount", v); });
       })();
       /* 3D model questions on or off, from inside the quiz */
       if (picked.some(function (id) { return (S.lectures[id].mcqs || []).some(function (q) { return q.m3d; }); })) {

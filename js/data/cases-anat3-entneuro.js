@@ -21,15 +21,15 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Four years earlier, why did her surgeons tie the left anterior ethmoidal artery separately instead of relying on the external carotid ligation alone?",
     "options": [
-     "The anterior ethmoidal artery supplies only the posteroinferior quadrant of the lateral wall, which the sphenopalatine artery never reaches",
-     "The anterior ethmoidal artery is the only artery of the nasal septum, so it had to be tied whatever the source",
-     "The anterior ethmoidal artery is a branch of the ophthalmic artery, so it belongs to the internal carotid system and is untouched by external carotid ligation",
-     "The anterior ethmoidal artery is a branch of the maxillary artery, but it arises too high for the ligature to reach it"
+     "It supplies the posteroinferior quadrant of the lateral wall, so it lies in a territory the sphenopalatine artery does not reach",
+     "It is the only artery of the nasal septum, so it had to be tied whatever the source of the bleeding was",
+     "It comes from the ophthalmic artery, so it is in the internal carotid system and stays open after that ligation",
+     "It is a branch of the maxillary artery, so it lies too high in the nose for an external carotid ligature to stop it"
     ],
     "why": "The nasal cavity is fed by both carotid systems. The sphenopalatine and greater palatine arteries come from the maxillary artery and the superior labial from the facial artery, and both of those are branches of the external carotid. The anterior and posterior ethmoidal arteries come from the ophthalmic artery, the first branch of the internal carotid, so tying the external carotid leaves them open. This combines the nasal cavity slides with the blood supply and orbit slides.",
     "notes": [
      "The anterior ethmoidal artery supplies the anterosuperior quadrant. The posteroinferior quadrant belongs to the greater palatine artery.",
-     "The septum receives five septal branches, not one.",
+     "The septum receives five septal branches, from the anterior and posterior ethmoidal, sphenopalatine, greater palatine and superior labial arteries.",
      "",
      "The maxillary artery gives the sphenopalatine and greater palatine arteries. The ethmoidal arteries come from the ophthalmic artery."
     ],
@@ -61,14 +61,14 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "Her bleeding point lay in the sphenopalatine region. Which statements about the sphenopalatine artery are correct?",
     "options": [
      "It supplies the posterosuperior quadrant of the lateral wall",
-     "It is a branch of the ophthalmic artery that enters through the cribriform plate",
+     "It is a terminal branch of the superficial temporal artery",
      "It is a branch of the maxillary artery",
      "It sends a septal branch to the nasal septum"
     ],
     "why": "The lecture lists the sphenopalatine artery as a branch of the maxillary artery that supplies the posterosuperior quadrant of the lateral wall, and gives a septal branch to the septum. It is the main external carotid vessel of the back of the nose, which is why it was the first artery tied.",
     "notes": [
      "",
-     "That describes no artery on the slides. The ophthalmic artery gives the ethmoidal arteries, and the sphenopalatine artery comes from the maxillary artery.",
+     "The lecture gives the sphenopalatine artery as a branch of the maxillary artery.",
      "",
      ""
     ],
@@ -92,25 +92,25 @@ SINA.cases = (SINA.cases || []).concat([
     "multi": true
    },
    {
-    "q": "Angiography showed her left external carotid artery completely occluded. Which arteries of the left nasal cavity normally depend on the external carotid system?",
+    "q": "Angiography showed her left external carotid artery completely occluded. Which statements about the external carotid artery are correct?",
     "options": [
-     "The anterior ethmoidal artery",
-     "The sphenopalatine artery",
-     "The superior labial artery",
-     "The greater palatine artery"
+     "Its first branch is the lingual artery, given off before the superior thyroid artery",
+     "It begins at the level of the upper border of the thyroid cartilage",
+     "Its branches include the facial artery, which gives the superior labial artery",
+     "It ends in the parotid gland, dividing into the superficial temporal and maxillary arteries"
     ],
-    "why": "The sphenopalatine and greater palatine arteries are branches of the maxillary artery, and the superior labial artery is a branch of the facial artery. The maxillary and facial arteries are both branches of the external carotid artery. The anterior ethmoidal artery comes from the ophthalmic artery, the first branch of the internal carotid, so it stays outside the external carotid system. How her left nose kept bleeding despite this occlusion is the subject of the report and is beyond the course.",
+    "why": "The external carotid artery begins at the level of the upper border of the thyroid cartilage and ends in the parotid gland behind the neck of the mandible by dividing into the superficial temporal and maxillary arteries. Its first branch is the superior thyroid artery, followed by the ascending pharyngeal, lingual and facial arteries among others. The facial artery gives the superior labial artery to the nose, and the maxillary artery gives the sphenopalatine and greater palatine arteries. How her left nose kept bleeding despite this occlusion is the subject of the report and is beyond the course.",
     "notes": [
-     "The anterior ethmoidal artery is a branch of the ophthalmic artery, which comes from the internal carotid artery.",
+     "The lecture lists the superior thyroid artery as the first branch of the external carotid, before the lingual artery.",
      "",
      "",
      ""
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-nasal-cavity/36.jpg",
-      "lec": "Anatomy of the nasal cavity",
-      "n": 36
+      "src": "files/slides/anat3-blood-supply/10.jpg",
+      "lec": "Blood supply of the facio-maxillary region",
+      "n": 10
      },
      {
       "src": "files/slides/anat3-blood-supply/16.jpg",
@@ -118,9 +118,9 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 16
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/03.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
-      "n": 3
+      "src": "files/slides/anat3-nasal-cavity/36.jpg",
+      "lec": "Anatomy of the nasal cavity",
+      "n": 36
      }
     ],
     "answers": [
@@ -133,16 +133,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Most nosebleeds in children and young adults come from a different place than hers. Which statement about Little's area is correct?",
     "options": [
-     "It lies in the anteroinferior part of the nasal septum, just above the vestibule, where septal branches of several arteries anastomose",
-     "It lies on the posterior end of the inferior turbinate, at the opening of the auditory tube",
-     "It lies in the roof of the nasal cavity, under the cribriform plate",
-     "It is formed only by branches of the internal carotid system"
+     "It lies in the anteroinferior septum, just above the vestibule, where several septal arteries anastomose",
+     "It lies on the posterior end of the inferior turbinate, where branches of the sphenopalatine artery anastomose",
+     "It lies in the roof of the nasal cavity under the cribriform plate, where the two ethmoidal arteries anastomose",
+     "It lies in the anteroinferior part of the septum, but it is formed only by branches of the internal carotid system"
     ],
     "why": "Little's area is in the anteroinferior septum just above the vestibule. Septal branches of the anterior ethmoidal, sphenopalatine, greater palatine and superior labial arteries meet there as Kiesselbach's plexus, which makes it the commonest site of epistaxis in children and young adults, usually from nail trauma. Her bleed came from the sphenopalatine region further back.",
     "notes": [
      "",
-     "The tubal opening is in the nasopharynx, not the anterior septum.",
-     "The roof holds the olfactory area. Little's area is low and anterior on the septum.",
+     "Little's area is on the anteroinferior part of the nasal septum, not on a turbinate.",
+     "Little's area is low and anterior on the septum, just above the vestibule, not in the roof.",
      "Septal branches of the sphenopalatine, greater palatine and superior labial arteries also join the plexus, and they come from the maxillary and facial arteries, not the ophthalmic artery."
     ],
     "slides": [
@@ -180,17 +180,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "CT showed that the bone between her right jugular bulb and the middle ear was missing. Through which wall of the tympanic cavity does a jugular bulb normally come into contact with the middle ear?",
     "options": [
-     "The medial wall, at the level of the promontory",
-     "The roof or tegmen tympani, which separates the cavity from the middle cranial fossa",
-     "The floor, a thin plate of bone that is sometimes congenitally deficient so that the bulb is separated from the cavity only by mucosa",
-     "The anterior wall, whose lower part covers the jugular bulb"
+     "The medial wall, the bony lateral wall of the internal ear, with the promontory",
+     "The roof or tegmen tympani, a thin plate of bone at the upper limit of the cavity",
+     "The floor, a thin plate of bone at the lower limit of the tympanic cavity",
+     "The anterior wall, a thin plate of bone whose upper part carries two canals"
     ],
     "why": "The floor is a thin plate of bone between the tympanic cavity and the jugular bulb. The lecture notes that it is sometimes congenitally deficient, so the bulb bulges into the middle ear covered only by mucosa. A bulge from below fits the lower, posterior part of the drum where her mass was seen.",
     "notes": [
-     "The medial wall faces the inner ear and carries the promontory and the two windows.",
-     "The tegmen separates the cavity from the middle cranial fossa and the temporal lobe above.",
+     "The medial wall separates the cavity from the internal ear and carries the promontory and the two windows.",
+     "The tegmen separates the cavity from the middle cranial fossa and the temporal lobe above, not from the jugular bulb.",
      "",
-     "The lower part of the anterior wall separates the cavity from the internal carotid artery, not the jugular bulb."
+     "The upper part of the anterior wall has the canals for the tensor tympani and the auditory tube, and its lower part separates the cavity from the internal carotid artery, not the jugular bulb."
     ],
     "slides": [
      {
@@ -202,44 +202,54 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/anat3-ear-1/39.jpg",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 39
-     }
-    ],
-    "answer": 2
-   },
-   {
-    "q": "An aberrant internal carotid artery was one of the masses her doctors had to rule out. Which part of the tympanic cavity is normally related to the internal carotid artery?",
-    "options": [
-     "The posterior wall, near the aditus ad antrum",
-     "The floor",
-     "The roof",
-     "The lower part of the anterior wall"
-    ],
-    "why": "The anterior wall is a thin plate of bone whose lower part separates the cavity from the internal carotid artery. Its upper part has the two canals for the tensor tympani and the auditory tube. So a red mass in front points to the carotid, while a bluish mass below points to the jugular bulb.",
-    "notes": [
-     "The posterior wall relates to the mastoid antrum and the vertical part of the facial canal.",
-     "The floor relates to the jugular bulb.",
-     "The roof relates to the middle cranial fossa.",
-     ""
-    ],
-    "slides": [
+     },
      {
       "src": "files/slides/anat3-ear-1/42.jpg",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 42
      },
      {
-      "src": "files/slides/anat3-ear-1/39.jpg",
+      "src": "files/slides/anat3-ear-1/40.jpg",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
-      "n": 39
+      "n": 40
      }
     ],
-    "answer": 3
+    "answer": 2
+   },
+   {
+    "q": "She also had fullness in her right ear and a runny nose, and the auditory tube links the middle ear to the nasopharynx. Which statements about the auditory tube are correct?",
+    "options": [
+     "It also drains the middle ear and protects it",
+     "It helps keep the air pressure in the middle ear in balance",
+     "Its cartilaginous part lies next to the tympanic cavity and its bony part at the pharynx",
+     "It has a bony part near the tympanic cavity and a cartilaginous part toward the pharynx"
+    ],
+    "why": "The auditory tube is made of a superior and posterior bony part, at the tympanic end, and an anterior cartilaginous part that reaches the pharyngeal opening. It is about 31 to 38 mm long and 2 mm wide. Its functions are to keep the air pressure in balance, to protect the middle ear and to drain it.",
+    "notes": [
+     "",
+     "",
+     "It is the other way round. The bony part is superior and posterior, at the tympanic end, and the cartilaginous part is anterior, toward the pharynx.",
+     ""
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-ear-1/54.jpg",
+      "lec": "Anatomy of the ear, part 1: external and middle ear",
+      "n": 54
+     }
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "multi": true
    },
    {
     "q": "Her mass was seen through an intact eardrum. Which statements about the tympanic membrane are correct?",
     "options": [
      "Its inner mucosal layer is continuous with the lining of the middle ear",
-     "The pars flaccida has a thick fibrous middle layer, which makes it the firmest part of the membrane",
+     "The pars flaccida has a thick fibrous middle layer, so it is the firmest part of the drum",
      "Its middle fibrous layer encloses the handle of the malleus",
      "Its outer cuticular layer is continuous with the skin lining the external auditory meatus"
     ],
@@ -272,17 +282,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "On the left, one lesion filled both the mastoid and the hypotympanum. Which anatomical fact makes it possible for a single lesion to occupy both spaces?",
     "options": [
-     "The mastoid cells reach the tympanic cavity only through the oval window",
-     "The mastoid cells communicate with each other and with the tympanic cavity, through the aditus ad antrum in the posterior wall",
-     "The mastoid cells are part of the inner ear and share its perilymph",
-     "The mastoid cells open into the nasopharynx through the auditory tube"
+     "The mastoid cells reach the tympanic cavity through the oval window, which lies in the medial wall",
+     "The mastoid cells open into each other and into the tympanic cavity, through the aditus ad antrum",
+     "The mastoid cells are part of the inner ear, so they share its fluid with the tympanic cavity",
+     "The mastoid cells open into the nasopharynx through the auditory tube, which also drains the tympanic cavity"
     ],
-    "why": "The mastoid cells are a component of the middle ear. They all communicate with each other and with the lumen of the tympanic cavity, and the aditus ad antrum on the posterior wall joins the cavity to the antrum. A lesion can therefore spread from the mastoid into the tympanic cavity.",
+    "why": "The mastoid cells are a component of the middle ear. They all communicate with each other and with the lumen of the tympanic cavity, and the aditus ad antrum on the posterior wall joins the cavity to the mastoid. A lesion can therefore spread from the mastoid into the tympanic cavity.",
     "notes": [
-     "The mastoid cells reach the tympanic cavity through the aditus ad antrum in the posterior wall. The oval window is on the medial wall.",
+     "The mastoid cells reach the tympanic cavity through the aditus ad antrum in the posterior wall. The oval window is on the medial wall, which faces the internal ear.",
      "",
      "The mastoid cells are air cells and a component of the middle ear, not of the inner ear.",
-     "The canal for the auditory tube opens in the anterior wall of the tympanic cavity, not from the mastoid cells."
+     "The canal for the auditory tube opens in the anterior wall of the tympanic cavity. The mastoid cells open into the cavity through the posterior wall."
     ],
     "slides": [
      {
@@ -294,6 +304,16 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/anat3-ear-1/52.jpg",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 52
+     },
+     {
+      "src": "files/slides/anat3-ear-1/42.jpg",
+      "lec": "Anatomy of the ear, part 1: external and middle ear",
+      "n": 42
+     },
+     {
+      "src": "files/slides/anat3-ear-1/40.jpg",
+      "lec": "Anatomy of the ear, part 1: external and middle ear",
+      "n": 40
      }
     ],
     "answer": 1
@@ -319,17 +339,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "One vessel can explain infarcts in the inner ear and the inferior cerebellum at once. From which artery does the labyrinthine artery usually arise?",
     "options": [
-     "The anterior inferior cerebellar artery, or else the middle cerebellar artery or the basilar trunk directly",
-     "The posterior cerebral artery",
-     "The internal carotid artery in the carotid canal",
-     "The middle meningeal artery"
+     "The anterior inferior cerebellar artery, the middle cerebellar artery or the basilar trunk",
+     "The posterior cerebral artery, the superior cerebellar artery or the internal carotid artery",
+     "The vertebral artery, the posterior inferior cerebellar artery or the anterior spinal artery",
+     "The middle meningeal artery, the maxillary artery or the external carotid artery"
     ],
     "why": "The lecture gives the labyrinthine artery as the vessel of the labyrinth, born from the anterior inferior cerebellar artery, the middle cerebellar artery or straight from the basilar trunk. A blocked anterior inferior cerebellar artery can therefore starve the cochlea, the vestibule and part of the cerebellum together, as in this man.",
     "notes": [
      "",
-     "The posterior cerebral artery is not among the sources of the labyrinthine artery given in the lecture.",
-     "The internal carotid artery passes in front of the middle ear but does not give the labyrinthine artery.",
-     "The middle meningeal artery is not among the sources of the labyrinthine artery given in the lecture."
+     "None of these is among the sources of the labyrinthine artery given in the lecture, which are the anterior inferior cerebellar artery, the middle cerebellar artery and the basilar trunk.",
+     "None of these is among the sources of the labyrinthine artery given in the lecture, which are the anterior inferior cerebellar artery, the middle cerebellar artery and the basilar trunk.",
+     "None of these is among the sources of the labyrinthine artery given in the lecture, which are the anterior inferior cerebellar artery, the middle cerebellar artery and the basilar trunk."
     ],
     "slides": [
      {
@@ -343,17 +363,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "His left hearing fell to 80 dB. Which cells, if lost, would most directly cut the auditory message to the cochlear nerve?",
     "options": [
-     "The hair cells of the maculae of the utricle and saccule",
-     "The inner hair cells, which perform the transduction and connect to about 90 to 95% of the cochlear nerve fibres",
-     "The cells of the cristae ampullares",
-     "The outer hair cells, which carry almost all the afferent fibres of the cochlear nerve"
+     "The hair cells of the maculae of the utricle and saccule, which sense static balance",
+     "The inner hair cells, which transduce the vibrations and connect to most cochlear nerve fibres",
+     "The cells of the cristae ampullares, which sense kinetic balance in the semicircular ducts",
+     "The outer hair cells, which transduce the vibrations and connect to most cochlear nerve fibres"
     ],
     "why": "The inner hair cells transduce the vibration of the tectorial membrane and are joined by about 45,000 afferent fibres, 90 to 95% of the cochlear nerve. The outer hair cells are contractile cells that sharpen frequency selectivity. The maculae and cristae serve balance and send their signals in the vestibular nerve.",
     "notes": [
-     "The maculae sense static balance.",
+     "The maculae sense static balance and send their signals in the vestibular nerve, not the cochlear nerve.",
      "",
-     "The cristae sense kinetic balance.",
-     "The outer hair cells are not true sensory receptors. They are contractile cells, and the afferent fibres of the cochlear nerve come mainly from the inner hair cells."
+     "The cristae sense kinetic balance and send their signals in the vestibular nerve, not the cochlear nerve.",
+     "The outer hair cells are not true sensory receptors. They are contractile cells that increase frequency selectivity, and 90 to 95% of the cochlear nerve fibres come from the inner hair cells."
     ],
     "slides": [
      {
@@ -372,16 +392,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "His tests pointed to a weak vestibular response on the left, and MRI showed infarcts along the vestibulocochlear nerve. Which statement about the branches of the vestibular nerve is correct?",
     "options": [
-     "The posterior ampullary nerve is a branch of the cochlear nerve",
-     "The inferior vestibular nerve supplies the crista of the lateral semicircular canal",
-     "The saccular nerve is a branch of the superior vestibular nerve",
-     "The superior vestibular nerve gives the utricular nerve, the superior ampullary nerve and the lateral ampullary nerve"
+     "The posterior ampullary nerve is a branch of the cochlear nerve, given off in the internal auditory canal",
+     "The inferior vestibular nerve gives the saccular nerve and the nerve to the crista of the lateral canal",
+     "The superior vestibular nerve gives the saccular, the utricular and the superior ampullary nerves",
+     "The superior vestibular nerve gives the utricular, the superior ampullary and the lateral ampullary nerves"
     ],
     "why": "The vestibular nerve quickly divides into three branches. The superior vestibular nerve gives the utricular nerve to the utricular macula, the superior ampullary nerve to the crista of the superior canal and the lateral ampullary nerve to the crista of the lateral canal. The inferior vestibular nerve forms the saccular nerve, and the posterior ampullary nerve is the third branch.",
     "notes": [
-     "The posterior ampullary nerve is one of the three branches of the vestibular nerve.",
+     "The posterior ampullary nerve is one of the three branches of the vestibular nerve, not of the cochlear nerve.",
      "The crista of the lateral canal is supplied by the lateral ampullary nerve, a branch of the superior vestibular nerve.",
-     "The saccular nerve is formed by the inferior vestibular nerve.",
+     "The saccular nerve is formed by the inferior vestibular nerve, not the superior one.",
      ""
     ],
     "slides": [
@@ -394,35 +414,35 @@ SINA.cases = (SINA.cases || []).concat([
     "answer": 3
    },
    {
-    "q": "His tests showed both a cochlear and a vestibular loss on the left. Which statements about the vestibulocochlear nerve and its receptors are correct?",
+    "q": "MRI showed tiny infarcts in his cochlea. Which statements about the cochlea are correct?",
     "options": [
-     "The nerve divides in the internal auditory canal into an anterior cochlear branch and a posterior vestibular branch",
-     "The vestibular nerve carries the signals of the organ of Corti",
-     "The maculae of the utricle and saccule sense static balance and the cristae ampullares sense kinetic balance",
-     "The macula of the saccule is supplied by the inferior vestibular nerve"
+     "It spirals around a central bony stem called the modiolus",
+     "It lies just behind the vestibule, in the petrous part of the temporal bone",
+     "Its basal turn bulges into the tympanic cavity as the promontory",
+     "Its scala vestibuli and scala tympani meet at the apex through the helicotrema"
     ],
-    "why": "Cranial nerve VIII splits in the internal auditory canal into the cochlear nerve in front and the vestibular nerve behind. The vestibular nerve serves the maculae for static balance and the cristae for kinetic balance, and its inferior branch forms the saccular nerve. Damage along the nerve can therefore hit hearing and balance together. The evoked myogenic potentials in his workup test the saccule, which is beyond the course.",
+    "why": "The bony cochlea lies just in front of the vestibule and is shaped like a snail shell. Its cochlear canal spirals around a central bony stem, the modiolus, and its basal turn bulges into the tympanic cavity as the promontory on the medial wall. The spiral lamina partly divides the canal into the scala vestibuli above and the scala tympani below, which communicate at the apex through the helicotrema. The cochlear nerve fibres pierce the base of the modiolus in the internal acoustic meatus.",
     "notes": [
      "",
-     "The organ of Corti sends its signals in the cochlear nerve.",
+     "The lecture places the bony cochlea just in front of the vestibule, not behind it.",
      "",
      ""
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/33.jpg",
+      "src": "files/slides/anat3-ear-2/09.jpg",
       "lec": "Anatomy of the ear, part 2: the inner ear",
-      "n": 33
+      "n": 9
      },
      {
-      "src": "files/slides/anat3-ear-2/34.jpg",
+      "src": "files/slides/anat3-ear-2/11.jpg",
       "lec": "Anatomy of the ear, part 2: the inner ear",
-      "n": 34
+      "n": 11
      },
      {
-      "src": "files/slides/anat3-ear-2/22.jpg",
-      "lec": "Anatomy of the ear, part 2: the inner ear",
-      "n": 22
+      "src": "files/slides/anat3-ear-1/40.jpg",
+      "lec": "Anatomy of the ear, part 1: external and middle ear",
+      "n": 40
      }
     ],
     "answers": [
@@ -454,16 +474,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why can an aneurysm of the aortic arch paralyse the left vocal cord but not the right one?",
     "options": [
-     "Both inferior laryngeal nerves hook under the aortic arch, but the left one is thinner",
-     "The left inferior laryngeal nerve arises from the external branch of the superior laryngeal nerve, which crosses the aortic arch",
-     "The left vocal cord is supplied by the phrenic nerve, which lies on the aortic arch",
-     "The left inferior laryngeal nerve arises from the vagus below the aortic arch and runs in the mediastinum between the arch and the trachea, while the right one arises in the neck at the right subclavian artery"
+     "Both nerves leave the vagus below the aortic arch and hook under it, but the left one is thinner and so more easily compressed",
+     "The left nerve arises from the external branch of the superior laryngeal nerve, which crosses the aortic arch on its way to the larynx",
+     "The left vocal cord is supplied by the phrenic nerve, which runs on the aortic arch, while the right cord is supplied by the vagus",
+     "The left nerve leaves the vagus below the arch and runs between the arch and the trachea, while the right leaves it at the subclavian artery"
     ],
     "why": "On the right, the inferior laryngeal nerve leaves the vagus at the level of the right subclavian artery. On the left, it leaves the vagus below the aortic arch and has a mediastinal course between the arch and the trachea before climbing in the oesotracheal angle. Only the left nerve lies against the arch, so only the left cord is at risk from an arch aneurysm.",
     "notes": [
-     "Only the left nerve passes below the arch. The right one turns at the right subclavian artery.",
-     "The external branch of the superior laryngeal nerve goes to the cricothyroid muscle. It does not give the recurrent nerve.",
-     "The vocal cord muscles are supplied by branches of the vagus, not the phrenic nerve.",
+     "Only the left nerve leaves the vagus below the arch. The right one leaves it at the level of the right subclavian artery.",
+     "The external branch of the superior laryngeal nerve goes to the cricothyroid muscle. The left inferior laryngeal nerve comes from the vagus itself.",
+     "The larynx is supplied by branches of the vagus on both sides, not by the phrenic nerve.",
      ""
     ],
     "slides": [
@@ -476,6 +496,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/anat3-thyroid/31.jpg",
       "lec": "Anatomy of the thyroid gland",
       "n": 31
+     },
+     {
+      "src": "files/slides/anat3-larynx/55.jpg",
+      "lec": "Anatomy of the larynx",
+      "n": 55
      }
     ],
     "answer": 3
@@ -483,17 +508,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Laryngoscopy found his left cord fixed in the paramedian position. What does the lecture say about a unilateral recurrent laryngeal nerve injury?",
     "options": [
-     "Both cords lie paramedian, with loss of voice and difficulty breathing",
-     "The cord on the affected side always lies fully abducted in the cadaveric position",
-     "The cord on the affected side lies paramedian, between abduction and adduction, and does not vibrate, but the other cord often compensates so the voice is not much affected",
-     "The cord lies in the midline and vibrates normally, because the cricothyroid still adducts it"
+     "Both cords lie paramedian and do not vibrate, so there is loss of voice and difficulty in breathing",
+     "The cord lies fully abducted in the cadaveric position, and the other cord cannot cross the midline to compensate",
+     "The cord lies paramedian and still, but the other cord often compensates so the voice is not much affected",
+     "The cord stays in the midline and vibrates normally, because the cricothyroid still tenses it"
     ],
     "why": "A unilateral recurrent nerve lesion leaves the cord paramedian and still, and the healthy cord can move across the midline to meet it, so phonation is partly preserved. Bilateral lesions leave both cords paramedian with loss of voice and breathing difficulty. The cadaveric position needs both the recurrent and the external laryngeal nerves to be lost on both sides.",
     "notes": [
      "That is the bilateral picture. His right cord was normal.",
-     "The cadaveric position follows loss of both the recurrent and external laryngeal nerves, and is not obligatory after any lesion.",
+     "The cadaveric position follows loss of both the recurrent and external laryngeal nerves on both sides. After a unilateral recurrent lesion the cord is paramedian and the other cord can cross the midline.",
      "",
-     "The paralysed cord does not vibrate. The cricothyroid tenses the cord, it is not the adductor that holds it in the midline."
+     "The paralysed cord does not vibrate. The cricothyroid tenses the cord, but it does not keep a paralysed cord vibrating."
     ],
     "slides": [
      {
@@ -509,7 +534,7 @@ SINA.cases = (SINA.cases || []).concat([
     "options": [
      "The posterior cricoarytenoid, the only abductor of the vocal cord, is paralysed",
      "Sensation of the mucosa below the vocal fold may be affected",
-     "The cricothyroid can still contract, because it is supplied by the external branch of the superior laryngeal nerve",
+     "The cricothyroid still contracts, because the external branch of the superior laryngeal nerve supplies it",
      "Sensation of the mucosa above the vocal fold is lost, because the recurrent nerve supplies it"
     ],
     "why": "The recurrent laryngeal nerve is motor to every intrinsic muscle except the cricothyroid, and sensory to the mucosa below the vocal folds. The cricothyroid is supplied by the external branch of the superior laryngeal nerve. Sensation above the vocal folds comes from the internal branch of the superior laryngeal nerve, which is intact here.",
@@ -539,25 +564,30 @@ SINA.cases = (SINA.cases || []).concat([
     "multi": true
    },
    {
-    "q": "His neck CT showed the left arytenoid cartilage deviated anteromedially. Which joint normally swings the arytenoid to open and close the cord?",
+    "q": "His left vocal cord no longer moved. Which joint normally swings the arytenoid to open and close the cord?",
     "options": [
-     "The cricoarytenoid joint, an elliptical synovial joint whose rotation about a vertical axis abducts or adducts the vocal cord",
-     "The joint between the arytenoid and the corniculate cartilage, which glides to open the glottis",
-     "The thyroepiglottic ligament, which pulls the arytenoid forward",
-     "The cricothyroid joint, a flat joint that rotates the arytenoid about a vertical axis"
+     "The cricoarytenoid joint, whose rotation about a vertical axis abducts or adducts the vocal cord",
+     "The joint between the arytenoid and the corniculate cartilage, whose gliding opens or closes the glottis",
+     "The thyroepiglottic ligament, which pulls the arytenoid forward and so closes the back of the glottis",
+     "The cricothyroid joint, whose tilting about a transverse axis abducts or adducts the vocal cord"
     ],
     "why": "The cricoarytenoid joint is the most important joint functionally. Rotation of the arytenoid around a vertical axis swings the vocal process outward or inward, and gliding opens or closes the back of the glottis. The posterior and lateral cricoarytenoids pull on the muscular process to drive it, so when they lose their nerve the arytenoid no longer moves normally.",
     "notes": [
      "",
-     "The joint that abducts and adducts the cord unites the base of the arytenoid with the upper edge of the cricoid lamina.",
+     "Both the rotation and the gliding of the arytenoid happen at the cricoarytenoid joint, between its base and the upper edge of the cricoid lamina.",
      "A ligament is not a joint. The arytenoid swings at the cricoarytenoid joint.",
-     "The cricothyroid joint lies between the cricoid and thyroid cartilages. The arytenoid rotates at the cricoarytenoid joint."
+     "The cricothyroid joint tilts the cricoid about a transverse axis, which tenses the vocal cords. The arytenoid rotates at the cricoarytenoid joint."
     ],
     "slides": [
      {
       "src": "files/slides/anat3-larynx/25.jpg",
       "lec": "Anatomy of the larynx",
       "n": 25
+     },
+     {
+      "src": "files/slides/anat3-larynx/26.jpg",
+      "lec": "Anatomy of the larynx",
+      "n": 26
      },
      {
       "src": "files/slides/anat3-larynx/22.jpg",
@@ -589,15 +619,15 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "The deepest part of the bone sat in the hypopharynx. Which statement about this part of the pharynx is correct?",
     "options": [
-     "It is the oropharynx, which lies behind the oral cavity and contains the palatine tonsils",
-     "It is the nasopharynx, which lies behind the nose and contains the opening of the auditory tube",
-     "It ends at the level of the hyoid bone, where the oesophagus begins",
-     "It is the laryngopharynx, which lies behind the larynx and continues into the oesophagus at the lower border of the cricoid cartilage in front and of C6 behind"
+     "It is the oropharynx, which lies behind the oral cavity and is the middle of the three parts of the pharynx",
+     "It is the nasopharynx, which lies behind the nose and is the uppermost of the three parts of the pharynx",
+     "It is the laryngopharynx, which lies behind the larynx and joins the oesophagus at the level of the hyoid bone",
+     "It is the laryngopharynx, which lies behind the larynx and joins the oesophagus at the lower border of the cricoid cartilage"
     ],
     "why": "The pharynx has three parts from above down: nasopharynx behind the nose, oropharynx behind the mouth and laryngopharynx behind the larynx. Its lower limit is the junction with the oesophagus at the lower border of the cricoid cartilage anteriorly and the lower border of C6 posteriorly. A bone just above the upper oesophageal sphincter is therefore at the bottom of the laryngopharynx.",
     "notes": [
-     "The oropharynx lies higher, behind the mouth.",
-     "The nasopharynx is the uppermost part, behind the nose.",
+     "The oropharynx lies higher, behind the mouth, and does not reach the oesophagus.",
+     "The nasopharynx is the uppermost part, behind the nose, far from the oesophagus.",
      "The pharynx continues below the hyoid, down to the lower border of the cricoid cartilage and C6.",
      ""
     ],
@@ -618,14 +648,14 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "The bone lay just above the upper oesophageal sphincter, formed by the cricopharyngeus. Which statements about the two parts of the inferior constrictor are correct?",
     "options": [
-     "Both parts are supplied by the glossopharyngeal nerve",
-     "The thyropharyngeus is supplied by the pharyngeal plexus and the external laryngeal nerve",
+     "Both parts are supplied by the glossopharyngeal nerve, like the stylopharyngeus",
+     "The thyropharyngeus is supplied by the pharyngeal plexus and external laryngeal nerve",
      "The cricopharyngeus is supplied by the recurrent laryngeal nerve",
      "The cricopharyngeus arises from the cricoid cartilage"
     ],
     "why": "The inferior constrictor has a thyropharyngeus part from the oblique line of the thyroid cartilage, supplied by the pharyngeal plexus and the external laryngeal nerve, and a cricopharyngeus part from the cricoid cartilage, supplied by the recurrent laryngeal nerve. The only pharyngeal muscle supplied by the glossopharyngeal nerve is the stylopharyngeus.",
     "notes": [
-     "The glossopharyngeal nerve supplies only the stylopharyngeus.",
+     "The glossopharyngeal nerve supplies only the stylopharyngeus. The two parts of the inferior constrictor get the pharyngeal plexus with the external laryngeal nerve, and the recurrent laryngeal nerve.",
      "",
      "",
      ""
@@ -657,17 +687,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "A bone at this level is right where the bolus must pass during swallowing. What happens at the cricopharyngeus in the third stage of deglutition?",
     "options": [
-     "The cricopharyngeus stays contracted while the bolus is pushed through it by gravity alone",
-     "The cricopharyngeus relaxes during the first stage, while the tongue pushes the bolus against the hard palate",
-     "A propulsive contraction of the thyropharyngeus is followed by relaxation of the cricopharyngeus, which lets the bolus pass from the laryngopharynx into the oesophagus",
-     "The cricopharyngeus contracts to close the nasopharyngeal isthmus"
+     "The thyropharyngeus and the cricopharyngeus contract together, which pushes the bolus into the oesophagus",
+     "Nothing happens there, since it already relaxed in the first stage while the tongue pressed the bolus on the palate",
+     "The thyropharyngeus contracts and then the cricopharyngeus relaxes, which lets the bolus pass into the oesophagus",
+     "The cricopharyngeus contracts with the soft palate and Passavant's ridge, which closes the nasopharyngeal isthmus"
     ],
     "why": "In the third, involuntary stage, the thyropharyngeus contracts and the cricopharyngeus relaxes, so food passes from the laryngopharynx into the oesophagus. The second stage closes the nasopharyngeal isthmus with the soft palate and Passavant's ridge, and the first stage is the voluntary oral phase.",
     "notes": [
-     "The sphincter must relax for the bolus to enter the oesophagus.",
+     "The thyropharyngeus contracts but the cricopharyngeus relaxes, so the bolus can enter the oesophagus.",
      "The first stage is the voluntary oral phase. The cricopharyngeus relaxes in the third stage.",
      "",
-     "The soft palate and Passavant's ridge close the nasopharyngeal isthmus, in the second stage."
+     "The soft palate and Passavant's ridge close the nasopharyngeal isthmus in the second stage. The cricopharyngeus is not part of that closure."
     ],
     "slides": [
      {
@@ -681,14 +711,14 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "At surgery the bone lay behind the sternocleidomastoid, above the clavicle and below the omohyoid. In which triangle of the neck was it?",
     "options": [
-     "The submental triangle, below the chin between the two anterior bellies of digastric",
+     "The submental triangle, an unpaired triangle below the chin between the anterior bellies of digastric",
      "The carotid triangle, bounded by the superior belly of omohyoid, the posterior belly of digastric and sternocleidomastoid",
      "The subclavian or omoclavicular triangle, one of the two subdivisions of the posterior triangle",
-     "The submandibular triangle, between the two bellies of digastric and the mandible"
+     "The submandibular triangle, between the two bellies of digastric and the lower border of the mandible"
     ],
     "why": "The posterior triangle lies between the posterior border of sternocleidomastoid, the anterior border of trapezius and the clavicle, and is split into the occipital and the subclavian or omoclavicular triangles. A bone behind sternocleidomastoid and just above the clavicle is in the posterior triangle, and the carotid, submandibular and submental triangles all belong to the anterior triangle. That the omohyoid separates the occipital part from the subclavian part is beyond the course.",
     "notes": [
-     "The submental triangle is a midline triangle under the chin.",
+     "The submental triangle is a midline triangle under the chin, part of the anterior triangle.",
      "The carotid triangle is a subdivision of the anterior triangle, in front of sternocleidomastoid.",
      "",
      "The submandibular triangle is high in the anterior triangle, under the mandible."
@@ -710,17 +740,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "The bone travelled from the pharyngeal wall out to the side of the neck. What lies lateral to the pharynx?",
     "options": [
-     "The prevertebral fascia and the cervical spine",
-     "The neurovascular bundle of the neck and the styloid process with its attached muscles and ligaments",
-     "The nasal cavities, mouth and larynx",
-     "The body of the sphenoid and the basilar part of the occipital bone"
+     "The prevertebral fascia in front of the cervical spine, separated from it by loose areolar tissue",
+     "The neck's neurovascular bundle and the styloid process with its muscles and ligaments",
+     "The nasal cavities, the mouth and the larynx, into which the pharynx opens on this side",
+     "The posterior part of the body of the sphenoid and the basilar part of the occipital bone"
     ],
     "why": "The lecture gives the lateral relation of the pharynx as the neurovascular bundle of the neck and the styloid process with its muscles and ligaments. Behind it lie the prevertebral fascia and the spine, in front it opens into the nose, mouth and larynx, and above it is the skull base. A sharp bone working laterally passes close to the great vessels of the neck.",
     "notes": [
      "That is the posterior relation.",
      "",
      "Those are the anterior openings of the pharynx.",
-     "That is the superior boundary."
+     "That is the superior boundary, the base of the skull."
     ],
     "slides": [
      {
@@ -752,17 +782,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why could the right inferior laryngeal nerve not take its usual recurrent course in this patient?",
     "options": [
-     "The right nerve normally leaves the vagus at the level of the right subclavian artery, and her right subclavian artery arose from the left side of the aortic arch and passed behind the oesophagus",
-     "The right nerve normally arises from the superior thyroid artery, which she lacked",
-     "The right nerve normally hooks under the aortic arch, which was absent in her",
-     "Her goitre had pushed the nerve out of the neck into the mediastinum"
+     "It normally leaves the vagus at the level of the right subclavian artery, which in her arose from the left side of the arch",
+     "It normally arises from the external branch of the superior laryngeal nerve, and descends to the subclavian artery",
+     "It normally leaves the vagus to hook under the brachiocephalic trunk, and that trunk was missing from her arch",
+     "It normally hooks under the inferior thyroid artery, a branch of the thyrocervical trunk of the subclavian artery"
     ],
     "why": "The lecture states that the right inferior laryngeal nerve originates from the vagus at the level of the right subclavian artery and then climbs toward the oesophageal angle. In her, the right subclavian artery did not come from a brachiocephalic trunk on the right but from the left side of the arch behind the oesophagus, so the nerve ran straight from the vagus to the larynx. This links a slide fact to the CT finding.",
     "notes": [
      "",
-     "Nerves do not arise from arteries. The nerve comes from the vagus.",
-     "It is the left nerve that passes below the aortic arch.",
-     "The surgeons found the nerve coming off the vagus in the neck, not displaced into the chest."
+     "The inferior laryngeal nerve comes from the vagus. The external branch of the superior laryngeal nerve goes to the cricothyroid.",
+     "The lecture places the origin of the right nerve at the level of the right subclavian artery, not the brachiocephalic trunk.",
+     "The right nerve leaves the vagus at the level of the right subclavian artery and then passes in front of the branches of the inferior thyroid artery."
     ],
     "slides": [
      {
@@ -771,9 +801,14 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 31
      },
      {
-      "src": "files/slides/anat3-thyroid/32.jpg",
+      "src": "files/slides/anat3-larynx/55.jpg",
+      "lec": "Anatomy of the larynx",
+      "n": 55
+     },
+     {
+      "src": "files/slides/anat3-thyroid/38.jpg",
       "lec": "Anatomy of the thyroid gland",
-      "n": 32
+      "n": 38
      }
     ],
     "answer": 0
@@ -813,25 +848,30 @@ SINA.cases = (SINA.cases || []).concat([
     "multi": true
    },
    {
-    "q": "She had no hypocalcaemia after a total thyroidectomy. Where does the inferior parathyroid gland usually lie?",
+    "q": "A total thyroidectomy puts the parathyroid glands at risk. Where does the inferior parathyroid gland usually lie?",
     "options": [
-     "Inside the isthmus, in front of the 2nd to 4th tracheal rings",
-     "On the anterolateral face of the lobe, just under the sternothyroid muscle",
-     "On the posteromedial border of the lateral lobe, outside the inferior laryngeal nerve and below the termination of the inferior thyroid artery",
-     "At the upper pole, inside the superior thyroid pedicle"
+     "On the posteromedial border of the lateral lobe, above the end of the inferior thyroid artery",
+     "In the isthmus, along its lower border where the inferior thyroid veins begin",
+     "On the posteromedial border of the lateral lobe, below the end of the inferior thyroid artery",
+     "At the upper pole of the lateral lobe, inside the superior thyroid pedicle with its artery and veins"
     ],
     "why": "Both parathyroids lie in the fat of the thyroid space on the posteromedial border of the lateral lobe. The inferior one is outside the inferior laryngeal nerve and below the end of the inferior thyroid artery. Keeping them and their blood supply protects calcium, because parathyroid hormone is hypercalcaemic.",
     "notes": [
+     "The inferior parathyroid lies on that border but below the termination of the inferior thyroid artery, not above it.",
      "Both parathyroids lie on the posteromedial border of the lateral lobe, not in the isthmus.",
-     "The anterolateral face is the superficial face of the lobe, away from the parathyroids.",
      "",
-     "The superior pedicle carries the superior thyroid vessels to the upper pole, not the inferior parathyroid."
+     "The superior pedicle carries the superior thyroid vessels to the upper pole. The inferior parathyroid lies on the posteromedial border of the lateral lobe."
     ],
     "slides": [
      {
       "src": "files/slides/anat3-thyroid/34.jpg",
       "lec": "Anatomy of the thyroid gland",
       "n": 34
+     },
+     {
+      "src": "files/slides/anat3-thyroid/36.jpg",
+      "lec": "Anatomy of the thyroid gland",
+      "n": 36
      },
      {
       "src": "files/slides/anat3-thyroid/46.jpg",
@@ -842,19 +882,19 @@ SINA.cases = (SINA.cases || []).concat([
     "answer": 2
    },
    {
-    "q": "Which statement about the arteries met during her total thyroidectomy is correct?",
+    "q": "Which statement about the vessels met during her total thyroidectomy is correct?",
     "options": [
-     "The superior thyroid artery arises from the thyrocervical trunk",
-     "The superior thyroid artery is the first branch of the external carotid artery and forms the only true pedicle, reaching the upper pole",
-     "The inferior thyroid artery is the first branch of the external carotid artery",
-     "The inferior thyroid artery arises from the internal thoracic artery and reaches the isthmus"
+     "The superior thyroid artery, a branch of the internal carotid, reaches the lobe at its posteromedial border",
+     "The superior thyroid artery, first branch of the external carotid, forms the only true pedicle of the lobe",
+     "The inferior thyroid artery, a branch of the thyrocervical trunk, forms the only true pedicle of the lobe",
+     "The middle thyroid veins leave the posteromedial border of the lobe and drain into the external jugular vein"
     ],
-    "why": "The superior thyroid artery is the first branch of the external carotid artery and, with its veins, makes the superior thyroid pedicle, the only true pedicle of each lobe. The inferior thyroid artery comes from the thyrocervical trunk of the subclavian artery and reaches the posteromedial border of the lobe, close to the inferior laryngeal nerve.",
+    "why": "The superior thyroid artery is the first branch of the external carotid artery and, with its veins, makes the superior thyroid pedicle, the only true pedicle of each lobe, at the upper pole. The inferior thyroid artery comes from the thyrocervical trunk of the subclavian artery and reaches the posteromedial border of the lobe, close to the inferior laryngeal nerve. The middle thyroid veins leave the posterolateral border and drain into the internal jugular vein.",
     "notes": [
-     "The thyrocervical trunk gives the inferior thyroid artery.",
+     "The superior thyroid artery is the first branch of the external carotid and approaches the upper pole of the lobe.",
      "",
-     "The inferior thyroid artery comes from the thyrocervical trunk.",
-     "It comes from the thyrocervical trunk and reaches the posteromedial border of the lateral lobe."
+     "The inferior thyroid artery does come from the thyrocervical trunk, but the only true pedicle is the superior one.",
+     "The middle thyroid veins arise from the posterolateral border of the lobe and drain into the internal jugular vein."
     ],
     "slides": [
      {
@@ -894,40 +934,45 @@ SINA.cases = (SINA.cases || []).concat([
   "dx": "Carotid body tumour, a paraganglioma of the carotid bifurcation, Shamblin grade II, removed surgically with an uneventful recovery. The tumour itself is beyond the course.",
   "qs": [
    {
-    "q": "The mass lies at the carotid bifurcation, in front of sternocleidomastoid. Which major triangle of the neck contains it, and what are its boundaries?",
+    "q": "The mass lies at the carotid bifurcation, near the angle of the mandible. Which major triangle of the neck contains it, and what are its boundaries?",
     "options": [
-     "The posterior triangle, bounded by the midline, the clavicle and the mandible",
-     "The anterior triangle, bounded by the posterior border of sternocleidomastoid, the trapezius and the mandible",
-     "The anterior triangle, bounded by the anterior border of sternocleidomastoid, the midline and the lower border of the mandible",
-     "The posterior triangle, bounded by the posterior border of sternocleidomastoid, the anterior border of trapezius and the clavicle"
+     "The posterior triangle, bounded by the anterior border of sternocleidomastoid, the midline and the mandible",
+     "The anterior triangle, bounded by the posterior border of sternocleidomastoid, the trapezius and the clavicle",
+     "The anterior triangle, bounded by the anterior border of sternocleidomastoid, the midline and the mandible",
+     "The posterior triangle, bounded by the posterior border of sternocleidomastoid, the trapezius and the clavicle"
     ],
-    "why": "The anterior triangle lies between the anterior border of sternocleidomastoid laterally, the midline medially and the lower border of the mandible above. The posterior triangle lies behind sternocleidomastoid, in front of trapezius and above the clavicle. The carotid bifurcation is in the anterior triangle.",
+    "why": "The anterior triangle lies between the anterior border of sternocleidomastoid laterally, the midline medially and the lower border of the mandible above. The posterior triangle lies behind sternocleidomastoid, in front of trapezius and above the clavicle. The carotid bifurcation lies in Farabeuf's triangle, inside the carotid triangle, which is a subdivision of the anterior triangle.",
     "notes": [
-     "These boundaries mix both triangles.",
-     "The anterior triangle uses the anterior border of sternocleidomastoid and does not reach trapezius.",
+     "These are the boundaries of the anterior triangle, not the posterior one, and the bifurcation lies in the anterior triangle.",
+     "These are the boundaries of the posterior triangle, not the anterior one.",
      "",
-     "That is the posterior triangle, which lies behind the sternocleidomastoid."
+     "These are the boundaries of the posterior triangle, but the carotid bifurcation lies in the carotid triangle, a subdivision of the anterior triangle."
     ],
     "slides": [
      {
       "src": "files/slides/anat3-neck-triangles/01.jpg",
       "lec": "The forgotten triangles of the neck",
       "n": 1
+     },
+     {
+      "src": "files/slides/anat3-neck-triangles/02.jpg",
+      "lec": "The forgotten triangles of the neck",
+      "n": 2
      }
     ],
     "answer": 2
    },
    {
-    "q": "Within the anterior triangle, the bifurcation lies in the carotid triangle. What are its boundaries?",
+    "q": "Surgeons look for the carotid bifurcation in the carotid triangle. What are its boundaries?",
     "options": [
-     "The posterior border of sternocleidomastoid, the inferior belly of omohyoid and the clavicle",
-     "The superior belly of omohyoid below, the stylohyoid and posterior belly of digastric above, and sternocleidomastoid behind",
-     "The anterior bellies of the two digastric muscles and the hyoid bone",
-     "The two bellies of digastric and the lower border of the mandible"
+     "The superior belly of omohyoid above, sternocleidomastoid behind, and the midline of the neck in front",
+     "The superior belly of omohyoid below, stylohyoid and posterior belly of digastric above, and sternocleidomastoid behind",
+     "The anterior bellies of the two digastric muscles on either side, below the chin in the midline",
+     "The anterior and posterior bellies of digastric below, and the lower border of the mandible above"
     ],
     "why": "The carotid triangle is bounded below and in front by the superior belly of omohyoid, above by the stylohyoid and posterior belly of digastric, and behind by sternocleidomastoid. It is the part of the anterior triangle where the carotid bifurcation, and this tumour, are found.",
     "notes": [
-     "That is the subclavian part of the posterior triangle.",
+     "The carotid triangle has the superior belly of omohyoid below it, and the stylohyoid with the posterior belly of digastric above it.",
      "",
      "That is the submental triangle.",
      "That is the submandibular triangle."
@@ -937,23 +982,28 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/anat3-neck-triangles/02.jpg",
       "lec": "The forgotten triangles of the neck",
       "n": 2
+     },
+     {
+      "src": "files/slides/anat3-neck-triangles/01.jpg",
+      "lec": "The forgotten triangles of the neck",
+      "n": 1
      }
     ],
     "answer": 1
    },
    {
-    "q": "The tumour abutted the internal jugular vein. Surgeons use the triangle of Farabeuf to find the carotid bifurcation. Which structures bound it?",
+    "q": "Surgeons use the triangle of Farabeuf as a landmark for the carotid bifurcation. Which structures bound it?",
     "options": [
      "The internal jugular vein behind, the common facial vein in front and below, and the hypoglossal nerve above",
-     "The greater cornu of the hyoid, the posterior belly of digastric and the posterior border of hyoglossus",
-     "The external carotid artery, the facial artery and the lingual nerve",
-     "The hypoglossal nerve, and the anterior and posterior bellies of digastric"
+     "The greater cornu of the hyoid below, the posterior belly of digastric above and the hyoglossus behind",
+     "The hypoglossal nerve above, the intermediate tendon of digastric below and the mylohyoid behind",
+     "The hypoglossal nerve above, and the anterior and posterior bellies of digastric with their tendon below"
     ],
     "why": "Farabeuf's triangle lies inside the carotid triangle. It is bounded posteriorly by the internal jugular vein, anteroinferiorly by the common facial vein and superiorly by the hypoglossal nerve. It contains the carotid bifurcation and the jugulodigastric node, so it is a reliable landmark for the bifurcation.",
     "notes": [
      "",
      "That is Beclard's triangle.",
-     "These are not the boundaries of any triangle in the paper.",
+     "That is Pirogoff's triangle, the posterior continuation of Lesser's triangle.",
      "That is Lesser's triangle, inside the submandibular triangle."
     ],
     "slides": [
@@ -966,25 +1016,35 @@ SINA.cases = (SINA.cases || []).concat([
     "answer": 0
    },
    {
-    "q": "The hypoglossal nerve runs just above the bifurcation and is the nerve most at risk in this surgery. Which of the forgotten triangles does NOT have the hypoglossal nerve as one of its boundaries?",
+    "q": "Doppler showed the mass splaying the internal and external carotid arteries apart. Which statement about the external carotid artery near its origin is correct?",
     "options": [
-     "Lesser's triangle",
-     "Pirogoff's triangle",
-     "Beclard's triangle",
-     "Farabeuf's triangle"
+     "It begins at the level of the cricoid cartilage, with the internal jugular vein at first medial to it",
+     "It begins behind the neck of the mandible, inside the substance of the parotid gland",
+     "It begins at the upper border of the thyroid cartilage, at first medial to the internal carotid",
+     "It begins at the level of the hyoid bone, at first lateral to the internal carotid artery"
     ],
-    "why": "The hypoglossal nerve is the upper boundary of Farabeuf's, Lesser's and Pirogoff's triangles. Beclard's triangle is bounded by the greater cornu of the hyoid, the posterior belly of digastric and the posterior border of hyoglossus, and the hypoglossal nerve is one of its contents with the lingual artery. Beclard's triangle also helps in ligating the external carotid artery.",
+    "why": "The external carotid artery begins at the level of the upper border of the thyroid cartilage. At first it lies medial to the internal carotid artery, then it passes backward and lateral to it as it ascends. The internal jugular vein lies first lateral and then posterior to it, and the artery ends in the parotid gland behind the neck of the mandible. A mass at the bifurcation sits between the two carotids and pushes them apart.",
     "notes": [
-     "Its upper boundary is the hypoglossal nerve.",
-     "Its upper boundary is the hypoglossal nerve.",
+     "It begins at the upper border of the thyroid cartilage, and the internal jugular vein lies first lateral, then posterior to it.",
+     "That is where the external carotid ends, dividing into the superficial temporal and maxillary arteries, not where it begins.",
      "",
-     "Its upper boundary is the hypoglossal nerve."
+     "The lecture gives the upper border of the thyroid cartilage as its origin, and it lies medial to the internal carotid at first."
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neck-triangles/02.jpg",
-      "lec": "The forgotten triangles of the neck",
-      "n": 2
+      "src": "files/slides/anat3-blood-supply/10.jpg",
+      "lec": "Blood supply of the facio-maxillary region",
+      "n": 10
+     },
+     {
+      "src": "files/slides/anat3-blood-supply/13.jpg",
+      "lec": "Blood supply of the facio-maxillary region",
+      "n": 13
+     },
+     {
+      "src": "files/slides/anat3-blood-supply/15.jpg",
+      "lec": "Blood supply of the facio-maxillary region",
+      "n": 15
      }
     ],
     "answer": 2
@@ -1010,17 +1070,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "From which germ layer, and through which sequence, does the tissue that failed here normally form?",
     "options": [
-     "Mesoderm, which forms the notochord, then the neural crest, then the neural tube",
-     "Ectoderm, which forms the neural tube first and then opens into the neural groove",
+     "Mesoderm, which forms the neural groove, then the neural plate, then the closed neural tube",
+     "Endoderm, which forms the neural plate, then the closed neural tube, then the neural groove",
      "Ectoderm, which forms the neural plate, then the neural groove, then the closed neural tube",
-     "Endoderm, which forms the neural groove, then the neural plate, then the neural tube"
+     "Ectoderm, which forms the neural groove, then the neural plate, then the closed neural tube"
     ],
     "why": "The whole nervous system comes from ectoderm, apart from its blood vessels and some elements. During neurulation the ectoderm thickens into the neural plate, which folds into the neural groove, which closes into the neural tube between day 18 and day 28.",
     "notes": [
-     "The whole nervous system comes from ectoderm, apart from its blood vessels and some elements.",
-     "The groove comes before the tube, not after.",
+     "The whole nervous system comes from ectoderm, apart from its blood vessels and some elements, and the plate comes before the groove.",
+     "The whole nervous system comes from ectoderm, and the groove comes before the closed tube.",
      "",
-     "The order is plate, then groove, then tube, and the layer is ectoderm."
+     "The layer is right, but the order is plate, then groove, then tube."
     ],
     "slides": [
      {
@@ -1039,17 +1099,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "This fetus had an open defect at the head end and another in the lumbar region. Which statement best matches the two sites?",
     "options": [
-     "The cranial defect matches failure at the anterior neuropore, which closes around day 25, and the lumbar defect matches the posterior neuropore, which closes around day 27",
-     "The cranial defect matches the posterior neuropore and the lumbar defect matches the anterior neuropore",
-     "Both defects match the anterior neuropore, which closes last around day 28",
-     "Both defects arise in the fifth week, when the secondary vesicles form"
+     "The head defect fits the anterior neuropore, closing about day 25, and the lumbar one the posterior neuropore, about day 27",
+     "Both defects fit the anterior neuropore, which closes about day 25, after the posterior neuropore has closed",
+     "The head defect fits the posterior neuropore, closing about day 27, and the lumbar one the anterior neuropore, about day 25",
+     "Both defects arise in the fifth week, when the secondary vesicles form after the neural tube has closed"
     ],
     "why": "The neural tube closes between day 18 and day 28 and its two ends stay open longest as neuropores. The anterior neuropore at the head end closes around day 25 and the posterior neuropore at the tail end around day 27. A failure at the head end gives a cranial defect such as anencephaly, and a failure at the tail end gives spina bifida.",
     "notes": [
      "",
-     "The two neuropores are the other way round.",
-     "The lumbar region is the tail end, closed by the posterior neuropore.",
-     "Closure of the neural tube is over by day 28, before the five secondary vesicles appear in week 5."
+     "The lumbar region is the tail end, closed by the posterior neuropore around day 27, after the anterior one.",
+     "The two neuropores are the other way round. The anterior one is at the head end.",
+     "Closure of the neural tube is over by day 28, so a failure of closure happens before the secondary vesicles of week 5."
     ],
     "slides": [
      {
@@ -1066,30 +1126,40 @@ SINA.cases = (SINA.cases || []).concat([
     "answer": 0
    },
    {
-    "q": "She confirmed her pregnancy 2 months after her periods stopped. What does the timetable of neurulation imply?",
+    "q": "In this fetus the cranial vault was absent, and the lumbar defect involved the skin and vertebrae. How does the lecture describe the normal protection of the central nervous system?",
     "options": [
-     "The neural tube closes in the fifth week, when three primary vesicles appear",
-     "The neural tube closes between day 18 and day 28, so it was already closed or failed before she even knew she was pregnant",
-     "The neural tube closes at the end of the first trimester, so she still had time to start supplements",
-     "The neural tube closes only after birth, as neural development is the last system to finish"
+     "It is encased in the skull and spine, reinforced by neuroglia and cushioned by CSF",
+     "It is encased in the skull and spine, reinforced by meninges and cushioned by CSF",
+     "It is encased in the skull and spine, reinforced by neuroglia and cushioned by perilymph",
+     "It is encased in the skull and spine, reinforced by meninges and cushioned by perilymph"
     ],
-    "why": "Closure of the neural tube happens between day 18 and day 28, in the fourth week. Prevention must therefore act before conception, which is why folic acid is advised before pregnancy, a point beyond the course. Neural development continues after birth, but the tube itself closes very early.",
+    "why": "The central nervous system is the brain and the spinal cord. It is encased in the bony skull and vertebral column, reinforced by the meninges and cushioned by cerebrospinal fluid. In this fetus the bony cover was missing over the brain and over the lumbar cord, leaving nervous tissue exposed.",
     "notes": [
-     "The three primary vesicles appear in week 4 and the five secondary ones in week 5. Closure ends by day 28.",
+     "The CNS is reinforced by the meninges. Neuroglia are supportive cells inside nervous tissue.",
      "",
-     "The basic structure is in place by the end of the first trimester, but tube closure ends at day 28.",
-     "Maturation continues after birth, but closure of the tube is over in the fourth week."
+     "The CNS is reinforced by the meninges and cushioned by CSF. Neuroglia are supportive cells inside nervous tissue, and perilymph is the fluid of the bony labyrinth of the ear.",
+     "The CNS is cushioned by CSF. Perilymph is the fluid of the bony labyrinth of the ear."
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/23.jpg",
+      "src": "files/slides/anat3-neuro-intro/14.jpg",
       "lec": "Introduction and embryological development of the CNS",
-      "n": 23
+      "n": 14
      },
      {
-      "src": "files/slides/anat3-neuro-intro/25.jpg",
+      "src": "files/slides/anat3-neuro-intro/15.jpg",
       "lec": "Introduction and embryological development of the CNS",
-      "n": 25
+      "n": 15
+     },
+     {
+      "src": "files/slides/anat3-neuro-intro/19.jpg",
+      "lec": "Introduction and embryological development of the CNS",
+      "n": 19
+     },
+     {
+      "src": "files/slides/anat3-ear-2/04.jpg",
+      "lec": "Anatomy of the ear, part 2: the inner ear",
+      "n": 4
      }
     ],
     "answer": 1
@@ -1097,16 +1167,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "The brain tissue herniating above the orbits belongs mainly to the future cerebral hemispheres. From which vesicles do they develop?",
     "options": [
-     "The rhombencephalon, which divides into the metencephalon and the myelencephalon",
-     "The mesencephalon, which divides into the telencephalon and the diencephalon",
-     "The metencephalon, which forms the pons and the cerebral hemispheres",
-     "The prosencephalon, which divides into the telencephalon for the cerebral hemispheres and the diencephalon"
+     "The rhombencephalon, through the metencephalon",
+     "The mesencephalon, which stays a single vesicle",
+     "The diencephalon, around the third ventricle",
+     "The prosencephalon, through the telencephalon"
     ],
-    "why": "Three primary vesicles appear first: prosencephalon, mesencephalon and rhombencephalon. In week 5 the prosencephalon splits into the telencephalon, the future cerebrum, and the diencephalon. The mesencephalon stays single, and the rhombencephalon gives the metencephalon and the myelencephalon.",
+    "why": "Three primary vesicles appear first: prosencephalon, mesencephalon and rhombencephalon. The prosencephalon then splits into the telencephalon, the future cerebrum, and the diencephalon. The mesencephalon stays single, and the rhombencephalon gives the metencephalon and the myelencephalon.",
     "notes": [
-     "Those form the pons, cerebellum and medulla.",
+     "The metencephalon gives the pons and the cerebellum, not the hemispheres.",
      "The mesencephalon remains the mesencephalon and becomes the midbrain.",
-     "The metencephalon gives the pons and the cerebellum.",
+     "The diencephalon is the other part of the prosencephalon and holds the third ventricle. The hemispheres come from the telencephalon.",
      ""
     ],
     "slides": [
@@ -1145,14 +1215,14 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "Her main problem was producing words. Where does the lecture place the area for speaking and writing?",
     "options": [
      "In the posterior superior temporal lobe, as Wernicke's area",
-     "In the occipital lobe, next to the visual cortex",
+     "In the parietal lobe, where words are interpreted",
      "In the insula, as the centre of language comprehension",
      "In the frontal lobe, as Broca's area"
     ],
-    "why": "The functional anatomy slide puts speech production, speaking and writing, in the frontal lobe as Broca's area. Wernicke's area, for understanding language, is in the posterior superior temporal lobe and is linked to Broca's area by a pathway. Her infarct involved the left frontal lobe.",
+    "why": "The functional anatomy slide puts speech production, speaking and writing, in the frontal lobe as Broca's area. Wernicke's area, for understanding language, is in the posterior superior temporal lobe and is linked to Broca's area by a pathway. Her infarct involved the left frontal lobe. The report notes that she could answer basic questions in writing while struggling to answer verbally, and she communicated by writing until her speech recovered. The slide groups speaking and writing under Broca's area as a simplification, so a frontal lesion does not always abolish writing, and how much writing is spared in Broca aphasia is beyond the course.",
     "notes": [
      "Wernicke's area serves understanding of language, which she kept.",
-     "The occipital lobe interprets vision.",
+     "The parietal lobe interprets language and words, but speaking and writing belong to Broca's area in the frontal lobe.",
      "The insula has roles in speech articulation and swallowing, but language comprehension is Wernicke's area.",
      ""
     ],
@@ -1174,16 +1244,16 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "Why does a left-sided lesion matter so much for language in a right-handed woman?",
     "options": [
      "The left hemisphere is dominant for hand use and language in about 92% of people",
-     "Language depends only on the corpus callosum, which lies on the left",
-     "Each hemisphere controls language equally, so any lesion gives aphasia",
-     "The right hemisphere controls speech in right-handed people"
+     "The left hemisphere controls spatial, artistic and musical skills, on which speech depends",
+     "Both hemispheres share language equally, so a lesion on either side gives aphasia",
+     "The right hemisphere controls speech and writing in most right-handed people"
     ],
     "why": "The lecture states that the left hemisphere controls speech, comprehension, arithmetic and writing, and is dominant for hand use and language in about 92% of people. The right hemisphere leans toward spatial, artistic and musical skills.",
     "notes": [
      "",
-     "The corpus callosum is a midline commissure joining both hemispheres.",
-     "Functions of the hemispheres are not all shared, and language is lateralised.",
-     "In most people, including right-handers, language is on the left."
+     "Spatial, artistic and musical skills belong to the right hemisphere. The left one controls speech, comprehension, arithmetic and writing.",
+     "Not all functions of the hemispheres are shared, and language is lateralised to the left.",
+     "In most people, including right-handers, speech and writing are controlled by the left hemisphere."
     ],
     "slides": [
      {
@@ -1195,26 +1265,21 @@ SINA.cases = (SINA.cases || []).concat([
     "answer": 0
    },
    {
-    "q": "She followed commands and answered in writing. What does that tell you about her lesion?",
+    "q": "Her MRI also showed an infarct in the left occipital lobe. Which function does the lecture give to that lobe?",
     "options": [
-     "Comprehension was preserved, so Wernicke's area in the posterior superior temporal lobe was probably spared",
-     "Her occipital infarct must have destroyed her understanding of language",
-     "Wernicke's area must have been destroyed, because writing depends on it alone",
-     "Broca's area must have been spared, because writing is always intact after a Broca lesion"
+     "It interprets vision, including colour, light and movement",
+     "It handles hearing and memory, and the understanding of language",
+     "It handles touch, pain and temperature through the sensory strip",
+     "It handles taste, visceral sensation and the perception of pain"
     ],
-    "why": "Following commands shows she understood speech, a function of Wernicke's area in the posterior superior temporal lobe. Her deficit was in finding and producing words, which points to the frontal language area. The occipital lobe interprets vision rather than language.",
+    "why": "The functional anatomy slide gives the occipital lobe the interpretation of vision, colour, light and movement. Touch, pain and temperature belong to the sensory strip of the parietal lobe, hearing, memory and the understanding of language to the temporal lobe, and taste and visceral sensation to the insula. Whether her occipital infarct affected her vision is not given in the case.",
     "notes": [
      "",
-     "The occipital lobe serves vision.",
-     "She understood commands, which argues against loss of Wernicke's area.",
-     "The slide lists writing among Broca's functions. The absolute word always makes this false."
+     "Hearing, memory and the understanding of language belong to the temporal lobe.",
+     "Touch, pain and temperature belong to the sensory strip of the parietal lobe.",
+     "Taste, visceral sensation and pain perception are listed for the insular lobe."
     ],
     "slides": [
-     {
-      "src": "files/slides/anat3-cerebrum/58.jpg",
-      "lec": "Anatomy of the cerebrum",
-      "n": 58
-     },
      {
       "src": "files/slides/anat3-cerebrum/54.jpg",
       "lec": "Anatomy of the cerebrum",
@@ -1226,16 +1291,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Her strength was normal on both sides. Which statement about the motor pathway explains this best?",
     "options": [
-     "Voluntary movement is controlled only by the basal ganglia, so cortical strokes do not cause weakness",
-     "Motor fibres from the left hemisphere control the left side, so a left lesion would never cause weakness",
-     "The corticospinal tract starts in the postcentral gyrus, which lies in the occipital lobe",
-     "The infarct spared the precentral gyrus and the corticospinal tract, which runs through the internal capsule and cerebral peduncle and mostly decussates in the medulla"
+     "The infarct spared the basal ganglia, which carry the voluntary motor command down to the spinal cord",
+     "The infarct spared the postcentral gyrus, where the corticospinal tract starts before crossing in the medulla",
+     "The infarct was on the left, and the left hemisphere moves the left side because the tract does not cross",
+     "The infarct spared the precentral gyrus, where the corticospinal tract starts before crossing in the medulla"
     ],
-    "why": "The corticospinal tract starts mainly in the primary motor cortex of the precentral gyrus, in front of the central sulcus, and descends through the internal capsule and cerebral peduncles before most fibres cross in the medulla. A left lesion that reached it would weaken the right side. Her normal strength means the infarct missed the motor strip and its fibres.",
+    "why": "The corticospinal tract starts mainly in the primary motor cortex, which occupies the precentral gyrus of the frontal lobe, in front of the central sulcus. It descends through the internal capsule and cerebral peduncles before most fibres cross in the medulla. A left lesion that reached it would weaken the right side. Her normal strength means the infarct missed the motor strip and its fibres.",
     "notes": [
-     "The basal ganglia fine-tune movement, but the pyramidal tract carries the command.",
-     "Most fibres cross in the medulla, so the left hemisphere moves the right side.",
-     "The postcentral gyrus is parietal and sensory. The tract starts in the precentral gyrus.",
+     "The basal ganglia fine-tune movement and send their output to the thalamus and back to the cortex. The corticospinal tract carries the command.",
+     "The postcentral gyrus is behind the central sulcus, in the parietal lobe, and holds the sensory strip. The voluntary motor cortex occupies the precentral gyrus.",
+     "Most corticospinal fibres cross in the medulla, and each hemisphere controls the opposite side of the body.",
      ""
     ],
     "slides": [
@@ -1243,6 +1308,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/anat3-cerebrum/55.jpg",
       "lec": "Anatomy of the cerebrum",
       "n": 55
+     },
+     {
+      "src": "files/slides/anat3-descending-tracts/25.jpg",
+      "lec": "Functional anatomy: the descending tracts",
+      "n": 25
      },
      {
       "src": "files/slides/anat3-cerebrum/23.jpg",
@@ -1253,6 +1323,21 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/anat3-cerebrum/18.jpg",
       "lec": "Anatomy of the cerebrum",
       "n": 18
+     },
+     {
+      "src": "files/slides/anat3-cerebrum/54.jpg",
+      "lec": "Anatomy of the cerebrum",
+      "n": 54
+     },
+     {
+      "src": "files/slides/anat3-cerebrum/51.jpg",
+      "lec": "Anatomy of the cerebrum",
+      "n": 51
+     },
+     {
+      "src": "files/slides/anat3-cerebrum/49.jpg",
+      "lec": "Anatomy of the cerebrum",
+      "n": 49
      }
     ],
     "answer": 3
@@ -1279,15 +1364,15 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Where is the subthalamus, which holds the lesion?",
     "options": [
-     "In the floor of the fourth ventricle, at the facial colliculus",
-     "Above the thalamus, under the body of the fornix",
-     "In the roof of the third ventricle, next to the pineal gland",
-     "Below the thalamus and above the midbrain, with the hypothalamus medially, the internal capsule laterally and the red nucleus and substantia nigra behind"
+     "Below the thalamus and above the midbrain, with the hypothalamus as its lateral boundary",
+     "Above the thalamus, under the body of the fornix and the choroid plexus of the third ventricle",
+     "Behind the thalamus, in the posterior part of the roof of the third ventricle with the pineal gland",
+     "Below the thalamus and above the midbrain, with the hypothalamus as its medial boundary"
     ],
-    "why": "The subthalamus is the part of the diencephalon between the thalamus and the midbrain. Its medial boundary is the hypothalamus, its lateral boundary the internal capsule, and the red nucleus and substantia nigra lie behind it. The subthalamic nucleus is a small lens-shaped nucleus medial to the internal capsule.",
+    "why": "The subthalamus is the part of the diencephalon between the thalamus and the midbrain, with the hypothalamus as its medial boundary. The diencephalon slides add the internal capsule laterally and the red nucleus and substantia nigra behind it, and place the subthalamic nucleus medial to the internal capsule. Cerebrum slide 46 states these relations differently, with the substantia nigra in front and the internal capsule medial to the nucleus. The site flags that slide, so follow the diencephalon slides for those relations. This question does not depend on them.",
     "notes": [
-     "The facial colliculus is on the floor of the fourth ventricle, in the brainstem.",
-     "The body of the fornix is a superior relation of the thalamus.",
+     "The hypothalamus is the medial boundary of the subthalamus. Its lateral boundary is the internal capsule.",
+     "The body of the fornix and the choroid plexus of the third ventricle are superior relations of the thalamus, not the site of the subthalamus.",
      "That describes the epithalamus, related to the posterior part of the roof of the third ventricle.",
      ""
     ],
@@ -1301,6 +1386,21 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/anat3-diencephalon/27.jpg",
       "lec": "Anatomy of the diencephalon",
       "n": 27
+     },
+     {
+      "src": "files/slides/anat3-diencephalon/11.jpg",
+      "lec": "Anatomy of the diencephalon",
+      "n": 11
+     },
+     {
+      "src": "files/slides/anat3-diencephalon/21.jpg",
+      "lec": "Anatomy of the diencephalon",
+      "n": 21
+     },
+     {
+      "src": "files/slides/anat3-cerebrum/46.jpg",
+      "lec": "Anatomy of the cerebrum",
+      "n": 46
      }
     ],
     "answer": 3
@@ -1308,23 +1408,28 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "How does loss of the subthalamic nucleus produce violent, flinging movements?",
     "options": [
-     "Its glutamatergic neurons normally excite the GABAergic internal globus pallidus, which inhibits the thalamus, so losing them removes a brake on movement",
-     "It is a sensory relay, so a lesion causes abnormal movement through loss of sensation",
-     "It normally excites the thalamus directly, so a lesion paralyses the opposite limbs",
-     "Its GABAergic neurons normally inhibit the cortex directly, so losing them excites the motor strip"
+     "Its glutamatergic neurons excite the internal globus pallidus, which inhibits the thalamus, so a lesion releases movement",
+     "It is a sensory relay to the cortex, so a lesion causes abnormal movement through a loss of sensation",
+     "Its glutamatergic neurons excite the thalamus directly, so a lesion silences the thalamus and paralyses the opposite limbs",
+     "Its GABAergic neurons inhibit the internal globus pallidus, which excites the thalamus, so a lesion releases movement"
     ],
     "why": "The subthalamic nucleus sends glutamatergic projections to the internal globus pallidus. The pallidal GABAergic neurons in turn decrease the activity of the thalamus and inhibit movement. A lesion lowers pallidal output, the thalamus is released, and the result is hemiballismus, as the lecture states.",
     "notes": [
      "",
-     "It is a motor control nucleus. The thalamus is the sensory relay.",
-     "A lesion causes excess movement, not paralysis.",
-     "Its neurons are glutamatergic and act through the globus pallidus."
+     "It is part of the basal ganglia circuit and regulates movement through the globus pallidus.",
+     "It projects to the internal globus pallidus, and a lesion causes excess movement, not paralysis.",
+     "Its neurons are glutamatergic and excite the internal globus pallidus, whose GABAergic neurons inhibit the thalamus."
     ],
     "slides": [
      {
       "src": "files/slides/anat3-diencephalon/28.jpg",
       "lec": "Anatomy of the diencephalon",
       "n": 28
+     },
+     {
+      "src": "files/slides/anat3-diencephalon/27.jpg",
+      "lec": "Anatomy of the diencephalon",
+      "n": 27
      }
     ],
     "answer": 0
@@ -1332,16 +1437,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Her lesion was on the right but her movements were on the left. Which explanation fits the lectures?",
     "options": [
-     "Fibres from the subthalamic nucleus cross directly to the left spinal cord without passing through the cortex",
-     "Each hemisphere controls the same side of the body",
-     "The right subthalamic nucleus controls the left side because it lies in the left half of the diencephalon",
-     "The basal ganglia act through the thalamus back onto the motor cortex of the same hemisphere, and each hemisphere controls the opposite side of the body"
+     "Fibres from the subthalamic nucleus cross directly to the left spinal cord, without relaying through the thalamus or cortex",
+     "The basal ganglia act through the thalamus on the cortex, and most corticospinal fibres then cross in the midbrain",
+     "The basal ganglia act through the thalamus on the cortex of the opposite side, and each hemisphere controls its own side",
+     "The basal ganglia act via the thalamus on the cortex of their own side, and each hemisphere controls the opposite side"
     ],
-    "why": "The basal ganglia send their instructions to the thalamus, which relays them to the cortex, and the command leaves through the pyramidal tract. Each hemisphere controls the opposite side because most corticospinal fibres cross in the medulla. A right-sided basal ganglia lesion therefore shows on the left.",
+    "why": "The basal ganglia send their instructions to the thalamus, which relays them back to the cortex, and the command leaves through the pyramidal tract. Each hemisphere controls the opposite side because most corticospinal fibres cross in the medulla. A right-sided basal ganglia lesion therefore shows on the left.",
     "notes": [
-     "The circuit returns to the cortex through the thalamus. It does not project straight to the spinal cord.",
-     "The lecture states each hemisphere controls the opposite side.",
-     "Her lesion was in the right subthalamic nucleus.",
+     "The circuit returns to the cortex through the thalamus, and the command leaves through the pyramidal tract.",
+     "Most corticospinal fibres cross in the medulla, not the midbrain.",
+     "The thalamus relays the information back to the cortex, and the lecture states each hemisphere controls the opposite side.",
      ""
     ],
     "slides": [
@@ -1366,17 +1471,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which statements about the subthalamic nucleus are correct?",
     "options": [
-     "It lies at the junction of the diencephalon and midbrain",
+     "It is also known as the body of Luys",
      "It is a target of deep brain stimulation",
      "It belongs to the diencephalon but works as part of the basal ganglia circuit",
-     "It is part of the dorsal striatum together with the putamen"
+     "It is part of the dorsal striatum, together with the caudate and putamen"
     ],
-    "why": "The subthalamic nucleus lies in the subthalamus, one of the four parts of the diencephalon, but is counted among the basal ganglia nuclei because of its connections. It lies at the junction of the diencephalon and midbrain, and it is a deep brain stimulation target in Parkinson disease. The dorsal striatum is the caudate nucleus with the putamen.",
+    "why": "The subthalamic nucleus lies in the subthalamus, one of the four parts of the diencephalon, but is counted among the basal ganglia nuclei because of its connections. The paired nuclei are also called Luys' bodies, and they are a deep brain stimulation target in Parkinson disease. The dorsal striatum is the caudate nucleus with the putamen.",
     "notes": [
      "",
      "",
      "",
-     "The dorsal striatum is the caudate and the putamen."
+     "The dorsal striatum is the caudate and the putamen only."
     ],
     "slides": [
      {
@@ -1430,17 +1535,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "A drooping left lid and a left eye turned outward point to one cranial nerve. Where does it leave the brainstem?",
     "options": [
-     "The oculomotor nerve leaves the midbrain between the cerebral peduncles, in the interpeduncular fossa",
-     "The abducens nerve leaves at the pontomedullary junction close to the midline",
-     "The oculomotor nerve leaves the medulla between the pyramid and the olive",
-     "The trochlear nerve leaves the dorsal surface of the midbrain below the colliculi"
+     "The oculomotor nerve leaves the midbrain between the two cerebral peduncles",
+     "The abducens nerve leaves the anterior pons, beside the trigeminal nerve",
+     "The oculomotor nerve leaves the anterior pons, beside the trigeminal nerve",
+     "The trochlear nerve leaves the dorsal midbrain, then crosses to the ventral side"
     ],
-    "why": "The oculomotor nerve supplies the medial rectus, so its loss leaves the eye turned outward. Cranial nerve III emerges on the anterior surface of the midbrain, between the two cerebral peduncles, and its fibres cross the midbrain near the red nucleus and the crus cerebri. A lesion in the paramedian midbrain can catch them on their way out.",
+    "why": "The oculomotor nerve supplies the medial rectus and the levator palpebrae superioris, so its loss leaves the eye turned outward and the lid drooping. Cranial nerve III emerges on the anterior surface of the midbrain, between the two cerebral peduncles, and a lesion in the paramedian midbrain can catch its fibres on their way out.",
     "notes": [
      "",
-     "The abducens leaves at the bulbopontine groove, below the midbrain where her lesion lay.",
-     "The hypoglossal nerve, not the oculomotor, leaves opposite the olive in the medulla.",
-     "The trochlear nerve emerges below the colliculi and does not supply the medial rectus."
+     "The abducens supplies the lateral rectus, so its loss would turn the eye inward, and it leaves at the bulbopontine groove. The trigeminal is the nerve that leaves the pons.",
+     "Nerve III leaves the midbrain between the cerebral peduncles. The trigeminal is the nerve that leaves the pons.",
+     "The trochlear nerve supplies only the superior oblique, so it cannot explain the ptosis or the outward eye."
     ],
     "slides": [
      {
@@ -1457,6 +1562,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/anat3-eye-innervation/16.jpg",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 16
+     },
+     {
+      "src": "files/slides/anat3-pns/18.jpg",
+      "lec": "Anatomy of the peripheral nervous system",
+      "n": 18
      }
     ],
     "answer": 0
@@ -1464,16 +1574,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why is her weakness on the right when the lesion is on the left?",
     "options": [
-     "The corticospinal fibres cross in the midbrain just above the lesion",
-     "The oculomotor nerve carries motor fibres to the right limbs",
-     "The corticospinal fibres never cross, so the weakness must come from a second right-sided lesion",
-     "The corticospinal fibres pass through the left cerebral peduncle above their decussation, which occurs in the lower medulla"
+     "The corticospinal fibres in the left peduncle have already crossed, as they decussate in the upper midbrain",
+     "The left oculomotor nerve carries motor fibres to the right limbs as well as to the eye muscles",
+     "The corticospinal fibres do not cross, so the right weakness needs a second lesion on the right",
+     "The corticospinal fibres in the left peduncle have not yet crossed, as they decussate in the lower medulla"
     ],
     "why": "The corticospinal tract runs through the internal capsule and cerebral peduncles and most of its fibres decussate in the lower medulla, at the pyramids. A left midbrain lesion damages them before they cross, so the weakness appears on the right, while the oculomotor nerve is hit on the left.",
     "notes": [
-     "The decussation is in the medulla, below the midbrain.",
-     "The oculomotor nerve supplies eye muscles only.",
-     "Most fibres do cross, in the medulla.",
+     "The decussation is in the lower medulla, below the midbrain.",
+     "The oculomotor nerve supplies eye muscles and the levator palpebrae only.",
+     "Most corticospinal fibres do cross, in the lower medulla.",
      ""
     ],
     "slides": [
@@ -1486,6 +1596,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/anat3-cerebrum/55.jpg",
       "lec": "Anatomy of the cerebrum",
       "n": 55
+     },
+     {
+      "src": "files/slides/anat3-pns/18.jpg",
+      "lec": "Anatomy of the peripheral nervous system",
+      "n": 18
      }
     ],
     "answer": 3
@@ -1493,17 +1608,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Her picture is a cranial nerve palsy on one side with hemiplegia on the other. How does the lecture use this pattern?",
     "options": [
-     "It is a sign of a cortical lesion, because the cortex controls both eye and limb",
-     "It is an alternating syndrome, and the cranial nerve involved gives the level of the lesion in the brainstem",
-     "It localises the lesion to the spinal cord",
-     "It means two separate lesions, one in each hemisphere"
+     "It is a cortical syndrome, and the side of the weakness gives the hemisphere holding the lesion",
+     "It is an alternating syndrome, and the nerve involved gives the brainstem level of the lesion",
+     "It is a spinal cord syndrome, and the level of the weakness gives the segment of the lesion",
+     "It is a double lesion, one in each hemisphere, each one causing one of the two signs"
     ],
     "why": "The lecture defines an alternating syndrome as peripheral involvement of a cranial nerve with a hemiplegia, and says it locates the level of the lesion in the brainstem. Nerve III points to the midbrain, while nerves VI and VII leave at the bulbopontine groove and nerve XII leaves the medulla opposite the olive.",
     "notes": [
-     "A cortical lesion does not give a peripheral cranial nerve palsy with crossed weakness.",
+     "The lecture uses this association to locate a lesion in the brainstem, not the cortex.",
      "",
-     "Cranial nerves arise above the spinal cord.",
-     "One brainstem lesion explains both signs."
+     "The lecture uses this association to locate a lesion in the brainstem, not the spinal cord.",
+     "One brainstem lesion explains both signs, as an alternating syndrome."
     ],
     "slides": [
      {
@@ -1525,14 +1640,14 @@ SINA.cases = (SINA.cases || []).concat([
      "The superior cerebellar artery",
      "The posterior cerebral artery and its peduncular branch",
      "The interpeduncular branches of the basilar artery",
-     "The anterior cerebral artery"
+     "The middle cerebral artery and its deep branches"
     ],
     "why": "The brainstem is supplied by the basilar artery and its branches. The lecture names the posterior cerebral artery and its peduncular branch, the superior cerebellar artery, the posterior choroidal artery and the interpeduncular branches of the basilar artery. Paramedian midbrain infarcts come from the small branches that enter around the interpeduncular fossa, which is beyond the course.",
     "notes": [
      "",
      "",
      "",
-     "The anterior cerebral artery is not among the vessels the lecture lists for the brainstem."
+     "The middle cerebral artery is not among the vessels the lecture lists for the brainstem, which is supplied by the basilar artery and its branches."
     ],
     "slides": [
      {

@@ -19,17 +19,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "She says she vomited blood. What was it most likely, on the lecture's criteria?",
     "options": [
-     "Hematemesis, because the patient herself described it as vomiting blood",
-     "Swallowed epistaxis, because nasal blood is bright red and contains no food",
-     "Hemoptysis, because the blood was bright red and had no food debris, and it did not come with a vomiting effort",
-     "Hematemesis from her gastritis, because the gastroscopy found an inflamed stomach lining"
+     "Hematemesis, because she called it vomiting blood, and the lecture goes by the patient's own account",
+     "Swallowed epistaxis, because nasal blood is bright red, carries no food and can reach the mouth",
+     "Hemoptysis, because the blood was bright red with no food debris and came without a vomiting effort",
+     "Hematemesis from her gastritis, because the gastroscopy found an inflamed antral lining that can bleed"
     ],
     "why": "The lecture contrasts the two. Hematemesis comes with a vomiting effort and a digestive history, and the blood is dark, not aerated and may carry food debris. Hemoptysis comes with a cough, the blood is bright red and aerated, and there is a respiratory history. Her blood was bright, had no food in it and came without nausea or vomiting, and she has a long chest history.",
     "notes": [
-     "What the patient calls it does not decide. The lecture judges by the effort, the colour and the presence of food debris.",
-     "Swallowed epistaxis is excluded by the definition of hemoptysis, but nothing here points to the nose, while her chest history points to the lung.",
+     "The lecture does not go by what the patient calls it. It judges by the effort, the colour of the blood and the presence of food debris.",
+     "The lecture excludes swallowed epistaxis from hemoptysis by definition, but nothing here points to the nose, while her chest history points to the lung.",
      "",
-     "The gastroscopy showed no sign of recent bleeding, and mild gastritis does not explain bright blood without food."
+     "The gastroscopy showed no sign of recent bleeding, and hematemesis blood is dark and may carry food debris, unlike her bright blood."
     ],
     "slides": [
      {
@@ -48,16 +48,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "What does the foul odour of her sputum suggest?",
     "options": [
-     "Anaerobic germs",
-     "Bronchorrhea, since a foul smell means more than 100 ml a day",
-     "Asthma, with Laennec pearly sputum",
-     "A vomica, since any foul expectoration is a vomica"
+     "Anaerobic germs, which the lecture links to a foul smell of the sputum",
+     "Bronchorrhea, which the lecture defines by a foul smell rather than by volume",
+     "Asthma, which the lecture links to the foul, pearly sputum of Laennec",
+     "A vomica, which the lecture defines as any foul-smelling daily expectoration"
     ],
     "why": "The lecture lists odour among the features to analyse in sputum and links a foul smell to anaerobic germs. Bronchorrhea is a matter of quantity, a vomica is a sudden evacuation of an abundant collection that may or may not smell foul, and pearly sputum belongs to asthma.",
     "notes": [
      "",
      "Bronchorrhea is defined by quantity, above 100 ml a day, not by smell.",
-     "Pearly sputum is made of small pearls in asthma and is not foul.",
+     "Laennec pearly sputum is made of small pearls in asthma, and the lecture does not call it foul. A foul smell points to anaerobic germs.",
      "A vomica is a sudden evacuation of an abundant collection during a cough, and it may or may not smell foul. Her sputum is a daily expectoration."
     ],
     "slides": [
@@ -82,15 +82,15 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why could her chest hurt so sharply with each breath, when the disease is inside the lung?",
     "options": [
-     "Pain that rises with breathing is always cardiac, because the heart moves with each breath",
-     "The lung parenchyma is richly supplied with pain fibres, so any lung lesion hurts sharply",
-     "A stabbing pain is the typical pain of a growing tumour, which the lecture links to a sudden onset",
-     "The lung and bronchi have weak or no sensitivity, so a stabbing pain that rises with breathing points to the very sensitive pleura"
+     "A pain that rises with breathing points to the heart, because the lecture says the pleura has weak sensitivity",
+     "The lung parenchyma is rich in pain fibres, so a lesion inside the lung gives a stab that rises with breathing",
+     "A stabbing pain points to a growing tumour, because the lecture links bronchial cancer to a sudden onset",
+     "Lung and bronchi have weak or no sensitivity, so a stab that rises with breathing points to the sensitive pleura"
     ],
-    "why": "Thoracic sensitivity is weak or absent in the lung and tracheobronchial tree but intense in the parietal pleura, mediastinum and chest wall. Pleural pain is sharp and increases with inspiration. So her pain means the lesion reached the pleura, which fits the pleural thickening later found next to the cyst.",
+    "why": "Thoracic sensitivity is weak or absent in the lung and tracheobronchial tree but intense in the parietal pleura, mediastinum and chest wall. Pleural pain is sharp and increases with inspiration. So her pain means the lesion reached the pleura. Her CT later showed thickened pleura over the lesion.",
     "notes": [
-     "Pleural pain also rises with breathing. \"Always\" makes this wrong.",
-     "The lecture says the opposite: lung and bronchi have weak or no sensitivity.",
+     "The lecture gives the pleura an intense sensitivity, and pleural pain increases during inspiration.",
+     "The lecture says the opposite: the lung and tracheobronchial tree have weak or no sensitivity.",
      "The lecture links a progressive onset to bronchial cancer and a sudden stab to pneumothorax.",
      ""
     ],
@@ -116,17 +116,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Each of her bleeds was small. How does the lecture tell you to treat a small hemoptysis?",
     "options": [
-     "Small bleeds are idiopathic in most cases, so investigation can wait",
-     "Below 50 ml it is minimal and needs no work-up",
-     "It has the same significance whatever the quantity and is a diagnostic and therapeutic emergency",
-     "It becomes an emergency only above 500 ml in 24 hours"
+     "Small bleeds are mostly idiopathic, so the lecture advises watching them before any investigation",
+     "Below 50 ml it is a minimal hemoptysis, so it can wait for a routine work-up at a later visit",
+     "It has the same significance at any quantity and is a diagnostic and therapeutic emergency",
+     "It becomes a diagnostic and therapeutic emergency only once it passes 500 ml in 24 hours"
     ],
-    "why": "The lecture grades quantity, from a trickle under 50 ml to more than 500 ml, but states that hemoptysis has the same significance regardless of quantity and is a diagnostic and therapeutic emergency. Her small recurrent bleeds hid a hydatid cyst, one of the bronchopulmonary causes listed.",
+    "why": "The lecture grades quantity, from a trickle under 50 ml to more than 500 ml, but states that hemoptysis has the same significance regardless of quantity and is a diagnostic and therapeutic emergency. Her lobectomy later showed a hydatid cyst, one of the bronchopulmonary causes listed.",
     "notes": [
-     "Idiopathic hemoptysis is about 15% of cases, not most.",
-     "Small volume does not make it harmless. The lecture says the significance is the same.",
+     "Idiopathic hemoptysis is about 15% of cases, not most, and every hemoptysis is an emergency.",
+     "Small volume does not make it harmless. The lecture says the significance is the same whatever the quantity.",
      "",
-     "Above 500 ml is high abundance, but every hemoptysis is an emergency."
+     "Above 500 ml is high abundance, but the lecture makes every hemoptysis an emergency."
     ],
     "slides": [
      {
@@ -143,19 +143,19 @@ SINA.cases = (SINA.cases || []).concat([
     "answer": 2
    },
    {
-    "q": "Suppose her cyst had opened into a bronchus and she had suddenly coughed up a large amount of clear liquid. How would the lecture name this and what would it suggest?",
+    "q": "Suppose a lesion in her lung had opened into a bronchus and she had suddenly coughed up a large amount of clear liquid. How would the lecture name this and what would it suggest?",
     "options": [
      "A vomica of clear liquid, which points to a pulmonary hydatid cyst",
-     "A bronchorrhea, which points to bronchiectasis",
-     "A vomica of chocolate pus, which points to a hydatid cyst",
-     "A hemoptysis, since any fluid brought up by coughing counts as one"
+     "A bronchorrhea of clear liquid, which points to a pulmonary hydatid cyst",
+     "A vomica of clear liquid, which points to a pus-filled lung abscess",
+     "A bronchorrhea of clear liquid, which points to a pus-filled lung abscess"
     ],
     "why": "A vomica is the sudden evacuation through the mouth, during a coughing effort, of an abundant collection. The lecture reads its colour: clear liquid means a pulmonary hydatid cyst, pus an abscess, pus with bile a liver abscess with a bronchial fistula, and chocolate pus an amoebic abscess.",
     "notes": [
      "",
-     "Bronchorrhea is a daily secretion above 100 ml, not a sudden single evacuation.",
-     "Chocolate pus points to an amoebic abscess.",
-     "Hemoptysis is blood from the lower airways."
+     "Bronchorrhea is a daily expectoration above 100 ml, not a sudden single evacuation.",
+     "The lecture links a vomica of pus to an abscess. Clear liquid points to a pulmonary hydatid cyst.",
+     "Bronchorrhea is a daily expectoration above 100 ml, not a sudden single evacuation, and pus, not clear liquid, points to an abscess."
     ],
     "slides": [
      {
@@ -167,6 +167,16 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/semio-resp-symptoms/33.jpg",
       "lec": "Respiratory clinical symptoms",
       "n": 33
+     },
+     {
+      "src": "files/slides/semio-resp-symptoms/25.jpg",
+      "lec": "Respiratory clinical symptoms",
+      "n": 25
+     },
+     {
+      "src": "files/slides/semio-resp-symptoms/37.jpg",
+      "lec": "Respiratory clinical symptoms",
+      "n": 37
      }
     ],
     "answer": 0
@@ -193,16 +203,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "His left eye findings make which syndrome, and where is the damage?",
     "options": [
-     "Phrenic nerve involvement, from irritation at the lung apex",
-     "Superior vena cava syndrome, which swells the eyelids",
-     "Recurrent nerve involvement, from compression in the mediastinum",
-     "Horner syndrome, from damage to the cervical sympathetic pathway"
+     "Phrenic nerve involvement, from irritation of the nerve at the lung apex",
+     "Superior vena cava syndrome, from obstruction of the vein in the mediastinum",
+     "Recurrent nerve involvement, from compression of the nerve in the mediastinum",
+     "Horner syndrome, from damage to the cervical sympathetic nerve"
     ],
     "why": "Ptosis with miosis on one side is Horner syndrome, which the lecture completes with enophthalmos and loss of sweating on that side of the face. The thoracic syndromes lecture places it among the neurological signs of mediastinal syndromes, from damage to the cervical sympathetic nerve.",
     "notes": [
-     "Phrenic involvement gives hiccups and girdle neuralgia.",
+     "Phrenic involvement gives hiccups and girdle neuralgia, not eye signs.",
      "Superior vena cava syndrome gives eyelid oedema and facial swelling, not ptosis with miosis.",
-     "Recurrent nerve involvement gives dysphonia or aphonia.",
+     "Recurrent nerve involvement gives dysphonia or aphonia, not eye signs.",
      ""
     ],
     "slides": [
@@ -215,6 +225,16 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/semio-resp-syndromes/71.jpg",
       "lec": "Thoracic syndromes",
       "n": 71
+     },
+     {
+      "src": "files/slides/semio-resp-syndromes/66.jpg",
+      "lec": "Thoracic syndromes",
+      "n": 66
+     },
+     {
+      "src": "files/slides/semio-resp-syndromes/73.jpg",
+      "lec": "Thoracic syndromes",
+      "n": 73
      }
     ],
     "answer": 3
@@ -222,16 +242,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "His CT adds an apical mass with rib destruction. Which syndrome does the lecture name for this combination?",
     "options": [
-     "Hypertrophic osteoarthropathy of Pierre Marie: painful clubbing, periostitis and arthralgia",
-     "A pure phrenic syndrome: hiccups and girdle neuralgia",
-     "Superior vena cava syndrome: facial oedema, collateral veins and cyanosis",
-     "Pancoast and Tobias syndrome: Horner syndrome, an apex tumour and bone lysis"
+     "Hypertrophic osteoarthropathy of Pierre Marie",
+     "Retracted lung consolidation syndrome",
+     "Superior vena cava syndrome",
+     "Pancoast and Tobias syndrome"
     ],
     "why": "The lecture defines Pancoast and Tobias syndrome as Horner syndrome plus an apex tumour plus bone lysis, and lists neuralgia of the shoulder and upper limb among the other signs of this region. He has all three parts: a left Horner syndrome, a left apical mass and destruction of the adjacent ribs.",
     "notes": [
-     "His clubbing is not described as painful and no periostitis is reported.",
-     "Hiccups and girdle neuralgia are not part of his story.",
-     "Those are late signs of superior vena cava syndrome, which he does not show.",
+     "Pierre Marie osteoarthropathy is painful clubbing with periostitis of long bones. His clubbing is not described as painful and his CT shows rib destruction, not periostitis.",
+     "Retracted consolidation crowds the ribs and pulls structures toward the lung. It does not destroy ribs.",
+     "Superior vena cava syndrome gives facial oedema, collateral chest veins and cyanosis, and has nothing to do with bone lysis.",
      ""
     ],
     "slides": [
@@ -239,6 +259,21 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/semio-resp-syndromes/72.jpg",
       "lec": "Thoracic syndromes",
       "n": 72
+     },
+     {
+      "src": "files/slides/semio-resp-syndromes/67.jpg",
+      "lec": "Thoracic syndromes",
+      "n": 67
+     },
+     {
+      "src": "files/slides/semio-resp-exam/24.jpg",
+      "lec": "Respiratory clinical examination",
+      "n": 24
+     },
+     {
+      "src": "files/slides/semio-resp-syndromes/42.jpg",
+      "lec": "Thoracic syndromes",
+      "n": 42
      }
     ],
     "answer": 3
@@ -284,16 +319,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "How would you confirm his clubbing at the bedside, and what does it mean?",
     "options": [
-     "The angle between the base of the nail and the surrounding skin exceeds 180 degrees",
-     "When the two nails are placed back to back, the normal diamond-shaped window disappears",
-     "Clubbing is a painful swelling by definition",
+     "The Lovibond angle between the nail base and its surrounding skin reaches 180 degrees or more",
+     "With the two nails placed back to back, the normal diamond-shaped window is no longer seen",
+     "The nails become flatter and thinner, losing their normal rounded convexity on every finger",
      "It points to an underlying disease causing chronic hypoxemia"
     ],
-    "why": "The lecture gives two bedside tests: the Lovibond angle above 180 degrees and the Schamroth test, where the diamond window between the nail beds is lost. Clubbing is a painless swelling of the distal phalanges and indicates an underlying pathology causing chronic hypoxemia.",
+    "why": "The lecture gives two bedside tests: the Lovibond angle of 180 degrees or more and the Schamroth test, where the diamond window between the nail beds is lost. Clubbing is a painless swelling of the distal phalanges and indicates an underlying pathology causing chronic hypoxemia.",
     "notes": [
      "",
      "",
-     "Simple clubbing is painless. Painful clubbing belongs to hypertrophic osteoarthropathy.",
+     "The lecture describes the clubbed nails as enlarged and rounded with increased convexity.",
      ""
     ],
     "slides": [
@@ -306,6 +341,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/semio-resp-exam/22.jpg",
       "lec": "Respiratory clinical examination",
       "n": 22
+     },
+     {
+      "src": "files/slides/semio-resp-exam/24.jpg",
+      "lec": "Respiratory clinical examination",
+      "n": 24
      }
     ],
     "answers": [
@@ -319,16 +359,16 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "Suppose his clubbing became painful and his wrists and ankles swelled with effusions. What would you suspect, and what X-ray sign supports it?",
     "options": [
      "Hypertrophic osteoarthropathy of Pierre Marie, with periostitis of the long bones",
-     "Pierre Marie osteoarthropathy, which is always hereditary",
-     "Simple clubbing, which always becomes painful with time",
-     "Rheumatoid arthritis, with joint deformities"
+     "Rheumatoid arthritis of the wrists and ankles, with narrowing of the joint spaces",
+     "Rheumatoid arthritis of the wrists and ankles, with periostitis of the long bones",
+     "Hypertrophic osteoarthropathy of Pierre Marie, with narrowing of the joint spaces"
     ],
     "why": "Painful clubbing, hypertrophy of the extremities with synovial effusions, vasomotor disorders and arthralgia make the Pierre Marie syndrome. Its radiological sign is periostitis of long bones such as the radius, tibia and fibula. The lecture says it is hereditary or paraneoplastic, and a smoker with an apical tumour raises the paraneoplastic form.",
     "notes": [
      "",
-     "The lecture says hereditary or paraneoplastic.",
-     "Simple clubbing is painless. \"Always\" makes this wrong.",
-     "Rheumatoid arthritis is not part of this lecture picture. Painful clubbing with synovial effusions and periostitis is the Pierre Marie syndrome."
+     "Painful clubbing with synovial effusions is the Pierre Marie syndrome in the lecture, and its X-ray sign is periostitis of long bones.",
+     "Painful clubbing with synovial effusions is the Pierre Marie syndrome in the lecture, which shows rheumatoid arthritis only as joint deformities.",
+     "The lecture gives periostitis of long bones as the radiological sign of Pierre Marie osteoarthropathy, not joint space narrowing."
     ],
     "slides": [
      {
@@ -340,6 +380,16 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/semio-resp-exam/25.jpg",
       "lec": "Respiratory clinical examination",
       "n": 25
+     },
+     {
+      "src": "files/slides/semio-resp-exam/23.jpg",
+      "lec": "Respiratory clinical examination",
+      "n": 23
+     },
+     {
+      "src": "files/slides/semio-resp-exam/27.jpg",
+      "lec": "Respiratory clinical examination",
+      "n": 27
      }
     ],
     "answer": 0
@@ -365,15 +415,15 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "His face, neck veins and headaches point to which syndrome?",
     "options": [
-     "Isolated right heart failure",
-     "Horner syndrome",
-     "Inferior vena cava syndrome",
-     "Superior vena cava syndrome from a mediastinal process"
+     "Right heart failure, from systemic congestion behind the right ventricle",
+     "Horner syndrome, from damage to the cervical sympathetic nerve",
+     "Inferior vena cava syndrome, from obstruction of the vein below the heart",
+     "Superior vena cava syndrome, from obstruction of the vein in the mediastinum"
     ],
     "why": "Obstruction of blood flow through the superior vena cava gives headaches, dizziness and tinnitus, turgor of the jugular veins and oedema of the face and upper body. The lecture lists it as a circulatory sign of mediastinal syndromes, most often from a tumour or a thrombus.",
     "notes": [
-     "Right heart failure congests the liver and legs. It does not swell one side of the face.",
-     "Horner syndrome gives ptosis, miosis and anhidrosis.",
+     "Right heart failure congests the liver, the abdomen and the dependent legs. It does not swell one side of the face.",
+     "Horner syndrome gives ptosis, miosis and anhidrosis, not facial swelling or headaches.",
      "The inferior vena cava syndrome gives hepatomegaly, ascites and lower limb oedema, not a swollen face.",
      ""
     ],
@@ -392,6 +442,16 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/semio-resp-syndromes/70.jpg",
       "lec": "Thoracic syndromes",
       "n": 70
+     },
+     {
+      "src": "files/slides/semio-resp-syndromes/71.jpg",
+      "lec": "Thoracic syndromes",
+      "n": 71
+     },
+     {
+      "src": "files/slides/semio-cv-rhf/17.jpg",
+      "lec": "Right heart failure",
+      "n": 17
      }
     ],
     "answer": 3
@@ -399,14 +459,14 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "His headaches are early functional signs. Which signs would show the syndrome has reached its late stage?",
     "options": [
-     "Dizziness and tinnitus",
+     "Dizziness, tinnitus and a discreet oedema of the eyelids",
      "Permanent oedema of the face, neck and thorax",
      "Collateral veins on the chest wall and telangiectasia",
      "Cyanosis of the face and upper thorax that worsens with coughing"
     ],
     "why": "The lecture splits superior vena cava syndrome into an early stage, with dizziness, tinnitus, headaches, discreet eyelid oedema and jugular turgor, and a late stage. The late stage adds permanent oedema of the face, neck and thorax, telangiectasia with collateral chest wall veins, and cyanosis of the face and upper thorax exaggerated by coughing.",
     "notes": [
-     "These are early stage functional signs.",
+     "These are early stage signs.",
      "",
      "",
      ""
@@ -455,6 +515,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/semio-resp-syndromes/75.jpg",
       "lec": "Thoracic syndromes",
       "n": 75
+     },
+     {
+      "src": "files/slides/semio-resp-syndromes/71.jpg",
+      "lec": "Thoracic syndromes",
+      "n": 71
      }
     ],
     "answer": 3
@@ -484,6 +549,21 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/semio-resp-syndromes/37.jpg",
       "lec": "Thoracic syndromes",
       "n": 37
+     },
+     {
+      "src": "files/slides/semio-resp-exam/35.jpg",
+      "lec": "Respiratory clinical examination",
+      "n": 35
+     },
+     {
+      "src": "files/slides/semio-resp-syndromes/27.jpg",
+      "lec": "Thoracic syndromes",
+      "n": 27
+     },
+     {
+      "src": "files/slides/semio-resp-syndromes/46.jpg",
+      "lec": "Thoracic syndromes",
+      "n": 46
      }
     ],
     "answer": 1
@@ -496,7 +576,7 @@ SINA.cases = (SINA.cases || []).concat([
      "Show the gross appearance of the fluid",
      "Confirm the pleural effusion"
     ],
-    "why": "The lecture gives three roles to thoracentesis: confirming the effusion, showing its gross appearance and obtaining samples, for example albumin above 30 g/l for an exudate. Confirming the cause is the role of pleural biopsy and thoracoscopy. In this patient it was a thoracoscopic pleural biopsy that gave the diagnosis.",
+    "why": "The lecture gives three roles to thoracentesis: confirming the effusion, showing its gross appearance and obtaining samples, for example albumin above 30 g/l for an exudate. Confirming the cause is the role of pleural biopsy and thoracoscopy. In this patient it was a pleural biopsy that gave the diagnosis.",
     "notes": [
      "",
      "The lecture gives that role to pleural biopsy and thoracoscopy.",
@@ -554,9 +634,9 @@ SINA.cases = (SINA.cases || []).concat([
      "Air effusion syndrome",
      "Lung consolidation syndrome"
     ],
-    "why": "The lecture describes air effusion as a sudden onset with a very severe pain like a stab, dyspnoea and dry cough, with reduced or absent breath sounds on that side, and the chest pain lecture links a sudden stabbing onset to pneumothorax. A pleural effusion also abolishes breath sounds, so it is the sudden stab that points to air. Consolidation gives bronchial breathing with crackles, and pulmonary oedema gives fine crackles with normal breath sounds.",
+    "why": "The lecture describes air effusion as a sudden onset with a very severe pain like a stab, dyspnoea and dry cough, with reduced or absent breath sounds on that side, and the chest pain lecture links a sudden stabbing onset to pneumothorax. A pleural effusion also abolishes breath sounds, but its onset is progressive, so it is the sudden stab that points to air. Consolidation gives bronchial breathing with crackles, and pulmonary oedema gives fine crackles with normal breath sounds.",
     "notes": [
-     "A pleural effusion also abolishes breath sounds, but the lecture links a sudden stabbing onset to pneumothorax.",
+     "A pleural effusion also abolishes breath sounds, but the lecture gives it a progressive onset and links a sudden stabbing onset to pneumothorax.",
      "Pulmonary oedema gives fine crackles with normal breath sounds, not a silent side.",
      "",
      "Consolidation gives bronchial breathing with crackles, not silence."
@@ -581,6 +661,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/semio-resp-exam/42.jpg",
       "lec": "Respiratory clinical examination",
       "n": 42
+     },
+     {
+      "src": "files/slides/semio-resp-syndromes/03.jpg",
+      "lec": "Thoracic syndromes",
+      "n": 3
      }
     ],
     "answer": 2
@@ -626,9 +711,9 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which chest X-ray signs would confirm the diagnosis?",
     "options": [
-     "A thin opaque line around the collapsed lung, which is the visceral pleura",
-     "An alveolar opacity with an air bronchogram",
-     "A homogeneous opacity with a meniscus-shaped margin",
+     "A thin opaque line, the visceral pleura, around the collapsed lung",
+     "An alveolar opacity with an air bronchogram inside the lobe",
+     "A homogeneous opacity with a meniscus-shaped margin at the base",
      "A hyperlucent area devoid of bronchovascular markings"
     ],
     "why": "The radiological signs of air effusion are increased radiolucency without bronchovascular markings and the visible line of the visceral pleura around the collapsed lung. A meniscus belongs to fluid effusion and an air bronchogram to consolidation.",
@@ -648,6 +733,16 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/semio-resp-syndromes/29.jpg",
       "lec": "Thoracic syndromes",
       "n": 29
+     },
+     {
+      "src": "files/slides/semio-resp-syndromes/06.jpg",
+      "lec": "Thoracic syndromes",
+      "n": 6
+     },
+     {
+      "src": "files/slides/semio-resp-syndromes/38.jpg",
+      "lec": "Thoracic syndromes",
+      "n": 38
      }
     ],
     "answers": [
@@ -659,17 +754,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "He had no wound. Where did the air in his pleural cavity come from?",
     "options": [
-     "From the alveoli, through a breach of the visceral pleura, for example the rupture of emphysema bubbles",
-     "From outside, through a breach of the parietal pleura",
-     "From a rupture of the oesophagus into the pleura",
-     "It is produced inside the pleural cavity by bacteria"
+     "From the alveoli, through a breach of the visceral pleura such as a ruptured emphysema bubble",
+     "From outside the chest, through a breach of the parietal pleura such as a transthoracic wound",
+     "From the oesophagus, through a rupture into the pleura such as one after violent vomiting",
+     "From the pleural cavity itself, through gas made by bacteria such as in a purulent pleurisy"
     ],
     "why": "The lecture gives two origins for pleural air: an alveolus to pleura communication through a breach of the visceral pleura, and an outside to pleura communication through a breach of the parietal pleura, as in a chest wound. A primary spontaneous pneumothorax, with no detectable lesion, takes the first route.",
     "notes": [
      "",
-     "A parietal breach needs an external communication such as a transthoracic wound.",
-     "The lecture does not give the oesophagus as a source of pneumothorax air.",
-     "The lecture does not mention gas made in the pleura."
+     "A parietal breach needs an external communication such as a transthoracic wound, and he had none.",
+     "The lecture gives only two origins for pleural air, the alveoli and the outside. The oesophagus is not one of them.",
+     "The lecture gives only two origins for pleural air, the alveoli and the outside. Gas made inside the pleura is not one of them."
     ],
     "slides": [
      {
@@ -689,14 +784,14 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "His trachea was central. Which effects of a pneumothorax on neighbouring structures does the lecture tell you to look for on X-ray?",
     "options": [
      "Contralateral shift of the mediastinal structures",
-     "Crowding of the ribs on the same side",
+     "Crowding of the ribs with narrower intercostal spaces on that side",
      "Depression of the hemidiaphragm on the same side",
      "Widening of the intercostal spaces on the same side"
     ],
     "why": "Air under pressure pushes outward: the mediastinum shifts away, the diaphragm on that side is pushed down and the intercostal spaces widen. Crowded ribs belong to a retracted, collapsed lobe that pulls structures toward it.",
     "notes": [
      "",
-     "Rib crowding is a sign of retracted consolidation.",
+     "Rib crowding with narrow spaces is a sign of retracted consolidation.",
      "",
      ""
     ],
@@ -743,8 +838,8 @@ SINA.cases = (SINA.cases || []).concat([
     "options": [
      "Hypercholesterolaemia with skin deposits",
      "Acute gout of the small joints of the hand",
-     "Infective endocarditis",
-     "A simple dental abscess with fever"
+     "Infective endocarditis with lesions on the hands",
+     "A simple dental abscess with fever and chills"
     ],
     "why": "Fever after a dental procedure, a regurgitant murmur and painful red nodules on the hand bring together the picture the lecture teaches for infective endocarditis. Osler nodes, Janeway lesions and splinter haemorrhages are its lesions on the hands and feet.",
     "notes": [
@@ -768,6 +863,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/semio-cv-intro/16.jpg",
       "lec": "Cardiovascular semiology: introduction",
       "n": 16
+     },
+     {
+      "src": "files/slides/semio-cv-intro/09.jpg",
+      "lec": "Cardiovascular semiology: introduction",
+      "n": 9
      }
     ],
     "answer": 2
@@ -778,14 +878,14 @@ SINA.cases = (SINA.cases || []).concat([
      "Janeway lesions, caused by immune complex deposition",
      "Osler nodes, caused by immune complex deposition",
      "Osler nodes, caused by bacteria growing in the skin",
-     "Splinter haemorrhages, caused by microemboli"
+     "Janeway lesions, caused by bacteria growing in the skin"
     ],
-    "why": "Osler nodes are raised, painful, red lesions of the hands and feet caused by immune complex deposition. Janeway lesions are small, red and painless. In this patient the nodes grew no bacteria on culture, which fits an immune mechanism.",
+    "why": "Osler nodes are raised, painful, red lesions of the hands and feet caused by immune complex deposition. Janeway lesions are small, red and painless.",
     "notes": [
      "Janeway lesions are painless.",
      "",
-     "The lecture names immune complex deposition, and his nodes were culture negative.",
-     "Splinter haemorrhages, which the lecture also links to microemboli, are short dark lines beneath the nails, not painful nodules."
+     "The lecture names immune complex deposition as the cause of Osler nodes, not bacteria growing in the skin.",
+     "Janeway lesions are painless, and the lecture names immune complex deposition for the painful Osler nodes."
     ],
     "slides": [
      {
@@ -809,23 +909,28 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "You examine his retina with an ophthalmoscope. Which statements about Roth spots are right?",
     "options": [
-     "They are a classic sign of infective endocarditis but are seen in only about 2% of patients",
-     "They are found only in endocarditis, so one Roth spot proves the diagnosis",
+     "They are a classic sign of endocarditis, yet seen in only about 2% of patients",
+     "They are specific to endocarditis, so a single Roth spot proves the diagnosis",
      "They are a red ring surrounding a white centre",
-     "They are painful red lesions of the fingertips"
+     "They are painful red lesions of the fingertips caused by immune complexes"
     ],
     "why": "Roth spots are retinal lesions with a red ring around a white centre, from retinal microvascular injury. They are the classic association of infective endocarditis but appear in about 2% of patients and are not specific, since diabetes, hypertension and autoimmune or vascular disorders can also cause them.",
     "notes": [
      "",
-     "They are not specific. \"Only\" makes this wrong.",
+     "They are not specific. Diabetes, hypertension and autoimmune or vascular disorders can also cause them.",
      "",
-     "They are retinal. The painful lesions of the hand are Osler nodes."
+     "They are retinal. The painful lesions of the hand caused by immune complexes are Osler nodes."
     ],
     "slides": [
      {
       "src": "files/slides/semio-cv-intro/10.jpg",
       "lec": "Cardiovascular semiology: introduction",
       "n": 10
+     },
+     {
+      "src": "files/slides/semio-cv-intro/14.jpg",
+      "lec": "Cardiovascular semiology: introduction",
+      "n": 14
      }
     ],
     "answers": [
@@ -837,16 +942,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "When is his mitral regurgitant murmur heard, and why?",
     "options": [
-     "In diastole, because the mitral valve is open then",
-     "In systole, because the mitral valve is open during systole",
-     "In diastole, because S2 marks the closure of the mitral valve",
-     "In systole, because the mitral valve should be closed then and blood leaks back into the left atrium"
+     "In diastole, because the mitral valve is then open and a leaky valve is heard while it is open",
+     "In systole, because the mitral valve is open during systole and blood flows back through it",
+     "In diastole, because S2 marks the closure of the mitral valve and blood then leaks back",
+     "In systole, because the mitral valve should then be closed and blood leaks back into the atrium"
     ],
     "why": "S1 is the closure of the mitral and tricuspid valves and starts systole, and S2 is the closure of the aortic and pulmonary valves. A leaky valve is heard when it should be closed. The mitral valve is closed in systole, so mitral regurgitation is a systolic murmur.",
     "notes": [
-     "A murmur heard while the mitral valve is open is mitral stenosis.",
-     "The mitral valve is closed in systole.",
-     "S2 is the closure of the aortic and pulmonary valves.",
+     "A leaky valve is heard when it should be closed. A murmur through an open mitral valve in diastole is mitral stenosis.",
+     "The mitral valve closes at S1, so it is closed in systole.",
+     "S2 is the closure of the aortic and pulmonary valves. The mitral valve closes at S1.",
      ""
     ],
     "slides": [
@@ -864,6 +969,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/semio-cv-onsite/20.jpg",
       "lec": "Cardiovascular on site revision",
       "n": 20
+     },
+     {
+      "src": "files/slides/semio-cv-onsite/25.jpg",
+      "lec": "Cardiovascular on site revision",
+      "n": 25
      }
     ],
     "answer": 3
@@ -891,17 +1001,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which mechanism best explains her breathlessness lying down and her rales?",
     "options": [
-     "Welding fumes narrow her bronchi, as in asthma",
-     "Blood backs up from a failing left ventricle into the lungs, and fluid builds up as pulmonary oedema",
-     "Fluid collects in her pleural spaces",
-     "Her right ventricle fails first and sends fluid into the alveoli"
+     "Welding fumes narrow her bronchi as in asthma, so trapped air gives rales in every field",
+     "A failing left ventricle lets blood back up into the lungs, so fluid builds up as pulmonary oedema",
+     "Fluid from the failing heart collects in her pleural spaces, so the bases fill and give rales",
+     "A failing right ventricle lets blood back up into the lungs, so fluid builds up in the alveoli"
     ],
     "why": "When the left ventricle does not pump as well as it should, blood backs up into the lungs and fluid builds up as pulmonary oedema. The lecture links this to dyspnoea, orthopnoea and crackles.",
     "notes": [
-     "Bronchial narrowing gives wheeze, not rales in all fields with an S3.",
+     "Narrowing of the airways gives a wheeze. Fine crackles fit pulmonary oedema.",
      "",
-     "Pleural fluid gives dullness and absent breath sounds, not rales everywhere.",
-     "Right heart failure congests the body, not the lungs."
+     "A pleural effusion gives dullness and abolished breath sounds, not crackles in every field.",
+     "Right heart failure congests the peripheral tissues, the liver and the gut. Pulmonary congestion comes from the left heart."
     ],
     "slides": [
      {
@@ -913,6 +1023,21 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/semio-cv-lhf/22.jpg",
       "lec": "Left heart failure",
       "n": 22
+     },
+     {
+      "src": "files/slides/semio-resp-exam/42.jpg",
+      "lec": "Respiratory clinical examination",
+      "n": 42
+     },
+     {
+      "src": "files/slides/semio-resp-exam/40.jpg",
+      "lec": "Respiratory clinical examination",
+      "n": 40
+     },
+     {
+      "src": "files/slides/semio-cv-rhf/20.jpg",
+      "lec": "Right heart failure",
+      "n": 20
      }
     ],
     "answer": 1
@@ -920,17 +1045,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Her bedside echocardiogram estimates the ejection fraction at approximately 20%. Which description fits her failure?",
     "options": [
-     "Systolic failure, which the lecture defines as an ejection fraction of 50% or more",
-     "Diastolic failure, from a thick, stiff, small ventricle that cannot fill",
-     "Systolic failure with reduced ejection fraction, from a dilated, weak, thin-walled ventricle that cannot pump",
-     "Pure systolic failure, since a low ejection fraction rules out any diastolic dysfunction"
+     "Systolic failure, which the lecture defines by an ejection fraction of 50% or more",
+     "Diastolic failure, from a thick, stiff, small-cavity ventricle that cannot fill",
+     "Systolic failure, from a dilated, weak, thin-walled ventricle that cannot pump",
+     "Pure systolic failure, since a low ejection fraction excludes any diastolic dysfunction"
     ],
     "why": "The lecture table gives systolic failure a reduced ejection fraction, usually 40% or less, with a dilated, weak, relatively thin-walled ventricle. Diastolic failure keeps the ejection fraction, usually 50% or more, with a thick, stiff ventricle. Advanced heart disease commonly produces both.",
     "notes": [
-     "Systolic failure is usually 40% or less.",
-     "Diastolic failure preserves the ejection fraction.",
+     "Systolic failure is usually 40% or less. 50% or more is the preserved fraction of diastolic failure.",
+     "Diastolic failure preserves the ejection fraction, usually 50% or more.",
      "",
-     "Advanced heart disease commonly produces both."
+     "Advanced heart disease commonly produces both systolic and diastolic dysfunction."
     ],
     "slides": [
      {
@@ -949,14 +1074,14 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which other symptoms of pulmonary oedema should you ask her about?",
     "options": [
-     "Pain in a swollen liver",
-     "Waking 1 to 2 hours after falling asleep, struggling to catch her breath",
+     "Coughing up rusty, purulent sputum together with a high fever",
+     "Waking 1 to 2 hours after falling asleep, fighting for breath",
      "Coughing up blood or bloody froth",
      "Problems speaking in full sentences because of breathlessness"
     ],
-    "why": "The lecture lists coughing up blood or bloody froth, orthopnoea, paroxysmal nocturnal dyspnoea with waking 1 to 2 hours after falling asleep, and trouble speaking in full sentences. Anxiety, reduced alertness, pale skin and sweating also appear. A painful enlarged liver is systemic congestion from the right heart.",
+    "why": "The lecture lists coughing up blood or bloody froth, orthopnoea, paroxysmal nocturnal dyspnoea with waking 1 to 2 hours after falling asleep, and trouble speaking in full sentences. Anxiety, reduced alertness, pale skin and sweating also appear. Rusty or purulent sputum with fever points elsewhere.",
     "notes": [
-     "A congested liver is a right heart failure sign.",
+     "Rusty or purulent sputum with fever belongs to acute pneumonia. The lecture lists blood or bloody froth for pulmonary oedema.",
      "",
      "",
      ""
@@ -971,6 +1096,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/semio-cv-lhf/24.jpg",
       "lec": "Left heart failure",
       "n": 24
+     },
+     {
+      "src": "files/slides/semio-resp-symptoms/57.jpg",
+      "lec": "Respiratory clinical symptoms",
+      "n": 57
      }
     ],
     "answers": [
@@ -983,16 +1113,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "She also has swelling of both legs. How does the course read this sign?",
     "options": [
-     "Leg swelling in heart failure proves liver cirrhosis",
-     "Leg swelling is a direct sign of pulmonary oedema",
-     "In isolated left heart failure, leg oedema is always the first sign",
-     "Leg swelling comes from systemic venous congestion, a right heart failure sign, so the failure is reaching the right side too"
+     "It is a sign of low cardiac output from the left side, so it shows poor perfusion of her tissues",
+     "It is a direct sign of pulmonary oedema, so it only shows that fluid is building up in her lungs",
+     "It is the first sign of isolated left heart failure, so it shows the failure is still on the left",
+     "It is a right heart failure sign from systemic congestion, so the failure is reaching the right side"
     ],
     "why": "The pulmonary oedema slide lists leg or abdominal swelling as right heart failure. The heart failure flowchart puts dependent oedema under congestion of peripheral tissues on the right side, and pulmonary congestion with orthopnoea on the left side.",
     "notes": [
-     "Cirrhosis is not needed to explain it.",
-     "Pulmonary oedema is fluid in the lungs, not the legs.",
-     "Isolated left heart failure gives pulmonary congestion. \"Always\" is wrong.",
+     "Decreased cardiac output gives activity intolerance and signs of poor perfusion. Dependent oedema sits under right sided congestion.",
+     "The pulmonary oedema slide lists leg swelling as a sign of right heart failure, not of fluid in the lungs.",
+     "Isolated left heart failure gives pulmonary congestion. Dependent oedema sits under the right side.",
      ""
     ],
     "slides": [
@@ -1012,23 +1142,28 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Her left ventricle is dilated. How does the Frank-Starling mechanism try to help her, and what is its limit?",
     "options": [
-     "More filling stretches the ventricle and raises stroke volume, but the curve flattens so further filling adds little",
-     "It works by slowing the heart rate",
-     "More filling raises stroke volume without any limit",
-     "It lowers the end diastolic volume so the heart works less"
+     "More filling stretches the ventricle and raises stroke volume, but the curve flattens at high filling",
+     "Less filling lowers the end diastolic volume so the ventricle works less, at the cost of stroke volume",
+     "Stretch raises stroke volume in proportion to filling, so the curve keeps rising without a ceiling",
+     "It empties the ventricle further, lowering end systolic volume from 65 to 25 ml at the same filling"
     ],
     "why": "The Frank-Starling curve plots stroke volume against ventricular filling. Stroke volume rises with filling, like a stretched rubber band, but the curve flattens at high filling, so past that point extra filling adds little stroke volume. Why a failing ventricle ends up there is beyond the course.",
     "notes": [
      "",
-     "It is about stretch, not rate.",
-     "The curve flattens. \"Without any limit\" is wrong.",
-     "Frank-Starling works through more filling, not less."
+     "Frank-Starling works through more filling, raising end diastolic volume from 135 to 175 ml, not less.",
+     "The curve flattens at high filling, so it does not keep rising.",
+     "In the volumes slide, Frank-Starling raises end diastolic volume to 175 ml and leaves end systolic volume at 65 ml. Lowering end systolic volume to 25 ml is sympathetic activation."
     ],
     "slides": [
      {
       "src": "files/slides/semio-cv-lhf/16.jpg",
       "lec": "Left heart failure",
       "n": 16
+     },
+     {
+      "src": "files/slides/semio-cv-lhf/11.jpg",
+      "lec": "Left heart failure",
+      "n": 11
      }
     ],
     "answer": 0
@@ -1056,17 +1191,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Her jugular distention, ascites and pedal oedema make which syndrome?",
     "options": [
-     "Right heart failure with systemic venous congestion",
-     "Isolated left heart failure",
-     "Inferior vena cava syndrome",
-     "Liver cirrhosis alone"
+     "Right heart failure, with congestion of the systemic veins",
+     "Isolated left heart failure, with congestion of the pulmonary veins",
+     "Inferior vena cava syndrome, with obstruction of the vein below the heart",
+     "Liver cirrhosis, with fluid collecting in the peritoneal space"
     ],
-    "why": "When the right ventricle fails, blood backs up into the systemic veins: the jugular veins distend, the liver and spleen swell, fluid collects in the peritoneum as ascites and in the dependent parts as oedema. Jugular distention reflects raised central venous pressure and right heart function.",
+    "why": "When the right ventricle fails, blood backs up into the systemic veins: the jugular veins distend, the liver and spleen swell, fluid collects in the peritoneum as ascites and in the dependent parts as oedema.",
     "notes": [
      "",
-     "Left heart failure congests the lungs, with crackles and orthopnoea.",
-     "That syndrome gives hepatomegaly, ascites and leg oedema but blocks the vein below the heart, so it does not distend the jugular veins.",
-     "Cirrhosis can give ascites but does not distend the jugular veins."
+     "Left heart failure congests the lungs, with crackles and orthopnoea, not the jugular veins and legs.",
+     "That syndrome gives hepatomegaly, ascites and leg oedema, but the lecture does not list jugular distention, and a block below the heart does not distend the neck veins.",
+     "Cirrhosis can give ascites, but the lecture lists distended jugular veins among the signs of right sided failure."
     ],
     "slides": [
      {
@@ -1083,6 +1218,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/semio-cv-intro/17.jpg",
       "lec": "Cardiovascular semiology: introduction",
       "n": 17
+     },
+     {
+      "src": "files/slides/semio-resp-syndromes/70.jpg",
+      "lec": "Thoracic syndromes",
+      "n": 70
      }
     ],
     "answer": 0
@@ -1090,15 +1230,15 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Her echocardiogram shows a large atrial septal defect. How does such a defect first strain the right heart?",
     "options": [
-     "It lets the right atrium empty into the left, which lowers right ventricular work",
+     "It lets the right atrium empty into the left, which lowers the work of the right ventricle",
      "Blood shunts from right to left from birth, so the right ventricle empties into the aorta",
-     "Blood shunts from the left atrium to the right side, adding volume that the right ventricle must pump",
-     "It narrows the pulmonary valve so the right ventricle meets a fixed obstruction"
+     "Blood shunts from the left atrium to the right, adding volume the right ventricle must pump",
+     "It narrows the pulmonary valve, so the right ventricle must pump against a fixed obstruction"
     ],
     "why": "The lecture shows the atrial septal defect as a left-to-right intracardiac shunt. Extra blood crosses from the left heart and overloads the right heart with volume. The later rise of her pulmonary pressure and the reversal of her shunt are beyond this slide.",
     "notes": [
-     "Shunting adds work to the right ventricle.",
-     "The usual shunt is left to right. Reversal comes late, as in this patient.",
+     "The lecture shows the shunt going left to right, which adds volume to the right side.",
+     "The lecture shows the shunt going left to right. Reversal comes late, as in this patient, and is beyond the course.",
      "",
      "A septal defect is a hole in the septum, not a valve narrowing."
     ],
@@ -1114,16 +1254,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why is her cyanosis so easy to see?",
     "options": [
-     "Her high haemoglobin lets cyanosis appear at a higher oxygen saturation than in an anaemic patient",
-     "With a haemoglobin of 18 g/dl, cyanosis appears only below a saturation of about 70%",
-     "Cyanosis appears more easily the more anaemic the patient is",
-     "Cyanosis depends only on oxygen saturation, not on haemoglobin"
+     "Her high haemoglobin lets cyanosis show at a higher saturation than in an anaemic patient",
+     "With a haemoglobin of 18 g/dl, cyanosis shows only once saturation falls below about 70%",
+     "A low haemoglobin lets cyanosis show at a higher saturation, so it appears earlier in anaemia",
+     "Cyanosis depends on oxygen saturation alone, so her haemoglobin level plays no part in it"
     ],
     "why": "The lecture says that the lower the haemoglobin, the lower the saturation must fall before cyanosis is seen. At 10 g/dl it appears only near 70%. Her haemoglobin is high at 18 g/dl, so cyanosis shows at a higher saturation, and hers is 83%.",
     "notes": [
      "",
-     "The 70% figure is the slide example for 10 g/dl.",
-     "Anaemia makes cyanosis harder to see.",
+     "The 70% figure is the slide example for 10 g/dl. With more haemoglobin, cyanosis shows at a higher saturation.",
+     "The slide says the opposite: the lower the haemoglobin, the lower the saturation must fall before cyanosis is seen.",
      "The slide ties visible cyanosis to the haemoglobin level."
     ],
     "slides": [
@@ -1136,21 +1276,26 @@ SINA.cases = (SINA.cases || []).concat([
     "answer": 0
    },
    {
-    "q": "Which statements about her jugular venous distention are right?",
+    "q": "You want to measure her jugular venous distention. How does the lecture tell you to do it?",
     "options": [
-     "It is best judged on the left external jugular vein",
-     "It is caused by increased pressure in the jugular veins and helps assess right heart function and central venous pressure",
-     "It is a sign of dehydration",
-     "You should always observe the right internal jugular vein"
+     "Count a sustained rise above 1 cm over the sternal angle as positive",
+     "Measure the top of the fluid level in cm above the sternal angle",
+     "Ask her to turn her head to the right, toward the vein",
+     "Raise her head between 15 and 45 degrees while she lies supine"
     ],
-    "why": "The lecture says to always observe the right internal jugular vein. Its distention comes from increased jugular pressure, helps evaluate right heart function and central venous pressure, and is not a sign of dehydration.",
+    "why": "The lecture says to elevate the head between 15 and 45 degrees while lying supine, ask the patient to turn the head to the left, press firmly on the right upper quadrant over the liver for a few seconds, and measure the top of the internal jugular fluid level in cm above the sternal angle. A sustained rise of more than 4 cm is positive.",
     "notes": [
-     "The lecture names the right internal jugular vein.",
+     "The lecture counts a sustained rise of more than 4 cm above the sternal angle as positive.",
      "",
-     "The lecture states that it is not a sign of dehydration.",
+     "The lecture asks the patient to turn the head to the left.",
      ""
     ],
     "slides": [
+     {
+      "src": "files/slides/semio-cv-intro/19.jpg",
+      "lec": "Cardiovascular semiology: introduction",
+      "n": 19
+     },
      {
       "src": "files/slides/semio-cv-intro/17.jpg",
       "lec": "Cardiovascular semiology: introduction",
@@ -1164,30 +1309,35 @@ SINA.cases = (SINA.cases || []).concat([
     "multi": true
    },
    {
-    "q": "Her alanine transaminase is 320 U/L. What links it to her heart?",
+    "q": "Her mean pulmonary artery pressure was measured at 110 mmHg. How does such pulmonary hypertension strain her right ventricle?",
     "options": [
-     "The ascites compresses the liver, which is the only way heart failure harms it",
-     "Pulmonary congestion from the left heart damages the liver",
-     "Her high haemoglobin directly destroys liver cells",
-     "Systemic venous blood backs up into the liver, congesting it and impairing its function"
+     "It diverts blood toward the best ventilated alveoli, which lightens the work of the right ventricle",
+     "It raises the blood volume returning to the right ventricle, a volume load that dilates it at once",
+     "It raises the resistance the left ventricle pumps against, a pressure load that backs up into the lungs",
+     "It raises the resistance the right ventricle pumps against, a pressure load that can end in failure"
     ],
-    "why": "In right heart failure, systemic venous congestion backs up into the liver and spleen. The lecture shows a painful hepatosplenomegaly, signs of impaired liver function and, in the long run, cardiac cirrhosis.",
+    "why": "The lecture explains that when hypoxia is diffuse or sustained, increased pulmonary vascular resistance and pulmonary hypertension impose a pressure load on the right ventricle that can ultimately lead to right heart failure. Her pressure of 110 mmHg comes from the case report.",
     "notes": [
-     "Venous congestion acts on the liver directly. \"Only\" is wrong.",
-     "Pulmonary congestion belongs to the left heart and does not explain liver congestion.",
-     "Polycythaemia is not shown as a cause of liver damage.",
+     "Local hypoxic vasoconstriction improves ventilation and perfusion matching, but when sustained it raises resistance and loads the right ventricle.",
+     "Pulmonary hypertension is a pressure load. The volume load in the lecture comes from a left-to-right shunt.",
+     "The pulmonary arteries carry blood from the right ventricle, so pulmonary hypertension loads the right ventricle.",
      ""
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-revision/11.jpg",
-      "lec": "Cardiovascular revision",
-      "n": 11
+      "src": "files/slides/semio-cv-rhf/09.jpg",
+      "lec": "Right heart failure",
+      "n": 9
      },
      {
-      "src": "files/slides/semio-cv-revision/13.jpg",
-      "lec": "Cardiovascular revision",
-      "n": 13
+      "src": "files/slides/semio-cv-rhf/08.jpg",
+      "lec": "Right heart failure",
+      "n": 8
+     },
+     {
+      "src": "files/slides/semio-cv-rhf/05.jpg",
+      "lec": "Right heart failure",
+      "n": 5
      }
     ],
     "answer": 3
@@ -1222,10 +1372,10 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "why": "Her pain is not tied to exertion, comes and goes for minutes, responds to nitroglycerin and comes with ST elevation, while biomarkers and the echocardiogram stay normal. The lecture describes vasospastic angina as able to happen at any time, even at rest, with ST elevation from transmural ischaemia that is reversible.",
     "notes": [
-     "Unstable angina gives ST depression from subendocardial ischaemia in the lecture summary.",
+     "Unstable angina comes from a clot on a plaque and gives ST depression from subendocardial ischaemia in the lecture summary.",
      "",
      "Stable angina is prompted by exertion and is not present at rest.",
-     "Negative biomarkers and a normal echocardiogram fit transient ischaemia, not infarction."
+     "Troponins are the marker required to diagnose infarction, and her cardiac biomarkers were negative. Angina is transient ischaemia without infarction."
     ],
     "slides": [
      {
@@ -1242,6 +1392,21 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/semio-cv-revision/22.jpg",
       "lec": "Cardiovascular revision",
       "n": 22
+     },
+     {
+      "src": "files/slides/semio-cv-angina/18.jpg",
+      "lec": "Angina pectoris",
+      "n": 18
+     },
+     {
+      "src": "files/slides/semio-cv-angina/13.jpg",
+      "lec": "Angina pectoris",
+      "n": 13
+     },
+     {
+      "src": "files/slides/biochem-cardiac/04.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 4
      }
     ],
     "answer": 1
@@ -1249,15 +1414,15 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "What does the ST elevation during her attack mean?",
     "options": [
-     "An infarction, since ST elevation appears exclusively in infarction",
-     "Permanent necrosis of the myocardium",
-     "Subendocardial ischaemia",
+     "An infarction, since ST elevation is seen in infarction and not in angina",
+     "Permanent necrosis, involving all the layers of the myocardium",
+     "Subendocardial ischaemia, involving the inner layer of the wall",
      "Transmural ischaemia, involving all the layers of the wall"
     ],
     "why": "The lecture links ST depression to subendocardial ischaemia in stable and unstable angina, and ST elevation to transmural ischaemia in vasospastic angina. In all three angina types the injury to cardiomyocytes is reversible.",
     "notes": [
-     "Vasospastic angina also gives ST elevation. \"Exclusively\" is wrong.",
-     "Angina is reversible injury, and her biomarkers were negative.",
+     "Vasospastic angina also gives ST elevation, from transmural ischaemia.",
+     "Angina is reversible injury, not permanent, and her biomarkers were negative.",
      "Subendocardial ischaemia gives ST depression.",
      ""
     ],
@@ -1271,6 +1436,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/semio-cv-angina/21.jpg",
       "lec": "Angina pectoris",
       "n": 21
+     },
+     {
+      "src": "files/slides/semio-cv-revision/22.jpg",
+      "lec": "Cardiovascular revision",
+      "n": 22
      }
     ],
     "answer": 3
@@ -1278,17 +1448,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "What narrows her coronary artery during an attack?",
     "options": [
-     "The smooth muscle of the coronary artery constricts, with or without atherosclerosis",
-     "A fixed plaque causing more than 70% stenosis",
-     "A thrombus forming on a ruptured plaque",
-     "Spasm that occurs only in arteries already narrowed by atherosclerosis"
+     "Coronary smooth muscle constricts, whether or not atherosclerosis is present",
+     "A fixed plaque narrows the artery by more than 70%, so flow cannot rise with demand",
+     "A thrombus forms on a plaque and leaves even less room for blood flow",
+     "Platelets release nitric oxide, which constricts the smooth muscle of the artery"
     ],
     "why": "In vasospastic angina, coronary smooth muscle constricts and causes ischaemia. The patient may or may not have atherosclerosis. The mechanism is unclear but likely involves vasoconstrictors such as platelet thromboxane A2. The revision lecture contrasts fixed obstruction with vascular spasm.",
     "notes": [
      "",
      "A fixed plaque over 70% is the cause of stable angina.",
      "A thrombus on a plaque is unstable angina.",
-     "The lecture says she may or may not have atherosclerosis."
+     "Nitric oxide relaxes vascular smooth muscle. The platelet vasoconstrictor the lecture names is thromboxane A2."
     ],
     "slides": [
      {
@@ -1300,6 +1470,21 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/semio-cv-revision/18.jpg",
       "lec": "Cardiovascular revision",
       "n": 18
+     },
+     {
+      "src": "files/slides/semio-cv-angina/18.jpg",
+      "lec": "Angina pectoris",
+      "n": 18
+     },
+     {
+      "src": "files/slides/semio-cv-angina/06.jpg",
+      "lec": "Angina pectoris",
+      "n": 6
+     },
+     {
+      "src": "files/slides/semio-cv-onsite/09.jpg",
+      "lec": "Cardiovascular on site revision",
+      "n": 9
      }
     ],
     "answer": 0
@@ -1307,17 +1492,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why did nitroglycerin, and later a calcium channel blocker, help her?",
     "options": [
-     "Both relax coronary smooth muscle, so the spasm opens",
-     "Nitroglycerin works only in stable angina",
-     "Both dissolve a clot inside the artery",
-     "They raise the heart rate to bring more oxygen"
+     "Both relax the smooth muscle of the coronary artery, so the spasm opens",
+     "Both raise calcium inside the smooth muscle, so the coronary wall relaxes",
+     "Both block platelet thromboxane A2, so a clot on the plaque shrinks",
+     "Both slow the heart, so the narrowed artery meets a lower demand"
     ],
     "why": "The angina summary says vasospastic angina is treated with nitroglycerin, a vasodilator, and calcium channel blockers. The on site revision shows why: nitric oxide relaxes vascular smooth muscle, while a rise of Ca2+ in the muscle makes it contract. How the drugs act on the channels is beyond the course.",
     "notes": [
      "",
-     "She responded to it. \"Only\" is wrong.",
-     "Neither drug is shown as dissolving clots.",
-     "Raising the heart rate increases oxygen demand."
+     "A rise of Ca2+ in vascular smooth muscle makes it contract. Nitroglycerin works as a nitric oxide donor, and nitric oxide relaxes the muscle.",
+     "Her attacks come from spasm, not a clot on a plaque, and the lecture calls nitroglycerin a vasodilator.",
+     "The lecture calls nitroglycerin a vasodilator, a nitric oxide donor that relaxes vascular smooth muscle, not a drug that slows the heart."
     ],
     "slides": [
      {
@@ -1329,50 +1514,51 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/semio-cv-onsite/09.jpg",
       "lec": "Cardiovascular on site revision",
       "n": 9
+     },
+     {
+      "src": "files/slides/semio-cv-revision/28.jpg",
+      "lec": "Cardiovascular revision",
+      "n": 28
+     },
+     {
+      "src": "files/slides/semio-cv-angina/06.jpg",
+      "lec": "Angina pectoris",
+      "n": 6
      }
     ],
     "answer": 0
    },
    {
-    "q": "Which features of her story point to vasospastic rather than stable angina?",
+    "q": "Her attacks often came during stress. Which triggers does the lecture list for variant angina?",
     "options": [
-     "ST elevation during attacks",
-     "Pain that is not related to exertion",
-     "Relief with nitroglycerin, which rules out stable angina",
-     "Attacks triggered by emotional stress, a trigger the lecture lists only for vasospastic angina"
+     "Use of cocaine",
+     "Emotional stress",
+     "Eating a heavy meal",
+     "Smoking"
     ],
-    "why": "Stable angina is predictable, prompted by exertion, emotional stress, cold or heavy meals, and not present at rest. Vasospastic angina can happen at any time and raises the ST segment. Stress and relief by medication appear in both, so they do not separate them.",
+    "why": "The variant angina slide lists emotional stress, smoking and cocaine use as triggers, with attacks that can occur at rest and often at night. Heavy meals appear among the triggers of stable angina. She does not smoke, and her trigger was stress.",
     "notes": [
      "",
      "",
-     "Stable angina also responds well to medication.",
-     "Emotional stress is also a trigger of stable angina."
+     "Heavy meals are listed among the triggers of stable angina, not of variant angina.",
+     ""
     ],
     "slides": [
-     {
-      "src": "files/slides/semio-cv-angina/13.jpg",
-      "lec": "Angina pectoris",
-      "n": 13
-     },
      {
       "src": "files/slides/semio-cv-angina/20.jpg",
       "lec": "Angina pectoris",
       "n": 20
      },
      {
-      "src": "files/slides/semio-cv-angina/21.jpg",
+      "src": "files/slides/semio-cv-angina/13.jpg",
       "lec": "Angina pectoris",
-      "n": 21
-     },
-     {
-      "src": "files/slides/semio-cv-angina/24.jpg",
-      "lec": "Angina pectoris",
-      "n": 24
+      "n": 13
      }
     ],
     "answers": [
      0,
-     1
+     1,
+     3
     ],
     "multi": true
    }
@@ -1398,17 +1584,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Her ECG confirms the rhythm behind her irregularly irregular pulse. What does it show?",
     "options": [
-     "No distinct P waves and irregularly irregular QRS spacing",
-     "Sawtooth flutter waves with an often regular ventricular response",
-     "Organized atrial activity at 250 to 350 beats per minute",
-     "A normal P wave before every QRS at regular intervals"
+     "No distinct P waves, from chaotic atrial impulses at 350 to 600 per minute",
+     "No distinct P waves, from chaotic atrial impulses at 250 to 350 per minute",
+     "Sawtooth flutter waves, from an organized circuit at 250 to 350 per minute",
+     "Sawtooth flutter waves, from an organized circuit at 350 to 600 per minute"
     ],
     "why": "Her ECG showed atrial fibrillation. The lecture table gives atrial fibrillation chaotic impulses at 350 to 600 beats per minute, no P waves and an irregularly irregular ventricular response. Flutter is an organized circuit at 250 to 350 with sawtooth waves.",
     "notes": [
      "",
-     "That is atrial flutter.",
-     "That is the atrial rate of flutter.",
-     "That is sinus rhythm."
+     "Absent P waves belong to fibrillation, but 250 to 350 per minute is the atrial rate of flutter. Fibrillation runs at 350 to 600.",
+     "That is atrial flutter, whose ventricular response is often regular, not the irregularly irregular rhythm of fibrillation.",
+     "Sawtooth waves from an organized circuit are atrial flutter, which runs at 250 to 350 per minute, and flutter gives an often regular ventricular response."
     ],
     "slides": [
      {
@@ -1417,55 +1603,59 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 27
      },
      {
-      "src": "files/slides/semio-cv-arrhythmia/26.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/16.jpg",
       "lec": "Arrhythmias",
-      "n": 26
+      "n": 16
      }
     ],
     "answer": 0
    },
    {
-    "q": "What is happening in her atria?",
+    "q": "Her palpitations and breathlessness fit atrial fibrillation. Which statements match the lecture's symptom picture?",
     "options": [
-     "A single organized re-entrant circuit drives the atria",
-     "The AV node fires faster than the sinus node and drives the atria",
-     "The sinus node is overridden by migrating wavelets of re-entrant activation, so atrial activity is chaotic",
-     "Activity spreads in order from the sinus node across both atria"
+     "A patient may have atrial fibrillation and not know it",
+     "Chest pain or dizziness points away from atrial fibrillation",
+     "Palpitations, fatigue and dyspnoea are listed for both fibrillation and flutter",
+     "Symptoms are usually milder in fibrillation than in flutter"
     ],
-    "why": "In sinus rhythm, the sinus node gives coordinated activity over the atria. In atrial fibrillation the sinus node is inhibited and migrating wavelets of re-entrant activation take over. A single organized circuit is flutter.",
+    "why": "The lecture lists palpitations, fatigue and dyspnoea for both rhythms, with flutter more often milder. Atrial fibrillation can also give a fluttering sensation, chest pain and light-headedness, and a patient may have it without knowing it.",
     "notes": [
-     "That is atrial flutter.",
-     "The lecture does not describe the AV node driving the atria.",
      "",
-     "That is sinus rhythm."
+     "The lecture lists chest pain and light-headedness or dizziness among the symptoms of atrial fibrillation.",
+     "",
+     "The lecture says flutter is more often the milder one."
     ],
     "slides": [
-     {
-      "src": "files/slides/semio-cv-arrhythmia/16.jpg",
-      "lec": "Arrhythmias",
-      "n": 16
-     },
      {
       "src": "files/slides/semio-cv-arrhythmia/27.jpg",
       "lec": "Arrhythmias",
       "n": 27
+     },
+     {
+      "src": "files/slides/semio-cv-arrhythmia/19.jpg",
+      "lec": "Arrhythmias",
+      "n": 19
      }
     ],
-    "answer": 2
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true
    },
    {
     "q": "What does her mid-diastolic murmur at the apex point to?",
     "options": [
-     "Aortic regurgitation, because it is a diastolic murmur",
-     "Aortic stenosis, because blood is forced through a narrow valve",
-     "Mitral regurgitation, because blood leaks back into the atrium",
-     "Mitral stenosis, because blood squeezes through a narrow mitral valve in diastole, when it should be open"
+     "Aortic regurgitation, a leaking valve heard while it is closed in diastole",
+     "Aortic stenosis, a narrowed valve heard while it is open in systole",
+     "Mitral regurgitation, a leaking valve heard while it is closed in systole",
+     "Mitral stenosis, a narrowed valve heard while it is open in diastole"
     ],
     "why": "A stenotic valve is heard when it should be open. The mitral valve is open in diastole, and the auscultation map places the mitral focus low on the left chest, at the apex region. The phonocardiogram shows the murmur of mitral stenosis in diastole.",
     "notes": [
-     "Aortic regurgitation is diastolic but early, at the aortic focus.",
-     "Aortic stenosis is systolic and heard at the aortic focus.",
-     "Mitral regurgitation is systolic.",
+     "Aortic regurgitation is diastolic but begins right after S2 and is heard at the aortic focus, not mid-diastole at the apex.",
+     "Aortic stenosis is a systolic murmur heard at the aortic focus, and hers is diastolic at the apex.",
+     "Mitral regurgitation is a systolic murmur, and hers is diastolic.",
      ""
     ],
     "slides": [
@@ -1488,6 +1678,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/semio-cv-onsite/25.jpg",
       "lec": "Cardiovascular on site revision",
       "n": 25
+     },
+     {
+      "src": "files/slides/semio-cv-onsite/13.jpg",
+      "lec": "Cardiovascular on site revision",
+      "n": 13
      }
     ],
     "answer": 3
@@ -1495,16 +1690,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Her echocardiogram shows a thrombus in the left atrial appendage with spontaneous echo contrast. Which part of Virchow's triad best explains it?",
     "options": [
-     "None, because clots in the heart come from leg veins",
-     "Endothelial injury alone",
-     "Hypercoagulability alone",
-     "Abnormal blood flow, as blood stagnates in a fibrillating atrium and its appendage"
+     "Hypercoagulability, as blood left in the appendage becomes prone to clot",
+     "Endothelial injury, as the fibrillating atrium damages its own lining",
+     "Abnormal blood flow, as her fast ventricles whip blood into turbulent jets",
+     "Abnormal blood flow, as blood stagnates in the left atrial appendage"
     ],
     "why": "Virchow's triad is endothelial injury, abnormal blood flow and hypercoagulability. The lecture shows the left atrial appendage as the place where blood stagnates and clots form in atrial fibrillation. Stasis is the abnormal flow arm of the triad.",
     "notes": [
-     "Her clot formed in the appendage itself.",
-     "Nothing in her story points to endothelial injury as the main factor.",
-     "Nothing points to a clotting disorder.",
+     "The lecture calls it stagnation of blood in the appendage, which is the abnormal flow arm of the triad, not a change in the blood.",
+     "The lecture shows the appendage as a place where blood stagnates, which is abnormal flow. Nothing in her story points to injury of the lining.",
+     "The lecture shows blood stagnating in the atrial appendage, slow flow where the clot formed, not turbulence driven by the ventricles.",
      ""
     ],
     "slides": [
@@ -1525,15 +1720,15 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "What is the main danger of her clot, as the lecture warns?",
     "options": [
      "It would carry no stroke risk if her rhythm were atrial flutter",
-     "It can travel only to the lungs",
-     "It is harmless while she has no embolic symptoms",
-     "It can break off and cause an embolic stroke"
+     "It can break off and travel to the lungs, causing a pulmonary embolism",
+     "It stays harmless as long as she has no embolic symptoms",
+     "It can break off and travel to the brain, causing an embolic stroke"
     ],
     "why": "Clots that form in the left atrial appendage may embolize and cause stroke, and the lecture warns that atrial fibrillation raises the risk of stroke by 5 times. Atrial flutter also causes stroke and should not be regarded as benign.",
     "notes": [
-     "Flutter also carries a stroke risk.",
-     "A left atrial clot goes into the systemic circulation, toward the brain.",
-     "Atrial fibrillation can be silent until a stroke.",
+     "Flutter also carries a stroke risk and should not be regarded as benign.",
+     "The lecture warns that a left atrial appendage clot leads to embolic stroke.",
+     "Atrial fibrillation can be present without the patient knowing it, while it raises the stroke risk 5 times.",
      ""
     ],
     "slides": [
@@ -1585,10 +1780,10 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "why": "A month of exertional pressure fits stable angina, but the pattern changed: a severe, prolonged attack with sweating and vomiting, then recurrence. The lecture defines unstable angina as unpredictable, with changed pain patterns, more severe, lasting longer and not settled by rest or medication.",
     "notes": [
-     "Nothing points to spasm, and his attacks began on exertion.",
+     "Vasospastic angina comes from coronary spasm and can happen at any time. His attacks began on exertion and then changed pattern.",
      "",
      "His rhythm is regular, and his complaint is chest pressure, not palpitations.",
-     "Stable angina is predictable, with familiar pain patterns. His pattern changed."
+     "Stable angina is predictable, with familiar pain patterns, and subsides with rest. His pattern changed."
     ],
     "slides": [
      {
@@ -1600,6 +1795,16 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/semio-cv-revision/25.jpg",
       "lec": "Cardiovascular revision",
       "n": 25
+     },
+     {
+      "src": "files/slides/semio-cv-angina/13.jpg",
+      "lec": "Angina pectoris",
+      "n": 13
+     },
+     {
+      "src": "files/slides/semio-cv-revision/26.jpg",
+      "lec": "Cardiovascular revision",
+      "n": 26
      }
     ],
     "answer": 1
@@ -1607,17 +1812,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why does the lecture call unstable angina a medical emergency?",
     "options": [
-     "Necrosis of the myocardium has already begun",
-     "It often precedes a heart attack, because a clot forms on the plaque and leaves even less room for blood",
-     "It always responds to rest and drugs, so missing it wastes a cheap cure",
-     "The coronary artery is in spasm and may never relax"
+     "Necrosis of the myocardium has already begun, as a clot on the plaque has closed the artery",
+     "It often precedes a heart attack, as a clot on the plaque leaves even less room for blood",
+     "It settles with rest and drugs, so missing it would waste a simple and cheap cure",
+     "It is a coronary spasm without any plaque, which can strike at any time even at rest"
     ],
     "why": "In unstable angina a thrombosis builds on the plaque and leaves even less room for blood flow. The heart tissue is still alive but ischaemic, with a high risk of myocardial infarction, which is why it is an emergency.",
     "notes": [
      "The tissue is alive but ischaemic. Necrosis means infarction.",
      "",
      "Unstable angina does not respond to rest or medication.",
-     "Spasm is the mechanism of vasospastic angina."
+     "Spasm is the mechanism of vasospastic angina. Unstable angina is a clot on a plaque."
     ],
     "slides": [
      {
@@ -1629,6 +1834,16 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/semio-cv-revision/25.jpg",
       "lec": "Cardiovascular revision",
       "n": 25
+     },
+     {
+      "src": "files/slides/semio-cv-angina/14.jpg",
+      "lec": "Angina pectoris",
+      "n": 14
+     },
+     {
+      "src": "files/slides/semio-cv-angina/21.jpg",
+      "lec": "Angina pectoris",
+      "n": 21
      }
     ],
     "answer": 1
@@ -1638,14 +1853,14 @@ SINA.cases = (SINA.cases || []).concat([
     "options": [
      "Endothelial injury and dysfunction",
      "Adhesion and aggregation of platelets on the damaged wall",
-     "A healthy endothelium that attracts clotting along the wall",
+     "Extra nitric oxide from the endothelium, which constricts the wall",
      "Smooth muscle migration and foam cell formation"
     ],
     "why": "The revision slide on endothelial dysfunction shows smooth muscle migration, foam cell formation, T cell activation and the adhesion and aggregation of platelets and leucocytes. The arrhythmia lecture reminds you that a normal endothelium provides an antithrombotic surface, so it is its injury that starts the process.",
     "notes": [
      "",
      "",
-     "Normal endothelium is antithrombotic.",
+     "Nitric oxide from the endothelium relaxes vascular smooth muscle. It is not part of the plaque process on the slide.",
      ""
     ],
     "slides": [
@@ -1658,6 +1873,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/semio-cv-arrhythmia/22.jpg",
       "lec": "Arrhythmias",
       "n": 22
+     },
+     {
+      "src": "files/slides/semio-cv-revision/19.jpg",
+      "lec": "Cardiovascular revision",
+      "n": 19
      }
     ],
     "answers": [
@@ -1670,17 +1890,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "During his first month his pain came with exertion. Why does exertion bring on pain in stable angina?",
     "options": [
-     "A plaque narrowing the coronary artery by more than 70% cannot meet the higher demand of a heart working harder",
-     "Exertion lowers the oxygen needs of the heart",
-     "Exertion triggers spasm of a normal artery",
-     "Any narrowing, even 10%, causes pain at rest and on exertion"
+     "A plaque narrowing the artery by more than 70% leaves enough flow at rest but not on exertion",
+     "Spasm of a normal coronary artery leaves too little flow even at rest",
+     "Spasm of a normal coronary artery leaves enough flow at rest but not on exertion",
+     "A plaque narrowing the artery by more than 70% leaves too little flow even at rest"
     ],
     "why": "The lecture explains stable angina by atherosclerosis of a coronary artery with more than 70% stenosis. At rest the supply is enough, so there is no pain. With exercise or stress the heart works harder, the narrowed artery cannot meet the demand, and chest pain appears.",
     "notes": [
      "",
-     "Exertion raises oxygen needs.",
-     "Spasm is vasospastic angina.",
-     "The lecture gives more than 70% stenosis, and stable angina is not present at rest."
+     "Spasm is vasospastic angina, and stable angina is not present at rest. Stable angina comes from a plaque with more than 70% stenosis.",
+     "Spasm is vasospastic angina, which can happen at any time. Stable angina comes from a plaque with more than 70% stenosis.",
+     "At rest the narrowed artery still meets the demand, so there is no pain. Stable angina is not present at rest."
     ],
     "slides": [
      {
@@ -1692,6 +1912,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/semio-cv-angina/13.jpg",
       "lec": "Angina pectoris",
       "n": 13
+     },
+     {
+      "src": "files/slides/semio-cv-angina/21.jpg",
+      "lec": "Angina pectoris",
+      "n": 21
      }
     ],
     "answer": 0
@@ -1702,14 +1927,14 @@ SINA.cases = (SINA.cases || []).concat([
      "Pathological Q waves from permanent damage",
      "ST elevation from transmural ischaemia",
      "ST depression from subendocardial ischaemia",
-     "No change, because unstable angina never affects the ECG"
+     "No ST change, as unstable angina leaves the ECG normal"
     ],
     "why": "The angina summary puts ST depression from subendocardial ischaemia under stable and unstable angina, and ST elevation from transmural ischaemia under vasospastic angina. His actual ECG showed a pattern beyond the course.",
     "notes": [
-     "Q waves are not part of the angina summary and imply necrosis.",
+     "Q waves are not part of the angina summary, and the lecture calls the injury of angina reversible, not permanent.",
      "ST elevation belongs to vasospastic angina in the lecture.",
      "",
-     "The lecture expects ST depression. \"Never\" is wrong."
+     "The lecture expects ST depression in unstable angina."
     ],
     "slides": [
      {
@@ -1743,14 +1968,14 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which valve lesions explain her two murmurs?",
     "options": [
-     "Aortic stenosis alone gives both murmurs",
-     "Aortic regurgitation gives the systolic murmur and aortic stenosis the diastolic one",
-     "Mitral regurgitation gives the systolic murmur and mitral stenosis the diastolic one",
+     "Aortic stenosis gives both murmurs, one as blood leaves the heart and one as it returns",
+     "Aortic regurgitation gives the systolic murmur and aortic stenosis the early diastolic one",
+     "Mitral regurgitation gives the systolic murmur and mitral stenosis the early diastolic one",
      "Aortic stenosis gives the systolic murmur and aortic regurgitation the early diastolic one"
     ],
     "why": "On the phonocardiogram, aortic stenosis is a systolic murmur between S1 and S2, and aortic regurgitation is a diastolic murmur that begins right after S2. Mitral stenosis is also diastolic but comes later, toward the atrial contraction.",
     "notes": [
-     "Stenosis is heard only while the valve should be open, in systole.",
+     "Stenosis is heard only while the valve should be open, in systole. The murmur right after S2 is aortic regurgitation.",
      "This reverses the timing of both lesions.",
      "Mitral regurgitation fills systole, and mitral stenosis sits later in diastole, not early.",
      ""
@@ -1770,40 +1995,35 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/semio-cv-onsite/24.jpg",
       "lec": "Cardiovascular on site revision",
       "n": 24
-     }
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Why is the murmur of a narrow aortic valve heard in systole?",
-    "options": [
-     "A stenotic valve is always heard in diastole",
-     "A valve is heard when it should be closed, and the aortic valve is closed in systole",
-     "The aortic valve is open between S1 and S2, and a stenotic valve is heard when it should be open",
-     "S1 marks the closure of the aortic valve, so systole is when it is shut"
-    ],
-    "why": "S1 is the closure of the mitral and tricuspid valves and S2 the closure of the aortic and pulmonary valves, so the aortic valve is open in systole. The on site exercise asks when a stenotic valve is heard: while it should be open, as blood is forced through the partly open valve.",
-    "notes": [
-     "It depends on when the valve opens. Mitral stenosis is diastolic, aortic stenosis systolic.",
-     "A valve heard when it should be closed is a leaking valve.",
-     "",
-     "S1 is mitral and tricuspid closure."
-    ],
-    "slides": [
-     {
-      "src": "files/slides/semio-cv-onsite/13.jpg",
-      "lec": "Cardiovascular on site revision",
-      "n": 13
      },
      {
       "src": "files/slides/semio-cv-onsite/16.jpg",
       "lec": "Cardiovascular on site revision",
       "n": 16
-     },
+     }
+    ],
+    "answer": 3
+   },
+   {
+    "q": "Where on the auscultation map would you listen first for her aortic stenosis murmur?",
+    "options": [
+     "At the pulmonary focus, to the left of the upper sternum",
+     "At the tricuspid focus, at the lower end of the sternum",
+     "At the aortic focus, to the right of the upper sternum",
+     "At the mitral focus, low on the left chest near the apex"
+    ],
+    "why": "The auscultation map of the lecture places the aortic focus to the right of the upper sternum, the pulmonary focus to its left, the tricuspid focus at the lower sternum and the mitral focus low on the left chest. Each valve is best heard at its own focus.",
+    "notes": [
+     "That is the pulmonary focus, for the pulmonary valve.",
+     "That is the tricuspid focus, for the tricuspid valve.",
+     "",
+     "That is the mitral focus, for the mitral valve."
+    ],
+    "slides": [
      {
-      "src": "files/slides/semio-cv-onsite/17.jpg",
+      "src": "files/slides/semio-cv-onsite/19.jpg",
       "lec": "Cardiovascular on site revision",
-      "n": 17
+      "n": 19
      }
     ],
     "answer": 2
@@ -1811,17 +2031,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Her aortic valve area is 0.8 cm2 with a mean gradient of 70 mm Hg. Why does a narrow valve demand such a large pressure difference?",
     "options": [
-     "Flow depends only on blood viscosity, not on the opening",
-     "Resistance rises with 1 over the radius to the fourth power, so to keep the same flow the ventricle must create a much bigger pressure gradient",
-     "Resistance falls when the opening narrows, so pressure must rise to slow the blood down",
-     "Halving the radius only doubles the resistance"
+     "Resistance rises with vessel length, so a long narrowed segment explains the large gradient",
+     "Resistance varies as 1 over r to the fourth, so the same flow needs a far larger gradient",
+     "Resistance varies as 1 over r squared, so the same flow needs only a slightly larger gradient",
+     "Resistance rises with blood viscosity, so thicker blood explains most of the large gradient"
     ],
     "why": "Flow equals the pressure difference divided by resistance. By Poiseuille, resistance is 8 times viscosity times length over pi r to the fourth, and the diameter is the biggest contributor. A narrow valve has a huge resistance, so the same flow needs a large gradient across it.",
     "notes": [
-     "Viscosity is one of three factors, and diameter is the biggest.",
+     "Length is one of three factors, but the lecture names diameter as the biggest contributor, and a valve is short.",
      "",
-     "Resistance rises as the radius falls.",
-     "Halving the radius raises resistance 16 times."
+     "Poiseuille puts r to the fourth power in the resistance, so halving the radius raises resistance 16 times.",
+     "Viscosity is one of three factors, but the lecture names diameter as the biggest contributor, and her valve is the narrowed part."
     ],
     "slides": [
      {
@@ -1845,17 +2065,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Her left ventricular wall shows a moderate concentric increase in thickness, with an ejection fraction of 65%. If this ventricle failed from the load, which failure would the lecture expect?",
     "options": [
-     "Right heart failure from a left-to-right shunt",
-     "Systolic failure, from a dilated, thin ventricle with an ejection fraction of 40% or less",
-     "Diastolic failure with preserved ejection fraction, from a thick, stiff ventricle that cannot fill",
-     "No failure, since an ejection fraction of 65% protects her for life"
+     "Systolic failure, as the lecture lists aortic stenosis among its causes",
+     "Systolic failure, from a dilated, weak ventricle that contracts poorly",
+     "Diastolic failure, from a stiff ventricle that relaxes and fills poorly",
+     "Diastolic failure, with the ejection fraction falling to 40% or less"
     ],
     "why": "The lecture table lists aortic stenosis among the causes of diastolic failure, with a thick, stiff, small ventricle and an ejection fraction usually 50% or more. The angina lecture adds that pumping against high pressure, as with a narrow aortic valve, thickens the muscle so it needs more oxygen.",
     "notes": [
-     "She has no shunt.",
-     "Systolic failure has a dilated, thin wall and a reduced ejection fraction.",
+     "The lecture table lists aortic stenosis among the causes of diastolic failure.",
+     "A dilated, weak ventricle is systolic failure, and her wall is thickened with an ejection fraction of 65%.",
      "",
-     "A preserved ejection fraction does not rule out diastolic failure."
+     "Diastolic failure keeps a preserved ejection fraction, usually 50% or more. 40% or less is systolic failure."
     ],
     "slides": [
      {
@@ -1879,17 +2099,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "In the aortic regurgitation diagram of the lecture, what happens to the diastolic pressures?",
     "options": [
-     "Aortic diastolic pressure falls from 80 to 60 and left ventricular diastolic pressure rises from 10 to 20, as blood leaks back into the ventricle",
-     "Aortic diastolic pressure rises from 80 to 120 as the valve holds back more blood",
-     "Both diastolic pressures stay normal because the leak is only in systole",
-     "Left ventricular diastolic pressure falls to 0 because the ventricle empties"
+     "Aortic diastolic pressure falls from 80 to 60 while left ventricular diastolic pressure rises from 10 to 20",
+     "Aortic diastolic pressure rises from 80 to 120 while left ventricular diastolic pressure stays at 10",
+     "Aortic diastolic pressure falls from 80 to 60 while left ventricular diastolic pressure falls to 5",
+     "Aortic diastolic pressure stays at 80 while left ventricular diastolic pressure falls from 10 to 0"
     ],
     "why": "The diagram compares a normal heart, with an aorta at 120/80 and a left ventricle at 120/10, to aortic regurgitation, with an aorta at 160/60 and a left ventricle at 160/20. Blood leaking back in diastole drains the aorta and overfills the ventricle.",
     "notes": [
      "",
-     "The aortic diastolic pressure falls, to 60.",
-     "Aortic regurgitation leaks in diastole.",
-     "The left ventricular diastolic pressure rises, to 20."
+     "The aortic diastolic pressure falls, to 60, and the left ventricular diastolic pressure rises, to 20.",
+     "The left ventricular diastolic pressure rises, to 20, as blood leaks back into it.",
+     "The aortic diastolic pressure falls, to 60, and the left ventricular diastolic pressure rises, to 20."
     ],
     "slides": [
      {

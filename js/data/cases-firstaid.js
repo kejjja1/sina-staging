@@ -61,17 +61,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "In what order does the lecture teach the care of a conscious adult with a complete obstruction?",
     "options": [
-     "Do a blind deep finger sweep first, pushing as far as needed until the object is felt",
-     "Sweep any visible material from the mouth, then give two to four sharp back blows between the shoulder blades, then perform the Heimlich maneuver",
-     "Start with the Heimlich maneuver, and give back blows only if the victim loses consciousness",
-     "Lay the victim flat on the back and wait for the emergency services before touching the airway"
+     "Do the Heimlich maneuver, then give two to four sharp back blows, then sweep out any visible material from the mouth",
+     "Sweep out visible material, give two to four sharp back blows between the shoulder blades, then the Heimlich maneuver",
+     "Give two to four sharp back blows, then do the Heimlich maneuver, then sweep the mouth blindly and deeply to find the object",
+     "Encourage him to cough, then give two to four sharp back blows, then do the Heimlich maneuver if he still cannot breathe"
     ],
     "why": "The care sequence on the slides is a sweep of visible material, then two to four rapid back blows between the shoulder blades, more effective with the victim bent forward, then the Heimlich maneuver. His wife also gave back blows before the Heimlich maneuver. A sweep must not force material farther into the throat. Current international guidelines differ: the American Red Cross gives up to 5 back blows, then up to 5 abdominal thrusts, repeated while the person stays responsive, and removes an object from the mouth only if it is visible. For the exam, give the answer from the lecture.",
     "notes": [
-     "The sweep is only for visible material, and you must take care not to push it deeper.",
+     "In the lecture sequence the sweep of visible material comes first and the back blows come before the Heimlich maneuver.",
      "",
-     "Back blows come before abdominal thrusts in the lecture sequence, not after loss of consciousness.",
-     "Waiting is not an option. Unrelieved complete obstruction leads to hypoxia-induced cardiac arrest."
+     "The slide sweeps only visible material, first, and warns not to force material farther into the throat. A blind deep sweep can do that.",
+     "Encouraging the cough is for a partial obstruction. In complete obstruction he cannot cough, and the slides go straight to care."
     ],
     "slides": [
      {
@@ -88,6 +88,16 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/fa-protection/38.jpg",
       "lec": "Protection and alert",
       "n": 38
+     },
+     {
+      "src": "files/slides/fa-protection/37.jpg",
+      "lec": "Protection and alert",
+      "n": 37
+     },
+     {
+      "src": "files/slides/fa-protection/39.jpg",
+      "lec": "Protection and alert",
+      "n": 39
      }
     ],
     "answer": 1,
@@ -101,23 +111,33 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "How should the Heimlich maneuver be performed, and why does it work?",
     "options": [
-     "Place the fist on the lower half of the sternum and compress 5 to 6 cm at 100 to 120 per minute",
-     "Stand behind him, place a clasped fist in the upper abdomen just below the ribs and squeeze suddenly and firmly so that a brisk exhalation, like a cough, ejects the object",
-     "Stand in front of him and press slowly on the lower abdomen so the stomach pushes the object upwards",
-     "Squeeze once only, gently, because any further thrust always ruptures the stomach"
+     "Kneel beside him, hands on the lower half of the sternum, and compress 5 to 6 cm at 100 to 120 per minute so the chest pressure pushes the object out",
+     "Stand behind him, fist in the upper abdomen just below the ribs, and squeeze suddenly and firmly so a brisk exhalation like a cough ejects the object",
+     "Stand behind him, fist on the lower half of the breastbone, and compress steadily several times so the chest pressure slowly pushes the object up",
+     "Stand beside him, one hand flat on the upper abdomen, and push once gently so the pressure slowly moves the object up the airway without risk"
     ],
     "why": "The rescuer encircles the victim from behind, puts the fist in the upper abdomen just below the ribs and gives two or three sudden firm squeezes. The aim is a brisk exhalation that works like a cough and expels the foreign body. That the force can injure a full stomach, as here, is beyond the course. Current guidelines put the fist just above the navel, thrust inward and upward, stop once the object clears, and start CPR if the person becomes unresponsive.",
     "notes": [
-     "That is the description of CPR chest compressions, not of the Heimlich maneuver in a standing adult.",
+     "That is the description of CPR chest compressions in cardiac arrest, not of the Heimlich maneuver in a conscious standing adult.",
      "",
-     "The thrust is sudden, from behind, just below the ribs. Slow pressure produces no expulsive exhalation.",
-     "The slides advise two or three squeezes. The word always makes this wrong: rupture is a rare complication."
+     "The slide puts the fist in the upper abdomen, not on the breastbone, and the squeeze is sudden. Chest thrusts are kept for an obese or pregnant victim.",
+     "The slide places the rescuer behind the victim and asks for sudden, firm squeezes two or three times. A single gentle push gives no brisk exhalation."
     ],
     "slides": [
      {
       "src": "files/slides/fa-protection/42.jpg",
       "lec": "Protection and alert",
       "n": 42
+     },
+     {
+      "src": "files/slides/fa-protection/46.jpg",
+      "lec": "Protection and alert",
+      "n": 46
+     },
+     {
+      "src": "files/slides/fa-cardiac-arrest/14.jpg",
+      "lec": "Cardiac arrest",
+      "n": 14
      }
     ],
     "answer": 1,
@@ -131,17 +151,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "If the choking victim had been obese or pregnant, what should change?",
     "options": [
-     "Put the victim in the left lateral position and wait",
-     "Skip all thrusts and only give back blows",
-     "Apply the thrusts to the center of the chest, on the breastbone, like CPR compressions, rather than to the abdomen",
-     "Give abdominal thrusts as usual but with more force"
+     "Lay the victim on the left side, as in the recovery position for pregnancy, and wait for the object to move",
+     "Skip all thrusts and give only back blows between the shoulder blades, since any pressure on the trunk is unsafe",
+     "Apply the thrusts to the center of the chest, on the breastbone, with the victim sitting or lying, in the same motion as CPR compressions",
+     "Apply the thrusts to the upper abdomen just below the ribs as usual, but squeeze harder to get through the extra tissue"
     ],
     "why": "For an obese or pregnant victim, the force is applied to the center of the chest in the same motion as CPR compressions, with the victim sitting or lying, rather than to the abdomen. The left lateral position belongs to the unconscious but breathing pregnant victim, not to choking.",
     "notes": [
-     "The left side recovery position is for an unconscious breathing pregnant woman, not for an obstructed airway.",
-     "Back blows alone may fail. The slides give chest thrusts for this situation.",
+     "The left side recovery position is for an unresponsive pregnant woman, not for an obstructed airway.",
+     "The slide does give thrusts in this situation, applied to the chest rather than the abdomen.",
      "",
-     "The abdomen cannot be reached properly and the uterus must be protected. The thrust moves to the chest."
+     "The slide moves the thrust from the abdomen to the center of the chest for an obese or pregnant victim."
     ],
     "slides": [
      {
@@ -178,15 +198,15 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "The report does not describe his breathing. Suppose a witness finds a collapsed player unresponsive, making slow irregular gasps after a few seconds of jerking movements. How should she interpret this?",
     "options": [
-     "The jerking was a seizure, so she should wait for it to stop and let him wake up",
-     "He is breathing, so she should place him in the recovery position and watch",
-     "She should check his carotid pulse for at least one full minute before doing anything",
-     "Agonal gasping is a sign of cardiac arrest, so with an unresponsive victim she should assume arrest, call for help and start CPR"
+     "The jerking shows a seizure, so with an unresponsive victim she should wait for the movements to stop and let him wake up",
+     "Gasping shows he is still breathing, so with an unresponsive victim she should place him in the recovery position and watch him closely",
+     "Gasping can mislead, so with an unresponsive victim she should feel for a carotid pulse for one full minute before starting CPR",
+     "Agonal gasping is a sign of cardiac arrest, so with an unresponsive victim she should assume arrest and start CPR"
     ],
     "why": "Slow, irregular gasping is agonal breathing and is a sign of cardiac arrest. A short period of seizure-like activity may occur at the onset of arrest. An unresponsive person with abnormal breathing is in cardiac arrest until proven otherwise, and in doubt you start CPR.",
     "notes": [
      "Seizure-like movements are common at the onset of arrest. Once they stop, breathing must be assessed, and here it is abnormal.",
-     "Gasping is not normal breathing. The recovery position is for an unconscious victim with adequate respiration.",
+     "Agonal gasping is listed as a sign of cardiac arrest, not as normal breathing.",
      "The slides give the pulse check to health care providers, and for no more than 10 seconds.",
      ""
     ],
@@ -249,16 +269,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "The defibrillator first reports a non-shockable rhythm. What is the right action?",
     "options": [
-     "Deliver a shock anyway, since a teenager who collapses during sport always has ventricular fibrillation",
-     "Remove the pads, because the device is only useful for shockable rhythms",
-     "Stop CPR and wait beside him until the rhythm changes",
-     "Resume CPR at once for 2 minutes, then let the device check the rhythm again"
+     "Deliver one shock anyway, then resume CPR for 2 minutes and let the device check again",
+     "Remove the pads and continue CPR, since the device has no further use in a non-shockable rhythm",
+     "Stop CPR and keep the pads on, then let the device check the rhythm again in 2 minutes",
+     "Resume CPR at once for 2 minutes with as few interruptions as possible, then let the device check the rhythm again"
     ],
-    "why": "In the algorithm, asystole or pulseless electrical activity is treated with CPR for 2 minutes, then the rhythm is checked again. That is exactly what happened here: after about 2 minutes the rhythm had become shockable and one shock restored a pulse.",
+    "why": "In the algorithm, the rhythm is checked: VF and pulseless VT are shocked, while asystole or pulseless electrical activity is treated with CPR for 2 minutes, then the rhythm is checked again. That is exactly what happened here: after about 2 minutes the rhythm had become shockable and one shock restored a pulse.",
     "notes": [
-     "A non-shockable rhythm is not shocked, and the word always is wrong.",
-     "The pads stay on so the rhythm can be checked again every 2 minutes.",
-     "Without CPR there is no flow to the brain or heart. Interruptions must be as short as possible.",
+     "In the algorithm only VF and pulseless VT are shocked. Asystole and PEA get CPR alone.",
+     "The rhythm is checked again after each 2 minutes of CPR, so the pads stay on. Here it became shockable.",
+     "The algorithm gives CPR during the 2 minutes, and compressions need as few interruptions as possible.",
      ""
     ],
     "slides": [
@@ -268,60 +288,56 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 27
      },
      {
-      "src": "files/slides/fa-cardiac-arrest/28.jpg",
-      "lec": "Cardiac arrest",
-      "n": 28
-     }
-    ],
-    "answer": 3
-   },
-   {
-    "q": "Which rhythms will the device advise shocking?",
-    "options": [
-     "Pulseless electrical activity",
-     "Ventricular fibrillation",
-     "Asystole",
-     "Pulseless ventricular tachycardia"
-    ],
-    "why": "Ventricular fibrillation and pulseless ventricular tachycardia are the shockable rhythms. Asystole and pulseless electrical activity are not shockable and are treated with CPR. Ventricular tachyarrhythmias are also the most common cause of sudden cardiac arrest.",
-    "notes": [
-     "PEA is non-shockable. It is treated with CPR.",
-     "",
-     "Asystole is non-shockable. It is treated with CPR.",
-     ""
-    ],
-    "slides": [
-     {
       "src": "files/slides/fa-cardiac-arrest/26.jpg",
       "lec": "Cardiac arrest",
       "n": 26
      },
      {
-      "src": "files/slides/fa-cardiac-arrest/02.jpg",
+      "src": "files/slides/fa-cardiac-arrest/14.jpg",
       "lec": "Cardiac arrest",
-      "n": 2
+      "n": 14
      }
     ],
-    "answers": [
-     1,
-     3
-    ],
-    "multi": true
+    "answer": 3
    },
    {
-    "q": "He is sweaty after the match. How should the pads be placed?",
+    "q": "In the report, cardiac imaging later pointed to the cause of his arrest. In young people of 35 years and under, which disorders does the lecture give as the most common cause of sudden cardiac death?",
     "options": [
-     "Place the pads over his wet shirt to save time",
-     "Place one pad on each shoulder",
-     "Dry the chest, then put one pad on the right upper chest just below the collarbone and the other on the left side below the armpit over the lower ribs, without letting them touch",
-     "Place both pads side by side over the sternum so the current crosses the heart twice"
+     "Respiratory causes such as a severe asthma attack",
+     "Inherited channelopathies and cardiomyopathies",
+     "Toxic causes such as stimulant or recreational drugs",
+     "Coronary artery disease from atherosclerotic plaque"
+    ],
+    "why": "Inherited channelopathies and cardiomyopathies are the most common underlying disorders in people aged 35 and under, while coronary artery disease is the most prevalent cause in the elderly. Toxic and respiratory causes are listed among the non-cardiac causes. In the report, cardiac MRI suggested arrhythmogenic right ventricular cardiomyopathy, which is beyond the course.",
+    "notes": [
+     "Respiratory distress is on the slide, but as a non-cardiac cause, not as the most common cause in the young.",
+     "",
+     "Toxic causes are on the slide, but as non-cardiac causes, not as the most common cause in the young.",
+     "The slide gives coronary artery disease as the most prevalent cause in the elderly, not in the young."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/fa-cardiac-arrest/06.jpg",
+      "lec": "Cardiac arrest",
+      "n": 6
+     }
+    ],
+    "answer": 1
+   },
+   {
+    "q": "How should the defibrillator pads be placed on his chest?",
+    "options": [
+     "Leave the shirt on, put one pad on each shoulder blade at the back, well apart so they do not touch each other",
+     "Bare and dry the chest, put one pad below the left collarbone and one below the right armpit, overlapping slightly",
+     "Bare and dry the chest, put one pad below the right collarbone and one below the left armpit, not touching",
+     "Bare the chest, put both pads side by side over the sternum, touching each other so the current crosses the heart"
     ],
     "why": "Standard adult placement is right pad below the right collarbone and above the nipple, left pad below the left armpit over the lower ribcage. The chest must be dried and bared, and the pads must not touch or overlap because that reduces the effectiveness of the shock.",
     "notes": [
-     "Clothes must be removed and a wet chest dried first.",
-     "This does not match the standard placement on the slide.",
+     "The slide asks to remove clothes and places the pads on the front of the chest, below the right collarbone and the left armpit.",
+     "The slide puts the pad on the right below the collarbone and the one on the left below the armpit, and overlapping pads reduce the shock.",
      "",
-     "Touching or overlapping pads reduce the effectiveness of the shock."
+     "The slide places the pads below the right collarbone and below the left armpit, and touching pads reduce the effectiveness of the shock."
     ],
     "slides": [
      {
@@ -360,17 +376,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "The nurse used compression and a pressure dressing before any tourniquet. Why is this the right order?",
     "options": [
-     "A tourniquet is less effective than a dressing on arterial bleeding",
-     "A tourniquet is a last resort for life-threatening limb bleeding that direct pressure cannot stop, because it stops all blood flow beyond it",
-     "Direct pressure always stops bleeding from a gunshot wound",
-     "Tourniquets are forbidden outside hospital"
+     "A tourniquet is less effective than a pressure dressing on arterial bleeding, so it is kept for when dressings run out",
+     "A tourniquet is a last resort when direct pressure fails, because it stops all blood flow beyond it",
+     "A tourniquet is applied first because it is quicker, and direct pressure is added later once the limb has been splinted",
+     "A tourniquet must be applied by hospital staff, because improvised tourniquets made in the field are not allowed"
     ],
     "why": "The lecture applies dressing and pressure first, and keeps the tourniquet as a last resort for massive limb bleeding not stopped by direct pressure. A tourniquet is tight enough to stop all flow distal to it, which saves life but puts the limb at risk, as this case shows. Current international guidelines differ: the American Red Cross teaches direct pressure while a tourniquet is fetched for life-threatening limb bleeding, not a tourniquet only as a last resort. For the exam, give the answer from the lecture.",
     "notes": [
-     "A tourniquet is very effective, which is exactly why it is dangerous for the limb.",
+     "A tourniquet stops all blood flow beyond it, so it is very effective. That is exactly why it puts the limb at risk.",
      "",
-     "The word always is wrong. Here pressure was not enough.",
-     "Rescue teams should carry commercial tourniquets, and they can be improvised in the field."
+     "The slides apply a dressing and press first, and keep the tourniquet as a last resort when pressure fails.",
+     "The slide says tourniquets can be improvised from clothing, towels or tent material, and rescue teams carry them."
     ],
     "slides": [
      {
@@ -402,7 +418,7 @@ SINA.cases = (SINA.cases || []).concat([
     "options": [
      "Placed as close above the wound as possible",
      "The time of application written down",
-     "A thin rope or wire, which concentrates the pressure",
+     "A thin rope or wire, which concentrates the pressure on the artery",
      "Tightened by twisting a stick tied into the knot, then secured",
      "A wide, flat, non-stretch band about 7.5 to 10 cm wide"
     ],
@@ -443,17 +459,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "He is many hours from medical care. What does the lecture advise about the tourniquet after 60 minutes?",
     "options": [
-     "Loosen it very slowly while keeping direct pressure on the wound, retighten if bleeding is heavy, and if pressure alone controls it leave it in place loose",
-     "Add a third tourniquet higher up to be safe",
-     "Remove it completely and quickly to restore flow",
-     "Never touch it until the surgeon removes it, whatever the delay"
+     "Loosen it very slowly with direct pressure kept on, retighten if bleeding is heavy, else leave it in place loose",
+     "Loosen it very slowly while keeping direct pressure, and if bleeding is heavy add a second tourniquet higher up instead of retightening the first",
+     "Remove it quickly and completely to restore flow, then keep direct pressure on the wound and retighten if bleeding returns",
+     "Keep it fully tight until a surgeon takes it off, and write the time down again each hour so that the delay is recorded"
     ],
     "why": "If you are more than an hour from care, the slides say to loosen the tourniquet very slowly at 60 minutes while maintaining direct pressure. Heavy bleeding means retightening. Manageable bleeding means leaving it in place without tightening it again. Seventeen hours of ischaemia cost this man his leg. Current international guidelines differ: the American Red Cross says a first aider should record the time and leave the tourniquet in place until a medical professional takes over, because loosening it can restart life-threatening bleeding. For the exam, give the answer from the lecture.",
     "notes": [
      "",
-     "More tourniquets add ischaemia without addressing the duration problem.",
-     "Rapid removal risks sudden heavy bleeding. It is loosened very slowly with pressure maintained.",
-     "The lecture gives a rule for long delays precisely to avoid prolonged ischaemia like this."
+     "The slide says to retighten the same tourniquet if bleeding is again heavy, not to add another one.",
+     "The slide says to loosen it very slowly, not to remove it quickly. Rapid removal risks sudden heavy bleeding.",
+     "The lecture gives a rule for delays of more than an hour: loosen it very slowly at 60 minutes, precisely to avoid prolonged ischaemia like this."
     ],
     "slides": [
      {
@@ -473,15 +489,15 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "At 9:15 pm his blood pressure is 90/50 mmHg with a heart rate of 113. Which statements about his circulation are correct?",
     "options": [
-     "Crystalloid alone corrects both the low volume and the low oxygen content",
-     "His systemic vascular resistance is expected to be low",
+     "Crystalloid alone restores both his volume and his oxygen content, since it raises venous return and preload",
+     "His systemic vascular resistance is expected to be low, because the vessels dilate to protect flow to the organs",
      "This is hypovolemic shock, in which the fall in venous return lowers preload and cardiac output",
-     "If his haemoglobin concentration falls, the oxygen content of each litre of arterial blood falls too, a double hit on oxygen delivery"
+     "If his haemoglobin falls, the oxygen content of each litre of blood falls too, a double hit on oxygen delivery"
     ],
-    "why": "Haemorrhage empties the tank: less volume, less venous return, less preload, less cardiac output, with a high SVR as the body compensates. Early on, whole blood is lost, so the haemoglobin concentration can stay normal at first. When it falls, with resuscitation fluids and over time, CaO2 falls too and delivery falls twice. His haemoglobin was still 122 g/L on arrival at the community hospital. Crystalloid can restore volume but carries no oxygen, which is why blood is the fluid of choice in haemorrhage.",
+    "why": "Haemorrhage empties the tank: less volume, less venous return, less preload, less cardiac output, with a high SVR as the body compensates. Early on, whole blood is lost, so the haemoglobin concentration can stay normal at first. When it falls, with resuscitation fluids and over time, CaO2 falls too and delivery falls twice. Crystalloid can restore volume but carries no oxygen, which is why blood is the fluid of choice in haemorrhage.",
     "notes": [
      "Crystalloid adds no haemoglobin, so oxygen content stays low. The slides advise blood if haemorrhage.",
-     "Only distributive shock has a low SVR. In hypovolemic shock SVR rises.",
+     "Only distributive shock has a low SVR. In hypovolemic shock SVR rises as the body compensates.",
      "",
      ""
     ],
@@ -511,16 +527,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "His creatine kinase later reaches 103,649 IU/L and he needs haemofiltration. How does a long ischaemic limb threaten the kidneys?",
     "options": [
-     "Myoglobin is harmless to the kidney, so the AKI must be purely prerenal",
-     "It only matters if he was already on NSAIDs",
-     "It causes postrenal AKI by obstructing the ureters",
+     "Free haemoglobin from crushed red cells is the tubular toxin here, and myoglobin plays no part in the injury",
+     "Free myoglobin from damaged muscle lowers the effective arterial volume, a cause of prerenal AKI with intact tubules",
+     "Free myoglobin from damaged muscle forms casts that block both ureters, a cause of postrenal AKI",
      "Free myoglobin from damaged muscle is an endogenous toxin to the tubules, a cause of intrinsic AKI"
     ],
     "why": "The renal lecture lists rhabdomyolysis and raised free myoglobin among the endogenous toxins causing intrinsic AKI of the tubulointerstitium. Shock and hypoperfusion add a prerenal component, and prolonged hypoperfusion can itself progress to acute tubular necrosis.",
     "notes": [
-     "Myoglobin is listed as a tubular toxin, so this is not purely prerenal.",
-     "NSAIDs are another nephrotoxin, but rhabdomyolysis harms the tubules on its own.",
-     "Postrenal AKI needs obstruction of the ureters, bladder outlet or urethra.",
+     "Myoglobin, the protein released from damaged muscle, is listed as an endogenous tubular toxin. His very high CK points to muscle.",
+     "Myoglobin is listed as a tubular toxin, so the injury is intrinsic. In prerenal AKI the parenchyma stays intact.",
+     "The slide lists free myoglobin among the toxins of the tubulointerstitium, an intrinsic cause, not a ureteric obstruction.",
      ""
     ],
     "slides": [
@@ -538,6 +554,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/fa-renal/32.jpg",
       "lec": "Renal function: acute kidney injury",
       "n": 32
+     },
+     {
+      "src": "files/slides/fa-renal/38.jpg",
+      "lec": "Renal function: acute kidney injury",
+      "n": 38
      }
     ],
     "answer": 3
@@ -564,17 +585,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "What should have been done in the first minutes after the acid touched his hand?",
     "options": [
-     "Cover the hand with a dry dressing and keep it away from water",
-     "Pour an alkaline solution on the hand to neutralize the acid",
-     "Remove the contaminated gloves and wash the hand with large amounts of water for at least 10 minutes of active rinsing",
-     "Wait to see whether pain develops before doing anything"
+     "Remove the contaminated gloves and cover the hand with a dry dressing, keeping it well away from water",
+     "Remove the contaminated gloves and pour an alkaline solution on the hand so that it neutralizes the acid",
+     "Remove the contaminated gloves and rinse the hand with large amounts of water for at least 10 minutes",
+     "Remove the contaminated gloves and hold ice packs on the hand for several hours to slow the acid"
     ],
     "why": "Stopping the burning process comes first: remove contaminated clothing and gear, and wash a chemical burn with large amounts of water for at least 10 minutes. With hydrofluoric acid, copious irrigation comes first and calcium gluconate gel follows. He delayed rinsing, and the damage progressed for hours.",
     "notes": [
-     "Water is the treatment. A dry dressing leaves the acid on the skin.",
-     "Neutralizing agents are not used. They may generate heat and worsen the injury.",
+     "The slide washes a chemical burn with large amounts of water. A dry dressing leaves the acid on the skin.",
+     "The slide says not to apply a neutralizing agent such as an alkali. It may generate heat and worsen the injury.",
      "",
-     "His burn looked mild at first and got worse over hours. Waiting only delays the rinsing."
+     "The slide washes a chemical burn with large amounts of water. Prolonged cooling can cause hypothermia and macerate skin."
     ],
     "slides": [
      {
@@ -586,30 +607,45 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/fa-trauma-burns/26.jpg",
       "lec": "Trauma injuries and burns",
       "n": 26
+     },
+     {
+      "src": "files/slides/fa-trauma-burns/27.jpg",
+      "lec": "Trauma injuries and burns",
+      "n": 27
      }
     ],
     "answer": 2
    },
    {
-    "q": "After irrigation, which specific treatment does the lecture give for a hydrofluoric acid burn, and what in his tests fits it?",
+    "q": "After irrigation, which specific treatment does the lecture add for a hydrofluoric acid burn?",
     "options": [
-     "Topical sodium bicarbonate, and his low calcium is unrelated",
-     "Nothing more, since water removes all of the acid",
-     "Topical calcium gluconate gel, and his low serum calcium fits an injury that consumes calcium",
-     "Ice packs for several hours, because cooling neutralizes fluoride"
+     "Sodium bicarbonate solution poured on the burn to neutralize the remaining acid",
+     "Ice packs held on the hand for several hours to slow the acid down",
+     "Topical calcium gluconate gel on the burn, several times a day for a few days",
+     "Water-soluble lubricant alone on the burn, to keep the damaged skin moist"
     ],
-    "why": "The slides add topical calcium gluconate gel, 4 to 6 times a day for 3 to 4 days, after copious irrigation. His serum calcium of 2.03 mmol/L and the relief he got from soaking in a calcium solution fit this. That fluoride binds calcium in the tissues is beyond the course.",
+    "why": "The slides add topical calcium gluconate gel, 3.5 g of 2.5% calcium gluconate in a water-soluble lubricant, 4 to 6 times a day for 3 to 4 days, after copious irrigation. His serum calcium of 2.03 mmol/L fits this, and in the report surgical debridement and soaking the hand in a calcium solution relieved his pain. That fluoride binds calcium in the tissues is beyond the course.",
     "notes": [
-     "No alkali or neutralizing agent is applied, and the low calcium is a clue, not a coincidence.",
-     "The slides give a specific calcium treatment for HF on top of irrigation.",
+     "The slide says not to apply a neutralizing agent such as an alkali to a chemical burn. It may generate heat and worsen the injury.",
+     "Prolonged cooling can cause hypothermia and macerate skin, and it is not the HF treatment. The slide adds calcium gluconate gel.",
      "",
-     "Prolonged cooling does not neutralize anything and can macerate skin."
+     "On the slide the lubricant is only the base that carries the calcium gluconate. The active treatment is the calcium."
     ],
     "slides": [
      {
       "src": "files/slides/fa-trauma-burns/26.jpg",
       "lec": "Trauma injuries and burns",
       "n": 26
+     },
+     {
+      "src": "files/slides/fa-trauma-burns/25.jpg",
+      "lec": "Trauma injuries and burns",
+      "n": 25
+     },
+     {
+      "src": "files/slides/fa-trauma-burns/27.jpg",
+      "lec": "Trauma injuries and burns",
+      "n": 27
      }
     ],
     "answer": 2
@@ -617,16 +653,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "His was a chemical burn, where the first step is copious irrigation. For a thermal burn, what does the lecture teach about cooling when it starts late, more than 30 minutes after the injury?",
     "options": [
-     "No, cooling is contraindicated in every burn",
-     "Yes, but only with ice water at 0 degrees for several hours",
-     "Yes, cool water at any time limits the depth of the burn",
-     "Only for pain, because cooling has no therapeutic benefit other than pain control when delayed more than 30 minutes after the burn"
+     "No, because cooling is harmful once the skin has already started to blister",
+     "Yes, but with ice water at 0 degrees for several hours to reach the deep tissue",
+     "Yes for the burn itself, because cool water limits the depth of the burn at any time",
+     "Only for pain relief, because cooling started that late no longer helps the burn itself"
     ],
     "why": "The lecture teaches cooling with water at 1 to 5 degrees for about 30 minutes, early. Delayed more than 30 minutes, it has no benefit beyond pain control. Small areas under 10% of TBSA can be cooled longer for pain, but prolonged cooling of a large burn causes hypothermia and maceration. Current international guidelines differ: ANZCOR advises cool running water for at least 20 minutes, not ice cold, and says cooling may still help if started up to 3 hours after the burn. For the exam, give the answer from the lecture.",
     "notes": [
-     "Early cooling is recommended. The word every makes this wrong.",
-     "Long cooling causes hypothermia and macerates skin.",
-     "The benefit on the burn itself is lost after 30 minutes.",
+     "The slide still allows late cooling for pain control, and small areas can be cooled longer to relieve pain.",
+     "The slide cools with water at 1 to 5 degrees for about 30 minutes. Prolonged cooling causes hypothermia and macerates skin.",
+     "The slide says cooling has no therapeutic benefit other than pain control if delayed more than 30 minutes.",
      ""
     ],
     "slides": [
@@ -647,17 +683,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "He wore cotton gloves. Which principle from the protection lecture does this illustrate?",
     "options": [
-     "Chemicals are not a scene hazard unless they are on fire",
-     "Protective equipment must match the specific hazard, and corrosive chemicals are listed hazards that need protection suited to them",
-     "PPE is only needed for rescuers, never for the person doing the task",
-     "Any gloves are enough for any chemical, as long as they cover the skin"
+     "PPE is needed against fire and fumes, and a liquid that is not burning is not a listed hazard",
+     "PPE is chosen for the specific hazard, and corrosive chemicals are one of the listed hazards",
+     "PPE is mainly a shield against blood and body fluids, so any glove covering the skin will do",
+     "PPE is needed by rescuers at an emergency scene, and a farmer at his own work is not covered"
     ],
     "why": "PPE is clothing or equipment worn to protect against specific health and safety hazards, and chemicals and corrosive agents are on the list of scene hazards. Cotton gloves do not keep a liquid acid off the skin, so they were not protection suited to this hazard.",
     "notes": [
-     "Corrosive agents are listed as hazards in their own right.",
+     "Chemicals and corrosive agents are listed as hazards in their own right, separately from fire and fumes.",
      "",
-     "PPE protects anyone exposed to the hazard, in the workplace too.",
-     "Protection must be specific to the hazard. Cotton does not keep acid off the skin."
+     "The slide defines PPE as protection against specific hazards, and chemicals and corrosive agents are listed among them.",
+     "The slide defines PPE as protection against hazards in the workplace too, not only at a rescue scene."
     ],
     "slides": [
      {
@@ -669,6 +705,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/fa-protection/10.jpg",
       "lec": "Protection and alert",
       "n": 10
+     },
+     {
+      "src": "files/slides/fa-protection/08.jpg",
+      "lec": "Protection and alert",
+      "n": 8
      }
     ],
     "answer": 1
@@ -694,17 +735,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "He was stable for an hour, then collapsed. Which explanation fits the pressure volume relationship?",
     "options": [
-     "CSF and venous blood were displaced to compensate for the growing clots, and once that reserve was used up a small extra volume made ICP rise almost exponentially",
-     "ICP rises linearly with any added volume, so the clot must have suddenly doubled in size",
-     "The brain itself is compressible and absorbed the clots until it could no more",
-     "His arterial pressure fell, which is the only way ICP can rise"
+     "CSF and venous blood moved out to make room for the clots until that reserve ran out, then ICP rose steeply",
+     "ICP rises in a straight line with every millilitre of clot, so the clots must have doubled in size within that hour",
+     "Brain tissue was squeezed to make room for the clots until it could give no more, and then it suddenly herniated",
+     "His arterial pressure fell during that hour, and the fall in MAP is what pushed his ICP up so quickly"
     ],
     "why": "By Monro and Kellie the skull is a fixed box, so any added volume must be balanced by less brain, blood or CSF. CSF and venous blood are the volumes that can shift. Once a process overwhelms this compensation, the pressure rises nearly exponentially, which is why deterioration looks sudden.",
     "notes": [
      "",
-     "The curve is flat at first then steep, not linear.",
-     "CSF and venous blood are the compensating volumes, not brain tissue.",
-     "A low MAP lowers perfusion pressure, but it is not what raises ICP."
+     "The pressure volume curve is flat at first then steep, not a straight line.",
+     "The slide names CSF and venous blood as the volumes with the greatest ability to compensate, not brain tissue.",
+     "ICP rises when volume is added to the fixed skull. A low MAP lowers CPP, since CPP is MAP minus ICP, but it does not raise ICP."
     ],
     "slides": [
      {
@@ -721,6 +762,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/fa-neural-26/24.jpg",
       "lec": "Neural function: intracranial pressure",
       "n": 24
+     },
+     {
+      "src": "files/slides/fa-neural-26/19.jpg",
+      "lec": "Neural function: intracranial pressure",
+      "n": 19
      }
     ],
     "answer": 0
@@ -728,10 +774,10 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Raised ICP harms the brain in two ways. Which statements are correct?",
     "options": [
-     "Cerebral perfusion pressure equals mean arterial pressure minus ICP, so a rising ICP lowers perfusion",
+     "CPP equals MAP minus ICP, so a rising ICP lowers cerebral perfusion",
      "Ischaemia causes more swelling, which raises ICP further",
      "Raised ICP can push brain tissue out of its place, which is herniation",
-     "Autoregulation keeps cerebral blood flow constant whatever the CPP",
+     "Autoregulation keeps cerebral blood flow constant at any CPP, so perfusion is protected",
      "A CPP below about 60 mmHg can cause ischaemia"
     ],
     "why": "CPP is MAP minus ICP. Autoregulation holds flow constant only between about 60 and 160 mmHg of CPP. Below that, flow falls and ischaemia causes more oedema and higher ICP, a vicious circle. The second effect of raised ICP is herniation, here temporal, and the slides show its types, including uncal transtentorial herniation.",
@@ -739,7 +785,7 @@ SINA.cases = (SINA.cases || []).concat([
      "",
      "",
      "",
-     "Autoregulation works only within a range. Outside it, flow follows CPP.",
+     "Autoregulation works only between about 60 and 160 mmHg of CPP. Outside that range, flow follows CPP.",
      ""
     ],
     "slides": [
@@ -780,14 +826,14 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "In a patient with an acute epidural haematoma, which findings does the lecture give as the deteriorating neurology in which skull trephination improves outcomes?",
     "options": [
-     "An isolated scalp ecchymosis with a normal GCS",
+     "Papilloedema on ophthalmoscopy",
      "Anisocoria",
      "A decreasing level of consciousness",
      "Hemiparesis"
     ],
     "why": "In an acute epidural haematoma with deteriorating neurology, meaning a falling level of consciousness, anisocoria or hemiparesis, skull trephination improves short and long term outcomes. He had the first two. Operative evacuation is the definitive treatment of raised ICP from a space-occupying lesion.",
     "notes": [
-     "Bruising alone with a normal GCS is not a sign of deterioration.",
+     "Papilloedema is an eye sign of raised ICP on the slides, but the trephination slide lists only falling consciousness, anisocoria and hemiparesis.",
      "",
      "",
      ""
@@ -797,6 +843,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/fa-neural-26/44.jpg",
       "lec": "Neural function: intracranial pressure",
       "n": 44
+     },
+     {
+      "src": "files/slides/fa-neural-26/37.jpg",
+      "lec": "Neural function: intracranial pressure",
+      "n": 37
      },
      {
       "src": "files/slides/fa-neural-26/46.jpg",
@@ -814,8 +865,8 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "While theatre is being prepared, which measures lower his ICP or protect his brain?",
     "options": [
-     "Elevate the head of the bed above 30 degrees to help venous drainage",
-     "Infuse hypotonic fluids to keep him well hydrated",
+     "Raise the head of the bed above 30 degrees",
+     "Infuse hypotonic fluids to keep him well hydrated and perfused",
      "Give mannitol to draw water out of the brain",
      "Give antipyretics if he becomes febrile",
      "Support oxygenation and blood pressure"
@@ -899,16 +950,16 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "Echocardiography shows a large pericardial effusion with right ventricular collapse in diastole. Which part of the circulation has failed?",
     "options": [
      "The pipes are too wide: vessel tone has failed, so this is distributive",
-     "The circuit is blocked: the heart cannot fill, so this is an obstructive mechanism",
+     "The circuit is blocked: the heart cannot fill, so this is obstructive",
      "The pump is weak: contractility has failed, so this is cardiogenic",
      "The tank is empty: volume has been lost, so this is hypovolemic"
     ],
     "why": "In obstructive shock filling or ejection is mechanically blocked. In tamponade fluid squeezes the heart, so the right ventricle collapses in diastole and cannot fill. Venous pressure backs up, which explains his distended neck veins.",
     "notes": [
-     "Distributive shock has warm skin and low SVR, with no backed-up neck veins.",
+     "Distributive shock has warm skin and a low SVR, with a low or normal preload, not backed-up neck veins.",
      "",
-     "The muscle itself is not the problem. It cannot fill.",
-     "Hypovolemic shock gives flat neck veins, not distended ones."
+     "The muscle itself is not the problem. The slide lists tamponade as an obstructive cause: fluid squeezes the heart so it cannot fill.",
+     "Hypovolemic shock has a low preload, so flat neck veins, not distended ones."
     ],
     "slides": [
      {
@@ -920,6 +971,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/fa-cardiovascular-26/31.jpg",
       "lec": "Cardiovascular function: shock",
       "n": 31
+     },
+     {
+      "src": "files/slides/fa-cardiovascular-26/32.jpg",
+      "lec": "Cardiovascular function: shock",
+      "n": 32
      }
     ],
     "answer": 1
@@ -928,16 +984,16 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "Which haemodynamic fingerprint do you expect in him?",
     "options": [
      "Cardiac output low, CVP low, SVR high, cold skin",
-     "Cardiac output high, CVP low, SVR low, warm skin",
+     "Cardiac output normal, CVP low, SVR low, warm skin",
      "Cardiac output low, CVP high, SVR high, cold skin",
-     "Cardiac output normal, CVP normal, SVR low, warm skin"
+     "Cardiac output low, CVP high, SVR low, warm skin"
     ],
     "why": "Obstructive shock has a low cardiac output, a high preload from blood backing up, and a high SVR as the body compensates, with cold skin. Only distributive shock has a low SVR. His distended jugular veins are the bedside sign of the high CVP.",
     "notes": [
-     "A low CVP means an empty tank. His neck veins are distended.",
+     "A low CVP means an empty tank, the hypovolemic pattern. His neck veins are distended.",
      "That is the pattern of early distributive shock.",
      "",
-     "This is not a pattern from the table."
+     "Only distributive shock has a low SVR and warm skin, and its CVP is low or normal. In obstructive shock SVR rises."
     ],
     "slides": [
      {
@@ -951,17 +1007,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "His blood pressure is 125/100 mmHg. What does this tell you?",
     "options": [
-     "A normal systolic pressure does not rule out shock, because reflex vasoconstriction can hold the pressure while flow falls",
-     "A blood pressure is only abnormal when the MAP is below 40 mmHg",
-     "His systolic pressure is normal, so shock is excluded",
-     "His narrow pulse pressure proves the circulation is perfectly adequate"
+     "A normal systolic pressure does not rule out shock, because reflex vasoconstriction can hide a fall in flow",
+     "A blood pressure becomes worrying once the MAP falls below 40 mmHg, so his reading is reassuring",
+     "A normal systolic pressure rules out shock, because the pressure is what perfuses the organs and it is preserved",
+     "His narrow pulse pressure shows a large stroke volume, so his circulation is adequate despite the tachycardia"
     ],
     "why": "MAP is CO times SVR. A rising SVR can keep the pressure near normal while cardiac output falls, so a normal blood pressure does not rule out shock. His pulse pressure of 25 mmHg is narrow, which fits a small stroke volume. Judge flow by the skin, the urine, the mind and the lactate.",
     "notes": [
      "",
      "The bedside threshold for hypotension is a MAP below 65 mmHg, and it is often a late sign.",
-     "The key message of the lecture is that a normal BP does not rule out shock.",
-     "A narrow pulse pressure suggests a falling stroke volume, not adequate flow."
+     "The key message of the lecture is that a normal blood pressure does not rule out shock.",
+     "A narrow pulse pressure is an early sign of a falling stroke volume, not of a large one."
     ],
     "slides": [
      {
@@ -983,19 +1039,19 @@ SINA.cases = (SINA.cases || []).concat([
     "answer": 0
    },
    {
-    "q": "What treats the cause, and what only buys time?",
+    "q": "His shock comes from the tamponade. Which pairing matches the lecture: what fixes the cause, and what only supports the circulation?",
     "options": [
-     "Pericardiocentesis removes the obstacle, while fluids only help to maintain filling temporarily",
-     "Noradrenaline alone fixes the cause",
-     "Dobutamine is the definitive treatment because the problem is contractility",
-     "Large volumes of fluid cure tamponade without any drainage"
+     "Pericardiocentesis fixes the cause, while fluids to maintain filling only buy time",
+     "Stopping the losses fixes the cause, while fluids or blood only buy time",
+     "Antibiotics with source control fix the cause, while noradrenaline only buys time",
+     "Reopening the coronary artery fixes the cause, while dobutamine only buys time"
     ],
-    "why": "Treatment follows the physiology: supporting the circulation buys time but only fixing the cause stops shock. For obstructive shock, fluids maintain filling temporarily, and the cause is removed by pericardiocentesis, needle decompression or chest drain, or thrombolysis. He had 1.7 L drained.",
+    "why": "Treatment follows the physiology: supporting the circulation buys time but only fixing the cause stops shock. Each shock type has its own pairing on the slide. For obstructive shock, fluids maintain filling temporarily, and the cause is removed by pericardiocentesis, needle decompression or chest drain, or thrombolysis. He had 1.7 L drained.",
     "notes": [
      "",
-     "Vasopressors support pressure, they do not remove an obstacle.",
-     "Dobutamine is for cardiogenic shock. His contractility is not the problem.",
-     "Fluids help filling for a while, but the fluid around the heart must be removed."
+     "That is the hypovolemic pairing, for an empty tank. His neck veins are full, and the fluid around the heart must be drained.",
+     "That is the distributive pairing, for septic shock. His problem is a blocked circuit.",
+     "That is the cardiogenic pairing, for a failing pump. His heart cannot fill because of the fluid around it."
     ],
     "slides": [
      {
@@ -1007,6 +1063,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/fa-cardiovascular-26/40.jpg",
       "lec": "Cardiovascular function: shock",
       "n": 40
+     },
+     {
+      "src": "files/slides/fa-cardiovascular-26/38.jpg",
+      "lec": "Cardiovascular function: shock",
+      "n": 38
      }
     ],
     "answer": 0
@@ -1014,17 +1075,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "CT also shows bilateral pulmonary emboli. How does a massive embolism cause the same kind of shock?",
     "options": [
-     "It removes blood from the circulation into the lungs",
-     "It improves filling and so cannot cause shock",
-     "It raises right ventricular afterload, so the right heart cannot eject and output falls",
-     "It dilates the systemic arterioles and lowers SVR"
+     "It moves blood out of the circulation into the lungs, so the tank empties and preload falls",
+     "It weakens right ventricular contractility directly, so the pump fails as in a myocardial infarction",
+     "It raises right ventricular afterload, so the right heart cannot eject its stroke volume and cardiac output falls",
+     "It dilates the systemic arterioles and lowers SVR, so blood pools and output is badly distributed"
     ],
     "why": "Massive pulmonary embolism is one of the three obstructive causes in the lecture, together with tamponade and tension pneumothorax. It increases right ventricular afterload, which lowers stroke volume and cardiac output. Its specific treatment is thrombolysis.",
     "notes": [
-     "Blood is not lost. The clot blocks the outflow of the right ventricle.",
-     "Embolism blocks the circuit, it does not improve filling.",
+     "Blood is not lost. The clot blocks the outflow of the right ventricle, and preload is high in obstructive shock.",
+     "The slides list massive PE as a rise in right ventricular afterload, not a failure of contractility.",
      "",
-     "Low SVR belongs to distributive shock."
+     "Low SVR with pooling belongs to distributive shock."
     ],
     "slides": [
      {
@@ -1041,6 +1102,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/fa-cardiovascular-26/41.jpg",
       "lec": "Cardiovascular function: shock",
       "n": 41
+     },
+     {
+      "src": "files/slides/fa-cardiovascular-26/36.jpg",
+      "lec": "Cardiovascular function: shock",
+      "n": 36
      }
     ],
     "answer": 2
@@ -1067,17 +1133,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Her pulse oximeter reads 99%. Why is this reassuring number misleading?",
     "options": [
-     "Pulse oximetry is always wrong in young women",
-     "It means her lungs are failing to remove CO2",
-     "CO binds haemoglobin about 240 times more than O2, and the pulse oximeter cannot tell it apart, so SpO2 is falsely normal",
-     "It proves her tissues are well oxygenated"
+     "Poor perfusion of her fingers makes the oximeter over-read, so the true saturation is lower",
+     "CO raises the CO2 in her blood, and the oximeter reads that CO2 as oxygen, so the number looks normal",
+     "CO binds haemoglobin about 240 times more avidly than O2, and the oximeter counts it as saturated",
+     "Her earlier jerking movements distort the signal, so the oximeter shows a falsely high value"
     ],
-    "why": "The lecture lists carbon monoxide among the causes of a falsely normal SpO2: CO binds Hb about 240 times more avidly than O2, and the oximeter reads it as saturated. Her carboxyhaemoglobin of 21.4% shows how much haemoglobin was blocked. SpO2 also says nothing about CO2.",
+    "why": "The lecture lists carbon monoxide among the causes of a falsely normal SpO2: CO binds Hb about 240 times more avidly than O2, and the oximeter reads it as saturated. Her carboxyhaemoglobin of 21.4% shows how much haemoglobin was blocked. Poor perfusion and movement also make the oximeter less accurate, but here the cause is CO. SpO2 also says nothing about CO2.",
     "notes": [
-     "The word always is wrong. The problem is specific to CO.",
-     "SpO2 says nothing about CO2. Her PaCO2 of 36.2 mmHg is normal.",
+     "Poor perfusion does make the reading less accurate, but her pressure is 127/98, and the slide names CO as a cause of a falsely normal SpO2. Her COHb is 21.4%.",
+     "The slide says SpO2 says nothing about CO2. Her PaCO2 of 36.2 mmHg is normal.",
      "",
-     "A normal SpO2 does not prove tissue oxygenation, which is the whole point of this case."
+     "Movement does make the reading less accurate, but her movements were brief and hours earlier. The slide names CO as a cause of a falsely normal SpO2."
     ],
     "slides": [
      {
@@ -1096,17 +1162,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Her PaO2 is 348.9 mmHg. Why does that high value not mean her tissues receive enough oxygen?",
     "options": [
-     "PaO2 measures oxygen in the tissues directly, so 348.9 mmHg proves they are well supplied",
-     "Oxygen delivery depends only on PaO2, not on haemoglobin or cardiac output",
-     "About 98% of oxygen content is carried bound to haemoglobin and the dissolved part is very small, so blocked haemoglobin lowers content whatever the PaO2",
-     "Dissolved oxygen carries most of the oxygen, so a high PaO2 compensates fully"
+     "Most of the oxygen content is dissolved in plasma, and CO blocks that dissolved part, so content falls however high the PaO2",
+     "A high PaO2 shifts the dissociation curve to the right, so haemoglobin holds its oxygen and releases less in the tissues",
+     "About 98% of the oxygen content rides on haemoglobin, so blocked haemoglobin lowers content however high the PaO2",
+     "Delivery depends on PaO2 and cardiac output alone, and her cardiac output must be low, so delivery falls however high the PaO2"
     ],
     "why": "DO2 is cardiac output times arterial O2 content, and content is 1.34 times Hb times saturation plus only 0.003 times PaO2. With part of the Hb occupied by CO, content falls even though PaO2 is high. This is the difference the lecture draws between hypoxaemia and hypoxia.",
     "notes": [
-     "PaO2 is the pressure in arterial blood, not the tissue oxygen supply.",
-     "Delivery depends on Hb, saturation and cardiac output too.",
+     "The slide says about 98% of O2 is bound to haemoglobin. Dissolved O2 is only about 3 mL per litre at a PaO2 of 100 mmHg.",
+     "A right shift releases O2 more easily. Holding on to O2 is a left shift, which CO causes.",
      "",
-     "Dissolved O2 is only about 3 mL per litre at a PaO2 of 100 mmHg."
+     "The delivery formula also contains haemoglobin and saturation, and that is where CO acts."
     ],
     "slides": [
      {
@@ -1130,17 +1196,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "CO also shifts the oxyhaemoglobin dissociation curve. What does this do to the oxygen that is still bound?",
     "options": [
-     "The curve shifts right, so oxygen is released more easily, which protects the tissues",
+     "The curve shifts right, so haemoglobin lets go of its oxygen and releases more of it in the tissues",
      "The curve shifts left, so haemoglobin holds on to its oxygen and releases less of it in the tissues",
-     "The curve does not move with CO",
-     "A left shift means more oxygen reaches the brain"
+     "The curve stays in place, so haemoglobin releases its remaining oxygen in the tissues just as usual",
+     "The curve shifts left, so haemoglobin lets go of its oxygen and releases more of it in the tissues"
     ],
     "why": "The lecture lists alkalosis, cold and CO as causes of a left shift, in which Hb holds on to O2. So CO lowers oxygen content and also makes the remaining oxygen harder to unload in the tissues.",
     "notes": [
      "Right shifts come with fever, acidosis and exercise. CO shifts the curve left.",
      "",
      "CO is on the slide as a cause of a left shift.",
-     "A left shift releases less oxygen in the tissues, not more."
+     "In a left shift haemoglobin holds on to its oxygen, so less is released in the tissues, not more."
     ],
     "slides": [
      {
@@ -1181,6 +1247,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/fa-respiratory/64.jpg",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 64
+     },
+     {
+      "src": "files/slides/fa-respiratory/44.jpg",
+      "lec": "Respiratory function: hypoxaemia and hypercapnia",
+      "n": 44
      }
     ],
     "answer": 1
@@ -1188,17 +1259,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "The report does not describe how she was rescued. Suppose you were the first person to reach her room while the charcoal fire was still burning. What would you do first?",
     "options": [
-     "Leave the door shut and wait for a smell to appear before acting",
-     "Size up the scene and avoid rushing in, because dangerous fumes in a confined space are a hazard to the rescuer too",
-     "Rush in immediately and start CPR beside the fire",
-     "Light the room to see better"
+     "Put on gloves before anything else, because protection from body fluids is the first step of safety",
+     "Look over the scene before going in, because fumes in a closed room are a hazard to the rescuer too",
+     "Go in at once with a wet cloth over your mouth, because the cloth filters out the dangerous fumes",
+     "Wait outside without looking in until firefighters arrive, because only they may enter a hazard"
     ],
-    "why": "The first priority is safety of yourself, your team and the victim. Smoke, dangerous fumes and confined spaces are listed hazards, and you should not rush in before looking over the scene.",
+    "why": "The first priority is safety of yourself, your team and the victim. Smoke, dangerous fumes and confined spaces are listed hazards, and you should not rush in before looking over the scene. Then you eliminate the dangers you can, to victims and rescuers.",
     "notes": [
-     "Waiting delays the rescue. The scene must be made safe, not ignored.",
+     "Protection from body fluids is on the slide, but after looking over the scene and its hazards. Here the hazard is the fumes.",
      "",
-     "An unprotected rescuer may become a second victim.",
-     "An open flame adds a fire hazard and does nothing for the victim."
+     "The slide says not to rush in until you have looked over the scene, and lists dangerous fumes as a hazard to rescuers.",
+     "The slide asks the rescuer to look over the scene and eliminate the dangers to victims and rescuers, not to wait without looking."
     ],
     "slides": [
      {
@@ -1235,17 +1306,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which category of AKI is this, and what is its most common cause?",
     "options": [
-     "Prerenal, most often from haemorrhage",
-     "Intrinsic, most often from ischaemic acute tubular necrosis",
-     "Postrenal, most often from obstruction of the bladder neck such as prostatic disease",
-     "Postrenal, which only occurs with kidney stones"
+     "Prerenal, most often from hypoperfusion after haemorrhage or renal fluid losses",
+     "Intrinsic, most often from ischaemic acute tubular necrosis after hypoperfusion",
+     "Postrenal, most often from a blocked bladder neck, as in prostatic disease",
+     "Postrenal, most often from bilateral ureteric calculi, blood clots or sloughed papillae"
     ],
     "why": "Postrenal AKI comes from obstruction of the ureters, bladder outlet or urethra, and its most common cause is structural or functional obstruction of the bladder neck, including prostatic conditions. The bilateral hydronephrosis is the backed-up urine above the blocked outlet.",
     "notes": [
-     "Prerenal AKI is hypoperfusion with intact parenchyma. Here the urine cannot leave.",
-     "ATN is the common intrinsic cause, but nothing here injures the tubules first.",
+     "Prerenal AKI is hypoperfusion with intact parenchyma. Bilateral hydronephrosis means the urine cannot leave.",
+     "ATN is the common intrinsic cause, but nothing here injures the tubules first, and the hydronephrosis points to obstruction.",
      "",
-     "Calculi are one cause, and only bilateral or solitary kidney blockage gives AKI. The word only is wrong."
+     "These do block the ureters, but the slide names obstruction of the bladder neck as the most common postrenal cause."
     ],
     "slides": [
      {
@@ -1257,35 +1328,50 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/fa-renal/40.jpg",
       "lec": "Renal function: acute kidney injury",
       "n": 40
-     }
-    ],
-    "answer": 2
-   },
-   {
-    "q": "Why are both kidneys dilated, and why does that matter?",
-    "options": [
-     "A blockage below the bladder affects both kidneys at once, whereas a ureteric blockage causes AKI only if bilateral or in a single functioning kidney",
-     "Hydronephrosis is a sign of prerenal AKI",
-     "One blocked ureter is always enough to cause AKI in a healthy person",
-     "Bilateral dilation means the kidneys are producing too much urine"
-    ],
-    "why": "Ureteric obstruction causes postrenal AKI only if it is bilateral, or unilateral in a patient with a solitary functioning kidney or CKD. An obstruction at the bladder outlet blocks drainage from both kidneys, so both dilate and GFR falls.",
-    "notes": [
-     "",
-     "Hydronephrosis means obstruction, so it points to a postrenal cause.",
-     "The other kidney compensates. The word always is wrong.",
-     "The dilation is from urine that cannot drain, not from overproduction."
-    ],
-    "slides": [
-     {
-      "src": "files/slides/fa-renal/38.jpg",
-      "lec": "Renal function: acute kidney injury",
-      "n": 38
      },
      {
       "src": "files/slides/fa-renal/39.jpg",
       "lec": "Renal function: acute kidney injury",
       "n": 39
+     },
+     {
+      "src": "files/slides/fa-renal/31.jpg",
+      "lec": "Renal function: acute kidney injury",
+      "n": 31
+     }
+    ],
+    "answer": 2
+   },
+   {
+    "q": "If his kidney function had not recovered after the catheter, which finding would be an indication for renal replacement therapy?",
+    "options": [
+     "Fluid overload that is refractory to treatment",
+     "Orthostatic hypotension after a large diuresis",
+     "Bilateral hydronephrosis seen on ultrasound",
+     "A blocked ureter in a solitary functioning kidney"
+    ],
+    "why": "The lecture gives renal replacement therapy for refractory fluid overload, uraemic pericarditis and severe electrolyte or acid-base disturbances. Other problems are treated at their cause: an obstruction is relieved with a Foley catheter, nephrostomy tubes or a stent, and hypovolaemia is treated by restoring effective arterial volume with fluids.",
+    "notes": [
+     "",
+     "Orthostatic hypotension is a sign of hypovolaemia, treated with fluid resuscitation, not dialysis.",
+     "Hydronephrosis means obstruction, treated by relieving it with a catheter, nephrostomy or stent. It is not on the list for dialysis.",
+     "A ureteric block is a postrenal cause, treated with nephrostomy tubes or a stent. It is not on the list for dialysis."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/fa-renal/53.jpg",
+      "lec": "Renal function: acute kidney injury",
+      "n": 53
+     },
+     {
+      "src": "files/slides/fa-renal/52.jpg",
+      "lec": "Renal function: acute kidney injury",
+      "n": 52
+     },
+     {
+      "src": "files/slides/fa-renal/47.jpg",
+      "lec": "Renal function: acute kidney injury",
+      "n": 47
      }
     ],
     "answer": 0
@@ -1293,17 +1379,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why was the Foley catheter the right first treatment?",
     "options": [
-     "A catheter is useless in postrenal AKI, dialysis is the only treatment",
-     "Diuretics should have been given first to push urine past the prostate",
-     "Relieving the outlet obstruction usually brings a prompt return of GFR, how much depending on how long and how severe the obstruction was",
-     "Recovery after relief is always complete whatever the duration"
+     "It relieves the outlet obstruction, but GFR returns only after the tubules regenerate over several weeks",
+     "It treats a prerenal AKI, because draining the bladder restores the effective arterial blood volume",
+     "It relieves the outlet obstruction, and GFR usually returns promptly if the block was not too long",
+     "It is usually a bridge, because postrenal AKI is treated by dialysis until the outlet reopens on its own"
     ],
     "why": "Postrenal AKI is treated by relieving the obstruction with a Foley catheter, nephrostomy tubes or a stent. Relief usually brings a prompt return of GFR if the obstruction has not lasted too long, and the rate and extent of recovery depend on its extent and duration. His creatinine fell from 4.1 to 3.3, then later to 1.2 mg/dL.",
     "notes": [
-     "Relief of the obstruction is the treatment. Dialysis has its own indications.",
-     "Diuretics are only for fluid overload, and they cannot open a blocked outlet.",
+     "The slide says relief of the obstruction usually brings a prompt return of GFR, not a return after weeks.",
+     "Prerenal AKI is treated by restoring effective arterial volume with fluids. The catheter treats a postrenal cause.",
      "",
-     "Recovery depends on extent and duration. The word always is wrong."
+     "The slide treats postrenal AKI by relieving the obstruction. Dialysis has its own indications."
     ],
     "slides": [
      {
@@ -1315,6 +1401,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/fa-renal/40.jpg",
       "lec": "Renal function: acute kidney injury",
       "n": 40
+     },
+     {
+      "src": "files/slides/fa-renal/53.jpg",
+      "lec": "Renal function: acute kidney injury",
+      "n": 53
      }
     ],
     "answer": 2
@@ -1322,16 +1413,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "After passing 15 L, he drops his systolic pressure by 24 mmHg on standing and collapses. What new problem has appeared?",
     "options": [
-     "Fluid overload, which needs more diuretics",
-     "A new postrenal obstruction, which needs a second catheter",
-     "Uraemic encephalopathy, which needs dialysis",
+     "Fluid overload from the large drinks he was told to take, which needs diuretics to remove the excess",
+     "A new obstruction of the bladder outlet, which can add a postrenal injury and needs a second catheter",
+     "Uraemic encephalopathy from the high creatinine, which can cause collapse and needs urgent dialysis",
      "Hypovolaemia from renal fluid losses, which can add a prerenal injury and needs fluid resuscitation"
     ],
     "why": "Orthostatic hypotension and cramps are signs of hypovolaemia. Renal losses are listed among the causes of true hypovolaemia that lead to prerenal AKI, and prerenal azotemia is treated by restoring effective arterial volume with fluids. He received normal saline.",
     "notes": [
-     "He has lost volume, not gained it. Diuretics would worsen this.",
-     "The catheter is draining well. That is the cause of the losses.",
-     "He is alert and oriented. His collapse is postural.",
+     "Orthostatic hypotension is a listed sign of hypovolaemia. He has lost volume, not gained it.",
+     "A blocked outlet would not drain 15 L. The orthostatic drop is a sign of hypovolaemia.",
+     "His collapse is postural, and orthostatic hypotension is a listed sign of hypovolaemia, not of uraemia.",
      ""
     ],
     "slides": [
@@ -1359,15 +1450,15 @@ SINA.cases = (SINA.cases || []).concat([
      "Hyperkalaemia",
      "Metabolic acidosis",
      "Pulmonary oedema",
-     "Hypercalcaemia",
-     "Uraemic complications such as encephalopathy and bleeding"
+     "Hypercalcaemia and hypophosphataemia",
+     "Uraemic encephalopathy or bleeding"
     ],
     "why": "The immediate complications listed are pulmonary oedema, hyperkalaemia, hypocalcaemia, hyperphosphataemia, metabolic acidosis and uraemic complications such as seizures, coma, bleeding, encephalopathy and neuropathy. Severe electrolyte or acid-base disturbances and refractory fluid overload are indications for renal replacement therapy.",
     "notes": [
      "",
      "",
      "",
-     "AKI gives hypocalcaemia, not hypercalcaemia.",
+     "AKI gives hypocalcaemia and hyperphosphataemia, the opposite of both.",
      ""
     ],
     "slides": [
@@ -1411,14 +1502,14 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which features should make the team consider adrenal crisis?",
     "options": [
-     "A normal heart rate and a high glucose",
+     "A fast heart rate of 111, the reflex tachycardia typical of a crisis",
      "Steroid courses for longer than 3 weeks within the past year",
      "Hypotension that persists after several litres of fluid",
      "A precipitating stress such as an infection"
     ],
-    "why": "The classic finding is refractory hypotension, and the diagnosis should be considered in a patient who stays hypotensive despite multiple litres of fluid. It is also suggested by more than 7.5 mg of prednisone a day for longer than 3 weeks, and a crisis is often brought on by a stressor such as infection, here cellulitis.",
+    "why": "The classic finding is refractory hypotension, and the diagnosis should be considered in a patient who stays hypotensive despite multiple litres of fluid. It is also suggested by more than 7.5 mg of prednisone a day or equivalent for longer than 3 weeks, and a crisis is often brought on by a stressor such as infection. In the report the trigger was cellulitis of the red leg. The slide warns that it is the lack of a reflex tachycardia in a hypotensive patient that should raise concern.",
     "notes": [
-     "His heart rate is 111 and his glucose is low, at 1.7 mmol/L.",
+     "The slide says the lack of a reflex tachycardia should increase concern, because cortisol deficiency blunts the catecholamine response. A fast rate is not the typical feature.",
      "",
      "",
      ""
@@ -1450,23 +1541,28 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "How did repeated prednisolone courses leave his adrenals unable to respond?",
     "options": [
-     "Exogenous glucocorticoids reduce ACTH from the pituitary, so his own cortisol production falls, a secondary adrenal insufficiency",
-     "Prednisolone blocks insulin release, which causes the hypotension",
-     "Prednisolone destroys the adrenal cortex, a primary insufficiency",
-     "Prednisolone raises aldosterone, which lowers blood pressure"
+     "Steroids suppress pituitary ACTH, so his adrenals make little cortisol, a secondary insufficiency",
+     "Steroids exert positive feedback on hypothalamic CRF, so the adrenals are overdriven until they fail",
+     "Steroids destroy the adrenal cortex, so cortisol and aldosterone production both stop, a primary insufficiency",
+     "Steroids block aldosterone in the kidney, so sodium and water are lost, a pure mineralocorticoid deficiency"
     ],
-    "why": "Secondary adrenal insufficiency comes from decreased ACTH production by the pituitary and so decreased cortisol, and chronic steroid use heads the list of causes of chronic adrenal insufficiency. ACTH normally stimulates the adrenal to produce cortisol. When the steroid is stopped and stress arrives, his adrenals cannot answer. Slide 19 calls the common cause hypoaldosteronism, but the deficit in steroid use is ACTH and cortisol: aldosterone follows volume and sodium, as slide 18 says.",
+    "why": "Circulating glucocorticoids exert negative feedback on pituitary ACTH and hypothalamic CRF. Months of prednisolone therefore lower ACTH, and since ACTH drives cortisol synthesis, his own cortisol production falls: a secondary adrenal insufficiency, with chronic steroid use at the head of the list of causes. When the steroid is stopped and stress arrives, his adrenals cannot answer. fa-endocrine slide 19 calls the common cause hypoaldosteronism, which is flagged on the site as an error: in secondary insufficiency aldosterone stays normal, as semio-endo-adrenal slide 61 shows.",
     "notes": [
      "",
-     "Insulin is not the mechanism of his hypotension.",
-     "Primary insufficiency is destruction of the gland itself, as in Addison disease.",
-     "Aldosterone retains sodium and water. It does not lower blood pressure."
+     "Cortisol exerts negative feedback on CRF and ACTH, not positive feedback.",
+     "Primary insufficiency is destruction of the gland itself, as in Addison disease. Steroid use acts through ACTH, a secondary insufficiency.",
+     "In secondary insufficiency aldosterone stays normal. The deficit from steroid use is ACTH and cortisol."
     ],
     "slides": [
      {
-      "src": "files/slides/fa-endocrine/19.jpg",
-      "lec": "Endocrine function: endocrine crises",
-      "n": 19
+      "src": "files/slides/biochem-steroids/53.jpg",
+      "lec": "Steroid hormones",
+      "n": 53
+     },
+     {
+      "src": "files/slides/semio-endo-adrenal/61.jpg",
+      "lec": "Adrenal semiology",
+      "n": 61
      },
      {
       "src": "files/slides/fa-endocrine/20.jpg",
@@ -1474,9 +1570,9 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 20
      },
      {
-      "src": "files/slides/fa-endocrine/18.jpg",
+      "src": "files/slides/fa-endocrine/17.jpg",
       "lec": "Endocrine function: endocrine crises",
-      "n": 18
+      "n": 17
      }
     ],
     "answer": 0
@@ -1484,16 +1580,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why does his blood pressure not respond to fluids alone?",
     "options": [
-     "Hypoglycaemia directly dilates all arteries",
-     "Saline is distributed only into cells",
-     "His heart rate is too fast to fill",
-     "Cortisol deficiency blunts the physiological vasoconstriction and catecholamine synthesis"
+     "His low glucose dilates the arteries directly, so the vessels stay too wide despite the saline",
+     "Aldosterone deficiency lets sodium escape, so the saline leaks straight back out in the urine",
+     "His fast heart rate leaves too little time to fill, so the stroke volume stays low despite saline",
+     "Without cortisol his vessels cannot constrict properly, and fewer catecholamines are made"
     ],
     "why": "Cortisol is needed for the vessels to respond: its lack blunts vasoconstriction and catecholamine synthesis. These patients look like septic shock, and they may be septic, but the body cannot respond appropriately without cortisol. His pressure rose within 30 minutes of hydrocortisone.",
     "notes": [
-     "Hypoglycaemia is a feature of the crisis, not the cause of refractory hypotension.",
-     "Saline stays mainly in the extracellular space.",
-     "A rate of 111 does not prevent filling. The vessels fail to constrict.",
+     "Hypoglycaemia is a laboratory feature of the crisis. The slide gives cortisol deficiency as the cause of refractory hypotension.",
+     "In a secondary insufficiency from steroids aldosterone stays normal, and the slide puts the refractory hypotension down to cortisol.",
+     "The slide explains refractory hypotension in adrenal crisis by cortisol deficiency blunting vasoconstriction, not by the heart rate.",
      ""
     ],
     "slides": [
@@ -1506,6 +1602,16 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/fa-endocrine/22.jpg",
       "lec": "Endocrine function: endocrine crises",
       "n": 22
+     },
+     {
+      "src": "files/slides/fa-endocrine/24.jpg",
+      "lec": "Endocrine function: endocrine crises",
+      "n": 24
+     },
+     {
+      "src": "files/slides/semio-endo-adrenal/61.jpg",
+      "lec": "Adrenal semiology",
+      "n": 61
      }
     ],
     "answer": 3
@@ -1514,8 +1620,8 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "Which statements about his laboratory results are correct?",
     "options": [
      "His sodium of 131 mmol/L fits the hyponatraemia of adrenal crisis",
-     "His potassium of 4.7 mmol/L is normal, although adrenal crisis can cause hyperkalaemia from lack of aldosterone",
-     "Lack of cortisol lowers ADH, which should push his sodium up",
+     "His potassium of 4.7 mmol/L is normal, though a crisis can raise it",
+     "Lack of cortisol lowers ADH, which should raise his sodium",
      "His glucose of 1.7 mmol/L fits the hypoglycaemia of adrenal crisis"
     ],
     "why": "The slides list hyponatraemia, hyperkalaemia from lack of aldosterone, hypoglycaemia from lack of cortisol and poor appetite, and a cortisol and ACTH that depend on the cause. He has the hyponatraemia and the hypoglycaemia. His potassium is normal, which fits a secondary insufficiency since aldosterone responds to volume and sodium. The team first put his hypoglycaemia down to gliclazide, so his low glucose had more than one possible cause.",
@@ -1545,18 +1651,18 @@ SINA.cases = (SINA.cases || []).concat([
     "multi": true
    },
    {
-    "q": "What is the right critical management?",
+    "q": "Which steps belong to the critical management of adrenal crisis in the lecture?",
     "options": [
-     "Give only vasopressors and stop fluids",
-     "Give insulin to correct the metabolic disturbance",
-     "Wait for the cortisol result before giving any steroid",
-     "ABCs and a saline bolus, look for and treat sepsis, send cortisol and ACTH, and give hydrocortisone without waiting for the results"
+     "IV hydrocortisone, with cortisol and ACTH sent",
+     "Fluid restriction because of his heart failure",
+     "Antibiotic cover while sepsis is looked for",
+     "A normal saline bolus for his hypotension"
     ],
-    "why": "The critical management is ABCs, normal saline for hypotension, ruling out sepsis with antibiotic coverage, vasopressors as needed, sending serum cortisol and ACTH, and giving hydrocortisone. He received 200 mg IV, then 50 mg every 6 hours, with antibiotics for the cellulitis.",
+    "why": "The critical management is ABCs, a normal saline bolus for hypotension, ruling out sepsis with antibiotic coverage, vasopressors as needed, sending serum cortisol and ACTH, and giving hydrocortisone. He received 200 mg IV, then 50 mg every 6 hours, with antibiotics for the cellulitis.",
     "notes": [
-     "Fluids are part of the treatment and pressors often fail without cortisol.",
-     "He is hypoglycaemic. Insulin would be dangerous.",
-     "The crisis can kill before the result returns. Blood is drawn, then hydrocortisone is given.",
+     "",
+     "The slide gives a normal saline bolus for hypotension in adrenal crisis, not fluid restriction.",
+     "",
      ""
     ],
     "slides": [
@@ -1566,7 +1672,12 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 25
      }
     ],
-    "answer": 3
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "multi": true
    }
   ]
  },
@@ -1590,17 +1701,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "What mechanism explains her itching, hives and wheeze?",
     "options": [
-     "Type I hypersensitivity: after a first sensitising exposure, IgE on mast cells and basophils triggers degranulation and release of histamine and leukotrienes",
-     "Type I hypersensitivity, which needs no previous exposure and no IgE",
-     "Complement lysis of her red cells",
-     "A T lymphocyte reaction that takes several days to appear"
+     "Type I: IgE made at a first exposure sits on mast cells, which release histamine and leukotrienes next time",
+     "A delayed reaction: T lymphocytes primed at a first exposure release cytokines that cause swelling days later",
+     "An antibody reaction: IgE coats her red cells, and complement destroys them, which releases the histamine",
+     "A first-contact reaction: mast cells release histamine the first time they meet the drug, with no IgE involved"
     ],
-    "why": "Immediate hypersensitivity is IgE mediated and rapid. The first exposure sensitises, and a second exposure causes mast cell and basophil degranulation. Histamine and leukotrienes cause vasodilation, bronchospasm, itching and oedema, which matches her skin and chest. Her itchy palms two months earlier came after the same drug, so she had met it before.",
+    "why": "Immediate hypersensitivity is IgE mediated and rapid. The first exposure sensitises, and a second exposure causes mast cell and basophil degranulation. Histamine and leukotrienes cause vasodilation, bronchospasm, itching and oedema, which matches her skin and chest. In the report, her itchy palms two months earlier had followed the same diclofenac tablet, so she had met the drug before.",
     "notes": [
      "",
-     "Sensitisation with IgE production comes first. Without it there is no type I reaction.",
-     "Complement lysis does not explain urticaria and bronchospasm.",
-     "Her reaction came within minutes to hours, not days."
+     "Type I is rapid, within minutes, and the slide lists urticaria and anaphylaxis as examples. Her reaction came within about an hour.",
+     "In type I, IgE sits on mast cells and basophils, which degranulate. Red cells are not the target.",
+     "The slide says the first exposure sensitises by making IgE. Degranulation comes on the second exposure."
     ],
     "slides": [
      {
@@ -1614,17 +1725,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Her supine pressure is 200/100 mmHg. Does that exclude anaphylaxis?",
     "options": [
-     "No: she has skin and respiratory signs, and her postural dizziness points to the circulation, so it is anaphylaxis needing adrenaline",
-     "Yes: anaphylaxis always causes low blood pressure",
-     "No, but adrenaline is forbidden whenever the blood pressure is high",
-     "Yes: without loss of consciousness it is only a mild allergy"
+     "No, skin and respiratory signs with postural dizziness make this anaphylaxis",
+     "Yes, because hypotension is required for anaphylaxis, so 200/100 mmHg excludes it",
+     "No, but her high pressure points to a hypertensive crisis as the cause of the dizziness",
+     "Yes, because without loss of consciousness her signs fit a mild skin allergy"
     ],
-    "why": "Anaphylaxis is a severe acute allergic reaction involving several systems: skin, respiratory, gastrointestinal, cardiovascular and neurological. She has urticaria and oedema, cough, dyspnoea and rhonchi, and postural dizziness. Hypotension and shock are possible signs, not a requirement. Here adrenaline was withheld, and she later collapsed when she sat up.",
+    "why": "Anaphylaxis is a severe acute allergic reaction involving several systems: skin, respiratory, gastrointestinal, cardiovascular and neurological. She has urticaria and oedema, cough, dyspnoea and rhonchi, and postural dizziness. Hypotension and shock are possible signs, not a requirement.",
     "notes": [
      "",
-     "The word always is wrong. This case shows a supine pressure can be high.",
-     "The slide gives IM adrenaline without delay as the immediate treatment, with no exception for a high blood pressure.",
-     "Loss of consciousness is one possible sign, not a requirement."
+     "The slide lists hypotension as one possible sign among skin, respiratory, digestive and neurological signs, not as a requirement.",
+     "Her urticaria, oedema and bronchospasm are anaphylaxis signs on the slide, and her dizziness is postural, a circulatory sign.",
+     "Loss of consciousness is one possible sign, not a requirement. Skin plus respiratory signs already make a severe reaction."
     ],
     "slides": [
      {
@@ -1638,16 +1749,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "What is the immediate first-line treatment of anaphylaxis in the lecture?",
     "options": [
-     "IV corticosteroid alone",
-     "Inhaled salbutamol alone",
-     "Oral antihistamine and observation",
+     "Intravenous corticosteroid in the arm without delay",
+     "Inhaled salbutamol repeated every 20 minutes",
+     "Oral antihistamine first, then observation at home",
      "Intramuscular adrenaline in the thigh without delay"
     ],
-    "why": "Immediate treatment is intramuscular adrenaline in the thigh without delay, the supine position with legs elevated, then oxygen, fluids, antihistamines and corticosteroids, with monitoring in hospital. Antihistamines and steroids are adjuncts. She received 0.5 mg IM, repeated twice 5 minutes apart.",
+    "why": "Immediate treatment is intramuscular adrenaline in the thigh without delay, the supine position with legs elevated, then oxygen, fluids, antihistamines and corticosteroids, with monitoring in hospital. Antihistamines and steroids are adjuncts. In the report, adrenaline was withheld at first because of her high pressure. After her pressure fell on sitting up, she received 0.5 mg IM, repeated twice 5 minutes apart.",
     "notes": [
      "The slide lists corticosteroids after adrenaline, as add-ons, not as first line.",
-     "Salbutamol did not help her at home, and it is not on the slide as anaphylaxis treatment.",
-     "The slide lists antihistamines after adrenaline, as add-ons. She took one at home and still got worse.",
+     "Salbutamol is not on the slide as anaphylaxis treatment. It did not help her at home.",
+     "The slide lists antihistamines after adrenaline, as add-ons, and asks for hospital monitoring. She took one at home and still got worse.",
      ""
     ],
     "slides": [
@@ -1662,17 +1773,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why did her blood pressure collapse when she sat up?",
     "options": [
-     "Sitting raised her venous return too much",
-     "Sitting up is the recommended position, so the drop must be from another cause",
-     "Mediators cause vasodilation and capillary leak, so blood pools and a relative hypovolaemia appears, which gravity unmasks when upright",
-     "Her heart rate fell to zero on sitting"
+     "Mediators constrict vessels and raise SVR, so sitting up makes the heart pump against too much resistance",
+     "Mediators cause bronchospasm, so less oxygen reaches the heart muscle, and the pressure falls on sitting",
+     "Vasodilation and capillary leak make blood pool, so sitting up returns even less blood to the heart",
+     "Mediators depress the heart muscle, so contractility fails, and sitting up unmasks the weakened pump"
     ],
-    "why": "Anaphylactic shock is distributive: vasodilation and capillary leak lower SVR, blood pools and relative hypovolaemia follows. Upright, less blood returns to the heart. This is why the patient is kept supine with legs elevated, and why her pressure recovered once she was laid down and given adrenaline and fluid.",
+    "why": "Anaphylactic shock is distributive: vasodilation and capillary leak lower SVR, blood pools and relative hypovolaemia follows. Upright, less blood returns to the heart. This is why the patient is kept supine with legs elevated. In the report she was laid back down with her legs elevated and given IM adrenaline and a fluid bolus, and her postural symptoms resolved.",
     "notes": [
-     "Sitting lowers venous return from the legs, it does not raise it.",
-     "The lecture places the patient supine with legs elevated, not sitting.",
+     "Anaphylactic shock is distributive, with vasodilation and a low SVR, not vasoconstriction.",
+     "The slides explain anaphylactic shock by vasodilation and capillary leak with pooling, not by bronchospasm.",
      "",
-     "She stayed in a perfusing rhythm."
+     "Anaphylactic shock is distributive, a problem of vessel tone and leak. A failing pump is cardiogenic shock."
     ],
     "slides": [
      {
@@ -1689,43 +1800,43 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/fa-immune/35.jpg",
       "lec": "Immune function",
       "n": 35
+     },
+     {
+      "src": "files/slides/fa-cardiovascular-26/31.jpg",
+      "lec": "Cardiovascular function: shock",
+      "n": 31
      }
     ],
     "answer": 2
    },
    {
-    "q": "Which statements about treating her shock are correct?",
+    "q": "Which haemodynamic fingerprint does the lecture give for her type of shock?",
     "options": [
-     "Adrenaline is the vasoactive drug of choice in anaphylaxis",
-     "Removing the allergen is part of fixing the cause",
-     "Fluids are given because the vessels are too wide and blood pools",
-     "Her SVR is expected to be high, as in hypovolemic shock"
+     "Cardiac output low, CVP low, SVR high, cold skin",
+     "Cardiac output low, CVP high, SVR high, cold skin",
+     "Cardiac output high, CVP low, SVR low, warm skin",
+     "Cardiac output low, CVP high, SVR low, warm skin"
     ],
-    "why": "For distributive shock the lecture gives fluids plus a vasopressor, with adrenaline in anaphylaxis, and fixing the cause means removing the allergen. Only distributive shock has a low SVR, which is the opposite of hypovolemic shock.",
+    "why": "Anaphylactic shock is distributive. Its fingerprint is a cardiac output that is normal or high, a low or normal preload, a low SVR and warm skin early. Only distributive shock has a low SVR. The other types have a low cardiac output and a high SVR as the body compensates, with cold skin.",
     "notes": [
+     "That is the hypovolemic pattern, the empty tank.",
+     "That is the cardiogenic or obstructive pattern, with blood backing up.",
      "",
-     "",
-     "",
-     "Distributive shock is the only type with a low SVR."
+     "Only distributive shock has a low SVR and warm skin, and its CVP is low or normal, with a cardiac output that is normal or high."
     ],
     "slides": [
-     {
-      "src": "files/slides/fa-cardiovascular-26/41.jpg",
-      "lec": "Cardiovascular function: shock",
-      "n": 41
-     },
      {
       "src": "files/slides/fa-cardiovascular-26/32.jpg",
       "lec": "Cardiovascular function: shock",
       "n": 32
+     },
+     {
+      "src": "files/slides/fa-cardiovascular-26/36.jpg",
+      "lec": "Cardiovascular function: shock",
+      "n": 36
      }
     ],
-    "answers": [
-     0,
-     1,
-     2
-    ],
-    "multi": true
+    "answer": 2
    }
   ]
  },
@@ -1746,18 +1857,18 @@ SINA.cases = (SINA.cases || []).concat([
   "dx": "Massive intentional paracetamol overdose of 50 g. Oral N-acetylcysteine started about 6 hours after ingestion, 140 mg/kg then 70 mg/kg every 4 hours for 3 days, and she never developed liver failure.",
   "qs": [
    {
-    "q": "Her liver enzymes are normal on day 1. What should the team conclude?",
+    "q": "She reaches the emergency department about 4 hours after swallowing the tablets. In drug-induced liver injury, what does the lecture say helps prevent progression to hepatitis or liver failure?",
     "options": [
-     "She is safe, because normal ALT and AST prove no toxic dose was taken",
-     "Paracetamol rarely harms the liver",
-     "Enzymes always rise within the first hour after an overdose",
-     "Nothing reassuring: she is at risk after a 50 g ingestion, and the lecture says to act as quickly as possible to prevent progression to hepatitis or liver failure"
+     "Waiting for ALT and AST to rise so that the liver injury is confirmed first",
+     "Giving corticosteroids early to damp the immune attack on drug adducts",
+     "Listing her for liver transplantation before any other treatment is tried",
+     "Recognising the offending drug and removing it as quickly as possible"
     ],
-    "why": "Acetaminophen overdose is the most common cause of drug-induced liver injury, and recognising the drug and acting as quickly as possible helps prevent progression to hepatitis or liver failure. NAC is given to all individuals at risk, so treatment does not wait for the enzymes to rise. In this report early NAC was followed by normal liver tests throughout.",
+    "why": "Drug-induced liver injury is common, and acetaminophen overdose, accidental or intentional, remains its most common cause. Recognition and removal of the offending agent as quickly as possible can help prevent progression to hepatitis or liver failure. The specific therapy for acetaminophen is N-acetylcysteine, and liver transplantation is the last resort. In this report early NAC was followed by normal liver tests throughout.",
     "notes": [
-     "Normal early enzymes do not exclude a toxic ingestion of 50 g.",
-     "It is the most common cause of drug-induced liver injury.",
-     "Her own enzymes were normal about 4 hours after ingestion, so this is wrong, and the word always is too strong.",
+     "The slide stresses speed: recognise and remove the drug as quickly as possible, not after the enzymes rise.",
+     "The slides give N-acetylcysteine as the specific therapy for acetaminophen, not corticosteroids.",
+     "Transplantation is on the slide after the specific therapy with NAC, not before any other treatment.",
      ""
     ],
     "slides": [
@@ -1777,16 +1888,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why does she receive N-acetylcysteine even though her liver tests are normal?",
     "options": [
-     "NAC is only for patients with encephalopathy",
-     "NAC is given to protect the kidneys, not the liver",
-     "NAC is only given once the INR rises",
-     "NAC is the antidote and is given to all individuals at risk for hepatotoxicity, and 50 g puts her at high risk"
+     "NAC is a liver support drug, kept for when encephalopathy shows that the liver is failing",
+     "NAC protects the kidneys rather than the liver, and 50 g puts her kidneys at high risk",
+     "NAC is the antidote, and it is started once the INR rises, the first sign of liver damage",
+     "NAC is the antidote, given to everyone at risk of liver injury, before any damage appears"
     ],
     "why": "NAC is the antidote for acetaminophen intoxication and is given to all individuals at risk of hepatotoxicity. Its use is also indicated when there is a history of ingestion and any evidence of liver injury, but at-risk patients like her are treated before injury appears.",
     "notes": [
-     "Encephalopathy is a late sign of liver failure.",
-     "NAC protects the liver as the antidote to acetaminophen.",
-     "Waiting for the INR to rise means waiting for the damage the drug is meant to prevent.",
+     "The slide calls NAC the antidote for acetaminophen and gives it to all at risk, long before encephalopathy.",
+     "The slide calls NAC the antidote for acetaminophen and gives it to those at risk of hepatotoxicity, so it protects the liver.",
+     "The slide gives NAC to all individuals at risk. Waiting for the INR means waiting for the damage NAC is meant to prevent.",
      ""
     ],
     "slides": [
@@ -1801,10 +1912,10 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which of her results are true tests of liver function rather than of liver damage?",
     "options": [
-     "Albumin",
+     "Serum albumin",
      "Prothrombin time or INR",
-     "ALT",
-     "AST"
+     "Alanine aminotransferase, ALT",
+     "Aspartate aminotransferase, AST"
     ],
     "why": "The true tests of liver function are PT and albumin: albumin is made only in the liver and most clotting factors are made there, so they reflect synthesis. ALT and AST leak from damaged hepatocytes and measure injury, not function. Her PT of 83% and albumin of 44 g/L show intact synthesis.",
     "notes": [
@@ -1835,14 +1946,14 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "By which mechanisms can drugs injure hepatocytes in the lecture?",
     "options": [
      "Activation of the immune system against drug adducts",
-     "Direct blockage of the portal vein by the drug",
-     "Mitochondrial dysfunction with less ATP and more reactive oxygen species",
+     "Ammonia accumulation inside the hepatocytes",
+     "Mitochondrial dysfunction with less ATP",
      "A toxic metabolite produced by cytochrome P450"
     ],
     "why": "The lecture gives three mechanisms of hepatotoxicity: toxic metabolite, mitochondrial dysfunction and immune alteration. The liver's cytochrome P450 enzymes can bioactivate drugs, and drug adducts on the cell surface can be attacked by cytolytic T cells. Apoptotic pathways are also activated.",
     "notes": [
      "",
-     "Drugs do not injure the liver by blocking the portal vein.",
+     "Ammonia is a product of protein breakdown that the liver turns into urea. It is not among the mechanisms of drug hepatotoxicity on the slides.",
      "",
      ""
     ],
@@ -1866,6 +1977,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/fa-digestive/18.jpg",
       "lec": "Digestive and nutrition function",
       "n": 18
+     },
+     {
+      "src": "files/slides/fa-digestive/19.jpg",
+      "lec": "Digestive and nutrition function",
+      "n": 19
      }
     ],
     "answers": [
@@ -1878,17 +1994,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Had she developed acute liver failure, why could she have become confused and comatose?",
     "options": [
-     "Bilirubin is the only toxin that reaches the brain",
-     "Paracetamol directly blocks the blood brain barrier",
-     "The failing liver cannot turn ammonia into urea, and high ammonia makes astrocytes swell, causing cerebral oedema",
-     "Low albumin raises intracranial pressure by itself"
+     "The liver fails to make albumin, and the fall in oncotic pressure floods the brain tissue with plasma",
+     "The liver fails to clear bilirubin, and bilirubin builds up in the neurons, so they stop firing normally",
+     "Ammonia is no longer turned into urea, and it makes astrocytes swell, causing cerebral oedema",
+     "Paracetamol itself crosses into the brain and blocks the neurons directly, before the liver has failed"
     ],
     "why": "The liver converts ammonia from protein breakdown into urea. In acute liver failure hyperammonaemia leads to glutamine accumulation and astrocyte swelling, together with inflammation, cerebral vasodilation and barrier changes, so cerebral oedema follows. Monitoring for cerebral oedema is part of the take-home message.",
     "notes": [
-     "Ammonia is the key toxin in the slide. The word only is wrong.",
-     "The barrier alteration comes from the liver failure state, not from paracetamol acting directly.",
+     "The slide builds brain oedema in ALF on ammonia, inflammation, barrier changes and vasodilation. Low albumin is not among them.",
+     "The slide builds the brain problem in ALF on ammonia, glutamine and astrocyte swelling leading to cerebral oedema, not on bilirubin.",
      "",
-     "Low albumin causes fluid shifts, but it is not the cause of brain oedema in ALF."
+     "The slide puts the brain changes in the liver failure state, through ammonia and inflammation, not in a direct effect of paracetamol."
     ],
     "slides": [
      {
@@ -1930,16 +2046,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "His systolic pressure is 100 mmHg. How do you know he is in shock?",
     "options": [
-     "His shock index is 0.77, which is normal",
-     "Shock is only diagnosed once the systolic pressure falls below 70 mmHg",
-     "He is not in shock, because the systolic pressure is above 90 mmHg",
-     "His shock index is 130 divided by 100, about 1.3, and above 1 means significant blood loss even with a normal looking systolic pressure"
+     "His shock index is 130 divided by 100, about 1.3, but a value above 2 is needed to mean significant blood loss",
+     "His systolic pressure is above 90 mmHg, and shock is diagnosed once the systolic falls below that value",
+     "His shock index is 100 divided by 130, about 0.77, which is close to normal, so his blood loss must be minor",
+     "His shock index is 130 divided by 100, about 1.3, and above 1 means significant loss even with a normal SBP"
     ],
     "why": "The shock index is HR divided by SBP, normally 0.5 to 0.7, and above 1 it means significant blood loss even with a normal SBP. Here it is about 1.3. A normal blood pressure does not exclude shock: look at heart rate, shock index, skin, urine and mental status.",
     "notes": [
-     "That is SBP divided by HR, the wrong way round.",
-     "Waiting for marked hypotension means waiting for decompensation.",
-     "A systolic pressure above 90 does not exclude shock. Compensation keeps the pressure, not the flow.",
+     "The slide sets the threshold at 1: above 1 means significant blood loss, even with a normal SBP.",
+     "A normal blood pressure does not exclude shock. Compensation keeps the pressure, not the flow.",
+     "The shock index is HR divided by SBP, not SBP divided by HR.",
      ""
     ],
     "slides": [
@@ -1959,17 +2075,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "What drives his heart rate of 130?",
     "options": [
-     "Blood in the stomach directly stimulates the sinus node",
-     "Increased vagal tone during vomiting",
-     "The baroreceptors in the carotid sinus and aortic arch fire less, so sympathetic output rises and vagal output falls",
-     "Low haemoglobin slows conduction through the AV node"
+     "Falling pressure makes the baroreceptors fire more, which speeds the sinus node directly through the vagus",
+     "Blood in the stomach stimulates the sinus node directly, so the rate rises without any reflex",
+     "As pressure falls the baroreceptors fire less, raising sympathetic output and lowering vagal output",
+     "Low haemoglobin is sensed by chemoreceptors, which drive the heart faster to carry more oxygen"
     ],
     "why": "Blood loss lowers venous return, stroke volume and arterial pressure. The baroreceptors fire less, sympathetic output rises and vagal output falls, giving tachycardia, more contractility, arteriolar constriction and venoconstriction. MAP is preserved at the cost of skin, gut and kidney flow.",
     "notes": [
-     "The stimulus is the fall in pressure sensed by baroreceptors, not blood in the stomach.",
-     "Vagal tone falls in the baroreflex. More vagal tone would slow the heart.",
+     "The slide shows the baroreceptors firing less when pressure falls, and vagal output falling. More vagal output would slow the heart.",
+     "The slide explains the tachycardia by the baroreflex, a fall in pressure sensed by the baroreceptors.",
      "",
-     "A slower AV node would lower the rate, not raise it."
+     "The slides explain the tachycardia of haemorrhage by the baroreflex, sensing a fall in pressure, not by chemoreceptors."
     ],
     "slides": [
      {
@@ -1986,19 +2102,19 @@ SINA.cases = (SINA.cases || []).concat([
     "answer": 2
    },
    {
-    "q": "With the slide formula, his MAP is about 55 plus one third of 45. Why does that number matter?",
+    "q": "His blood pressure is 100/55 mmHg. Using the formula on the slide, what is his MAP, and why does it matter?",
     "options": [
-     "It is about 50 mmHg, so he is already in cardiac arrest",
-     "It is about 70 mmHg, close to the 65 mmHg below which kidneys and brain lose their autoregulation",
-     "It is about 100 mmHg, so organ perfusion is guaranteed",
-     "MAP is irrelevant in haemorrhage, only the systolic counts"
+     "About 70 mmHg, but autoregulation is lost only below a MAP of 40, so this is still safe",
+     "About 70 mmHg, close to the 65 mmHg below which kidney and brain autoregulation is lost",
+     "About 78 mmHg, the average of systolic and diastolic, safely above any autoregulation limit",
+     "About 85 mmHg, systolic minus a third of the pulse pressure, well above any danger level"
     ],
-    "why": "MAP is about DBP plus a third of the pulse pressure: 55 plus 15 gives about 70 mmHg. Below a MAP of about 65 mmHg the kidneys and brain lose their autoregulation. With ongoing bleeding he is close to decompensation.",
+    "why": "MAP is about DBP plus a third of the pulse pressure: 55 plus a third of 45, so 55 plus 15, about 70 mmHg. Below a MAP of about 65 mmHg the kidneys and brain lose their autoregulation. With ongoing bleeding he is close to decompensation.",
     "notes": [
-     "The calculation gives about 70, not 50, and he has a pulse.",
+     "The slide puts the autoregulation threshold at a MAP of about 65 mmHg, not 40.",
      "",
-     "The calculation gives about 70, not 100.",
-     "MAP is the pressure that perfuses the organs."
+     "The slide formula is diastolic plus a third of the pulse pressure, not the average of the two pressures.",
+     "The slide formula starts from the diastolic, 55 plus 15, not from the systolic."
     ],
     "slides": [
      {
@@ -2013,15 +2129,15 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "Which belong in the first hour of management of a massive upper GI bleed?",
     "options": [
      "Intubation if he keeps vomiting blood or his GCS falls",
-     "Tranexamic acid",
-     "Blood early, with crystalloid only in small boluses while blood arrives",
+     "Tranexamic acid to slow the bleeding while blood arrives",
+     "Blood early, with crystalloid only in small boluses",
      "Two large-bore IV lines, labs and crossmatch",
      "High-dose IV proton pump inhibitor"
     ],
     "why": "The first steps are call for help and the massive haemorrhage protocol, protect the airway, two large-bore IVs or intraosseous access, labs and crossmatch, blood early with little crystalloid, high-dose IV PPI, then endoscopy after resuscitation. Tranexamic acid is not recommended: no benefit on bleeding or death, and more thrombosis in the HALT-IT trial.",
     "notes": [
      "",
-     "Not recommended. The HALT-IT trial showed no benefit and more thrombosis.",
+     "Not recommended. The HALT-IT trial showed no benefit on bleeding or death, and more thrombosis.",
      "",
      "",
      ""
@@ -2045,17 +2161,17 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "The endoscopist finds a spurting ulcer. Which statements are correct?",
     "options": [
      "Testing and treating H. pylori helps prevent recurrence",
-     "High-dose PPI keeps the clot stable by raising gastric pH",
+     "Embolization or surgery is the next step if endoscopic hemostasis fails",
      "A spurting vessel is high risk for rebleeding",
-     "Endoscopy should always be done before any resuscitation",
+     "Endoscopy comes first, before any resuscitation is started",
      "Clips or thermal coagulation are used, never adrenaline injection alone"
     ],
-    "why": "An ulcer with a visible or spurting vessel, Forrest Ia to IIa, is at high risk of rebleeding. It is treated with clips or thermal coagulation, often with adrenaline, never adrenaline alone. PPI keeps the clot stable at a higher gastric pH, and H. pylori is tested and treated. He was treated for H. pylori.",
+    "why": "An ulcer with a visible or spurting vessel, Forrest Ia to IIa, is at high risk of rebleeding. It is treated with clips or thermal coagulation, often with adrenaline, never adrenaline alone. If endoscopic hemostasis fails, embolization or surgery follows, and H. pylori is tested and treated. In the report, powder spray failed and an over-the-scope clip stopped the bleeding, and he was treated for H. pylori.",
     "notes": [
      "",
      "",
      "",
-     "Endoscopy comes after resuscitation, sooner only if unstable despite it. The word always is wrong.",
+     "Endoscopy comes after resuscitation, sooner only if the patient is unstable despite it.",
      ""
     ],
     "slides": [
@@ -2100,16 +2216,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "There is no wheeze over his chest. What does that mean?",
     "options": [
-     "Asthma is excluded, since asthma always wheezes",
-     "The lungs are full of fluid, so this is pulmonary oedema",
-     "The bronchospasm has resolved and he is improving",
-     "A silent chest means so little air moves that no sound is made, a sign of exhaustion and imminent arrest"
+     "A silent chest means the airways are full of fluid so no wheeze is made, a sign of pulmonary oedema",
+     "A silent chest means so little air moves that no sound is made, a sign of a mild attack that will soon pass",
+     "A silent chest means the bronchospasm has eased so no sound is made, a sign that he is improving",
+     "A silent chest means so little air moves that no sound is made, a sign of exhaustion near arrest"
     ],
     "why": "A wheeze needs airflow. When too little air moves there is no more sound, so a silent chest is a life-threatening sign, together with drowsiness, exhaustion, cyanosis, bradycardia and hypotension. As he improved, breath sounds came back, and by the next morning wheezing filled both lungs.",
     "notes": [
-     "Asthma can be silent when airflow is minimal. The word always is wrong.",
      "Pulmonary oedema gives crackles. A silent chest means no airflow.",
-     "In the teaching case too, the wheeze vanished as she got worse, not better.",
+     "The slide lists a silent chest among the life-threatening signs of a severe attack, not a mild one.",
+     "The slides put a silent chest among the life-threatening signs. In the teaching case too, the wheeze vanished as she got worse, not better.",
      ""
     ],
     "slides": [
@@ -2122,6 +2238,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/fa-case-dyspnea/09.jpg",
       "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
       "n": 9
+     },
+     {
+      "src": "files/slides/fa-case-dyspnea/61.jpg",
+      "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
+      "n": 61
      }
     ],
     "answer": 3
@@ -2129,24 +2250,19 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "How do you read his PaCO2 of 118 mmHg and pH of 6.98?",
     "options": [
-     "Acute hypercapnia from too little alveolar ventilation, causing respiratory acidosis, the stage of exhaustion",
-     "A metabolic acidosis with full respiratory compensation",
-     "A normal gas for an asthma attack",
-     "Hyperventilation with respiratory alkalosis, typical of an early attack"
+     "Too little alveolar ventilation lets CO2 build up, causing an acute respiratory acidosis",
+     "A metabolic acidosis from the arrest, with breathing that compensates by raising PaCO2",
+     "Extra CO2 production from a fever, with normal ventilation, causing a respiratory acidosis",
+     "Too much alveolar ventilation washes CO2 out, causing an acute respiratory alkalosis"
     ],
-    "why": "Early in an attack PaCO2 is low from hyperventilation. A normal PaCO2 is already a warning and a rising PaCO2 means exhaustion. PaCO2 mirrors alveolar ventilation, and acute hypercapnia above 45 mmHg causes respiratory acidosis.",
+    "why": "PaCO2 mirrors alveolar ventilation: a high PaCO2 means not enough ventilation. Acute hypercapnia above 45 mmHg causes respiratory acidosis. In an asthma attack PaCO2 is low early from hyperventilation, and a rising PaCO2 means the patient is tiring.",
     "notes": [
      "",
-     "Compensation for metabolic acidosis lowers PaCO2. His is very high.",
-     "A high PaCO2 in asthma is a danger sign, never normal.",
-     "That is the early stage, with a low PaCO2. His PaCO2 is very high."
+     "Respiratory compensation of a metabolic acidosis lowers PaCO2. His is very high.",
+     "The slide says extra CO2 production is a problem only if ventilation cannot increase, and a high PaCO2 means not enough ventilation.",
+     "Hyperventilation lowers PaCO2 and gives an alkalosis. His PaCO2 is very high and his pH low."
     ],
     "slides": [
-     {
-      "src": "files/slides/fa-case-dyspnea/22.jpg",
-      "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
-      "n": 22
-     },
      {
       "src": "files/slides/fa-respiratory/59.jpg",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
@@ -2156,6 +2272,16 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/fa-respiratory/30.jpg",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 30
+     },
+     {
+      "src": "files/slides/fa-respiratory/44.jpg",
+      "lec": "Respiratory function: hypoxaemia and hypercapnia",
+      "n": 44
+     },
+     {
+      "src": "files/slides/fa-case-dyspnea/22.jpg",
+      "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
+      "n": 22
      }
     ],
     "answer": 0
@@ -2163,16 +2289,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why are ventilator pressures of 45 to 60 cmH2O needed to push air in?",
     "options": [
-     "His chest wall is too compliant",
-     "Resistance doubles each time the radius halves",
-     "His lungs have too much surfactant",
-     "Bronchospasm, mucosal oedema and mucus narrow the bronchi, and resistance rises with the fourth power of the fall in radius"
+     "Loss of elastic recoil lets the small airways collapse, as in emphysema, so the lungs resist inflation",
+     "Fluid fills the alveoli and stiffens the lungs, as in pulmonary oedema, so each breath needs more pressure",
+     "Spasm, oedema and mucus narrow the bronchi, and resistance simply doubles each time the radius halves",
+     "Spasm, oedema and mucus narrow the bronchi, and halving the radius multiplies resistance by 16"
     ],
     "why": "Three mechanisms narrow the bronchus: smooth muscle contraction, inflammation with oedema and thick mucus plugs. Resistance is proportional to 1 over the radius to the fourth power: halve the radius and resistance is multiplied by 16. A small change in radius gives a big change in resistance.",
     "notes": [
-     "A compliant chest wall makes inflation easier, not harder.",
-     "Halving the radius multiplies resistance by 16, not 2. Doubling the length doubles it.",
-     "Surfactant lowers surface tension and helps inflation.",
+     "Loss of radial traction is the COPD mechanism. An asthma attack narrows the airways by bronchospasm, oedema and mucus.",
+     "A stiff lung from pulmonary oedema is a compliance problem with crackles. His asthma raises airway resistance.",
+     "Halving the radius multiplies resistance by 16, not 2.",
      ""
     ],
     "slides": [
@@ -2190,6 +2316,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/fa-respiratory/24.jpg",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 24
+     },
+     {
+      "src": "files/slides/fa-respiratory/19.jpg",
+      "lec": "Respiratory function: hypoxaemia and hypercapnia",
+      "n": 19
      }
     ],
     "answer": 3
@@ -2197,17 +2328,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why is getting the air out even harder than getting it in during a severe attack?",
     "options": [
-     "Expiration needs no pressure gradient",
-     "In expiration pleural pressure becomes positive and squeezes the narrowed airways, so air is trapped and the lungs hyperinflate",
-     "The diaphragm contracts during expiration and blocks the bronchi",
-     "Inspiration is passive, so it never fails"
+     "In expiration the diaphragm contracts and presses on the narrowed bronchi, so air is trapped",
+     "In expiration the pleural pressure turns positive and squeezes the narrowed airways, so air is trapped",
+     "In inspiration pleural pressure turns positive and squeezes the narrowed airways, so air cannot enter",
+     "In expiration pleural pressure turns more negative and pulls the airways shut, so air is trapped"
     ],
     "why": "In inspiration negative pleural pressure pulls the airways open. In expiration the pressure turns positive and squeezes the narrowed airways, so air is trapped. Each breath starts before the last is fully exhaled, which flattens the diaphragm and raises the work of breathing.",
     "notes": [
-     "Air always flows from high to low pressure, in both phases.",
+     "The diaphragm contracts during inspiration. Normal expiration is passive.",
      "",
-     "The diaphragm contracts during inspiration.",
-     "Inspiration is the active phase. Normal expiration is the passive one."
+     "In inspiration pleural pressure is negative and pulls the airways open. Expiration is the difficult phase.",
+     "In expiration pleural pressure becomes positive. Negative pleural pressure pulls the airways open."
     ],
     "slides": [
      {
@@ -2226,17 +2357,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "His drug history lists salbutamol and theophylline, with no inhaled corticosteroid mentioned. Which lesson from the case studies applies?",
     "options": [
-     "Inflammation plays no part in asthma",
-     "Asthma is chronic airway inflammation, so the next attack is prevented with an inhaled corticosteroid, never salbutamol alone",
-     "Antibiotics should be taken daily to prevent attacks",
-     "Salbutamol alone is enough as long as it is used often"
+     "Asthma is chronic airway inflammation, so the next attack is prevented with salbutamol alone",
+     "Asthma is chronic airway inflammation, so an inhaled corticosteroid prevents the next attack",
+     "Asthma is chronic airway infection, so the next attack is prevented with a daily antibiotic",
+     "Asthma is chronic bronchospasm, so the next attack is prevented with salbutamol used more often"
     ],
     "why": "Asthma is chronic airway inflammation with bronchial hyperresponsiveness. Salbutamol relieves the early bronchospasm but corticosteroids are needed to turn off the inflammation, oedema and mucus. The lecture ends with this rule: an inhaled corticosteroid, never salbutamol alone.",
     "notes": [
-     "Inflammation is at the heart of asthma.",
+     "The slide ends with an inhaled corticosteroid, never salbutamol alone.",
      "",
-     "Routine antibiotics are listed among things not to give.",
-     "Frequent reliever use treats symptoms and leaves the inflammation untreated."
+     "Asthma is inflammation, not infection, and routine antibiotics are listed among things not to give.",
+     "The slide defines asthma as chronic airway inflammation with hyperresponsiveness. Frequent reliever use leaves the inflammation untreated."
     ],
     "slides": [
      {
@@ -2279,17 +2410,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Her SpO2 is 100%, yet she breathes fast. What is the breathing doing?",
     "options": [
-     "She is hypoxaemic despite the normal SpO2",
-     "It is Kussmaul breathing: chemoreceptors stimulated by the metabolic acidosis drive deep, fast breathing that lowers PaCO2",
-     "Fast breathing raises her PaCO2 to correct the pH",
-     "Her lungs are failing, which is why she breathes fast"
+     "Pulmonary oedema: fluid in the alveoli stiffens the lungs, so she takes rapid, shallow breaths",
+     "Kussmaul breathing: chemoreceptors sense the acidosis and drive deep breaths that lower PaCO2",
+     "Panic breathing: anxiety drives fast, shallow breathing, which causes a respiratory alkalosis",
+     "Cheyne Stokes breathing: a delayed feedback loop makes breathing grow and fade, with pauses between"
     ],
     "why": "In metabolic acidosis chemoreceptors are stimulated and drive deep, fast breathing that lowers PaCO2, here to 18.4. The lungs are normal, as in the third patient of the dyspnoea session: a normal SpO2 and a clear chest do not exclude a severe disease.",
     "notes": [
-     "A SpO2 of 100% on room air does not suggest hypoxaemia.",
+     "Pulmonary oedema lowers SpO2 and gives crackles. In DKA the lungs are normal and the breathing is deep.",
      "",
-     "Hyperventilation lowers PaCO2. It does not raise it.",
-     "Her SpO2 is 100%. The lungs are not the problem."
+     "Hyperventilation from panic gives a respiratory alkalosis. Her pH of 6.75 is a severe acidosis.",
+     "Cheyne Stokes breathing comes with heart failure or stroke. Metabolic acidosis gives deep, fast Kussmaul breathing."
     ],
     "slides": [
      {
@@ -2306,6 +2437,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/fa-case-dyspnea/62.jpg",
       "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
       "n": 62
+     },
+     {
+      "src": "files/slides/fa-respiratory/30.jpg",
+      "lec": "Respiratory function: hypoxaemia and hypercapnia",
+      "n": 30
      }
     ],
     "answer": 1
@@ -2313,16 +2449,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Her glucose is 472 mg/dL. Why are her cells nonetheless starving?",
     "options": [
-     "Glucagon is missing, so glucose cannot be released",
-     "Her ketones come from eating too much fat",
-     "Glucose above 400 mg/dL is toxic to mitochondria",
-     "Without insulin glucose cannot enter the cells, so fatty acids are used and turned into ketones"
+     "Excess somatostatin blocks glucose uptake by the cells, so they switch to burning protein",
+     "Very high glucose poisons the mitochondria, so the cells cannot use the sugar they take up",
+     "Without glucagon, glucose stays locked in the liver stores, so the cells cannot be fed",
+     "Without insulin, glucose cannot enter the cells, so they burn fatty acids and make ketones"
     ],
     "why": "Despite a high blood glucose in DKA, cells starve because there is no insulin to let glucose in. Insulin normally inhibits lipolysis and fatty acid oxidation, so without it fatty acids are released and turned into keto acids, which causes the acidosis.",
     "notes": [
-     "Glucagon mobilises glucose into the blood. The missing hormone in DKA is insulin.",
-     "Ketones come from her own fat stores mobilised by insulin lack.",
-     "The problem is lack of insulin for glucose entry, not glucose toxicity.",
+     "Somatostatin inhibits the secretion of insulin and glucagon. The slide puts the starvation down to the lack of insulin, and fatty acids are burned.",
+     "The slide explains the starvation by the lack of insulin for glucose uptake, not by glucose toxicity.",
+     "Glucagon mobilises glucose into the blood, and her blood glucose is high. The missing hormone in DKA is insulin.",
      ""
     ],
     "slides": [
@@ -2347,17 +2483,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why is she dehydrated, with thirst, frequent urination and a capillary refill of 4 to 5 seconds?",
     "options": [
-     "Glucose spills into the urine and causes an osmotic diuresis, which loses water and electrolytes",
-     "Insulin deficiency closes the collecting ducts to water",
-     "Ketones block ADH release",
-     "She has been drinking too little only because of vomiting"
+     "Glucose spilling into the urine causes an osmotic diuresis, which loses water and electrolytes",
+     "Insulin deficiency closes the collecting ducts to water, which loses water through the urine",
+     "Ketones block ADH release from the pituitary, which loses water through a dilute urine",
+     "Fast breathing and sweating lose water through the lungs and skin, which is the main loss"
     ],
     "why": "Hyperglycaemia spills glucose into the urine and causes an osmotic diuresis, leading to dehydration and electrolyte derangements. Vomiting adds to the losses. Polyuria and polydipsia are the classic symptoms of hyperglycaemia.",
     "notes": [
      "",
-     "Insulin deficiency does not act on the collecting ducts.",
-     "The mechanism is osmotic diuresis, not ADH blockade.",
-     "Vomiting adds losses, but the main cause is osmotic diuresis. The word only is wrong."
+     "The slide gives osmotic diuresis as the mechanism. Insulin deficiency is not said to act on the collecting ducts.",
+     "The slide gives osmotic diuresis from urinary glucose as the mechanism, not ADH blockade.",
+     "The slide puts the main loss in the urine, through osmotic diuresis, which fits her frequent urination."
     ],
     "slides": [
      {
@@ -2377,15 +2513,15 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "What are the first treatment priorities for her DKA?",
     "options": [
      "Give IV insulin",
-     "Give a large bolus of hypotonic fluid as fast as possible",
-     "Watch closely for cerebral oedema",
+     "Withhold potassium, since the acidosis has raised her serum potassium",
+     "Monitor her clinical state and laboratory values closely",
      "Replace water and salt with IV fluids",
      "Avoid hypokalaemia by monitoring and replacing potassium"
     ],
-    "why": "DKA is treated by replacing water and salt, IV insulin, repairing electrolytes and avoiding hypokalaemia, with close monitoring and prevention of complications, including severe cerebral oedema. The acidosis shifts K+ out of cells while total body potassium is depleted, so hypokalaemia must be avoided.",
+    "why": "DKA is treated by replacing water and salt, IV insulin, repairing electrolytes and avoiding hypokalaemia, with close monitoring of the clinical state and laboratory values and prevention of complications. The acidosis shifts K+ out of cells while total body potassium is depleted, so hypokalaemia must be avoided.",
     "notes": [
      "",
-     "Hypotonic fluids worsen brain oedema, a known danger in DKA.",
+     "The acidosis shifts K+ out of cells, but total body potassium is depleted, and the slide asks to avoid hypokalaemia.",
      "",
      "",
      ""
@@ -2400,11 +2536,6 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/fa-endocrine/31.jpg",
       "lec": "Endocrine function: endocrine crises",
       "n": 31
-     },
-     {
-      "src": "files/slides/fa-neural-26/39.jpg",
-      "lec": "Neural function: intracranial pressure",
-      "n": 39
      }
     ],
     "answers": [
@@ -2418,17 +2549,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Her team suspected cerebral oedema and gave 3% saline and mannitol. How do these treatments work?",
     "options": [
-     "They lower plasma tonicity so water enters the brain cells",
-     "They destroy ketones in the brain",
-     "They raise the tonicity of the blood, so water moves from the brain into the vessels and brain oedema is reduced",
-     "They dilate cerebral arteries and raise cerebral blood flow"
+     "They correct the ketoacidosis, so the acidosis that drives the oedema disappears",
+     "They stabilise the blood brain barrier, so less plasma leaks into the brain",
+     "They raise blood tonicity, so water is drawn out of the brain into the vessels",
+     "They decrease CSF production, so less fluid fills the ventricles and the skull"
     ],
     "why": "Mannitol and hypertonic saline create an osmotic gradient: fluid moves from the extracellular space of the brain to the intravascular space and the oedema is reduced. Serum sodium is monitored and euvolaemia maintained. In DKA, acidosis, dehydration and hypocapnia are among the drivers of cerebral oedema.",
     "notes": [
-     "That is the opposite: low plasma tonicity drives water into the brain.",
-     "They do not act on ketones.",
+     "The slide explains these drugs by an osmotic gradient. They do not act on the ketoacidosis.",
+     "Stabilising membranes and restoring barrier permeability is the action of steroids, not of mannitol or hypertonic saline.",
      "",
-     "Their action is osmotic, not vasodilating."
+     "Decreasing CSF production is the action of acetazolamide, not of mannitol or hypertonic saline."
     ],
     "slides": [
      {
@@ -2440,6 +2571,16 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/fa-endocrine/34.jpg",
       "lec": "Endocrine function: endocrine crises",
       "n": 34
+     },
+     {
+      "src": "files/slides/fa-neural-26/42.jpg",
+      "lec": "Neural function: intracranial pressure",
+      "n": 42
+     },
+     {
+      "src": "files/slides/fa-neural-26/43.jpg",
+      "lec": "Neural function: intracranial pressure",
+      "n": 43
      }
     ],
     "answer": 2
@@ -2505,17 +2646,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Months of headache, then a sudden collapse. How does the lecture explain this course?",
     "options": [
-     "ICP rises steadily in a straight line with every millilitre added",
-     "The skull is a fixed box: CSF and venous blood shift out to make room for the slowly growing lesions, and once that compensation is exhausted ICP rises steeply",
-     "Brain tissue is very compressible, so ICP rises only at the very end",
-     "The abscesses must have formed overnight"
+     "Brain tissue compressed to make room for the slowly growing lesions, and ICP rose in a straight line throughout",
+     "CSF and venous blood shifted out to make room for the slowly growing lesions, and once that ran out ICP rose steeply",
+     "Her arterial pressure fell after the fever, and the falling MAP is what pushed her ICP up so suddenly",
+     "The abscesses formed overnight, so a large volume appeared at once and ICP rose steeply with no time to compensate"
     ],
     "why": "Monro and Kellie: brain, blood and CSF fill a rigid box, and the volume change of each plus that of a mass must add up to zero. CSF and venous blood compensate at first, so the pressure stays near normal. When a process overwhelms this, ICP rises almost exponentially and the patient decompensates.",
     "notes": [
-     "The pressure volume curve is flat then steep, not linear.",
+     "The slide names CSF and venous blood as the compensating volumes, not brain tissue, and the curve is flat then steep, not a straight line.",
      "",
-     "CSF and venous blood are the compensating volumes, not brain tissue.",
-     "The history of headache for months shows the process was slow. Decompensation is what was sudden."
+     "ICP rises when volume is added to the fixed skull. A falling MAP lowers CPP, since CPP is MAP minus ICP, but it does not raise ICP.",
+     "Her months of headache show the process was slow. On the pressure volume curve, compensation hides a slow rise until it runs out."
     ],
     "slides": [
      {
@@ -2532,6 +2673,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/fa-neural-26/24.jpg",
       "lec": "Neural function: intracranial pressure",
       "n": 24
+     },
+     {
+      "src": "files/slides/fa-neural-26/19.jpg",
+      "lec": "Neural function: intracranial pressure",
+      "n": 19
      }
     ],
     "answer": 1
@@ -2539,17 +2685,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "She was given dexamethasone because of massive oedema around the lesions. Why do steroids help this kind of oedema?",
     "options": [
-     "Steroids help every type of brain oedema equally",
-     "Abscess oedema is mainly vasogenic, from a leaky blood brain barrier, and steroids restore normal membrane permeability",
-     "Steroids kill the bacteria in the abscess",
-     "Abscess oedema is cytotoxic, and steroids restart the Na+/K+ pumps"
+     "Abscess oedema is osmotic, from a low plasma sodium, and steroids bring the sodium back to normal",
+     "Abscess oedema is vasogenic, from a leaky barrier, and steroids restore normal permeability",
+     "Abscess oedema is interstitial, from blocked CSF outflow, and steroids reopen the CSF pathways",
+     "Abscess oedema is cytotoxic, from failed Na+/K+ pumps, and steroids restore the energy supply of cells"
     ],
     "why": "Vasogenic oedema results from an abnormally permeable blood brain barrier, with plasma leaking into the interstitium, and its causes include infection and inflammation. Steroids are beneficial in vasogenic oedema: they stabilise membranes and restore normal permeability. Cytotoxic oedema, from pump failure, is a different mechanism.",
     "notes": [
-     "The slide gives their benefit in vasogenic oedema, not in every type. The word every makes this wrong.",
+     "The slides list infection among the causes of vasogenic oedema, and steroids act by restoring membrane permeability, not on sodium.",
      "",
-     "Steroids are not antibiotics. She also received antibiotics.",
-     "Cytotoxic oedema comes from ischaemia and energy failure. Steroids do not target pump failure."
+     "The slides list infection among the causes of vasogenic oedema, and steroids act by restoring membrane permeability.",
+     "The slides list infection among the causes of vasogenic oedema. Cytotoxic oedema comes from ischaemia and energy failure."
     ],
     "slides": [
      {
@@ -2573,16 +2719,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "How does mannitol lower her intracranial pressure?",
     "options": [
-     "It increases CSF production",
-     "It removes the pus from the abscesses",
-     "It dilates cerebral vessels to raise blood flow",
-     "It creates an osmotic gradient so fluid moves from the extracellular space of the brain into the vessels"
+     "It decreases CSF production, so less fluid fills the ventricles and the rigid, closed skull",
+     "It reduces sympathetic activity and metabolic demand, so the swollen brain needs less oxygen",
+     "It stabilises membranes and restores barrier permeability, so less plasma leaks into the brain",
+     "It sets up an osmotic gradient that pulls fluid from the brain's extracellular space into the vessels"
     ],
     "why": "Mannitol produces an osmotic gradient: fluid moves from the extracellular to the intravascular space and brain oedema is reduced. By Monro and Kellie, reducing the volume of one component lowers ICP. Every treatment for raised ICP works on this principle.",
     "notes": [
-     "More CSF would raise ICP. Acetazolamide is the drug that reduces CSF production.",
-     "Only surgery removes the pus.",
-     "More cerebral blood volume would raise ICP.",
+     "Decreasing CSF production is the action of acetazolamide on the slide, not of mannitol.",
+     "Reducing sympathetic activity and metabolic demand is the action of induced coma with propofol, not of mannitol.",
+     "Stabilising membranes and restoring permeability is the action of steroids on the slide, not of mannitol.",
      ""
     ],
     "slides": [
@@ -2600,6 +2746,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/fa-neural-26/42.jpg",
       "lec": "Neural function: intracranial pressure",
       "n": 42
+     },
+     {
+      "src": "files/slides/fa-neural-26/43.jpg",
+      "lec": "Neural function: intracranial pressure",
+      "n": 43
      }
     ],
     "answer": 3
@@ -2607,17 +2758,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why did she still need a craniectomy and drainage of pus?",
     "options": [
-     "Surgery was only done to take a sample, the pressure was unchanged by it",
-     "Operative management is the definitive treatment of raised ICP from a space-occupying lesion, because it removes the mass volume itself",
-     "Medical treatment always cures brain abscesses, so surgery was a mistake",
-     "Drainage is needed only when there is no oedema"
+     "Operative management mainly gives a sample for culture, because mannitol and steroids are the definitive treatment of the mass",
+     "Operative management is the definitive treatment of raised ICP from a space-occupying lesion, because it removes the mass",
+     "Operative management is the definitive treatment when there is no oedema around the lesion, because oedema makes it unsafe",
+     "Operative management lowers ICP by draining CSF alone, because the pus itself adds no volume to the closed skull"
     ],
     "why": "Operative management, by craniotomy or ventriculostomy with drainage, is the definitive treatment of increased ICP due to a space-occupying lesion. Mannitol and steroids reduce oedema and buy time, but the abscess is itself a volume in the closed box. Removing it is the direct way to lower the pressure.",
     "notes": [
-     "Drainage both lowers the pressure and gives material for the diagnosis.",
+     "The slide calls operative management the definitive treatment of raised ICP from a space-occupying lesion. Drainage also gives material for the diagnosis.",
      "",
-     "The word always is wrong, and she had herniation on CT.",
-     "Massive oedema and mass effect are reasons to operate, not to wait."
+     "The slide sets no such condition, and here massive oedema and herniation made surgery more urgent, not less.",
+     "In the Monro and Kellie equation a mass adds its own volume, and removing it lowers ICP."
     ],
     "slides": [
      {
@@ -2629,6 +2780,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/fa-neural-26/17.jpg",
       "lec": "Neural function: intracranial pressure",
       "n": 17
+     },
+     {
+      "src": "files/slides/fa-neural-26/18.jpg",
+      "lec": "Neural function: intracranial pressure",
+      "n": 18
      }
     ],
     "answer": 1

@@ -20,17 +20,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which feature of the first result should make the biologist suspect a preanalytical error and ask for an urgent repeat sample?",
     "options": [
-     "The repeat measurement on the same plasma gave a slightly different value",
-     "A potassium above the life-threatening threshold with a normal ECG, in a sample drawn with restraint and a tourniquet",
-     "A potassium above 5.5 mmol/L is always an artefact in an infant",
-     "A potassium above 6.5 mmol/L is only dangerous in adults"
+     "A potassium above 6.5 mmol/L with a free haemoglobin of 0.1 g/L, which shows that the sample was haemolysed",
+     "A potassium above the 6.5 mmol/L vital threshold with a normal ECG, after a restrained draw with a tourniquet",
+     "A potassium above 6.5 mmol/L that reanalysis of the same plasma confirmed at 7.1, after a draw from two sites",
+     "A potassium above 6.5 mmol/L in an infant with pneumonia, an infection the course lists as raising potassium"
     ],
     "why": "The course gives 6.5 mmol/L as the level where the vital prognosis is engaged, with cardiac conduction disturbances. A difficult draw with restraint and a tourniquet is full of known error sources, so a falsely high result is plausible. A normal ECG does not rule out dangerous hyperkalaemia, though. The right response is an urgent, well-taken repeat sample with cardiac monitoring, and treatment while waiting if true hyperkalaemia is clinically likely.",
     "notes": [
-     "Rerunning the same plasma only checks the analyser. Both values are high, so the error happened before the analysis.",
+     "The stem says there was no sign of haemolysis, so the free haemoglobin does not show a haemolysed sample.",
      "",
-     "Real hyperkalaemia does occur in infants, for example in renal failure. The word always makes this false.",
-     "The threshold in the course is not limited to adults."
+     "Rerunning the same plasma only checks the analysis. A matching second reading does not point to an error made at the draw.",
+     "The causes of hyperkalaemia on the slide are potassium overload, renal failure and cell lysis, not infection."
     ],
     "slides": [
      {
@@ -42,6 +42,16 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-preanalytical/58.jpg",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 58
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/42.jpg",
+      "lec": "Preanalytical phase of biochemical analyses",
+      "n": 42
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/59.jpg",
+      "lec": "Preanalytical phase of biochemical analyses",
+      "n": 59
      }
     ],
     "answer": 1
@@ -50,16 +60,16 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "What does the course recommend about the tourniquet to avoid this kind of error?",
     "options": [
      "Place it 7 to 10 cm above the site, not too tight, release it within 1 minute, and skip it when the vein is visible or palpable",
-     "Tighten it firmly, because a loose tourniquet causes haemolysis",
-     "Keep it on for the whole draw so that every tube gets the same stasis",
-     "Place it right at the puncture point so the vein fills faster"
+     "Place it close to the puncture point, firmly tightened, release it within 1 minute, and use it even when the vein is visible or palpable",
+     "Place it close to the puncture point, not too tight, keep it on for the whole draw, and use it even when the vein is visible or palpable",
+     "Place it 7 to 10 cm above the site, firmly tightened, keep it on for the whole draw, and skip it when the vein is visible or palpable"
     ],
     "why": "The slide sets the rules: 7 to 10 cm above the site, not too tight, released at the latest after 1 minute, and not used at all if the vein can be seen or felt. Prolonged stasis raises measured constituents, potassium by 6% in the slide table and some results by up to 10%.",
     "notes": [
      "",
-     "Too tight is a cause of error, not a protection against it.",
-     "Prolonged stasis is exactly what raises the results.",
-     "A tourniquet close to the puncture point is listed as a cause of haemolysis."
+     "It goes 7 to 10 cm above the site, a tight tourniquet close to the puncture point causes haemolysis, and it is not needed when the vein is visible.",
+     "It goes 7 to 10 cm above the site, it is released after 1 minute at the latest, and it is not needed when the vein is visible or palpable.",
+     "The tourniquet must not be too tight and must be released at the latest after 1 minute, because prolonged stasis raises the results."
     ],
     "slides": [
      {
@@ -71,6 +81,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-preanalytical/42.jpg",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 42
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "lec": "Preanalytical phase of biochemical analyses",
+      "n": 58
      }
     ],
     "answer": 0
@@ -78,16 +93,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "The authors excluded haemolysis. Which findings in this child are listed in the course as patient factors that favour haemolysis of a sample?",
     "options": [
-     "Being a boy",
-     "A raised white cell count from pneumonia",
-     "A fever above 38 degrees",
-     "Agitation and difficult small veins needing several punctures"
+     "His young age and the low blood volume of an infant of only 10 months",
+     "A raised white cell count from the infection in his lower respiratory tract",
+     "A high fever and the dehydration that can come with a pneumonia in infants",
+     "Agitation and a difficult draw taken from two sites, one of them a foot"
     ],
-    "why": "The course lists the patient condition among causes of haemolysis: agitation, anaemia, stress and small, distal, difficult or multi-punctured veins. A struggling infant drawn from two sites ticks several of these boxes, which is why the free haemoglobin had to be checked.",
+    "why": "The course lists the patient condition among causes of haemolysis: agitation, anaemia, stress and the state of the veins, when they are small, distal, difficult or punctured several times. A struggling infant drawn with difficulty from a forearm and a foot ticks several of these boxes, which is why the free haemoglobin had to be checked.",
     "notes": [
-     "Sex is not a haemolysis factor.",
-     "A high white count is not a cause of haemolysis in the course.",
-     "Fever is not in the course list of haemolysis causes.",
+     "Age and blood volume are not in the course list of patient factors for haemolysis.",
+     "Infection and a high white count are not in the course list of haemolysis causes.",
+     "Fever and dehydration are not in the course list, which names agitation, anaemia, stress and the state of the veins.",
      ""
     ],
     "slides": [
@@ -107,17 +122,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "A K3-EDTA tube was also filled. Suppose some K3-EDTA had been carried over into the heparin tube. Which pair of changes would you expect in that heparin plasma?",
     "options": [
-     "A falsely high potassium together with a falsely high calcium, because EDTA releases calcium from red cells",
+     "A falsely high potassium together with a falsely high calcium, because EDTA releases bound calcium",
      "A falsely high potassium together with a falsely low calcium, because EDTA complexes calcium",
-     "No change at all, because EDTA can only contaminate a sample if blood is poured from one tube into another",
-     "A falsely high potassium with no effect on calcium, because EDTA only affects potassium"
+     "No change in either result, because additives only move between tubes when blood is poured across",
+     "A falsely high potassium with an unchanged calcium, because EDTA acts on the potassium assay alone"
     ],
     "why": "The tube order exists to avoid transfer of additives between tubes. The calcium lecture forbids EDTA, citrate and oxalate for calcium because they complex it, and the electrolyte lecture forbids EDTA tubes for potassium because they give a false result. Combining these slide facts, a carry-over would add potassium and pull the measured calcium down, which is why the authors checked for EDTA contamination.",
     "notes": [
-     "EDTA binds calcium, it does not release it.",
+     "EDTA complexes calcium, it does not release it.",
      "",
-     "The order of the tubes is respected precisely to avoid additive transfer during the draw. The word only makes this false.",
-     "EDTA complexes calcium, which is why it is forbidden for its assay."
+     "The order of the tubes is respected precisely to avoid additive transfer during the draw itself.",
+     "EDTA complexes calcium, which is why it is forbidden for the calcium assay."
     ],
     "slides": [
      {
@@ -141,16 +156,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "If the first tube had simply waited several hours at room temperature before analysis, how would its potassium and glucose have changed?",
     "options": [
-     "Potassium would fall and glucose would rise",
-     "Both would fall, because cells take up potassium and glucose",
-     "Both would stay stable if the tube is kept upright",
+     "Potassium would fall and glucose would rise, because cells take up potassium and release stored glucose",
+     "Potassium would fall and glucose would fall, because cells take up potassium and keep consuming glucose",
+     "Potassium would rise and glucose would rise, because cells release potassium and also release glucose",
      "Potassium would rise and glucose would fall, because cells release potassium and keep consuming glucose"
     ],
     "why": "The course says the delay between sampling and analysis should not exceed 2 hours. Beyond that glucose falls as blood cells consume it, while potassium and transaminases rise as they leave the cells, and the change is faster at 30 degrees than at 4 degrees.",
     "notes": [
-     "This is the reverse of what the slide describes.",
+     "Both directions are reversed: potassium leaves the cells and glucose is consumed.",
      "Potassium moves out of the cells into the serum, not into them.",
-     "Keeping tubes upright helps serum separation but does not stop these exchanges.",
+     "Blood cells consume glucose, so it falls.",
      ""
     ],
     "slides": [
@@ -189,15 +204,15 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "How do you interpret his thyroid profile?",
     "options": [
-     "Peripheral hyperthyroidism, because FT4 is high",
-     "A normal profile, because a high TSH always compensates a high FT4",
+     "Hyperthyroidism of peripheral origin, because FT4 and FT3 are high and the gland secretes on its own",
+     "A normal profile, because a high TSH is the expected feedback answer to a high FT4 and FT3",
      "Hyperthyroidism of central origin, because FT4 and FT3 are high while TSH is high instead of suppressed",
-     "Peripheral hypothyroidism, because TSH is high"
+     "Hypothyroidism of peripheral origin, because TSH is high and the thyroid fails to respond to it"
     ],
-    "why": "FT4 makes the positive diagnosis of hyper or hypothyroidism, and TSH locates the fault centrally or peripherally. In peripheral hyperthyroidism the excess T4 exerts negative feedback and TSH falls. Here TSH is high despite high hormones, so the pituitary is driving the gland.",
+    "why": "FT4 makes the positive diagnosis of hyper or hypothyroidism, and TSH locates the fault centrally or peripherally. In peripheral hyperthyroidism the excess T4 exerts negative feedback and TSH falls. Here TSH is high despite high hormones, which is the central hyperthyroidism of the slides: a pituitary source of TSH permanently stimulates the thyroid.",
     "notes": [
-     "A peripheral cause would suppress TSH by negative feedback.",
-     "TSH rises to correct a low T4, not a high one. A high TSH with high FT4 is not normal.",
+     "A peripheral cause would suppress TSH by negative feedback, while his TSH is high.",
+     "A rise in T4 exerts negative feedback on the axis, so TSH should fall, not rise.",
      "",
      "In hypothyroidism FT4 would be low, and his is high."
     ],
@@ -211,6 +226,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-thyroid/17.jpg",
       "lec": "Thyroid hormones",
       "n": 17
+     },
+     {
+      "src": "files/slides/biochem-thyroid/29.jpg",
+      "lec": "Thyroid hormones",
+      "n": 29
      }
     ],
     "answer": 2
@@ -218,17 +238,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why was starting levothyroxine on the basis of the first TSH a mistake?",
     "options": [
-     "A TSH alone cannot make the diagnosis, FT4 is needed to know whether the patient is hyper or hypothyroid",
-     "TSH is secreted by the hypothalamus and does not reflect thyroid function",
-     "Levothyroxine is T3, which has a half-life too short for once daily dosing",
-     "Ultrasensitive TSH is only useful for detecting very low values, so a high TSH is meaningless"
+     "TSH alone cannot make the diagnosis, FT4 is needed to tell hyperthyroidism from hypothyroidism",
+     "TSH is secreted by the hypothalamus, so it reflects TRH output more than the thyroid itself",
+     "Levothyroxine is T3, whose one day half-life is too short for the once daily dosing he was given",
+     "Ultrasensitive TSH is designed for detecting very low values, so a high TSH result carries no real meaning"
     ],
     "why": "The lecture separates the roles of the two tests: FT4 gives the positive diagnosis and TSH the level of the fault. A high TSH reads as peripheral hypothyroidism only if FT4 is low. Treatment with T4 in a patient whose FT4 was already high adds to the excess.",
     "notes": [
      "",
-     "TSH is an anterior pituitary hormone.",
+     "TSH is an anterior pituitary hormone. TRH is the hypothalamic one.",
      "Levothyroxine is T4, chosen precisely because its one week half-life allows once daily dosing.",
-     "TSHus detects small deviations on both sides of the reference values, high ones included."
+     "TSHus detects abnormal values close to normal and locates the fault, so a high TSH is meaningful."
     ],
     "slides": [
      {
@@ -240,6 +260,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-thyroid/37.jpg",
       "lec": "Thyroid hormones",
       "n": 37
+     },
+     {
+      "src": "files/slides/biochem-thyroid/18.jpg",
+      "lec": "Thyroid hormones",
+      "n": 18
      }
     ],
     "answer": 0
@@ -247,17 +272,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which mechanism explains his goiter?",
     "options": [
-     "Autoimmune destruction of the follicles by anti-peroxidase antibodies",
-     "Permanent TSH stimulation of the thyroid, which activates every step of hormone synthesis and enlarges the gland",
-     "Iodine deficiency with colloid build-up but no hormone synthesis",
-     "Anti-TSH receptor antibodies that mimic TSH"
+     "Anti-peroxidase antibodies, which inflame the follicles and enlarge the gland as in Hashimoto disease",
+     "Permanent TSH stimulation, which activates every step of hormone synthesis and enlarges the gland",
+     "Iodine deficiency, which raises TSH and builds up colloid in the gland without hormone synthesis",
+     "Anti-TSH receptor antibodies, which mimic TSH and stimulate the gland and its synthesis continuously"
     ],
     "why": "The slides list central hyperthyroidism, for example a pituitary adenoma, as a cause of goiter: TSH stimulates the thyroid permanently, which then over-secretes its hormones. TSH activates all stages of synthesis, from iodine uptake to secretion, via TPO and thyroglobulin synthesis.",
     "notes": [
-     "Autoimmune destruction of the gland would lower thyroid hormones, while his are high, and his anti-TPO is negative.",
+     "Anti-peroxidase antibodies belong to Hashimoto thyroiditis, a hypothyroidism, while his hormones are high and his anti-TPO is negative.",
      "",
-     "Iodine deficiency gives goiter with hypothyroidism, while his FT4 is high.",
-     "That is Graves disease, where TSH would be suppressed."
+     "Iodine deficiency gives goiter with peripheral hypothyroidism, while his FT4 is high.",
+     "That is Graves disease, a peripheral hyperthyroidism, where the high hormones would suppress TSH by negative feedback."
     ],
     "slides": [
      {
@@ -269,6 +294,21 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-thyroid/18.jpg",
       "lec": "Thyroid hormones",
       "n": 18
+     },
+     {
+      "src": "files/slides/biochem-thyroid/30.jpg",
+      "lec": "Thyroid hormones",
+      "n": 30
+     },
+     {
+      "src": "files/slides/biochem-thyroid/34.jpg",
+      "lec": "Thyroid hormones",
+      "n": 34
+     },
+     {
+      "src": "files/slides/biochem-thyroid/17.jpg",
+      "lec": "Thyroid hormones",
+      "n": 17
      }
     ],
     "answer": 1
@@ -276,16 +316,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which actions of thyroid hormones explain his tachycardia and warm moist skin?",
     "options": [
-     "Hyperkalaemia from aldosterone excess",
-     "Inhibition of growth hormone and of lipolysis",
-     "Lower nerve excitability and slower basal metabolism",
+     "Stronger proteolysis, which releases amino acids that drive both the heart rate and the sweat glands",
+     "A slower basal metabolism, so less oxygen is used and the heat produced stays trapped in the skin",
+     "Fewer adrenergic receptors in the vessels, so pressure falls and the heart races to make up for the fall",
      "More adrenergic receptors raising pulse rate, and higher heat production with more oxygen consumption"
     ],
     "why": "Thyroid hormones increase the number of adrenergic receptors, raising pulse rate and systolic pressure, and they increase heat production with oxygen consumption. The hyperthyroid profile on the slides lists tachycardia, heat intolerance and excessive sweating.",
     "notes": [
-     "Aldosterone is not involved here.",
-     "They act in synergy with GH and increase lipolysis.",
-     "Thyroid hormones increase excitability and metabolism.",
+     "Proteolysis is part of the faster metabolism, but the slides link tachycardia to adrenergic receptors and sweating to heat production.",
+     "Thyroid hormones accelerate the basic metabolism and raise heat production and oxygen consumption.",
+     "Thyroid hormones increase the number of adrenergic receptors.",
      ""
     ],
     "slides": [
@@ -311,22 +351,27 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "Modern TSH assays target the beta chain of TSH. Why?",
     "options": [
      "The alpha chain is common to TSH, LH, FSH and HCG, so an assay against it could give false positives",
-     "Only the beta chain is secreted into the blood",
-     "The beta chain carries the iodine atoms of the hormone",
-     "The alpha chain is destroyed by deiodinase before it reaches the blood"
+     "The alpha chain is not secreted into the blood, so an assay against it would give false negatives",
+     "The beta chain carries the iodine atoms of TSH, so an assay against it reflects thyroid output",
+     "The alpha chain is specific to TSH, so an assay against it would miss TSH bound to its receptor"
     ],
     "why": "TSH has two subunits. The alpha chain is shared by the glycoprotein hormones TSH, LH, FSH and HCG, while the beta chain is specific. The slide states that new assays measure the specific beta part to avoid false positives.",
     "notes": [
      "",
-     "Both subunits make up the active hormone.",
-     "TSH carries no iodine. Iodine belongs to T3 and T4.",
-     "Deiodinase removes iodine from MIT, DIT and T4, not from TSH."
+     "Both subunits together make up the active hormone.",
+     "TSH is a pituitary glycoprotein. The iodine atoms belong to T3 and T4.",
+     "The alpha chain is the common one. The specific chain is beta."
     ],
     "slides": [
      {
       "src": "files/slides/biochem-thyroid/18.jpg",
       "lec": "Thyroid hormones",
       "n": 18
+     },
+     {
+      "src": "files/slides/biochem-thyroid/10.jpg",
+      "lec": "Thyroid hormones",
+      "n": 10
      }
     ],
     "answer": 0
@@ -361,7 +406,7 @@ SINA.cases = (SINA.cases || []).concat([
     "why": "21-hydroxylase acts on 17-OH progesterone on the way to cortisol. When it is missing, the precursor upstream of the block accumulates, which is why 17-OHP is the diagnostic assay in the tutorial.",
     "notes": [
      "Aromatase converts androgens to oestrogens and does not make cortisol or aldosterone.",
-     "11-beta-hydroxylase deficiency raises DOC and gives hypertension, not salt wasting.",
+     "11-beta-hydroxylase deficiency raises DOC and gives high blood pressure, not salt wasting.",
      "A 17,20-desmolase block would reduce androgens, not cause a cortisol and aldosterone failure.",
      ""
     ],
@@ -375,6 +420,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-tutorial-3/12.jpg",
       "lec": "Tutorial 3: steroid hormones",
       "n": 12
+     },
+     {
+      "src": "files/slides/biochem-steroids/63.jpg",
+      "lec": "Steroid hormones",
+      "n": 63
      }
     ],
     "answer": 3
@@ -382,17 +432,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which mechanism explains his sodium of 116 and potassium of 6.1?",
     "options": [
-     "Excess cortisol causing water retention that dilutes sodium",
+     "Excess cortisol, so water is retained and dilutes sodium while potassium stays in the cells",
      "Lack of aldosterone, so the distal tubule no longer retains sodium or eliminates potassium",
-     "Excess DOC acting as a strong mineralocorticoid",
-     "Excess adrenal androgens that block the aldosterone receptor"
+     "Excess DOC acting as a mineralocorticoid, so the distal tubule retains sodium and loses potassium",
+     "Excess adrenal androgens, so the aldosterone receptor of the distal tubule is blocked"
     ],
     "why": "The deficiency decreases or abolishes both aldosterone and cortisol. Aldosterone normally retains sodium and eliminates potassium in the distal tubule. Without it he loses salt and keeps potassium, giving dehydration attacks that resist rehydration alone.",
     "notes": [
-     "Cortisol is low or absent in this disease.",
+     "Cortisol is decreased or absent in this disease.",
      "",
-     "A strong mineralocorticoid excess would cause sodium retention and hypertension, as in 11-beta-hydroxylase deficiency.",
-     "Androgens are not presented as aldosterone antagonists in the course."
+     "DOC rises in 11-hydroxylase deficiency with high blood pressure, and sodium retention would not give a sodium of 116.",
+     "The course explains the salt loss by low aldosterone, and does not present androgens as aldosterone antagonists."
     ],
     "slides": [
      {
@@ -404,6 +454,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-steroids/44.jpg",
       "lec": "Steroid hormones",
       "n": 44
+     },
+     {
+      "src": "files/slides/biochem-steroids/63.jpg",
+      "lec": "Steroid hormones",
+      "n": 63
      }
     ],
     "answer": 1
@@ -411,17 +466,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why are his genitalia hyperpigmented?",
     "options": [
-     "Androgens are converted to melanin in the skin",
-     "High potassium deposits pigment in the skin",
-     "Low cortisol removes negative feedback, ACTH rises, and MSH comes from the same precursor as ACTH",
-     "Excess aldosterone stimulates melanocytes"
+     "The excess adrenal androgens are converted into melanin in the skin of the genitalia",
+     "Excess DOC acts on the melanocytes of the skin in the same way it acts on the distal tubule",
+     "Low cortisol lifts negative feedback, ACTH rises, and MSH shares its precursor with ACTH",
+     "Low aldosterone raises renin, and renin then stimulates the melanocytes of the genital skin"
     ],
     "why": "Without cortisol there is no negative feedback on the anterior pituitary, so ACTH is hypersecreted. ACTH and MSH come from the same precursor, which is the same reason Addison disease causes skin pigmentation.",
     "notes": [
-     "Androgens are not melanin precursors.",
-     "Potassium does not pigment skin.",
+     "The course links pigmentation to MSH, and androgens are not melanin precursors in the course.",
+     "DOC rises in 11-hydroxylase deficiency, and the course links pigmentation to MSH.",
      "",
-     "Aldosterone is low here and has no pigmenting action."
+     "The course explains pigmentation by MSH, which shares its precursor with ACTH, not by renin."
     ],
     "slides": [
      {
@@ -438,6 +493,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-tutorial-3/08.jpg",
       "lec": "Tutorial 3: steroid hormones",
       "n": 8
+     },
+     {
+      "src": "files/slides/biochem-steroids/63.jpg",
+      "lec": "Steroid hormones",
+      "n": 63
      }
     ],
     "answer": 2
@@ -445,17 +505,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "His genitalia are normal in form. What would the same deficiency have caused at birth in a girl?",
     "options": [
-     "No visible change, because adrenal androgens only appear at puberty",
-     "Ambiguous genitalia from excess oestrogens",
+     "Small underdeveloped genitalia, from the lack of cortisol before birth",
+     "Normal genitalia, since adrenal androgens rise only from puberty",
      "Ambiguous external genitalia, from excess adrenal androgens",
-     "Turner syndrome"
+     "Ambiguous genitalia, from oestrogens made by aromatase in excess"
     ],
     "why": "The block diverts precursors towards adrenal androgens such as DHEA, while ACTH keeps the cortex hyperactive. The slide states that at birth this causes ambiguity of the external genitalia in the girl. In a boy the effect is early virilization rather than ambiguity.",
     "notes": [
-     "The androgen excess is present before birth.",
-     "The excess hormones are androgens, not oestrogens.",
+     "The slide gives ambiguity of the external genitalia, caused by the androgen excess.",
+     "The slide places the genital ambiguity at birth, so the androgen excess is present before birth.",
      "",
-     "Turner syndrome is a chromosomal disorder, not an enzyme defect."
+     "The hormones in excess are adrenal androgens, not oestrogens."
     ],
     "slides": [
      {
@@ -472,25 +532,25 @@ SINA.cases = (SINA.cases || []).concat([
     "answer": 2
    },
    {
-    "q": "Which set of results fits untreated 21-hydroxylase deficiency?",
+    "q": "For families at risk of this disease, what does the course say can be done during a future pregnancy?",
     "options": [
-     "Low ACTH, low androgens, high cortisol",
-     "High ACTH, high androstenedione, low cortisol",
-     "Low ACTH, high cortisol, high aldosterone",
-     "High cortisol and high aldosterone with low androgens"
+     "Nothing can be done before birth, because the androgen excess begins after the delivery",
+     "Corticosteroids started before the 6th week of amenorrhoea prevent very high androgen levels",
+     "Aldosterone given from the 20th week of pregnancy prevents the salt-wasting crisis after birth",
+     "Oestrogen therapy in the last trimester protects an affected girl fetus from virilization at birth"
     ],
-    "why": "The pathology slide summarizes 21-hydroxylase deficiency as increased DHA and androstenedione, decreased cortisol and increased ACTH. A classic trap is the claim that this deficiency raises cortisol and aldosterone, which is false.",
+    "why": "The slide states that families at risk should be identified, because corticosteroid therapy started before the 6th week of amenorrhoea prevents very high blood androgen levels in the fetus. The treatment details are beyond the course.",
     "notes": [
-     "This is the opposite of the summary slide.",
+     "The slide places genital ambiguity at birth and gives a treatment before the 6th week of amenorrhoea.",
      "",
-     "ACTH is high because cortisol is missing.",
-     "Cortisol and aldosterone are both low."
+     "The slide names corticosteroid therapy before the 6th week, not aldosterone.",
+     "The slide names corticosteroid therapy before the 6th week, not oestrogens."
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/63.jpg",
+      "src": "files/slides/biochem-steroids/28.jpg",
       "lec": "Steroid hormones",
-      "n": 63
+      "n": 28
      }
     ],
     "answer": 1
@@ -516,7 +576,7 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which first-line test is recommended when a phaeochromocytoma is suspected?",
     "options": [
-     "Plasma adrenaline alone at a random time",
+     "Plasma adrenaline at a random time",
      "24 hour urine dopamine and VMA",
      "Plasma metanephrine and normetanephrine",
      "Plasma neuron-specific enolase"
@@ -540,17 +600,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Normetanephrine is huge while metanephrine is normal. What does this tell you?",
     "options": [
-     "The result shows a neuroblastoma, which never makes noradrenaline",
-     "The tumour releases mainly noradrenaline, which COMT converts to normetanephrine",
-     "The tumour releases mainly adrenaline, which COMT converts to normetanephrine",
-     "The tumour lacks COMT, so metanephrines cannot be formed"
+     "The secretion is mainly dopamine, which beta-hydroxylase turns into normetanephrine",
+     "The secretion is mainly noradrenaline, which COMT methylates into normetanephrine",
+     "The secretion is mainly adrenaline, which MAO deaminates before it can be methylated",
+     "COMT is missing, so the catecholamines are cleared only by uptake into vesicles"
     ],
-    "why": "COMT methylates circulating catecholamines: adrenaline becomes metanephrine and noradrenaline becomes normetanephrine. A rise confined to normetanephrine, with very high urine noradrenaline, points to a tumour that stops at noradrenaline rather than methylating it further into adrenaline.",
+    "why": "COMT methylates circulating catecholamines: adrenaline becomes metanephrine and noradrenaline becomes normetanephrine. A rise confined to normetanephrine, with very high urine noradrenaline, points to a source that stops at noradrenaline rather than methylating it further into adrenaline.",
     "notes": [
-     "This is a phaeochromocytoma picture, and the word never makes it false anyway.",
+     "Dopamine beta-hydroxylase turns dopamine into noradrenaline, not normetanephrine.",
      "",
-     "Adrenaline gives metanephrine, which is normal here.",
-     "Normetanephrine is very high, so COMT is clearly working."
+     "Adrenaline is methylated by COMT into metanephrine, which is normal here.",
+     "Normetanephrine is the COMT product of noradrenaline, so COMT is clearly working."
     ],
     "slides": [
      {
@@ -567,30 +627,25 @@ SINA.cases = (SINA.cases || []).concat([
     "answer": 1
    },
    {
-    "q": "Which enzyme step separates his tumour from a typical adult adrenal medulla, where adrenaline makes up most of the secretion?",
+    "q": "His urine dopamine is also raised. Where does dopamine sit in the synthesis of catecholamines?",
     "options": [
-     "N-methylation of noradrenaline into adrenaline",
-     "Decarboxylation of dopa into dopamine",
-     "Hydroxylation of tyrosine into dopa",
-     "Beta-hydroxylation of dopamine into noradrenaline"
+     "The first catecholamine, made by decarboxylating dopa, then beta-hydroxylated into noradrenaline",
+     "The last catecholamine, made from adrenaline by N-methyl transferase and broken down to VMA by MAO alone",
+     "The precursor of the whole chain, an essential amino acid that tyrosine hydroxylase turns into dopa",
+     "A breakdown product of noradrenaline, made by COMT in the liver and excreted as a methoxylated derivative"
     ],
-    "why": "In adults adrenaline is about 80% of adrenal medulla secretion, and it is made in the last step by methylation of noradrenaline. His tumour makes large amounts of noradrenaline, while his normal metanephrine shows little adrenaline is formed, so that final methylation is what is weak.",
+    "why": "The precursor is phenylalanine, an essential amino acid, which gives tyrosine, then dopa. Decarboxylation of dopa gives dopamine, the first catecholamine, beta-hydroxylation of dopamine gives noradrenaline, and methylation of noradrenaline gives adrenaline, the last step.",
     "notes": [
      "",
-     "Decarboxylation works, as dopamine and noradrenaline are made.",
-     "Tyrosine hydroxylation must work, since he makes a lot of noradrenaline.",
-     "This step works, because noradrenaline is in great excess."
+     "Adrenaline is the last catecholamine, made from noradrenaline, and dopamine comes before both.",
+     "The precursor is phenylalanine, and tyrosine hydroxylase acts on tyrosine to give dopa.",
+     "COMT turns noradrenaline into normetanephrine. Dopamine is made earlier in the synthesis chain."
     ],
     "slides": [
      {
       "src": "files/slides/biochem-adrenal-medulla/05.jpg",
       "lec": "Adrenal medulla hormones",
       "n": 5
-     },
-     {
-      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
-      "lec": "Adrenal medulla hormones",
-      "n": 3
      },
      {
       "src": "files/slides/biochem-adrenal-medulla/14.jpg",
@@ -603,17 +658,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which receptor effects best explain a blood pressure of 195/130 mmHg?",
     "options": [
-     "Alpha 2 stimulation, which increases noradrenaline release",
-     "Inhibition of renin secretion through beta 2 receptors",
-     "Alpha 1 vasoconstriction of skin, renal and splanchnic vessels together with beta 1 stimulation of heart rate and contractility",
-     "Beta 2 relaxation of vascular smooth muscle in all territories"
+     "Beta 2 constriction of the vessels and bronchi with alpha 1 relaxation of the sphincters",
+     "Alpha 2 vasoconstriction at the axon terminals with beta 2 stimulation of renin secretion by the kidney",
+     "Alpha 1 vasoconstriction in skin, kidney and gut with beta 1 stimulation of heart rate and force",
+     "Beta 2 relaxation of vascular smooth muscle with alpha 2 stimulation of noradrenaline release"
     ],
-    "why": "Alpha 1 receptors on vessels cause vasoconstriction, and beta 1 receptors raise cardiac rate and force. Catecholamines raise peripheral resistance by constricting inactive territories, so cardiac output and blood pressure rise.",
+    "why": "Alpha 1 receptors on vessels cause vasoconstriction in skin, kidneys and viscera, and beta 1 receptors raise cardiac rate and force. Catecholamines raise peripheral resistance by constricting inactive territories, so cardiac output and blood pressure rise.",
     "notes": [
-     "Alpha 2 stimulation inhibits noradrenaline release.",
-     "Beta 2 stimulation increases renin secretion.",
+     "Beta 2 receptors relax smooth muscle, and alpha 1 receptors contract the sphincters.",
+     "Alpha 2 receptors at the axon terminals inhibit noradrenaline release, they do not constrict vessels.",
      "",
-     "Beta 2 relaxation would lower resistance, and it applies to active territories only."
+     "Beta 2 relaxation of vessels would lower resistance, and alpha 2 stimulation inhibits noradrenaline release."
     ],
     "slides": [
      {
@@ -637,15 +692,15 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "His urine VMA is high. Why is VMA the main urinary product of catecholamines?",
     "options": [
-     "It is formed only by MAO in nerve endings",
-     "It is the storage form of catecholamines in chromaffin vesicles",
-     "It is unchanged adrenaline filtered by the kidney",
-     "It is the end product after the combined action of COMT and MAO and hepatic conjugation, making up about 80% of urinary metabolites"
+     "It is formed by MAO alone in nerve endings, the enzyme that handles about 70% of catecholamine breakdown",
+     "It is the methoxylated derivative made by COMT, which the kidney excretes without any hepatic step",
+     "It is adrenaline and noradrenaline filtered unchanged, which make up most of the urinary catecholamines",
+     "It is the end product of COMT and MAO after hepatic conjugation, about 80% of urinary metabolites"
     ],
     "why": "The metabolites of COMT and MAO are conjugated in the liver and excreted, and VMA makes up about 80% of urinary elimination, compared with 10 to 15% for methoxylated derivatives and 5% for free catecholamines.",
     "notes": [
-     "VMA requires both enzymes, not MAO alone.",
-     "Catecholamines are stored as such in vesicles, not as VMA.",
+     "COMT acts in about 70% of cases and MAO in about 20%, and VMA comes from both after hepatic conjugation.",
+     "The methoxylated derivatives are metanephrine and normetanephrine, about 10 to 15%, and the metabolites are conjugated in the liver.",
      "Free catecholamines are only about 5% of urinary elimination.",
      ""
     ],
@@ -654,6 +709,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-adrenal-medulla/15.jpg",
       "lec": "Adrenal medulla hormones",
       "n": 15
+     },
+     {
+      "src": "files/slides/biochem-adrenal-medulla/14.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 14
      }
     ],
     "answer": 3
@@ -679,17 +739,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Her insulin is within the reference range. Why is it still abnormal?",
     "options": [
-     "Insulin should be above the range during hypoglycaemia to restore glucose",
-     "The reference range applies only to men",
-     "Insulin is secreted according to blood glucose, so at a glucose of 32 to 38 mg/dL it should be almost switched off",
-     "A value inside the range always excludes an insulin problem"
+     "Insulin secretion depends on physical activity, not on food, so a missed meal should not lower it",
+     "Insulin secretion follows blood glucose, so at 32 to 38 mg/dL it should be above the range to correct it",
+     "Insulin secretion follows blood glucose, so at 32 to 38 mg/dL it should be almost switched off",
+     "Insulin is a hyperglycaemic hormone, so at 32 to 38 mg/dL it should be at the top of its range"
     ],
     "why": "Insulin is the only hypoglycaemic hormone and is secreted according to nutritional status and glycaemia. A reference range is built on people with normal glucose. In severe hypoglycaemia the right answer is no insulin, so any measurable level is inappropriate.",
     "notes": [
+     "Insulin is secreted according to nutritional status, including blood sugar and food in the gut, as well as physical activity.",
      "Insulin lowers glucose, so more insulin would worsen the hypoglycaemia.",
-     "The course gives no sex-specific range for insulin.",
      "",
-     "A result must be read against the clinical context. The word always makes this false."
+     "Insulin is the only hypoglycaemic hormone."
     ],
     "slides": [
      {
@@ -701,6 +761,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-insulin/08.jpg",
       "lec": "Insulin",
       "n": 8
+     },
+     {
+      "src": "files/slides/biochem-insulin/10.jpg",
+      "lec": "Insulin",
+      "n": 10
      }
     ],
     "answer": 2
@@ -708,17 +773,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why does a C-peptide of 3.61 ng/mL during hypoglycaemia point to insulin made by her own beta cells?",
     "options": [
-     "C-peptide is the active part of insulin that lowers glucose",
-     "C-peptide is cut from proinsulin and secreted together with insulin by the beta cell, so it rises only when insulin is produced endogenously",
-     "C-peptide is released by alpha cells with glucagon",
-     "C-peptide is made by the liver in response to low glucose"
+     "C-peptide is the chain of insulin that lowers glucose, so a measurable level is what caused her repeated fainting episodes",
+     "C-peptide is cut from proinsulin in the beta cell and released with insulin, so an unsuppressed level shows her beta cells are secreting",
+     "C-peptide is released by alpha cells alongside glucagon, so its presence shows that her counter-regulation is working well",
+     "C-peptide is made by the liver when glucose falls, so a measurable level shows a healthy hepatic response to her very low blood glucose"
     ],
-    "why": "In the beta cell a proteinase cleaves proinsulin and releases the C part, so the cell secretes insulin plus C-peptide. Combined with the fact that injected insulin is the hormone alone, a high C-peptide means the insulin comes from her pancreas. That second fact is beyond the course.",
+    "why": "In the beta cell a proteinase cleaves proinsulin and releases the C part, so the cell secretes insulin plus C-peptide. Her 3.61 ng/mL lies inside the reference range, but during hypoglycaemia beta cell secretion should be almost switched off, so a C-peptide that is not suppressed shows her own beta cells are still secreting. That injected insulin carries no C-peptide, which is how this test separates a tumour from insulin injections, is beyond the course.",
     "notes": [
-     "The A and B chains form insulin. C-peptide is the removed connecting part.",
+     "C-peptide is the C part removed from proinsulin and released alongside insulin, not the hormone itself.",
      "",
-     "C-peptide is a beta cell product.",
-     "C-peptide comes from proinsulin in the beta cell."
+     "C-peptide comes from proinsulin and is released by the beta cell with insulin.",
+     "C-peptide is cleaved from proinsulin in the beta cell, not made by the liver."
     ],
     "slides": [
      {
@@ -730,6 +795,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-insulin/06.jpg",
       "lec": "Insulin",
       "n": 6
+     },
+     {
+      "src": "files/slides/biochem-insulin/03.jpg",
+      "lec": "Insulin",
+      "n": 3
      }
     ],
     "answer": 1
@@ -738,16 +808,16 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "In a normal beta cell, which chain of events stops insulin release when glucose falls?",
     "options": [
      "Less glucose metabolism gives less ATP, K+ channels stay open, the membrane does not depolarize and Ca2+ channels stay closed",
-     "Low glucose opens Ca2+ channels and triggers exocytosis",
-     "Insulin binds its own receptor and blocks its gene transcription",
-     "Low glucose closes K+ channels and depolarizes the cell"
+     "Low glucose opens the voltage-gated Ca2+ channels directly, and the Ca2+ that enters holds the granules back from the membrane",
+     "Released insulin binds its own receptor and switches off its own gene, so her insulin granule stores run out between her meals",
+     "Less ATP closes the K+ channels, the membrane depolarizes, and the falling Ca2+ stops the granules from moving"
     ],
     "why": "Glucose metabolism raises ATP, which inhibits K+ release and depolarizes the beta cell. Depolarization opens voltage-gated Ca2+ channels, and Ca2+ moves the granules to the membrane. When glucose is low this chain does not start, which her tumour ignores.",
     "notes": [
      "",
-     "Ca2+ entry follows depolarization, which needs high glucose.",
-     "Autocrine insulin activates transcription of its own gene.",
-     "K+ channel closure is driven by ATP from glucose metabolism."
+     "The Ca2+ channels open only after depolarization, and Ca2+ entry moves the granules to the membrane for secretion.",
+     "By its autocrine effect insulin activates the transcription of its own gene and restores the reserves.",
+     "It is ATP from glucose metabolism that blocks K+ release, and depolarization opens Ca2+ channels rather than lowering Ca2+."
     ],
     "slides": [
      {
@@ -766,16 +836,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why did skipping a meal make her collapse?",
     "options": [
-     "Insulin stimulates lipolysis and ketone production, which causes the syncope",
-     "Insulin increases hepatic glucose output, which runs out between meals",
-     "Without food her C-peptide stops working",
-     "Her insulin keeps inhibiting glycogenolysis, gluconeogenesis and the exit of free glucose from the liver, so fasting cannot be covered"
+     "Her insulin stimulates lipolysis and ketone production in adipose tissue, so the ketones cause the fainting",
+     "Her insulin drives free glucose out of the liver into the blood, so liver glycogen is empty before the next meal",
+     "Her insulin speeds up glycogenolysis in muscle, so muscle glycogen runs out and cannot support the fast",
+     "Her insulin keeps blocking glycogenolysis, gluconeogenesis and glucose exit from the liver, so fasting is not covered"
     ],
     "why": "Insulin inhibits gluconeogenesis, glycogenolysis and the release of free glucose from the liver. Between meals these pathways keep glucose up. With unregulated insulin they stay blocked, so a missed meal leads to hypoglycaemia.",
     "notes": [
-     "Insulin inhibits lipolysis.",
-     "Insulin decreases hepatic glucose output.",
-     "C-peptide does not lower or raise glucose in the course.",
+     "Insulin inhibits lipolysis in adipocytes.",
+     "Insulin inhibits the exit of free glucose from the liver to the blood.",
+     "Insulin inhibits glycogenolysis in liver and muscle.",
      ""
     ],
     "slides": [
@@ -793,18 +863,18 @@ SINA.cases = (SINA.cases || []).concat([
     "answer": 3
    },
    {
-    "q": "What does her HbA1c of 4.7% reflect?",
+    "q": "Her HbA1c is 4.7%. What does the course let you say about it?",
     "options": [
-     "Her glucose at the exact moment of the sample",
-     "Glucose over the previous 2 weeks only",
-     "Fructosamine, which is the same test",
-     "Average glycaemia over the previous 2 to 3 months, here at the low end of normal"
+     "It is above the 4% lower limit, so it supports a diagnosis of early diabetes",
+     "It should be replaced by fructosamines, the test the course uses in elderly patients",
+     "It should be checked again in 15 days, the interval the course gives for HbA1c",
+     "It is below the 6.5% threshold, so it does not support a diagnosis of diabetes"
     ],
-    "why": "The course repeats HbA1c, measured by HPLC, every 2 to 3 months in diabetes follow-up, while fructosamines, the alternative in haemoglobinopathies, are monitored every 15 days. Each test is repeated over the period it reflects. That HbA1c averages glycaemia over the life of the red cells is beyond the course.",
+    "why": "The diabetes semiology lecture lists an A1c of 6.5% or more among the criteria for diagnosing diabetes, and her 4.7% is well below it. The biochemistry slide places HbA1c, measured by HPLC, in diagnosis and in follow-up every 2 to 3 months, with fructosamines every 15 days as the alternative when a haemoglobinopathy distorts it. That HbA1c reflects the average glucose of the previous 2 to 3 months is beyond the course.",
     "notes": [
-     "A single glucose gives the moment. HbA1c integrates months.",
-     "That shorter window describes fructosamine, monitored every 15 days.",
-     "Fructosamine is a different test based on serum proteins.",
+     "The diagnostic threshold for diabetes is an A1c of 6.5% or more.",
+     "Fructosamines are the alternative in case of haemoglobinopathy, not a test for elderly patients.",
+     "HbA1c is checked every 2 to 3 months. The 15 day interval is for fructosamines.",
      ""
     ],
     "slides": [
@@ -812,6 +882,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-insulin/14.jpg",
       "lec": "Insulin",
       "n": 14
+     },
+     {
+      "src": "files/slides/semio-endo-diabetes/12.jpg",
+      "lec": "Diabetes semiology",
+      "n": 12
      }
     ],
     "answer": 3
@@ -838,17 +913,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "What does a milky serum with a creamy look tell the biologist?",
     "options": [
-     "Nothing, because serum appearance has no diagnostic value",
-     "An excess of HDL",
+     "An excess of HDL cholesterol",
+     "An excess of LDL cholesterol",
      "An excess of chylomicrons",
-     "An excess of LDL"
+     "An excess of VLDL or IDL"
     ],
     "why": "The appearance of the serum must be written in the report. A lactescent serum with a creamy layer corresponds to excess chylomicrons, a cloudy one to excess VLDL or IDL, while a clear serum is normal but does not exclude hypercholesterolaemia.",
     "notes": [
-     "The lecture says the appearance must always be reported.",
-     "HDL does not make serum milky.",
+     "The slide links a milky, creamy look only to chylomicrons, not to HDL.",
+     "A clear serum does not exclude hypercholesterolaemia, so excess LDL does not make it milky.",
      "",
-     "Excess LDL leaves the serum clear."
+     "Excess VLDL or IDL gives a cloudy or opalescent serum, not a creamy one."
     ],
     "slides": [
      {
@@ -862,16 +937,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "The milky serum shows chylomicrons that are not being cleared. Which step normally removes the triglycerides of circulating chylomicrons?",
     "options": [
-     "Lipoprotein lipase of the capillary endothelium splits them into glycerol and fatty acids",
-     "Bile acids in the intestine solubilize them so they can leave the blood",
-     "The enterocyte reassembles them into new chylomicrons",
-     "Adipocytes take up whole chylomicrons and store them unchanged"
+     "Lipoprotein lipase of the endothelium splits them into glycerol and fatty acids",
+     "Bile acids in the plasma solubilize them into monoglycerides and free fatty acids",
+     "The enterocyte takes them back up and splits them into glycerol and fatty acids",
+     "Adipocytes take up the whole chylomicrons and store them unchanged as reserve triglycerides"
     ],
     "why": "Chylomicrons and VLDL undergo the action of lipoprotein lipase on the capillary endothelium, which degrades their triglycerides into glycerol and fatty acids for energy or storage. When this step fails, chylomicrons accumulate and the serum turns milky. The Fredrickson table lists familial lipoprotein lipase deficiency among the inherited dyslipidaemias.",
     "notes": [
      "",
-     "Bile acids act in the intestine before absorption, not on chylomicrons in the blood.",
-     "The enterocyte builds chylomicrons, it does not clear them.",
+     "Bile acids solubilize lipids in the intestine before absorption, not chylomicrons in the blood.",
+     "The enterocyte builds chylomicrons and releases them, it does not clear them.",
      "Adipocytes store the fatty acids released by the lipase, not whole chylomicrons."
     ],
     "slides": [
@@ -896,16 +971,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why does replacing breast milk with a triglyceride-free diet help lower the triglycerides?",
     "options": [
-     "Breast milk contains chylomicrons that pass directly into the blood",
-     "Fat-free formula stimulates lipoprotein lipase",
-     "Formula activates hepatic synthesis of LDL, which carries the triglycerides away",
-     "Chylomicrons are built by the enterocyte from dietary triglycerides, so removing them from the diet means fewer chylomicrons to clear"
+     "Breast milk carries ready-made chylomicrons into the blood, so stopping it removes them right at the source",
+     "Dietary triglycerides pass whole into the blood, so removing them lowers the blood level straight away",
+     "The liver turns dietary fat into VLDL, so a fat-free diet is what clears the milky look of the serum",
+     "The enterocyte builds chylomicrons from dietary triglycerides, so without them fewer chylomicrons reach the blood"
     ],
     "why": "Dietary triglycerides, over 95% of dietary lipids, are digested and absorbed, then reassembled into chylomicrons by the enterocyte. Chylomicrons are the exogenous, intestinal lipoproteins, so removing dietary triglycerides cuts their supply. That medium-chain triglycerides are absorbed without forming chylomicrons, and the role of fenofibrate, are beyond the course.",
     "notes": [
-     "Chylomicrons are made in the infant enterocyte, not absorbed intact.",
-     "Nothing in the course says this diet activates the enzyme.",
-     "LDL carries mainly cholesterol esters, not triglycerides.",
+     "Dietary lipids are digested and reassembled into chylomicrons in the enterocyte, not absorbed as chylomicrons.",
+     "Dietary triglycerides are digested into monoglycerides and fatty acids, then reassembled by the enterocyte.",
+     "VLDL is mainly made by the liver from endogenous triglycerides, and a milky serum reflects chylomicrons.",
      ""
     ],
     "slides": [
@@ -918,6 +993,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-lipids/16.jpg",
       "lec": "Exploration of a lipid anomaly",
       "n": 16
+     },
+     {
+      "src": "files/slides/biochem-lipids/25.jpg",
+      "lec": "Exploration of a lipid anomaly",
+      "n": 25
      }
     ],
     "answer": 3
@@ -925,17 +1005,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "At six weeks, can the LDL be calculated with the Friedewald formula?",
     "options": [
-     "No, because Friedewald can only be used in adults",
+     "No, because a total cholesterol of 170 mg/dL, that is 1.7 g/l, is under the 2 g/l limit",
      "No, because triglycerides of 1338 mg/dL, that is 13.38 g/l, exceed the 3.5 g/l limit",
-     "Yes, as long as HDL is below 0.35 g/l",
-     "Yes, because the formula works at any triglyceride level"
+     "Yes, because an HDL of 12 mg/dL, that is 0.12 g/l, is under the 0.35 g/l limit",
+     "Yes, because triglycerides of 1338 mg/dL, that is 1.338 g/l, stay under the 3.5 g/l limit"
     ],
     "why": "Friedewald needs triglycerides below 4 mmol/l or 3.5 g/l. Above that, LDL is measured on an analyser or estimated with the Planella formula, which uses apo B. Converting 1338 mg/dL gives 13.38 g/l, far above the limit.",
     "notes": [
-     "The limit in the course concerns triglycerides, not age.",
+     "The condition for the formula concerns triglycerides, not total cholesterol.",
      "",
-     "The condition is about triglycerides, not HDL.",
-     "The slide sets a triglyceride limit for the formula."
+     "The condition for the formula concerns triglycerides, not HDL.",
+     "1338 mg/dL is 13.38 g/l, since 1 g/l is 100 mg/dL, so the limit is exceeded."
     ],
     "slides": [
      {
@@ -949,17 +1029,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "At diagnosis the analyser could not read several tests. Which interference does the water and electrolyte lecture warn about in such lactescent serum?",
     "options": [
-     "A falsely high potassium from the lipids",
-     "No interference, lipids only change triglyceride results",
+     "A falsely high potassium, a pseudohyperkalaemia",
+     "A falsely low chloride, a pseudohypochloraemia",
      "A falsely low sodium, a pseudohyponatraemia",
-     "A falsely high calcium"
+     "A falsely high sodium, a pseudohypernatraemia"
     ],
     "why": "The electrolyte lecture lists hyperlipidaemia with lactescent serum among interferences that can lead to false hyponatraemia. Combined with the lipid lecture, this is one more reason the serum appearance must be reported with the results.",
     "notes": [
-     "Lipaemia is not listed as a cause of high potassium.",
-     "The analyser failure itself shows that other tests are affected.",
+     "The slide links false potassium to haemolysis and delay, not to lipaemia.",
+     "The slide names only a false hyponatraemia for lactescent serum.",
      "",
-     "The slides do not link lipaemia to calcium."
+     "The slide links lactescent serum to a false low sodium, not a high one."
     ],
     "slides": [
      {
@@ -997,17 +1077,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which syndrome do her liver tests show?",
     "options": [
-     "Cytolysis, because bilirubin is high",
-     "A mixed picture dominated by cytolysis",
-     "Cholestasis, with high ALP and conjugated bilirubin while transaminases are normal",
-     "Hepatocellular insufficiency, because ALP is high"
+     "Cytolysis, since bilirubin is high while ALT and AST stay within their ranges",
+     "Cytolysis with cholestasis, since ALP is high and ALT is near its upper limit",
+     "Cholestasis, since ALP is high while ALT and AST stay within their ranges",
+     "Hepatocellular insufficiency, since ALP is high and bilirubin is raised"
     ],
-    "why": "ALP rises in intra and extrahepatic cholestasis, and conjugated bilirubin flows back into the blood when bile cannot drain. With normal ALT and AST there is no cytolysis, which is the reasoning used in tutorial 6.",
+    "why": "ALP rises in intra and extrahepatic cholestasis, and bile constituents such as bilirubin flow back into the blood when bile cannot drain. With normal ALT and AST there is no cytolysis, which is the reasoning used in tutorial 6.",
     "notes": [
-     "Cytolysis is judged on transaminases, which are normal.",
-     "The transaminases are normal, so cytolysis does not dominate.",
+     "Cytolysis is explored by the transaminases, and hers are normal.",
+     "Her ALT of 45 is within its range, so the transaminases show no cytolysis.",
      "",
-     "Insufficiency is judged on albumin, coagulation factors and ammonium, not ALP."
+     "Hepatocellular insufficiency is explored by ammonium, albumin and coagulation factors, not ALP."
     ],
     "slides": [
      {
@@ -1024,6 +1104,16 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-tutorial-6/13.jpg",
       "lec": "Tutorial 6: liver and kidney exploration",
       "n": 13
+     },
+     {
+      "src": "files/slides/biochem-hepatic/18.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 18
+     },
+     {
+      "src": "files/slides/biochem-hepatic/20.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 20
      }
     ],
     "answer": 2
@@ -1031,17 +1121,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "What is her unconjugated bilirubin, and what does it tell you?",
     "options": [
-     "1.4 mg/dl, so the rise is mainly conjugated bilirubin, the type that refluxes in biliary retention",
-     "7.0 mg/dl, so the jaundice is from haemolysis",
-     "1.4 mg/dl, so the jaundice is mainly free bilirubin",
-     "It cannot be calculated from these results"
+     "1.4 mg/dl, so conjugated bilirubin makes up most of the rise, as when bile flows back",
+     "2.8 mg/dl, so free bilirubin makes up most of the rise, as when more haem is broken down",
+     "7.0 mg/dl, so free bilirubin makes up most of the rise, as when more haem is broken down",
+     "0.7 mg/dl, so conjugated bilirubin makes up nearly all of the rise, as when bile flows back"
     ],
-    "why": "Unconjugated bilirubin is calculated as total minus conjugated: 4.2 minus 2.8 gives 1.4 mg/dl. Conjugated bilirubin is the form that rises in cholestasis and gives jaundice of skin and mucous membranes.",
+    "why": "Unconjugated bilirubin is calculated as total minus conjugated: 4.2 minus 2.8 gives 1.4 mg/dl. Conjugated bilirubin is the form that flows back into the blood in cholestasis and gives jaundice of skin and mucous membranes.",
     "notes": [
      "",
-     "The values must be subtracted, not added.",
-     "Conjugated bilirubin is 2.8 of the 4.2, so it dominates.",
-     "The slide gives the formula total minus conjugated."
+     "2.8 mg/dl is the conjugated value given in the stem. Total minus conjugated gives 1.4.",
+     "The formula is total minus conjugated, so the values must be subtracted, not added.",
+     "Total minus conjugated gives 1.4, not 0.7."
     ],
     "slides": [
      {
@@ -1053,6 +1143,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-hepatic/27.jpg",
       "lec": "Hepatic biochemical exploration",
       "n": 27
+     },
+     {
+      "src": "files/slides/biochem-hepatic/35.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 35
      }
     ],
     "answer": 0
@@ -1060,17 +1155,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which mechanism explains her itching?",
     "options": [
-     "Free bilirubin deposits in nerve endings",
-     "Bile acids that cannot reach the gut flow back into the blood",
-     "High transaminases irritate the skin",
-     "Vitamin K deficiency"
+     "Conjugated bilirubin that cannot reach the gut flows back into the blood",
+     "Bile acids that cannot reach the gut flow back and build up in the blood",
+     "Transaminases released from damaged liver cells flow into the blood",
+     "Cholesterol that cannot reach the gut flows back and doubles in the blood"
     ],
     "why": "In cholestasis the constituents of bile flow back into the blood. The slide links the serum rise of bile acids to pruritus, conjugated bilirubin to jaundice and cholesterol to its plasma rise.",
     "notes": [
-     "The slide links pruritus to bile acids, not bilirubin.",
+     "The slide links conjugated bilirubin to jaundice, and pruritus to bile acids.",
      "",
      "Her transaminases are normal.",
-     "Vitamin K deficiency causes bleeding."
+     "The slide lists the cholesterol rise without linking it to pruritus."
     ],
     "slides": [
      {
@@ -1085,15 +1180,15 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "ALP is also present in bone. Which test best confirms that her ALP comes from the biliary tree?",
     "options": [
      "Lactate dehydrogenase",
-     "Ammonium",
+     "Alpha-fetoprotein",
      "Aspartate aminotransferase",
      "Gamma-glutamyl transferase"
     ],
     "why": "GGT is a membrane enzyme like ALP, its circulating form is hepatic, and it is the most sensitive indicator of liver and bile duct disease. In cholestasis both ALP and GGT rise together, which tutorial 6 uses to confirm the jaundice type.",
     "notes": [
-     "LDH is found in many tissues and is not specific.",
-     "Ammonium explores hepatocellular insufficiency.",
-     "AST explores cytolysis and is also in heart and muscle.",
+     "LDH is found in many tissues and explores cytolysis, with limited interest for the liver.",
+     "Alpha-fetoprotein is a marker used to screen for hepatocellular carcinoma.",
+     "AST explores cytolysis and is also found in heart and muscle.",
      ""
     ],
     "slides": [
@@ -1106,6 +1201,16 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-tutorial-6/13.jpg",
       "lec": "Tutorial 6: liver and kidney exploration",
       "n": 13
+     },
+     {
+      "src": "files/slides/biochem-hepatic/18.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 18
+     },
+     {
+      "src": "files/slides/biochem-hepatic/45.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 45
      }
     ],
     "answer": 3
@@ -1113,16 +1218,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which precaution must be taken with her bilirubin sample, and why?",
     "options": [
-     "Shake it well, because bilirubin settles with the cells",
-     "Draw it into an EDTA tube, because bilirubin binds calcium",
-     "Keep it at 37 degrees, because bilirubin precipitates in the cold",
+     "Lay the tube flat, because bilirubin settles with the cells and could fall falsely toward normal",
+     "Leave it in daylight, because light stabilizes bilirubin and stops it falling falsely toward normal",
+     "Keep it at 37 degrees, because bilirubin degrades in the cold and could fall falsely toward normal",
      "Protect it from light, because bilirubin is photo-oxidized and could fall falsely toward normal"
     ],
     "why": "Bilirubin is light sensitive. The longer a tube from a jaundiced patient is left in daylight, the more bilirubin degrades, and the result can wrongly return toward normal. The tube is wrapped, for example in aluminium foil, as soon as it is collected.",
     "notes": [
-     "Shaking tubes is discouraged in transport.",
-     "Nothing in the course links bilirubin to EDTA.",
-     "The course gives light, not cold, as the risk.",
+     "Tubes are transported upright, and the course gives light as the risk for bilirubin.",
+     "Daylight degrades bilirubin, which is the basis of phototherapy.",
+     "The course gives light, not cold, as the risk for bilirubin.",
      ""
     ],
     "slides": [
@@ -1135,6 +1240,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-preanalytical/56.jpg",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 56
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/54.jpg",
+      "lec": "Preanalytical phase of biochemical analyses",
+      "n": 54
      }
     ],
     "answer": 3
@@ -1161,17 +1271,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why does the course prefer creatinine to urea to follow glomerular filtration?",
     "options": [
-     "Creatinine depends on muscle mass but not on diet, protein intake or hydration, while urea also varies with diuresis and protein catabolism",
-     "Creatinine is secreted only by the liver, so it is more specific",
-     "Urea is not filtered by the glomerulus",
-     "Creatinine must be measured after a protein-rich meal"
+     "Creatinine reflects muscle mass but not diet or hydration, while urea also varies with diuresis and protein intake",
+     "Creatinine is made by the liver from ammonia, so it is cleared faster than urea and tracks filtration more closely",
+     "Urea is fully reabsorbed by the tubule, so its blood level no longer depends on glomerular filtration at all",
+     "Creatinine is drawn after a protein-rich meal, which keeps its level steadier than that of fasting urea"
     ],
     "why": "Creatinine is a muscle creatine catabolite whose level does not depend on diet, protein intake or hydration, so it reflects GFR. Urea also depends on fluid intake, dietary nitrogen and endogenous protein catabolism, and must be taken fasting.",
     "notes": [
      "",
-     "Creatinine comes from muscle, not the liver.",
-     "Urea is filtered, but its level depends on other factors too.",
-     "Fasting should be moderate for creatinine, and protein loads affect urea."
+     "Creatinine is a muscle creatine catabolite. Urea is the one made by the liver from ammonia.",
+     "Urea depends on glomerular filtration, and also on diuresis and protein intake.",
+     "Creatinine is independent of protein intake, its fasting should be moderate, and urea is the one that rises after meals."
     ],
     "slides": [
      {
@@ -1190,17 +1300,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "His estimated GFR is below 1.5 mL/min/1.73 m2. How does the course classify this?",
     "options": [
-     "Below 5 ml/min, the kidney can no longer ensure homeostasis and haemodialysis or transplantation is needed",
-     "Moderate chronic kidney disease, usually without clinical impact",
-     "Severe chronic kidney disease, between 5 and 20 ml/min",
-     "Significant chronic kidney disease, between 20 and 50 ml/min"
+     "Below 5 ml/min, where the kidney no longer ensures homeostasis and dialysis or a transplant is needed",
+     "Moderate CKD, between 50 and 70 ml/min, the stage that is most often without clinical impact",
+     "Severe CKD, between 5 and 20 ml/min, the stage where most of the biological disorders are already present",
+     "Significant CKD, between 20 and 50 ml/min, with no clinical signs unless anaemia or other complications"
     ],
     "why": "The course grades chronic kidney failure by creatinine clearance: 50 to 70 moderate, 20 to 50 significant, 5 to 20 severe, and below 5 ml/min the kidney cannot maintain blood homeostasis, so dialysis or transplantation is required. He was dialysed urgently.",
     "notes": [
      "",
-     "Moderate is 50 to 70 ml/min.",
-     "His value is below even the severe band.",
-     "Significant is 20 to 50 ml/min."
+     "Moderate is 50 to 70 ml/min, far above his value.",
+     "Severe is 5 to 20 ml/min, and his value is below even this band.",
+     "Significant is 20 to 50 ml/min, far above his value."
     ],
     "slides": [
      {
@@ -1215,16 +1325,16 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "Using the course formula, what is his anion gap and what does it mean?",
     "options": [
      "35 mmol/L, a raised gap pointing to retained unmeasured anions",
-     "25 mmol/L, a normal gap for renal failure",
-     "It cannot be calculated without arterial blood gases",
-     "12 mmol/L, a normal gap"
+     "30 mmol/L, the raised gap given by the course formula",
+     "25 mmol/L, a gap that is normal for a patient in renal failure",
+     "12 mmol/L, a normal gap with no retained unmeasured anions"
     ],
     "why": "The course formula is (Na+ + K+) minus (Cl- + HCO3-), normal 12 plus or minus 2: (137 + 5.0) minus (98 + 9) gives 35 mmol/L. The report gives 30 because it leaves out K+. Tutorial 6 interprets a raised gap the same way, as unmeasured acid anions.",
     "notes": [
      "",
-     "The course normal is 12 plus or minus 2, so 25 would already be raised, and the formula gives 35.",
-     "The anion gap uses the ionogram, not blood gases.",
-     "The formula gives 35, far above normal."
+     "30 leaves out K+, which the course formula includes. With K+ the gap is 35.",
+     "The course normal is 12 plus or minus 2 with no exception for renal failure, and the formula gives 35.",
+     "The formula gives 35, far above the normal of 12 plus or minus 2."
     ],
     "slides": [
      {
@@ -1244,16 +1354,16 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "Why is his bicarbonate only 9 mmol/L?",
     "options": [
      "The failing kidney loses HCO3- and can no longer secrete NH4+, so fixed acids accumulate",
-     "Bicarbonate is consumed by the excess phosphate in bone",
-     "His high potassium converts bicarbonate into CO2",
-     "He hyperventilates, which destroys bicarbonate"
+     "The failing kidney excretes HCO3- above 28 mmol/L, so fixed acids accumulate",
+     "His lungs hyperventilate and destroy HCO3-, so fixed acids accumulate in the blood",
+     "The failing kidney loses HCO3- and secretes too much NH4+, so fixed acids accumulate"
     ],
     "why": "Bicarbonate falls in chronic renal failure because of HCO3- loss and the reduced ability of the tubules to secrete NH4+. Ammonium normally carries two thirds of the acid load, and each mmol of H+ excreted regenerates a mmol of HCO3-.",
     "notes": [
      "",
-     "This is not the mechanism given in the course.",
-     "Potassium does not convert bicarbonate.",
-     "Hyperventilation is the lung response to acidosis, not its cause."
+     "HCO3- is excreted only above 28 mmol/L, a threshold far from his 9.",
+     "Hyperventilation is the lung response to metabolic acidosis, not its cause.",
+     "In renal failure NH4+ secretion falls, and NH4+ excretion eliminates acid and regenerates HCO3-."
     ],
     "slides": [
      {
@@ -1265,6 +1375,16 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-acid-base/18.jpg",
       "lec": "Acid-base balance",
       "n": 18
+     },
+     {
+      "src": "files/slides/biochem-acid-base/13.jpg",
+      "lec": "Acid-base balance",
+      "n": 13
+     },
+     {
+      "src": "files/slides/biochem-acid-base/15.jpg",
+      "lec": "Acid-base balance",
+      "n": 15
      }
     ],
     "answer": 0
@@ -1272,17 +1392,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which mechanism links his low calcium, high phosphorus and very high PTH?",
     "options": [
-     "The diseased kidney no longer activates vitamin D, calcium falls, phosphate is retained and the parathyroids are stimulated",
-     "Low phosphate excretion is caused by high calcitriol",
-     "A parathyroid adenoma secretes PTH, which lowers calcium",
-     "Excess calcitonin from the thyroid lowers calcium and raises PTH"
+     "The failing kidney activates less vitamin D and excretes less phosphorus, so calcium falls, phosphorus rises, PTH rises",
+     "Excess calcitonin from the thyroid lowers calcium and raises phosphorus, and the parathyroids respond with PTH",
+     "A parathyroid adenoma secretes PTH first, which lowers calcium and raises phosphorus before the kidney is even involved",
+     "The diseased kidney makes excess calcitriol, which lowers calcium and holds back phosphorus, and PTH is stimulated"
     ],
-    "why": "The kidney activates vitamin D. In chronic renal failure serum calcium usually falls, phosphate rises and PTH rises, giving renal osteodystrophy with secondary hyperparathyroidism. Calcitriol is hypercalcaemic, so losing it lowers calcium.",
+    "why": "The kidney activates vitamin D and eliminates phosphorus. In chronic renal failure serum calcium usually falls, phosphate rises and PTH rises, giving renal osteodystrophy with secondary hyperparathyroidism. Calcitriol is hypercalcaemic and hyperphosphataemic, so losing it lowers calcium. Phosphate still rises because the failing kidney eliminates less of it.",
     "notes": [
      "",
-     "Calcitriol is reduced, not raised, in renal failure.",
-     "PTH is hypercalcaemic. A primary adenoma would raise calcium.",
-     "Calcitonin is not the driver described in the course."
+     "Calcitonin is hypocalcaemic and hypophosphataemic, so it would lower phosphorus, not raise it.",
+     "PTH is hypercalcaemic and hypophosphataemic, so it cannot lower calcium and raise phosphorus.",
+     "Calcitriol is hypercalcaemic, and the diseased kidney activates less vitamin D, not more."
     ],
     "slides": [
      {
@@ -1294,6 +1414,21 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-calcium/18.jpg",
       "lec": "Calcium-phosphate balance",
       "n": 18
+     },
+     {
+      "src": "files/slides/biochem-calcium/16.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 16
+     },
+     {
+      "src": "files/slides/biochem-calcium/12.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 12
+     },
+     {
+      "src": "files/slides/biochem-calcium/17.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 17
      }
     ],
     "answer": 0
@@ -1302,16 +1437,16 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "Which renal function explains his haemoglobin of 4.7 g/dL, at least in part?",
     "options": [
      "Synthesis of erythropoietin",
+     "Synthesis of active vitamin D",
      "Synthesis of renin",
-     "Excretion of uric acid",
-     "Reabsorption of glucose"
+     "Excretion of uric acid"
     ],
     "why": "Among the endocrine functions of the nephron the slide lists renin, erythropoietin for red cell production and active vitamin D. Loss of erythropoietin production contributes to the anaemia of chronic kidney failure. His report also mentions acute blood loss.",
     "notes": [
      "",
+     "Active vitamin D regulates the phosphocalcic balance.",
      "Renin regulates blood pressure.",
-     "Uric acid retention does not cause anaemia.",
-     "Glucose reabsorption is not linked to red cell production."
+     "The slide lists elimination of waste among nephron roles, with no link to red cell production."
     ],
     "slides": [
      {
@@ -1345,17 +1480,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which findings justified asking for a serum protein electrophoresis?",
     "options": [
-     "A normal haemoglobin",
-     "A high total protein and an unexplained raised sedimentation rate",
-     "A low albumin alone",
-     "A normal PTH"
+     "A normal PTH together with a weight loss of 5 kg over four months",
+     "A high total protein with an unexplained raised sedimentation rate",
+     "A borderline low albumin together with her recurrent mild anaemia",
+     "A low haemoglobin and the headache she has had over the last four months"
     ],
     "why": "The lecture lists the indications for a PEP: high blood protein, unexplained raised sedimentation rate, recurrent infections, bone pain or hypercalcaemia, suspected inflammation and suspected cirrhosis. She had the first two, plus an apparent hypercalcaemia.",
     "notes": [
-     "Her haemoglobin is low.",
+     "A normal PTH and weight loss are not in the course list of PEP indications.",
      "",
-     "Her albumin is at the lower limit, and that is not what drove the request.",
-     "A normal PTH is not an indication for PEP."
+     "Low albumin and anaemia are not in the course list of PEP indications.",
+     "Anaemia and headache are not in the course list of PEP indications."
     ],
     "slides": [
      {
@@ -1374,17 +1509,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "What does a narrow-based peak in the gamma zone mean, and which test then identifies it?",
     "options": [
-     "A polyclonal rise from infection, typed by CRP",
-     "A fibrinogen artefact, confirmed by repeating on plasma",
+     "A polyclonal rise from infection, typed by reading each immunoglobulin class on the same electrophoresis",
+     "An immune deficiency, confirmed by a history of recurrent bacterial infections in the patient",
      "A monoclonal gammopathy, typed by immunofixation with anti-G, A, M, kappa and lambda antibodies",
-     "An inflammatory syndrome, confirmed by a rise in alpha 2 globulins"
+     "An inflammatory syndrome, confirmed by a parallel rise of the alpha 1 and alpha 2 globulin fractions"
     ],
     "why": "A narrow-based peak in the gamma fraction is monoclonal, while a polyclonal rise has a dome shape. PEP cannot tell the immunoglobulin type, so immunofixation deposits the serum on six tracks with anti-IgG, IgA, IgM, kappa and lambda antibodies. Her IgG kappa type fits myeloma.",
     "notes": [
-     "A polyclonal rise is dome shaped, not narrow.",
-     "Fibrinogen appears when plasma is used, so repeating on plasma would add the artefact.",
+     "A polyclonal rise is diffuse and dome shaped, and PEP cannot identify the immunoglobulin type.",
+     "An immune deficiency shows as a hypogammaglobulinaemia on PEP, not as a peak.",
      "",
-     "Inflammation raises alpha 1 and alpha 2, not a narrow gamma peak."
+     "Inflammation raises the alpha 1 and alpha 2 fractions, not a narrow peak in the gamma zone."
     ],
     "slides": [
      {
@@ -1401,23 +1536,33 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-spe/29.jpg",
       "lec": "Serum protein electrophoresis",
       "n": 29
+     },
+     {
+      "src": "files/slides/biochem-spe/23.jpg",
+      "lec": "Serum protein electrophoresis",
+      "n": 23
+     },
+     {
+      "src": "files/slides/biochem-spe/30.jpg",
+      "lec": "Serum protein electrophoresis",
+      "n": 30
      }
     ],
     "answer": 2
    },
    {
-    "q": "Why is her total calcium high while her ionized calcium is normal?",
+    "q": "Her albumin is 34 g/L, at the lower limit. In a normal serum, how is calcium shared out?",
     "options": [
-     "Ionized calcium is the bound form, so it cannot rise",
-     "PTH is secreted in excess and raises only the total fraction",
-     "The ionized calcium is falsely low because of a tourniquet",
-     "About half of serum calcium is bound to protein, and the paraprotein binds extra calcium that is counted in the total but is not ionized"
+     "About 10% ionized, 25% complexed with salts and 65% bound to proteins, mostly albumin",
+     "About 10% ionized, 5% complexed with salts and 85% bound to proteins, mostly globulins",
+     "About 45% ionized, 25% complexed with salts and 30% bound to proteins, mostly globulins",
+     "About 45% ionized, 5% complexed with salts and 50% bound to proteins, mostly albumin"
     ],
-    "why": "Half of serum calcium is diffusible, mostly ionized, and half is bound to proteins. Any change in protein level changes total calcium. Here the extra calcium sits on the paraprotein, so the total rises while the biologically active ionized fraction stays normal.",
+    "why": "Half of serum calcium is diffusible, 45% as ionized calcium and 5% complexed with salts. The other half is bound to proteins, about 80% to albumin and 20% to globulins. Any change in protein level therefore changes total calcium, which is why a protein carrying extra calcium can raise the total while the ionized fraction stays normal.",
     "notes": [
-     "Ionized calcium is the free diffusible form.",
-     "Her PTH is normal.",
-     "A tourniquet raises total calcium through stasis, it does not lower ionized calcium.",
+     "Ionized calcium is about 45%, complexed calcium about 5%, and protein-bound calcium 50%.",
+     "Ionized calcium is about 45%, and about 80% of the protein-bound calcium is on albumin.",
+     "Complexed calcium is only about 5%, the protein-bound half is 50%, and about 80% of it is on albumin.",
      ""
     ],
     "slides": [
@@ -1435,18 +1580,18 @@ SINA.cases = (SINA.cases || []).concat([
     "answer": 3
    },
    {
-    "q": "Applying the course correction formula to her result gives 2.90 + (40 minus 34)/40 = 3.05 mmol/L. Why is this misleading here?",
+    "q": "Applying the albumin formula of the course to her result gives 2.90 + (40 minus 34)/40 = 3.05 mmol/L. Why is this misleading here?",
     "options": [
-     "The formula is only valid in children",
-     "The calculation is wrong and the real corrected value is normal",
-     "The formula must use total protein, not albumin",
-     "The formula only corrects for albumin, and her excess calcium is bound to an immunoglobulin, so the correction pushes the value further from the truth"
+     "It is right here: her albumin is at the lower limit, so 3.05 mmol/L is her true raised calcium",
+     "It is meant for children, so in an adult of 47 the measured total is read without correction",
+     "It must be redone with her total protein of 87 g/L, which the course prefers in adults",
+     "It assumes albumin is the varying protein, while her extra calcium sits on an immunoglobulin"
     ],
-    "why": "The Parfitt formula adjusts measured calcium to an albumin of 40 g/l. It assumes albumin is the binding protein that varies. In her the abnormal binder is the paraprotein, so the correction raises an already falsely high value while the ionized calcium is normal.",
+    "why": "The albumin version of the Parfitt formula adjusts measured calcium to an albumin of 40 g/l. It assumes albumin is the binding protein that varies. In her the abnormal binder is the paraprotein, so the correction raises an already falsely high value while the ionized calcium is normal.",
     "notes": [
-     "The course gives no age limit for the formula.",
-     "The arithmetic is right. The problem is the assumption behind the formula.",
-     "The slide gives both an albumin and a total protein version, so neither is a must, and the protein version is also distorted by her paraprotein.",
+     "Her ionized calcium is normal, so the extra calcium on the paraprotein is not real hypercalcaemia.",
+     "The course gives the formula with no age limit.",
+     "The slide gives the albumin and the total protein versions as alternatives, with no preference for adults.",
      ""
     ],
     "slides": [
@@ -1466,17 +1611,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Before analysis, which sample precaution matters for a serum protein electrophoresis?",
     "options": [
-     "Use an EDTA tube so that calcium does not interfere",
+     "Use a heparin tube, because plasma gives a cleaner gamma zone than serum that has been left to clot",
      "Use a dry tube or one with clot activator, because plasma fibrinogen would show as an extra band near gamma",
-     "A haemolysed sample is acceptable because haemoglobin does not migrate",
-     "Any delay is fine because proteins are stable for months at room temperature"
+     "Keep a deferred sample at room temperature, because cold storage makes the serum immunoglobulins precipitate",
+     "Accept a slightly haemolysed serum, because haemoglobin does not migrate along with the serum proteins"
     ],
     "why": "PEP is done on serum. Anticoagulated plasma contains fibrinogen, which forms a supernumerary band that can mimic a monoclonal peak in the gamma zone. Haemolysis adds haemoglobin, which splits the alpha 2 fraction.",
     "notes": [
-     "An anticoagulant leaves fibrinogen in the sample.",
+     "Blood on anticoagulant gives plasma, which keeps fibrinogen in the sample.",
      "",
-     "Haemoglobin migrates and creates an abnormal peak.",
-     "Deferred samples are stored at 4 degrees for a limited time."
+     "A deferred sample is stored at 4 degrees for up to one week.",
+     "Haemoglobin migrates with the serum proteins and creates an abnormal peak."
     ],
     "slides": [
      {
@@ -1518,17 +1663,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why do clinicians measure troponin rather than CK, AST or LDH in a chest pain like his?",
     "options": [
-     "Cardiac troponins T and I have heart-specific isoforms, while the old markers are found in other tissues",
-     "Troponin C is specific to the heart",
-     "CK and AST cannot rise in heart disease",
-     "Troponin is the only marker that rises within minutes"
+     "Cardiac troponins T and I have heart-specific isoforms, unlike the non-specific old markers",
+     "Troponin C has a single isoform specific to the myocardium, unlike CK, AST and LDH in other tissues",
+     "Troponins clear from the blood in less than a day, so they date the pain more precisely",
+     "Troponin rises within minutes of the pain, before myoglobin or CK can start to rise"
     ],
     "why": "The old markers, CPK, CK-MB, AST and LDH, are not specific for infarction. Troponin T and I each have a cardiac isoform, cTnT and cTnI, which gives higher specificity. Troponin C has a single isoform common to all striated muscle.",
     "notes": [
      "",
-     "Troponin C is common to all striated muscles and has no diagnostic interest.",
-     "AST does rise in myocardial infarction, but it is not specific.",
-     "Even the hypersensitive test rises only after about 2 hours."
+     "Troponin C has a single isoform common to all striated muscles and has no interest in cardiology.",
+     "cTnI stays high for 75 to 140 hours and cTnT more than ten days.",
+     "Even the hypersensitive test rises only about 2 hours after the pain, and myoglobin rises earlier."
     ],
     "slides": [
      {
@@ -1540,24 +1685,29 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-cardiac/07.jpg",
       "lec": "Cardiac biochemical exploration",
       "n": 7
+     },
+     {
+      "src": "files/slides/biochem-cardiac/06.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 6
      }
     ],
     "answer": 0
    },
    {
-    "q": "His troponin is very high but his coronary disease was excluded. How is that possible?",
+    "q": "Cardiac MRI later excluded ischaemic heart disease. How can his troponin be so high?",
     "options": [
-     "Troponin rises in non-ischaemic heart muscle injury such as myocarditis and in pericarditis, not only in acute coronary syndrome",
-     "His troponin is raised by kidney failure",
-     "A raised troponin always means myocardial infarction, so the MRI must be wrong",
-     "Troponin rises in any viral infection without heart involvement"
+     "Troponin also rises in non-ischaemic myocardial injury such as myocarditis",
+     "Skeletal muscle damage from his illness releases troponin into the blood",
+     "A viral infection raises troponin, even when the heart itself is not involved",
+     "Kidney failure slows troponin clearance and so raises its blood level"
     ],
-    "why": "The slide lists rises outside acute coronary syndrome: non-ischaemic myocardial attacks like myocarditis and drug toxicity, and other heart diseases such as pericarditis. Troponin is specific to the heart, not to infarction, so it must be read with the pain and ECG.",
+    "why": "The slide lists rises outside acute coronary syndrome: non-ischaemic myocardial attacks like myocarditis and drug toxicity, and other heart diseases such as pericarditis. Troponin is specific to the heart, not to infarction, so it must be read with the pain and ECG. The report concluded on myopericarditis.",
     "notes": [
      "",
-     "His creatinine is normal.",
-     "The word always makes this false. The course lists other causes.",
-     "The course ties the rise to heart involvement, not to any infection."
+     "Troponin I has a cardiac isoform, cTnI, and that is what is measured. Only troponin C is shared with skeletal muscle.",
+     "The course ties troponin rises to conditions of the heart, not to any infection.",
+     "His creatinine is normal."
     ],
     "slides": [
      {
@@ -1576,17 +1726,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "His troponin is still 12,840 ng/L after more than 24 hours. Is that expected?",
     "options": [
-     "No, a persisting troponin proves a new event",
+     "Yes, cTnI stays high for more than ten days, which allows the course of the injury to be followed",
      "Yes, cTnI stays high for 75 to 140 hours, which allows the course of the injury to be followed",
-     "Yes, because troponin I stays high for more than ten days in every patient",
-     "No, troponin returns to normal within 12 hours"
+     "No, cTnI peaks within 2 hours and is cleared by 24 hours, so this value must be an analytical error",
+     "No, cTnI returns to normal within 12 hours, so a value this high after a day means a new injury"
     ],
     "why": "After myocardial injury troponins peak around the 14th hour and stay high for 75 to 140 hours for cTnI and more than ten days for cTnT. This lets clinicians monitor the evolution.",
     "notes": [
-     "Persistence is the expected kinetics.",
+     "More than ten days is the figure for cTnT. cTnI stays high for 75 to 140 hours.",
      "",
-     "More than ten days is the cTnT figure, and always is too absolute.",
-     "The plasma peak is only around the 14th hour."
+     "The peak is around the 14th hour, and the 2 hour figure is when the hypersensitive test turns positive.",
+     "The plasma peak is only around the 14th hour, and cTnI stays high for 75 to 140 hours."
     ],
     "slides": [
      {
@@ -1600,23 +1750,28 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "If his troponin is followed over the next days, what does the course advise?",
     "options": [
-     "Use a non-hypersensitive test, because it detects earlier rises",
-     "Switch between laboratories to confirm each result",
+     "Follow CRP instead, because troponin cannot show how the myocardial injury evolves",
+     "Alternate laboratories to cross-check, because each assay is standardized against the others",
      "Keep measuring in the same laboratory, because troponin assays are not standardized",
-     "Change from troponin I to troponin T halfway through"
+     "Switch to myoglobin, because it stays high longer than troponin"
     ],
-    "why": "Troponin assays are not standardized, so patients should be monitored with this parameter in the same laboratory. The hypersensitive test is positive about 2 hours after pain, against 4 hours for the classic test.",
+    "why": "Troponin assays are not standardized, so patients should be monitored with this parameter in the same laboratory. Troponins stay high for days, which allows the evolution of the injury to be followed.",
     "notes": [
-     "The hypersensitive test is the earlier one.",
-     "Different laboratories give non-comparable values.",
+     "The slide says the persistence of troponins allows the evolution of the injury to be monitored.",
+     "Troponin assays are not standardized, so values from different laboratories are not comparable.",
      "",
-     "The course says to keep the same assay and laboratory."
+     "The kinetics curve shows myoglobin rising and falling early, long before troponin."
     ],
     "slides": [
      {
       "src": "files/slides/biochem-cardiac/08.jpg",
       "lec": "Cardiac biochemical exploration",
       "n": 8
+     },
+     {
+      "src": "files/slides/biochem-cardiac/06.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 6
      }
     ],
     "answer": 2
@@ -1624,17 +1779,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Can his CRP of 78 mg/L be used to grade his long-term cardiovascular risk?",
     "options": [
-     "Yes, any CRP above 10 mg/l means high cardiovascular risk",
-     "Yes, because CRP comes from the heart",
-     "No, ultrasensitive CRP grades risk only when a low concentration below 10 mg/l persists after inflammation has settled",
-     "No, because CRP is not produced in inflammation"
+     "Yes, a CRP above 10 mg/l is the threshold the course uses to define a high cardiovascular risk",
+     "No, CRP can be read for risk only at its peak, between 48 and 72 hours after the inflammation began",
+     "No, CRP grades risk only as a low value below 10 mg/l that persists once inflammation has settled",
+     "Yes, provided it is measured with the ultrasensitive assay, which reads any concentration accurately"
     ],
     "why": "CRP is an acute phase protein from the liver, rising 6 to 7 hours after inflammation starts, peaking at 48 to 72 hours and normalizing within a week. Only a persisting low concentration, below 10 mg/l and measured by the ultrasensitive test, is read as cardiovascular risk.",
     "notes": [
-     "His value reflects acute inflammation, not baseline risk.",
-     "CRP is made mainly by the liver.",
+     "The risk reading applies to a persisting low value below 10 mg/l, and his value reflects acute inflammation.",
+     "The risk reading is made on a low value that persists after the inflammation has settled, not at the peak.",
      "",
-     "CRP is the classic acute phase protein of inflammation."
+     "The ultrasensitive assay is designed for low concentrations, and the risk reading needs a value below 10 mg/l."
     ],
     "slides": [
      {
@@ -1671,17 +1826,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which pattern do his calcium, phosphorus and PTH show?",
     "options": [
-     "Excess calcitriol, because calcium is high",
-     "A normal response of PTH to high calcium",
-     "Primary hyperparathyroidism, because PTH is high together with high calcium and low phosphorus",
-     "Secondary hyperparathyroidism of renal failure"
+     "Excess calcitriol, because calcitriol is hypercalcaemic and his phosphorus is low as a result",
+     "A normal parathyroid response, because PTH rises when calcium is high to push it back down",
+     "Primary hyperparathyroidism, because PTH is high with high calcium and low phosphorus",
+     "Secondary hyperparathyroidism of renal failure, because PTH is high together with a high calcium"
     ],
-    "why": "PTH is hypercalcaemic and hypophosphataemic. A high PTH with high calcium and low phosphorus means the parathyroid secretes despite hypercalcaemia. In renal failure calcium falls and phosphorus rises, and his creatinine is normal.",
+    "why": "PTH is hypercalcaemic and hypophosphataemic. The parathyroid workup slide defines primary hyperparathyroidism as high PTH, high calcium, low phosphorus and high calciuria, which is his pattern. PTH is normally released when blood calcium is low, so a high PTH with high calcium is inappropriate. In renal failure calcium falls and phosphorus rises, and his creatinine is normal.",
     "notes": [
-     "Calcitriol is hypercalcaemic and hyperphosphataemic, so phosphorus would not be low.",
-     "High calcium should suppress PTH, not raise it.",
+     "Calcitriol is hypercalcaemic and hyperphosphataemic, so phosphorus would be high, not low.",
+     "PTH is released in response to a low blood calcium, so a high calcium should not raise it.",
      "",
-     "Renal failure gives low calcium and high phosphorus."
+     "Chronic renal failure gives low calcium and high phosphorus, and his creatinine is normal."
     ],
     "slides": [
      {
@@ -1693,6 +1848,21 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-renal/11.jpg",
       "lec": "Renal biochemical exploration",
       "n": 11
+     },
+     {
+      "src": "files/slides/biochem-calcium/18.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 18
+     },
+     {
+      "src": "files/slides/semio-endo-parathyroid/05.jpg",
+      "lec": "Parathyroid semiology",
+      "n": 5
+     },
+     {
+      "src": "files/slides/semio-endo-parathyroid/16.jpg",
+      "lec": "Parathyroid semiology",
+      "n": 16
      }
     ],
     "answer": 2
@@ -1700,23 +1870,33 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "How does PTH produce his low phosphorus?",
     "options": [
-     "It converts phosphorus into calcium in bone",
-     "It acts on phosphorus in the opposite direction to calcium, increasing its urinary loss",
-     "It stores phosphorus in the thyroid",
-     "It blocks intestinal absorption of phosphorus only"
+     "It releases calcitonin from the thyroid, which then lowers phosphorus",
+     "It acts on phosphorus inversely to calcium, so more phosphorus is lost in the urine",
+     "It raises calcitriol, a hormone that lowers phosphorus in the blood",
+     "It acts on phosphorus as it does on calcium, raising its reabsorption by the kidney"
     ],
     "why": "On calcium PTH activates bone decalcification, intestinal absorption and renal reabsorption. The slide states that its action on phosphorus at these three tissues is inverse, with increased urinary output, so the net effect is hypophosphataemia.",
     "notes": [
-     "Ions are not converted into each other.",
+     "Calcitonin is a separate hormone of the thyroid parafollicular cells, and the slide describes a direct PTH action.",
      "",
-     "The thyroid does not store phosphorus.",
-     "The slide describes the renal effect as the key output, not a purely intestinal block."
+     "Calcitriol is hypercalcaemic and hyperphosphataemic, so it would raise phosphorus.",
+     "The slide states that the action of PTH on phosphorus is inverse to its action on calcium."
     ],
     "slides": [
      {
       "src": "files/slides/biochem-calcium/16.jpg",
       "lec": "Calcium-phosphate balance",
       "n": 16
+     },
+     {
+      "src": "files/slides/biochem-calcium/18.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 18
+     },
+     {
+      "src": "files/slides/biochem-calcium/17.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 17
      }
     ],
     "answer": 1
@@ -1724,16 +1904,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "His albumin is 4.5 g/dL. Does it explain the high calcium?",
     "options": [
-     "Yes, a high albumin binds more calcium and raises the total",
-     "Yes, albumin below 40 g/l always raises corrected calcium",
-     "It cannot be judged without a urine calcium",
+     "Yes, albumin is high, so it binds more calcium and the hypercalcaemia is only an artefact of binding",
+     "Yes, albumin is below 40 g/l, so the Parfitt correction raises the value and the hypercalcaemia is worse",
+     "No, albumin plays no part, because serum calcium is mostly ionized and not bound to protein at all",
      "No, albumin is normal, so the Parfitt correction barely changes the value and the hypercalcaemia is real"
     ],
     "why": "Half of serum calcium is protein bound, so total calcium must be read against albumin. His albumin of 4.5 g/dL, that is 45 g/l, is normal. The Parfitt correction, adding (40 minus albumin)/40 in mmol/l, even lowers his value slightly, by 0.125 mmol/l. His 12.9 mg/dL, that is 129 mg/l, stays far above the 85 to 105 mg/l reference.",
     "notes": [
-     "His albumin is normal.",
-     "His albumin is above 40, and always is too absolute.",
-     "The serum values are enough to judge the albumin effect.",
+     "His albumin of 45 g/l is within the normal range.",
+     "His albumin of 45 g/l is above 40, so the correction lowers the value slightly.",
+     "Half of serum calcium is bound to protein, mainly albumin.",
      ""
     ],
     "slides": [
@@ -1746,6 +1926,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-calcium/20.jpg",
       "lec": "Calcium-phosphate balance",
       "n": 20
+     },
+     {
+      "src": "files/slides/biochem-calcium/06.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 6
      }
     ],
     "answer": 3
@@ -1754,16 +1939,16 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "Why does a high blood calcium lead to more calcium in his urine and to stones?",
     "options": [
      "When calcaemia is high, only about half of filtered calcium is reabsorbed, so calciuria rises",
-     "Bound calcium is filtered more easily than ionized calcium",
-     "PTH blocks glomerular filtration of calcium",
-     "Calcitonin forces calcium into the urine"
+     "When calcaemia is high, protein-bound calcium is filtered as well, so calciuria rises",
+     "When calcaemia is high, all of the filtered calcium is reabsorbed, so calciuria stays low",
+     "When calcaemia is high, 95% of filtered calcium is still reabsorbed, so calciuria is normal"
     ],
     "why": "Only ultrafiltrable calcium is filtered, and normally 95% of it is reabsorbed. Calciuria depends on calcaemia: when it is low all filtered calcium is reabsorbed, when it is high only half. Urinary calcium is measured to explore the risk of kidney stones.",
     "notes": [
      "",
-     "Protein-bound calcium is not filtered.",
-     "Filtration of calcium continues. PTH increases tubular reabsorption.",
-     "Calcitonin is not the mechanism described."
+     "Only ultrafiltrable calcium is filtered, not the protein-bound part.",
+     "All filtered calcium is reabsorbed when calcaemia is low, not high.",
+     "When calcaemia is high, reabsorption falls to only half of the filtered calcium."
     ],
     "slides": [
      {
@@ -1782,17 +1967,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which sampling rule applies to his calcium measurement?",
     "options": [
-     "Any anticoagulant tube, because calcium is stable",
+     "Fasting morning sample, tourniquet tight and held long, an EDTA tube to prevent clotting",
      "Fasting morning sample, tourniquet not too tight or long, no EDTA, citrate or oxalate tube",
-     "A long tightly applied tourniquet to fill the vein",
-     "Afternoon sample after a dairy meal"
+     "Sample after a meal, tourniquet not too tight or long, and an EDTA tube to prevent clotting",
+     "Sample after a meal, tourniquet tight and held long, no EDTA, citrate or oxalate tube"
     ],
     "why": "The slide asks for a morning fasting sample. Prolonged venous stasis raises proteins and therefore calcium at the sampling site. EDTA, citrate and oxalate complex calcium and are forbidden.",
     "notes": [
-     "These anticoagulants complex calcium.",
+     "Prolonged stasis falsely raises calcium, and EDTA complexes calcium.",
      "",
-     "Stasis falsely raises calcium.",
-     "The sample is taken fasting in the morning."
+     "The sample is taken fasting in the morning, and EDTA complexes calcium.",
+     "The sample is taken fasting in the morning, and prolonged stasis falsely raises calcium."
     ],
     "slides": [
      {
@@ -1824,16 +2009,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "How do you read his iron profile?",
     "options": [
-     "Iron deficiency, because transferrin is low",
-     "Inflammatory anaemia, because ferritin is high and iron low",
-     "A normal profile for a drinker",
+     "Iron deficiency: low transferrin, because the liver cuts transferrin when iron stores fall",
+     "Inflammatory anaemia: high ferritin, with the serum iron trapped in cells and therefore low",
+     "A normal profile: a saturation near 100% is usual in a man who drinks heavily",
      "Iron overload: high serum iron, low transferrin, very high saturation and high ferritin"
     ],
-    "why": "The slide lists the biology of primary haemochromatosis: serum iron significantly increased, transferrin reduced and transferrin saturation very high, with ferritin rising in advanced stages. Against the course references, his iron of 40 μmol/L is above 10 to 30, his transferrin of 136 mg/dL, that is 1.36 g/l, is below 2.4 to 3.8, and his ferritin is far above 30 to 300. The course confirms haemochromatosis with a saturation above 45% and ferritin above 300 μg/L in men. The course formula applied to his iron and transferrin gives even more than the 97.5% the report gives, so either way the saturation is far above 45%.",
+    "why": "The slide lists the biology of primary haemochromatosis: serum iron significantly increased, transferrin reduced and transferrin saturation very high, with ferritin rising in advanced stages. Against the course references, his iron of 40 μmol/L is above 10 to 30, his transferrin of 136 mg/dL, that is 1.36 g/l, is below 2.4 to 3.8, and his ferritin is far above 30 to 300. The course formula applied to his iron and transferrin gives even more than the 97.5% the report gives, so either way it is far above the 20 to 40% reference for men.",
     "notes": [
-     "In deficiency transferrin rises and ferritin falls.",
-     "His serum iron is high, not low.",
-     "His saturation of 97.5% is far from normal.",
+     "Falling iron stores increase transferrin synthesis, so deficiency gives a high transferrin.",
+     "His serum iron of 40 μmol/L is high, not low.",
+     "The saturation reference for men is 20 to 40%, and liver disease is a context for interpretation, not a reason to call 97.5% normal.",
      ""
     ],
     "slides": [
@@ -1861,6 +2046,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-iron/20.jpg",
       "lec": "Iron balance",
       "n": 20
+     },
+     {
+      "src": "files/slides/biochem-iron/11.jpg",
+      "lec": "Iron balance",
+      "n": 11
      }
     ],
     "answer": 3
@@ -1868,23 +2058,33 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why is his transferrin low rather than high?",
     "options": [
-     "Hepatocytes reduce transferrin synthesis when iron stores are overloaded",
-     "Transferrin is made by red cells, which are reduced",
-     "Transferrin is destroyed by excess hepcidin",
-     "Transferrin is lost in the urine in haemochromatosis"
+     "Hepatocytes make less transferrin when their iron stores are overloaded",
+     "Falling iron stores in the hepatocyte cut its transferrin output",
+     "Red cell precursors, its main source, make less of it in overload",
+     "Excess hepcidin made by the liver breaks down the transferrin in plasma"
     ],
     "why": "Transferrin synthesis by the hepatocyte depends on stored iron: falling stores increase it, and overload reduces it. This is why a high transferrin points to deficiency and a low one, with high saturation, to overload.",
     "notes": [
      "",
-     "Transferrin is made mainly by hepatocytes.",
-     "Hepcidin is actually decreased in HFE haemochromatosis.",
-     "Urinary loss is not the mechanism in the course."
+     "Falling iron stores increase transferrin synthesis, they do not cut it.",
+     "Transferrin is made mainly by hepatocytes, and in part by macrophages.",
+     "Hepcidin controls the exit of iron from cells, and HFE mutations decrease it."
     ],
     "slides": [
      {
       "src": "files/slides/biochem-iron/11.jpg",
       "lec": "Iron balance",
       "n": 11
+     },
+     {
+      "src": "files/slides/biochem-iron/23.jpg",
+      "lec": "Iron balance",
+      "n": 23
+     },
+     {
+      "src": "files/slides/biochem-iron/30.jpg",
+      "lec": "Iron balance",
+      "n": 30
      }
     ],
     "answer": 0
@@ -1892,16 +2092,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which mechanism links an HFE mutation to iron overload?",
     "options": [
-     "Excess hepcidin that traps iron in the liver",
-     "Loss of transferrin receptors on erythroblasts",
-     "Increased iron loss in stools",
-     "Reduced hepatic hepcidin, so enterocytes and macrophages keep releasing iron into the plasma"
+     "Excess hepcidin, which traps iron in macrophages and sends the surplus to the liver",
+     "Loss of transferrin, so iron travels unbound and is taken up by the liver and pancreas",
+     "Blocked iron loss in the stools, because the mutant protein holds iron in the gut wall",
+     "Low hepatic hepcidin, so enterocytes and macrophages keep releasing iron into plasma"
     ],
     "why": "Hepcidin normally blocks the exit of iron from enterocytes and macrophages. HFE mutations lower hepatic hepcidin, so more iron enters the plasma, transferrin saturation rises and non-transferrin-bound iron loads the liver, heart and pancreas.",
     "notes": [
-     "The mutation lowers hepcidin.",
-     "The course does not link HFE to transferrin receptors.",
-     "Hepcidin excess, not deficiency, sends iron to the stool.",
+     "The mutation lowers hepcidin, and excess hepcidin sends retained iron to the stools.",
+     "Unbound iron appears because hepcidin falls and saturation rises, not because transferrin is lost.",
+     "The slide links the HFE mutation to a fall in hepatic hepcidin, which increases iron release into plasma.",
      ""
     ],
     "slides": [
@@ -1921,16 +2121,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "He drinks 100 g of alcohol a day, and liver disease can raise ferritin. Which test result separates true overload from an isolated ferritin rise?",
     "options": [
-     "A normal serum iron",
+     "A transferrin level above 3.8 g/l",
      "A ferritin above 300 μg/L alone",
-     "A low ALT",
+     "A transferrin saturation below 20%",
      "A transferrin saturation above 45%"
     ],
     "why": "The course says an isolated high ferritin cannot be used to diagnose iron overload, though it is useful to monitor treatment. The HAS screening threshold is a transferrin saturation of 45%. Liver disease is listed among the contexts to consider when interpreting the iron profile.",
     "notes": [
-     "His serum iron is high.",
-     "The course warns that an isolated high ferritin is not enough.",
-     "A low ALT does not show iron status.",
+     "Transferrin is reduced in haemochromatosis, so a high value points away from overload.",
+     "The course warns that an isolated high ferritin cannot diagnose iron overload.",
+     "Transferrin saturation is increased in iron overloads, whatever their cause.",
      ""
     ],
     "slides": [
@@ -1943,6 +2143,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-iron/24.jpg",
       "lec": "Iron balance",
       "n": 24
+     },
+     {
+      "src": "files/slides/biochem-iron/29.jpg",
+      "lec": "Iron balance",
+      "n": 29
      }
     ],
     "answer": 3
@@ -1950,16 +2155,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Prussian blue staining showed iron in his hepatocytes. Which storage form does this stain demonstrate?",
     "options": [
-     "Haem iron of myoglobin",
-     "Transferrin-bound iron",
-     "Soluble transferrin receptor",
+     "Ferritin, the readily available storage form that releases its iron quickly on demand",
+     "Transferrin, the plasma glycoprotein that carries two ferric iron atoms to the tissues",
+     "Lactoferrin, the protein that carries iron once transferrin is fully saturated in plasma",
      "Haemosiderin, the slowly mobilized iron-protein complex from digested ferritin aggregates"
     ],
     "why": "Haemosiderin is a stable reserve form, coming from lysosomal digestion of ferritin aggregates, found in macrophages and hepatocytes. The slide states it can be shown by Perls staining with Prussian blue. In haemochromatosis iron accumulates first in the liver.",
     "notes": [
-     "Myoglobin iron is haem iron in muscle.",
-     "Transferrin is the plasma carrier.",
-     "sTfR is a plasma marker of marrow activity.",
+     "The slide names haemosiderin, not ferritin, as the form shown by Perls staining.",
+     "Transferrin is the plasma carrier of iron, not a storage form.",
+     "Lactoferrin is a plasma carrier of iron, not a storage form.",
      ""
     ],
     "slides": [
@@ -1972,6 +2177,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-iron/29.jpg",
       "lec": "Iron balance",
       "n": 29
+     },
+     {
+      "src": "files/slides/biochem-iron/11.jpg",
+      "lec": "Iron balance",
+      "n": 11
      }
     ],
     "answer": 3
@@ -1998,17 +2208,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "How does the course classify a urine output of 8000 ml per day?",
     "options": [
-     "Oliguria",
+     "Polyuria only above 10 litres per 24 hours, so 8 litres is a high normal diuresis",
      "Polyuria, above 2.5 litres per 24 hours, with diabetes insipidus among its main causes",
-     "Anuria",
-     "Normal diuresis, which runs up to 10 litres"
+     "Polyuria, above 2.5 litres per 24 hours, with hyperaldosteronism among its main causes",
+     "Normal diuresis, since the adult range runs from 0.75 up to 8 litres per 24 hours"
     ],
     "why": "Normal adult diuresis is 0.75 to 2 litres. Polyuria is above 2.5 litres per 24 hours, and its main causes include acute and chronic renal failure and diabetes insipidus from ADH dysfunction.",
     "notes": [
-     "Oliguria is below 0.6 L per 24 h.",
+     "Polyuria starts above 2.5 litres per 24 hours.",
      "",
-     "Anuria is below 0.1 L per 24 h.",
-     "Normal diuresis is 0.75 to 2 litres."
+     "The main causes listed are acute and chronic renal failure and diabetes insipidus.",
+     "Normal adult diuresis is 0.75 to 2 litres."
     ],
     "slides": [
      {
@@ -2024,14 +2234,14 @@ SINA.cases = (SINA.cases || []).concat([
     "options": [
      "Intracellular dehydration from renal loss of free water",
      "Extracellular dehydration from loss of isotonic fluid",
-     "Extracellular hyperhydration with oedema",
+     "Extracellular hyperhydration from renal retention of water",
      "Intracellular hyperhydration from sodium dilution"
     ],
     "why": "The slide lists kidney loss of free water in diabetes insipidus, an inability to retain free water from ADH deficiency, as a cause of intracellular dehydration, alongside respiratory losses and inability to satisfy thirst.",
     "notes": [
      "",
-     "Isotonic losses come from vomiting, diarrhoea or heat stroke.",
-     "Oedema is extracellular hyperhydration, as in renal failure or cirrhosis.",
+     "Loss of isotonic fluid comes from vomiting, diarrhoea, heat stroke or renal insufficiency.",
+     "Diabetes insipidus is an inability to retain free water, so there is no retention.",
      "His sodium is high, not diluted."
     ],
     "slides": [
@@ -2046,16 +2256,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why does losing free water make his sodium rise and his cells shrink?",
     "options": [
-     "ADH deficiency increases sodium reabsorption",
-     "Sodium enters the plasma from cells, pulling water in",
-     "Water moves from plasma into cells when plasma is hypertonic",
-     "Plasma loses more water than sodium, osmolality rises, and water leaves the cells toward the more concentrated plasma"
+     "ADH deficiency makes the kidney hold on to sodium, and that sodium draws water out of the cells",
+     "Sodium moves out of the cells into the plasma, and water then follows it out of the cells by osmosis",
+     "Plasma becomes hypotonic as water is lost, so water moves out of the plasma and into the cells",
+     "Plasma loses more water than sodium, so it becomes hypertonic and water leaves the cells for the plasma"
     ],
     "why": "Hypernatraemia can come from water loss of renal origin. Natraemia reflects osmolality, and water moves by osmosis from the less concentrated medium to the more concentrated one, so hypertonic plasma draws water out of cells.",
     "notes": [
-     "ADH acts on water alone, not sodium.",
-     "Sodium is mainly extracellular and is not released from cells here.",
-     "Water moves toward the hypertonic side, which is the plasma.",
+     "ADH acts by reabsorbing water alone, not sodium.",
+     "The slide explains this hypernatraemia by renal water loss, not by sodium leaving the cells.",
+     "Losing water concentrates the plasma, and water moves toward the more concentrated side.",
      ""
     ],
     "slides": [
@@ -2073,24 +2283,29 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-water/27.jpg",
       "lec": "Hydro-electrolytic balance",
       "n": 27
+     },
+     {
+      "src": "files/slides/biochem-water/17.jpg",
+      "lec": "Hydro-electrolytic balance",
+      "n": 17
      }
     ],
     "answer": 3
    },
    {
-    "q": "What is the role of ADH that he lacks?",
+    "q": "His ADH is below 1.4 pmol/L. Where is ADH made and released?",
     "options": [
-     "Reabsorption of water alone in the collecting tubes",
-     "Excretion of sodium and water by the kidney",
-     "Reabsorption of sodium and water in the distal tubule",
-     "Stimulation of thirst only"
+     "Made by the hypothalamus, released by the pituitary gland",
+     "Made by the atrium of the heart, like the natriuretic factor",
+     "Made by the adrenal cortex under the control of the renin system",
+     "Made by the kidney when the blood pressure falls"
     ],
-    "why": "In renal regulation ADH, made by the hypothalamus and released by the pituitary, acts by reabsorbing water alone in the collecting tubes. Aldosterone reabsorbs sodium and water, and atrial natriuretic factor excretes both.",
+    "why": "The slide gives ADH as secreted by the hypothalamus and released by the pituitary gland. Aldosterone comes from the adrenal cortex under the renin system, renin from the kidney when blood pressure falls, and atrial natriuretic factor from the atrium.",
     "notes": [
      "",
-     "That is the atrial natriuretic factor.",
-     "That is the action of aldosterone.",
-     "Thirst is the extra-renal regulation, not the ADH action."
+     "The atrium secretes atrial natriuretic factor, not ADH.",
+     "That describes aldosterone, made by the adrenal cortex.",
+     "The kidney makes renin when blood pressure falls, not ADH."
     ],
     "slides": [
      {
@@ -2104,17 +2319,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "During water restriction a normal kidney reaches a high urine osmolality. What value does the course give, and why did his test fail?",
     "options": [
-     "Exactly 290 mOsm/kg, equal to plasma",
+     "About 290 mOsm/kg, the same as plasma, the most a normal kidney can reach",
      "Above 800 mOsm/kg by the next morning, which he cannot reach without ADH",
-     "About 100 mOsm/kg, which he exceeds",
-     "Above 2000 mOsm/kg, which no patient reaches"
+     "Close to 100 mOsm/kg, the value a normal kidney reaches overnight",
+     "Above 2000 mOsm/kg, which he misses because aldosterone is low"
     ],
     "why": "In the concentration test the subject fasts from water from 8 p.m. to 8 a.m., and urine osmolality at 8 a.m. should be above 800 mOsm/kg. Without ADH his collecting tubes cannot reabsorb water, so the urine stays dilute until desmopressin replaces the hormone.",
     "notes": [
-     "Matching plasma would be a failure to concentrate.",
+     "A normal kidney concentrates urine above 800 mOsm/kg, well above plasma.",
      "",
-     "About 100 mOsm/kg is the target of the dilution test.",
-     "This is not the course threshold."
+     "About 100 mOsm/kg is the target of the dilution test after a water load.",
+     "The course threshold is 800 mOsm/kg, and the stem gives a low ADH, not a low aldosterone."
     ],
     "slides": [
      {
@@ -2153,16 +2368,16 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "Which acid-base disorder does her blood gas show?",
     "options": [
      "Metabolic alkalosis, with pH above 7.42 and bicarbonate above 26 mmol/l",
-     "Mixed acidosis",
-     "Metabolic acidosis, because chloride is low",
-     "Respiratory alkalosis, because pCO2 is normal"
+     "Mixed alkalosis, with pH above 7.42, a low pCO2 and a high bicarbonate",
+     "Metabolic acidosis, with a low chloride and bicarbonate above 26 mmol/l",
+     "Respiratory alkalosis, with pH above 7.42 and pCO2 below 36 mmHg"
     ],
     "why": "The post-analytical table defines metabolic alkalosis as pH above 7.42 with a primary rise in HCO3- above 26 mmol/l, and the expected compensation is a rise in paCO2. Her pH is 7.51 and HCO3 33.8 mmol/L.",
     "notes": [
      "",
-     "Mixed acidosis needs high pCO2 and low HCO3-.",
-     "Her pH is alkaline.",
-     "Respiratory alkalosis needs a pCO2 below 36 mmHg."
+     "Mixed alkalosis needs a low pCO2, and hers is 42 mmHg.",
+     "Her pH of 7.51 is alkaline.",
+     "Her pCO2 of 42 mmHg is not below 36."
     ],
     "slides": [
      {
@@ -2181,16 +2396,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "What explains her very low chloride?",
     "options": [
-     "Dehydration concentrating sodium and chloride",
-     "Infusion of potassium chloride",
-     "Excess chloride reabsorption in a tubulopathy",
+     "Concentration of sodium and chloride by her dehydration",
+     "Loss of anions with chloride retained to keep the balance",
+     "Excess chloride reabsorption by a tubulopathy in the kidney",
      "Loss of chloride through the digestive tract by vomiting"
     ],
     "why": "Hypochloraemia is linked to loss of chloride through the digestive tract by vomiting, or through urine with some diuretics. Chloride varies in the opposite direction to bicarbonate, which fits her high HCO3.",
     "notes": [
-     "Dehydration raises chloride.",
-     "KCl infusion raises chloride.",
-     "Excess reabsorption gives hyperchloraemia.",
+     "Dehydration concentrating sodium and chloride gives hyperchloraemia.",
+     "Loss of anions with chloride retention gives hyperchloraemia.",
+     "Excess reabsorption by a tubulopathy gives hyperchloraemia.",
      ""
     ],
     "slides": [
@@ -2211,16 +2426,16 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "Why is her potassium low?",
     "options": [
      "Acidosis moving potassium out of cells",
-     "Renal failure retaining potassium",
+     "Absent renal elimination of potassium",
      "Digestive potassium losses from vomiting",
-     "Cell lysis"
+     "Potassium release by cell lysis"
     ],
     "why": "Among the causes of hypokalaemia the slide lists digestive losses by vomiting or diarrhoea, renal losses and low intake as in anorexia. She has both vomiting and poor intake.",
     "notes": [
-     "She is alkalotic, not acidotic, and acidosis raises potassium.",
-     "Renal failure causes hyperkalaemia.",
+     "She is alkalotic, not acidotic, and acidosis leads to hyperkalaemia.",
+     "Absent renal elimination, as in renal failure, causes hyperkalaemia.",
      "",
-     "Cell lysis releases potassium and raises it."
+     "Cell lysis releases potassium and causes hyperkalaemia."
     ],
     "slides": [
      {
@@ -2232,6 +2447,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-acid-base/17.jpg",
       "lec": "Acid-base balance",
       "n": 17
+     },
+     {
+      "src": "files/slides/biochem-water/24.jpg",
+      "lec": "Hydro-electrolytic balance",
+      "n": 24
      }
     ],
     "answer": 2
@@ -2239,16 +2459,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "What respiratory response would the course expect, and what does her pCO2 of 42 mmHg suggest?",
     "options": [
-     "Complete compensation that brings pH back to normal",
-     "Hypoventilation raising pCO2, here only to the upper limit of normal, showing that respiratory compensation is limited",
-     "No respiratory response, because the lungs only correct acidosis",
-     "Hyperventilation lowering pCO2"
+     "No respiratory response, because the respiratory centres react to acidosis but not to alkalosis",
+     "Hypoventilation raising pCO2, here only to the top of normal, so the compensation is limited",
+     "Hypoventilation raising pCO2, here well above the normal range, so the compensation is complete",
+     "Hyperventilation lowering pCO2, here only to the bottom of normal, so the compensation is limited"
     ],
     "why": "In metabolic alkalosis the high pH depresses the respiratory centres, causing alveolar hypoventilation with a rise in CO2. The slide adds that this regulation remains limited. Her pCO2 sits at the top of the 37 to 43 mmHg range while pH stays at 7.51.",
     "notes": [
-     "Her pH remains clearly alkaline.",
+     "The slide describes a response to both metabolic acidosis and alkalosis.",
      "",
-     "The lungs respond to both acidosis and alkalosis.",
+     "Her pCO2 of 42 is within 37 to 43 mmHg, and her pH stays alkaline.",
      "Hyperventilation is the response to metabolic acidosis."
     ],
     "slides": [
@@ -2269,22 +2489,32 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "Which renal mechanism normally protects against a rising bicarbonate?",
     "options": [
      "Excretion of HCO3- once its blood concentration exceeds 28 mmol/L",
-     "Increased excretion of NH4+",
-     "Increased titratable acid excretion",
-     "Increased H+ secretion in exchange for Na+"
+     "Increased excretion of H+ as ammonium ions in the final urine",
+     "Increased excretion of H+ as titratable acid in the final urine",
+     "Increased H+ secretion in exchange for Na+ in the distal convoluted tubule"
     ],
     "why": "Bicarbonate is reabsorbed in the proximal tubule, but as soon as blood HCO3- exceeds 28 mmol/L the kidney excretes it to protect against an alkaline overload. Why her kidney fails to do so, linked to her chloride and volume loss, is beyond the course.",
     "notes": [
      "",
-     "NH4+ excretion eliminates acid and regenerates bicarbonate, which would worsen alkalosis.",
-     "Titratable acid excretion also regenerates bicarbonate.",
-     "H+ secretion adds bicarbonate to the blood."
+     "For every mmol of H+ eliminated as NH4+, one mmol of HCO3- is produced, which would worsen alkalosis.",
+     "For every mmol of H+ eliminated as titratable acid, one mmol of HCO3- is produced.",
+     "H+ excretion in exchange for Na+ goes with HCO3- regeneration, which would add bicarbonate."
     ],
     "slides": [
      {
       "src": "files/slides/biochem-acid-base/15.jpg",
       "lec": "Acid-base balance",
       "n": 15
+     },
+     {
+      "src": "files/slides/biochem-acid-base/17.jpg",
+      "lec": "Acid-base balance",
+      "n": 17
+     },
+     {
+      "src": "files/slides/biochem-acid-base/18.jpg",
+      "lec": "Acid-base balance",
+      "n": 18
      }
     ],
     "answer": 0

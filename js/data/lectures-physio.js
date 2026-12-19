@@ -9414,7 +9414,7 @@ SINA.lectures["physio-muscle-2"] = {
    "followUps": {
     "3": [
      {
-      "q": "Which end plate result would point to myasthenia gravis rather than Lambert-Eaton syndrome?",
+      "q": "Which end plate result would point to a postsynaptic receptor problem rather than a presynaptic release problem?",
       "options": [
        "Fewer vesicles released per impulse, each giving 0.5 mV",
        "Miniature end plate potentials much smaller than 0.5 mV",
@@ -9422,15 +9422,15 @@ SINA.lectures["physio-muscle-2"] = {
        "Normal miniature and full end plate potentials"
       ],
       "answer": 1,
-      "why": "In myasthenia gravis autoantibodies suppress the postsynaptic nicotinic receptors, so the ACh of one vesicle has less to act on and each miniature potential is small. In Lambert-Eaton the receptors are normal but fewer vesicles are released.",
+      "why": "The lecture gives one vesicle about 0.5 mV and builds the end plate potential from about 100 of them. If the receptors are the problem, the ACh of one vesicle has less to act on, so each miniature potential is small. If release is the problem, each vesicle still gives 0.5 mV but fewer are released. The lecture names the two diseases: myasthenia gravis at the postsynaptic receptors, Lambert-Eaton at the presynaptic Ca2+ channels.",
       "notes": [
-       "This is the Lambert-Eaton pattern: release fails, receptors are normal.",
+       "This is a release problem: each vesicle acts normally but fewer are released.",
        "",
-       "A normal end plate potential rules out both, as both reduce it.",
-       "Normal results at the end plate rule out both diseases."
+       "A normal end plate potential means enough ACh acted on enough receptors.",
+       "Normal results at the end plate rule out both problems."
       ],
       "tags": [
-       "Myasthenia gravis versus Lambert-Eaton"
+       "Receptor versus release failure"
       ],
       "level": "application"
      }

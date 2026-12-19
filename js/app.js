@@ -1676,7 +1676,7 @@
       store.set(key, picked);
       var pool = [];
       shuffle(casesOf(picked)).forEach(function (c) {
-        c.qs.forEach(function (q, j) { var d = shuffleQ(q); d.case = { id: c.id, title: c.title, stem: c.stem, img: c.img, n: j + 1, of: c.qs.length }; d._from = lectureTitle(c.lecs[0]); pool.push(d); });
+        c.qs.forEach(function (q, j) { var d = shuffleQ(q); d.case = { id: c.id, title: c.title, stem: c.stem, img: c.img, n: j + 1, of: c.qs.length, src: c.source, dx: c.dx }; d._from = lectureTitle(c.lecs[0]); pool.push(d); });
       });
       p.innerHTML = '<div class="quiz-top"><button class="btn small-btn" id="qback" type="button">&larr; Change lectures</button><span class="meta">Clinical cases</span></div><div id="quiz"></div>';
       p.querySelector("#qback").addEventListener("click", picker);
@@ -2377,6 +2377,12 @@
     }).join("") + "</ul></div>";
   }
   /* outside sources for answers that go beyond the lecture slides */
+  /* after the last question of a case built on a published report: the diagnosis and a link to the report */
+  function caseSrcHTML(q) {
+    var c = q.case; if (!c || !c.src || c.n !== c.of) return "";
+    return '<div class="case-src"><p class="q-refs-h">The real case</p>' + (c.dx ? "<p><strong>" + esc(c.dx) + "</strong></p>" : "") +
+      '<p><a href="' + esc(c.src.u) + '" target="_blank" rel="noopener">' + esc(c.src.t) + "</a>" + (c.src.j ? '<span class="case-j">' + esc(c.src.j) + "</span>" : "") + "</p></div>";
+  }
   function refsHTML(q) {
     if (!q.refs || !q.refs.length) return "";
     return '<div class="q-refs"><p class="q-refs-h">Sources beyond the lecture</p><ul>' + q.refs.map(function (r) {
@@ -2699,7 +2705,7 @@
       return ans.map(function (n) { return LET[n] + ". " + q.options[n]; }).join(" and ");
     }
     function feedback(q, ok, skipped, pts) {
-      return whyHTML(q) + signHTML(q.sign) + ansFigHTML(q) + qClipHTML(q) + prepLinksHTML(q, lec.id) + slidesHTML(q) + refsHTML(q) + '<div class="rep-line q-acts"><button type="button" class="ico-btn q-rep" id="rep" aria-label="Report a mistake in this question" data-tip="Report a mistake in this question"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>';
+      return whyHTML(q) + signHTML(q.sign) + ansFigHTML(q) + qClipHTML(q) + prepLinksHTML(q, lec.id) + slidesHTML(q) + refsHTML(q) + caseSrcHTML(q) + '<div class="rep-line q-acts"><button type="button" class="ico-btn q-rep" id="rep" aria-label="Report a mistake in this question" data-tip="Report a mistake in this question"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>';
     }
     function render() {
       if (i >= qs.length) {
@@ -4095,6 +4101,7 @@
   function caseHTML(q) {
     var c = q.case; if (!c) return "";
     return '<div class="case-box"><p class="case-h"><span>' + esc(c.title) + "</span><span>" + c.n + " of " + c.of + '</span></p><p class="case-stem">' + esc(c.stem) + "</p>" +
+      (c.src ? '<p class="case-real">Based on a published case. The diagnosis and the source come after the last question.</p>' : "") +
       '<figure class="qimg case-img"><img src="' + esc(c.img || "files/cases/" + c.id + ".jpg") + '" alt="Picture for this case" loading="lazy" data-fail="parent"><figcaption>Tap the picture to enlarge it.</figcaption></figure></div>';
   }
   function qimgHTML(q) {

@@ -18521,7 +18521,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/04.jpg",
+     "src": "files/slides/semio-cv-intro/05.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 5
     }
@@ -18566,7 +18566,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/11.jpg",
+     "src": "files/slides/semio-cv-intro/12.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 12
     }
@@ -18611,7 +18611,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/16.jpg",
+     "src": "files/slides/semio-cv-intro/17.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 17
     }
@@ -18656,7 +18656,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/18.jpg",
+     "src": "files/slides/semio-cv-intro/19.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 19
     }
@@ -18701,7 +18701,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/18.jpg",
+     "src": "files/slides/semio-cv-intro/19.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 19
     }
@@ -18746,7 +18746,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/08.jpg",
+     "src": "files/slides/semio-cv-intro/09.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 9
     }
@@ -18792,7 +18792,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/09.jpg",
+     "src": "files/slides/semio-cv-intro/10.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 10
     }
@@ -18838,7 +18838,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/13.jpg",
+     "src": "files/slides/semio-cv-intro/14.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 14
     }
@@ -18884,7 +18884,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/13.jpg",
+     "src": "files/slides/semio-cv-intro/14.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 14
     }
@@ -18929,7 +18929,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/18.jpg",
+     "src": "files/slides/semio-cv-intro/19.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 19
     }
@@ -18982,9 +18982,9 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/03.jpg",
+     "src": "files/slides/semio-cv-intro/02.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 3
+     "n": 2
     }
    ],
    "refs": [
@@ -19027,7 +19027,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/05.jpg",
+     "src": "files/slides/semio-cv-intro/06.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 6
     }
@@ -19073,7 +19073,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/11.jpg",
+     "src": "files/slides/semio-cv-intro/12.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 12
     }
@@ -19179,12 +19179,12 @@ SINA.lectures["semio-cv-intro"] = {
    },
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/13.jpg",
+     "src": "files/slides/semio-cv-intro/14.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 14
     },
     {
-     "src": "files/slides/semio-cv-intro/16.jpg",
+     "src": "files/slides/semio-cv-intro/17.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 17
     }
@@ -19253,22 +19253,22 @@ SINA.lectures["semio-cv-intro"] = {
    },
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/08.jpg",
+     "src": "files/slides/semio-cv-intro/09.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 9
     },
     {
-     "src": "files/slides/semio-cv-intro/09.jpg",
+     "src": "files/slides/semio-cv-intro/10.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 10
     },
     {
-     "src": "files/slides/semio-cv-intro/13.jpg",
+     "src": "files/slides/semio-cv-intro/14.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 14
     },
     {
-     "src": "files/slides/semio-cv-intro/16.jpg",
+     "src": "files/slides/semio-cv-intro/17.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 17
     }
@@ -19329,7 +19329,7 @@ SINA.lectures["semio-cv-intro"] = {
    },
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/08.jpg",
+     "src": "files/slides/semio-cv-intro/09.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 9
     }
@@ -19402,7 +19402,7 @@ SINA.lectures["semio-cv-intro"] = {
    },
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/13.jpg",
+     "src": "files/slides/semio-cv-intro/14.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 14
     }
@@ -19450,7 +19450,7 @@ SINA.lectures["semio-cv-intro"] = {
    },
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/16.jpg",
+     "src": "files/slides/semio-cv-intro/17.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 17
     }
@@ -19499,7 +19499,7 @@ SINA.lectures["semio-cv-intro"] = {
    },
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/20.jpg",
+     "src": "files/slides/semio-cv-intro/21.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 21
     }
@@ -19543,7 +19543,7 @@ SINA.lectures["semio-cv-intro"] = {
    },
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/09.jpg",
+     "src": "files/slides/semio-cv-intro/10.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 10
     }
@@ -19617,7 +19617,7 @@ SINA.lectures["semio-cv-intro"] = {
    },
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/13.jpg",
+     "src": "files/slides/semio-cv-intro/14.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 14
     }
@@ -19735,7 +19735,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/04.jpg",
+     "src": "files/slides/semio-cv-intro/05.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 5
     }
@@ -19778,12 +19778,12 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/05.jpg",
+     "src": "files/slides/semio-cv-intro/06.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 6
     },
     {
-     "src": "files/slides/semio-cv-intro/06.jpg",
+     "src": "files/slides/semio-cv-intro/07.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 7
     }
@@ -19826,12 +19826,12 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/05.jpg",
+     "src": "files/slides/semio-cv-intro/06.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 6
     },
     {
-     "src": "files/slides/semio-cv-intro/06.jpg",
+     "src": "files/slides/semio-cv-intro/07.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 7
     }
@@ -19875,7 +19875,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/09.jpg",
+     "src": "files/slides/semio-cv-intro/10.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 10
     }
@@ -19910,7 +19910,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/09.jpg",
+     "src": "files/slides/semio-cv-intro/10.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 10
     }
@@ -19978,12 +19978,12 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/09.jpg",
+     "src": "files/slides/semio-cv-intro/10.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 10
     },
     {
-     "src": "files/slides/semio-cv-intro/13.jpg",
+     "src": "files/slides/semio-cv-intro/14.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 14
     }
@@ -20025,9 +20025,9 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/13.jpg",
+     "src": "files/slides/semio-cv-intro/16.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 14
+     "n": 16
     }
    ]
   },
@@ -20131,7 +20131,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/11.jpg",
+     "src": "files/slides/semio-cv-intro/12.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 12
     }
@@ -20174,7 +20174,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/18.jpg",
+     "src": "files/slides/semio-cv-intro/19.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 19
     }
@@ -20234,7 +20234,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/18.jpg",
+     "src": "files/slides/semio-cv-intro/19.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 19
     }
@@ -20269,7 +20269,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/18.jpg",
+     "src": "files/slides/semio-cv-intro/19.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 19
     }
@@ -20329,12 +20329,12 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/16.jpg",
+     "src": "files/slides/semio-cv-intro/17.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 17
     },
     {
-     "src": "files/slides/semio-cv-intro/18.jpg",
+     "src": "files/slides/semio-cv-intro/19.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 19
     }
@@ -20377,7 +20377,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/19.jpg",
+     "src": "files/slides/semio-cv-intro/20.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 20
     }
@@ -20420,7 +20420,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/19.jpg",
+     "src": "files/slides/semio-cv-intro/20.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 20
     }
@@ -20462,7 +20462,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/19.jpg",
+     "src": "files/slides/semio-cv-intro/20.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 20
     }
@@ -20497,7 +20497,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/19.jpg",
+     "src": "files/slides/semio-cv-intro/20.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 20
     }
@@ -20532,7 +20532,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/20.jpg",
+     "src": "files/slides/semio-cv-intro/21.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 21
     }
@@ -20599,12 +20599,12 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/08.jpg",
+     "src": "files/slides/semio-cv-intro/09.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 9
     },
     {
-     "src": "files/slides/semio-cv-intro/09.jpg",
+     "src": "files/slides/semio-cv-intro/10.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 10
     }
@@ -20647,12 +20647,12 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/09.jpg",
+     "src": "files/slides/semio-cv-intro/10.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 10
     },
     {
-     "src": "files/slides/semio-cv-intro/13.jpg",
+     "src": "files/slides/semio-cv-intro/14.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 14
     }
@@ -21195,9 +21195,9 @@ SINA.lectures["semio-cv-lhf"] = {
      "n": 2
     },
     {
-     "src": "files/slides/semio-cv-lhf/19.jpg",
+     "src": "files/slides/semio-cv-lhf/21.jpg",
      "lec": "Left heart failure",
-     "n": 15
+     "n": 21
     }
    ],
    "refs": [
@@ -21279,9 +21279,9 @@ SINA.lectures["semio-cv-lhf"] = {
    },
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/21.jpg",
+     "src": "files/slides/semio-cv-lhf/23.jpg",
      "lec": "Left heart failure",
-     "n": 16
+     "n": 23
     }
    ],
    "refs": [
@@ -21345,17 +21345,17 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/06.jpg",
      "lec": "Left heart failure",
-     "n": 4
-    },
-    {
-     "src": "files/slides/semio-cv-lhf/17.jpg",
-     "lec": "Left heart failure",
-     "n": 13
+     "n": 6
     },
     {
      "src": "files/slides/semio-cv-lhf/19.jpg",
      "lec": "Left heart failure",
-     "n": 15
+     "n": 19
+    },
+    {
+     "src": "files/slides/semio-cv-lhf/21.jpg",
+     "lec": "Left heart failure",
+     "n": 21
     }
    ],
    "refs": [
@@ -21462,12 +21462,12 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/06.jpg",
      "lec": "Left heart failure",
-     "n": 4
+     "n": 6
     },
     {
-     "src": "files/slides/semio-cv-lhf/19.jpg",
+     "src": "files/slides/semio-cv-lhf/21.jpg",
      "lec": "Left heart failure",
-     "n": 15
+     "n": 21
     }
    ],
    "refs": [
@@ -21550,9 +21550,9 @@ SINA.lectures["semio-cv-lhf"] = {
    },
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/21.jpg",
+     "src": "files/slides/semio-cv-lhf/23.jpg",
      "lec": "Left heart failure",
-     "n": 16
+     "n": 23
     }
    ],
    "refs": [
@@ -21610,7 +21610,7 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/06.jpg",
      "lec": "Left heart failure",
-     "n": 4
+     "n": 6
     }
    ],
    "refs": [
@@ -21687,12 +21687,12 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/04.jpg",
      "lec": "Left heart failure",
-     "n": 3
+     "n": 4
     },
     {
      "src": "files/slides/semio-cv-lhf/06.jpg",
      "lec": "Left heart failure",
-     "n": 4
+     "n": 6
     }
    ],
    "refs": [
@@ -21762,12 +21762,12 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/06.jpg",
      "lec": "Left heart failure",
-     "n": 4
+     "n": 6
     },
     {
-     "src": "files/slides/semio-cv-lhf/12.jpg",
+     "src": "files/slides/semio-cv-lhf/14.jpg",
      "lec": "Left heart failure",
-     "n": 10
+     "n": 14
     }
    ],
    "refs": [
@@ -21820,12 +21820,12 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/06.jpg",
      "lec": "Left heart failure",
-     "n": 4
+     "n": 6
     },
     {
-     "src": "files/slides/semio-cv-lhf/19.jpg",
+     "src": "files/slides/semio-cv-lhf/21.jpg",
      "lec": "Left heart failure",
-     "n": 15
+     "n": 21
     }
    ],
    "refs": [
@@ -21901,9 +21901,9 @@ SINA.lectures["semio-cv-lhf"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/12.jpg",
+     "src": "files/slides/semio-cv-lhf/14.jpg",
      "lec": "Left heart failure",
-     "n": 10
+     "n": 14
     }
    ],
    "refs": [
@@ -21971,9 +21971,9 @@ SINA.lectures["semio-cv-lhf"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/12.jpg",
+     "src": "files/slides/semio-cv-lhf/14.jpg",
      "lec": "Left heart failure",
-     "n": 10
+     "n": 14
     }
    ],
    "refs": [
@@ -22016,9 +22016,9 @@ SINA.lectures["semio-cv-lhf"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/09.jpg",
+     "src": "files/slides/semio-cv-lhf/11.jpg",
      "lec": "Left heart failure",
-     "n": 8
+     "n": 11
     }
    ],
    "refs": [
@@ -22109,14 +22109,14 @@ SINA.lectures["semio-cv-lhf"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/10.jpg",
-     "lec": "Left heart failure",
-     "n": 9
-    },
-    {
      "src": "files/slides/semio-cv-lhf/12.jpg",
      "lec": "Left heart failure",
-     "n": 10
+     "n": 12
+    },
+    {
+     "src": "files/slides/semio-cv-lhf/14.jpg",
+     "lec": "Left heart failure",
+     "n": 14
     }
    ],
    "refs": [
@@ -22159,9 +22159,9 @@ SINA.lectures["semio-cv-lhf"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/10.jpg",
+     "src": "files/slides/semio-cv-lhf/12.jpg",
      "lec": "Left heart failure",
-     "n": 9
+     "n": 12
     }
    ],
    "refs": [
@@ -22236,9 +22236,9 @@ SINA.lectures["semio-cv-lhf"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/09.jpg",
+     "src": "files/slides/semio-cv-lhf/11.jpg",
      "lec": "Left heart failure",
-     "n": 8
+     "n": 11
     }
    ],
    "refs": [
@@ -22281,9 +22281,9 @@ SINA.lectures["semio-cv-lhf"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/14.jpg",
+     "src": "files/slides/semio-cv-lhf/16.jpg",
      "lec": "Left heart failure",
-     "n": 11
+     "n": 16
     }
    ],
    "refs": [
@@ -22333,9 +22333,9 @@ SINA.lectures["semio-cv-lhf"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/17.jpg",
+     "src": "files/slides/semio-cv-lhf/19.jpg",
      "lec": "Left heart failure",
-     "n": 13
+     "n": 19
     }
    ],
    "refs": [
@@ -22413,7 +22413,12 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/06.jpg",
      "lec": "Left heart failure",
-     "n": 4
+     "n": 6
+    },
+    {
+     "src": "files/slides/semio-cv-lhf/07.jpg",
+     "lec": "Left heart failure",
+     "n": 7
     }
    ],
    "refs": [
@@ -22456,9 +22461,9 @@ SINA.lectures["semio-cv-lhf"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/19.jpg",
+     "src": "files/slides/semio-cv-lhf/21.jpg",
      "lec": "Left heart failure",
-     "n": 15
+     "n": 21
     }
    ],
    "refs": [
@@ -22619,9 +22624,9 @@ SINA.lectures["semio-cv-lhf"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/21.jpg",
+     "src": "files/slides/semio-cv-lhf/23.jpg",
      "lec": "Left heart failure",
-     "n": 16
+     "n": 23
     }
    ],
    "refs": [
@@ -22689,9 +22694,9 @@ SINA.lectures["semio-cv-lhf"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/21.jpg",
+     "src": "files/slides/semio-cv-lhf/23.jpg",
      "lec": "Left heart failure",
-     "n": 16
+     "n": 23
     }
    ],
    "refs": [
@@ -22780,9 +22785,9 @@ SINA.lectures["semio-cv-lhf"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/19.jpg",
+     "src": "files/slides/semio-cv-lhf/21.jpg",
      "lec": "Left heart failure",
-     "n": 15
+     "n": 21
     }
    ],
    "refs": [
@@ -23393,14 +23398,14 @@ SINA.lectures["semio-cv-rhf"] = {
    },
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/14.jpg",
+     "src": "files/slides/semio-cv-rhf/15.jpg",
      "lec": "Right heart failure",
-     "n": 11
+     "n": 15
     },
     {
-     "src": "files/slides/semio-cv-rhf/16.jpg",
+     "src": "files/slides/semio-cv-rhf/17.jpg",
      "lec": "Right heart failure",
-     "n": 13
+     "n": 17
     }
    ],
    "refs": [
@@ -23494,9 +23499,9 @@ SINA.lectures["semio-cv-rhf"] = {
      "n": 4
     },
     {
-     "src": "files/slides/semio-cv-rhf/19.jpg",
+     "src": "files/slides/semio-cv-rhf/20.jpg",
      "lec": "Right heart failure",
-     "n": 16
+     "n": 20
     }
    ],
    "refs": [
@@ -23566,12 +23571,12 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/06.jpg",
      "lec": "Right heart failure",
-     "n": 5
+     "n": 6
     },
     {
-     "src": "files/slides/semio-cv-rhf/12.jpg",
+     "src": "files/slides/semio-cv-rhf/13.jpg",
      "lec": "Right heart failure",
-     "n": 9
+     "n": 13
     }
    ],
    "refs": [
@@ -23640,9 +23645,9 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/14.jpg",
+     "src": "files/slides/semio-cv-rhf/15.jpg",
      "lec": "Right heart failure",
-     "n": 11
+     "n": 15
     }
    ],
    "refs": [
@@ -23711,9 +23716,9 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/15.jpg",
+     "src": "files/slides/semio-cv-rhf/16.jpg",
      "lec": "Right heart failure",
-     "n": 12
+     "n": 16
     }
    ],
    "refs": [
@@ -23789,9 +23794,9 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/15.jpg",
+     "src": "files/slides/semio-cv-rhf/16.jpg",
      "lec": "Right heart failure",
-     "n": 12
+     "n": 16
     }
    ],
    "refs": [
@@ -23959,7 +23964,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/06.jpg",
      "lec": "Right heart failure",
-     "n": 5
+     "n": 6
     }
    ],
    "refs": [
@@ -24000,7 +24005,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/06.jpg",
      "lec": "Right heart failure",
-     "n": 5
+     "n": 6
     }
    ],
    "refs": [
@@ -24110,9 +24115,14 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/12.jpg",
+     "src": "files/slides/semio-cv-rhf/09.jpg",
      "lec": "Right heart failure",
      "n": 9
+    },
+    {
+     "src": "files/slides/semio-cv-rhf/13.jpg",
+     "lec": "Right heart failure",
+     "n": 13
     }
    ],
    "refs": [
@@ -24190,7 +24200,12 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/12.jpg",
      "lec": "Right heart failure",
-     "n": 9
+     "n": 12
+    },
+    {
+     "src": "files/slides/semio-cv-rhf/13.jpg",
+     "lec": "Right heart failure",
+     "n": 13
     }
    ],
    "refs": [
@@ -24229,9 +24244,9 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/09.jpg",
+     "src": "files/slides/semio-cv-rhf/10.jpg",
      "lec": "Right heart failure",
-     "n": 8
+     "n": 10
     }
    ],
    "refs": [
@@ -24303,9 +24318,9 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/12.jpg",
+     "src": "files/slides/semio-cv-rhf/13.jpg",
      "lec": "Right heart failure",
-     "n": 9
+     "n": 13
     }
    ],
    "refs": [
@@ -24348,9 +24363,9 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/12.jpg",
+     "src": "files/slides/semio-cv-rhf/13.jpg",
      "lec": "Right heart failure",
-     "n": 9
+     "n": 13
     }
    ],
    "refs": [
@@ -24401,9 +24416,9 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/13.jpg",
+     "src": "files/slides/semio-cv-rhf/14.jpg",
      "lec": "Right heart failure",
-     "n": 10
+     "n": 14
     }
    ],
    "refs": [
@@ -24442,9 +24457,9 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/13.jpg",
+     "src": "files/slides/semio-cv-rhf/14.jpg",
      "lec": "Right heart failure",
-     "n": 10
+     "n": 14
     }
    ],
    "refs": [
@@ -24491,14 +24506,14 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/14.jpg",
+     "src": "files/slides/semio-cv-rhf/15.jpg",
      "lec": "Right heart failure",
-     "n": 11
+     "n": 15
     },
     {
-     "src": "files/slides/semio-cv-rhf/19.jpg",
+     "src": "files/slides/semio-cv-rhf/20.jpg",
      "lec": "Right heart failure",
-     "n": 16
+     "n": 20
     }
    ],
    "refs": [
@@ -24685,9 +24700,9 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/14.jpg",
+     "src": "files/slides/semio-cv-rhf/15.jpg",
      "lec": "Right heart failure",
-     "n": 11
+     "n": 15
     }
    ],
    "refs": [
@@ -24730,9 +24745,9 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/19.jpg",
+     "src": "files/slides/semio-cv-rhf/20.jpg",
      "lec": "Right heart failure",
-     "n": 16
+     "n": 20
     }
    ],
    "refs": [
@@ -24771,9 +24786,9 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/16.jpg",
+     "src": "files/slides/semio-cv-rhf/17.jpg",
      "lec": "Right heart failure",
-     "n": 13
+     "n": 17
     }
    ],
    "refs": [
@@ -24820,9 +24835,9 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/19.jpg",
+     "src": "files/slides/semio-cv-rhf/20.jpg",
      "lec": "Right heart failure",
-     "n": 16
+     "n": 20
     }
    ],
    "refs": [
@@ -25395,7 +25410,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/05.jpg",
      "lec": "Angina pectoris",
-     "n": 4
+     "n": 5
     }
    ]
   },
@@ -25439,7 +25454,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/04.jpg",
      "lec": "Angina pectoris",
-     "n": 3
+     "n": 4
     }
    ]
   },
@@ -25478,7 +25493,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/11.jpg",
      "lec": "Angina pectoris",
-     "n": 8
+     "n": 11
     }
    ]
   },
@@ -25521,7 +25536,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/07.jpg",
      "lec": "Angina pectoris",
-     "n": 5
+     "n": 7
     }
    ]
   },
@@ -25556,7 +25571,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/07.jpg",
      "lec": "Angina pectoris",
-     "n": 5
+     "n": 7
     }
    ]
   },
@@ -25591,7 +25606,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/07.jpg",
      "lec": "Angina pectoris",
-     "n": 5
+     "n": 7
     }
    ]
   },
@@ -25626,12 +25641,12 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/09.jpg",
      "lec": "Angina pectoris",
-     "n": 6
+     "n": 9
     },
     {
      "src": "files/slides/semio-cv-angina/11.jpg",
      "lec": "Angina pectoris",
-     "n": 8
+     "n": 11
     }
    ],
    "followUps": {
@@ -25718,7 +25733,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/11.jpg",
      "lec": "Angina pectoris",
-     "n": 8
+     "n": 11
     }
    ],
    "followUps": {
@@ -25849,9 +25864,9 @@ SINA.lectures["semio-cv-angina"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-angina/12.jpg",
+     "src": "files/slides/semio-cv-angina/13.jpg",
      "lec": "Angina pectoris",
-     "n": 10
+     "n": 13
     }
    ]
   },
@@ -25895,12 +25910,12 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/14.jpg",
      "lec": "Angina pectoris",
-     "n": 10
+     "n": 14
     },
     {
-     "src": "files/slides/semio-cv-angina/18.jpg",
+     "src": "files/slides/semio-cv-angina/19.jpg",
      "lec": "Angina pectoris",
-     "n": 12
+     "n": 19
     }
    ]
   },
@@ -25933,9 +25948,9 @@ SINA.lectures["semio-cv-angina"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-angina/17.jpg",
+     "src": "files/slides/semio-cv-angina/18.jpg",
      "lec": "Angina pectoris",
-     "n": 11
+     "n": 18
     }
    ]
   },
@@ -25977,14 +25992,14 @@ SINA.lectures["semio-cv-angina"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-angina/19.jpg",
-     "lec": "Angina pectoris",
-     "n": 13
-    },
-    {
      "src": "files/slides/semio-cv-angina/20.jpg",
      "lec": "Angina pectoris",
-     "n": 14
+     "n": 20
+    },
+    {
+     "src": "files/slides/semio-cv-angina/21.jpg",
+     "lec": "Angina pectoris",
+     "n": 21
     }
    ]
   },
@@ -26017,9 +26032,9 @@ SINA.lectures["semio-cv-angina"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-angina/19.jpg",
+     "src": "files/slides/semio-cv-angina/20.jpg",
      "lec": "Angina pectoris",
-     "n": 13
+     "n": 20
     }
    ]
   },
@@ -26052,9 +26067,9 @@ SINA.lectures["semio-cv-angina"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-angina/18.jpg",
+     "src": "files/slides/semio-cv-angina/19.jpg",
      "lec": "Angina pectoris",
-     "n": 12
+     "n": 19
     }
    ]
   },
@@ -26094,9 +26109,9 @@ SINA.lectures["semio-cv-angina"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-angina/23.jpg",
+     "src": "files/slides/semio-cv-angina/24.jpg",
      "lec": "Angina pectoris",
-     "n": 15
+     "n": 24
     }
    ]
   },
@@ -26129,9 +26144,9 @@ SINA.lectures["semio-cv-angina"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-angina/24.jpg",
+     "src": "files/slides/semio-cv-angina/25.jpg",
      "lec": "Angina pectoris",
-     "n": 16
+     "n": 25
     }
    ]
   },
@@ -26164,14 +26179,14 @@ SINA.lectures["semio-cv-angina"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-angina/20.jpg",
+     "src": "files/slides/semio-cv-angina/21.jpg",
      "lec": "Angina pectoris",
-     "n": 14
+     "n": 21
     },
     {
-     "src": "files/slides/semio-cv-angina/24.jpg",
+     "src": "files/slides/semio-cv-angina/25.jpg",
      "lec": "Angina pectoris",
-     "n": 16
+     "n": 25
     }
    ]
   },
@@ -26241,9 +26256,9 @@ SINA.lectures["semio-cv-angina"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-angina/26.jpg",
+     "src": "files/slides/semio-cv-angina/27.jpg",
      "lec": "Angina pectoris",
-     "n": 18
+     "n": 27
     }
    ]
   },
@@ -26284,9 +26299,9 @@ SINA.lectures["semio-cv-angina"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-angina/26.jpg",
+     "src": "files/slides/semio-cv-angina/27.jpg",
      "lec": "Angina pectoris",
-     "n": 18
+     "n": 27
     }
    ]
   },
@@ -26327,9 +26342,9 @@ SINA.lectures["semio-cv-angina"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-angina/26.jpg",
+     "src": "files/slides/semio-cv-angina/27.jpg",
      "lec": "Angina pectoris",
-     "n": 18
+     "n": 27
     }
    ]
   },
@@ -26366,9 +26381,9 @@ SINA.lectures["semio-cv-angina"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-angina/27.jpg",
+     "src": "files/slides/semio-cv-angina/28.jpg",
      "lec": "Angina pectoris",
-     "n": 19
+     "n": 28
     }
    ]
   },
@@ -26403,12 +26418,12 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/07.jpg",
      "lec": "Angina pectoris",
-     "n": 5
+     "n": 7
     },
     {
-     "src": "files/slides/semio-cv-angina/12.jpg",
+     "src": "files/slides/semio-cv-angina/13.jpg",
      "lec": "Angina pectoris",
-     "n": 10
+     "n": 13
     }
    ]
   },
@@ -27006,9 +27021,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
      "n": 2
     },
     {
-     "src": "files/slides/semio-cv-arrhythmia/18.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/20.jpg",
      "lec": "Arrhythmias",
-     "n": 13
+     "n": 20
     }
    ],
    "followUps": {
@@ -27142,9 +27157,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/25.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/30.jpg",
      "lec": "Arrhythmias",
-     "n": 20
+     "n": 30
     }
    ]
   },
@@ -27185,9 +27200,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/17.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/05.jpg",
      "lec": "Arrhythmias",
-     "n": 12
+     "n": 5
     }
    ]
   },
@@ -27206,6 +27221,13 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     "",
     "Left heart failure backs blood up into the lungs, giving dyspnoea and crackles rather than leg swelling.",
     "Pulmonary oedema is fluid in the lungs, not in the legs."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-arrhythmia/05.jpg",
+     "lec": "Arrhythmias",
+     "n": 5
+    }
    ],
    "miss": [
     "leg-swelling-from-embolus",
@@ -27256,9 +27278,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/17.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/19.jpg",
      "lec": "Arrhythmias",
-     "n": 12
+     "n": 19
     }
    ],
    "followUps": {
@@ -27316,9 +27338,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/17.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/19.jpg",
      "lec": "Arrhythmias",
-     "n": 12
+     "n": 19
     }
    ]
   },
@@ -27359,9 +27381,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/07.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/09.jpg",
      "lec": "Arrhythmias",
-     "n": 6
+     "n": 9
     }
    ]
   },
@@ -27402,9 +27424,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/09.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/11.jpg",
      "lec": "Arrhythmias",
-     "n": 7
+     "n": 11
     }
    ]
   },
@@ -27437,9 +27459,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/10.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/12.jpg",
      "lec": "Arrhythmias",
-     "n": 8
+     "n": 12
     }
    ]
   },
@@ -27480,9 +27502,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/10.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/12.jpg",
      "lec": "Arrhythmias",
-     "n": 8
+     "n": 12
     }
    ]
   },
@@ -27583,9 +27605,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
      "n": 2
     },
     {
-     "src": "files/slides/semio-cv-arrhythmia/23.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/27.jpg",
      "lec": "Arrhythmias",
-     "n": 18
+     "n": 27
     }
    ]
   },
@@ -27626,9 +27648,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/15.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/17.jpg",
      "lec": "Arrhythmias",
-     "n": 11
+     "n": 17
     }
    ]
   },
@@ -27661,9 +27683,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/18.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/20.jpg",
      "lec": "Arrhythmias",
-     "n": 13
+     "n": 20
     }
    ]
   },
@@ -27701,9 +27723,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/18.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/20.jpg",
      "lec": "Arrhythmias",
-     "n": 13
+     "n": 20
     }
    ],
    "followUps": {
@@ -27805,9 +27827,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/21.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/25.jpg",
      "lec": "Arrhythmias",
-     "n": 16
+     "n": 25
     }
    ]
   },
@@ -27845,9 +27867,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/21.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/25.jpg",
      "lec": "Arrhythmias",
-     "n": 16
+     "n": 25
     }
    ]
   },
@@ -27880,9 +27902,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/23.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/27.jpg",
      "lec": "Arrhythmias",
-     "n": 18
+     "n": 27
     }
    ]
   },
@@ -27919,9 +27941,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/23.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/27.jpg",
      "lec": "Arrhythmias",
-     "n": 18
+     "n": 27
     }
    ]
   },
@@ -27962,9 +27984,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/23.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/27.jpg",
      "lec": "Arrhythmias",
-     "n": 18
+     "n": 27
     }
    ]
   },
@@ -28001,9 +28023,14 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/23.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/27.jpg",
      "lec": "Arrhythmias",
-     "n": 18
+     "n": 27
+    },
+    {
+     "src": "files/slides/semio-cv-arrhythmia/28.jpg",
+     "lec": "Arrhythmias",
+     "n": 28
     }
    ]
   },
@@ -28552,7 +28579,7 @@ SINA.lectures["semio-cv-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-revision/28.jpg",
+     "src": "files/slides/semio-cv-revision/29.jpg",
      "lec": "Cardiovascular revision",
      "n": 29
     }
@@ -28587,7 +28614,7 @@ SINA.lectures["semio-cv-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-revision/28.jpg",
+     "src": "files/slides/semio-cv-revision/29.jpg",
      "lec": "Cardiovascular revision",
      "n": 29
     }
@@ -28628,7 +28655,7 @@ SINA.lectures["semio-cv-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-revision/28.jpg",
+     "src": "files/slides/semio-cv-revision/29.jpg",
      "lec": "Cardiovascular revision",
      "n": 29
     }
@@ -28664,7 +28691,7 @@ SINA.lectures["semio-cv-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-revision/29.jpg",
+     "src": "files/slides/semio-cv-revision/30.jpg",
      "lec": "Cardiovascular revision",
      "n": 30
     }
@@ -28706,7 +28733,7 @@ SINA.lectures["semio-cv-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-revision/29.jpg",
+     "src": "files/slides/semio-cv-revision/30.jpg",
      "lec": "Cardiovascular revision",
      "n": 30
     }
@@ -28749,7 +28776,7 @@ SINA.lectures["semio-cv-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-revision/29.jpg",
+     "src": "files/slides/semio-cv-revision/30.jpg",
      "lec": "Cardiovascular revision",
      "n": 30
     }
@@ -28792,7 +28819,7 @@ SINA.lectures["semio-cv-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-revision/29.jpg",
+     "src": "files/slides/semio-cv-revision/30.jpg",
      "lec": "Cardiovascular revision",
      "n": 30
     }
@@ -28828,7 +28855,7 @@ SINA.lectures["semio-cv-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-revision/29.jpg",
+     "src": "files/slides/semio-cv-revision/30.jpg",
      "lec": "Cardiovascular revision",
      "n": 30
     }
@@ -29256,12 +29283,12 @@ SINA.lectures["semio-cv-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-revision/28.jpg",
+     "src": "files/slides/semio-cv-revision/29.jpg",
      "lec": "Cardiovascular revision",
      "n": 29
     },
     {
-     "src": "files/slides/semio-cv-revision/29.jpg",
+     "src": "files/slides/semio-cv-revision/30.jpg",
      "lec": "Cardiovascular revision",
      "n": 30
     }
@@ -29360,9 +29387,9 @@ SINA.lectures["semio-cv-revision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-revision/19.jpg",
+     "src": "files/slides/semio-cv-revision/28.jpg",
      "lec": "Cardiovascular revision",
-     "n": 19
+     "n": 28
     }
    ]
   },
@@ -29438,7 +29465,7 @@ SINA.lectures["semio-cv-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-revision/28.jpg",
+     "src": "files/slides/semio-cv-revision/29.jpg",
      "lec": "Cardiovascular revision",
      "n": 29
     }
@@ -29474,7 +29501,7 @@ SINA.lectures["semio-cv-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-revision/29.jpg",
+     "src": "files/slides/semio-cv-revision/30.jpg",
      "lec": "Cardiovascular revision",
      "n": 30
     }

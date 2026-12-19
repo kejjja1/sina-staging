@@ -1440,7 +1440,7 @@ SINA.slideNotes = {
  ],
  "semio-cv-intro": [
   {
-   "slide": "Slide 11",
+   "slide": "Slide 12",
    "text": "The slide ties cyanosis to poor perfusion and reads it in anaemia as very low haemoglobin; in fact central cyanosis means low arterial oxygen saturation, which in anaemia must be severe to show.",
    "refs": [
     {

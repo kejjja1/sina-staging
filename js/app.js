@@ -4101,7 +4101,7 @@
   function caseHTML(q) {
     var c = q.case; if (!c) return "";
     return '<div class="case-box"><p class="case-h"><span>' + esc(c.title) + "</span><span>" + c.n + " of " + c.of + '</span></p><p class="case-stem">' + esc(c.stem) + "</p>" +
-      (c.src ? '<p class="case-real">Based on a published case. The diagnosis and the source come after the last question.</p>' : "") +
+      (c.src ? '<p class="case-real">A real patient, published in ' + esc(c.src.pub || "a medical journal") + ". The article and the diagnosis come after the last question.</p>" : "") +
       '<figure class="qimg case-img"><img src="' + esc(c.img || "files/cases/" + c.id + ".jpg") + '" alt="Picture for this case" loading="lazy" data-fail="parent"><figcaption>Tap the picture to enlarge it.</figcaption></figure></div>';
   }
   function qimgHTML(q) {

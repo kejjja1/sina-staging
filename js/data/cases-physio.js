@@ -9,16 +9,17 @@ SINA.cases = (SINA.cases || []).concat([
    "physio-muscle-workshop"
   ],
   "title": "The man who choked at dinner",
-  "stem": "A man in his 70s, a heavy smoker, comes to the emergency department after choking on food. Over the past year his legs have grown steadily weaker, and in recent months he has had trouble swallowing, slurred speech and constipation. On examination he has drooping eyelids, weakness of all four limbs and weak reflexes. After he contracts his biceps hard for a few seconds, his biceps reflex comes back to normal. Repetitive stimulation of a hand nerve at 30 Hz makes the muscle response grow by 225%.",
+  "stem": "A man in his 70s, a heavy smoker, comes to the emergency department after choking on food. Over the past year his legs have grown steadily weaker, and in recent months he has had trouble swallowing, slurred speech and constipation. On examination he has drooping eyelids, weakness of all four limbs and weak reflexes. After he contracts his biceps, his biceps reflex comes back to normal. Repetitive stimulation of the ulnar nerve at 30 Hz makes the response of a small hand muscle grow by 225% in amplitude.",
   "source": {
    "t": "Paraneoplastic Lambert-Eaton myasthenic syndrome: a diagnostic challenge",
    "j": "Viveiros L et al. BMJ Case Reports, 2023",
+   "pub": "BMJ Case Reports, 2023",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9884852/"
   },
   "dx": "Lambert-Eaton syndrome, later found together with a small cell lung cancer. The link with the cancer is beyond the course.",
   "qs": [
    {
-    "q": "Which mechanism best explains why his reflex returns after a brief strong contraction?",
+    "q": "Which mechanism best explains why his reflex returns after he contracts the muscle?",
     "options": [
      "Repeated action potentials let Ca2+ build up in the nerve terminal, so more vesicles fuse and more acetylcholine is released",
      "Repeated contraction increases the number of nicotinic receptors exposed at the end plate",
@@ -112,17 +113,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why does the same disease also give him constipation?",
     "options": [
-     "Sympathetic and parasympathetic preganglionic neurons both release acetylcholine by the same Ca2+-dependent vesicle fusion, so autonomic transmission falls too",
-     "Sympathetic preganglionic neurons release norepinephrine, which is exclusively affected by the antibodies",
-     "Autonomic postganglionic neurons universally release acetylcholine onto nicotinic receptors of smooth muscle",
-     "Smooth muscle of the gut contracts only when Ca2+ binds troponin, which the antibodies block"
+     "Acetylcholine is also a transmitter of the autonomic nervous system, and at every chemical synapse its release depends on Ca2+ entering the terminal through voltage-gated channels",
+     "The antibodies block the nicotinic receptors of the smooth muscle of his gut",
+     "Autonomic nerves release only norepinephrine, and the antibodies destroy it in the cleft",
+     "Gut smooth muscle contracts only when Ca2+ binds troponin, which the antibodies block"
     ],
-    "why": "Acetylcholine is the transmitter of the neuromuscular junction and of the autonomic nervous system. At every chemical synapse, release depends on Ca2+ entering the terminal. Antibodies against the terminal Ca2+ channels therefore weaken autonomic synapses as well as the end plate.",
+    "why": "The lecture lists acetylcholine as a transmitter at neuromuscular synapses and in the autonomic nervous system. At every chemical synapse the action potential opens voltage-gated Ca2+ channels in the terminal, and Ca2+ triggers exocytosis of the transmitter. Antibodies against those channels can therefore weaken autonomic synapses as well as the end plate. Which autonomic synapses are involved is beyond the course.",
     "notes": [
      "",
-     "Preganglionic neurons of both divisions release acetylcholine, not norepinephrine.",
-     "Sympathetic postganglionic neurons mostly release norepinephrine, and smooth muscle does not use nicotinic receptors.",
-     "Smooth muscle uses calmodulin and myosin light chain kinase, not troponin."
+     "His defect is presynaptic, in the Ca2+ channels of the nerve terminal, not in receptors.",
+     "The lecture lists acetylcholine as a transmitter of the autonomic nervous system. The word only spoils it.",
+     "Smooth muscle passes the Ca2+ signal through calmodulin to myosin light chain kinase, not through troponin."
     ],
     "slides": [
      {
@@ -134,12 +135,17 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/physio-chemical/18.jpg",
       "lec": "Synapses and chemical communication",
       "n": 18
+     },
+     {
+      "src": "files/slides/physio-muscle-2/22.jpg",
+      "lec": "Muscle physiology, part II",
+      "n": 22
      }
     ],
     "answer": 0
    },
    {
-    "q": "He gets stronger on pyridostigmine, an acetylcholinesterase inhibitor. Why can it help although his receptors are normal?",
+    "q": "He is treated with pyridostigmine, an acetylcholinesterase inhibitor, among other drugs. Why can such a drug help although his receptors are normal?",
     "options": [
      "It keeps the smaller amount of acetylcholine in the cleft for longer, so it keeps acting on the receptors and the end plate potential grows",
      "It increases Ca2+ entry into the nerve terminal, which corrects the primary defect",
@@ -176,10 +182,11 @@ SINA.cases = (SINA.cases || []).concat([
    "physio-muscle-2"
   ],
   "title": "Cola-coloured urine after a goal",
-  "stem": "A 23-year-old man has had muscle pain with exercise since his school years. He has learned that if he slows down for a few minutes when the pain starts, he can then carry on more easily. Twice, after tensing his arms hard while cheering a goal, he developed severe muscle pain and urine the colour of cola. His creatine kinase reached 62,000 and 120,000 IU/L in these episodes, normal being below 250.",
+  "stem": "A 23-year-old man has had muscle pain with exercise since his school years. During a 12-minute walk test he shows a second wind. Twice, after tensing his arms while cheering a goal, he developed severe muscle pain and urine the colour of cola. His creatine kinase reached 62,000 and 120,000 IU/L in these episodes, normal being below 250.",
   "source": {
    "t": "Emotionally-intense situations can result in rhabdomyolysis in McArdle disease",
    "j": "Brady S et al. BMJ Case Reports, 2014",
+   "pub": "BMJ Case Reports, 2014",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4187416/"
   },
   "dx": "McArdle disease, type V glycogen storage disease, confirmed by genetic testing.",
@@ -214,7 +221,7 @@ SINA.cases = (SINA.cases || []).concat([
     "answer": 0
    },
    {
-    "q": "What explains his second wind after slowing down for a few minutes?",
+    "q": "What explains the second wind he shows on the walk test?",
     "options": [
      "His muscle switches to blood-borne glucose and fatty acids, burned by oxidative metabolism",
      "His glycogen phosphorylase is reactivated once glucose-6-phosphate falls during the rest",
@@ -225,7 +232,7 @@ SINA.cases = (SINA.cases || []).concat([
     "notes": [
      "",
      "The enzyme is absent, not inhibited. Nothing can reactivate it.",
-     "Creatine phosphate covers only about ten seconds of work, not a lasting improvement.",
+     "The lecture explains the second wind by blood-borne glucose and fatty acids, not by creatine phosphate.",
      "His problem is using glycogen, not making it, and lactate barely rises in him anyway."
     ],
     "slides": [
@@ -274,7 +281,7 @@ SINA.cases = (SINA.cases || []).concat([
      "Do heavy weight training to enlarge his glycogen stores",
      "Eat a high-fat meal before exercise so that his glycogen is spared"
     ],
-    "why": "The lecture's table gives sucrose before exercise and gentle aerobic exercise for McArdle disease. Sugar in the blood offers a fuel that does not need muscle phosphorylase, and gentle aerobic work relies on oxidative metabolism. His attacks came from intense, static tensing of the arms.",
+    "why": "The lecture's table gives sucrose before exercise and gentle aerobic exercise for McArdle disease. Sugar in the blood offers a fuel that does not need muscle phosphorylase, and gentle aerobic work relies on oxidative metabolism. His attacks came after tensing his arms while cheering.",
     "notes": [
      "",
      "The lecture advises gentle aerobic exercise, not complete rest.",
@@ -301,10 +308,11 @@ SINA.cases = (SINA.cases || []).concat([
    "physio-muscle-2"
   ],
   "title": "Found unconscious in the olive grove",
-  "stem": "An 84-year-old farmer is found unconscious in his field after spraying an organophosphate insecticide on his olive trees. In the emergency department his pupils are pinpoint. Tears are running, his airways are full of secretions and narrowed, his skin is wet with sweat and he has passed urine. Fine twitches ripple across the muscles of his face and limbs. Over the next day his heart slows to an extreme bradycardia.",
+  "stem": "An 84-year-old man is found unconscious in his field after spraying an organophosphate pesticide on his olive plants. In the emergency department his pupils are pinpoint. Tears are running, his airways are full of secretions and narrowed, his skin is wet with sweat and he is incontinent of urine. He has muscle fasciculations, including around his mouth. Over the next day his heart slows to an extreme bradycardia.",
   "source": {
    "t": "Organophosphates pesticide poisoning: a peculiar case report",
    "j": "Faluomi M et al. Journal of Emergency and Critical Care Medicine, 2022",
+   "pub": "the Journal of Emergency and Critical Care Medicine, 2022",
    "u": "https://jeccm.amegroups.org/article/view/7712/html"
   },
   "dx": "Organophosphate poisoning, an acetylcholinesterase inhibitor. His treatment with atropine and pralidoxime is beyond the course.",
@@ -315,7 +323,7 @@ SINA.cases = (SINA.cases || []).concat([
      "The enzyme that splits acetylcholine in the cleft is inhibited, so acetylcholine stays bound and the postsynaptic potentials last as long as it does",
      "Acetylcholine is no longer taken back by reuptake, which is the only way its action ends",
      "More vesicles fuse because the presynaptic Ca2+ channels stay open",
-     "The insecticide binds the receptors itself and opens them permanently"
+     "The pesticide binds the receptors itself and opens them permanently"
     ],
     "why": "A graded postsynaptic potential continues as long as the transmitter is bound, so the transmitter must be removed. For acetylcholine the main route is acetylcholinesterase in the cleft, which splits it into acetate and choline. The workshop lists organophosphates and nerve agents such as sarin as acetylcholinesterase inhibitors.",
     "notes": [
@@ -368,7 +376,7 @@ SINA.cases = (SINA.cases || []).concat([
     "answer": 0
    },
    {
-    "q": "Which agent acts at the neuromuscular junction by the same mechanism as his insecticide?",
+    "q": "Which agent acts at the neuromuscular junction by the same mechanism as his pesticide?",
     "options": [
      "Sarin",
      "Botulinum toxin",
@@ -431,10 +439,11 @@ SINA.cases = (SINA.cases || []).concat([
    "physio-myotatic"
   ],
   "title": "A disc grinder and a locked jaw",
-  "stem": "A 63-year-old man from a rural area cuts his right knee with a disc grinder, and the wound is sutured at a local clinic. His tetanus vaccination is incomplete. About a week later he cannot open his mouth, his face is fixed in a forced grin, his neck is rigid and his abdominal muscles are hard. Spasms arch his back. He is fully oriented and his sensation is normal.",
+  "stem": "A 63-year-old man from a rural area cuts his right knee with a disc grinder, and the wound is sutured at a local clinic. His tetanus vaccination is incomplete. One week after the injury he comes to hospital unable to open his mouth, his face is fixed in a forced grin, his neck is rigid and his abdominal muscles are hard. Spasms arch his back. He is fully oriented and his sensation is normal.",
   "source": {
    "t": "Generalized Tetanus in an Adult Patient",
    "j": "Castaneda K et al. Cureus, 2023",
+   "pub": "Cureus, 2023",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10561902/"
   },
   "dx": "Generalized tetanus from Clostridium tetani, grown from his blood. His intensive care course is beyond the course.",
@@ -569,6 +578,7 @@ SINA.cases = (SINA.cases || []).concat([
   "source": {
    "t": "Young woman with blurry vision",
    "j": "DiTullio C et al. JACEP Open, 2021",
+   "pub": "JACEP Open, 2021",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7819349/"
   },
   "dx": "Bilateral internuclear ophthalmoplegia from a demyelinating lesion, the first sign of multiple sclerosis. Her steroid treatment is beyond the course.",
@@ -687,10 +697,11 @@ SINA.cases = (SINA.cases || []).concat([
    "physio-bioen-revision"
   ],
   "title": "A girl who is always hungry",
-  "stem": "A 9-year-old girl of Pakistani origin weighs 94.4 kg, above the 99.9th percentile for her age. She and her cousin both have severe obesity with an insatiable appetite. Their serum leptin is undetectable, and both carry the same mutation on both copies of the leptin gene.",
+  "stem": "A 9-year-old girl of Pakistani origin weighs 94.4 kg, above the 99.9th percentile for her age. She and her cousin both have severe obesity with an insatiable appetite. Their serum leptin is undetectable, and both carry the same mutation on both copies of the leptin gene. Her fasting plasma insulin is 41 µU/ml, normal being 5 to 20, with a normal fasting glucose.",
   "source": {
    "t": "Effects of recombinant leptin therapy in a child with congenital leptin deficiency",
-   "j": "Farooqi IS et al. New England Journal of Medicine, 1999. The lecture shows this child.",
+   "j": "Farooqi IS et al. New England Journal of Medicine, 1999",
+   "pub": "the New England Journal of Medicine, 1999",
    "u": "https://pubmed.ncbi.nlm.nih.gov/10486419/"
   },
   "dx": "Congenital leptin deficiency from an ob gene mutation. Daily recombinant leptin cut her appetite and her fat mass.",
@@ -754,7 +765,7 @@ SINA.cases = (SINA.cases || []).concat([
     "answer": 0
    },
    {
-    "q": "Her insulin is very high. Which statement from the lecture helps explain this?",
+    "q": "Her insulin is high. Which statement from the lecture helps explain this?",
     "options": [
      "Leptin normally inhibits insulin biosynthesis and secretion by the beta cells, and she has no leptin",
      "Leptin normally stimulates insulin secretion, so insulin rises to replace it",
@@ -822,10 +833,11 @@ SINA.cases = (SINA.cases || []).concat([
    "physio-renal-acidbase"
   ],
   "title": "Kidneys after a hip replacement",
-  "stem": "A 46-year-old man with high blood pressure and mild chronic kidney disease takes lisinopril, an ACE inhibitor, and hydrochlorothiazide, a diuretic. Before an elective hip replacement he is given celecoxib, an anti-inflammatory drug. During surgery his blood pressure falls and he loses blood. Over the next 36 hours his creatinine rises from 1.21 to 2.58 mg/dL, his urine output keeps falling and he develops a metabolic acidosis.",
+  "stem": "A 46-year-old man with high blood pressure and mild chronic kidney disease takes lisinopril, an ACE inhibitor, and hydrochlorothiazide, a diuretic. Before an elective hip replacement he is given celecoxib, an anti-inflammatory drug. Around the operation his blood pressure falls and he becomes anaemic. Within 36 hours his creatinine rises from 1.21 to 2.58 mg/dL, his urine output falls and he develops a metabolic acidosis.",
   "source": {
-   "t": "Quadruple whammy: post-operative acute kidney injury in chronic kidney disease patients on triple whammy medications",
+   "t": "\"Quadruple whammy\": a preventable newly described syndrome of post-operative AKI in CKD II and CKD III patients on combination \"triple whammy\" medications. A Mayo Clinic Health System, Eau Claire, Wisconsin experience",
    "j": "Onuigbo MA, Agbasi N. Nigerian Journal of Clinical Practice, 2014, case II",
+   "pub": "the Nigerian Journal of Clinical Practice, 2014",
    "u": "https://ajol.info/index.php/njcp/article/view/108671"
   },
   "dx": "Acute kidney injury after surgery in a patient taking an ACE inhibitor, a diuretic and an anti-inflammatory drug, a combination known as the triple whammy. How anti-inflammatory drugs limit afferent dilation is beyond the course. His kidney function recovered within a month.",
@@ -850,6 +862,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/physio-renal-gfr-reg/07.jpg",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 7
+     },
+     {
+      "src": "files/slides/physio-renal-gfr-reg/04.jpg",
+      "lec": "Renal physiology 4: regulation of GFR",
+      "n": 4
      },
      {
       "src": "files/slides/physio-renal-gfr-reg/03.jpg",
@@ -901,7 +918,7 @@ SINA.cases = (SINA.cases || []).concat([
      "",
      "Colloid osmotic pressure opposes filtration.",
      "Kf depends on the permeability and surface of the barrier, not on blood pressure.",
-     "Capsular pressure rises with obstruction of outflow, not with low blood pressure."
+     "Nothing in his story raises capsular pressure. Low blood pressure lowers the blood hydrostatic pressure instead."
     ],
     "slides": [
      {
@@ -955,10 +972,11 @@ SINA.cases = (SINA.cases || []).concat([
    "physio-pain"
   ],
   "title": "Both ears hurt at breakfast",
-  "stem": "A 47-year-old man with high blood pressure and coronary artery disease, who had two earlier heart attacks treated with stents, wakes with sudden pain and fullness in both ears that lasts 30 to 45 minutes. He has no chest, jaw or arm pain, no breathlessness, no nausea and no sweating. His ear examination is normal. His troponin rises over the next day, and angiography shows narrowed branches of a coronary artery. After stenting, the ear pain goes.",
+  "stem": "A 47-year-old man with high blood pressure and coronary artery disease, who had two earlier heart attacks treated with stents, wakes and, as he is about to eat breakfast, develops sudden pain in both ears that lasts 30 to 45 minutes. He has no chest, jaw or arm pain, no breathlessness, no nausea and no sweating. His ear examination is normal. His troponin rises over the next day, and angiography shows narrowed branches of a coronary artery. After stenting, the ear pain goes.",
   "source": {
    "t": "Myocardial Infarction Presenting as Ear Fullness and Pain",
    "j": "Ugalde I et al. Journal of Investigative Medicine High Impact Case Reports, 2018",
+   "pub": "the Journal of Investigative Medicine High Impact Case Reports, 2018",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5846929/"
   },
   "dx": "A heart attack felt as ear pain. The authors suggest the vagus nerve as the route. The exact pathway to the ear is beyond the course.",

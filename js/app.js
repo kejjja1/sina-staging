@@ -1672,6 +1672,11 @@
       sync();
     }
     /* clinical cases: each patient's questions stay together, the patients come in a random order */
+    function typeOpts() {
+      var o = [["all", "All types"], ["new", "Not seen"], ["wrong", "Still wrong"], ["rep", "Repeated in past papers"]];
+      var nc = casesOf(picked).length; if (nc) o.push(["cases", "Clinical cases (" + nc + ")"]);
+      return o;
+    }
     function startCases() {
       store.set(key, picked);
       var pool = [];
@@ -1680,6 +1685,12 @@
       });
       p.innerHTML = '<div class="quiz-top"><button class="btn small-btn" id="qback" type="button">&larr; Change lectures</button><span class="meta">Clinical cases</span></div><div id="quiz"></div>';
       p.querySelector("#qback").addEventListener("click", picker);
+      /* the same type menu as the practice set, so a student can switch back to the lecture questions */
+      var cqt = p.querySelector(".quiz-top"), csel = document.createElement("select");
+      csel.className = "qt-count qt-which"; csel.setAttribute("aria-label", "Type of questions");
+      typeOpts().forEach(function (o) { var e = document.createElement("option"); e.value = o[0]; e.textContent = o[1]; if (o[0] === "cases") e.selected = true; csel.appendChild(e); });
+      csel.addEventListener("change", function () { which = csel.value; store.set("sina:pwhich", which); start(mode === "exam"); });
+      cqt.insertBefore(csel, cqt.querySelector(".meta"));
       questionsPanel(p.querySelector("#quiz"), { id: "cases:" + picked.slice().sort().join("+"), mcqs: pool }); window.scrollTo(0, 0);
     }
     /* questions answered wrong that are due again (sina:missq, spaced like the flashcards) */
@@ -1732,12 +1743,13 @@
           var sel2 = document.createElement("select");
           sel2.className = cls; sel2.setAttribute("aria-label", label);
           opts.forEach(function (o) { var e = document.createElement("option"); e.value = o[0]; e.textContent = o[1]; if (o[0] === cur) e.selected = true; sel2.appendChild(e); });
-          sel2.addEventListener("change", function () { onPick(sel2.value); start(mode === "exam"); });
+          sel2.addEventListener("change", function () { if (onPick(sel2.value) !== false) start(mode === "exam"); });
           qt.insertBefore(sel2, qt.querySelector(".meta"));
         };
-        mk("qt-count qt-which", "Questions to include", [["all", "All questions"], ["new", "Not seen"], ["wrong", "Still wrong"], ["rep", "Repeated in past papers"]], which,
-          function (v) { which = v; store.set("sina:pwhich", v); });
-        mk("qt-count", "How many questions", [["10", "10 questions"], ["20", "20 questions"], ["40", "40 questions"], ["all", "All questions"]], count,
+        /* left: which kind of questions, right: how many, so the two never read the same */
+        mk("qt-count qt-which", "Type of questions", typeOpts(), which,
+          function (v) { if (v === "cases") { startCases(); return false; } which = v; store.set("sina:pwhich", v); });
+        mk("qt-count", "Number of questions", [["10", "10 questions"], ["20", "20 questions"], ["40", "40 questions"], ["all", "All " + cand.length + " questions"]], count,
           function (v) { count = v; store.set("sina:qcount", v); });
       })();
       /* 3D model questions on or off, from inside the quiz */

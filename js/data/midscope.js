@@ -6,5 +6,7 @@ SINA.midNote = {"anat3": "<strong>Neuroanatomy</strong>: Prof. Fliyou said the m
 
 /* Slides with a mistake from the lecture itself: shown above the slide wherever a question links it. */
 SINA.slideErr = {
- "files/slides/anat3-cerebellum/09.jpg": "the two boxes are swapped. The vermis controls axial muscles, posture and gait; the cerebellar hemispheres coordinate (limb) movement. The answer and explanation above are correct."
+ "files/slides/anat3-cerebellum/09.jpg": "the two boxes are swapped. The vermis controls axial muscles, posture and gait; the cerebellar hemispheres coordinate (limb) movement. The answer and explanation above are correct.",
+ "files/slides/fa-neural-26/40.jpg": "hyperventilation lowers pCO2, which constricts cerebral vessels and DECREASES cerebral blood flow. That is how it lowers ICP. The slide says it increases flow.",
+ "files/slides/fa-endocrine/19.jpg": "prolonged glucocorticoid use suppresses ACTH and causes secondary adrenal insufficiency, not hypoaldosteronism. Aldosterone is mostly spared because it is driven by the renin-angiotensin system."
 };

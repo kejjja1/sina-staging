@@ -3651,9 +3651,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/19.jpg",
+      "src": "files/slides/anat3-spinal-cord/20.jpg",
       "lec": "Anatomy of the spinal cord",
-      "n": 19
+      "n": 20
      }
     ]
    },
@@ -4267,9 +4267,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/19.jpg",
+      "src": "files/slides/anat3-spinal-cord/20.jpg",
       "lec": "Anatomy of the spinal cord",
-      "n": 19
+      "n": 20
      }
     ]
    },
@@ -4883,9 +4883,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/29.jpg",
+      "src": "files/slides/anat3-spinal-cord/34.jpg",
       "lec": "Anatomy of the spinal cord",
-      "n": 29
+      "n": 34
      }
     ]
    },
@@ -5499,9 +5499,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/30.jpg",
+      "src": "files/slides/anat3-spinal-cord/35.jpg",
       "lec": "Anatomy of the spinal cord",
-      "n": 30
+      "n": 35
      }
     ]
    },
@@ -5571,9 +5571,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/14.jpg",
+      "src": "files/slides/anat3-spinal-cord/15.jpg",
       "lec": "Anatomy of the spinal cord",
-      "n": 14
+      "n": 15
      }
     ]
    }
@@ -6091,9 +6091,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/14.jpg",
+      "src": "files/slides/anat3-spinal-cord/15.jpg",
       "lec": "Anatomy of the spinal cord",
-      "n": 14
+      "n": 15
      }
     ]
    },
@@ -6115,9 +6115,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/31.jpg",
+      "src": "files/slides/anat3-spinal-cord/36.jpg",
       "lec": "Anatomy of the spinal cord",
-      "n": 31
+      "n": 36
      }
     ]
    },
@@ -6187,9 +6187,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/17.jpg",
+      "src": "files/slides/anat3-spinal-cord/18.jpg",
       "lec": "Anatomy of the spinal cord",
-      "n": 17
+      "n": 18
      }
     ]
    }
@@ -7514,9 +7514,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/24.jpg",
+      "src": "files/slides/anat3-pns/26.jpg",
       "lec": "Anatomy of the peripheral nervous system",
-      "n": 24
+      "n": 26
      }
     ]
    },
@@ -7552,9 +7552,9 @@ SINA.papers = [
       "n": 2
      },
      {
-      "src": "files/slides/anat3-pns/39.jpg",
+      "src": "files/slides/anat3-pns/44.jpg",
       "lec": "Anatomy of the peripheral nervous system",
-      "n": 39
+      "n": 44
      }
     ]
    },
@@ -7582,9 +7582,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/18.jpg",
+      "src": "files/slides/anat3-pns/20.jpg",
       "lec": "Anatomy of the peripheral nervous system",
-      "n": 18
+      "n": 20
      }
     ]
    },
@@ -7611,9 +7611,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/19.jpg",
+      "src": "files/slides/anat3-pns/21.jpg",
       "lec": "Anatomy of the peripheral nervous system",
-      "n": 19
+      "n": 21
      }
     ]
    },
@@ -7641,9 +7641,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/26.jpg",
+      "src": "files/slides/anat3-pns/28.jpg",
       "lec": "Anatomy of the peripheral nervous system",
-      "n": 26
+      "n": 28
      }
     ]
    },
@@ -7670,14 +7670,14 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/13.jpg",
-      "lec": "Anatomy of the peripheral nervous system",
-      "n": 13
-     },
-     {
       "src": "files/slides/anat3-pns/15.jpg",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 15
+     },
+     {
+      "src": "files/slides/anat3-pns/17.jpg",
+      "lec": "Anatomy of the peripheral nervous system",
+      "n": 17
      }
     ]
    },
@@ -7705,9 +7705,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/20.jpg",
+      "src": "files/slides/anat3-pns/22.jpg",
       "lec": "Anatomy of the peripheral nervous system",
-      "n": 20
+      "n": 22
      }
     ]
    },
@@ -8451,9 +8451,9 @@ SINA.papers = [
     "why": "Petrous part separates middle and posterior fossae. Mastoid is behind the meatus. Styloid = styloglossus, stylohyoid, stylopharyngeus.",
     "slides": [
      {
-      "src": "files/slides/anat3-pns/20.jpg",
+      "src": "files/slides/anat3-pns/22.jpg",
       "lec": "Anatomy of the peripheral nervous system",
-      "n": 20
+      "n": 22
      }
     ],
     "notes": [
@@ -8941,9 +8941,9 @@ SINA.papers = [
     "why": "Crossing nasal fibres carry the temporal fields of both eyes.",
     "slides": [
      {
-      "src": "files/slides/anat3-pns/15.jpg",
+      "src": "files/slides/anat3-pns/17.jpg",
       "lec": "Anatomy of the peripheral nervous system",
-      "n": 15
+      "n": 17
      }
     ],
     "notes": [

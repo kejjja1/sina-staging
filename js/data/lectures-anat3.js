@@ -52794,9 +52794,9 @@ SINA.lectures["anat3-spinal-cord"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat3-spinal-cord/30.jpg",
+     "src": "files/slides/anat3-spinal-cord/35.jpg",
      "lec": "Anatomy of the spinal cord",
-     "n": 30
+     "n": 35
     }
    ]
   },
@@ -52959,9 +52959,9 @@ SINA.lectures["anat3-spinal-cord"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat3-spinal-cord/28.jpg",
+     "src": "files/slides/anat3-spinal-cord/33.jpg",
      "lec": "Anatomy of the spinal cord",
-     "n": 28
+     "n": 33
     }
    ]
   },
@@ -53094,9 +53094,9 @@ SINA.lectures["anat3-spinal-cord"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat3-spinal-cord/21.jpg",
+     "src": "files/slides/anat3-spinal-cord/22.jpg",
      "lec": "Anatomy of the spinal cord",
-     "n": 21
+     "n": 22
     }
    ]
   },
@@ -53597,9 +53597,9 @@ SINA.lectures["anat3-spinal-cord"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat3-spinal-cord/32.jpg",
+     "src": "files/slides/anat3-spinal-cord/37.jpg",
      "lec": "Anatomy of the spinal cord",
-     "n": 32
+     "n": 37
     }
    ]
   },
@@ -53736,9 +53736,9 @@ SINA.lectures["anat3-spinal-cord"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat3-spinal-cord/32.jpg",
+     "src": "files/slides/anat3-spinal-cord/37.jpg",
      "lec": "Anatomy of the spinal cord",
-     "n": 32
+     "n": 37
     }
    ]
   },
@@ -53935,9 +53935,9 @@ SINA.lectures["anat3-spinal-cord"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat3-spinal-cord/32.jpg",
+     "src": "files/slides/anat3-spinal-cord/37.jpg",
      "lec": "Anatomy of the spinal cord",
-     "n": 32
+     "n": 37
     }
    ]
   },
@@ -54006,9 +54006,9 @@ SINA.lectures["anat3-spinal-cord"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat3-spinal-cord/19.jpg",
+     "src": "files/slides/anat3-spinal-cord/20.jpg",
      "lec": "Anatomy of the spinal cord",
-     "n": 19
+     "n": 20
     }
    ]
   },
@@ -54077,9 +54077,9 @@ SINA.lectures["anat3-spinal-cord"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat3-spinal-cord/35.jpg",
+     "src": "files/slides/anat3-spinal-cord/41.jpg",
      "lec": "Anatomy of the spinal cord",
-     "n": 35
+     "n": 41
     }
    ]
   },
@@ -54123,9 +54123,9 @@ SINA.lectures["anat3-spinal-cord"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat3-spinal-cord/30.jpg",
+     "src": "files/slides/anat3-spinal-cord/35.jpg",
      "lec": "Anatomy of the spinal cord",
-     "n": 30
+     "n": 35
     }
    ]
   },
@@ -54593,9 +54593,9 @@ SINA.lectures["anat3-spinal-cord"] = {
    "why": "The thoracic part, T1 to T12, is narrower with relatively less grey matter. The cervical and lumbar parts hold the enlargements, C4 to T1 for the upper limb and L1 to S3 for the lower limb.",
    "slides": [
     {
-     "src": "files/slides/anat3-spinal-cord/14.jpg",
+     "src": "files/slides/anat3-spinal-cord/15.jpg",
      "lec": "Anatomy of the spinal cord",
-     "n": 14
+     "n": 15
     }
    ],
    "notes": [
@@ -54639,9 +54639,9 @@ SINA.lectures["anat3-spinal-cord"] = {
      "n": 13
     },
     {
-     "src": "files/slides/anat3-spinal-cord/34.jpg",
+     "src": "files/slides/anat3-spinal-cord/40.jpg",
      "lec": "Anatomy of the spinal cord",
-     "n": 34
+     "n": 40
     }
    ],
    "notes": [
@@ -54711,9 +54711,9 @@ SINA.lectures["anat3-spinal-cord"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat3-spinal-cord/19.jpg",
+     "src": "files/slides/anat3-spinal-cord/20.jpg",
      "lec": "Anatomy of the spinal cord",
-     "n": 19
+     "n": 20
     }
    ],
    "answer": 3,
@@ -54771,9 +54771,9 @@ SINA.lectures["anat3-spinal-cord"] = {
    "why": "The pia sends lateral frontal septa, the denticulate ligaments, which insert between the root exits and attach to the dural sheath.",
    "slides": [
     {
-     "src": "files/slides/anat3-spinal-cord/29.jpg",
+     "src": "files/slides/anat3-spinal-cord/34.jpg",
      "lec": "Anatomy of the spinal cord",
-     "n": 29
+     "n": 34
     }
    ],
    "notes": [
@@ -54812,9 +54812,9 @@ SINA.lectures["anat3-spinal-cord"] = {
    "why": "The epidural space, outside the dura, holds fat and the venous plexus; CSF is in the subarachnoid space.",
    "slides": [
     {
-     "src": "files/slides/anat3-spinal-cord/39.jpg",
+     "src": "files/slides/anat3-spinal-cord/47.jpg",
      "lec": "Anatomy of the spinal cord",
-     "n": 39
+     "n": 47
     }
    ],
    "notes": [
@@ -54858,9 +54858,9 @@ SINA.lectures["anat3-spinal-cord"] = {
      "n": 8
     },
     {
-     "src": "files/slides/anat3-spinal-cord/14.jpg",
+     "src": "files/slides/anat3-spinal-cord/15.jpg",
      "lec": "Anatomy of the spinal cord",
-     "n": 14
+     "n": 15
     }
    ],
    "notes": [
@@ -76701,9 +76701,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "Afferent nerves bring information to the CNS; efferent nerves carry signals from the CNS to organs and muscles.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/06.jpg",
+     "src": "files/slides/anat3-pns/07.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 6
+     "n": 7
     }
    ],
    "notes": [
@@ -76790,9 +76790,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "The trigeminal nerve (V) is mixed: sensation of the face and motor supply to the muscles of mastication. The facial nerve (VII) moves the muscles of facial expression.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/08.jpg",
+     "src": "files/slides/anat3-pns/10.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 8
+     "n": 10
     }
    ],
    "notes": [
@@ -76902,9 +76902,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "III, VII and IX contact autonomic ganglia: III for pupillary constriction, VII and IX for salivation. X targets ganglia in the thoracic and upper abdominal cavities.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/09.jpg",
+     "src": "files/slides/anat3-pns/11.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 9
+     "n": 11
     }
    ],
    "notes": [
@@ -76968,9 +76968,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "Olfactory axons from bipolar neurons of the olfactory epithelium pass through the cribriform plate of the ethmoid and synapse in the olfactory bulbs.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/10.jpg",
+     "src": "files/slides/anat3-pns/12.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 10
+     "n": 12
     }
    ],
    "notes": [
@@ -77009,9 +77009,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "Photoreceptors (rods and cones) convert light; bipolar, ganglion and horizontal cells process the signal; the axons of the ganglion cells form the optic nerve.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/11.jpg",
+     "src": "files/slides/anat3-pns/13.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 11
+     "n": 13
     }
    ],
    "notes": [
@@ -77050,9 +77050,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "Each optic tract carries the contralateral visual field of both eyes (right tract = left field), so a right tract lesion gives a left homonymous hemianopia.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/13.jpg",
+     "src": "files/slides/anat3-pns/15.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 13
+     "n": 15
     }
    ],
    "notes": [
@@ -77162,9 +77162,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "The primary visual cortex, V1 or area 17, lies around the calcarine sulcus of the occipital lobe.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/14.jpg",
+     "src": "files/slides/anat3-pns/16.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 14
+     "n": 16
     }
    ],
    "notes": [
@@ -77203,9 +77203,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "CN IV supplies the superior oblique. CN VI supplies the lateral rectus. CN III supplies the superior, inferior and medial recti, inferior oblique and levator palpebrae superioris.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/16.jpg",
+     "src": "files/slides/anat3-pns/18.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 16
+     "n": 18
     }
    ],
    "notes": [
@@ -77315,9 +77315,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "The sensory fibres of V synapse in the large trigeminal (Gasserian) ganglion, which sits in Meckel's cave.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/18.jpg",
+     "src": "files/slides/anat3-pns/20.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 18
+     "n": 20
     }
    ],
    "notes": [
@@ -77356,9 +77356,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "Ophthalmic (sensory): superior orbital fissure. Maxillary (sensory): foramen rotundum. Mandibular (sensory and motor): foramen ovale.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/18.jpg",
+     "src": "files/slides/anat3-pns/20.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 18
+     "n": 20
     }
    ],
    "notes": [
@@ -77445,9 +77445,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "The upper face receives bilateral upper motor neuron input; the lower face only contralateral input. A supranuclear lesion such as a stroke therefore weakens only the lower face, while a facial nerve lesion (Bell's palsy) weakens the whole half-face.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/19.jpg",
+     "src": "files/slides/anat3-pns/21.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 19
+     "n": 21
     }
    ],
    "notes": [
@@ -77486,9 +77486,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "Three segments in the temporal bone: labyrinthine (narrowest, to the geniculate ganglion), tympanic (horizontal, above the oval window) and mastoid (nerve to stapedius and chorda tympani).",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/20.jpg",
+     "src": "files/slides/anat3-pns/22.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 20
+     "n": 22
     }
    ],
    "notes": [
@@ -77552,9 +77552,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "After leaving the skull by the stylomastoid foramen, the facial nerve enters the parotid gland and divides into five purely motor branches, the parotid plexus: temporal, zygomatic, buccal, marginal mandibular and cervical.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/21.jpg",
+     "src": "files/slides/anat3-pns/23.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 21
+     "n": 23
     }
    ],
    "notes": [
@@ -77618,9 +77618,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "The phrenic nerve comes from the cervical plexus, C1 to C4: it arises from C3 to C5, mainly C4, descends across the anterior scalene and supplies the diaphragm.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/26.jpg",
+     "src": "files/slides/anat3-pns/28.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 26
+     "n": 28
     }
    ],
    "notes": [
@@ -77659,9 +77659,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "The lumbar plexus supplies the pelvic region and anterior leg; its major nerve is the femoral, which gives the saphenous nerve.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/26.jpg",
+     "src": "files/slides/anat3-pns/28.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 26
+     "n": 28
     }
    ],
    "notes": [
@@ -77700,9 +77700,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "The sciatic nerve, from L4 to S3, leaves the pelvis through the greater sciatic foramen, usually below the piriformis.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/27.jpg",
+     "src": "files/slides/anat3-pns/30.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 27
+     "n": 30
     }
    ],
    "notes": [
@@ -77741,9 +77741,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "The sciatic nerve runs down the posterior thigh on adductor magnus, supplying the hamstrings, and divides near the popliteal fossa into the tibial and common fibular nerves.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/27.jpg",
+     "src": "files/slides/anat3-pns/30.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 27
+     "n": 30
     }
    ],
    "notes": [
@@ -77782,9 +77782,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "The lecture: the most common cause of sciatica is a bulging or herniated disc.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/27.jpg",
+     "src": "files/slides/anat3-pns/30.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 27
+     "n": 30
     }
    ],
    "notes": [
@@ -77823,9 +77823,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "A single somatic motor neuron runs from the ventral horn to skeletal muscle with no ganglion and releases acetylcholine onto nicotinic receptors.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/31.jpg",
+     "src": "files/slides/anat3-pns/34.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 31
+     "n": 34
     }
    ],
    "notes": [
@@ -77864,9 +77864,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "The patellar reflex: quadriceps stretch, muscle spindle, sensory neuron, spinal cord, motor neuron, contraction. The lecture calls it monosynaptic; it tests spinal segment integrity.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/33.jpg",
+     "src": "files/slides/anat3-pns/36.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 33
+     "n": 36
     }
    ],
    "notes": [
@@ -77905,9 +77905,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "Sympathetic: thoracolumbar, from the lateral horn of T1 to L2. Parasympathetic: craniosacral, from brainstem nuclei of III, VII, IX, X and S2 to S4.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/39.jpg",
+     "src": "files/slides/anat3-pns/44.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 39
+     "n": 44
     }
    ],
    "notes": [
@@ -77975,9 +77975,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "Sympathetic: faster heart, mydriasis, bronchodilation, less gut motility, sweating, skin and visceral vasoconstriction, glucose release. Gut motility and bladder contraction are parasympathetic.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/38.jpg",
+     "src": "files/slides/anat3-pns/43.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 38
+     "n": 43
     }
    ],
    "notes": [
@@ -78089,9 +78089,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "Parasympathetic cranial outflow: III, VII, IX and X.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/39.jpg",
+     "src": "files/slides/anat3-pns/44.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 39
+     "n": 44
     }
    ],
    "notes": [
@@ -78134,9 +78134,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "The enteric system lies in the gut wall: the myenteric (Auerbach's) plexus controls motility and the submucosal (Meissner's) plexus regulates secretion and blood flow.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/41.jpg",
+     "src": "files/slides/anat3-pns/46.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 41
+     "n": 46
     }
    ],
    "notes": [
@@ -78274,9 +78274,9 @@ SINA.lectures["anat3-pns"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat3-pns/08.jpg",
+     "src": "files/slides/anat3-pns/10.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 8
+     "n": 10
     }
    ]
   },
@@ -78372,9 +78372,9 @@ SINA.lectures["anat3-pns"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat3-pns/20.jpg",
+     "src": "files/slides/anat3-pns/22.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 20
+     "n": 22
     }
    ]
   },
@@ -78390,9 +78390,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "Fight or flight is a whole-body response: faster heart, dilated pupils and bronchioles, less gut activity, sweating, glucose release, all at once. The other three are parasympathetic. Note that the slides use SNS for the somatic system; Pr Rghioui uses it for sympathetic.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/38.jpg",
+     "src": "files/slides/anat3-pns/43.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 38
+     "n": 43
     }
    ],
    "notes": [
@@ -78578,9 +78578,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "Most sympathetic postganglionic fibres release norepinephrine (or epinephrine); sweat glands are the exception, with acetylcholine. Preganglionic fibres of both divisions use acetylcholine.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/38.jpg",
+     "src": "files/slides/anat3-pns/43.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 38
+     "n": 43
     }
    ],
    "notes": [
@@ -78960,9 +78960,9 @@ SINA.lectures["anat3-pns"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat3-pns/38.jpg",
+     "src": "files/slides/anat3-pns/43.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 38
+     "n": 43
     }
    ]
   },
@@ -78978,9 +78978,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "Horner's syndrome is a lesion of the sympathetic pathway: ptosis, miosis and anhidrosis.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/43.jpg",
+     "src": "files/slides/anat3-pns/48.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 43
+     "n": 48
     }
    ],
    "notes": [
@@ -79234,9 +79234,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "The sympathetic division inhibits gastrointestinal motility and secretion. Pupil constriction, peristalsis and bladder voiding are parasympathetic.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/38.jpg",
+     "src": "files/slides/anat3-pns/43.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 38
+     "n": 43
     }
    ],
    "notes": [
@@ -79399,9 +79399,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "These fibres are the sympathetic pathway to the eye and face from the hypothalamus through the cord to the superior cervical ganglion. Damage gives Horner's syndrome: ptosis, miosis, anhidrosis.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/43.jpg",
+     "src": "files/slides/anat3-pns/48.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 43
+     "n": 48
     }
    ],
    "notes": [
@@ -79920,9 +79920,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "Parasympathetic: brainstem nuclei of III, VII, IX and X, and spinal segments S2 to S4.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/39.jpg",
+     "src": "files/slides/anat3-pns/44.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 39
+     "n": 44
     }
    ],
    "notes": [
@@ -80087,9 +80087,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "Most sympathetic postganglionic fibres release norepinephrine; sweat glands are the exception and receive acetylcholine.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/38.jpg",
+     "src": "files/slides/anat3-pns/43.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 38
+     "n": 43
     }
    ],
    "notes": [
@@ -80128,9 +80128,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "Parasympathetic preganglionic fibres are long and synapse in terminal ganglia near or within the target organ; the postganglionic fibres are short.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/39.jpg",
+     "src": "files/slides/anat3-pns/44.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 39
+     "n": 44
     }
    ],
    "notes": [
@@ -80285,9 +80285,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "Raynaud's disease: excessive sympathetic vasoconstriction in the extremities. An exaggerated parasympathetic response is vasovagal syncope; a sympathetic pathway lesion is Horner's syndrome.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/43.jpg",
+     "src": "files/slides/anat3-pns/48.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 43
+     "n": 48
     }
    ],
    "notes": [
@@ -80408,9 +80408,9 @@ SINA.lectures["anat3-pns"] = {
    "why": "Myenteric (Auerbach's) plexus: gastrointestinal motility. Submucosal (Meissner's) plexus: secretions and blood flow. Both lie in the gut wall and are modulated by both autonomic divisions.",
    "slides": [
     {
-     "src": "files/slides/anat3-pns/41.jpg",
+     "src": "files/slides/anat3-pns/46.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 41
+     "n": 46
     }
    ],
    "notes": [
@@ -80498,9 +80498,9 @@ SINA.lectures["anat3-pns"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat3-pns/26.jpg",
+     "src": "files/slides/anat3-pns/28.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 26
+     "n": 28
     }
    ]
   },
@@ -80610,9 +80610,9 @@ SINA.lectures["anat3-pns"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat3-pns/26.jpg",
+     "src": "files/slides/anat3-pns/28.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 26
+     "n": 28
     }
    ]
   },
@@ -80687,9 +80687,9 @@ SINA.lectures["anat3-pns"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat3-pns/26.jpg",
+     "src": "files/slides/anat3-pns/28.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 26
+     "n": 28
     }
    ]
   },
@@ -80864,9 +80864,9 @@ SINA.lectures["anat3-pns"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat3-pns/27.jpg",
+     "src": "files/slides/anat3-pns/30.jpg",
      "lec": "Anatomy of the peripheral nervous system",
-     "n": 27
+     "n": 30
     }
    ]
   }

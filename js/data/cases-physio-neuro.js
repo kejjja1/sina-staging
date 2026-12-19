@@ -20,16 +20,16 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "Why are her lateral ventricles dilated while her third and fourth ventricles stay normal?",
     "options": [
      "CSF made by the choroid plexus keeps entering the lateral ventricles but cannot pass through the foramen of Monro into the third ventricle",
-     "The cyst blocks the cerebral aqueduct, so CSF backs up into the lateral ventricles only",
      "Her arachnoid granulations have stopped absorbing CSF, which always dilates the lateral ventricles alone",
-     "The cyst itself secretes CSF, which fills the lateral ventricles from inside"
+     "The cyst itself secretes CSF, which fills the lateral ventricles from inside",
+     "The cyst blocks the cerebral aqueduct, so CSF backs up into the lateral ventricles only"
     ],
     "why": "CSF is produced by the choroid plexus and flows from the lateral ventricles through the foramen of Monro into the third ventricle, then through the cerebral aqueduct into the fourth ventricle. A block at the foramen of Monro traps the fluid upstream, so only the lateral ventricles swell, while everything downstream keeps a normal size.",
     "notes": [
      "",
-     "A block of the aqueduct would also dilate the third ventricle, which sits upstream of it. Her third ventricle is normal.",
      "Failed absorption would back fluid up through the whole system, including the third and fourth ventricles.",
-     "The CSF comes from the choroid plexus. The mass is an obstacle, not a source."
+     "The CSF comes from the choroid plexus. The mass is an obstacle, not a source.",
+     "A block of the aqueduct would also dilate the third ventricle, which sits upstream of it. Her third ventricle is normal."
     ],
     "slides": [
      {
@@ -48,17 +48,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "If her CSF could flow normally, what would happen to it after it leaves the fourth ventricle?",
     "options": [
-     "It passes through the foramen of Magendie into the subarachnoid space and is absorbed by the arachnoid granulations into the superior sagittal sinus",
-     "It flows back through the cerebral aqueduct into the third ventricle to be produced again",
+     "It drains straight into the venous circulation through the foramen of Monro",
      "It is reabsorbed exclusively by the choroid plexus that produced it",
-     "It drains straight into the venous circulation through the foramen of Monro"
+     "It flows back through the cerebral aqueduct into the third ventricle to be produced again",
+     "It passes through the foramen of Magendie into the subarachnoid space and is absorbed by the arachnoid granulations into the superior sagittal sinus"
     ],
     "why": "The lecture follows one direction of flow: choroid plexus, lateral ventricles, foramen of Monro, third ventricle, cerebral aqueduct, fourth ventricle, foramen of Magendie, subarachnoid space, arachnoid granulations, superior sagittal sinus and the venous circulation.",
     "notes": [
-     "",
-     "CSF flows one way, from the third to the fourth ventricle, never back.",
+     "The foramen of Monro links the lateral and third ventricles. It is not a route into the veins.",
      "The choroid plexus produces CSF. Absorption happens at the arachnoid granulations.",
-     "The foramen of Monro links the lateral and third ventricles. It is not a route into the veins."
+     "CSF flows one way, from the third to the fourth ventricle, never back.",
+     ""
     ],
     "slides": [
      {
@@ -67,22 +67,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 28
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Which statement best explains why a block of CSF flow raises the pressure inside her skull?",
     "options": [
-     "CSF production goes on while its outflow is blocked, so fluid accumulates in the ventricles and intracranial pressure rises",
-     "The choroid plexus stops producing CSF as soon as flow is blocked, so the pressure comes only from the mass itself",
+     "CSF is a still fluid that never circulates, so only a new mass can change intracranial pressure",
      "Accumulated CSF always enlarges the head at any age, which lets the pressure fall again",
-     "CSF is a still fluid that never circulates, so only a new mass can change intracranial pressure"
+     "The choroid plexus stops producing CSF as soon as flow is blocked, so the pressure comes only from the mass itself",
+     "CSF production goes on while its outflow is blocked, so fluid accumulates in the ventricles and intracranial pressure rises"
     ],
     "why": "Hydrocephalus is defined on the slide as an abnormal accumulation of CSF in the ventricles that increases intracranial pressure. The fluid accumulates because the choroid plexus keeps producing it while the flow chain toward the arachnoid granulations is interrupted. The slide adds that the head enlarges only if this happens in childhood. Why an adult skull cannot expand is beyond the course.",
     "notes": [
-     "",
-     "If production stopped there would be no accumulation of CSF, yet her lateral ventricles are dilated.",
+     "CSF circulates continuously from the choroid plexus to the venous sinuses.",
      "The slide limits head enlargement to childhood. In an adult the pressure has nowhere to go.",
-     "CSF circulates continuously from the choroid plexus to the venous sinuses."
+     "If production stopped there would be no accumulation of CSF, yet her lateral ventricles are dilated.",
+     ""
     ],
     "slides": [
      {
@@ -96,21 +96,21 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 28
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Which statement about the normal functions of the CSF that is now trapped in her ventricles is correct?",
     "options": [
-     "Because the brain floats in CSF, its net weight falls from about 1,400 g to about 50 g, which lowers the pressure at the base of the brain",
      "CSF carries waste products from the blood into the brain, where they are broken down",
      "Hormones can never travel in CSF, because CSF is separated from the brain tissue",
+     "Because the brain floats in CSF, its net weight falls from about 1,400 g to about 50 g, which lowers the pressure at the base of the brain",
      "CSF protects the brain only against infection and gives no protection against a blow to the head"
     ],
     "why": "The lecture lists four functions of CSF: protection by cushioning a blow, buoyancy that reduces the net weight of the brain from about 1,400 g to about 50 g, excretion of waste through one-way flow from CSF to blood, and transport of hormones to remote brain areas.",
     "notes": [
-     "",
      "The flow of waste goes the other way, from the CSF to the blood.",
      "The slide calls CSF an endocrine medium that carries hormones to remote parts of the brain.",
+     "",
      "Cushioning a blow is the first function listed on the slide."
     ],
     "slides": [
@@ -120,7 +120,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 29
      }
     ],
-    "answer": 0
+    "answer": 2
    }
   ]
  },
@@ -145,16 +145,16 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "The pufferfish toxin blocks voltage-gated Na+ channels. Which part of the action potential does it prevent?",
     "options": [
      "The rising phase, because voltage-gated Na+ channels must open at threshold to let Na+ rush in and depolarize the membrane",
-     "The falling phase, because repolarization depends on Na+ leaving the cell",
+     "Only the after-hyperpolarization, because Na+ channels are what carry the membrane below rest",
      "The resting potential, because voltage-gated Na+ channels are the main open channels at rest",
-     "Only the after-hyperpolarization, because Na+ channels are what carry the membrane below rest"
+     "The falling phase, because repolarization depends on Na+ leaving the cell"
     ],
     "why": "Voltage-gated Na+ channels are closed at rest, at -70 mV, and open rapidly when threshold is reached. Their opening lets Na+ rush in and produces the depolarizing rising phase. With the channels blocked, the membrane cannot be driven past threshold into an action potential, so nerve conduction fails.",
     "notes": [
      "",
-     "Repolarization comes from voltage-gated K+ channels letting K+ out, not from Na+ leaving.",
+     "The dip below rest comes from K+ continuing to leave through slowly closing K+ channels.",
      "At rest the voltage-gated Na+ channels are closed. Leak K+ channels are the open ones.",
-     "The dip below rest comes from K+ continuing to leave through slowly closing K+ channels."
+     "Repolarization comes from voltage-gated K+ channels letting K+ out, not from Na+ leaving."
     ],
     "slides": [
      {
@@ -178,17 +178,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why would his resting membrane potential stay close to normal even though his axons can no longer fire?",
     "options": [
-     "At rest the voltage-gated Na+ channels are already closed, and the resting potential depends mostly on K+ leaking out through open leak channels",
-     "The resting potential is set exclusively by the Na+/K+ pump, which the toxin cannot reach",
      "At rest Na+ permeability is high, so blocking Na+ channels would actually make the cell more positive",
-     "The resting potential equals the Na+ equilibrium potential of +60 mV, which no toxin can change"
+     "The resting potential is set exclusively by the Na+/K+ pump, which the toxin cannot reach",
+     "The resting potential equals the Na+ equilibrium potential of +60 mV, which no toxin can change",
+     "At rest the voltage-gated Na+ channels are already closed, and the resting potential depends mostly on K+ leaking out through open leak channels"
     ],
     "why": "At rest, leak K+ channels are open and K+ permeability is high, so the membrane sits near the K+ equilibrium potential of -90 mV. Very few Na+ channels are open, and the voltage-gated ones are closed. A drug that blocks voltage-gated Na+ channels therefore removes the ability to fire without moving the resting value much.",
     "notes": [
-     "",
-     "The pump helps keep the gradients, but the lecture builds the resting value from the negative proteins, the K+ leak and the low Na+ permeability. The word exclusively spoils it.",
      "At rest Na+ permeability is low and far from its equilibrium.",
-     "The resting potential is about -70 mV, close to the K+ equilibrium, not the Na+ one."
+     "The pump helps keep the gradients, but the lecture builds the resting value from the negative proteins, the K+ leak and the low Na+ permeability. The word exclusively spoils it.",
+     "The resting potential is about -70 mV, close to the K+ equilibrium, not the Na+ one.",
+     ""
     ],
     "slides": [
      {
@@ -207,20 +207,20 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 48
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Suppose the toxin spares the mechanically gated channels of his skin receptors. Why would his fingertips still feel numb?",
     "options": [
-     "Touch can still produce graded potentials through mechanically gated channels, but without voltage-gated Na+ channels these cannot trigger action potentials that travel to the CNS",
      "Graded potentials are all-or-none events, so they are blocked together with the action potentials",
+     "Touch can still produce graded potentials through mechanically gated channels, but without voltage-gated Na+ channels these cannot trigger action potentials that travel to the CNS",
      "Graded potentials travel long distances without decrement, so the numbness must come from the brain",
      "Once threshold is reached, an action potential propagates without needing any voltage-gated channels"
     ],
     "why": "Graded potentials come from ligand-gated or mechanically gated channels, vary with stimulus strength and stay local. Action potentials are produced by voltage-gated channels and are what carry the signal along the axon. Blocking the voltage-gated Na+ channels leaves the local response but cuts the long-distance message.",
     "notes": [
-     "",
      "Graded potentials vary in size with the stimulus. It is the action potential that is all-or-none.",
+     "",
      "Graded potentials dissipate with distance. That is why the action potential is needed.",
      "Propagation is a domino effect of voltage-gated Na+ channels opening patch after patch."
     ],
@@ -241,21 +241,21 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 77
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Even his fastest myelinated motor axons fail. Which fact about saltatory conduction explains this?",
     "options": [
-     "The action potential is regenerated at each node of Ranvier, where voltage-gated Na+ and K+ channels are concentrated",
      "Myelin itself conducts the ions, so myelinated axons do not depend on channels",
      "Under the myelin, ions flow continuously along the whole axolemma",
+     "The action potential is regenerated at each node of Ranvier, where voltage-gated Na+ and K+ channels are concentrated",
      "Large axons conduct faster because they receive stronger stimuli"
     ],
     "why": "In myelinated axons there are no channels and no ion flow under the myelin. Voltage-gated Na+ and K+ channels are concentrated at the nodes of Ranvier, and the impulse jumps from node to node, regenerating at each one. If the nodal Na+ channels are blocked, the impulse cannot be regenerated and conduction stops, however large and myelinated the axon.",
     "notes": [
-     "",
      "Myelin is an insulator with no ion flow beneath it.",
      "The slide states that there are no ion channels and no ion flow under the myelin.",
+     "",
      "Conduction speed depends on diameter and myelination and is not related to stimulus strength."
     ],
     "slides": [
@@ -270,7 +270,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 78
      }
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "His reflexes are absent although nothing suggests a lesion of the spinal cord. Why?",
@@ -322,17 +322,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "What do his brisk arm reflexes indicate?",
     "options": [
+     "Hyperreflexia always means that the muscle itself is diseased",
      "An interruption of corticospinal and other descending pathways above the level of the spinal reflex arc",
      "A lesion of the Ia afferent fibres that carry spindle signals from his arm muscles",
-     "Damage to the alpha motor neurons that serve his biceps and triceps",
-     "Hyperreflexia always means that the muscle itself is diseased"
+     "Damage to the alpha motor neurons that serve his biceps and triceps"
     ],
     "why": "The lecture defines hyperreflexia as hyperactive or clonic reflexes that usually indicate an interruption of corticospinal and other descending pathways by a suprasegmental lesion, above the level of the spinal reflex pathways. Those pathways normally influence the arc, so losing them releases the reflex.",
     "notes": [
+     "The slide links hyperreflexia to descending pathways, not to the muscle.",
      "",
      "A lesion of the afferent limb weakens the reflex. It does not make it brisk.",
-     "Loss of the motor neurons removes the response, which gives hyporeflexia.",
-     "The slide links hyperreflexia to descending pathways, not to the muscle."
+     "Loss of the motor neurons removes the response, which gives hyporeflexia."
     ],
     "slides": [
      {
@@ -341,22 +341,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 17
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "What do his reduced leg reflexes indicate, by the same logic?",
     "options": [
-     "Disease of one or more components of the two-neuron reflex arc, such as the afferent fibres carrying spindle signals",
-     "A lesion of the descending pathways, which universally abolishes reflexes",
      "A normal finding, because a reflex rated 1+ on the 0 to 4+ scale is the expected response",
-     "Overactive gamma motor neurons that make his leg spindles too sensitive"
+     "A lesion of the descending pathways, which universally abolishes reflexes",
+     "Overactive gamma motor neurons that make his leg spindles too sensitive",
+     "Disease of one or more components of the two-neuron reflex arc, such as the afferent fibres carrying spindle signals"
     ],
     "why": "Hyporeflexia usually indicates disease of a component of the reflex arc itself. The myotatic arc has two neuron populations, the T-shaped afferent from the spindle and the motor neuron, linked by one central synapse. His legs show both reduced reflexes and lost position sense, which fits a problem with the afferent side. The exact site of his lesion is beyond the course.",
     "notes": [
-     "",
-     "Descending lesions give brisk reflexes, which is what his arms show. The word universally spoils it.",
      "On the scale, 2+ is normal and 1+ is a visible but diminished contraction.",
-     "Overactive gamma drive would make the spindles more responsive and the reflexes livelier, not weaker."
+     "Descending lesions give brisk reflexes, which is what his arms show. The word universally spoils it.",
+     "Overactive gamma drive would make the spindles more responsive and the reflexes livelier, not weaker.",
+     ""
     ],
     "slides": [
      {
@@ -375,21 +375,21 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 47
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "His leg reflexes appear only with reinforcement. Which mechanism from the lecture best explains how descending activity can make a reflex easier to obtain?",
     "options": [
+     "Reinforcement adds a second synapse to the arc, which always doubles the response",
      "Gamma motor neurons contract the ends of the intrafusal fibres, keeping the spindle taut and sensitive, so a tap produces more Ia firing",
      "The Golgi tendon organs are stretched and excite the alpha motor neuron through one direct synapse",
-     "Reinforcement adds a second synapse to the arc, which always doubles the response",
      "Descending activity opens the voltage-gated channels in the tendon so that the tap is felt more strongly"
     ],
     "why": "Gamma efferents from small ventral horn motor neurons contract the poles of the intrafusal fibres. Their role, as the lecture states, is to maintain spindle sensitivity, and the brain can raise or lower that sensitivity through them. A more sensitive spindle fires more Ia impulses for the same tap. How reinforcement manoeuvres are performed is beyond the course.",
     "notes": [
+     "The myotatic reflex stays monosynaptic. The word always spoils it.",
      "",
      "Golgi tendon organs sense tension and act through an inhibitory interneuron on the same muscle.",
-     "The myotatic reflex stays monosynaptic. The word always spoils it.",
      "The tendon has no role in transmission. The receptor that responds to the tap is the spindle in the muscle belly."
     ],
     "slides": [
@@ -404,22 +404,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 51
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "He has lost proprioception below the ankles. Which receptor signal about muscle length and limb movement normally reaches the brain from these muscles?",
     "options": [
-     "Muscle spindle signals carried by group Ia and II afferents, which report muscle length and the speed of stretch",
      "Golgi tendon organ signals, which are the only source of information on limb position",
+     "Signals from the extrafusal fibres, which report their own length directly to the cortex",
      "Gamma motor neuron signals, which travel from the spindle up to the brain",
-     "Signals from the extrafusal fibres, which report their own length directly to the cortex"
+     "Muscle spindle signals carried by group Ia and II afferents, which report muscle length and the speed of stretch"
     ],
     "why": "The neuromuscular spindle is the proprioceptor that reports changes in muscle length. Primary Ia endings carry dynamic and static information, length and speed of stretch, while group II endings carry static length only. Proprioception, the perception of the body in terms of movement and position, depends on such receptors.",
     "notes": [
-     "",
      "Golgi tendon organs report tension, and the spindle reports length. The word only spoils it.",
+     "Extrafusal fibres are the contractile fibres of the muscle. They have no sensory endings of their own.",
      "Gamma fibres are efferent motor fibres to the spindle, not sensory fibres.",
-     "Extrafusal fibres are the contractile fibres of the muscle. They have no sensory endings of their own."
+     ""
     ],
     "slides": [
      {
@@ -438,22 +438,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 42
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "How many synapses does his ankle jerk arc contain, and where is the cell body of its afferent neuron?",
     "options": [
-     "Two synapses, one between the afferent and motor neuron in the spinal cord and one at the neuromuscular junction, with a T-shaped afferent cell body in the dorsal root ganglion",
-     "One synapse in total, with the afferent cell body lying in the ventral horn",
      "Three synapses, because an excitatory interneuron is always placed between the afferent and the motor neuron",
-     "Two synapses, both inside the spinal cord, with the afferent cell body in the muscle spindle"
+     "One synapse in total, with the afferent cell body lying in the ventral horn",
+     "Two synapses, both inside the spinal cord, with the afferent cell body in the muscle spindle",
+     "Two synapses, one between the afferent and motor neuron in the spinal cord and one at the neuromuscular junction, with a T-shaped afferent cell body in the dorsal root ganglion"
     ],
     "why": "The lecture counts two synapses in the myotatic arc: the neuro-neuronal synapse in the cord and the neuromuscular junction. It is called monosynaptic because only one synapse lies inside the CNS. The afferent is a T-shaped neuron with its body in the spinal ganglion of the dorsal root, and motor neuron bodies lie in the ventral horn.",
     "notes": [
-     "",
-     "The ventral horn holds the efferent motor neuron bodies.",
      "The stretch reflex to the same muscle has no interneuron. Interneurons appear in the reciprocal inhibition of the antagonist.",
-     "The second synapse is the neuromuscular junction, outside the cord, and the cell body is in the dorsal root ganglion."
+     "The ventral horn holds the efferent motor neuron bodies.",
+     "The second synapse is the neuromuscular junction, outside the cord, and the cell body is in the dorsal root ganglion.",
+     ""
     ],
     "slides": [
      {
@@ -467,7 +467,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 53
      }
     ],
-    "answer": 0
+    "answer": 3
    }
   ]
  },
@@ -490,17 +490,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "In this disorder, the anaesthetic makes the Ca2+ release channels of the sarcoplasmic reticulum stay open. Which channels are these?",
     "options": [
-     "Ryanodine receptors of the terminal cisternae, which are normally gated by the dihydropyridine receptors of the T tubules",
      "Dihydropyridine receptors, which store Ca2+ inside the T tubules",
+     "The voltage-gated Na+ channels of the sarcolemma",
      "The sarcoplasmic Ca2+ ATPase, which normally pumps Ca2+ out of the sarcoplasmic reticulum",
-     "The voltage-gated Na+ channels of the sarcolemma"
+     "Ryanodine receptors of the terminal cisternae, which are normally gated by the dihydropyridine receptors of the T tubules"
     ],
     "why": "In the sarcomere parts list, the ryanodine receptors are the Ca2+ channels of the sarcoplasmic reticulum, gated by the dihydropyridine receptors, the voltage sensors of the T tubule. The terminal cisternae of each triad concentrate Ca2+ and release it into the sarcomeres to start contraction. A channel that will not close floods the sarcoplasm with Ca2+.",
     "notes": [
-     "",
      "The DHP receptor is a voltage-gated channel and sensor in the T tubule membrane. Ca2+ is stored in the sarcoplasmic reticulum.",
+     "Na+ channels propagate the action potential. They are not the source of Ca2+.",
      "The Ca2+ ATPase removes Ca2+ from the sarcoplasm back into the reticulum. It is the relaxing pump.",
-     "Na+ channels propagate the action potential. They are not the source of Ca2+."
+     ""
     ],
     "slides": [
      {
@@ -514,22 +514,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 19
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "How does a sustained rise in sarcoplasmic Ca2+ make his limbs rigid?",
     "options": [
-     "Ca2+ stays bound to troponin, tropomyosin stays off the active sites of actin, and myosin heads keep forming cross-bridges",
      "Ca2+ binds tropomyosin and makes it detach completely from the thin filament",
-     "Ca2+ binds directly to the myosin heads and gives them the force to pull",
-     "Ca2+ makes the thick and thin filaments shorten, which locks the sarcomere"
+     "Ca2+ stays bound to troponin, tropomyosin stays off the active sites of actin, and myosin heads keep forming cross-bridges",
+     "Ca2+ makes the thick and thin filaments shorten, which locks the sarcomere",
+     "Ca2+ binds directly to the myosin heads and gives them the force to pull"
     ],
     "why": "In the cross-bridge sequence, Ca2+ binding to troponin moves tropomyosin and exposes the active sites, then myosin heads bind, pivot, detach and re-cock. As long as Ca2+ stays high, the active sites stay exposed and cycling never stops, so the fibres cannot relax.",
     "notes": [
-     "",
      "Ca2+ binds troponin, which then shifts tropomyosin. Tropomyosin does not come off the filament.",
-     "Myosin heads are powered by ATP hydrolysis. Ca2+ acts through troponin on the thin filament.",
-     "Actin and myosin do not change length. The filaments slide past each other."
+     "",
+     "Actin and myosin do not change length. The filaments slide past each other.",
+     "Myosin heads are powered by ATP hydrolysis. Ca2+ acts through troponin on the thin filament."
     ],
     "slides": [
      {
@@ -543,22 +543,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 49
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Why does this runaway contraction produce so much heat and CO2?",
     "options": [
+     "CO2 comes only from his breathing circuit, and the muscle contributes nothing",
      "Every cross-bridge cycle uses ATP to detach and re-cock the myosin head, and pumping the extra Ca2+ back costs ATP too, so ATP turnover and metabolism soar",
-     "The muscle produces force by lengthening, which releases heat without using ATP",
      "Contracting muscle stops using ATP, so the energy is released as heat instead",
-     "CO2 comes only from his breathing circuit, and the muscle contributes nothing"
+     "The muscle produces force by lengthening, which releases heat without using ATP"
     ],
     "why": "ATP binding detaches myosin from actin, and its hydrolysis re-cocks the head for the next stroke. The sarcoplasmic Ca2+ ATPase also spends ATP to pump Ca2+ back. Constant cycling and pumping make muscle metabolism race, which produces heat and CO2. Muscle being a major source of body heat is on the functions slide.",
     "notes": [
+     "His PCO2 reached 109.3 mmHg while his temperature climbed to 43°C, which points to production in his own muscles.",
      "",
-     "Muscle only produces force by shortening. It does not push or produce force by lengthening.",
      "Each detachment and recocking needs a new ATP, so ATP use rises, not falls.",
-     "His PCO2 reached 109.3 mmHg while his temperature climbed to 43°C, which points to production in his own muscles."
+     "Muscle only produces force by shortening. It does not push or produce force by lengthening."
     ],
     "slides": [
      {
@@ -582,21 +582,21 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 5
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "What must happen inside his muscle fibres for them to relax?",
     "options": [
+     "Myosin ATPase activity must rise to hold the cross-bridges attached",
      "Cytosolic Ca2+ must fall as the sarcoplasmic Ca2+ ATPase pumps it back into the reticulum, so tropomyosin covers the myosin-binding sites again",
      "Ca2+ must stay bound to troponin to stop further cross-bridges from forming",
-     "Myosin ATPase activity must rise to hold the cross-bridges attached",
      "Actin and myosin must shorten to restore the resting length of the sarcomere"
     ],
     "why": "Relaxation needs the Ca2+ signal to end. The sarcoplasmic Ca2+ ATPase removes Ca2+ from the sarcoplasm and the cisternae concentrate it again. Troponin then loses its Ca2+ and tropomyosin returns over the active sites.",
     "notes": [
+     "Attached cross-bridges are contraction. Relaxation means detachment without new attachment.",
      "",
      "Ca2+ bound to troponin is the signal for contraction, not relaxation.",
-     "Attached cross-bridges are contraction. Relaxation means detachment without new attachment.",
      "The filaments never change length. During relaxation the sarcomeres lengthen as the filaments slide apart."
     ],
     "slides": [
@@ -616,22 +616,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 32
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "If you could look at a sarcomere in his rigid muscle, which change would you see compared with rest?",
     "options": [
-     "The I band and H zone would narrow while the A band keeps its width",
      "The A band would shorten while the I band stays the same",
+     "Both thick and thin filaments would shorten as the sarcomere contracts",
      "The thick myosin filaments would shorten and pull the Z discs together",
-     "Both thick and thin filaments would shorten as the sarcomere contracts"
+     "The I band and H zone would narrow while the A band keeps its width"
     ],
     "why": "In the sliding filament model, actin slides over myosin and the sarcomere shortens from Z disc to Z disc, while actin and myosin do not change length. The A band matches the length of the thick filaments, so it stays the same. The I band and H zone, which are zones without overlap, get narrower.",
     "notes": [
-     "",
      "The A band is the length of the thick filament, which does not change.",
+     "The slide states that actin and myosin do not change length.",
      "Myosin does not shorten. The thin filaments slide toward the M line.",
-     "The slide states that actin and myosin do not change length."
+     ""
     ],
     "slides": [
      {
@@ -645,7 +645,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 36
      }
     ],
-    "answer": 0
+    "answer": 3
    }
   ]
  },
@@ -669,17 +669,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which sequence best describes how her body responds to this acute stressor?",
     "options": [
-     "A rapid first phase through the sympathetic nervous system and adrenal medulla, followed by a slower and more protracted hormonal phase through the hypothalamic pituitary adrenal axis",
      "A rapid hormonal phase through cortisol, followed hours later by sympathetic activation",
-     "Only the hypothalamic pituitary adrenal axis, because psychological stressors exclusively engage hormones",
-     "A first phase of parasympathetic activation that slows and protects the heart"
+     "A first phase of parasympathetic activation that slows and protects the heart",
+     "A rapid first phase through the sympathetic nervous system and adrenal medulla, followed by a slower and more protracted hormonal phase through the hypothalamic pituitary adrenal axis",
+     "Only the hypothalamic pituitary adrenal axis, because psychological stressors exclusively engage hormones"
     ],
     "why": "The lecture describes two phases. The sympathetic and sympathetic adrenomedullary systems give a rapid adaptation, then the HPA axis, considered sluggish by comparison, gives an amplified and protracted secretory response. Psychological stressors activate both, together with limbic structures such as the amygdala and hippocampus, while parasympathetic activity is typically diminished in acute stress.",
     "notes": [
-     "",
      "The order is reversed. The hormonal HPA phase is the slow one.",
-     "Psychological stressors activate the SN, SAM and HPA systems together. The word exclusively spoils it.",
-     "In acute stress the parasympathetic system is typically diminished."
+     "In acute stress the parasympathetic system is typically diminished.",
+     "",
+     "Psychological stressors activate the SN, SAM and HPA systems together. The word exclusively spoils it."
     ],
     "slides": [
      {
@@ -698,21 +698,21 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 13
      }
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "How does her sympathetic system make the adrenal medulla release epinephrine?",
     "options": [
+     "ACTH from the anterior pituitary is the main signal for epinephrine release from the medulla",
      "Preganglionic sympathetic neurons synapse directly on the adrenal gland and release acetylcholine onto nicotinic receptors, and the gland releases epinephrine and norepinephrine in about a 4 to 1 ratio",
      "Postganglionic neurons from the paravertebral ganglia release norepinephrine onto the adrenal medulla",
-     "ACTH from the anterior pituitary is the main signal for epinephrine release from the medulla",
      "The adrenal medulla releases mainly cortisol and aldosterone into the blood"
     ],
     "why": "The adrenal gland is an exception in the sympathetic system: preganglionic neurons skip the paravertebral ganglion, synapse directly on the gland, release acetylcholine and activate nicotinic receptors. The medulla then releases epinephrine and norepinephrine, 4 to 1, into the circulation. This combines the autonomic slides of the introduction lecture with the stress lecture.",
     "notes": [
+     "ACTH drives cortisol from the adrenal cortex, not catecholamines from the medulla.",
      "",
      "There is no postganglionic neuron in this pathway. The medulla takes its place.",
-     "ACTH drives cortisol from the adrenal cortex, not catecholamines from the medulla.",
      "Cortisol and aldosterone come from the adrenal cortex. The medulla makes catecholamines."
     ],
     "slides": [
@@ -732,22 +732,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 17
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Which of the following is decreased during her acute stress response?",
     "options": [
-     "Blood flow to the gastrointestinal tract and kidneys",
      "Cardiac output",
-     "Epinephrine release from the adrenal medulla",
-     "Glucose release from the liver"
+     "Blood flow to the gastrointestinal tract and kidneys",
+     "Glucose release from the liver",
+     "Epinephrine release from the adrenal medulla"
     ],
     "why": "Fight-or-flight redistributes blood toward the active skeletal muscles and the heart and away from the GI tract, kidneys and other relatively inactive organs. Heart rate, contractility, cardiac output, epinephrine release and blood glucose all rise. This mirrors the quiz at the end of the stress lecture.",
     "notes": [
-     "",
      "Cardiac output rises with heart rate and strength of contraction.",
-     "Epinephrine release from the adrenal medulla is one of the major responses.",
-     "Blood glucose and liver glycolysis increase."
+     "",
+     "Blood glucose and liver glycolysis increase.",
+     "Epinephrine release from the adrenal medulla is one of the major responses."
     ],
     "slides": [
      {
@@ -766,22 +766,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 36
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "What normally ends the hormonal part of her stress response?",
     "options": [
-     "Cortisol feeds back to inhibit CRH and ACTH release, and acts on the hippocampus, which turns off the HPA response",
+     "Nothing ends it while she remembers the event, because cortisol never acts on the brain",
      "ACTH inhibits the adrenal cortex directly once cortisol is high",
-     "Aldosterone from the zona glomerulosa is the main stress hormone and switches itself off",
-     "Nothing ends it while she remembers the event, because cortisol never acts on the brain"
+     "Cortisol feeds back to inhibit CRH and ACTH release, and acts on the hippocampus, which turns off the HPA response",
+     "Aldosterone from the zona glomerulosa is the main stress hormone and switches itself off"
     ],
     "why": "In the HPA axis, the hypothalamus releases CRH, the anterior pituitary releases ACTH and the adrenal cortex releases cortisol. Circulating cortisol is the major inhibitor of CRH and ACTH secretion, and its feedback on the hippocampus, through the circuit to the paraventricular nucleus, is critical to terminate the stress response.",
     "notes": [
-     "",
+     "The lecture describes cortisol feedback on the hippocampus and on CRH and ACTH release.",
      "ACTH stimulates the adrenal cortex. The brake is cortisol acting upstream.",
-     "Cortisol from the zona fasciculata is the HPA stress hormone.",
-     "The lecture describes cortisol feedback on the hippocampus and on CRH and ACTH release."
+     "",
+     "Cortisol from the zona fasciculata is the HPA stress hormone."
     ],
     "slides": [
      {
@@ -795,22 +795,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 23
      }
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "She has a history of stomach ulcers. Which statement about stress and the stomach is taught in the lecture?",
     "options": [
-     "Selye found bleeding ulcers of the stomach and duodenum in his alarm reaction, and chronic stress can cause hypersecretion of gastric acid and pepsin leading to peptic ulcer disease",
-     "Cortisol is anti-inflammatory, so stress never contributes to ulcers",
      "Acute stress increases blood flow to the stomach, which is how stress ulcers form",
-     "Chronic stress affects only the cardiovascular system and spares the gut"
+     "Selye found bleeding ulcers of the stomach and duodenum in his alarm reaction, and chronic stress can cause hypersecretion of gastric acid and pepsin leading to peptic ulcer disease",
+     "Chronic stress affects only the cardiovascular system and spares the gut",
+     "Cortisol is anti-inflammatory, so stress never contributes to ulcers"
     ],
     "why": "Selye's triad of the general alarm reaction included enlarged adrenal cortex, involution of the thymus and lymphatic tissue and deep bleeding ulcers in the stomach and duodenum. Among the effects of chronic stress, the lecture lists hypersecretion of gastric acid and pepsin causing peptic ulcer disease. Whether stress caused her own ulcers is not stated in the report.",
     "notes": [
-     "",
-     "The lecture lists peptic ulcer as an effect of chronic stress. The word never spoils it.",
      "Acute stress lowers blood flow to the GI tract.",
-     "The lecture lists gastrointestinal, immune, respiratory, reproductive and skin effects as well."
+     "",
+     "The lecture lists gastrointestinal, immune, respiratory, reproductive and skin effects as well.",
+     "The lecture lists peptic ulcer as an effect of chronic stress. The word never spoils it."
     ],
     "slides": [
      {
@@ -824,7 +824,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 27
      }
     ],
-    "answer": 0
+    "answer": 1
    }
   ]
  },
@@ -847,17 +847,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why is her left pupil dilated?",
     "options": [
-     "Loss of parasympathetic drive to the pupil constrictor leaves the sympathetic dilator pathway unopposed",
      "Sympathetic overactivity through the cervical ganglion is the only way a pupil can dilate",
-     "Damage to her left optic nerve stops light from reaching the brain",
-     "Her left lens has lost elasticity, which pulls the iris open"
+     "Loss of parasympathetic drive to the pupil constrictor leaves the sympathetic dilator pathway unopposed",
+     "Her left lens has lost elasticity, which pulls the iris open",
+     "Damage to her left optic nerve stops light from reaching the brain"
     ],
     "why": "Pupil size is a balance between the two divisions. Parasympathetic fibres of the oculomotor nerve, via the ciliary ganglion, drive the constrictor, and sympathetic fibres, via the cervical ganglion, drive the dilator. When the parasympathetic supply fails, nothing opposes the dilator and the pupil stays large.",
     "notes": [
-     "",
      "Loss of the constrictor is enough to give a large pupil. The word only spoils it.",
-     "An optic nerve lesion would still allow the left pupil to constrict when light is shone into the right eye.",
-     "Loss of lens elasticity is presbyopia. It affects accommodation, not pupil size."
+     "",
+     "Loss of lens elasticity is presbyopia. It affects accommodation, not pupil size.",
+     "An optic nerve lesion would still allow the left pupil to constrict when light is shone into the right eye."
     ],
     "slides": [
      {
@@ -871,22 +871,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 14
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Her left pupil also fails to constrict when light is shone into her other eye. What does this tell you?",
     "options": [
      "The problem lies on the output side to the left pupil, because light entering either eye normally reaches both sides of the brainstem through the decussating optic pathways",
-     "The problem lies in her right retina, since the consensual response depends only on the lit eye",
      "The problem lies in the visual cortex, since the light reflex needs conscious perception",
-     "Nothing, because the consensual response is not a normal reflex"
+     "Nothing, because the consensual response is not a normal reflex",
+     "The problem lies in her right retina, since the consensual response depends only on the lit eye"
     ],
     "why": "The lecture explains the direct and consensual, or indirect, light responses by the decussation of the optic pathways, and states that a light reflex present in one eye only points to a problem with the third cranial nerve. Her left pupil ignores light from both eyes, so the input side is not the issue: the motor pathway to that pupil is.",
     "notes": [
      "",
-     "The stem says nothing to suggest her right eye fails to see light, and that would not explain a left pupil that ignores both eyes.",
      "The reflex is relayed in the pretectal area and brainstem, not the cortex.",
-     "The consensual response is a normal part of the light reflex."
+     "The consensual response is a normal part of the light reflex.",
+     "The stem says nothing to suggest her right eye fails to see light, and that would not explain a left pupil that ignores both eyes."
     ],
     "slides": [
      {
@@ -905,17 +905,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which pathway does the pupillary light reflex normally follow?",
     "options": [
+     "Retina, optic nerve, cervical sympathetic ganglion, pupil constrictor",
      "Retina, optic nerve, pretectal area, Edinger-Westphal nucleus, oculomotor nerve, ciliary ganglion, pupil constrictor",
-     "Retina, optic nerve, visual cortex, frontal eye field, facial nerve, pupil constrictor",
      "Cornea, trigeminal nerve, facial nucleus, facial nerve, pupil constrictor",
-     "Retina, optic nerve, cervical sympathetic ganglion, pupil constrictor"
+     "Retina, optic nerve, visual cortex, frontal eye field, facial nerve, pupil constrictor"
     ],
     "why": "Light signals travel in the optic nerve and, on the way to the visual cortex, also end in the pretectal area. There they connect with the parasympathetic Edinger-Westphal nucleus of the third cranial nerve, whose fibres reach the constrictor through the ciliary ganglion.",
     "notes": [
+     "The cervical sympathetic ganglion drives the dilator, not the constrictor.",
      "",
-     "The reflex does not need the cortex or the facial nerve.",
      "That is the corneal reflex, which closes the eye.",
-     "The cervical sympathetic ganglion drives the dilator, not the constrictor."
+     "The reflex does not need the cortex or the facial nerve."
     ],
     "slides": [
      {
@@ -924,22 +924,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 14
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Why does she have difficulty reading?",
     "options": [
      "Near vision needs parasympathetic contraction of the ciliary muscle, which relaxes the zonular fibres so the lens becomes thicker and its refractive power rises",
+     "She has presbyopia, because her lens proteins have denatured with age",
      "Contraction of the ciliary muscle tightens the zonular fibres and flattens the lens for near vision",
-     "Reading needs a dilated pupil, because a large pupil always improves acuity",
-     "She has presbyopia, because her lens proteins have denatured with age"
+     "Reading needs a dilated pupil, because a large pupil always improves acuity"
     ],
     "why": "Accommodation is the capacity of the lens to change its refractive power. When the ciliary muscles contract, the zonular fibres relax and the lens becomes thicker and more spherical, with higher refractive power for near vision. This is a parasympathetic event, so impaired parasympathetic supply makes near focus difficult.",
     "notes": [
      "",
+     "Presbyopia is a loss of lens elasticity with aging. She is 31 and her problem is one-sided.",
      "The relation is reversed. Ciliary relaxation tightens the zonules and flattens the lens for distance.",
-     "A constricted pupil gives better depth of focus and higher acuity. The word always spoils it.",
-     "Presbyopia is a loss of lens elasticity with aging. She is 31 and her problem is one-sided."
+     "A constricted pupil gives better depth of focus and higher acuity. The word always spoils it."
     ],
     "slides": [
      {
@@ -963,17 +963,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Her pupils still constrict at near although the left one ignores light. Which events together make up the near response taught in the course?",
     "options": [
-     "Accommodation of the lens, pupil constriction and convergence of the eyeballs",
      "Flattening of the lens, pupil dilation and divergence of the eyeballs",
-     "Accommodation of the lens, pupil dilation and convergence of the eyeballs",
-     "Eye closure, tearing and pupil constriction"
+     "Accommodation of the lens, pupil constriction and convergence of the eyeballs",
+     "Eye closure, tearing and pupil constriction",
+     "Accommodation of the lens, pupil dilation and convergence of the eyeballs"
     ],
     "why": "The lecture lists three components of near vision: thickening of the lens through ciliary muscle contraction, pupil constriction and convergence of the eyeballs. The first two are parasympathetic. Why near constriction can survive when the light reflex is lost is beyond the course.",
     "notes": [
-     "",
      "These are the changes for distant vision.",
-     "The pupil constricts for near vision, which improves depth of focus.",
-     "Eye closure and tearing make up the corneal reflex."
+     "",
+     "Eye closure and tearing make up the corneal reflex.",
+     "The pupil constricts for near vision, which improves depth of focus."
     ],
     "slides": [
      {
@@ -982,7 +982,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 24
      }
     ],
-    "answer": 0
+    "answer": 1
    }
   ]
  },
@@ -1006,17 +1006,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "His hearing loss is conductive, with an inflamed ear canal and a congested eardrum. Why can trouble before the cochlea reduce hearing even when the cochlea itself works?",
     "options": [
+     "The cochlea is filled with air, so any fluid in the middle ear blocks the path of sound",
      "Sound must pass from air into cochlear fluid, where most of it would reflect, and only the eardrum and ossicles working together raise the pressure about 20 times so that little energy is lost",
-     "The middle ear is where sound is converted into nerve impulses, so a sick middle ear silences the auditory nerve",
      "The ear canal is the only part of the ear that amplifies sound, so an inflamed canal removes all the gain",
-     "The cochlea is filled with air, so any fluid in the middle ear blocks the path of sound"
+     "The middle ear is where sound is converted into nerve impulses, so a sick middle ear silences the auditory nerve"
     ],
     "why": "The lecture states the problem: sound must pass from air into cochlear fluid and most of it would reflect. The ossicular lever and the area ratio of the large eardrum to the small oval window raise the pressure about 20 times, which is impedance matching. When the eardrum and middle ear cannot do this job, less sound energy reaches a cochlea that is still able to transduce it.",
     "notes": [
+     "The cochlea is a fluid-filled spiral of perilymph and endolymph.",
      "",
-     "Transduction happens in the hair cells of the cochlea, not in the middle ear.",
      "The canal resonates and boosts 1 to 4 kHz, but the main gain of about 20 times comes from the middle ear. The word only spoils it.",
-     "The cochlea is a fluid-filled spiral of perilymph and endolymph."
+     "Transduction happens in the hair cells of the cochlea, not in the middle ear."
     ],
     "slides": [
      {
@@ -1030,21 +1030,21 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 6
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "His stapedial reflex is absent. What does this reflex normally do?",
     "options": [
-     "When a sound is loud, the stapedius and tensor tympani stiffen the ossicular chain so that the sound is damped",
-     "When a sound is quiet, the stapedius pulls the eardrum tight so that the sound is amplified about 20 times",
      "It opens the K+ channels of the hair cells so that loud sound is transduced faster",
+     "When a sound is quiet, the stapedius pulls the eardrum tight so that the sound is amplified about 20 times",
+     "When a sound is loud, the stapedius and tensor tympani stiffen the ossicular chain so that the sound is damped",
      "It shifts the peak of the traveling wave toward the apex so that loud sounds are heard as low tones"
     ],
     "why": "The lecture calls it the attenuation reflex: with loud sound, the tensor tympani and the stapedius stiffen the ossicular chain and the sound is damped. An absent reflex means this protective damping is lost on his right side. That the stapedius is supplied by the facial nerve, which is why it fails together with his face, is beyond the course.",
     "notes": [
-     "",
-     "The reflex damps loud sound. The gain of about 20 times comes from the lever and the area ratio, not from the reflex.",
      "The K+ channels of the hair cells open when the stereocilia bend, not through a middle ear reflex.",
+     "The reflex damps loud sound. The gain of about 20 times comes from the lever and the area ratio, not from the reflex.",
+     "",
      "The place of the peak depends on frequency, not on a middle ear reflex."
     ],
     "slides": [
@@ -1054,20 +1054,20 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 7
      }
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Suppose the infection had damaged the hair cells of his cochlea instead. Which sequence would then fail?",
     "options": [
-     "Stereocilia bend, K+ from the endolymph flows in and depolarizes the cell, voltage-gated Ca2+ channels open and glutamate is released onto the auditory nerve",
      "Stereocilia bend, Na+ from the perilymph flows in and acetylcholine is released onto the auditory nerve",
+     "Stereocilia bend, K+ from the endolymph flows in and depolarizes the cell, voltage-gated Ca2+ channels open and glutamate is released onto the auditory nerve",
      "Stereocilia bend, K+ leaves the cell and hyperpolarizes it, and this triggers glutamate release",
      "Hair cells fire action potentials that run straight to the auditory cortex without any relay"
     ],
     "why": "In transduction, bending of the stereocilia opens K+ channels. The endolymph is rich in K+, so K+ flows in and depolarizes the hair cell. Voltage-gated Ca2+ channels open and glutamate is released onto the auditory nerve. Such a loss would lie in the cochlea itself, unlike his conductive loss.",
     "notes": [
-     "",
      "The hair cell sits in K+-rich endolymph and releases glutamate, not acetylcholine.",
+     "",
      "K+ enters and depolarizes the cell. Depolarization opens the Ca2+ channels that trigger release.",
      "The signal passes through the spiral ganglion and the cochlear nuclei of the brainstem before reaching the cortex."
     ],
@@ -1088,22 +1088,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 13
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Audiometry tests hearing with pure tones of different frequencies. How does a normal cochlea tell a high tone from a low one?",
     "options": [
      "By where the traveling wave peaks on the basilar membrane, near the stiff base for high tones and near the floppy apex for low tones",
      "By where the traveling wave peaks, near the apex for high tones and near the base for low tones",
-     "Only by how fast the auditory nerve fires, since the whole basilar membrane vibrates equally",
-     "In the middle ear, where each ossicle carries a different range of frequencies"
+     "In the middle ear, where each ossicle carries a different range of frequencies",
+     "Only by how fast the auditory nerve fires, since the whole basilar membrane vibrates equally"
     ],
     "why": "Sound makes a traveling wave that peaks at one place and then fades. The stiff base responds to high frequencies and the floppy apex to low frequencies, and the place of the peak encodes the pitch. This tonotopy is preserved at every relay up to the auditory cortex.",
     "notes": [
      "",
      "The map is the other way round. The base is stiff and codes high frequencies.",
-     "The lecture codes pitch by place. The word only spoils it.",
-     "The ossicles act together as one lever. Frequency is sorted by the basilar membrane."
+     "The ossicles act together as one lever. Frequency is sorted by the basilar membrane.",
+     "The lecture codes pitch by place. The word only spoils it."
     ],
     "slides": [
      {
@@ -1122,16 +1122,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "He was given eye care to prevent exposure keratitis. Using the corneal reflex, why is his right eye at risk?",
     "options": [
-     "The facial nerve carries both outputs of the corneal reflex, closing the eye and increasing the tears that wash it, so a palsy of this nerve leaves the cornea exposed and dry",
-     "The trigeminal nerve closes the eyelid, and the virus has paralysed it",
      "The cornea loses its nerve endings whenever the face is weak, so it no longer senses touch",
+     "The trigeminal nerve closes the eyelid, and the virus has paralysed it",
+     "The facial nerve carries both outputs of the corneal reflex, closing the eye and increasing the tears that wash it, so a palsy of this nerve leaves the cornea exposed and dry",
      "The cornea supplies only one third of the refractive power of the eye, so it dries easily"
     ],
     "why": "In the corneal reflex, touch on the cornea is sensed by the trigeminal nerve, which connects with the motor nucleus of the facial nerve. The facial nerve closes the eye, and the second component, lacrimation, is also controlled by the seventh cranial nerve. With a facial palsy both protective outputs are weak, so the cornea must be protected.",
     "notes": [
-     "",
-     "The trigeminal nerve is the sensory limb. Closing the eye is done by the facial nerve.",
      "His problem is on the motor side. Nothing in the report suggests the cornea lost its sensation.",
+     "The trigeminal nerve is the sensory limb. Closing the eye is done by the facial nerve.",
+     "",
      "The cornea holds about two thirds of the refractive power, and this has nothing to do with drying."
     ],
     "slides": [
@@ -1141,7 +1141,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 9
      }
     ],
-    "answer": 0
+    "answer": 2
    }
   ]
  },
@@ -1166,15 +1166,15 @@ SINA.cases = (SINA.cases || []).concat([
     "options": [
      "By tearing the olfactory nerve fibres where they cross the cribriform plate, by injuring the nasal passages, or by bruising olfactory regions of the brain",
      "By damaging the taste buds of the soft palate, which detect odours",
-     "By cutting the facial nerve, which carries all smell signals to the brain",
-     "By always destroying the olfactory bulb permanently"
+     "By always destroying the olfactory bulb permanently",
+     "By cutting the facial nerve, which carries all smell signals to the brain"
     ],
     "why": "The lecture shows three mechanisms of olfactory loss after head injury: injury or tearing of the olfactory nerve fibres at the cribriform plate, mechanical injury to the nasal passages, and contusion or haemorrhage of olfactory brain regions. Which one occurred in him is not known.",
     "notes": [
      "",
      "Taste buds detect dissolved chemicals in the mouth, not odours.",
-     "Smell travels in the olfactory nerve fibres from the receptor neurons.",
-     "His smell came back, so the damage was not permanent. The word always spoils it."
+     "His smell came back, so the damage was not permanent. The word always spoils it.",
+     "Smell travels in the olfactory nerve fibres from the receptor neurons."
     ],
     "slides": [
      {
@@ -1193,17 +1193,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why did his food lose its flavour, although no injury to his tongue is described?",
     "options": [
-     "Perception of taste is strongly influenced by information from other receptors, especially odour, so flavour depends on smell",
-     "The olfactory receptors are the taste receptors of the tongue",
+     "Taste buds are found only in the nose, so tasting needs the nasal cavity",
      "Loss of smell blocks the Na+ channel of salty taste, as amiloride does",
-     "Taste buds are found only in the nose, so tasting needs the nasal cavity"
+     "The olfactory receptors are the taste receptors of the tongue",
+     "Perception of taste is strongly influenced by information from other receptors, especially odour, so flavour depends on smell"
     ],
     "why": "The lecture states that the perception of taste is influenced by information from other receptors, especially odour, as well as by temperature, texture and past experience. Losing smell therefore removes much of what we call flavour, even with normal taste buds. The slide also warns that ageusia is not anosmia.",
     "notes": [
-     "",
-     "Olfactory receptor cells are neurons in the nasal epithelium. Taste receptor cells are in taste buds.",
+     "Taste buds sit on the tongue, palate, pharynx, larynx, epiglottis and upper oesophagus.",
      "Amiloride blocks the salty taste channel. Loss of smell has nothing to do with it.",
-     "Taste buds sit on the tongue, palate, pharynx, larynx, epiglottis and upper oesophagus."
+     "Olfactory receptor cells are neurons in the nasal epithelium. Taste receptor cells are in taste buds.",
+     ""
     ],
     "slides": [
      {
@@ -1222,22 +1222,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 9
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Which feature of the olfactory epithelium makes recovery after injury possible at all?",
     "options": [
      "Its receptor cells are neurons that can be replaced, because basal stem cells divide and develop into new receptor cells",
+     "Neurogenesis in the olfactory system rises sharply with age, which guarantees recovery in older adults",
      "Its receptor cells are ordinary epithelial cells, unlike all other sensory receptors",
-     "New receptor cells come exclusively from the taste buds of the tongue",
-     "Neurogenesis in the olfactory system rises sharply with age, which guarantees recovery in older adults"
+     "New receptor cells come exclusively from the taste buds of the tongue"
     ],
     "why": "The lecture stresses that olfactory receptor cells are neurons, and the epithelium slide shows basal cells, dividing stem cells and developing receptor cells alongside mature ones. If the basal layer is spared, new cell production is up-regulated after injury. Whether this explains his late recovery is not known and is beyond the course.",
     "notes": [
      "",
+     "Neurogenesis declines with age, by 90% between young and old mice. The word guarantees spoils it.",
      "The lecture names the olfactory receptor cells as neurons.",
-     "New receptor cells arise from the basal stem cells of the olfactory epithelium.",
-     "Neurogenesis declines with age, by 90% between young and old mice. The word guarantees spoils it."
+     "New receptor cells arise from the basal stem cells of the olfactory epithelium."
     ],
     "slides": [
      {
@@ -1262,16 +1262,16 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "When the smell of hay reached his recovered receptors, which sequence of transduction followed?",
     "options": [
      "The odorant bound a G-protein coupled receptor, adenylate cyclase made cAMP, cAMP opened channels letting Na+ and Ca2+ in, and Ca2+ opened Cl- channels that added to the depolarization",
-     "The odorant entered the cell through a selective Na+ channel, as in salty taste",
      "The odorant opened a proton channel, as in sour taste",
-     "The odorant closed leak K+ channels directly, with no second messenger"
+     "The odorant closed leak K+ channels directly, with no second messenger",
+     "The odorant entered the cell through a selective Na+ channel, as in salty taste"
     ],
     "why": "The olfactory transduction slide shows an odorant binding a receptor protein that activates a G protein. Adenylate cyclase converts ATP to cAMP, cAMP opens a channel for Na+ and Ca2+, and Ca2+ opens Ca2+-gated Cl- channels, while a Na+/Ca2+ exchanger later removes the Ca2+.",
     "notes": [
      "",
-     "Direct Na+ entry is the salty taste mechanism.",
      "The proton channel PKD2L1 belongs to sour taste.",
-     "The slide shows a G protein and cAMP as second messenger."
+     "The slide shows a G protein and cAMP as second messenger.",
+     "Direct Na+ entry is the salty taste mechanism."
     ],
     "slides": [
      {
@@ -1290,17 +1290,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Before recovery he could not smell smoke or gas at all. How is this classified?",
     "options": [
-     "Anosmia, a quantitative olfactory dysfunction",
      "Parosmia, a qualitative change in the perception of odours",
-     "Agnosia, the inability to detect any odour",
-     "Hyposmia, the complete loss of smell"
+     "Hyposmia, the complete loss of smell",
+     "Anosmia, a quantitative olfactory dysfunction",
+     "Agnosia, the inability to detect any odour"
     ],
     "why": "The lecture splits dysosmia into qualitative disorders, parosmia, phantosmia and cacosmia, and quantitative ones, normosmia, hyposmia and anosmia. Anosmia is the inability to detect odours and can be acquired, as after his injury.",
     "notes": [
-     "",
      "Parosmia means a distorted smell. He smelled nothing.",
-     "Agnosia is the inability to classify odours although they are detected.",
-     "Hyposmia is a reduced, not absent, ability to detect odours."
+     "Hyposmia is a reduced, not absent, ability to detect odours.",
+     "",
+     "Agnosia is the inability to classify odours although they are detected."
     ],
     "slides": [
      {
@@ -1309,7 +1309,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 22
      }
     ],
-    "answer": 0
+    "answer": 2
    }
   ]
  }

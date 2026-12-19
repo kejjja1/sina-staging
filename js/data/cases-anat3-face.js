@@ -21,16 +21,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Her zygomatic arch is broken. Which two bony parts meet to form it?",
     "options": [
+     "The frontal process of the zygomatic bone and the zygomatic process of the frontal bone",
      "The temporal process of the zygomatic bone and the zygomatic process of the temporal bone",
      "The maxillary process of the zygomatic bone and the zygomatic process of the maxilla",
-     "The frontal process of the zygomatic bone and the zygomatic process of the frontal bone",
      "The greater wing of the sphenoid and the squamous part of the temporal bone"
     ],
     "why": "The slides say the temporal process of the zygomatic bone forms the zygomatic arch and articulates with the temporal bone, and that the zygomatic process of the temporal bone forms the arch with it. A blow to the side of the face therefore breaks a bridge made of two bones.",
     "notes": [
+     "These meet at the frontozygomatic suture and build the lateral orbital margin.",
      "",
      "These two meet at the zygomatic eminence and infraorbital rim, not in the arch.",
-     "These meet at the frontozygomatic suture and build the lateral orbital margin.",
      "Neither of these bones takes part in the zygomatic arch."
     ],
     "slides": [
@@ -45,22 +45,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 21
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Her lateral orbital wall is also fractured. Which bones build that wall?",
     "options": [
      "The orbital surface of the zygomatic bone, the greater wing of the sphenoid and the zygomatic process of the frontal bone",
-     "The orbital plate of the ethmoid, the lacrimal bone and the body of the sphenoid",
      "The orbital surface of the maxilla, the zygomatic bone and the palatine bone",
-     "The lesser wing of the sphenoid and the orbital plate of the frontal bone"
+     "The lesser wing of the sphenoid and the orbital plate of the frontal bone",
+     "The orbital plate of the ethmoid, the lacrimal bone and the body of the sphenoid"
     ],
     "why": "The orbit slide lists the lateral wall as the zygomatic process of the frontal bone, the greater wing of the sphenoid and the orbital surface of the zygomatic bone. The zygomatic bone is shared by the arch, the lateral wall and the floor, which is why one blow to the cheekbone breaks all of them together.",
     "notes": [
      "",
-     "That is the medial wall.",
      "That is the floor of the orbit.",
-     "That is the roof of the orbit."
+     "That is the roof of the orbit.",
+     "That is the medial wall."
     ],
     "slides": [
      {
@@ -81,15 +81,15 @@ SINA.cases = (SINA.cases || []).concat([
     "options": [
      "The infraorbital nerve, a branch of the maxillary nerve, runs in the infraorbital groove and canal of the maxilla and leaves through the infraorbital foramen, right in the fracture zone",
      "The supraorbital nerve, a branch of the ophthalmic nerve, was cut where it leaves the supraorbital foramen",
-     "The buccal branch of the facial nerve was crushed, and it carries the sensation of the cheek",
-     "The mental nerve of the mandibular division was stretched as it crosses the zygomatic arch"
+     "The mental nerve of the mandibular division was stretched as it crosses the zygomatic arch",
+     "The buccal branch of the facial nerve was crushed, and it carries the sensation of the cheek"
     ],
     "why": "The infraorbital nerve is a branch of V2. It enters the orbit through the inferior orbital fissure, runs along the infraorbital groove in the orbital surface of the maxilla, then through the infraorbital canal to the infraorbital foramen. Fractures of the maxilla and orbital floor pass right through that course, which also fits her tenderness at the infraorbital foramen.",
     "notes": [
      "",
      "The supraorbital nerve supplies the forehead, above the eye, and it is not near these fractures.",
-     "The facial nerve branches are motor to the facial muscles. Numbness is a sensory loss.",
-     "The mental nerve supplies the chin and lower lip, far from her injury."
+     "The mental nerve supplies the chin and lower lip, far from her injury.",
+     "The facial nerve branches are motor to the facial muscles. Numbness is a sensory loss."
     ],
     "slides": [
      {
@@ -113,17 +113,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "The infraorbital margin she is tender below is formed by which bones?",
     "options": [
-     "The zygomatic bone laterally and the maxilla medially",
-     "The frontal bone alone, with a notch at the junction of its lateral two thirds and medial third",
+     "The lacrimal bone and the frontal process of the maxilla",
      "The zygomatic process of the frontal bone above and the frontal process of the zygomatic bone below",
-     "The lacrimal bone and the frontal process of the maxilla"
+     "The frontal bone alone, with a notch at the junction of its lateral two thirds and medial third",
+     "The zygomatic bone laterally and the maxilla medially"
     ],
     "why": "The infraorbital margin is made by the zygomatic bone laterally and the maxilla medially, and it is continuous with the anterior lacrimal crest. The maxillary process of the zygomatic bone joins the maxilla to form this rim and part of the orbital floor, so a zygomaticomaxillary fracture breaks the rim right above the infraorbital foramen.",
     "notes": [
-     "",
-     "That is the supraorbital margin.",
+     "These form the ill defined medial margin, with the frontal bone above.",
      "That is the lateral orbital margin.",
-     "These form the ill defined medial margin, with the frontal bone above."
+     "That is the supraorbital margin.",
+     ""
     ],
     "slides": [
      {
@@ -137,22 +137,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 14
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Blood may have collected in her left maxillary sinus. Which statement about this sinus is correct?",
     "options": [
-     "It is the largest paranasal sinus, it fills the body of the maxilla, and it drains into the middle meatus",
      "It drains into the inferior meatus, next to the opening of the nasolacrimal duct",
+     "It drains into the spheno-ethmoidal recess, above the superior concha",
      "Its roof is the alveolus of the maxilla and its floor is the orbit",
-     "It drains into the spheno-ethmoidal recess, above the superior concha"
+     "It is the largest paranasal sinus, it fills the body of the maxilla, and it drains into the middle meatus"
     ],
     "why": "The maxillary sinus is the largest paranasal sinus and completely fills the body of the maxilla, so fractures of its anterior and posterior walls open it. Its ostium opens into the middle meatus via the ethmoidal infundibulum. Its roof lies at the inferior orbital margin and its floor is the alveolus of the maxilla.",
     "notes": [
-     "",
      "The inferior meatus receives the nasolacrimal duct, not a sinus.",
+     "Only the sphenoidal sinus opens into the spheno-ethmoidal recess.",
      "This is reversed. The roof faces the orbit and the floor is the alveolar part.",
-     "Only the sphenoidal sinus opens into the spheno-ethmoidal recess."
+     ""
     ],
     "slides": [
      {
@@ -166,7 +166,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 24
      }
     ],
-    "answer": 0
+    "answer": 3
    }
   ]
  },
@@ -189,17 +189,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "What has happened to each of his jaw joints?",
     "options": [
-     "The head of the mandible has slipped out of the mandibular fossa and moved forward, in front of the articular tubercle",
+     "The articular disc has torn, so the condyle now articulates directly with the fossa",
      "The head of the mandible has been pushed backward against the tympanic plate of the external acoustic meatus",
-     "The coronoid process has fractured and the temporalis has pulled it upward",
-     "The articular disc has torn, so the condyle now articulates directly with the fossa"
+     "The head of the mandible has slipped out of the mandibular fossa and moved forward, in front of the articular tubercle",
+     "The coronoid process has fractured and the temporalis has pulled it upward"
     ],
     "why": "The slide on TMJ dislocation says that after a yawn or a large bite the head of the mandible slips out of the mandibular fossa and is pulled anteriorly, and the patient cannot close the mouth. The empty fossa explains the depression felt in front of each ear.",
     "notes": [
-     "",
+     "A torn disc would not lock the mouth wide open. The condyle has left the fossa.",
      "Backward displacement is what the lateral ligament prevents. A yawn moves the condyle forward.",
-     "Nothing in his story suggests a fracture, and the radiographs showed dislocation.",
-     "A torn disc would not lock the mouth wide open. The condyle has left the fossa."
+     "",
+     "Nothing in his story suggests a fracture, and the radiographs showed dislocation."
     ],
     "slides": [
      {
@@ -213,22 +213,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 34
      }
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which statement about the joint he dislocated is correct?",
     "options": [
-     "An articular disc keeps the bones apart and splits the joint into two synovial cavities",
      "Its articular surfaces are covered by hyaline cartilage, like most synovial joints",
-     "The mandibular condyle articulates directly with the articular tubercle",
-     "It has a single synovial cavity that serves all jaw movements"
+     "It has a single synovial cavity that serves all jaw movements",
+     "An articular disc keeps the bones apart and splits the joint into two synovial cavities",
+     "The mandibular condyle articulates directly with the articular tubercle"
     ],
     "why": "The TMJ is unusual. The articular surfaces never touch each other because an articular disc separates them, and this disc splits the joint into two synovial cavities. The bony surfaces are covered with fibrocartilage, not hyaline cartilage.",
     "notes": [
-     "",
      "The slide stresses fibrocartilage, not hyaline cartilage.",
-     "The disc lies between them, so the bones never touch directly.",
-     "The disc creates two cavities, upper and lower, with different jobs."
+     "The disc creates two cavities, upper and lower, with different jobs.",
+     "",
+     "The disc lies between them, so the bones never touch directly."
     ],
     "slides": [
      {
@@ -237,21 +237,21 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 34
      }
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "During his wide yawn, the condyles glided forward. In which part of the joint does this forward movement happen?",
     "options": [
      "The upper part, between the disc and the temporal bone, which allows protrusion and retraction",
-     "The lower part, between the disc and the condyle, which allows protrusion and retraction",
      "The upper part, which allows only elevation and depression",
+     "The lower part, between the disc and the condyle, which allows protrusion and retraction",
      "Neither part, because forward movement happens outside the capsule"
     ],
     "why": "The two divisions of the joint have different functions. The upper part allows protrusion and retraction, the forward and backward movements of the jaw. The lower part allows elevation and depression, which open and close the mouth. A very wide opening combines both, and the forward glide is what carries the condyle toward the tubercle.",
     "notes": [
      "",
-     "The lower part is for elevation and depression.",
      "This swaps the functions of the two parts.",
+     "The lower part is for elevation and depression.",
      "The movement happens inside the joint, in its upper synovial cavity."
     ],
     "slides": [
@@ -266,17 +266,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which muscle pulls the condyle and the disc forward as the mouth opens wide?",
     "options": [
-     "Lateral pterygoid, which inserts into the pterygoid fovea, the joint capsule and the articular disc",
-     "Temporalis, whose posterior fibres pull the mandible forward",
+     "Medial pterygoid, which inserts into the articular disc",
      "Masseter, which mainly depresses the mandible",
-     "Medial pterygoid, which inserts into the articular disc"
+     "Lateral pterygoid, which inserts into the pterygoid fovea, the joint capsule and the articular disc",
+     "Temporalis, whose posterior fibres pull the mandible forward"
     ],
     "why": "The lateral pterygoid inserts into the pterygoid fovea of the neck of the mandible, the capsule of the TMJ and the articular disc. Acting together, both lateral pterygoids protract the mandible. This forward pull, at the end of a very wide yawn, can carry the condyle past the articular tubercle.",
     "notes": [
-     "",
-     "The posterior fibres of temporalis retract the mandible.",
+     "Medial pterygoid inserts on the inner ramus below the mandibular foramen, not on the disc.",
      "Masseter elevates the mandible. Depression is mostly by gravity.",
-     "Medial pterygoid inserts on the inner ramus below the mandibular foramen, not on the disc."
+     "",
+     "The posterior fibres of temporalis retract the mandible."
     ],
     "slides": [
      {
@@ -290,21 +290,21 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 38
      }
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "His joints were finally reduced under general anesthesia with a muscle relaxant, by applying force in a downward direction. Which reasoning explains this?",
     "options": [
-     "The elevators of the mandible, supplied by the mandibular nerve, keep the condyle pulled up in front of the articular tubercle, so it must be pushed down before it can slide back",
-     "The muscles of mastication are supplied by the facial nerve, so the relaxant works by blocking the facial nerve",
      "The lateral ligament normally prevents anterior dislocation, so it has to be stretched downward first",
+     "The muscles of mastication are supplied by the facial nerve, so the relaxant works by blocking the facial nerve",
+     "The elevators of the mandible, supplied by the mandibular nerve, keep the condyle pulled up in front of the articular tubercle, so it must be pushed down before it can slide back",
      "Depression of the mandible is a strong active movement of masseter, so masseter must be relaxed to close the mouth"
     ],
     "why": "This combines slides. Temporalis and masseter elevate the mandible and are supplied by branches of the mandibular division of the trigeminal nerve, and medial pterygoid also elevates it. Elevation is a very strong movement. With the condyle in front of the articular tubercle, these muscles hold it there, so relaxing them and pressing the jaw down lets the condyle clear the tubercle and return to the fossa, a manoeuvre that is beyond the course.",
     "notes": [
-     "",
-     "The muscles of mastication are supplied by V3. The facial nerve supplies the muscles of facial expression.",
      "The lateral ligament prevents posterior dislocation, not anterior.",
+     "The muscles of mastication are supplied by V3. The facial nerve supplies the muscles of facial expression.",
+     "",
      "Depression is mostly by gravity. Masseter is an elevator."
     ],
     "slides": [
@@ -324,7 +324,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 35
      }
     ],
-    "answer": 0
+    "answer": 2
    }
   ]
  },
@@ -350,15 +350,15 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "By which venous route could infection from above his upper lip reach the cavernous sinus?",
     "options": [
      "Superior labial vein to the facial vein, up to the angular vein at the medial angle of the eye, then through the ophthalmic veins into the cavernous sinus",
-     "Facial vein to the common facial vein and internal jugular vein, then upward through the jugular foramen into the cavernous sinus",
      "Superior labial vein to the external jugular vein, which drains directly into the cavernous sinus",
+     "Facial vein to the common facial vein and internal jugular vein, then upward through the jugular foramen into the cavernous sinus",
      "Lymphatics to the submandibular nodes, which empty directly into the cavernous sinus"
     ],
     "why": "The facial vein starts as the angular vein at the medial angle of the eye, where it is connected through the ophthalmic veins with the cavernous sinus, and it receives the labial veins. The superior ophthalmic vein runs back through the superior orbital fissure into the cavernous sinus. So a lip infection has a short venous path to the sinus.",
     "notes": [
      "",
-     "The internal jugular vein carries blood away from the skull. It does not feed the cavernous sinus.",
      "The external jugular vein drains into the subclavian vein.",
+     "The internal jugular vein carries blood away from the skull. It does not feed the cavernous sinus.",
      "Lymph from the face goes to neck nodes and then to the venous angle, not into a dural sinus."
     ],
     "slides": [
@@ -383,16 +383,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Besides the ophthalmic veins, which deep connection also links the face to the cavernous sinus?",
     "options": [
+     "The superficial temporal vein to the retromandibular vein",
      "The deep facial vein to the pterygoid venous plexus",
      "The posterior division of the retromandibular vein to the external jugular vein",
-     "The superficial temporal vein to the retromandibular vein",
      "The lingual vein to the internal jugular vein"
     ],
     "why": "The deep facial vein drains the buccal space and connects with the pterygoid venous plexus, and the slide stresses that this plexus has a crucial connection to the cavernous sinus, a pathway for infection from the face to the brain.",
     "notes": [
+     "This forms the retromandibular vein inside the parotid, not a path to the cavernous sinus.",
      "",
      "This forms the external jugular vein, a route away from the skull.",
-     "This forms the retromandibular vein inside the parotid, not a path to the cavernous sinus.",
      "This is a normal tributary of the internal jugular vein."
     ],
     "slides": [
@@ -402,22 +402,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 38
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "The distended veins in the fat above both eyeballs are most likely which veins, and how do they reach the cavernous sinus?",
     "options": [
+     "The supratrochlear veins, passing through the supraorbital foramen",
      "The superior ophthalmic veins, the main venous drainage of the orbit, passing through the superior orbital fissure",
      "The inferior ophthalmic veins, passing through the optic canal with the optic nerve",
-     "The vortex veins, passing through the inferior orbital fissure",
-     "The supratrochlear veins, passing through the supraorbital foramen"
+     "The vortex veins, passing through the inferior orbital fissure"
     ],
     "why": "The superior ophthalmic vein is the main venous drainage of the orbit. It starts in the superonasal quadrant and runs back through the medial part of the superior orbital fissure into the cavernous sinus. When the sinus clots, blood backs up in these veins, the orbit swells and the eyes are pushed forward.",
     "notes": [
+     "Supratrochlear veins are on the forehead, outside the orbit. They join the supraorbital vein to form the angular vein.",
      "",
      "The optic canal carries the optic nerve and ophthalmic artery, not the ophthalmic veins.",
-     "Vortex veins drain the uvea into the ophthalmic veins. They do not leave through a fissure.",
-     "Supratrochlear veins are on the forehead, outside the orbit. They join the supraorbital vein to form the angular vein."
+     "Vortex veins drain the uvea into the ophthalmic veins. They do not leave through a fissure."
     ],
     "slides": [
      {
@@ -426,22 +426,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 9
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Why is his left pupil fixed and dilated?",
     "options": [
-     "The oculomotor nerve, which carries the preganglionic parasympathetic fibres for the ciliary ganglion and the pupillary constrictor, is damaged in the cavernous sinus region",
+     "Infected blood in the facial vein stimulates the dilator pupillae directly",
      "The optic nerve, which carries the efferent limb of the light reflex, is compressed in the cavernous sinus",
-     "The trochlear nerve, which carries the fibres to the pupillary constrictor, is damaged",
-     "Infected blood in the facial vein stimulates the dilator pupillae directly"
+     "The oculomotor nerve, which carries the preganglionic parasympathetic fibres for the ciliary ganglion and the pupillary constrictor, is damaged in the cavernous sinus region",
+     "The trochlear nerve, which carries the fibres to the pupillary constrictor, is damaged"
     ],
     "why": "The oculomotor nerve passes through the region of the cavernous sinus. Its parasympathetic fibres from the Edinger-Westphal nucleus travel with the inferior division to the ciliary ganglion, and the short ciliary nerves supply the pupillary constrictor. Loss of this supply leaves the pupil dilated and unreactive, and the same nerve moves most of the eye muscles, which fits his frozen left eye.",
     "notes": [
-     "",
+     "A venous infection does not act on the iris muscle like this. The finding is a nerve palsy.",
      "The optic nerve is the afferent limb. The efferent limb runs in the oculomotor nerve.",
-     "The trochlear nerve only supplies the superior oblique.",
-     "A venous infection does not act on the iris muscle like this. The finding is a nerve palsy."
+     "",
+     "The trochlear nerve only supplies the superior oblique."
     ],
     "slides": [
      {
@@ -455,7 +455,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 33
      }
     ],
-    "answer": 0
+    "answer": 2
    }
   ]
  },
@@ -479,17 +479,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "A single bone fragment explains all his deficits. Which opening is it pressing on?",
     "options": [
+     "The infraorbital foramen, in the maxilla",
      "The superior orbital fissure, between the lesser and greater wings of the sphenoid",
      "The optic canal, in the lesser wing of the sphenoid",
-     "The inferior orbital fissure, between the sphenoid and the maxilla",
-     "The infraorbital foramen, in the maxilla"
+     "The inferior orbital fissure, between the sphenoid and the maxilla"
     ],
     "why": "The superior orbital fissure lies between the lesser and greater wings of the sphenoid and carries the oculomotor, trochlear and abducens nerves, the lacrimal, frontal and nasociliary branches of V1 and the superior ophthalmic vein. That is exactly his set of losses. The greater wing forms the lateral wall and the lower edge of the fissure, so a displaced piece of it can close the gap.",
     "notes": [
+     "The infraorbital foramen only transmits the infraorbital nerve and vessels to the face.",
      "",
      "The optic canal carries the optic nerve, and his vision is preserved.",
-     "The inferior orbital fissure carries V2 branches such as the infraorbital and zygomatic nerves, not the eye muscle nerves.",
-     "The infraorbital foramen only transmits the infraorbital nerve and vessels to the face."
+     "The inferior orbital fissure carries V2 branches such as the infraorbital and zygomatic nerves, not the eye muscle nerves."
     ],
     "slides": [
      {
@@ -508,22 +508,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 10
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Why is his vision preserved despite total paralysis of the eye?",
     "options": [
-     "The optic nerve runs with the ophthalmic artery through the optic canal, a separate opening medial to the fissure",
-     "The optic nerve leaves the orbit through the inferior orbital fissure, far from the fragment",
+     "The optic nerve is a motor nerve, so it is not damaged by compression",
      "The optic nerve also passes through the superior orbital fissure, but it is protected by its dural sheath",
-     "The optic nerve is a motor nerve, so it is not damaged by compression"
+     "The optic nerve runs with the ophthalmic artery through the optic canal, a separate opening medial to the fissure",
+     "The optic nerve leaves the orbit through the inferior orbital fissure, far from the fragment"
     ],
     "why": "The optic canal transmits the optic nerve and the ophthalmic artery. The superior orbital fissure lies superolateral to the optic canal, so a fragment closing the fissure can spare the canal. When the canal is involved too, vision is lost and the picture is called an orbital apex syndrome, which is beyond the course.",
     "notes": [
-     "",
-     "The inferior orbital fissure carries V2 branches and the inferior ophthalmic vein.",
+     "The optic nerve is a sensory nerve.",
      "The optic nerve does not run through the superior orbital fissure.",
-     "The optic nerve is a sensory nerve."
+     "",
+     "The inferior orbital fissure carries V2 branches and the inferior ophthalmic vein."
     ],
     "slides": [
      {
@@ -537,22 +537,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 24
      }
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Total ophthalmoplegia means every extraocular muscle is paralysed. Which pairing of muscles and nerves is correct?",
     "options": [
+     "All extraocular muscles by the oculomotor nerve, with the trochlear and abducens nerves only carrying sensation",
      "Lateral rectus by the abducens nerve, superior oblique by the trochlear nerve, and all the other extraocular muscles by the oculomotor nerve",
-     "Lateral rectus by the oculomotor nerve, superior oblique by the abducens nerve, and the rest by the trochlear nerve",
      "Superior oblique by the oculomotor nerve, inferior oblique by the trochlear nerve, and lateral rectus by the abducens nerve",
-     "All extraocular muscles by the oculomotor nerve, with the trochlear and abducens nerves only carrying sensation"
+     "Lateral rectus by the oculomotor nerve, superior oblique by the abducens nerve, and the rest by the trochlear nerve"
     ],
     "why": "The mnemonic LR6SO4 sums it up. Lateral rectus is supplied by CN VI, superior oblique by CN IV, and the remaining muscles, superior, inferior and medial recti and inferior oblique, by CN III. All three nerves pass through the superior orbital fissure, so one lesion there paralyses every muscle.",
     "notes": [
+     "The trochlear and abducens nerves are motor nerves.",
      "",
-     "This scrambles the nerves.",
      "Superior oblique is trochlear and inferior oblique is oculomotor.",
-     "The trochlear and abducens nerves are motor nerves."
+     "This scrambles the nerves."
     ],
     "slides": [
      {
@@ -566,22 +566,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 29
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "His complete ptosis is due to paralysis of which muscle, supplied by which nerve?",
     "options": [
-     "Levator palpebrae superioris, supplied by the superior division of the oculomotor nerve",
      "Orbicularis oculi, supplied by the zygomatic branch of the facial nerve",
+     "Levator palpebrae superioris, supplied by the abducens nerve",
      "Superior rectus, supplied by the trochlear nerve",
-     "Levator palpebrae superioris, supplied by the abducens nerve"
+     "Levator palpebrae superioris, supplied by the superior division of the oculomotor nerve"
     ],
     "why": "The superior division of CN III supplies levator palpebrae superioris and superior rectus, after passing through the superior orbital fissure. Levator raises the upper eyelid, so its paralysis gives ptosis.",
     "notes": [
-     "",
      "Orbicularis oculi closes the eye. Its paralysis would leave the eye open, not shut.",
+     "The abducens nerve supplies only lateral rectus.",
      "Superior rectus moves the eyeball, not the lid, and it is an oculomotor muscle.",
-     "The abducens nerve supplies only lateral rectus."
+     ""
     ],
     "slides": [
      {
@@ -590,22 +590,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 10
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Which pathway, injured at the fissure, explains his fixed dilated pupil?",
     "options": [
-     "Preganglionic parasympathetic fibres from the Edinger-Westphal nucleus, travelling in the inferior division of the oculomotor nerve to the ciliary ganglion",
+     "The optic nerve, which carries the efferent limb of the light reflex",
      "Sympathetic fibres in the nasociliary nerve, which constrict the pupil",
      "Fibres in the trochlear nerve that supply the pupillary constrictor",
-     "The optic nerve, which carries the efferent limb of the light reflex"
+     "Preganglionic parasympathetic fibres from the Edinger-Westphal nucleus, travelling in the inferior division of the oculomotor nerve to the ciliary ganglion"
     ],
     "why": "The parasympathetic component of CN III travels with the somatic motor fibres of the inferior division to the ciliary ganglion, and the short ciliary nerves then supply the constrictor pupillae. Because these fibres pass through the superior orbital fissure with the inferior division, the fracture cut them too.",
     "notes": [
-     "",
+     "His vision is preserved, and the optic nerve is the afferent limb.",
      "Sympathetic fibres dilate the pupil. Losing them would make it smaller.",
      "The trochlear nerve supplies only superior oblique.",
-     "His vision is preserved, and the optic nerve is the afferent limb."
+     ""
     ],
     "slides": [
      {
@@ -619,7 +619,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 33
      }
     ],
-    "answer": 0
+    "answer": 3
    }
   ]
  },
@@ -667,17 +667,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "On the same diagram, which brainstem nucleus sends fibres both into the major superficial petrosal nerve and into the chorda tympani?",
     "options": [
-     "The superior salivatory nucleus",
-     "The nucleus of the solitary tract",
      "The motor nucleus of the facial nerve",
-     "The Edinger-Westphal nucleus"
+     "The superior salivatory nucleus",
+     "The Edinger-Westphal nucleus",
+     "The nucleus of the solitary tract"
     ],
     "why": "The diagram shows one superior salivatory nucleus whose fibres leave in the facial nerve and split into two paths: the major superficial petrosal nerve to the pterygopalatine ganglion, and the chorda tympani to the submandibular ganglion. Because both paths start together in the facial nerve, injury to that nerve near the brainstem can let regrowing fibres take the wrong path, which is beyond the course.",
     "notes": [
-     "",
-     "On the diagram the nucleus of the solitary tract receives the taste fibres. It does not send secretomotor fibres.",
      "The motor nucleus supplies the muscles of facial expression through the motor root.",
-     "The Edinger-Westphal nucleus sends its fibres in the oculomotor nerve to the ciliary ganglion."
+     "",
+     "The Edinger-Westphal nucleus sends its fibres in the oculomotor nerve to the ciliary ganglion.",
+     "On the diagram the nucleus of the solitary tract receives the taste fibres. It does not send secretomotor fibres."
     ],
     "slides": [
      {
@@ -691,22 +691,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 11
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Why does his nose run at the same moment as his eye waters?",
     "options": [
-     "On the diagram, the pterygopalatine ganglion sends fibres both toward the lacrimal gland and to the nasal and palatine glands",
      "His tears drain through the nasolacrimal duct into the middle meatus and block the sinuses",
-     "The submandibular ganglion also supplies the nasal glands",
-     "Sympathetic fibres in the deep petrosal nerve stimulate the nasal glands to secrete"
+     "On the diagram, the pterygopalatine ganglion sends fibres both toward the lacrimal gland and to the nasal and palatine glands",
+     "Sympathetic fibres in the deep petrosal nerve stimulate the nasal glands to secrete",
+     "The submandibular ganglion also supplies the nasal glands"
     ],
     "why": "On the facial nerve autonomic diagram, the pterygopalatine ganglion supplies both the lacrimal gland and the nasal and palatine glands. A misrouted input into this one ganglion therefore wets the eye and the nose together. Tears also reach the nose, but they enter the inferior meatus.",
     "notes": [
-     "",
      "The tears reach the inferior nasal meatus, not the middle meatus.",
-     "The submandibular ganglion supplies the submandibular and sublingual glands.",
-     "The deep petrosal nerve carries sympathetic fibres, and the slides describe the sympathetic supply as inhibiting secretion of the lacrimal gland."
+     "",
+     "The deep petrosal nerve carries sympathetic fibres, and the slides describe the sympathetic supply as inhibiting secretion of the lacrimal gland.",
+     "The submandibular ganglion supplies the submandibular and sublingual glands."
     ],
     "slides": [
      {
@@ -725,22 +725,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 26
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Which describes correctly where his tears are made and how they normally leave the eye?",
     "options": [
      "Made by the lacrimal gland in the superolateral orbit, released into the superior conjunctival fornix, then drained through the puncta and lacrimal sac into the inferior nasal meatus",
-     "Made by the lacrimal gland in the inferomedial orbit, released into the inferior fornix, then drained into the middle meatus",
+     "Made by the lacrimal sac and drained through the nasolacrimal duct into the superior meatus",
      "Made by the tarsal glands, released at the lid margin, then drained through the lacrimal sac into the maxillary sinus",
-     "Made by the lacrimal sac and drained through the nasolacrimal duct into the superior meatus"
+     "Made by the lacrimal gland in the inferomedial orbit, released into the inferior fornix, then drained into the middle meatus"
     ],
     "why": "The lacrimal gland sits in the lacrimal fossa of the frontal bone, superolaterally, and its ducts empty into the superior conjunctival fornix. Blinking spreads the fluid over the cornea toward the puncta, the lacrimal sac and the nasolacrimal duct, which opens into the inferior meatus.",
     "notes": [
      "",
-     "The gland is superolateral and the duct reaches the inferior meatus.",
+     "The lacrimal sac collects tears, it does not make them, and the duct opens into the inferior meatus.",
      "The tarsal glands make the oily layer, and tears do not drain into a sinus.",
-     "The lacrimal sac collects tears, it does not make them, and the duct opens into the inferior meatus."
+     "The gland is superolateral and the duct reaches the inferior meatus."
     ],
     "slides": [
      {
@@ -783,17 +783,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why does closure of the angle make her intraocular pressure rise so high?",
     "options": [
+     "Most aqueous leaves by the uveoscleral route, so the angle has little role and the pressure rises for another reason",
      "The ciliary processes keep secreting aqueous into the posterior chamber, but the fluid that crosses the pupil can no longer reach the trabecular meshwork and Schlemm canal at the angle",
      "The vitreous humour normally drains through the angle, so closing it traps the vitreous",
-     "Aqueous is secreted by the cornea into the anterior chamber, and the closed angle blocks that secretion",
-     "Most aqueous leaves by the uveoscleral route, so the angle has little role and the pressure rises for another reason"
+     "Aqueous is secreted by the cornea into the anterior chamber, and the closed angle blocks that secretion"
     ],
     "why": "Aqueous is formed by the ciliary body and secreted into the posterior chamber, flows through the pupil into the anterior chamber and leaves mainly through the trabecular meshwork into Schlemm canal at the angle, which accounts for 50 to 75 percent of drainage. Production goes on while the exit is blocked, so the pressure climbs.",
     "notes": [
+     "The trabecular route carries most of the outflow.",
      "",
      "The vitreous is a gel in the posterior segment. Aqueous is the fluid that drains at the angle.",
-     "The ciliary processes secrete aqueous. The cornea is nourished by it.",
-     "The trabecular route carries most of the outflow."
+     "The ciliary processes secrete aqueous. The cornea is nourished by it."
     ],
     "slides": [
      {
@@ -812,22 +812,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 15
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "How does her hyperopia fit her short eyeballs?",
     "options": [
-     "In a farsighted eye the image is focused behind the retina, which can be caused by an eyeball that is too small",
-     "In a farsighted eye the image is focused in front of the retina because the eyeball is too long",
      "Farsightedness means distant objects are blurred while near objects are clear",
-     "Farsightedness is caused by a lens with too much focusing power"
+     "In a farsighted eye the image is focused behind the retina, which can be caused by an eyeball that is too small",
+     "Farsightedness is caused by a lens with too much focusing power",
+     "In a farsighted eye the image is focused in front of the retina because the eyeball is too long"
     ],
     "why": "The applied anatomy slide defines farsightedness as the visual image being focused behind the retina rather than on it, caused by an eyeball that is too small or focusing power that is too weak. Her axial lengths of about 20 mm are short. That such short eyes also have crowded front segments and shallow chambers is beyond the course.",
     "notes": [
-     "",
-     "Focus in front of the retina is nearsightedness.",
      "That describes nearsightedness. The farsighted eye struggles with near objects.",
-     "Too much power would bring the focus in front of the retina."
+     "",
+     "Too much power would bring the focus in front of the retina.",
+     "Focus in front of the retina is nearsightedness."
     ],
     "slides": [
      {
@@ -841,22 +841,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 15
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "She was given pilocarpine drops, which act like the parasympathetic supply of the eye. What do they do to the pupil?",
     "options": [
-     "They contract the sphincter pupillae and narrow the pupil",
-     "They contract the dilator pupillae and widen the pupil",
      "They relax the ciliary muscle and flatten the lens",
-     "They stop the ciliary processes from making aqueous"
+     "They stop the ciliary processes from making aqueous",
+     "They contract the sphincter pupillae and narrow the pupil",
+     "They contract the dilator pupillae and widen the pupil"
     ],
     "why": "The iris slide says that light and parasympathetic stimulation narrow the pupil through the sphincter pupillae, while darkness and sympathetic stimulation widen it through the dilator pupillae. That narrowing a mid-dilated pupil pulls the iris away from the angle is beyond the course.",
     "notes": [
-     "",
-     "The dilator is driven by sympathetic stimulation.",
      "Parasympathetic stimulation contracts the ciliary muscle, for near vision.",
-     "This is not what parasympathetic drops do to the iris. Reducing aqueous needs other drugs."
+     "This is not what parasympathetic drops do to the iris. Reducing aqueous needs other drugs.",
+     "",
+     "The dilator is driven by sympathetic stimulation."
     ],
     "slides": [
      {
@@ -870,7 +870,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 28
      }
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "She also received latanoprost, a prostaglandin. Which drainage route does a prostaglandin enhance?",
@@ -904,16 +904,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Her cornea has become swollen with fluid. Where does the cornea normally get its nourishment?",
     "options": [
-     "From tears on the outside and aqueous humour on the inside, because it is completely avascular",
      "From its own capillary network, which is denser than that of the sclera",
      "From the central retinal artery through the optic disc",
+     "From tears on the outside and aqueous humour on the inside, because it is completely avascular",
      "From the vitreous body, which touches its inner surface"
     ],
     "why": "The cornea is completely avascular and is nourished from the lacrimal gland secretions outside and the aqueous humour inside. Aqueous also delivers oxygen and nutrients to the posterior cornea and lens, so disturbed aqueous flow affects the cornea directly.",
     "notes": [
-     "",
      "The cornea has no blood vessels.",
      "The central retinal artery supplies the retina.",
+     "",
      "The aqueous of the anterior chamber, not the vitreous, lies behind the cornea."
     ],
     "slides": [
@@ -928,7 +928,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 18
      }
     ],
-    "answer": 0
+    "answer": 2
    }
   ]
  },
@@ -953,17 +953,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which weak muscle explains a left eye that sits higher and is rotated outward?",
     "options": [
-     "Left superior oblique, which normally depresses, abducts and intorts the eye",
-     "Left inferior oblique, which normally elevates, abducts and extorts the eye",
      "Left superior rectus, which normally elevates, adducts and intorts the eye",
-     "Left inferior rectus, which normally depresses, adducts and extorts the eye"
+     "Left inferior rectus, which normally depresses, adducts and extorts the eye",
+     "Left inferior oblique, which normally elevates, abducts and extorts the eye",
+     "Left superior oblique, which normally depresses, abducts and intorts the eye"
     ],
     "why": "The superior oblique performs intorsion, depression and abduction. When it is weak the eye is not pulled down, so it rides high, and it is not rotated inward, so the extorting muscles win and the eye is excyclotorted. That matches his hypertropia and his 4° of excyclotorsion.",
     "notes": [
-     "",
-     "A weak inferior oblique would leave the eye lower and intorted.",
      "A weak superior rectus would leave the eye lower.",
-     "A weak inferior rectus gives a high eye, but it would leave the eye intorted because inferior rectus is an extortor."
+     "A weak inferior rectus gives a high eye, but it would leave the eye intorted because inferior rectus is an extortor.",
+     "A weak inferior oblique would leave the eye lower and intorted.",
+     ""
     ],
     "slides": [
      {
@@ -977,22 +977,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 17
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "His left eye is rotated outward about its front to back axis. Which muscles produce that rotation and now act unopposed?",
     "options": [
      "Inferior oblique and inferior rectus",
-     "Superior oblique and superior rectus",
+     "Superior rectus and inferior oblique",
      "Medial rectus and lateral rectus",
-     "Superior rectus and inferior oblique"
+     "Superior oblique and superior rectus"
     ],
     "why": "The summary table lists the extortors as the inferior oblique and the inferior rectus, and the intortors as the superior oblique and the superior rectus. With one intortor weak, the extortors dominate, and the slight overaction of the left inferior oblique fits this.",
     "notes": [
      "",
-     "These two are the intortors.",
+     "Superior rectus intorts, so this pair works against each other in torsion.",
      "The horizontal recti only adduct and abduct.",
-     "Superior rectus intorts, so this pair works against each other in torsion."
+     "These two are the intortors."
     ],
     "slides": [
      {
@@ -1011,17 +1011,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which statement about the nerve affected is correct?",
     "options": [
-     "It leaves the midbrain at the level of the inferior colliculus, enters the orbit through the superior orbital fissure and supplies only the superior oblique, whose tendon turns around the trochlea",
      "It leaves the midbrain at the level of the superior colliculus and supplies both the superior oblique and the lateral rectus",
-     "It enters the orbit through the optic canal together with the ophthalmic artery",
-     "It enters the orbit through the inferior orbital fissure with the infraorbital nerve"
+     "It enters the orbit through the inferior orbital fissure with the infraorbital nerve",
+     "It leaves the midbrain at the level of the inferior colliculus, enters the orbit through the superior orbital fissure and supplies only the superior oblique, whose tendon turns around the trochlea",
+     "It enters the orbit through the optic canal together with the ophthalmic artery"
     ],
     "why": "The trochlear nerve arises at the level of the inferior colliculus, passes the region of the cavernous sinus and enters the orbit through the superior orbital fissure to supply the superior oblique alone. The tendon of superior oblique passes through the fibrous trochlea, changes direction and inserts into the sclera deep to the superior rectus.",
     "notes": [
-     "",
      "The oculomotor nucleus sits at the superior colliculus level, and lateral rectus is supplied by the abducens nerve.",
-     "The optic canal transmits the optic nerve and ophthalmic artery only.",
-     "The inferior orbital fissure carries V2 branches, not the trochlear nerve."
+     "The inferior orbital fissure carries V2 branches, not the trochlear nerve.",
+     "",
+     "The optic canal transmits the optic nerve and ophthalmic artery only."
     ],
     "slides": [
      {
@@ -1045,22 +1045,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 13
      }
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "His shingles began on the forehead, in the territory of the ophthalmic nerve. Which anatomical fact links the rash to his trochlear palsy?",
     "options": [
-     "Branches of the ophthalmic nerve and the trochlear nerve pass together through the region of the cavernous sinus and the superior orbital fissure",
      "The trochlear nerve is a branch of the ophthalmic nerve",
      "The ophthalmic nerve and the trochlear nerve both pass through the inferior orbital fissure",
-     "The trochlear nerve carries sensation from the forehead"
+     "The trochlear nerve carries sensation from the forehead",
+     "Branches of the ophthalmic nerve and the trochlear nerve pass together through the region of the cavernous sinus and the superior orbital fissure"
     ],
     "why": "The orbit slide lists the lacrimal and frontal nerves of V1, the trochlear nerve and the nasociliary nerve together in the superior orbital fissure, and the cranial nerve diagrams show the ophthalmic nerve and the trochlear nerve beside each other in the cavernous sinus region, where his MRI showed enhancement. That forehead skin belongs to V1 is beyond the course.",
     "notes": [
-     "",
      "The trochlear nerve is a separate cranial nerve, CN IV.",
      "The inferior orbital fissure carries branches of V2.",
-     "The trochlear nerve is purely motor, to superior oblique."
+     "The trochlear nerve is purely motor, to superior oblique.",
+     ""
     ],
     "slides": [
      {
@@ -1079,7 +1079,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 12
      }
     ],
-    "answer": 0
+    "answer": 3
    }
   ]
  },
@@ -1104,17 +1104,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why does a mass pressing on the optic chiasma take away the temporal half of the visual field of both eyes?",
     "options": [
-     "The fibres that cross in the chiasma come from the nasal half of each retina, and these carry the temporal visual fields",
-     "The fibres that cross in the chiasma come from the temporal half of each retina, which sees the temporal field",
      "The chiasma carries only uncrossed fibres, so pressure on it blinds both temporal retinas",
-     "The chiasma contains the lateral geniculate nucleus, which processes the temporal fields"
+     "The fibres that cross in the chiasma come from the nasal half of each retina, and these carry the temporal visual fields",
+     "The chiasma contains the lateral geniculate nucleus, which processes the temporal fields",
+     "The fibres that cross in the chiasma come from the temporal half of each retina, which sees the temporal field"
     ],
     "why": "At the chiasma the nasal retinal fibres cross to the opposite optic tract while the temporal retinal fibres stay on the same side. The nasal half of each retina receives light from the temporal visual field, so cutting the crossing fibres in the middle loses both temporal fields. The lecture shows this as damage at site 3.",
     "notes": [
-     "",
-     "The temporal retina sees the nasal field, and its fibres do not cross.",
      "Uncrossed temporal fibres run at the sides. The crossing fibres are in the middle.",
-     "The lateral geniculate nucleus lies after the optic tract, not in the chiasma."
+     "",
+     "The lateral geniculate nucleus lies after the optic tract, not in the chiasma.",
+     "The temporal retina sees the nasal field, and its fibres do not cross."
     ],
     "slides": [
      {
@@ -1133,22 +1133,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 33
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Her tumour was removed through the nose and the sphenoidal sinus. Which relation makes this route possible?",
     "options": [
-     "The hypophyseal fossa with the pituitary gland and the optic chiasma lie directly above the sphenoidal sinus",
-     "The pituitary gland lies directly below the sphenoidal sinus, in the nasopharynx",
      "The pituitary gland lies in front of the sphenoidal sinus, within the frontal sinus",
-     "The pituitary gland lies lateral to the sphenoidal sinus, inside the cavernous sinus"
+     "The hypophyseal fossa with the pituitary gland and the optic chiasma lie directly above the sphenoidal sinus",
+     "The pituitary gland lies lateral to the sphenoidal sinus, inside the cavernous sinus",
+     "The pituitary gland lies directly below the sphenoidal sinus, in the nasopharynx"
     ],
     "why": "The sphenoidal sinus is related superiorly to the hypophyseal fossa, the pituitary gland and the optic chiasma, inferiorly to the nasopharynx and the pterygoid canal, and laterally to the cavernous sinus. Opening its roof from below gives direct access to the sella.",
     "notes": [
-     "",
-     "The nasopharynx is the inferior relation.",
      "The nasal cavity is the anterior relation. The frontal sinus is in the frontal bone.",
-     "The cavernous sinus is lateral, and the pituitary is above."
+     "",
+     "The cavernous sinus is lateral, and the pituitary is above.",
+     "The nasopharynx is the inferior relation."
     ],
     "slides": [
      {
@@ -1162,22 +1162,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 21
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Where does the sinus that the surgeon passed through open into the nasal cavity?",
     "options": [
      "Into the spheno-ethmoidal recess, above the superior concha",
      "Into the middle meatus through the ethmoidal infundibulum",
-     "Into the superior meatus, with the posterior ethmoidal cells",
-     "Into the inferior meatus, with the nasolacrimal duct"
+     "Into the inferior meatus, with the nasolacrimal duct",
+     "Into the superior meatus, with the posterior ethmoidal cells"
     ],
     "why": "The sphenoidal ostium opens into the spheno-ethmoidal recess, the channel between the superior concha and the roof of the nose. The other sinuses open into the middle or superior meatus.",
     "notes": [
      "",
      "The maxillary sinus and anterior ethmoidal cells use the infundibulum.",
-     "The posterior ethmoidal cells open there, not the sphenoid.",
-     "Only the nasolacrimal duct opens into the inferior meatus."
+     "Only the nasolacrimal duct opens into the inferior meatus.",
+     "The posterior ethmoidal cells open there, not the sphenoid."
     ],
     "slides": [
      {
@@ -1196,17 +1196,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "The mass already touches the left internal carotid artery. If it grew further laterally into that region, which nerves would be at risk?",
     "options": [
-     "The oculomotor, trochlear, ophthalmic, maxillary and abducens nerves",
      "The facial and vestibulocochlear nerves",
+     "The glossopharyngeal, vagus and hypoglossal nerves",
      "The olfactory nerves only",
-     "The glossopharyngeal, vagus and hypoglossal nerves"
+     "The oculomotor, trochlear, ophthalmic, maxillary and abducens nerves"
     ],
     "why": "The lateral relations of the sphenoidal sinus are the cavernous sinus, the internal carotid artery and cranial nerves III, IV, V1, V2 and VI. A sellar mass spreading laterally meets the same group, which is why such tumours can cause double vision and ptosis.",
     "notes": [
-     "",
      "These nerves run in the internal acoustic meatus, not in the cavernous sinus.",
+     "These lower cranial nerves leave the skull far below the sella.",
      "The olfactory nerves pass through the cribriform plate in the roof of the nose.",
-     "These lower cranial nerves leave the skull far below the sella."
+     ""
     ],
     "slides": [
      {
@@ -1215,7 +1215,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 22
      }
     ],
-    "answer": 0
+    "answer": 3
    }
   ]
  },
@@ -1240,17 +1240,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which of his right eye muscles still work, and why?",
     "options": [
-     "Lateral rectus and superior oblique, because they are supplied by the abducens and trochlear nerves",
-     "Medial rectus and inferior oblique, because they are supplied by the abducens nerve",
      "Superior rectus and levator palpebrae superioris, because they are supplied by the trochlear nerve",
-     "None of them, because the oculomotor nerve supplies all extraocular muscles"
+     "Medial rectus and inferior oblique, because they are supplied by the abducens nerve",
+     "None of them, because the oculomotor nerve supplies all extraocular muscles",
+     "Lateral rectus and superior oblique, because they are supplied by the abducens and trochlear nerves"
     ],
     "why": "Only two extraocular muscles escape an oculomotor palsy: lateral rectus, by CN VI, and superior oblique, by CN IV, and both nerves are intact in him. Left unopposed, they tend to pull the eye down and out, which is the classic practice question picture.",
     "notes": [
-     "",
-     "Both are oculomotor muscles, and his adduction and elevation are restricted.",
      "Both are supplied by the superior division of CN III.",
-     "Lateral rectus and superior oblique have their own nerves."
+     "Both are oculomotor muscles, and his adduction and elevation are restricted.",
+     "Lateral rectus and superior oblique have their own nerves.",
+     ""
     ],
     "slides": [
      {
@@ -1269,22 +1269,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 47
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Light shone into his normal left eye does not constrict his right pupil. Why?",
     "options": [
-     "The efferent limb to the right pupil runs in the right oculomotor nerve to the ciliary ganglion, and that nerve is damaged",
-     "The left optic nerve is damaged, so no signal leaves the left eye",
+     "The sympathetic fibres that constrict the pupil travel in the oculomotor nerve",
      "The pretectal nuclei project only to the Edinger-Westphal nucleus on the same side",
-     "The sympathetic fibres that constrict the pupil travel in the oculomotor nerve"
+     "The left optic nerve is damaged, so no signal leaves the left eye",
+     "The efferent limb to the right pupil runs in the right oculomotor nerve to the ciliary ganglion, and that nerve is damaged"
     ],
     "why": "Light in the left eye travels through the optic nerve and tract to the pretectal nuclei, which project to both Edinger-Westphal nuclei, partly through the posterior commissure. From each nucleus, preganglionic fibres run in the oculomotor nerve to the ciliary ganglion and short ciliary nerves. The left half of the circuit works, but the last common path to the right pupil is cut, so neither the direct nor the consensual reflex appears on the right.",
     "notes": [
-     "",
-     "His visual fields are normal, so the afferent side works.",
+     "Sympathetic fibres dilate the pupil. The constricting fibres are parasympathetic.",
      "They project to both sides, which is what makes the consensual reflex.",
-     "Sympathetic fibres dilate the pupil. The constricting fibres are parasympathetic."
+     "His visual fields are normal, so the afferent side works.",
+     ""
     ],
     "slides": [
      {
@@ -1298,22 +1298,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 29
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Which statement about the divisions of his damaged nerve is correct?",
     "options": [
+     "Both divisions are purely parasympathetic",
      "The superior division supplies levator palpebrae superioris and superior rectus, and the inferior division supplies medial rectus, inferior rectus and inferior oblique and carries the fibres to the ciliary ganglion",
-     "The superior division supplies the pupillary constrictor, and the inferior division supplies levator palpebrae superioris",
      "The superior division supplies superior oblique, and the inferior division supplies lateral rectus",
-     "Both divisions are purely parasympathetic"
+     "The superior division supplies the pupillary constrictor, and the inferior division supplies levator palpebrae superioris"
     ],
     "why": "The oculomotor nerve splits into a superior division for levator palpebrae superioris and superior rectus, and an inferior division for medial rectus, inferior rectus and inferior oblique. The parasympathetic fibres travel with the inferior division to the ciliary ganglion. His ptosis, restricted elevation, depression and adduction, and fixed pupil involve both divisions.",
     "notes": [
+     "Most fibres are somatic motor to the eye muscles.",
      "",
-     "The pupillary fibres travel with the inferior division, and levator is superior.",
      "Superior oblique and lateral rectus have their own nerves.",
-     "Most fibres are somatic motor to the eye muscles."
+     "The pupillary fibres travel with the inferior division, and levator is superior."
     ],
     "slides": [
      {
@@ -1327,22 +1327,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 11
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "A pituitary mass can also press on the structure just above it. Which finding in his exam tells you it has spared that structure?",
     "options": [
-     "His normal visual fields, which show the optic chiasma is not compressed",
-     "His absent consensual reflex, which shows the chiasma is compressed",
      "His intact facial nerve, which runs over the pituitary",
-     "His normal abducens nerve, which crosses in the chiasma"
+     "His normal visual fields, which show the optic chiasma is not compressed",
+     "His normal abducens nerve, which crosses in the chiasma",
+     "His absent consensual reflex, which shows the chiasma is compressed"
     ],
     "why": "Damage to the optic chiasma cuts the crossing nasal fibres and causes loss of both temporal fields. His fields are normal, so the chiasma is spared, and the mass has instead spread toward the oculomotor nerve at the side.",
     "notes": [
-     "",
-     "His consensual reflex is lost because of the efferent oculomotor lesion, not the chiasma.",
      "The facial nerve does not run over the pituitary.",
-     "Only optic fibres cross in the chiasma."
+     "",
+     "Only optic fibres cross in the chiasma.",
+     "His consensual reflex is lost because of the efferent oculomotor lesion, not the chiasma."
     ],
     "slides": [
      {
@@ -1356,7 +1356,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 39
      }
     ],
-    "answer": 0
+    "answer": 1
    }
   ]
  },
@@ -1381,16 +1381,16 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "Suppose light shone into her left eye still constricts her right pupil. What would this prove?",
     "options": [
      "The left retina, left optic nerve and the pretectal projections work, so the problem is on the efferent side going to the left pupil",
-     "The left oculomotor nerve is intact, so the problem is in the left optic nerve",
      "The right ciliary ganglion is damaged",
-     "The pretectal nuclei project only to the opposite side"
+     "The pretectal nuclei project only to the opposite side",
+     "The left oculomotor nerve is intact, so the problem is in the left optic nerve"
     ],
     "why": "The indirect reflex in the right eye needs light detected by the left eye, carried by the left optic nerve to the pretectal nuclei, then to both Edinger-Westphal nuclei. Since this works, the afferent path is fine, and the left pupil fails because its own efferent supply is faulty.",
     "notes": [
      "",
-     "A left optic nerve lesion would stop light in the left eye from constricting either pupil.",
      "Her right pupil reacts directly to light, so its own pathway works.",
-     "They project to both sides."
+     "They project to both sides.",
+     "A left optic nerve lesion would stop light in the left eye from constricting either pupil."
     ],
     "slides": [
      {
@@ -1410,16 +1410,16 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "Her eye movements are full. Where along the efferent pathway is the lesion most likely?",
     "options": [
      "In the left ciliary ganglion or short ciliary nerves, beyond the point where the pupillary fibres leave the oculomotor nerve",
-     "In the trunk of the left oculomotor nerve in the cavernous sinus",
      "In the left optic tract",
-     "In the left oculomotor nuclear complex, including the somatic motor nucleus"
+     "In the left oculomotor nuclear complex, including the somatic motor nucleus",
+     "In the trunk of the left oculomotor nerve in the cavernous sinus"
     ],
     "why": "The parasympathetic fibres run with the inferior division of CN III, synapse in the ciliary ganglion and reach the constrictor through the short ciliary nerves. A lesion in the nerve trunk or nucleus would also weaken the eye muscles. Full movements place the damage after the fibres leave the motor nerve, at the ganglion or short ciliary nerves.",
     "notes": [
      "",
-     "A trunk lesion would also cause ptosis and restricted movements.",
      "An optic tract lesion is afferent and would affect both pupils equally.",
-     "Damage to the somatic nucleus would limit eye movements."
+     "Damage to the somatic nucleus would limit eye movements.",
+     "A trunk lesion would also cause ptosis and restricted movements."
     ],
     "slides": [
      {
@@ -1445,15 +1445,15 @@ SINA.cases = (SINA.cases || []).concat([
     "options": [
      "The accommodation reflex uses the same efferent route, from the Edinger-Westphal nucleus through the ciliary ganglion and short ciliary nerves",
      "The accommodation reflex is carried by sympathetic fibres, which are also damaged",
-     "The afferent limb of the accommodation reflex is the trigeminal nerve, which is damaged",
-     "The near response depends on the lateral rectus, which is paralysed"
+     "The near response depends on the lateral rectus, which is paralysed",
+     "The afferent limb of the accommodation reflex is the trigeminal nerve, which is damaged"
     ],
     "why": "The accommodation reflex shares its efferent limb with the light reflex: Edinger-Westphal parasympathetic fibres, the ciliary ganglion and then the ciliary muscle and the pupil. A lesion at the ganglion therefore removes both responses on that side.",
     "notes": [
      "",
      "Accommodation is parasympathetic.",
-     "The afferent limb is visual, through the retina and optic nerve to the cortex.",
-     "Her eye movements are full."
+     "Her eye movements are full.",
+     "The afferent limb is visual, through the retina and optic nerve to the cortex."
     ],
     "slides": [
      {
@@ -1472,16 +1472,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why is her left pupil the larger one in ordinary light?",
     "options": [
-     "The sphincter pupillae has lost its parasympathetic supply, so the sympathetically driven dilator pupillae is unopposed",
-     "The dilator pupillae has lost its sympathetic supply",
      "The sphincter pupillae is supplied by sympathetic fibres, which are overactive",
+     "The dilator pupillae has lost its sympathetic supply",
+     "The sphincter pupillae has lost its parasympathetic supply, so the sympathetically driven dilator pupillae is unopposed",
      "The lens has become more convex and pushes the iris outward"
     ],
     "why": "Parasympathetic stimulation narrows the pupil through the sphincter pupillae, and sympathetic stimulation widens it through the dilator pupillae. With the parasympathetic side cut, the dilator wins and the pupil stays large.",
     "notes": [
-     "",
-     "Loss of the dilator would make the pupil smaller.",
      "The sphincter is parasympathetic.",
+     "Loss of the dilator would make the pupil smaller.",
+     "",
      "Lens shape does not set pupil size."
     ],
     "slides": [
@@ -1491,7 +1491,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 17
      }
     ],
-    "answer": 0
+    "answer": 2
    }
   ]
  },
@@ -1516,17 +1516,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which wall of his orbit is most likely broken, and which bones form it?",
     "options": [
-     "The floor, formed by the orbital surface of the maxilla, the zygomatic bone and the palatine bone",
-     "The medial wall, formed by the orbital plate of the ethmoid, the lacrimal bone and the body of the sphenoid",
      "The roof, formed by the orbital plate of the frontal bone and the lesser wing of the sphenoid",
-     "The lateral wall, formed by the zygomatic bone and the greater wing of the sphenoid"
+     "The lateral wall, formed by the zygomatic bone and the greater wing of the sphenoid",
+     "The floor, formed by the orbital surface of the maxilla, the zygomatic bone and the palatine bone",
+     "The medial wall, formed by the orbital plate of the ethmoid, the lacrimal bone and the body of the sphenoid"
     ],
     "why": "Blowout fractures most often affect the floor, usually in its posteromedial part near the infraorbital groove. The floor is made by the orbital surface of the maxilla and the zygomatic bone, and the slides add that a break of the floor can involve the palatine bone. His infraorbital numbness also points to the floor, where that nerve runs.",
     "notes": [
-     "",
-     "The medial wall is the second most common site, and its fractures trap the medial rectus.",
      "Roof fractures are rare and can leak cerebrospinal fluid.",
-     "The lateral wall is thick and fractures only in very severe accidents."
+     "The lateral wall is thick and fractures only in very severe accidents.",
+     "",
+     "The medial wall is the second most common site, and its fractures trap the medial rectus."
     ],
     "slides": [
      {
@@ -1545,22 +1545,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 8
      }
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why can he not look up with his right eye?",
     "options": [
      "The inferior rectus is caught in the fracture, so it cannot relax and lengthen when the elevators contract",
-     "The superior rectus is paralysed because its nerve runs in the floor",
      "The inferior oblique is torn from the trochlea",
-     "The lateral rectus is trapped in the lateral wall"
+     "The lateral rectus is trapped in the lateral wall",
+     "The superior rectus is paralysed because its nerve runs in the floor"
     ],
     "why": "The inferior rectus arises from the common tendinous ring and inserts on the inferior surface of the eyeball, and it depresses the eye. In floor fractures it can prolapse into the defect with orbital fat. Held in the fracture, it cannot lengthen, so it blocks elevation, a mechanism that is beyond the course.",
     "notes": [
      "",
-     "Nothing points to a nerve palsy. His pupils react normally and only upgaze is blocked, which is a mechanical problem.",
      "The inferior oblique arises from the floor near the front and does not use the trochlea.",
-     "The lateral rectus does not control vertical gaze."
+     "The lateral rectus does not control vertical gaze.",
+     "Nothing points to a nerve palsy. His pupils react normally and only upgaze is blocked, which is a mechanical problem."
     ],
     "slides": [
      {
@@ -1584,17 +1584,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "On CT, where would the herniated orbital fat and muscle be found?",
     "options": [
-     "In the maxillary sinus, below the orbital floor",
      "In the ethmoidal air cells, medial to the orbit",
-     "In the frontal sinus, above the orbit",
-     "In the anterior cranial fossa"
+     "In the anterior cranial fossa",
+     "In the maxillary sinus, below the orbital floor",
+     "In the frontal sinus, above the orbit"
     ],
     "why": "The orbital floor is the roof of the maxillary sinus, so in floor fractures orbital fat, sometimes with the inferior rectus, prolapses into the maxillary sinus. Contents go into the ethmoidal cells only in medial wall fractures.",
     "notes": [
-     "",
      "That happens with medial wall fractures.",
-     "The frontal sinus is above the orbit, not below the floor.",
-     "That is the risk of a roof fracture."
+     "That is the risk of a roof fracture.",
+     "",
+     "The frontal sinus is above the orbit, not below the floor."
     ],
     "slides": [
      {
@@ -1608,22 +1608,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 12
      }
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "His infraorbital numbness comes from a nerve that runs along the orbital floor. By which opening did that nerve enter the orbit?",
     "options": [
-     "The inferior orbital fissure, from the pterygopalatine fossa",
+     "The nasolacrimal canal, with the nasolacrimal duct",
      "The superior orbital fissure, from the middle cranial fossa",
-     "The optic canal, with the ophthalmic artery",
-     "The nasolacrimal canal, with the nasolacrimal duct"
+     "The inferior orbital fissure, from the pterygopalatine fossa",
+     "The optic canal, with the ophthalmic artery"
     ],
     "why": "The infraorbital nerve is a branch of V2. It passes through the inferior orbital fissure, between the sphenoid and the maxilla, which connects the pterygopalatine fossa to the orbit. It then runs in the infraorbital groove and canal of the floor to the infraorbital foramen, right where floor fractures happen.",
     "notes": [
-     "",
+     "The nasolacrimal canal carries only the nasolacrimal duct.",
      "The superior orbital fissure carries V1 branches and the eye muscle nerves.",
-     "The optic canal carries the optic nerve and ophthalmic artery.",
-     "The nasolacrimal canal carries only the nasolacrimal duct."
+     "",
+     "The optic canal carries the optic nerve and ophthalmic artery."
     ],
     "slides": [
      {
@@ -1637,7 +1637,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 27
      }
     ],
-    "answer": 0
+    "answer": 2
    }
   ]
  },
@@ -1651,7 +1651,7 @@ SINA.cases = (SINA.cases || []).concat([
    "anat3-orbit"
   ],
   "title": "Sudden darkness in one eye",
-  "stem": "An 87-year-old man presents 12 hours after a sudden loss of vision in his right eye. He has no hemispheric neurological deficit, and his National Institutes of Health Stroke Scale score is 0. MRI shows small silent infarcts. Vascular imaging shows occlusion of the distal right internal carotid artery, with a patent internal carotid terminus.",
+  "stem": "An 87-year-old man presents 12 hours after a painless, sudden loss of vision in his right eye, which now sees only light. The fundus of the right eye shows diffuse narrowing of the retinal arterioles, segmented blood within them and a cherry-red spot at the fovea. The left eye is normal. He has no other neurological deficit, and his National Institutes of Health Stroke Scale score is 0. MRI shows small silent infarcts, and MR angiography shows occlusion of the right internal carotid artery, with the right anterior and middle cerebral arteries filled through the anterior communicating artery.",
   "source": {
    "t": "Mechanical Thrombectomy for Acute Embolic Intracranial Internal Carotid Artery Occlusion Presenting as Isolated Central Retinal Artery Occlusion: A Case Report",
    "j": "Hiramine T et al. Journal of Neuroendovascular Therapy, 2026",
@@ -1663,17 +1663,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "How can a blocked internal carotid artery starve his retina?",
     "options": [
+     "The retina is supplied by the angular branch of the facial artery",
      "The ophthalmic artery is the first branch of the internal carotid as it leaves the cavernous sinus, and the central retinal artery is a branch of the ophthalmic artery",
-     "The central retinal artery is a branch of the maxillary artery from the external carotid",
      "The ophthalmic artery arises from the middle cerebral artery, beyond the internal carotid terminus",
-     "The retina is supplied by the angular branch of the facial artery"
+     "The central retinal artery is a branch of the maxillary artery from the external carotid"
     ],
     "why": "Blood to the orbit comes mainly from the ophthalmic artery, the first branch of the internal carotid as it emerges from the cavernous sinus beside the clinoid process. The central retinal artery branches from the posterior part of the ophthalmic artery and supplies the retina. A clot in the carotid below this branch therefore cuts off the blood to the retina.",
     "notes": [
+     "The angular artery supplies the side of the nose, lower eyelid and lacrimal sac.",
      "",
-     "The maxillary artery supplies the jaws, nose and palate, not the retina.",
      "The ophthalmic artery comes from the internal carotid as it leaves the cavernous sinus, not from a cerebral artery.",
-     "The angular artery supplies the side of the nose, lower eyelid and lacrimal sac."
+     "The maxillary artery supplies the jaws, nose and palate, not the retina."
     ],
     "slides": [
      {
@@ -1692,22 +1692,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 5
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Through which opening does the artery that feeds his retina enter the orbit?",
     "options": [
-     "The optic canal, together with the optic nerve",
-     "The superior orbital fissure, together with the oculomotor nerve",
      "The inferior orbital fissure, together with the infraorbital nerve",
-     "The supraorbital foramen, together with the supraorbital nerve"
+     "The supraorbital foramen, together with the supraorbital nerve",
+     "The optic canal, together with the optic nerve",
+     "The superior orbital fissure, together with the oculomotor nerve"
     ],
     "why": "The optic canal transmits the optic nerve and the ophthalmic artery. Inside the orbit, the central retinal artery enters the dural sheath of the optic nerve about 13 mm behind the globe and runs in the nerve to the optic disc.",
     "notes": [
-     "",
-     "The superior orbital fissure carries nerves and the superior ophthalmic vein, not the ophthalmic artery.",
      "The inferior orbital fissure carries the infraorbital artery, a branch of the maxillary artery.",
-     "The supraorbital foramen carries vessels out to the forehead, not into the orbit."
+     "The supraorbital foramen carries vessels out to the forehead, not into the orbit.",
+     "",
+     "The superior orbital fissure carries nerves and the superior ophthalmic vein, not the ophthalmic artery."
     ],
     "slides": [
      {
@@ -1726,22 +1726,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 4
      }
     ],
-    "answer": 0
+    "answer": 2
    },
    {
-    "q": "Suppose his fundus showed a pale retina with a cherry-red spot at the fovea. Why would the fovea stay red?",
+    "q": "His fundus shows a cherry-red spot at the fovea. Why does the fovea stay red?",
     "options": [
-     "The macula lacks retinal blood vessels, so at the fovea the red choroid, fed by the short ciliary arteries, still shows through",
-     "The fovea has its own branch of the central retinal artery that stays open",
      "The fovea is the optic disc, where the vessels enter the eye",
-     "The fovea is packed with rods, which turn red when they lose blood supply"
+     "The fovea has its own branch of the central retinal artery that stays open",
+     "The fovea is packed with rods, which turn red when they lose blood supply",
+     "The macula lacks retinal blood vessels, so at the fovea the red choroid, fed by the short ciliary arteries, still shows through"
     ],
     "why": "This combines two slides. The macula and fovea lack blood vessels, and the short ciliary arteries supply the choroid separately from the central retinal artery that supplies the retina. That the surrounding retina swells and turns pale while the thin, vessel free fovea lets the intact choroid show through is beyond the course.",
     "notes": [
-     "",
-     "The macula lacks blood vessels.",
      "The optic disc is the blind spot, away from the fovea.",
-     "The fovea is populated exclusively by cones."
+     "The macula lacks blood vessels.",
+     "The fovea is populated exclusively by cones.",
+     ""
     ],
     "slides": [
      {
@@ -1760,21 +1760,21 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 37
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "The retinal cells whose axons form his optic nerve depend on the retinal circulation. Which cells are they?",
     "options": [
-     "Ganglion cells, which generate action potentials",
-     "Bipolar cells, which generate action potentials",
      "Rods and cones, which generate action potentials",
+     "Bipolar cells, which generate action potentials",
+     "Ganglion cells, which generate action potentials",
      "Pigment epithelial cells, which absorb scattered light"
     ],
     "why": "Photoreceptors and bipolar cells produce graded potentials. Ganglion cells generate action potentials, and their axons join to form the optic nerve, which leaves the eye at the optic disc.",
     "notes": [
-     "",
-     "Bipolar cells produce graded potentials and their axons do not leave the eye.",
      "Photoreceptors produce graded potentials.",
+     "Bipolar cells produce graded potentials and their axons do not leave the eye.",
+     "",
      "The pigment layer reduces light scatter and sends no axons."
     ],
     "slides": [
@@ -1789,7 +1789,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 34
      }
     ],
-    "answer": 0
+    "answer": 2
    }
   ]
  },
@@ -1812,17 +1812,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which nerve injury explains the deviation of his tongue when he extends it?",
     "options": [
-     "The hypoglossal nerve, which supplies the muscles of the tongue, including genioglossus",
+     "The facial nerve, through its marginal mandibular branch",
      "The lingual nerve, which carries general sensation from the anterior two thirds",
      "The glossopharyngeal nerve, which carries taste from the posterior third",
-     "The facial nerve, through its marginal mandibular branch"
+     "The hypoglossal nerve, which supplies the muscles of the tongue, including genioglossus"
     ],
     "why": "Protrusion is done by both genioglossus muscles acting together, and the hypoglossal nerve supplies all the tongue muscles except palatoglossus. If one side is weak, the protruding tongue is pushed toward the weak side, a detail that is beyond the course.",
     "notes": [
-     "",
+     "His smile and face were symmetrical, and the facial nerve does not move the tongue.",
      "The lingual nerve is sensory. It cannot move the tongue.",
      "The glossopharyngeal nerve is sensory to the tongue, and his gag and pharynx were normal.",
-     "His smile and face were symmetrical, and the facial nerve does not move the tongue."
+     ""
     ],
     "slides": [
      {
@@ -1836,22 +1836,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 14
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "His tongue is numb. Which nerve carries general sensation from the front part of the tongue?",
     "options": [
-     "The lingual nerve, a branch of the mandibular nerve",
      "The chorda tympani, a branch of the facial nerve",
      "The hypoglossal nerve",
-     "The internal laryngeal nerve, a branch of the vagus"
+     "The internal laryngeal nerve, a branch of the vagus",
+     "The lingual nerve, a branch of the mandibular nerve"
     ],
     "why": "General sensation from the anterior two thirds of the tongue is carried by the lingual nerve, a branch of CN V3. The lingual nerve also supplies the floor of the mouth.",
     "notes": [
-     "",
      "The chorda tympani carries taste, not general sensation.",
      "The hypoglossal nerve is motor.",
-     "The internal laryngeal nerve supplies the base of the tongue near the epiglottis."
+     "The internal laryngeal nerve supplies the base of the tongue near the epiglottis.",
+     ""
     ],
     "slides": [
      {
@@ -1865,22 +1865,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 7
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "How can a single lingual nerve injury also take away taste?",
     "options": [
      "Taste fibres of the chorda tympani for the anterior two thirds travel within the lingual nerve",
-     "The lingual nerve itself carries taste from the posterior third of the tongue",
+     "Taste from the anterior two thirds is carried by the glossopharyngeal nerve",
      "Taste from the whole tongue is carried by the hypoglossal nerve",
-     "Taste from the anterior two thirds is carried by the glossopharyngeal nerve"
+     "The lingual nerve itself carries taste from the posterior third of the tongue"
     ],
     "why": "This combines two slides. Special sensation from the anterior two thirds comes through the chorda tympani of CN VII, and the chorda tympani joins the lingual nerve to travel with it. Compressing the lingual nerve therefore stops both touch and taste from the front of the tongue.",
     "notes": [
      "",
-     "The posterior third is supplied by the glossopharyngeal nerve.",
+     "The glossopharyngeal nerve covers the posterior third.",
      "The hypoglossal nerve is purely motor.",
-     "The glossopharyngeal nerve covers the posterior third."
+     "The posterior third is supplied by the glossopharyngeal nerve."
     ],
     "slides": [
      {
@@ -1900,16 +1900,16 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "Even with a complete hypoglossal palsy, which tongue muscle would still work, and why?",
     "options": [
      "Palatoglossus, because it is supplied by the vagus through the pharyngeal plexus",
+     "All intrinsic muscles, because they have no nerve supply",
      "Genioglossus, because it is supplied by the lingual nerve",
-     "Styloglossus, because it is supplied by the facial nerve",
-     "All intrinsic muscles, because they have no nerve supply"
+     "Styloglossus, because it is supplied by the facial nerve"
     ],
     "why": "The hypoglossal nerve supplies all tongue muscles except palatoglossus, which is supplied by the vagus through the pharyngeal plexus. His normal uvula and symmetrical pharyngeal lift show the vagal supply was intact.",
     "notes": [
      "",
+     "Intrinsic muscles are supplied by the hypoglossal nerve.",
      "Genioglossus is supplied by the hypoglossal nerve.",
-     "Styloglossus is a hypoglossal muscle too.",
-     "Intrinsic muscles are supplied by the hypoglossal nerve."
+     "Styloglossus is a hypoglossal muscle too."
     ],
     "slides": [
      {
@@ -1946,17 +1946,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which duct was blocked, and where does it open?",
     "options": [
-     "The submandibular duct, which runs forward above the mylohyoid just below the mucosa and opens on the sublingual papilla beside the lingual frenulum",
+     "The submandibular duct, which runs below the mylohyoid and opens in the vestibule",
      "The parotid duct, which opens on a papilla opposite the upper second molar",
      "The sublingual ducts, which open by one large duct opposite the lower incisors",
-     "The submandibular duct, which runs below the mylohyoid and opens in the vestibule"
+     "The submandibular duct, which runs forward above the mylohyoid just below the mucosa and opens on the sublingual papilla beside the lingual frenulum"
     ],
     "why": "The submandibular duct, Wharton duct, runs forward above the mylohyoid muscle just below the mucosa of the floor of the mouth and opens on a small papilla on each side of the frenulum. That is why the surgeon could reach the stone through the floor of the mouth.",
     "notes": [
-     "",
+     "The duct lies above the mylohyoid and opens in the floor of the mouth.",
      "The parotid duct opens into the vestibule opposite the upper second molar.",
      "The sublingual gland drains by several small ducts along the sublingual fold.",
-     "The duct lies above the mylohyoid and opens in the floor of the mouth."
+     ""
     ],
     "slides": [
      {
@@ -1975,22 +1975,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 4
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "His pain and swelling get worse at mealtimes. Which nerve pathway drives the secretion that swells the blocked gland?",
     "options": [
      "Parasympathetic fibres of the facial nerve in the chorda tympani, joining the lingual nerve to synapse in the submandibular ganglion",
-     "Parasympathetic fibres of the glossopharyngeal nerve in the lesser petrosal nerve, relayed in the otic ganglion",
      "Motor fibres of the hypoglossal nerve to the gland capsule",
-     "Sympathetic fibres in the auriculotemporal nerve"
+     "Sympathetic fibres in the auriculotemporal nerve",
+     "Parasympathetic fibres of the glossopharyngeal nerve in the lesser petrosal nerve, relayed in the otic ganglion"
     ],
     "why": "The submandibular gland is innervated by CN VII parasympathetics that travel in the chorda tympani, join the lingual nerve and synapse in the submandibular ganglion. Eating triggers this secretion, the saliva cannot pass the stone and the gland swells.",
     "notes": [
      "",
-     "This route supplies the parotid gland.",
      "The hypoglossal nerve supplies tongue muscles, not glands.",
-     "The auriculotemporal nerve carries the parotid postganglionic fibres."
+     "The auriculotemporal nerve carries the parotid postganglionic fibres.",
+     "This route supplies the parotid gland."
     ],
     "slides": [
      {
@@ -2004,17 +2004,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which statement about the gland upstream of the stone is correct?",
     "options": [
+     "It is a purely mucous gland that drains through many small ducts",
      "It is the second largest salivary gland, a mixed gland in which serous units predominate",
-     "It is the largest salivary gland and lies in front of the ear",
      "It is the smallest salivary gland, with mostly mucous units",
-     "It is a purely mucous gland that drains through many small ducts"
+     "It is the largest salivary gland and lies in front of the ear"
     ],
     "why": "The submandibular gland is the second largest salivary gland and is mixed, with both serous and mucous units but serous units predominating. The parotid is the largest, and the sublingual is the smallest and mostly mucous.",
     "notes": [
+     "That describes the sublingual gland more closely, and it is still mixed.",
      "",
-     "That is the parotid gland.",
      "That is the sublingual gland.",
-     "That describes the sublingual gland more closely, and it is still mixed."
+     "That is the parotid gland."
     ],
     "slides": [
      {
@@ -2033,22 +2033,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 25
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "The incision was made in the sublingual fold. What raises this fold?",
     "options": [
-     "The sublingual gland, which lies under the mucosa above the mylohyoid",
-     "The deep lingual vein, which runs beside the frenulum",
      "The mylohyoid muscle, which forms the fold by itself",
-     "The submandibular gland, whose superficial part lies above the mylohyoid"
+     "The submandibular gland, whose superficial part lies above the mylohyoid",
+     "The deep lingual vein, which runs beside the frenulum",
+     "The sublingual gland, which lies under the mucosa above the mylohyoid"
     ],
     "why": "A rounded ridge running back and laterally from the sublingual papilla is produced by the sublingual gland, which lies between the floor of the mouth mucosa and the mylohyoid. The submandibular duct runs just beside it, so the fold guides the surgeon to the duct.",
     "notes": [
-     "",
-     "The deep lingual vein is seen on the ventral surface of the tongue.",
      "The mylohyoid forms the muscular floor, deep to the gland.",
-     "The submandibular gland lies mainly below the floor of the mouth."
+     "The submandibular gland lies mainly below the floor of the mouth.",
+     "The deep lingual vein is seen on the ventral surface of the tongue.",
+     ""
     ],
     "slides": [
      {
@@ -2067,7 +2067,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 5
      }
     ],
-    "answer": 0
+    "answer": 3
    }
   ]
  },
@@ -2092,16 +2092,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "His double vision is present looking straight ahead and to the right, and improves when he closes his right eye. Which muscle and nerve are weak?",
     "options": [
-     "The right lateral rectus, supplied by the abducens nerve",
-     "The right medial rectus, supplied by the oculomotor nerve",
      "The right superior oblique, supplied by the trochlear nerve",
+     "The right medial rectus, supplied by the oculomotor nerve",
+     "The right lateral rectus, supplied by the abducens nerve",
      "The left lateral rectus, supplied by the left abducens nerve"
     ],
     "why": "Looking to the right needs abduction of the right eye, the only action of the lateral rectus, which is supplied by CN VI. That double vision appears in the direction of action of the weak muscle is beyond the course.",
     "notes": [
-     "",
-     "The right medial rectus adducts, which is needed to look left.",
      "Superior oblique palsy causes vertical diplopia.",
+     "The right medial rectus adducts, which is needed to look left.",
+     "",
      "His diplopia improves when he closes the right eye, so the right eye is the faulty one."
     ],
     "slides": [
@@ -2116,22 +2116,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 17
      }
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which relation of the sphenoidal sinus explains how his infection reached that nerve?",
     "options": [
-     "Laterally the sinus is related to the cavernous sinus, the internal carotid artery and cranial nerves III, IV, V1, V2 and VI",
-     "Superiorly the sinus is related to the pituitary gland and the optic chiasma",
      "Inferiorly the sinus is related to the nasopharynx and the pterygoid canal",
-     "Medially the sinus is related to the other sphenoidal sinus"
+     "Laterally the sinus is related to the cavernous sinus, the internal carotid artery and cranial nerves III, IV, V1, V2 and VI",
+     "Medially the sinus is related to the other sphenoidal sinus",
+     "Superiorly the sinus is related to the pituitary gland and the optic chiasma"
     ],
     "why": "The lateral wall of the sphenoidal sinus faces the cavernous sinus with the internal carotid artery and nerves III, IV, V1, V2 and VI. His CT showed erosion of exactly this lateral wall near the superior orbital fissure, so infection could reach the abducens nerve there.",
     "notes": [
-     "",
-     "Spread upward would threaten the chiasma and give visual field loss, and his vision is normal.",
      "The nasopharynx and pterygoid canal do not carry the abducens nerve.",
-     "The septum between the two sinuses holds no cranial nerves."
+     "",
+     "The septum between the two sinuses holds no cranial nerves.",
+     "Spread upward would threaten the chiasma and give visual field loss, and his vision is normal."
     ],
     "slides": [
      {
@@ -2140,20 +2140,20 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 22
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Pus came from his middle meatus. Pus from which of his opacified sinuses would NOT drain there?",
     "options": [
-     "The sphenoidal sinus, which opens into the spheno-ethmoidal recess",
      "The frontal sinus, which opens through the frontonasal duct",
+     "The sphenoidal sinus, which opens into the spheno-ethmoidal recess",
      "The maxillary sinus, which opens through the ethmoidal infundibulum",
      "The middle ethmoidal cells, which open on the ethmoidal bulla"
     ],
     "why": "The drainage table shows the frontal, maxillary, anterior and middle ethmoidal sinuses all opening into the middle meatus. The sphenoidal ostium opens into the spheno-ethmoidal recess and the posterior ethmoidal cells into the superior meatus.",
     "notes": [
-     "",
      "The frontonasal duct opens into the middle meatus.",
+     "",
      "The maxillary ostium opens into the middle meatus.",
      "The middle ethmoidal cells open into the middle meatus."
     ],
@@ -2169,21 +2169,21 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 16
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Which nerves carry the pain of his inflamed frontal sinus?",
     "options": [
+     "The buccal and mental nerves, from the mandibular nerve",
      "The supra-orbital and supratrochlear nerves, from the ophthalmic nerve",
      "The infra-orbital and alveolar nerves, from the maxillary nerve",
-     "The buccal and mental nerves, from the mandibular nerve",
      "The temporal branches of the facial nerve"
     ],
     "why": "The frontal sinus is innervated by branches of the supra-orbital and supratrochlear nerves from V1, and it is supplied by the anterior ethmoidal, supraorbital and supratrochlear arteries. The maxillary sinus, by contrast, belongs to V2.",
     "notes": [
+     "These are V3 branches to the cheek and chin.",
      "",
      "These supply the maxillary sinus.",
-     "These are V3 branches to the cheek and chin.",
      "The facial nerve is motor to the facial muscles."
     ],
     "slides": [
@@ -2198,22 +2198,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 19
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "The abducens nucleus also sends interneurons across the midline. Why is only his right eye affected?",
     "options": [
-     "The infection hit the abducens nerve outside the brainstem, after it has left the nucleus, so only the motor fibres to the right lateral rectus are lost",
-     "The interneurons travel in the abducens nerve to the left medial rectus, so the left eye is also weak",
      "The interneurons supply the right medial rectus through the trochlear nerve",
-     "The abducens nucleus has no interneurons"
+     "The interneurons travel in the abducens nerve to the left medial rectus, so the left eye is also weak",
+     "The abducens nucleus has no interneurons",
+     "The infection hit the abducens nerve outside the brainstem, after it has left the nucleus, so only the motor fibres to the right lateral rectus are lost"
     ],
     "why": "The abducens nucleus contains motor neurons for the lateral rectus on the same side and interneurons that cross to the opposite oculomotor nucleus for the opposite medial rectus. A lesion of the nerve trunk, as here, spares the interneurons, so the left eye still adducts normally.",
     "notes": [
-     "",
-     "The interneurons stay inside the brainstem and reach the opposite oculomotor nucleus. They do not travel in the nerve.",
      "They go to the opposite oculomotor nucleus, which supplies the medial rectus.",
-     "The slide describes two cell types in the nucleus."
+     "The interneurons stay inside the brainstem and reach the opposite oculomotor nucleus. They do not travel in the nerve.",
+     "The slide describes two cell types in the nucleus.",
+     ""
     ],
     "slides": [
      {
@@ -2227,7 +2227,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 15
      }
     ],
-    "answer": 0
+    "answer": 3
    }
   ]
  },
@@ -2251,17 +2251,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Where does his infected frontal sinus normally drain?",
     "options": [
-     "Onto the lateral wall of the middle meatus through the frontonasal duct",
      "Into the spheno-ethmoidal recess",
-     "Into the inferior meatus beside the nasolacrimal duct",
-     "Into the superior meatus with the posterior ethmoidal cells"
+     "Onto the lateral wall of the middle meatus through the frontonasal duct",
+     "Into the superior meatus with the posterior ethmoidal cells",
+     "Into the inferior meatus beside the nasolacrimal duct"
     ],
     "why": "Each frontal sinus drains onto the lateral wall of the middle meatus through the frontonasal duct, into the frontal recess. When this narrow channel is blocked, pus is trapped in the sinus and can erode its walls.",
     "notes": [
-     "",
      "That is the sphenoidal opening.",
-     "Only the nasolacrimal duct opens there.",
-     "That is where the posterior ethmoidal cells open."
+     "",
+     "That is where the posterior ethmoidal cells open.",
+     "Only the nasolacrimal duct opens there."
     ],
     "slides": [
      {
@@ -2275,22 +2275,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 24
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Why can a 13-year-old develop this, while it would be very unlikely in a newborn?",
     "options": [
      "The frontal sinus is rudimentary at birth and is usually well developed only by 7 or 8 years",
-     "The frontal sinus is the largest sinus at birth and shrinks after puberty",
      "The frontal sinus only appears in old age, through bone resorption",
-     "The frontal sinus is fully formed at birth but is not lined by respiratory epithelium until adulthood"
+     "The frontal sinus is fully formed at birth but is not lined by respiratory epithelium until adulthood",
+     "The frontal sinus is the largest sinus at birth and shrinks after puberty"
     ],
     "why": "The sinuses are rudimentary or absent at birth, enlarge quickly around 6 to 7 years and again after puberty. The frontal sinus in particular is rudimentary at birth and usually well developed by 7 or 8 years, so at 13 he has a sinus large enough to fill with pus.",
     "notes": [
      "",
-     "The maxillary sinus is the largest, and sinuses grow rather than shrink in youth.",
      "Resorption in old age enlarges sinuses that already exist.",
-     "The sinuses are lined by respiratory epithelium."
+     "The sinuses are lined by respiratory epithelium.",
+     "The maxillary sinus is the largest, and sinuses grow rather than shrink in youth."
     ],
     "slides": [
      {
@@ -2309,16 +2309,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which nerve and blood supply belong to the sinus that became infected?",
     "options": [
+     "A branch of V1 and the maxillary nerve, with pharyngeal branches of the maxillary arteries",
      "Supra-orbital and supratrochlear nerves of V1, with branches of the anterior ethmoidal, supraorbital and supratrochlear arteries",
      "Infra-orbital and alveolar nerves of V2, with the infra-orbital and superior alveolar arteries",
-     "A branch of V1 and the maxillary nerve, with pharyngeal branches of the maxillary arteries",
      "Anterior and posterior ethmoidal nerves, with the posterior ethmoidal artery only"
     ],
     "why": "The frontal sinus is supplied by branches of the supra-orbital and supratrochlear nerves from V1 and by branches of the anterior ethmoidal, supraorbital and supratrochlear arteries. The other options describe the maxillary, sphenoidal and ethmoidal sinuses.",
     "notes": [
+     "That is the sphenoidal sinus.",
      "",
      "That is the maxillary sinus.",
-     "That is the sphenoidal sinus.",
      "The ethmoidal nerves belong to the ethmoidal sinus, which is supplied by both the anterior and posterior ethmoidal arteries."
     ],
     "slides": [
@@ -2338,20 +2338,20 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 15
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Lymph from his swollen forehead would drain first to which nodes?",
     "options": [
-     "The preauricular or superficial parotid nodes, in front of the ear",
      "The submental nodes, under the chin",
+     "The preauricular or superficial parotid nodes, in front of the ear",
      "The submandibular nodes, under the jaw",
      "The retropharyngeal nodes"
     ],
     "why": "The upper face, including the forehead and the lateral eyelids, drains to the preauricular nodes, also called superficial parotid nodes. From there lymph passes to the deep cervical nodes.",
     "notes": [
-     "",
      "These drain the chin, central lower lip and tip of the tongue.",
+     "",
      "These drain the cheeks, upper lip and lateral nose.",
      "These receive lymph from the posterior ethmoidal sinus, not the forehead skin."
     ],
@@ -2367,7 +2367,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 48
      }
     ],
-    "answer": 0
+    "answer": 1
    }
   ]
  }

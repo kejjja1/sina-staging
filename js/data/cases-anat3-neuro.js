@@ -22,17 +22,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which arterial territory of the spinal cord best explains his whole picture?",
     "options": [
-     "The territory of the anterior spinal artery, which supplies the anterior two thirds of the cord",
-     "The territory of the two posterior spinal arteries, which supply the posterior third of the cord",
+     "The territory of a single radicular artery, which supplies only the roots of one spinal nerve",
      "The territory of the posterior inferior cerebellar artery, which supplies the lateral medulla",
-     "The territory of a single radicular artery, which supplies only the roots of one spinal nerve"
+     "The territory of the two posterior spinal arteries, which supply the posterior third of the cord",
+     "The territory of the anterior spinal artery, which supplies the anterior two thirds of the cord"
     ],
     "why": "Weakness and loss of pain and temperature with intact vibration and proprioception is the signature of the anterior two thirds of the cord. The slide lists motor pathways and spinothalamic tracts in the anterior spinal artery territory, and dorsal columns in the posterior spinal artery territory.",
     "notes": [
-     "",
-     "A posterior lesion would take away vibration and proprioception, which he kept.",
+     "Radicular branches supply the roots of spinal nerves. One root would not give a sensory level with weakness of four limbs.",
      "PICA supplies the lateral medulla and inferior cerebellum, not the cervical and thoracic cord.",
-     "Radicular branches supply the roots of spinal nerves. One root would not give a sensory level with weakness of four limbs."
+     "A posterior lesion would take away vibration and proprioception, which he kept.",
+     ""
     ],
     "slides": [
      {
@@ -46,22 +46,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 38
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Why did he keep vibration and proprioception?",
     "options": [
      "These modalities run in the dorsal columns, which lie in the posterior third of the cord and are supplied by the posterior spinal arteries",
      "These modalities cross in the anterior white commissure, which is supplied by the posterior spinal arteries",
-     "Vibration and proprioception travel only in the spinocerebellar tracts, which never reach consciousness",
-     "The dorsal columns are fed exclusively by the artery of Adamkiewicz, which was spared"
+     "The dorsal columns are fed exclusively by the artery of Adamkiewicz, which was spared",
+     "Vibration and proprioception travel only in the spinocerebellar tracts, which never reach consciousness"
     ],
     "why": "Fine touch, vibration and proprioception ascend ipsilaterally in the dorsal columns, the fasciculus gracilis and cuneatus. The two posterior spinal arteries supply the posterior third of the cord, where the dorsal columns lie, so an anterior infarct spares them.",
     "notes": [
      "",
      "It is the spinothalamic fibres that cross in the anterior white commissure. Dorsal column fibres cross in the medulla.",
-     "Conscious proprioception and vibration travel in the dorsal column medial lemniscus pathway, not only in spinocerebellar tracts.",
-     "The artery of Adamkiewicz joins the anterior spinal artery and feeds the anterior two thirds of the cord. Exclusively is wrong."
+     "The artery of Adamkiewicz joins the anterior spinal artery and feeds the anterior two thirds of the cord. Exclusively is wrong.",
+     "Conscious proprioception and vibration travel in the dorsal column medial lemniscus pathway, not only in spinocerebellar tracts."
     ],
     "slides": [
      {
@@ -80,17 +80,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "In a normal person, where does the anterior spinal artery come from?",
     "options": [
-     "From branches of the two vertebral arteries that converge in the midline in front of the medulla oblongata",
-     "From the basilar artery at the pontomesencephalic sulcus",
      "From the internal carotid artery in the cavernous sinus",
-     "From the artery of Adamkiewicz, which is its only source along the whole cord"
+     "From branches of the two vertebral arteries that converge in the midline in front of the medulla oblongata",
+     "From the artery of Adamkiewicz, which is its only source along the whole cord",
+     "From the basilar artery at the pontomesencephalic sulcus"
     ],
     "why": "The vertebral artery gives off the anterior spinal artery, and the two branches converge in the midline anterior to the medulla. Segmental medullary arteries, including the artery of Adamkiewicz, then reinforce it lower down.",
     "notes": [
-     "",
-     "At the pontomesencephalic sulcus the basilar artery divides into the two posterior cerebral arteries.",
      "The internal carotid artery belongs to the anterior circulation and gives the ophthalmic, anterior and middle cerebral arteries.",
-     "Adamkiewicz joins and reinforces the anterior spinal artery. It is not its origin, and only is wrong."
+     "",
+     "Adamkiewicz joins and reinforces the anterior spinal artery. It is not its origin, and only is wrong.",
+     "At the pontomesencephalic sulcus the basilar artery divides into the two posterior cerebral arteries."
     ],
     "slides": [
      {
@@ -109,22 +109,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 39
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Pain and temperature were lost on both sides below the lesion. Which fact about the pathway explains why one anterior infarct can do this?",
     "options": [
-     "Second order neurons in the dorsal horn send their axons across the anterior white commissure and up the anterolateral column, which lies in the anterior territory on both sides",
-     "Second order neurons sit in the nucleus gracilis and cuneatus, so the loss always reflects a lesion of the medulla",
      "The lateral spinothalamic tract stays ipsilateral until the thalamus, so a bilateral loss needs two separate lesions",
-     "Pain fibres travel in the dorsal columns together with vibration"
+     "Second order neurons sit in the nucleus gracilis and cuneatus, so the loss always reflects a lesion of the medulla",
+     "Pain fibres travel in the dorsal columns together with vibration",
+     "Second order neurons in the dorsal horn send their axons across the anterior white commissure and up the anterolateral column, which lies in the anterior territory on both sides"
     ],
     "why": "The spinothalamic first order neuron synapses in the dorsal horn, and the second order axon crosses straight away in the anterior white commissure and climbs in the anterolateral column. Both anterolateral columns sit inside the anterior spinal artery territory, so one infarct removes pain and temperature on both sides below the level.",
     "notes": [
-     "",
-     "Gracilis and cuneatus nuclei belong to the dorsal column pathway, which he kept.",
      "The spinothalamic axons cross immediately in the cord, not at the thalamus.",
-     "Pain and temperature use the anterolateral system. He lost them while keeping vibration, so they cannot share one tract."
+     "Gracilis and cuneatus nuclei belong to the dorsal column pathway, which he kept.",
+     "Pain and temperature use the anterolateral system. He lost them while keeping vibration, so they cannot share one tract.",
+     ""
     ],
     "slides": [
      {
@@ -138,22 +138,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 41
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "His angiogram did not show the artery of Adamkiewicz. Which statement about this artery is correct?",
     "options": [
-     "It is the largest anterior segmental medullary artery, usually left sided between T8 and L2, and it joins the anterior spinal artery",
      "It is a branch of the basilar artery that enters the canal through the foramen magnum",
-     "It always arises on the right side at C4 and feeds the cervical enlargement",
-     "It supplies only the posterior third of the cord, mainly the dorsal columns"
+     "It supplies only the posterior third of the cord, mainly the dorsal columns",
+     "It is the largest anterior segmental medullary artery, usually left sided between T8 and L2, and it joins the anterior spinal artery",
+     "It always arises on the right side at C4 and feeds the cervical enlargement"
     ],
     "why": "The slide describes Adamkiewicz as the largest medullary artery, usually on the left, between T8 and L2. It enters through an intervertebral foramen, joins the anterior spinal artery and feeds the anterior two thirds of the cord, especially the lumbar enlargement.",
     "notes": [
-     "",
      "It enters through an intervertebral foramen as a segmental artery, not through the foramen magnum.",
-     "Usually left sided, between T8 and L2. Always right sided is wrong on both counts.",
-     "It reinforces the anterior spinal artery, so its territory is the anterior two thirds."
+     "It reinforces the anterior spinal artery, so its territory is the anterior two thirds.",
+     "",
+     "Usually left sided, between T8 and L2. Always right sided is wrong on both counts."
     ],
     "slides": [
      {
@@ -162,7 +162,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 39
      }
     ],
-    "answer": 0
+    "answer": 2
    }
   ]
  },
@@ -186,17 +186,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Brain MRI later showed infarcts in both hemispheres. Which arterial territory, hit on both sides, best explains weakness that predominates in the legs?",
     "options": [
-     "The anterior cerebral artery, which supplies the medial surface of the frontal and parietal lobes with the leg and foot motor areas",
+     "The ophthalmic artery, which supplies the eye and orbit",
      "The middle cerebral artery, which supplies the lateral surface with the face and upper limb areas",
      "The posterior cerebral artery, which supplies the occipital lobe and inferior temporal lobe",
-     "The ophthalmic artery, which supplies the eye and orbit"
+     "The anterior cerebral artery, which supplies the medial surface of the frontal and parietal lobes with the leg and foot motor areas"
     ],
     "why": "The leg and foot areas of the motor cortex sit on the medial surface, in the paracentral lobule, which is anterior cerebral artery territory. The slide states that the cortical branches of the ACA are responsible for the somatosensory and motor cortices of the lower limbs.",
     "notes": [
-     "",
+     "The ophthalmic artery supplies the eye and orbit, not motor cortex.",
      "An MCA lesion weakens the face and arm more than the leg and often touches speech. Her speech was normal.",
      "PCA territory is visual and temporal. It does not hold the motor strip.",
-     "The ophthalmic artery supplies the eye and orbit, not motor cortex."
+     ""
     ],
     "slides": [
      {
@@ -210,22 +210,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 14
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Normally, how are the two anterior cerebral arteries linked?",
     "options": [
-     "By the anterior communicating artery, a short vessel in front of the optic chiasm that forms the anterior bridge of the circle of Willis",
-     "By the posterior communicating arteries, which run medial to the uncus",
      "By the basilar artery, which runs in the basilar groove of the pons",
-     "They are never linked, because every artery beyond the circle of Willis is terminal"
+     "By the posterior communicating arteries, which run medial to the uncus",
+     "They are never linked, because every artery beyond the circle of Willis is terminal",
+     "By the anterior communicating artery, a short vessel in front of the optic chiasm that forms the anterior bridge of the circle of Willis"
     ],
     "why": "The two ACAs travel anteromedially above the optic nerves and anastomose through the short anterior communicating artery, anterior to the optic chiasm. Her MR angiogram found a single fused trunk with no anterior communicating artery, so one blocked vessel took out both territories.",
     "notes": [
-     "",
-     "The posterior communicating arteries link the carotid system to the posterior cerebral arteries, not the two ACAs.",
      "The basilar artery belongs to the posterior circulation and ends by giving the posterior cerebral arteries.",
-     "The two ACAs are linked at the circle itself. Beyond the circle the vessels are terminal, which is a different point."
+     "The posterior communicating arteries link the carotid system to the posterior cerebral arteries, not the two ACAs.",
+     "The two ACAs are linked at the circle itself. Beyond the circle the vessels are terminal, which is a different point.",
+     ""
     ],
     "slides": [
      {
@@ -239,22 +239,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 15
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Where do the upper motor neurons for her legs start before they descend in the corticospinal tract?",
     "options": [
-     "In the upper part of the precentral gyrus and its extension on the medial surface of the hemisphere",
-     "In the lower part of the precentral gyrus, near the lateral sulcus",
      "In the postcentral gyrus of the parietal lobe",
-     "In the red nucleus of the midbrain"
+     "In the upper part of the precentral gyrus and its extension on the medial surface of the hemisphere",
+     "In the red nucleus of the midbrain",
+     "In the lower part of the precentral gyrus, near the lateral sulcus"
     ],
     "why": "The corticospinal tract arises from the upper two thirds of the precentral gyrus and its extension on the medial surface, then converges into the posterior limb of the internal capsule. The leg part lies on the medial surface, which is why a medial frontal infarct weakens the legs most.",
     "notes": [
-     "",
-     "The lower precentral gyrus holds the face area, which sends corticobulbar fibres. Her face was spared.",
      "The postcentral gyrus is the primary somatosensory cortex. Her sensation was normal.",
-     "The red nucleus gives the rubrospinal tract, an extrapyramidal pathway, not the corticospinal tract."
+     "",
+     "The red nucleus gives the rubrospinal tract, an extrapyramidal pathway, not the corticospinal tract.",
+     "The lower precentral gyrus holds the face area, which sends corticobulbar fibres. Her face was spared."
     ],
     "slides": [
      {
@@ -273,22 +273,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 44
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Why did the circle of Willis fail to protect her here?",
     "options": [
-     "Its collateral flow depends on the communicating arteries, and she had a single anterior cerebral trunk with no anterior communicating artery to divert blood",
      "The circle of Willis only links the two vertebral arteries, so it never protects the anterior circulation",
+     "The circle protects only the brainstem, which is why her cranial nerves were normal",
      "The circle of Willis always fails during an acute occlusion because it lies outside the subarachnoid space",
-     "The circle protects only the brainstem, which is why her cranial nerves were normal"
+     "Its collateral flow depends on the communicating arteries, and she had a single anterior cerebral trunk with no anterior communicating artery to divert blood"
     ],
     "why": "The circle unites the carotid and vertebrobasilar systems and keeps the brain perfused if one artery is blocked. That works through the communicating segments. With one fused trunk feeding both territories and no anterior communicating artery, there was no alternative route.",
     "notes": [
-     "",
      "The circle unites the internal carotid and vertebrobasilar systems, so it does serve the anterior circulation.",
+     "It maintains perfusion of the brain as a whole, not only the brainstem.",
      "The circle lies in the subarachnoid space, in the chiasmatic and interpeduncular cisterns. Always fails is wrong.",
-     "It maintains perfusion of the brain as a whole, not only the brainstem."
+     ""
     ],
     "slides": [
      {
@@ -307,7 +307,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 5
      }
     ],
-    "answer": 0
+    "answer": 3
    }
   ]
  },
@@ -332,16 +332,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which artery supplies all the structures damaged on her MRI?",
     "options": [
-     "The anterior choroidal artery",
      "The lenticulostriate arteries of the middle cerebral artery",
      "The recurrent artery of Heubner",
+     "The anterior choroidal artery",
      "The anterior communicating artery"
     ],
     "why": "The cisternal segment of the anterior choroidal artery supplies the posterior limb of the internal capsule with the optic radiations, the lateral thalamus with the lateral geniculate nucleus, the optic tract, the tail of the caudate and the head of the hippocampus. Her lesion matches that list point by point.",
     "notes": [
-     "",
      "The lenticulostriate arteries supply the lentiform nucleus and the posterior limb of the internal capsule, but not the hippocampus or the thalamus.",
      "Heubner supplies the head of the caudate and the anterior limb of the internal capsule, the opposite end from her lesion.",
+     "",
      "The anterior communicating artery joins the two ACAs. Its central branches go to the chiasm, lamina terminalis and hypothalamus."
     ],
     "slides": [
@@ -361,22 +361,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 14
      }
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Where does this artery arise?",
     "options": [
-     "From the posterior wall of the internal carotid artery, near the origin of the posterior communicating artery",
-     "From the basilar artery, just before it divides",
      "From the posterior cerebral artery, as it wraps around the cerebral peduncle",
-     "From the middle cerebral artery, inside the Sylvian fissure"
+     "From the middle cerebral artery, inside the Sylvian fissure",
+     "From the basilar artery, just before it divides",
+     "From the posterior wall of the internal carotid artery, near the origin of the posterior communicating artery"
     ],
     "why": "The anterior choroidal artery is a branch of the internal carotid artery, from its posterior wall near the posterior communicating artery. It runs along the optic tract and around the cerebral peduncle to the lateral geniculate body, then enters the choroidal fissure.",
     "notes": [
-     "",
-     "The basilar artery gives the cerebellar, labyrinthine and posterior cerebral arteries, not the anterior choroidal.",
      "The PCA is a terminal branch of the basilar artery. The anterior choroidal is a branch of the internal carotid artery.",
-     "The MCA gives lenticulostriate and cortical branches. The anterior choroidal leaves the carotid before it divides."
+     "The MCA gives lenticulostriate and cortical branches. The anterior choroidal leaves the carotid before it divides.",
+     "The basilar artery gives the cerebellar, labyrinthine and posterior cerebral arteries, not the anterior choroidal.",
+     ""
     ],
     "slides": [
      {
@@ -395,22 +395,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 25
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Why is her visual loss a right homonymous hemianopia and not blindness of the right eye?",
     "options": [
-     "The left optic tract and its relays carry the right visual field of both eyes, and this artery supplies the optic tract, lateral geniculate nucleus and optic radiations",
+     "The left occipital cortex processes the left visual field, so the defect must come from the right hemisphere",
      "The artery supplies the right optic nerve, which carries all the fibres of the right eye",
-     "The artery supplies the optic chiasm, where the nasal fibres of both eyes cross",
-     "The left occipital cortex processes the left visual field, so the defect must come from the right hemisphere"
+     "The left optic tract and its relays carry the right visual field of both eyes, and this artery supplies the optic tract, lateral geniculate nucleus and optic radiations",
+     "The artery supplies the optic chiasm, where the nasal fibres of both eyes cross"
     ],
     "why": "Behind the chiasm each optic tract carries the contralateral visual field from both eyes, and a tract lesion gives a contralateral homonymous hemianopia. The anterior choroidal artery supplies the optic tract, the lateral geniculate nucleus and the optic radiations, so a left territory infarct removes the right half field of both eyes.",
     "notes": [
-     "",
+     "Each hemisphere processes the opposite visual field. Her left sided lesion fits a right field defect.",
      "An optic nerve lesion gives ipsilateral blindness, and the left sided artery would not reach the right optic nerve.",
-     "A chiasm lesion gives a bitemporal hemianopia, not a homonymous one.",
-     "Each hemisphere processes the opposite visual field. Her left sided lesion fits a right field defect."
+     "",
+     "A chiasm lesion gives a bitemporal hemianopia, not a homonymous one."
     ],
     "slides": [
      {
@@ -429,22 +429,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 19
      }
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Her right pronator drift comes from damage to which fibres in the left posterior limb of the internal capsule?",
     "options": [
      "Corticospinal fibres, which cross to the right at the junction of the medulla and spinal cord",
+     "Fibres of the medial lemniscus, which carry motor commands to the right arm",
      "Corticospinal fibres, which have already crossed in the midbrain before reaching the capsule",
-     "Rubrospinal fibres, which arise in the left red nucleus and stay on the left",
-     "Fibres of the medial lemniscus, which carry motor commands to the right arm"
+     "Rubrospinal fibres, which arise in the left red nucleus and stay on the left"
     ],
     "why": "Corticospinal fibres converge and descend through the posterior limb of the internal capsule, pass the cerebral peduncle and pyramid, and about 90% decussate at the lower medulla in the lateral corticospinal tract. So a left capsular lesion weakens the right limbs.",
     "notes": [
      "",
+     "The medial lemniscus is an ascending sensory pathway, not a motor one.",
      "The decussation is at the bulbospinal junction, below the capsule, not in the midbrain.",
-     "The rubrospinal tract starts in the midbrain, below the capsule, and it decussates.",
-     "The medial lemniscus is an ascending sensory pathway, not a motor one."
+     "The rubrospinal tract starts in the midbrain, below the capsule, and it decussates."
     ],
     "slides": [
      {
@@ -473,17 +473,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "If her facial weakness follows the usual pattern of a lesion above the facial nucleus, which part of her face is weakest?",
     "options": [
-     "The lower right face, because the lower face receives upper motor neuron input only from the opposite cortex",
+     "The whole right face equally, because the facial nucleus receives only crossed fibres",
      "The upper right face, because the forehead receives input only from the opposite cortex",
-     "The whole left face, because corticobulbar fibres never cross",
-     "The whole right face equally, because the facial nucleus receives only crossed fibres"
+     "The lower right face, because the lower face receives upper motor neuron input only from the opposite cortex",
+     "The whole left face, because corticobulbar fibres never cross"
     ],
     "why": "Corticobulbar fibres to the facial nucleus give the upper face bilateral input and the lower face contralateral input only. A left upper motor neuron lesion therefore weakens mainly the lower right face, while the forehead keeps input from the right hemisphere.",
     "notes": [
-     "",
+     "The upper face nucleus receives both crossed and uncrossed fibres, so the weakness is not equal.",
      "It is the upper face that has bilateral input, so it is the part that tends to be spared.",
-     "Corticobulbar fibres cross the midline gradually as they descend through the brainstem.",
-     "The upper face nucleus receives both crossed and uncrossed fibres, so the weakness is not equal."
+     "",
+     "Corticobulbar fibres cross the midline gradually as they descend through the brainstem."
     ],
     "slides": [
      {
@@ -497,7 +497,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 32
      }
     ],
-    "answer": 0
+    "answer": 2
    }
   ]
  },
@@ -521,17 +521,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which single nerve explains all her eye findings?",
     "options": [
-     "The right oculomotor nerve",
      "The right abducens nerve",
-     "The right trochlear nerve",
-     "The right ophthalmic division of the trigeminal nerve"
+     "The right ophthalmic division of the trigeminal nerve",
+     "The right oculomotor nerve",
+     "The right trochlear nerve"
     ],
     "why": "The oculomotor nerve lifts the upper eyelid through levator palpebrae superioris, moves the eye through the superior, inferior and medial recti and the inferior oblique, and drives pupillary constriction. Ptosis, a dilated pupil and a deviated eye together fit one nerve.",
     "notes": [
-     "",
      "An abducens palsy turns the eye inward. It does not cause ptosis or a dilated pupil.",
-     "The trochlear nerve supplies only the superior oblique, with no eyelid or pupil role.",
-     "V1 is purely sensory and does not move the eye."
+     "V1 is purely sensory and does not move the eye.",
+     "",
+     "The trochlear nerve supplies only the superior oblique, with no eyelid or pupil role."
     ],
     "slides": [
      {
@@ -545,22 +545,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 18
      }
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why does her right eye rest down and out?",
     "options": [
-     "The lateral rectus, supplied by the abducens nerve, and the superior oblique, supplied by the trochlear nerve, still work unopposed",
      "The superior oblique is paralysed, so the eye drifts downward",
-     "The medial rectus is supplied by the abducens nerve and pulls the eye out",
-     "Loss of the levator palpebrae superioris drags the globe downward"
+     "The lateral rectus, supplied by the abducens nerve, and the superior oblique, supplied by the trochlear nerve, still work unopposed",
+     "Loss of the levator palpebrae superioris drags the globe downward",
+     "The medial rectus is supplied by the abducens nerve and pulls the eye out"
     ],
     "why": "With the oculomotor nerve down, the only working muscles are the lateral rectus from VI, which abducts, and the superior oblique from IV, which moves the eye down and in. Together they leave the eye down and out.",
     "notes": [
-     "",
      "The superior oblique is spared here, since it belongs to the trochlear nerve. Its pull is part of the reason the eye is down.",
-     "The medial rectus belongs to the oculomotor nerve. Abducens supplies the lateral rectus.",
-     "The levator lifts the eyelid. It does not position the globe."
+     "",
+     "The levator lifts the eyelid. It does not position the globe.",
+     "The medial rectus belongs to the oculomotor nerve. Abducens supplies the lateral rectus."
     ],
     "slides": [
      {
@@ -569,22 +569,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 18
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Why is her pupil dilated?",
     "options": [
      "The oculomotor nerve carries the parasympathetic fibres that constrict the pupil, so the sympathetic dilating action is left unopposed",
-     "The aneurysm stimulates the sympathetic fibres inside the oculomotor nerve",
+     "The facial nerve carries the fibres to the pupil and is stretched by the aneurysm",
      "The optic nerve is compressed, so no light reaches the retina",
-     "The facial nerve carries the fibres to the pupil and is stretched by the aneurysm"
+     "The aneurysm stimulates the sympathetic fibres inside the oculomotor nerve"
     ],
     "why": "The oculomotor nerve is one of the cranial nerves with parasympathetic fibres, and they initiate pupillary constriction. The sympathetic system dilates the pupil. Lose the parasympathetic side and the pupil stays wide with a sluggish light response.",
     "notes": [
      "",
-     "The pupil is dilated because constriction is lost. Nothing here points to extra sympathetic drive.",
+     "The facial and glossopharyngeal parasympathetic fibres initiate salivation, not pupil constriction.",
      "Her vision was not reported lost, and an optic nerve lesion gives blindness of that eye, not ptosis and deviation.",
-     "The facial and glossopharyngeal parasympathetic fibres initiate salivation, not pupil constriction."
+     "The pupil is dilated because constriction is lost. Nothing here points to extra sympathetic drive."
     ],
     "slides": [
      {
@@ -608,17 +608,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Imaging found a 3 mm by 7 mm aneurysm on the posterior communicating artery. Which statement about this artery is correct?",
     "options": [
-     "It completes the circle of Willis posteriorly and lies medial to the uncus and lateral to the mammillary bodies",
      "It is a short vessel in front of the optic chiasm that joins the two anterior cerebral arteries",
      "It arises from the basilar artery and supplies the cerebellum",
-     "It lies far from the oculomotor nerve, inside the cavernous sinus"
+     "It lies far from the oculomotor nerve, inside the cavernous sinus",
+     "It completes the circle of Willis posteriorly and lies medial to the uncus and lateral to the mammillary bodies"
     ],
     "why": "The posterior communicating artery is a long slender vessel that completes the circle of Willis posteriorly, linking the posterior cerebral artery to the carotid system. The oculomotor nerve emerges between the posterior cerebral and superior cerebellar arteries, right next to this junction, so an aneurysm here can press on it.",
     "notes": [
-     "",
      "That describes the anterior communicating artery.",
      "The basilar artery gives the superior and anterior inferior cerebellar arteries. The PComm is part of the circle.",
-     "The PComm lies in the subarachnoid cisterns next to the nerve, not inside the cavernous sinus."
+     "The PComm lies in the subarachnoid cisterns next to the nerve, not inside the cavernous sinus.",
+     ""
     ],
     "slides": [
      {
@@ -632,21 +632,21 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 25
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Which statement about aneurysms of the cerebral arteries is correct?",
     "options": [
      "About 90% of cerebral aneurysms form on the circle of Willis",
-     "Cerebral aneurysms form exclusively on the posterior communicating artery",
      "Aneurysms only occur on the vertebral arteries in the neck",
+     "Cerebral aneurysms form exclusively on the posterior communicating artery",
      "Aneurysms carry no risk of rupture because the circle of Willis has collateral flow"
     ],
     "why": "The circle of Willis is the most common site of aneurysmal malformations, with about 90% of cerebral aneurysms forming there. An aneurysm is an abnormal bulge with a risk of rupture.",
     "notes": [
      "",
-     "Exclusively is wrong. They form across the whole circle.",
      "The slide places 90% on the circle of Willis, inside the skull.",
+     "Exclusively is wrong. They form across the whole circle.",
      "The slide stresses the risk of rupture."
     ],
     "slides": [
@@ -688,16 +688,16 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "MRI showed a small infarct on one side of the medulla. Where is it?",
     "options": [
      "In the left medial medulla, involving the left pyramid and left medial lemniscus",
+     "In the right lateral spinal cord at C2",
      "In the right medial medulla, involving the right pyramid and right medial lemniscus",
-     "In the left lateral medulla, in the PICA territory",
-     "In the right lateral spinal cord at C2"
+     "In the left lateral medulla, in the PICA territory"
     ],
     "why": "Corticospinal fibres in the pyramid have not crossed yet, so a left pyramid lesion weakens the right side. The medial lemniscus has already crossed, so a left lemniscus lesion removes vibration on the right. Both deficits point to the same left medial strip of the medulla.",
     "notes": [
      "",
+     "A right cord lesion could explain right weakness and right vibration loss, but not the dysarthria or the tongue sign, since the hypoglossal nerve that moves the tongue leaves the brainstem.",
      "A right pyramid lesion above the decussation would weaken the left side.",
-     "The lateral medulla is PICA territory. The pyramid and medial lemniscus lie medially.",
-     "A right cord lesion could explain right weakness and right vibration loss, but not the dysarthria or the tongue sign, since the hypoglossal nerve that moves the tongue leaves the brainstem."
+     "The lateral medulla is PICA territory. The pyramid and medial lemniscus lie medially."
     ],
     "slides": [
      {
@@ -726,17 +726,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why does a lesion of the left medulla weaken his right limbs?",
     "options": [
+     "Corticospinal fibres never cross, so the weakness must come from the extrapyramidal tracts",
      "About 90% of corticospinal fibres decussate in the lowest part of the medulla, below the pyramids, to form the lateral corticospinal tract",
-     "Corticospinal fibres cross in the posterior limb of the internal capsule",
      "Corticospinal fibres cross in the anterior white commissure at each spinal segment",
-     "Corticospinal fibres never cross, so the weakness must come from the extrapyramidal tracts"
+     "Corticospinal fibres cross in the posterior limb of the internal capsule"
     ],
     "why": "The pyramid is the bulge made by the corticospinal tract on the front of the medulla. The tract decussates at the bulbospinal junction, so a lesion in the pyramid, just above the crossing, gives contralateral weakness.",
     "notes": [
+     "The lateral corticospinal tract carries 90% of the fibres and it crosses.",
      "",
-     "The internal capsule is above the crossing. A capsular lesion also gives contralateral weakness, but the fibres do not cross there.",
      "The anterior white commissure is the crossing point of the spinothalamic fibres. Only the small anterior corticospinal tract crosses segmentally.",
-     "The lateral corticospinal tract carries 90% of the fibres and it crosses."
+     "The internal capsule is above the crossing. A capsular lesion also gives contralateral weakness, but the fibres do not cross there."
     ],
     "slides": [
      {
@@ -755,21 +755,21 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 10
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Why is his vibration sense lost on the right and not the left?",
     "options": [
-     "Second order neurons in the nucleus gracilis and cuneatus send their axons across the midline to form the medial lemniscus, so the left lemniscus carries the right side",
      "First order dorsal column fibres cross as soon as they enter the cord",
      "Vibration travels in the lateral spinothalamic tract, which crosses in the anterior white commissure",
+     "Second order neurons in the nucleus gracilis and cuneatus send their axons across the midline to form the medial lemniscus, so the left lemniscus carries the right side",
      "Vibration travels in the posterior spinocerebellar tract to the ipsilateral cerebellum"
     ],
     "why": "In the dorsal column medial lemniscus pathway, first order fibres climb on the same side to the nucleus gracilis and cuneatus in the medulla. The second order axons cross there and form the medial lemniscus, so from the medulla upward each lemniscus carries the opposite half of the body.",
     "notes": [
-     "",
      "Dorsal column fibres ascend ipsilaterally. They cross only in the medulla.",
      "The spinothalamic tract carries pain, temperature and crude touch, not vibration.",
+     "",
      "Spinocerebellar tracts carry unconscious proprioception. Vibration is a conscious modality."
     ],
     "slides": [
@@ -784,22 +784,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 5
      }
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which arterial supply does the infarcted region depend on?",
     "options": [
-     "Paramedian branches of the vertebral artery, which supply the medial medulla",
-     "The posterior inferior cerebellar artery, which supplies the lateral medulla",
      "The anterior inferior cerebellar artery, which supplies the lateral caudal pons",
-     "The superior cerebellar artery, which supplies the rostral pons and caudal midbrain"
+     "The superior cerebellar artery, which supplies the rostral pons and caudal midbrain",
+     "The posterior inferior cerebellar artery, which supplies the lateral medulla",
+     "Paramedian branches of the vertebral artery, which supply the medial medulla"
     ],
     "why": "The slide on brainstem vascularization gives the medial medulla to the paramedian branches of the vertebral artery and the lateral medulla to PICA. The vertebral artery also gives medullary arteries and the anterior spinal artery, which run near the midline in front of the medulla. His angiogram showed thrombus in both vertebral arteries.",
     "notes": [
-     "",
-     "PICA territory is lateral. A lateral lesion would spare the pyramid.",
      "AICA arises from the basilar artery and supplies the lateral pons, not the medulla.",
-     "SCA arises from the top of the basilar artery, far above the medulla."
+     "SCA arises from the top of the basilar artery, far above the medulla.",
+     "PICA territory is lateral. A lateral lesion would spare the pyramid.",
+     ""
     ],
     "slides": [
      {
@@ -813,7 +813,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 23
      }
     ],
-    "answer": 0
+    "answer": 3
    }
   ]
  },
@@ -838,17 +838,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "What lesion explains his pattern of deficits?",
     "options": [
-     "A hemisection of the left half of the spinal cord",
-     "A hemisection of the right half of the spinal cord",
      "A lesion of the left dorsal columns only",
-     "A lesion of the anterior white commissure only"
+     "A hemisection of the right half of the spinal cord",
+     "A lesion of the anterior white commissure only",
+     "A hemisection of the left half of the spinal cord"
     ],
     "why": "Brown-Séquard syndrome is a hemisection of the cord: ipsilateral loss of touch, vibration and proprioception from the dorsal columns, and contralateral loss of pain and temperature from the anterolateral system. His proprioceptive loss and weakness are left sided, his temperature loss is right sided, so the left half is cut.",
     "notes": [
-     "",
-     "A right hemisection would weaken the right leg and remove pain and temperature on the left.",
      "A dorsal column lesion alone would not weaken the leg or touch temperature on the right.",
-     "A commissure lesion cuts crossing pain fibres on both sides and would not cause leg weakness or loss of proprioception."
+     "A right hemisection would weaken the right leg and remove pain and temperature on the left.",
+     "A commissure lesion cuts crossing pain fibres on both sides and would not cause leg weakness or loss of proprioception.",
+     ""
     ],
     "slides": [
      {
@@ -857,20 +857,20 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 35
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Why is temperature sensation lost on the side opposite the wound?",
     "options": [
-     "Second order spinothalamic axons cross in the anterior white commissure close to their entry level, so the left cord carries fibres from the right leg",
      "Temperature fibres cross in the medulla, so a cord lesion affects the opposite side",
+     "Second order spinothalamic axons cross in the anterior white commissure close to their entry level, so the left cord carries fibres from the right leg",
      "The left dorsal columns carry temperature from the right leg",
      "Temperature fibres cross in the internal capsule"
     ],
     "why": "Pain and temperature fibres synapse in the dorsal horn, and the second order axons cross immediately in the anterior white commissure before climbing in the anterolateral column. A cut through the left anterolateral column therefore removes these sensations from the right side below the level.",
     "notes": [
-     "",
      "It is the dorsal column pathway that crosses in the medulla.",
+     "",
      "The dorsal columns are ipsilateral and carry fine touch, vibration and proprioception.",
      "The internal capsule is a relay for third order fibres, which have already crossed in the cord."
     ],
@@ -886,22 +886,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 34
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Why are vibration and proprioception lost on the same side as the wound?",
     "options": [
      "Dorsal column fibres ascend on the side they entered and only cross in the medulla, above the wound",
-     "Dorsal column fibres cross in the anterior white commissure at every segment",
+     "Proprioception is carried only by the cuneocerebellar tract, which ends in the ipsilateral cerebellum",
      "Vibration travels in the anterior spinothalamic tract, which stays ipsilateral",
-     "Proprioception is carried only by the cuneocerebellar tract, which ends in the ipsilateral cerebellum"
+     "Dorsal column fibres cross in the anterior white commissure at every segment"
     ],
     "why": "First order neurons of the dorsal column medial lemniscus pathway enter the cord and ascend ipsilaterally in the fasciculus gracilis and cuneatus to the medulla. The cut at a thoracic level is below the crossing, so the loss stays on the side of the lesion.",
     "notes": [
      "",
-     "That is the spinothalamic crossing, not the dorsal column one.",
+     "The cuneocerebellar tract carries unconscious proprioception from the upper limb. Conscious proprioception from the leg uses the fasciculus gracilis.",
      "The anterior spinothalamic tract carries crude touch and pressure and crosses in the cord.",
-     "The cuneocerebellar tract carries unconscious proprioception from the upper limb. Conscious proprioception from the leg uses the fasciculus gracilis."
+     "That is the spinothalamic crossing, not the dorsal column one."
     ],
     "slides": [
      {
@@ -921,15 +921,15 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "Why is his left leg weak and not his right?",
     "options": [
      "The lateral corticospinal tract has already crossed in the medulla, so in the left cord it carries fibres to the left leg",
-     "The lateral corticospinal tract crosses at each segment just before reaching the ventral horn",
      "The leg is supplied by the anterior corticospinal tract, which ends in the thoracic cord",
+     "The lateral corticospinal tract crosses at each segment just before reaching the ventral horn",
      "The weakness comes from the left spinothalamic tract, which carries motor fibres"
     ],
     "why": "About 90% of corticospinal fibres decussate at the lower medulla and descend in the lateral corticospinal tract to the ventral horn of the same side of the cord. Below the crossing, a left cord lesion weakens the left limbs.",
     "notes": [
      "",
-     "The lateral tract crosses in the medulla, not segment by segment.",
      "The anterior corticospinal tract ends in cervical and upper thoracic segments for axial muscles. The legs use the lateral tract.",
+     "The lateral tract crosses in the medulla, not segment by segment.",
      "The spinothalamic tract is sensory."
     ],
     "slides": [
@@ -970,17 +970,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "MRI showed a fluid filled cavity in the centre of the cord. Which fibres does it cut to remove pain and temperature on both sides?",
     "options": [
-     "Spinothalamic second order axons crossing in the anterior white commissure in front of the central canal",
+     "First order neurons in the dorsal root ganglia",
      "Dorsal column fibres crossing in the posterior median sulcus",
-     "Corticospinal fibres crossing at each cervical segment",
-     "First order neurons in the dorsal root ganglia"
+     "Spinothalamic second order axons crossing in the anterior white commissure in front of the central canal",
+     "Corticospinal fibres crossing at each cervical segment"
     ],
     "why": "Pain and temperature fibres cross in the anterior white commissure, right next to the central canal. A cavity there cuts the crossing fibres from both sides, which the slide gives as the classic result of syringomyelia.",
     "notes": [
-     "",
+     "The ganglia sit outside the cord, and a ganglion lesion would also remove touch and vibration.",
      "Dorsal column fibres do not cross in the cord.",
-     "Corticospinal fibres are motor, and the lateral tract crosses in the medulla.",
-     "The ganglia sit outside the cord, and a ganglion lesion would also remove touch and vibration."
+     "",
+     "Corticospinal fibres are motor, and the lateral tract crosses in the medulla."
     ],
     "slides": [
      {
@@ -994,22 +994,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 11
      }
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Why is the loss limited to a band from C3 to T2 instead of everything below C3?",
     "options": [
-     "Only fibres crossing at the segments the cavity occupies are cut, while fibres from lower segments have already crossed and ascend in the anterolateral column",
      "The spinothalamic tract ends at T2, so nothing below it carries pain",
+     "Sensation below T2 crosses only in the medulla",
      "Pain from below T2 travels in the dorsal columns",
-     "Sensation below T2 crosses only in the medulla"
+     "Only fibres crossing at the segments the cavity occupies are cut, while fibres from lower segments have already crossed and ascend in the anterolateral column"
     ],
     "why": "Second order spinothalamic axons cross immediately at their own segment, then join the anterolateral column. A central cavity cuts the fibres crossing at its own levels, while fibres from the legs and lower trunk are already in the outer white matter and pass by intact.",
     "notes": [
-     "",
      "The tract ascends all the way to the thalamus.",
+     "Spinothalamic fibres cross at their segment of entry, not in the medulla.",
      "Pain uses the anterolateral system at all levels.",
-     "Spinothalamic fibres cross at their segment of entry, not in the medulla."
+     ""
     ],
     "slides": [
      {
@@ -1023,22 +1023,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 23
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "His left thenar and hypothenar muscles are wasted. Which neurons has the cavity most likely reached?",
     "options": [
-     "Motor neurons in the ventral horn, in the lateral group destined for the limbs",
-     "Sensory neurons in the dorsal horn",
      "Sympathetic neurons in the lateral horn of the sacral segments",
-     "Pyramidal cells of the precentral gyrus"
+     "Pyramidal cells of the precentral gyrus",
+     "Sensory neurons in the dorsal horn",
+     "Motor neurons in the ventral horn, in the lateral group destined for the limbs"
     ],
     "why": "Ventral horn motor neurons send efferent fibres through the ventral roots to skeletal muscle, and the lateral group goes to the limbs. Laterally placed motor neurons supply distal muscles such as those of the hand. Losing them wastes the muscles they supply.",
     "notes": [
-     "",
-     "Dorsal horn neurons are sensory. Their loss causes sensory deficits, not wasting.",
      "Lateral horns in the sacral segments S2 to S4 are parasympathetic, and the thoracolumbar ones are sympathetic. Neither moves the hand.",
-     "Loss of cortical upper motor neurons does not cause this focal wasting, and his lesion is in the cord."
+     "Loss of cortical upper motor neurons does not cause this focal wasting, and his lesion is in the cord.",
+     "Dorsal horn neurons are sensory. Their loss causes sensory deficits, not wasting.",
+     ""
     ],
     "slides": [
      {
@@ -1052,22 +1052,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 48
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "The MRI also showed his cerebellar tonsils pushed down. Which statement about the tonsils is correct?",
     "options": [
      "They are rounded parts of the medial inferior cerebellar hemispheres beside the inferior vermis, and their herniation can compress the medulla oblongata",
+     "Their herniation only ever causes headache, because the medulla lies far from them",
      "They lie on the superior surface of the cerebellum, under the tentorium cerebelli",
-     "They are part of the flocculonodular lobe and project into the fourth ventricle",
-     "Their herniation only ever causes headache, because the medulla lies far from them"
+     "They are part of the flocculonodular lobe and project into the fourth ventricle"
     ],
     "why": "The cerebellar tonsils are rounded portions of the medial inferior hemispheres on either side of the inferior vermis, above the foramen magnum. Tonsillar herniation compresses the medulla oblongata and threatens vital respiratory and cardiovascular functions.",
     "notes": [
      "",
+     "The slide stresses compression of the medulla. Only ever is wrong.",
      "The tonsils are on the inferior surface. The superior surface faces the tentorium.",
-     "The flocculonodular lobe is separated from the posterior lobe by the posterolateral fissure. The tonsils belong to the hemispheres.",
-     "The slide stresses compression of the medulla. Only ever is wrong."
+     "The flocculonodular lobe is separated from the posterior lobe by the posterolateral fissure. The tonsils belong to the hemispheres."
     ],
     "slides": [
      {
@@ -1120,17 +1120,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "His eye and face findings point to a lesion of which system?",
     "options": [
+     "The parasympathetic fibres of the vagus nerve",
      "The sympathetic pathway to the head",
      "The oculomotor nerve",
-     "The facial nerve",
-     "The parasympathetic fibres of the vagus nerve"
+     "The facial nerve"
     ],
     "why": "The slide defines Horner syndrome as a lesion of the sympathetic pathway, with ptosis, miosis and anhidrosis. He has all three on the right.",
     "notes": [
+     "The vagus targets thoracic and abdominal organs, and losing parasympathetic tone would not make the pupil small.",
      "",
      "An oculomotor lesion causes ptosis with a dilated pupil and a down and out eye. His pupil is small.",
-     "The facial nerve closes the eye and moves the face. It does not cause ptosis or miosis.",
-     "The vagus targets thoracic and abdominal organs, and losing parasympathetic tone would not make the pupil small."
+     "The facial nerve closes the eye and moves the face. It does not cause ptosis or miosis."
     ],
     "slides": [
      {
@@ -1139,22 +1139,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 48
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Why is his right pupil small?",
     "options": [
-     "The sympathetic fibres that dilate the pupil are lost, so the parasympathetic constriction carried by the oculomotor nerve is unopposed",
      "The tumour stimulates the oculomotor parasympathetic fibres directly",
      "The sympathetic system normally constricts the pupil, and the tumour overstimulates it",
-     "The optic nerve is damaged, so the pupil cannot react to light"
+     "The optic nerve is damaged, so the pupil cannot react to light",
+     "The sympathetic fibres that dilate the pupil are lost, so the parasympathetic constriction carried by the oculomotor nerve is unopposed"
     ],
     "why": "Sympathetic activity dilates the pupil, causing mydriasis, while oculomotor parasympathetic fibres constrict it. Remove the sympathetic side and the constrictor wins, giving miosis.",
     "notes": [
-     "",
      "Nothing in the case suggests the tumour reaches the oculomotor nerve, which runs from the midbrain to the orbit.",
      "The sympathetic system dilates the pupil.",
-     "An optic nerve lesion gives blindness of that eye, not a small pupil with ptosis."
+     "An optic nerve lesion gives blindness of that eye, not a small pupil with ptosis.",
+     ""
     ],
     "slides": [
      {
@@ -1168,22 +1168,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 11
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Where are the preganglionic neurons of the sympathetic pathway that has been damaged?",
     "options": [
      "In the lateral horns of spinal cord segments T1 to L2, leaving through the ventral roots to the sympathetic chain",
-     "In the lateral horns of the sacral segments S2 to S4",
      "In the brainstem nuclei of cranial nerves III, VII, IX and X",
-     "In the dorsal root ganglia of the cervical nerves"
+     "In the dorsal root ganglia of the cervical nerves",
+     "In the lateral horns of the sacral segments S2 to S4"
     ],
     "why": "The sympathetic division is thoracolumbar. Its preganglionic neurons sit in the lateral horn of T1 to L2, leave by the ventral roots and enter the paravertebral chain through the white rami communicantes. The lung apex lies next to the upper end of this outflow.",
     "notes": [
      "",
-     "S2 to S4 is the sacral parasympathetic outflow.",
      "These brainstem nuclei form the cranial parasympathetic outflow.",
-     "Dorsal root ganglia hold sensory cell bodies, not autonomic motor neurons."
+     "Dorsal root ganglia hold sensory cell bodies, not autonomic motor neurons.",
+     "S2 to S4 is the sacral parasympathetic outflow."
     ],
     "slides": [
      {
@@ -1202,17 +1202,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "He also has weakness of the right arm with a weak handgrip. Which structure, near the lung apex, can a tumour there reach?",
     "options": [
-     "The brachial plexus, formed by the ventral rami of C5 to T1, which passes from the neck to the axilla",
+     "The sciatic nerve, formed from L4 to S3",
      "The phrenic nerve, a branch of the cervical plexus, which supplies the muscles of the hand",
      "The lumbar plexus, which gives the femoral nerve",
-     "The sciatic nerve, formed from L4 to S3"
+     "The brachial plexus, formed by the ventral rami of C5 to T1, which passes from the neck to the axilla"
     ],
     "why": "The brachial plexus is formed by the ventral rami of C5, C6, C7, C8 and T1, passes from the neck toward the axilla and provides most of the motor and sensory supply of the upper limb. How an apical lung tumour reaches the lowest roots of the plexus is beyond the course.",
     "notes": [
-     "",
+     "The sciatic nerve comes from L4 to S3 and supplies the lower limb.",
      "The phrenic nerve connects to the diaphragm, not the hand.",
      "The lumbar plexus supplies the pelvic region and the anterior leg.",
-     "The sciatic nerve comes from L4 to S3 and supplies the lower limb."
+     ""
     ],
     "slides": [
      {
@@ -1231,22 +1231,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 30
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Which statement about the sympathetic supply of sweat glands is correct?",
     "options": [
+     "Sweat glands are supplied by somatic motor neurons with nicotinic receptors",
      "Sympathetic postganglionic fibres to sweat glands use acetylcholine, unlike most sympathetic postganglionic fibres, which use norepinephrine",
-     "Sweat glands receive only parasympathetic fibres from the facial nerve",
      "All sympathetic postganglionic fibres, including those to sweat glands, release norepinephrine",
-     "Sweat glands are supplied by somatic motor neurons with nicotinic receptors"
+     "Sweat glands receive only parasympathetic fibres from the facial nerve"
     ],
     "why": "Acetylcholine is used by all preganglionic fibres and by parasympathetic postganglionic fibres. Most sympathetic postganglionic fibres use norepinephrine, except those to sweat glands, which use acetylcholine. The sympathetic system stimulates sweat glands, so his lesion gives anhidrosis.",
     "notes": [
+     "Somatic motor neurons supply skeletal muscle, not glands.",
      "",
-     "Sweating is a sympathetic function in the slides.",
      "The slide makes sweat glands the exception.",
-     "Somatic motor neurons supply skeletal muscle, not glands."
+     "Sweating is a sympathetic function in the slides."
     ],
     "slides": [
      {
@@ -1260,7 +1260,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 43
      }
     ],
-    "answer": 0
+    "answer": 1
    }
   ]
  },
@@ -1283,17 +1283,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "The forehead is paralysed too. What does that tell you about the level of the lesion?",
     "options": [
-     "The lesion is in the facial nucleus or the nerve itself, because the upper face receives bilateral upper motor neuron input and is spared by a cortical lesion",
-     "The lesion is in the genu of the internal capsule, because that lesion paralyses the whole face",
      "The lesion is in the left motor cortex, because each cortex controls the whole opposite face",
-     "The forehead is never spared by any facial lesion, so it gives no localising information"
+     "The lesion is in the facial nucleus or the nerve itself, because the upper face receives bilateral upper motor neuron input and is spared by a cortical lesion",
+     "The forehead is never spared by any facial lesion, so it gives no localising information",
+     "The lesion is in the genu of the internal capsule, because that lesion paralyses the whole face"
     ],
     "why": "Corticobulbar input to the upper face is bilateral, while the lower face gets contralateral input only. A lesion above the nucleus therefore spares the forehead. Paralysis of the whole half face, forehead included, means the final common path, the nucleus or the nerve, is cut.",
     "notes": [
-     "",
-     "A small capsular lesion causes lower face weakness, since the upper face keeps input from the other side.",
      "A left cortical lesion would weaken the lower right face and spare the forehead.",
-     "Forehead sparing is precisely what separates upper from lower motor neuron facial palsy."
+     "",
+     "Forehead sparing is precisely what separates upper from lower motor neuron facial palsy.",
+     "A small capsular lesion causes lower face weakness, since the upper face keeps input from the other side."
     ],
     "slides": [
      {
@@ -1302,20 +1302,20 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 21
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Taste is lost on the front two thirds of the tongue. What does that add to the localisation?",
     "options": [
-     "The lesion lies at or above the origin of the chorda tympani in the mastoid segment, since taste leaves the nerve there",
      "The lesion lies in the parotid gland, since the parotid branches carry taste",
+     "The lesion lies at or above the origin of the chorda tympani in the mastoid segment, since taste leaves the nerve there",
      "The lesion lies in the glossopharyngeal nerve, which is the only nerve of taste",
      "Taste loss gives no localising information because taste travels with the trigeminal nerve"
     ],
     "why": "Inside the temporal bone the mastoid segment gives the chorda tympani, carrying taste and parasympathetic fibres. A lesion distal to that point, for example in the parotid, would leave taste intact, since the five terminal branches are purely motor.",
     "notes": [
-     "",
      "The parotid branches are purely motor.",
+     "",
      "The glossopharyngeal nerve also carries part of taste, but only is wrong and it does not explain a facial palsy.",
      "Taste from the anterior tongue reaches the facial nerve through the chorda tympani."
     ],
@@ -1331,22 +1331,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 23
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Loud sounds hurt the right ear. Which branch explains this?",
     "options": [
      "The nerve to stapedius, given off in the mastoid segment",
+     "The vestibulocochlear nerve, which supplies the muscles of the middle ear",
      "The chorda tympani, which carries taste",
-     "The cervical branch in the parotid plexus",
-     "The vestibulocochlear nerve, which supplies the muscles of the middle ear"
+     "The cervical branch in the parotid plexus"
     ],
     "why": "The mastoid segment gives two major branches, the nerve to stapedius and the chorda tympani. Beyond the course, the stapedius damps sound transmission in the middle ear, so its paralysis makes sounds painfully loud. This again places the lesion above the mastoid segment.",
     "notes": [
      "",
+     "The vestibulocochlear nerve is sensory for hearing and balance.",
      "The chorda tympani carries taste and secretory fibres, not supply to a muscle of the ear.",
-     "The cervical branch is one of the five purely motor terminal branches in the parotid gland, outside the skull.",
-     "The vestibulocochlear nerve is sensory for hearing and balance."
+     "The cervical branch is one of the five purely motor terminal branches in the parotid gland, outside the skull."
     ],
     "slides": [
      {
@@ -1370,17 +1370,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "The right eye stopped making tears. Which statement best explains it?",
     "options": [
-     "The facial nerve carries parasympathetic fibres from the brainstem, and parasympathetic activity stimulates lacrimation",
      "Tears depend on the sympathetic system, which the facial nerve carries to the eye",
-     "Tears are made by the oculomotor nerve, which runs with the facial nerve",
-     "The trigeminal motor root drives the lacrimal gland"
+     "The trigeminal motor root drives the lacrimal gland",
+     "The facial nerve carries parasympathetic fibres from the brainstem, and parasympathetic activity stimulates lacrimation",
+     "Tears are made by the oculomotor nerve, which runs with the facial nerve"
     ],
     "why": "The parasympathetic outflow arises from brainstem nuclei of cranial nerves III, VII, IX and X and from S2 to S4, and it stimulates salivation, lacrimation and digestive secretions. A facial nerve lesion proximal enough removes this secretory supply.",
     "notes": [
-     "",
      "Lacrimation is listed as a parasympathetic effect.",
-     "The oculomotor parasympathetic fibres act on the pupil.",
-     "The trigeminal motor root supplies the muscles of mastication."
+     "The trigeminal motor root supplies the muscles of mastication.",
+     "",
+     "The oculomotor parasympathetic fibres act on the pupil."
     ],
     "slides": [
      {
@@ -1399,22 +1399,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 11
      }
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "The MRI showed enhancement at the fundus of the internal auditory canal. Which statement about the facial nerve course is correct?",
     "options": [
      "It enters the internal auditory canal with cranial nerve VIII, then its labyrinthine segment, the narrowest part of the facial canal, reaches the geniculate ganglion",
      "It enters the internal auditory canal with cranial nerve V and leaves the skull through the foramen ovale",
-     "It has no segment inside the temporal bone and runs straight to the parotid gland",
-     "It leaves the skull through the jugular foramen before entering the parotid gland"
+     "It leaves the skull through the jugular foramen before entering the parotid gland",
+     "It has no segment inside the temporal bone and runs straight to the parotid gland"
     ],
     "why": "After leaving the brainstem the facial nerve enters the internal auditory canal with VIII, then crosses the temporal bone in three segments, labyrinthine, tympanic and mastoid, and exits through the stylomastoid foramen. The labyrinthine segment is the narrowest part of the facial canal.",
     "notes": [
      "",
      "The foramen ovale carries V3. The facial nerve travels with VIII.",
-     "The nerve has three segments inside the temporal bone.",
-     "It exits through the stylomastoid foramen."
+     "It exits through the stylomastoid foramen.",
+     "The nerve has three segments inside the temporal bone."
     ],
     "slides": [
      {
@@ -1448,17 +1448,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why is her dysmetria on the left, the same side as the infarct?",
     "options": [
+     "The left hemisphere of the cerebellum controls both sides equally",
      "Each cerebellar hemisphere controls the same side of the body, so a cerebellar lesion gives ipsilateral signs",
-     "Each cerebellar hemisphere controls the opposite side, so she must also have a right sided lesion",
      "The corticospinal tract crosses inside the cerebellum",
-     "The left hemisphere of the cerebellum controls both sides equally"
+     "Each cerebellar hemisphere controls the opposite side, so she must also have a right sided lesion"
     ],
     "why": "The slide states that each cerebellar hemisphere controls the same side of the body, so symptoms of damage occur ipsilaterally. The lecture quiz asks the same thing: a right hemisphere lesion gives right sided dysmetria.",
     "notes": [
+     "Each hemisphere works mainly for its own side.",
      "",
-     "That is the rule for the cerebral cortex, not the cerebellum.",
      "The corticospinal tract does not pass through the cerebellum. It crosses in the lower medulla.",
-     "Each hemisphere works mainly for its own side."
+     "That is the rule for the cerebral cortex, not the cerebellum."
     ],
     "slides": [
      {
@@ -1472,22 +1472,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 46
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "The infarct lay in the territory of the posterior inferior cerebellar artery. Where does this artery arise?",
     "options": [
-     "From the vertebral artery",
-     "From the basilar artery, at its top",
      "From the internal carotid artery",
-     "From the posterior cerebral artery"
+     "From the vertebral artery",
+     "From the posterior cerebral artery",
+     "From the basilar artery, at its top"
     ],
     "why": "The cerebellum has three paired arteries. SCA and AICA are branches of the basilar artery, and PICA is a branch of the vertebral artery. That is why her infarct followed occlusion of the left vertebral artery.",
     "notes": [
-     "",
-     "The top of the basilar artery gives the SCA. AICA also comes from the basilar.",
      "The carotid system supplies the anterior circulation, not the cerebellum.",
-     "The PCA is a terminal branch of the basilar artery and supplies occipital and temporal lobes."
+     "",
+     "The PCA is a terminal branch of the basilar artery and supplies occipital and temporal lobes.",
+     "The top of the basilar artery gives the SCA. AICA also comes from the basilar."
     ],
     "slides": [
      {
@@ -1501,22 +1501,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 36
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Besides the inferior cerebellum, which structures does this artery supply?",
     "options": [
-     "The lateral medulla and the inferior cerebellar peduncle",
+     "The occipital lobe and the visual cortex",
      "The rostral pons and the superior cerebellar peduncle",
      "The lateral caudal pons and the middle cerebellar peduncle",
-     "The occipital lobe and the visual cortex"
+     "The lateral medulla and the inferior cerebellar peduncle"
     ],
     "why": "PICA supplies the lateral medulla, the inferior cerebellum and the inferior cerebellar peduncle. AICA takes the lateral caudal pons and middle peduncle, and SCA the rostral pons, superior peduncle and superior cerebellum.",
     "notes": [
-     "",
+     "That is PCA territory.",
      "That is SCA territory.",
      "That is AICA territory.",
-     "That is PCA territory."
+     ""
     ],
     "slides": [
      {
@@ -1525,21 +1525,21 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 37
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Unconscious proprioception from her left leg reaches her damaged left hemisphere mainly through which route?",
     "options": [
-     "The posterior spinocerebellar tract, which ascends ipsilaterally and enters through the inferior cerebellar peduncle",
-     "The anterior spinocerebellar tract, which crosses once and ends in the opposite cerebellum",
      "The fasciculus gracilis, which ends in the cerebellar cortex without a synapse",
+     "The anterior spinocerebellar tract, which crosses once and ends in the opposite cerebellum",
+     "The posterior spinocerebellar tract, which ascends ipsilaterally and enters through the inferior cerebellar peduncle",
      "The middle cerebellar peduncle, which carries fibres from the spinal cord"
     ],
     "why": "The posterior spinocerebellar tract arises in Clarke column from T1 to L2, carries proprioception from the lower limb and ascends on the same side into the inferior cerebellar peduncle. The inferior peduncle carries inputs from the spinal cord and helps maintain balance and posture.",
     "notes": [
-     "",
-     "The anterior tract crosses twice, so it also ends in the ipsilateral cerebellum, and it enters through the superior peduncle.",
      "The fasciculus gracilis ends in the nucleus gracilis of the medulla, for conscious proprioception.",
+     "The anterior tract crosses twice, so it also ends in the ipsilateral cerebellum, and it enters through the superior peduncle.",
+     "",
      "The middle peduncle carries pontocerebellar fibres from the contralateral pontine nuclei."
     ],
     "slides": [
@@ -1569,22 +1569,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 38
      }
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which statement about the output of the infarcted cerebellar cortex is correct?",
     "options": [
-     "Purkinje cells are the only output neurons of the cerebellar cortex and they send inhibitory signals to the deep cerebellar nuclei",
      "Granule cells send the cortical output directly to the thalamus",
+     "Climbing fibres are the output of the cortex and arise from the cerebellar nuclei",
      "Purkinje cells excite the red nucleus directly through the middle cerebellar peduncle",
-     "Climbing fibres are the output of the cortex and arise from the cerebellar nuclei"
+     "Purkinje cells are the only output neurons of the cerebellar cortex and they send inhibitory signals to the deep cerebellar nuclei"
     ],
     "why": "Purkinje cells form a single row and are the only output neurons of the cerebellar cortex. They inhibit the deep nuclei, and the deep nuclei send the output out of the cerebellum, mainly through the superior peduncle to the red nucleus and thalamus.",
     "notes": [
-     "",
      "Granule cells act on Purkinje cells through parallel fibres. They do not leave the cortex.",
+     "Climbing fibres are inputs from the contralateral inferior olivary nucleus.",
      "Purkinje cells are inhibitory and project to the deep nuclei. The middle peduncle is an input pathway.",
-     "Climbing fibres are inputs from the contralateral inferior olivary nucleus."
+     ""
     ],
     "slides": [
      {
@@ -1608,7 +1608,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 38
      }
     ],
-    "answer": 0
+    "answer": 3
    }
   ]
  },
@@ -1633,16 +1633,16 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which part of the spinal cord lies behind the L1/2 disc in an adult?",
     "options": [
+     "The thoracic part, which is narrow with little grey matter",
      "The conus medullaris, the tapered end of the cord",
      "The cervical enlargement",
-     "The thoracic part, which is narrow with little grey matter",
      "Only the filum terminale, since the cord ends at L3 in adults"
     ],
     "why": "In adults the cord terminates at the L1/L2 disc, at the lowest border of the first lumbar vertebra, as the conus medullaris. A mass behind L1/2 compresses the conus.",
     "notes": [
+     "The thoracic part extends from T1 to T12 vertebrae.",
      "",
      "The cervical enlargement is at C4 to T1 for the upper limbs.",
-     "The thoracic part extends from T1 to T12 vertebrae.",
      "The cord ends at L3 at birth, but at L1/L2 in adults."
     ],
     "slides": [
@@ -1662,22 +1662,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 15
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Why does a lesion of the conus disturb his bladder?",
     "options": [
-     "The sacral segments S2 to S4 in the conus hold the parasympathetic outflow that contracts the bladder",
-     "The conus holds the sympathetic outflow of T1 to L2, which empties the bladder",
      "The bladder is supplied only by the phrenic nerve",
-     "The conus contains the dorsal column nuclei, which control voiding"
+     "The conus contains the dorsal column nuclei, which control voiding",
+     "The conus holds the sympathetic outflow of T1 to L2, which empties the bladder",
+     "The sacral segments S2 to S4 in the conus hold the parasympathetic outflow that contracts the bladder"
     ],
     "why": "Lateral horns are present in T1 to L2 for sympathetic outflow and in S2 to S4 for parasympathetic outflow. The parasympathetic system contracts the bladder and relaxes the sphincter for urination, so damage to the sacral segments of the conus disturbs voiding.",
     "notes": [
-     "",
-     "The thoracolumbar sympathetic outflow sits higher in the cord, and it is the parasympathetic side that empties the bladder.",
      "The phrenic nerve supplies the diaphragm.",
-     "The gracilis and cuneatus nuclei are in the medulla."
+     "The gracilis and cuneatus nuclei are in the medulla.",
+     "The thoracolumbar sympathetic outflow sits higher in the cord, and it is the parasympathetic side that empties the bladder.",
+     ""
     ],
     "slides": [
      {
@@ -1696,22 +1696,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 44
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Why do the sacral segments of his cord sit as high as the L1/2 disc?",
     "options": [
-     "The cord stops growing much earlier than the vertebral column, so its lower end appears to rise during development",
      "The sacral segments are pulled upward by the denticulate ligaments in adult life",
-     "The cord always ends at S1 from fetal life onward",
-     "The cord is shorter only in people with long term back pain"
+     "The cord stops growing much earlier than the vertebral column, so its lower end appears to rise during development",
+     "The cord is shorter only in people with long term back pain",
+     "The cord always ends at S1 from fetal life onward"
     ],
     "why": "The cord finishes growing at about 4 years while the vertebral column grows until 14 to 18. The lower end therefore appears to move up, from S1 at 6 months of fetal life to L3 at birth and L1/L2 in adults, so the sacral segments end up opposite the upper lumbar vertebrae.",
     "notes": [
-     "",
      "The denticulate ligaments anchor the cord laterally. They do not cause the level difference.",
-     "S1 is the level at 6 months of fetal life. Always is wrong.",
-     "The disproportion is normal development, found in everyone."
+     "",
+     "The disproportion is normal development, found in everyone.",
+     "S1 is the level at 6 months of fetal life. Always is wrong."
     ],
     "slides": [
      {
@@ -1730,22 +1730,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 34
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "He also had severe canal stenosis at L3/4 and L4/5. What lies in the canal at those levels?",
     "options": [
-     "The cauda equina, the lumbar, sacral and coccygeal nerve roots below the conus",
      "The lumbar enlargement of the spinal cord",
      "The conus medullaris and the lateral horns",
-     "Nothing, since the dural sac ends at L2"
+     "Nothing, since the dural sac ends at L2",
+     "The cauda equina, the lumbar, sacral and coccygeal nerve roots below the conus"
     ],
     "why": "Below the conus the roots run vertically and form the cauda equina in the lumbar cistern. This is why a lumbar puncture is done at L3 to L4 or L4 to L5: the subarachnoid space continues below the cord, and the needle meets roots, not cord.",
     "notes": [
-     "",
      "The lumbar enlargement is part of the cord itself, which ends at L1/L2.",
      "The conus ends at L1/L2.",
-     "The lumbar subarachnoid space extends below the end of the cord, which is what makes lumbar puncture possible."
+     "The lumbar subarachnoid space extends below the end of the cord, which is what makes lumbar puncture possible.",
+     ""
     ],
     "slides": [
      {
@@ -1764,7 +1764,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 60
      }
     ],
-    "answer": 0
+    "answer": 3
    }
   ]
  },
@@ -1787,17 +1787,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Where is the block most likely to be?",
     "options": [
-     "In the cerebral aqueduct",
-     "At one foramen of Monro",
+     "In the arachnoid granulations of the superior sagittal sinus",
      "At the median and lateral apertures of the fourth ventricle",
-     "In the arachnoid granulations of the superior sagittal sinus"
+     "At one foramen of Monro",
+     "In the cerebral aqueduct"
     ],
     "why": "CSF flows from the lateral ventricles through the foramina of Monro to the third ventricle, then through the aqueduct to the fourth ventricle. Dilated lateral and third ventricles mean the block sits after the third ventricle and before the fourth, in the aqueduct.",
     "notes": [
-     "",
-     "A block at one foramen of Monro would enlarge only one lateral ventricle, not the third.",
+     "Poor absorption gives communicating hydrocephalus with all ventricles enlarged.",
      "A block at the fourth ventricle outlets would enlarge the fourth ventricle too.",
-     "Poor absorption gives communicating hydrocephalus with all ventricles enlarged."
+     "A block at one foramen of Monro would enlarge only one lateral ventricle, not the third.",
+     ""
     ],
     "slides": [
      {
@@ -1811,22 +1811,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 28
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "What type of hydrocephalus is this?",
     "options": [
-     "Non-communicating, obstructive hydrocephalus",
      "Communicating hydrocephalus from poor absorption",
-     "Communicating hydrocephalus from a choroid plexus papilloma",
-     "Not hydrocephalus at all, since his neurological examination was intact"
+     "Not hydrocephalus at all, since his neurological examination was intact",
+     "Non-communicating, obstructive hydrocephalus",
+     "Communicating hydrocephalus from a choroid plexus papilloma"
     ],
     "why": "Non-communicating or obstructive hydrocephalus occurs when CSF flow is blocked along one of the passages connecting the ventricles. The slide names the aqueduct as a common site of obstruction in non-communicating hydrocephalus.",
     "notes": [
-     "",
      "Communicating hydrocephalus comes from inadequate absorption or excess production, not a block between ventricles.",
-     "Excess production is rare and would not spare the fourth ventricle.",
-     "Hydrocephalus is defined by the enlarged ventricles, not by the examination."
+     "Hydrocephalus is defined by the enlarged ventricles, not by the examination.",
+     "",
+     "Excess production is rare and would not spare the fourth ventricle."
     ],
     "slides": [
      {
@@ -1845,22 +1845,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 53
      }
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Which statement about the blocked channel is correct?",
     "options": [
-     "It is a narrow channel through the midbrain that joins the third to the fourth ventricle and normally has no choroid plexus",
-     "It joins the lateral ventricles to the third ventricle and contains a large choroid plexus",
      "It lies between the two thalami and forms the floor of the third ventricle",
-     "It opens into the cisterna magna"
+     "It is a narrow channel through the midbrain that joins the third to the fourth ventricle and normally has no choroid plexus",
+     "It opens into the cisterna magna",
+     "It joins the lateral ventricles to the third ventricle and contains a large choroid plexus"
     ],
     "why": "The cerebral aqueduct, or aqueduct of Sylvius, passes through the midbrain and connects the third and fourth ventricles. It does not normally contain a choroid plexus, and it is a common site of obstruction.",
     "notes": [
-     "",
-     "That describes the interventricular foramen of Monro.",
      "The third ventricle is the median cleft between the thalami.",
-     "The median aperture of Magendie opens into the cisterna magna."
+     "",
+     "The median aperture of Magendie opens into the cisterna magna.",
+     "That describes the interventricular foramen of Monro."
     ],
     "slides": [
      {
@@ -1879,22 +1879,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 34
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "He was treated by endoscopic third ventriculostomy. Which structures form the floor that the surgeon opens?",
     "options": [
-     "From front to back, the optic chiasm, the infundibulum, the tuber cinereum and the mammillary bodies",
+     "The rhomboid fossa of the pons and medulla",
      "The lamina terminalis, the anterior commissure and the columns of the fornix",
      "The habenular commissure, the pineal gland and the posterior commissure",
-     "The rhomboid fossa of the pons and medulla"
+     "From front to back, the optic chiasm, the infundibulum, the tuber cinereum and the mammillary bodies"
     ],
     "why": "The floor of the third ventricle runs from the optic chiasm through the infundibulum and tuber cinereum to the mammillary bodies. The ventriculostomy opens this floor so CSF flows from the third ventricle into the interpeduncular cistern below.",
     "notes": [
-     "",
+     "The rhomboid fossa is the floor of the fourth ventricle.",
      "These form the anterior wall.",
      "These form the posterior wall.",
-     "The rhomboid fossa is the floor of the fourth ventricle."
+     ""
     ],
     "slides": [
      {
@@ -1918,22 +1918,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 57
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Why does a hole in the third ventricle floor relieve his hydrocephalus without opening the aqueduct?",
     "options": [
-     "CSF then reaches the subarachnoid cisterns directly, and from the subarachnoid space it is absorbed through arachnoid granulations into the dural venous sinuses",
      "CSF is absorbed by the choroid plexus once it reaches the cisterns",
+     "The opening stops the choroid plexus from producing CSF",
      "The opening drains CSF straight into the fourth ventricle",
-     "The opening stops the choroid plexus from producing CSF"
+     "CSF then reaches the subarachnoid cisterns directly, and from the subarachnoid space it is absorbed through arachnoid granulations into the dural venous sinuses"
     ],
     "why": "CSF normally leaves the fourth ventricle into the subarachnoid space and returns to the blood through arachnoid granulations, mainly into the superior sagittal sinus. The ventriculostomy gives CSF a shortcut into the cisterns, bypassing the blocked aqueduct, and absorption works as before.",
     "notes": [
-     "",
      "The choroid plexus produces CSF. It does not absorb it.",
+     "Production goes on at about 500 mL per day. The operation changes the route, not the amount.",
      "The opening leads into the interpeduncular cistern, outside the ventricles.",
-     "Production goes on at about 500 mL per day. The operation changes the route, not the amount."
+     ""
     ],
     "slides": [
      {
@@ -1957,7 +1957,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 36
      }
     ],
-    "answer": 0
+    "answer": 3
    }
   ]
  },
@@ -1982,15 +1982,15 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "Which artery is the usual source of bleeding beside a temporoparietal fracture like his?",
     "options": [
      "The middle meningeal artery",
-     "The middle cerebral artery",
      "The superior sagittal sinus",
+     "The middle cerebral artery",
      "The vertebral artery"
     ],
     "why": "The branches of the middle meningeal artery run in grooves on the inside of the calvaria, laterally. A fracture over these grooves can tear the artery and cause an epidural hematoma, a neurosurgical emergency.",
     "notes": [
      "",
-     "The MCA lies on the brain surface in the Sylvian fissure, under the arachnoid, not against the bone.",
      "The superior sagittal sinus is a vein in the midline groove, not an artery.",
+     "The MCA lies on the brain surface in the Sylvian fissure, under the arachnoid, not against the bone.",
      "The vertebral arteries enter through the foramen magnum and run on the brainstem."
     ],
     "slides": [
@@ -2010,17 +2010,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Through which opening does this artery enter the skull?",
     "options": [
-     "The foramen spinosum",
-     "The foramen ovale",
      "The foramen rotundum",
-     "The superior orbital fissure"
+     "The foramen ovale",
+     "The superior orbital fissure",
+     "The foramen spinosum"
     ],
     "why": "In the middle cranial fossa, the foramen spinosum transmits the middle meningeal vessels and the meningeal branch of the mandibular nerve. His second hematoma sat in this fossa.",
     "notes": [
-     "",
-     "The foramen ovale carries V3 and a small accessory meningeal artery.",
      "The foramen rotundum carries V2.",
-     "The superior orbital fissure carries the ophthalmic veins with III, IV, V1, VI and sympathetic fibres."
+     "The foramen ovale carries V3 and a small accessory meningeal artery.",
+     "The superior orbital fissure carries the ophthalmic veins with III, IV, V1, VI and sympathetic fibres.",
+     ""
     ],
     "slides": [
      {
@@ -2029,22 +2029,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 12
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Where does an epidural hematoma collect?",
     "options": [
-     "Between the inner surface of the skull and the dura mater",
      "Between the dura mater and the arachnoid mater",
-     "Between the arachnoid mater and the pia mater, in the CSF",
-     "Inside the ventricles"
+     "Inside the ventricles",
+     "Between the inner surface of the skull and the dura mater",
+     "Between the arachnoid mater and the pia mater, in the CSF"
     ],
     "why": "The epidural space lies between the skull and the dura mater. The middle meningeal artery runs in this plane on the inner table, so its bleeding peels the dura off the bone.",
     "notes": [
-     "",
      "That is the subdural space.",
-     "That is the subarachnoid space, which holds CSF.",
-     "The ventricles lie inside the brain."
+     "The ventricles lie inside the brain.",
+     "",
+     "That is the subarachnoid space, which holds CSF."
     ],
     "slides": [
      {
@@ -2058,22 +2058,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 22
      }
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "His fracture ran from the temporal bone to the parietal bone. Which bones meet at the pterion, the H shaped junction on the side of the skull?",
     "options": [
-     "The frontal bone, the parietal bone, the greater wing of the sphenoid and the squamous temporal bone",
      "The parietal bone, the occipital bone and the mastoid part of the temporal bone",
      "The two parietal bones and the frontal bone",
-     "The occipital bone and the two parietal bones"
+     "The occipital bone and the two parietal bones",
+     "The frontal bone, the parietal bone, the greater wing of the sphenoid and the squamous temporal bone"
     ],
     "why": "In the temporal fossa the sutures of the parietal, frontal, greater wing of the sphenoid and squamous temporal bones form an H shape, the pterion. It is a key surgical landmark in neurosurgery.",
     "notes": [
-     "",
      "That junction is the asterion.",
      "That is the bregma region, where the sagittal meets the coronal suture.",
-     "That is the lambda region."
+     "That is the lambda region.",
+     ""
     ],
     "slides": [
      {
@@ -2087,7 +2087,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 22
      }
     ],
-    "answer": 0
+    "answer": 3
    }
   ]
  }

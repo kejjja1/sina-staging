@@ -1749,6 +1749,10 @@ nav.quick { max-width: none; grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .case-box { margin: 6px 0 14px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
 .case-h { display: flex; justify-content: space-between; gap: 12px; margin: 0 0 6px; color: var(--muted); font-size: 0.85rem; font-weight: 600; }
 .case-stem { margin: 0; line-height: 1.6; }
+.case-real { margin: 8px 0 0; font-size: 0.85rem; color: var(--muted); }
+.case-src { margin: 14px 0 0; padding-top: 12px; border-top: 1px solid var(--line); }
+.case-src p { margin: 0 0 4px; }
+.case-j { display: block; font-size: 0.85rem; color: var(--muted); }
 
 /* ---------- Wardle (js/wardle.js): one patient a day, guessed stage by stage ---------- */
 .wl { --wl-warn: #b77a00; --wl-grey: #9aa59d; --wl-mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace; --wl-paper: #fcfbf7; --wl-paper-ink: #232323; }

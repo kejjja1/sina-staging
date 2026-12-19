@@ -20,17 +20,17 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "What is the most likely cause of her first presentation?",
     "options": [
      "Graves' disease",
-     "Toxic adenoma",
-     "Subacute de Quervain thyroiditis",
      "Toxic multinodular goitre",
+     "Subacute de Quervain thyroiditis",
+     "Toxic adenoma",
      "Hashimoto's thyroiditis"
     ],
     "why": "She has the thyrotoxicosis syndrome with a diffuse goitre, and she is a young woman, the typical patient of Graves' disease, its most common cause. The scan clinches it: the lecture describes Graves' disease as diffuse homogeneous hyperfixation in an enlarged gland, with a hypervascular gland on ultrasound. A toxic adenoma would be a single hot nodule with a silent contralateral lobe.",
     "notes": [
      "",
-     "A toxic adenoma is a palpable isolated nodule that shows as a hot nodule with reduced uptake in the rest of the gland. Her ultrasound shows no nodule and her uptake is homogeneous.",
-     "De Quervain thyroiditis gives a painful, tender gland after a viral illness, and the gland releases stored hormone rather than taking up more iodine. Her gland is painless with very high uptake.",
      "A toxic multinodular goitre arises in older patients with a long-standing multinodular goitre and shows multiple functioning nodules or patchy uptake. She is 21 with no nodules.",
+     "De Quervain thyroiditis gives a painful, tender gland after a viral illness, and the gland releases stored hormone rather than taking up more iodine. Her gland is painless with very high uptake.",
+     "A toxic adenoma is a palpable isolated nodule that shows as a hot nodule with reduced uptake in the rest of the gland. Her ultrasound shows no nodule and her uptake is homogeneous.",
      "Hashimoto's thyroiditis is listed among the causes of hypothyroidism. Her first picture is thyrotoxic with a suppressed TSH."
     ],
     "slides": [
@@ -114,18 +114,18 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which blood test is the most specific to confirm the cause of her hyperthyroidism?",
     "options": [
-     "Anti TSH receptor antibodies",
      "Anti TPO antibodies",
      "Calcitonin",
      "Thyroglobulin",
+     "Anti TSH receptor antibodies",
      "A second TSH a month later"
     ],
     "why": "The lecture states that positive TSH receptor antibodies are highly specific to Graves' disease, and that the biological diagnosis of Graves' disease rests on these stimulating autoantibodies. In her case they were raised at 28.6 IU/L, against a reference of 0.00 to 0.55.",
     "notes": [
-     "",
      "Anti TPO and anti Tg antibodies are listed in the etiological work up of hypothyroidism. They point to autoimmunity but not specifically to Graves' disease.",
      "Calcitonin is the tumour marker in the thyroid cancer algorithm, not a test of hyperthyroidism.",
      "Thyroglobulin is not part of the lecture work up for hyperthyroidism.",
+     "",
      "Repeating the TSH confirms thyrotoxicosis again but says nothing about its cause."
     ],
     "slides": [
@@ -150,22 +150,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 57
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Why is her TSH suppressed while her gland is overactive?",
     "options": [
-     "Her high T4 and T3 exert negative feedback on the pituitary and hypothalamus, while antibodies, not TSH, drive the gland",
-     "The antibodies destroy the TSH producing cells of the pituitary",
      "The enlarged gland binds and consumes so much TSH that the plasma level falls",
-     "TSH is always low in thyroid disease, whatever the direction of the dysfunction"
+     "TSH is always low in thyroid disease, whatever the direction of the dysfunction",
+     "The antibodies destroy the TSH producing cells of the pituitary",
+     "Her high T4 and T3 exert negative feedback on the pituitary and hypothalamus, while antibodies, not TSH, drive the gland"
     ],
     "why": "TRH and TSH drive T4 and T3 secretion, and T4 and T3 inhibit TSH secretion by negative feedback. In Graves disease the stimulating antibodies act on the TSH receptor in place of TSH, so hormone output escapes control and the high T4 and T3 suppress TSH. This is why a suppressed TSH with high FT4 and FT3 is the lecture pattern of hyperthyroidism.",
     "notes": [
-     "",
-     "The antibodies target the TSH receptor on the thyroid, not the pituitary.",
      "TSH falls because the pituitary stops secreting it, not because the gland uses it up.",
-     "Her TSH a year later was high. In primary hypothyroidism TSH rises."
+     "Her TSH a year later was high. In primary hypothyroidism TSH rises.",
+     "The antibodies target the TSH receptor on the thyroid, not the pituitary.",
+     ""
     ],
     "slides": [
      {
@@ -189,22 +189,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 26
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "How do you read her tests one year later?",
     "options": [
-     "Primary hypothyroidism: the thyroid now fails and the pituitary answers with a high TSH",
-     "Central hypothyroidism from a pituitary lesion",
      "Subclinical hyperthyroidism, as the free T4 is not yet raised",
-     "A laboratory error, since Graves' disease never evolves toward hypothyroidism"
+     "A laboratory error, since Graves' disease never evolves toward hypothyroidism",
+     "Central hypothyroidism from a pituitary lesion",
+     "Primary hypothyroidism: the thyroid now fails and the pituitary answers with a high TSH"
     ],
     "why": "A high TSH with a low FT4 is the lecture's confirmation of primary hypothyroidism: the gland has failed and the pituitary drives TSH up. The lecture also lists thyroid atrophy as the end stage of autoimmune disease following either Hashimoto's thyroiditis or Graves' disease, which fits her shrinking gland.",
     "notes": [
-     "",
-     "Central hypothyroidism comes from the pituitary, which then cannot answer with a high TSH as hers does.",
      "Subclinical hyperthyroidism is a low TSH with a normal T4. Her TSH is high and her T4 low.",
-     "The lecture lists end stage autoimmune disease after Graves disease among causes of primary hypothyroidism. \"Never\" is wrong."
+     "The lecture lists end stage autoimmune disease after Graves disease among causes of primary hypothyroidism. \"Never\" is wrong.",
+     "Central hypothyroidism comes from the pituitary, which then cannot answer with a high TSH as hers does.",
+     ""
     ],
     "slides": [
      {
@@ -233,7 +233,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 50
      }
     ],
-    "answer": 0
+    "answer": 3
    }
   ]
  },
@@ -256,19 +256,19 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "What is the most likely diagnosis?",
     "options": [
-     "Acute adrenal insufficiency revealing a primary adrenal insufficiency",
-     "Secondary adrenal insufficiency from a pituitary cause",
-     "Septic shock alone, with a cortisol level appropriate to the stress",
      "Cushing syndrome",
-     "Pheochromocytoma crisis"
+     "Septic shock alone, with a cortisol level appropriate to the stress",
+     "Secondary adrenal insufficiency from a pituitary cause",
+     "Pheochromocytoma crisis",
+     "Acute adrenal insufficiency revealing a primary adrenal insufficiency"
     ],
     "why": "She has the slow picture of adrenal insufficiency, with weight loss, anorexia, digestive signs and amenorrhoea, then a collapse with cold extremities and drowsiness during an infection, which is how the lecture describes an acute crisis revealing a latent insufficiency. Her hyperpigmentation places the lesion in the adrenals themselves: the lecture links primary insufficiency to a high ACTH with hyperpigmentation, and pituitary causes to a low ACTH without it.",
     "notes": [
-     "",
-     "Secondary insufficiency has low ACTH, so the skin is pale with no hyperpigmentation.",
-     "Infection is a stressor that raises cortisol. A cortisol of 0.84 μg/dL in shock is inappropriately low, and sepsis does not darken the gums.",
      "Cushing syndrome is cortisol excess with hypertension. She has hypotension and very low cortisol.",
-     "A pheochromocytoma gives paroxysmal hypertension, not refractory hypotension."
+     "Infection is a stressor that raises cortisol. A cortisol of 0.84 μg/dL in shock is inappropriately low, and sepsis does not darken the gums.",
+     "Secondary insufficiency has low ACTH, so the skin is pale with no hyperpigmentation.",
+     "A pheochromocytoma gives paroxysmal hypertension, not refractory hypotension.",
+     ""
     ],
     "slides": [
      {
@@ -307,21 +307,21 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 71
      }
     ],
-    "answer": 0
+    "answer": 4
    },
    {
     "q": "Which mechanism explains her dark gums and knuckles?",
     "options": [
+     "Low cortisol darkens the skin by itself, whatever the ACTH level",
      "Her failing adrenals make little cortisol, which no longer holds back ACTH, and a high ACTH darkens the skin and mucosa",
      "Aldosterone deficiency retains potassium in the skin, which darkens it",
-     "Low cortisol darkens the skin by itself, whatever the ACTH level",
      "Hyperpigmentation appears in every form of adrenal insufficiency, including pituitary causes"
     ],
     "why": "The regulation slide shows cortisol exerting negative feedback on CRH and ACTH, so when the adrenals fail ACTH rises. The lecture summary links primary insufficiency to a high ACTH with hyperpigmentation, and pituitary insufficiency to a low ACTH with none. The pigment is most visible in sun exposed areas, over pressure areas such as the knuckles, toes and knees, and on the gums, exactly where she has it. Beyond the course: ACTH comes from the precursor POMC, which also yields melanocyte stimulating hormone.",
     "notes": [
+     "With a pituitary cause cortisol is also low, yet the lecture says there is no hyperpigmentation, so the high ACTH is what darkens the skin.",
      "",
      "The lecture ties skin colour to ACTH, not to potassium.",
-     "With a pituitary cause cortisol is also low, yet the lecture says there is no hyperpigmentation, so the high ACTH is what darkens the skin.",
      "Secondary insufficiency has low ACTH and no hyperpigmentation, even a pale depigmentation. \"Every\" is wrong."
     ],
     "slides": [
@@ -346,22 +346,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 61
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "What does her morning cortisol of 0.84 μg/dL establish?",
     "options": [
-     "It confirms adrenal insufficiency, since an 8 am cortisol below 5 μg/dL is diagnostic",
      "Nothing yet, since a synacthen test is always required before any conclusion",
-     "It is a normal response to severe infection",
-     "It excludes adrenal insufficiency, since cortisol was measured during treatment with norepinephrine"
+     "It confirms adrenal insufficiency, since an 8 am cortisol below 5 μg/dL is diagnostic",
+     "It excludes adrenal insufficiency, since cortisol was measured during treatment with norepinephrine",
+     "It is a normal response to severe infection"
     ],
     "why": "The lecture gives the thresholds of the 8 am cortisol: below 5 μg/dL confirms adrenal insufficiency, above 18 μg/dL excludes it, and only intermediate values need a dynamic synacthen test. Her value is far below 5 μg/dL, and in shock it should have been high, since stressors such as fever and hypotension stimulate cortisol secretion.",
     "notes": [
-     "",
      "The synacthen test is reserved for intermediate values. \"Always\" is wrong.",
-     "Stressors such as fever, hypotension and trauma increase cortisol secretion, so a stressed patient should have a high cortisol.",
-     "A very low value cannot exclude the disease. The lecture excludes it only above 18 μg/dL."
+     "",
+     "A very low value cannot exclude the disease. The lecture excludes it only above 18 μg/dL.",
+     "Stressors such as fever, hypotension and trauma increase cortisol secretion, so a stressed patient should have a high cortisol."
     ],
     "slides": [
      {
@@ -380,22 +380,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 8
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Her potassium is 4.87 mmol/L. Does a normal potassium argue against primary adrenal insufficiency?",
     "options": [
-     "No, because hyponatraemia and hyperkalaemia are variable suspicion elements, so their absence does not exclude the diagnosis",
-     "Yes, because hyperkalaemia is constant in primary insufficiency",
      "Yes, because a normal potassium proves that aldosterone secretion is preserved, which only happens in secondary insufficiency",
-     "No, because potassium is always normal in adrenal insufficiency"
+     "No, because potassium is always normal in adrenal insufficiency",
+     "No, because hyponatraemia and hyperkalaemia are variable suspicion elements, so their absence does not exclude the diagnosis",
+     "Yes, because hyperkalaemia is constant in primary insufficiency"
     ],
     "why": "The lecture lists the electrolyte disorders as suspicion elements that are variable: hyponatraemia, hyperkalaemia, rarely hypercalcaemia. She shows the mild hyponatraemia but not the hyperkalaemia, so the potassium cannot overrule the hyperpigmentation and the very low cortisol.",
     "notes": [
-     "",
-     "The lecture calls these electrolyte changes variable, not constant.",
      "A single normal potassium does not prove normal aldosterone, and her hyperpigmentation already marks a primary cause.",
-     "Hyperkalaemia is a classic finding of primary insufficiency and can kill in the acute crisis. \"Always normal\" is wrong."
+     "Hyperkalaemia is a classic finding of primary insufficiency and can kill in the acute crisis. \"Always normal\" is wrong.",
+     "",
+     "The lecture calls these electrolyte changes variable, not constant."
     ],
     "slides": [
      {
@@ -414,21 +414,21 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 61
      }
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "What is the first step of the etiological work up?",
     "options": [
+     "A 1 mg overnight dexamethasone suppression test",
      "An 8 am ACTH, expected to be high, then anti 21 hydroxylase antibodies and adrenal imaging",
      "A pituitary MRI, since hyperpigmentation points to a pituitary cause",
-     "A 1 mg overnight dexamethasone suppression test",
      "Urinary methoxylated catecholamines"
     ],
     "why": "The lecture makes the 8 am ACTH the first etiological step: high ACTH means a peripheral origin, normal or low means a central one. Then anti 21 hydroxylase antibodies point to autoimmune Addison disease, and adrenal CT or a urinary tree X ray looks for the calcifications of adrenal tuberculosis. Her ultrasound showed no adrenal calcification or mass.",
     "notes": [
+     "The dexamethasone test screens for cortisol excess, the opposite problem.",
      "",
      "Hyperpigmentation means high ACTH and a primary adrenal cause, not a pituitary one.",
-     "The dexamethasone test screens for cortisol excess, the opposite problem.",
      "Methoxylated catecholamines screen for pheochromocytoma."
     ],
     "slides": [
@@ -453,7 +453,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 76
      }
     ],
-    "answer": 0
+    "answer": 1
    }
   ]
  },
@@ -476,19 +476,19 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "What is the most likely diagnosis?",
     "options": [
+     "Non-secreting pituitary adenoma with mass effect only",
      "Acromegaly from a growth hormone secreting pituitary macroadenoma",
-     "Prolactinoma",
      "Cushing disease",
      "Gigantism",
-     "Non-secreting pituitary adenoma with mass effect only"
+     "Prolactinoma"
     ],
     "why": "He has the acrofacial dysmorphism of acromegaly, frontal bossing, a forward jaw and bulky hands, together with a high IGF-1 and a large pituitary lesion. The lecture lists IGF-1, growth hormone, prolactin and pituitary MRI as the investigations of acromegaly. His visual loss is the mass effect of the macroadenoma.",
     "notes": [
+     "His raised IGF-1 and acromegalic features show the adenoma secretes growth hormone.",
      "",
-     "A prolactinoma gives galactorrhoea, hypogonadism and a high prolactin but not acral and facial overgrowth or a high IGF-1.",
      "Cushing disease gives moon face, purple striae and central obesity, not frontal bossing and prognathism.",
      "The lecture presents acromegaly as growth hormone hypersecretion in adults. He is an adult.",
-     "His raised IGF-1 and acromegalic features show the adenoma secretes growth hormone."
+     "A prolactinoma gives galactorrhoea, hypogonadism and a high prolactin but not acral and facial overgrowth or a high IGF-1."
     ],
     "slides": [
      {
@@ -507,22 +507,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 36
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "His growth hormone is within the reference range. How do you interpret that?",
     "options": [
-     "It does not exclude acromegaly, which is assessed by IGF-1 and by the failure of growth hormone to be inhibited during a 75 g glucose tolerance test",
-     "It excludes acromegaly, since growth hormone is always above the reference range in this disease",
      "It shows the adenoma secretes only prolactin",
-     "It means the raised IGF-1 must come from the liver alone"
+     "It does not exclude acromegaly, which is assessed by IGF-1 and by the failure of growth hormone to be inhibited during a 75 g glucose tolerance test",
+     "It means the raised IGF-1 must come from the liver alone",
+     "It excludes acromegaly, since growth hormone is always above the reference range in this disease"
     ],
     "why": "The lecture lists IGF-1 and growth hormone inhibition during a 75 g glucose tolerance test as the blood tests of acromegaly, not a single random growth hormone. His IGF-1 is almost twice the upper limit. Beyond the course: growth hormone is released in pulses, so one random value can fall in range while IGF-1, which reflects secretion over time, stays high.",
     "notes": [
-     "",
-     "The lecture does not rely on one random value. \"Always\" is wrong, as this patient shows.",
      "His acral and facial features and high IGF-1 show growth hormone excess.",
-     "IGF-1 is the marker of growth hormone action. A raised IGF-1 points to growth hormone excess."
+     "",
+     "IGF-1 is the marker of growth hormone action. A raised IGF-1 points to growth hormone excess.",
+     "The lecture does not rely on one random value. \"Always\" is wrong, as this patient shows."
     ],
     "slides": [
      {
@@ -531,22 +531,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 18
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Which mechanism explains his visual field loss?",
     "options": [
-     "Suprasellar extension of the adenoma compresses the optic chiasm above the sella",
-     "Lateral extension compresses the oculomotor nerve in the cavernous sinus",
      "The tumour compresses a single optic nerve in front of the chiasm",
-     "Growth hormone excess damages the retina directly"
+     "Suprasellar extension of the adenoma compresses the optic chiasm above the sella",
+     "Growth hormone excess damages the retina directly",
+     "Lateral extension compresses the oculomotor nerve in the cavernous sinus"
     ],
     "why": "The pituitary sits in the sella turcica with the optic chiasm above and the cavernous sinuses on each side. The lecture explains that suprasellar extension compresses the optic chiasm and gives the optic chiasmatic syndrome with bitemporal visual loss, starting in the superior fields and going on to bitemporal hemianopia.",
     "notes": [
-     "",
-     "Lateral extension toward the cavernous sinus affects the nerves of eye movement and gives diplopia, not bitemporal field loss.",
      "One optic nerve would give loss in one eye, not the temporal field of both eyes.",
-     "The field defect is a mass effect, not a hormonal effect."
+     "",
+     "The field defect is a mass effect, not a hormonal effect.",
+     "Lateral extension toward the cavernous sinus affects the nerves of eye movement and gives diplopia, not bitemporal field loss."
     ],
     "slides": [
      {
@@ -565,22 +565,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 24
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "How should you interpret his raised prolactin?",
     "options": [
      "Growth hormone secreting adenomas often co-secrete prolactin, and a large sellar mass can also raise it through a stalk effect",
+     "It is always a physiological rise caused by stress",
      "It proves a second, separate prolactinoma that explains his visual loss",
-     "It rises because the posterior pituitary is compressed",
-     "It is always a physiological rise caused by stress"
+     "It rises because the posterior pituitary is compressed"
     ],
     "why": "The lecture lists prolactin among the investigations of acromegaly because co-secretion is usual, and lists acromegaly that co-secretes growth hormone and prolactin, and stalk lesions, among pathological causes of hyperprolactinaemia. A mildly raised prolactin with a growth hormone secreting macroadenoma is therefore expected.",
     "notes": [
      "",
+     "Stress is one physiological cause, but with a 2.6 cm pituitary mass \"always physiological\" is wrong.",
      "One adenoma explains both the growth hormone excess and the prolactin. Nothing points to a second tumour.",
-     "Prolactin is held back by hypothalamic dopamine, and the lecture names the stalk effect, not the posterior lobe, among its causes.",
-     "Stress is one physiological cause, but with a 2.6 cm pituitary mass \"always physiological\" is wrong."
+     "Prolactin is held back by hypothalamic dopamine, and the lecture names the stalk effect, not the posterior lobe, among its causes."
     ],
     "slides": [
      {
@@ -604,17 +604,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Why might he have decreased libido?",
     "options": [
-     "Hyperprolactinaemia and pressure of the mass on the gonadotroph cells can both lower LH and FSH, and low libido is often the first sign of hypogonadism in men",
-     "It points to primary testicular failure with high LH and FSH",
+     "Acromegaly lowers libido only through depression",
      "In men low libido is a late sign that only follows gynaecomastia",
-     "Acromegaly lowers libido only through depression"
+     "It points to primary testicular failure with high LH and FSH",
+     "Hyperprolactinaemia and pressure of the mass on the gonadotroph cells can both lower LH and FSH, and low libido is often the first sign of hypogonadism in men"
     ],
     "why": "The lecture states that in men with prolactin excess the manifestations are those of hypogonadism, with low libido as the initial symptom, because prolactin inhibits GnRH and so LH and FSH. A macroadenoma can also cause LH and FSH deficiency, which in men gives erectile dysfunction and low libido. His testosterone was 284 ng/dL, at the bottom of the reference range of 264 to 916.",
     "notes": [
-     "",
-     "His problem is in the pituitary. Primary testicular failure is a different disease with high gonadotrophins.",
+     "Depression is present, but both prolactin excess and pituitary insufficiency directly explain the low libido. \"Only\" is wrong.",
      "The lecture names low libido as the initial symptom in men, not a late one.",
-     "Depression is present, but both prolactin excess and pituitary insufficiency directly explain the low libido. \"Only\" is wrong."
+     "His problem is in the pituitary. Primary testicular failure is a different disease with high gonadotrophins.",
+     ""
     ],
     "slides": [
      {
@@ -633,7 +633,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 29
      }
     ],
-    "answer": 0
+    "answer": 3
    }
   ]
  },
@@ -656,18 +656,18 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "Which acute complication of diabetes does she have?",
     "options": [
-     "Diabetic ketoacidosis",
      "Hyperosmolar hyperglycaemic state",
      "Lactic acidosis",
      "Diabetic ketosis without acidosis",
+     "Diabetic ketoacidosis",
      "Severe hypoglycaemia"
     ],
     "why": "She meets the lecture criteria of diabetic ketoacidosis: high ketonaemia with ketonuria, blood glucose above 250 mg/dL, and acidosis with a very low bicarbonate. The clinical picture fits the moderate to severe form, with dehydration and Kussmaul respiration.",
     "notes": [
-     "",
      "The lecture lists the hyperosmolar state as a separate acute complication. She meets the ketoacidosis criteria, with a beta-hydroxybutyrate of 6.65 mmol/L and ketonuria.",
      "Her lactate is normal at 1.2 mmol/L, so ketones explain the acidosis.",
      "Ketosis without acidosis would leave pH and bicarbonate near normal. Hers are 7.15 and 4.8.",
+     "",
      "Her glucose is 356 mg/dL, far above the 70 mg/dL threshold of hypoglycaemia."
     ],
     "slides": [
@@ -692,24 +692,24 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 35
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Which features in the stem favour type 1 rather than type 2 diabetes? Check all that apply.",
     "options": [
+     "Her HbA1c of 14%",
+     "Her low carbohydrate diet",
      "Her age, under 40",
      "Her normal body habitus",
-     "Ketoacidosis at onset",
-     "Her HbA1c of 14%",
-     "Her low carbohydrate diet"
+     "Ketoacidosis at onset"
     ],
     "why": "The lecture profile of type 1 diabetes is a young subject under 40, normal to thin body habitus, acute onset and ketosis or ketoacidosis at onset. Type 2 diabetes is typically an older, overweight patient without inaugural ketoacidosis unless an extra factor such as infection is present. Her later antibody results confirmed type 1 diabetes.",
     "notes": [
-     "",
-     "",
-     "",
      "HbA1c shows how high glucose has been, not which type of diabetes it is.",
-     "The diet was a trigger for ketosis, not a feature that separates the two types."
+     "The diet was a trigger for ketosis, not a feature that separates the two types.",
+     "",
+     "",
+     ""
     ],
     "slides": [
      {
@@ -729,24 +729,24 @@ SINA.cases = (SINA.cases || []).concat([
      }
     ],
     "answers": [
-     0,
-     1,
-     2
+     2,
+     3,
+     4
     ],
     "multi": true
    },
    {
     "q": "Which mechanism explains her Kussmaul breathing?",
     "options": [
-     "Insulin deficiency unleashes lipolysis and ketogenesis, and the resulting acidosis drives deep rapid breathing to blow off CO2",
      "Hyperglycaemia itself stimulates the respiratory centre, whatever the pH",
+     "Insulin deficiency unleashes lipolysis and ketogenesis, and the resulting acidosis drives deep rapid breathing to blow off CO2",
      "Pulmonary oedema from the fluids she received",
      "A pneumonia explained by her fever, unrelated to her diabetes"
     ],
     "why": "The lecture pathway runs from absolute insulin deficiency to increased lipolysis, free fatty acids, ketogenesis, ketonaemia and acidosis. Kussmaul respiration, tachypnoea with deep inspirations, is listed among the signs of acidosis. Beyond the course: the deep breathing lowers CO2 to compensate the fall in bicarbonate.",
     "notes": [
-     "",
      "The breathing pattern follows the acidosis, not the glucose level.",
+     "",
      "She is severely dehydrated, not fluid overloaded.",
      "The lecture names infection as a common trigger, but deep Kussmaul breathing with a pH of 7.15 is the respiratory sign of ketoacidosis."
     ],
@@ -767,22 +767,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 7
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Why does she have glucose in her urine and severe dehydration?",
     "options": [
-     "Her blood glucose of 3.56 g/L exceeds the tubular reabsorption threshold of 1.8 g/L, so glucose passes into urine and drags water with it",
      "Glucose appears in urine as soon as fasting glycaemia exceeds 1.26 g/L",
-     "Her dehydration comes only from not drinking for 2 days",
-     "Ketones cause the polyuria while glucose stays in the blood"
+     "Ketones cause the polyuria while glucose stays in the blood",
+     "Her blood glucose of 3.56 g/L exceeds the tubular reabsorption threshold of 1.8 g/L, so glucose passes into urine and drags water with it",
+     "Her dehydration comes only from not drinking for 2 days"
     ],
     "why": "The lecture states that glucose passes into the urine once blood glucose exceeds 1.8 g/L, the tubular reabsorption threshold, and that polyuria is due to glycosuria by osmotic diuresis. The DKA pathway shows hyperglycaemia leading to osmotic diuresis and dehydration. Her 356 mg/dL is 3.56 g/L.",
     "notes": [
-     "",
      "1.26 g/L is the fasting diagnostic threshold of diabetes, not the renal threshold.",
-     "Not drinking adds to it, but osmotic diuresis is the main cause. \"Only\" is wrong.",
-     "Her urine strip shows glucose 4+. Glucose itself is lost in the urine."
+     "Her urine strip shows glucose 4+. Glucose itself is lost in the urine.",
+     "",
+     "Not drinking adds to it, but osmotic diuresis is the main cause. \"Only\" is wrong."
     ],
     "slides": [
      {
@@ -801,22 +801,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 29
      }
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "Can diabetes be diagnosed in her without further tests?",
     "options": [
-     "Yes, an HbA1c of 6.5% or more is a criterion, and so is a random glucose of 200 mg/dL or more in a hyperglycaemic crisis",
-     "No, two fasting glucose values above 1.26 g/L are always required",
      "No, only an oral glucose tolerance test can confirm diabetes",
-     "Yes, because any glycaemia above 140 mg/dL defines diabetes"
+     "Yes, because any glycaemia above 140 mg/dL defines diabetes",
+     "Yes, an HbA1c of 6.5% or more is a criterion, and so is a random glucose of 200 mg/dL or more in a hyperglycaemic crisis",
+     "No, two fasting glucose values above 1.26 g/L are always required"
     ],
     "why": "The lecture lists four alternative criteria: fasting glucose of 126 mg/dL or more on two samples, a 2 hour OGTT glucose of 200 mg/dL or more, an A1c of 6.5% or more, or a random glucose of 200 mg/dL or more with classic symptoms or a hyperglycaemic crisis. She meets the last two.",
     "notes": [
-     "",
-     "Fasting glucose is only one of four criteria. \"Always\" is wrong.",
      "The OGTT is one option among four.",
-     "140 mg/dL is not a diagnostic criterion of diabetes. The lecture uses 1.40 g/L as the normal limit 2 hours after an OGTT."
+     "140 mg/dL is not a diagnostic criterion of diabetes. The lecture uses 1.40 g/L as the normal limit 2 hours after an OGTT.",
+     "",
+     "Fasting glucose is only one of four criteria. \"Always\" is wrong."
     ],
     "slides": [
      {
@@ -830,7 +830,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 5
      }
     ],
-    "answer": 0
+    "answer": 2
    }
   ]
  },
@@ -853,18 +853,18 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "What is the most likely diagnosis?",
     "options": [
-     "Primary hyperparathyroidism with a brown tumour of the maxilla",
-     "Secondary hyperparathyroidism from vitamin D deficiency",
      "Humoral hypercalcaemia of malignancy from a maxillary cancer",
+     "Primary hyperparathyroidism with a brown tumour of the maxilla",
      "Familial hypocalciuric hypercalcaemia",
+     "Secondary hyperparathyroidism from vitamin D deficiency",
      "Milk alkali syndrome"
     ],
     "why": "High calcium with a high PTH and a low phosphorus is the lecture pattern of primary hyperparathyroidism. Her jaw lesion fits a brown tumour, which the lecture places among the bone manifestations of the disease.",
     "notes": [
-     "",
-     "In vitamin D deficiency calcium is low or normal, not 13.3 mg/dL.",
      "In humoral hypercalcaemia of malignancy PTH is low, while hers is 920 pg/mL.",
+     "",
      "In familial hypocalciuric hypercalcaemia PTH is normal or only mildly high, far from her 920 pg/mL.",
+     "In vitamin D deficiency calcium is low or normal, not 13.3 mg/dL.",
      "Milk alkali syndrome has a low PTH, and she takes no calcium supplements."
     ],
     "slides": [
@@ -884,22 +884,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 11
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "What is a brown tumour?",
     "options": [
-     "A swelling of the jaw or long bones made of a proliferation of osteoclasts driven by excess PTH",
+     "A primary bone cancer unrelated to the parathyroids",
      "A bone metastasis of parathyroid carcinoma",
      "A calcium deposit that forms in bone when calcium is high",
-     "A primary bone cancer unrelated to the parathyroids"
+     "A swelling of the jaw or long bones made of a proliferation of osteoclasts driven by excess PTH"
     ],
     "why": "The lecture describes bone swellings in the jaw and long bones, called brown tumours, as actually a proliferation of osteoclasts. PTH draws calcium out of bone by osteoclast activity, and her histology shows exactly that: osteoclasts, bone resorption and giant cells.",
     "notes": [
-     "",
+     "The lecture places brown tumours among the bone signs of hyperparathyroidism, so they come from the PTH excess.",
      "Parathyroid carcinoma is exceptional, and her histology shows a reactive osteoclast lesion, not cancer.",
      "Brown tumours are a lytic lesion where bone is resorbed, not a deposit.",
-     "The lecture places brown tumours among the bone signs of hyperparathyroidism, so they come from the PTH excess."
+     ""
     ],
     "slides": [
      {
@@ -923,22 +923,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 21
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Why is her phosphorus low?",
     "options": [
-     "PTH reduces renal tubular reabsorption of phosphate, so phosphate is lost in the urine",
-     "The brown tumour consumes phosphate as it grows",
+     "Low phosphorus shows the hypercalcaemia comes from vitamin D excess",
      "PTH increases phosphate excretion through the gut only",
-     "Low phosphorus shows the hypercalcaemia comes from vitamin D excess"
+     "PTH reduces renal tubular reabsorption of phosphate, so phosphate is lost in the urine",
+     "The brown tumour consumes phosphate as it grows"
     ],
     "why": "The lecture lists hypophosphataemia with hypercalciuria as part of the biological picture of primary hyperparathyroidism, and shows the PTH effect of decreasing phosphate reabsorption in the kidney. The same phosphaturic effect explains why phosphate rises when PTH is lost in hypoparathyroidism.",
     "notes": [
-     "",
-     "The tumour is an osteoclast lesion, not a phosphate sink.",
+     "In the lecture table vitamin D is normal in primary hyperparathyroidism. Her PTH of 920 pg/mL explains everything.",
      "The phosphaturic effect of PTH acts in the kidney.",
-     "In the lecture table vitamin D is normal in primary hyperparathyroidism. Her PTH of 920 pg/mL explains everything."
+     "",
+     "The tumour is an osteoclast lesion, not a phosphate sink."
     ],
     "slides": [
      {
@@ -957,22 +957,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 31
      }
     ],
-    "answer": 0
+    "answer": 2
    },
    {
     "q": "She has no kidney stones, thirst or constipation. What does this tell you?",
     "options": [
+     "Her bone disease must come from another cause, since bone signs only appear after renal failure",
      "Nothing against the diagnosis, because primary hyperparathyroidism is often asymptomatic and its renal, bone and hypercalcaemic signs vary between patients",
      "The diagnosis is unlikely, because primary hyperparathyroidism always presents first with kidney stones",
-     "Her calcium must be wrong, because hypercalcaemia always causes polyuria",
-     "Her bone disease must come from another cause, since bone signs only appear after renal failure"
+     "Her calcium must be wrong, because hypercalcaemia always causes polyuria"
     ],
     "why": "The lecture says primary hyperparathyroidism is mostly asymptomatic and lists its presentations in descending order: incidental hypercalcaemia, renal signs, bone signs, then symptoms of hypercalcaemia. Bones, stones, groans and moans are possible consequences, not a checklist every patient shows.",
     "notes": [
+     "The lecture lists bone disease as a manifestation in its own right, without renal failure.",
      "",
      "Renal signs are common but not constant. \"Always\" is wrong.",
-     "Polyuria and polydipsia are possible signs, not obligatory ones.",
-     "The lecture lists bone disease as a manifestation in its own right, without renal failure."
+     "Polyuria and polydipsia are possible signs, not obligatory ones."
     ],
     "slides": [
      {
@@ -991,22 +991,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 12
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "What is the most likely cause of the PTH excess, and how is it located?",
     "options": [
-     "A single parathyroid adenoma, located by cervical ultrasound and sestamibi scintigraphy",
-     "Hyperplasia of all four glands, the commonest cause, located by thyroid iodine scintigraphy",
+     "An ectopic PTH producing lung tumour, located by chest X ray",
      "Parathyroid carcinoma, frequent at her age, located by a skull X ray",
-     "An ectopic PTH producing lung tumour, located by chest X ray"
+     "A single parathyroid adenoma, located by cervical ultrasound and sestamibi scintigraphy",
+     "Hyperplasia of all four glands, the commonest cause, located by thyroid iodine scintigraphy"
     ],
     "why": "The lecture gives adenoma as the cause in 90% of cases, hyperplasia in 10% and carcinoma exceptionally. Localization uses cervical ultrasound, CT or MRI for ectopic or difficult cases, and 99mTc sestamibi scintigraphy. Her adenoma was found in the upper left gland on MRI.",
     "notes": [
-     "",
-     "Hyperplasia accounts for about 10%, and iodine scintigraphy images thyroid, not parathyroid, tissue.",
+     "Ectopic PTH secretion is not among the lecture causes. In the lecture table malignancy causes hypercalcaemia with a low PTH.",
      "Carcinoma is exceptional.",
-     "Ectopic PTH secretion is not among the lecture causes. In the lecture table malignancy causes hypercalcaemia with a low PTH."
+     "",
+     "Hyperplasia accounts for about 10%, and iodine scintigraphy images thyroid, not parathyroid, tissue."
     ],
     "slides": [
      {
@@ -1025,7 +1025,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 18
      }
     ],
-    "answer": 0
+    "answer": 2
    }
   ]
  },
@@ -1049,17 +1049,17 @@ SINA.cases = (SINA.cases || []).concat([
     "q": "What is the most likely diagnosis?",
     "options": [
      "Familial hypercholesterolaemia",
+     "Rheumatoid arthritis with rheumatoid nodules",
      "Severe hypertriglyceridaemia with eruptive xanthomas",
      "Chronic tophaceous gout",
-     "Rheumatoid arthritis with rheumatoid nodules",
      "Secondary dyslipidaemia from diabetes"
     ],
     "why": "Nodules over her finger joints, which the report reads as tendon xanthomas, with xanthelasma and corneal arcus in a young woman, an affected mother and a sudden death in a young relative, with an isolated huge LDL, are the lecture picture of familial hypercholesterolaemia.",
     "notes": [
      "",
+     "Her rheumatoid factor and anti-CCP are negative, and her nodules sit with xanthelasma and a huge LDL.",
      "Eruptive xanthomas are small papules on the buttocks and back with severe hypertriglyceridaemia. Her triglycerides are normal.",
      "Tophi are urate deposits of hyperuricaemia. Her lesions come with an LDL of 607 mg/dL and corneal arcus.",
-     "Her rheumatoid factor and anti-CCP are negative, and her nodules sit with xanthelasma and a huge LDL.",
      "Her HbA1c is 5.2%, so there is no diabetes to cause a secondary dyslipidaemia."
     ],
     "slides": [
@@ -1086,15 +1086,15 @@ SINA.cases = (SINA.cases || []).concat([
     "options": [
      "In a young person, corneal arcus is very suggestive of familial hypercholesterolaemia",
      "It is a sign specific to severe hypertriglyceridaemia",
-     "It is the same sign as lipemia retinalis seen from the front",
-     "It has no meaning, because corneal arcus is normal at every age"
+     "It has no meaning, because corneal arcus is normal at every age",
+     "It is the same sign as lipemia retinalis seen from the front"
     ],
     "why": "The lecture says corneal arcus occurs in familial and other hypercholesterolaemias, and that in a young person it is very suggestive of familial hypercholesterolaemia. At 26 her arcus is a strong clue.",
     "notes": [
      "",
      "Severe hypertriglyceridaemia gives lipemia retinalis and eruptive xanthomas, not corneal arcus.",
-     "Lipemia retinalis is a creamy look of retinal vessels on fundus examination, and she does not have it.",
-     "The lecture gives it weight precisely in the young. \"Every age\" is wrong."
+     "The lecture gives it weight precisely in the young. \"Every age\" is wrong.",
+     "Lipemia retinalis is a creamy look of retinal vessels on fundus examination, and she does not have it."
     ],
     "slides": [
      {
@@ -1108,19 +1108,19 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "In the Fredrickson classification, which type fits her lipid profile?",
     "options": [
-     "Type IIa",
+     "Type V",
      "Type IIb",
      "Type I",
-     "Type IV",
-     "Type V"
+     "Type IIa",
+     "Type IV"
     ],
     "why": "Type IIa is a rise of LDL with very high cholesterol and normal triglycerides, with a high risk of atherosclerosis. Her LDL is 607 mg/dL and her triglycerides are 95 mg/dL, within the normal limit of 1.50 g/L.",
     "notes": [
-     "",
+     "Type V raises chylomicrons and VLDL, with high triglycerides.",
      "Type IIb raises both LDL and VLDL, so triglycerides rise too.",
      "Type I is a chylomicron excess with very high triglycerides.",
-     "Type IV is a VLDL excess with high triglycerides.",
-     "Type V raises chylomicrons and VLDL, with high triglycerides."
+     "",
+     "Type IV is a VLDL excess with high triglycerides."
     ],
     "slides": [
      {
@@ -1134,22 +1134,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 17
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Her fasting serum is left in the refrigerator overnight. What should it look like?",
     "options": [
-     "Clear, because the excess lipid is in LDL",
      "Topped by a creamy layer, because of chylomicron excess",
+     "Milky throughout, as in any severe dyslipidaemia",
      "Turbid, because of VLDL excess",
-     "Milky throughout, as in any severe dyslipidaemia"
+     "Clear, because the excess lipid is in LDL"
     ],
     "why": "The lecture test of serum aspect after a 12 hour fast and 6 to 10 hours at 4°C reads a creamy layer as a chylomicron defect, a turbid serum as a VLDL disorder and a clear serum as a disorder of LDL. Her excess is LDL with normal triglycerides, so the serum stays clear.",
     "notes": [
-     "",
      "A creamy layer means chylomicrons, which carry triglyceride. Her triglycerides are normal.",
+     "Serum aspect depends on the triglyceride rich particles. A pure LDL excess leaves it clear.",
      "Turbid serum means VLDL excess, which also raises triglycerides.",
-     "Serum aspect depends on the triglyceride rich particles. A pure LDL excess leaves it clear."
+     ""
     ],
     "slides": [
      {
@@ -1163,22 +1163,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 5
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "What is the main danger of her condition?",
     "options": [
      "Premature atherosclerosis, such as coronary disease, which fits the sudden death of her uncle at 40",
-     "Acute pancreatitis, the main complication of every dyslipidaemia",
+     "Nothing serious, since her triglycerides and HbA1c are normal",
      "Gout attacks from urate deposits",
-     "Nothing serious, since her triglycerides and HbA1c are normal"
+     "Acute pancreatitis, the main complication of every dyslipidaemia"
     ],
     "why": "The lecture gives type IIa a high risk of atherosclerosis and shows plaque growing in coronary, carotid and femoral arteries. In the European risk categories, familial hypercholesterolaemia is at least high risk, and very high with atherosclerotic disease or another major risk factor.",
     "notes": [
      "",
-     "Pancreatitis is the danger of severe hypertriglyceridaemia, not of a pure LDL excess. \"Every\" is wrong.",
+     "Her risk comes from LDL. Normal triglycerides and glucose do not protect her.",
      "Gout belongs to hyperuricaemia, not to hypercholesterolaemia.",
-     "Her risk comes from LDL. Normal triglycerides and glucose do not protect her."
+     "Pancreatitis is the danger of severe hypertriglyceridaemia, not of a pure LDL excess. \"Every\" is wrong."
     ],
     "slides": [
      {
@@ -1225,17 +1225,17 @@ SINA.cases = (SINA.cases || []).concat([
    {
     "q": "What type of hypogonadism does he have?",
     "options": [
+     "No hypogonadism, only an obstruction of the sperm ducts",
      "Primary hypogonadism: the testes fail and LH and FSH rise",
      "Secondary hypogonadism from a pituitary cause",
-     "Hypothalamic hypogonadism as in Kallmann syndrome",
-     "No hypogonadism, only an obstruction of the sperm ducts"
+     "Hypothalamic hypogonadism as in Kallmann syndrome"
     ],
     "why": "The lecture table separates the two: primary hypogonadism has high LH and FSH with low testosterone, secondary has low or normal LH and FSH with low testosterone. His LH and FSH are well above range with a low testosterone, so the defect is in the testis.",
     "notes": [
+     "An obstruction leaves the testes and hormones normal. His testes are small and his FSH is very high, and his ducts are normal.",
      "",
      "A pituitary cause would give low or normal LH and FSH.",
-     "Kallmann syndrome lacks GnRH, so LH and FSH would be low.",
-     "An obstruction leaves the testes and hormones normal. His testes are small and his FSH is very high, and his ducts are normal."
+     "Kallmann syndrome lacks GnRH, so LH and FSH would be low."
     ],
     "slides": [
      {
@@ -1249,23 +1249,23 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 11
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "Which cause is most likely?",
     "options": [
-     "Klinefelter syndrome",
-     "Prolactinoma",
      "Kallmann syndrome",
+     "Prolactinoma",
      "Varicocele",
+     "Klinefelter syndrome",
      "Pituitary adenoma compressing the gonadotroph cells"
     ],
     "why": "Klinefelter syndrome is the lecture example of a testicular cause, with small testes, testicular fibrosis and azoospermia. With primary hypogonadism and azoospermia it is the first diagnosis to confirm.",
     "notes": [
-     "",
-     "His prolactin is mildly raised, but a prolactinoma lowers GnRH and so LH and FSH. His are high.",
      "Kallmann syndrome is a hypothalamic cause with low gonadotrophins.",
+     "His prolactin is mildly raised, but a prolactinoma lowers GnRH and so LH and FSH. His are high.",
      "He has no varicocele.",
+     "",
      "A pituitary cause gives secondary hypogonadism with low or normal LH and FSH."
     ],
     "slides": [
@@ -1285,22 +1285,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 21
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "He is 160 cm tall, with normal body hair and no gynaecomastia. Does this argue against Klinefelter syndrome?",
     "options": [
+     "Yes, because a normal body hair pattern proves his testosterone is normal",
      "No, tall stature, gynaecomastia and reduced body hair are frequent signs but not obligatory ones, and his small testes, azoospermia and hormone profile already point to it",
      "Yes, because Klinefelter syndrome always causes tall stature",
-     "Yes, because gynaecomastia is required for the diagnosis",
-     "Yes, because a normal body hair pattern proves his testosterone is normal"
+     "Yes, because gynaecomastia is required for the diagnosis"
     ],
     "why": "The lecture lists tall stature, larger breasts, less facial and body hair, small penis and testes and azoospermia among the signs of Klinefelter syndrome. A man does not need all of them, and the decisive findings here are the small testes, absent sperm and high gonadotrophins.",
     "notes": [
+     "His testosterone is measured below range, whatever his hair pattern.",
      "",
      "Tall stature is frequent, not constant. \"Always\" is wrong.",
-     "Gynaecomastia is one possible sign of male hypogonadism, not a requirement.",
-     "His testosterone is measured below range, whatever his hair pattern."
+     "Gynaecomastia is one possible sign of male hypogonadism, not a requirement."
     ],
     "slides": [
      {
@@ -1314,22 +1314,22 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 10
      }
     ],
-    "answer": 0
+    "answer": 1
    },
    {
     "q": "How do you interpret his testicular volume of 5 mL?",
     "options": [
-     "Clearly small, since the average adult testis is between 15 and 25 mL",
-     "Normal, since a 5 mL difference between both sides is common",
+     "Enlarged, which suggests a testicular tumour",
      "Normal, since testicular volume plays no part in the examination",
-     "Enlarged, which suggests a testicular tumour"
+     "Normal, since a 5 mL difference between both sides is common",
+     "Clearly small, since the average adult testis is between 15 and 25 mL"
     ],
     "why": "Testicular examination checks that both testes are palpable, their volume, pain and consistency. The lecture gives an average volume of 15 to 25 mL, and mild asymmetry is normal. Both of his are 5 mL, so both are small, as in Klinefelter syndrome.",
     "notes": [
-     "",
-     "Asymmetry is normal, but both his testes are small to the same degree.",
+     "His testes are small, not enlarged, and soft, not indurated.",
      "Volume is one of the four objectives of the testicular examination.",
-     "His testes are small, not enlarged, and soft, not indurated."
+     "Asymmetry is normal, but both his testes are small to the same degree.",
+     ""
     ],
     "slides": [
      {
@@ -1348,21 +1348,21 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 17
      }
     ],
-    "answer": 0
+    "answer": 3
    },
    {
     "q": "Which investigation confirms the suspected cause?",
     "options": [
-     "Karyotype",
-     "Pituitary MRI",
      "Scrotal ultrasound looking for a tumour",
+     "Pituitary MRI",
+     "Karyotype",
      "A repeat semen analysis"
     ],
     "why": "Klinefelter syndrome is a chromosomal diagnosis, which the lecture writes as karyotype 47XXY, so a karyotype is the confirming test. His karyotype showed the rare isochromosome X variant.",
     "notes": [
-     "",
-     "A pituitary MRI is for secondary hypogonadism or hyperprolactinaemia with low gonadotrophins.",
      "Nothing in his examination suggests a tumour, and imaging cannot show the chromosomes.",
+     "A pituitary MRI is for secondary hypogonadism or hyperprolactinaemia with low gonadotrophins.",
+     "",
      "He already has two analyses showing azoospermia. A third would not show the cause."
     ],
     "slides": [
@@ -1372,7 +1372,7 @@ SINA.cases = (SINA.cases || []).concat([
       "n": 17
      }
     ],
-    "answer": 0
+    "answer": 2
    }
   ]
  }

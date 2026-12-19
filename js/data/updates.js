@@ -3,6 +3,8 @@
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
   { date: "19 December 2026", items: [
+    { t: "Good luck for exams!", confetti: "exams" },
+    "New: Clinical cases. 124 real patient cases from published medical journals, covering Physiology, Anatomy 3, Semiology, Clinical Biochemistry and First Aid. Answer questions written in the style of our professors' midterms. Every answer links back to the lectures and slides it comes from. The journal is shown at the start and the full article + diagnosis at the end.",
     "Brought back the suggested quiz feature: choose how many questions from inside a quiz."
   ] },
   { date: "17 December 2026", items: [

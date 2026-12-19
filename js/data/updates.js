@@ -2,6 +2,9 @@
    Style: short changelog lines, developer voice (Added / Fixed / Changed), no "you". */
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
+  { date: "19 December 2026", items: [
+    "Brought back the suggested quiz feature: choose how many questions from inside a quiz."
+  ] },
   { date: "17 December 2026", items: [
     "Added: 2 Clinical Biochemistry past papers as quiz and PDF."
   ] },

@@ -3397,11 +3397,42 @@
     if (!list.length) html += "<p>No updates recorded yet.</p>";
     list.forEach(function (u, i) {
       html += '<div class="upd' + (i === 0 ? " latest" : "") + '"><h2>' + esc(u.date) + "</h2><ul>" +
-        u.items.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>";
+        u.items.map(function (x) {
+          if (typeof x === "string") return "<li>" + esc(x) + "</li>";
+          var t = esc(x.t), w = x.confetti ? esc(x.confetti) : "";
+          if (w && t.indexOf(w) >= 0) t = t.replace(w, '<button type="button" class="upd-pop">' + w + "</button>");
+          return '<li class="upd-cheer">' + t + "</li>";
+        }).join("") + "</ul></div>";
     });
     html += '<p class="src">If the site looks out of date on your device, close the tab and open it again.</p>';
     setView(html + "</div>", "What's new");
     if (list[0]) store.set("sina:seenUpdate", list[0].date);
+    document.querySelectorAll(".upd-pop").forEach(function (b) { b.addEventListener("click", function () { confetti(b); }); });
+  }
+
+  /* a burst of confetti from an element; a short, small burst when reduced motion is on */
+  function confetti(el) {
+    var r = el.getBoundingClientRect(), reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var c = document.createElement("canvas"), dpr = window.devicePixelRatio || 1, W = innerWidth, H = innerHeight;
+    c.className = "confetti"; c.width = W * dpr; c.height = H * dpr; document.body.appendChild(c);
+    var g = c.getContext("2d"); g.scale(dpr, dpr);
+    var cols = ["#e0453a", "#f2b632", "#2f9e6e", "#2f6fd6", "#9b59d0", "#ff7aa8"], n = reduce ? 30 : 140, ps = [];
+    var x0 = r.left + r.width / 2, y0 = r.top + r.height / 2;
+    for (var i = 0; i < n; i++) {
+      var a = -Math.PI / 2 + (Math.random() - 0.5) * Math.PI * 1.1, v = 6 + Math.random() * 9;
+      ps.push({ x: x0, y: y0, vx: Math.cos(a) * v, vy: Math.sin(a) * v, w: 5 + Math.random() * 5, h: 3 + Math.random() * 4,
+        r: Math.random() * 6, vr: (Math.random() - 0.5) * 0.4, c: cols[i % cols.length] });
+    }
+    var t0 = performance.now(), life = reduce ? 900 : 2600;
+    (function step(now) {
+      var k = now - t0; g.clearRect(0, 0, W, H);
+      ps.forEach(function (p) {
+        p.vy += 0.32; p.vx *= 0.985; p.vy *= 0.985; p.x += p.vx; p.y += p.vy; p.r += p.vr;
+        g.save(); g.translate(p.x, p.y); g.rotate(p.r); g.globalAlpha = Math.max(0, 1 - k / life);
+        g.fillStyle = p.c; g.fillRect(-p.w / 2, -p.h / 2, p.w, p.h * Math.abs(Math.cos(p.r * 2))); g.restore();
+      });
+      if (k < life) requestAnimationFrame(step); else c.remove();
+    })(t0);
   }
 
   /* ---------- welcome screen ---------- */

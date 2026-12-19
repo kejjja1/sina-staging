@@ -176,7 +176,7 @@ SINA.cases = (SINA.cases || []).concat([
    "physio-muscle-2"
   ],
   "title": "Cola-coloured urine after a goal",
-  "stem": "A 23-year-old man has had muscle pain with exercise since his school years. He has learned that if he slows down for a few minutes when the pain starts, he can then carry on more easily. Twice, after tensing his arms hard while cheering a goal, he developed severe muscle pain and urine the colour of cola. On the second occasion his creatine kinase is 120,000 IU/L, normal being below 250.",
+  "stem": "A 23-year-old man has had muscle pain with exercise since his school years. He has learned that if he slows down for a few minutes when the pain starts, he can then carry on more easily. Twice, after tensing his arms hard while cheering a goal, he developed severe muscle pain and urine the colour of cola. His creatine kinase reached 62,000 and 120,000 IU/L in these episodes, normal being below 250.",
   "source": {
    "t": "Emotionally-intense situations can result in rhabdomyolysis in McArdle disease",
    "j": "Brady S et al. BMJ Case Reports, 2014",

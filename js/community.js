@@ -18,9 +18,9 @@
     projectId: "…", appId: "…"
   }; */
   var SDK = "https://www.gstatic.com/firebasejs/10.14.1/";
-  /* Firebase App Check: with a reCAPTCHA v3 site key here, the database only answers requests that come from this website.
+  /* Firebase App Check: with a Fraud Defense (reCAPTCHA Enterprise) site key here, the database only answers requests that come from this website.
      Empty = off. Setup: community/APP-CHECK.md. On localhost a debug token is printed in the console for the Firebase console. */
-  var APPCHECK_SITE_KEY = "6LdK_z0uAAAAAO9WJc20QLlE9CvVZ5Mfi60MNlFX";
+  var APPCHECK_SITE_KEY = "6LeNk0wuAAAAAL7uScl8AkuXR45BUjJ8lFgdd_MF";
   var ROOMS = { global: "Global", y1: "1st year", y2: "2nd year" };
   var MAX = 500, KEEP = 80, TKEEP = 200;
 
@@ -82,7 +82,7 @@
         if (APPCHECK_SITE_KEY && fb.appCheck && !acOn) {
           acOn = true;
           if (/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) self.FIREBASE_APPCHECK_DEBUG_TOKEN = true;
-          try { fb.appCheck().activate(new fb.appCheck.ReCaptchaV3Provider(APPCHECK_SITE_KEY), true); } catch (e) {}
+          try { fb.appCheck().activate(new fb.appCheck.ReCaptchaEnterpriseProvider(APPCHECK_SITE_KEY), true); } catch (e) {}
         }
         db = fb.database();
         /* keep a moderator who signed in earlier on this device; everyone else gets an invisible anonymous ID */

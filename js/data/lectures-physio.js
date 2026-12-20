@@ -2669,9 +2669,9 @@ SINA.lectures["physio-neurons"] = {
    "sec": "membrane",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/49.jpg",
+     "src": "files/slides/physio-neurons/51.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 49
+     "n": 51
     },
     {
      "src": "files/slides/physio-neurons/48.jpg",
@@ -2774,9 +2774,9 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/64.jpg",
+     "src": "files/slides/physio-neurons/69.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 64
+     "n": 69
     }
    ],
    "origin": {
@@ -2824,9 +2824,9 @@ SINA.lectures["physio-neurons"] = {
    "sec": "conduction",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/69.jpg",
+     "src": "files/slides/physio-neurons/81.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 69
+     "n": 81
     },
     {
      "src": "files/slides/physio-neurons/81.jpg",
@@ -2884,9 +2884,9 @@ SINA.lectures["physio-neurons"] = {
      "n": 7
     },
     {
-     "src": "files/slides/physio-neurons/59.jpg",
+     "src": "files/slides/physio-neurons/64.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 59
+     "n": 64
     }
    ],
    "origin": {
@@ -2928,7 +2928,7 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/57.jpg",
+     "src": "files/slides/physio-neurons/o57.jpg",
      "lec": "Neurons and electrical communication",
      "n": 57
     },
@@ -2982,14 +2982,14 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/64.jpg",
+     "src": "files/slides/physio-neurons/69.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 64
+     "n": 69
     },
     {
-     "src": "files/slides/physio-neurons/63.jpg",
+     "src": "files/slides/physio-neurons/68.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 63
+     "n": 68
     },
     {
      "src": "files/slides/physio-neurons/73.jpg",
@@ -3091,9 +3091,9 @@ SINA.lectures["physio-neurons"] = {
    "sec": "cells",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/23.jpg",
+     "src": "files/slides/physio-neurons/22.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 23
+     "n": 22
     },
     {
      "src": "files/slides/physio-neurons/24.jpg",
@@ -3145,9 +3145,9 @@ SINA.lectures["physio-neurons"] = {
      "n": 48
     },
     {
-     "src": "files/slides/physio-neurons/49.jpg",
+     "src": "files/slides/physio-neurons/51.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 49
+     "n": 51
     }
    ],
    "origin": {
@@ -3195,14 +3195,14 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/59.jpg",
-     "lec": "Neurons and electrical communication",
-     "n": 59
-    },
-    {
      "src": "files/slides/physio-neurons/64.jpg",
      "lec": "Neurons and electrical communication",
      "n": 64
+    },
+    {
+     "src": "files/slides/physio-neurons/69.jpg",
+     "lec": "Neurons and electrical communication",
+     "n": 69
     }
    ],
    "origin": {
@@ -3250,9 +3250,9 @@ SINA.lectures["physio-neurons"] = {
    "sec": "conduction",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/69.jpg",
+     "src": "files/slides/physio-neurons/81.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 69
+     "n": 81
     },
     {
      "src": "files/slides/physio-neurons/05.jpg",
@@ -3305,9 +3305,9 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/66.jpg",
+     "src": "files/slides/physio-neurons/77.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 66
+     "n": 77
     },
     {
      "src": "files/slides/physio-neurons/77.jpg",
@@ -3408,7 +3408,7 @@ SINA.lectures["physio-neurons"] = {
    "sec": "channels",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/12.jpg",
+     "src": "files/slides/physio-neurons/o12.jpg",
      "lec": "Neurons and electrical communication",
      "n": 12
     }
@@ -3610,9 +3610,9 @@ SINA.lectures["physio-neurons"] = {
    "sec": "channels",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/32.jpg",
+     "src": "files/slides/physio-neurons/31.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 32
+     "n": 31
     },
     {
      "src": "files/slides/physio-neurons/33.jpg",
@@ -3700,9 +3700,9 @@ SINA.lectures["physio-neurons"] = {
      "n": 31
     },
     {
-     "src": "files/slides/physio-neurons/32.jpg",
+     "src": "files/slides/physio-neurons/31.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 32
+     "n": 31
     }
    ],
    "followUps": {}
@@ -3914,7 +3914,7 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/57.jpg",
+     "src": "files/slides/physio-neurons/o57.jpg",
      "lec": "Neurons and electrical communication",
      "n": 57
     },
@@ -4009,9 +4009,9 @@ SINA.lectures["physio-neurons"] = {
      "n": 73
     },
     {
-     "src": "files/slides/physio-neurons/63.jpg",
+     "src": "files/slides/physio-neurons/68.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 63
+     "n": 68
     }
    ],
    "followUps": {}
@@ -4081,9 +4081,9 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/64.jpg",
+     "src": "files/slides/physio-neurons/69.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 64
+     "n": 69
     }
    ],
    "followUps": {}
@@ -4117,9 +4117,9 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/66.jpg",
+     "src": "files/slides/physio-neurons/77.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 66
+     "n": 77
     }
    ],
    "followUps": {}
@@ -4161,9 +4161,9 @@ SINA.lectures["physio-neurons"] = {
    "sec": "conduction",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/69.jpg",
+     "src": "files/slides/physio-neurons/81.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 69
+     "n": 81
     },
     {
      "src": "files/slides/physio-neurons/81.jpg",

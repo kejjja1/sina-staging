@@ -40953,7 +40953,7 @@ SINA.lectures["semio-gi-constipation"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-gi-constipation/04.jpg",
+     "src": "files/slides/semio-gi-constipation/o04.jpg",
      "lec": "Constipation",
      "n": 4
     }
@@ -41950,9 +41950,9 @@ SINA.lectures["semio-gi-constipation"] = {
      "n": 19
     },
     {
-     "src": "files/slides/semio-gi-constipation/31.jpg",
+     "src": "files/slides/semio-gi-constipation/32.jpg",
      "lec": "Constipation",
-     "n": 31
+     "n": 32
     }
    ],
    "multi": true,
@@ -48482,9 +48482,9 @@ SINA.lectures["semio-endo-thyroid"] = {
   {
    "slides": [
     {
-     "src": "files/slides/semio-endo-thyroid/08.jpg",
+     "src": "files/slides/semio-endo-thyroid/09.jpg",
      "lec": "Thyroid semiology",
-     "n": 8
+     "n": 9
     }
    ],
    "q": "Thyroid noise heard on auscultation of the gland:",
@@ -48551,9 +48551,9 @@ SINA.lectures["semio-endo-thyroid"] = {
   {
    "slides": [
     {
-     "src": "files/slides/semio-endo-thyroid/09.jpg",
+     "src": "files/slides/semio-endo-thyroid/10.jpg",
      "lec": "Thyroid semiology",
-     "n": 9
+     "n": 10
     }
    ],
    "q": "Tests that evaluate thyroid function:",
@@ -49348,7 +49348,7 @@ SINA.lectures["semio-endo-thyroid"] = {
   {
    "slides": [
     {
-     "src": "files/slides/semio-endo-thyroid/33.jpg",
+     "src": "files/slides/semio-endo-thyroid/o33.jpg",
      "lec": "Thyroid semiology",
      "n": 33
     }
@@ -49383,7 +49383,7 @@ SINA.lectures["semio-endo-thyroid"] = {
   {
    "slides": [
     {
-     "src": "files/slides/semio-endo-thyroid/33.jpg",
+     "src": "files/slides/semio-endo-thyroid/o33.jpg",
      "lec": "Thyroid semiology",
      "n": 33
     }
@@ -49426,7 +49426,7 @@ SINA.lectures["semio-endo-thyroid"] = {
   {
    "slides": [
     {
-     "src": "files/slides/semio-endo-thyroid/33.jpg",
+     "src": "files/slides/semio-endo-thyroid/o33.jpg",
      "lec": "Thyroid semiology",
      "n": 33
     }
@@ -49461,7 +49461,7 @@ SINA.lectures["semio-endo-thyroid"] = {
   {
    "slides": [
     {
-     "src": "files/slides/semio-endo-thyroid/33.jpg",
+     "src": "files/slides/semio-endo-thyroid/o33.jpg",
      "lec": "Thyroid semiology",
      "n": 33
     }
@@ -49632,9 +49632,9 @@ SINA.lectures["semio-endo-thyroid"] = {
      "n": 20
     },
     {
-     "src": "files/slides/semio-endo-thyroid/17.jpg",
+     "src": "files/slides/semio-endo-thyroid/21.jpg",
      "lec": "Thyroid semiology",
-     "n": 17
+     "n": 21
     }
    ],
    "q": "Hyperthyroidism:",
@@ -49777,9 +49777,9 @@ SINA.lectures["semio-endo-thyroid"] = {
   {
    "slides": [
     {
-     "src": "files/slides/semio-endo-thyroid/17.jpg",
+     "src": "files/slides/semio-endo-thyroid/21.jpg",
      "lec": "Thyroid semiology",
-     "n": 17
+     "n": 21
     }
    ],
    "q": "The tremor of hyperthyroidism:",
@@ -49820,9 +49820,9 @@ SINA.lectures["semio-endo-thyroid"] = {
   {
    "slides": [
     {
-     "src": "files/slides/semio-endo-thyroid/17.jpg",
+     "src": "files/slides/semio-endo-thyroid/21.jpg",
      "lec": "Thyroid semiology",
-     "n": 17
+     "n": 21
     }
    ],
    "q": "Neuromuscular manifestations of hyperthyroidism:",
@@ -49980,9 +49980,9 @@ SINA.lectures["semio-endo-thyroid"] = {
   {
    "slides": [
     {
-     "src": "files/slides/semio-endo-thyroid/17.jpg",
+     "src": "files/slides/semio-endo-thyroid/21.jpg",
      "lec": "Thyroid semiology",
-     "n": 17
+     "n": 21
     }
    ],
    "q": "Regarding bowel habit in hyperthyroidism:",

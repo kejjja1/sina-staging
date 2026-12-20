@@ -2551,3 +2551,10 @@ details.sem-fold[data-pp][open] { padding-bottom: .6rem; }
 .crumbs a.cl-hl { display: inline-block; padding: .1rem .55rem; border-radius: 999px; background: var(--accent); color: var(--accent-ink); font-weight: 600; text-decoration: none; }
 .crumbs a.cl-hl:hover { filter: brightness(1.08); }
 :root[data-theme="dark"] .crumbs a.cl-hl { background: #ffffff; color: #15201a; }
+
+/* clinical case bank */
+.case-teach { color: var(--muted, #6b6b6b); }
+.opt { position: relative; }
+.opt .opt-peer { margin-left: auto; padding-left: .75rem; font-size: .85rem; font-variant-numeric: tabular-nums; color: var(--muted, #6b6b6b); }
+.vb-peer { font-size: .85rem; color: var(--muted, #6b6b6b); margin: .25rem 0 .75rem; }
+.pq-vb { margin-top: .25rem; }

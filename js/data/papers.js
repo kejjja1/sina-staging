@@ -3435,9 +3435,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/03.jpg",
+      "src": "files/slides/anat3-brainstem/04.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 3
+      "n": 4
      }
     ]
    },
@@ -3459,9 +3459,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/09.jpg",
+      "src": "files/slides/anat3-brainstem/10.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 9
+      "n": 10
      }
     ]
    },
@@ -3483,9 +3483,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/13.jpg",
+      "src": "files/slides/anat3-brainstem/14.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 13
+      "n": 14
      }
     ]
    },
@@ -3507,9 +3507,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/17.jpg",
+      "src": "files/slides/anat3-brainstem/18.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 17
+      "n": 18
      }
     ]
    },
@@ -3723,9 +3723,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/17.jpg",
+      "src": "files/slides/anat3-brainstem/18.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 17
+      "n": 18
      }
     ]
    }
@@ -4051,9 +4051,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/22.jpg",
+      "src": "files/slides/anat3-brainstem/25.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 22
+      "n": 25
      }
     ]
    },
@@ -4075,9 +4075,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/10.jpg",
+      "src": "files/slides/anat3-brainstem/11.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 10
+      "n": 11
      }
     ]
    },
@@ -4099,9 +4099,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/15.jpg",
+      "src": "files/slides/anat3-brainstem/17.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 15
+      "n": 17
      }
     ]
    },
@@ -4123,9 +4123,14 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/23.jpg",
+      "src": "files/slides/anat3-brainstem/26.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 23
+      "n": 26
+     },
+     {
+      "src": "files/slides/anat3-brainstem/27.jpg",
+      "lec": "Anatomy of the brainstem",
+      "n": 27
      }
     ]
    },
@@ -4667,9 +4672,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/05.jpg",
+      "src": "files/slides/anat3-brainstem/06.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 5
+      "n": 6
      }
     ]
    },
@@ -4691,9 +4696,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/22.jpg",
+      "src": "files/slides/anat3-brainstem/25.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 22
+      "n": 25
      }
     ]
    },
@@ -4715,9 +4720,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/15.jpg",
+      "src": "files/slides/anat3-brainstem/17.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 15
+      "n": 17
      }
     ]
    },
@@ -4739,9 +4744,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/24.jpg",
+      "src": "files/slides/anat3-brainstem/28.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 24
+      "n": 28
      }
     ]
    },
@@ -5283,9 +5288,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/05.jpg",
+      "src": "files/slides/anat3-brainstem/06.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 5
+      "n": 6
      }
     ]
    },
@@ -5307,9 +5312,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/11.jpg",
+      "src": "files/slides/anat3-brainstem/12.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 11
+      "n": 12
      }
     ]
    },
@@ -5355,9 +5360,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/30.jpg",
+      "src": "files/slides/anat3-brainstem/34.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 30
+      "n": 34
      }
     ]
    },
@@ -5547,9 +5552,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/38.jpg",
+      "src": "files/slides/anat3-brainstem/42.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 38
+      "n": 42
      }
     ]
    },
@@ -5899,9 +5904,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/09.jpg",
+      "src": "files/slides/anat3-brainstem/10.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 9
+      "n": 10
      }
     ]
    },
@@ -5923,9 +5928,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/13.jpg",
+      "src": "files/slides/anat3-brainstem/14.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 13
+      "n": 14
      }
     ]
    },
@@ -5971,9 +5976,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/32.jpg",
+      "src": "files/slides/anat3-brainstem/36.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 32
+      "n": 36
      }
     ]
    },
@@ -6163,9 +6168,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/38.jpg",
+      "src": "files/slides/anat3-brainstem/42.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 38
+      "n": 42
      }
     ]
    },

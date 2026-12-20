@@ -56215,14 +56215,14 @@ SINA.lectures["anat3-brainstem"] = {
    "why": "The brainstem is the midbrain, pons and medulla oblongata, from above down. The thalamus belongs to the diencephalon. This is the lecturer's own review question.",
    "slides": [
     {
-     "src": "files/slides/anat3-brainstem/03.jpg",
+     "src": "files/slides/anat3-brainstem/04.jpg",
      "lec": "Anatomy of the brainstem",
-     "n": 3
+     "n": 4
     },
     {
-     "src": "files/slides/anat3-brainstem/38.jpg",
+     "src": "files/slides/anat3-brainstem/42.jpg",
      "lec": "Anatomy of the brainstem",
-     "n": 38
+     "n": 42
     }
    ],
    "notes": [
@@ -56597,9 +56597,9 @@ SINA.lectures["anat3-brainstem"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat3-brainstem/07.jpg",
+     "src": "files/slides/anat3-brainstem/08.jpg",
      "lec": "Anatomy of the brainstem",
-     "n": 7
+     "n": 8
     }
    ]
   },
@@ -56668,9 +56668,9 @@ SINA.lectures["anat3-brainstem"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat3-brainstem/07.jpg",
+     "src": "files/slides/anat3-brainstem/08.jpg",
      "lec": "Anatomy of the brainstem",
-     "n": 7
+     "n": 8
     }
    ]
   },
@@ -56686,9 +56686,9 @@ SINA.lectures["anat3-brainstem"] = {
    "why": "The respiratory and cardiovascular centres are in the medulla, part of the reticular formation; this is the lecturer's own review question, and why tonsillar herniation compressing the medulla kills.",
    "slides": [
     {
-     "src": "files/slides/anat3-brainstem/38.jpg",
+     "src": "files/slides/anat3-brainstem/42.jpg",
      "lec": "Anatomy of the brainstem",
-     "n": 38
+     "n": 42
     }
    ],
    "notes": [
@@ -57020,9 +57020,9 @@ SINA.lectures["anat3-brainstem"] = {
    "why": "The superior brachium links the superior colliculus with the retina, for vision. The inferior brachium carries lateral lemniscus and inferior colliculus fibres to the medial geniculate body, for hearing.",
    "slides": [
     {
-     "src": "files/slides/anat3-brainstem/10.jpg",
+     "src": "files/slides/anat3-brainstem/11.jpg",
      "lec": "Anatomy of the brainstem",
-     "n": 10
+     "n": 11
     }
    ],
    "notes": [
@@ -57203,9 +57203,9 @@ SINA.lectures["anat3-brainstem"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat3-brainstem/15.jpg",
+     "src": "files/slides/anat3-brainstem/17.jpg",
      "lec": "Anatomy of the brainstem",
-     "n": 15
+     "n": 17
     }
    ]
   },
@@ -57305,9 +57305,9 @@ SINA.lectures["anat3-brainstem"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat3-brainstem/07.jpg",
+     "src": "files/slides/anat3-brainstem/08.jpg",
      "lec": "Anatomy of the brainstem",
-     "n": 7
+     "n": 8
     }
    ]
   },
@@ -57653,9 +57653,9 @@ SINA.lectures["anat3-brainstem"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat3-brainstem/15.jpg",
+     "src": "files/slides/anat3-brainstem/17.jpg",
      "lec": "Anatomy of the brainstem",
-     "n": 15
+     "n": 17
     }
    ]
   },
@@ -57671,9 +57671,9 @@ SINA.lectures["anat3-brainstem"] = {
    "why": "In the floor of the fourth ventricle the facial colliculus is a bulge made by facial nerve fibres looping around the abducens nucleus.",
    "slides": [
     {
-     "src": "files/slides/anat3-brainstem/15.jpg",
+     "src": "files/slides/anat3-brainstem/17.jpg",
      "lec": "Anatomy of the brainstem",
-     "n": 15
+     "n": 17
     }
    ],
    "notes": [
@@ -58000,9 +58000,9 @@ SINA.lectures["anat3-brainstem"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat3-brainstem/13.jpg",
+     "src": "files/slides/anat3-brainstem/14.jpg",
      "lec": "Anatomy of the brainstem",
-     "n": 13
+     "n": 14
     }
    ]
   },
@@ -58147,9 +58147,9 @@ SINA.lectures["anat3-brainstem"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat3-brainstem/20.jpg",
+     "src": "files/slides/anat3-brainstem/21.jpg",
      "lec": "Anatomy of the brainstem",
-     "n": 20
+     "n": 21
     }
    ]
   },
@@ -58218,9 +58218,9 @@ SINA.lectures["anat3-brainstem"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat3-brainstem/11.jpg",
+     "src": "files/slides/anat3-brainstem/12.jpg",
      "lec": "Anatomy of the brainstem",
-     "n": 11
+     "n": 12
     }
    ]
   },
@@ -58289,9 +58289,9 @@ SINA.lectures["anat3-brainstem"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat3-brainstem/20.jpg",
+     "src": "files/slides/anat3-brainstem/21.jpg",
      "lec": "Anatomy of the brainstem",
-     "n": 20
+     "n": 21
     }
    ]
   },
@@ -58380,9 +58380,9 @@ SINA.lectures["anat3-brainstem"] = {
    "why": "All cranial nerves arise from the brainstem except two: the olfactory (I) and optic (II), which belong to the forebrain.",
    "slides": [
     {
-     "src": "files/slides/anat3-brainstem/22.jpg",
+     "src": "files/slides/anat3-brainstem/25.jpg",
      "lec": "Anatomy of the brainstem",
-     "n": 22
+     "n": 25
     }
    ],
    "notes": [
@@ -58518,9 +58518,9 @@ SINA.lectures["anat3-brainstem"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat3-brainstem/18.jpg",
+     "src": "files/slides/anat3-brainstem/19.jpg",
      "lec": "Anatomy of the brainstem",
-     "n": 18
+     "n": 19
     }
    ]
   },
@@ -58536,14 +58536,14 @@ SINA.lectures["anat3-brainstem"] = {
    "why": "The aqueduct of Sylvius runs through the midbrain, from the third to the fourth ventricle; the tectum lies behind it. The lecturer's own review question.",
    "slides": [
     {
-     "src": "files/slides/anat3-brainstem/18.jpg",
+     "src": "files/slides/anat3-brainstem/19.jpg",
      "lec": "Anatomy of the brainstem",
-     "n": 18
+     "n": 19
     },
     {
-     "src": "files/slides/anat3-brainstem/38.jpg",
+     "src": "files/slides/anat3-brainstem/42.jpg",
      "lec": "Anatomy of the brainstem",
-     "n": 38
+     "n": 42
     }
    ],
    "notes": [
@@ -58607,9 +58607,9 @@ SINA.lectures["anat3-brainstem"] = {
    "why": "The obex is the most caudal tip of the fourth ventricle; the fastigium is its peak, under the fastigial nucleus.",
    "slides": [
     {
-     "src": "files/slides/anat3-brainstem/29.jpg",
+     "src": "files/slides/anat3-brainstem/33.jpg",
      "lec": "Anatomy of the brainstem",
-     "n": 29
+     "n": 33
     }
    ],
    "notes": [
@@ -58673,9 +58673,14 @@ SINA.lectures["anat3-brainstem"] = {
    "why": "The reticular formation, a mesh of cells and small bundles with no clear borders, integrates arousal, consciousness, sleep-wake cycles, and cardiovascular and respiratory control.",
    "slides": [
     {
-     "src": "files/slides/anat3-brainstem/23.jpg",
+     "src": "files/slides/anat3-brainstem/26.jpg",
      "lec": "Anatomy of the brainstem",
-     "n": 23
+     "n": 26
+    },
+    {
+     "src": "files/slides/anat3-brainstem/27.jpg",
+     "lec": "Anatomy of the brainstem",
+     "n": 27
     }
    ],
    "notes": [
@@ -58792,9 +58797,9 @@ SINA.lectures["anat3-brainstem"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat3-brainstem/30.jpg",
+     "src": "files/slides/anat3-brainstem/34.jpg",
      "lec": "Anatomy of the brainstem",
-     "n": 30
+     "n": 34
     }
    ]
   },
@@ -58863,9 +58868,9 @@ SINA.lectures["anat3-brainstem"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat3-brainstem/32.jpg",
+     "src": "files/slides/anat3-brainstem/36.jpg",
      "lec": "Anatomy of the brainstem",
-     "n": 32
+     "n": 36
     }
    ]
   },
@@ -58881,9 +58886,9 @@ SINA.lectures["anat3-brainstem"] = {
    "why": "An alternating syndrome: the facial nucleus or root is hit on the lesion's side, before the nerve leaves; the corticospinal fibres are hit above their crossing in the medulla, so the limbs on the other side are weak. VII leaves at the pontomedullary junction, so the lesion is in the right pons.",
    "slides": [
     {
-     "src": "files/slides/anat3-brainstem/32.jpg",
+     "src": "files/slides/anat3-brainstem/36.jpg",
      "lec": "Anatomy of the brainstem",
-     "n": 32
+     "n": 36
     }
    ],
    "notes": [

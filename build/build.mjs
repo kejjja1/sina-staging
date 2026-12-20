@@ -115,7 +115,7 @@ if (hlLeft) {
 /* 5a. the loader is written in TypeScript (src/boot.ts) and compiled here, with the app's script list.
        Every script URL carries a hash of its content, so browsers never mix old and new files. */
 {
-  const APP = ["js/fsrs.js", "js/wardle.js", "js/stats.js", "js/smart-beta.js", "js/reason.js", "js/tour.js", "js/community.js", "js/friends.js", "js/labs.js", "js/app.js", "js/define.js", "js/vendor/gsap.min.js", "js/vendor/lenis.min.js", "js/motion.js"];
+  const APP = ["js/fsrs.js", "js/wardle.js", "js/stats.js", "js/smart-beta.js", "js/reason.js", "js/tour.js", "js/community.js", "js/vbank.js", "js/friends.js", "js/labs.js", "js/app.js", "js/define.js", "js/vendor/gsap.min.js", "js/vendor/lenis.min.js", "js/motion.js"];
   const fh = (f) => crypto.createHash("sha256").update(fs.readFileSync(path.join(ROOT, f))).digest("hex").slice(0, 8);
   /* other TypeScript modules: one browser script each */
   for (const [src, out, glob] of [["src/fsrs.ts", "js/fsrs.js"], ["src/apkg.ts", "js/apkg.js", "SinaApkg"]]) {

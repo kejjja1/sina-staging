@@ -362,6 +362,15 @@
           }
         }
       }
+    },
+    "vstats": {
+      "$v": {
+        ".read": "auth != null && $v.matches(/^[a-z0-9-]{3,80}$/)",
+        "$o": {
+          ".write": "auth != null && $v.matches(/^[a-z0-9-]{3,80}$/) && $o.matches(/^[0-5]$/)",
+          ".validate": "newData.isNumber() && newData.val() === (data.exists() ? data.val() : 0) + 1"
+        }
+      }
     }
   }
 }

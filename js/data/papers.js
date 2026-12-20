@@ -18409,9 +18409,9 @@ SINA.papers = [
     "why": "At rest K⁺ permeability is high, so the potential sits near EK (about -90 mV); few Na⁺ channels are open.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/49.jpg",
+      "src": "files/slides/physio-neurons/51.jpg",
       "lec": "Electrical communication",
-      "n": 49
+      "n": 51
      }
     ]
    },
@@ -18447,9 +18447,9 @@ SINA.papers = [
     "why": "Inactivation is what stops Na⁺ entry and allows the falling phase; without it the membrane stays depolarized.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/64.jpg",
+      "src": "files/slides/physio-neurons/69.jpg",
       "lec": "Electrical communication",
-      "n": 64
+      "n": 69
      }
     ]
    },
@@ -18466,9 +18466,9 @@ SINA.papers = [
     "why": "Myelin (up to 300 layers) has no channels beneath it, so the signal jumps from node to node.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/69.jpg",
+      "src": "files/slides/physio-neurons/81.jpg",
       "lec": "Electrical communication",
-      "n": 69
+      "n": 81
      }
     ]
    },
@@ -18485,7 +18485,7 @@ SINA.papers = [
     "why": "Trigger zone = axon hillock. Input zone = dendrites and soma; output zone = axon terminals.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/12.jpg",
+      "src": "files/slides/physio-neurons/o12.jpg",
       "lec": "Electrical communication",
       "n": 12
      }
@@ -18504,7 +18504,7 @@ SINA.papers = [
     "why": "Graded potentials are local and can be excitatory or inhibitory; action potentials are all-or-none and travel without decrement.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/57.jpg",
+      "src": "files/slides/physio-neurons/o57.jpg",
       "lec": "Electrical communication",
       "n": 57
      }
@@ -18523,14 +18523,14 @@ SINA.papers = [
     "why": "K⁺ channels open and close slowly, so K⁺ keeps leaving briefly after the membrane is back at rest.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/64.jpg",
+      "src": "files/slides/physio-neurons/69.jpg",
       "lec": "Electrical communication",
-      "n": 64
+      "n": 69
      },
      {
-      "src": "files/slides/physio-neurons/63.jpg",
+      "src": "files/slides/physio-neurons/68.jpg",
       "lec": "Electrical communication",
-      "n": 63
+      "n": 68
      }
     ]
    },
@@ -18932,9 +18932,9 @@ SINA.papers = [
     "why": "It opens when a chemical (ACh) binds.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/32.jpg",
+      "src": "files/slides/physio-neurons/31.jpg",
       "lec": "Electrical communication",
-      "n": 32
+      "n": 31
      }
     ]
    },
@@ -18951,9 +18951,9 @@ SINA.papers = [
     "why": "Neurons have a nucleus, Nissl granules, Golgi and mitochondria, but no centrosome.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/22.jpg",
+      "src": "files/slides/physio-neurons/21.jpg",
       "lec": "Electrical communication",
-      "n": 22
+      "n": 21
      }
     ]
    },
@@ -18970,9 +18970,9 @@ SINA.papers = [
     "why": "Nissl granules (rough ER) are in the cell body and dendrites. That is why the axon cannot make protein.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/23.jpg",
+      "src": "files/slides/physio-neurons/22.jpg",
       "lec": "Electrical communication",
-      "n": 23
+      "n": 22
      }
     ]
    },
@@ -18994,9 +18994,9 @@ SINA.papers = [
       "n": 48
      },
      {
-      "src": "files/slides/physio-neurons/49.jpg",
+      "src": "files/slides/physio-neurons/51.jpg",
       "lec": "Electrical communication",
-      "n": 49
+      "n": 51
      }
     ]
    },
@@ -19013,9 +19013,9 @@ SINA.papers = [
     "why": "Threshold is about -50 to -55 mV. Below it the change stays a local graded potential; action potentials are all-or-none.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/59.jpg",
+      "src": "files/slides/physio-neurons/64.jpg",
       "lec": "Electrical communication",
-      "n": 59
+      "n": 64
      }
     ]
    },
@@ -19032,9 +19032,9 @@ SINA.papers = [
     "why": "Oligodendrocytes in the CNS, Schwann cells in the PNS.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/69.jpg",
+      "src": "files/slides/physio-neurons/81.jpg",
       "lec": "Electrical communication",
-      "n": 69
+      "n": 81
      }
     ]
    },
@@ -19051,9 +19051,9 @@ SINA.papers = [
     "why": "Inactivated Na⁺ channels cannot reopen straight away, so the patch behind the action potential cannot fire again.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/66.jpg",
+      "src": "files/slides/physio-neurons/77.jpg",
       "lec": "Electrical communication",
-      "n": 66
+      "n": 77
      }
     ]
    },

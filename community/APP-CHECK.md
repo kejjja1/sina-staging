@@ -6,16 +6,18 @@ sign-ins, upload pictures in bulk, or set the "Sina account" mark on their own m
 
 The code is already in `js/community.js`. It stays off until a site key is filled in.
 
-## 1. Get a reCAPTCHA v3 key (free)
+## 1. Get a Fraud Defense key (reCAPTCHA Enterprise)
 
-1. Open https://www.google.com/recaptcha/admin/create (signed in with the Google account that owns the Firebase project).
-2. Label: `Sina`. Type: **Score based (v3)**. Domains: `sina-med.github.io`.
-3. Submit. Keep the page open: it shows a **site key** and a **secret key**.
+reCAPTCHA Classic (v3) is deprecated in Firebase, so the site uses Fraud Defense.
+
+1. Google Cloud Console, project of the Firebase app → **Security → Fraud Defense** (formerly reCAPTCHA) → **Keys** → **Create key**.
+2. Platform: **Website**. Domain: `sina-med.github.io`. Checkbox challenge: off (score based).
+3. Copy the key **ID** (the site key). It is public.
 
 ## 2. Register the website in Firebase
 
-1. Firebase console → **App Check** → **Apps** → your web app → **reCAPTCHA** (v3).
-2. Paste the **secret key**, save.
+1. Firebase console → **App Check** → **Apps** → the web app used by `js/community.js` → **Fraud Defense**.
+2. Paste the key ID, save.
 
 ## 3. Put the site key in the code
 
@@ -25,7 +27,7 @@ In `js/community.js`, near the top:
 var APPCHECK_SITE_KEY = "";
 ```
 
-Paste the **site key** between the quotes (it is public, like the Firebase config). Raise the cache number in
+Paste the **Fraud Defense key ID** between the quotes. The code uses `ReCaptchaEnterpriseProvider` (it is public, like the Firebase config). Raise the cache number in
 `sw.js`, then commit, open a pull request and merge as usual.
 
 ## 4. Watch, then enforce

@@ -1533,7 +1533,7 @@
     /* not-asked first, oldest-asked next, and each chosen lecture gets its fair share of the quiz */
     var a = store.get("sina:asked", {}), by = {}, ids = [], quota = {}, given = 0, rem = [], out = [];
     want = Math.min(want, pool.length);
-    pool.forEach(function (q) { var id = q._lid || "x"; if (!by[id]) { by[id] = []; ids.push(id); } by[id].push(q); });
+    pool.forEach(function (q) { var id = q._lid || q._vl || "x"; if (!by[id]) { by[id] = []; ids.push(id); } by[id].push(q); });
     ids.forEach(function (id) {
       by[id] = shuffle(by[id]).sort(function (x, y) { return (a[x._k || qKey(x)] || 0) - (a[y._k || qKey(y)] || 0); });
       var x = want * by[id].length / pool.length; quota[id] = Math.floor(x); given += quota[id]; rem.push({ id: id, r: x - quota[id] });
@@ -1590,7 +1590,7 @@
         '<p class="pq-k">How many</p>' + seg("count", [["10", "10"], ["20", "20"], ["40", "40"], ["all", "All"]], count) +
         '<p class="pq-k">Mode</p>' + seg("mode", [["practice", "Practice"], ["exam", "Exam"]], mode) +
         '<button class="btn primary pq-go" id="qstart" type="button">Start</button><p class="pq-hint" id="pq-hint" role="status"></p>' +
-        '<div class="pq-more"><button type="button" class="pq-link" id="qmiss" hidden></button>' + (hasSpot ? '<button type="button" class="pq-link" id="qspot">Spotter: tap the structure</button>' : "") + (hasCase ? '<button type="button" class="pq-link" id="qcase">Clinical cases</button>' : "") + '<button type="button" class="pq-link" data-q="none">Clear selection</button></div></aside></div>' +
+        '<div class="pq-more"><button type="button" class="pq-link" id="qmiss" hidden></button>' + (hasSpot ? '<button type="button" class="pq-link" id="qspot">Spotter: tap the structure</button>' : "") + (hasCase ? '<button type="button" class="pq-link" id="qcase">Clinical cases</button><p class="pq-hint pq-vb" id="pq-vb"></p>' : "") + '<button type="button" class="pq-link" data-q="none">Clear selection</button></div></aside></div>' +
         '<div class="pq-bar"><span class="pq-bt" id="pq-bt"></span><button class="btn primary" id="pq-open" type="button">Start</button></div><div class="pq-scrim" id="pq-scrim" hidden></div>';
       p.innerHTML = h;
       var boxes = p.querySelectorAll(".lchk"), panel = p.querySelector("#pq-panel"), grid = p.querySelector(".pq-grid"), scrim = p.querySelector("#pq-scrim"), hint = p.querySelector("#pq-hint");
@@ -1614,7 +1614,10 @@
         p.querySelector("#pq-bt").textContent = picked.length ? picked.length + " lecture" + (picked.length > 1 ? "s" : "") + " · " + (which === "all" ? n : avail) + " questions" : "No lecture picked";
         var nm = picked.length ? missedDue(picked, lecQs).length : 0, qm = q$("#qmiss"); qm.hidden = !nm; qm.textContent = "Review missed (" + nm + ")";
         var qs2 = q$("#qspot"); if (qs2) qs2.hidden = !spotTasks(picked).length;
-        var qc2 = q$("#qcase"); if (qc2) qc2.hidden = !casesOf(picked).length;
+        var qc2 = q$("#qcase"), cpk = casesOf(picked), vbk = cpk.filter(function (c) { return S.vbank && S.vbank.indexOf(c) > -1; });
+        if (qc2) { qc2.hidden = !cpk.length; qc2.textContent = vbk.length ? "Clinical case block (" + Math.min(40, vbk.length) + " of " + vbk.length + ")" : "Clinical cases"; }
+        var vbp = q$("#pq-vb"); if (vbp) { var vst = store.get("sina:vb", {}), dn = 0, rt0 = 0; vbk.forEach(function (c) { var e = vst[c.id]; if (e) { dn++; rt0 += e[0]; } });
+          vbp.textContent = vbk.length ? "Case bank: " + dn + " of " + vbk.length + " done" + (dn ? ", " + Math.round(rt0 / dn * 100) + "% right the first time" : "") : ""; vbp.hidden = !vbk.length; }
         hint.textContent = "";
       }
       /* on a phone the sheet is moved to <body> while open, so it sits above the header and tab bar; dock() puts it back */
@@ -1679,11 +1682,15 @@
     }
     function startCases() {
       store.set(key, picked);
-      var pool = [];
-      shuffle(casesOf(picked)).forEach(function (c) {
+      var pool = [], vbs = [], cs = casesOf(picked);
+      shuffle(cs).forEach(function (c) {
+        if (c.qs.length === 1 && S.vbank && S.vbank.indexOf(c) > -1) { vbs.push(c); return; }
         c.qs.forEach(function (q, j) { var d = shuffleQ(q); d.case = { id: c.id, title: c.title, stem: c.stem, img: c.img, n: j + 1, of: c.qs.length, src: c.source, dx: c.dx }; d._from = lectureTitle(c.lecs[0]); pool.push(d); });
       });
-      p.innerHTML = '<div class="quiz-top"><button class="btn small-btn" id="qback" type="button">&larr; Change lectures</button><span class="meta">Clinical cases</span></div><div id="quiz"></div>';
+      /* the bank: a block of up to 40 vignettes, not seen first, each lecture getting its fair share */
+      var vq = vbs.map(function (c) { var q = c.qs[0], d = {}; for (var k in q) d[k] = q[k]; d._k = qKey(q); d._vl = c.lecs[0]; d.case = { id: c.id, v: 1, teach: !!c.teach, title: c.title, stem: c.stem, img: c.img, n: 1, of: 1, src: c.source, dx: c.dx }; d._from = lectureTitle(c.lecs[0]); return d; });
+      if (vq.length) pool = pickFresh(vq, 40).map(shuffleQ).concat(pool);
+      p.innerHTML = '<div class="quiz-top"><button class="btn small-btn" id="qback" type="button">&larr; Change lectures</button><span class="meta">' + (vq.length ? "Clinical case block, " + pool.length + " questions" : "Clinical cases") + '</span></div><div id="quiz"></div>';
       p.querySelector("#qback").addEventListener("click", picker);
       /* the same type menu as the practice set, so a student can switch back to the lecture questions */
       var cqt = p.querySelector(".quiz-top"), csel = document.createElement("select");
@@ -3583,6 +3590,8 @@
   function trackAnswer(q, src, ok) {
     if (/^mix:[^:+]+:smart$/.test(src)) return; /* Smart MCQ beta sessions keep their own local history: never touch synced progress */
     var k = q._k || qKey(q), lid = q._lid || src;
+    if (q.case && q.case.v) { var vb = store.get("sina:vb", {}), e0 = vb[q.case.id]; vb[q.case.id] = e0 ? [e0[0], ok ? 1 : 0, e0[2] + 1, q._vl] : [ok ? 1 : 0, ok ? 1 : 0, 1, q._vl]; store.set("sina:vb", vb); lid = "";
+      var asked0 = store.get("sina:asked", {}); asked0[k] = dayNo(); store.set("sina:asked", asked0); return; }
     var asked = store.get("sina:asked", {}); asked[k] = dayNo(); store.set("sina:asked", asked);
     if (!lid || /^mix:|^mistakes/.test(lid)) return;
     var st = store.get("sina:stats", {}), e = st[lid] || (st[lid] = [0, 0]); e[0]++; if (ok) e[1]++; store.set("sina:stats", st);
@@ -4112,7 +4121,13 @@
   }
 
   /* a picture that belongs to the question itself (graph, table, screenshot from a paper) */
-  function casesOf(ids) { return (S.cases || []).filter(function (c) { return c.lecs.some(function (l) { return ids.indexOf(l) > -1; }); }); }
+  /* clinical cases: the one-vignette bank (S.vbank) replaces the older story-plus-questions cases subject by subject */
+  function casesOf(ids) {
+    var hit = function (c) { return c.lecs.some(function (l) { return ids.indexOf(l) > -1; }); };
+    var vb = (S.vbank || []).filter(hit), subj = {};
+    vb.forEach(function (c) { subj[c.subject] = 1; });
+    return vb.concat((S.cases || []).filter(function (c) { return hit(c) && !subj[c.subject]; }));
+  }
   /* case questions with several numbers: show the patient's values as a small chart above the question, so they are easy to read */
   function chartHTML(q) {
     var c = q.chart; if (!c) return "";
@@ -4143,9 +4158,10 @@
   }
   function caseHTML(q) {
     var c = q.case; if (!c) return "";
-    return '<div class="case-box"><p class="case-h"><span>' + esc(c.title) + "</span><span>" + c.n + " of " + c.of + '</span></p><p class="case-stem">' + esc(c.stem) + "</p>" +
-      (c.src ? '<p class="case-real">A real patient, published in ' + esc(c.src.pub || "a medical journal") + ". The article and the diagnosis come after the last question.</p>" : "") +
-      '<figure class="qimg case-img"><img src="' + esc(c.img || "files/cases/" + c.id + ".jpg") + '" alt="Picture for this case" loading="lazy" data-fail="parent"><figcaption>Tap the picture to enlarge it.</figcaption></figure></div>';
+    return '<div class="case-box"><p class="case-h"><span>' + esc(c.title) + "</span>" + (c.of > 1 ? "<span>" + c.n + " of " + c.of + "</span>" : "") + '</p><p class="case-stem">' + esc(c.stem) + "</p>" +
+      (c.src ? '<p class="case-real">A real patient, published in ' + esc(c.src.pub || "a medical journal") + (c.of > 1 ? ". The article and the diagnosis come after the last question.</p>" : ". The article and the diagnosis appear after you answer.</p>") : "") +
+      (c.teach ? '<p class="case-real case-teach">Teaching case, built from your lectures.</p>' : "") +
+      (c.v && !c.img ? "" : '<figure class="qimg case-img"><img src="' + esc(c.img || "files/cases/" + c.id + ".jpg") + '" alt="Picture for this case" loading="lazy" data-fail="parent"><figcaption>Tap the picture to enlarge it.</figcaption></figure>') + "</div>";
   }
   function qimgHTML(q) {
     return [].concat(q.img).map(function (src) { return '<figure class="qimg"><img src="' + esc(src) + '" alt="Picture for this question" loading="lazy"><figcaption>Tap the picture to enlarge it.</figcaption></figure>'; }).join("");

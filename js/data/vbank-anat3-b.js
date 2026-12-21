@@ -68,7 +68,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "options": [
      "The optic disc, where the optic nerve fibres leave and there are no photoreceptors",
      "The macula, which lacks blood vessels and so cannot keep its photoreceptors alive",
-     "The ora serrata, where the light receptive neural layer of the retina comes to an end",
+     "The ora serrata, where the light receptive neural layer of the retina ends",
      "The fovea, where the cones are packed so tightly that there is no room for rods"
     ],
     "why": "The blind spot is the optic disc, the place in the fundus where the sensory fibres of the optic nerve meet the eyeball. The slide says they enter there, and they are the axons of the ganglion cells, which run out of the eye at the disc to form the optic nerve. The disc has no photoreceptors, so light falling on it is not detected. Papilloedema is swelling of the disc from raised intracranial pressure, which reaches the disc through the cerebrospinal fluid in the subarachnoid space around the optic nerve, so the swollen disc and the blind spot both grow.",
@@ -129,7 +129,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "Which visual field loss is expected from this infarct?",
     "options": [
      "Loss of the left half of the visual field in both eyes",
-     "Loss of the outer, temporal half of the field in both eyes",
+     "Loss of the temporal half of the field in both eyes",
      "Loss of the whole visual field of the left eye only",
      "Loss of the right half of the visual field in both eyes"
     ],
@@ -985,7 +985,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "options": [
      "Neither eye blinks, as the right trigeminal nerve cannot carry the touch",
      "Only the left eye blinks, as the right facial nerve cannot close the eye",
-     "Only the right eye fails to blink, as the trigeminal nerve closes the lids",
+     "Only the right eye stays open, as the trigeminal nerve closes the lids",
      "Both eyes blink, as the touch is carried by the intact facial nerve"
     ],
     "why": "The afferent limb of the corneal reflex is the ophthalmic branch of the trigeminal nerve, which carries the touch to the spinal nucleus of the trigeminal. From there the signal reaches the facial motor nuclei on both sides, and the facial nerves close both eyes through the orbicularis oculi. With the right trigeminal ganglion blocked, the touch on the right cornea does not reach the brainstem, so neither eye blinks, while a touch on the left cornea would still close both.",

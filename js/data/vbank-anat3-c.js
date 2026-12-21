@@ -348,7 +348,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Inflammation of the optic nerve from an autoimmune attack swells the disc",
      "A blocked central retinal artery makes the nerve fibres at the disc swell",
      "Aqueous fluid trapped by a closed drainage angle pushes back on the disc",
-     "Pressure in the fluid around the brain is passed along to the optic disc"
+     "Pressure in the fluid around the brain is passed on to the optic disc"
     ],
     "why": "Papilloedema is optic disc swelling secondary to raised intracranial pressure. The optic nerve is surrounded by a sheath containing cerebrospinal fluid that is continuous with the fluid around the brain, so a high pressure, here an opening pressure of 600 mm H2O, is carried forward to the disc and makes it bulge. The widened optic nerve sheaths on MRI show this fluid under pressure.",
     "notes": [

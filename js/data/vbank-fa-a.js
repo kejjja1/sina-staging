@@ -186,45 +186,30 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 31-year-old man is brought in after a high-speed motorcycle collision. He is tachycardic and hypotensive, with a Glasgow Coma Scale score of 11.",
   "qs": [
    {
-    "q": "At the scene, a first responder would begin with the airway step of the primary survey. Which approach fits the lecture for this man?",
+    "q": "At the scene, how does the lecture's first aid algorithm have a first responder position him while his airway and breathing are checked?",
     "options": [
-     "Keep his head and neck still and, if needed, open his airway with a head tilt and chin lift",
-     "Sit him up so that he can breathe more easily and protect his own airway",
      "Turn him onto his side in the recovery position so that his airway stays clear",
-     "Keep his head and neck still and, if needed, open his airway with a jaw thrust"
+     "Sit him up so that he can breathe more easily and protect his own airway",
+     "Roll him onto his side while a second rescuer holds his head in line with his body",
+     "Keep him lying on his back and hold his head and neck still with both hands"
     ],
-    "why": "For the airway, the lecture asks whether the person has had major trauma and says to consider a cervical spine injury, not to move him unless the place is unsafe, and to restrict spinal motion. A road traffic accident is one of the mechanisms that should make you suspect a cervical spine injury. The jaw thrust lifts the jaw without tilting the head back, so it opens the airway while the neck stays still.",
+    "why": "A road traffic accident is one of the mechanisms that should make you suspect a cervical spine injury. For the airway, the lecture says to consider a cervical spine injury after major trauma, not to move the person unless the place is unsafe, and to restrict spinal motion. Its first aid algorithm then splits on signs of trauma: without them the person goes into the recovery position, and with them the rescuer considers manual cervical stabilisation and keeps the person supine. Beyond the course: if his airway needs opening, the jaw thrust is preferred after a possible neck injury because it does not tilt the head back.",
     "notes": [
-     "The head tilt bends the neck back, which the lecture's cervical spinal motion restriction avoids after major trauma. The jaw thrust opens the airway without moving the neck.",
-     "Sitting him up moves the spine, and the lecture says not to move a trauma victim unless the scene is unsafe.",
      "The lecture's algorithm uses the recovery position when there are no signs of trauma. With trauma it keeps the person supine with manual cervical stabilisation.",
+     "Sitting him up moves the spine, and the lecture says not to move a trauma victim unless the scene is unsafe. With trauma it keeps the person supine.",
+     "Holding the head in line does not change the algorithm: with signs of trauma the person stays supine, and the lecture says not to move him unless the place is unsafe.",
      ""
     ],
     "slides": [
-     {
-      "src": "files/slides/fa-protection/20.jpg",
-      "lec": "Protection and alert",
-      "n": 20
-     },
      {
       "src": "files/slides/fa-protection/19.jpg",
       "lec": "Protection and alert",
       "n": 19
      },
      {
-      "src": "files/slides/fa-protection/28.jpg",
+      "src": "files/slides/fa-protection/20.jpg",
       "lec": "Protection and alert",
-      "n": 28
-     },
-     {
-      "src": "files/slides/fa-protection/30.jpg",
-      "lec": "Protection and alert",
-      "n": 30
-     },
-     {
-      "src": "files/slides/fa-protection/27.jpg",
-      "lec": "Protection and alert",
-      "n": 27
+      "n": 20
      },
      {
       "src": "files/slides/fa-trauma-burns/06.jpg",
@@ -239,7 +224,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Open Book Pelvic Fracture",
    "j": "Assaf S, Ghanem G. Journal of Education and Teaching in Emergency Medicine, 2017",
    "pub": "the Journal of Education and Teaching in Emergency Medicine, 2017",
-   "u": "https://escholarship.org/content/qt4xb1g933/qt4xb1g933.pdf"
+   "u": "https://jetem.org/open_book_pelvic_fracture/"
   },
   "dx": "Open book pelvic fracture with pubic symphysis dislocation and sacroiliac diastasis after a high-speed motorcycle collision. A pelvic binder improved the widening of the symphysis, and he later had fixation of the posterior ring and of the symphysis."
  },
@@ -291,7 +276,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Bilateral Cervical Facet Dislocation Due to Catastrophic Shallow Water Diving: A Case Report",
    "j": "Norisyam Y et al. Cureus, 2023",
    "pub": "Cureus, 2023",
-   "u": "https://assets.cureus.com/uploads/case_report/pdf/203852/20231115-17907-130vtcs.pdf"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10722344/"
   },
   "dx": "Bilateral C4/C5 facet dislocation with cord oedema and spinal shock after diving into shallow water, evolving to an incomplete central cord syndrome. After traction and C4 to C7 fusion he walked independently at six months. Spinal shock and cord syndromes are beyond the course."
  },
@@ -420,7 +405,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "The lecture asks for as few interruptions as possible. Continuous compressions have no pauses for breathing checks.",
      "",
      "The lecture sets the rate at 100 to 120 a minute. Slower compressions move less blood.",
-     "The lecture says to start CPR if there is any doubt, and that the call-taker helps while CPR goes on, not before it starts."
+     "The lecture says that if there is any doubt she should assume cardiac arrest and start CPR. The call-taker can help her, but she does not wait for a confirmation before she starts compressions."
     ],
     "slides": [
      {
@@ -571,17 +556,17 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "For the person who finds her during such an episode, what does the lecture teach?",
     "options": [
-     "Seizure-like movements can start a cardiac arrest, so she presses on the chest at once even while the jerking goes on",
-     "Seizure-like movements point to epilepsy, so once they stop she turns her onto her side and lets her sleep it off",
-     "Seizure-like movements can start an arrest, so once they stop she checks breathing and starts CPR if abnormal",
-     "Seizure-like movements point to epilepsy, so she waits for it to pass before calling, as most stop within ten minutes"
+     "Seizure-like movements can occur at the onset of a cardiac arrest, so the rescuer presses on the chest at once",
+     "Seizure-like movements point to epilepsy, so once they stop the rescuer turns her onto her side to sleep it off",
+     "Seizure-like movements can occur at the onset of a cardiac arrest, so once they stop the rescuer checks breathing",
+     "Seizure-like movements point to epilepsy, so the rescuer waits for them to pass before calling for help"
     ],
     "why": "The lecture warns that a short period of seizure-like activity may occur at the onset of cardiac arrest, and that once it stops you assess breathing. Anyone unresponsive with abnormal breathing is assumed to be in cardiac arrest, and in doubt you start CPR. Her event monitor recorded six minutes of polymorphic ventricular tachycardia during this episode, and a bystander gave CPR.",
     "notes": [
      "The lecture assesses breathing once the seizure-like activity stops, then starts CPR if breathing is absent or abnormal.",
      "Turning her on her side without checking breathing misses an arrest. The lecture says to assess breathing once the movements stop.",
      "",
-     "The lecture says to call the emergency number without delay for anyone unresponsive. Waiting delays both the call and CPR."
+     "The lecture says to call the emergency number without delay for anyone who is unresponsive. Waiting delays both the call and CPR."
     ],
     "slides": [
      {
@@ -822,17 +807,17 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "An 84-year-old man shows signs of choking while eating a large piece of steak, about 10 cm long, at a restaurant. He cannot stand, so a bystander gives him abdominal thrusts while he is seated. Several attempts fail to dislodge the steak, and his family later say more than ten thrusts were given.",
   "qs": [
    {
-    "q": "While he is still conscious and the thrusts are failing, what does the lecture's choking algorithm have the rescuer do?",
+    "q": "Suppose that, while he is still conscious and the thrusts are failing, his cough is ineffective. What does the lecture's choking algorithm have the rescuer do?",
     "options": [
      "Keep giving abdominal thrusts alone, harder each time, until the object comes out",
-     "Stop the thrusts and encourage him to cough, then wait for the ambulance to arrive",
+     "Lay him on the floor and start CPR, since the thrusts have failed to clear the airway",
      "Stop the thrusts and sweep deep into his throat with two fingers to hook the food out",
      "Alternate five back blows with five abdominal thrusts until the object comes out"
     ],
-    "why": "Failed thrusts in a man who is still conscious mean a severe obstruction with an ineffective cough. For that, the lecture's algorithm gives 5 back blows and 5 abdominal thrusts, and the back blows go between the shoulder blades, more effective with the victim bent forward. Current guidance gives the same cycle of up to 5 back blows and up to 5 abdominal thrusts. In the report he became unresponsive, apnoeic and pulseless before the ambulance arrived.",
+    "why": "An ineffective cough marks a severe obstruction, and he is still conscious. For that, the lecture's algorithm gives 5 back blows and 5 abdominal thrusts, and the back blows go between the shoulder blades, more effective with the victim bent forward. Current guidance gives the same cycle of up to 5 back blows and up to 5 abdominal thrusts. In the report he became unresponsive, apnoeic and pulseless before the ambulance arrived.",
     "notes": [
      "The algorithm does not repeat thrusts alone. It alternates 5 back blows with 5 abdominal thrusts.",
-     "Encouraging a cough is for a mild obstruction with an effective cough. Failing thrusts mean a severe obstruction that needs back blows and thrusts.",
+     "The algorithm starts CPR when a severe obstruction leaves the person unconscious. While he is still conscious it gives 5 back blows and 5 abdominal thrusts.",
      "The lecture removes only visible material, with care not to force it deeper. A blind deep sweep can push the food farther in.",
      ""
     ],
@@ -881,11 +866,11 @@ SINA.vbank = (SINA.vbank || []).concat([
      "The distance from the wound, so every team knows whether to move it nearer the heart",
      "The time it was applied, so every team knows how long the limb has gone without flow"
     ],
-    "why": "A tourniquet stops all blood flow beyond it, so the limb below is without blood for as long as it stays on. The lecture asks you to note the time the tourniquet was applied. His tourniquets stayed on for more than 17 hours, and he lost the leg above the knee. Current guidance, such as the American Red Cross, also leaves the tourniquet in place and never has the first aider loosen it: https://www.redcross.org/take-a-class/resources/articles/how-to-apply-a-tourniquet.",
+    "why": "A tourniquet stops all blood flow beyond it, so the limb below is without blood for as long as it stays on. The lecture asks you to note the time the tourniquet was applied. His tourniquets stayed on for more than 17 hours, and he lost the leg above the knee. Beyond the course: current guidance, such as the American Red Cross, leaves the tourniquet in place once it is on and never has the first aider loosen it, unlike the lecture's slide on loosening it after 60 minutes: https://www.redcross.org/take-a-class/resources/articles/how-to-apply-a-tourniquet.",
     "notes": [
      "The lecture asks for a wide band from the start. The detail it asks you to record is the time of application.",
      "Blood pressure is checked in the primary survey, but the slide on applying a tourniquet asks for the time it was put on.",
-     "The lecture places the band as close above the wound as possible and does not move it. It asks you to record the time.",
+     "The lecture places the band as close above the wound as possible. The detail it asks you to record is the time of application.",
      ""
     ],
     "slides": [
@@ -964,7 +949,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Open Book Pelvic Fracture",
    "j": "Assaf S, Ghanem G. Journal of Education and Teaching in Emergency Medicine, 2017",
    "pub": "the Journal of Education and Teaching in Emergency Medicine, 2017",
-   "u": "https://escholarship.org/content/qt4xb1g933/qt4xb1g933.pdf"
+   "u": "https://jetem.org/open_book_pelvic_fracture/"
   },
   "dx": "Open book pelvic fracture with pubic symphysis dislocation and sacroiliac diastasis after a high-speed motorcycle collision. A pelvic binder improved the widening of the symphysis, and he later had fixation of the posterior ring and of the symphysis."
  },
@@ -1078,7 +1063,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "fa-bleeding"
   ],
   "title": "A deep gash in the thigh",
-  "stem": "A 40-year-old carpenter slips with a power saw and opens a deep, gaping wound in the side of his thigh. Dark blood keeps welling up from deep in the wound. A gauze pad pressed flat on top of the wound soaks through at once.",
+  "stem": "A 40-year-old carpenter slips with a power saw and opens a deep, gaping wound in the side of his thigh. Dark blood keeps welling up from deep in the wound.",
   "qs": [
    {
     "q": "How does the lecture show gauze being used to control this bleeding?",
@@ -1091,8 +1076,8 @@ SINA.vbank = (SINA.vbank || []).concat([
     "why": "Care for bleeding starts with a dressing and pressure, and a deep, gaping wound may need wound packing. The lecture's drawings show the gauze pushed into the wound cavity down to the bleeding vessel, marked correct, and a pad pressed flat on the surface over a deep bleeding point, marked wrong. Pressure on the surface alone does not reach a vessel bleeding deep in the wound, and the packing must then be held under pressure.",
     "notes": [
      "",
-     "A flat pad does not reach the deep bleeding point, and swapping it each time it soaks gives no steady pressure.",
-     "Packing into the cavity is right, but it works by steady pressure on the bleeding point. Pulling it out each time it soaks restarts the bleeding.",
+     "A flat pad does not reach the deep bleeding point, as the lecture's drawing marked wrong shows, and swapping it each time it soaks gives no steady pressure.",
+     "Packing into the cavity is right, but it works by steady pressure on the bleeding point, as the second drawing on slide 07 shows. Beyond the course: pulling soaked gauze out disturbs the clot and restarts the bleeding.",
      "A flat pad on the surface is the drawing the lecture marks wrong for a deep wound, because the pressure does not reach the bleeding point."
     ],
     "slides": [
@@ -1160,7 +1145,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Bilateral Cervical Facet Dislocation Due to Catastrophic Shallow Water Diving: A Case Report",
    "j": "Norisyam Y et al. Cureus, 2023",
    "pub": "Cureus, 2023",
-   "u": "https://assets.cureus.com/uploads/case_report/pdf/203852/20231115-17907-130vtcs.pdf"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10722344/"
   },
   "dx": "Bilateral C4/C5 facet dislocation with cord oedema and spinal shock after diving into shallow water, evolving to an incomplete central cord syndrome. After traction and C4 to C7 fusion he walked independently at six months. Spinal shock and cord syndromes are beyond the course."
  },
@@ -1213,7 +1198,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "fa-trauma-burns"
   ],
   "title": "A stone from the beach",
-  "stem": "A 40-year-old woman and her 7-year-old daughter collect stones on a beach. At home, the daughter rinses them under the tap and wraps one in a wet paper towel. When the mother unwraps it, the stone gives off white smoke and bursts into flame, burning her hands. She drops it, and it burns her right calf and sets fire to her sock. The stone is later found to carry white phosphorus.",
+  "stem": "A 40-year-old woman and her 7-year-old daughter collect stones on a beach. At home, the daughter rinses them under the tap and wraps one in a paper towel. When the mother unwraps it, the stone gives off white smoke and bursts into flame, burning her hands. She drops it, and it burns her right calf and sets fire to her sock. The stone is later found to carry white phosphorus.",
   "qs": [
    {
     "q": "How should any phosphorus particles left on her skin be handled, according to the lecture?",
@@ -1223,7 +1208,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Neutralised with an alkali to stop the reaction",
      "Covered with a dry dressing to keep the air off"
     ],
-    "why": "The lecture says phosphorus ignites on contact with air, so any phosphorus still in contact with the skin is kept covered with water, and embedded particles can be found with ultraviolet light. It also warns against neutralising agents, which can generate heat and worsen the injury. Her stone stayed inert while wrapped in a wet towel and ignited once it met the air.",
+    "why": "The lecture says phosphorus ignites on contact with air, so any phosphorus still in contact with the skin is kept covered with water, and embedded particles can be found with ultraviolet light. It also warns against neutralising agents, which can generate heat and worsen the injury. Her stone had stayed inert while wrapped in a wet towel and ignited once it met the air.",
     "notes": [
      "Dry particles exposed to air can reignite while being brushed. The lecture keeps them covered with water.",
      "",
@@ -1359,17 +1344,17 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "What does the lecture tell the rescuers to do?",
     "options": [
-     "Stop the removal, since this is an absolute contraindication, and keep his head in line",
-     "Tilt the helmet forward over his nose, then lift it straight off his head",
-     "Finish the removal quickly, since a full-face helmet blocks any check of his airway",
-     "Pull the helmet off in one firm movement to shorten the time his neck is moved"
+     "Stop the removal, since this is an absolute contraindication, and keep his head and neck in line",
+     "Continue, expanding the helmet sideways to clear his ears while the second rescuer holds his neck in line",
+     "Pause until the tingling settles, then finish the removal with his head and neck held in line",
+     "Continue, tilting the helmet backward over his nose, since a full-face helmet blocks any check of his airway"
     ],
     "why": "Motorcycle helmets are normally removed in the prehospital setting, because a full-face guard hides the airway and the head and neck. But the lecture lists neck pain or paresthesias brought on by the procedure as an absolute contraindication to removal. The rescuers stop and keep in-line immobilisation of his head and neck.",
     "notes": [
      "",
-     "To clear the nose, the lecture tilts the helmet backward, not forward. And here the removal must stop altogether.",
-     "The airway problem is the usual reason to remove the helmet, but neck pain or paresthesias during removal are an absolute contraindication.",
-     "The lecture removes a helmet slowly, expanding it to clear the ears while a second rescuer holds the neck in line. Here it must stop."
+     "This is the lecture's technique for a normal removal, but neck pain or paresthesias during the procedure are an absolute contraindication, so the removal must stop.",
+     "Neck pain or paresthesias brought on by the procedure are an absolute contraindication to removal, not a reason to pause and try again.",
+     "Tilting the helmet backward is how the lecture clears the nose, and the airway is the usual reason to remove it. Here the contraindication means the removal must stop."
     ],
     "slides": [
      {
@@ -1391,6 +1376,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/fa-trauma-burns/21.jpg",
       "lec": "Trauma injuries and burns",
       "n": 21
+     },
+     {
+      "src": "files/slides/fa-trauma-burns/23.jpg",
+      "lec": "Trauma injuries and burns",
+      "n": 23
      }
     ],
     "answer": 0

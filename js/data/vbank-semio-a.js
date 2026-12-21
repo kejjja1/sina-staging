@@ -6,7 +6,7 @@ SINA.vbank = (SINA.vbank || []).concat([
   "lecs": [
    "semio-resp-symptoms"
   ],
-  "title": "Blood that was not from the stomach",
+  "title": "A housewife who brought up blood",
   "stem": "A 38-year-old housewife from a village in Giza, Egypt, who has contact with cattle and sheep, comes in reporting that she has vomited blood. She has no melena and is haemodynamically stable, and an urgent gastroscopy shows only mild antral gastritis with no sign of recent bleeding, as it did after two similar episodes seven months earlier. On closer questioning, the blood was bright red and contained no food particles. Eleven months ago she had stabbing left inframammary chest pain that increased with breathing, with fever and rigors, followed by a cough with large amounts of yellowish, foul-smelling sputum.",
   "qs": [
    {
@@ -67,7 +67,7 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 38-year-old woman from a village in Giza, Egypt, who has contact with cattle and sheep, had acute stabbing left inframammary chest pain that increased with breathing, with fever and rigors. Since then she has had a cough with a large amount of yellowish, foul-smelling sputum, which increases when she lies on her right side, and dyspnoea on exertion. Antibiotics give her only partial relief.",
   "qs": [
    {
-    "q": "Which feature of her sputum points to the type of germ involved, and which type is it?",
+    "q": "Which feature of her sputum points to a type of germ, and which type does it suggest?",
     "options": [
      "Its foul odour, pointing to tuberculosis",
      "Its foul odour, pointing to anaerobic germs",
@@ -116,7 +116,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-resp-symptoms"
   ],
   "title": "Watery fluid after a coughing fit",
-  "stem": "A 59-year-old woman who grew up in a rural community in northern Greece in close contact with dogs has had about 10 days of fever and intermittent cough that did not improve with oseltamivir, azithromycin and then moxifloxacin. Her temperature is 38.5 °C, her respiratory rate 16 per minute, and percussion is dull over the midpoint of the right lung. Her eosinophil count is 480 per µL. On her second day in hospital, after a brief episode of intense coughing, she brings up a large amount of watery fluid containing rounded membranes and blood droplets.",
+  "stem": "A 59-year-old woman who grew up in a rural community in northern Greece in close contact with dogs has had about 10 days of fever and intermittent cough that did not improve with oseltamivir, azithromycin and then moxifloxacin. Her temperature is 38.5 °C, and her respiratory rate 16 per minute. Dullness is noted over the midpoint of the right lung, with normal breath sounds. Her eosinophil count is 480 per µL. On her second day in hospital, after a brief episode of intense coughing, she brings up a large amount of watery fluid containing rounded membranes and blood droplets.",
   "qs": [
    {
     "q": "What does the course call this event, and which cause does the clear fluid point to?",
@@ -177,23 +177,23 @@ SINA.vbank = (SINA.vbank || []).concat([
   "lecs": [
    "semio-resp-symptoms"
   ],
-  "title": "Pain every time he coughs",
-  "stem": "A 50-year-old man who has smoked one pack a day for 10 years had about a week of bronchitis roughly three months ago, followed by a constant dry cough since then. For two and a half months he has had chest pain brought on by coughing, sneezing or laughing, with tenderness mainly along the midaxillary line. He has no history of chest trauma, and there are no crackles or wheeze. Imaging shows six fractures in five ribs on both sides, and no malignancy is found on work-up.",
+  "title": "A smoker with chest wall pain",
+  "stem": "A 50-year-old man who has smoked one pack a day for 10 years had about a week of bronchitis roughly three months ago, followed by a constant dry cough since then. For two and a half months he has had chest pain brought on by coughing, sneezing or laughing, with tenderness mainly along the midaxillary line. He has no history of chest trauma, and there are no crackles or wheeze. Imaging shows six fractures in five ribs on both sides.",
   "qs": [
    {
-    "q": "How does the course classify his cough, and how did it produce these lesions?",
+    "q": "How does the course classify his cough, and how were these lesions most likely produced?",
     "options": [
      "Subacute cough, through thoracic hyperpressure during coughing",
      "Subacute cough, through bone lysis from a tumour",
      "Chronic cough, through thoracic hyperpressure during coughing",
      "Chronic cough, through bone lysis from a tumour"
     ],
-    "why": "A cough lasting more than 8 weeks is chronic, and his has lasted about three months. The course lists rib fracture among the mechanical complications of cough, caused by the rise in thoracic and blood pressure with each effort. His pain, brought on by coughing and with local tenderness, is of parietal, costal origin.",
+    "why": "A cough lasting more than 8 weeks is chronic, and his has lasted about three months. The course lists rib fracture among the mechanical complications of cough, caused by the rise in thoracic and blood pressure with each effort. His pain, brought on by coughing and with local tenderness, is of parietal, costal origin. His work-up found no malignancy.",
     "notes": [
      "Subacute cough lasts 3 to 8 weeks. His has lasted about three months, more than 8 weeks.",
-     "His cough has lasted more than 8 weeks, so it is chronic, and no malignancy was found to explain bone lysis.",
+     "His cough has lasted more than 8 weeks, so it is chronic, and the course lists rib fracture as a mechanical complication of cough. His work-up found no malignancy.",
      "",
-     "The duration is right, but no malignancy was found, and the fractures followed months of coughing on both sides of the chest."
+     "The duration is right, but the course lists rib fracture among the mechanical complications of cough, and his fractures appeared on both sides after months of coughing, with pain brought on by each cough. His work-up found no malignancy."
     ],
     "slides": [
      {
@@ -238,14 +238,14 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Fluid leaking from the alveolar capillaries",
      "Gastric acid reaching the airways at night",
      "Cilia that fail to propel mucus up the airways",
-     "Mucus overproduction driven by tobacco smoke"
+     "Secretions overproduced in an allergic asthma"
     ],
-    "why": "A heart on the right, chronic sinusitis and more than ten years of productive cough together suggest Kartagener syndrome. The course lists Kartagener syndrome and primary ciliary dyskinesia among the congenital diseases that reduce mucociliary clearance. When the cilia do not beat in a coordinated way, mucus with trapped microbes is not propelled up and out, so secretions stagnate and infections recur.",
+    "why": "A heart on the right, chronic sinusitis and more than ten years of productive cough together suggest Kartagener syndrome. The course lists Kartagener syndrome and primary ciliary dyskinesia among the congenital diseases that reduce mucociliary clearance. When the cilia do not beat in a coordinated way, mucus with trapped microbes is not propelled up and out, so secretions stagnate and infections recur. That Kartagener syndrome combines situs inversus, chronic sinusitis and bronchiectasis is beyond the course.",
     "notes": [
      "Fluid from acute pulmonary oedema gives frothy, sometimes pink sputum, not years of purulent sputum with sinusitis.",
      "Reflux is a chemical trigger that gives a dry, often nocturnal cough in the course, not copious purulent sputum for years.",
      "",
-     "Mucociliary clearance is impaired in smokers, but he has never smoked, and smoking would not explain a heart on the right."
+     "In the course, asthma gives a dry, often nocturnal cough and pearly sputum, not years of copious purulent sputum with chronic sinusitis."
     ],
     "slides": [
      {
@@ -267,6 +267,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/semio-resp-symptoms/17.jpg",
       "lec": "Respiratory clinical symptoms",
       "n": 17
+     },
+     {
+      "src": "files/slides/semio-resp-symptoms/10.jpg",
+      "lec": "Respiratory clinical symptoms",
+      "n": 10
      }
     ],
     "answer": 2
@@ -276,7 +281,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Kartagener's syndrome: a case report",
    "j": "Tadesse A et al. Journal of Medical Case Reports, 2018",
    "pub": "the Journal of Medical Case Reports, 2018",
-   "u": "https://jmedicalcasereports.biomedcentral.com/counter/pdf/10.1186/s13256-017-1538-2.pdf"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5761107/"
   },
   "dx": "Kartagener syndrome, diagnosed on clinical and imaging findings: situs inversus, chronic sinusitis with a nasal polyp, and bronchiectasis in both lower lung fields. Ciliary and genetic tests were not done."
  },
@@ -338,20 +343,20 @@ SINA.vbank = (SINA.vbank || []).concat([
   "lecs": [
    "semio-resp-symptoms"
   ],
-  "title": "Breathless only when she sits up",
+  "title": "Low oxygen after a stroke",
   "stem": "An 86-year-old woman with hypertension and dementia is treated with fibrinolysis for a stroke. On her third day in hospital she becomes hypoxaemic on standing, and this improves when she lies on her left side. Sitting at 45° on 90% oxygen her saturation is 51%, while lying supine on 40% oxygen it is 95%. Four years earlier, during severe bleeding after a vaginal hysterectomy, she had breathlessness that worsened when she sat up.",
   "qs": [
    {
-    "q": "Which term from the course describes her breathlessness, and what defines it?",
+    "q": "Which term from the course describes her breathlessness four years earlier, and what defines it?",
     "options": [
      "Orthopnea, dyspnoea that appears on lying flat",
      "Platypnea, dyspnoea that appears on lying flat",
      "Platypnea, dyspnoea on moving from lying to upright",
      "Orthopnea, dyspnoea on moving from lying to upright"
     ],
-    "why": "Her breathing and oxygenation worsen when she sits or stands up and improve when she lies down. The course defines platypnea as dyspnoea when moving from the supine to the sitting or standing position. Orthopnoea is the reverse, a decubitus dyspnoea that appears lying down.",
+    "why": "Four years earlier her breathlessness worsened when she sat up, and now her oxygenation falls when she sits or stands up and improves when she lies down. The course defines platypnea as dyspnoea when moving from the supine to the sitting or standing position. Orthopnoea is the reverse, a decubitus dyspnoea that appears lying down.",
     "notes": [
-     "This is a correct definition of orthopnoea, but her breathing gets better, not worse, when she lies down.",
+     "This is a correct definition of orthopnoea, but her breathlessness worsened on sitting up, not on lying down.",
      "Dyspnoea on lying flat is decubitus dyspnoea, the definition of orthopnoea, not platypnea.",
      "",
      "Orthopnoea is decubitus dyspnoea. Dyspnoea on moving from lying to upright is platypnea."
@@ -375,7 +380,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Platypnea-Orthodeoxia Syndrome Secondary to Patent Foramen Ovale and Pulmonary Thromboembolism",
    "j": "Monteiro AS et al. Cureus, 2025",
    "pub": "Cureus, 2025",
-   "u": "https://assets.cureus.com/uploads/case_report/pdf/342282/20250318-731884-6mmrw4.pdf"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11915473/"
   },
   "dx": "Platypnea-orthodeoxia syndrome from a patent foramen ovale and a pulmonary embolism, with a dilated ascending aorta as a contributing factor. How a shunt through the heart lowers oxygen is beyond the course."
  },
@@ -446,7 +451,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "why": "A chronic dry cough with fine basal crackles and clubbing points to a fibrosing interstitial lung disease, a cause of chronic dry cough in the course. Fine, velcro-like crackles are typical of fibrosis, and clubbing indicates a pathology causing chronic hypoxaemia. The course places pulmonary fibrosis among the disorders of alveolar-capillary gas exchange.",
     "notes": [
      "Airway obstruction disturbs ventilation, but it would give wheeze or stridor, not fine velcro crackles with clubbing.",
-     "Coma or a brain tumour disturbs central control, but he is well and alert, and the crackles point to the lung itself.",
+     "Coma or a brain tumour disturbs central control, but nothing in his story points to the brain, and the crackles point to the lung itself.",
      "Haemoglobinopathy disturbs gas transport, but it would not produce fine crackles at the lung bases.",
      ""
     ],
@@ -484,7 +489,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Idiopathic Pulmonary Fibrosis in a Young Adult: A Rare Presentation and Management Challenges",
    "j": "Saeed S et al. Cureus, 2023",
    "pub": "Cureus, 2023",
-   "u": "https://assets.cureus.com/uploads/case_report/pdf/175033/20230806-8355-le9g4x.pdf"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10404363/"
   },
   "dx": "Idiopathic pulmonary fibrosis with a usual interstitial pneumonia pattern, confirmed on lung biopsy. Pirfenidone treatment is beyond the course."
  },
@@ -575,7 +580,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "why": "Clubbing with swollen wrists and ankles, arthralgia and periostitis of long bones is the Pierre Marie hypertrophic osteoarthropathy. The course describes it as either hereditary or paraneoplastic, and paraneoplastic means it is caused by a cancer, so when it appears for the first time in a 43-year-old the search is for an underlying cancer. A hereditary form would be expected earlier in life, which is beyond the course. Her chest CT showed a spiculated mass in the right lower lobe.",
     "notes": [
-     "The syndrome is right, but it is hereditary or paraneoplastic, not a primary joint disease, so the joints are not where the cause lies.",
+     "The syndrome is right, but the course describes it as hereditary or paraneoplastic, not as a primary joint disease, so the joints are not where the cause lies.",
      "Rheumatoid arthritis would not explain clubbing or periostitis, which together form hypertrophic osteoarthropathy.",
      "",
      "The course shows rheumatoid joint deformities at inspection, but rheumatoid arthritis does not explain clubbing with periostitis of long bones."
@@ -614,7 +619,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Hypertrophic osteoarthropathy: Uncommon presentation of lung cancer",
    "j": "Amrutha M, Rajagopal TP. Cleveland Clinic Journal of Medicine, 2017",
    "pub": "the Cleveland Clinic Journal of Medicine, 2017",
-   "u": "https://www.ccjm.org/content/84/4/270.full.pdf"
+   "u": "https://www.ccjm.org/content/84/4/270"
   },
   "dx": "Hypertrophic osteoarthropathy revealing a squamous cell carcinoma of the right lower lobe, seen as a spiculated mass on chest CT and confirmed on biopsy. Cancer treatment is beyond the course."
  },
@@ -625,7 +630,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-resp-exam",
    "semio-resp-symptoms"
   ],
-  "title": "Wheezing that was not asthma",
+  "title": "Six weeks of noisy breathing",
   "stem": "A 38-year-old woman has had six weeks of worsening shortness of breath and wheezing. In the past year she was intubated four times for seizures and respiratory distress, most recently one month ago. She is tachypnoeic and in respiratory distress but does not desaturate on room air, and inspiratory stridor is heard.",
   "qs": [
    {
@@ -695,14 +700,14 @@ SINA.vbank = (SINA.vbank || []).concat([
     "options": [
      "Enlarged lymph nodes, from an infection of the skin",
      "Enlarged lymph nodes, from an infection inside the chest",
-     "Subcutaneous emphysema, from air entering through a skin wound",
+     "Subcutaneous emphysema, from air tracking down from an infected throat",
      "Subcutaneous emphysema, from air tracking up out of the chest"
     ],
-    "why": "A crackling felt under the fingers is subcutaneous emphysema, air in the soft tissues, one of the accessory findings the course says palpation can discover. With no trauma or wound, the air must have come from inside, and imaging showed free gas in the deep neck and upper chest tissue planes tracking up from the mediastinum. Lymph nodes are felt as masses with a consistency, not as a crackling.",
+    "why": "A crackling felt under the fingers is subcutaneous emphysema, air in the soft tissues, one of the accessory findings the course says palpation can discover. With no trauma, no wound and no sign of infection, the air most likely came from inside, and imaging showed free gas in the deep neck and upper chest tissue planes tracking up from the mediastinum. Lymph nodes are felt as masses with a consistency, not as a crackling.",
     "notes": [
      "A node does not crackle under the fingers, and there is no warmth or redness to suggest a skin infection.",
      "Palpation describes nodes by consistency, pain and heat. A node does not crackle under the fingers.",
-     "Air from outside needs a breach such as a wound, and he has had no trauma.",
+     "A gas-forming throat infection would come with fever and a warm, red neck, and palpation, which the course uses to look for heat, finds none. Imaging traced the air up from the mediastinum.",
      ""
     ],
     "slides": [
@@ -776,7 +781,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Idiopathic Pulmonary Fibrosis in a Young Adult: A Rare Presentation and Management Challenges",
    "j": "Saeed S et al. Cureus, 2023",
    "pub": "Cureus, 2023",
-   "u": "https://assets.cureus.com/uploads/case_report/pdf/175033/20230806-8355-le9g4x.pdf"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10404363/"
   },
   "dx": "Idiopathic pulmonary fibrosis with a usual interstitial pneumonia pattern, confirmed on lung biopsy. Pirfenidone treatment is beyond the course."
  },
@@ -1181,7 +1186,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "The Role of Bronchoscopy and Chest Physiotherapy in Postoperative Patients With Acute Lung Atelectasis Due to Airway Mucus Plugging: A Case Series and Review of Entity",
    "j": "Athish KK et al. Cureus, 2024",
    "pub": "Cureus, 2024",
-   "u": "https://assets.cureus.com/uploads/case_report/pdf/248846/20240530-4671-s1ir86.pdf"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11137345/"
   },
   "dx": "Complete collapse of the left lung from mucus plugs in the left main bronchus, in a patient diagnosed clinically with left lower lobe pneumonia, whose bronchoalveolar lavage detected Mycobacterium tuberculosis. The lung re-expanded after the plugs were removed at bronchoscopy."
  },
@@ -1191,23 +1196,23 @@ SINA.vbank = (SINA.vbank || []).concat([
   "lecs": [
    "semio-resp-syndromes"
   ],
-  "title": "Air and pus in the right chest",
+  "title": "A month of cough and weight loss",
   "stem": "A 52-year-old woman with no known medical history has had about a month of shortness of breath and productive cough, more than 10 kg of weight loss in three months, and leg swelling. Her temperature is 39.2 °C, her heart rate 124 per minute, and she needs 15 L of oxygen per minute to keep her saturation at 95%. Chest CT shows a thick-walled cavity in the right upper lobe and a moderate loculated collection of both air and fluid in the right pleural space. A chest tube drains malodorous frank pus.",
   "qs": [
    {
-    "q": "What is this pleural condition, and how does the course describe it on a chest X-ray?",
+    "q": "How does the course describe her pleural collection on a chest X-ray?",
     "options": [
-     "Chylopneumothorax, a hyperlucent area topped by a pleural opacity",
-     "Chylopneumothorax, a pleural opacity topped by a hyperlucent area",
-     "Pyopneumothorax, a pleural opacity topped by a hyperlucent area",
-     "Pyopneumothorax, a hyperlucent area topped by a pleural opacity"
+     "An opacity with an air bronchogram, topped by a hyperlucent area crossed by markings",
+     "An opacity with an air bronchogram, topped by a hyperlucent area devoid of markings",
+     "A pleural opacity topped by a hyperlucent area devoid of bronchovascular markings",
+     "A pleural opacity topped by a hyperlucent area crossed by bronchovascular markings"
     ],
-    "why": "Air and fluid together in the pleural cavity form the mixed effusion syndrome, a fluid effusion at the base surmounted by an air effusion. On X-ray this gives a pleural opacity surmounted by a hyperlucent area devoid of bronchovascular markings. Pleural puncture names it by the fluid: yellowish for hydropneumothorax, purulent for pyopneumothorax and lactescent for chylopneumothorax. Her drain gave frank pus.",
+    "why": "Air and fluid together in the pleural cavity form the mixed effusion syndrome, a fluid effusion at the base surmounted by an air effusion. On X-ray this gives a pleural opacity surmounted by a hyperlucent area devoid of bronchovascular markings, because the air lies outside the lung. An air bronchogram belongs to a lung consolidation, not to pleural fluid. Her drain gave frank pus, which names the collection a pyopneumothorax.",
     "notes": [
-     "The fluid is pus, not lactescent fluid, and fluid sits at the base below the air.",
-     "A chylopneumothorax has a chyliform, lactescent fluid, not frank pus.",
+     "An air bronchogram is the sign of a lung consolidation, and visible bronchovascular markings mean lung, not air in the pleural cavity.",
+     "The air part is right, but an air bronchogram is the sign of a lung consolidation. Pleural fluid gives a pleural opacity.",
      "",
-     "Fluid lies at the base with the air above it, so the opacity is below and the hyperlucent area on top."
+     "The fluid part is right, but air in the pleural cavity gives a hyperlucent area devoid of bronchovascular markings. Visible markings mean lung."
     ],
     "slides": [
      {
@@ -1224,6 +1229,21 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/semio-resp-syndromes/35.jpg",
       "lec": "Thoracic syndromes",
       "n": 35
+     },
+     {
+      "src": "files/slides/semio-resp-syndromes/28.jpg",
+      "lec": "Thoracic syndromes",
+      "n": 28
+     },
+     {
+      "src": "files/slides/semio-resp-syndromes/38.jpg",
+      "lec": "Thoracic syndromes",
+      "n": 38
+     },
+     {
+      "src": "files/slides/semio-resp-syndromes/39.jpg",
+      "lec": "Thoracic syndromes",
+      "n": 39
      }
     ],
     "answer": 2
@@ -1243,7 +1263,7 @@ SINA.vbank = (SINA.vbank || []).concat([
   "lecs": [
    "semio-resp-syndromes"
   ],
-  "title": "Air that came from within",
+  "title": "Sudden right chest pain at forty",
   "stem": "A 40-year-old man, an ex-smoker whose past history includes only a basal cell carcinoma and a fractured patella, comes in with sudden right-sided chest pain that has largely settled by admission. His observations are normal, his trachea is central and breath sounds are absent on the right. Chest X-ray shows a large right-sided pneumothorax with almost complete collapse of the right lung.",
   "qs": [
    {
@@ -1364,22 +1384,22 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-resp-exam"
   ],
   "title": "A thin man leaning on his knees",
-  "stem": "A thin 68-year-old man has a cough and dyspnoea that has worsened progressively over years. He sits leaning forward with his hands on his knees. His thorax is barrel-shaped and he breathes fast. Percussion is hyperresonant over both lungs, tactile fremitus is decreased and breath sounds are reduced. His skin is pink, without cyanosis.",
+  "stem": "A thin 68-year-old man has a cough and dyspnoea that has worsened progressively over years. He sits leaning forward with his hands on his knees. His thorax is barrel-shaped and he breathes fast. Percussion is hyperresonant over both lungs, tactile fremitus is decreased and breath sounds are reduced.",
   "qs": [
    {
-    "q": "Which form of emphysema does the course pair with his appearance, and why does he sit this way?",
+    "q": "Which syndrome do his chest findings form, and why does he sit this way?",
     "options": [
-     "Panlobular emphysema, and the posture eases a platypnea",
-     "Panlobular emphysema, and the posture recruits accessory muscles",
-     "Centrilobular emphysema, and the posture eases a platypnea",
-     "Centrilobular emphysema, and the posture recruits accessory muscles"
+     "Bullous emphysema syndrome, and the posture eases a platypnea",
+     "Bullous emphysema syndrome, and the posture recruits accessory muscles",
+     "Air effusion syndrome, and the posture eases a platypnea",
+     "Air effusion syndrome, and the posture recruits accessory muscles"
     ],
-    "why": "A barrel chest with polypnoea, diffuse hyperresonance, decreased fremitus and reduced breath sounds is the bullous emphysema syndrome. The course pairs the thin, pink patient, the pink puffer, with panlobular emphysema, and the bloated, cyanotic blue bloater with centrilobular emphysema. Leaning forward with the hands on the knees is the tripod position, which optimises the use of accessory muscles such as pectoralis major.",
+    "why": "A barrel chest with polypnoea, diffuse hyperresonance, decreased fremitus and reduced breath sounds, with dyspnoea worsening over years, is the bullous emphysema syndrome. An air effusion shares hyperresonance, decreased fremitus and reduced breath sounds, but it starts suddenly with stabbing pain and affects one hemithorax. Leaning forward with the hands on the knees is the tripod position, which optimises the use of accessory muscles such as pectoralis major.",
     "notes": [
      "Platypnea is dyspnoea on moving from lying to sitting, so sitting up would worsen it, not ease it.",
      "",
-     "He looks like a pink puffer, which is panlobular, and sitting up would worsen a platypnea.",
-     "The course pairs centrilobular emphysema with the blue bloater, a bloated, cyanotic patient, not a thin pink one."
+     "An air effusion is sudden and one-sided, and sitting up would worsen a platypnea, not ease it.",
+     "The posture is right, but an air effusion begins suddenly with stabbing pain and its signs are on one side. His signs are over both lungs, with a barrel chest and years of worsening dyspnoea."
     ],
     "slides": [
      {
@@ -1388,9 +1408,14 @@ SINA.vbank = (SINA.vbank || []).concat([
       "n": 46
      },
      {
-      "src": "files/slides/semio-resp-syndromes/47.jpg",
+      "src": "files/slides/semio-resp-syndromes/26.jpg",
       "lec": "Thoracic syndromes",
-      "n": 47
+      "n": 26
+     },
+     {
+      "src": "files/slides/semio-resp-syndromes/27.jpg",
+      "lec": "Thoracic syndromes",
+      "n": 27
      },
      {
       "src": "files/slides/semio-resp-exam/13.jpg",

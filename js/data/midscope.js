@@ -6,6 +6,17 @@ SINA.midNote = {"anat3": "<strong>Neuroanatomy</strong>: Prof. Fliyou said the m
 
 /* Slides with a mistake from the lecture itself: shown above the slide wherever a question links it. */
 SINA.slideErr = {
+ "files/slides/anat3-ocular-muscles/23.jpg": "only the fovea, the centre of the macula, lacks blood vessels. The rest of the macula has retinal capillaries.",
+ "files/slides/anat3-ocular-muscles/22.jpg": "the optic nerve fibres leave the eyeball at the optic disc. They are the axons of the retinal ganglion cells, which run back toward the brain.",
+ "files/slides/anat3-oral-cavity/18.jpg": "the tongue map is a myth. Every taste quality is sensed over all parts of the tongue that carry taste buds, and a fifth taste, umami, is also recognised.",
+ "files/slides/anat3-descending-tracts/51.jpg": "dopamine is not the main inhibitory transmitter of the extrapyramidal system. Slide 53 gives that role to GABA. Dopamine excites some striatal neurons and inhibits others.",
+ "files/slides/anat3-neuro-intro/29.jpg": "spina bifida is a failure of closure of the posterior neuropore, the caudal end of the neural tube, not of the notochord.",
+ "files/slides/semio-gi-vomiting/30.jpg": "Boerhaave syndrome is a full thickness rupture of the oesophageal wall, not a tear limited to the mucosa. A tear limited to the mucosa is Mallory Weiss syndrome, the line above.",
+ "files/slides/semio-endo-lipids/27.jpg": "it is PRPS overactivity, not PRPS deficiency, that raises uric acid by making more purines.",
+ "files/slides/biochem-calcium/16.jpg": "only the kidney action of PTH on phosphorus is the opposite of its action on calcium. In bone PTH releases phosphate along with calcium, and in the gut it raises phosphate absorption through calcitriol. The kidney loss wins, so blood phosphorus falls.",
+ "files/slides/anat3-eye-innervation/05.jpg": "Note: The usual numbering is photoreceptor, then bipolar cell as 1st order neuron, ganglion cell as 2nd order, whose axons form the optic nerve, and lateral geniculate body as 3rd order.",
+ "files/slides/semio-resp-syndromes/47.jpg": "Note: Pink puffer and blue bloater are usually used today for the emphysema dominant and the chronic bronchitis dominant patient, not for the two kinds of emphysema. Centrilobular emphysema is the usual form in smokers, and panlobular emphysema is linked mainly to alpha 1 antitrypsin deficiency.",
+ "files/slides/biochem-steroids/30.jpg": "Note: In the glomerular zone the 11 beta step toward aldosterone is done by a separate enzyme, aldosterone synthase. It is spared in 11 beta hydroxylase deficiency, where aldosterone falls because the excess DOC suppresses renin. This is beyond the course.",
  "files/slides/fa-neural-26/35.jpg": "hydrocephalus is the result of excess CSF, not a cause of increased CSF production. Of the items listed under increased production, only a choroid plexus papilloma actually overproduces CSF.",
  "files/slides/fa-neural-26/37.jpg": "spontaneous periorbital bruising, raccoon eyes, is a sign of a basal skull fracture, not of raised intracranial pressure. Papilledema, abducens palsy and the Cushing triad are correct.",
  "files/slides/fa-neural-26/26.jpg": "Note: this graph shows flow held steady from a lower pressure than the text on slide 20, which gives 60 to 160 mmHg. Use 60 mmHg as the lower limit, as slide 20 and current trauma guidance do.",

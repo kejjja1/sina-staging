@@ -126,7 +126,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "notes": [
      "",
      "Low albumin synthesis comes with liver dysfunction such as cirrhosis, and her ultrasound shows no cirrhosis.",
-     "Malabsorption shows as greasy, pale stools with vitamin and iron deficiencies, none of which is reported in her. A protein leak into the gut is what alpha-1 antitrypsin clearance measures.",
+     "Malabsorption shows as abundant, greasy, pale, foul-smelling stools, and none are described in her. A loss of plasma proteins into the gut lumen is exudative diarrhoea, and alpha-1 antitrypsin clearance is the test that shows it.",
      "A nephrotic syndrome loses more than 3 g of protein a day in the urine, but her urinalysis is negative for protein."
     ],
     "slides": [
@@ -172,19 +172,19 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 22-year-old student has had loose, watery stools with bloating for two months. The stools come a few hours after milky drinks or yoghurt, while meals without milk do not set them off, and they stop on days when she fasts. There is no blood, she has not lost weight, and her examination, including the digital rectal examination, is normal.",
   "qs": [
    {
-    "q": "Which mechanism and cause fit her diarrhoea best?",
+    "q": "Which mechanism fits her diarrhoea best?",
     "options": [
-     "Osmotic diarrhoea from a lactase deficiency",
-     "Secretory diarrhoea from a microscopic colitis",
-     "Malabsorptive diarrhoea from a coeliac disease",
-     "Motor diarrhoea from an overactive thyroid"
+     "Osmotic diarrhoea",
+     "Secretory diarrhoea",
+     "Malabsorptive diarrhoea",
+     "Motor diarrhoea"
     ],
     "why": "Her diarrhoea stops with fasting, while secretory diarrhoea persists during fasting. It is set off by milk only, not by every meal, and there is no blood or general deterioration, which fits an osmotic diarrhoea from an osmotically active substance, lactose that is not digested in lactase deficiency.",
     "notes": [
      "",
      "Secretory diarrhoea persists during fasting, and hers stops when she fasts.",
      "Malabsorptive diarrhoea gives abundant, greasy, pale, foul-smelling stools with weight loss and deficiencies. Hers are watery, follow milk only, and she has lost no weight.",
-     "Motor diarrhoea also stops with fasting, but it is post-prandial after any meal and urgent. Hers follows milk only."
+     "Motor diarrhoea also improves with fasting, but it is post-prandial after any meal and urgent. Hers follows milk only."
     ],
     "slides": [
      {
@@ -278,22 +278,22 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-gi-dysentery"
   ],
   "title": "Fever, pain and bloody stools with a negative culture",
-  "stem": "A previously healthy 67-year-old man has had two weeks of fever, abdominal pain and watery diarrhoea that is sometimes bloody. His temperature is 38.9 °C and his abdomen is diffusely tender. His CRP is 22.18 mg/dL, albumin 1.8 g/dL and potassium 2.9 mmol/L, and CT shows a pancolitis. Stool culture is negative for pathogenic bacteria, Clostridium difficile and tuberculosis.",
+  "stem": "A previously healthy 67-year-old man has had two weeks of fever, abdominal pain and watery diarrhoea that is sometimes bloody. His temperature is 38.9 °C and his abdomen is diffusely tender. His CRP is 22.18 mg/dL, albumin 1.8 g/dL and potassium 2.9 mmol/L, and CT shows a pancolitis. Stool culture is negative for pathogenic bacteria and tuberculosis.",
   "qs": [
    {
     "q": "Which stool test from the course is most likely to show the cause, and what would it look for?",
     "options": [
      "Stool microscopy, looking for fat globules from a malabsorption",
      "Stool microscopy, looking for parasites such as Entamoeba histolytica",
-     "A repeat stool culture, looking for Shigella, Salmonella or Campylobacter",
+     "An alpha-1 antitrypsin clearance, looking for an exudative protein loss",
      "A Clostridium difficile toxin assay, looking for an antibiotic colitis"
     ],
     "why": "His fever, pain and bloody stools are a dysenteric picture of infectious origin, but the culture, which identifies bacteria such as Shigella, Salmonella and Campylobacter, is negative. The course lists Entamoeba histolytica among the infectious causes, and stool microscopy looks for red cells, white cells, mucus and parasites such as Entamoeba histolytica. In this patient microscopy showed amoebic trophozoites.",
     "notes": [
      "Microscopy is the right test, but fat globules point to malabsorption, which gives greasy stools, not fever with blood.",
      "",
-     "The culture is the test that finds Shigella, Salmonella and Campylobacter, and it has just come back negative.",
-     "The toxin assay is for patients with recent antibiotic use, and C. difficile has already been looked for and was negative."
+     "His albumin is low, but alpha-1 antitrypsin clearance measures protein loss in a chronic diarrhoea. It does not identify the infectious cause of a febrile, bloody colitis, which is what stool microscopy looks for.",
+     "The toxin assay is for patients with recent antibiotic use, and none is reported in him."
     ],
     "slides": [
      {
@@ -310,6 +310,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/semio-gi-dysentery/18.jpg",
       "lec": "Dysentery",
       "n": 18
+     },
+     {
+      "src": "files/slides/semio-gi-diarrhoea/19.jpg",
+      "lec": "Diarrhoea",
+      "n": 19
      }
     ],
     "answer": 1
@@ -327,41 +332,57 @@ SINA.vbank = (SINA.vbank || []).concat([
   "id": "semio-v-mass-that-healed",
   "subject": "semio",
   "lecs": [
-   "semio-gi-dysentery"
+   "semio-gi-dysentery",
+   "semio-gi-bleeding"
   ],
-  "title": "A colonic mass that went away",
-  "stem": "A 78-year-old woman with hypertension, hyperlipidaemia and hypothyroidism has had two days of cramping right lower quadrant pain with several episodes of diarrhoea and bright red rectal bleeding, without weight loss. Bright red blood is on the finger after rectal examination, and her white cell count is 14.7 K/uL. Colonoscopy finds a polypoid, ulcerated mass about 10 cm long in the transverse colon. Biopsies show no malignancy, and two months later, after conservative treatment, the mass has gone.",
+  "title": "Cramps and bright red blood at 78",
+  "stem": "A 78-year-old woman with hypertension, hyperlipidaemia and hypothyroidism has had two days of cramping right lower quadrant pain with several episodes of diarrhoea and bright red rectal bleeding. Her vital signs are stable, and bright red blood is on the finger after rectal examination.",
   "qs": [
    {
-    "q": "Which cause from the course fits her picture best?",
+    "q": "Where does her bleeding most likely come from, and which examination is the key to finding its source?",
     "options": [
-     "Colorectal polyp",
-     "Radiation colitis",
-     "Colorectal cancer",
-     "Ischaemic colitis"
+     "The colon or rectum, so an abdominal CT scan",
+     "The small intestine, so a capsule endoscopy",
+     "The upper GI tract, so an upper GI endoscopy",
+     "The colon or rectum, so a colonoscopy"
     ],
-    "why": "Cancers and polyps do not disappear in two months with conservative treatment, and the biopsies found no malignancy. Radiation colitis needs prior radiotherapy, and none appears in her history. An acute ulcerated lesion with pain and bleeding in an elderly woman with vascular risk factors such as hypertension and hyperlipidaemia that heals on its own fits ischaemic colitis, one of the causes the course lists.",
+    "why": "Bright red blood from the anus, haematochezia, suggests a lesion of the lower digestive tract. It can also come from a massive upper bleed with rapid transit, but her vital signs are stable. Colonoscopy is the key exam for lower GI bleeding, and it confirms the lesions and allows targeted biopsies. In her it found a 10 cm ulcerated mass in the transverse colon with no malignancy on biopsy, which had healed two months later. Beyond the course, an acute ulcerated lesion with pain and bleeding in an elderly woman with vascular risk factors that heals on its own fits ischaemic colitis.",
     "notes": [
-     "A polyp does not heal and vanish within two months, and this was a 10 cm ulcerated mass with no malignancy on biopsy.",
-     "Radiation colitis follows radiotherapy, and none appears in her history.",
-     "The mass looked like a cancer, but biopsies found no malignancy and it healed within two months.",
+     "The colon is the likely source, but colonoscopy, not CT, is the key exam for lower GI bleeding, because it sees the lesion and allows biopsies. CT is kept for severe or atypical cases, suspected complications or an inconclusive diagnosis.",
+     "The small intestine is explored by enteroscopy or capsule endoscopy only when no source is found. Bright red blood points first to the colon, rectum or anus.",
+     "Haematochezia can come from a massive upper bleed with rapid transit, but her vital signs are stable, without the tachycardia or hypotension of a massive bleed. Upper GI endoscopy is the first test when an upper bleed is suspected.",
      ""
     ],
     "slides": [
+     {
+      "src": "files/slides/semio-gi-bleeding/08.jpg",
+      "lec": "Gastrointestinal bleeding",
+      "n": 8
+     },
+     {
+      "src": "files/slides/semio-gi-bleeding/10.jpg",
+      "lec": "Gastrointestinal bleeding",
+      "n": 10
+     },
+     {
+      "src": "files/slides/semio-gi-bleeding/14.jpg",
+      "lec": "Gastrointestinal bleeding",
+      "n": 14
+     },
+     {
+      "src": "files/slides/semio-gi-bleeding/15.jpg",
+      "lec": "Gastrointestinal bleeding",
+      "n": 15
+     },
      {
       "src": "files/slides/semio-gi-dysentery/16.jpg",
       "lec": "Dysentery",
       "n": 16
      },
      {
-      "src": "files/slides/semio-gi-dysentery/18.jpg",
+      "src": "files/slides/semio-gi-dysentery/17.jpg",
       "lec": "Dysentery",
-      "n": 18
-     },
-     {
-      "src": "files/slides/semio-gi-dysentery/20.jpg",
-      "lec": "Dysentery",
-      "n": 20
+      "n": 17
      }
     ],
     "answer": 3
@@ -500,7 +521,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "A transudate without portal hypertension",
      "A transudate with portal hypertension"
     ],
-    "why": "A protein of 1.1 g/dL is 11 g/L, below the 25 g/L limit, so the fluid is a transudate. A gradient of 1.35 g/dL is 13.5 g/L, at or above 11 g/L, so it suggests portal hypertension. With 28 polymorphonuclear cells, far below 250 per mm3, and a clear straw colour, there is no sign of infection.",
+    "why": "A protein of 1.1 g/dL is 11 g/L, below the 25 g/L limit, so the fluid is a transudate. A gradient of 1.35 g/dL is 13.5 g/L, at or above 11 g/L, so it suggests portal hypertension. With 28 polymorphonuclear cells, far below 250 per mm3, and a straw-coloured fluid, there is no sign of infection.",
     "notes": [
      "A protein of 11 g/L is a transudate, and a gradient of 13.5 g/L suggests portal hypertension, so both parts are wrong.",
      "The gradient does suggest portal hypertension, but a protein of 11 g/L is below 25 g/L, a transudate.",
@@ -931,7 +952,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-gi-hepatomegaly"
   ],
   "title": "A liver that grew 5 cm in a month",
-  "stem": "A woman in her sixties with stage IIIA lung adenocarcinoma finished six cycles of chemotherapy four weeks ago. She now has two weeks of worsening right upper quadrant pain and abdominal distension. Her right upper quadrant is tender and her liver is palpable 4 to 5 cm below the costal margin, with no splenomegaly, caput medusae or spider angiomas, and her sclerae are anicteric. Her liver has grown from 13 cm to 18 cm in four weeks, yet CT shows a homogeneous liver with no focal lesion and PET shows no metastatic lesion.",
+  "stem": "A woman in her sixties with stage IIIA lung adenocarcinoma finished six cycles of chemotherapy four weeks ago. She now has two weeks of worsening right upper quadrant pain and abdominal distension. Her right upper quadrant is tender and her liver is palpable 4 to 5 cm below the costal margin in the midline, with no splenomegaly, caput medusae or spider angiomas, and her sclerae are anicteric. Her liver has grown from 13 cm to 18 cm in four weeks, yet CT shows a homogeneous liver with no focal lesion and PET shows no metastatic lesion.",
   "qs": [
    {
     "q": "Which step of the course's work-up is most likely to give the cause?",
@@ -939,14 +960,14 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Viral hepatitis serologies",
      "A liver biopsy for histology",
      "An echocardiogram for the heart",
-     "A repeat abdominal ultrasound"
+     "A panel of liver function tests"
     ],
     "why": "A painful, rapidly enlarging liver in a patient with a known cancer raises a neoplastic cause, which the course describes as painful. Imaging has not found a lesion, and the course's work-up then goes on to histology by liver biopsy. Here the biopsy showed diffuse infiltration by adenocarcinoma of lung origin.",
     "notes": [
      "Serologies look for viral hepatitis, but she has no risk factor in the story and a known cancer that explains a painful, growing liver better.",
      "",
      "A cardiac liver comes with signs of heart failure, and she has none described.",
-     "Ultrasound is the first-line imaging, but CT and PET have already looked at the liver and found no lesion. Another image will not show the cause."
+     "Liver tests are part of the course's work-up and show how the liver is working, but they do not show what is infiltrating it. CT and PET found no lesion, so the next step is histology."
     ],
     "slides": [
      {

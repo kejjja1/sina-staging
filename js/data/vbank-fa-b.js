@@ -7,7 +7,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "fa-neural"
   ],
   "title": "Double vision at 17 weeks",
-  "stem": "A previously healthy 20-year-old woman, 17 weeks into her first pregnancy, has had one week of intermittent headaches with photophobia, blurred vision and horizontal double vision. Her left eye is deviated nasally and cannot abduct, and both optic discs are mildly raised, more so on the left. A lumbar puncture shows an opening pressure of 31 cmH2O with a normal fluid analysis, and MR venography excludes venous sinus thrombosis. Her symptoms and the palsy improve after each lumbar puncture, then return.",
+  "stem": "A previously healthy 20-year-old woman, 17 weeks into her first pregnancy, has had one week of intermittent headaches with photophobia, blurred vision and horizontal double vision. Her left eye is deviated nasally and cannot abduct, and both optic discs are mildly raised, more so on the left. A lumbar puncture shows an opening pressure of 31 cmH2O with a normal fluid analysis, and MR venography excludes venous sinus thrombosis. Her symptoms resolve after the lumbar puncture and the palsy by the next day, but they return about two weeks later and improve again after a second lumbar puncture.",
   "qs": [
    {
     "q": "Which drug from the lecture lowers her pressure by acting on the same Monro-Kellie volume that the lumbar punctures removed?",
@@ -121,7 +121,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "fa-neural"
   ],
   "title": "Back the same evening, slower and unsteady",
-  "stem": "A 31-year-old homeless man has vomited for a week. In the emergency department his blood pressure is 135/87 mmHg, pulse 53/min and respiratory rate 20/min, and he is sent home after IV fluids and an antiemetic. He returns the same evening with dizziness and a wide, unsteady gait, blood pressure 144/88 mmHg and pulse 42/min. CT shows a 5.1 cm left cerebellopontine angle mass with obstructive hydrocephalus and bilateral cerebellar tonsillar herniation. Shortly afterwards his blood pressure is 180/100 mmHg, his pulse 39/min and his breathing 10/min and shallow.",
+  "stem": "A 31-year-old homeless man has vomited for a week. In the emergency department his blood pressure is 135/87 mmHg, pulse 53/min and respiratory rate 20/min, and he is sent home after IV fluids and an antiemetic. He returns the same evening with dizziness and a wide, unsteady gait, blood pressure 144/88 mmHg and pulse 42/min. CT shows a 5.1 cm left cerebellopontine angle mass with obstructive hydrocephalus and bilateral cerebellar tonsillar herniation. Before he reaches surgery, his blood pressure is 180/100 mmHg, his pulse 39/min and his breathing 10/min and shallow.",
   "qs": [
    {
     "q": "What does this pattern of vital signs mean, according to the lecture?",
@@ -198,7 +198,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "",
      "Interstitial oedema is transependymal CSF flow in hydrocephalus. His problem is an infarct, and his CT shows midline shift rather than hydrocephalus.",
      "Osmotic oedema needs a mismatch in osmolality between blood and brain, as with rapid correction of hypernatraemia or dialysis. Nothing in his story changed his blood osmolality.",
-     "Vasogenic oedema comes from a leaky blood brain barrier, as with tumours, infection or inflammation. The lecture links ischaemia to cytotoxic oedema."
+     "Vasogenic oedema comes from a leaky blood brain barrier, and the lecture's causes are tumours, brain injury, infection and inflammation. The lecture links ischaemia to cytotoxic oedema, the first oedema to form in an infarct. Beyond the course: vasogenic oedema can add to it later, as the barrier breaks down over the following days."
     ],
     "slides": [
      {
@@ -341,6 +341,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "n": 40
      },
      {
+      "src": "files/slides/fa-neural-26/44.jpg",
+      "lec": "Neural function: intracranial pressure",
+      "n": 44
+     },
+     {
       "src": "files/slides/fa-neural-26/47.jpg",
       "lec": "Neural function: intracranial pressure",
       "n": 47
@@ -355,7 +360,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "pub": "the Journal of the Nepal Medical Association, 2023",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10395581/"
   },
-  "dx": "Obstructive infantile hydrocephalus after E. coli meningoventriculitis. Repeated CSF taps failed, and a medium pressure ventriculoperitoneal shunt placed at week 11 brought the head size down. The baby was discharged in the third month with normal neurological examinations at follow up."
+  "dx": "Obstructive infantile hydrocephalus after E. coli meningoventriculitis. Repeated CSF taps failed, and a ventriculoperitoneal shunt placed at week 11 brought the head size down. The baby was discharged in the third month with normal neurological examinations at follow up."
  },
  {
   "id": "fa-v-ectopic-pulse-120",
@@ -363,7 +368,7 @@ SINA.vbank = (SINA.vbank || []).concat([
   "lecs": [
    "fa-cardiovascular"
   ],
-  "title": "Period pain that was not",
+  "title": "Lower belly pain and a pulse of 120",
   "stem": "A 33-year-old woman whose last menstrual period was five weeks ago is treated for dysmenorrhoea at her clinic. Five days later she arrives at the emergency department with severe generalised abdominal pain, vomiting and abdominal distension. Her heart rate is 120 beats per minute and her other vital signs are normal. Her abdomen is distended and guarded, and transvaginal ultrasound shows an empty uterus, a 5 x 4 cm left adnexal mass and free fluid in the pelvis.",
   "qs": [
    {
@@ -421,7 +426,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "fa-cardiovascular"
   ],
   "title": "Chest pain, then wet lungs",
-  "stem": "A 39-year-old woman has sudden 10/10 retrosternal chest pain at rest, radiating to her left arm, with sweating, nausea and vomiting. Her troponin I rises from 0.08 to 23.46 ng/mL, Q waves appear on her ECG, and she receives tenecteplase. She then develops acute pulmonary oedema with hypotension, her PaO2 is 56 mmHg, and she progresses to shock.",
+  "stem": "A 39-year-old woman has sudden 10/10 retrosternal chest pain at rest, radiating to her left arm, with sweating, nausea and vomiting. Q waves appear in her septal leads about an hour after admission, and she is given tenecteplase. She then develops acute pulmonary oedema with hypotension and progresses to shock. During the shock her PaO2 is 56 mmHg and her troponin I is 23.46 ng/mL.",
   "qs": [
    {
     "q": "Which plan to support her circulation matches the lecture, and why?",
@@ -483,21 +488,21 @@ SINA.vbank = (SINA.vbank || []).concat([
    "fa-cardiovascular"
   ],
   "title": "Swollen face, quiet heart",
-  "stem": "A 54-year-old man who smokes has had two weeks of breathlessness, leg swelling, abdominal bloating and fatigue. He arrives intubated on three vasopressors, with a blood pressure of 75/58 mmHg and mottled, cool extremities with thready pulses. His neck and face are swollen with distended veins, his heart sounds are barely audible and his lungs are clear. Echocardiography shows a large right atrial mass reaching across the tricuspid valve, an underfilled right ventricle and a plethoric inferior vena cava.",
+  "stem": "A 54-year-old man who smokes has had two weeks of breathlessness, leg swelling, abdominal bloating and fatigue. He arrives intubated on three vasopressors, with a blood pressure of 75/58 mmHg and mottled, cool extremities with thready pulses. His neck and face are swollen, his heart sounds are barely audible and his lungs are clear. Echocardiography shows a large right atrial mass reaching across the tricuspid valve and an underfilled right ventricle.",
   "qs": [
    {
     "q": "Which type of shock is this, and what will his central venous pressure be?",
     "options": [
-     "Cardiogenic, as the mass inside the heart stops the pump from ejecting, so blood backs up and CVP is high",
-     "Hypovolaemic, as too little blood returns to the heart, so CVP is low and output falls",
-     "Distributive, as the vessels have lost their tone, so CVP is low and the skin stays warm",
-     "Obstructive, as right ventricular filling is blocked, so CVP is high while output falls"
+     "Obstructive, with a low CVP, as too little blood gets into the right ventricle",
+     "Hypovolaemic, with a low CVP, as too little blood returns to the heart",
+     "Hypovolaemic, with a high CVP, as the veins constrict to drive blood back",
+     "Obstructive, with a high CVP, as blood dams up behind the blocked filling"
     ],
-    "why": "A mass across the tricuspid valve mechanically blocks filling of the right ventricle, which is the lecture's obstructive shock: the circuit is blocked. Blood dams up behind the obstacle, so RA pressure and CVP rise, while the underfilled ventricle ejects little and cardiac output falls. SVR rises in compensation, so the skin is cold. At catheterisation his right atrial pressure was 45 mmHg. The treatment is to remove the obstacle.",
+    "why": "A mass across the tricuspid valve mechanically blocks filling of the right ventricle, which is the lecture's obstructive shock: the circuit is blocked. Blood dams up behind the obstacle, so RA pressure and CVP rise, while the underfilled ventricle ejects little and cardiac output falls. SVR rises in compensation, so the skin is cold. His echocardiogram also showed a plethoric inferior vena cava, and at catheterisation his right atrial pressure was 45 mmHg. The treatment is to remove the obstacle.",
     "notes": [
-     "Slide 34 lists an intracardiac thrombus among the mechanical causes of cardiogenic shock, but here the mass blocks the inflow of a ventricle that is underfilled, not failing. Filling that is mechanically prevented is the lecture's definition of obstructive shock, so a mass blocking inflow behaves as obstructive shock.",
-     "Hypovolaemia gives a low CVP with flat veins. His neck veins are distended and his inferior vena cava is plethoric, so blood is backing up, not missing.",
-     "Distributive shock has a low SVR with warm skin early. His extremities are mottled and cool, and his veins are full.",
+     "The type is right, but the ventricle is underfilled because filling is blocked, not because too little blood comes back. In the lecture's obstructive shock RAP and CVP rise as blood dams up behind the obstacle.",
+     "Hypovolaemic shock is an empty tank with low venous return. Here a mass mechanically blocks filling, the lecture's obstructive shock, and blood backs up behind it.",
+     "In the lecture's hypovolaemic shock the preload, read as CVP, is low. His problem is a mass that blocks filling, the lecture's obstructive shock.",
      ""
     ],
     "slides": [
@@ -515,11 +520,6 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/fa-cardiovascular-26/38.jpg",
       "lec": "Cardiovascular function: shock",
       "n": 38
-     },
-     {
-      "src": "files/slides/fa-cardiovascular-26/41.jpg",
-      "lec": "Cardiovascular function: shock",
-      "n": 41
      }
     ],
     "answer": 3
@@ -606,12 +606,12 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Obstructive shock, from blood backing up behind a blocked venous return",
      "Cardiogenic shock, from a slow heart rate that lowers her cardiac output"
     ],
-    "why": "The lecture lists neurogenic shock after spinal cord injury among the distributive shocks. The vessels lose their tone and dilate, SVR falls, and so MAP = CO x SVR drops. That the cord injury works by cutting sympathetic outflow is beyond the course. Her normal echocardiogram argues against a pump problem. Her slow heart rate is part of neurogenic shock, but that detail is beyond the course.",
+    "why": "The lecture lists neurogenic shock after spinal cord injury among the distributive shocks. The vessels lose their tone and dilate, SVR falls, and so MAP = CO x SVR drops. Her normal echocardiogram argues against a pump problem. Beyond the course: the cord injury cuts sympathetic outflow, which dilates the vessels and also slows the heart.",
     "notes": [
      "",
      "Spinal haematomas are small and stay inside the canal. Nothing suggests major blood loss, and the lecture places shock after spinal cord injury among the distributive shocks.",
      "Obstructive shock comes from tamponade, massive pulmonary embolism or tension pneumothorax. None of these appears here, and her heart fills and moves normally.",
-     "Her heart moves normally on echocardiography, so the pump has not failed. Her slow rate is part of neurogenic shock, which is beyond the course, and the main problem is the fall in SVR."
+     "Her heart moves normally on echocardiography, so the pump has not failed. Beyond the course: the slow rate comes from the same loss of sympathetic tone. The main problem is the fall in SVR."
     ],
     "slides": [
      {
@@ -656,18 +656,18 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "An 83-year-old woman with hypertension and atrial fibrillation is admitted with an inferolateral STEMI extending to the right ventricle and a third degree atrioventricular block. Her systolic blood pressure is 90 mmHg with a pulse of 35 per minute. Echocardiography shows a left ventricular ejection fraction of 80% with a dilated, hypokinetic right ventricle.",
   "qs": [
    {
-    "q": "Temporary pacing is started at once. Which determinant of cardiac output does pacing correct?",
+    "q": "By the lecture, which determinant of cardiac output is the main reason her output has fallen?",
     "options": [
-     "Afterload, since a paced rhythm lowers the resistance the ventricle ejects against",
-     "Contractility, since a faster rate strengthens each beat and so raises stroke volume",
-     "Preload, since pacing lets the ventricle fill more so Frank Starling raises output",
-     "Heart rate, since output equals rate times stroke volume and her rate is far too slow"
+     "Afterload, as the infarct has raised the resistance her right ventricle ejects against",
+     "Contractility, as the infarct has weakened the squeeze of her left ventricle",
+     "Afterload, as her hypertension makes the left ventricle eject against high pressure",
+     "Heart rate, as complete heart block leaves her ventricles too few beats each minute"
     ],
-    "why": "CO = HR x SV. The lecture's example of heart rate failing is extreme bradycardia such as complete heart block, which makes cardiac output fall. Pacing restores the rate, so each stroke volume is delivered more often. Her left ventricle squeezes well, with an ejection fraction of 80%, and her coronary artery was also reopened with a stent. Her systolic pressure rose to 110 mmHg and she returned to sinus rhythm at 70 per minute.",
+    "why": "CO = HR x SV. The lecture's example of heart rate failing is extreme bradycardia such as complete heart block, which makes cardiac output fall. Her left ventricle squeezes well, with an ejection fraction of 80%, so each beat still ejects well, but at 35 a minute there are too few of them. She was treated with temporary pacing, which restores the rate, and her coronary artery was reopened with a stent. Her systolic pressure rose to 110 mmHg and she returned to sinus rhythm at 70 per minute.",
     "notes": [
-     "Afterload is the resistance the ventricle ejects against, set by the arterioles. Pacing does not change it.",
-     "Pacing works by setting the rate, not by strengthening the muscle, and her left ventricle already contracts well with an ejection fraction of 80%.",
-     "Pacing sets the rate. It does not add volume to the ventricle, so it does not work through preload. Her output is low because there are too few beats.",
+     "The lecture's example of afterload failing is a massive pulmonary embolism overloading the right ventricle. Her right ventricle is involved by the infarct, not by a raised resistance in the lungs.",
+     "The lecture's example of contractility failing is an infarct that weakens the pump, but her left ventricular ejection fraction is 80%, so her left ventricle still squeezes well.",
+     "Afterload is the resistance the ventricle ejects against. Her systolic pressure is only 90 mmHg, so her left ventricle is not ejecting against a high pressure.",
      ""
     ],
     "slides": [
@@ -715,14 +715,14 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "What does his rising lactate tell you about his cells?",
     "options": [
-     "His circulation is recovering, since lactate washes out of the tissues once flow to them is restored",
+     "The saline he was given carried lactate in, so the rise reflects the fluid rather than his cells",
      "His cells have switched to burning fat, and lactate is the waste left over from fat breakdown",
      "They receive oxygen but cannot use it, which is the extraction failure the lecture links to septic shock",
      "Too little oxygen reaches them, so glucose ends as lactate and yields about 2 ATP instead of 30 to 36"
     ],
     "why": "Shock means oxygen delivery is below demand. Without oxygen the cell switches to anaerobic metabolism: glucose goes to pyruvate and then lactate, giving about 2 ATP per glucose instead of 30 to 36. Lactate above 2 mmol/L means cellular hypoxia, and his climb from 5.4 to 15.6 with a pH of 6.527 fits decompensation: reflexes are overwhelmed, pressure falls, lactate rises and organs start to fail. His brief arrest and the adrenaline infusion may also have added to it, which is beyond the course. The lecture adds that a falling lactate means treatment is working.",
     "notes": [
-     "The lecture says the opposite: falling lactate means treatment is working. His lactate rose while his pressure fell.",
+     "0.9% saline is sodium chloride in water and contains no lactate. The lecture reads a lactate above 2 mmol/L as cells that are short of oxygen.",
      "Lactate comes from glucose: without oxygen, pyruvate is turned into lactate. It is not a product of fat breakdown.",
      "Extraction failure belongs to septic shock with warm skin. He is cold and shut down after a sudden collapse, which points to low flow, and his source turned out to be bleeding.",
      ""
@@ -752,6 +752,16 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/fa-cardiovascular-26/19.jpg",
       "lec": "Cardiovascular function: shock",
       "n": 19
+     },
+     {
+      "src": "files/slides/fa-cardiovascular-26/36.jpg",
+      "lec": "Cardiovascular function: shock",
+      "n": 36
+     },
+     {
+      "src": "files/slides/fa-cardiovascular-26/39.jpg",
+      "lec": "Cardiovascular function: shock",
+      "n": 39
      }
     ],
     "answer": 3
@@ -839,7 +849,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "An SpO2 of 92 to 96%, the same as for most patients, because COPD does not change the target",
      "An SpO2 of 98 to 100%, because a low oxygen level is likely to harm him sooner than CO2"
     ],
-    "why": "The lecture sets a target of 92 to 96% for most patients, but 88 to 92% until the blood gas when there is a risk of CO2 retention, as in COPD. Too much oxygen worsens V/Q matching, adds the Haldane effect and reduces drive, so PaCO2 can rise. His 99% is above that target. Beyond the course: in hospital the flow was cut to 4 L/min through the same mask, and about 2 hours later he became unconscious with a pH of 7.1, PaCO2 20.0 kPa and SaO2 89.4%. The authors blamed this narcosis mainly on rebreathing CO2 through a non-rebreathing mask run at too low a flow, not on the high saturation.",
+    "why": "The lecture sets a target of 92 to 96% for most patients, but 88 to 92% until the blood gas when there is a risk of CO2 retention, as in COPD. Too much oxygen worsens V/Q matching, adds the Haldane effect and reduces drive, so PaCO2 can rise. His 99% is above that target. Beyond the course: the flow was then cut to 4 L/min through the same mask, and about 2 hours later he became unconscious with a pH of 7.1, PaCO2 20.0 kPa and SaO2 89.4%. The authors blamed this narcosis mainly on rebreathing CO2 through a non-rebreathing mask run at too low a flow, not on the high saturation.",
     "notes": [
      "The lecture gives these patients oxygen to a target of 88 to 92%. Waiting until 80% leaves him hypoxaemic.",
      "",
@@ -1011,7 +1021,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "why": "Pulse oximetry estimates the percentage of haemoglobin that is saturated. With a haemoglobin of 3.0 g/dL, nearly all of it can be saturated while the total oxygen content is tiny. The lecture's example is anaemia: Hb 7 g/dL halves O2 content while SpO2 stays at 99%. CaO2 = 1.34 x Hb x SaO2, so a low Hb lowers content and delivery. Hypoxaemia, a low PaO2, is not the same as hypoxia, low O2 in the tissues.",
     "notes": [
-     "A left shift does make haemoglobin hold O2, but it is caused by alkalosis, cold or CO, none of which she has. Her problem is too little haemoglobin.",
+     "A left shift does make haemoglobin hold O2, but it is caused by alkalosis, a low body temperature or CO, none of which she has. Her cold hands come from poor perfusion. Her problem is too little haemoglobin.",
      "About 98% of O2 content is bound to haemoglobin. Dissolved O2 is a very small part, so it is not the main carrier.",
      "CO does make SpO2 falsely normal, but nothing in her story points to it. Her haemoglobin of 3.0 g/dL alone explains a low O2 content with a normal saturation.",
      ""
@@ -1164,21 +1174,21 @@ SINA.vbank = (SINA.vbank || []).concat([
    "fa-renal"
   ],
   "title": "Lumps in the neck and little urine",
-  "stem": "A 68-year-old farmer has had several months of fatigue, easy bruising and weight loss, with painless neck and armpit swellings for some weeks. For 48 hours he has had generalised weakness, confusion and a markedly reduced urine output. He has never had chemotherapy. His uric acid is 14.5 mg/dL, potassium 6.8 mmol/L, phosphate 8.5 mg/dL, creatinine 4.9 mg/dL and white cell count 148 x 10^9/L. Urinalysis shows no active sediment, and renal ultrasound shows normal-sized kidneys with no hydronephrosis.",
+  "stem": "A 68-year-old farmer has had several months of fatigue, easy bruising and weight loss, with painless neck and armpit swellings for some weeks. For 48 hours he has had generalised weakness, confusion and a markedly reduced urine output. He has never had chemotherapy. His uric acid is 14.5 mg/dL, potassium 6.8 mmol/L, phosphate 8.5 mg/dL, creatinine 4.9 mg/dL and white cell count 148 x 10^9/L.",
   "qs": [
    {
     "q": "His uric acid is very high. How does the lecture say this injures the kidney, and which category of AKI results?",
     "options": [
      "Uric acid sets off allergic interstitial nephritis, an intrinsic AKI",
      "Uric acid crystals form inside the tubules, an intrinsic AKI",
-     "Uric acid stones block both ureters, a postrenal AKI",
+     "Uric acid deposits in the glomeruli and inflames them, a glomerulonephritis",
      "Uric acid constricts the afferent arterioles, a prerenal AKI"
     ],
-    "why": "Breakdown of a large mass of tumour cells releases uric acid, potassium and phosphate. The lecture lists uric acid crystals in the tubules from tumour lysis syndrome among the endogenous toxins of the tubulointerstitium, a cause of intrinsic AKI. The normal ultrasound without hydronephrosis argues against a postrenal obstruction.",
+    "why": "Breakdown of a large mass of tumour cells releases uric acid, potassium and phosphate. The lecture lists uric acid crystals in the tubules from tumour lysis syndrome among the endogenous toxins of the tubulointerstitium, a cause of intrinsic AKI. His urinalysis showed no active sediment, and his renal ultrasound showed normal-sized kidneys with no hydronephrosis.",
     "notes": [
      "Allergic interstitial nephritis is a drug reaction. The lecture lists uric acid crystals separately, among the endogenous toxins.",
      "",
-     "A postrenal AKI from both ureters would dilate the kidneys. His ultrasound shows no hydronephrosis, and the lecture places uric acid crystals inside the tubules.",
+     "The lecture places uric acid crystals in the tubules, among the endogenous toxins of the tubulointerstitium, not in the glomeruli.",
      "Prerenal AKI comes from reduced actual or effective blood volume, with intact parenchyma. The lecture lists uric acid among the toxins that injure the tubules."
     ],
     "slides": [
@@ -1442,23 +1452,23 @@ SINA.vbank = (SINA.vbank || []).concat([
   "lecs": [
    "fa-renal"
   ],
-  "title": "A bowel obstruction that was not",
+  "title": "A swollen belly in a care home",
   "stem": "A 49-year-old man living in a care home, with a ventriculoperitoneal shunt and an old stroke, has 2 to 3 days of generalised abdominal pain with increasing distension. He has had two episodes of frank haematuria and has not opened his bowels for 2 days. His pH is 6.96 with a bicarbonate of 3.8 mmol/L, and his creatinine is 1639 µmol/L. CT shows hydronephrosis of both kidneys, with a stone blocking each ureter at the vesicoureteric junction.",
   "qs": [
    {
     "q": "Why did ureteric stones cause AKI in him, and what relieves it?",
     "options": [
-     "Stone fragments injure the tubules, and IV fluids relieve it by restoring perfusion",
-     "Both ureters are blocked, and nephrostomies relieve it by draining the kidneys",
-     "Stone fragments injure the tubules, and nephrostomies relieve it by draining them",
-     "Both ureters are blocked, and IV fluids relieve it by restoring renal perfusion"
+     "Because a single blocked ureter is enough, and a Foley catheter in the bladder relieves it",
+     "Because both sides are blocked, and nephrostomy tubes or ureteric stents relieve it",
+     "Because a single blocked ureter is enough, and nephrostomy tubes or ureteric stents relieve it",
+     "Because both sides are blocked, and a Foley catheter in the bladder relieves it"
     ],
-    "why": "The lecture says ureteric obstruction causes AKI only if the block is bilateral, or unilateral in a patient with a single working kidney or CKD. With both ureters blocked, the kidneys behind them cannot drain, so this is postrenal AKI. Treatment is to relieve the obstruction with a catheter, nephrostomy tubes or stents, and GFR usually returns promptly if the block has not lasted too long.",
+    "why": "The lecture says ureteric obstruction causes AKI only if the block is bilateral, or unilateral in a patient with a single working kidney or CKD. With both ureters blocked, the kidneys behind them cannot drain, so this is postrenal AKI. The lecture relieves postrenal AKI with a Foley catheter, nephrostomy tubes or a stent. A Foley catheter drains only the bladder, so stones at the lower end of each ureter need nephrostomy tubes or stents that drain the kidneys above them. He had bilateral nephrostomies, then ureteric stents.",
     "notes": [
-     "The CT shows a blockage of both ureters with dilated kidneys, a postrenal AKI. Fluids treat prerenal AKI and cannot open a blocked ureter.",
+     "The lecture says ureteric obstruction causes AKI only if it is bilateral, or unilateral with a solitary functioning kidney or CKD. And a Foley catheter drains only the bladder, below the stones.",
      "",
-     "The stones sit in the ureters at the vesicoureteric junctions, below the kidneys, and the CT shows dilated kidneys behind them, an obstruction rather than tubular injury.",
-     "Both ureters are blocked, but fluids restore perfusion in prerenal AKI. He did receive fluids, but only draining the kidneys removes the block."
+     "The relief is right, but the lecture says ureteric obstruction causes AKI only if it is bilateral, or unilateral in a patient with a solitary functioning kidney or CKD.",
+     "The bilateral block is right, but a Foley catheter drains the bladder, which lies below the stones at the vesicoureteric junctions. The kidneys above them still cannot drain."
     ],
     "slides": [
      {

@@ -64,7 +64,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "biochem-insulin"
   ],
   "title": "A seven-week-old in ketoacidosis",
-  "stem": "A boy born at 37+6 weeks with a low birth weight is admitted at 51 days of life in diabetic ketoacidosis. His glucose is above 900 mg/dl, blood pH 6.9 and bicarbonate 2.9 mmol/L. Fructosamine is 427 umol/L (0 to 285) and C-peptide 0.07 ng/ml (0.80 to 4.20). Genetic testing finds a de novo mutation in KCNJ11, a gene for the beta cell's ATP-sensitive potassium channel, of a type that keeps the channel from closing.",
+  "stem": "A boy born at 37+6 weeks, small for his gestational age, is admitted at 51 days of life in diabetic ketoacidosis. His glucose is above 900 mg/dl, blood pH 6.9 and bicarbonate 2.9 mmol/L. Fructosamine is 427 umol/L (0 to 285) and C-peptide 0.07 ng/ml (0.80 to 4.20). Genetic testing finds a de novo mutation in KCNJ11, a gene for the beta cell's ATP-sensitive potassium channel, of a type that keeps the channel from closing.",
   "qs": [
    {
     "q": "Why does this mutation leave him with so little insulin secretion?",
@@ -178,7 +178,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Losing glycogenesis keeps glucose high, but glycogen storage concerns glucose, not ketone bodies.",
      "",
      "Glucose and sodium co-transport is an action of insulin on sodium metabolism. It has nothing to do with ketone body formation.",
-     "Unchecked protein catabolism wastes muscle and feeds gluconeogenesis with amino acids. That adds to glucose, not to ketone bodies."
+     "Unchecked protein catabolism wastes muscle and feeds gluconeogenesis with amino acids. That mainly adds to glucose, while ketone bodies come mainly from the fatty acids released by lipolysis."
     ],
     "slides": [
      {
@@ -419,7 +419,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "pub": "Frontiers in Endocrinology, 2026",
    "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12827098/"
   },
-  "dx": "Phaeochromocytoma of the left adrenal gland presenting as atypical diabetes, with remission of diabetes and hypertension after adrenalectomy. She also had episodes of severe hypoglycaemia, which the authors attribute to tumour IGF-2, beyond the course."
+  "dx": "Phaeochromocytoma of the left adrenal gland presenting as atypical diabetes, with remission of diabetes and hypertension after adrenalectomy. She also had episodes of severe hypoglycaemia, which the authors suggest may come from tumour IGF-2, never measured. This is beyond the course."
  },
  {
   "id": "biochem-v-am-steroid-crisis",
@@ -427,22 +427,22 @@ SINA.vbank = (SINA.vbank || []).concat([
   "lecs": [
    "biochem-adrenal-medulla"
   ],
-  "title": "A crisis after a course of prednisone",
-  "stem": "A 60-year-old man with long-standing hypertension and a supraventricular tachycardia treated with metoprolol and diltiazem is given prednisone for a presumed gout flare. He then develops severe abdominal pain, repeated vomiting and sweating. On arrival his blood pressure is 180/100 and heart rate in the 120s, and his chest x-ray suggests pulmonary oedema. CT shows a 5 cm solid right adrenal mass. Serum metanephrine is 43.7 nmol/L (0.00 to 0.49) and normetanephrine 22.2 nmol/L (0.00 to 0.89).",
+  "title": "Chest pain after treatment for a sore throat",
+  "stem": "A 39-year-old woman with no significant medical history is treated in the emergency department for streptococcal pharyngitis with oral antibiotics and 10 mg of dexamethasone, then sent home. Less than 24 hours later she returns with sudden stabbing chest pain, sweating and near syncope, a fast heart rate and a blood pressure of 211/120 mmHg. Her coronary angiogram is normal, but she develops pulmonary oedema and cardiogenic shock. Weeks later, with palpitations, sweating and poorly controlled blood pressure, her plasma free normetanephrine is 538 pg/mL (up to 148), her 24-hour urine metanephrine 358 ug (19 to 140) and normetanephrine 1461 ug (52 to 310), and CT shows a 2.2 cm right adrenal mass.",
   "qs": [
    {
-    "q": "Through which course mechanism could the new drug have set off this crisis?",
+    "q": "Through which course mechanism could the steroid she was given have set off this crisis?",
     "options": [
      "By raising ACTH, which drives the synthesis of dopa and noradrenaline",
      "By blocking alpha 2 receptors that brake noradrenaline release",
      "By blocking COMT, so the catecholamines escape their breakdown",
      "By stimulating the enzymes that make adrenaline and noradrenaline"
     ],
-    "why": "Very high plasma metanephrine and normetanephrine with an adrenal mass mean a phaeochromocytoma. Prednisone is a glucocorticoid, and the course states that cortisol stimulates the synthesis of adrenaline and noradrenaline by acting on the synthesis enzymes. More catecholamine output from an already secreting tumour fits his crisis. The report only says that corticosteroids can precipitate such crises, so the mechanism here is the course's.",
+    "why": "High metanephrine and normetanephrine with an adrenal mass mean a phaeochromocytoma. Dexamethasone is a glucocorticoid, and the course states that cortisol stimulates the synthesis of adrenaline and noradrenaline by acting on the synthesis enzymes. More catecholamine output from a tumour already secreting them fits her crisis, and the authors likewise suggest that the high steroid dose raised catecholamine synthesis.",
     "notes": [
      "ACTH does stimulate dopa and noradrenaline synthesis, but a glucocorticoid exerts negative feedback on ACTH and CRF, so it lowers ACTH.",
      "Alpha 2 receptors on axon terminals do inhibit noradrenaline release, but the course does not give glucocorticoids any action on them.",
-     "COMT is the enzyme that forms metanephrine and normetanephrine. Both are very high here, so COMT is clearly working.",
+     "COMT is the enzyme that forms metanephrine and normetanephrine. Both are high here, so COMT is clearly working.",
      ""
     ],
     "slides": [
@@ -476,12 +476,12 @@ SINA.vbank = (SINA.vbank || []).concat([
    }
   ],
   "source": {
-   "t": "Glucocorticoids and Pheochromocytoma: a Recipe for Disaster?",
-   "j": "Chandrashekar N, Asp AA. Journal of the Endocrine Society, 2021 (meeting abstract)",
-   "pub": "the Journal of the Endocrine Society, 2021",
-   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8089285"
+   "t": "Transient cardiogenic shock during a crisis of pheochromocytoma triggered by high-dose exogenous corticosteroids",
+   "j": "Ibrahim M et al. BMJ Case Reports, 2015",
+   "pub": "BMJ Case Reports, 2015",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4336878/"
   },
-  "dx": "Glucocorticoid-induced phaeochromocytoma crisis, with a 5 cm right adrenal phaeochromocytoma removed about three weeks later after alpha blockade. The role of beta blockers and the bowel obstruction seen on CT are beyond the course."
+  "dx": "Phaeochromocytoma crisis with stress cardiomyopathy and cardiogenic shock after high dose dexamethasone, from a 2.2 cm right adrenal phaeochromocytoma removed after alpha blockade. The cardiomyopathy and the beta blocker she was given for a presumed heart attack are beyond the course."
  },
  {
   "id": "biochem-v-st-17ohp-loop",
@@ -503,7 +503,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "why": "With 21-hydroxylase deficiency, cortisol cannot be made, so there is no negative feedback on the anterior pituitary and ACTH is hypersecreted. ACTH stimulates cholesterol 20-22 desmolase, the key enzyme of the common phase, so more steroid enters the pathway and accumulates upstream of the block as 17-hydroxyprogesterone. The tutorial uses this upstream accumulation to diagnose the disease. His salt loss reflects the missing aldosterone.",
     "notes": [
-     "Aldosterone is indeed low, but the course regulates the adrenal steroid pathway through ACTH. Renin acts on aldosterone, not on desmolase.",
+     "Aldosterone is indeed low, but the course regulates the cortisol pathway, where 17-hydroxyprogesterone builds up, through ACTH. Beyond the course: renin, through angiotensin, drives aldosterone output in the glomerular zone, which does not make 17-hydroxyprogesterone.",
      "Androgens exert their negative feedback on FSH and LH, which would lower them, and the excess androgens of this disease come from the adrenal under ACTH drive.",
      "His sodium of 116 and potassium of 6.1 show too little aldosterone, not too much.",
      ""
@@ -570,10 +570,10 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "why": "Low cortisol with a high ACTH, virilisation and a huge 11-deoxycortisol point to 11-hydroxylase deficiency, where the last step to cortisol is blocked. The course lists high blood pressure due to raised D.O.C in this deficiency, with absent or low corticosterone, cortisol and aldosterone. DOC is weaker than aldosterone, but in this disease it piles up in large amounts, so its mineralocorticoid action is enough to raise blood pressure and lower potassium, as slide 63 states. DOC is the 21-hydroxylated product of progesterone that has a mineralocorticoid activity, and it accumulates ahead of the 11-beta hydroxylase step.",
     "notes": [
-     "Corticosterone does have both actions, but it is made by 11-beta hydroxylase, the blocked enzyme, so the course gives it as absent or low here.",
+     "Corticosterone does have both actions, but the course gives it as absent or low in this deficiency.",
      "Progesterone acting on the aldosterone receptor is the course's example of a rare receptor mutation in pregnancy, not of this enzyme block.",
      "",
-     "The course gives absent or low aldosterone in 11-hydroxylase deficiency, since making it requires the blocked 11-beta hydroxylation."
+     "The course gives absent or low aldosterone in 11-hydroxylase deficiency. Beyond the course: aldosterone synthase in the glomerular zone is spared, but the large DOC excess retains salt and suppresses renin, so aldosterone output falls."
     ],
     "slides": [
      {
@@ -761,6 +761,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/biochem-steroids/40.jpg",
       "lec": "Steroid hormones",
       "n": 40
+     },
+     {
+      "src": "files/slides/biochem-steroids/39.jpg",
+      "lec": "Steroid hormones",
+      "n": 39
      }
     ],
     "answer": 3
@@ -838,19 +843,19 @@ SINA.vbank = (SINA.vbank || []).concat([
    "biochem-steroids"
   ],
   "title": "Hypertension that came with pregnancy",
-  "stem": "A 24-year-old woman with normal blood pressure before pregnancy develops marked hypertension early in her pregnancy, and it worsens as the pregnancy advances. Her potassium is low, yet her aldosterone is found to be very low.",
+  "stem": "A 24-year-old woman's blood pressure rises sharply early in her pregnancy and worsens as the pregnancy advances. Her potassium is low, yet her aldosterone is found to be very low.",
   "qs": [
    {
     "q": "Which mechanism does the course give for this kind of hypertension?",
     "options": [
-     "Estrogen raising her renin and her aldosterone",
+     "Angiotensin II constricting her arterioles directly",
      "Cortisol from the fetal adrenal acting on her receptor",
      "Progesterone blocking the aldosterone receptor as usual",
      "Progesterone acting on a mutated aldosterone receptor"
     ],
     "why": "Progesterone rises considerably in pregnancy and normally acts as an anti-mineralocorticoid, a natural antagonist of the aldosterone receptor. In the course's clinical case, a rare genetic mutation makes the receptor recognise progesterone, its structural relative, as a potent agonist, so the more progesterone the pregnancy makes, the more the receptor is driven. This is a teaching case. The low potassium and low aldosterone are not on the slide but follow from the course's aldosterone actions and its regulation by blood volume.",
     "notes": [
-     "A rise in renin and aldosterone would show as a high aldosterone, and hers is very low. The course names progesterone acting on a mutated receptor.",
+     "Angiotensin II also stimulates aldosterone release, so a raised angiotensin II would come with a high aldosterone, and hers is very low. The course names progesterone acting on a mutated receptor.",
      "The course gives fetal cortisol a role in fetal development, not in maternal hypertension, and its gravidic hypertension case involves progesterone.",
      "Blocking the receptor is progesterone's normal anti-mineralocorticoid role, which would lower blood pressure, not raise it.",
      ""
@@ -875,6 +880,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/biochem-steroids/54.jpg",
       "lec": "Steroid hormones",
       "n": 54
+     },
+     {
+      "src": "files/slides/biochem-steroids/45.jpg",
+      "lec": "Steroid hormones",
+      "n": 45
      }
     ],
     "answer": 3
@@ -956,7 +966,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "biochem-thyroid"
   ],
   "title": "A high T4 on newborn screening",
-  "stem": "A 27-day-old baby, born at 39+2 weeks, is referred because neonatal screening found a high thyroxine, and the mother has no thyroid disease. At the referring hospital, T4 is 18.83 ug/dL (5.9 to 16.0), TSH is inside its 0.5 to 6.5 mIU/L range and free T4 is 1.99 ng/dL (0.8 to 2.1). The baby is growing and developing normally.",
+  "stem": "A 27-day-old baby, born at 39+2 weeks, is referred because neonatal screening found a high thyroxine, and the mother has no thyroid disease. At the referring hospital, T4 is 18.83 ug/dL (5.9 to 16.0), TSH is inside its 0.5 to 6.5 mIU/L range and free T4 is 1.99 ng/dL (0.8 to 2.1).",
   "qs": [
    {
     "q": "How should these thyroid results be interpreted?",
@@ -1060,7 +1070,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "biochem-thyroid"
   ],
   "title": "Weight loss on a heart rhythm drug",
-  "stem": "A 55-year-old man with left ventricular impairment and atrial fibrillation has been taking amiodarone since a failed cardioversion. Routine tests by his GP show TSH below 0.008 mIU/L, free T4 52 pmol/L and free T3 12.4 pmol/L, and antibodies to the TSH receptor and to thyroid peroxidase are negative. He later presents with three weeks of worsening breathlessness and leg oedema and an 8 kg weight loss over a month, with no neck pain or swelling.",
+  "stem": "A 55-year-old man with left ventricular impairment and atrial fibrillation has been taking amiodarone, begun after a failed cardioversion. Routine tests by his GP show TSH below 0.008 mIU/L, free T4 52 pmol/L and free T3 12.4 pmol/L, and antibodies to the TSH receptor and to thyroid peroxidase are negative. He later presents with three weeks of worsening breathlessness and leg oedema and an 8 kg weight loss over a month, with no neck pain or swelling.",
   "qs": [
    {
     "q": "What thyroid follow-up does the course require when this drug is prescribed?",
@@ -1111,23 +1121,23 @@ SINA.vbank = (SINA.vbank || []).concat([
   "lecs": [
    "biochem-thyroid"
   ],
-  "title": "No thyroid in the neck at birth",
-  "stem": "A boy is found at birth to have an abnormally high cord blood TSH of 70.75, and he is started on levothyroxine on day 5 of life. At age 3, technetium scintigraphy shows a focal area of uptake under the tongue and no uptake in either thyroid lobe. At 9 he is referred for throat discomfort, and ultrasound shows a 0.8 by 1.3 cm sublingual structure and only minimal tissue in both thyroid beds.",
+  "title": "A thyroid that was not in the neck",
+  "stem": "A boy is found at birth to have a very high cord blood TSH, and he is started on levothyroxine, a T4 tablet, on day 5 of life. At age 3, technetium scintigraphy shows a focal area of uptake under the tongue and no uptake in either thyroid lobe. At 9 he is referred for throat discomfort, and ultrasound shows a 0.8 by 1.3 cm sublingual structure and only minimal tissue in both thyroid beds.",
   "qs": [
    {
-    "q": "Which situation best explains his newborn TSH and his scans together?",
+    "q": "Read together with his treatment, what does his newborn TSH show about the tissue under his tongue?",
     "options": [
-     "Peripheral hypothyroidism, from a gland that developed in the wrong place",
-     "Iodine deficiency, with TSH swelling a normal gland that stays in its place",
-     "Central hypothyroidism, from a pituitary that is unable to secrete TSH",
-     "A TSH receptor mutation, leaving a normally placed gland unresponsive"
+     "Peripheral hyperthyroidism, the tissue secreting on its own",
+     "Central hypothyroidism, the tissue getting too little TSH drive",
+     "Peripheral hypothyroidism, the tissue making too little hormone",
+     "Central hyperthyroidism, TSH driving the tissue too hard"
     ],
-    "why": "A very high TSH at birth means the pituitary is pushing a gland that cannot make enough hormone, which is peripheral hypothyroidism. The scans find the thyroid tissue under the tongue instead of in the neck, which is congenital ectopia of the thyroid. The course warns that untreated congenital hypothyroidism causes cretinism and dwarfism, which is why levothyroxine was started on day 5.",
+    "why": "The course uses T4 as the replacement treatment of hypothyroidism, so he was treated for too little thyroid hormone, and TSH then locates the fault. A very high TSH means the pituitary is pushing thyroid tissue that cannot make enough hormone, which is peripheral hypothyroidism. The scans find that tissue under the tongue instead of in the neck, the congenital ectopia of the course, which untreated causes cretinism and dwarfism.",
     "notes": [
+     "Tissue secreting on its own would raise T4, which suppresses TSH by negative feedback. His TSH is very high, and he needed T4 replacement.",
+     "In central hypothyroidism the pituitary or hypothalamus fails, so TSH is not raised. His TSH is very high, which places the fault in the thyroid tissue itself.",
      "",
-     "Iodine deficiency gives a goitre in the normal place. His lobes are almost empty and the tissue sits under the tongue.",
-     "A failing pituitary gives a low or inappropriately normal TSH. His TSH is very high.",
-     "A receptor mutation also gives a high TSH, but the gland would sit in the neck. His tissue lies under the tongue."
+     "Central hyperthyroidism also raises TSH, but the thyroid then over-secretes its hormones. He was given T4, the course replacement for hypothyroidism."
     ],
     "slides": [
      {
@@ -1141,11 +1151,6 @@ SINA.vbank = (SINA.vbank || []).concat([
       "n": 29
      },
      {
-      "src": "files/slides/biochem-thyroid/34.jpg",
-      "lec": "Thyroid hormones",
-      "n": 34
-     },
-     {
       "src": "files/slides/biochem-thyroid/35.jpg",
       "lec": "Thyroid hormones",
       "n": 35
@@ -1154,9 +1159,14 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/biochem-thyroid/36.jpg",
       "lec": "Thyroid hormones",
       "n": 36
+     },
+     {
+      "src": "files/slides/biochem-thyroid/37.jpg",
+      "lec": "Thyroid hormones",
+      "n": 37
      }
     ],
-    "answer": 0
+    "answer": 2
    }
   ],
   "source": {
@@ -1174,21 +1184,21 @@ SINA.vbank = (SINA.vbank || []).concat([
    "biochem-thyroid"
   ],
   "title": "Cold, slow and a firm goitre",
-  "stem": "A 38-year-old woman has gained weight, feels cold, is constipated and has dry, pale skin with puffy eyes. Her thyroid is diffusely enlarged and firm in its normal place in the neck. Her free T4 is low and her ultrasensitive TSH is high. She eats a normal diet with iodised salt and has had no thyroid surgery or radiotherapy.",
+  "stem": "A 38-year-old woman has gained weight, feels cold, is constipated and has dry, pale skin with puffy eyes. Her thyroid is diffusely enlarged and firm. Her free T4 is low and her ultrasensitive TSH is high. She eats a normal diet with iodised salt and has had no thyroid surgery or radiotherapy.",
   "qs": [
    {
     "q": "Which test does the course use next to find the cause?",
     "options": [
      "Anti-TSH receptor antibodies, to show a stimulation of the gland",
      "A TSH receptor gene study, to show a receptor insensitive to TSH",
-     "Thyroid scintigraphy, to show a gland that has developed ectopically",
+     "A TBG assay, to show an excess of thyroxine binding protein",
      "Anti-thyroglobulin antibodies, to show an autoimmune thyroiditis"
     ],
     "why": "Low free T4 makes the positive diagnosis of hypothyroidism, and the high TSH locates it in the gland itself, peripheral hypothyroidism with a goitre from constant TSH stimulation. Among goitrous causes, the course lists Hashimoto thyroiditis, common in women, and iodine deficiency, which her diet makes unlikely. For the etiological diagnosis the course names the assay of anti-thyroglobulin antibodies in Hashimoto thyroiditis. This is a teaching case.",
     "notes": [
      "Antibodies that stimulate the TSH receptor cause Graves disease, a hyperthyroidism. She is hypothyroid.",
      "A receptor insensitive to TSH cannot be driven by TSH, so it would not explain a gland enlarged by TSH stimulation. The course also calls such mutations rare.",
-     "An ectopic gland is a congenital cause found in infancy, and her goitre lies in the normal place in the neck.",
+     "A TBG excess raises total T4 but leaves free T4 and TSH normal. Her free T4 is low and her TSH high, so her hypothyroidism is real.",
      ""
     ],
     "slides": [
@@ -1221,6 +1231,16 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/biochem-thyroid/36.jpg",
       "lec": "Thyroid hormones",
       "n": 36
+     },
+     {
+      "src": "files/slides/biochem-thyroid/13.jpg",
+      "lec": "Thyroid hormones",
+      "n": 13
+     },
+     {
+      "src": "files/slides/biochem-thyroid/14.jpg",
+      "lec": "Thyroid hormones",
+      "n": 14
      }
     ],
     "answer": 3
@@ -1302,7 +1322,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Calcitonin, acting mainly on the bone",
      "Calcitriol, acting on bone, gut and kidney"
     ],
-    "why": "His albumin is normal, so his high calcium is real, and his PTH is high in the face of it. PTH activates bone decalcification, intestinal absorption and renal reabsorption of calcium, while its action on phosphorus at the same three tissues is inverse. The course sums this up as hypercalcaemic and hypophosphataemic, the pattern he shows. A right parathyroid adenoma was removed.",
+    "why": "His albumin is normal, so his high calcium is real, and his PTH is high in the face of it. PTH activates bone decalcification, intestinal absorption and renal reabsorption of calcium, and the course sums up its action as hypercalcaemic and hypophosphataemic, the pattern he shows. Slide 16 calls its action on phosphorus inverse at all three tissues, which oversimplifies. Beyond the course, bone resorption releases phosphate too, and the fall comes from the kidney, where PTH lowers phosphate reabsorption so phosphate is lost in the urine. A right parathyroid adenoma was removed.",
     "notes": [
      "Cortisol decreases calcium absorption and bone mineralisation, so it would not raise calcium, and the course does not make it a regulator of calcaemia.",
      "",

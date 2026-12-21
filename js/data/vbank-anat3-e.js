@@ -79,7 +79,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "At the L3 vertebra, because the filum terminale pulls the cord upward during growth",
      "At the L3 vertebra, because the vertebral column keeps growing after the cord stops"
     ],
-    "why": "The cord stops growing at about age 4, while the vertebral column grows until 14 to 18, so the end of the cord appears to climb, from S1 at 6 months of fetal life to L3 at birth and the L1/L2 disc in adults. Below that level the canal holds only the roots of the cauda equina, which is why a needle low in the lumbar canal normally spares the cord. In her the conus still lay at L5, the level the needle was aimed at.",
+    "why": "The cord stops growing at about age 4, while the vertebral column grows until 14 to 18, so the end of the cord appears to climb, from S1 at 6 months of fetal life to L3 at birth and the L1/L2 disc in adults. Below that level the canal holds only the roots of the cauda equina, which is why a needle low in the lumbar canal normally spares the cord. In her the conus still lay at L5, below the L4/5 interspace the needle was aimed at, so the cord was in the needle's path.",
     "notes": [
      "",
      "The level is right, but the filum terminale anchors the cord downward to the coccyx. The rise comes from the column outgrowing the cord.",
@@ -117,7 +117,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "pub": "Anaesthesia Reports, 2019",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6931306/"
   },
-  "dx": "A low-lying tethered cord, with the conus at L5 and a thickened filum terminale, in a woman with previously undiagnosed Klippel-Feil syndrome. The authors thought the spinal needle had injured the cord, and her symptoms had almost completely resolved at neurology follow-up."
+  "dx": "A low-lying tethered cord, with the conus at L5 and a thickened filum terminale, in a woman with previously undiagnosed Klippel-Feil syndrome. The authors reported a cord injury after the spinal anaesthetic and noted that a needle at L4/5 would still have endangered a cord tethered down to L5. Her symptoms had almost completely resolved at neurology follow-up."
  },
  {
   "id": "anat3-v-smoker-small-pupil",
@@ -387,11 +387,6 @@ SINA.vbank = (SINA.vbank || []).concat([
       "n": 15
      },
      {
-      "src": "files/slides/anat3-spinal-cord/16.jpg",
-      "lec": "Anatomy of the spinal cord",
-      "n": 16
-     },
-     {
       "src": "files/slides/anat3-spinal-cord/20.jpg",
       "lec": "Anatomy of the spinal cord",
       "n": 20
@@ -649,7 +644,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "pub": "The Neurohospitalist, 2021",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7958683/"
   },
-  "dx": "Infarction of the left medial medulla, Dejerine syndrome, with thrombus in both vertebral arteries."
+  "dx": "Infarction of the left medial medulla, Dejerine syndrome, with acute occlusion of both vertebral arteries."
  },
  {
   "id": "anat3-v-falling-to-the-left",
@@ -994,7 +989,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "pub": "The Neurohospitalist, 2021",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7958683/"
   },
-  "dx": "Infarction of the left medial medulla, Dejerine syndrome, with thrombus in both vertebral arteries. That the tongue deviates toward the side of a hypoglossal lesion is beyond the course."
+  "dx": "Infarction of the left medial medulla, Dejerine syndrome, with acute occlusion of both vertebral arteries. That the tongue deviates toward the side of a hypoglossal lesion is beyond the course."
  },
  {
   "id": "anat3-v-tremor-anticholinergic",
@@ -1009,16 +1004,16 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "Why does blocking acetylcholine help his tremor?",
     "options": [
      "Falling dopamine leaves acetylcholine in the striatum relatively in excess",
-     "Falling acetylcholine leaves dopamine in the striatum relatively in excess",
+     "Falling GABA in the globus pallidus leaves acetylcholine in the striatum relatively in excess",
      "Excess acetylcholine at the neuromuscular junction makes his muscles shake",
      "Acetylcholine is the main inhibitory transmitter of the striatum and is overactive"
     ],
     "why": "Rigidity, tremor and slowness of movement are the effects of dopamine deficiency, as in Parkinson's disease. Dopamine from the substantia nigra pars compacta normally balances acetylcholine from the cholinergic interneurons of the striatum. When dopamine falls, acetylcholine is relatively in excess and drives tremor and rigidity, so anticholinergic drugs help restore the balance.",
     "notes": [
      "",
-     "It is dopamine, made by the substantia nigra pars compacta, that falls in this picture of rigidity, tremor and slowness.",
+     "The lecture links GABA dysfunction to hyperkinetic disorders such as chorea. His rigidity, tremor and slowness point to a fall in dopamine from the substantia nigra pars compacta.",
      "The drug helps by restoring the balance in the striatum, where acetylcholine works against dopamine, not at the neuromuscular junction.",
-     "In the striatum acetylcholine is excitatory. The lecture calls dopamine the inhibitory transmitter there."
+     "In the striatum acetylcholine is excitatory, and it works against dopamine. The lecture names GABA, found in the striatum, as the major inhibitory transmitter."
     ],
     "slides": [
      {
@@ -1030,6 +1025,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/anat3-descending-tracts/52.jpg",
       "lec": "Functional anatomy: the descending tracts",
       "n": 52
+     },
+     {
+      "src": "files/slides/anat3-descending-tracts/53.jpg",
+      "lec": "Functional anatomy: the descending tracts",
+      "n": 53
      },
      {
       "src": "files/slides/anat3-descending-tracts/35.jpg",
@@ -1163,7 +1163,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "anat3-descending-tracts"
   ],
   "title": "A stab wound and a weak left leg",
-  "stem": "A 38-year-old man is stabbed once in the left midthoracic back with a 20 cm kitchen knife, which lodges at the T11 vertebral body. His left lower limb is markedly weak, with motor function 1/5 at the hip, knee and ankle, and its patellar and Achilles reflexes are decreased to 1+. Strength in his right lower limb is 5/5.",
+  "stem": "A 38-year-old man is stabbed once in the left midthoracic back with a 20 cm kitchen knife, which lodges at the T11 vertebral body. His left lower limb has no movement, motor function 0/5, and its patellar and Achilles reflexes are decreased to 1+. Strength in his right lower limb is 5/5.",
   "qs": [
    {
     "q": "Damage to which tract best explains the weakness of his left leg?",
@@ -1391,7 +1391,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "The phrenic nerve, from roots C3 to C5, mainly C4",
      "The vagus nerve, a mixed cranial nerve from the brainstem"
     ],
-    "why": "The phrenic nerve arises mainly from C4, with contributions from C3 and C5, and descends across the anterior scalene into the thorax to supply the diaphragm. An interscalene block is aimed at the brachial plexus, C5 to T1, between the scalene muscles, so the phrenic nerve on the anterior scalene lies right next to the block site and can be injured by it, letting that half of the diaphragm rise.",
+    "why": "The phrenic nerve arises mainly from C4, with contributions from C3 and C5, and descends across the anterior scalene into the thorax to supply the diaphragm. Beyond the course: an interscalene block is injected around the brachial plexus between the anterior and middle scalene muscles, right next to the phrenic nerve on the anterior scalene, so the nerve can be injured by it, letting that half of the diaphragm rise.",
     "notes": [
      "The accessory nerve controls neck muscles together with the cervical spinal nerves, not the diaphragm.",
      "The axillary nerve supplies the arm, and no branch of the brachial plexus supplies the diaphragm.",

@@ -258,7 +258,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "pub": "BMJ Case Reports, 2018",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6202978"
   },
-  "dx": "Acute inflammatory demyelinating polyradiculopathy, a form of Guillain-Barré syndrome, which recurred about a year later. She improved with intravenous immunoglobulin, and plasma exchange in the second episode. Her normal spinal fluid protein, unusual for this disease, is beyond the course."
+  "dx": "Acute inflammatory demyelinating polyradiculopathy, a form of Guillain-Barré syndrome, which recurred more than a year later. She improved with intravenous immunoglobulin, and plasma exchange in the second episode. Her normal spinal fluid protein, unusual for this disease, is beyond the course."
  },
  {
   "id": "physio-v-coconut-water-weakness",
@@ -273,14 +273,14 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "How does the high potassium outside his cells best explain his weakness?",
     "options": [
      "More K+ leaks out, so the resting potential becomes more negative and lies too far below threshold",
-     "K+ enters through voltage-gated channels, so every action potential is stuck in its dip phase",
+     "K+ enters through voltage-gated channels, so his action potentials stay stuck in their dip phase",
      "K+ opens ligand-gated channels at the synapses, so graded potentials cancel out before threshold",
      "Less K+ leaks out, so the membrane rests less negative and many Na+ channels sit inactivated"
     ],
     "why": "The lecture explains rest mainly by K+ leaking out through leaky channels down its concentration gradient, which makes the inside negative, near the K+ equilibrium of minus 90 mV. Raising K+ outside shrinks that gradient, so less K+ leaks out and the resting potential becomes less negative. Slide 72 shows that the inactivation gate of the Na+ channel reopens only once the membrane repolarizes, so a membrane held depolarized keeps many of these channels inactivated, the state that makes the absolute refractory period. Without available Na+ channels, nerve and muscle cannot fire, so he is weak. The authors also put the weakness down to a prolonged depolarization of the membrane.",
     "notes": [
      "This reverses the gradient. With more K+ outside, the push for K+ to leave is smaller, not larger, so the membrane moves toward less negative values.",
-     "Voltage-gated K+ channels open during repolarization and let K+ out, not in. The dip after a spike is brief and does not depend on the K+ level outside.",
+     "Voltage-gated K+ channels open during repolarization and let K+ out, not in. The dip is this K+ outflow pulling the membrane toward the K+ equilibrium, which is set by the K+ gradient, so more K+ outside would make the dip smaller.",
      "Ligand-gated channels open when a transmitter binds, not when K+ rises outside. His problem lies in the resting membrane of nerve and muscle.",
      ""
     ],
@@ -392,7 +392,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "physio-intro-neuro"
   ],
   "title": "Like walking on broken glass",
-  "stem": "Two weeks after a viral upper respiratory infection, a previously healthy 30-year-old woman develops tingling and numbness in her toes that spreads to her feet and hands over about a week, followed by stabbing sensations in her feet like walking on broken glass. Her strength and tendon reflexes are normal, pin sensation is reduced on the soles, and vibration and position sense are intact. Nerve conduction studies and tests of her heart rate and sweating reflexes are normal, but a skin biopsy finds very few nerve endings in the epidermis.",
+  "stem": "Two weeks after a viral upper respiratory infection, a previously healthy 30-year-old woman develops tingling and numbness in her right toes that spreads to both feet and hands over about a week, followed by stabbing sensations in her feet like walking on broken glass. Her strength and tendon reflexes are normal, pin sensation is reduced on the soles, and vibration and position sense are intact. Nerve conduction studies and tests of her heart rate and sweating reflexes are normal, but a skin biopsy finds very few nerve endings in the epidermis.",
   "qs": [
    {
     "q": "Which fibres best fit the ones that are damaged?",
@@ -501,7 +501,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "What explains why the second shock must be stronger at the slightly longer gap?",
     "options": [
      "Few Na+ channels are available again, and K+ is still leaving the cells",
-     "The Na+ channels are all either fully open or inactivated at this moment",
+     "The Na+ channels are either fully open or inactivated at this moment",
      "The membrane is still held above threshold, so it cannot fire a new spike",
      "The leaky K+ channels have closed, so the cells have no resting potential"
     ],
@@ -544,17 +544,17 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 63-year-old man with incomplete vaccination cut his right knee on a disc grinder a week ago, and the wound was stitched at a rural clinic. For two days he has had facial spasms, and now he has lockjaw, a fixed grin, a stiff neck, tight abdominal muscles, stiff limbs and generalized back-arching spasms. Blood cultures grow Clostridium tetani.",
   "qs": [
    {
-    "q": "The toxin of this bacterium acts on the inhibitory interneurons that synapse on motor neurons in his spinal cord. Which change best explains his constant spasms?",
+    "q": "The toxin of this bacterium blocks the release of GABA and glycine. Which change best explains his constant spasms?",
     "options": [
-     "More glutamate reaches his motor neurons, so their EPSPs outweigh the IPSPs",
-     "Less GABA and glycine reach his motor neurons, so his muscle fibres fire on their own without them",
+     "Less GABA and glycine reach his muscle fibres, so ACh acts on them unopposed",
+     "Less GABA and glycine reach his muscle fibres, so they fire on their own without ACh",
      "Less GABA and glycine reach his motor neurons, so fewer IPSPs offset their EPSPs",
      "Less GABA and glycine reach his motor neurons, so their resting potential rises above threshold"
     ],
-    "why": "GABA and glycine are the inhibitory transmitters of the lecture. They open channels that let Cl- in and produce IPSPs that hyperpolarize the motor neuron and reduce its firing, and the lecture says EPSPs and IPSPs are summed and can cancel each other out at the axon hillock. Tetanus toxin blocks the release of GABA and glycine from these spinal interneurons, so the motor neurons lose their IPSPs, excitatory input reaches threshold far more often, and the muscles go into spasm. The lost inhibition is on the motor neurons in the spinal cord, not at the neuromuscular junction, which has no inhibitory synapse.",
+    "why": "GABA and glycine are the inhibitory transmitters of the lecture. They open channels that let Cl- in and produce IPSPs that hyperpolarize the motor neuron and reduce its firing, and the lecture says EPSPs and IPSPs are summed and can cancel each other out at the axon hillock. Tetanus toxin blocks the release of GABA and glycine from inhibitory interneurons in the spinal cord, so the motor neurons lose their IPSPs, excitatory input reaches threshold far more often, and the muscles go into spasm. The muscle fibres themselves are driven by acetylcholine at the neuromuscular junction, where the lecture makes it excitatory through nicotinic receptors. Where the toxin acts in the cord is beyond the course.",
     "notes": [
-     "The toxin acts on inhibitory interneurons, whose transmitters are GABA and glycine, not on excitatory input. Glutamate is the main excitatory transmitter, and nothing here raises it.",
-     "Skeletal muscle fibres contract when their motor neuron fires and releases ACh. The spasms come from overactive motor neurons, not from fibres firing by themselves.",
+     "The lecture has GABA and glycine act on postsynaptic neurons, summed with EPSPs at the axon hillock. At the neuromuscular junction the transmitter is ACh, excitatory through nicotinic receptors, so the lost inhibition lies on the motor neurons.",
+     "The lecture has GABA and glycine hyperpolarize postsynaptic neurons. Skeletal muscle fibres contract when their motor neuron fires and releases ACh, so the spasms come from overactive motor neurons, not from fibres firing by themselves.",
      "",
      "IPSPs offset EPSPs at the axon hillock, but the lecture explains the resting potential by K+, Na+ and trapped proteins, not by inhibitory input. Losing IPSPs leaves rest near minus 70 mV and lets EPSPs reach threshold more easily."
     ],
@@ -609,22 +609,22 @@ SINA.vbank = (SINA.vbank || []).concat([
    "physio-intro-neuro"
   ],
   "title": "Tight airways and twitching muscles",
-  "stem": "An 84-year-old man is found unconscious in his field after spraying dimethoate, an organophosphate pesticide, on his olive plants. The authors explain that organophosphates make acetylcholine accumulate at synapses. On arrival his pupils are small, his tears are running, his skin is wet with sweat and his breathing is failing, with bronchoconstriction from airways full of secretions. Fasciculations are seen in his muscles, including around his mouth.",
+  "stem": "An 84-year-old man is found unconscious in his field, where he had been applying dimethoate, an organophosphate pesticide, to his olive plants. The authors explain that organophosphates make acetylcholine accumulate at synapses. On arrival his pupils are small, his tears are running, his skin is wet with sweat and his breathing is failing, with bronchoconstriction from airways full of secretions. Fasciculations are seen in his muscles, including around his mouth.",
   "qs": [
    {
     "q": "Which idea from the lecture best explains why one transmitter produces such different effects in his airways and in his skeletal muscles?",
     "options": [
      "Acetylcholine is broken down more slowly in his airways than at his skeletal muscles",
      "The response depends on the type of acetylcholine receptor each target cell carries",
-     "The airways are narrowed by norepinephrine that his sympathetic nerves release",
-     "The airways and the muscles are reached by two different transmitters from one neuron"
+     "Acetylcholine acts on one receptor type at both targets, and airway muscle responds more slowly",
+     "Parasympathetic terminals release more acetylcholine than motor nerves, so the airways react more"
     ],
     "why": "With acetylcholine accumulating, every cholinergic target is overstimulated. The lecture says a transmitter can have different effects depending on the receptor type of the postsynaptic cell, and gives acetylcholine as the example: excitatory at the neuromuscular junction through nicotinic receptors, inhibitory in cardiac muscle through muscarinic receptors. His twitching muscles reflect the nicotinic action at the neuromuscular junction. His small pupils and constricted airways match the parasympathetic responses of the intro lecture, where acetylcholine is the transmitter at every parasympathetic terminal, and even his sweating is driven by acetylcholine from sympathetic cholinergic neurons. The authors describe these signs as suggestive of a muscarinic syndrome, a receptor type beyond these slides for the airways.",
     "notes": [
      "The pesticide blocks acetylcholinesterase at all these synapses, so breakdown is slowed everywhere. A difference in breakdown cannot explain such different effects.",
      "",
-     "The intro lecture gives a sympathetic signal as dilating the bronchi. Constricted bronchi are the parasympathetic response, carried by acetylcholine.",
-     "The lecture says that, in general, one neuron type releases one type of transmitter. The pesticide raises acetylcholine, which acts on both targets."
+     "The lecture says acetylcholine excites skeletal muscle through nicotinic receptors and acts on cardiac muscle through a different, muscarinic receptor. What a target does is set by its receptor type, not by how fast it responds.",
+     "The pesticide makes acetylcholine accumulate at both targets. The lecture ties the kind of response to the receptor type of the postsynaptic cell, not to the amount of transmitter released."
     ],
     "slides": [
      {
@@ -851,7 +851,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "Why does her hand move before she feels the pain?",
     "options": [
-     "The withdrawal is integrated in her cortex, while awareness only needs a route to the spinal cord",
+     "The withdrawal is integrated in her cortex, while awareness needs a route to the spinal cord",
      "The withdrawal uses fast C fibres, while awareness travels in slower myelinated Aδ fibres",
      "The withdrawal bypasses her spinal cord, running straight from the pain receptor to her biceps",
      "The withdrawal is integrated in her spinal cord, but awareness needs a route to the cortex"
@@ -995,8 +995,8 @@ SINA.vbank = (SINA.vbank || []).concat([
   "lecs": [
    "physio-myotatic"
   ],
-  "title": "Ankle giving way after a year of sciatica",
-  "stem": "A 31-year-old man has had pain from his lower back down his left leg for a year, and for six months he has struggled to walk on his heels and his left ankle keeps giving way, with several near-falls. His left Achilles reflex is absent, and a lumbar MRI shows a disc at the L5 to S1 level touching a nerve root on the left. He starts a programme to retrain the sense of position of his ankle.",
+  "title": "Ankle instability after a year of sciatica",
+  "stem": "A 31-year-old man has had pain from his lower back down his left leg for a year, and for six months he has struggled to walk on his heels and his left ankle has felt unstable, with several near-falls. His left Achilles reflex is absent, and a lumbar MRI shows a disc at the L5 to S1 level touching a nerve root on the left. He starts a programme to retrain the sense of position of his ankle.",
   "qs": [
    {
     "q": "When his ankle starts to turn over, the muscles on the outer side of his leg are suddenly stretched. Which receptors report this, and what do they measure?",

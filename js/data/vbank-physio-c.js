@@ -82,14 +82,14 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "Which defect best explains why his muscles are slow to relax?",
     "options": [
      "Missing dystrophin, so the fibre membrane tears and the fibre cannot relax",
-     "Repeated firing of the sarcolemmal Na+ channels after each voluntary contraction",
+     "Sarcolemmal Na+ channels that stay open too long, so the fibre keeps depolarizing",
      "Slow pumping of Ca2+ back into the SR, so Ca2+ stays on troponin for longer",
      "Slow breakdown of ACh at the end plate, so the fibre keeps being depolarized"
     ],
     "why": "His EMG, which records the action potentials of his fibres, shows no repeated discharges, so the delay does not come from the fibre being fired again and again, at the end plate or along the sarcolemma. It must lie inside the fibre, after excitation. The lecture ends each contraction by pumping Ca2+ back into the SR with the sarcoplasmic Ca2+ ATPase, SERCA: until that is done, Ca2+ stays on troponin and cross-bridges keep forming. A slow pump therefore delays relaxation, worst after repeated contractions. This is Brody myopathy, from variants in the SERCA1 gene ATP2A1, and the gene name is beyond the course.",
     "notes": [
      "In the lecture, missing dystrophin means a fibre that loses its integrity and degenerates, with a very high CK. His CK is normal, and torn fibres would not explain slow relaxation.",
-     "Repeated firing of sarcolemmal action potentials is exactly what his EMG records, and it shows no repeated discharges.",
+     "Na+ channels that stay open too long would keep firing action potentials along the sarcolemma, which his EMG would record as repeated discharges. It shows none.",
      "",
      "Excess ACh at the end plate would keep firing action potentials in the fibre, and his EMG, which records those action potentials, would show repeated discharges. It shows none."
     ],
@@ -204,19 +204,19 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 26-year-old man is playing basketball when he jumps and feels a pop at the back of his left ankle, with sudden pain and difficulty walking. Squeezing his right calf makes the right foot plantar flex, but squeezing his left calf produces no plantar flexion.",
   "qs": [
    {
-    "q": "Where does the pull of the squeezed left calf fail to reach the foot?",
+    "q": "Squeezing his right calf plantar flexes his right foot although he makes no effort. How does the squeeze move the foot?",
     "options": [
-     "At the tendon, which is torn, so the pull of the calf never reaches the heel bone",
-     "At the tendon, which is intact but has lost its elastic recoil and absorbs the pull",
-     "At the sarcomeres, which are overstretched, so too few cross-bridges hold the pull",
-     "At the motor neurons, which are injured, so the calf motor units cannot pass on the pull"
+     "The squeezed calf pulls on its tendon, which becomes taut and passes the tension on to the heel bone",
+     "The pressure binds myosin heads to actin, so cross-bridges form and the calf actively shortens",
+     "The pressure shortens the actin and myosin filaments themselves, so the calf shortens passively",
+     "The pressure opens the ryanodine receptors, so SR Ca2+ release starts a contraction of the calf"
     ],
-    "why": "Squeezing the calf is a passive test: it shortens the calf without any nerve signal or cross-bridges, and the tendon carries that shortening to the bone. The lecture states that forces developed by muscle reach the skeleton through tendons, and that elastic components, tendons among them, stretch and then pass on the tension, which pulls the body part. A passive pull that does not reach the foot means the link between calf and heel bone is broken: here the Achilles tendon is torn, and a defect could be felt in it.",
+    "why": "Squeezing the relaxed calf is a passive test. He makes no effort, so no action potential reaches the T tubules, no SR Ca2+ is released and no cross-bridges cycle. The lecture states that forces developed by muscle reach the skeleton through tendons, and that elastic components, tendons among them, become taut and then pass on the tension, which pulls the body part. On his right side that link is intact, so the squeeze pulls the heel bone up. On his left side the Achilles tendon is torn, so the same squeeze cannot reach the foot.",
     "notes": [
      "",
-     "In the lecture, elastic components such as tendons stretch slightly and then transfer the tension, they do not absorb it. An intact tendon would pass the pull on to the heel.",
-     "Filament overlap sets how much active tension cross-bridges can produce. A squeezed, relaxed calf produces no active tension, so overlap cannot explain the result.",
-     "Squeezing the calf moves the foot passively, without any nerve signal, so motor neurons play no part in this test."
+     "In the lecture, myosin heads bind actin once Ca2+ released from the SR binds troponin and unmasks the binding sites, after an action potential. Pressure on a relaxed muscle does not unmask them.",
+     "The lecture states that actin and myosin do not change length. Sarcomeres shorten only when the filaments slide past each other.",
+     "In the lecture, the ryanodine receptors open when the DHP receptors of the T tubules sense an action potential. With no effort there is no action potential, so no SR Ca2+ is released."
     ],
     "slides": [
      {
@@ -235,9 +235,19 @@ SINA.vbank = (SINA.vbank || []).concat([
       "n": 33
      },
      {
-      "src": "files/slides/physio-muscle-workshop/30.jpg",
-      "lec": "Muscle physiology workshop",
-      "n": 30
+      "src": "files/slides/physio-muscle-1/27.jpg",
+      "lec": "Muscle physiology, part I: skeletal muscle structure",
+      "n": 27
+     },
+     {
+      "src": "files/slides/physio-muscle-2/11.jpg",
+      "lec": "Muscle physiology, part II",
+      "n": 11
+     },
+     {
+      "src": "files/slides/physio-muscle-2/22.jpg",
+      "lec": "Muscle physiology, part II",
+      "n": 22
      }
     ],
     "answer": 0
@@ -434,7 +444,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "physio-muscle-2"
   ],
   "title": "Better after the first few minutes",
-  "stem": "A 23-year-old man has had muscle pain with exercise since his school years. During a 12-minute walk test he covers 720 m and shows a second wind, becoming able to continue without difficulty. Twice, after tensing his arms while cheering a goal, he had severe muscle pain and urine the colour of cola, with a CK of 62,000 and then 120,000 IU/L, normal being below 250.",
+  "stem": "A 23-year-old man has had muscle pain with exercise since his school years. During a 12-minute walk test he covers 720 m and shows a second wind. Twice, after tensing his arms while cheering a goal, he had severe muscle pain and urine the colour of cola, with a CK of 62,000 and then 120,000 IU/L, normal being below 250.",
   "qs": [
    {
     "q": "What explains why his exercise tolerance improves after the first minutes of walking?",
@@ -558,7 +568,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Ryanodine receptors are not anchored, so Ca2+ leaks out of the SR and the fibres stay contracted",
      "nNOS is dislodged from its scaffold, so too little NO relaxes vessels and the muscle turns ischaemic"
     ],
-    "why": "A young boy with proximal weakness, enlarged calves, a very high CK and absent dystrophin has Duchenne muscular dystrophy, the X-linked recessive dystrophy of the lecture. Without dystrophin the fibre loses its integrity. The lecture adds a vascular mechanism: the enzyme that makes NO, nNOS, dislodges from the dystrophin-less sarcoglycan scaffold, and the lack of NO to relax vasoconstriction leads to ischaemia and further degeneration.",
+    "why": "A young boy with proximal weakness, enlarged calves, a very high CK and severely reduced dystrophin has Duchenne muscular dystrophy, the X-linked recessive dystrophy of the lecture. Without dystrophin the fibre loses its integrity. The lecture adds a vascular mechanism: the enzyme that makes NO, nNOS, dislodges from the dystrophin-less sarcoglycan scaffold, and the lack of NO to relax vasoconstriction leads to ischaemia and further degeneration.",
     "notes": [
      "The lecture states that acetylcholinesterase is bound to the end plate membrane and never links it to dystrophin. Excess ACh would cause twitching, not a progressive dystrophy.",
      "The lecture does not give myoglobin loss as the mechanism. It names displaced nNOS, too little NO and ischaemia.",
@@ -713,12 +723,12 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "Her disease destroys motor neurons. When one of them dies, what happens to the muscle fibres it supplied?",
     "options": [
-     "All of them lose their only motor input, so the nervous system can no longer make them contract",
+     "All of them lose their only motor input, so their own motor neuron can no longer make them contract",
      "Each loses part of its input but is still driven by the other motor neurons supplying it",
      "They are driven by neighbouring fibres through gap junctions, as cells of visceral smooth muscle are",
      "Only a single fibre loses its input, because each motor neuron supplies just one fibre"
     ],
-    "why": "Bulbar symptoms, wasting and fasciculations with brisk reflexes and negative receptor antibodies fit amyotrophic lateral sclerosis, a degenerative motor neuron disease that the lecture links to muscle atrophy. The lecture defines the motor unit as one motor neuron and all the fibres it innervates, and states that one neuron can supply many fibres but each fibre is innervated by a single neuron. So each neuron that dies silences its whole motor unit, and those fibres, no longer used, waste.",
+    "why": "Bulbar symptoms, wasting and fasciculations with brisk reflexes and negative receptor antibodies fit amyotrophic lateral sclerosis, a degenerative motor neuron disease that the lecture links to muscle atrophy. The lecture defines the motor unit as one motor neuron and all the fibres it innervates, and states that one neuron can supply many fibres but each fibre is innervated by a single neuron. So each neuron that dies silences its whole motor unit, and those fibres, no longer used, waste. Surviving neighbouring neurons can sprout and take over some orphaned fibres, which is beyond the course.",
     "notes": [
      "",
      "The lecture states that each muscle fibre is innervated by only a single motor neuron, not several.",
@@ -892,7 +902,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "pub": "the Journal of Emergency and Critical Care Medicine, 2022",
    "u": "https://jeccm.amegroups.org/article/view/7712/html"
   },
-  "dx": "Organophosphate poisoning, an acetylcholinesterase inhibitor. His treatment with atropine and pralidoxime is beyond the course."
+  "dx": "Organophosphate poisoning. Organophosphates inhibit acetylcholinesterase. His treatment with atropine and pralidoxime is beyond the course."
  },
  {
   "id": "physio-v-home-canned-beans",
@@ -902,7 +912,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "physio-muscle-2"
   ],
   "title": "Double vision after home-canned beans",
-  "stem": "A 51-year-old man ate home-canned green beans. About 48 hours later he developed nausea, dizziness, slurred speech and double vision, and his wife, who had also eaten them, had fallen ill a day earlier. He has drooping of both eyelids, paralysis of eye movements in all directions, difficulty speaking and swallowing and weakness of both sides of his face, with full limb strength at first. Over 3 days his pupils dilate, his tongue becomes paralysed and all four limbs become weak, and a trial of neostigmine, an acetylcholinesterase inhibitor, does not help. Botulinum toxin type A is found in his wife's serum and in the leftover beans.",
+  "stem": "A 51-year-old man ate home-canned green beans. About 48 hours later he developed nausea, dizziness, slurred speech and double vision, and his wife, who had also eaten them, had been admitted with similar symptoms a day before him. He has drooping of both eyelids, weak eye movements with double vision in all directions, difficulty speaking and swallowing and weakness of both sides of his face, with full limb strength at first. Over 3 days his pupils dilate, his tongue becomes paralysed and all four limbs become weak, and a trial of neostigmine, an acetylcholinesterase inhibitor, does not help. Botulinum toxin type A is found in his wife's serum and in the leftover beans.",
   "qs": [
    {
     "q": "Which step of neuromuscular transmission is blocked in him?",

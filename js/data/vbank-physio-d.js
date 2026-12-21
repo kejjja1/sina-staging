@@ -288,7 +288,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "why": "Water loss raises his plasma osmolarity, which stimulates ADH release. His urine of 542 mOsm/L is concentrated, though below the lecture's maximum of about 1,200 to 1,400 mOsm. The lecture shows that with maximal ADH about 119.75 of the 120 ml filtered each minute is reabsorbed, leaving only 0.25 ml/min, about 360 ml a day, of concentrated urine. Without ADH only 105 ml/min, about 88%, is reabsorbed and urine rises to 15 ml/min, about 21,600 ml a day. His filtration had also fallen, as his urea and creatinine show, which adds to the small volume, but only ADH can make his urine concentrated.",
     "notes": [
      "Without ADH the tubules reclaim only 105 of 120 ml/min, about 88%. Reclaiming over 99% needs ADH.",
-     "ADH is high, and with high ADH the lecture gives 119 to 119.75 of 120 ml/min reabsorbed. Reclaiming only about 88% is the figure for absent ADH.",
+     "ADH is high, and with maximal ADH the lecture gives 119.75 of 120 ml/min reabsorbed, and even normal ADH reclaims 119. Reclaiming only about 88% is the figure for absent ADH.",
      "",
      "Absent ADH gives the opposite picture, a large volume of dilute urine of about 21,600 ml a day. His urine is scant and concentrated."
     ],
@@ -480,7 +480,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "physio-renal-gfr"
   ],
   "title": "Swollen eyes and frothy urine",
-  "stem": "A 63-year-old man has had 18 days of morning swelling around his eyes that has spread to his ankles, and 7 days of frothy urine. His urine albumin is +++ without blood in the urine, and his serum creatinine is normal. Kidney biopsy shows no proliferation on light microscopy, no immune deposits and a glomerular basement membrane with no structural abnormality, but electron microscopy shows diffuse effacement of the foot processes of the visceral epithelial cells.",
+  "stem": "A 63-year-old man has had 18 days of morning swelling around his eyes that has spread to his ankles, and 7 days of frothy urine. His urine albumin is +++ and his serum creatinine is normal. Kidney biopsy shows no proliferation on light microscopy and no immune deposits, but electron microscopy shows diffuse effacement of the foot processes of the visceral epithelial cells.",
   "qs": [
    {
     "q": "Which part of the filtration barrier has most likely failed, letting his albumin through?",
@@ -490,12 +490,12 @@ SINA.vbank = (SINA.vbank || []).concat([
      "The mesangial cells, which engulf macromolecules hung up during filtration",
      "The fenestrated endothelium, whose 70 to 90 nm pores keep blood cells out"
     ],
-    "why": "The visceral epithelial cells of the capsule are the podocytes, whose pedicels wrap around the capillaries and leave 30 nm filtration slits. The lecture says these slits are negatively charged, an extra obstacle for large anions such as albumin, which the basement membrane also repels. His basement membrane is normal and his pedicels are effaced, so the podocyte layer of the barrier has failed. Why the pedicels efface is beyond the course.",
+    "why": "The visceral epithelial cells of the capsule are the podocytes, whose pedicels wrap around the capillaries and leave 30 nm filtration slits. The lecture says these slits are negatively charged, an extra obstacle for large anions such as albumin, which the basement membrane also repels. His pedicels are effaced, so the podocyte layer of the barrier has failed. Why the pedicels efface is beyond the course.",
     "notes": [
-     "The basement membrane does repel albumin by its negative charge, but his biopsy shows a normal membrane. The damaged cells are the podocytes.",
+     "The basement membrane does repel albumin by its negative charge, but electron microscopy places his damage in the foot processes of the visceral epithelial cells, the podocytes.",
      "",
      "Mesangial cells sit between the capillaries and clear trapped macromolecules. His biopsy shows damage to the foot processes, not to the mesangium.",
-     "The fenestrated endothelium mainly keeps blood cells out, and he has no blood in his urine. It is highly permeable and is not the cell layer damaged here."
+     "The fenestrated endothelium is highly permeable, and its pores are sized to exclude blood cells, not albumin. His electron microscopy places the damage in the foot processes."
     ],
     "slides": [
      {
@@ -722,7 +722,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Worsening Hypothyroidism in the Setting of New-Onset Nephrotic Syndrome",
    "j": "Wang Q et al. Cureus, 2023",
    "pub": "Cureus, 2023",
-   "u": "https://assets.cureus.com/uploads/case_report/pdf/178515/20230811-6867-pn4p0z.pdf"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10493181/"
   },
   "dx": "New-onset nephrotic syndrome from stage I membranous nephropathy, worsening her postoperative hypothyroidism through urinary loss of thyroid hormone and its binding proteins. She needed 300 mcg of levothyroxine and her TSH improved to 17. Membranous nephropathy is beyond the course."
  },
@@ -865,7 +865,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "physio-renal-gfr-reg"
   ],
   "title": "Low pressure after a hip replacement",
-  "stem": "A 46-year-old man with high blood pressure and mild chronic kidney disease, baseline creatinine 1.21 mg/dL, takes lisinopril and hydrochlorothiazide, and is given celecoxib before surgery. Around the time of an elective right hip replacement he becomes hypotensive and anaemic. Within 36 hours his creatinine has risen to 2.58 mg/dL, with worsening oliguria.",
+  "stem": "A 46-year-old man with high blood pressure and mild chronic kidney disease, baseline creatinine 1.21 mg/dL, takes lisinopril and hydrochlorothiazide, and is given celecoxib before surgery. Around the time of an elective right hip replacement he becomes hypotensive and anaemic. Within 36 hours his creatinine has risen to 2.58 mg/dL.",
   "qs": [
    {
     "q": "When his blood pressure fell, which pathway would normally signal his kidneys to release renin?",
@@ -947,7 +947,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Angiotensin II dilates the afferent arteriole, so he filters and passes more",
      "Angiotensin II blocks ADH release, so he loses water and drinks more"
     ],
-    "why": "Renin converts angiotensinogen to angiotensin I, which ACE converts to angiotensin II. Among its actions the lecture lists stimulating thirst, alongside vasoconstriction, efferent constriction, aldosterone and ADH secretion. His very high renin can therefore drive thirst directly. The authors attribute his polyuria and volume depletion to the stenosis, by a mechanism beyond the course.",
+    "why": "Renin converts angiotensinogen to angiotensin I, which ACE converts to angiotensin II. Among its actions the lecture lists stimulating thirst, alongside vasoconstriction, efferent constriction, aldosterone and ADH secretion. His very high renin, through angiotensin II, can therefore drive his thirst. The authors attribute his polyuria and volume depletion to the stenosis, by a mechanism beyond the course.",
     "notes": [
      "",
      "Angiotensin II constricts the efferent arteriole, raising GFR despite low pressure. It does not dilate it.",
@@ -1056,7 +1056,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "physio-renal-reabs"
   ],
   "title": "Fractures and sugar in the urine",
-  "stem": "A 64-year-old woman has had difficulty standing, a change in gait and loss of teeth since the age of 56. Since then she has had repeated fractures with bone deformities, and since 61 she cannot walk. Her fasting glucose is 5.1 mmol/L and HbA1c 5.2%, yet her urine has contained glucose since 2008. Her phosphorus and uric acid are low and her potassium is 2.9 mmol/L, her urine contains many amino acids, and her bicarbonate is 18.4 mEq/L with an alkaline urine pH of 7.0.",
+  "stem": "A 64-year-old woman has had difficulty standing, a change in gait and loss of teeth since the age of 56. Since then she has had repeated fractures with bone deformities, and since 61 she cannot walk. Her fasting glucose is 5.1 mmol/L and HbA1c 5.2%, yet her urine has contained glucose since 2008. Her phosphorus and uric acid are low and her potassium is 2.9 mmol/L, her urine contains many amino acids, and her bicarbonate is 18.4 mEq/L, yet her urine pH is 7.0.",
   "qs": [
    {
     "q": "Failure of which tubular segment best explains all of these losses?",
@@ -1123,7 +1123,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "physio-renal-reabs"
   ],
   "title": "A toddler who keeps drying out",
-  "stem": "An 18-month-old boy has failed to thrive, with repeated admissions for dehydration, and has passed large volumes of urine and drunk excessively since about 4 months of age. His blood pressure is normal. His blood pH is 7.739, potassium 2 mmol/L, chloride 70 mmol/L and sodium 125 mmol/L, and his urinary chloride is high. Genetic testing confirms classic Bartter syndrome, in which salt reabsorption by the thick ascending limb fails.",
+  "stem": "An 18-month-old boy has failed to thrive, with repeated admissions for dehydration, and has had increased thirst and frequent urination since about 4 months of age. In hospital he is found to pass large volumes of urine and drink excessively. His blood pressure is normal. His blood pH is 7.739, potassium 2 mmol/L, chloride 70 mmol/L and sodium 125 mmol/L, and his urinary chloride is high. Genetic testing confirms classic Bartter syndrome, in which salt reabsorption by the thick ascending limb fails.",
   "qs": [
    {
     "q": "Why does this defect make him pass such large volumes of urine?",

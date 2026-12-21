@@ -12,9 +12,9 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "Which particles most likely build up in her blood, and why?",
     "options": [
-     "Chylomicrons alone, which carry dietary triglycerides from the gut through the lymph",
+     "Chylomicrons, which carry dietary triglycerides from the gut through the lymph",
      "LDL and VLDL, particles the liver releases into the blood from endogenous lipids",
-     "VLDL alone, which carries the endogenous triglycerides the liver makes from glucose",
+     "VLDL, which carries the endogenous triglycerides the liver makes from glucose",
      "IDL and chylomicron remnants, remnant particles that the liver normally clears"
     ],
     "why": "Cholesterol and triglycerides raised together point to particles that carry both. The Fredrickson table lists type III, dysbetalipoproteinaemia, with IDL and chylomicron remnants raising both triglycerides and cholesterol. The lecture explains that chylomicron remnants are recognised in the liver by the receptor for their B/E apoproteins, and that IDL is processed in the liver by hepatic triglyceride lipase. When the liver fails to clear these remnant particles, they stay in the blood. That the E2 form binds the receptor poorly is beyond the course.",
@@ -224,7 +224,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Extreme hypercholesterolaemia and hypertriglyceridaemia in a man newly diagnosed with type 2 diabetes mellitus",
    "j": "Saleh A. Australian Journal of General Practice, 2019",
    "pub": "the Australian Journal of General Practice, 2019",
-   "u": "https://www1.racgp.org.au/ajgp/2019/january–february/extreme-hypercholesterolaemia"
+   "u": "https://www1.racgp.org.au/ajgp/2019/january%E2%80%93february/extreme-hypercholesterolaemia"
   },
   "dx": "Extreme hypercholesterolaemia and hypertriglyceridaemia at the diagnosis of type 2 diabetes, with triglycerides of 53.4 mmol/L, which improved on insulin, metformin, fenofibrate and rosuvastatin. At five years the report gives an LDL of 2.5 mmol/L. The drugs are beyond the course."
  },
@@ -271,7 +271,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "High-volume bilateral chylothorax presenting with hypoxemia and shock in a pediatric patient following tracheostomy revision: a case report",
    "j": "Thatcher AL et al. Journal of Medical Case Reports, 2015",
    "pub": "the Journal of Medical Case Reports, 2015",
-   "u": "https://jmedicalcasereports.biomedcentral.com/counter/pdf/10.1186/s13256-015-0721-6.pdf"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4618843"
   },
   "dx": "Massive bilateral chylothorax after cartilage graft tracheoplasty, treated by thoracic duct ligation on postoperative day 12, followed by a medium-chain fatty acid diet, which is beyond the course."
  },
@@ -282,7 +282,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "biochem-lipids"
   ],
   "title": "A lipid profile on the ward",
-  "stem": "A 56-year-old man is admitted with an acute myocardial infarction. On the second day, after a 12 hour fast and 15 minutes of rest, blood is drawn into a dry tube without haemolysis for his first lipid profile. His total cholesterol comes back lower than at a check-up the year before.",
+  "stem": "A 56-year-old man is admitted with an acute myocardial infarction. On the second day, after a 12 hour fast and 15 minutes of rest, blood is drawn into a dry tube without haemolysis for a lipid profile. His total cholesterol comes back lower than at a check-up the year before.",
   "qs": [
    {
     "q": "What should the laboratory advise about this lipid profile?",
@@ -426,7 +426,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Living with Hemoglobin of 3.7 After Bariatric Surgery! Follow-up is Key to Preventing Adverse Outcomes",
    "j": "Sagar D, Dharmarajan TS. Cureus, 2014",
    "pub": "Cureus, 2014",
-   "u": "https://assets.cureus.com/uploads/case_report/pdf/2683/1511803666-20171127-3539-8z8r3o.pdf"
+   "u": "https://www.cureus.com/articles/2683-living-with-hemoglobin-of-37-after-bariatric-surgery-follow-up-is-key-to-preventing-adverse-outcomes"
   },
   "dx": "Severe iron deficiency anaemia, presumably from malabsorption of iron after Roux-en-Y gastric bypass. She was transfused and given weekly iron infusions, and her haemoglobin later returned to 13.8 g/dl."
  },
@@ -560,7 +560,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "biochem-iron"
   ],
   "title": "Heart failure and diabetes at thirty-one",
-  "stem": "A 31-year-old man has shortness of breath, extreme lethargy and abdominal pain, and is hypotensive and tachycardic with a tanned complexion. Echocardiography shows a left ventricular ejection fraction of 5 to 10%. His HbA1c is 15% with a C-peptide of 0.07 nmol/L, reference 0.30 to 2.30, and he has isolated hypogonadotropic hypogonadism. His ferritin is 2541 μg/L, reference 30 to 500, and his transferrin saturation 90%, reference 10 to 45.",
+  "stem": "A 31-year-old man was found to have iron overload about four months ago, with a ferritin of 2541 μg/L, reference 30 to 500, and a transferrin saturation of 90%, reference 10 to 45. While awaiting treatment he developed diabetes, with an HbA1c of 15% and a C-peptide of 0.07 nmol/L, reference 0.30 to 2.30. He now has shortness of breath, extreme lethargy and abdominal pain, and is hypotensive and tachycardic with a tanned complexion. Echocardiography shows a left ventricular ejection fraction of 5 to 10%.",
   "qs": [
    {
     "q": "Why have his heart and pancreas taken up so much iron?",
@@ -570,7 +570,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "With transferrin almost saturated, iron circulates unbound and these organs take it up avidly",
      "Haemosiderin made in his liver is released into the plasma and then settles in these organs"
     ],
-    "why": "His transferrin saturation of 90% is very high. The course explains that low hepcidin raises transferrin saturation and lets iron appear that is not bound to transferrin. Iron not bound to transferrin is avidly absorbed by the liver, heart and pancreas, the target organs of systemic iron overload. This fits his heart failure, his diabetes and a gonadal insufficiency of pituitary origin, all listed among the signs of haemochromatosis.",
+    "why": "His transferrin saturation of 90% is very high. The course explains that low hepcidin raises transferrin saturation and lets iron appear that is not bound to transferrin. Iron not bound to transferrin is avidly absorbed by the liver, heart and pancreas, the target organs of systemic iron overload. This fits his heart failure and his diabetes, both listed among the signs of haemochromatosis.",
     "notes": [
      "The course links haemochromatosis to low hepcidin, which lets iron leave enterocytes and macrophages into the plasma.",
      "All cells carry transferrin receptors, but erythroblasts are the richest in them, not heart or pancreas cells.",
@@ -870,16 +870,16 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "Which mechanism does the course offer for her high sodium?",
     "options": [
-     "Water lost through her kidneys, as ADH is lacking in diabetes insipidus",
-     "Water lost through her kidneys, driven by her very high glucose",
-     "Sodium taken in beyond water, as with an infusion of hypertonic serum",
-     "Sodium and water both held back by aldosterone acting on her kidneys"
+     "Water drawn into her cells by her high glucose, concentrating the sodium in her plasma",
+     "Water lost through her kidneys, as her very high glucose drives a large urine output",
+     "Sodium gained beyond water, as her high glucose makes her kidneys hold back sodium",
+     "Sodium and water held back by aldosterone, as her glucose lowers her blood volume"
     ],
     "why": "Among the water causes of hypernatraemia, the lecture lists water loss of renal origin, with hyperglycaemia as one example. Her glucose of 1070 mg/dL is very high, and she has polyuria and polydipsia, so her kidneys are losing water. Glucose itself also counts in the calculated osmolality, alongside sodium and urea, which helps explain her osmolality of 418.",
     "notes": [
-     "Diabetes insipidus does cause renal water loss, but her glucose of 1070 mg/dL already explains her polyuria.",
+     "Water moves from the less concentrated medium to the more concentrated one. Glucose counts in plasma osmolality, so her high glucose pulls water out of her cells, not into them.",
      "",
-     "Excess sodium intake, as with hypertonic serum, is the electrolyte cause. She has not been given salt, and her polyuria points to water loss.",
+     "The electrolyte cause of hypernatraemia in the lecture is a high sodium intake beyond water, as with hypertonic serum. The lecture lists hyperglycaemia among the renal losses of water, not as a cause of sodium retention.",
      "Aldosterone reabsorbs water and sodium together to restore blood volume. That does not concentrate the plasma like this."
     ],
     "slides": [
@@ -899,9 +899,9 @@ SINA.vbank = (SINA.vbank || []).concat([
       "n": 17
      },
      {
-      "src": "files/slides/biochem-water/29.jpg",
+      "src": "files/slides/biochem-water/14.jpg",
       "lec": "Hydro-electrolytic balance",
-      "n": 29
+      "n": 14
      }
     ],
     "answer": 1
@@ -978,7 +978,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "biochem-water"
   ],
   "title": "Three weeks of watery stools in a toddler",
-  "stem": "A 14-month-old girl has had three weeks of watery, non-bloody diarrhoea, and she is lethargic, with sunken eyes and dry mucous membranes. At the regional hospital her sodium is 138 mmol/L, reference 136 to 145, and her urea of 11.8 mmol/L and creatinine of 50.4 µmol/L are both raised.",
+  "stem": "A 14-month-old girl has had three weeks of watery, non-bloody diarrhoea, and she is lethargic, with sunken eyes and dry mucous membranes. At the regional hospital her plasma sodium is 138 mmol/L, reference 136 to 145, and her urea of 11.8 mmol/L and creatinine of 50.4 µmol/L are both raised.",
   "qs": [
    {
     "q": "Why is her sodium within its range despite her losses, and what does that make her dehydration?",
@@ -1024,7 +1024,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "An unusual case of neuroblastoma presenting with prolonged watery diarrhea in a pediatric patient",
    "j": "Claeyssens C et al. Biochemia Medica, 2025",
    "pub": "Biochemia Medica, 2025",
-   "u": "https://biochemia-medica.com/assets/images/upload/xml_tif/bm-35-2-020901.pdf"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12161515"
   },
   "dx": "A VIP-secreting ganglioneuroblastoma of the right adrenal gland causing watery diarrhoea with hypokalaemia and metabolic acidosis. The diarrhoea and hypokalaemia resolved after surgical resection. The tumour and its hormone are beyond the course."
  },
@@ -1133,7 +1133,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "An unusual case of neuroblastoma presenting with prolonged watery diarrhea in a pediatric patient",
    "j": "Claeyssens C et al. Biochemia Medica, 2025",
    "pub": "Biochemia Medica, 2025",
-   "u": "https://biochemia-medica.com/assets/images/upload/xml_tif/bm-35-2-020901.pdf"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12161515"
   },
   "dx": "A VIP-secreting ganglioneuroblastoma of the right adrenal gland causing watery diarrhoea with hypokalaemia and a normal anion gap metabolic acidosis. Symptoms resolved after surgical resection. The tumour and its hormone are beyond the course."
  },
@@ -1247,7 +1247,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Management of Obesity Hypoventilation Syndrome in Extreme Obesity: A Case Study",
    "j": "Miyoshi Y et al. American Journal of Case Reports, 2024",
    "pub": "the American Journal of Case Reports, 2024",
-   "u": "https://amjcaserep.com/abstract/table/idArt/945112/id/t1-amjcaserep-25-e945112"
+   "u": "https://amjcaserep.com/abstract/full/idArt/945112"
   },
   "dx": "Decompensated obesity hypoventilation syndrome, with pneumonia and congestive heart failure contributing, managed with intubation and mechanical ventilation in intensive care."
  },

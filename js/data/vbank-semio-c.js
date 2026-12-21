@@ -74,16 +74,16 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "Which mechanism most likely explains his breast findings?",
     "options": [
-     "Pressure on the pituitary stalk, cutting off dopamine",
-     "Low thyroid hormone, with TRH driving extra prolactin release",
-     "A pituitary adenoma releasing prolactin without any control",
-     "Blockade of dopamine, which normally holds prolactin release down"
+     "The drug blocks dopamine, which drives prolactin release up",
+     "The drug mimics dopamine, which holds prolactin release down",
+     "The drug mimics dopamine, which drives prolactin release up",
+     "The drug blocks dopamine, which holds prolactin release down"
     ],
-    "why": "Nipple discharge and gynaecomastia in a man point to prolactin excess. Hypothalamic dopamine is what holds prolactin secretion down, and the lecture lists risperidone among the dopamine antagonists that cause hyperprolactinaemia. With a normal pituitary MRI and normal thyroid tests, the drug is the cause.",
+    "why": "Nipple discharge and gynaecomastia in a man point to prolactin excess. The lecture lists risperidone among the dopamine antagonists that cause hyperprolactinaemia, which means dopamine normally holds prolactin release down. Blocking it lifts that brake, and with a normal pituitary MRI and normal thyroid tests, the drug is the cause.",
     "notes": [
-     "The stalk effect does raise prolactin by cutting off dopamine, but it needs a lesion near the stalk, and his MRI shows none.",
-     "Hypothyroidism is a listed cause of hyperprolactinaemia, but his thyroid function tests are normal.",
-     "A prolactinoma is the main pituitary cause, but it shows on pituitary MRI, and his MRI is normal.",
+     "Risperidone does block dopamine, but if dopamine drove prolactin up, blocking it would lower prolactin. His breast findings point to prolactin excess, which the lecture lists dopamine antagonists as causing.",
+     "A drug that mimicked dopamine would lower prolactin, not cause the prolactin excess his breast findings point to, and the lecture lists risperidone among the dopamine antagonists.",
+     "Dopamine does not drive prolactin up. The lecture lists dopamine antagonists among the causes of hyperprolactinaemia, so dopamine holds prolactin down, and risperidone is one of those antagonists.",
      ""
     ],
     "slides": [
@@ -121,19 +121,19 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-endo-pituitary"
   ],
   "title": "Thirty pounds in six months",
-  "stem": "A 37-year-old man has gained 30 pounds over 6 months, with increasing abdominal girth, a rounder face and a wider neck, and he denies recent glucocorticoid use. He has a plethoric moon face, supraclavicular fat pads, central obesity and violaceous abdominal striae. His 24-hour urinary cortisol and late-night salivary cortisol are high, and his serum cortisol is still 17 μg/dL after 1 mg of dexamethasone overnight. His ACTH is 134.2 pg/mL against a reference range of 7.2 to 63.3.",
+  "stem": "A 37-year-old man has gained 30 pounds over 6 months, with increasing abdominal girth, a rounder face and a wider neck. He has a plethoric moon face, supraclavicular fat pads, central obesity and violaceous abdominal striae. His 24-hour urinary cortisol and late-night salivary cortisol are high, and his serum cortisol is still 17 μg/dL after 1 mg of dexamethasone overnight. His ACTH is 134.2 pg/mL against a reference range of 7.2 to 63.3.",
   "qs": [
    {
     "q": "What is the most likely cause of his hypercortisolism?",
     "options": [
-     "Glucocorticoid medication taken in secret",
+     "Long-term glucocorticoid medication",
      "Chronic stress driving CRH and ACTH release",
      "An adrenal tumour secreting cortisol",
      "A pituitary adenoma secreting ACTH"
     ],
     "why": "High urinary and late-night cortisol with no suppression after 1 mg of dexamethasone confirm hypercortisolism. Cortisol normally switches off ACTH by negative feedback, so a high ACTH alongside high cortisol is inappropriate: the excess is ACTH dependent, which the lecture calls Cushing disease. It is usually an ACTH secreting pituitary microadenoma, looked for on pituitary MRI.",
     "notes": [
-     "Taking glucocorticoids would also switch ACTH off by negative feedback, and he denies any intake.",
+     "Glucocorticoid medication would switch ACTH off by negative feedback, so ACTH would be low. His ACTH is high.",
      "Stress does stimulate CRH and ACTH, but it does not cause months of weight gain with purple striae, and normal cortisol still falls after 1 mg of dexamethasone. His does not, which defines hypercortisolism.",
      "An adrenal tumour makes cortisol on its own, and the high cortisol would then switch ACTH off by negative feedback. His ACTH is high.",
      ""
@@ -241,7 +241,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Subclinical hypothyroidism, since her TSH is still within its range",
      "Primary hypothyroidism, since the gland itself has stopped making T4"
     ],
-    "why": "Bleeding at delivery, then failure of lactation and amenorrhoea, with the triad of pallor, depilation and depigmentation, point to hypopituitarism after a postpartum pituitary infarct. In primary hypothyroidism a low T4 drives TSH up through lost negative feedback. Her T4 is low while TSH stays normal, so the pituitary is not answering: TSH deficiency gives central hypothyroidism.",
+    "why": "Bleeding at delivery, then failure of lactation and amenorrhoea, with pallor and loss of body hair from the lecture's triad of pallor, depilation and depigmentation, point to hypopituitarism after a postpartum pituitary infarct. In primary hypothyroidism a low T4 drives TSH up through lost negative feedback. Her T4 is low while TSH stays normal, so the pituitary is not answering: TSH deficiency gives central hypothyroidism.",
     "notes": [
      "A normal TSH is reassuring only if the pituitary works. Her free T4 is clearly low, so her thyroid function is not normal.",
      "",
@@ -305,14 +305,14 @@ SINA.vbank = (SINA.vbank || []).concat([
     "options": [
      "Lasting hypothyroidism from the antithyroid drug she took",
      "Autoimmune failure of the gland as her Graves disease evolved",
-     "Destruction of the gland by radioactive iodine treatment",
+     "Iodine deficiency, limiting the hormone her gland can make",
      "Pituitary failure, with loss of the TSH drive to the gland"
     ],
     "why": "A high TSH with a low free T4 is primary hypothyroidism: the gland fails and the pituitary answers with more TSH. She has had no surgery and no radioiodine, and stopped her drug months ago, so the autoimmune process itself has turned against the gland's function. The lecture lists autoimmune disease following Graves among the primary causes of hypothyroidism, and in her case the authors blamed TSH receptor blocking antibodies taking over, a mechanism the lecture mentions only for neonatal hypothyroidism.",
     "notes": [
      "Antithyroid drugs are a listed cause of hypothyroidism, but she stopped methimazole after about 3 months, several months before these results.",
      "",
-     "Radioiodine for Graves disease is a classic cause of hypothyroidism, but in her case it was planned and never given.",
+     "Iodine deficiency is the main cause of endemic goitre in the lecture, so it would tend to enlarge the gland, but hers has shrunk. The lecture lists thyroid atrophy at the end of autoimmune disease following Graves among the primary causes.",
      "Pituitary failure gives a low or normal TSH. Her TSH is about ten times the upper limit, so the pituitary is working."
     ],
     "slides": [
@@ -359,8 +359,8 @@ SINA.vbank = (SINA.vbank || []).concat([
   "lecs": [
    "semio-endo-thyroid"
   ],
-  "title": "Double vision with normal thyroid tests",
-  "stem": "A 66-year-old woman has had 4 months of double vision, excessive tearing, a sticky feeling in her eyes and orbital pain in all directions of gaze. She has no symptoms of thyroid dysfunction and no palpable goitre. Her right eyelids are full with redness below the right lower orbital rim, and she has right proptosis and diplopia on vertical gaze, without lid lag or lid retraction. Her TSH, free T4 and free T3 are normal, and orbital CT shows enlargement of the inferior rectus on both sides, more on the right.",
+  "title": "Four months of double vision",
+  "stem": "A 66-year-old woman has had 4 months of double vision, excessive tearing, a sticky feeling in her eyes and orbital pain in all directions of gaze. Her right eyelids are full with redness below the right lower orbital rim, and she has right proptosis and diplopia on vertical gaze, without lid lag or lid retraction. Orbital CT shows enlargement of the inferior rectus on both sides, more on the right.",
   "qs": [
    {
     "q": "Which process best explains her eye findings?",
@@ -370,12 +370,12 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Inflammation of the orbital muscles and fat, as in Graves disease",
      "Thyroid hormone excess acting on the lids, as in any thyrotoxicosis"
     ],
-    "why": "Proptosis, diplopia and swollen red lids with an enlarged extraocular muscle are the picture of Graves ophthalmopathy. The lecture describes it as an inflammatory involvement of the orbital muscles, the periocular tissues and the retro-orbital fat, which pushes the eye forward and stops the muscles moving it freely. The eye disease can come before any thyroid dysfunction, as here.",
+    "why": "Proptosis, diplopia and swollen red lids with an enlarged extraocular muscle are the picture of Graves ophthalmopathy. The lecture describes it as an inflammatory involvement of the orbital muscles, the periocular tissues and the retro-orbital fat, which pushes the eye forward and stops the muscles moving it freely. Her thyroid tests were normal, and the eye disease can come before any thyroid dysfunction.",
     "notes": [
-     "Hypothyroidism gives a puffy face and eyelids, but not proptosis or diplopia, and her thyroid tests are normal.",
+     "Hypothyroidism gives a puffy face and eyelids, but not proptosis or diplopia.",
      "Pressure on cranial nerves III, IV and VI in the cavernous sinus gives diplopia and ptosis, but not proptosis, and her CT shows enlarged muscles rather than a sellar mass.",
      "",
-     "The ocular signs of thyrotoxicosis itself are lid retraction, lid lag, rare blinking and lid tremor. She has none of them, and her thyroid tests are normal."
+     "The ocular signs of thyrotoxicosis itself are lid retraction, lid lag, rare blinking and lid tremor, and she has none of them. Proptosis and diplopia belong to the ophthalmopathy of Graves disease."
     ],
     "slides": [
      {
@@ -572,7 +572,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "why": "A painful neck with thyrotoxic symptoms such as tremor is subacute de Quervain thyroiditis, a self-limited inflammation of the gland whose key feature in the lecture is neck pain. Her raised ESR and pain radiating to the ear, both beyond the course, support it. Inflammation and cytolysis release stored T4 and T3, which explains her early low TSH, and once the stores are depleted a hypothyroid phase follows. Her very low iodine uptake, beyond the course, shows a damaged gland that is not making new hormone. The disease is self-limited, and her tests did return to normal by five months.",
     "notes": [
-     "Hashimoto thyroiditis is painless and does not raise the ESR, and the lecture describes the hypothyroid phase of de Quervain thyroiditis as temporary, auto-limited, not permanent.",
+     "Hashimoto thyroiditis is a listed cause of hypothyroidism, but it does not explain a painful gland that first released too much hormone, and the lecture describes thyroiditis after hormone release as auto-limited. Beyond the course, Hashimoto thyroiditis is painless and does not raise the ESR.",
      "",
      "Pituitary failure would give a low or normal TSH. Her TSH has risen above the reference range, so the pituitary is answering a low thyroid output.",
      "Iodine deficiency causes endemic goitre, but it does not explain a painful, inflamed gland that first released too much hormone."
@@ -623,7 +623,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-endo-pituitary"
   ],
   "title": "Sent for pituitary surgery",
-  "stem": "A 32-year-old mother of two has had no periods for 3 months, and her pregnancy test is negative. Her prolactin is 101.8 ng/ml against 3.1 to 25, and MRI shows an enlarged pituitary of 19 × 12.5 × 12 mm with a convex upper surface, so she is advised to have pituitary surgery. On questioning she reports hoarseness, constipation and weight gain. Her pulse is 62/min, she has galactorrhoea on both sides, delayed deep tendon reflexes, normal visual fields and no palpable thyroid.",
+  "stem": "A 32-year-old mother of two has had no periods for 3 months, and her pregnancy test is negative. Her prolactin is 101.8 ng/ml against 3.1 to 25, and MRI shows an enlarged pituitary of 19 × 12.5 × 12 mm with a convex upper surface, and she is referred to endocrinology with a view to pituitary surgery. On questioning she reports hoarseness, constipation and weight gain. Her pulse is 62/min, she has galactorrhoea on both sides, delayed deep tendon reflexes, normal visual fields and no palpable thyroid.",
   "qs": [
    {
     "q": "Which test should come first, before any surgery is planned?",
@@ -1076,7 +1076,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-endo-parathyroid"
   ],
   "title": "A driver who loses his voice",
-  "stem": "A 29-year-old man with no relevant medical history has had 3 months of episodes of sudden speechlessness and hoarseness lasting 30 to 40 seconds, up to eight times a day, with breathlessness during the episodes. He also vomits after swallowing cold water, and his hands cramp around the steering wheel while he drives so that he cannot loosen them. He has had no paraesthesias or seizures, and examination is normal apart from positive Chvostek and Trousseau signs.",
+  "stem": "A 29-year-old man with no relevant medical history has had 3 months of episodes of sudden speechlessness and hoarseness lasting 30 to 40 seconds, up to eight times a day, with breathlessness during the episodes. He also vomits after swallowing cold water, and his hands cramp around the steering wheel while he drives so that he cannot loosen them. He has had no paraesthesias, and examination is normal apart from positive Chvostek and Trousseau signs.",
   "qs": [
    {
     "q": "What most likely causes his episodes of speechlessness and breathlessness?",
@@ -1090,7 +1090,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "notes": [
      "",
      "A large goitre can compress the trachea, but it would not come and go within seconds, and his examination is otherwise normal.",
-     "Hypocalcaemia can cause seizures, but he has had none, and losing his voice and breath for half a minute points to the larynx.",
+     "The lecture lists seizures among the dangers of hypocalcaemia, but a generalised seizure involves the whole body, while his episodes affect only his voice and breathing. The lecture lists stridor from laryngospasm among the smooth muscle features of the tetany crisis.",
      "A vocal cord palsy gives a lasting hoarse voice, not repeated episodes of 30 to 40 seconds with a normal voice in between, and nothing here damaged the nerve."
     ],
     "slides": [

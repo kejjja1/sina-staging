@@ -10,19 +10,19 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 49-year-old man has had fever for 3 days with shaking chills, and despite acetaminophen his fever has risen to 39°C. One day ago he noticed several painful dark spots on both of his palms. Two weeks before the fever began, a local dentist extracted one of his teeth. Painful violaceous nodules are palpable on his left thenar eminence, conjunctival haemorrhages are seen, and a mild regurgitant murmur is heard over the mitral area.",
   "qs": [
    {
-    "q": "What are the lesions on his thenar eminence, and how do they form?",
+    "q": "What are the lesions on his thenar eminence, and how does the lecture say they form?",
     "options": [
      "Janeway lesions, formed by microemboli lodging in the skin",
      "Osler nodes, formed by immune complex deposition",
      "Janeway lesions, formed by immune complex deposition",
      "Osler nodes, formed by microemboli lodging in the skin"
     ],
-    "why": "Fever after a dental extraction with a mitral regurgitant murmur points to infective endocarditis. Raised, painful, red lesions on the hands are Osler nodes, which the lecture says are caused by immune complex deposition. Janeway lesions are the painless counterpart, and the lecture links microemboli to Janeway lesions and to splinter haemorrhages under the nails.",
+    "why": "Fever after a dental extraction with a mitral regurgitant murmur points to infective endocarditis. Raised, painful, red lesions on the hands are Osler nodes, which the lecture says are caused by immune complex deposition. Janeway lesions are the painless counterpart. The lecture says splinter haemorrhages under the nails are also caused by microemboli, which implies microemboli for Janeway lesions. Beyond the course, the cause of Osler nodes is debated, and septic microemboli are also found in them.",
     "notes": [
-     "Janeway lesions are indeed linked to microemboli, but they are small, red and painless. His nodules are painful, so they are Osler nodes.",
+     "The word also on the splinter haemorrhage slide implies microemboli for Janeway lesions, but those are small, red and painless. His nodules are painful, so they are Osler nodes.",
      "",
      "Janeway lesions are small, red and painless, and the lecture gives immune complex deposition for Osler nodes, not for them. His nodules are painful, which fits Osler nodes.",
-     "Osler nodes is the right name, but the lecture gives immune complex deposition as their cause. It links microemboli to Janeway lesions and splinter haemorrhages."
+     "Osler nodes is the right name, but the lecture gives immune complex deposition as their cause. It names microemboli for splinter haemorrhages, and its word also there implies them for Janeway lesions."
     ],
     "slides": [
      {
@@ -328,7 +328,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Mending the broken valentine heart: a case report",
    "j": "Marwaha S et al. European Heart Journal: Case Reports, 2022",
    "pub": "the European Heart Journal: Case Reports, 2022",
-   "u": "https://openaccess.sgul.ac.uk/114677/1/ytac325.pdf"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9382566/"
   },
   "dx": "A giant true left ventricular aneurysm of the lateral, inferolateral and inferior walls after his earlier infarction, with a large organised thrombus and severe left ventricular systolic impairment. The aneurysm and its treatment are beyond the course."
  },
@@ -339,22 +339,22 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-cv-lhf"
   ],
   "title": "Racing and breathless at 23",
-  "stem": "A 23-year-old man with morbid obesity and a known non-ischaemic cardiomyopathy, who has not been taking his medications reliably for three months, has two weeks of worsening dyspnoea, extreme fatigue, palpitations, orthopnoea and paroxysmal nocturnal dyspnoea. His heart rate is 144 and bibasilar crackles are heard. Echocardiography shows severe left ventricular dilation with global hypokinesis and an ejection fraction of 10%. His ECG shows frequent premature ventricular beats, and runs of ventricular tachycardia are documented later.",
+  "stem": "A 23-year-old man with morbid obesity and a known non-ischaemic cardiomyopathy, who has not taken his medications for the past three months, has two weeks of worsening dyspnoea, extreme fatigue, palpitations, orthopnoea and paroxysmal nocturnal dyspnoea. His heart rate is 144 and bibasilar crackles are heard. Echocardiography shows severe left ventricular dilation with global hypokinesis and an ejection fraction of 10%. His ECG shows frequent premature ventricular beats, and runs of ventricular tachycardia are documented later.",
   "qs": [
    {
     "q": "According to the lecture, how does his failing heart give rise to these abnormal beats?",
     "options": [
      "Its thickened muscle wall turns ischaemic and irritates the cells",
-     "Fluid in the alveoli lowers his oxygen and slows the sinus node",
+     "Low cardiac output starves the sinus node, so ventricular cells fire on their own",
      "Its stretched, thinned muscle wall irritates the heart cells",
-     "Stasis in the left atrial appendage forms clots that trigger beats"
+     "Raised filling pressure stretches the atria, which then fire chaotic wavelets"
     ],
     "why": "His ventricle is severely dilated with an ejection fraction of 10%, the weak, stretched ventricle of systolic failure. The lecture shows two routes from heart failure to arrhythmia: a muscle wall that stretches and thins, or one that thickens and becomes ischaemic. Both irritate the heart cells. His dilated, thin ventricle follows the first route.",
     "notes": [
      "A thickened, ischaemic wall is the other route the lecture shows, but it belongs to a hypertrophied heart. His ventricle is severely dilated.",
-     "His heart rate is 144, not slow. The lecture links arrhythmia in heart failure to changes in the muscle wall.",
+     "The lecture links arrhythmia in heart failure to changes in the ventricular muscle wall that irritate the heart cells, not to failure of the sinus node.",
      "",
-     "Stasis in the left atrial appendage forms clots that can cause an embolic stroke. The lecture does not link it to ventricular beats."
+     "Chaotic atrial wavelets are the lecture's mechanism of atrial fibrillation, an irregularly irregular atrial rhythm. His abnormal beats are premature ventricular beats and runs of ventricular tachycardia."
     ],
     "slides": [
      {
@@ -371,6 +371,16 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/semio-cv-lhf/25.jpg",
       "lec": "Left heart failure",
       "n": 25
+     },
+     {
+      "src": "files/slides/semio-cv-arrhythmia/16.jpg",
+      "lec": "Arrhythmias",
+      "n": 16
+     },
+     {
+      "src": "files/slides/semio-cv-arrhythmia/27.jpg",
+      "lec": "Arrhythmias",
+      "n": 27
      }
     ],
     "answer": 2
@@ -442,14 +452,14 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "Before her pulmonary pressure rose, how did this defect first load her right heart?",
     "options": [
-     "Blood crossed from the high-pressure right side, raising left-sided volume",
+     "Blood crossed from the high-pressure right side, raising right atrial pressure",
      "Hypoxia constricted her pulmonary arterioles and raised right-sided pressure",
      "A failing left ventricle backed blood up into her pulmonary artery",
      "Blood crossed from the high-pressure left side, raising right-sided volume"
     ],
     "why": "The left side of the heart is the high-pressure side and the right side the low-pressure side, so blood crosses an atrial septal defect from left to right. The extra fluid volume loads the right heart, which dilates under it, as her echocardiogram shows, and in time fails. The later rise in her pulmonary pressure, with reversal of the shunt, is beyond the course.",
     "notes": [
-     "The lecture marks the right side as the low-pressure side and the left as the high-pressure side, so the shunt runs from left to right.",
+     "The lecture marks the right side as the low-pressure side and the left as the high-pressure side, so the shunt runs from left to right and loads the right heart with volume.",
      "Hypoxic constriction of the pulmonary arterioles is the route from chronic lung disease. Her problem began with a hole in the atrial septum.",
      "This is the most common route to right heart failure, but her echocardiogram shows a septal defect, which the lecture gives as the shunt route.",
      ""
@@ -608,22 +618,22 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-cv-rhf"
   ],
   "title": "Where to press in a bedridden patient",
-  "stem": "An 82-year-old woman with right heart failure has been confined to bed, lying on her back, for three weeks. Her jugular veins are distended and her liver is enlarged, but her ankles show little swelling.",
+  "stem": "An 82-year-old woman with right heart failure has been confined to bed, lying on her back, for three weeks. Her jugular veins are distended and her liver is enlarged.",
   "qs": [
    {
     "q": "Where should you press to look for her oedema, and why there?",
     "options": [
      "Over the sacrum, the lowest part of her body while she lies down",
      "Around the eyes, where loose tissue collects fluid early on",
-     "Over the abdomen, where right heart failure fills the peritoneum",
-     "Over the shins, the lowest part of her body when she stands up"
+     "Over the ankles, where gravity collects fluid even in bed",
+     "Over the arms, which the lecture lists among the commonest dependent sites"
     ],
     "why": "Oedema in heart failure is dependent: it collects in the parts of the body that are lower than the heart. Fluid backs up to the legs when a patient stands, and to the sacrum, the lower back, when she lies down. After three weeks on her back, her sacrum is the place to press for pitting.",
     "notes": [
      "",
      "Swelling around the eyes is not the dependent oedema the lecture describes. Dependent oedema collects in parts lower than the heart.",
-     "Fluid in the peritoneal space is ascites, which you look for by examining the abdomen, not by pressing for pitting oedema.",
-     "The legs are where fluid collects when the patient stands, and she has been lying in bed. Her ankles show little swelling for that reason."
+     "Gravity draws fluid to the legs and ankles when the patient stands. Lying on her back, her lowest part is the sacrum.",
+     "The lecture does list the arms among common dependent sites, but dependent oedema collects in the parts lower than the heart, and her arms are not her lowest part when she lies on her back."
     ],
     "slides": [
      {
@@ -771,7 +781,7 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "An otherwise healthy 49-year-old man has had 12 hours of constant retrosternal chest pain, partly relieved by sublingual nitroglycerin. His blood pressure is 140/74 mm Hg, and a grade 4 of 6 crescendo-decrescendo, late-peaking murmur is heard at the aortic area, radiating to the carotids. His ECG shows left ventricular hypertrophy with a repolarization abnormality and no acute ST-T changes, and his troponin rises to a peak of 99 ng/mL. Coronary angiography the next day shows normal coronary arteries.",
   "qs": [
    {
-    "q": "How does the lecture explain his myocardial ischaemia despite normal coronary arteries?",
+    "q": "How does the lecture best explain his myocardial ischaemia?",
     "options": [
      "Spasm of a coronary artery has cut off blood flow through all layers of the wall",
      "His ventricle pumps against a narrowed valve, and its thickened wall needs more oxygen",
@@ -826,7 +836,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "pub": "Cardiology Research and Practice, 2010",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2913510/"
   },
-  "dx": "Critical aortic stenosis, probably on a bicuspid valve, with an indexed valve area of 0.52 cm2, mimicking an acute coronary syndrome. He had an aortic valve replacement and did well. The bicuspid valve is beyond the course."
+  "dx": "Critical aortic stenosis, probably on a bicuspid valve, with an indexed valve area of 0.52 cm2, mimicking an acute coronary syndrome. He had an aortic valve replacement and did well."
  },
  {
   "id": "semio-v-near-normal-arteries",
@@ -900,14 +910,14 @@ SINA.vbank = (SINA.vbank || []).concat([
      "ATP use goes on while its resynthesis falls, so AMP builds up and breaks down",
      "Anaerobic glycolysis speeds up and releases adenosine as its main end product",
      "Extra oxygen demand speeds up oxidative phosphorylation, which yields adenosine",
-     "Bradykinin released by the muscle is broken down into adenosine in the tissue"
+     "Adenylate kinase combines two ADP into ATP and releases adenosine directly"
     ],
     "why": "Exertion makes his heart work harder, and the narrowed artery cannot meet the demand, so the subendocardium gets less oxygen. Less oxygen means less mitochondrial oxidative phosphorylation, so ATP resynthesis falls while ATP use continues, and ADP and AMP accumulate. The accumulated AMP is then degraded to adenosine, which the lecture lists with bradykinin among the substances released in ischaemia.",
     "notes": [
      "",
      "Anaerobic glycolysis does increase, but the lecture says it only produces much less ATP. Adenosine comes from the breakdown of AMP.",
      "Ischaemia reduces oxidative phosphorylation, because oxygen is lacking. It is the fall in ATP resynthesis that leads to adenosine.",
-     "Bradykinin is released alongside adenosine. The lecture does not make one from the other."
+     "The adenylate kinase reaction turns two ADP into ATP and AMP, not adenosine. Adenosine comes from the later degradation of the accumulated AMP."
     ],
     "slides": [
      {
@@ -1010,7 +1020,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-cv-arrhythmia"
   ],
   "title": "A clot found before cardioversion",
-  "stem": "A previously well 51-year-old man has had intermittent palpitations for three weeks that now limit his daily activities. His pulse is 110 to 120 per minute and irregular, and his ECG shows atrial fibrillation. Before a planned cardioversion, transoesophageal echocardiography shows a huge, freely mobile thrombus about one third the size of his left atrial appendage, with spontaneous echo contrast.",
+  "stem": "A 51-year-old man, otherwise well apart from a thyroidectomy for goitre in 2022, has had intermittent palpitations for three weeks that now limit his daily activities. His pulse is 110 to 120 per minute and irregular, and his ECG shows atrial fibrillation. Before a planned cardioversion, transoesophageal echocardiography shows a huge, freely mobile thrombus about one third the size of his left atrial appendage, with spontaneous echo contrast.",
   "qs": [
    {
     "q": "Which part of Virchow's triad best explains the clot, and what is its main danger?",
@@ -1061,7 +1071,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Left Atrial Appendage Thrombus in Low CHA2DS2-VASc Score in Persistent Atrial Fibrillation",
    "j": "Walter Sandosam E et al. Cureus, 2025",
    "pub": "Cureus, 2025",
-   "u": "https://assets.cureus.com/uploads/case_report/pdf/349170/20250325-76379-s0wvov.pdf"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12020777/"
   },
   "dx": "Persistent atrial fibrillation with atrial fibrillation related cardiomyopathy, complicated by a left atrial appendage thrombus despite a low stroke risk score. The clot resolved on apixaban and he later had ablation, which is beyond the course."
  },
@@ -1072,7 +1082,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-cv-arrhythmia"
   ],
   "title": "Three weeks of palpitations",
-  "stem": "A previously well 51-year-old man has had intermittent palpitations for three weeks that have progressed and now limit his daily activities. His blood pressure is 115/85 mmHg and his pulse is 110 to 120 per minute and irregular. His ECG shows a rate of 110 to 120 per minute, absent P waves and irregularly irregular R-R intervals.",
+  "stem": "A 51-year-old man, otherwise well apart from a thyroidectomy for goitre in 2022, has had intermittent palpitations for three weeks that have progressed and now limit his daily activities. His blood pressure is 115/85 mmHg and his pulse is 110 to 120 per minute and irregular. His ECG shows a rate of 110 to 120 per minute, absent P waves and irregularly irregular R-R intervals.",
   "qs": [
    {
     "q": "Why are there no P waves on his ECG?",
@@ -1123,7 +1133,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Left Atrial Appendage Thrombus in Low CHA2DS2-VASc Score in Persistent Atrial Fibrillation",
    "j": "Walter Sandosam E et al. Cureus, 2025",
    "pub": "Cureus, 2025",
-   "u": "https://assets.cureus.com/uploads/case_report/pdf/349170/20250325-76379-s0wvov.pdf"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12020777/"
   },
   "dx": "Persistent atrial fibrillation with atrial fibrillation related cardiomyopathy, complicated by a left atrial appendage thrombus despite a low stroke risk score. The clot resolved on apixaban and he later had ablation, which is beyond the course."
  },
@@ -1175,7 +1185,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Tongkat Ali-Induced Atrial Flutter: A Probable Case",
    "j": "Ali M. Cureus, 2025",
    "pub": "Cureus, 2025",
-   "u": "https://assets.cureus.com/uploads/case_report/pdf/410219/20250911-237466-jh6p4e.pdf"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12514420/"
   },
   "dx": "Typical atrial flutter, judged probably induced by a Tongkat Ali herbal supplement he had started two days before his symptoms. It resolved within 24 hours of stopping the supplement. The supplement link is beyond the course."
  },
@@ -1186,7 +1196,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-cv-arrhythmia"
   ],
   "title": "Twenty years of high pressure",
-  "stem": "A 74-year-old woman has had high blood pressure for more than twenty years, often poorly controlled. She has episodes of palpitations and feels very tired even after sleeping. Her pulse is irregularly irregular, and her heart valves are normal on echocardiography.",
+  "stem": "A 74-year-old woman has had high blood pressure for more than twenty years, often poorly controlled. She has episodes of palpitations and feels very tired even after sleeping. Her pulse is irregularly irregular.",
   "qs": [
    {
     "q": "How does her long-standing hypertension most likely lead to this arrhythmia?",
@@ -1194,14 +1204,14 @@ SINA.vbank = (SINA.vbank || []).concat([
      "It weakens the sinus node, so the atrioventricular node takes over the rhythm",
      "It enlarges the atria and scars them with fibrosis, favouring chaotic impulses",
      "It sets up one fast, regular re-entrant circuit in the wall of the right atrium",
-     "It narrows the mitral valve, so the left atrium cannot empty into the ventricle"
+     "It thickens the ventricle wall, so the ventricles fire chaotic impulses of their own"
     ],
     "why": "An irregularly irregular pulse with palpitations and tiredness fits atrial fibrillation. The lecture lists long-standing hypertension among its structural causes, through atrial enlargement and fibrosis. Enlarged, scarred atria allow the chaotic, migrating wavelets of atrial fibrillation.",
     "notes": [
      "The lecture does not link hypertension to sinus node failure, and it explains atrial fibrillation by chaotic atrial impulses.",
      "",
      "One fast, organized circuit is atrial flutter, whose ventricular response is often regular. Her pulse is irregularly irregular.",
-     "Mitral valve disease is another cause of atrial fibrillation, but her valves are normal, and hypertension does not narrow the mitral valve."
+     "A thickened wall is one route from heart failure to arrhythmia, but her irregularly irregular pulse fits atrial fibrillation, whose chaotic impulses arise in the atria. The lecture links hypertension to it through atrial enlargement and fibrosis."
     ],
     "slides": [
      {
@@ -1223,6 +1233,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/semio-cv-arrhythmia/27.jpg",
       "lec": "Arrhythmias",
       "n": 27
+     },
+     {
+      "src": "files/slides/semio-cv-lhf/25.jpg",
+      "lec": "Left heart failure",
+      "n": 25
      }
     ],
     "answer": 1
@@ -1288,9 +1303,9 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Physiological Insights From Asymptomatic Severe Valvular Disease in a Highly Trained Athlete",
    "j": "Fahy L et al. JACC: Case Reports, 2024",
    "pub": "JACC: Case Reports, 2024",
-   "u": "https://eprints.victorchang.edu.au/1605/1/10-1016-j-jaccas-2024-102551.pdf"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11442258/"
   },
-  "dx": "Severe mixed aortic valve disease on a bicuspid aortic valve, combining severe aortic stenosis with a valve area of 0.8 cm2 and aortic regurgitation. She was managed by active surveillance. The bicuspid valve is beyond the course."
+  "dx": "Severe mixed aortic valve disease on a bicuspid aortic valve, combining severe aortic stenosis with a valve area of 0.8 cm2 and aortic regurgitation. She was managed by active surveillance."
  },
  {
   "id": "semio-v-haematocrit-64",
@@ -1356,14 +1371,14 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "Which mechanism best explains why acetylcholine narrowed his artery?",
     "options": [
-     "Acetylcholine blocks calcium entry into the smooth muscle and so prevents its relaxation",
+     "Acetylcholine lowers calcium in the endothelial cell, so NO synthase is switched off",
      "Acetylcholine activates NO synthase in the smooth muscle, and that NO contracts it",
      "Healthy endothelium makes extra NO, which raises calcium and contracts the smooth muscle",
      "Damaged endothelium makes little NO, so acetylcholine contracts the muscle directly"
     ],
     "why": "With a healthy endothelium, acetylcholine raises calcium in the endothelial cell, activating NO synthase, and NO relaxes the vascular smooth muscle. When the endothelium is damaged, that NO brake is lost, and acetylcholine acts directly on the smooth muscle, raising its calcium and making it contract. This is why the lecture uses acetylcholine as a provocative test for coronary spasm.",
     "notes": [
-     "In the lecture, acetylcholine raises calcium, in the endothelial cell to make NO and in the smooth muscle to contract it. It does not block calcium entry.",
+     "In the lecture, acetylcholine raises calcium in the endothelial cell, which activates NO synthase. The narrowing comes from acetylcholine acting directly on the smooth muscle.",
      "In the lecture NO synthase sits in the endothelium, not the smooth muscle, and NO relaxes the smooth muscle rather than contracting it.",
      "NO relaxes the smooth muscle. In the lecture, calcium rises in the smooth muscle and contracts it when acetylcholine acts without the endothelium.",
      ""

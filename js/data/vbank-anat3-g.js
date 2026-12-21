@@ -131,10 +131,10 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "Which structure is most likely bulging into the right middle ear, and through which wall?",
     "options": [
-     "The internal carotid artery, through the anterior wall",
+     "The internal carotid artery, through the front wall",
      "The internal carotid artery, through the floor",
      "The jugular bulb, through the floor",
-     "The jugular bulb, through the anterior wall"
+     "The jugular bulb, through the front wall"
     ],
     "why": "The floor of the tympanic cavity is a thin plate of bone that separates it from the jugular bulb. The lecture notes that this plate is sometimes congenitally deficient, and the jugular bulb then projects into the middle ear, covered only by mucosa, which fits a bluish pulsatile mass behind an intact eardrum. Imaging in this patient showed a high, dehiscent right jugular bulb.",
     "notes": [
@@ -602,7 +602,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "options": [
      "It leaves the vagus below the aortic arch and climbs between the arch and trachea",
      "It leaves the vagus above the aortic arch and passes in front of the arch to the larynx",
-     "It passes in front of the branches of the inferior thyroid artery beside the gland",
+     "It passes in front of the inferior thyroid artery branches beside the gland",
      "It leaves the vagus at the subclavian artery and slowly climbs to the oesophageal angle"
     ],
     "why": "A single paralysed cord in the paramedian position is the sign of a unilateral recurrent laryngeal nerve lesion, here on the left. The left inferior laryngeal nerve arises from the vagus below the aortic arch and has a mediastinal course between the arch and the trachea, so an aneurysm of the arch can stretch or compress it. The right nerve arises higher, at the right subclavian artery, which is why it was spared.",
@@ -660,7 +660,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Perpendicular plate of the ethmoid",
      "Vomer",
      "Body of the sphenoid",
-     "Horizontal plate of the palatine bone"
+     "Horizontal plate of the palatine"
     ],
     "why": "The posterior opening of each nasal cavity into the nasopharynx is the choana, so both choanae are blocked here. Each choana is limited above by the body of the sphenoid, below by the horizontal plate of the palate, laterally by the pterygoid process and medially by the vomer, which separates the two choanae. So the partition between them is the vomer, the bone that was thick in this patient.",
     "notes": [

@@ -6,6 +6,10 @@ SINA.midNote = {"anat3": "<strong>Neuroanatomy</strong>: Prof. Fliyou said the m
 
 /* Slides with a mistake from the lecture itself: shown above the slide wherever a question links it. */
 SINA.slideErr = {
+ "files/slides/semio-endo-pituitary/21.jpg": "two labels have the wrong numbers. The abducens nerve is cranial nerve VI, not IV, and the ophthalmic nerve is V1, the first branch of the trigeminal, not VI. The trochlear nerve IV and the maxillary nerve V2 are labelled correctly.",
+ "files/slides/semio-endo-adrenal/33.jpg": "the first heading says Cushing's disease. The adrenal, ACTH independent form is Cushing's syndrome. Cushing's disease means the pituitary, ACTH dependent form, as slides 19 and 31 of this lecture say. The rest of the slide is correct.",
+ "files/slides/semio-endo-adrenal/18.jpg": "the box \"Causes of Cushing disease\" also lists adrenal tumours and ectopic ACTH tumours. Those cause Cushing's syndrome. Cushing's disease is only the pituitary, ACTH secreting adenoma, as slides 19 and 31 say.",
+ "files/slides/semio-endo-diabetes/33.jpg": "the last line should read pH below 7.3. 7.3 is the pH cut off for diabetic ketoacidosis. Bicarbonate is given in mmol/L and is low in ketoacidosis, below about 15 to 18 mmol/L depending on the criteria used.",
  "files/slides/anat3-cerebellum/09.jpg": "the two boxes are swapped. The vermis controls axial muscles, posture and gait; the cerebellar hemispheres coordinate (limb) movement. The answer and explanation above are correct.",
  "files/slides/fa-neural-26/40.jpg": "hyperventilation lowers pCO2, which constricts cerebral vessels and DECREASES cerebral blood flow. That is how it lowers ICP. The slide says it increases flow.",
   "files/slides/anat3-orbital-appendages/24.jpg": "the first box says CN III. Tear secretion is driven by parasympathetic fibres of the facial nerve, CN VII, through the greater petrosal nerve and the pterygopalatine ganglion, as slide 25 shows. CN III carries parasympathetic fibres to the pupil and ciliary muscle, not the lacrimal gland.",

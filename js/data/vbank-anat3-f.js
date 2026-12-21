@@ -963,7 +963,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "Premature closure of which suture best explains this head shape?",
     "options": [
-     "The suture between the two parietal bones",
+     "The suture between the right and left parietal bones",
      "The suture between the frontal and two parietal bones",
      "The suture between the occipital and two parietal bones",
      "The sutures meeting at the pterion, on the side of the head"

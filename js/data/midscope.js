@@ -6,6 +6,15 @@ SINA.midNote = {"anat3": "<strong>Neuroanatomy</strong>: Prof. Fliyou said the m
 
 /* Slides with a mistake from the lecture itself: shown above the slide wherever a question links it. */
 SINA.slideErr = {
+ "files/slides/semio-endo-parathyroid/28.jpg": "the larynx and the diaphragm are skeletal muscle, not smooth muscle. Of this list only the bronchospasm and the stomach and pylorus disorders involve smooth muscle.",
+ "files/slides/semio-cv-intro/21.jpg": "the arms are not a usual site of dependent oedema. Dependent oedema collects in the legs and ankles when the patient is upright and over the sacrum and back when lying down, as slide 16 of right heart failure shows.",
+ "files/slides/anat3-skull-tutorial/15.jpg": "Note: There is no separate mastoid bone. The asterion is where the parietal, the occipital and the mastoid part of the temporal bone meet.",
+ "files/slides/anat3-skull-tutorial/21.jpg": "the foramen rotundum is in the greater wing of the sphenoid and opens forward into the pterygopalatine fossa. It is not one of the openings on the underside of the petrous temporal bone.",
+ "files/slides/anat3-cerebrum/35.jpg": "the posterior white commissure does not join the two cerebral hemispheres. It links pretectal and midbrain nuclei of both sides, for example for the consensual light reflex.",
+ "files/slides/anat3-diencephalon/25.jpg": "Note: Melatonin is linked to sleep and circadian rhythm, but low melatonin is not an established cause of mood disorders. Take this line as the lecture's claim, not a settled fact.",
+ "files/slides/anat3-diencephalon/15.jpg": "Note: Most of the thalamus is supplied by branches of the posterior cerebral artery, but its anterior region is usually supplied from the posterior communicating artery.",
+ "files/slides/anat3-oral-cavity/26.jpg": "the parotid duct is about 4 to 6 cm long, not 4 to 6 mm, and about 3 mm wide.",
+ "files/slides/anat3-sinuses/18.jpg": "Note: The roof of the maxillary sinus is the floor of the orbit, not only the inferior orbital margin.",
  "files/slides/physio-bioen-intro/04.jpg": "anabolic reactions are endergonic, they need an input of free energy, usually from ATP. That is not the same as absorbing heat. In the body, anabolism coupled to ATP breakdown still gives off heat overall.",
  "files/slides/semio-cv-rhf/06.jpg": "a volume overload, as with a shunt, causes eccentric hypertrophy with dilation of the chamber. Concentric hypertrophy comes from a pressure overload.",
  "files/slides/anat3-blood-supply-cns/25.jpg": "the posterior communicating artery arises from the internal carotid artery, not from the posterior cerebral artery. It runs back to join the posterior cerebral artery, completing the circle of Willis. Slide 18 places its origin on the internal carotid artery.",

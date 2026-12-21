@@ -34,22 +34,22 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/11.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 11
+      "n": 58
      },
      {
       "src": "files/slides/physio-muscle-2/13.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 13
+      "n": 60
      },
      {
       "src": "files/slides/physio-muscle-2/53.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 53
+      "n": 98
      },
      {
       "src": "files/slides/physio-muscle-2/15.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 15
+      "n": 62
      },
      {
       "src": "files/slides/physio-muscle-workshop/36.jpg",
@@ -102,7 +102,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/11.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 11
+      "n": 58
      },
      {
       "src": "files/slides/physio-muscle-workshop/49.jpg",
@@ -112,12 +112,12 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/22.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 22
+      "n": 69
      },
      {
       "src": "files/slides/physio-muscle-2/74.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 74
+      "n": 112
      }
     ],
     "answer": 2
@@ -180,7 +180,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/25.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 25
+      "n": 72
      }
     ],
     "answer": 1
@@ -242,12 +242,12 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/11.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 11
+      "n": 58
      },
      {
       "src": "files/slides/physio-muscle-2/22.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 22
+      "n": 69
      }
     ],
     "answer": 0
@@ -305,12 +305,12 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/53.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 53
+      "n": 98
      },
      {
       "src": "files/slides/physio-muscle-2/59.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 59
+      "n": 103
      }
     ],
     "answer": 1
@@ -367,7 +367,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/53.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 53
+      "n": 98
      }
     ],
     "answer": 0
@@ -403,22 +403,22 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/68.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 68
+      "n": 107
      },
      {
       "src": "files/slides/physio-muscle-2/08.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 8
+      "n": 55
      },
      {
       "src": "files/slides/physio-muscle-2/06.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 6
+      "n": 53
      },
      {
       "src": "files/slides/physio-muscle-2/10.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 10
+      "n": 57
      },
      {
       "src": "files/slides/physio-muscle-workshop/36.jpg",
@@ -464,17 +464,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-muscle-2/64.jpg",
-      "lec": "Muscle physiology, part II",
+      "lec": "Muscle physiology, part II, 2025-2026 slides",
       "n": 64
      },
      {
       "src": "files/slides/physio-muscle-2/66.jpg",
-      "lec": "Muscle physiology, part II",
+      "lec": "Muscle physiology, part II, 2025-2026 slides",
       "n": 66
      },
      {
       "src": "files/slides/physio-muscle-2/63.jpg",
-      "lec": "Muscle physiology, part II",
+      "lec": "Muscle physiology, part II, 2025-2026 slides",
       "n": 63
      },
      {
@@ -526,17 +526,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-muscle-2/65.jpg",
-      "lec": "Muscle physiology, part II",
+      "lec": "Muscle physiology, part II, 2025-2026 slides",
       "n": 65
      },
      {
       "src": "files/slides/physio-muscle-2/63.jpg",
-      "lec": "Muscle physiology, part II",
+      "lec": "Muscle physiology, part II, 2025-2026 slides",
       "n": 63
      },
      {
       "src": "files/slides/physio-muscle-2/66.jpg",
-      "lec": "Muscle physiology, part II",
+      "lec": "Muscle physiology, part II, 2025-2026 slides",
       "n": 66
      }
     ],
@@ -579,22 +579,22 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/74.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 74
+      "n": 112
      },
      {
       "src": "files/slides/physio-muscle-2/71.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 71
+      "n": 110
      },
      {
       "src": "files/slides/physio-muscle-2/72.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 72
+      "n": 111
      },
      {
       "src": "files/slides/physio-muscle-2/08.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 8
+      "n": 55
      }
     ],
     "answer": 3
@@ -636,22 +636,22 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/15.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 15
+      "n": 62
      },
      {
       "src": "files/slides/physio-muscle-2/07.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 7
+      "n": 54
      },
      {
       "src": "files/slides/physio-muscle-2/08.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 8
+      "n": 55
      },
      {
       "src": "files/slides/physio-muscle-2/11.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 11
+      "n": 58
      }
     ],
     "answer": 1
@@ -693,17 +693,17 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/32.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 32
+      "n": 79
      },
      {
       "src": "files/slides/physio-muscle-2/30.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 30
+      "n": 77
      },
      {
       "src": "files/slides/physio-muscle-2/67.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 67
+      "n": 106
      }
     ],
     "answer": 0
@@ -739,22 +739,22 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/04.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 4
+      "n": 51
      },
      {
       "src": "files/slides/physio-muscle-2/25.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 25
+      "n": 72
      },
      {
       "src": "files/slides/physio-muscle-2/26.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 26
+      "n": 73
      },
      {
       "src": "files/slides/physio-muscle-2/69.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 69
+      "n": 108
      },
      {
       "src": "files/slides/physio-muscle-1/04.jpg",
@@ -817,17 +817,17 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/07.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 7
+      "n": 54
      },
      {
       "src": "files/slides/physio-muscle-2/68.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 68
+      "n": 107
      },
      {
       "src": "files/slides/physio-muscle-2/11.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 11
+      "n": 58
      }
     ],
     "answer": 2
@@ -875,12 +875,12 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/08.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 8
+      "n": 55
      },
      {
       "src": "files/slides/physio-muscle-2/07.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 7
+      "n": 54
      },
      {
       "src": "files/slides/physio-muscle-1/27.jpg",
@@ -890,7 +890,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/11.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 11
+      "n": 58
      }
     ],
     "answer": 2
@@ -943,17 +943,17 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/07.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 7
+      "n": 54
      },
      {
       "src": "files/slides/physio-muscle-2/08.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 8
+      "n": 55
      },
      {
       "src": "files/slides/physio-muscle-2/68.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 68
+      "n": 107
      }
     ],
     "answer": 2

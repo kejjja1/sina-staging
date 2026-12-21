@@ -7465,9 +7465,9 @@ SINA.lectures["physio-muscle-2"] = {
  "subject": "physio",
  "group": "Muscle",
  "title": "Muscle physiology, part II",
- "sourceFile": "Covasa Muscle Physiology Part II.pdf (Neuromuscular Physiology, Prof. Mihai Covasa, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1boG1z4lWfwjnJePoQI8zfZM-QaZ2DdR4/view?usp=drivesdk",
- "buildNote": "<strong>Built from the lecture slides.</strong> This page follows Prof. Covasa's lecture: the neuromuscular junction, excitation-contraction coupling in skeletal, smooth and cardiac muscle, muscle energetics, tension and motor units, fibre types and training, fatigue and rigor mortis, and the diseases of the neuromuscular system. Several slides in the PDF are images only, so their content is not covered here. Every fact was cross-checked against at least two references, listed at the bottom. If your professor says something different, trust your professor.",
+ "sourceFile": "Covasa Muscle Physiology.pdf, slides 50 to 114 (Neuromuscular Physiology, Prof. Mihai Covasa, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1zFG6HNRZFtNY0lOE8XDTmcsNKhEIXn2p/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> Slides marked 2025-2026 are not in this year's version. If your professor says something different, trust your professor.",
  "summary": [
   {
    "id": "big",
@@ -7873,12 +7873,12 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/07.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 7
+     "n": 54
     },
     {
      "src": "files/slides/physio-muscle-2/09.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 9
+     "n": 56
     }
    ],
    "origin": {
@@ -7919,7 +7919,7 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/07.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 7
+     "n": 54
     }
    ],
    "followUps": {}
@@ -7963,12 +7963,12 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/07.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 7
+     "n": 54
     },
     {
      "src": "files/slides/physio-muscle-2/08.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 8
+     "n": 55
     }
    ],
    "followUps": {}
@@ -8012,7 +8012,7 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/09.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 9
+     "n": 56
     }
    ],
    "followUps": {}
@@ -8048,12 +8048,12 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/10.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 10
+     "n": 57
     },
     {
      "src": "files/slides/physio-muscle-2/06.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 6
+     "n": 53
     }
    ],
    "followUps": {}
@@ -8089,7 +8089,7 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/10.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 10
+     "n": 57
     }
    ],
    "followUps": {}
@@ -8125,7 +8125,7 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/08.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 8
+     "n": 55
     }
    ],
    "followUps": {}
@@ -8161,7 +8161,7 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/11.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 11
+     "n": 58
     }
    ],
    "followUps": {}
@@ -8197,7 +8197,7 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/37.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 37
+     "n": 84
     }
    ],
    "followUps": {}
@@ -8233,12 +8233,12 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/37.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 37
+     "n": 84
     },
     {
      "src": "files/slides/physio-muscle-2/11.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 11
+     "n": 58
     }
    ],
    "followUps": {}
@@ -8274,12 +8274,12 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/10.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 10
+     "n": 57
     },
     {
      "src": "files/slides/physio-muscle-2/11.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 11
+     "n": 58
     }
    ],
    "followUps": {}
@@ -8323,7 +8323,7 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/22.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 22
+     "n": 69
     }
    ],
    "followUps": {}
@@ -8359,7 +8359,7 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/59.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 59
+     "n": 103
     }
    ],
    "followUps": {}
@@ -8403,7 +8403,7 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/24.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 24
+     "n": 71
     }
    ],
    "followUps": {}
@@ -8439,7 +8439,7 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/24.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 24
+     "n": 71
     }
    ],
    "followUps": {}
@@ -8475,12 +8475,12 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/26.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 26
+     "n": 73
     },
     {
      "src": "files/slides/physio-muscle-2/04.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 4
+     "n": 51
     }
    ],
    "followUps": {}
@@ -8524,12 +8524,12 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/04.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 4
+     "n": 51
     },
     {
      "src": "files/slides/physio-muscle-2/28.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 28
+     "n": 75
     }
    ],
    "followUps": {}
@@ -8565,12 +8565,12 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/45.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 45
+     "n": 92
     },
     {
      "src": "files/slides/physio-muscle-2/44.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 44
+     "n": 91
     }
    ],
    "followUps": {}
@@ -8606,7 +8606,7 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/46.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 46
+     "n": 93
     }
    ],
    "followUps": {}
@@ -8642,12 +8642,12 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/53.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 53
+     "n": 98
     },
     {
      "src": "files/slides/physio-muscle-2/59.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 59
+     "n": 103
     }
    ],
    "followUps": {}
@@ -8690,13 +8690,13 @@ SINA.lectures["physio-muscle-2"] = {
    "slides": [
     {
      "src": "files/slides/physio-muscle-2/47.jpg",
-     "lec": "Muscle physiology, part II",
+     "lec": "Muscle physiology, part II, 2025-2026 slides",
      "n": 47
     },
     {
      "src": "files/slides/physio-muscle-2/49.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 49
+     "n": 94
     }
    ],
    "followUps": {}
@@ -8739,7 +8739,7 @@ SINA.lectures["physio-muscle-2"] = {
    "slides": [
     {
      "src": "files/slides/physio-muscle-2/57.jpg",
-     "lec": "Muscle physiology, part II",
+     "lec": "Muscle physiology, part II, 2025-2026 slides",
      "n": 57
     }
    ],
@@ -8775,7 +8775,7 @@ SINA.lectures["physio-muscle-2"] = {
    "slides": [
     {
      "src": "files/slides/physio-muscle-2/57.jpg",
-     "lec": "Muscle physiology, part II",
+     "lec": "Muscle physiology, part II, 2025-2026 slides",
      "n": 57
     }
    ],
@@ -8848,7 +8848,7 @@ SINA.lectures["physio-muscle-2"] = {
    "slides": [
     {
      "src": "files/slides/physio-muscle-2/62.jpg",
-     "lec": "Muscle physiology, part II",
+     "lec": "Muscle physiology, part II, 2025-2026 slides",
      "n": 62
     }
    ],
@@ -8884,7 +8884,7 @@ SINA.lectures["physio-muscle-2"] = {
    "slides": [
     {
      "src": "files/slides/physio-muscle-2/64.jpg",
-     "lec": "Muscle physiology, part II",
+     "lec": "Muscle physiology, part II, 2025-2026 slides",
      "n": 64
     }
    ],
@@ -8920,7 +8920,7 @@ SINA.lectures["physio-muscle-2"] = {
    "slides": [
     {
      "src": "files/slides/physio-muscle-2/64.jpg",
-     "lec": "Muscle physiology, part II",
+     "lec": "Muscle physiology, part II, 2025-2026 slides",
      "n": 64
     }
    ],
@@ -8956,7 +8956,7 @@ SINA.lectures["physio-muscle-2"] = {
    "slides": [
     {
      "src": "files/slides/physio-muscle-2/65.jpg",
-     "lec": "Muscle physiology, part II",
+     "lec": "Muscle physiology, part II, 2025-2026 slides",
      "n": 65
     }
    ],
@@ -9000,12 +9000,12 @@ SINA.lectures["physio-muscle-2"] = {
    "slides": [
     {
      "src": "files/slides/physio-muscle-2/64.jpg",
-     "lec": "Muscle physiology, part II",
+     "lec": "Muscle physiology, part II, 2025-2026 slides",
      "n": 64
     },
     {
      "src": "files/slides/physio-muscle-2/65.jpg",
-     "lec": "Muscle physiology, part II",
+     "lec": "Muscle physiology, part II, 2025-2026 slides",
      "n": 65
     }
    ],
@@ -9042,7 +9042,7 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/68.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 68
+     "n": 107
     }
    ],
    "followUps": {}
@@ -9078,7 +9078,7 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/68.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 68
+     "n": 107
     }
    ],
    "followUps": {}
@@ -9117,12 +9117,12 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/70.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 70
+     "n": 109
     },
     {
      "src": "files/slides/physio-muscle-2/71.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 71
+     "n": 110
     }
    ],
    "followUps": {}
@@ -9158,7 +9158,7 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/71.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 71
+     "n": 110
     }
    ],
    "followUps": {}
@@ -10009,8 +10009,8 @@ SINA.lectures["physio-pain"] = {
  "subject": "physio",
  "group": "Neurophysiology",
  "title": "Physiology of pain",
- "sourceFile": "Covasa Physiology of Pain.pdf (Neurophysiology, Prof. M. Covasa, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/13Y1pWX-JevTkNP7qrwNF6AWjZ79GSboH/view?usp=drivesdk",
+ "sourceFile": "Covasa Physiology of Pain.pdf (Neurophysiology, Prof. M. Covasa, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1KvyOlQIerbwxMiwAPCncjSBpMw2ACg5Z/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides</strong>, including your professor's own review questions. If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -15099,7 +15099,8 @@ SINA.lectures["physio-stress"] = {
   "weight": 0,
   "target": 36,
   "styleNote": "No past-paper question is linked to this lecture. The lecture ends with three of the professor's own single-answer items with 5 options (systems enhanced in acute stress, HPA hormone order, what falls in acute stress); the Physiology 2 practice midterms use the same 5-option single-answer form. Expect fight-or-flight directions (what rises, what falls), HPA order and feedback, and the definitions."
- }
+ },
+ "sourceUrl": "https://drive.google.com/file/d/1xFudNf7x4mSq5z7dlUfyAI9aBvmAoOAl/view?usp=drivesdk"
 };
 window.SINA = window.SINA || {subjects:[], lectures:{}};
 SINA.lectures["physio-vision"] = {
@@ -15107,9 +15108,9 @@ SINA.lectures["physio-vision"] = {
  "subject": "physio",
  "group": "Special senses",
  "title": "Physiology of vision",
- "sourceFile": "Physiology of VISION 2025.pdf (Neurophysiology, Prof. M. Covasa, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1m6rCwDgaVhWltcPUyTURVnXgLuoYBMbD/view?usp=drivesdk",
- "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
+ "sourceFile": "Covasa Physiology of Vision.pdf (Neurophysiology, Prof. M. Covasa, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1NquGjE3StLfy2jfV1OEaw1_n8YZ85xre/view?usp=drivesdk",
+ "buildNote": "<strong>Built from this year's slides.</strong> Slides marked 2025-2026, and slide numbers quoted in this summary, come from last year's version of the lecture. If your professor says something different, trust your professor.",
  "summary": [
   {
    "id": "s0",
@@ -15119,7 +15120,7 @@ SINA.lectures["physio-vision"] = {
   {
    "id": "s1",
    "title": "Light and refraction",
-   "html": "<p>Vision needs an object that emits or reflects light, visible light from <strong>violet to red</strong> (not ultraviolet or infrared), and an eye. Signals reach the thalamus, visual cortex and subcortical areas. Slide 5 says photoreceptors make action potentials; they make receptor potentials (slide 37).</p><p>Light travels straight until the medium changes. <strong>Refraction</strong>, the bending of a ray at a boundary, is greater when the two refractive indices differ widely and when the ray strikes further from 90 degrees; a perpendicular ray is not bent. Air's index is 1.</p><p><strong>Refractive power</strong> in dioptres = 1 / focal length in metres: a 50 cm focal length is 2 D. Convex lenses converge rays to one focal point and have positive power; concave lenses diverge rays from a virtual focal point and take a minus sign. The eye's lens is biconvex, about 20 D at rest (textbook figure).</p><p>The eye has <strong>four refraction points</strong>: air to anterior cornea, posterior cornea to aqueous humour, aqueous humour to lens, posterior lens to vitreous humour. The cornea holds two thirds of the power; the lens holds the rest and is the only part that can change.</p>"
+   "html": "<p>Vision needs an object that emits or reflects light, visible light, about <strong>400 to 700 nm</strong>, from <strong>violet to red</strong> (not ultraviolet or infrared), and an eye. Signals reach the thalamus, visual cortex and subcortical areas. Slide 5 says photoreceptors make action potentials; they make receptor potentials (slide 37).</p><p>Light travels straight until the medium changes. <strong>Refraction</strong>, the bending of a ray at a boundary, is greater when the two refractive indices differ widely and when the ray strikes further from 90 degrees; a perpendicular ray is not bent. Air's index is 1.</p><p><strong>Refractive power</strong> in dioptres = 1 / focal length in metres: a 50 cm focal length is 2 D. Convex lenses converge rays to one focal point and have positive power; concave lenses diverge rays from a virtual focal point and take a minus sign. The eye's lens is biconvex, about 20 D at rest (textbook figure).</p><p>The eye has <strong>four refraction points</strong>: air to anterior cornea, posterior cornea to aqueous humour, aqueous humour to lens, posterior lens to vitreous humour. The cornea holds two thirds of the power; the lens holds the rest and is the only part that can change.</p>"
   },
   {
    "id": "s2",
@@ -15129,17 +15130,17 @@ SINA.lectures["physio-vision"] = {
   {
    "id": "s3",
    "title": "Aqueous humour, glaucoma and the vitreous",
-   "html": "<p><strong>Aqueous humour</strong> is filtered from plasma by the ciliary body epithelium, which it closely resembles. It enters the anterior chamber, supplies the lens and cornea, and is absorbed through the <strong>canal of Schlemm</strong> at the iris-cornea junction. Secretion and absorption set its volume and the intraocular pressure, measured with a tonometer.</p><p><strong>Glaucoma</strong>: obstructed absorption, most often at the canal of Schlemm, raises aqueous volume and pressure in the front of the eye. Pressure on the lens degrades its proteins; pressure carried to the vitreous and retina causes loss of vision.</p><p>The <strong>vitreous humour</strong> is a jelly between lens and retina; unlike aqueous humour it is not continuously produced. Its fibres shape the eye and hold the retina against the choroid; shortened collagen fibres pull it off the retina: <strong>retinal detachment</strong>, a rare emergency, most often caused by trauma to the eye.</p>"
+   "html": "<p><strong>Aqueous humour</strong> is filtered from plasma by the ciliary body epithelium, which it closely resembles. Its route: ciliary processes, posterior chamber, pupil, anterior chamber, trabecular meshwork, <strong>canal of Schlemm</strong> at the iris-cornea junction. It supplies the lens and cornea, which have no vessels. Secretion and absorption set its volume and the intraocular pressure, measured with a tonometer.</p><p><strong>Glaucoma</strong>: obstructed absorption, most often at the canal of Schlemm, raises aqueous volume and pressure in the front of the eye. Glaucoma damages the <strong>optic nerve</strong>, and raised pressure is its major risk factor.</p><p>The <strong>vitreous humour</strong> is a jelly between lens and retina; unlike aqueous humour it is not continuously produced. Its fibres shape the eye and hold the retina against the choroid; shortened collagen fibres pull it off the retina: <strong>retinal detachment</strong>, a rare emergency, most often caused by trauma to the eye.</p>"
   },
   {
    "id": "s4",
    "title": "Accommodation, refractive errors and acuity",
-   "html": "<p><strong>Accommodation</strong> is the capacity of the lens to change its refractive power. The lens hangs from the ciliary muscle by zonular fibres.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'></th><th scope='col'>Near vision</th><th scope='col'>Distant vision</th></tr></thead><tbody><tr><th scope='row'>Ciliary muscle</th><td>Contracts (parasympathetic, CN III)</td><td>Relaxes</td></tr><tr><th scope='row'>Zonular fibres</th><td>Slacken</td><td>Tense</td></tr><tr><th scope='row'>Lens</th><td>Thicker, more spherical</td><td>Thinner, flattened</td></tr><tr><th scope='row'>Refractive power</th><td>Higher</td><td>Lower</td></tr></tbody></table></div><p>The <strong>near response</strong> is all parasympathetic: accommodation, miosis and convergence of the eyeballs.</p><p>The <strong>accommodation range</strong> is the change in lens power from rest to maximum (20 to 34 D gives 14 D). It is high in youth and falls with age, reaching near zero above 70. <strong>Presbyopia</strong> is this physiological loss: lens proteins denature, the lens loses elasticity and near vision fails.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Condition</th><th scope='col'>Focus or cause</th></tr></thead><tbody><tr><th scope='row'>Emmetropia (normal)</th><td>Distant rays focus on the retina</td></tr><tr><th scope='row'>Myopia</th><td>In front of the retina</td></tr><tr><th scope='row'>Hypermetropia</th><td>Behind the retina</td></tr><tr><th scope='row'>Astigmatism</th><td>Uneven corneal or lens surface, not the whole eyeball or lens; cylindrical lenses</td></tr></tbody></table></div><p>Slide 28 says hypermetropes have acuity above 1: they can accommodate to see distance, but acuity is not above normal.</p><p><strong>Visual acuity</strong> rests on two-point discrimination: optical (intact cornea and lens), retinal (light into neural signals) and stimulus factors (similarity, light intensity). Charts are read at 20 feet (6 m); acuity = test distance / distance at which a normal eye reads the line. Normal is 20/20 = 1; 20/200 is one tenth of normal. Slide 27 prints \"6 feet\" where it means 20 feet.</p>"
+   "html": "<p><strong>Accommodation</strong> is the capacity of the lens to change its refractive power. The lens hangs from the ciliary muscle by zonular fibres.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'></th><th scope='col'>Near vision</th><th scope='col'>Distant vision</th></tr></thead><tbody><tr><th scope='row'>Ciliary muscle</th><td>Contracts (parasympathetic, CN III)</td><td>Relaxes</td></tr><tr><th scope='row'>Zonular fibres</th><td>Slacken</td><td>Tense</td></tr><tr><th scope='row'>Lens</th><td>Thicker, more spherical</td><td>Thinner, flattened</td></tr><tr><th scope='row'>Refractive power</th><td>Higher</td><td>Lower</td></tr></tbody></table></div><p>The <strong>near response</strong> has three parts: accommodation, miosis and convergence. The first two are parasympathetic. Convergence uses <strong>somatic motor fibres</strong> of the oculomotor nerve.</p><p>The <strong>accommodation range</strong> is the change in lens power from rest to maximum (20 to 34 D gives 14 D). It is high in youth and falls with age, reaching near zero above 70. <strong>Presbyopia</strong> is this physiological loss: lens proteins denature, the lens loses elasticity and near vision fails.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Condition</th><th scope='col'>Focus or cause</th></tr></thead><tbody><tr><th scope='row'>Emmetropia (normal)</th><td>Distant rays focus on the retina</td></tr><tr><th scope='row'>Myopia</th><td>In front of the retina; concave lens</td></tr><tr><th scope='row'>Hypermetropia</th><td>Behind the retina; convex lens. Young people may compensate by accommodating</td></tr><tr><th scope='row'>Astigmatism</th><td>Uneven corneal or lens surface, not the whole eyeball or lens; cylindrical lenses</td></tr></tbody></table></div><p>Slide 28 says hypermetropes have acuity above 1: they can accommodate to see distance, but acuity is not above normal.</p><p><strong>Visual acuity</strong> rests on two-point discrimination: optical (intact cornea and lens), retinal (light into neural signals) and stimulus factors (similarity, light intensity). Charts are read at 20 feet (6 m); acuity = test distance / distance at which a normal eye reads the line. Normal is 20/20 = 1; 20/200 is one tenth of normal. Slide 27 prints \"6 feet\" where it means 20 feet.</p>"
   },
   {
    "id": "s5",
    "title": "The retina and the visual pathway",
-   "html": "<p>Light loses intensity crossing the retina's neuron layers. The <strong>macula</strong>, at the centre, and its central <strong>fovea</strong> have the highest acuity: 2 percent of the retinal surface but a third of all ganglion cells, thinner with fewer neurons, cone-dominated.</p><p>The <strong>optic disc</strong> is where the optic nerve leaves and the vessels enter and leave: the paler, yellowish area on ophthalmoscopy. It has no photoreceptors, so it is the <strong>blind spot</strong>, unnoticed because the brain fills it from the other eye.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Fundus finding</th><th scope='col'>Change</th></tr></thead><tbody><tr><th scope='row'>Optic atrophy</th><td>Ganglion cells degenerate; the disc becomes paler and larger; may end in blindness</td></tr><tr><th scope='row'>Papilloedema</th><td>Raised intracranial pressure pushes the disc forward</td></tr><tr><th scope='row'>Macular degeneration</th><td>Common; detailed vision is lost</td></tr></tbody></table></div><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Cell</th><th scope='col'>Role</th></tr></thead><tbody><tr><th scope='row'>Cones</th><td>Colour; high threshold (photopic); dense in fovea and macula</td></tr><tr><th scope='row'>Rods</th><td>Black and white, dark vision (scotopic); increase towards the periphery</td></tr><tr><th scope='row'>Bipolar cells</th><td>Pass photoreceptor signals vertically to ganglion and amacrine cells</td></tr><tr><th scope='row'>Horizontal cells</th><td>Carry photoreceptor signals sideways: lateral inhibition at the first synapse</td></tr><tr><th scope='row'>Amacrine cells</th><td>Inhibit other bipolar cells: lateral inhibition at the second synapse</td></tr><tr><th scope='row'>Interplexiform cells</th><td>Carry signals backwards from bipolar or amacrine cells to correct lateral inhibition; described but not named in the lecture</td></tr><tr><th scope='row'>Ganglion cells</th><td>Output cells: the first to fire action potentials; axons form the optic nerve</td></tr></tbody></table></div><p>The direct route is photoreceptor, bipolar cell, ganglion cell. Photoreceptors respond with a graded <strong>receptor potential</strong>. <strong>Lateral inhibition</strong> sharpens two-point discrimination and acuity.</p><p>Ganglion cell axons cross at the <strong>optic chiasm</strong> and run through the lateral geniculate nucleus to the visual cortex; association areas then guide movements and responses. Of the ganglion cell types the lecture names only <strong>Y cells</strong>, which carry fast signals that let us protect ourselves. In textbooks, X cells carry detail and colour; W cells are slow.</p>"
+   "html": "<p>Light loses intensity crossing the retina's neuron layers. The <strong>macula</strong>, at the centre, and its central <strong>fovea</strong> have the highest acuity: 2 percent of the retinal surface but a third of all ganglion cells, thinner with fewer neurons, cone-dominated.</p><p>The <strong>optic disc</strong> is where the optic nerve leaves and the vessels enter and leave: the paler, yellowish area on ophthalmoscopy. It has no photoreceptors, so it is the <strong>blind spot</strong>, unnoticed because the brain fills it from the other eye.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Fundus finding</th><th scope='col'>Change</th></tr></thead><tbody><tr><th scope='row'>Optic atrophy</th><td>Ganglion cells degenerate; the disc becomes paler and larger; may end in blindness</td></tr><tr><th scope='row'>Papilloedema</th><td>Raised intracranial pressure pushes the disc forward</td></tr><tr><th scope='row'>Macular degeneration</th><td>Common; detailed vision is lost</td></tr></tbody></table></div><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Cell</th><th scope='col'>Role</th></tr></thead><tbody><tr><th scope='row'>Cones</th><td>Colour; high threshold (photopic); dense in fovea and macula</td></tr><tr><th scope='row'>Rods</th><td>Black and white, dark vision (scotopic); increase towards the periphery</td></tr><tr><th scope='row'>Bipolar cells</th><td>Pass photoreceptor signals vertically to ganglion and amacrine cells</td></tr><tr><th scope='row'>Horizontal cells</th><td>Carry photoreceptor signals sideways: lateral inhibition at the first synapse</td></tr><tr><th scope='row'>Amacrine cells</th><td>Inhibit other bipolar cells: lateral inhibition at the second synapse</td></tr><tr><th scope='row'>Interplexiform cells</th><td>Carry signals backwards from bipolar or amacrine cells to correct lateral inhibition; described but not named in the lecture</td></tr><tr><th scope='row'>Ganglion cells</th><td>Output cells: the first to fire action potentials; axons form the optic nerve</td></tr></tbody></table></div><h3>How light becomes a signal</h3><ul><li>In darkness the photoreceptor is relatively <strong>depolarised</strong> and releases glutamate.</li><li>Light activates the photopigment, <strong>cGMP falls</strong> and cation channels close.</li><li>The photoreceptor <strong>hyperpolarises</strong> and releases less glutamate. This is a graded response, not an action potential.</li></ul><p><strong>Colour</strong>: three cone types (S, M, L) prefer short, medium or long wavelengths, and the brain compares their responses. <strong>Contrast</strong>: ON pathways respond to light increments, OFF pathways to decrements.</p><p>The direct route is photoreceptor, bipolar cell, ganglion cell. Photoreceptors respond with a graded <strong>receptor potential</strong>. <strong>Lateral inhibition</strong> sharpens two-point discrimination and acuity.</p><h3>Visual pathway</h3><p>Optic nerve, <strong>optic chiasm</strong>, optic tract, lateral geniculate nucleus (thalamus), optic radiations, primary visual cortex (occipital lobe). At the chiasm <strong>nasal</strong> retinal fibres cross and <strong>temporal</strong> fibres do not, so the left visual field of both eyes reaches the right hemisphere, and the right field the left hemisphere. The primary cortex analyses orientation and contrast; association areas combine features into objects and help guide movements.</p><p> Of the ganglion cell types the lecture names only <strong>Y cells</strong>, which carry fast signals that let us protect ourselves. In textbooks, X cells carry detail and colour; W cells are slow.</p>"
   }
  ],
  "exam": [
@@ -15155,7 +15156,10 @@ SINA.lectures["physio-vision"] = {
   "Normal acuity 20/20.",
   "Fovea: highest acuity; optic disc: blind spot.",
   "Rods scotopic; cones photopic and colour.",
-  "Only ganglion cells fire action potentials."
+  "Only ganglion cells fire action potentials.",
+  "Light: cGMP falls, cation channels close, photoreceptor hyperpolarises, less glutamate.",
+  "Nasal fibres cross at the chiasm; each hemisphere gets the opposite visual field.",
+  "Convergence is somatic (CN III); accommodation and miosis are parasympathetic."
  ],
  "visual": {
   "kind": "model",
@@ -15533,9 +15537,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-vision/05.jpg",
+     "src": "files/slides/physio-vision-26/06.jpg",
      "lec": "Physiology of vision",
-     "n": 5
+     "n": 6
     }
    ],
    "followUps": {}
@@ -15574,8 +15578,13 @@ SINA.lectures["physio-vision"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-vision/06.jpg",
+     "src": "files/slides/physio-vision-26/07.jpg",
      "lec": "Physiology of vision",
+     "n": 7
+    },
+    {
+     "src": "files/slides/physio-vision/06.jpg",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 6
     }
    ],
@@ -15610,9 +15619,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-vision/07.jpg",
+     "src": "files/slides/physio-vision-26/08.jpg",
      "lec": "Physiology of vision",
-     "n": 7
+     "n": 8
     }
    ],
    "followUps": {}
@@ -15650,8 +15659,13 @@ SINA.lectures["physio-vision"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-vision/07.jpg",
+     "src": "files/slides/physio-vision-26/08.jpg",
      "lec": "Physiology of vision",
+     "n": 8
+    },
+    {
+     "src": "files/slides/physio-vision/07.jpg",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 7
     }
    ],
@@ -15687,7 +15701,7 @@ SINA.lectures["physio-vision"] = {
    "slides": [
     {
      "src": "files/slides/physio-vision/08.jpg",
-     "lec": "Physiology of vision",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 8
     }
    ],
@@ -15722,14 +15736,14 @@ SINA.lectures["physio-vision"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-vision/09.jpg",
+     "src": "files/slides/physio-vision-26/07.jpg",
      "lec": "Physiology of vision",
-     "n": 9
+     "n": 7
     },
     {
-     "src": "files/slides/physio-vision/23.jpg",
-     "lec": "Physiology of vision",
-     "n": 23
+     "src": "files/slides/physio-vision/09.jpg",
+     "lec": "Physiology of vision, 2025-2026 slides",
+     "n": 9
     }
    ],
    "followUps": {}
@@ -15763,9 +15777,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vision/09.jpg",
+     "src": "files/slides/physio-vision-26/15.jpg",
      "lec": "Physiology of vision",
-     "n": 9
+     "n": 15
     }
    ],
    "followUps": {}
@@ -15803,19 +15817,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vision/11.jpg",
-     "lec": "Physiology of vision",
-     "n": 11
-    },
-    {
-     "src": "files/slides/physio-vision/12.jpg",
+     "src": "files/slides/physio-vision-26/12.jpg",
      "lec": "Physiology of vision",
      "n": 12
-    },
-    {
-     "src": "files/slides/physio-vision/13.jpg",
-     "lec": "Physiology of vision",
-     "n": 13
     }
    ],
    "followUps": {}
@@ -15849,8 +15853,13 @@ SINA.lectures["physio-vision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vision/12.jpg",
+     "src": "files/slides/physio-vision-26/12.jpg",
      "lec": "Physiology of vision",
+     "n": 12
+    },
+    {
+     "src": "files/slides/physio-vision/12.jpg",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 12
     }
    ],
@@ -15885,8 +15894,13 @@ SINA.lectures["physio-vision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vision/14.jpg",
+     "src": "files/slides/physio-vision-26/13.jpg",
      "lec": "Physiology of vision",
+     "n": 13
+    },
+    {
+     "src": "files/slides/physio-vision/14.jpg",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 14
     }
    ],
@@ -15921,9 +15935,14 @@ SINA.lectures["physio-vision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vision/15.jpg",
+     "src": "files/slides/physio-vision-26/13.jpg",
      "lec": "Physiology of vision",
-     "n": 15
+     "n": 13
+    },
+    {
+     "src": "files/slides/physio-vision-26/14.jpg",
+     "lec": "Physiology of vision",
+     "n": 14
     }
    ],
    "followUps": {}
@@ -15957,14 +15976,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vision/14.jpg",
+     "src": "files/slides/physio-vision-26/14.jpg",
      "lec": "Physiology of vision",
      "n": 14
-    },
-    {
-     "src": "files/slides/physio-vision/15.jpg",
-     "lec": "Physiology of vision",
-     "n": 15
     }
    ],
    "followUps": {}
@@ -15998,13 +16012,18 @@ SINA.lectures["physio-vision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vision/11.jpg",
+     "src": "files/slides/physio-vision-26/13.jpg",
      "lec": "Physiology of vision",
+     "n": 13
+    },
+    {
+     "src": "files/slides/physio-vision/11.jpg",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 11
     },
     {
      "src": "files/slides/physio-vision/15.jpg",
-     "lec": "Physiology of vision",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 15
     }
    ],
@@ -16044,9 +16063,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-vision/18.jpg",
+     "src": "files/slides/physio-vision-26/10.jpg",
      "lec": "Physiology of vision",
-     "n": 18
+     "n": 10
     }
    ],
    "followUps": {}
@@ -16080,8 +16099,13 @@ SINA.lectures["physio-vision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-vision/19.jpg",
+     "src": "files/slides/physio-vision-26/11.jpg",
      "lec": "Physiology of vision",
+     "n": 11
+    },
+    {
+     "src": "files/slides/physio-vision/19.jpg",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 19
     }
    ],
@@ -16118,7 +16142,14 @@ SINA.lectures["physio-vision"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physio-vision-26/11.jpg",
+     "lec": "Physiology of vision",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "A 22-year-old student shifts her gaze from a distant object to a book held 25 cm from her face. Which change keeps the text focused on the retina?",
@@ -16152,14 +16183,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vision/22.jpg",
+     "src": "files/slides/physio-vision-26/16.jpg",
      "lec": "Physiology of vision",
-     "n": 22
-    },
-    {
-     "src": "files/slides/physio-vision/23.jpg",
-     "lec": "Physiology of vision",
-     "n": 23
+     "n": 16
     }
    ],
    "origin": {
@@ -16208,14 +16234,14 @@ SINA.lectures["physio-vision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vision/22.jpg",
+     "src": "files/slides/physio-vision-26/16.jpg",
      "lec": "Physiology of vision",
-     "n": 22
+     "n": 16
     },
     {
-     "src": "files/slides/physio-vision/23.jpg",
+     "src": "files/slides/physio-vision-26/18.jpg",
      "lec": "Physiology of vision",
-     "n": 23
+     "n": 18
     }
    ],
    "followUps": {}
@@ -16229,7 +16255,7 @@ SINA.lectures["physio-vision"] = {
     "Accommodation, miosis and divergence"
    ],
    "answer": 1,
-   "why": "Near vision is a parasympathetic event with three parts: the ciliary muscle contracts and the lens thickens, the pupils constrict, and the eyeballs converge.",
+   "why": "Near vision has three parts: the ciliary muscle contracts and the lens thickens, the pupils constrict, and the eyeballs converge. The first two are parasympathetic. Convergence uses somatic motor fibres of the oculomotor nerve.",
    "notes": [
     "The pupils constrict for near vision; mydriasis is sympathetic.",
     "",
@@ -16249,9 +16275,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vision/23.jpg",
+     "src": "files/slides/physio-vision-26/17.jpg",
      "lec": "Physiology of vision",
-     "n": 23
+     "n": 17
     }
    ],
    "followUps": {}
@@ -16285,8 +16311,13 @@ SINA.lectures["physio-vision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vision/23.jpg",
+     "src": "files/slides/physio-vision-26/17.jpg",
      "lec": "Physiology of vision",
+     "n": 17
+    },
+    {
+     "src": "files/slides/physio-vision/23.jpg",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 23
     }
    ],
@@ -16322,12 +16353,12 @@ SINA.lectures["physio-vision"] = {
    "slides": [
     {
      "src": "files/slides/physio-vision/23.jpg",
-     "lec": "Physiology of vision",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 23
     },
     {
      "src": "files/slides/physio-vision/26.jpg",
-     "lec": "Physiology of vision",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 26
     }
    ],
@@ -16362,14 +16393,14 @@ SINA.lectures["physio-vision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vision/25.jpg",
+     "src": "files/slides/physio-vision-26/18.jpg",
      "lec": "Physiology of vision",
-     "n": 25
+     "n": 18
     },
     {
-     "src": "files/slides/physio-vision/26.jpg",
-     "lec": "Physiology of vision",
-     "n": 26
+     "src": "files/slides/physio-vision/25.jpg",
+     "lec": "Physiology of vision, 2025-2026 slides",
+     "n": 25
     }
    ],
    "followUps": {}
@@ -16407,9 +16438,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vision/26.jpg",
+     "src": "files/slides/physio-vision-26/19.jpg",
      "lec": "Physiology of vision",
-     "n": 26
+     "n": 19
     }
    ],
    "followUps": {}
@@ -16443,9 +16474,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vision/27.jpg",
+     "src": "files/slides/physio-vision-26/20.jpg",
      "lec": "Physiology of vision",
-     "n": 27
+     "n": 20
     }
    ],
    "followUps": {}
@@ -16479,8 +16510,13 @@ SINA.lectures["physio-vision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vision/27.jpg",
+     "src": "files/slides/physio-vision-26/20.jpg",
      "lec": "Physiology of vision",
+     "n": 20
+    },
+    {
+     "src": "files/slides/physio-vision/27.jpg",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 27
     }
    ],
@@ -16521,7 +16557,7 @@ SINA.lectures["physio-vision"] = {
    "slides": [
     {
      "src": "files/slides/physio-vision/27.jpg",
-     "lec": "Physiology of vision",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 27
     }
    ],
@@ -16560,14 +16596,14 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision/29.jpg",
+     "src": "files/slides/physio-vision-26/23.jpg",
      "lec": "Physiology of vision",
-     "n": 29
+     "n": 23
     },
     {
-     "src": "files/slides/physio-vision/30.jpg",
-     "lec": "Physiology of vision",
-     "n": 30
+     "src": "files/slides/physio-vision/29.jpg",
+     "lec": "Physiology of vision, 2025-2026 slides",
+     "n": 29
     }
    ],
    "followUps": {}
@@ -16605,9 +16641,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision/31.jpg",
+     "src": "files/slides/physio-vision-26/24.jpg",
      "lec": "Physiology of vision",
-     "n": 31
+     "n": 24
     }
    ],
    "followUps": {}
@@ -16641,9 +16677,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision/33.jpg",
+     "src": "files/slides/physio-vision-26/31.jpg",
      "lec": "Physiology of vision",
-     "n": 33
+     "n": 31
     }
    ],
    "followUps": {}
@@ -16677,9 +16713,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision/33.jpg",
+     "src": "files/slides/physio-vision-26/31.jpg",
      "lec": "Physiology of vision",
-     "n": 33
+     "n": 31
     }
    ],
    "followUps": {}
@@ -16717,9 +16753,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision/34.jpg",
+     "src": "files/slides/physio-vision-26/22.jpg",
      "lec": "Physiology of vision",
-     "n": 34
+     "n": 22
     }
    ],
    "followUps": {}
@@ -16753,14 +16789,14 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision/37.jpg",
+     "src": "files/slides/physio-vision-26/27.jpg",
      "lec": "Physiology of vision",
-     "n": 37
+     "n": 27
     },
     {
-     "src": "files/slides/physio-vision/38.jpg",
+     "src": "files/slides/physio-vision-26/25.jpg",
      "lec": "Physiology of vision",
-     "n": 38
+     "n": 25
     }
    ],
    "followUps": {}
@@ -16798,14 +16834,14 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision/34.jpg",
+     "src": "files/slides/physio-vision-26/26.jpg",
      "lec": "Physiology of vision",
-     "n": 34
+     "n": 26
     },
     {
-     "src": "files/slides/physio-vision/35.jpg",
-     "lec": "Physiology of vision",
-     "n": 35
+     "src": "files/slides/physio-vision/34.jpg",
+     "lec": "Physiology of vision, 2025-2026 slides",
+     "n": 34
     }
    ],
    "followUps": {}
@@ -16839,19 +16875,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision/34.jpg",
+     "src": "files/slides/physio-vision-26/21.jpg",
      "lec": "Physiology of vision",
-     "n": 34
-    },
-    {
-     "src": "files/slides/physio-vision/35.jpg",
-     "lec": "Physiology of vision",
-     "n": 35
-    },
-    {
-     "src": "files/slides/physio-vision/37.jpg",
-     "lec": "Physiology of vision",
-     "n": 37
+     "n": 21
     }
    ],
    "followUps": {}
@@ -16886,7 +16912,7 @@ SINA.lectures["physio-vision"] = {
    "slides": [
     {
      "src": "files/slides/physio-vision/37.jpg",
-     "lec": "Physiology of vision",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 37
     }
    ],
@@ -16919,7 +16945,7 @@ SINA.lectures["physio-vision"] = {
    "slides": [
     {
      "src": "files/slides/physio-vision/38.jpg",
-     "lec": "Physiology of vision",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 38
     }
    ],
@@ -17014,7 +17040,7 @@ SINA.lectures["physio-vision"] = {
    "slides": [
     {
      "src": "files/slides/physio-vision/29.jpg",
-     "lec": "Physiology of vision",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 29
     }
    ]
@@ -17050,7 +17076,7 @@ SINA.lectures["physio-vision"] = {
    "slides": [
     {
      "src": "files/slides/physio-vision/31.jpg",
-     "lec": "Physiology of vision",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 31
     }
    ]
@@ -17110,7 +17136,14 @@ SINA.lectures["physio-vision"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physio-vision-26/14.jpg",
+     "lec": "Physiology of vision",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "A 50-year-old woman reports numbness of the right side of her face. When a wisp of cotton touches her right cornea she does not blink and the eye does not water, yet she can close her right eye tightly on command. Which nerve is most likely affected?",
@@ -17167,7 +17200,14 @@ SINA.lectures["physio-vision"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physio-vision-26/15.jpg",
+     "lec": "Physiology of vision",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "A 40-year-old man stands 20 feet from a letter chart. With his right eye he reads only the line that a normal eye reads at 40 feet. Looking through a tiny hole in a card, which narrows the beam like a small pupil, he reads the line a normal eye reads at 20 feet. What is his acuity, and where is the problem?",
@@ -17224,7 +17264,363 @@ SINA.lectures["physio-vision"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physio-vision-26/20.jpg",
+     "lec": "Physiology of vision",
+     "n": 20
+    }
+   ]
+  },
+  {
+   "q": "Light falls on a rod that has been in darkness. Which changes follow?",
+   "options": [
+    "Its cGMP level rises",
+    "Its cation channels close",
+    "It depolarises and fires action potentials",
+    "It hyperpolarises",
+    "It releases less glutamate"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "In the dark, cGMP holds cation channels open, so the rod stays relatively depolarised and keeps releasing glutamate. Light activates the photopigment, cGMP falls, the channels close, the rod hyperpolarises and glutamate release drops.",
+   "notes": [
+    "Light makes cGMP fall. High cGMP belongs to the dark state.",
+    "Less cGMP means the cation channels are no longer held open.",
+    "The response to light is a graded hyperpolarisation. Ganglion cells fire the action potentials.",
+    "With the cation channels closed, less positive charge enters.",
+    "A hyperpolarised terminal releases less transmitter."
+   ],
+   "tags": [
+    "Phototransduction - response to light"
+   ],
+   "level": "understanding",
+   "sec": "s5",
+   "refs": [
+    {
+     "t": "AAO: Rod phototransduction",
+     "u": "https://www.aao.org/image/rod-phototransduction"
+    },
+    {
+     "t": "Introduction to Neuroscience: Visual Transduction",
+     "u": "https://uen.pressbooks.pub/introneuro/chapter/visual-transduction"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-vision-26/25.jpg",
+     "lec": "Physiology of vision",
+     "n": 25
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A stroke destroys the right optic tract. What does the patient lose?",
+   "options": [
+    "The whole visual field of the right eye",
+    "The left visual field of both eyes",
+    "The right visual field of both eyes",
+    "The outer half of the visual field of each eye"
+   ],
+   "answer": 1,
+   "why": "The optic tract starts after the chiasm, so it already carries fibres from both eyes. The right tract holds the uncrossed temporal fibres of the right eye and the crossed nasal fibres of the left eye. Both see the left side of space.",
+   "notes": [
+    "Losing one whole eye's field means a lesion of the optic nerve, before the chiasm.",
+    "The right side of the brain receives the left visual field from both eyes.",
+    "The right visual field reaches the left hemisphere, through the left tract.",
+    "This happens when the crossing fibres are cut at the chiasm."
+   ],
+   "tags": [
+    "Visual pathway - optic tract"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "refs": [
+    {
+     "t": "StatPearls: Optic nerve and visual fibres",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK507907/"
+    },
+    {
+     "t": "StatPearls: optic tract",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK549840/"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-vision-26/28.jpg",
+     "lec": "Physiology of vision",
+     "n": 28
+    },
+    {
+     "src": "files/slides/physio-vision-26/29.jpg",
+     "lec": "Physiology of vision",
+     "n": 29
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A pituitary tumour presses on the middle of the optic chiasm and damages the fibres that cross there. Which part of vision suffers?",
+   "options": [
+    "The inner half of the field in each eye",
+    "The left half of the field in each eye",
+    "The outer half of the field in each eye",
+    "The centre of the field in one eye only"
+   ],
+   "answer": 2,
+   "why": "Only nasal retinal fibres cross at the chiasm. The image on the retina is inverted, so the nasal retina of each eye sees the outer, temporal side of space. Losing these fibres removes the outer half of both fields.",
+   "notes": [
+    "The inner half is seen by the temporal retina, whose fibres do not cross.",
+    "Losing the same side in both eyes points to a lesion after the chiasm.",
+    "Nasal fibres carry the outer field of each eye, and they are the ones that cross.",
+    "The crossing fibres come from both eyes, so the loss is not limited to one."
+   ],
+   "tags": [
+    "Visual pathway - optic chiasm"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "refs": [
+    {
+     "t": "StatPearls: Optic nerve and visual fibres",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK507907/"
+    },
+    {
+     "t": "StatPearls: Neuroanatomy, Bitemporal Hemianopsia",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK545213/"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-vision-26/28.jpg",
+     "lec": "Physiology of vision",
+     "n": 28
+    },
+    {
+     "src": "files/slides/physio-vision-26/29.jpg",
+     "lec": "Physiology of vision",
+     "n": 29
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In which order does aqueous humour travel through the eye?",
+   "options": [
+    "Ciliary processes, anterior chamber, pupil, posterior chamber, Schlemm's canal",
+    "Ciliary processes, posterior chamber, pupil, anterior chamber, Schlemm's canal",
+    "Schlemm's canal, anterior chamber, pupil, posterior chamber, ciliary processes",
+    "Ciliary processes, vitreous, pupil, anterior chamber, Schlemm's canal"
+   ],
+   "answer": 1,
+   "why": "The ciliary processes make aqueous humour behind the iris, in the posterior chamber. It passes through the pupil into the anterior chamber, then drains through the trabecular meshwork into Schlemm's canal.",
+   "notes": [
+    "The two chambers are reversed. The fluid is made behind the iris.",
+    "It is made behind the iris, crosses the pupil and drains in front of it.",
+    "This is the reverse direction. Schlemm's canal is the exit.",
+    "The vitreous is a separate gel behind the lens, not part of this route."
+   ],
+   "tags": [
+    "Aqueous humour - route"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, Aqueous Humor Circulation",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK553209/"
+    },
+    {
+     "t": "Aqueous humour outflow, figure",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4346603/figure/f1"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-vision-26/10.jpg",
+     "lec": "Physiology of vision",
+     "n": 10
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A drug blocks the parasympathetic fibres to both eyes. When the patient looks at a near object, which part of the near response remains?",
+   "options": [
+    "Thickening of the lens",
+    "Constriction of the pupils",
+    "Turning of both eyes toward the object",
+    "Contraction of the ciliary muscle"
+   ],
+   "answer": 2,
+   "why": "The near response has three parts. Accommodation and miosis use parasympathetic fibres. Convergence uses somatic motor fibres of the oculomotor nerve to skeletal muscle, so it survives.",
+   "notes": [
+    "The lens thickens only when the ciliary muscle contracts, which is parasympathetic.",
+    "The iris sphincter is parasympathetic, so miosis is lost.",
+    "Convergence is done by somatic motor fibres in the oculomotor nerve.",
+    "The ciliary muscle is parasympathetic."
+   ],
+   "tags": [
+    "Near response - somatic and parasympathetic"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, Accommodation",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK542189/"
+    },
+    {
+     "t": "Neuroscience Online: Ocular motor system",
+     "u": "https://nba.uth.tmc.edu/neuroscience/s3/chapter07.html"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-vision-26/17.jpg",
+     "lec": "Physiology of vision",
+     "n": 17
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "How does the visual system tell one colour from another?",
+   "options": [
+    "Each rod changes its photopigment with the wavelength",
+    "The brain compares the responses of three types of cone",
+    "One type of cone fires faster for red than for blue",
+    "Ganglion cells detect the wavelength directly"
+   ],
+   "answer": 1,
+   "why": "There are three types of cone, which prefer short, medium or long wavelengths. One cone alone cannot separate colour from brightness, so the brain compares the responses of all three.",
+   "notes": [
+    "Rods work in dim light and do not discriminate colour.",
+    "Short, medium and long wavelength cones respond differently, and the comparison gives colour.",
+    "There are three cone types, and photoreceptors do not fire action potentials.",
+    "Wavelength is detected by cone photopigments, before the signal reaches ganglion cells."
+   ],
+   "tags": [
+    "Colour vision - cone types"
+   ],
+   "level": "understanding",
+   "sec": "s5",
+   "refs": [
+    {
+     "t": "Colour vision in primates, review",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2231327/"
+    },
+    {
+     "t": "Primate retina and trichromatic vision, review",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3282052/"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-vision-26/22.jpg",
+     "lec": "Physiology of vision",
+     "n": 22
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which statements about contrast processing in the retina are right?",
+   "options": [
+    "ON pathways respond when light increases",
+    "OFF pathways respond when light decreases",
+    "Horizontal cells help compare neighbouring regions",
+    "Contrast is first analysed in the visual cortex",
+    "Amacrine cells carry the output of the retina to the brain"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "The retina already processes the image. ON pathways signal increases in light, OFF pathways signal decreases, and horizontal cells compare neighbouring regions. Ganglion cells then send the result to the brain.",
+   "notes": [
+    "ON pathways signal light increments.",
+    "OFF pathways signal light decrements.",
+    "They link neighbouring photoreceptors sideways.",
+    "The retina has processed the signal before it reaches the brain.",
+    "Ganglion cells carry the output. Amacrine cells act within the inner retina."
+   ],
+   "tags": [
+    "Retinal circuits - ON and OFF"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "refs": [
+    {
+     "t": "Parallel processing in the mammalian retina, review",
+     "u": "https://www.cns.nyu.edu/csh/csh06/PDFs/Wassle2004.pdf"
+    },
+    {
+     "t": "Colour vision in primates, review",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2231327/"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-vision-26/26.jpg",
+     "lec": "Physiology of vision",
+     "n": 26
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A 19-year-old has mild hyperopia but reads the distance chart without glasses. How does he manage?",
+   "options": [
+    "His pupils dilate, so rays focus further forward",
+    "His ciliary muscle relaxes, so his lens flattens",
+    "His ciliary muscle contracts, so his lens gains power",
+    "His cornea curves more, so it bends light further"
+   ],
+   "answer": 2,
+   "why": "In hyperopia the image falls behind the retina. A young lens is still flexible, so accommodation adds power and moves the focus forward onto the retina. A convex lens would do the same job.",
+   "notes": [
+    "A wider pupil reduces the depth of focus and does not move the focal point.",
+    "A flatter lens has less power, which would push the focus even further back.",
+    "Accommodation adds the missing converging power.",
+    "The cornea does not change shape. Only the lens adjusts."
+   ],
+   "tags": [
+    "Hyperopia - compensation in the young"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "refs": [
+    {
+     "t": "StatPearls: Hyperopia",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK560716/"
+    },
+    {
+     "t": "EyeWiki: Hyperopia",
+     "u": "https://eyewiki.aao.org/Hyperopia"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-vision-26/19.jpg",
+     "lec": "Physiology of vision",
+     "n": 19
+    },
+    {
+     "src": "files/slides/physio-vision-26/16.jpg",
+     "lec": "Physiology of vision",
+     "n": 16
+    }
+   ],
+   "followUps": {}
   }
  ],
  "highYield": [
@@ -17500,6 +17896,24 @@ SINA.lectures["physio-vision"] = {
    "front": "Visual pathway?",
    "back": "Optic nerve → optic chiasm (nasal fibres cross) → optic tract → lateral geniculate nucleus → optic radiation → primary visual cortex (occipital)",
    "extra": "Crossing at the chiasm means each hemisphere sees the <b>opposite visual field</b>"
+  },
+  {
+   "id": "v26a",
+   "type": "text",
+   "front": "What happens in a photoreceptor when light hits it?",
+   "back": "Photopigment is activated, cGMP falls, cation channels close, the cell hyperpolarises and releases less glutamate. It is a graded response."
+  },
+  {
+   "id": "v26b",
+   "type": "text",
+   "front": "Three parts of the near response and their nerve fibres?",
+   "back": "Accommodation: parasympathetic.<br>Miosis: parasympathetic.<br>Convergence: somatic motor fibres of CN III."
+  },
+  {
+   "id": "v26c",
+   "type": "text",
+   "front": "Route of aqueous humour?",
+   "back": "Ciliary processes, posterior chamber, pupil, anterior chamber, trabecular meshwork, canal of Schlemm."
   }
  ],
  "deeper": [
@@ -17539,7 +17953,7 @@ SINA.lectures["physio-vision"] = {
    "url": "https://www.kenhub.com/en/library/anatomy/retina"
   }
  ],
- "verified": "22 Sep 2026",
+ "verified": "21 Dec 2026",
  "examProfile": {
   "weight": 0.6,
   "target": 40,
@@ -19533,8 +19947,8 @@ SINA.lectures["physio-taste-smell"] = {
  "subject": "physio",
  "group": "Special senses",
  "title": "Taste and olfaction",
- "sourceFile": "Covasa Taste & Olfaction lecture.pdf (Neurophysiology, Prof. Mihai Covasa, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1WZXysfzRB8VWmzgsT6vyr0R-d-Jm3usz/view?usp=drivesdk",
+ "sourceFile": "Covasa Taste & Olfaction lecture.pdf (Neurophysiology, Prof. Mihai Covasa, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1Bq5bifN4FiAU_rwBr_vg4GuqRY6CNI3Z/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> Several slides, including the olfactory transduction diagrams, are images only; their content was filled in from the listed references. If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -19632,7 +20046,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/06.jpg",
      "lec": "Taste and olfaction",
-     "n": 6
+     "n": 5
     }
    ]
   },
@@ -19668,7 +20082,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/18.jpg",
      "lec": "Taste and olfaction",
-     "n": 18
+     "n": 17
     }
    ]
   },
@@ -19704,7 +20118,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/18.jpg",
      "lec": "Taste and olfaction",
-     "n": 18
+     "n": 17
     }
    ]
   },
@@ -19740,7 +20154,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/07.jpg",
      "lec": "Taste and olfaction",
-     "n": 7
+     "n": 6
     }
    ]
   },
@@ -19776,7 +20190,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/08.jpg",
      "lec": "Taste and olfaction",
-     "n": 8
+     "n": 7
     }
    ]
   },
@@ -19812,7 +20226,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/09.jpg",
      "lec": "Taste and olfaction",
-     "n": 9
+     "n": 8
     }
    ]
   },
@@ -19848,7 +20262,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/09.jpg",
      "lec": "Taste and olfaction",
-     "n": 9
+     "n": 8
     }
    ]
   },
@@ -19891,7 +20305,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/07.jpg",
      "lec": "Taste and olfaction",
-     "n": 7
+     "n": 6
     }
    ]
   },
@@ -19927,7 +20341,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/10.jpg",
      "lec": "Taste and olfaction",
-     "n": 10
+     "n": 9
     }
    ]
   },
@@ -19963,7 +20377,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/10.jpg",
      "lec": "Taste and olfaction",
-     "n": 10
+     "n": 9
     }
    ]
   },
@@ -19999,7 +20413,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/11.jpg",
      "lec": "Taste and olfaction",
-     "n": 11
+     "n": 10
     }
    ]
   },
@@ -20035,7 +20449,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/12.jpg",
      "lec": "Taste and olfaction",
-     "n": 12
+     "n": 11
     }
    ]
   },
@@ -20071,7 +20485,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/12.jpg",
      "lec": "Taste and olfaction",
-     "n": 12
+     "n": 11
     }
    ]
   },
@@ -20107,7 +20521,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/12.jpg",
      "lec": "Taste and olfaction",
-     "n": 12
+     "n": 11
     }
    ]
   },
@@ -20151,12 +20565,12 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/11.jpg",
      "lec": "Taste and olfaction",
-     "n": 11
+     "n": 10
     },
     {
      "src": "files/slides/physio-taste-smell/12.jpg",
      "lec": "Taste and olfaction",
-     "n": 12
+     "n": 11
     }
    ]
   },
@@ -20196,7 +20610,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/11.jpg",
      "lec": "Taste and olfaction",
-     "n": 11
+     "n": 10
     }
    ]
   },
@@ -20240,7 +20654,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/14.jpg",
      "lec": "Taste and olfaction",
-     "n": 14
+     "n": 13
     }
    ]
   },
@@ -20276,7 +20690,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/15.jpg",
      "lec": "Taste and olfaction",
-     "n": 15
+     "n": 14
     }
    ]
   },
@@ -20312,7 +20726,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/15.jpg",
      "lec": "Taste and olfaction",
-     "n": 15
+     "n": 14
     }
    ]
   },
@@ -20355,7 +20769,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/15.jpg",
      "lec": "Taste and olfaction",
-     "n": 15
+     "n": 14
     }
    ]
   },
@@ -20391,7 +20805,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/16.jpg",
      "lec": "Taste and olfaction",
-     "n": 16
+     "n": 15
     }
    ]
   },
@@ -20435,7 +20849,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/16.jpg",
      "lec": "Taste and olfaction",
-     "n": 16
+     "n": 15
     }
    ]
   },
@@ -20471,7 +20885,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/17.jpg",
      "lec": "Taste and olfaction",
-     "n": 17
+     "n": 16
     }
    ]
   },
@@ -20507,7 +20921,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/17.jpg",
      "lec": "Taste and olfaction",
-     "n": 17
+     "n": 16
     }
    ]
   },
@@ -20543,7 +20957,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/22.jpg",
      "lec": "Taste and olfaction",
-     "n": 22
+     "n": 21
     }
    ]
   },
@@ -20586,7 +21000,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/22.jpg",
      "lec": "Taste and olfaction",
-     "n": 22
+     "n": 21
     }
    ]
   },
@@ -20622,7 +21036,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/22.jpg",
      "lec": "Taste and olfaction",
-     "n": 22
+     "n": 21
     }
    ]
   },
@@ -20658,7 +21072,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/25.jpg",
      "lec": "Taste and olfaction",
-     "n": 25
+     "n": 24
     }
    ]
   },
@@ -20694,7 +21108,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/25.jpg",
      "lec": "Taste and olfaction",
-     "n": 25
+     "n": 24
     }
    ]
   },
@@ -20738,7 +21152,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/25.jpg",
      "lec": "Taste and olfaction",
-     "n": 25
+     "n": 24
     }
    ]
   },
@@ -20774,7 +21188,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/27.jpg",
      "lec": "Taste and olfaction",
-     "n": 27
+     "n": 26
     }
    ]
   },
@@ -20810,7 +21224,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/27.jpg",
      "lec": "Taste and olfaction",
-     "n": 27
+     "n": 26
     }
    ]
   },
@@ -20846,7 +21260,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/17.jpg",
      "lec": "Taste and olfaction",
-     "n": 17
+     "n": 16
     }
    ]
   },
@@ -20886,7 +21300,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/09.jpg",
      "lec": "Taste and olfaction",
-     "n": 9
+     "n": 8
     }
    ],
    "origin": {
@@ -25679,8 +26093,8 @@ SINA.lectures["physio-muscle-1"] = {
  "subject": "physio",
  "group": "Muscle",
  "title": "Muscle physiology, part I: skeletal muscle structure",
- "sourceFile": "CovasaMusclePhysiology-pages-1.pdf (Neuromuscular Physiology, Prof. Mihai Covasa, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/14jvF2hqBv4Zc0cYgPAFBjMDTW36MGrvK/view?usp=drivesdk",
+ "sourceFile": "Covasa Muscle Physiology.pdf, slides 1 to 49 (Neuromuscular Physiology, Prof. Mihai Covasa, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1zFG6HNRZFtNY0lOE8XDTmcsNKhEIXn2p/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> Slides that only show pictures are covered in outline. If your professor says something different, trust your professor.",
  "summary": [
   {

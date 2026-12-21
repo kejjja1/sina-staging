@@ -87,12 +87,12 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/anat3-descending-tracts/48.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 48
+      "n": 51
      },
      {
       "src": "files/slides/anat3-descending-tracts/21.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 21
+      "n": 23
      },
      {
       "src": "files/slides/anat3-blood-supply-cns/41.jpg",
@@ -165,12 +165,12 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/anat3-ascending-tracts/11.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 11
+      "n": 12
      },
      {
       "src": "files/slides/anat3-ascending-tracts/09.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 9
+      "n": 10
      },
      {
       "src": "files/slides/anat3-blood-supply-cns/41.jpg",
@@ -320,12 +320,12 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/anat3-descending-tracts/27.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 27
+      "n": 29
      },
      {
       "src": "files/slides/anat3-descending-tracts/31.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 31
+      "n": 33
      },
      {
       "src": "files/slides/anat3-blood-supply-cns/32.jpg",
@@ -560,27 +560,27 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/anat3-descending-tracts/27.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 27
+      "n": 29
      },
      {
       "src": "files/slides/anat3-descending-tracts/28.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 28
+      "n": 30
      },
      {
       "src": "files/slides/anat3-descending-tracts/29.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 29
+      "n": 31
      },
      {
       "src": "files/slides/anat3-descending-tracts/44.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 44
+      "n": 47
      },
      {
       "src": "files/slides/anat3-ascending-tracts/09.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 9
+      "n": 10
      }
     ],
     "answer": 0
@@ -609,12 +609,12 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/anat3-descending-tracts/32.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 32
+      "n": 34
      },
      {
       "src": "files/slides/anat3-descending-tracts/31.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 31
+      "n": 33
      }
     ],
     "answer": 2
@@ -897,27 +897,27 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/anat3-descending-tracts/28.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 28
+      "n": 30
      },
      {
       "src": "files/slides/anat3-descending-tracts/29.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 29
+      "n": 31
      },
      {
       "src": "files/slides/anat3-descending-tracts/27.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 27
+      "n": 29
      },
      {
       "src": "files/slides/anat3-descending-tracts/10.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 10
+      "n": 11
      },
      {
       "src": "files/slides/anat3-ascending-tracts/11.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 11
+      "n": 12
      }
     ],
     "answer": 1
@@ -941,22 +941,22 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/anat3-ascending-tracts/09.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 9
+      "n": 10
      },
      {
       "src": "files/slides/anat3-ascending-tracts/05.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 5
+      "n": 6
      },
      {
       "src": "files/slides/anat3-ascending-tracts/11.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 11
+      "n": 12
      },
      {
       "src": "files/slides/anat3-ascending-tracts/14.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 14
+      "n": 15
      }
     ],
     "answer": 2
@@ -1058,17 +1058,17 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/anat3-ascending-tracts/11.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 11
+      "n": 12
      },
      {
       "src": "files/slides/anat3-ascending-tracts/34.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 34
+      "n": 35
      },
      {
       "src": "files/slides/anat3-ascending-tracts/09.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 9
+      "n": 10
      }
     ],
     "answer": 1
@@ -1092,27 +1092,27 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/anat3-ascending-tracts/09.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 9
+      "n": 10
      },
      {
       "src": "files/slides/anat3-ascending-tracts/33.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 33
+      "n": 34
      },
      {
       "src": "files/slides/anat3-ascending-tracts/10.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 10
+      "n": 11
      },
      {
       "src": "files/slides/anat3-ascending-tracts/11.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 11
+      "n": 12
      },
      {
       "src": "files/slides/anat3-ascending-tracts/16.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 16
+      "n": 17
      }
     ],
     "answer": 0
@@ -1136,7 +1136,7 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/anat3-descending-tracts/29.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 29
+      "n": 31
      },
      {
       "src": "files/slides/anat3-spinal-cord/23.jpg",
@@ -1146,7 +1146,7 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/anat3-ascending-tracts/11.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 11
+      "n": 12
      }
     ],
     "answer": 0
@@ -1191,22 +1191,22 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/anat3-ascending-tracts/34.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 34
+      "n": 35
      },
      {
       "src": "files/slides/anat3-ascending-tracts/11.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 11
+      "n": 12
      },
      {
       "src": "files/slides/anat3-ascending-tracts/09.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 9
+      "n": 10
      },
      {
       "src": "files/slides/anat3-descending-tracts/29.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 29
+      "n": 31
      }
     ],
     "answer": 2
@@ -1230,12 +1230,12 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/anat3-ascending-tracts/11.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 11
+      "n": 12
      },
      {
       "src": "files/slides/anat3-ascending-tracts/09.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 9
+      "n": 10
      },
      {
       "src": "files/slides/anat3-spinal-cord/23.jpg",
@@ -1274,7 +1274,7 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/anat3-descending-tracts/48.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 48
+      "n": 51
      },
      {
       "src": "files/slides/anat3-pns/37.jpg",
@@ -1794,7 +1794,7 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/anat3-descending-tracts/29.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 29
+      "n": 31
      }
     ],
     "answer": 1
@@ -1871,22 +1871,22 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/anat3-ascending-tracts/14.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 14
+      "n": 15
      },
      {
       "src": "files/slides/anat3-ascending-tracts/13.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 13
+      "n": 14
      },
      {
       "src": "files/slides/anat3-ascending-tracts/15.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 15
+      "n": 16
      },
      {
       "src": "files/slides/anat3-ascending-tracts/09.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 9
+      "n": 10
      },
      {
       "src": "files/slides/anat3-cerebellum/39.jpg",
@@ -1940,7 +1940,7 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/anat3-ascending-tracts/19.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 19
+      "n": 20
      }
     ],
     "answer": 3
@@ -2038,7 +2038,7 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/anat3-ascending-tracts/09.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 9
+      "n": 10
      }
     ],
     "answer": 3

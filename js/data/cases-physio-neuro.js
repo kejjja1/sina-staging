@@ -541,12 +541,12 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/physio-muscle-2/37.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 37
+      "n": 84
      },
      {
       "src": "files/slides/physio-muscle-2/11.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 11
+      "n": 58
      },
      {
       "src": "files/slides/physio-muscle-1/49.jpg",
@@ -624,7 +624,7 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/physio-muscle-2/37.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 37
+      "n": 84
      }
     ],
     "answer": 1
@@ -883,22 +883,22 @@ SINA.cases = (SINA.cases || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-vision/13.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 13
      },
      {
       "src": "files/slides/physio-vision/14.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 14
      },
      {
       "src": "files/slides/physio-vision/15.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 15
      },
      {
       "src": "files/slides/physio-vision/25.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 25
      }
     ],
@@ -922,12 +922,12 @@ SINA.cases = (SINA.cases || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-vision/12.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 12
      },
      {
       "src": "files/slides/physio-vision/23.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 23
      }
     ],
@@ -951,12 +951,12 @@ SINA.cases = (SINA.cases || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-vision/14.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 14
      },
      {
       "src": "files/slides/physio-vision/09.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 9
      }
     ],
@@ -980,7 +980,7 @@ SINA.cases = (SINA.cases || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-vision/23.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 23
      }
     ],
@@ -1004,12 +1004,12 @@ SINA.cases = (SINA.cases || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-vision/24.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 24
      },
      {
       "src": "files/slides/physio-vision/23.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 23
      }
     ],
@@ -1193,7 +1193,7 @@ SINA.cases = (SINA.cases || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-vision/09.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 9
      }
     ],
@@ -1236,17 +1236,17 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/physio-taste-smell/23.jpg",
       "lec": "Taste and olfaction",
-      "n": 23
+      "n": 22
      },
      {
       "src": "files/slides/physio-taste-smell/19.jpg",
       "lec": "Taste and olfaction",
-      "n": 19
+      "n": 18
      },
      {
       "src": "files/slides/physio-taste-smell/17.jpg",
       "lec": "Taste and olfaction",
-      "n": 17
+      "n": 16
      }
     ],
     "answer": 0
@@ -1270,17 +1270,17 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/physio-taste-smell/14.jpg",
       "lec": "Taste and olfaction",
-      "n": 14
+      "n": 13
      },
      {
       "src": "files/slides/physio-taste-smell/15.jpg",
       "lec": "Taste and olfaction",
-      "n": 15
+      "n": 14
      },
      {
       "src": "files/slides/physio-taste-smell/09.jpg",
       "lec": "Taste and olfaction",
-      "n": 9
+      "n": 8
      }
     ],
     "answer": 3
@@ -1304,17 +1304,17 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/physio-taste-smell/19.jpg",
       "lec": "Taste and olfaction",
-      "n": 19
+      "n": 18
      },
      {
       "src": "files/slides/physio-taste-smell/17.jpg",
       "lec": "Taste and olfaction",
-      "n": 17
+      "n": 16
      },
      {
       "src": "files/slides/physio-taste-smell/25.jpg",
       "lec": "Taste and olfaction",
-      "n": 25
+      "n": 24
      }
     ],
     "answer": 0
@@ -1338,12 +1338,12 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/physio-taste-smell/21.jpg",
       "lec": "Taste and olfaction",
-      "n": 21
+      "n": 20
      },
      {
       "src": "files/slides/physio-taste-smell/12.jpg",
       "lec": "Taste and olfaction",
-      "n": 12
+      "n": 11
      }
     ],
     "answer": 0
@@ -1367,7 +1367,7 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/physio-taste-smell/22.jpg",
       "lec": "Taste and olfaction",
-      "n": 22
+      "n": 21
      }
     ],
     "answer": 2

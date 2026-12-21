@@ -37,7 +37,7 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/physio-muscle-2/68.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 68
+      "n": 107
      },
      {
       "src": "files/slides/physio-muscle-workshop/36.jpg",
@@ -52,7 +52,7 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/physio-muscle-2/09.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 9
+      "n": 56
      }
     ],
     "answer": 1
@@ -91,12 +91,12 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/physio-muscle-2/10.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 10
+      "n": 57
      },
      {
       "src": "files/slides/physio-muscle-2/08.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 8
+      "n": 55
      },
      {
       "src": "files/slides/physio-neurons/89.jpg",
@@ -125,17 +125,17 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/physio-muscle-2/10.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 10
+      "n": 57
      },
      {
       "src": "files/slides/physio-muscle-2/09.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 9
+      "n": 56
      },
      {
       "src": "files/slides/physio-muscle-2/68.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 68
+      "n": 107
      }
     ],
     "answer": 2
@@ -169,12 +169,12 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/physio-muscle-2/22.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 22
+      "n": 69
      },
      {
       "src": "files/slides/physio-muscle-2/68.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 68
+      "n": 107
      }
     ],
     "answer": 0
@@ -198,7 +198,7 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/physio-muscle-2/08.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 8
+      "n": 55
      },
      {
       "src": "files/slides/physio-chemical/34.jpg",
@@ -213,7 +213,7 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/physio-muscle-2/10.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 10
+      "n": 57
      }
     ],
     "answer": 2
@@ -254,12 +254,12 @@ SINA.cases = (SINA.cases || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-muscle-2/64.jpg",
-      "lec": "Muscle physiology, part II",
+      "lec": "Muscle physiology, part II, 2025-2026 slides",
       "n": 64
      },
      {
       "src": "files/slides/physio-muscle-2/65.jpg",
-      "lec": "Muscle physiology, part II",
+      "lec": "Muscle physiology, part II, 2025-2026 slides",
       "n": 65
      }
     ],
@@ -283,7 +283,7 @@ SINA.cases = (SINA.cases || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-muscle-2/64.jpg",
-      "lec": "Muscle physiology, part II",
+      "lec": "Muscle physiology, part II, 2025-2026 slides",
       "n": 64
      }
     ],
@@ -307,12 +307,12 @@ SINA.cases = (SINA.cases || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-muscle-2/64.jpg",
-      "lec": "Muscle physiology, part II",
+      "lec": "Muscle physiology, part II, 2025-2026 slides",
       "n": 64
      },
      {
       "src": "files/slides/physio-muscle-2/63.jpg",
-      "lec": "Muscle physiology, part II",
+      "lec": "Muscle physiology, part II, 2025-2026 slides",
       "n": 63
      }
     ],
@@ -336,7 +336,7 @@ SINA.cases = (SINA.cases || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-muscle-2/66.jpg",
-      "lec": "Muscle physiology, part II",
+      "lec": "Muscle physiology, part II, 2025-2026 slides",
       "n": 66
      }
     ],
@@ -463,7 +463,7 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/physio-muscle-2/08.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 8
+      "n": 55
      },
      {
       "src": "files/slides/physio-chemical/36.jpg",
@@ -595,7 +595,7 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/physio-muscle-2/53.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 53
+      "n": 98
      }
     ],
     "answer": 0
@@ -735,7 +735,7 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/physio-muscle-2/68.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 68
+      "n": 107
      }
     ],
     "answer": 3

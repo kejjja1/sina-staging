@@ -372,14 +372,14 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "Why did this sting cause a reaction that the first one did not?",
     "options": [
      "The first sting left IgG that now forms immune complexes in his vessels",
-     "Venom histamine from this sting acts directly, without any immune memory",
+     "The first sting left memory Th1 cells that now drive a cell-mediated reaction",
      "The first sting led him to make IgE that now sits on his mast cells",
      "The first sting left memory CD8 T cells that now kill his skin and airway cells"
     ],
     "why": "Hives, wheeze and falling pressure within minutes of an allergen are an immediate, type I hypersensitivity reaction, here anaphylaxis. Slide 34 explains the two steps: the first exposure sensitises, with production of IgE antibodies, and the second exposure causes degranulation of mast cells and basophils. Their histamine and leukotrienes cause the vasodilation, bronchospasm, itching and oedema.",
     "notes": [
      "Slide 34 makes immediate hypersensitivity IgE mediated, with mast cells and basophils releasing histamine and leukotrienes within minutes, not IgG immune complexes.",
-     "A direct venom effect would have happened with the first sting too. Slide 34 needs a first, sensitising exposure that makes IgE, then degranulation on the second exposure.",
+     "Slide 33 allows allergy by cell-mediated mechanisms, but slide 34 makes the reaction that comes within minutes, with hives, wheeze and falling pressure, IgE and mast cell mediated.",
      "",
      "CD8 cytotoxic T cells kill targets presenting antigen on MHC class I, as slide 38 says. Slide 34 makes type I hypersensitivity an IgE and mast cell reaction, within minutes."
     ],
@@ -474,7 +474,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Acute rejection, driven by preformed antibodies",
      "Acute rejection, driven by T cells against donor MHC"
     ],
-    "why": "His graft failed within hours of reperfusion, with its small vessels plugged by platelets and blood cells. Slide 42 defines hyperacute rejection as occurring in minutes to hours, from preformed antibodies, with immediate thrombosis. His first transplant had already exposed him to foreign HLA, and his positive B-cell crossmatch showed antibodies present before surgery.",
+    "why": "His graft failed within hours of reperfusion, with its small vessels plugged by platelets and blood cells. Slide 42 defines hyperacute rejection as occurring in minutes to hours, from preformed antibodies, with immediate thrombosis. His first transplant had already exposed him to foreign HLA, and his positive B-cell crossmatch showed antibodies present before surgery. Sensitisation by an earlier graft and the crossmatch test are beyond the course.",
     "notes": [
      "",
      "Hours is the right timing for hyperacute rejection, but slide 42 drives it with preformed antibodies, not T cells.",
@@ -553,7 +553,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "fa-immune"
   ],
   "title": "A diagnosis he chose to ignore",
-  "stem": "A 25-year-old man who smokes was diagnosed with HIV a year ago but declined treatment. He now has 3 days of cough, body aches, worsening shortness of breath and chest tightness, with an oxygen saturation of 81% on room air. A sputum PCR is positive for Pneumocystis jirovecii, and his CD4 count is 83 cells/µL.",
+  "stem": "A 25-year-old man who smokes was diagnosed with HIV a year ago but declined treatment. He now has 3 days of cough, body aches, worsening shortness of breath and chest tightness, with an oxygen saturation of 81% on room air. A sputum PCR is positive for Pneumocystis jirovecii.",
   "qs": [
    {
     "q": "Why could this organism cause disease in him?",
@@ -563,7 +563,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Loss of B lymphocytes has stopped his antibody production",
      "Loss of helper T lymphocytes has collapsed his adaptive immunity"
     ],
-    "why": "Pneumocystis is an opportunistic organism, and slide 32 lists unusual or severe infections as the consequence of secondary immunodeficiency. Slide 31 gives the mechanism in HIV: destruction of CD4 T lymphocytes, leading to a collapse of adaptive immunity. His CD4 count of 83 cells/µL shows how far it has gone, and slide 32 adds antiretroviral therapy and cotrimoxazole prophylaxis to prevent such infections.",
+    "why": "Pneumocystis is an opportunistic organism, and slide 32 lists unusual or severe infections as the consequence of secondary immunodeficiency. Slide 31 gives the mechanism in HIV: destruction of CD4 T lymphocytes, leading to a collapse of adaptive immunity. In the report his CD4 count was 83 cells/µL, which shows how far it had gone, and slide 32 adds antiretroviral therapy and cotrimoxazole prophylaxis to prevent such infections.",
     "notes": [
      "NK cells kill virus-infected cells in innate immunity, as slide 10 says. Slide 31 names CD4 T lymphocytes as the cells HIV destroys.",
      "Neutrophils are innate phagocytes, as slide 15 says. Slide 31 says HIV destroys CD4 T lymphocytes, not neutrophils.",
@@ -741,6 +741,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/fa-digestive/19.jpg",
       "lec": "Digestive and nutrition function",
       "n": 19
+     },
+     {
+      "src": "files/slides/fa-digestive/21.jpg",
+      "lec": "Digestive and nutrition function",
+      "n": 21
      },
      {
       "src": "files/slides/fa-digestive/34.jpg",
@@ -944,8 +949,8 @@ SINA.vbank = (SINA.vbank || []).concat([
     "options": [
      "Class III, needing blood and control of the source",
      "Class II, needing blood and control of the source",
-     "Class II, with crystalloid alone restoring stability",
-     "Class III, with crystalloid alone restoring stability"
+     "Class II, with crystalloid fluids restoring stability",
+     "Class III, with crystalloid fluids restoring stability"
     ],
     "why": "Melaena with abdominal pain after weeks of NSAIDs points to a bleeding peptic ulcer. Slide 11 gives class II a normal systolic pressure and class III a decreased systolic pressure with a heart rate of 120 to 140, so her 90/30 mmHg and 130 per minute place her in class III, about 30 to 40% of her blood volume lost. Her pulse pressure is not narrowed, but slide 11 warns that the classes overlap, and her heart rate and fallen systolic pressure place her in class III. Slide 12 says a class III patient needs blood and source control, not more crystalloid.",
     "notes": [
@@ -989,7 +994,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "What does the case study give as the next step?",
     "options": [
-     "High-dose PPI alone, waiting for the clot to hold",
+     "High-dose intravenous PPI, waiting for the clot to hold",
      "A further adrenaline injection into the ulcer",
      "Angiographic embolization of the bleeding artery",
      "Intravenous tranexamic acid to stabilise the clot"
@@ -1075,14 +1080,14 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Flooded alveoli form a shunt, and the stiff lung drives rapid breathing",
      "Thickened alveolar walls slow O₂ diffusion more than CO₂ diffusion",
      "Blood flows past poorly aired alveoli, while healthy units wash out CO₂",
-     "Hyperventilation alone, which lowers both the PaCO₂ and the PaO₂"
+     "Rapid breathing at 32 per minute, which lowers both the PaCO₂ and the PaO₂"
     ],
     "why": "This is a severe asthma attack, and slide 17 explains the blood gas by ventilation perfusion mismatch. Blood still flows past alveoli behind narrowed bronchi, so it leaves poorly oxygenated and the PaO₂ falls. The healthy units hyperventilate and wash out CO₂, but cannot add extra oxygen because their haemoglobin is already saturated, so the PaCO₂ falls too.",
     "notes": [
      "Slide 39 describes flooded alveoli and a stiff lung in pulmonary oedema, with crackles. She has asthma, no crackles and a cold as trigger, and slide 39 sums up the asthma patient as narrowed airways with V/Q mismatch.",
      "Slide 17 explains her gas by V/Q mismatch from narrowed airways, not by a diffusion problem. Nothing in her asthma attack thickens the alveolar wall.",
      "",
-     "Slide 17 says the hyperventilating units remove extra CO₂ but cannot add extra O₂. Hyperventilation does not lower the PaO₂, the poorly aired units do."
+     "Slide 17 says the hyperventilating units remove extra CO₂ but cannot add extra O₂. Her rapid breathing does not lower the PaO₂, the poorly aired units do."
     ],
     "slides": [
      {

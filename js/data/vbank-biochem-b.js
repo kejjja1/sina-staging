@@ -129,7 +129,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "By an oral glucose tolerance test, repeated at each visit to check control",
      "By glycosuria on reactive strips, which tracks the mean glucose of months",
      "By fructosamine, which reflects glycated serum proteins over about 15 days",
-     "By HbA1c every 2 to 3 months, since HPLC already corrects for the variant"
+     "By HbA1c every 2 to 3 months, since HPLC corrects for the variant it detects"
     ],
     "why": "Her glucose values and her HbA1c disagree, and the HPLC technique has revealed a haemoglobinopathy, so HbA1c no longer reflects her glycaemia. The course gives fructosamine as the alternative test in case of haemoglobinopathy: it measures glycated serum proteins, not haemoglobin, and is followed every 15 days. The authors also proposed glycated serum albumin, which is beyond the course.",
     "notes": [
@@ -620,7 +620,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "Which reading of her hormone results fits best?",
     "options": [
-     "A pituitary that secretes too little LH and FSH, so the testes are never stimulated",
+     "A pituitary that secretes too little LH and FSH, so the testes are poorly stimulated",
      "Testes that make testosterone normally, but tissues that cannot respond to androgens",
      "Testes that make little testosterone, with LH and FSH raised by the lack of feedback",
      "An adrenal block at 21-hydroxylase, with androgens raised far into the male range"

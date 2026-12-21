@@ -74,16 +74,16 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "Which mechanism most likely explains his breast findings?",
     "options": [
-     "The drug blocks dopamine, which drives prolactin release up",
-     "The drug mimics dopamine, which holds prolactin release down",
-     "The drug mimics dopamine, which drives prolactin release up",
-     "The drug blocks dopamine, which holds prolactin release down"
+     "Risperidone blocks dopamine, and dopamine normally stimulates prolactin release",
+     "Risperidone mimics dopamine, and dopamine normally inhibits prolactin release",
+     "Risperidone mimics dopamine, and dopamine normally stimulates prolactin release",
+     "Risperidone blocks dopamine, and dopamine normally inhibits prolactin release"
     ],
-    "why": "Nipple discharge and gynaecomastia in a man point to prolactin excess. The lecture lists risperidone among the dopamine antagonists that cause hyperprolactinaemia, which means dopamine normally holds prolactin release down. Blocking it lifts that brake, and with a normal pituitary MRI and normal thyroid tests, the drug is the cause.",
+    "why": "Nipple discharge and gynaecomastia in a man point to prolactin excess. The lecture lists risperidone among the dopamine antagonists that cause hyperprolactinaemia, which means dopamine normally inhibits prolactin release. Blocking it lifts that brake, and with a normal pituitary MRI and normal thyroid tests, the drug is the cause.",
     "notes": [
-     "Risperidone does block dopamine, but if dopamine drove prolactin up, blocking it would lower prolactin. His breast findings point to prolactin excess, which the lecture lists dopamine antagonists as causing.",
-     "A drug that mimicked dopamine would lower prolactin, not cause the prolactin excess his breast findings point to, and the lecture lists risperidone among the dopamine antagonists.",
-     "Dopamine does not drive prolactin up. The lecture lists dopamine antagonists among the causes of hyperprolactinaemia, so dopamine holds prolactin down, and risperidone is one of those antagonists.",
+     "Risperidone does block dopamine, but dopamine does not stimulate prolactin. If it did, blocking it would lower prolactin, while his breast findings point to prolactin excess.",
+     "Dopamine does inhibit prolactin release, but a drug that mimicked it would lower prolactin. The lecture lists risperidone among the dopamine antagonists that cause hyperprolactinaemia.",
+     "Neither part fits. The lecture lists risperidone among the dopamine antagonists that cause hyperprolactinaemia, so it blocks dopamine rather than mimicking it, and dopamine normally inhibits prolactin release.",
      ""
     ],
     "slides": [
@@ -360,7 +360,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-endo-thyroid"
   ],
   "title": "Four months of double vision",
-  "stem": "A 66-year-old woman has had 4 months of double vision, excessive tearing, a sticky feeling in her eyes and orbital pain in all directions of gaze. Her right eyelids are full with redness below the right lower orbital rim, and she has right proptosis and diplopia on vertical gaze, without lid lag or lid retraction. Orbital CT shows enlargement of the inferior rectus on both sides, more on the right.",
+  "stem": "A 66-year-old woman has had 4 months of double vision, excessive tearing, a sticky feeling in her eyes and orbital pain in all directions of gaze. Her right eyelids are full with redness below the right lower orbital rim, and she has right proptosis and diplopia on vertical gaze. Orbital CT shows enlargement of the inferior rectus on both sides, more on the right.",
   "qs": [
    {
     "q": "Which process best explains her eye findings?",
@@ -368,14 +368,14 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Fluid infiltration of the lids, as in untreated hypothyroidism",
      "Compression of the nerves to the eye muscles by a pituitary tumour",
      "Inflammation of the orbital muscles and fat, as in Graves disease",
-     "Thyroid hormone excess acting on the lids, as in any thyrotoxicosis"
+     "Thyroid hormone excess acting on the eyelids, as in thyrotoxicosis"
     ],
     "why": "Proptosis, diplopia and swollen red lids with an enlarged extraocular muscle are the picture of Graves ophthalmopathy. The lecture describes it as an inflammatory involvement of the orbital muscles, the periocular tissues and the retro-orbital fat, which pushes the eye forward and stops the muscles moving it freely. Her thyroid tests were normal, and the eye disease can come before any thyroid dysfunction.",
     "notes": [
      "Hypothyroidism gives a puffy face and eyelids, but not proptosis or diplopia.",
      "Pressure on cranial nerves III, IV and VI in the cavernous sinus gives diplopia and ptosis, but not proptosis, and her CT shows enlarged muscles rather than a sellar mass.",
      "",
-     "The ocular signs of thyrotoxicosis itself are lid retraction, lid lag, rare blinking and lid tremor, and she has none of them. Proptosis and diplopia belong to the ophthalmopathy of Graves disease."
+     "The ocular signs of thyrotoxicosis itself are lid retraction, lid lag, rare blinking and lid tremor. Proptosis, diplopia and an enlarged eye muscle on CT belong to the ophthalmopathy of Graves disease."
     ],
     "slides": [
      {
@@ -710,7 +710,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "",
      "Thyroid hormone excess gives a fast heart, heat intolerance and weight loss. She is cold, bradycardic and has gained weight.",
      "Hypoparathyroidism after surgery gives tetany, carpopedal spasm and seizures from low calcium, not hypothermia, weight gain and general oedema.",
-     "Central adrenal insufficiency can cause shock, but it does not explain her hypothermia, weight gain and general oedema, while her thyroid scar without any replacement points to hypothyroidism."
+     "An adrenal crisis can cause shock and a low sodium, but the lecture lists fever in a crisis, while she is at 31.6 °C. Her thyroidectomy scar with no replacement points to a primary loss of thyroid hormone, and a failing pituitary is not needed to explain her state."
     ],
     "slides": [
      {
@@ -742,6 +742,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/semio-endo-parathyroid/30.jpg",
       "lec": "Parathyroid semiology",
       "n": 30
+     },
+     {
+      "src": "files/slides/semio-endo-adrenal/61.jpg",
+      "lec": "Adrenal semiology",
+      "n": 61
      }
     ],
     "answer": 0
@@ -770,7 +775,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Fine needle aspiration cytology, to read the cells of the nodule",
      "Thyroid scintigraphy, to see whether the nodule is hot or cold",
      "Repeat ultrasound in a year, since most thyroid lumps are benign",
-     "Neck CT, to stage the node before any sampling"
+     "Neck CT, to stage the node before sampling it"
     ],
     "why": "Hoarseness and cervical lymphadenopathy beside a thyroid nodule are among the clinical features of thyroid cancer. The lecture scores nodules U1 to U5 on ultrasound and states that fine needle aspiration cytology should be done on all U3 to U5 lesions, so a U4 nodule is sampled next.",
     "notes": [

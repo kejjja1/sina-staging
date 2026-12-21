@@ -510,7 +510,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Impedancemetry is the reference test, because it also detects non-acid reflux",
      "A 24 hour pH study is the reference test, and his atypical form justifies it",
      "Manometry is the reference test, because it measures sphincter pressure",
-     "A normal endoscopy would rule out reflux, so endoscopy alone is enough"
+     "Endoscopy is the reference test, because a normal result excludes reflux"
     ],
     "why": "The diagnosis of reflux is clinical only in typical forms with heartburn and regurgitation. He has neither, only extra-digestive symptoms, which is one of the situations where tests are justified. 24 hour oesophageal pH monitoring is the reference test for pathological acid reflux and is particularly useful in atypical forms. In this patient the diagnosis was in fact made clinically, by his response to a proton pump inhibitor.",
     "notes": [
@@ -1130,16 +1130,16 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "Which lesion is the most likely source of the bleeding?",
     "options": [
      "Bleeding internal haemorrhoids",
-     "A Meckel diverticulum in the small intestine",
-     "A duodenal ulcer just above the angle of Treitz",
-     "Diverticular disease of the colon"
+     "A bleeding Meckel diverticulum",
+     "Bleeding colonic angiodysplasia",
+     "Bleeding colonic diverticula"
     ],
     "why": "Blood from the anus suggests a lower source, but upper endoscopy is normal and the contrast leaks from a branch of the ileal artery, so the source is in the small intestine. Of the options, only Meckel diverticulum is a small intestine lesion on the slides, which also list vascular malformations and tumours there. Surgery found a bleeding ulcer beside a Meckel diverticulum in the ileum.",
     "notes": [
-     "Haemorrhoids are an anal cause, but the examinations found no anal source, and the leak is in an ileal artery branch.",
+     "Haemorrhoids are an anal cause on the slides, but CT angiography places the leak in a branch of the ileal artery, which supplies the small intestine, not the anus.",
      "",
-     "A massive upper bleed can cause red blood from the anus, but his upper endoscopy is normal, and the leak is in an ileal artery branch.",
-     "Diverticular disease is a colorectal cause, but CT angiography places the leak in a branch of the ileal artery, which supplies the small intestine."
+     "Angiodysplasia of the colon is a colorectal cause on the slides, but CT angiography places the leak in a branch of the ileal artery, which supplies the small intestine, not the colon.",
+     "Diverticular disease is a colorectal cause on the slides, but CT angiography places the leak in a branch of the ileal artery, which supplies the small intestine."
     ],
     "slides": [
      {
@@ -1191,16 +1191,16 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "Which kind of blood loss best explains her anaemia?",
     "options": [
-     "Haematochezia, a recent loss of red blood from the anus",
-     "Occult bleeding, a slow loss that cannot be seen",
-     "Melena, a recent loss revealed by black stools",
-     "Haematemesis, a recent loss revealed by vomited blood"
+     "Haematochezia, fresh red blood passed through the anus",
+     "Occult bleeding, a minimal and chronic loss that stays unseen",
+     "Melena, black and tarry stools made of digested blood",
+     "Haematemesis, the vomiting of red or black blood"
     ],
-    "why": "Her vomiting is non-bloody, and her anaemia is severe, microcytic and iron deficient, with a ferritin of 2 ng/mL, the mark of a slow loss over a long time. Minimal, chronic blood loss revealed only by microcytic anaemia or a fecal occult blood test is occult bleeding, and it may come from any part of the digestive tract. Endoscopy found ulcers inside a large hiatal hernia.",
+    "why": "Her vomiting is non-bloody, and her anaemia is severe, microcytic and iron deficient, with a ferritin of 2 ng/mL, the mark of a slow loss over a long time. Minimal, chronic blood loss detected by microcytic anaemia or a fecal occult blood test is occult bleeding, and it may come from any part of the digestive tract. The report describes no black or bloody stools, and endoscopy found ulcers inside a large hiatal hernia.",
     "notes": [
-     "Haematochezia is fresh red blood from the anus after a bleed. A ferritin of 2 ng/mL with marked microcytosis shows a slow, chronic loss instead.",
+     "Haematochezia is a visible bleed of fresh red blood from the anus. Her severe, microcytic, iron deficient anaemia is how the slides say a minimal, chronic loss is detected, and that is occult bleeding.",
      "",
-     "Melena appears 6 to 8 hours after a bleed begins. A ferritin of 2 ng/mL with marked microcytosis shows a slow, chronic loss, not an acute bleed.",
+     "Melena is a visible bleed, black tarry stools of digested blood. Her severe, microcytic, iron deficient anaemia is how the slides say a minimal, chronic loss is detected, and that is occult bleeding.",
      "Her vomiting is non-bloody. Haematemesis is the vomiting of red or black blood."
     ],
     "slides": [

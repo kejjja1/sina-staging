@@ -287,7 +287,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "How does his old infarction best explain his heart failure?",
     "options": [
-     "Coronary spasm through all wall layers stuns the ventricle",
+     "Coronary spasm cuts off blood flow and stuns the ventricle",
      "Raised pulmonary artery pressure strains the right ventricle",
      "Hypertrophy leaves a thick, stiff ventricle that cannot fill",
      "Lost contractile muscle leaves a weak ventricle that cannot pump"
@@ -450,18 +450,18 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 20-year-old woman with a known heart murmur has shortness of breath, jugular venous distension, a parasternal heave and a loud pan-systolic murmur. There is gross abdominal distension with ascites, and pedal oedema. Echocardiography shows a large atrial septal defect of 5.2 cm with severe dilation of the right atrium and right ventricle.",
   "qs": [
    {
-    "q": "Before her pulmonary pressure rose, how did this defect first load her right heart?",
+    "q": "Which way did blood first cross this defect, and what kind of load did that put on the side it entered?",
     "options": [
-     "Blood crossed from the high-pressure right side, raising right atrial pressure",
-     "Hypoxia constricted her pulmonary arterioles and raised right-sided pressure",
-     "A failing left ventricle backed blood up into her pulmonary artery",
-     "Blood crossed from the high-pressure left side, raising right-sided volume"
+     "From left to right, making her right ventricle pump against high pressure",
+     "From right to left, loading her left heart with extra fluid volume",
+     "From right to left, making her left ventricle pump against high pressure",
+     "From left to right, loading her right heart with extra fluid volume"
     ],
-    "why": "The left side of the heart is the high-pressure side and the right side the low-pressure side, so blood crosses an atrial septal defect from left to right. The extra fluid volume loads the right heart, which dilates under it, as her echocardiogram shows, and in time fails. The later rise in her pulmonary pressure, with reversal of the shunt, is beyond the course.",
+    "why": "The left side of the heart is the high-pressure side and the right side the low-pressure side, so blood first crosses an atrial septal defect from left to right. The lecture shows this shunt adding fluid volume to the right heart, which dilates under it, as her echocardiogram shows, and in time fails. The later rise in her pulmonary pressure, with reversal of the shunt, is beyond the course.",
     "notes": [
-     "The lecture marks the right side as the low-pressure side and the left as the high-pressure side, so the shunt runs from left to right and loads the right heart with volume.",
-     "Hypoxic constriction of the pulmonary arterioles is the route from chronic lung disease. Her problem began with a hole in the atrial septum.",
-     "This is the most common route to right heart failure, but her echocardiogram shows a septal defect, which the lecture gives as the shunt route.",
+     "The direction is right, but the lecture shows the shunt adding fluid volume to the right heart. Pumping against high pressure is the route through raised pulmonary artery pressure, which came later in her.",
+     "The lecture marks the left side as the high-pressure side and the right as the low-pressure side, so blood first crosses from left to right, into the right heart.",
+     "Blood first crosses from the high-pressure left side to the low-pressure right side, as the lecture shows, and the load it brings is extra fluid volume, not pressure.",
      ""
     ],
     "slides": [
@@ -783,7 +783,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "How does the lecture best explain his myocardial ischaemia?",
     "options": [
-     "Spasm of a coronary artery has cut off blood flow through all layers of the wall",
+     "Spasm of a large coronary artery has cut off blood flow to the heart muscle",
      "His ventricle pumps against a narrowed valve, and its thickened wall needs more oxygen",
      "A clot on a ruptured plaque has suddenly blocked one of his large coronary arteries",
      "His leaking aortic valve lets blood back in diastole and starves the coronaries"
@@ -1020,7 +1020,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-cv-arrhythmia"
   ],
   "title": "A clot found before cardioversion",
-  "stem": "A 51-year-old man, otherwise well apart from a thyroidectomy for goitre in 2022, has had intermittent palpitations for three weeks that now limit his daily activities. His pulse is 110 to 120 per minute and irregular, and his ECG shows atrial fibrillation. Before a planned cardioversion, transoesophageal echocardiography shows a huge, freely mobile thrombus about one third the size of his left atrial appendage, with spontaneous echo contrast.",
+  "stem": "A 51-year-old man with a past history of a thyroidectomy for goitre in 2022 has had intermittent palpitations for three weeks that now limit his daily activities. His pulse is 110 to 120 per minute and irregular, and his ECG shows atrial fibrillation. Before a planned cardioversion, transoesophageal echocardiography shows a huge, freely mobile thrombus about one third the size of his left atrial appendage, with spontaneous echo contrast.",
   "qs": [
    {
     "q": "Which part of Virchow's triad best explains the clot, and what is its main danger?",
@@ -1082,7 +1082,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-cv-arrhythmia"
   ],
   "title": "Three weeks of palpitations",
-  "stem": "A 51-year-old man, otherwise well apart from a thyroidectomy for goitre in 2022, has had intermittent palpitations for three weeks that have progressed and now limit his daily activities. His blood pressure is 115/85 mmHg and his pulse is 110 to 120 per minute and irregular. His ECG shows a rate of 110 to 120 per minute, absent P waves and irregularly irregular R-R intervals.",
+  "stem": "A 51-year-old man with a past history of a thyroidectomy for goitre in 2022 has had intermittent palpitations for three weeks that have progressed and now limit his daily activities. His blood pressure is 115/85 mmHg and his pulse is 110 to 120 per minute and irregular. His ECG shows a rate of 110 to 120 per minute, absent P waves and irregularly irregular R-R intervals.",
   "qs": [
    {
     "q": "Why are there no P waves on his ECG?",

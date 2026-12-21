@@ -288,21 +288,21 @@ SINA.vbank = (SINA.vbank || []).concat([
    "anat3-ocular-clinical"
   ],
   "title": "A blurred centre in one eye",
-  "stem": "A 37-year-old woman has had blurred central vision in her left eye for two weeks. Visual acuity is 20/20 in the right eye, while the left eye can only count fingers at 1.2 m, with a central field defect and impaired colour vision on Ishihara testing. Eye movements are full in both eyes, the optic discs and maculae look normal, and the swinging flashlight test is abnormal.",
+  "stem": "A 37-year-old woman has had blurred central vision in her left eye for two weeks. Visual acuity is 20/20 in the right eye, while the left eye can only count fingers at 1.2 m, with a central field defect and impaired colour vision on Ishihara testing. The optic discs and maculae look normal, and the swinging flashlight test is abnormal.",
   "qs": [
    {
     "q": "Compared with light shone into her right eye, what most likely happens when light is shone into her left eye?",
     "options": [
-     "Only the left pupil constricts less, as the left optic nerve carries less signal",
-     "Both pupils constrict less, as the left oculomotor nerve is damaged",
-     "Only the left pupil constricts less, as the left oculomotor nerve is damaged",
-     "Both pupils constrict less, as the left optic nerve carries less signal"
+     "The left pupil constricts less, the right normally, as the left optic nerve carries less signal",
+     "Both pupils constrict less than with the right eye lit, as the left oculomotor nerve is damaged",
+     "The left pupil constricts less, the right normally, as the left oculomotor nerve is damaged",
+     "Both pupils constrict less than with the right eye lit, as the left optic nerve carries less signal"
     ],
-    "why": "Poor acuity, a central defect and poor colour vision in the left eye, with full eye movements and normal fundi, point to the afferent side of the reflex, the left optic nerve. The light signal from either eye goes to the pretectal nuclei, which project to the Edinger Westphal nuclei on both sides, so both pupils respond together, the direct and the consensual reflex. A weak signal from the left eye therefore makes both pupils constrict less. Her MRI showed an enhancing left optic nerve.",
+    "why": "Poor acuity, a central defect and poor colour vision in the left eye, with normal fundi, point to the afferent side of the reflex, the left optic nerve. The light signal from either eye goes to the pretectal nuclei, which project to the Edinger Westphal nuclei on both sides, so both pupils respond together, the direct and the consensual reflex. A weak signal from the left eye therefore makes both pupils constrict less. Her MRI showed an enhancing left optic nerve.",
     "notes": [
-     "The left optic nerve is the problem, but the pretectal nuclei project to both Edinger Westphal nuclei, so a weaker signal affects both pupils, not one.",
-     "Damage to the left oculomotor nerve would affect only the left pupil, and her eye movements are full, which argues against it.",
-     "The oculomotor nerve carries the efferent fibres to the pupil, but its damage would also weaken eye movements, which are full here. It would also affect the left pupil whichever eye is lit.",
+     "The left optic nerve is the problem, but the pretectal nuclei project to both Edinger Westphal nuclei, so a weaker signal makes both pupils constrict less, not the left one alone.",
+     "Damage to the left oculomotor nerve would affect only the left pupil, and this nerve does not carry vision, so it cannot explain her poor acuity and colour vision.",
+     "The oculomotor nerve carries the efferent fibres to the pupil, not the light signal, so it cannot explain her poor acuity, central defect and poor colour vision. It would also affect the left pupil whichever eye is lit.",
      ""
     ],
     "slides": [

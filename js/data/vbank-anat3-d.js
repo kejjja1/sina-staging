@@ -1018,7 +1018,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "anat3-cerebrum"
   ],
   "title": "A left hand with a mind of its own",
-  "stem": "A 50-year-old woman with poorly controlled type 2 diabetes, hypertension and coronary artery disease has had several days of difficulty starting movements such as standing and walking. Her family sees her left arm make movements that look purposeful but are not under her control, and her left hand interferes with tasks of her right hand, such as dressing, and sometimes undoes them. She is alert and oriented with fluent speech, intact comprehension and normal sensation, and her left grip is mildly weak. CT and MRI show an infarct in the right half of a midline white matter structure, involving its body and its posterior end, with edema reaching its anterior end.",
+  "stem": "A 50-year-old woman with poorly controlled type 2 diabetes, hypertension and coronary artery disease has had several days of difficulty starting movements such as standing and walking. Her family sees her left arm make movements that look purposeful but are not under her control, and her left hand interferes with tasks of her right hand, such as dressing, and sometimes undoes them. She is alert and oriented with fluent speech, intact comprehension and normal sensation, and her left grip is mildly weak. CT shows an infarct in the right half of a midline white matter structure, involving its body and its posterior end, with edema reaching its anterior end, and MRI shows acute ischaemia in its anterior end, body and posterior end.",
   "qs": [
    {
     "q": "Damage to which structure best explains why her two hands work against each other?",
@@ -1028,7 +1028,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "The posterior white commissure, joining the hemispheres under the epiphysis",
      "The fornix, linking the hippocampus to the mammillary bodies"
     ],
-    "why": "Her hands behave as if each hemisphere acted alone, which points to loss of the connection between the hemispheres. The corpus callosum is the white matter tract that connects the two cerebral hemispheres, with 200 million fibres joining their lobes. It has a genu in front, a body, and a splenium behind, matching this infarct of the body and posterior end with edema reaching the front. Beyond the course: this is called callosal alien hand syndrome.",
+    "why": "Her hands behave as if each hemisphere acted alone, which points to loss of the connection between the hemispheres. The corpus callosum is the white matter tract that connects the two cerebral hemispheres, with 200 million fibres joining their lobes. It has a genu in front, a body, and a splenium behind, matching this infarct along its whole length. Beyond the course: this is called callosal alien hand syndrome.",
     "notes": [
      "",
      "Damage to the internal capsule weakens the opposite side, but it does not make one hand act against the other, and her weakness is only mild.",
@@ -1069,9 +1069,9 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Alien Hand Syndrome Secondary to Acute Anterior Corpus Callosum Infarction Despite Dual Antiplatelet Therapy: A Case Report",
    "j": "Kaleel I et al. Cureus, 2026",
    "pub": "Cureus, 2026",
-   "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12906825/"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12906825/"
   },
-  "dx": "Callosal alien hand syndrome from an acute infarct of the body and splenium of the right corpus callosum. Her severe intermanual conflict had settled by the time she went to stroke rehabilitation, while the weak left grip persisted."
+  "dx": "Callosal alien hand syndrome from an acute infarct of the right corpus callosum, involving its genu, body and splenium. Her severe intermanual conflict had settled by the time she went to stroke rehabilitation, while the weak left grip persisted."
  },
  {
   "id": "anat3-v-cr-fornix-amnesia",

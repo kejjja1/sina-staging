@@ -844,7 +844,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "Until a blood gas is available, what oxygen target does the lecture set for a patient like him?",
     "options": [
-     "Oxygen only if his SpO2 falls below 80%, because his breathing depends on a low oxygen level",
+     "Oxygen held back until his SpO2 falls below 80%, because his breathing depends on a low oxygen level",
      "An SpO2 of 88 to 92%, because too much oxygen can raise PaCO2 in a patient who retains CO2",
      "An SpO2 of 92 to 96%, the same as for most patients, because COPD does not change the target",
      "An SpO2 of 98 to 100%, because a low oxygen level is likely to harm him sooner than CO2"
@@ -953,7 +953,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "What does the 63 mmHg gap between her PaCO2 and her end-tidal CO2 point to?",
     "options": [
      "Dead space: alveoli are ventilated but get no blood, so exhaled air holds little CO2",
-     "A shunt: alveoli get blood but no air, so the blood passes without any gas exchange",
+     "A shunt: alveoli get blood but no air, so the blood passes through them without gas exchange",
      "A diffusion block: a thickened membrane slows CO2 transfer more than it slows O2",
      "Hypoventilation: too little air moves, so CO2 builds up equally in alveoli and blood"
     ],
@@ -1245,7 +1245,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "notes": [
      "",
      "Refractory fluid overload is an indication, but a low urine output is not overload. Nothing in the stem shows oedema or a wet chest.",
-     "Acid base disturbances are on the list only when severe. A bicarbonate of 16 mmol/L is a mild metabolic acidosis.",
+     "Acid base disturbances are on the list only when severe. A bicarbonate of 16 mmol/L is a metabolic acidosis, but it is not severe.",
      "A creatinine above 4 mg/dL places him in KDIGO stage 3, but the stage is not itself on the lecture's list of indications."
     ],
     "slides": [

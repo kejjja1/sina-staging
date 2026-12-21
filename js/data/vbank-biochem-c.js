@@ -324,9 +324,9 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "What does the course conclude from these results, and is another iron test needed?",
     "options": [
      "Latent iron deficiency, and no further iron marker is needed",
-     "Iron deficiency anaemia, but a low transferrin saturation must confirm it",
+     "Iron deficiency anaemia, but a transferrin saturation is needed to confirm it",
      "Iron deficiency anaemia, and no further iron marker is needed",
-     "Latent iron deficiency, but a low transferrin saturation must confirm it"
+     "Latent iron deficiency, but a transferrin saturation is needed to confirm it"
     ],
     "why": "Ferritin is the first-line test, and when it is reduced the course says no other marker of iron metabolism needs to be measured. A ferritin below 30 µg/L with anaemia is enough to diagnose iron deficiency anaemia, and 8 ng/ml is 8 µg/L. Her haemoglobin of 102 g/L is below 120 g/L and her MCV below 80 fl, so she has reached the anaemia phase, not the latent one. Her craving for ice is beyond the course.",
     "notes": [
@@ -627,7 +627,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "According to the course, which result was needed before haemochromatosis could be confirmed?",
     "options": [
-     "A serum iron above its reference, measured alone on an empty stomach",
+     "A serum iron above its reference value, measured on an empty stomach",
      "A transferrin saturation above 45% alongside the raised ferritin",
      "A raised soluble transferrin receptor, showing iron entering the marrow",
      "A repeat ferritin drawn in the morning, to remove its daily variation"
@@ -984,7 +984,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "Why is her sodium within its range despite her losses, and what does that make her dehydration?",
     "options": [
      "She lost water in excess of sodium, and her cells gave water up, an intracellular dehydration",
-     "She lost water alone, as in a lack of ADH, and her cells shrank, an intracellular dehydration",
+     "She lost pure water, as in a lack of ADH, and her cells shrank, an intracellular dehydration",
      "She lost sodium in excess of water, and water entered her cells, an intracellular hyperhydration",
      "She lost water and sodium together, in proportion, so it is an extracellular dehydration"
     ],

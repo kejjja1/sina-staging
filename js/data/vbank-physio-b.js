@@ -126,6 +126,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/physio-pain/57.jpg",
       "lec": "Physiology of pain",
       "n": 57
+     },
+     {
+      "src": "files/slides/anat3-ascending-tracts/09.jpg",
+      "lec": "Functional anatomy: the ascending tracts",
+      "n": 9
      }
     ],
     "answer": 0
@@ -985,14 +990,14 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "How can otoconia lodged in a semicircular canal make it respond to changes in head position?",
     "options": [
      "Canals normally sense gravity through the cupula, and the otoconia simply make that signal stronger",
-     "They block the canal, so endolymph can no longer move and the cupula stops responding to any rotation",
+     "Their weight presses on the canal wall and opens mechano-transduction channels at the base of the hair cells",
      "They stick to the cupula, so it now detects sound vibrations instead of the head's angular movement",
      "Their weight, normally pulling on a macula, now moves the endolymph in the canal and bends the cupula"
     ],
     "why": "In the maculae of the utricle and saccule, the weight of the otoconial crystals pulls on the otolithic membrane, which is why the maculae detect the orientation of the head relative to gravity. The semicircular canals instead detect angular acceleration, because rotation makes the endolymph flow and deflect the cupula. Crystals loose in a canal sink with gravity whenever the head changes position, dragging endolymph and bending the cupula, so the canal signals rotation that is not happening.",
     "notes": [
      "The lecture gives gravity sensing to the maculae, whose otoconia provide the weight. The canals detect angular acceleration through endolymph flow.",
-     "A blocked canal would lose its response, giving no signal, whereas she has brief bursts of vertigo with each change of position.",
+     "The lecture places the mechano-transduction channels at the tips of the stereocilia, opened when the cupula that holds the hair bundle is displaced by endolymph flow. Pressure on the canal wall does not open them.",
      "Macular receptors can respond to loud low-frequency sound, but that is a property of the otolithic membrane. It would not cause vertigo on lying down or rolling over.",
      ""
     ],
@@ -1301,7 +1306,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "options": [
      "Na+ binds a G protein coupled receptor, and cAMP then opens channels for Na+ and Ca2+",
      "Na+ enters through a selective Na+ channel, and the depolarisation leads to Ca2+ influx",
-     "Dry salt crystals touch the gustatory hairs directly, before any of the salt dissolves",
+     "Dry salt crystals touch the gustatory hairs directly, before the salt dissolves in saliva",
      "H+ enters through a proton channel of the TRP family, and depolarisation leads to Ca2+ influx"
     ],
     "why": "Salty taste is due to influx of Na+ through a selective Na+ channel that lets in only Li+ and Na+ and is blocked by amiloride. The generator potential opens voltage-gated channels, and taste receptor responses end in Ca2+ influx and release of neurotransmitter. The lecture lists Addison's disease among causes of taste change, with an abnormal appetite for salt.",

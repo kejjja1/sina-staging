@@ -538,7 +538,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "The right middle cerebral artery",
      "The right anterior choroidal artery"
     ],
-    "why": "Blindness of one whole eye, with the other eye normal, places the problem in that eye or its optic nerve, in front of the optic chiasm. The eye and orbit are supplied by the ophthalmic artery, the only collateral branch of the cerebral segment of the internal carotid artery, which runs with the optic nerve in the optic canal. With the internal carotid artery blocked, the ophthalmic artery loses its flow, while the circle of Willis can still feed the brain beyond.",
+    "why": "Blindness of one whole eye, with the other eye normal, places the problem in that eye or its optic nerve, in front of the optic chiasm. The eye and orbit are supplied by the ophthalmic artery, a branch of the cerebral segment of the internal carotid artery, which runs with the optic nerve in the optic canal. With the internal carotid artery blocked, the ophthalmic artery loses its flow, while the circle of Willis can still feed the brain beyond.",
     "notes": [
      "The posterior communicating artery sends tributaries to the optic tract, behind the chiasm, so it cannot blind one whole eye.",
      "",

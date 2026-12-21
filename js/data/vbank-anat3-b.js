@@ -130,7 +130,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "options": [
      "Loss of the left half of the visual field in both eyes",
      "Loss of the temporal half of the field in both eyes",
-     "Loss of the whole visual field of the left eye only",
+     "Loss of the whole visual field of the left eye",
      "Loss of the right half of the visual field in both eyes"
     ],
     "why": "The left occipital cortex is the primary visual cortex at the end of the left optic tract and optic radiation. The left optic tract carries the uncrossed fibres of the left temporal retina and the crossed fibres of the right nasal retina, and together these see the right half of the visual field. Damage behind the chiasm, from the optic tract to the cortex, therefore takes away the right half of the field in both eyes.",
@@ -383,9 +383,9 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "When a light is shone into his right eye, what happens to his pupils?",
     "options": [
-     "Only the right pupil constricts, as the consensual pathway is cut",
+     "The right pupil constricts but not the left, as the consensual pathway is cut",
      "Both pupils constrict, as each pretectal nucleus serves both sides",
-     "Only the left pupil constricts, as the right oculomotor nerve is cut",
+     "The left pupil constricts but not the right, as the right oculomotor nerve is cut",
      "Neither pupil constricts, since no signal reaches the pretectal nuclei"
     ],
     "why": "The light reflex begins in the retina and runs in the optic nerve, chiasm and tract to the pretectal nuclei, which project to both Edinger Westphal nuclei, so light in one eye normally constricts both pupils. A cut right optic nerve stops the signal from the right eye before it reaches the pretectal nuclei, so neither pupil constricts, direct or consensual. The efferent side through the oculomotor nerves is intact, as his normal eye movements show.",
@@ -999,8 +999,8 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "At this time, what is expected when a wisp of cotton touches her right cornea?",
     "options": [
      "Neither eye blinks, as the right trigeminal nerve cannot carry the touch",
-     "Only the left eye blinks, as the right facial nerve cannot close the eye",
-     "Only the right eye stays open, as the trigeminal nerve closes the lids",
+     "The left eye blinks but not the right, as the right facial nerve cannot close it",
+     "The right eye stays open, the left blinks, as the trigeminal nerve closes the lids",
      "Both eyes blink, as the touch is carried by the intact facial nerve"
     ],
     "why": "The afferent limb of the corneal reflex is the ophthalmic branch of the trigeminal nerve, which carries the touch to the spinal nucleus of the trigeminal. From there the signal reaches the facial motor nuclei on both sides, and the facial nerves close both eyes through the orbicularis oculi. With the right trigeminal ganglion blocked, the touch on the right cornea does not reach the brainstem, so neither eye blinks, while a touch on the left cornea would still close both.",

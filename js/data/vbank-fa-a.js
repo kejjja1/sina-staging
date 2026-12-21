@@ -339,14 +339,14 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "How should she interpret the gasping, and what should she do?",
     "options": [
      "It is agonal breathing, so she should stop compressions and check his pulse for a minute",
-     "It shows his airway is open, so she should switch to rescue breaths alone",
+     "It shows his airway is open, so she should switch to giving rescue breaths",
      "It is normal breathing coming back, so she should stop and place him on his side",
      "It is agonal breathing, a sign of cardiac arrest, so she should keep compressing"
     ],
     "why": "Slow, irregular gasping is agonal breathing, and the lecture counts it, with other abnormal patterns, as a sign of cardiac arrest. CPR continues until the person becomes responsive or normal breathing returns, and gasping is neither. In the report the gasping stopped twice and came back when compressions resumed.",
     "notes": [
      "Agonal breathing is right, but it means arrest, so compressions continue with as few interruptions as possible. The pulse check is for health care providers and lasts no more than 10 seconds.",
-     "Gasping is a sign of arrest, so he needs chest compressions. Rescue breaths alone do not circulate blood.",
+     "Gasping is a sign of arrest, so he needs chest compressions. Rescue breaths without compressions do not circulate blood.",
      "Gasping and moaning are abnormal breathing, not normal breathing. The recovery position is for an unconscious victim who breathes adequately.",
      ""
     ],
@@ -504,7 +504,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "The analysis shows asystole. What does the lecture's algorithm call for next?",
     "options": [
-     "Repeated shocks until the line moves, with CPR only between shocks",
+     "Repeated shocks until the line moves, with CPR given between the shocks",
      "No shock, then CPR for 2 minutes and a new rhythm check",
      "No shock, then stop CPR, since asystole means she cannot be saved",
      "One shock at once, then CPR for 2 minutes before the next check"
@@ -712,7 +712,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "What does the lecture tell her to do?",
     "options": [
      "Turn him into the recovery position, since he is still taking breaths on his own",
-     "Give two rescue breaths first, then feel the pulse again before any compressions",
+     "Give two rescue breaths first, then feel the pulse again before starting compressions",
      "Keep feeling for a full minute, since a weak pulse is easily missed in the neck",
      "Feel for no more than 10 seconds, and start CPR if no definite pulse is found"
     ],
@@ -760,19 +760,19 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 53-year-old man slips on the floor and lands on his back. Over the next few days he has worsening sharp pain in the epigastrium, left upper abdomen and back, which his local doctor puts down to gastritis. On the fourth day his systolic blood pressure is 50 to 60 mmHg, his heart rate is 130 a minute, and his consciousness is deteriorating. His abdomen is rigid, with a fixed, non-pulsating mass.",
   "qs": [
    {
-    "q": "His doctor saw no bleeding. Which two points of the lecture's bleeding check would have changed the reading of his case?",
+    "q": "His doctor saw no bleeding, but the lecture asks you to consider internal bleeding too. From what loss of blood volume does the lecture warn that a victim might suffer from shock?",
     "options": [
-     "Bleeding is judged from what is seen outside, but shock appears once about half the blood volume is lost",
-     "Bleeding is judged from what is seen outside, and losing more than a quarter of the blood volume can cause shock",
-     "Bleeding can be internal as well as external, and losing more than a quarter of the blood volume can cause shock",
-     "Bleeding can be internal as well as external, but shock appears once about half the blood volume is lost"
+     "A loss of more than 40% of the blood volume",
+     "A loss of more than half of the blood volume",
+     "A loss of more than 25% of the blood volume",
+     "A loss of more than 10% of the blood volume"
     ],
-    "why": "The lecture's bleeding check asks where the bleeding is, and says to consider internal as well as external bleeding. It warns that a victim who has lost more than 25% of the blood volume might suffer from shock, which is the threshold at which shock can appear. His systolic of 50 to 60, pulse of 130 and failing consciousness show a loss well beyond that: at surgery he had a huge retroperitoneal blood collection and needed 15 units of blood.",
+    "why": "His low systolic pressure, fast pulse and failing consciousness are signs of shock, although no bleeding could be seen. The lecture's bleeding check asks you to consider internal as well as external bleeding, and warns that a victim who has lost more than 25% of the blood volume might suffer from shock. At surgery he had a huge retroperitoneal blood collection and needed 15 units of blood.",
     "notes": [
-     "The lecture asks you to consider internal bleeding as well as external, and it puts the shock threshold at more than 25%, not half.",
-     "The 25% threshold is right, but the lecture asks you to consider internal bleeding too, and nothing was visible outside in his case.",
+     "The lecture warns of shock from a loss of more than 25% of the blood volume. A loss of more than 40% is well past that point.",
+     "The lecture warns of shock from a loss of more than 25% of the blood volume, well before half is lost.",
      "",
-     "Internal bleeding is right, but the lecture puts the shock threshold at a loss of more than 25% of the blood volume, not half."
+     "The lecture puts the threshold at a loss of more than 25% of the blood volume. Smaller losses are not where it warns of shock."
     ],
     "slides": [
      {
@@ -809,14 +809,14 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "Suppose that, while he is still conscious and the thrusts are failing, his cough is ineffective. What does the lecture's choking algorithm have the rescuer do?",
     "options": [
-     "Keep giving abdominal thrusts alone, harder each time, until the object comes out",
+     "Keep giving abdominal thrusts, with no back blows, until the object comes out",
      "Lay him on the floor and start CPR, since the thrusts have failed to clear the airway",
      "Stop the thrusts and sweep deep into his throat with two fingers to hook the food out",
      "Alternate five back blows with five abdominal thrusts until the object comes out"
     ],
     "why": "An ineffective cough marks a severe obstruction, and he is still conscious. For that, the lecture's algorithm gives 5 back blows and 5 abdominal thrusts, and the back blows go between the shoulder blades, more effective with the victim bent forward. Current guidance gives the same cycle of up to 5 back blows and up to 5 abdominal thrusts. In the report he became unresponsive, apnoeic and pulseless before the ambulance arrived.",
     "notes": [
-     "The algorithm does not repeat thrusts alone. It alternates 5 back blows with 5 abdominal thrusts.",
+     "The algorithm does not repeat thrusts without back blows. It alternates 5 back blows with 5 abdominal thrusts.",
      "The algorithm starts CPR when a severe obstruction leaves the person unconscious. While he is still conscious it gives 5 back blows and 5 abdominal thrusts.",
      "The lecture removes only visible material, with care not to force it deeper. A blind deep sweep can push the food farther in.",
      ""
@@ -1012,22 +1012,22 @@ SINA.vbank = (SINA.vbank || []).concat([
    "fa-bleeding"
   ],
   "title": "No blood on the front",
-  "stem": "A 30-year-old motorcyclist lies on his back on the road after a crash. He wears a thick, padded winter jacket. He is pale and sweaty with a fast pulse, but no blood is visible on the front of his clothing or on his face.",
+  "stem": "A 30-year-old motorcyclist lies on his back on the road after a crash. He wears a winter jacket. He is pale and sweaty with a fast pulse, but no blood is visible on his clothing or his face.",
   "qs": [
    {
     "q": "What does the lecture's bleeding check ask the rescuer to do next?",
     "options": [
-     "Conclude that the bleeding must be internal, since none is seen on the front",
-     "Feel inside his clothing and check underneath him for signs of bleeding",
-     "Keep the jacket closed to prevent hypothermia and wait, since no blood is visible",
-     "Leave him untouched until help arrives, since any handling may harm his spine"
+     "Conclude that the bleeding is probably internal, since no blood can be seen",
+     "Open or feel inside his jacket and check underneath him for signs of bleeding",
+     "Treat him for shock first and look for the bleeding once help has arrived",
+     "Leave his jacket closed until help arrives, since handling may harm his spine"
     ],
-    "why": "Pallor, sweating and a fast pulse after a crash suggest blood loss, so the source must be found. The lecture says to check carefully for profuse bleeding, to feel inside any bulky clothing and to check underneath the patient, since blood can soak into padding or pool under the body. It also asks you to consider internal bleeding as well as external.",
+    "why": "Pallor, sweating and a fast pulse after a crash suggest blood loss, so the source must be found. The lecture says to check carefully for profuse bleeding, to feel inside any bulky clothing and to check underneath the patient, since blood can be hidden in clothing or under the body. It also asks you to consider internal bleeding as well as external.",
     "notes": [
      "Internal bleeding must be considered too, but the lecture asks you to feel inside bulky clothing and check underneath the patient before ruling out external bleeding.",
      "",
-     "Preventing hypothermia matters, but the lecture still asks you to feel inside bulky clothing, and the trauma survey exposes the victim while keeping him warm.",
-     "The lecture keeps movement of the neck to a minimum, but it still asks you to check for life-threatening bleeding, which is part of the primary survey."
+     "Shock care matters, but the lecture asks you to look for life-threatening bleeding without delay, feeling inside bulky clothing and checking underneath the patient.",
+     "The lecture keeps movement of the neck to a minimum, but it still asks you to check for life-threatening bleeding, feeling inside bulky clothing, as part of the primary survey."
     ],
     "slides": [
      {
@@ -1156,7 +1156,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "fa-trauma-burns"
   ],
   "title": "A thumb in a bag of ice",
-  "stem": "A 42-year-old woman is attacked with a machete and her left thumb is completely cut off at the base. A passerby rinses the thumb under tap water and puts it straight into a plastic bag of ice cubes. The ice melts, and the thumb lies fully immersed in ice water for about two hours before she reaches the emergency unit.",
+  "stem": "A 42-year-old woman is attacked with a machete and her left thumb is completely cut off at the base. A passerby rinses the thumb under tap water and puts it straight into a plastic bag of ice cubes. About two hours later, when she reaches the emergency unit, the ice has melted and the thumb is fully immersed in ice water.",
   "qs": [
    {
     "q": "How does the lecture tell a first aider to store the amputated thumb?",
@@ -1245,7 +1245,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "fa-trauma-burns"
   ],
   "title": "A smoking block in the net",
-  "stem": "A 27-year-old fisherman pulls a smoking white block out of a fishing net without gloves, holds it briefly and throws it overboard. He bathes his hands in seawater and then cold tap water for about 30 minutes, and covers them with a dry dressing. About 16 hours later, in the emergency department, he has a burn of less than 1% of his body surface on the right hand, and the skin pH is 11.",
+  "stem": "A 27-year-old fisherman pulls a smoking white block out of a fishing net without gloves, holds it briefly and throws it overboard. He bathes his hands in seawater and then cold tap water for about 30 minutes, and wraps his right hand in a dry dressing. About 16 hours later, in the emergency department, he has a burn of less than 1% of his body surface on the right hand, and the skin pH is 11.",
   "qs": [
    {
     "q": "His skin is strongly alkaline. Should an acid be applied to neutralise it?",
@@ -1347,7 +1347,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Stop the removal, since this is an absolute contraindication, and keep his head and neck in line",
      "Continue, expanding the helmet sideways to clear his ears while the second rescuer holds his neck in line",
      "Pause until the tingling settles, then finish the removal with his head and neck held in line",
-     "Continue, tilting the helmet backward over his nose, since a full-face helmet blocks any check of his airway"
+     "Continue, tilting the helmet backward over his nose, since a full-face helmet hides his airway from view"
     ],
     "why": "Motorcycle helmets are normally removed in the prehospital setting, because a full-face guard hides the airway and the head and neck. But the lecture lists neck pain or paresthesias brought on by the procedure as an absolute contraindication to removal. The rescuers stop and keep in-line immobilisation of his head and neck.",
     "notes": [
@@ -1400,16 +1400,16 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "How does the lecture tell the rescuer to splint this forearm?",
     "options": [
-     "Immobilise the wrist and the elbow, and check nerves and circulation before and after",
-     "Immobilise the wrist alone, and check nerves and circulation once the splint is on",
-     "Immobilise the wrist alone, and check nerves and circulation before and after splinting",
+     "Immobilise the wrist and the elbow, and check nerves and circulation before and after splinting",
+     "Immobilise the elbow and the shoulder, and check nerves and circulation once the splint is on",
+     "Immobilise the elbow and the shoulder, and check nerves and circulation before and after splinting",
      "Immobilise the wrist and the elbow, and check nerves and circulation once the splint is on"
     ],
     "why": "A deformity halfway along the forearm places the fracture in the shaft, between the wrist below and the elbow above. The lecture immobilises the joint above and the joint below the fracture site, and checks neurovascular status before and after splinting, then reassesses it often. Clothing is removed to see the limb, and the area is cooled and elevated if possible.",
     "notes": [
      "",
-     "The lecture immobilises the joints above and below, the elbow and the wrist, and checks neurovascular status before and after.",
-     "The lecture immobilises the joint above the fracture too, here the elbow, not only the joint below.",
+     "The joint below the fracture, the wrist, must be immobilised along with the elbow, the joint above, and the lecture checks neurovascular status before and after splinting.",
+     "The lecture immobilises the joint above and the joint below the fracture. Here the joint below, the wrist, must be immobilised along with the elbow, the joint above, and the shoulder is not needed.",
      "The joints are right, but the lecture checks neurovascular status before splinting as well, to know whether the splint changed it."
     ],
     "slides": [

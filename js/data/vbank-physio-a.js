@@ -445,9 +445,9 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "Why does the small dendritic signal fade with distance while the action potential does not?",
     "options": [
      "The dendritic signal spreads by local current that dissipates, while the spike is renewed by voltage-gated channels",
-     "The dendritic signal is all or none and too small to spread, while the spike is graded to fit the input it receives",
+     "The dendritic signal has a fixed size that decays, while the spike is graded and grows to match its input",
      "The dendritic signal is made by voltage-gated channels that tire, while the spike is renewed by ligand-gated channels",
-     "The dendritic signal is stopped by a refractory period, while the spike has no refractory period and keeps going"
+     "The dendritic signal is stopped by a refractory period, while the spike is free of refractory periods and keeps going"
     ],
     "why": "The lecture describes graded potentials as small, local changes produced by ligand or mechanically gated channels, which spread by local current flow and dissipate with distance. Graded potentials are summed at the axon hillock, and once threshold is reached an action potential arises that is all or none and propagates without dissipating, because voltage-gated Na+ and K+ channels open in sequence along the axon and regenerate it.",
     "notes": [
@@ -502,15 +502,15 @@ SINA.vbank = (SINA.vbank || []).concat([
     "options": [
      "Few Na+ channels are available again, and K+ is still leaving the cells",
      "The Na+ channels are either fully open or inactivated at this moment",
-     "The membrane is still held above threshold, so it cannot fire a new spike",
-     "The leaky K+ channels have closed, so the cells have no resting potential"
+     "Voltage-gated K+ channels have closed, and Na+ is still entering the cells",
+     "The Na+/K+ pump has to restore the ion gradients used by the first spike"
     ],
     "why": "Right after an action potential, the lecture describes two refractory periods. In the absolute period no new action potential can arise because the Na+ channels are either maximally open or inactive, which is why the very early second shock fails. In the relative period, during the dip, only a few Na+ channels are available and K+ is still leaving the cell, opposing depolarization, so only a very large stimulus can trigger a spike. That is what the slightly longer gap shows.",
     "notes": [
      "",
      "This is the absolute refractory period. It explains why the very early second shock fails whatever its strength, but not why a stronger shock succeeds a little later.",
-     "At the slightly longer gap the membrane is in its dip, below rest, which is the relative refractory period, not above threshold.",
-     "Leaky K+ channels stay open at rest and set the resting potential. Nothing in the refractory periods closes them."
+     "The lecture shows K+ permeability still raised during the dip of the relative refractory period, while Na+ permeability is back to its low resting level. Na+ still entering would also make a new spike easier, not harder.",
+     "The lecture gives the Na/K pump a role in setting rest, and it explains the relative refractory period by the few Na+ channels available and the K+ still leaving the cell, not by the pump. Beyond the course: one action potential moves only a tiny fraction of the ions, so the gradients need no rebuilding before the next spike."
     ],
     "slides": [
      {
@@ -527,6 +527,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/physio-neurons/72.jpg",
       "lec": "Neurons and electrical communication",
       "n": 72
+     },
+     {
+      "src": "files/slides/physio-neurons/71.jpg",
+      "lec": "Neurons and electrical communication",
+      "n": 71
      }
     ],
     "answer": 0
@@ -1124,9 +1129,9 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Descending pathways from the brain inhibit the flexors as part of the reflex",
      "The hamstring gamma motor neurons switch off, so their spindles fall silent",
      "Quadriceps Golgi tendon organs sense the rise in tension and inhibit the flexors",
-     "Quadriceps spindle afferents inhibit the flexors via an inhibitory interneuron"
+     "Quadriceps spindle afferents inhibit the flexor motor neurons in the cord"
     ],
-    "why": "The tap stretches the quadriceps and its spindles, whose afferents excite the motor neurons of the same muscle, so the leg extends. The lecture adds reciprocal inhibition: reflex contraction of the agonist is accompanied by inhibition of the antagonist, so contraction of the thigh extensor causes relaxation of the flexors. The spindle afferents are excitatory, so they inhibit the flexor motor neurons through an inhibitory interneuron in the cord, the inhibitory path drawn on slide 48. Hamstring activity falls because of this reflex inhibition, not a choice he makes.",
+    "why": "The tap stretches the quadriceps and its spindles, whose afferents excite the motor neurons of the same muscle, so the leg extends. The lecture adds reciprocal inhibition: reflex contraction of the agonist is accompanied by inhibition of the antagonist, so contraction of the thigh extensor causes relaxation of the flexors. The spindle afferents inhibit the flexor motor neurons in the cord, as slide 48 shows. Beyond the course: the afferents act through an inhibitory interneuron, since they are themselves excitatory. Hamstring activity falls because of this reflex inhibition, not a choice he makes.",
     "notes": [
      "The lecture shows reciprocal inhibition as part of the spinal reflex circuit at L2 to L4, set off by the quadriceps spindle afferents. It does not need descending pathways from the brain.",
      "The lecture says gamma motor neurons adjust the spindle to muscle length and keep it sensitive. Hamstring activity comes from their alpha motor neurons, which are what the reflex inhibits.",

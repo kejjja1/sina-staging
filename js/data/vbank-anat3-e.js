@@ -838,7 +838,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "The fibres for the arms run in the anterior corticospinal tract, which lies next to the midline",
      "In the lateral corticospinal tract, the fibres for the arms lie outermost, next to the cord surface"
     ],
-    "why": "On the cross-section of the cord the lateral corticospinal tract is laid out with cervical fibres innermost and thoracic, lumbar and sacral fibres in turn toward the surface. An injury centred on the middle of the cervical cord damages the innermost fibres first, which serve the upper limbs, while the leg fibres near the surface are relatively spared.",
+    "why": "On the cross-section of the cord the lateral corticospinal tract is laid out with cervical fibres innermost and thoracic, lumbar and sacral fibres in turn toward the surface. An injury centred on the middle of the cervical cord damages the innermost fibres first, which serve the upper limbs, while the leg fibres near the surface are relatively spared. Beyond the course, this lamination is the classic explanation, but autopsy studies question it and suggest that the arms suffer more because the lateral corticospinal tract matters most for hand and arm function.",
     "notes": [
      "",
      "Crossing in the anterior white commissure belongs to the spinothalamic pain fibres. Corticospinal fibres for the limbs cross in the lower medulla.",
@@ -1226,16 +1226,16 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "What does the weakness of the forehead tell you about where the lesion lies, and why?",
     "options": [
      "The facial nerve, because the upper face gets input from both hemispheres",
-     "The facial nerve, because the upper face gets input from one hemisphere only",
+     "The facial nerve, because the upper face gets crossed input, like the lower face",
      "The motor cortex, because the upper face gets input from both hemispheres",
-     "The motor cortex, because the upper face gets input from one hemisphere only"
+     "The motor cortex, because the upper face gets crossed input, like the lower face"
     ],
     "why": "Corticobulbar fibres for the face run from the inferior precentral gyrus through the genu of the internal capsule to the facial nucleus in the pons. The upper face receives input from both hemispheres, while the lower face receives contralateral input only, so a cortical or capsular lesion weakens the lower face and spares the forehead. Weakness of the whole half of the face, forehead included, means the facial nucleus or nerve itself is damaged.",
     "notes": [
      "",
-     "The site is right, but the upper face receives input from both hemispheres. It is the lower face that receives contralateral input only.",
+     "The site is right, but the upper face is not like the lower face. The upper face receives input from both hemispheres, while the lower face receives contralateral input only.",
      "Bilateral input to the upper face is right, but it means a one-sided cortical lesion spares the forehead. Forehead weakness points away from the cortex.",
-     "The upper face receives input from both hemispheres, so a one-sided cortical lesion would spare the forehead rather than weaken it."
+     "Unlike the lower face, the upper face receives input from both hemispheres, so a one-sided cortical lesion would spare the forehead rather than weaken it."
     ],
     "slides": [
      {

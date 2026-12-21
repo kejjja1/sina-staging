@@ -272,18 +272,18 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 69-year-old man with treated hypertension and a 20 pack-year smoking history has had general weakness for 10 days. His blood pressure is 128/82 mmHg, breath sounds are decreased over the left upper chest, and he has no moon face, skin change or central obesity. Glucose is 235 mg/dL and potassium 1.7 mEq/L, and arterial blood gas shows a pH of 7.574 with bicarbonate at 40 mmol/L. Chest CT shows a mass of about 7 x 5 cm in the left upper lobe. Aldosterone and renin are normal, ACTH is 535.61 pg/mL and cortisol 47.43 µg/dL, cortisol is not suppressed by low or high dose dexamethasone, and brain MRI shows a normal pituitary gland.",
   "qs": [
    {
-    "q": "What is the most likely cause of his cortisol excess?",
+    "q": "Which result shows that his cortisol excess does not start in the adrenal glands themselves?",
     "options": [
-     "Cortisol secretion by an adrenal adenoma",
-     "ACTH secretion by a pituitary adenoma",
-     "Intake of exogenous glucocorticoid drugs",
-     "Ectopic ACTH secretion by the lung tumour"
+     "No suppression by dexamethasone",
+     "A potassium of 1.7 mEq/L",
+     "Normal aldosterone and renin",
+     "A plasma ACTH of 535.61 pg/mL"
     ],
-    "why": "Normal aldosterone and renin rule out an aldosterone adenoma as the cause of the hypokalaemia, and the very high cortisol with hyperglycaemia and hypokalaemia points to cortisol excess. A high ACTH makes it ACTH dependent, with either a pituitary or an ectopic origin. With a normal pituitary on MRI and a lung mass in a smoker, the source is ectopic, and the lecture names small cell lung carcinoma as a typical cause. How to read the high-dose dexamethasone test is beyond the slides.",
+    "why": "The very high cortisol that dexamethasone does not suppress, with hyperglycaemia and hypokalaemia, is cortisol excess. The lecture splits it by ACTH: a high ACTH means the adrenals are being driven, so the source is pituitary or ectopic, while a cortisol-secreting adrenal tumour gives a low ACTH. Here the source is a small cell lung carcinoma, with a normal pituitary on MRI. How to read the high dose dexamethasone test is beyond the slides.",
     "notes": [
-     "An adrenal adenoma makes cortisol on its own and suppresses ACTH, which would be low or undetectable. His ACTH is very high.",
-     "A pituitary adenoma is also ACTH dependent, but his pituitary is normal on MRI and he has a lung mass, the typical ectopic source.",
-     "Exogenous glucocorticoids suppress the pituitary, so ACTH would be low. His ACTH is very high.",
+     "Lack of suppression by dexamethasone is one of the lecture's tests that confirm cortisol excess, but an adrenal tumour making cortisol on its own is not suppressed either.",
+     "The lecture sorts the cause of cortisol excess by the plasma ACTH, not by the potassium. Beyond the course, hypokalaemia can occur with cortisol excess of any origin.",
+     "Normal aldosterone and renin rule out an aldosterone adenoma as the cause of the hypokalaemia, but say nothing about where the cortisol excess comes from.",
      ""
     ],
     "slides": [
@@ -293,14 +293,19 @@ SINA.vbank = (SINA.vbank || []).concat([
       "n": 19
      },
      {
+      "src": "files/slides/semio-endo-adrenal/26.jpg",
+      "lec": "Adrenal semiology",
+      "n": 26
+     },
+     {
+      "src": "files/slides/semio-endo-adrenal/30.jpg",
+      "lec": "Adrenal semiology",
+      "n": 30
+     },
+     {
       "src": "files/slides/semio-endo-adrenal/31.jpg",
       "lec": "Adrenal semiology",
       "n": 31
-     },
-     {
-      "src": "files/slides/semio-endo-adrenal/32.jpg",
-      "lec": "Adrenal semiology",
-      "n": 32
      },
      {
       "src": "files/slides/semio-endo-adrenal/68.jpg",
@@ -591,14 +596,14 @@ SINA.vbank = (SINA.vbank || []).concat([
     "options": [
      "Loss of monofilament and vibration sensation",
      "Proximal thigh weakness with muscle wasting",
-     "Absent foot pulses with cool, pale skin",
+     "Absent pedal and posterior tibial pulses",
      "A bruit heard over the femoral artery"
     ],
     "why": "A painless fall followed by a hot, swollen foot with fracture dislocations is an acute Charcot foot. The lecture lists severe neuropathy, long-standing diabetes and an injury causing a fracture as its basis, which is why she did not feel the fall. That neuropathy is shown at the bedside by loss of the 10 g monofilament and of vibration sense with the 128 Hz tuning fork.",
     "notes": [
      "",
      "Pelvic girdle and thigh weakness with wasting is diabetic amyotrophy, a different form of neuropathy that does not explain an unfelt foot fracture.",
-     "Absent pulses with cool, pale skin mean arterial disease. Her foot is hot and swollen, which fits Charcot arthropathy.",
+     "Absent pulses mean peripheral artery disease, which gives a cool, pale foot on the slides. Charcot foot comes from severe neuropathy, and her foot is warm.",
      "A bruit is a sign of peripheral artery disease. Charcot foot comes from severe neuropathy, and her foot is warm, not ischaemic."
     ],
     "slides": [
@@ -770,7 +775,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-endo-diabetes"
   ],
   "title": "Swollen legs and failing kidneys at 33",
-  "stem": "A 33-year-old woman has had type 2 diabetes since the age of 20 and hypertension since 30, with poor adherence to treatment, and her HbA1c is 10.2%. Her blood pressure is 180/100 mmHg and she has oedema of both legs up to the thighs. Urine dipstick shows protein 4+ and glucose 4+, serum albumin is 25 g/L and urine protein 13.8 g a day, and her eGFR has fallen from 54 to 16 mL/min/1.73 m2 over 9 months. Ophthalmology review finds extensive proliferative retinopathy in both eyes.",
+  "stem": "A 33-year-old woman has had type 2 diabetes since the age of 20 and hypertension since 30, with poor adherence to treatment, and her HbA1c is 10.2%. She has oedema of both legs up to the thighs. Urine dipstick shows protein 4+ and glucose 4+, serum albumin is 25 g/L and urine protein 13.8 g a day, and her eGFR has fallen from 54 to 16 mL/min/1.73 m2 over 9 months. Ophthalmology review finds extensive proliferative retinopathy in both eyes.",
   "qs": [
    {
     "q": "Which lesion is common to her kidney disease and her eye disease?",
@@ -954,7 +959,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Testing of his sense of smell",
      "Karyotype analysis of his blood cells"
     ],
-    "why": "Low testosterone with high FSH and LH is primary, testicular hypogonadism, because the failing testes no longer exert negative feedback. Small testes with azoospermia and high gonadotropins in an infertile man point to Klinefelter syndrome, a chromosomal cause with testicular fibrosis. Tall stature, gynaecomastia and sparse body hair are often missing, as here, so it is the small testes, the azoospermia and the high FSH and LH that point to it. It is confirmed by the karyotype, classically 47,XXY.",
+    "why": "Low testosterone with high FSH and LH is primary, testicular hypogonadism, because the failing testes no longer exert negative feedback. Small testes with azoospermia and high gonadotropins in an infertile man point to Klinefelter syndrome, a chromosomal cause with testicular fibrosis. Tall stature, gynaecomastia and sparse body hair can be missing, as here, so it is the small testes, the azoospermia and the high FSH and LH that point to it. It is confirmed by the karyotype, classically 47,XXY.",
     "notes": [
      "The examination found small, soft testes without a mass, and a tumour does not explain both small testes and very high FSH and LH.",
      "A pituitary cause, hyperprolactinaemia included, gives low or normal FSH and LH. His are very high, so his mild prolactin rise does not explain them and the failure is in the testes.",
@@ -1145,7 +1150,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Premature ovarian failure",
      "Hypothyroidism"
     ],
-    "why": "Irregular cycles, hyperandrogenism with hirsutism and acne, and multiple ovarian cysts meet two of the three criteria for polycystic ovary syndrome, the most frequent female gonadal dysfunction. The lecture stresses that insulin resistance, dyslipidaemia, glucose intolerance and type 2 diabetes are strongly associated with it, so her glucose should be checked.",
+    "why": "Irregular cycles, hyperandrogenism with hirsutism and acne, and multiple ovarian cysts meet all three criteria for polycystic ovary syndrome, where two are enough, and it is the most frequent female gonadal dysfunction. The lecture stresses that insulin resistance, dyslipidaemia, glucose intolerance and type 2 diabetes are strongly associated with it, so her glucose should be checked.",
     "notes": [
      "Bone loss belongs to hypothalamic amenorrhoea from an energy deficit with low oestrogen. She is overweight and androgenised.",
      "",
@@ -1196,7 +1201,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-endo-lipids"
   ],
   "title": "Yellow lumps on young knuckles",
-  "stem": "A 26-year-old woman has had skin coloured to yellow swellings on her hands, feet and around her eyes, with plaques on her chest and arms, developing over four years. Her mother has similar skin lesions, and a maternal uncle who had them died suddenly at 40. Her drug history is unremarkable. She has soft yellow plaques on the medial canthi and upper eyelids, and firm nodular swellings over the interphalangeal joints of the hands, some tender, with a flexion deformity of both little fingers. She has bilateral corneal arcus, and rheumatoid factor and anti-CCP antibodies are negative. Total cholesterol is 654 mg/dL, LDL cholesterol 607 mg/dL, triglycerides 95 mg/dL and HDL 28.1 mg/dL.",
+  "stem": "A 26-year-old woman has had skin coloured to yellow swellings on her hands, feet and around her eyes, with plaques on her chest and arms, developing over four years. Her mother has similar skin lesions, and a maternal uncle who had them died suddenly at 40. She has soft yellow plaques on the medial canthi and upper eyelids, and firm nodular swellings over the interphalangeal joints of the hands, some tender, with a flexion deformity of both little fingers. She has bilateral corneal arcus, and rheumatoid factor and anti-CCP antibodies are negative. Total cholesterol is 654 mg/dL, LDL cholesterol 607 mg/dL, triglycerides 95 mg/dL and HDL 28.1 mg/dL.",
   "qs": [
    {
     "q": "Which diagnosis best explains her findings?",
@@ -1208,7 +1213,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "why": "A very high LDL with normal triglycerides is an isolated rise of LDL, Fredrickson type IIa. Corneal arcus in a young person is very suggestive of familial hypercholesterolaemia, and xanthomas over the extensor tendons of the hands, with xanthelasma and an affected mother, fit the same diagnosis.",
     "notes": [
-     "Corticosteroids are a classic secondary cause, but her drug history is unremarkable and the disease runs in her family.",
+     "Corticosteroids are a classic secondary cause, but a secondary dyslipidaemia does not run through three relatives with the same skin lesions, and corneal arcus at 26 is very suggestive of familial hypercholesterolaemia.",
      "Eruptive xanthomas are small papules on the buttocks and back with very high triglycerides. Her triglycerides are normal.",
      "Tophi can sit over finger joints, but her lipid profile, xanthelasma and corneal arcus point to a cholesterol disorder, and no uric acid result supports gout.",
      ""

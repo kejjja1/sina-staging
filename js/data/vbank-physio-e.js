@@ -10,19 +10,19 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 13-year-old boy with mild autism spectrum disorder eats a very restrictive diet: no fish, seafood, dairy, processed or canned foods, and no iodized table salt. For two months he has had neck swelling and fatigue, sleeping more than 12 hours a day. His goitre is firm and symmetric, with lobes of 8 and 8.5 cm, his TSH is 416 μIU/mL and his free T4 is under 0.1 ng/dL. His 24-hour urine iodine is under 5.0 µg/L.",
   "qs": [
    {
-    "q": "How does the lecture classify the nutrient he is missing?",
+    "q": "The lecture sorts nutrients by the quantity needed and by whether the body can synthesize them. Which of these falls in the same group as the nutrient he is missing on both counts?",
     "options": [
-     "A macronutrient, needed in relatively large quantities, that the body cannot synthesize",
-     "A micronutrient, needed only in small quantities, that the body cannot synthesize",
-     "A micronutrient, needed only in small quantities, that the body makes from amino acids",
-     "A macronutrient, needed in relatively large quantities, that the body makes from amino acids"
+     "Water",
+     "Vitamin C",
+     "Lipids",
+     "Carbohydrates"
     ],
-    "why": "Iodine is a mineral, and the lecture lists minerals, with vitamins, as micronutrients that are needed only in small quantities. It also names iodine among the essential nutrients, which cannot be synthesized in the body and must be consumed in the diet. Cutting out iodized salt, dairy and seafood removed his sources, so the deficiency followed from his diet alone. How a lack of iodine causes goitre and hypothyroidism is beyond the course.",
+    "why": "Iodine is a mineral, and the lecture lists minerals, with vitamins, as micronutrients that are needed only in small quantities. It also names iodine among the essential nutrients, which cannot be synthesized in the body and must be consumed in the diet. Vitamin C is a vitamin, so a micronutrient, and the lecture names it among the essential vitamins, so it matches iodine on both counts. Cutting out iodized salt, dairy and seafood removed his sources, so the deficiency followed from his diet alone. How a lack of iodine causes goitre and hypothyroidism is beyond the course.",
     "notes": [
-     "The macronutrients are water, carbohydrates, lipids and proteins. Minerals such as iodine are micronutrients, needed only in small quantities.",
+     "The lecture lists water among the essential nutrients, but also as a macronutrient, needed in relatively large quantities. The nutrient he lacks is a micronutrient.",
      "",
-     "Iodine is a micronutrient, but the lecture lists it among the essential minerals, which cannot be synthesized in the body and must be eaten.",
-     "Iodine is a mineral, a micronutrient, and the lecture lists it among the essential nutrients that the body cannot synthesize at all."
+     "Lipids are macronutrients in the lecture, needed in relatively large quantities, while the nutrient he lacks is a micronutrient.",
+     "Carbohydrates are macronutrients in the lecture, needed in relatively large quantities, and the lecture names none of them among the essential nutrients."
     ],
     "slides": [
      {
@@ -173,7 +173,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "Her liver is full of glycogen, yet her blood glucose is low. Which enzyme is most likely missing, and why does its loss cause both findings?",
     "options": [
-     "Hexokinase, so glucose cannot be phosphorylated and trapped inside her liver cells after meals",
+     "Hexokinase, so glucose cannot be phosphorylated and built into glycogen in her liver cells after meals",
      "Glucose 6-phosphatase, so glucose made from glycogen cannot be released from the liver into the blood",
      "A gluconeogenesis enzyme acting on lactic acid, so no new glucose is made from lactate between meals",
      "Lipoprotein lipase, so triglycerides stay in her blood and her liver burns fat in place of glucose"
@@ -233,19 +233,19 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A term boy born to consanguineous parents has 12 to 15 watery stools a day once breastfeeding begins. On day 17 he has lost 14% of his birth weight, with dehydration and metabolic acidosis. A formula free of glucose, galactose and lactose stops the diarrhoea. Maltodextrin later causes no diarrhoea, but feeding lactose immediately brings the watery stools back.",
   "qs": [
    {
-    "q": "Which digestive step is failing in his gut, and what happens to the sugar he cannot absorb?",
+    "q": "Which digestive step is failing in his gut, and what becomes of the lactose he is fed?",
     "options": [
      "Lactose is not split into glucose and galactose, so it reaches the colon and is fermented by bacteria",
-     "Maltose is not split into two glucose molecules, so it reaches the colon and is fermented by bacteria",
-     "Lactose is not split into glucose and fructose, so it stays in the small intestine and leaves unchanged",
-     "Galactose is not converted to glucose by his liver, so it builds up in the blood and irritates the gut"
+     "Lactose is not split into glucose and galactose, so it is absorbed whole and broken down in his liver",
+     "Lactose is not split into glucose and fructose, so it reaches the colon and is fermented by bacteria",
+     "Lactose is not split into glucose and fructose, so it is absorbed whole and broken down in his liver"
     ],
     "why": "Lactose, the sugar of milk, must be split by lactase into galactose and glucose before it can be absorbed. Maltodextrin does not depend on lactase, which is why it was tolerated. Without lactase, lactose passes on to the large intestine, where bacterial fermentation produces gas and acids, giving diarrhoea, bloating and cramps. The gene defect behind his lactase deficiency is beyond the course.",
     "notes": [
      "",
-     "Maltose is split by maltase, and he tolerated maltodextrin without diarrhoea. His symptoms follow lactose only.",
-     "Lactose is made of galactose and glucose, sucrose of glucose and fructose. Undigested lactose is fermented in the large intestine.",
-     "The small intestine and liver do convert galactose to glucose, but he never absorbs galactose here: the lactose is not split at all."
+     "The split products are right, but lactose must be split by lactase into galactose and glucose before it can be absorbed. Unsplit lactose is not absorbed but passes to the large intestine.",
+     "Unsplit lactose is indeed fermented in the large intestine, but lactose is made of galactose and glucose. Glucose and fructose make up sucrose.",
+     "Lactose is made of galactose and glucose, not fructose, and it must be split before it can be absorbed. Unsplit lactose passes to the large intestine."
     ],
     "slides": [
      {
@@ -800,7 +800,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "physio-bioen-atp"
   ],
   "title": "An empty insulin vial",
-  "stem": "A 27-year-old woman who works as an operating theatre assistant is found drowsy and sweaty, with one empty insulin vial nearby. Her heart rate is 34 beats/min and her blood pressure 80/50 mm Hg. Her capillary glucose is 35 mg/dL, then 32 mg/dL, her serum insulin is 402 μIU/mL, and her C-peptide is below 0.3 ng/mL. About 90 minutes after arrival she lapses into coma and has one generalized tonic-clonic seizure, and her CSF glucose is 10 mg/dL.",
+  "stem": "A 27-year-old woman who works as an operating theatre assistant is drowsy and drenched in sweat, and a colleague finds one empty insulin vial. Her heart rate is 34 beats/min and her blood pressure 80/50 mm Hg. Her capillary glucose is 35 mg/dL, then 32 mg/dL, her serum insulin is 402 μIU/mL, and her C-peptide is below 0.3 ng/mL. About 90 minutes after arrival she lapses into coma, and later she has a generalized tonic-clonic seizure. Her CSF glucose is 10 mg/dL.",
   "qs": [
    {
     "q": "Her fat stores are intact, yet her brain fails as soon as her glucose falls. Why?",
@@ -914,7 +914,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "physio-bioen-balance"
   ],
   "title": "Powder from the laboratory",
-  "stem": "A man in his mid-thirties who works in a chemical laboratory swallows about 1 g of a powder from his workplace in a suicide attempt. When paramedics reach him he is gasping for breath. At the emergency department he is unconscious with a Glasgow Coma Scale of 3, has no spontaneous breathing or palpable pulse, and has light pink foam at the mouth, cherry-red skin and pupils unresponsive to light. His arterial pH is 6.94 and his lactate 17 mmol/L.",
+  "stem": "A man in his mid-thirties who works in a chemical laboratory swallows about 1 g of a powder from his workplace in a suicide attempt. When paramedics reach him he is gasping for breath, with a Glasgow Coma Scale of 3. At the emergency department he has no spontaneous breathing or palpable pulse, light pink foam at the mouth, cherry-red skin and pupils unresponsive to light. His arterial pH is 6.94 and his lactate 17 mmol/L.",
   "qs": [
    {
     "q": "The powder turns out to be potassium cyanide. What does it do in his mitochondria, and how does his oxygen consumption change?",
@@ -1139,14 +1139,14 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Leptin normally inhibits insulin biosynthesis and secretion, so that brake is lost",
      "Insulin is as strong a satiety signal as leptin, so her body raises it to stop hunger",
      "Insulin normally inhibits leptin secretion, so her insulin rises to replace leptin",
-     "Leptin normally stimulates insulin secretion, so her beta cells overcompensate alone"
+     "Leptin normally speeds the uptake of insulin by fat cells, so without it insulin stays in her blood"
     ],
     "why": "The revision lecture states that in healthy people leptin inhibits insulin biosynthesis and secretion from pancreatic beta cells, while insulin stimulates leptin secretion from adipose tissue. With no leptin at all, this brake on her beta cells is absent, besides the effect of her obesity. Her fasting insulin was 41 µU/ml before treatment, 53 at 6 months and 34 at 12 months of leptin therapy. Insulin also acts in the brain as an index of fat stores, but its effect on appetite is weaker than that of leptin, so it cannot replace the missing leptin.",
     "notes": [
      "",
      "Insulin is a satiety hormone, but the lecture says its effect on appetite is weaker than that of leptin.",
      "The lecture gives the opposite: insulin stimulates leptin secretion from adipose tissue.",
-     "Leptin inhibits insulin biosynthesis and secretion, it does not stimulate it."
+     "The lecture gives leptin no such role. It says leptin inhibits insulin biosynthesis and secretion from beta cells."
     ],
     "slides": [
      {
@@ -1177,7 +1177,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Effects of recombinant leptin therapy in a child with congenital leptin deficiency",
    "j": "Farooqi IS et al. New England Journal of Medicine, 1999",
    "pub": "the New England Journal of Medicine, 1999",
-   "u": "https://pubmed.ncbi.nlm.nih.gov/10486419/"
+   "u": "https://www.nejm.org/doi/full/10.1056/NEJM199909163411204"
   },
   "dx": "Congenital leptin deficiency from a frame-shift mutation of the leptin gene. Daily recombinant leptin for 12 months cut her food intake and her fat mass, and she lost 16.4 kg."
  },
@@ -1369,7 +1369,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "physio-bioen-onsite"
   ],
   "title": "Breathless after a short effort",
-  "stem": "A 39-year-old man has had exercise intolerance since early childhood, with breathlessness, muscle pain, fatigue and nausea during exertion, and drooping eyelids for over 15 years. His maximal oxygen uptake is about half of normal. A muscle biopsy shows ragged-red fibres, and the activities of complexes I, III and IV of the respiratory chain are reduced to about 17%, 43% and 32% of control values.",
+  "stem": "A 39-year-old man has had exercise intolerance since childhood, with breathlessness, muscle pain, fatigue and nausea during exertion, and drooping eyelids for over 15 years. His maximal oxygen uptake is about half of normal. A muscle biopsy shows ragged-red fibres, and the activities of complexes I, III and IV of the respiratory chain are reduced to about 17%, 43% and 32% of control values.",
   "qs": [
    {
     "q": "Which step of cellular respiration is directly impaired in his muscle, and where does it take place?",

@@ -58,7 +58,7 @@ SINA.vbank = (SINA.vbank || []).concat([
   "lecs": [
    "anat3-ocular-muscles"
   ],
-  "title": "Double vision with a blocked nose",
+  "title": "Double vision with a sinus headache",
   "stem": "A 52-year-old man with bronchial asthma and chronic rhinosinusitis, who has had two previous endoscopic sinus operations, has had double vision for one day that improves when he closes his right eye. He has also had a severe right frontal headache, nasal discharge and facial heaviness for three days. The double vision is present when he looks straight ahead and to the right at near distance. Visual acuity, intraocular pressure and the rest of the cranial nerve examination are normal. CT shows opacification of both sphenoid and both frontal sinuses, with erosion of the front part of the right lateral wall of the sphenoid sinus.",
   "qs": [
    {
@@ -173,7 +173,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "anat3-ocular-muscles"
   ],
   "title": "A headache after a heart test",
-  "stem": "A 65-year-old woman has coronary angiography, and over the next few hours a headache worsens despite painkillers. About 12 hours after the procedure, her left upper eyelid droops, her left eye turns down and out, and her left pupil is dilated, larger than the right. She reports no loss of vision, and confrontation and formal visual field testing are normal. The rest of her neurological examination is normal.",
+  "stem": "A 65-year-old woman has coronary angiography, and over the next few hours a headache worsens despite painkillers. About 12 hours after the procedure, her left upper eyelid droops, her left eye turns down and out, and her left pupil is dilated, larger than the right. She reports no loss of vision, and her visual fields are normal to confrontation. Formal visual field testing later is also normal. The rest of her neurological examination is normal.",
   "qs": [
    {
     "q": "Damage to which fibres explains her dilated left pupil and also fits her other eye findings?",
@@ -235,7 +235,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "anat3-ocular-muscles"
   ],
   "title": "A slightly drooping eyelid",
-  "stem": "A 45-year-old man notices that his right upper eyelid has started to droop slightly. He has no double vision, and the movements of his right eye are full in every direction.",
+  "stem": "A 45-year-old man notices that his right upper eyelid has started to droop slightly, and his right pupil is smaller than the left. He has no double vision, and the movements of his right eye are full in every direction.",
   "qs": [
    {
     "q": "Weakness of which part of the levator palpebrae superioris, with which nerve supply, best explains this?",
@@ -245,10 +245,10 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Its superficial layer, supplied by sympathetic fibres",
      "Its deep layer, the superior tarsal muscle, supplied by sympathetic fibres"
     ],
-    "why": "The levator palpebrae superioris has two supplies: the oculomotor nerve, and sympathetic fibres to its deep layer, the superior tarsal muscle. The oculomotor nerve also supplies the superior, inferior and medial recti and the inferior oblique, so its damage would limit eye movements and cause double vision. A slight droop with full eye movements therefore points to the deep layer and its sympathetic supply.",
+    "why": "The levator palpebrae superioris has two supplies: the oculomotor nerve, and sympathetic fibres to its deep layer, the superior tarsal muscle. The oculomotor nerve also supplies the superior, inferior and medial recti and the inferior oblique, so its damage would limit eye movements and cause double vision. Sympathetic fibres dilate the pupil, so the small pupil on the same side shows that the sympathetic supply to the eye is lost, and the deep layer is the part of the levator that this supply reaches. A slight droop with a small pupil and full eye movements therefore points to the deep layer and its sympathetic supply.",
     "notes": [
      "The superior tarsal muscle is the deep layer, but the slides give its supply as sympathetic fibres, not the oculomotor nerve.",
-     "Damage to the oculomotor nerve would also weaken the superior, inferior and medial recti and the inferior oblique, but his eye movements are full.",
+     "Weakness of the superficial layer would not explain the small pupil, which needs loss of the sympathetic fibres that dilate it. Damage to the oculomotor nerve would also weaken the superior, inferior and medial recti and the inferior oblique, but his eye movements are full.",
      "The sympathetic fibres go to the deep layer, the superior tarsal muscle, not to the superficial layer.",
      ""
     ],
@@ -272,6 +272,16 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/anat3-ocular-muscles/15.jpg",
       "lec": "Anatomy of the eyeball II",
       "n": 15
+     },
+     {
+      "src": "files/slides/anat3-eye-innervation/31.jpg",
+      "lec": "Motor and sensory innervation of the eye and its appendages",
+      "n": 31
+     },
+     {
+      "src": "files/slides/anat3-pns/43.jpg",
+      "lec": "Anatomy of the peripheral nervous system",
+      "n": 43
      }
     ],
     "answer": 3
@@ -331,8 +341,8 @@ SINA.vbank = (SINA.vbank || []).concat([
   "lecs": [
    "anat3-blood-supply-cns"
   ],
-  "title": "Weak arms after lifting a heavy box",
-  "stem": "A 57-year-old man with chronic low back pain felt a sudden neck pain radiating down his arms while lifting a heavy object. His arms became weak and numb, and within hours the weakness spread to his legs, and he developed urinary retention. His blood pressure was 90/50 mm Hg, against a baseline of about 120/80 mm Hg, and grip strength was 1/5 on both sides with hip flexion and extension at 2/5. Pinprick and temperature sensation were impaired at the T3 to T4 level, but vibration and proprioception were preserved.",
+  "title": "Weak arms after lifting something heavy",
+  "stem": "A 57-year-old man with chronic low back pain felt a sudden neck pain radiating down his arms while lifting a heavy object. His arms became weak and numb, and within hours the weakness spread to his legs. His course was later complicated by urinary retention. His blood pressure was 90/50 mm Hg, against a baseline of about 120/80 mm Hg, and grip strength was 1/5 on both sides with hip flexion and extension at 2/5. Pinprick and temperature sensation were impaired at the T3 to T4 level, but vibration and proprioception were preserved.",
   "qs": [
    {
     "q": "Ischaemia in the territory of which artery best explains this pattern of loss and sparing?",
@@ -389,7 +399,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "anat3-blood-supply-cns"
   ],
   "title": "Four weak limbs, legs worst",
-  "stem": "A 45-year-old woman suddenly developed weakness in all four limbs, legs more than arms. Muscle tone was increased in all four limbs, strength was 3/5 at the hips, knees, ankles and shoulders and 4+/5 at the elbows and wrists, and both plantar responses were extensor with brisk reflexes. Sensation, coordination, cranial nerves, speech and higher functions were normal. CT of the head showed no bleed, and MRI of the cervical spine was normal.",
+  "stem": "A 45-year-old woman suddenly developed weakness in all four limbs, legs more than arms. Muscle tone was increased in all four limbs, strength was 3/5 at the hips, knees, ankles and shoulders and 4+/5 at the elbows and wrists, and both plantar responses were extensor with brisk reflexes. Sensation, coordination, cranial nerves, speech and higher functions were normal. CT of the head showed no bleed.",
   "qs": [
    {
     "q": "Infarction in which arterial territory best explains this picture?",
@@ -401,7 +411,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "why": "Increased tone, brisk reflexes and extensor plantars point to an upper motor neuron lesion, and weakness that is worse in the legs points to the leg and foot motor areas. Those areas lie on the medial surface of the frontal and parietal lobes, the territory of the anterior cerebral artery, and each side supplies the opposite leg, so weakness of both legs means both territories are involved. Speech is spared because the speech areas, Broca and Wernicke, lie in middle cerebral territory. Beyond the course: the milder, mainly proximal arm weakness reflects ACA supply of the nearby medial frontal motor cortex, and her normal sensation is not explained by the slides, which give the ACA the leg sensory areas too.",
     "notes": [
-     "The anterior spinal artery also supplies the spinothalamic tracts, so its infarction would cause loss of pain and temperature, and her cervical MRI is normal.",
+     "The anterior spinal artery also supplies the spinothalamic tracts, so its infarction would also cause loss of pain and temperature, but her sensation is normal.",
      "The middle cerebral artery supplies the face, upper limb and speech areas, so its infarction would weaken the arms more than the legs and could disturb speech.",
      "",
      "The basilar artery supplies the brainstem and cerebellum, so its infarction would be expected to disturb cranial nerves or coordination, which are normal."
@@ -602,7 +612,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "why": "The posterior cerebral artery is separated from the superior cerebellar artery by the oculomotor nerve, CN III. This nerve supplies the levator palpebrae superioris, the superior, inferior and medial recti and the inferior oblique, and carries the parasympathetic fibres that constrict the pupil. Its compression leaves a drooping lid and a dilated pupil, and the eye is pulled down and out by the lateral rectus and superior oblique, which still work.",
     "notes": [
-     "An eye that sits high points to a weak superior oblique and the trochlear nerve, which runs beside the posterior cerebral artery lateral to the midbrain, not between it and the superior cerebellar artery.",
+     "An eye that sits high points to a weak superior oblique and the trochlear nerve. The trochlear nerve winds round the side of the midbrain further back, and at the top of the basilar artery the nerve between the origins of these two arteries is the oculomotor nerve. A trochlear palsy would also leave the lid and pupil normal.",
      "A drooping lid with weak elevation fits the superior branch of CN III alone, which supplies the levator and the superior rectus. The nerve trunk between these two arteries carries all its fibres, including those to the pupil, so the pupil would dilate too.",
      "",
      "An eye that cannot turn outward points to the abducens nerve and the lateral rectus. The nerve that runs between these two arteries is the oculomotor nerve."
@@ -668,7 +678,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "why": "The dural venous sinuses drain toward the sigmoid sinus, and the transverse sinus continues directly into it. The sigmoid sinus becomes continuous with the internal jugular vein, which is how venous blood from the brain finally leaves the skull. A clot spreading with the flow would therefore head into the sigmoid sinus and then the internal jugular vein.",
     "notes": [
-     "The cavernous sinus lies at the front of the skull base and drains backward through the petrosal sinuses. The transverse sinus drains into the sigmoid sinus instead.",
+     "The cavernous sinus lies on each side of the body of the sphenoid, in the middle cranial fossa, and drains backward through the petrosal sinuses. The transverse sinus drains into the sigmoid sinus instead.",
      "Neither step is right: the transverse sinus drains into the sigmoid sinus, and the vertebral veins drain the vertebral venous plexus of the spinal cord.",
      "The first step is right, but the sigmoid sinus continues as the internal jugular vein. The vertebral veins receive the vertebral venous plexus that drains the spinal cord.",
      ""
@@ -698,6 +708,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/anat3-blood-supply-cns/38.jpg",
       "lec": "Blood supply of the central nervous system",
       "n": 38
+     },
+     {
+      "src": "files/slides/anat3-sinuses/22.jpg",
+      "lec": "Nose and paranasal sinuses",
+      "n": 22
      }
     ],
     "answer": 3

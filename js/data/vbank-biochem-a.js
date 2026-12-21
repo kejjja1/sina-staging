@@ -64,7 +64,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "biochem-preanalytical"
   ],
   "title": "Low sugar without symptoms",
-  "stem": "A 53-year-old woman with homozygous sickle cell disease is referred because routine fasting venous blood tests over the past year have shown glucose between 2.6 and 3.4 mmol/L. She has never had symptoms of low blood sugar, she does not have diabetes and she takes no glucose-lowering drug. Her reticulocyte count has been markedly raised, up to 401.5 × 10⁹/L (reference 22 to 92). Twice daily fingerstick glucose at home for two weeks ranges from 3.9 to 5.1 mmol/L.",
+  "stem": "A 53-year-old woman with homozygous sickle cell disease is referred because routine fasting venous blood tests over the past year have shown glucose between 2.6 and 3.4 mmol/L. She has never had symptoms of low blood sugar, she does not have diabetes and she takes no glucose-lowering drug. In those earlier venous samples, taken before her exchange transfusions, her reticulocyte count was as high as 401.5 × 10⁹/L (reference 22 to 92). Twice daily fingerstick glucose at home for two weeks ranges from 3.9 to 5.1 mmol/L.",
   "qs": [
    {
     "q": "What best explains the low venous results, and how should her glucose be measured?",
@@ -120,7 +120,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Artifactual hypoglycemia in a patient with sickle cell anemia",
    "j": "Wang LR et al. CMAJ, 2021",
    "pub": "CMAJ, 2021",
-   "u": "https://pubmed.ncbi.nlm.nih.gov/34725113/"
+   "u": "https://www.cmaj.ca/content/193/43/E1660"
   },
   "dx": "Artifactual hypoglycaemia: reticulocytes in the sample tube consumed glucose before analysis, at the peak of her reticulocytosis. Capillary, rapid blood gas and fluoride tube glucose were normal, and no further tests were needed."
  },
@@ -193,7 +193,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "biochem-preanalytical"
   ],
   "title": "A sprint to beat the opening hours",
-  "stem": "A 25-year-old man with no complaints has a routine blood test before joining a sports club. He trained hard at football the evening before. This morning he had a light breakfast, then ran most of the way to the laboratory so as not to miss its opening hours. He says he is nervous about needles, and the nurse needs a second attempt, with the tourniquet on, to find a vein a few minutes after he arrives. His creatine kinase comes back clearly above the upper limit of normal, while his other results are close to normal.",
+  "stem": "A 25-year-old man with no complaints has a routine blood test before joining a sports club. This morning he had a light breakfast, then ran most of the way to the laboratory so as not to miss its opening hours. He says he is nervous about needles, and the nurse needs a second attempt, with the tourniquet on, to find a vein a few minutes after he arrives. His creatine kinase comes back at about three times the upper limit of normal, while his other results are close to normal.",
   "qs": [
    {
     "q": "What best explains his result, and what should he be told?",
@@ -203,7 +203,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "His exercise raised a muscle enzyme, so repeat it after 12 hours of rest",
      "Not fasting raised a muscle enzyme, so repeat it after an 8 hour fast"
     ],
-    "why": "Creatine kinase is a muscle enzyme, and the course shows it multiplied by about 4 after a jog. Even moderate exercise, such as running to the laboratory, changes some results, so the patient must be told to rest 12 hours after physical activity before sampling, and his hard training the evening before adds to it. A rise of this size is far beyond the 10 percent or so that a tourniquet can cause.",
+    "why": "Creatine kinase is a muscle enzyme, and the course shows it multiplied by about 4 after a jog. Even moderate exercise, such as running to the laboratory, changes some results, so the patient must be told to rest 12 hours after physical activity before sampling. A rise of this size is far beyond the 10 percent or so that a tourniquet can cause.",
     "notes": [
      "The course links stress to hormones such as prolactin, adrenaline and cortisol, not to the muscle enzyme creatine kinase.",
      "A badly applied tourniquet raises results by up to about 10 percent, far from a rise of this size after exercise.",
@@ -811,7 +811,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "pub": "BMC Nephrology, 2017",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5351264"
   },
-  "dx": "Normal creatinine with raised cystatin C in a very old, underweight woman, so creatinine based equations overestimated her kidney function. Her estimates ranged across CKD stages 2 to 4, and no measured GFR was done."
+  "dx": "Normal creatinine with raised cystatin C in a very old, underweight woman, so creatinine based equations overestimated her kidney function. Her estimates ranged from 34 to 128 mL/min/1.73 m² depending on the equation, and no measured GFR was done."
  },
  {
   "id": "biochem-v-potassium-heart-block",
@@ -973,7 +973,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "why": "Troponins are structural proteins of the myocyte contractile system, and cardiac troponin I is a myocardium specific isoform, so his result reflects heart muscle damage. The course lists troponin rises outside acute coronary syndrome, in non-ischaemic attacks of the myocardium such as myocarditis and in other heart diseases such as pericarditis. His positional pain, rub and MRI pattern fit myopericarditis after a viral illness, and MRI excluded ischaemic heart disease.",
     "notes": [
      "Troponin I has three tissue specific isoforms, and cardiac troponin I is specific to the myocardium.",
-     "Troponins are structural proteins of the heart muscle. The acute phase protein in the course is CRP, made by the liver.",
+     "Troponins are structural proteins of the heart muscle, not acute phase proteins. The acute phase marker of the cardiac lecture is CRP, made by the liver.",
      "",
      "Troponin C is a single isoform shared by all striated muscles, so the course says it is of no interest in cardiology. His test measured troponin I."
     ],
@@ -1111,7 +1111,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "biochem-cardiac"
   ],
   "title": "A CRP that never quite settled",
-  "stem": "A 55-year-old man had a chest infection that was treated and fully resolved more than two months ago. At a check-up he feels well and has no sign of infection. An ultrasensitive CRP assay finds a CRP between 6 and 10 mg/l, and the same low value is found again a month later.",
+  "stem": "A 55-year-old man had a chest infection that was treated and fully resolved more than two months ago. At a routine check-up he feels well. An ultrasensitive CRP assay finds a CRP between 6 and 10 mg/l, and the same low value is found again a month later.",
   "qs": [
    {
     "q": "How should this persistent low CRP be interpreted?",
@@ -1119,14 +1119,14 @@ SINA.vbank = (SINA.vbank || []).concat([
      "As the residue of his treated infection",
      "As a normal value needing no further thought",
      "As a marker of his cardiovascular risk",
-     "As a sign of a recent myocardial infarction"
+     "As an early sign of a new acute infection"
     ],
     "why": "CRP is an acute phase protein made by the liver under interleukin 6, and after an inflammatory episode it returns to normal, below 6 mg/l, within about a week. A low CRP that persists, below 10 mg/l, beyond the end of an inflammatory reaction reflects dull, persistent inflammation and is read as a cardiovascular risk. Only the ultrasensitive assay measures such low values precisely, and their exact level grades the risk.",
     "notes": [
      "CRP rises 6 to 7 hours after inflammation starts, peaks at 48 to 72 hours and returns to normal after about a week. Two months after a resolved infection, that infection no longer explains it.",
      "A normal CRP is below 6 mg/l after inflammation settles. A persistent value between 6 and 10 mg/l is a prognostic marker worth knowing.",
      "",
-     "Infarction is diagnosed with troponins, together with chest pain and an abnormal ECG. He has no symptoms."
+     "In an acute inflammation CRP rises 6 to 7 hours after the start, peaks at 48 to 72 hours and returns to normal after about a week. A value unchanged a month apart does not follow this acute course."
     ],
     "slides": [
      {
@@ -1230,15 +1230,15 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "How should the extra peak be interpreted?",
     "options": [
-     "A hereditary bisalbumin, with serious consequences",
-     "A hereditary bisalbumin, expected to be temporary",
-     "An acquired bisalbumin, expected to be temporary",
+     "A hereditary bisalbumin, two forms of albumin in her blood",
+     "Haemoglobin from a haemolysed sample, read as an extra band",
+     "An acquired bisalbumin, two forms of albumin in her blood",
      "A monoclonal immunoglobulin, needing immunofixation"
     ],
     "why": "A split albumin peak is a bisalbuminaemia, two albumins of different structure in the blood. The course says the hereditary form is permanent on every PEP with no clinical consequence, while the acquired form appears only temporarily, for example with beta-lactams in renal insufficiency. Her peak was already fading on the repeat test, in a nephrotic syndrome, so the authors called it a transient bisalbuminaemia. They found no causative drug in their patients and suspected the nephrotic syndrome itself.",
     "notes": [
-     "Hereditary bisalbuminaemia has no clinical consequences in the course.",
-     "Hereditary bisalbuminaemia is permanent and appears on every PEP. A peak that fades on repeat testing is acquired.",
+     "The course says hereditary bisalbuminaemia is permanent, present on all the PEPs. A peak that is already less prominent on a repeat test points to an acquired form.",
+     "The course says haemoglobin from a haemolysed sample shows as an extra band that splits the alpha 2 globulin fraction, not the albumin peak.",
      "",
      "A monoclonal immunoglobulin gives a narrow peak in the gamma globulin zone, not beside the albumin band. Immunofixation was negative here."
     ],
@@ -1257,6 +1257,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/biochem-spe/27.jpg",
       "lec": "Serum protein electrophoresis",
       "n": 27
+     },
+     {
+      "src": "files/slides/biochem-spe/19.jpg",
+      "lec": "Serum protein electrophoresis",
+      "n": 19
      }
     ],
     "answer": 2
@@ -1266,7 +1271,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Stepwise Interpretation of Albumin Fraction Abnormalities on Serum Protein Capillary Electrophoresis in Nephrotic Syndrome: A Case Series",
    "j": "Yurt EF et al. Iranian Journal of Kidney Diseases, 2026",
    "pub": "the Iranian Journal of Kidney Diseases, 2026",
-   "u": "https://ijkd.org/index.php/ijkd/article/download/9386/1903/44913"
+   "u": "https://ijkd.org/index.php/ijkd/article/view/9386"
   },
   "dx": "Nephrotic syndrome with a transient bisalbuminaemia on capillary electrophoresis. Serum and urine immunofixation were negative, and the exact mechanism was unclear."
  },
@@ -1394,16 +1399,16 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "Which syndrome does this profile point to, and which protein raises the alpha 2 band?",
     "options": [
      "Nephrotic syndrome, with a rise in alpha-2 macroglobulin",
-     "Nephrotic syndrome, with a rise in alpha-1 antitrypsin",
+     "Nephrotic syndrome, with a rise in transferrin",
      "Acute inflammation, with a rise in alpha-2 macroglobulin",
-     "Acute inflammation, with a rise in alpha-1 antitrypsin"
+     "Acute inflammation, with a rise in transferrin"
     ],
     "why": "Massive proteinuria with a very low albumin is a nephrotic syndrome, a glomerular lesion letting proteins pass into the urine. On PEP the course shows a collapsed albumin with a large alpha 2 band from increased alpha-2 macroglobulin. An inflammatory syndrome also raises alpha 2, but usually together with alpha 1, which is normal here.",
     "notes": [
      "",
-     "Nephrotic syndrome is right, but alpha-1 antitrypsin migrates in the alpha 1 zone, which is normal here. The course attributes the alpha 2 rise to alpha-2 macroglobulin.",
+     "Nephrotic syndrome is right, but transferrin migrates in the beta zone, not the alpha 2 zone. The course attributes the alpha 2 rise to alpha-2 macroglobulin.",
      "Acute inflammation raises alpha 2 together with alpha 1, which is normal here, and it does not cause massive proteinuria.",
-     "Alpha-1 antitrypsin sits in the alpha 1 zone, which is normal here, and an inflammatory syndrome does not explain massive proteinuria with a collapsed albumin."
+     "Transferrin migrates in the beta zone, not the alpha 2 zone, and an inflammatory syndrome raises alpha 2 together with alpha 1, which is normal here. It does not explain massive proteinuria with a collapsed albumin either."
     ],
     "slides": [
      {

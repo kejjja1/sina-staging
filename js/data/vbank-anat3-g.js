@@ -14,14 +14,14 @@ SINA.vbank = (SINA.vbank || []).concat([
     "options": [
      "Facial vein",
      "Retromandibular vein",
-     "Facial artery",
+     "Superficial temporal vein",
      "External jugular vein"
     ],
     "why": "Distended orbital veins and swelling of both eyes point to infection spreading through veins into the cavernous sinus. The upper lip drains through the superior labial vein into the facial vein, which begins at the medial angle of the eye as the angular vein and is connected through the ophthalmic veins with the cavernous sinus. This is why a boil above the upper lip can reach the brain.",
     "notes": [
      "",
      "The retromandibular vein is formed by the superficial temporal and maxillary veins and drains backward toward the neck. It does not drain the upper lip toward the orbit.",
-     "The facial artery supplies the lip, but arterial blood flows toward the face, away from the heart. The orbital findings here are distended veins, which point to a venous route.",
+     "The superficial temporal vein follows the superficial temporal artery and the auriculotemporal nerve down into the parotid gland, where it joins the maxillary vein to form the retromandibular vein. It does not drain the upper lip.",
      "The external jugular vein forms behind the angle of the jaw and descends across the sternocleidomastoid, away from the face. It has no route to the orbit."
     ],
     "slides": [
@@ -39,6 +39,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/anat3-blood-supply/38.jpg",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 38
+     },
+     {
+      "src": "files/slides/anat3-blood-supply/39.jpg",
+      "lec": "Blood supply of the facio-maxillary region",
+      "n": 39
      },
      {
       "src": "files/slides/anat3-blood-supply/41.jpg",
@@ -347,19 +352,19 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 36-year-old woman fell from a bicycle and hit the left side of her face. She developed pain and swelling over the left zygomatic region and persistent numbness of the left nasal ala, upper lip, upper gingiva and infraorbital region, without visual impairment or restricted mouth opening. A CT scan with three-dimensional reconstruction shows fractures of the left lateral orbital wall, the anterior and posterior walls of the left maxillary sinus, the left zygomatic bone and the zygomatic arch.",
   "qs": [
    {
-    "q": "The lateral orbital wall fracture involves which process of the zygomatic bone, and which bone does that process meet?",
+    "q": "The lateral orbital wall fracture runs through which bony process?",
     "options": [
-     "The temporal process, which meets the frontal bone",
-     "The frontal process, which meets the frontal bone",
-     "The temporal process, which meets the temporal bone",
-     "The frontal process, which meets the temporal bone"
+     "Maxillary process of the zygomatic bone",
+     "Frontal process of the zygomatic bone",
+     "Zygomatic process of the maxilla",
+     "Temporal process of the zygomatic bone"
     ],
-    "why": "The zygomatic bone has processes that reach toward each bone it meets. Its frontal process forms the lateral orbital wall and articulates with the frontal bone at the frontozygomatic suture, while its temporal process forms the zygomatic arch with the temporal bone. So a lateral orbital wall break in a zygomaticomaxillary complex fracture runs through the frontal process.",
+    "why": "The zygomatic bone has processes that reach toward each bone it meets. Its frontal process forms the lateral orbital wall and articulates with the frontal bone at the frontozygomatic suture, its maxillary process joins the maxilla at the infraorbital rim, and its temporal process meets the zygomatic process of the temporal bone to form the zygomatic arch. So a lateral orbital wall break in a zygomaticomaxillary complex fracture runs through the frontal process.",
     "notes": [
-     "The temporal process forms the zygomatic arch, not the lateral orbital wall, and it meets the temporal bone.",
+     "The maxillary process joins the maxilla to form the infraorbital rim and part of the floor of the orbit, not the lateral wall.",
      "",
-     "The temporal process and the temporal bone form the zygomatic arch, which is a separate fracture here, not the lateral orbital wall.",
-     "The frontal process does form the lateral orbital wall, but it meets the frontal bone at the frontozygomatic suture, not the temporal bone."
+     "The zygomatic process of the maxilla joins the maxillary process of the zygomatic bone below the orbit. It does not form the lateral orbital wall.",
+     "The temporal process of the zygomatic bone forms the zygomatic arch with the temporal bone, not the lateral orbital wall."
     ],
     "slides": [
      {
@@ -371,6 +376,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/anat3-face-osteology/21.jpg",
       "lec": "Osteology of the face",
       "n": 21
+     },
+     {
+      "src": "files/slides/anat3-face-osteology/22.jpg",
+      "lec": "Osteology of the face",
+      "n": 22
      }
     ],
     "answer": 1
@@ -397,15 +407,15 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "The defect lies in a plate of which bone, and which nerve fibres normally pass through that plate?",
     "options": [
-     "Sphenoid bone, optic nerve fibres",
-     "Ethmoid bone, optic nerve fibres",
+     "Sphenoid bone, sphenopalatine nerve fibres",
+     "Ethmoid bone, sphenopalatine nerve fibres",
      "Ethmoid bone, olfactory nerve fibres",
      "Sphenoid bone, olfactory nerve fibres"
     ],
     "why": "The superior part of the roof of the nasal cavity is formed by the ethmoid bone, through its cribriform plate. Olfactory nerve fibres from the nasal cavity pierce the cribriform plate to reach the brain, so a break in that thin plate can open a path between the cranial cavity and the nose. In this patient the defect was in the right cribriform plate.",
     "notes": [
-     "The optic canal lies in the sphenoid, but it opens into the orbit, not into the roof of the nasal cavity.",
-     "The ethmoid is the right bone, but the optic nerve leaves the orbit through the optic canal of the sphenoid, not through the nasal roof.",
+     "The sphenoid forms only the posterior part of the roof, and the sphenopalatine nerve, a sensory branch of the maxillary nerve, reaches the nasal cavity through the sphenopalatine foramen in the lateral wall, not through the roof.",
+     "The ethmoid is the right bone, but the sphenopalatine nerve is a sensory branch of the maxillary nerve, V2. It reaches the nasal cavity from the side, through the sphenopalatine foramen in the lateral wall, not through the roof.",
      "",
      "The sphenoid forms the posterior part of the roof, above the sphenoidal sinus. The plate pierced by olfactory fibres belongs to the ethmoid."
     ],
@@ -424,6 +434,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/anat3-nasal-cavity/14.jpg",
       "lec": "Anatomy of the nasal cavity",
       "n": 14
+     },
+     {
+      "src": "files/slides/anat3-nasal-cavity/21.jpg",
+      "lec": "Anatomy of the nasal cavity",
+      "n": 21
      },
      {
       "src": "files/slides/anat3-nasal-cavity/39.jpg",
@@ -501,21 +516,21 @@ SINA.vbank = (SINA.vbank || []).concat([
    "anat3-facial-muscles"
   ],
   "title": "Food stuck in one cheek",
-  "stem": "A 40-year-old man had a deep cut across the middle of his right cheek from broken glass. Since it healed, food collects between his right cheek and his teeth when he chews, and air escapes on the right when he tries to puff out his cheeks and blow. He can close his right eye tightly, and he can pull down his lower lip normally.",
+  "stem": "A 40-year-old man had a deep laceration on the right side of his face from broken glass. Since it healed, food collects in the right side of his mouth outside the teeth when he chews, and air escapes on the right when he tries to blow out a candle. He can wrinkle his forehead, close his right eye tightly and pull down his lower lip normally.",
   "qs": [
    {
     "q": "Which nerve branch was most likely cut?",
     "options": [
      "Zygomatic branch of the facial nerve",
      "Marginal mandibular branch of the facial nerve",
-     "Cervical branch of the facial nerve",
+     "Temporal branch of the facial nerve",
      "Buccal branch of the facial nerve"
     ],
-    "why": "Food that stays in the cheek and air that cannot be blown out mean the cheek wall can no longer be pressed against the teeth. That is the buccinator, the muscle of the cheek, which compresses the cheeks during chewing and expels air as in blowing a trumpet. The buccinator is supplied by the buccal branches of the facial nerve, which cross the middle of the cheek.",
+    "why": "Food that stays in the cheek and air that cannot be blown out mean the cheek wall can no longer be pressed against the teeth. That is the buccinator, the muscle of the cheek, which compresses the cheeks during chewing and expels air as in blowing a trumpet. The buccinator is supplied by the buccal branches of the facial nerve, which run forward across the cheek.",
     "notes": [
      "The zygomatic branches supply orbicularis oculi, and he can still close his right eye tightly.",
      "The marginal mandibular branch supplies depressor labii inferioris and depressor anguli oris, and he can still pull down his lower lip.",
-     "The cervical branch supplies the platysma in the neck, not the muscle of the cheek.",
+     "The temporal branches supply frontalis, orbicularis oculi and corrugator supercilii, and he can still wrinkle his forehead and close his eye.",
      ""
     ],
     "slides": [
@@ -600,17 +615,17 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "Which feature of the course of the damaged nerve explains why this lesion affected it?",
     "options": [
-     "It leaves the vagus below the aortic arch and climbs between the arch and trachea",
-     "It leaves the vagus above the aortic arch and passes in front of the arch to the larynx",
-     "It passes in front of the inferior thyroid artery branches beside the gland",
-     "It leaves the vagus at the subclavian artery and slowly climbs to the oesophageal angle"
+     "It leaves the vagus below the aortic arch and climbs between the arch and the trachea",
+     "It leaves the vagus at the subclavian artery and climbs in front of the arch",
+     "It leaves the vagus at the subclavian artery and climbs between the arch and the trachea",
+     "It leaves the vagus below the aortic arch and climbs in front of the arch"
     ],
     "why": "A single paralysed cord in the paramedian position is the sign of a unilateral recurrent laryngeal nerve lesion, here on the left. The left inferior laryngeal nerve arises from the vagus below the aortic arch and has a mediastinal course between the arch and the trachea, so an aneurysm of the arch can stretch or compress it. The right nerve arises higher, at the right subclavian artery, which is why it was spared.",
     "notes": [
      "",
-     "The left inferior laryngeal nerve arises below the aortic arch, not above it, and its mediastinal course runs between the arch and the trachea, not in front of the arch.",
-     "Passing in front of the inferior thyroid artery branches is a feature of the right nerve in the neck. It does not bring the nerve near the aortic arch.",
-     "This is the course of the right inferior laryngeal nerve, which arises in the neck at the subclavian artery and never comes near the aortic arch."
+     "Both parts describe the wrong nerve. The right nerve arises at the subclavian artery, and the left nerve runs between the arch and the trachea.",
+     "Arising at the subclavian artery is the right nerve. The left nerve arises below the aortic arch.",
+     "The left nerve does arise below the aortic arch, but its mediastinal course runs between the arch and the trachea, not in front of the arch."
     ],
     "slides": [
      {
@@ -804,8 +819,8 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "why": "A triangle bounded by the greater cornu of the hyoid, the posterior belly of the digastric and the posterior border of the hyoglossus is Beclard's triangle. Its contents are the lingual artery and the hypoglossal nerve, so the nerve must be found and protected before the artery is tied. This triangle also helps in ligating the external carotid artery.",
     "notes": [
-     "The glossopharyngeal nerve is not among the contents the article gives for Beclard's triangle, which are the lingual artery and the hypoglossal nerve.",
-     "The article lists the lingual artery and the hypoglossal nerve as the contents of this triangle. The lingual nerve is not among them.",
+     "The glossopharyngeal nerve is not among the contents the lecture gives for Beclard's triangle, which are the lingual artery and the hypoglossal nerve.",
+     "The lecture lists the lingual artery and the hypoglossal nerve as the contents of this triangle. The lingual nerve is not among them.",
      "The vagus nerve runs in the carotid sheath with the internal jugular vein and carotid artery, not in Beclard's triangle.",
      ""
     ],
@@ -830,7 +845,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "anat3-nasal-cavity"
   ],
   "title": "Hearing loss after every flight",
-  "stem": "A 29-year-old woman who often travels by air has had hearing impairment in both ears for six months, starting after a flight, with tinnitus. She has no ear pain, ear discharge, nasal blockage, nasal discharge or nosebleeds. Both tympanic membranes are dull with loss of the light reflex, tuning fork tests show conductive hearing loss on both sides, and tympanometry gives type B curves on both sides. Decongestants and the Valsalva manoeuvre do not help, and CT shows isodense lesions in both lateral recesses of the nasopharynx.",
+  "stem": "A 29-year-old woman who often travels by air has had hearing impairment in both ears for six months, starting after a flight, with tinnitus. She has no ear pain, ear discharge, nasal discharge or nosebleeds. Both tympanic membranes are dull with loss of the light reflex, tuning fork tests show conductive hearing loss on both sides, and tympanometry gives type B curves on both sides. Decongestants and the Valsalva manoeuvre do not help, and CT shows isodense lesions in both lateral recesses of the nasopharynx.",
   "qs": [
    {
     "q": "Blockage of which openings best explains her ear findings?",
@@ -838,13 +853,13 @@ SINA.vbank = (SINA.vbank || []).concat([
      "The choanae, the posterior openings of the nose",
      "The internal acoustic meatus on each side",
      "The aditus ad antrum of each middle ear",
-     "The pharyngeal openings of the auditory tubes"
+     "The openings of the auditory tubes on each side"
     ],
     "why": "Dull eardrums with a conductive hearing loss on both sides mean the middle ears are not being ventilated or drained. The auditory tube connects the nasopharynx with the middle ear, opening in the nasopharynx just below the torus tubarius, and it keeps air pressure equal on both sides of the eardrum and drains the middle ear. Masses in the nasopharynx beside these openings blocked both tubes. Biopsy showed nasopharyngeal carcinoma.",
     "notes": [
-     "The choanae lead from the nasal cavity into the nasopharynx. Blocking them would cause nasal obstruction, which she does not have, and they do not ventilate the middle ear.",
-     "The internal acoustic meatus carries the vestibulocochlear nerve to the inner ear. Its blockage would not leave the eardrums dull, and the lesions here are in the nasopharynx.",
-     "The aditus ad antrum links the tympanic cavity to the mastoid antrum and air cells behind it. It does not connect the middle ear with the nasopharynx, where the lesions are.",
+     "The choanae lead from the nasal cavity into the nasopharynx. They carry air through the nose and do not ventilate or drain the middle ear.",
+     "The internal acoustic meatus carries the vestibulocochlear nerve to the inner ear. It plays no part in ventilating the middle ear, so its blockage would not leave the eardrums dull.",
+     "The aditus ad antrum links the tympanic cavity to the mastoid antrum and air cells behind it. It does not equalise the pressure across the eardrum, which is the role of the auditory tube.",
      ""
     ],
     "slides": [

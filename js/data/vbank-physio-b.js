@@ -49,6 +49,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/physio-pain/49.jpg",
       "lec": "Physiology of pain",
       "n": 49
+     },
+     {
+      "src": "files/slides/physio-pain/34.jpg",
+      "lec": "Physiology of pain",
+      "n": 34
      }
     ],
     "answer": 0
@@ -58,7 +63,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Phantom Arm Pain and Tinnitus in a Patient with ST-Segment Elevation Myocardial Infarction: A Case Report",
    "j": "Porter J et al. Clinical Practice and Cases in Emergency Medicine, 2025",
    "pub": "Clinical Practice and Cases in Emergency Medicine, 2025",
-   "u": "https://journalpub.escholarship.org/uciem_cpcem/article/47095/galley/48084/download"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12890351/"
   },
   "dx": "Inferior ST elevation myocardial infarction from a 100% occlusion of the distal right coronary artery, treated with two drug-eluting stents. The authors attribute arm pain in heart attack to convergence of cardiac and somatic inputs. Phantom limb mechanisms are beyond the course."
  },
@@ -141,21 +146,21 @@ SINA.vbank = (SINA.vbank || []).concat([
    "physio-pain"
   ],
   "title": "Burning hands after cooking",
-  "stem": "A 34-year-old woman chops home-grown chili peppers, the first time she has had hand contact with them. A couple of hours after preparing the meal she develops a strong burning sensation spreading from her fingers over both hands, stronger in her dominant right hand and worst in the thumbs and index fingers, which she rates 7 out of 10. Her hands show no redness, abrasions or other skin injury. She repeatedly washes her hands with cold water and mild soap, and the burning stops after several hours.",
+  "stem": "A 34-year-old woman chops home-grown chili peppers, the first time she has had hand contact with them. A couple of hours after preparing the meal she develops a strong burning sensation spreading from her fingers over both hands, stronger in her dominant right hand and worst in the thumbs and index fingers, which she rates 7 out of 10. Her hands show no redness, abrasions or other skin injury. She repeatedly washes her hands with water and mild soap, and the burning stops after several hours.",
   "qs": [
    {
     "q": "The receptor producing her burning also responds to which other stimulus?",
     "options": [
      "Moderate heat of about 45°C",
      "Light touch of the skin",
-     "Strong heat of about 52°C",
+     "Gentle cooling of the skin",
      "Intense pressure on the skin"
     ],
-    "why": "Capsaicin, the ingredient in chili peppers responsible for their burning sensation, activates the vanilloid receptor TRPV1. The lecture states that TRPV1 is found in C and Aδ fibres and is activated by moderate heat of about 45°C as well as by capsaicin, which is why it answers the question about sensing hot water. So the same receptor that signals hot water is being opened chemically in her skin, with no actual injury.",
+    "why": "Capsaicin, the ingredient in chili peppers responsible for their burning sensation, activates the vanilloid receptor TRPV1. The lecture states that TRPV1 is found in C and Aδ fibres and is activated by moderate heat of about 45°C as well as by capsaicin, and the lecture's question on which receptor senses hot water gives TRPV1 as the answer. So the same receptor that signals hot water is being opened chemically in her skin, with no actual injury.",
     "notes": [
      "",
      "Light touch is carried by large Aβ fibres from tactile receptors, not by a capsaicin receptor. Aβ input tends to reduce pain transmission.",
-     "Heat of about 52°C activates TRPV2, a different receptor of the TRP family. The lecture says TRPV2 is not sensitive to capsaicin and is found in Aδ fibres.",
+     "The lecture places innocuous cold or cool receptors on the endings of Aδ and C fibres. TRPV1, the capsaicin receptor, is activated by heat, not by cooling.",
      "Strong pressure excites mechanical and polymodal nociceptors, but TRPV1, the capsaicin receptor, is a heat receptor, not a pressure receptor."
     ],
     "slides": [
@@ -173,6 +178,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/physio-pain/55.jpg",
       "lec": "Physiology of pain",
       "n": 55
+     },
+     {
+      "src": "files/slides/physio-pain/16.jpg",
+      "lec": "Physiology of pain",
+      "n": 16
      }
     ],
     "answer": 0
@@ -265,7 +275,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "",
      "The lecture says nociceptor activation is location dependent: skin responds to cutting but the viscera do not. Its stimuli for visceral pain are ischaemia, chemical damage, spasm, distension and stretching.",
      "The insensitive viscera are the liver parenchyma, the lung alveoli and the brain. A distended hollow viscus is a classic source of visceral pain.",
-     "Aδ fibres carry fast sharp pain from the skin, and their neospinothalamic pathway localises well. Visceral pain from the abdomen travels in C fibres."
+     "The lecture states that essentially all visceral pain from the abdomen travels in small C fibres. Aδ fibres carry fast pain, mainly mechanical and acute thermal pain."
     ],
     "slides": [
      {
@@ -292,6 +302,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/physio-pain/44.jpg",
       "lec": "Physiology of pain",
       "n": 44
+     },
+     {
+      "src": "files/slides/physio-pain/27.jpg",
+      "lec": "Physiology of pain",
+      "n": 27
      }
     ],
     "answer": 0
@@ -303,7 +318,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "pub": "BMJ Case Reports, 2013",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3702783"
   },
-  "dx": "Sigmoid volvulus, confirmed on CT, with a closed loop at the rectosigmoid junction on colonoscopy. He later needed a sigmoid resection. The twisting of the colon and its treatment are beyond the course."
+  "dx": "Sigmoid volvulus, suggested on CT and seen as a closed loop at the rectosigmoid junction on colonoscopy. He later needed a sigmoid resection. The twisting of the colon and its treatment are beyond the course."
  },
  {
   "id": "physio-v-rubbed-shin",
@@ -363,7 +378,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "physio-stress"
   ],
   "title": "Watching her husband collapse",
-  "stem": "A 60-year-old woman with a history of anxiety watches her husband fall flat on his face. Emergency services advise her to start CPR, but she cannot turn him over because of his morbid obesity, and he is pronounced dead at the scene. She develops sudden 10/10 chest pain radiating to her back, with tearfulness and worsening anxiety. Echocardiography shows an ejection fraction of 40 to 45% with apical akinesis.",
+  "stem": "A 60-year-old woman with a history of anxiety watches her husband fall flat on his face. Emergency services advise her to start CPR, but she cannot turn him over because of his morbid obesity. While paramedics try to revive him, she develops sudden 10/10 chest pain radiating to her back, with tearfulness and worsening anxiety, and he is pronounced dead at the scene. Echocardiography shows an ejection fraction of 40 to 45% with apical akinesis.",
   "qs": [
    {
     "q": "How is the stressor she faced best classified, and how does her autonomic balance shift?",
@@ -378,7 +393,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "A physical stressor is an actual disturbance of physiology, and acute stress lowers parasympathetic activity rather than raising it.",
      "",
      "The classification is right, but in acute stress the parasympathetic system is typically diminished, not raised.",
-     "A physical stressor is an actual disturbance of physiology, such as haemorrhage or infection. What struck her was witnessing a death, a psychological threat."
+     "A physical stressor is an actual disturbance of physiology, such as haemorrhage or infection. What struck her was watching her husband collapse and die, a psychological threat."
     ],
     "slides": [
      {
@@ -520,7 +535,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "pub": "BMJ Case Reports, 2015",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4600789"
   },
-  "dx": "Secondary adrenal insufficiency after budesonide was stopped without tapering, with ACTH below 5 ng/L. He improved quickly on intravenous hydrocortisone and then prednisolone. Budesonide and the recent events that may have precipitated the crisis are beyond the course."
+  "dx": "Secondary adrenal insufficiency after budesonide was stopped without tapering, with ACTH below 5 ng/L. He was given intravenous hydrocortisone and then prednisolone maintenance, on which he quickly felt better. Budesonide and the recent events that may have precipitated the crisis are beyond the course."
  },
  {
   "id": "physio-v-cushing-memory",
@@ -529,7 +544,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "physio-stress"
   ],
   "title": "Ten years of fading memory",
-  "stem": "A 59-year-old woman, previously independent and working in the family business, has had about 10 years of social withdrawal, inattentiveness and progressive memory impairment, with emotional lability, depressive symptoms and insomnia. Her 08:00 serum cortisol is 768 nmol/L, above the reference range of 155 to 599, and the source is traced to a 2 mm ACTH-secreting pituitary microadenoma. After the adenoma is removed, her language and verbal fluency are fully restored within 17 months, and her MMSE score rises from 24 to 30 out of 30.",
+  "stem": "A 59-year-old woman, previously independent and working in the family business, has had about 10 years of social withdrawal, inattentiveness and progressive memory impairment, with emotional lability, depressive symptoms and insomnia. Her 08:00 serum cortisol is 768 nmol/L, above the reference range of 155 to 599, and the source is traced to a 2 mm ACTH-secreting pituitary microadenoma. After the adenoma is removed, her language and verbal fluency are fully restored within 17 months, and at a later test, more than two years after surgery, her MMSE score is 30 out of 30, up from 24.",
   "qs": [
    {
     "q": "Which effect taught in the lecture best links her excess cortisol to her memory loss?",
@@ -629,7 +644,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    }
   ],
   "source": {
-   "t": "Horner Syndrome",
+   "t": "Horner syndrome due to ipsilateral internal carotid artery dissection",
    "j": "Wole B et al. EyeRounds.org, University of Iowa, 2020",
    "pub": "EyeRounds.org, 2020",
    "u": "https://webeye.ophth.uiowa.edu/eyeforum/cases/305-Horner_Syndrome.htm"
@@ -964,7 +979,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "physio-vestibular"
   ],
   "title": "Vertigo after a cannon blast",
-  "stem": "A 37-year-old woman with recurrent migraine is standing about 30 feet from a cannon at a Civil War re-enactment when it fires, and she has sudden dizziness and some headache. Over the next 4 days she has brief episodes of vertigo whenever she moves her head or rolls over. The Dix-Hallpike positioning test is positive to the left, and her doctor diagnoses displaced otoconia in her left posterior semicircular canal.",
+  "stem": "A 37-year-old woman with recurrent migraine is standing about 30 feet from a cannon at a Civil War re-enactment when it fires, and she has sudden dizziness and some headache. Over the next 4 days she has brief episodes of vertigo whenever she moves her head or rolls over. The Dix-Hallpike positioning test is positive to the left, and her doctor diagnoses benign paroxysmal positional vertigo of her left posterior semicircular canal, a condition in which otoconia have come loose into the canal.",
   "qs": [
    {
     "q": "How can otoconia lodged in a semicircular canal make it respond to changes in head position?",
@@ -1245,7 +1260,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "why": "The lecture describes an attenuation reflex: with loud sound the tensor tympani and stapedius contract, the ossicular chain stiffens and the sound is damped. Without it, loud sounds reach the cochlea undamped and feel uncomfortably loud. That the stapedius is supplied by the facial nerve, which links his palsy to the reflex, is beyond this lecture.",
     "notes": [
-     "Outer hair cells amplify and sharpen the signal, so losing them would reduce hearing rather than make sounds too loud.",
+     "Outer hair cells amplify and sharpen the response of the cochlea, so losing them would make quiet sounds harder to hear, but his hearing is otherwise normal.",
      "",
      "Impedance matching amplifies sound passing into the cochlear fluid. Losing it would make sounds quieter, not louder.",
      "Ear canal resonance boosts speech frequencies. Losing it would reduce, not increase, loudness."

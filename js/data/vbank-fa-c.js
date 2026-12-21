@@ -10,18 +10,18 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 27-year-old woman has had 7 days of fever and a productive cough, preceded by nausea, vomiting and watery diarrhoea, with poor appetite and about 10 kg of weight loss over 2 months. At another hospital she received 1000 ml of crystalloid, intravenous antibiotics and a norepinephrine infusion over 3 days, and her nausea, vomiting, weakness and fever did not improve. On transfer her blood pressure is 90/70 mmHg on norepinephrine and her heart rate 108 per minute, with cold, moist extremities.",
   "qs": [
    {
-    "q": "What should the team add for her?",
+    "q": "Her hypotension has needed norepinephrine for days. Which treatment does the lecture point to for her?",
     "options": [
      "Broader antibiotics against her chest infection",
      "A second vasopressor at a higher dose",
-     "A further rapid bolus of normal saline",
+     "An inotrope infusion to support a failing heart",
      "An intravenous bolus of hydrocortisone"
     ],
     "why": "Weight loss, vomiting and diarrhoea, then shock that needs norepinephrine for days despite fluids and antibiotics, should make you think of adrenal crisis. Slide 22 says the classic finding is refractory hypotension, and that these patients look septic, and may be septic, but cannot respond because they lack cortisol. Slide 25 asks you to consider adrenal crisis when hypotension is refractory to vasopressors and to give hydrocortisone. In the report her morning cortisol was 0.84 µg/dL, and norepinephrine could be stopped 2 days after hydrocortisone was started.",
     "notes": [
      "Slide 25 does consider antibiotic coverage, and she has had antibiotics for 3 days. Slide 22 warns that a septic-looking patient may be unable to respond because of a lack of cortisol.",
      "Slide 25 starts vasopressors as needed, then says to consider adrenal crisis when hypotension is refractory to them. More vasopressor does not replace the missing cortisol.",
-     "Slide 25 starts with a saline bolus for hypotension, but she has already had fluids and still needs norepinephrine. Slide 25 says hypotension refractory to vasopressors points to adrenal crisis, which saline alone does not correct.",
+     "Slide 25 starts inotropes as needed, but says that hypotension refractory to vasopressors should make you consider adrenal crisis and give hydrocortisone. An inotrope does not replace the missing cortisol.",
      ""
     ],
     "slides": [
@@ -125,8 +125,8 @@ SINA.vbank = (SINA.vbank || []).concat([
     "notes": [
      "",
      "Slide 24 says the reverse: lack of cortisol increases ADH secretion and free water absorption, and aldosterone deficiency lowers sodium in its own right.",
-     "Her hypotension, low glucose and a sodium that stays low on saline point to the adrenals, as slides 22 to 24 describe. The report also found a urine sodium of 135 mmol/L, a loss through the kidney, not the gut.",
-     "Excess ADH from another organ is what her team first suspected, which is beyond the course. Slide 24 explains her picture by the adrenals, and extra ADH alone would not explain her hypotension and low glucose, which slide 24 ties to missing cortisol."
+     "Her hypotension and low glucose point to the adrenals, as slides 22 and 24 describe. The report also found a urine sodium of 135 mmol/L, a loss through the kidney, not the gut.",
+     "Excess ADH from another organ is what her team first suspected, which is beyond the course. Slide 24 explains her low sodium by the adrenals, and extra ADH alone would not explain her low glucose, which slide 24 ties to missing cortisol, or her hypotension, which slide 22 gives as the classic finding of adrenal crisis."
     ],
     "slides": [
      {
@@ -175,14 +175,14 @@ SINA.vbank = (SINA.vbank || []).concat([
     "options": [
      "Her acidosis is pulling potassium into her cells, hiding normal stores",
      "Urinary losses have left her whole body severely short of potassium",
-     "Vomiting alone has emptied her potassium, while her urine keeps it",
+     "Vomiting has emptied her potassium, while her kidneys conserve it",
      "Her kidneys are now holding potassium, so the level will soon recover"
     ],
     "why": "Polyuria, polydipsia, weight loss, Kussmaul breathing, a glucose of 1112 mg/dL and a pH of 6.98 make this diabetic ketoacidosis. Slide 31 says the acidosis shifts potassium out of cells, which raises the serum level, while potassium is lost in the urine, depleting whole body potassium. So a level of 1.3 mmol/L in the face of acidosis means her stores are profoundly depleted, and slide 35 lists avoiding hypokalaemia among the treatment goals. In the report insulin was held until potassium had been replaced, and why insulin lowers potassium is beyond the course.",
     "notes": [
      "Slide 31 says acidosis shifts potassium out of the cells, not into them. That raises the serum level, so a low level here means the stores are truly empty.",
      "",
-     "Vomiting adds to the loss, but slide 31 says potassium and bicarbonate are lost in the urine during the osmotic diuresis. Her urine does not keep it.",
+     "Vomiting adds to the loss, but slide 31 says potassium and bicarbonate are lost in the urine during the osmotic diuresis. Her kidneys do not conserve it.",
      "Slide 31 says potassium keeps being lost in the urine during the osmotic diuresis. Slide 35 asks the team to avoid hypokalaemia, not to wait for it to recover."
     ],
     "slides": [
@@ -412,22 +412,22 @@ SINA.vbank = (SINA.vbank || []).concat([
    "fa-immune"
   ],
   "title": "Three weeks of fever at four months",
-  "stem": "A 4-month-old boy born at term to first-degree consanguineous parents has had a fever of 38.5°C for 3 weeks despite a course of amoxicillin, with a dry cough, runny nose and oral thrush. His respiratory culture grows heavy Pseudomonas aeruginosa. His total lymphocyte count is 0.38×10⁹/L, with T cells at 45 cells/μL and B cells at 14 cells/μL, while NK cells number 392 cells/μL.",
+  "stem": "A 4-month-old boy born at term has had a fever of 38.5°C for 3 weeks despite a course of amoxicillin, with a dry cough, runny nose and oral thrush. His respiratory culture grows heavy Pseudomonas aeruginosa. His total lymphocyte count is 0.38×10⁹/L, with T cells at 45 cells/μL and B cells at 14 cells/μL, while NK cells number 392 cells/μL.",
   "qs": [
    {
-    "q": "Which disorder does this fit, and how does the lecture say it must be managed?",
+    "q": "Which disorder does this fit, and how does the lecture classify it?",
     "options": [
-     "Severe combined immunodeficiency, managed with antibiotic prophylaxis",
-     "IgA deficiency, needing a bone marrow transplant",
-     "Severe combined immunodeficiency, needing a bone marrow transplant",
-     "IgA deficiency, managed with antibiotic prophylaxis"
+     "Severe combined immunodeficiency, acquired after an infection or a treatment",
+     "IgA deficiency, a genetic disease present from birth",
+     "Severe combined immunodeficiency, a genetic disease present from birth",
+     "IgA deficiency, acquired after an infection or a treatment"
     ],
-    "why": "Severe infections in the first months of life, with almost no T or B lymphocytes and preserved NK cells, fit severe combined immunodeficiency, which slide 30 defines as absence of T and B lymphocytes, with or without NK cells. Slide 30 calls it a medical emergency in which bone marrow transplantation is essential. Prophylaxis and immunoglobulin help, but they do not rebuild the missing lymphocytes. In his rare form, nude SCID, the thymus itself is missing, so a bone marrow transplant does not correct it and the report also discusses thymus transplantation. That subtype is beyond the course.",
+    "why": "Severe infections in the first months of life, with almost no T or B lymphocytes and preserved NK cells, fit severe combined immunodeficiency, which slide 30 defines as absence of T and B lymphocytes, with or without NK cells. Slide 30 gives it as one of the main examples of primary immunodeficiency, and slide 29 defines primary immunodeficiencies as genetic diseases present from birth, often detected in early childhood. Slide 31 keeps the term secondary for deficiencies acquired through diseases, treatments or environmental conditions. In the report his parents were consanguineous, and genetic testing found a homozygous FOXN1 variant causing a rare athymic form, nude SCID, for which the report discusses thymus transplantation, which is beyond the course.",
     "notes": [
-     "Slide 30 lists antibiotic prophylaxis among treatments, but for SCID it calls bone marrow transplantation essential. Prophylaxis cannot restore absent T and B cells.",
-     "Slide 30 describes IgA deficiency as absence of secretory IgA with recurrent ENT and gut infections, often asymptomatic. It does not wipe out T and B lymphocytes, and it is not the emergency slide 30 reserves transplantation for.",
+     "Slide 31 lists HIV, chemotherapy, corticosteroids, immunosuppressive drugs, diabetes, organ failure and blood cancers as causes of acquired deficiency, and an antibiotic course is not among them. Slide 30 places SCID among the primary immunodeficiencies, which slide 29 calls genetic and present from birth.",
+     "IgA deficiency is a genetic primary immunodeficiency, but slide 30 describes it as absence of secretory IgA, often asymptomatic. It does not wipe out T and B lymphocytes as his have been.",
      "",
-     "Slide 30 describes IgA deficiency as absence of secretory IgA, often asymptomatic. His T and B lymphocytes are almost absent, which is severe combined immunodeficiency."
+     "Slide 30 places IgA deficiency among the primary immunodeficiencies, which slide 29 calls genetic and present from birth. It also does not remove T and B lymphocytes."
     ],
     "slides": [
      {
@@ -518,7 +518,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "why": "Trismus, risus sardonicus, opisthotonus and abdominal rigidity after soil exposure are tetanus, one of the diseases covered by the DTP vaccine on slide 41. Slide 40 says vaccination forms memory cells that give long-lasting protection, but slide 41 adds that boosters are needed when immunity wanes over time, with DTP as its example. Decades without a booster left his memory too weak.",
     "notes": [
-     "Slide 40 says vaccine memory can give long-lasting, sometimes lifelong protection, and gives no age at which it fails to form. What slide 41 adds is that it wanes and needs boosters.",
+     "Slide 40 says vaccination does form memory cells that give long-lasting protection. The problem is not that memory never formed, but that, as slide 41 says, immunity wanes over time and needs boosters.",
      "Slide 40 says vaccination itself activates B and T lymphocytes and forms memory cells, without the disease. That is the principle of vaccination.",
      "",
      "Slide 41 gives influenza as its example of pathogen evolution. DTP is its booster example."
@@ -620,14 +620,19 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Add corticosteroids to calm the immune attack on the liver",
      "Stop the antituberculosis drugs as quickly as possible"
     ],
-    "why": "Jaundice, drowsiness, very high transaminases and an INR of 3.5 a few weeks after starting antituberculosis drugs fit drug-induced acute liver failure, like the case that opens the lecture. Slide 29 lists antituberculosis drugs among the causes and says that recognising and removing the offending agent as quickly as possible can prevent progression to liver failure. In the report the hepatotoxic drugs were stopped and his liver tests improved.",
+    "why": "Jaundice, drowsiness, very high transaminases and an INR of 3.5 a few weeks after starting antituberculosis drugs fit drug-induced acute liver failure, like the case on slide 2 that opens the lecture. Slide 29 lists antituberculosis drugs among the causes and says that recognising and removing the offending agent as quickly as possible can prevent progression to liver failure. In the report the hepatotoxic drugs were stopped and his liver tests improved.",
     "notes": [
-     "N-acetylcysteine is not a specific antidote to antituberculosis drugs: slide 45 gives it as the acetaminophen antidote. Beyond the course, the EASL 2017 guideline suggests it early in acute liver failure of any cause, where it helped adults with mild grades of encephalopathy (https://easl.eu/wp-content/uploads/2018/10/LiverFailure-English-report.pdf). It may be added, but slides 29 and 48 put removing the offending agent first.",
+     "N-acetylcysteine is not a specific antidote to antituberculosis drugs: slide 45 gives it as the acetaminophen antidote. Beyond the course, the EASL 2017 guideline suggests it early in acute liver failure of any cause, where it helped adults with mild grades of encephalopathy (https://pubmed.ncbi.nlm.nih.gov/28417882/). It may be added, but slides 29 and 48 put removing the offending agent first.",
      "Slide 45 lists liver transplantation, but slide 29 puts removing the offending agent first. Transplant is not the first step.",
      "Slide 31 describes an immune mechanism of drug injury, but the lecture never gives corticosteroids as treatment. Its first step is removing the drug.",
      ""
     ],
     "slides": [
+     {
+      "src": "files/slides/fa-digestive/02.jpg",
+      "lec": "Digestive and nutrition function",
+      "n": 2
+     },
      {
       "src": "files/slides/fa-digestive/29.jpg",
       "lec": "Digestive and nutrition function",
@@ -878,18 +883,18 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 38-year-old woman had an ultrasound showing gallstones with sludge, a 12 mm common bile duct and a filling defect in its distal part, then an MRCP showing no duct stone, and a laparoscopic cholecystectomy. Three weeks later she returns with 2 days of nausea, vomiting and severe abdominal pain radiating to her back, with marked right upper quadrant and epigastric tenderness. Her lipase is above 1,200 U/L, her ALT 457 U/L, alkaline phosphatase 187 U/L and total bilirubin 1.5 mg/dL, and CT shows a mildly oedematous pancreas without a visible duct stone.",
   "qs": [
    {
-    "q": "Her team concludes that stones left in her common bile duct are blocking it. What does the lecture give for this?",
+    "q": "Her team concludes that her common bile duct is still obstructed. Which procedure does the lecture give for biliary obstruction in acute pancreatitis?",
     "options": [
-     "Surgical resection of the inflamed pancreas",
+     "An ultrasound of her bile duct",
      "Echo-endoscopy of her bile duct",
-     "High-dose IV PPI to calm the pancreas",
-     "ERCP to clear the stones from her bile duct"
+     "A new MRCP of her bile duct",
+     "An ERCP of her bile duct"
     ],
     "why": "Slide 41 says gallstones and alcohol cause 80% of acute pancreatitis, and slide 43 shows how a stone passing through the ampulla of Vater blocks the pancreatic duct and starts autodigestion. Removing her gallbladder did not remove stones already in the bile duct. Slide 47 gives ERCP for biliary obstruction in acute pancreatitis, and in the report ERCP removed a duct stone and sludge. Beyond the course, the ASGE 2019 guideline keeps ERCP for a stone seen on imaging, cholangitis, or a bilirubin above 4 mg/dL with a dilated duct, and with abnormal liver tests alone it usually checks first with EUS or MRCP (https://pubmed.ncbi.nlm.nih.gov/30979521/).",
     "notes": [
-     "Slide 46 keeps surgical resection for necrotic bowel in mesenteric ischaemia. Slide 47 treats biliary obstruction in pancreatitis with ERCP, and nothing here calls for removing the pancreas.",
-     "Slide 26 uses echo-endoscopy to stage pancreatic cancer and to evaluate biliary strictures and stones. It can find duct stones but does not clear them, and her team already concludes they are there. Slide 47 gives ERCP.",
-     "High-dose intravenous PPI is the treatment after a bleeding ulcer in the GI bleeding case. For a blocked bile duct, slide 47 gives ERCP.",
+     "Slide 26 uses ultrasound for suspected gallstones in the gallbladder and biliary tree. It can show the duct but cannot clear it. Slide 47 gives ERCP for biliary obstruction.",
+     "Slide 26 uses echo-endoscopy to stage pancreatic cancer and to evaluate biliary strictures and stones. It can find duct stones but does not clear them, and her team already concludes the duct is obstructed. Slide 47 gives ERCP.",
+     "Slide 26 uses biliary MRI, MRCP, to look for suspected choledocholithiasis. It images the duct but does not clear it, and hers already missed the stones once. Slide 47 gives ERCP for biliary obstruction.",
      ""
     ],
     "slides": [
@@ -907,11 +912,6 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/fa-digestive/43.jpg",
       "lec": "Digestive and nutrition function",
       "n": 43
-     },
-     {
-      "src": "files/slides/fa-digestive/46.jpg",
-      "lec": "Digestive and nutrition function",
-      "n": 46
      },
      {
       "src": "files/slides/fa-digestive/47.jpg",
@@ -1169,7 +1169,7 @@ SINA.vbank = (SINA.vbank || []).concat([
   "lecs": [
    "fa-case-dyspnea"
   ],
-  "title": "Not croup after all",
+  "title": "A breathless toddler",
   "stem": "A 22-month-old girl with a week of upper respiratory symptoms and a barky cough is brought for worsening shortness of breath. She is breathing fast with accessory muscle use and grunting, yet air entry is good on both sides with no added sounds and her oxygen saturation is normal. She is given oxygen and several doses of salbutamol but grows progressively lethargic.",
   "qs": [
    {

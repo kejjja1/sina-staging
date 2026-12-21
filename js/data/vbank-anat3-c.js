@@ -69,12 +69,12 @@ SINA.vbank = (SINA.vbank || []).concat([
      "The frontal sinus",
      "The anterior cranial fossa"
     ],
-    "why": "Loss of both upgaze and downgaze points to the inferior rectus: it depresses the eye, and when it is held in a fracture it also cannot stretch to let the eye look up. The inferior rectus lies on the orbital floor, the wall broken most often in a blowout fracture, and below the floor is the maxillary sinus, into which orbital fat and the inferior rectus prolapse. At surgery the muscle was indeed freed from the maxillary sinus.",
+    "why": "Loss of vertical gaze points to the inferior rectus, which depresses the eye. Beyond the course: a muscle held in a fracture cannot stretch, so it also blocks upgaze. The inferior rectus lies on the orbital floor, the wall broken most often in a blowout fracture, and below the floor is the maxillary sinus, into which orbital fat and the inferior rectus prolapse. At surgery the muscle was indeed freed from the maxillary sinus.",
     "notes": [
-     "The ethmoid air cells lie behind the medial wall, where the medial rectus prolapses. A trapped medial rectus would limit side to side movement, not up and down.",
+     "The ethmoid air cells lie behind the medial wall, where the medial rectus prolapses, not the inferior rectus that moves the eye vertically.",
      "",
-     "The frontal sinus lies above the roof, and roof fractures are rare. Nothing in the roof would tether the eye in both upgaze and downgaze.",
-     "The anterior cranial fossa lies above the roof. A roof fracture into it may leak cerebrospinal fluid, but it does not trap a muscle that moves the eye up and down."
+     "The frontal sinus lies above the roof, and roof fractures are rare. The inferior rectus lies on the floor, far from the roof.",
+     "The anterior cranial fossa lies above the roof. A roof fracture into it may leak cerebrospinal fluid, but the inferior rectus lies on the floor, not the roof."
     ],
     "slides": [
      {
@@ -343,18 +343,18 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 34-year-old woman with obesity, body mass index 36 kg/m2, has recurrent headaches and blurred vision. Both optic discs are swollen, and her visual fields show peripheral restriction and enlarged blind spots in both eyes. MRI shows an empty sella and widened optic nerve sheaths of more than 6 mm. At lumbar puncture the opening pressure is 600 mm H2O.",
   "qs": [
    {
-    "q": "How does the underlying problem most likely cause the swelling of her optic discs?",
+    "q": "Which feature of the optic nerve lets this raised pressure reach her optic discs?",
     "options": [
-     "Inflammation of the optic nerve from an autoimmune attack swells the disc",
-     "A blocked central retinal artery makes the nerve fibres at the disc swell",
-     "Aqueous fluid trapped by a closed drainage angle pushes back on the disc",
-     "Pressure in the fluid around the brain is passed on to the optic disc"
+     "It is bathed by aqueous fluid that drains back toward the brain by the uveoscleral route",
+     "It runs inside Tenon capsule, a fascial sheath that carries fluid from the brain to the eye",
+     "It passes through the superior orbital fissure together with the ophthalmic veins",
+     "It is wrapped in dura, arachnoid and pia, so the fluid around the brain extends along it"
     ],
-    "why": "Papilloedema is optic disc swelling secondary to raised intracranial pressure. The optic nerve is surrounded by a sheath containing cerebrospinal fluid that is continuous with the fluid around the brain, so a high pressure, here an opening pressure of 600 mm H2O, is carried forward to the disc and makes it bulge. The widened optic nerve sheaths on MRI show this fluid under pressure.",
+    "why": "Papilloedema is optic disc swelling secondary to raised intracranial pressure, here an opening pressure of 600 mm H2O. The optic nerve is surrounded by the meninges, dura, arachnoid and pia, and the subarachnoid space between the arachnoid and the pia is filled with cerebrospinal fluid. So the fluid space around the brain continues along the nerve to the back of the eye, and the high pressure is carried forward to the disc. The widened optic nerve sheaths on MRI show this fluid under pressure.",
     "notes": [
-     "Inflammation of the optic nerve is usually one-sided, and it does not raise the cerebrospinal fluid pressure measured at lumbar puncture or widen both nerve sheaths.",
-     "A blocked central retinal artery cuts the blood supply of the retina. It would not explain headaches with a raised cerebrospinal fluid pressure and widened nerve sheaths.",
-     "A closed drainage angle raises the pressure inside the eye in closed angle glaucoma, which damages the optic nerve. It does not explain a raised lumbar puncture pressure or widened nerve sheaths.",
+     "In the uveoscleral route aqueous passes from the anterior chamber angle into the spaces of the ciliary muscle. It does not drain toward the brain along the nerve.",
+     "Tenon capsule envelops the eyeball from the optic nerve to the corneal limbus and separates it from the orbital fat. It is not a channel for fluid from the brain.",
+     "The optic nerve passes through the optic canal with the ophthalmic artery. The superior orbital fissure carries the ophthalmic veins and nerves III, IV, V1 and VI.",
      ""
     ],
     "slides": [
@@ -364,19 +364,29 @@ SINA.vbank = (SINA.vbank || []).concat([
       "n": 30
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/33.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
-      "n": 33
-     },
-     {
-      "src": "files/slides/anat3-ocular-clinical/08.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
-      "n": 8
-     },
-     {
       "src": "files/slides/anat3-pns/13.jpg",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 13
+     },
+     {
+      "src": "files/slides/anat3-ventricles/39.jpg",
+      "lec": "Anatomy of the ventricles and CSF",
+      "n": 39
+     },
+     {
+      "src": "files/slides/anat3-skull-tutorial/12.jpg",
+      "lec": "Neuroanatomy tutorial: osteology of the skull",
+      "n": 12
+     },
+     {
+      "src": "files/slides/anat3-eyeball-1/04.jpg",
+      "lec": "Anatomy of the eyeball I",
+      "n": 4
+     },
+     {
+      "src": "files/slides/anat3-eyeball-1/24.jpg",
+      "lec": "Anatomy of the eyeball I",
+      "n": 24
      }
     ],
     "answer": 3
@@ -447,19 +457,19 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 38-year-old woman has a history of amblyopia in the left eye and a refractive error in both eyes. Auto-refraction measures +3.75 dioptres in the right eye and +4.75 dioptres in the left. Biometry shows short eyes, with an axial length of 20.34 mm on the right and 19.99 mm on the left.",
   "qs": [
    {
-    "q": "Where are images of distant objects most likely focused in her eyes, and why?",
+    "q": "Which error does she most likely have, and where are images of distant objects focused in her eyes?",
     "options": [
-     "Behind the retina, as the eyeball is too short",
-     "In front of the retina, as the focusing power is too weak",
-     "Behind the retina, as the focusing power is too strong",
-     "In front of the retina, as the eyeball is too short"
+     "Farsightedness, with images focused behind the retina",
+     "Nearsightedness, with images focused in front of the retina",
+     "Nearsightedness, with images focused behind the retina",
+     "Farsightedness, with images focused in front of the retina"
     ],
-    "why": "Farsightedness is the result of the visual image being focused behind the retina rather than on it, and one cause is an eyeball that is too small. Her eyes are short, so the retina sits in front of the point where light comes to focus. Beyond the course: the plus sign of her refraction values marks a farsighted eye, corrected with converging lenses.",
+    "why": "One cause of farsightedness given in the lecture is an eyeball that is too small, and her eyes are short. Farsightedness is the result of the visual image being focused behind the retina rather than directly on it, as the slide drawing shows with the focal point beyond the back of the eye. Beyond the course: the plus sign of her refraction values marks a farsighted eye, corrected with converging lenses.",
     "notes": [
      "",
-     "Too weak a focusing power is a cause of farsightedness, where the image falls behind the retina, not in front of it.",
-     "Too strong a focusing power brings light to a focus sooner, in front of the retina. The slides give too weak a focusing power as a cause of farsightedness, not too strong.",
-     "A short eye places the retina too far forward, so light reaches it before coming to a focus. The image falls behind it, not in front."
+     "Focusing in front of the retina is what happens in nearsightedness, but a short eye is a cause of farsightedness, not nearsightedness.",
+     "A short eye is a cause of farsightedness, not nearsightedness. In nearsightedness the image is focused in front of the retina, not behind it.",
+     "Farsightedness is the right error for a short eye, but in farsightedness the image is focused behind the retina, not in front of it."
     ],
     "slides": [
      {
@@ -497,7 +507,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "anat3-facial-muscles"
   ],
   "title": "A watering eye behind a face shield",
-  "stem": "A 94-year-old woman comes to the emergency department wearing a mask and face shield, with a few days of painless tearing from her right eye. When the mask is removed, she has lost the wrinkles on the right side of her forehead and cannot raise her right eyebrow. She cannot fully close her right eye, the right lower lid turns outward, and the right corner of her mouth droops. Her eye movements are full, and neuroimaging is normal.",
+  "stem": "A 94-year-old woman comes to the emergency department wearing a mask and face shield, with a few days of painless tearing from her right eye. When the mask is removed, she has lost the wrinkles on the right side of her forehead and cannot raise her right eyebrow. She cannot fully close her right eye, the right lower lid turns outward, and the right corner of her mouth droops. Neuroimaging is normal.",
   "qs": [
    {
     "q": "Weakness of which muscle explains why she cannot close the right eye, and which nerve supplies it?",
@@ -510,9 +520,9 @@ SINA.vbank = (SINA.vbank || []).concat([
     "why": "The weak forehead, eyebrow and mouth on the right show a palsy of the facial nerve, which supplies the muscles of facial expression. The orbicularis oculi is the sphincter of the eyelids, so its weakness leaves the eye unable to close, which is listed among the signs of facial nerve palsy. The levator palpebrae superioris does the opposite job, it raises the lid, and it is supplied by the oculomotor nerve. The drooping eyelid listed for facial palsy on slide 22 is the sagging, out-turned lower lid of a weak orbicularis oculi, as in her ectropion. A drooping upper lid, ptosis, comes from the levator and the oculomotor nerve.",
     "notes": [
      "",
-     "The orbicularis oculi is the right muscle, but like the other facial muscles it is supplied by the facial nerve. Her full eye movements also show the oculomotor nerve is working.",
+     "The orbicularis oculi is the right muscle, but like the other facial muscles it is supplied by the facial nerve.",
      "The levator palpebrae superioris opens the eye by raising the upper lid. It is supplied by the oculomotor nerve, and its weakness causes ptosis, not a lid that will not close.",
-     "Weakness of the levator palpebrae superioris causes a drooping lid, not an eye that cannot close, and her full eye movements show the oculomotor nerve is intact."
+     "The levator palpebrae superioris raises the upper lid, so its weakness causes a drooping lid, not an eye that cannot close."
     ],
     "slides": [
      {
@@ -570,7 +580,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "The lens from its zonular fibres",
      "The choroid from the sclera"
     ],
-    "why": "A new floater followed by spreading loss of vision is typical of retinal detachment, in which the retina pulls away from the layer of blood vessels that gives it oxygen and nutrients. That layer is the choroid, the posterior part of the vascular layer, which lies between the sclera and the retina. Treatments such as a gas bubble or a scleral band push the retina back against the wall of the eye.",
+    "why": "A new floater followed by spreading loss of vision is typical of retinal detachment, in which the retina pulls away from the layer of blood vessels that gives it oxygen and nutrients. That layer is the choroid, the posterior part of the vascular layer, which lies between the sclera and the retina. Treatments such as a gas bubble or a scleral band push the retina back against the wall of the eye. Beyond the course: strictly, the split is between the neural retina and its outer pigmented layer, which stays attached to the choroid.",
     "notes": [
      "The vitreous body holds the retina in place, but the emergency treated by pushing the retina back is its separation from the vascular layer beneath, not from the vitreous.",
      "",

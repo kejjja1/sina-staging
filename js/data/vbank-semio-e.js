@@ -7,34 +7,24 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-gi-exam"
   ],
   "title": "A hard lump above the left collarbone",
-  "stem": "A 95-year-old man has a 3-week history of anorexia, nausea and abdominal pain. On examination his epigastric region is tender. During the cervical examination you find an enlarged, hard lump in his left supraclavicular fossa.",
+  "stem": "A 95-year-old man has a 3-week history of anorexia. During the cervical examination you find an enlarged, hard lump in his left supraclavicular fossa, which imaging confirms is a metastatic lymph node.",
   "qs": [
    {
-    "q": "What does this lump most likely represent?",
+    "q": "Which primary cancer does this node most suggest?",
     "options": [
-     "A thyroid mass that has grown down toward the clavicle",
-     "A reactive node draining an infection of the oral cavity",
-     "An aneurysm of a neck artery, to be confirmed by a bruit",
-     "A metastatic node from a cancer of the digestive tract"
+     "A cancer of the thyroid gland",
+     "A cancer of the oral cavity",
+     "A cancer of the larynx",
+     "A cancer of the digestive tract"
     ],
-    "why": "The slides single out the left supraclavicular node in the cervical examination as the site of metastasis of digestive cancers. A hard, enlarged node there in an old man with weeks of anorexia, nausea and epigastric tenderness points to a digestive cancer, here in the stomach. In this patient endoscopy found an adenocarcinoma of the gastric antrum.",
+    "why": "The slides single out the left supraclavicular node in the cervical examination as the site of metastasis of digestive cancers. A hard, enlarged node there in an old man who has stopped eating therefore points first to a digestive cancer. In this patient endoscopy found an adenocarcinoma of the gastric antrum.",
     "notes": [
-     "The thyroid is examined in the neck and is recognised because it moves with swallowing. The slides tie a left supraclavicular lump to digestive cancer, which fits his symptoms.",
-     "The oral cavity is inspected for lesions such as candidiasis, but nothing in his story points to a mouth infection, and the slides mark the left supraclavicular node for digestive cancers.",
-     "Vascular auscultation is part of the cervical examination, but a hard lump in an old man with digestive symptoms fits a metastatic node, not an artery.",
+     "The thyroid is examined in the neck and moves with swallowing, but the node the slides mark for metastasis is the left supraclavicular node, and they tie it to digestive cancers. Beyond the course, thyroid cancers spread first to the nodes of the central and lateral neck.",
+     "The oral cavity is part of the examination, but the slides mark the left supraclavicular node for metastasis of digestive cancers. Beyond the course, cancers of the mouth spread first to the upper neck nodes.",
+     "The slides mark the left supraclavicular node for metastasis of digestive cancers. Beyond the course, cancers of the larynx spread first to the upper and middle nodes along the jugular vein.",
      ""
     ],
     "slides": [
-     {
-      "src": "files/slides/semio-gi-exam/05.jpg",
-      "lec": "Digestive physical examination",
-      "n": 5
-     },
-     {
-      "src": "files/slides/semio-gi-exam/07.jpg",
-      "lec": "Digestive physical examination",
-      "n": 7
-     },
      {
       "src": "files/slides/semio-gi-exam/08.jpg",
       "lec": "Digestive physical examination",
@@ -65,14 +55,14 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "Why does the deep breath make the liver edge reach the hand?",
     "options": [
      "The lungs fill and flatten the diaphragm, which pushes the liver downward",
-     "The bent knees relax the abdominal wall, so the hand sinks in more deeply",
+     "The deep breath relaxes the abdominal wall, so the hand sinks in more deeply",
      "The lungs fill and lift the lower ribs, which uncovers the liver beneath them",
      "The abdominal muscles contract on breathing in, which pushes the liver forward"
     ],
     "why": "On a deep breath the lungs fill with air, the diaphragm flattens and the liver, which lies under it, is lowered toward the abdomen. This brings its lower edge down to the fingertips placed under the right ribs. Bending the knees helps palpation in general by relaxing the abdominal muscles, but it does not change with each breath.",
     "notes": [
      "",
-     "Bending the knees does relax the abdominal muscles, but his knees were bent the whole time. Only the deep breath brought the edge down, through the diaphragm.",
+     "The slides explain the effect through the diaphragm flattening and lowering the liver. The abdominal wall is relaxed by bending the knees, not by breathing in.",
      "The slides explain the effect through the diaphragm flattening and lowering the liver, not through the ribs lifting away from it.",
      "The slides explain the effect through the diaphragm flattening and lowering the liver. Tense abdominal muscles make palpation harder, which is why the knees are bent."
     ],
@@ -112,23 +102,18 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "Which finding on examination of his oral cavity best fits this picture?",
     "options": [
      "White plaques covering the surface of the tongue",
-     "Shallow aphthous ulcers on the inside of the cheeks",
+     "A dry tongue with dry mucous membranes of the mouth",
      "Erosions of the dental enamel on several teeth",
      "Cracks and inflammation at the corners of the mouth"
     ],
     "why": "Chronic, minimal blood loss that is not seen in the stool is occult bleeding, revealed by a positive fecal occult blood test or a microcytic anaemia. Slow, chronic blood loss causes iron deficiency anaemia, which the dysphagia and reflux lectures list as an alarm sign of digestive disease, and the oral sign the slides link to iron deficiency anaemia is angular cheilitis, cracks and inflammation at the corners of the mouth.",
     "notes": [
      "White plaques on the tongue are oral candidiasis, a fungal infection, not a sign of blood loss.",
-     "Aphthous ulcers of the oral mucosa are given as a sign of inflammatory bowel disease, not of iron deficiency.",
+     "Dry mucous membranes are given as a sign of dehydration, not of slow, chronic blood loss.",
      "Dental erosions are given as an extra-digestive sign of gastro-oesophageal reflux, from acid reaching the mouth, not as a sign of iron deficiency.",
      ""
     ],
     "slides": [
-     {
-      "src": "files/slides/semio-gi-exam/06.jpg",
-      "lec": "Digestive physical examination",
-      "n": 6
-     },
      {
       "src": "files/slides/semio-gi-exam/07.jpg",
       "lec": "Digestive physical examination",
@@ -158,6 +143,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/semio-gi-gerd/12.jpg",
       "lec": "Gastro-oesophageal reflux disease",
       "n": 12
+     },
+     {
+      "src": "files/slides/semio-gi-vomiting/13.jpg",
+      "lec": "Nausea and vomiting",
+      "n": 13
      }
     ],
     "answer": 3
@@ -235,7 +225,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "pub": "Clinical Case Reports, 2024",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11298990/"
   },
-  "dx": "Type II achalasia of the cardia, with a bird's beak narrowing on barium swallow and failed peristalsis with incomplete sphincter relaxation on manometry. The subtypes and the balloon dilatation are beyond the course."
+  "dx": "Type II achalasia of the cardia, with a narrowing at the gastro-oesophageal junction and a dilated oesophagus on barium swallow, and failed peristalsis with incomplete sphincter relaxation on manometry. The subtypes and the balloon dilatation are beyond the course."
  },
  {
   "id": "semio-v-centenarian-dysphagia",
@@ -315,7 +305,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Palliative External Beam Radiation Therapy for Dysphagia in a 101-Year-Old Man With Esophageal Adenocarcinoma",
    "j": "Ioannides PJ et al. Cureus, 2026",
    "pub": "Cureus, 2026",
-   "u": "https://assets.cureus.com/uploads/case_report/pdf/445633/20260105-255362-9adw5.pdf"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12871446/"
   },
   "dx": "A stage III adenocarcinoma of the distal oesophagus reaching the gastro-oesophageal junction, confirmed by biopsy. The stent, ablations and radiotherapy are beyond the course."
  },
@@ -460,14 +450,14 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "Which mechanism best explains why chocolate makes his cough worse?",
     "options": [
-     "It slows the emptying of the stomach, so food is vomited into the airway",
+     "It relaxes the diaphragmatic crura, so the opening around the oesophagus widens",
      "It acts as an allergen in the bronchi, so the small airways narrow as in asthma",
      "It raises the pressure inside the abdomen, so the stomach is pushed upward",
      "It lowers the tone of the lower oesophageal sphincter, so gastric contents rise"
     ],
     "why": "A night and after-meal cough with hoarseness and a red pharynx, without heartburn, fits an extra-digestive form of reflux. Chocolate is one of the foods that decrease the tone of the lower oesophageal sphincter, the barrier that normally stops reflux, so more gastric contents rise toward the larynx and airways. He recovered on acid suppression and by avoiding trigger foods.",
     "notes": [
-     "Delayed gastric emptying is a predisposing factor, but he does not vomit, and the slides list chocolate among foods that lower sphincter tone.",
+     "The crura are part of the barrier, but the slides list chocolate among the foods that lower the tone of the lower oesophageal sphincter, not as acting on the diaphragm.",
      "His lungs and chest X-ray are clear. The slides list chocolate among foods that lower sphincter tone, and the asthma-like symptoms of reflux come from micro-aspiration.",
      "Raised intra-abdominal pressure is a predisposing factor, but the slides give obesity, pregnancy and tight clothing as its causes, not foods.",
      ""
@@ -501,7 +491,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Silent Gastroesophageal Reflux Disease Presenting With Acute Cough and Poor Response to Antitussives: A Case Report",
    "j": "Muafa HM. Clinical Medicine Insights: Case Reports, 2026",
    "pub": "Clinical Medicine Insights: Case Reports, 2026",
-   "u": "https://journals.sagepub.com/doi/10.1177/11795476261446356"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13133487/"
   },
   "dx": "Silent gastro-oesophageal reflux disease with only extra-digestive symptoms, cough and hoarseness, which cleared within 4 weeks of a proton pump inhibitor and avoiding trigger foods."
  },
@@ -517,14 +507,14 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "If his doctors had to prove that reflux causes his symptoms, which statement would be correct?",
     "options": [
-     "No test is needed, because the diagnosis of reflux is clinical in his case",
+     "Impedancemetry is the reference test, because it also detects non-acid reflux",
      "A 24 hour pH study is the reference test, and his atypical form justifies it",
      "Manometry is the reference test, because it measures sphincter pressure",
      "A normal endoscopy would rule out reflux, so endoscopy alone is enough"
     ],
     "why": "The diagnosis of reflux is clinical only in typical forms with heartburn and regurgitation. He has neither, only extra-digestive symptoms, which is one of the situations where tests are justified. 24 hour oesophageal pH monitoring is the reference test for pathological acid reflux and is particularly useful in atypical forms. In this patient the diagnosis was in fact made clinically, by his response to a proton pump inhibitor.",
     "notes": [
-     "The diagnosis is clinical only in typical forms, heartburn with regurgitation. He has an atypical, extra-digestive form.",
+     "Impedancemetry does detect non-acid reflux episodes, but the slides give 24 hour pH monitoring as the reference test for pathological acid reflux.",
      "",
      "Manometry evaluates sphincter pressure and motility, but the reference test for pathological acid reflux is pH monitoring.",
      "A normal endoscopy does not exclude reflux, because many patients have non-erosive reflux disease."
@@ -558,7 +548,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Silent Gastroesophageal Reflux Disease Presenting With Acute Cough and Poor Response to Antitussives: A Case Report",
    "j": "Muafa HM. Clinical Medicine Insights: Case Reports, 2026",
    "pub": "Clinical Medicine Insights: Case Reports, 2026",
-   "u": "https://journals.sagepub.com/doi/10.1177/11795476261446356"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13133487/"
   },
   "dx": "Silent gastro-oesophageal reflux disease with only extra-digestive symptoms, which cleared within 4 weeks of a proton pump inhibitor and avoiding trigger foods."
  },
@@ -572,19 +562,19 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 37-year-old woman with past gastritis and anaemia that needed transfusions has had 2 years of burning epigastric pain, worse with eating and fasting, with nausea and non-bloody vomiting. For 2 weeks she has been dizzy, lightheaded and short of breath, and she is pale. Her haemoglobin is 5.6 g/dL, her MCV 56.7 fL and her ferritin 2 ng/mL. A chest X-ray shows part of her stomach inside the thorax.",
   "qs": [
    {
-    "q": "Which finding makes endoscopy necessary, and what does the chest X-ray show that favours reflux?",
+    "q": "Which finding makes endoscopy necessary, and how does her X-ray finding favour reflux?",
     "options": [
-     "Her epigastric burning, and raised abdominal pressure",
-     "Her iron deficiency anaemia, and a hiatal hernia",
-     "Her epigastric burning, and a hiatal hernia",
-     "Her iron deficiency anaemia, and raised abdominal pressure"
+     "Her epigastric burning, and a hernia that raises the pressure in the abdomen",
+     "Her iron deficiency anaemia, and a hernia that weakens the sphincter and crura barrier",
+     "Her epigastric burning, and a hernia that weakens the sphincter and crura barrier",
+     "Her iron deficiency anaemia, and a hernia that raises the pressure in the abdomen"
     ],
     "why": "Iron deficiency anaemia is one of the alarm signs of reflux, and any alarm sign requires endoscopy. Part of the stomach above the diaphragm is a hiatal hernia, the most frequent anatomical cause of reflux, because it weakens the barrier formed by the lower oesophageal sphincter and the diaphragmatic crura. Endoscopy found an 8 cm hiatal hernia with ulcers inside it and mild reflux oesophagitis.",
     "notes": [
-     "Epigastric burning is an ordinary digestive sign of reflux, and raised intra-abdominal pressure comes from obesity, pregnancy or tight clothing, not from a stomach in the thorax.",
+     "Epigastric burning is an ordinary digestive sign of reflux, not an alarm sign. Raised intra-abdominal pressure comes from obesity, pregnancy or tight clothing, while a hiatal hernia weakens the barrier of the sphincter and the crura.",
      "",
-     "A hiatal hernia is right, but epigastric burning is one of the ordinary digestive signs of reflux, not an alarm sign.",
-     "The anaemia is the right alarm sign, but raised intra-abdominal pressure comes from obesity, pregnancy or tight clothing. A stomach inside the thorax is a hiatal hernia."
+     "The mechanism is right, but epigastric burning is one of the ordinary digestive signs of reflux, not an alarm sign.",
+     "The anaemia is the right alarm sign, but the slides give obesity, pregnancy and tight clothing as the causes of raised intra-abdominal pressure. A hiatal hernia favours reflux by weakening the barrier of the sphincter and the crura."
     ],
     "slides": [
      {
@@ -771,7 +761,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "A low bowel obstruction, looked for by abdominal CT",
      "Gallbladder disease, looked for by abdominal ultrasound"
     ],
-    "why": "Vomiting of undigested food points to a gastric emptying disorder such as a gastric outlet obstruction, and the slides tie vomiting late after meals to a pyloric or duodenal obstruction. With years of epigastric pain, a peptic lesion of the pylorus is likely, and upper GI endoscopy is indicated for suspected obstruction or mucosal lesions. Endoscopy found a narrowed pylorus with giant gastric ulcers.",
+    "why": "Vomiting of undigested food points to a gastric emptying disorder such as a gastric outlet obstruction. With years of epigastric pain, a peptic lesion of the pylorus is likely, and upper GI endoscopy is indicated for suspected obstruction or mucosal lesions. Endoscopy found a narrowed pylorus with giant gastric ulcers.",
     "notes": [
      "",
      "Raised intracranial pressure is suggested by headache, papilledema or altered consciousness, none of which he has, and it does not explain undigested food.",
@@ -827,7 +817,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Gastric Outlet Obstruction due to Peptic Ulcer Disease",
    "j": "Sejati A, Fauzi A. The Indonesian Journal of Gastroenterology, Hepatology, and Digestive Endoscopy, 2011",
    "pub": "the Indonesian Journal of Gastroenterology, Hepatology, and Digestive Endoscopy, 2011",
-   "u": "https://media.neliti.com/media/publications/64257-EN-gastric-outlet-obstruction-due-to-peptic.pdf"
+   "u": "https://www.ina-jghe.com/index.php/jghe/article/view/329/0"
   },
   "dx": "Gastric outlet obstruction from pyloric stenosis due to peptic ulcer disease, with giant gastric ulcers and pangastritis. Balloon dilatation of the pylorus is beyond the course."
  },
@@ -841,18 +831,18 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 54-year-old man has been vomiting after meals for 3 weeks, and he has lost 5 kg in a month and feels very weak. His blood tests show a serum potassium of 2.72 mEq/L.",
   "qs": [
    {
-    "q": "Which test does the low potassium itself call for?",
+    "q": "Which test does his potassium result call for, and why?",
     "options": [
-     "A blood glucose, to rule out diabetic ketoacidosis as the cause",
-     "A cerebral CT, to look for raised intracranial pressure",
-     "A thyroid test, to rule out hyperthyroidism as the cause of vomiting",
-     "An ECG, to look for disturbances of the heart rhythm"
+     "A cerebral CT, because low potassium can trigger seizures",
+     "A cerebral CT, because low potassium can cause brain swelling",
+     "A blood glucose, because low potassium can lead to ketoacidosis",
+     "An ECG, because low potassium can disturb the heart rhythm"
     ],
     "why": "Hypokalaemia is one of the hydro-electrolytic complications of vomiting, together with hyponatraemia, metabolic alkalosis and dehydration. The slides ask for an ECG when an electrolyte imbalance is suspected, particularly hypokalaemia, because it can affect the heart rhythm. His potassium was corrected by mouth, and his vomiting came from a gastric outlet obstruction.",
     "notes": [
-     "Glucose rules out diabetic ketoacidosis as a cause of vomiting, but the low potassium itself is a complication that threatens the heart rhythm.",
-     "A cerebral CT looks for a central cause of vomiting. It answers a different question from the one the low potassium raises, which is about the heart.",
-     "Thyroid tests rule out hyperthyroidism when it is suspected clinically. Here the low potassium is explained by weeks of vomiting, and it is the heart rhythm that needs checking.",
+     "Seizures are not the danger the slides tie to low potassium. A cerebral CT looks for a central cause of vomiting, while hypokalaemia calls for an ECG because it can affect the heart rhythm.",
+     "Brain swelling is not the danger the slides tie to low potassium. A cerebral CT looks for a central cause of vomiting, while hypokalaemia calls for an ECG because it can affect the heart rhythm.",
+     "Blood glucose is checked to rule out diabetic ketoacidosis as a cause of vomiting. Low potassium does not lead to ketoacidosis, and the slides tie it to the heart rhythm.",
      ""
     ],
     "slides": [
@@ -867,9 +857,9 @@ SINA.vbank = (SINA.vbank || []).concat([
       "n": 22
      },
      {
-      "src": "files/slides/semio-gi-vomiting/26.jpg",
+      "src": "files/slides/semio-gi-vomiting/25.jpg",
       "lec": "Nausea and vomiting",
-      "n": 26
+      "n": 25
      },
      {
       "src": "files/slides/semio-gi-vomiting/29.jpg",
@@ -884,7 +874,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Gastric Outlet Obstruction due to Peptic Ulcer Disease",
    "j": "Sejati A, Fauzi A. The Indonesian Journal of Gastroenterology, Hepatology, and Digestive Endoscopy, 2011",
    "pub": "the Indonesian Journal of Gastroenterology, Hepatology, and Digestive Endoscopy, 2011",
-   "u": "https://media.neliti.com/media/publications/64257-EN-gastric-outlet-obstruction-due-to-peptic.pdf"
+   "u": "https://www.ina-jghe.com/index.php/jghe/article/view/329/0"
   },
   "dx": "Gastric outlet obstruction from pyloric stenosis due to peptic ulcer disease, with giant gastric ulcers and pangastritis. Balloon dilatation of the pylorus is beyond the course. His potassium was corrected by mouth."
  },
@@ -968,21 +958,21 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-gi-constipation"
   ],
   "title": "Vomiting, constipation and a high calcium",
-  "stem": "A 77-year-old woman has 3 months of progressively worse constipation, intermittent nausea and vomiting, and about 15 kg of weight loss without trying. Two doses of polyethylene glycol produce no bowel movement, CT shows faecal loading throughout the colon, and upper endoscopy shows no gastric or duodenal ulcer. Tests show she is not dehydrated, and her serum calcium is 15.59 mg/dL.",
+  "stem": "A 77-year-old woman has 3 months of progressively worse constipation, intermittent nausea and vomiting, and about 15 kg of weight loss without trying. Two doses of polyethylene glycol produce no bowel movement, CT shows faecal loading throughout the colon, and upper endoscopy shows no gastric or duodenal ulcer. Her serum calcium is 15.59 mg/dL.",
   "qs": [
    {
     "q": "How does this calcium result best fit her symptoms?",
     "options": [
-     "It is a result of the dehydration caused by weeks of vomiting",
+     "It is a result of the laxatives she was given for her constipation",
      "It is a result of vomiting, through the loss of gastric juice",
-     "It is a chance finding, unrelated to her digestive symptoms",
+     "It explains her vomiting, but the constipation needs another cause",
      "It is a metabolic cause of vomiting that also slows the colon"
     ],
     "why": "Hypercalcaemia appears in the slides both among the metabolic causes of vomiting, on the acute vomiting slide, and among the metabolic causes of secondary constipation, where hormonal and metabolic disorders slow gut motility. One finding therefore explains both complaints. The slides place hypercalcaemia on the acute vomiting list, while hers has been intermittent for 3 months, a small mismatch that does not change the link. Her hypercalcaemia came from a parathyroid adenoma, and her calcium returned to normal after it was removed.",
     "notes": [
-     "The stem states she is not dehydrated, and dehydration is a complication of vomiting, not a cause of a high calcium on the slides.",
+     "Beyond the course, polyethylene glycol does not raise calcium. The slides list hypercalcaemia among the metabolic causes of both vomiting and secondary constipation.",
      "The complications of vomiting in the slides are hypokalaemia, hyponatraemia, metabolic alkalosis and dehydration, not a high calcium.",
-     "Hypercalcaemia is listed among the metabolic causes of vomiting and of secondary constipation, so it is the likely link between her complaints.",
+     "The slides also list hypercalcaemia among the metabolic causes of secondary constipation, so the one finding explains both complaints.",
      ""
     ],
     "slides": [
@@ -1035,16 +1025,16 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "Where does this bleeding most likely come from?",
     "options": [
-     "In the rectum or anus, below the colon",
-     "In the airways, with the blood then swallowed",
-     "Below the angle of Treitz, in the right colon",
-     "Above the angle of Treitz, in the upper GI tract"
+     "Above the angle of Treitz, with a second source lower down for the melena",
+     "Below the angle of Treitz, in the small intestine, where melena often starts",
+     "Below the angle of Treitz, in the right colon, where melena can start",
+     "Above the angle of Treitz, one upper source explaining both signs"
     ],
     "why": "Haematemesis means a lesion proximal to the angle of Treitz, and melena, black and tarry digested blood, usually comes from the upper GI tract as well. Together they place the source in the upper GI tract, so upper endoscopy is the first-line test. In this patient it found a bleeding tear in the descending duodenum, above the angle of Treitz.",
     "notes": [
-     "Rectal and anal lesions give fresh red blood, haematochezia, not vomited blood or black stools.",
-     "Haemoptysis is frothy blood preceded by coughing. His blood came with vomiting after meals.",
-     "The right colon can cause melena, but not vomiting of blood, which places the lesion above the angle of Treitz.",
+     "Melena usually comes from the upper GI tract, so a single lesion above the angle of Treitz explains both the vomited blood and the black stools. Nothing points to a second source.",
+     "Melena may come from the small intestine, but it usually comes from the upper GI tract, and haematemesis places the lesion above the angle of Treitz.",
+     "The right colon can cause melena, but haematemesis places the lesion above the angle of Treitz, and melena usually comes from the upper GI tract too.",
      ""
     ],
     "slides": [
@@ -1057,11 +1047,6 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/semio-gi-bleeding/07.jpg",
       "lec": "Gastrointestinal bleeding",
       "n": 7
-     },
-     {
-      "src": "files/slides/semio-gi-bleeding/08.jpg",
-      "lec": "Gastrointestinal bleeding",
-      "n": 8
      },
      {
       "src": "files/slides/semio-gi-bleeding/14.jpg",
@@ -1268,17 +1253,17 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "Which approach should come first, and why?",
     "options": [
-     "Colonoscopy, imaging and blood tests, as she has alarm symptoms",
-     "Anorectal manometry, as her rectal examination is normal",
-     "A colonic transit study, as her constipation is slowly progressive",
-     "Defecography, as her constipation fails to respond to treatment"
+     "Colonoscopy, imaging and lab tests, as she has alarm symptoms",
+     "Colonoscopy, imaging and lab tests, once functional tests are normal",
+     "A colonic transit study and anorectal manometry, as she resists laxatives",
+     "Defecography and anorectal manometry, as her rectal examination is normal"
     ],
     "why": "Weight loss and anaemia are alarm symptoms, and a recent, progressive constipation suggests a secondary cause. With alarm symptoms the algorithm leads to colonoscopy, imaging and lab tests to rule out organic disease, while functional tests are kept for primary constipation without alarm symptoms. Her blood tests found severe hypercalcaemia.",
     "notes": [
      "",
-     "Anorectal manometry looks for a defecatory disorder in primary constipation. With weight loss and anaemia, organic disease must be ruled out first.",
-     "A colonic transit study is a functional test for suspected primary, slow transit constipation. Alarm symptoms come first.",
-     "Failure of initial treatment is an indication for tests, but defecography is a functional test for primary constipation. Her alarm symptoms call for colonoscopy, imaging and lab tests first."
+     "In the slides' algorithm, alarm symptoms lead straight to colonoscopy, imaging and lab tests. Functional tests are kept for primary constipation without alarm symptoms, so they do not come first.",
+     "Failure of initial treatment is an indication for tests, but transit studies and manometry are functional tests for suspected primary constipation. Her weight loss and anaemia are alarm symptoms, which call for colonoscopy, imaging and lab tests first.",
+     "Defecography and manometry are functional tests for suspected primary constipation. With weight loss and anaemia, organic disease must be ruled out first by colonoscopy, imaging and lab tests."
     ],
     "slides": [
      {
@@ -1381,7 +1366,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Transvaginal repair of rectocele for obstructed defecation syndrome: a case report",
    "j": "Zhang L et al. Journal of Surgical Case Reports, 2025",
    "pub": "the Journal of Surgical Case Reports, 2025",
-   "u": "https://academic.oupdev.silverchair.com/jscr/article/2025/4/rjaf191/8105692"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11967856/"
   },
   "dx": "Obstructed defecation from a grade III rectocele, cured by transvaginal repair. The grading and the surgery are beyond the course."
  },

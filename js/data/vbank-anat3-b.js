@@ -67,14 +67,14 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "The blind spot on her visual field corresponds to which part of the retina, and why does that part give no vision?",
     "options": [
      "The optic disc, where the optic nerve fibres leave and there are no photoreceptors",
-     "The macula, which lacks blood vessels and so cannot keep its photoreceptors alive",
+     "The macula, whose centre has no retinal vessels to keep its photoreceptors alive",
      "The ora serrata, where the light receptive neural layer of the retina ends",
      "The fovea, where the cones are packed so tightly that there is no room for rods"
     ],
-    "why": "The blind spot is the optic disc, the place in the fundus where the sensory fibres of the optic nerve meet the eyeball. The slide says they enter there, and they are the axons of the ganglion cells, which run out of the eye at the disc to form the optic nerve. The disc has no photoreceptors, so light falling on it is not detected. Papilloedema is swelling of the disc from raised intracranial pressure, which reaches the disc through the cerebrospinal fluid in the subarachnoid space around the optic nerve, so the swollen disc and the blind spot both grow.",
+    "why": "The blind spot is the optic disc, the place in the fundus where the axons of the ganglion cells gather and leave the eyeball as the optic nerve. The disc has no photoreceptors, so light falling on it is not detected. Papilloedema is swelling of the disc from raised intracranial pressure, which reaches the disc through the cerebrospinal fluid in the subarachnoid space around the optic nerve, so the swollen disc and the blind spot both grow.",
     "notes": [
      "",
-     "The macula does lack blood vessels, but it contains the special cones for visual acuity and sees well.",
+     "The centre of the macula, the fovea, has no retinal blood vessels, but it contains the special cones for visual acuity, so it sees well. Beyond the course: it is fed from the choroid behind it.",
      "The neural layer does end along the ora serrata, but that is at the front of the retina, while the blind spot lies in the fundus where the optic nerve leaves.",
      "The fovea is densely packed with cones and gives the sharpest, high acuity vision. It is not a blind spot."
     ],
@@ -192,14 +192,14 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "The weak muscles share their nerve supply from which nerve or branch?",
     "options": [
      "The superior branch of the oculomotor nerve",
-     "Sympathetic fibres to the superior tarsal muscle",
+     "The sympathetic fibres of the carotid plexus",
      "The trochlear nerve, CN IV",
      "The inferior branch of the oculomotor nerve"
     ],
     "why": "A drooping lid with weak elevation of the eye points to the levator palpebrae superioris and the superior rectus. Both are supplied by the superior branch of the oculomotor nerve. The inferior branch supplies the medial and inferior recti, the inferior oblique and the parasympathetic fibres to the pupil, and adduction, depression and the pupils are all normal here.",
     "notes": [
      "",
-     "Sympathetic fibres supply only the deep layer of the levator. They do not supply the superior rectus, so they cannot explain weak elevation of the eye.",
+     "Of these muscles, the sympathetic fibres supply the deep layer of the levator, the superior tarsal muscle, but not the superior rectus, so they cannot explain weak elevation of the eye.",
      "The trochlear nerve supplies only the superior oblique, which depresses the eye. It cannot explain a drooping lid.",
      "The inferior branch supplies the medial and inferior recti and the pupil, which all work here, and it does not reach the levator, so it cannot explain the drooping lid."
     ],
@@ -228,6 +228,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/anat3-eye-innervation/11.jpg",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 11
+     },
+     {
+      "src": "files/slides/anat3-eye-innervation/31.jpg",
+      "lec": "Motor and sensory innervation of the eye and its appendages",
+      "n": 31
      }
     ],
     "answer": 0
@@ -316,7 +321,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "anat3-ocular-muscles"
   ],
   "title": "A ball to the cheek",
-  "stem": "A 30-year-old man is hit on the cheek by a ball. CT shows a small fracture at the front of the orbital floor, on the maxilla just behind the lacrimal fossa, and the only extraocular muscle that arises from this spot is swollen. The recti and the superior oblique, which arise further back near the apex of the orbit, look normal.",
+  "stem": "A 30-year-old man is hit on the cheek by a ball. CT shows a small fracture at the front of the orbital floor, on the maxilla just behind the lacrimal fossa, and the only extraocular muscle that arises from this spot is swollen.",
   "qs": [
    {
     "q": "Which movement does the injured muscle normally help produce, and which nerve supplies it?",
@@ -436,16 +441,16 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "Which muscle is pulling her left eye outward, and why does it still work?",
     "options": [
-     "The medial rectus, as its oculomotor branch escaped the infarct",
-     "The lateral rectus, as its nerve, the abducens, comes from the pons",
-     "The medial rectus, as its nerve, the abducens, comes from the pons",
+     "The inferior oblique, as its oculomotor branch escaped the infarct",
+     "The lateral rectus, as its abducens nerve comes from the pons",
+     "The inferior oblique, as its nerve, the abducens, comes from the pons",
      "The lateral rectus, as its oculomotor branch escaped the infarct"
     ],
-    "why": "The infarct damages the oculomotor fibres in the left midbrain, so the levator and the medial, superior and inferior recti weaken. The lateral rectus is supplied by the abducens nerve, whose nucleus lies in the pons, so it keeps working. With the medial rectus weak, nothing opposes it, and the eye turns outward.",
+    "why": "The infarct damages the oculomotor fibres in the left midbrain, so the levator and the medial, superior and inferior recti weaken. The lateral rectus is supplied by the abducens nerve, whose nucleus lies in the pons, so it keeps working. With the medial rectus weak, nothing opposes it, and the eye turns outward. The inferior oblique also helps abduct, but it shares the inferior branch of the oculomotor nerve with the medial rectus, so it is weak too.",
     "notes": [
-     "The medial rectus is supplied by the oculomotor nerve, but it turns the eye inward and it is one of the muscles weakened here.",
+     "The inferior oblique does help abduct, but it is supplied by the inferior branch of the oculomotor nerve, which also supplies the medial rectus. The eye turned outward shows that this branch is not working.",
      "",
-     "The medial rectus adducts, pulling the eye inward, and it is supplied by the oculomotor nerve, not the abducens.",
+     "The inferior oblique does help abduct, but it is supplied by the inferior branch of the oculomotor nerve, not the abducens.",
      "The lateral rectus is the right muscle, but it is supplied by the abducens nerve, not by any branch of the oculomotor nerve."
     ],
     "slides": [
@@ -465,9 +470,19 @@ SINA.vbank = (SINA.vbank || []).concat([
       "n": 16
      },
      {
+      "src": "files/slides/anat3-ocular-muscles/09.jpg",
+      "lec": "Anatomy of the eyeball II",
+      "n": 9
+     },
+     {
       "src": "files/slides/anat3-ocular-muscles/12.jpg",
       "lec": "Anatomy of the eyeball II",
       "n": 12
+     },
+     {
+      "src": "files/slides/anat3-ocular-muscles/14.jpg",
+      "lec": "Anatomy of the eyeball II",
+      "n": 14
      }
     ],
     "answer": 1
@@ -488,7 +503,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "anat3-eye-innervation"
   ],
   "title": "Both eyes stuck when looking left",
-  "stem": "A 65-year-old man with hypertension, diabetes and hyperlipidaemia has sudden double vision and weakness of his right side. His left eye cannot abduct, and when he tries to look to the left, neither eye moves fully to the left. He has weakness of the right lower face, and his right limbs are paralysed, with power 0/5, while his pupils and eyelid lift are normal. MRI shows a paramedian infarct in the left pons.",
+  "stem": "A 65-year-old man with hypertension, diabetes and hyperlipidaemia has sudden double vision and weakness of his right side. His left eye cannot abduct, and when he tries to look to the left, neither eye moves fully to the left. He has weakness of the right lower face, and his right limbs are paralysed, with power 0/5, while his pupils and eyelid lift are normal. MRI shows a paramedian pontine infarct.",
   "qs": [
    {
     "q": "A single lesion of which structure best explains his eye findings?",
@@ -502,7 +517,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "notes": [
      "",
      "The right abducens nerve supplies only the right lateral rectus, which turns the right eye to the right, not to the left.",
-     "The right abducens nucleus drives gaze to the right, and the infarct is in the left pons.",
+     "The right abducens nucleus drives gaze to the right, through the right lateral rectus and the left medial rectus.",
      "Damage to the left abducens nerve would weaken only the left lateral rectus, and the right eye could still turn to the left."
     ],
     "slides": [
@@ -695,7 +710,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Bell's Palsy Treated with Facial Nerve Decompression",
    "j": "Andresen NS et al. EyeRounds.org, University of Iowa, 2017",
    "pub": "EyeRounds.org, University of Iowa, 2017",
-   "u": "https://webeye.ophth.uiowa.edu/eyeforum/cases/256-Bells-Palsy.htm"
+   "u": "https://eyerounds.org/cases/256-Bells-Palsy.htm"
   },
   "dx": "Right Bell's palsy with complete paralysis of the facial nerve. He had surgical decompression of the nerve, which is beyond the course, and recovered a full reflex blink by 18 months."
  },
@@ -822,7 +837,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "anat3-ocular-muscles"
   ],
   "title": "Bumping into things after dark",
-  "stem": "A 55-year-old woman with Crohn's disease, who has had three bowel resections leaving her with short bowel syndrome, has had progressive night blindness for two years. She sees normally in daylight but is nearly blind in the dark, has trouble driving after dark and bumps into objects. Her corrected visual acuity is 6/5 in both eyes, and her pupils and visual fields are normal. Her serum vitamin A is 0.3 micromol/l, against a normal range of 1.5 to 4.2.",
+  "stem": "A 55-year-old woman with Crohn's disease, who has had three bowel resections leaving her with short bowel syndrome, has had progressive night blindness for two years. She sees normally in daylight but is almost blind in the dark. She finds driving difficult unless conditions are clear and bright, and when walking after dark she bumps into street furniture and parked cars. Her corrected visual acuity is 6/5 in both eyes, and her pupils and visual fields are normal. Her serum vitamin A is 0.3 micromol/l, against a normal range of 1.5 to 4.2.",
   "qs": [
    {
     "q": "Failure of which photoreceptors best explains her symptoms?",

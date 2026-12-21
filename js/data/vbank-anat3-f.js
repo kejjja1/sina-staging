@@ -522,7 +522,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Closure of the anterior neuropore at the cranial end of the tube",
      "Division of the rhombencephalon into metencephalon and myelencephalon"
     ],
-    "why": "The three primary vesicles divide into five secondary vesicles, and the prosencephalon, the forebrain, divides into the telencephalon, which forms the hemispheres and lateral ventricles, and the diencephalon, which forms the thalami and the third ventricle. A single undivided hemisphere with one ventricle and fused thalami shows that the forebrain never divided. Beyond the course: this is alobar holoprosencephaly, in which the forebrain fails to split into right and left halves.",
+    "why": "The three primary vesicles divide into five secondary vesicles, and the prosencephalon, the forebrain, divides into the telencephalon, which forms the hemispheres and lateral ventricles, and the diencephalon, which forms the thalami and the third ventricle. A single undivided hemisphere with one ventricle and fused thalami shows that the forebrain never divided. Beyond the course: this is alobar holoprosencephaly, in which the forebrain fails to divide properly, both into telencephalon and diencephalon and into right and left hemispheres, which is why the thalami are fused and there is a single ventricle.",
     "notes": [
      "The cephalic flexure bends the brain forward at the midbrain to align the forebrain with the brainstem. It does not divide the forebrain into its parts.",
      "",
@@ -703,6 +703,16 @@ SINA.vbank = (SINA.vbank || []).concat([
       "n": 22
      },
      {
+      "src": "files/slides/anat3-descending-tracts/21.jpg",
+      "lec": "Functional anatomy: the descending tracts",
+      "n": 21
+     },
+     {
+      "src": "files/slides/anat3-descending-tracts/23.jpg",
+      "lec": "Functional anatomy: the descending tracts",
+      "n": 23
+     },
+     {
       "src": "files/slides/anat3-descending-tracts/27.jpg",
       "lec": "Functional anatomy: the descending tracts",
       "n": 27
@@ -725,7 +735,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Dysarthria-Clumsy Hand Syndrome in a Patient with a Caudate Nucleus Stroke: A Case Report",
    "j": "Niknam J et al. Clinical Practice and Cases in Emergency Medicine, 2025",
    "pub": "Clinical Practice and Cases in Emergency Medicine, 2025",
-   "u": "https://journalpub.escholarship.org/uciem_cpcem/article/46593/galley/40151/download"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12594249/"
   },
   "dx": "Dysarthria clumsy hand syndrome from a lacunar infarct in the right caudate nucleus and posterior limb of the right internal capsule. The name of the syndrome is beyond the course."
  },
@@ -859,7 +869,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "The foramen ovale carries the mandibular nerve and a small accessory meningeal artery. The artery whose branches groove the calvaria enters through the foramen spinosum.",
      "The foramen rotundum carries the maxillary nerve, V2, and no artery is listed through it.",
      "",
-     "The internal carotid artery enters through the carotid canal and supplies the brain. It does not branch between the skull and the dura."
+     "The internal carotid artery enters through the carotid canal and supplies the brain. Its branches do not run in grooves on the inner surface of the calvaria, where this fracture lies."
     ],
     "slides": [
      {
@@ -963,16 +973,16 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "Premature closure of which suture best explains this head shape?",
     "options": [
-     "The suture between the right and left parietal bones",
-     "The suture between the frontal and two parietal bones",
-     "The suture between the occipital and two parietal bones",
-     "The sutures meeting at the pterion, on the side of the head"
+     "The sagittal suture",
+     "The coronal suture",
+     "The lambdoid suture",
+     "The sutures meeting at the pterion"
     ],
-    "why": "The ridge runs along the midline of the vault from front to back, the course of the sagittal suture, which joins the two parietal bones to each other. Premature closure of a suture causes craniosynostosis, and closure of this one stops the skull widening between the parietal bones, so the head grows long and narrow. Pathology after surgery confirmed sagittal synostosis.",
+    "why": "The ridge runs along the midline of the vault from front to back, the course of the sagittal suture, which joins the two parietal bones to each other. Premature closure of a suture causes craniosynostosis. Beyond the course: closure of this suture stops the skull widening between the parietal bones, so the head grows long and narrow. Pathology after surgery confirmed sagittal synostosis.",
     "notes": [
      "",
-     "This is the coronal suture, which runs across the top of the head from side to side, not along the midline from front to back.",
-     "This is the lambdoid suture, at the back of the head, which does not run along the midline of the top of the head.",
+     "The coronal suture joins the frontal bone to the two parietal bones and runs across the head from side to side, not along the midline.",
+     "The lambdoid suture joins the occipital bone to the two parietal bones at the back of the head, not along the top.",
      "The pterion is where the frontal, parietal, sphenoid and temporal bones meet in an H shape on the side of the skull, not in the midline."
     ],
     "slides": [

@@ -193,7 +193,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "The superior meatus, between the middle and the superior concha",
      "The spheno-ethmoidal recess, between the superior concha and the roof"
     ],
-    "why": "Tears drain into the nose through the nasolacrimal duct, whose orifice lies in the inferior meatus under the inferior concha. A mass filling the whole nasal cavity covers this orifice, so tears cannot drain and overflow onto the cheek. The bulge at the inner corner of the eye was a hard inflammatory mass, and the tumour had also invaded the medial wall of the orbit.",
+    "why": "Tears drain into the nose through the nasolacrimal duct, whose orifice lies in the inferior meatus under the inferior concha. A mass filling the whole nasal cavity can cover this orifice or press on the duct along its course, so tears cannot drain and overflow onto the cheek. The bulge at the inner corner of the eye was a hard inflammatory mass, and the tumour had also invaded the medial wall of the orbit.",
     "notes": [
      "",
      "The middle meatus receives the maxillary and frontal sinuses and the anterior and middle ethmoidal cells. Blocking it causes sinusitis, not a watering eye.",
@@ -205,11 +205,6 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/anat3-sinuses/06.jpg",
       "lec": "Nose and paranasal sinuses",
       "n": 6
-     },
-     {
-      "src": "files/slides/anat3-sinuses/07.jpg",
-      "lec": "Nose and paranasal sinuses",
-      "n": 7
      },
      {
       "src": "files/slides/anat3-sinuses/16.jpg",
@@ -391,7 +386,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "anat3-sinuses"
   ],
   "title": "Surgery through the nose at 36 weeks",
-  "stem": "A 27-year-old woman in her 36th week of pregnancy has a severe headache and acute loss of vision in the left eye, with severe bitemporal visual field loss. MRI shows a 2.1 by 1.3 cm haemorrhagic suprasellar mass compressing the optic chiasm. Surgeons operate endoscopically through both nostrils and push the left middle turbinate outward to widen the corridor toward the opening of the sinus that lies directly below the pituitary.",
+  "stem": "A 27-year-old woman at 36 weeks of pregnancy has a severe headache and acute loss of vision in the left eye, with severe bitemporal visual field loss. MRI shows a 2.1 by 1.3 cm haemorrhagic suprasellar mass compressing the optic chiasm. Surgeons operate endoscopically through both nostrils and push the left middle turbinate outward to widen the corridor toward the opening of the sinus that lies directly below the pituitary.",
   "qs": [
    {
     "q": "In which part of the nasal cavity do they look for this opening?",
@@ -514,7 +509,7 @@ SINA.vbank = (SINA.vbank || []).concat([
   "lecs": [
    "anat3-sinuses"
   ],
-  "title": "A soft swelling on the forehead",
+  "title": "A red, tender swelling on the forehead",
   "stem": "A 32-year-old man has a 1-week history of progressive frontal headache, 2 weeks after an upper respiratory infection that settled on its own. There is a tense, red, warm, tender and fluctuant swelling over the frontal region, and no focal neurological deficit. His white cell count is 15,000 per cubic mm and CRP is 150 mg/L. CT shows near-complete opacification of the frontal sinuses, a frontal epidural collection and a small left subgaleal collection.",
   "qs": [
    {
@@ -734,7 +729,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "why": "Wasting of one half of the tongue with deviation to that side points to the motor nerve of the tongue, the hypoglossal nerve. The hypoglossal nerve supplies all the tongue muscles except palatoglossus, which is supplied by the vagus nerve, so palatoglossus keeps its supply. Beyond the course: the tongue deviates toward the weak side because the healthy genioglossus pushes it across.",
     "notes": [
      "The hyoglossus is supplied by the hypoglossal nerve like the other extrinsic muscles apart from palatoglossus.",
-     "The genioglossus is supplied by the hypoglossal nerve. It is the protruding muscle, and its weakness is why the tongue deviates.",
+     "The genioglossus is supplied by the hypoglossal nerve. It is the protruding muscle. Beyond the course: its weakness on one side is why the tongue deviates.",
      "",
      "The styloglossus is supplied by the hypoglossal nerve like the other extrinsic muscles apart from palatoglossus."
     ],
@@ -1239,7 +1234,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "anat3-oral-cavity"
   ],
   "title": "Numb at the back of the tongue",
-  "stem": "During a neurological examination, a 40-year-old man cannot feel a cotton bud touched to the left side of the back of his tongue, behind the V-shaped groove. He also cannot taste a bitter solution placed in the same area. Touch and taste on the front of the tongue are normal on both sides, and his tongue moves normally.",
+  "stem": "During a neurological examination, a 40-year-old man cannot feel a cotton bud touched to the left side of the back of his tongue, behind the V-shaped groove. He also cannot taste a solution placed in the same area. Touch and taste on the front of the tongue are normal on both sides, and his tongue moves normally.",
   "qs": [
    {
     "q": "Which nerve is most likely damaged?",
@@ -1266,11 +1261,6 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/anat3-oral-cavity/09.jpg",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 9
-     },
-     {
-      "src": "files/slides/anat3-oral-cavity/18.jpg",
-      "lec": "Oral cavity proper, tongue and palate",
-      "n": 18
      }
     ],
     "answer": 2

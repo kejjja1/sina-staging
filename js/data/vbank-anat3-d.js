@@ -233,6 +233,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "n": 21
      },
      {
+      "src": "files/slides/anat3-brainstem/22.jpg",
+      "lec": "Anatomy of the brainstem",
+      "n": 22
+     },
+     {
       "src": "files/slides/anat3-larynx/55.jpg",
       "lec": "Anatomy of the larynx",
       "n": 55
@@ -766,7 +771,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "The foramen of Monro, at the front of the third ventricle",
      "The third ventricle, with its lateral walls on the thalami"
     ],
-    "why": "The cerebellum lies behind the pons and medulla oblongata and is separated from them by the cavity of the fourth ventricle, one of its anterior relations. A large swollen infarct with mass effect presses forward on the fourth ventricle and blocks the flow of CSF through it, causing obstructive hydrocephalus, which is what made him somnolent on day 1. He needed an external ventricular drain.",
+    "why": "The cerebellum lies behind the pons and medulla oblongata and is separated from them by the cavity of the fourth ventricle, one of its anterior relations. A large swollen infarct with mass effect presses forward on the fourth ventricle and blocks the flow of CSF through it, causing obstructive hydrocephalus. Beyond the course: the rising pressure from hydrocephalus is what made him somnolent on day 1, and he needed an external ventricular drain.",
     "notes": [
      "The lateral ventricles lie within the cerebral hemispheres, in the compartment above the tentorium, far from a swollen cerebellum.",
      "",
@@ -803,6 +808,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/anat3-diencephalon/10.jpg",
       "lec": "Anatomy of the diencephalon",
       "n": 10
+     },
+     {
+      "src": "files/slides/anat3-ventricles/54.jpg",
+      "lec": "Anatomy of the ventricles and CSF",
+      "n": 54
      }
     ],
     "answer": 1
@@ -930,7 +940,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Dysarthria-Clumsy Hand Syndrome in a Patient with a Caudate Nucleus Stroke: A Case Report",
    "j": "Niknam J et al. Clinical Practice and Cases in Emergency Medicine, 2025",
    "pub": "Clinical Practice and Cases in Emergency Medicine, 2025",
-   "u": "https://journalpub.escholarship.org/uciem_cpcem/article/46593/galley/40151/download"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12594249/"
   },
   "dx": "Dysarthria clumsy hand syndrome from a lacunar infarct of the right caudate nucleus extending into the posterior limb of the right internal capsule. His slurred speech had resolved by discharge two days later, and his left arm was still 4/5 at two weeks."
  },
@@ -1127,7 +1137,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "anat3-cerebrum"
   ],
   "title": "Jerky movements and a family history",
-  "stem": "A 62-year-old woman has had involuntary, irregular, jerky movements of her arms and legs for three years, with behaviour changes, progressive cognitive decline, forgetfulness and emotional instability. Her father was diagnosed with Huntington disease at age 50. She has choreiform movements of the face, trunk and limbs, with no limb weakness or focal deficit. CT shows mild atrophy of one deep grey nucleus on both sides, with mild ex vacuo dilatation of the frontal horns of the lateral ventricles.",
+  "stem": "A 62-year-old woman has had involuntary, irregular, jerky movements of her arms and legs for three years, with behaviour changes, progressive cognitive decline, forgetfulness and emotional instability. Her father developed a similar illness at age 50. She has choreiform movements of the face, trunk and limbs, with no limb weakness or focal deficit. CT shows mild atrophy of one deep grey nucleus on both sides, with mild ex vacuo dilatation of the frontal horns of the lateral ventricles.",
   "qs": [
    {
     "q": "Atrophy of which nucleus best explains the widened frontal horns?",
@@ -1421,6 +1431,16 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/anat3-brainstem/33.jpg",
       "lec": "Anatomy of the brainstem",
       "n": 33
+     },
+     {
+      "src": "files/slides/anat3-ventricles/28.jpg",
+      "lec": "Anatomy of the ventricles and CSF",
+      "n": 28
+     },
+     {
+      "src": "files/slides/anat3-ventricles/34.jpg",
+      "lec": "Anatomy of the ventricles and CSF",
+      "n": 34
      }
     ],
     "answer": 0
@@ -1441,7 +1461,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "anat3-diencephalon"
   ],
   "title": "A teenager who is never thirsty",
-  "stem": "An 18-year-old man had a suprasellar craniopharyngioma removed at age 13, which left him with panhypopituitarism and diabetes insipidus. Since the operation he has had an insatiable appetite and steals food, and he became threatening when food was locked away, while his BMI has risen from 25 to 41 kg/m2. When asked, he says he never feels thirsty, and he is now admitted obtunded with severe hypernatraemia.",
+  "stem": "An 18-year-old man had a suprasellar craniopharyngioma removed at age 13, which left him with panhypopituitarism and diabetes insipidus. Since the operation his body mass index has risen from 25 to 41 kg/m2. He has an insatiable appetite, steals food and became threatening when food was locked away. He is admitted obtunded with severe hypernatraemia, and once he is alert enough to answer, he says he never feels thirsty.",
   "qs": [
    {
     "q": "Damage to which region best explains his loss of thirst and his insatiable appetite?",

@@ -705,27 +705,27 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/anat3-descending-tracts/21.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 21
+      "n": 23
      },
      {
       "src": "files/slides/anat3-descending-tracts/23.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 23
+      "n": 25
      },
      {
       "src": "files/slides/anat3-descending-tracts/27.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 27
+      "n": 29
      },
      {
       "src": "files/slides/anat3-descending-tracts/28.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 28
+      "n": 30
      },
      {
       "src": "files/slides/anat3-descending-tracts/29.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 29
+      "n": 31
      }
     ],
     "answer": 2
@@ -839,7 +839,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/anat3-ascending-tracts/34.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 34
+      "n": 35
      }
     ],
     "answer": 3

@@ -674,7 +674,7 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/anat3-pharynx/33.jpg",
       "lec": "Anatomy of the pharynx",
-      "n": 33
+      "n": 34
      }
     ],
     "answers": [
@@ -703,7 +703,7 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/anat3-pharynx/38.jpg",
       "lec": "Anatomy of the pharynx",
-      "n": 38
+      "n": 40
      }
     ],
     "answer": 2
@@ -1312,7 +1312,7 @@ SINA.cases = (SINA.cases || []).concat([
      {
       "src": "files/slides/anat3-descending-tracts/25.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 25
+      "n": 27
      },
      {
       "src": "files/slides/anat3-cerebrum/23.jpg",

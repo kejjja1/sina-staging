@@ -31027,8 +31027,8 @@ SINA.lectures["anat3-nasal-cavity"] = {
  "subject": "anat3",
  "group": "ENT",
  "title": "Anatomy of the nasal cavity",
- "sourceFile": "ANATOMY OF THE NASAL CAVITY.pdf (Anatomy 4, FM2S4, Pr Hajjij Amal, 2025/2026)",
- "sourceUrl": "https://drive.google.com/file/d/1hpMtmepol13b55UVNWY3cTEyCV5pZZcf/view?usp=drivesdk",
+ "sourceFile": "ANATOMY OF THE NASAL CAVITY.pdf (Anatomy 4, FM2S4, Pr Hajjij Amal, 2026/2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1MgyuHHMgWEom_6pxNi58Z3caDlg3u9o0/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> This page follows Pr Hajjij Amal's lecture: embryology, the descriptive anatomy of the nasal cavity and its four walls, the conchae and meatuses, the blood supply and innervation, the relations, the clinical correlations and nasal physiology. Every fact was cross-checked against at least two references, listed at the bottom. If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -32432,7 +32432,7 @@ SINA.lectures["anat3-nasal-cavity"] = {
     3
    ],
    "multi": true,
-   "why": "Six pieces: the medial side of the maxillary body, the medial side of the frontal process of the maxilla, the medial aspect of the ethmoid, the lacrimal bone, the perpendicular plate of the palatine and the medial plate of the pterygoid process. The vomer is septal.",
+   "why": "Six pieces: the medial side of the maxillary body, the medial side of the frontal process of the maxilla, the medial aspect of the ethmoid, the lacrimal bone, the perpendicular plate of the palatine and the medial plate of the pterygoid process. The vomer is septal. This year's slide says vertical blade for the perpendicular plate, and internal wing for the medial plate.",
    "notes": [
     "",
     "",
@@ -34185,8 +34185,8 @@ SINA.lectures["anat3-larynx"] = {
  "subject": "anat3",
  "group": "ENT",
  "title": "Anatomy of the larynx",
- "sourceFile": "PART1-ANATOMY OF THE LARYNX.pdf (Anatomy 4, FM2, Pr Hajjij Amal, 2025/2026)",
- "sourceUrl": "https://drive.google.com/file/d/1g2pSurnFvPXtbuB2ow4XRNl65n0pRpi8/view?usp=drivesdk",
+ "sourceFile": "PART1-ANATOMY OF THE LARYNX.pdf (Anatomy 4, FM2, Pr Hajjij Amal, 2026/2027)",
+ "sourceUrl": "https://drive.google.com/file/d/13OlxZqFgqhyOt_A9742WDTE_2-kQsmX9/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> This page follows Pr Hajjij Amal's lecture: the situation and fixation of the larynx, its nine cartilages, joints and ligaments, the intrinsic and extrinsic muscles, the topographical compartments, histology, relations, blood supply and innervation, the physiology of phonation and the clinical correlations. Every fact was cross-checked against at least two references, listed at the bottom. If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -37625,8 +37625,8 @@ SINA.lectures["anat3-pharynx"] = {
  "subject": "anat3",
  "group": "ENT",
  "title": "Anatomy of the pharynx",
- "sourceFile": "Part 2 - ANATOMY OF THE PHARYNX.pdf (Anatomy 4, FM2, Pr Hajjij Amal, 2025/2026)",
- "sourceUrl": "https://drive.google.com/file/d/1RH6Ue3qX5vLDcJTFylFFBuMzLUb-97f9/view?usp=drivesdk",
+ "sourceFile": "Part 2 - ANATOMY OF THE PHARYNX.pdf (Anatomy 4, FM2, Pr Hajjij Amal, 2026/2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1P5vSRVD3XBEdGiX5LFpRsPyQL3o96CHc/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> This page follows Pr Hajjij Amal's lecture: the configuration and boundaries of the pharynx, the structure of its wall, the constrictor and longitudinal muscles with their nerves, the three subdivisions, the blood supply, lymphatics and innervation, and the physiology of deglutition. Every fact was cross-checked against at least two references, listed at the bottom. If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -37637,7 +37637,7 @@ SINA.lectures["anat3-pharynx"] = {
   {
    "id": "wall",
    "title": "Wall and muscles",
-   "html": "<p>Three layers: <strong>fibrous tunic</strong>, <strong>superficial muscular tunic</strong> and <strong>deep pharyngeal mucosa</strong>. The <strong>buccopharyngeal fascia</strong> covers the outer surface of the constrictors; the <strong>pharyngobasilar fascia</strong> lines their deep surface. The mucosa continues with the nasal and auditory tube mucosa above, the oral mucosa in the oropharynx and the laryngeal mucosa below.</p><p>The muscles form two coats: three circular <strong>constrictors</strong>, which form the posterior wall, and three longitudinal <strong>elevators</strong> running down inside them.</p><p><strong>Motor nerve names.</strong> The lecture names the same motor fibres three ways: the vagus, the pharyngeal plexus and the cranial root of the accessory nerve (XI). The cranial root of XI joins the vagus, whose pharyngeal branch delivers the fibres through the plexus.</p><h3>Constrictors</h3><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Muscle</th><th scope='col'>Origin</th><th scope='col'>Insertion</th><th scope='col'>Nerve</th></tr></thead><tbody><tr><th scope='row'>Superior (quadrilateral)</th><td>Pterygoid hamulus, pterygomandibular raphe, medial surface of the mandible at the upper end of the mylohyoid line, side of the posterior part of the tongue</td><td>Median fibrous raphe; pharyngeal tubercle on the skull base</td><td>Pharyngeal branch of the vagus</td></tr><tr><th scope='row'>Middle (fan shaped)</th><td>Lower part of the stylohyoid ligament, lesser cornu and upper border of the greater cornu of the hyoid</td><td>Median fibrous raphe</td><td>Pharyngeal branch of the vagus</td></tr><tr><th scope='row'>Inferior: thyropharyngeus</th><td>Oblique line on the lamina of the thyroid cartilage; tendinous band between the inferior thyroid tubercle and the cricoid</td><td>Median fibrous raphe</td><td>Pharyngeal plexus and external laryngeal nerve</td></tr><tr><th scope='row'>Inferior: cricopharyngeus</th><td>Cricoid cartilage</td><td>No raphe: a continuous sling round the pharyngo-oesophageal junction</td><td>Recurrent laryngeal nerve</td></tr></tbody></table></div><p>The slide's table gives every constrictor a median-raphe insertion; cricopharyngeus has none. All three help in deglutition and overlap like stacked flowerpots. Cricopharyngeus acts as the upper oesophageal sphincter.</p><h3>Longitudinal muscles (elevators)</h3><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Muscle</th><th scope='col'>Origin</th><th scope='col'>Nerve</th></tr></thead><tbody><tr><th scope='row'>Stylopharyngeus</th><td>Medial surface of the base of the styloid process</td><td>Glossopharyngeal (IX), its only muscle</td></tr><tr><th scope='row'>Salpingopharyngeus</th><td>Lower part of the cartilage of the auditory tube (salpinx, tube); runs in the salpingopharyngeal fold</td><td>Pharyngeal plexus</td></tr><tr><th scope='row'>Palatopharyngeus</th><td>Two fasciculi, anterior and posterior, from the upper surface of the palatine aponeurosis and the posterior border of the hard palate</td><td>Pharyngeal plexus</td></tr></tbody></table></div><p>The slide gives palatopharyngeus only the palatine aponeurosis. All three insert on the posterior border of the lamina of the thyroid cartilage, not the raphe. They elevate the larynx and shorten the pharynx during swallowing; some palatopharyngeus fibres form the <strong>palatopharyngeal sphincter</strong>, which closes the nasopharyngeal isthmus.</p><p><strong>Muscles of the soft palate:</strong> tensor veli palatini, levator veli palatini, musculus uvulae and palatopharyngeus (standard texts add palatoglossus). All are supplied by the vagus except tensor veli palatini (V3).</p>"
+   "html": "<p>Three layers: <strong>fibrous tunic</strong>, <strong>superficial muscular tunic</strong> and <strong>deep pharyngeal mucosa</strong>. The <strong>buccopharyngeal fascia</strong> covers the outer surface of the constrictors; the <strong>pharyngobasilar fascia</strong> lines their deep surface. This year's slide names them the peri-pharyngeal and intra-pharyngeal fascia. The mucosa continues with the nasal and auditory tube mucosa above, the oral mucosa in the oropharynx and the laryngeal mucosa below.</p><p>The muscles form two coats: three circular <strong>constrictors</strong>, which form the posterior wall, and three longitudinal <strong>elevators</strong> running down inside them.</p><p><strong>Motor nerve names.</strong> The lecture names the same motor fibres three ways: the vagus, the pharyngeal plexus and the cranial root of the accessory nerve (XI). The cranial root of XI joins the vagus, whose pharyngeal branch delivers the fibres through the plexus.</p><h3>Constrictors</h3><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Muscle</th><th scope='col'>Origin</th><th scope='col'>Insertion</th><th scope='col'>Nerve</th></tr></thead><tbody><tr><th scope='row'>Superior (quadrilateral)</th><td>Pterygoid hamulus, pterygomandibular raphe, medial surface of the mandible at the upper end of the mylohyoid line, side of the posterior part of the tongue</td><td>Median fibrous raphe; pharyngeal tubercle on the skull base</td><td>Pharyngeal branch of the vagus</td></tr><tr><th scope='row'>Middle (fan shaped)</th><td>Lower part of the stylohyoid ligament, lesser cornu and upper border of the greater cornu of the hyoid</td><td>Median fibrous raphe</td><td>Pharyngeal branch of the vagus</td></tr><tr><th scope='row'>Inferior: thyropharyngeus</th><td>Oblique line on the lamina of the thyroid cartilage; tendinous band between the inferior thyroid tubercle and the cricoid</td><td>Median fibrous raphe</td><td>Pharyngeal plexus and external laryngeal nerve</td></tr><tr><th scope='row'>Inferior: cricopharyngeus</th><td>Cricoid cartilage</td><td>No raphe: a continuous sling round the pharyngo-oesophageal junction</td><td>Recurrent laryngeal nerve</td></tr></tbody></table></div><p>The slide's table gives every constrictor a median-raphe insertion; cricopharyngeus has none. All three help in deglutition and overlap like stacked flowerpots. Cricopharyngeus acts as the upper oesophageal sphincter.</p><h3>Longitudinal muscles (elevators)</h3><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Muscle</th><th scope='col'>Origin</th><th scope='col'>Nerve</th></tr></thead><tbody><tr><th scope='row'>Stylopharyngeus</th><td>Medial surface of the base of the styloid process</td><td>Glossopharyngeal (IX), its only muscle</td></tr><tr><th scope='row'>Salpingopharyngeus</th><td>Lower part of the cartilage of the auditory tube (salpinx, tube); runs in the salpingopharyngeal fold</td><td>Pharyngeal plexus</td></tr><tr><th scope='row'>Palatopharyngeus</th><td>Two fasciculi, anterior and posterior, from the upper surface of the palatine aponeurosis and the posterior border of the hard palate</td><td>Pharyngeal plexus</td></tr></tbody></table></div><p>The slide gives palatopharyngeus only the palatine aponeurosis. All three insert on the posterior border of the lamina of the thyroid cartilage, not the raphe. They elevate the larynx and shorten the pharynx during swallowing; some palatopharyngeus fibres form the <strong>palatopharyngeal sphincter</strong>, which closes the nasopharyngeal isthmus.</p><p><strong>Muscles of the soft palate:</strong> tensor veli palatini, levator veli palatini, musculus uvulae and palatopharyngeus (standard texts add palatoglossus). All are supplied by the vagus except tensor veli palatini (V3).</p>"
   },
   {
    "id": "parts",
@@ -37647,7 +37647,7 @@ SINA.lectures["anat3-pharynx"] = {
   {
    "id": "nerves",
    "title": "Blood supply, lymphatics and innervation",
-   "html": "<div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Vessel</th><th scope='col'>Source</th></tr></thead><tbody><tr><th scope='row'>Ascending pharyngeal artery</th><td>External carotid, its second branch</td></tr><tr><th scope='row'>Ascending palatine and tonsillar arteries</th><td>Facial artery</td></tr><tr><th scope='row'>Greater palatine and pharyngeal arteries</th><td>Maxillary artery</td></tr><tr><th scope='row'>Lingual artery</th><td>External carotid</td></tr><tr><th scope='row'>Pharyngeal venous plexus</th><td>Drains to the internal jugular vein</td></tr><tr><th scope='row'>Lymph</th><td>Jugulodigastric (tonsillar) node</td></tr></tbody></table></div><p>The <strong>pharyngeal plexus</strong> is formed by IX, X and sympathetic fibres from the superior cervical ganglion.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Type</th><th scope='col'>Supply</th></tr></thead><tbody><tr><th scope='row'>Motor</th><td>Vagus: all muscles of the pharynx and soft palate except stylopharyngeus (IX) and tensor veli palatini (V3)</td></tr><tr><th scope='row'>Sensory, upper pharynx</th><td>Maxillary (V2) and glossopharyngeal (IX)</td></tr><tr><th scope='row'>Sensory, lower pharynx</th><td>Vagus (X), including the internal laryngeal nerve</td></tr></tbody></table></div>"
+   "html": "<div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Vessel</th><th scope='col'>Source</th></tr></thead><tbody><tr><th scope='row'>Ascending pharyngeal artery</th><td>External carotid, its second branch</td></tr><tr><th scope='row'>Ascending palatine and tonsillar arteries</th><td>Facial artery</td></tr><tr><th scope='row'>Greater palatine and pharyngeal arteries</th><td>Maxillary artery</td></tr><tr><th scope='row'>Lingual artery</th><td>External carotid</td></tr><tr><th scope='row'>Pharyngeal venous plexus</th><td>Drains to the internal jugular vein</td></tr><tr><th scope='row'>Lymph</th><td>Jugulodigastric (tonsillar) node</td></tr></tbody></table></div><p>The <strong>pharyngeal plexus</strong> is formed by IX, X and sympathetic fibres from the superior cervical ganglion.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Type</th><th scope='col'>Supply</th></tr></thead><tbody><tr><th scope='row'>Motor</th><td>Vagus: all muscles of the pharynx and soft palate except stylopharyngeus (IX) and tensor veli palatini (V3)</td></tr><tr><th scope='row'>Sensory, nasopharynx</th><td>Pharyngeal branch of the pterygopalatine ganglion, with maxillary (V2) fibres</td></tr><tr><th scope='row'>Sensory, oropharynx</th><td>Glossopharyngeal (IX)</td></tr><tr><th scope='row'>Sensory, laryngopharynx</th><td>Internal laryngeal nerve, a branch of the vagus (X)</td></tr></tbody></table></div>"
   },
   {
    "id": "swallow",
@@ -38519,7 +38519,7 @@ SINA.lectures["anat3-pharynx"] = {
     {
      "src": "files/slides/anat3-pharynx/36.jpg",
      "lec": "Anatomy of the pharynx",
-     "n": 36
+     "n": 38
     }
    ],
    "answer": 1,
@@ -38560,7 +38560,7 @@ SINA.lectures["anat3-pharynx"] = {
     {
      "src": "files/slides/anat3-pharynx/35.jpg",
      "lec": "Anatomy of the pharynx",
-     "n": 35
+     "n": 37
     }
    ],
    "answer": 3,
@@ -38714,9 +38714,9 @@ SINA.lectures["anat3-pharynx"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat3-pharynx/43.jpg",
+     "src": "files/slides/anat3-pharynx/26-42.jpg",
      "lec": "Anatomy of the pharynx",
-     "n": 43
+     "n": 42
     }
    ]
   },
@@ -38973,7 +38973,7 @@ SINA.lectures["anat3-pharynx"] = {
     2
    ],
    "multi": true,
-   "why": "Three layers. The buccopharyngeal fascia covers the outer surface of the constrictors; the pharyngobasilar fascia lines their deep surface. The mucosa continues with the nasal and tubal mucosa in the nasopharynx, the oral mucosa in the oropharynx and the laryngeal mucosa in the laryngopharynx.",
+   "why": "Three layers. The buccopharyngeal fascia covers the outer surface of the constrictors; the pharyngobasilar fascia lines their deep surface. The mucosa continues with the nasal and tubal mucosa in the nasopharynx, the oral mucosa in the oropharynx and the laryngeal mucosa in the laryngopharynx. This year's slide calls these two layers the peri-pharyngeal and intra-pharyngeal fascia.",
    "notes": [
     "The pharyngobasilar fascia lines the deep surface; the buccopharyngeal is outside.",
     "",
@@ -39387,7 +39387,12 @@ SINA.lectures["anat3-pharynx"] = {
     {
      "src": "files/slides/anat3-pharynx/33.jpg",
      "lec": "Anatomy of the pharynx",
-     "n": 33
+     "n": 34
+    },
+    {
+     "src": "files/slides/anat3-pharynx/26-35.jpg",
+     "lec": "Anatomy of the pharynx",
+     "n": 35
     }
    ]
   },
@@ -39458,7 +39463,7 @@ SINA.lectures["anat3-pharynx"] = {
     {
      "src": "files/slides/anat3-pharynx/33.jpg",
      "lec": "Anatomy of the pharynx",
-     "n": 33
+     "n": 34
     }
    ]
   },
@@ -39551,7 +39556,7 @@ SINA.lectures["anat3-pharynx"] = {
     {
      "src": "files/slides/anat3-pharynx/33.jpg",
      "lec": "Anatomy of the pharynx",
-     "n": 33
+     "n": 34
     }
    ]
   },
@@ -39648,7 +39653,7 @@ SINA.lectures["anat3-pharynx"] = {
     {
      "src": "files/slides/anat3-pharynx/35.jpg",
      "lec": "Anatomy of the pharynx",
-     "n": 35
+     "n": 37
     }
    ]
   },
@@ -39812,7 +39817,7 @@ SINA.lectures["anat3-pharynx"] = {
     {
      "src": "files/slides/anat3-pharynx/38.jpg",
      "lec": "Anatomy of the pharynx",
-     "n": 38
+     "n": 40
     }
    ]
   },
@@ -39883,7 +39888,7 @@ SINA.lectures["anat3-pharynx"] = {
     {
      "src": "files/slides/anat3-pharynx/38.jpg",
      "lec": "Anatomy of the pharynx",
-     "n": 38
+     "n": 40
     }
    ]
   },
@@ -40236,6 +40241,53 @@ SINA.lectures["anat3-pharynx"] = {
      }
     ]
    }
+  },
+  {
+   "q": "A swab touches a patient's throat at three levels. Which sensory pairings are right?",
+   "options": [
+    "Nasopharynx: pharyngeal branch of the pterygopalatine ganglion, with maxillary fibres",
+    "Oropharynx: glossopharyngeal nerve",
+    "Laryngopharynx: recurrent laryngeal nerve",
+    "Laryngopharynx: internal laryngeal nerve",
+    "Oropharynx: cranial root of the accessory nerve"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Each level has its own sensory nerve. Maxillary fibres reach the nasopharynx through the pterygopalatine ganglion, the glossopharyngeal nerve covers the oropharynx, and the internal laryngeal nerve covers the laryngopharynx. The accessory fibres in the plexus are motor.",
+   "notes": [
+    "These fibres come from the maxillary division of the trigeminal nerve.",
+    "The glossopharyngeal nerve gives sensation here and moves only stylopharyngeus.",
+    "The recurrent laryngeal nerve is sensory below the vocal folds, not in the laryngopharynx.",
+    "The internal laryngeal nerve runs under the mucosa of the piriform recess.",
+    "The cranial root of the accessory nerve is motor, through the pharyngeal plexus."
+   ],
+   "tags": [
+    "Pharynx - sensory innervation by level"
+   ],
+   "level": "understanding",
+   "sec": "nerves",
+   "refs": [
+    {
+     "t": "OpenAnesthesia: Pharyngeal anatomy and innervation",
+     "u": "https://www.openanesthesia.org/keywords/pharyngeal-anatomy-innervation-reflexes-and-clinical-considerations/"
+    },
+    {
+     "t": "Kenhub: Nerves of the pharynx",
+     "u": "https://www.kenhub.com/en/start/parapharyngeal-space-nerves"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-pharynx/26-35.jpg",
+     "lec": "Anatomy of the pharynx",
+     "n": 35
+    }
+   ],
+   "followUps": {}
   }
  ],
  "cards": [
@@ -40554,8 +40606,8 @@ SINA.lectures["anat3-thyroid"] = {
  "subject": "anat3",
  "group": "ENT",
  "title": "Anatomy of the thyroid gland",
- "sourceFile": "Anatomy of the Thyroid Gland EFM2.pdf (Anatomy 4, ENT Anatomy, Pr Hajjij Amal)",
- "sourceUrl": "https://drive.google.com/file/d/1nhEmkMKYaourql1JANqTsSu3wuD7oNd1/view?usp=drivesdk",
+ "sourceFile": "Anatomy of the Thyroid Gland EFM2.pdf (Anatomy 4, ENT Anatomy, Pr Hajjij Amal, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/12tGISOK-aYOespRR1XFKzLp45x_UIRHU/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> This page follows Pr Hajjij Amal's lecture: the situation and morphology of the gland, the thyroid region and its two capsules, the relations with the laryngo-tracheal axis, the recurrent nerves and the parathyroids, the blood supply and lymphatics, and the physiology of the thyroid and parathyroid glands. Every fact was cross-checked against at least two references, listed at the bottom. If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -40566,7 +40618,7 @@ SINA.lectures["anat3-thyroid"] = {
   {
    "id": "morphology",
    "title": "Morphology and aspect",
-   "html": "<p>Two vertical <strong>lateral lobes</strong> joined by a horizontal <strong>isthmus</strong>: an H or butterfly moulded on the aerodigestive axis. Lobes 6 cm high; 6 cm across the lateral edges; isthmus 1 cm wide by 1.5 cm high; about 30 g, variable, larger in women.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Part of the lateral lobe</th><th scope='col'>Description</th></tr></thead><tbody><tr><th scope='row'>Apex (upper pole)</th><td>Tapered; on the posteroinferior thyroid cartilage</td></tr><tr><th scope='row'>Base (lower pole)</th><td>Rounded; 1 to 2 cm above the sternum</td></tr><tr><th scope='row'>Anterolateral face</th><td>Convex, superficial, under the strap muscles</td></tr><tr><th scope='row'>Medial (visceral) face</th><td>On the side of the trachea and lower larynx</td></tr><tr><th scope='row'>Posterior face</th><td>Moulded on the vasculo-nervous bundle of the neck</td></tr></tbody></table></div><p>The isthmus is flattened and higher than wide, with concave upper and lower edges. From its upper edge, left of the midline, rises the inconstant <strong>pyramidal lobe</strong>, of variable length.</p><p>The parenchyma is reddish brown and soft, in an adherent fibrous capsule. A cellular sheath around it, continued onto the pedicles, lets the gland be mobilised in its lodge.</p>"
+   "html": "<p>Two vertical <strong>lateral lobes</strong> joined by a horizontal <strong>isthmus</strong>: an H or butterfly moulded on the aerodigestive axis. Lobes 6 cm high; 6 cm across the lateral edges; isthmus 1 cm wide by 1.5 cm high; about 30 g, variable, larger in women, and larger still during menstruation and pregnancy.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Part of the lateral lobe</th><th scope='col'>Description</th></tr></thead><tbody><tr><th scope='row'>Apex (upper pole)</th><td>Tapered; on the posteroinferior thyroid cartilage</td></tr><tr><th scope='row'>Base (lower pole)</th><td>Rounded; 1 to 2 cm above the sternum</td></tr><tr><th scope='row'>Anterolateral face</th><td>Convex, superficial, under the strap muscles</td></tr><tr><th scope='row'>Medial (visceral) face</th><td>On the side of the trachea and lower larynx</td></tr><tr><th scope='row'>Posterior face</th><td>Moulded on the vasculo-nervous bundle of the neck</td></tr></tbody></table></div><p>The isthmus is flattened and higher than wide, with concave upper and lower edges. From its upper edge, left of the midline, rises the inconstant <strong>pyramidal lobe</strong>, of variable length.</p><p>The parenchyma is reddish brown and soft, in an adherent fibrous capsule. A cellular sheath around it, continued onto the pedicles, lets the gland be mobilised in its lodge.</p>"
   },
   {
    "id": "region",
@@ -43040,6 +43092,46 @@ SINA.lectures["anat3-thyroid"] = {
      }
     ]
    }
+  },
+  {
+   "q": "A healthy woman's thyroid was measured before pregnancy and again near term, and it is slightly larger near term. Which explanation fits the lecture?",
+   "options": [
+    "Normal, because the gland grows in pregnancy and also in menstruation",
+    "Abnormal, because the gland keeps a constant size and weight in adults",
+    "Abnormal, because the gland normally shrinks in size during pregnancy",
+    "Normal, because the gland is always smaller in women than in men"
+   ],
+   "answer": 0,
+   "why": "Thyroid size is not fixed. It is usually larger in women, and it grows further during menstruation and pregnancy, so a small increase near term is expected.",
+   "notes": [
+    "The slide gives both menstruation and pregnancy as times when the gland grows.",
+    "The lecture says the weight, about 30 g, is variable.",
+    "It grows during pregnancy, it does not shrink.",
+    "The gland is usually larger in women."
+   ],
+   "tags": [
+    "Thyroid - size in women"
+   ],
+   "level": "application",
+   "sec": "morphology",
+   "refs": [
+    {
+     "t": "StatPearls: Histology, Thyroid Gland",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK551659/"
+    },
+    {
+     "t": "Thyroid volume in pregnancy: cross-sectional study",
+     "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10635786/"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-thyroid/15.jpg",
+     "lec": "Anatomy of the thyroid gland",
+     "n": 15
+    }
+   ],
+   "followUps": {}
   }
  ],
  "cards": [
@@ -46017,8 +46109,8 @@ SINA.lectures["anat3-ear-1"] = {
  "subject": "anat3",
  "group": "ENT",
  "title": "Anatomy of the ear, part 1: external and middle ear",
- "sourceFile": "Ear Anatomy part 1.pdf (Anatomy 3, ENT Anatomy, Pr Hajjij Amal, 2025/2026)",
- "sourceUrl": "https://drive.google.com/file/d/15-8NM-0S3PbrO0CzjVsvvmV5XWH6yeki/view?usp=drivesdk",
+ "sourceFile": "Ear Anatomy part 1.pdf (Anatomy 3, ENT Anatomy, Pr Hajjij Amal, 2026/2027)",
+ "sourceUrl": "https://drive.google.com/file/d/18GesYT0We5qOKVomGh0Wq5lDgaR9ckwy/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> This page follows Pr Hajjij Amal's lecture: the external ear and canal, the middle ear and its six walls, the tympanic membrane, the ossicles, the mastoid cells, the Eustachian tube and tympanic plexus, and the physiology of the external and middle ear. Every fact was cross-checked against at least two references, listed at the bottom. If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -49285,8 +49377,8 @@ SINA.lectures["anat3-ear-2"] = {
  "subject": "anat3",
  "group": "ENT",
  "title": "Anatomy of the ear, part 2: the inner ear",
- "sourceFile": "Ear Anatomy part 2.pdf (Anatomy 4, FM2, Pr Hajjij Amal, 2025/2026)",
- "sourceUrl": "https://drive.google.com/file/d/1rMNsUgdlDDXiOhbObkNvTGizIsljDGJH/view?usp=drivesdk",
+ "sourceFile": "Ear Anatomy part 2.pdf (Anatomy 4, FM2, Pr Hajjij Amal, 2026/2027)",
+ "sourceUrl": "https://drive.google.com/file/d/161SJSNdXVsVc1M-PYhA5JjAy54ES4pNo/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> This page follows Pr Hajjij Amal's lecture: the bony and membranous labyrinths, the cochlea, vestibule and semicircular canals, the organ of Corti and its hair cells, the central auditory and vestibular pathways, the vestibulocochlear nerve and the blood supply. Every fact was cross-checked against at least two references, listed at the bottom. If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -70344,8 +70436,7 @@ SINA.lectures["anat3-descending-tracts"] = {
  "subject": "anat3",
  "group": "Neuroanatomy",
  "title": "Functional anatomy: the descending tracts",
- "sourceFile": "Anatomy of descending tract.pdf (Anatomy 3, Neuroanatomy lecture 10, Prof. F. Fliyou, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1gEcNX1Wd9QvKIDq-zn53k3DcKHy0tjkC/view?usp=drivesdk",
+ "sourceFile": "Anatomy of descending tract.pdf (Anatomy 3, Neuroanatomy lecture 10, Prof. F. Fliyou, 2026-2027)",
  "buildNote": "<strong>Built from the lecture slides.</strong> This page follows Prof. Fliyou's lecture: the pyramidal tracts with the corticospinal and corticobulbar pathways, the motor cortex, the extrapyramidal system and its five tracts, the lower motor neurons, the neurotransmitters of the extrapyramidal system and their clinical correlations. The lecture's review slides on the basal ganglia, diencephalon and brainstem are covered in those lectures' own pages. Every fact was cross-checked against at least two references, listed at the bottom. If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -70386,7 +70477,12 @@ SINA.lectures["anat3-descending-tracts"] = {
   {
    "id": "nt",
    "title": "Neurotransmitters of the extrapyramidal system",
-   "html": "<div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Transmitter</th><th scope='col'>Source and action</th><th scope='col'>Clinical</th></tr></thead><tbody><tr><th scope='row'>Dopamine</th><td>Nigra <strong>pars compacta</strong>, onto the striatum; smooths voluntary movement. The lecture calls it the main inhibitory extrapyramidal transmitter; in fact it excites D1 and inhibits D2 striatal neurons</td><td>Deficiency (Parkinson's): rigidity, tremor, <strong>bradykinesia</strong> (slowness). Excess (some psychoses): involuntary movement, hyperactivity</td></tr><tr><th scope='row'>Acetylcholine</th><td>Excitatory; striatal cholinergic interneurons; tone and movement initiation</td><td>Relatively high in Parkinson's: tremor, rigidity; anticholinergics help</td></tr><tr><th scope='row'>GABA</th><td>Major CNS inhibitor; striatum, pallidus, nigra <strong>pars reticulata</strong>; suppresses unwanted movement</td><td>Dysfunction: <strong>chorea</strong> (brief irregular jerks), <strong>dystonia</strong> (sustained abnormal postures)</td></tr><tr><th scope='row'>Glutamate</th><td>Main excitatory; subthalamic neurons and cortical afferents to the striatum; starts movement</td><td>Overactivity: excitotoxicity</td></tr><tr><th scope='row'>Serotonin, noradrenaline</th><td>Brainstem modulators of tone, arousal, stability</td><td>Serotonin imbalance: movement and psychiatric symptoms in Parkinson's</td></tr></tbody></table></div><p>In Parkinson's disease dopamine falls and acetylcholine wins, giving tremor and rigidity; anticholinergics restore some balance. Slide 46 says \"dopamine inhibits, acetylcholine excites\".</p><p>The lecture ends on three clinical pictures: <strong>hemiplegia</strong> (pyramidal lesion, opposite side), the <strong>parkinsonian gait</strong> (dopamine loss) and the <strong>cerebellar gait</strong>.</p>"
+   "html": "<div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Transmitter</th><th scope='col'>Source and action</th><th scope='col'>Clinical</th></tr></thead><tbody><tr><th scope='row'>Dopamine</th><td>Nigra <strong>pars compacta</strong>, onto the striatum; smooths voluntary movement. The lecture calls it the main inhibitory extrapyramidal transmitter; in fact it excites D1 and inhibits D2 striatal neurons</td><td>Deficiency (Parkinson's): rigidity, tremor, <strong>bradykinesia</strong> (slowness). Excess (some psychoses): involuntary movement, hyperactivity</td></tr><tr><th scope='row'>Acetylcholine</th><td>Excitatory; striatal cholinergic interneurons; tone and movement initiation</td><td>Relatively high in Parkinson's: tremor, rigidity; anticholinergics help</td></tr><tr><th scope='row'>GABA</th><td>Major CNS inhibitor; striatum, pallidus, nigra <strong>pars reticulata</strong>; suppresses unwanted movement</td><td>Dysfunction: <strong>chorea</strong> (brief irregular jerks), <strong>dystonia</strong> (sustained abnormal postures)</td></tr><tr><th scope='row'>Glutamate</th><td>Main excitatory; subthalamic neurons and cortical afferents to the striatum; starts movement</td><td>Overactivity: excitotoxicity</td></tr><tr><th scope='row'>Serotonin, noradrenaline</th><td>Brainstem modulators of tone, arousal, stability</td><td>Serotonin imbalance: movement and psychiatric symptoms in Parkinson's</td></tr></tbody></table></div><p>In Parkinson's disease dopamine falls and acetylcholine wins, giving tremor and rigidity; anticholinergics restore some balance. Slide 55 says \"dopamine inhibits, acetylcholine excites\".</p><p>The lecture ends on three clinical pictures: <strong>hemiplegia</strong> (pyramidal lesion, opposite side), the <strong>parkinsonian gait</strong> (dopamine loss) and the <strong>cerebellar gait</strong>.</p>"
+  },
+  {
+   "id": "clinical",
+   "title": "Clinical significance: localising the lesion",
+   "html": "<p><strong>Side of the weakness.</strong> A lesion <strong>above</strong> the pyramidal decussation (motor cortex, internal capsule, upper brainstem) weakens the <strong>opposite</strong> side. A lesion of the lateral corticospinal tract <strong>below</strong> it, in the cord, weakens the <strong>same</strong> side, below the level of injury.</p><h3>Facial palsy</h3><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'></th><th scope='col'>Central (upper motor neuron)</th><th scope='col'>Peripheral (lower motor neuron)</th></tr></thead><tbody><tr><th scope='row'>Lesion</th><td>Corticobulbar tract</td><td>Facial nerve (VII)</td></tr><tr><th scope='row'>Side</th><td>Opposite side</td><td>Same side</td></tr><tr><th scope='row'>Forehead</th><td><strong>Spared</strong>: it has fibres from both hemispheres</td><td>Paralysed: cannot wrinkle the forehead, lift the brow or close the eye</td></tr><tr><th scope='row'>Mouth</th><td>Droops</td><td>Droops</td></tr></tbody></table></div><h3>Alternating syndromes</h3><p>One brainstem lesion gives a cranial nerve palsy on the <strong>same</strong> side and a hemiparesis on the <strong>opposite</strong> side. The cranial nerve tells you the level.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Syndrome</th><th scope='col'>Site</th><th scope='col'>Cranial nerve</th></tr></thead><tbody><tr><th scope='row'>Weber</th><td>Midbrain</td><td>III</td></tr><tr><th scope='row'>Millard-Gubler</th><td>Ventral pons</td><td>VII</td></tr><tr><th scope='row'>Foville</th><td>Pontine tegmentum</td><td>VI</td></tr><tr><th scope='row'>Avellis</th><td>Lateral medulla</td><td>X</td></tr></tbody></table></div><h3>Spinal cord</h3><ul><li><strong>Brown-Séquard syndrome</strong>, damage to one side of the cord: on the same side, upper motor neuron weakness and loss of vibration and position sense below the lesion. On the opposite side, loss of pain and temperature. Lower motor neuron signs are possible at the level of the lesion.</li><li><strong>Tetraplegia</strong>: cervical lesion (C1 to C8), all four limbs. C1 to C4 often carries a respiratory risk.</li><li><strong>Paraplegia</strong>: thoracic, lumbar or sacral lesion, both legs, arms spared.</li></ul><p>The lecture ends on three gaits: <strong>hemiplegia</strong> (pyramidal lesion), the <strong>parkinsonian gait</strong> (dopamine loss) and the <strong>cerebellar gait</strong>.</p>"
   }
  ],
  "exam": [
@@ -70402,7 +70498,11 @@ SINA.lectures["anat3-descending-tracts"] = {
   "Red nucleus: fine hand control. Superior colliculus: head to vision, ends cervical. Olive: upper limb synergists, cervical enlargement only.",
   "Alpha motor neurons: skeletal muscle. Gamma: muscle spindles. Medial for proximal, lateral for distal.",
   "Dopamine from the nigra pars compacta; deficiency gives rigidity, tremor, bradykinesia; ACh relatively high, so anticholinergics help.",
-  "GABA dysfunction: chorea, dystonia. Glutamate (subthalamic, cortical) overactivity: excitotoxicity."
+  "GABA dysfunction: chorea, dystonia. Glutamate (subthalamic, cortical) overactivity: excitotoxicity.",
+  "Lesion above the decussation: opposite side weak. Lateral corticospinal lesion in the cord: same side weak.",
+  "Central facial palsy spares the forehead; peripheral palsy takes the whole half of the face.",
+  "Alternating syndromes: Weber III midbrain, Millard-Gubler VII ventral pons, Foville VI pons, Avellis X medulla.",
+  "Cervical lesion: tetraplegia. Thoracic, lumbar or sacral: paraplegia."
  ],
  "visual": {
   "figure": {
@@ -70776,7 +70876,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/22.jpg",
      "lec": "Functional anatomy: the descending",
-     "n": 22
+     "n": 24
     }
    ],
    "notes": [
@@ -70817,7 +70917,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/21.jpg",
      "lec": "Functional anatomy: the descending",
-     "n": 21
+     "n": 23
     }
    ],
    "notes": [
@@ -70929,7 +71029,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/31.jpg",
      "lec": "Functional anatomy: the descending",
-     "n": 31
+     "n": 33
     }
    ],
    "notes": [
@@ -71062,7 +71162,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/23.jpg",
      "lec": "Functional anatomy: the descending",
-     "n": 23
+     "n": 25
     }
    ],
    "notes": [
@@ -71128,7 +71228,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/25.jpg",
      "lec": "Functional anatomy: the descending",
-     "n": 25
+     "n": 27
     }
    ],
    "notes": [
@@ -71194,7 +71294,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/25.jpg",
      "lec": "Functional anatomy: the descending",
-     "n": 25
+     "n": 27
     }
    ],
    "notes": [
@@ -71260,7 +71360,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/26.jpg",
      "lec": "Functional anatomy: the descending",
-     "n": 26
+     "n": 28
     }
    ],
    "notes": [
@@ -71372,7 +71472,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/27.jpg",
      "lec": "Functional anatomy: the descending",
-     "n": 27
+     "n": 29
     }
    ],
    "notes": [
@@ -71438,7 +71538,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/29.jpg",
      "lec": "Functional anatomy: the descending",
-     "n": 29
+     "n": 31
     }
    ],
    "notes": [
@@ -71504,7 +71604,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/29.jpg",
      "lec": "Functional anatomy: the descending",
-     "n": 29
+     "n": 31
     }
    ],
    "notes": [
@@ -71570,7 +71670,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/31.jpg",
      "lec": "Functional anatomy: the descending",
-     "n": 31
+     "n": 33
     }
    ],
    "notes": [
@@ -71611,7 +71711,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/32.jpg",
      "lec": "Functional anatomy: the descending",
-     "n": 32
+     "n": 34
     }
    ],
    "notes": [
@@ -71652,7 +71752,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/41.jpg",
      "lec": "Functional anatomy: the descending",
-     "n": 41
+     "n": 44
     }
    ],
    "notes": [
@@ -71693,7 +71793,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/41.jpg",
      "lec": "Functional anatomy: the descending",
-     "n": 41
+     "n": 44
     }
    ],
    "notes": [
@@ -71805,7 +71905,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/43.jpg",
      "lec": "Functional anatomy: the descending",
-     "n": 43
+     "n": 46
     }
    ],
    "notes": [
@@ -71959,7 +72059,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/48.jpg",
      "lec": "Functional anatomy: the descending",
-     "n": 48
+     "n": 51
     }
    ],
    "notes": [
@@ -72025,7 +72125,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/48.jpg",
      "lec": "Functional anatomy: the descending",
-     "n": 48
+     "n": 51
     }
    ],
    "notes": [
@@ -72114,7 +72214,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/51.jpg",
      "lec": "Functional anatomy: the descending",
-     "n": 51
+     "n": 54
     }
    ],
    "notes": [
@@ -72247,7 +72347,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/52.jpg",
      "lec": "Functional anatomy: the descending",
-     "n": 52
+     "n": 55
     }
    ],
    "notes": [
@@ -72340,7 +72440,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/52.jpg",
      "lec": "Functional anatomy: the descending",
-     "n": 52
+     "n": 55
     }
    ],
    "notes": [
@@ -72528,7 +72628,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/20.jpg",
      "lec": "Functional anatomy: the descending tracts",
-     "n": 20
+     "n": 22
     }
    ]
   },
@@ -72622,7 +72722,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/29.jpg",
      "lec": "Functional anatomy: the descending tracts",
-     "n": 29
+     "n": 31
     }
    ]
   },
@@ -72863,7 +72963,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/51.jpg",
      "lec": "Functional anatomy: the descending tracts",
-     "n": 51
+     "n": 54
     }
    ]
   },
@@ -72909,7 +73009,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/20.jpg",
      "lec": "Functional anatomy: the descending tracts",
-     "n": 20
+     "n": 22
     }
    ]
   },
@@ -73259,7 +73359,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/43.jpg",
      "lec": "Functional anatomy: the descending tracts",
-     "n": 43
+     "n": 46
     }
    ]
   },
@@ -73439,7 +73539,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/44.jpg",
      "lec": "Functional anatomy: the descending tracts",
-     "n": 44
+     "n": 47
     }
    ]
   },
@@ -73619,7 +73719,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/45.jpg",
      "lec": "Functional anatomy: the descending tracts",
-     "n": 45
+     "n": 48
     }
    ]
   },
@@ -73694,7 +73794,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/20.jpg",
      "lec": "Functional anatomy: the descending tracts",
-     "n": 20
+     "n": 22
     }
    ]
   },
@@ -73840,7 +73940,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/26.jpg",
      "lec": "Functional anatomy: the descending tracts",
-     "n": 26
+     "n": 28
     }
    ]
   },
@@ -73980,7 +74080,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/45.jpg",
      "lec": "Functional anatomy: the descending tracts",
-     "n": 45
+     "n": 48
     }
    ]
   },
@@ -74074,7 +74174,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/42.jpg",
      "lec": "Functional anatomy: the descending tracts",
-     "n": 42
+     "n": 45
     }
    ]
   },
@@ -74261,7 +74361,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/44.jpg",
      "lec": "Functional anatomy: the descending tracts",
-     "n": 44
+     "n": 47
     }
    ]
   },
@@ -74880,7 +74980,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/45.jpg",
      "lec": "Functional anatomy: the descending tracts",
-     "n": 45
+     "n": 48
     }
    ]
   },
@@ -75020,7 +75120,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/42.jpg",
      "lec": "Functional anatomy: the descending tracts",
-     "n": 42
+     "n": 45
     }
    ]
   },
@@ -75115,7 +75215,14 @@ SINA.lectures["anat3-descending-tracts"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-descending-tracts/26-60.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 60
+    }
+   ]
   },
   {
    "q": "Which disorders does the lecture link to GABA dysfunction?",
@@ -75490,7 +75597,7 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/52.jpg",
      "lec": "Functional anatomy: the descending tracts",
-     "n": 52
+     "n": 55
     }
    ]
   },
@@ -75982,9 +76089,261 @@ SINA.lectures["anat3-descending-tracts"] = {
     {
      "src": "files/slides/anat3-descending-tracts/43.jpg",
      "lec": "Functional anatomy: the descending tracts",
-     "n": 43
+     "n": 46
     }
    ]
+  },
+  {
+   "q": "A tumour damages only the left lateral corticospinal tract at T8. Which limb becomes weak?",
+   "options": [
+    "The right leg",
+    "The left leg",
+    "The left arm and the left leg",
+    "The right arm and the right leg"
+   ],
+   "answer": 1,
+   "why": "The fibres have already crossed in the lower medulla, so in the cord the left tract supplies the left side. The damage is at T8, below the arm segments, so only the leg is weak, with upper motor neuron signs.",
+   "notes": [
+    "Weakness on the opposite side needs a lesion above the pyramidal decussation.",
+    "Below the decussation the weakness is on the same side, and T8 is below the arm segments.",
+    "The arm segments lie above T8, so the arm is spared.",
+    "This would fit a lesion in the left brain, above the decussation."
+   ],
+   "tags": [
+    "Lesion below the decussation"
+   ],
+   "level": "application",
+   "sec": "clinical",
+   "refs": [
+    {
+     "t": "StatPearls: Upper Motor Neuron Lesion",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK537305/"
+    },
+    {
+     "t": "StatPearls: Lateral Corticospinal Tract",
+     "u": "https://www.statpearls.com/point-of-care/36654"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-descending-tracts/26-60.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 60
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "After a stroke, a woman's left mouth corner droops, but she wrinkles both sides of her forehead normally. Where is the lesion?",
+   "options": [
+    "In the left facial nerve",
+    "In the left corticobulbar tract",
+    "In the right facial nerve",
+    "In the right corticobulbar tract"
+   ],
+   "answer": 3,
+   "why": "The part of the facial nucleus for the forehead receives fibres from both hemispheres. The part for the lower face receives them only from the opposite side. A right corticobulbar lesion therefore weakens the left lower face and spares the forehead.",
+   "notes": [
+    "A nerve lesion paralyses the whole half of the face, forehead included.",
+    "This would weaken the right lower face, on the opposite side.",
+    "This would paralyse the whole right half of the face.",
+    "A central lesion affects the opposite lower face and spares the forehead."
+   ],
+   "tags": [
+    "Central and peripheral facial palsy"
+   ],
+   "level": "application",
+   "sec": "clinical",
+   "refs": [
+    {
+     "t": "UMass Chan: Corticobulbar tract disease and facial weakness",
+     "u": "https://umassmed.edu/strokestop/global-components/glossary-items/c/corticobulbar-tract-disease"
+    },
+    {
+     "t": "AMBOSS: Facial nerve palsy",
+     "u": "https://www.amboss.com/us/knowledge/facial-nerve-palsy"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-descending-tracts/26-35.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 35
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A knife wound cuts the right half of the spinal cord at T6. Which signs appear below the lesion?",
+   "options": [
+    "Upper motor neuron weakness of the right leg",
+    "Upper motor neuron weakness of the left leg",
+    "Loss of pain and temperature in the right leg",
+    "Loss of vibration and position sense in the right leg",
+    "Loss of pain and temperature in the left leg"
+   ],
+   "answers": [
+    0,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "This is Brown-Séquard syndrome. The corticospinal and dorsal column fibres of the right leg run in the right half of the cord, so strength, vibration and position sense are lost on the right. Pain and temperature fibres cross soon after they enter, so the right half carries those of the left leg.",
+   "notes": [
+    "The lateral corticospinal tract has already crossed in the medulla, so the deficit is on the side of the lesion.",
+    "The tract for the left leg runs in the left half, which is intact.",
+    "These fibres crossed to the left half of the cord, which is intact.",
+    "The dorsal columns cross only in the medulla, so the loss is on the side of the lesion.",
+    "The spinothalamic fibres of the left leg run in the damaged right half."
+   ],
+   "tags": [
+    "Brown-Séquard syndrome"
+   ],
+   "level": "application",
+   "sec": "clinical",
+   "refs": [
+    {
+     "t": "StatPearls: Brown-Séquard Syndrome",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK538135/"
+    },
+    {
+     "t": "StatPearls: Corticospinal cord lesions",
+     "u": "https://www.statpearls.com/point-of-care/20041"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-descending-tracts/26-61.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 61
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A man has a right oculomotor palsy and weakness of the left arm and leg. Where is the lesion?",
+   "options": [
+    "Right midbrain",
+    "Left midbrain",
+    "Right ventral pons",
+    "Right lateral medulla"
+   ],
+   "answer": 0,
+   "why": "Crossed signs point to the brainstem. The cranial nerve gives the level and the side: the oculomotor nerve leaves the midbrain, here on the right. The corticospinal fibres beside it have not crossed yet, so the limbs are weak on the left. This is Weber syndrome.",
+   "notes": [
+    "The oculomotor nerve is damaged on the side of the lesion, and the limbs on the opposite side.",
+    "A left midbrain lesion would give a left oculomotor palsy and right limb weakness.",
+    "The ventral pons gives a facial palsy, as in Millard-Gubler syndrome.",
+    "In the medulla the vagus is involved, as in Avellis syndrome."
+   ],
+   "tags": [
+    "Alternating syndromes - Weber"
+   ],
+   "level": "application",
+   "sec": "clinical",
+   "refs": [
+    {
+     "t": "StatPearls: Weber Syndrome",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK559158/"
+    },
+    {
+     "t": "StatPearls record: Weber Syndrome (PubMed)",
+     "u": "https://www.pubmed.gov/32644584/"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-descending-tracts/26-62.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 62
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "An infarct destroys the left ventral pons, with the facial nerve fibres and the corticospinal tract. What do you find?",
+   "options": [
+    "Left lower face weak with the forehead spared, and right limb weakness",
+    "Whole left half of the face weak, and right limb weakness",
+    "Whole right half of the face weak, and left limb weakness",
+    "Whole left half of the face weak, and left limb weakness"
+   ],
+   "answer": 1,
+   "why": "This is Millard-Gubler syndrome. The lesion hits the facial nerve fibres after the nucleus, so the palsy is of the lower motor neuron type: the whole left half of the face, forehead included. The corticospinal fibres have not crossed yet, so the right limbs are weak.",
+   "notes": [
+    "Forehead sparing belongs to a central lesion, above the facial nucleus.",
+    "The nerve palsy is on the side of the lesion and the limb weakness is on the opposite side.",
+    "This would be a lesion of the right ventral pons.",
+    "The limb fibres cross below the pons, so the limb weakness is on the opposite side."
+   ],
+   "tags": [
+    "Alternating syndromes - Millard-Gubler"
+   ],
+   "level": "application",
+   "sec": "clinical",
+   "refs": [
+    {
+     "t": "StatPearls: Millard-Gubler Syndrome",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK532907/"
+    },
+    {
+     "t": "UW Ophthalmology: Millard-Gubler Syndrome",
+     "u": "https://www.ophth.wisc.edu/blog/2025/01/01/millard-gubler-syndrome/"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-descending-tracts/26-62.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 62
+    },
+    {
+     "src": "files/slides/anat3-descending-tracts/26-35.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 35
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Two patients have a complete spinal cord lesion, one at C6 and the other at T10. Which description is right?",
+   "options": [
+    "C6: tetraplegia. T10: paraplegia with the arms spared",
+    "C6: paraplegia with the arms spared. T10: tetraplegia",
+    "C6: tetraplegia. T10: weakness of one leg only",
+    "C6: weakness of both arms only. T10: paraplegia"
+   ],
+   "answer": 0,
+   "why": "The level decides which limbs are affected. A cervical lesion cuts the fibres for all four limbs, although some arm function may remain at C6. A thoracic lesion lies below the arm segments, so only the legs are affected.",
+   "notes": [
+    "Cervical lesions give tetraplegia. Thoracic, lumbar and sacral lesions give paraplegia.",
+    "The two levels are reversed.",
+    "A complete lesion affects both sides of the cord, so both legs are weak.",
+    "The fibres for the legs also pass through C6, so the legs are affected too."
+   ],
+   "tags": [
+    "Paraplegia and tetraplegia"
+   ],
+   "level": "application",
+   "sec": "clinical",
+   "refs": [
+    {
+     "t": "Shirley Ryan AbilityLab: Spinal cord injury terms",
+     "u": "https://www.sralab.org/articles/blog/spinal-cord-injury-sci-guide-common-terms"
+    },
+    {
+     "t": "Shepherd Center: Levels and types of injury",
+     "u": "https://www.shepherd.org/patient-programs/spinal-cord-injury/levels-and-types"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-descending-tracts/26-63.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 63
+    }
+   ],
+   "followUps": {}
   }
  ],
  "cards": [
@@ -76186,6 +76545,18 @@ SINA.lectures["anat3-descending-tracts"] = {
    "type": "text",
    "front": "What role do serotonin and noradrenaline play?",
    "back": "Modulating motor control through brainstem projections, influencing tone, arousal and motor stability. Serotonin imbalance can contribute to movement and psychiatric symptoms in Parkinson's disease."
+  },
+  {
+   "id": "dt26a",
+   "type": "text",
+   "front": "Central versus peripheral facial palsy?",
+   "back": "Central: opposite lower face, forehead spared.<br>Peripheral: whole half of the face on the same side, forehead included."
+  },
+  {
+   "id": "dt26b",
+   "type": "text",
+   "front": "Name the four alternating syndromes with site and cranial nerve.",
+   "back": "Weber: midbrain, III.<br>Millard-Gubler: ventral pons, VII.<br>Foville: pontine tegmentum, VI.<br>Avellis: lateral medulla, X."
   }
  ],
  "deeper": [
@@ -76244,7 +76615,7 @@ SINA.lectures["anat3-descending-tracts"] = {
    "url": "https://radiopaedia.org/articles/corticospinal-tract"
   }
  ],
- "verified": "21 Sep 2026",
+ "verified": "21 Dec 2026",
  "highYield": [
   {
    "t": "note",
@@ -109829,8 +110200,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
  "subject": "anat3",
  "group": "Neuroanatomy",
  "title": "Functional anatomy: the ascending tracts",
- "sourceFile": "anatomy of ascending tracts.pdf (Anatomy 3, Neuroanatomy lecture 11, Prof. F. Fliyou)",
- "sourceUrl": "https://drive.google.com/file/d/11_bCeuPzyOxzuIykJDEfB8DhOjYBy9pA/view",
+ "sourceFile": "anatomy of ascending tracts.pdf (Anatomy 3, Neuroanatomy lecture 11, Prof. F. Fliyou, 2026-2027)",
  "sourcePdf": "files/src/anat3-ascending-tracts.pdf",
  "buildNote": "<strong>Built from the lecture slides.</strong> This page follows Prof. Fliyou's lecture: the classification of the ascending tracts, the three-neuron chain, the DCML and anterolateral systems, the four spinocerebellar tracts with cerebellar processing, the spinotectal, spinoreticular and spino-olivary tracts, and the lesions. If your professor says something different, trust your professor.",
  "summary": [
@@ -109862,7 +110232,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
   {
    "id": "s5",
    "title": "Spinocerebellar tracts and cerebellar processing",
-   "html": "<p>The <strong>spinocerebellar tracts</strong> carry unconscious proprioception from the muscles to the cerebellum, which uses it to coordinate and refine movement and posture. All four end in the cerebellum of the same side.</p><table><tr><th>Tract</th><th>Limb</th><th>Origin or relay</th><th>Crossing</th><th>Enters by</th></tr><tr><td><strong>Posterior spinocerebellar</strong></td><td>Lower limb</td><td><strong>Clarke's column</strong>, T1-L2</td><td>Ascends ipsilaterally</td><td>Inferior peduncle</td></tr><tr><td><strong>Anterior spinocerebellar</strong></td><td>Lower limb; complex movement information</td><td>Spinal border cells of the lumbar cord</td><td>Crosses twice, in the cord and in the cerebellum, so ends ipsilateral</td><td>Superior peduncle</td></tr><tr><td><strong>Cuneocerebellar</strong></td><td>Upper limb and upper trunk; equivalent of the posterior tract</td><td>Cervical and upper thoracic dorsal root ganglia; axons rise in the fasciculus cuneatus to the <strong>accessory cuneate nucleus</strong>, lateral to the cuneate nucleus in the medulla</td><td>Ipsilateral</td><td>Inferior peduncle; ends mainly in the vermis</td></tr><tr><td><strong>Rostral spinocerebellar</strong></td><td>Upper limb; counterpart of the anterior tract</td><td>Cervical dorsal root ganglia to the spinal grey matter, especially lamina VII</td><td>Functionally ipsilateral; some fibres cross and recross</td><td>Inferior and superior peduncles</td></tr></table><p><strong>Processing.</strong> <strong>Purkinje cells</strong> of the cerebellar cortex integrate the spinal input with motor commands from the motor cortex, which arrive through pontocerebellar fibres. It compares intended with actual movement, detects the error and generates a correction.</p><p><strong>Output.</strong> Purkinje cells inhibit the <strong>deep cerebellar nuclei</strong>: fastigial, interposed (globose and emboliform) and dentate. The dentate and interposed nuclei send their output through the superior cerebellar peduncle to the <strong>red nucleus</strong> of the midbrain, which acts through the rubrospinal and reticulospinal tracts, and to the <strong>ventrolateral nucleus of the thalamus</strong>, which projects to the motor cortex. The fastigial nucleus sends its output mainly through the inferior peduncle to the vestibular and reticular nuclei.</p><p>Slide 17 names the fastigial and interposed nuclei as the main sources of superior-peduncle output.</p>"
+   "html": "<p>The <strong>spinocerebellar tracts</strong> carry unconscious proprioception from the muscles to the cerebellum, which uses it to coordinate and refine movement and posture. All four end in the cerebellum of the same side.</p><table><tr><th>Tract</th><th>Limb</th><th>Origin or relay</th><th>Crossing</th><th>Enters by</th></tr><tr><td><strong>Posterior spinocerebellar</strong></td><td>Lower limb</td><td><strong>Clarke's column</strong>, T1-L2</td><td>Ascends ipsilaterally</td><td>Inferior peduncle</td></tr><tr><td><strong>Anterior spinocerebellar</strong></td><td>Lower limb; complex movement information</td><td>Spinal border cells of the lumbar cord</td><td>Crosses twice, in the cord and in the cerebellum, so ends ipsilateral</td><td>Superior peduncle</td></tr><tr><td><strong>Cuneocerebellar</strong></td><td>Upper limb and upper trunk; equivalent of the posterior tract</td><td>Cervical and upper thoracic dorsal root ganglia; axons rise in the fasciculus cuneatus to the <strong>accessory cuneate nucleus</strong>, lateral to the cuneate nucleus in the medulla</td><td>Ipsilateral</td><td>Inferior peduncle; ends mainly in the vermis</td></tr><tr><td><strong>Rostral spinocerebellar</strong></td><td>Upper limb; counterpart of the anterior tract</td><td>Cervical dorsal root ganglia to the spinal grey matter, especially lamina VII</td><td>Functionally ipsilateral; some fibres cross and recross</td><td>Inferior and superior peduncles</td></tr></table><p><strong>Processing.</strong> <strong>Purkinje cells</strong> of the cerebellar cortex integrate the spinal input with motor commands from the motor cortex, which arrive through pontocerebellar fibres. It compares intended with actual movement, detects the error and generates a correction.</p><p><strong>Output.</strong> Purkinje cells inhibit the <strong>deep cerebellar nuclei</strong>: fastigial, interposed (globose and emboliform) and dentate. The dentate and interposed nuclei send their output through the superior cerebellar peduncle to the <strong>red nucleus</strong> of the midbrain, which acts through the rubrospinal and reticulospinal tracts, and to the <strong>ventrolateral nucleus of the thalamus</strong>, which projects to the motor cortex. The fastigial nucleus sends its output mainly through the inferior peduncle to the vestibular and reticular nuclei.</p><p>Slide 20 names the fastigial and interposed nuclei as the main sources of superior-peduncle output.</p>"
   },
   {
    "id": "s6",
@@ -110068,7 +110438,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/04.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 4
+     "n": 5
     }
    ],
    "links": [
@@ -110180,7 +110550,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/04.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 4
+     "n": 5
     }
    ]
   },
@@ -110203,7 +110573,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/05.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 5
+     "n": 6
     }
    ],
    "answer": 3,
@@ -110319,7 +110689,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/05.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 5
+     "n": 6
     }
    ]
   },
@@ -110458,7 +110828,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/05.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 5
+     "n": 6
     }
    ]
   },
@@ -110597,7 +110967,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/05.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 5
+     "n": 6
     }
    ]
   },
@@ -110769,12 +111139,12 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/09.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 9
+     "n": 10
     },
     {
      "src": "files/slides/anat3-ascending-tracts/08.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 8
+     "n": 9
     }
    ],
    "answer": 0,
@@ -111040,7 +111410,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/37.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 37
+     "n": 38
     }
    ],
    "answer": 0,
@@ -111150,7 +111520,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/09.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 9
+     "n": 10
     }
    ]
   },
@@ -111433,7 +111803,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/36.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 36
+     "n": 37
     }
    ]
   },
@@ -111704,7 +112074,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/11.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 11
+     "n": 12
     }
    ],
    "answer": 3,
@@ -111745,12 +112115,12 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/11.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 11
+     "n": 12
     },
     {
      "src": "files/slides/anat3-ascending-tracts/36.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 36
+     "n": 37
     }
    ],
    "answer": 1,
@@ -112089,7 +112459,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/14.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 14
+     "n": 15
     }
    ],
    "answer": 0,
@@ -112155,12 +112525,12 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/14.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 14
+     "n": 15
     },
     {
      "src": "files/slides/anat3-ascending-tracts/36.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 36
+     "n": 37
     }
    ],
    "answer": 3,
@@ -112253,7 +112623,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/13.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 13
+     "n": 14
     }
    ]
   },
@@ -112303,7 +112673,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/13.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 13
+     "n": 14
     }
    ]
   },
@@ -112326,12 +112696,12 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/15.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 15
+     "n": 16
     },
     {
      "src": "files/slides/anat3-ascending-tracts/13.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 13
+     "n": 14
     }
    ],
    "answer": 2,
@@ -112397,7 +112767,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/16.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 16
+     "n": 17
     }
    ],
    "answer": 0,
@@ -112463,12 +112833,12 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/18.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 18
+     "n": 19
     },
     {
      "src": "files/slides/anat3-ascending-tracts/19.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 19
+     "n": 20
     }
    ],
    "links": [
@@ -112555,7 +112925,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/19.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 19
+     "n": 20
     }
    ]
   },
@@ -112628,7 +112998,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/27.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 27
+     "n": 28
     }
    ]
   },
@@ -112733,7 +113103,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/27.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 27
+     "n": 28
     }
    ],
    "answer": 2,
@@ -112844,7 +113214,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/28.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 28
+     "n": 29
     }
    ]
   },
@@ -112867,7 +113237,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/28.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 28
+     "n": 29
     }
    ],
    "answer": 1,
@@ -112976,7 +113346,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/16.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 16
+     "n": 17
     }
    ]
   },
@@ -113102,12 +113472,12 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/33.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 33
+     "n": 34
     },
     {
      "src": "files/slides/anat3-ascending-tracts/09.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 9
+     "n": 10
     }
    ],
    "answer": 1,
@@ -113148,12 +113518,12 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/34.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 34
+     "n": 35
     },
     {
      "src": "files/slides/anat3-ascending-tracts/37.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 37
+     "n": 38
     }
    ],
    "answer": 3,
@@ -113194,7 +113564,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/34.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 34
+     "n": 35
     }
    ],
    "answer": 2,
@@ -113260,7 +113630,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/33.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 33
+     "n": 34
     }
    ],
    "answer": 3,
@@ -113301,7 +113671,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/35.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 35
+     "n": 36
     }
    ],
    "answers": [
@@ -113367,12 +113737,12 @@ SINA.lectures["anat3-ascending-tracts"] = {
     {
      "src": "files/slides/anat3-ascending-tracts/37.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 37
+     "n": 38
     },
     {
      "src": "files/slides/anat3-ascending-tracts/13.jpg",
      "lec": "Functional anatomy: the ascending tracts",
-     "n": 13
+     "n": 14
     }
    ],
    "answer": 0,

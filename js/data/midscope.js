@@ -23,7 +23,7 @@ SINA.slideErr = {
  "files/slides/anat3-ocular-muscles/23.jpg": "only the fovea, the centre of the macula, lacks blood vessels. The rest of the macula has retinal capillaries.",
  "files/slides/anat3-ocular-muscles/22.jpg": "the optic nerve fibres leave the eyeball at the optic disc. They are the axons of the retinal ganglion cells, which run back toward the brain.",
  "files/slides/anat3-oral-cavity/18.jpg": "the tongue map is a myth. Every taste quality is sensed over all parts of the tongue that carry taste buds, and a fifth taste, umami, is also recognised.",
- "files/slides/anat3-descending-tracts/51.jpg": "dopamine is not the main inhibitory transmitter of the extrapyramidal system. Slide 53 gives that role to GABA. Dopamine excites some striatal neurons and inhibits others.",
+ "files/slides/anat3-descending-tracts/51.jpg": "dopamine is not the main inhibitory transmitter of the extrapyramidal system. Slide 56 gives that role to GABA. Dopamine excites some striatal neurons and inhibits others.",
  "files/slides/anat3-neuro-intro/29.jpg": "spina bifida is a failure of closure of the posterior neuropore, the caudal end of the neural tube, not of the notochord.",
  "files/slides/semio-gi-vomiting/30.jpg": "Boerhaave syndrome is a full thickness rupture of the oesophageal wall, not a tear limited to the mucosa. A tear limited to the mucosa is Mallory Weiss syndrome, the line above.",
  "files/slides/semio-endo-lipids/27.jpg": "it is PRPS overactivity, not PRPS deficiency, that raises uric acid by making more purines.",

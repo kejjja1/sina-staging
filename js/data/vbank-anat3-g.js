@@ -934,7 +934,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/anat3-pharynx/35.jpg",
       "lec": "Anatomy of the pharynx",
-      "n": 35
+      "n": 37
      },
      {
       "src": "files/slides/anat3-blood-supply/09.jpg",

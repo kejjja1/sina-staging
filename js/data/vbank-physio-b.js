@@ -130,7 +130,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/anat3-ascending-tracts/09.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 9
+      "n": 10
      }
     ],
     "answer": 0
@@ -631,17 +631,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-vision/13.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 13
      },
      {
       "src": "files/slides/physio-vision/14.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 14
      },
      {
       "src": "files/slides/physio-vision/11.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 11
      }
     ],
@@ -683,22 +683,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-vision/23.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 23
      },
      {
       "src": "files/slides/physio-vision/24.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 24
      },
      {
       "src": "files/slides/physio-vision/25.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 25
      },
      {
       "src": "files/slides/physio-vision/27.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 27
      }
     ],
@@ -740,12 +740,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-vision/18.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 18
      },
      {
       "src": "files/slides/physio-vision/20.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 20
      }
     ],
@@ -787,17 +787,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-vision/30.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 30
      },
      {
       "src": "files/slides/physio-vision/34.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 34
      },
      {
       "src": "files/slides/physio-vision/31.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 31
      }
     ],
@@ -839,17 +839,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-vision/14.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 14
      },
      {
       "src": "files/slides/physio-vision/15.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 15
      },
      {
       "src": "files/slides/physio-vision/13.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 13
      }
     ],
@@ -891,27 +891,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-vision/25.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 25
      },
      {
       "src": "files/slides/physio-vision/26.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 26
      },
      {
       "src": "files/slides/physio-vision/23.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 23
      },
      {
       "src": "files/slides/physio-vision/24.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 24
      },
      {
       "src": "files/slides/physio-vision/27.jpg",
-      "lec": "Physiology of vision",
+      "lec": "Physiology of vision, 2025-2026 slides",
       "n": 27
      }
     ],
@@ -1320,27 +1320,27 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-taste-smell/12.jpg",
       "lec": "Taste and olfaction",
-      "n": 12
+      "n": 11
      },
      {
       "src": "files/slides/physio-taste-smell/10.jpg",
       "lec": "Taste and olfaction",
-      "n": 10
+      "n": 9
      },
      {
       "src": "files/slides/physio-taste-smell/11.jpg",
       "lec": "Taste and olfaction",
-      "n": 11
+      "n": 10
      },
      {
       "src": "files/slides/physio-taste-smell/16.jpg",
       "lec": "Taste and olfaction",
-      "n": 16
+      "n": 15
      },
      {
       "src": "files/slides/physio-taste-smell/21.jpg",
       "lec": "Taste and olfaction",
-      "n": 21
+      "n": 20
      }
     ],
     "answer": 1
@@ -1382,12 +1382,12 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-taste-smell/15.jpg",
       "lec": "Taste and olfaction",
-      "n": 15
+      "n": 14
      },
      {
       "src": "files/slides/physio-taste-smell/16.jpg",
       "lec": "Taste and olfaction",
-      "n": 16
+      "n": 15
      }
     ],
     "answer": 0
@@ -1429,22 +1429,22 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-taste-smell/22.jpg",
       "lec": "Taste and olfaction",
-      "n": 22
+      "n": 21
      },
      {
       "src": "files/slides/physio-taste-smell/19.jpg",
       "lec": "Taste and olfaction",
-      "n": 19
+      "n": 18
      },
      {
       "src": "files/slides/physio-taste-smell/25.jpg",
       "lec": "Taste and olfaction",
-      "n": 25
+      "n": 24
      },
      {
       "src": "files/slides/physio-taste-smell/17.jpg",
       "lec": "Taste and olfaction",
-      "n": 17
+      "n": 16
      }
     ],
     "answer": 3
@@ -1486,22 +1486,22 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-taste-smell/24.jpg",
       "lec": "Taste and olfaction",
-      "n": 24
+      "n": 23
      },
      {
       "src": "files/slides/physio-taste-smell/25.jpg",
       "lec": "Taste and olfaction",
-      "n": 25
+      "n": 24
      },
      {
       "src": "files/slides/physio-taste-smell/14.jpg",
       "lec": "Taste and olfaction",
-      "n": 14
+      "n": 13
      },
      {
       "src": "files/slides/physio-taste-smell/06.jpg",
       "lec": "Taste and olfaction",
-      "n": 6
+      "n": 5
      }
     ],
     "answer": 1

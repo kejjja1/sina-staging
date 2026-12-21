@@ -70437,6 +70437,7 @@ SINA.lectures["anat3-descending-tracts"] = {
  "group": "Neuroanatomy",
  "title": "Functional anatomy: the descending tracts",
  "sourceFile": "Anatomy of descending tract.pdf (Anatomy 3, Neuroanatomy lecture 10, Prof. F. Fliyou, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1kQ83DK6JOceDzdMw8YRtI9WVVZlQWtk5/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> This page follows Prof. Fliyou's lecture: the pyramidal tracts with the corticospinal and corticobulbar pathways, the motor cortex, the extrapyramidal system and its five tracts, the lower motor neurons, the neurotransmitters of the extrapyramidal system and their clinical correlations. The lecture's review slides on the basal ganglia, diencephalon and brainstem are covered in those lectures' own pages. Every fact was cross-checked against at least two references, listed at the bottom. If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -110201,6 +110202,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
  "group": "Neuroanatomy",
  "title": "Functional anatomy: the ascending tracts",
  "sourceFile": "anatomy of ascending tracts.pdf (Anatomy 3, Neuroanatomy lecture 11, Prof. F. Fliyou, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1eWbk2FFzfQNQCp4U3jFtKBq1D97n_Fon/view?usp=drivesdk",
  "sourcePdf": "files/src/anat3-ascending-tracts.pdf",
  "buildNote": "<strong>Built from the lecture slides.</strong> This page follows Prof. Fliyou's lecture: the classification of the ascending tracts, the three-neuron chain, the DCML and anterolateral systems, the four spinocerebellar tracts with cerebellar processing, the spinotectal, spinoreticular and spino-olivary tracts, and the lesions. If your professor says something different, trust your professor.",
  "summary": [

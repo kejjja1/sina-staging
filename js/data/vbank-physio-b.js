@@ -154,7 +154,7 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 34-year-old woman chops home-grown chili peppers, the first time she has had hand contact with them. A couple of hours after preparing the meal she develops a strong burning sensation spreading from her fingers over both hands, stronger in her dominant right hand and worst in the thumbs and index fingers, which she rates 7 out of 10. Her hands show no redness, abrasions or other skin injury. She repeatedly washes her hands with water and mild soap, and the burning stops after several hours.",
   "qs": [
    {
-    "q": "The receptor producing her burning also responds to which other stimulus?",
+    "q": "The ion channel that capsaicin opens in her skin also responds to which other stimulus?",
     "options": [
      "Moderate heat of about 45°C",
      "Light touch of the skin",
@@ -403,17 +403,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-stress/09.jpg",
-      "lec": "Physiology of stress",
+      "lec": "Physiology of stress, 2025-2026 slides",
       "n": 9
      },
      {
       "src": "files/slides/physio-stress/13.jpg",
-      "lec": "Physiology of stress",
+      "lec": "Physiology of stress, 2025-2026 slides",
       "n": 13
      },
      {
       "src": "files/slides/physio-stress/15.jpg",
-      "lec": "Physiology of stress",
+      "lec": "Physiology of stress, 2025-2026 slides",
       "n": 15
      }
     ],
@@ -455,22 +455,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-stress/16.jpg",
-      "lec": "Physiology of stress",
+      "lec": "Physiology of stress, 2025-2026 slides",
       "n": 16
      },
      {
       "src": "files/slides/physio-stress/17.jpg",
-      "lec": "Physiology of stress",
+      "lec": "Physiology of stress, 2025-2026 slides",
       "n": 17
      },
      {
       "src": "files/slides/physio-stress/15.jpg",
-      "lec": "Physiology of stress",
+      "lec": "Physiology of stress, 2025-2026 slides",
       "n": 15
      },
      {
       "src": "files/slides/physio-stress/20.jpg",
-      "lec": "Physiology of stress",
+      "lec": "Physiology of stress, 2025-2026 slides",
       "n": 20
      }
     ],
@@ -512,22 +512,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-stress/18.jpg",
-      "lec": "Physiology of stress",
+      "lec": "Physiology of stress, 2025-2026 slides",
       "n": 18
      },
      {
       "src": "files/slides/physio-stress/20.jpg",
-      "lec": "Physiology of stress",
+      "lec": "Physiology of stress, 2025-2026 slides",
       "n": 20
      },
      {
       "src": "files/slides/physio-stress/17.jpg",
-      "lec": "Physiology of stress",
+      "lec": "Physiology of stress, 2025-2026 slides",
       "n": 17
      },
      {
       "src": "files/slides/physio-stress/23.jpg",
-      "lec": "Physiology of stress",
+      "lec": "Physiology of stress, 2025-2026 slides",
       "n": 23
      }
     ],
@@ -569,27 +569,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-stress/26.jpg",
-      "lec": "Physiology of stress",
+      "lec": "Physiology of stress, 2025-2026 slides",
       "n": 26
      },
      {
       "src": "files/slides/physio-stress/23.jpg",
-      "lec": "Physiology of stress",
+      "lec": "Physiology of stress, 2025-2026 slides",
       "n": 23
      },
      {
       "src": "files/slides/physio-stress/20.jpg",
-      "lec": "Physiology of stress",
+      "lec": "Physiology of stress, 2025-2026 slides",
       "n": 20
      },
      {
       "src": "files/slides/physio-stress/18.jpg",
-      "lec": "Physiology of stress",
+      "lec": "Physiology of stress, 2025-2026 slides",
       "n": 18
      },
      {
       "src": "files/slides/physio-stress/21.jpg",
-      "lec": "Physiology of stress",
+      "lec": "Physiology of stress, 2025-2026 slides",
       "n": 21
      }
     ],

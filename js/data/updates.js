@@ -2,6 +2,10 @@
    Style: short changelog lines, developer voice (Added / Fixed / Changed), no "you". */
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
+  { date: "21 December 2026", items: [
+    "Added: a clinical case bank. 590 short cases with one question each across Anatomy 3, Semiology, Physiology, Clinical Biochemistry and First Aid, 484 of them real patients from published journals. Blocks of 40, unseen cases first, a score per subject, and how the promo answered each option.",
+    "Changed: Physiology of stress now follows this year's slides, with new questions and flashcards on Selye's three stages and the effects of chronic stress."
+  ] },
   { date: "19 December 2026", items: [
     { t: "Good luck for exams!", confetti: "exams" },
     "New: Clinical cases. 124 real patient cases from published medical journals, covering Physiology, Anatomy 3, Semiology, Clinical Biochemistry and First Aid. Answer questions written in the style of our professors' midterms. Every answer links back to the lectures and slides it comes from. The journal is shown at the start and the full article + diagnosis at the end.",

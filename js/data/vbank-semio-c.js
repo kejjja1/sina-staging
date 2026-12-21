@@ -1091,11 +1091,11 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Brief generalised seizures from a fall in blood calcium",
      "Paralysis of a vocal cord from a recurrent laryngeal nerve lesion"
     ],
-    "why": "Chvostek and Trousseau signs are signs of latent tetany, the neuromuscular excitability of hypocalcaemia. The tetany crisis can also involve smooth muscle, giving stridor from laryngospasm, bronchospasm and digestive disorders, which fits his brief loss of voice with breathlessness and his vomiting. His calcium was 1.03 mmol/L with a low PTH.",
+    "why": "Chvostek and Trousseau signs are signs of latent tetany, the neuromuscular excitability of hypocalcaemia. The tetany crisis can also spread to the larynx, giving stridor from laryngospasm, with bronchospasm and digestive disorders, which fits his brief loss of voice with breathlessness and his vomiting. His calcium was 1.03 mmol/L with a low PTH.",
     "notes": [
      "",
      "A large goitre can compress the trachea, but it would not come and go within seconds, and his examination is otherwise normal.",
-     "The lecture lists seizures among the dangers of hypocalcaemia, but a generalised seizure involves the whole body, while his episodes affect only his voice and breathing. The lecture lists stridor from laryngospasm among the smooth muscle features of the tetany crisis.",
+     "The lecture lists seizures among the dangers of hypocalcaemia, but a generalised seizure involves the whole body, while his episodes affect only his voice and breathing. The lecture lists stridor from laryngospasm among the features of the tetany crisis.",
      "A vocal cord palsy gives a lasting hoarse voice, not repeated episodes of 30 to 40 seconds with a normal voice in between, and nothing here damaged the nerve."
     ],
     "slides": [

@@ -178,13 +178,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "answer": 2
    }
   ],
-  "source": {
-   "t": "Spurious hyperkalaemia",
-   "j": "Smellie WSA. BMJ, 2007",
-   "pub": "the BMJ, 2007",
-   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1839224"
-  },
-  "dx": "Spurious hyperkalaemia from cooling of the samples during a long winter van journey in a metal box. An insulated transport box brought the practice average back near the laboratory average."
+  "teach": true
  },
  {
   "id": "biochem-v-jog-to-lab",

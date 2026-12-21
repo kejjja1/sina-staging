@@ -12465,19 +12465,18 @@ SINA.lectures["physio-stress"] = {
  "subject": "physio",
  "group": "Neurophysiology",
  "title": "Physiology of stress",
- "sourceFile": "Covasa Physiology of Stress.pdf (Neurophysiology, Prof. Mihai Covasa, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1QW5zsL2i7wO1y0GFDCho_CEDT17aqA7r/view?usp=drivesdk",
- "buildNote": "<strong>Built from the lecture slides</strong>, including your professor's own review questions. Slides marked FYI are covered only in outline. If your professor says something different, trust your professor.",
+ "sourceFile": "Covasa Physiology of Stress.pdf (Neurophysiology, Prof. Mihai Covasa, 2026-2027)",
+ "buildNote": "<strong>Built from this year's slides.</strong> Slides marked 2025-2026 come from last year's longer version of the lecture. If your professor says something different, trust your professor.",
  "summary": [
   {
    "id": "def",
    "title": "Definitions, Selye and allostasis",
-   "html": "<div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Term</th><th scope='col'>Meaning</th></tr></thead><tbody><tr><th scope='row'><strong>Stressor</strong></th><td>A condition that challenges homeostasis</td></tr><tr><th scope='row'><strong>Stress</strong></th><td>The physiological or psychological response to a stressor</td></tr><tr><th scope='row'><strong>Hardiness</strong></th><td>Coping successfully with acute or chronic stress and remaining healthy</td></tr><tr><th scope='row'><strong>Resilience</strong></th><td>Bouncing back from the initial negative effects of stressors</td></tr><tr><th scope='row'><strong>Eustress</strong></th><td>Stress that results in enhanced function</td></tr><tr><th scope='row'><strong>Distress</strong></th><td>Often persistent; not resolved by coping or adaptation</td></tr></tbody></table></div><p>Resilience implies negative effects came first; hardiness means they never did.</p><p>Hans Selye (1936) described stress as the 'nonspecific response of the body to any demand', the <strong>general adaptation syndrome</strong>, which runs through three stages. Its typical triad, the general alarm reaction:</p><ul><li>the adrenal cortex enlarged and discharged lipid secretory granules;</li><li>the thymus, spleen, lymph nodes and all other lymphatic structures showed severe involution;</li><li>deep bleeding ulcers appeared in the stomach and duodenum.</li></ul><p>The lecture also shows allostasis and allostatic load/overload (diagram only). Up to <strong>70 percent</strong> of primary care visits are estimated to be for problems related to stress and lifestyle, and the stress-disease link is multifactorial.</p>"
+   "html": "<div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Term</th><th scope='col'>Meaning</th></tr></thead><tbody><tr><th scope='row'><strong>Stressor</strong></th><td>A condition that challenges homeostasis</td></tr><tr><th scope='row'><strong>Stress</strong></th><td>The physiological or psychological response to a stressor</td></tr><tr><th scope='row'><strong>Hardiness</strong></th><td>Coping successfully with acute or chronic stress and remaining healthy</td></tr><tr><th scope='row'><strong>Resilience</strong></th><td>Bouncing back from the initial negative effects of stressors</td></tr><tr><th scope='row'><strong>Eustress</strong></th><td>Stress that results in enhanced function</td></tr><tr><th scope='row'><strong>Distress</strong></th><td>Often persistent, not resolved by coping or adaptation</td></tr></tbody></table></div><p>Resilience implies negative effects came first. Hardiness means they never did.</p><p>Hans Selye (1936) described stress as the 'nonspecific response of the body to any demand', the <strong>general adaptation syndrome</strong>, which runs through three stages:</p><ol><li><strong>Alarm</strong>: the first fight-or-flight reaction, the body mobilises to meet the threat</li><li><strong>Resistance</strong>: the body adapts and copes while the stressor continues, defences stay raised</li><li><strong>Exhaustion</strong>: stress lasts too long, resources run out, and disease appears.</li></ol><p>Last year's slides also gave his typical triad, the general alarm reaction:</p><ul><li>the adrenal cortex enlarged and discharged lipid secretory granules</li><li>the thymus, spleen, lymph nodes and all other lymphatic structures showed severe involution</li><li>deep bleeding ulcers appeared in the stomach and duodenum.</li></ul><p>Last year's slides also showed allostasis and allostatic load/overload (diagram only). Up to <strong>70 percent</strong> of primary care visits are estimated to be for problems related to stress and lifestyle, and the stress-disease link is multifactorial.</p>"
   },
   {
    "id": "types",
    "title": "Physical, psychological, acute and chronic stress",
-   "html": "<div class='table-wrap'><table class='wide'><thead><tr><th scope='col'></th><th scope='col'>Physical stressor</th><th scope='col'>Psychological stressor</th></tr></thead><tbody><tr><th scope='row'>Nature</th><td>Actual disturbance of physiology</td><td>Threat to the current state, anticipated</td></tr><tr><th scope='row'>Examples</th><td>Haemorrhage, infection</td><td>Aversive stimuli, predator cues, unmet internal drives</td></tr><tr><th scope='row'>Processed by</th><td>Brainstem and hypothalamic regions</td><td>Limbic circuits: PFC, amygdala, hippocampus, PVN, VTA, nucleus accumbens (plus SN, SAM, HPA)</td></tr><tr><th scope='row'>Response</th><td>Immediate, almost reflexive</td><td>Physical and cognitive (uncontrollable, social-evaluative threats)</td></tr></tbody></table></div><p>The response has two phases. First, the autonomic nervous system (<strong>SN</strong>, sympathetic nervous system, and <strong>SAM</strong>, sympathetic adrenomedullary system) is rapid: alertness, appraisal and decision making. Second, the hormonal <strong>HPA</strong> axis is sluggish but amplified and protracted.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'></th><th scope='col'>Acute stress</th><th scope='col'>Chronic stress</th></tr></thead><tbody><tr><th scope='row'>Duration</th><td>Under 2 days to 4 weeks</td><td>Longer than a month, or repeated</td></tr><tr><th scope='row'>Systems</th><td>SN, SAM, HPA up; parasympathetic typically diminished</td><td>Multi-organ dysfunction</td></tr><tr><th scope='row'>Course</th><td>Removal should restore normal rapidly, sometimes delayed</td><td>Persistent</td></tr><tr><th scope='row'>Examples</th><td>Threat (real or perceived), trauma, accidents, disasters, being a crime victim or witness</td><td></td></tr></tbody></table></div>"
+   "html": "<div class='table-wrap'><table class='wide'><thead><tr><th scope='col'></th><th scope='col'>Physical stressor</th><th scope='col'>Psychological stressor</th></tr></thead><tbody><tr><th scope='row'>Nature</th><td>Actual disturbance of physiology</td><td>Threat to the current state, anticipated</td></tr><tr><th scope='row'>Examples</th><td>Haemorrhage, infection</td><td>Aversive stimuli, predator cues, unmet internal drives</td></tr><tr><th scope='row'>Processed by</th><td>Brainstem and hypothalamic regions</td><td>Limbic circuits: PFC, amygdala, hippocampus, PVN, VTA, nucleus accumbens (plus SN, SAM, HPA)</td></tr><tr><th scope='row'>Response</th><td>Immediate, almost reflexive</td><td>Physical and cognitive (uncontrollable, social-evaluative threats)</td></tr></tbody></table></div><p>The physical and psychological comparison above comes from last year's slides.</p><p>The response has two phases. First, the autonomic nervous system (<strong>SN</strong>, sympathetic nervous system, and <strong>SAM</strong>, sympathetic adrenomedullary system) is rapid: alertness, appraisal and decision making. Second, the hormonal <strong>HPA</strong> axis takes minutes to hours, but it is amplified and protracted: it sustains the response and mobilises energy. A stressor switches on both systems at once.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'></th><th scope='col'>Acute stress</th><th scope='col'>Chronic stress</th></tr></thead><tbody><tr><th scope='row'>Duration</th><td>Hours to a few weeks (last year's slides: under 2 days to 4 weeks)</td><td>Longer than a month, or repeated</td></tr><tr><th scope='row'>Systems</th><td>SN, SAM, HPA up, parasympathetic typically diminished</td><td>Multi-organ dysfunction</td></tr><tr><th scope='row'>Course</th><td>Removal should restore normal rapidly, sometimes delayed</td><td>Persistent</td></tr><tr><th scope='row'>Examples</th><td>Threat (real or perceived), trauma, accidents, disasters, being a crime victim or witness</td><td></td></tr></tbody></table></div>"
   },
   {
    "id": "ff",
@@ -12492,7 +12491,7 @@ SINA.lectures["physio-stress"] = {
   {
    "id": "chronic",
    "title": "Chronic stress and resilience",
-   "html": "<div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>System</th><th scope='col'>Effects</th></tr></thead><tbody><tr><th scope='row'>Nervous, psychological, behavioural</th><td>Dizziness, vertigo, headache, pain, anxiety, depression, aggression, cognitive impairment, stroke</td></tr><tr><th scope='row'>Cardiovascular</th><td>Coronary and ischaemic disease, infarction, heart failure, sudden death, tachycardia, dysrhythmias, hypertension</td></tr><tr><th scope='row'>Gastrointestinal</th><td>Acid and pepsin hypersecretion: peptic ulcer, GERD</td></tr><tr><th scope='row'>Immune</th><td>Dysfunction</td></tr><tr><th scope='row'>Musculoskeletal</th><td>Chronic pain, TMJ pain, worse arthritis</td></tr><tr><th scope='row'>Respiratory</th><td>Asthma, COPD</td></tr><tr><th scope='row'>Reproductive and genitourinary</th><td>Altered oestrogen or testosterone and menses, infertility, impotence</td></tr><tr><th scope='row'>Skin</th><td>Worse lesions, rashes, itching; vasoconstriction, abnormally low skin temperature</td></tr></tbody></table></div><p><strong>Resilience</strong> (FYI) is a dynamic, lifelong continuum: active protective biology in stress systems, neural circuits and immunity, shaped by genes and environment, not simply reversal of pathology.</p>"
+   "html": "<div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>System</th><th scope='col'>Effects</th></tr></thead><tbody><tr><th scope='row'>Nervous, psychological, behavioural</th><td>Dizziness, vertigo, headache, pain, anxiety, depression, aggression, cognitive impairment, stroke</td></tr><tr><th scope='row'>Cardiovascular</th><td>Coronary and ischaemic disease, infarction, heart failure, sudden death, tachycardia, dysrhythmias, hypertension</td></tr><tr><th scope='row'>Metabolic</th><td>High glucose, weight gain, risk of type 2 diabetes</td></tr><tr><th scope='row'>Gastrointestinal</th><td>IBS, ulcers, altered gut microbiome, acid and pepsin hypersecretion, GERD</td></tr><tr><th scope='row'>Immune</th><td>Weakened defence, more infections, poor healing</td></tr><tr><th scope='row'>Musculoskeletal</th><td>Chronic pain, TMJ pain, worse arthritis</td></tr><tr><th scope='row'>Respiratory</th><td>Asthma, COPD</td></tr><tr><th scope='row'>Reproductive and genitourinary</th><td>Altered oestrogen or testosterone and menses, infertility, impotence</td></tr><tr><th scope='row'>Skin</th><td>Worse lesions, rashes, itching, vasoconstriction, abnormally low skin temperature</td></tr></tbody></table></div><p><strong>Resilience</strong> is a continuum that can change across life, not a fixed trait: active protective biology in stress systems, neural circuits and immunity, shaped by genes and environment, not simply reversal of pathology.</p>"
   }
  ],
  "exam": [
@@ -12507,7 +12506,9 @@ SINA.lectures["physio-stress"] = {
   "Glomerulosa aldosterone; fasciculata cortisol; medulla catecholamines.",
   "Locus coeruleus noradrenaline; raphe serotonin.",
   "Hippocampus to PVN ends the response.",
-  "Prolonged stress lowers GH and prolactin."
+  "Prolonged stress lowers GH and prolactin.",
+  "Selye's stages: alarm, resistance, exhaustion. Disease appears in exhaustion.",
+  "Chronic stress: high glucose, weight gain, type 2 diabetes risk, infections, poor healing, IBS."
  ],
  "visual": {
   "figure": {
@@ -12876,7 +12877,7 @@ SINA.lectures["physio-stress"] = {
    "sec": "def",
    "slides": [
     {
-     "src": "files/slides/physio-stress/03.jpg",
+     "src": "files/slides/physio-stress-26/03.jpg",
      "lec": "Physiology of stress",
      "n": 3
     }
@@ -12912,7 +12913,7 @@ SINA.lectures["physio-stress"] = {
    "sec": "def",
    "slides": [
     {
-     "src": "files/slides/physio-stress/03.jpg",
+     "src": "files/slides/physio-stress-26/03.jpg",
      "lec": "Physiology of stress",
      "n": 3
     }
@@ -12953,7 +12954,7 @@ SINA.lectures["physio-stress"] = {
    "sec": "def",
    "slides": [
     {
-     "src": "files/slides/physio-stress/03.jpg",
+     "src": "files/slides/physio-stress-26/03.jpg",
      "lec": "Physiology of stress",
      "n": 3
     }
@@ -12990,7 +12991,7 @@ SINA.lectures["physio-stress"] = {
    "slides": [
     {
      "src": "files/slides/physio-stress/04.jpg",
-     "lec": "Physiology of stress",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 4
     }
    ],
@@ -13031,7 +13032,7 @@ SINA.lectures["physio-stress"] = {
    "slides": [
     {
      "src": "files/slides/physio-stress/05.jpg",
-     "lec": "Physiology of stress",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 5
     }
    ],
@@ -13067,7 +13068,7 @@ SINA.lectures["physio-stress"] = {
    "slides": [
     {
      "src": "files/slides/physio-stress/08.jpg",
-     "lec": "Physiology of stress",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 8
     }
    ],
@@ -13111,7 +13112,7 @@ SINA.lectures["physio-stress"] = {
    "slides": [
     {
      "src": "files/slides/physio-stress/09.jpg",
-     "lec": "Physiology of stress",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 9
     }
    ],
@@ -13147,12 +13148,12 @@ SINA.lectures["physio-stress"] = {
    "slides": [
     {
      "src": "files/slides/physio-stress/09.jpg",
-     "lec": "Physiology of stress",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 9
     },
     {
      "src": "files/slides/physio-stress/10.jpg",
-     "lec": "Physiology of stress",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 10
     }
    ],
@@ -13187,8 +13188,13 @@ SINA.lectures["physio-stress"] = {
    "sec": "types",
    "slides": [
     {
-     "src": "files/slides/physio-stress/10.jpg",
+     "src": "files/slides/physio-stress-26/05.jpg",
      "lec": "Physiology of stress",
+     "n": 5
+    },
+    {
+     "src": "files/slides/physio-stress/10.jpg",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 10
     }
    ],
@@ -13232,7 +13238,7 @@ SINA.lectures["physio-stress"] = {
    "slides": [
     {
      "src": "files/slides/physio-stress/11.jpg",
-     "lec": "Physiology of stress",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 11
     }
    ],
@@ -13267,14 +13273,14 @@ SINA.lectures["physio-stress"] = {
    "sec": "types",
    "slides": [
     {
-     "src": "files/slides/physio-stress/13.jpg",
+     "src": "files/slides/physio-stress-26/10.jpg",
      "lec": "Physiology of stress",
-     "n": 13
+     "n": 10
     },
     {
-     "src": "files/slides/physio-stress/27.jpg",
-     "lec": "Physiology of stress",
-     "n": 27
+     "src": "files/slides/physio-stress/13.jpg",
+     "lec": "Physiology of stress, 2025-2026 slides",
+     "n": 13
     }
    ],
    "followUps": {}
@@ -13316,8 +13322,13 @@ SINA.lectures["physio-stress"] = {
    "sec": "types",
    "slides": [
     {
-     "src": "files/slides/physio-stress/13.jpg",
+     "src": "files/slides/physio-stress-26/10.jpg",
      "lec": "Physiology of stress",
+     "n": 10
+    },
+    {
+     "src": "files/slides/physio-stress/13.jpg",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 13
     }
    ],
@@ -13355,19 +13366,14 @@ SINA.lectures["physio-stress"] = {
    "sec": "types",
    "slides": [
     {
-     "src": "files/slides/physio-stress/32.jpg",
+     "src": "files/slides/physio-stress-26/14.jpg",
      "lec": "Physiology of stress",
-     "n": 32
+     "n": 14
     },
     {
-     "src": "files/slides/physio-stress/33.jpg",
+     "src": "files/slides/physio-stress-26/10.jpg",
      "lec": "Physiology of stress",
-     "n": 33
-    },
-    {
-     "src": "files/slides/physio-stress/13.jpg",
-     "lec": "Physiology of stress",
-     "n": 13
+     "n": 10
     }
    ],
    "followUps": {}
@@ -13404,24 +13410,14 @@ SINA.lectures["physio-stress"] = {
    "sec": "ff",
    "slides": [
     {
-     "src": "files/slides/physio-stress/36.jpg",
-     "lec": "Physiology of stress",
-     "n": 36
-    },
-    {
-     "src": "files/slides/physio-stress/37.jpg",
-     "lec": "Physiology of stress",
-     "n": 37
-    },
-    {
-     "src": "files/slides/physio-stress/15.jpg",
-     "lec": "Physiology of stress",
-     "n": 15
-    },
-    {
-     "src": "files/slides/physio-stress/16.jpg",
+     "src": "files/slides/physio-stress-26/16.jpg",
      "lec": "Physiology of stress",
      "n": 16
+    },
+    {
+     "src": "files/slides/physio-stress-26/06.jpg",
+     "lec": "Physiology of stress",
+     "n": 6
     }
    ],
    "followUps": {}
@@ -13458,19 +13454,14 @@ SINA.lectures["physio-stress"] = {
    "sec": "hpa",
    "slides": [
     {
-     "src": "files/slides/physio-stress/34.jpg",
+     "src": "files/slides/physio-stress-26/15.jpg",
      "lec": "Physiology of stress",
-     "n": 34
+     "n": 15
     },
     {
-     "src": "files/slides/physio-stress/35.jpg",
+     "src": "files/slides/physio-stress-26/08.jpg",
      "lec": "Physiology of stress",
-     "n": 35
-    },
-    {
-     "src": "files/slides/physio-stress/18.jpg",
-     "lec": "Physiology of stress",
-     "n": 18
+     "n": 8
     }
    ],
    "followUps": {}
@@ -13512,8 +13503,13 @@ SINA.lectures["physio-stress"] = {
    "sec": "ff",
    "slides": [
     {
-     "src": "files/slides/physio-stress/15.jpg",
+     "src": "files/slides/physio-stress-26/06.jpg",
      "lec": "Physiology of stress",
+     "n": 6
+    },
+    {
+     "src": "files/slides/physio-stress/15.jpg",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 15
     }
    ],
@@ -13549,7 +13545,7 @@ SINA.lectures["physio-stress"] = {
    "slides": [
     {
      "src": "files/slides/physio-stress/15.jpg",
-     "lec": "Physiology of stress",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 15
     }
    ],
@@ -13589,9 +13585,9 @@ SINA.lectures["physio-stress"] = {
    "sec": "ff",
    "slides": [
     {
-     "src": "files/slides/physio-stress/16.jpg",
+     "src": "files/slides/physio-stress-26/06.jpg",
      "lec": "Physiology of stress",
-     "n": 16
+     "n": 6
     }
    ],
    "followUps": {}
@@ -13625,9 +13621,9 @@ SINA.lectures["physio-stress"] = {
    "sec": "ff",
    "slides": [
     {
-     "src": "files/slides/physio-stress/17.jpg",
+     "src": "files/slides/physio-stress-26/07.jpg",
      "lec": "Physiology of stress",
-     "n": 17
+     "n": 7
     }
    ],
    "followUps": {}
@@ -13669,9 +13665,9 @@ SINA.lectures["physio-stress"] = {
    "sec": "ff",
    "slides": [
     {
-     "src": "files/slides/physio-stress/17.jpg",
+     "src": "files/slides/physio-stress-26/07.jpg",
      "lec": "Physiology of stress",
-     "n": 17
+     "n": 7
     }
    ],
    "followUps": {}
@@ -13705,9 +13701,14 @@ SINA.lectures["physio-stress"] = {
    "sec": "hpa",
    "slides": [
     {
-     "src": "files/slides/physio-stress/18.jpg",
+     "src": "files/slides/physio-stress-26/12.jpg",
      "lec": "Physiology of stress",
-     "n": 18
+     "n": 12
+    },
+    {
+     "src": "files/slides/physio-stress-26/08.jpg",
+     "lec": "Physiology of stress",
+     "n": 8
     }
    ],
    "followUps": {}
@@ -13746,8 +13747,13 @@ SINA.lectures["physio-stress"] = {
    "sec": "hpa",
    "slides": [
     {
-     "src": "files/slides/physio-stress/18.jpg",
+     "src": "files/slides/physio-stress-26/08.jpg",
      "lec": "Physiology of stress",
+     "n": 8
+    },
+    {
+     "src": "files/slides/physio-stress/18.jpg",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 18
     }
    ],
@@ -13782,9 +13788,9 @@ SINA.lectures["physio-stress"] = {
    "sec": "hpa",
    "slides": [
     {
-     "src": "files/slides/physio-stress/18.jpg",
+     "src": "files/slides/physio-stress-26/08.jpg",
      "lec": "Physiology of stress",
-     "n": 18
+     "n": 8
     }
    ],
    "followUps": {}
@@ -13819,7 +13825,7 @@ SINA.lectures["physio-stress"] = {
    "slides": [
     {
      "src": "files/slides/physio-stress/19.jpg",
-     "lec": "Physiology of stress",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 19
     }
    ],
@@ -13859,8 +13865,13 @@ SINA.lectures["physio-stress"] = {
    "sec": "hpa",
    "slides": [
     {
-     "src": "files/slides/physio-stress/20.jpg",
+     "src": "files/slides/physio-stress-26/09.jpg",
      "lec": "Physiology of stress",
+     "n": 9
+    },
+    {
+     "src": "files/slides/physio-stress/20.jpg",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 20
     }
    ],
@@ -13896,7 +13907,7 @@ SINA.lectures["physio-stress"] = {
    "slides": [
     {
      "src": "files/slides/physio-stress/21.jpg",
-     "lec": "Physiology of stress",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 21
     }
    ],
@@ -13940,7 +13951,7 @@ SINA.lectures["physio-stress"] = {
    "slides": [
     {
      "src": "files/slides/physio-stress/21.jpg",
-     "lec": "Physiology of stress",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 21
     }
    ],
@@ -13975,8 +13986,13 @@ SINA.lectures["physio-stress"] = {
    "sec": "hpa",
    "slides": [
     {
-     "src": "files/slides/physio-stress/23.jpg",
+     "src": "files/slides/physio-stress-26/12.jpg",
      "lec": "Physiology of stress",
+     "n": 12
+    },
+    {
+     "src": "files/slides/physio-stress/23.jpg",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 23
     }
    ],
@@ -14012,7 +14028,7 @@ SINA.lectures["physio-stress"] = {
    "slides": [
     {
      "src": "files/slides/physio-stress/25.jpg",
-     "lec": "Physiology of stress",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 25
     }
    ],
@@ -14055,8 +14071,13 @@ SINA.lectures["physio-stress"] = {
    "sec": "chronic",
    "slides": [
     {
-     "src": "files/slides/physio-stress/27.jpg",
+     "src": "files/slides/physio-stress-26/11.jpg",
      "lec": "Physiology of stress",
+     "n": 11
+    },
+    {
+     "src": "files/slides/physio-stress/27.jpg",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 27
     }
    ],
@@ -14091,8 +14112,13 @@ SINA.lectures["physio-stress"] = {
    "sec": "chronic",
    "slides": [
     {
-     "src": "files/slides/physio-stress/27.jpg",
+     "src": "files/slides/physio-stress-26/11.jpg",
      "lec": "Physiology of stress",
+     "n": 11
+    },
+    {
+     "src": "files/slides/physio-stress/27.jpg",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 27
     }
    ],
@@ -14312,7 +14338,14 @@ SINA.lectures["physio-stress"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physio-stress-26/12.jpg",
+     "lec": "Physiology of stress",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "A 30-year-old cyclist is hit by a car and bleeds heavily from a thigh wound. Which changes are expected in the first minutes of his stress response?",
@@ -14374,7 +14407,14 @@ SINA.lectures["physio-stress"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physio-stress-26/06.jpg",
+     "lec": "Physiology of stress",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "A 52-year-old man with type 2 diabetes has had six months of severe work stress. His blood glucose control has worsened and his blood pressure has risen. Which pair of cortisol actions best explains both changes?",
@@ -14431,7 +14471,361 @@ SINA.lectures["physio-stress"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physio-stress-26/09.jpg",
+     "lec": "Physiology of stress",
+     "n": 9
+    }
+   ]
+  },
+  {
+   "q": "Three weeks into a demanding rotation, a student is coping. The pressure has not let up and her body's defences are still raised. Which stage of Selye's general adaptation syndrome fits her?",
+   "options": [
+    "The alarm stage",
+    "The resistance stage",
+    "The exhaustion stage",
+    "The recovery stage"
+   ],
+   "answer": 1,
+   "why": "In resistance the body adapts and copes while the stressor continues, and its defences stay raised. Alarm is the first fight-or-flight reaction, and exhaustion comes when resources run out.",
+   "notes": [
+    "Alarm is the first fight-or-flight reaction. She is weeks past it and has adapted.",
+    "The stressor continues, she copes and her defences stay raised, which defines resistance.",
+    "In exhaustion her resources would have run out and disease would appear. She is still coping.",
+    "Selye described three stages, and recovery is not one of them."
+   ],
+   "tags": [
+    "Selye - three stages"
+   ],
+   "level": "application",
+   "sec": "def",
+   "refs": [
+    {
+     "t": "Medicine LibreTexts: General Adaptation Syndrome",
+     "u": "https://med.libretexts.org/Bookshelves/Health_and_Fitness/Exercise_and_Nutrition_(Markell_Peterson_and_Johnson)/09%3A_Stress/9.02%3A_General_Adaptation_Syndrome"
+    },
+    {
+     "t": "Lumen Psychology: Studying Stress",
+     "u": "https://pressbooks.online.ucf.edu/lumenpsychology/chapter/studying-stress/"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-stress-26/04.jpg",
+     "lec": "Physiology of stress",
+     "n": 4
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In Selye's model, when does disease typically appear, and why?",
+   "options": [
+    "In alarm, because the body mobilises to meet the threat",
+    "In resistance, because the body stops defending itself",
+    "In resistance, because the stressor has just been removed",
+    "In exhaustion, because the body's resources have run out"
+   ],
+   "answer": 3,
+   "why": "If stress lasts too long, the body can no longer keep its defences raised. Its resources run out, and this is the exhaustion stage, where disease appears.",
+   "notes": [
+    "Mobilising in alarm is the normal first reaction, and it is adaptive.",
+    "In resistance the defences stay raised, they do not stop.",
+    "Resistance takes place while the stressor continues, not after it has gone.",
+    "Long stress uses up the resources that kept the body coping, so disease appears."
+   ],
+   "tags": [
+    "Selye - exhaustion and disease"
+   ],
+   "level": "understanding",
+   "sec": "def",
+   "refs": [
+    {
+     "t": "Medicine LibreTexts: General Adaptation Syndrome",
+     "u": "https://med.libretexts.org/Bookshelves/Health_and_Fitness/Exercise_and_Nutrition_(Markell_Peterson_and_Johnson)/09%3A_Stress/9.02%3A_General_Adaptation_Syndrome"
+    },
+    {
+     "t": "Lumen Psychology: Studying Stress",
+     "u": "https://pressbooks.online.ucf.edu/lumenpsychology/chapter/studying-stress/"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-stress-26/04.jpg",
+     "lec": "Physiology of stress",
+     "n": 4
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A stressor appears. Which statements about the two response systems are right?",
+   "options": [
+    "The stressor switches on both systems at once",
+    "The HPA axis must finish before the sympathetic nerves can fire",
+    "The sympathetic and adrenomedullary system acts within seconds",
+    "The HPA axis acts over minutes to hours and sustains the response",
+    "The fast system works by releasing cortisol from the adrenal medulla"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "One stressor starts both systems together. The nerves and the adrenal medulla act within seconds through catecholamines. The HPA axis has to relay three hormones, so cortisol takes minutes to hours, but its effect lasts longer.",
+   "notes": [
+    "Both start at once. They differ in speed, not in when they are switched on.",
+    "The sympathetic nerves fire first, within seconds. They do not wait for the HPA axis.",
+    "Nerves and stored catecholamines make this the fast system.",
+    "The relay of CRH, ACTH and cortisol is slower but keeps the response going.",
+    "Cortisol comes from the adrenal cortex. The medulla releases catecholamines."
+   ],
+   "tags": [
+    "Two systems - fast and slow"
+   ],
+   "level": "understanding",
+   "sec": "types",
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, Stress Reaction",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK541120/"
+    },
+    {
+     "t": "Adrenal responses to stress (Cell Mol Neurobiol, 2010)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/21061156/"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-stress-26/05.jpg",
+     "lec": "Physiology of stress",
+     "n": 5
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Cortisol helps in a short burst of stress but does harm when it stays high. Which explanation fits both halves?",
+   "options": [
+    "It lowers glucose and damps inflammation, so over time it starves the tissues of fuel",
+    "It raises glucose and drives inflammation, so over time it inflames the tissues",
+    "It raises glucose and damps inflammation, so over time it harms metabolism and immunity",
+    "It lowers glucose and drives inflammation, so over time it weakens blood pressure"
+   ],
+   "answer": 2,
+   "why": "Cortisol raises blood glucose and damps inflammation. For a short time this gives fuel and limits inflammation. When it stays high, the same actions keep glucose high and disturb immunity.",
+   "notes": [
+    "Cortisol is anti-insulin, so it raises glucose.",
+    "Cortisol is anti-inflammatory, which is the basis of steroid drugs.",
+    "The same two actions help briefly and do harm when they last.",
+    "Cortisol raises glucose, damps inflammation and helps maintain blood pressure."
+   ],
+   "tags": [
+    "Cortisol - short burst vs sustained"
+   ],
+   "level": "understanding",
+   "sec": "hpa",
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, Stress Reaction",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK541120/"
+    },
+    {
+     "t": "The Role of Cortisol in Chronic Stress (Cells, 2023)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10706127/"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-stress-26/09.jpg",
+     "lec": "Physiology of stress",
+     "n": 9
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A man has been under heavy stress for a year. Which metabolic effects of chronic stress is he at risk of?",
+   "options": [
+    "High blood glucose",
+    "Repeated hypoglycaemia",
+    "Weight gain",
+    "Type 2 diabetes"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Cortisol works against insulin and keeps glucose available. When it stays high for months, glucose stays high, weight tends to rise, and the risk of type 2 diabetes goes up.",
+   "notes": [
+    "Cortisol is anti-insulin and raises blood glucose.",
+    "Cortisol pushes glucose up, not down.",
+    "Weight gain is one of the metabolic effects of chronic stress on the slide.",
+    "Long-lasting high glucose and insulin resistance raise this risk."
+   ],
+   "tags": [
+    "Chronic stress - metabolic"
+   ],
+   "level": "application",
+   "sec": "chronic",
+   "refs": [
+    {
+     "t": "Stress-Induced Diabetes: A Review (Cureus, 2022)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9561544/"
+    },
+    {
+     "t": "Cortisol dysregulation: stress, depression and type 2 diabetes",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5334212/"
+    },
+    {
+     "t": "Chronic stress and obesity (Clinical Obesity, 2024)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11907100/"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-stress-26/11.jpg",
+     "lec": "Physiology of stress",
+     "n": 11
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "After a year of severe stress caring for a relative, a woman has repeated infections and a surgical wound that heals slowly. Which mechanism best explains both?",
+   "options": [
+    "Sustained high cortisol weakens her immune defence and slows repair",
+    "Falling cortisol leaves the inflammation in her tissues unchecked",
+    "Rising parasympathetic activity shuts down her immune cells",
+    "Short surges of adrenaline have used up her stores of antibodies"
+   ],
+   "answer": 0,
+   "why": "Cortisol damps inflammation. When it stays high for a long time, immune defence is weakened. Fighting germs and the first phase of wound healing both need inflammation, so infections become more frequent and healing is slow.",
+   "notes": [
+    "One mechanism explains both: infection control and early wound repair both need an immune response.",
+    "In chronic stress the stress systems stay switched on, so cortisol does not fall.",
+    "In stress the parasympathetic system is reduced, not raised.",
+    "Adrenaline does not use up antibodies, and her stress is long-lasting, not a short surge."
+   ],
+   "tags": [
+    "Chronic stress - immunity and healing"
+   ],
+   "level": "application",
+   "sec": "chronic",
+   "refs": [
+    {
+     "t": "Stress and wound healing: review of mechanisms",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2792763/"
+    },
+    {
+     "t": "Host stress responses, wound healing and infection",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4281854/"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-stress-26/11.jpg",
+     "lec": "Physiology of stress",
+     "n": 11
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which digestive problems does the lecture link to chronic stress?",
+   "options": [
+    "Coeliac disease",
+    "Irritable bowel syndrome",
+    "Ulcers",
+    "Appendicitis",
+    "An altered gut microbiome"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "The brain and the gut signal to each other through nerves, hormones and immune cells. Long-lasting stress disturbs this link, which is tied to irritable bowel syndrome and changes in the gut microbiome. Ulcers are also on the slide.",
+   "notes": [
+    "Coeliac disease is an immune reaction to gluten and is not on the slide.",
+    "Irritable bowel syndrome is on the slide and is linked to disturbed brain-gut signalling.",
+    "Ulcers are on the slide. Selye also saw stomach ulcers in his stressed animals.",
+    "Appendicitis is not among the chronic stress effects in the lecture.",
+    "The slide lists an altered gut microbiome."
+   ],
+   "tags": [
+    "Chronic stress - gut"
+   ],
+   "level": "recall",
+   "sec": "chronic",
+   "refs": [
+    {
+     "t": "Stress, the gut-brain-microbiota axis and IBS",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7642838/"
+    },
+    {
+     "t": "Impact of psychological stress on irritable bowel syndrome",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4202343/"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-stress-26/11.jpg",
+     "lec": "Physiology of stress",
+     "n": 11
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which statements describe resilience as the lecture presents it?",
+   "options": [
+    "It is a fixed trait set at birth",
+    "It is shaped by biology, genes and environment",
+    "It means having no stress response at all",
+    "It can change across a person's life"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Resilience is the capacity to adapt well to adversity. It lies on a continuum, depends on stress-response biology, genes and environment, and can change across life.",
+   "notes": [
+    "The slide says it is not a fixed trait.",
+    "These are the three influences given on the slide.",
+    "A resilient person still has a stress response, then adapts and bounces back.",
+    "It is a continuum that can change across life."
+   ],
+   "tags": [
+    "Resilience - continuum"
+   ],
+   "level": "understanding",
+   "sec": "chronic",
+   "refs": [
+    {
+     "t": "The Molecular Basis of Resilience: A Narrative Review",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9120427/"
+    },
+    {
+     "t": "Understanding stress resilience",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3820978/"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-stress-26/12.jpg",
+     "lec": "Physiology of stress",
+     "n": 12
+    }
+   ],
+   "followUps": {}
   }
  ],
  "highYield": [
@@ -14649,6 +15043,18 @@ SINA.lectures["physio-stress"] = {
    "front": "Effects of chronic stress by system?",
    "back": "Nervous: headache, anxiety, depression, cognitive impairment; CV: HTN, CAD, MI, arrhythmia, sudden death; GI: peptic ulcer, GERD; respiratory: asthma, COPD; reproductive: hormone changes, infertility, impotence; skin lesions",
    "extra": "Sustained catecholamines and cortisol <b>wear down</b> every system (allostatic load)"
+  },
+  {
+   "id": "s26a",
+   "type": "text",
+   "front": "Selye's three stages of the general adaptation syndrome?",
+   "back": "1. Alarm: fight or flight, the body mobilises.<br>2. Resistance: the body adapts and copes, defences stay raised.<br>3. Exhaustion: resources run out, disease appears."
+  },
+  {
+   "id": "s26b",
+   "type": "text",
+   "front": "Metabolic, immune and gut effects of chronic stress?",
+   "back": "Metabolic: high glucose, weight gain, type 2 diabetes risk.<br>Immune: weakened defence, more infections, poor healing.<br>Gut: IBS, ulcers, altered microbiome."
   }
  ],
  "deeper": [
@@ -14688,7 +15094,7 @@ SINA.lectures["physio-stress"] = {
    "url": "https://www.health.harvard.edu/staying-healthy/understanding-the-stress-response"
   }
  ],
- "verified": "21 Sep 2026",
+ "verified": "21 Dec 2026",
  "examProfile": {
   "weight": 0,
   "target": 36,

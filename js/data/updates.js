@@ -3,7 +3,7 @@
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
   { date: "21 December 2026", items: [
-    "Added: Clinical case bank. 590 short cases with one question each across Anatomy 3, Semiology, Physiology, Clinical Biochemistry and First aid, with 484 of them coming from real life cases from published journals."
+    "Added: Clinical case bank, with 590 short cases of one question each across Anatomy 3, Semiology, Physiology, Clinical Biochemistry and First Aid. Of these, 484 are real-life cases published in medical journals."
   ] },
   { date: "19 December 2026", items: [
     { t: "Good luck for exams!", confetti: "exams" },

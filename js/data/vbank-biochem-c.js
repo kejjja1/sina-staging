@@ -549,7 +549,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "An unfortunate case of acquired hemochromatosis: a case report review of the clinical presentation, diagnosis, management, and prognosis",
    "j": "Tariq A et al. International Medical Case Reports Journal, 2016",
    "pub": "the International Medical Case Reports Journal, 2016",
-   "u": "https://rcastoragev2.blob.core.windows.net/ca2e9a632b1a731bb0f712c375b9a775/PMC5153297.pdf"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5153297/"
   },
   "dx": "Secondary haemochromatosis with liver fibrosis, from sickle cell disease and multiple transfusions. Despite deferasirox and phlebotomies she later developed cirrhosis with renal, pulmonary and cardiac failure and died. Chelation is beyond the course."
  },

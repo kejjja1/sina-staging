@@ -306,7 +306,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "notes": [
      "",
      "The floor is formed by the alveolus of the maxilla, which holds the roots of the upper teeth. Moving it would not change the position of the eye.",
-     "The apex lies at the zygomatic process of the maxilla, lateral to the sinus. It does not support the eyeball.",
+     "The apex is the lateral tip of the sinus, extending into the zygomatic process of the maxilla. It does not support the eyeball.",
      "The base is formed by the lateral wall of the nose. Its bowing inward does not lower the eye."
     ],
     "slides": [

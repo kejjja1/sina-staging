@@ -131,11 +131,11 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Anabolism outpaces catabolism, and anabolic reactions are endergonic",
      "Anabolism outpaces catabolism, and anabolic reactions are exergonic"
     ],
-    "why": "Catabolism breaks larger molecules into smaller ones and is exergonic: it releases energy and liberates heat. Anabolism builds larger molecules and is endergonic, so it absorbs heat. When catabolism outpaces anabolism, body stores are broken down, so she loses weight, and the extra heat released fits her heat intolerance and sweating. How thyroid hormones raise the metabolic rate is beyond the course.",
+    "why": "Catabolism breaks larger molecules into smaller ones and is exergonic: it releases energy and liberates heat. Anabolism builds larger molecules and is endergonic, consuming energy. When catabolism outpaces anabolism, body stores are broken down, so she loses weight, and the extra energy released as heat fits her heat intolerance and sweating. How thyroid hormones raise the metabolic rate is beyond the course.",
     "notes": [
      "Catabolism is the right side of the balance, but catabolic reactions are exergonic and exothermic: they release energy and liberate heat.",
      "",
-     "Anabolic reactions are indeed endergonic and absorb heat, but anabolism builds larger molecules, which would not make her lose weight or feel hot.",
+     "Anabolic reactions are indeed endergonic, but anabolism builds larger molecules, which would not make her lose weight.",
      "Anabolic reactions are endergonic, not exergonic, and if anabolism outpaced catabolism she would be building molecules and gaining weight."
     ],
     "slides": [
@@ -155,11 +155,11 @@ SINA.vbank = (SINA.vbank || []).concat([
   ],
   "source": {
    "t": "Autoimmune switch from hyperthyroidism to hypothyroidism in Graves' disease",
-   "j": "Padmanaban P et al. BMJ Case Reports, 2020",
+   "j": "Padmanaban P, Jain R. BMJ Case Reports, 2020",
    "pub": "BMJ Case Reports, 2020",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7640471"
   },
-  "dx": "Graves' disease with hyperthyroidism. She stopped methimazole on her own after about 3 months and was hypothyroid about a year later. The switch from hyper to hypothyroidism is beyond the course."
+  "dx": "Graves' disease with hyperthyroidism. She stopped methimazole on her own after about 3 months and was hypothyroid about a year after diagnosis. The switch from hyper to hypothyroidism is beyond the course."
  },
  {
   "id": "physio-v-gierke-liver",
@@ -476,7 +476,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "They are macronutrients like the lipids she lacks, so she needs them in large daily amounts",
      "They are water-soluble and are lost in her diarrhoea before her small intestine absorbs them",
      "They are fat-soluble and absorbed with dietary fat, which she cannot carry out of her gut",
-     "They are all made from cholesterol, and her low blood lipids leave her unable to make them"
+     "They are made in her body from cholesterol, which her low blood lipids leave her short of"
     ],
     "why": "Vitamins A, D, E and K are fat-soluble and are absorbed with dietary fat, and the lecture warns that eating less than 20 g of fat a day risks vitamin deficiency. Dietary fat leaves the intestine in chylomicrons, which the lymph absorbs from the small intestine. With no chylomicrons, her fat and the vitamins dissolved in it are not absorbed, so they must be given in large doses. Why her red cells become acanthocytes is beyond the course.",
     "notes": [
@@ -842,6 +842,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/physio-bioen-revision/17.jpg",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 17
+     },
+     {
+      "src": "files/slides/physio-bioen-atp/20.jpg",
+      "lec": "Bioenergetics 4: ATP as energy source",
+      "n": 20
      }
     ],
     "answer": 1
@@ -1003,6 +1008,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/physio-bioen-balance/32.jpg",
       "lec": "Bioenergetics 5: energy balance",
       "n": 32
+     },
+     {
+      "src": "files/slides/physio-bioen-balance/14.jpg",
+      "lec": "Bioenergetics 5: energy balance",
+      "n": 14
      }
     ],
     "answer": 0
@@ -1349,6 +1359,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/physio-bioen-balance/18.jpg",
       "lec": "Bioenergetics 5: energy balance",
       "n": 18
+     },
+     {
+      "src": "files/slides/physio-bioen-onsite/08.jpg",
+      "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
+      "n": 8
      }
     ],
     "answer": 1

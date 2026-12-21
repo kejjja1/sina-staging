@@ -7,7 +7,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-resp-symptoms"
   ],
   "title": "A housewife who brought up blood",
-  "stem": "A 38-year-old housewife from a village in Giza, Egypt, who has contact with cattle and sheep, comes in reporting that she has vomited blood. She has no melena and is haemodynamically stable, and an urgent gastroscopy shows only mild antral gastritis with no sign of recent bleeding, as it did after two similar episodes seven months earlier. On closer questioning, the blood was bright red and contained no food particles. Eleven months ago she had stabbing left inframammary chest pain that increased with breathing, with fever and rigors, followed by a cough with large amounts of yellowish, foul-smelling sputum.",
+  "stem": "A 38-year-old housewife from a village in Giza, Egypt, who has contact with cattle and sheep, comes in reporting that she has vomited blood. She has no melena and is haemodynamically stable, and an urgent gastroscopy shows only mild antral gastritis with no sign of recent bleeding, as it did after two similar episodes seven months earlier. On closer questioning, the blood was bright red and contained no food particles. Eleven months ago she had stabbing left inframammary chest pain that increased with breathing, with a cough bringing up large amounts of yellowish, foul-smelling sputum, and fever with rigors.",
   "qs": [
    {
     "q": "Where did the blood most likely come from?",
@@ -22,7 +22,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "",
      "Swallowed epistaxis is in the differential of haemoptysis, but nothing points to the nose, while she has a clear respiratory history of pleural-type pain, fever and foul sputum.",
      "Gingivorrhagia is in the differential, but it would not explain her respiratory history of pleural-type pain, fever and abundant foul sputum.",
-     "Blood from the digestive tract comes with a vomiting effort and is dark, venous, not aerated and may carry food debris. Hers was bright red without food, and gastroscopy found no recent bleeding."
+     "Blood from the digestive tract comes with a vomiting effort, is usually dark, venous and not aerated, and may carry food debris. Hers was bright red without food, and gastroscopy found no recent bleeding."
     ],
     "slides": [
      {

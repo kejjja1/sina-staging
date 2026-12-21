@@ -14,11 +14,11 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "Which process in his muscles best explains the rigidity together with the surge in heat and CO2?",
     "options": [
      "Acetylcholinesterase is blocked, so ACh keeps depolarizing the end plate and the fibres keep firing",
-     "All ATP has been used up, so the myosin heads stay locked onto actin as they do in rigor mortis",
+     "ATP has run out, so the myosin heads stay locked onto actin as they do in rigor mortis",
      "Low extracellular Ca2+ opens more Na+ channels, so the sarcolemma fires action potentials on its own",
      "Ryanodine receptors keep releasing SR Ca2+, so cross-bridges cycle without pause and burn ATP"
     ],
-    "why": "Rigidity with a huge rise in CO2, heat and lactate means the fibres are contracting and consuming ATP at a furious rate. The lecture places the switch for contraction at the ryanodine receptor, the SR Ca2+ channel opened by the DHP receptor: while Ca2+ stays high in the sarcoplasm, troponin keeps the binding sites on actin exposed and cross-bridges keep cycling, and SR pumps work flat out to take the Ca2+ back. This is malignant hyperthermia, triggered here by isoflurane. Its genetic basis in the ryanodine receptor and its treatment are beyond the course.",
+    "why": "Rigidity with a huge rise in CO2, heat and lactate means the fibres are contracting and consuming ATP at a furious rate. The lecture places the switch for contraction at the ryanodine receptor, the SR Ca2+ channel opened by the DHP receptor: while Ca2+ stays high in the sarcoplasm, troponin keeps the binding sites on actin exposed and cross-bridges keep cycling, and SR pumps work flat out to take the Ca2+ back. Beyond the course, this is malignant hyperthermia, triggered here by isoflurane, and its genetic basis in the ryanodine receptor and its treatment are not taught.",
     "notes": [
      "Blocked acetylcholinesterase gives fasciculations and twitching from the end plate, as in organophosphate poisoning. Nothing in his story acts at the end plate, and his problem began with the inhaled anaesthetic.",
      "Rigor mortis follows complete ATP depletion with no metabolism at all. His soaring CO2, heat and lactate show metabolism running at full speed, so ATP is being made and spent, not absent.",
@@ -387,9 +387,9 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "How does neostigmine improve her eyelids and eye movements?",
     "options": [
-     "Each vesicle is filled with more ACh, so every miniature end plate potential is larger than usual",
+     "Vesicles are filled with more ACh, so miniature end plate potentials are larger than usual",
      "ACh is broken down more slowly, so it stays longer in the cleft and acts on the receptors that remain",
-     "Presynaptic Ca2+ channels stay open longer, so more vesicles release ACh with each nerve impulse",
+     "Presynaptic Ca2+ channels stay open longer, so more vesicles release ACh per nerve impulse",
      "It binds the free nicotinic receptors itself and opens them, as a depolarizing agonist does"
     ],
     "why": "Antibodies against the acetylcholine receptor point to myasthenia gravis, which the lecture describes as autoimmune suppression of the postsynaptic nicotinic receptors. Fewer working receptors give smaller end plate potentials that may fail to bring the membrane to threshold. The lecture gives inhibition of acetylcholinesterase as the classic treatment, and neostigmine is such an inhibitor: with the enzyme blocked, ACh stays longer in the cleft and acts on the remaining receptors.",
@@ -514,7 +514,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Glucose 1-phosphate from glycogen cannot be converted to glucose 6-phosphate in his muscle",
      "Fructose 1,6-bisphosphate builds up below the block and allosterically inhibits glycogen phosphorylase",
      "Glucose 6-phosphate builds up above the block and allosterically inhibits glycogen phosphorylase",
-     "Debranching enzyme is inhibited, so only the outer glucose units of glycogen can be released"
+     "Debranching enzyme is inhibited, so glycogen breakdown halts once it reaches the branch points"
     ],
     "why": "Exercise intolerance with no lactate rise and very low phosphofructokinase activity is Tarui disease, type VII glycogen storage disease. Phosphofructokinase converts fructose 6-phosphate to fructose 1,6-bisphosphate, so intermediates pile up above the block. The lecture explains that the accumulating glucose 6-phosphate allosterically inhibits glycogen phosphorylase, so glycogen stores cannot be used even though the phosphorylase itself is intact.",
     "notes": [
@@ -862,7 +862,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "why": "The lecture lists organophosphate insecticides among the acetylcholinesterase inhibitors. Normally the end plate potential ends when acetylcholinesterase degrades ACh into acetate and choline. With the enzyme inhibited, ACh persists in the cleft and keeps opening nicotinic receptors, so end plate potentials keep triggering action potentials and the fibres twitch.",
     "notes": [
      "The workshop lists succinylcholine, not organophosphates, as the depolarizing agonist. It classes organophosphates as acetylcholinesterase inhibitors.",
-     "Uncontrolled Ca2+ release from the SR gives sustained rigidity, as in malignant hyperthermia, not brief twitches driven from the end plate.",
+     "Uncontrolled Ca2+ release from the SR would give sustained contraction, not brief twitches driven from the end plate. Malignant hyperthermia, its classic example, is beyond the course.",
      "",
      "The Na+/K+ ATPase maintains the ionic gradients of the sarcolemma, but the workshop classes organophosphates as acetylcholinesterase inhibitors, acting in the cleft."
     ],

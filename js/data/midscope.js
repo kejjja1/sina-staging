@@ -6,6 +6,11 @@ SINA.midNote = {"anat3": "<strong>Neuroanatomy</strong>: Prof. Fliyou said the m
 
 /* Slides with a mistake from the lecture itself: shown above the slide wherever a question links it. */
 SINA.slideErr = {
+ "files/slides/physio-bioen-intro/04.jpg": "anabolic reactions are endergonic, they need an input of free energy, usually from ATP. That is not the same as absorbing heat. In the body, anabolism coupled to ATP breakdown still gives off heat overall.",
+ "files/slides/semio-cv-rhf/06.jpg": "a volume overload, as with a shunt, causes eccentric hypertrophy with dilation of the chamber. Concentric hypertrophy comes from a pressure overload.",
+ "files/slides/anat3-blood-supply-cns/25.jpg": "the posterior communicating artery arises from the internal carotid artery, not from the posterior cerebral artery. It runs back to join the posterior cerebral artery, completing the circle of Willis. Slide 18 places its origin on the internal carotid artery.",
+ "files/slides/anat3-blood-supply-cns/09.jpg": "Note: The ophthalmic artery is the main branch of this segment, but not the only one. Slide 11 also lists the superior hypophyseal and anterior choroidal arteries among the branches of the internal carotid artery.",
+ "files/slides/semio-resp-symptoms/39.jpg": "Note: Vomited blood is often dark, but a brisk upper digestive bleed gives bright red haematemesis. GI bleeding slide 6 says it can be red or black.",
  "files/slides/anat3-ocular-muscles/23.jpg": "only the fovea, the centre of the macula, lacks blood vessels. The rest of the macula has retinal capillaries.",
  "files/slides/anat3-ocular-muscles/22.jpg": "the optic nerve fibres leave the eyeball at the optic disc. They are the axons of the retinal ganglion cells, which run back toward the brain.",
  "files/slides/anat3-oral-cavity/18.jpg": "the tongue map is a myth. Every taste quality is sensed over all parts of the tongue that carry taste buds, and a fifth taste, umami, is also recognised.",

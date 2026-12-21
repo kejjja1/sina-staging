@@ -1202,7 +1202,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "options": [
      "It actively pumps Na+ into the tubule, and Cl- follows to raise the tubular concentration",
      "It is permeable to solutes but not to water, so NaCl enters it from the salty medulla",
-     "It carries aquaporin-2 pores inserted by ADH, so water leaves it only when ADH is high",
+     "It carries aquaporin-2 pores inserted by ADH, so its water loss rises with ADH",
      "It lets water out freely but holds solutes in, so water leaves into the salty medulla"
     ],
     "why": "The descending limb is impermeable to solutes and freely permeable to water. As it passes through the increasingly salty medulla, water leaves by osmosis and the fluid inside concentrates until it matches the medulla at the bend. This water loss in the descending limb is continuous and unregulated, unlike the collecting duct's ADH controlled share.",

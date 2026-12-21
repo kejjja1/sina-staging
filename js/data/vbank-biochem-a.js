@@ -551,7 +551,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "biochem-hepatic"
   ],
   "title": "Coma after a holiday of sushi and meat",
-  "stem": "A 52-year-old woman who is mostly vegetarian develops fatigue and nausea after eating raw fish, sushi and meat while travelling, then vomiting and confusion. On admission her blood ammonia is 310 µg/dL, with AST 16 IU/L, ALT 20 IU/L, albumin 4.2 g/dL, PT-INR 1.13 and creatinine 0.45 mg/dL. The next morning her ammonia reaches 684 µg/dL and she falls into deep coma. Imaging shows a normal liver with no portosystemic shunt. Two of her cousins died of acute liver failure at age 16.",
+  "stem": "A 52-year-old woman who is mostly vegetarian develops fatigue and nausea after eating raw fish, sushi and meat while travelling, then vomiting and confusion. On admission her blood ammonia is 310 µg/dL, with AST 16 IU/L, ALT 20 IU/L, albumin 4.2 g/dL, PT-INR 1.13 and creatinine 0.45 mg/dL. Her consciousness rapidly worsens and she falls into deep coma, and the next morning her ammonia reaches 684 µg/dL. Imaging shows a normal liver with no portosystemic shunt. Two of her cousins died of acute liver failure at age 16.",
   "qs": [
    {
     "q": "Which cause of her hyperammonaemia fits these results best?",
@@ -734,7 +734,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "He has moderate failure, which most often has no clinical impact at this stage",
      "He has severe failure with most biological disorders, but no need for dialysis yet",
      "His kidneys can no longer keep homeostasis, so dialysis or a transplant is needed",
-     "He has significant failure, with clinical signs only if anaemia or heart signs appear"
+     "He has significant failure, which stays silent unless anaemia or heart signs appear"
     ],
     "why": "Glomerular filtration rate is the best overall index of kidney function, and the renal lecture grades chronic renal failure by creatinine clearance: moderate 50 to 70, significant 20 to 50, severe 20 to 5 mL/min. Below 5 mL/min the kidney can no longer ensure blood homeostasis, and haemodialysis or renal transplantation is needed. His GFR below 1.5 is far under that threshold. He had emergency haemodialysis and later moved to peritoneal dialysis. The tutorial names the grades differently, so this question follows the lecture.",
     "notes": [
@@ -965,7 +965,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "How does the course explain his very high troponin?",
     "options": [
-     "Troponin I is shared by all striated muscles, so his muscles released it",
+     "Troponin I is the same in heart and skeletal muscle, so his muscles released it",
      "Troponins rise in a viral illness, as the acute phase proteins do",
      "An inflammatory attack on the myocardium releases cardiac troponin",
      "Troponin C from his chest wall muscles was counted as cardiac troponin"
@@ -1012,7 +1012,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "biochem-cardiac"
   ],
   "title": "A short pain after standing up",
-  "stem": "An 82-year-old woman has sudden epigastric and back pain after standing up and taking a few steps, and after 2 minutes of pain she calls an ambulance, which takes her straight to the emergency department. Her symptoms are still present and her blood pressure is 197/92 mmHg, but her ECG, echocardiogram and contrast CT show no obvious abnormality. Blood drawn soon after the pain began shows a high-sensitivity troponin below the detection limit, under 10.0 pg/mL, and a CK-MB below 1.0 ng/mL. Her symptoms improve and she is discharged with an analgesic.",
+  "stem": "An 82-year-old woman has sudden epigastric and back pain after standing up and taking a few steps, and after 2 minutes of pain she calls an ambulance, which takes her straight to the emergency department. Her symptoms are still present and her blood pressure is 197/92 mmHg, but her ECG, echocardiogram and contrast CT show no obvious abnormality. Blood drawn in the emergency department shows a high-sensitivity troponin below the detection limit, under 10.0 pg/mL, and a CK-MB below 1.0 ng/mL. Her symptoms improve and she is discharged with an analgesic.",
   "qs": [
    {
     "q": "Why was her troponin undetectable, and what should have been done?",
@@ -1289,7 +1289,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "What does his electrophoresis point to?",
     "options": [
      "A failure of antibody production, explaining his repeated infections",
-     "A loss of proteins through his gut, lowering all the serum fractions",
+     "A loss of proteins through his gut, draining the gamma globulins with it",
      "A physiologically low gamma level, which is expected at his age",
      "A consumption of complement by infection, lowering the gamma band"
     ],

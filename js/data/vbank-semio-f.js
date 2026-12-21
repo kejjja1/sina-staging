@@ -1174,7 +1174,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "An inherited error of conjugation inside the hepatocyte, as in Gilbert",
      "Bile ducts blocked by a stone, so conjugated bilirubin flows back into blood"
     ],
-    "why": "Nearly all of his bilirubin is unconjugated, so this is the non-cholestatic branch, where the question is haemolysis. A low haemoglobin with a high LDH, a collapsed haptoglobin, raised reticulocytes and haemoglobin in the urine show red cells being destroyed, and haemoglobin broken down in macrophages yields unconjugated bilirubin faster than the liver conjugates it. A negative Coombs test with fava beans as the trigger fits G6PD deficiency.",
+    "why": "Nearly all of his bilirubin is unconjugated, so this is the non-cholestatic branch, where the question is haemolysis. A low haemoglobin with a high LDH, a collapsed haptoglobin, raised reticulocytes and haemoglobin in the urine show red cells being destroyed, and haemoglobin broken down in macrophages yields unconjugated bilirubin faster than the liver conjugates it. Beyond the course: a negative Coombs test with fava beans as the trigger fits G6PD deficiency, which slide 23 lists among the haemolytic causes.",
     "notes": [
      "",
      "His chronic liver disease is a trap: hepatocellular injury raises conjugated bilirubin, while his direct fraction is only 0.81 of 10.75 mg/dL, and his haemolysis markers explain it all.",

@@ -848,14 +848,14 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "Which diagnosis and which next step fit him best?",
     "options": [
      "Type 2 diabetes, with complications assessed now",
-     "Type 1 diabetes, with complications assessed only years later",
+     "Type 1 diabetes, with complications assessed later in its course",
      "Type 1 diabetes, with complications assessed now",
-     "Type 2 diabetes, with complications assessed only years later"
+     "Type 2 diabetes, with complications assessed later in its course"
     ],
     "why": "Two fasting glucose values at or above 1.26 g/L meet the criteria for diabetes. Age over 40, obesity, a family history, cardiovascular risk factors, no symptoms and no ketosis fit type 2 diabetes. Type 2 diabetes has a silent onset of years, so the lecture asks for chronic complications to be assessed at the discovery, whereas in type 1 it places this assessment later in the evolution.",
     "notes": [
      "",
-     "Neither part fits. His profile is type 2, and in type 2 complications are looked for at discovery, not years later.",
+     "Neither part fits. His profile is type 2, and in type 2 complications are looked for at discovery, not later in its course.",
      "Type 1 is acute, in a young, thin patient with symptoms and ketosis. He is 52, obese, symptom free and without ketones.",
      "He has type 2 diabetes, but its onset is silent for years, so complications are assessed at discovery. A later assessment belongs to type 1."
     ],
@@ -959,7 +959,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Testing of his sense of smell",
      "Karyotype analysis of his blood cells"
     ],
-    "why": "Low testosterone with high FSH and LH is primary, testicular hypogonadism, because the failing testes no longer exert negative feedback. Small testes with azoospermia and high gonadotropins in an infertile man point to Klinefelter syndrome, a chromosomal cause with testicular fibrosis. Tall stature, gynaecomastia and sparse body hair can be missing, as here, so it is the small testes, the azoospermia and the high FSH and LH that point to it. It is confirmed by the karyotype, classically 47,XXY.",
+    "why": "Low testosterone with high FSH and LH is primary, testicular hypogonadism, because the failing testes no longer exert negative feedback. Small testes with azoospermia and high gonadotropins in an infertile man point to Klinefelter syndrome, a chromosomal cause with testicular fibrosis. Beyond the course: tall stature, gynaecomastia and sparse body hair can be missing, as here, so it is the small testes, the azoospermia and the high FSH and LH that point to Klinefelter syndrome. It is confirmed by the karyotype, classically 47,XXY.",
     "notes": [
      "The examination found small, soft testes without a mass, and a tumour does not explain both small testes and very high FSH and LH.",
      "A pituitary cause, hyperprolactinaemia included, gives low or normal FSH and LH. His are very high, so his mild prolactin rise does not explain them and the failure is in the testes.",

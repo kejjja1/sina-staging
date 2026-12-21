@@ -3,8 +3,7 @@
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
   { date: "21 December 2026", items: [
-    "Added: a clinical case bank. 590 short cases with one question each across Anatomy 3, Semiology, Physiology, Clinical Biochemistry and First Aid, 484 of them real patients from published journals. Blocks of 40, unseen cases first, a score per subject, and how the promo answered each option.",
-    "Changed: Physiology of stress now follows this year's slides, with new questions and flashcards on Selye's three stages and the effects of chronic stress."
+    "Added: Clinical case bank. 590 short cases with one question each across Anatomy 3, Semiology, Physiology, Clinical Biochemistry and First aid, with 484 of them coming from real life cases from published journals."
   ] },
   { date: "19 December 2026", items: [
     { t: "Good luck for exams!", confetti: "exams" },

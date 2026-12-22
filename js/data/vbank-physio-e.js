@@ -339,19 +339,19 @@ SINA.vbank = (SINA.vbank || []).concat([
    "physio-bioen-regulation"
   ],
   "title": "Lesions that light up",
-  "stem": "A 23-year-old man treated for Hodgkin lymphoma of the neck nodes in 2003, and in remission until 2011, develops epigastric pain, fever and lethargy. CT shows thickening of the terminal ileum with mesenteric and retroperitoneal lymph nodes, and biopsy shows diffuse large B-cell lymphoma. On PET-CT with FDG, a radioactive glucose analogue, the ileal lesion has an SUVmax of 24.5, and lesions in both kidneys, both atria and the left testis also take it up avidly.",
+  "stem": "A 23-year-old man treated for Hodgkin lymphoma of the neck nodes in 2003, and in remission until 2011, develops epigastric pain, fever and lethargy. CT shows thickening of the terminal ileum with mesenteric and retroperitoneal lymph nodes, and biopsy shows diffuse large B-cell lymphoma. On PET-CT with FDG, a radioactive glucose analogue, the ileal lesion has an SUVmax of 24.5, and lesions in both kidneys, both atria and the left testis also take it up.",
   "qs": [
    {
-    "q": "FDG enters cells like glucose and is phosphorylated by the enzyme that begins glycolysis. Why does it then stay inside the lymphoma cells long enough to be imaged?",
+    "q": "FDG enters cells like glucose. Why does it then stay inside the lymphoma cells long enough to be imaged?",
     "options": [
-     "Glucose 6-phosphatase turns it into a 6-phosphate form that cannot cross back out through the membrane",
-     "Hexokinase turns it into a 6-phosphate form that cannot cross back out through the cell membrane",
+     "Glucose 6-phosphatase keeps the free tracer level in the cell low, so more tracer diffuses in than leaves",
+     "Hexokinase phosphorylates it, and the phosphorylated form cannot pass back out through the cell membrane",
      "Its phosphate lets it enter the Krebs cycle directly, which keeps it inside the mitochondrial matrix",
      "Hexokinase links the tracer into glycogen, which the lymphoma cells have no means of breaking down"
     ],
     "why": "Hexokinase, present in all cells, transfers a phosphate group from ATP to glucose to make glucose 6-phosphate. This keeps the intracellular glucose concentration low, favouring further entry, and prevents the sugar from leaving, since phosphorylated compounds cannot pass through the membrane. Cells that take up a lot of glucose therefore pile up the tracer. That FDG goes no further down glycolysis, and why lymphoma uses so much glucose, are beyond the course.",
     "notes": [
-     "Glucose 6-phosphatase does the reverse: it removes the phosphate so glucose can leave, and it is found in liver, kidney and intestinal cells.",
+     "Glucose 6-phosphatase removes the phosphate from glucose 6-phosphate so that glucose can leave the cell, and it is found in liver, kidney and intestinal cells. It raises free sugar in the cell rather than lowering it. Hexokinase is the enzyme that keeps the free level low.",
      "",
      "Glucose 6-phosphate enters glycolysis in the cytoplasm. The Krebs cycle takes acetyl CoA, not phosphorylated sugars.",
      "Hexokinase makes glucose 6-phosphate. Linking glucose into glycogen is the work of glycogen synthase, and the lecture gives no such block."
@@ -463,19 +463,19 @@ SINA.vbank = (SINA.vbank || []).concat([
    "physio-bioen-lipids"
   ],
   "title": "A child who did not thrive",
-  "stem": "A young girl has episodes of diarrhoea, abdominal pain and failure to thrive, and her diagnosis is confirmed at the age of 4. Her plasma triglyceride is below 0.1 mmol/L, and after a fat load her triglyceride does not rise and chylomicrons are never seen. She is put on a low-fat diet with high-dose supplements of vitamins A, D, E and K.",
+  "stem": "A young girl has episodes of diarrhoea, abdominal pain and failure to thrive, and her diagnosis is confirmed at the age of 4. Her plasma triglyceride is below 0.1 mmol/L, and after a fat load her triglyceride does not rise and chylomicrons are never seen. She is put on a low-fat diet with supplements of vitamins A, D, E and K, with high doses of vitamins A, E and K.",
   "qs": [
    {
-    "q": "Why does she need high-dose supplements of these particular vitamins?",
+    "q": "Why does she need supplements of these particular vitamins?",
     "options": [
      "They are macronutrients like the lipids she lacks, so she needs them in large daily amounts",
      "They are water-soluble and are lost in her diarrhoea before her small intestine absorbs them",
      "They are fat-soluble and absorbed with dietary fat, which she cannot carry out of her gut",
      "They are made in her body from cholesterol, which her low blood lipids leave her short of"
     ],
-    "why": "Vitamins A, D, E and K are fat-soluble and are absorbed with dietary fat, and the lecture warns that eating less than 20 g of fat a day risks vitamin deficiency. Dietary fat leaves the intestine in chylomicrons, which the lymph absorbs from the small intestine. With no chylomicrons, her fat and the vitamins dissolved in it are not absorbed, so they must be given in large doses. Why her red cells become acanthocytes is beyond the course.",
+    "why": "Vitamins A, D, E and K are fat-soluble and are absorbed with dietary fat, and the lecture warns that eating less than 20 g of fat a day risks vitamin deficiency. Dietary fat leaves the intestine in chylomicrons, which the lymph absorbs from the small intestine. With no chylomicrons, her fat and the vitamins dissolved in it are not absorbed, so they must be given as supplements, most of them in high doses. Why her red cells become acanthocytes is beyond the course.",
     "notes": [
-     "Vitamins are micronutrients, needed only in small quantities. She needs large doses because she absorbs them so poorly.",
+     "Vitamins are micronutrients, needed only in small quantities. She needs supplements, most of them in high doses, because she absorbs them so poorly.",
      "Vitamins A, D, E and K are the fat-soluble vitamins. Their absorption fails with fat absorption, not through loss in water.",
      "",
      "Cholesterol is the precursor of vitamin D only. Vitamins A, E and K are not made from it."
@@ -924,7 +924,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "It opens a proton leak across the inner membrane, so oxygen consumption rises sharply",
      "It blocks the last step of electron transport, so oxygen consumption falls sharply"
     ],
-    "why": "Cyanide inhibits complex IV, cytochrome c oxidase, the step that hands electrons to oxygen. Electron transport stops, so oxygen consumption falls, the proton gradient falls and ATP synthesis drops sharply. A proton leak is the action of DNP, which instead speeds electron transport and raises oxygen use. The authors note that oxygen still reached his tissues but his cells could not use it. His red skin and lactic acidosis are beyond the course.",
+    "why": "Cyanide inhibits complex IV, cytochrome c oxidase, the step that hands electrons to oxygen. Electron transport stops, so oxygen consumption falls, the proton gradient falls and ATP synthesis drops sharply. A proton leak is the action of DNP, which instead speeds electron transport and raises oxygen use. The authors explain that in cyanide poisoning oxygen is still delivered to the tissues, but the cells cannot use it. His red skin and lactic acidosis are beyond the course.",
     "notes": [
      "A proton leak is how DNP works, and DNP raises oxygen consumption. Cyanide blocks complex IV instead.",
      "The target is right, but with electron transport stopped, oxygen is no longer consumed as the final electron acceptor.",

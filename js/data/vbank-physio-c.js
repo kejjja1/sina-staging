@@ -61,7 +61,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    }
   ],
   "source": {
-   "t": "Malignant hyperthermia in a paediatric patient; managed successfully without dantrolene: a case report",
+   "t": "Malignant hyperthermia in a paediatric patient, managed successfully without dantrolene: a case report",
    "j": "Ranjit S et al. Annals of Medicine and Surgery, 2024",
    "pub": "the Annals of Medicine and Surgery, 2024",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11230752/"

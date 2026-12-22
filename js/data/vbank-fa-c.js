@@ -6,20 +6,20 @@ SINA.vbank = (SINA.vbank || []).concat([
   "lecs": [
    "fa-endocrine"
   ],
-  "title": "Three days on norepinephrine",
-  "stem": "A 27-year-old woman has had 7 days of fever and a productive cough, preceded by nausea, vomiting and watery diarrhoea, with poor appetite and about 10 kg of weight loss over 2 months. At another hospital she received 1000 ml of crystalloid, intravenous antibiotics and a norepinephrine infusion over 3 days, and her nausea, vomiting, weakness and fever did not improve. On transfer her blood pressure is 90/70 mmHg on norepinephrine and her heart rate 108 per minute, with cold, moist extremities.",
+  "title": "Still on norepinephrine at transfer",
+  "stem": "A 27-year-old woman has had 7 days of fever and a productive cough, preceded by nausea, vomiting and watery diarrhoea, with poor appetite and about 10 kg of weight loss over 2 months. During 3 days at another hospital she received 1000 ml of crystalloid, intravenous antibiotics and a norepinephrine infusion, and her nausea, vomiting, weakness and fever did not improve. On transfer her blood pressure is 90/70 mmHg on norepinephrine and her heart rate 108 per minute, with cold, moist extremities.",
   "qs": [
    {
-    "q": "Her hypotension has needed norepinephrine for days. Which treatment does the lecture point to for her?",
+    "q": "Her hypotension still needs norepinephrine after fluids and antibiotics. Which treatment does the lecture point to for her?",
     "options": [
      "Broader antibiotics against her chest infection",
      "A second vasopressor at a higher dose",
      "An inotrope infusion to support a failing heart",
-     "An intravenous bolus of hydrocortisone"
+     "An intravenous infusion of hydrocortisone"
     ],
-    "why": "Weight loss, vomiting and diarrhoea, then shock that needs norepinephrine for days despite fluids and antibiotics, should make you think of adrenal crisis. Slide 22 says the classic finding is refractory hypotension, and that these patients look septic, and may be septic, but cannot respond because they lack cortisol. Slide 25 asks you to consider adrenal crisis when hypotension is refractory to vasopressors and to give hydrocortisone. In the report her morning cortisol was 0.84 µg/dL, and norepinephrine could be stopped 2 days after hydrocortisone was started.",
+    "why": "Weight loss, vomiting and diarrhoea, then shock that still needs norepinephrine despite fluids and antibiotics, should make you think of adrenal crisis. Slide 22 says the classic finding is refractory hypotension, and that these patients look septic, and may be septic, but cannot respond because they lack cortisol. Slide 25 asks you to consider adrenal crisis when hypotension is refractory to vasopressors and to give hydrocortisone. In the report her morning cortisol was 0.84 µg/dL, and norepinephrine could be stopped 2 days after hydrocortisone was started.",
     "notes": [
-     "Slide 25 does consider antibiotic coverage, and she has had antibiotics for 3 days. Slide 22 warns that a septic-looking patient may be unable to respond because of a lack of cortisol.",
+     "Slide 25 does consider antibiotic coverage, and she has already had intravenous antibiotics. Slide 22 warns that a septic-looking patient may be unable to respond because of a lack of cortisol.",
      "Slide 25 starts vasopressors as needed, then says to consider adrenal crisis when hypotension is refractory to them. More vasopressor does not replace the missing cortisol.",
      "Slide 25 starts inotropes as needed, but says that hypotension refractory to vasopressors should make you consider adrenal crisis and give hydrocortisone. An inotrope does not replace the missing cortisol.",
      ""
@@ -265,7 +265,7 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 37-year-old man with no thyroid history had a primary angioplasty using 300 mL of iodinated contrast for an anterior ST-elevation myocardial infarction, and his free T4 was then 93.02 pmol/L with a TSH of 0.007 mIU/L. Seven days after discharge on thiamazole he returns with dizziness, nausea, vomiting, sweating and a sub-febrile temperature. On readmission his free T4 is 260 pmol/L with an undetectable TSH, and two days later he develops a maculopapular rash and a tonic-clonic seizure.",
   "qs": [
    {
-    "q": "According to the lecture, where does his tonic-clonic seizure belong?",
+    "q": "If his tonic-clonic seizure is part of the storm, where does the lecture place it?",
     "options": [
      "In severe hypoglycaemia from the endocrine pancreas",
      "In the critical presentation of thyroid storm",
@@ -412,7 +412,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "fa-immune"
   ],
   "title": "Three weeks of fever at four months",
-  "stem": "A 4-month-old boy born at term has had a fever of 38.5°C for 3 weeks despite a course of amoxicillin, with a dry cough, runny nose and oral thrush. His respiratory culture grows heavy Pseudomonas aeruginosa. His total lymphocyte count is 0.38×10⁹/L, with T cells at 45 cells/μL and B cells at 14 cells/μL, while NK cells number 392 cells/μL.",
+  "stem": "A 4-month-old boy born at term has had fever for 3 weeks. His temperature is 38.5°C and has not settled after a completed course of amoxicillin, and he has a dry cough, runny nose and oral thrush. His respiratory culture grows heavy Pseudomonas aeruginosa. His total lymphocyte count is 0.38×10⁹/L, with T cells at 45 cells/μL and B cells at 14 cells/μL, while NK cells number 392 cells/μL.",
   "qs": [
    {
     "q": "Which disorder does this fit, and how does the lecture classify it?",
@@ -516,7 +516,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Immunity wanes with time and needs booster doses",
      "The pathogen has evolved since his last vaccine dose"
     ],
-    "why": "Trismus, risus sardonicus, opisthotonus and abdominal rigidity after soil exposure are tetanus, one of the diseases covered by the DTP vaccine on slide 41. Slide 40 says vaccination forms memory cells that give long-lasting protection, but slide 41 adds that boosters are needed when immunity wanes over time, with DTP as its example. Decades without a booster left his memory too weak.",
+    "why": "Trismus, risus sardonicus, opisthotonus and abdominal rigidity after soil exposure are tetanus, one of the diseases covered by the DTP vaccine on slide 41. Slide 40 says vaccination forms memory cells that give long-lasting protection, but slide 41 adds that boosters are needed when immunity wanes over time, with DTP as its example. Decades without a booster let his protection wane.",
     "notes": [
      "Slide 40 says vaccination does form memory cells that give long-lasting protection. The problem is not that memory never formed, but that, as slide 41 says, immunity wanes over time and needs boosters.",
      "Slide 40 says vaccination itself activates B and T lymphocytes and forms memory cells, without the disease. That is the principle of vaccination.",
@@ -786,7 +786,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "CT angiography of the abdominal arteries",
      "Biliary MRI to look for a duct stone"
     ],
-    "why": "Severe abdominal pain with little tenderness in a man in atrial fibrillation suggests acute mesenteric ischaemia: slide 35 describes pain out of proportion to the examination. Slide 37 explains why the abdomen stays soft at first: early ischaemia gives visceral pain with minimal tenderness, and peritoneal signs come only once the wall dies. Slide 39 makes CT angiography the initial imaging study of choice.",
+    "why": "Severe abdominal pain with little tenderness in a man in atrial fibrillation suggests acute mesenteric ischaemia: slide 35 describes pain out of proportion to the examination. Slide 37 explains why the abdomen stays soft at first: early ischaemia gives visceral pain with minimal tenderness, focal peritoneal signs appear once the ischaemia becomes transmural, and diffuse peritonitis follows full-thickness necrosis. Slide 39 makes CT angiography the initial imaging study of choice.",
     "notes": [
      "Slide 23 lists upper GI endoscopy for dyspepsia, ulcers or upper GI bleeding. It looks at the mucosa and cannot show a mesenteric artery. In the report it showed only gastritis and duodenitis.",
      "Slide 26 uses ultrasound for liver lesions and gallstones. Slide 39 gives CT angiography for mesenteric ischaemia.",
@@ -888,21 +888,26 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 38-year-old woman had an ultrasound showing gallstones with sludge, a 12 mm common bile duct and a filling defect in its distal part, then an MRCP showing no duct stone, and a laparoscopic cholecystectomy. Three weeks later she returns with 2 days of nausea, vomiting and severe abdominal pain radiating to her back, with marked right upper quadrant and epigastric tenderness. Her lipase is above 1,200 U/L, her ALT 457 U/L, alkaline phosphatase 187 U/L and total bilirubin 1.5 mg/dL, and CT shows a mildly oedematous pancreas without a visible duct stone.",
   "qs": [
    {
-    "q": "Her team concludes that her common bile duct is still obstructed. Which procedure does the lecture give for biliary obstruction in acute pancreatitis?",
+    "q": "Her team concludes that her common bile duct is still obstructed. Which procedure does the lecture give for her?",
     "options": [
-     "An ultrasound of her bile duct",
-     "Echo-endoscopy of her bile duct",
-     "A new MRCP of her bile duct",
-     "An ERCP of her bile duct"
+     "An EGD to clear her common bile duct",
+     "A transhepatic drain to clear her common bile duct",
+     "An echo-endoscopy to clear her common bile duct",
+     "An ERCP to clear her common bile duct"
     ],
     "why": "Slide 41 says gallstones and alcohol cause 80% of acute pancreatitis, and slide 43 shows how a stone passing through the ampulla of Vater blocks the pancreatic duct and starts autodigestion. Removing her gallbladder did not remove stones already in the bile duct. Slide 47 gives ERCP for biliary obstruction in acute pancreatitis, and in the report ERCP removed a duct stone and sludge. Beyond the course, the ASGE 2019 guideline keeps ERCP for a stone seen on imaging, cholangitis, or a bilirubin above 4 mg/dL with a dilated duct, and with abnormal liver tests alone it usually checks first with EUS or MRCP (https://pubmed.ncbi.nlm.nih.gov/30979521/).",
     "notes": [
-     "Slide 26 uses ultrasound for suspected gallstones in the gallbladder and biliary tree. It can show the duct but cannot clear it. Slide 47 gives ERCP for biliary obstruction.",
-     "Slide 26 uses echo-endoscopy to stage pancreatic cancer and to evaluate biliary strictures and stones. It can find duct stones but does not clear them, and her team already concludes the duct is obstructed. Slide 47 gives ERCP.",
-     "Slide 26 uses biliary MRI, MRCP, to look for suspected choledocholithiasis. It images the duct but does not clear it, and hers already missed the stones once. Slide 47 gives ERCP for biliary obstruction.",
+     "Slide 23 uses upper GI endoscopy, EGD, to look at the oesophagus, stomach and duodenum for dyspepsia, ulcers or bleeding. It does not enter the bile duct. Slide 47 gives ERCP for biliary obstruction in acute pancreatitis.",
+     "Slide 47 gives ERCP for biliary obstruction in acute pancreatitis. Beyond the course, a drain placed through the skin and liver, a transhepatic drain, can decompress a blocked duct, but it is kept for when ERCP fails or is not possible.",
+     "Slide 26 uses echo-endoscopy to diagnose and stage pancreatic cancer and to evaluate biliary strictures and stones. It finds duct stones but does not remove them. Slide 47 gives ERCP for biliary obstruction in acute pancreatitis.",
      ""
     ],
     "slides": [
+     {
+      "src": "files/slides/fa-digestive/23.jpg",
+      "lec": "Digestive and nutrition function",
+      "n": 23
+     },
      {
       "src": "files/slides/fa-digestive/26.jpg",
       "lec": "Digestive and nutrition function",
@@ -945,19 +950,19 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 31-year-old woman with rheumatoid arthritis has been taking ibuprofen 600 mg twice daily on her own for 8 weeks. She presents with nausea, vomiting, severe abdominal pain and black, tarry stools. Her supine blood pressure is 90/30 mmHg, her heart rate 130 per minute and her haemoglobin 7.21 g/dL.",
   "qs": [
    {
-    "q": "Using the ATLS classes in the case study, how would you stage her, and what does she need?",
+    "q": "Going by her heart rate on the ATLS table in the case study, which class does she fit, and what does the case study expect of that class?",
     "options": [
-     "Class III, needing blood and control of the source",
-     "Class II, needing blood and control of the source",
-     "Class II, with crystalloid fluids restoring stability",
-     "Class III, with crystalloid fluids restoring stability"
+     "Class III, where fluids give a transient or no response",
+     "Class II, where fluids give a transient or no response",
+     "Class II, where fluids restore her stability",
+     "Class III, where fluids restore her stability"
     ],
-    "why": "Melaena with abdominal pain after weeks of NSAIDs points to a bleeding peptic ulcer. Slide 11 gives class II a normal systolic pressure and class III a decreased systolic pressure with a heart rate of 120 to 140, so her 90/30 mmHg and 130 per minute place her in class III, about 30 to 40% of her blood volume lost. Her pulse pressure is not narrowed, but slide 11 warns that the classes overlap, and her heart rate and fallen systolic pressure place her in class III. Slide 12 says a class III patient needs blood and source control, not more crystalloid.",
+    "why": "Melaena with abdominal pain after weeks of NSAIDs points to a bleeding peptic ulcer. Slide 11 gives class II a heart rate of 100 to 120 and class III a heart rate of 120 to 140, about 30 to 40% of the blood volume lost, so her 130 per minute sits in class III. Slide 11 warns that the classes overlap, and her pulse pressure of 60 mmHg is not narrowed, which is why the question goes by her heart rate. Slide 12 says stages I and II still compensate and fluids restore stability, while stage III gives a transient or no response because bleeding continues, so she needs blood and source control. In the report she received a red cell transfusion and an intravenous PPI.",
     "notes": [
      "",
-     "Slide 11 keeps the systolic pressure normal in class II. Her systolic pressure has fallen to 90 mmHg with a heart rate of 130, which is class III.",
-     "Slide 11 keeps the systolic pressure normal in class II, and hers has fallen. Slide 12 says only stages I and II stabilise with fluids.",
-     "Class III is right, but slide 12 says class III has a transient or no response to fluids because bleeding continues. She needs blood."
+     "Slide 11 gives class II a heart rate of 100 to 120. Her 130 falls in the class III range of 120 to 140. A transient or no response is the stage III pattern.",
+     "Slide 11 gives class II a heart rate of 100 to 120, and her 130 falls in the class III range. Fluids restoring stability is the stage I and II pattern.",
+     "Class III is right, but slide 12 says stage III gives a transient or no response to fluids because bleeding continues. Restored stability is the stage I and II pattern."
     ],
     "slides": [
      {
@@ -999,7 +1004,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Angiographic embolization of the bleeding artery",
      "Intravenous tranexamic acid to stabilise the clot"
     ],
-    "why": "He is bleeding again with hypotension despite resuscitation, and endoscopic haemostasis has failed. Slide 27 says that if endoscopic haemostasis fails, the next step is embolization or surgery. Of the two, only embolization is offered here, and current guidance prefers it, keeping surgery for when it fails or is not available. In the report angiography found the gastroduodenal artery spurting, and embolization stopped it.",
+    "why": "He is bleeding again with hypotension despite resuscitation, and endoscopic haemostasis has failed. Slide 27 says that if endoscopic haemostasis fails, the next step is embolization or surgery. Of the two, only embolization is offered here. Beyond the course, current guidance prefers it, keeping surgery for when it fails or is not available. In the report angiography found the gastroduodenal artery spurting, and embolization stopped it.",
     "notes": [
      "Slide 28 gives high-dose PPI for 72 hours after haemostasis to protect the clot. It does not replace stopping an active bleed.",
      "Slide 28 combines adrenaline injection with clips or thermal coagulation and says never adrenaline alone. Clips have already failed here.",

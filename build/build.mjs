@@ -156,6 +156,8 @@ if (hlLeft) {
   });
   const idxPath = path.join(ROOT, "index.html"); let idx = fs.readFileSync(idxPath, "utf8");
   idx = idx.replace(/src="js\/(i18n|boot)\.js(\?v=[0-9a-f]+)?"/g, (m, n) => 'src="js/' + n + ".js?v=" + fh("js/" + n + ".js") + '"');
+  /* stylesheets carry a hash too, so new page code never meets an old cached stylesheet */
+  idx = idx.replace(/href="css\/([a-z0-9-]+)\.css(\?v=[0-9a-f]+)?"/g, (m, n) => 'href="css/' + n + ".css?v=" + fh("css/" + n + ".css") + '"');
   fs.writeFileSync(idxPath, idx);
 }
 

@@ -19,7 +19,7 @@
   }; */
   var SDK = "https://www.gstatic.com/firebasejs/10.14.1/";
   /* Firebase App Check: with a Fraud Defense (reCAPTCHA Enterprise) site key here, the database only answers requests that come from this website.
-     Empty = off. Setup: community/APP-CHECK.md. On localhost a debug token is printed in the console for the Firebase console. */
+     Empty = off. On localhost a debug token is printed in the console for the Firebase console. */
   var APPCHECK_SITE_KEY = "6LeNk0wuAAAAAL7uScl8AkuXR45BUjJ8lFgdd_MF";
   var ROOMS = { global: "Global", y1: "1st year", y2: "2nd year" };
   var MAX = 500, KEEP = 80, TKEEP = 200;

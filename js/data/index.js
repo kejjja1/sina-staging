@@ -154,6 +154,7 @@ SINA.subjects = [
         { id: "biochem-tutorial-2", title: "Tutorial 2: thyroid hormones" },
         { id: "biochem-tutorial-3", title: "Tutorial 3: steroid hormones" },
         { id: "biochem-tutorial-4", title: "Tutorial 4: serum proteins" },
+        { id: "biochem-tutorial-5", title: "Tutorial 5: lipid profile and dyslipidaemias" },
         { id: "biochem-tutorial-6", title: "Tutorial 6: liver and kidney exploration" }
       ]}
     ] },

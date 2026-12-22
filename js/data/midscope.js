@@ -5,7 +5,16 @@ SINA.midOff = {"semio-endo-pituitary": ["4chhk5", "vi1hpb", "1vnlk2b", "1f60h1s"
 SINA.midNote = {"anat3": "<strong>Neuroanatomy</strong>: Prof. Fliyou said the midterm tests broad knowledge useful in practice, not fine detail. <strong>Midterm topics only</strong> gives the core questions; <strong>Whole lecture</strong> adds the detailed ones. <strong>ENT</strong>: whole lectures, except questions on where muscles arise or insert (the professor said not to worry about them)."};
 
 /* Slides with a mistake from the lecture itself: shown above the slide wherever a question links it. */
+/* Lectures that are not on this year's Canvas courses (checked 22 Dec 2026). Their cases are left out of the case bank and carry a label in lecture practice. */
+SINA.offExam = ["anat3-neck-triangles", "physio-myotatic", "fa-immune"];
 SINA.slideErr = {
+ "files/slides/anat3-thyroid/34.jpg": "Note: there are usually four parathyroid glands, two on each side, a superior and an inferior, as the figure shows. \"Two\" is the number on each side.",
+ "files/slides/biochem-water/24.jpg": "Note: the ECG picture is labelled \"Hypokaliémie\", but the tall peaked T waves it shows are the signs of hyperkalaemia, which is the subject of this slide.",
+ "files/slides/anat3-ear-2/35.jpg": "Note: there is no standard \"middle cerebellar artery\". The labyrinthine artery usually comes from the anterior inferior cerebellar artery, and sometimes straight from the basilar artery.",
+ "files/slides/semio-gi-bleeding/15.jpg": "Note: EGD, oesogastroduodenoscopy, is the upper endoscopy. The lower GI exams on this slide are anoscopy, rectoscopy and colonoscopy, so the \"(EGD)\" in the title is a slip.",
+ "files/slides/biochem-thyroid/31.jpg": "Note: a TSH receptor mutation that binds hCG exists but is rare and familial. The usual hyperthyroidism of pregnancy, gestational transient thyrotoxicosis, is high hCG acting on a normal TSH receptor, and it settles as hCG falls.",
+ "files/slides/biochem-lipids/26.jpg": "1.50 to 2 g/l of total cholesterol is about 3.9 to 5.2 mmol/l, not 2.2 to 6.5 mmol/l. Cholesterol weighs about 387 g/mol, so divide g/l by 0.387.",
+ "files/slides/biochem-tutorial-5/02.jpg": "1.50 to 2 g/l of total cholesterol is about 3.9 to 5.2 mmol/l, not 2.2 to 6.5 mmol/l. Cholesterol weighs about 387 g/mol, so divide g/l by 0.387.",
  "files/slides/biochem-preanalytical/49.jpg": "the citrate tube for haemostasis takes 1 volume of citrate for 9 volumes of blood. The 1 to 4 ratio is the tube used for the sedimentation rate.",
  "files/slides/biochem-steroids/37.jpg": "Note: estrone is the main estrogen after the menopause, but it is not 99% of it. Estradiol is still made in smaller amounts.",
  "files/slides/biochem-thyroid/23.jpg": "thyroid hormones add adrenergic receptors mainly in the heart, which raises the pulse and the systolic pressure. In the blood vessels they cause dilation, not a rise in receptors.",
@@ -73,11 +82,10 @@ SINA.slideErr = {
  "files/slides/biochem-hepatic/40.jpg": "the liver is the main route, as urea, but not the only one. Muscle and brain also fix ammonia as glutamine, and the kidney excretes NH4+ in the urine, as renal slides 10 and 24 teach.",
  "files/slides/biochem-hepatic/45.jpg": "loss of elasticity in alpha 1 antitrypsin deficiency affects the lung and causes emphysema. The liver disease comes from the abnormal protein building up inside liver cells, which can lead to cirrhosis.",
  "files/slides/biochem-cardiac/10.jpg": "the rise of NT-proBNP in renal insufficiency is not an assay interference. The kidneys clear it less, so its level really rises, and BNP rises too, as slide 9 says.",
- "files/slides/biochem-spe/27.jpg": "the caption should read monoclonal hypergammaglobulinemia peak, a raised narrow peak. Myeloma mainly involves the marrow of the flat and axial bones, the spine, skull, ribs and pelvis. A monoclonal IgM points to Waldenstrom disease rather than myeloma, as tutorial 4 slide 14 says.",
- "files/slides/biochem-tutorial-6/21.jpg": "this repeats case 6 from slide 20 with a different answer. AST about three times ALT with a very high GGT and a normal CK fits acute alcoholic hepatitis, the answer on slide 20, not obstruction.",
+ "files/slides/biochem-spe/27.jpg": "the caption should read monoclonal hypergammaglobulinemia peak, a raised narrow peak. Myeloma mainly involves the marrow of the flat and axial bones, the spine, skull, ribs and pelvis. A monoclonal IgM points to Waldenstrom disease rather than myeloma, as tutorial 4 slide 13 says.",
  "files/slides/biochem-hepatic/34.jpg": "Note: an isolated high GGT suggests alcohol use but does not prove chronic alcoholism. Drugs such as phenobarbital and phenytoin, fatty liver and diabetes also raise it.",
- "files/slides/biochem-renal/21.jpg": "Note: tutorial 6 slide 26 gives the same clearance bands different names, discrete, moderate and severe, and puts severe below 20. The cases in Sina follow the names on this lecture slide.",
- "files/slides/biochem-tutorial-6/26.jpg": "Note: the lecture, renal slide 21, names these bands moderate, significant and severe, with severe between 20 and 5. The cases in Sina follow the lecture names.",
+ "files/slides/biochem-renal/21.jpg": "Note: tutorial 6 slide 22 gives the same clearance bands different names, discrete, moderate and severe, and puts severe below 20. The cases in Sina follow the names on this lecture slide.",
+ "files/slides/biochem-tutorial-6/22.jpg": "Note: the lecture, renal slide 21, names these bands moderate, significant and severe, with severe between 20 and 5. The cases in Sina follow the lecture names.",
  "files/slides/biochem-adrenal-medulla/05.jpg": "the enzyme of the last step is phenylethanolamine N-methyltransferase (PNMT), not phenylalanine N-methyl transferase.",
  "files/slides/biochem-adrenal-medulla/13.jpg": "catecholamines raise blood glucose markedly, through liver glycogenolysis and gluconeogenesis as well as reduced insulin secretion, as slide 8 lists. Through beta 2 receptors they also move potassium into cells, so the usual effect is a fall in potassium, not hyperkalaemia.",
  "files/slides/biochem-steroids/39.jpg": "O3 is oestriol, not oestradiol. The fetoplacental unit turns fetal DHEA into oestriol, which is why low oestriol points to a fetal or placental problem.",

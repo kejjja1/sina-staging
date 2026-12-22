@@ -38,7 +38,7 @@
  "js/data/vbank-biochem-c.js", "js/data/vbank-biochem-n.js",
  "js/data/vbank-fa-a.js",
  "js/data/vbank-fa-b.js",
- "js/data/vbank-fa-c.js", "js/data/vbank-fa-n.js",
+ "js/data/vbank-fa-c.js", "js/data/vbank-fa-n.js", "js/data/vbank-mix-01.js", "js/data/vbank-mix-02.js", "js/data/vbank-mix-03.js", "js/data/vbank-mix-04.js", "js/data/vbank-mix-05.js", "js/data/vbank-mix-06.js", "js/data/vbank-mix-07.js", "js/data/vbank-mix-08.js",
  "js/data/paperlec.js",
  "js/data/paperqs.js",
  "js/data/repeats.js",

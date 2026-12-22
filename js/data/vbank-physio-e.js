@@ -57,19 +57,19 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 69-year-old woman with alcohol use disorder drinks about 50 to 60 g of alcohol a day, and for the last 3 to 4 months her diet has been almost entirely cassava root meal. She has had two months of progressive disorientation and disorganized speech, and 14 days of watery diarrhoea. A symmetrical scaly, hyperpigmented rash covers her sun-exposed skin. Her BMI is 16.26 kg/m2 and her albumin 1.7 g/dL.",
   "qs": [
    {
-    "q": "According to the lecture, why did a diet that still supplied energy leave her deficient?",
+    "q": "According to the lecture, why did this diet leave her deficient?",
     "options": [
-     "Her energy came from the protein in cassava, which repairs tissues but supplies no vitamins",
-     "Cassava starch is digested to fructose, which her liver cannot convert into glucose for her cells",
-     "Alcohol gives empty calories with few nutrients, and a single starchy food lacks essential nutrients",
-     "Her vitamins were used up by the catabolism of alcohol, which consumes more energy than it releases"
+     "Alcohol gives nutrients but little usable energy, and her starch was digested to fructose her cells cannot use",
+     "Alcohol gives nutrients but little usable energy, and a single starchy food lacks essential nutrients",
+     "Alcohol gives energy but few nutrients, and a single starchy food lacks essential nutrients",
+     "Alcohol gives energy but few nutrients, and her starch was digested to fructose her cells cannot use"
     ],
     "why": "The lecture calls alcohol empty calories: it provides energy, 7 kcal per gram, but few nutrients. Good nutrition requires a variety of foods that meet the body's needs for essential protein, lipids, vitamins and minerals, which a diet of cassava root meal alone cannot do. Her rash on sun-exposed skin, diarrhoea and confusion are the picture of pellagra, a lack of the vitamin niacin, which is beyond the course.",
     "notes": [
-     "The lecture gives carbohydrates and lipids as the energy-providing nutrients, and cassava root meal is a starchy food. Proteins are for repair.",
-     "Starch is a polymer of glucose, and the lecture says the small intestine and liver convert fructose and galactose to glucose anyway.",
+     "The lecture gives alcohol 7 kcal per gram but few nutrients, not the reverse. And starch is a polymer of glucose, and all carbohydrate digestion ultimately generates glucose, not unusable fructose.",
+     "The lecture gives alcohol 7 kcal per gram, so it does supply energy, but few nutrients. The second half is right: one food cannot meet the needs for essential protein, lipids, vitamins and minerals.",
      "",
-     "Catabolic reactions are exergonic: they release more energy than they consume. Vitamins are not used up as fuel in this way."
+     "The first half is right, but starch is a polymer of glucose, and the lecture says all carbohydrate digestion ultimately generates glucose. Any fructose is converted to glucose by the small intestine and liver."
     ],
     "slides": [
      {
@@ -81,11 +81,6 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/physio-bioen-intro/20.jpg",
       "lec": "Bioenergetics 1: introduction",
       "n": 20
-     },
-     {
-      "src": "files/slides/physio-bioen-intro/04.jpg",
-      "lec": "Bioenergetics 1: introduction",
-      "n": 4
      },
      {
       "src": "files/slides/physio-bioen-intro/07.jpg",

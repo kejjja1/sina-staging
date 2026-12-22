@@ -4517,8 +4517,8 @@ SINA.lectures["pathanat-cell-death"] = {
      "label": [
       "Irreversible injury"
      ],
-     "lx": 380.0,
-     "ly": 63.0
+     "lx": 380,
+     "ly": 63
     },
     "necrosis": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"40\" y=\"140\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -4526,8 +4526,8 @@ SINA.lectures["pathanat-cell-death"] = {
       "Necrosis: swelling,",
       "membrane rupture, leak"
      ],
-     "lx": 140.0,
-     "ly": 168.0
+     "lx": 140,
+     "ly": 168
     },
     "apoptosis": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"520\" y=\"140\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -4535,16 +4535,16 @@ SINA.lectures["pathanat-cell-death"] = {
       "Apoptosis: shrinkage,",
       "intact membrane"
      ],
-     "lx": 620.0,
-     "ly": 168.0
+     "lx": 620,
+     "ly": 168
     },
     "inflammation": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"40\" y=\"260\" width=\"200\" height=\"54\" rx=\"10\"/>",
      "label": [
       "Inflammation"
      ],
-     "lx": 140.0,
-     "ly": 293.0
+     "lx": 140,
+     "ly": 293
     },
     "intrinsic": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"400\" y=\"260\" width=\"170\" height=\"70\" rx=\"10\"/>",
@@ -4553,8 +4553,8 @@ SINA.lectures["pathanat-cell-death"] = {
       "mitochondria, BCL-2/Bax,",
       "caspase 9"
      ],
-     "lx": 485.0,
-     "ly": 285.0
+     "lx": 485,
+     "ly": 285
     },
     "extrinsic": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f7d9b8\" x=\"590\" y=\"260\" width=\"150\" height=\"70\" rx=\"10\"/>",
@@ -4562,8 +4562,8 @@ SINA.lectures["pathanat-cell-death"] = {
       "Extrinsic pathway:",
       "Fas/FasL, caspase 8"
      ],
-     "lx": 665.0,
-     "ly": 293.0
+     "lx": 665,
+     "ly": 293
     },
     "executioner": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d9ecec\" x=\"400\" y=\"360\" width=\"170\" height=\"54\" rx=\"10\"/>",
@@ -4571,8 +4571,8 @@ SINA.lectures["pathanat-cell-death"] = {
       "Executioner caspases",
       "3, 6, 7"
      ],
-     "lx": 485.0,
-     "ly": 385.0
+     "lx": 485,
+     "ly": 385
     },
     "phagocytosis": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f0d0e0\" x=\"40\" y=\"360\" width=\"320\" height=\"54\" rx=\"10\"/>",
@@ -4580,16 +4580,16 @@ SINA.lectures["pathanat-cell-death"] = {
       "Apoptotic bodies",
       "phagocytosed, no inflammation"
      ],
-     "lx": 200.0,
-     "ly": 385.0
+     "lx": 200,
+     "ly": 385
     }
    },
    "arrows": {
     "injury": [
      {
       "t": [
-       280.0,
-       38.0
+       280,
+       38
       ],
       "d": [
        -70,
@@ -4601,8 +4601,8 @@ SINA.lectures["pathanat-cell-death"] = {
     "necrosis": [
      {
       "t": [
-       40.0,
-       148.0
+       40,
+       148
       ],
       "d": [
        -70,
@@ -4614,8 +4614,8 @@ SINA.lectures["pathanat-cell-death"] = {
     "apoptosis": [
      {
       "t": [
-       520.0,
-       148.0
+       520,
+       148
       ],
       "d": [
        -70,
@@ -4627,8 +4627,8 @@ SINA.lectures["pathanat-cell-death"] = {
     "inflammation": [
      {
       "t": [
-       40.0,
-       268.0
+       40,
+       268
       ],
       "d": [
        -70,
@@ -4640,8 +4640,8 @@ SINA.lectures["pathanat-cell-death"] = {
     "intrinsic": [
      {
       "t": [
-       400.0,
-       268.0
+       400,
+       268
       ],
       "d": [
        -70,
@@ -4653,8 +4653,8 @@ SINA.lectures["pathanat-cell-death"] = {
     "extrinsic": [
      {
       "t": [
-       590.0,
-       268.0
+       590,
+       268
       ],
       "d": [
        -70,
@@ -4666,8 +4666,8 @@ SINA.lectures["pathanat-cell-death"] = {
     "executioner": [
      {
       "t": [
-       400.0,
-       368.0
+       400,
+       368
       ],
       "d": [
        -70,
@@ -4679,8 +4679,8 @@ SINA.lectures["pathanat-cell-death"] = {
     "phagocytosis": [
      {
       "t": [
-       40.0,
-       368.0
+       40,
+       368
       ],
       "d": [
        -70,
@@ -5282,14 +5282,7 @@ SINA.lectures["pathanat-cell-death"] = {
     "Both pathways equally"
    ],
    "answer": 2,
-   "why": "They counter anti-apoptotic BCL-2 family members.",
-   "slides": [
-    {
-     "src": "files/slides/pathanat-cell-death/43.jpg",
-     "lec": "Cell death: necrosis and apoptosis",
-     "n": 43
-    }
-   ]
+   "why": "They counter anti-apoptotic BCL-2 family members."
   },
   {
    "q": "Which therapy exploits apoptosis?",
@@ -9566,8 +9559,8 @@ SINA.lectures["pathanat-carcinogenesis"] = {
       "Carcinogens: chemicals,",
       "radiation, microbes"
      ],
-     "lx": 140.0,
-     "ly": 58.0
+     "lx": 140,
+     "ly": 58
     },
     "genes": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"280\" y=\"30\" width=\"200\" height=\"70\" rx=\"10\"/>",
@@ -9576,16 +9569,16 @@ SINA.lectures["pathanat-carcinogenesis"] = {
       "suppressors, apoptosis",
       "and repair genes"
      ],
-     "lx": 380.0,
-     "ly": 55.0
+     "lx": 380,
+     "ly": 55
     },
     "initiation": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"520\" y=\"30\" width=\"200\" height=\"54\" rx=\"10\"/>",
      "label": [
       "Initiation → promotion"
      ],
-     "lx": 620.0,
-     "ly": 63.0
+     "lx": 620,
+     "ly": 63
     },
     "clone": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"520\" y=\"140\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -9593,8 +9586,8 @@ SINA.lectures["pathanat-carcinogenesis"] = {
       "Clonal expansion",
       "of one damaged cell"
      ],
-     "lx": 620.0,
-     "ly": 168.0
+     "lx": 620,
+     "ly": 168
     },
     "hallmarks": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"280\" y=\"140\" width=\"200\" height=\"70\" rx=\"10\"/>",
@@ -9603,8 +9596,8 @@ SINA.lectures["pathanat-carcinogenesis"] = {
       "immortality, angiogenesis,",
       "immune evasion"
      ],
-     "lx": 380.0,
-     "ly": 165.0
+     "lx": 380,
+     "ly": 165
     },
     "progression": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f7d9b8\" x=\"40\" y=\"140\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -9612,8 +9605,8 @@ SINA.lectures["pathanat-carcinogenesis"] = {
       "Progression:",
       "aggressive subclones"
      ],
-     "lx": 140.0,
-     "ly": 168.0
+     "lx": 140,
+     "ly": 168
     },
     "invasion": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d9ecec\" x=\"40\" y=\"290\" width=\"220\" height=\"60\" rx=\"10\"/>",
@@ -9621,8 +9614,8 @@ SINA.lectures["pathanat-carcinogenesis"] = {
       "Invasion: E-cadherin loss,",
       "MMPs, migration"
      ],
-     "lx": 150.0,
-     "ly": 318.0
+     "lx": 150,
+     "ly": 318
     },
     "dissemination": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f0d0e0\" x=\"290\" y=\"290\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -9630,8 +9623,8 @@ SINA.lectures["pathanat-carcinogenesis"] = {
       "Lymphatic, blood or",
       "transcoelomic spread"
      ],
-     "lx": 390.0,
-     "ly": 318.0
+     "lx": 390,
+     "ly": 318
     },
     "metastasis": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2d7cf\" x=\"520\" y=\"290\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -9639,16 +9632,16 @@ SINA.lectures["pathanat-carcinogenesis"] = {
       "Metastasis:",
       "secondary tumours"
      ],
-     "lx": 620.0,
-     "ly": 318.0
+     "lx": 620,
+     "ly": 318
     }
    },
    "arrows": {
     "carcinogen": [
      {
       "t": [
-       40.0,
-       38.0
+       40,
+       38
       ],
       "d": [
        -70,
@@ -9660,8 +9653,8 @@ SINA.lectures["pathanat-carcinogenesis"] = {
     "genes": [
      {
       "t": [
-       280.0,
-       38.0
+       280,
+       38
       ],
       "d": [
        -70,
@@ -9673,8 +9666,8 @@ SINA.lectures["pathanat-carcinogenesis"] = {
     "initiation": [
      {
       "t": [
-       520.0,
-       38.0
+       520,
+       38
       ],
       "d": [
        -70,
@@ -9686,8 +9679,8 @@ SINA.lectures["pathanat-carcinogenesis"] = {
     "clone": [
      {
       "t": [
-       520.0,
-       148.0
+       520,
+       148
       ],
       "d": [
        -70,
@@ -9699,8 +9692,8 @@ SINA.lectures["pathanat-carcinogenesis"] = {
     "hallmarks": [
      {
       "t": [
-       280.0,
-       148.0
+       280,
+       148
       ],
       "d": [
        -70,
@@ -9712,8 +9705,8 @@ SINA.lectures["pathanat-carcinogenesis"] = {
     "progression": [
      {
       "t": [
-       40.0,
-       148.0
+       40,
+       148
       ],
       "d": [
        -70,
@@ -9725,8 +9718,8 @@ SINA.lectures["pathanat-carcinogenesis"] = {
     "invasion": [
      {
       "t": [
-       40.0,
-       298.0
+       40,
+       298
       ],
       "d": [
        -70,
@@ -9738,8 +9731,8 @@ SINA.lectures["pathanat-carcinogenesis"] = {
     "dissemination": [
      {
       "t": [
-       290.0,
-       298.0
+       290,
+       298
       ],
       "d": [
        -70,
@@ -9751,8 +9744,8 @@ SINA.lectures["pathanat-carcinogenesis"] = {
     "metastasis": [
      {
       "t": [
-       520.0,
-       298.0
+       520,
+       298
       ],
       "d": [
        -70,
@@ -9836,14 +9829,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
     "MYC"
    ],
    "answer": 0,
-   "why": "E6 neutralises p53, E7 neutralises RB.",
-   "slides": [
-    {
-     "src": "files/slides/pathanat-carcinogenesis/24.jpg",
-     "lec": "Carcinogenesis and the hallmarks of",
-     "n": 24
-    }
-   ]
+   "why": "E6 neutralises p53, E7 neutralises RB."
   },
   {
    "q": "The Philadelphia chromosome t(9;22) creates:",

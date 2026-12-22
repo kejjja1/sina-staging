@@ -621,7 +621,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "anat3-neuro-intro"
   ],
   "title": "Leg pain, then a rash",
-  "stem": "A 55-year-old woman has a week of tingling in her left foot that progresses to pain radiating down her left buttock and leg. Three days later a vesicular red rash appears on the outer side of her lower left thigh and upper calf. Her strength is 5/5 in all limbs and the straight leg raise test is negative. MRI shows enlargement and abnormal enhancement of the left L5 dorsal root ganglion and L5 nerve root, with minimal disc protrusions but no nerve impingement or stenosis.",
+  "stem": "A 55-year-old woman has a week of tingling in her left foot that progresses to pain radiating down her left buttock and leg. Three days later a vesicular red rash appears on the outer side of her lower left thigh and upper calf. The straight leg raise test is negative. MRI shows enlargement and abnormal enhancement of the left L5 dorsal root ganglion and L5 nerve root, with minimal disc protrusions but no nerve impingement or stenosis.",
   "qs": [
    {
     "q": "The swollen dorsal root ganglion belongs to which part of the nervous system, and what does it contain?",
@@ -631,12 +631,12 @@ SINA.vbank = (SINA.vbank || []).concat([
      "The central nervous system, with sensory neuron cell bodies",
      "The peripheral nervous system, with motor neuron cell bodies"
     ],
-    "why": "The PNS is everything outside the brain and spinal cord, and it includes peripheral ganglia, collections of nerve cell bodies outside the CNS. Dorsal root ganglia are the sensory ganglia, transmitting sensory information to the CNS, which fits her tingling, pain and rash with normal strength. Beyond the course: the varicella zoster virus that causes shingles lies dormant in these ganglia.",
+    "why": "The PNS is everything outside the brain and spinal cord, and it includes peripheral ganglia, collections of nerve cell bodies outside the CNS. Dorsal root ganglia are the sensory ganglia, transmitting sensory information to the CNS, which fits her tingling, pain and rash. Beyond the course: the varicella zoster virus that causes shingles lies dormant in these ganglia.",
     "notes": [
-     "Dorsal root ganglia are peripheral ganglia, collections of nerve cell bodies outside the CNS, and they are sensory, not motor. Her strength is normal.",
+     "Dorsal root ganglia are peripheral ganglia, collections of nerve cell bodies outside the CNS, and they hold sensory, not motor, cell bodies.",
      "",
      "A dorsal root ganglion holds sensory cell bodies, but it is a peripheral ganglion lying outside the brain and spinal cord, so it belongs to the PNS.",
-     "The ganglion is in the PNS, but dorsal root ganglia are sensory. Her strength is normal, as motor function is untouched."
+     "The ganglion is in the PNS, but dorsal root ganglia are sensory ganglia. Motor cell bodies lie in the ventral horn of the cord."
     ],
     "slides": [
      {
@@ -653,6 +653,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/anat3-neuro-intro/18.jpg",
       "lec": "Introduction and embryological development of the CNS",
       "n": 18
+     },
+     {
+      "src": "files/slides/anat3-spinal-cord/21.jpg",
+      "lec": "Anatomy of the spinal cord",
+      "n": 21
      }
     ],
     "answer": 1
@@ -705,27 +710,27 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/anat3-descending-tracts/21.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 23
+      "n": 21
      },
      {
       "src": "files/slides/anat3-descending-tracts/23.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 25
+      "n": 23
      },
      {
       "src": "files/slides/anat3-descending-tracts/27.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 29
+      "n": 27
      },
      {
       "src": "files/slides/anat3-descending-tracts/28.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 30
+      "n": 28
      },
      {
       "src": "files/slides/anat3-descending-tracts/29.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 31
+      "n": 29
      }
     ],
     "answer": 2
@@ -813,7 +818,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "White matter, made mainly of neuronal cell bodies",
      "Grey matter, made mainly of neuronal cell bodies"
     ],
-    "why": "In the spinal cord the grey matter forms the butterfly in the centre and the white matter forms the outer layer, the reverse of the cerebrum, where grey matter forms the cortex. Grey matter is made of neuronal cell bodies, dendrites, synapses and some glia, while white matter is made of myelinated axons. A cavity in the centre of the cord is therefore surrounded mainly by grey matter. The exception, taught in the ascending tracts lecture, is the anterior white commissure, a thin band of crossing white matter fibres just in front of the central canal, where a central cavity damages the crossing fibres.",
+    "why": "In the spinal cord the grey matter forms the butterfly in the centre and the white matter forms the outer layer, the reverse of the cerebrum, where grey matter forms the cortex. Grey matter is made of neuronal cell bodies, dendrites, synapses and some glia, while white matter is made of myelinated axons. A cavity in the centre of the cord is therefore surrounded mainly by grey matter. The exception, taught in the ascending tracts lecture, is the crossing fibres near the central canal, which a central cavity damages. These pain and temperature fibres cross in the anterior white commissure. Beyond the course: this thin band of white matter lies just in front of the central canal.",
     "notes": [
      "The centre of the cord is grey matter, but grey matter is made of neuronal cell bodies, dendrites and synapses. Myelinated axons make up white matter.",
      "White matter is made of myelinated axons, but in the spinal cord it forms mainly the outer layer. The butterfly in the centre is grey matter.",
@@ -837,9 +842,14 @@ SINA.vbank = (SINA.vbank || []).concat([
       "n": 21
      },
      {
+      "src": "files/slides/anat3-ascending-tracts/11.jpg",
+      "lec": "Functional anatomy: the ascending tracts",
+      "n": 11
+     },
+     {
       "src": "files/slides/anat3-ascending-tracts/34.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 35
+      "n": 34
      }
     ],
     "answer": 3
@@ -1078,14 +1088,14 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "The bulging soft spot lies where which skull landmarks meet?",
     "options": [
      "Where the frontal, parietal, sphenoid and temporal bones meet",
-     "Where the parietal, occipital and mastoid bones meet",
+     "Where the parietal, occipital and temporal bones meet",
      "Where the coronal and sagittal sutures meet",
      "Where the sagittal and lambdoid sutures meet"
     ],
     "why": "The soft spot at the front of the top of the head is the frontal, or anterior, fontanelle, a membranous gap left where the vault bones have not yet fused. It lies at the junction of the coronal and sagittal sutures, and its tension gives an insight into intracranial pressure. His fontanelle was normal again by discharge on day 5.",
     "notes": [
      "The meeting of the frontal, parietal, sphenoid and temporal bones in an H shape is the pterion, on the side of the skull in the temporal fossa.",
-     "The meeting of the parietal, occipital and mastoid bones is the asterion, on the side of the skull behind the temporal fossa.",
+     "The meeting of the parietal, occipital and temporal bones, at the mastoid part of the temporal bone, is the asterion, on the side of the skull behind the temporal fossa.",
      "",
      "The junction of the sagittal and lambdoid sutures is the occipital fontanelle, at the back of the head rather than the front."
     ],
@@ -1185,7 +1195,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "The vertebral arteries and the medullary junction with the spinal cord",
      "The ophthalmic veins with the oculomotor, trochlear and abducens nerves"
     ],
-    "why": "Shrugging the shoulder and turning the head use the trapezius and sternocleidomastoid, the muscles of the accessory nerve, CN XI. The spinal root of the accessory nerve rises through the foramen magnum, alongside the vertebral arteries and the junction of the medulla with the spinal cord, and the slide calls this the medullary part of CN XI. Beyond the course: the nerve then leaves the skull through the jugular foramen. A tumour there can therefore also threaten the vertebral arteries and the lower medulla.",
+    "why": "Shrugging the shoulder and turning the head use the trapezius and sternocleidomastoid, the muscles of the accessory nerve, CN XI. The spinal root of the accessory nerve rises through the foramen magnum, alongside the vertebral arteries and the junction of the medulla with the spinal cord, and the slide calls this the medullary part of CN XI. A tumour at the foramen magnum can therefore also threaten the vertebral arteries and the lower medulla. Beyond the course: the accessory nerve then leaves the skull through the jugular foramen.",
     "notes": [
      "The internal jugular vein continues from the sigmoid sinus and leaves the skull through the jugular foramen, which lies at the side of the posterior fossa, not in its midline.",
      "The facial and vestibulocochlear nerves pass together through the internal auditory canal, on the posterior surface of the petrous temporal bone at the side of the posterior fossa, not in its midline.",
@@ -1297,7 +1307,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Isolated Aphasia From a Left Parietotemporal Infarct Secondary to a Patent Foramen Ovale: A Case Report",
    "j": "Shaikh A et al. Cureus, 2025",
    "pub": "Cureus, 2025",
-   "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12182757/"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12182757/"
   },
   "dx": "Ischaemic stroke of the left parietal and temporal lobes in middle cerebral artery territory, from a paradoxical embolus through a patent foramen ovale. The patent foramen ovale is beyond the course."
  },
@@ -1362,7 +1372,7 @@ SINA.vbank = (SINA.vbank || []).concat([
   ],
   "source": {
    "t": "From Dizziness to Dysphagia: A Complex Presentation of Lateral Medullary Syndrome",
-   "j": "Canut M et al. Cureus, 2024",
+   "j": "Canut I et al. Cureus, 2024",
    "pub": "Cureus, 2024",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11622530/"
   },

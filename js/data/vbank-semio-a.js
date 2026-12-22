@@ -17,7 +17,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "From bleeding gums in the mouth",
      "From the upper digestive tract"
     ],
-    "why": "Bright red blood without food debris, in a patient with a respiratory history, points to haemoptysis rather than haematemesis. The course defines haemoptysis as blood expectorated from the subglottic airways, the lower respiratory tract below the epiglottis, during a coughing effort. A hydatid cyst, her final diagnosis, is among the bronchopulmonary causes of haemoptysis listed in the course.",
+    "why": "Blood brought up during a coughing effort, in a patient with a respiratory history and a gastroscopy that shows no recent bleeding, points to haemoptysis rather than haematemesis. Bright red blood without food debris fits, although a brisk upper digestive bleed can also be bright red. The course defines haemoptysis as blood expectorated from the subglottic airways, the lower respiratory tract below the epiglottis, during a coughing effort. A hydatid cyst, her final diagnosis, is among the bronchopulmonary causes of haemoptysis listed in the course.",
     "notes": [
      "",
      "Swallowed epistaxis is in the differential of haemoptysis, but nothing points to the nose, while she has a clear respiratory history of pleural-type pain, fever and foul sputum.",
@@ -693,21 +693,21 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-resp-exam"
   ],
   "title": "A crackling neck after a run",
-  "stem": "A 27-year-old man with no drug or alcohol use has had constant right-sided neck, throat and ear pain since the day after an uneventful five-mile trail run. He has had no trauma, and he feels fluid moving in his neck and an odd sensation in his throat when he swallows. His vital signs and oxygen saturation are normal, and his ear examination is normal. On palpation, a fine crackling is felt under the fingers at the right lateral base of the neck, with no warmth or redness.",
+  "stem": "A 27-year-old man with no drug or alcohol use has had constant right-sided neck, throat and ear pain since the day after an uneventful five-mile trail run. He has had no trauma, and he feels fluid moving in his neck and an odd sensation in his throat when he swallows. His vital signs and oxygen saturation are normal, and his ear examination is normal. On palpation, a fine crackling is felt under the fingers at the right lateral base of the neck.",
   "qs": [
    {
-    "q": "What does this palpation finding reveal, and where did it most likely come from?",
+    "q": "What does this palpation finding reveal?",
     "options": [
-     "Enlarged lymph nodes, from an infection of the skin",
-     "Enlarged lymph nodes, from an infection inside the chest",
-     "Subcutaneous emphysema, from air tracking down from an infected throat",
-     "Subcutaneous emphysema, from air tracking up out of the chest"
+     "A pleural rub felt under the fingers",
+     "An enlarged lymph node at the base of the neck",
+     "Fine lung crackles felt through the skin",
+     "Subcutaneous emphysema in the neck"
     ],
-    "why": "A crackling felt under the fingers is subcutaneous emphysema, air in the soft tissues, one of the accessory findings the course says palpation can discover. With no trauma, no wound and no sign of infection, the air most likely came from inside, and imaging showed free gas in the deep neck and upper chest tissue planes tracking up from the mediastinum. Lymph nodes are felt as masses with a consistency, not as a crackling.",
+    "why": "A crackling felt under the fingers is subcutaneous emphysema, air in the soft tissues, one of the accessory findings the course says palpation can discover. Crackles and a pleural rub are added sounds that the course places in auscultation, and lymph nodes are felt as masses with a consistency, not as a crackling. Beyond the course, imaging showed free gas in the deep neck and upper chest tissue planes tracking up from the mediastinum, a spontaneous pneumomediastinum.",
     "notes": [
-     "A node does not crackle under the fingers, and there is no warmth or redness to suggest a skin infection.",
-     "Palpation describes nodes by consistency, pain and heat. A node does not crackle under the fingers.",
-     "A gas-forming throat infection would come with fever and a warm, red neck, and palpation, which the course uses to look for heat, finds none. Imaging traced the air up from the mediastinum.",
+     "A pleural rub is heard on auscultation at the end of inspiration, from inflamed pleural surfaces. It is not a crackling in the soft tissues of the neck.",
+     "Palpation describes a lymph node as a mass with a consistency, pain and heat. A node does not crackle under the fingers.",
+     "Crackles are added sounds heard with the stethoscope as air enters collapsed airways, not a crackling felt in the soft tissues of the neck.",
      ""
     ],
     "slides": [
@@ -717,9 +717,14 @@ SINA.vbank = (SINA.vbank || []).concat([
       "n": 32
      },
      {
-      "src": "files/slides/semio-resp-syndromes/23.jpg",
-      "lec": "Thoracic syndromes",
-      "n": 23
+      "src": "files/slides/semio-resp-exam/40.jpg",
+      "lec": "Respiratory clinical examination",
+      "n": 40
+     },
+     {
+      "src": "files/slides/semio-resp-exam/41.jpg",
+      "lec": "Respiratory clinical examination",
+      "n": 41
      }
     ],
     "answer": 3
@@ -1031,10 +1036,10 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Fluid effusion syndrome",
      "Air effusion syndrome"
     ],
-    "why": "Decreased tactile fremitus, decreased or absent breath sounds and dullness form the thoracic fluid effusion syndrome in the course. Consolidation and a cavity also make the note dull, but they increase tactile fremitus, and air in the pleura makes the note hyperresonant. In this patient a right pleural effusion had been found and drained at his first admission, and at this admission cardiac MRI showed a mass in the cardiophrenic angle compressing the right atrium, so the course pattern points to the syndrome, not to its proven cause.",
+    "why": "Decreased tactile fremitus, decreased or absent breath sounds and dullness form the thoracic fluid effusion syndrome in the course. Classic consolidation with patent bronchi and a cavity also make the note dull, but they increase tactile fremitus, and air in the pleura makes the note hyperresonant. In this patient a right pleural effusion had been found and drained at his first admission, and at this admission cardiac MRI showed a mass in the cardiophrenic angle compressing the right atrium, so the course pattern points to the syndrome, not to its proven cause.",
     "notes": [
      "A cavity gives dullness but increases tactile fremitus, and his fremitus is decreased.",
-     "Consolidation gives dullness but increases tactile fremitus, and his fremitus is decreased.",
+     "The classic consolidation syndrome, with patent bronchi, gives dullness but increases tactile fremitus, and his fremitus is decreased.",
      "",
      "Air in the pleura also decreases fremitus, but it makes the percussion note hyperresonant, not dull."
     ],

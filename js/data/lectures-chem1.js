@@ -2782,14 +2782,7 @@ SINA.lectures["chem1-bohr"] = {
     "excitation-as-ionisation",
     "wrong-level"
    ],
-   "followUps": {},
-   "slides": [
-    {
-     "src": "files/slides/chem1-bohr/13.jpg",
-     "lec": "Models of the atom: Rutherford, quantum theory and Bohr",
-     "n": 13
-    }
-   ]
+   "followUps": {}
   },
   {
    "q": "Concerning the series of the hydrogen spectrum:",

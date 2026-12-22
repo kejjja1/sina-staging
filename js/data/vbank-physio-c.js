@@ -34,22 +34,22 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/11.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 58
+      "n": 11
      },
      {
       "src": "files/slides/physio-muscle-2/13.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 60
+      "n": 13
      },
      {
       "src": "files/slides/physio-muscle-2/53.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 98
+      "n": 53
      },
      {
       "src": "files/slides/physio-muscle-2/15.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 62
+      "n": 15
      },
      {
       "src": "files/slides/physio-muscle-workshop/36.jpg",
@@ -102,7 +102,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/11.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 58
+      "n": 11
      },
      {
       "src": "files/slides/physio-muscle-workshop/49.jpg",
@@ -112,12 +112,12 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/22.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 69
+      "n": 22
      },
      {
       "src": "files/slides/physio-muscle-2/74.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 112
+      "n": 74
      }
     ],
     "answer": 2
@@ -180,7 +180,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/25.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 72
+      "n": 25
      }
     ],
     "answer": 1
@@ -206,17 +206,17 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "Squeezing his right calf plantar flexes his right foot although he makes no effort. How does the squeeze move the foot?",
     "options": [
-     "The squeezed calf pulls on its tendon, which becomes taut and passes the tension on to the heel bone",
-     "The pressure binds myosin heads to actin, so cross-bridges form and the calf actively shortens",
-     "The pressure shortens the actin and myosin filaments themselves, so the calf shortens passively",
-     "The pressure opens the ryanodine receptors, so SR Ca2+ release starts a contraction of the calf"
+     "The squeezed calf pulls on its tendon, which becomes taut and transmits the tension to the heel bone",
+     "The squeeze makes the calf push on the heel bone, with the tendon acting as a rigid rod",
+     "The squeeze opens the ryanodine receptors, so SR Ca2+ release makes the calf pull the tendon",
+     "The squeeze stretches titin, which recoils and shortens the sarcomeres so the calf pulls the tendon"
     ],
     "why": "Squeezing the relaxed calf is a passive test. He makes no effort, so no action potential reaches the T tubules, no SR Ca2+ is released and no cross-bridges cycle. The lecture states that forces developed by muscle reach the skeleton through tendons, and that elastic components, tendons among them, become taut and then pass on the tension, which pulls the body part. On his right side that link is intact, so the squeeze pulls the heel bone up. On his left side the Achilles tendon is torn, so the same squeeze cannot reach the foot.",
     "notes": [
      "",
-     "In the lecture, myosin heads bind actin once Ca2+ released from the SR binds troponin and unmasks the binding sites, after an action potential. Pressure on a relaxed muscle does not unmask them.",
-     "The lecture states that actin and myosin do not change length. Sarcomeres shorten only when the filaments slide past each other.",
-     "In the lecture, the ryanodine receptors open when the DHP receptors of the T tubules sense an action potential. With no effort there is no action potential, so no SR Ca2+ is released."
+     "The lecture states that skeletal muscle moves the body by pulling on bones and does not produce force by pushing. It lists tendons among the elastic components that become taut and pass on tension, not as rigid rods.",
+     "In the lecture, the ryanodine receptors open when the DHP receptors of the T tubules sense an action potential. With no effort there is no action potential, so no SR Ca2+ is released.",
+     "The lecture lists titin as an elastic protein that stretches and passes on tension. Shortening of sarcomeres needs actin to slide over myosin, which needs an action potential and SR Ca2+ to unmask the binding sites, and he makes no effort."
     ],
     "slides": [
      {
@@ -235,6 +235,16 @@ SINA.vbank = (SINA.vbank || []).concat([
       "n": 33
      },
      {
+      "src": "files/slides/physio-muscle-1/04.jpg",
+      "lec": "Muscle physiology, part I: skeletal muscle structure",
+      "n": 4
+     },
+     {
+      "src": "files/slides/physio-muscle-1/06.jpg",
+      "lec": "Muscle physiology, part I: skeletal muscle structure",
+      "n": 6
+     },
+     {
       "src": "files/slides/physio-muscle-1/27.jpg",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 27
@@ -242,12 +252,12 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/11.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 58
+      "n": 11
      },
      {
       "src": "files/slides/physio-muscle-2/22.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 69
+      "n": 22
      }
     ],
     "answer": 0
@@ -305,12 +315,12 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/53.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 98
+      "n": 53
      },
      {
       "src": "files/slides/physio-muscle-2/59.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 103
+      "n": 59
      }
     ],
     "answer": 1
@@ -339,7 +349,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "why": "She is contracting with full effort, but her leg does not move, so the muscle develops tension without changing length. The lecture defines this as an isometric contraction. At the sarcomere level, the myosin heads rotate and generate tension, but the thin filaments are unable to slide toward the M line because the opposing tension is too great.",
     "notes": [
      "",
-     "The lecture links the rigor state to complete ATP depletion, as in rigor mortis. Her living, contracting muscle has ATP, which detaches and recocks the heads so they keep cycling.",
+     "In the lecture's cycle the head passes briefly through a tightly bound rigor state, but in living muscle ATP then binds, detaches and recocks it, so the heads keep cycling. Heads stay locked only when ATP is completely gone, as in rigor mortis.",
      "In the lecture it is the actin filaments that slide over myosin toward the M line, and the thick filaments do not move toward the Z discs.",
      "The lecture is explicit that actin and myosin do not change length. Sarcomeres shorten only when the filaments slide past each other."
     ],
@@ -367,7 +377,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/53.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 98
+      "n": 53
      }
     ],
     "answer": 0
@@ -403,22 +413,22 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/68.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 107
+      "n": 68
      },
      {
       "src": "files/slides/physio-muscle-2/08.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 55
+      "n": 8
      },
      {
       "src": "files/slides/physio-muscle-2/06.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 53
+      "n": 6
      },
      {
       "src": "files/slides/physio-muscle-2/10.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 57
+      "n": 10
      },
      {
       "src": "files/slides/physio-muscle-workshop/36.jpg",
@@ -464,17 +474,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-muscle-2/64.jpg",
-      "lec": "Muscle physiology, part II, 2025-2026 slides",
+      "lec": "Muscle physiology, part II",
       "n": 64
      },
      {
       "src": "files/slides/physio-muscle-2/66.jpg",
-      "lec": "Muscle physiology, part II, 2025-2026 slides",
+      "lec": "Muscle physiology, part II",
       "n": 66
      },
      {
       "src": "files/slides/physio-muscle-2/63.jpg",
-      "lec": "Muscle physiology, part II, 2025-2026 slides",
+      "lec": "Muscle physiology, part II",
       "n": 63
      },
      {
@@ -526,17 +536,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-muscle-2/65.jpg",
-      "lec": "Muscle physiology, part II, 2025-2026 slides",
+      "lec": "Muscle physiology, part II",
       "n": 65
      },
      {
       "src": "files/slides/physio-muscle-2/63.jpg",
-      "lec": "Muscle physiology, part II, 2025-2026 slides",
+      "lec": "Muscle physiology, part II",
       "n": 63
      },
      {
       "src": "files/slides/physio-muscle-2/66.jpg",
-      "lec": "Muscle physiology, part II, 2025-2026 slides",
+      "lec": "Muscle physiology, part II",
       "n": 66
      }
     ],
@@ -571,7 +581,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "why": "A young boy with proximal weakness, enlarged calves, a very high CK and severely reduced dystrophin has Duchenne muscular dystrophy, the X-linked recessive dystrophy of the lecture. Without dystrophin the fibre loses its integrity. The lecture adds a vascular mechanism: the enzyme that makes NO, nNOS, dislodges from the dystrophin-less sarcoglycan scaffold, and the lack of NO to relax vasoconstriction leads to ischaemia and further degeneration.",
     "notes": [
      "The lecture states that acetylcholinesterase is bound to the end plate membrane and never links it to dystrophin. Excess ACh would cause twitching, not a progressive dystrophy.",
-     "The lecture does not give myoglobin loss as the mechanism. It names displaced nNOS, too little NO and ischaemia.",
+     "Damaged fibres do leak proteins such as CK, and some myoglobin, into the blood, but that is a sign of the damage, not a further cause of it. The lecture's added mechanism is displaced nNOS, too little NO and ischaemia.",
      "The lecture does not link dystrophin to the ryanodine receptor. Its explanation for the extra damage is loss of NO and ischaemia.",
      ""
     ],
@@ -579,22 +589,22 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/74.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 112
+      "n": 74
      },
      {
       "src": "files/slides/physio-muscle-2/71.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 110
+      "n": 71
      },
      {
       "src": "files/slides/physio-muscle-2/72.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 111
+      "n": 72
      },
      {
       "src": "files/slides/physio-muscle-2/08.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 55
+      "n": 8
      }
     ],
     "answer": 3
@@ -636,22 +646,22 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/15.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 62
+      "n": 15
      },
      {
       "src": "files/slides/physio-muscle-2/07.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 54
+      "n": 7
      },
      {
       "src": "files/slides/physio-muscle-2/08.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 55
+      "n": 8
      },
      {
       "src": "files/slides/physio-muscle-2/11.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 58
+      "n": 11
      }
     ],
     "answer": 1
@@ -693,17 +703,17 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/32.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 79
+      "n": 32
      },
      {
       "src": "files/slides/physio-muscle-2/30.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 77
+      "n": 30
      },
      {
       "src": "files/slides/physio-muscle-2/67.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 106
+      "n": 67
      }
     ],
     "answer": 0
@@ -718,15 +728,15 @@ SINA.vbank = (SINA.vbank || []).concat([
    "physio-muscle-2"
   ],
   "title": "Wasted hands and twitching muscles",
-  "stem": "A 73-year-old woman has had 4 months of slurred speech, difficulty swallowing and drooling. Her tongue shows fasciculations, and the thenar and hypothenar eminences and interossei of both hands are wasted, worse on the left. Fasciculations are seen in her biceps and quadriceps, and her reflexes are increased. EMG shows fasciculations in several muscles, and antibodies against the acetylcholine receptor are negative.",
+  "stem": "A 73-year-old woman has had 4 months of slurred speech, difficulty swallowing and drooling. Her tongue shows fasciculations, and her thenar and hypothenar eminences and hand interossei show atrophy, with more signs of it on her left side. Fasciculations are seen in her biceps and quadriceps, and her reflexes are increased. EMG shows fasciculations in several muscles, and antibodies against the acetylcholine receptor are negative.",
   "qs": [
    {
-    "q": "Her disease destroys motor neurons. When one of them dies, what happens to the muscle fibres it supplied?",
+    "q": "Her disease destroys motor neurons. When one of them dies, what happens in the muscle it supplied?",
     "options": [
-     "All of them lose their only motor input, so their own motor neuron can no longer make them contract",
-     "Each loses part of its input but is still driven by the other motor neurons supplying it",
-     "They are driven by neighbouring fibres through gap junctions, as cells of visceral smooth muscle are",
-     "Only a single fibre loses its input, because each motor neuron supplies just one fibre"
+     "Every fibre it supplied loses its only motor input, so no nerve signal can make it contract",
+     "Each fibre it supplied loses part of its input but is still driven by other motor neurons",
+     "Its fibres are driven instead by neighbouring fibres through gap junctions, as in visceral smooth muscle",
+     "A single fibre loses its input, because each motor neuron supplies just one muscle fibre"
     ],
     "why": "Bulbar symptoms, wasting and fasciculations with brisk reflexes and negative receptor antibodies fit amyotrophic lateral sclerosis, a degenerative motor neuron disease that the lecture links to muscle atrophy. The lecture defines the motor unit as one motor neuron and all the fibres it innervates, and states that one neuron can supply many fibres but each fibre is innervated by a single neuron. So each neuron that dies silences its whole motor unit, and those fibres, no longer used, waste. Surviving neighbouring neurons can sprout and take over some orphaned fibres, which is beyond the course.",
     "notes": [
@@ -739,22 +749,22 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/04.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 51
+      "n": 4
      },
      {
       "src": "files/slides/physio-muscle-2/25.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 72
+      "n": 25
      },
      {
       "src": "files/slides/physio-muscle-2/26.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 73
+      "n": 26
      },
      {
       "src": "files/slides/physio-muscle-2/69.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 108
+      "n": 69
      },
      {
       "src": "files/slides/physio-muscle-1/04.jpg",
@@ -817,17 +827,17 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/07.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 54
+      "n": 7
      },
      {
       "src": "files/slides/physio-muscle-2/68.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 107
+      "n": 68
      },
      {
       "src": "files/slides/physio-muscle-2/11.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 58
+      "n": 11
      }
     ],
     "answer": 2
@@ -875,12 +885,12 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/08.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 55
+      "n": 8
      },
      {
       "src": "files/slides/physio-muscle-2/07.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 54
+      "n": 7
      },
      {
       "src": "files/slides/physio-muscle-1/27.jpg",
@@ -890,7 +900,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/11.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 58
+      "n": 11
      }
     ],
     "answer": 2
@@ -943,17 +953,17 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-muscle-2/07.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 54
+      "n": 7
      },
      {
       "src": "files/slides/physio-muscle-2/08.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 55
+      "n": 8
      },
      {
       "src": "files/slides/physio-muscle-2/68.jpg",
       "lec": "Muscle physiology, part II",
-      "n": 107
+      "n": 68
      }
     ],
     "answer": 2
@@ -965,7 +975,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "pub": "the Journal of Medical Case Reports, 2018",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5755244/"
   },
-  "dx": "Foodborne botulism from home-canned green beans in a married couple, with botulinum toxin type A found in the wife's serum and in the leftover beans. He needed months of ventilation and went home after 8 months with no neurological deficit. Antitoxin use is beyond the course."
+  "dx": "Foodborne botulism from home-canned green beans in a married couple, with botulinum toxin type A found in the wife's serum and in the leftover beans. He needed months of ventilation and went home after 8 months with no neurological deficit. Antitoxin, which came too late to be given, is beyond the course."
  },
  {
   "id": "physio-v-pop-lifting-dumbbells",
@@ -974,20 +984,20 @@ SINA.vbank = (SINA.vbank || []).concat([
    "physio-muscle-workshop"
   ],
   "title": "A pop while lifting dumbbells",
-  "stem": "A 26-year-old soldier who does bodybuilding feels a pop in his left elbow while lifting dumbbells. Bruising appears at once in the front of the elbow, and he loses strength in supination and in elbow flexion. The distal biceps tendon cannot be felt in the front of the elbow, and MRI shows a complete rupture of the distal biceps tendon.",
+  "stem": "A 26-year-old soldier who does bodybuilding feels a pop in his left elbow while lifting dumbbells. Bruising appears at once in the front of the elbow, and he loses strength in supination and in elbow flexion. MRI a week later shows a complete rupture of the distal biceps tendon, and six weeks after the injury the tendon cannot be felt in the front of the elbow.",
   "qs": [
    {
     "q": "Which muscle is still a primary elbow flexor for him in all three forearm positions, supinated, pronated and neutral?",
     "options": [
      "Pronator teres",
-     "Triceps brachii",
+     "Brachioradialis",
      "Brachialis",
      "Coracobrachialis"
     ],
     "why": "With the distal biceps tendon torn, the biceps can no longer act on the forearm, which explains the weak supination and flexion. The workshop names the brachialis as a primary mover in all three curls, the supinated biceps curl, the pronated reverse curl and the neutral hammer curl, so it still flexes his elbow whatever the forearm position.",
     "notes": [
      "The pronator teres turns the forearm into pronation. The workshop does not list it among the primary movers of any of the three curls.",
-     "The workshop uses the triceps brachii to bring the hammer down on a nail: it extends the elbow, it does not flex it.",
+     "The workshop names the brachioradialis as a primary mover only in the neutral hammer curl. In the supinated biceps curl and the pronated reverse curl it gives only minor activity.",
      "",
      "The coracobrachialis acts at the shoulder and does not cross the elbow, which is beyond the course. The workshop does not list it among the movers of any curl."
     ],
@@ -1006,11 +1016,6 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/physio-muscle-workshop/10.jpg",
       "lec": "Muscle physiology workshop",
       "n": 10
-     },
-     {
-      "src": "files/slides/physio-muscle-workshop/14.jpg",
-      "lec": "Muscle physiology workshop",
-      "n": 14
      }
     ],
     "answer": 2

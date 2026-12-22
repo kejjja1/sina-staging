@@ -183,21 +183,21 @@ SINA.vbank = (SINA.vbank || []).concat([
    "anat3-ear-1"
   ],
   "title": "A toddler with an ear infection and a drooping face",
-  "stem": "An 18-month-old boy has been taking oral amoxicillin since yesterday for fever and acute otitis media in both ears. Today his face suddenly droops on the left. He has lost the left nasolabial fold and cannot fully close his left eye. His temperature is 38.5 °C, and otoscopy shows red tympanic membranes on both sides with fluid in the middle ear. CT shows fluid filling both middle ears and the mastoid air cells, with no erosion of any bony wall.",
+  "stem": "An 18-month-old boy has been taking oral amoxicillin since yesterday for fever and acute otitis media in both ears. Today his face suddenly droops on the left, and he has lost the left nasolabial fold. His temperature is 38.5 °C, and otoscopy shows red tympanic membranes on both sides with fluid in the middle ear. CT shows fluid filling both middle ears and the mastoid air cells, with no erosion of any bony wall.",
   "qs": [
    {
-    "q": "Why can the infection reach the nerve affected here?",
+    "q": "The nerve affected here is separated from the infected middle ear only by a thin bony canal. Along which walls of the tympanic cavity does it run?",
     "options": [
-     "It runs with the internal carotid artery behind the thin anterior wall of the cavity",
-     "It runs just above the tegmen tympani, the thin bony roof of the tympanic cavity",
-     "It runs with the jugular bulb under the thin bony floor of the tympanic cavity",
-     "It runs in a bony canal along the medial and then the posterior wall of the cavity"
+     "Across the roof, then down the anterior wall",
+     "Across the medial wall, then down the anterior wall",
+     "Across the roof, then down the posterior wall",
+     "Across the medial wall, then down the posterior wall"
     ],
-    "why": "A drooping face with a lost nasolabial fold and an eye that will not close means weakness of the muscles of facial expression, so the facial nerve is affected. The facial nerve crosses the medial wall of the tympanic cavity in the facial canal, whose prominence divides that wall into two levels, and its vertical part then descends in the posterior wall to the stylomastoid foramen. Only a thin canal wall separates the nerve from the infected middle ear, so it can be affected without any bone being eroded.",
+    "why": "A drooping face with a lost nasolabial fold means weakness of the muscles of facial expression, so the facial nerve is affected. The facial nerve crosses the medial wall of the tympanic cavity in the facial canal, whose prominence divides that wall into two levels, and its vertical part then descends in the posterior wall to the stylomastoid foramen. Only a thin canal wall separates the nerve from the infected middle ear, so it can be affected without any bone being eroded.",
     "notes": [
-     "The anterior wall separates the cavity from the internal carotid artery and holds the auditory tube opening, not the facial nerve.",
-     "The roof, the tegmen tympani, separates the cavity from the middle cranial fossa. The facial nerve does not run there.",
-     "The floor separates the cavity from the jugular bulb. The facial nerve runs in the medial and posterior walls.",
+     "Neither wall is right. The roof separates the cavity from the middle cranial fossa and the anterior wall faces the internal carotid artery, while the facial nerve crosses the medial wall and descends in the posterior wall.",
+     "The nerve does cross the medial wall, but its vertical part descends in the posterior wall to the stylomastoid foramen. The anterior wall faces the internal carotid artery and holds the opening of the auditory tube.",
+     "The vertical part does descend in the posterior wall, but before that the nerve crosses the medial wall. The roof, the tegmen tympani, separates the cavity from the middle cranial fossa.",
      ""
     ],
     "slides": [
@@ -292,22 +292,22 @@ SINA.vbank = (SINA.vbank || []).concat([
    "anat3-ear-2"
   ],
   "title": "Blurred world when he turns his head",
-  "stem": "A 68-year-old man had an upper respiratory tract infection for 7 days, then developed vertigo over minutes. The next day the vertigo had gone, but he needed help to walk because of severe ataxia, and images of his surroundings looked blurry whenever he moved his head. His hearing is unchanged. Bithermal caloric testing shows vestibular areflexia on both sides. Video head impulse testing shows a severe reduction in the gains of the horizontal and superior semicircular canals on both sides, with normal gains for both posterior canals.",
+  "stem": "A 68-year-old man had an upper respiratory tract infection for 7 days, then developed vertigo over minutes. The next day the vertigo had gone, but he needed help to walk because of severe ataxia, and images of his surroundings looked blurry whenever he moved his head. His hearing is unchanged. Bithermal caloric testing shows vestibular areflexia on both sides. Video head impulse testing shows a severe reduction in the gains of the horizontal and anterior semicircular canals on both sides, with normal gains for both posterior canals.",
   "qs": [
    {
-    "q": "Damage to which nerve on each side best explains this pattern?",
+    "q": "Damage to which nerve on each side best explains this pattern, and which macula does that nerve also serve?",
     "options": [
-     "Superior vestibular nerve",
-     "Cochlear nerve",
-     "Posterior ampullary nerve",
-     "Inferior vestibular nerve"
+     "The superior vestibular nerve, which also serves the utricular macula",
+     "The inferior vestibular nerve, which also serves the saccular macula",
+     "The inferior vestibular nerve, which also serves the utricular macula",
+     "The superior vestibular nerve, which also serves the saccular macula"
     ],
-    "why": "The canals that fail are the horizontal, which the lecture calls lateral, and the superior canals, while the posterior canals still work. The superior vestibular nerve carries the lateral ampullary nerve and the superior ampullary nerve, as well as the utricular nerve, so its loss removes exactly those two canals. The posterior ampullary nerve is a separate branch, which is why the posterior canals are spared.",
+    "why": "The canals that fail are the horizontal, which the lecture calls lateral, and the anterior, which the lecture also calls superior, while the posterior canals still work. The superior vestibular nerve carries the lateral ampullary nerve and the superior ampullary nerve, as well as the utricular nerve to the utricular macula, so its loss removes exactly those two canals. The inferior vestibular nerve forms the saccular nerve, and the posterior ampullary nerve is a separate branch, which is why the posterior canals are spared.",
     "notes": [
      "",
-     "The cochlear nerve carries hearing from the organ of Corti, and his hearing is unchanged.",
-     "The posterior ampullary nerve supplies the posterior canal, which is the one canal still working here.",
-     "The inferior vestibular nerve forms the saccular nerve to the macula of the saccule. It does not supply the lateral or superior canal."
+     "The inferior vestibular nerve does form the saccular nerve, but it does not supply the lateral or anterior canal. Those come from the superior vestibular nerve.",
+     "The inferior vestibular nerve forms the saccular nerve to the saccule, not the utricular nerve, and it does not supply the lateral or anterior canal.",
+     "The superior vestibular nerve is right, but its macular branch is the utricular nerve. The saccular nerve is formed by the inferior vestibular nerve."
     ],
     "slides": [
      {
@@ -417,7 +417,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "The sphenoid forms only the posterior part of the roof, and the sphenopalatine nerve, a sensory branch of the maxillary nerve, reaches the nasal cavity through the sphenopalatine foramen in the lateral wall, not through the roof.",
      "The ethmoid is the right bone, but the sphenopalatine nerve is a sensory branch of the maxillary nerve, V2. It reaches the nasal cavity from the side, through the sphenopalatine foramen in the lateral wall, not through the roof.",
      "",
-     "The sphenoid forms the posterior part of the roof, above the sphenoidal sinus. The plate pierced by olfactory fibres belongs to the ethmoid."
+     "The body of the sphenoid, which contains the sphenoidal sinus, forms the posterior part of the roof. The plate pierced by olfactory fibres belongs to the ethmoid."
     ],
     "slides": [
      {
@@ -623,7 +623,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "why": "A single paralysed cord in the paramedian position is the sign of a unilateral recurrent laryngeal nerve lesion, here on the left. The left inferior laryngeal nerve arises from the vagus below the aortic arch and has a mediastinal course between the arch and the trachea, so an aneurysm of the arch can stretch or compress it. The right nerve arises higher, at the right subclavian artery, which is why it was spared.",
     "notes": [
      "",
-     "Both parts describe the wrong nerve. The right nerve arises at the subclavian artery, and the left nerve runs between the arch and the trachea.",
+     "Arising at the subclavian artery is the right nerve. The left nerve arises below the aortic arch and climbs between the arch and the trachea, not in front of the arch.",
      "Arising at the subclavian artery is the right nerve. The left nerve arises below the aortic arch.",
      "The left nerve does arise below the aortic arch, but its mediastinal course runs between the arch and the trachea, not in front of the arch."
     ],
@@ -934,7 +934,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/anat3-pharynx/35.jpg",
       "lec": "Anatomy of the pharynx",
-      "n": 37
+      "n": 35
      },
      {
       "src": "files/slides/anat3-blood-supply/09.jpg",

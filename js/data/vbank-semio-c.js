@@ -823,7 +823,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-endo-parathyroid"
   ],
   "title": "A painful cheek that changed shape",
-  "stem": "A 42-year-old woman is referred for facial pain and deformity. Imaging shows a round, radiolucent, osteolytic, bone-expanding lesion in the anterior right maxillary sinus, invading the floor of the orbit, the anterior ethmoids and the nasal cavity. She has no history of increased thirst, urinary frequency, constipation, weight loss, kidney stones or fractures, and takes no vitamin or calcium supplements. The excised mass shows bone resorption with osteoclast activity, newly formed bone, haemosiderin deposits and multinucleated giant cells.",
+  "stem": "A 42-year-old woman is referred for facial pain and deformity. Imaging shows a round, radiolucent, osteolytic, bone-expanding lesion in the anterior right maxillary sinus, invading the floor of the orbit, the anterior ethmoids and the nasal cavity. She has no history of increased thirst, urinary frequency, constipation, weight loss, kidney stones or fractures, and takes no vitamin or calcium supplements. The excised mass shows bone resorption with osteoclast activity, newly formed bone, haemosiderin deposits and multinucleated giant cells. Her blood urea nitrogen and creatinine are normal.",
   "qs": [
    {
     "q": "Which pair of blood results would you expect?",
@@ -837,7 +837,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "notes": [
      "Phosphorus is low in primary hyperparathyroidism, but calcium is high, not low, because PTH releases calcium from bone and keeps it in the kidney.",
      "Calcium is high in primary hyperparathyroidism, but PTH makes the kidney lose phosphate, so phosphorus is low, not high.",
-     "Low calcium with high phosphorus is the pattern of hypoparathyroidism, which gives tetany rather than bone resorption.",
+     "Low calcium with high phosphorus is the pattern of hypoparathyroidism, which gives tetany rather than bone resorption. Kidney failure can also give it, through secondary hyperparathyroidism, but her urea and creatinine are normal.",
      ""
     ],
     "slides": [
@@ -865,6 +865,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/semio-endo-parathyroid/21.jpg",
       "lec": "Parathyroid semiology",
       "n": 21
+     },
+     {
+      "src": "files/slides/semio-endo-parathyroid/22.jpg",
+      "lec": "Parathyroid semiology",
+      "n": 22
      },
      {
       "src": "files/slides/semio-endo-parathyroid/32.jpg",

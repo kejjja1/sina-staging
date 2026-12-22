@@ -3237,13 +3237,6 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "answer": 2,
    "why": "Slides 10, 24 and 25: a morning productive cough, the 'bronchial cleansing', points to bronchiectasis; over 100 mL a day is bronchorrhoea.",
-   "slides": [
-    {
-     "src": "files/slides/semio-resp-symptoms/25.jpg",
-     "lec": "Respiratory clinical symptoms",
-     "n": 25
-    }
-   ],
    "notes": [
     "ACE inhibitors give a dry cough.",
     "Asthma gives a nocturnal cough with scant pearly sputum.",
@@ -15462,13 +15455,6 @@ SINA.lectures["semio-resp-syndromes"] = {
    ],
    "multi": true,
    "why": "Chronic bronchitis: distended thorax and digital clubbing, with or without cyanosis.",
-   "slides": [
-    {
-     "src": "files/slides/semio-resp-syndromes/54.jpg",
-     "lec": "Thoracic syndromes",
-     "n": 54
-    }
-   ],
    "notes": [
     "Increased fremitus is consolidation or a cavity.",
     "",
@@ -57333,11 +57319,6 @@ SINA.lectures["semio-endo-adrenal"] = {
      "n": 56
     },
     {
-     "src": "files/slides/semio-endo-adrenal/p57.jpg",
-     "lec": "Adrenal semiology",
-     "n": 57
-    },
-    {
      "src": "files/slides/semio-endo-adrenal/p61.jpg",
      "lec": "Adrenal semiology",
      "n": 61
@@ -70018,11 +69999,6 @@ SINA.lectures["semio-endo-pituitary"] = {
    "level": "application",
    "sec": "s2",
    "slides": [
-    {
-     "src": "files/slides/semio-endo-pituitary/15.jpg",
-     "lec": "Pituitary semiology",
-     "n": 15
-    },
     {
      "src": "files/slides/semio-endo-pituitary/18.jpg",
      "lec": "Pituitary semiology",

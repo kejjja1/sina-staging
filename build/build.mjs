@@ -61,6 +61,17 @@ for (const [id, L] of Object.entries(S.lectures)) {
   const re = /files\/slides\/([^/"]+)\//g; const s = JSON.stringify(L.mcqs || []); let m;
   while ((m = re.exec(s))) if (!slideSub[m[1]]) slideSub[m[1]] = lecSub[id];
 }
+/* a highlight is keyed by its question's wording: editing a question leaves its old highlight behind.
+   Report them so they get relinked (node scripts/check-highlights.js --relink) instead of silently lost. */
+{
+  const qk = (q) => { const t = (q.q || "") + "|" + (q.options || []).join("|"); let h = 5381; for (let i = 0; i < t.length; i++) h = ((h * 33) ^ t.charCodeAt(i)) >>> 0; const k = h.toString(36); return (S.qAlias && S.qAlias[k]) || k; };
+  const have = new Set();
+  Object.values(S.lectures).forEach((L) => ["mcqs", "picMcqs"].forEach((f) => (L[f] || []).forEach((q) => have.add(qk(q)))));
+  (S.papers || []).forEach((p) => (p.questions || []).forEach((q) => have.add(qk(q))));
+  (S.vbank || []).forEach((c) => (c.qs || []).forEach((q) => have.add(qk(q))));
+  const left = Object.keys(S.hl || {}).filter((k) => !have.has(k)).length;
+  if (left) console.log("note:", left, "highlights belong to no question (an edited question?). Run node scripts/check-highlights.js --relink");
+}
 let hlLeft = 0;
 for (const [k, v] of Object.entries(S.hl || {})) {
   const m = /files\/slides\/([^/]+)\//.exec(Object.keys(v)[0] || "");

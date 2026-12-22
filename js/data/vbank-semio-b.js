@@ -129,17 +129,17 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 20-year-old woman with a known heart murmur, who has missed her follow-up appointments, is admitted with shortness of breath and central retrosternal chest pain. Her oxygen saturation is 83% and she has central cyanosis. Her haemoglobin is 18 g/dl.",
   "qs": [
    {
-    "q": "How does her haemoglobin level affect how easily her cyanosis is seen?",
+    "q": "Which statement about haemoglobin and the visibility of cyanosis fits the lecture and her findings?",
     "options": [
      "Haemoglobin matters for peripheral cyanosis but not for central cyanosis",
-     "Haemoglobin does not matter, as cyanosis appears at a saturation near 70%",
+     "Haemoglobin changes the threshold in anaemia, but a high level plays no part",
      "The more haemoglobin, the higher the saturation at which cyanosis appears",
      "The more haemoglobin, the lower the saturation needed before cyanosis appears"
     ],
     "why": "The lecture states that the lower the haemoglobin, the lower the oxygen saturation must fall before cyanosis is seen. The reverse holds for her: with a high haemoglobin of 18 g/dl, cyanosis is already visible at a saturation of 83%. At 10 g/dL, by contrast, cyanosis would not appear until the saturation fell to about 70%.",
     "notes": [
      "The lecture gives the haemoglobin rule for cyanosis in general, and central cyanosis is the more serious form, not an exception.",
-     "The figure of about 70% is the lecture's example for a haemoglobin of 10 g/dL. The saturation needed depends on the haemoglobin level.",
+     "The lecture's rule runs both ways: the lower the haemoglobin, the lower the saturation needed, so a high haemoglobin lets cyanosis show at a higher saturation, as in her case at 83%.",
      "",
      "This reverses the lecture's rule. A low haemoglobin is what delays cyanosis until the saturation falls further."
     ],
@@ -230,7 +230,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-cv-lhf"
   ],
   "title": "Breathless with a normal-sized ventricle",
-  "stem": "A 53-year-old man has had two weeks of progressive breathlessness, NYHA class III. His BNP is 901 pg/mL. Echocardiography shows concentric mild left ventricular hypertrophy of 12 mm, normal-sized ventricular chambers and an ejection fraction of 60%, with enlarged atria and a restrictive filling pattern that indicates a raised filling pressure.",
+  "stem": "A 53-year-old man has had two weeks of persistent breathlessness, NYHA class III. His BNP is 901 pg/mL. Echocardiography shows concentric mild left ventricular hypertrophy of 12 mm, normal-sized ventricular chambers and an ejection fraction of 60%, with enlarged atria and a restrictive filling pattern that indicates a raised filling pressure.",
   "qs": [
    {
     "q": "Which type of left heart failure is this, and what is its primary defect?",
@@ -406,10 +406,10 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "What is his stroke volume at peak exercise, and which mechanism produced the change?",
     "options": [
-     "110 ml, from sympathetic activation emptying the ventricle more",
-     "110 ml, from the Frank-Starling mechanism filling the ventricle more",
-     "70 ml, from the Frank-Starling mechanism filling the ventricle more",
-     "70 ml, from sympathetic activation emptying the ventricle more"
+     "110 ml, from sympathetic activation",
+     "110 ml, from the Frank-Starling mechanism",
+     "70 ml, from the Frank-Starling mechanism",
+     "70 ml, from sympathetic activation"
     ],
     "why": "Stroke volume is the end-diastolic volume minus the end-systolic volume, so it rises from 70 ml to 135 minus 25, which is 110 ml. His filling did not change, so the Frank-Starling mechanism, which works through a larger end-diastolic volume, was not used. The fall in end-systolic volume from 65 to 25 ml with the same filling is the lecture's picture of sympathetic activation.",
     "notes": [
@@ -626,25 +626,20 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Over the sacrum, the lowest part of her body while she lies down",
      "Around the eyes, where loose tissue collects fluid early on",
      "Over the ankles, where gravity collects fluid even in bed",
-     "Over the arms, which the lecture lists among the commonest dependent sites"
+     "Over the front of the shins, where pitting is easiest to feel against the bone"
     ],
     "why": "Oedema in heart failure is dependent: it collects in the parts of the body that are lower than the heart. Fluid backs up to the legs when a patient stands, and to the sacrum, the lower back, when she lies down. After three weeks on her back, her sacrum is the place to press for pitting.",
     "notes": [
      "",
      "Swelling around the eyes is not the dependent oedema the lecture describes. Dependent oedema collects in parts lower than the heart.",
      "Gravity draws fluid to the legs and ankles when the patient stands. Lying on her back, her lowest part is the sacrum.",
-     "The lecture does list the arms among common dependent sites, but dependent oedema collects in the parts lower than the heart, and her arms are not her lowest part when she lies on her back."
+     "The shins are the place to test when a patient stands or sits with the legs down, as the lecture shows. Lying on her back, fluid collects in her lowest part, the sacrum."
     ],
     "slides": [
      {
       "src": "files/slides/semio-cv-rhf/16.jpg",
       "lec": "Right heart failure",
       "n": 16
-     },
-     {
-      "src": "files/slides/semio-cv-intro/21.jpg",
-      "lec": "Cardiovascular semiology: introduction",
-      "n": 21
      },
      {
       "src": "files/slides/semio-cv-rhf/15.jpg",
@@ -724,19 +719,19 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 42-year-old man, a current smoker with a ten pack-year history, has had episodes of left chest pressure with exertional onset over the past month. His brother died suddenly of a heart attack at 48. Two days ago, chest pain made him fall to his knees, with nausea, vomiting, shortness of breath and sweating, and it resolved only after 2 hours of rest. This morning the same pain came back. On arrival he is pain-free and slightly diaphoretic, with a pulse of 50, a regular rhythm, a blood pressure of 146/86 and clear lungs.",
   "qs": [
    {
-    "q": "What has most likely changed inside his coronary artery, and what does it mean?",
+    "q": "What most likely explains the change in his chest pain?",
     "options": [
-     "His artery has gone into spasm, and a heart attack may follow soon",
-     "His artery has gone into spasm, and rest will now reliably relieve it",
-     "A clot has formed on his plaque, and a heart attack may follow soon",
-     "A clot has formed on his plaque, and rest will now reliably relieve it"
+     "His plaque has grown and now narrows the artery further",
+     "His small coronary vessels have become diseased",
+     "A blood clot has formed on the surface of his plaque",
+     "A spasm of the smooth muscle has narrowed his artery"
     ],
     "why": "A month of exertional chest pressure is stable angina. His pain then changed pattern and became more severe and longer lasting, which marks unstable angina. The lecture explains unstable angina by thrombosis, a blood clot on the plaque that leaves even less room for blood flow. Unstable angina is a medical emergency because it often precedes a heart attack.",
     "notes": [
-     "Spasm causes vasospastic angina, which can come at rest and gives ST elevation. His story of exertional pain that worsened in pattern fits a clot on a plaque.",
-     "Spasm is not the lecture's mechanism for a worsening exertional pattern, and unstable angina does not respond to rest.",
+     "A plaque that narrows the artery gives stable angina, which is predictable, with a familiar pattern, and subsides with rest. His pattern changed and the pain became more severe and longer lasting, the picture of unstable angina.",
+     "The lecture shows disease of the small vessels as microvascular angina. It explains a stable exertional angina that changes pattern and worsens by a clot on the plaque, unstable angina.",
      "",
-     "A clot on the plaque is right, but unstable angina does not respond to rest or medications. His pain needed 2 hours of rest and then came back."
+     "Spasm causes vasospastic angina, which can come at any time and gives ST elevation from transmural ischaemia. The lecture explains a stable exertional angina that changes pattern and becomes more severe and longer lasting by a clot on the plaque."
     ],
     "slides": [
      {
@@ -750,6 +745,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "n": 14
      },
      {
+      "src": "files/slides/semio-cv-angina/17.jpg",
+      "lec": "Angina pectoris",
+      "n": 17
+     },
+     {
       "src": "files/slides/semio-cv-angina/18.jpg",
       "lec": "Angina pectoris",
       "n": 18
@@ -758,6 +758,16 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/semio-cv-angina/19.jpg",
       "lec": "Angina pectoris",
       "n": 19
+     },
+     {
+      "src": "files/slides/semio-cv-revision/26.jpg",
+      "lec": "Cardiovascular revision",
+      "n": 26
+     },
+     {
+      "src": "files/slides/semio-cv-revision/27.jpg",
+      "lec": "Cardiovascular revision",
+      "n": 27
      }
     ],
     "answer": 2
@@ -1418,16 +1428,16 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "By the lecture's timeline of atherosclerosis, which change in the artery wall starts the process behind his stenosis?",
     "options": [
-     "Spasm of the smooth muscle narrowing an otherwise normal artery",
-     "Rupture of the plaque with atherothrombosis inside the vessel lumen",
-     "Cell senescence with intraplaque haemorrhage and new small vessels",
-     "Endothelial injury, with less NO and more leukocyte adhesion"
+     "Endothelial to mesenchymal transition of endothelial cells",
+     "Vasoconstriction by endothelin 1 and angiotensin II",
+     "Impaired resolution of inflammation with tissue factor release",
+     "Leukocyte adhesion with impaired NO production by eNOS"
     ],
     "why": "Risk factors such as smoking act through oxidative stress and inflammation on the endothelium. The lecture places the initiation of atherosclerosis there: endothelial injury, hyperpermeability, leukocyte adhesion and impaired NO production. Leukocytes then enter the wall, foam cells form and smooth muscle cells migrate, so the plaque grows during progression, and rupture with a clot comes last.",
     "notes": [
-     "Spasm narrows the artery for a time in vasospastic angina. His 90% stenosis is a fixed plaque built by atherosclerosis.",
-     "Rupture with atherothrombosis is the last stage of the timeline, when a clot forms on the plaque. It does not start the process.",
-     "Senescence belongs to the progression stage and intraplaque haemorrhage to the rupture stage, not to the start of the process.",
+     "Senescence with endothelial to mesenchymal transition comes late on the timeline, between progression and rupture.",
+     "Vasoconstriction by endothelin 1, angiotensin II and thromboxane A2 is placed in the progression stage of the timeline, after initiation.",
+     "Impaired resolution of inflammation, with tissue factor and PAI 1, belongs to the rupture stage with atherothrombosis, the end of the timeline.",
      ""
     ],
     "slides": [
@@ -1471,15 +1481,15 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "How does nitroglycerin relieve the narrowing?",
     "options": [
-     "It makes the endothelium release acetylcholine, which relaxes the wall",
-     "It dissolves the platelet clot that is sitting on a coronary plaque",
+     "It stimulates the endothelium to make more of its own NO",
+     "It blocks platelet thromboxane A2, a vasoconstrictor linked to spasm",
      "It blocks calcium channels, which stops the smooth muscle contracting",
-     "It releases NO, which relaxes the smooth muscle of the artery wall"
+     "It supplies NO directly to the smooth muscle of the artery wall"
     ],
     "why": "The narrowing is spasm, a contraction of the smooth muscle in the coronary wall. Nitroglycerin is an exogenous NO donor: like the NO made by the endothelium, it relaxes vascular smooth muscle, so it dilates the artery. The lecture adds calcium channel blockers as a second treatment for vasospastic angina, and she was later given amlodipine.",
     "notes": [
-     "Nitroglycerin supplies NO itself, bypassing the endothelium. Acetylcholine is what the endothelium responds to, and it can narrow a diseased artery.",
-     "Her narrowing is spasm, not a clot. Antiplatelet drugs such as aspirin act on platelets, and nitroglycerin is a vasodilator.",
+     "The lecture separates NO made by the endothelium, which is endogenous, from NO donors such as nitroglycerin, which are exogenous and act on the smooth muscle without the endothelium.",
+     "The lecture links spasm to vasoconstrictors such as platelet thromboxane A2, but nitroglycerin does not block them. It is a vasodilator that acts as an exogenous NO donor.",
      "Calcium channel blockers are a separate drug class that the lecture adds for vasospastic angina. Nitroglycerin works as an NO donor.",
      ""
     ],
@@ -1493,6 +1503,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/semio-cv-revision/27.jpg",
       "lec": "Cardiovascular revision",
       "n": 27
+     },
+     {
+      "src": "files/slides/semio-cv-revision/26.jpg",
+      "lec": "Cardiovascular revision",
+      "n": 26
      },
      {
       "src": "files/slides/semio-cv-angina/27.jpg",

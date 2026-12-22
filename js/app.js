@@ -4208,22 +4208,25 @@
       all.forEach(function (c) { var e = x.vb[c.id]; if (e) { done++; first += e[0]; } });   /* each case once, even a mixed one listed under two subjects */
       subs.forEach(function (sid) {
         var cs = bySub[sid], d = 0, r = 0; cs.forEach(function (c) { var e = x.vb[c.id]; if (e) { d++; r += e[0]; } });
-        rows += '<label class="cb-sub"><input type="checkbox" value="' + sid + '"' + (pick.indexOf(sid) > -1 ? " checked" : "") + '><span class="cb-sn">' + esc((subjectById(sid) || {}).name || sid) + '</span><span class="cb-sm">' + d + " of " + cs.length + " done" + (d ? " · " + Math.round(r / d * 100) + "% right" : "") + "</span></label>";
+        rows += '<label class="cb-sub"><input type="checkbox" value="' + sid + '"' + (pick.indexOf(sid) > -1 ? " checked" : "") + '><span class="cb-sn">' + esc((subjectById(sid) || {}).name || sid) + '</span><span class="cb-sm">' + d + " of " + cs.length + " done" + (d ? " · " + Math.round(r / d * 100) + "% right" : "") + '</span><span class="cb-bar" aria-hidden="true"><i style="width:' + Math.round(d / cs.length * 100) + '%"></i></span></label>';
       });
       var cnt = { unseen: 0, wrong: 0, marked: 0, all: 0 };
       all.forEach(function (c) { if (!vbSubs(c).some(function (y) { return pick.indexOf(y) > -1; })) return; var k = kind(c, x); for (var f in cnt) if (k[f]) cnt[f]++; });
       var fl = [["unseen", "Unseen"], ["wrong", "Incorrect"], ["marked", "Marked"], ["all", "All"]].map(function (f) {
         return '<button type="button" class="cb-f" data-f="' + f[0] + '" aria-pressed="' + (filt.indexOf(f[0]) > -1) + '">' + f[1] + ' <span>' + cnt[f[0]] + "</span></button>"; }).join("");
       var n = pool().length, go = Math.min(n, size);
-      setView('<div class="wrap narrow cb"><p class="crumbs"><a href="#/">Home</a> / Case bank</p><h1>Case bank</h1>' +
-        '<p class="meta">' + all.length + " cases, one question each. " + done + " done" + (done ? ", " + Math.round(first / done * 100) + "% right the first time" : "") + "." + "</p>" +
-        '<section class="cb-box"><h2>Subjects</h2><div class="cb-subs">' + rows + '</div><button type="button" class="pq-link" id="cb-allsub">' + (pick.length === subs.length ? "Clear all" : "Pick all subjects (random mix)") + "</button></section>" +
-        '<section class="cb-box"><h2>Cases</h2><div class="cb-fs" role="group" aria-label="Which cases">' + fl + "</div></section>" +
-        '<section class="cb-box"><h2>Mode</h2>' + seg("mode", [["tutor", "Tutor: answer after each case"], ["exam", "Exam: answers at the end"]], mode) +
-        seg("timed", [["untimed", "Untimed"], ["timed", "Timed: 90 s a case"]], timed) +
-        '<h2>Block size</h2>' + seg("size", [["10", "10"], ["20", "20"], ["40", "40"]], size) + "</section>" +
-        '<button type="button" class="btn primary cb-go" id="cb-go"' + (go ? "" : " disabled") + ">" + (go ? "Start " + go + " case" + (go > 1 ? "s" : "") : pick.length ? "No case matches these choices" : "Pick a subject first") + "</button>" +
-        '<p class="src">Marked cases are the ones you tick with Mark during a block.</p></div>', "Case bank");
+      var pct = Math.round(done / all.length * 100), modeTxt = (mode === "tutor" ? "Tutor" : "Exam") + " · " + (timed === "timed" ? "90 s a case" : "Untimed");
+      setView('<div class="wrap cb"><p class="crumbs"><a href="#/">Home</a> / Case bank</p>' +
+        '<header class="cb-head"><h1>Case bank</h1><p class="lede">Short clinical cases, one question each, from all five S3 subjects.</p>' +
+        '<div class="cb-prog"><div class="cb-prog-t"><span><b>' + done + "</b> of " + all.length + " cases done</span>" + (done ? "<span><b>" + Math.round(first / done * 100) + "%</b> right the first time</span>" : "") + '</div><span class="cb-bar big" aria-hidden="true"><i style="width:' + pct + '%"></i></span></div></header>' +
+        '<section class="cb-box"><div class="cb-h"><h2>Subjects</h2><button type="button" class="pq-link" id="cb-allsub">' + (pick.length === subs.length ? "Clear all" : "Pick all") + '</button></div><div class="cb-subs">' + rows + "</div></section>" +
+        '<section class="cb-box cb-set"><h2>Your block</h2>' +
+        '<div class="cb-row"><span class="cb-l">Cases</span><div class="cb-fs" role="group" aria-label="Which cases">' + fl + "</div></div>" +
+        '<div class="cb-row"><span class="cb-l">Mode</span>' + seg("mode", [["tutor", "Tutor: answer after each case"], ["exam", "Exam: answers at the end"]], mode) + "</div>" +
+        '<div class="cb-row"><span class="cb-l">Timer</span>' + seg("timed", [["untimed", "Untimed"], ["timed", "Timed: 90 s a case"]], timed) + "</div>" +
+        '<div class="cb-row"><span class="cb-l">Block size</span>' + seg("size", [["10", "10"], ["20", "20"], ["40", "40"]], size) + "</div>" +
+        '<p class="src">Marked cases are the ones you tick with Mark during a block.</p></section>' +
+        '<div class="cb-go-bar"><span class="cb-sum">' + (go ? go + " case" + (go > 1 ? "s" : "") + " · " + modeTxt : n ? "" : "No case matches these choices") + '</span><button type="button" class="btn primary cb-go" id="cb-go"' + (go ? "" : " disabled") + ">" + (go ? "Start block" : pick.length ? "Change your choices" : "Pick a subject first") + "</button></div></div>", "Case bank");
       var root = document.querySelector(".cb");
       root.querySelectorAll(".cb-sub input").forEach(function (b) { b.onchange = function () { pick = [].filter.call(root.querySelectorAll(".cb-sub input"), function (y) { return y.checked; }).map(function (y) { return y.value; }); save(); draw(); }; });
       root.querySelector("#cb-allsub").onclick = function () { pick = pick.length === subs.length ? [] : subs.slice(); save(); draw(); };

@@ -547,14 +547,14 @@ SINA.vbank = (SINA.vbank || []).concat([
     "options": [
      "His haemoglobin has fallen, so each litre of arterial blood carries less oxygen to tissues",
      "Extraction fails, as flow is badly distributed and his cells cannot use the oxygen they get",
-     "His cardiac output has fallen, so his cells take more oxygen out of each litre of blood",
+     "His arterioles constrict and raise SVR, so flow stays high and oxygen is left over in the veins",
      "His fever shifts the dissociation curve left, so haemoglobin keeps its oxygen in tissues"
     ],
     "why": "Fever, a warm skin, a bounding pulse and low pressure in a patient with pneumonia are septic shock, a distributive shock. The lecture explains that in septic shock extraction fails: flow is badly distributed and cells cannot use the O2, so venous saturation may be normal or high despite shock. The raised lactate shows the cells are still starving. In the other shocks, low flow makes tissues extract more and venous saturation falls.",
     "notes": [
      "A fall in haemoglobin lowers arterial oxygen content and delivery, which would push venous saturation down, not up.",
      "",
-     "A fall in flow makes tissues extract more oxygen, which lowers venous saturation. That is the pattern of hypovolaemic, cardiogenic and obstructive shock, and in septic shock CO is often high.",
+     "In distributive shock SVR falls, the only shock with a low SVR on the lecture table. High venous saturation here comes from failed extraction, not from constricted vessels.",
      "Fever shifts the curve to the right, so haemoglobin releases oxygen more easily in the tissues. A left shift is caused by alkalosis, cold and CO."
     ],
     "slides": [
@@ -1405,19 +1405,19 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 30-year-old man loses a large volume of blood from a deep leg wound and his arterial pressure falls. His renal perfusion pressure falls with it.",
   "qs": [
    {
-    "q": "How does his juxtaglomerular apparatus respond, and what happens to his excretion of sodium and water?",
+    "q": "His kidneys go on to retain sodium and water. How does his juxtaglomerular apparatus start this response?",
     "options": [
-     "Less NaCl reaches the macula densa, renin falls and he excretes more sodium and water",
-     "Less NaCl reaches the macula densa, renin rises and he excretes less sodium and water",
-     "More NaCl reaches the macula densa, renin falls and he excretes less sodium and water",
-     "More NaCl reaches the macula densa, renin rises and he excretes more sodium and water"
+     "More NaCl reaches the macula densa, which signals the granular cells to release renin",
+     "Less NaCl reaches the macula densa, which signals the granular cells to release renin",
+     "More NaCl reaches the granular cells, which signal the macula densa to release renin",
+     "Less NaCl reaches the granular cells, which signal the macula densa to release renin"
     ],
     "why": "A fall in renal perfusion pressure lowers the single nephron GFR and the filtered load of NaCl, so less reaches NKCC2 in the macula densa, which signals the granular cells to release renin. Sympathetic activity adds to the renin release. Angiotensin II constricts the renal arterioles and, with aldosterone and ADH, raises tubular reabsorption, so sodium and water excretion falls. The lecture uses haemorrhage as the model of prerenal AKI.",
     "notes": [
-     "Less NaCl at the macula densa is right, but it signals the granular cells to release more renin, not less, and the kidney then retains sodium and water.",
+     "The macula densa and the granular cells have the right roles, but the signal is the reverse. A fall in perfusion pressure lowers the single nephron GFR and the filtered load, so less NaCl, not more, reaches NKCC2 in the macula densa, as slide 17 says.",
      "",
-     "Low perfusion delivers less NaCl, not more, and the renin rises. The kidney retains salt and water, which is the right end result but for the wrong reason.",
-     "A fall in perfusion pressure lowers the filtered load, so less NaCl reaches the macula densa. Volume contraction ends with less sodium and water excretion."
+     "Both parts are wrong. A fall in perfusion pressure delivers less NaCl, and slide 15 has the macula densa sense it and the granular cells release renin.",
+     "Less NaCl is right, but the roles are reversed. The macula densa senses the NaCl through NKCC2, and the granular cells release renin, as slide 15 says."
     ],
     "slides": [
      {

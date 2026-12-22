@@ -6,6 +6,12 @@ SINA.midNote = {"anat3": "<strong>Neuroanatomy</strong>: Prof. Fliyou said the m
 
 /* Slides with a mistake from the lecture itself: shown above the slide wherever a question links it. */
 SINA.slideErr = {
+ "files/slides/biochem-preanalytical/49.jpg": "the citrate tube for haemostasis takes 1 volume of citrate for 9 volumes of blood. The 1 to 4 ratio is the tube used for the sedimentation rate.",
+ "files/slides/biochem-steroids/37.jpg": "Note: estrone is the main estrogen after the menopause, but it is not 99% of it. Estradiol is still made in smaller amounts.",
+ "files/slides/biochem-thyroid/23.jpg": "thyroid hormones add adrenergic receptors mainly in the heart, which raises the pulse and the systolic pressure. In the blood vessels they cause dilation, not a rise in receptors.",
+ "files/slides/biochem-calcium/19.jpg": "Note: thyroid hormones increase bone turnover, which is right. Excess thyroid hormone does not increase calcium absorption from the gut. PTH and calcitriol fall, so absorption falls and more calcium is lost in the stool and urine.",
+ "files/slides/biochem-tutorial-3/18.jpg": "aromatase works mainly in fat and other peripheral tissues, and in the ovary before the menopause. The adrenal gland supplies the androgens that aromatase converts, it is not where the drug acts.",
+ "files/slides/biochem-steroids/58.jpg": "MSH stands for melanocyte stimulating hormone. Melanostatin is a different peptide that inhibits MSH release.",
  "files/slides/semio-endo-parathyroid/21.jpg": "Note: The diagram shows how PTH normally acts, which ends in a higher calcium and a lower phosphorus. In secondary hyperparathyroidism from end stage kidney disease the phosphorus is high and the calcium low or normal, and in vitamin D deficiency the calcium is low or normal.",
  "files/slides/pathanat-carcinogenesis/24.jpg": "the pairs are the other way round. E6 binds p53 and E7 binds Rb.",
  "files/slides/immuno1-cells/29.jpg": "the labels in brackets are swapped. CD4 T cells are restricted by class II MHC and CD8 T cells by class I MHC, as the main text says.",

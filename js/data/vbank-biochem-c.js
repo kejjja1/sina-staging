@@ -110,7 +110,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Pulmonary Hypertension and Hypocholesterolemia Secondary to Thyrotoxicosis",
    "j": "Shyamali NLA, Ponnamperuma C. Case Reports in Endocrinology, 2020",
    "pub": "Case Reports in Endocrinology, 2020",
-   "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7683135/"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7683135/"
   },
   "dx": "Graves thyrotoxicosis with pulmonary hypertension and acquired hypocholesterolaemia. Her lipids returned to normal six months after treatment. The pulmonary hypertension is beyond the course."
  },
@@ -191,17 +191,17 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A centrally obese 46-year-old man was found to have type 2 diabetes, with a blood pressure of 160/98 mmHg. Five years later, on treatment, his lipid profile shows total cholesterol 5.4 mmol/L, HDL cholesterol 0.9 mmol/L and triglycerides 4.4 mmol/L. His doctor wants to know whether his LDL cholesterol is at target.",
   "qs": [
    {
-    "q": "How should his LDL cholesterol be obtained, and against which threshold should it be judged?",
+    "q": "According to the course, how should his LDL cholesterol be obtained, and against which threshold should it be judged?",
     "options": [
      "Measured on an analyser, then judged against a threshold of 2.6 mmol/L",
      "Calculated with Friedewald, then judged against a threshold of 2.6 mmol/L",
      "Calculated with Friedewald, then judged against a threshold of 4 mmol/L",
      "Measured on an analyser, then judged against a threshold of 4 mmol/L"
     ],
-    "why": "The Friedewald formula, LDL = TC minus HDL minus TG/2.2 in mmol/l, can be used only when triglycerides are below 4 mmol/l. His are 4.4 mmol/L, so his LDL must be measured on an analyser or estimated with Planella's formula. He has several of the lecture's cardiovascular risk factors: type II diabetes, high blood pressure and an HDL below 1 mmol/l, so his LDL threshold is below 2.6 mmol/l, not 4. The report gives an LDL of 2.5 mmol/L, which is exactly what Friedewald gives from his values, so it should not be trusted as it stands.",
+    "why": "The Friedewald formula, LDL = TC minus HDL minus TG/2.2 in mmol/l, can be used only when triglycerides are below 4 mmol/l. His are 4.4 mmol/L, so his LDL must be measured on an analyser or estimated with Planella's formula. He has several of the lecture's cardiovascular risk factors: type II diabetes, high blood pressure and an HDL below 1 mmol/l, so his LDL threshold is below 2.6 mmol/l, not 4. The original Friedewald limit, 400 mg/dL or about 4.5 mmol/L, is higher than the course's, which is beyond the course. The report gives an LDL of 2.5 mmol/L, which is exactly what Friedewald gives from his values, so by the course rule it should be confirmed by a direct measurement.",
     "notes": [
      "",
-     "The target is right, but his triglycerides of 4.4 mmol/L are above the 4 mmol/l limit of the Friedewald formula.",
+     "The target is right, but his triglycerides of 4.4 mmol/L are above the 4 mmol/l limit the course sets for the Friedewald formula. The original Friedewald limit, 400 mg/dL or about 4.5 mmol/L, is higher, which is beyond the course.",
      "His triglycerides are above the Friedewald limit of 4 mmol/l, and his risk factors set his threshold at 2.6 mmol/l, not 4.",
      "Measuring is right, but he has risk factors, diabetes, high blood pressure and an HDL below 1 mmol/l, so his threshold is 2.6 mmol/l."
     ],
@@ -282,7 +282,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "biochem-lipids"
   ],
   "title": "A lipid profile on the ward",
-  "stem": "A 56-year-old man is admitted with an acute myocardial infarction. On the second day, after a 12 hour fast and 15 minutes of rest, blood is drawn into a dry tube without haemolysis for a lipid profile. His total cholesterol comes back lower than at a check-up the year before.",
+  "stem": "A 56-year-old man is admitted with an acute myocardial infarction. On the second day, after a 12 hour fast and 15 minutes of rest, blood is drawn into a dry tube without haemolysis for a lipid profile.",
   "qs": [
    {
     "q": "What should the laboratory advise about this lipid profile?",
@@ -292,7 +292,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Repeat it on a heparinized tube, as a dry tube distorts the lipid values",
      "Repeat it 3 to 4 months after the infarction, as acute illness alters it"
     ],
-    "why": "The lecture asks for the sample to be taken far from an acute condition likely to modify it, such as an infarction, and says to wait 3 to 4 months after a heart attack. His fast, his rest, his tube and the absence of haemolysis all meet the sampling rules, so the timing is the only fault. A profile drawn this early can mislead, which fits his cholesterol coming back lower than the year before.",
+    "why": "The lecture asks for the sample to be taken far from an acute condition likely to modify it, such as an infarction, and says to wait 3 to 4 months after a heart attack. His fast, his rest, his tube and the absence of haemolysis all meet the sampling rules, so the timing is the only fault. A profile drawn this early can mislead.",
     "notes": [
      "Fasting and rest are met, but the lecture also asks for sampling far from an acute condition such as an infarction.",
      "The lecture asks for a fast of at least 12 hours, which he had.",
@@ -699,7 +699,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "biochem-water"
   ],
   "title": "A low sodium at a diabetes check-up",
-  "stem": "A 15-year-old girl with poorly controlled type 2 diabetes, fatty liver and metabolic syndrome attends her clinic with right-sided abdominal pain and constipation. Her capillary sample looks clogged with severely turbid content. On a repeat sample the same day her sodium is 118 mmol/L and her glucose 13.7 mmol/L, while her measured osmolality is 303 mmol/kg.",
+  "stem": "A 15-year-old girl with poorly controlled type 2 diabetes, fatty liver and metabolic syndrome attends her diabetes clinic for a routine check-up and reports right-sided abdominal pain and constipation. Her capillary sample looks clogged with severely turbid content. That day her sodium is 116 mmol/L, her glucose 22.1 mmol/L and her measured osmolality 303 mmol/kg.",
   "qs": [
    {
     "q": "Which explanation best fits her sodium result?",
@@ -709,7 +709,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "A true low sodium, from sodium lost through her gut or her kidneys",
      "A true low sodium, from water held back by an excess of ADH"
     ],
-    "why": "Natraemia normally reflects osmolality, yet her measured osmolality is not low, so a sodium of 118 does not fit a real fall. The lecture lists hypertriglyceridaemia, with a lactescent serum, among the interferences that can give a false hyponatraemia, and her triglycerides were 100.1 mmol/L. A direct electrode on the blood gas analyser read 134 mmol/L. How the fat causes the error is beyond the course.",
+    "why": "Natraemia normally reflects osmolality, yet her measured osmolality is not low, so a sodium of 116 does not fit a real fall. The authors put the slight rise in her osmolality down to her high glucose and mild ketonaemia. The lecture lists hypertriglyceridaemia, with a lactescent serum, among the interferences that can give a false hyponatraemia, and her triglycerides were 100.1 mmol/L. On admission a direct electrode on the blood gas analyser read 134 mmol/L. How the fat causes the error is beyond the course.",
     "notes": [
      "",
      "The lecture links haemolysis to the release of potassium from cells, not to a false low sodium.",
@@ -864,8 +864,8 @@ SINA.vbank = (SINA.vbank || []).concat([
   "lecs": [
    "biochem-water"
   ],
-  "title": "Thirsty and tired at ten",
-  "stem": "A 10-year-old girl with no past history and no family history of diabetes has fatigue, polydipsia and polyuria, with a fruity breath odour and lethargy. Her sodium is 159 mmol/L, potassium 4.5 mmol/L, chloride 115 mmol/L and glucose 1070 mg/dL, with an osmolality of 418 mOsm/kg.",
+  "title": "A very high glucose at ten",
+  "stem": "A 10-year-old girl with no past history and no family history of diabetes has fatigue, with a fruity breath odour and lethargy. Her sodium is 159 mmol/L, potassium 4.5 mmol/L, chloride 115 mmol/L and glucose 1070 mg/dL, with an osmolality of 418 mOsm/kg.",
   "qs": [
    {
     "q": "Which mechanism does the course offer for her high sodium?",
@@ -875,7 +875,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Sodium gained beyond water, as her high glucose makes her kidneys hold back sodium",
      "Sodium and water held back by aldosterone, as her glucose lowers her blood volume"
     ],
-    "why": "Among the water causes of hypernatraemia, the lecture lists water loss of renal origin, with hyperglycaemia as one example. Her glucose of 1070 mg/dL is very high, and she has polyuria and polydipsia, so her kidneys are losing water. Glucose itself also counts in the calculated osmolality, alongside sodium and urea, which helps explain her osmolality of 418.",
+    "why": "Among the water causes of hypernatraemia, the lecture lists water loss of renal origin, with hyperglycaemia as one example. Her glucose of 1070 mg/dL is very high, and her kidneys are losing water. How glucose in the urine drags water out with it is beyond the course. Glucose itself also counts in the calculated osmolality, alongside sodium and urea, which helps explain her osmolality of 418.",
     "notes": [
      "Water moves from the less concentrated medium to the more concentrated one. Glucose counts in plasma osmolality, so her high glucose pulls water out of her cells, not into them.",
      "",
@@ -981,18 +981,18 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 14-month-old girl has had three weeks of watery, non-bloody diarrhoea, and she is lethargic, with sunken eyes and dry mucous membranes. At the regional hospital her plasma sodium is 138 mmol/L, reference 136 to 145, and her urea of 11.8 mmol/L and creatinine of 50.4 µmol/L are both raised.",
   "qs": [
    {
-    "q": "Why is her sodium within its range despite her losses, and what does that make her dehydration?",
+    "q": "How does the course classify her hydration disorder, and what has she lost?",
     "options": [
-     "She lost water in excess of sodium, and her cells gave water up, an intracellular dehydration",
-     "She lost pure water, as in a lack of ADH, and her cells shrank, an intracellular dehydration",
-     "She lost sodium in excess of water, and water entered her cells, an intracellular hyperhydration",
-     "She lost water and sodium together, in proportion, so it is an extracellular dehydration"
+     "Intracellular dehydration, from a loss of water and sodium together",
+     "Extracellular dehydration, from a loss of water in excess of sodium",
+     "Intracellular dehydration, from a loss of water in excess of sodium",
+     "Extracellular dehydration, from a loss of water and sodium together"
     ],
-    "why": "Diarrhoea is the lecture's example of extracellular dehydration of digestive origin, a loss of isotonic fluid, water and sodium together. Because water and sodium leave in proportion, her sodium stays within its range of 136 to 145, while her sunken eyes, dry mucosa and raised urea show the lost volume. A loss of water in excess of sodium would have raised her sodium.",
+    "why": "Diarrhoea is the lecture's example of extracellular dehydration of digestive origin, a loss of isotonic fluid, water and sodium together. Because water and sodium leave together, her sodium stays within its range of 136 to 145, while her sunken eyes, dry mucosa and raised urea show the lost volume. The lecture also lists intestinal water loss among the causes of hypernatraemia, but a loss of water in excess of sodium would have raised her sodium.",
     "notes": [
-     "A water loss in excess of sodium, here intestinal, causes hypernatraemia. Her sodium of 138 mmol/L is normal.",
-     "A lack of ADH, as in diabetes insipidus, is a renal loss of free water that raises sodium. Her sodium is normal and her losses are digestive.",
-     "Losing sodium in excess of water lowers sodium and plasma osmolarity. Her sodium of 138 mmol/L is normal.",
+     "A loss of water and sodium together is a loss of isotonic fluid, which the lecture classes as extracellular dehydration. Intracellular dehydration comes from a water deficit in the plasma.",
+     "The lecture links extracellular dehydration to a loss of isotonic fluid. A loss of water in excess of sodium causes hypernatraemia, and her sodium of 138 mmol/L is normal.",
+     "A water deficit in the plasma does give intracellular dehydration, but it raises sodium, and her sodium of 138 mmol/L is normal. Her loss is of isotonic fluid.",
      ""
     ],
     "slides": [
@@ -1086,7 +1086,7 @@ SINA.vbank = (SINA.vbank || []).concat([
   "lecs": [
    "biochem-acid-base"
   ],
-  "title": "A toddler with diarrhoea and a chloride of 119",
+  "title": "Three weeks of diarrhoea at fourteen months",
   "stem": "A 14-month-old girl with three weeks of watery diarrhoea is admitted to a referral hospital. Her venous blood gas shows a pH of 7.29, reference 7.35 to 7.43, a pCO2 of 3.53 kPa and a bicarbonate of 12.6 mmol/L, reference 22.0 to 29.0. Her sodium is 142 mmol/L, potassium 3.4 mmol/L, chloride 119 mmol/L, reference 98 to 106, and lactate 1.0 mmol/L.",
   "qs": [
    {

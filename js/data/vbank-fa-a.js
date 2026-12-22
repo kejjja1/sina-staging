@@ -6,23 +6,23 @@ SINA.vbank = (SINA.vbank || []).concat([
   "lecs": [
    "fa-protection"
   ],
-  "title": "A steak dinner that went wrong",
-  "stem": "An 84-year-old man shows signs of choking while eating a large piece of steak, about 10 cm long, at a restaurant. A bystander gives him abdominal thrusts several times without success, and his family later say more than ten thrusts were given while he was seated. When the ambulance crew arrives he is unresponsive, apnoeic and pulseless.",
+  "title": "A restaurant meal that went wrong",
+  "stem": "An 84-year-old man shows signs of choking while eating at a restaurant. A bystander gives him abdominal thrusts several times without success, and his family later say more than ten thrusts were given while he was seated. When the ambulance crew arrives he is unresponsive.",
   "qs": [
    {
     "q": "Once a choking victim like him becomes unconscious, what does the lecture tell the rescuer to do?",
     "options": [
-     "Keep giving abdominal thrusts with him seated until the steak comes out",
+     "Keep giving abdominal thrusts with him seated until the food comes out",
      "Lay him down and start CPR, as a blocked airway ends in hypoxic arrest",
-     "Sweep deep into his throat with two fingers to hook out the hidden steak",
-     "Turn him into the recovery position so the steak can drain from his mouth"
+     "Sweep deep into his throat with two fingers to hook out the hidden food",
+     "Turn him into the recovery position so the food can drain from his mouth"
     ],
-    "why": "The lecture splits choking by severity: an ineffective cough means severe obstruction, treated with back blows and abdominal thrusts while the victim is conscious, and with CPR once he is unconscious. Failure to relieve a complete obstruction leads to hypoxia-induced cardiac arrest, which is where this man ended up. In the report, CPR by the crew brought back a pulse after two minutes.",
+    "why": "The lecture splits choking by severity: an ineffective cough means severe obstruction, treated with back blows and abdominal thrusts while the victim is conscious, and with CPR once he is unconscious. Failure to relieve a complete obstruction leads to hypoxia-induced cardiac arrest, which is where this man ended up. In the report the crew found him unresponsive, apnoeic and pulseless, and CPR brought back a pulse after two minutes.",
     "notes": [
      "Abdominal thrusts are for the conscious victim with a severe obstruction. The lecture's algorithm switches to CPR once he is unconscious.",
      "",
      "The lecture sweeps only visible material, with care not to force it deeper. A blind deep sweep can push the food farther in.",
-     "The recovery position is for an unconscious victim who is still breathing adequately. He is not breathing, so it would leave him without circulation or air."
+     "The recovery position is for an unconscious victim who is still breathing adequately. The lecture's choking algorithm sends the unconscious victim with a severe obstruction straight to CPR."
     ],
     "slides": [
      {
@@ -126,7 +126,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "fa-protection"
   ],
   "title": "A dental bridge slips while eating",
-  "stem": "An 83-year-old woman with Alzheimer disease lives in a long-term care hospital. Her dental bridge dislodges while she is eating, and a doctor at the facility tries to remove it and fails. She is not cyanotic and has no dyspnoea, no stridor and no suprasternal retraction. She can communicate in whispers, and her SpO2 is 95%.",
+  "stem": "An 83-year-old woman with Alzheimer disease lives in a long-term care hospital. Her dental bridge dislodges while she is eating, and a doctor at the facility tries to remove it and fails. She is not cyanotic, does not complain of dyspnoea, and has no stridor or suprasternal retraction. She can communicate in whispers, and her SpO2 is 95%.",
   "qs": [
    {
     "q": "How does the lecture classify her airway obstruction, and what should the first aider do while help is coming?",
@@ -182,7 +182,7 @@ SINA.vbank = (SINA.vbank || []).concat([
   "lecs": [
    "fa-protection"
   ],
-  "title": "Thrown from a motorcycle",
+  "title": "A high-speed motorcycle crash",
   "stem": "A 31-year-old man is brought in after a high-speed motorcycle collision. He is tachycardic and hypotensive, with a Glasgow Coma Scale score of 11.",
   "qs": [
    {
@@ -333,7 +333,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "fa-cardiac-arrest"
   ],
   "title": "Gasping on New Year's night",
-  "stem": "At about 01:48 on New Year's night, a 49-year-old man at home says he can no longer feel his heartbeat, then loses consciousness in a doorway. His wife reports that his breathing stopped at once, with no other sign of life. She calls the emergency number and starts chest compressions. For most of the next 26 minutes he gasps and moans between her compressions.",
+  "stem": "At about 01:48 on New Year's night, a 49-year-old man at home says he can no longer feel his heartbeat, then loses consciousness in front of his wife. His wife reports that his breathing stopped at once, with no other sign of life. She calls the emergency number and starts chest compressions. For most of the next 26 minutes he gasps and moans between her compressions.",
   "qs": [
    {
     "q": "How should she interpret the gasping, and what should she do?",
@@ -381,7 +381,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "pub": "the Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine, 2010",
    "u": "https://sjtrem.biomedcentral.com/articles/10.1186/1757-7241-18-19"
   },
-  "dx": "Ventricular fibrillation from an ST elevation myocardial infarction. His wife gave 26 minutes of dispatcher-guided compression-only CPR, then family gave standard CPR until the ambulance arrived. After four shocks, circulation returned at 49 minutes and he recovered without apparent brain damage."
+  "dx": "Ventricular fibrillation from an ST elevation myocardial infarction. His wife, helped for a time by his mother-in-law, gave 26 minutes of dispatcher-guided compression-only CPR, then family gave standard CPR until the ambulance arrived. After four shocks, circulation returned at 49 minutes and he recovered without apparent brain damage."
  },
  {
   "id": "fa-v-mountain-wife",
@@ -400,7 +400,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Compress at 60 to 80 a minute, so that she can keep going until the crew arrives",
      "Wait for the dispatcher to confirm cardiac arrest before she starts touching him"
     ],
-    "why": "An unresponsive person with absent or abnormal breathing is in cardiac arrest, so CPR starts at once. The lecture gives 30 compressions to 2 breaths for those trained to give breaths, and continuous chest compressions for anyone unable or unwilling to ventilate, at 100 to 120 a minute with as few interruptions as possible. In the report she gave 26 minutes of compression-only CPR guided by the dispatcher, and he recovered without apparent brain damage.",
+    "why": "An unresponsive person with absent or abnormal breathing is in cardiac arrest, so CPR starts at once. The lecture gives 30 compressions to 2 breaths for those trained to give breaths, and continuous chest compressions for anyone unable or unwilling to ventilate, at 100 to 120 a minute with as few interruptions as possible. In the report she and, for a time, his mother-in-law gave 26 minutes of compression-only CPR guided by the dispatcher, and he recovered without apparent brain damage.",
     "notes": [
      "The lecture asks for as few interruptions as possible. Continuous compressions have no pauses for breathing checks.",
      "",
@@ -433,7 +433,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "pub": "the Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine, 2010",
    "u": "https://sjtrem.biomedcentral.com/articles/10.1186/1757-7241-18-19"
   },
-  "dx": "Ventricular fibrillation from an ST elevation myocardial infarction. His wife gave 26 minutes of dispatcher-guided compression-only CPR, then family gave standard CPR until the ambulance arrived. After four shocks, circulation returned at 49 minutes and he recovered without apparent brain damage."
+  "dx": "Ventricular fibrillation from an ST elevation myocardial infarction. His wife, helped for a time by his mother-in-law, gave 26 minutes of dispatcher-guided compression-only CPR, then family gave standard CPR until the ambulance arrived. After four shocks, circulation returned at 49 minutes and he recovered without apparent brain damage."
  },
  {
   "id": "fa-v-basketball-shock",
@@ -602,58 +602,6 @@ SINA.vbank = (SINA.vbank || []).concat([
   "dx": "Long QT syndrome type 1, first misdiagnosed as epilepsy. Her event monitor recorded six minutes of polymorphic ventricular tachycardia during the witnessed seizure, and she received an implantable defibrillator. Long QT syndrome is beyond the course."
  },
  {
-  "id": "fa-v-grocery-collapse",
-  "subject": "firstaid",
-  "lecs": [
-   "fa-cardiac-arrest"
-  ],
-  "title": "Collapse in a grocery store",
-  "stem": "A 48-year-old man collapses in a grocery store. His family say he had been choking on food just before. He has controlled hypertension, does not smoke, and has no family history of sudden cardiac arrest. The emergency team finds him pulseless, with pulseless electrical activity on the monitor.",
-  "qs": [
-   {
-    "q": "Which group of causes does the lecture place his arrest in?",
-    "options": [
-     "A non-cardiac respiratory cause, with hypoxia from obstruction of the airway",
-     "A cardiac cause, from an inherited cardiomyopathy setting off an arrhythmia",
-     "A cardiac cause, from coronary artery disease linked to his hypertension",
-     "A non-cardiac traumatic cause, from a head injury as he fell to the floor"
-    ],
-    "why": "The lecture lists non-cardiac causes of sudden cardiac arrest: traumatic, toxic and respiratory. The protection lecture explains the link: failure to relieve a complete airway obstruction leads to hypoxia-induced cardiac arrest. Bronchoscopy found a piece of meat and bone in his left main bronchus.",
-    "notes": [
-     "",
-     "Inherited cardiomyopathies and channelopathies are the commonest causes in people aged 35 or under. He is 48 and has no family history of sudden arrest.",
-     "Coronary artery disease is the most common cause in the elderly. At 48, with choking just before he collapsed, his airway is the better explanation.",
-     "Trauma is one of the lecture's non-cardiac causes, but his story begins with choking, before any fall. A head injury from falling would follow the collapse, not cause it."
-    ],
-    "slides": [
-     {
-      "src": "files/slides/fa-cardiac-arrest/06.jpg",
-      "lec": "Cardiac arrest",
-      "n": 6
-     },
-     {
-      "src": "files/slides/fa-protection/38.jpg",
-      "lec": "Protection and alert",
-      "n": 38
-     },
-     {
-      "src": "files/slides/fa-cardiac-arrest/02.jpg",
-      "lec": "Cardiac arrest",
-      "n": 2
-     }
-    ],
-    "answer": 0
-   }
-  ],
-  "source": {
-   "t": "Early Recognition of Foreign Body Aspiration as the Cause of Cardiac Arrest",
-   "j": "Kashif M et al. Case Reports in Critical Care, 2016",
-   "pub": "Case Reports in Critical Care, 2016",
-   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4781940"
-  },
-  "dx": "Cardiac arrest from foreign body aspiration: bronchoscopy removed a piece of meat and bone from the left main bronchus. He made a full neurological recovery and went home after 15 days."
- },
- {
   "id": "fa-v-soft-bed",
   "subject": "firstaid",
   "lecs": [
@@ -804,7 +752,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "fa-protection"
   ],
   "title": "Thrusts that do not work",
-  "stem": "An 84-year-old man shows signs of choking while eating a large piece of steak, about 10 cm long, at a restaurant. He cannot stand, so a bystander gives him abdominal thrusts while he is seated. Several attempts fail to dislodge the steak, and his family later say more than ten thrusts were given.",
+  "stem": "An 84-year-old man shows signs of choking while eating at a restaurant. He cannot stand, so a bystander gives him abdominal thrusts while he is seated. Several attempts fail to dislodge the food, and his family later say more than ten thrusts were given.",
   "qs": [
    {
     "q": "Suppose that, while he is still conscious and the thrusts are failing, his cough is ineffective. What does the lecture's choking algorithm have the rescuer do?",
@@ -814,7 +762,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Stop the thrusts and sweep deep into his throat with two fingers to hook the food out",
      "Alternate five back blows with five abdominal thrusts until the object comes out"
     ],
-    "why": "An ineffective cough marks a severe obstruction, and he is still conscious. For that, the lecture's algorithm gives 5 back blows and 5 abdominal thrusts, and the back blows go between the shoulder blades, more effective with the victim bent forward. Current guidance gives the same cycle of up to 5 back blows and up to 5 abdominal thrusts. In the report he became unresponsive, apnoeic and pulseless before the ambulance arrived.",
+    "why": "An ineffective cough marks a severe obstruction, and he is still conscious. For that, the lecture's algorithm gives 5 back blows and 5 abdominal thrusts, and the back blows go between the shoulder blades, more effective with the victim bent forward. Current guidance gives the same cycle of up to 5 back blows and up to 5 abdominal thrusts. In the report the ambulance crew found him unresponsive, apnoeic and pulseless.",
     "notes": [
      "The algorithm does not repeat thrusts without back blows. It alternates 5 back blows with 5 abdominal thrusts.",
      "The algorithm starts CPR when a severe obstruction leaves the person unconscious. While he is still conscious it gives 5 back blows and 5 abdominal thrusts.",
@@ -855,22 +803,22 @@ SINA.vbank = (SINA.vbank || []).concat([
   "lecs": [
    "fa-bleeding"
   ],
-  "title": "Seventeen hours under the belt",
+  "title": "A gunshot wound far from a hospital",
   "stem": "A 38-year-old man is shot in the left thigh at 8:15 pm in a small, remote village. By 8:30 pm the clinic nurse has two improvised tourniquets in place, a leather belt and a seatbelt, and the bleeding has stopped. His transfer is long: he reaches the community hospital at 6:00 am and arrives at the trauma centre by air at 1:00 pm, where the leg is cold, cyanotic and pulseless.",
   "qs": [
    {
     "q": "Which detail does the lecture ask the nurse to record when she applies the tourniquet?",
     "options": [
-     "The width of the band used, so every team knows whether it must be swapped for a wider one",
-     "The blood pressure at that moment, so every team knows how much blood has been lost",
-     "The distance from the wound, so every team knows whether to move it nearer the heart",
+     "The time the bleeding stopped, so every team knows when the dressing can come off",
+     "The time of the injury, so every team knows how long he bled before the band went on",
+     "The time it should come off, so the next team knows when to remove it",
      "The time it was applied, so every team knows how long the limb has gone without flow"
     ],
     "why": "A tourniquet stops all blood flow beyond it, so the limb below is without blood for as long as it stays on. The lecture asks you to note the time the tourniquet was applied. His tourniquets stayed on for more than 17 hours, and he lost the leg above the knee. Beyond the course: current guidance, such as the American Red Cross, leaves the tourniquet in place once it is on and never has the first aider loosen it, unlike the lecture's slide on loosening it after 60 minutes: https://www.redcross.org/take-a-class/resources/articles/how-to-apply-a-tourniquet.",
     "notes": [
-     "The lecture asks for a wide band from the start. The detail it asks you to record is the time of application.",
-     "Blood pressure is checked in the primary survey, but the slide on applying a tourniquet asks for the time it was put on.",
-     "The lecture places the band as close above the wound as possible. The detail it asks you to record is the time of application.",
+     "The lecture records the time of application. The bleeding stopping shows the band is tight enough, and it is not the time the lecture asks you to note.",
+     "The lecture asks for the time the tourniquet was applied, not the time of the injury. The limb is without flow from the moment the band goes on.",
+     "The lecture asks for the time of application, not a removal time. It loosens the band at the end of 60 minutes only when care is more than an hour away, counted from that time.",
      ""
     ],
     "slides": [
@@ -1104,21 +1052,21 @@ SINA.vbank = (SINA.vbank || []).concat([
    "fa-trauma-burns"
   ],
   "title": "Headfirst into the river",
-  "stem": "A 13-year-old boy dives headfirst into a shallow river and strikes a rock in about 1.5 m of water. His friends pull him out because he is too weak to move his limbs. He never loses consciousness.",
+  "stem": "A 13-year-old boy dives headfirst into a shallow river and strikes a rock in about 1.5 m of water. His friends pull him out because he is too weak to move his limbs. He never loses consciousness and is fully awake.",
   "qs": [
    {
     "q": "While they wait for the ambulance, how should his friends manage his neck?",
     "options": [
      "Ask him to keep his neck still in a comfortable position and move him as little as possible",
      "Straighten his neck into line with his body and hold it there until the ambulance arrives",
-     "Help him sit up and turn his head gently, to judge how badly his neck is hurt",
+     "Kneel behind his head and immobilise it with a trapezius squeeze until the ambulance arrives",
      "Turn him onto his side in the recovery position, in case he vomits the river water"
     ],
-    "why": "Diving from a height is one of the mechanisms that should make you suspect a cervical spine injury, and he cannot move his limbs. For an awake and alert person, the lecture says to minimise movement of the neck and to encourage him to hold it himself in a comfortable, stable position. It also says never to force an uncooperative person into any position, as this may make the injury worse.",
+    "why": "Diving from a height is one of the mechanisms that should make you suspect a cervical spine injury, and he cannot move his limbs. For an awake and alert person, the lecture says to minimise movement of the neck and to encourage him to hold it himself in a comfortable, stable position. It also says never to force an uncooperative person into any position, as this may make the injury worse. Manual in-line stabilisation with a head or trapezius squeeze is kept for unresponsive persons lying on their back.",
     "notes": [
      "",
      "For an awake person, the lecture does not reposition the neck. It encourages him to hold it himself in a comfortable, stable position.",
-     "Sitting him up and turning his head moves the injured neck, which the lecture asks you to minimise.",
+     "The lecture keeps manual in-line stabilisation with a head or trapezius squeeze for unresponsive persons lying on their back. For an awake person it encourages him to hold his own neck in a comfortable, stable position.",
      "The recovery position is for an unconscious person without signs of trauma. He is conscious and has a suspected spinal injury."
     ],
     "slides": [
@@ -1126,6 +1074,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/fa-trauma-burns/06.jpg",
       "lec": "Trauma injuries and burns",
       "n": 6
+     },
+     {
+      "src": "files/slides/fa-trauma-burns/07.jpg",
+      "lec": "Trauma injuries and burns",
+      "n": 7
      },
      {
       "src": "files/slides/fa-trauma-burns/04.jpg",

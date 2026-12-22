@@ -850,14 +850,14 @@ SINA.vbank = (SINA.vbank || []).concat([
     "options": [
      "Angiotensin II constricting her arterioles directly",
      "Cortisol from the fetal adrenal acting on her receptor",
-     "Progesterone blocking the aldosterone receptor as usual",
+     "Progesterone acting as an antagonist of the aldosterone receptor",
      "Progesterone acting on a mutated aldosterone receptor"
     ],
     "why": "Progesterone rises considerably in pregnancy and normally acts as an anti-mineralocorticoid, a natural antagonist of the aldosterone receptor. In the course's clinical case, a rare genetic mutation makes the receptor recognise progesterone, its structural relative, as a potent agonist, so the more progesterone the pregnancy makes, the more the receptor is driven. This is a teaching case. The low potassium and low aldosterone are not on the slide but follow from the course's aldosterone actions and its regulation by blood volume.",
     "notes": [
      "Angiotensin II also stimulates aldosterone release, so a raised angiotensin II would come with a high aldosterone, and hers is very low. The course names progesterone acting on a mutated receptor.",
      "The course gives fetal cortisol a role in fetal development, not in maternal hypertension, and its gravidic hypertension case involves progesterone.",
-     "Blocking the receptor is progesterone's normal anti-mineralocorticoid role, which would lower blood pressure, not raise it.",
+     "Acting as an antagonist of the receptor is progesterone's normal anti-mineralocorticoid role, which would lower blood pressure, not raise it.",
      ""
     ],
     "slides": [
@@ -955,9 +955,9 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "A Case Report of a Thyrotropin-Secreting Pituitary Macroadenoma",
    "j": "Atwi B et al. Cureus, 2022",
    "pub": "Cureus, 2022",
-   "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9400375/"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9400375/"
   },
-  "dx": "Central hyperthyroidism from a TSH-secreting pituitary macroadenoma, removed by transsphenoidal surgery. Treatment with somatostatin analogues is beyond the course."
+  "dx": "Central hyperthyroidism from a TSH-secreting pituitary macroadenoma, operated by the transsphenoidal route with a residual adenoma. Treatment with somatostatin analogues is beyond the course."
  },
  {
   "id": "biochem-v-th-binding-protein",
@@ -1070,7 +1070,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "biochem-thyroid"
   ],
   "title": "Weight loss on a heart rhythm drug",
-  "stem": "A 55-year-old man with left ventricular impairment and atrial fibrillation has been taking amiodarone, begun after a failed cardioversion. Routine tests by his GP show TSH below 0.008 mIU/L, free T4 52 pmol/L and free T3 12.4 pmol/L, and antibodies to the TSH receptor and to thyroid peroxidase are negative. He later presents with three weeks of worsening breathlessness and leg oedema and an 8 kg weight loss over a month, with no neck pain or swelling.",
+  "stem": "A 55-year-old man with left ventricular impairment and atrial fibrillation has been taking amiodarone, begun after a failed cardioversion. Routine tests by his GP show TSH below 0.008 mIU/L, free T4 52 pmol/L and free T3 12.4 pmol/L. He presents with three weeks of worsening breathlessness and leg oedema and an 8 kg weight loss over a month, with no neck pain or swelling. Antibodies to the TSH receptor and to thyroid peroxidase are negative.",
   "qs": [
    {
     "q": "What thyroid follow-up does the course require when this drug is prescribed?",
@@ -1327,7 +1327,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Cortisol decreases calcium absorption and bone mineralisation, so it would not raise calcium, and the course does not make it a regulator of calcaemia.",
      "",
      "Calcitonin is hypocalcaemic and hypophosphataemic. It would lower his calcium, not raise it.",
-     "Calcitriol acts on the same three organs but is hypercalcaemic and hyperphosphataemic, and his 25-OH vitamin D is low. It would not lower his phosphorus."
+     "Calcitriol acts on the same three organs but is hypercalcaemic and hyperphosphataemic, so an excess would raise his phosphorus, not lower it."
     ],
     "slides": [
      {
@@ -1468,7 +1468,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "biochem-calcium"
   ],
   "title": "A low calcium with a low albumin",
-  "stem": "A 62-year-old woman with cirrhosis has leg oedema and ascites. She has no tingling, cramps or muscle spasms. Her fasting total calcium is 2.05 mmol/L and her serum albumin 28 g/L.",
+  "stem": "A 62-year-old woman with cirrhosis has leg oedema and ascites. Her fasting total calcium is 2.05 mmol/L and her serum albumin 28 g/L.",
   "qs": [
    {
     "q": "Using the course formula, what is her corrected calcium and what does it show?",

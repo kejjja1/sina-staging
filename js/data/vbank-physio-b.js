@@ -130,7 +130,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/anat3-ascending-tracts/09.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 10
+      "n": 9
      }
     ],
     "answer": 0
@@ -166,7 +166,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "",
      "Light touch is carried by large Aβ fibres from tactile receptors, not by a capsaicin receptor. Aβ input tends to reduce pain transmission.",
      "The lecture places innocuous cold or cool receptors on the endings of Aδ and C fibres. TRPV1, the capsaicin receptor, is activated by heat, not by cooling.",
-     "Strong pressure excites mechanical and polymodal nociceptors, but TRPV1, the capsaicin receptor, is a heat receptor, not a pressure receptor."
+     "Strong pressure excites mechanical and polymodal nociceptors through other channels. TRPV1, the channel capsaicin opens, is opened by heat, not by pressure."
     ],
     "slides": [
      {
@@ -197,7 +197,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "\"Chili Burn\": A Case Report of Contact Dermatitis Caused by Capsicum Peppers",
    "j": "Hitl M et al. Life, 2025",
    "pub": "Life, 2025",
-   "u": "https://mdpi.com/2075-1729/15/4/539"
+   "u": "https://www.mdpi.com/2075-1729/15/4/539"
   },
   "dx": "Chili burn, a contact dermatitis from Capsicum peppers, which resolved on its own after several hours with cold water rinses. The authors link capsaicin to TRPV1, while an allergic mechanism was not tested. Why cold water helps is beyond the course."
  },
@@ -393,7 +393,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "A psychological stressor, with parasympathetic activity raised and sympathetic activity reduced",
      "A physical stressor, with sympathetic activity raised and parasympathetic activity reduced"
     ],
-    "why": "Physical stressors produce actual disturbances of the physiological status, such as haemorrhage or infection, while psychological stressors are perceived threats, and witnessing a death or disaster is an example of acute stress in the lecture. In acute stress the fight-or-flight response is elicited: the sympathetic and sympathetic adrenomedullary systems and the HPA axis are activated while the parasympathetic system is typically diminished.",
+    "why": "Physical stressors produce actual disturbances of the physiological status, such as haemorrhage or infection, while psychological stressors are perceived threats, and witnessing an accident, disaster or violence is an example of acute stress in the lecture. In acute stress the fight-or-flight response is elicited: the sympathetic and sympathetic adrenomedullary systems and the HPA axis are activated while the parasympathetic system is typically diminished.",
     "notes": [
      "A physical stressor is an actual disturbance of physiology, and acute stress lowers parasympathetic activity rather than raising it.",
      "",
@@ -611,7 +611,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "physio-vision"
   ],
   "title": "A smaller right eye after a fall",
-  "stem": "A 61-year-old man has had 3 to 4 days of constant dull pain behind his right eye radiating to the jaw, beginning a few days after he slipped off a chair and landed hard. His wife says his right eye looks smaller. In bright light his pupils measure 2.5 mm on the right and 3.5 mm on the left, and in dim light 4 mm on the right and 6 mm on the left. When the lights go off, the right pupil takes 5 to 15 seconds to reach full size. He has right upper eyelid ptosis.",
+  "stem": "A 61-year-old man has had 3 to 4 days of constant dull pain behind his right eye radiating to the jaw, beginning a few days after he slipped off a chair and landed hard. His wife says his right eye looks smaller. In bright light his pupils measure 2.5 mm on the right and 3.5 mm on the left, and in dim light 4 mm on the right and 6 mm on the left. When the lights go off, his right pupil dilates more slowly than the left, with a mild lag between 5 and 15 seconds. He has right upper eyelid ptosis.",
   "qs": [
    {
     "q": "Which defect best explains why the difference between his pupils grows in dim light?",
@@ -631,17 +631,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-vision/13.jpg",
-      "lec": "Physiology of vision, 2025-2026 slides",
+      "lec": "Physiology of vision",
       "n": 13
      },
      {
       "src": "files/slides/physio-vision/14.jpg",
-      "lec": "Physiology of vision, 2025-2026 slides",
+      "lec": "Physiology of vision",
       "n": 14
      },
      {
       "src": "files/slides/physio-vision/11.jpg",
-      "lec": "Physiology of vision, 2025-2026 slides",
+      "lec": "Physiology of vision",
       "n": 11
      }
     ],
@@ -683,22 +683,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-vision/23.jpg",
-      "lec": "Physiology of vision, 2025-2026 slides",
+      "lec": "Physiology of vision",
       "n": 23
      },
      {
       "src": "files/slides/physio-vision/24.jpg",
-      "lec": "Physiology of vision, 2025-2026 slides",
+      "lec": "Physiology of vision",
       "n": 24
      },
      {
       "src": "files/slides/physio-vision/25.jpg",
-      "lec": "Physiology of vision, 2025-2026 slides",
+      "lec": "Physiology of vision",
       "n": 25
      },
      {
       "src": "files/slides/physio-vision/27.jpg",
-      "lec": "Physiology of vision, 2025-2026 slides",
+      "lec": "Physiology of vision",
       "n": 27
      }
     ],
@@ -740,12 +740,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-vision/18.jpg",
-      "lec": "Physiology of vision, 2025-2026 slides",
+      "lec": "Physiology of vision",
       "n": 18
      },
      {
       "src": "files/slides/physio-vision/20.jpg",
-      "lec": "Physiology of vision, 2025-2026 slides",
+      "lec": "Physiology of vision",
       "n": 20
      }
     ],
@@ -787,17 +787,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-vision/30.jpg",
-      "lec": "Physiology of vision, 2025-2026 slides",
+      "lec": "Physiology of vision",
       "n": 30
      },
      {
       "src": "files/slides/physio-vision/34.jpg",
-      "lec": "Physiology of vision, 2025-2026 slides",
+      "lec": "Physiology of vision",
       "n": 34
      },
      {
       "src": "files/slides/physio-vision/31.jpg",
-      "lec": "Physiology of vision, 2025-2026 slides",
+      "lec": "Physiology of vision",
       "n": 31
      }
     ],
@@ -839,17 +839,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-vision/14.jpg",
-      "lec": "Physiology of vision, 2025-2026 slides",
+      "lec": "Physiology of vision",
       "n": 14
      },
      {
       "src": "files/slides/physio-vision/15.jpg",
-      "lec": "Physiology of vision, 2025-2026 slides",
+      "lec": "Physiology of vision",
       "n": 15
      },
      {
       "src": "files/slides/physio-vision/13.jpg",
-      "lec": "Physiology of vision, 2025-2026 slides",
+      "lec": "Physiology of vision",
       "n": 13
      }
     ],
@@ -891,27 +891,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/physio-vision/25.jpg",
-      "lec": "Physiology of vision, 2025-2026 slides",
+      "lec": "Physiology of vision",
       "n": 25
      },
      {
       "src": "files/slides/physio-vision/26.jpg",
-      "lec": "Physiology of vision, 2025-2026 slides",
+      "lec": "Physiology of vision",
       "n": 26
      },
      {
       "src": "files/slides/physio-vision/23.jpg",
-      "lec": "Physiology of vision, 2025-2026 slides",
+      "lec": "Physiology of vision",
       "n": 23
      },
      {
       "src": "files/slides/physio-vision/24.jpg",
-      "lec": "Physiology of vision, 2025-2026 slides",
+      "lec": "Physiology of vision",
       "n": 24
      },
      {
       "src": "files/slides/physio-vision/27.jpg",
-      "lec": "Physiology of vision, 2025-2026 slides",
+      "lec": "Physiology of vision",
       "n": 27
      }
     ],
@@ -1256,30 +1256,25 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 35-year-old man has a right facial palsy. He complains that loud everyday sounds, such as a door slamming, are uncomfortably loud in his right ear, although his hearing is otherwise normal.",
   "qs": [
    {
-    "q": "Loss of which mechanism best explains his discomfort with loud sounds?",
+    "q": "Loss of which normal response to loud sound best explains his discomfort?",
     "options": [
-     "Outer hair cells, which amplify and sharpen the response of the cochlea to sound",
-     "The attenuation reflex, in which the stapedius and tensor tympani stiffen the chain",
-     "Impedance matching, in which the ossicles and area ratio raise pressure about 20 times",
-     "Ear canal resonance, which boosts the speech range of 1 to 4 kHz on its way in"
+     "His outer hair cells relax and let the basilar membrane go slack, damping the sound",
+     "His stapedius contracts and stiffens the ossicular chain, damping the sound",
+     "His stapedius relaxes and lets the ossicular chain go slack, damping the sound",
+     "His outer hair cells contract and stiffen the basilar membrane, damping the sound"
     ],
-    "why": "The lecture describes an attenuation reflex: with loud sound the tensor tympani and stapedius contract, the ossicular chain stiffens and the sound is damped. Without it, loud sounds reach the cochlea undamped and feel uncomfortably loud. That the stapedius is supplied by the facial nerve, which links his palsy to the reflex, is beyond this lecture.",
+    "why": "The lecture describes an attenuation reflex: with loud sound the tensor tympani and stapedius contract, the ossicular chain stiffens and the sound is damped. Without it, loud sounds reach the cochlea undamped and feel uncomfortably loud. Beyond this lecture, the facial nerve supplies only the stapedius, while the tensor tympani is supplied by the trigeminal nerve, so his palsy takes away the stapedius part of the reflex.",
     "notes": [
-     "Outer hair cells amplify and sharpen the response of the cochlea, so losing them would make quiet sounds harder to hear, but his hearing is otherwise normal.",
+     "The lecture gives the outer hair cells the job of amplifying and sharpening, not damping. In the attenuation reflex it is the middle ear muscles that act, and they stiffen the ossicular chain rather than let anything go slack.",
      "",
-     "Impedance matching amplifies sound passing into the cochlear fluid. Losing it would make sounds quieter, not louder.",
-     "Ear canal resonance boosts speech frequencies. Losing it would reduce, not increase, loudness."
+     "The muscle is the right one, but the lecture says that with loud sound the chain stiffens, not goes slack, and that stiffening is what damps the sound.",
+     "The lecture gives the outer hair cells the job of amplifying and sharpening the response of the cochlea, not damping it. Damping of loud sound is the attenuation reflex of the two middle ear muscles."
     ],
     "slides": [
      {
       "src": "files/slides/physio-hearing/07.jpg",
       "lec": "Physiology of hearing",
       "n": 7
-     },
-     {
-      "src": "files/slides/physio-hearing/05.jpg",
-      "lec": "Physiology of hearing",
-      "n": 5
      },
      {
       "src": "files/slides/physio-hearing/10.jpg",
@@ -1320,27 +1315,27 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-taste-smell/12.jpg",
       "lec": "Taste and olfaction",
-      "n": 11
+      "n": 12
      },
      {
       "src": "files/slides/physio-taste-smell/10.jpg",
       "lec": "Taste and olfaction",
-      "n": 9
+      "n": 10
      },
      {
       "src": "files/slides/physio-taste-smell/11.jpg",
       "lec": "Taste and olfaction",
-      "n": 10
+      "n": 11
      },
      {
       "src": "files/slides/physio-taste-smell/16.jpg",
       "lec": "Taste and olfaction",
-      "n": 15
+      "n": 16
      },
      {
       "src": "files/slides/physio-taste-smell/21.jpg",
       "lec": "Taste and olfaction",
-      "n": 20
+      "n": 21
      }
     ],
     "answer": 1
@@ -1382,12 +1377,12 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-taste-smell/15.jpg",
       "lec": "Taste and olfaction",
-      "n": 14
+      "n": 15
      },
      {
       "src": "files/slides/physio-taste-smell/16.jpg",
       "lec": "Taste and olfaction",
-      "n": 15
+      "n": 16
      }
     ],
     "answer": 0
@@ -1429,22 +1424,22 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-taste-smell/22.jpg",
       "lec": "Taste and olfaction",
-      "n": 21
+      "n": 22
      },
      {
       "src": "files/slides/physio-taste-smell/19.jpg",
       "lec": "Taste and olfaction",
-      "n": 18
+      "n": 19
      },
      {
       "src": "files/slides/physio-taste-smell/25.jpg",
       "lec": "Taste and olfaction",
-      "n": 24
+      "n": 25
      },
      {
       "src": "files/slides/physio-taste-smell/17.jpg",
       "lec": "Taste and olfaction",
-      "n": 16
+      "n": 17
      }
     ],
     "answer": 3
@@ -1486,22 +1481,22 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/physio-taste-smell/24.jpg",
       "lec": "Taste and olfaction",
-      "n": 23
+      "n": 24
      },
      {
       "src": "files/slides/physio-taste-smell/25.jpg",
       "lec": "Taste and olfaction",
-      "n": 24
+      "n": 25
      },
      {
       "src": "files/slides/physio-taste-smell/14.jpg",
       "lec": "Taste and olfaction",
-      "n": 13
+      "n": 14
      },
      {
       "src": "files/slides/physio-taste-smell/06.jpg",
       "lec": "Taste and olfaction",
-      "n": 5
+      "n": 6
      }
     ],
     "answer": 1

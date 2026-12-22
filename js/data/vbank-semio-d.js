@@ -344,7 +344,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "why": "Hypertension with hypokalaemia is the picture of an aldosterone producing adenoma, and her weakness, cramps and pseudo paralysis are the manifestations of hypokalaemia. Aldosterone makes the kidney keep sodium and lose potassium. An adenoma secretes aldosterone on its own, so the extra volume and pressure switch off renin, which gives high aldosterone, low renin and an aldosterone to renin ratio above 64.",
     "notes": [
      "Low aldosterone cannot explain hypertension with hypokalaemia, which aldosterone excess produces. The adenoma pattern is high aldosterone with low renin.",
-     "High aldosterone with high renin means renin is driving the aldosterone, a secondary cause. An autonomous adenoma suppresses renin.",
+     "Beyond the course, high aldosterone with high renin means renin is driving the aldosterone, a secondary cause. The lecture's adenoma pattern is high aldosterone with low renin.",
      "",
      "Low aldosterone with high renin is the pattern of primary adrenal insufficiency, with hypotension and hyperkalaemia, the opposite of her picture."
     ],
@@ -398,7 +398,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-endo-adrenal"
   ],
   "title": "Faint every time she passes urine",
-  "stem": "A 22-year-old woman has had paroxysms of intense anxiety with palpitations, pallor and fainting for 12 years, starting in childhood. They occur with most episodes of micturition, and she recovers immediately after. She has no haematuria, and the episodes had been put down to an anxiety disorder. Her mean 24-hour blood pressure is 150/100 mmHg, her supine plasma normetanephrines are 8874 pmol/L, against a reference range of 0 to 1180, and CT shows a 4.4 cm mass at the right inferolateral margin of the bladder.",
+  "stem": "A 22-year-old woman has had paroxysms of intense anxiety with palpitations, pallor and fainting for 12 years, starting in childhood. They occur with most episodes of micturition, and she recovers immediately after. She has no haematuria. Her mean 24-hour blood pressure is 150/100 mmHg, her supine plasma normetanephrines are 8874 pmol/L, against a reference range of 0 to 1180, and CT shows a 4.4 cm mass at the right inferolateral margin of the bladder.",
   "qs": [
    {
     "q": "What most likely sets off each of her attacks?",

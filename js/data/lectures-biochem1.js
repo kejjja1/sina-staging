@@ -13683,11 +13683,6 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
      "src": "files/slides/biochem1-lipid-metabolism/12.jpg",
      "lec": "Lipid metabolism",
      "n": 12
-    },
-    {
-     "src": "files/slides/biochem1-lipid-metabolism/16.jpg",
-     "lec": "Lipid metabolism",
-     "n": 16
     }
    ],
    "origin": {

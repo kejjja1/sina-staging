@@ -6,6 +6,9 @@ SINA.midNote = {"anat3": "<strong>Neuroanatomy</strong>: Prof. Fliyou said the m
 
 /* Slides with a mistake from the lecture itself: shown above the slide wherever a question links it. */
 SINA.slideErr = {
+ "files/slides/semio-endo-parathyroid/21.jpg": "Note: The diagram shows how PTH normally acts, which ends in a higher calcium and a lower phosphorus. In secondary hyperparathyroidism from end stage kidney disease the phosphorus is high and the calcium low or normal, and in vitamin D deficiency the calcium is low or normal.",
+ "files/slides/pathanat-carcinogenesis/24.jpg": "the pairs are the other way round. E6 binds p53 and E7 binds Rb.",
+ "files/slides/immuno1-cells/29.jpg": "the labels in brackets are swapped. CD4 T cells are restricted by class II MHC and CD8 T cells by class I MHC, as the main text says.",
  "files/slides/semio-endo-parathyroid/28.jpg": "the larynx and the diaphragm are skeletal muscle, not smooth muscle. Of this list only the bronchospasm and the stomach and pylorus disorders involve smooth muscle.",
  "files/slides/semio-cv-intro/21.jpg": "the arms are not a usual site of dependent oedema. Dependent oedema collects in the legs and ankles when the patient is upright and over the sacrum and back when lying down, as slide 16 of right heart failure shows.",
  "files/slides/anat3-skull-tutorial/15.jpg": "Note: There is no separate mastoid bone. The asterion is where the parietal, the occipital and the mastoid part of the temporal bone meet.",

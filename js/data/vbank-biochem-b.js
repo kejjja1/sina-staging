@@ -225,7 +225,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "biochem-insulin"
   ],
   "title": "A fasting glucose just above normal",
-  "stem": "A 47-year-old overweight man has a routine check-up. He has no thirst, polyuria or weight loss. His fasting blood glucose, measured on two occasions, is 1.18 g/L both times. His doctor wants to know whether he is already in a pre-diabetic state.",
+  "stem": "A 47-year-old overweight man has a routine check-up. He has no thirst, polyuria or weight loss. His fasting blood glucose, measured on two occasions, is 1.18 g/L both times. His doctor wants to look further for a pre-diabetic state.",
   "qs": [
    {
     "q": "Which test does the course recommend next, and why?",
@@ -323,10 +323,10 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Plasma dopamine and vanyl mandelic acid",
      "Urine metaepinephrine and normetanephrine over 24 hours"
     ],
-    "why": "An adrenal medulla tumour in early childhood points to neuroblastoma, since phaeochromocytoma appears in adults between 20 and 50 years. For neuroblastoma the course recommends, in first intention, a 24-hour urine sample to measure dopamine and vanyl mandelic acid, with neuron-specific enolase in plasma as a further tumour marker. His urine VMA was 53.96 mg/24 h (0 to 3.6) and dopamine 526.78 ug/24 h (65 to 400), with NSE at 116.50 ng/mL (0 to 16.3).",
+    "why": "An adrenal medulla tumour in early childhood points to neuroblastoma, since the course gives phaeochromocytoma a usual onset in adults between 20 and 50 years. For neuroblastoma the course recommends, in first intention, a 24-hour urine sample to measure dopamine and vanyl mandelic acid, with neuron-specific enolase in plasma as a further tumour marker. His urine VMA was 53.96 mg/24 h (0 to 3.6) and dopamine 526.78 ug/24 h (65 to 400), with NSE at 116.50 ng/mL (0 to 16.3).",
     "notes": [
      "",
-     "The course places phaeochromocytoma in adults aged 20 to 50 and neuroblastoma in early childhood, and plasma metanephrines are the first-line test for phaeochromocytoma.",
+     "The course gives phaeochromocytoma a usual onset in adults aged 20 to 50 and neuroblastoma an onset in early childhood, and plasma metanephrines are the first-line test for phaeochromocytoma.",
      "Dopamine and VMA are the right analytes, but the course measures them in a 24-hour urine sample. Plasma is kept for NSE.",
      "These metabolites belong to the phaeochromocytoma work-up, where the course measures them in plasma, not in urine."
     ],
@@ -366,7 +366,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "biochem-insulin"
   ],
   "title": "Diabetes that left with an adrenal mass",
-  "stem": "A 49-year-old non-obese woman, with a BMI of 19.0 kg/m2, has had 15 months of thirst and polyuria and was diagnosed with type 2 diabetes. For three months she has had episodes of dizziness with palpitations and sweating, and during one episode her blood pressure is 198/88 mmHg. Her fasting plasma glucose is 9.37 mmol/L and HbA1c 6.9%. Plasma noradrenaline is 5945.5 pg/ml (70 to 750) and normetanephrine 1051.5 pg/ml. CT shows a 44 by 30 mm left adrenal mass, and after its removal all her glucose-lowering drugs are stopped.",
+  "stem": "A 49-year-old non-obese woman, with a BMI of 19.0 kg/m2, has had 15 months of thirst and polyuria and was diagnosed with type 2 diabetes. For three months she has had episodes of dizziness, sometimes with palpitations and sweating, and during one episode of dizziness her blood pressure is 198/88 mmHg. Her fasting plasma glucose is 9.37 mmol/L and HbA1c 6.9%. Plasma noradrenaline is 5945.5 pg/ml (70 to 750) and normetanephrine 1051.5 pg/ml. CT shows a 44 by 30 mm left adrenal mass, and after its removal all her glucose-lowering drugs are stopped.",
   "qs": [
    {
     "q": "Which effect of her hormone excess best explains her diabetes?",

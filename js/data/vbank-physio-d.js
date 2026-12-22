@@ -10,19 +10,19 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 67-year-old woman with polycystic kidney disease has been on hemodialysis since the age of 58. In March 2003 her hemoglobin is 8.3 g/dl and her hematocrit 29.2%, and she has been receiving recombinant erythropoietin on and off for anaemia. The injections are stopped in June 2003 because her anaemia has improved.",
   "qs": [
    {
-    "q": "Why did her kidney failure leave her anaemic and needing these injections in the first place?",
+    "q": "Why did her kidney failure leave her needing these injections in the first place?",
     "options": [
      "Her failing kidneys made too little of the hormone that low oxygen normally raises to drive the marrow",
      "Her failing kidneys could no longer make calcitriol, which the marrow needs to produce red blood cells",
      "Her failing kidneys could no longer make glucose from amino acids, so her marrow lacked its fuel",
-     "Her failing kidneys could no longer clear the hormones that hold back red cell production in the marrow"
+     "Her failing kidneys could no longer regulate acid-base balance, the signal that drives the marrow to make red cells"
     ],
     "why": "The kidneys secrete erythropoietin, which stimulates red blood cell production in the bone marrow. In anaemia, low oxygen normally makes the kidney raise its erythropoietin output, more than 100-fold over normal in severe cases, so red cell numbers recover. Failed kidneys cannot mount this response, so her anaemia needed recombinant erythropoietin. Why her own erythropoietin later climbed is explained by a tumour, which is beyond the course.",
     "notes": [
      "",
      "Calcitriol is the kidney's contribution to calcium balance. The lecture ties it to calcium absorption from the gut, not to red cell production.",
      "The lecture gives gluconeogenesis as a kidney job in starvation, to support blood glucose. It does not link it to red cell production.",
-     "The lecture lists clearing hormones from blood as a kidney function, but the hormone the marrow depends on comes from the kidney itself. Loss of clearance would not explain her anaemia."
+     "The lecture lists acid-base regulation as a separate kidney function. What drives the marrow is erythropoietin, which the kidney raises when oxygen is low."
     ],
     "slides": [
      {
@@ -152,15 +152,15 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "Which kidney function, failing in him, links his rising creatinine to his toxic digoxin level?",
     "options": [
      "Reabsorbing creatinine and digoxin from the filtrate back into the blood",
-     "Detoxifying free radicals, which normally break down both creatinine and digoxin",
+     "Secreting a hormone that makes the liver break down creatinine and digoxin",
      "Converting creatinine and digoxin to inactive forms, as it converts vitamin D",
-     "Filtering plasma to excrete metabolic wastes and medications in the urine"
+     "Filtering creatinine and digoxin from plasma and excreting them in the urine"
     ],
     "why": "Creatinine is a metabolic waste from the breakdown of creatine phosphate, removed from plasma by the kidneys, so a creatinine of 3.10 against 0.7 shows his filtering has fallen. The lecture adds that the kidneys filter exogenous chemicals, including therapeutic medications, from plasma and excrete them in the urine. With that route failing, his digoxin builds up to a toxic level. How digoxin slows the heart is beyond the course.",
     "notes": [
      "Reabsorption returns substances to the blood, so its failure would lower these levels, not raise them. The lecture gives filtration and excretion as the route for wastes and medications.",
-     "The lecture lists detoxifying free radicals as a kidney function, but not as the way wastes and drugs are removed. They are filtered from plasma and excreted in the urine.",
-     "The kidney's conversion step in the lecture activates vitamin D, it does not inactivate wastes or drugs. These are removed by filtration and excretion in the urine.",
+     "The kidney hormones of the lecture are erythropoietin and calcitriol, and neither acts on wastes or drugs. The kidney removes these itself, by filtering them from plasma and excreting them in the urine.",
+     "The kidney's conversion step in the lecture activates vitamin D. It does not inactivate wastes or drugs, which are filtered from plasma and excreted in the urine.",
      ""
     ],
     "slides": [
@@ -173,6 +173,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/physio-renal-intro/06.jpg",
       "lec": "Renal physiology 1: introduction",
       "n": 6
+     },
+     {
+      "src": "files/slides/physio-renal-intro/09.jpg",
+      "lec": "Renal physiology 1: introduction",
+      "n": 9
      },
      {
       "src": "files/slides/physio-renal-intro/22.jpg",
@@ -285,7 +290,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "High ADH, with the tubules reclaiming over 99% of the filtered water",
      "Absent ADH, with the tubules reclaiming about 88% of the filtered water"
     ],
-    "why": "Water loss raises his plasma osmolarity, which stimulates ADH release. His urine of 542 mOsm/L is concentrated, though below the lecture's maximum of about 1,200 to 1,400 mOsm. The lecture shows that with maximal ADH about 119.75 of the 120 ml filtered each minute is reabsorbed, leaving only 0.25 ml/min, about 360 ml a day, of concentrated urine. Without ADH only 105 ml/min, about 88%, is reabsorbed and urine rises to 15 ml/min, about 21,600 ml a day. His filtration had also fallen, as his urea and creatinine show, which adds to the small volume, but only ADH can make his urine concentrated.",
+    "why": "Water loss raises his plasma osmolarity, which stimulates ADH release. Even on day 1, after a day of fluids, his urine of 542 mOsm/L was still concentrated, though below the lecture's maximum of about 1,200 to 1,400 mOsm. The lecture shows that with maximal ADH about 119.75 of the 120 ml filtered each minute is reabsorbed, leaving only 0.25 ml/min, about 360 ml a day, of concentrated urine. Without ADH only 105 ml/min, about 88%, is reabsorbed and urine rises to 15 ml/min, about 21,600 ml a day. His filtration had also fallen, as his urea and creatinine show, which adds to the small volume, but only ADH can make his urine concentrated.",
     "notes": [
      "Without ADH the tubules reclaim only 105 of 120 ml/min, about 88%. Reclaiming over 99% needs ADH.",
      "ADH is high, and with maximal ADH the lecture gives 119.75 of 120 ml/min reabsorbed, and even normal ADH reclaims 119. Reclaiming only about 88% is the figure for absent ADH.",
@@ -571,6 +576,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "n": 14
      },
      {
+      "src": "files/slides/physio-renal-gfr/15.jpg",
+      "lec": "Renal physiology 3: glomerular filtration",
+      "n": 15
+     },
+     {
       "src": "files/slides/physio-renal-gfr/16.jpg",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 16
@@ -674,7 +684,7 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 54-year-old woman has had no thyroid gland since surgery for papillary thyroid cancer 10 years ago, and on levothyroxine 150 mcg her TSH stayed between 0.45 and 2 for two years. Two months before admission her TSH is 48.14, and it keeps rising after her dose is raised to 175 mcg, although she reports taking it as prescribed. She now has puffy eyes, foamy urine and pitting oedema, with 5854 mg of protein in her 24-hour urine and a creatinine of 1.1 mg/dl.",
   "qs": [
    {
-    "q": "Why is her thyroid hormone now being lost through her kidneys, when a healthy filter would hold it back?",
+    "q": "Why is her thyroid hormone now being lost through her kidneys?",
     "options": [
      "It is filtered freely, and her damaged tubules no longer reclaim it from the tubular fluid",
      "It is larger than 8 nm, and her damaged basement membrane now lets large molecules through",
@@ -1006,14 +1016,14 @@ SINA.vbank = (SINA.vbank || []).concat([
     "options": [
      "The apical SGLT symport, a secondary active transport using the Na+ gradient",
      "The apical Na+-H+ antiport, a secondary active transport using the Na+ gradient",
-     "The basal Na+-K+ pump, a primary active transport powered directly by ATP",
+     "The apical Na+-H+ antiport, a primary active transport powered directly by ATP",
      "The apical SGLT symport, a primary active transport powered directly by ATP"
     ],
     "why": "Her blood glucose is normal, so a normal load of glucose is filtered but not all of it is taken back, a defect of tubular reabsorption. Glucose is co-transported with Na+ by the sodium glucose transport proteins on the apical surface, and normally all of it is reabsorbed. These symports are secondary active transport: they use no ATP themselves but depend on the Na+ gradient built by the basal Na+-K+ pumps.",
     "notes": [
      "",
      "The Na+-H+ antiport is indeed secondary active, but it moves H+ out in exchange for Na+, not glucose. Its failure would not put glucose in the urine.",
-     "The Na+-K+ pump is indeed primary active, but its failure would upset all Na+ driven reabsorption, not glucose alone, and she has no other findings.",
+     "The Na+-H+ antiport moves H+ out in exchange for Na+, not glucose, and the lectures call the apical transporters secondary active. Only the basal pumps use ATP directly.",
      "The SGLT is the right transporter, but the lecture calls the apical symports secondary active. Only the basal pumps use ATP directly."
     ],
     "slides": [
@@ -1036,6 +1046,16 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/physio-renal-reabs/11.jpg",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 11
+     },
+     {
+      "src": "files/slides/physio-renal-acidbase/18.jpg",
+      "lec": "Renal physiology 6: acid-base balance",
+      "n": 18
+     },
+     {
+      "src": "files/slides/physio-renal-acidbase/19.jpg",
+      "lec": "Renal physiology 6: acid-base balance",
+      "n": 19
      }
     ],
     "answer": 0

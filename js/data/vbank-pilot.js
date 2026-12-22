@@ -399,19 +399,19 @@ SINA.vbank = (SINA.vbank || []).concat([
    "anat3-blood-supply-cns"
   ],
   "title": "Four weak limbs, legs worst",
-  "stem": "A 45-year-old woman suddenly developed weakness in all four limbs, legs more than arms. Muscle tone was increased in all four limbs, strength was 3/5 at the hips, knees, ankles and shoulders and 4+/5 at the elbows and wrists, and both plantar responses were extensor with brisk reflexes. Sensation, coordination, cranial nerves, speech and higher functions were normal. CT of the head showed no bleed.",
+  "stem": "A 45-year-old woman suddenly developed weakness in all four limbs, legs more than arms. Muscle tone was increased in all four limbs, strength was 3/5 at the hips, knees, ankles and shoulders and 4+/5 at the elbows and wrists, and both plantar responses were extensor with brisk reflexes. Coordination, cranial nerves, speech and higher functions were normal. CT of the head showed no bleed.",
   "qs": [
    {
     "q": "Infarction in which arterial territory best explains this picture?",
     "options": [
-     "The cervical anterior spinal artery",
+     "Both posterior cerebral arteries",
      "Both middle cerebral arteries",
      "Both anterior cerebral arteries",
      "The basilar artery and its branches"
     ],
-    "why": "Increased tone, brisk reflexes and extensor plantars point to an upper motor neuron lesion, and weakness that is worse in the legs points to the leg and foot motor areas. Those areas lie on the medial surface of the frontal and parietal lobes, the territory of the anterior cerebral artery, and each side supplies the opposite leg, so weakness of both legs means both territories are involved. Speech is spared because the speech areas, Broca and Wernicke, lie in middle cerebral territory. Beyond the course: the milder, mainly proximal arm weakness reflects ACA supply of the nearby medial frontal motor cortex, and her normal sensation is not explained by the slides, which give the ACA the leg sensory areas too.",
+    "why": "Increased tone, brisk reflexes and extensor plantars point to an upper motor neuron lesion, and weakness that is worse in the legs points to the leg and foot motor areas. Those areas lie on the medial surface of the frontal and parietal lobes, the territory of the anterior cerebral artery, and each side supplies the opposite leg, so weakness of both legs means both territories are involved. Speech is spared because the speech areas, Broca and Wernicke, lie in middle cerebral territory. Beyond the course: the milder, mainly proximal arm weakness reflects ACA supply of the nearby medial frontal motor cortex.",
     "notes": [
-     "The anterior spinal artery also supplies the spinothalamic tracts, so its infarction would also cause loss of pain and temperature, but her sensation is normal.",
+     "The posterior cerebral artery supplies the occipital lobe with the visual cortex and the inferior temporal lobe. Its infarction would disturb vision, not the motor areas of the legs.",
      "The middle cerebral artery supplies the face, upper limb and speech areas, so its infarction would weaken the arms more than the legs and could disturb speech.",
      "",
      "The basilar artery supplies the brainstem and cerebellum, so its infarction would be expected to disturb cranial nerves or coordination, which are normal."
@@ -431,11 +431,6 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/anat3-blood-supply-cns/40.jpg",
       "lec": "Blood supply of the central nervous system",
       "n": 40
-     },
-     {
-      "src": "files/slides/anat3-blood-supply-cns/41.jpg",
-      "lec": "Blood supply of the central nervous system",
-      "n": 41
      }
     ],
     "answer": 2
@@ -531,19 +526,19 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 59-year-old man comes to the emergency room with blindness of his right eye, present since he woke up. Three days earlier he had mild dysarthria, and his NIHSS score on admission is 2. MRI shows multiple small acute embolic infarcts in the right frontal lobe, and MR angiography shows occlusion of the right internal carotid artery without occlusion of the circle of Willis. Examination of the fundus shows a cherry-red spot in the right eye.",
   "qs": [
    {
-    "q": "Loss of flow in which artery best explains the blindness of his right eye?",
+    "q": "The artery whose loss of flow blinded his right eye leaves the internal carotid artery in which of its segments?",
     "options": [
-     "The right posterior communicating artery",
-     "The right ophthalmic artery",
-     "The right middle cerebral artery",
-     "The right anterior choroidal artery"
+     "The intrapetrous segment, in the base of the skull",
+     "The cerebral segment, after it leaves the cavernous sinus",
+     "The intracavernous segment, within the cavernous sinus",
+     "The cervical segment, in the neck"
     ],
-    "why": "Blindness of one whole eye, with the other eye normal, places the problem in that eye or its optic nerve, in front of the optic chiasm. The eye and orbit are supplied by the ophthalmic artery, a branch of the cerebral segment of the internal carotid artery, which runs with the optic nerve in the optic canal. With the internal carotid artery blocked, the ophthalmic artery loses its flow, while the circle of Willis can still feed the brain beyond.",
+    "why": "Blindness of one whole eye, with the other eye normal, places the problem in that eye or its optic nerve, in front of the optic chiasm. The eye and orbit are supplied by the ophthalmic artery, which the internal carotid artery gives off in its cerebral segment, after it leaves the cavernous sinus, medial to the anterior clinoid process. The ophthalmic artery runs with the optic nerve in the optic canal. With the internal carotid artery blocked, the ophthalmic artery lost its flow, while the circle of Willis still fed the brain beyond.",
     "notes": [
-     "The posterior communicating artery sends tributaries to the optic tract, behind the chiasm, so it cannot blind one whole eye.",
+     "The intrapetrous segment runs in the base of the skull. The slides place the origin of the artery to the eye in the cerebral segment, not here.",
      "",
-     "The middle cerebral artery supplies the lateral surface of the hemisphere, including the face, arm and speech areas. It does not supply the eye.",
-     "The anterior choroidal artery supplies the optic tract, lateral geniculate nucleus and optic radiations. Damage there cuts the same half of the field in both eyes, not one whole eye."
+     "The ophthalmic artery arises once the internal carotid artery has left the cavernous sinus, medial to the anterior clinoid process, not inside the sinus.",
+     "The cervical segment is the part of the internal carotid artery in the neck. The slides place the origin of the artery to the eye in the cerebral segment, after the artery has left the cavernous sinus."
     ],
     "slides": [
      {
@@ -555,16 +550,6 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/anat3-blood-supply-cns/11.jpg",
       "lec": "Blood supply of the central nervous system",
       "n": 11
-     },
-     {
-      "src": "files/slides/anat3-blood-supply-cns/19.jpg",
-      "lec": "Blood supply of the central nervous system",
-      "n": 19
-     },
-     {
-      "src": "files/slides/anat3-blood-supply-cns/27.jpg",
-      "lec": "Blood supply of the central nervous system",
-      "n": 27
      },
      {
       "src": "files/slides/anat3-blood-supply-cns/29.jpg",
@@ -678,7 +663,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "why": "The dural venous sinuses drain toward the sigmoid sinus, and the transverse sinus continues directly into it. The sigmoid sinus becomes continuous with the internal jugular vein, which is how venous blood from the brain finally leaves the skull. A clot spreading with the flow would therefore head into the sigmoid sinus and then the internal jugular vein.",
     "notes": [
-     "The cavernous sinus lies on each side of the body of the sphenoid, in the middle cranial fossa, and drains backward through the petrosal sinuses. The transverse sinus drains into the sigmoid sinus instead.",
+     "The cavernous sinus lies on each side of the body of the sphenoid, in the middle cranial fossa, far forward of the transverse sinus. The transverse sinus drains into the sigmoid sinus instead. Beyond the course: the cavernous sinus drains backward through the petrosal sinuses.",
      "Neither step is right: the transverse sinus drains into the sigmoid sinus, and the vertebral veins drain the vertebral venous plexus of the spinal cord.",
      "The first step is right, but the sigmoid sinus continues as the internal jugular vein. The vertebral veins receive the vertebral venous plexus that drains the spinal cord.",
      ""

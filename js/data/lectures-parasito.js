@@ -3538,8 +3538,8 @@ SINA.lectures["parasito-malaria"] = {
       "Anopheles bite:",
       "sporozoites"
      ],
-     "lx": 140.0,
-     "ly": 68.0
+     "lx": 140,
+     "ly": 68
     },
     "liver": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"280\" y=\"40\" width=\"210\" height=\"60\" rx=\"10\"/>",
@@ -3547,8 +3547,8 @@ SINA.lectures["parasito-malaria"] = {
       "Liver (exo-erythrocytic):",
       "schizonts; vivax/ovale hypnozoites"
      ],
-     "lx": 385.0,
-     "ly": 68.0
+     "lx": 385,
+     "ly": 68
     },
     "rbc": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"520\" y=\"40\" width=\"210\" height=\"60\" rx=\"10\"/>",
@@ -3556,8 +3556,8 @@ SINA.lectures["parasito-malaria"] = {
       "Red cells: ring → trophozoite",
       "→ schizont → merozoites"
      ],
-     "lx": 625.0,
-     "ly": 68.0
+     "lx": 625,
+     "ly": 68
     },
     "fever": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"520\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -3565,8 +3565,8 @@ SINA.lectures["parasito-malaria"] = {
       "Synchronous rupture",
       "→ fever paroxysm"
      ],
-     "lx": 620.0,
-     "ly": 198.0
+     "lx": 620,
+     "ly": 198
     },
     "gam": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"280\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -3574,8 +3574,8 @@ SINA.lectures["parasito-malaria"] = {
       "Gametocytes taken",
       "by a mosquito"
      ],
-     "lx": 380.0,
-     "ly": 198.0
+     "lx": 380,
+     "ly": 198
     },
     "mosq": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f7d9b8\" x=\"40\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -3583,16 +3583,16 @@ SINA.lectures["parasito-malaria"] = {
       "Mosquito: sexual cycle",
       "→ sporozoites"
      ],
-     "lx": 140.0,
-     "ly": 198.0
+     "lx": 140,
+     "ly": 198
     }
    },
    "arrows": {
     "bite": [
      {
       "t": [
-       40.0,
-       48.0
+       40,
+       48
       ],
       "d": [
        -70,
@@ -3604,8 +3604,8 @@ SINA.lectures["parasito-malaria"] = {
     "liver": [
      {
       "t": [
-       280.0,
-       48.0
+       280,
+       48
       ],
       "d": [
        -70,
@@ -3617,8 +3617,8 @@ SINA.lectures["parasito-malaria"] = {
     "rbc": [
      {
       "t": [
-       520.0,
-       48.0
+       520,
+       48
       ],
       "d": [
        -70,
@@ -3630,8 +3630,8 @@ SINA.lectures["parasito-malaria"] = {
     "fever": [
      {
       "t": [
-       520.0,
-       178.0
+       520,
+       178
       ],
       "d": [
        -70,
@@ -3643,8 +3643,8 @@ SINA.lectures["parasito-malaria"] = {
     "gam": [
      {
       "t": [
-       280.0,
-       178.0
+       280,
+       178
       ],
       "d": [
        -70,
@@ -3656,8 +3656,8 @@ SINA.lectures["parasito-malaria"] = {
     "mosq": [
      {
       "t": [
-       40.0,
-       178.0
+       40,
+       178
       ],
       "d": [
        -70,
@@ -3950,14 +3950,7 @@ SINA.lectures["parasito-malaria"] = {
     "RDT alone"
    ],
    "answer": 0,
-   "why": "The thick drop is more sensitive.",
-   "slides": [
-    {
-     "src": "files/slides/parasito-malaria/49.jpg",
-     "lec": "Malaria",
-     "n": 49
-    }
-   ]
+   "why": "The thick drop is more sensitive."
   },
   {
    "q": "Rapid diagnostic tests for malaria:",
@@ -4338,8 +4331,8 @@ SINA.lectures["parasito-toxoplasmosis"] = {
       "Cat (definitive host):",
       "oocysts in faeces"
      ],
-     "lx": 140.0,
-     "ly": 68.0
+     "lx": 140,
+     "ly": 68
     },
     "soil": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"280\" y=\"40\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -4347,8 +4340,8 @@ SINA.lectures["parasito-toxoplasmosis"] = {
       "Oocysts sporulate in soil:",
       "water, vegetables"
      ],
-     "lx": 380.0,
-     "ly": 68.0
+     "lx": 380,
+     "ly": 68
     },
     "meat": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"520\" y=\"40\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -4356,8 +4349,8 @@ SINA.lectures["parasito-toxoplasmosis"] = {
       "Tissue cysts in meat",
       "(bradyzoites)"
      ],
-     "lx": 620.0,
-     "ly": 68.0
+     "lx": 620,
+     "ly": 68
     },
     "human": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"280\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -4365,8 +4358,8 @@ SINA.lectures["parasito-toxoplasmosis"] = {
       "Human (intermediate host):",
       "dead end"
      ],
-     "lx": 380.0,
-     "ly": 198.0
+     "lx": 380,
+     "ly": 198
     },
     "fetus": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"40\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -4374,8 +4367,8 @@ SINA.lectures["parasito-toxoplasmosis"] = {
       "Transplacental",
       "tachyzoites → fetus"
      ],
-     "lx": 140.0,
-     "ly": 198.0
+     "lx": 140,
+     "ly": 198
     },
     "imm": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f7d9b8\" x=\"520\" y=\"170\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -4383,16 +4376,16 @@ SINA.lectures["parasito-toxoplasmosis"] = {
       "Reactivation in AIDS:",
       "encephalitis"
      ],
-     "lx": 620.0,
-     "ly": 198.0
+     "lx": 620,
+     "ly": 198
     }
    },
    "arrows": {
     "cat": [
      {
       "t": [
-       40.0,
-       48.0
+       40,
+       48
       ],
       "d": [
        -70,
@@ -4404,8 +4397,8 @@ SINA.lectures["parasito-toxoplasmosis"] = {
     "soil": [
      {
       "t": [
-       280.0,
-       48.0
+       280,
+       48
       ],
       "d": [
        -70,
@@ -4417,8 +4410,8 @@ SINA.lectures["parasito-toxoplasmosis"] = {
     "meat": [
      {
       "t": [
-       520.0,
-       48.0
+       520,
+       48
       ],
       "d": [
        -70,
@@ -4430,8 +4423,8 @@ SINA.lectures["parasito-toxoplasmosis"] = {
     "human": [
      {
       "t": [
-       280.0,
-       178.0
+       280,
+       178
       ],
       "d": [
        -70,
@@ -4443,8 +4436,8 @@ SINA.lectures["parasito-toxoplasmosis"] = {
     "fetus": [
      {
       "t": [
-       40.0,
-       178.0
+       40,
+       178
       ],
       "d": [
        -70,
@@ -4456,8 +4449,8 @@ SINA.lectures["parasito-toxoplasmosis"] = {
     "imm": [
      {
       "t": [
-       520.0,
-       178.0
+       520,
+       178
       ],
       "d": [
        -70,
@@ -4747,11 +4740,6 @@ SINA.lectures["parasito-toxoplasmosis"] = {
      "src": "files/slides/parasito-toxoplasmosis/22.jpg",
      "lec": "Toxoplasmosis",
      "n": 22
-    },
-    {
-     "src": "files/slides/parasito-toxoplasmosis/26.jpg",
-     "lec": "Toxoplasmosis",
-     "n": 26
     }
    ]
   },

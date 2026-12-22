@@ -321,7 +321,7 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 17-year-old girl has had hearing loss in her left ear for six months. Testing shows a left sensorineural hearing loss with poor speech discrimination and absent acoustic reflexes, and auditory brainstem responses are absent on the left until 90 dB, while the right side responds normally at 20 dB. After two months with a hearing aid and no improvement, MRI shows a 3 cm tumour arising from the left eighth cranial nerve at the cerebellopontine angle.",
   "qs": [
    {
-    "q": "Which other cranial nerve, leaving the brainstem right beside this one, is most at risk as the tumour grows?",
+    "q": "Which other cranial nerve leaves the brainstem right beside this one, and so lies against the tumour?",
     "options": [
      "The hypoglossal nerve, CN XII",
      "The facial nerve, CN VII",
@@ -1023,16 +1023,16 @@ SINA.vbank = (SINA.vbank || []).concat([
    {
     "q": "Damage to which structure best explains why her two hands work against each other?",
     "options": [
-     "The corpus callosum, joining the hemispheres above the fornix",
-     "The internal capsule, carrying the corticospinal tract",
-     "The posterior white commissure, joining the hemispheres under the epiphysis",
-     "The fornix, linking the hippocampus to the mammillary bodies"
+     "The corpus callosum, above the fornix",
+     "The internal capsule, beside the thalamus",
+     "The posterior white commissure, under the epiphysis",
+     "The fornix, below the corpus callosum"
     ],
     "why": "Her hands behave as if each hemisphere acted alone, which points to loss of the connection between the hemispheres. The corpus callosum is the white matter tract that connects the two cerebral hemispheres, with 200 million fibres joining their lobes. It has a genu in front, a body, and a splenium behind, matching this infarct along its whole length. Beyond the course: this is called callosal alien hand syndrome.",
     "notes": [
      "",
-     "Damage to the internal capsule weakens the opposite side, but it does not make one hand act against the other, and her weakness is only mild.",
-     "The posterior white commissure does unite the hemispheres, but it is a small bundle under the epiphysis, in the posterior wall of the third ventricle. It has no body or ends to match this long lesion.",
+     "The internal capsule lies within one hemisphere, between the thalamus and the lenticular nucleus, not in the midline. Damage to it weakens the opposite side, but it does not make one hand act against the other.",
+     "The posterior white commissure is a small bundle under the epiphysis, in the posterior wall of the third ventricle. It has no body or ends to match this long lesion, and it does not link the two cerebral hemispheres.",
      "The fornix is a C-shaped bundle below the corpus callosum, the main pathway of the hippocampus in the limbic system. It does not coordinate the two hands."
     ],
     "slides": [
@@ -1266,7 +1266,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "anat3-cerebrum"
   ],
   "title": "A changed man",
-  "stem": "A 58-year-old accountant has become careless and impulsive over a year. His family says his personality has changed, he makes poor judgements with money and he can no longer plan or solve everyday problems. His strength, sensation, vision and hearing are normal. Imaging shows a slowly growing mass in one lobe.",
+  "stem": "A 58-year-old accountant has become careless and impulsive over a year. His family says his personality has changed, he makes poor judgements with money and he can no longer plan or solve everyday problems. Imaging shows a slowly growing mass in one lobe.",
   "qs": [
    {
     "q": "In which lobe, and where relative to the main sulci, is the mass most likely to be?",
@@ -1278,9 +1278,9 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "why": "Personality, behaviour, judgement, planning and problem solving are all listed as functions of the frontal lobe. The frontal lobe makes up 40% of the weight of the hemisphere and lies in front of the central sulcus of Rolando, which separates it from the parietal lobe. Behavioural disorders are one of the signs that help locate a lesion in the cerebrum.",
     "notes": [
-     "The parietal lobe handles touch, pain and temperature, which are normal. Personality and judgement belong to the frontal lobe.",
-     "The occipital lobe interprets vision, which is normal.",
-     "The temporal lobe serves memory and hearing, and his hearing is normal. Personality and judgement belong to the frontal lobe.",
+     "The parietal lobe handles touch, pain and temperature and interprets language and spatial perception. Personality, judgement and planning belong to the frontal lobe.",
+     "The occipital lobe interprets vision, colour, light and movement. Personality, judgement and planning belong to the frontal lobe.",
+     "The temporal lobe serves memory, hearing and the understanding of language. Personality, judgement and planning belong to the frontal lobe.",
      ""
     ],
     "slides": [
@@ -1327,7 +1327,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "The posterior cerebral artery",
      "The anterior cerebral artery"
     ],
-    "why": "The paired grey masses whose medial walls form the lateral walls of the third ventricle are the thalami. The thalamus is supplied by branches of the posterior cerebral artery, divided into four regions, one of which is paramedian. Beyond the course: in some people a single paramedian artery, the artery of Percheron, arises from the first segment of one posterior cerebral artery and feeds both thalami, so its occlusion infarcts both, and the role of the thalamus in consciousness fits his coma.",
+    "why": "The paired grey masses whose medial walls form the lateral walls of the third ventricle are the thalami. The slides give the blood supply of the thalamus to branches of the posterior cerebral artery, in four regions, one of which is paramedian. Beyond the course: the anterior region is usually fed from the posterior communicating artery. Beyond the course: in some people a single paramedian artery, the artery of Percheron, arises from the first segment of one posterior cerebral artery and feeds both thalami, so its occlusion infarcts both, and the role of the thalamus in consciousness fits his coma.",
     "notes": [
      "Through its lenticulostriate branches the middle cerebral artery supplies the lentiform nucleus and the posterior limb of the internal capsule. The slides give the thalamus to branches of the posterior cerebral artery.",
      "The superior cerebellar artery is a branch of the basilar artery for the cerebellum and brainstem, not the thalamus.",
@@ -1714,7 +1714,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "anat3-diencephalon"
   ],
   "title": "Sleepless after surgery",
-  "stem": "A 30-year-old woman has a small tumour removed from the posterior wall of the third ventricle, where it sat in the groove between the two superior colliculi, below the splenium of the corpus callosum. Over the following months she sleeps badly, her sleep-wake rhythm drifts out of step with day and night, and she feels low in mood. Her strength, movements, sensation, appetite and thirst are normal.",
+  "stem": "A 30-year-old woman has a small tumour removed from the posterior wall of the third ventricle, where it sat in the groove between the two superior colliculi, below the splenium of the corpus callosum. Over the following months she sleeps badly, her sleep-wake rhythm drifts out of step with day and night, and she feels low in mood.",
   "qs": [
    {
     "q": "Which structure was most likely removed with the tumour?",
@@ -1724,11 +1724,11 @@ SINA.vbank = (SINA.vbank || []).concat([
      "The pulvinar of the thalamus",
      "The pineal gland of the epithalamus"
     ],
-    "why": "A structure projecting from the posterior wall of the third ventricle, between the superior colliculi and below the splenium, is the pineal gland, part of the epithalamus. Its pinealocytes secrete melatonin in response to darkness, and melatonin is involved in circadian rhythms, the sleep-wake cycle. Dysfunction of the epithalamus is linked to sleeping disorders and depression, and low levels of melatonin typically give rise to mood disorders.",
+    "why": "A structure projecting from the posterior wall of the third ventricle, between the superior colliculi and below the splenium, is the pineal gland, part of the epithalamus. Its pinealocytes secrete melatonin in response to darkness, and melatonin is involved in circadian rhythms, the sleep-wake cycle. The slides link dysfunction of the epithalamus to sleeping disorders and mood disorders such as depression.",
     "notes": [
      "The habenular nuclei also belong to the epithalamus, but they lie above the thalamus at its posterior end, not in the groove between the superior colliculi, and the slides give melatonin and circadian rhythm to the pineal gland.",
-     "The hypothalamus forms the floor of the third ventricle, not its posterior wall, and her appetite and thirst are normal.",
-     "The pulvinar is the posterior end of the thalamus, lateral to the pineal gland rather than between the colliculi, and it relays sensation, which is normal here.",
+     "The hypothalamus forms the floor of the third ventricle, not its posterior wall, and the slides give melatonin and circadian rhythm to the pineal gland.",
+     "The pulvinar is the posterior end of the thalamus, lateral to the pineal gland rather than between the colliculi, and it is not the source of melatonin.",
      ""
     ],
     "slides": [

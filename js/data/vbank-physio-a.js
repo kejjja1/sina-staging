@@ -98,8 +98,8 @@ SINA.vbank = (SINA.vbank || []).concat([
   ],
   "source": {
    "t": "Pediatric Herpes Zoster",
-   "j": "Quesada D et al. Clinical Practice Cases in Emergency Medicine, 2019",
-   "pub": "Clinical Practice Cases in Emergency Medicine, 2019",
+   "j": "Quesada D et al. Clinical Practice and Cases in Emergency Medicine, 2019",
+   "pub": "Clinical Practice and Cases in Emergency Medicine, 2019",
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7012562"
   },
   "dx": "Herpes zoster in the sixth thoracic dermatome on the left, in a healthy child. He was treated with acyclovir and acetaminophen, the rash lasted about eight days and healed with no lasting pain. Reactivation of the virus is beyond the course."
@@ -556,10 +556,10 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Less GABA and glycine reach his motor neurons, so fewer IPSPs offset their EPSPs",
      "Less GABA and glycine reach his motor neurons, so their resting potential rises above threshold"
     ],
-    "why": "GABA and glycine are the inhibitory transmitters of the lecture. They open channels that let Cl- in and produce IPSPs that hyperpolarize the motor neuron and reduce its firing, and the lecture says EPSPs and IPSPs are summed and can cancel each other out at the axon hillock. Tetanus toxin blocks the release of GABA and glycine from inhibitory interneurons in the spinal cord, so the motor neurons lose their IPSPs, excitatory input reaches threshold far more often, and the muscles go into spasm. The muscle fibres themselves are driven by acetylcholine at the neuromuscular junction, where the lecture makes it excitatory through nicotinic receptors. Where the toxin acts in the cord is beyond the course.",
+    "why": "GABA and glycine are the inhibitory transmitters of the lecture. They open channels that let Cl- in and produce IPSPs that hyperpolarize the motor neuron and reduce its firing, and the lecture says EPSPs and IPSPs are summed and can cancel each other out at the axon hillock. Tetanus toxin blocks the release of GABA and glycine from inhibitory interneurons in the spinal cord, so the motor neurons lose their IPSPs, excitatory input reaches threshold far more often, and the muscles go into spasm. The muscle fibres themselves are driven by acetylcholine at the neuromuscular junction, where the lecture makes it excitatory through nicotinic receptors. Slide 38 wrongly places this at the neuromuscular junction. How the toxin travels to the spinal cord is beyond the course.",
     "notes": [
-     "The lecture has GABA and glycine act on postsynaptic neurons, summed with EPSPs at the axon hillock. At the neuromuscular junction the transmitter is ACh, excitatory through nicotinic receptors, so the lost inhibition lies on the motor neurons.",
-     "The lecture has GABA and glycine hyperpolarize postsynaptic neurons. Skeletal muscle fibres contract when their motor neuron fires and releases ACh, so the spasms come from overactive motor neurons, not from fibres firing by themselves.",
+     "Slide 38 places the toxin at neuromuscular synapses, but no inhibitory neurons end at the neuromuscular junction, where the only transmitter is ACh, excitatory through nicotinic receptors. The lecture has GABA and glycine act on postsynaptic neurons, summed with EPSPs at the axon hillock, so the lost inhibition lies on the motor neurons.",
+     "Slide 38 places the toxin at neuromuscular synapses, but that is wrong. There are no inhibitory neurons at the neuromuscular junction. The toxin blocks GABA and glycine release from inhibitory interneurons onto motor neurons in the spinal cord and brainstem. Skeletal muscle fibres contract only when their motor neuron fires and releases ACh.",
      "",
      "IPSPs offset EPSPs at the axon hillock, but the lecture explains the resting potential by K+, Na+ and trapped proteins, not by inhibitory input. Losing IPSPs leaves rest near minus 70 mV and lets EPSPs reach threshold more easily."
     ],
@@ -588,6 +588,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/physio-chemical/28.jpg",
       "lec": "Synapses and chemical communication",
       "n": 28
+     },
+     {
+      "src": "files/slides/physio-chemical/38.jpg",
+      "lec": "Synapses and chemical communication",
+      "n": 38
      },
      {
       "src": "files/slides/physio-neurons/46.jpg",
@@ -865,7 +870,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "notes": [
      "This reverses the two routes. The lecture integrates the withdrawal reflex in the spinal cord and places awareness of pain in the primary somatosensory cortex.",
      "The intro lecture says C fibres are the slowly conducting ones and myelinated Aδ axons are the fast ones. The difference here lies in where the signal is integrated.",
-     "The lecture gives every reflex arc an integration step in the CNS, and for the withdrawal reflex an interneuron in the spinal cord between the sensory and motor neurons.",
+     "The lecture gives every reflex arc an integration step in the CNS, and for the withdrawal reflex this lies in interneurons of the spinal cord, between the sensory and motor neurons.",
      ""
     ],
     "slides": [

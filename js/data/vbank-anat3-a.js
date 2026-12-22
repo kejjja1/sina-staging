@@ -295,30 +295,25 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 28-year-old man has noticed his left eyeball sinking, slowly and painlessly, over about 8 months. He has had no facial trauma and no eye surgery. Examination shows enophthalmos and vertical dystopia on the left. CT shows complete opacification of the left maxillary sinus with its ostium blocked, inward bowing of its medial and lateral walls and a smaller sinus volume.",
   "qs": [
    {
-    "q": "Downward displacement of which wall of this sinus best explains the change in his eye?",
+    "q": "In the pyramid description of this sinus, which part lies on its lateral side, where the CT shows a wall bowed inward?",
     "options": [
-     "The roof",
-     "The floor",
-     "The apex",
-     "The base"
+     "The apex, at the zygomatic process of the maxilla",
+     "The apex, at the body of the zygomatic bone",
+     "The base, at the body of the zygomatic bone",
+     "The base, at the zygomatic process of the maxilla"
     ],
-    "why": "The maxillary sinus is a pyramid whose roof lies at the inferior orbital margin, under the eye. When the blocked sinus collapsed, its roof was pulled down, the orbit became larger and the eyeball sank back and down. Beyond the course: this is called silent sinus syndrome.",
+    "why": "The maxillary sinus completely fills the body of the maxilla and is shaped like a pyramid. Its base is the lateral wall of the nose, on its medial side, and its apex lies laterally, at the zygomatic process of the maxilla. Its roof is the inferior orbital margin, under the eye, and its floor is the alveolus of the maxilla, so when the blocked sinus collapsed and its roof was pulled down, the eye sank. Beyond the course: this is called silent sinus syndrome.",
     "notes": [
      "",
-     "The floor is formed by the alveolus of the maxilla, which holds the roots of the upper teeth. Moving it would not change the position of the eye.",
-     "The apex is the lateral tip of the sinus, extending into the zygomatic process of the maxilla. It does not support the eyeball.",
-     "The base is formed by the lateral wall of the nose. Its bowing inward does not lower the eye."
+     "The lateral part is the apex, but the course places it at the zygomatic process of the maxilla. The sinus fills the body of the maxilla, not the zygomatic bone.",
+     "The base is the lateral wall of the nose, on the medial side of the sinus, and the course places the lateral apex at the zygomatic process of the maxilla, not in the zygomatic bone.",
+     "The base of this sinus is the lateral wall of the nose, on its medial side. The part at the zygomatic process of the maxilla is the apex."
     ],
     "slides": [
      {
       "src": "files/slides/anat3-sinuses/18.jpg",
       "lec": "Nose and paranasal sinuses",
       "n": 18
-     },
-     {
-      "src": "files/slides/anat3-sinuses/09.jpg",
-      "lec": "Nose and paranasal sinuses",
-      "n": 9
      }
     ],
     "answer": 0

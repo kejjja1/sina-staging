@@ -4101,7 +4101,7 @@ SINA.lectures["physio1-pulmonary-vascular"] = {
       "low alveolar PO₂"
      ],
      "lx": 132.5,
-     "ly": 68.0
+     "ly": 68
     },
     "hpv": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"270\" y=\"40\" width=\"220\" height=\"60\" rx=\"10\"/>",
@@ -4109,8 +4109,8 @@ SINA.lectures["physio1-pulmonary-vascular"] = {
       "Hypoxic pulmonary",
       "vasoconstriction"
      ],
-     "lx": 380.0,
-     "ly": 68.0
+     "lx": 380,
+     "ly": 68
     },
     "redir": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"510\" y=\"40\" width=\"235\" height=\"60\" rx=\"10\"/>",
@@ -4119,7 +4119,7 @@ SINA.lectures["physio1-pulmonary-vascular"] = {
       "well-ventilated alveoli"
      ],
      "lx": 627.5,
-     "ly": 68.0
+     "ly": 68
     },
     "lowq": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"15\" y=\"170\" width=\"235\" height=\"60\" rx=\"10\"/>",
@@ -4128,7 +4128,7 @@ SINA.lectures["physio1-pulmonary-vascular"] = {
       "low alveolar PCO₂"
      ],
      "lx": 132.5,
-     "ly": 198.0
+     "ly": 198
     },
     "bc": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"270\" y=\"170\" width=\"220\" height=\"60\" rx=\"10\"/>",
@@ -4136,8 +4136,8 @@ SINA.lectures["physio1-pulmonary-vascular"] = {
       "Local bronchoconstriction",
       "(less airflow)"
      ],
-     "lx": 380.0,
-     "ly": 198.0
+     "lx": 380,
+     "ly": 198
     },
     "match": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f7d9b8\" x=\"510\" y=\"170\" width=\"235\" height=\"60\" rx=\"10\"/>",
@@ -4146,15 +4146,15 @@ SINA.lectures["physio1-pulmonary-vascular"] = {
       "well-perfused alveoli"
      ],
      "lx": 627.5,
-     "ly": 198.0
+     "ly": 198
     }
    },
    "arrows": {
     "lowv": [
      {
       "t": [
-       15.0,
-       48.0
+       15,
+       48
       ],
       "d": [
        -70,
@@ -4166,8 +4166,8 @@ SINA.lectures["physio1-pulmonary-vascular"] = {
     "hpv": [
      {
       "t": [
-       270.0,
-       48.0
+       270,
+       48
       ],
       "d": [
        -70,
@@ -4179,8 +4179,8 @@ SINA.lectures["physio1-pulmonary-vascular"] = {
     "redir": [
      {
       "t": [
-       510.0,
-       48.0
+       510,
+       48
       ],
       "d": [
        -70,
@@ -4192,8 +4192,8 @@ SINA.lectures["physio1-pulmonary-vascular"] = {
     "lowq": [
      {
       "t": [
-       15.0,
-       178.0
+       15,
+       178
       ],
       "d": [
        -70,
@@ -4205,8 +4205,8 @@ SINA.lectures["physio1-pulmonary-vascular"] = {
     "bc": [
      {
       "t": [
-       270.0,
-       178.0
+       270,
+       178
       ],
       "d": [
        -70,
@@ -4218,8 +4218,8 @@ SINA.lectures["physio1-pulmonary-vascular"] = {
     "match": [
      {
       "t": [
-       510.0,
-       178.0
+       510,
+       178
       ],
       "d": [
        -70,
@@ -4326,19 +4326,7 @@ SINA.lectures["physio1-pulmonary-vascular"] = {
     "Normal"
    ],
    "answer": 1,
-   "why": "Dead space, high V/Q.",
-   "slides": [
-    {
-     "src": "files/slides/physio1-pulmonary-vascular/20.jpg",
-     "lec": "Pulmonary vascular physiology",
-     "n": 20
-    },
-    {
-     "src": "files/slides/physio1-pulmonary-vascular/21.jpg",
-     "lec": "Pulmonary vascular physiology",
-     "n": 21
-    }
-   ]
+   "why": "Dead space, high V/Q."
   },
   {
    "q": "In asthma, affected alveoli are:",
@@ -4349,19 +4337,7 @@ SINA.lectures["physio1-pulmonary-vascular"] = {
     "Collapsed and unperfused only"
    ],
    "answer": 1,
-   "why": "Low V/Q.",
-   "slides": [
-    {
-     "src": "files/slides/physio1-pulmonary-vascular/20.jpg",
-     "lec": "Pulmonary vascular physiology",
-     "n": 20
-    },
-    {
-     "src": "files/slides/physio1-pulmonary-vascular/21.jpg",
-     "lec": "Pulmonary vascular physiology",
-     "n": 21
-    }
-   ]
+   "why": "Low V/Q."
   },
   {
    "q": "A poorly perfused lung region responds with:",
@@ -7304,8 +7280,8 @@ SINA.lectures["physio1-pancreas"] = {
       "Acid chyme",
       "in duodenum"
      ],
-     "lx": 115.0,
-     "ly": 68.0
+     "lx": 115,
+     "ly": 68
     },
     "sec": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"270\" y=\"40\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -7313,8 +7289,8 @@ SINA.lectures["physio1-pancreas"] = {
       "S cells:",
       "secretin"
      ],
-     "lx": 370.0,
-     "ly": 68.0
+     "lx": 370,
+     "ly": 68
     },
     "duct": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"530\" y=\"40\" width=\"215\" height=\"60\" rx=\"10\"/>",
@@ -7323,7 +7299,7 @@ SINA.lectures["physio1-pancreas"] = {
       "(CFTR, Cl⁻/HCO₃⁻)"
      ],
      "lx": 637.5,
-     "ly": 68.0
+     "ly": 68
     },
     "fat": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"15\" y=\"200\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -7331,8 +7307,8 @@ SINA.lectures["physio1-pancreas"] = {
       "Fat and amino acids",
       "in duodenum"
      ],
-     "lx": 115.0,
-     "ly": 228.0
+     "lx": 115,
+     "ly": 228
     },
     "cck": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"270\" y=\"200\" width=\"200\" height=\"60\" rx=\"10\"/>",
@@ -7340,8 +7316,8 @@ SINA.lectures["physio1-pancreas"] = {
       "I cells:",
       "CCK"
      ],
-     "lx": 370.0,
-     "ly": 228.0
+     "lx": 370,
+     "ly": 228
     },
     "acin": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f7d9b8\" x=\"530\" y=\"200\" width=\"215\" height=\"60\" rx=\"10\"/>",
@@ -7350,7 +7326,7 @@ SINA.lectures["physio1-pancreas"] = {
       "zymogens"
      ],
      "lx": 637.5,
-     "ly": 228.0
+     "ly": 228
     },
     "ek": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d9ecec\" x=\"450\" y=\"320\" width=\"295\" height=\"60\" rx=\"10\"/>",
@@ -7359,15 +7335,15 @@ SINA.lectures["physio1-pancreas"] = {
       "→ trypsin → cascade"
      ],
      "lx": 597.5,
-     "ly": 348.0
+     "ly": 348
     }
    },
    "arrows": {
     "acid": [
      {
       "t": [
-       15.0,
-       48.0
+       15,
+       48
       ],
       "d": [
        -70,
@@ -7379,8 +7355,8 @@ SINA.lectures["physio1-pancreas"] = {
     "sec": [
      {
       "t": [
-       270.0,
-       48.0
+       270,
+       48
       ],
       "d": [
        -70,
@@ -7392,8 +7368,8 @@ SINA.lectures["physio1-pancreas"] = {
     "duct": [
      {
       "t": [
-       530.0,
-       48.0
+       530,
+       48
       ],
       "d": [
        -70,
@@ -7405,8 +7381,8 @@ SINA.lectures["physio1-pancreas"] = {
     "fat": [
      {
       "t": [
-       15.0,
-       208.0
+       15,
+       208
       ],
       "d": [
        -70,
@@ -7418,8 +7394,8 @@ SINA.lectures["physio1-pancreas"] = {
     "cck": [
      {
       "t": [
-       270.0,
-       208.0
+       270,
+       208
       ],
       "d": [
        -70,
@@ -7431,8 +7407,8 @@ SINA.lectures["physio1-pancreas"] = {
     "acin": [
      {
       "t": [
-       530.0,
-       208.0
+       530,
+       208
       ],
       "d": [
        -70,
@@ -7444,8 +7420,8 @@ SINA.lectures["physio1-pancreas"] = {
     "ek": [
      {
       "t": [
-       450.0,
-       328.0
+       450,
+       328
       ],
       "d": [
        -70,
@@ -7485,14 +7461,7 @@ SINA.lectures["physio1-pancreas"] = {
     "Somatostatin"
    ],
    "answer": 1,
-   "why": "Released by acid chyme.",
-   "slides": [
-    {
-     "src": "files/slides/physio1-pancreas/04.jpg",
-     "lec": "Exocrine pancreas",
-     "n": 4
-    }
-   ]
+   "why": "Released by acid chyme."
   },
   {
    "q": "CCK is released in response to:",

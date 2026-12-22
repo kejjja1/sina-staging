@@ -11142,11 +11142,6 @@ SINA.lectures["physio-pain"] = {
      "src": "files/slides/physio-pain/60.jpg",
      "lec": "Physiology of pain",
      "n": 60
-    },
-    {
-     "src": "files/slides/physio-pain/61.jpg",
-     "lec": "Physiology of pain",
-     "n": 61
     }
    ],
    "followUps": {}

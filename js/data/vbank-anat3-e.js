@@ -195,7 +195,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "why": "Wasting means loss of the lower motor neurons that supply the muscle, and their cell bodies lie in the ventral horn. Within the ventral horn the lateral group is destined for the limbs, and the more laterally placed neurons supply distal muscles, so the small muscles of the hand depend on it. A central cavity spreading forward into the ventral horn of the cervical enlargement, C4 to T1, which serves the upper limb, destroys these cells.",
     "notes": [
-     "The medial group supplies the trunk, head and neck. Distal limb muscles such as those of the hand come from the lateral group.",
+     "The medial group supplies the axial muscles of the neck and trunk. Distal limb muscles such as those of the hand come from the lateral group.",
      "The substantia gelatinosa is where pain fibres synapse. It is sensory, so its loss cannot waste muscle.",
      "Lateral horn cells are sympathetic preganglionic neurons. Their loss does not waste skeletal muscle.",
      ""
@@ -219,7 +219,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/anat3-descending-tracts/48.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 51
+      "n": 48
      }
     ],
     "answer": 3
@@ -254,7 +254,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "notes": [
      "The anterior corticospinal tract supplies the axial trunk muscles. Limb muscles, the arms included, are served by the lateral corticospinal tract.",
      "In the lateral corticospinal tract the cervical fibres lie innermost, not at the edge. In any case, fibres for the arms have already left the tract above T8.",
-     "The medial group of the ventral horn supplies the trunk, head and neck. Limb muscles come from the lateral group, and those for the arms sit in the cervical enlargement.",
+     "The medial group of the ventral horn supplies the axial muscles of the neck and trunk. Limb muscles come from the lateral group, and those for the arms sit in the cervical enlargement.",
      ""
     ],
     "slides": [
@@ -281,7 +281,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/anat3-descending-tracts/29.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 31
+      "n": 29
      }
     ],
     "answer": 3
@@ -441,22 +441,22 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/anat3-ascending-tracts/05.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 6
+      "n": 5
      },
      {
       "src": "files/slides/anat3-ascending-tracts/09.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 10
+      "n": 9
      },
      {
       "src": "files/slides/anat3-ascending-tracts/11.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 12
+      "n": 11
      },
      {
       "src": "files/slides/anat3-ascending-tracts/35.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 36
+      "n": 35
      },
      {
       "src": "files/slides/anat3-spinal-cord/43.jpg",
@@ -503,22 +503,22 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/anat3-ascending-tracts/11.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 12
+      "n": 11
      },
      {
       "src": "files/slides/anat3-ascending-tracts/09.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 10
+      "n": 9
      },
      {
       "src": "files/slides/anat3-ascending-tracts/28.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 29
+      "n": 28
      },
      {
       "src": "files/slides/anat3-ascending-tracts/34.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 35
+      "n": 34
      }
     ],
     "answer": 0
@@ -560,22 +560,22 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/anat3-ascending-tracts/05.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 6
+      "n": 5
      },
      {
       "src": "files/slides/anat3-ascending-tracts/09.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 10
+      "n": 9
      },
      {
       "src": "files/slides/anat3-ascending-tracts/14.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 15
+      "n": 14
      },
      {
       "src": "files/slides/anat3-ascending-tracts/33.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 34
+      "n": 33
      }
     ],
     "answer": 3
@@ -617,22 +617,22 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/anat3-ascending-tracts/05.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 6
+      "n": 5
      },
      {
       "src": "files/slides/anat3-ascending-tracts/09.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 10
+      "n": 9
      },
      {
       "src": "files/slides/anat3-ascending-tracts/11.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 12
+      "n": 11
      },
      {
       "src": "files/slides/anat3-ascending-tracts/33.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 34
+      "n": 33
      }
     ],
     "answer": 3
@@ -656,45 +656,45 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 49-year-old woman with poorly controlled diabetes develops vertigo, nausea, vomiting and a tendency to fall to her left. The next morning the left half of her face tingles and then loses pain and temperature sensation, and a day later pain and temperature sensation is lost over the right side of her body. Cerebellar signs are positive on her left side. MRI shows an acute infarct in the left dorsal medulla.",
   "qs": [
    {
-    "q": "Damage to fibres in which structure best explains the side of her cerebellar signs?",
+    "q": "Damage to which fibres best explains why her cerebellar signs are on the left?",
     "options": [
-     "The left superior cerebellar peduncle",
-     "The right inferior cerebellar peduncle",
-     "The left inferior cerebellar peduncle",
-     "The right superior cerebellar peduncle"
+     "Posterior spinocerebellar fibres that ascend on their own side and enter the cerebellum through the superior peduncle",
+     "Posterior spinocerebellar fibres that cross in the spinal cord and enter the cerebellum through the inferior peduncle",
+     "Posterior spinocerebellar fibres that ascend on their own side and enter the cerebellum through the inferior peduncle",
+     "Posterior spinocerebellar fibres that cross in the spinal cord and enter the cerebellum through the superior peduncle"
     ],
-    "why": "The posterior spinocerebellar and cuneocerebellar tracts carry unconscious proprioception up on the same side and enter the cerebellum through the inferior cerebellar peduncle. An infarct of the left dorsal medulla catches these fibres on their way into the left half of the cerebellum, so incoordination appears on the left. Pain and temperature from the body travel in fibres that already crossed in the spinal cord, which is why that loss is on her right.",
+    "why": "The posterior spinocerebellar tract carries unconscious proprioception from the lower limb up on its own side to the ipsilateral cerebellum, and it enters the cerebellum through the inferior cerebellar peduncle. An infarct of the left dorsal medulla catches these fibres on their way into the left half of the cerebellum, which receives the left side of the body, so incoordination appears on the left. Pain and temperature from the body travel in fibres that already crossed in the spinal cord, which is why that loss is on her right.",
     "notes": [
-     "The superior peduncle carries cerebellar output up to the red nucleus and thalamus, with the anterior spinocerebellar fibres. It is not the route by which the medulla feeds the cerebellum.",
-     "Spinocerebellar input stays on its own side, and a left medullary infarct does not reach the right peduncle.",
+     "The posterior spinocerebellar tract enters through the inferior cerebellar peduncle. The superior peduncle carries the cerebellar output to the red nucleus and thalamus.",
+     "The posterior spinocerebellar tract does not cross. Fibres that crossed in the spinal cord, like those for pain and temperature, carry the opposite side of the body, which is why her body pain loss is on the right.",
      "",
-     "This is the wrong peduncle and the wrong side. The superior peduncle carries mainly cerebellar output, and the infarct is on the left."
+     "The posterior spinocerebellar tract neither crosses nor uses the superior peduncle. Crossing twice and entering through the superior peduncle describes the anterior spinocerebellar tract."
     ],
     "slides": [
      {
       "src": "files/slides/anat3-ascending-tracts/13.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 14
+      "n": 13
      },
      {
       "src": "files/slides/anat3-ascending-tracts/14.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 15
+      "n": 14
      },
      {
       "src": "files/slides/anat3-ascending-tracts/15.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 16
+      "n": 15
      },
      {
       "src": "files/slides/anat3-ascending-tracts/16.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 17
+      "n": 16
      },
      {
       "src": "files/slides/anat3-ascending-tracts/19.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 20
+      "n": 19
      }
     ],
     "answer": 2
@@ -736,22 +736,22 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/anat3-ascending-tracts/05.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 6
+      "n": 5
      },
      {
       "src": "files/slides/anat3-ascending-tracts/09.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 10
+      "n": 9
      },
      {
       "src": "files/slides/anat3-ascending-tracts/11.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 12
+      "n": 11
      },
      {
       "src": "files/slides/anat3-ascending-tracts/19.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 20
+      "n": 19
      }
     ],
     "answer": 1
@@ -793,27 +793,27 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/anat3-ascending-tracts/07.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 8
+      "n": 7
      },
      {
       "src": "files/slides/anat3-ascending-tracts/09.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 10
+      "n": 9
      },
      {
       "src": "files/slides/anat3-ascending-tracts/10.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 11
+      "n": 10
      },
      {
       "src": "files/slides/anat3-ascending-tracts/12.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 13
+      "n": 12
      },
      {
       "src": "files/slides/anat3-ascending-tracts/33.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 34
+      "n": 33
      }
     ],
     "answer": 2
@@ -828,7 +828,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "anat3-descending-tracts"
   ],
   "title": "A wrestler who fell limp",
-  "stem": "A 15-year-old high school wrestler lands on his head at practice, sustains a hyperextension injury and immediately falls limp. In the emergency room he is notably weak, especially in his upper extremities, with numbness and tingling in all four limbs. Later the biceps and triceps of both arms are weak, while his lower limb reflexes are normal but brisk. MRI and CT show cervical canal stenosis with a C3/4 disc herniation and signs of a central cord injury.",
+  "stem": "A 15-year-old high school wrestler lands on his head at practice, sustains a hyperextension injury and immediately falls limp. When the paramedics arrive he is notably weak, especially in his upper extremities, with numbness and tingling in all four limbs. Later the biceps and triceps of both arms are weak, while his lower limb reflexes are normal but brisk. MRI and CT show cervical canal stenosis with a C3/4 disc herniation and signs of a central cord injury.",
   "qs": [
    {
     "q": "Why are his arms weaker than his legs?",
@@ -854,12 +854,12 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/anat3-descending-tracts/29.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 31
+      "n": 29
      },
      {
       "src": "files/slides/anat3-ascending-tracts/11.jpg",
       "lec": "Functional anatomy: the ascending tracts",
-      "n": 12
+      "n": 11
      }
     ],
     "answer": 0
@@ -901,17 +901,17 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/anat3-descending-tracts/20.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 22
+      "n": 20
      },
      {
       "src": "files/slides/anat3-descending-tracts/43.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 46
+      "n": 43
      },
      {
       "src": "files/slides/anat3-descending-tracts/44.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 47
+      "n": 44
      },
      {
       "src": "files/slides/anat3-spinal-cord/27.jpg",
@@ -952,32 +952,32 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/anat3-descending-tracts/10.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 11
+      "n": 10
      },
      {
       "src": "files/slides/anat3-descending-tracts/22.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 24
+      "n": 22
      },
      {
       "src": "files/slides/anat3-descending-tracts/28.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 30
+      "n": 28
      },
      {
       "src": "files/slides/anat3-descending-tracts/29.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 31
+      "n": 29
      },
      {
       "src": "files/slides/anat3-descending-tracts/32.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 34
+      "n": 32
      },
      {
       "src": "files/slides/anat3-descending-tracts/44.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 47
+      "n": 44
      }
     ],
     "answer": 3
@@ -1019,22 +1019,22 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/anat3-descending-tracts/51.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 54
+      "n": 51
      },
      {
       "src": "files/slides/anat3-descending-tracts/52.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 55
+      "n": 52
      },
      {
       "src": "files/slides/anat3-descending-tracts/53.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 56
+      "n": 53
      },
      {
       "src": "files/slides/anat3-descending-tracts/35.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 38
+      "n": 35
      }
     ],
     "answer": 0
@@ -1070,22 +1070,22 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/anat3-descending-tracts/06.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 7
+      "n": 6
      },
      {
       "src": "files/slides/anat3-descending-tracts/35.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 38
+      "n": 35
      },
      {
       "src": "files/slides/anat3-descending-tracts/52.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 55
+      "n": 52
      },
      {
       "src": "files/slides/anat3-descending-tracts/53.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 56
+      "n": 53
      }
     ],
     "answer": 3
@@ -1127,22 +1127,22 @@ SINA.vbank = (SINA.vbank || []).concat([
      {
       "src": "files/slides/anat3-descending-tracts/25.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 27
+      "n": 25
      },
      {
       "src": "files/slides/anat3-descending-tracts/27.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 29
+      "n": 27
      },
      {
       "src": "files/slides/anat3-descending-tracts/28.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 30
+      "n": 28
      },
      {
       "src": "files/slides/anat3-descending-tracts/29.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 31
+      "n": 29
      }
     ],
     "answer": 3
@@ -1166,30 +1166,30 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 38-year-old man is stabbed once in the left midthoracic back with a 20 cm kitchen knife, which lodges at the T11 vertebral body. His left lower limb has no movement, motor function 0/5, and its patellar and Achilles reflexes are decreased to 1+. Strength in his right lower limb is 5/5.",
   "qs": [
    {
-    "q": "Damage to which tract best explains the weakness of his left leg?",
+    "q": "The cut fibres that served his left leg had crossed where, and in which tract were they descending?",
     "options": [
-     "The left anterior corticospinal tract, which crosses at the level it ends",
-     "The right lateral corticospinal tract, which crossed in the lower medulla",
-     "The left lateral corticospinal tract, which crossed in the lower medulla",
-     "The right anterior corticospinal tract, which crosses at the level it ends"
+     "They crossed in the midbrain and were descending in the left lateral corticospinal tract",
+     "They crossed in the lower medulla and were descending in the left anterior corticospinal tract",
+     "They crossed in the lower medulla and were descending in the left lateral corticospinal tract",
+     "They crossed in the midbrain and were descending in the left anterior corticospinal tract"
     ],
-    "why": "About 90% of corticospinal fibres cross in the lowest part of the medulla and descend in the lateral corticospinal tract on the same side as the muscles they control. Fibres for the left leg therefore run in the left lateral column, and a cut through the left half of the cord at T11 weakens the left leg. In a cord hemisection the weakness is on the side of the lesion. Beyond the course: right after an acute cord injury the reflexes below the lesion are often reduced, a state called spinal shock, and spasticity and brisk reflexes come later.",
+    "why": "About 90% of corticospinal fibres cross in the lowest part of the medulla and descend in the lateral corticospinal tract on the same side as the limb muscles they control. Fibres for the left leg therefore run in the left lateral column, and a cut through the left half of the cord at T11 weakens the left leg, which is why the weakness of a cord hemisection is on the side of the lesion. Beyond the course: right after an acute cord injury the reflexes below the lesion are often reduced, a state called spinal shock, and spasticity and brisk reflexes come later.",
     "notes": [
-     "The anterior tract ends in the cervical and upper thoracic cord and supplies trunk muscles, so it cannot explain leg weakness below T11.",
-     "The right lateral tract has already crossed, so it serves the right leg, which is strong.",
+     "The lateral tract is right, but corticospinal fibres cross in the lowest part of the medulla, at the bulbospinal junction. In the midbrain the tract is still uncrossed, in the middle of the cerebral peduncle.",
+     "The anterior corticospinal tract holds the fibres that stay uncrossed in the medulla. They cross where they end, in the cervical and upper thoracic cord, and supply the axial trunk muscles, not the leg.",
      "",
-     "The anterior tract supplies trunk muscles and ends above T11, and the right side of the cord serves the strong right leg."
+     "Neither part is right. Corticospinal fibres cross in the lowest part of the medulla, and the anterior tract holds the uncrossed fibres that end in the cervical and upper thoracic cord for the trunk."
     ],
     "slides": [
      {
       "src": "files/slides/anat3-descending-tracts/28.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 30
+      "n": 28
      },
      {
       "src": "files/slides/anat3-descending-tracts/29.jpg",
       "lec": "Functional anatomy: the descending tracts",
-      "n": 31
+      "n": 29
      },
      {
       "src": "files/slides/anat3-spinal-cord/23.jpg",
@@ -1488,19 +1488,19 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 60-year-old man has had diabetes for many years. He feels faint whenever he stands up quickly, and his blood pressure falls when he stands. He also has bladder dysfunction and impotence.",
   "qs": [
    {
-    "q": "Failure of which fibres best explains his faintness on standing?",
+    "q": "Failure of which fibres to the vessels of the skin and gut best explains his faintness on standing?",
     "options": [
-     "Sympathetic postganglionic fibres releasing norepinephrine onto vessels of the skin and gut",
-     "Parasympathetic postganglionic fibres releasing acetylcholine onto the cells of the heart",
-     "Somatic motor fibres releasing acetylcholine onto nicotinic receptors of skeletal muscle",
-     "Sympathetic postganglionic fibres releasing acetylcholine onto the sweat glands of the skin"
+     "Sympathetic postganglionic fibres releasing norepinephrine",
+     "Sympathetic postganglionic fibres releasing acetylcholine",
+     "Parasympathetic postganglionic fibres releasing acetylcholine",
+     "Parasympathetic postganglionic fibres releasing norepinephrine"
     ],
     "why": "The lecture lists orthostatic hypotension, bladder dysfunction and impotence as the features of autonomic neuropathy in diabetes. Blood pressure is held up by sympathetic vasoconstriction in the skin and viscera, carried by postganglionic fibres that mostly release norepinephrine. When these fibres fail, the pressure falls as he stands.",
     "notes": [
      "",
-     "Parasympathetic fibres slow the heart. Losing them would not make the blood pressure fall.",
-     "Somatic motor fibres drive voluntary movement of skeletal muscle. They do not hold up blood pressure.",
-     "These fibres control sweating, not the tone of the blood vessels."
+     "Sympathetic postganglionic fibres use acetylcholine at the sweat glands. Most of the others, including those to vessels, release norepinephrine.",
+     "Parasympathetic postganglionic fibres do release acetylcholine, but the slides give vasoconstriction in the skin and viscera to the sympathetic division, not the parasympathetic.",
+     "Parasympathetic postganglionic fibres release acetylcholine, not norepinephrine, and the slides give vasoconstriction in the skin and viscera to the sympathetic division."
     ],
     "slides": [
      {

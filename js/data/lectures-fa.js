@@ -1275,11 +1275,6 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/14.jpg",
-     "lec": "Protection and alert",
-     "n": 14
-    },
-    {
      "src": "files/slides/fa-protection/26.jpg",
      "lec": "Protection and alert",
      "n": 26

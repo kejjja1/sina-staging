@@ -179,7 +179,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "anat3-orbit"
   ],
   "title": "A swollen face after pulling a nose hair",
-  "stem": "A 42-year-old man with hypertension pulled a hair from his left nostril three days ago. For two days he has had fever and facial swelling that spread to both nostrils and around the eyes, with severe nasal pain, and his temperature is 103 degrees Fahrenheit. He has severe chemosis, a mild right ptosis and reduced adduction of the right eye, with intact vision. MRI shows mild right proptosis and signs suggesting thrombosis of the right cavernous sinus, and cultures from a nasal septal abscess grow MRSA.",
+  "stem": "A 42-year-old man with hypertension pulled a hair from his left nostril three days ago. For two days he has had fever and facial swelling that spread to both nostrils and around the eyes, with severe nasal pain, and his temperature is 103 degrees Fahrenheit. He has severe chemosis and reduced adduction of the right eye, with intact vision. MRI shows mild right proptosis and signs suggesting thrombosis of the right cavernous sinus, and cultures from a nasal septal abscess grow MRSA.",
   "qs": [
    {
     "q": "Infection most likely reached the cavernous sinus along which vein, through which opening?",
@@ -193,7 +193,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "notes": [
      "The vortex veins drain the uveal tract of the eyeball into the ophthalmic veins. They do not run from the face to the cavernous sinus.",
      "The optic canal carries the optic nerve and the ophthalmic artery, not the ophthalmic veins.",
-     "The vortex veins only drain the uvea into the two ophthalmic veins, and the optic canal carries the optic nerve and ophthalmic artery.",
+     "The vortex veins drain the uvea into the two ophthalmic veins, and the optic canal carries the optic nerve and ophthalmic artery, not the ophthalmic veins.",
      ""
     ],
     "slides": [
@@ -220,7 +220,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "t": "Necrotizing Fasciitis of the Nose Complicated with Cavernous Sinus Thrombosis",
    "j": "Swaminath D et al. Case Reports in Infectious Diseases, 2014",
    "pub": "Case Reports in Infectious Diseases, 2014",
-   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4022012"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4022012/"
   },
   "dx": "Necrotizing fasciitis of the nose caused by MRSA, complicated by right cavernous sinus thrombosis with a dilated right superior ophthalmic vein. He recovered with debridement and antibiotics, which are beyond the course."
  },

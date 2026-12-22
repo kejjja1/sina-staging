@@ -2772,11 +2772,6 @@ SINA.lectures["biophys1-interactions"] = {
      "n": 19
     },
     {
-     "src": "files/slides/biophys1-interactions/20.jpg",
-     "lec": "Radiation-matter interactions, detection and dosimetry",
-     "n": 20
-    },
-    {
      "src": "files/slides/biophys1-interactions/27.jpg",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 27

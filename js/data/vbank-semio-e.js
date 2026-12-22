@@ -13,14 +13,14 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "Which primary cancer does this node most suggest?",
     "options": [
      "A cancer of the thyroid gland",
-     "A cancer of the oral cavity",
+     "A cancer of the nasal cavity",
      "A cancer of the larynx",
-     "A cancer of the digestive tract"
+     "A cancer of the stomach"
     ],
-    "why": "The slides single out the left supraclavicular node in the cervical examination as the site of metastasis of digestive cancers. A hard, enlarged node there in an old man who has stopped eating therefore points first to a digestive cancer. In this patient endoscopy found an adenocarcinoma of the gastric antrum.",
+    "why": "The slides single out the left supraclavicular node in the cervical examination as the site of metastasis of digestive cancers, and the stomach is part of the digestive tract. A hard, enlarged node there therefore points first to a digestive cancer such as a gastric cancer. In this patient endoscopy found an adenocarcinoma of the gastric antrum.",
     "notes": [
      "The thyroid is examined in the neck and moves with swallowing, but the node the slides mark for metastasis is the left supraclavicular node, and they tie it to digestive cancers. Beyond the course, thyroid cancers spread first to the nodes of the central and lateral neck.",
-     "The oral cavity is part of the examination, but the slides mark the left supraclavicular node for metastasis of digestive cancers. Beyond the course, cancers of the mouth spread first to the upper neck nodes.",
+     "The nasal cavity is not part of the digestive tract on the slides, and they tie the left supraclavicular node to digestive cancers. Beyond the course, cancers of the nasal cavity spread first to the upper neck nodes.",
      "The slides mark the left supraclavicular node for metastasis of digestive cancers. Beyond the course, cancers of the larynx spread first to the upper and middle nodes along the jugular vein.",
      ""
     ],
@@ -29,6 +29,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "src": "files/slides/semio-gi-exam/08.jpg",
       "lec": "Digestive physical examination",
       "n": 8
+     },
+     {
+      "src": "files/slides/semio-gi-exam/03.jpg",
+      "lec": "Digestive physical examination",
+      "n": 3
      }
     ],
     "answer": 3
@@ -95,7 +100,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-gi-exam",
    "semio-gi-bleeding"
   ],
-  "title": "Sore corners of the mouth",
+  "title": "Tired, pale and a positive stool test",
   "stem": "A 62-year-old man is tired and pale. His fecal occult blood test is positive and his blood count shows a microcytic anaemia. He has never vomited blood and his stools look normal to him.",
   "qs": [
    {
@@ -508,7 +513,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "q": "If his doctors had to prove that reflux causes his symptoms, which statement would be correct?",
     "options": [
      "Impedancemetry is the reference test, because it also detects non-acid reflux",
-     "A 24 hour pH study is the reference test, and his atypical form justifies it",
+     "A 24 hour pH study is the reference test, because it measures acid exposure over a whole day",
      "Manometry is the reference test, because it measures sphincter pressure",
      "Endoscopy is the reference test, because a normal result excludes reflux"
     ],
@@ -1131,14 +1136,14 @@ SINA.vbank = (SINA.vbank || []).concat([
     "options": [
      "Bleeding internal haemorrhoids",
      "A bleeding Meckel diverticulum",
-     "Bleeding colonic angiodysplasia",
-     "Bleeding colonic diverticula"
+     "A bleeding polyp",
+     "Bleeding diverticular disease"
     ],
     "why": "Blood from the anus suggests a lower source, but upper endoscopy is normal and the contrast leaks from a branch of the ileal artery, so the source is in the small intestine. Of the options, only Meckel diverticulum is a small intestine lesion on the slides, which also list vascular malformations and tumours there. Surgery found a bleeding ulcer beside a Meckel diverticulum in the ileum.",
     "notes": [
      "Haemorrhoids are an anal cause on the slides, but CT angiography places the leak in a branch of the ileal artery, which supplies the small intestine, not the anus.",
      "",
-     "Angiodysplasia of the colon is a colorectal cause on the slides, but CT angiography places the leak in a branch of the ileal artery, which supplies the small intestine, not the colon.",
+     "The slides list polyps with cancer among the colorectal causes, but CT angiography places the leak in a branch of the ileal artery, which supplies the small intestine.",
      "Diverticular disease is a colorectal cause on the slides, but CT angiography places the leak in a branch of the ileal artery, which supplies the small intestine."
     ],
     "slides": [
@@ -1189,19 +1194,19 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 37-year-old woman with 2 years of burning epigastric pain, nausea and non-bloody vomiting has been dizzy, lightheaded and short of breath for 2 weeks, and she is pale. Her haemoglobin is 5.6 g/dL, her MCV 56.7 fL, her ferritin 2 ng/mL, and her blood film shows a microcytic anaemia consistent with iron deficiency.",
   "qs": [
    {
-    "q": "Which kind of blood loss best explains her anaemia?",
+    "q": "No visible bleeding is reported. Which kind of blood loss best explains her anaemia?",
     "options": [
-     "Haematochezia, fresh red blood passed through the anus",
-     "Occult bleeding, a minimal and chronic loss that stays unseen",
-     "Melena, black and tarry stools made of digested blood",
-     "Haematemesis, the vomiting of red or black blood"
+     "Melena she has missed, from an upper digestive lesion",
+     "Occult bleeding, a minimal and chronic loss of blood",
+     "Massive non-externalised bleeding over the last two weeks",
+     "Haematochezia she has missed, from a lower digestive lesion"
     ],
     "why": "Her vomiting is non-bloody, and her anaemia is severe, microcytic and iron deficient, with a ferritin of 2 ng/mL, the mark of a slow loss over a long time. Minimal, chronic blood loss detected by microcytic anaemia or a fecal occult blood test is occult bleeding, and it may come from any part of the digestive tract. The report describes no black or bloody stools, and endoscopy found ulcers inside a large hiatal hernia.",
     "notes": [
-     "Haematochezia is a visible bleed of fresh red blood from the anus. Her severe, microcytic, iron deficient anaemia is how the slides say a minimal, chronic loss is detected, and that is occult bleeding.",
+     "Melena is a visible bleed of black, tarry, foul smelling stools. Her microcytic, iron deficient anaemia is how the slides say a minimal, chronic loss is detected, and that is occult bleeding.",
      "",
-     "Melena is a visible bleed, black tarry stools of digested blood. Her severe, microcytic, iron deficient anaemia is how the slides say a minimal, chronic loss is detected, and that is occult bleeding.",
-     "Her vomiting is non-bloody. Haematemesis is the vomiting of red or black blood."
+     "Massive non-externalised bleeding presents as shock and is diagnosed by gastric aspiration or rectal examination. Her microcytic, iron deficient anaemia is how the slides say a minimal, chronic loss is detected.",
+     "Haematochezia is a visible bleed of fresh red blood from the anus. Her microcytic, iron deficient anaemia is how the slides say a minimal, chronic loss is detected, and that is occult bleeding."
     ],
     "slides": [
      {

@@ -5513,7 +5513,7 @@ SINA.lectures["hemato1-haemostasis"] = {
      "label": [
       "1. Vasoconstriction"
      ],
-     "lx": 105.0,
+     "lx": 105,
      "ly": 73.5
     },
     "p": {
@@ -5522,7 +5522,7 @@ SINA.lectures["hemato1-haemostasis"] = {
       "2. Platelet plug",
       "(primary haemostasis)"
      ],
-     "lx": 285.0,
+     "lx": 285,
      "ly": 65.5
     },
     "c": {
@@ -5531,7 +5531,7 @@ SINA.lectures["hemato1-haemostasis"] = {
       "3. Fibrin clot",
       "(secondary: coagulation)"
      ],
-     "lx": 465.0,
+     "lx": 465,
      "ly": 65.5
     },
     "f": {
@@ -5540,7 +5540,7 @@ SINA.lectures["hemato1-haemostasis"] = {
       "4. Fibrinolysis",
       "(clot dissolution)"
      ],
-     "lx": 645.0,
+     "lx": 645,
      "ly": 65.5
     },
     "low": {
@@ -5549,8 +5549,8 @@ SINA.lectures["hemato1-haemostasis"] = {
       "Too little: bleeding (haemophilia,",
       "von Willebrand, thrombocytopenia)"
      ],
-     "lx": 210.0,
-     "ly": 198.0
+     "lx": 210,
+     "ly": 198
     },
     "high": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f7d9b8\" x=\"400\" y=\"170\" width=\"300\" height=\"60\" rx=\"10\"/>",
@@ -5558,16 +5558,16 @@ SINA.lectures["hemato1-haemostasis"] = {
       "Too much: thrombosis (factor V Leiden,",
       "protein C deficiency, cancer, sepsis)"
      ],
-     "lx": 550.0,
-     "ly": 198.0
+     "lx": 550,
+     "ly": 198
     }
    },
    "arrows": {
     "v": [
      {
       "t": [
-       20.0,
-       48.0
+       20,
+       48
       ],
       "d": [
        -70,
@@ -5579,8 +5579,8 @@ SINA.lectures["hemato1-haemostasis"] = {
     "p": [
      {
       "t": [
-       200.0,
-       48.0
+       200,
+       48
       ],
       "d": [
        -70,
@@ -5592,8 +5592,8 @@ SINA.lectures["hemato1-haemostasis"] = {
     "c": [
      {
       "t": [
-       380.0,
-       48.0
+       380,
+       48
       ],
       "d": [
        -70,
@@ -5605,8 +5605,8 @@ SINA.lectures["hemato1-haemostasis"] = {
     "f": [
      {
       "t": [
-       560.0,
-       48.0
+       560,
+       48
       ],
       "d": [
        -70,
@@ -5618,8 +5618,8 @@ SINA.lectures["hemato1-haemostasis"] = {
     "low": [
      {
       "t": [
-       60.0,
-       178.0
+       60,
+       178
       ],
       "d": [
        -70,
@@ -5631,8 +5631,8 @@ SINA.lectures["hemato1-haemostasis"] = {
     "high": [
      {
       "t": [
-       400.0,
-       178.0
+       400,
+       178
       ],
       "d": [
        -70,
@@ -5654,14 +5654,7 @@ SINA.lectures["hemato1-haemostasis"] = {
     "Fibrin formation"
    ],
    "answer": 2,
-   "why": "Then the platelet plug.",
-   "slides": [
-    {
-     "src": "files/slides/hemato1-haemostasis/03.jpg",
-     "lec": "Introduction to haemostasis",
-     "n": 3
-    }
-   ]
+   "why": "Then the platelet plug."
   },
   {
    "q": "Primary haemostasis refers to:",
@@ -6121,8 +6114,8 @@ SINA.lectures["hemato1-primary"] = {
       "1. Adhesion: GPIb ↔ VWF",
       "↔ subendothelial collagen"
      ],
-     "lx": 130.0,
-     "ly": 68.0
+     "lx": 130,
+     "ly": 68
     },
     "act": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"270\" y=\"40\" width=\"220\" height=\"60\" rx=\"10\"/>",
@@ -6130,8 +6123,8 @@ SINA.lectures["hemato1-primary"] = {
       "2. Activation: shape change, granule",
       "release (ADP, Ca²⁺), TXA2, PS flip"
      ],
-     "lx": 380.0,
-     "ly": 68.0
+     "lx": 380,
+     "ly": 68
     },
     "agg": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"520\" y=\"40\" width=\"220\" height=\"60\" rx=\"10\"/>",
@@ -6139,8 +6132,8 @@ SINA.lectures["hemato1-primary"] = {
       "3. Aggregation: GPIIb/IIIa",
       "↔ fibrinogen ↔ GPIIb/IIIa"
      ],
-     "lx": 630.0,
-     "ly": 68.0
+     "lx": 630,
+     "ly": 68
     },
     "asp": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"150\" y=\"170\" width=\"220\" height=\"60\" rx=\"10\"/>",
@@ -6148,8 +6141,8 @@ SINA.lectures["hemato1-primary"] = {
       "Aspirin: irreversibly blocks COX-1",
       "→ no TXA2 for ~10 days"
      ],
-     "lx": 260.0,
-     "ly": 198.0
+     "lx": 260,
+     "ly": 198
     },
     "def": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"420\" y=\"170\" width=\"220\" height=\"60\" rx=\"10\"/>",
@@ -6157,16 +6150,16 @@ SINA.lectures["hemato1-primary"] = {
       "Defects: Bernard-Soulier (GPIb),",
       "Glanzmann (GPIIb/IIIa), VWD"
      ],
-     "lx": 530.0,
-     "ly": 198.0
+     "lx": 530,
+     "ly": 198
     }
    },
    "arrows": {
     "adh": [
      {
       "t": [
-       20.0,
-       48.0
+       20,
+       48
       ],
       "d": [
        -70,
@@ -6178,8 +6171,8 @@ SINA.lectures["hemato1-primary"] = {
     "act": [
      {
       "t": [
-       270.0,
-       48.0
+       270,
+       48
       ],
       "d": [
        -70,
@@ -6191,8 +6184,8 @@ SINA.lectures["hemato1-primary"] = {
     "agg": [
      {
       "t": [
-       520.0,
-       48.0
+       520,
+       48
       ],
       "d": [
        -70,
@@ -6204,8 +6197,8 @@ SINA.lectures["hemato1-primary"] = {
     "asp": [
      {
       "t": [
-       150.0,
-       178.0
+       150,
+       178
       ],
       "d": [
        -70,
@@ -6217,8 +6210,8 @@ SINA.lectures["hemato1-primary"] = {
     "def": [
      {
       "t": [
-       420.0,
-       178.0
+       420,
+       178
       ],
       "d": [
        -70,
@@ -6460,11 +6453,6 @@ SINA.lectures["hemato1-primary"] = {
    "answer": 0,
    "why": "Aggregation defect.",
    "slides": [
-    {
-     "src": "files/slides/hemato1-primary/53.jpg",
-     "lec": "Primary haemostasis",
-     "n": 53
-    },
     {
      "src": "files/slides/hemato1-primary/68.jpg",
      "lec": "Primary haemostasis",

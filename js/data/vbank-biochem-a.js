@@ -187,7 +187,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "biochem-preanalytical"
   ],
   "title": "A sprint to beat the opening hours",
-  "stem": "A 25-year-old man with no complaints has a routine blood test before joining a sports club. This morning he had a light breakfast, then ran most of the way to the laboratory so as not to miss its opening hours. He says he is nervous about needles, and the nurse needs a second attempt, with the tourniquet on, to find a vein a few minutes after he arrives. His creatine kinase comes back at about three times the upper limit of normal, while his other results are close to normal.",
+  "stem": "A 25-year-old man with no complaints has a routine blood test before joining a sports club. Yesterday evening he played a two hour football match. This morning he had a light breakfast, then ran most of the way to the laboratory so as not to miss its opening hours. He says he is nervous about needles, and the nurse needs a second attempt, with the tourniquet on, to find a vein a few minutes after he arrives. His creatine kinase comes back at about three times the upper limit of normal, while his other results are close to normal.",
   "qs": [
    {
     "q": "What best explains his result, and what should he be told?",
@@ -197,7 +197,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "His exercise raised a muscle enzyme, so repeat it after 12 hours of rest",
      "Not fasting raised a muscle enzyme, so repeat it after an 8 hour fast"
     ],
-    "why": "Creatine kinase is a muscle enzyme, and the course shows it multiplied by about 4 after a jog. Even moderate exercise, such as running to the laboratory, changes some results, so the patient must be told to rest 12 hours after physical activity before sampling. A rise of this size is far beyond the 10 percent or so that a tourniquet can cause.",
+    "why": "Creatine kinase is a muscle enzyme, and the course shows it multiplied by about 4 after a jog. Even moderate exercise, such as running to the laboratory, changes some results, so the patient must be told to rest 12 hours after physical activity before sampling. Beyond the course, creatine kinase from exercised muscle rises over several hours, so last night's match and this morning's run together fit his result. A rise of this size is far beyond the 10 percent or so that a tourniquet can cause.",
     "notes": [
      "The course links stress to hormones such as prolactin, adrenaline and cortisol, not to the muscle enzyme creatine kinase.",
      "A badly applied tourniquet raises results by up to about 10 percent, far from a rise of this size after exercise.",
@@ -312,7 +312,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "biochem-tutorial-6"
   ],
   "title": "Tan stools and yellow skin",
-  "stem": "A man in his early 30s has had five days of progressive fatigue, flu-like symptoms, fever, nausea, tan stools and dark urine, and he now has jaundice and scleral icterus. AST is 2238 U/L (5 to 30), ALT 3806 U/L (5 to 30) and alkaline phosphatase 484 U/L (50 to 100). Total bilirubin is 9.20 mg/dL (0.1 to 1.2) with direct bilirubin 7.78 mg/dL (below 0.3), and the INR is 1.54 (0.9 to 1.2).",
+  "stem": "A man in his early 30s has had five days of progressive fatigue, flu-like symptoms, subjective fevers, nausea, tan stools and dark urine, and he now has jaundice and scleral icterus. AST is 2238 U/L (5 to 30), ALT 3806 U/L (5 to 30) and alkaline phosphatase 484 U/L (50 to 100). Total bilirubin is 9.20 mg/dL (0.1 to 1.2) with direct bilirubin 7.78 mg/dL (below 0.3), and the INR is 1.54 (0.9 to 1.2).",
   "qs": [
    {
     "q": "Which syndrome dominates his liver tests, and which enzyme is best used to follow it?",
@@ -723,19 +723,19 @@ SINA.vbank = (SINA.vbank || []).concat([
   "stem": "A 27-year-old man with obesity and hypertension since age 13 comes in pale and lethargic, with a week of oozing from a lip cut. His creatinine is above 37 mg/dL, the highest value the laboratory can report, and his BUN is 228 mg/dL, with bicarbonate 9 mmol/L and haemoglobin 4.7 g/dL. His estimated GFR is below 1.5 mL/min/1.73 m².",
   "qs": [
    {
-    "q": "Using the lecture's grading of chronic renal failure by creatinine clearance, what does his result imply?",
+    "q": "According to the lecture, below what creatinine clearance can the kidney no longer ensure blood homeostasis, so that haemodialysis or transplantation is needed?",
     "options": [
-     "He has moderate failure, which most often has no clinical impact at this stage",
-     "He has severe failure with most biological disorders, but no need for dialysis yet",
-     "His kidneys can no longer keep homeostasis, so dialysis or a transplant is needed",
-     "He has significant failure, which stays silent unless anaemia or heart signs appear"
+     "Below 2 mL/min",
+     "Below 20 mL/min",
+     "Below 5 mL/min",
+     "Below 10 mL/min"
     ],
     "why": "Glomerular filtration rate is the best overall index of kidney function, and the renal lecture grades chronic renal failure by creatinine clearance: moderate 50 to 70, significant 20 to 50, severe 20 to 5 mL/min. Below 5 mL/min the kidney can no longer ensure blood homeostasis, and haemodialysis or renal transplantation is needed. His GFR below 1.5 is far under that threshold. He had emergency haemodialysis and later moved to peritoneal dialysis. The tutorial names the grades differently, so this question follows the lecture.",
     "notes": [
-     "Moderate failure covers 50 to 70 mL/min. His GFR is far lower, below the 5 mL/min threshold.",
-     "Severe failure covers 20 to 5 mL/min and brings most biological disorders. His GFR is below 1.5 mL/min, under the 5 mL/min threshold where dialysis becomes necessary.",
+     "The lecture sets the threshold higher, at 5 mL/min. Any clearance below 5 mL/min already needs haemodialysis or transplantation.",
+     "At 20 mL/min the lecture places the border between significant and severe failure. Severe failure, 20 to 5 mL/min, brings most biological disorders, but the kidney still ensures homeostasis.",
      "",
-     "Significant failure covers 20 to 50 mL/min. His GFR is far lower, below the 5 mL/min threshold."
+     "A clearance of 10 mL/min lies within the lecture's severe failure, 20 to 5 mL/min, where most biological disorders are present but homeostasis is still ensured."
     ],
     "slides": [
      {
@@ -774,14 +774,14 @@ SINA.vbank = (SINA.vbank || []).concat([
     "options": [
      "Cystatin C, because it depends far less on muscle mass",
      "Creatinine, because it is the routine first line test",
-     "Creatinine, because it is independent of protein intake",
+     "Creatinine, because it depends little on protein intake",
      "Cystatin C, because it is cheaper and used routinely"
     ],
     "why": "Creatinine comes from muscle creatine and reflects muscle mass, so in a very old, very thin woman it stays low even when filtration falls. The course calls cystatin C a more accurate marker, less influenced by age, sex and muscle mass, and useful in elderly or malnourished subjects. Her cystatin based or combined estimates were 34 to 53 mL/min/1.73 m², against 76 to 128 from creatinine based equations.",
     "notes": [
      "",
      "Creatinine is the routine first line test, but the course names low muscle mass and old age as the situations where cystatin C is more useful.",
-     "Creatinine is independent of protein intake, but it reflects muscle mass. In a 42 kg woman of 102, a normal creatinine can hide a reduced filtration.",
+     "Creatinine depends far less on protein intake than urea, but it reflects muscle mass. In a 42 kg woman of 102, a normal creatinine can hide a reduced filtration.",
      "Cystatin C costs more than creatinine and is used only as a second intention test, so cost is not its advantage."
     ],
     "slides": [

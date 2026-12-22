@@ -112,24 +112,29 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-gi-ascites"
   ],
   "title": "Swollen legs since she was sixteen",
-  "stem": "A 24-year-old woman is admitted with two days of a red, swollen right leg and fever. She has long had chronic diarrhoea and abdominal pain, swelling of the lower limbs since age 16 and recurrent respiratory infections. Both legs have 3+ pitting oedema, her jugular venous pressure is normal and her abdomen is mildly distended. Her albumin is 1.7 g/dL, total protein 3.9 g/dL and lymphocytes 0.66 k/uL, and urinalysis is negative for protein. Ultrasound shows no cirrhosis, the echocardiogram is normal, and earlier tests including TSH and a coeliac panel were negative.",
+  "stem": "A 24-year-old woman is admitted with two days of a red, swollen right leg and fever. She has long had chronic diarrhoea and abdominal pain, swelling of the lower limbs since age 16 and recurrent respiratory infections. Both legs have 3+ pitting oedema, her jugular venous pressure is normal and her abdomen is mildly distended. Her albumin is 1.7 g/dL, total protein 3.9 g/dL and lymphocytes 0.66 k/uL, her IgG and IgM are below the reference range, and urinalysis is negative for protein. Ultrasound shows no cirrhosis and the echocardiogram is normal.",
   "qs": [
    {
     "q": "What best explains her very low albumin, and how would it be shown?",
     "options": [
      "Protein lost into the gut lumen, shown by alpha-1 antitrypsin clearance",
-     "Albumin no longer made by a failing liver, shown by the liver function tests",
+     "Fat and protein poorly absorbed, shown by alpha-1 antitrypsin clearance",
      "Fat and protein poorly absorbed, shown by duodenal biopsies at endoscopy",
-     "Protein lost in the urine from a nephrotic syndrome, shown by proteinuria"
+     "Protein lost into the gut lumen, shown by duodenal biopsies at endoscopy"
     ],
-    "why": "Albumin can be lost in the urine, under-produced by the liver, or lost into the gut. Her urine holds no protein, her liver and heart are normal, and she has chronic diarrhoea, so the protein is leaking into the intestine. The course calls this exudative diarrhoea, a loss of plasma proteins into the intestinal lumen, diagnosed by alpha-1 antitrypsin clearance, with intestinal lymphangiectasia among its causes. In her, stool alpha-1 antitrypsin was above the measuring range.",
+    "why": "Albumin can be lost in the urine, under-produced by the liver, or lost into the gut. Her urine holds no protein, her liver and heart are normal, and she has chronic diarrhoea with low antibodies as well as low albumin, so plasma proteins are leaking into the intestine. The course calls this exudative diarrhoea, a loss of plasma proteins into the intestinal lumen, diagnosed by alpha-1 antitrypsin clearance, with intestinal lymphangiectasia among its causes. In her, stool alpha-1 antitrypsin was above the measuring range.",
     "notes": [
      "",
-     "Low albumin synthesis comes with liver dysfunction such as cirrhosis, and her ultrasound shows no cirrhosis.",
-     "Malabsorption shows as abundant, greasy, pale, foul-smelling stools, and none are described in her. A loss of plasma proteins into the gut lumen is exudative diarrhoea, and alpha-1 antitrypsin clearance is the test that shows it.",
-     "A nephrotic syndrome loses more than 3 g of protein a day in the urine, but her urinalysis is negative for protein."
+     "Alpha-1 antitrypsin clearance shows a loss of plasma proteins into the intestinal lumen, which is exudative diarrhoea, not malabsorption.",
+     "Malabsorption is a poor absorption of nutrients, with abundant, greasy, pale, foul-smelling stools and deficiencies. Her albumin and her antibodies, both plasma proteins, are low, which points to a loss of plasma proteins into the lumen.",
+     "The mechanism is right, but the course diagnoses exudative protein loss by alpha-1 antitrypsin clearance. Duodenal biopsies at endoscopy look for coeliac disease and other causes of malabsorption."
     ],
     "slides": [
+     {
+      "src": "files/slides/semio-gi-diarrhoea/16.jpg",
+      "lec": "Diarrhoea",
+      "n": 16
+     },
      {
       "src": "files/slides/semio-gi-diarrhoea/17.jpg",
       "lec": "Diarrhoea",
@@ -459,7 +464,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-gi-ascites"
   ],
   "title": "A swollen belly at 32 and negative cultures",
-  "stem": "A 32-year-old woman with diabetes mellitus has had about two weeks of abdominal distension and increasing girth with shortness of breath. She denies abdominal pain, weight loss and gastrointestinal bleeding. Her abdomen is soft and distended with shifting dullness, CT shows large ascites with a normal liver architecture, and pelvic ultrasound shows normal ovaries and uterus. Her ascitic fluid has a raised adenosine deaminase of 113, still raised at 100.6 on a repeat sample, and a later sample holds 3,840 white cells with 64% lymphocytes. Cytology is negative for malignant cells, and the AFB smear, MTB PCR and mycobacterial culture are all negative.",
+  "stem": "A 32-year-old woman with diabetes mellitus has had about two weeks of abdominal distension and increasing girth with shortness of breath. She denies abdominal pain, weight loss and gastrointestinal bleeding. Her abdomen is soft and distended with shifting dullness, CT shows large ascites with a normal liver architecture, and pelvic ultrasound shows normal ovaries and uterus. Her ascitic fluid has a raised adenosine deaminase of 113, and a repeat sample still has a raised adenosine deaminase of 100.6, with 3,840 white cells of which 64% are lymphocytes. Cytology is negative for malignant cells, and the AFB smear, MTB PCR and mycobacterial culture are all negative.",
   "qs": [
    {
     "q": "Which diagnosis fits best, and how does the course confirm it?",
@@ -1065,7 +1070,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Conjugated bilirubin no longer reaches the gut, and the urine is dark",
      "The liver can no longer conjugate bilirubin, and the urine is dark"
     ],
-    "why": "Most of his bilirubin is conjugated and his GGT and ALP are high, so this is a cholestasis syndrome: the liver conjugates bilirubin but it cannot flow out in the bile. Normally conjugated bilirubin reaches the gut and becomes urobilinogen and stercobilinogen, which colour the stool, so when it is blocked the stools become acholic. The course lists dark urine with acholic stools among the signs of cholestasis.",
+    "why": "Most of his bilirubin is conjugated and his GGT and ALP are high, so this is a cholestasis syndrome: the liver conjugates bilirubin but it cannot flow out in the bile. Normally conjugated bilirubin reaches the gut and becomes urobilinogen, and then stercobilinogen, which gives the stool its colour, so when bile is blocked the stools become acholic. The course lists dark urine with acholic stools among the signs of cholestasis.",
     "notes": [
      "The stool mechanism is right, but cholestasis gives dark urine, not pale urine.",
      "Conjugation works, since most of his bilirubin is conjugated, and cholestasis gives dark urine.",
@@ -1164,7 +1169,7 @@ SINA.vbank = (SINA.vbank || []).concat([
    "semio-gi-jaundice"
   ],
   "title": "Brown urine three days after a meal",
-  "stem": "A 67-year-old man with hypertension and chronic liver disease with oesophageal varices has several days of abdominal pain, nausea, anorexia, brown urine and yellow eyes and skin, and fever since yesterday. Three days before it began he ate boiled fava beans. His temperature is 38.2 °C and he is jaundiced, with no organomegaly. CT shows a normal-sized liver with no bile duct dilatation and no gallstones. His haemoglobin is 9.2 g/dL, LDH 1708 U/L, total bilirubin 10.75 mg/dL with direct bilirubin 0.81 mg/dL, haptoglobin 3 mg/dL, reticulocytes 3.6% and Coombs test negative, and his urine contains haemoglobin.",
+  "stem": "A 67-year-old man with hypertension and chronic liver disease with oesophageal varices has several days of abdominal pain, nausea, anorexia, brown urine and yellow eyes and skin, and fever since yesterday. Three days before it began he ate boiled fava beans. His temperature is 38.2 °C and he is jaundiced, with no organomegaly. His haemoglobin is 9.2 g/dL, LDH 1708 U/L, total bilirubin 10.75 mg/dL with direct bilirubin 0.81 mg/dL, haptoglobin 3 mg/dL, reticulocytes 3.6% and Coombs test negative, and his urine contains haemoglobin.",
   "qs": [
    {
     "q": "What best explains his jaundice?",
@@ -1172,14 +1177,14 @@ SINA.vbank = (SINA.vbank || []).concat([
      "Red cells destroyed faster than the liver can conjugate their bilirubin",
      "Hepatocytes injured by his chronic liver disease, releasing their bilirubin",
      "An inherited error of conjugation inside the hepatocyte, as in Gilbert",
-     "Bile ducts blocked by a stone, so conjugated bilirubin flows back into blood"
+     "Bile flow blocked, so conjugated bilirubin flows back into the blood"
     ],
     "why": "Nearly all of his bilirubin is unconjugated, so this is the non-cholestatic branch, where the question is haemolysis. A low haemoglobin with a high LDH, a collapsed haptoglobin, raised reticulocytes and haemoglobin in the urine show red cells being destroyed, and haemoglobin broken down in macrophages yields unconjugated bilirubin faster than the liver conjugates it. Beyond the course: a negative Coombs test with fava beans as the trigger fits G6PD deficiency, which slide 23 lists among the haemolytic causes.",
     "notes": [
      "",
      "His chronic liver disease is a trap: hepatocellular injury raises conjugated bilirubin, while his direct fraction is only 0.81 of 10.75 mg/dL, and his haemolysis markers explain it all.",
      "Gilbert syndrome is non-haemolytic, while his low haptoglobin, high LDH and haemoglobin in the urine prove haemolysis.",
-     "Obstruction raises conjugated bilirubin and dilates the ducts. CT shows no dilatation or stones, and his bilirubin is unconjugated."
+     "A block to bile flow raises conjugated bilirubin, while only 0.81 of his 10.75 mg/dL is direct, and his haemolysis markers explain the jaundice."
     ],
     "slides": [
      {

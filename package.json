@@ -4,7 +4,9 @@
   "description": "Sina study site: build tools (the site itself is static files)",
   "scripts": {
     "build": "node build/build.mjs",
-    "typecheck": "tsc --noEmit -p ."
+    "typecheck": "tsc --noEmit -p .",
+    "check:highlights": "node scripts/check-highlights.js",
+    "repeats": "node scripts/build-repeats.js"
   },
   "devDependencies": {
     "@types/node": "^22.20.8",

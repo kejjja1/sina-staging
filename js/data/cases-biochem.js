@@ -1317,6 +1317,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-renal/21.jpg",
       "lec": "Renal biochemical exploration",
       "n": 21
+     },
+     {
+      "src": "files/slides/biochem-tutorial-6/22.jpg",
+      "lec": "Tutorial 6: liver and kidney exploration",
+      "n": 22
      }
     ],
     "answer": 0
@@ -1329,7 +1334,7 @@ SINA.cases = (SINA.cases || []).concat([
      "25 mmol/L, a gap that is normal for a patient in renal failure",
      "12 mmol/L, a normal gap with no retained unmeasured anions"
     ],
-    "why": "The course formula is (Na+ + K+) minus (Cl- + HCO3-), normal 12 plus or minus 2: (137 + 5.0) minus (98 + 9) gives 35 mmol/L. The report gives 30 because it leaves out K+. Tutorial 6 interprets a raised gap the same way, as unmeasured acid anions.",
+    "why": "The course formula is (Na+ + K+) minus (Cl- + HCO3-), normal 12 plus or minus 2: (137 + 5.0) minus (98 + 9) gives 35 mmol/L. The report gives 30 because it leaves out K+.",
     "notes": [
      "",
      "30 leaves out K+, which the course formula includes. With K+ the gap is 35.",
@@ -1341,11 +1346,6 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-acid-base/24.jpg",
       "lec": "Acid-base balance",
       "n": 24
-     },
-     {
-      "src": "files/slides/biochem-tutorial-6/25.jpg",
-      "lec": "Tutorial 6: liver and kidney exploration",
-      "n": 25
      }
     ],
     "answer": 0
@@ -1497,11 +1497,6 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-spe/30.jpg",
       "lec": "Serum protein electrophoresis",
       "n": 30
-     },
-     {
-      "src": "files/slides/biochem-tutorial-4/04.jpg",
-      "lec": "Tutorial 4: serum proteins",
-      "n": 4
      }
     ],
     "answer": 1
@@ -1546,6 +1541,11 @@ SINA.cases = (SINA.cases || []).concat([
       "src": "files/slides/biochem-spe/30.jpg",
       "lec": "Serum protein electrophoresis",
       "n": 30
+     },
+     {
+      "src": "files/slides/biochem-tutorial-4/13.jpg",
+      "lec": "Tutorial 4: serum proteins",
+      "n": 13
      }
     ],
     "answer": 2

@@ -826,9 +826,9 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-tutorial-4/14.jpg",
+      "src": "files/slides/biochem-tutorial-4/13.jpg",
       "lec": "Tutorial 4: serum proteins",
-      "n": 14
+      "n": 13
      },
      {
       "src": "files/slides/biochem-spe/27.jpg",
@@ -899,14 +899,9 @@ SINA.vbank = (SINA.vbank || []).concat([
       "n": 22
      },
      {
-      "src": "files/slides/biochem-tutorial-4/14.jpg",
+      "src": "files/slides/biochem-tutorial-4/13.jpg",
       "lec": "Tutorial 4: serum proteins",
-      "n": 14
-     },
-     {
-      "src": "files/slides/biochem-tutorial-4/04.jpg",
-      "lec": "Tutorial 4: serum proteins",
-      "n": 4
+      "n": 13
      }
     ],
     "answer": 0
@@ -947,14 +942,14 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
+      "src": "files/slides/biochem-tutorial-4/06.jpg",
+      "lec": "Tutorial 4: serum proteins",
+      "n": 6
+     },
+     {
       "src": "files/slides/biochem-tutorial-4/07.jpg",
       "lec": "Tutorial 4: serum proteins",
       "n": 7
-     },
-     {
-      "src": "files/slides/biochem-tutorial-4/08.jpg",
-      "lec": "Tutorial 4: serum proteins",
-      "n": 8
      },
      {
       "src": "files/slides/biochem-spe/24.jpg",
@@ -967,78 +962,15 @@ SINA.vbank = (SINA.vbank || []).concat([
       "n": 3
      },
      {
-      "src": "files/slides/biochem-tutorial-4/06.jpg",
+      "src": "files/slides/biochem-tutorial-4/05.jpg",
       "lec": "Tutorial 4: serum proteins",
-      "n": 6
+      "n": 5
      }
     ],
     "answer": 3
    }
   ],
   "teach": true
- },
- {
-  "id": "biochem-v-n-vodka-ast-alt",
-  "subject": "biochem",
-  "lecs": [
-   "biochem-hepatic",
-   "biochem-tutorial-6"
-  ],
-  "title": "Yellow eyes after eight years of drinking",
-  "stem": "A 36-year-old man who has drunk about 10 cans of beer and a bottle of vodka a day for eight years has had 2 to 3 weeks of right upper quadrant pain, yellow eyes, dark urine and nausea. His AST is 80 U/L (17 to 59), his ALT 18 U/L (0 to 49) and his GGT 677 IU/L (under 45). His total bilirubin is 7.8 mg/dL (0.2 to 1.3) with a direct bilirubin of 6.1 mg/dL (0 to 0.4), and his INR is 1.3 (0.8 to 1.1).",
-  "qs": [
-   {
-    "q": "Which pair of his results best supports alcohol as the cause of his liver injury?",
-    "options": [
-     "His high GGT, with his high direct bilirubin",
-     "His AST far above his ALT, with a very high GGT",
-     "His high total bilirubin, with his ALT in range",
-     "His high direct bilirubin, with his raised INR"
-    ],
-    "why": "The course names alcohol consumption as a factor that particularly raises GGT, and the tutorial reads a profile with AST about three times ALT, a very high GGT and a normal CK as acute alcoholic hepatitis. His AST is over four times his ALT, with a GGT of 677. His high direct bilirubin and his INR show cholestasis and a reduced synthesis of clotting factors, which many liver diseases share.",
-    "notes": [
-     "A very high GGT points to alcohol, but a high direct bilirubin is a finding of cholestasis of any cause. The telling pair is the GGT with an AST far above the ALT.",
-     "",
-     "A high bilirubin is jaundice of any cause, and an ALT in range matters only beside the much higher AST.",
-     "Direct bilirubin and the INR show what the injury does, cholestasis and less synthesis of clotting factors. Many liver diseases give them, so they do not point to alcohol."
-    ],
-    "slides": [
-     {
-      "src": "files/slides/biochem-tutorial-6/20.jpg",
-      "lec": "Tutorial 6: liver and kidney exploration",
-      "n": 20
-     },
-     {
-      "src": "files/slides/biochem-hepatic/34.jpg",
-      "lec": "Hepatic biochemical exploration",
-      "n": 34
-     },
-     {
-      "src": "files/slides/biochem-hepatic/22.jpg",
-      "lec": "Hepatic biochemical exploration",
-      "n": 22
-     },
-     {
-      "src": "files/slides/biochem-hepatic/21.jpg",
-      "lec": "Hepatic biochemical exploration",
-      "n": 21
-     },
-     {
-      "src": "files/slides/biochem-hepatic/27.jpg",
-      "lec": "Hepatic biochemical exploration",
-      "n": 27
-     }
-    ],
-    "answer": 1
-   }
-  ],
-  "source": {
-   "t": "Direct/Conjugated Hyperbilirubinemia as an Uncommon Presentation of Acute Alcoholic Hepatitis: A Case Report",
-   "j": "Abu-Abaa M et al. Cureus, 2023",
-   "pub": "Cureus, 2023",
-   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10183064"
-  },
-  "dx": "Acute alcoholic hepatitis with cholestasis, Maddrey discriminant function 32, treated with prednisone. Viral and autoimmune causes were excluded, and imaging showed an enlarged fatty liver with normal bile ducts."
  },
  {
   "id": "biochem-v-n-free-bilirubin-calc",
@@ -1117,7 +1049,7 @@ SINA.vbank = (SINA.vbank || []).concat([
      "37.5 mL/min and 41 mmol/L",
      "37.5 mL/min and 35 mmol/L"
     ],
-    "why": "Clearance is U × V / P with V in mL per minute: 180 mL in 24 hours is 0.125 mL/min, so the clearance is 900 / 30 × 0.125 = 3.75 mL/min, below 5 mL/min, where the course says the kidney can no longer ensure blood homeostasis and haemodialysis or transplantation is needed. The anion gap is (Na+ + K+) minus (Cl- + HCO3-), 151 minus 110, which is 41 mmol/L, far above normal. The tutorial puts this enlarged gap down to diabetic acidosis, which fits his glucose of 3.0 g/L.",
+    "why": "Clearance is U × V / P with V in mL per minute: 180 mL in 24 hours is 0.125 mL/min, so the clearance is 900 / 30 × 0.125 = 3.75 mL/min, below 5 mL/min, where the course says the kidney can no longer ensure blood homeostasis and haemodialysis or transplantation is needed. The anion gap is (Na+ + K+) minus (Cl- + HCO3-), 151 minus 110, which is 41 mmol/L, far above normal. The course reads a raised gap as unmeasured anions that have built up. With a glucose of 3.0 g/L, ketone bodies, which the course lists beside the ionogram, are the likely ones.",
     "notes": [
      "35 leaves out potassium. The course formula is (Na+ + K+) minus (Cl- + HCO3-), 151 minus 110, which is 41 mmol/L.",
      "",
@@ -1126,14 +1058,14 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-tutorial-6/24.jpg",
+      "src": "files/slides/biochem-tutorial-6/20.jpg",
       "lec": "Tutorial 6: liver and kidney exploration",
-      "n": 24
+      "n": 20
      },
      {
-      "src": "files/slides/biochem-tutorial-6/25.jpg",
+      "src": "files/slides/biochem-tutorial-6/21.jpg",
       "lec": "Tutorial 6: liver and kidney exploration",
-      "n": 25
+      "n": 21
      },
      {
       "src": "files/slides/biochem-renal/19.jpg",
@@ -1298,9 +1230,9 @@ SINA.vbank = (SINA.vbank || []).concat([
       "n": 27
      },
      {
-      "src": "files/slides/biochem-tutorial-6/23.jpg",
+      "src": "files/slides/biochem-tutorial-6/19.jpg",
       "lec": "Tutorial 6: liver and kidney exploration",
-      "n": 23
+      "n": 19
      },
      {
       "src": "files/slides/biochem-renal/10.jpg",

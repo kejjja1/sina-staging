@@ -60366,15 +60366,15 @@ SINA.lectures["biochem-tutorial-3"] = {
  "subject": "biochem",
  "group": "Tutorials",
  "title": "Tutorial 3: steroid hormones",
- "sourceFile": "Tutorial 3 + correction 2025-2026.pdf (Clinical Biochemistry, Pr. F.Z. Lahlou)",
- "sourceUrl": "https://drive.google.com/file/d/1tykixj47BagwjzA6X7Y40bz3pxHmiRYa/view",
+ "sourceFile": "Tutorial 3, steroid hormones, with correction 2026-2027 (Clinical Biochemistry, Pr. F.Z. Lahlou)",
+ "sourceUrl": "",
  "sourcePdf": "files/src/biochem-tutorial-3.pdf",
- "buildNote": "<strong>Built from the tutorial and its correction</strong> (2025-2026 edition). Answers to the final application MCQs are not in the correction; they follow the Steroid hormones lecture. If your professor says something different, trust your professor.",
+ "buildNote": "<strong>Built from the tutorial and its correction</strong> (2026-2027 edition). This edition adds the dexamethasone suppression test to the plasma cortisol option of case 1 and names gluconeogenesis as the route of cortisol's protein breakdown. Answers to the final application MCQs are not in the correction; they follow the Steroid hormones lecture. If your professor says something different, trust your professor.",
  "summary": [
   {
    "id": "s1",
    "title": "Case 1: hypercortisolism",
-   "html": "<p>Obesity of the face and trunk, hypertension, diabetes and limb atrophy at 40 suggest <strong>hypercortisolism</strong> (Cushing's syndrome); each sign is a cortisol effect:</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Sign</th><th scope='col'>Mechanism</th></tr></thead><tbody><tr><th scope='row'>Obesity of face and trunk, buffalo hump</th><td>Fat mobilised and redistributed to face and back</td></tr><tr><th scope='row'>Hypertension</th><td>Renal reabsorption of Na⁺ and water</td></tr><tr><th scope='row'>Diabetes</th><td>Hyperglycaemic effect of cortisol</td></tr><tr><th scope='row'>Amyotrophy</th><td><strong>Proteolytic effect</strong>: nitrogen catabolism, muscle wasting with fatigability</td></tr></tbody></table></div><p>The cortisol excess itself retains Na⁺ and water; slide 3 says hyper-aldosteronism.</p><p>For the positive diagnosis the correction (slide 6) marks only plasma cortisol and the blood ionogram (Na⁺, K⁺). ACTH comes later, to find the cause: adrenal tumour or ACTH-secreting pituitary adenoma.</p>"
+   "html": "<p>Obesity of the face and trunk, hypertension, diabetes and limb atrophy at 40 suggest <strong>hypercortisolism</strong> (Cushing's syndrome); each sign is a cortisol effect:</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Sign</th><th scope='col'>Mechanism</th></tr></thead><tbody><tr><th scope='row'>Obesity of face and trunk, buffalo hump</th><td>Fat mobilised and redistributed to face and back</td></tr><tr><th scope='row'>Hypertension</th><td>Renal reabsorption of Na⁺ and water</td></tr><tr><th scope='row'>Diabetes</th><td>Hyperglycaemic effect of cortisol</td></tr><tr><th scope='row'>Amyotrophy</th><td><strong>Proteolytic effect</strong>: nitrogen catabolism through gluconeogenesis, muscle wasting with fatigability</td></tr></tbody></table></div><p>The cortisol excess itself retains Na⁺ and water; slide 3 says hyper-aldosteronism.</p><p>For the positive diagnosis the correction (slide 6) marks only plasma cortisol and the blood ionogram (Na⁺, K⁺). The question slide specifies plasma cortisol after a 1 mg overnight dexamethasone suppression test: beyond the tutorial, dexamethasone normally suppresses cortisol, and in Cushing's syndrome it stays high. ACTH comes later, to find the cause: adrenal tumour or ACTH-secreting pituitary adenoma.</p>"
   },
   {
    "id": "s2",
@@ -60538,7 +60538,7 @@ SINA.lectures["biochem-tutorial-3"] = {
     5
    ],
    "multi": true,
-   "why": "The positive diagnosis is the proof of a cortisol excess. The correction marks plasma cortisol, raised in Cushing's syndrome, and the blood ionogram, which shows the Na+ and water retention behind the hypertension. ACTH comes next, to find the cause once the excess is proven: an adrenal tumour or a central, ACTH-secreting pituitary adenoma.",
+   "why": "The positive diagnosis is the proof of a cortisol excess. The correction marks plasma cortisol, which the question slide specifies as measured after a 1 mg overnight dexamethasone suppression test, where, beyond the tutorial, a cortisol that fails to fall proves the excess, and the blood ionogram, which shows the Na+ and water retention behind the hypertension. ACTH comes next, to find the cause once the excess is proven: an adrenal tumour or a central, ACTH-secreting pituitary adenoma.",
    "notes": [
     "ACTH does not prove the excess: once cortisol is shown to be high, it separates an adrenal tumour from a central cause such as an ACTH-secreting pituitary adenoma.",
     "An aldosterone assay belongs to the work-up of Conn syndrome, an adenoma of the zona glomerulosa; here the Na+ and water retention is read on the ionogram.",
@@ -61200,7 +61200,7 @@ SINA.lectures["biochem-tutorial-3"] = {
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK448098/"
   }
  ],
- "verified": "5 Dec 2026",
+ "verified": "22 Dec 2026",
  "examProfile": {
   "weight": 0.418,
   "target": 10,
@@ -61212,15 +61212,15 @@ SINA.lectures["biochem-tutorial-4"] = {
  "subject": "biochem",
  "group": "Tutorials",
  "title": "Tutorial 4: serum proteins",
- "sourceFile": "serum tp.pdf (Clinical Biochemistry, Pr. N. Kamal / Pr. F.Z. Lahlou, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1p33_SgTc5u0XUcDTBMT0tA9rR7HXhVNt/view",
+ "sourceFile": "Tutorial 4, serum proteins, with correction 2026-2027 (Clinical Biochemistry, Pr. F.Z. Lahlou)",
+ "sourceUrl": "",
  "sourcePdf": "files/src/biochem-tutorial-4.pdf",
- "buildNote": "<strong>Built from the tutorial and its correction</strong> (2025-2026 edition). The correction is short: it writes no answer for the orientation and support questions or for the two application MCQs, and these follow the Serum protein electrophoresis lecture. Where it is unclear, the explanation says so. If your professor says something different, trust your professor.",
+ "buildNote": "<strong>Built from the tutorial and its correction</strong> (2026-2027 edition). This edition drops the slide on when to request an electrophoresis and the handwritten remark under the case 5 trace. The correction is short: it writes no answer for the orientation and support questions or for the two application MCQs, and these follow the Serum protein electrophoresis lecture. Where it is unclear, the explanation says so. If your professor says something different, trust your professor.",
  "summary": [
   {
    "id": "s0",
-   "title": "Before the cases: sample, fractions, indications",
-   "html": "<p>Use <strong>fresh serum</strong>, kept less than one week at 4 °C, never haemolysed. <strong>Capillary zone electrophoresis</strong> is the newer technique: fast, fully automated, each patient's serum run independently.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Fraction</th><th scope='col'>Proteins on slide 3</th></tr></thead><tbody><tr><th scope='row'>Ahead of albumin</th><td>Prealbumin</td></tr><tr><th scope='row'>Albumin</th><td>Albumin</td></tr><tr><th scope='row'>Alpha-1</th><td>Alpha-1 glycoprotein (orosomucoid), alpha-1 antitrypsin</td></tr><tr><th scope='row'>Alpha-2</th><td>Haptoglobin, alpha-2 macroglobulin</td></tr><tr><th scope='row'>Beta-1</th><td>Haemopexin, transferrin</td></tr><tr><th scope='row'>Beta-2</th><td>C3 complement; the case 1 correction adds C4</td></tr><tr><th scope='row'>Gamma</th><td>Immunoglobulins</td></tr></tbody></table></div><p>Request an electrophoresis for: high blood protein; unexplained rise of the sedimentation rate; recurrent, mainly bacterial, infections (hypogammaglobulinaemia); bone pain or hypercalcaemia (myeloma); suspected inflammation or cirrhosis.</p><p>Reading order used in the cases: orient the migration, name the support, interpret the profile, list the proteins that may be disrupted, suggest diagnoses, choose the first analyses.</p>"
+   "title": "Before the cases: sample and fractions",
+   "html": "<p>Use <strong>fresh serum</strong>, kept less than one week at 4 °C, never haemolysed. <strong>Capillary zone electrophoresis</strong> is the newer technique: fast, fully automated, each patient's serum run independently.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Fraction</th><th scope='col'>Proteins on slide 3</th></tr></thead><tbody><tr><th scope='row'>Ahead of albumin</th><td>Prealbumin</td></tr><tr><th scope='row'>Albumin</th><td>Albumin</td></tr><tr><th scope='row'>Alpha-1</th><td>Alpha-1 glycoprotein (orosomucoid), alpha-1 antitrypsin</td></tr><tr><th scope='row'>Alpha-2</th><td>Haptoglobin, alpha-2 macroglobulin</td></tr><tr><th scope='row'>Beta-1</th><td>Haemopexin, transferrin</td></tr><tr><th scope='row'>Beta-2</th><td>C3 complement; the case 1 correction adds C4</td></tr><tr><th scope='row'>Gamma</th><td>Immunoglobulins</td></tr></tbody></table></div><p>Reading order used in the cases: orient the migration, name the support, interpret the profile, list the proteins that may be disrupted, suggest diagnoses, choose the first analyses.</p>"
   },
   {
    "id": "s1",
@@ -61245,7 +61245,7 @@ SINA.lectures["biochem-tutorial-4"] = {
   {
    "id": "s5",
    "title": "Case 5: monoclonal component",
-   "html": "<p>A 65-year-old woman with spine and rib pain. A clear narrow <strong>peak in gamma</strong> with a fall of the polyclonal immunoglobulins: a <strong>monoclonal component</strong>. Type it (immunofixation).</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Monoclonal isotype</th><th scope='col'>Diagnosis</th></tr></thead><tbody><tr><th scope='row'>IgG, IgA, light chains alone</th><td>Myeloma</td></tr><tr><th scope='row'>IgM</th><td>Waldenström disease or non-Hodgkin lymphoma</td></tr></tbody></table></div><p>The red remark under the trace on slide 13 is not part of the correction.</p>"
+   "html": "<p>A 65-year-old woman with spine and rib pain. A clear narrow <strong>peak in gamma</strong> with a fall of the polyclonal immunoglobulins: a <strong>monoclonal component</strong>. Type it (immunofixation).</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Monoclonal isotype</th><th scope='col'>Diagnosis</th></tr></thead><tbody><tr><th scope='row'>IgG, IgA, light chains alone</th><td>Myeloma</td></tr><tr><th scope='row'>IgM</th><td>Waldenström disease or non-Hodgkin lymphoma</td></tr></tbody></table></div>"
   },
   {
    "id": "s6",
@@ -61268,9 +61268,9 @@ SINA.lectures["biochem-tutorial-4"] = {
   {
    "slides": [
     {
-     "src": "files/slides/biochem-tutorial-4/05.jpg",
+     "src": "files/slides/biochem-tutorial-4/04.jpg",
      "lec": "Tutorial 4: serum proteins",
-     "n": 5
+     "n": 4
     },
     {
      "src": "files/slides/biochem-tutorial-4/02.jpg",
@@ -61278,7 +61278,7 @@ SINA.lectures["biochem-tutorial-4"] = {
      "n": 2
     }
    ],
-   "img": "files/slides/biochem-tutorial-4/05.jpg",
+   "img": "files/slides/biochem-tutorial-4/04.jpg",
    "q": "Mr B, 72, is in gastroenterology for pallor, asthenia, abdominal pain, diarrhoea and vomiting. His serum protein electrophoresis is graph 1, shown with a normal profile. How is the electrophoretic migration oriented on this graph?",
    "options": [
     "Anode on the gamma side, cathode on the albumin side",
@@ -61311,9 +61311,9 @@ SINA.lectures["biochem-tutorial-4"] = {
   {
    "slides": [
     {
-     "src": "files/slides/biochem-tutorial-4/05.jpg",
+     "src": "files/slides/biochem-tutorial-4/04.jpg",
      "lec": "Tutorial 4: serum proteins",
-     "n": 5
+     "n": 4
     },
     {
      "src": "files/slides/biochem-tutorial-4/02.jpg",
@@ -61321,7 +61321,7 @@ SINA.lectures["biochem-tutorial-4"] = {
      "n": 2
     }
    ],
-   "img": "files/slides/biochem-tutorial-4/05.jpg",
+   "img": "files/slides/biochem-tutorial-4/04.jpg",
    "q": "Mr B, 72, is in gastroenterology for pallor, asthenia, abdominal pain, diarrhoea and vomiting. His serum protein electrophoresis is graph 1, shown with a normal profile. Which support was used for this electrophoresis?",
    "options": [
     "Blotting paper",
@@ -61354,17 +61354,17 @@ SINA.lectures["biochem-tutorial-4"] = {
   {
    "slides": [
     {
+     "src": "files/slides/biochem-tutorial-4/04.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 4
+    },
+    {
      "src": "files/slides/biochem-tutorial-4/05.jpg",
      "lec": "Tutorial 4: serum proteins",
      "n": 5
-    },
-    {
-     "src": "files/slides/biochem-tutorial-4/06.jpg",
-     "lec": "Tutorial 4: serum proteins",
-     "n": 6
     }
    ],
-   "img": "files/slides/biochem-tutorial-4/05.jpg",
+   "img": "files/slides/biochem-tutorial-4/04.jpg",
    "q": "Mr B, 72, is in gastroenterology for pallor, asthenia, abdominal pain, diarrhoea and vomiting. His serum protein electrophoresis is graph 1, shown with a normal profile. How do you interpret the two arrowed fractions?",
    "options": [
     "Lowered beta-1 with a raised beta-2",
@@ -61397,14 +61397,14 @@ SINA.lectures["biochem-tutorial-4"] = {
   {
    "slides": [
     {
+     "src": "files/slides/biochem-tutorial-4/04.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 4
+    },
+    {
      "src": "files/slides/biochem-tutorial-4/05.jpg",
      "lec": "Tutorial 4: serum proteins",
      "n": 5
-    },
-    {
-     "src": "files/slides/biochem-tutorial-4/06.jpg",
-     "lec": "Tutorial 4: serum proteins",
-     "n": 6
     },
     {
      "src": "files/slides/biochem-tutorial-4/03.jpg",
@@ -61412,7 +61412,7 @@ SINA.lectures["biochem-tutorial-4"] = {
      "n": 3
     }
    ],
-   "img": "files/slides/biochem-tutorial-4/05.jpg",
+   "img": "files/slides/biochem-tutorial-4/04.jpg",
    "q": "Mr B, 72, is in gastroenterology for pallor, asthenia, abdominal pain, diarrhoea and vomiting. His serum protein electrophoresis is graph 1, shown with a normal profile. Which proteins can be disrupted to explain this profile?",
    "options": [
     "Transferrin",
@@ -61453,14 +61453,14 @@ SINA.lectures["biochem-tutorial-4"] = {
   {
    "slides": [
     {
+     "src": "files/slides/biochem-tutorial-4/04.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 4
+    },
+    {
      "src": "files/slides/biochem-tutorial-4/05.jpg",
      "lec": "Tutorial 4: serum proteins",
      "n": 5
-    },
-    {
-     "src": "files/slides/biochem-tutorial-4/06.jpg",
-     "lec": "Tutorial 4: serum proteins",
-     "n": 6
     }
    ],
    "q": "Mr B, 72, is in gastroenterology for pallor, asthenia, abdominal pain, diarrhoea and vomiting. His serum protein electrophoresis is graph 1, shown with a normal profile. What does the change in beta-1 suggest in this pale, tired man?",
@@ -61495,17 +61495,17 @@ SINA.lectures["biochem-tutorial-4"] = {
   {
    "slides": [
     {
+     "src": "files/slides/biochem-tutorial-4/04.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 4
+    },
+    {
      "src": "files/slides/biochem-tutorial-4/05.jpg",
      "lec": "Tutorial 4: serum proteins",
      "n": 5
-    },
-    {
-     "src": "files/slides/biochem-tutorial-4/06.jpg",
-     "lec": "Tutorial 4: serum proteins",
-     "n": 6
     }
    ],
-   "img": "files/slides/biochem-tutorial-4/05.jpg",
+   "img": "files/slides/biochem-tutorial-4/04.jpg",
    "q": "Mr B, 72, is in gastroenterology for pallor, asthenia, abdominal pain, diarrhoea and vomiting. His serum protein electrophoresis is graph 1, shown with a normal profile. Which analyses should be proposed first?",
    "options": [
     "Immunotyping",
@@ -61554,14 +61554,14 @@ SINA.lectures["biochem-tutorial-4"] = {
   {
    "slides": [
     {
+     "src": "files/slides/biochem-tutorial-4/06.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 6
+    },
+    {
      "src": "files/slides/biochem-tutorial-4/07.jpg",
      "lec": "Tutorial 4: serum proteins",
      "n": 7
-    },
-    {
-     "src": "files/slides/biochem-tutorial-4/08.jpg",
-     "lec": "Tutorial 4: serum proteins",
-     "n": 8
     },
     {
      "src": "files/slides/biochem-tutorial-4/03.jpg",
@@ -61569,7 +61569,7 @@ SINA.lectures["biochem-tutorial-4"] = {
      "n": 3
     }
    ],
-   "img": "files/slides/biochem-tutorial-4/07.jpg",
+   "img": "files/slides/biochem-tutorial-4/06.jpg",
    "q": "Mr Z, 49, consults for asthenia and abdominal pain; examination finds splenomegaly. His serum protein electrophoresis is graph 2. What does this profile show?",
    "options": [
     "The alpha-2 fraction is lowered",
@@ -61610,17 +61610,17 @@ SINA.lectures["biochem-tutorial-4"] = {
   {
    "slides": [
     {
+     "src": "files/slides/biochem-tutorial-4/06.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 6
+    },
+    {
      "src": "files/slides/biochem-tutorial-4/07.jpg",
      "lec": "Tutorial 4: serum proteins",
      "n": 7
-    },
-    {
-     "src": "files/slides/biochem-tutorial-4/08.jpg",
-     "lec": "Tutorial 4: serum proteins",
-     "n": 8
     }
    ],
-   "img": "files/slides/biochem-tutorial-4/07.jpg",
+   "img": "files/slides/biochem-tutorial-4/06.jpg",
    "q": "Mr Z, 49, consults for asthenia and abdominal pain; examination finds splenomegaly. His serum protein electrophoresis is graph 2. Which analysis should be proposed first?",
    "options": [
     "Orosomucoid",
@@ -61661,9 +61661,9 @@ SINA.lectures["biochem-tutorial-4"] = {
   {
    "slides": [
     {
-     "src": "files/slides/biochem-tutorial-4/08.jpg",
+     "src": "files/slides/biochem-tutorial-4/07.jpg",
      "lec": "Tutorial 4: serum proteins",
-     "n": 8
+     "n": 7
     }
    ],
    "q": "Mr Z, 49, with asthenia, splenomegaly and a low alpha-2 fraction, has a haptoglobin below 0.1 g/L, reference 0.3 to 2.0 g/L. What does this indicate?",
@@ -61698,9 +61698,9 @@ SINA.lectures["biochem-tutorial-4"] = {
   {
    "slides": [
     {
-     "src": "files/slides/biochem-tutorial-4/09.jpg",
+     "src": "files/slides/biochem-tutorial-4/08.jpg",
      "lec": "Tutorial 4: serum proteins",
-     "n": 9
+     "n": 8
     },
     {
      "src": "files/slides/biochem-tutorial-4/03.jpg",
@@ -61708,7 +61708,7 @@ SINA.lectures["biochem-tutorial-4"] = {
      "n": 3
     }
    ],
-   "img": "files/slides/biochem-tutorial-4/09.jpg",
+   "img": "files/slides/biochem-tutorial-4/08.jpg",
    "q": "Mr MS, 31, is in the infectious diseases department for follow-up of disseminated tuberculosis. His serum protein electrophoresis is graph 3. What does this profile show?",
    "options": [
     "The gamma fraction is almost absent",
@@ -61721,7 +61721,7 @@ SINA.lectures["biochem-tutorial-4"] = {
     3
    ],
    "multi": true,
-   "why": "On this graph the arrowed peak falls inside the alpha-2 marks, the zone of the inflammation protein haptoglobin. The gamma fraction forms a wide, high dome: many plasma cell clones responding to a long infection. The correction does not write out this reading; its slide 10 comments on CRP with a different trace.",
+   "why": "On this graph the arrowed peak falls inside the alpha-2 marks, the zone of the inflammation protein haptoglobin. The gamma fraction forms a wide, high dome: many plasma cell clones responding to a long infection. The correction does not write out this reading; its slide 9 comments on CRP with a different trace.",
    "notes": [
     "The gamma zone is a large broad dome, higher than usual.",
     "",
@@ -61745,17 +61745,17 @@ SINA.lectures["biochem-tutorial-4"] = {
   {
    "slides": [
     {
+     "src": "files/slides/biochem-tutorial-4/08.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 8
+    },
+    {
      "src": "files/slides/biochem-tutorial-4/09.jpg",
      "lec": "Tutorial 4: serum proteins",
      "n": 9
-    },
-    {
-     "src": "files/slides/biochem-tutorial-4/10.jpg",
-     "lec": "Tutorial 4: serum proteins",
-     "n": 10
     }
    ],
-   "img": "files/slides/biochem-tutorial-4/09.jpg",
+   "img": "files/slides/biochem-tutorial-4/08.jpg",
    "q": "Mr MS, 31, is in the infectious diseases department for follow-up of disseminated tuberculosis. His serum protein electrophoresis is graph 3. Which analysis should be proposed first?",
    "options": [
     "Orosomucoid",
@@ -61796,9 +61796,9 @@ SINA.lectures["biochem-tutorial-4"] = {
   {
    "slides": [
     {
-     "src": "files/slides/biochem-tutorial-4/10.jpg",
+     "src": "files/slides/biochem-tutorial-4/09.jpg",
      "lec": "Tutorial 4: serum proteins",
-     "n": 10
+     "n": 9
     }
    ],
    "q": "Which statements about C-reactive protein on a serum protein electrophoresis are right?",
@@ -61837,17 +61837,17 @@ SINA.lectures["biochem-tutorial-4"] = {
   {
    "slides": [
     {
+     "src": "files/slides/biochem-tutorial-4/10.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 10
+    },
+    {
      "src": "files/slides/biochem-tutorial-4/11.jpg",
      "lec": "Tutorial 4: serum proteins",
      "n": 11
-    },
-    {
-     "src": "files/slides/biochem-tutorial-4/12.jpg",
-     "lec": "Tutorial 4: serum proteins",
-     "n": 12
     }
    ],
-   "img": "files/slides/biochem-tutorial-4/11.jpg",
+   "img": "files/slides/biochem-tutorial-4/10.jpg",
    "q": "A 50-year-old man with ongoing alcohol intoxication has ascites and spider angiomas. His trace, the dark line, is drawn over a normal one, shaded. How do you interpret this profile?",
    "options": [
     "A narrow monoclonal peak in gamma",
@@ -61887,17 +61887,17 @@ SINA.lectures["biochem-tutorial-4"] = {
   {
    "slides": [
     {
+     "src": "files/slides/biochem-tutorial-4/10.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 10
+    },
+    {
      "src": "files/slides/biochem-tutorial-4/11.jpg",
      "lec": "Tutorial 4: serum proteins",
      "n": 11
-    },
-    {
-     "src": "files/slides/biochem-tutorial-4/12.jpg",
-     "lec": "Tutorial 4: serum proteins",
-     "n": 12
     }
    ],
-   "img": "files/slides/biochem-tutorial-4/11.jpg",
+   "img": "files/slides/biochem-tutorial-4/10.jpg",
    "q": "A 50-year-old man with ongoing alcohol intoxication has ascites and spider angiomas. His trace, the dark line, is drawn over a normal one, shaded. Which diagnosis do you suggest?",
    "options": [
     "Nephrotic syndrome",
@@ -61930,17 +61930,17 @@ SINA.lectures["biochem-tutorial-4"] = {
   {
    "slides": [
     {
+     "src": "files/slides/biochem-tutorial-4/10.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 10
+    },
+    {
      "src": "files/slides/biochem-tutorial-4/11.jpg",
      "lec": "Tutorial 4: serum proteins",
      "n": 11
-    },
-    {
-     "src": "files/slides/biochem-tutorial-4/12.jpg",
-     "lec": "Tutorial 4: serum proteins",
-     "n": 12
     }
    ],
-   "img": "files/slides/biochem-tutorial-4/11.jpg",
+   "img": "files/slides/biochem-tutorial-4/10.jpg",
    "q": "A 50-year-old man with ongoing alcohol intoxication has ascites and spider angiomas. His trace, the dark line, is drawn over a normal one, shaded. Which proteins explain this profile?",
    "options": [
     "Albumin, made less by the failing liver",
@@ -61977,17 +61977,17 @@ SINA.lectures["biochem-tutorial-4"] = {
   {
    "slides": [
     {
+     "src": "files/slides/biochem-tutorial-4/12.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 12
+    },
+    {
      "src": "files/slides/biochem-tutorial-4/13.jpg",
      "lec": "Tutorial 4: serum proteins",
      "n": 13
-    },
-    {
-     "src": "files/slides/biochem-tutorial-4/14.jpg",
-     "lec": "Tutorial 4: serum proteins",
-     "n": 14
     }
    ],
-   "img": "files/slides/biochem-tutorial-4/13-graph.jpg",
+   "img": "files/slides/biochem-tutorial-4/12-graph.jpg",
    "q": "A 65-year-old woman has acute low back pain, insomnia, and for 3 months increasing pain in the ribs and the whole spine. This is her serum protein electrophoresis. How do you interpret it?",
    "options": [
     "A clear narrow peak in the gamma globulins",
@@ -62002,7 +62002,7 @@ SINA.lectures["biochem-tutorial-4"] = {
     3
    ],
    "multi": true,
-   "why": "A tall, narrow-based peak in gamma is a monoclonal component: one clone makes one immunoglobulin. Around it the usual polyclonal immunoglobulins are depressed, so the rest of the gamma zone is flat. The red remark under the trace, asking to send it back to the laboratory, is not part of the correction.",
+   "why": "A tall, narrow-based peak in gamma is a monoclonal component: one clone makes one immunoglobulin. Around it the usual polyclonal immunoglobulins are depressed, so the rest of the gamma zone is flat.",
    "notes": [
     "",
     "A polyclonal rise is a wide dome; this peak is tall with a narrow base.",
@@ -62028,17 +62028,17 @@ SINA.lectures["biochem-tutorial-4"] = {
   {
    "slides": [
     {
+     "src": "files/slides/biochem-tutorial-4/12.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 12
+    },
+    {
      "src": "files/slides/biochem-tutorial-4/13.jpg",
      "lec": "Tutorial 4: serum proteins",
      "n": 13
-    },
-    {
-     "src": "files/slides/biochem-tutorial-4/14.jpg",
-     "lec": "Tutorial 4: serum proteins",
-     "n": 14
     }
    ],
-   "img": "files/slides/biochem-tutorial-4/13-graph.jpg",
+   "img": "files/slides/biochem-tutorial-4/12-graph.jpg",
    "q": "A 65-year-old woman has acute low back pain, insomnia, and for 3 months increasing pain in the ribs and the whole spine. This is her serum protein electrophoresis. Which analysis should be proposed next?",
    "options": [
     "Haptoglobin and C-reactive protein",
@@ -62071,9 +62071,9 @@ SINA.lectures["biochem-tutorial-4"] = {
   {
    "slides": [
     {
-     "src": "files/slides/biochem-tutorial-4/14.jpg",
+     "src": "files/slides/biochem-tutorial-4/13.jpg",
      "lec": "Tutorial 4: serum proteins",
-     "n": 14
+     "n": 13
     }
    ],
    "q": "A 65-year-old woman with spine and rib pain has a monoclonal component, now to be typed. Which isotype results are correctly matched with a disease?",
@@ -62116,9 +62116,9 @@ SINA.lectures["biochem-tutorial-4"] = {
   {
    "slides": [
     {
-     "src": "files/slides/biochem-tutorial-4/15.jpg",
+     "src": "files/slides/biochem-tutorial-4/14.jpg",
      "lec": "Tutorial 4: serum proteins",
-     "n": 15
+     "n": 14
     },
     {
      "src": "files/slides/biochem-tutorial-4/02.jpg",
@@ -62167,9 +62167,9 @@ SINA.lectures["biochem-tutorial-4"] = {
   {
    "slides": [
     {
-     "src": "files/slides/biochem-tutorial-4/15.jpg",
+     "src": "files/slides/biochem-tutorial-4/14.jpg",
      "lec": "Tutorial 4: serum proteins",
-     "n": 15
+     "n": 14
     }
    ],
    "q": "Albumin concentration may decrease in the following pathological situations:",
@@ -62292,11 +62292,1339 @@ SINA.lectures["biochem-tutorial-4"] = {
  "resources": [],
  "checks": [],
  "sources": [],
- "verified": "10 Dec 2026",
+ "verified": "22 Dec 2026",
  "examProfile": {
   "weight": 0,
   "target": 20,
   "styleNote": "Tutorial: five electrophoresis cases read in a fixed order (orientation, support, profile, proteins, diagnosis, first analyses), then two application QCMs. Trace questions show the case slide; several answers of 4 to 6 are often true."
+ }
+};
+SINA.lectures["biochem-tutorial-5"] = {
+ "id": "biochem-tutorial-5",
+ "subject": "biochem",
+ "group": "Tutorials",
+ "title": "Tutorial 5: lipid profile and dyslipidaemias",
+ "sourceFile": "Tutorial 5, lipid profile and dyslipidemias, with correction 2026-2027 (Clinical Biochemistry, Pr. N. Kamal / Pr. F.Z. Lahlou)",
+ "sourceUrl": "",
+ "sourcePdf": "files/src/biochem-tutorial-5.pdf",
+ "buildNote": "<strong>Built from the tutorial and its correction</strong> (2026-2027 edition). The application MCQs have no printed answers, and they follow the Exploration of a lipid anomaly lecture. The LDL objectives the correction gives with risk factors, 1.60 g/l in case 3 and 1.3 g/l in case 6, differ from the lecture's threshold of 2.6 mmol/l, so they are quoted but not tested. Where the correction is unclear or incomplete, the explanation says so. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Lipid profile: parameters, formula and sampling",
+   "html": "<p>The <strong>exploration of a lipid anomaly</strong> gives the serum appearance, total cholesterol, HDL cholesterol, LDL cholesterol and triglycerides.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Parameter</th><th scope='col'>Normal range on slide 2</th></tr></thead><tbody><tr><th scope='row'>Triglycerides</th><td>0.5 to 1.5 g/l</td></tr><tr><th scope='row'>Total cholesterol</th><td>1.50 to 2 g/l</td></tr><tr><th scope='row'>HDL cholesterol</th><td>0.35 to 0.65 g/l</td></tr><tr><th scope='row'>LDL cholesterol</th><td>0.7 to 1.6 g/l</td></tr></tbody></table></div><p><strong>Friedewald</strong>: LDL = total cholesterol - HDL - TG/5 in g/l, or TG/2.2 in mmol/l, valid only with <strong>triglycerides below 4 mmol/l, 3.5 g/l</strong>. Sample after a <strong>12 hour fast</strong> and <strong>15 minutes of rest</strong>, on a dry or heparinised tube, without haemolysis.</p><p>The slide gives 2.2 to 6.5 mmol/l beside 1.50 to 2 g/l of total cholesterol, but 1.50 to 2 g/l is about 3.9 to 5.2 mmol/l.</p>"
+  },
+  {
+   "id": "s1",
+   "title": "Case 1: counting the risk factors",
+   "html": "<p>A 49 year old sedentary smoker, 85 kg for 1.70 m, fasting glucose 1.25 g/l, normal lipids. Risk factors: <strong>smoking, non-diabetic hyperglycaemia, sedentary lifestyle, overweight</strong>. <strong>BMI</strong> = 85 / 1.70 x 1.70 = <strong>29.4</strong>, overweight. Overall risk <strong>moderate</strong>. Stopping smoking lowers it from 10 to 5% according to the correction, which gives no source. Advice: lose weight by diet and physical activity.</p>"
+  },
+  {
+   "id": "s2",
+   "title": "Case 2: polygenic type IIa hypercholesterolaemia",
+   "html": "<p>A 35 year old with no other risk factor, LDL 1.97 g/l with normal triglycerides, and a fat-rich diet: <strong>moderate polygenic type IIa hypercholesterolaemia</strong>, common, without definite family history, and sensitive to diet.</p><p>Fat at <strong>30 to 35%</strong> of energy, typically <strong>10% saturated, 20% monounsaturated, 5 to 7% polyunsaturated</strong>, less dietary cholesterol and animal fat. A drug only after <strong>3 months</strong> of diet if LDL stays <strong>above 1.90 g/l</strong>. The correction proposes a desirable LDL of 1.60 g/l.</p>"
+  },
+  {
+   "id": "s3",
+   "title": "Case 3: familial hypercholesterolaemia",
+   "html": "<p>A 33 year old woman, father's infarction at 55, <strong>tendon xanthomas</strong>, cholesterol 3.95 g/l, no other risk factor: <strong>familial hypercholesterolaemia</strong>. LDL is the main therapeutic criterion, so it is calculated on a <strong>second assessment two to four weeks later</strong>: 3.85 - 0.45 - 1.05/5 = <strong>3.19 g/l</strong>. Above 1.90 g/l, treatment is essential, <strong>diet and drugs</strong>. The correction sets her goal at 1.60 g/l.</p>"
+  },
+  {
+   "id": "s4",
+   "title": "Case 4: non-familial polygenic hypercholesterolaemia",
+   "html": "<p>A 52 year old smoker, clear serum, total cholesterol 2.45 g/l, LDL 1.81 g/l, rich diet: <strong>non-familial polygenic pure hypercholesterolaemia</strong> from dietary errors, which rarely exceeds 3 g/l of total cholesterol.</p><p>Less saturated fat and cholesterol, <strong>eggs two a week</strong>, <strong>fish two or three times a week</strong>, olive oil, vegetables and fruit. Stopping smoking and physical activity raise HDL. Two months later: 2.15 - 0.50 - 1.20/5 = <strong>1.41 g/l</strong>.</p>"
+  },
+  {
+   "id": "s5",
+   "title": "Case 5: menopause and type IIa",
+   "html": "<p>A well controlled <strong>type IIa hypercholesterolaemia that worsens at menopause through hypoestrogenia</strong>: cholesterol up to 2.80 g/l, HDL down to 0.35 g/l. Oestradiol lowers LDL, raises HDL, favours vasodilation and forms with lipoproteins a complex little sensitive to peroxidation.</p><p>The tutorial advises <strong>percutaneous oestradiol</strong>, cream or patch, closest to physiological secretion. Oral forms also lower LDL and raise HDL but tend to <strong>raise triglycerides</strong>. Beyond the course, current guidance does not use hormone therapy to prevent cardiovascular disease.</p>"
+  },
+  {
+   "id": "s6",
+   "title": "Case 6: mixed hyperlipidaemia and arteriopathy",
+   "html": "<p>Total cholesterol 2.75 g/l, triglycerides 2.60 g/l, HDL 0.36 g/l, opalescent serum: <strong>mixed hyperlipidaemia, type IIb</strong>. The serum is opalescent with triglycerides above 2 g/l. HDL is low from cholesterol transfer to triglyceride-rich lipoproteins. The family history suggests a genetic form.</p><p>A femoral murmur with weak pulses is a <strong>stage I arteriopathy</strong>: ultrasound of the lower limbs and carotids, an ECG, stop smoking, a <strong>platelet aggregation inhibitor</strong>. Strict objectives: total cholesterol below 2 g/l, LDL below 1.3 g/l, triglycerides ideally below 1.5 g/l.</p>"
+  },
+  {
+   "id": "s7",
+   "title": "Application MCQs",
+   "html": "<p>Three MCQs, printed without answers. The panel holds total cholesterol, triglycerides and LDL cholesterol, not VLDL. Chylomicrons are the largest and heaviest lipoproteins, the least dense and rich in triglycerides. A clear serum is normal or a pure hypercholesterolaemia. Chylomicrons give a lactescent serum and VLDL an opalescent one.</p>"
+  }
+ ],
+ "exam": [
+  "Lipid profile: serum appearance, total cholesterol, HDL, LDL, triglycerides, after a 12 hour fast.",
+  "Friedewald: LDL = TC - HDL - TG/5 in g/l, or TG/2.2 in mmol/l, only if TG below 4 mmol/l, 3.5 g/l.",
+  "BMI = weight / height squared: 25 to 30 overweight.",
+  "Type IIa: LDL alone raised. Type IIb: cholesterol and triglycerides raised.",
+  "Polygenic hypercholesterolaemia: common, moderate, no definite family history, diet first for 3 months, drug if LDL above 1.90 g/l.",
+  "Familial hypercholesterolaemia: very high cholesterol, tendon xanthomas, early family history.",
+  "Menopause worsens type IIa through hypoestrogenia. Oral oestradiol tends to raise triglycerides.",
+  "Opalescent serum: triglycerides above 2 g/l, excess VLDL. Lactescent serum: chylomicrons."
+ ],
+ "visual": null,
+ "mcqs": [
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-5/03.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 3
+    },
+    {
+     "src": "files/slides/biochem-lipids/24.jpg",
+     "lec": "Exploration of a lipid anomaly",
+     "n": 24
+    }
+   ],
+   "q": "Before a lipid profile is drawn, which sampling conditions does the tutorial require?",
+   "options": [
+    "A fast of at least 12 hours",
+    "A rest of at least 15 minutes before sampling",
+    "A fluoride oxalate tube, as used for glucose",
+    "A dry or heparinised tube",
+    "Sampling in the week after an infarction"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "The sample is taken after a fast of at least 12 hours, after at least 15 minutes of rest, in a dry or heparinised tube, avoiding haemolysis. The lipid lecture adds that it is taken far from an acute event: after a heart attack, wait 3 to 4 months.",
+   "notes": [
+    "",
+    "",
+    "Fluoride is the tube for glucose. Lipids are taken on a dry or heparinised tube.",
+    "",
+    "The lecture asks to wait 3 to 4 months after an infarction, which changes the lipid values."
+   ],
+   "miss": [
+    null,
+    null,
+    "fluoride-tube-for-lipids",
+    null,
+    "sample-after-infarction"
+   ],
+   "tags": [
+    "Lipid profile - pre-analytical phase"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-5/03.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 3
+    },
+    {
+     "src": "files/slides/biochem-lipids/26.jpg",
+     "lec": "Exploration of a lipid anomaly",
+     "n": 26
+    }
+   ],
+   "q": "A fasting profile reads total cholesterol 6.20 mmol/l, HDL cholesterol 1.10 mmol/l and triglycerides 2.20 mmol/l. What is the LDL cholesterol by Friedewald's formula?",
+   "options": [
+    "2.90 mmol/l",
+    "4.10 mmol/l",
+    "4.66 mmol/l",
+    "5.20 mmol/l"
+   ],
+   "answer": 1,
+   "why": "In mmol/l the triglycerides are divided by 2.2: LDL = 6.20 - 1.10 - 2.20/2.2 = 6.20 - 1.10 - 1.00 = 4.10 mmol/l. The divisor 5 is for values in g/l. Triglycerides of 2.20 mmol/l are under the limit of 4 mmol/l, so the formula applies.",
+   "notes": [
+    "This subtracts the whole triglyceride value without dividing it by 2.2.",
+    "",
+    "This divides the triglycerides by 5, the divisor for g/l, not for mmol/l.",
+    "This forgets to subtract the HDL cholesterol."
+   ],
+   "miss": [
+    "tg-not-divided",
+    null,
+    "g-divisor-in-mmol",
+    "hdl-not-subtracted"
+   ],
+   "tags": [
+    "Friedewald formula - mmol/l"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-5/03.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 3
+    },
+    {
+     "src": "files/slides/biochem-lipids/26.jpg",
+     "lec": "Exploration of a lipid anomaly",
+     "n": 26
+    }
+   ],
+   "q": "In which of these fasting profiles can LDL cholesterol be calculated by Friedewald's formula?",
+   "options": [
+    "Triglycerides 3.0 mmol/l",
+    "Triglycerides 5.0 mmol/l",
+    "Triglycerides 4.20 g/l",
+    "Triglycerides 1.70 g/l"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "Friedewald's formula is valid only while triglycerides stay below 4 mmol/l, that is 3.5 g/l. Above it the lecture measures LDL on an automaton or estimates it with Planella's formula.",
+   "notes": [
+    "",
+    "5.0 mmol/l is above the limit of 4 mmol/l.",
+    "4.20 g/l is above the limit of 3.5 g/l.",
+    ""
+   ],
+   "miss": [
+    null,
+    "friedewald-limit-ignored",
+    "friedewald-limit-ignored",
+    null
+   ],
+   "tags": [
+    "Friedewald formula - triglyceride limit"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-5/04.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 4
+    },
+    {
+     "src": "files/slides/biochem-tutorial-5/05.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 5
+    }
+   ],
+   "q": "A 49-year-old man is seen for a routine check. He has no symptoms, is sedentary and smokes 20 cigarettes a day, with no family history. He weighs 85 kg for 1.70 m, waist 93 cm, blood pressure 135/70 mmHg. Fasting glucose 1.25 g/l, total cholesterol 2.1 g/l, LDL cholesterol 1.35 g/l, HDL cholesterol 0.45 g/l, triglycerides 1.7 g/l. Which cardiovascular risk factors does the correction identify?",
+   "options": [
+    "Sedentary lifestyle",
+    "Overweight",
+    "High blood pressure",
+    "Non-diabetic hyperglycaemia",
+    "Smoking",
+    "Low HDL cholesterol"
+   ],
+   "answers": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The correction lists smoking, a non-diabetic hyperglycaemia, a sedentary lifestyle and overweight. A fasting glucose of 1.25 g/l is raised but stays below the diabetic level, and the BMI of about 29 is in the overweight range.",
+   "notes": [
+    "",
+    "",
+    "135/70 mmHg is not counted as hypertension by the correction.",
+    "",
+    "",
+    "0.45 g/l lies inside the normal range of 0.35 to 0.65 g/l."
+   ],
+   "miss": [
+    null,
+    null,
+    "bp-135-as-hypertension",
+    null,
+    null,
+    "normal-hdl-flagged"
+   ],
+   "tags": [
+    "Cardiovascular risk factors - identification"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-5/04.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 4
+    },
+    {
+     "src": "files/slides/biochem-tutorial-5/05.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 5
+    }
+   ],
+   "q": "A 49-year-old man weighs 85 kg for a height of 1.70 m. What is his body mass index?",
+   "options": [
+    "25.0 kg/m2",
+    "29.4 kg/m2",
+    "34.0 kg/m2",
+    "50.0 kg/m2"
+   ],
+   "answer": 1,
+   "why": "BMI is the weight divided by the square of the height: 85 / 1.70 x 1.70 = 85 / 2.89 = 29.4 kg/m2. The correction rounds it to 29 and classes him as overweight.",
+   "notes": [
+    "This divides by twice the height, 3.40, instead of its square.",
+    "",
+    "This uses 2.5 for the square of 1.70, which is 2.89.",
+    "This divides by the height once, without squaring it."
+   ],
+   "miss": [
+    "bmi-height-doubled",
+    null,
+    "bmi-square-wrong",
+    "bmi-height-not-squared"
+   ],
+   "tags": [
+    "Body mass index - calculation"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-5/04.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 4
+    },
+    {
+     "src": "files/slides/biochem-tutorial-5/05.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 5
+    },
+    {
+     "src": "files/slides/biochem-lipids/26.jpg",
+     "lec": "Exploration of a lipid anomaly",
+     "n": 26
+    }
+   ],
+   "q": "A 49-year-old man is seen for a routine check. He has no symptoms, is sedentary and smokes 20 cigarettes a day, with no family history. He weighs 85 kg for 1.70 m, waist 93 cm, blood pressure 135/70 mmHg. Fasting glucose 1.25 g/l, total cholesterol 2.1 g/l, LDL cholesterol 1.35 g/l, HDL cholesterol 0.45 g/l, triglycerides 1.7 g/l. Which statements match the correction?",
+   "options": [
+    "His LDL cholesterol calls for a lipid-lowering drug now",
+    "His overall cardiovascular risk is moderate",
+    "His triglycerides make Friedewald's formula unusable",
+    "Stopping smoking would cut his overall risk from about 10 to 5%",
+    "Diet and physical activity are advised to lose weight"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "The correction grades his overall risk as moderate. Stopping smoking removes a risk factor and lowers his overall risk from 10 to 5%, and someone who stops between 35 and 45 reaches the life expectancy of a non-smoker. With a BMI of 29 he is advised to lose weight by diet and physical activity. The correction gives these risk figures without a source, and the slides do not show how the overall risk is graded.",
+   "notes": [
+    "1.35 g/l lies inside the normal range of 0.7 to 1.6 g/l, and the correction proposes no drug.",
+    "",
+    "1.7 g/l is well under the limit of 3.5 g/l.",
+    "",
+    ""
+   ],
+   "miss": [
+    "normal-ldl-treated",
+    null,
+    "friedewald-limit-misread",
+    null,
+    null
+   ],
+   "tags": [
+    "Overall cardiovascular risk - smoking cessation",
+    "Lifestyle advice - weight and activity"
+   ],
+   "level": "vignette",
+   "sec": "s1",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-5/06.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 6
+    },
+    {
+     "src": "files/slides/biochem-tutorial-5/07.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 7
+    },
+    {
+     "src": "files/slides/biochem-tutorial-5/08.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 8
+    }
+   ],
+   "q": "A 35-year-old man is screened for hyperlipidaemia at a routine check. He has no symptoms, does 2 hours of sport a week and has no other vascular risk factor or family history of premature vascular disease. He weighs 78 kg for 1.75 m, blood pressure 130/80 mmHg, with no lipid deposit. Total cholesterol 2.75 g/l, triglycerides 1.40 g/l, HDL cholesterol 0.50 g/l, calculated LDL cholesterol 1.97 g/l, apolipoprotein B 1.40 g/l. He eats 3,200 calories a day, 40% as fat, more than half of it saturated. What diagnosis does the correction suggest?",
+   "options": [
+    "Familial combined type IIb hyperlipidaemia",
+    "Polygenic mixed type IIb hyperlipidaemia",
+    "Polygenic type IIa hypercholesterolaemia",
+    "Familial type IIa hypercholesterolaemia"
+   ],
+   "answer": 2,
+   "why": "Only the LDL cholesterol is raised, with normal triglycerides: type IIa, and moderate. It is called polygenic because it is very common in the population and there is no definite family history, which must still be looked for. The atherogenic risk is real, and it responds well to changes in diet and lifestyle.",
+   "notes": [
+    "Triglycerides are normal, so it is not type IIb, and there is no definite family history.",
+    "Triglycerides of 1.40 g/l are normal, so the profile is not mixed.",
+    "",
+    "A familial form would need a definite family history, and his mother's borderline cholesterol is too vague."
+   ],
+   "miss": [
+    "normal-tg-as-mixed",
+    "normal-tg-as-mixed",
+    null,
+    "vague-history-as-familial"
+   ],
+   "tags": [
+    "Polygenic hypercholesterolaemia - type IIa"
+   ],
+   "level": "vignette",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-5/09.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 9
+    }
+   ],
+   "q": "A 35-year-old man is screened for hyperlipidaemia at a routine check. He has no symptoms, does 2 hours of sport a week and has no other vascular risk factor or family history of premature vascular disease. He weighs 78 kg for 1.75 m, blood pressure 130/80 mmHg, with no lipid deposit. Total cholesterol 2.75 g/l, triglycerides 1.40 g/l, HDL cholesterol 0.50 g/l, calculated LDL cholesterol 1.97 g/l, apolipoprotein B 1.40 g/l. He eats 3,200 calories a day, 40% as fat, more than half of it saturated. Which measures fit the correction's plan?",
+   "options": [
+    "Fat kept at 40% of energy, moved to polyunsaturated oils",
+    "Less dietary cholesterol and animal saturated fat",
+    "Fat brought down to 30 to 35% of the energy intake",
+    "A statin started now, since his LDL is 1.97 g/l",
+    "A drug only if LDL stays above 1.90 g/l after 3 months"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "Diet comes first: lipids should give 30 to 35% of the energy intake, with less dietary cholesterol and less saturated, animal fat. A drug is considered only after 3 months of well followed measures, if LDL stays clearly above the objective, above 1.90 g/l. The correction also proposes a desirable LDL of 1.60 g/l, while the lipid lecture sets the threshold without risk factors at 4 mmol/l, about 1.55 g/l.",
+   "notes": [
+    "The correction lowers fat to 30 to 35% of energy, it does not keep it at 40%.",
+    "",
+    "",
+    "The correction waits 3 months of diet before any drug.",
+    ""
+   ],
+   "miss": [
+    "fat-share-kept",
+    null,
+    null,
+    "drug-before-diet",
+    null
+   ],
+   "tags": [
+    "Hypercholesterolaemia - dietary measures",
+    "Drug treatment - threshold after diet"
+   ],
+   "level": "vignette",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-5/09.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 9
+    }
+   ],
+   "q": "For a man with moderate type IIa hypercholesterolaemia, which breakdown of dietary fatty acids does the tutorial recommend, as shares of the energy intake?",
+   "options": [
+    "20% saturated, 10% monounsaturated, 5 to 7% polyunsaturated",
+    "5 to 7% saturated, 10% monounsaturated, 20% polyunsaturated",
+    "10% saturated, 20% monounsaturated, 5 to 7% polyunsaturated",
+    "20% saturated, 5 to 7% monounsaturated, 10% polyunsaturated"
+   ],
+   "answer": 2,
+   "why": "The recommended breakdown is typically 10% saturated, 20% monounsaturated and 5 to 7% polyunsaturated fatty acids. Saturated fat, mostly of animal origin, is the share to cut. These shares add up to 35 to 37%, a little above the 30 to 35% the same slide gives for all fat.",
+   "notes": [
+    "Saturated fat at 20% doubles the recommended share.",
+    "Polyunsaturated fat is kept at 5 to 7%, not 20%.",
+    "",
+    "Saturated fat is the share to cut, so it cannot be the largest."
+   ],
+   "miss": [
+    "saturated-share-high",
+    "poly-share-high",
+    null,
+    "saturated-share-high"
+   ],
+   "tags": [
+    "Dietary fatty acids - recommended breakdown"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-5/10.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 10
+    },
+    {
+     "src": "files/slides/biochem-tutorial-5/11.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 11
+    },
+    {
+     "src": "files/slides/biochem-tutorial-5/12.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 12
+    }
+   ],
+   "q": "A 33-year-old woman consults because her father had a myocardial infarction at 55. She has never smoked, her blood pressure is 135/75 mmHg, she weighs 60 kg for 1.66 m and uses an intrauterine device. A raised cholesterol was found years ago when she started an oestrogen and progestogen pill. She has discreet xanthomas of the Achilles tendons and of the extensor tendons of the 2nd and 3rd fingers. Cholesterol 3.95 g/l, triglycerides 1.20 g/l. What diagnosis do you suggest?",
+   "options": [
+    "Polygenic hypercholesterolaemia of dietary origin",
+    "Mixed hyperlipidaemia, type IIb",
+    "Familial hypercholesterolaemia",
+    "Hypercholesterolaemia from her past oral contraception"
+   ],
+   "answer": 2,
+   "why": "A young woman with a very high cholesterol, tendon xanthomas and an early family history of atherosclerosis, without other risk factors, has familial hypercholesterolaemia. Tendon xanthomas are the extravascular lipid deposits that point to it.",
+   "notes": [
+    "Dietary polygenic forms stay moderate and rarely exceed 3 g/l, and they do not give tendon xanthomas.",
+    "Triglycerides of 1.20 g/l are normal, so the profile is not mixed.",
+    "",
+    "She stopped the pill years ago and her cholesterol is still 3.95 g/l, with xanthomas."
+   ],
+   "miss": [
+    "xanthomas-in-polygenic",
+    "normal-tg-as-mixed",
+    null,
+    "pill-as-cause"
+   ],
+   "tags": [
+    "Familial hypercholesterolaemia - diagnosis"
+   ],
+   "level": "vignette",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-5/10.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 10
+    },
+    {
+     "src": "files/slides/biochem-tutorial-5/12.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 12
+    }
+   ],
+   "q": "A 33-year-old woman consults because her father had a myocardial infarction at 55. She has never smoked, her blood pressure is 135/75 mmHg, she weighs 60 kg for 1.66 m and uses an intrauterine device. A raised cholesterol was found years ago when she started an oestrogen and progestogen pill. She has discreet xanthomas of the Achilles tendons and of the extensor tendons of the 2nd and 3rd fingers. Cholesterol 3.95 g/l, triglycerides 1.20 g/l. Which elements of her file support the diagnosis of familial hypercholesterolaemia?",
+   "options": [
+    "Xanthomas of the Achilles and finger extensor tendons",
+    "A total cholesterol of 3.95 g/l",
+    "A body mass index of about 22 kg/m2",
+    "A blood pressure of 135/75 mmHg",
+    "Her father's infarction at 55"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "The correction builds the diagnosis on a high cholesterol, tendon xanthomas and an early family history of atherosclerosis, which it defines as before 60. Her BMI, 60 / 1.66 x 1.66 = 21.8 kg/m2, and her blood pressure only show that she has no other risk factor.",
+   "notes": [
+    "",
+    "",
+    "A BMI of 21.8 kg/m2 is normal and says she is not overweight, not that the disease is familial.",
+    "The correction lists her blood pressure among the absent risk factors.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "normal-bmi-as-evidence",
+    "normal-bp-as-evidence",
+    null
+   ],
+   "tags": [
+    "Familial hypercholesterolaemia - diagnostic elements",
+    "Body mass index - calculation"
+   ],
+   "level": "vignette",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-5/13.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 13
+    }
+   ],
+   "q": "A second assessment of the same woman gives total cholesterol 3.85 g/l, triglycerides 1.05 g/l and HDL cholesterol 0.45 g/l. What is her LDL cholesterol by Friedewald's formula?",
+   "options": [
+    "2.92 g/l",
+    "3.19 g/l",
+    "3.29 g/l",
+    "3.64 g/l"
+   ],
+   "answer": 1,
+   "why": "In g/l the triglycerides are divided by 5: LDL = 3.85 - 0.45 - 1.05/5 = 3.85 - 0.45 - 0.21 = 3.19 g/l, a markedly high value.",
+   "notes": [
+    "This divides the triglycerides by 2.2, the divisor for mmol/l.",
+    "",
+    "This takes the total cholesterol of the first assessment, 3.95 g/l.",
+    "This forgets to subtract the HDL cholesterol."
+   ],
+   "miss": [
+    "mmol-divisor-in-g",
+    null,
+    "first-assessment-used",
+    "hdl-not-subtracted"
+   ],
+   "tags": [
+    "Friedewald formula - g/l"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-5/13.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 13
+    },
+    {
+     "src": "files/slides/biochem-tutorial-5/14.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 14
+    }
+   ],
+   "q": "A 33-year-old woman consults because her father had a myocardial infarction at 55. She has never smoked, her blood pressure is 135/75 mmHg, she weighs 60 kg for 1.66 m and uses an intrauterine device. A raised cholesterol was found years ago when she started an oestrogen and progestogen pill. She has discreet xanthomas of the Achilles tendons and of the extensor tendons of the 2nd and 3rd fingers. Cholesterol 3.95 g/l, triglycerides 1.20 g/l. A second assessment two to four weeks later gives a calculated LDL cholesterol of 3.19 g/l. Which steps match the correction's management?",
+   "options": [
+    "Calculate LDL on a second assessment before any treatment",
+    "Combine diet with a lipid-lowering drug",
+    "Diet alone for three months before any drug",
+    "A fibrate, since triglycerides drive her risk",
+    "Treat her, since her LDL cholesterol is above 1.90 g/l"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "LDL cholesterol is the main therapeutic criterion, so it is calculated on a second assessment two to four weeks later, which also confirms the first before a long-term treatment. With LDL at 3.19 g/l, above 1.90 g/l, treatment is essential, both dietary and medicinal. The correction sets her goal at 1.60 g/l because she has one risk factor, but the lipid lecture asks for less than 2.6 mmol/l, about 1.0 g/l, as soon as one risk factor exists, so that figure is not tested here.",
+   "notes": [
+    "",
+    "",
+    "The 3 months of diet alone belong to the moderate polygenic form of case 2, not to this markedly high LDL.",
+    "Her triglycerides are normal, the risk comes from LDL cholesterol.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "diet-alone-for-fh",
+    "fibrate-for-normal-tg",
+    null
+   ],
+   "tags": [
+    "Familial hypercholesterolaemia - management",
+    "LDL cholesterol - therapeutic criterion"
+   ],
+   "level": "vignette",
+   "sec": "s3",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-5/15.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 15
+    },
+    {
+     "src": "files/slides/biochem-tutorial-5/16.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 16
+    },
+    {
+     "src": "files/slides/biochem-tutorial-5/17.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 17
+    }
+   ],
+   "q": "Mr F, 52, consults for asthenia. He smokes 10 cigarettes a day and is sedentary, with no family history of dyslipidaemia or early atherosclerosis. He is 1.78 m and 80 kg, blood pressure 13/8, with no sign of lipid deposits. Fasting serum is clear: total cholesterol 2.45 g/l, triglycerides 1.10 g/l, HDL cholesterol 0.42 g/l, calculated LDL cholesterol 1.81 g/l, apo B 1.20 g/l. Each day he eats 150 g of red meat and a quarter of a camembert per meal, with fish once a week, chicken twice and 4 eggs a week. What diagnosis does the correction suggest?",
+   "options": [
+    "Familial hypertriglyceridaemia, type IV",
+    "Non-familial polygenic pure hypercholesterolaemia",
+    "Mixed hyperlipidaemia, type IIb",
+    "Familial hypercholesterolaemia, heterozygous form"
+   ],
+   "answer": 1,
+   "why": "Only cholesterol is raised, the serum is clear and there is no family history: a non-familial polygenic pure hypercholesterolaemia linked to dietary errors. This form stays moderate and rarely exceeds 3 g/l of total cholesterol, as here with 2.45 g/l.",
+   "notes": [
+    "Triglycerides are normal and the serum is clear.",
+    "",
+    "Triglycerides of 1.10 g/l are normal, so it is not mixed.",
+    "There is no family history and no xanthoma, and total cholesterol stays under 3 g/l."
+   ],
+   "miss": [
+    "type-iv-with-normal-tg",
+    null,
+    "normal-tg-as-mixed",
+    "fh-without-history"
+   ],
+   "tags": [
+    "Polygenic hypercholesterolaemia - dietary errors"
+   ],
+   "level": "vignette",
+   "sec": "s4",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-5/16.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 16
+    },
+    {
+     "src": "files/slides/biochem-tutorial-5/17.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 17
+    }
+   ],
+   "q": "Mr F, 52, consults for asthenia. He smokes 10 cigarettes a day and is sedentary, with no family history of dyslipidaemia or early atherosclerosis. He is 1.78 m and 80 kg, blood pressure 13/8, with no sign of lipid deposits. Fasting serum is clear: total cholesterol 2.45 g/l, triglycerides 1.10 g/l, HDL cholesterol 0.42 g/l, calculated LDL cholesterol 1.81 g/l, apo B 1.20 g/l. Each day he eats 150 g of red meat and a quarter of a camembert per meal, with fish once a week, chicken twice and 4 eggs a week. Which dietary changes does the correction advise?",
+   "options": [
+    "Eggs limited to two per week",
+    "More monounsaturated fat, mainly olive oil",
+    "Fish limited to once a week, as it is fatty",
+    "Cheese favoured over meat as a protein source",
+    "Two or three fish dishes per week"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "He should eat less saturated fat, meat, cheese and butter, and less cholesterol, with eggs down to two a week. Polyunsaturated fat is increased with two or three fish dishes a week, fish fat included, and monounsaturated fat mainly as olive oil, with more vegetables and fruit. Stopping smoking and physical activity can also raise his HDL cholesterol.",
+   "notes": [
+    "",
+    "",
+    "Fish fat is polyunsaturated, and the correction asks for two or three fish dishes a week.",
+    "Cheese is one of the saturated fats the correction asks him to cut.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "fish-fat-avoided",
+    "cheese-favoured",
+    null
+   ],
+   "tags": [
+    "Hypercholesterolaemia - dietary advice"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-5/18.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 18
+    }
+   ],
+   "q": "Two months after quitting smoking, Mr F's serum is clear with total cholesterol 2.15 g/l, triglycerides 1.20 g/l and HDL cholesterol 0.50 g/l. What is his LDL cholesterol by Friedewald's formula?",
+   "options": [
+    "1.11 g/l",
+    "1.41 g/l",
+    "1.65 g/l",
+    "1.91 g/l"
+   ],
+   "answer": 1,
+   "why": "LDL = 2.15 - 0.50 - 1.20/5 = 2.15 - 0.50 - 0.24 = 1.41 g/l, down from 1.81 g/l, while HDL cholesterol has risen from 0.42 to 0.50 g/l.",
+   "notes": [
+    "This divides the triglycerides by 2.2, the divisor for mmol/l.",
+    "",
+    "This leaves out the triglyceride term.",
+    "This forgets to subtract the HDL cholesterol."
+   ],
+   "miss": [
+    "mmol-divisor-in-g",
+    null,
+    "tg-term-omitted",
+    "hdl-not-subtracted"
+   ],
+   "tags": [
+    "Friedewald formula - g/l",
+    "Follow-up after lifestyle change"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-5/19.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 19
+    },
+    {
+     "src": "files/slides/biochem-tutorial-5/20.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 20
+    },
+    {
+     "src": "files/slides/biochem-tutorial-5/21.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 21
+    }
+   ],
+   "q": "A 51-year-old woman has been menopausal for six months. She has been treated for twenty years for hypercholesterolaemia with diet, a fibrate and then an HMG-CoA reductase inhibitor. A year before menopause her cholesterol was 2.40 g/l, HDL cholesterol 0.45 g/l and triglycerides 0.80 g/l, and she has never had hypertriglyceridaemia. Her maternal family has hypercholesterolaemia. With the same diet and treatment, her total cholesterol is now 2.80 g/l and her HDL cholesterol 0.35 g/l. What explains the change in her lipid profile?",
+   "options": [
+    "Secondary hypercholesterolaemia driven by the rise in FSH",
+    "Familial combined hyperlipidaemia turning into type IIb",
+    "Type IV hypertriglyceridaemia appearing with the menopause",
+    "Type IIa hypercholesterolaemia worsened by oestrogen loss"
+   ],
+   "answer": 3,
+   "why": "This is a well controlled type IIa hypercholesterolaemia that worsens at menopause through hypoestrogenia. During genital activity oestradiol lowers LDL and raises HDL cholesterol, so losing it raises cholesterol and lowers HDL.",
+   "notes": [
+    "The raised FSH only confirms the menopause. The lipids change because oestradiol falls.",
+    "No rise of triglycerides is reported, so the profile has not become mixed.",
+    "She has never had hypertriglyceridaemia, and only cholesterol and HDL have changed.",
+    ""
+   ],
+   "miss": [
+    "fsh-as-cause",
+    "new-mixed-profile",
+    "menopause-as-type-iv",
+    null
+   ],
+   "tags": [
+    "Menopause - worsening of type IIa"
+   ],
+   "level": "vignette",
+   "sec": "s5",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-5/21.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 21
+    }
+   ],
+   "q": "Which effects of oestradiol does the tutorial describe in a woman of reproductive age?",
+   "options": [
+    "It favours vasodilation and arterial flow",
+    "It lowers LDL cholesterol",
+    "It makes lipoproteins more sensitive to peroxidation",
+    "It raises triglycerides whatever the route",
+    "It raises HDL cholesterol"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "Oestradiol lowers LDL cholesterol, raises HDL cholesterol and acts on the arterial endothelium to favour flow and vasodilation. With circulating lipoproteins it forms a complex that is little sensitive to peroxidation. Together these protect women from atherothrombosis until menopause.",
+   "notes": [
+    "",
+    "",
+    "The complex of oestradiol with lipoproteins is little sensitive to peroxidation.",
+    "Only the oral forms tend to raise triglycerides.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "oestradiol-peroxidation-reversed",
+    "tg-rise-any-route",
+    null
+   ],
+   "tags": [
+    "Oestradiol - lipid and vascular effects"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-5/22.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 22
+    }
+   ],
+   "q": "A 51-year-old woman has been menopausal for six months. She has been treated for twenty years for hypercholesterolaemia with diet, a fibrate and then an HMG-CoA reductase inhibitor. A year before menopause her cholesterol was 2.40 g/l, HDL cholesterol 0.45 g/l and triglycerides 0.80 g/l, and she has never had hypertriglyceridaemia. Her maternal family has hypercholesterolaemia. With the same diet and treatment, her total cholesterol is now 2.80 g/l and her HDL cholesterol 0.35 g/l. If hormone treatment is given, why does the tutorial prefer percutaneous oestradiol?",
+   "options": [
+    "Percutaneous oestradiol leaves LDL and HDL unchanged",
+    "It best mimics the physiological secretion",
+    "Oral oestradiol tends to raise triglycerides",
+    "Oral oestradiol raises LDL and lowers HDL"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "A cream or transdermal patch best mimics physiological secretion. Oral oestradiol also lowers LDL and raises HDL cholesterol, but tends to raise triglycerides. Beyond the course, current guidance does not use menopausal hormone therapy to prevent cardiovascular disease, so the cardiologist's reservation in the case is reasonable.",
+   "notes": [
+    "The tutorial gives oestradiol its LDL lowering and HDL raising effect by both routes.",
+    "",
+    "",
+    "Oral oestradiol also lowers LDL and raises HDL. Its drawback is the triglycerides."
+   ],
+   "miss": [
+    "patch-no-lipid-effect",
+    null,
+    null,
+    "oral-oestradiol-lipids-reversed"
+   ],
+   "tags": [
+    "Menopause - route of oestradiol"
+   ],
+   "level": "understanding",
+   "sec": "s5",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-5/23.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 23
+    },
+    {
+     "src": "files/slides/biochem-tutorial-5/25.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 25
+    },
+    {
+     "src": "files/slides/biochem-lipids/25.jpg",
+     "lec": "Exploration of a lipid anomaly",
+     "n": 25
+    }
+   ],
+   "q": "A 44-year-old man who smokes 20 cigarettes a day comes to renew a sports licence. His brother had a myocardial infarction at 50 and his father died suddenly at 61. He weighs 65 kg for 1.70 m. There is a murmur over the left femoral artery with weak distal pulses on that side, and no lipid deposit. Fasting serum is opalescent: total cholesterol 2.75 g/l, triglycerides 2.60 g/l, HDL cholesterol 0.36 g/l, calculated LDL cholesterol 1.87 g/l, glycaemia 1 g/l. Which statements about his dyslipidaemia are right?",
+   "options": [
+    "It is a pure type IIa hypercholesterolaemia",
+    "The serum is opalescent from triglycerides above 2 g/l",
+    "It is a mixed hyperlipidaemia, type IIb of Fredrickson",
+    "HDL is low from cholesterol transfer to triglyceride-rich lipoproteins",
+    "The serum is opalescent from an excess of chylomicrons"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Cholesterol and triglycerides are both raised: a mixed hyperlipidaemia, type IIb. The serum is slightly opalescent because triglycerides exceed 2 g/l, and HDL cholesterol is low because cholesterol is transferred from HDL to triglyceride-rich lipoproteins. The family history makes a genetic form likely.",
+   "notes": [
+    "Triglycerides of 2.60 g/l are raised too, so the profile is not pure.",
+    "",
+    "",
+    "",
+    "The lecture links an opalescent serum to excess VLDL or IDL. Chylomicrons give a lactescent serum or a creamy layer."
+   ],
+   "miss": [
+    "mixed-as-pure",
+    null,
+    null,
+    null,
+    "opalescent-as-chylomicrons"
+   ],
+   "tags": [
+    "Mixed hyperlipidaemia - type IIb",
+    "Serum appearance - opalescent"
+   ],
+   "level": "vignette",
+   "sec": "s6",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-5/23.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 23
+    },
+    {
+     "src": "files/slides/biochem-tutorial-5/26.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 26
+    }
+   ],
+   "q": "A 44-year-old man who smokes 20 cigarettes a day comes to renew a sports licence. His brother had a myocardial infarction at 50 and his father died suddenly at 61. He weighs 65 kg for 1.70 m. There is a murmur over the left femoral artery with weak distal pulses on that side, and no lipid deposit. Fasting serum is opalescent: total cholesterol 2.75 g/l, triglycerides 2.60 g/l, HDL cholesterol 0.36 g/l, calculated LDL cholesterol 1.87 g/l, glycaemia 1 g/l. Regarding his arteries, which steps does the correction propose?",
+   "options": [
+    "Ultrasound of the lower limb arteries and the carotids",
+    "A vitamin K antagonist anticoagulant",
+    "An electrocardiogram",
+    "Coronary angiography as the first test",
+    "A platelet aggregation inhibitor"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "The femoral murmur with weak distal pulses is a stage I arteriopathy of the lower limbs. The correction asks for an ultrasound of the lower limb arteries and the carotids, an ECG, all the more in an athlete, a platelet aggregation inhibitor, and stopping smoking, which is imperative.",
+   "notes": [
+    "",
+    "The correction prescribes an antiplatelet drug, not an anticoagulant.",
+    "",
+    "The correction starts with ultrasound and an ECG, angiography is not in its plan.",
+    ""
+   ],
+   "miss": [
+    null,
+    "anticoagulant-for-arteriopathy",
+    null,
+    "angiography-first",
+    null
+   ],
+   "tags": [
+    "Lower limb arteriopathy - work-up and treatment"
+   ],
+   "level": "vignette",
+   "sec": "s6",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-5/23.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 23
+    },
+    {
+     "src": "files/slides/biochem-lipids/27.jpg",
+     "lec": "Exploration of a lipid anomaly",
+     "n": 27
+    }
+   ],
+   "q": "A 44-year-old man who smokes 20 cigarettes a day comes to renew a sports licence. His brother had a myocardial infarction at 50 and his father died suddenly at 61. He weighs 65 kg for 1.70 m. There is a murmur over the left femoral artery with weak distal pulses on that side, and no lipid deposit. Fasting serum is opalescent: total cholesterol 2.75 g/l, triglycerides 2.60 g/l, HDL cholesterol 0.36 g/l, calculated LDL cholesterol 1.87 g/l, glycaemia 1 g/l. His HDL cholesterol of 0.36 g/l is 0.93 mmol/l. Using the list of cardiovascular risk factors in the lipid lecture, which of his findings count?",
+   "options": [
+    "His brother's infarction at 50",
+    "Smoking 20 cigarettes a day",
+    "His fasting glycaemia of 1 g/l",
+    "His age of 44 years",
+    "His HDL cholesterol of 0.93 mmol/l"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "why": "The lecture counts tobacco, an HDL below 1 mmol/l and a history of early coronary disease, here his brother's infarction at 50. Age counts only over 50 in men, and type II diabetes is a risk factor, not a normal glycaemia. With risk factors present, the lecture asks for an LDL below 2.6 mmol/l. The correction instead sets his LDL objective at 1.3 g/l, a different figure, so the target itself is not tested.",
+   "notes": [
+    "",
+    "",
+    "1 g/l is a normal fasting glycaemia, and the lecture counts type II diabetes.",
+    "The lecture counts age over 50 in men.",
+    ""
+   ],
+   "miss": [
+    null,
+    null,
+    "normal-glucose-as-risk",
+    "age-threshold-wrong",
+    null
+   ],
+   "tags": [
+    "Cardiovascular risk factors - counting"
+   ],
+   "level": "application",
+   "sec": "s6",
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-5/27.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 27
+    },
+    {
+     "src": "files/slides/biochem-tutorial-5/02.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 2
+    },
+    {
+     "src": "files/slides/biochem-lipids/23.jpg",
+     "lec": "Exploration of a lipid anomaly",
+     "n": 23
+    }
+   ],
+   "q": "QCM 1 of the tutorial. The parameters requested in the exploration of a lipid anomaly are:",
+   "options": [
+    "Total cholesterol",
+    "Triglycerides",
+    "LDL cholesterol",
+    "VLDL"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "The slide prints no answers, so these follow slide 2 and the lipid lecture. The exploration of a lipid anomaly gives the serum appearance, triglycerides, total cholesterol, HDL cholesterol and LDL cholesterol, calculated or measured. VLDL is not part of it.",
+   "notes": [
+    "",
+    "",
+    "",
+    "VLDL is not in the panel. An excess shows only indirectly, as an opalescent serum."
+   ],
+   "miss": [
+    null,
+    null,
+    null,
+    "vldl-in-panel"
+   ],
+   "tags": [
+    "Exploration of a lipid anomaly - parameters"
+   ],
+   "level": "recall",
+   "sec": "s7",
+   "origin": {
+    "kind": "lecturer",
+    "paper": "biochem-tutorial-5",
+    "label": "Tutorial 5"
+   },
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-5/27.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 27
+    },
+    {
+     "src": "files/slides/biochem-lipids/11.jpg",
+     "lec": "Exploration of a lipid anomaly",
+     "n": 11
+    },
+    {
+     "src": "files/slides/biochem-lipids/13.jpg",
+     "lec": "Exploration of a lipid anomaly",
+     "n": 13
+    }
+   ],
+   "q": "QCM 2 of the tutorial. Which properties correspond to chylomicrons?",
+   "options": [
+    "They are high density lipoproteins",
+    "They are composed mainly of cholesterol",
+    "They are the largest plasma lipoproteins",
+    "They have the highest molecular weight"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The slide prints no answers, so these follow the lipid lecture. Chylomicrons have the lowest density, below 0.94, the largest diameter and the highest molecular weight, and they are the lipoproteins richest in triglycerides, 86 to 94%.",
+   "notes": [
+    "HDL is the densest lipoprotein. Chylomicrons are the least dense.",
+    "Chylomicrons are made mainly of triglycerides. LDL is the one rich in esterified cholesterol.",
+    "",
+    ""
+   ],
+   "miss": [
+    "chylomicron-density-reversed",
+    "chylomicron-cholesterol-rich",
+    null,
+    null
+   ],
+   "tags": [
+    "Chylomicrons - physical properties"
+   ],
+   "level": "recall",
+   "sec": "s7",
+   "origin": {
+    "kind": "lecturer",
+    "paper": "biochem-tutorial-5",
+    "label": "Tutorial 5"
+   },
+   "followUps": {}
+  },
+  {
+   "slides": [
+    {
+     "src": "files/slides/biochem-tutorial-5/27.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 27
+    },
+    {
+     "src": "files/slides/biochem-tutorial-5/15.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 15
+    },
+    {
+     "src": "files/slides/biochem-tutorial-5/25.jpg",
+     "lec": "Tutorial 5: lipid profile and dyslipidaemias",
+     "n": 25
+    },
+    {
+     "src": "files/slides/biochem-lipids/25.jpg",
+     "lec": "Exploration of a lipid anomaly",
+     "n": 25
+    }
+   ],
+   "q": "QCM 3 of the tutorial. A clear serum appearance may correspond to:",
+   "options": [
+    "Normal concentrations of lipids in the blood",
+    "Hypercholesterolaemia",
+    "An excess of chylomicrons",
+    "An excess of VLDL"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "why": "The slide prints no answers, so these follow the lipid lecture and the cases. A clear serum is normal but does not exclude hypercholesterolaemia, as in case 4 with a total cholesterol of 2.45 g/l. Chylomicrons make the serum lactescent with a creamy layer, and VLDL makes it cloudy or opalescent, as in case 6.",
+   "notes": [
+    "",
+    "",
+    "An excess of chylomicrons gives a lactescent serum or a creamy layer.",
+    "An excess of VLDL gives a cloudy or opalescent serum."
+   ],
+   "miss": [
+    null,
+    null,
+    "chylomicrons-clear-serum",
+    "vldl-clear-serum"
+   ],
+   "tags": [
+    "Serum appearance - interpretation"
+   ],
+   "level": "understanding",
+   "sec": "s7",
+   "origin": {
+    "kind": "lecturer",
+    "paper": "biochem-tutorial-5",
+    "label": "Tutorial 5"
+   },
+   "followUps": {}
+  }
+ ],
+ "highYield": [
+  {
+   "t": "note",
+   "html": "<strong>Friedewald, both units</strong>: LDL = total cholesterol - HDL - <strong>TG/5 in g/l</strong> or <strong>TG/2.2 in mmol/l</strong>, and only while triglycerides stay <strong>below 4 mmol/l, 3.5 g/l</strong>."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Polygenic or familial?</strong> Polygenic: common, moderate, rarely above 3 g/l of total cholesterol, no definite family history, diet first. Familial: very high cholesterol, <strong>tendon xanthomas</strong>, early family history, diet and drugs."
+  },
+  {
+   "t": "clinic",
+   "html": "<strong>Reading the serum</strong>: clear is normal or a pure hypercholesterolaemia. <strong>Opalescent</strong> means triglycerides above 2 g/l, excess VLDL, as in the type IIb of case 6. <strong>Lactescent or creamy</strong> means chylomicrons."
+  },
+  {
+   "t": "note",
+   "html": "<strong>Menopause</strong>: oestradiol lowers LDL and raises HDL, so its loss worsens a type IIa. Percutaneous oestradiol mimics physiological secretion, oral forms tend to raise triglycerides."
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Friedewald's formula in g/l and in mmol/l?",
+   "back": "LDL = TC - HDL - TG/5 in g/l, TG/2.2 in mmol/l."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Limit of validity of Friedewald's formula?",
+   "back": "Triglycerides below 4 mmol/l, 3.5 g/l."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Sampling conditions for a lipid profile?",
+   "back": "12 hour fast, 15 minutes of rest, dry or heparinised tube, no haemolysis."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Normal ranges of the lipid profile in the tutorial?",
+   "back": "TG 0.5 to 1.5 g/l, TC 1.50 to 2 g/l, HDL 0.35 to 0.65 g/l, LDL 0.7 to 1.6 g/l."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Recommended breakdown of dietary fatty acids?",
+   "back": "10% saturated, 20% monounsaturated, 5 to 7% polyunsaturated, with fat at 30 to 35% of energy."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "When is a drug added in polygenic hypercholesterolaemia?",
+   "back": "After 3 months of diet, if LDL stays above 1.90 g/l."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Triad of familial hypercholesterolaemia in the tutorial?",
+   "back": "High cholesterol, tendon xanthomas, early family history of atherosclerosis."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Why is HDL low in a type IIb hyperlipidaemia?",
+   "back": "Cholesterol is transferred from HDL to triglyceride-rich lipoproteins."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Why does the tutorial prefer percutaneous oestradiol after menopause?",
+   "back": "It mimics physiological secretion. Oral forms tend to raise triglycerides."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "22 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 25,
+  "styleNote": "Tutorial: the lipid panel and Friedewald's formula, then six dyslipidaemia cases read as diagnosis and conduct to hold, and three application MCQs. Short calculations: LDL in g/l and mmol/l, BMI, and counting risk factors."
  }
 };
 SINA.lectures["biochem-tutorial-6"] = {
@@ -62304,10 +63632,10 @@ SINA.lectures["biochem-tutorial-6"] = {
  "subject": "biochem",
  "group": "Tutorials",
  "title": "Tutorial 6: liver and kidney exploration",
- "sourceFile": "Tutorial 6, hepatic and kidney exploration, with correction 2025-2026 (Clinical Biochemistry, Pr. N. Kamal / Pr. F.Z. Lahlou)",
- "sourceUrl": "https://drive.google.com/file/d/1yTyCbW9qM-2v0gmOkGgTo4TneozdGDbV/view",
+ "sourceFile": "Tutorial 6, hepatic and kidney exploration, with correction 2026-2027 (Clinical Biochemistry, Pr. F.Z. Lahlou)",
+ "sourceUrl": "",
  "sourcePdf": "files/src/biochem-tutorial-6.pdf",
- "buildNote": "<strong>Built from the tutorial and its correction</strong> (2025-2026 edition). Case 6 prints two different answers and is keyed on the enzymes; the third question of case 1 has no written answer. Where the correction is unclear or incomplete, the explanation says so. If your professor says something different, trust your professor.",
+ "buildNote": "<strong>Built from the tutorial and its correction</strong> (2026-2027 edition). This edition keeps cases 1 to 4, 7 and 8, drops the two enzyme profiles of cases 5 and 6 and the anion gap questions of case 8, and ends with three application MCQs printed without answers. The third question of case 1 has no written answer, and the answers to the application MCQs follow the Hepatic biochemical exploration lecture. Where the correction is unclear or incomplete, the explanation says so. If your professor says something different, trust your professor.",
  "summary": [
   {
    "id": "s1",
@@ -62330,16 +63658,6 @@ SINA.lectures["biochem-tutorial-6"] = {
    "html": "<p>Conjugated bilirubin 85 - 35 = 50 mg/L, with a high free fraction: <strong>mixed jaundice</strong>. Raised transaminases and LDH: <strong>cytolysis</strong>. Follow with repeated transaminases, in particular <strong>ALT</strong>. Outside the tutorial, severity of liver failure is judged on the prothrombin time.</p>"
   },
   {
-   "id": "s5",
-   "title": "Case 5: obstructive pattern",
-   "html": "<p>AST 105, ALT 95, alkaline phosphatase 450, GGT 520 IU/L: ALP and GGT dominate, transaminases are moderate. Correction: <strong>jaundice by obstruction</strong>. No bilirubin is given.</p>"
-  },
-  {
-   "id": "s6",
-   "title": "Case 6: acute alcoholic hepatitis",
-   "html": "<p>AST 320, ALT 105, CK 18, GGT 800 IU/L: <strong>AST well above ALT</strong> with a very high GGT, and no muscle source: <strong>acute alcoholic hepatitis</strong> (slide 21). Slide 22 prints \"jaundice by obstruction\" for the same figures, repeating the case 5 answer.</p>"
-  },
-  {
    "id": "s7",
    "title": "Case 7: plasma osmolarity",
    "html": "<p>High glucose, sodium and urea, low bicarbonate.</p><p><strong>Osmolarity = (Na + K) x 2 + glucose + urea</strong>, all in mmol/L = 309.6 + 20 + 8 = <strong>337.6</strong>, above the tutorial's normal of 300-310 (the renal lecture gives 290 ± 5), from hyperglycaemia and hypernatraemia.</p>"
@@ -62347,18 +63665,22 @@ SINA.lectures["biochem-tutorial-6"] = {
   {
    "id": "s8",
    "title": "Case 8: creatinine clearance and anion gap",
-   "html": "<p><strong>Clearance</strong>: mL of plasma completely purified of a substance per minute. CL = U x V / P. It reflects glomerular filtration and classifies renal failure. Here 900/30 x 180/1440 = <strong>3.75 mL/min</strong>.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Chronic renal failure</th><th scope='col'>Clearance, mL/min</th><th scope='col'>Picture</th></tr></thead><tbody><tr><th scope='row'>Discrete</th><td>50-70</td><td>Usually no clinical impact</td></tr><tr><th scope='row'>Moderate</th><td>20-50</td><td>No signs without anaemia, cardiovascular signs or nephrotic syndrome</td></tr><tr><th scope='row'>Severe</th><td>Below 20</td><td>Most biological disorders</td></tr><tr><th scope='row'>Dialysis or transplant</th><td>Below 5</td><td>No adaptation keeps water and sodium balance</td></tr></tbody></table></div><p><strong>Anion gap</strong> (unmeasured anions) = (Na + K) - (Cl + HCO3) = 151 - 110 = <strong>41 mmol/L</strong>, above 15: enlarged, explained by diabetic acidosis; renal failure adds to it.</p>"
+   "html": "<p><strong>Clearance</strong>: mL of plasma completely purified of a substance per minute. CL = U x V / P. It reflects glomerular filtration and classifies renal failure. Here 900/30 x 180/1440 = <strong>3.75 mL/min</strong>.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Chronic renal failure</th><th scope='col'>Clearance, mL/min</th><th scope='col'>Picture</th></tr></thead><tbody><tr><th scope='row'>Discrete</th><td>50-70</td><td>Usually no clinical impact</td></tr><tr><th scope='row'>Moderate</th><td>20-50</td><td>No signs without anaemia, cardiovascular signs or nephrotic syndrome</td></tr><tr><th scope='row'>Severe</th><td>Below 20</td><td>Most biological disorders</td></tr><tr><th scope='row'>Dialysis or transplant</th><td>Below 5</td><td>No adaptation keeps water and sodium balance</td></tr></tbody></table></div><p>The correction calls 3.75 mL/min severe renal failure and quotes a threshold of 10 mL/min, which is not in its own classification. By that table the value is below 5 mL/min, the level of dialysis or transplantation.</p>"
+  },
+  {
+   "id": "s9",
+   "title": "Application MCQs",
+   "html": "<p>Three MCQs close the tutorial, without printed answers: the aminotransferases, the compounds of bile and creatinine clearance. AST is not liver specific, it also sits in heart, muscle and kidney. The transaminases are intracellular, measure the degree of liver cell lysis and follow hepatocellular damage. Bile holds bile acids, bilirubin, cholesterol and phospholipids, water and electrolytes, and its bicarbonates neutralise the acid chyme.</p>"
   }
  ],
  "exam": [
   "AST: liver, heart, muscle, kidney; cytoplasm and mitochondria. ALT: liver, cytoplasm.",
   "Conjugated bilirubin = total minus free.",
   "Cytolysis: transaminases and LDH, follow ALT. Cholestasis: ALP and GGT, transaminases normal or modest.",
-  "AST well above ALT with very high GGT: alcoholic hepatitis.",
   "Pruritus, very high GGT, no duct dilatation, raised beta and gamma: primary biliary cirrhosis.",
   "Osmolarity = (Na + K) x 2 + glucose + urea, in mmol/L.",
   "Creatinine clearance = U x V / P with V in mL/min; below 20 severe, below 5 dialysis.",
-  "Anion gap = (Na + K) - (Cl + HCO3); above 15 mmol/L is enlarged."
+  "AST is not liver specific: ALT is the more hepatic of the two transaminases."
  ],
  "visual": null,
  "mcqs": [
@@ -62919,95 +64241,6 @@ SINA.lectures["biochem-tutorial-6"] = {
      "n": 19
     }
    ],
-   "q": "A 45-year-old has AST 105 IU/L, ALT 95 IU/L, alkaline phosphatase 450 IU/L and GGT 520 IU/L. What pathology does this assessment evoke?",
-   "options": [
-    "Acute viral hepatitis",
-    "Acute alcoholic hepatitis",
-    "Jaundice by obstruction",
-    "Myocardial infarction"
-   ],
-   "answer": 2,
-   "why": "Alkaline phosphatase and GGT dominate while the transaminases are only moderately raised: a cholestasis picture, which the correction reads as jaundice by obstruction. No bilirubin is given, so the numbers themselves show the cholestasis rather than the jaundice.",
-   "notes": [
-    "Acute viral hepatitis is led by large rises of the transaminases, ALT above AST.",
-    "Alcoholic hepatitis has AST well above ALT; here the two are close and alkaline phosphatase is high.",
-    "",
-    "An infarction raises AST with creatine kinase, not alkaline phosphatase and GGT."
-   ],
-   "miss": [
-    "cholestasis-as-hepatitis",
-    "high-ggt-means-alcohol",
-    null,
-    "infarction-for-cholestasis"
-   ],
-   "tags": [
-    "Cholestasis - enzyme pattern",
-    "Obstructive jaundice"
-   ],
-   "level": "application",
-   "sec": "s5",
-   "followUps": {}
-  },
-  {
-   "slides": [
-    {
-     "src": "files/slides/biochem-tutorial-6/20.jpg",
-     "lec": "Tutorial 6: liver and kidney exploration",
-     "n": 20
-    },
-    {
-     "src": "files/slides/biochem-tutorial-6/21.jpg",
-     "lec": "Tutorial 6: liver and kidney exploration",
-     "n": 21
-    },
-    {
-     "src": "files/slides/biochem-tutorial-6/22.jpg",
-     "lec": "Tutorial 6: liver and kidney exploration",
-     "n": 22
-    }
-   ],
-   "q": "A patient who reports no hepatotoxic drug has AST 320 IU/L, ALT 105 IU/L, creatine kinase 18 IU/L and GGT 800 IU/L. What pathology does this assessment evoke?",
-   "options": [
-    "Acute alcoholic hepatitis",
-    "Jaundice by obstruction",
-    "Acute viral hepatitis",
-    "Rhabdomyolysis of skeletal muscle"
-   ],
-   "answer": 0,
-   "why": "AST about three times ALT with a very high GGT is the pattern of acute alcoholic hepatitis, and the low creatine kinase shows the AST does not come from muscle. The correction prints two answers: slide 21 says acute alcoholic hepatitis and slide 22 says jaundice by obstruction. The enzymes fit alcoholic hepatitis.",
-   "notes": [
-    "",
-    "Obstruction is led by alkaline phosphatase and GGT, not by AST three times ALT; no alkaline phosphatase or bilirubin is given.",
-    "Viral hepatitis has ALT above AST; here the ratio is the other way round.",
-    "Muscle damage would raise creatine kinase, which is not raised here."
-   ],
-   "miss": [
-    null,
-    "ast-over-alt-as-obstruction",
-    "viral-ast-over-alt",
-    "muscle-despite-normal-ck"
-   ],
-   "tags": [
-    "Alcoholic hepatitis - AST above ALT",
-    "GGT and alcohol"
-   ],
-   "level": "application",
-   "sec": "s6",
-   "followUps": {}
-  },
-  {
-   "slides": [
-    {
-     "src": "files/slides/biochem-tutorial-6/23.jpg",
-     "lec": "Tutorial 6: liver and kidney exploration",
-     "n": 23
-    },
-    {
-     "src": "files/slides/biochem-tutorial-6/24.jpg",
-     "lec": "Tutorial 6: liver and kidney exploration",
-     "n": 24
-    }
-   ],
    "q": "A 55-year-old woman arrives by ambulance. Na 150 mmol/L, normal 135-145; K 4.8, normal 3.6-5; bicarbonate 20, normal 22-30; urea 8, normal 3.6-6.7; blood sugar 20, normal 2.8-6; all in mmol/L. Which parameters are disturbed?",
    "options": [
     "Blood sugar",
@@ -63049,14 +64282,14 @@ SINA.lectures["biochem-tutorial-6"] = {
   {
    "slides": [
     {
-     "src": "files/slides/biochem-tutorial-6/23.jpg",
+     "src": "files/slides/biochem-tutorial-6/18.jpg",
      "lec": "Tutorial 6: liver and kidney exploration",
-     "n": 23
+     "n": 18
     },
     {
-     "src": "files/slides/biochem-tutorial-6/24.jpg",
+     "src": "files/slides/biochem-tutorial-6/19.jpg",
      "lec": "Tutorial 6: liver and kidney exploration",
-     "n": 24
+     "n": 19
     }
    ],
    "q": "A 55-year-old woman arrives by ambulance. Na 150 mmol/L, normal 135-145; K 4.8, normal 3.6-5; bicarbonate 20, normal 22-30; urea 8, normal 3.6-6.7; blood sugar 20, normal 2.8-6; all in mmol/L. Which formula and value give her plasma osmolarity in mmol/L?",
@@ -63091,14 +64324,14 @@ SINA.lectures["biochem-tutorial-6"] = {
   {
    "slides": [
     {
-     "src": "files/slides/biochem-tutorial-6/23.jpg",
+     "src": "files/slides/biochem-tutorial-6/18.jpg",
      "lec": "Tutorial 6: liver and kidney exploration",
-     "n": 23
+     "n": 18
     },
     {
-     "src": "files/slides/biochem-tutorial-6/24.jpg",
+     "src": "files/slides/biochem-tutorial-6/19.jpg",
      "lec": "Tutorial 6: liver and kidney exploration",
-     "n": 24
+     "n": 19
     }
    ],
    "q": "A 55-year-old woman arrives by ambulance. Na 150 mmol/L, normal 135-145; K 4.8, normal 3.6-5; bicarbonate 20, normal 22-30; urea 8, normal 3.6-6.7; blood sugar 20, normal 2.8-6; all in mmol/L. Her calculated osmolarity is 337.6 mmol/L. How do you interpret it?",
@@ -63133,14 +64366,14 @@ SINA.lectures["biochem-tutorial-6"] = {
   {
    "slides": [
     {
-     "src": "files/slides/biochem-tutorial-6/25.jpg",
+     "src": "files/slides/biochem-tutorial-6/21.jpg",
      "lec": "Tutorial 6: liver and kidney exploration",
-     "n": 25
+     "n": 21
     },
     {
-     "src": "files/slides/biochem-tutorial-6/26.jpg",
+     "src": "files/slides/biochem-tutorial-6/22.jpg",
      "lec": "Tutorial 6: liver and kidney exploration",
-     "n": 26
+     "n": 22
     }
    ],
    "q": "Which statements about creatinine clearance are right?",
@@ -63183,14 +64416,14 @@ SINA.lectures["biochem-tutorial-6"] = {
   {
    "slides": [
     {
-     "src": "files/slides/biochem-tutorial-6/25.jpg",
+     "src": "files/slides/biochem-tutorial-6/20.jpg",
      "lec": "Tutorial 6: liver and kidney exploration",
-     "n": 25
+     "n": 20
     },
     {
-     "src": "files/slides/biochem-tutorial-6/26.jpg",
+     "src": "files/slides/biochem-tutorial-6/21.jpg",
      "lec": "Tutorial 6: liver and kidney exploration",
-     "n": 26
+     "n": 21
     }
    ],
    "q": "A 50-year-old man: fasting glucose 3.0 g/L, urea 1.0 g/L, Na 145, K 6, Cl 100, HCO3 10 mEq/L, plasma creatinine 30 mg/L, urine creatinine 900 mg/L, diuresis 180 mL in 24 h. What is his creatinine clearance?",
@@ -63225,14 +64458,14 @@ SINA.lectures["biochem-tutorial-6"] = {
   {
    "slides": [
     {
-     "src": "files/slides/biochem-tutorial-6/25.jpg",
+     "src": "files/slides/biochem-tutorial-6/21.jpg",
      "lec": "Tutorial 6: liver and kidney exploration",
-     "n": 25
+     "n": 21
     },
     {
-     "src": "files/slides/biochem-tutorial-6/26.jpg",
+     "src": "files/slides/biochem-tutorial-6/22.jpg",
      "lec": "Tutorial 6: liver and kidney exploration",
-     "n": 26
+     "n": 22
     }
    ],
    "q": "A 50-year-old man: fasting glucose 3.0 g/L, urea 1.0 g/L, Na 145, K 6, Cl 100, HCO3 10 mEq/L, plasma creatinine 30 mg/L, urine creatinine 900 mg/L, diuresis 180 mL in 24 h. His creatinine clearance is 3.75 mL/min. How do you interpret it?",
@@ -63247,7 +64480,7 @@ SINA.lectures["biochem-tutorial-6"] = {
     3
    ],
    "multi": true,
-   "why": "A clearance below 20 mL/min is severe renal failure, and below 5 mL/min the kidney can no longer keep water and sodium balance, so haemodialysis or transplantation is needed. The correction's answer quotes a threshold of 10 mL/min, which does not appear in the classification on the next slide.",
+   "why": "A clearance below 20 mL/min is severe renal failure, and below 5 mL/min the kidney can no longer keep water and sodium balance, so haemodialysis or transplantation is needed. The correction's answer quotes a threshold of 10 mL/min, which does not appear in its own classification on slide 22.",
    "notes": [
     "The tutorial's moderate band is 20 to 50 mL/min.",
     "",
@@ -63271,9 +64504,9 @@ SINA.lectures["biochem-tutorial-6"] = {
   {
    "slides": [
     {
-     "src": "files/slides/biochem-tutorial-6/26.jpg",
+     "src": "files/slides/biochem-tutorial-6/22.jpg",
      "lec": "Tutorial 6: liver and kidney exploration",
-     "n": 26
+     "n": 22
     }
    ],
    "q": "In the tutorial's classification of chronic renal failure, a creatinine clearance of 35 mL/min corresponds to:",
@@ -63307,80 +64540,114 @@ SINA.lectures["biochem-tutorial-6"] = {
   {
    "slides": [
     {
-     "src": "files/slides/biochem-tutorial-6/25.jpg",
+     "src": "files/slides/biochem-tutorial-6/23.jpg",
      "lec": "Tutorial 6: liver and kidney exploration",
-     "n": 25
+     "n": 23
     },
     {
-     "src": "files/slides/biochem-tutorial-6/26.jpg",
+     "src": "files/slides/biochem-tutorial-6/03.jpg",
      "lec": "Tutorial 6: liver and kidney exploration",
-     "n": 26
+     "n": 3
+    },
+    {
+     "src": "files/slides/biochem-hepatic/20.jpg",
+     "lec": "Hepatic biochemical exploration",
+     "n": 20
+    },
+    {
+     "src": "files/slides/biochem-hepatic/22.jpg",
+     "lec": "Hepatic biochemical exploration",
+     "n": 22
     }
    ],
-   "q": "A 50-year-old man: fasting glucose 3.0 g/L, urea 1.0 g/L, Na 145, K 6, Cl 100, HCO3 10 mEq/L, plasma creatinine 30 mg/L, urine creatinine 900 mg/L, diuresis 180 mL in 24 h. What is his anion gap?",
+   "q": "QCM 1 of the tutorial. The aminotransferases, AST and ALT:",
    "options": [
-    "Na + K - Cl + HCO3 = 61 mmol/L",
-    "Na + Cl - K - HCO3 = 229 mmol/L",
-    "Na + K - Cl - HCO3 = 41 mmol/L",
-    "Na - K - Cl - HCO3 = 29 mmol/L"
+    "Are two liver specific enzymes",
+    "Are essentially intracellular enzymes",
+    "Evaluate the degree of cytolysis of liver tissue",
+    "Allow hepatocellular lesions to be monitored"
    ],
-   "answer": 2,
-   "why": "The anion gap stands for the anions that the ionogram does not measure. It is the measured cations minus the measured anions: 145 + 6 - 100 - 10 = 41 mmol/L.",
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The slide prints no answers, so these follow the hepatic lecture and case 1. AST is spread over liver, heart, muscle and kidney, so only ALT is close to liver specific. Both are intracellular and leak out when cells break, which is why their level measures the degree of cytolysis and, repeated, follows the course of the damage, as in case 4.",
    "notes": [
-    "Bicarbonate is a measured anion, so it is subtracted along with chloride.",
-    "Chloride is an anion and cannot be added to the cations.",
+    "AST also sits in heart, muscle and kidney, as case 1 lists, and rises alone in an infarction or muscle damage.",
     "",
-    "Potassium is a cation, so it is added to sodium."
+    "",
+    ""
    ],
    "miss": [
-    "bicarbonate-added",
-    "ions-mixed",
+    "ast-liver-specific",
     null,
-    "potassium-subtracted"
+    null,
+    null
    ],
    "tags": [
-    "Anion gap - formula",
-    "Anion gap - calculation"
+    "Transaminases - specificity",
+    "Transaminases - cytolysis and follow-up"
    ],
-   "level": "application",
-   "sec": "s8",
+   "level": "recall",
+   "sec": "s9",
+   "origin": {
+    "kind": "lecturer",
+    "paper": "biochem-tutorial-6",
+    "label": "Tutorial 6"
+   },
    "followUps": {}
   },
   {
    "slides": [
     {
-     "src": "files/slides/biochem-tutorial-6/25.jpg",
+     "src": "files/slides/biochem-tutorial-6/23.jpg",
      "lec": "Tutorial 6: liver and kidney exploration",
-     "n": 25
+     "n": 23
+    },
+    {
+     "src": "files/slides/biochem-hepatic/15.jpg",
+     "lec": "Hepatic biochemical exploration",
+     "n": 15
     }
    ],
-   "q": "A 50-year-old man: fasting glucose 3.0 g/L, urea 1.0 g/L, Na 145, K 6, Cl 100, HCO3 10 mEq/L, plasma creatinine 30 mg/L, urine creatinine 900 mg/L, diuresis 180 mL in 24 h. His anion gap is 41 mmol/L. What does it show?",
+   "q": "QCM 2 of the tutorial. Among the compounds of bile, we find:",
    "options": [
-    "An enlarged gap from metabolic acidosis, here diabetic",
-    "A normal gap, since chloride is within its range",
-    "An enlarged gap from respiratory acidosis with carbon dioxide retention",
-    "A lowered gap from loss of bicarbonate in the urine"
+    "Bicarbonates",
+    "Uric acid",
+    "Bile acids",
+    "Cholesterol"
    ],
-   "answer": 0,
-   "why": "A gap above 15 mmol/L is enlarged: unmeasured acids have consumed bicarbonate. With a glucose of 3 g/L the correction explains it by diabetic acidosis. No ketones are reported, and his severe renal failure also retains acids, so it contributes.",
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "The slide prints no answers, so these follow the hepatic lecture. Bile is made of bile acids, bilirubin, cholesterol and phospholipids, water and electrolytes, and its bicarbonates neutralise the acid chyme that reaches the duodenum. Uric acid is not a compound of bile, it leaves the body in the urine.",
    "notes": [
     "",
-    "The tutorial takes 15 mmol/L as the limit; 41 is far above it.",
-    "Retained carbon dioxide raises bicarbonate by compensation and adds no unmeasured anion.",
-    "41 is above the limit, not below it, and a bicarbonate loss alone is compensated by chloride."
+    "The lecture's list of bile compounds has no uric acid, which is excreted mainly by the kidney.",
+    "",
+    ""
    ],
    "miss": [
     null,
-    "normal-chloride-normal-gap",
-    "respiratory-widens-gap",
-    "high-value-read-low"
+    "uric-acid-in-bile",
+    null,
+    null
    ],
    "tags": [
-    "Enlarged anion gap - metabolic acidosis",
-    "Diabetic acidosis"
+    "Bile - composition"
    ],
-   "level": "vignette",
-   "sec": "s8",
+   "level": "recall",
+   "sec": "s9",
+   "origin": {
+    "kind": "lecturer",
+    "paper": "biochem-tutorial-6",
+    "label": "Tutorial 6"
+   },
    "followUps": {}
   }
  ],
@@ -63422,12 +64689,6 @@ SINA.lectures["biochem-tutorial-6"] = {
    "back": "Cytolysis: AST, ALT, LDH. Cholestasis: ALP, GGT."
   },
   {
-   "id": "x3",
-   "type": "text",
-   "front": "Pattern of acute alcoholic hepatitis?",
-   "back": "AST well above ALT, very high GGT."
-  },
-  {
    "id": "x4",
    "type": "text",
    "front": "Three extrahepatic causes of obstruction?",
@@ -63446,26 +64707,26 @@ SINA.lectures["biochem-tutorial-6"] = {
    "back": "U x V / P, V being the urine flow in mL/min."
   },
   {
-   "id": "x7",
-   "type": "text",
-   "front": "Anion gap formula and limit used in the tutorial?",
-   "back": "(Na + K) - (Cl + HCO3); enlarged above 15 mmol/L."
-  },
-  {
    "id": "x8",
    "type": "text",
    "front": "Clearance bands of chronic renal failure in the tutorial?",
    "back": "50-70 discrete, 20-50 moderate, below 20 severe, below 5 dialysis."
+  },
+  {
+   "id": "x9",
+   "type": "text",
+   "front": "Compounds of bile?",
+   "back": "Bile acids, bilirubin, cholesterol and phospholipids, water and electrolytes such as bicarbonate."
   }
  ],
  "deeper": [],
  "resources": [],
  "checks": [],
  "sources": [],
- "verified": "10 Dec 2026",
+ "verified": "22 Dec 2026",
  "examProfile": {
   "weight": 0,
   "target": 22,
-  "styleNote": "Tutorial: six liver cases and two kidney cases. Reading enzyme patterns into a syndrome, and short calculations: conjugated bilirubin, plasma osmolarity, creatinine clearance, anion gap."
+  "styleNote": "Tutorial: four liver cases and two kidney cases, then three application MCQs. Reading enzyme patterns into a syndrome, and short calculations: conjugated bilirubin, plasma osmolarity, creatinine clearance."
  }
 };

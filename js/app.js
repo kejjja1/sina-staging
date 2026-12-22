@@ -1692,7 +1692,7 @@
         c.qs.forEach(function (q, j) { var d = shuffleQ(q); d.case = { id: c.id, title: c.title, stem: c.stem, img: c.img, n: j + 1, of: c.qs.length, src: c.source, dx: c.dx }; d._from = lectureTitle(c.lecs[0]); pool.push(d); });
       });
       /* the bank: a block of up to 40 vignettes, not seen first, each lecture getting its fair share */
-      var vq = vbs.map(function (c) { var q = c.qs[0], d = {}; for (var k in q) d[k] = q[k]; d._k = qKey(q); d._vl = c.lecs[0]; d.case = { id: c.id, v: 1, teach: !!c.teach, title: c.title, stem: c.stem, img: c.img, n: 1, of: 1, src: c.source, dx: c.dx }; d._from = lectureTitle(c.lecs[0]); return d; });
+      var vq = vbs.map(function (c) { var q = c.qs[0], d = {}; for (var k in q) d[k] = q[k]; d._k = qKey(q); d._vl = c.lecs[0]; d.case = { id: c.id, v: 1, teach: !!c.teach, title: c.title, stem: c.stem, img: c.img, n: 1, of: 1, src: c.source, dx: c.dx, off: vbOff(c), mix: vbMix(c) }; d._from = lectureTitle(c.lecs[0]); return d; });
       if (vq.length) pool = pickFresh(vq, 40).map(shuffleQ).concat(pool);
       p.innerHTML = '<div class="quiz-top"><button class="btn small-btn" id="qback" type="button">&larr; Change lectures</button><span class="meta">' + (vq.length ? "Clinical case block, " + pool.length + " questions" : "Clinical cases") + '</span></div><div id="quiz"></div>';
       p.querySelector("#qback").addEventListener("click", picker);
@@ -3398,7 +3398,7 @@
     }
     var pids = progSubjects().map(function (x) { return x.id; }), pq = (S.papers || []).filter(function (x) { return pids.indexOf(x.subject) > -1 && x.questions && x.questions.length; }).length;
     if (pq) h += t("#/papers", "paper", "Past papers", pq + " paper" + (pq > 1 ? "s" : "") + " as quizzes", "");
-    var vbN = (S.vbank || []).filter(function (c) { return inProgram(c.lecs[0]); }).length;
+    var vbN = (S.vbank || []).filter(function (c) { return inProgram(c.lecs[0]) && !vbOff(c); }).length;
     if (vbN) { var vbD = 0, vbS = store.get("sina:vb", {}); (S.vbank || []).forEach(function (c) { if (vbS[c.id]) vbD++; }); h += t("#/casebank", "cases", "Case bank", vbD ? vbD + " of " + vbN + " cases done" : vbN + " clinical cases", ""); }
     if (wlOn()) { var wd = wlDay(), wS = wlAll()[wd], wNew = !!wlCase(wd); h += t("#/clinidle", "wl", wNew ? "Clinidle #" + wd : "Clinidle", !wNew ? "Replay past patients" : wS && wS.done ? "Done today · " + fmtPts(wS.score) + " / " + wlCase(wd).stages.length : "Today's patient", wNew && !(wS && wS.done) ? "qt-hot" : ""); }
     /* every tile shows from the first visit, empty or not: a student who has never seen "Weak spots" does not
@@ -4158,22 +4158,26 @@
     setView('<div class="wrap narrow legal"><p class="crumbs"><a href="#/">Home</a> / ' + x[0] + "</p><h1>" + x[0] + "</h1>" + x[1] + "</div>", x[0]);
   }
   /* ---------- case bank: its own page, set up like a question bank (subjects, filters, tutor or exam, timed or not) ---------- */
+  /* a case's subjects (a mixed case links two) and whether its lectures are missing from this year's Canvas */
+  function vbSubs(c) { var o = [c.subject]; c.lecs.forEach(function (l) { var s = subjectOfLecture(l); if (s && o.indexOf(s.id) < 0) o.push(s.id); }); return o; }
+  function vbOff(c) { var o = S.offExam || []; return c.lecs.every(function (l) { return o.indexOf(l) > -1; }); }
+  function vbMix(c) { var o = vbSubs(c); return o.length > 1 ? o.map(function (x) { return (subjectById(x) || {}).name || x; }).join(" + ") : ""; }
   function vbItem(c) {
     var q = c.qs[0], d = {}; for (var k in q) d[k] = q[k];
     d._k = qKey(q); d._vl = c.lecs[0]; d._from = (subjectById(c.subject) || {}).name || "";
-    d.case = { id: c.id, v: 1, teach: !!c.teach, title: c.title, stem: c.stem, img: c.img, n: 1, of: 1, src: c.source, dx: c.dx };
+    d.case = { id: c.id, v: 1, teach: !!c.teach, title: c.title, stem: c.stem, img: c.img, n: 1, of: 1, src: c.source, dx: c.dx, off: vbOff(c), mix: vbMix(c) };
     return d;
   }
   function caseBankView() {
-    var all = (S.vbank || []).filter(function (c) { return inProgram(c.lecs[0]); });
+    var all = (S.vbank || []).filter(function (c) { return inProgram(c.lecs[0]) && !vbOff(c); });
     if (!all.length) { setView('<div class="wrap narrow"><p class="crumbs"><a href="#/">Home</a> / Case bank</p><h1>Case bank</h1><p>The case bank covers the second year subjects. Switch your year in the menu to see it.</p></div>', "Case bank"); return; }
     var subs = [], bySub = {};
-    all.forEach(function (c) { if (!bySub[c.subject]) { bySub[c.subject] = []; subs.push(c.subject); } bySub[c.subject].push(c); });
+    all.forEach(function (c) { vbSubs(c).forEach(function (sid) { if (!bySub[sid]) { bySub[sid] = []; subs.push(sid); } bySub[sid].push(c); }); });
     var cfg = store.get("sina:cbcfg", {}), pick = (cfg.subs || subs).filter(function (x) { return bySub[x]; });
     var filt = cfg.filt || ["unseen"], mode = cfg.mode || "tutor", timed = cfg.timed || "untimed", size = cfg.size || 20;
     function st() { return { vb: store.get("sina:vb", {}), mk: store.get("sina:vbmark", {}) }; }
     function kind(c, x) { var e = x.vb[c.id]; return { unseen: !e, wrong: !!e && !e[1], marked: !!x.mk[c.id], all: true }; }
-    function pool() { var x = st(); return all.filter(function (c) { if (pick.indexOf(c.subject) < 0) return false; var k = kind(c, x); return filt.indexOf("all") > -1 || filt.some(function (f) { return k[f]; }); }); }
+    function pool() { var x = st(); return all.filter(function (c) { if (!vbSubs(c).some(function (x) { return pick.indexOf(x) > -1; })) return false; var k = kind(c, x); return filt.indexOf("all") > -1 || filt.some(function (f) { return k[f]; }); }); }
     function seg(k, opts, cur) { return '<div class="pq-seg" role="group" data-k="' + k + '">' + opts.map(function (o) { return '<button type="button" data-v="' + o[0] + '" aria-pressed="' + (o[0] === String(cur)) + '">' + o[1] + "</button>"; }).join("") + "</div>"; }
     function draw() {
       var x = st(), done = 0, first = 0, rows = "";
@@ -4182,12 +4186,12 @@
         rows += '<label class="cb-sub"><input type="checkbox" value="' + sid + '"' + (pick.indexOf(sid) > -1 ? " checked" : "") + '><span class="cb-sn">' + esc((subjectById(sid) || {}).name || sid) + '</span><span class="cb-sm">' + d + " of " + cs.length + " done" + (d ? " · " + Math.round(r / d * 100) + "% right" : "") + "</span></label>";
       });
       var cnt = { unseen: 0, wrong: 0, marked: 0, all: 0 };
-      all.forEach(function (c) { if (pick.indexOf(c.subject) < 0) return; var k = kind(c, x); for (var f in cnt) if (k[f]) cnt[f]++; });
+      all.forEach(function (c) { if (!vbSubs(c).some(function (y) { return pick.indexOf(y) > -1; })) return; var k = kind(c, x); for (var f in cnt) if (k[f]) cnt[f]++; });
       var fl = [["unseen", "Unseen"], ["wrong", "Incorrect"], ["marked", "Marked"], ["all", "All"]].map(function (f) {
         return '<button type="button" class="cb-f" data-f="' + f[0] + '" aria-pressed="' + (filt.indexOf(f[0]) > -1) + '">' + f[1] + ' <span>' + cnt[f[0]] + "</span></button>"; }).join("");
       var n = pool().length, go = Math.min(n, size);
       setView('<div class="wrap narrow cb"><p class="crumbs"><a href="#/">Home</a> / Case bank</p><h1>Case bank</h1>' +
-        '<p class="meta">' + all.length + " cases, one question each. " + done + " done" + (done ? ", " + Math.round(first / done * 100) + "% right the first time" : "") + ".</p>" +
+        '<p class="meta">' + all.length + " cases, one question each. " + done + " done" + (done ? ", " + Math.round(first / done * 100) + "% right the first time" : "") + "." + "</p>" +
         '<section class="cb-box"><h2>Subjects</h2><div class="cb-subs">' + rows + '</div><button type="button" class="pq-link" id="cb-allsub">' + (pick.length === subs.length ? "Clear all" : "Pick all subjects (random mix)") + "</button></section>" +
         '<section class="cb-box"><h2>Cases</h2><div class="cb-fs" role="group" aria-label="Which cases">' + fl + "</div></section>" +
         '<section class="cb-box"><h2>Mode</h2>' + seg("mode", [["tutor", "Tutor: answer after each case"], ["exam", "Exam: answers at the end"]], mode) +
@@ -4261,7 +4265,7 @@
   }
   function caseHTML(q) {
     var c = q.case; if (!c) return "";
-    return '<div class="case-box"><p class="case-h"><span>' + esc(c.title) + "</span>" + (c.of > 1 ? "<span>" + c.n + " of " + c.of + "</span>" : "") + '</p><p class="case-stem">' + esc(c.stem) + "</p>" +
+    return '<div class="case-box"><p class="case-h"><span>' + esc(c.title) + "</span>" + (c.of > 1 ? "<span>" + c.n + " of " + c.of + "</span>" : "") + '</p>' + (c.mix || c.off ? '<p class="case-tags">' + (c.mix ? "<span>" + esc(c.mix) + "</span>" : "") + (c.off ? '<span class="case-off">Lecture not on Canvas this year</span>' : "") + "</p>" : "") + '<p class="case-stem">' + esc(c.stem) + "</p>" +
       (c.src ? '<p class="case-real">A real patient, published in ' + esc(c.src.pub || "a medical journal") + (c.of > 1 ? ". The article and the diagnosis come after the last question.</p>" : ". The article and the diagnosis appear after you answer.</p>") : "") +
       (c.teach ? '<p class="case-real case-teach">Teaching case, built from your lectures.</p>' : "") +
       (c.v && !c.img ? "" : '<figure class="qimg case-img"><img src="' + esc(c.img || "files/cases/" + c.id + ".jpg") + '" alt="Picture for this case" loading="lazy" data-fail="parent"><figcaption>Tap the picture to enlarge it.</figcaption></figure>') + "</div>";

@@ -62,7 +62,7 @@ SINA.vbank = (SINA.vbank || []).concat([
   "id": "mix06-venous-gas-fire",
   "subject": "firstaid",
   "lecs": [
-   "fa-cardiovascular-26",
+   "fa-cardiovascular",
    "physio-bioen-balance"
   ],
   "title": "Trapped in a burning room",
@@ -115,7 +115,7 @@ SINA.vbank = (SINA.vbank || []).concat([
   "id": "mix06-dental-abscesses-headache",
   "subject": "firstaid",
   "lecs": [
-   "fa-neural-26",
+   "fa-neural",
    "physio-pain"
   ],
   "title": "Headaches in a girl with bad teeth",
@@ -362,7 +362,7 @@ SINA.vbank = (SINA.vbank || []).concat([
   "id": "mix06-pale-after-a-fall",
   "subject": "firstaid",
   "lecs": [
-   "fa-cardiovascular-26",
+   "fa-cardiovascular",
    "physio-renal-onsite"
   ],
   "title": "Pale and dizzy nine hours after a fall",
@@ -420,176 +420,5 @@ SINA.vbank = (SINA.vbank || []).concat([
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10586229"
   },
   "dx": "Delayed splenic rupture with a subcapsular haematoma and active bleeding after a fall in an anticoagulated man, transfused and flown for emergency surgery."
- },
- {
-  "id": "mix06-t-tourniquet-pain",
-  "subject": "firstaid",
-  "lecs": [
-   "fa-bleeding",
-   "physio-pain"
-  ],
-  "title": "A forearm that hurts more and more",
-  "stem": "A 30-year-old man cuts his forearm on broken glass and bleeds massively from the wound. A trained bystander applies an improvised tourniquet above the wound and notes the time. The man is awake, and over the next minutes the pain in his hand and forearm grows steadily worse, more so when he clenches his fist.",
-  "qs": [
-   {
-    "q": "Which pair best describes the band the lecture recommends and the cause of his growing pain below it?",
-    "options": [
-     "A firm band 7.5 to 10 cm wide that will not stretch, and prostaglandins and substance P from damaged cells directly exciting the pain endings",
-     "A firm band 7.5 to 10 cm wide that will not stretch, and bradykinin and proteolytic enzymes from damaged cells exciting the pain endings",
-     "A firm band 3 to 4 cm wide that will not stretch, and bradykinin and proteolytic enzymes from damaged cells exciting the pain endings",
-     "A firm band 3 to 4 cm wide that will not stretch, and prostaglandins and substance P from damaged cells directly exciting the pain endings"
-    ],
-    "why": "From the bleeding lecture: a tourniquet is for massive limb bleeding, and its material should be wide and flat, a firm band 7.5 to 10 cm, that is 3 to 4 inches, wide that will not stretch. A band 3 to 4 cm wide mixes up the inches with centimetres. From the pain lecture: when blood flow to a tissue is blocked it becomes painful within minutes, faster when the muscles work, and the suggested causes are lactic acid from anaerobic metabolism plus bradykinin and proteolytic enzymes formed by cell damage, which stimulate the pain endings. Prostaglandins and substance P enhance the sensitivity of pain endings but do not directly excite them. Pain receptors adapt very little, so the pain keeps rising while the flow stays stopped.",
-    "notes": [
-     "The pain lecture says prostaglandins and substance P enhance the sensitivity of pain endings but do not directly excite them. In ischaemia it names lactic acid, bradykinin and proteolytic enzymes as the agents that stimulate the endings.",
-     "",
-     "The bleeding lecture asks for a band 7.5 to 10 cm wide, which is 3 to 4 inches, not 3 to 4 cm.",
-     "Both halves are wrong: the band is 7.5 to 10 cm wide, and prostaglandins and substance P only sensitise pain endings without directly exciting them."
-    ],
-    "slides": [
-     {
-      "src": "files/slides/fa-bleeding/08.jpg",
-      "lec": "Bleeding",
-      "n": 8
-     },
-     {
-      "src": "files/slides/fa-bleeding/11.jpg",
-      "lec": "Bleeding",
-      "n": 11
-     },
-     {
-      "src": "files/slides/physio-pain/14.jpg",
-      "lec": "Physiology of pain",
-      "n": 14
-     },
-     {
-      "src": "files/slides/physio-pain/18.jpg",
-      "lec": "Physiology of pain",
-      "n": 18
-     },
-     {
-      "src": "files/slides/physio-pain/19.jpg",
-      "lec": "Physiology of pain",
-      "n": 19
-     }
-    ],
-    "answer": 1
-   }
-  ],
-  "teach": true
- },
- {
-  "id": "mix06-t-aki-bicarbonate",
-  "subject": "firstaid",
-  "lecs": [
-   "fa-renal",
-   "physio-renal-acidbase"
-  ],
-  "title": "A falling bicarbonate after surgery",
-  "stem": "A 70-year-old man has passed almost no urine for two days after major abdominal surgery complicated by a period of low blood pressure. He is not overloaded with fluid. His creatinine has risen to more than three times his baseline, his blood pH is low and his bicarbonate keeps falling.",
-  "qs": [
-   {
-    "q": "Which pair best explains his worsening acidosis and the next treatment step?",
-    "options": [
-     "His lungs can remove these acids only if he breathes faster still, and a loop diuretic, to restore his urine flow so his kidneys can excrete the acid",
-     "His lungs can remove these acids only if he breathes faster still, and renal replacement therapy, since a severe acid-base disturbance is an indication for it",
-     "Only the kidneys can remove acids other than carbonic acid, and renal replacement therapy, since a severe acid-base disturbance is an indication for it",
-     "Only the kidneys can remove acids other than carbonic acid, and a loop diuretic, to restore his urine flow so his kidneys can excrete the acid"
-    ],
-    "why": "From the renal acid-base lecture: kidney excretion of acid is the slowest mechanism but the only way to eliminate acids other than carbonic acid. The lungs remove only carbonic acid as CO2. From the renal function lecture: metabolic acidosis is an immediate complication of acute kidney injury, and renal replacement therapy is indicated for severe electrolyte or acid-base disturbances. No drug directly treats acute kidney injury, and diuretics are used only for fluid overload, since without it they may worsen outcomes.",
-    "notes": [
-     "Both halves are wrong: only the kidneys remove non-carbonic acids, and a diuretic is not used to treat acute kidney injury without fluid overload.",
-     "The acid-base lecture says the lungs eliminate only carbonic acid. Other acids need the kidneys, so faster breathing cannot clear them.",
-     "",
-     "The renal function lecture says no drug directly treats acute kidney injury, and it keeps diuretics for fluid overload, warning that without overload they may worsen outcomes."
-    ],
-    "slides": [
-     {
-      "src": "files/slides/physio-renal-acidbase/15.jpg",
-      "lec": "Renal physiology 6: acid-base balance",
-      "n": 15
-     },
-     {
-      "src": "files/slides/fa-renal/50.jpg",
-      "lec": "Renal function: acute kidney injury",
-      "n": 50
-     },
-     {
-      "src": "files/slides/fa-renal/51.jpg",
-      "lec": "Renal function: acute kidney injury",
-      "n": 51
-     },
-     {
-      "src": "files/slides/fa-renal/53.jpg",
-      "lec": "Renal function: acute kidney injury",
-      "n": 53
-     },
-     {
-      "src": "files/slides/fa-renal/54.jpg",
-      "lec": "Renal function: acute kidney injury",
-      "n": 54
-     }
-    ],
-    "answer": 2
-   }
-  ],
-  "teach": true
- },
- {
-  "id": "mix06-t-compressions-atp",
-  "subject": "firstaid",
-  "lecs": [
-   "fa-cardiac-arrest",
-   "physio-bioen-regulation"
-  ],
-  "title": "A man collapses at the market",
-  "stem": "A 58-year-old man collapses at a market stall. He does not respond when his shoulder is tapped and he is shouted at, and he makes only slow, irregular gasps. A bystander calls 15 and is told to start chest compressions at once.",
-  "qs": [
-   {
-    "q": "Which pair is right about how deep the compressions should go and the ATP his neurons are left with once oxygen runs out?",
-    "options": [
-     "At 100 to 120 per minute and 3 to 4 cm deep, and without oxygen his cells are left with the net 2 ATP per glucose of glycolysis",
-     "At 100 to 120 per minute and 5 to 6 cm deep, and without oxygen his cells are left with the net 2 ATP per glucose of glycolysis",
-     "At 100 to 120 per minute and 3 to 4 cm deep, and without oxygen his cells are left with the net 4 ATP per glucose of glycolysis",
-     "At 100 to 120 per minute and 5 to 6 cm deep, and without oxygen his cells are left with the net 4 ATP per glucose of glycolysis"
-    ],
-    "why": "From the cardiac arrest lecture: an unresponsive person with slow, laboured or gasping breathing is in cardiac arrest, and high quality compressions are given on the lower half of the sternum at 100 to 120 per minute, at least 5 cm but not more than 6 cm deep. From the regulation of energy metabolism lecture: glycolysis makes 4 ATP but spends 2 to start, so its net gain is 2 ATP per glucose, while most ATP is made in the mitochondria, which need oxygen as the final electron acceptor. With no oxygen the cell produces too little ATP to sustain life.",
-    "notes": [
-     "The cardiac arrest lecture asks for compressions at least 5 cm and at most 6 cm deep, not 3 to 4 cm.",
-     "",
-     "Both halves are wrong: compressions go 5 to 6 cm deep, and glycolysis nets 2 ATP per glucose, since 2 of the 4 it makes are spent to start it.",
-     "The energy metabolism lecture says glycolysis produces 4 ATP but consumes 2 to start, so the net gain is 2 ATP per glucose, not 4."
-    ],
-    "slides": [
-     {
-      "src": "files/slides/fa-cardiac-arrest/13.jpg",
-      "lec": "Cardiac arrest",
-      "n": 13
-     },
-     {
-      "src": "files/slides/fa-cardiac-arrest/14.jpg",
-      "lec": "Cardiac arrest",
-      "n": 14
-     },
-     {
-      "src": "files/slides/physio-bioen-regulation/18.jpg",
-      "lec": "Bioenergetics 2: regulation of energy metabolism",
-      "n": 18
-     },
-     {
-      "src": "files/slides/physio-bioen-regulation/33.jpg",
-      "lec": "Bioenergetics 2: regulation of energy metabolism",
-      "n": 33
-     },
-     {
-      "src": "files/slides/physio-bioen-regulation/34.jpg",
-      "lec": "Bioenergetics 2: regulation of energy metabolism",
-      "n": 34
-     }
-    ],
-    "answer": 1
-   }
-  ],
-  "teach": true
  }
 ]);

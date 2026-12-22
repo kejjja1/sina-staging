@@ -5,7 +5,7 @@ SINA.vbank = (SINA.vbank || []).concat([
   "subject": "anat3",
   "lecs": [
    "anat3-ventricles",
-   "fa-neural-26"
+   "fa-neural"
   ],
   "title": "Double vision in a teenager",
   "stem": "A 16-year-old girl with no relevant medical history has had double vision for one week. Visual acuity is 20/20 in the right eye and 20/25 in the left. She has a mild esotropia at near, neither eye abducts fully, and both optic discs are swollen, with enlarged blind spots on visual field testing. MRI shows marked dilatation of the lateral and third ventricles, a fourth ventricle that is not dilated, and indistinct cerebral sulci.",
@@ -68,7 +68,7 @@ SINA.vbank = (SINA.vbank || []).concat([
   "subject": "anat3",
   "lecs": [
    "anat3-blood-supply-cns",
-   "fa-neural-26"
+   "fa-neural"
   ],
   "title": "Worse on day five after a stroke",
   "stem": "A previously healthy 14-year-old girl lost consciousness for about 45 minutes and then developed weakness of her right side. She has a right hemiplegia with absent light touch sensation on the right, and MRI shows an acute infarct involving the left insula, without haemorrhage. On day 5 she develops a worsening headache and vomiting, then becomes unresponsive with unequal pupils, and CT shows severe swelling of the infarct with a midline shift.",
@@ -247,7 +247,7 @@ SINA.vbank = (SINA.vbank || []).concat([
   "subject": "anat3",
   "lecs": [
    "anat3-ear-1",
-   "fa-neural-26"
+   "fa-neural"
   ],
   "title": "Years of ear discharge, then headache",
   "stem": "A 55-year-old man has had discharge from his right ear for six years. For one month he has had right-sided hearing loss and headache. The right ear canal is congested, with a large amount of pus near the eardrum. CT shows an area of low density in the right middle ear and mastoid, defects of the ossicles, and a thin, less continuous wall of the right middle ear cavity and posterior wall of the mastoid. MRI shows a lesion in the right temporal lobe with a low-signal centre surrounded by high signal.",
@@ -310,7 +310,7 @@ SINA.vbank = (SINA.vbank || []).concat([
   "subject": "anat3",
   "lecs": [
    "anat3-skull-tutorial",
-   "fa-neural-26"
+   "fa-neural"
   ],
   "title": "Trismus, fever and drowsiness",
   "stem": "A 53-year-old woman has been treated for two weeks for headache and trismus without improvement. On her first hospital day her temperature is 38.9°C and then rises to 39.3°C, and she becomes drowsy. Her upper right second molar shows severe alveolar bone loss, with chronic periodontitis of the right posterior maxilla. CT shows a 1.5 by 1.5 cm perforation of the right sphenoid bone, and MRI shows a 1.3 by 1.8 cm encapsulated lesion with irregular edema in the right temporal lobe.",
@@ -357,119 +357,5 @@ SINA.vbank = (SINA.vbank || []).concat([
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4095813/"
   },
   "dx": "Right temporal lobe abscess from an odontogenic infection of the upper right second molar, spreading through a perforation of the sphenoid bone. It was treated with craniotomy and aspiration, antibiotics and extraction, without neurological sequelae."
- },
- {
-  "id": "mix08-t-epidural-cpp",
-  "subject": "anat3",
-  "lecs": [
-   "anat3-blood-supply",
-   "fa-neural-26"
-  ],
-  "title": "A blow to the side of the head",
-  "stem": "A 24-year-old man is struck on the side of the head by a falling object at a building site. He is drowsy and his right pupil is larger than the left. CT shows a fracture of the right squamous temporal bone with a lens shaped epidural clot beneath it, and the team expects a torn middle meningeal artery. After the clot is removed, an intracranial pressure monitor is placed, and a few hours later his blood pressure is 90/50 mmHg with an intracranial pressure of 35 mmHg.",
-  "qs": [
-   {
-    "q": "The torn artery is a branch of which vessel, and what is his cerebral perfusion pressure now?",
-    "options": [
-     "The superficial temporal artery, and about 55 mmHg",
-     "The maxillary artery, and about 55 mmHg",
-     "The superficial temporal artery, and about 28 mmHg",
-     "The maxillary artery, and about 28 mmHg"
-    ],
-    "why": "From the blood supply of the face lecture: the maxillary artery, a terminal branch of the external carotid, sends branches to the jaws, the muscles of mastication, the nose, the palate and the meninges inside the skull through the middle meningeal artery, while the superficial temporal artery supplies the scalp and forehead. From the neural function lecture: MAP equals diastolic plus one third of the pulse pressure, so 50 + 40/3 is about 63 mmHg, and CPP equals MAP minus ICP, about 63 minus 35, or 28 mmHg. Below 60 mmHg the lecture warns of cerebral ischemia, as in its own example with these numbers.",
-    "notes": [
-     "Neither half fits: the middle meningeal artery comes from the maxillary artery, and CPP is MAP minus ICP, not systolic minus ICP.",
-     "The artery is right, but 55 mmHg comes from subtracting the ICP from the systolic pressure. The lecture subtracts it from the MAP, which is about 63 mmHg here.",
-     "The face lecture gives the superficial temporal artery to the scalp and forehead. The middle meningeal artery is a branch of the maxillary artery.",
-     ""
-    ],
-    "slides": [
-     {
-      "src": "files/slides/anat3-blood-supply/29.jpg",
-      "lec": "Blood supply of the facio-maxillary region",
-      "n": 29
-     },
-     {
-      "src": "files/slides/anat3-blood-supply/32.jpg",
-      "lec": "Blood supply of the facio-maxillary region",
-      "n": 32
-     },
-     {
-      "src": "files/slides/fa-neural-26/19.jpg",
-      "lec": "Neural function: intracranial pressure",
-      "n": 19
-     },
-     {
-      "src": "files/slides/fa-neural-26/20.jpg",
-      "lec": "Neural function: intracranial pressure",
-      "n": 20
-     },
-     {
-      "src": "files/slides/fa-neural-26/21.jpg",
-      "lec": "Neural function: intracranial pressure",
-      "n": 21
-     }
-    ],
-    "answer": 3
-   }
-  ],
-  "teach": true
- },
- {
-  "id": "mix08-t-neurogenic-shock",
-  "subject": "anat3",
-  "lecs": [
-   "anat3-spinal-cord",
-   "fa-cardiovascular-26"
-  ],
-  "title": "Low pressure after a dive into shallow water",
-  "stem": "A 20-year-old man dives into shallow water and cannot move his arms or legs afterwards. In the emergency department his blood pressure is low and his pulse is slow. His skin below the injury is warm and pink, and his neck veins are flat. Imaging shows a cervical spinal cord injury.",
-  "qs": [
-   {
-    "q": "Which neurons have lost their control from the brain to cause this circulatory state, and what support does the shock lecture match to this type of shock?",
-    "options": [
-     "The sympathetic neurons of the lateral horns from T1 to L2, and dobutamine with cautious fluids",
-     "The sympathetic neurons of the lateral horns from T1 to L2, and fluids with noradrenaline",
-     "Sympathetic neurons in the anterior horns of the cervical enlargement, and dobutamine with cautious fluids",
-     "Sympathetic neurons in the anterior horns of the cervical enlargement, and fluids with noradrenaline"
-    ],
-    "why": "From the spinal cord lecture: the lateral horns are present from T1 to L2 for the sympathetic outflow, while the anterior horns hold the motor neurons that supply muscles, the cervical enlargement serving the upper limb. A cervical lesion cuts the descending control of the whole T1 to L2 sympathetic column below it. From the cardiovascular function lecture: neurogenic, spinal, shock after spinal cord injury is a distributive shock, with vasodilation, a low SVR and warm skin, and its support is fluids with noradrenaline, while the lecture gives dobutamine with cautious fluids as the support for a failing pump. Beyond the course: current guidance gives noradrenaline first in cardiogenic shock with low blood pressure, adding dobutamine if perfusion stays poor.",
-    "notes": [
-     "The neurons are right, but the shock lecture keeps dobutamine with cautious fluids for cardiogenic shock. Distributive shock gets fluids with noradrenaline to restore vessel tone. Beyond the course: current guidance gives noradrenaline first in cardiogenic shock with low blood pressure, adding dobutamine if perfusion stays poor.",
-     "",
-     "Neither half fits: the sympathetic neurons are in the T1 to L2 lateral horns, and distributive shock is supported with fluids and noradrenaline.",
-     "The spinal cord lecture puts sympathetic neurons in the lateral horns from T1 to L2. The anterior horns of the cervical enlargement are motor neurons to the upper limb."
-    ],
-    "slides": [
-     {
-      "src": "files/slides/anat3-spinal-cord/15.jpg",
-      "lec": "Anatomy of the spinal cord",
-      "n": 15
-     },
-     {
-      "src": "files/slides/anat3-spinal-cord/20.jpg",
-      "lec": "Anatomy of the spinal cord",
-      "n": 20
-     },
-     {
-      "src": "files/slides/fa-cardiovascular-26/32.jpg",
-      "lec": "Cardiovascular function: shock",
-      "n": 32
-     },
-     {
-      "src": "files/slides/fa-cardiovascular-26/36.jpg",
-      "lec": "Cardiovascular function: shock",
-      "n": 36
-     },
-     {
-      "src": "files/slides/fa-cardiovascular-26/41.jpg",
-      "lec": "Cardiovascular function: shock",
-      "n": 41
-     }
-    ],
-    "answer": 1
-   }
-  ],
-  "teach": true
  }
 ]);

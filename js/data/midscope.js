@@ -8,6 +8,7 @@ SINA.midNote = {"anat3": "<strong>Neuroanatomy</strong>: Prof. Fliyou said the m
 /* Lectures that are not on this year's Canvas courses (checked 22 Dec 2026). Their cases are left out of the case bank and carry a label in lecture practice. */
 SINA.offExam = ["anat3-neck-triangles", "physio-myotatic", "fa-immune"];
 SINA.slideErr = {
+ "files/slides/anat3-ocular-clinical/22.jpg": "Note: in facial nerve palsy the eye cannot close because orbicularis oculi is weak, and the lower lid may sag. The upper lid does not droop: ptosis comes from the oculomotor nerve or the sympathetic supply, which raise the lid.",
  "files/slides/anat3-thyroid/34.jpg": "Note: there are usually four parathyroid glands, two on each side, a superior and an inferior, as the figure shows. \"Two\" is the number on each side.",
  "files/slides/biochem-water/24.jpg": "Note: the ECG picture is labelled \"Hypokaliémie\", but the tall peaked T waves it shows are the signs of hyperkalaemia, which is the subject of this slide.",
  "files/slides/anat3-ear-2/35.jpg": "Note: there is no standard \"middle cerebellar artery\". The labyrinthine artery usually comes from the anterior inferior cerebellar artery, and sometimes straight from the basilar artery.",

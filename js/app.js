@@ -2432,8 +2432,12 @@
       return '<li><a href="' + esc(r.u) + '" target="_blank" rel="noopener">' + esc(r.t) + "</a></li>";
     }).join("") + "</ul></div>";
   }
-  function slidesHTML(q) {
-    if (!q.slides || !q.slides.length) return "";
+  function slidesHTML(q) {   /* a question whose slide only covers part of the answer says so under the slide */
+    var h = slidesHTML0(q);
+    return q.beyond && q.slides && q.slides.length ? h + '<p class="src q-beyond"><span class="sh-beyond">Beyond the course</span> Part of this answer is not on the slides.</p>' : h;
+  }
+  function slidesHTML0(q) {
+    if (!q.slides || !q.slides.length) return q.beyond ? '<p class="src q-beyond"><span class="sh-beyond">Beyond the course</span> No slide in this lecture covers this point.</p>' : "";
     var groups = [];
     q.slides.forEach(function (s) { var g = groups.filter(function (x) { return x.lec === s.lec; })[0]; if (g) g.n.push(s.n); else groups.push({ lec: s.lec, n: [s.n] }); });
     var unit = q.slides[0].unit || "slide";

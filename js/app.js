@@ -3361,7 +3361,9 @@
       lb: '<path d="M7 4h10v4a5 5 0 0 1-10 0z" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 13v4M8 20h8" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>',
       cards: '<rect x="3.5" y="7.5" width="12.5" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="2.1"/><path d="M8 4.5h10.5a2 2 0 0 1 2 2V17" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>',
       fr: '<circle cx="9" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="2.1"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><circle cx="16.5" cy="9" r="2.6" fill="none" stroke="currentColor" stroke-width="2.1"/><path d="M16 14.2a4.6 4.6 0 0 1 5 4.8" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>',
-      paper: '<path d="M7 3h7l4 4v14H7z" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/><path d="M14 3v4h4M10 12h5M10 16h5" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>'
+      paper: '<path d="M7 3h7l4 4v14H7z" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/><path d="M14 3v4h4M10 12h5M10 16h5" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>',
+      /* a clipboard with a medical cross: the case bank */
+      cases: '<rect x="5" y="4.5" width="14" height="16.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="2.1"/><path d="M9 4.5V3.5h6v1" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/><path d="M12 9.5v6M9 12.5h6" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>'
     };
     var t = function (href, k, title, sub, cls) { return '<a class="qtile' + (cls ? " " + cls : "") + '" href="' + href + '"><span class="qt-ico"><svg viewBox="0 0 24 24" aria-hidden="true">' + ico[k] + '</svg></span><span class="qt-t">' + title + '</span><span class="qt-s">' + sub + "</span></a>"; };
     var h = "";
@@ -3397,7 +3399,7 @@
     var pids = progSubjects().map(function (x) { return x.id; }), pq = (S.papers || []).filter(function (x) { return pids.indexOf(x.subject) > -1 && x.questions && x.questions.length; }).length;
     if (pq) h += t("#/papers", "paper", "Past papers", pq + " paper" + (pq > 1 ? "s" : "") + " as quizzes", "");
     var vbN = (S.vbank || []).filter(function (c) { return inProgram(c.lecs[0]); }).length;
-    if (vbN) { var vbD = 0, vbS = store.get("sina:vb", {}); (S.vbank || []).forEach(function (c) { if (vbS[c.id]) vbD++; }); h += t("#/casebank", "paper", "Case bank", vbD ? vbD + " of " + vbN + " cases done" : vbN + " clinical cases, tutor or exam mode", ""); }
+    if (vbN) { var vbD = 0, vbS = store.get("sina:vb", {}); (S.vbank || []).forEach(function (c) { if (vbS[c.id]) vbD++; }); h += t("#/casebank", "cases", "Case bank", vbD ? vbD + " of " + vbN + " cases done" : vbN + " clinical cases", ""); }
     if (wlOn()) { var wd = wlDay(), wS = wlAll()[wd], wNew = !!wlCase(wd); h += t("#/clinidle", "wl", wNew ? "Clinidle #" + wd : "Clinidle", !wNew ? "Replay past patients" : wS && wS.done ? "Done today · " + fmtPts(wS.score) + " / " + wlCase(wd).stages.length : "Today's patient", wNew && !(wS && wS.done) ? "qt-hot" : ""); }
     /* every tile shows from the first visit, empty or not: a student who has never seen "Weak spots" does not
        know it exists, and hiding it until they have answered six questions is how a useful page stays unfound.
@@ -4150,8 +4152,8 @@
       credits: ["Credits", "<h2>Course material</h2><p>Lecture slides and their content belong to their authors, the professors of the Faculty of Medicine Mohammed VI, UM6SS, Casablanca. They are shown to students of the promo for revision only.</p>" +
         "<h2>Clinical cases</h2><p>Real cases in the case bank are retold from published case reports. Each case names its journal and links to the original article, which remains the work and copyright of its authors and publisher. Teaching cases are written from the lectures.</p>" +
         "<h2>Pictures</h2><p>Photos of clinical signs come from openly licensed sources such as Wikimedia Commons. Each picture shows its author, licence and a link to the original. 3D models are embedded from Sketchfab and keep their authors' credits.</p>" +
-        "<h2>Software and fonts</h2><ul><li>GSAP, by GreenSock, for animation</li><li>Lenis, for smooth scrolling</li><li>three.js, for 3D views</li><li>sql.js, to build Anki decks</li><li>QR Code Generator, by Kazuhiko Arase</li><li>The FSRS scheduling method, by the Open Spaced Repetition project</li><li>Fraunces and Instrument Sans fonts, under the SIL Open Font License</li><li>Google Firebase, for the chat, and GoatCounter, for visit counts</li></ul>" +
-        "<h2>Made by</h2><p>Sina is built by students, for students. Suggestions are welcome through the " + fl + ".</p>"]
+        "<h2>Software</h2><ul><li>GSAP, by GreenSock, for animation</li><li>Lenis, for smooth scrolling</li><li>three.js, for 3D views</li><li>sql.js, to build Anki decks</li><li>QR Code Generator, by Kazuhiko Arase</li><li>The FSRS scheduling method, by the Open Spaced Repetition project</li><li>Google Firebase, for the chat, and GoatCounter, for visit counts</li></ul>" +
+        "<p>Suggestions are welcome through the " + fl + ".</p>"]
     }, x = P[which] || P.privacy;
     setView('<div class="wrap narrow legal"><p class="crumbs"><a href="#/">Home</a> / ' + x[0] + "</p><h1>" + x[0] + "</h1>" + x[1] + "</div>", x[0]);
   }

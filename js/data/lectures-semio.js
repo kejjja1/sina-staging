@@ -10255,7 +10255,7 @@ SINA.lectures["semio-resp-exam"] = {
     "Lasts through all of expiration",
     "Comes from air passing from the bronchioles into the alveoli",
     "Is the normal parenchymal noise heard over both lungs",
-    "Is heard only over the sternum"
+    "Is heard mainly over the sternum"
    ],
    "answers": [
     0,
@@ -10528,7 +10528,7 @@ SINA.lectures["semio-resp-exam"] = {
   {
    "q": "Increased vesicular breathing:",
    "options": [
-    "Has no semiological interest",
+    "Points to no particular lesion",
     "Points to a pleural effusion",
     "Points to upper airway obstruction",
     "Points to advanced emphysema"
@@ -12726,7 +12726,7 @@ SINA.lectures["semio-resp-syndromes"] = {
     3
    ],
    "multi": true,
-   "why": "Pleural biopsy and thoracoscopy are the steps that confirm the cause of a pleurisy. The X-ray shows the pleural opacity, and thoracentesis confirms the effusion and samples it.",
+   "why": "Pleural biopsy and thoracoscopy are the steps that confirm the cause of a pleurisy. Pleural biopsy is on slide 17. Thoracoscopy is on the next lecture slide, which is not in the site's slide set. The X-ray shows the pleural opacity, and thoracentesis confirms the effusion and samples it.",
    "slides": [
     {
      "src": "files/slides/semio-resp-syndromes/17.jpg",
@@ -17076,7 +17076,7 @@ SINA.lectures["semio-resp-syndromes"] = {
     4
    ],
    "multi": true,
-   "why": "The lecture slides do not compare these three diseases. In standard semiology each item fits at least one of them: dyspnoea and chronic cough all three; wheezing and hyperinflation asthma and COPD; sputum COPD and asthma.",
+   "why": "Beyond the course: the lecture slides do not compare these three diseases. In standard semiology each item fits at least one of them: dyspnoea and chronic cough all three; wheezing and hyperinflation asthma and COPD; sputum COPD and asthma.",
    "notes": [
     "",
     "",
@@ -17109,6 +17109,13 @@ SINA.lectures["semio-resp-syndromes"] = {
     {
      "t": "CDC NIOSH: work-related asthma symptoms",
      "u": "https://www.cdc.gov/niosh/topics/asthma/epidemiology-and-pathophysiology.html"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/46.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 46
     }
    ]
   },
@@ -17509,7 +17516,7 @@ SINA.lectures["semio-resp-syndromes"] = {
     2
    ],
    "multi": true,
-   "why": "The X-ray is normal in acute bronchitis and may be normal or show emphysema in chronic bronchitis. A pneumothorax and a consolidation have their own X-ray signs.",
+   "why": "The X-ray is normal in acute bronchitis. In chronic bronchitis it may be normal or show emphysema, as stated on the lecture's chronic bronchitis slide, which is not in the site's slide set. A pneumothorax and a consolidation have their own X-ray signs.",
    "slides": [
     {
      "src": "files/slides/semio-resp-syndromes/54.jpg",
@@ -20079,7 +20086,24 @@ SINA.lectures["semio-cv-intro"] = {
     "clubbing - chronic hypoxaemia"
    ],
    "level": "vignette",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-intro/11.jpg",
+     "lec": "Cardiovascular semiology: introduction",
+     "n": 11
+    },
+    {
+     "src": "files/slides/semio-cv-intro/15.jpg",
+     "lec": "Cardiovascular semiology: introduction",
+     "n": 15
+    },
+    {
+     "src": "files/slides/semio-cv-intro/16.jpg",
+     "lec": "Cardiovascular semiology: introduction",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Indicate the correct statements about cyanosis:",
@@ -20120,6 +20144,11 @@ SINA.lectures["semio-cv-intro"] = {
      "src": "files/slides/semio-cv-intro/12.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 12
+    },
+    {
+     "src": "files/slides/semio-cv-intro/13.jpg",
+     "lec": "Cardiovascular semiology: introduction",
+     "n": 13
     }
    ]
   },
@@ -21268,6 +21297,11 @@ SINA.lectures["semio-cv-lhf"] = {
      "src": "files/slides/semio-cv-lhf/23.jpg",
      "lec": "Left heart failure",
      "n": 23
+    },
+    {
+     "src": "files/slides/semio-cv-lhf/24.jpg",
+     "lec": "Left heart failure",
+     "n": 24
     }
    ],
    "refs": [
@@ -22922,10 +22956,10 @@ SINA.lectures["semio-cv-lhf"] = {
    "multi": true,
    "why": "On the left, blood backs up into the pulmonary veins and fluid leaks into the lungs: dyspnoea, orthopnoea, paroxysmal nocturnal dyspnoea, frothy sputum and crackles. Distended jugular veins and a large liver come from systemic venous congestion, which means the right heart is failing too.",
    "notes": [
-    "Hepatomegaly is also systemic venous congestion from right heart failure.",
+    "Hepatomegaly comes from systemic venous congestion, a sign of right heart failure taught in the right heart failure lecture.",
     "",
     "",
-    "Jugular distension is systemic venous congestion, a right heart sign.",
+    "Jugular distension comes from systemic venous congestion, a sign of right heart failure taught in the right heart failure lecture.",
     ""
    ],
    "miss": [
@@ -22966,7 +23000,29 @@ SINA.lectures["semio-cv-lhf"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-lhf/23.jpg",
+     "lec": "Left heart failure",
+     "n": 23
+    },
+    {
+     "src": "files/slides/semio-cv-lhf/24.jpg",
+     "lec": "Left heart failure",
+     "n": 24
+    },
+    {
+     "src": "files/slides/semio-cv-rhf/15.jpg",
+     "lec": "Right heart failure",
+     "n": 15
+    },
+    {
+     "src": "files/slides/semio-cv-rhf/17.jpg",
+     "lec": "Right heart failure",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "A 34-year-old woman had a flu-like illness 3 weeks ago and is now breathless on exertion. She has no hypertension. Echocardiography shows a dilated left ventricle with thin walls and an ejection fraction of 32%. Which cause fits this ventricle?",
@@ -26197,7 +26253,7 @@ SINA.lectures["semio-cv-angina"] = {
     "",
     "The lecture describes ST-segment depression or elevation during attacks, so that is when the ECG shows the change.",
     "",
-    "The stress test, angiography and the name cardiac syndrome X are all on the slide."
+    "The stress test, angiography and the name cardiac syndrome X are all on the slides."
    ],
    "miss": [
     null,
@@ -26211,7 +26267,29 @@ SINA.lectures["semio-cv-angina"] = {
     "microvascular angina - cardiac syndrome X"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-angina/15.jpg",
+     "lec": "Angina pectoris",
+     "n": 15
+    },
+    {
+     "src": "files/slides/semio-cv-angina/16.jpg",
+     "lec": "Angina pectoris",
+     "n": 16
+    },
+    {
+     "src": "files/slides/semio-cv-angina/17.jpg",
+     "lec": "Angina pectoris",
+     "n": 17
+    },
+    {
+     "src": "files/slides/semio-cv-angina/20.jpg",
+     "lec": "Angina pectoris",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "During an angina attack, which drug on the lecture's list is taken under the tongue?",
@@ -27586,9 +27664,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/02.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/16.jpg",
      "lec": "Arrhythmias",
-     "n": 2
+     "n": 16
     },
     {
      "src": "files/slides/semio-cv-arrhythmia/27.jpg",
@@ -27774,7 +27852,14 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     "Virchow's triad"
    ],
    "level": "recall",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-arrhythmia/23.jpg",
+     "lec": "Arrhythmias",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "In the lecture's cycle of atrial fibrillation and stroke, the items listed under Management are:",
@@ -28246,7 +28331,19 @@ SINA.lectures["semio-cv-arrhythmia"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-arrhythmia/16.jpg",
+     "lec": "Arrhythmias",
+     "n": 16
+    },
+    {
+     "src": "files/slides/semio-cv-arrhythmia/26.jpg",
+     "lec": "Arrhythmias",
+     "n": 26
+    }
+   ]
   }
  ],
  "highYield": [
@@ -35761,7 +35858,14 @@ SINA.lectures["semio-gi-exam"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-exam/08.jpg",
+     "lec": "Digestive physical examination",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Ultrasound shows a liver of 17 cm in a 58-year-old, yet a student palpating under the right ribs felt no edge. He pressed with a flat hand while the patient breathed out slowly and held his breath at the end. What should the student change?",
@@ -40289,13 +40393,13 @@ SINA.lectures["semio-gi-hepatomegaly"] = {
     3
    ],
    "multi": true,
-   "why": "A span over 12 cm is a hepatomegaly. Cholestasis and storage disease share one row of the table: diffuse enlargement, firm or soft, a regular border, a smooth surface and no pain. The cardiac liver looks the same on palpation but is painful. An abscess gives a localized enlargement with intense pain, and cirrhosis a hard liver with a sharp, irregular border and a nodular surface.",
+   "why": "A span over 12 cm is a hepatomegaly. Cholestasis and storage disease share one row of the table: diffuse enlargement, firm or soft, a regular border, a smooth surface and no pain. The cardiac liver looks the same on palpation but is painful. An abscess gives a localized enlargement with intense pain, and cirrhosis a firm or hard liver with a sharp, irregular border and a nodular surface.",
    "notes": [
     "A congested cardiac liver is also diffuse, regular and smooth, but it is painful.",
     "",
     "An abscess is a localized, intensely painful enlargement.",
     "",
-    "A cirrhotic liver is hard, with a sharp irregular border and a nodular surface."
+    "A cirrhotic liver is firm or hard, with a sharp, irregular border and a nodular surface, not a regular, smooth one."
    ],
    "miss": [
     "cardiac-painless",
@@ -40341,6 +40445,11 @@ SINA.lectures["semio-gi-hepatomegaly"] = {
      "src": "files/slides/semio-gi-hepatomegaly/23.jpg",
      "lec": "Hepatomegaly",
      "n": 23
+    },
+    {
+     "src": "files/slides/semio-gi-hepatomegaly/16.jpg",
+     "lec": "Hepatomegaly",
+     "n": 16
     }
    ]
   },
@@ -42139,7 +42248,7 @@ SINA.lectures["semio-gi-constipation"] = {
     "Polyps and strictures are seen at colonoscopy; manometry measures pressures in the anal sphincter and rectum.",
     "",
     "Sphincter and rectal pressures are measured by anorectal manometry, not by colonoscopy.",
-    "An obstruction or tumour is looked for by CT scan or MRI; a transit study measures the speed of colonic transit."
+    "An obstruction or tumour is looked for by CT scan or MRI. Colonic transit studies are functional tests, used when a primary constipation is suspected."
    ],
    "miss": [
     "manometry-polyps",
@@ -46463,7 +46572,7 @@ SINA.lectures["semio-gi-vomiting"] = {
     "",
     "Reflux is also without nausea, but the lecture defines it as backward flow into the oesophagus; repeated return of food into the mouth is rumination.",
     "Gastroparesis gives true vomiting of undigested food, with nausea and effort.",
-    "Psychogenic vomiting is true vomiting, with effort, during meals; hers is effortless and without nausea.",
+    "Psychogenic vomiting is still vomiting, a forceful expulsion usually preceded by nausea. Hers comes back without effort or nausea, again and again, which the lecture defines as rumination.",
     "Bulimia involves induced vomiting; this food comes back without effort and is chewed again."
    ],
    "miss": [
@@ -46508,7 +46617,24 @@ SINA.lectures["semio-gi-vomiting"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-vomiting/05.jpg",
+     "lec": "Nausea and vomiting",
+     "n": 5
+    },
+    {
+     "src": "files/slides/semio-gi-vomiting/23.jpg",
+     "lec": "Nausea and vomiting",
+     "n": 23
+    },
+    {
+     "src": "files/slides/semio-gi-vomiting/32.jpg",
+     "lec": "Nausea and vomiting",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "A 66-year-old diabetic smoker has vomited three times in the last hour. He is pale and sweating, with a pulse of 104 and a vague upper abdominal discomfort. His abdomen is soft and not tender, with normal bowel sounds. Which test must come first?",
@@ -47187,7 +47313,19 @@ SINA.lectures["semio-gi-dysentery"] = {
       "level": "understanding"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-dysentery/04.jpg",
+     "lec": "Dysentery",
+     "n": 4
+    },
+    {
+     "src": "files/slides/semio-gi-dysentery/20.jpg",
+     "lec": "Dysentery",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Evaluation of a dysenteric syndrome requires:",
@@ -47223,7 +47361,19 @@ SINA.lectures["semio-gi-dysentery"] = {
     "dysentery - essential evaluation"
    ],
    "level": "recall",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-dysentery/20.jpg",
+     "lec": "Dysentery",
+     "n": 20
+    },
+    {
+     "src": "files/slides/semio-gi-dysentery/17.jpg",
+     "lec": "Dysentery",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "In dysentery, the abdominal cramps often focus on the:",
@@ -47853,7 +48003,19 @@ SINA.lectures["semio-gi-dysentery"] = {
     "dysentery - radiation colitis"
    ],
    "level": "vignette",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-dysentery/18.jpg",
+     "lec": "Dysentery",
+     "n": 18
+    },
+    {
+     "src": "files/slides/semio-gi-dysentery/05.jpg",
+     "lec": "Dysentery",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "A 32-year-old man develops fever and frequent evacuations of mucus and blood with tenesmus two days after a wedding meal. Three other guests have the same symptoms. Which cause does this history point to?",
@@ -49976,7 +50138,7 @@ SINA.lectures["semio-endo-thyroid"] = {
     "Bowel habit is not changed at all",
     "Profuse watery diarrhoea is the rule",
     "Constipation is typical, from a slowed gut transit",
-    "Soft stools are frequent; diarrhoea is rare"
+    "Soft stools are frequent but diarrhoea is rare"
    ],
    "answer": 3,
    "why": "Thyroid hormones stimulate gut motility: stools are frequently soft, but true diarrhoea is rare.",
@@ -57485,7 +57647,7 @@ SINA.lectures["semio-endo-adrenal"] = {
    "answer": 2,
    "why": "Both adrenals fail, so cortisol and aldosterone are low; the intact pituitary raises ACTH, causing hyperpigmentation.",
    "notes": [
-    "Low ACTH with high cortisol is ACTH-independent Cushing.",
+    "Cortisol is high, the opposite of adrenal failure. Beyond the course, low ACTH with high cortisol points to ACTH-independent Cushing.",
     "High ACTH with high cortisol is ACTH-dependent Cushing.",
     "",
     "This is the secondary, pituitary pattern."
@@ -58004,6 +58166,11 @@ SINA.lectures["semio-endo-adrenal"] = {
      "src": "files/slides/semio-endo-adrenal/p69.jpg",
      "lec": "Adrenal semiology",
      "n": 69
+    },
+    {
+     "src": "files/slides/semio-endo-adrenal/p13.jpg",
+     "lec": "Adrenal semiology",
+     "n": 13
     }
    ],
    "q": "Imaging of an aldosterone-producing adenoma:",
@@ -58024,7 +58191,7 @@ SINA.lectures["semio-endo-adrenal"] = {
    "notes": [
     "",
     "",
-    "Ultrasound misses adrenal tumours under 5 cm.",
+    "Ultrasound has bad resolution and only detects adrenal tumours over 5 cm, so it misses a 1 to 3 cm adenoma. CT shows it as a hypodense mass of 1 to 3 cm.",
     "",
     "An aldosterone adenoma is shown by iodocholesterol, not by MIBG scintigraphy."
    ],
@@ -59997,7 +60164,24 @@ SINA.lectures["semio-gi-diarrhoea"] = {
     "chronic diarrhoea - second-line tests"
    ],
    "level": "vignette",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-diarrhoea/16.jpg",
+     "lec": "Diarrhoea",
+     "n": 16
+    },
+    {
+     "src": "files/slides/semio-gi-diarrhoea/18.jpg",
+     "lec": "Diarrhoea",
+     "n": 18
+    },
+    {
+     "src": "files/slides/semio-gi-diarrhoea/20.jpg",
+     "lec": "Diarrhoea",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Malabsorption diarrhoea:",
@@ -60391,18 +60575,18 @@ SINA.lectures["semio-gi-diarrhoea"] = {
    "q": "Which element is at the arrow?",
    "target": "chron",
    "options": [
-    "Osmotic diarrhoea",
-    "Prolonged diarrhoea",
-    "Chronic diarrhoea",
-    "Malabsorptive diarrhoea"
+    "Osmotic: stops with fasting",
+    "Prolonged 2 to 4 weeks",
+    "Chronic > 4 weeks: find the mechanism",
+    "Malabsorptive: greasy stools"
    ],
    "answer": 2,
-   "why": "The arrow points to: Chronic diarrhoea. Over 4 weeks; identify the mechanism.",
+   "why": "The arrow points to: Chronic diarrhoea, over 4 weeks. The next step is to find the mechanism.",
    "notes": [
-    "The osmotic box, stops with fasting, is at the far left of the bottom row.",
-    "The prolonged box, 2 to 4 weeks, is in the centre of the middle row, just below the definition.",
+    "Osmotic diarrhoea, which stops with fasting, is one of the mechanisms in the bottom row.",
+    "Prolonged diarrhoea, 2 to 4 weeks, is the middle box of the duration row. The marked box comes after it, beyond 4 weeks.",
     "",
-    "The malabsorptive box, greasy stools, is second from the right in the bottom row."
+    "Malabsorptive diarrhoea, with greasy stools, is one of the mechanisms in the bottom row."
    ],
    "miss": [
     "diagram-chron-as-osm",
@@ -60759,7 +60943,7 @@ SINA.lectures["semio-gi-diarrhoea"] = {
    "notes": [
     "",
     "",
-    "A chronic malabsorption needs the staged chronic work-up; stool parasitology is only one second-line test.",
+    "A chronic diarrhoea needs the staged work-up: first-line blood tests, second-line targeted tests and endoscopy. A stool culture alone is not enough.",
     "Gastroscopy with duodenal biopsies is the endoscopy that looks for coeliac disease.",
     ""
    ],
@@ -60801,7 +60985,19 @@ SINA.lectures["semio-gi-diarrhoea"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-diarrhoea/15.jpg",
+     "lec": "Diarrhoea",
+     "n": 15
+    },
+    {
+     "src": "files/slides/semio-gi-diarrhoea/16.jpg",
+     "lec": "Diarrhoea",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Regarding the definition and classification of diarrhoea, which statements are true?",
@@ -61977,6 +62173,16 @@ SINA.lectures["semio-gi-dysphagia"] = {
      "src": "files/slides/semio-gi-dysphagia/15.jpg",
      "lec": "Dysphagia",
      "n": 15
+    },
+    {
+     "src": "files/slides/semio-gi-dysphagia/14.jpg",
+     "lec": "Dysphagia",
+     "n": 14
+    },
+    {
+     "src": "files/slides/semio-gi-dysphagia/16.jpg",
+     "lec": "Dysphagia",
+     "n": 16
     }
    ],
    "multi": true
@@ -62697,7 +62903,7 @@ SINA.lectures["semio-gi-dysphagia"] = {
     "A barium swallow, which can also take biopsies",
     "Laryngoscopy, to look at the pharynx",
     "Upper GI endoscopy with biopsies, to exclude a cancer",
-    "Treat it as a peptic stricture, which the long reflux history makes certain",
+    "A proton pump inhibitor for a peptic stricture, with review in 3 months",
     "Oesophageal manometry, to look for achalasia"
    ],
    "answer": 2,
@@ -62706,7 +62912,7 @@ SINA.lectures["semio-gi-dysphagia"] = {
     "A barium swallow shows motility and diverticula but cannot take biopsies.",
     "Laryngoscopy looks for oropharyngeal and laryngeal disease; his food sticks behind the sternum.",
     "",
-    "The picture fits a peptic stricture, but only endoscopy with biopsy can exclude a cancer, and reflux is a risk factor for cancer too.",
+    "Treating without a scope skips the key step: progressive dysphagia in an adult is investigated for cancer until proven otherwise, and only endoscopy with biopsies can exclude it.",
     "Manometry is for motor disorders; dysphagia to solids only, constant and progressive, is a mechanical pattern."
    ],
    "miss": [
@@ -62751,7 +62957,29 @@ SINA.lectures["semio-gi-dysphagia"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-dysphagia/03.jpg",
+     "lec": "Dysphagia",
+     "n": 3
+    },
+    {
+     "src": "files/slides/semio-gi-dysphagia/13.jpg",
+     "lec": "Dysphagia",
+     "n": 13
+    },
+    {
+     "src": "files/slides/semio-gi-dysphagia/15.jpg",
+     "lec": "Dysphagia",
+     "n": 15
+    },
+    {
+     "src": "files/slides/semio-gi-dysphagia/22.jpg",
+     "lec": "Dysphagia",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "A 46-year-old woman has had difficulty swallowing for 2 months, which comes and goes. Which findings in her history or tests call for urgent referral?",
@@ -68161,7 +68389,14 @@ SINA.lectures["semio-gi-bleeding"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-bleeding/20.jpg",
+     "lec": "Gastrointestinal bleeding",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Regarding the clinical presentations of GI bleeding, which statements are true?",
@@ -77780,12 +78015,17 @@ SINA.lectures["semio-endo-parathyroid"] = {
      "src": "files/slides/semio-endo-parathyroid/19.jpg",
      "lec": "Parathyroid semiology",
      "n": 19
+    },
+    {
+     "src": "files/slides/semio-endo-parathyroid/07.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 7
     }
    ],
    "q": "Localization studies in primary hyperparathyroidism:",
    "options": [
     "Cervical CT looks for an ectopic mediastinal gland",
-    "MRI is the first-line test in every patient",
+    "MRI is the first-line localisation test",
     "Cervical ultrasound shows an oval, hypoechoic mass behind the thyroid",
     "They make the positive diagnosis of the disease",
     "99mTc-sestamibi scintigraphy can visualise an ectopic adenoma"
@@ -77799,7 +78039,7 @@ SINA.lectures["semio-endo-parathyroid"] = {
    "why": "The diagnosis is biological; localization studies then find the gland: cervical ultrasound shows an oval, anechoic or hypoechoic mass posterior to the thyroid, cervical CT looks for an ectopic mediastinal site, MRI is for difficult cases, and 99mTc-sestamibi (methoxy-isobutyl-isonitrile) scintigraphy visualises an ectopic adenoma.",
    "notes": [
     "",
-    "MRI is kept for difficult cases, not used first in everyone.",
+    "MRI is kept for difficult cases. It is not the first-line localisation test.",
     "",
     "The diagnosis rests on laboratory tests, calcium and PTH; imaging only localises the gland.",
     ""
@@ -78026,6 +78266,16 @@ SINA.lectures["semio-endo-parathyroid"] = {
      "src": "files/slides/semio-endo-parathyroid/21.jpg",
      "lec": "Parathyroid semiology",
      "n": 21
+    },
+    {
+     "src": "files/slides/semio-endo-parathyroid/16.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 16
+    },
+    {
+     "src": "files/slides/semio-endo-parathyroid/20.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 20
     }
    ],
    "q": "A 72-year-old man on haemodialysis for 15 years has calcium 10.2 mg/dl, PTH 1800 pg/ml and phosphorus 5.3 mg/dl. Which findings argue for secondary rather than primary hyperparathyroidism?",
@@ -80055,23 +80305,23 @@ SINA.lectures["semio-endo-lipids"] = {
    ],
    "q": "In a patient without cardiovascular risk factors, which lipid panel is normal?",
    "options": [
-    "LDL-C 1.80, TG 1.20, HDL-C 0.50 g/L",
-    "LDL-C 1.40, TG 1.20, HDL-C 0.30 g/L",
-    "LDL-C 1.40, TG 2.10, HDL-C 0.50 g/L",
-    "LDL-C 1.40, TG 1.20, HDL-C 0.50 g/L"
+    "LDL-C 1.80, TG 1.20, HDL-C 0.30 g/L",
+    "LDL-C 1.40, TG 2.10, HDL-C 0.45 g/L",
+    "LDL-C 1.55, TG 1.40, HDL-C 0.35 g/L",
+    "LDL-C 1.50, TG 1.30, HDL-C 0.55 g/L"
    ],
    "answer": 3,
-   "why": "Without cardiovascular risk factors the panel is normal if LDL-C is below 1.60 g/L, triglycerides below 1.50 g/L and HDL-C above 0.40 g/L. With risk factors, the LDL-C target depends on the risk level.",
+   "why": "Without cardiovascular risk factors the panel is normal if LDL-C is below 1.60 g/L, triglycerides below 1.50 g/L and HDL-C above 0.40 g/L. Only the last panel meets all three. With risk factors, the LDL-C target depends on the risk level. The coloured table on the same slide uses other bands, but for a patient without risk factors the slide's rule is the one in the text.",
    "notes": [
-    "LDL-C 1.80 g/L is above the 1.60 g/L limit.",
-    "HDL-C 0.30 g/L is below the 0.40 g/L limit.",
+    "LDL-C 1.80 g/L is above the 1.60 g/L limit, and HDL-C 0.30 g/L is below the 0.40 g/L limit.",
     "Triglycerides 2.10 g/L are above the 1.50 g/L limit.",
+    "HDL-C 0.35 g/L is below the 0.40 g/L limit.",
     ""
    ],
    "miss": [
     "normal-ldl-limit",
-    "normal-hdl-limit",
     "normal-tg-limit",
+    "normal-hdl-limit",
     null
    ],
    "tags": [
@@ -80080,7 +80330,7 @@ SINA.lectures["semio-endo-lipids"] = {
    "level": "application",
    "sec": "s4",
    "followUps": {
-    "1": [
+    "2": [
      {
       "q": "On the lecture's lipid targets table, HDL-C is in the high-risk band below:",
       "options": [
@@ -80453,6 +80703,11 @@ SINA.lectures["semio-endo-lipids"] = {
      "src": "files/slides/semio-endo-lipids/27.jpg",
      "lec": "Dyslipidaemia and hyperuricaemia semiology",
      "n": 27
+    },
+    {
+     "src": "files/slides/semio-endo-lipids/25.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 25
     }
    ],
    "q": "Risk factors for hyperuricaemia:",
@@ -83900,7 +84155,7 @@ SINA.lectures["semio-gi-ascites"] = {
     "Haemorrhagic fluid suggests neoplasia",
     "Cloudy fluid indicates infection",
     "Milky fluid indicates a lymphatic origin",
-    "Citrine fluid excludes peritoneal carcinomatosis"
+    "Citrine fluid indicates a benign cause"
    ],
    "answers": [
     0,
@@ -83925,7 +84180,7 @@ SINA.lectures["semio-gi-ascites"] = {
     "",
     "",
     "",
-    "Carcinomatosis gives citrine or haemorrhagic fluid, so a citrine fluid does not exclude it."
+    "Carcinomatosis gives citrine or haemorrhagic fluid, so a citrine fluid does not point to a benign cause."
    ],
    "miss": [
     null,

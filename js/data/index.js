@@ -182,7 +182,7 @@ SINA.subjects = [
         { id: "fa-case-brain-abscess", title: "Interactive case: brain abscess and raised intracranial pressure" }
       ]}
     ] },
-  { id: "pathanat", name: "Pathological Anatomy", semester: "S4", status: "live",
+  { id: "pathanat", name: "Pathological Anatomy", semester: "S4", status: "later",
     blurb: "Cell injury, inflammation, vasculopathy, oncology.",
     groups: [
       { name: "General pathology", items: [
@@ -224,7 +224,7 @@ SINA.subjects = [
         { id: "history-art-medicine", title: "Art and medicine: observation, storytelling and emotional intelligence" }
       ]}
     ]},
-  { id: "parasito", name: "Parasitology and Mycology", semester: "S4", status: "live",
+  { id: "parasito", name: "Parasitology and Mycology", semester: "S4", status: "later",
     blurb: "Protozoa, helminths and medical mycology.",
     groups: [
       { name: "General parasitology", items: [
@@ -254,7 +254,7 @@ SINA.subjects = [
         { id: "parasito-pneumocystosis", title: "Pneumocystosis" }
       ]}
     ]},
-  { id: "infectious", name: "Infectious Diseases", semester: "S4", status: "live",
+  { id: "infectious", name: "Infectious Diseases", semester: "S4", status: "later",
     blurb: "Anti-infectives, HIV, meningitis, zoonoses, prolonged fever.",
     groups: [
       { name: "Anti-infective therapy", items: [
@@ -278,7 +278,7 @@ SINA.subjects = [
         { id: "infect-prolonged-fever", title: "Prolonged fever (fever of unknown origin)" }
       ]}
     ]},
-  { id: "pharma", name: "Pharmacology", semester: "S4", status: "live",
+  { id: "pharma", name: "Pharmacology", semester: "S4", status: "later",
     blurb: "Pharmacodynamics, metabolism, interactions, trials, safety, asthma drugs.",
     groups: [
       { name: "General pharmacology", items: [
@@ -292,7 +292,7 @@ SINA.subjects = [
         { id: "pharma-asthma", title: "Drugs for asthma and COPD" }
       ]}
     ]},
-  { id: "toxico", name: "Toxicology", semester: "S4", status: "live",
+  { id: "toxico", name: "Toxicology", semester: "S4", status: "later",
     blurb: "Toxicants, toxicokinetics, preclinical testing, systemic toxicity.",
     groups: [
       { name: "Toxicology", items: [

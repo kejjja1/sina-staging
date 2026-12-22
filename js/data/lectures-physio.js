@@ -2745,11 +2745,11 @@ SINA.lectures["physio-neurons"] = {
   {
    "q": "A toxin removes the inactivation gate of voltage-gated Na⁺ channels but leaves activation intact. The most likely effect on the action potential is",
    "options": [
-    "A prolonged depolarization, because Na⁺ keeps entering",
+    "A prolonged depolarization",
     "A more negative resting potential",
     "Loss of the rising phase",
     "A faster repolarization",
-    "A larger afterhyperpolarization only"
+    "A larger afterhyperpolarization"
    ],
    "answer": 0,
    "why": "Voltage-gated Na⁺ channels open rapidly at threshold and are shut by a separate inactivation gate. Without that gate Na⁺ keeps entering after the peak and opposes the K⁺ exit that repolarizes the membrane, so it stays depolarized.",
@@ -9240,7 +9240,7 @@ SINA.lectures["physio-muscle-2"] = {
     "Voltage-gated Ca2+ channel"
    ],
    "answer": 1,
-   "why": "The arrow points to the ACh vesicles; each holds a fixed amount of ACh, about 1000 molecules, and one vesicle gives an mEPP of about 0.5 mV.",
+   "why": "The arrow points to the ACh vesicles. Each holds a fixed quantum of ACh, about 1000 molecules by the lecture's figure, and one vesicle gives an mEPP of about 0.5 mV.",
    "notes": [
     "Not at the arrow; the T-tubule is the infolding of the sarcolemma that carries the action potential and holds the DHP receptors.",
     "",
@@ -9258,6 +9258,18 @@ SINA.lectures["physio-muscle-2"] = {
    ],
    "level": "recall",
    "sec": "nmj",
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-2/06.jpg",
+     "lec": "Muscle physiology, part II",
+     "n": 53
+    },
+    {
+     "src": "files/slides/physio-muscle-2/10.jpg",
+     "lec": "Muscle physiology, part II",
+     "n": 57
+    }
+   ],
    "followUps": {}
   },
   {
@@ -10516,6 +10528,11 @@ SINA.lectures["physio-pain"] = {
      "src": "files/slides/physio-pain/07.jpg",
      "lec": "Physiology of pain",
      "n": 7
+    },
+    {
+     "src": "files/slides/physio-pain/09.jpg",
+     "lec": "Physiology of pain",
+     "n": 9
     },
     {
      "src": "files/slides/physio-pain/23.jpg",
@@ -14107,11 +14124,6 @@ SINA.lectures["physio-stress"] = {
    "sec": "chronic",
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/11.jpg",
-     "lec": "Physiology of stress",
-     "n": 11
-    },
-    {
      "src": "files/slides/physio-stress/27.jpg",
      "lec": "Physiology of stress, 2025-2026 slides",
      "n": 27
@@ -15711,7 +15723,7 @@ SINA.lectures["physio-vision"] = {
     "One tenth"
    ],
    "answer": 2,
-   "why": "Two thirds of the eye's refractive power is in the cornea, at the air-cornea interface. The lens, about 20 dioptres, supplies the remaining third, but its power can change.",
+   "why": "Two thirds of the eye's refractive power is in the cornea, at the air-cornea interface. The lens supplies the remaining third, and its power can change. Beyond the course, the lens is usually given about 20 dioptres.",
    "notes": [
     "One third is the lens's share; the cornea holds two thirds.",
     "The cornea holds two thirds, not three quarters; the lens supplies the remaining third.",
@@ -17201,6 +17213,11 @@ SINA.lectures["physio-vision"] = {
      "src": "files/slides/physio-vision-26/15.jpg",
      "lec": "Physiology of vision",
      "n": 15
+    },
+    {
+     "src": "files/slides/physio-vision/09.jpg",
+     "lec": "Physiology of vision, 2025-2026 slides",
+     "n": 9
     }
    ]
   },
@@ -23237,6 +23254,11 @@ SINA.lectures["physio-renal-gfr"] = {
      "src": "files/slides/physio-renal-gfr/22.jpg",
      "lec": "Renal physiology 3",
      "n": 22
+    },
+    {
+     "src": "files/slides/physio-renal-gfr/21.jpg",
+     "lec": "Renal physiology 3",
+     "n": 21
     }
    ],
    "refs": [
@@ -25548,7 +25570,7 @@ SINA.lectures["physio-chemical"] = {
     "Neurotransmitter release"
    ],
    "answer": 0,
-   "why": "The arrow points to: Postsynaptic potential. A graded potential of about ±10 mV: EPSP (depolarizing) or IPSP (hyperpolarizing).",
+   "why": "The arrow points to the postsynaptic potential, a graded potential. An EPSP depolarizes the membrane and an IPSP hyperpolarizes it. The lecture gives about ±10 mV for each.",
    "notes": [
     "",
     "Calcium entry is step 2: voltage-gated Ca²⁺ channels in the terminal open.",
@@ -25566,6 +25588,18 @@ SINA.lectures["physio-chemical"] = {
    ],
    "level": "recall",
    "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio-chemical/20.jpg",
+     "lec": "Synapses and chemical communication",
+     "n": 20
+    },
+    {
+     "src": "files/slides/physio-chemical/23.jpg",
+     "lec": "Synapses and chemical communication",
+     "n": 23
+    }
+   ],
    "followUps": {}
   },
   {
@@ -25748,7 +25782,7 @@ SINA.lectures["physio-chemical"] = {
    }
   },
   {
-   "q": "After a partial nerve injury, only a few of the pressure receptors in a patch of a 35-year-old man's palm still connect to his CNS. A firm press on the patch now feels like a light one, but he still feels it as pressure. Which statements explain this?",
+   "q": "After a partial nerve injury, only a few of the pressure receptors in a patch of a 35-year-old man's palm still connect to his CNS. A firm press on the patch now feels like a light one, but he still feels it as pressure. Which statements about his case are right?",
    "options": [
     "Each surviving fibre still fires action potentials of normal size",
     "He still feels pressure because the signal reaches the same pathway and cortical area",
@@ -27233,7 +27267,7 @@ SINA.lectures["physio-muscle-1"] = {
     3
    ],
    "multi": true,
-   "why": "Opening and closing of the nucleotide-binding site rotates the neck, the regulatory domain, about the converter domain. Sub-nanometre rearrangements at the active site are amplified to a 5 to 10 nm displacement at the end of the lever arm. The tail is a coiled coil of two alpha helices.",
+   "why": "Slide 14 labels the neck region as the lever arm, next to the converter domain of the catalytic head. The lecture's next slide on the swinging lever arm, which is not in the site's slide set, adds the rest: opening and closing of the nucleotide binding site rotates the neck, the regulatory domain, about a fulcrum, the converter domain, and sub-nanometre rearrangements at the active site are geared up to a 5 to 10 nm displacement at the end of the lever arm. The tail is a coiled coil of two alpha helices, as slide 14 shows.",
    "notes": [
     "The neck rotates about the converter domain, not the actin-binding domain.",
     "The tail is a coiled coil of two alpha helices; the swing happens in the neck.",
@@ -27598,7 +27632,7 @@ SINA.lectures["physio-muscle-1"] = {
     "Whole muscle"
    ],
    "answer": 2,
-   "why": "The arrow points to: Sarcomere. The functional unit, from one Z disc to the next; it shortens during contraction.",
+   "why": "The arrow points to the sarcomere, the functional unit from one Z disc to the next. It shortens during contraction.",
    "notes": [
     "Not at the arrow; the thick filament is the myosin filament, about 16 nm wide.",
     "Not at the arrow; a muscle fibre is one multinucleate muscle cell.",
@@ -29748,7 +29782,7 @@ SINA.lectures["physio-renal-intro"] = {
    "followUps": {}
   },
   {
-   "q": "Which labelled structure does the arrow show?",
+   "q": "Which element is at the arrow?",
    "target": "bla",
    "options": [
     "Bladder",
@@ -31365,6 +31399,11 @@ SINA.lectures["physio-renal-nephron"] = {
      "src": "files/slides/physio-renal-nephron/23.jpg",
      "lec": "Renal physiology 2",
      "n": 23
+    },
+    {
+     "src": "files/slides/physio-renal-nephron/22.jpg",
+     "lec": "Renal physiology 2",
+     "n": 22
     },
     {
      "src": "files/slides/physio-renal-nephron/05.jpg",
@@ -35489,7 +35528,7 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s4"
   },
   {
-   "q": "Name the part the arrow marks.",
+   "q": "Which element is at the arrow?",
    "target": "gra",
    "options": [
     "Saltier interstitium",
@@ -35503,7 +35542,7 @@ SINA.lectures["physio-renal-reabs"] = {
     "",
     "Not at the arrow; the ascending limb actively pumps NaCl out and is impermeable to water.",
     "Not at the arrow; the descending limb loses water by osmosis; it is impermeable to ions.",
-    "Not at the arrow; deep in the medulla the gradient reaches about 1 200–1 400 mOsm."
+    "Not at the arrow. Deep in the medulla the gradient reaches about 1 200 to 1 400 mOsm."
    ],
    "miss": [
     null,
@@ -35576,7 +35615,7 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s4"
   },
   {
-   "q": "Identify the box marked by the arrow.",
+   "q": "Which element is at the arrow?",
    "target": "top",
    "options": [
     "Saltier interstitium",
@@ -38931,9 +38970,9 @@ SINA.lectures["physio-bioen-intro"] = {
     "Provide no energy and stimulate appetite"
    ],
    "answer": 1,
-   "why": "Sugar and alcohol are 'empty' calories: they provide few nutrients and suppress appetite. Alcohol gives 7 kcal/g; sugar, a carbohydrate, gives 4 kcal/g. The slide's '7 kcal/g' after 'sugar and alcohol' applies to alcohol only.",
+   "why": "Sugar and alcohol are 'empty' calories: they provide few nutrients and suppress appetite. This follows the slide. Beyond the course, alcohol is often described as an appetite stimulant. Alcohol gives 7 kcal/g. Sugar, a carbohydrate, gives 4 kcal/g. The slide's '7 kcal/g' after 'sugar and alcohol' applies to alcohol only.",
    "notes": [
-    "Empty calories suppress appetite rather than stimulate it.",
+    "The lecture says empty calories provide few nutrients and suppress appetite, not stimulate it.",
     "",
     "Empty calories provide few nutrients, not many.",
     "They do provide energy: alcohol 7 kcal/g and sugar 4 kcal/g."
@@ -40405,11 +40444,11 @@ SINA.lectures["physio-bioen-regulation"] = {
     "Converted to lactose",
     "Oxidised to extract its energy"
    ],
-   "why": "G6P can be converted to fat or amino acids, polymerised to form glycogen, or oxidised to extract its energy. Lactose is milk sugar, a disaccharide of glucose and galactose taken in from the diet; it is not on the list of G6P fates.",
+   "why": "G6P can be converted to fat or amino acids, polymerised to form glycogen, or oxidised to extract its energy. Lactose is not on the lecture's list. Beyond the course, the lactating mammary gland does make lactose from glucose, partly by way of G6P, which is why the question asks what the lecture says.",
    "notes": [
     "",
     "",
-    "Lactose is milk sugar (glucose + galactose) from the diet, split by lactase; it is not a fate of G6P.",
+    "Lactose is not on the lecture's list of G6P fates, which are fat or amino acids, glycogen and oxidation.",
     ""
    ],
    "miss": [
@@ -43120,7 +43159,7 @@ SINA.lectures["physio-bioen-lipids"] = {
    "followUps": {}
   },
   {
-   "q": "Which particle is labelled on the pathway?",
+   "q": "Which element is at the arrow?",
    "target": "ldl",
    "options": [
     "LDL",
@@ -43338,7 +43377,7 @@ SINA.lectures["physio-bioen-lipids"] = {
     "His cells cannot receive cholesterol, as HDL delivers it to them",
     "His liver makes more bile salts, as it receives less HDL",
     "His low HDL lowers the cholesterol in his arteries, since HDL is a cholesterol carrier in the blood",
-    "His chylomicrons cannot be cleared after a meal"
+    "His blood triglycerides rise sharply, as HDL is their main carrier"
    ],
    "answer": 0,
    "why": "The liver makes empty HDL shells, which pick up cholesterol and phospholipids from tissues and carry them back to the liver, where the excess cholesterol is excreted, partly as bile salts. Without shells, excess cholesterol is not removed from cells and arteries. Delivery to cells is LDL's job, and it still works.",
@@ -43347,14 +43386,14 @@ SINA.lectures["physio-bioen-lipids"] = {
     "Cells receive cholesterol from LDL by receptor-mediated endocytosis; HDL takes the excess away.",
     "Less cholesterol returns to the liver, so less, not more, is turned into bile salts.",
     "High HDL is the beneficial sign, showing cholesterol carried away to the liver; losing it removes that disposal route.",
-    "Lipoprotein lipase clears chylomicrons; HDL plays no part in that pathway, which works normally here."
+    "On the lecture's table HDL is only about 5% triglyceride. Triglycerides travel mainly in chylomicrons and VLDL, and those pathways work normally in him."
    ],
    "miss": [
     null,
     "hdl-delivers",
     "bile-direction",
     "low-hdl-good",
-    "hdl-clears-chylomicrons"
+    "hdl-carries-triglycerides"
    ],
    "tags": [
     "clinical-case",
@@ -43392,6 +43431,11 @@ SINA.lectures["physio-bioen-lipids"] = {
      "src": "files/slides/physio-bioen-lipids/14.jpg",
      "lec": "Bioenergetics 3: lipid metabolism",
      "n": 14
+    },
+    {
+     "src": "files/slides/physio-bioen-lipids/10.jpg",
+     "lec": "Bioenergetics 3: lipid metabolism",
+     "n": 10
     }
    ]
   }
@@ -44046,10 +44090,10 @@ SINA.lectures["physio-bioen-atp"] = {
   {
    "q": "During the light-dependent reactions in a chloroplast, where do protons accumulate, and where is ATP released?",
    "options": [
-    "Protons build up in the thylakoid lumen; ATP is made in the stroma",
-    "Protons build up in the cytoplasm; ATP is made in the thylakoid lumen",
-    "Protons build up in the stroma; ATP is made in the thylakoid lumen",
-    "Protons build up in the intermembrane space; ATP is made in the stroma"
+    "Protons build up in the thylakoid lumen, and ATP is made in the stroma",
+    "Protons build up in the cytoplasm, and ATP is made in the thylakoid lumen",
+    "Protons build up in the stroma, and ATP is made in the thylakoid lumen",
+    "Protons build up in the intermembrane space, and ATP is made in the stroma"
    ],
    "answer": 0,
    "why": "Water splitting and plastoquinone pump H+ into the thylakoid lumen. The H+ flow back through ATP synthase into the chloroplast stroma, where ADP + Pi become ATP: photophosphorylation.",
@@ -45031,6 +45075,13 @@ SINA.lectures["physio-bioen-atp"] = {
    ],
    "level": "application",
    "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-atp/18.jpg",
+     "lec": "Bioenergetics 4",
+     "n": 18
+    }
+   ],
    "followUps": {
     "2": [
      {
@@ -49670,7 +49721,7 @@ SINA.lectures["physio-renal-onsite"] = {
    "why": "Increased blood osmolarity and decreased vascular volume activate the osmoreceptors and baroreceptors, which trigger AVP release and thirst.",
    "notes": [
     "",
-    "Atrial distension releases ANP and BNP.",
+    "Atrial distension signals a full circulation, the opposite of the low vascular volume trigger on the slide. Beyond the course, atrial stretch releases ANP and inhibits vasopressin release.",
     "Dilute blood is the opposite of the osmotic trigger.",
     ""
    ],
@@ -52182,8 +52233,8 @@ SINA.lectures["physio-hearing"] = {
    "multi": true,
    "why": "The ossicular lever and the large eardrum to small oval window ratio recover the energy that would be lost at the air to fluid boundary.",
    "notes": [
-    "Slide 6.",
-    "Slide 5: large eardrum, small oval window.",
+    "",
+    "",
     "Resonance is in the outer ear, a separate boost.",
     "The stapedius damps sound, the opposite.",
     "That is the cochlear battery for transduction."
@@ -53034,10 +53085,10 @@ SINA.lectures["physio-bioen-onsite"] = {
    "multi": true,
    "why": "Revision question 3. Small daily amounts, harmful in excess. Water is a macronutrient, and 'micro' refers to the amount needed, not the size of the molecule.",
    "notes": [
-    "Correct.",
+    "",
     "Water is a macronutrient.",
-    "The name refers to the quantity needed.",
-    "Correct."
+    "'Micro' refers to the small amount needed each day, not to the size of the molecule. The corrected revision slide marks this false.",
+    ""
    ],
    "tags": [
     "nutrients - micronutrients"
@@ -53458,8 +53509,8 @@ SINA.lectures["physio-bioen-onsite"] = {
    "why": "Ghrelin comes from the empty stomach and stops within an hour of eating.",
    "notes": [
     "",
-    "Too long.",
-    "Not on the slide.",
+    "Ghrelin secretion ceases within an hour of eating, not after a week.",
+    "The lecture ties ghrelin to the empty stomach and to meals, not to sleep. It stops within an hour of eating.",
     "That describes leptin rising."
    ],
    "tags": [
@@ -53808,9 +53859,9 @@ SINA.lectures["physio-bioen-onsite"] = {
    "why": "The cytochromes of the electron transport chain are embedded in the inner mitochondrial membrane.",
    "notes": [
     "",
-    "Krebs cycle.",
-    "Glycolysis.",
-    "Not here."
+    "The matrix holds the Krebs cycle. The electron transport chain sits in the inner mitochondrial membrane.",
+    "The cytoplasm is where glycolysis takes place.",
+    "The slide places the cytochromes of the electron transport chain in the inner mitochondrial membrane, not in the cell membrane."
    ],
    "tags": [
     "respiration - location"

@@ -1,6 +1,8 @@
 (function () {
   "use strict";
   var S = window.SINA;
+  /* subjects marked "later" stay listed but closed until their content is checked */
+  (S.subjects || []).forEach(function (x) { if (x.status === "later" && x.groups) { x.laterGroups = x.groups; delete x.groups; } });
   /* past-paper quizzes, picture and flowchart questions and covered-label questions are prepared at build time: build/prep.cjs */
   var app = document.getElementById("app");
 
@@ -311,8 +313,9 @@
       renderModel(box, 0);
     });
     root.querySelectorAll(".load3d").forEach(function (b) {
+      if (b.dataset.wired) return; b.dataset.wired = "1";
       b.addEventListener("click", function () {
-        var f = b.parentNode;
+        var f = b.parentNode; if (!f || !f.dataset) return;
         f.innerHTML = '<iframe title="3D model: ' + esc(f.dataset.title) + '" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen src="https://sketchfab.com/models/' + f.dataset.embed + '/embed?autostart=1&ui_infos=0&ui_ar=0&tracking=0&ui_watermark=0"></iframe>';
       });
     });
@@ -397,7 +400,7 @@
     progSemesters().forEach(function (sem) {
       subj += '<p class="msem">' + esc(T("home.semester", { n: sem.replace(/^S/, "") })) + "</p>";
       progSubjects().filter(function (x) { return x.semester === sem; }).forEach(function (sb) {
-        if (!sb.groups) subj += '<span class="mrow sm soon" aria-disabled="true"><span class="ml">' + esc(sb.name) + '</span><span class="mtag">' + (sb.status === "next" ? "Up next" : "Planned") + "</span></span>";
+        if (!sb.groups) subj += '<span class="mrow sm soon" aria-disabled="true"><span class="ml">' + esc(sb.name) + '</span><span class="mtag">' + (sb.status === "later" ? "After S3 exams" : sb.status === "next" ? "Up next" : "Planned") + "</span></span>";
         else subj += '<a class="mrow sm" href="#/subject/' + sb.id + '"><span class="ml">' + esc(sb.name) + "</span></a>";
       });
     });
@@ -621,11 +624,20 @@
   }
   function isBoxFig(fig) { var ks = Object.keys(fig.parts || {}); return ks.length > 0 && ks.every(function (id) { return /^\s*<rect/.test(fig.parts[id].shape || ""); }); }
   function figQText(q, fig) { if (q.chart && q.chart.ask) return q.chart.ask; return q.target && fig && isBoxFig(fig) && /at the arrow\?$/.test(q.q) ? "Which element belongs in the box marked \u201c?\u201d?" : String(q.q).replace(/\s*\(choose all\)\s*$/i, ""); }
+  function normLbl(x) { return String(Array.isArray(x) ? x.join(" ") : x || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(); }
+  /* word stems (first 4 letters) of a label or option, without small words */
+  function lblStems(x) { return normLbl(x).split(" ").filter(function (w) { return w.length > 2 && ["the", "and", "for", "from", "with", "into", "its"].indexOf(w) < 0; }).map(function (w) { return w.slice(0, 4); }); }
+  /* does this box's label carry at least half the words of any answer option? */
+  function lblMatchesOpt(label, optStems) {
+    var ls = lblStems(label); if (!ls.length) return false;
+    return optStems.some(function (os) { if (!os.length) return false; var hit = os.filter(function (w) { return ls.indexOf(w) > -1; }).length; return hit / os.length >= 0.5; });
+  }
   function figureSVG(fig, cfg) {
     cfg = cfg || {};
     var quiz = cfg.mode === "quiz", uid = cfg.uid || "f";
     /* box diagrams (flowcharts, timelines): in a quiz, show every label except the target, which shows "?" */
     var boxes = quiz && isBoxFig(fig);
+    var optStems = (cfg.options || []).map(lblStems);
     var out = '<svg class="fig-svg' + (quiz ? " quiz" : "") + (isBoxFig(fig) ? " boxfig" : "") + '" viewBox="' + fig.viewBox + '" role="img" aria-label="' + esc(fig.alt || "Schematic diagram") + '">';
     out += fig.base || "";
     Object.keys(fig.parts).forEach(function (id) {
@@ -637,6 +649,8 @@
       Object.keys(fig.parts).forEach(function (id) {
         var pt = fig.parts[id];
         if (boxes && id === cfg.target) { out += '<text class="flbl qmark" x="' + pt.lx + '" y="' + (pt.ly + (Array.isArray(pt.label) && pt.label.length > 1 ? 8 : 0)) + '" text-anchor="' + (pt.anchor || "middle") + '">?</text>'; return; }
+        /* a box whose label is one of the answer options is blanked too, or the one missing label would give the answer away */
+        if (boxes && lblMatchesOpt(pt.label, optStems)) { out += '<text class="flbl qmark dim" x="' + pt.lx + '" y="' + (pt.ly + (Array.isArray(pt.label) && pt.label.length > 1 ? 8 : 0)) + '" text-anchor="' + (pt.anchor || "middle") + '">…</text>'; return; }
         if (!pt.label) return;
         if (pt.lead) out += '<path class="guide" d="M ' + pt.lead.map(function (q) { return q[0] + " " + q[1]; }).join(" L ") + '"/>';
         (Array.isArray(pt.label) ? pt.label : [pt.label]).forEach(function (line, i) {
@@ -940,7 +954,7 @@
       (err ? '<p class="ak-err" role="alert">' + esc(err) + "</p>" : "") + "</div>", "AnKing");
     var f = document.getElementById("akf"), pw = document.getElementById("akpw"); pw.focus();
     f.onsubmit = function (e) {
-      e.preventDefault(); if (!pw.value) return;
+      e.preventDefault(); if (!pw.value) { pw.setCustomValidity("Type the password first."); pw.reportValidity(); pw.oninput = function () { pw.setCustomValidity(""); }; return; }
       f.querySelector("button").disabled = true; f.querySelector("button").textContent = "Checking…";
       akUnlock(pw.value).then(function () { ev("anking-unlock"); (go || akHome)(); }, function () { akLock(base, "Wrong password.", go); });
     };
@@ -1277,6 +1291,7 @@
       var tag, inner, n = totalCount(s), r = s.groups ? readyCount(s) : 0;
       if (s.groups) tag = '<span class="tag live">' + (r === n ? n + " lectures" : r + " of " + n + " ready") + "</span>";
       else if (s.status === "next") tag = '<span class="tag">Up next</span>';
+      else if (s.status === "later") tag = '<span class="tag">After S3 exams</span>';
       else tag = '<span class="tag">Planned</span>';
       inner = '<span><span class="name">' + esc(s.name) + '</span>' + (s.blurb ? '<span class="desc">' + esc(s.blurb) + "</span>" : "") + "</span>" + tag;
       if (s.groups && s.groups.length > 1 && /^(anatomy|physiology|semiology)/i.test(s.name)) {
@@ -1373,7 +1388,7 @@
     var rows = midRows(m), byId = {}, total = 0, done = 0; rows.forEach(function (r) { byId[r.id] = r; total += r.total; done += r.right; });
     var pct = !total ? 0 : done && done < total ? Math.min(99, Math.max(1, Math.round(done / total * 100))) : Math.round(done / total * 100);
     var weak = rows.slice().sort(function (a, b) { return a.cov - b.cov; }).filter(function (r) { return r.cov < 1; })[0];
-    var openList = store.get("sina:revOpen", true), multi = m.groups.filter(function (g) { return g.items.length; }).length > 1;
+    var openList = store.get("sina:revOpen", !(window.matchMedia && matchMedia("(max-width: 700px)").matches)), multi = m.groups.filter(function (g) { return g.items.length; }).length > 1;
     var list = m.groups.map(function (g) {
       if (!g.items.length) return "";
       return (multi ? '<h3 class="rev-g">' + esc(g.name) + "</h3>" : "") + '<ol class="cram-list">' + g.items.map(function (id) {
@@ -1847,7 +1862,9 @@
     p.innerHTML = h;
     function fill(d) { var b = d.querySelector(".acc-body"); if (!b.dataset.done) { b.dataset.done = "1"; render(b, S.lectures[b.dataset.id]); } }
     p.querySelectorAll(".lec-acc").forEach(function (d) { if (d.open) fill(d); d.addEventListener("toggle", function () { if (d.open) fill(d); }); });
-    p.querySelectorAll(".exp button").forEach(function (b) { b.addEventListener("click", function () { p.querySelectorAll(".lec-acc").forEach(function (d) { d.open = b.dataset.x === "1"; }); }); });
+    var expSync = function () { var ds = p.querySelectorAll(".lec-acc"), n = 0; ds.forEach(function (d) { if (d.open) n++; }); p.querySelectorAll(".exp button").forEach(function (x) { x.disabled = x.dataset.x === "1" ? n === ds.length : n === 0; }); };   /* grey out the button that would change nothing */
+    p.querySelectorAll(".exp button").forEach(function (b) { b.addEventListener("click", function () { p.querySelectorAll(".lec-acc").forEach(function (d) { d.open = b.dataset.x === "1"; }); expSync(); }); });
+    p.querySelectorAll(".lec-acc").forEach(function (d) { d.addEventListener("toggle", expSync); }); expSync();
     if (arg) { var t = document.getElementById("acc-" + arg); if (t) setTimeout(function () { t.scrollIntoView({ block: "start" }); }, 30); }
   }
   /* High yield: one lecture at a time. The list is an index of lectures that have notes; opening one shows that
@@ -1931,6 +1948,9 @@
     var lec = S.lectures[id];
     if (!lec) return notFound();
     var sub = subjectById(lec.subject);
+    if (sub && sub.status === "later") {   /* closed subjects open again after the S3 exams */
+      setView('<div class="wrap"><p class="crumbs"><a href="#/">Home</a></p><h1>' + esc(sub.name) + '</h1><p class="lede">This subject opens after the S3 exams, once its lectures are checked against this year\'s course.</p><p><a class="btn" href="#/">Back to home</a></p></div>', sub.name); return;
+    }
     if (MOVED[tab]) { location.replace("#/subject/" + sub.id + "/" + MOVED[tab] + "/" + id); return; }
     tab = tab || "summary";
     if (!TABS.some(function (t) { return t[0] === tab; })) tab = "summary";
@@ -2027,8 +2047,8 @@
     lec.summary.forEach(function (s, i) { h += '<h2 id="sec-' + i + '">' + esc(s.title) + "</h2>" + s.html + sumClipsHTML(s); });
     h += "<h2 id='sec-key'>Key points</h2><ul class='exam-list'>" + lec.exam.map(function (e) { return "<li>" + esc(e) + "</li>"; }).join("") + "</ul>";
     h += (lec.sources && lec.sources.length)
-      ? '<div class="foot"><p>Facts on this page were checked against these references (last check ' + esc(lec.verified) + "). Student flashcard sets were used only as a secondary consistency check.</p><ul class='sources'>" + lec.sources.map(function (s) { return '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + "</a></li>"; }).join("") + "</ul></div>"
-      : '<div class="foot"><p>Built from the lecture slides (last check ' + esc(lec.verified) + "). Outside references will be added with the full version.</p></div>";
+      ? '<div class="foot"><p>Facts on this page were checked against these references' + (lec.verified ? " (last check " + esc(lec.verified) + ")" : "") + ". Student flashcard sets were used only as a secondary consistency check.</p><ul class='sources'>" + lec.sources.map(function (s) { return '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + "</a></li>"; }).join("") + "</ul></div>"
+      : '<div class="foot"><p>Built from the lecture slides' + (lec.verified ? " (last check " + esc(lec.verified) + ")" : "") + ". Outside references will be added with the full version.</p></div>";
     h += "</div>" + revisedHTML(lec.id, true);
     p.innerHTML = h;
     wireRevised(p, lec.id);
@@ -2779,7 +2799,7 @@
       var qfig = q._fig || (lec.visual && lec.visual.figure);
       var qph = q.img ? qimgHTML(q) : q.m3d ? m3dHTML(q) : q.flow ? flowHTML(q, !!done[i]) : q.occ ? occHTML(q, !!done[i]) : q.target ? photoQ(q._lid || lec.id, q.target) : "";
       var pic = qph ? qph : (q.target && qfig)
-        ? '<div class="diagram-box qfig">' + figureSVG(qfig, { mode: "quiz", target: q.target, uid: "q" + i }) + "</div>"
+        ? '<div class="diagram-box qfig">' + figureSVG(qfig, { mode: "quiz", target: q.target, uid: "q" + i, options: q.options }) + "</div>"
         : "";
       p.innerHTML = qbarHTML(i, qs.length, marked, i + 1 < qs.length ? "Next" : "Finish", false, false) + qMenuHTML() + '<p class="qhead">' + (q.src && srcSection(q, lec.id) < 0 ? '<span class="qsrc">' + esc(q.src) + "</span>" : "") + (q._from || q.seen ? '<span class="qfrom">' + esc(q._from || q.seen) + "</span>" : "") + (q._off ? '<span class="qoff">Not on the midterm</span>' : "") + (q.extra ? '<span class="qoff qextra">' + esc(q.extra) + "</span>" : "") + flameHTML(streak, false) + repeatHTML(q) + '</p>' + ecgProgress(done.filter(Boolean).length / qs.length) + caseHTML(q) + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, qfig)) + "</p>" + pic +
         (q._fmt ? '<p class="src">' + (q._fmt === "single" ? "Choose one answer" : "Select all that apply") + "</p>" : "") + q.options.map(function (o, n) { return '<button class="opt" data-n="' + n + '" aria-pressed="false"><span class="letter">' + LET[n].toUpperCase() + "</span><span>" + esc(o) + "</span></button>"; }).join("") + '<div id="fb"></div>' + (multi ? '<div class="qdock"><button class="btn primary" id="chk" type="button" disabled>Check</button></div>' : "");
@@ -3775,7 +3795,7 @@
     var cs = fcCardsOf(lid), m = fcOffMap(), title = lectureTitle(lid) || L.title || lid;
     var rows = cs.map(function (c, i) {
       var off = !!m[lid + "|" + c.id];
-      var face = String(c.q || c.front || c.text || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+      var face = cardPlain(c.q || c.front || c.text || "").replace(/\{\{c\d+::(.*?)(?:::.*?)?\}\}/g, "[$1]").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, "\"").replace(/&#39;/g, "'").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
       return '<li class="fcc-row' + (off ? " off" : "") + '"><span class="fcc-i">' + (i + 1) + '</span><span class="fcc-q">' + esc(face || "(picture card)") + "</span>" +
         '<button type="button" class="pp-tg fcc-sw' + (off ? "" : " on") + '" role="switch" aria-checked="' + (!off) + '" data-card="' + esc(c.id) + '" aria-label="Use this card"></button></li>';
     }).join("");
@@ -4181,8 +4201,9 @@
     function seg(k, opts, cur) { return '<div class="pq-seg" role="group" data-k="' + k + '">' + opts.map(function (o) { return '<button type="button" data-v="' + o[0] + '" aria-pressed="' + (o[0] === String(cur)) + '">' + o[1] + "</button>"; }).join("") + "</div>"; }
     function draw() {
       var x = st(), done = 0, first = 0, rows = "";
+      all.forEach(function (c) { var e = x.vb[c.id]; if (e) { done++; first += e[0]; } });   /* each case once, even a mixed one listed under two subjects */
       subs.forEach(function (sid) {
-        var cs = bySub[sid], d = 0, r = 0; cs.forEach(function (c) { var e = x.vb[c.id]; if (e) { d++; r += e[0]; } }); done += d; first += r;
+        var cs = bySub[sid], d = 0, r = 0; cs.forEach(function (c) { var e = x.vb[c.id]; if (e) { d++; r += e[0]; } });
         rows += '<label class="cb-sub"><input type="checkbox" value="' + sid + '"' + (pick.indexOf(sid) > -1 ? " checked" : "") + '><span class="cb-sn">' + esc((subjectById(sid) || {}).name || sid) + '</span><span class="cb-sm">' + d + " of " + cs.length + " done" + (d ? " · " + Math.round(r / d * 100) + "% right" : "") + "</span></label>";
       });
       var cnt = { unseen: 0, wrong: 0, marked: 0, all: 0 };
@@ -4229,6 +4250,23 @@
     }
     draw();
   }
+  /* case bank tutor block: under the score, the result by subject and a way to start the next block */
+  document.addEventListener("sina:quizend", function (ev) {
+    var d = ev.detail || {}; if (d.lec !== "casebank" || !d.panel) return;
+    var by = {}, order = [];
+    (d.qs || []).forEach(function (q, n) {
+      var c = q.case && (S.vbank || []).filter(function (x) { return x.id === q.case.id; })[0]; if (!c) return;
+      var ok = !!(d.done[n] && d.done[n].ok);
+      vbSubs(c).forEach(function (sid) { if (!by[sid]) { by[sid] = [0, 0]; order.push(sid); } by[sid][1]++; if (ok) by[sid][0]++; });
+    });
+    [].forEach.call(d.panel.querySelectorAll("p"), function (x) { if (/^Best score on this device/.test(x.textContent)) x.remove(); });   /* every block is a new random set */
+    if (!order.length) return;
+    var rows = order.map(function (sid) { var r = by[sid], pc = Math.round(r[0] / r[1] * 100);
+      return '<li><span class="cbr-n">' + esc((subjectById(sid) || {}).name || sid) + '</span><span class="cbr-bar"><i style="width:' + pc + '%"></i></span><span class="cbr-s">' + r[0] + " / " + r[1] + "</span></li>"; }).join("");
+    var box = document.createElement("div"); box.className = "cb-res";
+    box.innerHTML = "<h2>By subject</h2><ul>" + rows + '</ul><p class="src">A mixed case counts for both of its subjects.</p><a class="btn" href="#/casebank">New block</a>';
+    var ag = d.panel.querySelector("#again"), row = ag && ag.closest(".row"); if (row && row.parentNode) row.parentNode.insertBefore(box, row.nextSibling); else d.panel.appendChild(box);
+  });
   function casesOf(ids) {
     var hit = function (c) { return c.lecs.some(function (l) { return ids.indexOf(l) > -1; }); };
     var vb = (S.vbank || []).filter(hit), subj = {};
@@ -4298,7 +4336,7 @@
     function render() {
       save();
       var q = qs[i], qfig = q._fig, qph = q.img ? qimgHTML(q) : q.m3d ? m3dHTML(q) : q.flow ? flowHTML(q, false) : q.occ ? occHTML(q, false) : q.target ? photoQ(q._lid || set.id, q.target) : "";
-      var pic = qph || (q.target && qfig ? '<div class="diagram-box qfig">' + figureSVG(qfig, { mode: "quiz", target: q.target, uid: "x" + i }) + "</div>" : "");
+      var pic = qph || (q.target && qfig ? '<div class="diagram-box qfig">' + figureSVG(qfig, { mode: "quiz", target: q.target, uid: "x" + i, options: q.options }) + "</div>" : "");
       p.innerHTML = '<div class="exam-bar"><span class="exam-time" id="xt">' + (untimed ? fmt((Date.now() - t0) / 1000) : fmt((end - Date.now()) / 1000)) + '</span><span class="meta"></span><button class="btn small primary" id="xsub">Submit</button></div>' +
         '<div class="exam-grid">' + qs.map(function (_, k) { return '<button class="xg' + (k === i ? " cur" : "") + (sel[k].length ? " done" : "") + '" data-k="' + k + '">' + (k + 1) + "</button>"; }).join("") + "</div>" +
         (q._off || q.extra || (q.src && srcSection(q, set.id) < 0) || repeatHTML(q) ? '<p class="qhead">' + (q.src && srcSection(q, set.id) < 0 ? '<span class="qsrc">' + esc(q.src) + "</span>" : "") + (q.seen ? '<span class="qfrom">' + esc(q.seen) + "</span>" : "") + (q._off ? '<span class="qoff">Not on the midterm</span>' : "") + (q.extra ? '<span class="qoff qextra">' + esc(q.extra) + "</span>" : "") + repeatHTML(q) + "</p>" : "") + caseHTML(q) + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, qfig)) + "</p>" + pic +

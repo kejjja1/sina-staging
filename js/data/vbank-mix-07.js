@@ -294,57 +294,5 @@ SINA.vbank = (SINA.vbank || []).concat([
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7989772"
   },
   "dx": "Upper gastrointestinal bleeding from a giant gastric ulcer with a double pylorus, Forrest IIb, probably from an NSAID-containing herbal remedy. He was transfused, given a high-dose proton pump inhibitor and recovered."
- },
- {
-  "id": "mix07-t-dka-gap",
-  "subject": "firstaid",
-  "lecs": [
-   "fa-endocrine",
-   "biochem-acid-base"
-  ],
-  "title": "A thin teenager who cannot stop breathing fast",
-  "stem": "A 17-year-old boy has had polyuria, polydipsia and a weight loss of 6 kg over 4 weeks. He arrives breathing fast and deep, with a fruity smell on his breath, a heart rate of 130/min and blood pressure 95/60 mmHg. The glucometer reads HI and the urine dipstick shows glucose +++ and acetone +++. Arterial pH is 7.09, PaCO2 17 mmHg and bicarbonate 5 mEq/L, with sodium 143, potassium 3.5 and chloride 106 mEq/L.",
-  "qs": [
-   {
-    "q": "Which pair best describes his anion gap and the plan for his potassium once insulin starts?",
-    "options": [
-     "An anion gap near 35, far above the reference, and potassium is replaced since his whole body stores are depleted",
-     "An anion gap within the reference, as chloride has replaced the lost bicarbonate, and potassium is replaced since body stores are depleted",
-     "An anion gap near 35, far above the reference, and potassium is withheld since the acidosis keeps pushing it out of cells",
-     "An anion gap within the reference, as chloride has replaced the lost bicarbonate, and potassium is withheld since acidosis pushes it out of cells"
-    ],
-    "why": "From the acid-base biochemistry lecture: the anion gap is (Na + K) minus (Cl + HCO3), which reveals unmeasured anions. Here (143 + 3.5) minus (106 + 5) is about 35, far above normal by any version of the formula, so unmeasured anions, his ketoacids, have taken the place of bicarbonate. A normal gap would need the chloride to rise as the bicarbonate falls, and his chloride of 106 has not. From the endocrine crises lecture: in DKA the acidosis shifts potassium out of cells while potassium and bicarbonate are lost in the urine, so whole body potassium is depleted. Treatment gives IV insulin with fluids and repairs the electrolytes to avoid hypokalaemia, so a serum potassium of 3.5 is replaced, not withheld.",
-    "notes": [
-     "",
-     "By the acid-base lecture formula the gap is (143 + 3.5) minus (106 + 5), about 35. A normal gap would need a high chloride, and his chloride is 106.",
-     "The endocrine crises lecture says the acidosis only hides a depleted whole body potassium, and treatment must avoid hypokalaemia. A level of 3.5 needs replacing, not withholding.",
-     "Neither half fits: the gap is about 35 because ketoacid anions replaced bicarbonate, and his depleted potassium must be replaced."
-    ],
-    "slides": [
-     {
-      "src": "files/slides/biochem-acid-base/24.jpg",
-      "lec": "Acid-base balance",
-      "n": 24
-     },
-     {
-      "src": "files/slides/biochem-acid-base/17.jpg",
-      "lec": "Acid-base balance",
-      "n": 17
-     },
-     {
-      "src": "files/slides/fa-endocrine/31.jpg",
-      "lec": "Endocrine function: endocrine crises",
-      "n": 31
-     },
-     {
-      "src": "files/slides/fa-endocrine/35.jpg",
-      "lec": "Endocrine function: endocrine crises",
-      "n": 35
-     }
-    ],
-    "answer": 0
-   }
-  ],
-  "teach": true
  }
 ]);

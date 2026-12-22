@@ -189,7 +189,7 @@ SINA.lectures["biochem-preanalytical"] = {
    }
   },
   {
-   "q": "The concentration of the following parameters physiologically decreases during pregnancy:",
+   "q": "According to the lecture, the concentration of the following parameters physiologically decreases during pregnancy:",
    "options": [
     "Glucose",
     "Iron",
@@ -9391,6 +9391,11 @@ SINA.lectures["biochem-insulin"] = {
    "sec": "s3",
    "slides": [
     {
+     "src": "files/slides/biochem-insulin/10.jpg",
+     "lec": "Insulin",
+     "n": 10
+    },
+    {
      "src": "files/slides/biochem-insulin/12.jpg",
      "lec": "Insulin",
      "n": 12
@@ -9534,7 +9539,7 @@ SINA.lectures["biochem-insulin"] = {
    "notes": [
     "The lecture's fate of adipocyte glucose is acetyl-CoA for fatty acids, not lactate.",
     "The lecture places glycogenesis in liver and muscle; in fat glucose feeds fatty acid synthesis.",
-    "Insulin's adipocyte action is storage: glucose becomes acetyl-CoA for fatty acid synthesis.",
+    "Beyond the course, ketone bodies are made in the liver from fatty acids when insulin is low. In the adipocyte, insulin turns glucose into acetyl-CoA for fatty acid synthesis.",
     ""
    ],
    "miss": [
@@ -9553,6 +9558,11 @@ SINA.lectures["biochem-insulin"] = {
      "src": "files/slides/biochem-insulin/11.jpg",
      "lec": "Insulin",
      "n": 11
+    },
+    {
+     "src": "files/slides/biochem-insulin/10.jpg",
+     "lec": "Insulin",
+     "n": 10
     }
    ]
   },
@@ -10645,7 +10655,7 @@ SINA.lectures["biochem-insulin"] = {
    "why": "The secretion chain is glucose, more ATP, K-ATP channels close, depolarisation, calcium channels open, calcium enters, exocytosis. Holding the K+ channels open breaks the chain after the ATP step: potassium keeps leaving, the membrane does not depolarise and the calcium channels stay shut, so less insulin is released. With less insulin, glycogenolysis, gluconeogenesis and lipolysis are less restrained.",
    "notes": [
     "",
-    "Near-true: glucose is still metabolised and ATP still rises. The drug acts one step later, keeping the channels open whatever the ATP.",
+    "Glucose is still metabolised, so ATP still rises. The drug acts one step later, keeping the channels open whatever the ATP.",
     "Insulin is what inhibits lipolysis; with less insulin, lipolysis is less restrained, not more.",
     "",
     ""
@@ -10663,6 +10673,23 @@ SINA.lectures["biochem-insulin"] = {
    ],
    "level": "application",
    "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/08.jpg",
+     "lec": "Insulin",
+     "n": 8
+    },
+    {
+     "src": "files/slides/biochem-insulin/10.jpg",
+     "lec": "Insulin",
+     "n": 10
+    },
+    {
+     "src": "files/slides/biochem-insulin/11.jpg",
+     "lec": "Insulin",
+     "n": 11
+    }
+   ],
    "followUps": {
     "1": [
      {
@@ -13355,7 +13382,7 @@ SINA.lectures["biochem-hepatic"] = {
    "multi": true,
    "why": "GGT is the most sensitive indicator of liver and bile duct disease, and its level follows ALP: both rise in intra- or extrahepatic cholestasis. It is not specific, since many extrahepatic diseases raise it.",
    "notes": [
-    "Hepatocellular carcinoma is screened for with alpha-fetoprotein.",
+    "Beyond the course: hepatocellular carcinoma is screened for with alpha-fetoprotein, not GGT.",
     "",
     "Many extrahepatic diseases raise GGT: pancreatic disorders, diabetes, heart and kidney failure.",
     ""
@@ -15841,7 +15868,7 @@ SINA.lectures["biochem-steroids"] = {
    "q": "Zones of the adrenal cortex and their main products:",
    "options": [
     "Glomerular zone: mineralocorticoids",
-    "Adrenal medulla: cortisol",
+    "Fascicular zone: catecholamines",
     "Reticular zone: mineralocorticoids",
     "Fascicular zone: glucocorticoids"
    ],
@@ -15853,7 +15880,7 @@ SINA.lectures["biochem-steroids"] = {
    "why": "The adrenal cortex has three zones: glomerular for mineralocorticoids, fascicular mainly for glucocorticoids, reticular mainly for androgens.",
    "notes": [
     "",
-    "The medulla is not part of the cortex and makes catecholamines; cortisol comes from the fascicular zone.",
+    "Catecholamines come from the adrenal medulla, not the cortex. The fascicular zone makes mainly glucocorticoids.",
     "The reticular zone makes mainly androgens; mineralocorticoids come from the glomerular zone.",
     ""
    ],
@@ -15864,7 +15891,7 @@ SINA.lectures["biochem-steroids"] = {
    "sec": "s1",
    "miss": [
     null,
-    "medulla-makes-steroids",
+    "cortex-makes-catecholamines",
     "reticular-makes-aldosterone",
     null
    ]
@@ -23328,16 +23355,16 @@ SINA.lectures["biochem-cardiac"] = {
   {
    "q": "A 59-year-old woman had chest pain three days ago and did not seek care. Her ECG is abnormal. Today myoglobin and CK-MB are both within normal limits, while cardiac troponin T is clearly raised. What is the best reading of this pattern?",
    "options": [
-    "A fresh infarction of a few hours, before CK-MB has had time to rise",
+    "A fresh infarction, before CK-MB has had time to rise",
     "Skeletal muscle injury, as troponin T also exists in skeletal muscle isoforms",
     "No infarction, since myoglobin is the first marker to rise",
-    "A laboratory error, since CK-MB and troponin always rise and fall together",
-    "An infarction days old: myoglobin and CK-MB have cleared, cTnT persists"
+    "A laboratory error, since CK-MB and troponin rise and fall together",
+    "A late-presenting infarction, after myoglobin and CK-MB have cleared"
    ],
    "answer": 4,
    "why": "On the kinetic curves, myoglobin rises first and clears soonest, and CK-MB peaks within the first day, so both can be back to normal three days after an infarction. Cardiac troponins peak around the 14th hour and cTnT stays high for more than ten days. A raised cTnT with chest pain three days ago and an abnormal ECG therefore fits an infarction a few days old.",
    "notes": [
-    "A few hours after an infarction, myoglobin, the first marker to rise, would be raised; a normal myoglobin with a high cTnT fits a later stage.",
+    "In a fresh infarction myoglobin, the first marker to rise, would be raised. A normal myoglobin with a high cTnT fits a later stage.",
     "Skeletal isoforms of troponin T exist, but the assay measures cardiac troponin T, which is cardiac-specific.",
     "Myoglobin rises first but also clears soonest; three days later a normal value is expected after an infarction.",
     "Their curves differ: CK-MB peaks within the first day, while cTnT stays high for more than ten days.",
@@ -23356,6 +23383,13 @@ SINA.lectures["biochem-cardiac"] = {
    ],
    "level": "application",
    "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem-cardiac/06.jpg",
+     "lec": "Cardiac exploration",
+     "n": 6
+    }
+   ],
    "followUps": {
     "0": [
      {
@@ -27044,6 +27078,23 @@ SINA.lectures["biochem-renal"] = {
    ],
    "level": "application",
    "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem-renal/07.jpg",
+     "lec": "Renal exploration",
+     "n": 7
+    },
+    {
+     "src": "files/slides/biochem-renal/08.jpg",
+     "lec": "Renal exploration",
+     "n": 8
+    },
+    {
+     "src": "files/slides/biochem-renal/13.jpg",
+     "lec": "Renal exploration",
+     "n": 13
+    }
+   ],
    "followUps": {
     "4": [
      {
@@ -27159,6 +27210,23 @@ SINA.lectures["biochem-renal"] = {
    ],
    "level": "application",
    "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biochem-renal/14.jpg",
+     "lec": "Renal exploration",
+     "n": 14
+    },
+    {
+     "src": "files/slides/biochem-renal/13.jpg",
+     "lec": "Renal exploration",
+     "n": 13
+    },
+    {
+     "src": "files/slides/biochem-renal/12.jpg",
+     "lec": "Renal exploration",
+     "n": 12
+    }
+   ],
    "followUps": {
     "2": [
      {
@@ -32305,10 +32373,10 @@ SINA.lectures["biochem-spe"] = {
    "q": "A 64-year-old woman has bone pain and a raised calcium. Total protein is 82.5 g/L; her trace is shown. Which reading and next analysis are right?",
    "img": "files/spe/trace-13.svg",
    "options": [
-    "Beta raised, as often between 40 and 70 years; no further test",
-    "A beta-gamma block of polyclonal IgA; explore the liver",
-    "A narrow gamma peak from CRP; repeat once the CRP has fallen",
-    "A narrow beta-2 peak, thin gamma; request an immunofixation"
+    "Beta raised, as often between 40 and 70 years, so no further test",
+    "A beta-gamma block of polyclonal IgA, so explore the liver",
+    "A narrow gamma peak from CRP, so repeat once the CRP has fallen",
+    "A narrow beta-2 peak and thin gamma, so request an immunofixation"
    ],
    "answer": 3,
    "why": "The tall, narrow-based peak sits in the beta-2 region, not in gamma, and the gamma zone behind it is thin. A narrow peak is one protein in excess; with bone pain and hypercalcaemia it points to a monoclonal immunoglobulin, which need not migrate in the gamma zone. The thin gamma fits the fall of the normal polyclonal immunoglobulins. Immunofixation types it.",
@@ -38321,6 +38389,16 @@ SINA.lectures["biochem-calcium"] = {
    "sec": "s0",
    "slides": [
     {
+     "src": "files/slides/biochem-calcium/20.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 20
+    },
+    {
+     "src": "files/slides/biochem-calcium/22.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 22
+    },
+    {
      "src": "files/slides/biochem-calcium/23.jpg",
      "lec": "Calcium-phosphate balance",
      "n": 23
@@ -40092,7 +40170,19 @@ SINA.lectures["biochem-calcium"] = {
     "PTH - effects of PTH lack"
    ],
    "level": "vignette",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/15.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 15
+    },
+    {
+     "src": "files/slides/biochem-calcium/16.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Calcitonin and calcitriol:",
@@ -41270,11 +41360,11 @@ SINA.lectures["biochem-calcium"] = {
     4
    ],
    "multi": true,
-   "why": "Serum calcium is half protein-bound and about 45% ionised, and pH moves calcium between the two: alkalosis lowers the ionised fraction, acidosis raises it. Hyperventilation causes an alkalosis, so ionised calcium, the fraction that acts on neuromuscular excitability, falls while the total stays at 2.40 mmol/L. The albumin formula corrects only for the amount of protein, so it cannot show a shift caused by pH.",
+   "why": "Serum calcium is half protein-bound and about 45% ionised, and the lecture shows that pH moves calcium between the two. Beyond the course, alkalosis lowers the ionised fraction and acidosis raises it, and hyperventilation causes a respiratory alkalosis. So ionised calcium, the fraction that acts on neuromuscular excitability, falls while the total stays at 2.40 mmol/L. The albumin formula corrects only for the amount of protein, so it cannot show a shift caused by pH.",
    "notes": [
     "With albumin at 42 g/L the correction gives about 2.35, still normal: it adjusts for protein amount, not for pH.",
     "The total can stay normal while the ionised fraction falls, and that shift is enough for symptoms.",
-    "Acidosis does the opposite: it raises the ionised fraction.",
+    "Beyond the course, acidosis does the opposite and raises the ionised fraction.",
     "",
     ""
    ],
@@ -41291,6 +41381,18 @@ SINA.lectures["biochem-calcium"] = {
    ],
    "level": "application",
    "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biochem-calcium/06.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 6
+    },
+    {
+     "src": "files/slides/biochem-calcium/21.jpg",
+     "lec": "Calcium-phosphate balance",
+     "n": 21
+    }
+   ],
    "followUps": {
     "0": [
      {
@@ -49218,7 +49320,7 @@ SINA.lectures["biochem-water"] = {
    "notes": [
     "A hypotonic solution is less concentrated than plasma.",
     "",
-    "Water moves from the hypotonic to the hypertonic medium.",
+    "By osmosis, water moves the other way, from the hypotonic to the hypertonic medium.",
     ""
    ],
    "miss": [
@@ -49237,6 +49339,11 @@ SINA.lectures["biochem-water"] = {
      "src": "files/slides/biochem-water/28.jpg",
      "lec": "Hydro-electrolytic balance",
      "n": 28
+    },
+    {
+     "src": "files/slides/biochem-water/14.jpg",
+     "lec": "Hydro-electrolytic balance",
+     "n": 14
     }
    ],
    "followUps": {}
@@ -53628,6 +53735,18 @@ SINA.lectures["biochem-acid-base"] = {
    ],
    "level": "application",
    "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biochem-acid-base/10.jpg",
+     "lec": "Acid-base balance",
+     "n": 10
+    },
+    {
+     "src": "files/slides/biochem-acid-base/13.jpg",
+     "lec": "Acid-base balance",
+     "n": 13
+    }
+   ],
    "followUps": {
     "0": [
      {
@@ -59725,20 +59844,35 @@ SINA.lectures["biochem-tutorial-2"] = {
   {
    "slides": [
     {
+     "src": "files/slides/biochem-thyroid/34.jpg",
+     "lec": "Thyroid hormones",
+     "n": 34
+    },
+    {
+     "src": "files/slides/biochem-thyroid/36.jpg",
+     "lec": "Thyroid hormones",
+     "n": 36
+    },
+    {
+     "src": "files/slides/biochem-thyroid/30.jpg",
+     "lec": "Thyroid hormones",
+     "n": 30
+    },
+    {
      "src": "files/slides/biochem-tutorial-2/13.jpg",
      "lec": "Tutorial 2: thyroid hormones",
      "n": 13
     }
    ],
-   "q": "Hashimoto's disease is diagnosed by the dosage of :",
+   "q": "Hashimoto's disease is diagnosed by the assay of:",
    "options": [
-    "FT4 level only",
-    "Anti TSH receptor antibodies",
-    "anti thyroglobulin antibodies",
-    "FT3 level only"
+    "FT4 level alone",
+    "Anti-TSH receptor antibodies",
+    "Anti-thyroglobulin antibodies",
+    "FT3 level alone"
    ],
    "answer": 2,
-   "why": "Hashimoto's thyroiditis is an autoimmune hypothyroidism with antibodies against thyroid cell constituents: anti-thyroglobulin, anti-microsomal and anti-peroxidase. Hormone assays show that the thyroid is failing; the antibody assay gives the cause.",
+   "why": "Hashimoto's thyroiditis is an autoimmune hypothyroidism with antibodies against constituents of the thyroid cell: anti-thyroglobulin, anti-microsomal and anti-peroxidase. The lecture gives the anti-thyroglobulin antibody assay as its etiological diagnosis. Hormone assays show that the thyroid is failing, while the antibody assay gives the cause.",
    "notes": [
     "FT4 makes the positive diagnosis of hypothyroidism but cannot show that the cause is autoimmune.",
     "Anti-TSH receptor antibodies are the marker of Graves' disease, a hyperthyroidism.",
@@ -60223,15 +60357,15 @@ SINA.lectures["biochem-tutorial-2"] = {
    "options": [
     "Keep amiodarone at the same dose and add levothyroxine",
     "Stop amiodarone and replace it with another anti-arrhythmic",
-    "Keep amiodarone and recheck UsTSH again in six months time",
+    "Keep amiodarone and recheck UsTSH in six months",
     "Raise the dose of amiodarone to bring the arrhythmia under control"
    ],
    "answer": 1,
-   "why": "Suppressed TSH with a high FT4 on amiodarone is an iodine-induced hyperthyroidism. The drug must be stopped and replaced with another anti-arrhythmic.",
+   "why": "Suppressed TSH with a high FT4 on amiodarone is a hyperthyroidism caused by the drug, which contains iodine. The tutorial's answer is to stop amiodarone and replace it with another anti-arrhythmic.",
    "notes": [
     "Levothyroxine is thyroid hormone: it would worsen a hyperthyroidism and leaves the cause in place.",
     "",
-    "The hyperthyroidism is already present; waiting six months on the drug leaves its iodine to keep driving it.",
+    "The hyperthyroidism is already present, and waiting six months on the drug leaves its cause in place.",
     "More amiodarone means more iodine and a worse hyperthyroidism."
    ],
    "miss": [
@@ -60477,7 +60611,7 @@ SINA.lectures["biochem-tutorial-3"] = {
      "n": 3
     }
    ],
-   "q": "A 40-year-old patient presents an obesity of the face and trunk, hypertension, diabetes and limbs atrophy. What is the direct consequence of amyotrophy?",
+   "q": "A 40-year-old patient presents with obesity of the face and trunk, hypertension, diabetes and limb atrophy. What directly causes the amyotrophy?",
    "options": [
     "A negative nitrogen balance linked to hyperthyroidism",
     "The capillary fragility due to vitamin K deficiency",
@@ -60630,7 +60764,7 @@ SINA.lectures["biochem-tutorial-3"] = {
    ],
    "q": "A young man consults for hyperpigmentation, intense fatigue and low blood pressure. These signs evoke:",
    "options": [
-    "A pituitary failure with low ACTH, as in Sheehan syndrome",
+    "A pituitary failure with low ACTH, as from a pituitary tumour",
     "A primary adrenocortical failure, Addison's disease",
     "A destruction of the adrenal glands by tuberculosis or autoimmunity",
     "A cortisol-secreting tumour of the adrenal cortex"
@@ -61569,7 +61703,7 @@ SINA.lectures["biochem-tutorial-4"] = {
      "n": 3
     }
    ],
-   "img": "files/slides/biochem-tutorial-4/06.jpg",
+   "img": "files/slides/biochem-tutorial-4/06-graph.jpg",
    "q": "Mr Z, 49, consults for asthenia and abdominal pain; examination finds splenomegaly. His serum protein electrophoresis is graph 2. What does this profile show?",
    "options": [
     "The alpha-2 fraction is lowered",
@@ -62116,14 +62250,34 @@ SINA.lectures["biochem-tutorial-4"] = {
   {
    "slides": [
     {
+     "src": "files/slides/biochem-spe/04.jpg",
+     "lec": "Protein electrophoresis",
+     "n": 4
+    },
+    {
+     "src": "files/slides/biochem-spe/09.jpg",
+     "lec": "Protein electrophoresis",
+     "n": 9
+    },
+    {
+     "src": "files/slides/biochem-spe/11.jpg",
+     "lec": "Protein electrophoresis",
+     "n": 11
+    },
+    {
+     "src": "files/slides/biochem-spe/13.jpg",
+     "lec": "Protein electrophoresis",
+     "n": 13
+    },
+    {
+     "src": "files/slides/biochem-tutorial-4/05.jpg",
+     "lec": "Tutorial 4: serum proteins",
+     "n": 5
+    },
+    {
      "src": "files/slides/biochem-tutorial-4/14.jpg",
      "lec": "Tutorial 4: serum proteins",
      "n": 14
-    },
-    {
-     "src": "files/slides/biochem-tutorial-4/02.jpg",
-     "lec": "Tutorial 4: serum proteins",
-     "n": 2
     }
    ],
    "q": "Concerning the separation of proteins from serum by gel electrophoresis:",
@@ -62142,7 +62296,7 @@ SINA.lectures["biochem-tutorial-4"] = {
    "notes": [
     "",
     "The bands differ in position, width and intensity; the albumin band is by far the strongest.",
-    "A band groups proteins with similar migration, whatever their functions: transferrin carries iron, C3 belongs to complement.",
+    "A band groups proteins with similar migration, whatever their functions. The beta fraction, for example, holds transferrin, the iron carrier, in beta-1 and the complement fractions C3 and C4 in beta-2.",
     ""
    ],
    "miss": [

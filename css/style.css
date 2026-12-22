@@ -2589,3 +2589,24 @@ body[data-route="home"] footer.site { border-top: 1px solid var(--line); }
 .case-tags { display: flex; flex-wrap: wrap; gap: .4rem; margin: .2rem 0 .5rem; font-size: .8rem; }
 .case-tags span { padding: .1rem .5rem; border-radius: 999px; background: var(--chip, rgba(0,0,0,.06)); color: var(--muted, #555); }
 .case-tags .case-off { background: rgba(180,120,0,.12); color: #8a5a00; }
+.cb-res { margin: 1.4rem 0 .4rem; max-width: 34rem; }
+.cb-res h2 { font-size: 1.05rem; margin: 0 0 .6rem; }
+.cb-res ul { list-style: none; padding: 0; margin: 0 0 .6rem; display: grid; gap: .45rem; }
+.cb-res li { display: grid; grid-template-columns: minmax(0, 11rem) 1fr auto; gap: .7rem; align-items: center; }
+.cb-res .cbr-n { font-size: .9rem; }
+.cb-res .cbr-bar { height: .45rem; border-radius: 999px; background: var(--line, rgba(0,0,0,.1)); overflow: hidden; }
+.cb-res .cbr-bar i { display: block; height: 100%; background: var(--accent, #1d7a46); }
+.cb-res .cbr-s { font-variant-numeric: tabular-nums; font-size: .85rem; color: var(--muted, #666); }
+.fig-svg.boxfig .flbl.qmark.dim { fill: var(--muted, #777); font-size: 22px; }
+.lec-list .pill.mid { background: var(--mid); }
+:root[data-theme="dark"] .lec-list .pill.mid { color: #0b1628; }
+/* contrast: the selected mind map chip and the dark "New" badge */
+.mm2-chip.on { color: #10201c; }
+:root[data-theme="dark"] .sh-new { color: #ffb48a; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .sh-new { color: #ffb48a; } }
+/* phone: bigger tap areas without moving the layout */
+@media (max-width: 700px) {
+  #sitefoot nav a, p.crumbs a, .foot .sources a, p.pdf-links a, .hy-back a, tbody th a { display: inline-block; padding-block: 7px; }
+  .pp-tg, .lec-tick, .psa-close, .pp-box, .rev-btn, .linkbtn, .gchk, .lang-tog button { position: relative; }
+  .pp-tg::before, .lec-tick::before, .psa-close::before, .pp-box::before, .rev-btn::before, .linkbtn::before, .lang-tog button::before { content: ""; position: absolute; inset: -8px; }
+}

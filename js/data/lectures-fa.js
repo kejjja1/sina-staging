@@ -2841,6 +2841,7 @@ SINA.lectures["fa-protection"] = {
   },
   {
    "q": "A woman 34 weeks pregnant is eating in a restaurant when a piece of meat goes down the wrong way. At first she coughs hard and says she is fine. A minute later she cannot speak or cough, makes no sound, holds her throat with both hands, and her lips are turning blue. Which statements about her care are right?",
+   "slides": [{"src": "files/slides/fa-protection/41.jpg", "lec": "Protection and alert", "n": 41}, {"src": "files/slides/fa-protection/38.jpg", "lec": "Protection and alert", "n": 38}],
    "options": [
     "While she could still talk and cough hard, encouraging her to cough and watching her was the right care",
     "Now that she cannot cough or speak, sharp back blows between the shoulder blades come first",
@@ -2903,6 +2904,7 @@ SINA.lectures["fa-protection"] = {
   },
   {
    "q": "In a workshop, a man lies motionless next to a frayed power cable in a pool of water. A colleague shouts that he is not breathing and runs towards him to pull him clear. You are the first trained person there. What is your first action?",
+   "slides": [{"src": "files/slides/fa-protection/10.jpg", "lec": "Protection and alert", "n": 10}, {"src": "files/slides/fa-protection/07.jpg", "lec": "Protection and alert", "n": 7}],
    "options": [
     "Start chest compressions where he lies, since he may be in cardiac arrest",
     "Check his breathing for 10 seconds, since the primary survey comes first",
@@ -2957,6 +2959,8 @@ SINA.lectures["fa-protection"] = {
   },
   {
    "q": "A young man is found at the foot of a staircase after a fall. He does not respond, lies on his back, breathes with a loud snoring sound, and there is vomit in his mouth. The area is safe and 15 has been called. Which actions are right?",
+   "slides": [{"src": "files/slides/fa-protection/20.jpg", "lec": "Protection and alert", "n": 20}, {"src": "files/slides/fa-protection/31.jpg", "lec": "Protection and alert", "n": 31}],
+   "beyond": true,
    "options": [
     "Tilt the head well back, since snoring means the tongue is blocking the airway",
     "Open the airway with a jaw thrust rather than a head tilt",
@@ -3019,6 +3023,7 @@ SINA.lectures["fa-protection"] = {
   },
   {
    "q": "A man is led out of a smoky kitchen fire. He is awake and talks in a hoarse voice, but each breath in makes a high-pitched noise, his lips look bluish, and the back of one hand is red and blistered. The scene is now safe. What does the primary survey make your priority?",
+   "slides": [{"src": "files/slides/fa-protection/21.jpg", "lec": "Protection and alert", "n": 21}, {"src": "files/slides/fa-protection/14.jpg", "lec": "Protection and alert", "n": 14}],
    "options": [
     "His burned hand: cool it first, since a burn deepens with every minute",
     "His airway and breathing: call 15 now and keep checking his breathing",
@@ -3509,6 +3514,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
   },
   {
    "q": "According to the lecture, the success of a resuscitation depends on:",
+   "beyond": true,
    "options": [
     "Respecting the chain of survival",
     "A doctor confirming the arrest first",
@@ -4994,6 +5000,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
   },
   {
    "q": "A 56-year-old man collapses in a supermarket. For about 20 seconds his arms and legs jerk; then he lies still. He does not respond when you tap his shoulders and shout, and every few seconds he takes a slow, irregular gasp. A bystander says it was an epileptic fit and he should be put on his side. 15 has been called on speaker. What do you do now?",
+   "slides": [{"src": "files/slides/fa-cardiac-arrest/13.jpg", "lec": "Cardiac arrest", "n": 13}, {"src": "files/slides/fa-cardiac-arrest/11.jpg", "lec": "Cardiac arrest", "n": 11}],
    "options": [
     "Put him in the recovery position and watch him closely, since he is still breathing",
     "Start chest compressions now, treating the gasps as a sign of cardiac arrest",
@@ -5048,6 +5055,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
   },
   {
    "q": "Two bystanders give CPR to a woman who collapsed at a bus stop. The AED analyses her rhythm and announces that no shock is advised. She is still unresponsive and not breathing normally. One bystander stops compressing and says the AED has found her heart is fine. What is right?",
+   "slides": [{"src": "files/slides/fa-cardiac-arrest/27.jpg", "lec": "Cardiac arrest", "n": 27}, {"src": "files/slides/fa-cardiac-arrest/26.jpg", "lec": "Cardiac arrest", "n": 26}],
    "options": [
     "Her heart has a normal rhythm again: put her on her side and wait for the EMS",
     "The AED has failed: remove the pads and continue CPR without them until help comes",
@@ -5102,6 +5110,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
   },
   {
    "q": "A man collapses in his bedroom and his wife starts CPR on the soft mattress. She pushes about 3 to 4 cm deep, at about 140 a minute, leans on his chest between pushes, and stops every 15 compressions to listen for breathing. Which corrections are right?",
+   "slides": [{"src": "files/slides/fa-cardiac-arrest/14.jpg", "lec": "Cardiac arrest", "n": 14}],
    "options": [
     "Move him onto the floor or another firm surface",
     "Push at least 5 cm deep, but no more than 6 cm",
@@ -5164,6 +5173,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
   },
   {
    "q": "A man is pulled from a swimming pool unresponsive and not breathing normally. CPR is under way when an AED arrives. His chest is wet and he is wearing a T-shirt. Before the AED analyses his rhythm, which preparation is right?",
+   "slides": [{"src": "files/slides/fa-cardiac-arrest/25.jpg", "lec": "Cardiac arrest", "n": 25}, {"src": "files/slides/fa-cardiac-arrest/24.jpg", "lec": "Cardiac arrest", "n": 24}],
    "options": [
     "Leave the chest wet, since water helps the current, and put both pads side by side on the sternum",
     "Put the pads on over the T-shirt to save time, one on each side of the sternum, apart from each other",
@@ -7316,6 +7326,7 @@ SINA.lectures["fa-bleeding"] = {
   },
   {
    "q": "At 10:05 a bystander puts an improvised tourniquet on a man's thigh after direct pressure and packing have failed, and notes the time. The ambulance arrives at 10:40. What should happen to the tourniquet before the handover?",
+   "slides": [{"src": "files/slides/fa-bleeding/12.jpg", "lec": "Bleeding", "n": 12}],
    "options": [
     "Loosen it slowly at 10:35, after 30 minutes, while pressing on the wound",
     "Leave it tight, and tell the crew the time it was applied",
@@ -7345,6 +7356,7 @@ SINA.lectures["fa-bleeding"] = {
   },
   {
    "q": "A glazier cuts his forearm on a pane of glass. Bright red blood spurts from the wound in time with his pulse. A co-worker pulls off his own belt to make a tourniquet at once. The scene is safe and you have gloves. What is the right sequence?",
+   "slides": [{"src": "files/slides/fa-bleeding/06.jpg", "lec": "Bleeding", "n": 6}, {"src": "files/slides/fa-bleeding/10.jpg", "lec": "Bleeding", "n": 10}],
    "options": [
     "Belt tourniquet first, since spurting blood is arterial, then call 15",
     "Call 15, then wait for the crew to arrive, since a tourniquet needs training",
@@ -7399,6 +7411,7 @@ SINA.lectures["fa-bleeding"] = {
   },
   {
    "q": "A motorcyclist has hit a wall. He is conscious, pale and sweaty, with a fast pulse, pain in his pelvis and no visible wound. He wears a heavy belt and has keys and a phone in his trouser pockets. A pelvic sling is to be improvised from a sheet. Which steps are right?",
+   "slides": [{"src": "files/slides/fa-bleeding/16.jpg", "lec": "Bleeding", "n": 16}],
    "options": [
     "Remove the belt and empty his pockets first",
     "Centre the sheet on the iliac crests, where the pelvis is widest",
@@ -7461,6 +7474,7 @@ SINA.lectures["fa-bleeding"] = {
   },
   {
    "q": "A cyclist's thigh is gashed by a car door. Blood keeps pouring out despite firm pressure and packing, and help is 20 minutes away. Bystanders offer four things for the band of a tourniquet, to be tightened with a stick. Which choice and placement are right?",
+   "slides": [{"src": "files/slides/fa-bleeding/11.jpg", "lec": "Bleeding", "n": 11}],
    "options": [
     "A thin phone-charging cable, wound tightly close above the wound",
     "A crepe elastic bandage, wound tightly a hand's width below the wound",
@@ -7926,6 +7940,7 @@ SINA.lectures["fa-trauma-burns"] = {
   },
   {
    "q": "About trauma and burns, according to the introduction:",
+   "beyond": true,
    "options": [
     "Simple first aid changes little until the emergency team arrives",
     "Road accidents, falls, physical assaults and sports injuries are common causes of trauma",
@@ -8358,6 +8373,7 @@ SINA.lectures["fa-trauma-burns"] = {
   },
   {
    "q": "A cyclist lies unresponsive on his back after a crash, and you suspect a neck injury. How do you stabilise his head and neck by hand?",
+   "slides": [{"src": "files/slides/fa-trauma-burns/07.jpg", "lec": "Trauma injuries and burns", "n": 7}],
    "options": [
     "Kneel at his side and roll him onto his front to free the airway",
     "Kneel at his feet and pull his legs to straighten the spine",
@@ -8393,6 +8409,7 @@ SINA.lectures["fa-trauma-burns"] = {
   },
   {
    "q": "Spinal motion restriction equipment and its use, as shown in the lecture:",
+   "beyond": true,
    "options": [
     "Padding increases comfort and, in theory, may prevent further injury",
     "Padding is avoided because it lets the spine move on the board",
@@ -8642,6 +8659,7 @@ SINA.lectures["fa-trauma-burns"] = {
   },
   {
    "q": "Why should motorcycle and motorsport helmets be removed in the prehospital setting?",
+   "slides": [{"src": "files/slides/fa-trauma-burns/19.jpg", "lec": "Trauma injuries and burns", "n": 19}],
    "options": [
     "The large size of the helmet can cause significant neck flexion",
     "A helmet left on makes injuries to the head and neck hard to evaluate",
@@ -8812,6 +8830,7 @@ SINA.lectures["fa-trauma-burns"] = {
   },
   {
    "q": "Two rescuers remove a motorcycle helmet. What does the first rescuer do while the second cuts or loosens the strap?",
+   "slides": [{"src": "files/slides/fa-trauma-burns/21.jpg", "lec": "Trauma injuries and burns", "n": 21}],
    "options": [
     "Pulls the helmet straight off along the axis of the neck",
     "Opens the airway with a head tilt and a chin lift",
@@ -8847,6 +8866,7 @@ SINA.lectures["fa-trauma-burns"] = {
   },
   {
    "q": "During helmet removal, why does the rescuer holding the helmet place the fingers on the victim's mandible?",
+   "slides": [{"src": "files/slides/fa-trauma-burns/21.jpg", "lec": "Trauma injuries and burns", "n": 21}],
    "options": [
     "To prevent slippage if the strap is loose",
     "To tilt the head back and open the airway",
@@ -9880,6 +9900,7 @@ SINA.lectures["fa-trauma-burns"] = {
   },
   {
    "q": "Two trained first aiders start to remove the full-face helmet of a motorcyclist who is breathing and drowsy. The second rescuer has cut the strap and holds the head in line from below. As the first spreads the helmet over the ears, the rider says that both his arms are tingling. What now?",
+   "slides": [{"src": "files/slides/fa-trauma-burns/20.jpg", "lec": "Trauma injuries and burns", "n": 20}],
    "options": [
     "Finish quickly in one smooth pull, since the strap is already cut",
     "Stop and leave the helmet on, keeping the head and neck in line",
@@ -9934,6 +9955,7 @@ SINA.lectures["fa-trauma-burns"] = {
   },
   {
    "q": "A skateboarder falls on his outstretched arm. His forearm is swollen and deformed halfway between the elbow and the wrist, no blood shows, and his sleeve covers it. You have a padded splint. Which actions are right?",
+   "slides": [{"src": "files/slides/fa-trauma-burns/15.jpg", "lec": "Trauma injuries and burns", "n": 15}],
    "options": [
     "Check the pulse, colour and feeling in the hand before splinting",
     "Leave the sleeve on, so that the arm stays warm and covered",
@@ -9996,6 +10018,7 @@ SINA.lectures["fa-trauma-burns"] = {
   },
   {
    "q": "A man has been rolled on the ground to put out his burning shirt, and his clothes are no longer burning. He had been in a smoke-filled garage. Both forearms and hands are red and blistered, and he wears a wedding ring and a metal watch. Which steps are right?",
+   "slides": [{"src": "files/slides/fa-trauma-burns/27.jpg", "lec": "Trauma injuries and burns", "n": 27}, {"src": "files/slides/fa-trauma-burns/25.jpg", "lec": "Trauma injuries and burns", "n": 25}],
    "options": [
     "Take off the ring and the watch early",
     "Do a primary survey before cooling the burns",
@@ -12490,6 +12513,7 @@ SINA.lectures["fa-neural"] = {
   },
   {
    "q": "After a fall, a 40-year-old man has an ICP monitor reading 30 mmHg and a blood pressure of 100/60 mmHg. Taking MAP as the diastolic plus one third of the difference between systolic and diastolic, what is his CPP, and what does it mean?",
+   "slides": [{"src": "files/slides/fa-neural/17.jpg", "lec": "Neural function: intracranial pressure", "n": 17}, {"src": "files/slides/fa-neural/19.jpg", "lec": "Neural function: intracranial pressure", "n": 19}],
    "options": [
     "About 43 mmHg: below 60, so flow falls with pressure and the brain is ischaemic",
     "About 50 mmHg: below 60, so flow falls with pressure and the brain is ischaemic",
@@ -12544,6 +12568,7 @@ SINA.lectures["fa-neural"] = {
   },
   {
    "q": "Two hours after a head injury, a 30-year-old woman becomes drowsy. Her blood pressure has risen from 125/80 to 185/100 mmHg, her heart rate has fallen from 88 to 50 a minute, and her breathing has become irregular. A colleague says the high pressure rules out anything serious. What is the right reading?",
+   "beyond": true,
    "options": [
     "Reassuring: the pressure is high, not low, and the slow pulse shows she is calm",
     "A hypertensive crisis: lower the blood pressure quickly to protect the brain",
@@ -12598,6 +12623,7 @@ SINA.lectures["fa-neural"] = {
   },
   {
    "q": "A man with a head injury and cerebral oedema on CT has signs of raised ICP. He is intubated and his blood pressure is supported. Which of these orders would make his ICP worse?",
+   "beyond": true,
    "options": [
     "Raise the head of the bed above 30 degrees",
     "Give an infusion of mannitol",
@@ -12652,6 +12678,7 @@ SINA.lectures["fa-neural"] = {
   },
   {
    "q": "Two patients have raised ICP from brain swelling. Patient A has a brain tumour with swelling around it. Patient B has a large ischaemic stroke. For which patient does the lecture support steroids, and why?",
+   "slides": [{"src": "files/slides/fa-neural/40.jpg", "lec": "Neural function: intracranial pressure", "n": 40}],
    "options": [
     "Patient A: steroids restore membrane permeability in vasogenic oedema",
     "Patient B: steroids restart the failing sodium pump in cytotoxic oedema",
@@ -15048,6 +15075,7 @@ SINA.lectures["fa-cardiovascular"] = {
   },
   {
    "q": "A 25-year-old with a closed femur fracture after a motorbike crash has a blood pressure of 118/76 mmHg, a heart rate of 124 a minute, cold pale hands, a capillary refill of 4 seconds and a lactate of 3.6 mmol/L. His neck veins are flat. A colleague says his normal pressure rules out shock. What is the right reading?",
+   "slides": [{"src": "files/slides/fa-cardiovascular/20.jpg", "lec": "Cardiovascular function: shock", "n": 20}, {"src": "files/slides/fa-cardiovascular/15.jpg", "lec": "Cardiovascular function: shock", "n": 15}],
    "options": [
     "No shock yet: his MAP is well above 65 mmHg, so his tissues are perfused",
     "Compensated hypovolaemic shock: reflexes hold the pressure as flow falls",
@@ -15102,6 +15130,8 @@ SINA.lectures["fa-cardiovascular"] = {
   },
   {
    "q": "A 70 kg woman with pneumonia has a temperature of 39.4 °C, a blood pressure of 84/44 mmHg with a MAP of 57 mmHg, warm hands, a bounding pulse and a lactate of 4.2 mmol/L. She has passed 60 mL of urine in the last 3 hours. Which statements are right?",
+   "slides": [{"src": "files/slides/fa-cardiovascular/33.jpg", "lec": "Cardiovascular function: shock", "n": 33}],
+   "beyond": true,
    "options": [
     "Her urine output is about 0.3 mL/kg/h, a sign of renal hypoperfusion",
     "Her warm hands show that her tissues are well perfused",
@@ -15164,6 +15194,8 @@ SINA.lectures["fa-cardiovascular"] = {
   },
   {
    "q": "Two patients have a blood pressure of 80/50 mmHg, a heart rate of 120 a minute and cold skin. Patient A has had severe vomiting and diarrhoea for two days, with flat neck veins and clear lungs. Patient B had crushing chest pain this morning, with distended neck veins and crackles in both lungs. Who should get large volumes of fluid?",
+   "slides": [{"src": "files/slides/fa-cardiovascular/29.jpg", "lec": "Cardiovascular function: shock", "n": 29}, {"src": "files/slides/fa-cardiovascular/28.jpg", "lec": "Cardiovascular function: shock", "n": 28}],
+   "beyond": true,
    "options": [
     "Both, since their blood pressure and heart rate are the same",
     "Patient B, since crackles show that the lungs need fluid to fill",
@@ -15218,6 +15250,7 @@ SINA.lectures["fa-cardiovascular"] = {
   },
   {
    "q": "Two patients in shock both have a lactate of 5 mmol/L. Patient A is bleeding from a duodenal ulcer and has an SvO₂ of 50%. Patient B has septic shock and an SvO₂ of 80%. A resident says B's tissues must be getting enough oxygen. What is the right reading?",
+   "slides": [{"src": "files/slides/fa-cardiovascular/33.jpg", "lec": "Cardiovascular function: shock", "n": 33}, {"src": "files/slides/fa-cardiovascular/13.jpg", "lec": "Cardiovascular function: shock", "n": 13}],
    "options": [
     "In B, extraction fails: the high SvO₂ hides cells still short of O₂",
     "B is adequately perfused, since an SvO₂ above 70 to 75% is normal",
@@ -17342,6 +17375,7 @@ SINA.lectures["fa-respiratory"] = {
   },
   {
    "q": "A 35-year-old with Guillain–Barré syndrome breathes 30 times a minute with small breaths. On room air his PaCO₂ is 60 mmHg and his PaO₂ is 70 mmHg. With PAO₂ = 150 − PaCO₂ / 0.8, what are his A–a gradient and the mechanism?",
+   "slides": [{"src": "files/slides/fa-respiratory/56.jpg", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 56}, {"src": "files/slides/fa-respiratory/03.jpg", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 3}],
    "options": [
     "About 5 mmHg: normal, so pump failure with hypoventilation",
     "About 80 mmHg: high, so a shunt from aspiration pneumonia",
@@ -17396,6 +17430,7 @@ SINA.lectures["fa-respiratory"] = {
   },
   {
    "q": "A 22-year-old in a severe asthma attack had a PaCO₂ of 30 mmHg on arrival. Two hours later, despite salbutamol and ipratropium, she is exhausted, her wheeze is quieter, her SpO₂ is 93% on oxygen and her PaCO₂ is now 44 mmHg. What does this change mean?",
+   "slides": [{"src": "files/slides/fa-respiratory/60.jpg", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 60}, {"src": "files/slides/fa-respiratory/64.jpg", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 64}],
    "options": [
     "Recovery: her PaCO₂ is back in the normal range and her wheeze is fading",
     "Fatigue: a rising, now normal PaCO₂ is a danger sign; escalate early",
@@ -17450,6 +17485,7 @@ SINA.lectures["fa-respiratory"] = {
   },
   {
    "q": "A 30-year-old man has had a worsening sore throat for a day. He now sits forward drooling, cannot swallow his saliva, and makes a harsh high-pitched noise on every breath in, even at rest. His SpO₂ is 95%. A colleague prepares nebulised salbutamol for his noisy breathing. What is the right reading?",
+   "slides": [{"src": "files/slides/fa-respiratory/11.jpg", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 11}, {"src": "files/slides/fa-respiratory/65.jpg", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 65}],
    "options": [
     "Lower airway narrowing: salbutamol and ipratropium will open it up again",
     "Reassuring: an SpO₂ of 95% shows that his breathing is adequate",
@@ -17504,6 +17540,7 @@ SINA.lectures["fa-respiratory"] = {
   },
   {
    "q": "A 72-year-old with COPD and known CO₂ retention comes in with a chest infection. On room air his SpO₂ is 84%. A nurse proposes high-flow oxygen to bring it up to 99%. Which statements are right?",
+   "slides": [{"src": "files/slides/fa-respiratory/64.jpg", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 64}, {"src": "files/slides/fa-respiratory/52.jpg", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 52}],
    "options": [
     "His SpO₂ target is 88 to 92%",
     "Oxygen should be withheld, to protect his drive to breathe",
@@ -18079,6 +18116,8 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "The kidneys produce or activate:",
+   "slides": [{"src": "files/slides/fa-renal/15.jpg", "lec": "Renal function: acute kidney injury", "n": 15}],
+   "beyond": true,
    "options": [
     "Vitamin D",
     "Aldosterone",
@@ -18416,6 +18455,8 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "Acute kidney injury:",
+   "slides": [{"src": "files/slides/fa-renal/53.jpg", "lec": "Renal function: acute kidney injury", "n": 53}, {"src": "files/slides/fa-renal/29.jpg", "lec": "Renal function: acute kidney injury", "n": 29}],
+   "beyond": true,
    "options": [
     "Is classified into two categories, renal and extrarenal",
     "Causes life-threatening volume, electrolyte and acid-base disturbances",
@@ -18816,6 +18857,7 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "Endogenous toxins that cause intrinsic AKI include:",
+   "slides": [{"src": "files/slides/fa-renal/36.jpg", "lec": "Renal function: acute kidney injury", "n": 36}],
    "options": [
     "Myoglobin",
     "Bilirubin",
@@ -18850,6 +18892,8 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "Small-vessel causes of intrinsic AKI include:",
+   "slides": [{"src": "files/slides/fa-renal/30.jpg", "lec": "Renal function: acute kidney injury", "n": 30}],
+   "beyond": true,
    "options": [
     "Operative renal arterial clamping",
     "Atheroembolism",
@@ -18923,6 +18967,7 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "Which block the ureters from within the lumen?",
+   "slides": [{"src": "files/slides/fa-renal/39.jpg", "lec": "Renal function: acute kidney injury", "n": 39}],
    "options": [
     "Compression by a tumour",
     "Bilateral ureteric calculi",
@@ -18957,6 +19002,8 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "Regarding the effects of AKI beyond the kidney:",
+   "slides": [{"src": "files/slides/fa-renal/53.jpg", "lec": "Renal function: acute kidney injury", "n": 53}, {"src": "files/slides/fa-renal/54.jpg", "lec": "Renal function: acute kidney injury", "n": 54}],
+   "beyond": true,
    "options": [
     "Affects distant organs only through fluid overload",
     "Leads to dysfunction of the lung, heart and brain",
@@ -19087,6 +19134,7 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "Regarding the history in AKI:",
+   "beyond": true,
    "options": [
     "Oedematous legs and ankles are a sign of dehydration",
     "Flank or abdominal pain suggests obstruction or occlusion",
@@ -19314,6 +19362,7 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "Which pairings of AKI type and treatment are correct?",
+   "slides": [{"src": "files/slides/fa-renal/52.jpg", "lec": "Renal function: acute kidney injury", "n": 52}],
    "options": [
     "Prerenal azotaemia: fluid resuscitation",
     "Glomerulonephritis or vasculitis: Foley catheter",
@@ -19347,6 +19396,7 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "The cornerstones of AKI therapy include:",
+   "slides": [{"src": "files/slides/fa-renal/50.jpg", "lec": "Renal function: acute kidney injury", "n": 50}],
    "options": [
     "A drug that directly reverses the kidney injury",
     "Rapidly recognising and correcting reversible causes",
@@ -19613,6 +19663,7 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "To prevent ischaemic AKI in critically ill and high-risk patients:",
+   "slides": [{"src": "files/slides/fa-renal/58.jpg", "lec": "Renal function: acute kidney injury", "n": 58}],
    "options": [
     "Keep the patient in negative fluid balance",
     "Maintain renal perfusion by intravascular volume expansion",
@@ -19840,6 +19891,7 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "A 45-year-old woman gave one of her kidneys to her brother years ago. She now has sudden severe flank pain, has passed almost no urine for 18 hours, and her creatinine has tripled. Ultrasound shows a stone blocking the ureter of her remaining kidney. A student says that one blocked ureter cannot cause AKI. What is right?",
+   "slides": [{"src": "files/slides/fa-renal/38.jpg", "lec": "Renal function: acute kidney injury", "n": 38}, {"src": "files/slides/fa-renal/52.jpg", "lec": "Renal function: acute kidney injury", "n": 52}],
    "options": [
     "Prerenal AKI from the pain and poor intake: give fluids and watch her",
     "Intrinsic AKI, since a stone in the ureter injures the tubules",
@@ -19894,6 +19946,7 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "A 68-year-old man had severe diarrhoea for 4 days and arrived with a blood pressure of 75/40 mmHg. After 24 hours of fluid resuscitation his blood pressure is 130/75 mmHg and his neck veins are normal, but he is still oliguric and his creatinine keeps rising. What best explains this?",
+   "slides": [{"src": "files/slides/fa-renal/32.jpg", "lec": "Renal function: acute kidney injury", "n": 32}, {"src": "files/slides/fa-renal/34.jpg", "lec": "Renal function: acute kidney injury", "n": 34}],
    "options": [
     "Prerenal AKI still under-filled: keep giving fluid boluses until urine flows",
     "Ischaemic tubular necrosis after prolonged hypoperfusion: now intrinsic",
@@ -19948,6 +20001,7 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "On day 5 of an AKI, a 60-year-old has chest pain and a pericardial rub from uraemic pericarditis. His ankle oedema is going down well on a diuretic. His creatinine has doubled since admission, his blood gas shows a severe metabolic acidosis with a pH of 7.05, and he passed 350 mL of urine yesterday. Which findings are indications for renal replacement therapy?",
+   "slides": [{"src": "files/slides/fa-renal/53.jpg", "lec": "Renal function: acute kidney injury", "n": 53}, {"src": "files/slides/fa-renal/56.jpg", "lec": "Renal function: acute kidney injury", "n": 56}],
    "options": [
     "The uraemic pericarditis",
     "The oedema, which responds to the diuretic",
@@ -20009,6 +20063,7 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "A 60 kg woman has AKI after a week of vomiting. She has dry mucous membranes, cool hands, an orthostatic fall in blood pressure and no oedema. She passed 108 mL of urine in the last 6 hours, and she has been taking ibuprofen for back pain. Which proposed order would harm her?",
+   "slides": [{"src": "files/slides/fa-renal/51.jpg", "lec": "Renal function: acute kidney injury", "n": 51}, {"src": "files/slides/fa-renal/47.jpg", "lec": "Renal function: acute kidney injury", "n": 47}],
    "options": [
     "Furosemide, to bring her urine output up to 0.5 to 1 mL/kg/h",
     "Fluid resuscitation, to restore her effective arterial volume",
@@ -20505,6 +20560,7 @@ SINA.lectures["fa-endocrine"] = {
  "mcqs": [
   {
    "q": "Which are functions of the endocrine system?",
+   "beyond": true,
    "options": [
     "Regulation of calcium and phosphate balance in the extracellular fluid",
     "Fast point-to-point signalling between neurons across synapses",
@@ -20770,6 +20826,7 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "Which are listed causes of chronic adrenal insufficiency?",
+   "slides": [{"src": "files/slides/fa-endocrine/20.jpg", "lec": "Endocrine function: endocrine crises", "n": 20}, {"src": "files/slides/fa-endocrine/21.jpg", "lec": "Endocrine function: endocrine crises", "n": 21}],
    "options": [
     "Postpartum pituitary necrosis",
     "Tuberculosis",
@@ -21163,6 +21220,7 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "Which effects of insulin on lipid metabolism are correct?",
+   "slides": [{"src": "files/slides/fa-endocrine/29.jpg", "lec": "Endocrine function: endocrine crises", "n": 29}],
    "options": [
     "It increases beta-oxidation of fatty acids in the liver",
     "It inhibits hormone-sensitive lipase in adipose tissue",
@@ -21442,6 +21500,7 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "Which are actions of thyroid hormone?",
+   "beyond": true,
    "options": [
     "Increases cardiac output",
     "Increases ventilation",
@@ -21476,6 +21535,7 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "Which are listed causes of thyrotoxicosis?",
+   "slides": [{"src": "files/slides/fa-endocrine/38.jpg", "lec": "Endocrine function: endocrine crises", "n": 38}],
    "options": [
     "Graves disease",
     "Iodine deficiency",
@@ -21551,6 +21611,7 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "Which vital signs fit the classic presentation of thyroid storm?",
+   "slides": [{"src": "files/slides/fa-endocrine/41.jpg", "lec": "Endocrine function: endocrine crises", "n": 41}],
    "options": [
     "Heart rate about 90 bpm, temperature about 37.5 °C",
     "Heart rate under 50 bpm, temperature under 35 °C",
@@ -21580,6 +21641,7 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "Which findings belong to the critical presentation of thyroid storm?",
+   "slides": [{"src": "files/slides/fa-endocrine/41.jpg", "lec": "Endocrine function: endocrine crises", "n": 41}],
    "options": [
     "Complete heart block with bradycardia",
     "High-output cardiac failure and shock",
@@ -22345,6 +22407,7 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "A 58-year-old woman has taken prednisone 10 mg a day for 8 months for arthritis. After 2 days of vomiting she is confused, with a blood pressure of 72/40 mmHg despite 3 litres of saline and a rising dose of noradrenaline, and a heart rate of 84. Her sodium is 127 mmol/L and her glucose 3.0 mmol/L. Blood cultures are taken and antibiotics started. What is the next step?",
+   "slides": [{"src": "files/slides/fa-endocrine/25.jpg", "lec": "Endocrine function: endocrine crises", "n": 25}, {"src": "files/slides/fa-endocrine/22.jpg", "lec": "Endocrine function: endocrine crises", "n": 22}],
    "options": [
     "Wait for the cortisol result, then give hydrocortisone if it is low",
     "Send cortisol and ACTH, then give hydrocortisone without waiting",
@@ -22399,6 +22462,7 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "A 19-year-old with type 1 diabetes has polyuria, vomiting and deep, sighing breaths. His glucose is 30 mmol/L, his urine ketones are strongly positive, and his serum potassium is 3.2 mmol/L before any treatment. A colleague wants to start intravenous insulin straight away. What does the potassium tell you?",
+   "slides": [{"src": "files/slides/fa-endocrine/31.jpg", "lec": "Endocrine function: endocrine crises", "n": 31}, {"src": "files/slides/fa-endocrine/35.jpg", "lec": "Endocrine function: endocrine crises", "n": 35}],
    "options": [
     "Little: acidosis raises serum K⁺, so his potassium will rise with insulin",
     "His acidosis must be mild, since it has not raised the serum potassium",
@@ -22453,6 +22517,7 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "A 40-year-old woman with Graves disease is brought in a day after a car crash in which she hurt her neck. She is agitated and confused, at 40.8 °C, in atrial fibrillation at 160 a minute. Which belong to her management?",
+   "slides": [{"src": "files/slides/fa-endocrine/42.jpg", "lec": "Endocrine function: endocrine crises", "n": 42}, {"src": "files/slides/fa-endocrine/40.jpg", "lec": "Endocrine function: endocrine crises", "n": 40}],
    "options": [
     "Aggressive cooling and fluids",
     "Beta-blockade for the peripheral toxic effects",
@@ -22515,6 +22580,7 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "A 30-year-old woman is brought in with vomiting, abdominal pain, confusion and a blood pressure of 80/50 mmHg. Her serum potassium is 5.9 mmol/L. The team is weighing adrenal crisis against diabetic ketoacidosis. Which single result would point most clearly to adrenal crisis?",
+   "slides": [{"src": "files/slides/fa-endocrine/24.jpg", "lec": "Endocrine function: endocrine crises", "n": 24}, {"src": "files/slides/fa-endocrine/31.jpg", "lec": "Endocrine function: endocrine crises", "n": 31}],
    "options": [
     "A potassium of 5.9 mmol/L",
     "A blood glucose of 2.7 mmol/L",
@@ -25740,6 +25806,7 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "Which are metabolic functions of the liver?",
+   "slides": [{"src": "files/slides/fa-digestive/18.jpg", "lec": "Digestive and nutrition function", "n": 18}],
    "options": [
     "Secreting insulin when the blood glucose rises",
     "Deactivating or bioactivating drugs through cytochrome P450",
@@ -26046,6 +26113,7 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "Which are indications for upper GI endoscopy?",
+   "slides": [{"src": "files/slides/fa-digestive/23.jpg", "lec": "Digestive and nutrition function", "n": 23}],
    "options": [
     "Chronic diarrhoea with alarm features",
     "Unexplained dyspepsia or epigastric pain",
@@ -26080,6 +26148,7 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "Which are indications for lower GI endoscopy?",
+   "beyond": true,
    "options": [
     "Haematochezia",
     "Odynophagia",
@@ -26458,6 +26527,7 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "Where does an untreated superior mesenteric artery occlusion lead?",
+   "slides": [{"src": "files/slides/fa-digestive/37.jpg", "lec": "Digestive and nutrition function", "n": 37}],
    "options": [
     "Sepsis",
     "Resolution once collateral vessels open up",
@@ -26641,6 +26711,8 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "Which features do acute liver failure, mesenteric ischaemia and acute pancreatitis share?",
+   "slides": [{"src": "files/slides/fa-digestive/37.jpg", "lec": "Digestive and nutrition function", "n": 37}, {"src": "files/slides/fa-digestive/43.jpg", "lec": "Digestive and nutrition function", "n": 43}],
+   "beyond": true,
    "options": [
     "Early activation of a systemic pro-inflammatory cascade",
     "Endothelial and microcirculatory dysfunction",
@@ -26675,6 +26747,7 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "What does supportive care in these emergencies include?",
+   "slides": [{"src": "files/slides/fa-digestive/44.jpg", "lec": "Digestive and nutrition function", "n": 44}],
    "options": [
     "Vasopressors when the circulation needs them",
     "Oxygen therapy and intravenous fluids",
@@ -26709,6 +26782,7 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "Which are goals of treating acute mesenteric ischaemia?",
+   "slides": [{"src": "files/slides/fa-digestive/46.jpg", "lec": "Digestive and nutrition function", "n": 46}],
    "options": [
     "Preserving the length of bowel that is still viable",
     "Waiting for peritonitis before restoring the flow",
@@ -26743,6 +26817,7 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "CT angiography shows an occluded superior mesenteric artery and the bowel is not yet necrotic. Which treatment does the lecture favour?",
+   "slides": [{"src": "files/slides/fa-digestive/46.jpg", "lec": "Digestive and nutrition function", "n": 46}],
    "options": [
     "Intravenous fluids and observation alone",
     "A course of N-acetylcysteine",
@@ -27350,6 +27425,7 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "A 45-year-old man who drinks heavily has had severe epigastric pain going through to his back for 6 days, and only now comes to hospital. His amylase is normal; his lipase is five times the upper limit. A junior says the normal amylase rules out pancreatitis. What is the right reading?",
+   "slides": [{"src": "files/slides/fa-digestive/22.jpg", "lec": "Digestive and nutrition function", "n": 22}],
    "options": [
     "Still likely: amylase normalises in 3 to 5 days, lipase stays up 8 to 14",
     "Ruled out: amylase is the more sensitive and specific of the two enzymes",
@@ -27404,6 +27480,7 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "Two patients have drug-induced liver injury. Patient A has an ALT of 2,400 IU/L, a normal prothrombin time and a normal albumin, and is alert. Patient B has an ALT of 600 IU/L and a markedly prolonged prothrombin time, and is drowsy and confused. Who has the worse liver function, and why?",
+   "slides": [{"src": "files/slides/fa-digestive/21.jpg", "lec": "Digestive and nutrition function", "n": 21}],
    "options": [
     "Both equally, since both have a drug injury, whatever the prothrombin time",
     "B, since the prothrombin time measures synthesis, and enzymes do not",
@@ -27458,6 +27535,7 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "A 74-year-old man has had sudden, severe, crampy central abdominal pain for 3 hours. He is writhing, yet his abdomen is soft and only mildly tender, with no guarding. Which statements are right?",
+   "slides": [{"src": "files/slides/fa-digestive/35.jpg", "lec": "Digestive and nutrition function", "n": 35}, {"src": "files/slides/fa-digestive/39.jpg", "lec": "Digestive and nutrition function", "n": 39}],
    "options": [
     "Pain out of proportion to the examination is the hallmark of mesenteric ischaemia",
     "His soft abdomen makes a vascular emergency unlikely, so observe him",
@@ -27520,6 +27598,7 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "A 50-year-old woman has acute pancreatitis. She is jaundiced, ultrasound shows gallstones with a dilated common bile duct, and an MRCP confirms a stone stuck in the lower end of the duct. Supportive care has begun. Which procedure treats the cause?",
+   "slides": [{"src": "files/slides/fa-digestive/47.jpg", "lec": "Digestive and nutrition function", "n": 47}, {"src": "files/slides/fa-digestive/43.jpg", "lec": "Digestive and nutrition function", "n": 43}],
    "options": [
     "A second MRCP, to follow the stone",
     "Echo-endoscopy, to stage the pancreas",
@@ -29608,6 +29687,7 @@ SINA.lectures["fa-case-brain-abscess"] = {
  "mcqs": [
   {
    "q": "He was well last week and is comatose today. This means:",
+   "slides": [{"src": "files/slides/fa-neural/23.jpg", "lec": "Neural function: intracranial pressure", "n": 23}],
    "options": [
     "The lesion grew slowly and his compensation failed suddenly",
     "The lesion appeared suddenly",
@@ -29620,7 +29700,6 @@ SINA.lectures["fa-case-brain-abscess"] = {
    ],
    "level": "understanding",
    "sec": "s0",
-   "slides": [],
    "followUps": {},
    "answer": 0,
    "notes": [
@@ -29632,6 +29711,8 @@ SINA.lectures["fa-case-brain-abscess"] = {
   },
   {
    "q": "What does a convulsion do to ICP in a patient with a brain mass?",
+   "slides": [{"src": "files/slides/fa-neural/14.jpg", "lec": "Neural function: intracranial pressure", "n": 14}],
+   "beyond": true,
    "options": [
     "Raises it through more cerebral blood flow and volume",
     "Lowers it",
@@ -29644,7 +29725,6 @@ SINA.lectures["fa-case-brain-abscess"] = {
    ],
    "level": "understanding",
    "sec": "s0",
-   "slides": [],
    "followUps": {},
    "answer": 0,
    "notes": [
@@ -29656,6 +29736,8 @@ SINA.lectures["fa-case-brain-abscess"] = {
   },
   {
    "q": "Why does the pupil on the side of the mass dilate first?",
+   "slides": [{"src": "files/slides/anat3-eye-innervation/08.jpg", "lec": "Motor and sensory innervation of the eye and its appendages", "n": 8}],
+   "beyond": true,
    "options": [
     "Uncal herniation compresses CN III, whose parasympathetic fibres lie on the outside",
     "The optic nerve is compressed",
@@ -29668,7 +29750,6 @@ SINA.lectures["fa-case-brain-abscess"] = {
    ],
    "level": "understanding",
    "sec": "s1",
-   "slides": [],
    "followUps": {},
    "answer": 0,
    "notes": [
@@ -29680,6 +29761,8 @@ SINA.lectures["fa-case-brain-abscess"] = {
   },
   {
    "q": "BP 120/60 mmHg, ICP 30 mmHg. His cerebral perfusion pressure is:",
+   "slides": [{"src": "files/slides/fa-neural/17.jpg", "lec": "Neural function: intracranial pressure", "n": 17}],
+   "beyond": true,
    "options": [
     "50 mmHg",
     "90 mmHg",
@@ -29692,7 +29775,6 @@ SINA.lectures["fa-case-brain-abscess"] = {
    ],
    "level": "application",
    "sec": "s1",
-   "slides": [],
    "followUps": {},
    "answer": 0,
    "notes": [
@@ -29704,6 +29786,7 @@ SINA.lectures["fa-case-brain-abscess"] = {
   },
   {
    "q": "His heart rate of 75 with a wide pulse pressure suggests:",
+   "beyond": true,
    "options": [
     "The Cushing response to raised ICP",
     "Good recovery",
@@ -29716,7 +29799,6 @@ SINA.lectures["fa-case-brain-abscess"] = {
    ],
    "level": "understanding",
    "sec": "s1",
-   "slides": [],
    "followUps": {},
    "answer": 0,
    "notes": [
@@ -29728,6 +29810,7 @@ SINA.lectures["fa-case-brain-abscess"] = {
   },
   {
    "q": "The abscess enhances as a ring because:",
+   "beyond": true,
    "options": [
     "Contrast collects in the capsule, where the blood-brain barrier is destroyed",
     "The centre is calcified",
@@ -29740,7 +29823,6 @@ SINA.lectures["fa-case-brain-abscess"] = {
    ],
    "level": "understanding",
    "sec": "s2",
-   "slides": [],
    "followUps": {},
    "answer": 0,
    "notes": [
@@ -29752,6 +29834,8 @@ SINA.lectures["fa-case-brain-abscess"] = {
   },
   {
    "q": "Dexamethasone helps here but not in head trauma because:",
+   "slides": [{"src": "files/slides/fa-neural/40.jpg", "lec": "Neural function: intracranial pressure", "n": 40}],
+   "beyond": true,
    "options": [
     "The abscess oedema is vasogenic, trauma oedema mainly cytotoxic",
     "It is an infection",
@@ -29764,7 +29848,6 @@ SINA.lectures["fa-case-brain-abscess"] = {
    ],
    "level": "understanding",
    "sec": "s2",
-   "slides": [],
    "followUps": {},
    "answer": 0,
    "notes": [
@@ -29776,6 +29859,7 @@ SINA.lectures["fa-case-brain-abscess"] = {
   },
   {
    "q": "Why does the abscess need surgical drainage as well as antibiotics?",
+   "slides": [{"src": "files/slides/fa-neural/42.jpg", "lec": "Neural function: intracranial pressure", "n": 42}, {"src": "files/slides/fa-neural/14.jpg", "lec": "Neural function: intracranial pressure", "n": 14}],
    "options": [
     "The pus is a volume in a closed skull and drainage lowers pressure fastest",
     "Antibiotics never cross the barrier",
@@ -29788,7 +29872,6 @@ SINA.lectures["fa-case-brain-abscess"] = {
    ],
    "level": "understanding",
    "sec": "s2",
-   "slides": [],
    "followUps": {},
    "answer": 0,
    "notes": [
@@ -29800,6 +29883,7 @@ SINA.lectures["fa-case-brain-abscess"] = {
   },
   {
    "q": "Organisms of a dental-source brain abscess include:",
+   "beyond": true,
    "options": [
     "Streptococcus anginosus group and anaerobes",
     "Staphylococcus epidermidis only",
@@ -29812,7 +29896,6 @@ SINA.lectures["fa-case-brain-abscess"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "slides": [],
    "followUps": {},
    "answer": 0,
    "notes": [

@@ -1798,6 +1798,7 @@ SINA.lectures["physio-intro-neuro"] = {
   },
   {
    "q": "A 7-month-old boy's head circumference has crossed two centile lines in a month, and he vomits in the mornings. MRI shows both lateral ventricles, the third ventricle and the fourth ventricle dilated, while the subarachnoid space and the cisterns over his brain are not enlarged. Where is the block in his CSF circulation most likely to be?",
+   "slides": [{"src": "files/slides/physio-intro-neuro/28.jpg", "lec": "Introduction to neurophysiology", "n": 28}],
    "options": [
     "At the arachnoid granulations, where CSF leaves the subarachnoid space for the superior sagittal sinus",
     "At the outlet of the fourth ventricle into the subarachnoid space",
@@ -1855,6 +1856,7 @@ SINA.lectures["physio-intro-neuro"] = {
   },
   {
    "q": "A 50-year-old man takes a drug that blocks every alpha and beta adrenergic receptor in his body. He is then badly frightened, and his sympathetic system fires strongly. Which sympathetic responses still occur?",
+   "slides": [{"src": "files/slides/physio-intro-neuro/39.jpg", "lec": "Introduction to neurophysiology", "n": 39}, {"src": "files/slides/physio-intro-neuro/40.jpg", "lec": "Introduction to neurophysiology", "n": 40}],
    "options": [
     "His pupils dilate",
     "His adrenal medulla releases adrenaline and noradrenaline into the blood",
@@ -1916,6 +1918,7 @@ SINA.lectures["physio-intro-neuro"] = {
   },
   {
    "q": "A 35-year-old violinist cut the tip of her left index finger six months ago. On that fingertip she now feels a 200 Hz tuning fork normally and notices at once when the bow starts to slip. But she cannot feel the edges of embossed letters, and the smallest gap between two points she can tell apart there has widened from about 0.5 mm to about 3 mm. Which afferents has she most likely lost from that fingertip?",
+   "slides": [{"src": "files/slides/physio-intro-neuro/51.jpg", "lec": "Introduction to neurophysiology", "n": 51}],
    "options": [
     "Ruffini afferents",
     "Merkel afferents",
@@ -3453,6 +3456,7 @@ SINA.lectures["physio-neurons"] = {
   },
   {
    "q": "In the classification of neurons by function, sensory neurons are",
+   "slides": [{"src": "files/slides/physio-neurons/16.jpg", "lec": "Neurons and electrical communication", "n": 16}],
    "options": [
     "Efferent, with a long axon and short dendrites",
     "Afferent, with a long axon and short dendrites",
@@ -4396,6 +4400,7 @@ SINA.lectures["physio-neurons"] = {
   },
   {
    "q": "In a nerve conduction study on a 45-year-old man, a motor axon is stimulated 0.6 m from its muscle; take the whole delay as conduction time. Before his illness the response came after 5 ms. After an inflammatory illness stripped myelin from his peripheral nerves, without cutting the axons, it comes after 30 ms. What is his conduction velocity now, and why has it changed?",
+   "slides": [{"src": "files/slides/physio-neurons/81.jpg", "lec": "Neurons and electrical communication", "n": 81}, {"src": "files/slides/physio-neurons/83.jpg", "lec": "Neurons and electrical communication", "n": 83}],
    "options": [
     "About 120 m/s: speed is set by axon diameter, and his axons are just as wide",
     "About 2 m/s: the signal now moves no faster than in a small gut axon",
@@ -4453,6 +4458,7 @@ SINA.lectures["physio-neurons"] = {
   },
   {
    "q": "Before stitching a cut on a 25-year-old's finger, a doctor injects a drug around the digital nerve that blocks its voltage-gated Na+ channels. Which statements about the blocked segment of nerve are right?",
+   "slides": [{"src": "files/slides/physio-neurons/71.jpg", "lec": "Neurons and electrical communication", "n": 71}, {"src": "files/slides/physio-neurons/89.jpg", "lec": "Neurons and electrical communication", "n": 89}],
    "options": [
     "Action potentials from the fingertip cannot cross it",
     "The drug works by hyperpolarizing the axon well below −70 mV",
@@ -4515,6 +4521,7 @@ SINA.lectures["physio-neurons"] = {
   },
   {
    "q": "During a nerve study on a 30-year-old woman, pairs of stimuli are given to a sensory axon. A second stimulus 0.5 ms after the first fires nothing, however strong. At 3 ms, during the afterhyperpolarization, a second stimulus of the usual strength fires nothing, but one several times stronger fires an action potential. What explains the difference?",
+   "slides": [{"src": "files/slides/physio-neurons/73.jpg", "lec": "Neurons and electrical communication", "n": 73}],
    "options": [
     "At 0.5 ms the Na+/K+ pumps have not restored the gradients; at 3 ms they have",
     "At 0.5 ms the two stimuli are too close to sum; at 3 ms their graded potentials add up",
@@ -8783,6 +8790,7 @@ SINA.lectures["physio-muscle-2"] = {
   },
   {
    "q": "After several weeks of strict bed rest, which changes does the lecture describe in the leg muscles?",
+   "slides": [{"src": "files/slides/physio-muscle-2/32.jpg", "lec": "Muscle physiology, part II", "n": 32}],
    "options": [
     "Individual fibres shrink by losing myofibrils",
     "The number of fibres stays the same",
@@ -9165,6 +9173,7 @@ SINA.lectures["physio-muscle-2"] = {
   },
   {
    "q": "In Duchenne muscular dystrophy, which findings does the lecture describe?",
+   "slides": [{"src": "files/slides/physio-muscle-2/72.jpg", "lec": "Muscle physiology, part II", "n": 72}],
    "options": [
     "Markedly raised serum creatine kinase",
     "Normal dystrophin staining on biopsy",
@@ -9394,6 +9403,7 @@ SINA.lectures["physio-muscle-2"] = {
   },
   {
    "q": "A 60-year-old man has weakness of his hip and shoulder muscles. In an end plate recording from his muscle, a single vesicle gives a miniature end plate potential of 0.5 mV, as normal, but one nerve impulse gives an end plate potential of only 15 mV. What does this show?",
+   "slides": [{"src": "files/slides/physio-muscle-2/10.jpg", "lec": "Muscle physiology, part II", "n": 10}, {"src": "files/slides/physio-muscle-2/68.jpg", "lec": "Muscle physiology, part II", "n": 68}],
    "options": [
     "Normal release, with the potential cut short by overactive AChE",
     "About 30 vesicles per impulse, not 100: a presynaptic release failure",
@@ -9451,6 +9461,7 @@ SINA.lectures["physio-muscle-2"] = {
   },
   {
    "q": "A 30-year-old woman has muscle weakness. In an end plate recording from her muscle, one nerve impulse gives an end plate potential of only 15 mV, and a single vesicle gives a miniature end plate potential of only 0.15 mV. Which conclusion and treatment fit?",
+   "slides": [{"src": "files/slides/physio-muscle-2/10.jpg", "lec": "Muscle physiology, part II", "n": 10}, {"src": "files/slides/physio-muscle-2/68.jpg", "lec": "Muscle physiology, part II", "n": 68}],
    "options": [
     "Normal release of about 100 vesicles, few receptors: an AChE inhibitor cannot help",
     "Only about 30 vesicles are released, so her terminal Ca2+ channels are failing",
@@ -9508,6 +9519,7 @@ SINA.lectures["physio-muscle-2"] = {
   },
   {
    "q": "A 16-year-old boy has had slowly worsening weakness of his hip and shoulder girdles since about age 8, with enlarged calves. He still walks. His CK-MM is markedly raised, and immunohistochemistry of his muscle shows that dystrophin is present, though abnormal. What is the most likely diagnosis?",
+   "slides": [{"src": "files/slides/physio-muscle-2/74.jpg", "lec": "Muscle physiology, part II", "n": 74}, {"src": "files/slides/physio-muscle-2/71.jpg", "lec": "Muscle physiology, part II", "n": 71}],
    "options": [
     "McArdle disease",
     "Duchenne muscular dystrophy",
@@ -10461,6 +10473,7 @@ SINA.lectures["physio-pain"] = {
   },
   {
    "q": "A man who has lost pain sensation below a spinal cord injury develops skin damage over his buttocks after sitting for hours. What normally prevents this damage?",
+   "slides": [{"src": "files/slides/physio-pain/06.jpg", "lec": "Physiology of pain", "n": 6}],
    "options": [
     "Skin blood flow rises whenever the skin is compressed",
     "Pain makes a person shift weight, often subconsciously",
@@ -10870,6 +10883,8 @@ SINA.lectures["physio-pain"] = {
   },
   {
    "q": "How does muscle spasm cause pain?",
+   "slides": [{"src": "files/slides/physio-pain/19.jpg", "lec": "Physiology of pain", "n": 19}],
+   "beyond": true,
    "options": [
     "It compresses blood vessels and causes ischaemia",
     "It raises muscle metabolism, making ischaemia worse",
@@ -11245,6 +11260,7 @@ SINA.lectures["physio-pain"] = {
   },
   {
    "q": "A patient with slow-chronic pain usually localizes it to",
+   "slides": [{"src": "files/slides/physio-pain/34.jpg", "lec": "Physiology of pain", "n": 34}],
    "options": [
     "A single precise point on the surface of the skin",
     "The side of the body opposite the injury",
@@ -11532,6 +11548,7 @@ SINA.lectures["physio-pain"] = {
   },
   {
    "q": "Acupuncture is thought to relieve pain through which mechanisms?",
+   "slides": [{"src": "files/slides/physio-pain/38.jpg", "lec": "Physiology of pain", "n": 38}],
    "options": [
     "Lateral inhibition by A-beta tactile signals",
     "Blocking of cyclooxygenase in the tissue",
@@ -11774,6 +11791,8 @@ SINA.lectures["physio-pain"] = {
   },
   {
    "q": "How does neuropathic pain differ from nociceptive pain?",
+   "slides": [{"src": "files/slides/physio-pain/15.jpg", "lec": "Physiology of pain", "n": 15}, {"src": "files/slides/physio-pain/04.jpg", "lec": "Physiology of pain", "n": 4}],
+   "beyond": true,
    "options": [
     "It comes from direct nerve stimulation, with no transduction step",
     "It needs a non-electrical stimulus to be transduced at the nociceptors",
@@ -11803,6 +11822,7 @@ SINA.lectures["physio-pain"] = {
   },
   {
    "q": "Which explanation of phantom limb sensation does the lecture give?",
+   "slides": [{"src": "files/slides/physio-pain/49.jpg", "lec": "Physiology of pain", "n": 49}],
    "options": [
     "Persistent firing of TRPV1 channels in the missing limb",
     "Loss of the descending analgesia system after amputation",
@@ -11952,6 +11972,7 @@ SINA.lectures["physio-pain"] = {
   },
   {
    "q": "A 50-year-old man has a neuropathy that has destroyed most of the small myelinated A-delta fibres in his feet, while his unmyelinated C fibres are spared. A pin is pressed firmly into his sole. What does he most likely feel?",
+   "slides": [{"src": "files/slides/physio-pain/23.jpg", "lec": "Physiology of pain", "n": 23}, {"src": "files/slides/physio-pain/34.jpg", "lec": "Physiology of pain", "n": 34}],
    "options": [
     "A sharp prick delayed by about a second, still well localised",
     "No pain at all, since a pinprick is felt only through A-delta fibres",
@@ -12009,6 +12030,7 @@ SINA.lectures["physio-pain"] = {
   },
   {
    "q": "After a knee operation, a 35-year-old woman receives a cyclooxygenase inhibitor and an opioid. Which statements about how the two drugs reduce her pain are right?",
+   "slides": [{"src": "files/slides/physio-pain/59.jpg", "lec": "Physiology of pain", "n": 59}, {"src": "files/slides/physio-pain/14.jpg", "lec": "Physiology of pain", "n": 14}],
    "options": [
     "The cyclooxygenase inhibitor lowers PGE2, so her nociceptors are less sensitised",
     "The cyclooxygenase inhibitor stops PGE2 from directly firing her nociceptors",
@@ -12071,6 +12093,7 @@ SINA.lectures["physio-pain"] = {
   },
   {
    "q": "A 65-year-old woman has a neuropathy that has destroyed most of the large A-beta touch fibres in her leg, so light touch is lost there; her C fibres still work. She has a burning pain in the leg, and rubbing the area, which used to ease such pain, no longer helps. Why?",
+   "slides": [{"src": "files/slides/physio-pain/51.jpg", "lec": "Physiology of pain", "n": 51}, {"src": "files/slides/physio-pain/38.jpg", "lec": "Physiology of pain", "n": 38}],
    "options": [
     "Rubbing now fires C fibres, which excite the inhibitory interneuron",
     "Without A-beta input, rubbing cannot excite the inhibitory interneuron",
@@ -14133,6 +14156,8 @@ SINA.lectures["physio-stress"] = {
   },
   {
    "q": "Chronic stress effects outside the nervous and cardiovascular systems include:",
+   "slides": [{"src": "files/slides/physio-stress/27.jpg", "lec": "Physiology of stress", "n": 27}],
+   "beyond": true,
    "options": [
     "Temporomandibular joint pain",
     "Asthma and COPD",
@@ -19562,6 +19587,7 @@ SINA.lectures["physio-vestibular"] = {
   },
   {
    "q": "A 30-year-old woman with multiple sclerosis is asked to look to her left. Neither eye moves past the midline: her left eye does not abduct and her right eye does not adduct. Gaze to the right is normal, and there is no nystagmus. Where is the lesion most likely?",
+   "slides": [{"src": "files/slides/physio-vestibular/24.jpg", "lec": "The vestibular system", "n": 24}],
    "options": [
     "Left lateral semicircular canal",
     "Flocculus of the cerebellum",
@@ -19619,6 +19645,7 @@ SINA.lectures["physio-vestibular"] = {
   },
   {
    "q": "A 45-year-old man suddenly loses all function of his right vestibular nerve. With his head still, his left lateral canal afferents fire at their resting rate of about 90 spikes/s, while the right fire none. What is his brain most likely to read from this?",
+   "slides": [{"src": "files/slides/physio-vestibular/16.jpg", "lec": "The vestibular system", "n": 16}],
    "options": [
     "A turn of the head to the left",
     "No movement, since the left side fires at its normal rate",
@@ -19673,6 +19700,7 @@ SINA.lectures["physio-vestibular"] = {
   },
   {
    "q": "A 20-year-old figure skater spins to the right at a steady speed for 30 seconds, then stops abruptly. Which statements about her lateral semicircular canals are right?",
+   "slides": [{"src": "files/slides/physio-vestibular/11.jpg", "lec": "The vestibular system", "n": 11}, {"src": "files/slides/physio-vestibular/14.jpg", "lec": "The vestibular system", "n": 14}],
    "options": [
     "During the steady spin, her endolymph keeps lagging, so she feels the turn strongly",
     "During the steady spin, her cupulae are back at rest",
@@ -21323,6 +21351,8 @@ SINA.lectures["physio-taste-smell"] = {
   },
   {
    "q": "A 40-year-old woman with a right Bell palsy says food tastes odd. On testing she perceives no salt, sugar, acid or quinine on the front two-thirds of the right side of her tongue, while touch and temperature there feel normal. Which further findings are expected?",
+   "slides": [{"src": "files/slides/physio-taste-smell/09.jpg", "lec": "Taste and olfaction", "n": 9}, {"src": "files/slides/physio-taste-smell/16.jpg", "lec": "Taste and olfaction", "n": 16}],
+   "beyond": true,
    "options": [
     "Sour taste on the front of her right tongue is spared, as sour uses an ion channel rather than a G protein",
     "Quinine on the back third of her right tongue tastes bitter as usual",
@@ -21385,6 +21415,7 @@ SINA.lectures["physio-taste-smell"] = {
   },
   {
    "q": "A 30-year-old man has an inherited defect that leaves the enzyme PLCβ2 inactive in his taste cells; his tongue, nerves and saliva are otherwise normal. Which taste qualities will he still perceive normally?",
+   "slides": [{"src": "files/slides/physio-taste-smell/12.jpg", "lec": "Taste and olfaction", "n": 12}],
    "options": [
     "Sweet",
     "Sour",
@@ -21446,6 +21477,7 @@ SINA.lectures["physio-taste-smell"] = {
   },
   {
    "q": "Three months after a head injury in a bicycle fall, a 45-year-old man says food tastes of nothing and he cannot tell coffee from tea. On his tongue he names salt, sugar, acid and quinine correctly at normal strengths, but he cannot detect strong coffee held under his nose. His nasal passages look normal. Which reading is right?",
+   "slides": [{"src": "files/slides/physio-taste-smell/27.jpg", "lec": "Taste and olfaction", "n": 27}, {"src": "files/slides/physio-taste-smell/22.jpg", "lec": "Taste and olfaction", "n": 22}],
    "options": [
     "Anosmia with intact taste, and no causal treatment for this cause",
     "Ageusia, as head trauma is a listed cause of taste loss",
@@ -23387,6 +23419,7 @@ SINA.lectures["physio-renal-gfr"] = {
   },
   {
    "q": "A 40-year-old woman's plasma proteins have fallen well below normal. Her glomerular blood hydrostatic pressure is still 55 mmHg and her capsular hydrostatic pressure 15 mmHg, but the colloid osmotic pressure of her glomerular blood has dropped from 30 to 25 mmHg. Her Kf is unchanged, and her GFR was 105 mL/min. What are her net filtration pressure and GFR now?",
+   "slides": [{"src": "files/slides/physio-renal-gfr/14.jpg", "lec": "Renal physiology 3: glomerular filtration", "n": 14}, {"src": "files/slides/physio-renal-gfr/16.jpg", "lec": "Renal physiology 3: glomerular filtration", "n": 16}],
    "options": [
     "20 mmHg, and a GFR of about 210 mL/min",
     "10 mmHg, and a GFR still at 105 mL/min",
@@ -23444,6 +23477,7 @@ SINA.lectures["physio-renal-gfr"] = {
   },
   {
    "q": "A new drug strongly dilates the efferent arterioles of both kidneys and has no other effect; arterial pressure stays normal. Over the following days, which changes are expected?",
+   "slides": [{"src": "files/slides/physio-renal-gfr/20.jpg", "lec": "Renal physiology 3: glomerular filtration", "n": 20}, {"src": "files/slides/physio-renal-gfr/22.jpg", "lec": "Renal physiology 3: glomerular filtration", "n": 22}],
    "options": [
     "GFR falls",
     "Urine output rises, with dehydration and electrolyte loss",
@@ -23506,6 +23540,7 @@ SINA.lectures["physio-renal-gfr"] = {
   },
   {
    "q": "A 60-year-old man has lost half of his filtering surface to kidney disease, so his Kf is halved. His glomerular blood pressure has risen from 55 to 60 mmHg; colloid osmotic pressure stays at 30 and capsular pressure at 15 mmHg. His GFR was 120 mL/min before the disease. What is his GFR now, and what is the concern?",
+   "slides": [{"src": "files/slides/physio-renal-gfr/16.jpg", "lec": "Renal physiology 3: glomerular filtration", "n": 16}, {"src": "files/slides/physio-renal-gfr/15.jpg", "lec": "Renal physiology 3: glomerular filtration", "n": 15}],
    "options": [
     "About 180 mL/min, so the danger is now dehydration and salt loss",
     "About 120 mL/min, as the pressure rise has fully restored filtration",
@@ -25125,6 +25160,7 @@ SINA.lectures["physio-chemical"] = {
   },
   {
    "q": "How is the action of a neurotransmitter at the synapse ended?",
+   "slides": [{"src": "files/slides/physio-chemical/34.jpg", "lec": "Synapses and chemical communication", "n": 34}],
    "options": [
     "Active transport back into the presynaptic terminal or nearby glia",
     "Breakdown by enzymes in the synaptic cleft",
@@ -25198,6 +25234,7 @@ SINA.lectures["physio-chemical"] = {
   },
   {
    "q": "Which sensory receptor types are paired with a stimulus they detect?",
+   "slides": [{"src": "files/slides/physio-chemical/54.jpg", "lec": "Synapses and chemical communication", "n": 54}],
    "options": [
     "Chemoreceptors: smell",
     "Osmoreceptors: tissue damage",
@@ -25235,6 +25272,7 @@ SINA.lectures["physio-chemical"] = {
   },
   {
    "q": "Pressing on the closed eye makes a person see light. What does this show?",
+   "slides": [{"src": "files/slides/physio-chemical/55.jpg", "lec": "Synapses and chemical communication", "n": 55}],
    "options": [
     "Pressure sensitizes the photoreceptors through serotonin and cAMP",
     "Photoreceptors adapt to pressure and become mechanoreceptors",
@@ -25303,6 +25341,7 @@ SINA.lectures["physio-chemical"] = {
   },
   {
    "q": "How does the brain tell that a signal came from a touch receptor rather than a thermoreceptor?",
+   "slides": [{"src": "files/slides/physio-chemical/70.jpg", "lec": "Synapses and chemical communication", "n": 70}, {"src": "files/slides/physio-chemical/69.jpg", "lec": "Synapses and chemical communication", "n": 69}],
    "options": [
     "By the pathway it travels and the cortical area it reaches",
     "By the frequency of action potentials in the afferent fibre",
@@ -25332,6 +25371,7 @@ SINA.lectures["physio-chemical"] = {
   },
   {
    "q": "What does lateral inhibition do in a sensory pathway?",
+   "slides": [{"src": "files/slides/physio-chemical/73.jpg", "lec": "Synapses and chemical communication", "n": 73}],
    "options": [
     "Excites neighbouring fields, spreading the sensation wider",
     "Enlarges each receptive field so fewer receptors respond",
@@ -25361,6 +25401,7 @@ SINA.lectures["physio-chemical"] = {
   },
   {
    "q": "Which special senses are paired with a cranial nerve that carries them?",
+   "beyond": true,
    "options": [
     "Hearing: vestibulocochlear nerve",
     "Smell: olfactory nerve",
@@ -25664,6 +25705,7 @@ SINA.lectures["physio-chemical"] = {
   },
   {
    "q": "A 40-year-old farmer is exposed to an insecticide that inhibits acetylcholinesterase. Which effects are expected?",
+   "slides": [{"src": "files/slides/physio-chemical/30.jpg", "lec": "Synapses and chemical communication", "n": 30}, {"src": "files/slides/physio-chemical/34.jpg", "lec": "Synapses and chemical communication", "n": 34}],
    "options": [
     "A fast heart rate, as ACh excites every tissue it reaches",
     "ACh stays bound to its receptors for longer",
@@ -25726,6 +25768,7 @@ SINA.lectures["physio-chemical"] = {
   },
   {
    "q": "A spinal motor neuron rests at −70 mV and fires at a threshold of −55 mV; each postsynaptic potential is about 10 mV. It normally receives two EPSPs from different synapses and one IPSP from an inhibitory interneuron at the same moment. In tetanus, the toxin stops that interneuron releasing its inhibitory transmitter. What happens to the motor neuron?",
+   "slides": [{"src": "files/slides/physio-chemical/23.jpg", "lec": "Synapses and chemical communication", "n": 23}, {"src": "files/slides/physio-chemical/38.jpg", "lec": "Synapses and chemical communication", "n": 38}],
    "options": [
     "Fires only with the toxin, through temporal summation of the two EPSPs",
     "Silent at about −80 mV normally; still silent with the toxin, at about −60 mV",
@@ -25783,6 +25826,7 @@ SINA.lectures["physio-chemical"] = {
   },
   {
    "q": "After a partial nerve injury, only a few of the pressure receptors in a patch of a 35-year-old man's palm still connect to his CNS. A firm press on the patch now feels like a light one, but he still feels it as pressure. Which statements about his case are right?",
+   "slides": [{"src": "files/slides/physio-chemical/56.jpg", "lec": "Synapses and chemical communication", "n": 56}, {"src": "files/slides/physio-chemical/70.jpg", "lec": "Synapses and chemical communication", "n": 70}],
    "options": [
     "Each surviving fibre still fires action potentials of normal size",
     "He still feels pressure because the signal reaches the same pathway and cortical area",
@@ -27894,6 +27938,7 @@ SINA.lectures["physio-muscle-1"] = {
   },
   {
    "q": "An electron micrograph of a muscle biopsy from a 30-year-old woman shows relaxed sarcomeres 2.4 µm long, with A bands of 1.6 µm and H zones of 0.4 µm. In a second sample fixed during contraction, the sarcomeres are 2.0 µm long. If the sliding filament mechanism works normally, what should the I band and H zone measure now?",
+   "slides": [{"src": "files/slides/physio-muscle-1/39.jpg", "lec": "Muscle physiology, part I: skeletal muscle structure", "n": 39}, {"src": "files/slides/physio-muscle-1/32.jpg", "lec": "Muscle physiology, part I: skeletal muscle structure", "n": 32}],
    "options": [
     "I band 0.6 µm; H zone 0.2 µm, each taking half the loss",
     "I band 0.4 µm; H zone about 0, as it has closed",
@@ -27951,6 +27996,7 @@ SINA.lectures["physio-muscle-1"] = {
   },
   {
    "q": "An experimental drug given to a 60-year-old man stops Ca2+ from binding troponin and has no other action. Which effects are expected?",
+   "slides": [{"src": "files/slides/physio-muscle-1/16.jpg", "lec": "Muscle physiology, part I: skeletal muscle structure", "n": 16}],
    "options": [
     "His heart is spared, as cardiac muscle draws part of its Ca2+ from the extracellular fluid",
     "His smooth muscle suffers most, as it is the slowest muscle type",
@@ -29863,6 +29909,7 @@ SINA.lectures["physio-renal-intro"] = {
   },
   {
    "q": "A 62-year-old woman with advanced chronic kidney failure is pale and tired. Her haemoglobin is 85 g/L and her serum calcium 7.6 mg/dL, reference 8.5 to 10.2. Which statements are right?",
+   "slides": [{"src": "files/slides/physio-renal-intro/20.jpg", "lec": "Renal physiology 1: introduction", "n": 20}, {"src": "files/slides/physio-renal-intro/15.jpg", "lec": "Renal physiology 1: introduction", "n": 15}],
    "options": [
     "Her anaemia makes HIF break down faster, so the signal for EPO is lost",
     "Her parathyroid glands should be secreting more PTH",
@@ -29925,6 +29972,7 @@ SINA.lectures["physio-renal-intro"] = {
   },
   {
    "q": "After neck surgery, a 45-year-old woman has lost all her parathyroid glands. Her calcium is low and her fingers tingle. Her liver is normal, so 25-vitamin D is made as usual. Which treatment would raise her intestinal calcium absorption most directly, and why?",
+   "slides": [{"src": "files/slides/physio-renal-intro/18.jpg", "lec": "Renal physiology 1: introduction", "n": 18}, {"src": "files/slides/physio-renal-intro/17.jpg", "lec": "Renal physiology 1: introduction", "n": 17}],
    "options": [
     "More 25-vitamin D, since the liver step is the one that limits calcitriol production",
     "Erythropoietin, as her kidneys then make more calcitriol",
@@ -29982,6 +30030,7 @@ SINA.lectures["physio-renal-intro"] = {
   },
   {
    "q": "A 30-year-old man has been on a hunger strike, drinking only water, for twelve days. His blood glucose holds at the low end of normal, and his urine still contains urea, although he eats no protein. Which chain explains both findings?",
+   "slides": [{"src": "files/slides/physio-renal-intro/09.jpg", "lec": "Renal physiology 1: introduction", "n": 9}, {"src": "files/slides/physio-renal-intro/06.jpg", "lec": "Renal physiology 1: introduction", "n": 6}],
    "options": [
     "His kidneys make glucose from his body's amino acids; their NH2 groups leave as ammonia, which his liver turns into urea",
     "His liver and kidneys recycle red-cell lactate into glucose, so he breaks down no protein, and his urea comes from creatine phosphate",
@@ -31745,6 +31794,7 @@ SINA.lectures["physio-renal-nephron"] = {
   },
   {
    "q": "A 35-year-old man passes about 10 L of dilute urine a day. His plasma vasopressin is high and his pituitary is normal, yet his urine stays dilute. Which defects in his collecting-duct cells could explain this?",
+   "slides": [{"src": "files/slides/physio-renal-nephron/19.jpg", "lec": "Renal physiology 2: physiology of the nephron", "n": 19}, {"src": "files/slides/physio-renal-nephron/23.jpg", "lec": "Renal physiology 2: physiology of the nephron", "n": 23}],
    "options": [
     "A posterior pituitary that releases too little vasopressin",
     "A vasopressin receptor on the blood side of the cell that cannot bind the hormone",
@@ -31807,6 +31857,7 @@ SINA.lectures["physio-renal-nephron"] = {
   },
   {
    "q": "A 6-year-old boy has puffy eyelids, and his urine dipstick shows heavy protein. Electron microscopy of a kidney biopsy shows that the foot processes of the cells lining the inner layer of his Bowman's capsule have fused into a flat sheet, with no clefts left between them; the capillary endothelium and basement membrane look normal. Which reading is right?",
+   "slides": [{"src": "files/slides/physio-renal-nephron/09.jpg", "lec": "Renal physiology 2: physiology of the nephron", "n": 9}],
    "options": [
     "His filtration slits, the last layer before the capsular space, are lost",
     "His fenestrated endothelium, the first layer of the filter, has failed",
@@ -31864,6 +31915,8 @@ SINA.lectures["physio-renal-nephron"] = {
   },
   {
    "q": "A 32-year-old woman drinks about 10 L of water a day and passes about 10 L of dilute urine. Her plasma ADH is low. Central diabetes insipidus and primary polydipsia are both possible. Which result would point to primary polydipsia?",
+   "slides": [{"src": "files/slides/physio-renal-nephron/23.jpg", "lec": "Renal physiology 2: physiology of the nephron", "n": 23}],
+   "beyond": true,
    "options": [
     "Her ADH is low again on a second sample taken while she drinks freely",
     "Her urine stays dilute at about 10 L a day on every collection while she drinks freely",
@@ -33689,6 +33742,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
   },
   {
    "q": "A 72-year-old man takes a drug that blocks angiotensin-converting enzyme. After three days of severe diarrhoea his blood pressure is low, and his GFR has fallen much further than in other patients with the same fluid loss. Which explains the extra fall?",
+   "slides": [{"src": "files/slides/physio-renal-gfr-reg/25.jpg", "lec": "Renal physiology 4: regulation of GFR", "n": 25}, {"src": "files/slides/physio-renal-gfr-reg/20.jpg", "lec": "Renal physiology 4: regulation of GFR", "n": 20}],
    "options": [
     "His afferent arterioles cannot dilate, as the myogenic response needs angiotensin II",
     "His macula densa senses too much NaCl and constricts the afferent arterioles",
@@ -33746,6 +33800,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
   },
   {
    "q": "A 35-year-old woman has a transplanted kidney, which has no nerve supply. During an operation for another problem, her mean arterial pressure falls from 100 to 80 mmHg, and later to 55 mmHg. Which predictions for the transplanted kidney are right?",
+   "slides": [{"src": "files/slides/physio-renal-gfr-reg/09.jpg", "lec": "Renal physiology 4: regulation of GFR", "n": 9}, {"src": "files/slides/physio-renal-gfr-reg/07.jpg", "lec": "Renal physiology 4: regulation of GFR", "n": 7}],
    "options": [
     "At 80 mmHg, flow is held only because sympathetic nerves constrict the efferent arterioles",
     "At 80 mmHg, its afferent arterioles dilate",
@@ -33808,6 +33863,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
   },
   {
    "q": "A 50-year-old man's blood tests show a raised aldosterone, while his renin and angiotensin II are normal. His blood pressure is normal. Which other result best explains this pattern?",
+   "slides": [{"src": "files/slides/physio-renal-gfr-reg/29.jpg", "lec": "Renal physiology 4: regulation of GFR", "n": 29}],
    "options": [
     "Increased renal sympathetic activity",
     "A raised plasma K+",
@@ -35645,6 +35701,7 @@ SINA.lectures["physio-renal-reabs"] = {
   },
   {
    "q": "A 30-year-old man has a GFR of 125 mL/min and passes 1 mL/min of urine. A toxin slightly damages his proximal tubules, so that tubular reabsorption falls by 2 percent of the filtered load while GFR stays at 125 mL/min. Which statements are right?",
+   "slides": [{"src": "files/slides/physio-renal-reabs/08.jpg", "lec": "Renal physiology 5: tubular reabsorption", "n": 8}],
    "options": [
     "Before the toxin he reabsorbed about 99 percent of his filtrate",
     "His GFR must have risen for urine to rise this much",
@@ -35707,6 +35764,7 @@ SINA.lectures["physio-renal-reabs"] = {
   },
   {
    "q": "A 55-year-old woman has a disease that destroys the deep renal medulla, including the long loops of her juxtamedullary nephrons. Her renal cortex and cortical nephrons are spared. What is her main problem with water balance, and why?",
+   "slides": [{"src": "files/slides/physio-renal-reabs/09.jpg", "lec": "Renal physiology 5: tubular reabsorption", "n": 9}, {"src": "files/slides/physio-renal-reabs/39.jpg", "lec": "Renal physiology 5: tubular reabsorption", "n": 39}],
    "options": [
     "She loses the 65 percent of salt and water reabsorption done in the loops",
     "Glucose spills into her urine, as SGLT works mainly in the long loops",
@@ -35764,6 +35822,7 @@ SINA.lectures["physio-renal-reabs"] = {
   },
   {
    "q": "A 25-year-old man has a GFR of 120 mL/min, about 173 L a day. A disease removes all hormonal control of water reabsorption, so none of the water that reaches the late nephron is reclaimed; his proximal tubules and descending limbs work normally. About how much urine could he pass in a day?",
+   "slides": [{"src": "files/slides/physio-renal-reabs/16.jpg", "lec": "Renal physiology 5: tubular reabsorption", "n": 16}],
    "options": [
     "About 1.5 L, as the proximal tubule reclaims most of the water",
     "About 35 L, the 20 percent that leaves the descending limb",
@@ -37449,6 +37508,7 @@ SINA.lectures["physio-renal-acidbase"] = {
   },
   {
    "q": "A 25-year-old man has a metabolic acid gain. His arterial HCO3− is 12 mEq/L and his PCO2 40 mmHg. Using pH = 6.1 + log [HCO3−] / (0.03 × PCO2), with log 10 = 1, which statements are right?",
+   "slides": [{"src": "files/slides/physio-renal-acidbase/14.jpg", "lec": "Renal physiology 6: acid-base balance", "n": 14}, {"src": "files/slides/physio-renal-acidbase/05.jpg", "lec": "Renal physiology 6: acid-base balance", "n": 5}],
    "options": [
     "His pH is about 7.1, an acidosis",
     "Raising his PCO2 would bring his pH back towards normal",
@@ -37511,6 +37571,7 @@ SINA.lectures["physio-renal-acidbase"] = {
   },
   {
    "q": "A 25-year-old man with a metabolic acid gain has an arterial HCO3− of 12 mEq/L, half the normal 24. Deep, fast breathing has lowered his PCO2 to 25 mmHg. Using pH = 6.1 + log [HCO3−] / (0.03 × PCO2), with log 16 ≈ 1.2, what is his pH, and what does it show?",
+   "slides": [{"src": "files/slides/physio-renal-acidbase/14.jpg", "lec": "Renal physiology 6: acid-base balance", "n": 14}],
    "options": [
     "About 6.9: a low PCO2 adds a second acidosis",
     "About 7.6: his lungs have overcorrected into alkalosis",
@@ -37568,6 +37629,7 @@ SINA.lectures["physio-renal-acidbase"] = {
   },
   {
    "q": "A 40-year-old woman has a heavy, continuing acid load. Her kidneys are secreting H+ at a high rate, and her urine pH has reached 4.5. Which change would let her kidneys go on excreting more H+?",
+   "slides": [{"src": "files/slides/physio-renal-acidbase/24.jpg", "lec": "Renal physiology 6: acid-base balance", "n": 24}],
    "options": [
     "Less carbonic anhydrase, so less HCO3− is reclaimed",
     "More ammonia from amino acids, trapping H+ as NH4+",
@@ -39219,6 +39281,7 @@ SINA.lectures["physio-bioen-intro"] = {
   },
   {
    "q": "A 40-year-old man's food diary for one day lists 80 g of protein, 250 g of carbohydrate including 50 g of added sugar, 70 g of fat, and three beers holding 42 g of alcohol in all. About how much energy did he take in?",
+   "slides": [{"src": "files/slides/physio-bioen-intro/19.jpg", "lec": "Bioenergetics 1: introduction", "n": 19}, {"src": "files/slides/physio-bioen-intro/18.jpg", "lec": "Bioenergetics 1: introduction", "n": 18}],
    "options": [
     "About 1 950 kcal, about 8 150 kJ",
     "About 2 240 kJ, about 535 kcal",
@@ -39276,6 +39339,7 @@ SINA.lectures["physio-bioen-intro"] = {
   },
   {
    "q": "A 50-year-old woman has been fed for months through a vein with glucose, amino acids including all nine essential ones, vitamins, minerals and water, but no fat at all. Her energy intake covers her needs. Which essential nutrients is she missing?",
+   "slides": [{"src": "files/slides/physio-bioen-intro/15.jpg", "lec": "Bioenergetics 1: introduction", "n": 15}],
    "options": [
     "Iodine and selenium",
     "Alpha-linolenic acid only, as she can make linoleic acid from it",
@@ -41678,6 +41742,7 @@ SINA.lectures["physio-bioen-regulation"] = {
   },
   {
    "q": "A 24-year-old woman gets bloating, gas, cramps and diarrhoea within two hours of drinking milk, yet table sugar, bread and fruit cause her no trouble. Which explanation fits?",
+   "slides": [{"src": "files/slides/physio-bioen-regulation/12.jpg", "lec": "Bioenergetics 2: regulation of energy metabolism", "n": 12}, {"src": "files/slides/physio-bioen-regulation/10.jpg", "lec": "Bioenergetics 2: regulation of energy metabolism", "n": 10}],
    "options": [
     "She lacks lactase, so lactose is absorbed whole into her blood",
     "She lacks the enzyme that digests cellulose, so the fibre ferments in her colon",
@@ -41735,6 +41800,7 @@ SINA.lectures["physio-bioen-regulation"] = {
   },
   {
    "q": "A 65-year-old man's leg artery is suddenly blocked, and his calf muscle has no oxygen. Using the lecture's tally, how much ATP can that muscle get from each glucose now, and how many times more glucose would it need to make the ATP that oxygen allowed?",
+   "slides": [{"src": "files/slides/physio-bioen-regulation/30.jpg", "lec": "Bioenergetics 2: regulation of energy metabolism", "n": 30}, {"src": "files/slides/physio-bioen-regulation/33.jpg", "lec": "Bioenergetics 2: regulation of energy metabolism", "n": 33}],
    "options": [
     "4 ATP per glucose, from glycolysis and the Krebs cycle, so 8 times more glucose",
     "2 ATP per glucose, so 16 times more glucose",
@@ -41792,6 +41858,7 @@ SINA.lectures["physio-bioen-regulation"] = {
   },
   {
    "q": "A 1-year-old boy has an inherited lack of glucose 6-phosphatase. His liver is large and packed with glycogen, yet his blood glucose falls low within a few hours of a meal. Which statements are right?",
+   "slides": [{"src": "files/slides/physio-bioen-regulation/40.jpg", "lec": "Bioenergetics 2: regulation of energy metabolism", "n": 40}, {"src": "files/slides/physio-bioen-regulation/39.jpg", "lec": "Bioenergetics 2: regulation of energy metabolism", "n": 39}],
    "options": [
     "Glucagon will raise his liver's glycogen breakdown, but not his blood glucose",
     "His glycogen keeps building up because glycogenesis after meals still works",
@@ -43254,6 +43321,7 @@ SINA.lectures["physio-bioen-lipids"] = {
   },
   {
    "q": "A 70 kg woman with the average body fat for women starts a hunger strike, drinking only water. She spends about 1 800 kcal a day. Using the lecture's values, about how many days of her energy needs does her fat hold?",
+   "slides": [{"src": "files/slides/physio-bioen-lipids/02.jpg", "lec": "Bioenergetics 3: lipid metabolism", "n": 2}],
    "options": [
     "About 88 days",
     "About 53 days",
@@ -43311,6 +43379,7 @@ SINA.lectures["physio-bioen-lipids"] = {
   },
   {
    "q": "A 10-year-old girl has an inherited lack of lipoprotein lipase activity in her capillary walls. After a fatty meal her plasma stays milky for many hours. Which statements are right?",
+   "slides": [{"src": "files/slides/physio-bioen-lipids/14.jpg", "lec": "Bioenergetics 3: lipid metabolism", "n": 14}, {"src": "files/slides/physio-bioen-lipids/10.jpg", "lec": "Bioenergetics 3: lipid metabolism", "n": 10}],
    "options": [
     "The particles left in her plasma are chylomicrons, about 90% triglyceride",
     "Her gut fails to absorb the fat, which is why the particles pile up",
@@ -44984,6 +45053,7 @@ SINA.lectures["physio-bioen-atp"] = {
   },
   {
    "q": "During a stroke, a 70-year-old woman's cortical neurons lose their blood supply, and their ATP runs out. Which statements are right for these neurons?",
+   "slides": [{"src": "files/slides/physio-bioen-atp/16.jpg", "lec": "Bioenergetics 4: ATP as energy source", "n": 16}, {"src": "files/slides/physio-bioen-atp/15.jpg", "lec": "Bioenergetics 4: ATP as energy source", "n": 15}],
    "options": [
     "Their terminals can no longer refill and recycle synaptic vesicles normally",
     "Action potentials fail at once, since ATP powers the Na+ upstroke",
@@ -45110,6 +45180,7 @@ SINA.lectures["physio-bioen-atp"] = {
   },
   {
    "q": "An experimental toxin lets ATP bind to myosin but stops myosin from hydrolysing it; ATP supply is normal. A resting fibre, its cross-bridges already energized, is exposed to the toxin and then stimulated repeatedly. After the first cycle, in what state do its cross-bridges end up?",
+   "slides": [{"src": "files/slides/physio-bioen-atp/21.jpg", "lec": "Bioenergetics 4: ATP as energy source", "n": 21}],
    "options": [
     "Detached as A + M·ATP and unable to re-energize, so the fibre is slack",
     "Detached as A + M·ADP·Pi, and ready to bind actin again when Ca2+ rises",
@@ -46874,6 +46945,7 @@ SINA.lectures["physio-bioen-balance"] = {
   },
   {
    "q": "Two patients arrive with poisoning of oxidative phosphorylation, one by cyanide and one by DNP. Both have low cellular ATP. Which single measurement best tells them apart?",
+   "slides": [{"src": "files/slides/physio-bioen-balance/05.jpg", "lec": "Bioenergetics 5: energy balance", "n": 5}],
    "options": [
     "The amount of ATP the mitochondria make",
     "The size of the mitochondrial proton gradient",
@@ -46928,6 +47000,7 @@ SINA.lectures["physio-bioen-balance"] = {
   },
   {
    "q": "A 4-year-old girl has had severe obesity and constant hunger since infancy. Her fat stores are large, yet no leptin can be detected in her blood. Which statements about her are right?",
+   "slides": [{"src": "files/slides/physio-bioen-balance/32.jpg", "lec": "Bioenergetics 5: energy balance", "n": 32}, {"src": "files/slides/physio-bioen-balance/15.jpg", "lec": "Bioenergetics 5: energy balance", "n": 15}],
    "options": [
     "Her constant hunger shows her stomach is making too much leptin",
     "Her POMC neurons get little stimulation, so her α-MSH output is low",
@@ -46990,6 +47063,7 @@ SINA.lectures["physio-bioen-balance"] = {
   },
   {
    "q": "A 25-year-old man has had severe obesity and a large appetite since childhood. His leptin is high, in proportion to his fat stores, and his POMC neurons release plenty of α-MSH. Where is the defect most likely?",
+   "slides": [{"src": "files/slides/physio-bioen-balance/31.jpg", "lec": "Bioenergetics 5: energy balance", "n": 31}, {"src": "files/slides/physio-bioen-balance/26.jpg", "lec": "Bioenergetics 5: energy balance", "n": 26}],
    "options": [
     "Leptin secretion by his adipocytes",
     "Y1 and Y5 receptors in the paraventricular nucleus",
@@ -48562,6 +48636,7 @@ SINA.lectures["physio-bioen-revision"] = {
   },
   {
    "q": "A 45-year-old man has long-standing obesity. His leptin and his insulin are both very high, yet his appetite is unchecked and his glucose control is worsening. He has no ob gene mutation. Which single mechanism in his hypothalamic neurons could blunt both his leptin and his insulin signals?",
+   "slides": [{"src": "files/slides/physio-bioen-revision/15.jpg", "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)", "n": 15}, {"src": "files/slides/physio-bioen-revision/18.jpg", "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)", "n": 18}],
    "options": [
     "Ghrelin activating his NPY/AgRP neurons through GHS-R",
     "An abnormal transporter that fails to carry leptin across his blood-brain barrier into the hypothalamus",
@@ -49825,6 +49900,7 @@ SINA.lectures["physio-renal-onsite"] = {
   },
   {
    "q": "A 45-year-old woman has a blood pressure of 175/105 mmHg. Imaging shows a narrowed artery to her left kidney, so pressure in that kidney's afferent arterioles is low. Which hormone pattern is most likely?",
+   "slides": [{"src": "files/slides/physio-renal-onsite/07.jpg", "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)", "n": 7}, {"src": "files/slides/physio-renal-onsite/09.jpg", "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)", "n": 9}],
    "options": [
     "Renin high, angiotensin II high, aldosterone high",
     "Renin high, angiotensin II low, aldosterone low",
@@ -49882,6 +49958,7 @@ SINA.lectures["physio-renal-onsite"] = {
   },
   {
    "q": "A 40-year-old man takes a drug that blocks the action of adenosine on the cells of his juxtaglomerular apparatus. His GFR then rises, so more NaCl reaches his macula densa. Which step of the normal response fails, and with what result?",
+   "slides": [{"src": "files/slides/physio-renal-onsite/05.jpg", "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)", "n": 5}],
    "options": [
     "The macula densa can no longer sense the NaCl, so its cells release no ATP at all",
     "Renin release rises through the macula densa, and angiotensin II brings GFR back to normal",
@@ -49939,6 +50016,7 @@ SINA.lectures["physio-renal-onsite"] = {
   },
   {
    "q": "Over one hour, a 30-year-old man receives 2 L of isotonic saline by vein, so his plasma volume rises while his plasma osmolarity stays the same. Which responses are expected?",
+   "slides": [{"src": "files/slides/physio-renal-onsite/12.jpg", "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)", "n": 12}, {"src": "files/slides/physio-renal-onsite/20.jpg", "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)", "n": 20}],
    "options": [
     "ANP dilates his afferent arterioles and constricts his efferent ones, raising GFR",
     "His vasopressin release rises, since his blood volume is higher",
@@ -50519,6 +50597,8 @@ SINA.lectures["physio-muscle-workshop"] = {
   },
   {
    "q": "Comparing electron micrographs of the same sarcomere relaxed and contracted, which changes are seen after contraction?",
+   "slides": [{"src": "files/slides/physio-muscle-workshop/30.jpg", "lec": "Muscle physiology workshop", "n": 30}],
+   "beyond": true,
    "options": [
     "The M line is wider",
     "The thin filaments are shorter",
@@ -50898,6 +50978,7 @@ SINA.lectures["physio-muscle-workshop"] = {
   },
   {
    "q": "A muscle fibre is stimulated a second time only after it has completely relaxed from the first twitch. What is the second twitch like?",
+   "slides": [{"src": "files/slides/physio-muscle-workshop/40.jpg", "lec": "Muscle physiology workshop", "n": 40}, {"src": "files/slides/physio-muscle-workshop/39.jpg", "lec": "Muscle physiology workshop", "n": 39}],
    "options": [
     "Fused into a sustained maximal contraction",
     "Identical to the first, with no summation",
@@ -51007,6 +51088,7 @@ SINA.lectures["physio-muscle-workshop"] = {
   },
   {
    "q": "A person sits completely relaxed, yet a resting muscle still has slight tension. What explains it?",
+   "beyond": true,
    "options": [
     "Some fibres are always active, giving baseline tone",
     "The Golgi tendon organs contract the muscle",
@@ -51124,6 +51206,8 @@ SINA.lectures["physio-muscle-workshop"] = {
   },
   {
    "q": "Compared with fast-twitch fibres, slow-twitch fibres:",
+   "slides": [{"src": "files/slides/physio-muscle-workshop/67.jpg", "lec": "Muscle physiology workshop", "n": 67}, {"src": "files/slides/physio-muscle-workshop/69.jpg", "lec": "Muscle physiology workshop", "n": 69}],
+   "beyond": true,
    "options": [
     "Take about three times as long to contract",
     "Are red from myoglobin and rich in capillaries",
@@ -51665,6 +51749,7 @@ SINA.lectures["physio-muscle-workshop"] = {
   },
   {
    "q": "A 48-year-old man felt a pop at his elbow while lifting a heavy box, and his biceps brachii no longer works; his brachialis, brachioradialis and triceps are intact. Which findings are expected?",
+   "slides": [{"src": "files/slides/physio-muscle-workshop/04.jpg", "lec": "Muscle physiology workshop", "n": 4}],
    "options": [
     "He can no longer flex the elbow, as the biceps is its main flexor",
     "A reverse curl with a pronated grip loses most strength, as the biceps does most of that lift",
@@ -51727,6 +51812,7 @@ SINA.lectures["physio-muscle-workshop"] = {
   },
   {
    "q": "A 19-year-old runs a 400 m race in about 50 seconds. Over the last 100 m his legs burn and he slows sharply, although he started with full glycogen stores. Which explains his fatigue best?",
+   "slides": [{"src": "files/slides/physio-muscle-workshop/68.jpg", "lec": "Muscle physiology workshop", "n": 68}, {"src": "files/slides/physio-muscle-workshop/73.jpg", "lec": "Muscle physiology workshop", "n": 73}],
    "options": [
     "His type I fibres, which power most of a sprint, have fatigued",
     "His stored ATP lasted only 1 to 5 seconds, and after that his muscle could make no more ATP",

@@ -3348,6 +3348,7 @@ SINA.lectures["biochem-preanalytical"] = {
   },
   {
    "q": "An 80-year-old woman has a glucose infusion running in her left forearm. The nurse draws blood from the same arm, just above the drip, and writes nothing about the infusion. Glucose is 4.8 g/L, sodium 128 mmol/L and potassium 3.3 mmol/L. She is not known to be diabetic, and her capillary glucose an hour earlier was normal. What do you do?",
+   "slides": [{"src": "files/slides/biochem-preanalytical/28.jpg", "lec": "Preanalytical phase of biochemical analyses", "n": 28}],
    "options": [
     "Repeat on the same arm after a dry pilot tube, with the tourniquet above the drip",
     "Resample from the opposite arm and note the drip and its type on the request",
@@ -3402,6 +3403,7 @@ SINA.lectures["biochem-preanalytical"] = {
   },
   {
    "q": "A 45-year-old man has a lipid profile at 3 p.m., two hours after lunch; the request does not say he has eaten. His serum is opalescent and his triglycerides are 2.40 g/L, laboratory reference below 1.50 g/L. A meal raises triglycerides by at most about 21%. What can you conclude?",
+   "slides": [{"src": "files/slides/biochem-preanalytical/35.jpg", "lec": "Preanalytical phase of biochemical analyses", "n": 35}, {"src": "files/slides/biochem-preanalytical/34.jpg", "lec": "Preanalytical phase of biochemical analyses", "n": 34}],
    "options": [
     "Subtracting 0.21 g/L for the meal gives a fasting value near 2.19 g/L, so it is high",
     "The meal can add up to 21%, which accounts for all of the excess, so the result can safely be ignored",
@@ -3456,6 +3458,7 @@ SINA.lectures["biochem-preanalytical"] = {
   },
   {
    "q": "A 60-year-old man walks briskly into the laboratory and is sampled at once, standing, with a tourniquet left on for 3 minutes because his veins are hard to find. Total calcium is 2.68 mmol/L and total proteins are raised. Which factors can have raised these results?",
+   "slides": [{"src": "files/slides/biochem-preanalytical/31.jpg", "lec": "Preanalytical phase of biochemical analyses", "n": 31}, {"src": "files/slides/biochem-preanalytical/42.jpg", "lec": "Preanalytical phase of biochemical analyses", "n": 42}],
    "options": [
     "Sampling upright straight after walking, with no 15 minutes of rest in one position",
     "Prolonged venous stasis from the tourniquet",
@@ -3514,6 +3517,7 @@ SINA.lectures["biochem-preanalytical"] = {
   },
   {
    "q": "A jaundiced man's dry tube travels in a clear bag on a sunny window sill and reaches the laboratory 5 hours after sampling, unseparated, at room temperature. Bilirubin comes back almost normal, potassium is 5.9 mmol/L, glucose is low and transaminases are higher than the day before. Which results are unreliable for the reason given?",
+   "slides": [{"src": "files/slides/biochem-preanalytical/54.jpg", "lec": "Preanalytical phase of biochemical analyses", "n": 54}, {"src": "files/slides/biochem-preanalytical/56.jpg", "lec": "Preanalytical phase of biochemical analyses", "n": 56}],
    "options": [
     "Bilirubin, falsely low because daylight degrades it",
     "None of them, provided the tube travelled upright",
@@ -3576,6 +3580,7 @@ SINA.lectures["biochem-preanalytical"] = {
   },
   {
    "q": "A 35-year-old woman is tested for a possible cortisol deficiency. Her blood is drawn at 10 p.m. in the emergency department, and the request gives no time. Cortisol is about half the laboratory's morning reference value. What is the right reading?",
+   "slides": [{"src": "files/slides/biochem-preanalytical/23.jpg", "lec": "Preanalytical phase of biochemical analyses", "n": 23}, {"src": "files/slides/biochem-preanalytical/24.jpg", "lec": "Preanalytical phase of biochemical analyses", "n": 24}],
    "options": [
     "Repeat at 10 p.m. after 15 minutes of rest, to remove posture effects",
     "Read it against a reference for her sex, which changes cortisol most",
@@ -3630,6 +3635,7 @@ SINA.lectures["biochem-preanalytical"] = {
   },
   {
    "q": "A 13-year-old boy has a check-up before a sports camp. The request gives no age, and the laboratory flags his alkaline phosphatase at about three times its adult upper limit. He is well, with no complaint. What best explains the result?",
+   "slides": [{"src": "files/slides/biochem-preanalytical/26.jpg", "lec": "Preanalytical phase of biochemical analyses", "n": 26}],
    "options": [
     "Training before the camp, since physical effort raises muscle enzymes",
     "Bone ALP from growth, read against an adult reference interval",
@@ -7181,6 +7187,7 @@ SINA.lectures["biochem-adrenal-medulla"] = {
   },
   {
    "q": "A 42-year-old man has bouts of headache, palpitations and sweating; between bouts his blood pressure is 128/82 mmHg. A pheochromocytoma is being considered. Which single result would argue most strongly against it?",
+   "slides": [{"src": "files/slides/biochem-adrenal-medulla/19.jpg", "lec": "Adrenal medulla hormones", "n": 19}, {"src": "files/slides/biochem-adrenal-medulla/17.jpg", "lec": "Adrenal medulla hormones", "n": 17}],
    "options": [
     "A normal blood pressure between the hypertensive bouts",
     "Normal plasma metaepinephrine and normetanephrine",
@@ -7239,6 +7246,7 @@ SINA.lectures["biochem-adrenal-medulla"] = {
   },
   {
    "q": "A 2-year-old boy has a firm abdominal mass. His 24-hour urine contains 14 mg of VMA, and urinary dopamine is high. Which statements are correct?",
+   "slides": [{"src": "files/slides/biochem-adrenal-medulla/15.jpg", "lec": "Adrenal medulla hormones", "n": 15}, {"src": "files/slides/biochem-adrenal-medulla/19.jpg", "lec": "Adrenal medulla hormones", "n": 19}],
    "options": [
     "Plasma metaepinephrine would have been the better first sample",
     "His VMA output is several times the usual daily amount",
@@ -7301,6 +7309,7 @@ SINA.lectures["biochem-adrenal-medulla"] = {
   },
   {
    "q": "During a hypertensive crisis, a woman with a pheochromocytoma is pale and sweating, with a pulse of 130 per minute, and over the next hours she has difficulty passing urine. Which signs are matched to the right mechanism?",
+   "slides": [{"src": "files/slides/biochem-adrenal-medulla/09.jpg", "lec": "Adrenal medulla hormones", "n": 9}, {"src": "files/slides/biochem-adrenal-medulla/12.jpg", "lec": "Adrenal medulla hormones", "n": 12}],
    "options": [
     "Raised blood pressure: alpha-2 vasoconstriction of skin and viscera",
     "Pallor: alpha-1 vasoconstriction in the skin",
@@ -7364,6 +7373,7 @@ SINA.lectures["biochem-adrenal-medulla"] = {
   },
   {
    "q": "A 3-year-old child is investigated for a rare inherited disorder. The first catecholamine of the synthesis chain is raised in plasma, while the second and third are almost undetectable. If a single enzyme of the synthesis chain is missing, which one is it?",
+   "slides": [{"src": "files/slides/biochem-adrenal-medulla/05.jpg", "lec": "Adrenal medulla hormones", "n": 5}],
    "options": [
     "Dopamine beta-hydroxylase",
     "Phenylethanolamine N-methyltransferase",
@@ -7422,6 +7432,7 @@ SINA.lectures["biochem-adrenal-medulla"] = {
   },
   {
    "q": "A 64-year-old man with Parkinson's disease takes a drug that blocks COMT. He now has bouts of hypertension and sweating, and his plasma metaepinephrine and normetanephrine are reported normal. Why could this result be falsely reassuring?",
+   "slides": [{"src": "files/slides/biochem-adrenal-medulla/14.jpg", "lec": "Adrenal medulla hormones", "n": 14}, {"src": "files/slides/biochem-adrenal-medulla/17.jpg", "lec": "Adrenal medulla hormones", "n": 17}],
    "options": [
     "They are formed by MAO in nerve endings, which his drug spares",
     "In an adult only the 24-hour urine is a valid sample",
@@ -7480,6 +7491,7 @@ SINA.lectures["biochem-adrenal-medulla"] = {
   },
   {
    "q": "A 36-year-old woman with permanent hypertension has plasma metaepinephrine and normetanephrine four times the upper limit on two samples. Imaging shows two normal adrenal glands. What is the best reading?",
+   "slides": [{"src": "files/slides/biochem-adrenal-medulla/17.jpg", "lec": "Adrenal medulla hormones", "n": 17}, {"src": "files/slides/biochem-adrenal-medulla/19.jpg", "lec": "Adrenal medulla hormones", "n": 19}],
    "options": [
     "A pheochromocytoma remains likely, as about 10% lie outside the adrenals",
     "Pheochromocytoma is excluded, and the pattern points instead to a neuroblastoma",
@@ -8121,6 +8133,7 @@ SINA.lectures["biochem-insulin"] = {
   },
   {
    "q": "A total absence of insulin:",
+   "slides": [{"src": "files/slides/biochem-insulin/03.jpg", "lec": "Insulin", "n": 3}],
    "options": [
     "Is compatible with normal life",
     "Is fatal only after many years",
@@ -8260,6 +8273,7 @@ SINA.lectures["biochem-insulin"] = {
   },
   {
    "q": "The insulin molecule:",
+   "slides": [{"src": "files/slides/biochem-insulin/05.jpg", "lec": "Insulin", "n": 5}],
    "options": [
     "Contains a single disulphide bridge",
     "Is a small protein of two chains",
@@ -8292,6 +8306,7 @@ SINA.lectures["biochem-insulin"] = {
   },
   {
    "q": "Number of amino acids in the insulin chains:",
+   "slides": [{"src": "files/slides/biochem-insulin/05.jpg", "lec": "Insulin", "n": 5}],
    "options": [
     "A chain 21, B chain 30",
     "A chain 30, B chain 21",
@@ -8320,6 +8335,7 @@ SINA.lectures["biochem-insulin"] = {
   },
   {
    "q": "The disulphide bridges of insulin:",
+   "slides": [{"src": "files/slides/biochem-insulin/05.jpg", "lec": "Insulin", "n": 5}],
    "options": [
     "Two link chain A to chain B",
     "They are absent from proinsulin",
@@ -8352,6 +8368,7 @@ SINA.lectures["biochem-insulin"] = {
   },
   {
    "q": "The insulin gene:",
+   "slides": [{"src": "files/slides/biochem-insulin/06.jpg", "lec": "Insulin", "n": 6}, {"src": "files/slides/biochem-insulin/09.jpg", "lec": "Insulin", "n": 9}],
    "options": [
     "Lies on the long arm of chromosome 11",
     "Lies on the short arm of chromosome 11",
@@ -8410,6 +8427,7 @@ SINA.lectures["biochem-insulin"] = {
   },
   {
    "q": "From the insulin gene to the secreted products, the order is:",
+   "slides": [{"src": "files/slides/biochem-insulin/06.jpg", "lec": "Insulin", "n": 6}, {"src": "files/slides/biochem-insulin/07.jpg", "lec": "Insulin", "n": 7}],
    "options": [
     "Proinsulin, pre-pro-insulin, insulin and C-peptide",
     "Pre-pro-insulin, proinsulin, insulin and C-peptide",
@@ -8556,6 +8574,7 @@ SINA.lectures["biochem-insulin"] = {
   },
   {
    "q": "C-peptide is freed from proinsulin by:",
+   "slides": [{"src": "files/slides/biochem-insulin/07.jpg", "lec": "Insulin", "n": 7}],
    "options": [
     "Reduction of the disulphide bridges",
     "Removal of the signal sequence",
@@ -8584,6 +8603,7 @@ SINA.lectures["biochem-insulin"] = {
   },
   {
    "q": "C peptide:",
+   "slides": [{"src": "files/slides/biochem-insulin/07.jpg", "lec": "Insulin", "n": 7}, {"src": "files/slides/biochem-insulin/06.jpg", "lec": "Insulin", "n": 6}],
    "options": [
     "Previously bound to insulin",
     "100% recycled and not secreted by the pancreas",
@@ -8697,6 +8717,7 @@ SINA.lectures["biochem-insulin"] = {
   },
   {
    "q": "A patient on insulin injections needs an estimate of his own beta-cell secretion. The useful marker:",
+   "slides": [{"src": "files/slides/biochem-insulin/07.jpg", "lec": "Insulin", "n": 7}],
    "options": [
     "Plasma C-peptide",
     "Serum fructosamines",
@@ -8834,6 +8855,7 @@ SINA.lectures["biochem-insulin"] = {
   },
   {
    "q": "Intracellular calcium in the beta cell:",
+   "slides": [{"src": "files/slides/biochem-insulin/09.jpg", "lec": "Insulin", "n": 9}, {"src": "files/slides/biochem-insulin/08.jpg", "lec": "Insulin", "n": 8}],
    "options": [
     "Blocks the exocytosis of insulin granules",
     "Stimulates contractile systems that move insulin vesicles",
@@ -8987,6 +9009,7 @@ SINA.lectures["biochem-insulin"] = {
   },
   {
    "q": "During its metabolism, insulin inhibits:",
+   "slides": [{"src": "files/slides/biochem-insulin/10.jpg", "lec": "Insulin", "n": 10}, {"src": "files/slides/biochem-insulin/11.jpg", "lec": "Insulin", "n": 11}],
    "options": [
     "Protein anabolism",
     "Glycolysis",
@@ -9223,6 +9246,7 @@ SINA.lectures["biochem-insulin"] = {
   },
   {
    "q": "A man ate a carbohydrate-rich meal two hours ago. In his liver, insulin now:",
+   "slides": [{"src": "files/slides/biochem-insulin/10.jpg", "lec": "Insulin", "n": 10}],
    "options": [
     "Stimulates glycolysis",
     "Stimulates gluconeogenesis",
@@ -9255,6 +9279,7 @@ SINA.lectures["biochem-insulin"] = {
   },
   {
    "q": "A patient has an untreated absolute insulin deficiency. Processes no longer restrained:",
+   "slides": [{"src": "files/slides/biochem-insulin/10.jpg", "lec": "Insulin", "n": 10}, {"src": "files/slides/biochem-insulin/11.jpg", "lec": "Insulin", "n": 11}],
    "options": [
     "Glycogenolysis in liver and muscle",
     "Lipolysis in the adipocytes",
@@ -9327,6 +9352,7 @@ SINA.lectures["biochem-insulin"] = {
   },
   {
    "q": "Insulin and gluconeogenesis:",
+   "slides": [{"src": "files/slides/biochem-insulin/13.jpg", "lec": "Insulin", "n": 13}, {"src": "files/slides/biochem-insulin/12.jpg", "lec": "Insulin", "n": 12}],
    "options": [
     "Insulin represses the expression of its genes",
     "Insulin inhibits the conversion of amino acids into glucose",
@@ -9643,6 +9669,7 @@ SINA.lectures["biochem-insulin"] = {
   },
   {
    "q": "Storage actions of insulin:",
+   "slides": [{"src": "files/slides/biochem-insulin/10.jpg", "lec": "Insulin", "n": 10}, {"src": "files/slides/biochem-insulin/11.jpg", "lec": "Insulin", "n": 11}],
    "options": [
     "Releasing fatty acids from adipocytes",
     "Building proteins from amino acids",
@@ -9716,6 +9743,7 @@ SINA.lectures["biochem-insulin"] = {
   },
   {
    "q": "Regarding insulin:",
+   "slides": [{"src": "files/slides/biochem-insulin/05.jpg", "lec": "Insulin", "n": 5}, {"src": "files/slides/biochem-insulin/09.jpg", "lec": "Insulin", "n": 9}],
    "options": [
     "It stimulates muscle absorption of amino acids",
     "Its A chain carries an intrachain disulphide bridge",
@@ -9749,6 +9777,7 @@ SINA.lectures["biochem-insulin"] = {
   },
   {
    "q": "Among the effects of insulin:",
+   "slides": [{"src": "files/slides/biochem-insulin/13.jpg", "lec": "Insulin", "n": 13}, {"src": "files/slides/biochem-insulin/12.jpg", "lec": "Insulin", "n": 12}],
    "options": [
     "Induction of fatty acid synthetase",
     "Activation of glycolysis in muscle",
@@ -9782,6 +9811,7 @@ SINA.lectures["biochem-insulin"] = {
   },
   {
    "q": "Insulin stimulates:",
+   "slides": [{"src": "files/slides/biochem-insulin/12.jpg", "lec": "Insulin", "n": 12}, {"src": "files/slides/biochem-insulin/11.jpg", "lec": "Insulin", "n": 11}],
    "options": [
     "The co-transport of glucose and sodium",
     "Lipolysis in the adipocytes",
@@ -9814,6 +9844,8 @@ SINA.lectures["biochem-insulin"] = {
   },
   {
    "q": "Two hours after a mixed meal, in a healthy adult:",
+   "slides": [{"src": "files/slides/biochem-insulin/10.jpg", "lec": "Insulin", "n": 10}, {"src": "files/slides/biochem-insulin/11.jpg", "lec": "Insulin", "n": 11}],
+   "beyond": true,
    "options": [
     "Insulin and C-peptide rise in the blood",
     "Protein catabolism in muscle increases",
@@ -10046,6 +10078,7 @@ SINA.lectures["biochem-insulin"] = {
   },
   {
    "q": "A treated diabetic patient's HbA1c gives information on:",
+   "slides": [{"src": "files/slides/biochem-insulin/14.jpg", "lec": "Insulin", "n": 14}],
    "options": [
     "Mean glycaemia over the last 2 to 3 months",
     "Blood glucose at the very moment of sampling",
@@ -10288,6 +10321,7 @@ SINA.lectures["biochem-insulin"] = {
   },
   {
    "q": "Normal fasting blood glucose, as noted on the diabetes slide:",
+   "slides": [{"src": "files/slides/biochem-insulin/14.jpg", "lec": "Insulin", "n": 14}],
    "options": [
     "0.70 to 1.10 g/L",
     "1.10 to 1.25 g/L",
@@ -10316,6 +10350,7 @@ SINA.lectures["biochem-insulin"] = {
   },
   {
    "q": "A 19-year-old with new diabetes has a fasting glucose of 2.6 g/L and ketones ++ on the urine strip. The ketonuria reflects:",
+   "slides": [{"src": "files/slides/biochem-insulin/11.jpg", "lec": "Insulin", "n": 11}, {"src": "files/slides/biochem-insulin/03.jpg", "lec": "Insulin", "n": 3}],
    "options": [
     "Excess glycogen synthesis in liver cells",
     "An overactive pentose phosphate pathway",
@@ -10344,6 +10379,8 @@ SINA.lectures["biochem-insulin"] = {
   },
   {
    "q": "A 34-year-old nurse with no diabetes is found confused at work; her capillary glucose is 0.32 g/l. Blood drawn before treatment shows a very high insulin and an undetectable C-peptide. What does this pair of results show?",
+   "slides": [{"src": "files/slides/biochem-insulin/07.jpg", "lec": "Insulin", "n": 7}],
+   "beyond": true,
    "options": [
     "Her beta cells secrete insulin but keep the C-peptide for recycling",
     "Hypoglycaemia has blocked C-peptide release while insulin release went on",
@@ -10402,6 +10439,7 @@ SINA.lectures["biochem-insulin"] = {
   },
   {
    "q": "A 61-year-old man is found with a blood glucose of 0.38 g/l. He has never injected insulin. Before glucose is given, his plasma insulin is high and his C-peptide is also high. Which statements fit these results?",
+   "slides": [{"src": "files/slides/biochem-insulin/07.jpg", "lec": "Insulin", "n": 7}, {"src": "files/slides/biochem-insulin/08.jpg", "lec": "Insulin", "n": 8}],
    "options": [
     "A hidden insulin injection could explain them",
     "The insulin is coming from his own beta cells",
@@ -10465,6 +10503,7 @@ SINA.lectures["biochem-insulin"] = {
   },
   {
    "q": "A 47-year-old man with diabetes had his treatment intensified three weeks ago. Since then his fasting glucose has fallen from 2.1 to 1.3 g/l, but an HbA1c done today has barely moved. How should the HbA1c be read?",
+   "slides": [{"src": "files/slides/biochem-insulin/14.jpg", "lec": "Insulin", "n": 14}],
    "options": [
     "A haemoglobinopathy is likely, so switch to fructosamines",
     "The new treatment is failing, since the HbA1c has not fallen",
@@ -10523,6 +10562,7 @@ SINA.lectures["biochem-insulin"] = {
   },
   {
    "q": "A 49-year-old woman has a fasting glucose of 1.45 g/l at a routine check. Her urine strip the same morning is negative for glucose. What is the right next step, and why?",
+   "slides": [{"src": "files/slides/biochem-insulin/14.jpg", "lec": "Insulin", "n": 14}],
    "options": [
     "Measure C-peptide to see whether her beta cells still work",
     "Repeat the fasting glucose; no glycosuria is expected below 1.7 g/l",
@@ -10581,6 +10621,7 @@ SINA.lectures["biochem-insulin"] = {
   },
   {
    "q": "A 16-year-old has had diabetes since the age of 9, and his C-peptide is undetectable. A relative suggests replacing his insulin by a tablet that closes the ATP-dependent potassium channels of beta cells. What would that tablet do for him?",
+   "slides": [{"src": "files/slides/biochem-insulin/08.jpg", "lec": "Insulin", "n": 8}],
    "options": [
     "Lower his glucose, since closing K+ channels depolarises the beta cell",
     "Raise his C-peptide while leaving his insulin unchanged",
@@ -14279,6 +14320,7 @@ SINA.lectures["biochem-hepatic"] = {
   },
   {
    "q": "A 67-year-old man has painless jaundice, itching, pale stools and weight loss. Total bilirubin is 180 µmol/L and free bilirubin 20 µmol/L; ALP and GGT are markedly raised, ALT mildly raised, and albumin is 41 g/L. His prothrombin time is prolonged by 5 seconds. What best explains the prolonged prothrombin time?",
+   "slides": [{"src": "files/slides/biochem-hepatic/26.jpg", "lec": "Hepatic biochemical exploration", "n": 26}],
    "options": [
     "Hepatocellular insufficiency, with no clotting-factor synthesis",
     "A tube left in daylight before the assay",
@@ -14333,6 +14375,7 @@ SINA.lectures["biochem-hepatic"] = {
   },
   {
    "q": "A 24-year-old has yellow eyes and skin. Total bilirubin is 63 µmol/L and conjugated bilirubin 3 µmol/L; AST, ALT, ALP and GGT are normal, and his stools look normal. Which statements are right?",
+   "slides": [{"src": "files/slides/biochem-hepatic/36.jpg", "lec": "Hepatic biochemical exploration", "n": 36}],
    "options": [
     "His unconjugated bilirubin is about 60 µmol/L",
     "This is a cholestatic jaundice",
@@ -14394,6 +14437,7 @@ SINA.lectures["biochem-hepatic"] = {
   },
   {
    "q": "A 45-year-old with alcoholic cirrhosis is admitted in severe liver failure: albumin 22 g/L, prothrombin time prolonged by 8 seconds, ammonaemia 1.8 mg/L. Ceruloplasmin comes back very low, and a junior doctor suggests Wilson's disease. What is the soundest reading?",
+   "slides": [{"src": "files/slides/biochem-hepatic/46.jpg", "lec": "Hepatic biochemical exploration", "n": 46}],
    "options": [
     "The low ceruloplasmin reflects an acute inflammation",
     "A very low ceruloplasmin proves Wilson's disease, whatever the state of the liver",
@@ -14448,6 +14492,7 @@ SINA.lectures["biochem-hepatic"] = {
   },
   {
    "q": "A 40-year-old with no symptoms has a routine liver panel drawn by syringe after a difficult puncture. The serum is pink. AST is 95 IU/L and LDH 620 IU/L, while ALT, ALP, GGT and bilirubin are normal. He has no chest pain and has not exercised. What do you do?",
+   "slides": [{"src": "files/slides/biochem-hepatic/21.jpg", "lec": "Hepatic biochemical exploration", "n": 21}, {"src": "files/slides/biochem-hepatic/23.jpg", "lec": "Hepatic biochemical exploration", "n": 23}],
    "options": [
     "Redraw without haemolysis, since red cells hold about 20 times the plasma AST",
     "Investigate an acute viral or toxic hepatitis, since AST measures cytolysis",
@@ -14502,6 +14547,7 @@ SINA.lectures["biochem-hepatic"] = {
   },
   {
    "q": "A 3-day-old boy becomes drowsy and vomits after starting milk feeds. Ammonaemia is 3.5 mg/L, reference 0.3 to 0.7. AST, ALT, bilirubin and albumin are normal for his age, and so is his prothrombin time. Which cause fits best?",
+   "slides": [{"src": "files/slides/biochem-hepatic/40.jpg", "lec": "Hepatic biochemical exploration", "n": 40}],
    "options": [
     "An acute hepatitis with massive cytolysis",
     "A severe hepatocellular insufficiency",
@@ -14556,6 +14602,7 @@ SINA.lectures["biochem-hepatic"] = {
   },
   {
    "q": "A 72-year-old woman broke her hip three weeks ago and is recovering well. A routine panel shows ALP at twice its upper limit, while GGT, AST, ALT and bilirubin are normal. What is the most likely source of the ALP?",
+   "slides": [{"src": "files/slides/biochem-hepatic/32.jpg", "lec": "Hepatic biochemical exploration", "n": 32}, {"src": "files/slides/biochem-hepatic/31.jpg", "lec": "Hepatic biochemical exploration", "n": 31}],
    "options": [
     "Bone, from consolidation of the fracture",
     "A liver metastasis, since ALP rises in liver cancers",
@@ -20428,6 +20475,7 @@ SINA.lectures["biochem-steroids"] = {
   },
   {
    "q": "A newborn girl has ambiguous external genitalia. Blood shows low cortisol, high ACTH and high androstenedione. Which additional finding would point to 11β-hydroxylase deficiency rather than 21-hydroxylase deficiency?",
+   "slides": [{"src": "files/slides/biochem-steroids/63.jpg", "lec": "Steroid hormones", "n": 63}],
    "options": [
     "Episodes of dehydration that resist rehydration",
     "Hypertension with raised deoxycorticosterone",
@@ -20486,6 +20534,7 @@ SINA.lectures["biochem-steroids"] = {
   },
   {
    "q": "A 38-year-old woman has fatigue, a blood pressure of 90/60 mmHg and darkening of her skin creases. Blood shows low cortisol, sodium 128 mmol/l and potassium 6.1 mmol/l. What ACTH level do you expect, and why?",
+   "slides": [{"src": "files/slides/biochem-steroids/58.jpg", "lec": "Steroid hormones", "n": 58}],
    "options": [
     "Low: a pituitary failure would explain both the low cortisol and the low aldosterone",
     "Normal: in a primary disease only the adrenal gland is affected",
@@ -20544,6 +20593,7 @@ SINA.lectures["biochem-steroids"] = {
   },
   {
    "q": "A 45-year-old woman has fatigue, low blood pressure and a low blood cortisol, but no darkening of her skin. Sodium is 138 mmol/l and potassium 4.2 mmol/l. Which reading fits best?",
+   "slides": [{"src": "files/slides/biochem-steroids/60.jpg", "lec": "Steroid hormones", "n": 60}, {"src": "files/slides/biochem-steroids/58.jpg", "lec": "Steroid hormones", "n": 58}],
    "options": [
     "A central hypocorticism, with a low ACTH expected",
     "A 21-hydroxylase deficiency revealed in adulthood",
@@ -20602,6 +20652,7 @@ SINA.lectures["biochem-steroids"] = {
   },
   {
    "q": "A 44-year-old man has moderate hypertension, and primary hyperaldosteronism from a zona glomerulosa adenoma is suspected. Which result would make you doubt this diagnosis?",
+   "slides": [{"src": "files/slides/biochem-steroids/61.jpg", "lec": "Steroid hormones", "n": 61}, {"src": "files/slides/biochem-steroids/44.jpg", "lec": "Steroid hormones", "n": 44}],
    "options": [
     "A blood pressure of 165/100 mmHg",
     "A low blood H+ concentration",
@@ -20660,6 +20711,7 @@ SINA.lectures["biochem-steroids"] = {
   },
   {
    "q": "A 61-year-old woman, ten years past menopause, has a body mass index of 37 kg/m² and is being assessed for breast cancer risk. Which chain best explains why her oestrogen exposure exceeds that of a lean woman of her age?",
+   "slides": [{"src": "files/slides/biochem-steroids/36.jpg", "lec": "Steroid hormones", "n": 36}, {"src": "files/slides/biochem-steroids/37.jpg", "lec": "Steroid hormones", "n": 37}],
    "options": [
     "Her ovaries keep making oestradiol, stimulated by the excess fat",
     "Adipose aromatase turns testosterone into oestriol",
@@ -20718,6 +20770,7 @@ SINA.lectures["biochem-steroids"] = {
   },
   {
    "q": "At 34 weeks of pregnancy, a woman's oestriol output is followed as a window on the pregnancy. For oestriol to be made at this stage, which tissues must be working?",
+   "slides": [{"src": "files/slides/biochem-steroids/40.jpg", "lec": "Steroid hormones", "n": 40}, {"src": "files/slides/biochem-steroids/39.jpg", "lec": "Steroid hormones", "n": 39}],
    "options": [
     "The fetal adrenal",
     "The fetal liver",
@@ -23048,6 +23101,7 @@ SINA.lectures["biochem-cardiac"] = {
   },
   {
    "q": "A 63-year-old man comes to clinic on Thursday morning. On Sunday night, about 96 hours ago, he had 40 minutes of crushing chest pain and stayed at home. Today his ECG is abnormal and his cardiac troponin I is within the reference range. How should this troponin result be read?",
+   "slides": [{"src": "files/slides/biochem-cardiac/06.jpg", "lec": "Cardiac biochemical exploration", "n": 6}],
    "options": [
     "It does not exclude infarction: cTnI can clear by 75 hours, cTnT lasts over ten days",
     "It points away from infarction and towards a non-ischaemic myocardial attack",
@@ -23106,6 +23160,7 @@ SINA.lectures["biochem-cardiac"] = {
   },
   {
    "q": "A 24-year-old man has had fever and a sore throat for a week, then chest pain since this morning. His ECG is abnormal and a hypersensitive cardiac troponin is raised. His CRP is 95 mg/l. Before any imaging, which statements are correct?",
+   "slides": [{"src": "files/slides/biochem-cardiac/07.jpg", "lec": "Cardiac biochemical exploration", "n": 7}],
    "options": [
     "A troponin C assay would confirm that the troponin comes from the heart",
     "The raised troponin alone does not prove an acute coronary syndrome",
@@ -23238,6 +23293,7 @@ SINA.lectures["biochem-cardiac"] = {
   },
   {
    "q": "A 68-year-old man with chronic heart failure had a BNP of 420 pg/ml in the hospital laboratory in March. In June his family doctor sends an NT-proBNP to a private laboratory: 1,150 pg/ml. He says he feels no worse. What can be concluded about his heart failure?",
+   "slides": [{"src": "files/slides/biochem-cardiac/10.jpg", "lec": "Cardiac biochemical exploration", "n": 10}],
    "options": [
     "It has worsened, unless his body mass index has risen since March",
     "It is stable, as the two peptides have the same diagnostic value in practice",
@@ -23296,6 +23352,7 @@ SINA.lectures["biochem-cardiac"] = {
   },
   {
    "q": "A 52-year-old smoker with no symptoms asks for an assessment of his coronary risk. Four days ago he had a dental abscess drained. An ultrasensitive CRP today is 38 mg/l. What is the right next step?",
+   "slides": [{"src": "files/slides/biochem-cardiac/12.jpg", "lec": "Cardiac biochemical exploration", "n": 12}, {"src": "files/slides/biochem-cardiac/11.jpg", "lec": "Cardiac biochemical exploration", "n": 11}],
    "options": [
     "Accept it, since the ultrasensitive assay reads up to a few tens of mg/l",
     "Measure troponin, as a CRP this high suggests myocardial damage",
@@ -26880,6 +26937,7 @@ SINA.lectures["biochem-renal"] = {
   },
   {
    "q": "A well 40-year-old man of normal build has a serum creatinine of 11 mg/L. His 24-hour urine measures 0.72 L, with a urinary creatinine of 1100 mg/L. Using Clearance = U x V / P, what is his creatinine clearance, and what is the likeliest explanation?",
+   "slides": [{"src": "files/slides/biochem-renal/20.jpg", "lec": "Renal biochemical exploration", "n": 20}, {"src": "files/slides/biochem-renal/15.jpg", "lec": "Renal biochemical exploration", "n": 15}],
    "options": [
     "100 mL/min, normal once the diuresis is counted as 1 mL/min",
     "50 mL/min, falsely low because creatinine clearance depends on the diuresis",
@@ -26934,6 +26992,7 @@ SINA.lectures["biochem-renal"] = {
   },
   {
    "q": "A 62-year-old man with long-standing kidney disease has a serum creatinine of 60 mg/L, a urinary creatinine of 600 mg/L and a 24-hour diuresis of 1.73 L, about 1.2 mL/min. K+ is 6.8 mmol/L, bicarbonate 15 mmol/L, calcium low, phosphate high and PTH high. Which statements are right?",
+   "slides": [{"src": "files/slides/biochem-renal/21.jpg", "lec": "Renal biochemical exploration", "n": 21}, {"src": "files/slides/biochem-renal/10.jpg", "lec": "Renal biochemical exploration", "n": 10}],
    "options": [
     "His creatinine clearance is about 12 mL/min, a severe renal failure",
     "Low calcium with a high PTH is a secondary hypoparathyroidism",
@@ -26995,6 +27054,7 @@ SINA.lectures["biochem-renal"] = {
   },
   {
    "q": "A 70-year-old with chronic renal failure has Na+ 140, K+ 5, urea 40 and glucose 5 mmol/L. Using [(Na + K) x 2] + urea + glucose, reference 290 +/- 5 mOsmol/L, what is his osmolality, and what raises it?",
+   "slides": [{"src": "files/slides/biochem-renal/10.jpg", "lec": "Renal biochemical exploration", "n": 10}, {"src": "files/slides/biochem-renal/06.jpg", "lec": "Renal biochemical exploration", "n": 6}],
    "options": [
     "295 mOsmol/L, normal, since his sodium is normal",
     "335 mOsmol/L, raised by the urea he cannot excrete",
@@ -27123,6 +27183,7 @@ SINA.lectures["biochem-renal"] = {
   },
   {
    "q": "A 50-year-old man with recurrent gout attacks is sampled fasting after 3 days of a purine-free diet. His uric acid is drawn in the grey oxalate-fluoride tube used for his glucose and comes back at 12 mg/L, reference 30 to 70 mg/L. What is the best next step?",
+   "slides": [{"src": "files/slides/biochem-renal/08.jpg", "lec": "Renal biochemical exploration", "n": 8}],
    "options": [
     "Accept the low value as the expected effect of the three purine-free days",
     "Repeat on a plain serum tube: the grey tube additive inhibits uricase",
@@ -31434,6 +31495,7 @@ SINA.lectures["biochem-spe"] = {
   },
   {
    "q": "A 28-year-old man has had swelling of both legs and of the eyelids for two weeks. He has no fever. His serum protein electrophoresis is shown. Which reading of the trace, and which next analysis, fit best?",
+   "slides": [{"src": "files/slides/biochem-spe/22.jpg", "lec": "Serum protein electrophoresis", "n": 22}, {"src": "files/slides/biochem-spe/24.jpg", "lec": "Serum protein electrophoresis", "n": 24}],
    "img": "files/spe/trace-01.svg",
    "options": [
     "Very low albumin, tall alpha-2; look for proteins in the urine",
@@ -31518,6 +31580,7 @@ SINA.lectures["biochem-spe"] = {
   },
   {
    "q": "A 30-year-old woman with leg oedema has a total protein of 50.5 g/L and an albumin of 17 g/L; her trace is shown. Choose all the statements that are right.",
+   "slides": [{"src": "files/slides/biochem-spe/14.jpg", "lec": "Serum protein electrophoresis", "n": 14}, {"src": "files/slides/biochem-spe/22.jpg", "lec": "Serum protein electrophoresis", "n": 22}],
    "img": "files/spe/trace-01L.svg",
    "options": [
     "Her total protein is below the 60 to 80 g/L reference range",
@@ -31583,6 +31646,7 @@ SINA.lectures["biochem-spe"] = {
   },
   {
    "q": "A 52-year-old man has had a cough and a fever of 39 °C for four days; the chest signs point to pneumonia. CRP is 85 mg/L, total protein 72.5 g/L and albumin 34 g/L. His trace is shown. Choose all the statements that are right.",
+   "slides": [{"src": "files/slides/biochem-spe/23.jpg", "lec": "Serum protein electrophoresis", "n": 23}, {"src": "files/slides/biochem-spe/31.jpg", "lec": "Serum protein electrophoresis", "n": 31}],
    "img": "files/spe/trace-03.svg",
    "options": [
     "The alpha-2 rise calls for an immunofixation to name the protein",
@@ -31648,6 +31712,7 @@ SINA.lectures["biochem-spe"] = {
   },
   {
    "q": "A 31-year-old woman at 33 weeks of her first pregnancy feels well: temperature 36.8 °C, CRP 4 mg/L, no oedema. A protein electrophoresis requested by another team gives this trace, with total protein 72.5 g/L and albumin 34 g/L. What is the most reasonable reading?",
+   "slides": [{"src": "files/slides/biochem-spe/16.jpg", "lec": "Serum protein electrophoresis", "n": 16}],
    "img": "files/spe/trace-03.svg",
    "options": [
     "An acute inflammatory syndrome; search for a hidden infection",
@@ -31705,6 +31770,7 @@ SINA.lectures["biochem-spe"] = {
   },
   {
    "q": "A 36-year-old man is well nourished, his weight is stable and his CRP is 2 mg/L. Two electrophoreses taken a year apart give the same trace, shown here. Which fraction is disrupted, and which cause fits best?",
+   "slides": [{"src": "files/slides/biochem-spe/23.jpg", "lec": "Serum protein electrophoresis", "n": 23}],
    "img": "files/spe/trace-04.svg",
    "options": [
     "Alpha-1 nearly flat; low protein intake from malnutrition",
@@ -31762,6 +31828,8 @@ SINA.lectures["biochem-spe"] = {
   },
   {
    "q": "A 67-year-old man has had back and rib pain for two months, and his calcium is raised. Total protein is 96 g/L and albumin 34 g/L. His trace is shown. Choose all the statements that are right.",
+   "slides": [{"src": "files/slides/biochem-spe/27.jpg", "lec": "Serum protein electrophoresis", "n": 27}, {"src": "files/slides/biochem-spe/14.jpg", "lec": "Serum protein electrophoresis", "n": 14}],
+   "beyond": true,
    "img": "files/spe/trace-05.svg",
    "options": [
     "The gamma zone holds a narrow-based peak, a monoclonal pattern",
@@ -31827,6 +31895,8 @@ SINA.lectures["biochem-spe"] = {
   },
   {
    "q": "A 67-year-old man with back and rib pain and a raised calcium has this trace; total protein is 96 g/L and CRP 3 mg/L. Which analyses should be requested first? Choose all that apply.",
+   "slides": [{"src": "files/slides/biochem-spe/28.jpg", "lec": "Serum protein electrophoresis", "n": 28}, {"src": "files/slides/biochem-spe/29.jpg", "lec": "Serum protein electrophoresis", "n": 29}],
+   "beyond": true,
    "img": "files/spe/trace-05L.svg",
    "options": [
     "Ferritin and transferrin",
@@ -31866,6 +31936,7 @@ SINA.lectures["biochem-spe"] = {
   },
   {
    "q": "A 76-year-old woman with no complaints has a check-up electrophoresis. Calcium is normal, CRP is 3 mg/L, the blood went into a dry tube, and the same picture comes back when the serum is run a second time. Total protein is 77 g/L. What is the best next step?",
+   "slides": [{"src": "files/slides/biochem-spe/28.jpg", "lec": "Serum protein electrophoresis", "n": 28}, {"src": "files/slides/biochem-spe/27.jpg", "lec": "Serum protein electrophoresis", "n": 27}],
    "img": "files/spe/trace-02L.svg",
    "options": [
     "No further test, since such peaks are often benign at her age",
@@ -31950,6 +32021,7 @@ SINA.lectures["biochem-spe"] = {
   },
   {
    "q": "A 48-year-old man was treated for pneumonia two months ago. During the pneumonia his CRP was 190 mg/L and his electrophoresis showed raised alpha-1 and alpha-2 with a small narrow gamma peak. He is now well, CRP 3 mg/L, and today's trace is shown. What does it show, and what comes next?",
+   "slides": [{"src": "files/slides/biochem-spe/18.jpg", "lec": "Serum protein electrophoresis", "n": 18}, {"src": "files/slides/biochem-spe/28.jpg", "lec": "Serum protein electrophoresis", "n": 28}],
    "img": "files/spe/trace-02.svg",
    "options": [
     "Inflammation has resolved and the trace is normal; stop here",
@@ -32007,6 +32079,7 @@ SINA.lectures["biochem-spe"] = {
   },
   {
    "q": "A 58-year-old woman has a urinary infection with a temperature of 38.2 °C and a CRP of 45 mg/L. A protein electrophoresis is done; her trace is shown. Can the narrow peak be put down to the infection?",
+   "slides": [{"src": "files/slides/biochem-spe/18.jpg", "lec": "Serum protein electrophoresis", "n": 18}, {"src": "files/slides/biochem-spe/28.jpg", "lec": "Serum protein electrophoresis", "n": 28}],
    "img": "files/spe/trace-02.svg",
    "options": [
     "No: CRP this low cannot show; type the peak by immunofixation",
@@ -32064,6 +32137,8 @@ SINA.lectures["biochem-spe"] = {
   },
   {
    "q": "A 63-year-old man is admitted with a severe pneumonia and a temperature of 39.6 °C. Total protein is 74.5 g/L and albumin 31 g/L. His trace is shown. Which analyses should be requested first? Choose all that apply.",
+   "slides": [{"src": "files/slides/biochem-spe/18.jpg", "lec": "Serum protein electrophoresis", "n": 18}],
+   "beyond": true,
    "img": "files/spe/trace-19.svg",
    "options": [
     "CRP, then followed until the infection is controlled",
@@ -32128,6 +32203,7 @@ SINA.lectures["biochem-spe"] = {
   },
   {
    "q": "A 60-year-old man has a protein electrophoresis before surgery. He has no bone pain, his calcium is normal and his CRP is 5 mg/L. The laboratory reports a small extra peak; the trace is shown. Before requesting an immunofixation, what should be checked first?",
+   "slides": [{"src": "files/slides/biochem-spe/20.jpg", "lec": "Serum protein electrophoresis", "n": 20}, {"src": "files/slides/biochem-spe/07.jpg", "lec": "Serum protein electrophoresis", "n": 7}],
    "img": "files/spe/trace-06.svg",
    "options": [
     "Whether the CRP has risen above 100 mg/L since",
@@ -32185,6 +32261,7 @@ SINA.lectures["biochem-spe"] = {
   },
   {
    "q": "A 29-year-old man has had recurring fevers for three months. Total protein is 88 g/L and albumin 38 g/L; his trace is shown. Which reading and next step are right?",
+   "slides": [{"src": "files/slides/biochem-spe/27.jpg", "lec": "Serum protein electrophoresis", "n": 27}],
    "img": "files/spe/trace-08.svg",
    "options": [
     "A narrow-based gamma peak; type it by immunofixation",
@@ -32242,6 +32319,7 @@ SINA.lectures["biochem-spe"] = {
   },
   {
    "q": "A 58-year-old man who drinks heavily has ascites and spider angiomas. Total protein is 75.6 g/L and albumin 27 g/L; his trace is shown. Choose all the statements that are right.",
+   "slides": [{"src": "files/slides/biochem-spe/25.jpg", "lec": "Serum protein electrophoresis", "n": 25}, {"src": "files/slides/biochem-spe/22.jpg", "lec": "Serum protein electrophoresis", "n": 22}],
    "img": "files/spe/trace-09.svg",
    "options": [
     "Albumin is low because the liver makes too little",
@@ -32307,6 +32385,8 @@ SINA.lectures["biochem-spe"] = {
   },
   {
    "q": "A 44-year-old woman has heavy periods, has felt tired for months and looks pale. Total protein is 77.5 g/L. Her trace is shown. Which analyses should be requested first? Choose all that apply.",
+   "slides": [{"src": "files/slides/biochem-spe/15.jpg", "lec": "Serum protein electrophoresis", "n": 15}],
+   "beyond": true,
    "img": "files/spe/trace-10.svg",
    "options": [
     "Serum ferritin",
@@ -32371,6 +32451,8 @@ SINA.lectures["biochem-spe"] = {
   },
   {
    "q": "A 64-year-old woman has bone pain and a raised calcium. Total protein is 82.5 g/L; her trace is shown. Which reading and next analysis are right?",
+   "slides": [{"src": "files/slides/biochem-spe/27.jpg", "lec": "Serum protein electrophoresis", "n": 27}, {"src": "files/slides/biochem-spe/30.jpg", "lec": "Serum protein electrophoresis", "n": 30}],
+   "beyond": true,
    "img": "files/spe/trace-13.svg",
    "options": [
     "Beta raised, as often between 40 and 70 years, so no further test",
@@ -32428,6 +32510,7 @@ SINA.lectures["biochem-spe"] = {
   },
   {
    "q": "A 45-year-old man has had a cough, night sweats and weight loss for three months; his sedimentation rate is high. Total protein is 76.6 g/L and albumin 31 g/L; his trace is shown. Choose all the statements that are right.",
+   "slides": [{"src": "files/slides/biochem-spe/23.jpg", "lec": "Serum protein electrophoresis", "n": 23}, {"src": "files/slides/biochem-spe/27.jpg", "lec": "Serum protein electrophoresis", "n": 27}],
    "img": "files/spe/trace-11.svg",
    "options": [
     "The A/G ratio of about 0.68 points to a nephrotic syndrome",
@@ -32493,6 +32576,7 @@ SINA.lectures["biochem-spe"] = {
   },
   {
    "q": "A 34-year-old woman receiving chemotherapy for a breast cancer has had three bacterial infections in four months. Total protein is 64 g/L; her trace is shown. Which explanation fits best?",
+   "slides": [{"src": "files/slides/biochem-spe/26.jpg", "lec": "Serum protein electrophoresis", "n": 26}, {"src": "files/slides/biochem-spe/30.jpg", "lec": "Serum protein electrophoresis", "n": 30}],
    "img": "files/spe/trace-12.svg",
    "options": [
     "A primary immune deficiency",
@@ -32553,6 +32637,7 @@ SINA.lectures["biochem-spe"] = {
   },
   {
    "q": "A 4-month-old boy is thriving and has had a single ear infection, cured with an antibiotic. A protein electrophoresis was done during a work-up; his trace is shown. How should the low gamma fraction be read first?",
+   "slides": [{"src": "files/slides/biochem-spe/26.jpg", "lec": "Serum protein electrophoresis", "n": 26}, {"src": "files/slides/biochem-spe/16.jpg", "lec": "Serum protein electrophoresis", "n": 16}],
    "img": "files/spe/trace-12L.svg",
    "options": [
     "As a primary immune deficiency to work up now",
@@ -32610,6 +32695,7 @@ SINA.lectures["biochem-spe"] = {
   },
   {
    "q": "A healthy 26-year-old woman takes no medicine. Two earlier electrophoreses, years apart, showed the same picture, and so does her mother's. Today's trace is shown. What is the most likely explanation, and what follows?",
+   "slides": [{"src": "files/slides/biochem-spe/21.jpg", "lec": "Serum protein electrophoresis", "n": 21}],
    "img": "files/spe/trace-14.svg",
    "options": [
     "Two inherited albumins of different structure; no action",
@@ -32667,6 +32753,7 @@ SINA.lectures["biochem-spe"] = {
   },
   {
    "q": "A 50-year-old man's blood was drawn with difficulty after several attempts and reached the laboratory two hours later. He is not anaemic and has no jaundice. His trace is shown. Which fraction is disturbed, and what should be done?",
+   "slides": [{"src": "files/slides/biochem-spe/19.jpg", "lec": "Serum protein electrophoresis", "n": 19}],
    "img": "files/spe/trace-15.svg",
    "options": [
     "Alpha-2, lowered by haptoglobin loss; investigate a haemolysis in the body",
@@ -32724,6 +32811,7 @@ SINA.lectures["biochem-spe"] = {
   },
   {
    "q": "A 40-year-old woman has tiredness and an enlarged spleen. Total protein is 67.5 g/L; her trace is shown. The sample came from a dry tube and is not haemolysed. Which analysis should be requested first?",
+   "slides": [{"src": "files/slides/biochem-spe/24.jpg", "lec": "Serum protein electrophoresis", "n": 24}],
    "img": "files/spe/trace-17.svg",
    "options": [
     "Haptoglobin",
@@ -32784,6 +32872,7 @@ SINA.lectures["biochem-spe"] = {
   },
   {
    "q": "A 23-year-old woman has had fever and joint pains for two weeks. Total protein is 69.7 g/L; her trace is shown. Which fraction is disturbed, and which assays come first?",
+   "slides": [{"src": "files/slides/biochem-spe/25.jpg", "lec": "Serum protein electrophoresis", "n": 25}],
    "img": "files/spe/trace-18.svg",
    "options": [
     "Beta-1 is raised; assay ferritin and transferrin",
@@ -32844,6 +32933,7 @@ SINA.lectures["biochem-spe"] = {
   },
   {
    "q": "A 74-year-old man who lives alone has lost 9 kg over six months. He has no oedema and no fever, his CRP is 3 mg/L and there is no protein in his urine. Total protein is 42 g/L and albumin 24 g/L; his trace is shown. Choose all the statements that are right.",
+   "slides": [{"src": "files/slides/biochem-spe/14.jpg", "lec": "Serum protein electrophoresis", "n": 14}, {"src": "files/slides/biochem-spe/22.jpg", "lec": "Serum protein electrophoresis", "n": 22}],
    "img": "files/spe/trace-16.svg",
    "options": [
     "The normal-looking shape hides low concentrations that the g/L values reveal",
@@ -37189,6 +37279,7 @@ SINA.lectures["biochem-lipids"] = {
   },
   {
    "q": "A 56-year-old man who smokes has a lipid profile after a 12-hour fast: total cholesterol 6.2 mmol/l, HDL cholesterol 1.0 mmol/l, triglycerides 2.2 mmol/l. What is his LDL cholesterol, and how does it compare with his target?",
+   "slides": [{"src": "files/slides/biochem-lipids/26.jpg", "lec": "Exploration of a lipid anomaly", "n": 26}, {"src": "files/slides/biochem-lipids/27.jpg", "lec": "Exploration of a lipid anomaly", "n": 27}],
    "options": [
     "4.76 mmol/l, above his target of 2.6 mmol/l",
     "5.2 mmol/l, above his target of 2.6 mmol/l",
@@ -37247,6 +37338,7 @@ SINA.lectures["biochem-lipids"] = {
   },
   {
    "q": "A 50-year-old man's fasting profile shows total cholesterol 2.90 g/l, HDL cholesterol 0.38 g/l and triglycerides 4.80 g/l. A resident calculates LDL as 2.90 - 0.38 - 0.96 = 1.56 g/l and calls it reassuring. What is wrong?",
+   "slides": [{"src": "files/slides/biochem-lipids/26.jpg", "lec": "Exploration of a lipid anomaly", "n": 26}],
    "options": [
     "He should have added TG/5, since triglycerides raise LDL",
     "The formula is invalid at this triglyceride level; LDL must be measured",
@@ -37305,6 +37397,7 @@ SINA.lectures["biochem-lipids"] = {
   },
   {
    "q": "A 47-year-old man's fasting serum is left to stand. Next morning it shows a creamy layer on top, and the serum beneath stays cloudy. Triglycerides are 14 g/l. Which Fredrickson type fits this appearance?",
+   "slides": [{"src": "files/slides/biochem-lipids/25.jpg", "lec": "Exploration of a lipid anomaly", "n": 25}, {"src": "files/slides/biochem-lipids/30.jpg", "lec": "Exploration of a lipid anomaly", "n": 30}],
    "options": [
     "Type I, with excess chylomicrons alone",
     "Type IIb, with excess LDL and VLDL",
@@ -37363,6 +37456,7 @@ SINA.lectures["biochem-lipids"] = {
   },
   {
    "q": "A 61-year-old man is seen two weeks after a myocardial infarction. A fasting lipid profile taken today shows total cholesterol 1.25 g/l, with HDL cholesterol and triglycerides in range. What should be done with this result?",
+   "slides": [{"src": "files/slides/biochem-lipids/24.jpg", "lec": "Exploration of a lipid anomaly", "n": 24}],
    "options": [
     "Diagnose hypocholesterolaemia and look for hyperthyroidism",
     "Keep it as his baseline, since he fasted for 12 hours",
@@ -37426,6 +37520,7 @@ SINA.lectures["biochem-lipids"] = {
   },
   {
    "q": "A 49-year-old man has total cholesterol 2.60 g/l, HDL cholesterol 0.30 g/l and triglycerides 3.20 g/l after a 12-hour fast. Which statements are correct?",
+   "slides": [{"src": "files/slides/biochem-lipids/28.jpg", "lec": "Exploration of a lipid anomaly", "n": 28}, {"src": "files/slides/biochem-lipids/26.jpg", "lec": "Exploration of a lipid anomaly", "n": 26}],
    "options": [
     "LDL must be measured directly, as triglycerides exceed 1.5 g/l",
     "His atherogenic risk falls as his apo B rises",
@@ -37489,6 +37584,7 @@ SINA.lectures["biochem-lipids"] = {
   },
   {
    "q": "A 38-year-old woman whose father had an early heart attack has a clear fasting serum. Total cholesterol is 3.10 g/l, HDL cholesterol 0.50 g/l and triglycerides 1.10 g/l. Which reading is correct?",
+   "slides": [{"src": "files/slides/biochem-lipids/26.jpg", "lec": "Exploration of a lipid anomaly", "n": 26}, {"src": "files/slides/biochem-lipids/30.jpg", "lec": "Exploration of a lipid anomaly", "n": 30}],
    "options": [
     "LDL cannot be calculated, as cholesterol is above 3 g/l",
     "The serum is clear, so no dyslipidaemia is present",
@@ -38286,6 +38382,7 @@ SINA.lectures["biochem-calcium"] = {
   },
   {
    "q": "The hormones that regulate the calcium-phosphate balance:",
+   "slides": [{"src": "files/slides/biochem-calcium/13.jpg", "lec": "Calcium-phosphate balance", "n": 13}],
    "options": [
     "Calcitonin",
     "Aldosterone",
@@ -38888,6 +38985,7 @@ SINA.lectures["biochem-calcium"] = {
   },
   {
    "q": "Calcium elimination:",
+   "slides": [{"src": "files/slides/biochem-calcium/09.jpg", "lec": "Calcium-phosphate balance", "n": 9}],
    "options": [
     "Through the stool, carries dietary calcium and calcium from digestive juices",
     "Through the urine, concerns only ultrafiltrable calcium",
@@ -38946,6 +39044,7 @@ SINA.lectures["biochem-calcium"] = {
   },
   {
    "q": "Renal handling of filtered calcium:",
+   "slides": [{"src": "files/slides/biochem-calcium/09.jpg", "lec": "Calcium-phosphate balance", "n": 9}],
    "options": [
     "All of it is reabsorbed when the calcemia is high",
     "Half of it is reabsorbed when the calcemia is low",
@@ -38978,6 +39077,7 @@ SINA.lectures["biochem-calcium"] = {
   },
   {
    "q": "A patient has a total calcemia of 2.50 mmol/l. The calcium filtered by the renal glomerulus is about:",
+   "slides": [{"src": "files/slides/biochem-calcium/09.jpg", "lec": "Calcium-phosphate balance", "n": 9}, {"src": "files/slides/biochem-calcium/06.jpg", "lec": "Calcium-phosphate balance", "n": 6}],
    "options": [
     "0.13 mmol/l",
     "2.50 mmol/l",
@@ -39165,6 +39265,7 @@ SINA.lectures["biochem-calcium"] = {
   },
   {
    "q": "Body phosphorus:",
+   "slides": [{"src": "files/slides/biochem-calcium/11.jpg", "lec": "Calcium-phosphate balance", "n": 11}],
    "options": [
     "Weighs about 600 g in the adult",
     "Weighs about 1 kg in the adult",
@@ -39386,6 +39487,7 @@ SINA.lectures["biochem-calcium"] = {
   },
   {
    "q": "The sites regulating phospho-calcium balance are:",
+   "slides": [{"src": "files/slides/biochem-calcium/13.jpg", "lec": "Calcium-phosphate balance", "n": 13}, {"src": "files/slides/biochem-calcium/04.jpg", "lec": "Calcium-phosphate balance", "n": 4}],
    "options": [
     "The bony skeleton",
     "Thyroid",
@@ -39623,6 +39725,7 @@ SINA.lectures["biochem-calcium"] = {
   },
   {
    "q": "PTH acts on the renal handling of phosphate by:",
+   "slides": [{"src": "files/slides/biochem-calcium/16.jpg", "lec": "Calcium-phosphate balance", "n": 16}],
    "options": [
     "Increasing its tubular reabsorption",
     "Decreasing its glomerular filtration",
@@ -39870,6 +39973,8 @@ SINA.lectures["biochem-calcium"] = {
   },
   {
    "q": "The organs where vitamin D3 hydroxylation occurs are:",
+   "slides": [{"src": "files/slides/biochem-calcium/18.jpg", "lec": "Calcium-phosphate balance", "n": 18}],
+   "beyond": true,
    "options": [
     "The liver",
     "The skin",
@@ -39907,6 +40012,7 @@ SINA.lectures["biochem-calcium"] = {
   },
   {
    "q": "A man with a normal albumin has a calcemia of 112 mg/l and a phosphatemia of 50 mg/l. An excess that fits both results:",
+   "slides": [{"src": "files/slides/biochem-calcium/18.jpg", "lec": "Calcium-phosphate balance", "n": 18}, {"src": "files/slides/biochem-calcium/22.jpg", "lec": "Calcium-phosphate balance", "n": 22}],
    "options": [
     "Calcitonin",
     "Calcitriol",
@@ -40053,6 +40159,7 @@ SINA.lectures["biochem-calcium"] = {
   },
   {
    "q": "Long-term corticotherapy acts on bone by:",
+   "slides": [{"src": "files/slides/biochem-calcium/19.jpg", "lec": "Calcium-phosphate balance", "n": 19}],
    "options": [
     "Increasing bone turnover",
     "Increasing bone mineralization",
@@ -40081,6 +40188,7 @@ SINA.lectures["biochem-calcium"] = {
   },
   {
    "q": "A 50-year-old woman with a normal albumin has a calcemia of 118 mg/l and a phosphatemia of 22 mg/l. An excess that fits both results:",
+   "slides": [{"src": "files/slides/biochem-calcium/16.jpg", "lec": "Calcium-phosphate balance", "n": 16}, {"src": "files/slides/biochem-calcium/22.jpg", "lec": "Calcium-phosphate balance", "n": 22}],
    "options": [
     "Parathyroid hormone",
     "Calcitonin",
@@ -40109,6 +40217,7 @@ SINA.lectures["biochem-calcium"] = {
   },
   {
    "q": "A patient with a normal albumin has a calcemia of 72 mg/l and a phosphatemia of 22 mg/l:",
+   "slides": [{"src": "files/slides/biochem-calcium/18.jpg", "lec": "Calcium-phosphate balance", "n": 18}, {"src": "files/slides/biochem-calcium/22.jpg", "lec": "Calcium-phosphate balance", "n": 22}],
    "options": [
     "The calcemia is below the reference values",
     "The phosphatemia is below the adult reference values",
@@ -40186,6 +40295,7 @@ SINA.lectures["biochem-calcium"] = {
   },
   {
    "q": "Calcitonin and calcitriol:",
+   "slides": [{"src": "files/slides/biochem-calcium/17.jpg", "lec": "Calcium-phosphate balance", "n": 17}, {"src": "files/slides/biochem-calcium/18.jpg", "lec": "Calcium-phosphate balance", "n": 18}],
    "options": [
     "Both lower calciuria",
     "Both are hypophosphatemic",
@@ -40218,6 +40328,7 @@ SINA.lectures["biochem-calcium"] = {
   },
   {
    "q": "PTH and calcitriol:",
+   "slides": [{"src": "files/slides/biochem-calcium/16.jpg", "lec": "Calcium-phosphate balance", "n": 16}, {"src": "files/slides/biochem-calcium/18.jpg", "lec": "Calcium-phosphate balance", "n": 18}],
    "options": [
     "Are both hypercalcemic",
     "Are both made by the parathyroid glands",
@@ -40250,6 +40361,7 @@ SINA.lectures["biochem-calcium"] = {
   },
   {
    "q": "Variation in one of the following parameters causes a variation in serum calcium:",
+   "slides": [{"src": "files/slides/biochem-calcium/21.jpg", "lec": "Calcium-phosphate balance", "n": 21}, {"src": "files/slides/biochem-calcium/06.jpg", "lec": "Calcium-phosphate balance", "n": 6}],
    "options": [
     "Iron",
     "Glucose",
@@ -40423,6 +40535,7 @@ SINA.lectures["biochem-calcium"] = {
   },
   {
    "q": "Reference values of total calcemia in mg/l:",
+   "slides": [{"src": "files/slides/biochem-calcium/20.jpg", "lec": "Calcium-phosphate balance", "n": 20}],
    "options": [
     "40 to 60 mg/l",
     "30 to 40 mg/l",
@@ -40640,6 +40753,7 @@ SINA.lectures["biochem-calcium"] = {
   },
   {
    "q": "A patient has a total calcemia of 2.70 mmol/l with an albumin of 56 g/l:",
+   "slides": [{"src": "files/slides/biochem-calcium/21.jpg", "lec": "Calcium-phosphate balance", "n": 21}, {"src": "files/slides/biochem-calcium/20.jpg", "lec": "Calcium-phosphate balance", "n": 20}],
    "options": [
     "The corrected calcemia is higher than the measured one",
     "The measured calcemia is above the reference values",
@@ -40738,6 +40852,7 @@ SINA.lectures["biochem-calcium"] = {
   },
   {
    "q": "Adult reference values of phosphatemia:",
+   "slides": [{"src": "files/slides/biochem-calcium/22.jpg", "lec": "Calcium-phosphate balance", "n": 22}],
    "options": [
     "85 to 105 mg/l",
     "30 to 40 mg/l",
@@ -40766,6 +40881,7 @@ SINA.lectures["biochem-calcium"] = {
   },
   {
    "q": "An 8-year-old child has a phosphatemia of 55 mg/l:",
+   "slides": [{"src": "files/slides/biochem-calcium/22.jpg", "lec": "Calcium-phosphate balance", "n": 22}],
    "options": [
     "It lies above the adult reference values",
     "It points to an excess of PTH",
@@ -40837,6 +40953,7 @@ SINA.lectures["biochem-calcium"] = {
   },
   {
    "q": "A patient with an albumin of 40 g/l has a total calcemia of 2.10 mmol/l:",
+   "slides": [{"src": "files/slides/biochem-calcium/21.jpg", "lec": "Calcium-phosphate balance", "n": 21}, {"src": "files/slides/biochem-calcium/20.jpg", "lec": "Calcium-phosphate balance", "n": 20}],
    "options": [
     "The low result is due to a low albumin",
     "The calcemia lies within the reference values",
@@ -41078,6 +41195,7 @@ SINA.lectures["biochem-calcium"] = {
   },
   {
    "q": "A 70-year-old woman with cirrhosis and poor nutrition has a total calcium of 1.95 mmol/L, albumin 25 g/L and phosphate 35 mg/L. She has no tingling or cramps. With corrected calcium = measured + (40 - albumin) / 40, reference 2.25 to 2.60 mmol/L, what is the right reading?",
+   "slides": [{"src": "files/slides/biochem-calcium/21.jpg", "lec": "Calcium-phosphate balance", "n": 21}, {"src": "files/slides/biochem-calcium/20.jpg", "lec": "Calcium-phosphate balance", "n": 20}],
    "options": [
     "Corrected about 2.33 mmol/L: normal, the low total reflects her low albumin",
     "A true hypocalcaemia from a lack of calcitriol",
@@ -41132,6 +41250,7 @@ SINA.lectures["biochem-calcium"] = {
   },
   {
    "q": "A 70-year-old woman, housebound for years on a very poor diet, has cramps. Total calcium is 1.95 mmol/L, albumin 41 g/L and phosphate 24 mg/L, adult reference 30 to 40. With corrected calcium = measured + (40 - albumin) / 40, what is the right reading?",
+   "slides": [{"src": "files/slides/biochem-calcium/18.jpg", "lec": "Calcium-phosphate balance", "n": 18}, {"src": "files/slides/biochem-calcium/21.jpg", "lec": "Calcium-phosphate balance", "n": 21}],
    "options": [
     "A loss of parathyroid function, which lowers the calcium level",
     "An excess of PTH, which lowers phosphate",
@@ -41186,6 +41305,7 @@ SINA.lectures["biochem-calcium"] = {
   },
   {
    "q": "A 50-year-old man is sampled after a tourniquet left on for 3 minutes. Total calcium is 2.70 mmol/L, total proteins 84 g/L and phosphate 35 mg/L. With corrected calcium = measured / (0.55 + proteins / 160), reference 2.25 to 2.60 mmol/L, what is the best reading and next step?",
+   "slides": [{"src": "files/slides/biochem-calcium/21.jpg", "lec": "Calcium-phosphate balance", "n": 21}, {"src": "files/slides/biochem-calcium/20.jpg", "lec": "Calcium-phosphate balance", "n": 20}],
    "options": [
     "A true hypercalcaemia, whatever the tourniquet: measure PTH and then vitamin D at once",
     "About 2.51 mmol/L: likely stasis; repeat in the morning without a long tourniquet",
@@ -41240,6 +41360,7 @@ SINA.lectures["biochem-calcium"] = {
   },
   {
    "q": "A well 30-year-old has a routine check-up. To save a puncture, the laboratory measures his calcium on the plasma left in his blood-count EDTA tube: 1.10 mmol/L, with albumin 42 g/L. He has no tingling, cramps or other complaint. What is the best next step?",
+   "slides": [{"src": "files/slides/biochem-calcium/20.jpg", "lec": "Calcium-phosphate balance", "n": 20}],
    "options": [
     "Repeat on a citrate tube, a gentler anticoagulant",
     "Measure PTH to look for a parathyroid failure",
@@ -41294,6 +41415,7 @@ SINA.lectures["biochem-calcium"] = {
   },
   {
    "q": "A 55-year-old woman has had two kidney stones this year. Her fasting morning calcium is 2.85 mmol/L with albumin 40 g/L, and her phosphate is 24 mg/L, adult reference 30 to 40. Which hormone assay comes first, and why?",
+   "slides": [{"src": "files/slides/biochem-calcium/16.jpg", "lec": "Calcium-phosphate balance", "n": 16}, {"src": "files/slides/biochem-calcium/22.jpg", "lec": "Calcium-phosphate balance", "n": 22}],
    "options": [
     "PTH, since high calcium with low phosphate is the pattern of its excess",
     "Cortisol, since it changes calcium absorption",
@@ -42565,6 +42687,7 @@ SINA.lectures["biochem-iron"] = {
   },
   {
    "q": "A woman needs 2 mg of iron a day and absorbs about 10% of her food iron. Her daily dietary iron intake should be about:",
+   "slides": [{"src": "files/slides/biochem-iron/09.jpg", "lec": "Iron balance", "n": 9}, {"src": "files/slides/biochem-iron/08.jpg", "lec": "Iron balance", "n": 8}],
    "options": [
     "200 mg",
     "20 mg",
@@ -42700,6 +42823,7 @@ SINA.lectures["biochem-iron"] = {
   },
   {
    "q": "Besides hepatocytes, transferrin is partly synthesised by:",
+   "slides": [{"src": "files/slides/biochem-iron/11.jpg", "lec": "Iron balance", "n": 11}],
    "options": [
     "Erythroblasts of the bone marrow",
     "Macrophages of the spleen",
@@ -43225,6 +43349,7 @@ SINA.lectures["biochem-iron"] = {
   },
   {
    "q": "Serum ferritin reference values in women are:",
+   "slides": [{"src": "files/slides/biochem-iron/22.jpg", "lec": "Iron balance", "n": 22}],
    "options": [
     "2 - 20 µg/l",
     "30 - 300 µg/l",
@@ -43572,6 +43697,7 @@ SINA.lectures["biochem-iron"] = {
   },
   {
    "q": "The transferrin dosage makes it possible to:",
+   "slides": [{"src": "files/slides/biochem-iron/19.jpg", "lec": "Iron balance", "n": 19}],
    "options": [
     "Assess the degree of anemia",
     "Calculate the Total Iron-Binding Capacity, TIBC",
@@ -43610,6 +43736,7 @@ SINA.lectures["biochem-iron"] = {
   },
   {
    "q": "Soluble transferrin receptors:",
+   "slides": [{"src": "files/slides/biochem-iron/12.jpg", "lec": "Iron balance", "n": 12}],
    "options": [
     "Are located mainly on the membrane of red blood cells",
     "Have the main role of transporting plasma iron",
@@ -43680,6 +43807,7 @@ SINA.lectures["biochem-iron"] = {
   },
   {
    "q": "Serum iron reference values:",
+   "slides": [{"src": "files/slides/biochem-iron/19.jpg", "lec": "Iron balance", "n": 19}],
    "options": [
     "Men: 60 - 95 µmol/l",
     "Women: 8 - 28 µmol/l",
@@ -43713,6 +43841,7 @@ SINA.lectures["biochem-iron"] = {
   },
   {
    "q": "A serum iron is reported as 1.12 mg/l. Using µmol/l = 17.92 x mg/l, it equals about:",
+   "slides": [{"src": "files/slides/biochem-iron/19.jpg", "lec": "Iron balance", "n": 19}],
    "options": [
     "0.06 µmol/l",
     "200 µmol/l",
@@ -43767,6 +43896,7 @@ SINA.lectures["biochem-iron"] = {
   },
   {
    "q": "Transferrin reference values in adults are:",
+   "slides": [{"src": "files/slides/biochem-iron/19.jpg", "lec": "Iron balance", "n": 19}],
    "options": [
     "24 - 38 g/l",
     "2.4 - 3.8 g/l",
@@ -43796,6 +43926,7 @@ SINA.lectures["biochem-iron"] = {
   },
   {
    "q": "Total iron-binding capacity, TIBC:",
+   "slides": [{"src": "files/slides/biochem-iron/20.jpg", "lec": "Iron balance", "n": 20}],
    "options": [
     "Ranges from 10 to 30 µmol/l in adults",
     "Is calculated as serum ferritin x 25",
@@ -43829,6 +43960,7 @@ SINA.lectures["biochem-iron"] = {
   },
   {
    "q": "Transferrin saturation, in %, is calculated as:",
+   "slides": [{"src": "files/slides/biochem-iron/20.jpg", "lec": "Iron balance", "n": 20}],
    "options": [
     "Plasma iron x TIBC / 100",
     "TIBC / plasma iron x 100",
@@ -43858,6 +43990,7 @@ SINA.lectures["biochem-iron"] = {
   },
   {
    "q": "Transferrin saturation reference values:",
+   "slides": [{"src": "files/slides/biochem-iron/20.jpg", "lec": "Iron balance", "n": 20}],
    "options": [
     "Men: 20 - 40%",
     "Women: 15 - 35%",
@@ -43892,6 +44025,7 @@ SINA.lectures["biochem-iron"] = {
   },
   {
    "q": "A woman has plasma iron 6 µmol/l and transferrin 4.0 g/l. Her transferrin saturation is:",
+   "slides": [{"src": "files/slides/biochem-iron/20.jpg", "lec": "Iron balance", "n": 20}],
    "options": [
     "6%, below her reference range",
     "60%, above her reference range",
@@ -43921,6 +44055,7 @@ SINA.lectures["biochem-iron"] = {
   },
   {
    "q": "A 35-year-old woman has serum iron 20 µmol/l, transferrin 3.0 g/l and ferritin 90 µg/l. These results show:",
+   "slides": [{"src": "files/slides/biochem-iron/20.jpg", "lec": "Iron balance", "n": 20}, {"src": "files/slides/biochem-iron/22.jpg", "lec": "Iron balance", "n": 22}],
    "options": [
     "A ferritin within the reference range for women",
     "A serum iron above the reference range for women",
@@ -43955,6 +44090,7 @@ SINA.lectures["biochem-iron"] = {
   },
   {
    "q": "Each parameter and the iron compartment it explores:",
+   "slides": [{"src": "files/slides/biochem-iron/17.jpg", "lec": "Iron balance", "n": 17}],
    "options": [
     "Plasma iron with transferrin: circulating iron",
     "Serum ferritin: the iron reserves",
@@ -43989,6 +44125,7 @@ SINA.lectures["biochem-iron"] = {
   },
   {
    "q": "In established iron deficiency, compared with normal:",
+   "slides": [{"src": "files/slides/biochem-iron/21.jpg", "lec": "Iron balance", "n": 21}, {"src": "files/slides/biochem-iron/27.jpg", "lec": "Iron balance", "n": 27}],
    "options": [
     "The soluble transferrin receptor increases",
     "Hepcidin rises",
@@ -44022,6 +44159,7 @@ SINA.lectures["biochem-iron"] = {
   },
   {
    "q": "A serum iron sample is taken after breakfast, two days after the patient's last iron tablet, and the tube is haemolysed. The number of pre-analytical precautions not respected is:",
+   "slides": [{"src": "files/slides/biochem-iron/19.jpg", "lec": "Iron balance", "n": 19}],
    "options": [
     "Two",
     "Three",
@@ -44051,6 +44189,7 @@ SINA.lectures["biochem-iron"] = {
   },
   {
    "q": "From 1 year to puberty, the reference values are:",
+   "slides": [{"src": "files/slides/biochem-iron/19.jpg", "lec": "Iron balance", "n": 19}, {"src": "files/slides/biochem-iron/20.jpg", "lec": "Iron balance", "n": 20}],
    "options": [
     "Transferrin: 2.2 - 4.0 g/l",
     "Transferrin saturation: 45 - 60%",
@@ -44084,6 +44223,7 @@ SINA.lectures["biochem-iron"] = {
   },
   {
    "q": "A man has plasma iron 30 µmol/l and transferrin 2.0 g/l. These results show:",
+   "slides": [{"src": "files/slides/biochem-iron/20.jpg", "lec": "Iron balance", "n": 20}, {"src": "files/slides/biochem-iron/31.jpg", "lec": "Iron balance", "n": 31}],
    "options": [
     "A TIBC within the adult reference range",
     "A TIBC of 50 µmol/l",
@@ -44809,6 +44949,7 @@ SINA.lectures["biochem-iron"] = {
   },
   {
    "q": "A 32-year-old woman has Hb 98 g/l, MCV 71 fl and ferritin 9 µg/l. Which statements fit?",
+   "slides": [{"src": "files/slides/biochem-iron/26.jpg", "lec": "Iron balance", "n": 26}, {"src": "files/slides/biochem-iron/25.jpg", "lec": "Iron balance", "n": 25}],
    "options": [
     "In a woman of her age, chronic genital bleeding is the usual cause the lecture gives",
     "Her anaemia is microcytic",
@@ -44961,6 +45102,7 @@ SINA.lectures["biochem-iron"] = {
   },
   {
    "q": "A 29-year-old woman in the third trimester of pregnancy has Hb 104 g/l, MCV 76 fl and ferritin 12 µg/l. Which statements fit?",
+   "slides": [{"src": "files/slides/biochem-iron/25.jpg", "lec": "Iron balance", "n": 25}, {"src": "files/slides/biochem-iron/08.jpg", "lec": "Iron balance", "n": 8}],
    "options": [
     "Pregnancy causes iron deficiency by intensive use",
     "Her red cells are macrocytic",
@@ -45204,6 +45346,7 @@ SINA.lectures["biochem-iron"] = {
   },
   {
    "q": "A 30-year-old woman with heavy periods has Hb 98 g/L and MCV 72 fL. She took iron tablets until yesterday. Her serum iron, drawn this morning, is 26 µmol/L, women's reference 8 to 28, and her doctor concludes she is not iron deficient. What is the best next step?",
+   "slides": [{"src": "files/slides/biochem-iron/27.jpg", "lec": "Iron balance", "n": 27}, {"src": "files/slides/biochem-iron/19.jpg", "lec": "Iron balance", "n": 19}],
    "options": [
     "Measure transferrin saturation, which is the first-line test of iron deficiency",
     "Measure ferritin, the first-line test; this serum iron reflects the tablets",
@@ -45258,6 +45401,7 @@ SINA.lectures["biochem-iron"] = {
   },
   {
    "q": "A 38-year-old man has fatigue and joint pain. Serum iron is 36 µmol/L and transferrin 1.8 g/L; ferritin is 250 µg/L, men's reference 30 to 300. Using TIBC = transferrin x 25 and saturation = iron / TIBC x 100, which statements are right?",
+   "slides": [{"src": "files/slides/biochem-iron/29.jpg", "lec": "Iron balance", "n": 29}, {"src": "files/slides/biochem-iron/31.jpg", "lec": "Iron balance", "n": 31}],
    "options": [
     "His normal ferritin does not exclude a primary haemochromatosis",
     "His TIBC of 45 µmol/L lies above the adult range",
@@ -45319,6 +45463,7 @@ SINA.lectures["biochem-iron"] = {
   },
   {
    "q": "A 65-year-old woman with active rheumatoid arthritis and an inflammatory syndrome has Hb 105 g/L. Serum iron is 7 µmol/L, transferrin 2.0 g/L and ferritin 180 µg/L. Her doctor sees a low saturation and diagnoses iron deficiency. With TIBC = transferrin x 25, what is her saturation, and which test settles whether deficiency contributes?",
+   "slides": [{"src": "files/slides/biochem-iron/32.jpg", "lec": "Iron balance", "n": 32}, {"src": "files/slides/biochem-iron/21.jpg", "lec": "Iron balance", "n": 21}],
    "options": [
     "14%; the soluble transferrin receptor, which rises in deficiency",
     "14%; nothing more, since a low saturation proves the iron deficiency",
@@ -45373,6 +45518,7 @@ SINA.lectures["biochem-iron"] = {
   },
   {
    "q": "A 28-year-old woman in her third trimester eats a balanced diet providing about 15 mg of iron a day, yet her ferritin has fallen to 12 µg/L. About 10% of dietary iron is absorbed. Why does her diet fall short?",
+   "slides": [{"src": "files/slides/biochem-iron/09.jpg", "lec": "Iron balance", "n": 9}, {"src": "files/slides/biochem-iron/08.jpg", "lec": "Iron balance", "n": 8}],
    "options": [
     "She absorbs about 1.5 mg a day, which already covers a pregnancy need of 1 mg a day",
     "She absorbs about 1.5 mg a day; her need of 10 mg would take 100 mg of food iron",
@@ -45427,6 +45573,7 @@ SINA.lectures["biochem-iron"] = {
   },
   {
    "q": "A healthy 8-year-old girl has a check-up. The request gives neither age nor sex, and the laboratory flags her ferritin of 18 µg/L and transferrin saturation of 17% as low against adult male values. Read against the lecture's reference values for a child, what do the results show?",
+   "slides": [{"src": "files/slides/biochem-iron/22.jpg", "lec": "Iron balance", "n": 22}, {"src": "files/slides/biochem-iron/20.jpg", "lec": "Iron balance", "n": 20}],
    "options": [
     "A normal ferritin for her age but a low saturation",
     "An iron deficiency, since ferritin is below 30 µg/L",
@@ -45481,6 +45628,7 @@ SINA.lectures["biochem-iron"] = {
   },
   {
    "q": "A 26-year-old woman with heavy periods feels tired. Hb is 128 g/L, MCV 84 fL, transferrin saturation 24% and ferritin 9 µg/L. Her doctor reassures her because her haemoglobin and saturation are normal. Which statements are right?",
+   "slides": [{"src": "files/slides/biochem-iron/27.jpg", "lec": "Iron balance", "n": 27}, {"src": "files/slides/biochem-iron/26.jpg", "lec": "Iron balance", "n": 26}],
    "options": [
     "A normal saturation excludes an iron deficiency",
     "Her low ferritin is enough to establish an iron deficiency",
@@ -49783,6 +49931,7 @@ SINA.lectures["biochem-water"] = {
   },
   {
    "q": "A 68-year-old with poorly controlled diabetes has drunk little and passed a lot of urine for a week. Na+ 148, K+ 4, urea 10 and glucose 40 mmol/L. With osmolality = (Na + K) x 2 + urea + glucose, reference 280 to 300 mOsm/kg, which statements are right?",
+   "slides": [{"src": "files/slides/biochem-water/27.jpg", "lec": "Hydro-electrolytic balance", "n": 27}, {"src": "files/slides/biochem-water/14.jpg", "lec": "Hydro-electrolytic balance", "n": 14}],
    "options": [
     "His calculated osmolality is about 354 mOsm/kg",
     "His natremia alone reflects his osmolality well here",
@@ -49844,6 +49993,7 @@ SINA.lectures["biochem-water"] = {
   },
   {
    "q": "A 70-year-old man with back pain has total proteins of 115 g/L. His natremia is 126 mmol/L, yet he has no neurological signs, and his osmolality measured by osmometer is 292 mOsm/kg, reference 280 to 300. What is the best reading of his natremia?",
+   "slides": [{"src": "files/slides/biochem-water/19.jpg", "lec": "Hydro-electrolytic balance", "n": 19}, {"src": "files/slides/biochem-water/27.jpg", "lec": "Hydro-electrolytic balance", "n": 27}],
    "options": [
     "A loss of sodium of renal or digestive origin",
     "A false hyponatraemia, an artefact of his hyperprotidaemia",
@@ -49898,6 +50048,7 @@ SINA.lectures["biochem-water"] = {
   },
   {
    "q": "Three days after surgery, a 60-year-old woman who has received large volumes of hypotonic fluid becomes confused. She has no oedema and a normal blood pressure. Na+ 120, K+ 4, urea 4 and glucose 6 mmol/L. Using (Na + K) x 2 + urea + glucose, reference 280 to 300 mOsm/kg, what is her water disorder?",
+   "slides": [{"src": "files/slides/biochem-water/30.jpg", "lec": "Hydro-electrolytic balance", "n": 30}, {"src": "files/slides/biochem-water/27.jpg", "lec": "Hydro-electrolytic balance", "n": 27}],
    "options": [
     "Intracellular hyperhydration: osmolality about 258, water enters the cells",
     "Extracellular hyperhydration: a gain of sodium with its water",
@@ -49952,6 +50103,7 @@ SINA.lectures["biochem-water"] = {
   },
   {
    "q": "A 75-year-old with heart failure has gained 5 kg in ten days and has swollen legs. His natremia is 138 mmol/L: an extracellular hyperhydration. Which new result would make it a global hyperhydration?",
+   "slides": [{"src": "files/slides/biochem-water/30.jpg", "lec": "Hydro-electrolytic balance", "n": 30}],
    "options": [
     "A further 3 kg weight gain at exactly the same natremia",
     "A natremia rising to 150 mmol/L",
@@ -50006,6 +50158,7 @@ SINA.lectures["biochem-water"] = {
   },
   {
    "q": "An 88-year-old woman living alone is found after three days of fever, drinking almost nothing. She is confused, with dry mucous membranes, and has had no vomiting or diarrhoea. Na+ 158, K+ 4.5, urea 12 and glucose 6 mmol/L. Using (Na + K) x 2 + urea + glucose, what is her osmolality and her water disorder?",
+   "slides": [{"src": "files/slides/biochem-water/27.jpg", "lec": "Hydro-electrolytic balance", "n": 27}, {"src": "files/slides/biochem-water/29.jpg", "lec": "Hydro-electrolytic balance", "n": 29}],
    "options": [
     "About 180 mOsm/kg; intracellular hyperhydration from low osmolality",
     "About 343 mOsm/kg; intracellular dehydration from a pure water deficit",
@@ -50060,6 +50213,7 @@ SINA.lectures["biochem-water"] = {
   },
   {
    "q": "After resuscitation with 6 L of sodium chloride infusion, a 35-year-old trauma patient has Na+ 146, Cl- 118 and HCO3- 17 mmol/L. He has had no diarrhoea. Which statements are right?",
+   "slides": [{"src": "files/slides/biochem-water/25.jpg", "lec": "Hydro-electrolytic balance", "n": 25}, {"src": "files/slides/biochem-water/26.jpg", "lec": "Hydro-electrolytic balance", "n": 26}],
    "options": [
     "His low bicarbonate fits chloride varying opposite to bicarbonates",
     "Chloride varies opposite to sodium, so his high sodium should have lowered it",
@@ -50880,6 +51034,7 @@ SINA.lectures["biochem-acid-base"] = {
   },
   {
    "q": "Acid-base balance is regulated in a well-defined sequence:",
+   "slides": [{"src": "files/slides/biochem-acid-base/09.jpg", "lec": "Acid-base balance", "n": 9}, {"src": "files/slides/biochem-acid-base/15.jpg", "lec": "Acid-base balance", "n": 15}],
    "options": [
     "The lungs, then buffer systems, then the kidneys",
     "The kidneys, then the lungs, then buffer systems",
@@ -53775,6 +53930,7 @@ SINA.lectures["biochem-acid-base"] = {
   },
   {
    "q": "A 22-year-old with type 1 diabetes stopped his insulin two days ago. He breathes deeply and fast. Arterial blood gas: pH 7.14, HCO3- 8 mmol/L, PaCO2 24 mmHg. K+ 6.3 mmol/L; the urine strip is strongly positive for ketone bodies. Which statements are right?",
+   "slides": [{"src": "files/slides/biochem-acid-base/18.jpg", "lec": "Acid-base balance", "n": 18}, {"src": "files/slides/biochem-acid-base/17.jpg", "lec": "Acid-base balance", "n": 17}],
    "options": [
     "His kidneys respond by raising ammonium excretion, which acidosis and hyperkalaemia both stimulate",
     "Part of his hyperkalaemia comes from the H+/K+ exchange that acidosis drives",
@@ -53837,6 +53993,7 @@ SINA.lectures["biochem-acid-base"] = {
   },
   {
    "q": "A 66-year-old is admitted drowsy and weak after several days of illness. Arterial blood gas: pH 7.22, HCO3- 12 mmol/L, PaCO2 29 mmHg. Ionogram: Na+ 140, K+ 4, Cl- 102 meq/L. With the lecture's anion gap, reference 12 +/- 2 meq/L, what does the ionogram show, and what is the next useful test?",
+   "slides": [{"src": "files/slides/biochem-acid-base/24.jpg", "lec": "Acid-base balance", "n": 24}, {"src": "files/slides/biochem-acid-base/25.jpg", "lec": "Acid-base balance", "n": 25}],
    "options": [
     "A normal gap, with chloride replacing the bicarbonate lost from the digestive tract; look for diarrhoea",
     "A respiratory disorder, since PaCO2 is out of range; repeat the gas on ice",
@@ -53891,6 +54048,8 @@ SINA.lectures["biochem-acid-base"] = {
   },
   {
    "q": "A 66-year-old is admitted drowsy and weak after several days of illness. Arterial blood gas: pH 7.22, HCO3- 12 mmol/L, PaCO2 29 mmHg. Ionogram: Na+ 140, K+ 4, Cl- 120 meq/L. With the lecture's anion gap, reference 12 +/- 2 meq/L, what does the ionogram show?",
+   "slides": [{"src": "files/slides/biochem-acid-base/24.jpg", "lec": "Acid-base balance", "n": 24}],
+   "beyond": true,
    "options": [
     "A normal gap of 12 meq/L: chloride has replaced lost bicarbonate, as in diarrhoea",
     "A normal gap, which rules out a digestive cause of the acidosis",
@@ -53945,6 +54104,8 @@ SINA.lectures["biochem-acid-base"] = {
   },
   {
    "q": "A 50-year-old woman has vomited for five days. Arterial blood gas: pH 7.53, HCO3- 38 mmol/L, PaCO2 47 mmHg. K+ 2.9 mmol/L, Cl- 84 mmol/L. Which statements are right?",
+   "slides": [{"src": "files/slides/biochem-acid-base/13.jpg", "lec": "Acid-base balance", "n": 13}, {"src": "files/slides/biochem-acid-base/17.jpg", "lec": "Acid-base balance", "n": 17}],
+   "beyond": true,
    "options": [
     "PaCO2 is above 42 mmHg, so a respiratory acidosis is also present",
     "Her low potassium fits the H+/K+ exchange: alkalosis goes with hypokalaemia",
@@ -54007,6 +54168,7 @@ SINA.lectures["biochem-acid-base"] = {
   },
   {
    "q": "A man has had a metabolic acidosis for a week. His urine pH is 4.5, yet his kidneys must still excrete a large daily acid load. How do they do it?",
+   "slides": [{"src": "files/slides/biochem-acid-base/18.jpg", "lec": "Acid-base balance", "n": 18}, {"src": "files/slides/biochem-acid-base/17.jpg", "lec": "Acid-base balance", "n": 17}],
    "options": [
     "Mainly as H+ bound to ammonium, each regenerating a bicarbonate",
     "Mainly as titratable acidity, which carries two thirds of the bound H+",
@@ -54061,6 +54223,7 @@ SINA.lectures["biochem-acid-base"] = {
   },
   {
    "q": "A ward sends a venous sample for plasma bicarbonate in an EDTA tube. The result is 15 mmol/L, but the patient feels well, breathes normally, and his sodium, potassium and chloride are normal. Before acting on a metabolic acidosis, what is the best next step?",
+   "slides": [{"src": "files/slides/biochem-acid-base/22.jpg", "lec": "Acid-base balance", "n": 22}],
    "options": [
     "Start bicarbonate replacement and recheck tomorrow",
     "Repeat the bicarbonate on a citrate tube instead",
@@ -54118,6 +54281,7 @@ SINA.lectures["biochem-acid-base"] = {
   },
   {
    "q": "A 28-year-old is found unconscious after an opioid overdose. He has lain on the floor for several hours, breathing slowly. Arterial blood gas: pH 7.02, PaCO2 64 mmHg, HCO3- 16 mmol/L; lactate 6 mmol/L. How do you read it?",
+   "slides": [{"src": "files/slides/biochem-acid-base/25.jpg", "lec": "Acid-base balance", "n": 25}, {"src": "files/slides/biochem-acid-base/24.jpg", "lec": "Acid-base balance", "n": 24}],
    "options": [
     "A respiratory acidosis with renal compensation",
     "A respiratory acidosis alone; the low HCO3- shows the kidney has not acted yet",
@@ -55063,6 +55227,7 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "Concerning iodides circulating in the blood:",
+   "slides": [{"src": "files/slides/biochem-thyroid/06.jpg", "lec": "Thyroid hormones", "n": 6}],
    "options": [
     "They are internalized into follicular cells by passive transport",
     "They are transformed in the thyrocyte into active organic iodine",
@@ -55102,6 +55267,7 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "Thyroid peroxidase, TPO:",
+   "slides": [{"src": "files/slides/biochem-thyroid/09.jpg", "lec": "Thyroid hormones", "n": 9}, {"src": "files/slides/biochem-thyroid/10.jpg", "lec": "Thyroid hormones", "n": 10}],
    "options": [
     "Couples MIT and DIT into thyroid hormones",
     "Binds active iodine to the tyrosines of thyroglobulin",
@@ -55136,6 +55302,7 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "The steps in the biosynthesis of thyroid hormones, by the thyroid, include:",
+   "slides": [{"src": "files/slides/biochem-thyroid/09.jpg", "lec": "Thyroid hormones", "n": 9}, {"src": "files/slides/biochem-thyroid/08.jpg", "lec": "Thyroid hormones", "n": 8}],
    "options": [
     "Capture of iodides by passive transport",
     "Iodination of thyroglobulin by thyroid peroxidase",
@@ -55338,6 +55505,7 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "Thyroglobulin:",
+   "slides": [{"src": "files/slides/biochem-thyroid/08.jpg", "lec": "Thyroid hormones", "n": 8}, {"src": "files/slides/biochem-thyroid/11.jpg", "lec": "Thyroid hormones", "n": 11}],
    "options": [
     "Is a protein synthesized by the liver",
     "Fixes thyroid hormones using lysosomal enzymes",
@@ -55420,6 +55588,7 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "Coupling of the iodotyrosines:",
+   "slides": [{"src": "files/slides/biochem-thyroid/10.jpg", "lec": "Thyroid hormones", "n": 10}],
    "options": [
     "Two DIT give T4",
     "Two MIT give T3",
@@ -55575,6 +55744,7 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "Thyroid hormones that are secreted in the blood are:",
+   "slides": [{"src": "files/slides/biochem-thyroid/11.jpg", "lec": "Thyroid hormones", "n": 11}, {"src": "files/slides/biochem-thyroid/12.jpg", "lec": "Thyroid hormones", "n": 12}],
    "options": [
     "MIT",
     "T4, tetraiodothyronine or thyroxine",
@@ -55655,6 +55825,7 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "Share of thyroid hormone secretion made up of T4:",
+   "slides": [{"src": "files/slides/biochem-thyroid/12.jpg", "lec": "Thyroid hormones", "n": 12}],
    "options": [
     "About 50%",
     "About 90%",
@@ -55850,6 +56021,7 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "Regarding thyroid hormones:",
+   "slides": [{"src": "files/slides/biochem-thyroid/13.jpg", "lec": "Thyroid hormones", "n": 13}, {"src": "files/slides/biochem-thyroid/36.jpg", "lec": "Thyroid hormones", "n": 36}],
    "options": [
     "Are stored by the thyroid in parafollicular cells",
     "They mainly circulate in the blood in free form",
@@ -55998,6 +56170,7 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "The enzyme responsible for the transformation of the thyroid hormone T4 into T3 within peripheral tissues is:",
+   "slides": [{"src": "files/slides/biochem-thyroid/16.jpg", "lec": "Thyroid hormones", "n": 16}],
    "options": [
     "Thyroid peroxidase",
     "Deiodinase",
@@ -56745,6 +56918,7 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "Share of T4 degradation carried out by deiodination:",
+   "slides": [{"src": "files/slides/biochem-thyroid/20.jpg", "lec": "Thyroid hormones", "n": 20}],
    "options": [
     "90%",
     "80%",
@@ -56774,6 +56948,7 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "Thyroid hormone actions are:",
+   "slides": [{"src": "files/slides/biochem-thyroid/22.jpg", "lec": "Thyroid hormones", "n": 22}],
    "options": [
     "Cartilage growth: chondrogenesis or chondrification",
     "Important for the development of neural structures",
@@ -56890,6 +57065,8 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "Basal metabolism, the main target of thyroid hormones:",
+   "slides": [{"src": "files/slides/biochem-thyroid/24.jpg", "lec": "Thyroid hormones", "n": 24}],
+   "beyond": true,
    "options": [
     "Takes place inside the cells",
     "Takes place only in the liver and kidneys",
@@ -57260,6 +57437,7 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "In a mountain village many inhabitants have a goitre. One of them has low FT4 and high TSH. This goitre:",
+   "slides": [{"src": "files/slides/biochem-thyroid/29.jpg", "lec": "Thyroid hormones", "n": 29}, {"src": "files/slides/biochem-thyroid/34.jpg", "lec": "Thyroid hormones", "n": 34}],
    "options": [
     "Enlarges the gland with colloid that cannot be made into hormone",
     "Is due to iodine deficiency",
@@ -57412,6 +57590,7 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "Causes of hyperthyroidism:",
+   "slides": [{"src": "files/slides/biochem-thyroid/31.jpg", "lec": "Thyroid hormones", "n": 31}, {"src": "files/slides/biochem-thyroid/29.jpg", "lec": "Thyroid hormones", "n": 29}],
    "options": [
     "Hashimoto's thyroiditis",
     "TSH-hypersecreting pituitary adenoma",
@@ -57608,6 +57787,7 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "A testicular tumour can cause hyperthyroidism through:",
+   "beyond": true,
    "options": [
     "Antibodies directed against thyroglobulin",
     "Excess TRH released by the tumour into the blood",
@@ -57637,6 +57817,7 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "Causes of goitrogenic hypothyroidism:",
+   "slides": [{"src": "files/slides/biochem-thyroid/34.jpg", "lec": "Thyroid hormones", "n": 34}],
    "options": [
     "Graves' disease",
     "Hashimoto's thyroiditis",
@@ -57735,6 +57916,7 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "A woman has weight gain, feels cold, is constipated and has a goitre. FT4 is low, TSH is high, and anti-thyroglobulin antibodies are present. The most likely diagnosis:",
+   "slides": [{"src": "files/slides/biochem-thyroid/34.jpg", "lec": "Thyroid hormones", "n": 34}, {"src": "files/slides/biochem-thyroid/36.jpg", "lec": "Thyroid hormones", "n": 36}],
    "options": [
     "Hashimoto's thyroiditis",
     "TSH receptor gene mutation",
@@ -57851,6 +58033,7 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "A man has a goitre, tremor and tachycardia. FT4 is high and TSH is high. The most likely cause:",
+   "slides": [{"src": "files/slides/biochem-thyroid/29.jpg", "lec": "Thyroid hormones", "n": 29}],
    "options": [
     "Iodine deficiency",
     "TSH-secreting pituitary adenoma",
@@ -58070,6 +58253,7 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "A 52-year-old woman has fatigue, weight gain and feels cold. Her FT4 is low, while her ultrasensitive TSH is 1.8 mIU/l, within the reference range. How should these results be read?",
+   "slides": [{"src": "files/slides/biochem-thyroid/36.jpg", "lec": "Thyroid hormones", "n": 36}, {"src": "files/slides/biochem-thyroid/17.jpg", "lec": "Thyroid hormones", "n": 17}],
    "options": [
     "A central hypothyroidism: a failing thyroid would have pushed TSH up",
     "Hypothyroidism is excluded, since TSH is normal",
@@ -58128,6 +58312,7 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "A 66-year-old man had a CT scan with iodinated contrast four days ago. Thyroid tests requested afterwards for palpitations come back abnormal. What is the right next step?",
+   "slides": [{"src": "files/slides/biochem-thyroid/32.jpg", "lec": "Thyroid hormones", "n": 32}],
    "options": [
     "Repeat the tests well away from the contrast injection",
     "Accept the results, as contrast affects only amiodarone users",
@@ -58186,6 +58371,7 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "A 40-year-old woman whose thyroid was removed starts replacement therapy. She asks why she is given T4 when she has read that T3 is the active hormone and ten times more potent. Which answer is correct?",
+   "slides": [{"src": "files/slides/biochem-thyroid/37.jpg", "lec": "Thyroid hormones", "n": 37}, {"src": "files/slides/biochem-thyroid/16.jpg", "lec": "Thyroid hormones", "n": 16}],
    "options": [
     "T4 is preferred because only T4 has a hormonal action",
     "T4 has a one-week half-life, and her tissues' deiodinase turns it into T3",
@@ -58244,6 +58430,7 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "A 43-year-old woman has a goitre, weight gain and constipation. Her FT4 is low and her TSH high. Which statements are correct?",
+   "slides": [{"src": "files/slides/biochem-thyroid/34.jpg", "lec": "Thyroid hormones", "n": 34}, {"src": "files/slides/biochem-thyroid/29.jpg", "lec": "Thyroid hormones", "n": 29}],
    "options": [
     "Anti-thyroglobulin and anti-peroxidase antibodies would point to Hashimoto's thyroiditis",
     "Her goitre can come from constant stimulation of the gland by TSH",
@@ -58307,6 +58494,7 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "A 56-year-old woman has weight loss, tremor and palpitations. FT4 is high, TSH is undetectable and anti-TSH receptor antibodies are negative. Examination finds a single localised enlargement of the gland, the rest of it normal. What is the most likely cause?",
+   "slides": [{"src": "files/slides/biochem-thyroid/31.jpg", "lec": "Thyroid hormones", "n": 31}, {"src": "files/slides/biochem-thyroid/30.jpg", "lec": "Thyroid hormones", "n": 30}],
    "options": [
     "Toxic multiheteronodular goitre",
     "Graves' disease",
@@ -58365,6 +58553,8 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "A 30-year-old man has a low FT4 and a low TSH. A TRH test is done: after the injection, his TSH rises clearly. Where is the lesion most likely to be?",
+   "slides": [{"src": "files/slides/biochem-thyroid/17.jpg", "lec": "Thyroid hormones", "n": 17}],
+   "beyond": true,
    "options": [
     "In the TSH receptor of the thyrocyte",
     "In the hypothalamus",

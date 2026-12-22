@@ -423,22 +423,22 @@ class Run:
             pg.evaluate("() => { const b = document.querySelector('.cb-f[data-f=all]'); if (b && b.getAttribute('aria-pressed') !== 'true') b.click(); }"); self.settle(pg)
             for size in ("10", "20", "40"):
                 seg("size", size)
-                lab = pg.evaluate("() => document.querySelector('#cb-go').textContent")
+                lab = pg.evaluate("() => (document.querySelector('.cb-sum') || {}).textContent + ' | ' + document.querySelector('#cb-go').textContent")
                 pressed = pg.evaluate("s => (document.querySelector('[data-k=size] [data-v=\"' + s + '\"]') || {}).getAttribute && document.querySelector('[data-k=size] [data-v=\"' + s + '\"]').getAttribute('aria-pressed')", size)
-                if "Start %s case" % size not in lab: self.issue("casebank-size", "hard", "block size %s: Start says '%s'" % (size, lab))
+                if not re.match(r"%s cases?\b" % size, lab): self.issue("casebank-size", "hard", "block size %s: the start bar says '%s'" % (size, lab))
                 if pressed != "true": self.issue("casebank-size", "hard", "block size %s is not marked as chosen" % size)
             seg("size", "10")
             for f in ("unseen", "wrong", "marked", "all"):
                 pg.evaluate("f => { document.querySelectorAll('.cb-f').forEach(b => { if (b.getAttribute('aria-pressed') === 'true' && b.dataset.f !== f) b.click(); }); }", f); self.settle(pg)
                 self.click(pg, '.cb-f[data-f="%s"]' % f)
                 pg.evaluate("f => { document.querySelectorAll('.cb-f').forEach(b => { if (b.getAttribute('aria-pressed') === 'true' && b.dataset.f !== f) b.click(); }); }", f); self.settle(pg)
-                st = pg.evaluate("f => { const b = document.querySelector('.cb-f[data-f=\"' + f + '\"]'); return [b.getAttribute('aria-pressed'), +(b.querySelector('span') || {}).textContent, document.querySelector('#cb-go').textContent, document.querySelector('#cb-go').disabled, [...document.querySelectorAll('.cb-f')].filter(x => x.getAttribute('aria-pressed') === 'true').map(x => x.dataset.f)]; }", f)
+                st = pg.evaluate("f => { const b = document.querySelector('.cb-f[data-f=\"' + f + '\"]'); return [b.getAttribute('aria-pressed'), +(b.querySelector('span') || {}).textContent, (document.querySelector('.cb-sum') || {}).textContent + ' | ' + document.querySelector('#cb-go').textContent, document.querySelector('#cb-go').disabled, [...document.querySelectorAll('.cb-f')].filter(x => x.getAttribute('aria-pressed') === 'true').map(x => x.dataset.f)]; }", f)
                 info["filter_" + f] = st[1]
                 want = min(10, st[1] or 0)
-                m = re.search(r"Start (\d+)", st[2])
+                m = re.match(r"(\d+) cases?\b", st[2])   # the start bar summary: "20 cases · Tutor · Untimed"
                 got = int(m.group(1)) if m else 0
                 if st[4] != [f]: self.issue("casebank-filter", "hard", "filter %s: chosen filters are %s" % (f, st[4]))
-                elif got != want: self.issue("casebank-filter", "hard", "filter %s shows %s cases, Start says '%s'" % (f, st[1], st[2]))
+                elif got != want: self.issue("casebank-filter", "hard", "filter %s shows %s cases, the start bar says '%s'" % (f, st[1], st[2]))
             self.click(pg, '.cb-f[data-f="all"]')
             # every subject alone, then all
             subs = pg.evaluate("() => [...document.querySelectorAll('.cb-sub input')].map(i => [i.value, i.closest('label').querySelector('.cb-sn').textContent])")
@@ -505,8 +505,8 @@ class Run:
                     if grew < 8: self.issue("casebank-not-saved", "hard", "%s: sina:vb grew by %d after 10 cases" % (what, grew))
             # the counts on the case bank page follow what was done
             self.nav(pg, "#/casebank")
-            meta = pg.evaluate("() => document.querySelector('.cb .meta').textContent")
-            m = re.search(r"(\d+) done", meta)
+            meta = pg.evaluate("() => (document.querySelector('.cb-prog-t') || {}).textContent || ''")
+            m = re.search(r"(\d+) of \d+ cases done", meta)
             vb = self.store_count(pg, "sina:vb")
             if not m or int(m.group(1)) != vb: self.issue("casebank-done-count", "hard", "page says '%s', saved results: %d" % (meta.strip(), vb))
             mk = pg.evaluate("() => +(document.querySelector('.cb-f[data-f=marked] span') || {}).textContent")

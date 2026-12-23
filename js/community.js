@@ -144,7 +144,7 @@
     if ((m = /^#\/(?:subject\/[^\/]+\/questions|find\/q)\/([^\/?]+)/.exec(h)) && S[m[1]]) return { k: "mcq", l: m[1], ti: lecName(m[1]) };
     if ((m = /^#\/lecture\/([^\/?]+)/.exec(h)) && S[m[1]]) return { k: "read", l: m[1], ti: lecName(m[1]) };
     if (/^#\/papers?\//.test(h)) return { k: "paper" };
-    if (/^#\/(practice|mistakes|review|weak|smart)/.test(h)) return { k: "practice" };
+    if (/^#\/(practice|mistakes|saved|review|weak|smart)/.test(h)) return { k: "practice" };
     if (/^#\/friends\/duel\/./.test(h)) return { k: "duel" };
     if (/^#\/(clinidle|wardle|curdle|cura|rounds)/.test(h)) return { k: "clinidle" };
     return null;

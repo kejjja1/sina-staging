@@ -381,9 +381,10 @@
        and the tiles only appear when they have something in them, so a student with no mistakes yet had no way
        to reach their progress at all. */
     gi = i++; g = "";
-    var dueN = allDue(), mkN = mistakeList().length;
+    var dueN = allDue(), mkN = mistakeList().length, svN = savedList().length;
     g += mrow("#/cards", "Flashcards", dueN ? String(dueN) : "", i++);   /* the badge still counts what is due; the queue itself is one tap further in */
     g += mrow("#/mistakes", "Redo my mistakes", mkN ? String(mkN) : "", i++);
+    g += mrow("#/saved", "Saved questions", svN ? String(svN) : "", i++);
     g += mrow("#/weak", "Weak spots", "", i++);
     g += mrow("#/progress", "My progress", "", i++);
     h += mgroup("My work", g, gi);
@@ -443,7 +444,7 @@
   function tabSync() {
     if (!tabbar) return;
     var h = location.hash, on = isOpen() ? (drawer.querySelector("#mv-subj.cur") ? "subj" : "more")
-      : /^#\/?$/.test(h) || !h ? "home" : /^#\/(subject|lecture|find)\//.test(h) ? "subj" : /^#\/(practice|papers|paper|mistakes|weak|review|progress|midterm|resume)\b/.test(h) ? "prac" : /^#\/prep\b/.test(h) ? "prep" : "";
+      : /^#\/?$/.test(h) || !h ? "home" : /^#\/(subject|lecture|find)\//.test(h) ? "subj" : /^#\/(practice|papers|paper|mistakes|saved|weak|review|progress|midterm|resume)\b/.test(h) ? "prac" : /^#\/prep\b/.test(h) ? "prep" : "";
     tabbar.querySelectorAll(".tb").forEach(function (b) { if (b.dataset.t === on) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current"); });
     var fd = tabbar.querySelector('[data-t="fr"] .ndot'); if (fd) fd.hidden = !(window.SinaFriends && SinaFriends.badge && SinaFriends.badge());
     var md = tabbar.querySelector('[data-t="more"] .ndot'); if (md) md.hidden = !newBadge();
@@ -818,25 +819,28 @@
   function fcOut(card, dir, done) { done(); }
   /* question bar: previous / position (opens the question map) / mark / next, right above the question */
   var CHK = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5 6.5 11.5 12.5 4.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-  function qbarHTML(i, n, marked, fwdLab, primary, sticky) {
+  var BMK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11a1 1 0 0 1 1 1v16l-6.5-4.6-6.5 4.6v-16a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
+  /* save: the Mark button becomes Save, which keeps the question in Saved questions (sina:saved) after the quiz */
+  function qbarHTML(i, n, marked, fwdLab, primary, sticky, save) {
     return '<div class="qbar' + (sticky ? " sticky" : "") + '"><button class="btn qb-prev" id="prev" type="button"' + (i ? "" : " disabled") + ' aria-label="Previous question">&larr;<span class="qb-l"> Previous</span></button>' +
       '<button type="button" class="qb-pos" id="qgrid" aria-expanded="false" aria-controls="qgridp"></button>' +
-      '<button type="button" class="qb-mark" id="qmark" aria-pressed="' + !!marked[i] + '" title="Mark this question to come back to it">' + CHK + "<span>" + (marked[i] ? "Marked" : "Mark") + "</span></button>" +
+      (save ? '<button type="button" class="qb-mark save" id="qmark" aria-pressed="' + !!marked[i] + '" title="Save this question to find it later in Saved questions">' + BMK + "<span>" + (marked[i] ? "Saved" : "Save") + "</span></button>"
+        : '<button type="button" class="qb-mark" id="qmark" aria-pressed="' + !!marked[i] + '" title="Mark this question to come back to it">' + CHK + "<span>" + (marked[i] ? "Marked" : "Mark") + "</span></button>") +
       '<button class="btn qb-next' + (primary ? " primary" : "") + '" id="fwd" type="button">' + fwdLab + " &rarr;</button></div>" +
       '<div class="qgrid" id="qgridp" hidden></div>';
   }
   function qbarWire(root, o) {
     var mb = root.querySelector("#qmark"), gb = root.querySelector("#qgrid"), gp = root.querySelector("#qgridp");
     function cnt() { var m = 0; for (var k in o.marked) if (o.marked[k]) m++; return m; }
-    function lab() { var m = cnt(); gb.innerHTML = "<span>" + (o.i + 1) + " / " + o.n + "</span>" + (m ? '<span class="qb-mn">' + CHK + m + "</span>" : "") + '<svg class="qb-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>'; gb.setAttribute("aria-label", "Question " + (o.i + 1) + " of " + o.n + (m ? ", " + m + " marked" : "") + ". Show all questions"); }
+    function lab() { var m = cnt(); gb.innerHTML = "<span>" + (o.i + 1) + " / " + o.n + "</span>" + (m ? '<span class="qb-mn' + (o.save ? " save" : "") + '">' + (o.save ? BMK : CHK) + m + "</span>" : "") + '<svg class="qb-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>'; gb.setAttribute("aria-label", "Question " + (o.i + 1) + " of " + o.n + (m ? ", " + m + " marked" : "") + ". Show all questions"); }
     function fill() {
       /* a legend, so the colours and the tick mean something at a glance */
-      var h = '<p class="qg-h">Tap a number to go to that question.</p><ul class="qg-legend" aria-label="Legend"><li><i class="qg-sw"></i>Not answered</li><li><i class="qg-sw ok"></i>Right</li><li><i class="qg-sw bad"></i>Wrong</li><li><i class="qg-sw mk"></i>Marked</li><li><i class="qg-sw cur"></i>This question</li></ul><div class="qg-list">';
+      var h = '<p class="qg-h">Tap a number to go to that question.</p><ul class="qg-legend" aria-label="Legend"><li><i class="qg-sw"></i>Not answered</li><li><i class="qg-sw ok"></i>Right</li><li><i class="qg-sw bad"></i>Wrong</li><li><i class="qg-sw mk"></i>' + (o.save ? "Saved" : "Marked") + '</li><li><i class="qg-sw cur"></i>This question</li></ul><div class="qg-list">';
       for (var k = 0; k < o.n; k++) h += '<button type="button" class="qg ' + o.state(k) + (o.marked[k] ? " mk" : "") + (k === o.i ? " cur" : "") + '" data-k="' + k + '">' + (k + 1) + "</button>";
       gp.innerHTML = h + "</div>";
       gp.querySelectorAll("[data-k]").forEach(function (b) { b.onclick = function () { o.go(+b.dataset.k); }; });
     }
-    mb.onclick = function () { var on = !o.marked[o.i]; o.marked[o.i] = on; mb.setAttribute("aria-pressed", String(on)); mb.querySelector("span").textContent = on ? "Marked" : "Mark"; lab(); if (!gp.hidden) fill(); if (o.onMark) o.onMark(o.i, on); };
+    mb.onclick = function () { var on = !o.marked[o.i]; o.marked[o.i] = on; mb.setAttribute("aria-pressed", String(on)); mb.querySelector("span").textContent = o.save ? (on ? "Saved" : "Save") : on ? "Marked" : "Mark"; lab(); if (!gp.hidden) fill(); if (o.onMark) o.onMark(o.i, on); };
     gb.onclick = function () { var op = gp.hidden; gp.hidden = !op; gb.setAttribute("aria-expanded", String(op)); if (op) fill(); };
     lab();
   }
@@ -2630,6 +2634,22 @@
     delete c.notes; delete c.order; c._k = k; c._ed = 1;
     return c;
   }
+  /* ---------- saved questions: the Save button above a question (sina:saved, synced with the account) ----------
+     { key: { l: lecture or paper id, t: time saved, s: a copy, only when the question is not in the bank index } } */
+  function savedAll() { return store.get("sina:saved", {}); }
+  function savedSet(q, lid, on) {
+    var k = q._k || qKey(q), m = savedAll();
+    if (on) { var e = { l: lid, t: Date.now() }; if (!qIndex()[k]) { var c = {}; for (var x in q) if (x !== "_fig") c[x] = q[x]; e.s = c; } m[k] = e; }
+    else delete m[k];
+    store.set("sina:saved", m);
+  }
+  function savedList() {
+    var m = savedAll(), idx = qIndex(), out = [];
+    Object.keys(m).forEach(function (k) { var x = m[k], e = idx[k] || (x && x.s ? { q: x.s, lid: x.l } : null); if (e && inProgram(e.lid)) out.push({ k: k, t: x.t || 0, e: e }); });
+    return out.sort(function (a, b) { return b.t - a.t; });
+  }
+  /* questions in this quiz that were saved before start out as Saved */
+  function savedMarked(qs, marked) { var m = savedAll(); qs.forEach(function (q, k) { if (!(q.case && q.case.v) && m[q._k || qKey(q)]) marked[k] = true; }); }
   var IG_WHY = [["course", "Not in my course"], ["wrong", "It is wrong"], ["easy", "Too easy"]];
   /* top-right menu on a practice question: ignore (any time) and report; Edit stays under the answer because it shows the key */
   function qMenuHTML() {
@@ -2739,7 +2759,14 @@
     var drafts = {};
     var all = lec.mcqs.length > 1 ? lec.mcqs.filter(function (q) { return !qIgnored(q._k || qKey(q)); }).map(qApply) : lec.mcqs.map(qApply), qs = all, fullRun = true, i = 0, score = 0, wrong = [], done = [], marked = {}, key = "sina:best:" + lec.id, LET = "abcdefgh", streak = 0;
     if (resume) { qs = resume.qs; all = resume.full ? resume.qs : all; fullRun = !!resume.full; done = resume.done || []; i = 0; while (i < qs.length && done[i]) i++; if (i >= qs.length) i = qs.length - 1; }
-    vbMarked(qs, marked);
+    vbMarked(qs, marked); savedMarked(qs, marked);
+    /* Save keeps a question for later; case-bank questions keep their own marks (sina:vbmark) */
+    function onSave(k, on) {
+      var q = qs[k]; if (!q) return;
+      if (q.case && q.case.v) return vbMark(qs)(k, on);
+      savedSet(q, q._lid || lec.id, on); ev(on ? "q-save" : "q-unsave");
+      if (on && !store.get("sina:savedTip", 0)) { store.set("sina:savedTip", 1); toast("Saved. Find it under More, Saved questions.", 4200); }
+    }
     /* resume: the unfinished quiz is saved after every answer (one at a time, the most recent) */
     var smartBeta = /:smart$/.test(lec.id); /* Smart MCQ beta sessions never touch the student's saved quiz (sina:resume is synced) */
     function saveResume() {
@@ -2772,16 +2799,16 @@
         }).join("") + "</div>";
         p.innerHTML = scoreRevealHTML(score, qs.length) + recap +
           (full ? "<p>Best score on this device: " + fmtPts(best) + " / " + all.length + ".</p>" : "<p>Retry of the questions you missed.</p>") +
-          '<div class="row">' + (markedList(marked).length ? '<button class="btn primary" id="gomk">Go back to marked questions (' + markedList(marked).length + ')</button>' : "") + (missed.length ? '<button class="btn primary" id="rev">Show only my wrong answers (' + missed.length + ')</button><button class="btn" id="retry">Retry only these</button>' : '<p class="src">No wrong answers. Well done.</p>') +
+          '<div class="row">' + (markedList(marked).length ? '<button class="btn primary" id="gomk">Go back to saved questions (' + markedList(marked).length + ')</button>' : "") + (missed.length ? '<button class="btn primary" id="rev">Show only my wrong answers (' + missed.length + ')</button><button class="btn" id="retry">Retry only these</button>' : '<p class="src">No wrong answers. Well done.</p>') +
           '<button class="btn" id="again">' + (full ? "Try again" : "Back to the full quiz") + '</button></div>' + weakHTML(missed.map(function (w) { return { q: w.q, lid: lec.id }; })) + '<div id="review"></div>';
         scoreReveal(p, score, qs.length); streak = 0;
         p.querySelectorAll(".recap-m").forEach(function (b) { b.onclick = function () { i = +b.dataset.n; render(); window.scrollTo(0, p.getBoundingClientRect().top + window.scrollY - 120); }; });
         /* Smart MCQ beta hook: lets the beta add its revision summary under the score */
         try { document.dispatchEvent(new CustomEvent("sina:quizend", { detail: { lec: lec.id, qs: qs, done: done, panel: p } })); } catch (e) {}
         var gm = p.querySelector("#gomk"); if (gm) gm.onclick = function () { i = markedList(marked)[0]; render(); window.scrollTo(0, p.getBoundingClientRect().top + window.scrollY - 120); };
-        p.querySelector("#again").onclick = function () { qs = all.map(shuffleQ); fullRun = true; i = 0; score = 0; wrong = []; done = []; marked = {}; render(); };
+        p.querySelector("#again").onclick = function () { qs = all.map(shuffleQ); fullRun = true; i = 0; score = 0; wrong = []; done = []; marked = {}; vbMarked(qs, marked); savedMarked(qs, marked); render(); };
         if (missed.length) {
-          p.querySelector("#retry").onclick = function () { qs = missed.map(function (w) { return shuffleQ(w.q); }); fullRun = false; i = 0; score = 0; wrong = []; done = []; marked = {}; render(); };
+          p.querySelector("#retry").onclick = function () { qs = missed.map(function (w) { return shuffleQ(w.q); }); fullRun = false; i = 0; score = 0; wrong = []; done = []; marked = {}; vbMarked(qs, marked); savedMarked(qs, marked); render(); };
           p.querySelector("#rev").onclick = function () {
             var box = p.querySelector("#review");
             if (box.innerHTML) { box.innerHTML = ""; this.textContent = "Show only my wrong answers (" + missed.length + ")"; return; }
@@ -2805,7 +2832,7 @@
       var pic = qph ? qph : (q.target && qfig)
         ? '<div class="diagram-box qfig">' + figureSVG(qfig, { mode: "quiz", target: q.target, uid: "q" + i, options: q.options }) + "</div>"
         : "";
-      p.innerHTML = qbarHTML(i, qs.length, marked, i + 1 < qs.length ? "Next" : "Finish", false, false) + qMenuHTML() + '<p class="qhead">' + (q.src && srcSection(q, lec.id) < 0 ? '<span class="qsrc">' + esc(q.src) + "</span>" : "") + (q._from || q.seen ? '<span class="qfrom">' + esc(q._from || q.seen) + "</span>" : "") + (q._off ? '<span class="qoff">Not on the midterm</span>' : "") + (q.extra ? '<span class="qoff qextra">' + esc(q.extra) + "</span>" : "") + flameHTML(streak, false) + repeatHTML(q) + '</p>' + ecgProgress(done.filter(Boolean).length / qs.length) + caseHTML(q) + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, qfig)) + "</p>" + pic +
+      p.innerHTML = qbarHTML(i, qs.length, marked, i + 1 < qs.length ? "Next" : "Finish", false, false, true) + qMenuHTML() + '<p class="qhead">' + (q.src && srcSection(q, lec.id) < 0 ? '<span class="qsrc">' + esc(q.src) + "</span>" : "") + (q._from || q.seen ? '<span class="qfrom">' + esc(q._from || q.seen) + "</span>" : "") + (q._off ? '<span class="qoff">Not on the midterm</span>' : "") + (q.extra ? '<span class="qoff qextra">' + esc(q.extra) + "</span>" : "") + flameHTML(streak, false) + repeatHTML(q) + '</p>' + ecgProgress(done.filter(Boolean).length / qs.length) + caseHTML(q) + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, qfig)) + "</p>" + pic +
         (q._fmt ? '<p class="src">' + (q._fmt === "single" ? "Choose one answer" : "Select all that apply") + "</p>" : "") + q.options.map(function (o, n) { return '<button class="opt" data-n="' + n + '" aria-pressed="false"><span class="letter">' + LET[n].toUpperCase() + "</span><span>" + esc(o) + "</span></button>"; }).join("") + '<div id="fb"></div>' + (multi ? '<div class="qdock"><button class="btn primary" id="chk" type="button" disabled>Check</button></div>' : "");
       centerTarget(p); m3dMount(p, q);
       var opts = p.querySelectorAll(".opt");
@@ -2863,7 +2890,7 @@
         opts.forEach(function (b) { b.addEventListener("click", function () { finish([+b.dataset.n]); }); });
       }
       function toTop() { window.scrollTo(0, p.getBoundingClientRect().top + window.scrollY - 120); }
-      qbarWire(p, { i: i, n: qs.length, marked: marked, state: function (k) { var x = done[k]; return x ? (x.ok ? "ok" : "bad") : ""; }, go: function (k) { i = k; render(); toTop(); }, onMark: vbMark(qs) });
+      qbarWire(p, { i: i, n: qs.length, marked: marked, save: true, state: function (k) { var x = done[k]; return x ? (x.ok ? "ok" : "bad") : ""; }, go: function (k) { i = k; render(); toTop(); }, onMark: onSave });
       p.querySelector("#prev").onclick = function () { if (i > 0) { i--; render(); toTop(); } };
       qMenuWire(p, q, lec.id, function () {
         /* ignored before answering: take it out of this quiz and show the next one */
@@ -3955,7 +3982,7 @@
   function mistakesView() {
     var list = mistakeList(), by = {};
     list.forEach(function (m) { (by[m.e.lid] = by[m.e.lid] || []).push(m); });
-    var html = '<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / <a href="#/progress">My progress</a> / Redo my mistakes</p><h1>Redo my mistakes</h1>' +
+    var html = '<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / <a href="#/progress">My progress</a> / Redo my mistakes</p><h1>Redo my mistakes</h1>' + myQTabs("mistakes", list.length) +
       '<p class="meta">Every question you got wrong, from any quiz. Answer it right and it leaves the list.</p>';
     if (!list.length) { setView(html + '<p class="empty-note">No mistakes to redo. Do some quizzes and the ones you miss will show up here.</p></div>', "Redo my mistakes"); return; }
     /* topics you keep missing: wrong questions grouped by the summary section that teaches them (2 or more) */
@@ -3975,7 +4002,7 @@
       Object.keys(by).sort(function (a, b) { return by[b].length - by[a].length; }).map(function (lid) {
         return '<li><button class="mk-row" data-l="' + esc(lid) + '"><span>' + esc(srcTitle(lid)) + '</span><span class="qn">' + by[lid].length + "</span></button></li>";
       }).join("") + '</ul><div id="mkq"></div></div>';
-    setView(html, "Redo my mistakes");
+    setView(html, "Redo my mistakes"); myQTabsWire(mistakesView);
     function start(items) {
       var pool = shuffle(items).map(function (m) { var c = shuffleQ(m.e.q); var d = {}; for (var k in c) d[k] = c[k]; d._k = m.k; d._lid = m.e.lid; d._fig = m.e.fig; d._from = srcTitle(m.e.lid); return d; });
       var box = document.getElementById("mkq"); app.querySelectorAll(".mk-list, .row, .mk-topics").forEach(function (el) { el.hidden = true; });
@@ -3985,6 +4012,42 @@
     document.getElementById("mk-clear").onclick = function () { if (confirm("Clear all saved mistakes?")) { store.set("sina:mistakes", {}); mistakesView(); } };
     app.querySelectorAll(".mk-row").forEach(function (b) { b.onclick = function () { start(by[b.dataset.l]); }; });
     app.querySelectorAll("[data-top]").forEach(function (b) { b.onclick = function () { start(tops[+b.dataset.top].items); }; });
+  }
+
+  /* Mistakes and Saved questions: two tabs of one place */
+  function myQTabs(on, n) {
+    var mk = on === "mistakes" ? n : mistakeList().length, sv = on === "saved" ? n : savedList().length;
+    return '<nav class="tabs myq-tabs" aria-label="My questions">' + [["mistakes", "Mistakes", mk], ["saved", "Saved", sv]].map(function (t) {
+      return '<a class="tab" href="#/' + t[0] + '" aria-selected="' + (t[0] === on) + '"' + (t[0] === on ? ' aria-current="page"' : "") + ">" + t[1] + (t[2] ? ' <span class="myq-n">' + t[2] + "</span>" : "") + "</a>";
+    }).join("") + "</nav>";
+  }
+  /* the tab of the page you are on starts it over, also from inside a quiz on that page */
+  function myQTabsWire(again) { app.querySelectorAll('.myq-tabs a[aria-current="page"]').forEach(function (a) { a.onclick = function (e) { e.preventDefault(); again(); window.scrollTo(0, 0); }; }); }
+  function savedView() {
+    var list = savedList(), by = {}, order = [], LET = "abcdefgh";
+    list.forEach(function (m) { if (!by[m.e.lid]) { by[m.e.lid] = []; order.push(m.e.lid); } by[m.e.lid].push(m); });
+    var html = '<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / <a href="#/progress">My progress</a> / Saved questions</p><h1>Saved questions</h1>' + myQTabs("saved", list.length) +
+      '<p class="meta">Questions you saved with the Save button above a question. Newest first.</p>';
+    if (!list.length) { setView(html + '<p class="empty-note">Nothing saved yet. Tap Save above any question in a quiz and it shows up here.</p></div>', "Saved questions"); return; }
+    html += '<div class="row" style="margin:0.4rem 0 1rem"><button class="btn primary" id="sv-all" type="button">Practise all ' + list.length + "</button></div>" +
+      order.map(function (lid, g) {
+        return '<section class="sv-grp"><div class="sv-h"><h2>' + esc(srcTitle(lid)) + ' <span class="qn">' + by[lid].length + '</span></h2><button class="btn small" type="button" data-g="' + g + '">Practise these</button></div><ul class="sv-list">' +
+          by[lid].map(function (m) {
+            var q = m.e.q, ans = q.answers || [q.answer];
+            return '<li><details class="sv-q"><summary>' + esc(figQText(q, m.e.fig)) + "</summary>" +
+              q.options.map(function (o, n) { var a = ans.indexOf(n) > -1; return '<div class="opt static' + (a ? " correct" : "") + '"><span class="letter">' + LET[n].toUpperCase() + "</span><span>" + esc(o) + "</span>" + (a ? '<span class="rev-tag">Correct answer</span>' : "") + (optNote(q, n) ? '<span class="onote">' + esc(optNote(q, n)) + "</span>" : "") + "</div>"; }).join("") +
+              whyHTML(q) + '<div class="sv-acts">' + (S.lectures[lid] && !S.lectures[lid]._stub ? '<a class="pq-link" href="#/lecture/' + esc(lid) + '">Open the lecture</a>' : "") + '<button type="button" class="pq-link" data-un="' + esc(m.k) + '">Remove from saved</button></div></details></li>';
+          }).join("") + "</ul></section>";
+      }).join("") + '<div id="svq"></div></div>';
+    setView(html, "Saved questions"); myQTabsWire(savedView);
+    function start(items) {
+      var pool = shuffle(items).map(function (m) { var c = shuffleQ(m.e.q), d = {}; for (var k in c) d[k] = c[k]; d._k = m.k; d._lid = m.e.lid; d._fig = m.e.fig; d._from = srcTitle(m.e.lid); return d; });
+      var box = document.getElementById("svq"); app.querySelectorAll(".sv-grp, .row").forEach(function (el) { el.hidden = true; });
+      ev("saved-start"); questionsPanel(box, { id: "saved", mcqs: pool }); box.scrollIntoView({ block: "start" });
+    }
+    document.getElementById("sv-all").onclick = function () { start(list); };
+    app.querySelectorAll("[data-g]").forEach(function (b) { b.onclick = function () { start(by[order[+b.dataset.g]]); }; });
+    app.querySelectorAll("[data-un]").forEach(function (b) { b.onclick = function () { var m = savedAll(); delete m[b.dataset.un]; store.set("sina:saved", m); ev("q-unsave"); savedView(); toast("Removed from saved."); }; });
   }
 
   /* ---------- weak spots: the lectures you get wrong most, then a quiz built from them ---------- */
@@ -4543,6 +4606,7 @@
   function resumeTitle(id) {
     if (/^mix:/.test(id)) { var ids = id.slice(4).split(":")[0].split("+"); return ids.length === 1 ? lectureTitle(ids[0]) : ids.length + " lectures mixed"; }
     if (id === "mistakes") return "Redo my mistakes";
+    if (id === "saved") return "Saved questions";
     if (/^cases:/.test(id)) { var cl = id.slice(6).split("+"); return "Clinical cases: " + (cl.length === 1 ? lectureTitle(cl[0]) : cl.length + " lectures"); }
     var x = (S.papers || []).filter(function (y) { return y.id === id; })[0]; if (x) return x.title;
     var t = lectureTitle(id); if (t && t !== id) return t;
@@ -4979,7 +5043,7 @@
       if (typeof a === "number" && typeof b === "number") return Math.max(a, b);
       return bNewer ? b : a;
     }
-    var LWW = /^sina:(mistakes|resume|program|theme|qcount|pwhich|pmode|midOnly|m3dq|nick|akmode|akmix|akcount|mmView|cramOpen|last|pos|weakMid|yearAsked)$/;
+    var LWW = /^sina:(mistakes|saved|resume|program|theme|qcount|pwhich|pmode|midOnly|m3dq|nick|akmode|akmix|akcount|mmView|cramOpen|last|pos|weakMid|yearAsked)$/;
     function merge(remote) {
       var a = acc(), since = (a && a.syncedAt) || 0, mt = store.get("sina:mt", {}), changed = 0;
       Object.keys(remote.v || {}).forEach(function (k) {
@@ -6032,6 +6096,7 @@
     if (parts[0] === "progress") return progressView();
     if (parts[0] === "account") return accountView();
     if (parts[0] === "mistakes") return mistakesView();
+    if (parts[0] === "saved") return savedView();
     if (parts[0] === "weak") return weakView(parts[1]);
     if (parts[0] === "cards") return cardsView(parts[1]);
     if (parts[0] === "review") return reviewView();

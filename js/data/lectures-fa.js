@@ -1275,11 +1275,6 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/14.jpg",
-     "lec": "Protection and alert",
-     "n": 14
-    },
-    {
      "src": "files/slides/fa-protection/26.jpg",
      "lec": "Protection and alert",
      "n": 26
@@ -2846,6 +2841,7 @@ SINA.lectures["fa-protection"] = {
   },
   {
    "q": "A woman 34 weeks pregnant is eating in a restaurant when a piece of meat goes down the wrong way. At first she coughs hard and says she is fine. A minute later she cannot speak or cough, makes no sound, holds her throat with both hands, and her lips are turning blue. Which statements about her care are right?",
+   "slides": [{"src": "files/slides/fa-protection/41.jpg", "lec": "Protection and alert", "n": 41}, {"src": "files/slides/fa-protection/38.jpg", "lec": "Protection and alert", "n": 38}],
    "options": [
     "While she could still talk and cough hard, encouraging her to cough and watching her was the right care",
     "Now that she cannot cough or speak, sharp back blows between the shoulder blades come first",
@@ -2908,6 +2904,7 @@ SINA.lectures["fa-protection"] = {
   },
   {
    "q": "In a workshop, a man lies motionless next to a frayed power cable in a pool of water. A colleague shouts that he is not breathing and runs towards him to pull him clear. You are the first trained person there. What is your first action?",
+   "slides": [{"src": "files/slides/fa-protection/10.jpg", "lec": "Protection and alert", "n": 10}, {"src": "files/slides/fa-protection/07.jpg", "lec": "Protection and alert", "n": 7}],
    "options": [
     "Start chest compressions where he lies, since he may be in cardiac arrest",
     "Check his breathing for 10 seconds, since the primary survey comes first",
@@ -2962,6 +2959,8 @@ SINA.lectures["fa-protection"] = {
   },
   {
    "q": "A young man is found at the foot of a staircase after a fall. He does not respond, lies on his back, breathes with a loud snoring sound, and there is vomit in his mouth. The area is safe and 15 has been called. Which actions are right?",
+   "slides": [{"src": "files/slides/fa-protection/20.jpg", "lec": "Protection and alert", "n": 20}, {"src": "files/slides/fa-protection/31.jpg", "lec": "Protection and alert", "n": 31}],
+   "beyond": true,
    "options": [
     "Tilt the head well back, since snoring means the tongue is blocking the airway",
     "Open the airway with a jaw thrust rather than a head tilt",
@@ -3024,6 +3023,7 @@ SINA.lectures["fa-protection"] = {
   },
   {
    "q": "A man is led out of a smoky kitchen fire. He is awake and talks in a hoarse voice, but each breath in makes a high-pitched noise, his lips look bluish, and the back of one hand is red and blistered. The scene is now safe. What does the primary survey make your priority?",
+   "slides": [{"src": "files/slides/fa-protection/21.jpg", "lec": "Protection and alert", "n": 21}, {"src": "files/slides/fa-protection/14.jpg", "lec": "Protection and alert", "n": 14}],
    "options": [
     "His burned hand: cool it first, since a burn deepens with every minute",
     "His airway and breathing: call 15 now and keep checking his breathing",
@@ -3514,6 +3514,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
   },
   {
    "q": "According to the lecture, the success of a resuscitation depends on:",
+   "beyond": true,
    "options": [
     "Respecting the chain of survival",
     "A doctor confirming the arrest first",
@@ -4999,6 +5000,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
   },
   {
    "q": "A 56-year-old man collapses in a supermarket. For about 20 seconds his arms and legs jerk; then he lies still. He does not respond when you tap his shoulders and shout, and every few seconds he takes a slow, irregular gasp. A bystander says it was an epileptic fit and he should be put on his side. 15 has been called on speaker. What do you do now?",
+   "slides": [{"src": "files/slides/fa-cardiac-arrest/13.jpg", "lec": "Cardiac arrest", "n": 13}, {"src": "files/slides/fa-cardiac-arrest/11.jpg", "lec": "Cardiac arrest", "n": 11}],
    "options": [
     "Put him in the recovery position and watch him closely, since he is still breathing",
     "Start chest compressions now, treating the gasps as a sign of cardiac arrest",
@@ -5053,6 +5055,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
   },
   {
    "q": "Two bystanders give CPR to a woman who collapsed at a bus stop. The AED analyses her rhythm and announces that no shock is advised. She is still unresponsive and not breathing normally. One bystander stops compressing and says the AED has found her heart is fine. What is right?",
+   "slides": [{"src": "files/slides/fa-cardiac-arrest/27.jpg", "lec": "Cardiac arrest", "n": 27}, {"src": "files/slides/fa-cardiac-arrest/26.jpg", "lec": "Cardiac arrest", "n": 26}],
    "options": [
     "Her heart has a normal rhythm again: put her on her side and wait for the EMS",
     "The AED has failed: remove the pads and continue CPR without them until help comes",
@@ -5107,6 +5110,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
   },
   {
    "q": "A man collapses in his bedroom and his wife starts CPR on the soft mattress. She pushes about 3 to 4 cm deep, at about 140 a minute, leans on his chest between pushes, and stops every 15 compressions to listen for breathing. Which corrections are right?",
+   "slides": [{"src": "files/slides/fa-cardiac-arrest/14.jpg", "lec": "Cardiac arrest", "n": 14}],
    "options": [
     "Move him onto the floor or another firm surface",
     "Push at least 5 cm deep, but no more than 6 cm",
@@ -5169,6 +5173,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
   },
   {
    "q": "A man is pulled from a swimming pool unresponsive and not breathing normally. CPR is under way when an AED arrives. His chest is wet and he is wearing a T-shirt. Before the AED analyses his rhythm, which preparation is right?",
+   "slides": [{"src": "files/slides/fa-cardiac-arrest/25.jpg", "lec": "Cardiac arrest", "n": 25}, {"src": "files/slides/fa-cardiac-arrest/24.jpg", "lec": "Cardiac arrest", "n": 24}],
    "options": [
     "Leave the chest wet, since water helps the current, and put both pads side by side on the sternum",
     "Put the pads on over the T-shirt to save time, one on each side of the sternum, apart from each other",
@@ -7321,6 +7326,7 @@ SINA.lectures["fa-bleeding"] = {
   },
   {
    "q": "At 10:05 a bystander puts an improvised tourniquet on a man's thigh after direct pressure and packing have failed, and notes the time. The ambulance arrives at 10:40. What should happen to the tourniquet before the handover?",
+   "slides": [{"src": "files/slides/fa-bleeding/12.jpg", "lec": "Bleeding", "n": 12}],
    "options": [
     "Loosen it slowly at 10:35, after 30 minutes, while pressing on the wound",
     "Leave it tight, and tell the crew the time it was applied",
@@ -7350,6 +7356,7 @@ SINA.lectures["fa-bleeding"] = {
   },
   {
    "q": "A glazier cuts his forearm on a pane of glass. Bright red blood spurts from the wound in time with his pulse. A co-worker pulls off his own belt to make a tourniquet at once. The scene is safe and you have gloves. What is the right sequence?",
+   "slides": [{"src": "files/slides/fa-bleeding/06.jpg", "lec": "Bleeding", "n": 6}, {"src": "files/slides/fa-bleeding/10.jpg", "lec": "Bleeding", "n": 10}],
    "options": [
     "Belt tourniquet first, since spurting blood is arterial, then call 15",
     "Call 15, then wait for the crew to arrive, since a tourniquet needs training",
@@ -7404,6 +7411,7 @@ SINA.lectures["fa-bleeding"] = {
   },
   {
    "q": "A motorcyclist has hit a wall. He is conscious, pale and sweaty, with a fast pulse, pain in his pelvis and no visible wound. He wears a heavy belt and has keys and a phone in his trouser pockets. A pelvic sling is to be improvised from a sheet. Which steps are right?",
+   "slides": [{"src": "files/slides/fa-bleeding/16.jpg", "lec": "Bleeding", "n": 16}],
    "options": [
     "Remove the belt and empty his pockets first",
     "Centre the sheet on the iliac crests, where the pelvis is widest",
@@ -7466,6 +7474,7 @@ SINA.lectures["fa-bleeding"] = {
   },
   {
    "q": "A cyclist's thigh is gashed by a car door. Blood keeps pouring out despite firm pressure and packing, and help is 20 minutes away. Bystanders offer four things for the band of a tourniquet, to be tightened with a stick. Which choice and placement are right?",
+   "slides": [{"src": "files/slides/fa-bleeding/11.jpg", "lec": "Bleeding", "n": 11}],
    "options": [
     "A thin phone-charging cable, wound tightly close above the wound",
     "A crepe elastic bandage, wound tightly a hand's width below the wound",
@@ -7931,6 +7940,7 @@ SINA.lectures["fa-trauma-burns"] = {
   },
   {
    "q": "About trauma and burns, according to the introduction:",
+   "beyond": true,
    "options": [
     "Simple first aid changes little until the emergency team arrives",
     "Road accidents, falls, physical assaults and sports injuries are common causes of trauma",
@@ -8363,6 +8373,7 @@ SINA.lectures["fa-trauma-burns"] = {
   },
   {
    "q": "A cyclist lies unresponsive on his back after a crash, and you suspect a neck injury. How do you stabilise his head and neck by hand?",
+   "slides": [{"src": "files/slides/fa-trauma-burns/07.jpg", "lec": "Trauma injuries and burns", "n": 7}],
    "options": [
     "Kneel at his side and roll him onto his front to free the airway",
     "Kneel at his feet and pull his legs to straighten the spine",
@@ -8398,6 +8409,7 @@ SINA.lectures["fa-trauma-burns"] = {
   },
   {
    "q": "Spinal motion restriction equipment and its use, as shown in the lecture:",
+   "beyond": true,
    "options": [
     "Padding increases comfort and, in theory, may prevent further injury",
     "Padding is avoided because it lets the spine move on the board",
@@ -8647,6 +8659,7 @@ SINA.lectures["fa-trauma-burns"] = {
   },
   {
    "q": "Why should motorcycle and motorsport helmets be removed in the prehospital setting?",
+   "slides": [{"src": "files/slides/fa-trauma-burns/19.jpg", "lec": "Trauma injuries and burns", "n": 19}],
    "options": [
     "The large size of the helmet can cause significant neck flexion",
     "A helmet left on makes injuries to the head and neck hard to evaluate",
@@ -8817,6 +8830,7 @@ SINA.lectures["fa-trauma-burns"] = {
   },
   {
    "q": "Two rescuers remove a motorcycle helmet. What does the first rescuer do while the second cuts or loosens the strap?",
+   "slides": [{"src": "files/slides/fa-trauma-burns/21.jpg", "lec": "Trauma injuries and burns", "n": 21}],
    "options": [
     "Pulls the helmet straight off along the axis of the neck",
     "Opens the airway with a head tilt and a chin lift",
@@ -8852,6 +8866,7 @@ SINA.lectures["fa-trauma-burns"] = {
   },
   {
    "q": "During helmet removal, why does the rescuer holding the helmet place the fingers on the victim's mandible?",
+   "slides": [{"src": "files/slides/fa-trauma-burns/21.jpg", "lec": "Trauma injuries and burns", "n": 21}],
    "options": [
     "To prevent slippage if the strap is loose",
     "To tilt the head back and open the airway",
@@ -9885,6 +9900,7 @@ SINA.lectures["fa-trauma-burns"] = {
   },
   {
    "q": "Two trained first aiders start to remove the full-face helmet of a motorcyclist who is breathing and drowsy. The second rescuer has cut the strap and holds the head in line from below. As the first spreads the helmet over the ears, the rider says that both his arms are tingling. What now?",
+   "slides": [{"src": "files/slides/fa-trauma-burns/20.jpg", "lec": "Trauma injuries and burns", "n": 20}],
    "options": [
     "Finish quickly in one smooth pull, since the strap is already cut",
     "Stop and leave the helmet on, keeping the head and neck in line",
@@ -9939,6 +9955,7 @@ SINA.lectures["fa-trauma-burns"] = {
   },
   {
    "q": "A skateboarder falls on his outstretched arm. His forearm is swollen and deformed halfway between the elbow and the wrist, no blood shows, and his sleeve covers it. You have a padded splint. Which actions are right?",
+   "slides": [{"src": "files/slides/fa-trauma-burns/15.jpg", "lec": "Trauma injuries and burns", "n": 15}],
    "options": [
     "Check the pulse, colour and feeling in the hand before splinting",
     "Leave the sleeve on, so that the arm stays warm and covered",
@@ -10001,6 +10018,7 @@ SINA.lectures["fa-trauma-burns"] = {
   },
   {
    "q": "A man has been rolled on the ground to put out his burning shirt, and his clothes are no longer burning. He had been in a smoke-filled garage. Both forearms and hands are red and blistered, and he wears a wedding ring and a metal watch. Which steps are right?",
+   "slides": [{"src": "files/slides/fa-trauma-burns/27.jpg", "lec": "Trauma injuries and burns", "n": 27}, {"src": "files/slides/fa-trauma-burns/25.jpg", "lec": "Trauma injuries and burns", "n": 25}],
    "options": [
     "Take off the ring and the watch early",
     "Do a primary survey before cooling the burns",
@@ -12495,6 +12513,7 @@ SINA.lectures["fa-neural"] = {
   },
   {
    "q": "After a fall, a 40-year-old man has an ICP monitor reading 30 mmHg and a blood pressure of 100/60 mmHg. Taking MAP as the diastolic plus one third of the difference between systolic and diastolic, what is his CPP, and what does it mean?",
+   "slides": [{"src": "files/slides/fa-neural/17.jpg", "lec": "Neural function: intracranial pressure", "n": 17}, {"src": "files/slides/fa-neural/19.jpg", "lec": "Neural function: intracranial pressure", "n": 19}],
    "options": [
     "About 43 mmHg: below 60, so flow falls with pressure and the brain is ischaemic",
     "About 50 mmHg: below 60, so flow falls with pressure and the brain is ischaemic",
@@ -12549,6 +12568,7 @@ SINA.lectures["fa-neural"] = {
   },
   {
    "q": "Two hours after a head injury, a 30-year-old woman becomes drowsy. Her blood pressure has risen from 125/80 to 185/100 mmHg, her heart rate has fallen from 88 to 50 a minute, and her breathing has become irregular. A colleague says the high pressure rules out anything serious. What is the right reading?",
+   "beyond": true,
    "options": [
     "Reassuring: the pressure is high, not low, and the slow pulse shows she is calm",
     "A hypertensive crisis: lower the blood pressure quickly to protect the brain",
@@ -12603,6 +12623,7 @@ SINA.lectures["fa-neural"] = {
   },
   {
    "q": "A man with a head injury and cerebral oedema on CT has signs of raised ICP. He is intubated and his blood pressure is supported. Which of these orders would make his ICP worse?",
+   "beyond": true,
    "options": [
     "Raise the head of the bed above 30 degrees",
     "Give an infusion of mannitol",
@@ -12657,6 +12678,7 @@ SINA.lectures["fa-neural"] = {
   },
   {
    "q": "Two patients have raised ICP from brain swelling. Patient A has a brain tumour with swelling around it. Patient B has a large ischaemic stroke. For which patient does the lecture support steroids, and why?",
+   "slides": [{"src": "files/slides/fa-neural/40.jpg", "lec": "Neural function: intracranial pressure", "n": 40}],
    "options": [
     "Patient A: steroids restore membrane permeability in vasogenic oedema",
     "Patient B: steroids restart the failing sodium pump in cytotoxic oedema",
@@ -15053,6 +15075,7 @@ SINA.lectures["fa-cardiovascular"] = {
   },
   {
    "q": "A 25-year-old with a closed femur fracture after a motorbike crash has a blood pressure of 118/76 mmHg, a heart rate of 124 a minute, cold pale hands, a capillary refill of 4 seconds and a lactate of 3.6 mmol/L. His neck veins are flat. A colleague says his normal pressure rules out shock. What is the right reading?",
+   "slides": [{"src": "files/slides/fa-cardiovascular/20.jpg", "lec": "Cardiovascular function: shock", "n": 20}, {"src": "files/slides/fa-cardiovascular/15.jpg", "lec": "Cardiovascular function: shock", "n": 15}],
    "options": [
     "No shock yet: his MAP is well above 65 mmHg, so his tissues are perfused",
     "Compensated hypovolaemic shock: reflexes hold the pressure as flow falls",
@@ -15107,6 +15130,8 @@ SINA.lectures["fa-cardiovascular"] = {
   },
   {
    "q": "A 70 kg woman with pneumonia has a temperature of 39.4 °C, a blood pressure of 84/44 mmHg with a MAP of 57 mmHg, warm hands, a bounding pulse and a lactate of 4.2 mmol/L. She has passed 60 mL of urine in the last 3 hours. Which statements are right?",
+   "slides": [{"src": "files/slides/fa-cardiovascular/33.jpg", "lec": "Cardiovascular function: shock", "n": 33}],
+   "beyond": true,
    "options": [
     "Her urine output is about 0.3 mL/kg/h, a sign of renal hypoperfusion",
     "Her warm hands show that her tissues are well perfused",
@@ -15169,6 +15194,8 @@ SINA.lectures["fa-cardiovascular"] = {
   },
   {
    "q": "Two patients have a blood pressure of 80/50 mmHg, a heart rate of 120 a minute and cold skin. Patient A has had severe vomiting and diarrhoea for two days, with flat neck veins and clear lungs. Patient B had crushing chest pain this morning, with distended neck veins and crackles in both lungs. Who should get large volumes of fluid?",
+   "slides": [{"src": "files/slides/fa-cardiovascular/29.jpg", "lec": "Cardiovascular function: shock", "n": 29}, {"src": "files/slides/fa-cardiovascular/28.jpg", "lec": "Cardiovascular function: shock", "n": 28}],
+   "beyond": true,
    "options": [
     "Both, since their blood pressure and heart rate are the same",
     "Patient B, since crackles show that the lungs need fluid to fill",
@@ -15223,6 +15250,7 @@ SINA.lectures["fa-cardiovascular"] = {
   },
   {
    "q": "Two patients in shock both have a lactate of 5 mmol/L. Patient A is bleeding from a duodenal ulcer and has an SvO₂ of 50%. Patient B has septic shock and an SvO₂ of 80%. A resident says B's tissues must be getting enough oxygen. What is the right reading?",
+   "slides": [{"src": "files/slides/fa-cardiovascular/33.jpg", "lec": "Cardiovascular function: shock", "n": 33}, {"src": "files/slides/fa-cardiovascular/13.jpg", "lec": "Cardiovascular function: shock", "n": 13}],
    "options": [
     "In B, extraction fails: the high SvO₂ hides cells still short of O₂",
     "B is adequately perfused, since an SvO₂ above 70 to 75% is normal",
@@ -17347,6 +17375,7 @@ SINA.lectures["fa-respiratory"] = {
   },
   {
    "q": "A 35-year-old with Guillain–Barré syndrome breathes 30 times a minute with small breaths. On room air his PaCO₂ is 60 mmHg and his PaO₂ is 70 mmHg. With PAO₂ = 150 − PaCO₂ / 0.8, what are his A–a gradient and the mechanism?",
+   "slides": [{"src": "files/slides/fa-respiratory/56.jpg", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 56}, {"src": "files/slides/fa-respiratory/03.jpg", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 3}],
    "options": [
     "About 5 mmHg: normal, so pump failure with hypoventilation",
     "About 80 mmHg: high, so a shunt from aspiration pneumonia",
@@ -17401,6 +17430,7 @@ SINA.lectures["fa-respiratory"] = {
   },
   {
    "q": "A 22-year-old in a severe asthma attack had a PaCO₂ of 30 mmHg on arrival. Two hours later, despite salbutamol and ipratropium, she is exhausted, her wheeze is quieter, her SpO₂ is 93% on oxygen and her PaCO₂ is now 44 mmHg. What does this change mean?",
+   "slides": [{"src": "files/slides/fa-respiratory/60.jpg", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 60}, {"src": "files/slides/fa-respiratory/64.jpg", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 64}],
    "options": [
     "Recovery: her PaCO₂ is back in the normal range and her wheeze is fading",
     "Fatigue: a rising, now normal PaCO₂ is a danger sign; escalate early",
@@ -17455,6 +17485,7 @@ SINA.lectures["fa-respiratory"] = {
   },
   {
    "q": "A 30-year-old man has had a worsening sore throat for a day. He now sits forward drooling, cannot swallow his saliva, and makes a harsh high-pitched noise on every breath in, even at rest. His SpO₂ is 95%. A colleague prepares nebulised salbutamol for his noisy breathing. What is the right reading?",
+   "slides": [{"src": "files/slides/fa-respiratory/11.jpg", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 11}, {"src": "files/slides/fa-respiratory/65.jpg", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 65}],
    "options": [
     "Lower airway narrowing: salbutamol and ipratropium will open it up again",
     "Reassuring: an SpO₂ of 95% shows that his breathing is adequate",
@@ -17509,6 +17540,7 @@ SINA.lectures["fa-respiratory"] = {
   },
   {
    "q": "A 72-year-old with COPD and known CO₂ retention comes in with a chest infection. On room air his SpO₂ is 84%. A nurse proposes high-flow oxygen to bring it up to 99%. Which statements are right?",
+   "slides": [{"src": "files/slides/fa-respiratory/64.jpg", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 64}, {"src": "files/slides/fa-respiratory/52.jpg", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 52}],
    "options": [
     "His SpO₂ target is 88 to 92%",
     "Oxygen should be withheld, to protect his drive to breathe",
@@ -18084,6 +18116,8 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "The kidneys produce or activate:",
+   "slides": [{"src": "files/slides/fa-renal/15.jpg", "lec": "Renal function: acute kidney injury", "n": 15}],
+   "beyond": true,
    "options": [
     "Vitamin D",
     "Aldosterone",
@@ -18421,6 +18455,8 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "Acute kidney injury:",
+   "slides": [{"src": "files/slides/fa-renal/53.jpg", "lec": "Renal function: acute kidney injury", "n": 53}, {"src": "files/slides/fa-renal/29.jpg", "lec": "Renal function: acute kidney injury", "n": 29}],
+   "beyond": true,
    "options": [
     "Is classified into two categories, renal and extrarenal",
     "Causes life-threatening volume, electrolyte and acid-base disturbances",
@@ -18821,6 +18857,7 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "Endogenous toxins that cause intrinsic AKI include:",
+   "slides": [{"src": "files/slides/fa-renal/36.jpg", "lec": "Renal function: acute kidney injury", "n": 36}],
    "options": [
     "Myoglobin",
     "Bilirubin",
@@ -18855,6 +18892,8 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "Small-vessel causes of intrinsic AKI include:",
+   "slides": [{"src": "files/slides/fa-renal/30.jpg", "lec": "Renal function: acute kidney injury", "n": 30}],
+   "beyond": true,
    "options": [
     "Operative renal arterial clamping",
     "Atheroembolism",
@@ -18928,6 +18967,7 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "Which block the ureters from within the lumen?",
+   "slides": [{"src": "files/slides/fa-renal/39.jpg", "lec": "Renal function: acute kidney injury", "n": 39}],
    "options": [
     "Compression by a tumour",
     "Bilateral ureteric calculi",
@@ -18962,6 +19002,8 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "Regarding the effects of AKI beyond the kidney:",
+   "slides": [{"src": "files/slides/fa-renal/53.jpg", "lec": "Renal function: acute kidney injury", "n": 53}, {"src": "files/slides/fa-renal/54.jpg", "lec": "Renal function: acute kidney injury", "n": 54}],
+   "beyond": true,
    "options": [
     "Affects distant organs only through fluid overload",
     "Leads to dysfunction of the lung, heart and brain",
@@ -19092,6 +19134,7 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "Regarding the history in AKI:",
+   "beyond": true,
    "options": [
     "Oedematous legs and ankles are a sign of dehydration",
     "Flank or abdominal pain suggests obstruction or occlusion",
@@ -19319,6 +19362,7 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "Which pairings of AKI type and treatment are correct?",
+   "slides": [{"src": "files/slides/fa-renal/52.jpg", "lec": "Renal function: acute kidney injury", "n": 52}],
    "options": [
     "Prerenal azotaemia: fluid resuscitation",
     "Glomerulonephritis or vasculitis: Foley catheter",
@@ -19352,6 +19396,7 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "The cornerstones of AKI therapy include:",
+   "slides": [{"src": "files/slides/fa-renal/50.jpg", "lec": "Renal function: acute kidney injury", "n": 50}],
    "options": [
     "A drug that directly reverses the kidney injury",
     "Rapidly recognising and correcting reversible causes",
@@ -19618,6 +19663,7 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "To prevent ischaemic AKI in critically ill and high-risk patients:",
+   "slides": [{"src": "files/slides/fa-renal/58.jpg", "lec": "Renal function: acute kidney injury", "n": 58}],
    "options": [
     "Keep the patient in negative fluid balance",
     "Maintain renal perfusion by intravascular volume expansion",
@@ -19845,6 +19891,7 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "A 45-year-old woman gave one of her kidneys to her brother years ago. She now has sudden severe flank pain, has passed almost no urine for 18 hours, and her creatinine has tripled. Ultrasound shows a stone blocking the ureter of her remaining kidney. A student says that one blocked ureter cannot cause AKI. What is right?",
+   "slides": [{"src": "files/slides/fa-renal/38.jpg", "lec": "Renal function: acute kidney injury", "n": 38}, {"src": "files/slides/fa-renal/52.jpg", "lec": "Renal function: acute kidney injury", "n": 52}],
    "options": [
     "Prerenal AKI from the pain and poor intake: give fluids and watch her",
     "Intrinsic AKI, since a stone in the ureter injures the tubules",
@@ -19899,6 +19946,7 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "A 68-year-old man had severe diarrhoea for 4 days and arrived with a blood pressure of 75/40 mmHg. After 24 hours of fluid resuscitation his blood pressure is 130/75 mmHg and his neck veins are normal, but he is still oliguric and his creatinine keeps rising. What best explains this?",
+   "slides": [{"src": "files/slides/fa-renal/32.jpg", "lec": "Renal function: acute kidney injury", "n": 32}, {"src": "files/slides/fa-renal/34.jpg", "lec": "Renal function: acute kidney injury", "n": 34}],
    "options": [
     "Prerenal AKI still under-filled: keep giving fluid boluses until urine flows",
     "Ischaemic tubular necrosis after prolonged hypoperfusion: now intrinsic",
@@ -19953,6 +20001,7 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "On day 5 of an AKI, a 60-year-old has chest pain and a pericardial rub from uraemic pericarditis. His ankle oedema is going down well on a diuretic. His creatinine has doubled since admission, his blood gas shows a severe metabolic acidosis with a pH of 7.05, and he passed 350 mL of urine yesterday. Which findings are indications for renal replacement therapy?",
+   "slides": [{"src": "files/slides/fa-renal/53.jpg", "lec": "Renal function: acute kidney injury", "n": 53}, {"src": "files/slides/fa-renal/56.jpg", "lec": "Renal function: acute kidney injury", "n": 56}],
    "options": [
     "The uraemic pericarditis",
     "The oedema, which responds to the diuretic",
@@ -20014,6 +20063,7 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "A 60 kg woman has AKI after a week of vomiting. She has dry mucous membranes, cool hands, an orthostatic fall in blood pressure and no oedema. She passed 108 mL of urine in the last 6 hours, and she has been taking ibuprofen for back pain. Which proposed order would harm her?",
+   "slides": [{"src": "files/slides/fa-renal/51.jpg", "lec": "Renal function: acute kidney injury", "n": 51}, {"src": "files/slides/fa-renal/47.jpg", "lec": "Renal function: acute kidney injury", "n": 47}],
    "options": [
     "Furosemide, to bring her urine output up to 0.5 to 1 mL/kg/h",
     "Fluid resuscitation, to restore her effective arterial volume",
@@ -20510,6 +20560,7 @@ SINA.lectures["fa-endocrine"] = {
  "mcqs": [
   {
    "q": "Which are functions of the endocrine system?",
+   "beyond": true,
    "options": [
     "Regulation of calcium and phosphate balance in the extracellular fluid",
     "Fast point-to-point signalling between neurons across synapses",
@@ -20775,6 +20826,7 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "Which are listed causes of chronic adrenal insufficiency?",
+   "slides": [{"src": "files/slides/fa-endocrine/20.jpg", "lec": "Endocrine function: endocrine crises", "n": 20}, {"src": "files/slides/fa-endocrine/21.jpg", "lec": "Endocrine function: endocrine crises", "n": 21}],
    "options": [
     "Postpartum pituitary necrosis",
     "Tuberculosis",
@@ -21168,6 +21220,7 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "Which effects of insulin on lipid metabolism are correct?",
+   "slides": [{"src": "files/slides/fa-endocrine/29.jpg", "lec": "Endocrine function: endocrine crises", "n": 29}],
    "options": [
     "It increases beta-oxidation of fatty acids in the liver",
     "It inhibits hormone-sensitive lipase in adipose tissue",
@@ -21447,6 +21500,7 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "Which are actions of thyroid hormone?",
+   "beyond": true,
    "options": [
     "Increases cardiac output",
     "Increases ventilation",
@@ -21481,6 +21535,7 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "Which are listed causes of thyrotoxicosis?",
+   "slides": [{"src": "files/slides/fa-endocrine/38.jpg", "lec": "Endocrine function: endocrine crises", "n": 38}],
    "options": [
     "Graves disease",
     "Iodine deficiency",
@@ -21556,6 +21611,7 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "Which vital signs fit the classic presentation of thyroid storm?",
+   "slides": [{"src": "files/slides/fa-endocrine/41.jpg", "lec": "Endocrine function: endocrine crises", "n": 41}],
    "options": [
     "Heart rate about 90 bpm, temperature about 37.5 °C",
     "Heart rate under 50 bpm, temperature under 35 °C",
@@ -21585,6 +21641,7 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "Which findings belong to the critical presentation of thyroid storm?",
+   "slides": [{"src": "files/slides/fa-endocrine/41.jpg", "lec": "Endocrine function: endocrine crises", "n": 41}],
    "options": [
     "Complete heart block with bradycardia",
     "High-output cardiac failure and shock",
@@ -22350,6 +22407,7 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "A 58-year-old woman has taken prednisone 10 mg a day for 8 months for arthritis. After 2 days of vomiting she is confused, with a blood pressure of 72/40 mmHg despite 3 litres of saline and a rising dose of noradrenaline, and a heart rate of 84. Her sodium is 127 mmol/L and her glucose 3.0 mmol/L. Blood cultures are taken and antibiotics started. What is the next step?",
+   "slides": [{"src": "files/slides/fa-endocrine/25.jpg", "lec": "Endocrine function: endocrine crises", "n": 25}, {"src": "files/slides/fa-endocrine/22.jpg", "lec": "Endocrine function: endocrine crises", "n": 22}],
    "options": [
     "Wait for the cortisol result, then give hydrocortisone if it is low",
     "Send cortisol and ACTH, then give hydrocortisone without waiting",
@@ -22404,6 +22462,7 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "A 19-year-old with type 1 diabetes has polyuria, vomiting and deep, sighing breaths. His glucose is 30 mmol/L, his urine ketones are strongly positive, and his serum potassium is 3.2 mmol/L before any treatment. A colleague wants to start intravenous insulin straight away. What does the potassium tell you?",
+   "slides": [{"src": "files/slides/fa-endocrine/31.jpg", "lec": "Endocrine function: endocrine crises", "n": 31}, {"src": "files/slides/fa-endocrine/35.jpg", "lec": "Endocrine function: endocrine crises", "n": 35}],
    "options": [
     "Little: acidosis raises serum K⁺, so his potassium will rise with insulin",
     "His acidosis must be mild, since it has not raised the serum potassium",
@@ -22458,6 +22517,7 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "A 40-year-old woman with Graves disease is brought in a day after a car crash in which she hurt her neck. She is agitated and confused, at 40.8 °C, in atrial fibrillation at 160 a minute. Which belong to her management?",
+   "slides": [{"src": "files/slides/fa-endocrine/42.jpg", "lec": "Endocrine function: endocrine crises", "n": 42}, {"src": "files/slides/fa-endocrine/40.jpg", "lec": "Endocrine function: endocrine crises", "n": 40}],
    "options": [
     "Aggressive cooling and fluids",
     "Beta-blockade for the peripheral toxic effects",
@@ -22520,6 +22580,7 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "A 30-year-old woman is brought in with vomiting, abdominal pain, confusion and a blood pressure of 80/50 mmHg. Her serum potassium is 5.9 mmol/L. The team is weighing adrenal crisis against diabetic ketoacidosis. Which single result would point most clearly to adrenal crisis?",
+   "slides": [{"src": "files/slides/fa-endocrine/24.jpg", "lec": "Endocrine function: endocrine crises", "n": 24}, {"src": "files/slides/fa-endocrine/31.jpg", "lec": "Endocrine function: endocrine crises", "n": 31}],
    "options": [
     "A potassium of 5.9 mmol/L",
     "A blood glucose of 2.7 mmol/L",
@@ -25745,6 +25806,7 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "Which are metabolic functions of the liver?",
+   "slides": [{"src": "files/slides/fa-digestive/18.jpg", "lec": "Digestive and nutrition function", "n": 18}],
    "options": [
     "Secreting insulin when the blood glucose rises",
     "Deactivating or bioactivating drugs through cytochrome P450",
@@ -26051,6 +26113,7 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "Which are indications for upper GI endoscopy?",
+   "slides": [{"src": "files/slides/fa-digestive/23.jpg", "lec": "Digestive and nutrition function", "n": 23}],
    "options": [
     "Chronic diarrhoea with alarm features",
     "Unexplained dyspepsia or epigastric pain",
@@ -26085,6 +26148,7 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "Which are indications for lower GI endoscopy?",
+   "beyond": true,
    "options": [
     "Haematochezia",
     "Odynophagia",
@@ -26463,6 +26527,7 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "Where does an untreated superior mesenteric artery occlusion lead?",
+   "slides": [{"src": "files/slides/fa-digestive/37.jpg", "lec": "Digestive and nutrition function", "n": 37}],
    "options": [
     "Sepsis",
     "Resolution once collateral vessels open up",
@@ -26646,6 +26711,8 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "Which features do acute liver failure, mesenteric ischaemia and acute pancreatitis share?",
+   "slides": [{"src": "files/slides/fa-digestive/37.jpg", "lec": "Digestive and nutrition function", "n": 37}, {"src": "files/slides/fa-digestive/43.jpg", "lec": "Digestive and nutrition function", "n": 43}],
+   "beyond": true,
    "options": [
     "Early activation of a systemic pro-inflammatory cascade",
     "Endothelial and microcirculatory dysfunction",
@@ -26680,6 +26747,7 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "What does supportive care in these emergencies include?",
+   "slides": [{"src": "files/slides/fa-digestive/44.jpg", "lec": "Digestive and nutrition function", "n": 44}],
    "options": [
     "Vasopressors when the circulation needs them",
     "Oxygen therapy and intravenous fluids",
@@ -26714,6 +26782,7 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "Which are goals of treating acute mesenteric ischaemia?",
+   "slides": [{"src": "files/slides/fa-digestive/46.jpg", "lec": "Digestive and nutrition function", "n": 46}],
    "options": [
     "Preserving the length of bowel that is still viable",
     "Waiting for peritonitis before restoring the flow",
@@ -26748,6 +26817,7 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "CT angiography shows an occluded superior mesenteric artery and the bowel is not yet necrotic. Which treatment does the lecture favour?",
+   "slides": [{"src": "files/slides/fa-digestive/46.jpg", "lec": "Digestive and nutrition function", "n": 46}],
    "options": [
     "Intravenous fluids and observation alone",
     "A course of N-acetylcysteine",
@@ -27355,6 +27425,7 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "A 45-year-old man who drinks heavily has had severe epigastric pain going through to his back for 6 days, and only now comes to hospital. His amylase is normal; his lipase is five times the upper limit. A junior says the normal amylase rules out pancreatitis. What is the right reading?",
+   "slides": [{"src": "files/slides/fa-digestive/22.jpg", "lec": "Digestive and nutrition function", "n": 22}],
    "options": [
     "Still likely: amylase normalises in 3 to 5 days, lipase stays up 8 to 14",
     "Ruled out: amylase is the more sensitive and specific of the two enzymes",
@@ -27409,6 +27480,7 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "Two patients have drug-induced liver injury. Patient A has an ALT of 2,400 IU/L, a normal prothrombin time and a normal albumin, and is alert. Patient B has an ALT of 600 IU/L and a markedly prolonged prothrombin time, and is drowsy and confused. Who has the worse liver function, and why?",
+   "slides": [{"src": "files/slides/fa-digestive/21.jpg", "lec": "Digestive and nutrition function", "n": 21}],
    "options": [
     "Both equally, since both have a drug injury, whatever the prothrombin time",
     "B, since the prothrombin time measures synthesis, and enzymes do not",
@@ -27463,6 +27535,7 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "A 74-year-old man has had sudden, severe, crampy central abdominal pain for 3 hours. He is writhing, yet his abdomen is soft and only mildly tender, with no guarding. Which statements are right?",
+   "slides": [{"src": "files/slides/fa-digestive/35.jpg", "lec": "Digestive and nutrition function", "n": 35}, {"src": "files/slides/fa-digestive/39.jpg", "lec": "Digestive and nutrition function", "n": 39}],
    "options": [
     "Pain out of proportion to the examination is the hallmark of mesenteric ischaemia",
     "His soft abdomen makes a vascular emergency unlikely, so observe him",
@@ -27525,6 +27598,7 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "A 50-year-old woman has acute pancreatitis. She is jaundiced, ultrasound shows gallstones with a dilated common bile duct, and an MRCP confirms a stone stuck in the lower end of the duct. Supportive care has begun. Which procedure treats the cause?",
+   "slides": [{"src": "files/slides/fa-digestive/47.jpg", "lec": "Digestive and nutrition function", "n": 47}, {"src": "files/slides/fa-digestive/43.jpg", "lec": "Digestive and nutrition function", "n": 43}],
    "options": [
     "A second MRCP, to follow the stone",
     "Echo-endoscopy, to stage the pancreas",
@@ -27801,3 +27875,2083 @@ SINA.lectures["fa-digestive"] = {
 };
 /* lecture slides for each question (page of the lecture PDF; the green box is in highlights.js) */
 (function (m) { var DIR26 = { "fa-neural": "fa-neural-26", "fa-cardiovascular": "fa-cardiovascular-26" }; Object.keys(m).forEach(function (id) { var L = SINA.lectures[id]; if (!L) return; Object.keys(m[id]).forEach(function (i) { var q = L.mcqs[i], n = m[id][i]; if (q && !q.slides) q.slides = [{ src: "files/slides/" + (DIR26[id] || id) + "/" + (n < 10 ? "0" : "") + n + ".jpg", lec: L.title, n: n }]; }); }); })({"fa-respiratory":{"0":3,"1":12,"2":12,"4":19,"5":18,"6":18,"7":24,"8":22,"9":23,"10":28,"11":59,"12":32,"13":35,"14":38,"15":38,"16":39,"17":44,"18":50,"19":50,"20":56,"21":59,"22":60,"23":62,"24":60,"25":67,"26":66,"27":66,"34":3,"35":25,"36":25,"37":19,"38":14,"39":56,"40":56,"42":38,"43":41,"44":44,"45":60,"46":62,"47":41,"48":52,"49":59,"50":59,"51":30,"52":38,"53":59,"54":44,"55":39,"56":42,"57":42,"58":34,"59":18,"60":19,"61":3,"62":11,"63":14,"64":19,"65":19,"66":22,"67":22,"68":27,"69":56,"70":66,"71":66,"72":56,"73":39,"74":42,"75":50,"76":48,"77":48,"78":62,"79":55,"80":67}});
+SINA.lectures["fa-case-gi-bleeding"] = {
+ "id": "fa-case-gi-bleeding",
+ "subject": "firstaid",
+ "group": "Case studies",
+ "title": "Case study: massive upper GI bleeding",
+ "sourceFile": "Case study Massive GI bleeding.pdf (Vital Functions and First Aid, Pr Amal Haoudar, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1xQij75pXs7lR60hRpdoD_yDJbtNSZGEG/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the case study slides.</strong> If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "The case",
+   "html": "<p>A <strong>50-year-old smoker</strong> with months of epigastric pain started regular <strong>NSAIDs</strong> 3 weeks ago, and now has <strong>massive haematemesis</strong>. No liver disease, no anticoagulant.</p><ul><li>Haematemesis: source <strong>above the ligament of Treitz</strong>, upper GI tract.</li><li>Epigastric pain plus NSAIDs: NSAIDs block protective prostaglandins, so <strong>peptic ulcer</strong> is the most likely cause.</li><li>No liver disease or anticoagulant: varices and drug coagulopathy are less likely.</li><li>Smoker aged 50: ulcer risk and coronary risk, so watch for ischaemia when Hb falls.</li></ul><p>At triage: HR 130, BP 112/78 (MAP 89), pulse pressure 34, RR 22, SpO₂ 97%. Anxious, clammy, cool extremities.</p>"
+  },
+  {
+   "id": "s1",
+   "title": "Shock with a normal blood pressure",
+   "html": "<ul><li><strong>Shock index</strong> = HR ÷ SBP. Normal 0.5 to 0.7. Above 1 means significant blood loss even with a normal SBP. Here 130 ÷ 112 = <strong>1.16</strong>.</li><li>Tachycardia, cool clammy skin and a <strong>narrow pulse pressure</strong> show the sympathetic system working hard: <strong>compensated haemorrhagic shock</strong>, between ATLS class II and III, about 20 to 30% of blood volume lost.</li><li>At <strong>T+20 min</strong> after another haematemesis: BP 88/62, MAP 71, pulse pressure 26, HR 134, GCS 14, minimal urine, shock index 1.52. <strong>Decompensated</strong>, class III, high risk of needing massive transfusion.</li><li>A normal blood pressure does not exclude shock.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "ATLS classes of haemorrhage",
+   "html": "<table><tr><th></th><th>Class I</th><th>Class II</th><th>Class III</th><th>Class IV</th></tr><tr><td>Blood loss</td><td>&lt; 15%</td><td>15 to 30%</td><td>30 to 40%</td><td>&gt; 40%</td></tr><tr><td>Volume, 70 kg</td><td>&lt; 750 mL</td><td>750 to 1,500 mL</td><td>1,500 to 2,000 mL</td><td>&gt; 2,000 mL</td></tr><tr><td>Heart rate</td><td>&lt; 100</td><td>100 to 120</td><td>120 to 140</td><td>&gt; 140</td></tr><tr><td>Systolic BP</td><td>Normal</td><td>Normal</td><td>Decreased</td><td>Markedly decreased</td></tr><tr><td>Pulse pressure</td><td>Normal</td><td>Decreased</td><td>Decreased</td><td>Decreased</td></tr><tr><td>Resp. rate</td><td>14 to 20</td><td>20 to 30</td><td>30 to 40</td><td>&gt; 35</td></tr><tr><td>Urine, mL/h</td><td>&gt; 30</td><td>20 to 30</td><td>5 to 15</td><td>Negligible</td></tr><tr><td>Mental status</td><td>Slightly anxious</td><td>Mildly anxious</td><td>Anxious, confused</td><td>Confused, lethargic</td></tr></table><p>The classes overlap: age, beta-blockers and fitness blunt the heart rate response. Response to fluids also stages: a transient or absent response to 2 × 500 mL means ongoing bleeding, needing blood and source control, not more crystalloid.</p>"
+  },
+  {
+   "id": "s3",
+   "title": "Compensation and its failure",
+   "html": "<ul><li><strong>Baroreflex</strong>: blood loss lowers venous return and stroke volume, the baroreceptors of the carotid sinus and aortic arch fire less, sympathetic output rises and vagal output falls.</li><li>Effects: <strong>HR up</strong>, contractility up, <strong>arteriolar α₁ vasoconstriction</strong> raising SVR (cold, pale, clammy skin), <strong>venoconstriction</strong> moving blood from unstressed to stressed volume (collapsed veins, hard IV access), sympathetic cholinergic sweating.</li><li>Compensated phase: SVR up, SBP slightly down, DBP kept or slightly up, so the <strong>pulse pressure narrows</strong>. CO falls but is partly kept by the faster heart. <strong>Compensation keeps the pressure, not the flow.</strong></li><li>MAP = CO × SVR: if CO falls 30% and SVR rises 40%, MAP hardly moves. Poiseuille: narrowing an arteriole by 16% doubles its resistance. Judge perfusion by skin, urine, mind and lactate.</li><li>PP ≈ stroke volume ÷ arterial compliance. MAP ≈ DBP + PP/3. Below a MAP of about <strong>65 mmHg</strong>, kidneys and brain lose autoregulation.</li><li>Decompensation: SVR then falls (vasoplegia), SBP and DBP both fall, PP very narrow, CO falls, <strong>type A lactic acidosis</strong>. With dilution and cold comes coagulopathy and more bleeding: a vicious circle only blood and source control can stop.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "The kidney in haemorrhage",
+   "html": "<ul><li><strong>RAAS</strong>: sympathetic stimulation and low renal perfusion release renin from the JG cells. Angiotensin II raises SVR, constricts the <strong>efferent arteriole</strong> to keep GFR, and causes thirst. Aldosterone retains Na⁺ and water.</li><li><strong>ADH</strong>: released when effective volume falls, retains water and constricts vessels.</li><li>Result: <strong>oliguria</strong>, urine &lt; 0.5 mL/kg/h, an early sensitive sign. Insert a urinary catheter.</li><li><strong>Why NSAIDs are dangerous</strong>: in hypovolaemia prostaglandins dilate the <strong>afferent arteriole</strong> to protect GFR. NSAIDs block them, so with afferent and efferent constriction GFR collapses: acute kidney injury.</li></ul>"
+  },
+  {
+   "id": "s5",
+   "title": "Workup and first steps",
+   "html": "<table><tr><th>Test</th><th>Why</th></tr><tr><td>Blood group, screen, crossmatch</td><td>Most urgent: he will need blood</td></tr><tr><td>Blood count</td><td>The first Hb can be normal before dilution. Repeat it</td></tr><tr><td>PT/INR, aPTT, fibrinogen</td><td>Coagulopathy</td></tr><tr><td>Urea and creatinine</td><td>Urea/creatinine ratio rises in upper GI bleeding (digested blood), and pre-renal injury</td></tr><tr><td>Lactate, blood gas</td><td>Severity of hypoperfusion</td></tr><tr><td>Liver tests</td><td>Unknown liver disease, varices</td></tr><tr><td>ECG ± troponin</td><td>Anaemia plus tachycardia in a smoker: ischaemia</td></tr></table><ul><li><strong>First 10 minutes</strong>: call for help and activate the massive haemorrhage protocol, airway (intubate if ongoing haematemesis or falling GCS), O₂ if SpO₂ &lt; 94%, <strong>2 large-bore IV</strong> (≥ 18 G) or intraosseous.</li><li><strong>First hour</strong>: blood early (red cells, then plasma and platelets), crystalloid only in small boluses, once stable transfuse if Hb &lt; 7 g/dL (&lt; 8 with heart disease), labs, monitoring, urinary catheter, <strong>high-dose IV PPI</strong>, keep warm, check calcium.</li><li><strong>Within 24 hours</strong>: endoscopy after resuscitation, endoscopic haemostasis (clips or thermal coagulation, often with adrenaline injection, never adrenaline alone), embolisation or surgery if it fails, PPI for 72 h, stop NSAIDs, test and treat <strong>H. pylori</strong>.</li><li><strong>Not recommended</strong>: tranexamic acid (HALT-IT: no benefit, more thrombosis).</li></ul>"
+  }
+ ],
+ "exam": [
+  "Shock index = HR ÷ SBP. Above 1: significant loss even with normal SBP.",
+  "Normal BP does not exclude shock.",
+  "ATLS: I <15%, II 15-30%, III 30-40%, IV >40%. SBP falls from class III.",
+  "Compensated: SVR up, PP narrows, HR up. Compensation keeps pressure, not flow.",
+  "MAP ≈ DBP + PP/3. Below 65 mmHg autoregulation fails.",
+  "RAAS and ADH: oliguria < 0.5 mL/kg/h.",
+  "NSAIDs block afferent dilation: AKI in hypovolaemia.",
+  "Crossmatch first. First Hb can be normal.",
+  "Blood early, little crystalloid, IV PPI, endoscopy within 24 h, stop NSAIDs, treat H. pylori. No tranexamic acid."
+ ],
+ "mcqs": [
+  {
+   "q": "Haematemesis places the bleeding source:",
+   "options": [
+    "Above the ligament of Treitz",
+    "Below the ileocaecal valve",
+    "In the rectum",
+    "In the lungs only"
+   ],
+   "answer": 0,
+   "why": "Vomited blood means an upper GI source, above the ligament of Treitz.",
+   "notes": [
+    "",
+    "Lower GI.",
+    "Lower GI, bright red blood per rectum.",
+    "That would be haemoptysis."
+   ],
+   "tags": [
+    "clinical clues"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-gi-bleeding/05.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 5
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In this man, the most likely cause of bleeding is:",
+   "options": [
+    "Peptic ulcer from NSAIDs",
+    "Oesophageal varices",
+    "Anticoagulant overdose",
+    "Colon cancer"
+   ],
+   "answer": 0,
+   "why": "Epigastric pain plus NSAIDs, which block protective prostaglandins: peptic ulcer.",
+   "notes": [
+    "",
+    "No known liver disease.",
+    "He takes no anticoagulant.",
+    "Lower GI, no haematemesis."
+   ],
+   "tags": [
+    "clinical clues"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-gi-bleeding/05.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 5
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The shock index is:",
+   "options": [
+    "Heart rate divided by systolic BP",
+    "Systolic BP divided by heart rate",
+    "MAP minus diastolic BP",
+    "Heart rate times stroke volume"
+   ],
+   "answer": 0,
+   "why": "HR ÷ SBP. Normal 0.5 to 0.7, above 1 means significant blood loss.",
+   "notes": [
+    "",
+    "Reversed.",
+    "Not an index on the slide.",
+    "That is cardiac output."
+   ],
+   "tags": [
+    "shock index"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-gi-bleeding/09.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 9
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "HR 130, BP 112/78. The shock index and its meaning:",
+   "options": [
+    "1.16: significant blood loss despite a normal SBP",
+    "0.86: normal",
+    "0.6: normal",
+    "2.5: cardiac arrest"
+   ],
+   "answer": 0,
+   "why": "130 ÷ 112 = 1.16, above 1: significant blood loss even with a normal SBP.",
+   "notes": [
+    "",
+    "Wrong calculation.",
+    "Wrong calculation.",
+    "Wrong calculation."
+   ],
+   "tags": [
+    "shock index"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-gi-bleeding/09.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 9
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which statement is true?",
+   "options": [
+    "A normal blood pressure does not exclude shock",
+    "Shock always means SBP under 90",
+    "A normal SBP rules out blood loss",
+    "Tachycardia is a late sign only"
+   ],
+   "answer": 0,
+   "why": "Compensation holds the pressure while tissues starve. Look at HR, shock index, pulse pressure, skin, urine and mind.",
+   "notes": [
+    "",
+    "SBP falls late.",
+    "Wrong.",
+    "It is the main early compensation."
+   ],
+   "tags": [
+    "compensated shock"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-gi-bleeding/09.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 9
+    },
+    {
+     "src": "files/slides/fa-case-gi-bleeding/29.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 29
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In ATLS class III haemorrhage, blood loss is about:",
+   "options": [
+    "30 to 40%",
+    "Under 15%",
+    "15 to 30%",
+    "Over 40%"
+   ],
+   "answer": 0,
+   "why": "Class III: 30 to 40%, 1,500 to 2,000 mL, HR 120 to 140, SBP decreased.",
+   "notes": [
+    "",
+    "Class I.",
+    "Class II.",
+    "Class IV."
+   ],
+   "tags": [
+    "ATLS"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-gi-bleeding/11.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 11
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "From which ATLS class does systolic blood pressure fall?",
+   "options": [
+    "Class III",
+    "Class I",
+    "Class II",
+    "Only class IV"
+   ],
+   "answer": 0,
+   "why": "SBP is normal in classes I and II and decreases in class III.",
+   "notes": [
+    "",
+    "Normal.",
+    "Normal, but pulse pressure decreases.",
+    "Already decreased in III."
+   ],
+   "tags": [
+    "ATLS"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-gi-bleeding/11.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 11
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Why can heart rate mislead in staging?",
+   "options": [
+    "Age, beta-blockers and fitness blunt the response",
+    "Heart rate never changes in haemorrhage",
+    "Heart rate falls with blood loss",
+    "Only urine output is reliable"
+   ],
+   "answer": 0,
+   "why": "The classes overlap: age, beta-blockers and fitness blunt the heart rate response.",
+   "notes": [
+    "",
+    "It rises.",
+    "It rises, except pre-terminal bradycardia.",
+    "Urine is one sign among several."
+   ],
+   "tags": [
+    "ATLS"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-gi-bleeding/11.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 11
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Why does the pulse pressure narrow in compensated haemorrhage?",
+   "options": [
+    "Stroke volume falls while high SVR keeps the diastolic pressure",
+    "Diastolic pressure falls while systolic rises",
+    "Heart rate falls",
+    "Arterial compliance rises"
+   ],
+   "answer": 0,
+   "why": "PP ≈ SV ÷ compliance. Lower SV lowers SBP, higher SVR holds DBP: the gap narrows. An early sign of falling SV.",
+   "notes": [
+    "",
+    "DBP is maintained, SBP falls.",
+    "It rises.",
+    "Not the mechanism on the slide."
+   ],
+   "tags": [
+    "pulse pressure"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-gi-bleeding/14.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 14
+    },
+    {
+     "src": "files/slides/fa-case-gi-bleeding/17.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 17
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "BP 112/78. Estimate the MAP:",
+   "options": [
+    "About 89 mmHg",
+    "About 95 mmHg",
+    "About 78 mmHg",
+    "About 112 mmHg"
+   ],
+   "answer": 0,
+   "why": "MAP ≈ DBP + PP/3 = 78 + 34/3 ≈ 89 mmHg.",
+   "notes": [
+    "",
+    "Too high.",
+    "That is the DBP.",
+    "That is the SBP."
+   ],
+   "tags": [
+    "MAP"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-gi-bleeding/14.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 14
+    },
+    {
+     "src": "files/slides/fa-case-gi-bleeding/17.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 17
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Below which MAP do the kidneys and brain lose autoregulation?",
+   "options": [
+    "About 65 mmHg",
+    "About 90 mmHg",
+    "About 40 mmHg",
+    "About 120 mmHg"
+   ],
+   "answer": 0,
+   "why": "The slide gives about 65 mmHg.",
+   "notes": [
+    "",
+    "Too high.",
+    "Too low.",
+    "Too high."
+   ],
+   "tags": [
+    "autoregulation"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-gi-bleeding/17.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 17
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Collapsed peripheral veins and hard IV access come from:",
+   "options": [
+    "Venoconstriction",
+    "Arteriolar dilation",
+    "Vagal activation",
+    "Low heart rate"
+   ],
+   "answer": 0,
+   "why": "Sympathetic venoconstriction shifts blood from unstressed to stressed volume, emptying peripheral veins.",
+   "notes": [
+    "",
+    "Arterioles constrict.",
+    "Vagal tone falls.",
+    "HR rises."
+   ],
+   "tags": [
+    "baroreflex"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-gi-bleeding/15.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 15
+    },
+    {
+     "src": "files/slides/fa-case-gi-bleeding/18.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 18
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "CO falls 30% and SVR rises 40%. The MAP:",
+   "options": [
+    "Hardly changes",
+    "Falls by 70%",
+    "Doubles",
+    "Falls to zero"
+   ],
+   "answer": 0,
+   "why": "MAP = CO × SVR = 0.7 × 1.4 ≈ 1: almost unchanged, while flow is low. Compensation keeps pressure, not flow.",
+   "notes": [
+    "",
+    "Wrong.",
+    "Wrong.",
+    "Wrong."
+   ],
+   "tags": [
+    "pressure vs flow"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-gi-bleeding/16.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 16
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In decompensated shock, lactate rises because of:",
+   "options": [
+    "Type A lactic acidosis from global hypoperfusion",
+    "Liver failure only",
+    "Excess glucose intake",
+    "Hyperventilation"
+   ],
+   "answer": 0,
+   "why": "Global hypoperfusion forces anaerobic metabolism: type A lactic acidosis.",
+   "notes": [
+    "",
+    "Not the main cause here.",
+    "No.",
+    "Hyperventilation lowers CO₂, not lactate production."
+   ],
+   "tags": [
+    "decompensation"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-gi-bleeding/20.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 20
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which feed the vicious circle of decompensated haemorrhage?",
+   "options": [
+    "Acidosis",
+    "Dilution",
+    "Cold",
+    "Coagulopathy",
+    "Rising SVR"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Acidosis, dilution and cold lead to coagulopathy and more bleeding. SVR falls late, from vasoplegia.",
+   "notes": [
+    "Slide 20.",
+    "Slide 20.",
+    "Slide 20.",
+    "Slide 20.",
+    "SVR falls in decompensation."
+   ],
+   "tags": [
+    "decompensation"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-gi-bleeding/20.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 20
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Angiotensin II keeps GFR up in hypovolaemia by constricting:",
+   "options": [
+    "The efferent arteriole",
+    "The afferent arteriole",
+    "The renal vein",
+    "The ureter"
+   ],
+   "answer": 0,
+   "why": "Efferent constriction holds glomerular pressure and GFR.",
+   "notes": [
+    "",
+    "Afferent constriction would lower GFR.",
+    "Not a target.",
+    "Not a target."
+   ],
+   "tags": [
+    "kidney - RAAS"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-gi-bleeding/23.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 23
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Why did his NSAIDs put his kidneys at risk?",
+   "options": [
+    "They block prostaglandins that dilate the afferent arteriole",
+    "They constrict the efferent arteriole",
+    "They block aldosterone",
+    "They raise blood volume"
+   ],
+   "answer": 0,
+   "why": "In hypovolaemia, prostaglandins dilate the afferent arteriole. NSAIDs remove them, and with efferent constriction from angiotensin II, GFR collapses.",
+   "notes": [
+    "",
+    "Angiotensin II does that.",
+    "Not the mechanism.",
+    "Not the mechanism."
+   ],
+   "tags": [
+    "kidney - NSAIDs"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-gi-bleeding/23.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 23
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Oliguria, an early sign of hypoperfusion, is urine below:",
+   "options": [
+    "0.5 mL/kg/h",
+    "2 mL/kg/h",
+    "5 mL/kg/h",
+    "0.05 mL/kg/h"
+   ],
+   "answer": 0,
+   "why": "Under 0.5 mL/kg/h. Insert a urinary catheter to follow it.",
+   "notes": [
+    "",
+    "Too high.",
+    "Too high.",
+    "Too low."
+   ],
+   "tags": [
+    "kidney - oliguria"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-gi-bleeding/23.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 23
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The most urgent test is:",
+   "options": [
+    "Blood group, screen and crossmatch",
+    "Liver tests",
+    "Troponin",
+    "H. pylori test"
+   ],
+   "answer": 0,
+   "why": "He will need blood: group and crossmatch first.",
+   "notes": [
+    "",
+    "Useful, not most urgent.",
+    "Useful, not most urgent.",
+    "Later, after the bleeding is controlled."
+   ],
+   "tags": [
+    "workup"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-gi-bleeding/25.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 25
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "His first haemoglobin is normal. Why can that mislead?",
+   "options": [
+    "Dilution has not happened yet",
+    "Haemoglobin rises with bleeding",
+    "The test is never accurate",
+    "Smokers always have low Hb"
+   ],
+   "answer": 0,
+   "why": "Whole blood is lost, so the concentration only falls after fluid shifts or infusion. Repeat it.",
+   "notes": [
+    "",
+    "It does not rise.",
+    "It is accurate, just early.",
+    "Smokers often have higher Hb."
+   ],
+   "tags": [
+    "workup"
+   ],
+   "level": "understanding",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-gi-bleeding/25.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 25
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In upper GI bleeding the urea/creatinine ratio:",
+   "options": [
+    "Rises, from digested blood",
+    "Falls",
+    "Is always normal",
+    "Shows varices"
+   ],
+   "answer": 0,
+   "why": "Digested blood proteins raise urea, and pre-renal injury adds to it.",
+   "notes": [
+    "",
+    "It rises.",
+    "It changes.",
+    "Not specific."
+   ],
+   "tags": [
+    "workup"
+   ],
+   "level": "understanding",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-gi-bleeding/25.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 25
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "During resuscitation, which is right?",
+   "options": [
+    "Blood early, crystalloid only in small boluses",
+    "Large volumes of crystalloid first",
+    "Tranexamic acid for everyone",
+    "Endoscopy before any resuscitation"
+   ],
+   "answer": 0,
+   "why": "Blood early and little crystalloid. Endoscopy after resuscitation. Tranexamic acid is not recommended.",
+   "notes": [
+    "",
+    "Dilution feeds coagulopathy.",
+    "HALT-IT: no benefit, more thrombosis.",
+    "Resuscitate first, unless unstable despite it."
+   ],
+   "tags": [
+    "management"
+   ],
+   "level": "understanding",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-gi-bleeding/27.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 27
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Once stable, he is transfused if haemoglobin falls below:",
+   "options": [
+    "7 g/dL, or 8 with heart disease",
+    "10 g/dL for everyone",
+    "5 g/dL",
+    "12 g/dL"
+   ],
+   "answer": 0,
+   "why": "A restrictive threshold: 7 g/dL, 8 with heart disease.",
+   "notes": [
+    "",
+    "Too liberal.",
+    "Too low.",
+    "Too high."
+   ],
+   "tags": [
+    "management"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-gi-bleeding/27.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 27
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "At endoscopy, adrenaline injection is:",
+   "options": [
+    "Combined with clips or thermal coagulation, never alone",
+    "Enough on its own",
+    "Never used",
+    "Given IV"
+   ],
+   "answer": 0,
+   "why": "Clips or thermal coagulation, often combined with adrenaline injection, never adrenaline alone.",
+   "notes": [
+    "",
+    "Not enough alone.",
+    "It is used in combination.",
+    "It is injected into the ulcer base."
+   ],
+   "tags": [
+    "endoscopy"
+   ],
+   "level": "understanding",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-gi-bleeding/28.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 28
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "To prevent rebleeding after haemostasis:",
+   "options": [
+    "High-dose PPI for 72 hours",
+    "Stop NSAIDs",
+    "Test and treat H. pylori",
+    "Review smoking",
+    "Start aspirin"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "A higher gastric pH keeps the clot stable. Remove the causes: NSAIDs, H. pylori, smoking.",
+   "notes": [
+    "Slide 28.",
+    "Slide 28.",
+    "Slide 28.",
+    "Slide 28.",
+    "Would raise bleeding risk."
+   ],
+   "tags": [
+    "prevention"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-gi-bleeding/28.jpg",
+     "lec": "Case study: massive GI bleeding",
+     "n": 28
+    }
+   ],
+   "followUps": {}
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Shock index?",
+   "back": "HR ÷ SBP. Normal 0.5 to 0.7. Above 1: significant blood loss."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "ATLS classes, blood loss?",
+   "back": "I < 15%, II 15 to 30%, III 30 to 40%, IV > 40%."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "When does SBP fall in ATLS?",
+   "back": "From class III."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Compensated haemorrhage: PP and SVR?",
+   "back": "SVR up, PP narrows. Compensation keeps pressure, not flow."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "MAP formula?",
+   "back": "MAP ≈ DBP + PP/3. Autoregulation lost below about 65 mmHg."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "NSAIDs in hypovolaemia?",
+   "back": "Block afferent dilating prostaglandins: GFR collapses, AKI."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Oliguria threshold?",
+   "back": "< 0.5 mL/kg/h."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Most urgent test in massive GI bleeding?",
+   "back": "Blood group, screen and crossmatch."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Transfusion threshold once stable?",
+   "back": "Hb < 7 g/dL, or < 8 with heart disease."
+  },
+  {
+   "id": "x9",
+   "type": "text",
+   "front": "Tranexamic acid in GI bleeding?",
+   "back": "Not recommended: HALT-IT, no benefit, more thrombosis."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 25,
+  "styleNote": "Case-based: a short vignette with vital signs, then single-answer or choose-all questions on staging, the shock index, compensation, the kidney and first steps."
+ }
+};
+SINA.lectures["fa-case-dyspnea"] = {
+ "id": "fa-case-dyspnea",
+ "subject": "firstaid",
+ "group": "Case studies",
+ "title": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
+ "sourceFile": "Case_studies_Acute_dyspnea_3_cases.pdf (Vital Functions and First Aid, Pr Amal Haoudar, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1YOhp2oGvC4MDwHpbFGRRMfeDmH_FGc7f/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the case study slides.</strong> Some answers to the DKA questions were given in class, not on the slides. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "One symptom, many causes",
+   "html": "<ul><li><strong>Dyspnoea</strong>: a subjective sensation of difficult, uncomfortable breathing. About <strong>5% of ED visits</strong>, and 1 in 5 of those admitted go to intensive care.</li><li>The problem can sit in the <strong>airways</strong> (asthma, COPD, foreign body, anaphylaxis), <strong>alveoli</strong> (oedema, pneumonia), <strong>pulmonary vessels</strong> (embolism), <strong>pleura and chest wall</strong>, the <strong>heart</strong>, the <strong>blood and metabolism</strong> (anaemia, metabolic acidosis, sepsis), or the <strong>brain and muscles</strong>.</li><li>For each patient: what do you see, hear and measure, what is the mechanism, what do you do first?</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Case 1: severe asthma",
+   "html": "<p>19-year-old woman, asthma since childhood, stopped her inhaled corticosteroid 6 months ago, a cold for 3 days. RR 32, HR 125, SpO₂ 89%, single words, accessory muscles, expiration twice as long as inspiration, diffuse wheeze. <strong>PEF 150 L/min, 36%</strong> of the expected 420.</p><ul><li><strong>Severe</strong> by GINA: words not sentences, RR &gt; 30, HR &gt; 120, SpO₂ &lt; 90%, PEF ≤ 50%, accessory muscles, hunched forward. <strong>Life-threatening</strong>: drowsiness, <strong>silent chest</strong>, exhaustion, cyanosis, bradycardia, hypotension.</li><li>Three mechanisms narrow the bronchus: <strong>bronchospasm</strong>, mucosal <strong>oedema</strong>, <strong>mucus</strong>. Resistance ∝ 1/r⁴: halve the radius, resistance × 16.</li><li>Early phase (minutes): mast cells, bronchospasm, relieved by β2-agonists. Late phase (hours): eosinophils and lymphocytes, inflammation, needs corticosteroids. TH2 cells (IL-4, IL-5, IL-13), IgE.</li><li><strong>Expiration</strong> is the hard phase: positive pleural pressure squeezes narrowed airways, air is trapped, the chest hyperinflates.</li><li>Gas: pH 7.46, PaO₂ 58, PaCO₂ 32. <strong>Hypoxaemia from V/Q mismatch</strong> with hyperventilation. A-a gradient 52 mmHg.</li><li>Treatment: controlled O₂ to SpO₂ <strong>92 to 95%</strong>, salbutamol every 20 min in the first hour, add <strong>ipratropium</strong>, systemic corticosteroid in the first hour (prednisolone 40 to 50 mg), IV magnesium sulfate 2 g if no response. No sedatives, no routine antibiotics.</li><li>At T+60: drowsy, RR 14, wheeze gone, pH 7.32, <strong>PaCO₂ 50</strong>. Not better: a <strong>silent chest and rising PaCO₂ mean exhaustion</strong>. Call intensive care. A normal PaCO₂ in an attack is already a warning.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Case 2: cardiogenic pulmonary oedema",
+   "html": "<p>68-year-old man, hypertension, old anterior infarction (EF 35%), ran out of tablets, salty meals. Woke suffocating with pink frothy sputum, sitting with legs hanging. BP 195/110, HR 118, RR 34, SpO₂ 84%. Bilateral crackles, gallop, distended jugular veins, ankle oedema, warm extremities. Many <strong>B-lines</strong> on lung ultrasound. X-ray: cardiomegaly, interstitial opacities, <strong>Kerley lines</strong>. NT-proBNP 6,800.</p><ul><li>Clues for the heart: orthopnoea, pink frothy sputum, crackles, gallop, distended jugular veins, oedema, high BP. Wheeze can come from oedema around bronchi: <strong>cardiac asthma</strong>.</li><li><strong>Starling forces</strong>: hydrostatic pressure (about 10 mmHg) pushes water out, oncotic pressure from albumin (about 25 mmHg) holds it in. Lymphatics drain the leak until overwhelmed.</li><li>Pulmonary capillary wedge pressure: normal 6 to 12, <strong>18 to 25 interstitial oedema</strong>, <strong>&gt; 25 alveolar oedema</strong>. Hydrostatic oedema: intact membrane, protein-poor fluid.</li><li>Why tonight: no furosemide plus salt raised preload, lying flat raised venous return, BP 195/110 raised afterload, then sympathetic activation: a vicious circle.</li><li>Flooded alveoli are perfused but not ventilated: a <strong>shunt</strong>, poorly corrected by oxygen alone. The lung is stiff, so breathing is rapid and shallow.</li><li>Treatment: sit up legs down, O₂ if SpO₂ &lt; 90%, early <strong>non-invasive ventilation</strong>, IV <strong>furosemide</strong> 40 to 80 mg, IV <strong>nitrates</strong> if SBP &gt; 110, treat the trigger. Avoid lying flat, fluid boluses, routine morphine.</li><li>If BP were 80/50 with cold mottled skin: <strong>cardiogenic shock</strong>, wet and cold. No vasodilators: inotropes or vasopressors, intensive care.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Case 3: diabetic ketoacidosis",
+   "html": "<p>17-year-old, 4 weeks of polyuria, polydipsia, fatigue, 6 kg weight loss. HR 130, BP 95/60, RR 32 deep, <strong>SpO₂ 99%</strong>. Dehydrated, <strong>fruity breath</strong>, clear chest. Glucose 'HI', urine glucose +++ and ketones +++.</p><ul><li>Gas: pH 7.03, PaCO₂ 22, HCO₃⁻ 5: <strong>metabolic acidosis</strong> with respiratory compensation. Na 143, Cl 106, so the <strong>anion gap</strong> is 143 − (106 + 5) = 32, high.</li><li>Creatinine 20 mg/L, urine &lt; 0.5 mL/kg/h: <strong>acute kidney injury</strong> from dehydration by osmotic diuresis.</li><li>Mechanism: insulin deficiency, counter-regulatory hormones, lipolysis, <strong>ketogenesis</strong> in the liver. Ketoacids cause the acidosis, and the deep rapid breathing (<strong>Kussmaul</strong>) blows off CO₂ to compensate. Hyperglycaemia causes osmotic diuresis and dehydration.</li><li>At T+15 min, before insulin: GCS falls 15 to 9. <strong>Cerebral oedema</strong> is the feared cause, from acidosis, dehydration and hypocapnia reducing brain blood flow, and from shifts with treatment.</li><li>First treatment: <strong>IV fluids, insulin, potassium</strong>. Monitor mental status, RR, HR, BP, urine, glucose, pH, PaCO₂ and HCO₃⁻.</li><li>A normal SpO₂ and a clear chest do not exclude severe disease: deep rapid breathing with normal lungs means metabolic acidosis.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Severe asthma: words not sentences, RR > 30, HR > 120, SpO₂ < 90%, PEF ≤ 50%.",
+  "Silent chest and rising PaCO₂: exhaustion, call ICU.",
+  "Asthma gas: low PaO₂ from V/Q mismatch, low PaCO₂ from hyperventilation.",
+  "Asthma treatment: O₂ to 92-95%, salbutamol, ipratropium, early corticosteroid, IV magnesium.",
+  "Pulmonary oedema: wedge 18-25 interstitial, > 25 alveolar. Shunt, oxygen alone corrects poorly.",
+  "Oedema treatment: sit up, O₂ or NIV, furosemide, nitrates if SBP > 110. Avoid fluid boluses and routine morphine.",
+  "Wet and cold: cardiogenic shock, no vasodilators.",
+  "DKA: Kussmaul breathing, high anion gap metabolic acidosis, normal SpO₂, clear chest.",
+  "DKA treatment: IV fluids, insulin, potassium. Fear cerebral oedema."
+ ],
+ "mcqs": [
+  {
+   "q": "Dyspnoea accounts for about what share of ED visits?",
+   "options": [
+    "5%",
+    "0.5%",
+    "25%",
+    "50%"
+   ],
+   "answer": 0,
+   "why": "About 5% of all ED visits, and 1 in 5 of those admitted go to intensive care.",
+   "notes": [
+    "",
+    "Too low.",
+    "Too high.",
+    "Too high."
+   ],
+   "tags": [
+    "dyspnoea - definition"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-dyspnea/02.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 2
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which finding classes her asthma attack as severe?",
+   "options": [
+    "PEF 36% of expected",
+    "RR 18",
+    "SpO₂ 97%",
+    "Speaks in sentences"
+   ],
+   "answer": 0,
+   "why": "PEF ≤ 50% is a severe criterion, with RR > 30, HR > 120 and SpO₂ < 90%.",
+   "notes": [
+    "",
+    "Normal.",
+    "Normal.",
+    "Severe: words, not sentences."
+   ],
+   "tags": [
+    "asthma - severity"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-dyspnea/07.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 7
+    },
+    {
+     "src": "files/slides/fa-case-dyspnea/09.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 9
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Life-threatening signs in an asthma attack:",
+   "options": [
+    "Silent chest",
+    "Drowsiness or confusion",
+    "Cyanosis",
+    "Bradycardia or hypotension",
+    "Loud wheeze"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Life-threatening by GINA: drowsiness, silent chest, exhaustion, cyanosis, bradycardia, hypotension. A loud wheeze still means air is moving.",
+   "notes": [
+    "Slide 9.",
+    "Slide 9.",
+    "Slide 9.",
+    "Slide 9.",
+    "Air still moves."
+   ],
+   "tags": [
+    "asthma - life-threatening"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-dyspnea/09.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 9
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Why is expiration the difficult phase in asthma?",
+   "options": [
+    "Positive pleural pressure squeezes the narrowed airways",
+    "Negative pleural pressure closes the airways in inspiration",
+    "The diaphragm is paralysed",
+    "Surfactant is absent"
+   ],
+   "answer": 0,
+   "why": "In expiration pleural pressure becomes positive and compresses the already narrow airways: air trapping and hyperinflation.",
+   "notes": [
+    "",
+    "Negative pressure pulls them open.",
+    "It is flattened by hyperinflation, not paralysed.",
+    "Not the mechanism."
+   ],
+   "tags": [
+    "asthma - mechanism"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-dyspnea/13.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 13
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "If the bronchial radius halves, resistance is multiplied by:",
+   "options": [
+    "16",
+    "2",
+    "4",
+    "8"
+   ],
+   "answer": 0,
+   "why": "Resistance ∝ 1/r⁴, so 2⁴ = 16.",
+   "notes": [
+    "",
+    "Too small.",
+    "That would be r².",
+    "That would be r³."
+   ],
+   "tags": [
+    "asthma - resistance"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-dyspnea/11.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 11
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The late phase of an asthma attack, hours later, needs:",
+   "options": [
+    "Corticosteroids",
+    "β2-agonists only",
+    "Antibiotics",
+    "Sedatives"
+   ],
+   "answer": 0,
+   "why": "The late phase is eosinophil and lymphocyte inflammation, which needs corticosteroids. β2-agonists relieve the early bronchospasm.",
+   "notes": [
+    "",
+    "For the early phase.",
+    "Not routinely.",
+    "Contraindicated."
+   ],
+   "tags": [
+    "asthma - phases"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-dyspnea/12.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 12
+    },
+    {
+     "src": "files/slides/fa-case-dyspnea/19.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 19
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Her PaO₂ is 58 and PaCO₂ 32. The low PaO₂ comes from:",
+   "options": [
+    "V/Q mismatch",
+    "Hypoventilation",
+    "Shunt only",
+    "Low inspired oxygen"
+   ],
+   "answer": 0,
+   "why": "Blood still flows past poorly ventilated alveoli. Over-ventilated units wash out CO₂ but cannot add O₂, as their haemoglobin is already saturated.",
+   "notes": [
+    "",
+    "Her PaCO₂ is low, so she hyperventilates.",
+    "That is case 2.",
+    "She breathes room air at sea level."
+   ],
+   "tags": [
+    "asthma - gas"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-dyspnea/17.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 17
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Target SpO₂ with controlled oxygen in severe asthma:",
+   "options": [
+    "92 to 95%",
+    "100%",
+    "85 to 88%",
+    "Above 98%"
+   ],
+   "answer": 0,
+   "why": "Controlled oxygen, target 92 to 95%.",
+   "notes": [
+    "",
+    "Not the target.",
+    "That is for CO₂ retainers.",
+    "Too high."
+   ],
+   "tags": [
+    "asthma - treatment"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-dyspnea/19.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 19
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "If she does not respond to inhaled treatment, add:",
+   "options": [
+    "IV magnesium sulfate",
+    "Sedation",
+    "Routine antibiotics",
+    "IV furosemide"
+   ],
+   "answer": 0,
+   "why": "IV magnesium sulfate, 2 g over 20 min, relaxes bronchial smooth muscle.",
+   "notes": [
+    "",
+    "Do not give.",
+    "Not routine.",
+    "For pulmonary oedema."
+   ],
+   "tags": [
+    "asthma - treatment"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-dyspnea/19.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 19
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "After an hour, her wheeze has gone, RR is 14 and PaCO₂ is 50. She is:",
+   "options": [
+    "Exhausted, near respiratory arrest",
+    "Improving",
+    "Over-treated",
+    "Hyperventilating"
+   ],
+   "answer": 0,
+   "why": "A silent chest and a rising PaCO₂ mean exhaustion. A wheeze needs airflow. Call intensive care.",
+   "notes": [
+    "",
+    "Not with drowsiness and high CO₂.",
+    "No.",
+    "Her PaCO₂ is high."
+   ],
+   "tags": [
+    "asthma - exhaustion"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-dyspnea/20.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 20
+    },
+    {
+     "src": "files/slides/fa-case-dyspnea/22.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 22
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which finding points to the heart rather than the bronchi?",
+   "options": [
+    "Pink frothy sputum with crackles and a gallop",
+    "Expiratory wheeze",
+    "History of allergy",
+    "Collapsed peak flow"
+   ],
+   "answer": 0,
+   "why": "Orthopnoea, pink frothy sputum, crackles, gallop, distended jugular veins and oedema point to the left heart.",
+   "notes": [
+    "",
+    "Can occur in both: cardiac asthma.",
+    "Points to asthma.",
+    "Points to asthma."
+   ],
+   "tags": [
+    "oedema - clues"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-dyspnea/29.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 29
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In his pulmonary oedema, fluid leaves the capillaries because:",
+   "options": [
+    "Capillary hydrostatic pressure rises",
+    "Oncotic pressure rises",
+    "The membrane is destroyed",
+    "Lymphatic flow increases"
+   ],
+   "answer": 0,
+   "why": "Left heart failure raises left atrial and pulmonary capillary pressure: hydrostatic oedema with an intact membrane.",
+   "notes": [
+    "",
+    "That would hold water in.",
+    "Intact here: hydrostatic oedema.",
+    "Lymphatics are the safety valve, overwhelmed here."
+   ],
+   "tags": [
+    "oedema - Starling"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-dyspnea/34.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 34
+    },
+    {
+     "src": "files/slides/fa-case-dyspnea/35.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 35
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Alveolar oedema appears when wedge pressure exceeds about:",
+   "options": [
+    "25 mmHg",
+    "12 mmHg",
+    "6 mmHg",
+    "50 mmHg"
+   ],
+   "answer": 0,
+   "why": "Normal 6 to 12, interstitial 18 to 25, alveolar above 25.",
+   "notes": [
+    "",
+    "Upper normal.",
+    "Normal.",
+    "Too high."
+   ],
+   "tags": [
+    "oedema - wedge"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-dyspnea/35.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 35
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Kerley lines on the chest X-ray are:",
+   "options": [
+    "Thickened interlobular septa",
+    "Air bronchograms",
+    "Pleural plaques",
+    "Rib fractures"
+   ],
+   "answer": 0,
+   "why": "Thickened interlobular septa, 1 to 2 cm long, from fluid in the interstitium.",
+   "notes": [
+    "",
+    "Consolidation.",
+    "Asbestos.",
+    "Trauma."
+   ],
+   "tags": [
+    "oedema - X-ray"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-dyspnea/31.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 31
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Why does oxygen alone correct his hypoxaemia poorly?",
+   "options": [
+    "Flooded alveoli form a shunt",
+    "His airways are narrowed",
+    "His haemoglobin is low",
+    "He hypoventilates"
+   ],
+   "answer": 0,
+   "why": "Flooded alveoli are perfused but not ventilated: a shunt. Positive pressure is needed to re-open them.",
+   "notes": [
+    "",
+    "That is case 1.",
+    "Not the case here.",
+    "His PaCO₂ is low."
+   ],
+   "tags": [
+    "oedema - gas"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-dyspnea/39.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 39
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Why can he not lie flat?",
+   "options": [
+    "Blood returns from the legs to the chest, raising preload",
+    "Lying flat lowers venous return",
+    "His diaphragm is paralysed",
+    "Lying flat raises afterload only"
+   ],
+   "answer": 0,
+   "why": "Lying flat raises venous return and preload: orthopnoea and nocturnal dyspnoea.",
+   "notes": [
+    "",
+    "It raises it.",
+    "No.",
+    "Preload is the issue."
+   ],
+   "tags": [
+    "oedema - orthopnoea"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-dyspnea/37.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 37
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "First treatments for his hypertensive pulmonary oedema:",
+   "options": [
+    "Sitting position, legs down",
+    "Early non-invasive ventilation",
+    "IV furosemide",
+    "IV nitrates",
+    "IV fluid bolus"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Lower preload and afterload, re-open alveoli. Avoid lying flat, fluid boluses and routine morphine.",
+   "notes": [
+    "Slide 41.",
+    "Slide 41.",
+    "Slide 41.",
+    "Slide 41, since SBP > 110.",
+    "Would worsen the oedema."
+   ],
+   "tags": [
+    "oedema - treatment"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-dyspnea/41.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 41
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Same lungs, but BP 80/50 and cold mottled skin. Which treatment is wrong?",
+   "options": [
+    "IV nitrates",
+    "Inotropes",
+    "Intensive care",
+    "Treat the cause urgently"
+   ],
+   "answer": 0,
+   "why": "Wet and cold: cardiogenic shock. No vasodilators: inotropes or vasopressors.",
+   "notes": [
+    "",
+    "Used in shock.",
+    "Needed.",
+    "Needed."
+   ],
+   "tags": [
+    "cardiogenic shock"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-dyspnea/43.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 43
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "His deep, rapid breathing with SpO₂ 99% is:",
+   "options": [
+    "Respiratory compensation of a metabolic acidosis",
+    "A sign of pneumonia",
+    "Asthma",
+    "Pulmonary oedema"
+   ],
+   "answer": 0,
+   "why": "Kussmaul breathing blows off CO₂ to compensate for ketoacidosis. The lungs are normal.",
+   "notes": [
+    "",
+    "Clear chest, normal SpO₂.",
+    "No wheeze.",
+    "No crackles."
+   ],
+   "tags": [
+    "DKA - breathing"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-dyspnea/61.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 61
+    },
+    {
+     "src": "files/slides/fa-case-dyspnea/62.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 62
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "pH 7.03, PaCO₂ 22, HCO₃⁻ 5, Na 143, Cl 106. The anion gap is:",
+   "options": [
+    "32, high",
+    "5, low",
+    "12, normal",
+    "143, irrelevant"
+   ],
+   "answer": 0,
+   "why": "Na − (Cl + HCO₃⁻) = 143 − 111 = 32: a high anion gap metabolic acidosis, from ketoacids.",
+   "notes": [
+    "",
+    "Wrong.",
+    "Normal is about 12, his is higher.",
+    "Wrong."
+   ],
+   "tags": [
+    "DKA - gas"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-dyspnea/52.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 52
+    },
+    {
+     "src": "files/slides/fa-case-dyspnea/53.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 53
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "His acute kidney injury comes mainly from:",
+   "options": [
+    "Dehydration by osmotic diuresis",
+    "Glomerulonephritis",
+    "Urinary obstruction",
+    "Nephrotoxic drugs"
+   ],
+   "answer": 0,
+   "why": "Hyperglycaemia causes osmotic diuresis and dehydration, then pre-renal injury.",
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "He takes none."
+   ],
+   "tags": [
+    "DKA - kidney"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-dyspnea/53.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 53
+    },
+    {
+     "src": "files/slides/fa-case-dyspnea/55.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 55
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "His GCS falls to 9 before insulin. The feared cause is:",
+   "options": [
+    "Cerebral oedema",
+    "Hypoglycaemia",
+    "Stroke from embolism",
+    "Alcohol"
+   ],
+   "answer": 0,
+   "why": "Cerebral oedema, from acidosis, dehydration and hypocapnia reducing brain blood flow, and from shifts with treatment.",
+   "notes": [
+    "",
+    "Glucose is very high.",
+    "Less likely.",
+    "No history."
+   ],
+   "tags": [
+    "DKA - deterioration"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-dyspnea/57.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 57
+    },
+    {
+     "src": "files/slides/fa-case-dyspnea/59.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 59
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "First treatment of his DKA:",
+   "options": [
+    "IV fluids, insulin and potassium",
+    "Oxygen and bronchodilators",
+    "Furosemide and nitrates",
+    "Antibiotics only"
+   ],
+   "answer": 0,
+   "why": "IV fluids, insulin and potassium, with close monitoring.",
+   "notes": [
+    "",
+    "Case 1.",
+    "Case 2.",
+    "Not the cause."
+   ],
+   "tags": [
+    "DKA - treatment"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/fa-case-dyspnea/61.jpg",
+     "lec": "Case studies: acute dyspnea",
+     "n": 61
+    }
+   ],
+   "followUps": {}
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Severe asthma criteria?",
+   "back": "Words not sentences, RR > 30, HR > 120, SpO₂ < 90%, PEF ≤ 50%, accessory muscles."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Life-threatening asthma?",
+   "back": "Silent chest, drowsiness, exhaustion, cyanosis, bradycardia, hypotension."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Asthma blood gas early and late?",
+   "back": "Early: low PaO₂, low PaCO₂. Late: normal or high PaCO₂ means exhaustion."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Severe asthma treatment?",
+   "back": "O₂ to 92-95%, salbutamol, ipratropium, early corticosteroid, IV magnesium if no response."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Wedge pressure and oedema?",
+   "back": "6-12 normal, 18-25 interstitial, > 25 alveolar."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Pulmonary oedema treatment?",
+   "back": "Sit up, O₂ or early NIV, IV furosemide, nitrates if SBP > 110. Avoid fluid boluses."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Wet and cold?",
+   "back": "Cardiogenic shock: no vasodilators, inotropes or vasopressors."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "DKA breathing and gas?",
+   "back": "Kussmaul, high anion gap metabolic acidosis, normal SpO₂."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "DKA first treatment?",
+   "back": "IV fluids, insulin, potassium."
+  },
+  {
+   "id": "x9",
+   "type": "text",
+   "front": "Feared DKA complication with falling GCS?",
+   "back": "Cerebral oedema."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 23,
+  "styleNote": "Case-based: vignettes with vital signs and blood gases, then single-answer or choose-all questions on severity, mechanism and first treatment for each patient."
+ }
+};
+SINA.lectures["fa-case-brain-abscess"] = {
+ "id": "fa-case-brain-abscess",
+ "subject": "firstaid",
+ "group": "Case studies",
+ "title": "Interactive case: brain abscess and raised intracranial pressure",
+ "sourceFile": "Interactive case: A tooth and a closed box, brain abscess (Vital Functions and First Aid, S3, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1-aepwEDt84JFzOJ8rkgnrIfT0zTaJZqt/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the interactive case on Canvas.</strong> It is a teaching case, not a clinical decision aid. The original page has no slides, so the questions have no slide pictures. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "The case",
+   "html": "<ul><li>A <strong>14-year-old boy</strong>, previously well, arrives with a <strong>sudden profound alteration of consciousness</strong> and has a generalised convulsion in triage. Capillary glucose <strong>1.04 g/L</strong> (normal): reversible causes of coma are checked first.</li><li>Well last week, comatose today: the lesion <strong>grew slowly</strong> and his <strong>compensation failed suddenly</strong>. CSF and venous blood were displaced while pressure stayed near normal on the flat part of the <strong>pressure-volume curve</strong>. When the reserve ran out he crossed the knee of the curve.</li><li>The seizure (90 s, stopped by a benzodiazepine) <strong>raised his ICP</strong>: more cerebral O₂ consumption → more blood flow → more blood volume (Monro-Kellie). Ventilation fails, PaCO₂ rises and dilates vessels. Straining raises intrathoracic pressure and blocks venous drainage. In a patient with a mass, <strong>a seizure is a pressure crisis</strong>.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Examination and numbers",
+   "html": "<ul><li><strong>GCS 6</strong> (E1 V1 M4), stiff neck, rhonchi. <strong>Left pupil 5 mm, right 2 mm</strong>. BP 120/60, <strong>HR 75</strong>, 37.0 °C.</li><li>The <strong>left</strong> pupil dilates because <strong>uncal herniation</strong> pushes the medial temporal lobe over the tentorium and compresses the <strong>same-side third nerve</strong>. Its <strong>parasympathetic fibres run on the outside</strong>, so the pupil dilates before ptosis or eye-movement palsy. A unilateral dilating pupil is a surgical emergency.</li><li>ICP monitor: <strong>30 mmHg</strong>. <strong>MAP</strong> = 60 + (120 − 60)/3 = 80. <strong>CPP = MAP − ICP</strong> = 80 − 30 = <strong>50 mmHg</strong>, marginal (adult target 60 to 70).</li><li>Only two levers: <strong>raise MAP or lower ICP</strong>.</li><li>HR 75 in a post-ictal adolescent is a <strong>relative bradycardia</strong>: with a wide pulse pressure, it is the <strong>Cushing response</strong>. Do not lower his blood pressure: it defends his perfusion.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Scan and treatment",
+   "html": "<ul><li>CT: little without contrast. With contrast, <strong>ring enhancement</strong>. The centre is avascular <strong>pus</strong> (dark). The <strong>capsule</strong> is granulation tissue with leaky new vessels where the <strong>blood-brain barrier is destroyed</strong>, so contrast accumulates there. Around it, <strong>vasogenic oedema</strong>, often larger than the abscess.</li><li>Management: intubation and sedation, <strong>head of bed at 30°</strong>, <strong>hypertonic saline</strong>, normocapnia and normoxia.</li><li><strong>Dexamethasone</strong> is given here, but steroids <strong>increase mortality in head trauma</strong> (CRASH trial). Trauma gives mainly <strong>cytotoxic oedema</strong> (cells swell, barrier intact early). An abscess gives <strong>vasogenic oedema</strong> (leaky barrier), which steroids treat.</li><li>Source: a <strong>dental abscess</strong>. <strong>Urgent surgical drainage</strong> plus antibiotics: the pus is a volume in a closed box, drainage lowers ICP fastest, a walled-off collection is poorly penetrated by antibiotics, and aspiration gives Gram stain and culture.</li><li>Spread: transient bacteraemia to the grey-white junction and <strong>valveless facial and pterygoid veins</strong>. Organisms: <strong>Streptococcus anginosus group</strong>, Fusobacterium, anaerobes. Treatment: <strong>ceftriaxone plus metronidazole</strong> for 6 to 8 weeks.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Slow mass, sudden collapse: compensation fails.",
+  "Seizure with a mass: pressure crisis.",
+  "Dilated pupil same side: uncal herniation, CN III outer parasympathetic fibres.",
+  "CPP = MAP − ICP.",
+  "Cushing response: relative bradycardia, wide pulse pressure.",
+  "Ring enhancement: capsule with broken BBB.",
+  "Steroids: yes for vasogenic oedema, no in trauma.",
+  "Abscess: drain + ceftriaxone and metronidazole."
+ ],
+ "mcqs": [
+  {
+   "q": "He was well last week and is comatose today. This means:",
+   "slides": [{"src": "files/slides/fa-neural/23.jpg", "lec": "Neural function: intracranial pressure", "n": 23}],
+   "options": [
+    "The lesion grew slowly and his compensation failed suddenly",
+    "The lesion appeared suddenly",
+    "The seizure caused the coma",
+    "It must be a vascular event"
+   ],
+   "why": "Pressure stayed near normal until the compensatory reserve ran out.",
+   "tags": [
+    "decompensation"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "The history says gradual growth.",
+    "He was comatose with the seizure as part of it.",
+    "Not suggested."
+   ]
+  },
+  {
+   "q": "What does a convulsion do to ICP in a patient with a brain mass?",
+   "slides": [{"src": "files/slides/fa-neural/14.jpg", "lec": "Neural function: intracranial pressure", "n": 14}],
+   "beyond": true,
+   "options": [
+    "Raises it through more cerebral blood flow and volume",
+    "Lowers it",
+    "Nothing, it is purely electrical",
+    "Raises it only if he desaturates"
+   ],
+   "why": "Also higher PaCO₂ and blocked venous drainage.",
+   "tags": [
+    "seizure"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "It has mechanical effects.",
+    "Not only."
+   ]
+  },
+  {
+   "q": "Why does the pupil on the side of the mass dilate first?",
+   "slides": [{"src": "files/slides/anat3-eye-innervation/08.jpg", "lec": "Motor and sensory innervation of the eye and its appendages", "n": 8}],
+   "beyond": true,
+   "options": [
+    "Uncal herniation compresses CN III, whose parasympathetic fibres lie on the outside",
+    "The optic nerve is compressed",
+    "It is a post-ictal effect",
+    "The motor cortex is injured"
+   ],
+   "why": "Pupil dilation comes before ptosis or eye-movement palsy.",
+   "tags": [
+    "pupil"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "BP 120/60 mmHg, ICP 30 mmHg. His cerebral perfusion pressure is:",
+   "slides": [{"src": "files/slides/fa-neural/17.jpg", "lec": "Neural function: intracranial pressure", "n": 17}],
+   "beyond": true,
+   "options": [
+    "50 mmHg",
+    "90 mmHg",
+    "60 mmHg",
+    "30 mmHg"
+   ],
+   "why": "MAP 80, CPP = 80 − 30.",
+   "tags": [
+    "CPP"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Uses SBP − ICP.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "His heart rate of 75 with a wide pulse pressure suggests:",
+   "beyond": true,
+   "options": [
+    "The Cushing response to raised ICP",
+    "Good recovery",
+    "Hypovolaemia",
+    "Fever"
+   ],
+   "why": "Do not lower his blood pressure.",
+   "tags": [
+    "Cushing"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Would cause tachycardia.",
+    "No."
+   ]
+  },
+  {
+   "q": "The abscess enhances as a ring because:",
+   "beyond": true,
+   "options": [
+    "Contrast collects in the capsule, where the blood-brain barrier is destroyed",
+    "The centre is calcified",
+    "The centre is fresh blood",
+    "It is an artefact"
+   ],
+   "why": "The pus centre has no blood supply.",
+   "tags": [
+    "scan"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Dexamethasone helps here but not in head trauma because:",
+   "slides": [{"src": "files/slides/fa-neural/40.jpg", "lec": "Neural function: intracranial pressure", "n": 40}],
+   "beyond": true,
+   "options": [
+    "The abscess oedema is vasogenic, trauma oedema mainly cytotoxic",
+    "It is an infection",
+    "He is a child",
+    "He is going to surgery"
+   ],
+   "why": "Steroids restore the barrier.",
+   "tags": [
+    "steroids"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Not the reason.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Why does the abscess need surgical drainage as well as antibiotics?",
+   "slides": [{"src": "files/slides/fa-neural/42.jpg", "lec": "Neural function: intracranial pressure", "n": 42}, {"src": "files/slides/fa-neural/14.jpg", "lec": "Neural function: intracranial pressure", "n": 14}],
+   "options": [
+    "The pus is a volume in a closed skull and drainage lowers pressure fastest",
+    "Antibiotics never cross the barrier",
+    "Oral organisms are always resistant",
+    "Surgery is always preferred in children"
+   ],
+   "why": "Drainage also gives samples for culture.",
+   "tags": [
+    "drainage"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Some do.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Organisms of a dental-source brain abscess include:",
+   "beyond": true,
+   "options": [
+    "Streptococcus anginosus group and anaerobes",
+    "Staphylococcus epidermidis only",
+    "Neisseria meningitidis",
+    "Pseudomonas only"
+   ],
+   "why": "Treated with ceftriaxone plus metronidazole.",
+   "tags": [
+    "organisms"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Meningitis.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "CPP?",
+   "back": "MAP − ICP."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Cushing response?",
+   "back": "Hypertension or wide PP with relative bradycardia from high ICP."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Earliest sign of uncal herniation?",
+   "back": "Same-side dilated pupil."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Ring enhancement?",
+   "back": "Capsule with broken BBB."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Steroids in brain oedema?",
+   "back": "Vasogenic yes, trauma no (CRASH)."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Brain abscess treatment?",
+   "back": "Drainage + ceftriaxone and metronidazole."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 9,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};

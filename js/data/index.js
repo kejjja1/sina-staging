@@ -15,7 +15,8 @@ SINA.subjects = [
         { id: "anat3-eyeball-1", title: "Anatomy of the eyeball I" },
         { id: "anat3-ocular-muscles", title: "Anatomy of the eyeball II" },
         { id: "anat3-eye-innervation", title: "Motor and sensory innervation of the eye and its appendages" },
-        { id: "anat3-ocular-clinical", title: "Vascular supply and applied anatomy of the eye" }
+        { id: "anat3-ocular-clinical", title: "Vascular supply and applied anatomy of the eye" },
+        { id: "anat3-face-orbit-practice", title: "Practice MCQs: face, eyeball, orbit and eye muscles" }
       ]},
       { name: "ENT", items: [
         { id: "anat3-nasal-cavity", title: "Anatomy of the nasal cavity" },
@@ -63,6 +64,7 @@ SINA.subjects = [
       { name: "Special senses", items: [
         { id: "physio-vision", title: "Physiology of vision" },
         { id: "physio-vestibular", title: "The vestibular system" },
+        { id: "physio-hearing", title: "Physiology of hearing" },
         { id: "physio-taste-smell", title: "Taste and olfaction" }
       ]},
       { name: "Renal physiology", items: [
@@ -80,7 +82,8 @@ SINA.subjects = [
         { id: "physio-bioen-lipids", title: "Bioenergetics 3: lipid metabolism" },
         { id: "physio-bioen-atp", title: "Bioenergetics 4: ATP as energy source" },
         { id: "physio-bioen-balance", title: "Bioenergetics 5: energy balance" },
-        { id: "physio-bioen-revision", title: "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)" }
+        { id: "physio-bioen-revision", title: "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)" },
+        { id: "physio-bioen-onsite", title: "Bioenergetics 7: on-site revision (appetite and nutrients)" }
       ]}
     ] },
   { id: "semio", name: "Semiology", semester: "S3", status: "live",
@@ -151,6 +154,7 @@ SINA.subjects = [
         { id: "biochem-tutorial-2", title: "Tutorial 2: thyroid hormones" },
         { id: "biochem-tutorial-3", title: "Tutorial 3: steroid hormones" },
         { id: "biochem-tutorial-4", title: "Tutorial 4: serum proteins" },
+        { id: "biochem-tutorial-5", title: "Tutorial 5: lipid profile and dyslipidaemias" },
         { id: "biochem-tutorial-6", title: "Tutorial 6: liver and kidney exploration" }
       ]}
     ] },
@@ -171,9 +175,14 @@ SINA.subjects = [
         { id: "fa-endocrine", title: "Endocrine function: endocrine crises" },
         { id: "fa-immune", title: "Immune function" },
         { id: "fa-digestive", title: "Digestive and nutrition function" }
+      ]},
+      { name: "Case studies", items: [
+        { id: "fa-case-gi-bleeding", title: "Case study: massive upper GI bleeding" },
+        { id: "fa-case-dyspnea", title: "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)" },
+        { id: "fa-case-brain-abscess", title: "Interactive case: brain abscess and raised intracranial pressure" }
       ]}
     ] },
-  { id: "pathanat", name: "Pathological Anatomy", semester: "S4", status: "live",
+  { id: "pathanat", name: "Pathological Anatomy", semester: "S4", status: "later",
     blurb: "Cell injury, inflammation, vasculopathy, oncology.",
     groups: [
       { name: "General pathology", items: [
@@ -211,10 +220,11 @@ SINA.subjects = [
         { id: "history-surgery", title: "History of surgery" }
       ]},
       { name: "Medical art", items: [
-        { id: "history-medical-art", title: "The art of medicine: emotions, self-care and understanding others" }
+        { id: "history-medical-art", title: "The art of medicine: emotions, self-care and understanding others" },
+        { id: "history-art-medicine", title: "Art and medicine: observation, storytelling and emotional intelligence" }
       ]}
     ]},
-  { id: "parasito", name: "Parasitology and Mycology", semester: "S4", status: "live",
+  { id: "parasito", name: "Parasitology and Mycology", semester: "S4", status: "later",
     blurb: "Protozoa, helminths and medical mycology.",
     groups: [
       { name: "General parasitology", items: [
@@ -244,7 +254,7 @@ SINA.subjects = [
         { id: "parasito-pneumocystosis", title: "Pneumocystosis" }
       ]}
     ]},
-  { id: "infectious", name: "Infectious Diseases", semester: "S4", status: "live",
+  { id: "infectious", name: "Infectious Diseases", semester: "S4", status: "later",
     blurb: "Anti-infectives, HIV, meningitis, zoonoses, prolonged fever.",
     groups: [
       { name: "Anti-infective therapy", items: [
@@ -268,7 +278,7 @@ SINA.subjects = [
         { id: "infect-prolonged-fever", title: "Prolonged fever (fever of unknown origin)" }
       ]}
     ]},
-  { id: "pharma", name: "Pharmacology", semester: "S4", status: "live",
+  { id: "pharma", name: "Pharmacology", semester: "S4", status: "later",
     blurb: "Pharmacodynamics, metabolism, interactions, trials, safety, asthma drugs.",
     groups: [
       { name: "General pharmacology", items: [
@@ -282,7 +292,7 @@ SINA.subjects = [
         { id: "pharma-asthma", title: "Drugs for asthma and COPD" }
       ]}
     ]},
-  { id: "toxico", name: "Toxicology", semester: "S4", status: "live",
+  { id: "toxico", name: "Toxicology", semester: "S4", status: "later",
     blurb: "Toxicants, toxicokinetics, preclinical testing, systemic toxicity.",
     groups: [
       { name: "Toxicology", items: [
@@ -311,6 +321,13 @@ SINA.subjects.push(
         { id: "term1-repro", title: "Reproductive system" },
         { id: "term1-msk", title: "Musculoskeletal system" },
         { id: "term1-skin", title: "Integumentary system" }
+      ]}
+    ]},
+  { id: "learn1", name: "Learning Methods", semester: "S1", program: "y1-anglo", status: "live",
+    blurb: "How memory works and how to study efficiently.",
+    groups: [
+      { name: "Learning methods", items: [
+        { id: "learn1-neuroscience", title: "Learning methodologies: the neuroscience of effective learning" }
       ]}
     ]},
   { id: "pubhealth1", name: "Public Health", semester: "S1", program: "y1-anglo", status: "live",
@@ -352,7 +369,15 @@ SINA.subjects.push(
         { id: "cellbio1-methods", title: "Cell study methods: microscopy, histology and cell culture" },
         { id: "cellbio1-membrane", title: "The plasma membrane: structure, exchanges and signalling" },
         { id: "cellbio1-cytoskeleton", title: "The cytosol and the cytoskeleton" },
-        { id: "cellbio1-cycle-nucleus", title: "The cell cycle and the nucleus" }
+        { id: "cellbio1-organelles", title: "Cell organelles: endomembrane system, peroxisomes and mitochondria" },
+        { id: "cellbio1-cycle-nucleus", title: "The cell cycle and the nucleus" },
+        { id: "cellbio1-apoptosis-aging", title: "Apoptosis and cell aging" }
+      ]},
+      { name: "Tutorials", items: [
+        { id: "cellbio1-tutorial-1", title: "Tutorial 1: study methods and plasma membrane" },
+        { id: "cellbio1-practical-1", title: "Practical work 1: oral smear and onion epidermis" },
+        { id: "cellbio1-tutorial-2", title: "Tutorial 2: cytoskeleton, organelles, cell cycle and nucleus" },
+        { id: "cellbio1-practice-mcqs", title: "Cell biology practice MCQs: chapters 1 to 4" }
       ]}
     ]},
   { id: "physics1", name: "Physics", semester: "S1", program: "y1-anglo", status: "live",
@@ -365,19 +390,23 @@ SINA.subjects.push(
         { id: "physics1-states", title: "Physical states of matter" },
         { id: "physics1-water", title: "Biophysics of water and solutions" },
         { id: "physics1-gases", title: "Biophysics of the gaseous state" },
-        { id: "physics1-energetics", title: "Energetics: work, potentials and chemical potential" }
+        { id: "physics1-energetics", title: "Energetics: work, potentials and chemical potential" },
+        { id: "physics1-exercises", title: "Physics exercises: gases, solutions and diving" }
       ]},
       { name: "Free displacements of matter", items: [
         { id: "physics1-viscosity", title: "Viscosity applied to biological fluids" },
         { id: "physics1-migration", title: "Migration movements" },
-        { id: "physics1-diffusion", title: "Membranes and simple elementary phenomena" }
+        { id: "physics1-diffusion", title: "Membranes and simple elementary phenomena" },
+        { id: "physics1-convection", title: "Convection: movement of fluids, Bernoulli and Poiseuille" }
       ]},
       { name: "Membranes and major functions", items: [
         { id: "physics1-osmosis", title: "Osmotic phenomena" },
         { id: "physics1-fluid-transfers", title: "Fluid transfers in the organism" },
+        { id: "physics1-bioelectric", title: "Bioelectric potentials: resting and action potentials" },
         { id: "physics1-circulation", title: "Biophysics of the blood circulation" },
         { id: "physics1-respiration", title: "Biophysics of respiration" },
-        { id: "physics1-acid-base", title: "Acid-base balance" }
+        { id: "physics1-acid-base", title: "Acid-base balance" },
+        { id: "physics1-acid-base-exercises", title: "Acid-base balance exercises" }
       ]}
     ]},
   { id: "biophys1", name: "Biophysics", semester: "S1", program: "y1-anglo", status: "live",
@@ -387,11 +416,17 @@ SINA.subjects.push(
         { id: "biophys1-radioactivity", title: "Radioactivity: general concepts" },
         { id: "biophys1-interactions", title: "Radiation-matter interactions, detection and dosimetry" },
         { id: "biophys1-radiobiology", title: "Radiobiology: biological effects of ionising radiation" },
-        { id: "biophys1-radioprotection", title: "Radiation protection and safety in the medical sector" }
+        { id: "biophys1-radioprotection", title: "Radiation protection and safety in the medical sector" },
+        { id: "biophys1-ir-applications", title: "Medical applications of ionising radiation" },
+        { id: "biophys1-practice-qcm", title: "Biophysics practice QCM: radiation, nuclear medicine and vision" },
+        { id: "biophys1-exercises-radioactivity", title: "Biophysics exercises 1: radioactivity, decay and attenuation" },
+        { id: "biophys1-exercises-radiobiology", title: "Biophysics exercises 2: X-rays, radiobiology and radiation protection" }
       ]},
       { name: "Senses", items: [
         { id: "biophys1-optics", title: "Geometrical optics applied to vision" },
-        { id: "biophys1-hearing", title: "Biophysics of hearing" }
+        { id: "biophys1-hearing", title: "Biophysics of hearing" },
+        { id: "biophys1-hearing-exercises", title: "Hearing exercises: biophysics of sound and the ear" },
+        { id: "biophys1-exercises-optics", title: "Biophysics exercises 3: optics of the eye" }
       ]}
     ]},
   { id: "chem1", name: "Chemistry", semester: "S1", program: "y1-anglo", status: "live",
@@ -418,7 +453,10 @@ SINA.subjects.push(
         { id: "chem1-org-tutorial-2", title: "Tutorial 2: stereochemistry" },
         { id: "chem1-org-tutorial-3", title: "Tutorial 3: electronic effects, acidity and basicity" },
         { id: "chem1-org-tutorial-4", title: "Tutorial 4: reactions of alkenes and alkynes" },
-        { id: "chem1-org-tutorial-5", title: "Tutorial 5: aromatic compounds and electrophilic substitution" }
+        { id: "chem1-org-tutorial-5", title: "Tutorial 5: aromatic compounds and electrophilic substitution" },
+        { id: "chem1-gen-tutorial-1", title: "General chemistry tutorial 1: atom, isotopes and binding energy" },
+        { id: "chem1-gen-tutorial-2", title: "General chemistry tutorial 2: hydrogen spectrum and electron configurations" },
+        { id: "chem1-gen-tutorial-3", title: "General chemistry tutorial 3: configurations, quantum numbers and hybridisation" }
       ]}
     ]},
   { id: "anat1", name: "Anatomy 1", semester: "S1", program: "y1-anglo", status: "live",
@@ -462,7 +500,8 @@ SINA.subjects.push(
       { name: "Metabolic biochemistry", items: [
         { id: "biochem1-carb-metabolism", title: "Carbohydrate metabolism" },
         { id: "biochem1-lipid-metabolism", title: "Lipid metabolism" },
-        { id: "biochem1-aa-metabolism", title: "Amino acid metabolism and the urea cycle" }
+        { id: "biochem1-aa-metabolism", title: "Amino acid metabolism and the urea cycle" },
+        { id: "biochem1-mcq-tutorials", title: "Biochemistry MCQ tutorials: practice set" }
       ]}
     ]},
 );
@@ -493,6 +532,7 @@ SINA.subjects.push(
     groups: [
       { name: "Abdominal wall and digestive tract", items: [
         { id: "anat2-abdominal-wall", title: "Abdominal wall and inguinal canal" },
+        { id: "anat2-peritoneum", title: "Peritoneum and compartments of the peritoneal cavity" },
         { id: "anat2-stomach-oesophagus", title: "Oesophagus and stomach" },
         { id: "anat2-small-intestine", title: "The small intestine" },
         { id: "anat2-colon", title: "The colon and appendix" }
@@ -508,6 +548,9 @@ SINA.subjects.push(
         { id: "anat2-lymph-nerves", title: "Lymphatics and innervation of the abdomen" },
         { id: "anat2-pelvic-vessels", title: "Pelvic vessels, lymphatics and autonomic nerves" },
         { id: "anat2-perineum", title: "Perineum and pelvic floor" }
+      ]},
+      { name: "Lower limb", items: [
+        { id: "anat2-lower-limb-skeleton", title: "Skeleton of the lower limb" }
       ]}
     ]},
   { id: "hemato1", name: "Hematology", semester: "S2", program: "y1-anglo", status: "live",
@@ -528,6 +571,7 @@ SINA.subjects.push(
         { id: "hemato1-haemostasis", title: "Introduction to haemostasis" },
         { id: "hemato1-primary", title: "Primary haemostasis" },
         { id: "hemato1-coagulation", title: "Coagulation (secondary haemostasis)" },
+        { id: "hemato1-fibrinolysis", title: "Fibrinolysis" },
         { id: "hemato1-platelets", title: "Thrombocytopenia and thrombocytosis" },
         { id: "hemato1-bleeding", title: "Approach to the bleeding patient" }
       ]},
@@ -552,7 +596,8 @@ SINA.subjects.push(
         { id: "embryo1-fetal-period", title: "The fetal period" }
       ]},
       { name: "Systems development", items: [
-        { id: "embryo1-git", title: "Development of the digestive system" }
+        { id: "embryo1-git", title: "Development of the digestive system" },
+        { id: "embryo1-heart", title: "Development of the heart and fetal circulation" }
       ]}
     ]},
   { id: "histo1", name: "Histology", semester: "S2", program: "y1-anglo", status: "live",
@@ -570,7 +615,8 @@ SINA.subjects.push(
       ]},
       { name: "Organ histology", items: [
         { id: "histo1-git", title: "Histology of the digestive system" },
-        { id: "histo1-urinary", title: "Histology of the urinary system" }
+        { id: "histo1-urinary", title: "Histology of the urinary system" },
+        { id: "histo1-circulatory", title: "Histology of the circulatory and lymphatic system" }
       ]}
     ]},
   { id: "bacterio1", name: "Bacteriology", semester: "S2", program: "y1-anglo", status: "live",
@@ -602,16 +648,24 @@ SINA.subjects.push(
         { id: "physio1-heart", title: "Physiology of the heart" },
         { id: "physio1-cardiac-cycle", title: "The cardiac cycle and cardiac output" },
         { id: "physio1-ecg", title: "Electrocardiography (ECG)" },
+        { id: "physio1-coronary", title: "Physiology of the coronary circulation" },
+        { id: "physio1-vascular", title: "The vascular system" },
+        { id: "physio1-cv-overview", title: "Overview of the cardiovascular system (revision)" },
         { id: "physio1-respiratory", title: "Introduction to the respiratory system" },
         { id: "physio1-lung-volumes", title: "Lung volumes and capacities" },
+        { id: "physio1-lung-compliance", title: "Lung compliance and surfactant" },
+        { id: "physio1-gas-transport", title: "Transport of O₂ and CO₂ in the blood" },
+        { id: "physio1-chronic-resp-failure", title: "Physiology of chronic respiratory failure (COPD)" },
         { id: "physio1-pulmonary-vascular", title: "Pulmonary vascular physiology" }
       ]},
       { name: "Digestive physiology", items: [
         { id: "physio1-gi-intro", title: "Introduction to digestive physiology" },
         { id: "physio1-oral", title: "Saliva, mastication and deglutition" },
+        { id: "physio1-oesophagus", title: "Oesophageal motility" },
         { id: "physio1-gastric-motility", title: "Gastric motility" },
         { id: "physio1-gastric-secretion", title: "Gastric secretion" },
         { id: "physio1-pancreas", title: "Exocrine pancreas" },
+        { id: "physio1-bile", title: "Biliary secretion and excretion" },
         { id: "physio1-small-intestine-motility", title: "Small intestine motility" },
         { id: "physio1-absorption", title: "Intestinal absorption" },
         { id: "physio1-colon-motility", title: "Colon motility" },
@@ -621,7 +675,17 @@ SINA.subjects.push(
       { name: "Endocrine physiology", items: [
         { id: "physio1-endocrine-intro", title: "Introduction to endocrine physiology" },
         { id: "physio1-hypothalamus-pituitary", title: "Hypothalamus and pituitary" },
-        { id: "physio1-thyroid", title: "Thyroid physiology" }
+        { id: "physio1-thyroid", title: "Thyroid physiology" },
+        { id: "physio1-adrenal", title: "Adrenal gland physiology" },
+        { id: "physio1-endocrine-pancreas", title: "Endocrine pancreas: insulin and glucagon" },
+        { id: "physio1-gonads", title: "Physiology of the gonads: female and male" },
+        { id: "physio1-calcium", title: "Parathyroid hormone, vitamin D and calcium homeostasis" }
+      ]},
+      { name: "Tutorials", items: [
+        { id: "physio1-spirometry-tutorial", title: "Tutorial: spirometry and functional respiratory exploration" },
+        { id: "physio1-tuto-malabsorption", title: "Tutorial: chronic diarrhoea and malabsorption after ileal resection" },
+        { id: "physio1-tuto-jaundice", title: "Tutorial: jaundice and bilirubin" },
+        { id: "physio1-tuto-achalasia", title: "Tutorial: dysphagia and achalasia" }
       ]}
     ]
   },
@@ -634,7 +698,8 @@ SINA.subjects.push(
         { id: "viro1-vaccines-antivirals", title: "Vaccines and antiviral therapy" }
       ]},
       { name: "Respiratory viruses", items: [
-        { id: "viro1-orthomyxo-paramyxo", title: "Influenza, measles, RSV and parainfluenza" }
+        { id: "viro1-orthomyxo-paramyxo", title: "Influenza, measles, RSV and parainfluenza" },
+        { id: "viro1-coronaviridae", title: "Coronaviridae: human coronaviruses, SARS, MERS and COVID-19" }
       ]},
       { name: "Systemic and organ viruses", items: [
         { id: "viro1-hepatitis", title: "Viral hepatitis" },

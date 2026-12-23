@@ -70,7 +70,7 @@ SINA.papers = [
     "notes": [
      "The root of the helix is in front, not below.",
      "",
-     ", with the root of the helix.",
+     "With the root of the helix.",
      ""
     ],
     "slides": [
@@ -126,7 +126,7 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Six walls, five bony; length about 15 mm; it contains the ossicular chain.",
+    "why": "Six walls, five bony. Length about 15 mm. It contains the ossicular chain.",
     "notes": [
      "",
      "The drum forms 4/5 of it.",
@@ -250,7 +250,7 @@ SINA.papers = [
     "notes": [
      "",
      "",
-     "",
+     "Endolymph is inside the membranous labyrinth, not the bony one.",
      ""
     ],
     "slides": [
@@ -315,7 +315,7 @@ SINA.papers = [
     "notes": [
      "",
      "",
-     "",
+     "It is medial to the middle ear, not lateral.",
      ""
     ],
     "slides": [
@@ -342,9 +342,9 @@ SINA.papers = [
     "why": "Three canals, six ends, but the crus commune makes one shared opening: five.",
     "notes": [
      "Two ends share the crus commune.",
+     "Each canal has two ends.",
      "",
-     "",
-     ""
+     "Too few."
     ],
     "slides": [
      {
@@ -372,7 +372,7 @@ SINA.papers = [
     "why": "It divides inside the internal auditory canal.",
     "notes": [
      "",
-     "",
+     "It divides inside the internal auditory canal.",
      "",
      ""
     ],
@@ -458,11 +458,11 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The lingual side faces the tongue base and hyoid; the laryngeal side faces the vestibule.",
+    "why": "The lingual side faces the tongue base and hyoid. The laryngeal side faces the vestibule.",
     "notes": [
      "",
      "",
-     "",
+     "The lingual side faces the tongue and valleculae.",
      ""
     ],
     "slides": [
@@ -487,12 +487,12 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Tilting happens at the cricothyroid joint; elevation is done by extrinsic muscles.",
+    "why": "Tilting happens at the cricothyroid joint. Elevation is done by extrinsic muscles.",
     "notes": [
      "Cricothyroid joint.",
      "",
      "",
-     ""
+     "Extrinsic muscles do that."
     ],
     "slides": [
      {
@@ -522,7 +522,7 @@ SINA.papers = [
      "",
      "",
      "",
-     ""
+     "It opens the glottis, it does not tense the cords."
     ],
     "slides": [
      {
@@ -551,7 +551,7 @@ SINA.papers = [
     "notes": [
      "",
      "",
-     "",
+     "They meet in front, at the thyroid angle, and diverge behind.",
      ""
     ],
     "slides": [
@@ -577,10 +577,10 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Superior and anteroinferior from the superior thyroid; posteroinferior from the inferior thyroid.",
+    "why": "Superior and anteroinferior from the superior thyroid. Posteroinferior from the inferior thyroid.",
     "notes": [
      "",
-     "",
+     "It comes from the superior thyroid artery.",
      "",
      ""
     ],
@@ -611,7 +611,7 @@ SINA.papers = [
     "notes": [
      "Symmetrical.",
      "",
-     "",
+     "They form at the junction of the front third and back two thirds.",
      ""
     ],
     "slides": [
@@ -667,11 +667,11 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Apex = upper pole; base = lower pole.",
+    "why": "Apex = upper pole. Base = lower pole.",
     "notes": [
      "",
      "",
-     "",
+     "The base is the lower pole.",
      ""
     ],
     "slides": [
@@ -702,7 +702,7 @@ SINA.papers = [
      "",
      "",
      "",
-     ""
+     "Not attached to the sternum."
     ],
     "slides": [
      {
@@ -762,7 +762,7 @@ SINA.papers = [
      "",
      "",
      "",
-     ""
+     "It comes from the subclavian, through the thyrocervical trunk."
     ],
     "slides": [
      {
@@ -867,7 +867,7 @@ SINA.papers = [
     "notes": [
      "",
      "",
-     "",
+     "No.",
      "Both arteries come from it."
     ],
     "slides": [
@@ -989,7 +989,7 @@ SINA.papers = [
     "hint": "1 or more correct answers",
     "why": "It lies on the promontory. The chorda tympani only crosses the cavity.",
     "notes": [
-     "",
+     "The chorda tympani crosses the middle ear but is not part of the plexus.",
      "",
      "",
      ""
@@ -1084,7 +1084,7 @@ SINA.papers = [
     "hint": "1 or more correct answers",
     "why": "The secondary tympanic membrane closes the round window.",
     "notes": [
-     "",
+     "That closes the round window.",
      "",
      "",
      ""
@@ -1115,9 +1115,9 @@ SINA.papers = [
     "why": "The saccule belongs to the posterior (balance) labyrinth.",
     "notes": [
      "",
+     "The saccule belongs to the balance part.",
      "",
-     "",
-     ", with the endolymphatic system."
+     "With the endolymphatic system."
     ],
     "slides": [
      {
@@ -1147,7 +1147,7 @@ SINA.papers = [
      "About 45,000 afferent fibres.",
      "",
      "",
-     ""
+     "Inner hair cells are."
     ],
     "slides": [
      {
@@ -1204,7 +1204,7 @@ SINA.papers = [
     "hint": "1 or more correct answers",
     "why": "The larynx descends with age.",
     "notes": [
-     "",
+     "It is higher in children.",
      "",
      "",
      ""
@@ -1236,7 +1236,7 @@ SINA.papers = [
     "notes": [
      "",
      "",
-     "",
+     "It is a complete ring, the only one in the airway.",
      ""
     ],
     "slides": [
@@ -1294,7 +1294,7 @@ SINA.papers = [
     "hint": "1 or more correct answers",
     "why": "It is the exception to recurrent supply.",
     "notes": [
-     "",
+     "The external branch of the superior laryngeal nerve supplies it.",
      "",
      "",
      ""
@@ -1330,7 +1330,7 @@ SINA.papers = [
     "why": "In children it is narrow: oedema quickly causes respiratory distress.",
     "notes": [
      "",
-     "",
+     "It is narrower in children, so oedema is dangerous.",
      "",
      ""
     ],
@@ -1365,7 +1365,7 @@ SINA.papers = [
     "why": "Supraglottic: internal jugular chain.",
     "notes": [
      "Internal jugular chain.",
-     ", and to the jugular chain.",
+     "And to the jugular chain.",
      "",
      ""
     ],
@@ -1394,7 +1394,7 @@ SINA.papers = [
     "hint": "1 or more correct answers",
     "why": "PTH comes from the parathyroid glands.",
     "notes": [
-     "",
+     "The parathyroids secrete PTH.",
      "",
      "",
      ""
@@ -1427,7 +1427,7 @@ SINA.papers = [
      "",
      "",
      "",
-     ""
+     "They depress or fix it. The suprahyoids elevate it."
     ],
     "slides": [
      {
@@ -1454,7 +1454,7 @@ SINA.papers = [
     "hint": "1 or more correct answers",
     "why": "The carotid sheath lies behind.",
     "notes": [
-     "",
+     "The anterior face is superficial, not the posterior one, and none touches the sternum.",
      "",
      "",
      ""
@@ -1485,8 +1485,8 @@ SINA.papers = [
     "notes": [
      "Thyro-tracheal ligament.",
      "",
-     "",
-     ""
+     "In front of it.",
+     "Tracheal rings."
     ],
     "slides": [
      {
@@ -1511,10 +1511,10 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Both lie on the posteromedial border; the inferior one outside the recurrent nerve.",
+    "why": "Both lie on the posteromedial border. The inferior one outside the recurrent nerve.",
     "notes": [
      "",
-     "",
+     "They lie behind, on the posterior border of the lobes.",
      "",
      ""
     ],
@@ -1551,7 +1551,7 @@ SINA.papers = [
      "",
      "",
      "",
-     ""
+     "They drain into the brachiocephalic veins."
     ],
     "slides": [
      {
@@ -1591,7 +1591,7 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Anterior 1/3 fixed, posterior 2/3 mobile. The lobe is a skin fold without cartilage; the concha is a depression.",
+    "why": "Anterior 1/3 fixed, posterior 2/3 mobile. The lobe is a skin fold without cartilage. The concha is a depression.",
     "notes": [
      "",
      "The concha is a depression.",
@@ -1626,7 +1626,7 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "25 mm long, 8 mm wide, S-shaped; cartilaginous 1/3, bony 2/3.",
+    "why": "25 mm long, 8 mm wide, S-shaped. Cartilaginous 1/3, bony 2/3.",
     "notes": [
      "The cartilaginous part is the outer third.",
      "",
@@ -1716,7 +1716,7 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Above: tensor tympani canal; below it: the auditory tube. The aditus is posterior.",
+    "why": "Above: tensor tympani canal. Below it: the auditory tube. The aditus is posterior.",
     "notes": [
      "",
      "The aditus is on the posterior wall.",
@@ -1780,7 +1780,7 @@ SINA.papers = [
     "notes": [
      "",
      "",
-     "",
+     "Fluid-filled.",
      "In the petrous temporal bone."
     ],
     "slides": [
@@ -1960,7 +1960,7 @@ SINA.papers = [
      "",
      "",
      "",
-     ""
+     "Digestion is not a laryngeal function."
     ],
     "slides": [
      {
@@ -1986,9 +1986,9 @@ SINA.papers = [
     "hint": "1 or more correct answers",
     "why": "C4 to C6.",
     "notes": [
+     "It starts at C4.",
      "",
-     "",
-     "",
+     "It ends at C6.",
      ""
     ],
     "slides": [
@@ -2077,7 +2077,7 @@ SINA.papers = [
     "why": "The cadaveric position follows bilateral recurrent and external laryngeal palsy.",
     "notes": [
      "",
-     "",
+     "That is the position after injury to both the recurrent and superior laryngeal nerves.",
      "",
      ""
     ],
@@ -2169,7 +2169,7 @@ SINA.papers = [
      "",
      "",
      "",
-     ""
+     "It lies behind them."
     ],
     "slides": [
      {
@@ -2199,7 +2199,7 @@ SINA.papers = [
      "",
      "",
      "",
-     ""
+     "The isthmus is horizontal."
     ],
     "slides": [
      {
@@ -2255,10 +2255,10 @@ SINA.papers = [
     "hint": "1 or more correct answers",
     "why": "It covers the larynx and first five or six rings, then the pharynx and oesophagus behind.",
     "notes": [
+     "Not directly: the pharynx and oesophagus are in between.",
      "",
      "",
-     "",
-     ""
+     "The sternum is not in contact."
     ],
     "slides": [
      {
@@ -2292,7 +2292,7 @@ SINA.papers = [
     "notes": [
      "",
      "",
-     "",
+     "They do not follow the artery.",
      ""
     ],
     "slides": [
@@ -2708,7 +2708,7 @@ SINA.papers = [
     "hint": "1 or more correct answers",
     "why": "It comes from AICA (or the 'middle cerebellar' artery) or straight from the basilar trunk.",
     "notes": [
-     "",
+     "No.",
      "That supplies the external ear.",
      "",
      ""
@@ -2769,7 +2769,7 @@ SINA.papers = [
     "why": "The hyoid is a bone above the larynx.",
     "notes": [
      "Large.",
-     "",
+     "The hyoid is a separate bone.",
      "Small.",
      ""
     ],
@@ -2799,7 +2799,7 @@ SINA.papers = [
     "why": "They carry rotation and gliding of the arytenoids.",
     "notes": [
      "",
-     "",
+     "They are synovial, not fibrous.",
      "",
      ""
     ],
@@ -2887,7 +2887,7 @@ SINA.papers = [
     "hint": "1 or more correct answers",
     "why": "No keratin in the larynx.",
     "notes": [
-     "",
+     "It is non-keratinised.",
      "",
      "",
      ""
@@ -2946,8 +2946,8 @@ SINA.papers = [
     "why": "Opposite C5, C6, C7 and T1, clasping the upper trachea.",
     "notes": [
      "",
-     "",
-     "",
+     "Too high.",
+     "Too low.",
      "That is around the hyoid."
     ],
     "slides": [
@@ -3095,7 +3095,7 @@ SINA.papers = [
     "hint": "1 or more correct answers",
     "why": "Follicular cells secrete thyroid hormones.",
     "notes": [
-     "",
+     "C cells secrete it.",
      "",
      "",
      ""
@@ -3138,7 +3138,7 @@ SINA.papers = [
      "The brain only"
     ],
     "answer": 1,
-    "why": "CNS = brain + spinal cord; nerves and ganglia are peripheral.",
+    "why": "CNS = brain + spinal cord. Nerves and ganglia are peripheral.",
     "notes": [
      "Ganglia are peripheral.",
      "",
@@ -3162,7 +3162,7 @@ SINA.papers = [
      "Sympathetic system"
     ],
     "answer": 0,
-    "why": "Autonomic responses are automatic; somatic actions are voluntary.",
+    "why": "Autonomic responses are automatic. Somatic actions are voluntary.",
     "notes": [
      "",
      "Automatic responses.",
@@ -3284,8 +3284,8 @@ SINA.papers = [
     "answer": 3,
     "why": "Caudate + putamen = dorsal striatum.",
     "notes": [
-     "",
-     "",
+     "Brainstem nuclei.",
+     "Caudate is separate.",
      "Dorsal striatum.",
      ""
     ],
@@ -3380,7 +3380,7 @@ SINA.papers = [
     "answer": 1,
     "why": "It ends below in the infundibulum, linked to the pituitary.",
     "notes": [
-     "",
+     "Caudate and thalamus.",
      "",
      "Fornix and choroid.",
      "Pons and medulla."
@@ -3405,8 +3405,8 @@ SINA.papers = [
     "why": "Pinealocytes secrete melatonin in the dark: circadian rhythm.",
     "notes": [
      "",
-     "",
-     "",
+     "No.",
+     "No.",
      "Light suppresses it."
     ],
     "slides": [
@@ -3435,9 +3435,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/03.jpg",
+      "src": "files/slides/anat3-brainstem/04.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 3
+      "n": 4
      }
     ]
    },
@@ -3450,18 +3450,18 @@ SINA.papers = [
      "In the floor of the fourth ventricle"
     ],
     "answer": 1,
-    "why": "Peduncles are in front; the colliculi form the tectum.",
+    "why": "Peduncles are in front. The colliculi form the tectum.",
     "notes": [
      "That is the peduncles/tegmentum.",
      "",
-     "",
-     ""
+     "It is in the midbrain.",
+     "Pons and medulla."
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/09.jpg",
+      "src": "files/slides/anat3-brainstem/10.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 9
+      "n": 10
      }
     ]
    },
@@ -3483,9 +3483,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/13.jpg",
+      "src": "files/slides/anat3-brainstem/14.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 13
+      "n": 14
      }
     ]
    },
@@ -3498,7 +3498,7 @@ SINA.papers = [
      "III and IV"
     ],
     "answer": 1,
-    "why": "XII between pyramid and olive; IX, X, XI behind the olive.",
+    "why": "XII between pyramid and olive. IX, X, XI behind the olive.",
     "notes": [
      "Between pyramid and olive.",
      "",
@@ -3507,9 +3507,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/17.jpg",
+      "src": "files/slides/anat3-brainstem/18.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 17
+      "n": 18
      }
     ]
    },
@@ -3570,7 +3570,7 @@ SINA.papers = [
      "Contralateral inferior olivary nucleus"
     ],
     "answer": 3,
-    "why": "Mossy fibres come from many sources; climbing fibres only from the olive.",
+    "why": "Mossy fibres come from many sources. Climbing fibres only from the olive.",
     "notes": [
      "Mossy fibres.",
      "Mossy fibres.",
@@ -3594,7 +3594,7 @@ SINA.papers = [
      "L1–L2"
     ],
     "answer": 3,
-    "why": "At birth L3; at 6 months of fetal life S1.",
+    "why": "At birth L3. At 6 months of fetal life S1.",
     "notes": [
      "At 6 months of fetal life.",
      "Lumbar puncture level.",
@@ -3620,8 +3620,8 @@ SINA.papers = [
     "answer": 2,
     "why": "Ventral roots come from basal plate motor neurons.",
     "notes": [
-     "",
-     "",
+     "Marginal zone is white matter.",
+     "No.",
      "",
      "Ventral roots."
     ],
@@ -3645,15 +3645,15 @@ SINA.papers = [
     "why": "T1–L2: sympathetic. S2–S4: parasympathetic.",
     "notes": [
      "",
-     "",
-     "",
-     ""
+     "No lateral horn there.",
+     "Cervical segments have none.",
+     "Only T1 to L2 and S2 to S4."
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/19.jpg",
+      "src": "files/slides/anat3-spinal-cord/20.jpg",
       "lec": "Anatomy of the spinal cord",
-      "n": 19
+      "n": 20
      }
     ]
    },
@@ -3692,7 +3692,7 @@ SINA.papers = [
     "answer": 2,
     "why": "It includes the stria medullaris, posterior commissure, habenular nuclei and pineal body.",
     "notes": [
-     "",
+     "No.",
      "Hypothalamus.",
      "",
      "Pons and medulla."
@@ -3714,7 +3714,7 @@ SINA.papers = [
      "Vagus (X)"
     ],
     "answer": 0,
-    "why": "IX, X, XI emerge behind the olive; VI at the pontomedullary junction.",
+    "why": "IX, X, XI emerge behind the olive. VI at the pontomedullary junction.",
     "notes": [
      "",
      "Behind the olive.",
@@ -3723,9 +3723,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/17.jpg",
+      "src": "files/slides/anat3-brainstem/18.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 17
+      "n": 18
      }
     ]
    }
@@ -3778,7 +3778,7 @@ SINA.papers = [
      "Axon"
     ],
     "answer": 3,
-    "why": "Dendrites receive; the axon transmits away from the soma.",
+    "why": "Dendrites receive. The axon transmits away from the soma.",
     "notes": [
      "The nucleus is inside the soma.",
      "Dendrites receive signals.",
@@ -3853,8 +3853,8 @@ SINA.papers = [
     "why": "From the occipital pole to the parieto-occipital sulcus: the visual area.",
     "notes": [
      "",
-     "",
-     "",
+     "Cerebrum, not cerebellum.",
+     "Occipital, medial.",
      "That is the lateral sulcus."
     ],
     "slides": [
@@ -3876,9 +3876,9 @@ SINA.papers = [
     "answer": 3,
     "why": "Posterior columns: hippocampus. Anterior columns: mammillary bodies.",
     "notes": [
-     "",
+     "No.",
      "That is where the posterior columns end.",
-     "",
+     "No.",
      ""
     ],
     "slides": [
@@ -3901,9 +3901,9 @@ SINA.papers = [
     "why": "Loss of dopamine is the basis of Parkinson's disease.",
     "notes": [
      "",
-     "",
-     "",
-     ""
+     "An inhibitory spinal transmitter.",
+     "Not their input transmitter.",
+     "Striatal interneurons, not the key input."
     ],
     "slides": [
      {
@@ -3924,8 +3924,8 @@ SINA.papers = [
     "answer": 3,
     "why": "Motor cortex → internal capsule → cerebral peduncles → decussation in the medulla.",
     "notes": [
-     "",
-     "",
+     "No.",
+     "No.",
      "They pass through it, uncrossed.",
      ""
     ],
@@ -3972,8 +3972,8 @@ SINA.papers = [
     "answer": 3,
     "why": "The two thalami face each other across the third ventricle.",
     "notes": [
-     "",
-     "",
+     "No.",
+     "Pons and cerebellum.",
      "That is the hypothalamus.",
      ""
     ],
@@ -4020,10 +4020,10 @@ SINA.papers = [
     "answer": 2,
     "why": "Epithalamic dysfunction is linked to depression, schizophrenia and sleep disorders.",
     "notes": [
+     "ADH deficiency.",
+     "A motor stroke.",
      "",
-     "",
-     "",
-     ""
+     "Not linked to melatonin."
     ],
     "slides": [
      {
@@ -4051,9 +4051,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/22.jpg",
+      "src": "files/slides/anat3-brainstem/25.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 22
+      "n": 25
      }
     ]
    },
@@ -4070,14 +4070,14 @@ SINA.papers = [
     "notes": [
      "Vision.",
      "",
-     "",
+     "No.",
      "Vision."
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/10.jpg",
+      "src": "files/slides/anat3-brainstem/11.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 10
+      "n": 11
      }
     ]
    },
@@ -4099,9 +4099,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/15.jpg",
+      "src": "files/slides/anat3-brainstem/17.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 15
+      "n": 17
      }
     ]
    },
@@ -4116,16 +4116,21 @@ SINA.papers = [
     "answer": 2,
     "why": "Also sleep-wake cycles, cardiovascular and respiratory control, pain modulation.",
     "notes": [
+     "Hypothalamus and pituitary.",
+     "Dorsal columns.",
      "",
-     "",
-     "",
-     ""
+     "Occipital cortex."
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/23.jpg",
+      "src": "files/slides/anat3-brainstem/26.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 23
+      "n": 26
+     },
+     {
+      "src": "files/slides/anat3-brainstem/27.jpg",
+      "lec": "Anatomy of the brainstem",
+      "n": 27
      }
     ]
    },
@@ -4165,8 +4170,8 @@ SINA.papers = [
     "why": "A tree-like pattern on section.",
     "notes": [
      "Grey matter.",
-     "",
-     "",
+     "No.",
+     "No.",
      ""
     ],
     "slides": [
@@ -4188,10 +4193,10 @@ SINA.papers = [
     "answer": 1,
     "why": "SCA and AICA come from the basilar artery.",
     "notes": [
-     "",
+     "No.",
      "",
      "SCA and AICA.",
-     ""
+     "No."
     ],
     "slides": [
      {
@@ -4234,11 +4239,11 @@ SINA.papers = [
      "10 to 12 cm"
     ],
     "answer": 1,
-    "why": "Weighs 25 to 30 g; transverse diameter 10 to 12 mm.",
+    "why": "Weighs 25 to 30 g. Transverse diameter 10 to 12 mm.",
     "notes": [
+     "Too long.",
      "",
-     "",
-     "",
+     "Too short.",
      "That is the diameter in mm."
     ],
     "slides": [
@@ -4267,9 +4272,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/19.jpg",
+      "src": "files/slides/anat3-spinal-cord/20.jpg",
       "lec": "Anatomy of the spinal cord",
-      "n": 19
+      "n": 20
      }
     ]
    },
@@ -4333,7 +4338,7 @@ SINA.papers = [
     "why": "Middle: largest input (pons). Inferior: spinal and vestibular input and output.",
     "notes": [
      "Inferior peduncle.",
-     "",
+     "No.",
      "To the red nucleus and thalamus.",
      "Middle peduncle."
     ],
@@ -4394,7 +4399,7 @@ SINA.papers = [
      "Schwann cells"
     ],
     "answer": 0,
-    "why": "Oligodendrocytes in the CNS; Schwann cells in the PNS.",
+    "why": "Oligodendrocytes in the CNS. Schwann cells in the PNS.",
     "notes": [
      "",
      "Support and blood-brain barrier.",
@@ -4447,7 +4452,7 @@ SINA.papers = [
      "",
      "That is Magendie.",
      "That is the foramen of Monro.",
-     "T a named foramen here."
+     "Not a named foramen here."
     ],
     "slides": [
      {
@@ -4519,7 +4524,7 @@ SINA.papers = [
      "Separate loop.",
      "",
      "Memory, not this loop.",
-     ""
+     "No."
     ],
     "slides": [
      {
@@ -4541,9 +4546,9 @@ SINA.papers = [
     "why": "Seizure type depends on where the cortex is involved.",
     "notes": [
      "",
-     "",
-     "",
-     ""
+     "Nerves do not cause seizures.",
+     "Gives ataxia, not seizures.",
+     "Gives motor and sensory deficits, not seizures."
     ],
     "slides": [
      {
@@ -4637,7 +4642,7 @@ SINA.papers = [
     "why": "Medial: hypothalamus. Posterior: red nucleus and substantia nigra.",
     "notes": [
      "Medial boundary.",
-     "",
+     "Medial, beyond the hypothalamus.",
      "",
      "Posterior boundary."
     ],
@@ -4667,9 +4672,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/05.jpg",
+      "src": "files/slides/anat3-brainstem/06.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 5
+      "n": 6
      }
     ]
    },
@@ -4691,9 +4696,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/22.jpg",
+      "src": "files/slides/anat3-brainstem/25.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 22
+      "n": 25
      }
     ]
    },
@@ -4715,9 +4720,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/15.jpg",
+      "src": "files/slides/anat3-brainstem/17.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 15
+      "n": 17
      }
     ]
    },
@@ -4739,9 +4744,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/24.jpg",
+      "src": "files/slides/anat3-brainstem/28.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 24
+      "n": 28
      }
     ]
    },
@@ -4757,9 +4762,9 @@ SINA.papers = [
     "why": "The medulla holds the respiratory and cardiovascular centres.",
     "notes": [
      "",
-     "",
-     "",
-     ""
+     "The falx is not torn by it.",
+     "The chiasm is above the sella.",
+     "The cauda equina is lumbar."
     ],
     "slides": [
      {
@@ -4828,10 +4833,10 @@ SINA.papers = [
     "answer": 1,
     "why": "Cord growth ends at about 4 years, the column at 14 to 18.",
     "notes": [
+     "It does not shrink.",
      "",
-     "",
-     "",
-     ""
+     "It hangs below the cord.",
+     "It ends as the conus medullaris."
     ],
     "slides": [
      {
@@ -4879,13 +4884,13 @@ SINA.papers = [
      "Conus.",
      "",
      "Longitudinal ligaments.",
-     ""
+     "No."
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/29.jpg",
+      "src": "files/slides/anat3-spinal-cord/34.jpg",
       "lec": "Anatomy of the spinal cord",
-      "n": 29
+      "n": 34
      }
     ]
    },
@@ -5086,7 +5091,7 @@ SINA.papers = [
     "notes": [
      "That is the uncus.",
      "That is the pulvinar.",
-     "",
+     "Hidden in the lateral sulcus.",
      ""
     ],
     "slides": [
@@ -5283,9 +5288,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/05.jpg",
+      "src": "files/slides/anat3-brainstem/06.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 5
+      "n": 6
      }
     ]
    },
@@ -5307,9 +5312,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/11.jpg",
+      "src": "files/slides/anat3-brainstem/12.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 11
+      "n": 12
      }
     ]
    },
@@ -5327,7 +5332,7 @@ SINA.papers = [
      "",
      "Forms the pyramid.",
      "Forms the gracile tubercle.",
-     ""
+     "Forms the hypoglossal trigone."
     ],
     "slides": [
      {
@@ -5348,16 +5353,16 @@ SINA.papers = [
     "answer": 1,
     "why": "PCA, SCA, posterior choroidal and interpeduncular branches.",
     "notes": [
+     "Face and scalp.",
      "",
-     "",
-     "",
-     ""
+     "Medial hemisphere.",
+     "Front of the brain."
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/30.jpg",
+      "src": "files/slides/anat3-brainstem/34.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 30
+      "n": 34
      }
     ]
    },
@@ -5398,7 +5403,7 @@ SINA.papers = [
     "notes": [
      "",
      "Brainstem.",
-     "",
+     "Lateral and medial nuclei.",
      "Basal ganglia."
     ],
     "slides": [
@@ -5421,7 +5426,7 @@ SINA.papers = [
     "why": "It carries fibres from the contralateral pontine nuclei.",
     "notes": [
      "Mainly output.",
-     "",
+     "Inputs exist.",
      "Mixed.",
      ""
     ],
@@ -5490,18 +5495,18 @@ SINA.papers = [
      "The anterior cerebral artery"
     ],
     "answer": 0,
-    "why": "31 pairs of radicular branches; the vertebral artery gives the spinal arteries.",
+    "why": "31 pairs of radicular branches. The vertebral artery gives the spinal arteries.",
     "notes": [
      "Cervical and posterior intercostal segmental arteries.",
-     "",
-     "",
-     ""
+     "No.",
+     "Gives pontine branches.",
+     "No."
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/30.jpg",
+      "src": "files/slides/anat3-spinal-cord/35.jpg",
       "lec": "Anatomy of the spinal cord",
-      "n": 30
+      "n": 35
      }
     ]
    },
@@ -5516,10 +5521,10 @@ SINA.papers = [
     "answer": 1,
     "why": "Dorsal striatum: caudate + putamen. Ventral striatum: nucleus accumbens + olfactory tubercle.",
     "notes": [
+     "Voluntary motor.",
      "",
-     "",
-     "",
-     ""
+     "Coordination.",
+     "Optic pathway."
     ],
     "slides": [
      {
@@ -5542,14 +5547,14 @@ SINA.papers = [
     "notes": [
      "Pons lies in front of the fourth ventricle.",
      "",
-     "",
-     "T brainstem."
+     "Central canal and fourth ventricle.",
+     "Not brainstem."
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/38.jpg",
+      "src": "files/slides/anat3-brainstem/42.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 38
+      "n": 42
      }
     ]
    },
@@ -5571,9 +5576,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/14.jpg",
+      "src": "files/slides/anat3-spinal-cord/15.jpg",
       "lec": "Anatomy of the spinal cord",
-      "n": 14
+      "n": 15
      }
     ]
    }
@@ -5653,9 +5658,9 @@ SINA.papers = [
     "why": "The pontine flexure (5th week) separates metencephalon from myelencephalon.",
     "notes": [
      "",
-     "Between hindbrain and cord; disappears later.",
+     "Between hindbrain and cord. Disappears later.",
      "Another name for the cephalic flexure.",
-     "At the midbrain; aligns forebrain with brainstem."
+     "At the midbrain. Aligns forebrain with brainstem."
     ],
     "slides": [
      {
@@ -5701,8 +5706,8 @@ SINA.papers = [
     "why": "The 5th temporal gyrus curves into a hook: the uncus.",
     "notes": [
      "",
-     "",
-     "",
+     "No.",
+     "No.",
      "That is the splenium."
     ],
     "slides": [
@@ -5724,10 +5729,10 @@ SINA.papers = [
     "answer": 2,
     "why": "A paired mass of white matter under the cortex.",
     "notes": [
-     "",
-     "",
+     "White matter.",
+     "No.",
      "Above the lateral ventricles and corpus callosum.",
-     ""
+     "White matter."
     ],
     "slides": [
      {
@@ -5799,7 +5804,7 @@ SINA.papers = [
      "",
      "Vision.",
      "Lateral geniculate.",
-     ""
+     "No."
     ],
     "slides": [
      {
@@ -5821,8 +5826,8 @@ SINA.papers = [
     "why": "Four territories: anterior, inferolateral, paramedian, posterior.",
     "notes": [
      "Cerebellum and medulla.",
-     "",
-     "",
+     "Lateral cortex.",
+     "Medial cortex.",
      ""
     ],
     "slides": [
@@ -5844,10 +5849,10 @@ SINA.papers = [
     "answer": 1,
     "why": "Epithalamus: habenula, stria medullaris, pineal gland.",
     "notes": [
+     "Next to it, not part.",
      "",
-     "",
-     "",
-     ""
+     "Below the thalamus.",
+     "Below the thalamus."
     ],
     "slides": [
      {
@@ -5892,16 +5897,16 @@ SINA.papers = [
     "answer": 1,
     "why": "About 2 cm, passing through the foramen of Pacchioni.",
     "notes": [
-     "",
+     "Not equal.",
      "",
      "About 2.5 cm.",
      "Longer."
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/09.jpg",
+      "src": "files/slides/anat3-brainstem/10.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 9
+      "n": 10
      }
     ]
    },
@@ -5923,9 +5928,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/13.jpg",
+      "src": "files/slides/anat3-brainstem/14.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 13
+      "n": 14
      }
     ]
    },
@@ -5940,10 +5945,10 @@ SINA.papers = [
     "answer": 1,
     "why": "75 to 90% of corticospinal fibres cross there.",
     "notes": [
-     "",
+     "No.",
      "",
      "Just above it.",
-     ""
+     "No."
     ],
     "slides": [
      {
@@ -5971,9 +5976,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/32.jpg",
+      "src": "files/slides/anat3-brainstem/36.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 32
+      "n": 36
      }
     ]
    },
@@ -5988,8 +5993,8 @@ SINA.papers = [
     "answer": 3,
     "why": "It separates the superior and inferior surfaces.",
     "notes": [
-     "",
-     "",
+     "Separates the anterior and posterior lobes.",
+     "Separates the flocculonodular lobe.",
      "Cerebrum.",
      ""
     ],
@@ -6036,8 +6041,8 @@ SINA.papers = [
     "answer": 3,
     "why": "Each hemisphere controls the same side of the body.",
     "notes": [
-     "",
-     "",
+     "Same side only.",
+     "No.",
      "That is a cerebral lesion.",
      ""
     ],
@@ -6061,7 +6066,7 @@ SINA.papers = [
     "why": "Alar plate: sensory. Basal plate: motor.",
     "notes": [
      "Alar plate.",
-     "",
+     "Mesoderm and neural crest.",
      "",
      "Neural crest."
     ],
@@ -6082,7 +6087,7 @@ SINA.papers = [
      "The pelvic organs"
     ],
     "answer": 2,
-    "why": "Cervical enlargement C4–T1; lumbar enlargement for the lower limbs.",
+    "why": "Cervical enlargement C4–T1. Lumbar enlargement for the lower limbs.",
     "notes": [
      "Thoracic segments.",
      "Lumbar enlargement.",
@@ -6091,9 +6096,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/14.jpg",
+      "src": "files/slides/anat3-spinal-cord/15.jpg",
       "lec": "Anatomy of the spinal cord",
-      "n": 14
+      "n": 15
      }
     ]
    },
@@ -6115,9 +6120,9 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/31.jpg",
+      "src": "files/slides/anat3-spinal-cord/36.jpg",
       "lec": "Anatomy of the spinal cord",
-      "n": 31
+      "n": 36
      }
     ]
    },
@@ -6156,16 +6161,16 @@ SINA.papers = [
     "answer": 3,
     "why": "This is why compression of the medulla (tonsillar herniation) is fatal.",
     "notes": [
-     "",
-     "",
-     "",
+     "Sensory relay.",
+     "Eye movement and reflex centres.",
+     "Helps breathing rhythm, but the main centres are lower.",
      ""
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/38.jpg",
+      "src": "files/slides/anat3-brainstem/42.jpg",
       "lec": "Anatomy of the brainstem",
-      "n": 38
+      "n": 42
      }
     ]
    },
@@ -6187,9 +6192,1621 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/17.jpg",
+      "src": "files/slides/anat3-spinal-cord/18.jpg",
       "lec": "Anatomy of the spinal cord",
+      "n": 18
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "anat3-sina-final-mock-1",
+  "subject": "anat3",
+  "title": "Sina mock final: sinuses, mouth and eye",
+  "year": "Practice",
+  "note": "25 new questions on the five face and eye lectures in the final: paranasal sinuses, oral cavity, eyeball II, eye innervation, vascular supply and applied anatomy. Check every true statement.",
+  "links": [
+   {
+    "label": "Download the paper (PDF)",
+    "url": "files/anat3/Anatomy3-Sina-Final-Mock-1.pdf"
+   }
+  ],
+  "part": "Final scope: face and eye",
+  "questions": [
+   {
+    "q": "Check the correct statement(s) about the paranasal sinuses:",
+    "options": [
+     "They are four on each side: frontal, ethmoidal, maxillary and sphenoidal",
+     "They are lined by respiratory epithelium",
+     "They are fully developed at birth",
+     "They make the skull lighter and add resonance to the voice"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The four paranasal sinuses are air spaces lined by respiratory epithelium that lighten the skull and add resonance. They are rudimentary at birth and grow fast at 6 to 7 years and after puberty.",
+    "notes": [
+     "Frontal, ethmoidal, maxillary and sphenoidal.",
+     "Infection of this lining is sinusitis.",
+     "Rudimentary or absent at birth.",
+     "Their two classic functions."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-sinuses/08.jpg",
+      "lec": "Nose and paranasal sinuses",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "q": "Which openings reach the middle meatus?",
+    "options": [
+     "The maxillary ostium",
+     "The frontonasal duct",
+     "The anterior ethmoidal cells",
+     "The sphenoidal ostium",
+     "The nasolacrimal duct"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The middle meatus is the busiest channel: maxillary, frontal and anterior and middle ethmoidal openings reach it. The sphenoid opens into the spheno-ethmoidal recess and the nasolacrimal duct into the inferior meatus.",
+    "notes": [
+     "Through the ethmoidal infundibulum.",
+     "Into the frontal recess of the middle meatus.",
+     "Through the infundibulum or the frontal recess.",
+     "It opens into the spheno-ethmoidal recess.",
+     "It opens into the inferior meatus."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-sinuses/24.jpg",
+      "lec": "Nose and paranasal sinuses",
+      "n": 24
+     }
+    ]
+   },
+   {
+    "q": "The maxillary sinus:",
+    "options": [
+     "Is the largest paranasal sinus",
+     "Has the floor of the orbit as its roof",
+     "Has the alveolar process of the maxilla as its floor",
+     "Opens into the inferior meatus"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The maxillary sinus is a pyramid filling the body of the maxilla: roof the orbital floor, floor the alveolar process, base the lateral nasal wall. It drains into the middle meatus.",
+    "notes": [
+     "About 3.5 x 2.5 x 3.5 cm.",
+     "Why blowout fractures can push orbital fat into it.",
+     "Why upper tooth roots can reach it.",
+     "It drains into the middle meatus. No sinus opens into the inferior meatus."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-sinuses/18.jpg",
+      "lec": "Nose and paranasal sinuses",
+      "n": 18
+     }
+    ]
+   },
+   {
+    "q": "The sphenoidal sinus is related:",
+    "options": [
+     "Above, to the pituitary gland and optic chiasm",
+     "Laterally, to the cavernous sinus and internal carotid artery",
+     "Below, to the nasopharynx",
+     "Its two cavities are always equal, divided by a midline septum"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Above lie the hypophyseal fossa and optic chiasm, laterally the cavernous sinus with the internal carotid and nerves III, IV, V1, V2 and VI, and below the nasopharynx. The septum is usually off the midline.",
+    "notes": [
+     "Basis of the transsphenoidal approach to the pituitary.",
+     "With nerves III, IV, V1, V2 and VI.",
+     "And the pterygoid canal.",
+     "The septum is usually off the midline, so the cavities are rarely equal."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-sinuses/22.jpg",
+      "lec": "Nose and paranasal sinuses",
+      "n": 22
+     }
+    ]
+   },
+   {
+    "q": "Check the correct statement(s) about the ethmoidal cells:",
+    "options": [
+     "They form the ethmoidal labyrinth between the orbit and the nasal cavity",
+     "The posterior cells open into the superior meatus",
+     "The middle cells bulge the lateral wall of the middle meatus as the ethmoid bulla",
+     "They are supplied by the maxillary nerve only"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The ethmoidal cells form a honeycomb between orbit and nose. Posterior cells drain into the superior meatus, anterior and middle cells into the middle meatus, and the middle cells raise the ethmoid bulla.",
+    "notes": [
+     "Thin-walled, honeycombed cells.",
+     "The only sinus draining into the superior meatus.",
+     "The bulla ethmoidalis.",
+     "Mainly ethmoidal branches of the nasociliary nerve, V1, plus orbital branches of V2."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-sinuses/14.jpg",
+      "lec": "Nose and paranasal sinuses",
+      "n": 14
+     },
+     {
+      "src": "files/slides/anat3-sinuses/15.jpg",
+      "lec": "Nose and paranasal sinuses",
+      "n": 15
+     }
+    ]
+   },
+   {
+    "q": "Check the correct statement(s) about the tongue:",
+    "options": [
+     "The sulcus terminalis separates the anterior two thirds from the posterior third",
+     "The foramen cecum marks the upper end of the thyroglossal duct",
+     "The posterior third carries the vallate papillae",
+     "The ventral surface is smooth with no papillae"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The V-shaped sulcus terminalis, with the foramen cecum at its apex, divides the rough anterior two thirds from the nodular posterior third, which has the lingual tonsil and no papillae. The vallate papillae sit just in front of the sulcus.",
+    "notes": [
+     "A V pointing backwards.",
+     "Remnant of the thyroid's descent.",
+     "The posterior third has no papillae, only lymphoid nodules of the lingual tonsil.",
+     "With the frenulum, deep lingual vein and plica fimbriata."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-oral-cavity/11.jpg",
+      "lec": "Oral cavity proper, tongue and palate",
+      "n": 11
+     }
+    ]
+   },
+   {
+    "q": "Taste and general sensation of the anterior two thirds of the tongue are carried by:",
+    "options": [
+     "Chorda tympani for taste",
+     "Lingual nerve for general sensation",
+     "Glossopharyngeal nerve for taste",
+     "Hypoglossal nerve for general sensation"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Anterior two thirds: taste by the chorda tympani of VII, general sensation by the lingual nerve of V3. Posterior third: IX for both. The hypoglossal is motor.",
+    "notes": [
+     "VII fibres travelling with the lingual nerve.",
+     "A branch of V3.",
+     "IX covers the posterior third.",
+     "XII is purely motor."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-oral-cavity/15.jpg",
+      "lec": "Oral cavity proper, tongue and palate",
+      "n": 15
+     }
+    ]
+   },
+   {
+    "q": "Which muscle protrudes the tongue?",
+    "options": [
+     "Genioglossus",
+     "Styloglossus",
+     "Hyoglossus",
+     "Palatoglossus"
+    ],
+    "answers": [
+     0
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Genioglossus, acting on both sides, protrudes the tongue. Styloglossus and hyoglossus retract it and palatoglossus elevates its root.",
+    "notes": [
+     "",
+     "Retracts and elevates.",
+     "Retracts and depresses.",
+     "Elevates the root and raises the palatoglossal arch."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-oral-cavity/13.jpg",
+      "lec": "Oral cavity proper, tongue and palate",
+      "n": 13
+     }
+    ]
+   },
+   {
+    "q": "Check the correct statement(s) about the motor supply of the tongue and palate:",
+    "options": [
+     "The hypoglossal nerve supplies all tongue muscles except palatoglossus",
+     "Palatoglossus is supplied by the vagus through the pharyngeal plexus",
+     "Tensor veli palatini is supplied by the mandibular nerve",
+     "Levator veli palatini is supplied by the hypoglossal nerve"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "XII supplies every tongue muscle except palatoglossus. The palate is supplied by the pharyngeal plexus, vagal fibres, except tensor veli palatini, which takes V3.",
+    "notes": [
+     "The classic exception.",
+     "Vagal fibres of the plexus.",
+     "Through the nerve to medial pterygoid.",
+     "Pharyngeal plexus, like the other palatal muscles."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-oral-cavity/23.jpg",
+      "lec": "Oral cavity proper, tongue and palate",
+      "n": 23
+     }
+    ]
+   },
+   {
+    "q": "Check the correct statement(s) about the salivary glands:",
+    "options": [
+     "The parotid is purely serous",
+     "The parotid duct opens opposite the upper second molar",
+     "The submandibular duct opens on the sublingual papilla",
+     "The parotid receives secretomotor fibres from the facial nerve"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The parotid is the largest and purely serous gland. Its duct opens opposite the upper second molar, the submandibular duct at the sublingual papilla. Parotid secretion comes from IX through the otic ganglion, not from VII.",
+    "notes": [
+     "The submandibular and sublingual are mixed.",
+     "Stensen's duct.",
+     "Wharton's duct, beside the frenulum.",
+     "VII crosses the gland but gives it no secretomotor fibres. IX does, through the otic ganglion and auriculotemporal nerve."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-oral-cavity/26.jpg",
+      "lec": "Oral cavity proper, tongue and palate",
+      "n": 26
+     },
+     {
+      "src": "files/slides/anat3-oral-cavity/31.jpg",
+      "lec": "Oral cavity proper, tongue and palate",
+      "n": 31
+     }
+    ]
+   },
+   {
+    "q": "Check the correct statement(s) about the extraocular muscles:",
+    "options": [
+     "The four recti arise from the common ring tendon",
+     "The obliques insert behind the equator",
+     "The superior oblique is supplied by the trochlear nerve",
+     "The inferior oblique is supplied by the abducens nerve"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The recti arise from the annulus of Zinn and insert in front of the equator. The obliques insert behind it. LR6, SO4, the rest 3: the inferior oblique takes the inferior division of III.",
+    "notes": [
+     "The annulus of Zinn.",
+     "Which is why their actions differ from their names.",
+     "CN IV.",
+     "Inferior division of CN III."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-ocular-muscles/08.jpg",
+      "lec": "Anatomy of the eyeball II",
+      "n": 8
+     },
+     {
+      "src": "files/slides/anat3-ocular-muscles/09.jpg",
+      "lec": "Anatomy of the eyeball II",
+      "n": 9
+     }
+    ]
+   },
+   {
+    "q": "The superior rectus:",
+    "options": [
+     "Elevates the eye",
+     "Intorts the eye",
+     "Adducts the eye",
+     "Abducts the eye"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Superior rectus: elevation first, then intorsion and adduction. One slide's typed line says abduction, but the slide's own table shows adduction.",
+    "notes": [
+     "Its primary action.",
+     "Secondary action.",
+     "Tertiary action.",
+     "A typed slip on one slide. The table gives adduction."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-ocular-muscles/09.jpg",
+      "lec": "Anatomy of the eyeball II",
+      "n": 9
+     },
+     {
+      "src": "files/slides/anat3-ocular-muscles/17.jpg",
+      "lec": "Anatomy of the eyeball II",
       "n": 17
+     }
+    ]
+   },
+   {
+    "q": "Which muscles abduct the eye?",
+    "options": [
+     "Lateral rectus",
+     "Superior oblique",
+     "Inferior oblique",
+     "Medial rectus",
+     "Inferior rectus"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The lateral rectus and both obliques abduct. The medial rectus and the vertical recti adduct.",
+    "notes": [
+     "Its only action.",
+     "Tertiary action.",
+     "Tertiary action.",
+     "Adducts.",
+     "Adducts as a tertiary action."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-ocular-muscles/17.jpg",
+      "lec": "Anatomy of the eyeball II",
+      "n": 17
+     }
+    ]
+   },
+   {
+    "q": "A lesion of the optic chiasm causes:",
+    "options": [
+     "Bitemporal hemianopia",
+     "Loss of the temporal visual fields of both eyes",
+     "Total loss of vision in one eye",
+     "Homonymous hemianopia"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The chiasm carries the crossing nasal fibres, which see the temporal fields, so both temporal fields are lost: bitemporal hemianopia.",
+    "notes": [
+     "The classic chiasm lesion.",
+     "The same thing put another way.",
+     "A complete optic nerve lesion.",
+     "An optic tract or radiation lesion."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-ocular-muscles/33.jpg",
+      "lec": "Anatomy of the eyeball II",
+      "n": 33
+     }
+    ]
+   },
+   {
+    "q": "Check the correct statement(s) about the retina:",
+    "options": [
+     "The optic disc is the blind spot",
+     "The fovea is the zone of sharpest vision",
+     "Photoreceptors fire action potentials",
+     "Ganglion cell axons form the optic nerve"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The optic disc has no photoreceptors, the fovea is packed with cones, and ganglion cell axons leave as the optic nerve. Rods, cones and bipolar cells use graded potentials. Only ganglion cells fire action potentials.",
+    "notes": [
+     "No photoreceptors there.",
+     "Centre of the macula, packed with cones.",
+     "Photoreceptors and bipolar cells give graded potentials.",
+     "They leave at the optic disc."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-ocular-muscles/23.jpg",
+      "lec": "Anatomy of the eyeball II",
+      "n": 23
+     }
+    ]
+   },
+   {
+    "q": "Check the correct statement(s) about the oculomotor nerve:",
+    "options": [
+     "Its nucleus lies in the midbrain at the level of the superior colliculus",
+     "It supplies the levator palpebrae superioris",
+     "It carries parasympathetic fibres to the sphincter pupillae",
+     "It leaves the skull through the optic canal"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The oculomotor nucleus and the Edinger-Westphal nucleus lie in the midbrain at the superior colliculus. CN III supplies the levator, most extraocular muscles and, through the ciliary ganglion, the pupil constrictor and ciliary muscle. It leaves through the superior orbital fissure.",
+    "notes": [
+     "In front of the cerebral aqueduct.",
+     "Hence ptosis in a CN III palsy.",
+     "Edinger-Westphal fibres to the ciliary ganglion.",
+     "It uses the superior orbital fissure. The optic canal carries CN II."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-eye-innervation/11.jpg",
+      "lec": "Motor and sensory innervation of the eye and its appendages",
+      "n": 11
+     }
+    ]
+   },
+   {
+    "q": "In the pupillary light reflex:",
+    "options": [
+     "The afferent limb is the optic nerve",
+     "Fibres synapse in the pretectal nucleus",
+     "Fibres synapse in the lateral geniculate body",
+     "Light in one eye constricts both pupils"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Light runs in CN II to the pretectal nuclei, which drive both Edinger-Westphal nuclei. The efferent limb is CN III to the ciliary ganglion. Both pupils constrict: direct and consensual responses.",
+    "notes": [
+     "Optic nerve.",
+     "Dorsal midbrain.",
+     "The reflex bypasses the lateral geniculate body and the cortex.",
+     "Direct and consensual reflexes."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-eye-innervation/33.jpg",
+      "lec": "Motor and sensory innervation of the eye and its appendages",
+      "n": 33
+     }
+    ]
+   },
+   {
+    "q": "During accommodation for a near object:",
+    "options": [
+     "The ciliary muscle contracts",
+     "The suspensory ligament relaxes",
+     "The lens becomes more convex",
+     "The pupils dilate"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The ciliary muscle contracts, the zonule relaxes and the elastic lens rounds up, raising its power. The near response adds pupil constriction and convergence.",
+    "notes": [
+     "Parasympathetic, through CN III.",
+     "Less tension on the capsule.",
+     "Its dioptric power increases.",
+     "The pupils constrict as part of the near response."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-eye-innervation/24.jpg",
+      "lec": "Motor and sensory innervation of the eye and its appendages",
+      "n": 24
+     }
+    ]
+   },
+   {
+    "q": "In the corneal reflex:",
+    "options": [
+     "The afferent limb is the ophthalmic nerve",
+     "The efferent limb is the facial nerve",
+     "Both eyes blink",
+     "The efferent limb is the oculomotor nerve"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Touch on the cornea runs in V1 to the trigeminal nucleus, which drives both facial nuclei. VII closes both eyes through orbicularis oculi.",
+    "notes": [
+     "V1.",
+     "To orbicularis oculi.",
+     "Because both facial nuclei are driven.",
+     "CN III opens the eye, through the levator."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-eye-innervation/34.jpg",
+      "lec": "Motor and sensory innervation of the eye and its appendages",
+      "n": 34
+     }
+    ]
+   },
+   {
+    "q": "Parasympathetic secretomotor fibres to the lacrimal gland:",
+    "options": [
+     "Start in the facial nerve",
+     "Travel in the greater petrosal nerve",
+     "Synapse in the pterygopalatine ganglion",
+     "Synapse in the ciliary ganglion"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Lacrimal secretion: VII, greater petrosal nerve, nerve of the pterygoid canal, synapse in the pterygopalatine ganglion, then the zygomatic and lacrimal nerves.",
+    "notes": [
+     "",
+     "Then the nerve of the pterygoid canal.",
+     "Then the zygomatic and lacrimal nerves.",
+     "The ciliary ganglion serves the eye's intrinsic muscles."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-eye-innervation/37.jpg",
+      "lec": "Motor and sensory innervation of the eye and its appendages",
+      "n": 37
+     }
+    ]
+   },
+   {
+    "q": "Check the correct statement(s) about the ophthalmic artery:",
+    "options": [
+     "It is the first branch of the internal carotid after the cavernous sinus",
+     "It enters the orbit through the optic canal",
+     "It gives the central retinal artery",
+     "It is a branch of the external carotid"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The ophthalmic artery leaves the internal carotid medial to the anterior clinoid, enters through the optic canal and gives orbital and ocular branches, including the central retinal artery.",
+    "notes": [
+     "Medial to the anterior clinoid process.",
+     "With the optic nerve.",
+     "Which enters the optic nerve about 13 mm behind the globe.",
+     "Internal carotid."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-ocular-clinical/03.jpg",
+      "lec": "Vascular supply and applied anatomy of the eye",
+      "n": 3
+     },
+     {
+      "src": "files/slides/anat3-ocular-clinical/05.jpg",
+      "lec": "Vascular supply and applied anatomy of the eye",
+      "n": 5
+     }
+    ]
+   },
+   {
+    "q": "A patient has ptosis, a dilated pupil and an eye turned down and out. The nerve injured is:",
+    "options": [
+     "The oculomotor nerve",
+     "The trochlear nerve",
+     "The abducens nerve",
+     "The facial nerve"
+    ],
+    "answers": [
+     0
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In CN III palsy only the superior oblique and lateral rectus still work, so the eye turns down and out. The levator fails, giving ptosis, and the parasympathetic loss dilates the pupil.",
+    "notes": [
+     "",
+     "A trochlear palsy gives vertical diplopia, worse looking down.",
+     "An abducens palsy turns the eye inward.",
+     "Facial palsy stops eye closure, with no ptosis."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-ocular-clinical/47.jpg",
+      "lec": "Vascular supply and applied anatomy of the eye",
+      "n": 47
+     }
+    ]
+   },
+   {
+    "q": "Check the correct statement(s) about orbital blowout fractures:",
+    "options": [
+     "The floor is the wall most often broken",
+     "A floor fracture can trap the inferior rectus in the maxillary sinus",
+     "The lateral wall is the rarest to break",
+     "A medial wall fracture opens into the frontal sinus"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The floor breaks most often, near the infraorbital groove, and fat or the inferior rectus can prolapse into the maxillary sinus. The medial wall is second, into the ethmoid cells. The lateral wall, the strongest, is the rarest.",
+    "notes": [
+     "Commonest.",
+     "Limiting upward gaze.",
+     "Thicker bone, more muscle.",
+     "Into the ethmoidal air cells."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-ocular-clinical/18.jpg",
+      "lec": "Vascular supply and applied anatomy of the eye",
+      "n": 18
+     }
+    ]
+   },
+   {
+    "q": "Check the correct statement(s) about facial nerve palsy and the eye:",
+    "options": [
+     "The eye cannot close",
+     "The upper lid droops",
+     "The eye tends to dry",
+     "Tear secretion can fall"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "VII supplies orbicularis oculi and the lacrimal secretomotor fibres. In facial palsy the eye cannot close and dries. The lid does not droop: the levator is CN III.",
+    "notes": [
+     "Orbicularis oculi is paralysed.",
+     "Ptosis comes from CN III or sympathetic loss.",
+     "Poor blinking and closure.",
+     "Lacrimal fibres travel with VII."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-ocular-clinical/21.jpg",
+      "lec": "Vascular supply and applied anatomy of the eye",
+      "n": 21
+     },
+     {
+      "src": "files/slides/anat3-ocular-clinical/22.jpg",
+      "lec": "Vascular supply and applied anatomy of the eye",
+      "n": 22
+     }
+    ]
+   },
+   {
+    "q": "Papilloedema:",
+    "options": [
+     "Is swelling of the optic disc",
+     "Results from raised intracranial pressure",
+     "Is carried by the subarachnoid space of the optic nerve sheath",
+     "Is clouding of the lens"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The optic nerve's meningeal sheath contains CSF, so raised intracranial pressure is transmitted to the optic disc, which swells.",
+    "notes": [
+     "",
+     "",
+     "The sheath continues the meninges.",
+     "That is cataract."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-ocular-clinical/30.jpg",
+      "lec": "Vascular supply and applied anatomy of the eye",
+      "n": 30
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "anat3-sina-final-mock-2",
+  "subject": "anat3",
+  "title": "Sina mock final: neuroanatomy after the midterm",
+  "year": "Practice",
+  "note": "25 new questions on the neuroanatomy lectures after the midterm: blood supply of the CNS, descending and ascending tracts, peripheral nervous system. Check every true statement.",
+  "links": [
+   {
+    "label": "Download the paper (PDF)",
+    "url": "files/anat3/Anatomy3-Sina-Final-Mock-2.pdf"
+   }
+  ],
+  "part": "Final scope: neuroanatomy",
+  "questions": [
+   {
+    "q": "Check the correct statement(s) about the blood supply of the brain:",
+    "options": [
+     "The brain takes 15 to 20% of the cardiac output",
+     "The anterior system comes from the internal carotid arteries",
+     "The posterior system supplies the brainstem, cerebellum and occipital lobe",
+     "Cerebral veins drain directly into the external jugular veins"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The brain is about 2% of body weight but takes 15 to 20% of cardiac output. The carotid system feeds most of the hemispheres, the vertebrobasilar system the brainstem, cerebellum and occipital lobe. Veins drain into the dural sinuses, then the internal jugular veins.",
+    "notes": [
+     "It stores almost no fuel, so flow must be continuous.",
+     "Most of the hemispheres and the eye.",
+     "Vertebrobasilar territory.",
+     "Cerebral veins, dural venous sinuses, then internal jugular veins."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-blood-supply-cns/40.jpg",
+      "lec": "Blood supply of the central nervous system",
+      "n": 40
+     }
+    ]
+   },
+   {
+    "q": "The middle cerebral artery:",
+    "options": [
+     "Is the largest terminal branch of the internal carotid",
+     "Runs in the lateral sulcus",
+     "Gives the lenticulostriate arteries",
+     "Supplies the lower limb area of the motor cortex"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The MCA runs in the Sylvian fissure over the insula and fans out on the lateral surface, with the face, hand and speech areas. Its lenticulostriate branches feed the lentiform nucleus and the internal capsule. The lower limb area is medial, in ACA territory.",
+    "notes": [
+     "",
+     "Then over the insula.",
+     "To the lentiform nucleus and posterior limb of the internal capsule.",
+     "The lower limb area belongs to the anterior cerebral artery."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-blood-supply-cns/17.jpg",
+      "lec": "Blood supply of the central nervous system",
+      "n": 17
+     },
+     {
+      "src": "files/slides/anat3-blood-supply-cns/32.jpg",
+      "lec": "Blood supply of the central nervous system",
+      "n": 32
+     }
+    ]
+   },
+   {
+    "q": "Check the correct statement(s) about the vertebral arteries:",
+    "options": [
+     "They arise from the subclavian arteries",
+     "They climb through the transverse foramina of C6 to C1",
+     "They enter the skull through the foramen magnum",
+     "Each gives the anterior inferior cerebellar artery"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The vertebral arteries leave the subclavians, climb through the transverse foramina of C6 to C1, enter through the foramen magnum, give the PICA and join at the pontomedullary junction to form the basilar artery.",
+    "notes": [
+     "",
+     "",
+     "",
+     "The vertebral gives the PICA. The AICA comes from the basilar."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-blood-supply-cns/21.jpg",
+      "lec": "Blood supply of the central nervous system",
+      "n": 21
+     }
+    ]
+   },
+   {
+    "q": "The posterior inferior cerebellar artery supplies:",
+    "options": [
+     "The inferior cerebellum",
+     "The lateral medulla",
+     "The occipital lobe",
+     "The lentiform nucleus"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "PICA, from the vertebral artery, supplies the inferior cerebellum and the lateral medulla.",
+    "notes": [
+     "",
+     "Hence the lateral medullary syndrome when it is blocked.",
+     "The posterior cerebral artery supplies it.",
+     "Lenticulostriate branches of the MCA."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-blood-supply-cns/37.jpg",
+      "lec": "Blood supply of the central nervous system",
+      "n": 37
+     },
+     {
+      "src": "files/slides/anat3-blood-supply-cns/40.jpg",
+      "lec": "Blood supply of the central nervous system",
+      "n": 40
+     }
+    ]
+   },
+   {
+    "q": "Check the correct statement(s) about the circle of Willis:",
+    "options": [
+     "The anterior communicating artery forms its front",
+     "The posterior communicating artery joins the carotid and vertebrobasilar systems",
+     "It lies at the base of the brain",
+     "The basilar artery divides into the two anterior cerebral arteries"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The circle joins the carotid and vertebrobasilar systems at the base of the brain: anterior cerebrals and anterior communicating in front, internal carotids and posterior communicating on the sides, posterior cerebrals behind.",
+    "notes": [
+     "Short and slender, in front of the chiasm.",
+     "It closes the circle behind.",
+     "",
+     "The basilar divides into the two posterior cerebral arteries."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-blood-supply-cns/20.jpg",
+      "lec": "Blood supply of the central nervous system",
+      "n": 20
+     },
+     {
+      "src": "files/slides/anat3-blood-supply-cns/40.jpg",
+      "lec": "Blood supply of the central nervous system",
+      "n": 40
+     }
+    ]
+   },
+   {
+    "q": "Check the correct statement(s) about the corticospinal tract:",
+    "options": [
+     "It starts mainly in the primary motor cortex, area 4",
+     "It runs in the posterior limb of the internal capsule",
+     "About 90% of its fibres cross in the medulla",
+     "It is multisynaptic"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The corticospinal tract runs from the precentral gyrus through the posterior limb of the internal capsule, the cerebral peduncle and the pons to the pyramid, where about 90% of fibres cross. It is a fast two-neuron pathway.",
+    "notes": [
+     "Precentral gyrus, with Betz cells in layer V.",
+     "Behind the corticobulbar fibres in the genu.",
+     "Forming the lateral corticospinal tract.",
+     "Two neurons, one synapse. The extrapyramidal system is multisynaptic."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-descending-tracts/23.jpg",
+      "lec": "Functional anatomy: the descending tracts",
+      "n": 25
+     },
+     {
+      "src": "files/slides/anat3-descending-tracts/27.jpg",
+      "lec": "Functional anatomy: the descending tracts",
+      "n": 29
+     }
+    ]
+   },
+   {
+    "q": "The corticobulbar tract:",
+    "options": [
+     "Runs through the genu of the internal capsule",
+     "Supplies the motor nuclei of the cranial nerves",
+     "Crosses in a single decussation in the medulla",
+     "Is also called the geniculate tract"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The corticobulbar tract runs through the genu of the internal capsule, hence its name geniculate tract, to the cranial nerve motor nuclei. Its fibres cross gradually through the brainstem.",
+    "notes": [
+     "",
+     "III, IV, VI, V, VII, IX, X, XI.",
+     "They cross gradually, not in one decussation.",
+     ""
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-descending-tracts/31.jpg",
+      "lec": "Functional anatomy: the descending tracts",
+      "n": 33
+     }
+    ]
+   },
+   {
+    "q": "Which extrapyramidal tracts cross the midline?",
+    "options": [
+     "Rubrospinal",
+     "Tectospinal",
+     "Vestibulospinal",
+     "Reticulospinal"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Of the extrapyramidal tracts, only the rubrospinal and tectospinal cross.",
+    "notes": [
+     "From the red nucleus.",
+     "From the superior colliculus.",
+     "Uncrossed.",
+     "Uncrossed."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-descending-tracts/41.jpg",
+      "lec": "Functional anatomy: the descending tracts",
+      "n": 44
+     },
+     {
+      "src": "files/slides/anat3-descending-tracts/44.jpg",
+      "lec": "Functional anatomy: the descending tracts",
+      "n": 47
+     }
+    ]
+   },
+   {
+    "q": "A lesion of the left internal capsule causes:",
+    "options": [
+     "Weakness of the right limbs",
+     "Weakness of the left limbs",
+     "An upper motor neuron lesion",
+     "A lower motor neuron lesion"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The capsule lies above the pyramidal decussation, so the weakness is on the opposite side. Its fibres are upper motor neurons.",
+    "notes": [
+     "Contralateral hemiplegia.",
+     "Same-side weakness comes from a cord lesion below the decussation.",
+     "The pyramidal fibres are central neurons.",
+     "Lower motor neurons are in the ventral horn and brainstem nuclei."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-descending-tracts/27.jpg",
+      "lec": "Functional anatomy: the descending tracts",
+      "n": 29
+     }
+    ]
+   },
+   {
+    "q": "Check the correct statement(s) about the basal ganglia:",
+    "options": [
+     "The striatum is the caudate nucleus and putamen",
+     "The lentiform nucleus is the putamen and globus pallidus",
+     "The substantia nigra lies in the mesencephalon",
+     "The basal ganglia belong to the pyramidal system"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The striatum is caudate plus putamen, the lentiform nucleus putamen plus pallidum. The subthalamic nucleus is diencephalic and the substantia nigra mesencephalic. They run the extrapyramidal motor loop.",
+    "notes": [
+     "Input side of the basal ganglia.",
+     "The internal capsule separates it from the caudate.",
+     "",
+     "They drive the extrapyramidal system."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-descending-tracts/52.jpg",
+      "lec": "Functional anatomy: the descending tracts",
+      "n": 55
+     }
+    ]
+   },
+   {
+    "q": "Check the correct statement(s) about the dorsal column medial lemniscus pathway:",
+    "options": [
+     "It carries fine touch, vibration and conscious proprioception",
+     "Its first neurons ascend on the same side in the dorsal columns",
+     "Its second neurons cross in the medulla as the internal arcuate fibres",
+     "It carries pain and temperature"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The DCML carries fine touch, vibration and conscious proprioception. First neurons rise ipsilaterally to the gracile and cuneate nuclei, second neurons cross as internal arcuate fibres and rise as the medial lemniscus to the VPL thalamus.",
+    "notes": [
+     "",
+     "Fasciculus gracilis and cuneatus.",
+     "Then the medial lemniscus.",
+     "That is the lateral spinothalamic tract."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-ascending-tracts/09.jpg",
+      "lec": "Functional anatomy: the ascending tracts",
+      "n": 10
+     }
+    ]
+   },
+   {
+    "q": "The lateral spinothalamic tract:",
+    "options": [
+     "Carries pain and temperature",
+     "Crosses at the level of entry in the anterior white commissure",
+     "Has its first synapse in the substantia gelatinosa",
+     "Ends in the cerebellum"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pain and temperature fibres synapse in the dorsal horn, substantia gelatinosa, and the second neuron crosses straight away in the anterior white commissure before rising to the VPL thalamus.",
+    "notes": [
+     "",
+     "So a cord lesion gives contralateral pain loss.",
+     "In the dorsal horn.",
+     "It ends in the thalamus, then cortex."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-ascending-tracts/11.jpg",
+      "lec": "Functional anatomy: the ascending tracts",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "q": "The fasciculus gracilis:",
+    "options": [
+     "Carries the lower limb and lower trunk",
+     "Lies medial to the fasciculus cuneatus",
+     "Ends in the nucleus gracilis of the medulla",
+     "Carries the upper limb"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The gracilis, Goll, carries T6 and below and lies medially. The cuneatus, Burdach, carries the upper limb and lies laterally.",
+    "notes": [
+     "",
+     "",
+     "",
+     "That is the cuneatus."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-ascending-tracts/09.jpg",
+      "lec": "Functional anatomy: the ascending tracts",
+      "n": 10
+     },
+     {
+      "src": "files/slides/anat3-ascending-tracts/36.jpg",
+      "lec": "Functional anatomy: the ascending tracts",
+      "n": 37
+     }
+    ]
+   },
+   {
+    "q": "Check the correct statement(s) about the spinocerebellar tracts:",
+    "options": [
+     "They carry unconscious proprioception",
+     "They end in the cerebellum of the same side",
+     "The posterior spinocerebellar tract arises from Clarke's column",
+     "They relay in the thalamus"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Spinocerebellar tracts carry unconscious proprioception to the cerebellum of the same side. The posterior tract arises from Clarke's column, T1 to L2, and enters by the inferior peduncle.",
+    "notes": [
+     "Used for coordination.",
+     "Even the anterior tract, which crosses twice.",
+     "T1 to L2.",
+     "They go to the cerebellum, not the thalamus."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-ascending-tracts/07.jpg",
+      "lec": "Functional anatomy: the ascending tracts",
+      "n": 8
+     },
+     {
+      "src": "files/slides/anat3-ascending-tracts/14.jpg",
+      "lec": "Functional anatomy: the ascending tracts",
+      "n": 15
+     }
+    ]
+   },
+   {
+    "q": "The third-order neuron of the conscious sensory pathways:",
+    "options": [
+     "Lies in the ventral posterolateral nucleus of the thalamus",
+     "Projects through the internal capsule",
+     "Ends in the postcentral gyrus",
+     "Lies in the dorsal root ganglion"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Conscious pathways use three neurons: dorsal root ganglion, cord or medulla, then VPL thalamus to the postcentral gyrus through the internal capsule.",
+    "notes": [
+     "VPL.",
+     "Posterior limb.",
+     "Primary somatosensory cortex.",
+     "That is the first-order neuron."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-ascending-tracts/09.jpg",
+      "lec": "Functional anatomy: the ascending tracts",
+      "n": 10
+     },
+     {
+      "src": "files/slides/anat3-ascending-tracts/11.jpg",
+      "lec": "Functional anatomy: the ascending tracts",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "q": "Check the correct statement(s) about the spinal nerves:",
+    "options": [
+     "There are 31 pairs",
+     "There are 8 cervical pairs",
+     "The dorsal root carries motor fibres",
+     "The thoracic nerves form no plexus"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "31 pairs: 8 cervical, 12 thoracic, 5 lumbar, 5 sacral, 1 coccygeal. Sensory fibres enter by the dorsal root and motor fibres leave by the ventral root. T1 to T12 run between the ribs and form no plexus.",
+    "notes": [
+     "",
+     "Though only 7 cervical vertebrae.",
+     "Dorsal root: sensory. Ventral root: motor.",
+     "Intercostal nerves."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-pns/26.jpg",
+      "lec": "Anatomy of the peripheral nervous system",
+      "n": 26
+     }
+    ]
+   },
+   {
+    "q": "Which cranial nerves carry parasympathetic fibres?",
+    "options": [
+     "III",
+     "VII",
+     "IX",
+     "X",
+     "V"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Parasympathetic fibres travel in III, VII, IX and X. The trigeminal carries none of its own, though its branches carry them along.",
+    "notes": [
+     "Pupil constriction.",
+     "Lacrimal and salivary glands.",
+     "Parotid.",
+     "Thoracic and abdominal organs.",
+     "It only distributes fibres from other nerves."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-pns/02.jpg",
+      "lec": "Anatomy of the peripheral nervous system",
+      "n": 2
+     },
+     {
+      "src": "files/slides/anat3-pns/44.jpg",
+      "lec": "Anatomy of the peripheral nervous system",
+      "n": 44
+     }
+    ]
+   },
+   {
+    "q": "Check the correct statement(s) about the trigeminal nerve:",
+    "options": [
+     "It is the largest cranial nerve",
+     "Its ganglion lies in Meckel's cave",
+     "The mandibular division leaves through the foramen ovale",
+     "The maxillary division leaves through the superior orbital fissure"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "V is the largest cranial nerve. Its sensory ganglion sits in Meckel's cave. V1 leaves through the superior orbital fissure, V2 the foramen rotundum, V3 the foramen ovale.",
+    "notes": [
+     "Main sensory nerve of the face.",
+     "Gasserian ganglion.",
+     "With the motor root.",
+     "V2 uses the foramen rotundum. V1 uses the superior orbital fissure."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-pns/20.jpg",
+      "lec": "Anatomy of the peripheral nervous system",
+      "n": 20
+     }
+    ]
+   },
+   {
+    "q": "A stroke damaging the corticobulbar fibres to one facial nucleus:",
+    "options": [
+     "Spares the forehead",
+     "Weakens the lower face on the opposite side",
+     "Weakens the whole half-face like Bell's palsy",
+     "Weakens the lower face on the same side"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The upper face gets input from both hemispheres, the lower face only from the opposite one. A central lesion spares the forehead and weakens the opposite lower face. A nerve lesion such as Bell's palsy weakens the whole half-face.",
+    "notes": [
+     "Bilateral cortical input.",
+     "Contralateral input only.",
+     "That is a peripheral nerve lesion.",
+     "Corticobulbar fibres to the lower face are crossed."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-pns/21.jpg",
+      "lec": "Anatomy of the peripheral nervous system",
+      "n": 21
+     }
+    ]
+   },
+   {
+    "q": "Check the correct statement(s) about the plexuses:",
+    "options": [
+     "The brachial plexus comes from the ventral rami of C5 to T1",
+     "The phrenic nerve comes mainly from C4",
+     "The femoral nerve belongs to the lumbar plexus",
+     "The sciatic nerve belongs to the brachial plexus"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Brachial plexus C5 to T1 for the upper limb. Phrenic C3 to C5, mainly C4, from the cervical plexus. Femoral from the lumbar plexus. The sciatic belongs to the sacral plexus.",
+    "notes": [
+     "Radial, axillary, ulnar, median.",
+     "Crosses the anterior scalene to the diaphragm.",
+     "Gives the saphenous nerve.",
+     "Sacral plexus."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-pns/28.jpg",
+      "lec": "Anatomy of the peripheral nervous system",
+      "n": 28
+     }
+    ]
+   },
+   {
+    "q": "A lesion of the right optic tract causes:",
+    "options": [
+     "Left homonymous hemianopia",
+     "Loss of the left visual field of both eyes",
+     "Blindness of the right eye",
+     "Bitemporal hemianopia"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The right optic tract carries the left visual field of both eyes, so its lesion gives a left homonymous hemianopia.",
+    "notes": [
+     "Contralateral homonymous hemianopia.",
+     "The same thing put another way.",
+     "That is a right optic nerve lesion.",
+     "That is a chiasm lesion."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-pns/15.jpg",
+      "lec": "Anatomy of the peripheral nervous system",
+      "n": 15
+     },
+     {
+      "src": "files/slides/anat3-pns/17.jpg",
+      "lec": "Anatomy of the peripheral nervous system",
+      "n": 17
+     }
+    ]
+   },
+   {
+    "q": "Check the correct statement(s) about the facial nerve:",
+    "options": [
+     "It enters the internal auditory canal with CN VIII",
+     "It exits the skull through the stylomastoid foramen",
+     "It divides into its terminal branches in the parotid gland",
+     "Its five terminal branches are sensory"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "VII enters the internal acoustic meatus with VIII, crosses the temporal bone, leaves by the stylomastoid foramen and divides in the parotid into five motor branches.",
+    "notes": [
+     "",
+     "",
+     "The parotid plexus.",
+     "Temporal, zygomatic, buccal, marginal mandibular and cervical are motor."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-pns/22.jpg",
+      "lec": "Anatomy of the peripheral nervous system",
+      "n": 22
+     }
+    ]
+   },
+   {
+    "q": "The anterior cerebral artery supplies:",
+    "options": [
+     "The medial surface of the frontal and parietal lobes",
+     "The motor and sensory cortex of the lower limb",
+     "The occipital lobe",
+     "The speech areas of the lateral surface"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The ACA runs over the corpus callosum and supplies the medial hemisphere, including the lower limb motor and sensory areas. The lateral surface with the speech areas is MCA territory, the occipital lobe PCA territory.",
+    "notes": [
+     "Paracentral lobule, precuneus.",
+     "Hence leg-dominant weakness in ACA stroke.",
+     "Posterior cerebral artery.",
+     "Middle cerebral artery."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-blood-supply-cns/14.jpg",
+      "lec": "Blood supply of the central nervous system",
+      "n": 14
+     },
+     {
+      "src": "files/slides/anat3-blood-supply-cns/40.jpg",
+      "lec": "Blood supply of the central nervous system",
+      "n": 40
+     }
+    ]
+   },
+   {
+    "q": "Upper motor neurons of the pyramidal system:",
+    "options": [
+     "Are pyramidal cells of the motor cortex",
+     "Include Betz cells of layer V",
+     "Lie in the ventral horn of the spinal cord",
+     "Synapse on lower motor neurons"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The upper motor neuron is the cortical pyramidal cell, including the large Betz cells of layer V. It synapses on the lower motor neuron in the ventral horn or a brainstem motor nucleus.",
+    "notes": [
+     "",
+     "Origin of the pyramidal tract.",
+     "That is the lower motor neuron.",
+     ""
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-descending-tracts/26.jpg",
+      "lec": "Functional anatomy: the descending tracts",
+      "n": 28
+     }
+    ]
+   },
+   {
+    "q": "Which sensations travel in cranial nerves rather than spinal tracts?",
+    "options": [
+     "Vision",
+     "Hearing",
+     "Taste",
+     "Vibration of the lower limb"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Special senses travel in cranial nerves. Vibration from the body uses the dorsal columns.",
+    "notes": [
+     "CN II.",
+     "CN VIII.",
+     "VII, IX and X.",
+     "Dorsal column, fasciculus gracilis."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-ascending-tracts/04.jpg",
+      "lec": "Functional anatomy: the ascending tracts",
+      "n": 5
      }
     ]
    }
@@ -6217,13 +7834,19 @@ SINA.papers = [
      "The lacrimal bone, the orbital plate of the ethmoid and the greater wing of the sphenoid bone"
     ],
     "answer": 1,
-    "why": "Lateral wall = zygomatic + greater wing of the sphenoid; it is the strongest wall.",
+    "why": "Lateral wall = zygomatic + greater wing of the sphenoid. It is the strongest wall.",
     "slides": [
      {
       "src": "files/slides/anat3-facial-muscles/38.jpg",
       "lec": "Muscles of the facio-maxillary region",
       "n": 38
      }
+    ],
+    "notes": [
+     "The maxilla forms the floor.",
+     "",
+     "The lesser wing is in the roof.",
+     "These form the medial wall, except the greater wing."
     ]
    },
    {
@@ -6235,13 +7858,19 @@ SINA.papers = [
      "Gives insertion to the temporalis muscle"
     ],
     "answer": 2,
-    "why": "It has four articulations and no sinus; temporalis inserts on the coronoid process.",
+    "why": "It has four articulations and no sinus. Temporalis inserts on the coronoid process.",
     "slides": [
      {
       "src": "files/slides/anat3-face-osteology/09.jpg",
       "lec": "Osteology of the face",
       "n": 9
      }
+    ],
+    "notes": [
+     "It has no sinus.",
+     "It forms the lateral wall.",
+     "",
+     "The temporalis inserts on the coronoid process."
     ]
    },
    {
@@ -6253,13 +7882,19 @@ SINA.papers = [
      "The optic canal lies between the greater and the lesser wings"
     ],
     "answer": 2,
-    "why": "Rotundum is in the greater wing; the superior orbital fissure (not the optic canal) lies between the wings; spinosum = middle meningeal artery.",
+    "why": "Rotundum is in the greater wing. The superior orbital fissure (not the optic canal) lies between the wings. Spinosum = middle meningeal artery.",
     "slides": [
      {
       "src": "files/slides/anat3-pharynx/09.jpg",
       "lec": "Anatomy of the pharynx",
       "n": 9
      }
+    ],
+    "notes": [
+     "Foramen spinosum: middle meningeal artery. V3 uses the foramen ovale.",
+     "It is in the greater wing.",
+     "",
+     "The optic canal is in the lesser wing."
     ]
    },
    {
@@ -6271,7 +7906,13 @@ SINA.papers = [
      "Overlies the posterior branch of the superficial temporal artery"
     ],
     "answer": 2,
-    "why": "Thinnest point, over the anterior branch of the middle meningeal artery."
+    "why": "Thinnest point, over the anterior branch of the middle meningeal artery.",
+    "notes": [
+     "That describes the asterion region.",
+     "It is the thinnest part.",
+     "",
+     "It overlies the anterior branch of the middle meningeal artery."
+    ]
    },
    {
     "q": "In the maxilla:",
@@ -6282,7 +7923,13 @@ SINA.papers = [
      "The infraorbital foramen, just below the orbital margin, transmits the mental nerve and vessels"
     ],
     "answer": 0,
-    "why": "Infraorbital foramen = infraorbital nerve; the orbital surface (not the alveolar process) forms the orbital floor; the maxilla is facial."
+    "why": "Infraorbital foramen = infraorbital nerve. The orbital surface (not the alveolar process) forms the orbital floor. The maxilla is facial.",
+    "notes": [
+     "",
+     "It is a facial bone.",
+     "The orbital surface forms the floor. The alveolar process holds teeth.",
+     "It transmits the infraorbital nerve. The mental foramen is on the mandible."
+    ]
    },
    {
     "q": "The bony nasal septum is formed by:",
@@ -6300,6 +7947,12 @@ SINA.papers = [
       "lec": "Anatomy of the nasal cavity",
       "n": 13
      }
+    ],
+    "notes": [
+     "The vomer also contributes.",
+     "The ethmoid plate is a main part.",
+     "The concha is on the lateral wall.",
+     ""
     ]
    },
    {
@@ -6311,13 +7964,19 @@ SINA.papers = [
      "The frontal sinus"
     ],
     "answer": 1,
-    "why": "Superior meatus = posterior ethmoidal cells. Maxillary and frontal = middle meatus; sphenoid = spheno-ethmoidal recess.",
+    "why": "Superior meatus = posterior ethmoidal cells. Maxillary and frontal = middle meatus. Sphenoid = spheno-ethmoidal recess.",
     "slides": [
      {
       "src": "files/slides/anat3-sinuses/24.jpg",
       "lec": "Nose and paranasal sinuses",
       "n": 24
      }
+    ],
+    "notes": [
+     "Spheno-ethmoidal recess.",
+     "",
+     "Middle meatus.",
+     "Middle meatus."
     ]
    },
    {
@@ -6329,13 +7988,19 @@ SINA.papers = [
      "Its ostium opens in the inferior meatus, below the inferior nasal concha"
     ],
     "answer": 1,
-    "why": "Largest sinus; floor = alveolar process; ostium in the middle meatus; V2.",
+    "why": "Largest sinus. Floor = alveolar process. Ostium in the middle meatus. V2.",
     "slides": [
      {
       "src": "files/slides/anat3-facial-muscles/40.jpg",
       "lec": "Muscles of the facio-maxillary region",
       "n": 40
      }
+    ],
+    "notes": [
+     "The maxillary nerve supplies it.",
+     "",
+     "It is the largest.",
+     "It opens in the middle meatus."
     ]
    },
    {
@@ -6347,13 +8012,19 @@ SINA.papers = [
      "The foramen caecum is located on its ventral surface"
     ],
     "answer": 1,
-    "why": "Genioglossus protrudes; foramen caecum is at the apex of the sulcus terminalis on the dorsum; vallate papillae are just in front of the sulcus.",
+    "why": "Genioglossus protrudes. Foramen caecum is at the apex of the sulcus terminalis on the dorsum. Vallate papillae are just in front of the sulcus.",
     "slides": [
      {
       "src": "files/slides/anat3-oral-cavity/15.jpg",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 15
      }
+    ],
+    "notes": [
+     "Genioglossus protrudes it.",
+     "",
+     "The vallate papillae lie in front of the sulcus.",
+     "It is on the dorsum, at the apex of the sulcus."
     ]
    },
    {
@@ -6365,13 +8036,19 @@ SINA.papers = [
      "The parotid duct opens opposite the lower second molar"
     ],
     "answer": 0,
-    "why": "Parotid duct: upper second molar; sublingual: mostly mucous; parotid secretomotor = IX via the otic ganglion.",
+    "why": "Parotid duct: upper second molar. Sublingual: mostly mucous. Parotid secretomotor = IX via the otic ganglion.",
     "slides": [
      {
       "src": "files/slides/anat3-oral-cavity/06.jpg",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 6
      }
+    ],
+    "notes": [
+     "",
+     "IX through the otic ganglion supplies it.",
+     "It is mixed, mainly mucous.",
+     "Opposite the upper second molar."
     ]
    },
    {
@@ -6390,6 +8067,12 @@ SINA.papers = [
       "lec": "Muscles of the facio-maxillary region",
       "n": 3
      }
+    ],
+    "notes": [
+     "",
+     "Into skin, not bone.",
+     "A muscle of mastication.",
+     "The facial nerve supplies them."
     ]
    },
    {
@@ -6408,6 +8091,12 @@ SINA.papers = [
       "lec": "Anatomy of the pharynx",
       "n": 20
      }
+    ],
+    "notes": [
+     "",
+     "A muscle of facial expression.",
+     "The parotid duct pierces it.",
+     "The facial nerve, buccal branch. The buccal nerve of V3 is sensory."
     ]
    },
    {
@@ -6419,13 +8108,19 @@ SINA.papers = [
      "Is supplied by the facial nerve"
     ],
     "answer": 2,
-    "why": "It inserts on the neck, capsule and disc and starts opening of the mouth; V3.",
+    "why": "It inserts on the neck, capsule and disc and starts opening of the mouth. V3.",
     "slides": [
      {
       "src": "files/slides/anat3-facial-muscles/41.jpg",
       "lec": "Muscles of the facio-maxillary region",
       "n": 41
      }
+    ],
+    "notes": [
+     "The temporalis, masseter and medial pterygoid elevate.",
+     "That is the medial pterygoid.",
+     "",
+     "The mandibular nerve supplies it."
     ]
    },
    {
@@ -6444,6 +8139,12 @@ SINA.papers = [
       "lec": "Muscles of the facio-maxillary region",
       "n": 34
      }
+    ],
+    "notes": [
+     "It is usually anterior.",
+     "Covered by fibrocartilage.",
+     "It is synovial.",
+     ""
     ]
    },
    {
@@ -6455,13 +8156,19 @@ SINA.papers = [
      "The facial artery ends as the angular artery"
     ],
     "answer": 3,
-    "why": "Lingual = ECA; the middle meningeal (a branch of the maxillary) uses the spinosum; terminal branches = superficial temporal + maxillary.",
+    "why": "Lingual = ECA. The middle meningeal (a branch of the maxillary) uses the spinosum. Terminal branches = superficial temporal + maxillary.",
     "slides": [
      {
       "src": "files/slides/anat3-blood-supply/22.jpg",
       "lec": "Blood supply of the facio-maxillary",
       "n": 22
      }
+    ],
+    "notes": [
+     "External carotid.",
+     "It enters the infratemporal fossa, the middle meningeal uses the spinosum.",
+     "Its terminal branches are the maxillary and superficial temporal.",
+     ""
     ]
    },
    {
@@ -6473,13 +8180,19 @@ SINA.papers = [
      "The angular vein is formed by the union of the supratrochlear and supraorbital veins"
     ],
     "answer": 3,
-    "why": "Retromandibular = superficial temporal + maxillary; EJV drains into the subclavian; facial vein ↔ ophthalmic veins ↔ cavernous sinus.",
+    "why": "Retromandibular = superficial temporal + maxillary. EJV drains into the subclavian. Facial vein ↔ ophthalmic veins ↔ cavernous sinus.",
     "slides": [
      {
       "src": "files/slides/anat3-blood-supply/34.jpg",
       "lec": "Blood supply of the facio-maxillary",
       "n": 34
      }
+    ],
+    "notes": [
+     "It connects through the ophthalmic veins.",
+     "It is formed by the superficial temporal and maxillary veins.",
+     "It drains into the subclavian.",
+     ""
     ]
    },
    {
@@ -6491,13 +8204,19 @@ SINA.papers = [
      "The submental nodes"
     ],
     "answer": 3,
-    "why": "Upper face → preauricular; cheek/upper lip → submandibular; lower lip/chin → submental.",
+    "why": "Upper face → preauricular. Cheek/upper lip → submandibular. Lower lip/chin → submental.",
     "slides": [
      {
       "src": "files/slides/anat3-blood-supply/46.jpg",
       "lec": "Blood supply of the facio-maxillary",
       "n": 46
      }
+    ],
+    "notes": [
+     "Upper face, scalp.",
+     "Back of the scalp.",
+     "Upper lip and lateral lower lip.",
+     ""
     ]
    },
    {
@@ -6509,13 +8228,19 @@ SINA.papers = [
      "The tarsal plates are made of hyaline cartilage"
     ],
     "answer": 0,
-    "why": "Tarsi = dense connective tissue; Zeis = sebaceous (Moll = sweat); levator = CN III.",
+    "why": "Tarsi = dense connective tissue. Zeis = sebaceous (Moll = sweat). Levator = CN III.",
     "slides": [
      {
       "src": "files/slides/anat3-orbital-appendages/09.jpg",
       "lec": "Anatomy of the orbital appendages",
       "n": 9
      }
+    ],
+    "notes": [
+     "",
+     "Oculomotor nerve.",
+     "Modified sebaceous glands.",
+     "Dense connective tissue."
     ]
    },
    {
@@ -6527,13 +8252,19 @@ SINA.papers = [
      "Is located in the inferomedial part of the orbit, close to the lacrimal sac"
     ],
     "answer": 1,
-    "why": "Superolateral, in the lacrimal fossa of the frontal bone; ducts into the superior fornix; lacrimal artery (ophthalmic).",
+    "why": "Superolateral, in the lacrimal fossa of the frontal bone. Ducts into the superior fornix. Lacrimal artery (ophthalmic).",
     "slides": [
      {
       "src": "files/slides/anat3-orbital-appendages/25.jpg",
       "lec": "Anatomy of the orbital appendages",
       "n": 25
      }
+    ],
+    "notes": [
+     "The lacrimal artery, from the ophthalmic.",
+     "",
+     "Into the superior fornix.",
+     "Superolateral."
     ]
    },
    {
@@ -6545,13 +8276,19 @@ SINA.papers = [
      "The ciliary processes"
     ],
     "answer": 3,
-    "why": "Ciliary processes secrete; trabecular meshwork / Schlemm's canal drain.",
+    "why": "Ciliary processes secrete. Trabecular meshwork / Schlemm's canal drain.",
     "slides": [
      {
       "src": "files/slides/anat3-eyeball-1/15.jpg",
       "lec": "Anatomy of the eyeball I",
       "n": 15
      }
+    ],
+    "notes": [
+     "Not secretory.",
+     "Vascular layer.",
+     "Avascular.",
+     ""
     ]
    },
    {
@@ -6563,13 +8300,19 @@ SINA.papers = [
      "Rods are responsible for colour vision"
     ],
     "answer": 1,
-    "why": "Optic disc = blind spot; cones give colour; only ganglion cells fire action potentials.",
+    "why": "Optic disc = blind spot. Cones give colour. Only ganglion cells fire action potentials.",
     "slides": [
      {
       "src": "files/slides/anat3-ocular-muscles/23.jpg",
       "lec": "Anatomy of the eyeball II:",
       "n": 23
      }
+    ],
+    "notes": [
+     "No photoreceptors there.",
+     "",
+     "Graded potentials.",
+     "Cones give colour."
     ]
    },
    {
@@ -6581,13 +8324,19 @@ SINA.papers = [
      "Arises from the anterior part of the floor of the orbit"
     ],
     "answer": 2,
-    "why": "CN IV; from the body of the sphenoid; depresses, abducts, intorts. The inferior oblique arises from the floor.",
+    "why": "CN IV. From the body of the sphenoid. Depresses, abducts, intorts. The inferior oblique arises from the floor.",
     "slides": [
      {
       "src": "files/slides/anat3-orbit/30.jpg",
       "lec": "The orbit: osteology and myology",
       "n": 30
      }
+    ],
+    "notes": [
+     "The trochlear nerve.",
+     "It depresses.",
+     "",
+     "From the sphenoid body above the annulus."
     ]
    },
    {
@@ -6599,13 +8348,19 @@ SINA.papers = [
      "Normal, with ptosis of the right eyelid"
     ],
     "answer": 2,
-    "why": "Unopposed lateral rectus (VI) and superior oblique (IV); levator and sphincter pupillae lost.",
+    "why": "Unopposed lateral rectus (VI) and superior oblique (IV). Levator and sphincter pupillae lost.",
     "slides": [
      {
       "src": "files/slides/anat3-ocular-clinical/47.jpg",
       "lec": "Vascular supply and applied anatomy",
       "n": 47
      }
+    ],
+    "notes": [
+     "Abducens palsy.",
+     "Not CN III.",
+     "",
+     "The ptosis is on the same side."
     ]
    },
    {
@@ -6624,6 +8379,12 @@ SINA.papers = [
       "lec": "Motor and sensory innervation of the",
       "n": 33
      }
+    ],
+    "notes": [
+     "",
+     "Facial nerve is not in this reflex.",
+     "Optic is afferent only.",
+     "Afferent of the corneal reflex."
     ]
    }
   ],
@@ -6651,7 +8412,13 @@ SINA.papers = [
      "The cribriform plate of the ethmoid bone"
     ],
     "answer": 1,
-    "why": "Roof = frontal + lesser wing; cribriform plate is the roof of the nose."
+    "why": "Roof = frontal + lesser wing. Cribriform plate is the roof of the nose.",
+    "notes": [
+     "Those form the lateral wall and floor.",
+     "",
+     "The floor.",
+     "Part of the anterior cranial fossa floor."
+    ]
    },
    {
     "q": "Regarding the ethmoid bone:",
@@ -6662,13 +8429,19 @@ SINA.papers = [
      "The crista galli gives attachment to the falx cerebri"
     ],
     "answer": 3,
-    "why": "The inferior concha is an independent bone; the cribriform plate carries CN I; the ethmoid is counted as a cranial bone.",
+    "why": "The inferior concha is an independent bone. The cribriform plate carries CN I. The ethmoid is counted as a cranial bone.",
     "slides": [
      {
       "src": "files/slides/anat3-nasal-cavity/16.jpg",
       "lec": "Anatomy of the nasal cavity",
       "n": 16
      }
+    ],
+    "notes": [
+     "A separate bone.",
+     "The optic nerve uses the optic canal.",
+     "It is also cranial.",
+     ""
     ]
    },
    {
@@ -6680,13 +8453,19 @@ SINA.papers = [
      "Its petrous part separates the anterior and middle cranial fossae"
     ],
     "answer": 2,
-    "why": "Petrous part separates middle and posterior fossae; mastoid is behind the meatus; styloid = styloglossus, stylohyoid, stylopharyngeus.",
+    "why": "Petrous part separates middle and posterior fossae. Mastoid is behind the meatus. Styloid = styloglossus, stylohyoid, stylopharyngeus.",
     "slides": [
      {
-      "src": "files/slides/anat3-pns/20.jpg",
+      "src": "files/slides/anat3-pns/22.jpg",
       "lec": "Anatomy of the peripheral nervous system",
-      "n": 20
+      "n": 22
      }
+    ],
+    "notes": [
+     "It lies behind the meatus.",
+     "Styloid muscles attach there, the masseter on the zygomatic arch.",
+     "",
+     "It separates the middle and posterior fossae."
     ]
    },
    {
@@ -6698,7 +8477,13 @@ SINA.papers = [
      "The jugular foramen"
     ],
     "answer": 3,
-    "why": "Posterior fossa: internal acoustic meatus, jugular foramen, hypoglossal canal, foramen magnum."
+    "why": "Posterior fossa: internal acoustic meatus, jugular foramen, hypoglossal canal, foramen magnum.",
+    "notes": [
+     "Middle fossa or orbit.",
+     "Middle fossa.",
+     "Middle fossa.",
+     ""
+    ]
    },
    {
     "q": "In the Mandible:",
@@ -6709,13 +8494,19 @@ SINA.papers = [
      "The condylar process lies in front of the mandibular notch"
     ],
     "answer": 0,
-    "why": "Mental foramen: outer body below the premolars; condyle is behind the notch; submandibular fossa is below the line.",
+    "why": "Mental foramen: outer body below the premolars. Condyle is behind the notch. Submandibular fossa is below the line.",
     "slides": [
      {
       "src": "files/slides/anat3-facial-muscles/42.jpg",
       "lec": "Muscles of the facio-maxillary region",
       "n": 42
      }
+    ],
+    "notes": [
+     "",
+     "It lies below the mylohyoid line.",
+     "On the outer surface of the body.",
+     "It lies behind the notch."
     ]
    },
    {
@@ -6734,6 +8525,12 @@ SINA.papers = [
       "lec": "Osteology of the face",
       "n": 21
      }
+    ],
+    "notes": [
+     "",
+     "No frontal part.",
+     "Two bones.",
+     "The maxilla does not join the arch."
     ]
    },
    {
@@ -6745,13 +8542,19 @@ SINA.papers = [
      "The sphenoid sinus opens in the middle meatus, beside the maxillary ostium"
     ],
     "answer": 1,
-    "why": "The inferior concha is independent; the superior meatus is under the superior concha; the sphenoid opens in the spheno-ethmoidal recess.",
+    "why": "The inferior concha is independent. The superior meatus is under the superior concha. The sphenoid opens in the spheno-ethmoidal recess.",
     "slides": [
      {
       "src": "files/slides/anat3-nasal-cavity/35.jpg",
       "lec": "Anatomy of the nasal cavity",
       "n": 35
      }
+    ],
+    "notes": [
+     "A separate bone.",
+     "",
+     "It lies between the superior and middle turbinates, so above the middle one.",
+     "It opens in the spheno-ethmoidal recess."
     ]
    },
    {
@@ -6763,13 +8566,19 @@ SINA.papers = [
      "It drains in the middle meatus"
     ],
     "answer": 0,
-    "why": "It lies in the body; above it: hypophyseal fossa and optic chiasma; laterally: cavernous sinus.",
+    "why": "It lies in the body. Above it: hypophyseal fossa and optic chiasma. Laterally: cavernous sinus.",
     "slides": [
      {
       "src": "files/slides/anat3-sinuses/22.jpg",
       "lec": "Nose and paranasal sinuses",
       "n": 22
      }
+    ],
+    "notes": [
+     "",
+     "It is in the body.",
+     "Usually off the midline.",
+     "Spheno-ethmoidal recess."
     ]
    },
    {
@@ -6781,13 +8590,19 @@ SINA.papers = [
      "Receives the opening of the parotid duct opposite the lower second molar tooth"
     ],
     "answer": 2,
-    "why": "Floor = mylohyoid; ends at the oropharyngeal isthmus; parotid duct opens into the vestibule.",
+    "why": "Floor = mylohyoid. Ends at the oropharyngeal isthmus. Parotid duct opens into the vestibule.",
     "slides": [
      {
       "src": "files/slides/anat3-oral-cavity/03.jpg",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 3
      }
+    ],
+    "notes": [
+     "Ends at the oropharyngeal isthmus.",
+     "The mylohyoid forms the floor.",
+     "",
+     "The upper second molar."
     ]
    },
    {
@@ -6799,13 +8614,19 @@ SINA.papers = [
      "The glossopharyngeal nerve"
     ],
     "answer": 1,
-    "why": "The lingual nerve carries general sensation; taste travels in the chorda tympani that runs with it.",
+    "why": "The lingual nerve carries general sensation. Taste travels in the chorda tympani that runs with it.",
     "slides": [
      {
       "src": "files/slides/anat3-oral-cavity/15.jpg",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 15
      }
+    ],
+    "notes": [
+     "General sensation.",
+     "",
+     "Motor.",
+     "Posterior third."
     ]
    },
    {
@@ -6817,13 +8638,19 @@ SINA.papers = [
      "The levator veli palatini is supplied by the mandibular nerve"
     ],
     "answer": 1,
-    "why": "Tensor = V3; all other palatine muscles = pharyngeal plexus; hard palate = maxilla + palatine.",
+    "why": "Tensor = V3. All other palatine muscles = pharyngeal plexus. Hard palate = maxilla + palatine.",
     "slides": [
      {
       "src": "files/slides/anat3-oral-cavity/22.jpg",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 22
      }
+    ],
+    "notes": [
+     "Maxilla and palatine.",
+     "",
+     "The mandibular nerve supplies it.",
+     "The pharyngeal plexus supplies it."
     ]
    },
    {
@@ -6835,13 +8662,19 @@ SINA.papers = [
      "Is crossed by the facial nerve within its substance"
     ],
     "answer": 3,
-    "why": "Purely serous, the largest; its duct crosses the masseter and pierces the buccinator.",
+    "why": "Purely serous, the largest. Its duct crosses the masseter and pierces the buccinator.",
     "slides": [
      {
       "src": "files/slides/anat3-blood-supply/15.jpg",
       "lec": "Blood supply of the facio-maxillary",
       "n": 15
      }
+    ],
+    "notes": [
+     "Opposite the upper second molar.",
+     "Purely serous.",
+     "The largest.",
+     ""
     ]
    },
    {
@@ -6853,13 +8686,19 @@ SINA.papers = [
      "Its palpebral part closes the eyelids gently, as in blinking"
     ],
     "answer": 3,
-    "why": "Palpebral = gentle, involuntary; orbital = forceful, voluntary; VII. Levator raises the lid.",
+    "why": "Palpebral = gentle, involuntary. Orbital = forceful, voluntary. VII. Levator raises the lid.",
     "slides": [
      {
       "src": "files/slides/anat3-facial-muscles/16.jpg",
       "lec": "Muscles of the facio-maxillary region",
       "n": 16
      }
+    ],
+    "notes": [
+     "Facial nerve.",
+     "The levator does.",
+     "That is the orbital part.",
+     ""
     ]
    },
    {
@@ -6871,13 +8710,19 @@ SINA.papers = [
      "Depresses the mandible"
     ],
     "answer": 2,
-    "why": "Inserts on the angle and lateral ramus; elevates; V3.",
+    "why": "Inserts on the angle and lateral ramus. Elevates. V3.",
     "slides": [
      {
       "src": "files/slides/anat3-facial-muscles/42.jpg",
       "lec": "Muscles of the facio-maxillary region",
       "n": 42
      }
+    ],
+    "notes": [
+     "Mandibular nerve.",
+     "The ramus and angle.",
+     "",
+     "It elevates."
     ]
    },
    {
@@ -6889,13 +8734,19 @@ SINA.papers = [
      "The medial pterygoid muscle"
     ],
     "answer": 1,
-    "why": "The lateral pterygoid pulls the condyle and disc forward; the other three elevate.",
+    "why": "The lateral pterygoid pulls the condyle and disc forward. The other three elevate.",
     "slides": [
      {
       "src": "files/slides/anat3-facial-muscles/41.jpg",
       "lec": "Muscles of the facio-maxillary region",
       "n": 41
      }
+    ],
+    "notes": [
+     "Elevates.",
+     "",
+     "Retracts.",
+     "Elevates."
     ]
    },
    {
@@ -6907,13 +8758,19 @@ SINA.papers = [
      "Terminates in the parotid gland behind the neck of the mandible"
     ],
     "answer": 3,
-    "why": "Bifurcation at the upper border of the thyroid cartilage (C3-C4); anteromedial at origin; ophthalmic = ICA.",
+    "why": "Bifurcation at the upper border of the thyroid cartilage (C3-C4). Anteromedial at origin. Ophthalmic = ICA.",
     "slides": [
      {
       "src": "files/slides/anat3-blood-supply/30.jpg",
       "lec": "Blood supply of the facio-maxillary",
       "n": 30
      }
+    ],
+    "notes": [
+     "Internal carotid.",
+     "Anteromedial at its origin.",
+     "Upper border of the thyroid cartilage.",
+     ""
     ]
    },
    {
@@ -6925,7 +8782,13 @@ SINA.papers = [
      "Enters the skull through the foramen ovale with the mandibular nerve"
     ],
     "answer": 2,
-    "why": "Branch of the maxillary; enters by the foramen spinosum."
+    "why": "Branch of the maxillary. Enters by the foramen spinosum.",
+    "notes": [
+     "Supplies the dura and bone.",
+     "Maxillary artery.",
+     "",
+     "Foramen spinosum."
+    ]
    },
    {
     "q": "A patient squeezes a boil beside his nose. A few days later he develops fever, a protruding eye and paralysis of the eye movements. The infection has most likely spread through:",
@@ -6943,6 +8806,12 @@ SINA.papers = [
       "lec": "Anatomy of the orbital appendages",
       "n": 22
      }
+    ],
+    "notes": [
+     "Lymph does not reach the sinus.",
+     "No sinus link.",
+     "",
+     "Arteries do not carry it back."
     ]
    },
    {
@@ -6961,6 +8830,12 @@ SINA.papers = [
       "lec": "Motor and sensory innervation of the",
       "n": 3
      }
+    ],
+    "notes": [
+     "Passes through it.",
+     "",
+     "Passes through it.",
+     "Passes through it."
     ]
    },
    {
@@ -6972,13 +8847,19 @@ SINA.papers = [
      "Has a watery layer produced by the meibomian glands"
     ],
     "answer": 2,
-    "why": "Oil = meibomian; water = lacrimal gland; mucin = goblet cells; three layers.",
+    "why": "Oil = meibomian. Water = lacrimal gland. Mucin = goblet cells. Three layers.",
     "slides": [
      {
       "src": "files/slides/anat3-orbital-appendages/23.jpg",
       "lec": "Anatomy of the orbital appendages",
       "n": 23
      }
+    ],
+    "notes": [
+     "Meibomian glands make the oil.",
+     "Three layers.",
+     "",
+     "Lacrimal glands make the water."
     ]
    },
    {
@@ -6997,6 +8878,12 @@ SINA.papers = [
       "lec": "Anatomy of the eyeball I",
       "n": 9
      }
+    ],
+    "notes": [
+     "The sclera does.",
+     "",
+     "One sixth.",
+     "Avascular."
     ]
    },
    {
@@ -7015,6 +8902,12 @@ SINA.papers = [
       "lec": "Anatomy of the eyeball I",
       "n": 29
      }
+    ],
+    "notes": [
+     "",
+     "They relax.",
+     "It contracts.",
+     "Parasympathetic."
     ]
    },
    {
@@ -7033,6 +8926,12 @@ SINA.papers = [
       "lec": "The orbit: osteology and myology",
       "n": 30
      }
+    ],
+    "notes": [
+     "",
+     "Horizontal diplopia.",
+     "Visual loss.",
+     "No diplopia."
     ]
    },
    {
@@ -7047,10 +8946,16 @@ SINA.papers = [
     "why": "Crossing nasal fibres carry the temporal fields of both eyes.",
     "slides": [
      {
-      "src": "files/slides/anat3-pns/15.jpg",
+      "src": "files/slides/anat3-pns/17.jpg",
       "lec": "Anatomy of the peripheral nervous system",
-      "n": 15
+      "n": 17
      }
+    ],
+    "notes": [
+     "Optic tract.",
+     "The crossing nasal fibres serve the temporal fields.",
+     "Optic nerve.",
+     ""
     ]
    }
   ],
@@ -7078,7 +8983,13 @@ SINA.papers = [
      "The greater wing of the sphenoid bone"
     ],
     "answer": 2,
-    "why": "The floor is also the roof of the maxillary sinus."
+    "why": "The floor is also the roof of the maxillary sinus.",
+    "notes": [
+     "Roof.",
+     "Medial wall.",
+     "",
+     "Lateral wall."
+    ]
    },
    {
     "q": "The medial wall of the orbit:",
@@ -7089,7 +9000,13 @@ SINA.papers = [
      "Contains the fossa for the lacrimal gland in its anterior part"
     ],
     "answer": 2,
-    "why": "Medial wall = frontal process of maxilla, lacrimal, ethmoid, body of sphenoid; thinnest wall. The lacrimal gland fossa is superolateral."
+    "why": "Medial wall = frontal process of maxilla, lacrimal, ethmoid, body of sphenoid. Thinnest wall. The lacrimal gland fossa is superolateral.",
+    "notes": [
+     "Lateral wall.",
+     "It is the thinnest, the lamina papyracea.",
+     "",
+     "The lacrimal gland fossa is superolateral, in the frontal bone."
+    ]
    },
    {
     "q": "The optic canal:",
@@ -7100,13 +9017,19 @@ SINA.papers = [
      "Transmits the optic nerve and the ophthalmic artery"
     ],
     "answer": 3,
-    "why": "It is in the lesser wing; the veins use the superior orbital fissure.",
+    "why": "It is in the lesser wing. The veins use the superior orbital fissure.",
     "slides": [
      {
       "src": "files/slides/anat3-ocular-clinical/05.jpg",
       "lec": "Vascular supply and applied anatomy",
       "n": 5
      }
+    ],
+    "notes": [
+     "The inferior orbital fissure does that.",
+     "They use the superior orbital fissure.",
+     "It lies in the lesser wing.",
+     ""
     ]
    },
    {
@@ -7118,13 +9041,19 @@ SINA.papers = [
      "Transmits the oculomotor nerve"
     ],
     "answer": 1,
-    "why": "Between the greater wing and the maxilla; joins the orbit to the pterygopalatine fossa; V2 branches.",
+    "why": "Between the greater wing and the maxilla. Joins the orbit to the pterygopalatine fossa. V2 branches.",
     "slides": [
      {
       "src": "files/slides/anat3-orbit/24.jpg",
       "lec": "The orbit: osteology and myology",
       "n": 24
      }
+    ],
+    "notes": [
+     "The superior orbital fissure does that.",
+     "",
+     "That is the superior orbital fissure.",
+     "Superior orbital fissure."
     ]
    },
    {
@@ -7136,13 +9065,19 @@ SINA.papers = [
      "Is an unpaired bone"
     ],
     "answer": 0,
-    "why": "Paired; its horizontal plate forms the posterior hard palate.",
+    "why": "Paired. Its horizontal plate forms the posterior hard palate.",
     "slides": [
      {
       "src": "files/slides/anat3-nasal-cavity/16.jpg",
       "lec": "Anatomy of the nasal cavity",
       "n": 16
      }
+    ],
+    "notes": [
+     "",
+     "It forms the back of the hard palate.",
+     "Nasal bones.",
+     "It is paired."
     ]
    },
    {
@@ -7154,13 +9089,19 @@ SINA.papers = [
      "The mandible articulates with the zygomatic bone through the coronoid process"
     ],
     "answer": 0,
-    "why": "Unpaired facial bones: mandible and vomer; the mandible articulates only with the temporal bone.",
+    "why": "Unpaired facial bones: mandible and vomer. The mandible articulates only with the temporal bone.",
     "slides": [
      {
       "src": "files/slides/anat3-face-osteology/08.jpg",
       "lec": "Osteology of the face",
       "n": 8
      }
+    ],
+    "notes": [
+     "",
+     "It is single.",
+     "It is cranial.",
+     "It articulates with the temporal bone through the condyle."
     ]
    },
    {
@@ -7172,13 +9113,19 @@ SINA.papers = [
      "Lies on the sides of the nasal cavity and drains into the inferior meatus"
     ],
     "answer": 2,
-    "why": "Rudimentary at birth; V1; above the orbits behind the brows.",
+    "why": "Rudimentary at birth. V1. Above the orbits behind the brows.",
     "slides": [
      {
       "src": "files/slides/anat3-sinuses/12.jpg",
       "lec": "Nose and paranasal sinuses",
       "n": 12
      }
+    ],
+    "notes": [
+     "The ophthalmic nerve, supraorbital branch.",
+     "Absent at birth.",
+     "",
+     "Those are the maxillary sinuses, which drain into the middle meatus."
     ]
    },
    {
@@ -7197,6 +9144,12 @@ SINA.papers = [
       "lec": "Nose and paranasal sinuses",
       "n": 2
      }
+    ],
+    "notes": [
+     "They open into the nasopharynx.",
+     "The vomer separates them.",
+     "",
+     "The nostrils are the front openings."
     ]
    },
    {
@@ -7208,13 +9161,19 @@ SINA.papers = [
      "Lymph from its tip drains to the submental nodes on both sides"
     ],
     "answer": 3,
-    "why": "Genioglossus protrudes; posterior 1/3 = IX; intrinsic muscles have no bony attachment.",
+    "why": "Genioglossus protrudes. Posterior 1/3 = IX. Intrinsic muscles have no bony attachment.",
     "slides": [
      {
       "src": "files/slides/anat3-oral-cavity/17.jpg",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 17
      }
+    ],
+    "notes": [
+     "They lie within the tongue, no bony attachment.",
+     "Glossopharyngeal nerve.",
+     "Styloglossus and hyoglossus retract it.",
+     ""
     ]
    },
    {
@@ -7233,6 +9192,12 @@ SINA.papers = [
       "lec": "Oral cavity proper, tongue and palate",
       "n": 31
      }
+    ],
+    "notes": [
+     "Submandibular and sublingual glands.",
+     "",
+     "Lacrimal gland.",
+     "Eye."
     ]
    },
    {
@@ -7244,13 +9209,19 @@ SINA.papers = [
      "Leaves the cranial cavity through the jugular foramen with the vagus nerve"
     ],
     "answer": 2,
-    "why": "Stylomastoid foramen; muscles of facial expression; sensation of the face is V.",
+    "why": "Stylomastoid foramen. Muscles of facial expression. Sensation of the face is V.",
     "slides": [
      {
       "src": "files/slides/anat3-oral-cavity/25.jpg",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 25
      }
+    ],
+    "notes": [
+     "Mandibular nerve.",
+     "Trigeminal nerve.",
+     "",
+     "Stylomastoid foramen."
     ]
    },
    {
@@ -7269,6 +9240,12 @@ SINA.papers = [
       "lec": "Motor and sensory innervation of the",
       "n": 34
      }
+    ],
+    "notes": [
+     "Would give ptosis and eye deviation.",
+     "Wrong side.",
+     "Sensory and chewing.",
+     ""
     ]
    },
    {
@@ -7280,13 +9257,19 @@ SINA.papers = [
      "Its posterior fibers retract the mandible"
     ],
     "answer": 3,
-    "why": "Inserts on the coronoid process; elevates; V3.",
+    "why": "Inserts on the coronoid process. Elevates. V3.",
     "slides": [
      {
       "src": "files/slides/anat3-facial-muscles/42.jpg",
       "lec": "Muscles of the facio-maxillary region",
       "n": 42
      }
+    ],
+    "notes": [
+     "Mandibular nerve.",
+     "It inserts on the coronoid process.",
+     "The lateral pterygoid protrudes.",
+     ""
     ]
    },
    {
@@ -7298,13 +9281,19 @@ SINA.papers = [
      "Protrusion and retraction occur in its upper cavity"
     ],
     "answer": 3,
-    "why": "Lower cavity = hinge (elevation/depression); the lateral ligament prevents posterior dislocation; parotid is lateral.",
+    "why": "Lower cavity = hinge (elevation/depression). The lateral ligament prevents posterior dislocation. Parotid is lateral.",
     "slides": [
      {
       "src": "files/slides/anat3-facial-muscles/36.jpg",
       "lec": "Muscles of the facio-maxillary region",
       "n": 36
      }
+    ],
+    "notes": [
+     "Lateral and behind.",
+     "It prevents posterior dislocation.",
+     "That is the lower cavity.",
+     ""
     ]
    },
    {
@@ -7323,6 +9312,12 @@ SINA.papers = [
       "lec": "Blood supply of the facio-maxillary",
       "n": 19
      }
+    ],
+    "notes": [
+     "External carotid.",
+     "Its own branch of the external carotid.",
+     "That is the facial artery.",
+     ""
     ]
    },
    {
@@ -7334,13 +9329,19 @@ SINA.papers = [
      "Is formed by the union of the angular and facial veins below the orbit"
     ],
     "answer": 1,
-    "why": "Formed inside the parotid; anterior division → facial vein, posterior division → external jugular.",
+    "why": "Formed inside the parotid. Anterior division → facial vein, posterior division → external jugular.",
     "slides": [
      {
       "src": "files/slides/anat3-blood-supply/41.jpg",
       "lec": "Blood supply of the facio-maxillary",
       "n": 41
      }
+    ],
+    "notes": [
+     "It joins the external jugular.",
+     "",
+     "In the parotid.",
+     "That forms the facial vein."
     ]
    },
    {
@@ -7359,6 +9360,12 @@ SINA.papers = [
       "lec": "Oral cavity proper, tongue and palate",
       "n": 25
      }
+    ],
+    "notes": [
+     "",
+     "Reversed.",
+     "Vein and artery swapped.",
+     "Nerve is most superficial."
     ]
    },
    {
@@ -7370,13 +9377,19 @@ SINA.papers = [
      "Closes the eyelid"
     ],
     "answer": 1,
-    "why": "CN III (its smooth part is sympathetic); raises the lid; the inferior oblique arises from the floor.",
+    "why": "CN III (its smooth part is sympathetic). Raises the lid. The inferior oblique arises from the floor.",
     "slides": [
      {
       "src": "files/slides/anat3-facial-muscles/18.jpg",
       "lec": "Muscles of the facio-maxillary region",
       "n": 18
      }
+    ],
+    "notes": [
+     "It arises from the lesser wing, above the annulus.",
+     "",
+     "Oculomotor nerve.",
+     "It opens the eye."
     ]
    },
    {
@@ -7395,6 +9408,12 @@ SINA.papers = [
       "lec": "Nose and paranasal sinuses",
       "n": 6
      }
+    ],
+    "notes": [
+     "Inferior meatus, not the nasopharynx.",
+     "No.",
+     "Sinus openings.",
+     ""
     ]
    },
    {
@@ -7413,6 +9432,12 @@ SINA.papers = [
       "lec": "Anatomy of the eyeball I",
       "n": 13
      }
+    ],
+    "notes": [
+     "",
+     "That is the sclera.",
+     "Inner coat.",
+     "Outer coat."
     ]
    },
    {
@@ -7424,13 +9449,19 @@ SINA.papers = [
      "Horizontal cells"
     ],
     "answer": 0,
-    "why": "Photoreceptors convert light; photoreceptors and bipolar cells make graded potentials; ganglion axons form the optic nerve.",
+    "why": "Photoreceptors convert light. Photoreceptors and bipolar cells make graded potentials. Ganglion axons form the optic nerve.",
     "slides": [
      {
       "src": "files/slides/anat3-eyeball-1/34.jpg",
       "lec": "Anatomy of the eyeball I",
       "n": 34
      }
+    ],
+    "notes": [
+     "",
+     "Graded potentials.",
+     "Graded potentials.",
+     "Graded potentials."
     ]
    },
    {
@@ -7442,13 +9473,19 @@ SINA.papers = [
      "Inserts deep to the superior rectus muscle"
     ],
     "answer": 0,
-    "why": "Inferior branch of III; from the anterior floor; inserts deep to the lateral rectus; elevation, abduction, extorsion.",
+    "why": "Inferior branch of III. From the anterior floor. Inserts deep to the lateral rectus. Elevation, abduction, extorsion.",
     "slides": [
      {
       "src": "files/slides/anat3-orbit/30.jpg",
       "lec": "The orbit: osteology and myology",
       "n": 30
      }
+    ],
+    "notes": [
+     "",
+     "It arises from the orbital floor.",
+     "Oculomotor nerve.",
+     "It inserts under the lateral rectus."
     ]
    },
    {
@@ -7467,6 +9504,12 @@ SINA.papers = [
       "lec": "Motor and sensory innervation of the",
       "n": 33
      }
+    ],
+    "notes": [
+     "The efferent limb, left eye would not constrict.",
+     "Then light in the left eye would fail.",
+     "",
+     "Then the right pupil would not constrict at all."
     ]
    },
    {
@@ -7485,6 +9528,12 @@ SINA.papers = [
       "lec": "The orbit: osteology and myology",
       "n": 20
      }
+    ],
+    "notes": [
+     "The efferent limb.",
+     "",
+     "Not in this reflex.",
+     "Vision."
     ]
    }
   ],
@@ -7512,7 +9561,13 @@ SINA.papers = [
      "22: 14 cranial and 8 facial"
     ],
     "answer": 2,
-    "why": "Neurocranium 8 + viscerocranium 14."
+    "why": "Neurocranium 8 + viscerocranium 14.",
+    "notes": [
+     "Two short on the face.",
+     "Too many.",
+     "",
+     "Numbers swapped."
+    ]
    },
    {
     "q": "Which of the following is a bone of the facial skeleton, not of the neurocranium?",
@@ -7523,7 +9578,13 @@ SINA.papers = [
      "Sphenoid"
     ],
     "answer": 1,
-    "why": "Cranial: frontal, 2 parietal, 2 temporal, occipital, sphenoid, ethmoid."
+    "why": "Cranial: frontal, 2 parietal, 2 temporal, occipital, sphenoid, ethmoid.",
+    "notes": [
+     "Cranial.",
+     "",
+     "Cranial.",
+     "Cranial."
+    ]
    },
    {
     "q": "Which of the following is a PAIRED facial bone?",
@@ -7534,7 +9595,13 @@ SINA.papers = [
      "Inferior nasal concha"
     ],
     "answer": 3,
-    "why": "Paired: maxilla, zygomatic, palatine, nasal, lacrimal, inferior nasal concha."
+    "why": "Paired: maxilla, zygomatic, palatine, nasal, lacrimal, inferior nasal concha.",
+    "notes": [
+     "Unpaired.",
+     "Unpaired.",
+     "Cranial and unpaired.",
+     ""
+    ]
    },
    {
     "q": "The unpaired facial bones are:",
@@ -7545,7 +9612,13 @@ SINA.papers = [
      "Mandible and ethmoid"
     ],
     "answer": 0,
-    "why": "Ethmoid and sphenoid are cranial bones."
+    "why": "Ethmoid and sphenoid are cranial bones.",
+    "notes": [
+     "",
+     "The sphenoid is cranial.",
+     "Both cranial.",
+     "The ethmoid is cranial."
+    ]
    },
    {
     "q": "The neurocranium: all of the following are correct EXCEPT:",
@@ -7556,7 +9629,13 @@ SINA.papers = [
      "Includes the frontal bone"
     ],
     "answer": 2,
-    "why": "Neurocranium = calvaria (skull cap) + base; 8 bones. The zygomatic bone is facial."
+    "why": "Neurocranium = calvaria (skull cap) + base. 8 bones. The zygomatic bone is facial.",
+    "notes": [
+     "True.",
+     "True.",
+     "",
+     "True."
+    ]
    },
    {
     "q": "The joint responsible for the 'no' (rotation) movement of the head is:",
@@ -7567,7 +9646,13 @@ SINA.papers = [
      "Intervertebral joint C2-C3"
     ],
     "answer": 0,
-    "why": "Atlanto-occipital = nodding ('yes')."
+    "why": "Atlanto-occipital = nodding ('yes').",
+    "notes": [
+     "",
+     "Nodding, yes.",
+     "Jaw.",
+     "Little rotation."
+    ]
    },
    {
     "q": "The sella turcica is found on:",
@@ -7578,7 +9663,13 @@ SINA.papers = [
      "The upper surface of the body of the sphenoid"
     ],
     "answer": 3,
-    "why": "It houses the pituitary gland."
+    "why": "It houses the pituitary gland.",
+    "notes": [
+     "Temporal bone.",
+     "Holds the three foramina.",
+     "Ethmoid.",
+     ""
+    ]
    },
    {
     "q": "Which opening is NOT in the greater wing of the sphenoid?",
@@ -7589,7 +9680,13 @@ SINA.papers = [
      "Foramen ovale"
     ],
     "answer": 1,
-    "why": "The optic canal is in the lesser wing."
+    "why": "The optic canal is in the lesser wing.",
+    "notes": [
+     "In the greater wing.",
+     "",
+     "In the greater wing.",
+     "In the greater wing."
+    ]
    },
    {
     "q": "Match: the foramen rotundum transmits:",
@@ -7600,7 +9697,13 @@ SINA.papers = [
      "The middle meningeal artery"
     ],
     "answer": 1,
-    "why": "'Standing Room Only': superior orbital fissure V1, rotundum V2, ovale V3."
+    "why": "'Standing Room Only': superior orbital fissure V1, rotundum V2, ovale V3.",
+    "notes": [
+     "Foramen ovale.",
+     "",
+     "Superior orbital fissure.",
+     "Foramen spinosum."
+    ]
    },
    {
     "q": "The foramen ovale transmits:",
@@ -7611,7 +9714,13 @@ SINA.papers = [
      "The optic nerve"
     ],
     "answer": 1,
-    "why": "Foramen ovale = V3. Spinosum = middle meningeal artery."
+    "why": "Foramen ovale = V3. Spinosum = middle meningeal artery.",
+    "notes": [
+     "Foramen rotundum.",
+     "",
+     "Foramen spinosum.",
+     "Optic canal."
+    ]
    },
    {
     "q": "The foramen spinosum transmits:",
@@ -7622,7 +9731,13 @@ SINA.papers = [
      "The mandibular nerve"
     ],
     "answer": 2,
-    "why": "Foramen spinosum: middle meningeal artery and vein (the artery is a branch of the maxillary artery)."
+    "why": "Foramen spinosum: middle meningeal artery and vein (the artery is a branch of the maxillary artery).",
+    "notes": [
+     "Internal acoustic meatus then stylomastoid foramen.",
+     "Carotid canal.",
+     "",
+     "Foramen ovale."
+    ]
    },
    {
     "q": "The structures that separate the anterior from the middle cranial fossa are:",
@@ -7633,7 +9748,13 @@ SINA.papers = [
      "The greater wings of the sphenoid"
     ],
     "answer": 0,
-    "why": "The petrous ridges separate the middle and posterior fossae."
+    "why": "The petrous ridges separate the middle and posterior fossae.",
+    "notes": [
+     "",
+     "They separate middle from posterior.",
+     "Midline crest in the anterior fossa.",
+     "They form the floor of the middle fossa."
+    ]
    },
    {
     "q": "The superior orbital fissure lies:",
@@ -7644,7 +9765,13 @@ SINA.papers = [
      "In the ethmoid bone"
     ],
     "answer": 0,
-    "why": "Superior orbital fissure: between lesser and greater wings. Inferior orbital fissure: between greater wing and maxilla."
+    "why": "Superior orbital fissure: between lesser and greater wings. Inferior orbital fissure: between greater wing and maxilla.",
+    "notes": [
+     "",
+     "No.",
+     "That is the inferior orbital fissure.",
+     "No."
+    ]
    },
    {
     "q": "The pterygoid processes belong to the:",
@@ -7655,7 +9782,13 @@ SINA.papers = [
      "Palatine bone"
     ],
     "answer": 2,
-    "why": "Each has a medial and lateral plate."
+    "why": "The pterygoid processes hang down from the sphenoid, each with medial and lateral plates.",
+    "notes": [
+     "No.",
+     "No.",
+     "",
+     "No."
+    ]
    },
    {
     "q": "The cribriform plate of the ethmoid:",
@@ -7666,7 +9799,13 @@ SINA.papers = [
      "Is pierced by the optic nerve"
     ],
     "answer": 0,
-    "why": "It forms the roof of the nasal cavity."
+    "why": "It forms the roof of the nasal cavity.",
+    "notes": [
+     "",
+     "The perpendicular plate does that.",
+     "The maxilla does that.",
+     "Optic canal."
+    ]
    },
    {
     "q": "The crista galli gives attachment to:",
@@ -7677,7 +9816,13 @@ SINA.papers = [
      "The falx cerebri"
     ],
     "answer": 3,
-    "why": "Upward midline projection of the ethmoid."
+    "why": "Upward midline projection of the ethmoid.",
+    "notes": [
+     "Occipital crest.",
+     "Over the sella.",
+     "Petrous ridges.",
+     ""
+    ]
    },
    {
     "q": "Which nasal concha is NOT part of the ethmoid?",
@@ -7688,7 +9833,13 @@ SINA.papers = [
      "Supreme nasal concha"
     ],
     "answer": 0,
-    "why": "The inferior concha is a separate bone."
+    "why": "The inferior concha is a separate bone.",
+    "notes": [
+     "",
+     "Ethmoid.",
+     "Ethmoid.",
+     "Ethmoid."
+    ]
    },
    {
     "q": "The bony nasal septum is formed by:",
@@ -7699,7 +9850,13 @@ SINA.papers = [
      "The palatine bones and the sphenoid"
     ],
     "answer": 0,
-    "why": "The septal cartilage completes it in front."
+    "why": "The septal cartilage completes it in front.",
+    "notes": [
+     "",
+     "Bridge and medial orbit.",
+     "Conchae are lateral.",
+     "No."
+    ]
    },
    {
     "q": "The temporalis muscle arises from the:",
@@ -7709,7 +9866,14 @@ SINA.papers = [
      "Mastoid process",
      "Styloid process"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Inner ear.",
+     "Sternocleidomastoid.",
+     "Styloid muscles."
+    ],
+    "why": "Temporalis arises from the temporal fossa, over the squamous temporal bone."
    },
    {
     "q": "The internal acoustic meatus is found in the:",
@@ -7719,7 +9883,14 @@ SINA.papers = [
      "Squamous part of the temporal bone",
      "Greater wing of the sphenoid"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "No.",
+     "",
+     "No.",
+     "No."
+    ],
+    "why": "The internal acoustic meatus is in the petrous temporal bone, for CN VII and VIII."
    },
    {
     "q": "Sternocleidomastoid attaches to the:",
@@ -7730,7 +9901,13 @@ SINA.papers = [
      "Pterygoid process"
     ],
     "answer": 0,
-    "why": "The mastoid lies behind the external acoustic meatus."
+    "why": "Sternocleidomastoid inserts on the mastoid process.",
+    "notes": [
+     "",
+     "Masseter area.",
+     "Styloid muscles.",
+     "Pterygoid muscles."
+    ]
    },
    {
     "q": "Which muscle does NOT attach to the styloid process?",
@@ -7741,7 +9918,13 @@ SINA.papers = [
      "Masseter"
     ],
     "answer": 3,
-    "why": "Styloid muscles: styloglossus, stylohyoid, stylopharyngeus."
+    "why": "Styloid muscles: styloglossus, stylohyoid, stylopharyngeus.",
+    "notes": [
+     "Attaches.",
+     "Attaches.",
+     "Attaches.",
+     ""
+    ]
    },
    {
     "q": "The stylomastoid foramen transmits:",
@@ -7752,7 +9935,13 @@ SINA.papers = [
      "The facial nerve"
     ],
     "answer": 3,
-    "why": "CN VII leaves the skull through the stylomastoid foramen."
+    "why": "CN VII leaves the skull through the stylomastoid foramen.",
+    "notes": [
+     "Jugular foramen.",
+     "Carotid canal.",
+     "Internal acoustic meatus.",
+     ""
+    ]
    },
    {
     "q": "The head of the mandible articulates with the:",
@@ -7762,7 +9951,14 @@ SINA.papers = [
      "Zygomatic bone",
      "Greater wing of the sphenoid"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "The atlas.",
+     "",
+     "No.",
+     "No."
+    ],
+    "why": "The mandibular condyle sits in the mandibular fossa of the temporal bone, the TMJ."
    },
    {
     "q": "The pterion overlies the:",
@@ -7773,7 +9969,13 @@ SINA.papers = [
      "Anterior branch of the middle meningeal artery"
     ],
     "answer": 3,
-    "why": "Junction of frontal, parietal, squamous temporal and greater wing of sphenoid."
+    "why": "Junction of frontal, parietal, squamous temporal and greater wing of sphenoid.",
+    "notes": [
+     "Deep in the neck and skull base.",
+     "Superficial.",
+     "Posterior fossa.",
+     ""
+    ]
    },
    {
     "q": "A young man is hit on the side of the head with a bat, has a lucid interval, then deteriorates. The structure most likely torn is:",
@@ -7784,7 +9986,13 @@ SINA.papers = [
      "Facial artery"
     ],
     "answer": 2,
-    "why": "Fracture at the pterion tears the middle meningeal artery: extradural haematoma with a lucid interval."
+    "why": "Fracture at the pterion tears the middle meningeal artery: extradural haematoma with a lucid interval.",
+    "notes": [
+     "Not dangerous.",
+     "Not at this site.",
+     "",
+     "Face."
+    ]
    },
    {
     "q": "Which bone does the zygomatic bone NOT articulate with?",
@@ -7795,7 +10003,13 @@ SINA.papers = [
      "Temporal"
     ],
     "answer": 2,
-    "why": "It articulates with frontal, sphenoid, temporal and maxilla."
+    "why": "It articulates with frontal, sphenoid, temporal and maxilla.",
+    "notes": [
+     "Articulates.",
+     "Articulates.",
+     "",
+     "Articulates."
+    ]
    },
    {
     "q": "Which is NOT a process of the zygomatic bone?",
@@ -7805,7 +10019,14 @@ SINA.papers = [
      "Temporal process",
      "Maxillary process"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Present.",
+     "",
+     "Present.",
+     "Present."
+    ],
+    "why": "The zygomatic bone has frontal, temporal and maxillary processes. The alveolar process belongs to the maxilla and mandible."
    },
    {
     "q": "The zygomatic arch is formed by:",
@@ -7816,7 +10037,13 @@ SINA.papers = [
      "Mainly the maxilla"
     ],
     "answer": 0,
-    "why": "Classic question, also on the 2026 mock."
+    "why": "Classic question, also on the 2026 mock.",
+    "notes": [
+     "",
+     "Two bones.",
+     "Not the arch.",
+     "No."
+    ]
    },
    {
     "q": "The zygomatic nerve passes through foramina in the:",
@@ -7827,7 +10054,13 @@ SINA.papers = [
      "Frontal bone"
     ],
     "answer": 0,
-    "why": "Zygomatico-orbital, zygomaticofacial and zygomaticotemporal foramina."
+    "why": "Zygomatico-orbital, zygomaticofacial and zygomaticotemporal foramina.",
+    "notes": [
+     "",
+     "No.",
+     "No.",
+     "No."
+    ]
    },
    {
     "q": "Which muscle attaches to the zygomatic bone?",
@@ -7838,7 +10071,13 @@ SINA.papers = [
      "Temporalis"
     ],
     "answer": 0,
-    "why": "Masseter and zygomaticus minor also attach to it."
+    "why": "Masseter and zygomaticus minor also attach to it.",
+    "notes": [
+     "",
+     "Chin.",
+     "Maxilla and mandible.",
+     "Coronoid and temporal fossa."
+    ]
    },
    {
     "q": "The largest paranasal sinus is in the:",
@@ -7848,7 +10087,14 @@ SINA.papers = [
      "Frontal bone",
      "Ethmoid"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "No.",
+     "",
+     "No.",
+     "No."
+    ],
+    "why": "The maxillary sinus is the largest paranasal sinus."
    },
    {
     "q": "Which is NOT a process of the maxilla?",
@@ -7859,7 +10105,13 @@ SINA.papers = [
      "Pterygoid"
     ],
     "answer": 3,
-    "why": "The pterygoid processes belong to the sphenoid; the maxilla has frontal, zygomatic, alveolar and palatine processes."
+    "why": "The pterygoid processes belong to the sphenoid. The maxilla has frontal, zygomatic, alveolar and palatine processes.",
+    "notes": [
+     "Present.",
+     "Present.",
+     "Present.",
+     ""
+    ]
    },
    {
     "q": "The upper teeth are held by the:",
@@ -7870,7 +10122,13 @@ SINA.papers = [
      "Alveolar process of the maxilla"
     ],
     "answer": 3,
-    "why": "8 sockets on each side."
+    "why": "8 sockets on each side.",
+    "notes": [
+     "Palate.",
+     "Up to the frontal bone.",
+     "To the zygomatic bone.",
+     ""
+    ]
    },
    {
     "q": "The hard palate is formed by:",
@@ -7880,7 +10138,14 @@ SINA.papers = [
      "Vomer and palatine bones",
      "Horizontal plates of the palatine bones only"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Pterygoid processes are behind.",
+     "",
+     "The vomer is septum.",
+     "Missing the maxillae."
+    ],
+    "why": "Palatine processes of the maxillae in front, horizontal plates of the palatine bones behind."
    },
    {
     "q": "The infraorbital nerve emerges onto the face through the:",
@@ -7890,7 +10155,14 @@ SINA.papers = [
      "Infraorbital foramen of the maxilla",
      "Mental foramen"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Zygomatic nerve.",
+     "Supraorbital nerve.",
+     "",
+     "Mental nerve."
+    ],
+    "why": "The infraorbital nerve, from V2, reaches the face through the infraorbital foramen."
    },
    {
     "q": "The palatine bone: all of the following are correct EXCEPT:",
@@ -7901,7 +10173,13 @@ SINA.papers = [
      "Has a horizontal plate forming the posterior hard palate"
     ],
     "answer": 0,
-    "why": "The roof of the nasal cavity is the cribriform plate."
+    "why": "The roof of the nasal cavity is the cribriform plate.",
+    "notes": [
+     "",
+     "True.",
+     "True.",
+     "True."
+    ]
    },
    {
     "q": "The vomer forms:",
@@ -7912,7 +10190,13 @@ SINA.papers = [
      "The lateral wall of the nose"
     ],
     "answer": 0,
-    "why": "It is unpaired."
+    "why": "It is unpaired.",
+    "notes": [
+     "",
+     "Maxilla.",
+     "Cribriform plate.",
+     "Conchae and maxilla."
+    ]
    },
    {
     "q": "The lacrimal bone lies in the:",
@@ -7922,7 +10206,14 @@ SINA.papers = [
      "Floor of the orbit",
      "Roof of the orbit"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Zygomatic and sphenoid.",
+     "Maxilla.",
+     "Frontal bone."
+    ],
+    "why": "The lacrimal bone forms part of the medial orbital wall, with the fossa for the lacrimal sac."
    },
    {
     "q": "The bridge of the nose is formed by the:",
@@ -7932,7 +10223,14 @@ SINA.papers = [
      "Inferior conchae",
      "Lacrimal bones"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Septum.",
+     "Lateral wall.",
+     "Medial orbit."
+    ],
+    "why": "The paired nasal bones form the bridge of the nose."
    },
    {
     "q": "The only movable bone of the skull is the:",
@@ -7942,7 +10240,14 @@ SINA.papers = [
      "Mandible",
      "Hyoid"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Fixed.",
+     "Fixed.",
+     "",
+     "Not a skull bone."
+    ],
+    "why": "The mandible is the only movable skull bone."
    },
    {
     "q": "The mental foramen is located:",
@@ -7952,7 +10257,14 @@ SINA.papers = [
      "On the coronoid process",
      "On the outer surface of the mandibular body below the premolars"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Infraorbital foramen.",
+     "Mandibular foramen.",
+     "No.",
+     ""
+    ],
+    "why": "The mental foramen sits on the outer body of the mandible under the premolars."
    },
    {
     "q": "The inferior alveolar nerve enters the mandible through the:",
@@ -7963,7 +10275,13 @@ SINA.papers = [
      "Mental foramen"
     ],
     "answer": 1,
-    "why": "Site of the inferior alveolar nerve block."
+    "why": "Site of the inferior alveolar nerve block.",
+    "notes": [
+     "Notch, no.",
+     "",
+     "Skull base.",
+     "Exit, not entry."
+    ]
    },
    {
     "q": "The mandibular notch lies between the:",
@@ -7973,7 +10291,14 @@ SINA.papers = [
      "Mental protuberance and the symphysis",
      "Two mylohyoid lines"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "No.",
+     "",
+     "Midline front.",
+     "Inner surface."
+    ],
+    "why": "The mandibular notch is between the coronoid and condylar processes."
    },
    {
     "q": "The temporalis inserts on the:",
@@ -7983,7 +10308,14 @@ SINA.papers = [
      "Angle of the mandible",
      "Coronoid process"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Chin.",
+     "Lateral pterygoid.",
+     "Masseter and medial pterygoid.",
+     ""
+    ],
+    "why": "Temporalis inserts on the coronoid process."
    },
    {
     "q": "The submandibular gland lies in a fossa on the mandible that is:",
@@ -7994,7 +10326,13 @@ SINA.papers = [
      "On the outer surface below the premolars"
     ],
     "answer": 2,
-    "why": "The sublingual fossa lies above the line."
+    "why": "The sublingual fossa lies above the line.",
+    "notes": [
+     "Sublingual fossa.",
+     "No.",
+     "",
+     "Mental foramen."
+    ]
    },
    {
     "q": "Which bone does NOT take part in the floor (base) of the cranial cavity?",
@@ -8005,7 +10343,13 @@ SINA.papers = [
      "Occipital"
     ],
     "answer": 2,
-    "why": "Base: frontal, ethmoid, sphenoid, temporal, occipital."
+    "why": "Base: frontal, ethmoid, sphenoid, temporal, occipital.",
+    "notes": [
+     "Part of the base.",
+     "Part of the base.",
+     "",
+     "Part of the base."
+    ]
    },
    {
     "q": "The foramen ovale lies in the:",
@@ -8015,7 +10359,14 @@ SINA.papers = [
      "Middle cranial fossa",
      "Orbit"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "No.",
+     "No.",
+     "",
+     "No."
+    ],
+    "why": "The foramen ovale is in the greater wing of the sphenoid, middle cranial fossa."
    },
    {
     "q": "The jugular foramen lies in the:",
@@ -8025,7 +10376,14 @@ SINA.papers = [
      "Posterior cranial fossa",
      "Middle cranial fossa"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "No.",
+     "No.",
+     "",
+     "No."
+    ],
+    "why": "The jugular foramen lies between the temporal and occipital bones, posterior cranial fossa."
    },
    {
     "q": "Which opening is NOT in the posterior cranial fossa?",
@@ -8036,7 +10394,13 @@ SINA.papers = [
      "Jugular foramen"
     ],
     "answer": 2,
-    "why": "The foramen ovale is in the middle cranial fossa."
+    "why": "The foramen ovale is in the middle cranial fossa.",
+    "notes": [
+     "Posterior fossa.",
+     "Posterior fossa.",
+     "",
+     "Posterior fossa."
+    ]
    },
    {
     "q": "The paranasal sinuses (from the osteology lecture): all of the following are correct EXCEPT:",
@@ -8047,7 +10411,13 @@ SINA.papers = [
      "The sphenoid sinus is the largest"
     ],
     "answer": 3,
-    "why": "The maxillary sinus is the largest."
+    "why": "The maxillary sinus is the largest.",
+    "notes": [
+     "True.",
+     "True.",
+     "True.",
+     ""
+    ]
    },
    {
     "q": "Which is NOT a proposed function of the paranasal sinuses?",
@@ -8057,7 +10427,14 @@ SINA.papers = [
      "Producing cerebrospinal fluid",
      "Humidifying inspired air"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Proposed.",
+     "Proposed.",
+     "",
+     "Proposed."
+    ],
+    "why": "Sinuses lighten the skull, add resonance and humidify air. CSF is made in the choroid plexus."
    },
    {
     "q": "The pituitary gland lies in the:",
@@ -8067,7 +10444,14 @@ SINA.papers = [
      "Petrous temporal bone",
      "Sella turcica of the sphenoid"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Ethmoid.",
+     "Occipital.",
+     "Temporal.",
+     ""
+    ],
+    "why": "The pituitary sits in the sella turcica on the body of the sphenoid."
    },
    {
     "q": "The foramen magnum lies in the:",
@@ -8077,7 +10461,14 @@ SINA.papers = [
      "Temporal bone",
      "Occipital bone"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "No.",
+     "No.",
+     "No.",
+     ""
+    ],
+    "why": "The foramen magnum is in the occipital bone."
    }
   ],
   "part": "Anatomy (face, mouth, nose, eye)"
@@ -8104,7 +10495,13 @@ SINA.papers = [
      "Are supplied by the mandibular nerve"
     ],
     "answer": 3,
-    "why": "Mastication = V3; facial expression = VII."
+    "why": "Mastication = V3. Facial expression = VII.",
+    "notes": [
+     "True.",
+     "True.",
+     "True.",
+     ""
+    ]
    },
    {
     "q": "Muscles of facial expression act on the openings of the face as:",
@@ -8114,7 +10511,14 @@ SINA.papers = [
      "Protractors of the tongue",
      "Elevators of the mandible"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Pharyngeal muscles.",
+     "Genioglossus.",
+     "Mastication muscles."
+    ],
+    "why": "Facial muscles ring the eyes, nose and mouth as sphincters and dilators."
    },
    {
     "q": "Which muscle near the eye is NOT supplied by the facial nerve?",
@@ -8125,7 +10529,13 @@ SINA.papers = [
      "Orbicularis oculi"
     ],
     "answer": 0,
-    "why": "Levator palpebrae superioris = CN III (its smooth superior tarsal part is sympathetic)."
+    "why": "Levator palpebrae superioris = CN III (its smooth superior tarsal part is sympathetic).",
+    "notes": [
+     "",
+     "Facial nerve.",
+     "Facial nerve.",
+     "Facial nerve."
+    ]
    },
    {
     "q": "The two bellies of occipitofrontalis are joined by the:",
@@ -8135,7 +10545,14 @@ SINA.papers = [
      "Galea aponeurotica",
      "Temporal fascia"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "No.",
+     "Neck muscle.",
+     "",
+     "Covers temporalis."
+    ],
+    "why": "The frontal and occipital bellies are linked by the galea aponeurotica."
    },
    {
     "q": "The frontal belly of occipitofrontalis:",
@@ -8146,7 +10563,13 @@ SINA.papers = [
      "Draws the scalp backward"
     ],
     "answer": 1,
-    "why": "It arises from the galea; no bony attachment."
+    "why": "It arises from the galea. No bony attachment.",
+    "notes": [
+     "Orbicularis oculi.",
+     "",
+     "It has no bony origin.",
+     "Occipital belly."
+    ]
    },
    {
     "q": "Gentle, involuntary closure of the eyelids (blinking) is produced by:",
@@ -8156,7 +10579,14 @@ SINA.papers = [
      "Levator palpebrae superioris",
      "Palpebral part of orbicularis oculi"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Frowning.",
+     "Forceful closure.",
+     "Opens the eye.",
+     ""
+    ],
+    "why": "The palpebral part of orbicularis oculi closes the lids gently, as in blinking."
    },
    {
     "q": "Forceful, voluntary closure of the eye is produced by:",
@@ -8166,7 +10596,14 @@ SINA.papers = [
      "Palpebral part of orbicularis oculi",
      "Orbital part of orbicularis oculi"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Raises the lid.",
+     "Wrinkles the nose bridge.",
+     "Gentle closure.",
+     ""
+    ],
+    "why": "The orbital part of orbicularis oculi squeezes the eye shut."
    },
    {
     "q": "The 'frowning muscle' is:",
@@ -8177,7 +10614,13 @@ SINA.papers = [
      "Corrugator supercilii"
     ],
     "answer": 3,
-    "why": "Corrugator draws the eyebrows medially and downward."
+    "why": "Corrugator draws the eyebrows medially and downward.",
+    "notes": [
+     "Pulls the angle laterally.",
+     "Pouting.",
+     "Nose bridge wrinkles.",
+     ""
+    ]
    },
    {
     "q": "Transverse wrinkles over the bridge of the nose are made by:",
@@ -8187,7 +10630,14 @@ SINA.papers = [
      "Corrugator supercilii",
      "Depressor septi"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Compresses the nostril.",
+     "Vertical frown lines.",
+     "Pulls the septum down."
+    ],
+    "why": "Procerus pulls the eyebrows down, making transverse wrinkles over the bridge of the nose."
    },
    {
     "q": "Which is NOT a muscle of the nose?",
@@ -8197,7 +10647,14 @@ SINA.papers = [
      "Depressor septi",
      "Procerus"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Nose muscle.",
+     "Nose muscle.",
+     "Nose muscle."
+    ],
+    "why": "Buccinator is the cheek muscle. Nasalis, depressor septi and procerus act on the nose."
    },
    {
     "q": "The alar part of nasalis:",
@@ -8208,7 +10665,13 @@ SINA.papers = [
      "Compresses the nasal aperture"
     ],
     "answer": 1,
-    "why": "The transverse part compresses."
+    "why": "The transverse part compresses.",
+    "notes": [
+     "Levator labii superioris.",
+     "",
+     "Depressor septi.",
+     "Transverse part."
+    ]
    },
    {
     "q": "Narrowing and closing the mouth, as in whistling, is the action of:",
@@ -8218,7 +10681,14 @@ SINA.papers = [
      "Orbicularis oris",
      "Zygomaticus major"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Pulls laterally.",
+     "Elevates the angle.",
+     "",
+     "Elevates the angle."
+    ],
+    "why": "Orbicularis oris closes and purses the lips."
    },
    {
     "q": "The buccinator is supplied by:",
@@ -8229,7 +10699,13 @@ SINA.papers = [
      "The buccal nerve of V3"
     ],
     "answer": 2,
-    "why": "The buccal nerve of V3 is only sensory to the cheek."
+    "why": "The buccal nerve of V3 is only sensory to the cheek.",
+    "notes": [
+     "Tongue.",
+     "Pharynx.",
+     "",
+     "Sensory only."
+    ]
    },
    {
     "q": "The pterygomandibular raphe separates the buccinator from:",
@@ -8240,7 +10716,13 @@ SINA.papers = [
      "The superior constrictor of the pharynx"
     ],
     "answer": 3,
-    "why": "Buccinator in front, superior constrictor behind."
+    "why": "Buccinator in front, superior constrictor behind.",
+    "notes": [
+     "Lips.",
+     "Superficial.",
+     "Deep chewing muscle.",
+     ""
+    ]
    },
    {
     "q": "Keeping food between the teeth during chewing is a function of:",
@@ -8250,7 +10732,14 @@ SINA.papers = [
      "Orbicularis oris",
      "Masseter"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Neck.",
+     "",
+     "Lips.",
+     "Elevates the mandible."
+    ],
+    "why": "Buccinator presses the cheek against the teeth, keeping food between them."
    },
    {
     "q": "The smiling muscle that elevates the angle of the mouth from the zygomatic bone is:",
@@ -8260,7 +10749,14 @@ SINA.papers = [
      "Depressor anguli oris",
      "Mentalis"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Pulls laterally.",
+     "Depresses.",
+     "Chin."
+    ],
+    "why": "Zygomaticus major runs from the zygomatic bone to the angle of the mouth, pulling it up and out."
    },
    {
     "q": "The muscle that arises from the masseteric fascia and pulls the angle of the mouth laterally is:",
@@ -8270,7 +10766,14 @@ SINA.papers = [
      "Levator anguli oris",
      "Buccinator"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Upper lip.",
+     "",
+     "Canine fossa.",
+     "Cheek wall."
+    ],
+    "why": "Risorius arises from the masseteric fascia and pulls the angle of the mouth laterally."
    },
    {
     "q": "Levator labii superioris alaeque nasi arises from:",
@@ -8280,7 +10783,14 @@ SINA.papers = [
      "The nasal bone",
      "The zygomatic arch"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "No.",
+     "",
+     "No.",
+     "No."
+    ],
+    "why": "This muscle arises from the frontal process of the maxilla and lifts the lip and the ala."
    },
    {
     "q": "Levator anguli oris arises from:",
@@ -8291,7 +10801,13 @@ SINA.papers = [
      "The canine fossa of the maxilla"
     ],
     "answer": 3,
-    "why": "It raises the angle of the mouth while smiling."
+    "why": "It raises the angle of the mouth while smiling.",
+    "notes": [
+     "Risorius.",
+     "Zygomaticus.",
+     "Lower group.",
+     ""
+    ]
    },
    {
     "q": "The 'pouting muscle' is:",
@@ -8301,7 +10817,14 @@ SINA.papers = [
      "Corrugator supercilii",
      "Mentalis"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Lateral pull.",
+     "Nose bridge.",
+     "Frowning.",
+     ""
+    ],
+    "why": "Mentalis raises and wrinkles the chin skin, pushing the lower lip out."
    },
    {
     "q": "Which muscle belongs to the UPPER group of mouth muscles?",
@@ -8311,7 +10834,14 @@ SINA.papers = [
      "Depressor labii inferioris",
      "Depressor anguli oris"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Lower group.",
+     "",
+     "Lower group.",
+     "Lower group."
+    ],
+    "why": "Levator anguli oris is in the upper group. Mentalis and the two depressors are in the lower group."
    },
    {
     "q": "Platysma is supplied by the:",
@@ -8321,7 +10851,14 @@ SINA.papers = [
      "Cervical branch of the facial nerve",
      "Ansa cervicalis"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Mastication.",
+     "Lower lip and chin.",
+     "",
+     "Infrahyoid muscles."
+    ],
+    "why": "Platysma gets the cervical branch of VII."
    },
    {
     "q": "Which nerve is NOT a terminal branch of the facial nerve in the face?",
@@ -8332,7 +10869,13 @@ SINA.papers = [
      "Temporal"
     ],
     "answer": 0,
-    "why": "The auriculotemporal is a branch of V3."
+    "why": "The auriculotemporal is a branch of V3.",
+    "notes": [
+     "",
+     "Terminal branch.",
+     "Terminal branch.",
+     "Terminal branch."
+    ]
    },
    {
     "q": "Mentalis is supplied by which branch of the facial nerve?",
@@ -8342,7 +10885,14 @@ SINA.papers = [
      "Cervical",
      "Temporal"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Orbicularis oculi.",
+     "",
+     "Platysma.",
+     "Forehead."
+    ],
+    "why": "The marginal mandibular branch supplies the lower lip and chin muscles, mentalis included."
    },
    {
     "q": "A patient cannot close the right eye, cannot raise the right eyebrow and the right corner of the mouth droops. The lesion is:",
@@ -8353,7 +10903,13 @@ SINA.papers = [
      "Right oculomotor palsy"
     ],
     "answer": 0,
-    "why": "Whole half-face including forehead = LMN lesion of CN VII. An UMN (stroke) lesion spares the forehead."
+    "why": "Whole half-face including forehead = LMN lesion of CN VII. An UMN (stroke) lesion spares the forehead.",
+    "notes": [
+     "",
+     "Sensory and chewing.",
+     "Would spare the forehead and hit the left side.",
+     "Ptosis and eye deviation."
+    ]
    },
    {
     "q": "The muscles of mastication are supplied by the:",
@@ -8363,7 +10919,14 @@ SINA.papers = [
      "Maxillary nerve (V2)",
      "Facial nerve"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Tongue.",
+     "Sensory only.",
+     "Facial expression."
+    ],
+    "why": "All four muscles of mastication come from the first arch and are supplied by V3."
    },
    {
     "q": "Temporalis: all of the following are correct EXCEPT:",
@@ -8374,7 +10937,13 @@ SINA.papers = [
      "Inserts on the angle of the mandible"
     ],
     "answer": 3,
-    "why": "Temporalis inserts on the coronoid process; masseter on the angle."
+    "why": "Temporalis inserts on the coronoid process. Masseter on the angle.",
+    "notes": [
+     "True.",
+     "True.",
+     "True.",
+     ""
+    ]
    },
    {
     "q": "The masseter arises from the:",
@@ -8385,7 +10954,13 @@ SINA.papers = [
      "Zygomatic arch"
     ],
     "answer": 3,
-    "why": "It inserts on the angle and ramus up to the coronoid."
+    "why": "It inserts on the angle and ramus up to the coronoid.",
+    "notes": [
+     "Pterygoid muscles.",
+     "Medial pterygoid superficial head.",
+     "Temporalis.",
+     ""
+    ]
    },
    {
     "q": "The lateral pterygoid inserts on the:",
@@ -8395,7 +10970,14 @@ SINA.papers = [
      "Pterygoid fovea of the neck, the TMJ capsule and disc",
      "Angle of the mandible"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Medial pterygoid.",
+     "Temporalis.",
+     "",
+     "Masseter and medial pterygoid."
+    ],
+    "why": "Lateral pterygoid inserts on the pterygoid fovea, the capsule and the disc."
    },
    {
     "q": "The only muscle of mastication that helps open the mouth is:",
@@ -8405,7 +10987,14 @@ SINA.papers = [
      "Lateral pterygoid",
      "Temporalis"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Elevates.",
+     "Elevates.",
+     "",
+     "Elevates."
+    ],
+    "why": "Lateral pterygoid pulls the condyle and disc forward, which helps open the mouth."
    },
    {
     "q": "The medial pterygoid inserts on the:",
@@ -8415,7 +11004,14 @@ SINA.papers = [
      "Articular disc",
      "Coronoid process"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Lateral pterygoid.",
+     "",
+     "Lateral pterygoid.",
+     "Temporalis."
+    ],
+    "why": "Medial pterygoid inserts on the medial surface of the ramus and angle."
    },
    {
     "q": "Actions of the medial pterygoid: all of the following are correct EXCEPT:",
@@ -8425,7 +11021,14 @@ SINA.papers = [
      "Grinding when acting alternately",
      "Protrudes the mandible (both sides)"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "True.",
+     "",
+     "True.",
+     "True."
+    ],
+    "why": "Medial pterygoid elevates, protrudes and grinds. It does not depress the mandible."
    },
    {
     "q": "Which muscle does NOT elevate the mandible?",
@@ -8435,7 +11038,14 @@ SINA.papers = [
      "Medial pterygoid",
      "Lateral pterygoid"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Elevates.",
+     "Elevates.",
+     "Elevates.",
+     ""
+    ],
+    "why": "Temporalis, masseter and medial pterygoid close the jaw. Lateral pterygoid protrudes and helps open it."
    },
    {
     "q": "Depression of the mandible (opening the mouth) is mostly caused by:",
@@ -8446,7 +11056,13 @@ SINA.papers = [
      "Gravity"
     ],
     "answer": 3,
-    "why": "Digastric, geniohyoid and mylohyoid assist against resistance."
+    "why": "Digastric, geniohyoid and mylohyoid assist against resistance.",
+    "notes": [
+     "Elevates.",
+     "Elevates.",
+     "Elevates.",
+     ""
+    ]
    },
    {
     "q": "The articular surfaces of the TMJ are covered by:",
@@ -8456,7 +11072,14 @@ SINA.papers = [
      "Fibrocartilage",
      "Synovial membrane only"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "No.",
+     "Unusual, the TMJ is an exception.",
+     "",
+     "No."
+    ],
+    "why": "The TMJ surfaces are covered with fibrocartilage, not hyaline."
    },
    {
     "q": "Which is NOT a ligament of the TMJ?",
@@ -8466,7 +11089,14 @@ SINA.papers = [
      "Sphenomandibular ligament",
      "Lateral ligament"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "TMJ ligament.",
+     "TMJ ligament.",
+     "TMJ ligament."
+    ],
+    "why": "The pterygomandibular raphe joins buccinator and the superior constrictor. It is not a TMJ ligament."
    },
    {
     "q": "The lateral (temporomandibular) ligament prevents:",
@@ -8476,7 +11106,14 @@ SINA.papers = [
      "Anterior dislocation",
      "Elevation"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "No.",
+     "",
+     "No.",
+     "No."
+    ],
+    "why": "The lateral ligament stops the condyle from being pushed back."
    },
    {
     "q": "Protrusion and retraction of the mandible take place in:",
@@ -8487,7 +11124,13 @@ SINA.papers = [
      "The upper cavity of the TMJ"
     ],
     "answer": 3,
-    "why": "The lower cavity is the hinge (elevation/depression)."
+    "why": "The lower cavity is the hinge (elevation/depression).",
+    "notes": [
+     "Neck rotation.",
+     "Hinge movement.",
+     "Fused in adults.",
+     ""
+    ]
    },
    {
     "q": "TMJ dislocation is usually:",
@@ -8497,7 +11140,14 @@ SINA.papers = [
      "Posterior, with the mouth closed",
      "Superior into the cranial fossa"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Rare.",
+     "",
+     "Prevented by the lateral ligament.",
+     "Rare."
+    ],
+    "why": "The condyle slips in front of the articular eminence, so the mouth stays open."
    },
    {
     "q": "Relations of the TMJ: all of the following are correct EXCEPT:",
@@ -8508,7 +11158,13 @@ SINA.papers = [
      "Posteriorly: the coronoid process"
     ],
     "answer": 3,
-    "why": "Posteriorly: tympanic plate of the external acoustic meatus."
+    "why": "Posteriorly: tympanic plate of the external acoustic meatus.",
+    "notes": [
+     "True.",
+     "True.",
+     "True.",
+     ""
+    ]
    },
    {
     "q": "Which nerve is at risk in a high-energy TMJ injury?",
@@ -8519,7 +11175,13 @@ SINA.papers = [
      "Optic nerve"
     ],
     "answer": 0,
-    "why": "The facial nerve is also close to the joint."
+    "why": "The auriculotemporal nerve runs just behind and medial to the joint.",
+    "notes": [
+     "",
+     "Tongue, not near.",
+     "Deep, in the floor of the mouth.",
+     "Orbit."
+    ]
    }
   ],
   "part": "Anatomy (face, mouth, nose, eye)"
@@ -8546,7 +11208,13 @@ SINA.papers = [
      "The external carotid"
     ],
     "answer": 2,
-    "why": "Left common carotid arises directly from the arch."
+    "why": "Left common carotid arises directly from the arch.",
+    "notes": [
+     "No.",
+     "That is the left one.",
+     "",
+     "No."
+    ]
    },
    {
     "q": "The common carotid artery bifurcates at the level of:",
@@ -8556,7 +11224,14 @@ SINA.papers = [
      "The sternoclavicular joint",
      "The cricoid cartilage (C6)"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Too high.",
+     "",
+     "Too low.",
+     "Too low."
+    ],
+    "why": "The common carotid divides at the upper border of the thyroid cartilage, C3 to C4."
    },
    {
     "q": "At its origin, the external carotid artery lies:",
@@ -8567,7 +11242,13 @@ SINA.papers = [
      "Inside the parotid gland"
     ],
     "answer": 0,
-    "why": "It ends lateral to the ICA."
+    "why": "It ends lateral to the ICA.",
+    "notes": [
+     "",
+     "Reversed.",
+     "No.",
+     "Only at its end."
+    ]
    },
    {
     "q": "The external carotid artery ends:",
@@ -8577,7 +11258,14 @@ SINA.papers = [
      "At the foramen spinosum",
      "At the angle of the mandible as the occipital artery"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Those are collateral branches.",
+     "",
+     "That is the middle meningeal.",
+     "The occipital is collateral."
+    ],
+    "why": "The external carotid ends in the parotid as the superficial temporal and maxillary arteries."
    },
    {
     "q": "Which structure passes between the external and internal carotid arteries?",
@@ -8588,7 +11276,13 @@ SINA.papers = [
      "Glossopharyngeal nerve"
     ],
     "answer": 3,
-    "why": "Also styloglossus, stylopharyngeus and the pharyngeal branch of the vagus."
+    "why": "Also styloglossus, stylopharyngeus and the pharyngeal branch of the vagus.",
+    "notes": [
+     "Crosses both, superficially.",
+     "In the parotid, lateral.",
+     "Lateral to the ICA.",
+     ""
+    ]
    },
    {
     "q": "Within the parotid gland the external carotid artery is crossed by the:",
@@ -8598,7 +11292,14 @@ SINA.papers = [
      "Vagus nerve",
      "Lingual nerve"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Neck, deep.",
+     "",
+     "Medial, carotid sheath.",
+     "Floor of the mouth."
+    ],
+    "why": "The facial nerve crosses superficial to the external carotid inside the parotid."
    },
    {
     "q": "Which artery is NOT a branch of the external carotid?",
@@ -8609,7 +11310,13 @@ SINA.papers = [
      "Lingual"
     ],
     "answer": 1,
-    "why": "The ophthalmic is the first branch of the internal carotid."
+    "why": "The ophthalmic is the first branch of the internal carotid.",
+    "notes": [
+     "ECA branch.",
+     "",
+     "ECA branch.",
+     "ECA branch."
+    ]
    },
    {
     "q": "The smallest branch of the external carotid is:",
@@ -8619,7 +11326,14 @@ SINA.papers = [
      "Posterior auricular",
      "Occipital"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Larger.",
+     "Larger.",
+     "Larger."
+    ],
+    "why": "The ascending pharyngeal is the smallest ECA branch."
    },
    {
     "q": "The terminal branches of the external carotid artery are:",
@@ -8629,7 +11343,14 @@ SINA.papers = [
      "Occipital and posterior auricular",
      "Superficial temporal and maxillary"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Collateral.",
+     "Facial is collateral.",
+     "Collateral.",
+     ""
+    ],
+    "why": "The two terminal branches of the external carotid are the superficial temporal and maxillary arteries."
    },
    {
     "q": "The superior laryngeal artery is a branch of the:",
@@ -8639,7 +11360,14 @@ SINA.papers = [
      "Inferior thyroid artery",
      "Lingual artery"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "No.",
+     "",
+     "Thyrocervical trunk branch, gives the inferior laryngeal.",
+     "No."
+    ],
+    "why": "The superior laryngeal artery comes off the superior thyroid artery."
    },
    {
     "q": "The lingual artery is divided into three parts by the:",
@@ -8649,7 +11377,14 @@ SINA.papers = [
      "Hyoglossus",
      "Mylohyoid"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "No.",
+     "Lies medial.",
+     "",
+     "Floor."
+    ],
+    "why": "The lingual artery runs deep to hyoglossus, which divides it into three parts."
    },
    {
     "q": "Which is NOT a branch of the lingual artery?",
@@ -8660,7 +11395,13 @@ SINA.papers = [
      "Dorsal lingual"
     ],
     "answer": 1,
-    "why": "The superior laryngeal artery is a branch of the superior thyroid artery."
+    "why": "The superior laryngeal artery is a branch of the superior thyroid artery.",
+    "notes": [
+     "Branch.",
+     "",
+     "Branch.",
+     "Branch."
+    ]
    },
    {
     "q": "The facial artery: all of the following are correct EXCEPT:",
@@ -8671,7 +11412,13 @@ SINA.papers = [
      "Crosses the mandible at the anterior border of the masseter"
     ],
     "answer": 2,
-    "why": "It ends as the angular artery."
+    "why": "It ends as the angular artery.",
+    "notes": [
+     "True.",
+     "True.",
+     "",
+     "True."
+    ]
    },
    {
     "q": "Which is a CERVICAL branch of the facial artery?",
@@ -8682,7 +11429,13 @@ SINA.papers = [
      "Submental"
     ],
     "answer": 3,
-    "why": "Also ascending palatine, tonsillar and glandular."
+    "why": "Also ascending palatine, tonsillar and glandular.",
+    "notes": [
+     "Facial branch.",
+     "Termination.",
+     "Facial branch.",
+     ""
+    ]
    },
    {
     "q": "The termination of the facial artery is the:",
@@ -8692,7 +11445,14 @@ SINA.papers = [
      "Lateral nasal artery",
      "Submental artery"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Facial branch.",
+     "",
+     "Facial branch.",
+     "Cervical branch."
+    ],
+    "why": "The facial artery ends as the angular artery at the medial angle of the eye."
    },
    {
     "q": "The occipital artery: all of the following are correct EXCEPT:",
@@ -8703,7 +11463,13 @@ SINA.papers = [
      "Gives meningeal branches to the dura"
     ],
     "answer": 1,
-    "why": "The terminal branches are the superficial temporal and maxillary."
+    "why": "The terminal branches are the superficial temporal and maxillary.",
+    "notes": [
+     "True.",
+     "",
+     "True.",
+     "True."
+    ]
    },
    {
     "q": "The smallest branch of the external carotid gives the inferior tympanic artery. It is the:",
@@ -8713,7 +11479,14 @@ SINA.papers = [
      "Superior thyroid artery",
      "Ascending pharyngeal artery"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Larger.",
+     "Larger.",
+     "Larger.",
+     ""
+    ],
+    "why": "The ascending pharyngeal, smallest ECA branch, gives the inferior tympanic artery."
    },
    {
     "q": "The stylomastoid artery, entering the stylomastoid foramen, is a branch of the:",
@@ -8723,7 +11496,14 @@ SINA.papers = [
      "Posterior auricular artery",
      "Maxillary artery"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "No.",
+     "No.",
+     "",
+     "No."
+    ],
+    "why": "The posterior auricular artery gives the stylomastoid artery."
    },
    {
     "q": "The transverse facial artery is a branch of the:",
@@ -8733,7 +11513,14 @@ SINA.papers = [
      "Superficial temporal artery",
      "Facial artery"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "No.",
+     "No.",
+     "",
+     "No."
+    ],
+    "why": "The transverse facial artery comes from the superficial temporal artery inside the parotid."
    },
    {
     "q": "The maxillary artery: all of the following are correct EXCEPT:",
@@ -8744,7 +11531,13 @@ SINA.papers = [
      "Is divided into three parts by the lateral pterygoid"
     ],
     "answer": 2,
-    "why": "Its middle meningeal branch uses the foramen spinosum; the maxillary artery itself enters the pterygopalatine fossa."
+    "why": "Its middle meningeal branch uses the foramen spinosum. The maxillary artery itself enters the pterygopalatine fossa.",
+    "notes": [
+     "True.",
+     "True.",
+     "",
+     "True."
+    ]
    },
    {
     "q": "Which structure is NOT supplied by the maxillary artery?",
@@ -8754,7 +11547,14 @@ SINA.papers = [
      "Muscles of mastication",
      "Thyroid gland"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Supplied.",
+     "Through the middle meningeal.",
+     "Supplied.",
+     ""
+    ],
+    "why": "The thyroid gets the superior and inferior thyroid arteries."
    },
    {
     "q": "The middle meningeal artery enters the skull through the:",
@@ -8764,7 +11564,14 @@ SINA.papers = [
      "Foramen ovale",
      "Foramen spinosum"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "V2.",
+     "Veins and nerves IX to XI.",
+     "V3.",
+     ""
+    ],
+    "why": "The middle meningeal artery enters through the foramen spinosum."
    },
    {
     "q": "Which artery supplies the jaw, muscles of mastication and meninges?",
@@ -8775,7 +11582,13 @@ SINA.papers = [
      "Superior thyroid"
     ],
     "answer": 0,
-    "why": "Question from the Anatomy 3 mock test."
+    "why": "Question from the Anatomy 3 mock test.",
+    "notes": [
+     "",
+     "Face.",
+     "Scalp.",
+     "Thyroid."
+    ]
    },
    {
     "q": "The angular vein is formed by:",
@@ -8786,7 +11599,13 @@ SINA.papers = [
      "Superficial temporal and maxillary veins"
     ],
     "answer": 1,
-    "why": "Formed at the medial angle of the eye; continues as the facial vein."
+    "why": "Formed at the medial angle of the eye. Continues as the facial vein.",
+    "notes": [
+     "Those form the common facial vein.",
+     "",
+     "No.",
+     "Those form the retromandibular vein."
+    ]
    },
    {
     "q": "The common facial vein drains into the:",
@@ -8796,7 +11615,14 @@ SINA.papers = [
      "Pterygoid plexus",
      "Internal jugular vein"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "No.",
+     "No.",
+     "No.",
+     ""
+    ],
+    "why": "The common facial vein drains into the internal jugular vein."
    },
    {
     "q": "The retromandibular vein: all of the following are correct EXCEPT:",
@@ -8807,7 +11633,13 @@ SINA.papers = [
      "Is formed by the facial and angular veins"
     ],
     "answer": 3,
-    "why": "It is formed by the superficial temporal and maxillary veins."
+    "why": "It is formed by the superficial temporal and maxillary veins.",
+    "notes": [
+     "True.",
+     "True.",
+     "True.",
+     ""
+    ]
    },
    {
     "q": "The maxillary vein is formed from:",
@@ -8818,7 +11650,13 @@ SINA.papers = [
      "The cavernous sinus directly"
     ],
     "answer": 2,
-    "why": "In the infratemporal fossa; joins the superficial temporal vein to form the retromandibular vein."
+    "why": "In the infratemporal fossa. Joins the superficial temporal vein to form the retromandibular vein.",
+    "notes": [
+     "No.",
+     "No.",
+     "",
+     "No."
+    ]
    },
    {
     "q": "The external jugular vein drains into the:",
@@ -8828,7 +11666,14 @@ SINA.papers = [
      "Brachiocephalic vein directly",
      "Subclavian vein"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Intracranial.",
+     "No.",
+     "No.",
+     ""
+    ],
+    "why": "The external jugular vein ends in the subclavian vein."
    },
    {
     "q": "The internal jugular vein: all of the following are correct EXCEPT:",
@@ -8839,7 +11684,13 @@ SINA.papers = [
      "Leaves the skull through the jugular foramen"
     ],
     "answer": 1,
-    "why": "It continues the sigmoid sinus."
+    "why": "It continues the sigmoid sinus.",
+    "notes": [
+     "True.",
+     "",
+     "True.",
+     "True."
+    ]
    },
    {
     "q": "A facial infection can spread to the cavernous sinus through:",
@@ -8849,7 +11700,14 @@ SINA.papers = [
      "The facial artery",
      "The external jugular vein"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Lymph does not reach the sinus.",
+     "Arteries flow away.",
+     "No."
+    ],
+    "why": "Valveless facial veins connect to the cavernous sinus through the ophthalmic veins and the pterygoid plexus."
    },
    {
     "q": "A patient squeezes a boil beside the nose and days later develops proptosis, ophthalmoplegia and fever. The most likely complication is:",
@@ -8860,7 +11718,13 @@ SINA.papers = [
      "Bell's palsy"
     ],
     "answer": 0,
-    "why": "Spread through the facial/angular vein → ophthalmic veins → cavernous sinus (III, IV, VI, V1 affected)."
+    "why": "Spread through the facial/angular vein → ophthalmic veins → cavernous sinus (III, IV, VI, V1 affected).",
+    "notes": [
+     "",
+     "Gland swelling.",
+     "Facial pain.",
+     "Facial weakness, no fever."
+    ]
    },
    {
     "q": "The deep facial vein connects the facial vein with the:",
@@ -8870,7 +11734,14 @@ SINA.papers = [
      "Pterygoid venous plexus",
      "Subclavian vein"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "No.",
+     "No.",
+     "",
+     "No."
+    ],
+    "why": "The deep facial vein links the facial vein to the pterygoid plexus."
    },
    {
     "q": "Lymph from the forehead, lateral eyelids and conjunctiva drains first to:",
@@ -8880,7 +11751,14 @@ SINA.papers = [
      "Submental nodes",
      "Submandibular nodes"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Back of the scalp.",
+     "",
+     "Chin and lower lip.",
+     "Cheeks and upper lip."
+    ],
+    "why": "Lateral face, forehead and lateral eyelids drain to preauricular nodes."
    },
    {
     "q": "Lymph from the cheeks, upper lip and lateral nose drains first to:",
@@ -8890,7 +11768,14 @@ SINA.papers = [
      "Supraclavicular nodes",
      "Submental nodes"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Lateral face.",
+     "Too far.",
+     "Chin."
+    ],
+    "why": "The cheeks, upper lip and lateral nose drain to submandibular nodes."
    },
    {
     "q": "Lymph from the lower lip, chin and tip of the tongue drains first to:",
@@ -8901,7 +11786,13 @@ SINA.papers = [
      "Retropharyngeal nodes"
     ],
     "answer": 2,
-    "why": "Then to the deep cervical chain."
+    "why": "Then to the deep cervical chain.",
+    "notes": [
+     "Cheek and upper lip.",
+     "Lateral face.",
+     "",
+     "Deep structures."
+    ]
    },
    {
     "q": "Final lymphatic drainage of the face: all of the following are correct EXCEPT:",
@@ -8912,7 +11803,13 @@ SINA.papers = [
      "Into the right lymphatic duct on the right"
     ],
     "answer": 0,
-    "why": "Facial lymph ends in the cervical nodes and jugular trunks."
+    "why": "Facial lymph ends in the cervical nodes and jugular trunks.",
+    "notes": [
+     "",
+     "True.",
+     "True.",
+     "True."
+    ]
    },
    {
     "q": "Which statement is correct?",
@@ -8923,7 +11820,13 @@ SINA.papers = [
      "The retromandibular vein drains only into the subclavian vein"
     ],
     "answer": 1,
-    "why": "Adapted from the 2026 mock exam."
+    "why": "Adapted from the 2026 mock exam.",
+    "notes": [
+     "They are collateral.",
+     "",
+     "External carotid.",
+     "Mainly to the facial and external jugular veins."
+    ]
    },
    {
     "q": "Within the parotid gland, from superficial to deep:",
@@ -8934,7 +11837,13 @@ SINA.papers = [
      "Facial nerve, retromandibular vein, external carotid artery"
     ],
     "answer": 3,
-    "why": "Classic ordering of the parotid contents."
+    "why": "Classic ordering of the parotid contents.",
+    "notes": [
+     "Wrong order.",
+     "Wrong order.",
+     "Wrong order.",
+     ""
+    ]
    }
   ],
   "part": "Anatomy (face, mouth, nose, eye)"
@@ -8960,7 +11869,14 @@ SINA.papers = [
      "The epiglottis",
      "The laryngeal inlet"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "The palatopharyngeal folds lie behind the isthmus, in the oropharynx.",
+     "",
+     "Part of the larynx.",
+     "Part of the larynx."
+    ],
+    "why": "The oral cavity ends at the oropharyngeal isthmus, bounded by the palatoglossal folds."
    },
    {
     "q": "With the jaws closed, the vestibule communicates with the oral cavity proper:",
@@ -8971,7 +11887,13 @@ SINA.papers = [
      "Between the central incisors"
     ],
     "answer": 0,
-    "why": "There is a gap behind the last molars even with the teeth together."
+    "why": "There is a gap behind the last molars even with the teeth together.",
+    "notes": [
+     "",
+     "That is the opening to the outside.",
+     "The submandibular duct opening.",
+     "Closed when the teeth meet."
+    ]
    },
    {
     "q": "The lateral wall of the vestibule (the cheek) is formed by:",
@@ -8982,7 +11904,13 @@ SINA.papers = [
      "Mylohyoid"
     ],
     "answer": 2,
-    "why": "Covered by skin outside and mucosa inside."
+    "why": "Covered by skin outside and mucosa inside.",
+    "notes": [
+     "Lies outside the cheek, over the ramus.",
+     "Forms the lips.",
+     "",
+     "Forms the floor of the mouth."
+    ]
    },
    {
     "q": "The parotid duct opens:",
@@ -8993,7 +11921,13 @@ SINA.papers = [
      "Along the sublingual fold"
     ],
     "answer": 0,
-    "why": "Stensen's duct pierces the buccinator."
+    "why": "Stensen's duct pierces the buccinator.",
+    "notes": [
+     "",
+     "Submandibular duct.",
+     "Upper, not lower.",
+     "Sublingual ducts."
+    ]
    },
    {
     "q": "The floor of the oral cavity proper is formed mainly by:",
@@ -9003,7 +11937,14 @@ SINA.papers = [
      "Buccinator",
      "Hyoglossus"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "A muscle of mastication.",
+     "",
+     "Forms the cheek.",
+     "A tongue muscle."
+    ],
+    "why": "The two mylohyoid muscles form the muscular floor of the mouth, the diaphragma oris."
    },
    {
     "q": "On the floor of the mouth: all of the following are correct EXCEPT:",
@@ -9013,7 +11954,14 @@ SINA.papers = [
      "The frenulum connects the tongue to the floor in the midline",
      "The parotid duct opens beside the frenulum"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "True: it raises the fold.",
+     "True.",
+     "True.",
+     ""
+    ],
+    "why": "The parotid duct opens in the vestibule opposite the upper second molar, not on the floor of the mouth."
    },
    {
     "q": "Sensation from the mucosa of the cheek is carried by:",
@@ -9024,7 +11972,13 @@ SINA.papers = [
      "The buccal branch of the facial nerve"
     ],
     "answer": 2,
-    "why": "The buccal nerve (V3) is sensory; the buccal branch of VII is motor."
+    "why": "The buccal nerve (V3) is sensory. The buccal branch of VII is motor.",
+    "notes": [
+     "Hard palate.",
+     "Tongue and floor of the mouth.",
+     "",
+     "Motor only."
+    ]
    },
    {
     "q": "Motor supply to buccinator and orbicularis oris is from:",
@@ -9034,7 +11988,14 @@ SINA.papers = [
      "The facial nerve",
      "The hypoglossal nerve"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Pharynx.",
+     "Mastication.",
+     "",
+     "Tongue."
+    ],
+    "why": "Buccinator and orbicularis oris are muscles of facial expression, supplied by the facial nerve."
    },
    {
     "q": "The tongue: all of the following are correct EXCEPT:",
@@ -9044,7 +12005,14 @@ SINA.papers = [
      "Is made of smooth muscle",
      "Has oral, pharyngeal and root parts"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "True.",
+     "True.",
+     "",
+     "True."
+    ],
+    "why": "The tongue is striated muscle, split by a median septum, with oral, pharyngeal and root parts."
    },
    {
     "q": "The sulcus terminalis:",
@@ -9055,7 +12023,13 @@ SINA.papers = [
      "Has the vallate papillae behind it"
     ],
     "answer": 0,
-    "why": "Vallate papillae sit just in front of the sulcus; the foramen caecum is at its apex."
+    "why": "Vallate papillae sit just in front of the sulcus. The foramen caecum is at its apex.",
+    "notes": [
+     "",
+     "It is on the dorsum.",
+     "It is at the apex of the V, at the back.",
+     "They lie just in front of it."
+    ]
    },
    {
     "q": "The foramen caecum of the tongue marks:",
@@ -9065,7 +12039,14 @@ SINA.papers = [
      "The opening of the sublingual ducts",
      "The upper end of the thyroglossal duct"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "The lingual tonsil lies behind it.",
+     "Sublingual papilla.",
+     "Sublingual fold.",
+     ""
+    ],
+    "why": "The foramen caecum is the remnant of the upper end of the thyroglossal duct, from which the thyroid descended."
    },
    {
     "q": "Which is NOT found on the anterior two thirds of the dorsum of the tongue?",
@@ -9076,7 +12057,13 @@ SINA.papers = [
      "The lingual tonsil"
     ],
     "answer": 3,
-    "why": "The posterior third has no papillae but the lingual tonsil."
+    "why": "The posterior third has no papillae but the lingual tonsil.",
+    "notes": [
+     "Present.",
+     "Present, just in front of the sulcus.",
+     "Present.",
+     ""
+    ]
    },
    {
     "q": "Which is found on the ventral surface of the tongue?",
@@ -9086,7 +12073,14 @@ SINA.papers = [
      "The foramen caecum",
      "The vallate papillae"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Posterior third of the dorsum.",
+     "",
+     "Dorsum.",
+     "Dorsum."
+    ],
+    "why": "The ventral surface is smooth, with the frenulum, the deep lingual veins and the plica fimbriata."
    },
    {
     "q": "The intrinsic muscles of the tongue:",
@@ -9097,7 +12091,13 @@ SINA.papers = [
      "Are supplied by the lingual nerve"
     ],
     "answer": 1,
-    "why": "Moving the tongue is the role of the extrinsic muscles."
+    "why": "Moving the tongue is the role of the extrinsic muscles.",
+    "notes": [
+     "Extrinsic muscles do that.",
+     "",
+     "They lie wholly within the tongue.",
+     "Hypoglossal nerve."
+    ]
    },
    {
     "q": "Which is NOT an extrinsic muscle of the tongue?",
@@ -9108,7 +12108,13 @@ SINA.papers = [
      "Genioglossus"
     ],
     "answer": 2,
-    "why": "Mylohyoid forms the floor of the mouth; it is not a tongue muscle."
+    "why": "Mylohyoid forms the floor of the mouth. It is not a tongue muscle.",
+    "notes": [
+     "Extrinsic.",
+     "Extrinsic.",
+     "",
+     "Extrinsic."
+    ]
    },
    {
     "q": "Protrusion of the tongue is produced by:",
@@ -9118,7 +12124,14 @@ SINA.papers = [
      "Palatoglossus",
      "Hyoglossus"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Retracts.",
+     "",
+     "Elevates the root.",
+     "Depresses."
+    ],
+    "why": "Genioglossus, acting on both sides, pulls the tongue forward."
    },
    {
     "q": "Which muscle retracts the tongue?",
@@ -9129,7 +12142,13 @@ SINA.papers = [
      "Mylohyoid"
     ],
     "answer": 0,
-    "why": "Styloglossus (and hyoglossus) retract; genioglossus protrudes."
+    "why": "Styloglossus (and hyoglossus) retract. Genioglossus protrudes.",
+    "notes": [
+     "",
+     "Elevates the hyoid.",
+     "Protrudes.",
+     "Floor of the mouth."
+    ]
    },
    {
     "q": "Which muscle depresses the tongue?",
@@ -9140,7 +12159,13 @@ SINA.papers = [
      "Palatoglossus"
     ],
     "answer": 1,
-    "why": "Styloglossus and palatoglossus elevate; hyoglossus depresses."
+    "why": "Styloglossus and palatoglossus elevate. Hyoglossus depresses.",
+    "notes": [
+     "Palate.",
+     "",
+     "Elevates and retracts.",
+     "Elevates the root."
+    ]
    },
    {
     "q": "General sensation of the anterior two thirds of the tongue is carried by:",
@@ -9151,7 +12176,13 @@ SINA.papers = [
      "Glossopharyngeal (IX)"
     ],
     "answer": 2,
-    "why": "Taste of the anterior two thirds = chorda tympani."
+    "why": "Taste of the anterior two thirds = chorda tympani.",
+    "notes": [
+     "Motor.",
+     "Taste.",
+     "",
+     "Posterior third."
+    ]
    },
    {
     "q": "Taste from the anterior two thirds of the tongue is carried by:",
@@ -9162,7 +12193,13 @@ SINA.papers = [
      "Glossopharyngeal nerve"
     ],
     "answer": 1,
-    "why": "Chorda tympani fibres travel with the lingual nerve."
+    "why": "Chorda tympani fibres travel with the lingual nerve.",
+    "notes": [
+     "Base of the tongue near the epiglottis.",
+     "",
+     "The lingual nerve only carries the chorda fibres, it has no taste fibres of its own.",
+     "Posterior third."
+    ]
    },
    {
     "q": "The posterior third of the tongue receives general sensation and taste from:",
@@ -9172,7 +12209,14 @@ SINA.papers = [
      "Glossopharyngeal nerve (IX)",
      "Hypoglossal nerve"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Anterior two thirds taste.",
+     "Anterior two thirds sensation.",
+     "",
+     "Motor."
+    ],
+    "why": "The glossopharyngeal nerve carries both general sensation and taste of the posterior third."
    },
    {
     "q": "The base of the tongue (near the epiglottis) is supplied by:",
@@ -9182,7 +12226,14 @@ SINA.papers = [
      "The facial nerve",
      "The hypoglossal nerve"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Anterior two thirds.",
+     "Taste anterior two thirds through the chorda.",
+     "Motor."
+    ],
+    "why": "The tongue base near the epiglottis is supplied by the internal laryngeal branch of the vagus."
    },
    {
     "q": "Which tongue muscle is NOT supplied by the hypoglossal nerve?",
@@ -9193,7 +12244,13 @@ SINA.papers = [
      "Genioglossus"
     ],
     "answer": 2,
-    "why": "Palatoglossus is supplied by the pharyngeal plexus (vagus)."
+    "why": "Palatoglossus is supplied by the pharyngeal plexus (vagus).",
+    "notes": [
+     "Hypoglossal.",
+     "Hypoglossal.",
+     "",
+     "Hypoglossal."
+    ]
    },
    {
     "q": "A patient protrudes the tongue and it deviates to the left. The lesion is in the:",
@@ -9204,7 +12261,13 @@ SINA.papers = [
      "Left lingual nerve"
     ],
     "answer": 2,
-    "why": "The healthy right genioglossus pushes the tongue toward the paralysed left side."
+    "why": "The healthy right genioglossus pushes the tongue toward the paralysed left side.",
+    "notes": [
+     "The tongue would deviate to the right.",
+     "Not a tongue motor nerve.",
+     "",
+     "Sensory."
+    ]
    },
    {
     "q": "The main artery of the tongue is:",
@@ -9214,7 +12277,14 @@ SINA.papers = [
      "The superior thyroid artery",
      "The ophthalmic artery"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Jaws and deep face.",
+     "",
+     "Larynx and thyroid.",
+     "Orbit."
+    ],
+    "why": "The lingual artery, from the external carotid, is the main artery of the tongue."
    },
    {
     "q": "Lymph from the tip of the tongue drains to:",
@@ -9224,7 +12294,14 @@ SINA.papers = [
      "Submental nodes, on both sides",
      "Preauricular nodes"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "The tip drains to both sides.",
+     "Far away.",
+     "",
+     "Face and scalp."
+    ],
+    "why": "Lymph from the tip drains to the submental nodes on both sides, which is why a tip tumour can spread bilaterally."
    },
    {
     "q": "The hard palate is formed by:",
@@ -9234,7 +12311,14 @@ SINA.papers = [
      "The vomer and the palatine bones",
      "Palatine processes of the maxillae and horizontal plates of the palatine bones"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "The pterygoid plates are behind.",
+     "Missing the palatine bones.",
+     "The vomer is in the septum.",
+     ""
+    ],
+    "why": "The hard palate is the palatine processes of the maxillae in front and the horizontal plates of the palatine bones behind."
    },
    {
     "q": "The palatine aponeurosis is the expanded tendon of:",
@@ -9244,7 +12328,14 @@ SINA.papers = [
      "Musculus uvulae",
      "Palatoglossus"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Raises the palate.",
+     "Shortens the uvula.",
+     "Forms the anterior pillar."
+    ],
+    "why": "Tensor veli palatini hooks around the pterygoid hamulus and spreads as the palatine aponeurosis."
    },
    {
     "q": "Tensor veli palatini is supplied by:",
@@ -9255,7 +12346,13 @@ SINA.papers = [
      "The facial nerve"
     ],
     "answer": 0,
-    "why": "It is the only palatine muscle on V3."
+    "why": "It is the only palatine muscle on V3.",
+    "notes": [
+     "",
+     "Tongue.",
+     "Other palatal muscles.",
+     "Face."
+    ]
    },
    {
     "q": "Which palatine muscle is NOT supplied by the pharyngeal plexus?",
@@ -9266,7 +12363,13 @@ SINA.papers = [
      "Palatoglossus"
     ],
     "answer": 2,
-    "why": "Tensor veli palatini is the odd one out: V3."
+    "why": "Tensor veli palatini is the odd one out: V3.",
+    "notes": [
+     "Pharyngeal plexus.",
+     "Pharyngeal plexus.",
+     "",
+     "Pharyngeal plexus."
+    ]
    },
    {
     "q": "Levator veli palatini: all of the following are correct EXCEPT:",
@@ -9276,7 +12379,14 @@ SINA.papers = [
      "Is supplied by V3",
      "Inserts into the palatine aponeurosis"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "True.",
+     "True.",
+     "",
+     "True."
+    ],
+    "why": "Levator veli palatini arises from the petrous bone and auditory tube, inserts into the aponeurosis and raises the palate. It is supplied by the pharyngeal plexus."
    },
    {
     "q": "Palatopharyngeus inserts on:",
@@ -9286,7 +12396,14 @@ SINA.papers = [
      "The pterygoid hamulus",
      "The body of the hyoid bone"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Origin area of tensor.",
+     "Tensor hooks around it.",
+     "Not its insertion."
+    ],
+    "why": "Palatopharyngeus runs down from the palate to the posterior border of the thyroid cartilage and the pharyngeal wall."
    },
    {
     "q": "Which is NOT one of the three major salivary glands?",
@@ -9296,7 +12413,14 @@ SINA.papers = [
      "Parotid",
      "Submandibular"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Major salivary gland.",
+     "",
+     "Major salivary gland.",
+     "Major salivary gland."
+    ],
+    "why": "The three major salivary glands are the parotid, submandibular and sublingual. The lacrimal gland makes tears."
    },
    {
     "q": "The parotid gland is:",
@@ -9306,7 +12430,14 @@ SINA.papers = [
      "Mixed, with mucous units predominating",
      "Purely mucous"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "The largest.",
+     "That is the sublingual.",
+     "No."
+    ],
+    "why": "The parotid is the largest salivary gland and is purely serous."
    },
    {
     "q": "Which vein is formed within the parotid gland?",
@@ -9316,7 +12447,14 @@ SINA.papers = [
      "The facial vein",
      "The internal jugular vein"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Tongue.",
+     "Face.",
+     "Neck."
+    ],
+    "why": "The superficial temporal and maxillary veins join inside the parotid to form the retromandibular vein."
    },
    {
     "q": "Postganglionic secretomotor fibres reach the parotid in:",
@@ -9327,7 +12465,13 @@ SINA.papers = [
      "The auriculotemporal nerve"
     ],
     "answer": 3,
-    "why": "CN IX, lesser petrosal, otic ganglion, auriculotemporal (V3)."
+    "why": "CN IX, lesser petrosal, otic ganglion, auriculotemporal (V3).",
+    "notes": [
+     "Submandibular and sublingual.",
+     "Carries the chorda fibres.",
+     "Lacrimal.",
+     ""
+    ]
    },
    {
     "q": "The parotid duct:",
@@ -9338,7 +12482,13 @@ SINA.papers = [
      "Opens on the sublingual papilla"
     ],
     "answer": 1,
-    "why": "It crosses (does not pierce) the masseter, then pierces buccinator."
+    "why": "It crosses (does not pierce) the masseter, then pierces buccinator.",
+    "notes": [
+     "Upper second molar.",
+     "",
+     "It crosses the masseter.",
+     "Submandibular duct."
+    ]
    },
    {
     "q": "The submandibular gland is:",
@@ -9349,7 +12499,13 @@ SINA.papers = [
      "Purely serous"
     ],
     "answer": 2,
-    "why": "The 2026 mock exam had 'purely mucous' as a false option."
+    "why": "The 2026 mock exam had 'purely mucous' as a false option.",
+    "notes": [
+     "Mucous predominance is the sublingual.",
+     "It is mixed.",
+     "",
+     "It has mucous units too."
+    ]
    },
    {
     "q": "The submandibular duct opens:",
@@ -9359,7 +12515,14 @@ SINA.papers = [
      "Into the vestibule",
      "Opposite the upper second molar"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Sublingual ducts.",
+     "Parotid.",
+     "Parotid."
+    ],
+    "why": "Wharton's duct opens on the sublingual papilla beside the frenulum."
    },
    {
     "q": "Secretomotor fibres to the submandibular gland synapse in:",
@@ -9369,7 +12532,14 @@ SINA.papers = [
      "The ciliary ganglion",
      "The submandibular ganglion"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Lacrimal and nasal glands.",
+     "Parotid.",
+     "Eye.",
+     ""
+    ],
+    "why": "Chorda tympani fibres synapse in the submandibular ganglion, then reach the submandibular and sublingual glands."
    },
    {
     "q": "The sublingual gland: all of the following are correct EXCEPT:",
@@ -9380,7 +12550,13 @@ SINA.papers = [
      "Lies above the mylohyoid"
     ],
     "answer": 1,
-    "why": "The sublingual gland is mixed, mainly mucous."
+    "why": "The sublingual gland is mixed, mainly mucous.",
+    "notes": [
+     "True.",
+     "",
+     "True.",
+     "True."
+    ]
    }
   ],
   "part": "Anatomy (face, mouth, nose, eye)"
@@ -9407,7 +12583,13 @@ SINA.papers = [
      "Are lined by stratified squamous epithelium"
     ],
     "answer": 0,
-    "why": "Rudimentary at birth; enlarge at 6-7 years and after puberty."
+    "why": "Rudimentary at birth. Enlarge at 6-7 years and after puberty.",
+    "notes": [
+     "",
+     "Rudimentary at birth.",
+     "Four types.",
+     "Respiratory epithelium."
+    ]
    },
    {
     "q": "The nasal conchae divide each nasal cavity into several spaces. Which is NOT one of them?",
@@ -9418,7 +12600,13 @@ SINA.papers = [
      "Inferior meatus"
     ],
     "answer": 1,
-    "why": "The nasopharynx lies behind the choanae; the fourth space is the spheno-ethmoidal recess."
+    "why": "The nasopharynx lies behind the choanae. The fourth space is the spheno-ethmoidal recess.",
+    "notes": [
+     "A space under the superior concha.",
+     "",
+     "A space under the middle concha.",
+     "A space under the inferior concha."
+    ]
    },
    {
     "q": "The middle nasal meatus lies:",
@@ -9428,7 +12616,14 @@ SINA.papers = [
      "Above the superior concha",
      "Under the middle concha (between middle and inferior conchae)"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "That is the superior meatus.",
+     "That is the inferior meatus.",
+     "That is the spheno-ethmoidal recess.",
+     ""
+    ],
+    "why": "The middle meatus lies under the middle concha, between it and the inferior concha."
    },
    {
     "q": "Which does NOT drain into the middle meatus?",
@@ -9439,7 +12634,13 @@ SINA.papers = [
      "Maxillary sinus"
     ],
     "answer": 2,
-    "why": "Also on the 2026 mock. Posterior ethmoidal → superior meatus."
+    "why": "Also on the 2026 mock. Posterior ethmoidal → superior meatus.",
+    "notes": [
+     "Drain there.",
+     "Drains there.",
+     "",
+     "Drains there."
+    ]
    },
    {
     "q": "The posterior ethmoidal cells drain into:",
@@ -9449,7 +12650,14 @@ SINA.papers = [
      "The spheno-ethmoidal recess",
      "The superior meatus"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Nasolacrimal duct.",
+     "Anterior and middle cells.",
+     "Sphenoid sinus.",
+     ""
+    ],
+    "why": "Posterior ethmoidal cells are the only sinus drainage into the superior meatus."
    },
    {
     "q": "The sphenoidal sinus drains into:",
@@ -9460,7 +12668,13 @@ SINA.papers = [
      "The inferior meatus"
     ],
     "answer": 0,
-    "why": "The recess lies above and behind the superior concha."
+    "why": "The recess lies above and behind the superior concha.",
+    "notes": [
+     "",
+     "No.",
+     "Maxillary, frontal and anterior ethmoid.",
+     "Nasolacrimal duct."
+    ]
    },
    {
     "q": "The nasolacrimal duct opens into:",
@@ -9470,7 +12684,14 @@ SINA.papers = [
      "The inferior meatus",
      "The superior meatus"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "No.",
+     "Sinuses.",
+     "",
+     "Posterior ethmoid."
+    ],
+    "why": "The nasolacrimal duct opens into the inferior meatus under the inferior concha."
    },
    {
     "q": "The frontal sinus drains into:",
@@ -9481,7 +12702,13 @@ SINA.papers = [
      "The superior meatus"
     ],
     "answer": 1,
-    "why": "Supplied by supraorbital and supratrochlear nerves (V1)."
+    "why": "Supplied by supraorbital and supratrochlear nerves (V1).",
+    "notes": [
+     "Sphenoid.",
+     "",
+     "Nasolacrimal duct.",
+     "Posterior ethmoid."
+    ]
    },
    {
     "q": "The frontal sinus:",
@@ -9491,7 +12718,14 @@ SINA.papers = [
      "Is fully developed at birth",
      "Is supplied by V2"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Middle meatus.",
+     "",
+     "Absent at birth.",
+     "V1."
+    ],
+    "why": "The frontal sinus is rudimentary at birth and develops by 7 to 8 years. It drains into the middle meatus and is supplied by V1."
    },
    {
     "q": "The ethmoidal sinus: all of the following are correct EXCEPT:",
@@ -9501,7 +12735,14 @@ SINA.papers = [
      "Has 3 to 18 cells on each side",
      "Has anterior, middle and posterior cells"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "True.",
+     "True.",
+     "True."
+    ],
+    "why": "The ethmoidal sinus is a labyrinth of 3 to 18 cells on each side, grouped as anterior, middle and posterior."
    },
    {
     "q": "The ethmoid bulla is produced by:",
@@ -9511,7 +12752,14 @@ SINA.papers = [
      "The inferior concha",
      "The sphenoidal sinus"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "They drain to the superior meatus.",
+     "",
+     "A separate bone.",
+     "No."
+    ],
+    "why": "The middle ethmoidal cells bulge into the middle meatus as the ethmoid bulla."
    },
    {
     "q": "Which nerve supplies the ethmoidal sinus?",
@@ -9521,7 +12769,14 @@ SINA.papers = [
      "The chorda tympani",
      "The anterior ethmoidal nerve (V1)"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Pharynx.",
+     "Face motor.",
+     "Taste.",
+     ""
+    ],
+    "why": "The ethmoidal cells are supplied by the anterior and posterior ethmoidal branches of the nasociliary nerve, V1."
    },
    {
     "q": "Lymph from the posterior ethmoidal cells drains to:",
@@ -9532,7 +12787,13 @@ SINA.papers = [
      "Submandibular nodes"
     ],
     "answer": 2,
-    "why": "Anterior and middle cells drain to submandibular nodes."
+    "why": "Anterior and middle cells drain to submandibular nodes.",
+    "notes": [
+     "Face.",
+     "Chin and lip.",
+     "",
+     "Anterior and middle cells."
+    ]
    },
    {
     "q": "The maxillary sinus: all of the following are correct EXCEPT:",
@@ -9543,7 +12804,13 @@ SINA.papers = [
      "Opens into the inferior meatus"
     ],
     "answer": 3,
-    "why": "Its ostium is in the middle meatus."
+    "why": "Its ostium is in the middle meatus.",
+    "notes": [
+     "True.",
+     "True.",
+     "True.",
+     ""
+    ]
    },
    {
     "q": "The roof of the maxillary sinus is:",
@@ -9554,7 +12821,13 @@ SINA.papers = [
      "The lateral wall of the nose"
     ],
     "answer": 0,
-    "why": "Apex: the zygomatic process of the maxilla."
+    "why": "Apex: the zygomatic process of the maxilla.",
+    "notes": [
+     "",
+     "The floor is the alveolar process, not the palate.",
+     "Floor.",
+     "Medial wall."
+    ]
    },
    {
     "q": "The maxillary sinus is supplied by:",
@@ -9564,7 +12837,14 @@ SINA.papers = [
      "The facial nerve",
      "Branches of V2 (infraorbital and superior alveolar)"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Frontal and ethmoid.",
+     "Lower face.",
+     "Motor.",
+     ""
+    ],
+    "why": "The maxillary sinus is supplied by V2: infraorbital and superior alveolar nerves."
    },
    {
     "q": "The maxillary sinus ostium opens:",
@@ -9574,7 +12854,14 @@ SINA.papers = [
      "In the superior meatus",
      "In the spheno-ethmoidal recess"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Nasolacrimal duct.",
+     "Posterior ethmoid.",
+     "Sphenoid."
+    ],
+    "why": "The maxillary ostium opens into the hiatus semilunaris of the middle meatus."
    },
    {
     "q": "A patient has upper molar 'toothache' with nasal congestion and cheek pain. The best explanation:",
@@ -9584,7 +12871,14 @@ SINA.papers = [
      "Frontal sinusitis",
      "Maxillary sinusitis: the sinus floor is the maxillary alveolus and shares V2 supply"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Deep, behind.",
+     "Between the eyes.",
+     "Forehead.",
+     ""
+    ],
+    "why": "The maxillary sinus floor lies over the upper molar roots and shares V2 supply, so maxillary sinusitis mimics toothache."
    },
    {
     "q": "Which lies directly above the sphenoidal sinus?",
@@ -9595,7 +12889,13 @@ SINA.papers = [
      "The pituitary in the hypophyseal fossa"
     ],
     "answer": 3,
-    "why": "Cavernous sinus is lateral; nasopharynx is below."
+    "why": "Cavernous sinus is lateral. Nasopharynx is below.",
+    "notes": [
+     "Below.",
+     "Lateral.",
+     "In the frontal bone.",
+     ""
+    ]
    },
    {
     "q": "The sphenoidal sinuses: all of the following are correct EXCEPT:",
@@ -9606,7 +12906,13 @@ SINA.papers = [
      "Lie in the body of the sphenoid"
     ],
     "answer": 2,
-    "why": "The septum is often off midline (also a 2026 mock option)."
+    "why": "The septum is often off midline (also a 2026 mock option).",
+    "notes": [
+     "True.",
+     "True.",
+     "",
+     "True."
+    ]
    },
    {
     "q": "Trans-sphenoidal surgery reaches the pituitary because:",
@@ -9616,7 +12922,14 @@ SINA.papers = [
      "The pituitary lies inside the maxillary sinus",
      "The pituitary lies in the anterior cranial fossa"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "The ethmoid is in front, not between.",
+     "It is in the sella turcica.",
+     "Middle cranial fossa."
+    ],
+    "why": "The pituitary sits just above the sphenoidal sinus, which opens into the nose, so surgeons reach it through the nose."
    },
    {
     "q": "Which statement about the paranasal sinuses is correct?",
@@ -9627,7 +12940,13 @@ SINA.papers = [
      "The frontal sinuses lie on the sides of the nasal cavity"
     ],
     "answer": 0,
-    "why": "From the 2026 mock exam."
+    "why": "From the 2026 mock exam.",
+    "notes": [
+     "",
+     "Usually off midline.",
+     "Middle meatus.",
+     "They are in the frontal bone above the orbits."
+    ]
    },
    {
     "q": "The choanae:",
@@ -9638,7 +12957,13 @@ SINA.papers = [
      "Are separated by the perpendicular plate of the ethmoid"
     ],
     "answer": 0,
-    "why": "The choanae are separated by the vomer."
+    "why": "The choanae are separated by the vomer.",
+    "notes": [
+     "",
+     "The nostrils are the front openings.",
+     "Nasopharynx.",
+     "The vomer separates them."
+    ]
    },
    {
     "q": "The inferior nasal concha:",
@@ -9649,7 +12974,13 @@ SINA.papers = [
      "Has the middle meatus beneath it"
     ],
     "answer": 1,
-    "why": "It is the largest/most extended. Superior and middle conchae belong to the ethmoid."
+    "why": "It is the largest/most extended. Superior and middle conchae belong to the ethmoid.",
+    "notes": [
+     "Independent.",
+     "",
+     "It is the largest.",
+     "The inferior meatus is beneath it."
+    ]
    },
    {
     "q": "Which nasal concha is a separate bone?",
@@ -9660,7 +12991,13 @@ SINA.papers = [
      "Superior concha"
     ],
     "answer": 2,
-    "why": "Superior, middle (and supreme) conchae belong to the ethmoid."
+    "why": "Superior, middle (and supreme) conchae belong to the ethmoid.",
+    "notes": [
+     "Ethmoid.",
+     "Ethmoid.",
+     "",
+     "Ethmoid."
+    ]
    },
    {
     "q": "Which does NOT form part of the nasal septum?",
@@ -9671,7 +13008,13 @@ SINA.papers = [
      "Septal cartilage"
     ],
     "answer": 1,
-    "why": "From the 2026 mock exam."
+    "why": "From the 2026 mock exam.",
+    "notes": [
+     "Forms it.",
+     "",
+     "Forms it.",
+     "Forms it."
+    ]
    }
   ],
   "part": "Anatomy (face, mouth, nose, eye)"
@@ -9697,7 +13040,14 @@ SINA.papers = [
      "The lacrimal fossa",
      "The optic canal"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Front, roof margin.",
+     "Floor, posterior.",
+     "Front, roof.",
+     ""
+    ],
+    "why": "The orbit is a pyramid with its apex at the optic canal."
    },
    {
     "q": "Orbital axes: all of the following are correct EXCEPT:",
@@ -9708,7 +13058,13 @@ SINA.papers = [
      "The visual axes meet at 45 degrees"
     ],
     "answer": 3,
-    "why": "In the primary position the visual axes are parallel; it is the orbital axes that diverge."
+    "why": "In the primary position the visual axes are parallel. It is the orbital axes that diverge.",
+    "notes": [
+     "True.",
+     "True.",
+     "True.",
+     ""
+    ]
    },
    {
     "q": "How many bones form the orbit?",
@@ -9719,7 +13075,13 @@ SINA.papers = [
      "7: 3 cranial and 4 facial"
     ],
     "answer": 3,
-    "why": "Cranial: frontal, sphenoid, ethmoid. Facial: zygomatic, lacrimal, maxilla, palatine."
+    "why": "Cranial: frontal, sphenoid, ethmoid. Facial: zygomatic, lacrimal, maxilla, palatine.",
+    "notes": [
+     "Seven bones.",
+     "Three cranial.",
+     "Mixed.",
+     ""
+    ]
    },
    {
     "q": "The roof of the orbit is formed by:",
@@ -9730,7 +13092,13 @@ SINA.papers = [
      "The greater wing of the sphenoid and the zygomatic bone"
     ],
     "answer": 1,
-    "why": "Past exam Q1 tested the roof and the 'cribriform plate' distractor."
+    "why": "Past exam Q1 tested the roof and the 'cribriform plate' distractor.",
+    "notes": [
+     "Lacrimal is medial.",
+     "",
+     "Roof of the nose.",
+     "Lateral wall."
+    ]
    },
    {
     "q": "Which bone does NOT form part of the floor of the orbit?",
@@ -9740,7 +13108,14 @@ SINA.papers = [
      "Orbital process of the palatine",
      "Lacrimal bone"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Floor.",
+     "Floor.",
+     "Floor.",
+     ""
+    ],
+    "why": "The floor is the maxilla, zygomatic and palatine. The lacrimal bone is in the medial wall."
    },
    {
     "q": "Which does NOT form part of the medial wall of the orbit?",
@@ -9751,7 +13126,13 @@ SINA.papers = [
      "Lacrimal bone"
     ],
     "answer": 0,
-    "why": "The greater wing is in the lateral wall; the medial wall has the body of the sphenoid."
+    "why": "The greater wing is in the lateral wall. The medial wall has the body of the sphenoid.",
+    "notes": [
+     "",
+     "Medial wall.",
+     "Medial wall.",
+     "Medial wall."
+    ]
    },
    {
     "q": "The lateral wall of the orbit is formed by:",
@@ -9762,7 +13143,13 @@ SINA.papers = [
      "The lesser wing of the sphenoid and the zygomatic bone"
     ],
     "answer": 2,
-    "why": "It is the strongest wall."
+    "why": "It is the strongest wall.",
+    "notes": [
+     "Lacrimal is medial.",
+     "Floor bones.",
+     "",
+     "The lesser wing is in the roof."
+    ]
    },
    {
     "q": "Which wall of the orbit is the thinnest?",
@@ -9772,7 +13159,14 @@ SINA.papers = [
      "Roof",
      "Floor"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Strongest.",
+     "",
+     "Thicker.",
+     "Thicker."
+    ],
+    "why": "The lamina papyracea of the ethmoid makes the medial wall the thinnest."
    },
    {
     "q": "Which wall is the strongest?",
@@ -9782,7 +13176,14 @@ SINA.papers = [
      "Medial",
      "Roof"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Weak.",
+     "Thinnest.",
+     "Thin."
+    ],
+    "why": "The lateral wall, zygomatic and greater wing, is the strongest."
    },
    {
     "q": "The orbital floor:",
@@ -9792,7 +13193,14 @@ SINA.papers = [
      "Is the roof of the maxillary sinus",
      "Is the strongest wall of the orbit"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Lateral wall.",
+     "It gives the inferior oblique.",
+     "",
+     "The lateral wall is."
+    ],
+    "why": "The orbital floor is also the roof of the maxillary sinus."
    },
    {
     "q": "The fossa for the lacrimal gland lies:",
@@ -9803,7 +13211,13 @@ SINA.papers = [
      "In the floor"
     ],
     "answer": 2,
-    "why": "The trochlear fossa is the superomedial one."
+    "why": "The trochlear fossa is the superomedial one.",
+    "notes": [
+     "Lacrimal sac.",
+     "Trochlea.",
+     "",
+     "No."
+    ]
    },
    {
     "q": "The supraorbital notch lies on:",
@@ -9813,7 +13227,14 @@ SINA.papers = [
      "The maxilla",
      "The inferior orbital margin"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "No.",
+     "No.",
+     "No."
+    ],
+    "why": "The supraorbital notch is on the superior margin, in the frontal bone."
    },
    {
     "q": "The inferior orbital margin is formed by:",
@@ -9823,7 +13244,14 @@ SINA.papers = [
      "The lacrimal bone and the zygomatic bone",
      "The maxilla only"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Frontal is superior.",
+     "No.",
+     "Also zygomatic."
+    ],
+    "why": "The inferior margin is the maxilla medially and the zygomatic bone laterally."
    },
    {
     "q": "The optic canal transmits:",
@@ -9834,7 +13262,13 @@ SINA.papers = [
      "The ophthalmic artery and the abducens nerve"
     ],
     "answer": 2,
-    "why": "The superior ophthalmic vein uses the superior orbital fissure."
+    "why": "The superior ophthalmic vein uses the superior orbital fissure.",
+    "notes": [
+     "Veins use the fissures.",
+     "Superior orbital fissure.",
+     "",
+     "Fissure for VI."
+    ]
    },
    {
     "q": "Which passes through the superior orbital fissure INSIDE the tendinous ring?",
@@ -9845,7 +13279,13 @@ SINA.papers = [
      "Abducens nerve"
     ],
     "answer": 3,
-    "why": "CN IV passes outside the ring."
+    "why": "CN IV passes outside the ring.",
+    "notes": [
+     "Outside.",
+     "Outside.",
+     "Outside.",
+     ""
+    ]
    },
    {
     "q": "Which does NOT pass through the superior orbital fissure OUTSIDE the tendinous ring?",
@@ -9856,7 +13296,13 @@ SINA.papers = [
      "Frontal nerve"
     ],
     "answer": 2,
-    "why": "The abducens passes inside the ring."
+    "why": "The abducens passes inside the ring.",
+    "notes": [
+     "Outside.",
+     "Outside.",
+     "",
+     "Outside."
+    ]
    },
    {
     "q": "The inferior orbital fissure connects the orbit to:",
@@ -9867,7 +13313,13 @@ SINA.papers = [
      "The middle cranial fossa"
     ],
     "answer": 1,
-    "why": "The superior orbital fissure joins the orbit to the middle cranial fossa."
+    "why": "The superior orbital fissure joins the orbit to the middle cranial fossa.",
+    "notes": [
+     "No.",
+     "",
+     "No.",
+     "Superior orbital fissure."
+    ]
    },
    {
     "q": "The nasolacrimal canal runs from:",
@@ -9877,7 +13329,14 @@ SINA.papers = [
      "The orbit to the maxillary sinus",
      "The lacrimal gland to the superior meatus"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Inferior.",
+     "No.",
+     "No."
+    ],
+    "why": "The nasolacrimal canal goes from the lacrimal fossa down to the inferior meatus."
    },
    {
     "q": "The anterior and posterior ethmoidal foramina lie:",
@@ -9887,7 +13346,14 @@ SINA.papers = [
      "At the junction of the floor and lateral wall",
      "At the junction of the roof and medial wall"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "No.",
+     "No.",
+     "No.",
+     ""
+    ],
+    "why": "The ethmoidal foramina lie along the frontoethmoidal suture, between roof and medial wall."
    },
    {
     "q": "The maxillary nerve enters the orbit through:",
@@ -9898,7 +13364,13 @@ SINA.papers = [
      "The superior orbital fissure"
     ],
     "answer": 0,
-    "why": "It exits at the infraorbital foramen."
+    "why": "It exits at the infraorbital foramen.",
+    "notes": [
+     "",
+     "Optic nerve.",
+     "Frontal branch.",
+     "V1 branches."
+    ]
    },
    {
     "q": "The lateral rectus is supplied by:",
@@ -9909,7 +13381,13 @@ SINA.papers = [
      "CN VI"
     ],
     "answer": 3,
-    "why": "LR6 SO4."
+    "why": "LR6 SO4.",
+    "notes": [
+     "Sensory.",
+     "Other recti.",
+     "Superior oblique.",
+     ""
+    ]
    },
    {
     "q": "Which extraocular muscle does NOT arise at the apex of the orbit?",
@@ -9920,7 +13398,13 @@ SINA.papers = [
      "Inferior oblique"
     ],
     "answer": 3,
-    "why": "It arises from the front of the orbital floor (maxilla)."
+    "why": "It arises from the front of the orbital floor (maxilla).",
+    "notes": [
+     "Apex.",
+     "Apex.",
+     "Apex.",
+     ""
+    ]
    },
    {
     "q": "Levator palpebrae superioris is supplied by:",
@@ -9931,7 +13415,13 @@ SINA.papers = [
      "CN IV"
     ],
     "answer": 0,
-    "why": "Its smooth-muscle part (Müller's) is sympathetic."
+    "why": "Its smooth-muscle part (Müller's) is sympathetic.",
+    "notes": [
+     "",
+     "Only the smooth part.",
+     "Orbicularis.",
+     "Superior oblique."
+    ]
    },
    {
     "q": "The four recti:",
@@ -9941,7 +13431,14 @@ SINA.papers = [
      "Arise from the common tendinous ring",
      "Insert behind the equator"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Inferior oblique.",
+     "Lateral rectus is VI.",
+     "",
+     "In front of the equator."
+    ],
+    "why": "The four recti arise from the common tendinous ring and insert in front of the equator."
    },
    {
     "q": "In an orbital floor blowout fracture, the muscle most likely trapped is:",
@@ -9951,7 +13448,14 @@ SINA.papers = [
      "Superior rectus",
      "Inferior rectus"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Lateral.",
+     "Superior.",
+     "Superior.",
+     ""
+    ],
+    "why": "The inferior rectus sits on the floor and gets caught in a blowout fracture."
    }
   ],
   "part": "Anatomy (face, mouth, nose, eye)"
@@ -9978,7 +13482,13 @@ SINA.papers = [
      "The pterygopalatine ganglion"
     ],
     "answer": 3,
-    "why": "That ganglion lies in the pterygopalatine fossa, not the orbit."
+    "why": "That ganglion lies in the pterygopalatine fossa, not the orbit.",
+    "notes": [
+     "Content.",
+     "Content.",
+     "Content.",
+     ""
+    ]
    },
    {
     "q": "The superior tarsal (Müller's) muscle is:",
@@ -9988,7 +13498,14 @@ SINA.papers = [
      "Striated muscle supplied by CN VII",
      "Smooth muscle supplied by CN III"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "That is levator palpebrae.",
+     "That is orbicularis oculi.",
+     "Sympathetic, not III."
+    ],
+    "why": "The superior tarsal muscle is smooth muscle with sympathetic supply, which is why Horner syndrome gives mild ptosis."
    },
    {
     "q": "The eyelid: all of the following are correct EXCEPT:",
@@ -9998,7 +13515,14 @@ SINA.papers = [
      "Is 2 to 3 mm thick",
      "Has five layers"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "True.",
+     "",
+     "True.",
+     "True."
+    ],
+    "why": "The eyelid has a muscle layer, orbicularis oculi."
    },
    {
     "q": "The layers of the eyelid from superficial to deep:",
@@ -10008,7 +13532,14 @@ SINA.papers = [
      "Skin and cilia, loose connective tissue, muscle, tarsal plate, palpebral conjunctiva",
      "Skin, tarsal plate, muscle, conjunctiva"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Order wrong.",
+     "Reversed.",
+     "",
+     "Muscle lies in front of the tarsus."
+    ],
+    "why": "From outside in: skin with cilia, loose connective tissue, orbicularis, tarsal plate, palpebral conjunctiva."
    },
    {
     "q": "The glands of Zeis are:",
@@ -10019,7 +13550,13 @@ SINA.papers = [
      "Modified apocrine sweat glands"
     ],
     "answer": 2,
-    "why": "Glands of Moll are modified apocrine sweat glands."
+    "why": "Glands of Moll are modified apocrine sweat glands.",
+    "notes": [
+     "Conjunctiva.",
+     "Lacrimal gland.",
+     "",
+     "Glands of Moll."
+    ]
    },
    {
     "q": "The glands of Moll are:",
@@ -10029,7 +13566,14 @@ SINA.papers = [
      "Sebaceous glands",
      "Embedded in the tarsal plates"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Goblet cells.",
+     "Zeis or meibomian.",
+     "Meibomian glands are."
+    ],
+    "why": "Glands of Moll are modified apocrine sweat glands at the lid margin."
    },
    {
     "q": "The eyelashes: all of the following are correct EXCEPT:",
@@ -10039,7 +13583,14 @@ SINA.papers = [
      "Produce tears",
      "Protect the eye from foreign particles"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "True.",
+     "True.",
+     "",
+     "True."
+    ],
+    "why": "Eyelashes protect and sense, they do not make tears."
    },
    {
     "q": "The tarsal plates:",
@@ -10049,7 +13600,14 @@ SINA.papers = [
      "Contain the meibomian glands",
      "Are hyaline cartilage"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Moll glands are at the lid margin.",
+     "Both lids.",
+     "",
+     "Dense connective tissue."
+    ],
+    "why": "The meibomian glands are embedded in the tarsal plates."
    },
    {
     "q": "The orbital septum:",
@@ -10059,7 +13617,14 @@ SINA.papers = [
      "Is a muscle layer of the lid",
      "Is part of the conjunctiva"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "In front of it.",
+     "Fibrous.",
+     "No."
+    ],
+    "why": "The orbital septum joins the tarsi to the orbital margins and holds the orbital fat back."
    },
    {
     "q": "The conjunctiva: all of the following are correct EXCEPT:",
@@ -10069,7 +13634,14 @@ SINA.papers = [
      "Palpebral conjunctiva reflects at the fornices onto the eyeball as bulbar conjunctiva",
      "Lubricates the eye and lids"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "True.",
+     "True.",
+     "True."
+    ],
+    "why": "The conjunctiva stops at the corneal edge, the limbus."
    },
    {
     "q": "The mucin layer of the tear film comes from:",
@@ -10079,7 +13651,14 @@ SINA.papers = [
      "The lacrimal gland",
      "The glands of Moll"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Oily layer.",
+     "Aqueous layer.",
+     "Sweat."
+    ],
+    "why": "Conjunctival goblet cells make the mucin layer, which sticks the tear film to the eye."
    },
    {
     "q": "The oily layer of the tear film:",
@@ -10090,7 +13669,13 @@ SINA.papers = [
      "Attaches the tear film to the eye"
     ],
     "answer": 2,
-    "why": "The mucin layer attaches the film to the eye."
+    "why": "Meibomian glands make the oily layer, which slows evaporation.",
+    "notes": [
+     "Mucin layer.",
+     "Aqueous layer.",
+     "",
+     "Mucin layer."
+    ]
    },
    {
     "q": "The lacrimal gland lies:",
@@ -10101,7 +13686,13 @@ SINA.papers = [
      "In the superolateral orbit, in the lacrimal fossa of the frontal bone"
     ],
     "answer": 3,
-    "why": "The lacrimal bone holds the lacrimal sac, not the gland."
+    "why": "The lacrimal bone holds the lacrimal sac, not the gland.",
+    "notes": [
+     "That fossa holds the sac.",
+     "Sac.",
+     "No.",
+     ""
+    ]
    },
    {
     "q": "Relations of the lacrimal gland: all of the following are correct EXCEPT:",
@@ -10112,7 +13703,13 @@ SINA.papers = [
      "Posterior: orbital fat"
     ],
     "answer": 2,
-    "why": "Inferolaterally the gland rests on the lateral rectus."
+    "why": "Inferolaterally the gland rests on the lateral rectus.",
+    "notes": [
+     "True.",
+     "True.",
+     "",
+     "True."
+    ]
    },
    {
     "q": "The ducts of the lacrimal gland open into:",
@@ -10122,7 +13719,14 @@ SINA.papers = [
      "The puncta",
      "The superior conjunctival fornix"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Drainage.",
+     "Drainage.",
+     "Drainage.",
+     ""
+    ],
+    "why": "About a dozen lacrimal ducts open into the superior conjunctival fornix."
    },
    {
     "q": "The lacrimal gland is supplied by:",
@@ -10132,7 +13736,14 @@ SINA.papers = [
      "The facial artery",
      "The maxillary artery directly"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "No.",
+     "",
+     "No.",
+     "No."
+    ],
+    "why": "The lacrimal artery, from the ophthalmic artery, supplies the gland."
    },
    {
     "q": "Lymph from the lacrimal gland drains first to:",
@@ -10142,7 +13753,14 @@ SINA.papers = [
      "Submental nodes",
      "Axillary nodes"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "No.",
+     "",
+     "No.",
+     "No."
+    ],
+    "why": "Lymph from the lacrimal gland drains to the superficial parotid nodes."
    },
    {
     "q": "Order of tear flow:",
@@ -10152,7 +13770,14 @@ SINA.papers = [
      "Puncta → lacrimal gland → inferior meatus",
      "Lacrimal gland → nasolacrimal duct → puncta"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Order wrong.",
+     "",
+     "Starts with the gland.",
+     "Duct comes last."
+    ],
+    "why": "Tears go from the gland to the fornix, across the eye, into the puncta, the sac, the nasolacrimal duct and the inferior meatus."
    },
    {
     "q": "Tears are drawn into the puncta by:",
@@ -10163,7 +13788,13 @@ SINA.papers = [
      "Ciliary beating"
     ],
     "answer": 1,
-    "why": "Gravity and blinking carry tears across the cornea; capillary action draws them into the puncta."
+    "why": "Gravity and blinking carry tears across the cornea. Capillary action draws them into the puncta.",
+    "notes": [
+     "No.",
+     "",
+     "No.",
+     "No."
+    ]
    },
    {
     "q": "The sensory nerve of the lacrimal gland is:",
@@ -10173,7 +13804,14 @@ SINA.papers = [
      "The lacrimal nerve, a branch of V1",
      "The chorda tympani"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Secretomotor.",
+     "Carries the secretomotor fibres.",
+     "",
+     "Taste."
+    ],
+    "why": "The lacrimal nerve of V1 is the sensory nerve of the gland."
    },
    {
     "q": "Secretomotor fibres to the lacrimal gland synapse in:",
@@ -10184,7 +13822,13 @@ SINA.papers = [
      "The ciliary ganglion"
     ],
     "answer": 2,
-    "why": "Postganglionic fibres then travel with V2 → zygomatic → lacrimal nerve."
+    "why": "Postganglionic fibres then travel with V2 → zygomatic → lacrimal nerve.",
+    "notes": [
+     "Salivary.",
+     "Parotid.",
+     "",
+     "Eye muscles."
+    ]
    },
    {
     "q": "Sympathetic fibres to the lacrimal gland:",
@@ -10194,7 +13838,14 @@ SINA.papers = [
      "Synapse in the pterygopalatine ganglion",
      "Travel in the greater petrosal nerve"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Mainly vasomotor.",
+     "",
+     "They pass through it without synapsing.",
+     "Deep petrosal."
+    ],
+    "why": "Sympathetic fibres come from the superior cervical ganglion through the deep petrosal nerve, without synapse in the pterygopalatine ganglion."
    },
    {
     "q": "The ciliary ganglion: all of the following are correct EXCEPT:",
@@ -10205,7 +13856,13 @@ SINA.papers = [
      "Also transmits sensory fibres from the nasociliary nerve"
     ],
     "answer": 1,
-    "why": "The ciliary ganglion relays CN III fibres."
+    "why": "The ciliary ganglion relays CN III fibres.",
+    "notes": [
+     "True.",
+     "",
+     "True.",
+     "True."
+    ]
    },
    {
     "q": "A facial nerve lesion at the geniculate ganglion causes, on the same side:",
@@ -10216,7 +13873,13 @@ SINA.papers = [
      "Facial paralysis with normal tear secretion"
     ],
     "answer": 2,
-    "why": "The greater petrosal carries lacrimal secretomotor fibres."
+    "why": "The greater petrosal carries lacrimal secretomotor fibres.",
+    "notes": [
+     "V1.",
+     "Also paralysis.",
+     "",
+     "Tears would be lost."
+    ]
    },
    {
     "q": "A patient has mild ptosis and a small pupil on one side. The most likely lesion:",
@@ -10227,7 +13890,13 @@ SINA.papers = [
      "Sympathetic supply (Horner syndrome)"
     ],
     "answer": 3,
-    "why": "Loss of the sympathetic superior tarsal muscle and dilator pupillae."
+    "why": "Loss of the sympathetic superior tarsal muscle and dilator pupillae.",
+    "notes": [
+     "Large pupil and full ptosis.",
+     "Diplopia.",
+     "No ptosis.",
+     ""
+    ]
    }
   ],
   "part": "Anatomy (face, mouth, nose, eye)"
@@ -10253,7 +13922,14 @@ SINA.papers = [
      "Synovial",
      "Vascular (uvea)"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Coat.",
+     "Coat.",
+     "",
+     "Coat."
+    ],
+    "why": "The eyeball has three coats: fibrous, vascular and neural."
    },
    {
     "q": "Tenon's capsule (fascia bulbi):",
@@ -10263,7 +13939,14 @@ SINA.papers = [
      "Envelops the eye from the optic nerve to the corneal limbus",
      "Covers the cornea"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "No.",
+     "It lies outside the sclera.",
+     "",
+     "It stops at the limbus."
+    ],
+    "why": "Tenon's capsule wraps the eyeball from the optic nerve to the corneal limbus."
    },
    {
     "q": "The cornea: all of the following are correct EXCEPT:",
@@ -10274,7 +13957,13 @@ SINA.papers = [
      "Is nourished by the lacrimal fluid outside and aqueous humour inside"
     ],
     "answer": 0,
-    "why": "The cornea is one sixth; the sclera is five sixths."
+    "why": "The cornea is one sixth. The sclera is five sixths.",
+    "notes": [
+     "",
+     "True.",
+     "True.",
+     "True."
+    ]
    },
    {
     "q": "The sclera:",
@@ -10285,7 +13974,13 @@ SINA.papers = [
      "Provides insertion for the extraocular muscles"
     ],
     "answer": 3,
-    "why": "Maximum refraction occurs at the cornea."
+    "why": "Maximum refraction occurs at the cornea.",
+    "notes": [
+     "Less sensitive.",
+     "The cornea is.",
+     "Five sixths.",
+     ""
+    ]
    },
    {
     "q": "The episclera: all of the following are correct EXCEPT:",
@@ -10295,7 +13990,14 @@ SINA.papers = [
      "Is loose fibroelastic tissue",
      "Is the outermost layer of the sclera"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "True.",
+     "",
+     "True.",
+     "True."
+    ],
+    "why": "The episclera is the loose outer layer of the sclera, attached to Tenon's capsule."
    },
    {
     "q": "Scleral icterus is associated with:",
@@ -10306,7 +14008,13 @@ SINA.papers = [
      "Cataract"
     ],
     "answer": 1,
-    "why": "Yellow sclera from jaundice."
+    "why": "Yellow sclera from jaundice.",
+    "notes": [
+     "No color change.",
+     "",
+     "Red eye.",
+     "Lens."
+    ]
    },
    {
     "q": "Scleritis:",
@@ -10316,7 +14024,14 @@ SINA.papers = [
      "Is often associated with systemic disease such as rheumatoid arthritis",
      "Is a disease of the lens"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Very painful.",
+     "Deeper, the sclera.",
+     "",
+     "Sclera."
+    ],
+    "why": "Scleritis is painful and often linked to systemic disease such as rheumatoid arthritis."
    },
    {
     "q": "Which is NOT part of the uvea?",
@@ -10327,7 +14042,13 @@ SINA.papers = [
      "Choroid"
     ],
     "answer": 0,
-    "why": "Anterior uvea: iris and ciliary body; posterior: choroid."
+    "why": "Anterior uvea: iris and ciliary body. Posterior: choroid.",
+    "notes": [
+     "",
+     "Uvea.",
+     "Uvea.",
+     "Uvea."
+    ]
    },
    {
     "q": "The ciliary body:",
@@ -10338,7 +14059,13 @@ SINA.papers = [
      "Belongs to the fibrous coat"
     ],
     "answer": 2,
-    "why": "It lies in front of the ora serrata and belongs to the uvea."
+    "why": "It lies in front of the ora serrata and belongs to the uvea.",
+    "notes": [
+     "In front of it.",
+     "The optic disc.",
+     "",
+     "Vascular coat."
+    ]
    },
    {
     "q": "Miosis is produced by:",
@@ -10349,7 +14076,13 @@ SINA.papers = [
      "Sympathetic stimulation"
     ],
     "answer": 0,
-    "why": "Mydriasis: darkness, sympathetic, dilator pupillae."
+    "why": "Mydriasis: darkness, sympathetic, dilator pupillae.",
+    "notes": [
+     "",
+     "Causes dilation.",
+     "Dilates.",
+     "Dilates."
+    ]
    },
    {
     "q": "The dilator pupillae is supplied by:",
@@ -10359,7 +14092,14 @@ SINA.papers = [
      "CN III",
      "The facial nerve"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Sphincter.",
+     "",
+     "Sphincter.",
+     "No."
+    ],
+    "why": "The dilator pupillae is sympathetic."
    },
    {
     "q": "Aqueous humour is secreted:",
@@ -10369,7 +14109,14 @@ SINA.papers = [
      "By the iris into the anterior chamber",
      "By the ciliary processes into the posterior chamber"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "No.",
+     "No.",
+     "No.",
+     ""
+    ],
+    "why": "Ciliary processes secrete aqueous into the posterior chamber."
    },
    {
     "q": "Compared with plasma, aqueous humour contains less:",
@@ -10380,7 +14127,13 @@ SINA.papers = [
      "Chloride"
     ],
     "answer": 1,
-    "why": "From the 2026 mock exam. Aqueous is almost protein-free; ascorbate and lactate are higher than in plasma (ascorbate is actively transported in)."
+    "why": "From the 2026 mock exam. Aqueous is almost protein-free. Ascorbate and lactate are higher than in plasma (ascorbate is actively transported in).",
+    "notes": [
+     "Higher than plasma.",
+     "",
+     "Higher than plasma.",
+     "Similar."
+    ]
    },
    {
     "q": "Functions of aqueous humour: all of the following are correct EXCEPT:",
@@ -10391,7 +14144,13 @@ SINA.papers = [
      "Removes waste and debris"
     ],
     "answer": 1,
-    "why": "Light absorption is the pigmented retinal layer."
+    "why": "Light absorption is the pigmented retinal layer.",
+    "notes": [
+     "True.",
+     "",
+     "True.",
+     "True."
+    ]
    },
    {
     "q": "Most aqueous humour is formed by:",
@@ -10402,7 +14161,13 @@ SINA.papers = [
      "Secretion by the iris"
     ],
     "answer": 1,
-    "why": "Active secretion is relatively pressure independent."
+    "why": "Active secretion is relatively pressure independent.",
+    "notes": [
+     "No.",
+     "",
+     "No.",
+     "No."
+    ]
    },
    {
     "q": "The path of aqueous humour:",
@@ -10412,7 +14177,14 @@ SINA.papers = [
      "Anterior chamber → pupil → posterior chamber",
      "Vitreous → posterior chamber → pupil"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Lens does not make it.",
+     "Reversed.",
+     "Vitreous is separate."
+    ],
+    "why": "Aqueous goes from the ciliary body into the posterior chamber, through the pupil into the anterior chamber, and drains at the angle."
    },
    {
     "q": "The trabecular (conventional) outflow route:",
@@ -10422,7 +14194,14 @@ SINA.papers = [
      "Is pressure independent",
      "Passes through Schlemm's canal"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "It drains most of it.",
+     "That is uveoscleral.",
+     "Pressure sensitive.",
+     ""
+    ],
+    "why": "The trabecular route drains most aqueous through the meshwork into Schlemm's canal."
    },
    {
     "q": "The uveoscleral outflow route:",
@@ -10432,7 +14211,14 @@ SINA.papers = [
      "Passes through Schlemm's canal",
      "Is pressure independent"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Independent.",
+     "Trabecular route.",
+     "Trabecular route.",
+     ""
+    ],
+    "why": "Uveoscleral outflow goes through the ciliary muscle and is pressure independent."
    },
    {
     "q": "In ocular inflammation:",
@@ -10443,7 +14229,13 @@ SINA.papers = [
      "The trabecular meshwork can become clogged"
     ],
     "answer": 3,
-    "why": "Prostaglandins actually enhance uveoscleral outflow."
+    "why": "Prostaglandins actually enhance uveoscleral outflow.",
+    "notes": [
+     "No.",
+     "They increase it.",
+     "Not always.",
+     ""
+    ]
    },
    {
     "q": "Intraocular pressure is measured with:",
@@ -10453,7 +14245,14 @@ SINA.papers = [
      "An ophthalmoscope",
      "A perimeter"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Refraction.",
+     "Fundus.",
+     "Visual fields."
+    ],
+    "why": "A tonometer measures intraocular pressure."
    },
    {
     "q": "The refractive media in order are:",
@@ -10463,7 +14262,14 @@ SINA.papers = [
      "Lens, cornea, aqueous, vitreous",
      "Cornea, aqueous humour, lens, vitreous humour"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Order wrong.",
+     "Order wrong.",
+     "Order wrong.",
+     ""
+    ],
+    "why": "Light crosses the cornea, aqueous, lens and vitreous, in that order."
    },
    {
     "q": "Where does the maximum refraction of light occur?",
@@ -10473,7 +14279,14 @@ SINA.papers = [
      "Cornea",
      "Vitreous"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Fine tuning.",
+     "Small.",
+     "",
+     "Small."
+    ],
+    "why": "The cornea does most of the refraction."
    },
    {
     "q": "The lens:",
@@ -10484,7 +14297,13 @@ SINA.papers = [
      "Is supplied by the central retinal artery"
     ],
     "answer": 1,
-    "why": "The lens is avascular."
+    "why": "The lens is avascular.",
+    "notes": [
+     "Behind.",
+     "",
+     "Biconvex.",
+     "Avascular."
+    ]
    },
    {
     "q": "In accommodation for near vision:",
@@ -10495,7 +14314,13 @@ SINA.papers = [
      "The lens becomes thinner"
     ],
     "answer": 0,
-    "why": "The lens thickens (more convex)."
+    "why": "The lens thickens (more convex).",
+    "notes": [
+     "",
+     "Far vision.",
+     "Parasympathetic.",
+     "Thicker."
+    ]
    },
    {
     "q": "At rest (far vision): all of the following are correct EXCEPT:",
@@ -10505,7 +14330,14 @@ SINA.papers = [
      "The ciliary muscle is relaxed",
      "The lens is flattened"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "True.",
+     "True.",
+     "True."
+    ],
+    "why": "At rest for far vision the ciliary muscle relaxes, the zonules tighten and the lens flattens. The pupil is not maximally constricted."
    },
    {
     "q": "The subcapsular epithelium of the lens lies:",
@@ -10515,7 +14347,14 @@ SINA.papers = [
      "On the anterior surface only",
      "Nowhere; it disappears in adults"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Front only.",
+     "Front.",
+     "",
+     "It persists."
+    ],
+    "why": "The lens epithelium lies only under the anterior capsule."
    },
    {
     "q": "Presbyopia is due to:",
@@ -10525,7 +14364,14 @@ SINA.papers = [
      "Detachment of the retina",
      "Loss of elasticity of the lens"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Cornea.",
+     "Nerve.",
+     "Retina.",
+     ""
+    ],
+    "why": "Presbyopia is age-related loss of lens elasticity, so near focus fails."
    },
    {
     "q": "Cataract is:",
@@ -10535,7 +14381,14 @@ SINA.papers = [
      "Swelling of the optic disc",
      "Damage to the optic nerve"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Uveitis.",
+     "Papilledema.",
+     "Optic neuropathy."
+    ],
+    "why": "Cataract is clouding of the lens."
    },
    {
     "q": "The vitreous body:",
@@ -10545,7 +14398,14 @@ SINA.papers = [
      "Fills the anterior chamber",
      "Is continuously drained through Schlemm's canal"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "No.",
+     "Aqueous fills it.",
+     "It is not drained."
+    ],
+    "why": "The vitreous transmits light and holds the retina against the choroid."
    },
    {
     "q": "The neural layer of the retina ends anteriorly at:",
@@ -10555,7 +14415,14 @@ SINA.papers = [
      "The ora serrata",
      "The optic disc"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "No.",
+     "Non-visual retina extends there.",
+     "",
+     "Back of the eye."
+    ],
+    "why": "The neural retina ends at the ora serrata."
    },
    {
     "q": "The pigmented layer of the retina:",
@@ -10565,7 +14432,14 @@ SINA.papers = [
      "Absorbs light to reduce scattering",
      "Contains the photoreceptors"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Ganglion axons.",
+     "Single layer.",
+     "",
+     "Neural layer."
+    ],
+    "why": "The pigmented layer absorbs stray light."
    },
    {
     "q": "The optic disc:",
@@ -10576,7 +14450,13 @@ SINA.papers = [
      "Is the blind spot"
     ],
     "answer": 3,
-    "why": "The fovea has the highest cone density."
+    "why": "The fovea has the highest cone density.",
+    "notes": [
+     "Medial to the macula.",
+     "Fovea.",
+     "No receptors.",
+     ""
+    ]
    },
    {
     "q": "The fovea:",
@@ -10587,7 +14467,13 @@ SINA.papers = [
      "Is where the optic nerve leaves the eye"
     ],
     "answer": 0,
-    "why": "The fovea is densely packed with cones."
+    "why": "The fovea is densely packed with cones.",
+    "notes": [
+     "",
+     "Optic disc.",
+     "Cones.",
+     "Optic disc."
+    ]
    },
    {
     "q": "Rods:",
@@ -10597,7 +14483,14 @@ SINA.papers = [
      "Number about 6 million per retina",
      "Are concentrated in the fovea"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Cones.",
+     "",
+     "About 120 million.",
+     "Cones."
+    ],
+    "why": "Rods carry rhodopsin and work in dim light."
    },
    {
     "q": "Cones:",
@@ -10608,7 +14501,13 @@ SINA.papers = [
      "Give colour vision and high acuity"
     ],
     "answer": 3,
-    "why": "Cones contain iodopsin in three types (red, green, blue)."
+    "why": "Cones contain iodopsin in three types (red, green, blue).",
+    "notes": [
+     "Rods.",
+     "Rods.",
+     "Rods.",
+     ""
+    ]
    },
    {
     "q": "Which cells generate action potentials in the retina?",
@@ -10619,7 +14518,13 @@ SINA.papers = [
      "Photoreceptors"
     ],
     "answer": 1,
-    "why": "Photoreceptors and bipolar cells produce graded potentials."
+    "why": "Photoreceptors and bipolar cells produce graded potentials.",
+    "notes": [
+     "No.",
+     "",
+     "Graded.",
+     "Graded."
+    ]
    },
    {
     "q": "Which cells convert light into nerve signals?",
@@ -10630,7 +14535,13 @@ SINA.papers = [
      "Photoreceptors (rods and cones)"
     ],
     "answer": 3,
-    "why": "From the 2026 mock exam."
+    "why": "From the 2026 mock exam.",
+    "notes": [
+     "Send signals.",
+     "Modulate.",
+     "Relay.",
+     ""
+    ]
    },
    {
     "q": "The optic nerve is formed by:",
@@ -10640,7 +14551,14 @@ SINA.papers = [
      "Axons of ganglion cells",
      "Processes of rods"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "No.",
+     "No.",
+     "",
+     "No."
+    ],
+    "why": "Ganglion cell axons form the optic nerve."
    }
   ],
   "part": "Anatomy (face, mouth, nose, eye)"
@@ -10666,7 +14584,14 @@ SINA.papers = [
      "The common tendinous ring",
      "The lesser wing of the sphenoid"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Superior oblique.",
+     "",
+     "The recti.",
+     "Levator palpebrae."
+    ],
+    "why": "The inferior oblique is the only extraocular muscle arising from the front of the orbital floor."
    },
    {
     "q": "The tendon of the superior oblique passes through:",
@@ -10676,7 +14601,14 @@ SINA.papers = [
      "The lacrimal fossa",
      "The trochlea"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "No.",
+     "No.",
+     "No.",
+     ""
+    ],
+    "why": "The superior oblique tendon loops through the trochlea before turning back to the eyeball."
    },
    {
     "q": "The inferior oblique is supplied by:",
@@ -10686,7 +14618,14 @@ SINA.papers = [
      "The superior branch of CN III",
      "The inferior branch of CN III"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Lateral rectus.",
+     "Superior oblique.",
+     "Superior rectus and levator.",
+     ""
+    ],
+    "why": "The inferior branch of CN III supplies the inferior oblique, medial and inferior recti."
    },
    {
     "q": "Which is an action of the superior rectus?",
@@ -10697,7 +14636,13 @@ SINA.papers = [
      "Intorsion"
     ],
     "answer": 3,
-    "why": "Superior rectus: elevation, adduction, intorsion."
+    "why": "Superior rectus: elevation, adduction, intorsion.",
+    "notes": [
+     "Inferior rectus or inferior oblique.",
+     "Obliques and lateral rectus.",
+     "Inferior rectus or superior oblique.",
+     ""
+    ]
    },
    {
     "q": "Which is an action of the inferior rectus?",
@@ -10708,7 +14653,13 @@ SINA.papers = [
      "Intorsion"
     ],
     "answer": 0,
-    "why": "Inferior rectus: depression, adduction, extorsion."
+    "why": "Inferior rectus: depression, adduction, extorsion.",
+    "notes": [
+     "",
+     "Superior rectus or inferior oblique.",
+     "Obliques.",
+     "Superior muscles."
+    ]
    },
    {
     "q": "Which is an action of the superior oblique?",
@@ -10719,7 +14670,13 @@ SINA.papers = [
      "Adduction"
     ],
     "answer": 2,
-    "why": "Superior oblique: depression, abduction, intorsion."
+    "why": "Superior oblique: depression, abduction, intorsion.",
+    "notes": [
+     "Inferior oblique.",
+     "Inferior oblique and superior rectus.",
+     "",
+     "Recti."
+    ]
    },
    {
     "q": "Which is an action of the inferior oblique?",
@@ -10730,7 +14687,13 @@ SINA.papers = [
      "Extorsion"
     ],
     "answer": 3,
-    "why": "Inferior oblique: elevation, abduction, extorsion."
+    "why": "Inferior oblique: elevation, abduction, extorsion.",
+    "notes": [
+     "Recti.",
+     "Superior oblique and inferior rectus.",
+     "Superior muscles.",
+     ""
+    ]
    },
    {
     "q": "Which pair of muscles produces intorsion?",
@@ -10741,7 +14704,13 @@ SINA.papers = [
      "Superior oblique and superior rectus"
     ],
     "answer": 3,
-    "why": "Superiors intort; inferiors extort."
+    "why": "Superiors intort. Inferiors extort.",
+    "notes": [
+     "Both extort.",
+     "Mixed.",
+     "Mixed.",
+     ""
+    ]
    },
    {
     "q": "Which pair of muscles produces extorsion?",
@@ -10752,7 +14721,13 @@ SINA.papers = [
      "Inferior oblique and inferior rectus"
     ],
     "answer": 3,
-    "why": "Superiors intort; inferiors extort."
+    "why": "Superiors intort. Inferiors extort.",
+    "notes": [
+     "Mixed.",
+     "Mixed.",
+     "Both intort.",
+     ""
+    ]
    },
    {
     "q": "Which pair of muscles elevates the eye?",
@@ -10762,7 +14737,14 @@ SINA.papers = [
      "Inferior rectus and inferior oblique",
      "Superior rectus and inferior oblique"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Both depress.",
+     "Superior oblique depresses.",
+     "Inferior rectus depresses.",
+     ""
+    ],
+    "why": "The superior rectus and inferior oblique elevate."
    },
    {
     "q": "Which pair of muscles depresses the eye?",
@@ -10772,7 +14754,14 @@ SINA.papers = [
      "Superior rectus and inferior oblique",
      "Inferior rectus and inferior oblique"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Superior rectus elevates.",
+     "Both elevate.",
+     "Inferior oblique elevates."
+    ],
+    "why": "The inferior rectus and superior oblique depress."
    },
    {
     "q": "Which muscle does NOT abduct the eye?",
@@ -10782,7 +14771,14 @@ SINA.papers = [
      "Superior oblique",
      "Medial rectus"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Abducts.",
+     "Abducts.",
+     "Abducts.",
+     ""
+    ],
+    "why": "Lateral rectus and both obliques abduct. Medial rectus adducts."
    },
    {
     "q": "Which muscle does NOT adduct the eye?",
@@ -10792,7 +14788,14 @@ SINA.papers = [
      "Inferior rectus",
      "Medial rectus"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Adducts.",
+     "",
+     "Adducts.",
+     "Adducts."
+    ],
+    "why": "The lateral rectus abducts. The medial, superior and inferior recti adduct."
    },
    {
     "q": "The medial rectus is supplied by:",
@@ -10802,7 +14805,14 @@ SINA.papers = [
      "CN VI",
      "CN IV"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Superior rectus and levator.",
+     "Lateral rectus.",
+     "Superior oblique."
+    ],
+    "why": "The medial rectus is supplied by the inferior branch of CN III."
    },
    {
     "q": "The non-visual retina:",
@@ -10812,7 +14822,14 @@ SINA.papers = [
      "Is sensitive to light",
      "Contains the optic disc"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "The fovea is in the visual retina.",
+     "It has no photoreceptors.",
+     "The optic disc is in the visual retina."
+    ],
+    "why": "The non-visual retina lines the ciliary body and back of the iris, in front of the ora serrata."
    },
    {
     "q": "In the retina, light travels:",
@@ -10822,7 +14839,14 @@ SINA.papers = [
      "Only through the pigmented layer first",
      "In the opposite direction to the flow of neuronal signals"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Light crosses ganglion cells first, then reaches the photoreceptors.",
+     "Opposite.",
+     "The pigment layer is the deepest.",
+     ""
+    ],
+    "why": "Light crosses the inner layers to reach photoreceptors at the back, while signals travel forward to ganglion cells."
    },
    {
     "q": "The visual pathway in order:",
@@ -10832,7 +14856,14 @@ SINA.papers = [
      "Retina, optic tract, chiasm, optic nerve, cortex",
      "Retina, chiasm, optic nerve, radiation, tract"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "The medial geniculate is hearing.",
+     "",
+     "Order wrong.",
+     "Order wrong."
+    ],
+    "why": "Retina, optic nerve, chiasm, optic tract, lateral geniculate nucleus, optic radiation, visual cortex."
    },
    {
     "q": "At the optic chiasm:",
@@ -10842,7 +14873,14 @@ SINA.papers = [
      "Fibres from the temporal half of each retina cross",
      "No fibres cross"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Only nasal fibres cross.",
+     "",
+     "Temporal fibres stay on the same side.",
+     "Nasal fibres cross."
+    ],
+    "why": "At the chiasm, fibres from the nasal half of each retina cross."
    },
    {
     "q": "The lateral geniculate nucleus is:",
@@ -10852,7 +14890,14 @@ SINA.papers = [
      "Part of the midbrain tectum",
      "A visual relay centre in the thalamus"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Thalamus.",
+     "Medial geniculate is hearing.",
+     "The tectum holds the colliculi.",
+     ""
+    ],
+    "why": "The lateral geniculate nucleus is the thalamic relay of vision."
    },
    {
     "q": "The primary visual cortex lies in:",
@@ -10863,7 +14908,13 @@ SINA.papers = [
      "The occipital lobe"
     ],
     "answer": 3,
-    "why": "Brodmann area 17, around the calcarine sulcus."
+    "why": "Brodmann area 17, around the calcarine sulcus.",
+    "notes": [
+     "No.",
+     "No.",
+     "No.",
+     ""
+    ]
    },
    {
     "q": "A complete cut of the left optic nerve causes:",
@@ -10873,7 +14924,14 @@ SINA.papers = [
      "Bitemporal hemianopia",
      "No visual loss"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Optic tract lesion.",
+     "Chiasm lesion.",
+     "No."
+    ],
+    "why": "Cutting one optic nerve blinds that eye."
    },
    {
     "q": "A lesion of the optic chiasm causes:",
@@ -10883,7 +14941,14 @@ SINA.papers = [
      "Loss of the temporal visual fields of both eyes (bitemporal hemianopia)",
      "Loss of the nasal fields"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Optic nerve.",
+     "Optic tract.",
+     "",
+     "No."
+    ],
+    "why": "The chiasm carries crossing nasal fibres, which see the temporal fields."
    },
    {
     "q": "A lesion of the left optic tract causes:",
@@ -10894,7 +14959,13 @@ SINA.papers = [
      "Bitemporal hemianopia"
     ],
     "answer": 1,
-    "why": "Contralateral (right) homonymous hemianopia."
+    "why": "Contralateral (right) homonymous hemianopia.",
+    "notes": [
+     "Optic nerve.",
+     "",
+     "Wrong side.",
+     "Chiasm."
+    ]
    },
    {
     "q": "Partial damage to the left optic nerve affecting temporal retinal fibres causes loss of:",
@@ -10905,7 +14976,13 @@ SINA.papers = [
      "Both temporal fields"
     ],
     "answer": 0,
-    "why": "The temporal retina sees the nasal field."
+    "why": "The temporal retina sees the nasal field.",
+    "notes": [
+     "",
+     "The nasal retina sees the temporal field.",
+     "Optic tract.",
+     "Chiasm."
+    ]
    },
    {
     "q": "Which step is NOT part of the pupillary light reflex pathway?",
@@ -10916,7 +14993,13 @@ SINA.papers = [
      "CN III to the ciliary ganglion"
     ],
     "answer": 0,
-    "why": "The short ciliary nerves go to the sphincter (constrictor) pupillae."
+    "why": "The short ciliary nerves go to the sphincter (constrictor) pupillae.",
+    "notes": [
+     "",
+     "Part of the pathway.",
+     "Part of the pathway.",
+     "Part of the pathway."
+    ]
    },
    {
     "q": "Why does light in one eye constrict both pupils?",
@@ -10927,7 +15010,13 @@ SINA.papers = [
      "CN VII is involved"
     ],
     "answer": 1,
-    "why": "From the 2026 mock: the pretectal nuclei project to ipsilateral and contralateral Edinger-Westphal nuclei."
+    "why": "From the 2026 mock: the pretectal nuclei project to ipsilateral and contralateral Edinger-Westphal nuclei.",
+    "notes": [
+     "Only nasal fibres cross.",
+     "",
+     "It is one per side.",
+     "Not in the reflex."
+    ]
    }
   ],
   "part": "Anatomy (face, mouth, nose, eye)"
@@ -10953,7 +15042,14 @@ SINA.papers = [
      "The superior orbital fissure",
      "The foramen rotundum"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "V2 and vessels.",
+     "Veins and nerves.",
+     "V2."
+    ],
+    "why": "The ophthalmic artery enters with the optic nerve through the optic canal."
    },
    {
     "q": "Which is NOT an orbital branch of the ophthalmic artery?",
@@ -10963,7 +15059,14 @@ SINA.papers = [
      "Lacrimal",
      "Maxillary"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Orbital branch.",
+     "Orbital branch.",
+     "Orbital branch.",
+     ""
+    ],
+    "why": "The maxillary artery is a terminal branch of the external carotid."
    },
    {
     "q": "Which is NOT an ocular branch of the ophthalmic artery?",
@@ -10974,7 +15077,13 @@ SINA.papers = [
      "Short ciliary arteries"
     ],
     "answer": 1,
-    "why": "Lacrimal is an orbital branch."
+    "why": "Lacrimal is an orbital branch.",
+    "notes": [
+     "Ocular.",
+     "",
+     "Ocular.",
+     "Ocular."
+    ]
    },
    {
     "q": "The central retinal artery:",
@@ -10985,7 +15094,13 @@ SINA.papers = [
      "Is a branch of the facial artery"
     ],
     "answer": 2,
-    "why": "It enters the optic nerve about 13 mm behind the globe."
+    "why": "It enters the optic nerve about 13 mm behind the globe.",
+    "notes": [
+     "Short ciliary arteries.",
+     "Behind the globe.",
+     "",
+     "Ophthalmic artery."
+    ]
    },
    {
     "q": "The short ciliary arteries supply:",
@@ -10995,7 +15110,14 @@ SINA.papers = [
      "The lacrimal gland",
      "The inner layers of the retina"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Palpebral arteries.",
+     "Lacrimal artery.",
+     "Central retinal artery."
+    ],
+    "why": "The short ciliary arteries pierce the sclera around the optic nerve to supply the choroid."
    },
    {
     "q": "The lacrimal artery supplies:",
@@ -11005,7 +15127,14 @@ SINA.papers = [
      "The lacrimal gland and lateral eyelids",
      "The superior oblique"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Ethmoidal arteries.",
+     "Central retinal.",
+     "",
+     "Muscular branches."
+    ],
+    "why": "The lacrimal artery supplies the gland and the lateral eyelids."
    },
    {
     "q": "The supraorbital artery supplies:",
@@ -11016,7 +15145,13 @@ SINA.papers = [
      "The inferior rectus"
     ],
     "answer": 0,
-    "why": "It passes through the supraorbital foramen."
+    "why": "It passes through the supraorbital foramen.",
+    "notes": [
+     "",
+     "Central retinal.",
+     "No.",
+     "Muscular branch."
+    ]
    },
    {
     "q": "The anterior ethmoidal artery supplies:",
@@ -11026,7 +15161,14 @@ SINA.papers = [
      "The maxillary sinus",
      "The retina"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Posterior ethmoidal artery.",
+     "",
+     "No.",
+     "No."
+    ],
+    "why": "The anterior ethmoidal artery supplies the anterior and middle ethmoidal cells and the frontal sinus."
    },
    {
     "q": "Which muscle is NOT supplied by the inferior muscular branch of the ophthalmic artery?",
@@ -11037,7 +15179,13 @@ SINA.papers = [
      "Superior oblique"
     ],
     "answer": 3,
-    "why": "It also gives most of the anterior ciliary arteries."
+    "why": "It also gives most of the anterior ciliary arteries.",
+    "notes": [
+     "Supplied.",
+     "Supplied.",
+     "Supplied.",
+     ""
+    ]
    },
    {
     "q": "The superior ophthalmic vein drains into:",
@@ -11047,7 +15195,14 @@ SINA.papers = [
      "The external jugular vein",
      "The superior sagittal sinus"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "No.",
+     "",
+     "No.",
+     "No."
+    ],
+    "why": "The superior ophthalmic vein passes through the superior orbital fissure to the cavernous sinus."
    },
    {
     "q": "The vortex veins drain:",
@@ -11057,7 +15212,14 @@ SINA.papers = [
      "The eyelids",
      "The retina, into the facial vein"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "No.",
+     "",
+     "No.",
+     "Central retinal vein."
+    ],
+    "why": "Vortex veins drain the choroid and the rest of the uvea."
    },
    {
     "q": "Hypertropia is:",
@@ -11068,7 +15230,13 @@ SINA.papers = [
      "Inward turning of the eye"
     ],
     "answer": 2,
-    "why": "Hypotropia is downward."
+    "why": "Hypotropia is downward.",
+    "notes": [
+     "Hypotropia.",
+     "Exotropia.",
+     "",
+     "Esotropia."
+    ]
    },
    {
     "q": "Strabismus:",
@@ -11079,7 +15247,13 @@ SINA.papers = [
      "Never results from nerve damage"
     ],
     "answer": 1,
-    "why": "Most common is inward turning."
+    "why": "Most common is inward turning.",
+    "notes": [
+     "Inward is commonest.",
+     "",
+     "Cataract.",
+     "It can."
+    ]
    },
    {
     "q": "Nystagmus: all of the following are correct EXCEPT:",
@@ -11089,7 +15263,14 @@ SINA.papers = [
      "Is repetitive uncontrolled eye movement",
      "Usually results from brain injury"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "True.",
+     "",
+     "True.",
+     "True."
+    ],
+    "why": "Nystagmus is repetitive eye movement, often from brain injury. It has nothing to do with the lens."
    },
    {
     "q": "In myopia:",
@@ -11099,7 +15280,14 @@ SINA.papers = [
      "Near objects are blurred",
      "The eyeball is usually too short"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Hyperopia.",
+     "",
+     "Far objects blur.",
+     "Too long."
+    ],
+    "why": "In myopia the eye is too long, so the image falls in front of the retina."
    },
    {
     "q": "In hyperopia:",
@@ -11109,7 +15297,14 @@ SINA.papers = [
      "The eyeball is usually too long",
      "The image falls in front of the retina"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Far is usually clearer.",
+     "",
+     "Too short.",
+     "Myopia."
+    ],
+    "why": "In hyperopia the eye is too short, so the image lands behind the retina."
    },
    {
     "q": "Which orbital wall is most commonly affected by a blowout fracture?",
@@ -11120,7 +15315,13 @@ SINA.papers = [
      "Floor"
     ],
     "answer": 3,
-    "why": "Medial wall fractures accompany about half of floor fractures."
+    "why": "Medial wall fractures accompany about half of floor fractures.",
+    "notes": [
+     "Second.",
+     "Strongest wall.",
+     "Rare.",
+     ""
+    ]
    },
    {
     "q": "In a medial wall blowout fracture, which muscle may herniate into the ethmoid air cells?",
@@ -11130,7 +15331,14 @@ SINA.papers = [
      "Inferior rectus",
      "Medial rectus"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Lateral.",
+     "Upper.",
+     "Floor fracture.",
+     ""
+    ],
+    "why": "The medial rectus lies against the thin medial wall."
    },
    {
     "q": "Corneal abrasion: all of the following are correct EXCEPT:",
@@ -11140,7 +15348,14 @@ SINA.papers = [
      "Usually heals within a few days",
      "Can lead to infection or scarring if not healing"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "True.",
+     "",
+     "True.",
+     "True."
+    ],
+    "why": "A corneal abrasion is a scratch of the cornea, usually from trauma, and heals in a few days."
    },
    {
     "q": "Ptosis can result from:",
@@ -11151,7 +15366,13 @@ SINA.papers = [
      "Trochlear nerve palsy"
     ],
     "answer": 1,
-    "why": "Orbicularis oculi closes the eye; its paralysis does not cause ptosis."
+    "why": "Orbicularis oculi closes the eye. Its paralysis does not cause ptosis.",
+    "notes": [
+     "It closes the eye.",
+     "",
+     "Eye turns in.",
+     "Vertical diplopia."
+    ]
    },
    {
     "q": "Which is NOT a feature of facial nerve palsy?",
@@ -11162,7 +15383,13 @@ SINA.papers = [
      "Inability to raise the eyebrow on one side"
     ],
     "answer": 2,
-    "why": "Corneal sensation is V1."
+    "why": "Corneal sensation is V1.",
+    "notes": [
+     "Feature.",
+     "Feature.",
+     "",
+     "Feature."
+    ]
    },
    {
     "q": "A chalazion is:",
@@ -11172,7 +15399,14 @@ SINA.papers = [
      "A clouding of the lens",
      "A blocked gland at the lash line (stye)"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Dacryoadenitis.",
+     "",
+     "Cataract.",
+     "That is a stye."
+    ],
+    "why": "A chalazion is a painless lump from a blocked meibomian gland."
    },
    {
     "q": "Bacterial conjunctivitis typically causes:",
@@ -11182,7 +15416,14 @@ SINA.papers = [
      "A mucopurulent discharge",
      "Swelling of the optic disc"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Cataract.",
+     "Uveitis.",
+     "",
+     "Papilledema."
+    ],
+    "why": "Bacterial conjunctivitis gives a sticky mucopurulent discharge."
    },
    {
     "q": "Uveitis affects:",
@@ -11192,7 +15433,14 @@ SINA.papers = [
      "The middle (vascular) layer of the eye",
      "The lens only"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Conjunctivitis.",
+     "Keratitis.",
+     "",
+     "Cataract."
+    ],
+    "why": "Uveitis is inflammation of the uvea, the vascular middle coat."
    },
    {
     "q": "Papilloedema is:",
@@ -11202,7 +15450,14 @@ SINA.papers = [
      "Inflammation of the conjunctiva",
      "Clouding of the lens"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Lid edema.",
+     "Conjunctivitis.",
+     "Cataract."
+    ],
+    "why": "Papilledema is swelling of the optic disc from raised intracranial pressure."
    },
    {
     "q": "Glaucoma:",
@@ -11213,7 +15468,13 @@ SINA.papers = [
      "Damages the optic nerve and causes visual field loss"
     ],
     "answer": 3,
-    "why": "No cure, but early treatment can stop the damage."
+    "why": "No cure, but early treatment can stop the damage.",
+    "notes": [
+     "No cure.",
+     "Cataract.",
+     "Often raised.",
+     ""
+    ]
    },
    {
     "q": "Retinal detachment often presents with:",
@@ -11223,7 +15484,14 @@ SINA.papers = [
      "A painful red eye with discharge",
      "A painless lump in the lid"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Jaundice.",
+     "Conjunctivitis.",
+     "Chalazion."
+    ],
+    "why": "Retinal detachment often starts with flashes and floaters."
    }
   ],
   "part": "Anatomy (face, mouth, nose, eye)"
@@ -11250,7 +15518,13 @@ SINA.papers = [
      "V"
     ],
     "answer": 2,
-    "why": "Purely sensory: I, II, VIII."
+    "why": "Purely sensory: I, II, VIII.",
+    "notes": [
+     "Mixed.",
+     "Mixed.",
+     "",
+     "Mixed."
+    ]
    },
    {
     "q": "Which cranial nerve is purely motor?",
@@ -11261,7 +15535,13 @@ SINA.papers = [
      "IV"
     ],
     "answer": 3,
-    "why": "Purely motor: III, IV, VI (and XI, XII)."
+    "why": "Purely motor: III, IV, VI (and XI, XII).",
+    "notes": [
+     "Mixed.",
+     "Mixed.",
+     "Mixed.",
+     ""
+    ]
    },
    {
     "q": "Which cranial nerve carries parasympathetic fibres?",
@@ -11272,7 +15552,13 @@ SINA.papers = [
      "V"
     ],
     "answer": 2,
-    "why": "Parasympathetic: III, VII, IX, X."
+    "why": "Parasympathetic: III, VII, IX, X.",
+    "notes": [
+     "Motor only.",
+     "Motor only.",
+     "",
+     "Sensory and motor, no parasympathetic."
+    ]
    },
    {
     "q": "The optic nerve: all of the following are correct EXCEPT:",
@@ -11282,7 +15568,14 @@ SINA.papers = [
      "Is surrounded by CSF in the subarachnoid space",
      "Has no meningeal covering"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "True.",
+     "True.",
+     "True.",
+     ""
+    ],
+    "why": "The optic nerve is a brain tract wrapped in all three meninges, with CSF around it."
    },
    {
     "q": "Third-order neurons of the visual pathway run from:",
@@ -11292,7 +15585,14 @@ SINA.papers = [
      "The bipolar cells to the ganglion cells",
      "The rods and cones to the bipolar cells"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Ganglion cells, second order.",
+     "",
+     "Within the retina.",
+     "First order."
+    ],
+    "why": "Third-order neurons run from the lateral geniculate body to the visual cortex."
    },
    {
     "q": "The primary visual cortex is Brodmann area:",
@@ -11302,7 +15602,14 @@ SINA.papers = [
      "4",
      "22"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Hearing.",
+     "Motor.",
+     "Wernicke."
+    ],
+    "why": "The primary visual cortex is Brodmann area 17."
    },
    {
     "q": "The trochlear nucleus lies:",
@@ -11313,7 +15620,13 @@ SINA.papers = [
      "In the pons"
     ],
     "answer": 2,
-    "why": "The oculomotor nucleus is at the superior colliculus."
+    "why": "The oculomotor nucleus is at the superior colliculus.",
+    "notes": [
+     "No.",
+     "Oculomotor nucleus.",
+     "",
+     "No."
+    ]
    },
    {
     "q": "A left midbrain infarct involving the trochlear nucleus causes:",
@@ -11324,7 +15637,13 @@ SINA.papers = [
      "A left CN IV palsy (per the lecture)"
     ],
     "answer": 3,
-    "why": "This is the lecture's answer. Note: the trochlear nerve crosses after leaving the nucleus, so textbooks say a nucleus lesion weakens the opposite superior oblique; a nerve lesion weakens the same side."
+    "why": "This is the lecture's answer. Note: the trochlear nerve crosses after leaving the nucleus, so textbooks say a nucleus lesion weakens the opposite superior oblique. A nerve lesion weakens the same side.",
+    "notes": [
+     "Oculomotor.",
+     "Pons.",
+     "Pons.",
+     ""
+    ]
    },
    {
     "q": "Interneurons of the abducens nucleus cross to:",
@@ -11335,7 +15654,13 @@ SINA.papers = [
      "The ipsilateral trochlear nucleus"
     ],
     "answer": 1,
-    "why": "Interneurons drive the contralateral medial rectus for conjugate gaze."
+    "why": "Interneurons drive the contralateral medial rectus for conjugate gaze.",
+    "notes": [
+     "No.",
+     "",
+     "No.",
+     "No."
+    ]
    },
    {
     "q": "The medial longitudinal fasciculus:",
@@ -11345,7 +15670,14 @@ SINA.papers = [
      "Links CN III, IV, VI and VIII for conjugate eye movements",
      "Carries the corneal reflex"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Pretectal pathway.",
+     "Optic tract.",
+     "",
+     "Trigeminal and facial."
+    ],
+    "why": "The MLF links the nuclei of III, IV, VI and VIII so both eyes move together."
    },
    {
     "q": "A right pontine infarct damages the right abducens nucleus. The paralysed muscle is:",
@@ -11356,7 +15688,13 @@ SINA.papers = [
      "Left medial rectus"
     ],
     "answer": 0,
-    "why": "From the 2026 mock exam. The right eye turns medially."
+    "why": "From the 2026 mock exam. The right eye turns medially.",
+    "notes": [
+     "",
+     "Other side.",
+     "Unopposed, not paralysed.",
+     "Not affected."
+    ]
    },
    {
     "q": "During accommodation for near vision:",
@@ -11367,7 +15705,13 @@ SINA.papers = [
      "The suspensory ligament becomes taut"
     ],
     "answer": 1,
-    "why": "Dioptric power increases."
+    "why": "Dioptric power increases.",
+    "notes": [
+     "Contracts.",
+     "",
+     "Increases.",
+     "Slack."
+    ]
    },
    {
     "q": "When focusing from near to far:",
@@ -11377,7 +15721,14 @@ SINA.papers = [
      "The ciliary muscle contracts",
      "Dioptric power increases"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "They dilate.",
+     "It relaxes.",
+     "Decreases."
+    ],
+    "why": "For far vision the ciliary muscle relaxes, the zonules tighten and the lens flattens."
    },
    {
     "q": "Which is NOT part of the near response (triad)?",
@@ -11387,7 +15738,14 @@ SINA.papers = [
      "Accommodation of the lens",
      "Convergence of the eyes"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Part of it.",
+     "",
+     "Part of it.",
+     "Part of it."
+    ],
+    "why": "The near triad is convergence, accommodation and pupil constriction."
    },
    {
     "q": "Which is part of the afferent limb of the accommodation reflex?",
@@ -11397,7 +15755,14 @@ SINA.papers = [
      "The ciliary ganglion",
      "The short ciliary nerves"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Efferent.",
+     "",
+     "Efferent.",
+     "Efferent."
+    ],
+    "why": "The afferent limb goes from the retina to the visual cortex."
    },
    {
     "q": "The efferent limb of the accommodation reflex starts in:",
@@ -11407,7 +15772,14 @@ SINA.papers = [
      "The facial nucleus",
      "The superior cervical ganglion"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Light reflex.",
+     "No.",
+     "Sympathetic."
+    ],
+    "why": "The efferent limb starts in the Edinger-Westphal nucleus and runs in CN III."
    },
    {
     "q": "Cones have:",
@@ -11417,7 +15789,14 @@ SINA.papers = [
      "High sensitivity to dim light",
      "Rhodopsin as their pigment"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "High acuity and color.",
+     "",
+     "Rods.",
+     "Rods."
+    ],
+    "why": "Cones give high acuity and color but need bright light."
    },
    {
     "q": "Rods have:",
@@ -11427,7 +15806,14 @@ SINA.papers = [
      "High acuity",
      "Great sensitivity to light but low acuity"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Cones.",
+     "Low threshold.",
+     "Low.",
+     ""
+    ],
+    "why": "Rods are very sensitive to light but have low acuity."
    },
    {
     "q": "For the pupillary light reflex, optic tract fibres project to:",
@@ -11438,7 +15824,13 @@ SINA.papers = [
      "The pretectal nuclei"
     ],
     "answer": 3,
-    "why": "The light reflex does not go to the visual cortex."
+    "why": "The light reflex does not go to the visual cortex.",
+    "notes": [
+     "Conscious vision.",
+     "Sympathetic.",
+     "Corneal reflex.",
+     ""
+    ]
    },
    {
     "q": "Which is NOT part of the efferent pathway of the pupillary light reflex?",
@@ -11449,7 +15841,13 @@ SINA.papers = [
      "Oculomotor nerve"
     ],
     "answer": 1,
-    "why": "The effector is the sphincter pupillae."
+    "why": "The effector is the sphincter pupillae.",
+    "notes": [
+     "Part of it.",
+     "",
+     "Part of it.",
+     "Part of it."
+    ]
    },
    {
     "q": "In darkness:",
@@ -11459,7 +15857,14 @@ SINA.papers = [
      "Both pupils dilate",
      "Both pupils constrict"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Both.",
+     "No.",
+     "",
+     "Light does that."
+    ],
+    "why": "In darkness both pupils dilate."
    },
    {
     "q": "The consensual light reflex is:",
@@ -11469,7 +15874,14 @@ SINA.papers = [
      "Dilation of the other pupil",
      "Carried by the facial nerve"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Direct reflex.",
+     "",
+     "Constriction.",
+     "CN III."
+    ],
+    "why": "Light in one eye also constricts the other pupil, the consensual reflex."
    },
    {
     "q": "The efferent limb of the corneal reflex is:",
@@ -11480,7 +15892,13 @@ SINA.papers = [
      "The facial nerve to orbicularis oculi"
     ],
     "answer": 3,
-    "why": "Touching one cornea makes both eyes blink."
+    "why": "Touching one cornea makes both eyes blink.",
+    "notes": [
+     "No.",
+     "Afferent limb.",
+     "No.",
+     ""
+    ]
    },
    {
     "q": "An absent corneal reflex may indicate all of the following EXCEPT:",
@@ -11490,7 +15908,14 @@ SINA.papers = [
      "Myopia",
      "Trigeminal or facial nerve lesion"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Possible cause.",
+     "Possible cause.",
+     "",
+     "Possible cause."
+    ],
+    "why": "An absent corneal reflex points to a V or VII lesion, stroke or deep coma. Myopia is a refractive error."
    },
    {
     "q": "Orbicularis oculi is supplied by:",
@@ -11500,7 +15925,14 @@ SINA.papers = [
      "The oculomotor nerve",
      "The trigeminal nerve"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Lower face.",
+     "Levator palpebrae.",
+     "Sensory."
+    ],
+    "why": "Orbicularis oculi gets the temporal and zygomatic branches of VII."
    },
    {
     "q": "Which is NOT part of the parasympathetic pathway to the lacrimal gland?",
@@ -11511,7 +15943,13 @@ SINA.papers = [
      "Zygomatic and lacrimal nerves to the gland"
     ],
     "answer": 1,
-    "why": "The synapse is in the pterygopalatine ganglion."
+    "why": "The synapse is in the pterygopalatine ganglion.",
+    "notes": [
+     "Part of it.",
+     "",
+     "Part of it.",
+     "Part of it."
+    ]
    },
    {
     "q": "In the ciliary ganglion:",
@@ -11521,7 +15959,14 @@ SINA.papers = [
      "All fibres synapse",
      "The sensory fibres synapse"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Pass through.",
+     "Only parasympathetic.",
+     "Pass through."
+    ],
+    "why": "Only parasympathetic fibres synapse in the ciliary ganglion. Sympathetic and sensory fibres pass straight through."
    },
    {
     "q": "The parasympathetic root of the ciliary ganglion arrives via:",
@@ -11531,7 +15976,14 @@ SINA.papers = [
      "The motor root from the inferior division of CN III",
      "The internal carotid plexus"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "No.",
+     "Sensory root.",
+     "",
+     "Sympathetic root."
+    ],
+    "why": "The parasympathetic root comes from the inferior division of CN III, through the nerve to the inferior oblique."
    },
    {
     "q": "The oculomotor nerve:",
@@ -11542,7 +15994,13 @@ SINA.papers = [
      "Supplies levator palpebrae superioris"
     ],
     "answer": 3,
-    "why": "Its nucleus is in the midbrain and it enters the orbit through the superior orbital fissure."
+    "why": "Its nucleus is in the midbrain and it enters the orbit through the superior orbital fissure.",
+    "notes": [
+     "Superior orbital fissure.",
+     "V3.",
+     "Midbrain.",
+     ""
+    ]
    }
   ],
   "part": "Anatomy (face, mouth, nose, eye)"
@@ -11569,7 +16027,13 @@ SINA.papers = [
      "Right trochlear nerve"
     ],
     "answer": 2,
-    "why": "Unopposed LR (VI) and SO (IV); levator and sphincter pupillae lost."
+    "why": "Unopposed LR (VI) and SO (IV). Levator and sphincter pupillae lost.",
+    "notes": [
+     "Eye would turn in.",
+     "No eye movement loss.",
+     "",
+     "Vertical diplopia only."
+    ]
    },
    {
     "q": "A patient has vertical double vision, worse when reading or going down stairs. The most likely nerve:",
@@ -11580,7 +16044,13 @@ SINA.papers = [
      "Abducens nerve"
     ],
     "answer": 0,
-    "why": "The superior oblique depresses the adducted eye."
+    "why": "The superior oblique depresses the adducted eye.",
+    "notes": [
+     "",
+     "No diplopia.",
+     "Vision loss.",
+     "Horizontal diplopia."
+    ]
    },
    {
     "q": "A patient cannot abduct the left eye, which turns inward. The lesion is:",
@@ -11591,7 +16061,13 @@ SINA.papers = [
      "Left trochlear nerve"
     ],
     "answer": 2,
-    "why": "Lateral rectus palsy → esotropia."
+    "why": "Lateral rectus palsy → esotropia.",
+    "notes": [
+     "Wrong side.",
+     "Eye goes down and out.",
+     "",
+     "Vertical diplopia."
+    ]
    },
    {
     "q": "To test the superior oblique clinically, the patient looks:",
@@ -11602,7 +16078,13 @@ SINA.papers = [
      "Down and in"
     ],
     "answer": 3,
-    "why": "Adduct first, then depress."
+    "why": "Adduct first, then depress.",
+    "notes": [
+     "Lateral rectus.",
+     "Superior rectus.",
+     "Inferior oblique.",
+     ""
+    ]
    },
    {
     "q": "A pituitary tumour compresses the optic chiasm from below. The visual defect:",
@@ -11613,7 +16095,13 @@ SINA.papers = [
      "Central scotoma only"
     ],
     "answer": 2,
-    "why": "From the 2026 mock exam."
+    "why": "From the 2026 mock exam.",
+    "notes": [
+     "Optic nerve.",
+     "Optic tract.",
+     "",
+     "Macular lesion."
+    ]
    },
    {
     "q": "Light shone into the right eye produces no constriction of either pupil; light in the left eye constricts both. The lesion is in the:",
@@ -11624,7 +16112,13 @@ SINA.papers = [
      "Right oculomotor nerve"
     ],
     "answer": 2,
-    "why": "Afferent defect on the right: the efferent pathways still work from the left eye."
+    "why": "Afferent defect on the right: the efferent pathways still work from the left eye.",
+    "notes": [
+     "Left pupil would not constrict.",
+     "Then light in the left eye would fail.",
+     "",
+     "Right pupil would not constrict."
+    ]
    },
    {
     "q": "Light in either eye constricts the left pupil but never the right pupil. The lesion is:",
@@ -11635,7 +16129,13 @@ SINA.papers = [
      "Left optic nerve"
     ],
     "answer": 0,
-    "why": "Efferent defect on the right."
+    "why": "Efferent defect on the right.",
+    "notes": [
+     "",
+     "Left pupil would fail.",
+     "Light in the right eye would fail for both.",
+     "Light in the left eye would fail for both."
+    ]
    },
    {
     "q": "Touching the left cornea: neither eye blinks. Touching the right cornea: both eyes blink. The lesion is:",
@@ -11646,7 +16146,13 @@ SINA.papers = [
      "Right facial nerve"
     ],
     "answer": 2,
-    "why": "Afferent failure on the left."
+    "why": "Afferent failure on the left.",
+    "notes": [
+     "Left eye would not blink from either side.",
+     "Touching the right cornea would fail.",
+     "",
+     "Right eye would not blink."
+    ]
    },
    {
     "q": "Touching either cornea: the right eye blinks, the left eye never does. The lesion is:",
@@ -11657,7 +16163,13 @@ SINA.papers = [
      "Right facial nerve"
     ],
     "answer": 2,
-    "why": "Efferent failure on the left."
+    "why": "Efferent failure on the left.",
+    "notes": [
+     "Touching the left cornea would fail.",
+     "Touching the right cornea would fail.",
+     "",
+     "Right eye would not blink."
+    ]
    },
    {
     "q": "A facial nerve lesion at the geniculate ganglion causes:",
@@ -11667,7 +16179,14 @@ SINA.papers = [
      "Loss of corneal sensation",
      "Increased tear secretion on that side"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Optic pathway.",
+     "V1.",
+     "Reduced, not increased."
+    ],
+    "why": "A geniculate lesion cuts the greater petrosal nerve, so tears drop on that side."
    },
    {
     "q": "A patient presents with sudden painless loss of vision in one eye and a cherry-red spot on fundoscopy. Most likely:",
@@ -11678,7 +16197,13 @@ SINA.papers = [
      "Conjunctivitis"
     ],
     "answer": 2,
-    "why": "The central retinal artery is an end artery."
+    "why": "The central retinal artery is an end artery.",
+    "notes": [
+     "Gradual.",
+     "Pressure related.",
+     "",
+     "Red eye with discharge."
+    ]
    },
    {
     "q": "After a punch to the eye, a patient has double vision on looking up and a numb cheek. Most likely:",
@@ -11689,7 +16214,13 @@ SINA.papers = [
      "Optic canal fracture"
     ],
     "answer": 1,
-    "why": "Inferior rectus trapped; infraorbital nerve in the floor injured."
+    "why": "Inferior rectus trapped. Infraorbital nerve in the floor injured.",
+    "notes": [
+     "Rare.",
+     "",
+     "Flashes and floaters.",
+     "Vision loss."
+    ]
    },
    {
     "q": "A patient with headache and vomiting has bilateral swollen optic discs. This is:",
@@ -11699,7 +16230,14 @@ SINA.papers = [
      "Cataract",
      "Papilloedema from raised intracranial pressure"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Inflamed uvea.",
+     "Painful sclera.",
+     "Lens.",
+     ""
+    ],
+    "why": "Bilateral swollen optic discs with headache and vomiting means raised intracranial pressure."
    },
    {
     "q": "A sudden painful red eye with halos and a mid-dilated pupil suggests:",
@@ -11709,7 +16247,14 @@ SINA.papers = [
      "Open-angle glaucoma",
      "Cataract"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Refractive error.",
+     "",
+     "Painless and gradual.",
+     "Painless."
+    ],
+    "why": "Acute angle closure gives a painful red eye, halos and a mid-dilated pupil."
    },
    {
     "q": "Yellow sclera in a patient with liver disease is called:",
@@ -11719,7 +16264,14 @@ SINA.papers = [
      "Episcleritis",
      "Scleral icterus"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Painful inflammation.",
+     "Inner inflammation.",
+     "Mild inflammation.",
+     ""
+    ],
+    "why": "Yellow sclera from jaundice is scleral icterus."
    },
    {
     "q": "A child's eye turns inward. The term is:",
@@ -11729,7 +16281,14 @@ SINA.papers = [
      "Exotropia",
      "Esotropia"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Downward.",
+     "Upward.",
+     "Outward.",
+     ""
+    ],
+    "why": "Esotropia is an inward turning eye."
    },
    {
     "q": "A patient reports flashes, floaters and a curtain over part of the vision. The emergency is:",
@@ -11739,7 +16298,14 @@ SINA.papers = [
      "Presbyopia",
      "Retinal detachment"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Lid lump.",
+     "Discharge.",
+     "Near vision loss.",
+     ""
+    ],
+    "why": "Flashes, floaters and a curtain point to retinal detachment."
    },
    {
     "q": "A painless lump inside the eyelid from a blocked meibomian gland is a:",
@@ -11749,7 +16315,14 @@ SINA.papers = [
      "Cataract",
      "Pterygium"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Painful, at the lash line.",
+     "",
+     "Lens.",
+     "Conjunctival growth."
+    ],
+    "why": "A chalazion is a painless lump from a blocked meibomian gland."
    },
    {
     "q": "A patient with mild ptosis, a small pupil and dry skin on one side of the face has a lesion of:",
@@ -11759,7 +16332,14 @@ SINA.papers = [
      "The cervical sympathetic chain (Horner)",
      "The facial nerve"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Large pupil.",
+     "No ptosis.",
+     "",
+     "No ptosis."
+    ],
+    "why": "Ptosis, miosis and anhidrosis make Horner syndrome."
    },
    {
     "q": "A 45-year-old cannot read small print without holding it far away. The cause is:",
@@ -11769,7 +16349,14 @@ SINA.papers = [
      "Corneal abrasion",
      "Loss of lens elasticity (presbyopia)"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Flashes and floaters.",
+     "Visual field loss.",
+     "Pain.",
+     ""
+    ],
+    "why": "Presbyopia is age-related loss of lens elasticity."
    }
   ],
   "part": "Anatomy (face, mouth, nose, eye)"
@@ -11796,7 +16383,13 @@ SINA.papers = [
      "9 bones total, all of which are facial bones"
     ],
     "answer": 1,
-    "why": "Cranial: sphenoid, frontal, ethmoid. Facial: zygomatic, lacrimal, maxilla, palatine."
+    "why": "Cranial: sphenoid, frontal, ethmoid. Facial: zygomatic, lacrimal, maxilla, palatine.",
+    "notes": [
+     "Seven bones, mixed.",
+     "",
+     "Three cranial, four facial.",
+     "Seven."
+    ]
    },
    {
     "q": "Which structures pass through the optic foramen (optic canal)?",
@@ -11807,7 +16400,13 @@ SINA.papers = [
      "Lacrimal nerve and blood vessels"
     ],
     "answer": 2,
-    "why": "The optic canal transmits the optic nerve and the ophthalmic artery, with sympathetic fibres."
+    "why": "The optic canal transmits the optic nerve and the ophthalmic artery, with sympathetic fibres.",
+    "notes": [
+     "Also the nerve.",
+     "Missing the sympathetic fibres.",
+     "",
+     "Superior orbital fissure."
+    ]
    },
    {
     "q": "The superior orbital fissure transmits all of the following EXCEPT:",
@@ -11818,7 +16417,13 @@ SINA.papers = [
      "Cranial nerve II (optic)"
     ],
     "answer": 3,
-    "why": "CN II passes through the optic canal; CN III, IV and VI pass through the superior orbital fissure."
+    "why": "CN II passes through the optic canal. CN III, IV and VI pass through the superior orbital fissure.",
+    "notes": [
+     "Passes through it.",
+     "Passes through it.",
+     "Passes through it.",
+     ""
+    ]
    },
    {
     "q": "Which muscle is responsible for elevating the upper eyelid?",
@@ -11829,7 +16434,13 @@ SINA.papers = [
      "Müller's muscle only"
     ],
     "answer": 1,
-    "why": "Levator palpebrae superioris is the main elevator; Müller's (superior tarsal) muscle adds a little sympathetic elevation."
+    "why": "Levator palpebrae superioris is the main elevator. Müller's (superior tarsal) muscle adds a little sympathetic elevation.",
+    "notes": [
+     "Closes the eye.",
+     "",
+     "Moves the eyeball.",
+     "It only assists."
+    ]
    },
    {
     "q": "The orbicularis oculi has three parts. Which part is used for forceful eye closure?",
@@ -11840,7 +16451,13 @@ SINA.papers = [
      "Tarsal part"
     ],
     "answer": 0,
-    "why": "The orbital part closes the eye forcefully; the palpebral part does gentle blinking."
+    "why": "The orbital part closes the eye forcefully. The palpebral part does gentle blinking.",
+    "notes": [
+     "",
+     "Gentle closure.",
+     "Drains tears.",
+     "Not a part."
+    ]
    },
    {
     "q": "What is the main function of tears?",
@@ -11851,7 +16468,13 @@ SINA.papers = [
      "Production of visual pigments"
     ],
     "answer": 1,
-    "why": "The tear film lubricates the eye, protects it from infection and washes away dust and debris."
+    "why": "The tear film lubricates the eye, protects it from infection and washes away dust and debris.",
+    "notes": [
+     "No.",
+     "",
+     "Also cleaning and protection.",
+     "Retina makes pigments."
+    ]
    },
    {
     "q": "Which nerve carries the parasympathetic supply to the lacrimal gland?",
@@ -11862,7 +16485,13 @@ SINA.papers = [
      "Glossopharyngeal nerve"
     ],
     "answer": 1,
-    "why": "Parasympathetic fibres travel with CN VII and the greater petrosal nerve, then reach the gland via the zygomatic nerve."
+    "why": "Parasympathetic fibres travel with CN VII and the greater petrosal nerve, then reach the gland via the zygomatic nerve.",
+    "notes": [
+     "Carries the fibres last, from the zygomatic nerve, but they start in VII.",
+     "",
+     "Only distributes.",
+     "Parotid."
+    ]
    },
    {
     "q": "Where is the lacrimal gland located?",
@@ -11873,7 +16502,13 @@ SINA.papers = [
      "Superomedial orbit"
     ],
     "answer": 1,
-    "why": "It sits in a depression of the orbital plate of the frontal bone, superolaterally."
+    "why": "It sits in a depression of the orbital plate of the frontal bone, superolaterally.",
+    "notes": [
+     "Lacrimal sac area.",
+     "",
+     "In the frontal bone.",
+     "Trochlea area."
+    ]
    },
    {
     "q": "Which of the following is NOT a component of the tear film?",
@@ -11884,7 +16519,13 @@ SINA.papers = [
      "Insulin and glucose"
     ],
     "answer": 3,
-    "why": "Tear film: water, electrolytes, proteins and lipids."
+    "why": "Tear film: water, electrolytes, proteins and lipids.",
+    "notes": [
+     "Part of it.",
+     "Part of it.",
+     "Part of it.",
+     ""
+    ]
    },
    {
     "q": "After secretion into the superior conjunctival fornix, how do tears drain?",
@@ -11895,7 +16536,13 @@ SINA.papers = [
      "Through the lacrimal sac and nasolacrimal duct into the nasopharynx"
     ],
     "answer": 1,
-    "why": "Across the cornea to the puncta, canaliculi, lacrimal sac, nasolacrimal duct and inferior nasal meatus."
+    "why": "Across the cornea to the puncta, canaliculi, lacrimal sac, nasolacrimal duct and inferior nasal meatus.",
+    "notes": [
+     "They cross the eye first.",
+     "",
+     "No.",
+     "Inferior meatus, not nasopharynx."
+    ]
    },
    {
     "q": "Where does the levator palpebrae superioris insert?",
@@ -11906,7 +16553,13 @@ SINA.papers = [
      "The medial and lateral palpebral ligaments"
     ],
     "answer": 1,
-    "why": "It inserts on the superior tarsal plate and the skin of the upper lid, forming the eyelid crease."
+    "why": "It inserts on the superior tarsal plate and the skin of the upper lid, forming the eyelid crease.",
+    "notes": [
+     "No.",
+     "",
+     "Its origin.",
+     "No."
+    ]
    },
    {
     "q": "Which statement about the nasolacrimal duct is correct?",
@@ -11917,7 +16570,13 @@ SINA.papers = [
      "Its posterior relation is the orbital fat"
     ],
     "answer": 2,
-    "why": "The canal is formed by grooves in the maxilla and lacrimal bone; the duct opens into the inferior meatus."
+    "why": "The canal is formed by grooves in the maxilla and lacrimal bone. The duct opens into the inferior meatus.",
+    "notes": [
+     "Not its relation.",
+     "Not its relation.",
+     "",
+     "Not its relation."
+    ]
    }
   ],
   "part": "Anatomy (face, mouth, nose, eye)"
@@ -11942,7 +16601,14 @@ SINA.papers = [
      "Maxillary artery",
      "Superior thyroid artery"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Face.",
+     "Scalp and temple.",
+     "",
+     "Thyroid and larynx."
+    ],
+    "why": "The maxillary artery, a terminal branch of the external carotid, supplies the jaws, the muscles of mastication and, through the middle meningeal artery, the meninges."
    },
    {
     "q": "The facial vein is formed by the union of the supraorbital and supratrochlear veins and ultimately drains into which vein?",
@@ -11952,7 +16618,14 @@ SINA.papers = [
      "Mandibular vein",
      "Ophthalmic vein"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "It is formed by the superficial temporal and maxillary veins.",
+     "Not a named vein.",
+     "It connects the facial vein to the cavernous sinus, it is not its endpoint."
+    ],
+    "why": "The facial vein starts at the angular vein and ends in the internal jugular vein."
    },
    {
     "q": "Taste sensation from the anterior two-thirds of the tongue is carried by which nerve?",
@@ -11962,7 +16635,14 @@ SINA.papers = [
      "Vagus nerve",
      "Lingual nerve"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Posterior third.",
+     "",
+     "Epiglottis region only.",
+     "General sensation, not taste."
+    ],
+    "why": "Taste from the anterior two thirds travels in the chorda tympani, a branch of the facial nerve, which runs with the lingual nerve."
    },
    {
     "q": "The largest paranasal sinuses, which occupy the bodies of the maxillae, drain into which nasal cavity region?",
@@ -11972,7 +16652,14 @@ SINA.papers = [
      "Middle meatus",
      "Superior meatus"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Sphenoid sinus.",
+     "Nasolacrimal duct.",
+     "",
+     "Posterior ethmoidal cells."
+    ],
+    "why": "The maxillary sinuses, the largest, drain through the ethmoidal infundibulum into the middle meatus."
    },
    {
     "q": "An expanding pituitary tumor compresses the optic chiasm. What visual defect results?",
@@ -11982,7 +16669,14 @@ SINA.papers = [
      "Right-sided blindness",
      "Bitemporal hemianopia"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Optic tract lesion.",
+     "Optic nerve lesion.",
+     "Optic nerve lesion.",
+     ""
+    ],
+    "why": "The chiasm carries the crossing nasal fibres, which see the temporal fields, so both temporal fields are lost."
    },
    {
     "q": "In the pupillary light reflex, the consensual response occurs because the pretectal nuclei project bilaterally to which structure?",
@@ -11992,7 +16686,14 @@ SINA.papers = [
      "Ciliary ganglia",
      "Optic tracts"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Afferent limb.",
+     "Relay for the efferent limb, not the pretectal target.",
+     "Afferent limb."
+    ],
+    "why": "Each pretectal nucleus projects to both Edinger-Westphal nuclei, so light in one eye constricts both pupils."
    },
    {
     "q": "A vessel passes through the optic canal and supplies the eye. Which vessel is this?",
@@ -12002,7 +16703,14 @@ SINA.papers = [
      "Internal carotid artery",
      "Superior orbital artery"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Not a named vessel.",
+     "",
+     "Gives the ophthalmic, stays in the cavernous sinus.",
+     "Not a named vessel."
+    ],
+    "why": "The ophthalmic artery passes through the optic canal with the optic nerve."
    },
    {
     "q": "A right-sided pontine infarction damages the right abducens nucleus, causing medial deviation of the right eye. Which muscle is affected?",
@@ -12012,7 +16720,14 @@ SINA.papers = [
      "Right medial rectus muscle",
      "Left lateral rectus muscle"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Oculomotor nerve.",
+     "",
+     "Oculomotor nerve, and it would turn the eye out.",
+     "Other side."
+    ],
+    "why": "The abducens nerve supplies the lateral rectus, so its loss leaves the medial rectus unopposed and the eye turns in."
    },
    {
     "q": "Concerning the relations of the lateral lobes of the thyroid gland, which statement is correct?",
@@ -12022,7 +16737,14 @@ SINA.papers = [
      "The right inferior laryngeal nerve passes anterior to the inferior thyroid artery",
      "The medial surface is related anteriorly to the pharynx then the esophagus"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "The right one arises in the neck, under the subclavian artery.",
+     "It usually passes behind the artery.",
+     "They are posterior relations."
+    ],
+    "why": "The parathyroids sit on the posteromedial border of the lateral lobes. The recurrent nerves and the pharynx and oesophagus are posterior relations."
    },
    {
     "q": "The cricothyroid joint allows which movement?",
@@ -12032,7 +16754,14 @@ SINA.papers = [
      "Vibration of the vocal cords",
      "Passive opening of the vocal cords"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Not this joint.",
+     "The vocal cords vibrate from air flow.",
+     "Crico-arytenoid joints and muscles do that."
+    ],
+    "why": "The cricothyroid joint lets the thyroid cartilage tilt forward on the cricoid, which tenses the vocal cords."
    },
    {
     "q": "Which of the following are features of the nasopharynx?",
@@ -12045,7 +16774,14 @@ SINA.papers = [
     "answers": [
      0,
      3
-    ]
+    ],
+    "notes": [
+     "",
+     "Oropharynx.",
+     "Oropharynx.",
+     ""
+    ],
+    "why": "The nasopharynx holds the opening of the auditory tube and the torus tubarius around it. The tonsils named here belong to the oropharynx."
    },
    {
     "q": "Regarding the external auditory canal, which statement is correct?",
@@ -12055,7 +16791,14 @@ SINA.papers = [
      "It consists of one cartilaginous part and one bony part",
      "It is straight in shape"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "It begins at the auricle, cartilaginous part first.",
+     "The outer third, cartilaginous part, has them.",
+     "",
+     "It is S-shaped."
+    ],
+    "why": "The external canal has an outer cartilaginous third with ceruminous glands and an inner bony two thirds, in an S shape."
    },
    {
     "q": "Where is the white matter of the brain primarily located?",
@@ -12065,7 +16808,14 @@ SINA.papers = [
      "Peripheral cerebral cortex",
      "Thalamus"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Grey matter nuclei.",
+     "Grey matter.",
+     "Grey matter."
+    ],
+    "why": "Deep white matter fills the centrum ovale under the cortex."
    },
    {
     "q": "The pyramidal (corticospinal) tract is responsible for:",
@@ -12075,7 +16825,14 @@ SINA.papers = [
      "Sensory transmission",
      "Voluntary motor function"
     ],
-    "answer": 3
+    "answer": 3,
+    "notes": [
+     "Autonomic pathways.",
+     "Reflexes use the cord.",
+     "Ascending tracts.",
+     ""
+    ],
+    "why": "The corticospinal tract carries voluntary motor commands."
    },
    {
     "q": "From superficial to deep, how are the meninges arranged?",
@@ -12085,7 +16842,14 @@ SINA.papers = [
      "Dura – arachnoid – pia",
      "Pia – arachnoid – dura"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Dura is outermost.",
+     "Wrong order.",
+     "",
+     "Reversed."
+    ],
+    "why": "From outside in: dura, arachnoid, pia."
    },
    {
     "q": "Which statement about the brainstem is correct?",
@@ -12095,7 +16859,14 @@ SINA.papers = [
      "It lies anterior to the fourth ventricle",
      "It contains only motor nuclei"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "It is central.",
+     "It lies in front of it.",
+     "It also has sensory nuclei."
+    ],
+    "why": "The brainstem joins the cerebellum through three pairs of peduncles and lies in front of the fourth ventricle."
    },
    {
     "q": "The uppermost part of the brainstem is the:",
@@ -12105,7 +16876,14 @@ SINA.papers = [
      "Medulla oblongata",
      "Diencephalon"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Middle.",
+     "Lowest.",
+     "Not brainstem."
+    ],
+    "why": "Midbrain at the top, then pons, then medulla."
    },
    {
     "q": "The corpus callosum is:",
@@ -12115,7 +16893,14 @@ SINA.papers = [
      "A basal ganglia component",
      "A gray matter nucleus"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Forebrain.",
+     "",
+     "Not a nucleus.",
+     "White matter."
+    ],
+    "why": "The corpus callosum is the largest white matter commissure."
    },
    {
     "q": "CSF passes from the lateral ventricles to the third ventricle through the:",
@@ -12125,7 +16910,14 @@ SINA.papers = [
      "Foramen of Monro",
      "Arachnoid villi"
     ],
-    "answer": 2
+    "answer": 2,
+    "notes": [
+     "Fourth ventricle to the cisterns.",
+     "Third to fourth ventricle.",
+     "",
+     "Absorb CSF into the sinuses."
+    ],
+    "why": "CSF goes from each lateral ventricle into the third ventricle through the interventricular foramen of Monro."
    },
    {
     "q": "The floor of the third ventricle is formed by which structure?",
@@ -12138,7 +16930,14 @@ SINA.papers = [
     "answers": [
      0,
      1
-    ]
+    ],
+    "notes": [
+     "",
+     "",
+     "Lateral walls.",
+     "Back wall."
+    ],
+    "why": "The floor of the third ventricle includes the mammillary bodies and the infundibulum."
    },
    {
     "q": "The internal capsule is:",
@@ -12148,7 +16947,14 @@ SINA.papers = [
      "Composed of gray matter",
      "Located between the lenticular nucleus and the claustrum"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Medial to it.",
+     "",
+     "White matter.",
+     "That is the external capsule."
+    ],
+    "why": "The internal capsule is the white matter between the thalamus and caudate medially and the lentiform nucleus laterally."
    },
    {
     "q": "Which statements about the veins of the brain are correct?",
@@ -12161,7 +16967,14 @@ SINA.papers = [
     "answers": [
      0,
      2
-    ]
+    ],
+    "notes": [
+     "",
+     "Many do not follow the arteries.",
+     "",
+     "Thin, valveless walls."
+    ],
+    "why": "Cerebral veins are superficial or deep, drain into the dural sinuses and do not follow the arteries."
    },
    {
     "q": "Which statement about the spinal cord is correct?",
@@ -12171,7 +16984,14 @@ SINA.papers = [
      "It has only one enlargement",
      "It completely fills the vertebral canal"
     ],
-    "answer": 1
+    "answer": 1,
+    "notes": [
+     "Spinal nerves.",
+     "",
+     "Two: cervical and lumbar.",
+     "It ends at L1 to L2."
+    ],
+    "why": "The spinal cord is a nervous centre with cervical and lumbar enlargements, ending at L1 to L2."
    },
    {
     "q": "The brainstem is located:",
@@ -12181,7 +17001,14 @@ SINA.papers = [
      "Below the spinal cord",
      "Posterior to the cerebellum"
     ],
-    "answer": 0
+    "answer": 0,
+    "notes": [
+     "",
+     "Below it.",
+     "Above it.",
+     "In front of it."
+    ],
+    "why": "The brainstem lies in the posterior cranial fossa, in front of the cerebellum."
    },
    {
     "q": "All cranial nerves arise from nuclei in the brainstem except:",
@@ -12194,7 +17021,14 @@ SINA.papers = [
     "answers": [
      1,
      3
-    ]
+    ],
+    "notes": [
+     "From the brainstem.",
+     "",
+     "From the midbrain.",
+     ""
+    ],
+    "why": "Olfactory and optic nerves come from the forebrain. The other ten arise from brainstem nuclei."
    }
   ],
   "note": "25 questions, playable here. Some have two correct answers: tick both, then press Check my answer. Answers come from the correction PDF.",
@@ -12215,7 +17049,7 @@ SINA.papers = [
     "url": "https://drive.google.com/file/d/1jvSzHbT1Na2RmnkRKkkY0T-a_uf_q2yC/view?usp=drivesdk"
    }
   ],
-  "note": "Same 50 questions in both files: the exam paper first, the correction second.",
+  "note": "Same 50 questions in both files: the exam paper first, the correction second. Seven answers differ from the correction that circulates, where it contradicts the lectures. Each one is explained.",
   "part": "Whole course (mixed)",
   "questions": [
    {
@@ -12233,7 +17067,15 @@ SINA.papers = [
      4
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "The cribriform plate belongs to the ethmoid and lies in the anterior cranial fossa, medial to the orbital roof.",
+     "The orbital plate of the frontal bone forms most of the roof, with the lesser wing of the sphenoid behind.",
+     "The greater wing of the sphenoid forms the lateral wall, not the medial one.",
+     "The lacrimal bone sits in the medial wall with the ethmoid, maxilla and sphenoid body.",
+     "The superior orbital fissure lies between the greater and lesser wings at the back of the orbit."
+    ],
+    "why": "Roof: frontal bone and lesser wing. Medial wall: maxilla, lacrimal, ethmoid, sphenoid body. Lateral wall: zygomatic and greater wing. The superior orbital fissure opens at the apex between the two wings."
    },
    {
     "q": "The lateral surface of the calvaria",
@@ -12250,7 +17092,15 @@ SINA.papers = [
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Centred on the temporal fossa.",
+     "The inion is on the posterior surface, at the external occipital protuberance.",
+     "Pterion in front and asterion behind are the two lateral landmarks.",
+     "The pterion is the H-shaped junction of frontal, parietal, temporal squama and greater wing.",
+     "The pterygoid process hangs from the sphenoid on the skull base."
+    ],
+    "why": "The lateral surface is the temporal fossa, with the pterion where four bones meet and the asterion where the parietal, temporal and occipital meet."
    },
    {
     "q": "The posterior surface of the skull vault",
@@ -12268,7 +17118,15 @@ SINA.papers = [
      4
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "The occipital squama is its centre.",
+     "The nasion is at the front, at the root of the nose.",
+     "The external occipital protuberance is the main posterior landmark.",
+     "The inion is the tip of the external occipital protuberance.",
+     "Formed by the occipital squama and the back of the two parietals."
+    ],
+    "why": "The posterior surface is centred on the occipital squama, with the external occipital protuberance and inion, framed by the parietals."
    },
    {
     "q": "The upper surface of the calvaria",
@@ -12284,7 +17142,15 @@ SINA.papers = [
      2
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Frontal squama in front, two parietals and the top of the occipital behind.",
+     "The pterion is lateral.",
+     "The lambdoid suture marks its posterior limit.",
+     "The vault is convex upwards.",
+     "The asterion is posterolateral."
+    ],
+    "why": "Seen from above, the vault is a convex oval made of the frontal, the two parietals and the occipital, crossed by the coronal, sagittal and lambdoid sutures."
    },
    {
     "q": "The anterior surface of the vault",
@@ -12301,7 +17167,15 @@ SINA.papers = [
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "The temporal squama is lateral. The front is the frontal squama.",
+     "The glabella sits between the brows, at its centre.",
+     "The nasion is at the frontonasal suture.",
+     "The frontal eminences are its bumps.",
+     "It is smooth and convex."
+    ],
+    "why": "The anterior surface is the frontal squama, centred on the glabella, with the nasion below and the frontal eminences on each side."
    },
    {
     "q": "The temporal bone",
@@ -12314,11 +17188,20 @@ SINA.papers = [
     ],
     "answers": [
      0,
-     2,
+     1,
+     3,
      4
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Squama, petrous part and tympanic part are its classic components.",
+     "The mastoid process belongs to the temporal bone. The circulating correction leaves this out, but it is part of the bone.",
+     "Not exclusively: the facial and vestibulocochlear nerves run in the internal acoustic meatus, and the internal carotid in the carotid canal. The circulating correction marks this right, which is wrong.",
+     "The petrous ridge separates the middle and posterior cranial fossae, so the bone straddles both. The circulating correction marks this wrong.",
+     "The carotid canal runs through the petrous part."
+    ],
+    "why": "The temporal bone is made of the squama, the petrous part with its mastoid process, and the tympanic part. Its petrous ridge separates the middle and posterior fossae, and it carries the carotid canal and the internal acoustic meatus. Three answers here differ from the circulating correction."
    },
    {
     "q": "The parietal bone :",
@@ -12335,7 +17218,15 @@ SINA.papers = [
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Lambdoid behind, sagittal medially, coronal in front.",
+     "The order is reversed.",
+     "Grooves of the middle meningeal artery mark its inner surface.",
+     "The superior temporal line crosses its outer surface.",
+     "The crista galli belongs to the ethmoid in the anterior fossa."
+    ],
+    "why": "The parietal is bordered by the coronal, sagittal, lambdoid and squamous sutures. Its inner surface carries middle meningeal grooves, its outer surface the temporal lines."
    },
    {
     "q": "The cerebellum",
@@ -12351,7 +17242,15 @@ SINA.papers = [
      1
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "The metencephalon gives the pons and cerebellum.",
+     "It sits in the posterior cranial fossa under the tentorium.",
+     "The middle fossa holds the temporal lobes.",
+     "It has a vermis between the two hemispheres.",
+     "The ethmoid sinus is in the face, far from it."
+    ],
+    "why": "The cerebellum comes from the metencephalon and lies in the posterior fossa, made of two hemispheres joined by the vermis."
    },
    {
     "q": "The cerebellum",
@@ -12367,7 +17266,15 @@ SINA.papers = [
      4
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Three pairs, so six peduncles.",
+     "Superior, middle and inferior peduncles on each side.",
+     "The pituitary is in the sella turcica, in the middle fossa.",
+     "Its surface is folded into folia.",
+     "The course describes these three faces."
+    ],
+    "why": "Six cerebellar peduncles, three on each side, attach the cerebellum to the back of the brainstem. Its surface is folded into folia."
    },
    {
     "q": "Regarding the internal cerebellar organization",
@@ -12384,7 +17291,15 @@ SINA.papers = [
      4
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Four pairs, so eight nuclei.",
+     "Emboliform and globose nuclei together form the interposed nucleus.",
+     "The cortex is grey and outside.",
+     "White matter, the arbor vitae, is central, and the cortex peripheral.",
+     "It coordinates movement, balance and tone."
+    ],
+    "why": "The cerebellum has a grey cortex outside and white matter inside with four pairs of deep nuclei: dentate, emboliform, globose and fastigial."
    },
    {
     "q": "The brainstem",
@@ -12396,11 +17311,18 @@ SINA.papers = [
      "Is closely related to the cribriformis lamina"
     ],
     "answers": [
-     0,
      2
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "The prosencephalon gives the forebrain. The brainstem comes from the mesencephalon and rhombencephalon. The circulating correction marks this right, which is wrong.",
+     "Three parts: midbrain, pons, medulla.",
+     "It lies in the posterior cranial fossa.",
+     "The anterior clinoid process is in the middle fossa.",
+     "The cribriform plate is in the anterior fossa."
+    ],
+    "why": "The brainstem, midbrain, pons and medulla, develops from the mesencephalon and rhombencephalon and sits in the posterior cranial fossa on the clivus."
    },
    {
     "q": "The brainstem",
@@ -12417,7 +17339,15 @@ SINA.papers = [
      4
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Behind, through the cerebellum, it faces the occipital squama.",
+     "The petrous pyramids are lateral.",
+     "It rests on the clivus.",
+     "It carries ascending and descending tracts.",
+     "The midbrain passes through the tentorial notch."
+    ],
+    "why": "The brainstem lies on the clivus, with the petrous bones on each side and the cerebellum and occipital behind. The midbrain crosses the tentorial notch."
    },
    {
     "q": "Regarding the cranial nerves",
@@ -12429,12 +17359,19 @@ SINA.papers = [
      "The oculomotor nerve emerges from the medulla oblongata"
     ],
     "answers": [
-     0,
      2,
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "The facial nerve is mixed: motor to the face, taste to the anterior two thirds of the tongue, and parasympathetic to glands. The circulating correction marks this right, which is wrong.",
+     "It is mixed, not sensory only.",
+     "The trigeminal emerges from the lateral pons.",
+     "The vestibulocochlear nerve emerges at the cerebellopontine angle.",
+     "The oculomotor emerges from the midbrain, in the interpeduncular fossa."
+    ],
+    "why": "Cranial nerves V emerge from the pons and VII and VIII at the cerebellopontine angle. The facial nerve is mixed, and the oculomotor nerve leaves the midbrain."
    },
    {
     "q": "The anterior of the midbrain includes",
@@ -12447,7 +17384,16 @@ SINA.papers = [
     ],
     "answers": [
      4
-    ]
+    ],
+    "notes": [
+     "The tectum is posterior.",
+     "The pituitary is in the sella turcica.",
+     "IX leaves the medulla.",
+     "The olive is on the medulla.",
+     "CN III emerges in the interpeduncular fossa."
+    ],
+    "why": "The front of the midbrain shows the cerebral peduncles and the interpeduncular fossa where the oculomotor nerve emerges.",
+    "hint": "1 or more correct answers"
    },
    {
     "q": "The floor of the fourth ventricle contains",
@@ -12463,7 +17409,15 @@ SINA.papers = [
      4
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "The dentate is in the cerebellum.",
+     "Also cerebellar.",
+     "The colliculi are on the back of the midbrain.",
+     "The facial colliculus is made by VII looping around the abducens nucleus.",
+     "The striae medullares cross the floor."
+    ],
+    "why": "The rhomboid fossa, floor of the fourth ventricle, shows the facial colliculi, the striae medullares and the vagal and hypoglossal trigones."
    },
    {
     "q": "The posterior of the midbrain includes",
@@ -12479,7 +17433,15 @@ SINA.papers = [
      4
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "The four colliculi.",
+     "The pituitary is in the sella.",
+     "IX leaves the medulla.",
+     "The olive is on the medulla.",
+     "CN IV is the only nerve to leave the back of the brainstem."
+    ],
+    "why": "The back of the midbrain carries the quadrigeminal plate and the trochlear nerve, the only cranial nerve emerging dorsally."
    },
    {
     "q": "The cerebellar white matter",
@@ -12492,7 +17454,16 @@ SINA.papers = [
     ],
     "answers": [
      0
-    ]
+    ],
+    "notes": [
+     "Central white matter surrounded by cortex.",
+     "The cortex is outside.",
+     "Funiculi belong to the spinal cord.",
+     "Corticospinal fibres do not pass through it.",
+     "One answer is right."
+    ],
+    "why": "Cerebellar white matter forms the central arbor vitae inside the grey cortex.",
+    "hint": "1 or more correct answers"
    },
    {
     "q": "On a phylogenetic level, the cerebellum is divided into",
@@ -12505,7 +17476,16 @@ SINA.papers = [
     ],
     "answers": [
      2
-    ]
+    ],
+    "notes": [
+     "Neocerebellum is the term used.",
+     "The neocerebellum is missing.",
+     "Archicerebellum for balance, paleocerebellum for tone, neocerebellum for coordination.",
+     "The paleocerebellum is missing.",
+     "One answer is right."
+    ],
+    "why": "Phylogenetically: archicerebellum, paleocerebellum and neocerebellum.",
+    "hint": "1 or more correct answers"
    },
    {
     "q": "Regarding the pons",
@@ -12521,7 +17501,15 @@ SINA.papers = [
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Nerves V to VIII relate to it, not ten.",
+     "It is in the posterior fossa.",
+     "It lies in front of the cerebellum.",
+     "The middle cerebellar peduncles.",
+     "The midbrain is the smallest."
+    ],
+    "why": "The pons lies in front of the cerebellum, joined to it by the middle peduncles, in the posterior fossa."
    },
    {
     "q": "Regarding the medulla oblongata",
@@ -12538,7 +17526,15 @@ SINA.papers = [
      4
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Bulb is its other name.",
+     "The greater wing is in the middle fossa.",
+     "It lies on the basilar part of the occipital.",
+     "The basilar groove is on the pons.",
+     "It continues as the spinal cord at the foramen magnum."
+    ],
+    "why": "The medulla, or bulb, rests on the basilar part of the occipital and continues through the foramen magnum as the spinal cord."
    },
    {
     "q": "The vagus nerve",
@@ -12555,7 +17551,15 @@ SINA.papers = [
      4
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Pneumogastric is its old name.",
+     "The hypoglossal emerges in front of the olive.",
+     "It emerges from the posterolateral sulcus, behind the olive.",
+     "The foramen ovale carries V3.",
+     "It leaves through the jugular foramen with IX and XI."
+    ],
+    "why": "The vagus, or pneumogastric, emerges behind the olive and leaves through the jugular foramen."
    },
    {
     "q": "The brainstem is made of",
@@ -12567,11 +17571,19 @@ SINA.papers = [
      "The pituitary gland"
     ],
     "answers": [
-     1,
-     2
+     2,
+     3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "It belongs to the diencephalon.",
+     "The pulvinar is part of the thalamus. The circulating correction marks this right, which is wrong.",
+     "Part of the brainstem.",
+     "Part of the brainstem. The circulating correction leaves it out.",
+     "In the sella turcica."
+    ],
+    "why": "The brainstem is the midbrain, pons and medulla. The pulvinar is a thalamic nucleus."
    },
    {
     "q": "- the closure of the neural tube will take place around :",
@@ -12584,7 +17596,16 @@ SINA.papers = [
     ],
     "answers": [
      1
-    ]
+    ],
+    "notes": [
+     "Day 24 is too early in the course.",
+     "The course gives about day 25 for the cranial neuropore.",
+     "Later than the course gives.",
+     "The caudal neuropore closes about 2 days later.",
+     "Later than the course gives."
+    ],
+    "why": "In the course, the neural tube closes around day 25 for the cranial end, with the caudal end shortly after.",
+    "hint": "1 or more correct answers"
    },
    {
     "q": "In transversal transformation of the neural tube The ventral wall: (the neuroblasts) will give :",
@@ -12597,7 +17618,16 @@ SINA.papers = [
     ],
     "answers": [
      1
-    ]
+    ],
+    "notes": [
+     "From the lateral zone.",
+     "The basal plate gives motor neurons.",
+     "The alar plate gives sensory neurons.",
+     "From neural crest and lateral zones.",
+     "Neural crest derivatives."
+    ],
+    "why": "The ventral, basal plate gives motor neurons. The dorsal, alar plate gives sensory neurons.",
+    "hint": "1 or more correct answers"
    },
    {
     "q": "The central nervous system (CNS) is composed of :",
@@ -12614,7 +17644,15 @@ SINA.papers = [
      4
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "",
+     "",
+     "Peripheral nerves are the PNS.",
+     "Cranial nerves are the PNS.",
+     ""
+    ],
+    "why": "The CNS is the brain, brainstem, cerebellum and spinal cord. Nerves belong to the PNS."
    },
    {
     "q": "The 3 membanes protecting the brain are :",
@@ -12631,7 +17669,15 @@ SINA.papers = [
      4
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Periosteum covers bone.",
+     "",
+     "",
+     "The membrana tectoria is a ligament or the cochlea's tectorial membrane.",
+     ""
+    ],
+    "why": "The meninges are the dura mater, arachnoid and pia mater."
    },
    {
     "q": "Among the following functions, wich belong to hypothalamus:",
@@ -12644,7 +17690,16 @@ SINA.papers = [
     ],
     "answers": [
      3
-    ]
+    ],
+    "notes": [
+     "Motor cortex.",
+     "Thalamus and cortex.",
+     "Cerebellum and vestibular system.",
+     "Temperature, hunger, thirst and hormones.",
+     "Auditory pathway."
+    ],
+    "why": "The hypothalamus controls homeostasis.",
+    "hint": "1 or more correct answers"
    },
    {
     "q": "Hypothalamus is in relation with:",
@@ -12660,7 +17715,15 @@ SINA.papers = [
      2
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "It forms the floor and lower walls of the third ventricle.",
+     "The fourth ventricle is in the hindbrain.",
+     "Linked by the infundibulum.",
+     "The corpus callosum is above the thalamus.",
+     "Far below."
+    ],
+    "why": "The hypothalamus lies below the thalamus around the third ventricle and is connected to the pituitary by its stalk."
    },
    {
     "q": "the roles of the pituitary are",
@@ -12676,7 +17739,15 @@ SINA.papers = [
      4
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Pineal gland.",
+     "ADH acts on the kidney.",
+     "Cerebellum.",
+     "Hypothalamus.",
+     "Prolactin and oxytocin."
+    ],
+    "why": "The pituitary regulates water balance with ADH and lactation with prolactin and oxytocin, among others."
    },
    {
     "q": "The pituitary lodge",
@@ -12692,7 +17763,15 @@ SINA.papers = [
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "It is in the sphenoid, the sella turcica.",
+     "Bone below, dura above.",
+     "The crista galli is ethmoidal.",
+     "The diaphragma sellae is dura.",
+     "The pineal is near the third ventricle."
+    ],
+    "why": "The pituitary sits in an osteofibrous lodge: the sella turcica of the sphenoid, roofed by the dural diaphragma sellae."
    },
    {
     "q": "the vascularization of the pituitary originates from:",
@@ -12705,7 +17784,16 @@ SINA.papers = [
     ],
     "answers": [
      4
-    ]
+    ],
+    "notes": [
+     "Not the pituitary's source.",
+     "Not the source.",
+     "Not the source.",
+     "Not the source.",
+     "Hypophyseal arteries come from the internal carotid."
+    ],
+    "why": "The superior and inferior hypophyseal arteries come from the internal carotid.",
+    "hint": "1 or more correct answers"
    },
    {
     "q": "pituitary is in relation with",
@@ -12717,11 +17805,18 @@ SINA.papers = [
      "the quadrigeminal tubercles"
     ],
     "answers": [
-     0,
-     2
+     0
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Above, through the diaphragma sellae.",
+     "The occipital lobe is far back.",
+     "The medulla is in the posterior fossa, far from the sella. The circulating correction marks this right, which is wrong.",
+     "Far back.",
+     "On the midbrain."
+    ],
+    "why": "The pituitary relates to the optic chiasm above, the sphenoid sinus below and the cavernous sinuses on each side."
    },
    {
     "q": "the epiphysis cerebri",
@@ -12737,7 +17832,15 @@ SINA.papers = [
      4
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "",
+     "It hangs from the back of the third ventricle.",
+     "Oxytocin comes from the hypothalamus.",
+     "The pineal is the epiphysis, not the pituitary.",
+     "Melatonin sets the sleep-wake rhythm."
+    ],
+    "why": "The epiphysis, or pineal gland, is a neuroglandular organ behind the third ventricle that secretes melatonin."
    },
    {
     "q": "pineal gland is in relation with:",
@@ -12753,7 +17856,15 @@ SINA.papers = [
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Far in front.",
+     "In the sella.",
+     "It hangs from its back wall.",
+     "Under the splenium.",
+     "The pallidum is lateral."
+    ],
+    "why": "The pineal sits behind the third ventricle under the splenium of the corpus callosum, above the colliculi."
    },
    {
     "q": "pineal gland is made up of:",
@@ -12771,7 +17882,15 @@ SINA.papers = [
      4
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "",
+     "Glial support cells.",
+     "Pyramidal cells belong to the cortex.",
+     "Rich capillaries.",
+     "Connective septa."
+    ],
+    "why": "The pineal contains pinealocytes, glial cells, capillaries and connective septa."
    },
    {
     "q": "the following structures are part of the basal ganglia",
@@ -12789,7 +17908,15 @@ SINA.papers = [
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "",
+     "Substantia nigra, functionally linked.",
+     "Putamen and pallidum.",
+     "Functionally linked.",
+     "Dorsal column nuclei in the medulla."
+    ],
+    "why": "The basal ganglia include the caudate, lentiform nucleus, and functionally the substantia nigra and subthalamic nucleus."
    },
    {
     "q": "the subthalamic nucleus is mainly involved in:",
@@ -12802,7 +17929,16 @@ SINA.papers = [
     ],
     "answers": [
      3
-    ]
+    ],
+    "notes": [
+     "Touch pathway.",
+     "Auditory pathway.",
+     "Auditory.",
+     "Part of the extrapyramidal system.",
+     "Not cerebellar."
+    ],
+    "why": "The subthalamic nucleus belongs to the extrapyramidal system.",
+    "hint": "1 or more correct answers"
    },
    {
     "q": "the Thalamus is in relation with:",
@@ -12819,7 +17955,15 @@ SINA.papers = [
      4
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Below the midbrain.",
+     "Far below.",
+     "Separated by the hypothalamic sulcus.",
+     "Forms its lateral wall.",
+     "The internal capsule is lateral."
+    ],
+    "why": "The thalamus lies above the hypothalamus, on each side of the third ventricle, medial to the internal capsule."
    },
    {
     "q": "the Pulvinar",
@@ -12832,11 +17976,18 @@ SINA.papers = [
     ],
     "answers": [
      0,
-     1,
-     2
+     1
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Posterior nucleus.",
+     "Visual association.",
+     "The auditory relay is the medial geniculate body. The circulating correction marks this right, which is wrong.",
+     "Olfaction bypasses the thalamus.",
+     "Taste relays in VPM."
+    ],
+    "why": "The pulvinar is the large posterior thalamic nucleus, a visual association relay. Hearing relays in the medial geniculate body."
    },
    {
     "q": "Cerebral arterial vascularization is provided by",
@@ -12852,7 +18003,15 @@ SINA.papers = [
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Face and scalp.",
+     "They give the vertebrals.",
+     "",
+     "",
+     "Not directly."
+    ],
+    "why": "The brain is supplied by the two internal carotids in front and the two vertebrals behind."
    },
    {
     "q": "the Willis’circle is composed by:",
@@ -12870,7 +18029,15 @@ SINA.papers = [
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "A branch of the anterior cerebral."
+    ],
+    "why": "The circle of Willis is made of the anterior cerebrals, anterior communicating, internal carotids, posterior communicating and posterior cerebrals."
    },
    {
     "q": "The Willis’ circle",
@@ -12887,7 +18054,15 @@ SINA.papers = [
      4
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "An anastomotic safety ring.",
+     "Its branches are terminal.",
+     "It varies a lot.",
+     "",
+     ""
+    ],
+    "why": "The circle of Willis is an anastomosis under the brain that can compensate an occlusion."
    },
    {
     "q": "the Pain tract goes in:",
@@ -12900,7 +18075,16 @@ SINA.papers = [
     ],
     "answers": [
      2
-    ]
+    ],
+    "notes": [
+     "Fine touch.",
+     "Hearing.",
+     "Spinothalamic pain and temperature.",
+     "Motor.",
+     "Motor."
+    ],
+    "why": "Pain and temperature travel in the extra-lemniscal, spinothalamic pathway.",
+    "hint": "1 or more correct answers"
    },
    {
     "q": "Voluntary motor control is ensured by:",
@@ -12913,7 +18097,16 @@ SINA.papers = [
     ],
     "answers": [
      3
-    ]
+    ],
+    "notes": [
+     "Sensory.",
+     "Sensory.",
+     "Hearing.",
+     "The corticospinal pathway.",
+     "Automatic tone and posture."
+    ],
+    "why": "Voluntary movement runs through the pyramidal, corticospinal pathway.",
+    "hint": "1 or more correct answers"
    },
    {
     "q": "the medial lemniscal pathway",
@@ -12930,7 +18123,15 @@ SINA.papers = [
      2
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Fine touch and position.",
+     "Gracile and cuneate nuclei.",
+     "Crosses in the medulla.",
+     "It relays in the VPL thalamus.",
+     "Hearing is the lateral lemniscus."
+    ],
+    "why": "The medial lemniscus carries fine touch from the gracile and cuneate nuclei, crosses in the medulla and relays in the VPL thalamus."
    },
    {
     "q": "the vascularization of the cerebellum is ensured by",
@@ -12943,7 +18144,16 @@ SINA.papers = [
     ],
     "answers": [
      0
-    ]
+    ],
+    "notes": [
+     "Cerebellar arteries come from the vertebrals and basilar.",
+     "Carotids supply the front.",
+     "Part of the circle, not the cerebellum.",
+     "Face and scalp.",
+     "Frontal and medial hemisphere."
+    ],
+    "why": "The cerebellum is supplied by the vertebrobasilar system.",
+    "hint": "1 or more correct answers"
    },
    {
     "q": "The central nervous system is consisted by:",
@@ -12961,7 +18171,15 @@ SINA.papers = [
      4
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "",
+     "",
+     "",
+     "PNS.",
+     ""
+    ],
+    "why": "The CNS is the cerebrum, brainstem, cerebellum and spinal cord."
    },
    {
     "q": "The frontal lobe is separated from the parietal lobe by:",
@@ -12974,7 +18192,16 @@ SINA.papers = [
     ],
     "answers": [
      2
-    ]
+    ],
+    "notes": [
+     "Separates frontal and temporal.",
+     "Occipital lobe.",
+     "The central sulcus of Rolando.",
+     "Parietal and occipital.",
+     "Around the corpus callosum."
+    ],
+    "why": "The central sulcus separates the frontal and parietal lobes.",
+    "hint": "1 or more correct answers"
    },
    {
     "q": "The lobe of the insula is located at the:",
@@ -12986,8 +18213,18 @@ SINA.papers = [
      "Callosal sulcus"
     ],
     "answers": [
-     2
-    ]
+     0
+    ],
+    "multi": true,
+    "notes": [
+     "",
+     "Occipital.",
+     "Trap question. This is the option the real exam pushes you toward, but the central sulcus separates the frontal and parietal lobes. The insula is in the lateral sulcus.",
+     "Parietal and occipital.",
+     "Around the corpus callosum."
+    ],
+    "why": "Trap question. The insula is hidden deep in the lateral sulcus, covered by the opercula. The real exam offers the central sulcus as a trap, and the correction that circulates falls for it.",
+    "hint": "1 or more correct answers"
    },
    {
     "q": "The lateral ventricle communicates with the third ventricle by",
@@ -13000,7 +18237,16 @@ SINA.papers = [
     ],
     "answers": [
      1
-    ]
+    ],
+    "notes": [
+     "Third to fourth ventricle.",
+     "The interventricular foramen.",
+     "Skull and spinal canal.",
+     "V3 in the skull.",
+     "IX, X, XI."
+    ],
+    "why": "Each lateral ventricle opens into the third ventricle through the foramen of Monro.",
+    "hint": "1 or more correct answers"
    }
   ]
  },
@@ -13163,9 +18409,9 @@ SINA.papers = [
     "why": "At rest K⁺ permeability is high, so the potential sits near EK (about -90 mV); few Na⁺ channels are open.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/49.jpg",
+      "src": "files/slides/physio-neurons/51.jpg",
       "lec": "Electrical communication",
-      "n": 49
+      "n": 51
      }
     ]
    },
@@ -13201,9 +18447,9 @@ SINA.papers = [
     "why": "Inactivation is what stops Na⁺ entry and allows the falling phase; without it the membrane stays depolarized.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/64.jpg",
+      "src": "files/slides/physio-neurons/69.jpg",
       "lec": "Electrical communication",
-      "n": 64
+      "n": 69
      }
     ]
    },
@@ -13220,9 +18466,9 @@ SINA.papers = [
     "why": "Myelin (up to 300 layers) has no channels beneath it, so the signal jumps from node to node.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/69.jpg",
+      "src": "files/slides/physio-neurons/81.jpg",
       "lec": "Electrical communication",
-      "n": 69
+      "n": 81
      }
     ]
    },
@@ -13239,7 +18485,7 @@ SINA.papers = [
     "why": "Trigger zone = axon hillock. Input zone = dendrites and soma; output zone = axon terminals.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/12.jpg",
+      "src": "files/slides/physio-neurons/o12.jpg",
       "lec": "Electrical communication",
       "n": 12
      }
@@ -13258,7 +18504,7 @@ SINA.papers = [
     "why": "Graded potentials are local and can be excitatory or inhibitory; action potentials are all-or-none and travel without decrement.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/57.jpg",
+      "src": "files/slides/physio-neurons/o57.jpg",
       "lec": "Electrical communication",
       "n": 57
      }
@@ -13277,14 +18523,14 @@ SINA.papers = [
     "why": "K⁺ channels open and close slowly, so K⁺ keeps leaving briefly after the membrane is back at rest.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/64.jpg",
+      "src": "files/slides/physio-neurons/69.jpg",
       "lec": "Electrical communication",
-      "n": 64
+      "n": 69
      },
      {
-      "src": "files/slides/physio-neurons/63.jpg",
+      "src": "files/slides/physio-neurons/68.jpg",
       "lec": "Electrical communication",
-      "n": 63
+      "n": 68
      }
     ]
    },
@@ -13686,9 +18932,9 @@ SINA.papers = [
     "why": "It opens when a chemical (ACh) binds.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/32.jpg",
+      "src": "files/slides/physio-neurons/31.jpg",
       "lec": "Electrical communication",
-      "n": 32
+      "n": 31
      }
     ]
    },
@@ -13705,9 +18951,9 @@ SINA.papers = [
     "why": "Neurons have a nucleus, Nissl granules, Golgi and mitochondria, but no centrosome.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/22.jpg",
+      "src": "files/slides/physio-neurons/21.jpg",
       "lec": "Electrical communication",
-      "n": 22
+      "n": 21
      }
     ]
    },
@@ -13724,9 +18970,9 @@ SINA.papers = [
     "why": "Nissl granules (rough ER) are in the cell body and dendrites. That is why the axon cannot make protein.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/23.jpg",
+      "src": "files/slides/physio-neurons/22.jpg",
       "lec": "Electrical communication",
-      "n": 23
+      "n": 22
      }
     ]
    },
@@ -13748,9 +18994,9 @@ SINA.papers = [
       "n": 48
      },
      {
-      "src": "files/slides/physio-neurons/49.jpg",
+      "src": "files/slides/physio-neurons/51.jpg",
       "lec": "Electrical communication",
-      "n": 49
+      "n": 51
      }
     ]
    },
@@ -13767,9 +19013,9 @@ SINA.papers = [
     "why": "Threshold is about -50 to -55 mV. Below it the change stays a local graded potential; action potentials are all-or-none.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/59.jpg",
+      "src": "files/slides/physio-neurons/64.jpg",
       "lec": "Electrical communication",
-      "n": 59
+      "n": 64
      }
     ]
    },
@@ -13786,9 +19032,9 @@ SINA.papers = [
     "why": "Oligodendrocytes in the CNS, Schwann cells in the PNS.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/69.jpg",
+      "src": "files/slides/physio-neurons/81.jpg",
       "lec": "Electrical communication",
-      "n": 69
+      "n": 81
      }
     ]
    },
@@ -13805,9 +19051,9 @@ SINA.papers = [
     "why": "Inactivated Na⁺ channels cannot reopen straight away, so the patch behind the action potential cannot fire again.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/66.jpg",
+      "src": "files/slides/physio-neurons/77.jpg",
       "lec": "Electrical communication",
-      "n": 66
+      "n": 77
      }
     ]
    },
@@ -14172,6 +19418,55 @@ SINA.papers = [
    {
     "label": "Open the paper (PDF)",
     "url": "https://drive.google.com/file/d/1RzaMSmponAf7RNjRbE3pgFzXgu2voG1w/view?usp=drivesdk"
+   }
+  ]
+ },
+ {
+  "id": "physio-renal-neuro-june-2023",
+  "subject": "physio",
+  "title": "Neurophysiology and renal physiology, June 2023",
+  "year": "2023",
+  "note": "25 MCQs: renal filtration, urine, glucose handling, ADH, blood pressure, acid-base balance, prostate, then action potentials, cortical areas, accommodation, hearing, vestibular and taste pathways, CSF, retina.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1bWEQQqLdw3cOUQHdqGrtjiaF1RxIea5y/view?usp=drivesdk"
+   }
+  ]
+ },
+ {
+  "id": "physio-mock-senses-renal",
+  "subject": "physio",
+  "title": "Physiology mock: senses, muscle, kidney and bioenergetics",
+  "note": "25 MCQs: balance, eye and ear, vestibular system, stretch reflex, muscle contraction, kidney filtration and homeostasis, ADH, nutrients, mitochondria, aerobic respiration.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1285Q12MDyrQrcijkXkOKM5Wp4w-00XEr/view?usp=drivesdk"
+   }
+  ]
+ },
+ {
+  "id": "physio-neuro-mcqs",
+  "subject": "physio",
+  "title": "Neurophysiology MCQs",
+  "note": "A compilation, not a separate exam. It holds two versions of questions 14 to 25: the first from the June 2023 exam, the second from the neurophysiology and renal retake. Potentials, cortex, accommodation, hearing, balance, taste, smell, CSF, retina.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1ML-YmJzugmvFIWGQsVlRAq2moFEqKfso/view?usp=drivesdk"
+   }
+  ]
+ },
+ {
+  "id": "physio-renal-mcqs",
+  "subject": "physio",
+  "title": "Renal physiology MCQs",
+  "note": "A compilation, not a separate exam. Questions 1 to 12 are from the June 2023 exam, 13 to 18 from the physiology mock, 21 to 28 from the neurophysiology and renal retake. About 28 MCQs on filtration, urine, homeostasis, glucose, ADH, blood pressure and the prostate.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1IqjbQhe4ClBniaCIuOWy8wNXm6N2k2P9/view?usp=drivesdk"
    }
   ]
  },
@@ -15894,7 +21189,13 @@ SINA.papers = [
      "Metopic"
     ],
     "answer": 0,
-    "why": "The coronal suture joins the frontal bone to the two parietal bones."
+    "why": "The coronal suture joins the frontal bone to the two parietal bones.",
+    "notes": [
+     "",
+     "Between the two parietals.",
+     "Between parietals and occipital.",
+     "Between the two halves of the frontal in infants."
+    ]
    },
    {
     "q": "The posterior fontanelle is also called:",
@@ -15905,7 +21206,13 @@ SINA.papers = [
      "Lambda"
     ],
     "answer": 3,
-    "why": "The posterior fontanelle lies at the lambda, where the sagittal and lambdoid sutures meet; it closes into that point."
+    "why": "The posterior fontanelle lies at the lambda, where the sagittal and lambdoid sutures meet. It closes into that point.",
+    "notes": [
+     "Lateral junction of four bones.",
+     "The anterior fontanelle.",
+     "Posterolateral junction.",
+     ""
+    ]
    },
    {
     "q": "Which cranial nerves pass through the superior orbital fissure?",
@@ -15920,7 +21227,13 @@ SINA.papers = [
      2,
      3
     ],
-    "why": "CN III, IV and VI, with V1 and the ophthalmic veins, pass through the superior orbital fissure. V2 leaves through the foramen rotundum."
+    "why": "CN III, IV and VI, with V1 and the ophthalmic veins, pass through the superior orbital fissure. V2 leaves through the foramen rotundum.",
+    "notes": [
+     "V2 uses the foramen rotundum.",
+     "",
+     "",
+     ""
+    ]
    },
    {
     "q": "Which of the following bones contribute to the formation of the pterion?",
@@ -15934,7 +21247,13 @@ SINA.papers = [
      0,
      3
     ],
-    "why": "The pterion is formed by the frontal, parietal, greater wing of the sphenoid and squamous part of the temporal bone."
+    "why": "The pterion is formed by the frontal, parietal, greater wing of the sphenoid and squamous part of the temporal bone.",
+    "notes": [
+     "",
+     "Medial orbital wall.",
+     "Back of the skull.",
+     ""
+    ]
    },
    {
     "q": "Which structure passes through the foramen spinosum?",
@@ -15945,7 +21264,13 @@ SINA.papers = [
      "Jugular vein"
     ],
     "answer": 0,
-    "why": "The middle meningeal artery, with a meningeal branch of V3, passes through the foramen spinosum."
+    "why": "The middle meningeal artery, with a meningeal branch of V3, passes through the foramen spinosum.",
+    "notes": [
+     "",
+     "Foramen ovale.",
+     "Foramen rotundum.",
+     "Jugular foramen."
+    ]
    },
    {
     "q": "The endocranial base is divided into:",
@@ -15956,7 +21281,13 @@ SINA.papers = [
      "4 fossae"
     ],
     "answer": 2,
-    "why": "The inner base has three fossae: anterior, middle and posterior, set like steps from front to back."
+    "why": "The inner base has three fossae: anterior, middle and posterior, set like steps from front to back.",
+    "notes": [
+     "Three.",
+     "Three.",
+     "",
+     "Three."
+    ]
    },
    {
     "q": "The foramen rotundum allows the passage of:",
@@ -15967,7 +21298,13 @@ SINA.papers = [
      "CN III"
     ],
     "answer": 2,
-    "why": "The maxillary nerve V2 passes through the foramen rotundum."
+    "why": "The maxillary nerve V2 passes through the foramen rotundum.",
+    "notes": [
+     "Superior orbital fissure.",
+     "Foramen ovale.",
+     "",
+     "Superior orbital fissure."
+    ]
    },
    {
     "q": "Which structure passes through the foramen ovale?",
@@ -15978,7 +21315,13 @@ SINA.papers = [
      "Internal carotid artery"
     ],
     "answer": 0,
-    "why": "The mandibular nerve V3 passes through the foramen ovale, with the accessory meningeal artery."
+    "why": "The mandibular nerve V3 passes through the foramen ovale, with the accessory meningeal artery.",
+    "notes": [
+     "",
+     "Optic canal.",
+     "Foramen rotundum.",
+     "Carotid canal."
+    ]
    },
    {
     "q": "Which bone contains the cribriform plate?",
@@ -15989,7 +21332,13 @@ SINA.papers = [
      "Sphenoid"
     ],
     "answer": 0,
-    "why": "The cribriform plate is part of the ethmoid bone, in the midline of the anterior cranial fossa."
+    "why": "The cribriform plate is part of the ethmoid bone, in the midline of the anterior cranial fossa.",
+    "notes": [
+     "",
+     "Holds the internal acoustic meatus.",
+     "Orbital roof.",
+     "Body and wings."
+    ]
    },
    {
     "q": "The coronal suture connects:",
@@ -16000,7 +21349,13 @@ SINA.papers = [
      "The occipital bone and the parietal bones"
     ],
     "answer": 1,
-    "why": "The coronal suture connects the frontal bone with the parietal bones. The paper asks this twice, with question 1."
+    "why": "The coronal suture connects the frontal bone with the parietal bones. The paper asks this twice, with question 1.",
+    "notes": [
+     "Not connected by a suture across the top.",
+     "",
+     "Sagittal suture.",
+     "Lambdoid suture."
+    ]
    },
    {
     "q": "Which bones contribute to the formation of the hard palate?",
@@ -16014,7 +21369,13 @@ SINA.papers = [
      0,
      1
     ],
-    "why": "The palatine processes of the maxillae, in front, and the horizontal plates of the palatine bones, behind, form the hard palate."
+    "why": "The palatine processes of the maxillae, in front, and the horizontal plates of the palatine bones, behind, form the hard palate.",
+    "notes": [
+     "",
+     "",
+     "Vault bone.",
+     "Lateral skull."
+    ]
    },
    {
     "q": "Which arterial structure leaves grooves on the cranial vault?",
@@ -16025,7 +21386,13 @@ SINA.papers = [
      "Middle cerebral artery"
     ],
     "answer": 0,
-    "why": "The branches of the middle meningeal artery run between the dura and the bone and groove the inner surface of the calvaria."
+    "why": "The branches of the middle meningeal artery run between the dura and the bone and groove the inner surface of the calvaria.",
+    "notes": [
+     "",
+     "Inside the brain's surface, no bony groove.",
+     "In the neck and foramen magnum.",
+     "On the brain, not the bone."
+    ]
    },
    {
     "q": "Regarding the cribriform plate, which statements are correct?",
@@ -16039,7 +21406,13 @@ SINA.papers = [
      0,
      1
     ],
-    "why": "It carries the olfactory nerve filaments under the olfactory bulb and is part of the ethmoid. The optic nerve uses the optic canal."
+    "why": "It carries the olfactory nerve filaments under the olfactory bulb and is part of the ethmoid. The optic nerve uses the optic canal.",
+    "notes": [
+     "",
+     "",
+     "Optic canal.",
+     "Ethmoid."
+    ]
    },
    {
     "q": "The clivus is formed by which bones?",
@@ -16050,7 +21423,13 @@ SINA.papers = [
      "Sphenoid + occipital"
     ],
     "answer": 3,
-    "why": "The clivus is formed by the body of the sphenoid and the basilar part of the occipital bone."
+    "why": "The clivus is formed by the body of the sphenoid and the basilar part of the occipital bone.",
+    "notes": [
+     "Anterior fossa.",
+     "Anterior.",
+     "Lateral.",
+     ""
+    ]
    },
    {
     "q": "Which of the following structures can be observed on the endocranial surface of the calvaria?",
@@ -16064,7 +21443,13 @@ SINA.papers = [
      1,
      3
     ],
-    "why": "Inside the vault you see the midline groove of the superior sagittal sinus and the grooves of the middle meningeal artery. The external occipital protuberance and mastoid process are external features."
+    "why": "Inside the vault you see the midline groove of the superior sagittal sinus and the grooves of the middle meningeal artery. The external occipital protuberance and mastoid process are external features.",
+    "notes": [
+     "On the outer surface.",
+     "",
+     "Outer surface.",
+     ""
+    ]
    },
    {
     "q": "The temporal bone is composed of:",
@@ -16078,7 +21463,13 @@ SINA.papers = [
      1,
      3
     ],
-    "why": "The temporal bone has squamous, petrous, mastoid and tympanic parts. The pterygoid process belongs to the sphenoid and the cribriform plate to the ethmoid."
+    "why": "The temporal bone has squamous, petrous, mastoid and tympanic parts. The pterygoid process belongs to the sphenoid and the cribriform plate to the ethmoid.",
+    "notes": [
+     "Sphenoid.",
+     "",
+     "Ethmoid.",
+     ""
+    ]
    },
    {
     "q": "Which are paired bones of the neurocranium?",
@@ -16092,7 +21483,13 @@ SINA.papers = [
      0,
      3
     ],
-    "why": "The parietal and temporal bones are paired. Frontal, sphenoid, ethmoid and occipital are single bones."
+    "why": "The parietal and temporal bones are paired. Frontal, sphenoid, ethmoid and occipital are single bones.",
+    "notes": [
+     "",
+     "Single bone.",
+     "Single bone.",
+     ""
+    ]
    },
    {
     "q": "Which structure passes through the optic canal?",
@@ -16103,7 +21500,13 @@ SINA.papers = [
      "CN II, the optic nerve"
     ],
     "answer": 3,
-    "why": "The optic nerve, CN II, and the ophthalmic artery pass through the optic canal."
+    "why": "The optic nerve, CN II, and the ophthalmic artery pass through the optic canal.",
+    "notes": [
+     "Superior orbital fissure.",
+     "Superior orbital fissure.",
+     "Foramen ovale.",
+     ""
+    ]
    },
    {
     "q": "Which structures pass through the jugular foramen?",
@@ -16117,7 +21520,13 @@ SINA.papers = [
      0,
      1
     ],
-    "why": "CN IX, X and XI pass through the jugular foramen, with the internal jugular vein. CN XII uses the hypoglossal canal."
+    "why": "CN IX, X and XI pass through the jugular foramen, with the internal jugular vein. CN XII uses the hypoglossal canal.",
+    "notes": [
+     "",
+     "",
+     "Hypoglossal canal.",
+     "Its divisions use other foramina."
+    ]
    },
    {
     "q": "The anterior fontanelle is located at the junction of the:",
@@ -16131,7 +21540,13 @@ SINA.papers = [
      0,
      3
     ],
-    "why": "It lies at the future bregma, where the coronal and sagittal sutures meet, with the frontal, or metopic, suture in the infant."
+    "why": "It lies at the future bregma, where the coronal and sagittal sutures meet, with the frontal, or metopic, suture in the infant.",
+    "notes": [
+     "",
+     "Lateral.",
+     "Posterior fontanelle.",
+     ""
+    ]
    }
   ]
  },
@@ -16159,7 +21574,13 @@ SINA.papers = [
     "answers": [
      3
     ],
-    "why": "III, IV, VI, XI and XII are the motor nerves. XI has a spinal root; I and II do not arise from the brainstem; the eye muscles take III, IV and VI (not V)."
+    "why": "III, IV, VI, XI and XII are the motor nerves. XI has a spinal root. I and II do not arise from the brainstem. The eye muscles take III, IV and VI (not V).",
+    "notes": [
+     "The accessory has a spinal root.",
+     "I and II arise from the forebrain.",
+     "The trigeminal is sensory to the eye, not motor.",
+     ""
+    ]
    },
    {
     "q": "In the tongue:",
@@ -16173,7 +21594,13 @@ SINA.papers = [
      1,
      2
     ],
-    "why": "The sulcus terminalis divides the anterior 2/3 from the posterior 1/3. The tip and central tongue drain to both sides. The palatoglossal arch is formed by palatoglossus."
+    "why": "The sulcus terminalis divides the anterior 2/3 from the posterior 1/3. The tip and central tongue drain to both sides. The palatoglossal arch is formed by palatoglossus.",
+    "notes": [
+     "Anterior two thirds and posterior third.",
+     "",
+     "",
+     "Palatoglossus forms them."
+    ]
    },
    {
     "q": "In the Mandible:",
@@ -16187,7 +21614,13 @@ SINA.papers = [
      1,
      2
     ],
-    "why": "The stylomandibular ligament reaches the angle/posterior border of the ramus, not the neck. The lateral pterygoid inserts on the neck (pterygoid fovea), capsule and disc."
+    "why": "The stylomandibular ligament reaches the angle/posterior border of the ramus, not the neck. The lateral pterygoid inserts on the neck (pterygoid fovea), capsule and disc.",
+    "notes": [
+     "It attaches to the angle.",
+     "",
+     "",
+     "On the condylar neck, the pterygoid fovea."
+    ]
    },
    {
     "q": "The nasal septum consists of:",
@@ -16200,7 +21633,13 @@ SINA.papers = [
     "answers": [
      1
     ],
-    "why": "Septum = perpendicular plate of the ethmoid + vomer + septal cartilage. Watch the word 'only'."
+    "why": "Septum = perpendicular plate of the ethmoid + vomer + septal cartilage. Watch the word 'only'.",
+    "notes": [
+     "Missing the ethmoid.",
+     "",
+     "Missing two parts.",
+     "Wrong parts."
+    ]
    },
    {
     "q": "The following statement is correct:",
@@ -16213,7 +21652,13 @@ SINA.papers = [
     "answers": [
      2
     ],
-    "why": "Terminal branches of the ECA are the superficial temporal and maxillary. The jugulodigastric node is deep cervical. The superficial temporal vessels and auriculotemporal nerve are posterior relations of the TMJ."
+    "why": "Terminal branches of the ECA are the superficial temporal and maxillary. The jugulodigastric node is deep cervical. The superficial temporal vessels and auriculotemporal nerve are posterior relations of the TMJ.",
+    "notes": [
+     "The maxillary and superficial temporal are terminal.",
+     "Deep cervical chain.",
+     "",
+     "It runs in front of the ear, behind the joint."
+    ]
    },
    {
     "q": "Temporo-mandibular joint:",
@@ -16227,7 +21672,13 @@ SINA.papers = [
      0,
      2
     ],
-    "why": "The TMJ is a synovial joint with a disc; the parotid is lateral to it."
+    "why": "The TMJ is a synovial joint with a disc. The parotid is lateral to it.",
+    "notes": [
+     "",
+     "It is synovial.",
+     "",
+     "Lateral and behind."
+    ]
    },
    {
     "q": "The facial nerve:",
@@ -16241,7 +21692,13 @@ SINA.papers = [
      1,
      2
     ],
-    "why": "Masseter is V3. VII enters the internal acoustic meatus and leaves the skull by the stylomastoid foramen."
+    "why": "Masseter is V3. VII enters the internal acoustic meatus and leaves the skull by the stylomastoid foramen.",
+    "notes": [
+     "Mandibular nerve.",
+     "",
+     "",
+     "Stylomastoid foramen."
+    ]
    },
    {
     "q": "Salivary glands:",
@@ -16255,7 +21712,13 @@ SINA.papers = [
      2,
      3
     ],
-    "why": "The parotid is purely serous, and the facial nerve runs through it (superficial to the vein and artery), not deep to it."
+    "why": "The parotid is purely serous, and the facial nerve runs through it (superficial to the vein and artery), not deep to it.",
+    "notes": [
+     "Serous.",
+     "It runs through it.",
+     "",
+     ""
+    ]
    },
    {
     "q": "Hard Palate is formed by:",
@@ -16268,7 +21731,13 @@ SINA.papers = [
     "answers": [
      1
     ],
-    "why": "Palatine processes of the maxillae in front (about 2/3) + horizontal plates of the palatine bones behind."
+    "why": "Palatine processes of the maxillae in front (about 2/3) + horizontal plates of the palatine bones behind.",
+    "notes": [
+     "Mainly maxilla, front two thirds.",
+     "",
+     "Mainly maxilla.",
+     "Missing the palatine bone."
+    ]
    },
    {
     "q": "Paranasal sinuses:",
@@ -16282,7 +21751,13 @@ SINA.papers = [
      0,
      1
     ],
-    "why": "The sphenoid septum is often off the midline ('always' is the trap). The nasolacrimal duct opens in the inferior meatus."
+    "why": "The sphenoid septum is often off the midline ('always' is the trap). The nasolacrimal duct opens in the inferior meatus.",
+    "notes": [
+     "",
+     "",
+     "Usually off midline.",
+     "Inferior meatus."
+    ]
    }
   ],
   "part": "Anatomy (face, mouth, nose, eye)"
@@ -16316,7 +21791,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The vessels and the recurrent laryngeal nerve lie on the posterior (vasculo-nervous) side of the lobes, not anterolateral."
+    "why": "The vessels and the recurrent laryngeal nerve lie on the posterior (vasculo-nervous) side of the lobes, not anterolateral.",
+    "notes": [
+     "",
+     "They lie posterolateral to each lobe.",
+     "",
+     ""
+    ]
    },
    {
     "q": "Which joints link the ossicles of the middle ear?",
@@ -16332,7 +21813,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Malleus–incus (incudomalleolar) and incus–stapes (incudostapedial). The malleus never touches the stapes."
+    "why": "Malleus–incus (incudomalleolar) and incus–stapes (incudostapedial). The malleus never touches the stapes.",
+    "notes": [
+     "",
+     "Not a joint: the malleus does not touch the stapes.",
+     "",
+     "Not a joint."
+    ]
    },
    {
     "q": "Which statements about the labyrinth are correct?",
@@ -16348,7 +21835,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Two fluids only; the inner ear is fluid-filled (the middle ear holds air)."
+    "why": "Two fluids only. The inner ear is fluid-filled (the middle ear holds air).",
+    "notes": [
+     "",
+     "There is no CSF in the labyrinth.",
+     "The inner ear is filled with fluid.",
+     ""
+    ]
    },
    {
     "q": "Which statements about the auditory tube are correct?",
@@ -16364,7 +21857,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Bony part near the tympanic cavity, cartilaginous part towards the nasopharynx."
+    "why": "Bony part near the tympanic cavity, cartilaginous part towards the nasopharynx.",
+    "notes": [
+     "",
+     "It has a bony part too.",
+     "Bony and cartilaginous, not fibrous.",
+     ""
+    ]
    },
    {
     "q": "Which laryngeal muscle is the only one NOT supplied by the recurrent laryngeal nerve?",
@@ -16375,7 +21874,13 @@ SINA.papers = [
      "Arytenoid (inter-arytenoid)"
     ],
     "answer": 0,
-    "why": "The cricothyroid, the only muscle on the outer larynx, is supplied by the external branch of the superior laryngeal nerve."
+    "why": "The cricothyroid, the only muscle on the outer larynx, is supplied by the external branch of the superior laryngeal nerve.",
+    "notes": [
+     "",
+     "Recurrent laryngeal nerve.",
+     "Recurrent laryngeal nerve.",
+     "Recurrent laryngeal nerve."
+    ]
    },
    {
     "q": "The arytenoid cartilage articulates through which joint?",
@@ -16386,7 +21891,13 @@ SINA.papers = [
      "Crico-arytenoid joint"
     ],
     "answer": 3,
-    "why": "The arytenoids sit on the upper border of the cricoid lamina (crico-arytenoid joint). The thyro-arytenoid is a muscle, not a joint."
+    "why": "The arytenoids sit on the upper border of the cricoid lamina (crico-arytenoid joint). The thyro-arytenoid is a muscle, not a joint.",
+    "notes": [
+     "Not a joint.",
+     "Not a joint.",
+     "Not a joint.",
+     ""
+    ]
    },
    {
     "q": "Which are functions of the larynx?",
@@ -16403,7 +21914,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The larynx closes during swallowing, conducts air and produces the voice. It plays no part in digestion."
+    "why": "The larynx closes during swallowing, conducts air and produces the voice. It plays no part in digestion.",
+    "notes": [
+     "",
+     "Not a larynx function.",
+     "",
+     ""
+    ]
    },
    {
     "q": "Which statements about the thyroid vessels are correct?",
@@ -16415,11 +21932,18 @@ SINA.papers = [
     ],
     "answers": [
      0,
-     1
+     1,
+     3
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The inferior thyroid veins do not follow the artery: they descend to the brachiocephalic veins, while the artery comes up from the thyrocervical trunk."
+    "why": "The inferior thyroid veins do not follow the artery: they descend to the brachiocephalic veins, while the artery comes up from the thyrocervical trunk.",
+    "notes": [
+     "",
+     "",
+     "It does not follow the artery.",
+     ""
+    ]
    },
    {
     "q": "Which structures bound the oropharynx?",
@@ -16435,7 +21959,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The torus tubarius belongs to the nasopharynx. The posterior wall of the oropharynx is formed by the superior (and middle) constrictors, so B was marked wrong by the source."
+    "why": "The torus tubarius belongs to the nasopharynx. The posterior wall of the oropharynx is formed by the superior (and middle) constrictors, so B was marked wrong by the source.",
+    "notes": [
+     "",
+     "The posterior wall is not only the middle constrictor.",
+     "",
+     "The torus tubarius is in the nasopharynx."
+    ]
    },
    {
     "q": "Which statements about the walls of the tympanic cavity are correct?",
@@ -16451,7 +21981,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The mastoid is the posterior wall (the carotid wall is anterior), and the medial wall faces the inner ear."
+    "why": "The mastoid is the posterior wall (the carotid wall is anterior), and the medial wall faces the inner ear.",
+    "notes": [
+     "",
+     "The posterior wall faces the mastoid.",
+     "",
+     "The medial wall faces the inner ear."
+    ]
    }
   ]
  },
@@ -16478,7 +22014,13 @@ SINA.papers = [
      "Motor control"
     ],
     "answer": 1,
-    "why": "The falx cerebri is a dural fold in the longitudinal fissure, between the two hemispheres."
+    "why": "The falx cerebri is a dural fold in the longitudinal fissure, between the two hemispheres.",
+    "notes": [
+     "Memory relies on the hippocampus and cortex.",
+     "",
+     "Sensory processing is cortical and thalamic.",
+     "Motor control is cortical, basal ganglia and cerebellum."
+    ]
    },
    {
     "q": "Which structure separates the cerebrum from the cerebellum?",
@@ -16489,7 +22031,13 @@ SINA.papers = [
      "Internal perpendicular fissure"
     ],
     "answer": 1,
-    "why": "The tentorium cerebelli roofs over the cerebellum and separates it from the cerebrum."
+    "why": "The tentorium cerebelli roofs over the cerebellum and separates it from the cerebrum.",
+    "notes": [
+     "It joins the two hemispheres.",
+     "",
+     "It separates the two hemispheres.",
+     "Not a dural fold between cerebrum and cerebellum."
+    ]
    },
    {
     "q": "The foramen of Pacchioni is associated with which structure?",
@@ -16500,7 +22048,13 @@ SINA.papers = [
      "Lateral ventricles"
     ],
     "answer": 1,
-    "why": "The foramen of Pacchioni is the opening bounded by the free border of the tentorium."
+    "why": "The foramen of Pacchioni is the opening bounded by the free border of the tentorium.",
+    "notes": [
+     "Not related.",
+     "",
+     "The falx lies between the hemispheres.",
+     "Not related."
+    ]
    },
    {
     "q": "What is the primary function of the corpus callosum?",
@@ -16511,7 +22065,13 @@ SINA.papers = [
      "Motor control"
     ],
     "answer": 1,
-    "why": "The corpus callosum joins the two hemispheres."
+    "why": "The corpus callosum joins the two hemispheres.",
+    "notes": [
+     "Sensory perception is cortical and thalamic.",
+     "",
+     "Memory involves the hippocampus.",
+     "Motor control is cortical and subcortical."
+    ]
    },
    {
     "q": "Which fissure separates the frontal lobe from the parietal lobe?",
@@ -16522,7 +22082,13 @@ SINA.papers = [
      "Pre-occipital notch"
     ],
     "answer": 1,
-    "why": "The central sulcus (Rolando) separates the frontal and parietal lobes."
+    "why": "The central sulcus (Rolando) separates the frontal and parietal lobes.",
+    "notes": [
+     "Separates the temporal lobe below.",
+     "",
+     "Separates parietal and occipital.",
+     "Marks the temporo-occipital limit."
+    ]
    },
    {
     "q": "What is the primary function of the vestibulocerebellum?",
@@ -16533,7 +22099,13 @@ SINA.papers = [
      "Cognitive functions of the cerebellum"
     ],
     "answer": 2,
-    "why": "The vestibulocerebellum controls balance, posture and vestibular (eye) reflexes."
+    "why": "The vestibulocerebellum controls balance, posture and vestibular (eye) reflexes.",
+    "notes": [
+     "Spinocerebellum and cerebrocerebellum.",
+     "Cerebrocerebellum.",
+     "",
+     "Cerebrocerebellum."
+    ]
    },
    {
     "q": "Which part of the cerebellum integrates sensory input with motor commands, producing adaptive motor coordination?",
@@ -16544,7 +22116,13 @@ SINA.papers = [
      "Flocculonodular lobe"
     ],
     "answer": 1,
-    "why": "The spinocerebellum receives spinal sensory input and adjusts ongoing movement."
+    "why": "The spinocerebellum receives spinal sensory input and adjusts ongoing movement.",
+    "notes": [
+     "Balance and eye reflexes.",
+     "",
+     "Planning and timing.",
+     "Part of the vestibulocerebellum."
+    ]
    },
    {
     "q": "The cerebellar peduncle that connects the cerebellum with the midbrain is the:",
@@ -16555,7 +22133,13 @@ SINA.papers = [
      "Lateral peduncle"
     ],
     "answer": 0,
-    "why": "Superior peduncle: midbrain. Middle: pons. Inferior: medulla."
+    "why": "Superior peduncle: midbrain. Middle: pons. Inferior: medulla.",
+    "notes": [
+     "",
+     "Connects the pons.",
+     "Connects the medulla.",
+     "There is no lateral peduncle."
+    ]
    },
    {
     "q": "What is the landmark defined by the angle between the lower border of the pons and the upper border of the medulla?",
@@ -16566,7 +22150,13 @@ SINA.papers = [
      "Cruciform sulcus"
     ],
     "answer": 1,
-    "why": "The pontomedullary junction lies between pons and medulla; VI, VII and VIII emerge there."
+    "why": "The pontomedullary junction lies between pons and medulla. VI, VII and VIII emerge there.",
+    "notes": [
+     "Lateral junction of pons, medulla and cerebellum.",
+     "",
+     "A midbrain nucleus.",
+     "Not this landmark."
+    ]
    },
    {
     "q": "Which nerve originates from the lateral aspect of the mid pons?",
@@ -16577,7 +22167,13 @@ SINA.papers = [
      "Vestibulocochlear nerve (VIII)"
     ],
     "answer": 0,
-    "why": "The trigeminal nerve leaves the side of the pons."
+    "why": "The trigeminal nerve leaves the side of the pons.",
+    "notes": [
+     "",
+     "Pontomedullary junction.",
+     "Pontomedullary junction.",
+     "Pontomedullary junction."
+    ]
    },
    {
     "q": "The cerebral peduncles are internally separated (from the tegmentum) by which structure?",
@@ -16588,7 +22184,13 @@ SINA.papers = [
      "Crus cerebri"
     ],
     "answer": 0,
-    "why": "The substantia nigra separates the crus cerebri from the tegmentum inside each peduncle."
+    "why": "The substantia nigra separates the crus cerebri from the tegmentum inside each peduncle.",
+    "notes": [
+     "",
+     "It is the part being separated.",
+     "A space between the two peduncles.",
+     "The anterior part being separated."
+    ]
    },
    {
     "q": "Which part of the brainstem is connected to the cerebellum by the middle cerebellar peduncles?",
@@ -16599,7 +22201,13 @@ SINA.papers = [
      "Tectum"
     ],
     "answer": 1,
-    "why": "The middle cerebellar peduncles join the pons to the cerebellum."
+    "why": "The middle cerebellar peduncles join the pons to the cerebellum.",
+    "notes": [
+     "Superior peduncles.",
+     "",
+     "Inferior peduncles.",
+     "The dorsal midbrain."
+    ]
    },
    {
     "q": "Which space between the arachnoid and pia mater is filled with cerebrospinal fluid?",
@@ -16610,7 +22218,13 @@ SINA.papers = [
      "Intrathecal space"
     ],
     "answer": 2,
-    "why": "CSF fills the subarachnoid space."
+    "why": "CSF fills the subarachnoid space.",
+    "notes": [
+     "Outside the dura in the spine.",
+     "A potential space between dura and arachnoid.",
+     "",
+     "A clinical term for injections into the CSF space."
+    ]
    },
    {
     "q": "The spinal cord is supplied by branches of which artery that gives the anterior and posterior spinal arteries?",
@@ -16621,7 +22235,13 @@ SINA.papers = [
      "Femoral artery"
     ],
     "answer": 1,
-    "why": "The vertebral artery gives the anterior and posterior spinal arteries."
+    "why": "The vertebral artery gives the anterior and posterior spinal arteries.",
+    "notes": [
+     "The carotid feeds the front of the brain.",
+     "",
+     "It gives the vertebral, but the spinal arteries come from the vertebral.",
+     "Lower limb artery."
+    ]
    },
    {
     "q": "What is the region where the spinal cord terminates, marked by the filum terminale?",
@@ -16632,7 +22252,13 @@ SINA.papers = [
      "Foramen magnum"
     ],
     "answer": 1,
-    "why": "The cord ends as the conus medullaris, continued by the filum terminale."
+    "why": "The cord ends as the conus medullaris, continued by the filum terminale.",
+    "notes": [
+     "Brainstem and cerebellum junction.",
+     "",
+     "Roof of the fourth ventricle.",
+     "Where the medulla becomes the cord."
+    ]
    },
    {
     "q": "Which meningeal layer is the outermost and has periosteal and meningeal layers?",
@@ -16643,7 +22269,13 @@ SINA.papers = [
      "Subarachnoid mater"
     ],
     "answer": 2,
-    "why": "The dura mater is the outer, two-layered meninx."
+    "why": "The dura mater is the outer, two-layered meninx.",
+    "notes": [
+     "The middle layer.",
+     "The inner layer, on the brain.",
+     "",
+     "Not a layer."
+    ]
    },
    {
     "q": "How do second-order neurons of the DCML pathway reach the thalamus?",
@@ -16654,7 +22286,13 @@ SINA.papers = [
      "Through the ventral posterolateral nucleus"
     ],
     "answer": 2,
-    "why": "After crossing in the medulla, they ascend in the opposite medial lemniscus to the thalamus."
+    "why": "After crossing in the medulla, they ascend in the opposite medial lemniscus to the thalamus.",
+    "notes": [
+     "They are in the medulla, above the cord.",
+     "Those carry first-order fibres.",
+     "",
+     "That is where they end, not their route."
+    ]
    },
    {
     "q": "Which of the following is carried by the lateral spinothalamic tract?",
@@ -16665,7 +22303,13 @@ SINA.papers = [
      "Vibration"
     ],
     "answer": 2,
-    "why": "Lateral spinothalamic: pain and temperature."
+    "why": "Lateral spinothalamic: pain and temperature.",
+    "notes": [
+     "Anterior spinothalamic.",
+     "Anterior spinothalamic.",
+     "",
+     "Dorsal columns."
+    ]
    },
    {
     "q": "What is the function of the spinocerebellar tracts?",
@@ -16680,7 +22324,13 @@ SINA.papers = [
      1
     ],
     "multi": true,
-    "why": "Both are right: the lecture slide says the spinocerebellar tracts carry unconscious proprioception to the cerebellum, and these signals help the brain coordinate and refine motor movements. The printed key gave only the first. If a paper allows one answer, give the transmitting line."
+    "why": "Both are right: the lecture slide says the spinocerebellar tracts carry unconscious proprioception to the cerebellum, and these signals help the brain coordinate and refine motor movements. The printed key gave only the first. If a paper allows one answer, give the transmitting line.",
+    "notes": [
+     "",
+     "",
+     "Autonomic pathways.",
+     "Pyramidal tracts."
+    ]
    },
    {
     "q": "Which spinocerebellar tracts carry proprioceptive information from the upper limbs to the ipsilateral cerebellum?",
@@ -16696,7 +22346,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Upper limb: cuneocerebellar and rostral spinocerebellar tracts. Lower limb: posterior and anterior spinocerebellar tracts."
+    "why": "Upper limb: cuneocerebellar and rostral spinocerebellar tracts. Lower limb: posterior and anterior spinocerebellar tracts.",
+    "notes": [
+     "Lower limb.",
+     "",
+     "Lower limb.",
+     ""
+    ]
    },
    {
     "q": "What sensory loss results from a lesion in the DCML pathway (in the spinal cord)?",
@@ -16707,7 +22363,13 @@ SINA.papers = [
      "Loss of auditory sensations"
     ],
     "answer": 1,
-    "why": "The dorsal columns are uncrossed in the cord, so the loss is on the same side."
+    "why": "The dorsal columns are uncrossed in the cord, so the loss is on the same side.",
+    "notes": [
+     "That is a spinothalamic lesion.",
+     "",
+     "Crude touch is spinothalamic.",
+     "Hearing uses cranial nerve VIII."
+    ]
    },
    {
     "q": "How would an injury to the anterolateral system affect sensation?",
@@ -16718,7 +22380,13 @@ SINA.papers = [
      "Loss of visual sensations"
     ],
     "answer": 1,
-    "why": "Spinothalamic fibres cross near their entry level, so the loss is on the opposite side."
+    "why": "Spinothalamic fibres cross near their entry level, so the loss is on the opposite side.",
+    "notes": [
+     "The fibres have already crossed.",
+     "",
+     "Not bilateral.",
+     "Vision uses the optic pathway."
+    ]
    },
    {
     "q": "What is the main distinction between pyramidal and extrapyramidal tracts?",
@@ -16729,7 +22397,13 @@ SINA.papers = [
      "Pyramidal tracts start in the brainstem; extrapyramidal tracts in the cortex"
     ],
     "answer": 0,
-    "why": "Pyramidal: voluntary movement. Extrapyramidal: tone, posture and automatic movement."
+    "why": "Pyramidal: voluntary movement. Extrapyramidal: tone, posture and automatic movement.",
+    "notes": [
+     "",
+     "Corticospinal is body, corticobulbar head and neck, both pyramidal.",
+     "The pyramidal tract has one synapse, the extrapyramidal many.",
+     "The reverse."
+    ]
    },
    {
     "q": "Where do upper motor neurons synapse on lower motor neurons for the limbs?",
@@ -16740,7 +22414,13 @@ SINA.papers = [
      "Medulla oblongata"
     ],
     "answer": 2,
-    "why": "Corticospinal fibres synapse on lower motor neurons in the anterior horn of the spinal cord."
+    "why": "Corticospinal fibres synapse on lower motor neurons in the anterior horn of the spinal cord.",
+    "notes": [
+     "The upper motor neuron starts there.",
+     "For cranial nerve nuclei.",
+     "",
+     "For the corticobulbar tract only."
+    ]
    },
    {
     "q": "Do fibres of the lateral corticospinal tract decussate?",
@@ -16749,7 +22429,11 @@ SINA.papers = [
      "No"
     ],
     "answer": 0,
-    "why": "Yes: they cross in the pyramidal decussation of the medulla."
+    "why": "Yes: they cross in the pyramidal decussation of the medulla.",
+    "notes": [
+     "",
+     "About 90% cross in the medulla."
+    ]
    },
    {
     "q": "Which tracts carry involuntary, automatic control of musculature: tone, balance, posture and locomotion?",
@@ -16765,7 +22449,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "These are extrapyramidal tracts: vestibulospinal, reticulospinal, rubrospinal and tectospinal."
+    "why": "These are extrapyramidal tracts: vestibulospinal, reticulospinal, rubrospinal and tectospinal.",
+    "notes": [
+     "",
+     "Pyramidal, voluntary.",
+     "",
+     "The pyramidal tract is voluntary."
+    ]
    },
    {
     "q": "What was the original term for the limbic system?",
@@ -16776,7 +22466,13 @@ SINA.papers = [
      "Amygdala"
     ],
     "answer": 1,
-    "why": "It was first called the rhinencephalon (smell brain)."
+    "why": "It was first called the rhinencephalon (smell brain).",
+    "notes": [
+     "The whole forebrain.",
+     "",
+     "A diencephalic relay.",
+     "One limbic structure."
+    ]
    },
    {
     "q": "Where are most limbic structures located?",
@@ -16787,7 +22483,13 @@ SINA.papers = [
      "Occipital lobes"
     ],
     "answer": 2,
-    "why": "Hippocampus and amygdala lie in the medial temporal lobe."
+    "why": "Hippocampus and amygdala lie in the medial temporal lobe.",
+    "notes": [
+     "Some cingulate, not most.",
+     "No.",
+     "",
+     "No."
+    ]
    },
    {
     "q": "What is the primary function of the basal ganglia?",
@@ -16798,7 +22500,13 @@ SINA.papers = [
      "Auditory processing"
     ],
     "answer": 1,
-    "why": "The basal ganglia regulate movement."
+    "why": "The basal ganglia regulate movement.",
+    "notes": [
+     "Hippocampus.",
+     "",
+     "Occipital cortex.",
+     "Temporal cortex."
+    ]
    },
    {
     "q": "Which part of the basal ganglia is considered part of the limbic system?",
@@ -16809,7 +22517,13 @@ SINA.papers = [
      "Subthalamic nucleus"
     ],
     "answer": 2,
-    "why": "The nucleus accumbens (ventral striatum) is limbic."
+    "why": "The nucleus accumbens (ventral striatum) is limbic.",
+    "notes": [
+     "Dorsal striatum, motor.",
+     "Dorsal striatum, motor.",
+     "",
+     "Motor."
+    ]
    },
    {
     "q": "Which neurotransmitter is essential at the input nuclei of the basal ganglia?",
@@ -16820,7 +22534,13 @@ SINA.papers = [
      "GABA"
     ],
     "answer": 1,
-    "why": "Dopamine from the substantia nigra; its loss causes Parkinson's disease."
+    "why": "Dopamine from the substantia nigra. Its loss causes Parkinson's disease.",
+    "notes": [
+     "Not the key input.",
+     "",
+     "Striatal interneurons, not the main input.",
+     "The output transmitter."
+    ]
    },
    {
     "q": "What separates the external and internal segments of the globus pallidus?",
@@ -16831,7 +22551,13 @@ SINA.papers = [
      "Cerebral peduncle"
     ],
     "answer": 0,
-    "why": "The medial medullary lamina divides the globus pallidus."
+    "why": "The medial medullary lamina divides the globus pallidus.",
+    "notes": [
+     "",
+     "Lateral to the pallidum.",
+     "Below.",
+     "Midbrain."
+    ]
    },
    {
     "q": "In Parkinson's disease, which nucleus is often targeted for neurostimulation?",
@@ -16842,7 +22568,13 @@ SINA.papers = [
      "Subthalamic nucleus"
     ],
     "answer": 3,
-    "why": "Deep brain stimulation commonly targets the subthalamic nucleus."
+    "why": "Deep brain stimulation commonly targets the subthalamic nucleus.",
+    "notes": [
+     "Degenerates in Parkinson's, not the target.",
+     "Not the usual target.",
+     "Second target, not the most common.",
+     ""
+    ]
    },
    {
     "q": "What is the primary role of the pituitary gland?",
@@ -16853,7 +22585,13 @@ SINA.papers = [
      "Synthesis of neurotransmitters"
     ],
     "answer": 2,
-    "why": "It is the master gland controlling other endocrine glands."
+    "why": "It is the master gland controlling other endocrine glands.",
+    "notes": [
+     "Pancreas.",
+     "Motor system.",
+     "",
+     "Neurons."
+    ]
    },
    {
     "q": "The pituitary gland is closely related, anatomically and functionally, to which structure?",
@@ -16864,7 +22602,13 @@ SINA.papers = [
      "Amygdala"
     ],
     "answer": 2,
-    "why": "The hypothalamus controls the pituitary through the infundibulum."
+    "why": "The hypothalamus controls the pituitary through the infundibulum.",
+    "notes": [
+     "Epithalamus, melatonin.",
+     "Sensory relay.",
+     "",
+     "Limbic."
+    ]
    },
    {
     "q": "Which part of the pituitary is smaller and derived from an outpouching of the third ventricle floor?",
@@ -16875,7 +22619,13 @@ SINA.papers = [
      "Hypothalamus"
     ],
     "answer": 1,
-    "why": "The posterior lobe (neurohypophysis) grows down from the diencephalon."
+    "why": "The posterior lobe (neurohypophysis) grows down from the diencephalon.",
+    "notes": [
+     "The larger lobe, from oral ectoderm.",
+     "",
+     "Origin of the anterior lobe.",
+     "It is above, not a lobe."
+    ]
    },
    {
     "q": "What gives rise to the anterior lobe of the pituitary?",
@@ -16886,7 +22636,13 @@ SINA.papers = [
      "Median eminence"
     ],
     "answer": 1,
-    "why": "The anterior lobe comes from Rathke's pouch, an outgrowth of oral ectoderm."
+    "why": "The anterior lobe comes from Rathke's pouch, an outgrowth of oral ectoderm.",
+    "notes": [
+     "Gives the posterior lobe.",
+     "",
+     "A dural roof.",
+     "Part of the hypothalamus."
+    ]
    },
    {
     "q": "The sella turcica is located in which bone?",
@@ -16897,7 +22653,13 @@ SINA.papers = [
      "Occipital bone"
     ],
     "answer": 2,
-    "why": "The sella turcica is on the body of the sphenoid."
+    "why": "The sella turcica is on the body of the sphenoid.",
+    "notes": [
+     "Anterior cranial fossa.",
+     "Petrous and squama.",
+     "",
+     "Posterior fossa."
+    ]
    },
    {
     "q": "Where is the diencephalon located?",
@@ -16913,7 +22675,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The diencephalon lies below the corpus callosum and above the brainstem."
+    "why": "The diencephalon lies below the corpus callosum and above the brainstem.",
+    "notes": [
+     "",
+     "",
+     "It is deep, medial.",
+     "The thalamus is part of it."
+    ]
    },
    {
     "q": "How many main parts is the diencephalon divided into?",
@@ -16924,7 +22692,13 @@ SINA.papers = [
      "Five, including the pineal gland"
     ],
     "answer": 2,
-    "why": "Four parts: epithalamus, thalamus, subthalamus and hypothalamus."
+    "why": "Four parts: epithalamus, thalamus, subthalamus and hypothalamus.",
+    "notes": [
+     "Missing parts.",
+     "Missing the subthalamus.",
+     "",
+     "The pineal is in the epithalamus."
+    ]
    },
    {
     "q": "What is the primary function of the thalamus?",
@@ -16935,7 +22709,13 @@ SINA.papers = [
      "Endocrine regulation"
     ],
     "answer": 2,
-    "why": "The thalamus relays sensory information to the cortex."
+    "why": "The thalamus relays sensory information to the cortex.",
+    "notes": [
+     "Cortex, basal ganglia.",
+     "Hypothalamus.",
+     "",
+     "Hypothalamus and pituitary."
+    ]
    },
    {
     "q": "How are the two thalami connected?",
@@ -16946,7 +22726,13 @@ SINA.papers = [
      "By the interthalamic adhesion"
     ],
     "answer": 3,
-    "why": "The interthalamic adhesion crosses the third ventricle."
+    "why": "The interthalamic adhesion crosses the third ventricle.",
+    "notes": [
+     "Secretes CSF.",
+     "Epithalamus.",
+     "Divides each thalamus inside.",
+     ""
+    ]
    },
    {
     "q": "What divides each thalamus into anterior, medial and lateral parts?",
@@ -16957,7 +22743,13 @@ SINA.papers = [
      "Cerebral aqueduct"
     ],
     "answer": 2,
-    "why": "The Y-shaped internal medullary lamina divides the thalamus."
+    "why": "The Y-shaped internal medullary lamina divides the thalamus.",
+    "notes": [
+     "A hippocampal output tract.",
+     "Epithalamus.",
+     "",
+     "Midbrain."
+    ]
    }
   ]
  },
@@ -16984,7 +22776,13 @@ SINA.papers = [
      "Parietal lobe"
     ],
     "answer": 3,
-    "why": "The postcentral gyrus, behind the central sulcus, is parietal."
+    "why": "The postcentral gyrus, behind the central sulcus, is parietal.",
+    "notes": [
+     "Behind the parieto-occipital sulcus.",
+     "The precentral gyrus is frontal.",
+     "Below the lateral sulcus.",
+     ""
+    ]
    },
    {
     "q": "What is the primary role of the fornix?",
@@ -16995,7 +22793,13 @@ SINA.papers = [
      "Language processing"
     ],
     "answer": 1,
-    "why": "The fornix links the hippocampus to the mammillary bodies: memory circuit."
+    "why": "The fornix links the hippocampus to the mammillary bodies: memory circuit.",
+    "notes": [
+     "Cortex, basal ganglia.",
+     "",
+     "Thalamus and cortex.",
+     "Broca and Wernicke areas."
+    ]
    },
    {
     "q": "Which commissure lies in front of the fornix and the genu of the corpus callosum?",
@@ -17006,7 +22810,13 @@ SINA.papers = [
      "Pyramidal tract"
     ],
     "answer": 0,
-    "why": "The anterior commissure lies in front of the fornix."
+    "why": "The anterior commissure lies in front of the fornix.",
+    "notes": [
+     "",
+     "At the back of the third ventricle.",
+     "Its genu lies behind this commissure.",
+     "A motor tract, not a commissure."
+    ]
    },
    {
     "q": "Which part of the brain is responsible for voluntary motor function?",
@@ -17017,7 +22827,13 @@ SINA.papers = [
      "Pyramidal tract"
     ],
     "answer": 2,
-    "why": "The motor cortex starts voluntary movement."
+    "why": "The motor cortex starts voluntary movement.",
+    "notes": [
+     "Sensory relay.",
+     "Modulates movement, does not start it.",
+     "",
+     "The pathway, not the origin."
+    ]
    },
    {
     "q": "What is the role of the corticospinal tract?",
@@ -17028,7 +22844,13 @@ SINA.papers = [
      "Language processing"
     ],
     "answer": 1,
-    "why": "The corticospinal tract carries voluntary motor commands."
+    "why": "The corticospinal tract carries voluntary motor commands.",
+    "notes": [
+     "Ascending tracts.",
+     "",
+     "Hippocampus.",
+     "Language areas."
+    ]
    },
    {
     "q": "Which artery supplies the cerebellum and winds around the pons?",
@@ -17039,7 +22861,13 @@ SINA.papers = [
      "Basilar artery"
     ],
     "answer": 2,
-    "why": "The superior cerebellar artery winds around the upper pons and midbrain to the top of the cerebellum."
+    "why": "The superior cerebellar artery winds around the upper pons and midbrain to the top of the cerebellum.",
+    "notes": [
+     "Anterior-inferior cerebellum, from the basilar.",
+     "Inferior cerebellum, from the vertebral.",
+     "",
+     "It gives the SCA."
+    ]
    },
    {
     "q": "What is the function of the spinocerebellum?",
@@ -17050,7 +22878,13 @@ SINA.papers = [
      "Cognitive functions"
     ],
     "answer": 1,
-    "why": "The spinocerebellum adjusts ongoing movement using spinal input."
+    "why": "The spinocerebellum adjusts ongoing movement using spinal input.",
+    "notes": [
+     "Vestibulocerebellum.",
+     "",
+     "Cerebrocerebellum.",
+     "Cerebrocerebellum."
+    ]
    },
    {
     "q": "Which fissure divides the cerebellum into superior and inferior portions?",
@@ -17061,7 +22895,13 @@ SINA.papers = [
      "Transverse fissure"
     ],
     "answer": 2,
-    "why": "The horizontal fissure separates the superior and inferior surfaces."
+    "why": "The horizontal fissure separates the superior and inferior surfaces.",
+    "notes": [
+     "Separates the anterior and posterior lobes.",
+     "Separates the flocculonodular lobe.",
+     "",
+     "Between cerebrum and cerebellum."
+    ]
    },
    {
     "q": "Which cranial nerve emerges between the pyramid and the olive?",
@@ -17072,7 +22912,13 @@ SINA.papers = [
      "Accessory nerve (XI)"
     ],
     "answer": 0,
-    "why": "XII emerges between pyramid and olive; IX, X, XI behind the olive."
+    "why": "XII emerges between pyramid and olive. IX, X, XI behind the olive.",
+    "notes": [
+     "",
+     "Behind the olive.",
+     "Behind the olive.",
+     "From the cord and behind the olive."
+    ]
    },
    {
     "q": "The angle at the junction of the pons, medulla and cerebellum is the:",
@@ -17083,7 +22929,13 @@ SINA.papers = [
      "Pontocerebellar junction"
     ],
     "answer": 0,
-    "why": "VII and VIII emerge at the cerebellopontine angle."
+    "why": "VII and VIII emerge at the cerebellopontine angle.",
+    "notes": [
+     "",
+     "The groove between pons and medulla.",
+     "Not a named landmark.",
+     "Not a named landmark."
+    ]
    },
    {
     "q": "Which vessels give the main blood supply to the midbrain?",
@@ -17094,7 +22946,13 @@ SINA.papers = [
      "Basilar artery"
     ],
     "answer": 3,
-    "why": "The midbrain is supplied by branches of the basilar artery and its end branches."
+    "why": "The midbrain is supplied by branches of the basilar artery and its end branches.",
+    "notes": [
+     "Frontal and medial hemisphere.",
+     "Lateral hemisphere.",
+     "It contributes, but the course names the basilar as the main source.",
+     ""
+    ]
    },
    {
     "q": "What anchors the spinal cord, running from the conus medullaris to the coccyx?",
@@ -17105,7 +22963,13 @@ SINA.papers = [
      "Anterior median fissure"
     ],
     "answer": 0,
-    "why": "The filum terminale anchors the cord to the coccyx."
+    "why": "The filum terminale anchors the cord to the coccyx.",
+    "notes": [
+     "",
+     "Where the cord ends.",
+     "The lumbosacral roots.",
+     "A groove on the cord."
+    ]
    },
    {
     "q": "Which part of the spinal cord holds motor and sensory neurons in a butterfly shape?",
@@ -17116,7 +22980,13 @@ SINA.papers = [
      "Posterior horn"
     ],
     "answer": 0,
-    "why": "The central grey matter is butterfly-shaped."
+    "why": "The central grey matter is butterfly-shaped.",
+    "notes": [
+     "",
+     "The tracts around the grey matter.",
+     "Part of the grey matter, motor only.",
+     "Part of the grey matter, sensory only."
+    ]
    },
    {
     "q": "What is the primary function of the spinal nerves?",
@@ -17127,7 +22997,13 @@ SINA.papers = [
      "Secreting cerebrospinal fluid"
     ],
     "answer": 2,
-    "why": "Spinal nerves carry both motor and sensory fibres between the cord and the body. (The answer letter in the PDF says otherwise; this follows the lecture.)"
+    "why": "Spinal nerves carry both motor and sensory fibres between the cord and the body. (The answer letter in the PDF says otherwise. This follows the lecture.)",
+    "notes": [
+     "Cerebellum and basal ganglia.",
+     "They are mixed.",
+     "",
+     "Choroid plexus."
+    ]
    },
    {
     "q": "What type of information do the spinocerebellar tracts carry?",
@@ -17138,7 +23014,13 @@ SINA.papers = [
      "Auditory and visual sensations"
     ],
     "answer": 2,
-    "why": "Unconscious proprioception to the cerebellum."
+    "why": "Unconscious proprioception to the cerebellum.",
+    "notes": [
+     "Conscious ones use DCML and spinothalamic.",
+     "DCML.",
+     "",
+     "Cranial nerves."
+    ]
    },
    {
     "q": "Which spinocerebellar tracts carry lower limb proprioception to the ipsilateral cerebellum?",
@@ -17154,7 +23036,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Lower limb: posterior and anterior spinocerebellar tracts (the anterior crosses twice)."
+    "why": "Lower limb: posterior and anterior spinocerebellar tracts (the anterior crosses twice).",
+    "notes": [
+     "Upper limb.",
+     "",
+     "",
+     "Upper limb."
+    ]
    },
    {
     "q": "What is the main function of the ascending tracts?",
@@ -17165,7 +23053,13 @@ SINA.papers = [
      "Regulating autonomic functions"
     ],
     "answer": 1,
-    "why": "Ascending tracts are sensory."
+    "why": "Ascending tracts are sensory.",
+    "notes": [
+     "Cerebellum and descending tracts.",
+     "",
+     "Extrapyramidal tracts.",
+     "Autonomic pathways."
+    ]
    },
    {
     "q": "Which modalities does the DCML pathway carry?",
@@ -17176,7 +23070,13 @@ SINA.papers = [
      "Auditory sensations"
     ],
     "answer": 2,
-    "why": "DCML: fine touch, vibration and conscious proprioception."
+    "why": "DCML: fine touch, vibration and conscious proprioception.",
+    "notes": [
+     "Lateral spinothalamic.",
+     "Anterior spinothalamic.",
+     "",
+     "Cranial nerve VIII."
+    ]
    },
    {
     "q": "Where do first-order DCML neurons from the upper limb synapse in the medulla?",
@@ -17187,7 +23087,13 @@ SINA.papers = [
      "Ventral posterolateral nucleus"
     ],
     "answer": 1,
-    "why": "Upper limb: cuneate fasciculus to the nucleus cuneatus. Lower limb: nucleus gracilis."
+    "why": "Upper limb: cuneate fasciculus to the nucleus cuneatus. Lower limb: nucleus gracilis.",
+    "notes": [
+     "Lower limb.",
+     "",
+     "Dorsal horn, pain pathway.",
+     "Thalamus, third neuron."
+    ]
    },
    {
     "q": "What do the vestibulospinal tracts do, and how do they innervate muscles?",
@@ -17198,7 +23104,13 @@ SINA.papers = [
      "Maintain balance and posture; ipsilateral"
     ],
     "answer": 3,
-    "why": "Vestibulospinal tracts keep balance and posture, ipsilaterally."
+    "why": "Vestibulospinal tracts keep balance and posture, ipsilaterally.",
+    "notes": [
+     "Rubrospinal.",
+     "Tectospinal, and it crosses.",
+     "Medial reticulospinal.",
+     ""
+    ]
    },
    {
     "q": "Which reticulospinal tract arises from the pons and facilitates voluntary movement, increasing tone?",
@@ -17209,7 +23121,13 @@ SINA.papers = [
      "Rubrospinal tract"
     ],
     "answer": 0,
-    "why": "Medial (pontine) reticulospinal: facilitates. Lateral (medullary): inhibits."
+    "why": "Medial (pontine) reticulospinal: facilitates. Lateral (medullary): inhibits.",
+    "notes": [
+     "",
+     "Medulla, inhibits tone.",
+     "Balance and posture.",
+     "Red nucleus, fine hand control."
+    ]
    },
    {
     "q": "What is the function of the rubrospinal tract and where does it start?",
@@ -17220,7 +23138,13 @@ SINA.papers = [
      "Facilitation of voluntary movement; pons"
     ],
     "answer": 0,
-    "why": "The rubrospinal tract starts in the red nucleus."
+    "why": "The rubrospinal tract starts in the red nucleus.",
+    "notes": [
+     "",
+     "Tectospinal.",
+     "Lateral reticulospinal.",
+     "Medial reticulospinal."
+    ]
    },
    {
     "q": "Which is NOT a component of the limbic system?",
@@ -17231,7 +23155,13 @@ SINA.papers = [
      "Medulla oblongata"
     ],
     "answer": 3,
-    "why": "The medulla is brainstem, not limbic."
+    "why": "The medulla is brainstem, not limbic.",
+    "notes": [
+     "Limbic.",
+     "Linked to the limbic system.",
+     "Limbic.",
+     ""
+    ]
    },
    {
     "q": "What is the role of the thalamus in the limbic system?",
@@ -17242,7 +23172,13 @@ SINA.papers = [
      "Long-term memory formation"
     ],
     "answer": 1,
-    "why": "Thalamic limbic connections help maintain alertness and attention."
+    "why": "Thalamic limbic connections help maintain alertness and attention.",
+    "notes": [
+     "Motor cortex.",
+     "",
+     "Olfactory cortex.",
+     "Hippocampus."
+    ]
    },
    {
     "q": "The substantia nigra belongs functionally to the basal ganglia despite lying in which part of the brain?",
@@ -17253,7 +23189,13 @@ SINA.papers = [
      "Cerebellum"
     ],
     "answer": 1,
-    "why": "The substantia nigra is in the midbrain."
+    "why": "The substantia nigra is in the midbrain.",
+    "notes": [
+     "The striatum is forebrain.",
+     "",
+     "Pons and medulla.",
+     "Not cerebellar."
+    ]
    },
    {
     "q": "What is the main role of the output nuclei (GPi and SNr)?",
@@ -17264,7 +23206,13 @@ SINA.papers = [
      "Control emotions"
     ],
     "answer": 2,
-    "why": "The output nuclei project to the thalamus."
+    "why": "The output nuclei project to the thalamus.",
+    "notes": [
+     "The striatum receives.",
+     "Thalamus and cortex.",
+     "",
+     "Limbic system."
+    ]
    },
    {
     "q": "Which part of the caudate nucleus forms the lateral wall of the anterior horn of the lateral ventricle?",
@@ -17275,7 +23223,13 @@ SINA.papers = [
      "Putamen"
     ],
     "answer": 0,
-    "why": "The head of the caudate bulges into the frontal horn."
+    "why": "The head of the caudate bulges into the frontal horn.",
+    "notes": [
+     "",
+     "Floor of the body of the ventricle.",
+     "Roof of the inferior horn.",
+     "Not caudate."
+    ]
    },
    {
     "q": "Where are the subthalamic nuclei located?",
@@ -17286,7 +23240,13 @@ SINA.papers = [
      "Forebrain cortex"
     ],
     "answer": 0,
-    "why": "The subthalamus is part of the diencephalon."
+    "why": "The subthalamus is part of the diencephalon.",
+    "notes": [
+     "",
+     "Just above it.",
+     "No.",
+     "No."
+    ]
    },
    {
     "q": "What connects the pituitary gland to the brain?",
@@ -17297,7 +23257,13 @@ SINA.papers = [
      "Sphenoid sinus"
     ],
     "answer": 1,
-    "why": "The infundibulum (pituitary stalk)."
+    "why": "The infundibulum (pituitary stalk).",
+    "notes": [
+     "Embryonic origin.",
+     "",
+     "Part of the hypothalamus at the base of the stalk.",
+     "Below the sella."
+    ]
    },
    {
     "q": "Which artery mainly supplies the anterior lobe of the pituitary?",
@@ -17308,7 +23274,13 @@ SINA.papers = [
      "Basilar artery"
     ],
     "answer": 1,
-    "why": "Superior hypophyseal arteries from the internal carotid feed the portal system."
+    "why": "Superior hypophyseal arteries from the internal carotid feed the portal system.",
+    "notes": [
+     "Face and neck.",
+     "",
+     "Posterior circulation.",
+     "Posterior circulation."
+    ]
    },
    {
     "q": "What does oxytocin from the posterior pituitary do?",
@@ -17319,7 +23291,13 @@ SINA.papers = [
      "Stimulates glucocorticoid secretion"
     ],
     "answer": 1,
-    "why": "Oxytocin causes uterine contraction and milk ejection."
+    "why": "Oxytocin causes uterine contraction and milk ejection.",
+    "notes": [
+     "ADH.",
+     "",
+     "Dopamine.",
+     "ACTH."
+    ]
    },
    {
     "q": "Which hormone is inhibited by dopamine from the hypothalamus?",
@@ -17330,7 +23308,13 @@ SINA.papers = [
      "TSH"
     ],
     "answer": 1,
-    "why": "Dopamine inhibits prolactin."
+    "why": "Dopamine inhibits prolactin.",
+    "notes": [
+     "CRH.",
+     "",
+     "GnRH.",
+     "TRH."
+    ]
    },
    {
     "q": "The diaphragma sellae is a fold of which membrane?",
@@ -17341,7 +23325,13 @@ SINA.papers = [
      "Tentorium cerebelli"
     ],
     "answer": 2,
-    "why": "It is a dural fold roofing the sella."
+    "why": "It is a dural fold roofing the sella.",
+    "notes": [
+     "Thin middle layer.",
+     "On the brain.",
+     "",
+     "Itself a dural fold."
+    ]
    },
    {
     "q": "Which part of the thalamus forms the posterior wall of the foramen of Monro?",
@@ -17352,7 +23342,13 @@ SINA.papers = [
      "Posterior"
     ],
     "answer": 0,
-    "why": "The anterior pole (tubercle) of the thalamus."
+    "why": "The anterior pole (tubercle) of the thalamus.",
+    "notes": [
+     "",
+     "Third ventricle wall.",
+     "Lateral ventricle floor.",
+     "Pulvinar."
+    ]
    },
    {
     "q": "What is the most posterior part of the thalamus called?",
@@ -17363,7 +23359,13 @@ SINA.papers = [
      "Internal capsule"
     ],
     "answer": 0,
-    "why": "The pulvinar is the posterior end of the thalamus."
+    "why": "The pulvinar is the posterior end of the thalamus.",
+    "notes": [
+     "",
+     "Epithalamus.",
+     "Midbrain tectum.",
+     "White matter."
+    ]
    },
    {
     "q": "The hypothalamus regulates which of the following?",
@@ -17374,7 +23376,13 @@ SINA.papers = [
      "Consciousness"
     ],
     "answer": 2,
-    "why": "Homeostasis: temperature, hunger, thirst, autonomic control."
+    "why": "Homeostasis: temperature, hunger, thirst, autonomic control.",
+    "notes": [
+     "Cortex.",
+     "Thalamus.",
+     "",
+     "Reticular formation."
+    ]
    },
    {
     "q": "How many regions is the hypothalamus divided into?",
@@ -17385,7 +23393,13 @@ SINA.papers = [
      "Four"
     ],
     "answer": 2,
-    "why": "Three regions from front to back: supraoptic, tuberal and mammillary."
+    "why": "Three regions from front to back: supraoptic, tuberal and mammillary.",
+    "notes": [
+     "Not in the course.",
+     "Not in the course.",
+     "",
+     "The course uses three regions."
+    ]
    }
   ]
  },
@@ -17412,7 +23426,13 @@ SINA.papers = [
      "Occipital lobe"
     ],
     "answer": 1,
-    "why": "Spatial perception is a parietal function. (The answer letter in the PDF says otherwise; this follows the lecture.)"
+    "why": "Spatial perception is a parietal function. (The answer letter in the PDF says otherwise. This follows the lecture.)",
+    "notes": [
+     "Planning, behaviour, movement.",
+     "",
+     "Hearing, memory, language.",
+     "Vision."
+    ]
    },
    {
     "q": "The central sulcus separates which two lobes?",
@@ -17423,7 +23443,13 @@ SINA.papers = [
      "Temporal and occipital"
     ],
     "answer": 1,
-    "why": "Frontal in front, parietal behind."
+    "why": "Frontal in front, parietal behind.",
+    "notes": [
+     "Lateral sulcus.",
+     "",
+     "Parieto-occipital sulcus.",
+     "Not a named border here."
+    ]
    },
    {
     "q": "What may result from a stroke in the right motor cortex?",
@@ -17434,7 +23460,13 @@ SINA.papers = [
      "Language impairment"
     ],
     "answer": 0,
-    "why": "Motor fibres cross, so a right-sided lesion weakens the left side. (The answer letter in the PDF says otherwise; this follows the lecture.)"
+    "why": "Motor fibres cross, so a right-sided lesion weakens the left side. (The answer letter in the PDF says otherwise. This follows the lecture.)",
+    "notes": [
+     "",
+     "Left hemisphere lesion.",
+     "Needs both sides.",
+     "Usually left hemisphere, speech areas."
+    ]
    },
    {
     "q": "The fornix connects the hippocampus to which structures?",
@@ -17445,7 +23477,13 @@ SINA.papers = [
      "Subthalamic nucleus"
     ],
     "answer": 2,
-    "why": "Hippocampus → fornix → mammillary bodies."
+    "why": "Hippocampus → fornix → mammillary bodies.",
+    "notes": [
+     "Basal ganglia.",
+     "Basal ganglia.",
+     "",
+     "Basal ganglia."
+    ]
    },
    {
     "q": "Damage to the flocculonodular lobe most likely causes:",
@@ -17456,7 +23494,13 @@ SINA.papers = [
      "An altered walking gait from loss of equilibrium"
     ],
     "answer": 3,
-    "why": "Flocculonodular (vestibulocerebellum) lesion: loss of equilibrium. (The answer letter in the PDF says otherwise; this follows the lecture.)"
+    "why": "Flocculonodular (vestibulocerebellum) lesion: loss of equilibrium. (The answer letter in the PDF says otherwise. This follows the lecture.)",
+    "notes": [
+     "Spinocerebellum, vermis and paravermis.",
+     "Cerebrocerebellum.",
+     "Not this lobe.",
+     ""
+    ]
    },
    {
     "q": "How is the cerebellum connected to the brainstem?",
@@ -17467,7 +23511,13 @@ SINA.papers = [
      "Direct synaptic connections"
     ],
     "answer": 2,
-    "why": "Three pairs of peduncles."
+    "why": "Three pairs of peduncles.",
+    "notes": [
+     "They are peripheral nerves.",
+     "Tracts pass through, but the link is the peduncles.",
+     "",
+     "Through peduncles."
+    ]
    },
    {
     "q": "Which part of the cerebellum is the oldest and mainly serves balance and spatial orientation?",
@@ -17483,7 +23533,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The vestibulocerebellum is the flocculonodular lobe: same structure, two names."
+    "why": "The vestibulocerebellum is the flocculonodular lobe: same structure, two names.",
+    "notes": [
+     "",
+     "Paleocerebellum, tone.",
+     "Newest, planning.",
+     ""
+    ]
    },
    {
     "q": "Which nerve exits between the cerebral peduncles?",
@@ -17494,7 +23550,13 @@ SINA.papers = [
      "Vestibulocochlear nerve (VIII)"
     ],
     "answer": 1,
-    "why": "III leaves the interpeduncular fossa."
+    "why": "III leaves the interpeduncular fossa.",
+    "notes": [
+     "Dorsal midbrain, the only dorsal nerve.",
+     "",
+     "Pontomedullary junction.",
+     "Cerebellopontine angle."
+    ]
    },
    {
     "q": "What is the significance of an alternating syndrome?",
@@ -17505,7 +23567,13 @@ SINA.papers = [
      "Sensory processing"
     ],
     "answer": 0,
-    "why": "A cranial nerve palsy on one side with hemiplegia on the other localises the lesion in the brainstem."
+    "why": "A cranial nerve palsy on one side with hemiplegia on the other localises the lesion in the brainstem.",
+    "notes": [
+     "",
+     "Not the point.",
+     "Not the point.",
+     "Not the point."
+    ]
    },
    {
     "q": "Which part of the brainstem has the crus cerebri and the tegmentum?",
@@ -17516,7 +23584,13 @@ SINA.papers = [
      "Tectum"
     ],
     "answer": 1,
-    "why": "The midbrain peduncle: crus cerebri in front, tegmentum behind."
+    "why": "The midbrain peduncle: crus cerebri in front, tegmentum behind.",
+    "notes": [
+     "Basilar part and tegmentum.",
+     "",
+     "Pyramids and olives.",
+     "The roof of the midbrain."
+    ]
    },
    {
     "q": "What forms the floor of the fourth ventricle?",
@@ -17527,7 +23601,13 @@ SINA.papers = [
      "Stria medullaris"
     ],
     "answer": 0,
-    "why": "The rhomboid fossa."
+    "why": "The rhomboid fossa.",
+    "notes": [
+     "",
+     "A bulge on the floor.",
+     "A bump on the floor.",
+     "Fibres crossing the floor."
+    ]
    },
    {
     "q": "Which nerves leave at the cerebellopontine angle?",
@@ -17543,7 +23623,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "VII and VIII leave together at the cerebellopontine angle."
+    "why": "VII and VIII leave together at the cerebellopontine angle.",
+    "notes": [
+     "Lateral pons.",
+     "Pontomedullary junction, medially.",
+     "",
+     ""
+    ]
    },
    {
     "q": "What is the main role of the spinal cord in neural pathways?",
@@ -17554,7 +23640,13 @@ SINA.papers = [
      "Initiating voluntary movements"
     ],
     "answer": 1,
-    "why": "The cord conducts and integrates information."
+    "why": "The cord conducts and integrates information.",
+    "notes": [
+     "Neurons do that everywhere.",
+     "",
+     "Choroid plexus.",
+     "Motor cortex."
+    ]
    },
    {
     "q": "Which part of the spinal cord generates spinal reflexes independently of the brain?",
@@ -17565,7 +23657,13 @@ SINA.papers = [
      "Posterior horn"
     ],
     "answer": 1,
-    "why": "Reflex circuits are in the grey matter. (The answer letter in the PDF says otherwise; this follows the lecture.)"
+    "why": "Reflex circuits are in the grey matter. (The answer letter in the PDF says otherwise. This follows the lecture.)",
+    "notes": [
+     "Motor part of the grey matter.",
+     "",
+     "Carries tracts.",
+     "Sensory part of the grey matter."
+    ]
    },
    {
     "q": "What is the neurosurgical emergency of localised compression of the spinal cord called?",
@@ -17576,7 +23674,13 @@ SINA.papers = [
      "Neurogenic shock"
     ],
     "answer": 2,
-    "why": "Spinal cord compression is a neurosurgical emergency."
+    "why": "Spinal cord compression is a neurosurgical emergency.",
+    "notes": [
+     "Loss of all reflexes after injury.",
+     "A normal reflex.",
+     "",
+     "Low blood pressure from lost sympathetic tone."
+    ]
    },
    {
     "q": "Which veins drain the spinal cord into the vertebral venous plexus?",
@@ -17587,7 +23691,13 @@ SINA.papers = [
      "Renal veins"
     ],
     "answer": 1,
-    "why": "Spinal veins → radicular veins → vertebral plexus."
+    "why": "Spinal veins → radicular veins → vertebral plexus.",
+    "notes": [
+     "Head and neck.",
+     "",
+     "Liver.",
+     "Kidney."
+    ]
    },
    {
     "q": "Which tracts carry conscious sensation to the cerebral cortex?",
@@ -17603,7 +23713,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Spinothalamic tracts are conscious; spinocerebellar and cuneocerebellar tracts are unconscious. (The answer letter in the PDF says otherwise; this follows the lecture.)"
+    "why": "Spinothalamic tracts are conscious. Spinocerebellar and cuneocerebellar tracts are unconscious. (The answer letter in the PDF says otherwise. This follows the lecture.)",
+    "notes": [
+     "Unconscious, to the cerebellum.",
+     "",
+     "",
+     "Unconscious, to the cerebellum."
+    ]
    },
    {
     "q": "Where do first-order DCML neurons synapse in the medulla?",
@@ -17619,7 +23735,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "In the nucleus gracilis (lower body) and nucleus cuneatus (upper body)."
+    "why": "In the nucleus gracilis (lower body) and nucleus cuneatus (upper body).",
+    "notes": [
+     "",
+     "",
+     "Dorsal horn, pain pathway.",
+     "Thalamus."
+    ]
    },
    {
     "q": "Which spinothalamic tract carries pain and temperature?",
@@ -17630,7 +23752,13 @@ SINA.papers = [
      "Cuneocerebellar tract"
     ],
     "answer": 1,
-    "why": "Lateral: pain and temperature. Anterior: crude touch and pressure."
+    "why": "Lateral: pain and temperature. Anterior: crude touch and pressure.",
+    "notes": [
+     "Crude touch and pressure.",
+     "",
+     "Unconscious proprioception.",
+     "Unconscious proprioception, upper limb."
+    ]
    },
    {
     "q": "How do third-order neurons of the anterolateral system reach the cortex?",
@@ -17641,7 +23769,13 @@ SINA.papers = [
      "Through the ipsilateral cerebellum"
     ],
     "answer": 0,
-    "why": "Thalamus (VPL) → internal capsule → sensory cortex."
+    "why": "Thalamus (VPL) → internal capsule → sensory cortex.",
+    "notes": [
+     "",
+     "Second-order neurons cross in the cord.",
+     "First-order neurons end in the dorsal horn.",
+     "Not this pathway."
+    ]
    },
    {
     "q": "Where does the tectospinal tract start, and what does it do?",
@@ -17652,7 +23786,13 @@ SINA.papers = [
      "Pons; facilitates movement and tone"
     ],
     "answer": 1,
-    "why": "Tectospinal: superior colliculus, visual reflex head turning."
+    "why": "Tectospinal: superior colliculus, visual reflex head turning.",
+    "notes": [
+     "Rubrospinal.",
+     "",
+     "Lateral reticulospinal.",
+     "Medial reticulospinal."
+    ]
    },
    {
     "q": "Which limbic component is especially involved in emotion and motivation?",
@@ -17663,7 +23803,13 @@ SINA.papers = [
      "Hypothalamus"
     ],
     "answer": 1,
-    "why": "The amygdala: emotion, fear, motivation."
+    "why": "The amygdala: emotion, fear, motivation.",
+    "notes": [
+     "Memory.",
+     "",
+     "Movement and reward.",
+     "Autonomic and endocrine."
+    ]
    },
    {
     "q": "What separates the cerebral peduncle from the tegmentum on each side of the midbrain?",
@@ -17674,7 +23820,13 @@ SINA.papers = [
      "Subthalamic nucleus"
     ],
     "answer": 0,
-    "why": "The substantia nigra."
+    "why": "The substantia nigra.",
+    "notes": [
+     "",
+     "Forebrain white matter.",
+     "A sensory tract.",
+     "Diencephalon."
+    ]
    },
    {
     "q": "What is the role of the basal ganglia in fine-tuning voluntary movement?",
@@ -17685,7 +23837,13 @@ SINA.papers = [
      "Directly control skeletal muscles"
     ],
     "answer": 2,
-    "why": "They modulate cortical motor output."
+    "why": "They modulate cortical motor output.",
+    "notes": [
+     "The striatum receives from the cortex.",
+     "Not their role.",
+     "",
+     "They act through the cortex, not directly."
+    ]
    },
    {
     "q": "Are the basal ganglia involved in reward and motivation?",
@@ -17694,7 +23852,11 @@ SINA.papers = [
      "No"
     ],
     "answer": 0,
-    "why": "Yes, through the ventral striatum (nucleus accumbens)."
+    "why": "Yes, through the ventral striatum (nucleus accumbens).",
+    "notes": [
+     "",
+     "The ventral striatum and nucleus accumbens drive reward."
+    ]
    },
    {
     "q": "Which visual field defect follows compression of the optic chiasm by a pituitary tumour?",
@@ -17705,7 +23867,13 @@ SINA.papers = [
      "Scotoma"
     ],
     "answer": 1,
-    "why": "Crossing nasal fibres are compressed: loss of both temporal fields."
+    "why": "Crossing nasal fibres are compressed: loss of both temporal fields.",
+    "notes": [
+     "A motor deficit.",
+     "",
+     "Optic tract or radiation lesion.",
+     "A spot defect."
+    ]
    },
    {
     "q": "Which part of the pituitary releases hormones made in the hypothalamus?",
@@ -17716,7 +23884,13 @@ SINA.papers = [
      "Infundibulum"
     ],
     "answer": 1,
-    "why": "The posterior lobe stores and releases ADH and oxytocin."
+    "why": "The posterior lobe stores and releases ADH and oxytocin.",
+    "notes": [
+     "Makes its own hormones.",
+     "",
+     "Part of the hypothalamus.",
+     "The stalk, which carries the axons."
+    ]
    },
    {
     "q": "What is the main role of the posterior clinoid processes?",
@@ -17727,7 +23901,13 @@ SINA.papers = [
      "Regulation of blood pressure"
     ],
     "answer": 0,
-    "why": "They anchor dural folds (tentorium)."
+    "why": "They anchor dural folds (tentorium).",
+    "notes": [
+     "",
+     "The chiasm lies above the sella.",
+     "Bones secrete nothing.",
+     "Not their role."
+    ]
    },
    {
     "q": "Which surgical approach reaches the pituitary through the nasal cavity?",
@@ -17738,7 +23918,13 @@ SINA.papers = [
      "Hypophysectomy"
     ],
     "answer": 1,
-    "why": "Transsphenoidal surgery, through the sphenoid sinus."
+    "why": "Transsphenoidal surgery, through the sphenoid sinus.",
+    "notes": [
+     "Through the skull.",
+     "",
+     "Too general.",
+     "The operation, not the approach."
+    ]
    },
    {
     "q": "The epithalamus includes which structure?",
@@ -17749,7 +23935,13 @@ SINA.papers = [
      "Corpora quadrigemina"
     ],
     "answer": 1,
-    "why": "Habenula, pineal gland, stria medullaris and posterior commissure."
+    "why": "Habenula, pineal gland, stria medullaris and posterior commissure.",
+    "notes": [
+     "Hippocampal tract.",
+     "",
+     "Thalamus.",
+     "Midbrain."
+    ]
    },
    {
     "q": "What does the pineal gland secrete, and what is its role?",
@@ -17760,7 +23952,13 @@ SINA.papers = [
      "GABA; sensory modulation"
     ],
     "answer": 0,
-    "why": "Melatonin, which sets the sleep-wake rhythm."
+    "why": "Melatonin, which sets the sleep-wake rhythm.",
+    "notes": [
+     "",
+     "Substantia nigra.",
+     "Raphe nuclei.",
+     "Many neurons."
+    ]
    },
    {
     "q": "What is the function of the habenula?",
@@ -17771,7 +23969,13 @@ SINA.papers = [
      "Synthesising melatonin"
     ],
     "answer": 2,
-    "why": "The habenula connects the limbic system to the brainstem."
+    "why": "The habenula connects the limbic system to the brainstem.",
+    "notes": [
+     "Hypothalamus.",
+     "Pineal.",
+     "",
+     "Pineal."
+    ]
    },
    {
     "q": "Dysfunction of the epithalamus is associated with which of the following?",
@@ -17782,7 +23986,13 @@ SINA.papers = [
      "All of the above"
     ],
     "answer": 3,
-    "why": "All of these have been linked to epithalamic dysfunction."
+    "why": "All of these have been linked to epithalamic dysfunction.",
+    "notes": [
+     "Linked, but so are the others.",
+     "Linked, but so are the others.",
+     "Linked, but so are the others.",
+     ""
+    ]
    },
    {
     "q": "What condition is related to low melatonin secretion?",
@@ -17793,7 +24003,13 @@ SINA.papers = [
      "Memory loss"
     ],
     "answer": 1,
-    "why": "Low melatonin is linked to mood disorders."
+    "why": "Low melatonin is linked to mood disorders.",
+    "notes": [
+     "Not the course link.",
+     "",
+     "Not the course link.",
+     "Not the course link."
+    ]
    }
   ]
  },
@@ -19704,18 +25920,17 @@ SINA.papers = [
      "Can bind to cytoplasmic receptors"
     ],
     "answers": [
-     1,
-     3
+     1
     ],
     "notes": [
      "The direction is the other way: deiodinase turns T4 into T3 in peripheral cells.",
      "",
      "T4 is the main hormone secreted, about 90%; most T3 is made in peripheral tissues.",
-     ""
+     "Trap question. Pr. Kamal counts only the nuclear receptor, where T3 drives gene transcription. Leave this unticked."
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "T3 binds receptors in the cytoplasm, which trigger the biological effects, and in the nucleus, where it drives transcription of genes for enzymes the cell needs. T4 is converted into T3, not the reverse, and T4 is the main secreted hormone, about 90%.",
+    "why": "Trap question. T3 acts by binding receptors in the nucleus, where it drives transcription of genes for enzymes the cell needs, and Pr. Kamal counts only that answer. T4 is converted into T3, not the reverse, and T4 is the main secreted hormone, about 90%.",
     "slides": [
      {
       "src": "files/slides/biochem-thyroid/16.jpg",
@@ -19893,18 +26108,17 @@ SINA.papers = [
      "Proteins with the same physicochemical characteristics"
     ],
     "answers": [
-     0,
      3
     ],
     "notes": [
-     "",
+     "Trap question, a wording issue. The albumin band is one particular protein, but Pr. Kamal counts only the physicochemical answer for what makes up a band. Leave this unticked.",
      "Bands group proteins by how they migrate, not by role: the alpha-2 band alone holds haptoglobin, alpha-2 macroglobulin and caeruloplasmin.",
      "Proteins inside one band can have very different concentrations; it is the width and intensity of the whole band that reflect how much protein it holds.",
      ""
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Each band shows either one particular protein, as the albumin band does, or a set of globulins with similar physico-chemical migration characteristics. The width and colour intensity of the band then indicate the concentration of the proteins composing it.",
+    "why": "Trap question. A band groups proteins with the same physicochemical characteristics, which is why they migrate together, and that is the only answer Pr. Kamal counts. The slide also says the albumin band is one particular protein, so the band-specific option is a wording trap. The width and colour intensity of the band indicate how much protein it holds.",
     "slides": [
      {
       "src": "files/slides/biochem-spe/13.jpg",
@@ -19946,6 +26160,73 @@ SINA.papers = [
       "n": 10
      }
     ]
+   },
+   {
+    "q": "The following parameter is a marker of cardiovascular risk:",
+    "options": [
+     "Troponins",
+     "B-type natriuretic peptide, BNP",
+     "Creatine kinase MB, CK-MB",
+     "Ultrasensitive C-reactive protein, CRPus"
+    ],
+    "answers": [
+     3
+    ],
+    "notes": [
+     "Troponins mark myocardial necrosis.",
+     "BNP marks heart failure.",
+     "CK-MB marks myocardial necrosis.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Ultrasensitive CRP measures low-grade inflammation in the vessel wall and is used to estimate cardiovascular risk. The others show heart damage or overload already present.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/04.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 4
+     },
+     {
+      "src": "files/slides/biochem-cardiac/12.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "q": "Among the following properties, indicate which one or ones correspond to chylomicrons:",
+    "options": [
+     "They are high density lipoproteins",
+     "They are composed mainly of cholesterol",
+     "These are the largest plasma lipoproteins",
+     "These are the lipoproteins with the highest molecular weight"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "They are the least dense lipoproteins. HDL is the densest.",
+     "They carry mainly dietary triglycerides, more than 80%.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Chylomicrons are made by the intestine after a meal to carry dietary triglycerides. Being the fattest lipoproteins they are the largest, with the highest molecular weight and the lowest density.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-lipids/13.jpg",
+      "lec": "Exploration of a lipid anomaly",
+      "n": 13
+     },
+     {
+      "src": "files/slides/biochem-lipids/16.jpg",
+      "lec": "Exploration of a lipid anomaly",
+      "n": 16
+     }
+    ]
    }
   ],
   "subject": "biochem",
@@ -19956,6 +26237,2177 @@ SINA.papers = [
    {
     "label": "Open the paper (PDF)",
     "url": "https://drive.google.com/file/d/1NtprP_qeiw8gnc01nW8uuopYrk9zaG0h/view?usp=drivesdk"
+   },
+   {
+    "label": "Official version with answers in red",
+    "url": "https://drive.google.com/file/d/11lw2tvKHS2ue5uVg7maWqsRs5UdK8U6I/view?usp=drivesdk"
+   }
+  ]
+ },
+ {
+  "id": "biochem-final-2526",
+  "subject": "biochem",
+  "title": "Clinical biochemistry final exam, 2025-2026",
+  "year": "2025-2026",
+  "note": "Session 1, Pr. Kamal, with the official answers. 50 questions: pre-analytical phase, thyroid, steroids, adrenal medulla, insulin, cardiac, liver, kidney, calcium and phosphorus, water and electrolytes.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1BBZEB2ndtBU1upUK_61dVNIocWARXXgk/view?usp=drivesdk"
+   }
+  ],
+  "questions": [
+   {
+    "q": "The concentration of one of the following parameters in a blood sample can be influenced by light:",
+    "options": [
+     "Creatinine",
+     "Glucose",
+     "Cholesterol",
+     "Bilirubin"
+    ],
+    "answers": [
+     3
+    ],
+    "notes": [
+     "Creatinine is stable in light. Its result depends on muscle mass and kidney function.",
+     "Glucose falls if the sample waits because blood cells keep using it, not because of light.",
+     "Cholesterol is not affected by light.",
+     "Light degrades bilirubin, which falsely lowers the result."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Bilirubin is broken down by light, so its tubes are protected from light rays, for example wrapped in foil, until the analysis.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/56.jpg",
+      "lec": "Preanalytical phase of biochemical analyses",
+      "n": 56
+     }
+    ]
+   },
+   {
+    "q": "Hemolysis of the blood sample can distort the concentration of the following parameters:",
+    "options": [
+     "Transaminases",
+     "Sodium",
+     "Potassium",
+     "Chlorine"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "Red cells contain transaminases, so hemolysis falsely raises them.",
+     "Sodium is mainly extracellular, so red cell lysis barely changes it.",
+     "Potassium is the main intracellular cation, so hemolysis falsely raises it. This is the classic error.",
+     "Chloride is mainly extracellular and is not the parameter hemolysis distorts."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Red cells hold far more potassium and transaminases, especially AST, than plasma. When they burst, these spill out and give falsely high results.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/59.jpg",
+      "lec": "Preanalytical phase of biochemical analyses",
+      "n": 59
+     }
+    ]
+   },
+   {
+    "q": "Physiological changes can occur during pregnancy:",
+    "options": [
+     "Accelerated metabolism",
+     "Increased blood iron concentration",
+     "Increased alkaline phosphatase activity",
+     "Intravascular hemolysis"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "Metabolism speeds up to meet the needs of mother and fetus.",
+     "Iron falls in pregnancy because the fetus uses it and the blood volume rises.",
+     "ALP rises in pregnancy, partly from the placenta.",
+     "Hemolysis is not a physiological change of pregnancy."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pregnancy speeds up metabolism and raises alkaline phosphatase, which also comes from the placenta. Iron and proteins fall, and hemolysis is not a normal feature.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/22.jpg",
+      "lec": "Preanalytical phase of biochemical analyses",
+      "n": 22
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/26.jpg",
+      "lec": "Preanalytical phase of biochemical analyses",
+      "n": 26
+     }
+    ]
+   },
+   {
+    "q": "Causes of hemolysis during blood collection include:",
+    "options": [
+     "Use of a syringe",
+     "A tourniquet placed 10 cm from the sampling point",
+     "Use of a vacuum collection system",
+     "A tourniquet that is too tight"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "notes": [
+     "Drawing through a syringe stresses the red cells and causes hemolysis.",
+     "7 to 10 cm above the site is the recommended position.",
+     "The vacuum system is the recommended collection method.",
+     "A tight tourniquet damages cells and is a cause of hemolysis."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A syringe and a tight tourniquet both damage red cells. The tourniquet should sit 7 to 10 cm above the site, not too tight, and a vacuum system is the recommended way to collect.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "lec": "Preanalytical phase of biochemical analyses",
+      "n": 58
+     }
+    ]
+   },
+   {
+    "q": "When transporting blood samples to the laboratory, it is recommended to:",
+    "options": [
+     "Expose the collection tubes to light",
+     "Avoid shaking them",
+     "Keep the tubes upright",
+     "Store the tubes at room temperature for as long as possible"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "Light degrades parameters like bilirubin, so tubes are protected from it.",
+     "Shaking damages red cells and causes hemolysis.",
+     "Upright tubes avoid spills and mixing of the clot with the serum.",
+     "Delays change the results. Analysis should follow within about 2 hours."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Tubes travel upright, gently, and protected from light. Analysis should follow quickly, otherwise samples are refrigerated.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/54.jpg",
+      "lec": "Preanalytical phase of biochemical analyses",
+      "n": 54
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "lec": "Preanalytical phase of biochemical analyses",
+      "n": 58
+     }
+    ]
+   },
+   {
+    "q": "Regarding thyroid-stimulating hormone, TSH:",
+    "options": [
+     "It is secreted by the hypothalamus",
+     "Its secretion is stimulated in cases of peripheral hyperthyroidism",
+     "Its structure includes a specific alpha peptide",
+     "It activates all stages of thyroid hormones synthesis"
+    ],
+    "answers": [
+     3
+    ],
+    "notes": [
+     "The hypothalamus secretes TRH. TSH comes from the anterior pituitary.",
+     "High thyroid hormones inhibit TSH by negative feedback, so it falls in peripheral hyperthyroidism.",
+     "The alpha chain is shared with LH, FSH and hCG. The beta chain is the specific one.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "TSH comes from the anterior pituitary under TRH from the hypothalamus. It activates every stage of thyroid hormone synthesis, from iodide uptake to release.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/18.jpg",
+      "lec": "Thyroid hormones",
+      "n": 18
+     }
+    ]
+   },
+   {
+    "q": "The amino acid at the basis of thyroid hormones synthesis is:",
+    "options": [
+     "Tyrosine",
+     "Thyronine",
+     "Thyroxine",
+     "Thyroglobulin"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "Thyronine is the coupled skeleton of two tyrosines, not the starting amino acid.",
+     "Thyroxine is T4, the product, not the precursor.",
+     "Thyroglobulin is the protein that carries the tyrosines, not an amino acid."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Thyroid hormones are iodinated tyrosine residues of thyroglobulin, coupled together.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/09.jpg",
+      "lec": "Thyroid hormones",
+      "n": 9
+     }
+    ]
+   },
+   {
+    "q": "The hormones secreted into the blood by the thyroid are as follows:",
+    "options": [
+     "Monoiodotyrosine, MIT",
+     "Diiodotyrosine, DIT",
+     "Triiodothyronine, T3",
+     "Tetraiodothyronine, T4"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "MIT is an intermediate that stays in the thyrocyte.",
+     "DIT is an intermediate that stays in the thyrocyte.",
+     "T3 is secreted, though most T3 is made in peripheral tissues from T4.",
+     "T4 is the main hormone secreted by the thyroid."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The thyroid releases T4 mostly and some T3. MIT and DIT are intermediates that stay inside the thyroid, where their iodine is recycled.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/10.jpg",
+      "lec": "Thyroid hormones",
+      "n": 10
+     },
+     {
+      "src": "files/slides/biochem-thyroid/12.jpg",
+      "lec": "Thyroid hormones",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "q": "Among the peripheral actions of thyroid hormones:",
+    "options": [
+     "Decreased heat production",
+     "Synergistic action with growth hormone",
+     "Increased lipolysis",
+     "Decreased nerve excitability"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "They increase heat production, which is why hyperthyroid patients are heat intolerant.",
+     "They act with GH on growth, which explains growth delay in hypothyroid children.",
+     "They raise lipolysis and the use of fat.",
+     "They increase nerve excitability, as in the tremor of hyperthyroidism."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Thyroid hormones raise metabolism and heat production, work with GH on growth, increase lipolysis and increase nerve excitability.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/23.jpg",
+      "lec": "Thyroid hormones",
+      "n": 23
+     },
+     {
+      "src": "files/slides/biochem-thyroid/24.jpg",
+      "lec": "Thyroid hormones",
+      "n": 24
+     }
+    ]
+   },
+   {
+    "q": "Hyperthyroidism associated with Graves' disease is due to the presence of autoantibodies:",
+    "options": [
+     "TSH receptor antibodies",
+     "Antithyroglobulin antibodies",
+     "Antithyroid microsomal antibodies",
+     "Antiperoxidase antibodies"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "These are seen in autoimmune thyroiditis, not the cause of Graves' hyperthyroidism.",
+     "Microsomal antibodies target peroxidase and point to Hashimoto thyroiditis.",
+     "Anti-TPO antibodies mark Hashimoto thyroiditis."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In Graves' disease, antibodies bind and stimulate the TSH receptor, so the thyroid makes hormone without TSH control.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/30.jpg",
+      "lec": "Thyroid hormones",
+      "n": 30
+     }
+    ]
+   },
+   {
+    "q": "Regarding steroid hormones synthesized by the body:",
+    "options": [
+     "Their precursor is pregnenolone",
+     "They are all derived from cholesterol",
+     "They are all secreted by the adrenal cortex",
+     "They are all sex hormones"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "Pregnenolone is the common precursor.",
+     "Cholesterol is the starting molecule of every steroid hormone.",
+     "The gonads and placenta also make steroids.",
+     "Cortisol and aldosterone are steroids but not sex hormones."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "All steroid hormones come from cholesterol, which is first converted to pregnenolone. They are made by the adrenal cortex, gonads and placenta, and include corticoids as well as sex hormones.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/19.jpg",
+      "lec": "Steroid hormones",
+      "n": 19
+     }
+    ]
+   },
+   {
+    "q": "The main steroidogenic tissues are:",
+    "options": [
+     "The liver",
+     "The placenta",
+     "The adrenal medulla",
+     "The ovaries"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "The liver metabolises steroids but does not secrete them as hormones.",
+     "The placenta makes progesterone and estrogens in pregnancy.",
+     "The medulla makes catecholamines, not steroids.",
+     "The ovaries make estrogens and progesterone."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Steroids are made in the adrenal cortex, the gonads and the placenta. The adrenal medulla makes catecholamines.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/36.jpg",
+      "lec": "Steroid hormones",
+      "n": 36
+     },
+     {
+      "src": "files/slides/biochem-steroids/39.jpg",
+      "lec": "Steroid hormones",
+      "n": 39
+     }
+    ]
+   },
+   {
+    "q": "Regarding cortisol:",
+    "options": [
+     "It is an adrenal medullary hormone",
+     "It is a mineralocorticoid",
+     "It is necessary for the development of hepatic glycogen function during fetal life",
+     "It is metabolized into cortisone in the liver"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "It comes from the adrenal cortex, zona fasciculata.",
+     "It is a glucocorticoid. Aldosterone is the mineralocorticoid.",
+     "Fetal cortisol develops the liver's glycogen function.",
+     "Cortisol is converted to inactive cortisone."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cortisol is a glucocorticoid from the adrenal cortex. In the fetus it lets the liver build its glycogen store, and it is converted to inactive cortisone.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/43.jpg",
+      "lec": "Steroid hormones",
+      "n": 43
+     }
+    ]
+   },
+   {
+    "q": "In women of reproductive age, between puberty and menopause:",
+    "options": [
+     "Estrogens are primarily synthesized by the ovaries",
+     "Progesterone levels increase during the first part of the menstrual cycle",
+     "Estrogens are primarily of the estrone type",
+     "The increase in luteinizing hormone is responsible for estrogen secretion"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "Progesterone rises in the luteal phase, after ovulation.",
+     "Estradiol dominates in active women. Estrone dominates after menopause.",
+     "FSH drives estrogen secretion. The LH surge triggers ovulation."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In the reproductive years the ovaries make most estrogen, mainly estradiol, under FSH. Progesterone rises in the second, luteal phase from the corpus luteum.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/36.jpg",
+      "lec": "Steroid hormones",
+      "n": 36
+     }
+    ]
+   },
+   {
+    "q": "The hypothalamic gonadotropin-releasing hormone, GnRH, is responsible for the secretion of the following pituitary hormones:",
+    "options": [
+     "GH, growth hormone",
+     "ACTH, adrenocorticotropic hormone",
+     "FSH, follicle-stimulating hormone",
+     "LH, luteinizing hormone"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "GH is stimulated by GHRH.",
+     "ACTH is stimulated by CRH.",
+     "FSH is a gonadotropin under GnRH.",
+     "LH is a gonadotropin under GnRH."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "GnRH stimulates the gonadotropins FSH and LH. GH is under GHRH and ACTH under CRH.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/51.jpg",
+      "lec": "Steroid hormones",
+      "n": 51
+     }
+    ]
+   },
+   {
+    "q": "Virilizing adrenal tumor is linked to a deficiency in the following enzyme:",
+    "options": [
+     "11 dehydrogenase",
+     "21 isomerase",
+     "21 hydroxylase",
+     "17,20 desmolase"
+    ],
+    "answers": [
+     2
+    ],
+    "notes": [
+     "Not the enzyme the course links to virilization.",
+     "Not a real steroid enzyme name.",
+     "",
+     "A desmolase block lowers androgens, the opposite of virilization."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In the course, 21-hydroxylase deficiency blocks cortisol and aldosterone, so precursors flow to androgens and cause virilization. Clinically this is congenital adrenal hyperplasia.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/28.jpg",
+      "lec": "Steroid hormones",
+      "n": 28
+     },
+     {
+      "src": "files/slides/biochem-steroids/63.jpg",
+      "lec": "Steroid hormones",
+      "n": 63
+     }
+    ]
+   },
+   {
+    "q": "The most abundantly secreted catecholamine in adults is:",
+    "options": [
+     "Noradrenaline",
+     "Adrenaline",
+     "Dopa",
+     "Dopamine"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "Noradrenaline is the minor fraction from the adult medulla, though it dominates in nerve endings.",
+     "",
+     "Dopa is a precursor, not a secreted hormone.",
+     "Dopamine is a precursor and neurotransmitter, a minor secretion."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Adrenaline makes up about 80% of the catecholamines secreted by the adult adrenal medulla.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "q": "Regarding catecholamines:",
+    "options": [
+     "These are hormones secreted by the adrenal cortex",
+     "Their precursor is cholesterol",
+     "They possess various receptors for their peripheral action",
+     "They play a fundamental role in immediate response to stress of any kind"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "They come from the adrenal medulla.",
+     "Their precursor is tyrosine. Cholesterol is the steroid precursor.",
+     "Alpha and beta receptors with different effects.",
+     "They drive the immediate stress response."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Catecholamines come from tyrosine in the adrenal medulla. They act through alpha and beta receptors and drive the immediate response to stress.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-adrenal-medulla/06.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 6
+     }
+    ]
+   },
+   {
+    "q": "Among the actions of catecholamines on the cardiovascular system:",
+    "options": [
+     "Positive chronotropic effect",
+     "Negative inotropic effect",
+     "Vasodilation in active territories, such as muscle",
+     "Vasodilation in inactive territories, such as skin"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "They raise the heart rate.",
+     "They strengthen contraction, a positive inotropic effect.",
+     "Beta-2 dilation sends blood to working muscle.",
+     "Skin vessels constrict, which is why stressed people look pale."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Catecholamines speed and strengthen the heart and send blood to working muscle, while constricting vessels in skin and gut.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/10.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 10
+     }
+    ]
+   },
+   {
+    "q": "Regarding neuroblastoma:",
+    "options": [
+     "It is a malignant tumor proliferation",
+     "Its most frequent location is the adrenal medulla",
+     "It is characterized by a significant production of adrenaline",
+     "Its diagnosis is based on measuring vanillylmandelic acid levels in urine"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "notes": [
+     "Unlike pheochromocytoma, which is benign in 90%.",
+     "The course splits it in thirds: adrenal medulla, abdominal sympathetic chain, thorax and neck.",
+     "It mainly produces dopamine and noradrenaline metabolites.",
+     "Urinary VMA and dopamine are measured on 24 hour urine."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Neuroblastoma is a malignant childhood tumor. In the course only a third sit in the adrenal medulla, it makes dopamine and noradrenaline metabolites, and urinary VMA and dopamine confirm it.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/17.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 17
+     },
+     {
+      "src": "files/slides/biochem-adrenal-medulla/19.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 19
+     }
+    ]
+   },
+   {
+    "q": "Following the postprandial entry of glucose into the pancreas, the following processes occur in the beta cells of the islets of Langerhans:",
+    "options": [
+     "Glycogenesis",
+     "Exocytosis of insulin granules",
+     "Binding of secreted insulin to its receptor on the beta cells",
+     "Inhibition of insulin gene transcription"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "Beta cells do not store glucose as glycogen as their response.",
+     "Exocytosis releases insulin.",
+     "An autocrine loop on the beta cell.",
+     "Glucose stimulates, not inhibits, insulin gene transcription."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Glucose entry raises ATP in the beta cell, which triggers exocytosis of insulin granules. Secreted insulin also binds receptors on the beta cell itself and stimulates its own gene.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/04.jpg",
+      "lec": "Insulin",
+      "n": 4
+     },
+     {
+      "src": "files/slides/biochem-insulin/08.jpg",
+      "lec": "Insulin",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "q": "Regarding insulin:",
+    "options": [
+     "It is a hypoglycemic hormone",
+     "It is secreted into the bloodstream along with C-peptide",
+     "It circulates in the blood as proinsulin",
+     "It plays a major role in the regulation of energy substrates"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "Trap question. Pr. Kamal marks this false: insulin is the only hypoglycemic hormone, and she counts any wording that puts it among hypoglycemic hormones as wrong. Physiologically it does lower blood glucose.",
+     "Cleaving proinsulin releases insulin and C-peptide in equal amounts.",
+     "Proinsulin is cleaved in the beta cell. Mature insulin circulates.",
+     "It steers glucose, fat and protein use and storage."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Insulin and C-peptide are released together when proinsulin is cleaved, and insulin directs the use and storage of glucose, fat and protein. The first option is a trap: Pr. Kamal marks it false because insulin is the only hypoglycemic hormone.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/03.jpg",
+      "lec": "Insulin",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-insulin/10.jpg",
+      "lec": "Insulin",
+      "n": 10
+     }
+    ]
+   },
+   {
+    "q": "In the periphery, insulin stimulates the following actions:",
+    "options": [
+     "Gluconeogenesis",
+     "Lipogenesis",
+     "Glycolysis",
+     "Glycogenolysis"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "Insulin inhibits gluconeogenesis.",
+     "It stimulates fat building.",
+     "It stimulates glucose breakdown for energy.",
+     "It inhibits glycogen breakdown and favours glycogen synthesis."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Insulin is the storage hormone: it drives glucose use and fat building and blocks glucose production.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/10.jpg",
+      "lec": "Insulin",
+      "n": 10
+     },
+     {
+      "src": "files/slides/biochem-insulin/13.jpg",
+      "lec": "Insulin",
+      "n": 13
+     }
+    ]
+   },
+   {
+    "q": "The following parameter is measured to monitor glycemic control in diabetic patients over the past three months:",
+    "options": [
+     "Fasting blood glucose",
+     "Glycated hemoglobin",
+     "Glycosuria",
+     "Ketonuria"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "It only shows glucose at one moment.",
+     "",
+     "Glucose in urine appears only above the renal threshold and is not a 3 month marker.",
+     "Ketones in urine show ketosis, not long-term control."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "HbA1c reflects average glucose over the red cell lifespan, about 3 months.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/14.jpg",
+      "lec": "Insulin",
+      "n": 14
+     }
+    ]
+   },
+   {
+    "q": "Regarding troponins:",
+    "options": [
+     "They are structural proteins of the contractile system of myocytes",
+     "They can be detected in the blood by a highly sensitive assay, as early as two hours after the onset of pain related to myocardial infarction",
+     "They never increase in the blood, except in acute coronary syndrome",
+     "They are markers of chronic heart failure"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "Troponin complex of the cardiac myocyte.",
+     "The hypersensitive assay is positive from about the 2nd hour.",
+     "Myocarditis, pulmonary embolism or kidney failure can also raise them.",
+     "Chronic heart failure is assessed with BNP and NT-proBNP."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Troponins belong to the contractile apparatus and leak when myocytes die. The hypersensitive assay picks them up from about 2 hours after pain. Other heart injuries also raise them, and chronic heart failure is followed with BNP.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/07.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 7
+     },
+     {
+      "src": "files/slides/biochem-cardiac/08.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "q": "Which one of the following markers can be used to assess cardiovascular risk?",
+    "options": [
+     "Creatine kinase MB, CK-MB",
+     "Ultrasensitive C-reactive protein, CRPus",
+     "Troponins",
+     "B-type natriuretic peptide, BNP"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "CK-MB marks myocardial necrosis.",
+     "",
+     "Troponins mark myocardial necrosis.",
+     "BNP marks heart failure."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Ultrasensitive CRP measures low-grade inflammation in the vessel wall and is used to estimate cardiovascular risk. The others show heart damage or overload already present.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/04.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 4
+     },
+     {
+      "src": "files/slides/biochem-cardiac/12.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "q": "The parameters useful for the biological diagnosis of chronic heart failure are:",
+    "options": [
+     "Ultrasensitive C-reactive protein, hsCRP",
+     "B-type natriuretic peptide, BNP",
+     "N-terminal fraction of B-type natriuretic peptide, NT-proBNP",
+     "Lactate dehydrogenase, LDH"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "hsCRP is a cardiovascular risk marker.",
+     "Released by stretched ventricles.",
+     "Released with BNP, longer half-life.",
+     "LDH is an old, non-specific necrosis marker."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Stretched ventricles secrete BNP and NT-proBNP, so both rise in heart failure.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/09.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 9
+     }
+    ]
+   },
+   {
+    "q": "The most sensitive and specific marker for the diagnosis of acute coronary syndrome is:",
+    "options": [
+     "Aspartate aminotransferase, AST",
+     "Hypersensitive troponin",
+     "B-type natriuretic peptide, BNP",
+     "High-sensitivity C-reactive protein, hsCRP"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "AST is found in liver and muscle, so it is not specific.",
+     "",
+     "BNP marks heart failure.",
+     "hsCRP marks risk, not an acute event."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Hypersensitive troponin is the reference marker of myocardial necrosis, the most sensitive and specific.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/07.jpg",
+      "lec": "Cardiac biochemical exploration",
+      "n": 7
+     }
+    ]
+   },
+   {
+    "q": "Among the liver's functions:",
+    "options": [
+     "Basal metabolism of energy molecules",
+     "Main site of fat storage",
+     "Detoxification of the body",
+     "Insulin secretion"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "Glucose, fat and protein metabolism.",
+     "Fat is stored mainly in adipose tissue.",
+     "Alcohol, drugs, ammonia and bilirubin.",
+     "Insulin comes from pancreatic beta cells."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The liver handles carbohydrate, fat and protein metabolism and clears toxins such as ammonia, alcohol and drugs.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/10.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 10
+     },
+     {
+      "src": "files/slides/biochem-hepatic/12.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "q": "Regarding alanine aminotransferase, ALT:",
+    "options": [
+     "It is less specific to the liver than aspartate aminotransferase, AST",
+     "Its blood concentration allows for the assessment of the degree of liver cell lysis",
+     "Its concentration measured in the blood sample may be falsely decreased in cases of hemolysis",
+     "It is the most frequently used indicator for assessing liver damage"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "ALT is more liver-specific. AST is also in heart and muscle.",
+     "It reflects cytolysis.",
+     "Hemolysis falsely raises transaminases.",
+     "The main marker of liver damage."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "ALT is mostly in the liver, so it is more specific than AST, and its level tracks hepatocyte lysis. Hemolysis releases transaminases and would raise, not lower, the result.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/20.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 20
+     }
+    ]
+   },
+   {
+    "q": "The concentration of alkaline phosphatase, ALP, is physiologically higher in the blood under the following circumstances:",
+    "options": [
+     "In adults, higher than in children",
+     "In women outside pregnancy, higher than in men",
+     "During growth",
+     "During pregnancy"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "Children are higher because of bone growth.",
+     "Not a physiological rule outside pregnancy.",
+     "Bone growth raises it.",
+     "The placenta adds ALP."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Bone growth releases bone ALP, so children have higher levels, and the placenta adds ALP in pregnancy.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/31.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 31
+     }
+    ]
+   },
+   {
+    "q": "Among the roles of bile in digestion:",
+    "options": [
+     "Promoting lipid absorption",
+     "Promoting carbohydrate absorption",
+     "Promoting protein absorption",
+     "Neutralizing gastric chyme"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "notes": [
+     "Bile salts emulsify fats.",
+     "Carbohydrates rely on amylases, not bile.",
+     "Proteins rely on proteases, not bile.",
+     "Bicarbonate neutralises acid chyme."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Bile salts emulsify fat so it can be absorbed, and bile bicarbonate helps neutralise the acid chyme from the stomach.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/15.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 15
+     },
+     {
+      "src": "files/slides/biochem-hepatic/16.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 16
+     }
+    ]
+   },
+   {
+    "q": "Cholestasis syndrome is characterized by elevated blood levels of the following parameters:",
+    "options": [
+     "Fat-soluble vitamins A, D, E and K",
+     "Alkaline phosphatase",
+     "Gamma-glutamyl transferase",
+     "Unconjugated bilirubin"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "Fat-soluble vitamins fall because fat absorption is impaired.",
+     "A cholestasis marker.",
+     "A cholestasis marker.",
+     "Conjugated bilirubin rises in cholestasis."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "When bile cannot flow, ALP, GGT and conjugated bilirubin rise. Fat absorption drops, so fat-soluble vitamins fall.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/34.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 34
+     }
+    ]
+   },
+   {
+    "q": "Regarding ammonium, NH4+, circulating in the blood:",
+    "options": [
+     "It originates from carbohydrate metabolism, such as glucose",
+     "It can be toxic to the body",
+     "It is metabolized by the liver",
+     "Its level decreases in cases of hepatocellular insufficiency"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "It comes from amino acid catabolism.",
+     "Toxic to the brain, as in hepatic encephalopathy.",
+     "The urea cycle.",
+     "It rises in liver failure."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Ammonium comes from amino acid breakdown. It is neurotoxic and the liver turns it into urea, so it rises when the liver fails.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/40.jpg",
+      "lec": "Hepatic biochemical exploration",
+      "n": 40
+     }
+    ]
+   },
+   {
+    "q": "Regarding creatinine in the body:",
+    "options": [
+     "It is a metabolic waste product",
+     "Its level varies depending on the individual's muscle mass",
+     "Its level does not vary with age, adult or child",
+     "Its level does not vary according to gender, man or woman"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "From muscle creatine.",
+     "More muscle means more creatinine.",
+     "Children have lower values.",
+     "Men usually have higher values."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Creatinine is a waste product of muscle creatine, so it depends on muscle mass, which changes with age and sex.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/05.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 5
+     },
+     {
+      "src": "files/slides/biochem-renal/19.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 19
+     }
+    ]
+   },
+   {
+    "q": "Regarding uric acid:",
+    "options": [
+     "It is the final metabolite of purine bases",
+     "Its blood concentration decreases in cases of kidney failure",
+     "Fasting is not required for its measurement",
+     "A purine-free diet is required for its measurement for the three days preceding the blood sample"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "notes": [
+     "End product of purines.",
+     "It rises in kidney failure.",
+     "Fasting is required.",
+     "Three days without purine-rich food."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Uric acid is the end product of purine breakdown, cleared by the kidney. It rises in kidney failure and the course asks for fasting and a purine-free diet for 3 days before the test.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/08.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "q": "Regarding creatinine clearance:",
+    "options": [
+     "It represents the volume of plasma cleared of half its creatinine per unit of time",
+     "It assesses the tubular function of the nephron",
+     "Its measurement can vary depending on the patient's weight",
+     "It allows for the assessment of the degree of chronic renal failure"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "Fully cleared, not half.",
+     "It reflects glomerular filtration.",
+     "Weight enters the estimate.",
+     "Used to stage chronic kidney disease."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Clearance is the plasma volume fully cleared of creatinine per minute. It estimates glomerular filtration, depends on weight in formulas like Cockcroft, and stages chronic kidney failure.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/21.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 21
+     }
+    ]
+   },
+   {
+    "q": "The biological parameters that may be disrupted in chronic kidney disease are:",
+    "options": [
+     "Iron",
+     "Blood glucose",
+     "Creatinine",
+     "Urea"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "Not a direct marker of kidney function in this question.",
+     "Not a kidney marker.",
+     "Rises as filtration falls.",
+     "Rises as filtration falls."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Failing kidneys retain creatinine and urea, the basic markers of kidney failure.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/05.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 5
+     }
+    ]
+   },
+   {
+    "q": "Regarding microalbuminuria:",
+    "options": [
+     "It corresponds to the measurement of a low concentration of albumin in the urine",
+     "It corresponds to 24-hour proteinuria",
+     "It is a predictive marker of the development of nephropathy in diabetics",
+     "It represents a sign of renal tubular damage"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "Between normal and frank proteinuria.",
+     "24 hour proteinuria measures all proteins.",
+     "Early sign of diabetic nephropathy.",
+     "It reflects glomerular, not tubular, damage."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Microalbuminuria is a small amount of albumin in urine, between normal and frank proteinuria. It is an early sign of diabetic glomerular damage.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/02.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 2
+     },
+     {
+      "src": "files/slides/biochem-renal/14.jpg",
+      "lec": "Renal biochemical exploration",
+      "n": 14
+     }
+    ]
+   },
+   {
+    "q": "Regarding calcium:",
+    "options": [
+     "The recommended daily intake for adults is 800 to 1000 mg per day",
+     "The daily requirement increases during pregnancy",
+     "Its absorption occurs primarily in the jejunum",
+     "Its blood fraction represents the largest fraction of calcium distributed in the body"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "The fetal skeleton needs calcium.",
+     "Mainly in the duodenum.",
+     "About 99% is in bone. Blood holds a tiny fraction."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Adults need 800 to 1000 mg a day, more in pregnancy. It is absorbed mainly in the duodenum and almost all body calcium is in bone.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/05.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 5
+     }
+    ]
+   },
+   {
+    "q": "Serum calcium is distributed as follows:",
+    "options": [
+     "Half diffuses through the glomerulus",
+     "The other half is bound to plasma proteins",
+     "Diffusible calcium consists of calcium bound to albumin",
+     "Non-diffusible calcium is that which is fixed in bone tissue"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "Ionised and complexed calcium.",
+     "Mainly albumin.",
+     "Albumin-bound calcium is non-diffusible.",
+     "Non-diffusible means protein-bound in serum, not bone."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "About half of serum calcium is diffusible, ionised or complexed, and filtered. The other half is bound to proteins, mostly albumin, and is not filtered.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/06.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 6
+     }
+    ]
+   },
+   {
+    "q": "Phosphorus is primarily located in one of the following compartments:",
+    "options": [
+     "Intracellular",
+     "Interstitial",
+     "Plasma",
+     "Bone"
+    ],
+    "answers": [
+     3
+    ],
+    "notes": [
+     "Second largest pool, much smaller.",
+     "A small fraction.",
+     "A small fraction.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "About 85% of the body's phosphorus is in bone as hydroxyapatite.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/11.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 11
+     }
+    ]
+   },
+   {
+    "q": "What is the action of parathyroid hormone?",
+    "options": [
+     "Increased blood calcium levels",
+     "Increased blood phosphate levels",
+     "Decreased renal reabsorption of calcium",
+     "Decreased intestinal absorption of calcium"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "PTH lowers phosphate by renal loss.",
+     "It increases renal calcium reabsorption.",
+     "It increases gut absorption through calcitriol."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "PTH raises calcium: it releases it from bone, increases renal reabsorption and boosts calcitriol for gut absorption. It makes the kidney lose phosphate.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/15.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 15
+     },
+     {
+      "src": "files/slides/biochem-calcium/16.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 16
+     }
+    ]
+   },
+   {
+    "q": "The organs where vitamin D3, cholecalciferol, is hydroxylated to its active form are:",
+    "options": [
+     "The liver",
+     "The kidneys",
+     "The digestive tract",
+     "The bones"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "25-hydroxylation.",
+     "1-alpha-hydroxylation.",
+     "Absorbs vitamin D, does not activate it.",
+     "A target, not an activation site."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Vitamin D3 is hydroxylated in the liver at position 25, then in the kidney at position 1 to give active calcitriol.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/18.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 18
+     }
+    ]
+   },
+   {
+    "q": "Regarding calcitonin:",
+    "options": [
+     "It is a hormone synthesized by the thyroid gland",
+     "Its role is to increase blood calcium levels",
+     "Its role is to decrease blood phosphorus levels",
+     "It acts by increasing renal reabsorption of calcium"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "Parafollicular C cells.",
+     "It lowers calcium.",
+     "It lowers phosphate.",
+     "It increases renal calcium loss."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Calcitonin comes from the thyroid C cells. It lowers calcium and phosphate in blood, mainly by slowing bone resorption.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/17.jpg",
+      "lec": "Calcium-phosphate balance",
+      "n": 17
+     }
+    ]
+   },
+   {
+    "q": "Regarding the percentage of water in the body relative to body weight:",
+    "options": [
+     "It represents approximately 30% in a 70-kilogram man",
+     "It is higher in infants than in adults",
+     "It is higher in the elderly than in young adults",
+     "It is higher in women than in men"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "About 60%.",
+     "Infants reach about 75%.",
+     "It falls with age.",
+     "Women have more fat, which holds little water."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Water is about 60% of an adult man's weight, more in infants and less in the elderly and in women, who have more fat.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/04.jpg",
+      "lec": "Hydro-electrolytic balance",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "q": "Regarding electrolytes in the body's fluid compartments:",
+    "options": [
+     "Their movement between compartments is linked to the movement of water",
+     "They can exert osmotic pressure",
+     "They can exert oncotic pressure",
+     "They can exert hydrostatic pressure"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "Water follows osmotically active ions.",
+     "",
+     "Oncotic pressure is protein pressure.",
+     "Hydrostatic pressure is a fluid pressure."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Electrolytes create osmotic pressure and water follows them. Oncotic pressure comes from proteins, and hydrostatic pressure from fluid volume and the heart.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/15.jpg",
+      "lec": "Hydro-electrolytic balance",
+      "n": 15
+     },
+     {
+      "src": "files/slides/biochem-water/20.jpg",
+      "lec": "Hydro-electrolytic balance",
+      "n": 20
+     }
+    ]
+   },
+   {
+    "q": "Regarding the ionic composition of the intracellular environment:",
+    "options": [
+     "It is rich in sodium compared to the extracellular environment",
+     "It is rich in chloride compared to the extracellular environment",
+     "It is rich in potassium compared to the extracellular environment",
+     "Potassium is the most abundant intracellular cation"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "Sodium is extracellular.",
+     "Chloride is extracellular.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The cell is rich in potassium and poor in sodium and chloride, kept that way by the Na/K pump.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/10.jpg",
+      "lec": "Hydro-electrolytic balance",
+      "n": 10
+     }
+    ]
+   },
+   {
+    "q": "Regarding plasma osmolarity:",
+    "options": [
+     "It corresponds to the number of osmotically active particles per unit volume of plasma",
+     "Sodium level is a good indicator of osmolarity",
+     "Creatinine measurement is necessary for its calculation",
+     "A hypertonic solution has a lower osmolality than plasma"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "Sodium is the main contributor.",
+     "The formula uses glucose and urea, not creatinine.",
+     "A hypertonic solution has a higher osmolality."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Osmolarity counts the active particles per litre of plasma. Sodium dominates it, and the formula uses sodium, glucose and urea.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/28.jpg",
+      "lec": "Hydro-electrolytic balance",
+      "n": 28
+     }
+    ]
+   },
+   {
+    "q": "Regarding sodium:",
+    "options": [
+     "It helps maintain intracellular osmotic pressure",
+     "It contributes to fluid balance",
+     "Hyponatremia can primarily result from water loss, dehydration",
+     "Its blood concentration depends on the body's hydration status"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "It sets extracellular osmotic pressure.",
+     "",
+     "Water loss raises sodium.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Sodium sets extracellular osmolarity and fluid balance, and its level reflects hydration. Hyponatremia usually means too much water, while water loss raises sodium.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/20.jpg",
+      "lec": "Hydro-electrolytic balance",
+      "n": 20
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biochem-midterm-2627",
+  "subject": "biochem",
+  "title": "Clinical biochemistry midterm, 2026-2027",
+  "year": "2026-2027",
+  "note": "This year's midterm with the official answers. 20 questions: pre-analytical phase, thyroid, steroids, adrenal medulla and insulin.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1_igJ91W559lkIjx6VPgJQwMjqSd5IFiW/view?usp=drivesdk"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Among the causes of hemolysis of the biological sample:",
+    "options": [
+     "Taking a venous blood sample using a syringe",
+     "Very short tourniquet application time",
+     "Blood sampling from a small vein",
+     "Delivery of the blood sample to the laboratory one hour after collection"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "Suction through a syringe damages red cells.",
+     "The tourniquet should be released within about a minute, so a short time is good practice.",
+     "A small vein forces blood through a narrow path and breaks cells.",
+     "Within the delay allowed before analysis."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A syringe and a small vein both force red cells through a narrow opening under suction, which breaks them. A short tourniquet is what is recommended, and one hour is within the delay allowed before analysis.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "lec": "Preanalytical phase of biochemical analyses",
+      "n": 58
+     }
+    ]
+   },
+   {
+    "q": "Sampling material:",
+    "options": [
+     "Is represented by multiple use containers",
+     "Its use requires compliance with the conditions and limits of use",
+     "Must have CE marking",
+     "Must meet the requirements of ISO 9001"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "Collection material is single use.",
+     "Follow the maker's conditions and expiry.",
+     "CE marking certifies medical devices.",
+     "ISO 9001 is a general quality standard, not the requirement for sampling material."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Collection material is single use, must carry the CE marking and must be used within the conditions and limits set by the maker.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/38.jpg",
+      "lec": "Preanalytical phase of biochemical analyses",
+      "n": 38
+     }
+    ]
+   },
+   {
+    "q": "Concerning precautions for transport and storage of biological samples:",
+    "options": [
+     "Tubes must be transported in an upright position",
+     "The time between biological sampling and analysis must not exceed 24 hours",
+     "Biological collection tubes should not be exposed to heat",
+     "It is recommended to leave the collection tubes well exposed to daylight"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "Avoids spills and mixing.",
+     "The usual limit is about 2 hours, not 24.",
+     "Heat degrades analytes.",
+     "Light degrades bilirubin, so tubes are protected."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Tubes travel upright, away from heat and light, and reach the analysis within about 2 hours or are refrigerated.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/54.jpg",
+      "lec": "Preanalytical phase of biochemical analyses",
+      "n": 54
+     }
+    ]
+   },
+   {
+    "q": "The concentration of the following parameters physiologically decreases during pregnancy:",
+    "options": [
+     "Alkaline phosphatase",
+     "Glucose",
+     "Iron",
+     "Proteins"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "ALP rises, partly from the placenta.",
+     "Not the decrease the course lists here.",
+     "The fetus takes iron and the plasma volume rises.",
+     "Dilution by the larger plasma volume."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In pregnancy iron and serum proteins fall, from fetal use and blood dilution, while alkaline phosphatase rises.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-preanalytical/22.jpg",
+      "lec": "Preanalytical phase of biochemical analyses",
+      "n": 22
+     },
+     {
+      "src": "files/slides/biochem-preanalytical/27.jpg",
+      "lec": "Preanalytical phase of biochemical analyses",
+      "n": 27
+     }
+    ]
+   },
+   {
+    "q": "The steps in the biosynthesis of thyroid hormones, by the thyroid, include:",
+    "options": [
+     "Capture of iodides by passive transport",
+     "The formation and storage of thyroglobulin",
+     "Iodination of thyroglobulin by thyroperoxidase",
+     "Oxidation of iodides by deiodase"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "Iodide uptake is active, by the sodium iodide symporter.",
+     "Thyroglobulin is stored in the colloid.",
+     "TPO does the iodination.",
+     "TPO oxidises iodide. Deiodinases remove iodine in peripheral tissues."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The thyrocyte captures iodide by active transport, makes thyroglobulin and stores it in the colloid, and thyroperoxidase oxidises iodide and iodinates the tyrosines.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/09.jpg",
+      "lec": "Thyroid hormones",
+      "n": 9
+     },
+     {
+      "src": "files/slides/biochem-thyroid/10.jpg",
+      "lec": "Thyroid hormones",
+      "n": 10
+     }
+    ]
+   },
+   {
+    "q": "Thyroglobulin:",
+    "options": [
+     "Is a protein synthesized by the liver",
+     "Is stored in the center of the thyroid follicle",
+     "Binds to thyroid hormones via lysosomal enzymes",
+     "Is iodinated by 21-hydroxylase"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "It is made by the thyrocyte.",
+     "",
+     "Lysosomal enzymes release the hormones from it.",
+     "Thyroperoxidase iodinates it. 21-hydroxylase is a steroid enzyme."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Thyroglobulin is made by the thyrocyte and stored in the colloid at the centre of the follicle. Lysosomes later cut the hormones free from it.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/05.jpg",
+      "lec": "Thyroid hormones",
+      "n": 5
+     },
+     {
+      "src": "files/slides/biochem-thyroid/08.jpg",
+      "lec": "Thyroid hormones",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "q": "Concerning triiodothyronine, T3:",
+    "options": [
+     "It is the main hormone secreted by thyreocytes into the blood",
+     "Most T3 is produced in peripheral tissues",
+     "T4 is more active than T3 in peripheral tissues",
+     "T3 can bind to intranuclear receptors"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "T4 is the main secreted hormone.",
+     "Deiodinase converts T4 to T3.",
+     "T3 is about 10 times more active than T4.",
+     "Nuclear receptors control gene expression."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The thyroid mainly secretes T4. Most T3 is made from T4 in peripheral cells by deiodinase, it is about 10 times more active, and acts on nuclear receptors.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/16.jpg",
+      "lec": "Thyroid hormones",
+      "n": 16
+     }
+    ]
+   },
+   {
+    "q": "The antibodies present in Graves' disease are:",
+    "options": [
+     "Anti-thyroperoxidase antibodies",
+     "Anti-TSH receptor antibodies",
+     "Anti-thyroglobulin antibodies",
+     "Anti-thyroid microsome antibodies"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "Anti-TPO marks Hashimoto thyroiditis.",
+     "",
+     "Seen in autoimmune thyroiditis.",
+     "Microsomal antibodies target TPO, as in Hashimoto."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Graves' antibodies stimulate the TSH receptor and drive hormone production.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/30.jpg",
+      "lec": "Thyroid hormones",
+      "n": 30
+     }
+    ]
+   },
+   {
+    "q": "Regarding steroid hormones:",
+    "options": [
+     "They derive from the metabolism of triglycerides",
+     "The placenta is the main estrogen-producing organ during the first trimester of pregnancy",
+     "They are synthesized by cells of the adrenal medulla",
+     "Estrogen synthesis derives from androgens"
+    ],
+    "answers": [
+     3
+    ],
+    "notes": [
+     "They come from cholesterol.",
+     "The corpus luteum leads early on. The placenta takes over later.",
+     "The medulla makes catecholamines.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Steroids come from cholesterol in the adrenal cortex, gonads and placenta. Estrogens are made from androgens by aromatase.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/19.jpg",
+      "lec": "Steroid hormones",
+      "n": 19
+     },
+     {
+      "src": "files/slides/biochem-steroids/36.jpg",
+      "lec": "Steroid hormones",
+      "n": 36
+     }
+    ]
+   },
+   {
+    "q": "The 21-hydroxylase deficiency manifests itself by:",
+    "options": [
+     "An increase in cortisol and aldosteronemia",
+     "An adrenal tumor",
+     "Ambiguity of the external genitalia in little girls",
+     "Dehydration sensitive to rehydration therapy"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "Both fall because the enzyme is needed for them.",
+     "The course's term for the adrenal enlargement.",
+     "Excess androgens virilize girls.",
+     "The slides describe dehydration attacks refractory to rehydration therapy, so sensitive is wrong."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The block lowers cortisol and aldosterone and diverts precursors to androgens, which virilize girls. The course calls it a virilising adrenal tumour, clinically congenital adrenal hyperplasia, with dehydration attacks refractory to rehydration therapy.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/28.jpg",
+      "lec": "Steroid hormones",
+      "n": 28
+     },
+     {
+      "src": "files/slides/biochem-steroids/29.jpg",
+      "lec": "Steroid hormones",
+      "n": 29
+     }
+    ]
+   },
+   {
+    "q": "Estradiol, E2:",
+    "options": [
+     "Is produced from testosterone",
+     "Protects the bone against osteoporosis",
+     "Is the predominant estrogen during menopause",
+     "Is the estrogen formed by the fetoplacental unit"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "By aromatase.",
+     "Its loss after menopause causes osteoporosis.",
+     "Estrone, E1, dominates after menopause.",
+     "Estriol, E3, comes from the fetoplacental unit."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Aromatase turns testosterone into estradiol. Estradiol protects bone. Estrone dominates after menopause and estriol is the fetoplacental estrogen.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/36.jpg",
+      "lec": "Steroid hormones",
+      "n": 36
+     }
+    ]
+   },
+   {
+    "q": "Cortisol:",
+    "options": [
+     "Is a hormone of the adrenal medulla",
+     "Allows the development of fetal hepatic glycogenic function",
+     "Is obligatory for the formation of pulmonary surfactant in the fetus",
+     "Cortisone is secreted by the adrenal cortex"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "Adrenal cortex.",
+     "Fetal liver glycogen.",
+     "Fetal lung maturation.",
+     "Cortisone comes from cortisol breakdown."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Fetal cortisol develops the liver's glycogen store and is needed for lung surfactant, which is why steroids are given before preterm birth. Cortisone is a product of cortisol metabolism, not a secretion.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/43.jpg",
+      "lec": "Steroid hormones",
+      "n": 43
+     }
+    ]
+   },
+   {
+    "q": "Catecholamines:",
+    "options": [
+     "Are hormones secreted by the adrenal medulla",
+     "Their precursor is cholesterol",
+     "Noradrenaline is the hormone most abundantly secreted by the adrenal medulla",
+     "Have an important role in the immediate response to aggressions such as stress"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "notes": [
+     "",
+     "Tyrosine is their precursor.",
+     "Adrenaline is about 80%.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Catecholamines come from tyrosine in the adrenal medulla, mostly as adrenaline, about 80%, and drive the immediate stress response.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "q": "The stimuli for catecholamine secretion are:",
+    "options": [
+     "High blood pressure",
+     "Hypercapnia",
+     "Hyperglycemia",
+     "Pain"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "Low blood pressure stimulates them.",
+     "Sensed by the carotid chemoreceptors.",
+     "Hypoglycemia stimulates them.",
+     "Pain, emotion and stress stimulate them."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Catecholamines are released by threats: hypoxia, hypercapnia, low blood pressure, hypoglycemia, hypothermia, pain, emotion and exercise.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/06.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 6
+     }
+    ]
+   },
+   {
+    "q": "Stimulation of beta2 catecholamine receptors results in organs and tissues:",
+    "options": [
+     "Contraction of the smooth muscle of the uterus",
+     "Bronchodilation",
+     "A relaxation of the bladder wall",
+     "Relaxation of the urethral sphincter"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "Beta-2 relaxes the uterus, the basis of tocolysis.",
+     "Relaxed bronchial smooth muscle.",
+     "The detrusor relaxes.",
+     "The sphincter contracts through alpha-1."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Beta-2 receptors relax smooth muscle: bronchi, uterus and the bladder wall. Sphincters contract through alpha-1.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/11.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 11
+     }
+    ]
+   },
+   {
+    "q": "Neuroblastoma:",
+    "options": [
+     "Is a malignant tumor proliferation",
+     "Its location predominates in the adrenal medulla",
+     "Is characterized by a significant production of adrenaline",
+     "Its incidence predominates in adults"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "Only a third, the rest along the sympathetic chain.",
+     "Dopamine and noradrenaline metabolites.",
+     "A childhood tumour."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Neuroblastoma is a malignant tumour of children. In the course only a third arise in the adrenal medulla, and it secretes dopamine and noradrenaline metabolites such as VMA.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/17.jpg",
+      "lec": "Adrenal medulla hormones",
+      "n": 17
+     }
+    ]
+   },
+   {
+    "q": "Insulin:",
+    "options": [
+     "Is a vital hormone",
+     "Belongs to the group of hypoglycemic hormones in the body",
+     "Is secreted by the alpha cells of the pancreas",
+     "Is secreted by pancreatic cells concurrently with C-peptide"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "notes": [
+     "Life depends on it.",
+     "It is the only hypoglycemic hormone.",
+     "Alpha cells make glucagon.",
+     "Equal amounts from proinsulin."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Insulin is vital and is the only hypoglycemic hormone, so there is no group of them. Beta cells release it with C-peptide.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/07.jpg",
+      "lec": "Insulin",
+      "n": 7
+     },
+     {
+      "src": "files/slides/biochem-insulin/10.jpg",
+      "lec": "Insulin",
+      "n": 10
+     }
+    ]
+   },
+   {
+    "q": "Insulin activates:",
+    "options": [
+     "The entry of fatty acids into the adipocyte",
+     "Glucose efflux from the adipocyte",
+     "Lipolysis in adipocytes",
+     "The biosynthesis of triglycerides"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "notes": [
+     "Lipoprotein lipase activity.",
+     "It brings glucose in through GLUT4.",
+     "Insulin inhibits lipolysis.",
+     "Storage as fat."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In fat tissue insulin promotes storage: it brings fatty acids and glucose in and builds triglycerides, while blocking lipolysis.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/11.jpg",
+      "lec": "Insulin",
+      "n": 11
+     }
+    ]
+   },
+   {
+    "q": "C-peptide:",
+    "options": [
+     "Is pre-bound to insulin before its secretion",
+     "Is not secreted by the pancreatic cell",
+     "Is secreted by the alpha cells of the pancreas",
+     "Is a protein secreted by the liver"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "Part of proinsulin.",
+     "Released with insulin.",
+     "Beta cells.",
+     "Not a liver protein."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "C-peptide links the A and B chains in proinsulin. It is cut off in the beta cell and released with insulin, which makes it a marker of insulin production.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/07.jpg",
+      "lec": "Insulin",
+      "n": 7
+     }
+    ]
+   },
+   {
+    "q": "The consequence of the entry of glucose into the beta-pancreatic cell, in the postprandial period is:",
+    "options": [
+     "Exocytosis of insulin granules",
+     "Inhibition of insulin secretion",
+     "Binding of secreted insulin to the pancreatic beta cell receptor",
+     "Inhibition of insulin gene transcription"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "",
+     "Glucose stimulates secretion.",
+     "Autocrine loop.",
+     "Transcription is stimulated."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Glucose raises ATP in the beta cell and triggers exocytosis. Secreted insulin also acts back on beta cell receptors and stimulates its own gene.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/08.jpg",
+      "lec": "Insulin",
+      "n": 8
+     }
+    ]
    }
   ]
  },
@@ -20242,18 +28694,19 @@ SINA.papers = [
      "Inhibition of renin release by the kidney"
     ],
     "answers": [
+     0,
      1,
      2
     ],
     "notes": [
-     "Mydriasis comes from alpha-1 receptors on the dilator muscle of the iris; the slide gives it to beta-2.",
+     "Slide 11: in the eye, action on beta-2 is responsible for mydriasis. Textbooks give it to alpha-1.",
      "",
      "",
      "Catecholamines stimulate renin secretion by the kidney; the lecture lists it among the beta-2 actions."
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Beta-2 stimulation relaxes smooth muscle: it dilates the bronchi and relaxes the uterus. Mydriasis is an alpha-1 effect, the contraction of the dilator muscle of the iris, so it is not a beta-2 action. The slide gives the eye's mydriasis to beta-2 and the answer recalled from this paper ticked it, so the lecture's version is the one this exam is likely to mark. Catecholamines stimulate renin release, which makes the inhibition line false; the slide lists renin under beta-2, though it is mainly a beta-1 effect.",
+    "why": "Beta-2 stimulation relaxes smooth muscle: it dilates the bronchi and relaxes the uterus. Slide 11 also makes beta-2 responsible for mydriasis, and the answer recalled from this paper ticked it. Textbooks give mydriasis to alpha-1 receptors on the dilator muscle of the iris; here the lecture's answer is kept. Catecholamines stimulate renin release, which makes the inhibition line false; the slide lists renin under beta-2, though it is mainly a beta-1 effect.",
     "slides": [
      {
       "src": "files/slides/biochem-adrenal-medulla/08.jpg",
@@ -20710,7 +29163,7 @@ SINA.papers = [
     "options": [
      "Keep collection tubes upright",
      "Shake samples hard",
-     "hard",
+     "Shaken hard",
      "Avoid exposing biological samples to light"
     ],
     "answers": [
@@ -20720,7 +29173,7 @@ SINA.papers = [
     "notes": [
      "",
      "Shaking damages the sample (haemolysis); tubes travel upright and gently.",
-     "The limit is 2 hours between sampling and analysis, then the samples go in the refrigerator at 4 to 8 C.",
+     "Shaking breaks red cells and causes hemolysis, so tubes travel gently.",
      ""
     ],
     "multi": true,
@@ -23051,6 +31504,19 @@ SINA.papers = SINA.papers.concat([
   ]
  },
  {
+  "id": "y1-histo-embryo-midterm",
+  "subject": "histo1",
+  "title": "Histology and embryology midterm, with answers",
+  "year": "Midterm",
+  "note": "16 MCQs with slide images, answers highlighted: gut layers, capillaries, lymph node, bone marrow, podocytes, thyroid C cells, Leydig cells, pituitary, tongue papillae, then lung maturity, spina bifida, AMH, kidney, ductus arteriosus, posterior pituitary, ureter.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1mWOgLOdgSTyXBlOv3xMQV3tsTc7PC3wA/view?usp=drivesdk"
+   }
+  ]
+ },
+ {
   "id": "y1-histo-embryo-sets",
   "subject": "histo1",
   "title": "Histology and embryology practice MCQs, sets 1 to 5",
@@ -23634,6 +32100,19 @@ SINA.papers = SINA.papers.concat([
    {
     "label": "Open the paper (PDF)",
     "url": "https://drive.google.com/file/d/1j834PfTWr8OWDelasMaBFAoeuhYeCpg9/view?usp=drivesdk"
+   }
+  ]
+ },
+ {
+  "id": "fa-medex-jan-2023",
+  "subject": "firstaid",
+  "title": "Experimental medicine, 1st session (January 2023), with correction",
+  "year": "2023",
+  "note": "30 MCQs with the official correction in red: intracranial pressure and cerebral oedema, acute kidney injury, acetaminophen poisoning and acute liver failure, body temperature, acid-base balance in shock, PT and aPTT.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1qSoUOeAyrA2-Dc6na_gJdJ7ytLuPvAs_/view?usp=drivesdk"
    }
   ]
  },

@@ -2772,11 +2772,6 @@ SINA.lectures["biophys1-interactions"] = {
      "n": 19
     },
     {
-     "src": "files/slides/biophys1-interactions/20.jpg",
-     "lec": "Radiation-matter interactions, detection and dosimetry",
-     "n": 20
-    },
-    {
      "src": "files/slides/biophys1-interactions/27.jpg",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 27
@@ -11774,5 +11769,4132 @@ SINA.lectures["biophys1-hearing"] = {
   "weight": 0.02,
   "target": 39,
   "styleNote": "June 2023 exam style: a short stem ending in ' :', five statements, choose all, often three right. Only one item of that exam touched sound, on ultrasound, which these slides do not teach. Wrong lines here swap base and apex, inner and outer hair cells, conductive and sensorineural causes, intensity and loudness, or treat a dB step as additive; short calculations use λ = c / f and dB = 20 log₁₀ (P / 20 µPa)."
+ }
+};
+SINA.lectures["biophys1-ir-applications"] = {
+ "id": "biophys1-ir-applications",
+ "subject": "biophys1",
+ "group": "Ionising radiation",
+ "title": "Medical applications of ionising radiation",
+ "sourceFile": "Ionizing radiations applications in medical sector (Biophysics, Pr. Hasnae Guerrouj, 2025-26)",
+ "sourceUrl": "https://drive.google.com/file/d/1_IVGczsC6SnQoJnnFcBzcSeu5Ff1a9EN/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Uses at a glance",
+   "html": "<ul><li><strong>Diagnosis</strong>: <strong>X-rays in radiology</strong>, imaging by attenuation (radiography, CT). <strong>Gamma rays in nuclear medicine</strong>, imaging by emission: <strong>scintigraphy</strong> (single photon, gamma camera: thyroid, bone, kidney, heart, lung, brain, parathyroid) and <strong>PET</strong> (two photons).</li><li><strong>Therapy</strong>: external radiotherapy (source outside), <strong>brachytherapy</strong> (source inside), <strong>targeted radionuclide therapy</strong> (β⁻ or α emitters), interventional radiology (X-ray guided).</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Radiology and X-rays",
+   "html": "<ul><li><strong>1895</strong>: Wilhelm <strong>Röntgen</strong> discovers X-rays (his wife's hand). July 1896: first X-ray treatment. <strong>1972</strong>: <strong>Hounsfield</strong> introduces CT. 1980s helical CT, late 1990s multi-detector CT with 3D volumes.</li><li><strong>X-ray tube</strong> (Coolidge tube): high vacuum glass tube. <strong>Cathode</strong>: heated <strong>tungsten filament</strong> emits electrons. High voltage accelerates them. <strong>Anode</strong> target emits X-rays. Diagnostic voltages about 40 to 150 kV.</li><li>Operator-set parameters: <strong>voltage (kV)</strong> and <strong>charge</strong> (number of electrons). The anode Z is fixed by the maker.</li><li>Attenuation depends on tissue <strong>density, nature (atomic number), thickness</strong> and beam energy.</li><li><strong>Bone</strong> (P 15, Ca 20): high attenuation, <strong>white, opacity</strong>. <strong>Air</strong> (lungs, sinuses, gut): low attenuation, <strong>black, radiolucency</strong>. Fat dark grey, soft tissue and water light grey, metal brilliant white.</li><li><strong>Contrast agents</strong>: <strong>iodine</strong> for vessels, <strong>barium sulfate</strong> for the digestive tract.</li><li>Detection: <strong>film</strong> (Ag⁺ reduced to black metallic silver) or <strong>digital detectors</strong> (better signal to noise, reconstruction, archiving, remote access).</li><li><strong>CT</strong>: multi-slice scanner, 3D, fine sections. <strong>Hounsfield units</strong>: bone +1000, water 0, air −1000. Good spatial resolution and fast, but irradiating.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Nuclear medicine",
+   "html": "<ul><li>A <strong>radiopharmaceutical</strong> is given, usually IV (iodine-131 orally, gases by inhalation). It emits <strong>gamma rays</strong> detected by a <strong>gamma camera</strong>: the image is a <strong>scintigraphy</strong>, showing where the tracer goes.</li><li>A radiopharmaceutical = <strong>tracer (vector)</strong>, a molecule with a physiological function that carries it to the organ, + <strong>marker</strong>, the gamma-emitting radionuclide. Some markers work alone (iodine-131 or 123, thallium-201). Examples: <strong>MAG3-Tc99m</strong> for kidney, <strong>MDP-Tc99m</strong> for bone. Prepared in a shielded, ventilated hot lab under aseptic and radiation protection rules.</li><li><strong>SPECT</strong>: gamma camera with two heads making tomography. <strong>SPECT-CT</strong> fuses functional and anatomical images.</li><li><strong>PET</strong>: β⁺ annihilation gives <strong>two 511 keV photons at 180°</strong>, detected in coincidence by a ring of detectors. β⁺ emitters: <strong>FDG-F18</strong>, O-15 (2 min), N-13 (10 min), C-11 (20 min).</li><li><strong>FDG</strong>: deoxyglucose labelled with <strong>fluorine-18 (half-life 110 min)</strong>, made in a cyclotron. Taken up by sugar-hungry cancer cells. PET-CT for cancer staging, recurrence and treatment response (lymphoma, lung, digestive, breast, ovary).</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Targeted radionuclide therapy",
+   "html": "<ul><li>Uses high-energy <strong>β⁻ and α emitters</strong> (MeV) with <strong>short range in tissue</strong>. About 5 to 10% of indications.</li><li><strong>Radiosynoviorthesis</strong>: yttrium-90, rhenium-186 or erbium-169 colloids injected into a joint destroy the synovium.</li><li>Hepatocellular carcinoma: <strong>¹³¹I-lipiodol</strong> embolisation.</li><li><strong>Iodine-131</strong>: hyperthyroidism and thyroid cancer, using the thyroid's iodine uptake.</li><li>Bone metastases: <strong>radium-223</strong>, strontium-89, samarium-153.</li><li><strong>Radioimmunotherapy</strong>: yttrium-90 anti-CD20 antibody (Zevalin) for relapsed follicular non-Hodgkin lymphoma.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "Radiotherapy",
+   "html": "<ul><li>Delivers a precise dose to the tumour and its extensions (<strong>target volume</strong>), killing cancer cells through <strong>DNA damage</strong> while sparing healthy tissue.</li><li>Radiations: X and gamma photons, electrons, neutrons, protons, alpha particles, 10 keV to 200 MeV. Sources: conventional units, <strong>linear accelerators</strong>, telegammatherapy, brachytherapy sources.</li><li><strong>External</strong> radiotherapy is the most used. <strong>Brachytherapy</strong>: sources placed in or near the tumour (uterus, prostate) for a limited time.</li><li>Choice depends on tumour type, site, size, stage, general condition and symptoms.</li><li><strong>Curative</strong> (eradicate the tumour), <strong>palliative</strong> (slow progression), <strong>symptomatic</strong> (relieve pain, for example bone metastases).</li></ul>"
+  }
+ ],
+ "exam": [
+  "Radiology: attenuation. Nuclear medicine: emission.",
+  "Röntgen 1895, Hounsfield CT 1972.",
+  "Tube: tungsten cathode, high voltage, anode.",
+  "Bone white, air black. Iodine vessels, barium gut.",
+  "HU: bone +1000, water 0, air −1000.",
+  "Radiopharmaceutical = tracer + marker. Tc99m-MDP bone.",
+  "PET: two 511 keV photons at 180°. FDG F-18, 110 min.",
+  "I-131 thyroid, Ra-223 bone metastases.",
+  "Radiotherapy: curative, palliative, symptomatic."
+ ],
+ "mcqs": [
+  {
+   "q": "Radiology images are formed by:",
+   "options": [
+    "Attenuation of X-rays passing through the body",
+    "Gamma emission from the patient",
+    "β⁺ annihilation",
+    "Magnetic resonance"
+   ],
+   "why": "Nuclear medicine uses emission.",
+   "tags": [
+    "overview"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/03.jpg",
+     "lec": "IR applications",
+     "n": 3
+    },
+    {
+     "src": "files/slides/biophys1-ir-applications/04.jpg",
+     "lec": "IR applications",
+     "n": 4
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Nuclear medicine.",
+    "PET.",
+    "Not ionising."
+   ]
+  },
+  {
+   "q": "In brachytherapy, the radioactive source is:",
+   "options": [
+    "Placed inside the body",
+    "Outside the patient",
+    "Injected as FDG",
+    "An X-ray tube"
+   ],
+   "why": "In or near the tumour.",
+   "tags": [
+    "overview"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/05.jpg",
+     "lec": "IR applications",
+     "n": 5
+    },
+    {
+     "src": "files/slides/biophys1-ir-applications/58.jpg",
+     "lec": "IR applications",
+     "n": 58
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "External radiotherapy.",
+    "Diagnosis.",
+    "Radiology."
+   ]
+  },
+  {
+   "q": "X-rays were discovered in 1895 by:",
+   "options": [
+    "Wilhelm Röntgen",
+    "Hounsfield",
+    "Marie Curie",
+    "Becquerel"
+   ],
+   "why": "He imaged his wife's hand.",
+   "tags": [
+    "history"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/07.jpg",
+     "lec": "IR applications",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "CT in 1972.",
+    "Radioactivity work.",
+    "Radioactivity."
+   ]
+  },
+  {
+   "q": "In the X-ray tube, electrons are produced by:",
+   "options": [
+    "A heated tungsten filament at the cathode",
+    "The anode target",
+    "The vacuum",
+    "The detector"
+   ],
+   "why": "Accelerated by high voltage to the anode.",
+   "tags": [
+    "tube"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/10.jpg",
+     "lec": "IR applications",
+     "n": 10
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Emits X-rays.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The operator-dependent parameters of an X-ray exposure are:",
+   "options": [
+    "Voltage in kV and charge",
+    "Anode atomic number",
+    "Tube glass type",
+    "Room temperature"
+   ],
+   "why": "Z is fixed by the maker.",
+   "tags": [
+    "tube"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/11.jpg",
+     "lec": "IR applications",
+     "n": 11
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Fixed.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Bone appears white on a radiograph because:",
+   "options": [
+    "It has a high density and atomic number and absorbs more X-rays",
+    "It absorbs fewer X-rays",
+    "It contains air",
+    "It emits gamma rays"
+   ],
+   "why": "Opacity.",
+   "tags": [
+    "attenuation"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/13.jpg",
+     "lec": "IR applications",
+     "n": 13
+    },
+    {
+     "src": "files/slides/biophys1-ir-applications/14.jpg",
+     "lec": "IR applications",
+     "n": 14
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Radiolucency.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "For radiography of the digestive tract the contrast agent is:",
+   "options": [
+    "Barium sulfate",
+    "Iodine",
+    "FDG",
+    "Technetium"
+   ],
+   "why": "Iodine for vessels.",
+   "tags": [
+    "contrast"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/17.jpg",
+     "lec": "IR applications",
+     "n": 17
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Vessels.",
+    "PET.",
+    "Scintigraphy."
+   ]
+  },
+  {
+   "q": "On the Hounsfield scale, water is:",
+   "options": [
+    "0 HU",
+    "+1000 HU",
+    "−1000 HU",
+    "+100 HU"
+   ],
+   "why": "Bone +1000, air −1000.",
+   "tags": [
+    "CT"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/23.jpg",
+     "lec": "IR applications",
+     "n": 23
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Bone.",
+    "Air.",
+    "No."
+   ]
+  },
+  {
+   "q": "On a radiographic film, the black areas are due to:",
+   "options": [
+    "Metallic silver from reduced Ag⁺",
+    "Bromine",
+    "Unexposed film",
+    "Barium"
+   ],
+   "why": "Ag⁺ + e⁻ → Ag.",
+   "tags": [
+    "film"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/18.jpg",
+     "lec": "IR applications",
+     "n": 18
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Stays clear.",
+    "No."
+   ]
+  },
+  {
+   "q": "A radiopharmaceutical is made of:",
+   "options": [
+    "A tracer carrying a radioactive marker",
+    "Only a stable molecule",
+    "An X-ray tube",
+    "A contrast agent"
+   ],
+   "why": "The tracer targets the organ.",
+   "tags": [
+    "NM"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/34.jpg",
+     "lec": "IR applications",
+     "n": 34
+    },
+    {
+     "src": "files/slides/biophys1-ir-applications/38.jpg",
+     "lec": "IR applications",
+     "n": 38
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "Radiology."
+   ]
+  },
+  {
+   "q": "Bone scintigraphy uses:",
+   "options": [
+    "MDP-Tc99m",
+    "MAG3-Tc99m",
+    "FDG-F18",
+    "Barium"
+   ],
+   "why": "MAG3 for kidney.",
+   "tags": [
+    "NM"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/34.jpg",
+     "lec": "IR applications",
+     "n": 34
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Kidney.",
+    "PET.",
+    "Radiology."
+   ]
+  },
+  {
+   "q": "PET detects:",
+   "options": [
+    "Two 511 keV photons emitted at 180° from β⁺ annihilation",
+    "A single gamma photon",
+    "X-rays transmitted through the body",
+    "α particles"
+   ],
+   "why": "Coincidence detection.",
+   "tags": [
+    "PET"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/43.jpg",
+     "lec": "IR applications",
+     "n": 43
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Scintigraphy.",
+    "Radiology.",
+    "No."
+   ]
+  },
+  {
+   "q": "The half-life of fluorine-18 is about:",
+   "options": [
+    "110 minutes",
+    "8 days",
+    "2 minutes",
+    "6 hours"
+   ],
+   "why": "Made in a cyclotron.",
+   "tags": [
+    "FDG"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/45.jpg",
+     "lec": "IR applications",
+     "n": 45
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Iodine-131.",
+    "Oxygen-15.",
+    "Not on the slide."
+   ]
+  },
+  {
+   "q": "FDG accumulates in tumours because:",
+   "options": [
+    "Cancer cells take up large amounts of glucose",
+    "It binds calcium",
+    "It is a contrast agent",
+    "It emits X-rays"
+   ],
+   "why": "Glucose analogue.",
+   "tags": [
+    "FDG"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/45.jpg",
+     "lec": "IR applications",
+     "n": 45
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "SPECT-CT is useful because it:",
+   "options": [
+    "Fuses functional and anatomical images",
+    "Avoids all radiation",
+    "Uses positrons",
+    "Replaces the gamma camera"
+   ],
+   "why": "Better diagnostic accuracy.",
+   "tags": [
+    "SPECT-CT"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/40.jpg",
+     "lec": "IR applications",
+     "n": 40
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Both irradiate.",
+    "PET.",
+    "It uses one."
+   ]
+  },
+  {
+   "q": "Targeted radionuclide therapy uses β⁻ and α emitters because they:",
+   "options": [
+    "Have a very short range in tissue",
+    "Penetrate deeply",
+    "Are photons",
+    "Are not ionising"
+   ],
+   "why": "Dose stays local.",
+   "tags": [
+    "TRT"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/50.jpg",
+     "lec": "IR applications",
+     "n": 50
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Iodine-131 therapy is used for:",
+   "options": [
+    "Hyperthyroidism and thyroid cancer",
+    "Bone fractures",
+    "Lung infection",
+    "Anaemia"
+   ],
+   "why": "Uses the thyroid's iodine uptake.",
+   "tags": [
+    "TRT"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/52.jpg",
+     "lec": "IR applications",
+     "n": 52
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which treats bone metastases?",
+   "options": [
+    "Radium-223",
+    "Iodine-131 lipiodol",
+    "Yttrium-90 Zevalin",
+    "Technetium-99m"
+   ],
+   "why": "Also strontium-89 and samarium-153.",
+   "tags": [
+    "TRT"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/52.jpg",
+     "lec": "IR applications",
+     "n": 52
+    },
+    {
+     "src": "files/slides/biophys1-ir-applications/53.jpg",
+     "lec": "IR applications",
+     "n": 53
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Liver.",
+    "Lymphoma.",
+    "Diagnostic."
+   ]
+  },
+  {
+   "q": "Radiotherapy kills cancer cells mainly through:",
+   "options": [
+    "DNA damage in their nuclei",
+    "Heating the tumour",
+    "Blocking blood flow",
+    "Hormone effects"
+   ],
+   "why": "Inhibits division.",
+   "tags": [
+    "radiotherapy"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/56.jpg",
+     "lec": "IR applications",
+     "n": 56
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Radiotherapy for pain from bone metastases is:",
+   "options": [
+    "Symptomatic",
+    "Curative",
+    "Diagnostic",
+    "Brachytherapy only"
+   ],
+   "why": "Palliative slows progression, curative eradicates.",
+   "tags": [
+    "radiotherapy"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-ir-applications/60.jpg",
+     "lec": "IR applications",
+     "n": 60
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Radiology vs NM?",
+   "back": "Attenuation of X-rays vs emission of gamma rays."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "X-ray tube?",
+   "back": "Tungsten cathode, high voltage, anode target."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Contrast agents?",
+   "back": "Iodine vessels, barium gut."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Hounsfield units?",
+   "back": "Bone +1000, water 0, air −1000."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Radiopharmaceutical?",
+   "back": "Tracer + marker. MDP-Tc99m bone, MAG3 kidney."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "PET?",
+   "back": "Two 511 keV photons at 180°."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "FDG?",
+   "back": "F-18, 110 min, glucose uptake."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "TRT examples?",
+   "back": "I-131 thyroid, Ra-223 bone, Y-90 Zevalin lymphoma."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Radiotherapy aims?",
+   "back": "Curative, palliative, symptomatic."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 20,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["biophys1-hearing-exercises"] = {
+ "id": "biophys1-hearing-exercises",
+ "subject": "biophys1",
+ "group": "Senses",
+ "title": "Hearing exercises: biophysics of sound and the ear",
+ "sourceFile": "Hearing exercises with answers (Biophysics, Pr. H. Guerrouj, 2025-26)",
+ "sourceUrl": "https://drive.google.com/file/d/1XPsaRH8GLrthzAaSRaTWUfj6I9OpSCzQ/view?usp=drivesdk",
+ "buildNote": "<strong>The professor's hearing exercises, with the professor's answer key.</strong> The notes on each option are added to explain the key.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "What the exercises cover",
+   "html": "<ul><li>Sound is a <strong>mechanical wave</strong> that needs a material medium. <strong>Pitch</strong> depends on <strong>frequency</strong>.</li><li>The ear detects pressures from <strong>20 µPa to 20 Pa</strong>. Intensity ∝ pressure², so <strong>doubling pressure quadruples intensity</strong>. The reference 0 dB is 20 µPa. <strong>+10 dB = 10 × intensity</strong>.</li><li><strong>Weber-Fechner</strong>: loudness grows roughly <strong>logarithmically</strong>: 10 × intensity feels about twice as loud.</li><li>Best sensitivity <strong>2,000 to 4,000 Hz</strong>. The pinna captures and filters sound (HRTF). The ear canal resonates around <strong>2.5 to 3 kHz</strong>, boosting speech.</li><li>Middle ear: <strong>impedance matching</strong> air to fluid, ossicle lever, pressure at the oval window about <strong>22 ×</strong>.</li><li>Cochlea: three fluid-filled scalae, <strong>perilymph and endolymph</strong>. Basilar membrane: <strong>narrow and stiff at the base (high frequencies)</strong>, wide and floppy at the apex.</li><li>Bilateral pathways send each ear to both sides of the brain. <strong>Air conduction</strong> tests the whole ear through earphones. <strong>Bone conduction</strong> uses a vibrator on the mastoid or forehead and bypasses outer and middle ear.</li><li><strong>Conductive loss</strong>: lesion before the cochlea, air conduction down, bone normal. Hearing aids amplify by audiogram. <strong>Cochlear implants stimulate the auditory nerve</strong> when hair cells are badly damaged.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Pitch = frequency.",
+  "20 µPa to 20 Pa. 2 × pressure = 4 × intensity.",
+  "+10 dB = 10 × intensity, feels about 2 × loud.",
+  "Best 2-4 kHz. Canal resonance 2.5-3 kHz.",
+  "Ossicles: about 22 × pressure gain.",
+  "Base: narrow, stiff, high frequencies.",
+  "Conductive loss: air down, bone normal."
+ ],
+ "mcqs": [
+  {
+   "q": "Sound in physics is:",
+   "options": [
+    "A mechanical wave propagating in a medium",
+    "A mechanical wave that needs a material medium",
+    "An electromagnetic wave in vacuum",
+    "A chemical reaction in the cochlea"
+   ],
+   "why": "It cannot travel in vacuum.",
+   "tags": [
+    "sound"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/01.jpg",
+     "lec": "Hearing exercises",
+     "n": 1
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "Light, not sound.",
+    "No."
+   ]
+  },
+  {
+   "q": "The physical quantity that mainly sets the pitch of a sound is:",
+   "options": [
+    "Frequency",
+    "Amplitude",
+    "Intensity",
+    "Phase"
+   ],
+   "why": "Amplitude and intensity set loudness.",
+   "tags": [
+    "pitch"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/01.jpg",
+     "lec": "Hearing exercises",
+     "n": 1
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Loudness.",
+    "Loudness.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which are true about sound pressure and intensity?",
+   "options": [
+    "The ear detects pressures from 20 µPa to 20 Pa",
+    "Doubling pressure quadruples intensity",
+    "Intensity is inversely proportional to pressure squared",
+    "0 dB corresponds to 2 Pa"
+   ],
+   "why": "Intensity is proportional to pressure squared. 0 dB is 20 µPa.",
+   "tags": [
+    "pressure"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/01.jpg",
+     "lec": "Hearing exercises",
+     "n": 1
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "Proportional, not inverse.",
+    "20 µPa."
+   ]
+  },
+  {
+   "q": "Regarding the decibel scale:",
+   "options": [
+    "The hearing reference threshold in air is 20 µPa",
+    "+10 dB is a tenfold increase in intensity",
+    "+10 dB is a tenfold increase in pressure",
+    "SPL is a frequency"
+   ],
+   "why": "+20 dB is tenfold pressure.",
+   "tags": [
+    "decibel"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/01.jpg",
+     "lec": "Hearing exercises",
+     "n": 1
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "That is +20 dB.",
+    "A level in dB."
+   ]
+  },
+  {
+   "q": "By the Weber-Fechner law:",
+   "options": [
+    "Loudness grows roughly logarithmically with intensity",
+    "10 × the intensity feels about twice as loud",
+    "Loudness grows linearly with intensity",
+    "10 × the intensity feels exactly 10 × louder"
+   ],
+   "why": "Perception is logarithmic.",
+   "tags": [
+    "Weber-Fechner"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/01.jpg",
+     "lec": "Hearing exercises",
+     "n": 1
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The human ear is most sensitive to:",
+   "options": [
+    "2,000 to 4,000 Hz",
+    "20 to 100 Hz",
+    "200 to 500 Hz",
+    "10,000 to 20,000 Hz"
+   ],
+   "why": "Where the canal resonance and speech sounds lie.",
+   "tags": [
+    "sensitivity"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/01.jpg",
+     "lec": "Hearing exercises",
+     "n": 1
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Less sensitive.",
+    "Less sensitive.",
+    "Less sensitive."
+   ]
+  },
+  {
+   "q": "Functions of the pinna include:",
+   "options": [
+    "Capturing sound",
+    "Frequency-dependent filtering, HRTF",
+    "Converting sound into nerve signals",
+    "Equalising middle ear pressure"
+   ],
+   "why": "Transduction is cochlear, pressure equalisation is the Eustachian tube.",
+   "tags": [
+    "pinna"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/02.jpg",
+     "lec": "Hearing exercises",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "Cochlea.",
+    "Eustachian tube."
+   ]
+  },
+  {
+   "q": "The ear canal mainly:",
+   "options": [
+    "Resonates around 2.5 to 3 kHz",
+    "Amplifies frequencies important for speech",
+    "Strongly attenuates consonants",
+    "Produces endolymph"
+   ],
+   "why": "It boosts speech frequencies.",
+   "tags": [
+    "canal"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/02.jpg",
+     "lec": "Hearing exercises",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "The reverse.",
+    "Inner ear."
+   ]
+  },
+  {
+   "q": "The main roles of the middle ear are:",
+   "options": [
+    "Impedance matching between air and cochlear fluids",
+    "A lever system through the ossicles",
+    "Producing perilymph and endolymph",
+    "Generating action potentials"
+   ],
+   "why": "Fluids and action potentials belong to the inner ear.",
+   "tags": [
+    "middle ear"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/02.jpg",
+     "lec": "Hearing exercises",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The ossicles:",
+   "options": [
+    "Increase pressure at the oval window about 22 times",
+    "Help overcome the air-fluid impedance mismatch",
+    "Turn mechanical into electrical energy",
+    "Close the round window in loud sound"
+   ],
+   "why": "Hair cells transduce.",
+   "tags": [
+    "ossicles"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/02.jpg",
+     "lec": "Hearing exercises",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "Hair cells.",
+    "No."
+   ]
+  },
+  {
+   "q": "About the cochlea:",
+   "options": [
+    "It contains perilymph and endolymph",
+    "It has three fluid-filled chambers along its spiral",
+    "Sound travels in it as air-borne waves",
+    "Scala vestibuli and tympani are full of endolymph"
+   ],
+   "why": "Those two scalae contain perilymph.",
+   "tags": [
+    "cochlea"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/02.jpg",
+     "lec": "Hearing exercises",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "Fluid waves.",
+    "Perilymph."
+   ]
+  },
+  {
+   "q": "The basilar membrane:",
+   "options": [
+    "Is narrow and stiff at the base",
+    "Is wide and floppy at the apex",
+    "Responds to high frequencies at the base",
+    "Responds to high frequencies at the apex"
+   ],
+   "why": "Low frequencies at the apex.",
+   "tags": [
+    "basilar"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/03.jpg",
+     "lec": "Hearing exercises",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "Key: true.",
+    "Low there."
+   ]
+  },
+  {
+   "q": "Bilateral auditory pathways:",
+   "options": [
+    "Send each ear to both sides of the brain",
+    "Give redundancy if one side is injured",
+    "Prevent sound localisation",
+    "Are unique to humans"
+   ],
+   "why": "They help localisation.",
+   "tags": [
+    "pathways"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/03.jpg",
+     "lec": "Hearing exercises",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Air conduction audiometry:",
+   "options": [
+    "Tests outer, middle and inner ear together",
+    "Uses headphones or insert earphones",
+    "Bypasses outer and middle ear",
+    "Vibrates the skull directly"
+   ],
+   "why": "Those describe bone conduction.",
+   "tags": [
+    "audiometry"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/03.jpg",
+     "lec": "Hearing exercises",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "Bone conduction.",
+    "Bone conduction."
+   ]
+  },
+  {
+   "q": "Bone conduction audiometry:",
+   "options": [
+    "Uses a vibrator on the mastoid or forehead",
+    "Bypasses outer and middle ear",
+    "Stimulates the cochlea through the skull",
+    "Tests only the outer ear"
+   ],
+   "why": "It tests the cochlea.",
+   "tags": [
+    "audiometry"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/03.jpg",
+     "lec": "Hearing exercises",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "Key: true.",
+    "No."
+   ]
+  },
+  {
+   "q": "In conductive hearing loss:",
+   "options": [
+    "The problem is before the cochlea",
+    "Air conduction is reduced, bone conduction normal",
+    "Air and bone are equally reduced",
+    "The lesion is in hair cells or nerve"
+   ],
+   "why": "Equal loss means sensorineural.",
+   "tags": [
+    "hearing loss"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/03.jpg",
+     "lec": "Hearing exercises",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "Sensorineural.",
+    "Sensorineural."
+   ]
+  },
+  {
+   "q": "About hearing aids and cochlear implants:",
+   "options": [
+    "Hearing aids amplify ranges set by the audiogram",
+    "Cochlear implants stimulate the auditory nerve directly",
+    "Implants are used when hair cells are badly damaged",
+    "Both work by amplifying sound in the canal"
+   ],
+   "why": "Implants bypass hair cells.",
+   "tags": [
+    "devices"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing-exercises/04.jpg",
+     "lec": "Hearing exercises",
+     "n": 4
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Key: true.",
+    "Key: true.",
+    "Key: true.",
+    "Only hearing aids."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Pitch?",
+   "back": "Frequency."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Hearing pressure range?",
+   "back": "20 µPa to 20 Pa."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "+10 dB?",
+   "back": "10 × intensity, about 2 × loudness."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Ossicle gain?",
+   "back": "About 22 × pressure."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Basilar membrane base?",
+   "back": "Narrow, stiff, high frequencies."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Conductive loss?",
+   "back": "Air down, bone normal."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 17,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["biophys1-practice-qcm"] = {
+ "id": "biophys1-practice-qcm",
+ "subject": "biophys1",
+ "group": "Ionising radiation",
+ "title": "Biophysics practice QCM: radiation, nuclear medicine and vision",
+ "sourceFile": "Biophysics Exercises QCM (Biophysics, Pr. H. Guerrouj, 2025-26)",
+ "sourceUrl": "https://drive.google.com/file/d/1MepAGYYdCCHPYEq-v2tZWPuBIcTOgq_9/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the professor's practice QCM.</strong> The file has no answer key. A few options that depend on wording were left out, so every option here has a clear answer from the lectures. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Key points",
+   "html": "<ul><li>1 u = <strong>1/12 of a carbon-12 atom</strong>. Electron rest energy <strong>511 keV</strong>.</li><li>Radioactivity is <strong>spontaneous and random</strong>, natural or artificial. λ is a decay probability, characteristic of the nuclide, in s⁻¹. Half-life: time to halve, can be fractions of a second.</li><li><strong>LET</strong>: energy given per unit path, higher with more charge and lower speed.</li><li><strong>Mo-99 from a reactor</strong>, <strong>Tc-99m from a generator</strong>, <strong>F-18 and N-13 from a cyclotron</strong>.</li><li>Detectors: energy resolution, intrinsic noise, dead time. Scintigraphy uses a <strong>gamma camera</strong>. <strong>Curie</strong>: activity of 1 g of radium. <strong>Becquerel</strong>: SI unit, 1 decay per second.</li><li>SPECT detects <strong>140 keV</strong> photons of Tc-99m and can be coupled to CT. PET is a scintillation detector giving 3D images.</li><li>I-131 half-life 8 days. Radiation weighting factor: high for α, used for equivalent dose. Tissue weighting factor: high for gonads, used for effective dose.</li></ul>"
+  }
+ ],
+ "exam": [
+  "1 u = 1/12 of C-12. e⁻: 511 keV.",
+  "λ in s⁻¹, characteristic.",
+  "Mo-99 reactor, Tc-99m generator, F-18 cyclotron.",
+  "Bq = 1 decay/s. Ci = 1 g radium.",
+  "SPECT 140 keV. PET scintillation, 3D.",
+  "wR: equivalent dose. wT: effective dose."
+ ],
+ "mcqs": [
+  {
+   "q": "The atomic mass unit:",
+   "options": [
+    "Is one twelfth of the mass of a carbon-12 atom",
+    "Has an electron energy equivalent of 511 keV for the electron",
+    "Is the mass of one mole of carbon-12",
+    "Corresponds to 140 keV for a proton"
+   ],
+   "why": "A proton is about 938 MeV.",
+   "tags": [
+    "units"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/02.jpg",
+     "lec": "Biophysics QCM",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "That is 12 g.",
+    "No."
+   ]
+  },
+  {
+   "q": "Radioactivity is:",
+   "options": [
+    "Spontaneous",
+    "Random",
+    "Possibly artificial",
+    "Exclusively natural"
+   ],
+   "why": "It can be natural or artificial.",
+   "tags": [
+    "radioactivity"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/03.jpg",
+     "lec": "Biophysics QCM",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "True.",
+    "No."
+   ]
+  },
+  {
+   "q": "The decay constant λ:",
+   "options": [
+    "Is a probability of decay",
+    "Is characteristic of the radionuclide",
+    "Is in s⁻¹",
+    "Depends on the chemical state"
+   ],
+   "why": "Chemistry does not change it.",
+   "tags": [
+    "decay"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/06.jpg",
+     "lec": "Biophysics QCM",
+     "n": 6
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "True.",
+    "No."
+   ]
+  },
+  {
+   "q": "The radioactive half-life:",
+   "options": [
+    "Is the time for the number of atoms to halve",
+    "Can be fractions of a second",
+    "Is influenced by temperature",
+    "Is the time to fall by a factor of 10"
+   ],
+   "why": "Physical constants are not changed by temperature.",
+   "tags": [
+    "half-life"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/07.jpg",
+     "lec": "Biophysics QCM",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Linear energy transfer:",
+   "options": [
+    "Is the energy given per unit path length",
+    "Rises with the particle's charge",
+    "Rises as the particle slows",
+    "Is the number of ion pairs per unit length"
+   ],
+   "why": "Ion pairs per length is the linear ionisation density.",
+   "tags": [
+    "LET"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/08.jpg",
+     "lec": "Biophysics QCM",
+     "n": 8
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "True.",
+    "Ionisation density."
+   ]
+  },
+  {
+   "q": "Regarding radionuclides in nuclear medicine:",
+   "options": [
+    "Mo-99 is produced in a reactor",
+    "F-18 is produced in a cyclotron",
+    "Tc-99m comes from a generator",
+    "I-131 is produced in a cyclotron"
+   ],
+   "why": "I-131 comes from a reactor.",
+   "tags": [
+    "production"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/11.jpg",
+     "lec": "Biophysics QCM",
+     "n": 11
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "True.",
+    "Reactor."
+   ]
+  },
+  {
+   "q": "Characteristics of a detector are:",
+   "options": [
+    "Energy resolution",
+    "Intrinsic noise",
+    "Dead time",
+    "Acoustic impedance"
+   ],
+   "why": "Impedance is ultrasound.",
+   "tags": [
+    "detectors"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/12.jpg",
+     "lec": "Biophysics QCM",
+     "n": 12
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "True.",
+    "No."
+   ]
+  },
+  {
+   "q": "In scintigraphy:",
+   "options": [
+    "Detection uses a gamma camera",
+    "It is transmission imaging",
+    "The tracer emits β⁻",
+    "Tc-99m is used for PET"
+   ],
+   "why": "It is emission imaging with gamma emitters. Tc-99m is used for SPECT.",
+   "tags": [
+    "scintigraphy"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/14.jpg",
+     "lec": "Biophysics QCM",
+     "n": 14
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Emission.",
+    "Gamma.",
+    "SPECT."
+   ]
+  },
+  {
+   "q": "The becquerel:",
+   "options": [
+    "Is the current SI unit of radioactivity",
+    "Equals one disintegration per second",
+    "Is the activity of 1 g of radium",
+    "Is a unit of atomic mass"
+   ],
+   "why": "1 g of radium is the curie.",
+   "tags": [
+    "units"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/15.jpg",
+     "lec": "Biophysics QCM",
+     "n": 15
+    },
+    {
+     "src": "files/slides/biophys1-practice-qcm/16.jpg",
+     "lec": "Biophysics QCM",
+     "n": 16
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "Curie.",
+    "No."
+   ]
+  },
+  {
+   "q": "Radiopharmaceuticals can be:",
+   "options": [
+    "Inhaled",
+    "Injected into a joint",
+    "Given only intravenously",
+    "Never taken orally"
+   ],
+   "why": "I-131 is taken orally.",
+   "tags": [
+    "routes"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/18.jpg",
+     "lec": "Biophysics QCM",
+     "n": 18
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "Radiosynoviorthesis.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The SPECT gamma camera:",
+   "options": [
+    "Detects 140 keV gamma photons",
+    "Can be coupled to CT",
+    "Is gas-filled",
+    "Gives only planar images"
+   ],
+   "why": "It is a scintillation tomograph.",
+   "tags": [
+    "SPECT"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/20.jpg",
+     "lec": "Biophysics QCM",
+     "n": 20
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "No.",
+    "Tomography."
+   ]
+  },
+  {
+   "q": "The PET camera:",
+   "options": [
+    "Is a scintillation detector",
+    "Gives 3D images",
+    "Is an ionisation chamber",
+    "Is a passive dosimeter"
+   ],
+   "why": "Coincidence detection.",
+   "tags": [
+    "PET"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/21.jpg",
+     "lec": "Biophysics QCM",
+     "n": 21
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Nitrogen-13:",
+   "options": [
+    "Has an excess of protons",
+    "Is produced in a cyclotron",
+    "Is used in PET",
+    "Emits two photons at 90°"
+   ],
+   "why": "Annihilation photons go at 180°.",
+   "tags": [
+    "N-13"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/25.jpg",
+     "lec": "Biophysics QCM",
+     "n": 25
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "True.",
+    "180°."
+   ]
+  },
+  {
+   "q": "An I-131 capsule of 200 mCi was calibrated 8 days before use. The activity given is:",
+   "options": [
+    "100 mCi",
+    "200 mCi",
+    "50 mCi",
+    "25 mCi"
+   ],
+   "why": "One half-life of 8 days.",
+   "tags": [
+    "decay calc"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/26.jpg",
+     "lec": "Biophysics QCM",
+     "n": 26
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No decay assumed.",
+    "Two half-lives.",
+    "Three."
+   ]
+  },
+  {
+   "q": "The radiation weighting factor:",
+   "options": [
+    "Is high for α particles",
+    "Reflects the harm of a radiation type",
+    "Is used for the equivalent dose",
+    "Is characteristic of a tissue"
+   ],
+   "why": "The tissue factor is for tissues.",
+   "tags": [
+    "weighting"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/30.jpg",
+     "lec": "Biophysics QCM",
+     "n": 30
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "True.",
+    "Tissue factor."
+   ]
+  },
+  {
+   "q": "The tissue weighting factor:",
+   "options": [
+    "Is high for the gonads",
+    "Is used for the effective dose",
+    "Is characteristic of a radiation type"
+   ],
+   "why": "It describes tissue sensitivity.",
+   "tags": [
+    "weighting"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/29.jpg",
+     "lec": "Biophysics QCM",
+     "n": 29
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "Radiation factor."
+   ]
+  },
+  {
+   "q": "Myopia:",
+   "options": [
+    "Affects distance vision",
+    "Is corrected with diverging lenses",
+    "Is a non-spherical ametropia"
+   ],
+   "why": "It is a spherical ametropia. Astigmatism is non-spherical.",
+   "tags": [
+    "vision"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-practice-qcm/32.jpg",
+     "lec": "Biophysics QCM",
+     "n": 32
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "True.",
+    "True.",
+    "Astigmatism."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "1 u?",
+   "back": "1/12 of a C-12 atom."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Where Tc-99m comes from?",
+   "back": "A Mo-99 generator."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Bq vs Ci?",
+   "back": "1 decay/s vs activity of 1 g radium."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "SPECT energy?",
+   "back": "140 keV."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "I-131 half-life?",
+   "back": "8 days."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "wR vs wT?",
+   "back": "Equivalent dose vs effective dose."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 17,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["biophys1-exercises-radioactivity"] = {
+ "id": "biophys1-exercises-radioactivity",
+ "subject": "biophys1",
+ "group": "Ionising radiation",
+ "title": "Biophysics exercises 1: radioactivity, decay and attenuation",
+ "sourceFile": "Biophysics Exercises 1 (Biophysics, Pr. H. Guerrouj, 2025-26)",
+ "sourceUrl": "https://drive.google.com/file/d/10qGmA6zEan98y0Y1T3VXqc8YhTTDAgpR/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the professor's exercise sheet.</strong> The sheet has no corrections, so the answers are worked out from the radioactivity, interactions and applications lectures. Two options that depend on wording were left out. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Worked answers",
+   "html": "<ul><li><strong>Na-23</strong> (Z = 11): 11 protons, 11 electrons, 12 neutrons. Bohr shells: K 2, L 8, M 1.</li><li>Notation: neutron ¹₀n, proton ¹₁p, electron ⁰₋₁e, positron ⁰₊₁e. The sheet's versions are written wrongly on purpose, so check Z and A.</li><li><strong>Isomers</strong>: same Z and A, different energy state. Tc-99m emits a 140 keV γ photon used in scintigraphy.</li><li><strong>I-131 → Xe-131</strong>: Z rises by 1, so <strong>β⁻</strong>. Used for thyroid therapy. A factor of 16 is 4 half-lives, so 32 days / 4 = <strong>8 days</strong>.</li><li><strong>Ir-192 → Pt-192</strong>: different Z, so <strong>not isotopes</strong> (same A: isobars). β⁻ decay. Half the activity after one half-life, <strong>74 days, about 2.5 months</strong>.</li><li><strong>F-18 → O-18</strong>: Z falls by 1, so <strong>β⁺</strong>, which competes with electron capture. Used in <strong>PET</strong>.</li><li><strong>PET syringe</strong>: 8:00 to 13:30 is 330 min = 3 half-lives of 110 min. Prepare 400 × 2³ = <strong>3200 MBq</strong>. The positron annihilates, giving two 511 keV photons at 180°.</li><li><strong>Attenuation</strong>: N = N₀e^(−µx), HVL = 0.693/µ.<br>95% stopped by 1 cm: µ = ln 20 ≈ 3 cm⁻¹, HVL ≈ <strong>0.23 cm</strong>.<br>µ = 0.6 cm⁻¹: HVL ≈ <strong>1.15 cm</strong>, so a 5 mm shield stops only about a quarter of the photons.<br>Factor 1000 ≈ 2¹⁰: <strong>10 HVL = 10 cm</strong> of lead.<br>50% stopped by 0.2 cm: HVL = 0.2 cm, and 0.4 cm stops 75%.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Z + 1: β⁻. Z − 1: β⁺ or electron capture.",
+  "Factor 2ⁿ = n half-lives.",
+  "HVL = 0.693/µ.",
+  "Factor 1000 ≈ 10 HVL.",
+  "Annihilation: 2 × 511 keV at 180°."
+ ],
+ "mcqs": [
+  {
+   "q": "Sodium-23, Z = 11, has:",
+   "options": [
+    "11 protons, 11 electrons and 12 neutrons",
+    "11 protons and 23 neutrons",
+    "12 protons and 11 neutrons",
+    "23 electrons"
+   ],
+   "why": "A − Z = 12 neutrons. Bohr: K 2, L 8, M 1.",
+   "tags": [
+    "atom"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radioactivity/02.jpg",
+     "lec": "Biophysics exercises 1",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "23 is the mass number.",
+    "Swapped.",
+    "A neutral atom has Z electrons."
+   ]
+  },
+  {
+   "q": "The correct notation of the positron is:",
+   "options": [
+    "⁰₊₁e",
+    "¹₀e",
+    "⁰₋₁e",
+    "¹₁p"
+   ],
+   "why": "Charge +1, mass number 0.",
+   "tags": [
+    "notation"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radioactivity/03.jpg",
+     "lec": "Biophysics exercises 1",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Wrong order of A and Z.",
+    "That is the electron.",
+    "That is the proton."
+   ]
+  },
+  {
+   "q": "Nuclear isomers:",
+   "options": [
+    "Have the same Z and the same A",
+    "Differ only by their energy state",
+    "Include Tc-99m, used in scintigraphy",
+    "Have different Z"
+   ],
+   "why": "Tc-99m de-excites by γ emission at 140 keV.",
+   "tags": [
+    "isomers"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radioactivity/04.jpg",
+     "lec": "Biophysics exercises 1",
+     "n": 4
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Same nucleus composition.",
+    "Metastable state.",
+    "γ at 140 keV.",
+    "Different Z means a different element."
+   ]
+  },
+  {
+   "q": "Iodine-131, Z = 53, decays to xenon-131, Z = 54. Its activity falls by 16 in 32 days.",
+   "options": [
+    "It is a β⁻ emitter",
+    "Its half-life is 8 days",
+    "It is used to treat thyroid disease",
+    "It is a β⁺ emitter"
+   ],
+   "why": "Z rises by 1. 16 = 2⁴, so 4 half-lives in 32 days.",
+   "tags": [
+    "I-131"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radioactivity/05.jpg",
+     "lec": "Biophysics exercises 1",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "A neutron becomes a proton.",
+    "32 / 4.",
+    "Metabolic radiotherapy.",
+    "β⁺ lowers Z."
+   ]
+  },
+  {
+   "q": "Iridium-192, Z = 77, decays to platinum-192, Z = 78, half-life 74 days.",
+   "options": [
+    "Ir-192 and Pt-192 are not isotopes",
+    "The decay is β⁻",
+    "The wire is replaced after about 2.5 months",
+    "They are isotopes"
+   ],
+   "why": "Isotopes share Z. These share A.",
+   "tags": [
+    "Ir-192"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radioactivity/06.jpg",
+     "lec": "Biophysics exercises 1",
+     "n": 6
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Different Z.",
+    "Z rises by 1.",
+    "One half-life is 74 days.",
+    "Same A, different Z: isobars."
+   ]
+  },
+  {
+   "q": "β⁺ emission:",
+   "options": [
+    "Competes with electron capture",
+    "Is the decay of fluorine-18",
+    "Has no energy condition",
+    "Raises Z by one"
+   ],
+   "why": "It needs enough transition energy, above 1.022 MeV.",
+   "tags": [
+    "beta plus"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radioactivity/07.jpg",
+     "lec": "Biophysics exercises 1",
+     "n": 7
+    },
+    {
+     "src": "files/slides/biophys1-exercises-radioactivity/08.jpg",
+     "lec": "Biophysics exercises 1",
+     "n": 8
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Both lower Z.",
+    "F-18 to O-18.",
+    "It needs 1.022 MeV.",
+    "It lowers Z."
+   ]
+  },
+  {
+   "q": "400 MBq of F-18, half-life 110 min, must be injected at 13:30. Prepared at 8:00, the syringe must hold:",
+   "options": [
+    "3200 MBq",
+    "1200 MBq",
+    "1600 MBq",
+    "800 MBq"
+   ],
+   "why": "330 min is 3 half-lives: 400 × 8.",
+   "tags": [
+    "PET calc"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radioactivity/09.jpg",
+     "lec": "Biophysics exercises 1",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Multiplies by 3, not 2³.",
+    "Only 2 half-lives.",
+    "Only 1 half-life."
+   ]
+  },
+  {
+   "q": "A beam loses 95% of its intensity through 1 cm of material. Its HVL is about:",
+   "options": [
+    "0.23 cm",
+    "0.5 cm",
+    "0.05 cm",
+    "1 cm"
+   ],
+   "why": "µ = ln 20 ≈ 3 cm⁻¹, HVL = 0.693/3.",
+   "tags": [
+    "HVL"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radioactivity/10.jpg",
+     "lec": "Biophysics exercises 1",
+     "n": 10
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "That would be 50% loss."
+   ]
+  },
+  {
+   "q": "A lead shield has µ = 0.6 cm⁻¹. Which are true?",
+   "options": [
+    "Its HVL is about 1.15 cm",
+    "A 5 mm shield stops less than half the photons",
+    "A 5 mm shield stops 95% of the photons",
+    "Its HVL is 0.6 cm"
+   ],
+   "why": "0.693/0.6. Through 0.5 cm, e^(−0.3) ≈ 0.74 passes.",
+   "tags": [
+    "HVL"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radioactivity/11.jpg",
+     "lec": "Biophysics exercises 1",
+     "n": 11
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "0.693/0.6.",
+    "About 26% stopped.",
+    "No.",
+    "µ is not the HVL."
+   ]
+  },
+  {
+   "q": "To divide 1.25 MeV cobalt photons by 1000 with lead of HVL 1 cm, you need:",
+   "options": [
+    "About 10 cm",
+    "About 3 cm",
+    "About 100 cm",
+    "About 1 cm"
+   ],
+   "why": "2¹⁰ = 1024.",
+   "tags": [
+    "HVL"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radioactivity/12.jpg",
+     "lec": "Biophysics exercises 1",
+     "n": 12
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "That divides by 8.",
+    "Far too much.",
+    "That halves it."
+   ]
+  },
+  {
+   "q": "The annihilation reaction:",
+   "options": [
+    "Happens when a positron meets matter",
+    "Gives two 511 keV photons",
+    "Is the basis of PET",
+    "Gives two electrons at 90°"
+   ],
+   "why": "Two photons at 180°.",
+   "tags": [
+    "annihilation"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radioactivity/13.jpg",
+     "lec": "Biophysics exercises 1",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Positron meets an electron.",
+    "Yes.",
+    "Coincidence detection.",
+    "Photons at 180°."
+   ]
+  },
+  {
+   "q": "Alpha particles:",
+   "options": [
+    "Have straight trajectories",
+    "Have a high LET",
+    "Are light particles",
+    "Are used in imaging"
+   ],
+   "why": "They are heavy, and used in therapy, not imaging.",
+   "tags": [
+    "alpha"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radioactivity/14.jpg",
+     "lec": "Biophysics exercises 1",
+     "n": 14
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Heavy particles.",
+    "Dense ionisation.",
+    "Heavy.",
+    "Too short range to image."
+   ]
+  },
+  {
+   "q": "The photoelectric effect:",
+   "options": [
+    "Occurs between a photon and a bound electron",
+    "Produces a scattered photon",
+    "Occurs between an electron and matter",
+    "Has no medical use"
+   ],
+   "why": "The photon is fully absorbed. It makes image contrast.",
+   "tags": [
+    "photoelectric"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radioactivity/15.jpg",
+     "lec": "Biophysics exercises 1",
+     "n": 15
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "That is Compton.",
+    "It is a photon interaction.",
+    "Radiology contrast."
+   ]
+  },
+  {
+   "q": "0.2 cm of a material stops 50% of a beam.",
+   "options": [
+    "0.4 cm stops 75% of the beam",
+    "µ is higher in bone than in blood",
+    "The HVL is 0.4 cm",
+    "µ is 0.035 m"
+   ],
+   "why": "HVL = 0.2 cm, so µ ≈ 3.5 cm⁻¹. µ is in m⁻¹ or cm⁻¹, never in m.",
+   "tags": [
+    "attenuation"
+   ],
+   "level": "application",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radioactivity/16.jpg",
+     "lec": "Biophysics exercises 1",
+     "n": 16
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Two HVL.",
+    "Bone is denser.",
+    "0.2 cm.",
+    "Wrong value and unit."
+   ]
+  },
+  {
+   "q": "Iodine isotopes in medicine:",
+   "options": [
+    "I-123, a γ emitter, for thyroid scintigraphy",
+    "I-127, stable, as an X-ray contrast agent",
+    "I-131, β⁻, for thyroid cancer therapy",
+    "I-123 for PET"
+   ],
+   "why": "PET needs a β⁺ emitter.",
+   "tags": [
+    "iodine"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radioactivity/17.jpg",
+     "lec": "Biophysics exercises 1",
+     "n": 17
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "High Z absorbs X-rays.",
+    "Yes.",
+    "Not a positron emitter."
+   ]
+  },
+  {
+   "q": "Photon interactions with matter:",
+   "options": [
+    "Include the Compton effect",
+    "Include the photoelectric effect",
+    "The Compton effect gives a scattered photon",
+    "The photoelectric effect gives a scattered photon"
+   ],
+   "why": "The photoelectric photon is absorbed.",
+   "tags": [
+    "photons"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radioactivity/18.jpg",
+     "lec": "Biophysics exercises 1",
+     "n": 18
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Absorbed."
+   ]
+  },
+  {
+   "q": "Technetium-99m:",
+   "options": [
+    "Comes from molybdenum-99",
+    "Is used in scintigraphy",
+    "Emits 511 keV photons",
+    "Comes from a secular equilibrium"
+   ],
+   "why": "140 keV. The generator is in transient equilibrium.",
+   "tags": [
+    "Tc-99m"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radioactivity/19.jpg",
+     "lec": "Biophysics exercises 1",
+     "n": 19
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Generator.",
+    "Yes.",
+    "140 keV.",
+    "Transient."
+   ]
+  },
+  {
+   "q": "The gamma camera:",
+   "options": [
+    "Is a scintillation detector",
+    "Has a collimator, crystal and photomultiplier, in that order",
+    "Is used in scintigraphy",
+    "Detects braking X-rays"
+   ],
+   "why": "It detects γ photons.",
+   "tags": [
+    "gamma camera"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radioactivity/20.jpg",
+     "lec": "Biophysics exercises 1",
+     "n": 20
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "NaI crystal.",
+    "Yes.",
+    "Yes.",
+    "γ photons."
+   ]
+  },
+  {
+   "q": "The activity meter, or dose calibrator:",
+   "options": [
+    "Is a gas-filled ionisation chamber",
+    "Measures a radiopharmaceutical's activity before injection",
+    "Is a scintillation detector"
+   ],
+   "why": "It measures the syringe before injection.",
+   "tags": [
+    "activity meter"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radioactivity/21.jpg",
+     "lec": "Biophysics exercises 1",
+     "n": 21
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Gas-filled."
+   ]
+  },
+  {
+   "q": "X-rays:",
+   "options": [
+    "Are electromagnetic waves",
+    "Can come from electronic rearrangement",
+    "Bremsstrahlung is used in radiodiagnosis",
+    "Come only after electron capture"
+   ],
+   "why": "Fluorescence X-rays follow any inner vacancy.",
+   "tags": [
+    "X-rays"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radioactivity/22.jpg",
+     "lec": "Biophysics exercises 1",
+     "n": 22
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Fluorescence.",
+    "Coolidge tube.",
+    "Not only."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Z rises by 1?",
+   "back": "β⁻."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Z falls by 1?",
+   "back": "β⁺ or electron capture."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "HVL formula?",
+   "back": "0.693/µ."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Attenuate by 1000?",
+   "back": "About 10 HVL."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Annihilation?",
+   "back": "Two 511 keV photons at 180°."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Tc-99m energy?",
+   "back": "140 keV."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 20,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["biophys1-exercises-radiobiology"] = {
+ "id": "biophys1-exercises-radiobiology",
+ "subject": "biophys1",
+ "group": "Ionising radiation",
+ "title": "Biophysics exercises 2: X-rays, radiobiology and radiation protection",
+ "sourceFile": "Biophysics Exercises 2 (Biophysics, Pr. H. Guerrouj, 2025-26)",
+ "sourceUrl": "https://drive.google.com/file/d/1u62EAkBmpSYr1F7i2BVCUxAGMjySZr66/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the professor's exercise sheet.</strong> It has no corrections, so answers come from the radiobiology, radiation protection and applications lectures. The Coolidge tube diagram, the physician's domains question and three options that depend on wording were left out. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Key points",
+   "html": "<ul><li>Radiopharmaceuticals: diagnosis <strong>and</strong> therapy, can be given into a joint, can target tumour antigens.</li><li>X-ray imaging is <strong>morphological</strong>. Bone looks white because it <strong>attenuates more</strong>. CT is sectional. Attenuation is exponential, HVL is a <strong>thickness</strong> that halves the beam, and contrast depends on the tissues' µ.</li><li>Equivalent dose: absorbed dose × radiation factor. Deterministic effects have a <strong>threshold</strong> and appear in everyone above it. Stochastic effects come from <strong>DNA mutations</strong>: their probability, not severity, rises with dose.</li><li>Oxygen <strong>enhances</strong> radiation effects, so hypoxic tumours are <strong>radioresistant</strong>. Catalase is a defence. Free radicals cause damage. DNA damage is the most important.</li><li>Radiosensitivity: dividing cells (lymphocytes, stem cells, gut epithelium) more than stable ones (liver, muscle, glia).</li><li>Protection: 3 principles (justification, optimisation, limitation) and 3 rules (<strong>time, distance, shielding</strong>). Dose falls with the square of distance. Shielding is against external exposure.</li><li>Limits: public <strong>1 mSv</strong>, category B <strong>6 mSv</strong>, category A <strong>20 mSv</strong> per year, pregnant worker abdomen below 1 mSv. National bodies in Morocco: <strong>CNRP</strong> and <strong>AMSSNuR</strong>. ICRP and IAEA are international.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Bone white: attenuates more.",
+  "HVL is a thickness.",
+  "Hypoxia: radioresistance.",
+  "Public 1, B 6, A 20 mSv/yr.",
+  "Deterministic: threshold. Stochastic: probability rises."
+ ],
+ "mcqs": [
+  {
+   "q": "Radiopharmaceuticals:",
+   "options": [
+    "Can be given into a joint",
+    "Can target tumour antigens",
+    "Are used only for diagnosis",
+    "Are chosen only by biological half-life"
+   ],
+   "why": "They are also used in therapy, and chosen on physical and biological criteria.",
+   "tags": [
+    "radiopharm"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radiobiology/02.jpg",
+     "lec": "Biophysics exercises 2",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Radiosynoviorthesis.",
+    "Radioimmunotherapy.",
+    "Also therapy.",
+    "Physical half-life and emission matter too."
+   ]
+  },
+  {
+   "q": "X-rays:",
+   "options": [
+    "Are electromagnetic waves",
+    "Can be produced by electronic rearrangement",
+    "Bremsstrahlung X-rays are used in radiology",
+    "Are produced only after electron capture"
+   ],
+   "why": "Any inner-shell vacancy gives fluorescence X-rays.",
+   "tags": [
+    "X-rays"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radiobiology/04.jpg",
+     "lec": "Biophysics exercises 2",
+     "n": 4
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Fluorescence.",
+    "Coolidge tube.",
+    "Not only."
+   ]
+  },
+  {
+   "q": "X-ray examinations:",
+   "options": [
+    "Are morphological imaging",
+    "Can use film as a detector",
+    "CT is sectional imaging with X-rays",
+    "Bone is white because X-rays cross it more"
+   ],
+   "why": "Bone attenuates more, so fewer photons reach the film.",
+   "tags": [
+    "radiology"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radiobiology/05.jpg",
+     "lec": "Biophysics exercises 2",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Anatomy.",
+    "Yes.",
+    "Yes.",
+    "The reverse."
+   ]
+  },
+  {
+   "q": "Attenuation of the X-ray beam:",
+   "options": [
+    "Follows a decreasing exponential",
+    "Image contrast depends on the tissues' µ",
+    "The HVL is in m⁻¹",
+    "The HVL reduces the beam by ln 2"
+   ],
+   "why": "HVL is a thickness that halves the beam.",
+   "tags": [
+    "attenuation"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radiobiology/06.jpg",
+     "lec": "Biophysics exercises 2",
+     "n": 6
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "N = N₀e^(−µx).",
+    "Yes.",
+    "µ is in m⁻¹.",
+    "By a factor of 2."
+   ]
+  },
+  {
+   "q": "Which are correct?",
+   "options": [
+    "Scintigraphy is emission imaging",
+    "A radiopharmaceutical is a vector labelled with a γ or β⁺ emitter",
+    "Detection uses a gamma camera or PET",
+    "Scintigraphy is used for diagnosis"
+   ],
+   "why": "All four are true.",
+   "tags": [
+    "scintigraphy"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radiobiology/07.jpg",
+     "lec": "Biophysics exercises 2",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Yes."
+   ]
+  },
+  {
+   "q": "In radiobiology:",
+   "options": [
+    "Equivalent dose is absorbed dose × radiation weighting factor",
+    "Cellular effects can be death or mutation",
+    "Deterministic effects have a threshold"
+   ],
+   "why": "All three are true.",
+   "tags": [
+    "radiobiology"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radiobiology/08.jpg",
+     "lec": "Biophysics exercises 2",
+     "n": 8
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes."
+   ]
+  },
+  {
+   "q": "In radiation protection:",
+   "options": [
+    "There are three fundamental principles",
+    "Dose is inversely proportional to the square of distance",
+    "A lead syringe shield reduces hand exposure",
+    "Shielding reduces internal contamination"
+   ],
+   "why": "Shielding is against external exposure.",
+   "tags": [
+    "protection"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radiobiology/09.jpg",
+     "lec": "Biophysics exercises 2",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Justification, optimisation, limitation.",
+    "Yes.",
+    "Yes.",
+    "External."
+   ]
+  },
+  {
+   "q": "Which are correct?",
+   "options": [
+    "Oxygen enhances radiation effects",
+    "Effects on DNA are the most significant",
+    "Irradiation always kills the cell"
+   ],
+   "why": "Cells can repair or survive with mutations.",
+   "tags": [
+    "radiobiology"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radiobiology/10.jpg",
+     "lec": "Biophysics exercises 2",
+     "n": 10
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which are correct?",
+   "options": [
+    "Hypoxic tumours are radioresistant",
+    "Catalases enhance radiation effects",
+    "Free radicals repair damage"
+   ],
+   "why": "Catalase is a defence. Radicals cause the damage.",
+   "tags": [
+    "modifiers"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radiobiology/11.jpg",
+     "lec": "Biophysics exercises 2",
+     "n": 11
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "They protect.",
+    "They damage."
+   ]
+  },
+  {
+   "q": "About radiation protection:",
+   "options": [
+    "The three rules are distance, time and shielding",
+    "A pregnant worker is limited to 1 mSv at the abdomen",
+    "The public limit is 6 mSv per year"
+   ],
+   "why": "Public 1 mSv.",
+   "tags": [
+    "protection"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radiobiology/12.jpg",
+     "lec": "Biophysics exercises 2",
+     "n": 12
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "1 mSv."
+   ]
+  },
+  {
+   "q": "Cellular radiosensitivity:",
+   "options": [
+    "Lymphocytes are more sensitive than hepatocytes",
+    "Stem cells are more sensitive than muscle cells",
+    "Gut epithelium is more sensitive than glia",
+    "Glia are more sensitive than lymphocytes"
+   ],
+   "why": "Dividing cells are the most sensitive.",
+   "tags": [
+    "radiosensitivity"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radiobiology/13.jpg",
+     "lec": "Biophysics exercises 2",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "The reverse."
+   ]
+  },
+  {
+   "q": "Radiolysis and DNA damage:",
+   "options": [
+    "Radiolysis radicals can damage DNA",
+    "Lesions can affect coding regions",
+    "Faulty repair can create initiated cells",
+    "A free radical is always a negative ion"
+   ],
+   "why": "A radical has an unpaired electron and can be neutral, like •OH.",
+   "tags": [
+    "DNA"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radiobiology/14.jpg",
+     "lec": "Biophysics exercises 2",
+     "n": 14
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "•OH.",
+    "Yes.",
+    "First step to cancer.",
+    "•OH is neutral."
+   ]
+  },
+  {
+   "q": "Dose limits:",
+   "options": [
+    "The public limit is 1 mSv per year",
+    "Medical doses can reach high values",
+    "Category B is 6 to 20 mSv per year",
+    "Category A is below 6 mSv per year"
+   ],
+   "why": "B is 6 mSv, A is 20 mSv.",
+   "tags": [
+    "limits"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radiobiology/15.jpg",
+     "lec": "Biophysics exercises 2",
+     "n": 15
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "That range is A.",
+    "That is B."
+   ]
+  },
+  {
+   "q": "National, not international, radiation protection bodies:",
+   "options": [
+    "CNRP",
+    "AMSSNuR",
+    "ICRP",
+    "IAEA"
+   ],
+   "why": "Both Moroccan.",
+   "tags": [
+    "bodies"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radiobiology/16.jpg",
+     "lec": "Biophysics exercises 2",
+     "n": 16
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Morocco.",
+    "Morocco.",
+    "International.",
+    "International."
+   ]
+  },
+  {
+   "q": "Radiation effects in a population:",
+   "options": [
+    "Deterministic effects appear only above a threshold",
+    "Above the threshold, all exposed people show the deterministic effect",
+    "DNA mutations cause deterministic effects",
+    "Stochastic severity rises with dose"
+   ],
+   "why": "Mutations cause stochastic effects, whose probability rises.",
+   "tags": [
+    "effects"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-radiobiology/17.jpg",
+     "lec": "Biophysics exercises 2",
+     "n": 17
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Stochastic.",
+    "Probability, not severity."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Bone white on X-ray?",
+   "back": "It attenuates more."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "HVL?",
+   "back": "Thickness that halves the beam."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Oxygen effect?",
+   "back": "Enhances damage, hypoxic tumours resist."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Dose limits?",
+   "back": "Public 1, B 6, A 20 mSv/yr."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Moroccan bodies?",
+   "back": "CNRP, AMSSNuR."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 15,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["biophys1-exercises-optics"] = {
+ "id": "biophys1-exercises-optics",
+ "subject": "biophys1",
+ "group": "Senses",
+ "title": "Biophysics exercises 3: optics of the eye",
+ "sourceFile": "Biophysics Exercises 3 (Biophysics, Pr. H. Guerrouj, 2025-26)",
+ "sourceUrl": "https://drive.google.com/file/d/1FwK-X0I2oq4s6tdNm4ZnGjUjFt3X8LQW/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the professor's exercise sheet.</strong> It has no corrections, so answers come from the optics of vision lecture. The three against-the-rule astigmatism questions and the glasses-power calculation were left out because the lecture does not cover them. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Key points",
+   "html": "<ul><li>Geometrical optics rests on <strong>Fermat's principle</strong>. Visible light: <strong>380 to 700 nm</strong>. Snell-Descartes laws cover reflection and refraction.</li><li>Diopter power P = (n₂ − n₁)/r. The eye has <strong>four diopters</strong>: cornea +48 and −6 D, lens +8 and +14 D, total about <strong>64 D</strong> at rest, mostly from the anterior cornea.</li><li><strong>Stigmatism</strong>: one object point gives one image point. <strong>Astigmatism</strong>: a point gives a stretched spot.</li><li><strong>Accommodation</strong> raises the eye's power for near vision, mainly through the lens, and falls with age. Far point of the normal eye: <strong>infinity</strong>.</li><li>Visual acuity is the eye's <strong>resolving power</strong>. Amblyopia is a neural problem of binocular development.</li><li><strong>Myopia</strong>: image in front of the retina, eye too powerful or too long, blurred distance vision, diverging lenses. <strong>Hyperopia</strong>: image behind, eye not powerful enough. Refractive surgery reshapes the cornea.</li><li><strong>Presbyopia</strong>: loss of accommodation, appears later in myopes, corrected with converging lenses.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Fermat. 380-700 nm.",
+  "P = (n₂ − n₁)/r.",
+  "4 diopters, about 64 D, mostly cornea +48 D.",
+  "Myopia: in front, too long. Hyperopia: behind.",
+  "Presbyopia: accommodation, converging lenses."
+ ],
+ "mcqs": [
+  {
+   "q": "Geometrical optics rests on:",
+   "options": [
+    "Fermat's principle",
+    "The uncertainty principle",
+    "The superposition principle",
+    "The duplication principle"
+   ],
+   "why": "The light ray and Snell-Descartes laws follow from it.",
+   "tags": [
+    "principle"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-optics/02.jpg",
+     "lec": "Biophysics exercises 3",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Quantum physics.",
+    "Waves.",
+    "Not a principle."
+   ]
+  },
+  {
+   "q": "Visible light lies between:",
+   "options": [
+    "380 and 700 nm",
+    "400 and 800 nm",
+    "200 and 400 nm",
+    "500 and 1000 nm"
+   ],
+   "why": "As in the lecture.",
+   "tags": [
+    "light"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-optics/02.jpg",
+     "lec": "Biophysics exercises 3",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Not the lecture's range.",
+    "Ultraviolet.",
+    "Into infrared."
+   ]
+  },
+  {
+   "q": "Snell-Descartes laws deal with:",
+   "options": [
+    "Refraction of light",
+    "Reflection of light",
+    "Diffraction of sound",
+    "Dispersion of sound"
+   ],
+   "why": "There is a law of reflection and a law of refraction.",
+   "tags": [
+    "Snell"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-optics/03.jpg",
+     "lec": "Biophysics exercises 3",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "n₁ sin i₁ = n₂ sin i₂.",
+    "Equal angles.",
+    "Not optics.",
+    "Not optics."
+   ]
+  },
+  {
+   "q": "The power of a spherical diopter is proportional to:",
+   "options": [
+    "The difference of refractive indices",
+    "The inverse of the radius of curvature",
+    "The wavelength",
+    "The thickness"
+   ],
+   "why": "P = (n₂ − n₁)/r.",
+   "tags": [
+    "power"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-optics/03.jpg",
+     "lec": "Biophysics exercises 3",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Numerator.",
+    "Denominator.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "In the eye's model, how many diopters are used?",
+   "options": [
+    "4",
+    "2",
+    "3",
+    "5"
+   ],
+   "why": "Two corneal and two lens surfaces.",
+   "tags": [
+    "model"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-optics/04.jpg",
+     "lec": "Biophysics exercises 3",
+     "n": 4
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Ocular accommodation is:",
+   "options": [
+    "Increasing the eye's power to see near objects",
+    "Reducing the eye's power",
+    "Changing the cornea's curvature",
+    "Changing the iris size"
+   ],
+   "why": "The lens bulges.",
+   "tags": [
+    "accommodation"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-optics/04.jpg",
+     "lec": "Biophysics exercises 3",
+     "n": 4
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "The reverse.",
+    "The lens changes.",
+    "That is the pupil."
+   ]
+  },
+  {
+   "q": "In a normal eye, the far point is at:",
+   "options": [
+    "Infinity",
+    "1 m",
+    "25 cm",
+    "50 cm"
+   ],
+   "why": "Seen sharp without accommodation.",
+   "tags": [
+    "far point"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-optics/05.jpg",
+     "lec": "Biophysics exercises 3",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Near point region.",
+    "No."
+   ]
+  },
+  {
+   "q": "Stigmatism means:",
+   "options": [
+    "One object point gives one image point",
+    "Light travels in straight lines",
+    "Light reflects perfectly",
+    "The image is distorted"
+   ],
+   "why": "Astigmatism loses this.",
+   "tags": [
+    "stigmatism"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-optics/06.jpg",
+     "lec": "Biophysics exercises 3",
+     "n": 6
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Rectilinear propagation.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "In optics, astigmatism is:",
+   "options": [
+    "A point object giving a stretched spot",
+    "A double image",
+    "A refraction problem inside the media",
+    "Perfect focusing"
+   ],
+   "why": "Different curvatures in different meridians.",
+   "tags": [
+    "astigmatism"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-optics/07.jpg",
+     "lec": "Biophysics exercises 3",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Diplopia.",
+    "Too vague.",
+    "No."
+   ]
+  },
+  {
+   "q": "The image focal point of a diopter is where:",
+   "options": [
+    "Rays parallel to the axis converge after refraction",
+    "All incident rays cross",
+    "The object is",
+    "Furthest from the source"
+   ],
+   "why": "F′.",
+   "tags": [
+    "focal point"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-optics/07.jpg",
+     "lec": "Biophysics exercises 3",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The anterior cornea's power is about:",
+   "options": [
+    "48 D",
+    "40 D",
+    "42 D",
+    "50 D"
+   ],
+   "why": "The largest diopter.",
+   "tags": [
+    "cornea"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-optics/08.jpg",
+     "lec": "Biophysics exercises 3",
+     "n": 8
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The eye's total power at rest is about:",
+   "options": [
+    "64 D",
+    "48 D",
+    "52 D",
+    "60 D"
+   ],
+   "why": "48 − 6 + 8 + 14.",
+   "tags": [
+    "total"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-optics/08.jpg",
+     "lec": "Biophysics exercises 3",
+     "n": 8
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Cornea only.",
+    "No.",
+    "Close but not the lecture's value."
+   ]
+  },
+  {
+   "q": "Visual acuity is:",
+   "options": [
+    "The eye's resolving power",
+    "Colour discrimination",
+    "Light adaptation",
+    "Motion perception"
+   ],
+   "why": "Normal: 1 minute of arc, 10/10.",
+   "tags": [
+    "acuity"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-optics/09.jpg",
+     "lec": "Biophysics exercises 3",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Amblyopia comes from:",
+   "options": [
+    "A deficit in the neural development of binocular vision",
+    "A corneal refraction problem",
+    "A lens deformation",
+    "Early ageing of the eye"
+   ],
+   "why": "Patch the healthy eye before age 6.",
+   "tags": [
+    "amblyopia"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-optics/09.jpg",
+     "lec": "Biophysics exercises 3",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "An ametropia is:",
+   "options": [
+    "A disorder of ocular refraction",
+    "A convergence defect",
+    "Corneal inflammation",
+    "Retinal degeneration"
+   ],
+   "why": "Myopia, hyperopia, astigmatism.",
+   "tags": [
+    "ametropia"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-optics/10.jpg",
+     "lec": "Biophysics exercises 3",
+     "n": 10
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Keratitis.",
+    "No."
+   ]
+  },
+  {
+   "q": "In myopia, the image of a distant point forms:",
+   "options": [
+    "In front of the retina",
+    "Behind the retina",
+    "On the retina",
+    "Blurred at all distances"
+   ],
+   "why": "Eye too powerful or too long.",
+   "tags": [
+    "myopia"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-optics/10.jpg",
+     "lec": "Biophysics exercises 3",
+     "n": 10
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Hyperopia.",
+    "Normal eye.",
+    "Near vision is clear."
+   ]
+  },
+  {
+   "q": "Axial myopia is caused by:",
+   "options": [
+    "An eye that is too long",
+    "Too much corneal curvature",
+    "A weak lens",
+    "A higher lens index"
+   ],
+   "why": "The others give refractive myopia or hyperopia.",
+   "tags": [
+    "axial myopia"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-optics/11.jpg",
+     "lec": "Biophysics exercises 3",
+     "n": 11
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Curvature myopia.",
+    "Hyperopia.",
+    "Index myopia."
+   ]
+  },
+  {
+   "q": "Hyperopia is:",
+   "options": [
+    "An eye that is not powerful enough",
+    "An eye that is too long",
+    "An eye that is too powerful",
+    "Excess corneal curvature"
+   ],
+   "why": "Image behind the retina.",
+   "tags": [
+    "hyperopia"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-optics/11.jpg",
+     "lec": "Biophysics exercises 3",
+     "n": 11
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Myopia.",
+    "Myopia.",
+    "Myopia."
+   ]
+  },
+  {
+   "q": "An eye with blurred distance vision corrected by spherical lenses is:",
+   "options": [
+    "Myopic",
+    "Emmetropic",
+    "Presbyopic",
+    "Hyperopic"
+   ],
+   "why": "Diverging spherical lenses.",
+   "tags": [
+    "myopia"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-optics/12.jpg",
+     "lec": "Biophysics exercises 3",
+     "n": 12
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No defect.",
+    "Near vision.",
+    "A young hyperope accommodates for distance."
+   ]
+  },
+  {
+   "q": "Accommodation:",
+   "options": [
+    "Is essential for near vision",
+    "Is mainly due to the lens",
+    "Decreases with age",
+    "Is a corneal sphericity defect"
+   ],
+   "why": "It is a normal process.",
+   "tags": [
+    "accommodation"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-optics/13.jpg",
+     "lec": "Biophysics exercises 3",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Presbyopia.",
+    "That is astigmatism."
+   ]
+  },
+  {
+   "q": "Refractive surgery for myopia:",
+   "options": [
+    "Corrects the cornea's curvature",
+    "Shortens the eye",
+    "Increases lens power",
+    "Lowers lens index"
+   ],
+   "why": "It flattens the cornea.",
+   "tags": [
+    "surgery"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-optics/15.jpg",
+     "lec": "Biophysics exercises 3",
+     "n": 15
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Presbyopia:",
+   "options": [
+    "Is a disorder of accommodation",
+    "Appears later in myopes",
+    "Is a disorder of distance vision",
+    "Is corrected with diverging lenses"
+   ],
+   "why": "Converging lenses for near vision.",
+   "tags": [
+    "presbyopia"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-optics/19.jpg",
+     "lec": "Biophysics exercises 3",
+     "n": 19
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Near vision.",
+    "Converging."
+   ]
+  },
+  {
+   "q": "About the eye's dioptrics:",
+   "options": [
+    "Its power comes mainly from the anterior cornea",
+    "The model has three diopters",
+    "Total power at rest is 74 D",
+    "The anterior lens surface faces the vitreous"
+   ],
+   "why": "Four diopters, about 64 D. The anterior lens faces aqueous humour.",
+   "tags": [
+    "dioptrics"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/biophys1-exercises-optics/20.jpg",
+     "lec": "Biophysics exercises 3",
+     "n": 20
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Four.",
+    "About 64 D.",
+    "Aqueous humour."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Optics principle?",
+   "back": "Fermat."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Diopter power?",
+   "back": "(n₂ − n₁)/r."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Eye power?",
+   "back": "About 64 D, cornea +48."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Myopia?",
+   "back": "Image in front, diverging lens."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Presbyopia?",
+   "back": "Lost accommodation, converging lens."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 23,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
  }
 };

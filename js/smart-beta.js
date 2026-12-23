@@ -416,7 +416,7 @@
     id = String(id || "");
     var m = /^mix:([^:+]+):/.exec(id);
     if (m) return m[1];
-    return /^(mix:|mistakes|weak|paper)/.test(id) ? null : id || null;
+    return /^(mix:|mistakes|saved|weak|paper)/.test(id) ? null : id || null;
   }
 
   /* ---------- student reports (beta): a reason, a note, sent through Sina's existing report channel ---------- */

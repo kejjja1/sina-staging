@@ -7799,3 +7799,1531 @@ SINA.lectures["anat2-perineum"] = {
   }
  ]
 };
+SINA.lectures["anat2-peritoneum"] = {
+ "id": "anat2-peritoneum",
+ "subject": "anat2",
+ "group": "Abdominal wall and digestive tract",
+ "title": "Peritoneum and compartments of the peritoneal cavity",
+ "sourceFile": "Peritoneum and compartments of peritoneal cavity (Anatomy 2, Prof. A. Souadka, lecture 4, 2025-26)",
+ "sourceUrl": "https://drive.google.com/file/d/1NZY0zc4AD9Kte7I3RYXNb5N9e1r4P-Dg/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "The peritoneum",
+   "html": "<ul><li>One of three <strong>serous membranes</strong> with the pleura and pericardium: a single layer of <strong>mesothelial cells</strong> that secrete lubricating fluid. The diaphragm separates thoracic serosae from the peritoneum.</li><li><strong>Parietal peritoneum</strong> lines the abdominal and pelvic walls, diaphragm and pelvic floor. <strong>Visceral peritoneum</strong> covers the organs.</li><li>Structure: mesothelium, interstitium, endothelium of capillaries.</li><li>Functions: <strong>lubrication</strong> for breathing, digestion and peristalsis. <strong>Immune surveillance</strong>: <strong>milky spots</strong> of the greater omentum hold macrophages and lymphocytes. <strong>Fluid exchange</strong>: stomata in the diaphragm and omentum drain into lymphatics. When this fails, <strong>ascites</strong> (as in cirrhosis). <strong>Support</strong> of organs. <strong>Peritoneal dialysis</strong>: a highly permeable natural membrane.</li><li>The <strong>peritoneal cavity</strong> is a potential space between the two layers, seen only with air, fluid or tumour. <strong>Closed in males</strong>, <strong>open in females</strong> through the uterine tubes.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Omenta",
+   "html": "<ul><li>Peritoneal folds: <strong>omenta</strong>, <strong>mesenteries</strong>, <strong>ligaments</strong>.</li><li><strong>Greater omentum</strong>: apron from the <strong>greater curvature</strong> of the stomach and first part of the duodenum, fused to the front of the <strong>transverse colon</strong>. <strong>Four layers</strong>, fat, milky spots. Sticks to inflamed organs: the <strong>policeman of the abdomen</strong>. Adhesions after surgery can obstruct the bowel. Omental cake in carcinomatosis.</li><li><strong>Lesser omentum</strong>: from the <strong>lesser curvature</strong> and first part of the duodenum to the liver. <strong>Hepatogastric</strong> and <strong>hepatoduodenal</strong> ligaments.</li><li>The hepatoduodenal ligament holds the <strong>portal triad</strong>: <strong>portal vein, hepatic artery proper, common bile duct</strong>. Compressing it (<strong>Pringle manoeuvre</strong>) controls liver bleeding. The <strong>epiploic foramen (of Winslow)</strong> lies behind it.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Mesenteries and ligaments",
+   "html": "<ul><li>A <strong>mesentery</strong> attaches an intraperitoneal organ to the posterior wall and carries its vessels, lymphatics and nerves.</li><li><strong>Mesentery of the small intestine</strong>: jejunum and ileum, branches of the <strong>SMA</strong>. Root runs obliquely from the <strong>duodenojejunal junction (L2)</strong> to the <strong>ileocaecal junction</strong>.</li><li><strong>Transverse mesocolon</strong>: suspends the transverse colon and divides the greater sac into <strong>supracolic and infracolic</strong> compartments.</li><li><strong>Sigmoid mesocolon</strong>: carries the <strong>IMA</strong> branches. <strong>Mesoappendix</strong>: carries the appendicular artery.</li><li>Ligaments: <strong>falciform</strong> (liver to anterior wall, with the <strong>ligamentum teres</strong>, remnant of the umbilical vein), <strong>gastrocolic</strong> (part of greater omentum), <strong>gastrosplenic</strong> (short gastric and left gastro-epiploic vessels), <strong>splenorenal</strong> (splenic vessels and <strong>tail of pancreas</strong>), <strong>phrenicocolic</strong> (left colic flexure to diaphragm, blocks fluid), coronary and triangular ligaments of the liver, ligament of Treitz.</li><li>Liver: intraperitoneal except the <strong>bare area</strong>. Duodenum mostly retroperitoneal, jejunum and ileum intraperitoneal. Pancreas retroperitoneal <strong>except the tail</strong>.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Compartments",
+   "html": "<ul><li><strong>Greater sac</strong>: the largest part, where fluid, blood or pus collect. Divided by the transverse mesocolon.</li><li><strong>Supracolic</strong>: stomach, liver, gallbladder, spleen. Right and left subphrenic spaces and the <strong>hepatorenal recess (Morison's pouch)</strong>, the most dependent part in a <strong>supine</strong> patient, checked in <strong>FAST</strong> ultrasound.</li><li><strong>Infracolic</strong>: small intestine, ascending and descending colon. The root of the mesentery divides it into right and left infracolic spaces, which open into the pelvis.</li><li><strong>Paracolic gutters</strong>: the <strong>right is wider</strong> and leads to the right subphrenic space and Morison's pouch (appendicitis can spread up). The <strong>left is narrowed by the phrenicocolic ligament</strong>, so diverticulitis rarely spreads up.</li><li><strong>Lesser sac (omental bursa)</strong>: behind the stomach, in front of the pancreas. Anterior: lesser omentum, stomach, gastrocolic ligament. Posterior: pancreas, left kidney, left adrenal. Superior: liver, diaphragm. Inferior: transverse mesocolon. Opens into the greater sac by the <strong>epiploic foramen</strong>. Site of pseudocysts, abscesses, internal hernias.</li><li><strong>Pelvis</strong>: males, <strong>rectovesical pouch</strong>. Females, <strong>rectouterine pouch (of Douglas)</strong>, the first site of fluid when upright, and the vesicouterine pouch.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "Fluid, vessels, nerves and clinic",
+   "html": "<ul><li>Fluid rises with diaphragmatic movement and falls with gravity and peristalsis. <strong>Diaphragmatic lymphatic absorption</strong> is the main drainage, which explains pleural effusions in peritonitis.</li><li><strong>Parietal</strong>: epigastric, intercostal and lumbar arteries, systemic veins, intercostal, phrenic and obturator nerves: <strong>sharp, well-localised somatic pain</strong>.</li><li><strong>Visceral</strong>: coeliac trunk, SMA, IMA, portal drainage, splanchnic nerves T5 to L2: <strong>dull, poorly localised pain</strong>.</li><li>Clinical: ascites, <strong>pneumoperitoneum</strong> (air in the cavity), peritonitis, cytoreductive surgery with <strong>HIPEC</strong>.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Parietal and visceral layers. Closed in males, open in females.",
+  "Greater omentum: 4 layers, milky spots, policeman.",
+  "Hepatoduodenal ligament: portal triad. Pringle.",
+  "Epiploic foramen behind hepatoduodenal ligament.",
+  "Mesentery root L2 to ileocaecal junction.",
+  "Transverse mesocolon: supra/infracolic.",
+  "Splenorenal: tail of pancreas.",
+  "Morison's pouch: supine. Douglas: upright female.",
+  "Right gutter open, left blocked by phrenicocolic ligament.",
+  "Parietal pain sharp, visceral dull."
+ ],
+ "mcqs": [
+  {
+   "q": "The peritoneum is lined by:",
+   "options": [
+    "A single layer of mesothelial cells",
+    "Stratified squamous epithelium",
+    "Ciliated columnar epithelium",
+    "Transitional epithelium"
+   ],
+   "why": "They secrete lubricating fluid.",
+   "tags": [
+    "serosa"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/anat2-peritoneum/06.jpg",
+     "lec": "Peritoneum",
+     "n": 6
+    },
+    {
+     "src": "files/slides/anat2-peritoneum/13.jpg",
+     "lec": "Peritoneum",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Skin.",
+    "Airways.",
+    "Bladder."
+   ]
+  },
+  {
+   "q": "The peritoneal cavity is:",
+   "options": [
+    "Closed in males and open in females through the uterine tubes",
+    "Open in males",
+    "Closed in both sexes",
+    "Filled with air normally"
+   ],
+   "why": "A potential space.",
+   "tags": [
+    "cavity"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/anat2-peritoneum/20.jpg",
+     "lec": "Peritoneum",
+     "n": 20
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Reversed.",
+    "No.",
+    "Air means pneumoperitoneum."
+   ]
+  },
+  {
+   "q": "The milky spots that give the omentum its immune role are in the:",
+   "options": [
+    "Greater omentum",
+    "Lesser omentum",
+    "Falciform ligament",
+    "Mesoappendix"
+   ],
+   "why": "Macrophages and lymphocytes.",
+   "tags": [
+    "functions"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/anat2-peritoneum/16.jpg",
+     "lec": "Peritoneum",
+     "n": 16
+    },
+    {
+     "src": "files/slides/anat2-peritoneum/25.jpg",
+     "lec": "Peritoneum",
+     "n": 25
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The greater omentum attaches to:",
+   "options": [
+    "The greater curvature of the stomach and the transverse colon",
+    "The lesser curvature and the liver",
+    "The liver and the diaphragm",
+    "The spleen and the kidney"
+   ],
+   "why": "Four layers of peritoneum.",
+   "tags": [
+    "omentum"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/anat2-peritoneum/24.jpg",
+     "lec": "Peritoneum",
+     "n": 24
+    },
+    {
+     "src": "files/slides/anat2-peritoneum/26.jpg",
+     "lec": "Peritoneum",
+     "n": 26
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Lesser omentum.",
+    "Coronary ligaments.",
+    "Splenorenal."
+   ]
+  },
+  {
+   "q": "The hepatoduodenal ligament contains:",
+   "options": [
+    "Portal vein, hepatic artery proper and common bile duct",
+    "Splenic artery and vein",
+    "Short gastric vessels",
+    "The ligamentum teres"
+   ],
+   "why": "The portal triad.",
+   "tags": [
+    "portal triad"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/anat2-peritoneum/29.jpg",
+     "lec": "Peritoneum",
+     "n": 29
+    },
+    {
+     "src": "files/slides/anat2-peritoneum/40.jpg",
+     "lec": "Peritoneum",
+     "n": 40
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Splenorenal.",
+    "Gastrosplenic.",
+    "Falciform."
+   ]
+  },
+  {
+   "q": "To control bleeding from the liver, a surgeon compresses:",
+   "options": [
+    "The hepatoduodenal ligament",
+    "The gastrocolic ligament",
+    "The falciform ligament",
+    "The splenorenal ligament"
+   ],
+   "why": "The Pringle manoeuvre.",
+   "tags": [
+    "Pringle"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/anat2-peritoneum/30.jpg",
+     "lec": "Peritoneum",
+     "n": 30
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The epiploic foramen lies:",
+   "options": [
+    "Behind the hepatoduodenal ligament",
+    "In front of the stomach",
+    "Below the transverse mesocolon",
+    "In the pelvis"
+   ],
+   "why": "It joins the greater and lesser sacs.",
+   "tags": [
+    "Winslow"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/anat2-peritoneum/30.jpg",
+     "lec": "Peritoneum",
+     "n": 30
+    },
+    {
+     "src": "files/slides/anat2-peritoneum/61.jpg",
+     "lec": "Peritoneum",
+     "n": 61
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The root of the small bowel mesentery runs from:",
+   "options": [
+    "The duodenojejunal junction at L2 to the ileocaecal junction",
+    "The pylorus to the caecum",
+    "The diaphragm to the pelvis",
+    "T12 to S3"
+   ],
+   "why": "It carries SMA branches.",
+   "tags": [
+    "mesentery"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/anat2-peritoneum/33.jpg",
+     "lec": "Peritoneum",
+     "n": 33
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The structure that divides the greater sac into supracolic and infracolic compartments is the:",
+   "options": [
+    "Transverse mesocolon",
+    "Sigmoid mesocolon",
+    "Mesentery of the small intestine",
+    "Lesser omentum"
+   ],
+   "why": "On the slides.",
+   "tags": [
+    "mesocolon"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/anat2-peritoneum/35.jpg",
+     "lec": "Peritoneum",
+     "n": 35
+    },
+    {
+     "src": "files/slides/anat2-peritoneum/55.jpg",
+     "lec": "Peritoneum",
+     "n": 55
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Pelvic.",
+    "Divides the infracolic part.",
+    "No."
+   ]
+  },
+  {
+   "q": "The tail of the pancreas lies in the:",
+   "options": [
+    "Splenorenal ligament",
+    "Gastrosplenic ligament",
+    "Falciform ligament",
+    "Hepatogastric ligament"
+   ],
+   "why": "With the splenic vessels.",
+   "tags": [
+    "ligaments"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/anat2-peritoneum/40.jpg",
+     "lec": "Peritoneum",
+     "n": 40
+    },
+    {
+     "src": "files/slides/anat2-peritoneum/45.jpg",
+     "lec": "Peritoneum",
+     "n": 45
+    },
+    {
+     "src": "files/slides/anat2-peritoneum/48.jpg",
+     "lec": "Peritoneum",
+     "n": 48
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Short gastric vessels.",
+    "Ligamentum teres.",
+    "Lesser omentum."
+   ]
+  },
+  {
+   "q": "The falciform ligament contains:",
+   "options": [
+    "The ligamentum teres",
+    "The portal triad",
+    "The splenic artery",
+    "The inferior mesenteric artery"
+   ],
+   "why": "Remnant of the umbilical vein.",
+   "tags": [
+    "ligaments"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/anat2-peritoneum/40.jpg",
+     "lec": "Peritoneum",
+     "n": 40
+    },
+    {
+     "src": "files/slides/anat2-peritoneum/44.jpg",
+     "lec": "Peritoneum",
+     "n": 44
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Hepatoduodenal.",
+    "Splenorenal.",
+    "Sigmoid mesocolon."
+   ]
+  },
+  {
+   "q": "Which organ is retroperitoneal except for its tail?",
+   "options": [
+    "Pancreas",
+    "Spleen",
+    "Liver",
+    "Stomach"
+   ],
+   "why": "The tail lies in the splenorenal ligament.",
+   "tags": [
+    "organs"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/anat2-peritoneum/48.jpg",
+     "lec": "Peritoneum",
+     "n": 48
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Intraperitoneal.",
+    "Bare area only.",
+    "Intraperitoneal."
+   ]
+  },
+  {
+   "q": "In a supine trauma patient, free blood first collects in the:",
+   "options": [
+    "Hepatorenal recess, Morison's pouch",
+    "Left paracolic gutter",
+    "Lesser sac",
+    "Vesicouterine pouch"
+   ],
+   "why": "Checked in FAST ultrasound.",
+   "tags": [
+    "Morison"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/anat2-peritoneum/56.jpg",
+     "lec": "Peritoneum",
+     "n": 56
+    },
+    {
+     "src": "files/slides/anat2-peritoneum/68.jpg",
+     "lec": "Peritoneum",
+     "n": 68
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "In an upright woman, peritoneal fluid first collects in the:",
+   "options": [
+    "Rectouterine pouch of Douglas",
+    "Vesicouterine pouch",
+    "Morison's pouch",
+    "Left subphrenic space"
+   ],
+   "why": "Most dependent part of the female cavity.",
+   "tags": [
+    "Douglas"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/anat2-peritoneum/62.jpg",
+     "lec": "Peritoneum",
+     "n": 62
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Supine.",
+    "No."
+   ]
+  },
+  {
+   "q": "Why does appendicitis spread upward more easily than diverticulitis?",
+   "options": [
+    "The right gutter is open, the left is partly blocked by the phrenicocolic ligament",
+    "The left gutter is wider",
+    "The appendix is retroperitoneal",
+    "Gravity pulls fluid up on the right"
+   ],
+   "why": "Right gutter leads to Morison's pouch.",
+   "tags": [
+    "gutters"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/anat2-peritoneum/58.jpg",
+     "lec": "Peritoneum",
+     "n": 58
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Reversed.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The posterior wall of the lesser sac is formed by:",
+   "options": [
+    "Pancreas, left kidney and left adrenal",
+    "Stomach and lesser omentum",
+    "Liver and diaphragm",
+    "Transverse mesocolon"
+   ],
+   "why": "On the slide.",
+   "tags": [
+    "lesser sac"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/anat2-peritoneum/61.jpg",
+     "lec": "Peritoneum",
+     "n": 61
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Anterior.",
+    "Superior.",
+    "Inferior."
+   ]
+  },
+  {
+   "q": "The most dependent part of the male peritoneal cavity is the:",
+   "options": [
+    "Rectovesical pouch",
+    "Rectouterine pouch",
+    "Morison's pouch",
+    "Lesser sac"
+   ],
+   "why": "Between rectum and bladder.",
+   "tags": [
+    "males"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/anat2-peritoneum/62.jpg",
+     "lec": "Peritoneum",
+     "n": 62
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Female.",
+    "Supine.",
+    "No."
+   ]
+  },
+  {
+   "q": "Pain from the parietal peritoneum is:",
+   "options": [
+    "Sharp and well localised, by somatic nerves",
+    "Dull and poorly localised",
+    "Carried by splanchnic nerves",
+    "Absent"
+   ],
+   "why": "Visceral pain is dull and poorly localised.",
+   "tags": [
+    "pain"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/anat2-peritoneum/69.jpg",
+     "lec": "Peritoneum",
+     "n": 69
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Visceral.",
+    "Visceral.",
+    "No."
+   ]
+  },
+  {
+   "q": "Pleural effusion in peritonitis is explained by:",
+   "options": [
+    "Diaphragmatic lymphatic absorption",
+    "The phrenicocolic ligament",
+    "The epiploic foramen",
+    "The sigmoid mesocolon"
+   ],
+   "why": "The main drainage route.",
+   "tags": [
+    "fluid"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/anat2-peritoneum/68.jpg",
+     "lec": "Peritoneum",
+     "n": 68
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Pneumoperitoneum is:",
+   "options": [
+    "Air in the peritoneal cavity",
+    "Fluid in the cavity",
+    "Inflammation of the peritoneum",
+    "Pus in the lesser sac"
+   ],
+   "why": "On the slide.",
+   "tags": [
+    "clinic"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/anat2-peritoneum/71.jpg",
+     "lec": "Peritoneum",
+     "n": 71
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Ascites.",
+    "Peritonitis.",
+    "Abscess."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Peritoneal cavity in females?",
+   "back": "Open via uterine tubes."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Greater omentum?",
+   "back": "4 layers, from greater curvature to transverse colon, milky spots."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Portal triad location?",
+   "back": "Hepatoduodenal ligament."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Pringle manoeuvre?",
+   "back": "Compress hepatoduodenal ligament."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Splenorenal ligament contains?",
+   "back": "Splenic vessels and tail of pancreas."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Morison's pouch?",
+   "back": "Hepatorenal recess, lowest when supine, FAST."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Pouch of Douglas?",
+   "back": "Rectouterine, lowest when upright in women."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Phrenicocolic ligament?",
+   "back": "Narrows left gutter, limits spread up."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Parietal vs visceral pain?",
+   "back": "Sharp somatic vs dull autonomic."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 20,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["anat2-lower-limb-skeleton"] = {
+ "id": "anat2-lower-limb-skeleton",
+ "subject": "anat2",
+ "group": "Lower limb",
+ "title": "Skeleton of the lower limb",
+ "sourceFile": "Skeleton of the lower limb handout, with the shorter Document.pdf summary (Anatomy 2, 2025-26)",
+ "sourceUrl": "https://drive.google.com/file/d/1JK-0zrypX-vPlu8g8bJkF9a2LZrUb4BB/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the course handout</strong> and its shorter summary. The figures show page numbers of the handout. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "The coxal bone",
+   "html": "<ul><li>The <strong>pelvic girdle</strong> is formed by the two coxal (hip) bones, joined in front at the <strong>pubic symphysis</strong> and behind to the sacrum at the <strong>sacroiliac joints</strong>.</li><li>Three parts: <strong>ilium</strong> (superior, lateral), <strong>ischium</strong> (inferior), <strong>pubis</strong> (anterior). A flat bone twisted like a helix: two surfaces, four borders, four angles.</li><li><strong>External surface</strong>: the <strong>acetabulum</strong> articulates with the femoral head (hip joint). Its fossa is non-articular and holds the ligament of the head of the femur. Above it, the external iliac fossa with the gluteal lines: <strong>gluteus maximus</strong> behind the posterior line, <strong>gluteus medius</strong> between the lines, <strong>gluteus minimus</strong> in front. The supra-acetabular groove takes the reflected tendon of rectus femoris. Below, the <strong>obturator foramen</strong>, with a groove for the obturator vessels.</li><li><strong>Internal surface</strong>: divided by the <strong>innominate (arcuate) line</strong> into the iliac fossa (<strong>iliacus</strong>) and a quadrangular surface (<strong>obturator internus</strong>). The <strong>auricular surface</strong> articulates with the sacrum.</li><li><strong>Anterior border</strong>: <strong>ASIS</strong> (inguinal ligament, sartorius, tensor fasciae latae), <strong>AIIS</strong> (rectus femoris), pectineal surface (pectineus), pubic spine (rectus abdominis, pyramidalis).</li><li><strong>Superior border</strong>: the <strong>iliac crest</strong>, palpable, with the external and internal obliques.</li><li><strong>Posterior border</strong>: <strong>greater sciatic notch</strong> (sciatic nerve), <strong>ischial spine</strong>, ischial tuberosity.</li><li><strong>Inferior border</strong>: the thickest part, where we sit. Medially levator ani. Laterally the adductors longus, brevis and magnus, and gracilis. On the ischial tuberosity: <strong>semitendinosus, biceps femoris, semimembranosus</strong> (hamstrings) and quadratus femoris.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "The femur and patella",
+   "html": "<ul><li>The shaft runs obliquely down and medially. Anterior surface: <strong>vastus intermedius</strong>. Lateral and medial surfaces: vastus lateralis and medialis.</li><li>Posterior border: the rough <strong>linea aspera</strong>, with the vasti on either side, the three adductors and the short head of biceps femoris. Its upper trifurcation: gluteus maximus laterally, pectineus in the middle.</li><li>Proximal end: <strong>head</strong> (pit for the ligament of the head), <strong>neck</strong>, <strong>greater trochanter</strong> laterally and <strong>lesser trochanter</strong> medially (iliopsoas), joined by the intertrochanteric line.</li><li>Greater trochanter, posteromedial: piriformis, gemelli, obturator internus, obturator externus (trochanteric fossa), quadratus femoris. Lateral: <strong>gluteus minimus and medius</strong>, vastus lateralis.</li><li>Distal end: two <strong>condyles</strong> (the <strong>medial condyle lies lower</strong>), the <strong>trochlea</strong> for the patella, the intercondylar notch (cruciate ligaments). Medial epicondyle and <strong>adductor tubercle</strong> (adductor magnus). The heads of <strong>gastrocnemius</strong> arise above the condyles and, with soleus, form the triceps surae.</li><li><strong>Patella</strong>: a <strong>sesamoid bone in the quadriceps tendon</strong>. Triangular, base up. Its posterior surface articulates with the trochlea, the <strong>lateral facet larger</strong> than the medial. Quadriceps tendon on the base, <strong>patellar ligament</strong> from the apex.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Tibia and fibula",
+   "html": "<ul><li><strong>Tibia</strong>: medial, the larger, weight-bearing bone. Medial surface subcutaneous, with the <strong>pes anserinus</strong> (sartorius, gracilis, semitendinosus). Lateral surface: <strong>tibialis anterior</strong>. Posterior surface: <strong>soleal line</strong> (soleus), popliteus above, flexor digitorum longus and tibialis posterior below. The <strong>anterior border (tibial crest)</strong> is sharp.</li><li>Proximal end: medial and lateral tibial plateaus for the femoral condyles, the intercondylar eminence, and the <strong>tibial tuberosity</strong> for the patellar ligament.</li><li>Distal end: the inferior surface (plafond) on the talus, the <strong>medial malleolus</strong> (deltoid ligament), the fibular notch. Grooves in front for tibialis anterior, extensor hallucis longus, extensor digitorum longus, and behind for flexor hallucis longus, flexor digitorum longus, tibialis posterior.</li><li><strong>Fibula</strong>: lateral, slender, non-weight-bearing. Lateral surface: <strong>fibularis (peroneus) longus and brevis</strong>. Medial surface: interosseous membrane. Head: <strong>biceps femoris</strong> tendon. The <strong>common fibular nerve</strong> crosses the <strong>neck</strong>. Distal end: the <strong>lateral malleolus</strong>, lateral collateral ligament of the ankle.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "The foot",
+   "html": "<ul><li><strong>26 bones</strong>: tarsus, metatarsus, phalanges.</li><li><strong>Tarsus (7)</strong>: proximal row <strong>talus and calcaneus</strong>, distal row <strong>cuboid</strong> (lateral), <strong>navicular</strong> (medial) and the <strong>three cuneiforms</strong>.</li><li><strong>Talus</strong>: body, neck, head. Articulates with the tibia above, calcaneus below (subtalar joint), navicular in front, both malleoli on the sides.</li><li><strong>Calcaneus</strong>: the <strong>largest tarsal bone</strong>. Posterior surface: <strong>Achilles tendon</strong>. Medial surface: the calcaneal groove for flexor digitorum longus, tibialis posterior, flexor hallucis longus and the posterior tibial vessels and nerve. Lateral surface: fibular tendons. Front: cuboid.</li><li><strong>Cuboid</strong>: with the 4th and 5th metatarsals. <strong>Navicular</strong>: between the talar head and the three cuneiforms. <strong>Cuneiforms</strong>: with metatarsals 1 to 3.</li><li><strong>Five metatarsals</strong>, numbered from medial to lateral: base, shaft, head.</li><li><strong>Phalanges</strong>: <strong>two in the great toe</strong>, three in the other toes.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Coxal bone: ilium, ischium, pubis.",
+  "Acetabulum: hip joint.",
+  "Gluteal lines: maximus, medius, minimus.",
+  "ASIS: sartorius, inguinal ligament. AIIS: rectus femoris.",
+  "Ischial tuberosity: hamstrings.",
+  "Linea aspera posterior on femur.",
+  "Medial condyle lower. Patella: sesamoid in quadriceps tendon.",
+  "Pes anserinus: sartorius, gracilis, semitendinosus.",
+  "Common fibular nerve at fibular neck.",
+  "Foot: 26 bones, 7 tarsals. Calcaneus: Achilles."
+ ],
+ "mcqs": [
+  {
+   "q": "The three parts of the coxal bone are:",
+   "options": [
+    "Ilium, ischium and pubis",
+    "Ilium, sacrum and coccyx",
+    "Ischium, pubis and femur",
+    "Ilium, sacrum and pubis"
+   ],
+   "why": "Fused at the acetabulum.",
+   "tags": [
+    "coxal"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/anat2-lower-limb-skeleton/01.jpg",
+     "lec": "Lower limb skeleton",
+     "n": 1
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Sacrum and coccyx are separate.",
+    "Femur is separate.",
+    "Sacrum is separate."
+   ]
+  },
+  {
+   "q": "The acetabulum articulates with:",
+   "options": [
+    "The head of the femur",
+    "The sacrum",
+    "The other coxal bone",
+    "The greater trochanter"
+   ],
+   "why": "Forming the hip joint.",
+   "tags": [
+    "coxal"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/anat2-lower-limb-skeleton/01.jpg",
+     "lec": "Lower limb skeleton",
+     "n": 1
+    },
+    {
+     "src": "files/slides/anat2-lower-limb-skeleton/02.jpg",
+     "lec": "Lower limb skeleton",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Auricular surface.",
+    "Pubic symphysis.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which muscle arises behind the posterior gluteal line?",
+   "options": [
+    "Gluteus maximus",
+    "Gluteus medius",
+    "Gluteus minimus",
+    "Piriformis"
+   ],
+   "why": "Medius between the lines, minimus in front.",
+   "tags": [
+    "gluteal"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/anat2-lower-limb-skeleton/01.jpg",
+     "lec": "Lower limb skeleton",
+     "n": 1
+    },
+    {
+     "src": "files/slides/anat2-lower-limb-skeleton/02.jpg",
+     "lec": "Lower limb skeleton",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Between.",
+    "In front.",
+    "No."
+   ]
+  },
+  {
+   "q": "The ASIS gives attachment to:",
+   "options": [
+    "The inguinal ligament and sartorius",
+    "Rectus femoris",
+    "The hamstrings",
+    "Rectus abdominis"
+   ],
+   "why": "Also tensor fasciae latae.",
+   "tags": [
+    "borders"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/anat2-lower-limb-skeleton/03.jpg",
+     "lec": "Lower limb skeleton",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "AIIS.",
+    "Ischial tuberosity.",
+    "Pubic spine."
+   ]
+  },
+  {
+   "q": "The hamstrings arise from the:",
+   "options": [
+    "Ischial tuberosity",
+    "ASIS",
+    "Iliac crest",
+    "Pubic spine"
+   ],
+   "why": "Semitendinosus, biceps femoris, semimembranosus.",
+   "tags": [
+    "borders"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/anat2-lower-limb-skeleton/03.jpg",
+     "lec": "Lower limb skeleton",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Abdominal muscles.",
+    "Rectus abdominis."
+   ]
+  },
+  {
+   "q": "The sciatic nerve leaves the pelvis through the:",
+   "options": [
+    "Greater sciatic notch",
+    "Obturator foramen",
+    "Lesser trochanter",
+    "Acetabular notch"
+   ],
+   "why": "On the posterior border.",
+   "tags": [
+    "borders"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/anat2-lower-limb-skeleton/03.jpg",
+     "lec": "Lower limb skeleton",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Obturator vessels.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The innominate line divides the internal surface into:",
+   "options": [
+    "The iliac fossa and the quadrangular surface",
+    "The acetabulum and the obturator foramen",
+    "Anterior and posterior gluteal areas",
+    "The pubis and the ischium"
+   ],
+   "why": "Iliacus above, obturator internus below.",
+   "tags": [
+    "internal"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/anat2-lower-limb-skeleton/03.jpg",
+     "lec": "Lower limb skeleton",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "External surface.",
+    "External.",
+    "No."
+   ]
+  },
+  {
+   "q": "The rough posterior border of the femoral shaft is the:",
+   "options": [
+    "Linea aspera",
+    "Intertrochanteric line",
+    "Soleal line",
+    "Pectineal line"
+   ],
+   "why": "Adductors and vasti attach to it.",
+   "tags": [
+    "femur"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/anat2-lower-limb-skeleton/05.jpg",
+     "lec": "Lower limb skeleton",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Anterior, between trochanters.",
+    "Tibia.",
+    "Pubis."
+   ]
+  },
+  {
+   "q": "Vastus intermedius arises from the femur's:",
+   "options": [
+    "Anterior surface",
+    "Linea aspera",
+    "Greater trochanter",
+    "Lesser trochanter"
+   ],
+   "why": "The deep head of quadriceps.",
+   "tags": [
+    "femur"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/anat2-lower-limb-skeleton/05.jpg",
+     "lec": "Lower limb skeleton",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Vasti medialis and lateralis edges.",
+    "Glutei.",
+    "Iliopsoas."
+   ]
+  },
+  {
+   "q": "Gluteus medius and minimus insert on the:",
+   "options": [
+    "Lateral surface of the greater trochanter",
+    "Lesser trochanter",
+    "Linea aspera",
+    "Adductor tubercle"
+   ],
+   "why": "Abductors of the hip.",
+   "tags": [
+    "femur"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/anat2-lower-limb-skeleton/05.jpg",
+     "lec": "Lower limb skeleton",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Iliopsoas.",
+    "No.",
+    "Adductor magnus."
+   ]
+  },
+  {
+   "q": "Which femoral condyle lies lower?",
+   "options": [
+    "Medial",
+    "Lateral",
+    "Both equal",
+    "Neither"
+   ],
+   "why": "On the handout.",
+   "tags": [
+    "femur"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/anat2-lower-limb-skeleton/06.jpg",
+     "lec": "Lower limb skeleton",
+     "n": 6
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The patella is:",
+   "options": [
+    "A sesamoid bone in the quadriceps tendon",
+    "Part of the tibia",
+    "A flat bone of the pelvis",
+    "A tarsal bone"
+   ],
+   "why": "Base up, apex down.",
+   "tags": [
+    "patella"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/anat2-lower-limb-skeleton/06.jpg",
+     "lec": "Lower limb skeleton",
+     "n": 6
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The pes anserinus is formed by:",
+   "options": [
+    "Sartorius, gracilis and semitendinosus",
+    "Biceps femoris, soleus and popliteus",
+    "The three vasti",
+    "Tibialis anterior and posterior"
+   ],
+   "why": "On the upper medial tibia.",
+   "tags": [
+    "tibia"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/anat2-lower-limb-skeleton/09.jpg",
+     "lec": "Lower limb skeleton",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The patellar ligament inserts on the:",
+   "options": [
+    "Tibial tuberosity",
+    "Fibular head",
+    "Medial malleolus",
+    "Adductor tubercle"
+   ],
+   "why": "Anterior tuberosity.",
+   "tags": [
+    "tibia"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/anat2-lower-limb-skeleton/09.jpg",
+     "lec": "Lower limb skeleton",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Biceps femoris.",
+    "Deltoid ligament.",
+    "Adductor magnus."
+   ]
+  },
+  {
+   "q": "Soleus arises from the tibia along the:",
+   "options": [
+    "Oblique soleal line",
+    "Tibial crest",
+    "Medial surface",
+    "Medial malleolus"
+   ],
+   "why": "Popliteus above it.",
+   "tags": [
+    "tibia"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/anat2-lower-limb-skeleton/09.jpg",
+     "lec": "Lower limb skeleton",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Subcutaneous.",
+    "No."
+   ]
+  },
+  {
+   "q": "A blow to the lateral side of the knee at the fibular neck may injure the:",
+   "options": [
+    "Common fibular nerve",
+    "Tibial nerve",
+    "Sciatic nerve in the notch",
+    "Femoral nerve"
+   ],
+   "why": "It crosses the fibular neck.",
+   "tags": [
+    "fibula"
+   ],
+   "level": "application",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/anat2-lower-limb-skeleton/10.jpg",
+     "lec": "Lower limb skeleton",
+     "n": 10
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Posterior.",
+    "No.",
+    "Anterior thigh."
+   ]
+  },
+  {
+   "q": "The tendon of biceps femoris ends on the:",
+   "options": [
+    "Head of the fibula",
+    "Tibial tuberosity",
+    "Medial condyle",
+    "Calcaneus"
+   ],
+   "why": "At its apex.",
+   "tags": [
+    "fibula"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/anat2-lower-limb-skeleton/10.jpg",
+     "lec": "Lower limb skeleton",
+     "n": 10
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Patellar ligament.",
+    "No.",
+    "Achilles."
+   ]
+  },
+  {
+   "q": "How many bones in the skeleton of the foot?",
+   "options": [
+    "26",
+    "7",
+    "14",
+    "33"
+   ],
+   "why": "Tarsus, metatarsus, phalanges.",
+   "tags": [
+    "foot"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/anat2-lower-limb-skeleton/13.jpg",
+     "lec": "Lower limb skeleton",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Tarsals only.",
+    "Phalanges.",
+    "No."
+   ]
+  },
+  {
+   "q": "The largest tarsal bone is the:",
+   "options": [
+    "Calcaneus",
+    "Talus",
+    "Navicular",
+    "Cuboid"
+   ],
+   "why": "It receives the Achilles tendon.",
+   "tags": [
+    "foot"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/anat2-lower-limb-skeleton/13.jpg",
+     "lec": "Lower limb skeleton",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The cuboid articulates in front with:",
+   "options": [
+    "The 4th and 5th metatarsals",
+    "The three cuneiforms",
+    "The talus",
+    "The 1st metatarsal"
+   ],
+   "why": "The cuneiforms take metatarsals 1 to 3.",
+   "tags": [
+    "foot"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/anat2-lower-limb-skeleton/13.jpg",
+     "lec": "Lower limb skeleton",
+     "n": 13
+    },
+    {
+     "src": "files/slides/anat2-lower-limb-skeleton/14.jpg",
+     "lec": "Lower limb skeleton",
+     "n": 14
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Navicular.",
+    "No.",
+    "Cuneiform."
+   ]
+  },
+  {
+   "q": "The great toe has:",
+   "options": [
+    "Two phalanges",
+    "Three phalanges",
+    "One phalanx",
+    "Four phalanges"
+   ],
+   "why": "The others have three.",
+   "tags": [
+    "foot"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/anat2-lower-limb-skeleton/14.jpg",
+     "lec": "Lower limb skeleton",
+     "n": 14
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Other toes.",
+    "No.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Coxal bone parts?",
+   "back": "Ilium, ischium, pubis."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Gluteal lines?",
+   "back": "Maximus behind posterior, medius between, minimus in front."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "ASIS and AIIS?",
+   "back": "ASIS: sartorius, inguinal ligament. AIIS: rectus femoris."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Ischial tuberosity?",
+   "back": "Hamstrings."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Linea aspera?",
+   "back": "Posterior femur: vasti, adductors, short biceps."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Patella?",
+   "back": "Sesamoid in quadriceps tendon."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Pes anserinus?",
+   "back": "Sartorius, gracilis, semitendinosus."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Fibular neck?",
+   "back": "Common fibular nerve."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Foot bones?",
+   "back": "26: 7 tarsals, 5 metatarsals, 14 phalanges."
+  },
+  {
+   "id": "x9",
+   "type": "text",
+   "front": "Calcaneus?",
+   "back": "Largest tarsal, Achilles tendon."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 21,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};

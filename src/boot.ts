@@ -81,7 +81,7 @@ function runScripts(list: string[]): Promise<void> {
 }
 
 /* screens that add up a whole year (review, weak spots, progress, search...) need the year before they draw */
-const HEAVY = /^#\/(midterm|prep|progress|mistakes|weak|review|find|practice\/?$|practice$|smart|planner|labs|resume|reminders)(\/|$)/;
+const HEAVY = /^#\/(midterm|prep|progress|mistakes|saved|weak|review|find|practice\/?$|practice$|smart|planner|labs|resume|reminders)(\/|$)/;
 const heavy = (h: string): boolean => HEAVY.test(h) && !/^#\/practice\/[^/]+/.test(h);
 
 /* the subject a link needs: lecture pages, subject pages and practice */

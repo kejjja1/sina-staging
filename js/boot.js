@@ -2,7 +2,7 @@
 "use strict";
 (() => {
   // <define:__APP__>
-  var define_APP_default = ["js/fsrs.js?v=c91710f9", "js/wardle.js?v=af912d8e", "js/stats.js?v=04d58790", "js/smart-beta.js?v=3406df5b", "js/reason.js?v=232fe6cf", "js/tour.js?v=37ca2cd7", "js/community.js?v=aa7d51df", "js/friends.js?v=9b809ecb", "js/labs.js?v=acda381f", "js/app.js?v=a5b5f12d", "js/define.js?v=e8b9cbf4", "js/vendor/gsap.min.js?v=3d1bea37", "js/vendor/lenis.min.js?v=cf441c9c", "js/motion.js?v=aab32f2b"];
+  var define_APP_default = ["js/min/fsrs.js?v=334178b6", "js/min/wardle.js?v=8a5c76cf", "js/min/stats.js?v=dd279725", "js/min/smart-beta.js?v=863d895c", "js/min/reason.js?v=83eff3c9", "js/min/tour.js?v=e19e6eaf", "js/min/community.js?v=5dcce0e5", "js/min/vbank.js?v=599295d8", "js/min/friends.js?v=da581dc9", "js/min/labs.js?v=9128e241", "js/min/app.js?v=dc1f99d8", "js/min/define.js?v=69ab2570", "js/vendor/gsap.min.js?v=3d1bea37", "js/vendor/lenis.min.js?v=cf441c9c", "js/min/motion.js?v=8f29d686"];
 
   // src/boot.ts
   var S = window.SINA = window.SINA || {};
@@ -94,7 +94,7 @@
       document.body.appendChild(s);
     })), Promise.resolve());
   }
-  var HEAVY = /^#\/(midterm|prep|progress|mistakes|weak|review|find|practice\/?$|practice$|smart|planner|labs|resume|reminders)(\/|$)/;
+  var HEAVY = /^#\/(midterm|prep|progress|mistakes|saved|weak|review|find|practice\/?$|practice$|smart|planner|labs|resume|reminders)(\/|$)/;
   var heavy = (h) => HEAVY.test(h) && !/^#\/practice\/[^/]+/.test(h);
   function needFor(M, h) {
     let m;

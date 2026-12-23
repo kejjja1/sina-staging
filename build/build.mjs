@@ -61,6 +61,17 @@ for (const [id, L] of Object.entries(S.lectures)) {
   const re = /files\/slides\/([^/"]+)\//g; const s = JSON.stringify(L.mcqs || []); let m;
   while ((m = re.exec(s))) if (!slideSub[m[1]]) slideSub[m[1]] = lecSub[id];
 }
+/* a highlight is keyed by its question's wording: editing a question leaves its old highlight behind.
+   Report them so they get relinked (node scripts/check-highlights.js --relink) instead of silently lost. */
+{
+  const qk = (q) => { const t = (q.q || "") + "|" + (q.options || []).join("|"); let h = 5381; for (let i = 0; i < t.length; i++) h = ((h * 33) ^ t.charCodeAt(i)) >>> 0; const k = h.toString(36); return (S.qAlias && S.qAlias[k]) || k; };
+  const have = new Set();
+  Object.values(S.lectures).forEach((L) => ["mcqs", "picMcqs"].forEach((f) => (L[f] || []).forEach((q) => have.add(qk(q)))));
+  (S.papers || []).forEach((p) => (p.questions || []).forEach((q) => have.add(qk(q))));
+  (S.vbank || []).forEach((c) => (c.qs || []).forEach((q) => have.add(qk(q))));
+  const left = Object.keys(S.hl || {}).filter((k) => !have.has(k)).length;
+  if (left) console.log("note:", left, "highlights belong to no question (an edited question?). Run node scripts/check-highlights.js --relink");
+}
 let hlLeft = 0;
 for (const [k, v] of Object.entries(S.hl || {})) {
   const m = /files\/slides\/([^/]+)\//.exec(Object.keys(v)[0] || "");
@@ -115,21 +126,38 @@ if (hlLeft) {
 /* 5a. the loader is written in TypeScript (src/boot.ts) and compiled here, with the app's script list.
        Every script URL carries a hash of its content, so browsers never mix old and new files. */
 {
-  const APP = ["js/fsrs.js", "js/wardle.js", "js/stats.js", "js/smart-beta.js", "js/reason.js", "js/tour.js", "js/community.js", "js/friends.js", "js/labs.js", "js/app.js", "js/define.js", "js/vendor/gsap.min.js", "js/vendor/lenis.min.js", "js/motion.js"];
+  const APP = ["js/fsrs.js", "js/wardle.js", "js/stats.js", "js/smart-beta.js", "js/reason.js", "js/tour.js", "js/community.js", "js/vbank.js", "js/friends.js", "js/labs.js", "js/app.js", "js/define.js", "js/vendor/gsap.min.js", "js/vendor/lenis.min.js", "js/motion.js"];
   const fh = (f) => crypto.createHash("sha256").update(fs.readFileSync(path.join(ROOT, f))).digest("hex").slice(0, 8);
   /* other TypeScript modules: one browser script each */
   for (const [src, out, glob] of [["src/fsrs.ts", "js/fsrs.js"], ["src/apkg.ts", "js/apkg.js", "SinaApkg"]]) {
     await esbuild.build({ entryPoints: [path.join(ROOT, src)], outfile: path.join(ROOT, out), bundle: true, format: "iife", target: "es2017", legalComments: "none", logLevel: "warning", ...(glob ? { globalName: glob } : {}),
       banner: { js: "/* Generated from " + src + " by build/build.mjs. Edit the TypeScript, not this file. */" } });
   }
+  /* the app's own scripts are served minified from js/min/ (the readable files in js/ stay the source) */
+  fs.mkdirSync(path.join(ROOT, "js/min"), { recursive: true });
+  const SERVE = [];
+  for (const u of APP) {
+    if (/vendor\//.test(u)) { SERVE.push(u); continue; }
+    const out = "js/min/" + path.basename(u);
+    const r = await esbuild.transform(fs.readFileSync(path.join(ROOT, u), "utf8"), { minify: true, target: "es2017", legalComments: "none", loader: "js" });
+    fs.writeFileSync(path.join(ROOT, out), r.code);
+    SERVE.push(out);
+  }
+  {
+    const swPath = path.join(ROOT, "sw.js"); let sw = fs.readFileSync(swPath, "utf8");
+    APP.forEach((u, k) => { if (SERVE[k] !== u) sw = sw.split('"' + u + '"').join('"' + SERVE[k] + '"'); });
+    fs.writeFileSync(swPath, sw);
+  }
   await esbuild.build({
     entryPoints: [path.join(ROOT, "src/boot.ts")], outfile: path.join(ROOT, "js/boot.js"),
     bundle: true, format: "iife", target: "es2017", minify: false, legalComments: "none", logLevel: "warning",
-    define: { __APP__: JSON.stringify(APP.map((u) => u + "?v=" + fh(u))) },
+    define: { __APP__: JSON.stringify(SERVE.map((u) => u + "?v=" + fh(u))) },
     banner: { js: "/* Generated from src/boot.ts by build/build.mjs. Edit the TypeScript, not this file. */" }
   });
   const idxPath = path.join(ROOT, "index.html"); let idx = fs.readFileSync(idxPath, "utf8");
   idx = idx.replace(/src="js\/(i18n|boot)\.js(\?v=[0-9a-f]+)?"/g, (m, n) => 'src="js/' + n + ".js?v=" + fh("js/" + n + ".js") + '"');
+  /* stylesheets carry a hash too, so new page code never meets an old cached stylesheet */
+  idx = idx.replace(/href="css\/([a-z0-9-]+)\.css(\?v=[0-9a-f]+)?"/g, (m, n) => 'href="css/' + n + ".css?v=" + fh("css/" + n + ".css") + '"');
   fs.writeFileSync(idxPath, idx);
 }
 

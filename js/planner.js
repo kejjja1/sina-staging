@@ -20,7 +20,7 @@
   function $(id) { return document.getElementById(id); }
 
   /* ---------- recording (practice and ordinary quizzes) ---------- */
-  function lecOf(id) { id = String(id || ""); var m = /^mix:([^:+]+):/.exec(id); if (m) return m[1]; return /^(mix:|mistakes|weak|paper)/.test(id) ? null : id; }
+  function lecOf(id) { id = String(id || ""); var m = /^mix:([^:+]+):/.exec(id); if (m) return m[1]; return /^(mix:|mistakes|saved|weak|paper)/.test(id) ? null : id; }
   function familyOf(lid, k) { var d = window.SINA_SMART && SINA_SMART[lid], v = d && d.vmap && d.vmap[k]; return v && d.meta && d.meta[k] && d.meta[k].vg || null; }
   var bank = {};
   function original(lid, k) {

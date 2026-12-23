@@ -711,7 +711,7 @@ SINA.lectures["immuno1-cells"] = {
       "Hematopoietic stem cell",
       "(self-renewal)"
      ],
-     "lx": 380.0,
+     "lx": 380,
      "ly": 45.5
     },
     "mye": {
@@ -719,16 +719,16 @@ SINA.lectures["immuno1-cells"] = {
      "label": [
       "Myeloid progenitor"
      ],
-     "lx": 200.0,
-     "ly": 141.0
+     "lx": 200,
+     "ly": 141
     },
     "lym": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"460\" y=\"110\" width=\"200\" height=\"50\" rx=\"10\"/>",
      "label": [
       "Lymphoid progenitor"
      ],
-     "lx": 560.0,
-     "ly": 141.0
+     "lx": 560,
+     "ly": 141
     },
     "gran": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"20\" y=\"200\" width=\"180\" height=\"60\" rx=\"10\"/>",
@@ -736,8 +736,8 @@ SINA.lectures["immuno1-cells"] = {
       "Neutrophils, eosinophils,",
       "basophils/mast cells"
      ],
-     "lx": 110.0,
-     "ly": 228.0
+     "lx": 110,
+     "ly": 228
     },
     "mono": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"210\" y=\"200\" width=\"180\" height=\"60\" rx=\"10\"/>",
@@ -745,8 +745,8 @@ SINA.lectures["immuno1-cells"] = {
       "Monocytes → macrophages,",
       "dendritic cells; RBC, platelets"
      ],
-     "lx": 300.0,
-     "ly": 228.0
+     "lx": 300,
+     "ly": 228
     },
     "bt": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f7d9b8\" x=\"400\" y=\"200\" width=\"170\" height=\"60\" rx=\"10\"/>",
@@ -754,8 +754,8 @@ SINA.lectures["immuno1-cells"] = {
       "B cells → plasma cells;",
       "T cells (CD4, CD8)"
      ],
-     "lx": 485.0,
-     "ly": 228.0
+     "lx": 485,
+     "ly": 228
     },
     "nk": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d9ecec\" x=\"580\" y=\"200\" width=\"150\" height=\"60\" rx=\"10\"/>",
@@ -763,16 +763,16 @@ SINA.lectures["immuno1-cells"] = {
       "NK, NKT,",
       "γδ T cells"
      ],
-     "lx": 655.0,
-     "ly": 228.0
+     "lx": 655,
+     "ly": 228
     }
    },
    "arrows": {
     "hsc": [
      {
       "t": [
-       280.0,
-       28.0
+       280,
+       28
       ],
       "d": [
        -70,
@@ -784,8 +784,8 @@ SINA.lectures["immuno1-cells"] = {
     "mye": [
      {
       "t": [
-       100.0,
-       118.0
+       100,
+       118
       ],
       "d": [
        -70,
@@ -797,8 +797,8 @@ SINA.lectures["immuno1-cells"] = {
     "lym": [
      {
       "t": [
-       460.0,
-       118.0
+       460,
+       118
       ],
       "d": [
        -70,
@@ -810,8 +810,8 @@ SINA.lectures["immuno1-cells"] = {
     "gran": [
      {
       "t": [
-       20.0,
-       208.0
+       20,
+       208
       ],
       "d": [
        -70,
@@ -823,8 +823,8 @@ SINA.lectures["immuno1-cells"] = {
     "mono": [
      {
       "t": [
-       210.0,
-       208.0
+       210,
+       208
       ],
       "d": [
        -70,
@@ -836,8 +836,8 @@ SINA.lectures["immuno1-cells"] = {
     "bt": [
      {
       "t": [
-       400.0,
-       208.0
+       400,
+       208
       ],
       "d": [
        -70,
@@ -849,8 +849,8 @@ SINA.lectures["immuno1-cells"] = {
     "nk": [
      {
       "t": [
-       580.0,
-       208.0
+       580,
+       208
       ],
       "d": [
        -70,
@@ -985,14 +985,7 @@ SINA.lectures["immuno1-cells"] = {
     "Lysozyme"
    ],
    "answer": 1,
-   "why": "Antigen-presenting cells.",
-   "slides": [
-    {
-     "src": "files/slides/immuno1-cells/29.jpg",
-     "lec": "Hematopoiesis and cells of the immune",
-     "n": 29
-    }
-   ]
+   "why": "Antigen-presenting cells."
   },
   {
    "q": "Which monocyte product is a pyrogen?",

@@ -31,7 +31,7 @@
     id = String(id || "");
     var m = /^mix:([^:+]+):/.exec(id);
     if (m) return m[1];
-    return /^(mix:|mistakes|weak|paper)/.test(id) ? null : id || null;
+    return /^(mix:|mistakes|saved|weak|paper)/.test(id) ? null : id || null;
   }
   function readOut() { try { return JSON.parse(get(OUT) || "[]") || []; } catch (e) { return []; } }
   function writeOut(list) { if (list.length) set(OUT, JSON.stringify(list.slice(-MAX_OUT))); else { try { localStorage.removeItem(OUT); } catch (e) {} } }

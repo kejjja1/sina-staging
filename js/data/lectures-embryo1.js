@@ -5425,3 +5425,859 @@ SINA.lectures["embryo1-git"] = {
  ],
  "verified": "26 Sep 2026"
 };
+SINA.lectures["embryo1-heart"] = {
+ "id": "embryo1-heart",
+ "subject": "embryo1",
+ "group": "Systems development",
+ "title": "Development of the heart and fetal circulation",
+ "sourceFile": "Development of the Heart (Embryology, Dr Zehra Jamil)",
+ "sourceUrl": "https://drive.google.com/file/d/1wguLyAiJq5b_k29ppeYzsV1XRIjBOnx2/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Why and from what",
+   "html": "<ul><li>By the end of week 2 implantation is complete and diffusion alone no longer feeds the embryo.</li><li>The cardiovascular system is the <strong>first major system to function</strong>. It appears in the <strong>third week</strong>.</li><li>Sources: <strong>splanchnic mesoderm</strong> (the heart primordium), lateral plate and paraxial mesoderm, pharyngeal mesoderm (the <strong>secondary heart field</strong>, which lengthens the outflow and inflow poles) and <strong>neural crest cells</strong>.</li><li>Cranial and lateral folding bring the heart into the thorax. Vessels form by <strong>vasculogenesis</strong> and <strong>angiogenesis</strong>.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "The heart tube and looping",
+   "html": "<ul><li>Paired angioblastic cords canalise and fuse into a <strong>single endocardial heart tube</strong>.</li><li>From caudal to cranial: <strong>sinus venosus, atrium, ventricle, bulbus cordis</strong> (with the truncus arteriosus).</li><li>The tube <strong>starts beating around day 21</strong>. Blood flow begins in the <strong>fourth week</strong>. Blood comes in by the sinus venosus (umbilical, vitelline and cardinal veins) and leaves by the bulbus cordis to the dorsal aortas.</li><li><strong>Cardiac looping</strong> folds the tube to the right and establishes the basic shape of the heart by <strong>day 28</strong>: atria move up and behind, ventricles down and in front.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Fate of the primitive chambers",
+   "html": "<ul><li><strong>Sinus venosus</strong>: the left horn regresses (coronary sinus). The right horn is absorbed into the right atrium as the smooth <strong>sinus venarum</strong>.</li><li><strong>Right atrium</strong>: right half of the primitive atrium, sinus venosus, right half of the AV canal.</li><li><strong>Left atrium</strong>: left half of the primitive atrium, left half of the AV canal, and the absorbed proximal <strong>pulmonary veins</strong> (smooth part).</li><li><strong>Ventricles</strong>: primitive ventricle and the bulbus cordis. The <strong>conus cordis</strong> forms the infundibulum (right) and aortic vestibule (left). The <strong>truncus arteriosus</strong> forms the aorta and pulmonary trunk.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Septation",
+   "html": "<ul><li><strong>Endocardial cushions</strong>: four around the AV canal. Anterior and posterior cushions fuse, dividing the canal into mitral and tricuspid openings. By the <strong>7th week</strong> they become fibrous valves, with chordae tendineae and papillary muscles.</li><li><strong>Atrial septum</strong> (from about 30 days): <strong>septum primum</strong> grows down, leaving the <strong>foramen primum</strong>. Before that closes, holes appear above: <strong>foramen secundum</strong>. The <strong>septum secundum</strong> grows to the right of the primum, leaving the <strong>foramen ovale</strong>. The septum primum acts as its flap valve, letting blood pass right to left.</li><li><strong>At birth</strong>: lung flow raises left atrial pressure, cord clamping lowers right atrial pressure. The septum primum presses against the secundum and closes the foramen ovale, leaving the <strong>fossa ovalis</strong>.</li><li><strong>Ventricular septum</strong> (37 days to 7 weeks): a muscular lower part grows up. Endocardial cushion tissue completes the <strong>membranous upper part</strong> by week 7.</li><li><strong>Outflow tract</strong> (week 6, 35 days): truncal and conal ridges grow and fuse into a <strong>spiral aorticopulmonary septum</strong>, dividing the truncus into the <strong>aorta and pulmonary trunk</strong>, which twist around each other. Neural crest cells contribute.</li><li><strong>Semilunar valves</strong>: from three endocardial cushions in the outflow tract, giving three cusps.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "Fetal circulation",
+   "html": "<ul><li>Little pulmonary flow. Oxygen comes from the <strong>placenta</strong>.</li><li><strong>Umbilical vein</strong> (oxygenated) → liver, with most blood bypassing it through the <strong>ductus venosus</strong> → IVC → right atrium → <strong>foramen ovale</strong> → left atrium → left ventricle → ascending aorta (head, neck, upper limb).</li><li>SVC blood → right atrium → right ventricle → pulmonary trunk → <strong>ductus arteriosus</strong> → descending aorta → body and <strong>umbilical arteries</strong> back to the placenta.</li><li>Remnants after birth: <strong>ductus arteriosus → ligamentum arteriosum</strong>, <strong>foramen ovale → fossa ovalis</strong>, <strong>ductus venosus → ligamentum venosum</strong>, <strong>umbilical vein → ligamentum teres</strong>, <strong>umbilical arteries → medial umbilical ligaments</strong>.</li></ul>"
+  },
+  {
+   "id": "s5",
+   "title": "Congenital heart defects",
+   "html": "<ul><li>The largest group of birth defects: about <strong>1% of live births</strong>, 10 times more in stillbirths. Mostly multifactorial. Teratogens: <strong>rubella</strong>, thalidomide, isotretinoin, alcohol. Maternal diabetes and hypertension.</li><li>33% of children with chromosome anomalies have a heart defect, nearly 100% in <strong>trisomy 18</strong>.</li><li><strong>VSD is the most common isolated anomaly</strong>. PDA and ASD are common in preterm babies. A probe-patent foramen ovale is found in 10 to 20% of people.</li><li><strong>ASD</strong> types: septum primum, <strong>septum secundum (80%)</strong>, sinus venosus, endocardial cushion.</li><li><strong>PDA</strong>: cardiomegaly, more lung vascular markings, risk of endocarditis.</li><li><strong>Tetralogy of Fallot</strong>: VSD, right ventricular hypertrophy, overriding aorta, pulmonary stenosis. Cyanosis, breathlessness, poor activity.</li><li><strong>Cyanotic</strong>: tetralogy of Fallot, truncus arteriosus, transposition of the great vessels, tricuspid atresia. <strong>Acyanotic</strong>: PDA, ASD, VSD, coarctation of the aorta.</li><li>Dextrocardia: heart on the right.</li></ul>"
+  }
+ ],
+ "exam": [
+  "First system to function, week 3.",
+  "Heart tube: sinus venosus, atrium, ventricle, bulbus cordis.",
+  "Beats day 21. Looping done by day 28.",
+  "LA smooth part from pulmonary veins. RA smooth part from sinus venosus.",
+  "Foramen ovale between septum secundum and septum primum flap.",
+  "Spiral aorticopulmonary septum, neural crest.",
+  "Ductus arteriosus → ligamentum arteriosum.",
+  "VSD most common. ASD secundum 80%.",
+  "Fallot: VSD, RVH, overriding aorta, pulmonary stenosis."
+ ],
+ "mcqs": [
+  {
+   "q": "The heart begins to develop during:",
+   "options": [
+    "The third week",
+    "The first week",
+    "The eighth week",
+    "The second month"
+   ],
+   "why": "It is the first major system to function.",
+   "tags": [
+    "origin"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-heart/05.jpg",
+     "lec": "Heart development",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Too early.",
+    "Too late.",
+    "Too late."
+   ]
+  },
+  {
+   "q": "The heart primordium comes from:",
+   "options": [
+    "Splanchnic mesoderm",
+    "Ectoderm",
+    "Endoderm",
+    "Somatic mesoderm only"
+   ],
+   "why": "With pharyngeal mesoderm and neural crest contributions.",
+   "tags": [
+    "origin"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-heart/05.jpg",
+     "lec": "Heart development",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The heart tube starts to beat around:",
+   "options": [
+    "Day 21",
+    "Day 7",
+    "Day 56",
+    "Birth"
+   ],
+   "why": "Circulation begins in the fourth week.",
+   "tags": [
+    "tube"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-heart/09.jpg",
+     "lec": "Heart development",
+     "n": 9
+    },
+    {
+     "src": "files/slides/embryo1-heart/12.jpg",
+     "lec": "Heart development",
+     "n": 12
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Too early.",
+    "Too late.",
+    "No."
+   ]
+  },
+  {
+   "q": "From caudal to cranial, the heart tube regions are:",
+   "options": [
+    "Sinus venosus, atrium, ventricle, bulbus cordis",
+    "Bulbus cordis, ventricle, atrium, sinus venosus",
+    "Atrium, sinus venosus, bulbus cordis, ventricle",
+    "Ventricle, atrium, bulbus cordis, sinus venosus"
+   ],
+   "why": "Blood enters at the sinus venosus and leaves through the bulbus cordis.",
+   "tags": [
+    "tube"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-heart/10.jpg",
+     "lec": "Heart development",
+     "n": 10
+    },
+    {
+     "src": "files/slides/embryo1-heart/12.jpg",
+     "lec": "Heart development",
+     "n": 12
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Cranial to caudal.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Cardiac looping establishes the basic morphology of the heart by:",
+   "options": [
+    "Day 28",
+    "Day 14",
+    "Week 12",
+    "Birth"
+   ],
+   "why": "On the slide.",
+   "tags": [
+    "looping"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-heart/15.jpg",
+     "lec": "Heart development",
+     "n": 15
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The smooth part of the left atrium comes from:",
+   "options": [
+    "Absorbed pulmonary veins",
+    "The sinus venosus",
+    "The bulbus cordis",
+    "The truncus arteriosus"
+   ],
+   "why": "Plus the left halves of the primitive atrium and AV canal.",
+   "tags": [
+    "chambers"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-heart/24.jpg",
+     "lec": "Heart development",
+     "n": 24
+    },
+    {
+     "src": "files/slides/embryo1-heart/26.jpg",
+     "lec": "Heart development",
+     "n": 26
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Right atrium.",
+    "Ventricles.",
+    "Great arteries."
+   ]
+  },
+  {
+   "q": "The sinus venarum of the right atrium comes from:",
+   "options": [
+    "The sinus venosus",
+    "The pulmonary veins",
+    "The bulbus cordis",
+    "The septum secundum"
+   ],
+   "why": "Its right horn is absorbed.",
+   "tags": [
+    "chambers"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-heart/22.jpg",
+     "lec": "Heart development",
+     "n": 22
+    },
+    {
+     "src": "files/slides/embryo1-heart/23.jpg",
+     "lec": "Heart development",
+     "n": 23
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Left atrium.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The ventricles form from:",
+   "options": [
+    "The primitive ventricle and the bulbus cordis",
+    "The sinus venosus",
+    "The atrium",
+    "The truncus only"
+   ],
+   "why": "Conus cordis gives the infundibulum and aortic vestibule.",
+   "tags": [
+    "chambers"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-heart/25.jpg",
+     "lec": "Heart development",
+     "n": 25
+    },
+    {
+     "src": "files/slides/embryo1-heart/26.jpg",
+     "lec": "Heart development",
+     "n": 26
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The AV valves, chordae and papillary muscles form from:",
+   "options": [
+    "Endocardial cushions, by the 7th week",
+    "The septum secundum",
+    "Neural crest only",
+    "The sinus venosus"
+   ],
+   "why": "Cushions become fibrous.",
+   "tags": [
+    "AV canal"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-heart/28.jpg",
+     "lec": "Heart development",
+     "n": 28
+    },
+    {
+     "src": "files/slides/embryo1-heart/29.jpg",
+     "lec": "Heart development",
+     "n": 29
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The foramen ovale is an opening in the:",
+   "options": [
+    "Septum secundum, covered by the septum primum flap",
+    "Septum primum, covered by the secundum",
+    "Ventricular septum",
+    "Aorticopulmonary septum"
+   ],
+   "why": "Blood passes right to left before birth.",
+   "tags": [
+    "atrial septum"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-heart/35.jpg",
+     "lec": "Heart development",
+     "n": 35
+    },
+    {
+     "src": "files/slides/embryo1-heart/36.jpg",
+     "lec": "Heart development",
+     "n": 36
+    },
+    {
+     "src": "files/slides/embryo1-heart/37.jpg",
+     "lec": "Heart development",
+     "n": 37
+    },
+    {
+     "src": "files/slides/embryo1-heart/38.jpg",
+     "lec": "Heart development",
+     "n": 38
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Reversed.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "At birth the foramen ovale closes because:",
+   "options": [
+    "Left atrial pressure rises above right atrial pressure",
+    "Right atrial pressure rises",
+    "The ductus arteriosus opens",
+    "The septum secundum grows over it"
+   ],
+   "why": "Lung flow raises left pressure, cord clamping lowers right.",
+   "tags": [
+    "birth"
+   ],
+   "level": "application",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-heart/39.jpg",
+     "lec": "Heart development",
+     "n": 39
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "It falls.",
+    "It closes.",
+    "No."
+   ]
+  },
+  {
+   "q": "The membranous part of the interventricular septum comes from:",
+   "options": [
+    "Endocardial cushion tissue",
+    "The muscular ventricular wall",
+    "Neural crest only",
+    "Septum primum"
+   ],
+   "why": "Completed by the 7th week.",
+   "tags": [
+    "ventricular septum"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-heart/40.jpg",
+     "lec": "Heart development",
+     "n": 40
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Lower muscular part.",
+    "No.",
+    "Atrial."
+   ]
+  },
+  {
+   "q": "The truncus arteriosus is divided into the aorta and pulmonary trunk by:",
+   "options": [
+    "A spiral aorticopulmonary septum",
+    "A straight septum",
+    "The septum primum",
+    "The endocardial cushions of the AV canal"
+   ],
+   "why": "So the great arteries twist around each other.",
+   "tags": [
+    "outflow"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-heart/43.jpg",
+     "lec": "Heart development",
+     "n": 43
+    },
+    {
+     "src": "files/slides/embryo1-heart/44.jpg",
+     "lec": "Heart development",
+     "n": 44
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "It spirals.",
+    "Atrial.",
+    "AV canal."
+   ]
+  },
+  {
+   "q": "In the fetus, blood in the pulmonary trunk mostly passes to the aorta through:",
+   "options": [
+    "The ductus arteriosus",
+    "The foramen ovale",
+    "The ductus venosus",
+    "The umbilical vein"
+   ],
+   "why": "The lungs receive little flow.",
+   "tags": [
+    "fetal circulation"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-heart/51.jpg",
+     "lec": "Heart development",
+     "n": 51
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Between the atria.",
+    "Bypasses the liver.",
+    "Brings blood from the placenta."
+   ]
+  },
+  {
+   "q": "The ductus venosus shunts blood from:",
+   "options": [
+    "The umbilical vein past the liver to the IVC",
+    "The pulmonary trunk to the aorta",
+    "The right to the left atrium",
+    "The aorta to the umbilical arteries"
+   ],
+   "why": "It becomes the ligamentum venosum.",
+   "tags": [
+    "fetal circulation"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-heart/51.jpg",
+     "lec": "Heart development",
+     "n": 51
+    },
+    {
+     "src": "files/slides/embryo1-heart/52.jpg",
+     "lec": "Heart development",
+     "n": 52
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Ductus arteriosus.",
+    "Foramen ovale.",
+    "No."
+   ]
+  },
+  {
+   "q": "The umbilical vein becomes the:",
+   "options": [
+    "Ligamentum teres",
+    "Ligamentum arteriosum",
+    "Fossa ovalis",
+    "Medial umbilical ligament"
+   ],
+   "why": "Umbilical arteries become the medial umbilical ligaments.",
+   "tags": [
+    "remnants"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-heart/54.jpg",
+     "lec": "Heart development",
+     "n": 54
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Ductus arteriosus.",
+    "Foramen ovale.",
+    "Umbilical arteries."
+   ]
+  },
+  {
+   "q": "Congenital heart defects occur in about:",
+   "options": [
+    "1% of live births",
+    "10% of live births",
+    "0.01%",
+    "25%"
+   ],
+   "why": "10 times more often in stillbirths.",
+   "tags": [
+    "defects"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-heart/55.jpg",
+     "lec": "Heart development",
+     "n": 55
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Too high.",
+    "Too low.",
+    "Too high."
+   ]
+  },
+  {
+   "q": "The most common isolated congenital heart anomaly is:",
+   "options": [
+    "Ventricular septal defect",
+    "Tetralogy of Fallot",
+    "Transposition of the great vessels",
+    "Coarctation"
+   ],
+   "why": "On the slide.",
+   "tags": [
+    "defects"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-heart/56.jpg",
+     "lec": "Heart development",
+     "n": 56
+    },
+    {
+     "src": "files/slides/embryo1-heart/60.jpg",
+     "lec": "Heart development",
+     "n": 60
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The most frequent type of atrial septal defect is:",
+   "options": [
+    "Septum secundum type",
+    "Septum primum type",
+    "Sinus venosus type",
+    "Endocardial cushion type"
+   ],
+   "why": "About 80%.",
+   "tags": [
+    "ASD"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-heart/59.jpg",
+     "lec": "Heart development",
+     "n": 59
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which is NOT part of the tetralogy of Fallot?",
+   "options": [
+    "Atrial septal defect",
+    "Ventricular septal defect",
+    "Overriding aorta",
+    "Pulmonary stenosis"
+   ],
+   "why": "The fourth is right ventricular hypertrophy.",
+   "tags": [
+    "Fallot"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-heart/63.jpg",
+     "lec": "Heart development",
+     "n": 63
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Part of it.",
+    "Part of it.",
+    "Part of it."
+   ]
+  },
+  {
+   "q": "Which defect is cyanotic?",
+   "options": [
+    "Transposition of the great vessels",
+    "Patent ductus arteriosus",
+    "Atrial septal defect",
+    "Coarctation of the aorta"
+   ],
+   "why": "Also Fallot, truncus arteriosus, tricuspid atresia.",
+   "tags": [
+    "cyanotic"
+   ],
+   "level": "understanding",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-heart/57.jpg",
+     "lec": "Heart development",
+     "n": 57
+    },
+    {
+     "src": "files/slides/embryo1-heart/65.jpg",
+     "lec": "Heart development",
+     "n": 65
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Acyanotic.",
+    "Acyanotic.",
+    "Acyanotic."
+   ]
+  },
+  {
+   "q": "Which is a cardiovascular teratogen listed?",
+   "options": [
+    "Rubella virus",
+    "Folic acid",
+    "Iron",
+    "Vitamin C"
+   ],
+   "why": "Also thalidomide, isotretinoin, alcohol.",
+   "tags": [
+    "teratogens"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/embryo1-heart/55.jpg",
+     "lec": "Heart development",
+     "n": 55
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Protective.",
+    "No.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "When does the heart appear?",
+   "back": "Week 3, first system to function."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Heart tube regions?",
+   "back": "Sinus venosus, atrium, ventricle, bulbus cordis."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Heartbeat starts?",
+   "back": "Day 21."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Looping done?",
+   "back": "Day 28."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Foramen ovale?",
+   "back": "Hole in septum secundum, flap of septum primum."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Outflow septation?",
+   "back": "Spiral aorticopulmonary septum, week 6."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Fetal shunts?",
+   "back": "Ductus venosus, foramen ovale, ductus arteriosus."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Remnants?",
+   "back": "Lig. arteriosum, fossa ovalis, lig. venosum, lig. teres, medial umbilical ligs."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Tetralogy of Fallot?",
+   "back": "VSD, RVH, overriding aorta, pulmonary stenosis."
+  },
+  {
+   "id": "x9",
+   "type": "text",
+   "front": "Cyanotic defects?",
+   "back": "Fallot, truncus, transposition, tricuspid atresia."
+  }
+ ],
+ "deeper": [
+  {
+   "title": "Where do most VSDs occur?",
+   "html": "<p>Slide 60 says 80% of ventricular septal defects are in the muscular region. <em>Beyond the course</em>: most standard embryology and paediatric cardiology texts say the opposite, that the <strong>membranous (perimembranous)</strong> part is the commonest site, about 70 to 80% of VSDs. Slide 60 itself adds that the membranous part is often involved with abnormalities of conotruncal partitioning. The questions here avoid this point. Ask your professor which one they expect.</p>"
+  }
+ ],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 22,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};

@@ -1798,6 +1798,7 @@ SINA.lectures["physio-intro-neuro"] = {
   },
   {
    "q": "A 7-month-old boy's head circumference has crossed two centile lines in a month, and he vomits in the mornings. MRI shows both lateral ventricles, the third ventricle and the fourth ventricle dilated, while the subarachnoid space and the cisterns over his brain are not enlarged. Where is the block in his CSF circulation most likely to be?",
+   "slides": [{"src": "files/slides/physio-intro-neuro/28.jpg", "lec": "Introduction to neurophysiology", "n": 28}],
    "options": [
     "At the arachnoid granulations, where CSF leaves the subarachnoid space for the superior sagittal sinus",
     "At the outlet of the fourth ventricle into the subarachnoid space",
@@ -1855,6 +1856,7 @@ SINA.lectures["physio-intro-neuro"] = {
   },
   {
    "q": "A 50-year-old man takes a drug that blocks every alpha and beta adrenergic receptor in his body. He is then badly frightened, and his sympathetic system fires strongly. Which sympathetic responses still occur?",
+   "slides": [{"src": "files/slides/physio-intro-neuro/39.jpg", "lec": "Introduction to neurophysiology", "n": 39}, {"src": "files/slides/physio-intro-neuro/40.jpg", "lec": "Introduction to neurophysiology", "n": 40}],
    "options": [
     "His pupils dilate",
     "His adrenal medulla releases adrenaline and noradrenaline into the blood",
@@ -1916,6 +1918,7 @@ SINA.lectures["physio-intro-neuro"] = {
   },
   {
    "q": "A 35-year-old violinist cut the tip of her left index finger six months ago. On that fingertip she now feels a 200 Hz tuning fork normally and notices at once when the bow starts to slip. But she cannot feel the edges of embossed letters, and the smallest gap between two points she can tell apart there has widened from about 0.5 mm to about 3 mm. Which afferents has she most likely lost from that fingertip?",
+   "slides": [{"src": "files/slides/physio-intro-neuro/51.jpg", "lec": "Introduction to neurophysiology", "n": 51}],
    "options": [
     "Ruffini afferents",
     "Merkel afferents",
@@ -2669,9 +2672,9 @@ SINA.lectures["physio-neurons"] = {
    "sec": "membrane",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/49.jpg",
+     "src": "files/slides/physio-neurons/51.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 49
+     "n": 51
     },
     {
      "src": "files/slides/physio-neurons/48.jpg",
@@ -2745,11 +2748,11 @@ SINA.lectures["physio-neurons"] = {
   {
    "q": "A toxin removes the inactivation gate of voltage-gated Na⁺ channels but leaves activation intact. The most likely effect on the action potential is",
    "options": [
-    "A prolonged depolarization, because Na⁺ keeps entering",
+    "A prolonged depolarization",
     "A more negative resting potential",
     "Loss of the rising phase",
     "A faster repolarization",
-    "A larger afterhyperpolarization only"
+    "A larger afterhyperpolarization"
    ],
    "answer": 0,
    "why": "Voltage-gated Na⁺ channels open rapidly at threshold and are shut by a separate inactivation gate. Without that gate Na⁺ keeps entering after the peak and opposes the K⁺ exit that repolarizes the membrane, so it stays depolarized.",
@@ -2774,9 +2777,9 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/64.jpg",
+     "src": "files/slides/physio-neurons/69.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 64
+     "n": 69
     }
    ],
    "origin": {
@@ -2824,9 +2827,9 @@ SINA.lectures["physio-neurons"] = {
    "sec": "conduction",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/69.jpg",
+     "src": "files/slides/physio-neurons/81.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 69
+     "n": 81
     },
     {
      "src": "files/slides/physio-neurons/81.jpg",
@@ -2884,9 +2887,9 @@ SINA.lectures["physio-neurons"] = {
      "n": 7
     },
     {
-     "src": "files/slides/physio-neurons/59.jpg",
+     "src": "files/slides/physio-neurons/64.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 59
+     "n": 64
     }
    ],
    "origin": {
@@ -2928,7 +2931,7 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/57.jpg",
+     "src": "files/slides/physio-neurons/o57.jpg",
      "lec": "Neurons and electrical communication",
      "n": 57
     },
@@ -2982,14 +2985,14 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/64.jpg",
+     "src": "files/slides/physio-neurons/69.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 64
+     "n": 69
     },
     {
-     "src": "files/slides/physio-neurons/63.jpg",
+     "src": "files/slides/physio-neurons/68.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 63
+     "n": 68
     },
     {
      "src": "files/slides/physio-neurons/73.jpg",
@@ -3091,9 +3094,9 @@ SINA.lectures["physio-neurons"] = {
    "sec": "cells",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/23.jpg",
+     "src": "files/slides/physio-neurons/22.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 23
+     "n": 22
     },
     {
      "src": "files/slides/physio-neurons/24.jpg",
@@ -3145,9 +3148,9 @@ SINA.lectures["physio-neurons"] = {
      "n": 48
     },
     {
-     "src": "files/slides/physio-neurons/49.jpg",
+     "src": "files/slides/physio-neurons/51.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 49
+     "n": 51
     }
    ],
    "origin": {
@@ -3195,14 +3198,14 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/59.jpg",
-     "lec": "Neurons and electrical communication",
-     "n": 59
-    },
-    {
      "src": "files/slides/physio-neurons/64.jpg",
      "lec": "Neurons and electrical communication",
      "n": 64
+    },
+    {
+     "src": "files/slides/physio-neurons/69.jpg",
+     "lec": "Neurons and electrical communication",
+     "n": 69
     }
    ],
    "origin": {
@@ -3250,9 +3253,9 @@ SINA.lectures["physio-neurons"] = {
    "sec": "conduction",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/69.jpg",
+     "src": "files/slides/physio-neurons/81.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 69
+     "n": 81
     },
     {
      "src": "files/slides/physio-neurons/05.jpg",
@@ -3305,9 +3308,9 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/66.jpg",
+     "src": "files/slides/physio-neurons/77.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 66
+     "n": 77
     },
     {
      "src": "files/slides/physio-neurons/77.jpg",
@@ -3408,7 +3411,7 @@ SINA.lectures["physio-neurons"] = {
    "sec": "channels",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/12.jpg",
+     "src": "files/slides/physio-neurons/o12.jpg",
      "lec": "Neurons and electrical communication",
      "n": 12
     }
@@ -3453,6 +3456,7 @@ SINA.lectures["physio-neurons"] = {
   },
   {
    "q": "In the classification of neurons by function, sensory neurons are",
+   "slides": [{"src": "files/slides/physio-neurons/16.jpg", "lec": "Neurons and electrical communication", "n": 16}],
    "options": [
     "Efferent, with a long axon and short dendrites",
     "Afferent, with a long axon and short dendrites",
@@ -3610,9 +3614,9 @@ SINA.lectures["physio-neurons"] = {
    "sec": "channels",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/32.jpg",
+     "src": "files/slides/physio-neurons/31.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 32
+     "n": 31
     },
     {
      "src": "files/slides/physio-neurons/33.jpg",
@@ -3700,9 +3704,9 @@ SINA.lectures["physio-neurons"] = {
      "n": 31
     },
     {
-     "src": "files/slides/physio-neurons/32.jpg",
+     "src": "files/slides/physio-neurons/31.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 32
+     "n": 31
     }
    ],
    "followUps": {}
@@ -3914,7 +3918,7 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/57.jpg",
+     "src": "files/slides/physio-neurons/o57.jpg",
      "lec": "Neurons and electrical communication",
      "n": 57
     },
@@ -4009,9 +4013,9 @@ SINA.lectures["physio-neurons"] = {
      "n": 73
     },
     {
-     "src": "files/slides/physio-neurons/63.jpg",
+     "src": "files/slides/physio-neurons/68.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 63
+     "n": 68
     }
    ],
    "followUps": {}
@@ -4081,9 +4085,9 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/64.jpg",
+     "src": "files/slides/physio-neurons/69.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 64
+     "n": 69
     }
    ],
    "followUps": {}
@@ -4117,9 +4121,9 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/66.jpg",
+     "src": "files/slides/physio-neurons/77.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 66
+     "n": 77
     }
    ],
    "followUps": {}
@@ -4161,9 +4165,9 @@ SINA.lectures["physio-neurons"] = {
    "sec": "conduction",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/69.jpg",
+     "src": "files/slides/physio-neurons/81.jpg",
      "lec": "Neurons and electrical communication",
-     "n": 69
+     "n": 81
     },
     {
      "src": "files/slides/physio-neurons/81.jpg",
@@ -4396,6 +4400,7 @@ SINA.lectures["physio-neurons"] = {
   },
   {
    "q": "In a nerve conduction study on a 45-year-old man, a motor axon is stimulated 0.6 m from its muscle; take the whole delay as conduction time. Before his illness the response came after 5 ms. After an inflammatory illness stripped myelin from his peripheral nerves, without cutting the axons, it comes after 30 ms. What is his conduction velocity now, and why has it changed?",
+   "slides": [{"src": "files/slides/physio-neurons/81.jpg", "lec": "Neurons and electrical communication", "n": 81}, {"src": "files/slides/physio-neurons/83.jpg", "lec": "Neurons and electrical communication", "n": 83}],
    "options": [
     "About 120 m/s: speed is set by axon diameter, and his axons are just as wide",
     "About 2 m/s: the signal now moves no faster than in a small gut axon",
@@ -4453,6 +4458,7 @@ SINA.lectures["physio-neurons"] = {
   },
   {
    "q": "Before stitching a cut on a 25-year-old's finger, a doctor injects a drug around the digital nerve that blocks its voltage-gated Na+ channels. Which statements about the blocked segment of nerve are right?",
+   "slides": [{"src": "files/slides/physio-neurons/71.jpg", "lec": "Neurons and electrical communication", "n": 71}, {"src": "files/slides/physio-neurons/89.jpg", "lec": "Neurons and electrical communication", "n": 89}],
    "options": [
     "Action potentials from the fingertip cannot cross it",
     "The drug works by hyperpolarizing the axon well below −70 mV",
@@ -4515,6 +4521,7 @@ SINA.lectures["physio-neurons"] = {
   },
   {
    "q": "During a nerve study on a 30-year-old woman, pairs of stimuli are given to a sensory axon. A second stimulus 0.5 ms after the first fires nothing, however strong. At 3 ms, during the afterhyperpolarization, a second stimulus of the usual strength fires nothing, but one several times stronger fires an action potential. What explains the difference?",
+   "slides": [{"src": "files/slides/physio-neurons/73.jpg", "lec": "Neurons and electrical communication", "n": 73}],
    "options": [
     "At 0.5 ms the Na+/K+ pumps have not restored the gradients; at 3 ms they have",
     "At 0.5 ms the two stimuli are too close to sum; at 3 ms their graded potentials add up",
@@ -7465,9 +7472,9 @@ SINA.lectures["physio-muscle-2"] = {
  "subject": "physio",
  "group": "Muscle",
  "title": "Muscle physiology, part II",
- "sourceFile": "Covasa Muscle Physiology Part II.pdf (Neuromuscular Physiology, Prof. Mihai Covasa, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1boG1z4lWfwjnJePoQI8zfZM-QaZ2DdR4/view?usp=drivesdk",
- "buildNote": "<strong>Built from the lecture slides.</strong> This page follows Prof. Covasa's lecture: the neuromuscular junction, excitation-contraction coupling in skeletal, smooth and cardiac muscle, muscle energetics, tension and motor units, fibre types and training, fatigue and rigor mortis, and the diseases of the neuromuscular system. Several slides in the PDF are images only, so their content is not covered here. Every fact was cross-checked against at least two references, listed at the bottom. If your professor says something different, trust your professor.",
+ "sourceFile": "Covasa Muscle Physiology.pdf, slides 50 to 114 (Neuromuscular Physiology, Prof. Mihai Covasa, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1zFG6HNRZFtNY0lOE8XDTmcsNKhEIXn2p/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> Slides marked 2025-2026 are not in this year's version. If your professor says something different, trust your professor.",
  "summary": [
   {
    "id": "big",
@@ -7873,12 +7880,12 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/07.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 7
+     "n": 54
     },
     {
      "src": "files/slides/physio-muscle-2/09.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 9
+     "n": 56
     }
    ],
    "origin": {
@@ -7919,7 +7926,7 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/07.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 7
+     "n": 54
     }
    ],
    "followUps": {}
@@ -7963,12 +7970,12 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/07.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 7
+     "n": 54
     },
     {
      "src": "files/slides/physio-muscle-2/08.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 8
+     "n": 55
     }
    ],
    "followUps": {}
@@ -8012,7 +8019,7 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/09.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 9
+     "n": 56
     }
    ],
    "followUps": {}
@@ -8048,12 +8055,12 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/10.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 10
+     "n": 57
     },
     {
      "src": "files/slides/physio-muscle-2/06.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 6
+     "n": 53
     }
    ],
    "followUps": {}
@@ -8089,7 +8096,7 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/10.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 10
+     "n": 57
     }
    ],
    "followUps": {}
@@ -8125,7 +8132,7 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/08.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 8
+     "n": 55
     }
    ],
    "followUps": {}
@@ -8161,7 +8168,7 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/11.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 11
+     "n": 58
     }
    ],
    "followUps": {}
@@ -8197,7 +8204,7 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/37.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 37
+     "n": 84
     }
    ],
    "followUps": {}
@@ -8233,12 +8240,12 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/37.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 37
+     "n": 84
     },
     {
      "src": "files/slides/physio-muscle-2/11.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 11
+     "n": 58
     }
    ],
    "followUps": {}
@@ -8274,12 +8281,12 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/10.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 10
+     "n": 57
     },
     {
      "src": "files/slides/physio-muscle-2/11.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 11
+     "n": 58
     }
    ],
    "followUps": {}
@@ -8323,7 +8330,7 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/22.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 22
+     "n": 69
     }
    ],
    "followUps": {}
@@ -8359,7 +8366,7 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/59.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 59
+     "n": 103
     }
    ],
    "followUps": {}
@@ -8403,7 +8410,7 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/24.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 24
+     "n": 71
     }
    ],
    "followUps": {}
@@ -8439,7 +8446,7 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/24.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 24
+     "n": 71
     }
    ],
    "followUps": {}
@@ -8475,12 +8482,12 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/26.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 26
+     "n": 73
     },
     {
      "src": "files/slides/physio-muscle-2/04.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 4
+     "n": 51
     }
    ],
    "followUps": {}
@@ -8524,12 +8531,12 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/04.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 4
+     "n": 51
     },
     {
      "src": "files/slides/physio-muscle-2/28.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 28
+     "n": 75
     }
    ],
    "followUps": {}
@@ -8565,12 +8572,12 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/45.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 45
+     "n": 92
     },
     {
      "src": "files/slides/physio-muscle-2/44.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 44
+     "n": 91
     }
    ],
    "followUps": {}
@@ -8606,7 +8613,7 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/46.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 46
+     "n": 93
     }
    ],
    "followUps": {}
@@ -8642,12 +8649,12 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/53.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 53
+     "n": 98
     },
     {
      "src": "files/slides/physio-muscle-2/59.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 59
+     "n": 103
     }
    ],
    "followUps": {}
@@ -8690,13 +8697,13 @@ SINA.lectures["physio-muscle-2"] = {
    "slides": [
     {
      "src": "files/slides/physio-muscle-2/47.jpg",
-     "lec": "Muscle physiology, part II",
+     "lec": "Muscle physiology, part II, 2025-2026 slides",
      "n": 47
     },
     {
      "src": "files/slides/physio-muscle-2/49.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 49
+     "n": 94
     }
    ],
    "followUps": {}
@@ -8739,7 +8746,7 @@ SINA.lectures["physio-muscle-2"] = {
    "slides": [
     {
      "src": "files/slides/physio-muscle-2/57.jpg",
-     "lec": "Muscle physiology, part II",
+     "lec": "Muscle physiology, part II, 2025-2026 slides",
      "n": 57
     }
    ],
@@ -8775,7 +8782,7 @@ SINA.lectures["physio-muscle-2"] = {
    "slides": [
     {
      "src": "files/slides/physio-muscle-2/57.jpg",
-     "lec": "Muscle physiology, part II",
+     "lec": "Muscle physiology, part II, 2025-2026 slides",
      "n": 57
     }
    ],
@@ -8783,6 +8790,7 @@ SINA.lectures["physio-muscle-2"] = {
   },
   {
    "q": "After several weeks of strict bed rest, which changes does the lecture describe in the leg muscles?",
+   "slides": [{"src": "files/slides/physio-muscle-2/32.jpg", "lec": "Muscle physiology, part II", "n": 32}],
    "options": [
     "Individual fibres shrink by losing myofibrils",
     "The number of fibres stays the same",
@@ -8848,7 +8856,7 @@ SINA.lectures["physio-muscle-2"] = {
    "slides": [
     {
      "src": "files/slides/physio-muscle-2/62.jpg",
-     "lec": "Muscle physiology, part II",
+     "lec": "Muscle physiology, part II, 2025-2026 slides",
      "n": 62
     }
    ],
@@ -8884,7 +8892,7 @@ SINA.lectures["physio-muscle-2"] = {
    "slides": [
     {
      "src": "files/slides/physio-muscle-2/64.jpg",
-     "lec": "Muscle physiology, part II",
+     "lec": "Muscle physiology, part II, 2025-2026 slides",
      "n": 64
     }
    ],
@@ -8920,7 +8928,7 @@ SINA.lectures["physio-muscle-2"] = {
    "slides": [
     {
      "src": "files/slides/physio-muscle-2/64.jpg",
-     "lec": "Muscle physiology, part II",
+     "lec": "Muscle physiology, part II, 2025-2026 slides",
      "n": 64
     }
    ],
@@ -8956,7 +8964,7 @@ SINA.lectures["physio-muscle-2"] = {
    "slides": [
     {
      "src": "files/slides/physio-muscle-2/65.jpg",
-     "lec": "Muscle physiology, part II",
+     "lec": "Muscle physiology, part II, 2025-2026 slides",
      "n": 65
     }
    ],
@@ -9000,12 +9008,12 @@ SINA.lectures["physio-muscle-2"] = {
    "slides": [
     {
      "src": "files/slides/physio-muscle-2/64.jpg",
-     "lec": "Muscle physiology, part II",
+     "lec": "Muscle physiology, part II, 2025-2026 slides",
      "n": 64
     },
     {
      "src": "files/slides/physio-muscle-2/65.jpg",
-     "lec": "Muscle physiology, part II",
+     "lec": "Muscle physiology, part II, 2025-2026 slides",
      "n": 65
     }
    ],
@@ -9042,7 +9050,7 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/68.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 68
+     "n": 107
     }
    ],
    "followUps": {}
@@ -9078,7 +9086,7 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/68.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 68
+     "n": 107
     }
    ],
    "followUps": {}
@@ -9117,12 +9125,12 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/70.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 70
+     "n": 109
     },
     {
      "src": "files/slides/physio-muscle-2/71.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 71
+     "n": 110
     }
    ],
    "followUps": {}
@@ -9158,13 +9166,14 @@ SINA.lectures["physio-muscle-2"] = {
     {
      "src": "files/slides/physio-muscle-2/71.jpg",
      "lec": "Muscle physiology, part II",
-     "n": 71
+     "n": 110
     }
    ],
    "followUps": {}
   },
   {
    "q": "In Duchenne muscular dystrophy, which findings does the lecture describe?",
+   "slides": [{"src": "files/slides/physio-muscle-2/72.jpg", "lec": "Muscle physiology, part II", "n": 72}],
    "options": [
     "Markedly raised serum creatine kinase",
     "Normal dystrophin staining on biopsy",
@@ -9240,7 +9249,7 @@ SINA.lectures["physio-muscle-2"] = {
     "Voltage-gated Ca2+ channel"
    ],
    "answer": 1,
-   "why": "The arrow points to the ACh vesicles; each holds a fixed amount of ACh, about 1000 molecules, and one vesicle gives an mEPP of about 0.5 mV.",
+   "why": "The arrow points to the ACh vesicles. Each holds a fixed quantum of ACh, about 1000 molecules by the lecture's figure, and one vesicle gives an mEPP of about 0.5 mV.",
    "notes": [
     "Not at the arrow; the T-tubule is the infolding of the sarcolemma that carries the action potential and holds the DHP receptors.",
     "",
@@ -9258,6 +9267,18 @@ SINA.lectures["physio-muscle-2"] = {
    ],
    "level": "recall",
    "sec": "nmj",
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-2/06.jpg",
+     "lec": "Muscle physiology, part II",
+     "n": 53
+    },
+    {
+     "src": "files/slides/physio-muscle-2/10.jpg",
+     "lec": "Muscle physiology, part II",
+     "n": 57
+    }
+   ],
    "followUps": {}
   },
   {
@@ -9382,6 +9403,7 @@ SINA.lectures["physio-muscle-2"] = {
   },
   {
    "q": "A 60-year-old man has weakness of his hip and shoulder muscles. In an end plate recording from his muscle, a single vesicle gives a miniature end plate potential of 0.5 mV, as normal, but one nerve impulse gives an end plate potential of only 15 mV. What does this show?",
+   "slides": [{"src": "files/slides/physio-muscle-2/10.jpg", "lec": "Muscle physiology, part II", "n": 10}, {"src": "files/slides/physio-muscle-2/68.jpg", "lec": "Muscle physiology, part II", "n": 68}],
    "options": [
     "Normal release, with the potential cut short by overactive AChE",
     "About 30 vesicles per impulse, not 100: a presynaptic release failure",
@@ -9414,7 +9436,7 @@ SINA.lectures["physio-muscle-2"] = {
    "followUps": {
     "3": [
      {
-      "q": "Which end plate result would point to myasthenia gravis rather than Lambert-Eaton syndrome?",
+      "q": "Which end plate result would point to a postsynaptic receptor problem rather than a presynaptic release problem?",
       "options": [
        "Fewer vesicles released per impulse, each giving 0.5 mV",
        "Miniature end plate potentials much smaller than 0.5 mV",
@@ -9422,15 +9444,15 @@ SINA.lectures["physio-muscle-2"] = {
        "Normal miniature and full end plate potentials"
       ],
       "answer": 1,
-      "why": "In myasthenia gravis autoantibodies suppress the postsynaptic nicotinic receptors, so the ACh of one vesicle has less to act on and each miniature potential is small. In Lambert-Eaton the receptors are normal but fewer vesicles are released.",
+      "why": "The lecture gives one vesicle about 0.5 mV and builds the end plate potential from about 100 of them. If the receptors are the problem, the ACh of one vesicle has less to act on, so each miniature potential is small. If release is the problem, each vesicle still gives 0.5 mV but fewer are released. The lecture names the two diseases: myasthenia gravis at the postsynaptic receptors, Lambert-Eaton at the presynaptic Ca2+ channels.",
       "notes": [
-       "This is the Lambert-Eaton pattern: release fails, receptors are normal.",
+       "This is a release problem: each vesicle acts normally but fewer are released.",
        "",
-       "A normal end plate potential rules out both, as both reduce it.",
-       "Normal results at the end plate rule out both diseases."
+       "A normal end plate potential means enough ACh acted on enough receptors.",
+       "Normal results at the end plate rule out both problems."
       ],
       "tags": [
-       "Myasthenia gravis versus Lambert-Eaton"
+       "Receptor versus release failure"
       ],
       "level": "application"
      }
@@ -9439,6 +9461,7 @@ SINA.lectures["physio-muscle-2"] = {
   },
   {
    "q": "A 30-year-old woman has muscle weakness. In an end plate recording from her muscle, one nerve impulse gives an end plate potential of only 15 mV, and a single vesicle gives a miniature end plate potential of only 0.15 mV. Which conclusion and treatment fit?",
+   "slides": [{"src": "files/slides/physio-muscle-2/10.jpg", "lec": "Muscle physiology, part II", "n": 10}, {"src": "files/slides/physio-muscle-2/68.jpg", "lec": "Muscle physiology, part II", "n": 68}],
    "options": [
     "Normal release of about 100 vesicles, few receptors: an AChE inhibitor cannot help",
     "Only about 30 vesicles are released, so her terminal Ca2+ channels are failing",
@@ -9496,6 +9519,7 @@ SINA.lectures["physio-muscle-2"] = {
   },
   {
    "q": "A 16-year-old boy has had slowly worsening weakness of his hip and shoulder girdles since about age 8, with enlarged calves. He still walks. His CK-MM is markedly raised, and immunohistochemistry of his muscle shows that dystrophin is present, though abnormal. What is the most likely diagnosis?",
+   "slides": [{"src": "files/slides/physio-muscle-2/74.jpg", "lec": "Muscle physiology, part II", "n": 74}, {"src": "files/slides/physio-muscle-2/71.jpg", "lec": "Muscle physiology, part II", "n": 71}],
    "options": [
     "McArdle disease",
     "Duchenne muscular dystrophy",
@@ -10009,8 +10033,8 @@ SINA.lectures["physio-pain"] = {
  "subject": "physio",
  "group": "Neurophysiology",
  "title": "Physiology of pain",
- "sourceFile": "Covasa Physiology of Pain.pdf (Neurophysiology, Prof. M. Covasa, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/13Y1pWX-JevTkNP7qrwNF6AWjZ79GSboH/view?usp=drivesdk",
+ "sourceFile": "Covasa Physiology of Pain.pdf (Neurophysiology, Prof. M. Covasa, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1KvyOlQIerbwxMiwAPCncjSBpMw2ACg5Z/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides</strong>, including your professor's own review questions. If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -10449,6 +10473,7 @@ SINA.lectures["physio-pain"] = {
   },
   {
    "q": "A man who has lost pain sensation below a spinal cord injury develops skin damage over his buttocks after sitting for hours. What normally prevents this damage?",
+   "slides": [{"src": "files/slides/physio-pain/06.jpg", "lec": "Physiology of pain", "n": 6}],
    "options": [
     "Skin blood flow rises whenever the skin is compressed",
     "Pain makes a person shift weight, often subconsciously",
@@ -10516,6 +10541,11 @@ SINA.lectures["physio-pain"] = {
      "src": "files/slides/physio-pain/07.jpg",
      "lec": "Physiology of pain",
      "n": 7
+    },
+    {
+     "src": "files/slides/physio-pain/09.jpg",
+     "lec": "Physiology of pain",
+     "n": 9
     },
     {
      "src": "files/slides/physio-pain/23.jpg",
@@ -10853,6 +10883,8 @@ SINA.lectures["physio-pain"] = {
   },
   {
    "q": "How does muscle spasm cause pain?",
+   "slides": [{"src": "files/slides/physio-pain/19.jpg", "lec": "Physiology of pain", "n": 19}],
+   "beyond": true,
    "options": [
     "It compresses blood vessels and causes ischaemia",
     "It raises muscle metabolism, making ischaemia worse",
@@ -11142,11 +11174,6 @@ SINA.lectures["physio-pain"] = {
      "src": "files/slides/physio-pain/60.jpg",
      "lec": "Physiology of pain",
      "n": 60
-    },
-    {
-     "src": "files/slides/physio-pain/61.jpg",
-     "lec": "Physiology of pain",
-     "n": 61
     }
    ],
    "followUps": {}
@@ -11233,6 +11260,7 @@ SINA.lectures["physio-pain"] = {
   },
   {
    "q": "A patient with slow-chronic pain usually localizes it to",
+   "slides": [{"src": "files/slides/physio-pain/34.jpg", "lec": "Physiology of pain", "n": 34}],
    "options": [
     "A single precise point on the surface of the skin",
     "The side of the body opposite the injury",
@@ -11520,6 +11548,7 @@ SINA.lectures["physio-pain"] = {
   },
   {
    "q": "Acupuncture is thought to relieve pain through which mechanisms?",
+   "slides": [{"src": "files/slides/physio-pain/38.jpg", "lec": "Physiology of pain", "n": 38}],
    "options": [
     "Lateral inhibition by A-beta tactile signals",
     "Blocking of cyclooxygenase in the tissue",
@@ -11762,6 +11791,8 @@ SINA.lectures["physio-pain"] = {
   },
   {
    "q": "How does neuropathic pain differ from nociceptive pain?",
+   "slides": [{"src": "files/slides/physio-pain/15.jpg", "lec": "Physiology of pain", "n": 15}, {"src": "files/slides/physio-pain/04.jpg", "lec": "Physiology of pain", "n": 4}],
+   "beyond": true,
    "options": [
     "It comes from direct nerve stimulation, with no transduction step",
     "It needs a non-electrical stimulus to be transduced at the nociceptors",
@@ -11791,6 +11822,7 @@ SINA.lectures["physio-pain"] = {
   },
   {
    "q": "Which explanation of phantom limb sensation does the lecture give?",
+   "slides": [{"src": "files/slides/physio-pain/49.jpg", "lec": "Physiology of pain", "n": 49}],
    "options": [
     "Persistent firing of TRPV1 channels in the missing limb",
     "Loss of the descending analgesia system after amputation",
@@ -11940,6 +11972,7 @@ SINA.lectures["physio-pain"] = {
   },
   {
    "q": "A 50-year-old man has a neuropathy that has destroyed most of the small myelinated A-delta fibres in his feet, while his unmyelinated C fibres are spared. A pin is pressed firmly into his sole. What does he most likely feel?",
+   "slides": [{"src": "files/slides/physio-pain/23.jpg", "lec": "Physiology of pain", "n": 23}, {"src": "files/slides/physio-pain/34.jpg", "lec": "Physiology of pain", "n": 34}],
    "options": [
     "A sharp prick delayed by about a second, still well localised",
     "No pain at all, since a pinprick is felt only through A-delta fibres",
@@ -11997,6 +12030,7 @@ SINA.lectures["physio-pain"] = {
   },
   {
    "q": "After a knee operation, a 35-year-old woman receives a cyclooxygenase inhibitor and an opioid. Which statements about how the two drugs reduce her pain are right?",
+   "slides": [{"src": "files/slides/physio-pain/59.jpg", "lec": "Physiology of pain", "n": 59}, {"src": "files/slides/physio-pain/14.jpg", "lec": "Physiology of pain", "n": 14}],
    "options": [
     "The cyclooxygenase inhibitor lowers PGE2, so her nociceptors are less sensitised",
     "The cyclooxygenase inhibitor stops PGE2 from directly firing her nociceptors",
@@ -12059,6 +12093,7 @@ SINA.lectures["physio-pain"] = {
   },
   {
    "q": "A 65-year-old woman has a neuropathy that has destroyed most of the large A-beta touch fibres in her leg, so light touch is lost there; her C fibres still work. She has a burning pain in the leg, and rubbing the area, which used to ease such pain, no longer helps. Why?",
+   "slides": [{"src": "files/slides/physio-pain/51.jpg", "lec": "Physiology of pain", "n": 51}, {"src": "files/slides/physio-pain/38.jpg", "lec": "Physiology of pain", "n": 38}],
    "options": [
     "Rubbing now fires C fibres, which excite the inhibitory interneuron",
     "Without A-beta input, rubbing cannot excite the inhibitory interneuron",
@@ -12465,19 +12500,18 @@ SINA.lectures["physio-stress"] = {
  "subject": "physio",
  "group": "Neurophysiology",
  "title": "Physiology of stress",
- "sourceFile": "Covasa Physiology of Stress.pdf (Neurophysiology, Prof. Mihai Covasa, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1QW5zsL2i7wO1y0GFDCho_CEDT17aqA7r/view?usp=drivesdk",
- "buildNote": "<strong>Built from the lecture slides</strong>, including your professor's own review questions. Slides marked FYI are covered only in outline. If your professor says something different, trust your professor.",
+ "sourceFile": "Covasa Physiology of Stress.pdf (Neurophysiology, Prof. Mihai Covasa, 2026-2027)",
+ "buildNote": "<strong>Built from this year's slides.</strong> Slides marked 2025-2026 come from last year's longer version of the lecture. If your professor says something different, trust your professor.",
  "summary": [
   {
    "id": "def",
    "title": "Definitions, Selye and allostasis",
-   "html": "<div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Term</th><th scope='col'>Meaning</th></tr></thead><tbody><tr><th scope='row'><strong>Stressor</strong></th><td>A condition that challenges homeostasis</td></tr><tr><th scope='row'><strong>Stress</strong></th><td>The physiological or psychological response to a stressor</td></tr><tr><th scope='row'><strong>Hardiness</strong></th><td>Coping successfully with acute or chronic stress and remaining healthy</td></tr><tr><th scope='row'><strong>Resilience</strong></th><td>Bouncing back from the initial negative effects of stressors</td></tr><tr><th scope='row'><strong>Eustress</strong></th><td>Stress that results in enhanced function</td></tr><tr><th scope='row'><strong>Distress</strong></th><td>Often persistent; not resolved by coping or adaptation</td></tr></tbody></table></div><p>Resilience implies negative effects came first; hardiness means they never did.</p><p>Hans Selye (1936) described stress as the 'nonspecific response of the body to any demand', the <strong>general adaptation syndrome</strong>, which runs through three stages. Its typical triad, the general alarm reaction:</p><ul><li>the adrenal cortex enlarged and discharged lipid secretory granules;</li><li>the thymus, spleen, lymph nodes and all other lymphatic structures showed severe involution;</li><li>deep bleeding ulcers appeared in the stomach and duodenum.</li></ul><p>The lecture also shows allostasis and allostatic load/overload (diagram only). Up to <strong>70 percent</strong> of primary care visits are estimated to be for problems related to stress and lifestyle, and the stress-disease link is multifactorial.</p>"
+   "html": "<div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Term</th><th scope='col'>Meaning</th></tr></thead><tbody><tr><th scope='row'><strong>Stressor</strong></th><td>A condition that challenges homeostasis</td></tr><tr><th scope='row'><strong>Stress</strong></th><td>The physiological or psychological response to a stressor</td></tr><tr><th scope='row'><strong>Hardiness</strong></th><td>Coping successfully with acute or chronic stress and remaining healthy</td></tr><tr><th scope='row'><strong>Resilience</strong></th><td>Bouncing back from the initial negative effects of stressors</td></tr><tr><th scope='row'><strong>Eustress</strong></th><td>Stress that results in enhanced function</td></tr><tr><th scope='row'><strong>Distress</strong></th><td>Often persistent, not resolved by coping or adaptation</td></tr></tbody></table></div><p>Resilience implies negative effects came first. Hardiness means they never did.</p><p>Hans Selye (1936) described stress as the 'nonspecific response of the body to any demand', the <strong>general adaptation syndrome</strong>, which runs through three stages:</p><ol><li><strong>Alarm</strong>: the first fight-or-flight reaction, the body mobilises to meet the threat</li><li><strong>Resistance</strong>: the body adapts and copes while the stressor continues, defences stay raised</li><li><strong>Exhaustion</strong>: stress lasts too long, resources run out, and disease appears.</li></ol><p>Last year's slides also gave his typical triad, the general alarm reaction:</p><ul><li>the adrenal cortex enlarged and discharged lipid secretory granules</li><li>the thymus, spleen, lymph nodes and all other lymphatic structures showed severe involution</li><li>deep bleeding ulcers appeared in the stomach and duodenum.</li></ul><p>Last year's slides also showed allostasis and allostatic load/overload (diagram only). Up to <strong>70 percent</strong> of primary care visits are estimated to be for problems related to stress and lifestyle, and the stress-disease link is multifactorial.</p>"
   },
   {
    "id": "types",
    "title": "Physical, psychological, acute and chronic stress",
-   "html": "<div class='table-wrap'><table class='wide'><thead><tr><th scope='col'></th><th scope='col'>Physical stressor</th><th scope='col'>Psychological stressor</th></tr></thead><tbody><tr><th scope='row'>Nature</th><td>Actual disturbance of physiology</td><td>Threat to the current state, anticipated</td></tr><tr><th scope='row'>Examples</th><td>Haemorrhage, infection</td><td>Aversive stimuli, predator cues, unmet internal drives</td></tr><tr><th scope='row'>Processed by</th><td>Brainstem and hypothalamic regions</td><td>Limbic circuits: PFC, amygdala, hippocampus, PVN, VTA, nucleus accumbens (plus SN, SAM, HPA)</td></tr><tr><th scope='row'>Response</th><td>Immediate, almost reflexive</td><td>Physical and cognitive (uncontrollable, social-evaluative threats)</td></tr></tbody></table></div><p>The response has two phases. First, the autonomic nervous system (<strong>SN</strong>, sympathetic nervous system, and <strong>SAM</strong>, sympathetic adrenomedullary system) is rapid: alertness, appraisal and decision making. Second, the hormonal <strong>HPA</strong> axis is sluggish but amplified and protracted.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'></th><th scope='col'>Acute stress</th><th scope='col'>Chronic stress</th></tr></thead><tbody><tr><th scope='row'>Duration</th><td>Under 2 days to 4 weeks</td><td>Longer than a month, or repeated</td></tr><tr><th scope='row'>Systems</th><td>SN, SAM, HPA up; parasympathetic typically diminished</td><td>Multi-organ dysfunction</td></tr><tr><th scope='row'>Course</th><td>Removal should restore normal rapidly, sometimes delayed</td><td>Persistent</td></tr><tr><th scope='row'>Examples</th><td>Threat (real or perceived), trauma, accidents, disasters, being a crime victim or witness</td><td></td></tr></tbody></table></div>"
+   "html": "<div class='table-wrap'><table class='wide'><thead><tr><th scope='col'></th><th scope='col'>Physical stressor</th><th scope='col'>Psychological stressor</th></tr></thead><tbody><tr><th scope='row'>Nature</th><td>Actual disturbance of physiology</td><td>Threat to the current state, anticipated</td></tr><tr><th scope='row'>Examples</th><td>Haemorrhage, infection</td><td>Aversive stimuli, predator cues, unmet internal drives</td></tr><tr><th scope='row'>Processed by</th><td>Brainstem and hypothalamic regions</td><td>Limbic circuits: PFC, amygdala, hippocampus, PVN, VTA, nucleus accumbens (plus SN, SAM, HPA)</td></tr><tr><th scope='row'>Response</th><td>Immediate, almost reflexive</td><td>Physical and cognitive (uncontrollable, social-evaluative threats)</td></tr></tbody></table></div><p>The physical and psychological comparison above comes from last year's slides.</p><p>The response has two phases. First, the autonomic nervous system (<strong>SN</strong>, sympathetic nervous system, and <strong>SAM</strong>, sympathetic adrenomedullary system) is rapid: alertness, appraisal and decision making. Second, the hormonal <strong>HPA</strong> axis takes minutes to hours, but it is amplified and protracted: it sustains the response and mobilises energy. A stressor switches on both systems at once.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'></th><th scope='col'>Acute stress</th><th scope='col'>Chronic stress</th></tr></thead><tbody><tr><th scope='row'>Duration</th><td>Hours to a few weeks (last year's slides: under 2 days to 4 weeks)</td><td>Longer than a month, or repeated</td></tr><tr><th scope='row'>Systems</th><td>SN, SAM, HPA up, parasympathetic typically diminished</td><td>Multi-organ dysfunction</td></tr><tr><th scope='row'>Course</th><td>Removal should restore normal rapidly, sometimes delayed</td><td>Persistent</td></tr><tr><th scope='row'>Examples</th><td>Threat (real or perceived), trauma, accidents, disasters, being a crime victim or witness</td><td></td></tr></tbody></table></div>"
   },
   {
    "id": "ff",
@@ -12492,7 +12526,7 @@ SINA.lectures["physio-stress"] = {
   {
    "id": "chronic",
    "title": "Chronic stress and resilience",
-   "html": "<div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>System</th><th scope='col'>Effects</th></tr></thead><tbody><tr><th scope='row'>Nervous, psychological, behavioural</th><td>Dizziness, vertigo, headache, pain, anxiety, depression, aggression, cognitive impairment, stroke</td></tr><tr><th scope='row'>Cardiovascular</th><td>Coronary and ischaemic disease, infarction, heart failure, sudden death, tachycardia, dysrhythmias, hypertension</td></tr><tr><th scope='row'>Gastrointestinal</th><td>Acid and pepsin hypersecretion: peptic ulcer, GERD</td></tr><tr><th scope='row'>Immune</th><td>Dysfunction</td></tr><tr><th scope='row'>Musculoskeletal</th><td>Chronic pain, TMJ pain, worse arthritis</td></tr><tr><th scope='row'>Respiratory</th><td>Asthma, COPD</td></tr><tr><th scope='row'>Reproductive and genitourinary</th><td>Altered oestrogen or testosterone and menses, infertility, impotence</td></tr><tr><th scope='row'>Skin</th><td>Worse lesions, rashes, itching; vasoconstriction, abnormally low skin temperature</td></tr></tbody></table></div><p><strong>Resilience</strong> (FYI) is a dynamic, lifelong continuum: active protective biology in stress systems, neural circuits and immunity, shaped by genes and environment, not simply reversal of pathology.</p>"
+   "html": "<div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>System</th><th scope='col'>Effects</th></tr></thead><tbody><tr><th scope='row'>Nervous, psychological, behavioural</th><td>Dizziness, vertigo, headache, pain, anxiety, depression, aggression, cognitive impairment, stroke</td></tr><tr><th scope='row'>Cardiovascular</th><td>Coronary and ischaemic disease, infarction, heart failure, sudden death, tachycardia, dysrhythmias, hypertension</td></tr><tr><th scope='row'>Metabolic</th><td>High glucose, weight gain, risk of type 2 diabetes</td></tr><tr><th scope='row'>Gastrointestinal</th><td>IBS, ulcers, altered gut microbiome, acid and pepsin hypersecretion, GERD</td></tr><tr><th scope='row'>Immune</th><td>Weakened defence, more infections, poor healing</td></tr><tr><th scope='row'>Musculoskeletal</th><td>Chronic pain, TMJ pain, worse arthritis</td></tr><tr><th scope='row'>Respiratory</th><td>Asthma, COPD</td></tr><tr><th scope='row'>Reproductive and genitourinary</th><td>Altered oestrogen or testosterone and menses, infertility, impotence</td></tr><tr><th scope='row'>Skin</th><td>Worse lesions, rashes, itching, vasoconstriction, abnormally low skin temperature</td></tr></tbody></table></div><p><strong>Resilience</strong> is a continuum that can change across life, not a fixed trait: active protective biology in stress systems, neural circuits and immunity, shaped by genes and environment, not simply reversal of pathology.</p>"
   }
  ],
  "exam": [
@@ -12507,7 +12541,9 @@ SINA.lectures["physio-stress"] = {
   "Glomerulosa aldosterone; fasciculata cortisol; medulla catecholamines.",
   "Locus coeruleus noradrenaline; raphe serotonin.",
   "Hippocampus to PVN ends the response.",
-  "Prolonged stress lowers GH and prolactin."
+  "Prolonged stress lowers GH and prolactin.",
+  "Selye's stages: alarm, resistance, exhaustion. Disease appears in exhaustion.",
+  "Chronic stress: high glucose, weight gain, type 2 diabetes risk, infections, poor healing, IBS."
  ],
  "visual": {
   "figure": {
@@ -12876,7 +12912,7 @@ SINA.lectures["physio-stress"] = {
    "sec": "def",
    "slides": [
     {
-     "src": "files/slides/physio-stress/03.jpg",
+     "src": "files/slides/physio-stress-26/03.jpg",
      "lec": "Physiology of stress",
      "n": 3
     }
@@ -12912,7 +12948,7 @@ SINA.lectures["physio-stress"] = {
    "sec": "def",
    "slides": [
     {
-     "src": "files/slides/physio-stress/03.jpg",
+     "src": "files/slides/physio-stress-26/03.jpg",
      "lec": "Physiology of stress",
      "n": 3
     }
@@ -12953,7 +12989,7 @@ SINA.lectures["physio-stress"] = {
    "sec": "def",
    "slides": [
     {
-     "src": "files/slides/physio-stress/03.jpg",
+     "src": "files/slides/physio-stress-26/03.jpg",
      "lec": "Physiology of stress",
      "n": 3
     }
@@ -12990,7 +13026,7 @@ SINA.lectures["physio-stress"] = {
    "slides": [
     {
      "src": "files/slides/physio-stress/04.jpg",
-     "lec": "Physiology of stress",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 4
     }
    ],
@@ -13031,7 +13067,7 @@ SINA.lectures["physio-stress"] = {
    "slides": [
     {
      "src": "files/slides/physio-stress/05.jpg",
-     "lec": "Physiology of stress",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 5
     }
    ],
@@ -13067,7 +13103,7 @@ SINA.lectures["physio-stress"] = {
    "slides": [
     {
      "src": "files/slides/physio-stress/08.jpg",
-     "lec": "Physiology of stress",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 8
     }
    ],
@@ -13111,7 +13147,7 @@ SINA.lectures["physio-stress"] = {
    "slides": [
     {
      "src": "files/slides/physio-stress/09.jpg",
-     "lec": "Physiology of stress",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 9
     }
    ],
@@ -13147,12 +13183,12 @@ SINA.lectures["physio-stress"] = {
    "slides": [
     {
      "src": "files/slides/physio-stress/09.jpg",
-     "lec": "Physiology of stress",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 9
     },
     {
      "src": "files/slides/physio-stress/10.jpg",
-     "lec": "Physiology of stress",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 10
     }
    ],
@@ -13187,8 +13223,13 @@ SINA.lectures["physio-stress"] = {
    "sec": "types",
    "slides": [
     {
-     "src": "files/slides/physio-stress/10.jpg",
+     "src": "files/slides/physio-stress-26/05.jpg",
      "lec": "Physiology of stress",
+     "n": 5
+    },
+    {
+     "src": "files/slides/physio-stress/10.jpg",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 10
     }
    ],
@@ -13232,7 +13273,7 @@ SINA.lectures["physio-stress"] = {
    "slides": [
     {
      "src": "files/slides/physio-stress/11.jpg",
-     "lec": "Physiology of stress",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 11
     }
    ],
@@ -13267,14 +13308,14 @@ SINA.lectures["physio-stress"] = {
    "sec": "types",
    "slides": [
     {
-     "src": "files/slides/physio-stress/13.jpg",
+     "src": "files/slides/physio-stress-26/10.jpg",
      "lec": "Physiology of stress",
-     "n": 13
+     "n": 10
     },
     {
-     "src": "files/slides/physio-stress/27.jpg",
-     "lec": "Physiology of stress",
-     "n": 27
+     "src": "files/slides/physio-stress/13.jpg",
+     "lec": "Physiology of stress, 2025-2026 slides",
+     "n": 13
     }
    ],
    "followUps": {}
@@ -13316,8 +13357,13 @@ SINA.lectures["physio-stress"] = {
    "sec": "types",
    "slides": [
     {
-     "src": "files/slides/physio-stress/13.jpg",
+     "src": "files/slides/physio-stress-26/10.jpg",
      "lec": "Physiology of stress",
+     "n": 10
+    },
+    {
+     "src": "files/slides/physio-stress/13.jpg",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 13
     }
    ],
@@ -13355,19 +13401,14 @@ SINA.lectures["physio-stress"] = {
    "sec": "types",
    "slides": [
     {
-     "src": "files/slides/physio-stress/32.jpg",
+     "src": "files/slides/physio-stress-26/14.jpg",
      "lec": "Physiology of stress",
-     "n": 32
+     "n": 14
     },
     {
-     "src": "files/slides/physio-stress/33.jpg",
+     "src": "files/slides/physio-stress-26/10.jpg",
      "lec": "Physiology of stress",
-     "n": 33
-    },
-    {
-     "src": "files/slides/physio-stress/13.jpg",
-     "lec": "Physiology of stress",
-     "n": 13
+     "n": 10
     }
    ],
    "followUps": {}
@@ -13404,24 +13445,14 @@ SINA.lectures["physio-stress"] = {
    "sec": "ff",
    "slides": [
     {
-     "src": "files/slides/physio-stress/36.jpg",
-     "lec": "Physiology of stress",
-     "n": 36
-    },
-    {
-     "src": "files/slides/physio-stress/37.jpg",
-     "lec": "Physiology of stress",
-     "n": 37
-    },
-    {
-     "src": "files/slides/physio-stress/15.jpg",
-     "lec": "Physiology of stress",
-     "n": 15
-    },
-    {
-     "src": "files/slides/physio-stress/16.jpg",
+     "src": "files/slides/physio-stress-26/16.jpg",
      "lec": "Physiology of stress",
      "n": 16
+    },
+    {
+     "src": "files/slides/physio-stress-26/06.jpg",
+     "lec": "Physiology of stress",
+     "n": 6
     }
    ],
    "followUps": {}
@@ -13458,19 +13489,14 @@ SINA.lectures["physio-stress"] = {
    "sec": "hpa",
    "slides": [
     {
-     "src": "files/slides/physio-stress/34.jpg",
+     "src": "files/slides/physio-stress-26/15.jpg",
      "lec": "Physiology of stress",
-     "n": 34
+     "n": 15
     },
     {
-     "src": "files/slides/physio-stress/35.jpg",
+     "src": "files/slides/physio-stress-26/08.jpg",
      "lec": "Physiology of stress",
-     "n": 35
-    },
-    {
-     "src": "files/slides/physio-stress/18.jpg",
-     "lec": "Physiology of stress",
-     "n": 18
+     "n": 8
     }
    ],
    "followUps": {}
@@ -13512,8 +13538,13 @@ SINA.lectures["physio-stress"] = {
    "sec": "ff",
    "slides": [
     {
-     "src": "files/slides/physio-stress/15.jpg",
+     "src": "files/slides/physio-stress-26/06.jpg",
      "lec": "Physiology of stress",
+     "n": 6
+    },
+    {
+     "src": "files/slides/physio-stress/15.jpg",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 15
     }
    ],
@@ -13549,7 +13580,7 @@ SINA.lectures["physio-stress"] = {
    "slides": [
     {
      "src": "files/slides/physio-stress/15.jpg",
-     "lec": "Physiology of stress",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 15
     }
    ],
@@ -13589,9 +13620,9 @@ SINA.lectures["physio-stress"] = {
    "sec": "ff",
    "slides": [
     {
-     "src": "files/slides/physio-stress/16.jpg",
+     "src": "files/slides/physio-stress-26/06.jpg",
      "lec": "Physiology of stress",
-     "n": 16
+     "n": 6
     }
    ],
    "followUps": {}
@@ -13625,9 +13656,9 @@ SINA.lectures["physio-stress"] = {
    "sec": "ff",
    "slides": [
     {
-     "src": "files/slides/physio-stress/17.jpg",
+     "src": "files/slides/physio-stress-26/07.jpg",
      "lec": "Physiology of stress",
-     "n": 17
+     "n": 7
     }
    ],
    "followUps": {}
@@ -13669,9 +13700,9 @@ SINA.lectures["physio-stress"] = {
    "sec": "ff",
    "slides": [
     {
-     "src": "files/slides/physio-stress/17.jpg",
+     "src": "files/slides/physio-stress-26/07.jpg",
      "lec": "Physiology of stress",
-     "n": 17
+     "n": 7
     }
    ],
    "followUps": {}
@@ -13705,9 +13736,14 @@ SINA.lectures["physio-stress"] = {
    "sec": "hpa",
    "slides": [
     {
-     "src": "files/slides/physio-stress/18.jpg",
+     "src": "files/slides/physio-stress-26/12.jpg",
      "lec": "Physiology of stress",
-     "n": 18
+     "n": 12
+    },
+    {
+     "src": "files/slides/physio-stress-26/08.jpg",
+     "lec": "Physiology of stress",
+     "n": 8
     }
    ],
    "followUps": {}
@@ -13746,8 +13782,13 @@ SINA.lectures["physio-stress"] = {
    "sec": "hpa",
    "slides": [
     {
-     "src": "files/slides/physio-stress/18.jpg",
+     "src": "files/slides/physio-stress-26/08.jpg",
      "lec": "Physiology of stress",
+     "n": 8
+    },
+    {
+     "src": "files/slides/physio-stress/18.jpg",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 18
     }
    ],
@@ -13782,9 +13823,9 @@ SINA.lectures["physio-stress"] = {
    "sec": "hpa",
    "slides": [
     {
-     "src": "files/slides/physio-stress/18.jpg",
+     "src": "files/slides/physio-stress-26/08.jpg",
      "lec": "Physiology of stress",
-     "n": 18
+     "n": 8
     }
    ],
    "followUps": {}
@@ -13819,7 +13860,7 @@ SINA.lectures["physio-stress"] = {
    "slides": [
     {
      "src": "files/slides/physio-stress/19.jpg",
-     "lec": "Physiology of stress",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 19
     }
    ],
@@ -13859,8 +13900,13 @@ SINA.lectures["physio-stress"] = {
    "sec": "hpa",
    "slides": [
     {
-     "src": "files/slides/physio-stress/20.jpg",
+     "src": "files/slides/physio-stress-26/09.jpg",
      "lec": "Physiology of stress",
+     "n": 9
+    },
+    {
+     "src": "files/slides/physio-stress/20.jpg",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 20
     }
    ],
@@ -13896,7 +13942,7 @@ SINA.lectures["physio-stress"] = {
    "slides": [
     {
      "src": "files/slides/physio-stress/21.jpg",
-     "lec": "Physiology of stress",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 21
     }
    ],
@@ -13940,7 +13986,7 @@ SINA.lectures["physio-stress"] = {
    "slides": [
     {
      "src": "files/slides/physio-stress/21.jpg",
-     "lec": "Physiology of stress",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 21
     }
    ],
@@ -13975,8 +14021,13 @@ SINA.lectures["physio-stress"] = {
    "sec": "hpa",
    "slides": [
     {
-     "src": "files/slides/physio-stress/23.jpg",
+     "src": "files/slides/physio-stress-26/12.jpg",
      "lec": "Physiology of stress",
+     "n": 12
+    },
+    {
+     "src": "files/slides/physio-stress/23.jpg",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 23
     }
    ],
@@ -14012,7 +14063,7 @@ SINA.lectures["physio-stress"] = {
    "slides": [
     {
      "src": "files/slides/physio-stress/25.jpg",
-     "lec": "Physiology of stress",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 25
     }
    ],
@@ -14055,8 +14106,13 @@ SINA.lectures["physio-stress"] = {
    "sec": "chronic",
    "slides": [
     {
-     "src": "files/slides/physio-stress/27.jpg",
+     "src": "files/slides/physio-stress-26/11.jpg",
      "lec": "Physiology of stress",
+     "n": 11
+    },
+    {
+     "src": "files/slides/physio-stress/27.jpg",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 27
     }
    ],
@@ -14092,7 +14148,7 @@ SINA.lectures["physio-stress"] = {
    "slides": [
     {
      "src": "files/slides/physio-stress/27.jpg",
-     "lec": "Physiology of stress",
+     "lec": "Physiology of stress, 2025-2026 slides",
      "n": 27
     }
    ],
@@ -14100,6 +14156,8 @@ SINA.lectures["physio-stress"] = {
   },
   {
    "q": "Chronic stress effects outside the nervous and cardiovascular systems include:",
+   "slides": [{"src": "files/slides/physio-stress/27.jpg", "lec": "Physiology of stress", "n": 27}],
+   "beyond": true,
    "options": [
     "Temporomandibular joint pain",
     "Asthma and COPD",
@@ -14312,7 +14370,14 @@ SINA.lectures["physio-stress"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physio-stress-26/12.jpg",
+     "lec": "Physiology of stress",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "A 30-year-old cyclist is hit by a car and bleeds heavily from a thigh wound. Which changes are expected in the first minutes of his stress response?",
@@ -14374,7 +14439,14 @@ SINA.lectures["physio-stress"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physio-stress-26/06.jpg",
+     "lec": "Physiology of stress",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "A 52-year-old man with type 2 diabetes has had six months of severe work stress. His blood glucose control has worsened and his blood pressure has risen. Which pair of cortisol actions best explains both changes?",
@@ -14431,7 +14503,361 @@ SINA.lectures["physio-stress"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physio-stress-26/09.jpg",
+     "lec": "Physiology of stress",
+     "n": 9
+    }
+   ]
+  },
+  {
+   "q": "Three weeks into a demanding rotation, a student is coping. The pressure has not let up and her body's defences are still raised. Which stage of Selye's general adaptation syndrome fits her?",
+   "options": [
+    "The alarm stage",
+    "The resistance stage",
+    "The exhaustion stage",
+    "The recovery stage"
+   ],
+   "answer": 1,
+   "why": "In resistance the body adapts and copes while the stressor continues, and its defences stay raised. Alarm is the first fight-or-flight reaction, and exhaustion comes when resources run out.",
+   "notes": [
+    "Alarm is the first fight-or-flight reaction. She is weeks past it and has adapted.",
+    "The stressor continues, she copes and her defences stay raised, which defines resistance.",
+    "In exhaustion her resources would have run out and disease would appear. She is still coping.",
+    "Selye described three stages, and recovery is not one of them."
+   ],
+   "tags": [
+    "Selye - three stages"
+   ],
+   "level": "application",
+   "sec": "def",
+   "refs": [
+    {
+     "t": "Medicine LibreTexts: General Adaptation Syndrome",
+     "u": "https://med.libretexts.org/Bookshelves/Health_and_Fitness/Exercise_and_Nutrition_(Markell_Peterson_and_Johnson)/09%3A_Stress/9.02%3A_General_Adaptation_Syndrome"
+    },
+    {
+     "t": "Lumen Psychology: Studying Stress",
+     "u": "https://pressbooks.online.ucf.edu/lumenpsychology/chapter/studying-stress/"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-stress-26/04.jpg",
+     "lec": "Physiology of stress",
+     "n": 4
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In Selye's model, when does disease typically appear, and why?",
+   "options": [
+    "In alarm, because the body mobilises to meet the threat",
+    "In resistance, because the body stops defending itself",
+    "In resistance, because the stressor has just been removed",
+    "In exhaustion, because the body's resources have run out"
+   ],
+   "answer": 3,
+   "why": "If stress lasts too long, the body can no longer keep its defences raised. Its resources run out, and this is the exhaustion stage, where disease appears.",
+   "notes": [
+    "Mobilising in alarm is the normal first reaction, and it is adaptive.",
+    "In resistance the defences stay raised, they do not stop.",
+    "Resistance takes place while the stressor continues, not after it has gone.",
+    "Long stress uses up the resources that kept the body coping, so disease appears."
+   ],
+   "tags": [
+    "Selye - exhaustion and disease"
+   ],
+   "level": "understanding",
+   "sec": "def",
+   "refs": [
+    {
+     "t": "Medicine LibreTexts: General Adaptation Syndrome",
+     "u": "https://med.libretexts.org/Bookshelves/Health_and_Fitness/Exercise_and_Nutrition_(Markell_Peterson_and_Johnson)/09%3A_Stress/9.02%3A_General_Adaptation_Syndrome"
+    },
+    {
+     "t": "Lumen Psychology: Studying Stress",
+     "u": "https://pressbooks.online.ucf.edu/lumenpsychology/chapter/studying-stress/"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-stress-26/04.jpg",
+     "lec": "Physiology of stress",
+     "n": 4
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A stressor appears. Which statements about the two response systems are right?",
+   "options": [
+    "The stressor switches on both systems at once",
+    "The HPA axis must finish before the sympathetic nerves can fire",
+    "The sympathetic and adrenomedullary system acts within seconds",
+    "The HPA axis acts over minutes to hours and sustains the response",
+    "The fast system works by releasing cortisol from the adrenal medulla"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "One stressor starts both systems together. The nerves and the adrenal medulla act within seconds through catecholamines. The HPA axis has to relay three hormones, so cortisol takes minutes to hours, but its effect lasts longer.",
+   "notes": [
+    "Both start at once. They differ in speed, not in when they are switched on.",
+    "The sympathetic nerves fire first, within seconds. They do not wait for the HPA axis.",
+    "Nerves and stored catecholamines make this the fast system.",
+    "The relay of CRH, ACTH and cortisol is slower but keeps the response going.",
+    "Cortisol comes from the adrenal cortex. The medulla releases catecholamines."
+   ],
+   "tags": [
+    "Two systems - fast and slow"
+   ],
+   "level": "understanding",
+   "sec": "types",
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, Stress Reaction",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK541120/"
+    },
+    {
+     "t": "Adrenal responses to stress (Cell Mol Neurobiol, 2010)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/21061156/"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-stress-26/05.jpg",
+     "lec": "Physiology of stress",
+     "n": 5
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Cortisol helps in a short burst of stress but does harm when it stays high. Which explanation fits both halves?",
+   "options": [
+    "It lowers glucose and damps inflammation, so over time it starves the tissues of fuel",
+    "It raises glucose and drives inflammation, so over time it inflames the tissues",
+    "It raises glucose and damps inflammation, so over time it harms metabolism and immunity",
+    "It lowers glucose and drives inflammation, so over time it weakens blood pressure"
+   ],
+   "answer": 2,
+   "why": "Cortisol raises blood glucose and damps inflammation. For a short time this gives fuel and limits inflammation. When it stays high, the same actions keep glucose high and disturb immunity.",
+   "notes": [
+    "Cortisol is anti-insulin, so it raises glucose.",
+    "Cortisol is anti-inflammatory, which is the basis of steroid drugs.",
+    "The same two actions help briefly and do harm when they last.",
+    "Cortisol raises glucose, damps inflammation and helps maintain blood pressure."
+   ],
+   "tags": [
+    "Cortisol - short burst vs sustained"
+   ],
+   "level": "understanding",
+   "sec": "hpa",
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, Stress Reaction",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK541120/"
+    },
+    {
+     "t": "The Role of Cortisol in Chronic Stress (Cells, 2023)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10706127/"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-stress-26/09.jpg",
+     "lec": "Physiology of stress",
+     "n": 9
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A man has been under heavy stress for a year. Which metabolic effects of chronic stress is he at risk of?",
+   "options": [
+    "High blood glucose",
+    "Repeated hypoglycaemia",
+    "Weight gain",
+    "Type 2 diabetes"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Cortisol works against insulin and keeps glucose available. When it stays high for months, glucose stays high, weight tends to rise, and the risk of type 2 diabetes goes up.",
+   "notes": [
+    "Cortisol is anti-insulin and raises blood glucose.",
+    "Cortisol pushes glucose up, not down.",
+    "Weight gain is one of the metabolic effects of chronic stress on the slide.",
+    "Long-lasting high glucose and insulin resistance raise this risk."
+   ],
+   "tags": [
+    "Chronic stress - metabolic"
+   ],
+   "level": "application",
+   "sec": "chronic",
+   "refs": [
+    {
+     "t": "Stress-Induced Diabetes: A Review (Cureus, 2022)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9561544/"
+    },
+    {
+     "t": "Cortisol dysregulation: stress, depression and type 2 diabetes",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5334212/"
+    },
+    {
+     "t": "Chronic stress and obesity (Clinical Obesity, 2024)",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11907100/"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-stress-26/11.jpg",
+     "lec": "Physiology of stress",
+     "n": 11
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "After a year of severe stress caring for a relative, a woman has repeated infections and a surgical wound that heals slowly. Which mechanism best explains both?",
+   "options": [
+    "Sustained high cortisol weakens her immune defence and slows repair",
+    "Falling cortisol leaves the inflammation in her tissues unchecked",
+    "Rising parasympathetic activity shuts down her immune cells",
+    "Short surges of adrenaline have used up her stores of antibodies"
+   ],
+   "answer": 0,
+   "why": "Cortisol damps inflammation. When it stays high for a long time, immune defence is weakened. Fighting germs and the first phase of wound healing both need inflammation, so infections become more frequent and healing is slow.",
+   "notes": [
+    "One mechanism explains both: infection control and early wound repair both need an immune response.",
+    "In chronic stress the stress systems stay switched on, so cortisol does not fall.",
+    "In stress the parasympathetic system is reduced, not raised.",
+    "Adrenaline does not use up antibodies, and her stress is long-lasting, not a short surge."
+   ],
+   "tags": [
+    "Chronic stress - immunity and healing"
+   ],
+   "level": "application",
+   "sec": "chronic",
+   "refs": [
+    {
+     "t": "Stress and wound healing: review of mechanisms",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2792763/"
+    },
+    {
+     "t": "Host stress responses, wound healing and infection",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4281854/"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-stress-26/11.jpg",
+     "lec": "Physiology of stress",
+     "n": 11
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which digestive problems does the lecture link to chronic stress?",
+   "options": [
+    "Coeliac disease",
+    "Irritable bowel syndrome",
+    "Ulcers",
+    "Appendicitis",
+    "An altered gut microbiome"
+   ],
+   "answers": [
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "why": "The brain and the gut signal to each other through nerves, hormones and immune cells. Long-lasting stress disturbs this link, which is tied to irritable bowel syndrome and changes in the gut microbiome. Ulcers are also on the slide.",
+   "notes": [
+    "Coeliac disease is an immune reaction to gluten and is not on the slide.",
+    "Irritable bowel syndrome is on the slide and is linked to disturbed brain-gut signalling.",
+    "Ulcers are on the slide. Selye also saw stomach ulcers in his stressed animals.",
+    "Appendicitis is not among the chronic stress effects in the lecture.",
+    "The slide lists an altered gut microbiome."
+   ],
+   "tags": [
+    "Chronic stress - gut"
+   ],
+   "level": "recall",
+   "sec": "chronic",
+   "refs": [
+    {
+     "t": "Stress, the gut-brain-microbiota axis and IBS",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7642838/"
+    },
+    {
+     "t": "Impact of psychological stress on irritable bowel syndrome",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4202343/"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-stress-26/11.jpg",
+     "lec": "Physiology of stress",
+     "n": 11
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which statements describe resilience as the lecture presents it?",
+   "options": [
+    "It is a fixed trait set at birth",
+    "It is shaped by biology, genes and environment",
+    "It means having no stress response at all",
+    "It can change across a person's life"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Resilience is the capacity to adapt well to adversity. It lies on a continuum, depends on stress-response biology, genes and environment, and can change across life.",
+   "notes": [
+    "The slide says it is not a fixed trait.",
+    "These are the three influences given on the slide.",
+    "A resilient person still has a stress response, then adapts and bounces back.",
+    "It is a continuum that can change across life."
+   ],
+   "tags": [
+    "Resilience - continuum"
+   ],
+   "level": "understanding",
+   "sec": "chronic",
+   "refs": [
+    {
+     "t": "The Molecular Basis of Resilience: A Narrative Review",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9120427/"
+    },
+    {
+     "t": "Understanding stress resilience",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3820978/"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-stress-26/12.jpg",
+     "lec": "Physiology of stress",
+     "n": 12
+    }
+   ],
+   "followUps": {}
   }
  ],
  "highYield": [
@@ -14649,6 +15075,18 @@ SINA.lectures["physio-stress"] = {
    "front": "Effects of chronic stress by system?",
    "back": "Nervous: headache, anxiety, depression, cognitive impairment; CV: HTN, CAD, MI, arrhythmia, sudden death; GI: peptic ulcer, GERD; respiratory: asthma, COPD; reproductive: hormone changes, infertility, impotence; skin lesions",
    "extra": "Sustained catecholamines and cortisol <b>wear down</b> every system (allostatic load)"
+  },
+  {
+   "id": "s26a",
+   "type": "text",
+   "front": "Selye's three stages of the general adaptation syndrome?",
+   "back": "1. Alarm: fight or flight, the body mobilises.<br>2. Resistance: the body adapts and copes, defences stay raised.<br>3. Exhaustion: resources run out, disease appears."
+  },
+  {
+   "id": "s26b",
+   "type": "text",
+   "front": "Metabolic, immune and gut effects of chronic stress?",
+   "back": "Metabolic: high glucose, weight gain, type 2 diabetes risk.<br>Immune: weakened defence, more infections, poor healing.<br>Gut: IBS, ulcers, altered microbiome."
   }
  ],
  "deeper": [
@@ -14688,12 +15126,13 @@ SINA.lectures["physio-stress"] = {
    "url": "https://www.health.harvard.edu/staying-healthy/understanding-the-stress-response"
   }
  ],
- "verified": "21 Sep 2026",
+ "verified": "21 Dec 2026",
  "examProfile": {
   "weight": 0,
   "target": 36,
   "styleNote": "No past-paper question is linked to this lecture. The lecture ends with three of the professor's own single-answer items with 5 options (systems enhanced in acute stress, HPA hormone order, what falls in acute stress); the Physiology 2 practice midterms use the same 5-option single-answer form. Expect fight-or-flight directions (what rises, what falls), HPA order and feedback, and the definitions."
- }
+ },
+ "sourceUrl": "https://drive.google.com/file/d/1xFudNf7x4mSq5z7dlUfyAI9aBvmAoOAl/view?usp=drivesdk"
 };
 window.SINA = window.SINA || {subjects:[], lectures:{}};
 SINA.lectures["physio-vision"] = {
@@ -14701,9 +15140,9 @@ SINA.lectures["physio-vision"] = {
  "subject": "physio",
  "group": "Special senses",
  "title": "Physiology of vision",
- "sourceFile": "Physiology of VISION 2025.pdf (Neurophysiology, Prof. M. Covasa, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1m6rCwDgaVhWltcPUyTURVnXgLuoYBMbD/view?usp=drivesdk",
- "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
+ "sourceFile": "Covasa Physiology of Vision.pdf (Neurophysiology, Prof. M. Covasa, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1NquGjE3StLfy2jfV1OEaw1_n8YZ85xre/view?usp=drivesdk",
+ "buildNote": "<strong>Built from this year's slides.</strong> Slides marked 2025-2026, and slide numbers quoted in this summary, come from last year's version of the lecture. If your professor says something different, trust your professor.",
  "summary": [
   {
    "id": "s0",
@@ -14713,7 +15152,7 @@ SINA.lectures["physio-vision"] = {
   {
    "id": "s1",
    "title": "Light and refraction",
-   "html": "<p>Vision needs an object that emits or reflects light, visible light from <strong>violet to red</strong> (not ultraviolet or infrared), and an eye. Signals reach the thalamus, visual cortex and subcortical areas. Slide 5 says photoreceptors make action potentials; they make receptor potentials (slide 37).</p><p>Light travels straight until the medium changes. <strong>Refraction</strong>, the bending of a ray at a boundary, is greater when the two refractive indices differ widely and when the ray strikes further from 90 degrees; a perpendicular ray is not bent. Air's index is 1.</p><p><strong>Refractive power</strong> in dioptres = 1 / focal length in metres: a 50 cm focal length is 2 D. Convex lenses converge rays to one focal point and have positive power; concave lenses diverge rays from a virtual focal point and take a minus sign. The eye's lens is biconvex, about 20 D at rest (textbook figure).</p><p>The eye has <strong>four refraction points</strong>: air to anterior cornea, posterior cornea to aqueous humour, aqueous humour to lens, posterior lens to vitreous humour. The cornea holds two thirds of the power; the lens holds the rest and is the only part that can change.</p>"
+   "html": "<p>Vision needs an object that emits or reflects light, visible light, about <strong>400 to 700 nm</strong>, from <strong>violet to red</strong> (not ultraviolet or infrared), and an eye. Signals reach the thalamus, visual cortex and subcortical areas. Slide 5 says photoreceptors make action potentials; they make receptor potentials (slide 37).</p><p>Light travels straight until the medium changes. <strong>Refraction</strong>, the bending of a ray at a boundary, is greater when the two refractive indices differ widely and when the ray strikes further from 90 degrees; a perpendicular ray is not bent. Air's index is 1.</p><p><strong>Refractive power</strong> in dioptres = 1 / focal length in metres: a 50 cm focal length is 2 D. Convex lenses converge rays to one focal point and have positive power; concave lenses diverge rays from a virtual focal point and take a minus sign. The eye's lens is biconvex, about 20 D at rest (textbook figure).</p><p>The eye has <strong>four refraction points</strong>: air to anterior cornea, posterior cornea to aqueous humour, aqueous humour to lens, posterior lens to vitreous humour. The cornea holds two thirds of the power; the lens holds the rest and is the only part that can change.</p>"
   },
   {
    "id": "s2",
@@ -14723,17 +15162,17 @@ SINA.lectures["physio-vision"] = {
   {
    "id": "s3",
    "title": "Aqueous humour, glaucoma and the vitreous",
-   "html": "<p><strong>Aqueous humour</strong> is filtered from plasma by the ciliary body epithelium, which it closely resembles. It enters the anterior chamber, supplies the lens and cornea, and is absorbed through the <strong>canal of Schlemm</strong> at the iris-cornea junction. Secretion and absorption set its volume and the intraocular pressure, measured with a tonometer.</p><p><strong>Glaucoma</strong>: obstructed absorption, most often at the canal of Schlemm, raises aqueous volume and pressure in the front of the eye. Pressure on the lens degrades its proteins; pressure carried to the vitreous and retina causes loss of vision.</p><p>The <strong>vitreous humour</strong> is a jelly between lens and retina; unlike aqueous humour it is not continuously produced. Its fibres shape the eye and hold the retina against the choroid; shortened collagen fibres pull it off the retina: <strong>retinal detachment</strong>, a rare emergency, most often caused by trauma to the eye.</p>"
+   "html": "<p><strong>Aqueous humour</strong> is filtered from plasma by the ciliary body epithelium, which it closely resembles. Its route: ciliary processes, posterior chamber, pupil, anterior chamber, trabecular meshwork, <strong>canal of Schlemm</strong> at the iris-cornea junction. It supplies the lens and cornea, which have no vessels. Secretion and absorption set its volume and the intraocular pressure, measured with a tonometer.</p><p><strong>Glaucoma</strong>: obstructed absorption, most often at the canal of Schlemm, raises aqueous volume and pressure in the front of the eye. Glaucoma damages the <strong>optic nerve</strong>, and raised pressure is its major risk factor.</p><p>The <strong>vitreous humour</strong> is a jelly between lens and retina; unlike aqueous humour it is not continuously produced. Its fibres shape the eye and hold the retina against the choroid; shortened collagen fibres pull it off the retina: <strong>retinal detachment</strong>, a rare emergency, most often caused by trauma to the eye.</p>"
   },
   {
    "id": "s4",
    "title": "Accommodation, refractive errors and acuity",
-   "html": "<p><strong>Accommodation</strong> is the capacity of the lens to change its refractive power. The lens hangs from the ciliary muscle by zonular fibres.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'></th><th scope='col'>Near vision</th><th scope='col'>Distant vision</th></tr></thead><tbody><tr><th scope='row'>Ciliary muscle</th><td>Contracts (parasympathetic, CN III)</td><td>Relaxes</td></tr><tr><th scope='row'>Zonular fibres</th><td>Slacken</td><td>Tense</td></tr><tr><th scope='row'>Lens</th><td>Thicker, more spherical</td><td>Thinner, flattened</td></tr><tr><th scope='row'>Refractive power</th><td>Higher</td><td>Lower</td></tr></tbody></table></div><p>The <strong>near response</strong> is all parasympathetic: accommodation, miosis and convergence of the eyeballs.</p><p>The <strong>accommodation range</strong> is the change in lens power from rest to maximum (20 to 34 D gives 14 D). It is high in youth and falls with age, reaching near zero above 70. <strong>Presbyopia</strong> is this physiological loss: lens proteins denature, the lens loses elasticity and near vision fails.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Condition</th><th scope='col'>Focus or cause</th></tr></thead><tbody><tr><th scope='row'>Emmetropia (normal)</th><td>Distant rays focus on the retina</td></tr><tr><th scope='row'>Myopia</th><td>In front of the retina</td></tr><tr><th scope='row'>Hypermetropia</th><td>Behind the retina</td></tr><tr><th scope='row'>Astigmatism</th><td>Uneven corneal or lens surface, not the whole eyeball or lens; cylindrical lenses</td></tr></tbody></table></div><p>Slide 28 says hypermetropes have acuity above 1: they can accommodate to see distance, but acuity is not above normal.</p><p><strong>Visual acuity</strong> rests on two-point discrimination: optical (intact cornea and lens), retinal (light into neural signals) and stimulus factors (similarity, light intensity). Charts are read at 20 feet (6 m); acuity = test distance / distance at which a normal eye reads the line. Normal is 20/20 = 1; 20/200 is one tenth of normal. Slide 27 prints \"6 feet\" where it means 20 feet.</p>"
+   "html": "<p><strong>Accommodation</strong> is the capacity of the lens to change its refractive power. The lens hangs from the ciliary muscle by zonular fibres.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'></th><th scope='col'>Near vision</th><th scope='col'>Distant vision</th></tr></thead><tbody><tr><th scope='row'>Ciliary muscle</th><td>Contracts (parasympathetic, CN III)</td><td>Relaxes</td></tr><tr><th scope='row'>Zonular fibres</th><td>Slacken</td><td>Tense</td></tr><tr><th scope='row'>Lens</th><td>Thicker, more spherical</td><td>Thinner, flattened</td></tr><tr><th scope='row'>Refractive power</th><td>Higher</td><td>Lower</td></tr></tbody></table></div><p>The <strong>near response</strong> has three parts: accommodation, miosis and convergence. The first two are parasympathetic. Convergence uses <strong>somatic motor fibres</strong> of the oculomotor nerve.</p><p>The <strong>accommodation range</strong> is the change in lens power from rest to maximum (20 to 34 D gives 14 D). It is high in youth and falls with age, reaching near zero above 70. <strong>Presbyopia</strong> is this physiological loss: lens proteins denature, the lens loses elasticity and near vision fails.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Condition</th><th scope='col'>Focus or cause</th></tr></thead><tbody><tr><th scope='row'>Emmetropia (normal)</th><td>Distant rays focus on the retina</td></tr><tr><th scope='row'>Myopia</th><td>In front of the retina; concave lens</td></tr><tr><th scope='row'>Hypermetropia</th><td>Behind the retina; convex lens. Young people may compensate by accommodating</td></tr><tr><th scope='row'>Astigmatism</th><td>Uneven corneal or lens surface, not the whole eyeball or lens; cylindrical lenses</td></tr></tbody></table></div><p>Slide 28 says hypermetropes have acuity above 1: they can accommodate to see distance, but acuity is not above normal.</p><p><strong>Visual acuity</strong> rests on two-point discrimination: optical (intact cornea and lens), retinal (light into neural signals) and stimulus factors (similarity, light intensity). Charts are read at 20 feet (6 m); acuity = test distance / distance at which a normal eye reads the line. Normal is 20/20 = 1; 20/200 is one tenth of normal. Slide 27 prints \"6 feet\" where it means 20 feet.</p>"
   },
   {
    "id": "s5",
    "title": "The retina and the visual pathway",
-   "html": "<p>Light loses intensity crossing the retina's neuron layers. The <strong>macula</strong>, at the centre, and its central <strong>fovea</strong> have the highest acuity: 2 percent of the retinal surface but a third of all ganglion cells, thinner with fewer neurons, cone-dominated.</p><p>The <strong>optic disc</strong> is where the optic nerve leaves and the vessels enter and leave: the paler, yellowish area on ophthalmoscopy. It has no photoreceptors, so it is the <strong>blind spot</strong>, unnoticed because the brain fills it from the other eye.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Fundus finding</th><th scope='col'>Change</th></tr></thead><tbody><tr><th scope='row'>Optic atrophy</th><td>Ganglion cells degenerate; the disc becomes paler and larger; may end in blindness</td></tr><tr><th scope='row'>Papilloedema</th><td>Raised intracranial pressure pushes the disc forward</td></tr><tr><th scope='row'>Macular degeneration</th><td>Common; detailed vision is lost</td></tr></tbody></table></div><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Cell</th><th scope='col'>Role</th></tr></thead><tbody><tr><th scope='row'>Cones</th><td>Colour; high threshold (photopic); dense in fovea and macula</td></tr><tr><th scope='row'>Rods</th><td>Black and white, dark vision (scotopic); increase towards the periphery</td></tr><tr><th scope='row'>Bipolar cells</th><td>Pass photoreceptor signals vertically to ganglion and amacrine cells</td></tr><tr><th scope='row'>Horizontal cells</th><td>Carry photoreceptor signals sideways: lateral inhibition at the first synapse</td></tr><tr><th scope='row'>Amacrine cells</th><td>Inhibit other bipolar cells: lateral inhibition at the second synapse</td></tr><tr><th scope='row'>Interplexiform cells</th><td>Carry signals backwards from bipolar or amacrine cells to correct lateral inhibition; described but not named in the lecture</td></tr><tr><th scope='row'>Ganglion cells</th><td>Output cells: the first to fire action potentials; axons form the optic nerve</td></tr></tbody></table></div><p>The direct route is photoreceptor, bipolar cell, ganglion cell. Photoreceptors respond with a graded <strong>receptor potential</strong>. <strong>Lateral inhibition</strong> sharpens two-point discrimination and acuity.</p><p>Ganglion cell axons cross at the <strong>optic chiasm</strong> and run through the lateral geniculate nucleus to the visual cortex; association areas then guide movements and responses. Of the ganglion cell types the lecture names only <strong>Y cells</strong>, which carry fast signals that let us protect ourselves. In textbooks, X cells carry detail and colour; W cells are slow.</p>"
+   "html": "<p>Light loses intensity crossing the retina's neuron layers. The <strong>macula</strong>, at the centre, and its central <strong>fovea</strong> have the highest acuity: 2 percent of the retinal surface but a third of all ganglion cells, thinner with fewer neurons, cone-dominated.</p><p>The <strong>optic disc</strong> is where the optic nerve leaves and the vessels enter and leave: the paler, yellowish area on ophthalmoscopy. It has no photoreceptors, so it is the <strong>blind spot</strong>, unnoticed because the brain fills it from the other eye.</p><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Fundus finding</th><th scope='col'>Change</th></tr></thead><tbody><tr><th scope='row'>Optic atrophy</th><td>Ganglion cells degenerate; the disc becomes paler and larger; may end in blindness</td></tr><tr><th scope='row'>Papilloedema</th><td>Raised intracranial pressure pushes the disc forward</td></tr><tr><th scope='row'>Macular degeneration</th><td>Common; detailed vision is lost</td></tr></tbody></table></div><div class='table-wrap'><table class='wide'><thead><tr><th scope='col'>Cell</th><th scope='col'>Role</th></tr></thead><tbody><tr><th scope='row'>Cones</th><td>Colour; high threshold (photopic); dense in fovea and macula</td></tr><tr><th scope='row'>Rods</th><td>Black and white, dark vision (scotopic); increase towards the periphery</td></tr><tr><th scope='row'>Bipolar cells</th><td>Pass photoreceptor signals vertically to ganglion and amacrine cells</td></tr><tr><th scope='row'>Horizontal cells</th><td>Carry photoreceptor signals sideways: lateral inhibition at the first synapse</td></tr><tr><th scope='row'>Amacrine cells</th><td>Inhibit other bipolar cells: lateral inhibition at the second synapse</td></tr><tr><th scope='row'>Interplexiform cells</th><td>Carry signals backwards from bipolar or amacrine cells to correct lateral inhibition; described but not named in the lecture</td></tr><tr><th scope='row'>Ganglion cells</th><td>Output cells: the first to fire action potentials; axons form the optic nerve</td></tr></tbody></table></div><h3>How light becomes a signal</h3><ul><li>In darkness the photoreceptor is relatively <strong>depolarised</strong> and releases glutamate.</li><li>Light activates the photopigment, <strong>cGMP falls</strong> and cation channels close.</li><li>The photoreceptor <strong>hyperpolarises</strong> and releases less glutamate. This is a graded response, not an action potential.</li></ul><p><strong>Colour</strong>: three cone types (S, M, L) prefer short, medium or long wavelengths, and the brain compares their responses. <strong>Contrast</strong>: ON pathways respond to light increments, OFF pathways to decrements.</p><p>The direct route is photoreceptor, bipolar cell, ganglion cell. Photoreceptors respond with a graded <strong>receptor potential</strong>. <strong>Lateral inhibition</strong> sharpens two-point discrimination and acuity.</p><h3>Visual pathway</h3><p>Optic nerve, <strong>optic chiasm</strong>, optic tract, lateral geniculate nucleus (thalamus), optic radiations, primary visual cortex (occipital lobe). At the chiasm <strong>nasal</strong> retinal fibres cross and <strong>temporal</strong> fibres do not, so the left visual field of both eyes reaches the right hemisphere, and the right field the left hemisphere. The primary cortex analyses orientation and contrast; association areas combine features into objects and help guide movements.</p><p> Of the ganglion cell types the lecture names only <strong>Y cells</strong>, which carry fast signals that let us protect ourselves. In textbooks, X cells carry detail and colour; W cells are slow.</p>"
   }
  ],
  "exam": [
@@ -14749,7 +15188,10 @@ SINA.lectures["physio-vision"] = {
   "Normal acuity 20/20.",
   "Fovea: highest acuity; optic disc: blind spot.",
   "Rods scotopic; cones photopic and colour.",
-  "Only ganglion cells fire action potentials."
+  "Only ganglion cells fire action potentials.",
+  "Light: cGMP falls, cation channels close, photoreceptor hyperpolarises, less glutamate.",
+  "Nasal fibres cross at the chiasm; each hemisphere gets the opposite visual field.",
+  "Convergence is somatic (CN III); accommodation and miosis are parasympathetic."
  ],
  "visual": {
   "kind": "model",
@@ -15127,9 +15569,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-vision/05.jpg",
+     "src": "files/slides/physio-vision-26/06.jpg",
      "lec": "Physiology of vision",
-     "n": 5
+     "n": 6
     }
    ],
    "followUps": {}
@@ -15168,8 +15610,13 @@ SINA.lectures["physio-vision"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-vision/06.jpg",
+     "src": "files/slides/physio-vision-26/07.jpg",
      "lec": "Physiology of vision",
+     "n": 7
+    },
+    {
+     "src": "files/slides/physio-vision/06.jpg",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 6
     }
    ],
@@ -15204,9 +15651,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-vision/07.jpg",
+     "src": "files/slides/physio-vision-26/08.jpg",
      "lec": "Physiology of vision",
-     "n": 7
+     "n": 8
     }
    ],
    "followUps": {}
@@ -15244,8 +15691,13 @@ SINA.lectures["physio-vision"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-vision/07.jpg",
+     "src": "files/slides/physio-vision-26/08.jpg",
      "lec": "Physiology of vision",
+     "n": 8
+    },
+    {
+     "src": "files/slides/physio-vision/07.jpg",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 7
     }
    ],
@@ -15281,7 +15733,7 @@ SINA.lectures["physio-vision"] = {
    "slides": [
     {
      "src": "files/slides/physio-vision/08.jpg",
-     "lec": "Physiology of vision",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 8
     }
    ],
@@ -15296,7 +15748,7 @@ SINA.lectures["physio-vision"] = {
     "One tenth"
    ],
    "answer": 2,
-   "why": "Two thirds of the eye's refractive power is in the cornea, at the air-cornea interface. The lens, about 20 dioptres, supplies the remaining third, but its power can change.",
+   "why": "Two thirds of the eye's refractive power is in the cornea, at the air-cornea interface. The lens supplies the remaining third, and its power can change. Beyond the course, the lens is usually given about 20 dioptres.",
    "notes": [
     "One third is the lens's share; the cornea holds two thirds.",
     "The cornea holds two thirds, not three quarters; the lens supplies the remaining third.",
@@ -15316,14 +15768,14 @@ SINA.lectures["physio-vision"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-vision/09.jpg",
+     "src": "files/slides/physio-vision-26/07.jpg",
      "lec": "Physiology of vision",
-     "n": 9
+     "n": 7
     },
     {
-     "src": "files/slides/physio-vision/23.jpg",
-     "lec": "Physiology of vision",
-     "n": 23
+     "src": "files/slides/physio-vision/09.jpg",
+     "lec": "Physiology of vision, 2025-2026 slides",
+     "n": 9
     }
    ],
    "followUps": {}
@@ -15357,9 +15809,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vision/09.jpg",
+     "src": "files/slides/physio-vision-26/15.jpg",
      "lec": "Physiology of vision",
-     "n": 9
+     "n": 15
     }
    ],
    "followUps": {}
@@ -15397,19 +15849,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vision/11.jpg",
-     "lec": "Physiology of vision",
-     "n": 11
-    },
-    {
-     "src": "files/slides/physio-vision/12.jpg",
+     "src": "files/slides/physio-vision-26/12.jpg",
      "lec": "Physiology of vision",
      "n": 12
-    },
-    {
-     "src": "files/slides/physio-vision/13.jpg",
-     "lec": "Physiology of vision",
-     "n": 13
     }
    ],
    "followUps": {}
@@ -15443,8 +15885,13 @@ SINA.lectures["physio-vision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vision/12.jpg",
+     "src": "files/slides/physio-vision-26/12.jpg",
      "lec": "Physiology of vision",
+     "n": 12
+    },
+    {
+     "src": "files/slides/physio-vision/12.jpg",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 12
     }
    ],
@@ -15479,8 +15926,13 @@ SINA.lectures["physio-vision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vision/14.jpg",
+     "src": "files/slides/physio-vision-26/13.jpg",
      "lec": "Physiology of vision",
+     "n": 13
+    },
+    {
+     "src": "files/slides/physio-vision/14.jpg",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 14
     }
    ],
@@ -15515,9 +15967,14 @@ SINA.lectures["physio-vision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vision/15.jpg",
+     "src": "files/slides/physio-vision-26/13.jpg",
      "lec": "Physiology of vision",
-     "n": 15
+     "n": 13
+    },
+    {
+     "src": "files/slides/physio-vision-26/14.jpg",
+     "lec": "Physiology of vision",
+     "n": 14
     }
    ],
    "followUps": {}
@@ -15551,14 +16008,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vision/14.jpg",
+     "src": "files/slides/physio-vision-26/14.jpg",
      "lec": "Physiology of vision",
      "n": 14
-    },
-    {
-     "src": "files/slides/physio-vision/15.jpg",
-     "lec": "Physiology of vision",
-     "n": 15
     }
    ],
    "followUps": {}
@@ -15592,13 +16044,18 @@ SINA.lectures["physio-vision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vision/11.jpg",
+     "src": "files/slides/physio-vision-26/13.jpg",
      "lec": "Physiology of vision",
+     "n": 13
+    },
+    {
+     "src": "files/slides/physio-vision/11.jpg",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 11
     },
     {
      "src": "files/slides/physio-vision/15.jpg",
-     "lec": "Physiology of vision",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 15
     }
    ],
@@ -15638,9 +16095,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-vision/18.jpg",
+     "src": "files/slides/physio-vision-26/10.jpg",
      "lec": "Physiology of vision",
-     "n": 18
+     "n": 10
     }
    ],
    "followUps": {}
@@ -15674,8 +16131,13 @@ SINA.lectures["physio-vision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-vision/19.jpg",
+     "src": "files/slides/physio-vision-26/11.jpg",
      "lec": "Physiology of vision",
+     "n": 11
+    },
+    {
+     "src": "files/slides/physio-vision/19.jpg",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 19
     }
    ],
@@ -15712,7 +16174,14 @@ SINA.lectures["physio-vision"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physio-vision-26/11.jpg",
+     "lec": "Physiology of vision",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "A 22-year-old student shifts her gaze from a distant object to a book held 25 cm from her face. Which change keeps the text focused on the retina?",
@@ -15746,14 +16215,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vision/22.jpg",
+     "src": "files/slides/physio-vision-26/16.jpg",
      "lec": "Physiology of vision",
-     "n": 22
-    },
-    {
-     "src": "files/slides/physio-vision/23.jpg",
-     "lec": "Physiology of vision",
-     "n": 23
+     "n": 16
     }
    ],
    "origin": {
@@ -15802,14 +16266,14 @@ SINA.lectures["physio-vision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vision/22.jpg",
+     "src": "files/slides/physio-vision-26/16.jpg",
      "lec": "Physiology of vision",
-     "n": 22
+     "n": 16
     },
     {
-     "src": "files/slides/physio-vision/23.jpg",
+     "src": "files/slides/physio-vision-26/18.jpg",
      "lec": "Physiology of vision",
-     "n": 23
+     "n": 18
     }
    ],
    "followUps": {}
@@ -15823,7 +16287,7 @@ SINA.lectures["physio-vision"] = {
     "Accommodation, miosis and divergence"
    ],
    "answer": 1,
-   "why": "Near vision is a parasympathetic event with three parts: the ciliary muscle contracts and the lens thickens, the pupils constrict, and the eyeballs converge.",
+   "why": "Near vision has three parts: the ciliary muscle contracts and the lens thickens, the pupils constrict, and the eyeballs converge. The first two are parasympathetic. Convergence uses somatic motor fibres of the oculomotor nerve.",
    "notes": [
     "The pupils constrict for near vision; mydriasis is sympathetic.",
     "",
@@ -15843,9 +16307,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vision/23.jpg",
+     "src": "files/slides/physio-vision-26/17.jpg",
      "lec": "Physiology of vision",
-     "n": 23
+     "n": 17
     }
    ],
    "followUps": {}
@@ -15879,8 +16343,13 @@ SINA.lectures["physio-vision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vision/23.jpg",
+     "src": "files/slides/physio-vision-26/17.jpg",
      "lec": "Physiology of vision",
+     "n": 17
+    },
+    {
+     "src": "files/slides/physio-vision/23.jpg",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 23
     }
    ],
@@ -15916,12 +16385,12 @@ SINA.lectures["physio-vision"] = {
    "slides": [
     {
      "src": "files/slides/physio-vision/23.jpg",
-     "lec": "Physiology of vision",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 23
     },
     {
      "src": "files/slides/physio-vision/26.jpg",
-     "lec": "Physiology of vision",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 26
     }
    ],
@@ -15956,14 +16425,14 @@ SINA.lectures["physio-vision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vision/25.jpg",
+     "src": "files/slides/physio-vision-26/18.jpg",
      "lec": "Physiology of vision",
-     "n": 25
+     "n": 18
     },
     {
-     "src": "files/slides/physio-vision/26.jpg",
-     "lec": "Physiology of vision",
-     "n": 26
+     "src": "files/slides/physio-vision/25.jpg",
+     "lec": "Physiology of vision, 2025-2026 slides",
+     "n": 25
     }
    ],
    "followUps": {}
@@ -16001,9 +16470,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vision/26.jpg",
+     "src": "files/slides/physio-vision-26/19.jpg",
      "lec": "Physiology of vision",
-     "n": 26
+     "n": 19
     }
    ],
    "followUps": {}
@@ -16037,9 +16506,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vision/27.jpg",
+     "src": "files/slides/physio-vision-26/20.jpg",
      "lec": "Physiology of vision",
-     "n": 27
+     "n": 20
     }
    ],
    "followUps": {}
@@ -16073,8 +16542,13 @@ SINA.lectures["physio-vision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vision/27.jpg",
+     "src": "files/slides/physio-vision-26/20.jpg",
      "lec": "Physiology of vision",
+     "n": 20
+    },
+    {
+     "src": "files/slides/physio-vision/27.jpg",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 27
     }
    ],
@@ -16115,7 +16589,7 @@ SINA.lectures["physio-vision"] = {
    "slides": [
     {
      "src": "files/slides/physio-vision/27.jpg",
-     "lec": "Physiology of vision",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 27
     }
    ],
@@ -16154,14 +16628,14 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision/29.jpg",
+     "src": "files/slides/physio-vision-26/23.jpg",
      "lec": "Physiology of vision",
-     "n": 29
+     "n": 23
     },
     {
-     "src": "files/slides/physio-vision/30.jpg",
-     "lec": "Physiology of vision",
-     "n": 30
+     "src": "files/slides/physio-vision/29.jpg",
+     "lec": "Physiology of vision, 2025-2026 slides",
+     "n": 29
     }
    ],
    "followUps": {}
@@ -16199,9 +16673,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision/31.jpg",
+     "src": "files/slides/physio-vision-26/24.jpg",
      "lec": "Physiology of vision",
-     "n": 31
+     "n": 24
     }
    ],
    "followUps": {}
@@ -16235,9 +16709,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision/33.jpg",
+     "src": "files/slides/physio-vision-26/31.jpg",
      "lec": "Physiology of vision",
-     "n": 33
+     "n": 31
     }
    ],
    "followUps": {}
@@ -16271,9 +16745,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision/33.jpg",
+     "src": "files/slides/physio-vision-26/31.jpg",
      "lec": "Physiology of vision",
-     "n": 33
+     "n": 31
     }
    ],
    "followUps": {}
@@ -16311,9 +16785,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision/34.jpg",
+     "src": "files/slides/physio-vision-26/22.jpg",
      "lec": "Physiology of vision",
-     "n": 34
+     "n": 22
     }
    ],
    "followUps": {}
@@ -16347,14 +16821,14 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision/37.jpg",
+     "src": "files/slides/physio-vision-26/27.jpg",
      "lec": "Physiology of vision",
-     "n": 37
+     "n": 27
     },
     {
-     "src": "files/slides/physio-vision/38.jpg",
+     "src": "files/slides/physio-vision-26/25.jpg",
      "lec": "Physiology of vision",
-     "n": 38
+     "n": 25
     }
    ],
    "followUps": {}
@@ -16392,14 +16866,14 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision/34.jpg",
+     "src": "files/slides/physio-vision-26/26.jpg",
      "lec": "Physiology of vision",
-     "n": 34
+     "n": 26
     },
     {
-     "src": "files/slides/physio-vision/35.jpg",
-     "lec": "Physiology of vision",
-     "n": 35
+     "src": "files/slides/physio-vision/34.jpg",
+     "lec": "Physiology of vision, 2025-2026 slides",
+     "n": 34
     }
    ],
    "followUps": {}
@@ -16433,19 +16907,9 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision/34.jpg",
+     "src": "files/slides/physio-vision-26/21.jpg",
      "lec": "Physiology of vision",
-     "n": 34
-    },
-    {
-     "src": "files/slides/physio-vision/35.jpg",
-     "lec": "Physiology of vision",
-     "n": 35
-    },
-    {
-     "src": "files/slides/physio-vision/37.jpg",
-     "lec": "Physiology of vision",
-     "n": 37
+     "n": 21
     }
    ],
    "followUps": {}
@@ -16480,7 +16944,7 @@ SINA.lectures["physio-vision"] = {
    "slides": [
     {
      "src": "files/slides/physio-vision/37.jpg",
-     "lec": "Physiology of vision",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 37
     }
    ],
@@ -16513,7 +16977,7 @@ SINA.lectures["physio-vision"] = {
    "slides": [
     {
      "src": "files/slides/physio-vision/38.jpg",
-     "lec": "Physiology of vision",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 38
     }
    ],
@@ -16608,7 +17072,7 @@ SINA.lectures["physio-vision"] = {
    "slides": [
     {
      "src": "files/slides/physio-vision/29.jpg",
-     "lec": "Physiology of vision",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 29
     }
    ]
@@ -16644,7 +17108,7 @@ SINA.lectures["physio-vision"] = {
    "slides": [
     {
      "src": "files/slides/physio-vision/31.jpg",
-     "lec": "Physiology of vision",
+     "lec": "Physiology of vision, 2025-2026 slides",
      "n": 31
     }
    ]
@@ -16704,7 +17168,14 @@ SINA.lectures["physio-vision"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physio-vision-26/14.jpg",
+     "lec": "Physiology of vision",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "A 50-year-old woman reports numbness of the right side of her face. When a wisp of cotton touches her right cornea she does not blink and the eye does not water, yet she can close her right eye tightly on command. Which nerve is most likely affected?",
@@ -16761,7 +17232,19 @@ SINA.lectures["physio-vision"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physio-vision-26/15.jpg",
+     "lec": "Physiology of vision",
+     "n": 15
+    },
+    {
+     "src": "files/slides/physio-vision/09.jpg",
+     "lec": "Physiology of vision, 2025-2026 slides",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "A 40-year-old man stands 20 feet from a letter chart. With his right eye he reads only the line that a normal eye reads at 40 feet. Looking through a tiny hole in a card, which narrows the beam like a small pupil, he reads the line a normal eye reads at 20 feet. What is his acuity, and where is the problem?",
@@ -16818,7 +17301,363 @@ SINA.lectures["physio-vision"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physio-vision-26/20.jpg",
+     "lec": "Physiology of vision",
+     "n": 20
+    }
+   ]
+  },
+  {
+   "q": "Light falls on a rod that has been in darkness. Which changes follow?",
+   "options": [
+    "Its cGMP level rises",
+    "Its cation channels close",
+    "It depolarises and fires action potentials",
+    "It hyperpolarises",
+    "It releases less glutamate"
+   ],
+   "answers": [
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "why": "In the dark, cGMP holds cation channels open, so the rod stays relatively depolarised and keeps releasing glutamate. Light activates the photopigment, cGMP falls, the channels close, the rod hyperpolarises and glutamate release drops.",
+   "notes": [
+    "Light makes cGMP fall. High cGMP belongs to the dark state.",
+    "Less cGMP means the cation channels are no longer held open.",
+    "The response to light is a graded hyperpolarisation. Ganglion cells fire the action potentials.",
+    "With the cation channels closed, less positive charge enters.",
+    "A hyperpolarised terminal releases less transmitter."
+   ],
+   "tags": [
+    "Phototransduction - response to light"
+   ],
+   "level": "understanding",
+   "sec": "s5",
+   "refs": [
+    {
+     "t": "AAO: Rod phototransduction",
+     "u": "https://www.aao.org/image/rod-phototransduction"
+    },
+    {
+     "t": "Introduction to Neuroscience: Visual Transduction",
+     "u": "https://uen.pressbooks.pub/introneuro/chapter/visual-transduction"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-vision-26/25.jpg",
+     "lec": "Physiology of vision",
+     "n": 25
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A stroke destroys the right optic tract. What does the patient lose?",
+   "options": [
+    "The whole visual field of the right eye",
+    "The left visual field of both eyes",
+    "The right visual field of both eyes",
+    "The outer half of the visual field of each eye"
+   ],
+   "answer": 1,
+   "why": "The optic tract starts after the chiasm, so it already carries fibres from both eyes. The right tract holds the uncrossed temporal fibres of the right eye and the crossed nasal fibres of the left eye. Both see the left side of space.",
+   "notes": [
+    "Losing one whole eye's field means a lesion of the optic nerve, before the chiasm.",
+    "The right side of the brain receives the left visual field from both eyes.",
+    "The right visual field reaches the left hemisphere, through the left tract.",
+    "This happens when the crossing fibres are cut at the chiasm."
+   ],
+   "tags": [
+    "Visual pathway - optic tract"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "refs": [
+    {
+     "t": "StatPearls: Optic nerve and visual fibres",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK507907/"
+    },
+    {
+     "t": "StatPearls: optic tract",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK549840/"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-vision-26/28.jpg",
+     "lec": "Physiology of vision",
+     "n": 28
+    },
+    {
+     "src": "files/slides/physio-vision-26/29.jpg",
+     "lec": "Physiology of vision",
+     "n": 29
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A pituitary tumour presses on the middle of the optic chiasm and damages the fibres that cross there. Which part of vision suffers?",
+   "options": [
+    "The inner half of the field in each eye",
+    "The left half of the field in each eye",
+    "The outer half of the field in each eye",
+    "The centre of the field in one eye only"
+   ],
+   "answer": 2,
+   "why": "Only nasal retinal fibres cross at the chiasm. The image on the retina is inverted, so the nasal retina of each eye sees the outer, temporal side of space. Losing these fibres removes the outer half of both fields.",
+   "notes": [
+    "The inner half is seen by the temporal retina, whose fibres do not cross.",
+    "Losing the same side in both eyes points to a lesion after the chiasm.",
+    "Nasal fibres carry the outer field of each eye, and they are the ones that cross.",
+    "The crossing fibres come from both eyes, so the loss is not limited to one."
+   ],
+   "tags": [
+    "Visual pathway - optic chiasm"
+   ],
+   "level": "application",
+   "sec": "s5",
+   "refs": [
+    {
+     "t": "StatPearls: Optic nerve and visual fibres",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK507907/"
+    },
+    {
+     "t": "StatPearls: Neuroanatomy, Bitemporal Hemianopsia",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK545213/"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-vision-26/28.jpg",
+     "lec": "Physiology of vision",
+     "n": 28
+    },
+    {
+     "src": "files/slides/physio-vision-26/29.jpg",
+     "lec": "Physiology of vision",
+     "n": 29
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In which order does aqueous humour travel through the eye?",
+   "options": [
+    "Ciliary processes, anterior chamber, pupil, posterior chamber, Schlemm's canal",
+    "Ciliary processes, posterior chamber, pupil, anterior chamber, Schlemm's canal",
+    "Schlemm's canal, anterior chamber, pupil, posterior chamber, ciliary processes",
+    "Ciliary processes, vitreous, pupil, anterior chamber, Schlemm's canal"
+   ],
+   "answer": 1,
+   "why": "The ciliary processes make aqueous humour behind the iris, in the posterior chamber. It passes through the pupil into the anterior chamber, then drains through the trabecular meshwork into Schlemm's canal.",
+   "notes": [
+    "The two chambers are reversed. The fluid is made behind the iris.",
+    "It is made behind the iris, crosses the pupil and drains in front of it.",
+    "This is the reverse direction. Schlemm's canal is the exit.",
+    "The vitreous is a separate gel behind the lens, not part of this route."
+   ],
+   "tags": [
+    "Aqueous humour - route"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, Aqueous Humor Circulation",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK553209/"
+    },
+    {
+     "t": "Aqueous humour outflow, figure",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4346603/figure/f1"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-vision-26/10.jpg",
+     "lec": "Physiology of vision",
+     "n": 10
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A drug blocks the parasympathetic fibres to both eyes. When the patient looks at a near object, which part of the near response remains?",
+   "options": [
+    "Thickening of the lens",
+    "Constriction of the pupils",
+    "Turning of both eyes toward the object",
+    "Contraction of the ciliary muscle"
+   ],
+   "answer": 2,
+   "why": "The near response has three parts. Accommodation and miosis use parasympathetic fibres. Convergence uses somatic motor fibres of the oculomotor nerve to skeletal muscle, so it survives.",
+   "notes": [
+    "The lens thickens only when the ciliary muscle contracts, which is parasympathetic.",
+    "The iris sphincter is parasympathetic, so miosis is lost.",
+    "Convergence is done by somatic motor fibres in the oculomotor nerve.",
+    "The ciliary muscle is parasympathetic."
+   ],
+   "tags": [
+    "Near response - somatic and parasympathetic"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "refs": [
+    {
+     "t": "StatPearls: Physiology, Accommodation",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK542189/"
+    },
+    {
+     "t": "Neuroscience Online: Ocular motor system",
+     "u": "https://nba.uth.tmc.edu/neuroscience/s3/chapter07.html"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-vision-26/17.jpg",
+     "lec": "Physiology of vision",
+     "n": 17
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "How does the visual system tell one colour from another?",
+   "options": [
+    "Each rod changes its photopigment with the wavelength",
+    "The brain compares the responses of three types of cone",
+    "One type of cone fires faster for red than for blue",
+    "Ganglion cells detect the wavelength directly"
+   ],
+   "answer": 1,
+   "why": "There are three types of cone, which prefer short, medium or long wavelengths. One cone alone cannot separate colour from brightness, so the brain compares the responses of all three.",
+   "notes": [
+    "Rods work in dim light and do not discriminate colour.",
+    "Short, medium and long wavelength cones respond differently, and the comparison gives colour.",
+    "There are three cone types, and photoreceptors do not fire action potentials.",
+    "Wavelength is detected by cone photopigments, before the signal reaches ganglion cells."
+   ],
+   "tags": [
+    "Colour vision - cone types"
+   ],
+   "level": "understanding",
+   "sec": "s5",
+   "refs": [
+    {
+     "t": "Colour vision in primates, review",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2231327/"
+    },
+    {
+     "t": "Primate retina and trichromatic vision, review",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3282052/"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-vision-26/22.jpg",
+     "lec": "Physiology of vision",
+     "n": 22
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which statements about contrast processing in the retina are right?",
+   "options": [
+    "ON pathways respond when light increases",
+    "OFF pathways respond when light decreases",
+    "Horizontal cells help compare neighbouring regions",
+    "Contrast is first analysed in the visual cortex",
+    "Amacrine cells carry the output of the retina to the brain"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "The retina already processes the image. ON pathways signal increases in light, OFF pathways signal decreases, and horizontal cells compare neighbouring regions. Ganglion cells then send the result to the brain.",
+   "notes": [
+    "ON pathways signal light increments.",
+    "OFF pathways signal light decrements.",
+    "They link neighbouring photoreceptors sideways.",
+    "The retina has processed the signal before it reaches the brain.",
+    "Ganglion cells carry the output. Amacrine cells act within the inner retina."
+   ],
+   "tags": [
+    "Retinal circuits - ON and OFF"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "refs": [
+    {
+     "t": "Parallel processing in the mammalian retina, review",
+     "u": "https://www.cns.nyu.edu/csh/csh06/PDFs/Wassle2004.pdf"
+    },
+    {
+     "t": "Colour vision in primates, review",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2231327/"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-vision-26/26.jpg",
+     "lec": "Physiology of vision",
+     "n": 26
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A 19-year-old has mild hyperopia but reads the distance chart without glasses. How does he manage?",
+   "options": [
+    "His pupils dilate, so rays focus further forward",
+    "His ciliary muscle relaxes, so his lens flattens",
+    "His ciliary muscle contracts, so his lens gains power",
+    "His cornea curves more, so it bends light further"
+   ],
+   "answer": 2,
+   "why": "In hyperopia the image falls behind the retina. A young lens is still flexible, so accommodation adds power and moves the focus forward onto the retina. A convex lens would do the same job.",
+   "notes": [
+    "A wider pupil reduces the depth of focus and does not move the focal point.",
+    "A flatter lens has less power, which would push the focus even further back.",
+    "Accommodation adds the missing converging power.",
+    "The cornea does not change shape. Only the lens adjusts."
+   ],
+   "tags": [
+    "Hyperopia - compensation in the young"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "refs": [
+    {
+     "t": "StatPearls: Hyperopia",
+     "u": "https://www.ncbi.nlm.nih.gov/books/NBK560716/"
+    },
+    {
+     "t": "EyeWiki: Hyperopia",
+     "u": "https://eyewiki.aao.org/Hyperopia"
+    }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physio-vision-26/19.jpg",
+     "lec": "Physiology of vision",
+     "n": 19
+    },
+    {
+     "src": "files/slides/physio-vision-26/16.jpg",
+     "lec": "Physiology of vision",
+     "n": 16
+    }
+   ],
+   "followUps": {}
   }
  ],
  "highYield": [
@@ -17094,6 +17933,24 @@ SINA.lectures["physio-vision"] = {
    "front": "Visual pathway?",
    "back": "Optic nerve → optic chiasm (nasal fibres cross) → optic tract → lateral geniculate nucleus → optic radiation → primary visual cortex (occipital)",
    "extra": "Crossing at the chiasm means each hemisphere sees the <b>opposite visual field</b>"
+  },
+  {
+   "id": "v26a",
+   "type": "text",
+   "front": "What happens in a photoreceptor when light hits it?",
+   "back": "Photopigment is activated, cGMP falls, cation channels close, the cell hyperpolarises and releases less glutamate. It is a graded response."
+  },
+  {
+   "id": "v26b",
+   "type": "text",
+   "front": "Three parts of the near response and their nerve fibres?",
+   "back": "Accommodation: parasympathetic.<br>Miosis: parasympathetic.<br>Convergence: somatic motor fibres of CN III."
+  },
+  {
+   "id": "v26c",
+   "type": "text",
+   "front": "Route of aqueous humour?",
+   "back": "Ciliary processes, posterior chamber, pupil, anterior chamber, trabecular meshwork, canal of Schlemm."
   }
  ],
  "deeper": [
@@ -17133,7 +17990,7 @@ SINA.lectures["physio-vision"] = {
    "url": "https://www.kenhub.com/en/library/anatomy/retina"
   }
  ],
- "verified": "22 Sep 2026",
+ "verified": "21 Dec 2026",
  "examProfile": {
   "weight": 0.6,
   "target": 40,
@@ -18730,6 +19587,7 @@ SINA.lectures["physio-vestibular"] = {
   },
   {
    "q": "A 30-year-old woman with multiple sclerosis is asked to look to her left. Neither eye moves past the midline: her left eye does not abduct and her right eye does not adduct. Gaze to the right is normal, and there is no nystagmus. Where is the lesion most likely?",
+   "slides": [{"src": "files/slides/physio-vestibular/24.jpg", "lec": "The vestibular system", "n": 24}],
    "options": [
     "Left lateral semicircular canal",
     "Flocculus of the cerebellum",
@@ -18787,6 +19645,7 @@ SINA.lectures["physio-vestibular"] = {
   },
   {
    "q": "A 45-year-old man suddenly loses all function of his right vestibular nerve. With his head still, his left lateral canal afferents fire at their resting rate of about 90 spikes/s, while the right fire none. What is his brain most likely to read from this?",
+   "slides": [{"src": "files/slides/physio-vestibular/16.jpg", "lec": "The vestibular system", "n": 16}],
    "options": [
     "A turn of the head to the left",
     "No movement, since the left side fires at its normal rate",
@@ -18841,6 +19700,7 @@ SINA.lectures["physio-vestibular"] = {
   },
   {
    "q": "A 20-year-old figure skater spins to the right at a steady speed for 30 seconds, then stops abruptly. Which statements about her lateral semicircular canals are right?",
+   "slides": [{"src": "files/slides/physio-vestibular/11.jpg", "lec": "The vestibular system", "n": 11}, {"src": "files/slides/physio-vestibular/14.jpg", "lec": "The vestibular system", "n": 14}],
    "options": [
     "During the steady spin, her endolymph keeps lagging, so she feels the turn strongly",
     "During the steady spin, her cupulae are back at rest",
@@ -19127,8 +19987,8 @@ SINA.lectures["physio-taste-smell"] = {
  "subject": "physio",
  "group": "Special senses",
  "title": "Taste and olfaction",
- "sourceFile": "Covasa Taste & Olfaction lecture.pdf (Neurophysiology, Prof. Mihai Covasa, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/1WZXysfzRB8VWmzgsT6vyr0R-d-Jm3usz/view?usp=drivesdk",
+ "sourceFile": "Covasa Taste & Olfaction lecture.pdf (Neurophysiology, Prof. Mihai Covasa, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1Bq5bifN4FiAU_rwBr_vg4GuqRY6CNI3Z/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> Several slides, including the olfactory transduction diagrams, are images only; their content was filled in from the listed references. If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -19226,7 +20086,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/06.jpg",
      "lec": "Taste and olfaction",
-     "n": 6
+     "n": 5
     }
    ]
   },
@@ -19262,7 +20122,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/18.jpg",
      "lec": "Taste and olfaction",
-     "n": 18
+     "n": 17
     }
    ]
   },
@@ -19298,7 +20158,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/18.jpg",
      "lec": "Taste and olfaction",
-     "n": 18
+     "n": 17
     }
    ]
   },
@@ -19334,7 +20194,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/07.jpg",
      "lec": "Taste and olfaction",
-     "n": 7
+     "n": 6
     }
    ]
   },
@@ -19370,7 +20230,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/08.jpg",
      "lec": "Taste and olfaction",
-     "n": 8
+     "n": 7
     }
    ]
   },
@@ -19406,7 +20266,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/09.jpg",
      "lec": "Taste and olfaction",
-     "n": 9
+     "n": 8
     }
    ]
   },
@@ -19442,7 +20302,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/09.jpg",
      "lec": "Taste and olfaction",
-     "n": 9
+     "n": 8
     }
    ]
   },
@@ -19485,7 +20345,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/07.jpg",
      "lec": "Taste and olfaction",
-     "n": 7
+     "n": 6
     }
    ]
   },
@@ -19521,7 +20381,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/10.jpg",
      "lec": "Taste and olfaction",
-     "n": 10
+     "n": 9
     }
    ]
   },
@@ -19557,7 +20417,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/10.jpg",
      "lec": "Taste and olfaction",
-     "n": 10
+     "n": 9
     }
    ]
   },
@@ -19593,7 +20453,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/11.jpg",
      "lec": "Taste and olfaction",
-     "n": 11
+     "n": 10
     }
    ]
   },
@@ -19629,7 +20489,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/12.jpg",
      "lec": "Taste and olfaction",
-     "n": 12
+     "n": 11
     }
    ]
   },
@@ -19665,7 +20525,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/12.jpg",
      "lec": "Taste and olfaction",
-     "n": 12
+     "n": 11
     }
    ]
   },
@@ -19701,7 +20561,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/12.jpg",
      "lec": "Taste and olfaction",
-     "n": 12
+     "n": 11
     }
    ]
   },
@@ -19745,12 +20605,12 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/11.jpg",
      "lec": "Taste and olfaction",
-     "n": 11
+     "n": 10
     },
     {
      "src": "files/slides/physio-taste-smell/12.jpg",
      "lec": "Taste and olfaction",
-     "n": 12
+     "n": 11
     }
    ]
   },
@@ -19790,7 +20650,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/11.jpg",
      "lec": "Taste and olfaction",
-     "n": 11
+     "n": 10
     }
    ]
   },
@@ -19834,7 +20694,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/14.jpg",
      "lec": "Taste and olfaction",
-     "n": 14
+     "n": 13
     }
    ]
   },
@@ -19870,7 +20730,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/15.jpg",
      "lec": "Taste and olfaction",
-     "n": 15
+     "n": 14
     }
    ]
   },
@@ -19906,7 +20766,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/15.jpg",
      "lec": "Taste and olfaction",
-     "n": 15
+     "n": 14
     }
    ]
   },
@@ -19949,7 +20809,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/15.jpg",
      "lec": "Taste and olfaction",
-     "n": 15
+     "n": 14
     }
    ]
   },
@@ -19985,7 +20845,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/16.jpg",
      "lec": "Taste and olfaction",
-     "n": 16
+     "n": 15
     }
    ]
   },
@@ -20029,7 +20889,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/16.jpg",
      "lec": "Taste and olfaction",
-     "n": 16
+     "n": 15
     }
    ]
   },
@@ -20065,7 +20925,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/17.jpg",
      "lec": "Taste and olfaction",
-     "n": 17
+     "n": 16
     }
    ]
   },
@@ -20101,7 +20961,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/17.jpg",
      "lec": "Taste and olfaction",
-     "n": 17
+     "n": 16
     }
    ]
   },
@@ -20137,7 +20997,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/22.jpg",
      "lec": "Taste and olfaction",
-     "n": 22
+     "n": 21
     }
    ]
   },
@@ -20180,7 +21040,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/22.jpg",
      "lec": "Taste and olfaction",
-     "n": 22
+     "n": 21
     }
    ]
   },
@@ -20216,7 +21076,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/22.jpg",
      "lec": "Taste and olfaction",
-     "n": 22
+     "n": 21
     }
    ]
   },
@@ -20252,7 +21112,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/25.jpg",
      "lec": "Taste and olfaction",
-     "n": 25
+     "n": 24
     }
    ]
   },
@@ -20288,7 +21148,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/25.jpg",
      "lec": "Taste and olfaction",
-     "n": 25
+     "n": 24
     }
    ]
   },
@@ -20332,7 +21192,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/25.jpg",
      "lec": "Taste and olfaction",
-     "n": 25
+     "n": 24
     }
    ]
   },
@@ -20368,7 +21228,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/27.jpg",
      "lec": "Taste and olfaction",
-     "n": 27
+     "n": 26
     }
    ]
   },
@@ -20404,7 +21264,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/27.jpg",
      "lec": "Taste and olfaction",
-     "n": 27
+     "n": 26
     }
    ]
   },
@@ -20440,7 +21300,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/17.jpg",
      "lec": "Taste and olfaction",
-     "n": 17
+     "n": 16
     }
    ]
   },
@@ -20480,7 +21340,7 @@ SINA.lectures["physio-taste-smell"] = {
     {
      "src": "files/slides/physio-taste-smell/09.jpg",
      "lec": "Taste and olfaction",
-     "n": 9
+     "n": 8
     }
    ],
    "origin": {
@@ -20491,6 +21351,8 @@ SINA.lectures["physio-taste-smell"] = {
   },
   {
    "q": "A 40-year-old woman with a right Bell palsy says food tastes odd. On testing she perceives no salt, sugar, acid or quinine on the front two-thirds of the right side of her tongue, while touch and temperature there feel normal. Which further findings are expected?",
+   "slides": [{"src": "files/slides/physio-taste-smell/09.jpg", "lec": "Taste and olfaction", "n": 9}, {"src": "files/slides/physio-taste-smell/16.jpg", "lec": "Taste and olfaction", "n": 16}],
+   "beyond": true,
    "options": [
     "Sour taste on the front of her right tongue is spared, as sour uses an ion channel rather than a G protein",
     "Quinine on the back third of her right tongue tastes bitter as usual",
@@ -20553,6 +21415,7 @@ SINA.lectures["physio-taste-smell"] = {
   },
   {
    "q": "A 30-year-old man has an inherited defect that leaves the enzyme PLCβ2 inactive in his taste cells; his tongue, nerves and saliva are otherwise normal. Which taste qualities will he still perceive normally?",
+   "slides": [{"src": "files/slides/physio-taste-smell/12.jpg", "lec": "Taste and olfaction", "n": 12}],
    "options": [
     "Sweet",
     "Sour",
@@ -20614,6 +21477,7 @@ SINA.lectures["physio-taste-smell"] = {
   },
   {
    "q": "Three months after a head injury in a bicycle fall, a 45-year-old man says food tastes of nothing and he cannot tell coffee from tea. On his tongue he names salt, sugar, acid and quinine correctly at normal strengths, but he cannot detect strong coffee held under his nose. His nasal passages look normal. Which reading is right?",
+   "slides": [{"src": "files/slides/physio-taste-smell/27.jpg", "lec": "Taste and olfaction", "n": 27}, {"src": "files/slides/physio-taste-smell/22.jpg", "lec": "Taste and olfaction", "n": 22}],
    "options": [
     "Anosmia with intact taste, and no causal treatment for this cause",
     "Ageusia, as head trauma is a listed cause of taste loss",
@@ -22422,6 +23286,11 @@ SINA.lectures["physio-renal-gfr"] = {
      "src": "files/slides/physio-renal-gfr/22.jpg",
      "lec": "Renal physiology 3",
      "n": 22
+    },
+    {
+     "src": "files/slides/physio-renal-gfr/21.jpg",
+     "lec": "Renal physiology 3",
+     "n": 21
     }
    ],
    "refs": [
@@ -22550,6 +23419,7 @@ SINA.lectures["physio-renal-gfr"] = {
   },
   {
    "q": "A 40-year-old woman's plasma proteins have fallen well below normal. Her glomerular blood hydrostatic pressure is still 55 mmHg and her capsular hydrostatic pressure 15 mmHg, but the colloid osmotic pressure of her glomerular blood has dropped from 30 to 25 mmHg. Her Kf is unchanged, and her GFR was 105 mL/min. What are her net filtration pressure and GFR now?",
+   "slides": [{"src": "files/slides/physio-renal-gfr/14.jpg", "lec": "Renal physiology 3: glomerular filtration", "n": 14}, {"src": "files/slides/physio-renal-gfr/16.jpg", "lec": "Renal physiology 3: glomerular filtration", "n": 16}],
    "options": [
     "20 mmHg, and a GFR of about 210 mL/min",
     "10 mmHg, and a GFR still at 105 mL/min",
@@ -22607,6 +23477,7 @@ SINA.lectures["physio-renal-gfr"] = {
   },
   {
    "q": "A new drug strongly dilates the efferent arterioles of both kidneys and has no other effect; arterial pressure stays normal. Over the following days, which changes are expected?",
+   "slides": [{"src": "files/slides/physio-renal-gfr/20.jpg", "lec": "Renal physiology 3: glomerular filtration", "n": 20}, {"src": "files/slides/physio-renal-gfr/22.jpg", "lec": "Renal physiology 3: glomerular filtration", "n": 22}],
    "options": [
     "GFR falls",
     "Urine output rises, with dehydration and electrolyte loss",
@@ -22669,6 +23540,7 @@ SINA.lectures["physio-renal-gfr"] = {
   },
   {
    "q": "A 60-year-old man has lost half of his filtering surface to kidney disease, so his Kf is halved. His glomerular blood pressure has risen from 55 to 60 mmHg; colloid osmotic pressure stays at 30 and capsular pressure at 15 mmHg. His GFR was 120 mL/min before the disease. What is his GFR now, and what is the concern?",
+   "slides": [{"src": "files/slides/physio-renal-gfr/16.jpg", "lec": "Renal physiology 3: glomerular filtration", "n": 16}, {"src": "files/slides/physio-renal-gfr/15.jpg", "lec": "Renal physiology 3: glomerular filtration", "n": 15}],
    "options": [
     "About 180 mL/min, so the danger is now dehydration and salt loss",
     "About 120 mL/min, as the pressure rise has fully restored filtration",
@@ -24288,6 +25160,7 @@ SINA.lectures["physio-chemical"] = {
   },
   {
    "q": "How is the action of a neurotransmitter at the synapse ended?",
+   "slides": [{"src": "files/slides/physio-chemical/34.jpg", "lec": "Synapses and chemical communication", "n": 34}],
    "options": [
     "Active transport back into the presynaptic terminal or nearby glia",
     "Breakdown by enzymes in the synaptic cleft",
@@ -24361,6 +25234,7 @@ SINA.lectures["physio-chemical"] = {
   },
   {
    "q": "Which sensory receptor types are paired with a stimulus they detect?",
+   "slides": [{"src": "files/slides/physio-chemical/54.jpg", "lec": "Synapses and chemical communication", "n": 54}],
    "options": [
     "Chemoreceptors: smell",
     "Osmoreceptors: tissue damage",
@@ -24398,6 +25272,7 @@ SINA.lectures["physio-chemical"] = {
   },
   {
    "q": "Pressing on the closed eye makes a person see light. What does this show?",
+   "slides": [{"src": "files/slides/physio-chemical/55.jpg", "lec": "Synapses and chemical communication", "n": 55}],
    "options": [
     "Pressure sensitizes the photoreceptors through serotonin and cAMP",
     "Photoreceptors adapt to pressure and become mechanoreceptors",
@@ -24466,6 +25341,7 @@ SINA.lectures["physio-chemical"] = {
   },
   {
    "q": "How does the brain tell that a signal came from a touch receptor rather than a thermoreceptor?",
+   "slides": [{"src": "files/slides/physio-chemical/70.jpg", "lec": "Synapses and chemical communication", "n": 70}, {"src": "files/slides/physio-chemical/69.jpg", "lec": "Synapses and chemical communication", "n": 69}],
    "options": [
     "By the pathway it travels and the cortical area it reaches",
     "By the frequency of action potentials in the afferent fibre",
@@ -24495,6 +25371,7 @@ SINA.lectures["physio-chemical"] = {
   },
   {
    "q": "What does lateral inhibition do in a sensory pathway?",
+   "slides": [{"src": "files/slides/physio-chemical/73.jpg", "lec": "Synapses and chemical communication", "n": 73}],
    "options": [
     "Excites neighbouring fields, spreading the sensation wider",
     "Enlarges each receptive field so fewer receptors respond",
@@ -24524,6 +25401,7 @@ SINA.lectures["physio-chemical"] = {
   },
   {
    "q": "Which special senses are paired with a cranial nerve that carries them?",
+   "beyond": true,
    "options": [
     "Hearing: vestibulocochlear nerve",
     "Smell: olfactory nerve",
@@ -24733,7 +25611,7 @@ SINA.lectures["physio-chemical"] = {
     "Neurotransmitter release"
    ],
    "answer": 0,
-   "why": "The arrow points to: Postsynaptic potential. A graded potential of about ±10 mV: EPSP (depolarizing) or IPSP (hyperpolarizing).",
+   "why": "The arrow points to the postsynaptic potential, a graded potential. An EPSP depolarizes the membrane and an IPSP hyperpolarizes it. The lecture gives about ±10 mV for each.",
    "notes": [
     "",
     "Calcium entry is step 2: voltage-gated Ca²⁺ channels in the terminal open.",
@@ -24751,6 +25629,18 @@ SINA.lectures["physio-chemical"] = {
    ],
    "level": "recall",
    "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio-chemical/20.jpg",
+     "lec": "Synapses and chemical communication",
+     "n": 20
+    },
+    {
+     "src": "files/slides/physio-chemical/23.jpg",
+     "lec": "Synapses and chemical communication",
+     "n": 23
+    }
+   ],
    "followUps": {}
   },
   {
@@ -24815,6 +25705,7 @@ SINA.lectures["physio-chemical"] = {
   },
   {
    "q": "A 40-year-old farmer is exposed to an insecticide that inhibits acetylcholinesterase. Which effects are expected?",
+   "slides": [{"src": "files/slides/physio-chemical/30.jpg", "lec": "Synapses and chemical communication", "n": 30}, {"src": "files/slides/physio-chemical/34.jpg", "lec": "Synapses and chemical communication", "n": 34}],
    "options": [
     "A fast heart rate, as ACh excites every tissue it reaches",
     "ACh stays bound to its receptors for longer",
@@ -24877,6 +25768,7 @@ SINA.lectures["physio-chemical"] = {
   },
   {
    "q": "A spinal motor neuron rests at −70 mV and fires at a threshold of −55 mV; each postsynaptic potential is about 10 mV. It normally receives two EPSPs from different synapses and one IPSP from an inhibitory interneuron at the same moment. In tetanus, the toxin stops that interneuron releasing its inhibitory transmitter. What happens to the motor neuron?",
+   "slides": [{"src": "files/slides/physio-chemical/23.jpg", "lec": "Synapses and chemical communication", "n": 23}, {"src": "files/slides/physio-chemical/38.jpg", "lec": "Synapses and chemical communication", "n": 38}],
    "options": [
     "Fires only with the toxin, through temporal summation of the two EPSPs",
     "Silent at about −80 mV normally; still silent with the toxin, at about −60 mV",
@@ -24933,7 +25825,8 @@ SINA.lectures["physio-chemical"] = {
    }
   },
   {
-   "q": "After a partial nerve injury, only a few of the pressure receptors in a patch of a 35-year-old man's palm still connect to his CNS. A firm press on the patch now feels like a light one, but he still feels it as pressure. Which statements explain this?",
+   "q": "After a partial nerve injury, only a few of the pressure receptors in a patch of a 35-year-old man's palm still connect to his CNS. A firm press on the patch now feels like a light one, but he still feels it as pressure. Which statements about his case are right?",
+   "slides": [{"src": "files/slides/physio-chemical/56.jpg", "lec": "Synapses and chemical communication", "n": 56}, {"src": "files/slides/physio-chemical/70.jpg", "lec": "Synapses and chemical communication", "n": 70}],
    "options": [
     "Each surviving fibre still fires action potentials of normal size",
     "He still feels pressure because the signal reaches the same pathway and cortical area",
@@ -25273,8 +26166,8 @@ SINA.lectures["physio-muscle-1"] = {
  "subject": "physio",
  "group": "Muscle",
  "title": "Muscle physiology, part I: skeletal muscle structure",
- "sourceFile": "CovasaMusclePhysiology-pages-1.pdf (Neuromuscular Physiology, Prof. Mihai Covasa, 2025-2026)",
- "sourceUrl": "https://drive.google.com/file/d/14jvF2hqBv4Zc0cYgPAFBjMDTW36MGrvK/view?usp=drivesdk",
+ "sourceFile": "Covasa Muscle Physiology.pdf, slides 1 to 49 (Neuromuscular Physiology, Prof. Mihai Covasa, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1zFG6HNRZFtNY0lOE8XDTmcsNKhEIXn2p/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> Slides that only show pictures are covered in outline. If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -26418,7 +27311,7 @@ SINA.lectures["physio-muscle-1"] = {
     3
    ],
    "multi": true,
-   "why": "Opening and closing of the nucleotide-binding site rotates the neck, the regulatory domain, about the converter domain. Sub-nanometre rearrangements at the active site are amplified to a 5 to 10 nm displacement at the end of the lever arm. The tail is a coiled coil of two alpha helices.",
+   "why": "Slide 14 labels the neck region as the lever arm, next to the converter domain of the catalytic head. The lecture's next slide on the swinging lever arm, which is not in the site's slide set, adds the rest: opening and closing of the nucleotide binding site rotates the neck, the regulatory domain, about a fulcrum, the converter domain, and sub-nanometre rearrangements at the active site are geared up to a 5 to 10 nm displacement at the end of the lever arm. The tail is a coiled coil of two alpha helices, as slide 14 shows.",
    "notes": [
     "The neck rotates about the converter domain, not the actin-binding domain.",
     "The tail is a coiled coil of two alpha helices; the swing happens in the neck.",
@@ -26783,7 +27676,7 @@ SINA.lectures["physio-muscle-1"] = {
     "Whole muscle"
    ],
    "answer": 2,
-   "why": "The arrow points to: Sarcomere. The functional unit, from one Z disc to the next; it shortens during contraction.",
+   "why": "The arrow points to the sarcomere, the functional unit from one Z disc to the next. It shortens during contraction.",
    "notes": [
     "Not at the arrow; the thick filament is the myosin filament, about 16 nm wide.",
     "Not at the arrow; a muscle fibre is one multinucleate muscle cell.",
@@ -27045,6 +27938,7 @@ SINA.lectures["physio-muscle-1"] = {
   },
   {
    "q": "An electron micrograph of a muscle biopsy from a 30-year-old woman shows relaxed sarcomeres 2.4 µm long, with A bands of 1.6 µm and H zones of 0.4 µm. In a second sample fixed during contraction, the sarcomeres are 2.0 µm long. If the sliding filament mechanism works normally, what should the I band and H zone measure now?",
+   "slides": [{"src": "files/slides/physio-muscle-1/39.jpg", "lec": "Muscle physiology, part I: skeletal muscle structure", "n": 39}, {"src": "files/slides/physio-muscle-1/32.jpg", "lec": "Muscle physiology, part I: skeletal muscle structure", "n": 32}],
    "options": [
     "I band 0.6 µm; H zone 0.2 µm, each taking half the loss",
     "I band 0.4 µm; H zone about 0, as it has closed",
@@ -27102,6 +27996,7 @@ SINA.lectures["physio-muscle-1"] = {
   },
   {
    "q": "An experimental drug given to a 60-year-old man stops Ca2+ from binding troponin and has no other action. Which effects are expected?",
+   "slides": [{"src": "files/slides/physio-muscle-1/16.jpg", "lec": "Muscle physiology, part I: skeletal muscle structure", "n": 16}],
    "options": [
     "His heart is spared, as cardiac muscle draws part of its Ca2+ from the extracellular fluid",
     "His smooth muscle suffers most, as it is the slowest muscle type",
@@ -28933,7 +29828,7 @@ SINA.lectures["physio-renal-intro"] = {
    "followUps": {}
   },
   {
-   "q": "Which labelled structure does the arrow show?",
+   "q": "Which element is at the arrow?",
    "target": "bla",
    "options": [
     "Bladder",
@@ -29014,6 +29909,7 @@ SINA.lectures["physio-renal-intro"] = {
   },
   {
    "q": "A 62-year-old woman with advanced chronic kidney failure is pale and tired. Her haemoglobin is 85 g/L and her serum calcium 7.6 mg/dL, reference 8.5 to 10.2. Which statements are right?",
+   "slides": [{"src": "files/slides/physio-renal-intro/20.jpg", "lec": "Renal physiology 1: introduction", "n": 20}, {"src": "files/slides/physio-renal-intro/15.jpg", "lec": "Renal physiology 1: introduction", "n": 15}],
    "options": [
     "Her anaemia makes HIF break down faster, so the signal for EPO is lost",
     "Her parathyroid glands should be secreting more PTH",
@@ -29076,6 +29972,7 @@ SINA.lectures["physio-renal-intro"] = {
   },
   {
    "q": "After neck surgery, a 45-year-old woman has lost all her parathyroid glands. Her calcium is low and her fingers tingle. Her liver is normal, so 25-vitamin D is made as usual. Which treatment would raise her intestinal calcium absorption most directly, and why?",
+   "slides": [{"src": "files/slides/physio-renal-intro/18.jpg", "lec": "Renal physiology 1: introduction", "n": 18}, {"src": "files/slides/physio-renal-intro/17.jpg", "lec": "Renal physiology 1: introduction", "n": 17}],
    "options": [
     "More 25-vitamin D, since the liver step is the one that limits calcitriol production",
     "Erythropoietin, as her kidneys then make more calcitriol",
@@ -29133,6 +30030,7 @@ SINA.lectures["physio-renal-intro"] = {
   },
   {
    "q": "A 30-year-old man has been on a hunger strike, drinking only water, for twelve days. His blood glucose holds at the low end of normal, and his urine still contains urea, although he eats no protein. Which chain explains both findings?",
+   "slides": [{"src": "files/slides/physio-renal-intro/09.jpg", "lec": "Renal physiology 1: introduction", "n": 9}, {"src": "files/slides/physio-renal-intro/06.jpg", "lec": "Renal physiology 1: introduction", "n": 6}],
    "options": [
     "His kidneys make glucose from his body's amino acids; their NH2 groups leave as ammonia, which his liver turns into urea",
     "His liver and kidneys recycle red-cell lactate into glucose, so he breaks down no protein, and his urea comes from creatine phosphate",
@@ -30552,6 +31450,11 @@ SINA.lectures["physio-renal-nephron"] = {
      "n": 23
     },
     {
+     "src": "files/slides/physio-renal-nephron/22.jpg",
+     "lec": "Renal physiology 2",
+     "n": 22
+    },
+    {
      "src": "files/slides/physio-renal-nephron/05.jpg",
      "lec": "Renal physiology 2",
      "n": 5
@@ -30891,6 +31794,7 @@ SINA.lectures["physio-renal-nephron"] = {
   },
   {
    "q": "A 35-year-old man passes about 10 L of dilute urine a day. His plasma vasopressin is high and his pituitary is normal, yet his urine stays dilute. Which defects in his collecting-duct cells could explain this?",
+   "slides": [{"src": "files/slides/physio-renal-nephron/19.jpg", "lec": "Renal physiology 2: physiology of the nephron", "n": 19}, {"src": "files/slides/physio-renal-nephron/23.jpg", "lec": "Renal physiology 2: physiology of the nephron", "n": 23}],
    "options": [
     "A posterior pituitary that releases too little vasopressin",
     "A vasopressin receptor on the blood side of the cell that cannot bind the hormone",
@@ -30953,6 +31857,7 @@ SINA.lectures["physio-renal-nephron"] = {
   },
   {
    "q": "A 6-year-old boy has puffy eyelids, and his urine dipstick shows heavy protein. Electron microscopy of a kidney biopsy shows that the foot processes of the cells lining the inner layer of his Bowman's capsule have fused into a flat sheet, with no clefts left between them; the capillary endothelium and basement membrane look normal. Which reading is right?",
+   "slides": [{"src": "files/slides/physio-renal-nephron/09.jpg", "lec": "Renal physiology 2: physiology of the nephron", "n": 9}],
    "options": [
     "His filtration slits, the last layer before the capsular space, are lost",
     "His fenestrated endothelium, the first layer of the filter, has failed",
@@ -31010,6 +31915,8 @@ SINA.lectures["physio-renal-nephron"] = {
   },
   {
    "q": "A 32-year-old woman drinks about 10 L of water a day and passes about 10 L of dilute urine. Her plasma ADH is low. Central diabetes insipidus and primary polydipsia are both possible. Which result would point to primary polydipsia?",
+   "slides": [{"src": "files/slides/physio-renal-nephron/23.jpg", "lec": "Renal physiology 2: physiology of the nephron", "n": 23}],
+   "beyond": true,
    "options": [
     "Her ADH is low again on a second sample taken while she drinks freely",
     "Her urine stays dilute at about 10 L a day on every collection while she drinks freely",
@@ -32835,6 +33742,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
   },
   {
    "q": "A 72-year-old man takes a drug that blocks angiotensin-converting enzyme. After three days of severe diarrhoea his blood pressure is low, and his GFR has fallen much further than in other patients with the same fluid loss. Which explains the extra fall?",
+   "slides": [{"src": "files/slides/physio-renal-gfr-reg/25.jpg", "lec": "Renal physiology 4: regulation of GFR", "n": 25}, {"src": "files/slides/physio-renal-gfr-reg/20.jpg", "lec": "Renal physiology 4: regulation of GFR", "n": 20}],
    "options": [
     "His afferent arterioles cannot dilate, as the myogenic response needs angiotensin II",
     "His macula densa senses too much NaCl and constricts the afferent arterioles",
@@ -32892,6 +33800,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
   },
   {
    "q": "A 35-year-old woman has a transplanted kidney, which has no nerve supply. During an operation for another problem, her mean arterial pressure falls from 100 to 80 mmHg, and later to 55 mmHg. Which predictions for the transplanted kidney are right?",
+   "slides": [{"src": "files/slides/physio-renal-gfr-reg/09.jpg", "lec": "Renal physiology 4: regulation of GFR", "n": 9}, {"src": "files/slides/physio-renal-gfr-reg/07.jpg", "lec": "Renal physiology 4: regulation of GFR", "n": 7}],
    "options": [
     "At 80 mmHg, flow is held only because sympathetic nerves constrict the efferent arterioles",
     "At 80 mmHg, its afferent arterioles dilate",
@@ -32954,6 +33863,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
   },
   {
    "q": "A 50-year-old man's blood tests show a raised aldosterone, while his renin and angiotensin II are normal. His blood pressure is normal. Which other result best explains this pattern?",
+   "slides": [{"src": "files/slides/physio-renal-gfr-reg/29.jpg", "lec": "Renal physiology 4: regulation of GFR", "n": 29}],
    "options": [
     "Increased renal sympathetic activity",
     "A raised plasma K+",
@@ -34674,7 +35584,7 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s4"
   },
   {
-   "q": "Name the part the arrow marks.",
+   "q": "Which element is at the arrow?",
    "target": "gra",
    "options": [
     "Saltier interstitium",
@@ -34688,7 +35598,7 @@ SINA.lectures["physio-renal-reabs"] = {
     "",
     "Not at the arrow; the ascending limb actively pumps NaCl out and is impermeable to water.",
     "Not at the arrow; the descending limb loses water by osmosis; it is impermeable to ions.",
-    "Not at the arrow; deep in the medulla the gradient reaches about 1 200–1 400 mOsm."
+    "Not at the arrow. Deep in the medulla the gradient reaches about 1 200 to 1 400 mOsm."
    ],
    "miss": [
     null,
@@ -34761,7 +35671,7 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s4"
   },
   {
-   "q": "Identify the box marked by the arrow.",
+   "q": "Which element is at the arrow?",
    "target": "top",
    "options": [
     "Saltier interstitium",
@@ -34791,6 +35701,7 @@ SINA.lectures["physio-renal-reabs"] = {
   },
   {
    "q": "A 30-year-old man has a GFR of 125 mL/min and passes 1 mL/min of urine. A toxin slightly damages his proximal tubules, so that tubular reabsorption falls by 2 percent of the filtered load while GFR stays at 125 mL/min. Which statements are right?",
+   "slides": [{"src": "files/slides/physio-renal-reabs/08.jpg", "lec": "Renal physiology 5: tubular reabsorption", "n": 8}],
    "options": [
     "Before the toxin he reabsorbed about 99 percent of his filtrate",
     "His GFR must have risen for urine to rise this much",
@@ -34853,6 +35764,7 @@ SINA.lectures["physio-renal-reabs"] = {
   },
   {
    "q": "A 55-year-old woman has a disease that destroys the deep renal medulla, including the long loops of her juxtamedullary nephrons. Her renal cortex and cortical nephrons are spared. What is her main problem with water balance, and why?",
+   "slides": [{"src": "files/slides/physio-renal-reabs/09.jpg", "lec": "Renal physiology 5: tubular reabsorption", "n": 9}, {"src": "files/slides/physio-renal-reabs/39.jpg", "lec": "Renal physiology 5: tubular reabsorption", "n": 39}],
    "options": [
     "She loses the 65 percent of salt and water reabsorption done in the loops",
     "Glucose spills into her urine, as SGLT works mainly in the long loops",
@@ -34910,6 +35822,7 @@ SINA.lectures["physio-renal-reabs"] = {
   },
   {
    "q": "A 25-year-old man has a GFR of 120 mL/min, about 173 L a day. A disease removes all hormonal control of water reabsorption, so none of the water that reaches the late nephron is reclaimed; his proximal tubules and descending limbs work normally. About how much urine could he pass in a day?",
+   "slides": [{"src": "files/slides/physio-renal-reabs/16.jpg", "lec": "Renal physiology 5: tubular reabsorption", "n": 16}],
    "options": [
     "About 1.5 L, as the proximal tubule reclaims most of the water",
     "About 35 L, the 20 percent that leaves the descending limb",
@@ -36595,6 +37508,7 @@ SINA.lectures["physio-renal-acidbase"] = {
   },
   {
    "q": "A 25-year-old man has a metabolic acid gain. His arterial HCO3− is 12 mEq/L and his PCO2 40 mmHg. Using pH = 6.1 + log [HCO3−] / (0.03 × PCO2), with log 10 = 1, which statements are right?",
+   "slides": [{"src": "files/slides/physio-renal-acidbase/14.jpg", "lec": "Renal physiology 6: acid-base balance", "n": 14}, {"src": "files/slides/physio-renal-acidbase/05.jpg", "lec": "Renal physiology 6: acid-base balance", "n": 5}],
    "options": [
     "His pH is about 7.1, an acidosis",
     "Raising his PCO2 would bring his pH back towards normal",
@@ -36657,6 +37571,7 @@ SINA.lectures["physio-renal-acidbase"] = {
   },
   {
    "q": "A 25-year-old man with a metabolic acid gain has an arterial HCO3− of 12 mEq/L, half the normal 24. Deep, fast breathing has lowered his PCO2 to 25 mmHg. Using pH = 6.1 + log [HCO3−] / (0.03 × PCO2), with log 16 ≈ 1.2, what is his pH, and what does it show?",
+   "slides": [{"src": "files/slides/physio-renal-acidbase/14.jpg", "lec": "Renal physiology 6: acid-base balance", "n": 14}],
    "options": [
     "About 6.9: a low PCO2 adds a second acidosis",
     "About 7.6: his lungs have overcorrected into alkalosis",
@@ -36714,6 +37629,7 @@ SINA.lectures["physio-renal-acidbase"] = {
   },
   {
    "q": "A 40-year-old woman has a heavy, continuing acid load. Her kidneys are secreting H+ at a high rate, and her urine pH has reached 4.5. Which change would let her kidneys go on excreting more H+?",
+   "slides": [{"src": "files/slides/physio-renal-acidbase/24.jpg", "lec": "Renal physiology 6: acid-base balance", "n": 24}],
    "options": [
     "Less carbonic anhydrase, so less HCO3− is reclaimed",
     "More ammonia from amino acids, trapping H+ as NH4+",
@@ -38116,9 +39032,9 @@ SINA.lectures["physio-bioen-intro"] = {
     "Provide no energy and stimulate appetite"
    ],
    "answer": 1,
-   "why": "Sugar and alcohol are 'empty' calories: they provide few nutrients and suppress appetite. Alcohol gives 7 kcal/g; sugar, a carbohydrate, gives 4 kcal/g. The slide's '7 kcal/g' after 'sugar and alcohol' applies to alcohol only.",
+   "why": "Sugar and alcohol are 'empty' calories: they provide few nutrients and suppress appetite. This follows the slide. Beyond the course, alcohol is often described as an appetite stimulant. Alcohol gives 7 kcal/g. Sugar, a carbohydrate, gives 4 kcal/g. The slide's '7 kcal/g' after 'sugar and alcohol' applies to alcohol only.",
    "notes": [
-    "Empty calories suppress appetite rather than stimulate it.",
+    "The lecture says empty calories provide few nutrients and suppress appetite, not stimulate it.",
     "",
     "Empty calories provide few nutrients, not many.",
     "They do provide energy: alcohol 7 kcal/g and sugar 4 kcal/g."
@@ -38365,6 +39281,7 @@ SINA.lectures["physio-bioen-intro"] = {
   },
   {
    "q": "A 40-year-old man's food diary for one day lists 80 g of protein, 250 g of carbohydrate including 50 g of added sugar, 70 g of fat, and three beers holding 42 g of alcohol in all. About how much energy did he take in?",
+   "slides": [{"src": "files/slides/physio-bioen-intro/19.jpg", "lec": "Bioenergetics 1: introduction", "n": 19}, {"src": "files/slides/physio-bioen-intro/18.jpg", "lec": "Bioenergetics 1: introduction", "n": 18}],
    "options": [
     "About 1 950 kcal, about 8 150 kJ",
     "About 2 240 kJ, about 535 kcal",
@@ -38422,6 +39339,7 @@ SINA.lectures["physio-bioen-intro"] = {
   },
   {
    "q": "A 50-year-old woman has been fed for months through a vein with glucose, amino acids including all nine essential ones, vitamins, minerals and water, but no fat at all. Her energy intake covers her needs. Which essential nutrients is she missing?",
+   "slides": [{"src": "files/slides/physio-bioen-intro/15.jpg", "lec": "Bioenergetics 1: introduction", "n": 15}],
    "options": [
     "Iodine and selenium",
     "Alpha-linolenic acid only, as she can make linoleic acid from it",
@@ -39590,11 +40508,11 @@ SINA.lectures["physio-bioen-regulation"] = {
     "Converted to lactose",
     "Oxidised to extract its energy"
    ],
-   "why": "G6P can be converted to fat or amino acids, polymerised to form glycogen, or oxidised to extract its energy. Lactose is milk sugar, a disaccharide of glucose and galactose taken in from the diet; it is not on the list of G6P fates.",
+   "why": "G6P can be converted to fat or amino acids, polymerised to form glycogen, or oxidised to extract its energy. Lactose is not on the lecture's list. Beyond the course, the lactating mammary gland does make lactose from glucose, partly by way of G6P, which is why the question asks what the lecture says.",
    "notes": [
     "",
     "",
-    "Lactose is milk sugar (glucose + galactose) from the diet, split by lactase; it is not a fate of G6P.",
+    "Lactose is not on the lecture's list of G6P fates, which are fat or amino acids, glycogen and oxidation.",
     ""
    ],
    "miss": [
@@ -40824,6 +41742,7 @@ SINA.lectures["physio-bioen-regulation"] = {
   },
   {
    "q": "A 24-year-old woman gets bloating, gas, cramps and diarrhoea within two hours of drinking milk, yet table sugar, bread and fruit cause her no trouble. Which explanation fits?",
+   "slides": [{"src": "files/slides/physio-bioen-regulation/12.jpg", "lec": "Bioenergetics 2: regulation of energy metabolism", "n": 12}, {"src": "files/slides/physio-bioen-regulation/10.jpg", "lec": "Bioenergetics 2: regulation of energy metabolism", "n": 10}],
    "options": [
     "She lacks lactase, so lactose is absorbed whole into her blood",
     "She lacks the enzyme that digests cellulose, so the fibre ferments in her colon",
@@ -40881,6 +41800,7 @@ SINA.lectures["physio-bioen-regulation"] = {
   },
   {
    "q": "A 65-year-old man's leg artery is suddenly blocked, and his calf muscle has no oxygen. Using the lecture's tally, how much ATP can that muscle get from each glucose now, and how many times more glucose would it need to make the ATP that oxygen allowed?",
+   "slides": [{"src": "files/slides/physio-bioen-regulation/30.jpg", "lec": "Bioenergetics 2: regulation of energy metabolism", "n": 30}, {"src": "files/slides/physio-bioen-regulation/33.jpg", "lec": "Bioenergetics 2: regulation of energy metabolism", "n": 33}],
    "options": [
     "4 ATP per glucose, from glycolysis and the Krebs cycle, so 8 times more glucose",
     "2 ATP per glucose, so 16 times more glucose",
@@ -40938,6 +41858,7 @@ SINA.lectures["physio-bioen-regulation"] = {
   },
   {
    "q": "A 1-year-old boy has an inherited lack of glucose 6-phosphatase. His liver is large and packed with glycogen, yet his blood glucose falls low within a few hours of a meal. Which statements are right?",
+   "slides": [{"src": "files/slides/physio-bioen-regulation/40.jpg", "lec": "Bioenergetics 2: regulation of energy metabolism", "n": 40}, {"src": "files/slides/physio-bioen-regulation/39.jpg", "lec": "Bioenergetics 2: regulation of energy metabolism", "n": 39}],
    "options": [
     "Glucagon will raise his liver's glycogen breakdown, but not his blood glucose",
     "His glycogen keeps building up because glycogenesis after meals still works",
@@ -42305,7 +43226,7 @@ SINA.lectures["physio-bioen-lipids"] = {
    "followUps": {}
   },
   {
-   "q": "Which particle is labelled on the pathway?",
+   "q": "Which element is at the arrow?",
    "target": "ldl",
    "options": [
     "LDL",
@@ -42400,6 +43321,7 @@ SINA.lectures["physio-bioen-lipids"] = {
   },
   {
    "q": "A 70 kg woman with the average body fat for women starts a hunger strike, drinking only water. She spends about 1 800 kcal a day. Using the lecture's values, about how many days of her energy needs does her fat hold?",
+   "slides": [{"src": "files/slides/physio-bioen-lipids/02.jpg", "lec": "Bioenergetics 3: lipid metabolism", "n": 2}],
    "options": [
     "About 88 days",
     "About 53 days",
@@ -42457,6 +43379,7 @@ SINA.lectures["physio-bioen-lipids"] = {
   },
   {
    "q": "A 10-year-old girl has an inherited lack of lipoprotein lipase activity in her capillary walls. After a fatty meal her plasma stays milky for many hours. Which statements are right?",
+   "slides": [{"src": "files/slides/physio-bioen-lipids/14.jpg", "lec": "Bioenergetics 3: lipid metabolism", "n": 14}, {"src": "files/slides/physio-bioen-lipids/10.jpg", "lec": "Bioenergetics 3: lipid metabolism", "n": 10}],
    "options": [
     "The particles left in her plasma are chylomicrons, about 90% triglyceride",
     "Her gut fails to absorb the fat, which is why the particles pile up",
@@ -42523,7 +43446,7 @@ SINA.lectures["physio-bioen-lipids"] = {
     "His cells cannot receive cholesterol, as HDL delivers it to them",
     "His liver makes more bile salts, as it receives less HDL",
     "His low HDL lowers the cholesterol in his arteries, since HDL is a cholesterol carrier in the blood",
-    "His chylomicrons cannot be cleared after a meal"
+    "His blood triglycerides rise sharply, as HDL is their main carrier"
    ],
    "answer": 0,
    "why": "The liver makes empty HDL shells, which pick up cholesterol and phospholipids from tissues and carry them back to the liver, where the excess cholesterol is excreted, partly as bile salts. Without shells, excess cholesterol is not removed from cells and arteries. Delivery to cells is LDL's job, and it still works.",
@@ -42532,14 +43455,14 @@ SINA.lectures["physio-bioen-lipids"] = {
     "Cells receive cholesterol from LDL by receptor-mediated endocytosis; HDL takes the excess away.",
     "Less cholesterol returns to the liver, so less, not more, is turned into bile salts.",
     "High HDL is the beneficial sign, showing cholesterol carried away to the liver; losing it removes that disposal route.",
-    "Lipoprotein lipase clears chylomicrons; HDL plays no part in that pathway, which works normally here."
+    "On the lecture's table HDL is only about 5% triglyceride. Triglycerides travel mainly in chylomicrons and VLDL, and those pathways work normally in him."
    ],
    "miss": [
     null,
     "hdl-delivers",
     "bile-direction",
     "low-hdl-good",
-    "hdl-clears-chylomicrons"
+    "hdl-carries-triglycerides"
    ],
    "tags": [
     "clinical-case",
@@ -42577,6 +43500,11 @@ SINA.lectures["physio-bioen-lipids"] = {
      "src": "files/slides/physio-bioen-lipids/14.jpg",
      "lec": "Bioenergetics 3: lipid metabolism",
      "n": 14
+    },
+    {
+     "src": "files/slides/physio-bioen-lipids/10.jpg",
+     "lec": "Bioenergetics 3: lipid metabolism",
+     "n": 10
     }
    ]
   }
@@ -43231,10 +44159,10 @@ SINA.lectures["physio-bioen-atp"] = {
   {
    "q": "During the light-dependent reactions in a chloroplast, where do protons accumulate, and where is ATP released?",
    "options": [
-    "Protons build up in the thylakoid lumen; ATP is made in the stroma",
-    "Protons build up in the cytoplasm; ATP is made in the thylakoid lumen",
-    "Protons build up in the stroma; ATP is made in the thylakoid lumen",
-    "Protons build up in the intermembrane space; ATP is made in the stroma"
+    "Protons build up in the thylakoid lumen, and ATP is made in the stroma",
+    "Protons build up in the cytoplasm, and ATP is made in the thylakoid lumen",
+    "Protons build up in the stroma, and ATP is made in the thylakoid lumen",
+    "Protons build up in the intermembrane space, and ATP is made in the stroma"
    ],
    "answer": 0,
    "why": "Water splitting and plastoquinone pump H+ into the thylakoid lumen. The H+ flow back through ATP synthase into the chloroplast stroma, where ADP + Pi become ATP: photophosphorylation.",
@@ -44125,6 +45053,7 @@ SINA.lectures["physio-bioen-atp"] = {
   },
   {
    "q": "During a stroke, a 70-year-old woman's cortical neurons lose their blood supply, and their ATP runs out. Which statements are right for these neurons?",
+   "slides": [{"src": "files/slides/physio-bioen-atp/16.jpg", "lec": "Bioenergetics 4: ATP as energy source", "n": 16}, {"src": "files/slides/physio-bioen-atp/15.jpg", "lec": "Bioenergetics 4: ATP as energy source", "n": 15}],
    "options": [
     "Their terminals can no longer refill and recycle synaptic vesicles normally",
     "Action potentials fail at once, since ATP powers the Na+ upstroke",
@@ -44216,6 +45145,13 @@ SINA.lectures["physio-bioen-atp"] = {
    ],
    "level": "application",
    "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-atp/18.jpg",
+     "lec": "Bioenergetics 4",
+     "n": 18
+    }
+   ],
    "followUps": {
     "2": [
      {
@@ -44244,6 +45180,7 @@ SINA.lectures["physio-bioen-atp"] = {
   },
   {
    "q": "An experimental toxin lets ATP bind to myosin but stops myosin from hydrolysing it; ATP supply is normal. A resting fibre, its cross-bridges already energized, is exposed to the toxin and then stimulated repeatedly. After the first cycle, in what state do its cross-bridges end up?",
+   "slides": [{"src": "files/slides/physio-bioen-atp/21.jpg", "lec": "Bioenergetics 4: ATP as energy source", "n": 21}],
    "options": [
     "Detached as A + M·ATP and unable to re-energize, so the fibre is slack",
     "Detached as A + M·ADP·Pi, and ready to bind actin again when Ca2+ rises",
@@ -46008,6 +46945,7 @@ SINA.lectures["physio-bioen-balance"] = {
   },
   {
    "q": "Two patients arrive with poisoning of oxidative phosphorylation, one by cyanide and one by DNP. Both have low cellular ATP. Which single measurement best tells them apart?",
+   "slides": [{"src": "files/slides/physio-bioen-balance/05.jpg", "lec": "Bioenergetics 5: energy balance", "n": 5}],
    "options": [
     "The amount of ATP the mitochondria make",
     "The size of the mitochondrial proton gradient",
@@ -46062,6 +47000,7 @@ SINA.lectures["physio-bioen-balance"] = {
   },
   {
    "q": "A 4-year-old girl has had severe obesity and constant hunger since infancy. Her fat stores are large, yet no leptin can be detected in her blood. Which statements about her are right?",
+   "slides": [{"src": "files/slides/physio-bioen-balance/32.jpg", "lec": "Bioenergetics 5: energy balance", "n": 32}, {"src": "files/slides/physio-bioen-balance/15.jpg", "lec": "Bioenergetics 5: energy balance", "n": 15}],
    "options": [
     "Her constant hunger shows her stomach is making too much leptin",
     "Her POMC neurons get little stimulation, so her α-MSH output is low",
@@ -46124,6 +47063,7 @@ SINA.lectures["physio-bioen-balance"] = {
   },
   {
    "q": "A 25-year-old man has had severe obesity and a large appetite since childhood. His leptin is high, in proportion to his fat stores, and his POMC neurons release plenty of α-MSH. Where is the defect most likely?",
+   "slides": [{"src": "files/slides/physio-bioen-balance/31.jpg", "lec": "Bioenergetics 5: energy balance", "n": 31}, {"src": "files/slides/physio-bioen-balance/26.jpg", "lec": "Bioenergetics 5: energy balance", "n": 26}],
    "options": [
     "Leptin secretion by his adipocytes",
     "Y1 and Y5 receptors in the paraventricular nucleus",
@@ -47696,6 +48636,7 @@ SINA.lectures["physio-bioen-revision"] = {
   },
   {
    "q": "A 45-year-old man has long-standing obesity. His leptin and his insulin are both very high, yet his appetite is unchecked and his glucose control is worsening. He has no ob gene mutation. Which single mechanism in his hypothalamic neurons could blunt both his leptin and his insulin signals?",
+   "slides": [{"src": "files/slides/physio-bioen-revision/15.jpg", "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)", "n": 15}, {"src": "files/slides/physio-bioen-revision/18.jpg", "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)", "n": 18}],
    "options": [
     "Ghrelin activating his NPY/AgRP neurons through GHS-R",
     "An abnormal transporter that fails to carry leptin across his blood-brain barrier into the hypothalamus",
@@ -48855,7 +49796,7 @@ SINA.lectures["physio-renal-onsite"] = {
    "why": "Increased blood osmolarity and decreased vascular volume activate the osmoreceptors and baroreceptors, which trigger AVP release and thirst.",
    "notes": [
     "",
-    "Atrial distension releases ANP and BNP.",
+    "Atrial distension signals a full circulation, the opposite of the low vascular volume trigger on the slide. Beyond the course, atrial stretch releases ANP and inhibits vasopressin release.",
     "Dilute blood is the opposite of the osmotic trigger.",
     ""
    ],
@@ -48959,6 +49900,7 @@ SINA.lectures["physio-renal-onsite"] = {
   },
   {
    "q": "A 45-year-old woman has a blood pressure of 175/105 mmHg. Imaging shows a narrowed artery to her left kidney, so pressure in that kidney's afferent arterioles is low. Which hormone pattern is most likely?",
+   "slides": [{"src": "files/slides/physio-renal-onsite/07.jpg", "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)", "n": 7}, {"src": "files/slides/physio-renal-onsite/09.jpg", "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)", "n": 9}],
    "options": [
     "Renin high, angiotensin II high, aldosterone high",
     "Renin high, angiotensin II low, aldosterone low",
@@ -49016,6 +49958,7 @@ SINA.lectures["physio-renal-onsite"] = {
   },
   {
    "q": "A 40-year-old man takes a drug that blocks the action of adenosine on the cells of his juxtaglomerular apparatus. His GFR then rises, so more NaCl reaches his macula densa. Which step of the normal response fails, and with what result?",
+   "slides": [{"src": "files/slides/physio-renal-onsite/05.jpg", "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)", "n": 5}],
    "options": [
     "The macula densa can no longer sense the NaCl, so its cells release no ATP at all",
     "Renin release rises through the macula densa, and angiotensin II brings GFR back to normal",
@@ -49073,6 +50016,7 @@ SINA.lectures["physio-renal-onsite"] = {
   },
   {
    "q": "Over one hour, a 30-year-old man receives 2 L of isotonic saline by vein, so his plasma volume rises while his plasma osmolarity stays the same. Which responses are expected?",
+   "slides": [{"src": "files/slides/physio-renal-onsite/12.jpg", "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)", "n": 12}, {"src": "files/slides/physio-renal-onsite/20.jpg", "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)", "n": 20}],
    "options": [
     "ANP dilates his afferent arterioles and constricts his efferent ones, raising GFR",
     "His vasopressin release rises, since his blood volume is higher",
@@ -49653,6 +50597,8 @@ SINA.lectures["physio-muscle-workshop"] = {
   },
   {
    "q": "Comparing electron micrographs of the same sarcomere relaxed and contracted, which changes are seen after contraction?",
+   "slides": [{"src": "files/slides/physio-muscle-workshop/30.jpg", "lec": "Muscle physiology workshop", "n": 30}],
+   "beyond": true,
    "options": [
     "The M line is wider",
     "The thin filaments are shorter",
@@ -50032,6 +50978,7 @@ SINA.lectures["physio-muscle-workshop"] = {
   },
   {
    "q": "A muscle fibre is stimulated a second time only after it has completely relaxed from the first twitch. What is the second twitch like?",
+   "slides": [{"src": "files/slides/physio-muscle-workshop/40.jpg", "lec": "Muscle physiology workshop", "n": 40}, {"src": "files/slides/physio-muscle-workshop/39.jpg", "lec": "Muscle physiology workshop", "n": 39}],
    "options": [
     "Fused into a sustained maximal contraction",
     "Identical to the first, with no summation",
@@ -50141,6 +51088,7 @@ SINA.lectures["physio-muscle-workshop"] = {
   },
   {
    "q": "A person sits completely relaxed, yet a resting muscle still has slight tension. What explains it?",
+   "beyond": true,
    "options": [
     "Some fibres are always active, giving baseline tone",
     "The Golgi tendon organs contract the muscle",
@@ -50258,6 +51206,8 @@ SINA.lectures["physio-muscle-workshop"] = {
   },
   {
    "q": "Compared with fast-twitch fibres, slow-twitch fibres:",
+   "slides": [{"src": "files/slides/physio-muscle-workshop/67.jpg", "lec": "Muscle physiology workshop", "n": 67}, {"src": "files/slides/physio-muscle-workshop/69.jpg", "lec": "Muscle physiology workshop", "n": 69}],
+   "beyond": true,
    "options": [
     "Take about three times as long to contract",
     "Are red from myoglobin and rich in capillaries",
@@ -50799,6 +51749,7 @@ SINA.lectures["physio-muscle-workshop"] = {
   },
   {
    "q": "A 48-year-old man felt a pop at his elbow while lifting a heavy box, and his biceps brachii no longer works; his brachialis, brachioradialis and triceps are intact. Which findings are expected?",
+   "slides": [{"src": "files/slides/physio-muscle-workshop/04.jpg", "lec": "Muscle physiology workshop", "n": 4}],
    "options": [
     "He can no longer flex the elbow, as the biceps is its main flexor",
     "A reverse curl with a pronated grip loses most strength, as the biceps does most of that lift",
@@ -50861,6 +51812,7 @@ SINA.lectures["physio-muscle-workshop"] = {
   },
   {
    "q": "A 19-year-old runs a 400 m race in about 50 seconds. Over the last 100 m his legs burn and he slows sharply, although he started with full glycogen stores. Which explains his fatigue best?",
+   "slides": [{"src": "files/slides/physio-muscle-workshop/68.jpg", "lec": "Muscle physiology workshop", "n": 68}, {"src": "files/slides/physio-muscle-workshop/73.jpg", "lec": "Muscle physiology workshop", "n": 73}],
    "options": [
     "His type I fibres, which power most of a sprint, have fatigued",
     "His stored ATP lasted only 1 to 5 seconds, and after that his muscle could make no more ATP",
@@ -51112,5 +52064,1976 @@ SINA.lectures["physio-muscle-workshop"] = {
   "weight": 0,
   "target": 39,
   "styleNote": "No past or mock paper question is linked to this workshop. Physiology 2 papers use single-answer stems with 4 or 5 options, often short vignettes, plus choose-all items. Expect gym cases on the elbow flexors (biceps, brachialis, brachioradialis, triceps; eccentric lowering), NMJ disease and drugs (Lambert-Eaton, myasthenia, botulinum, curare, succinylcholine, organophosphates), twitch, summation and tetanus, the fibre-type table, fuel use in a sprint versus a long jog, hitting the wall, carbohydrate loading and training effects."
+ }
+};
+SINA.lectures["physio-hearing"] = {
+ "id": "physio-hearing",
+ "subject": "physio",
+ "group": "Special senses",
+ "title": "Physiology of hearing",
+ "sourceFile": "Covasa Physiology of Hearing.pdf (Neurophysiology, Prof. M. Covasa, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1bZZxfl2JiAtyQdpScgb7wf0CikaQHTJS/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "The stimulus and the journey",
+   "html": "<ul><li>Sound is a <strong>pressure wave in air</strong>. <strong>Frequency</strong> gives pitch, <strong>amplitude</strong> gives loudness.</li><li>Three parts, one journey: the <strong>outer ear</strong> collects sound (air), the <strong>middle ear</strong> amplifies it (air), the <strong>inner ear</strong> (cochlea) transduces it into nerve signals (fluid).</li><li>In one line: <strong>air, bone, fluid, bending, nerve impulse</strong>.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Outer and middle ear",
+   "html": "<ul><li><strong>Pinna</strong>: gathers sound and helps localise it. <strong>Ear canal</strong>: resonates and boosts <strong>1 to 4 kHz</strong>, the speech range.</li><li>The problem: sound must pass from air into cochlear fluid, and most of it would be <strong>reflected</strong>.</li><li>The solution, <strong>impedance matching</strong>: the <strong>ossicles</strong> (malleus, incus, stapes) act as a lever, and the <strong>area ratio</strong> between the large eardrum and the small oval window raises pressure about <strong>20 times</strong>. Little energy is lost.</li><li><strong>Attenuation reflex</strong>: <strong>tensor tympani</strong> and <strong>stapedius</strong> contract with loud sound, the chain stiffens and sound is damped.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "The cochlea",
+   "html": "<ul><li>A fluid-filled spiral of about <strong>2½ turns</strong>. Vibration now travels through fluid.</li><li><strong>Scala vestibuli</strong> and <strong>scala tympani</strong> contain <strong>perilymph</strong>. The <strong>scala media</strong> contains <strong>endolymph</strong>, rich in <strong>K⁺</strong>.</li><li>The K⁺-rich endolymph creates the <strong>endocochlear potential</strong>, the battery that drives transduction.</li><li>The <strong>organ of Corti</strong> sits on the <strong>basilar membrane</strong>.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Hair cells and transduction",
+   "html": "<ul><li><strong>One row of inner hair cells</strong> carries about <strong>95% of the afferent signal</strong>.</li><li><strong>Three rows of outer hair cells</strong> amplify and sharpen.</li><li>Stereocilia tips contact the <strong>tectorial membrane</strong>.</li><li>Transduction: stereocilia bend, <strong>K⁺ channels open</strong>, the cell depolarises, <strong>voltage-gated Ca²⁺</strong> enters, and <strong>glutamate</strong> is released onto the auditory nerve.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "Tonotopy and the central pathway",
+   "html": "<ul><li>A <strong>travelling wave</strong> peaks at one place on the basilar membrane, then fades. Where it peaks encodes the pitch.</li><li>The <strong>base</strong> is stiff: <strong>high frequencies</strong>. The <strong>apex</strong> is floppy: <strong>low frequencies</strong>.</li><li>Pathway: hair cell, spiral ganglion, <strong>cochlear nerve (CN VIII)</strong>, <strong>cochlear nuclei</strong>, brainstem relays, <strong>auditory cortex</strong>.</li><li><strong>Tonotopy is preserved at every relay</strong>: the cortex has its own frequency map.</li><li>Above the cochlear nuclei the pathways are <strong>bilateral</strong>.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Frequency gives pitch, amplitude gives loudness.",
+  "Ear canal boosts 1 to 4 kHz.",
+  "Ossicular lever plus area ratio: about 20 times pressure gain. Impedance matching.",
+  "Attenuation reflex: tensor tympani and stapedius.",
+  "Perilymph in the scala vestibuli and tympani, K⁺-rich endolymph in the scala media.",
+  "Inner hair cells: 95% of afferent signal. Outer hair cells: amplify.",
+  "Bending opens K⁺ channels, then Ca²⁺ entry, then glutamate.",
+  "Base: high frequency. Apex: low frequency.",
+  "Tonotopy preserved to the cortex. Bilateral above the cochlear nuclei."
+ ],
+ "mcqs": [
+  {
+   "q": "The pitch of a sound is set by its:",
+   "options": [
+    "Frequency",
+    "Amplitude",
+    "Duration",
+    "Speed in air"
+   ],
+   "answer": 0,
+   "why": "Frequency gives pitch, amplitude gives loudness.",
+   "notes": [
+    "",
+    "Gives loudness.",
+    "Not a property on the slide.",
+    "Constant in air, it does not code pitch."
+   ],
+   "tags": [
+    "stimulus"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/03.jpg",
+     "lec": "Physiology of hearing",
+     "n": 3
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The loudness of a sound depends mainly on its:",
+   "options": [
+    "Amplitude",
+    "Frequency",
+    "Wavelength",
+    "Number of turns of the cochlea"
+   ],
+   "answer": 0,
+   "why": "Amplitude, the size of the pressure change, gives loudness.",
+   "notes": [
+    "",
+    "Gives pitch.",
+    "Tied to frequency, so to pitch.",
+    "An anatomical feature, not a property of sound."
+   ],
+   "tags": [
+    "stimulus"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/03.jpg",
+     "lec": "Physiology of hearing",
+     "n": 3
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which part of the ear transduces sound into nerve signals?",
+   "options": [
+    "The inner ear",
+    "The outer ear",
+    "The middle ear",
+    "The ear canal"
+   ],
+   "answer": 0,
+   "why": "The cochlea of the inner ear transduces. The outer ear collects and the middle ear amplifies.",
+   "notes": [
+    "",
+    "Collects.",
+    "Amplifies.",
+    "Part of the outer ear: resonates."
+   ],
+   "tags": [
+    "overall pathway"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/04.jpg",
+     "lec": "Physiology of hearing",
+     "n": 4
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The ear canal resonates and boosts frequencies of about:",
+   "options": [
+    "1 to 4 kHz",
+    "20 to 50 Hz",
+    "10 to 20 kHz",
+    "100 to 200 Hz"
+   ],
+   "answer": 0,
+   "why": "Its resonance boosts 1 to 4 kHz, the speech range.",
+   "notes": [
+    "",
+    "Too low.",
+    "Too high.",
+    "Too low."
+   ],
+   "tags": [
+    "outer ear"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/05.jpg",
+     "lec": "Physiology of hearing",
+     "n": 5
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Without the middle ear, most sound energy would be lost because:",
+   "options": [
+    "Sound passing from air into fluid is largely reflected",
+    "The eardrum cannot vibrate",
+    "Fluid does not carry sound",
+    "The cochlea is too small"
+   ],
+   "answer": 0,
+   "why": "Air and cochlear fluid have very different impedances, so most energy would bounce off. The middle ear matches them.",
+   "notes": [
+    "",
+    "It vibrates with the incoming wave.",
+    "Fluid carries sound well, the problem is the transfer.",
+    "Size is not the problem."
+   ],
+   "tags": [
+    "impedance matching"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/05.jpg",
+     "lec": "Physiology of hearing",
+     "n": 5
+    },
+    {
+     "src": "files/slides/physio-hearing/06.jpg",
+     "lec": "Physiology of hearing",
+     "n": 6
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "By how much does the middle ear raise pressure at the oval window?",
+   "options": [
+    "About 20 times",
+    "About 2 times",
+    "About 200 times",
+    "It lowers it"
+   ],
+   "answer": 0,
+   "why": "The ossicular lever and the area ratio together give about a 20-fold gain.",
+   "notes": [
+    "",
+    "Too small.",
+    "Too large.",
+    "It amplifies."
+   ],
+   "tags": [
+    "impedance matching"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/05.jpg",
+     "lec": "Physiology of hearing",
+     "n": 5
+    },
+    {
+     "src": "files/slides/physio-hearing/06.jpg",
+     "lec": "Physiology of hearing",
+     "n": 6
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Impedance matching in the middle ear relies on:",
+   "options": [
+    "The lever action of the ossicles",
+    "The area ratio between eardrum and oval window",
+    "The resonance of the ear canal",
+    "Contraction of the stapedius",
+    "The endocochlear potential"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "why": "The ossicular lever and the large eardrum to small oval window ratio recover the energy that would be lost at the air to fluid boundary.",
+   "notes": [
+    "",
+    "",
+    "Resonance is in the outer ear, a separate boost.",
+    "The stapedius damps sound, the opposite.",
+    "That is the cochlear battery for transduction."
+   ],
+   "tags": [
+    "impedance matching"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/05.jpg",
+     "lec": "Physiology of hearing",
+     "n": 5
+    },
+    {
+     "src": "files/slides/physio-hearing/06.jpg",
+     "lec": "Physiology of hearing",
+     "n": 6
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which muscles take part in the attenuation reflex?",
+   "options": [
+    "Tensor tympani and stapedius",
+    "Stapedius and levator palpebrae",
+    "Tensor veli palatini and stylopharyngeus",
+    "Masseter and temporalis"
+   ],
+   "answer": 0,
+   "why": "Loud sound makes the tensor tympani and stapedius contract, stiffening the chain and damping sound.",
+   "notes": [
+    "",
+    "The levator lifts the eyelid.",
+    "Muscles of the palate and pharynx.",
+    "Muscles of mastication."
+   ],
+   "tags": [
+    "attenuation reflex"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/07.jpg",
+     "lec": "Physiology of hearing",
+     "n": 7
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The attenuation reflex:",
+   "options": [
+    "Damps loud sounds by stiffening the ossicular chain",
+    "Amplifies soft sounds",
+    "Opens K⁺ channels in hair cells",
+    "Shifts the travelling wave to the apex"
+   ],
+   "answer": 0,
+   "why": "With loud sound the muscles contract, the chain stiffens and transmission is reduced.",
+   "notes": [
+    "",
+    "It does the opposite.",
+    "That is transduction.",
+    "That depends on frequency."
+   ],
+   "tags": [
+    "attenuation reflex"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/07.jpg",
+     "lec": "Physiology of hearing",
+     "n": 7
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The order of the ossicles from eardrum to oval window is:",
+   "options": [
+    "Malleus, incus, stapes",
+    "Stapes, incus, malleus",
+    "Incus, malleus, stapes",
+    "Malleus, stapes, incus"
+   ],
+   "answer": 0,
+   "why": "Malleus on the eardrum, incus in the middle, stapes in the oval window.",
+   "notes": [
+    "",
+    "Reversed.",
+    "Wrong order.",
+    "Wrong order."
+   ],
+   "tags": [
+    "ossicles"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/05.jpg",
+     "lec": "Physiology of hearing",
+     "n": 5
+    },
+    {
+     "src": "files/slides/physio-hearing/07.jpg",
+     "lec": "Physiology of hearing",
+     "n": 7
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Endolymph is found in:",
+   "options": [
+    "The scala media",
+    "The scala vestibuli",
+    "The scala tympani",
+    "The ear canal"
+   ],
+   "answer": 0,
+   "why": "The scala media contains K⁺-rich endolymph. The scala vestibuli and tympani contain perilymph.",
+   "notes": [
+    "",
+    "Perilymph.",
+    "Perilymph.",
+    "Air."
+   ],
+   "tags": [
+    "cochlea - fluids"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/08.jpg",
+     "lec": "Physiology of hearing",
+     "n": 8
+    },
+    {
+     "src": "files/slides/physio-hearing/09.jpg",
+     "lec": "Physiology of hearing",
+     "n": 9
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "What makes endolymph special?",
+   "options": [
+    "It is rich in K⁺",
+    "It is rich in Na⁺ like plasma",
+    "It contains air",
+    "It is identical to perilymph"
+   ],
+   "answer": 0,
+   "why": "Endolymph is rich in K⁺, which creates the endocochlear potential driving transduction.",
+   "notes": [
+    "",
+    "That describes perilymph better.",
+    "It is a fluid.",
+    "They differ: perilymph surrounds endolymph."
+   ],
+   "tags": [
+    "cochlea - fluids"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/08.jpg",
+     "lec": "Physiology of hearing",
+     "n": 8
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The endocochlear potential acts as:",
+   "options": [
+    "The battery that drives hair cell transduction",
+    "A reflex that damps loud sound",
+    "The pitch code",
+    "The pressure gain of the middle ear"
+   ],
+   "answer": 0,
+   "why": "The K⁺-rich endolymph creates the endocochlear potential, which drives K⁺ into hair cells when channels open.",
+   "notes": [
+    "",
+    "That is the attenuation reflex.",
+    "Pitch is coded by place.",
+    "That is impedance matching."
+   ],
+   "tags": [
+    "endocochlear potential"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/08.jpg",
+     "lec": "Physiology of hearing",
+     "n": 8
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The cochlea makes about how many turns?",
+   "options": [
+    "2½",
+    "1",
+    "4",
+    "7"
+   ],
+   "answer": 0,
+   "why": "A fluid-filled spiral of about 2½ turns.",
+   "notes": [
+    "",
+    "Too few.",
+    "Too many.",
+    "Too many."
+   ],
+   "tags": [
+    "cochlea"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/08.jpg",
+     "lec": "Physiology of hearing",
+     "n": 8
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The organ of Corti sits on:",
+   "options": [
+    "The basilar membrane",
+    "The tectorial membrane",
+    "The oval window",
+    "The tympanic membrane"
+   ],
+   "answer": 0,
+   "why": "Hair cell receptors sit on the basilar membrane. Their stereocilia touch the tectorial membrane above.",
+   "notes": [
+    "",
+    "Lies above the hair cells.",
+    "An opening of the inner ear.",
+    "The eardrum."
+   ],
+   "tags": [
+    "organ of Corti"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/08.jpg",
+     "lec": "Physiology of hearing",
+     "n": 8
+    },
+    {
+     "src": "files/slides/physio-hearing/09.jpg",
+     "lec": "Physiology of hearing",
+     "n": 9
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which hair cells carry most of the afferent signal?",
+   "options": [
+    "Inner hair cells, about 95%",
+    "Outer hair cells, about 95%",
+    "Both equally",
+    "Neither: the tectorial membrane does"
+   ],
+   "answer": 0,
+   "why": "One row of inner hair cells carries about 95% of the afferent signal. Three rows of outer hair cells amplify and sharpen.",
+   "notes": [
+    "",
+    "Outer hair cells amplify.",
+    "Not equal.",
+    "It is a membrane, not a receptor."
+   ],
+   "tags": [
+    "hair cells"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/10.jpg",
+     "lec": "Physiology of hearing",
+     "n": 10
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "How many rows of outer hair cells are there?",
+   "options": [
+    "Three",
+    "One",
+    "Five",
+    "Ten"
+   ],
+   "answer": 0,
+   "why": "Three rows of outer hair cells, one row of inner hair cells.",
+   "notes": [
+    "",
+    "That is the inner hair cells.",
+    "Too many.",
+    "Too many."
+   ],
+   "tags": [
+    "hair cells"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/10.jpg",
+     "lec": "Physiology of hearing",
+     "n": 10
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "When stereocilia bend toward the tallest ones, the first event is:",
+   "options": [
+    "K⁺ channels open",
+    "Glutamate is released",
+    "The eardrum vibrates",
+    "Ca²⁺ channels close"
+   ],
+   "answer": 0,
+   "why": "Bending opens mechanically gated K⁺ channels. K⁺ enters from the endolymph and depolarises the cell, then voltage-gated Ca²⁺ channels open and glutamate is released.",
+   "notes": [
+    "",
+    "Comes last.",
+    "Comes long before.",
+    "They open, after depolarisation."
+   ],
+   "tags": [
+    "transduction"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/11.jpg",
+     "lec": "Physiology of hearing",
+     "n": 11
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Hair cells release which transmitter onto the auditory nerve?",
+   "options": [
+    "Glutamate",
+    "Acetylcholine",
+    "GABA",
+    "Dopamine"
+   ],
+   "answer": 0,
+   "why": "Ca²⁺ entry triggers glutamate release onto the auditory nerve fibres.",
+   "notes": [
+    "",
+    "Not on the slide for hair cell output.",
+    "Inhibitory.",
+    "Not in the cochlea."
+   ],
+   "tags": [
+    "transduction"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/11.jpg",
+     "lec": "Physiology of hearing",
+     "n": 11
+    },
+    {
+     "src": "files/slides/physio-hearing/13.jpg",
+     "lec": "Physiology of hearing",
+     "n": 13
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Put together, transduction in a hair cell involves:",
+   "options": [
+    "Bending of stereocilia",
+    "Opening of K⁺ channels",
+    "Depolarisation",
+    "Voltage-gated Ca²⁺ entry",
+    "Hyperpolarisation causing glutamate release"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Bending opens K⁺ channels, K⁺ enters and depolarises, voltage-gated Ca²⁺ enters, glutamate is released.",
+   "notes": [
+    "Slide 11.",
+    "Slide 11.",
+    "Slide 11.",
+    "Slide 11.",
+    "Release follows depolarisation, not hyperpolarisation."
+   ],
+   "tags": [
+    "transduction"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/11.jpg",
+     "lec": "Physiology of hearing",
+     "n": 11
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "High-frequency sounds peak near:",
+   "options": [
+    "The base of the cochlea",
+    "The apex of the cochlea",
+    "The middle of the cochlea",
+    "The oval window membrane only"
+   ],
+   "answer": 0,
+   "why": "The base is stiff and responds to high frequencies, the apex is floppy and responds to low frequencies.",
+   "notes": [
+    "",
+    "Low frequencies.",
+    "Middle frequencies.",
+    "The base is near the oval window, but the peak is on the basilar membrane."
+   ],
+   "tags": [
+    "tonotopy"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/12.jpg",
+     "lec": "Physiology of hearing",
+     "n": 12
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "A patient loses hearing for low-pitched sounds only. Which part of the basilar membrane is most likely damaged?",
+   "options": [
+    "The apex",
+    "The base",
+    "The oval window",
+    "The ossicles"
+   ],
+   "answer": 0,
+   "why": "Low frequencies peak at the floppy apex.",
+   "notes": [
+    "",
+    "Base: high frequencies.",
+    "Not part of the basilar membrane.",
+    "Ossicle damage dampens all frequencies."
+   ],
+   "tags": [
+    "tonotopy"
+   ],
+   "level": "application",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/12.jpg",
+     "lec": "Physiology of hearing",
+     "n": 12
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The cochlea codes pitch mainly by:",
+   "options": [
+    "Where the travelling wave peaks",
+    "How many hair cells exist",
+    "The amplitude of the wave",
+    "Which ear hears it first"
+   ],
+   "answer": 0,
+   "why": "Place codes frequency: the travelling wave peaks at one place, then fades.",
+   "notes": [
+    "",
+    "Fixed by anatomy.",
+    "Codes loudness.",
+    "Helps localise, not pitch."
+   ],
+   "tags": [
+    "tonotopy"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/12.jpg",
+     "lec": "Physiology of hearing",
+     "n": 12
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "The first relay in the brainstem for auditory fibres is:",
+   "options": [
+    "The cochlear nuclei",
+    "The lateral geniculate body",
+    "The vestibular nuclei",
+    "The red nucleus"
+   ],
+   "answer": 0,
+   "why": "Cochlear nerve fibres end in the cochlear nuclei, then relays carry the signal to the auditory cortex.",
+   "notes": [
+    "",
+    "Visual relay.",
+    "Balance.",
+    "Motor."
+   ],
+   "tags": [
+    "central pathway"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/13.jpg",
+     "lec": "Physiology of hearing",
+     "n": 13
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Why does damage to one auditory cortex rarely cause deafness in one ear?",
+   "options": [
+    "Pathways are bilateral above the cochlear nuclei",
+    "There is only one auditory cortex",
+    "Each ear sends fibres only to the same side",
+    "Hearing needs no cortex"
+   ],
+   "answer": 0,
+   "why": "Above the cochlear nuclei the pathways are bilateral, so each cortex receives from both ears.",
+   "notes": [
+    "",
+    "There are two.",
+    "They cross and go to both sides.",
+    "The cortex recognises pitch."
+   ],
+   "tags": [
+    "central pathway"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/13.jpg",
+     "lec": "Physiology of hearing",
+     "n": 13
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Tonotopy in the auditory pathway is:",
+   "options": [
+    "Preserved at every relay up to the cortex",
+    "Lost at the cochlear nuclei",
+    "Only present in the cortex",
+    "Only present in the outer ear"
+   ],
+   "answer": 0,
+   "why": "Tonotopy is preserved at every relay. The cortex holds its own frequency map.",
+   "notes": [
+    "",
+    "It is kept.",
+    "It starts in the cochlea.",
+    "There is no tonotopy there."
+   ],
+   "tags": [
+    "central pathway"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/13.jpg",
+     "lec": "Physiology of hearing",
+     "n": 13
+    }
+   ],
+   "followUps": {}
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Pitch and loudness come from?",
+   "back": "Frequency and amplitude."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "What does each part of the ear do?",
+   "back": "Outer collects, middle amplifies, inner transduces."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Ear canal resonance?",
+   "back": "Boosts 1 to 4 kHz, the speech range."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Impedance matching?",
+   "back": "Ossicular lever plus large eardrum to small oval window: about 20 times pressure gain."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Attenuation reflex muscles?",
+   "back": "Tensor tympani and stapedius."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Fluids of the cochlea?",
+   "back": "Perilymph in the scala vestibuli and tympani. K⁺-rich endolymph in the scala media."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Endocochlear potential?",
+   "back": "Created by K⁺-rich endolymph, it drives transduction."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Inner vs outer hair cells?",
+   "back": "Inner: one row, 95% of afferent signal. Outer: three rows, amplify and sharpen."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Transduction steps?",
+   "back": "Bending, K⁺ channels open, depolarisation, Ca²⁺ entry, glutamate release."
+  },
+  {
+   "id": "x9",
+   "type": "text",
+   "front": "Tonotopy?",
+   "back": "Base stiff: high frequencies. Apex floppy: low frequencies."
+  },
+  {
+   "id": "x10",
+   "type": "text",
+   "front": "Central pathway?",
+   "back": "Spiral ganglion, CN VIII, cochlear nuclei, relays, auditory cortex. Bilateral above the cochlear nuclei."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 26,
+  "styleNote": "Physiology 2 papers use single-answer stems with 4 or 5 options, often short vignettes, plus choose-all items. Expect impedance matching, the attenuation reflex, endolymph and the endocochlear potential, hair cell roles, transduction and tonotopy."
+ }
+};
+SINA.lectures["physio-bioen-onsite"] = {
+ "id": "physio-bioen-onsite",
+ "subject": "physio",
+ "group": "Bioenergetics",
+ "title": "Bioenergetics 7: on-site revision (appetite and nutrients)",
+ "sourceFile": "Bioenergetics 7 (On site revision).pdf (Physiology, sub-module Bioenergetics, lecture 7, Prof. A.T. Dinh-Xuan, 2026-2027)",
+ "sourceUrl": "https://drive.google.com/file/d/1mxldRmvuO753P3gybjDMPhuvaL_kQA7l/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the revision slides.</strong> The first ten questions are the professor's own revision questions with his key. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Short-term and long-term appetite control",
+   "html": "<ul><li>Weight control relies on <strong>gut-brain peptides</strong>: chemical signals from the gut and fat to the brain.</li><li><strong>Short-term regulators</strong> act over minutes to hours: they start and end a meal.</li><li><strong>Long-term regulators</strong> govern intake and expenditure over weeks to years.</li></ul><table><tr><th>Signal</th><th>Source</th><th>Effect</th><th>Term</th></tr><tr><td>Ghrelin</td><td>Empty stomach (fundus)</td><td>Hunger, orexigenic. Also stimulates GH</td><td>Short</td></tr><tr><td>Peptide YY</td><td>Intestine</td><td>Satiety, anorexigenic</td><td>Short</td></tr><tr><td>CCK</td><td>Intestine</td><td>Satiety, anorexigenic</td><td>Short</td></tr><tr><td>GLP-1</td><td>Intestine</td><td>Satiety</td><td>Short</td></tr><tr><td>Leptin</td><td>Adipocytes</td><td>Satiety, anorexigenic</td><td>Long</td></tr><tr><td>Insulin</td><td>Pancreatic beta cells</td><td>Satiety, weaker than leptin</td><td>Long</td></tr></table>"
+  },
+  {
+   "id": "s1",
+   "title": "Leptin",
+   "html": "<ul><li>Secreted by <strong>adipocytes</strong>. Its level is <strong>proportional to fat stores</strong>, so it tells the brain how much fat we have. It is also an <strong>inflammatory adipokine</strong>.</li><li><strong>ob/ob mice</strong> lack leptin: no satiety, always hungry, obese. A boy with an <strong>Ob gene mutation</strong> and low leptin lost weight on <strong>recombinant leptin</strong>.</li><li>Ways leptin signalling fails: a gene mutation with low leptin, an <strong>abnormal receptor (Ob-R)</strong>, an <strong>abnormal transporter</strong> into the brain, or <strong>leptin resistance</strong> with <strong>hyperleptinaemia</strong>, the common form in obesity.</li><li>Insulin stimulates leptin secretion from fat, and leptin inhibits insulin synthesis and secretion from beta cells. In leptin-resistant overweight people this loop fails: leptin and insulin both rise, towards diabetes.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Ghrelin and the arcuate nucleus",
+   "html": "<ul><li><strong>Ghrelin</strong>: from the fundus of the <strong>empty stomach</strong>, produces <strong>hunger</strong>, stimulates <strong>growth hormone</strong> through the GHS-R receptor, and stops within an hour of eating.</li><li>In the <strong>arcuate nucleus</strong>, two neuron groups compete. <strong>NPY/AgRP neurons</strong> drive hunger (orexigenic). <strong>POMC/CART neurons</strong> drive satiety (anorexigenic) through <strong>α-MSH</strong> on <strong>melanocortin-3 and -4 receptors</strong> in the <strong>paraventricular nucleus</strong>.</li><li>NPY and AgRP are released by the same neurons. AgRP blocks the melanocortin receptors.</li><li>Ghrelin stimulates NPY/AgRP neurons. Leptin inhibits them and stimulates POMC neurons. PYY and GLP-1 reach the arcuate nucleus as satiety signals. The median eminence is where the blood-brain barrier is permeable.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Nutrients",
+   "html": "<ul><li><strong>Nutrient</strong>: any ingested chemical used for growth, repair or maintenance.</li><li><strong>Macronutrients</strong>, needed in large amounts: water, carbohydrates, lipids, proteins. <strong>Micronutrients</strong>, small amounts: vitamins and minerals. They must be in the daily diet and can be harmful in excess.</li><li><strong>Carbohydrates</strong>: major energy source, cell structure, backbone of nucleic acids, signalling. Sucrose, maltose and starch are digested. <strong>Cellulose</strong> is not, as humans lack the enzyme: it slows digestion, prevents constipation and fills the stomach.</li><li><strong>Lipids</strong>: fats are only one subgroup, the <strong>triglycerides</strong> (glycerol plus 3 fatty acids). Others: waxes, sterols, fat-soluble vitamins A, D, E and K, phospholipids.</li><li>Average body fat: <strong>15% in men, 25% in women</strong>. A well-nourished adult meets <strong>80 to 90%</strong> of resting energy needs from fat. Fat is better for storage: it is <strong>hydrophobic</strong> and compact, and gives <strong>9 kcal/g</strong> against 4 kcal/g for carbohydrates.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "Cellular respiration",
+   "html": "<ul><li>Glucose + O₂ to CO₂ + H₂O + ATP, in four steps: <strong>glycolysis</strong>, formation of <strong>acetyl-CoA</strong>, the <strong>Krebs cycle</strong>, the <strong>electron transport chain</strong>.</li><li><strong>Glycolysis</strong> happens in the <strong>cytoplasm</strong>. The <strong>Krebs cycle</strong> in the <strong>mitochondrial matrix</strong>. The electron transport chain in the <strong>inner mitochondrial membrane</strong>.</li><li>Aerobic respiration: pyruvic acid enters the mitochondria, matrix reactions then membrane reactions, <strong>oxygen is the final electron acceptor</strong>, and <strong>most ATP is made in the mitochondria</strong>.</li><li>Glycogenesis is storage, not a step of respiration.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Short term: ghrelin (hunger), PYY, CCK, GLP-1 (satiety). Long term: leptin, insulin.",
+  "Leptin from adipocytes, proportional to fat. Obesity usually means leptin resistance with high leptin.",
+  "Ghrelin from the empty stomach: hunger and GH.",
+  "Arcuate nucleus: NPY/AgRP hunger, POMC/α-MSH satiety via MC3/MC4 receptors in the PVN.",
+  "Macronutrients: water, carbohydrates, lipids, proteins. Micronutrients: vitamins, minerals.",
+  "Cellulose is not digested.",
+  "Glycolysis in cytoplasm, Krebs in matrix, ETC in inner membrane. O₂ is the final electron acceptor.",
+  "Body fat 15% men, 25% women. Fat gives 9 kcal/g, carbohydrate 4."
+ ],
+ "mcqs": [
+  {
+   "q": "Macronutrients include:",
+   "options": [
+    "Carbohydrates",
+    "Carbon dioxide",
+    "Proteins",
+    "Vitamins"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "Revision question 1. Macronutrients are needed in large amounts: water, carbohydrates, lipids and proteins.",
+   "notes": [
+    "Correct.",
+    "A waste product, not a nutrient.",
+    "Correct.",
+    "Micronutrients."
+   ],
+   "tags": [
+    "nutrients - macronutrients"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/36.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 36
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/38.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 38
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/40.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 40
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Micronutrients include:",
+   "options": [
+    "Vitamins",
+    "Carbohydrates",
+    "Minerals",
+    "Fats"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "why": "Revision question 2. Micronutrients are vitamins and minerals.",
+   "notes": [
+    "Correct.",
+    "Macronutrient.",
+    "Correct.",
+    "Macronutrient."
+   ],
+   "tags": [
+    "nutrients - micronutrients"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/38.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 38
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/41.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 41
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/42.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 42
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Micronutrients:",
+   "options": [
+    "Must be present in the daily diet but only in small amounts",
+    "Include water",
+    "Are micromolecules",
+    "Can be harmful if ingested in large quantities"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "Revision question 3. Small daily amounts, harmful in excess. Water is a macronutrient, and 'micro' refers to the amount needed, not the size of the molecule.",
+   "notes": [
+    "",
+    "Water is a macronutrient.",
+    "'Micro' refers to the small amount needed each day, not to the size of the molecule. The corrected revision slide marks this false.",
+    ""
+   ],
+   "tags": [
+    "nutrients - micronutrients"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/43.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 43
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/44.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 44
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Carbohydrates are needed as:",
+   "options": [
+    "The major source of energy",
+    "The major source of vitamin D",
+    "Cellular structural components",
+    "Backbone of nucleic acid"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Revision question 4. Carbohydrates give energy, structure, the sugar backbone of nucleic acids, and signalling.",
+   "notes": [
+    "Correct.",
+    "Vitamin D is a lipid made in the skin.",
+    "Correct.",
+    "Correct: ribose and deoxyribose."
+   ],
+   "tags": [
+    "carbohydrates - roles"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/45.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 45
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/46.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 46
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/47.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 47
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Glucose-containing carbohydrates that humans can digest:",
+   "options": [
+    "Sucrose",
+    "Maltose",
+    "Cellulose",
+    "Starch"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Revision question 5. Humans lack the enzyme for cellulose, so it stays as fibre.",
+   "notes": [
+    "Correct.",
+    "Correct.",
+    "Not digested.",
+    "Correct."
+   ],
+   "tags": [
+    "carbohydrates - digestion"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/48.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 48
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/51.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 51
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/52.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 52
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Cellular respiration includes:",
+   "options": [
+    "Glycolysis",
+    "Krebs cycle",
+    "Glycogenesis",
+    "Mitochondrial electron transport chain"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "why": "Revision question 6. Four steps: glycolysis, acetyl-CoA formation, Krebs cycle, electron transport chain. Glycogenesis makes glycogen.",
+   "notes": [
+    "Correct.",
+    "Correct.",
+    "Storage, not respiration.",
+    "Correct."
+   ],
+   "tags": [
+    "respiration - steps"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/53.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 53
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/54.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 54
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/55.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 55
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "During aerobic respiration:",
+   "options": [
+    "Pyruvic acid enters the mitochondria and is oxidised to give ATP",
+    "It occurs in two steps, matrix and membrane reactions",
+    "Oxygen is the final electron acceptor",
+    "Most ATP is generated outside the mitochondria"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Revision question 7. Most ATP is made in the mitochondria.",
+   "notes": [
+    "Correct.",
+    "Correct.",
+    "Correct.",
+    "Most ATP is made inside."
+   ],
+   "tags": [
+    "respiration - aerobic"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/56.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 56
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/58.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 58
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/60.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 60
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Steps of ATP formation that take place in mitochondria:",
+   "options": [
+    "Krebs cycle",
+    "Glycolysis",
+    "Production of pyruvic acid",
+    "Electron transport chain"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "why": "Revision question 8. Glycolysis, which produces pyruvic acid, happens in the cytoplasm.",
+   "notes": [
+    "Correct: matrix.",
+    "Cytoplasm.",
+    "End product of glycolysis, in the cytoplasm.",
+    "Correct: inner membrane."
+   ],
+   "tags": [
+    "respiration - location"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/59.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 59
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/61.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 61
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/63.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 63
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Lipids are made of various types of molecules, including:",
+   "options": [
+    "Fatty acids",
+    "Glycerol",
+    "Triglycerides",
+    "Cholesterol"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "why": "Revision question 9, with the professor's key. Glycerol is water-soluble and is not itself a lipid, though it forms the backbone of triglycerides.",
+   "notes": [
+    "Correct.",
+    "Marked wrong in the professor's key: glycerol is water-soluble.",
+    "Correct.",
+    "Correct: a sterol."
+   ],
+   "tags": [
+    "lipids - composition"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/64.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 64
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/66.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 66
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/67.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 67
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "About lipids:",
+   "options": [
+    "Fat accounts for 25% of body weight in men and 15% in women",
+    "A well-nourished adult meets 80 to 90% of resting energy needs from fat",
+    "Fat is superior to carbohydrates for energy storage",
+    "Fat is hydrophilic, so it absorbs water and takes more space than carbohydrates"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "why": "Revision question 10. Men about 15% and women about 25% body fat. Fat is hydrophobic and compact, with 9 kcal/g.",
+   "notes": [
+    "Reversed: men 15%, women 25%.",
+    "Correct.",
+    "Correct.",
+    "Carbohydrates are the hydrophilic ones."
+   ],
+   "tags": [
+    "lipids - energy"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/68.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 68
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/69.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 69
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/70.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 70
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which is a long-term regulator of appetite?",
+   "options": [
+    "Leptin",
+    "Ghrelin",
+    "Peptide YY",
+    "Cholecystokinin"
+   ],
+   "answer": 0,
+   "why": "Leptin and insulin act over weeks to years. Ghrelin, PYY and CCK act over minutes to hours.",
+   "notes": [
+    "",
+    "Short term.",
+    "Short term.",
+    "Short term."
+   ],
+   "tags": [
+    "appetite - short vs long"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/21.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 21
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/31.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 31
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/32.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 32
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which hormone causes hunger?",
+   "options": [
+    "Ghrelin",
+    "Leptin",
+    "Peptide YY",
+    "GLP-1"
+   ],
+   "answer": 0,
+   "why": "Ghrelin is orexigenic. The others promote satiety.",
+   "notes": [
+    "",
+    "Satiety.",
+    "Satiety.",
+    "Satiety."
+   ],
+   "tags": [
+    "appetite - ghrelin"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/18.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 18
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/21.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 21
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Ghrelin secretion stops:",
+   "options": [
+    "Within an hour of eating",
+    "After a week of eating",
+    "Only during sleep",
+    "When fat stores rise"
+   ],
+   "answer": 0,
+   "why": "Ghrelin comes from the empty stomach and stops within an hour of eating.",
+   "notes": [
+    "",
+    "Ghrelin secretion ceases within an hour of eating, not after a week.",
+    "The lecture ties ghrelin to the empty stomach and to meals, not to sleep. It stops within an hour of eating.",
+    "That describes leptin rising."
+   ],
+   "tags": [
+    "ghrelin"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/18.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 18
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Besides hunger, ghrelin stimulates secretion of:",
+   "options": [
+    "Growth hormone",
+    "Insulin",
+    "Leptin",
+    "Cortisol"
+   ],
+   "answer": 0,
+   "why": "Ghrelin acts on the growth hormone secretagogue receptor, GHS-R, and stimulates GH.",
+   "notes": [
+    "",
+    "Not on the slide.",
+    "Leptin comes from fat.",
+    "Not on the slide."
+   ],
+   "tags": [
+    "ghrelin - GH"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/17.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 17
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/18.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 18
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/19.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 19
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Leptin is secreted by:",
+   "options": [
+    "Adipocytes",
+    "Parietal cells",
+    "Beta cells",
+    "Neurons of the arcuate nucleus"
+   ],
+   "answer": 0,
+   "why": "Leptin comes from adipocytes, in proportion to fat stores.",
+   "notes": [
+    "",
+    "The lecture places ghrelin there.",
+    "Insulin.",
+    "Its target, not its source."
+   ],
+   "tags": [
+    "leptin - source"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/08.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 8
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Most obese people have high blood leptin. Why are they still hungry?",
+   "options": [
+    "Leptin resistance",
+    "Lack of leptin",
+    "Too much ghrelin only",
+    "Too little adipose tissue"
+   ],
+   "answer": 0,
+   "why": "Common obesity is leptin resistance with hyperleptinaemia: the brain does not respond to high leptin.",
+   "notes": [
+    "",
+    "Rare, as in the Ob mutation.",
+    "Not the explanation on the slides.",
+    "They have more."
+   ],
+   "tags": [
+    "leptin - obesity"
+   ],
+   "level": "application",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/14.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 14
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/35.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 35
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which patient would improve with recombinant leptin?",
+   "options": [
+    "A child with an Ob gene mutation and low leptin",
+    "An obese adult with high leptin",
+    "A patient with an abnormal leptin receptor",
+    "A patient with a defective leptin transporter"
+   ],
+   "answer": 0,
+   "why": "Only a true lack of leptin responds to replacement, as in the boy on the slide.",
+   "notes": [
+    "",
+    "Resistant, more leptin won't help.",
+    "The receptor cannot respond.",
+    "Leptin cannot reach the brain."
+   ],
+   "tags": [
+    "leptin - ob/ob"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/10.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 10
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/11.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 11
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/12.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 12
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/13.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 13
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which neurons of the arcuate nucleus drive hunger?",
+   "options": [
+    "NPY/AgRP neurons",
+    "POMC neurons",
+    "CART neurons",
+    "α-MSH neurons"
+   ],
+   "answer": 0,
+   "why": "NPY and AgRP are released by the same orexigenic neurons.",
+   "notes": [
+    "",
+    "Satiety.",
+    "Satiety.",
+    "α-MSH is a POMC product, satiety."
+   ],
+   "tags": [
+    "arcuate - orexigenic"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/26.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 26
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/28.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 28
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "α-MSH produces satiety by acting on:",
+   "options": [
+    "Melanocortin-3 and -4 receptors in the paraventricular nucleus",
+    "GHS-R in the stomach",
+    "Leptin receptors in fat",
+    "Insulin receptors in muscle"
+   ],
+   "answer": 0,
+   "why": "POMC neurons release α-MSH onto MC3R and MC4R in the paraventricular nucleus. AgRP blocks these receptors.",
+   "notes": [
+    "",
+    "Ghrelin receptor.",
+    "Not α-MSH's target.",
+    "Not α-MSH's target."
+   ],
+   "tags": [
+    "arcuate - receptors"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/26.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 26
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/28.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 28
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Which pair are both satiety signals from the intestine?",
+   "options": [
+    "Peptide YY and CCK",
+    "Ghrelin and PYY",
+    "Ghrelin and NPY",
+    "Leptin and ghrelin"
+   ],
+   "answer": 0,
+   "why": "PYY and CCK are short-term anorexigenic signals.",
+   "notes": [
+    "",
+    "Ghrelin causes hunger.",
+    "Both hunger.",
+    "Leptin comes from fat, ghrelin causes hunger."
+   ],
+   "tags": [
+    "appetite - satiety"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/21.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 21
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/22.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 22
+    },
+    {
+     "src": "files/slides/physio-bioen-onsite/23.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 23
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "In healthy people, leptin and insulin:",
+   "options": [
+    "Insulin stimulates leptin, and leptin inhibits insulin",
+    "Both stimulate each other",
+    "Both inhibit each other",
+    "Are unrelated"
+   ],
+   "answer": 0,
+   "why": "Insulin stimulates leptin secretion from fat, and leptin inhibits insulin synthesis and secretion. This loop fails in leptin resistance.",
+   "notes": [
+    "",
+    "Leptin inhibits insulin.",
+    "Insulin stimulates leptin.",
+    "They form a loop."
+   ],
+   "tags": [
+    "leptin - insulin"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/34.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 34
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "How many kcal per gram does fat give?",
+   "options": [
+    "9",
+    "4",
+    "7",
+    "2"
+   ],
+   "answer": 0,
+   "why": "Fat gives 9 kcal/g, carbohydrates 4 kcal/g.",
+   "notes": [
+    "",
+    "Carbohydrate.",
+    "Alcohol, not on the slide.",
+    "Too low."
+   ],
+   "tags": [
+    "lipids - energy"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/69.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 69
+    }
+   ],
+   "followUps": {}
+  },
+  {
+   "q": "Where is the electron transport chain?",
+   "options": [
+    "Inner mitochondrial membrane",
+    "Mitochondrial matrix",
+    "Cytoplasm",
+    "Outer cell membrane"
+   ],
+   "answer": 0,
+   "why": "The cytochromes of the electron transport chain are embedded in the inner mitochondrial membrane.",
+   "notes": [
+    "",
+    "The matrix holds the Krebs cycle. The electron transport chain sits in the inner mitochondrial membrane.",
+    "The cytoplasm is where glycolysis takes place.",
+    "The slide places the cytochromes of the electron transport chain in the inner mitochondrial membrane, not in the cell membrane."
+   ],
+   "tags": [
+    "respiration - location"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio-bioen-onsite/59.jpg",
+     "lec": "Bioenergetics 7",
+     "n": 59
+    }
+   ],
+   "followUps": {}
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Short-term appetite regulators?",
+   "back": "Ghrelin (hunger), PYY, CCK and GLP-1 (satiety)."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Long-term appetite regulators?",
+   "back": "Leptin and insulin."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Leptin?",
+   "back": "From adipocytes, proportional to fat. Satiety. Obesity: leptin resistance with high leptin."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Ghrelin?",
+   "back": "Empty stomach. Hunger, stimulates GH. Stops within an hour of eating."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Arcuate nucleus neurons?",
+   "back": "NPY/AgRP: hunger. POMC/CART: satiety via α-MSH on MC3/MC4 receptors in the PVN."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Leptin and insulin loop?",
+   "back": "Insulin stimulates leptin. Leptin inhibits insulin."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Macro vs micronutrients?",
+   "back": "Macro: water, carbohydrates, lipids, proteins. Micro: vitamins, minerals."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Which carbohydrate can't humans digest?",
+   "back": "Cellulose."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Where are the steps of respiration?",
+   "back": "Glycolysis: cytoplasm. Krebs: matrix. ETC: inner membrane."
+  },
+  {
+   "id": "x9",
+   "type": "text",
+   "front": "Body fat and energy of fat?",
+   "back": "Men 15%, women 25%. 9 kcal/g against 4 for carbohydrate."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 23,
+  "styleNote": "Dinh-Xuan style: a short stem and four statements, choose all that are right, as in the ten revision questions. Expect short against long-term appetite regulators, leptin and its failures, the arcuate nucleus, macro and micronutrients, digestible carbohydrates, where each step of respiration happens, and the energy values of fat."
  }
 };

@@ -3333,8 +3333,8 @@ SINA.lectures["bacterio1-pneumoniae"] = {
       "Nasopharyngeal carriage",
       "(asymptomatic)"
      ],
-     "lx": 380.0,
-     "ly": 58.0
+     "lx": 380,
+     "ly": 58
     },
     "loc": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#cfe3f2\" x=\"15\" y=\"160\" width=\"235\" height=\"60\" rx=\"10\"/>",
@@ -3343,7 +3343,7 @@ SINA.lectures["bacterio1-pneumoniae"] = {
       "sinusitis, pneumonia"
      ],
      "lx": 132.5,
-     "ly": 188.0
+     "ly": 188
     },
     "inv": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#d7edd2\" x=\"270\" y=\"160\" width=\"220\" height=\"60\" rx=\"10\"/>",
@@ -3351,8 +3351,8 @@ SINA.lectures["bacterio1-pneumoniae"] = {
       "Bloodstream: bacteraemia,",
       "sepsis"
      ],
-     "lx": 380.0,
-     "ly": 188.0
+     "lx": 380,
+     "ly": 188
     },
     "men": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#f2e2a8\" x=\"510\" y=\"160\" width=\"235\" height=\"60\" rx=\"10\"/>",
@@ -3361,7 +3361,7 @@ SINA.lectures["bacterio1-pneumoniae"] = {
       "(CSF invasion)"
      ],
      "lx": 627.5,
-     "ly": 188.0
+     "ly": 188
     },
     "vf": {
      "shape": "<rect class=\"sh\" stroke=\"#8a8a8a\" fill=\"#e3d5f0\" x=\"120\" y=\"290\" width=\"520\" height=\"60\" rx=\"10\"/>",
@@ -3369,16 +3369,16 @@ SINA.lectures["bacterio1-pneumoniae"] = {
       "Capsule (anti-C3b), pneumolysin, autolysin,",
       "IgA protease, neuraminidase, PspA/PspC"
      ],
-     "lx": 380.0,
-     "ly": 318.0
+     "lx": 380,
+     "ly": 318
     }
    },
    "arrows": {
     "np": [
      {
       "t": [
-       270.0,
-       38.0
+       270,
+       38
       ],
       "d": [
        -70,
@@ -3390,8 +3390,8 @@ SINA.lectures["bacterio1-pneumoniae"] = {
     "loc": [
      {
       "t": [
-       15.0,
-       168.0
+       15,
+       168
       ],
       "d": [
        -70,
@@ -3403,8 +3403,8 @@ SINA.lectures["bacterio1-pneumoniae"] = {
     "inv": [
      {
       "t": [
-       270.0,
-       168.0
+       270,
+       168
       ],
       "d": [
        -70,
@@ -3416,8 +3416,8 @@ SINA.lectures["bacterio1-pneumoniae"] = {
     "men": [
      {
       "t": [
-       510.0,
-       168.0
+       510,
+       168
       ],
       "d": [
        -70,
@@ -3429,8 +3429,8 @@ SINA.lectures["bacterio1-pneumoniae"] = {
     "vf": [
      {
       "t": [
-       120.0,
-       298.0
+       120,
+       298
       ],
       "d": [
        -70,
@@ -3508,11 +3508,6 @@ SINA.lectures["bacterio1-pneumoniae"] = {
    "answer": 1,
    "why": "LytA.",
    "slides": [
-    {
-     "src": "files/slides/bacterio1-pneumoniae/09.jpg",
-     "lec": "Streptococcus pneumoniae",
-     "n": 9
-    },
     {
      "src": "files/slides/bacterio1-pneumoniae/16.jpg",
      "lec": "Streptococcus pneumoniae",

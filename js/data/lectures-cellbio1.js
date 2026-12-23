@@ -8297,3 +8297,4384 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
   "styleNote": "Cell biology exam, January 2023: short stems ending in a colon ('The nucleolus is the site of :', 'The internal pathway of apoptosis involves :'), five options, choose all with one to three right; wrong options move a regulator to the wrong phase or checkpoint (cyclin A/CDK2 or B/CDK1 for G1, a checkpoint between S and G2), give the nucleolus a job of the granules or Cajal bodies, or put an external-pathway element in the internal pathway. Asked here: cyclin D partners, p53 and pRb checkpoints, the nucleolus and apoptosis pathways."
  }
 };
+SINA.lectures["cellbio1-organelles"] = {
+ "id": "cellbio1-organelles",
+ "subject": "cellbio1",
+ "group": "Cell biology",
+ "title": "Cell organelles: endomembrane system, peroxisomes and mitochondria",
+ "sourceFile": "Chap3-2 Cell Organelles (Cell Biology, Pr. Aboussaouira)",
+ "sourceUrl": "https://drive.google.com/file/d/1Jgb7JpOf1WhiYSMt8RQvoJxN2MjJSpzW/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Three groups of organelles",
+   "html": "<ul><li><strong>Endomembrane system</strong> (ER, Golgi, vesicles): synthesis, maturation, packaging and secretion of proteins and lipids. Secretion route: <strong>ER → Golgi → vesicles → plasma membrane</strong> (exocytosis).</li><li><strong>Mitochondria</strong>: ATP production, cell respiration.</li><li><strong>Peroxisomes</strong>: cell purification (H₂O₂).</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Endoplasmic reticulum and ribosomes",
+   "html": "<ul><li>A network of membranes and cavities (cisternae). <strong>RER</strong>: flattened cisternae with ribosomes. <strong>SER</strong>: tubular, no ribosomes.</li><li><strong>Ribosomes</strong>: no membrane, made of RNA and proteins. Found free in cytoplasm, in mitochondria, on the RER and nuclear membrane. They translate mRNA.</li><li>ER roles: protein synthesis and transfer, <strong>N-glycosylation</strong>, <strong>detoxification</strong> of xenobiotics.</li><li><strong>Protein entry into the RER</strong>: synthesis starts with a <strong>signal peptide</strong>. The <strong>SRP</strong> (signal recognition particle) binds it and pauses translation, then brings the ribosome to the <strong>SRP receptor</strong>. A <strong>translocon</strong> channel opens, SRP is released, synthesis resumes into the lumen until the stop codon. The signal peptide is cleaved and the protein goes on to the Golgi.</li><li><strong>Detoxification</strong> in the SER of <strong>liver and kidney</strong> cells: (1) <strong>hydroxylation</strong> of the xenobiotic, (2) <strong>conjugation with glucuronate</strong>, then excretion in urine or bile. MDR pumps can expel xenobiotics.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Golgi, lysosomes and endosomes",
+   "html": "<ul><li>The <strong>Golgi apparatus</strong> forms from ER vesicles. About <strong>20 dictyosomes</strong> per cell, near the nucleus. Each has <strong>4 to 6 cisternae</strong>. <strong>Cis face</strong>: convex, towards the ER. <strong>Trans face</strong>: concave, towards the plasma membrane.</li><li>Golgi functions: receives proteins from the RER and lipids from the SER, <strong>matures</strong> them (O-glycosylation), <strong>packages</strong> them into vesicles by budding, and <strong>secretes</strong> them by exocytosis.</li><li><strong>Lysosomes</strong>: Golgi vesicles with about <strong>40 acid hydrolases</strong> (nucleases, lipases, proteases, glycosidases), <strong>pH 3 to 5</strong> kept by an H⁺ pump. The cell's stomach.</li><li>Lysosome functions: <strong>heterophagy</strong> (outside material, germs) and <strong>autophagy</strong> (old molecules and organelles). Products are sorted to the cytosol, the membrane (waste), the Golgi or the ER.</li><li><strong>Endosomes</strong>: endocytic vesicles fuse into an <strong>early endosome</strong>, receive autophagic material to become a <strong>late endosome</strong>, which fuses with a lysosome.</li><li>Lysosomal diseases come from missing hydrolases, so substrate builds up. <strong>Gaucher disease</strong>: lack of <strong>glucocerebrosidase</strong>, glucosylceramide accumulates in macrophages (crumpled paper look). Tay-Sachs is another lysosomal disease.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Peroxisomes and antioxidants",
+   "html": "<ul><li>Round vesicles with a single membrane holding <strong>oxidases and catalase</strong>. Catalase crystallises, giving a crystalline core. Peroxisomes can be round or tubular.</li><li>Cell purification in two steps: <strong>oxidases</strong> oxidise substrates (amino acids, fatty acids, uric acid): RH₂ + O₂ → R + H₂O₂. Then <strong>catalase</strong> removes H₂O₂: R'H₂ + H₂O₂ → R' + 2H₂O, using antioxidants.</li><li>Without antioxidants, H₂O₂ forms the <strong>free radical OH·</strong>, which damages DNA, proteins, lipids and sugars. Free radicals come from UV, pollution, smoking, radiation, inflammation and metabolism, and are linked to cancer, ageing, atherosclerosis, diabetes, cataract and neurodegeneration.</li><li>Peroxisomal disorders: <strong>Zellweger syndrome</strong> (cerebro-hepato-renal: dysmorphic face, hypotonia, seizures, death around 6 months), <strong>X-linked adrenoleukodystrophy</strong> (VLCFA build-up, ABCD1 gene), <strong>Refsum disease</strong>, <strong>rhizomelic chondrodysplasia punctata</strong>.</li><li><strong>Peroxisome proliferators</strong> (some lipid-lowering drugs such as fibrates, aspirin, herbicides, solvents) increase peroxisome number and size up to 60 times in liver, kidney and heart. Long use can cause liver cancer.</li><li>Antioxidant systems: catalase, glutathione peroxidase, superoxide dismutase (Cu/Zn in cytosol, Mn in mitochondria), and dietary vitamins C and E, carotenoids. <strong>Glutathione</strong>, made from <strong>glutamate, glycine and cysteine</strong>, is the main endogenous antioxidant.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "Mitochondria",
+   "html": "<ul><li><strong>Outer membrane</strong>: permeable, about 40% lipid and 60% protein, like the plasma membrane. <strong>Inner membrane</strong>: poorly permeable, 20% lipid and <strong>80% protein</strong> (respiratory chain and <strong>ATP synthase</strong>), folded into cristae.</li><li><strong>ATP synthase (ATPosome)</strong>: base, stem and head with ATP synthetase. Intermembrane space holds <strong>adenylate kinase</strong>: AMP + ATP → 2 ADP.</li><li><strong>Matrix</strong>: small ribosomes, enzymes, and <strong>circular mitochondrial DNA</strong> of about 16,000 bp, 5 to 10 copies per mitochondrion, <strong>inherited from the mother</strong>, coding for some respiratory chain proteins.</li><li>Functions: <strong>energy production</strong>, <strong>apoptosis</strong>, intracellular <strong>Ca²⁺ regulation</strong>, <strong>fatty acid oxidation</strong>, <strong>steroid synthesis</strong>.</li><li>Cell respiration in 4 phases: (1) breakdown of nutrients to <strong>acetyl-CoA</strong>, (2) <strong>Krebs cycle</strong> extracts electrons, (3) the <strong>respiratory chain</strong> pumps H⁺ into the intermembrane space, (4) <strong>oxidative phosphorylation</strong>: H⁺ flow back through ATP synthase, which turns like a turbine: ADP + Pi → ATP.</li><li>Organelle diseases: Golgi (Alzheimer's, CDG), ER (cystic fibrosis), nuclear envelope (progeria), lysosomes (Tay-Sachs), mitochondria (cardiomyopathy, diabetes with deafness), plasma membrane (familial hypercholesterolaemia).</li></ul>"
+  }
+ ],
+ "exam": [
+  "Endomembrane: ER, Golgi, vesicles. ER → Golgi → membrane.",
+  "SRP binds signal peptide, translocon.",
+  "SER detox in liver and kidney: hydroxylation then glucuronide conjugation.",
+  "Golgi: cis convex to ER, trans concave to membrane.",
+  "Lysosome pH 3-5, 40 hydrolases. Gaucher: glucocerebrosidase.",
+  "Peroxisome: oxidases make H₂O₂, catalase removes it.",
+  "Zellweger, X-ALD, Refsum: peroxisomal.",
+  "Glutathione: Glu, Gly, Cys.",
+  "Inner mito membrane 80% protein. mtDNA maternal, circular.",
+  "Respiration: acetyl-CoA, Krebs, chain, ATP synthase."
+ ],
+ "mcqs": [
+  {
+   "q": "The endomembrane system includes:",
+   "options": [
+    "ER, Golgi apparatus and vesicles",
+    "Mitochondria and peroxisomes",
+    "Ribosomes and centrioles",
+    "Nucleus and nucleolus"
+   ],
+   "why": "Synthesis, maturation, packaging, secretion.",
+   "tags": [
+    "groups"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-organelles/02.jpg",
+     "lec": "Cell organelles",
+     "n": 2
+    },
+    {
+     "src": "files/slides/cellbio1-organelles/04.jpg",
+     "lec": "Cell organelles",
+     "n": 4
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Separate groups.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Rough ER differs from smooth ER by having:",
+   "options": [
+    "Ribosomes on flattened cisternae",
+    "Tubular cisternae without ribosomes",
+    "No membrane",
+    "DNA"
+   ],
+   "why": "SER is tubular without ribosomes.",
+   "tags": [
+    "ER"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-organelles/05.jpg",
+     "lec": "Cell organelles",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "SER.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Ribosomes are:",
+   "options": [
+    "Organelles without a membrane, made of RNA and proteins",
+    "Membrane vesicles with enzymes",
+    "Parts of the Golgi",
+    "Made only in mitochondria"
+   ],
+   "why": "They translate mRNA.",
+   "tags": [
+    "ribosomes"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-organelles/06.jpg",
+     "lec": "Cell organelles",
+     "n": 6
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Lysosomes.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The signal recognition particle:",
+   "options": [
+    "Binds the signal peptide and brings the ribosome to the ER",
+    "Cleaves the signal peptide",
+    "Glycosylates proteins",
+    "Forms the Golgi"
+   ],
+   "why": "It pauses translation until docking at the SRP receptor.",
+   "tags": [
+    "SRP"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-organelles/09.jpg",
+     "lec": "Cell organelles",
+     "n": 9
+    },
+    {
+     "src": "files/slides/cellbio1-organelles/10.jpg",
+     "lec": "Cell organelles",
+     "n": 10
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Signal peptidase.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Proteins enter the RER lumen through:",
+   "options": [
+    "The translocon channel",
+    "Nuclear pores",
+    "Gap junctions",
+    "Porins"
+   ],
+   "why": "Opened after docking.",
+   "tags": [
+    "translocon"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-organelles/09.jpg",
+     "lec": "Cell organelles",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Nucleus.",
+    "Between cells.",
+    "Outer mitochondrial membrane."
+   ]
+  },
+  {
+   "q": "N-glycosylation of proteins begins in the:",
+   "options": [
+    "RER",
+    "Lysosome",
+    "Mitochondrion",
+    "Peroxisome"
+   ],
+   "why": "O-glycosylation happens in the Golgi.",
+   "tags": [
+    "glycosylation"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-organelles/07.jpg",
+     "lec": "Cell organelles",
+     "n": 7
+    },
+    {
+     "src": "files/slides/cellbio1-organelles/11.jpg",
+     "lec": "Cell organelles",
+     "n": 11
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Detoxification of xenobiotics takes place in the:",
+   "options": [
+    "SER of liver and kidney cells",
+    "RER of muscle cells",
+    "Lysosomes of neurons",
+    "Nucleus"
+   ],
+   "why": "Hydroxylation then glucuronide conjugation.",
+   "tags": [
+    "detox"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-organelles/12.jpg",
+     "lec": "Cell organelles",
+     "n": 12
+    },
+    {
+     "src": "files/slides/cellbio1-organelles/13.jpg",
+     "lec": "Cell organelles",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The second step of xenobiotic detoxification is:",
+   "options": [
+    "Conjugation with glucuronate",
+    "Hydroxylation",
+    "Oxidation by catalase",
+    "Phagocytosis"
+   ],
+   "why": "Then excretion in urine or bile.",
+   "tags": [
+    "detox"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-organelles/12.jpg",
+     "lec": "Cell organelles",
+     "n": 12
+    },
+    {
+     "src": "files/slides/cellbio1-organelles/13.jpg",
+     "lec": "Cell organelles",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "First step.",
+    "Peroxisome.",
+    "No."
+   ]
+  },
+  {
+   "q": "The cis face of the Golgi:",
+   "options": [
+    "Is convex and faces the ER",
+    "Is concave and faces the plasma membrane",
+    "Faces the nucleus only",
+    "Releases lysosomes only"
+   ],
+   "why": "The trans face is concave, towards the membrane.",
+   "tags": [
+    "Golgi"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-organelles/15.jpg",
+     "lec": "Cell organelles",
+     "n": 15
+    },
+    {
+     "src": "files/slides/cellbio1-organelles/16.jpg",
+     "lec": "Cell organelles",
+     "n": 16
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Trans face.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "A dictyosome contains about:",
+   "options": [
+    "4 to 6 cisternae",
+    "20 cisternae",
+    "1 cisterna",
+    "100 cisternae"
+   ],
+   "why": "About 20 dictyosomes per cell.",
+   "tags": [
+    "Golgi"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-organelles/15.jpg",
+     "lec": "Cell organelles",
+     "n": 15
+    },
+    {
+     "src": "files/slides/cellbio1-organelles/16.jpg",
+     "lec": "Cell organelles",
+     "n": 16
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Number of dictyosomes.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The pH inside lysosomes is about:",
+   "options": [
+    "3 to 5",
+    "7.4",
+    "8 to 9",
+    "1"
+   ],
+   "why": "Kept by an H⁺ pump.",
+   "tags": [
+    "lysosome"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-organelles/18.jpg",
+     "lec": "Cell organelles",
+     "n": 18
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Cytosol.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Digestion of a cell's own old organelles by lysosomes is:",
+   "options": [
+    "Autophagy",
+    "Heterophagy",
+    "Exocytosis",
+    "Pinocytosis"
+   ],
+   "why": "Heterophagy digests outside material.",
+   "tags": [
+    "lysosome"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-organelles/19.jpg",
+     "lec": "Cell organelles",
+     "n": 19
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Outside material.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "A late endosome forms when:",
+   "options": [
+    "Autophagic material joins an early endosome",
+    "A lysosome divides",
+    "The Golgi buds",
+    "Mitochondria fuse"
+   ],
+   "why": "It then fuses with a lysosome.",
+   "tags": [
+    "endosome"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-organelles/20.jpg",
+     "lec": "Cell organelles",
+     "n": 20
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Gaucher disease is due to a deficiency of:",
+   "options": [
+    "Glucocerebrosidase",
+    "Catalase",
+    "Lipase in peroxisomes",
+    "ATP synthase"
+   ],
+   "why": "Glucosylceramide accumulates in macrophages.",
+   "tags": [
+    "Gaucher"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-organelles/22.jpg",
+     "lec": "Cell organelles",
+     "n": 22
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Peroxisomes contain:",
+   "options": [
+    "Oxidases and catalase",
+    "Acid hydrolases",
+    "Ribosomes",
+    "DNA"
+   ],
+   "why": "Catalase gives a crystalline core.",
+   "tags": [
+    "peroxisome"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-organelles/24.jpg",
+     "lec": "Cell organelles",
+     "n": 24
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Lysosomes.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "In the peroxisome, catalase:",
+   "options": [
+    "Breaks down H₂O₂ into water",
+    "Produces H₂O₂",
+    "Hydrolyses proteins",
+    "Makes ATP"
+   ],
+   "why": "Oxidases produce H₂O₂.",
+   "tags": [
+    "peroxisome"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-organelles/25.jpg",
+     "lec": "Cell organelles",
+     "n": 25
+    },
+    {
+     "src": "files/slides/cellbio1-organelles/26.jpg",
+     "lec": "Cell organelles",
+     "n": 26
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Oxidases.",
+    "Lysosome.",
+    "Mitochondria."
+   ]
+  },
+  {
+   "q": "Which is a peroxisomal disorder?",
+   "options": [
+    "Zellweger syndrome",
+    "Gaucher disease",
+    "Tay-Sachs disease",
+    "Cystic fibrosis"
+   ],
+   "why": "Also X-ALD, Refsum, rhizomelic chondrodysplasia punctata.",
+   "tags": [
+    "disorders"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-organelles/26.jpg",
+     "lec": "Cell organelles",
+     "n": 26
+    },
+    {
+     "src": "files/slides/cellbio1-organelles/29.jpg",
+     "lec": "Cell organelles",
+     "n": 29
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Lysosomal.",
+    "Lysosomal.",
+    "ER."
+   ]
+  },
+  {
+   "q": "Glutathione is made of:",
+   "options": [
+    "Glutamate, glycine and cysteine",
+    "Glucose and galactose",
+    "Three cysteines",
+    "Alanine and lysine"
+   ],
+   "why": "The main endogenous antioxidant.",
+   "tags": [
+    "glutathione"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-organelles/41.jpg",
+     "lec": "Cell organelles",
+     "n": 41
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The inner mitochondrial membrane is about:",
+   "options": [
+    "80% protein",
+    "40% protein",
+    "100% lipid",
+    "20% protein"
+   ],
+   "why": "Respiratory chain and ATP synthase.",
+   "tags": [
+    "mito"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-organelles/46.jpg",
+     "lec": "Cell organelles",
+     "n": 46
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Outer membrane is 60%.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Mitochondrial DNA is:",
+   "options": [
+    "Circular and inherited from the mother",
+    "Linear and inherited from the father",
+    "Found in the nucleus",
+    "Absent"
+   ],
+   "why": "About 16,000 bp, 5 to 10 copies per mitochondrion.",
+   "tags": [
+    "mtDNA"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-organelles/47.jpg",
+     "lec": "Cell organelles",
+     "n": 47
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which is NOT a function of mitochondria?",
+   "options": [
+    "Protein glycosylation",
+    "Apoptosis",
+    "Fatty acid oxidation",
+    "Steroid synthesis"
+   ],
+   "why": "Glycosylation is in the ER and Golgi.",
+   "tags": [
+    "functions"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-organelles/48.jpg",
+     "lec": "Cell organelles",
+     "n": 48
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "A function.",
+    "A function.",
+    "A function."
+   ]
+  },
+  {
+   "q": "ATP synthase makes ATP when:",
+   "options": [
+    "H⁺ flow back into the matrix down their gradient",
+    "H⁺ are pumped into the intermembrane space",
+    "Acetyl-CoA enters the Krebs cycle",
+    "Glucose enters the cell"
+   ],
+   "why": "Oxidative phosphorylation.",
+   "tags": [
+    "respiration"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-organelles/49.jpg",
+     "lec": "Cell organelles",
+     "n": 49
+    },
+    {
+     "src": "files/slides/cellbio1-organelles/50.jpg",
+     "lec": "Cell organelles",
+     "n": 50
+    },
+    {
+     "src": "files/slides/cellbio1-organelles/52.jpg",
+     "lec": "Cell organelles",
+     "n": 52
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Respiratory chain step.",
+    "Krebs step.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Endomembrane system?",
+   "back": "ER, Golgi, vesicles."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "SRP role?",
+   "back": "Binds signal peptide, docks ribosome on ER."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "SER detox steps?",
+   "back": "Hydroxylation, glucuronide conjugation."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Golgi faces?",
+   "back": "Cis convex to ER, trans concave to membrane."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Lysosome?",
+   "back": "pH 3-5, 40 acid hydrolases."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Gaucher?",
+   "back": "Glucocerebrosidase deficiency."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Peroxisome enzymes?",
+   "back": "Oxidases make H₂O₂, catalase removes it."
+  },
+  {
+   "id": "x7",
+   "type": "text",
+   "front": "Peroxisomal disorders?",
+   "back": "Zellweger, X-ALD, Refsum, RCDP."
+  },
+  {
+   "id": "x8",
+   "type": "text",
+   "front": "Glutathione?",
+   "back": "Glu, Gly, Cys."
+  },
+  {
+   "id": "x9",
+   "type": "text",
+   "front": "mtDNA?",
+   "back": "Circular, ~16 kb, maternal."
+  }
+ ],
+ "deeper": [
+  {
+   "title": "Where are sugars attached in glycosylation?",
+   "html": "<p>Slide 11 describes N-glycosylation as sugar fixed on the N end of the protein at an aspartic acid, and O-glycosylation as sugars added at the C end in the Golgi. <em>Beyond the course</em>: standard cell biology texts say N-linked sugars attach to the side-chain nitrogen of <strong>asparagine</strong> (in an Asn-X-Ser/Thr sequence) inside the RER, and O-linked sugars attach to the hydroxyl of <strong>serine or threonine</strong>, mostly in the Golgi, anywhere along the chain. The questions here only ask where each process happens. Check which wording your professor expects.</p>"
+  }
+ ],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 22,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["cellbio1-apoptosis-aging"] = {
+ "id": "cellbio1-apoptosis-aging",
+ "subject": "cellbio1",
+ "group": "Cell biology",
+ "title": "Apoptosis and cell aging",
+ "sourceFile": "Chap4 Cell cycle, Nucleus, Aging cell, 2025 version, slides 46 to 64 (Cell Biology, Pr. Aboussaouira)",
+ "sourceUrl": "https://drive.google.com/file/d/1uQScoMJ9dlCdvdsBPLWwS4-RgfY202iM/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the last part of the 2025 chapter 4 slides.</strong> The cell cycle and nucleus part is in the Cell cycle and nucleus lecture. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Two pathways of apoptosis",
+   "html": "<ul><li>Apoptosis is programmed cell death. Two pathways meet on the <strong>effector caspases 3, 6 and 7</strong>.</li><li><strong>Extrinsic (death receptor) pathway</strong>: a death signal from outside (<strong>FasL, TNF</strong>, TRAIL, xenobiotics) binds a <strong>death receptor</strong> (FasR, TNFR) whose intracellular <strong>death domain</strong> (FADD, TRADD) recruits <strong>procaspase 8</strong>, which becomes active <strong>caspase 8</strong>.</li><li><strong>Intrinsic (mitochondrial) pathway</strong>: cell stress, genotoxic or antimitotic agents make mitochondria release <strong>cytochrome c</strong>. It binds <strong>Apaf-1</strong> and <strong>procaspase 9</strong> with dATP, forming the <strong>apoptosome</strong>, which activates <strong>caspase 9</strong>. AIF (apoptosis-inducing factor) also leaves the mitochondria.</li><li>Caspase 8 can also cleave <strong>Bid</strong>, linking the extrinsic to the mitochondrial pathway.</li><li>Mitochondrial membrane proteins: <strong>Bax</strong> (with Bak and Bad) is <strong>pro-apoptotic</strong>, forming pores. <strong>Bcl-2</strong> is <strong>anti-apoptotic</strong>, favouring survival. They share BH domains (BH1 to BH4).</li><li>Effector caspases cut the cytoskeleton (actin), nuclear proteins (lamins) and cell cycle proteins.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Cell aging",
+   "html": "<ul><li>Three factors of aging: <strong>oxidative stress (ROS)</strong> damaging DNA, <strong>telomere shortening</strong>, and <strong>protein modifications</strong> (glycation, heat damage).</li><li>Defences: <strong>antioxidants</strong>, enzymatic (catalase, SOD, glutathione peroxidase) and non-enzymatic (glutathione, vitamins A, C, E). <strong>Telomerase</strong>. Protein protection by <strong>heat shock proteins</strong> and the <strong>proteasome</strong>.</li><li><strong>Telomeres</strong>: protective chromosome ends made of thousands of repeats of <strong>TTAGGG</strong>. Normal somatic cells have no telomerase, so telomeres shorten at each division until cell death. <strong>Tumour cells have high telomerase activity</strong> and keep their telomeres. Telomerase activity falls with normal aging.</li><li><strong>Glycation</strong>: sugars bind proteins by the <strong>Maillard reaction</strong> (Schiff base, then <strong>Amadori product</strong>), forming advanced glycation end products (AGEs). <strong>HbA1c</strong> is an example. Glycation of lens α-crystallins contributes to <strong>cataract</strong>.</li><li><strong>Heat shock proteins</strong> (hsp30, hsp60, hsp70, hsp90): give proteins their 3D shape and restore it after heat or stress. Their production <strong>falls with age</strong>.</li><li><strong>Proteasome</strong>: damaged proteins are first tagged by <strong>ubiquitin</strong> (ubiquitin ligase). The proteasome recognises only ubiquitinylated proteins and degrades them to peptides and amino acids.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Effector caspases 3, 6, 7.",
+  "Extrinsic: FasL/TNF, death domain FADD, caspase 8.",
+  "Intrinsic: cytochrome c + Apaf-1 + procaspase 9 = apoptosome.",
+  "Bax pro-apoptotic, Bcl-2 anti-apoptotic.",
+  "Aging: ROS, telomeres, protein modification.",
+  "Telomeres TTAGGG. Telomerase high in tumours.",
+  "HbA1c: Amadori product, Maillard reaction.",
+  "Ubiquitin tags proteins for the proteasome."
+ ],
+ "mcqs": [
+  {
+   "q": "The effector caspases are:",
+   "options": [
+    "Caspases 3, 6 and 7",
+    "Caspases 8 and 9",
+    "Caspase 1 only",
+    "Caspases 2 and 4"
+   ],
+   "why": "Both pathways converge on them.",
+   "tags": [
+    "caspases"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-apoptosis-aging/48.jpg",
+     "lec": "Apoptosis and aging",
+     "n": 48
+    },
+    {
+     "src": "files/slides/cellbio1-apoptosis-aging/49.jpg",
+     "lec": "Apoptosis and aging",
+     "n": 49
+    },
+    {
+     "src": "files/slides/cellbio1-apoptosis-aging/51.jpg",
+     "lec": "Apoptosis and aging",
+     "n": 51
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Initiators.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The extrinsic pathway activates which initiator caspase?",
+   "options": [
+    "Caspase 8",
+    "Caspase 9",
+    "Caspase 3",
+    "Caspase 7"
+   ],
+   "why": "Recruited by the death domain.",
+   "tags": [
+    "extrinsic"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-apoptosis-aging/49.jpg",
+     "lec": "Apoptosis and aging",
+     "n": 49
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Intrinsic.",
+    "Effector.",
+    "Effector."
+   ]
+  },
+  {
+   "q": "Which is a death receptor?",
+   "options": [
+    "Fas receptor",
+    "Insulin receptor",
+    "β-adrenergic receptor",
+    "LDL receptor"
+   ],
+   "why": "Also TNFR.",
+   "tags": [
+    "extrinsic"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-apoptosis-aging/49.jpg",
+     "lec": "Apoptosis and aging",
+     "n": 49
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The apoptosome is formed by:",
+   "options": [
+    "Cytochrome c, Apaf-1 and procaspase 9",
+    "Fas, FADD and procaspase 8",
+    "Bcl-2 and Bax",
+    "Ubiquitin and the proteasome"
+   ],
+   "why": "It activates caspase 9.",
+   "tags": [
+    "intrinsic"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-apoptosis-aging/50.jpg",
+     "lec": "Apoptosis and aging",
+     "n": 50
+    },
+    {
+     "src": "files/slides/cellbio1-apoptosis-aging/51.jpg",
+     "lec": "Apoptosis and aging",
+     "n": 51
+    },
+    {
+     "src": "files/slides/cellbio1-apoptosis-aging/52.jpg",
+     "lec": "Apoptosis and aging",
+     "n": 52
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Death-inducing complex, extrinsic.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "In the intrinsic pathway, mitochondria release:",
+   "options": [
+    "Cytochrome c",
+    "Caspase 8",
+    "FasL",
+    "Telomerase"
+   ],
+   "why": "It binds Apaf-1.",
+   "tags": [
+    "intrinsic"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-apoptosis-aging/50.jpg",
+     "lec": "Apoptosis and aging",
+     "n": 50
+    },
+    {
+     "src": "files/slides/cellbio1-apoptosis-aging/51.jpg",
+     "lec": "Apoptosis and aging",
+     "n": 51
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which protein is anti-apoptotic?",
+   "options": [
+    "Bcl-2",
+    "Bax",
+    "Bak",
+    "Bad"
+   ],
+   "why": "Bax, Bak and Bad are pro-apoptotic.",
+   "tags": [
+    "Bcl"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-apoptosis-aging/53.jpg",
+     "lec": "Apoptosis and aging",
+     "n": 53
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Pro.",
+    "Pro.",
+    "Pro."
+   ]
+  },
+  {
+   "q": "The three factors of cell aging are:",
+   "options": [
+    "Oxidative stress, telomere shortening and protein modification",
+    "Mitosis, meiosis and apoptosis",
+    "Hormones, growth factors and death factors",
+    "Endocytosis, exocytosis and transcytosis"
+   ],
+   "why": "On the slide.",
+   "tags": [
+    "aging"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-apoptosis-aging/55.jpg",
+     "lec": "Apoptosis and aging",
+     "n": 55
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Signals.",
+    "Transport."
+   ]
+  },
+  {
+   "q": "Telomeres are made of repeats of:",
+   "options": [
+    "TTAGGG",
+    "AATTCC",
+    "CAG",
+    "GGGTTT"
+   ],
+   "why": "Thousands of times.",
+   "tags": [
+    "telomeres"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-apoptosis-aging/56.jpg",
+     "lec": "Apoptosis and aging",
+     "n": 56
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Compared with normal somatic cells, tumour cells:",
+   "options": [
+    "Have high telomerase activity and keep their telomeres",
+    "Have no telomerase",
+    "Have shorter telomeres each division with no repair",
+    "Lack telomeres"
+   ],
+   "why": "Normal somatic cells shorten telomeres each division.",
+   "tags": [
+    "telomerase"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-apoptosis-aging/57.jpg",
+     "lec": "Apoptosis and aging",
+     "n": 57
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Normal cells.",
+    "Normal cells.",
+    "No."
+   ]
+  },
+  {
+   "q": "HbA1c is formed by:",
+   "options": [
+    "Glycation, an Amadori product of the Maillard reaction",
+    "Phosphorylation",
+    "Ubiquitinylation",
+    "Oxidation by catalase"
+   ],
+   "why": "Through a Schiff base intermediate.",
+   "tags": [
+    "glycation"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-apoptosis-aging/58.jpg",
+     "lec": "Apoptosis and aging",
+     "n": 58
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Heat shock proteins:",
+   "options": [
+    "Restore the 3D shape of proteins damaged by heat or stress",
+    "Degrade proteins to amino acids",
+    "Lengthen telomeres",
+    "Make free radicals"
+   ],
+   "why": "Their production falls with age.",
+   "tags": [
+    "hsp"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-apoptosis-aging/60.jpg",
+     "lec": "Apoptosis and aging",
+     "n": 60
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Proteasome.",
+    "Telomerase.",
+    "No."
+   ]
+  },
+  {
+   "q": "For the proteasome to degrade a damaged protein, the protein must first be:",
+   "options": [
+    "Ubiquitinylated",
+    "Glycosylated",
+    "Phosphorylated by caspases",
+    "Exported from the nucleus"
+   ],
+   "why": "By ubiquitin ligase.",
+   "tags": [
+    "proteasome"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-apoptosis-aging/62.jpg",
+     "lec": "Apoptosis and aging",
+     "n": 62
+    },
+    {
+     "src": "files/slides/cellbio1-apoptosis-aging/64.jpg",
+     "lec": "Apoptosis and aging",
+     "n": 64
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which is a non-enzymatic antioxidant defence?",
+   "options": [
+    "Glutathione",
+    "Catalase",
+    "Superoxide dismutase",
+    "Glutathione peroxidase"
+   ],
+   "why": "With vitamins A, C and E.",
+   "tags": [
+    "defences"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-apoptosis-aging/55.jpg",
+     "lec": "Apoptosis and aging",
+     "n": 55
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Enzymatic.",
+    "Enzymatic.",
+    "Enzymatic."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Effector caspases?",
+   "back": "3, 6, 7."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Extrinsic pathway?",
+   "back": "FasL/TNF, death domain FADD, caspase 8."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Apoptosome?",
+   "back": "Cytochrome c + Apaf-1 + procaspase 9."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Bax vs Bcl-2?",
+   "back": "Pro- vs anti-apoptotic."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Aging factors?",
+   "back": "ROS, telomere shortening, protein modification."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Telomere repeat?",
+   "back": "TTAGGG."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Proteasome tag?",
+   "back": "Ubiquitin."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 13,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["cellbio1-tutorial-1"] = {
+ "id": "cellbio1-tutorial-1",
+ "subject": "cellbio1",
+ "group": "Tutorials",
+ "title": "Tutorial 1: study methods and plasma membrane",
+ "sourceFile": "Tutorial 1: Chapters 1 and 2 (Cell Biology, Pr. T. Aboussaouira, 2025)",
+ "sourceUrl": "https://drive.google.com/file/d/1AlzKe_su_YVQ5sHW5W8iUMHR7ROZ5gys/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the tutorial slides.</strong> The tutorial asks its own MCQs without an answer key. The answers here follow the tutorial tables. The slide file repeats its membrane part three times, only the first copy is used. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "The six microscopes",
+   "html": "<ul><li><strong>Light microscope (LM)</strong>: lamp, glass condenser, objective and ocular. <strong>Structure and diagnosis</strong>.</li><li><strong>Fluorescence microscope (FM)</strong>: <strong>UV lamp</strong>, glass lenses. <strong>Labelled cells</strong>.</li><li><strong>Confocal microscope (CM)</strong>: <strong>laser</strong>, glass lenses plus a <strong>pinhole and photomultiplier</strong>. Precise labelling.</li><li><strong>Inverted (reverse) microscope (RM)</strong>: lamp, special objective. <strong>Living and cultured cells</strong>.</li><li><strong>Transmission electron microscope (TEM)</strong>: electron source, <strong>magnetic lenses</strong>, vacuum pump. <strong>Ultrastructure, organelles</strong>.</li><li><strong>Scanning electron microscope (SEM)</strong>: electron source, electron detector and converter, monitor. <strong>3D images, cell relief</strong>.</li><li>Medical uses of microscopy: cancer diagnosis, assisted reproduction (AMP), karyotype analysis.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Preparing samples",
+   "html": "<ul><li><strong>Smear (cytological) processing</strong> for tissues with free cells: blood, bone marrow, vaginal, oral, CSF, ascites. Sample, place on the slide, spread with another slide, dry, <strong>MGG stain</strong>.</li><li><strong>Histological processing</strong> for solid tissues (liver, skin, kidney): sampling (biopsy), <strong>fixation</strong> (Bouin liquid, keeps cells life-like, prevents lysis), <strong>inclusion</strong> (paraffin replaces water and hardens the tissue for cutting), <strong>microtomy</strong> (sections of 3 to 4 µm so light passes), <strong>staining</strong> (contrast).</li><li>Standard stains: <strong>HE</strong> (haematein: nucleus blue, eosin: cytoplasm pink) and <strong>HES</strong> (safran adds fibres in yellow, for fibrosis).</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Cell culture",
+   "html": "<ul><li>Medical uses: <strong>karyotype</strong>, <strong>assisted reproduction (AMP)</strong>, <strong>drug testing (MAM)</strong>.</li><li>Five conditions: <strong>37 °C</strong> (incubator), <strong>neutral pH</strong> (5% CO₂), <strong>maximal sterility</strong> (laminar flow hood, UV lamp), <strong>nutrient medium</strong> (MEM, RPMI 1640), suitable single-use plastic containers.</li><li>Equipment: laminar flow hood, CO₂ incubator, microscope, containers.</li><li>Seven steps: remove living tissue, <strong>mechanical dissociation</strong> (scalpel, scissors), <strong>trypsinisation</strong>, <strong>cell counting</strong>, seeding in medium (10⁶ cells/10 mL), incubation in 5% CO₂, transfer to new tubes.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Plasma membrane review",
+   "html": "<ul><li>Lipids: <strong>phospholipids</strong> (glycerol, 2 fatty acids, phosphate, polar head such as choline, inositol, serine, ethanolamine) and <strong>cholesterol</strong> (limits permeability). Proteins: <strong>peripheral</strong> (G proteins, clathrin, SNARE) and <strong>integral</strong> (pumps, channels, carriers, permeases). Carbohydrates on the outside: cell coat, antigenic role. A fluid, asymmetric mosaic.</li><li>Small molecules cross by permeability (passive or active). Macromolecules by <strong>endocytosis and exocytosis</strong>.</li><li>Water: <strong>osmosis</strong> in all cells, <strong>filtration through aquaporins</strong> in kidney and vessels.</li><li><strong>MDR (ABC) pump</strong>: uses ATP, not specific, expels xenobiotics, causes resistance to chemotherapy and antibiotics.</li><li>Signalling: <strong>PKA</strong> (GPCR, adenylate cyclase, cAMP), <strong>PKC</strong> (GPCR, phospholipase C, DAG and IP3, Ca²⁺ from the SER), <strong>MAPK</strong> (growth factor, tyrosine kinase receptor dimerises, Ras, kinase cascade, proliferation). Ras is mutated in several cancers.</li><li>Adhesion: <strong>CAMs</strong> (cell-cell: selectins, ICAM, cadherins) and <strong>SAMs</strong> (cell-matrix: about 20 <strong>integrins</strong>).</li></ul>"
+  }
+ ],
+ "exam": [
+  "LM diagnosis, FM labelled, CM laser + pinhole, RM living cells, TEM organelles, SEM 3D.",
+  "Smear: free cells, MGG. Histology: fixation, inclusion, section, staining.",
+  "Bouin fixes, paraffin includes, HE stains.",
+  "Culture: 37 °C, 5% CO₂, sterility, MEM, plastic.",
+  "Culture steps: dissociation, trypsin, counting.",
+  "PKA cAMP, PKC DAG/IP3, MAPK Ras."
+ ],
+ "mcqs": [
+  {
+   "q": "The fluorescence microscope has:",
+   "options": [
+    "A condenser",
+    "An ocular",
+    "An electron source",
+    "A pinhole"
+   ],
+   "why": "UV lamp with glass condenser, objective and ocular.",
+   "tags": [
+    "microscopes"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-1/02.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 2
+    },
+    {
+     "src": "files/slides/cellbio1-tutorial-1/03.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 3
+    },
+    {
+     "src": "files/slides/cellbio1-tutorial-1/04.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 4
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Glass lens.",
+    "Glass lens.",
+    "Electron microscopes.",
+    "Confocal microscope."
+   ]
+  },
+  {
+   "q": "The inverted microscope is used in medicine to observe:",
+   "options": [
+    "Living cells",
+    "Cultured cells",
+    "Cell ultrastructure",
+    "Fluorescent labelled cells"
+   ],
+   "why": "It has a special objective below the stage.",
+   "tags": [
+    "microscopes"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-1/02.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 2
+    },
+    {
+     "src": "files/slides/cellbio1-tutorial-1/03.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 3
+    },
+    {
+     "src": "files/slides/cellbio1-tutorial-1/05.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "TEM.",
+    "FM."
+   ]
+  },
+  {
+   "q": "The SEM gives:",
+   "options": [
+    "3D images",
+    "Cell relief",
+    "Organelles inside the cell",
+    "Labelled cells"
+   ],
+   "why": "TEM shows organelles.",
+   "tags": [
+    "microscopes"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-1/02.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 2
+    },
+    {
+     "src": "files/slides/cellbio1-tutorial-1/03.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 3
+    },
+    {
+     "src": "files/slides/cellbio1-tutorial-1/06.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 6
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "TEM.",
+    "FM."
+   ]
+  },
+  {
+   "q": "Medical applications of microscopy include:",
+   "options": [
+    "Cancer diagnosis",
+    "Assisted reproduction",
+    "Karyotype analysis",
+    "Blood pressure measurement"
+   ],
+   "why": "On the tutorial slide.",
+   "tags": [
+    "microscopes"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-1/07.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "No."
+   ]
+  },
+  {
+   "q": "The confocal microscope uses:",
+   "options": [
+    "A laser with a pinhole and photomultiplier",
+    "A UV lamp only",
+    "Magnetic lenses",
+    "An electron detector"
+   ],
+   "why": "For precise labelling.",
+   "tags": [
+    "microscopes"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-1/02.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 2
+    },
+    {
+     "src": "files/slides/cellbio1-tutorial-1/03.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "FM.",
+    "EM.",
+    "SEM."
+   ]
+  },
+  {
+   "q": "Which sample is processed as a smear?",
+   "options": [
+    "Blood",
+    "Liver biopsy",
+    "Skin biopsy",
+    "Kidney biopsy"
+   ],
+   "why": "Free-cell tissues: blood, marrow, CSF, ascites.",
+   "tags": [
+    "smear"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-1/08.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 8
+    },
+    {
+     "src": "files/slides/cellbio1-tutorial-1/09.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Histology.",
+    "Histology.",
+    "Histology."
+   ]
+  },
+  {
+   "q": "Fixation of a biopsy for light microscopy:",
+   "options": [
+    "Uses Bouin liquid",
+    "Keeps cells life-like",
+    "Prevents cell damage",
+    "Uses paraffin"
+   ],
+   "why": "Paraffin is used for inclusion.",
+   "tags": [
+    "fixation"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-1/10.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 10
+    },
+    {
+     "src": "files/slides/cellbio1-tutorial-1/12.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 12
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Inclusion."
+   ]
+  },
+  {
+   "q": "Inclusion for the light microscope:",
+   "options": [
+    "Prepares the biopsy for sectioning",
+    "Uses paraffin",
+    "Introduces contrast",
+    "Uses Bouin liquid"
+   ],
+   "why": "Contrast comes from staining.",
+   "tags": [
+    "inclusion"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-1/10.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 10
+    },
+    {
+     "src": "files/slides/cellbio1-tutorial-1/13.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Staining.",
+    "Fixation."
+   ]
+  },
+  {
+   "q": "In HE staining the nucleus is:",
+   "options": [
+    "Blue",
+    "Pink",
+    "Yellow",
+    "Green"
+   ],
+   "why": "Cytoplasm pink. HES adds yellow fibres.",
+   "tags": [
+    "staining"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-1/10.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 10
+    },
+    {
+     "src": "files/slides/cellbio1-tutorial-1/11.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 11
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Cytoplasm.",
+    "Fibres in HES.",
+    "No."
+   ]
+  },
+  {
+   "q": "Sections for light microscopy are about:",
+   "options": [
+    "3 to 4 µm thick",
+    "1 mm thick",
+    "100 µm thick",
+    "0.01 µm thick"
+   ],
+   "why": "So light can pass.",
+   "tags": [
+    "section"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-1/10.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 10
+    },
+    {
+     "src": "files/slides/cellbio1-tutorial-1/11.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 11
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Cell culture needs:",
+   "options": [
+    "MEM medium",
+    "A culture hood",
+    "Culture containers",
+    "Bouin liquid"
+   ],
+   "why": "Bouin and the microtome belong to histology.",
+   "tags": [
+    "culture"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-1/17.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 17
+    },
+    {
+     "src": "files/slides/cellbio1-tutorial-1/20.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 20
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Histology."
+   ]
+  },
+  {
+   "q": "Among cell culture steps are:",
+   "options": [
+    "Trypsinisation",
+    "Cell dissociation",
+    "Cell counting",
+    "Inclusion"
+   ],
+   "why": "Staining and inclusion are histology steps.",
+   "tags": [
+    "culture"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-1/19.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 19
+    },
+    {
+     "src": "files/slides/cellbio1-tutorial-1/21.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 21
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Histology."
+   ]
+  },
+  {
+   "q": "Medical applications of cell culture are:",
+   "options": [
+    "Karyotype",
+    "Drug testing",
+    "Assisted reproduction",
+    "Cell structure diagnosis"
+   ],
+   "why": "On the slide.",
+   "tags": [
+    "culture"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-1/15.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 15
+    },
+    {
+     "src": "files/slides/cellbio1-tutorial-1/22.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 22
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Light microscopy."
+   ]
+  },
+  {
+   "q": "Cell cultures are incubated at:",
+   "options": [
+    "37 °C with 5% CO₂",
+    "4 °C",
+    "25 °C without CO₂",
+    "56 °C"
+   ],
+   "why": "CO₂ keeps the pH neutral.",
+   "tags": [
+    "culture"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-1/17.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 17
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which is a peripheral membrane protein?",
+   "options": [
+    "Clathrin",
+    "An ion channel",
+    "A permease",
+    "A Na⁺/K⁺ pump"
+   ],
+   "why": "Also G proteins and SNARE.",
+   "tags": [
+    "membrane"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-1/30.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 30
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Integral.",
+    "Integral.",
+    "Integral."
+   ]
+  },
+  {
+   "q": "The MDR (ABC) pump:",
+   "options": [
+    "Uses ATP to expel many different xenobiotics",
+    "Is specific to one drug",
+    "Only exists in cancer cells",
+    "Brings drugs into the cell"
+   ],
+   "why": "Causes resistance to chemotherapy and antibiotics.",
+   "tags": [
+    "MDR"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-1/37.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 37
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Not specific.",
+    "Normal cells too.",
+    "Expels."
+   ]
+  },
+  {
+   "q": "In the PKC pathway, phospholipase C produces:",
+   "options": [
+    "DAG and IP3",
+    "cAMP",
+    "Ras",
+    "Cytochrome c"
+   ],
+   "why": "IP3 releases Ca²⁺ from the SER.",
+   "tags": [
+    "signalling"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-1/49.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 49
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "PKA pathway.",
+    "MAPK.",
+    "Apoptosis."
+   ]
+  },
+  {
+   "q": "Cell-matrix adhesion molecules are mainly:",
+   "options": [
+    "Integrins",
+    "Cadherins",
+    "Selectins",
+    "ICAMs"
+   ],
+   "why": "SAMs.",
+   "tags": [
+    "adhesion"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-1/50.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 50
+    },
+    {
+     "src": "files/slides/cellbio1-tutorial-1/52.jpg",
+     "lec": "Cell biology tutorial 1",
+     "n": 52
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Cell-cell.",
+    "Cell-cell.",
+    "Cell-cell."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Microscope uses?",
+   "back": "LM structure, FM labelled, CM precise labelled, RM living, TEM organelles, SEM 3D."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Smear processing?",
+   "back": "Free cells, spread, MGG."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Histology steps?",
+   "back": "Fixation, inclusion, section, staining."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "HE colours?",
+   "back": "Nucleus blue, cytoplasm pink. HES fibres yellow."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Culture conditions?",
+   "back": "37 °C, 5% CO₂, sterility, MEM, plastic."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Culture uses?",
+   "back": "Karyotype, AMP, drug testing."
+  },
+  {
+   "id": "x6",
+   "type": "text",
+   "front": "Signalling pathways?",
+   "back": "PKA cAMP, PKC DAG/IP3/Ca²⁺, MAPK Ras."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 18,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["cellbio1-practical-1"] = {
+ "id": "cellbio1-practical-1",
+ "subject": "cellbio1",
+ "group": "Tutorials",
+ "title": "Practical work 1: oral smear and onion epidermis",
+ "sourceFile": "Practical Work 1: Cells observation under light microscope (Cell Biology, 2025)",
+ "sourceUrl": "https://drive.google.com/file/d/1MgwE_xnNCMcB8_dimg76jG_X7AjVbQyD/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the practical work sheet.</strong> If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "The practical",
+   "html": "<ul><li>Prepare, observe and draw under the light microscope two cell types: <strong>human oral (buccal) cells by smear</strong> and <strong>red onion epidermis</strong>. Compare them in a table and hand in an individual report.</li><li>Marks: oral smear 8/20, onion epidermis 8/20, comparison table 4/20.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Observation 1: oral smear",
+   "html": "<ul><li>Gently scrape the inside of the cheek with the pulp of the index finger. Put the cells in the centre of a slide.</li><li>Add <strong>one drop of Lugol</strong>. Lower a <strong>coverslip</strong> from one edge to avoid air bubbles, and remove remaining bubbles with paper towel.</li><li>Observe with the <strong>×10 objective</strong>. Draw a group of <strong>two cells</strong> in proportion. Label on the right: <strong>cell membrane, cytoplasm, nucleus</strong>. Write a full title and the magnification (<strong>G×100</strong>) under the drawing.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Observation 2: onion epidermis",
+   "html": "<ul><li>Peel a small piece (0.5 cm²) of epidermis from the <strong>concave side</strong> of a red onion with scalpel and forceps.</li><li>Lay it flat on the slide, internal side down, without folds, with a drop of Lugol, then the coverslip without bubbles.</li><li>Find a clear area with the ×10 objective and draw <strong>three cells</strong>. Use the <strong>×40 objective</strong> to see the <strong>pectocellulose cell wall</strong>.</li><li>Compare the two cell types: shape, size, membrane, nucleus position and shape, cell adhesion.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Oral cells: smear. Onion: epidermis peel.",
+  "Lugol stain, coverslip from one edge.",
+  "×10 objective, drawing at G×100.",
+  "Onion cells: pectocellulose wall at ×40."
+ ],
+ "mcqs": [
+  {
+   "q": "Oral cells are collected by:",
+   "options": [
+    "Gently scraping the inner cheek",
+    "Taking a blood sample",
+    "A skin biopsy",
+    "Scraping the tongue with a scalpel"
+   ],
+   "why": "With the pulp of the index finger.",
+   "tags": [
+    "method"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practical-1/01.jpg",
+     "lec": "Practical work 1",
+     "n": 1
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "The stain used in this practical is:",
+   "options": [
+    "Lugol",
+    "MGG",
+    "HE",
+    "Eosin alone"
+   ],
+   "why": "One drop on each preparation.",
+   "tags": [
+    "method"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practical-1/01.jpg",
+     "lec": "Practical work 1",
+     "n": 1
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Blood smears.",
+    "Histology.",
+    "No."
+   ]
+  },
+  {
+   "q": "Why lower the coverslip from one edge?",
+   "options": [
+    "To avoid trapping air bubbles",
+    "To spread the cells",
+    "To fix the cells",
+    "To stain the nucleus"
+   ],
+   "why": "Remaining bubbles are removed with paper towel.",
+   "tags": [
+    "method"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practical-1/01.jpg",
+     "lec": "Practical work 1",
+     "n": 1
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Observed with a ×10 objective, the magnification written under the drawing is:",
+   "options": [
+    "G×100",
+    "G×10",
+    "G×1000",
+    "G×40"
+   ],
+   "why": "Objective ×10 times the ocular ×10.",
+   "tags": [
+    "drawing"
+   ],
+   "level": "understanding",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practical-1/01.jpg",
+     "lec": "Practical work 1",
+     "n": 1
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Objective only.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Labels required on the oral cell drawing are:",
+   "options": [
+    "Cell membrane, cytoplasm and nucleus",
+    "Cell wall and vacuole",
+    "Chloroplasts",
+    "Mitochondria and ribosomes"
+   ],
+   "why": "Placed on the right of the drawing.",
+   "tags": [
+    "drawing"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practical-1/01.jpg",
+     "lec": "Practical work 1",
+     "n": 1
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Plant cell.",
+    "No.",
+    "Not visible."
+   ]
+  },
+  {
+   "q": "Onion epidermis is taken from:",
+   "options": [
+    "The concave side of a red onion",
+    "The root",
+    "The outer dry skin",
+    "The convex side only"
+   ],
+   "why": "About 0.5 cm².",
+   "tags": [
+    "onion"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practical-1/02.jpg",
+     "lec": "Practical work 1",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which structure is seen in onion cells but not in oral cells?",
+   "options": [
+    "A pectocellulose cell wall",
+    "A nucleus",
+    "Cytoplasm",
+    "A cell membrane"
+   ],
+   "why": "Seen at ×40.",
+   "tags": [
+    "onion"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practical-1/02.jpg",
+     "lec": "Practical work 1",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Both.",
+    "Both.",
+    "Both."
+   ]
+  },
+  {
+   "q": "The pectocellulose wall is identified with the:",
+   "options": [
+    "×40 objective",
+    "×10 objective",
+    "Naked eye",
+    "Electron microscope"
+   ],
+   "why": "High power.",
+   "tags": [
+    "onion"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practical-1/02.jpg",
+     "lec": "Practical work 1",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Used to find the area.",
+    "No.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Oral smear stain?",
+   "back": "Lugol."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Drawing magnification with ×10 objective?",
+   "back": "G×100."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Onion epidermis side?",
+   "back": "Concave side of red onion."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "Plant cell feature seen?",
+   "back": "Pectocellulose wall, ×40."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 8,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["cellbio1-tutorial-2"] = {
+ "id": "cellbio1-tutorial-2",
+ "subject": "cellbio1",
+ "group": "Tutorials",
+ "title": "Tutorial 2: cytoskeleton, organelles, cell cycle and nucleus",
+ "sourceFile": "Tutorial 2: Cytoskeleton, Organelles, Nucleus (Cell Biology, Pr. Aboussaouira, 2025-26)",
+ "sourceUrl": "https://drive.google.com/file/d/1CEX850BZqS7YWxNaEUE5GWCWt3AJ3QT2/view?usp=drivesdk",
+ "buildNote": "<strong>Built from the tutorial summary tables.</strong> If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "Cytoskeleton",
+   "html": "<ul><li><strong>Actin microfilaments</strong>: under the membrane (cell cortex) and everywhere. Monomer <strong>G-actin</strong>. Nucleation by <strong>Arp</strong> (2 sites). F-actin is two chains of G-actin, polymerising with <strong>ATP</strong>. Roles: muscle contraction, cell shape, diapedesis, migration, <strong>contractile ring of mitosis</strong>, vesicle traffic, cytoplasmic streaming, <strong>microvilli</strong>. Partners: CapZ, myosins, severin, troponin, tropomyosin, filamin, fimbrin, α-actinin.</li><li><strong>Microtubules</strong>: from the <strong>centrosome</strong>. Dimer of <strong>α and β tubulin</strong>. Nucleation by <strong>γ-TuRC</strong> (13 sites), <strong>13 protofilaments</strong>, dimers joined with <strong>GTP</strong>. Roles: cell shape, migration, <strong>mitotic spindle</strong>, vesicle traffic, <strong>cilia, flagella, axons, centrosome</strong>. Partners: MAP2, <strong>dynein, kinesin</strong>.</li><li><strong>Intermediate filaments</strong>: around the nucleus and everywhere. Two roles: <strong>scaffold (shape) and mechanical resistance</strong>.</li></ul>"
+  },
+  {
+   "id": "s1",
+   "title": "Organelles at a glance",
+   "html": "<ul><li><strong>RER</strong>: ribosomes, protein synthesis, dark (serous) look, flattened cisternae. <strong>SER</strong>: no ribosomes, light look, lipids, <strong>steroids</strong>, <strong>calcium</strong> storage, tubular cisternae.</li><li>Golgi: about 20 dictyosomes, 4 to 6 cisternae each, cis and trans faces. Lysosomes: pH 3 to 5, about 40 hydrolases. Endosomes fuse with lysosomes.</li><li>Peroxisome: oxidases and catalase, H₂O₂. Disorders: Zellweger, Refsum, rhizomelic chondrodysplasia.</li><li>Mitochondria: double membrane, cristae with ATP synthase, matrix with ribosomes and DNA. Respiration in 4 phases ending in oxidative phosphorylation.</li></ul>"
+  },
+  {
+   "id": "s2",
+   "title": "Cell cycle",
+   "html": "<ul><li>Phases G1, S, G2, M. Three checkpoints: <strong>G1/S</strong> (start), <strong>G2/M</strong>, and <strong>in M</strong> (spindle).</li><li>Control molecules: <strong>p53, pRb, E2F</strong>, SPF, MPF.</li><li><strong>Cyclin/CDK pairs</strong>: G1: <strong>cyclin D/CDK4</strong>, <strong>cyclin D/CDK6</strong>, <strong>cyclin E/CDK2</strong>. S: <strong>cyclin A/CDK1</strong> and <strong>cyclin A/CDK2</strong>. G2/M: <strong>cyclin B/CDK1</strong>.</li><li>Activators: <strong>CDC25 (A, B, C)</strong>, Polo kinase, CAK. Inhibitors: <strong>p16, p21, p27, Wee1</strong>.</li></ul>"
+  },
+  {
+   "id": "s3",
+   "title": "Nucleus",
+   "html": "<ul><li><strong>Nuclear envelope</strong>: double membrane with pores and pore complexes, <strong>lamina</strong> (lamins A, B, C; mutated lamin A causes <strong>progeria</strong>), ribosomes on the outer membrane, continuous with the RER.</li><li><strong>Chromatin</strong>: one DNA molecule with <strong>nucleosomes</strong> (pearl necklace). Gene expression.</li><li><strong>Nucleolus</strong>: fibrillar region with loops of rDNA from chromosomes <strong>13, 14, 15, 21, 22</strong>, and granular region with rRNA and ribosome subunits. <strong>Ribosome production</strong>.</li><li><strong>Cajal body</strong>: telomerases. <strong>Barr body</strong>: the inactive X in women.</li><li><strong>Import</strong>: proteins with an <strong>NLS</strong> bind <strong>α and β importins</strong>, cross the pore, and <strong>Ran-GTP</strong> separates them in the nucleus. <strong>Export</strong>: an <strong>NES</strong> binds <strong>exportin (CRM1)</strong> with Ran-GTP. Ran-GAP releases the cargo in the cytosol.</li></ul>"
+  },
+  {
+   "id": "s4",
+   "title": "Apoptosis and aging",
+   "html": "<ul><li>Extrinsic: death factor (FasL, TNF, TRAIL), death receptor trimer, death domain (FADD, TRADD), <strong>caspase 8</strong>, then caspases 3, 6, 7, which cut actin, cyclins, lamins and adhesion proteins. Bcl-2 can stop death.</li><li>Intrinsic: stress, Bax makes mitochondria release <strong>cytochrome c</strong>, with Apaf-1 and procaspase 9 forming the <strong>apoptosome</strong>, caspase 9, then caspases 3, 6, 7.</li><li>Aging: ROS, telomere shortening, protein modifications. Defences: antioxidant enzymes, telomerase, HSPs, proteasomes.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Actin: G-actin, ATP, Arp, contractile ring, microvilli.",
+  "Microtubules: α/β tubulin, GTP, γ-TuRC, 13 protofilaments, spindle.",
+  "IF: scaffold and resistance.",
+  "SER: lipids, steroids, Ca²⁺.",
+  "G1: cyclin D/CDK4-6, E/CDK2. G2/M: B/CDK1.",
+  "Inhibitors p16, p21, p27, Wee1.",
+  "Nucleolus: rDNA of 13, 14, 15, 21, 22.",
+  "NLS + importins, NES + exportin, Ran-GTP."
+ ],
+ "mcqs": [
+  {
+   "q": "Actin filaments polymerise with:",
+   "options": [
+    "ATP",
+    "GTP",
+    "cAMP",
+    "NADH"
+   ],
+   "why": "Microtubules use GTP.",
+   "tags": [
+    "actin"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-2/03.jpg",
+     "lec": "Cell biology tutorial 2",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Microtubules.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Microtubules are nucleated by:",
+   "options": [
+    "γ-TuRC",
+    "Arp",
+    "Lamins",
+    "Clathrin"
+   ],
+   "why": "13 protofilaments.",
+   "tags": [
+    "microtubules"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-2/03.jpg",
+     "lec": "Cell biology tutorial 2",
+     "n": 3
+    },
+    {
+     "src": "files/slides/cellbio1-tutorial-2/06.jpg",
+     "lec": "Cell biology tutorial 2",
+     "n": 6
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Actin.",
+    "Nuclear lamina.",
+    "Coated vesicles."
+   ]
+  },
+  {
+   "q": "The contractile ring of cell division is made of:",
+   "options": [
+    "Actin microfilaments",
+    "Microtubules",
+    "Intermediate filaments",
+    "Lamins"
+   ],
+   "why": "Microtubules make the spindle.",
+   "tags": [
+    "roles"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-2/03.jpg",
+     "lec": "Cell biology tutorial 2",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Spindle.",
+    "Scaffold.",
+    "Nucleus."
+   ]
+  },
+  {
+   "q": "Cilia and flagella are built from:",
+   "options": [
+    "Microtubules",
+    "Actin",
+    "Intermediate filaments",
+    "Collagen"
+   ],
+   "why": "With dynein.",
+   "tags": [
+    "roles"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-2/03.jpg",
+     "lec": "Cell biology tutorial 2",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Microvilli.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Intermediate filaments mainly provide:",
+   "options": [
+    "Scaffold and mechanical resistance",
+    "Muscle contraction",
+    "Mitotic spindle",
+    "Vesicle traffic"
+   ],
+   "why": "Two roles.",
+   "tags": [
+    "IF"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-2/09.jpg",
+     "lec": "Cell biology tutorial 2",
+     "n": 9
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Actin.",
+    "Microtubules.",
+    "Microtubules and actin."
+   ]
+  },
+  {
+   "q": "Which is a role of the smooth ER?",
+   "options": [
+    "Steroid synthesis and calcium storage",
+    "Protein synthesis on ribosomes",
+    "ATP synthesis",
+    "Ribosome assembly"
+   ],
+   "why": "It also makes lipids.",
+   "tags": [
+    "SER"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-2/10.jpg",
+     "lec": "Cell biology tutorial 2",
+     "n": 10
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "RER.",
+    "Mitochondria.",
+    "Nucleolus."
+   ]
+  },
+  {
+   "q": "The cyclin/CDK pair of G2/M is:",
+   "options": [
+    "Cyclin B/CDK1",
+    "Cyclin D/CDK4",
+    "Cyclin E/CDK2",
+    "Cyclin A/CDK2"
+   ],
+   "why": "MPF.",
+   "tags": [
+    "cyclins"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-2/16.jpg",
+     "lec": "Cell biology tutorial 2",
+     "n": 16
+    },
+    {
+     "src": "files/slides/cellbio1-tutorial-2/19.jpg",
+     "lec": "Cell biology tutorial 2",
+     "n": 19
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "G1.",
+    "G1/S.",
+    "S."
+   ]
+  },
+  {
+   "q": "Which cyclin/CDK acts in G1?",
+   "options": [
+    "Cyclin D/CDK4",
+    "Cyclin B/CDK1",
+    "Cyclin A/CDK1",
+    "Cyclin B/CDK2"
+   ],
+   "why": "Also D/CDK6 and E/CDK2.",
+   "tags": [
+    "cyclins"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-2/16.jpg",
+     "lec": "Cell biology tutorial 2",
+     "n": 16
+    },
+    {
+     "src": "files/slides/cellbio1-tutorial-2/19.jpg",
+     "lec": "Cell biology tutorial 2",
+     "n": 19
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "G2/M.",
+    "S.",
+    "No."
+   ]
+  },
+  {
+   "q": "Which is a CDK inhibitor?",
+   "options": [
+    "p21",
+    "CDC25",
+    "Polo kinase",
+    "CAK"
+   ],
+   "why": "Also p16, p27, Wee1.",
+   "tags": [
+    "inhibitors"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-2/16.jpg",
+     "lec": "Cell biology tutorial 2",
+     "n": 16
+    },
+    {
+     "src": "files/slides/cellbio1-tutorial-2/20.jpg",
+     "lec": "Cell biology tutorial 2",
+     "n": 20
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Activator.",
+    "Activator.",
+    "Activator."
+   ]
+  },
+  {
+   "q": "The three cell cycle checkpoints are at:",
+   "options": [
+    "G1/S, G2/M and within M",
+    "G1, S and G2 only",
+    "S/G2, M/G1 and G0",
+    "Only G1/S"
+   ],
+   "why": "Controlled by p53 and pRb among others.",
+   "tags": [
+    "checkpoints"
+   ],
+   "level": "recall",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-2/16.jpg",
+     "lec": "Cell biology tutorial 2",
+     "n": 16
+    },
+    {
+     "src": "files/slides/cellbio1-tutorial-2/17.jpg",
+     "lec": "Cell biology tutorial 2",
+     "n": 17
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "rDNA loops in the nucleolus come from chromosomes:",
+   "options": [
+    "13, 14, 15, 21 and 22",
+    "1, 2 and 3",
+    "X and Y",
+    "17 and 18"
+   ],
+   "why": "The acrocentric chromosomes.",
+   "tags": [
+    "nucleolus"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-2/21.jpg",
+     "lec": "Cell biology tutorial 2",
+     "n": 21
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Progeria is due to a mutated:",
+   "options": [
+    "Lamin A",
+    "Actin",
+    "Tubulin",
+    "Importin"
+   ],
+   "why": "Part of the nuclear lamina.",
+   "tags": [
+    "progeria"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-2/21.jpg",
+     "lec": "Cell biology tutorial 2",
+     "n": 21
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Nuclear import of a protein requires:",
+   "options": [
+    "An NLS and importins",
+    "An NES and exportin",
+    "A signal peptide and SRP",
+    "Ubiquitin"
+   ],
+   "why": "Ran-GTP separates the cargo from importin in the nucleus.",
+   "tags": [
+    "import"
+   ],
+   "level": "understanding",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-2/21.jpg",
+     "lec": "Cell biology tutorial 2",
+     "n": 21
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "Export.",
+    "ER entry.",
+    "Proteasome."
+   ]
+  },
+  {
+   "q": "The Barr body is:",
+   "options": [
+    "The inactive X chromosome in women",
+    "The nucleolus",
+    "A Cajal body",
+    "A peroxisome"
+   ],
+   "why": "On the slide.",
+   "tags": [
+    "Barr"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-tutorial-2/21.jpg",
+     "lec": "Cell biology tutorial 2",
+     "n": 21
+    }
+   ],
+   "followUps": {},
+   "answer": 0,
+   "notes": [
+    "",
+    "No.",
+    "Telomerase.",
+    "No."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "Actin vs microtubule nucleotide?",
+   "back": "Actin ATP, microtubule GTP."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "MT nucleation?",
+   "back": "γ-TuRC, 13 protofilaments."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Cyclin/CDK by phase?",
+   "back": "G1: D/CDK4-6, E/CDK2. S: A/CDK1-2. G2/M: B/CDK1."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "CDK inhibitors?",
+   "back": "p16, p21, p27, Wee1."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Nucleolus organisers?",
+   "back": "Chromosomes 13, 14, 15, 21, 22."
+  },
+  {
+   "id": "x5",
+   "type": "text",
+   "front": "Nuclear import?",
+   "back": "NLS, α/β importins, Ran-GTP."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 14,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};
+SINA.lectures["cellbio1-practice-mcqs"] = {
+ "id": "cellbio1-practice-mcqs",
+ "subject": "cellbio1",
+ "group": "Tutorials",
+ "title": "Cell biology practice MCQs: chapters 1 to 4",
+ "sourceFile": "Total CMQ Cell Biology 25, with the Practice MCQs for Midterm, Self assessment chap1, Others CMQ Chap1, Others MCQs Midterm 2024 and Review Chap1 & 2 (Cell Biology, Pr. T. Aboussaouira, 2025)",
+ "sourceUrl": "https://drive.google.com/file/d/1GcemnwJktFWLIad9d2HWPlhQdZ1FwTmM/view?usp=drivesdk",
+ "buildNote": "<strong>A practice set built from Pr Aboussaouira's practice MCQ files.</strong> The files have no answer key. The questions are reworded so every option has a clear answer from the lectures, and each tells you how many to pick. If your professor says something different, trust your professor.",
+ "summary": [
+  {
+   "id": "s0",
+   "title": "How to use it",
+   "html": "<ul><li>These questions follow the professor's own practice files for chapters 1 to 4: <strong>study methods</strong>, <strong>plasma membrane</strong>, <strong>cytoplasm and organelles</strong>, <strong>nucleus and cell cycle</strong>.</li><li>Most are <strong>choose-all</strong> questions, as in the exam. Check every option on its own.</li><li>Quick reminders: inverted microscope for living and cultured cells, TEM for organelles, SEM for 3D. Fixation with Bouin, inclusion in paraffin, HE and HES stains. Culture at 37 °C with 5% CO₂, trypsin to dissociate.</li><li>Membrane: passive transport follows the gradient (channels, permeases), active goes against it (pumps, ATP). MDR pump: ATP, not specific, xenobiotics. Endocytosis uses clathrin, exocytosis uses SNARE.</li><li>Cytoskeleton: actin (Rho, Rac, Cdc42), microtubules (tubulin, γ-TuRC, catastrophe), intermediate filaments typed by tissue: cytokeratin epithelia, desmin muscle, vimentin connective tissue, GFAP glia, neurofilaments neurons.</li></ul>"
+  }
+ ],
+ "exam": [
+  "Choose-all questions: judge each option.",
+  "RM living cells, TEM organelles, SEM 3D.",
+  "Passive: gradient. Active: pumps, ATP.",
+  "IF by tissue: cytokeratin, desmin, vimentin, GFAP, neurofilaments.",
+  "Interphase: G1, S, G2."
+ ],
+ "mcqs": [
+  {
+   "q": "The light microscope includes:",
+   "options": [
+    "A lamp with a condenser",
+    "An ocular",
+    "A modified objective",
+    "A UV lamp"
+   ],
+   "why": "The inverted microscope has the modified objective, the fluorescence microscope the UV lamp.",
+   "tags": [
+    "microscopes"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/01.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 1
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Inverted microscope.",
+    "Fluorescence microscope."
+   ]
+  },
+  {
+   "q": "The inverted microscope is used to observe:",
+   "options": [
+    "Cultured cells",
+    "Living cells",
+    "Cell ultrastructure",
+    "Labelled cells"
+   ],
+   "why": "Ultrastructure needs the TEM.",
+   "tags": [
+    "microscopes"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/02.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 2
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "TEM.",
+    "Fluorescence."
+   ]
+  },
+  {
+   "q": "The TEM is used to observe:",
+   "options": [
+    "Organelles",
+    "Cell ultrastructure",
+    "Living cells",
+    "3D cell relief"
+   ],
+   "why": "SEM gives 3D relief.",
+   "tags": [
+    "microscopes"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/03.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 3
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Samples are fixed.",
+    "SEM."
+   ]
+  },
+  {
+   "q": "Fixation of a biopsy for light microscopy:",
+   "options": [
+    "Uses Bouin liquid",
+    "Keeps cells life-like",
+    "Replaces water by paraffin",
+    "Uses MGG staining"
+   ],
+   "why": "Paraffin is inclusion, MGG is for smears.",
+   "tags": [
+    "histology"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/04.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 4
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Inclusion.",
+    "Smears."
+   ]
+  },
+  {
+   "q": "Inclusion for light microscopy:",
+   "options": [
+    "Prepares the biopsy for sectioning",
+    "Uses paraffin",
+    "Introduces contrast",
+    "Uses Bouin liquid"
+   ],
+   "why": "Contrast is staining, Bouin is fixation.",
+   "tags": [
+    "histology"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/05.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 5
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Staining.",
+    "Fixation."
+   ]
+  },
+  {
+   "q": "Cell culture needs:",
+   "options": [
+    "MEM or RPMI 1640 medium",
+    "A laminar flow hood",
+    "Maximal sterility",
+    "A permease to dissociate cells"
+   ],
+   "why": "Cells are dissociated by trypsin.",
+   "tags": [
+    "culture"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/06.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 6
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Trypsin."
+   ]
+  },
+  {
+   "q": "Cell culture involves:",
+   "options": [
+    "Trypsinisation",
+    "Cell counting",
+    "A CO₂ incubator",
+    "A confocal microscope"
+   ],
+   "why": "An inverted microscope is used, not a confocal one.",
+   "tags": [
+    "culture"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/07.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 7
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "5% CO₂.",
+    "No."
+   ]
+  },
+  {
+   "q": "Cell culture conditions include:",
+   "options": [
+    "A neutral pH",
+    "Suitable culture containers",
+    "Sufficient nutrient medium",
+    "A temperature of 34 °C"
+   ],
+   "why": "37 °C.",
+   "tags": [
+    "culture"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/08.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 8
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "37 °C."
+   ]
+  },
+  {
+   "q": "The plasma membrane is made of:",
+   "options": [
+    "Lipids",
+    "Cholesterol",
+    "Polysaccharides",
+    "Free amino acids"
+   ],
+   "why": "Proteins, not free amino acids.",
+   "tags": [
+    "membrane"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/11.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 11
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Cell coat.",
+    "No."
+   ]
+  },
+  {
+   "q": "Passive permeability:",
+   "options": [
+    "Follows the gradient",
+    "Can use a permease",
+    "Concerns ions",
+    "Uses ATP"
+   ],
+   "why": "Facilitated diffusion uses permeases. No ATP.",
+   "tags": [
+    "passive"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/13.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Facilitated.",
+    "Through channels.",
+    "Active transport."
+   ]
+  },
+  {
+   "q": "Active permeability:",
+   "options": [
+    "Works against the gradient",
+    "Uses pumps",
+    "Uses ion channels",
+    "Concerns macromolecules"
+   ],
+   "why": "Macromolecules use vesicles.",
+   "tags": [
+    "active"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/14.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 14
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Passive.",
+    "Vesicular."
+   ]
+  },
+  {
+   "q": "The Na⁺/K⁺-ATPase:",
+   "options": [
+    "Consumes ATP",
+    "Moves ions",
+    "Is non-specific",
+    "Uses the energy of the gradient"
+   ],
+   "why": "It is specific and creates the gradient.",
+   "tags": [
+    "pump"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/17.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 17
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Specific.",
+    "It builds it."
+   ]
+  },
+  {
+   "q": "The MDR pump:",
+   "options": [
+    "Expels xenobiotics",
+    "Consumes ATP",
+    "Is specific to one drug",
+    "Moves only lipids"
+   ],
+   "why": "Not specific.",
+   "tags": [
+    "MDR"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/18.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 18
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Not specific.",
+    "No."
+   ]
+  },
+  {
+   "q": "Vesicular exchanges are:",
+   "options": [
+    "Endocytosis",
+    "Exocytosis",
+    "Osmosis",
+    "Filtration"
+   ],
+   "why": "Osmosis and filtration are permeability.",
+   "tags": [
+    "vesicles"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/19.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 19
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Permeability.",
+    "Permeability."
+   ]
+  },
+  {
+   "q": "Endocytosis involves:",
+   "options": [
+    "Clathrin",
+    "Vesicles",
+    "Aquaporins",
+    "Permeases"
+   ],
+   "why": "Aquaporins and permeases are permeability.",
+   "tags": [
+    "endocytosis"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/20.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 20
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "No.",
+    "No."
+   ]
+  },
+  {
+   "q": "Exocytosis:",
+   "options": [
+    "Consumes ATP",
+    "Uses SNARE proteins",
+    "Releases saliva",
+    "Moves gases"
+   ],
+   "why": "Gases cross by diffusion.",
+   "tags": [
+    "exocytosis"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/21.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 21
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Secretion.",
+    "No."
+   ]
+  },
+  {
+   "q": "The PKA pathway involves:",
+   "options": [
+    "A GPCR",
+    "Adenylate cyclase",
+    "cAMP",
+    "A tyrosine kinase receptor"
+   ],
+   "why": "RTKs are MAPK.",
+   "tags": [
+    "signalling"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/24.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 24
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "MAPK."
+   ]
+  },
+  {
+   "q": "Cell-cell adhesion molecules (CAMs) include:",
+   "options": [
+    "Selectins",
+    "Cadherins",
+    "ICAMs",
+    "Integrins"
+   ],
+   "why": "In the course, integrins are SAMs for the matrix.",
+   "tags": [
+    "adhesion"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/31.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 31
+    },
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/32.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 32
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "SAM."
+   ]
+  },
+  {
+   "q": "Small G proteins linked to the cytoskeleton are:",
+   "options": [
+    "Rho",
+    "Rac",
+    "Cdc42",
+    "Ran"
+   ],
+   "why": "Ran works in nuclear transport.",
+   "tags": [
+    "cytoskeleton"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/37.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 37
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Nucleus."
+   ]
+  },
+  {
+   "q": "Intermediate filament types by tissue:",
+   "options": [
+    "Cytokeratin in epithelia",
+    "Desmin in muscle",
+    "Vimentin in connective tissue",
+    "GFAP in neurons"
+   ],
+   "why": "GFAP marks glial cells.",
+   "tags": [
+    "IF"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/39.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 39
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Glia."
+   ]
+  },
+  {
+   "q": "Microtubules:",
+   "options": [
+    "Are made of tubulin",
+    "Have protofilaments",
+    "Depolymerise in catastrophe",
+    "Form the contractile ring"
+   ],
+   "why": "The contractile ring is actin.",
+   "tags": [
+    "microtubules"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/40.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 40
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "13.",
+    "Yes.",
+    "Actin."
+   ]
+  },
+  {
+   "q": "The RER:",
+   "options": [
+    "Has flattened cisternae",
+    "Carries ribosomes",
+    "Is the site of protein synthesis",
+    "Detoxifies xenobiotics"
+   ],
+   "why": "Detoxification is in the SER.",
+   "tags": [
+    "RER"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/45.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 45
+    },
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/46.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 46
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "SER."
+   ]
+  },
+  {
+   "q": "The lysosome:",
+   "options": [
+    "Is a spherical vesicle",
+    "Contains lytic enzymes",
+    "Contains catalase",
+    "Contains oxidases"
+   ],
+   "why": "Catalase and oxidases are peroxisomal.",
+   "tags": [
+    "lysosome"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/48.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 48
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Peroxisome.",
+    "Peroxisome."
+   ]
+  },
+  {
+   "q": "The mitochondrial genome:",
+   "options": [
+    "Is circular DNA",
+    "Has 5 to 10 copies per mitochondrion",
+    "Codes about 10% of mitochondrial proteins",
+    "Is inherited from the father"
+   ],
+   "why": "It is maternal.",
+   "tags": [
+    "mtDNA"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/52.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 52
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Mother."
+   ]
+  },
+  {
+   "q": "The interphase nucleus contains:",
+   "options": [
+    "A nuclear envelope",
+    "A nucleolus",
+    "Chromatin",
+    "Condensed chromosomes"
+   ],
+   "why": "Chromosomes condense in mitosis.",
+   "tags": [
+    "nucleus"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/54.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 54
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Mitosis."
+   ]
+  },
+  {
+   "q": "The phases of interphase are:",
+   "options": [
+    "G1",
+    "S",
+    "G2",
+    "Anaphase"
+   ],
+   "why": "Anaphase is mitosis.",
+   "tags": [
+    "cycle"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/58.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 58
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Mitosis."
+   ]
+  },
+  {
+   "q": "The nuclear envelope:",
+   "options": [
+    "Has an outer membrane continuous with the RER",
+    "Has an inner membrane lined by the lamina",
+    "Exchanges molecules through pores",
+    "Has no pores"
+   ],
+   "why": "Several thousand pores.",
+   "tags": [
+    "envelope"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/60.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 60
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "No."
+   ]
+  },
+  {
+   "q": "Factors of cell aging are:",
+   "options": [
+    "Protein glycation",
+    "Oxidative stress",
+    "Telomere shortening",
+    "Telomerase activation"
+   ],
+   "why": "Telomerase protects.",
+   "tags": [
+    "aging"
+   ],
+   "level": "understanding",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/64.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 64
+    },
+    {
+     "src": "files/slides/cellbio1-practice-mcqs/65.jpg",
+     "lec": "Cell biology practice MCQs",
+     "n": 65
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Defence."
+   ]
+  },
+  {
+   "q": "The inverted microscope includes:",
+   "options": [
+    "A light lamp",
+    "Modified objectives",
+    "An electron converter",
+    "A vacuum pump"
+   ],
+   "why": "Electron converters and vacuum pumps belong to electron microscopes.",
+   "tags": [
+    "Midterm 2024"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Light microscope.",
+    "Placed under the stage.",
+    "Electron microscope.",
+    "Electron microscope."
+   ]
+  },
+  {
+   "q": "Biopsy fixation for the light microscope uses:",
+   "options": [
+    "Bouin liquid",
+    "Eosin",
+    "Paraffin"
+   ],
+   "answer": 0,
+   "why": "Eosin is a stain, paraffin is for inclusion.",
+   "notes": [
+    "",
+    "Staining.",
+    "Inclusion."
+   ],
+   "tags": [
+    "Midterm 2024"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {}
+  },
+  {
+   "q": "The confocal microscope includes:",
+   "options": [
+    "An objective",
+    "A photomultiplier",
+    "A pinhole",
+    "An electron beam",
+    "A vacuum pump"
+   ],
+   "why": "It is a laser light microscope.",
+   "tags": [
+    "Midterm 2024"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Detects the light.",
+    "Removes out-of-focus light.",
+    "Electron microscope.",
+    "Electron microscope."
+   ]
+  },
+  {
+   "q": "The scanning electron microscope shows:",
+   "options": [
+    "3D images of cells",
+    "Cell surface relief",
+    "Organelles",
+    "Living cultured cells"
+   ],
+   "why": "Organelles need the TEM, living cells the inverted microscope.",
+   "tags": [
+    "Midterm 2024"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "TEM.",
+    "Inverted microscope."
+   ]
+  },
+  {
+   "q": "Steps of a blood smear include:",
+   "options": [
+    "Spreading blood on the slide",
+    "Air drying",
+    "MGG staining",
+    "Paraffin embedding"
+   ],
+   "why": "Smears are not embedded.",
+   "tags": [
+    "Midterm 2024"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "May-Grünwald Giemsa.",
+    "Biopsies only."
+   ]
+  },
+  {
+   "q": "HES staining of a section:",
+   "options": [
+    "Stains the cytoplasm pink",
+    "Stains the nucleus blue",
+    "Is a special stain"
+   ],
+   "why": "It is a routine stain.",
+   "tags": [
+    "Midterm 2024"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Eosin.",
+    "Haematein.",
+    "Routine."
+   ]
+  },
+  {
+   "q": "Cell culture needs:",
+   "options": [
+    "A nutrient medium",
+    "37 °C",
+    "A laminar flow hood",
+    "An acidic pH",
+    "Low sterility"
+   ],
+   "why": "Neutral pH and strict sterility.",
+   "tags": [
+    "Midterm 2024"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Neutral.",
+    "Strict."
+   ]
+  },
+  {
+   "q": "Cell culture steps include:",
+   "options": [
+    "Trypsinisation of the tissue",
+    "Cell counting",
+    "Adding culture medium",
+    "Cell fixation",
+    "PAS staining"
+   ],
+   "why": "Fixation and PAS are for dead tissue.",
+   "tags": [
+    "Midterm 2024"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "Kills cells.",
+    "Histology."
+   ]
+  },
+  {
+   "q": "The cell membrane contains:",
+   "options": [
+    "Phospholipids",
+    "Carbohydrates",
+    "Integral proteins",
+    "Calcium",
+    "Water"
+   ],
+   "why": "Lipids, proteins and the sugar coat.",
+   "tags": [
+    "Midterm 2024"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Cell coat.",
+    "Yes.",
+    "Not a component.",
+    "Not a component."
+   ]
+  },
+  {
+   "q": "Passive transport:",
+   "options": [
+    "Uses the gradient's energy",
+    "Can use permeases",
+    "Deforms the membrane",
+    "Uses vesicles",
+    "Uses an ATPase"
+   ],
+   "why": "Vesicles and ATPases are other mechanisms.",
+   "tags": [
+    "Midterm 2024"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Facilitated diffusion.",
+    "Vesicular.",
+    "Vesicular.",
+    "Active."
+   ]
+  },
+  {
+   "q": "Active transport involves:",
+   "options": [
+    "ATP",
+    "An ATPase",
+    "Aquaporins"
+   ],
+   "why": "Aquaporins are passive.",
+   "tags": [
+    "Midterm 2024"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Pump.",
+    "Passive."
+   ]
+  },
+  {
+   "q": "The Na⁺/K⁺-ATPase:",
+   "options": [
+    "Is phosphorylated and dephosphorylated",
+    "Changes conformation",
+    "Uses ATP",
+    "Pushes K⁺ out of the cell",
+    "Deforms the membrane"
+   ],
+   "why": "It brings 2 K⁺ in and sends 3 Na⁺ out.",
+   "tags": [
+    "Midterm 2024"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Yes.",
+    "K⁺ goes in.",
+    "No."
+   ]
+  },
+  {
+   "q": "Exocytosis and endocytosis:",
+   "options": [
+    "Involve vesicles",
+    "Deform the plasma membrane",
+    "Concern small molecules",
+    "Use pumps",
+    "Use the gradient's energy"
+   ],
+   "why": "They move macromolecules and use ATP.",
+   "tags": [
+    "Midterm 2024"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "notes": [
+    "Yes.",
+    "Yes.",
+    "Macromolecules.",
+    "No.",
+    "ATP."
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "x0",
+   "type": "text",
+   "front": "RM, TEM, SEM?",
+   "back": "Living cells, organelles, 3D."
+  },
+  {
+   "id": "x1",
+   "type": "text",
+   "front": "Passive vs active?",
+   "back": "Gradient vs pumps and ATP."
+  },
+  {
+   "id": "x2",
+   "type": "text",
+   "front": "Endocytosis vs exocytosis proteins?",
+   "back": "Clathrin vs SNARE."
+  },
+  {
+   "id": "x3",
+   "type": "text",
+   "front": "IF markers?",
+   "back": "Cytokeratin epithelia, desmin muscle, vimentin connective, GFAP glia, neurofilaments neurons."
+  },
+  {
+   "id": "x4",
+   "type": "text",
+   "front": "Cytoskeleton G proteins?",
+   "back": "Rho, Rac, Cdc42."
+  }
+ ],
+ "deeper": [],
+ "resources": [],
+ "checks": [],
+ "sources": [],
+ "verified": "15 Dec 2026",
+ "examProfile": {
+  "weight": 0,
+  "target": 41,
+  "styleNote": "Single-answer and choose-all questions on the slide content."
+ }
+};

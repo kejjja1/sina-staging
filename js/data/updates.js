@@ -2,6 +2,17 @@
    Style: short changelog lines, developer voice (Added / Fixed / Changed), no "you". */
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
+  { date: "21 December 2026", items: [
+    "Added: Clinical case bank, with 590 short cases of one question each across Anatomy 3, Semiology, Physiology, Clinical Biochemistry and First Aid. Of these, 484 are real-life cases published in medical journals."
+  ] },
+  { date: "19 December 2026", items: [
+    { t: "Good luck for exams!", confetti: "exams" },
+    "New: Clinical cases. 124 real patient cases from published medical journals, covering Physiology, Anatomy 3, Semiology, Clinical Biochemistry and First Aid. Answer questions written in the style of our professors' midterms. Every answer links back to the lectures and slides it comes from. The journal is shown at the start and the full article + diagnosis at the end.",
+    "Brought back the suggested quiz feature: choose how many questions from inside a quiz."
+  ] },
+  { date: "17 December 2026", items: [
+    "Added: 2 Clinical Biochemistry past papers as quiz and PDF."
+  ] },
   { date: "16 December 2026", items: [
     "Added: a Flashcards page listing every deck, with search, year and semester filters, switches to keep cards out of reviews, and an Anki download of whatever stays on.",
     "Added: a slide behind 1,499 more questions, with the lines that carry the answer highlighted.",

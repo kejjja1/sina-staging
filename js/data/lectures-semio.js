@@ -695,6 +695,7 @@ SINA.lectures["semio-resp-symptoms"] = {
   },
   {
    "q": "Indicate the most likely respiratory diseases diagnosed in an adult over 40:",
+   "beyond": true,
    "options": [
     "COPD",
     "Pulmonary fibrosis",
@@ -3229,6 +3230,7 @@ SINA.lectures["semio-resp-symptoms"] = {
   },
   {
    "q": "A 40-year-old has coughed up about 150 mL of purulent sputum every morning for years. Which diagnosis fits best?",
+   "slides": [{"src": "files/slides/semio-resp-symptoms/10.jpg", "lec": "Respiratory clinical symptoms", "n": 10}, {"src": "files/slides/semio-resp-symptoms/25.jpg", "lec": "Respiratory clinical symptoms", "n": 25}],
    "options": [
     "ACE inhibitor cough",
     "Asthma",
@@ -3237,13 +3239,6 @@ SINA.lectures["semio-resp-symptoms"] = {
    ],
    "answer": 2,
    "why": "Slides 10, 24 and 25: a morning productive cough, the 'bronchial cleansing', points to bronchiectasis; over 100 mL a day is bronchorrhoea.",
-   "slides": [
-    {
-     "src": "files/slides/semio-resp-symptoms/25.jpg",
-     "lec": "Respiratory clinical symptoms",
-     "n": 25
-    }
-   ],
    "notes": [
     "ACE inhibitors give a dry cough.",
     "Asthma gives a nocturnal cough with scant pearly sputum.",
@@ -5589,6 +5584,8 @@ SINA.lectures["semio-resp-symptoms"] = {
   },
   {
    "q": "Indicate the symptoms that must prompt you to hospitalize patients with acute dyspnea:",
+   "slides": [{"src": "files/slides/semio-resp-symptoms/72.jpg", "lec": "Respiratory clinical symptoms", "n": 72}],
+   "beyond": true,
    "options": [
     "Cyanosis",
     "Pursed lips breathing",
@@ -6838,6 +6835,7 @@ SINA.lectures["semio-resp-symptoms"] = {
   },
   {
    "q": "A 57-year-old man with a known peptic ulcer has had fever and a productive cough for 3 days. He says he 'threw up blood' this morning: about a tablespoon of bright red blood, full of small bubbles, that came up during a bout of coughing. He had felt slightly sick just before. Which findings argue for a respiratory source of the blood?",
+   "slides": [{"src": "files/slides/semio-resp-symptoms/39.jpg", "lec": "Respiratory clinical symptoms", "n": 39}],
    "options": [
     "The blood was bright red and full of small bubbles",
     "Fever and a productive cough for 3 days",
@@ -6966,6 +6964,7 @@ SINA.lectures["semio-resp-symptoms"] = {
   },
   {
    "q": "A 63-year-old smoker has coughed up mucous sputum every morning for years. Over the last 2 months his cough has changed: it is now there all day, it has a double tone, and his voice is hoarse. He has lost 5 kg. How should the change be read?",
+   "slides": [{"src": "files/slides/semio-resp-symptoms/12.jpg", "lec": "Respiratory clinical symptoms", "n": 12}, {"src": "files/slides/semio-resp-symptoms/09.jpg", "lec": "Respiratory clinical symptoms", "n": 9}],
    "options": [
     "The double tone and hoarseness point to asthma triggered by speech and laughter",
     "It is a subacute cough, because the change is only 2 months old",
@@ -7024,6 +7023,7 @@ SINA.lectures["semio-resp-symptoms"] = {
   },
   {
    "q": "A 69-year-old hypertensive woman has been increasingly breathless for 3 months. She coughs as soon as she lies flat, and twice this week she woke at night gasping and had to sit up on the edge of the bed. She is also breathless climbing stairs, and her breathlessness is mostly at night. Which features point to the heart rather than to asthma?",
+   "slides": [{"src": "files/slides/semio-resp-symptoms/76.jpg", "lec": "Respiratory clinical symptoms", "n": 76}, {"src": "files/slides/semio-resp-symptoms/11.jpg", "lec": "Respiratory clinical symptoms", "n": 11}],
    "options": [
     "Breathlessness when climbing stairs",
     "Breathlessness that comes mostly at night",
@@ -10262,7 +10262,7 @@ SINA.lectures["semio-resp-exam"] = {
     "Lasts through all of expiration",
     "Comes from air passing from the bronchioles into the alveoli",
     "Is the normal parenchymal noise heard over both lungs",
-    "Is heard only over the sternum"
+    "Is heard mainly over the sternum"
    ],
    "answers": [
     0,
@@ -10535,7 +10535,7 @@ SINA.lectures["semio-resp-exam"] = {
   {
    "q": "Increased vesicular breathing:",
    "options": [
-    "Has no semiological interest",
+    "Points to no particular lesion",
     "Points to a pleural effusion",
     "Points to upper airway obstruction",
     "Points to advanced emphysema"
@@ -11319,6 +11319,7 @@ SINA.lectures["semio-resp-exam"] = {
   },
   {
    "q": "A 52-year-old has had a fever of 39 °C and a productive cough for 4 days. Percussion at the right base is dull. A colleague thinks of a pleural effusion. Which further findings over the dull area would point to a consolidation instead?",
+   "slides": [{"src": "files/slides/semio-resp-exam/42.jpg", "lec": "Respiratory clinical examination", "n": 42}, {"src": "files/slides/semio-resp-exam/31.jpg", "lec": "Respiratory clinical examination", "n": 31}],
    "options": [
     "Vocal resonance decreased over the dull area",
     "Tactile fremitus increased compared with the left",
@@ -11382,6 +11383,7 @@ SINA.lectures["semio-resp-exam"] = {
   },
   {
    "q": "A 68-year-old ex-smoker has been treated for asthma for 2 months because of noisy breathing, without any benefit. You hear a loud, musical sound of a single pitch on every inspiration, loudest over the neck, and the breath sounds are reduced equally over both lungs. How should these findings be read?",
+   "slides": [{"src": "files/slides/semio-resp-exam/41.jpg", "lec": "Respiratory clinical examination", "n": 41}, {"src": "files/slides/semio-resp-exam/39.jpg", "lec": "Respiratory clinical examination", "n": 39}],
    "options": [
     "Narrowed small bronchi of asthma, explaining both the noise and the quiet chest",
     "Advanced emphysema, which reduces breath sounds over both lungs",
@@ -11440,6 +11442,7 @@ SINA.lectures["semio-resp-exam"] = {
   },
   {
    "q": "A 41-year-old was treated 2 years ago for a tuberculous pleurisy on the right. He is now breathless on exertion. On inspection his right hemithorax is flattened and sunken and moves less than the left; percussion over it is dull. What is the most likely explanation?",
+   "slides": [{"src": "files/slides/semio-resp-exam/07.jpg", "lec": "Respiratory clinical examination", "n": 7}, {"src": "files/slides/semio-resp-exam/35.jpg", "lec": "Respiratory clinical examination", "n": 35}],
    "options": [
     "A right pneumothorax with the lung collapsed",
     "A new right pleural effusion, filling the whole hemithorax",
@@ -12733,7 +12736,7 @@ SINA.lectures["semio-resp-syndromes"] = {
     3
    ],
    "multi": true,
-   "why": "Pleural biopsy and thoracoscopy are the steps that confirm the cause of a pleurisy. The X-ray shows the pleural opacity, and thoracentesis confirms the effusion and samples it.",
+   "why": "Pleural biopsy and thoracoscopy are the steps that confirm the cause of a pleurisy. Pleural biopsy is on slide 17. Thoracoscopy is on the next lecture slide, which is not in the site's slide set. The X-ray shows the pleural opacity, and thoracentesis confirms the effusion and samples it.",
    "slides": [
     {
      "src": "files/slides/semio-resp-syndromes/17.jpg",
@@ -13173,6 +13176,7 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "Functional signs of air effusion syndrome are:",
+   "slides": [{"src": "files/slides/semio-resp-syndromes/26.jpg", "lec": "Thoracic syndromes", "n": 26}],
    "options": [
     "A very severe, stab-like chest pain",
     "A progressive onset over days",
@@ -13209,6 +13213,7 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "The pain of a pneumothorax is typically felt:",
+   "slides": [{"src": "files/slides/semio-resp-syndromes/26.jpg", "lec": "Thoracic syndromes", "n": 26}],
    "options": [
     "Under the breast or under the scapula",
     "In the epigastrium, spreading to the back",
@@ -14713,6 +14718,7 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "Bullous emphysema:",
+   "slides": [{"src": "files/slides/semio-resp-syndromes/45.jpg", "lec": "Thoracic syndromes", "n": 45}],
    "options": [
     "Is an acute inflammation of the bronchial mucosa",
     "Has an anatomopathological definition",
@@ -14748,6 +14754,7 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "The two types of emphysema in the lecture are:",
+   "slides": [{"src": "files/slides/semio-resp-syndromes/45.jpg", "lec": "Thoracic syndromes", "n": 45}],
    "options": [
     "Panlobular",
     "Interstitial",
@@ -15448,6 +15455,7 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "Physical signs of chronic bronchitis are:",
+   "beyond": true,
    "options": [
     "Increased tactile fremitus",
     "Cyanosis in some patients",
@@ -15462,13 +15470,6 @@ SINA.lectures["semio-resp-syndromes"] = {
    ],
    "multi": true,
    "why": "Chronic bronchitis: distended thorax and digital clubbing, with or without cyanosis.",
-   "slides": [
-    {
-     "src": "files/slides/semio-resp-syndromes/54.jpg",
-     "lec": "Thoracic syndromes",
-     "n": 54
-    }
-   ],
    "notes": [
     "Increased fremitus is consolidation or a cavity.",
     "",
@@ -15814,6 +15815,7 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "Mediastinal syndrome:",
+   "beyond": true,
    "options": [
     "Is defined by air in the mediastinum",
     "Is a set of clinical and/or radiological signs of mediastinal damage",
@@ -15846,6 +15848,7 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "Respiratory signs of a mediastinal syndrome are:",
+   "slides": [{"src": "files/slides/semio-resp-syndromes/75.jpg", "lec": "Thoracic syndromes", "n": 75}],
    "options": [
     "Hemoptysis, which is rare",
     "Morning bronchorrhea",
@@ -16139,6 +16142,8 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "In superior vena cava syndrome, imaging usually shows an opacity in contact with the vein. If there is no opacity, consider:",
+   "slides": [{"src": "files/slides/semio-resp-syndromes/65.jpg", "lec": "Thoracic syndromes", "n": 65}],
+   "beyond": true,
    "options": [
     "A thymoma",
     "An endothoracic goiter",
@@ -16171,6 +16176,7 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "Inferior vena cava syndrome gives:",
+   "slides": [{"src": "files/slides/semio-resp-syndromes/70.jpg", "lec": "Thoracic syndromes", "n": 70}],
    "options": [
     "Hepatomegaly",
     "Ascites",
@@ -16564,6 +16570,7 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "Nervous signs of a mediastinal syndrome include:",
+   "slides": [{"src": "files/slides/semio-resp-syndromes/75.jpg", "lec": "Thoracic syndromes", "n": 75}],
    "options": [
     "Dysphonia or a bitonal voice",
     "Hiccups",
@@ -16600,6 +16607,7 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "A patient with dysphagia has a posterior mediastinal opacity compressing the oesophagus. Which lesion does the lecture give for this picture?",
+   "slides": [{"src": "files/slides/semio-resp-syndromes/74.jpg", "lec": "Thoracic syndromes", "n": 74}],
    "options": [
     "Thymoma",
     "Neurinoma",
@@ -16964,6 +16972,7 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "Indicate the correct propositions regarding the frontal view of a Chest X-ray with acceptable quality and normal lung image:",
+   "beyond": true,
    "options": [
     "Right hemidiaphragm being in a higher position than the left hemidiaphragm",
     "Fine markings of the pulmonary vessels visible at the lung periphery",
@@ -17023,6 +17032,8 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "Indicate the correct propositions regarding the frontal view of a Chest X-ray with acceptable quality and abnormal lung image:",
+   "slides": [{"src": "files/slides/semio-resp-syndromes/21.jpg", "lec": "Thoracic syndromes", "n": 21}, {"src": "files/slides/semio-resp-syndromes/02.jpg", "lec": "Thoracic syndromes", "n": 2}],
+   "beyond": true,
    "options": [
     "Presence of air in the pleura: pneumothorax",
     "Presence of air in the mediastinum: pneumomediastinum",
@@ -17090,7 +17101,7 @@ SINA.lectures["semio-resp-syndromes"] = {
     4
    ],
    "multi": true,
-   "why": "The lecture slides do not compare these three diseases. In standard semiology each item fits at least one of them: dyspnoea and chronic cough all three; wheezing and hyperinflation asthma and COPD; sputum COPD and asthma.",
+   "why": "Beyond the course: the lecture slides do not compare these three diseases. In standard semiology each item fits at least one of them: dyspnoea and chronic cough all three; wheezing and hyperinflation asthma and COPD; sputum COPD and asthma.",
    "notes": [
     "",
     "",
@@ -17124,10 +17135,18 @@ SINA.lectures["semio-resp-syndromes"] = {
      "t": "CDC NIOSH: work-related asthma symptoms",
      "u": "https://www.cdc.gov/niosh/topics/asthma/epidemiology-and-pathophysiology.html"
     }
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/46.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 46
+    }
    ]
   },
   {
    "q": "Indicate the clinical symptoms or radiological characteristics which can only be found in patients with chronic obstructive pulmonary disease (COPD) and not in patients with pulmonary fibrosis:",
+   "beyond": true,
    "options": [
     "Dyspnea",
     "Lung hyperinflation seen on Chest X-Ray",
@@ -17230,6 +17249,7 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "Indicate the clinical symptoms or radiological characteristics which can only be found in patients with asthma and not in patients with pulmonary fibrosis:",
+   "beyond": true,
    "options": [
     "Lung hyperinflation seen on Chest X-Ray",
     "Production of sputum",
@@ -17523,7 +17543,7 @@ SINA.lectures["semio-resp-syndromes"] = {
     2
    ],
    "multi": true,
-   "why": "The X-ray is normal in acute bronchitis and may be normal or show emphysema in chronic bronchitis. A pneumothorax and a consolidation have their own X-ray signs.",
+   "why": "The X-ray is normal in acute bronchitis. In chronic bronchitis it may be normal or show emphysema, as stated on the lecture's chronic bronchitis slide, which is not in the site's slide set. A pneumothorax and a consolidation have their own X-ray signs.",
    "slides": [
     {
      "src": "files/slides/semio-resp-syndromes/54.jpg",
@@ -17655,6 +17675,7 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "A 67-year-old heavy smoker is breathless. The chest X-ray shows a dense, homogeneous opacity filling the whole left hemithorax. The trachea is pulled to the left and the left ribs are crowded together. Percussion of the left chest is dull. What is the most likely mechanism?",
+   "slides": [{"src": "files/slides/semio-resp-syndromes/42.jpg", "lec": "Thoracic syndromes", "n": 42}, {"src": "files/slides/semio-resp-syndromes/43.jpg", "lec": "Thoracic syndromes", "n": 43}],
    "options": [
     "A non-retracted pneumonia of the whole left lung",
     "Collapse of the left lung behind a bronchial obstruction, such as a tumour",
@@ -17713,6 +17734,7 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "A 64-year-old with known bullous emphysema has a barrel chest and is hyperresonant on both sides at his usual visits. Today he has a sudden, stabbing pain under the right shoulder blade and is much more breathless. Which findings point to a new event rather than to his emphysema?",
+   "slides": [{"src": "files/slides/semio-resp-syndromes/26.jpg", "lec": "Thoracic syndromes", "n": 26}, {"src": "files/slides/semio-resp-syndromes/28.jpg", "lec": "Thoracic syndromes", "n": 28}],
    "options": [
     "Hyperresonance over the right chest",
     "On X-ray, a thin pleural line with no lung markings beyond it",
@@ -17775,6 +17797,7 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "A 26-year-old has had night sweats, fever and a right pleural effusion for 3 weeks. Thoracentesis returns clear, yellow fluid with an albumin of 41 g/L. How should the fluid be read?",
+   "slides": [{"src": "files/slides/semio-resp-syndromes/16.jpg", "lec": "Thoracic syndromes", "n": 16}],
    "options": [
     "A transudate, since an exudate would look purulent",
     "Neither, since albumin cannot classify pleural fluid",
@@ -17833,6 +17856,7 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "A 58-year-old smoker has had headaches, dizziness and ringing in the ears for 2 weeks. His eyelids are puffy each morning and his neck veins are distended. The chest X-ray shows a right upper mediastinal opacity. Which findings would show that this syndrome has moved to its late stage?",
+   "slides": [{"src": "files/slides/semio-resp-syndromes/67.jpg", "lec": "Thoracic syndromes", "n": 67}, {"src": "files/slides/semio-resp-syndromes/66.jpg", "lec": "Thoracic syndromes", "n": 66}],
    "options": [
     "Turgid jugular veins",
     "Puffy eyelids on waking",
@@ -18521,7 +18545,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/04.jpg",
+     "src": "files/slides/semio-cv-intro/05.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 5
     }
@@ -18566,7 +18590,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/11.jpg",
+     "src": "files/slides/semio-cv-intro/12.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 12
     }
@@ -18611,7 +18635,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/16.jpg",
+     "src": "files/slides/semio-cv-intro/17.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 17
     }
@@ -18656,7 +18680,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/18.jpg",
+     "src": "files/slides/semio-cv-intro/19.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 19
     }
@@ -18701,7 +18725,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/18.jpg",
+     "src": "files/slides/semio-cv-intro/19.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 19
     }
@@ -18746,7 +18770,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/08.jpg",
+     "src": "files/slides/semio-cv-intro/09.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 9
     }
@@ -18792,7 +18816,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/09.jpg",
+     "src": "files/slides/semio-cv-intro/10.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 10
     }
@@ -18838,7 +18862,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/13.jpg",
+     "src": "files/slides/semio-cv-intro/14.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 14
     }
@@ -18884,7 +18908,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/13.jpg",
+     "src": "files/slides/semio-cv-intro/14.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 14
     }
@@ -18929,7 +18953,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/18.jpg",
+     "src": "files/slides/semio-cv-intro/19.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 19
     }
@@ -18982,9 +19006,9 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/03.jpg",
+     "src": "files/slides/semio-cv-intro/02.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 3
+     "n": 2
     }
    ],
    "refs": [
@@ -19027,7 +19051,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/05.jpg",
+     "src": "files/slides/semio-cv-intro/06.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 6
     }
@@ -19073,7 +19097,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/11.jpg",
+     "src": "files/slides/semio-cv-intro/12.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 12
     }
@@ -19179,12 +19203,12 @@ SINA.lectures["semio-cv-intro"] = {
    },
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/13.jpg",
+     "src": "files/slides/semio-cv-intro/14.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 14
     },
     {
-     "src": "files/slides/semio-cv-intro/16.jpg",
+     "src": "files/slides/semio-cv-intro/17.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 17
     }
@@ -19253,22 +19277,22 @@ SINA.lectures["semio-cv-intro"] = {
    },
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/08.jpg",
+     "src": "files/slides/semio-cv-intro/09.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 9
     },
     {
-     "src": "files/slides/semio-cv-intro/09.jpg",
+     "src": "files/slides/semio-cv-intro/10.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 10
     },
     {
-     "src": "files/slides/semio-cv-intro/13.jpg",
+     "src": "files/slides/semio-cv-intro/14.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 14
     },
     {
-     "src": "files/slides/semio-cv-intro/16.jpg",
+     "src": "files/slides/semio-cv-intro/17.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 17
     }
@@ -19329,7 +19353,7 @@ SINA.lectures["semio-cv-intro"] = {
    },
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/08.jpg",
+     "src": "files/slides/semio-cv-intro/09.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 9
     }
@@ -19402,7 +19426,7 @@ SINA.lectures["semio-cv-intro"] = {
    },
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/13.jpg",
+     "src": "files/slides/semio-cv-intro/14.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 14
     }
@@ -19450,7 +19474,7 @@ SINA.lectures["semio-cv-intro"] = {
    },
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/16.jpg",
+     "src": "files/slides/semio-cv-intro/17.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 17
     }
@@ -19499,7 +19523,7 @@ SINA.lectures["semio-cv-intro"] = {
    },
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/20.jpg",
+     "src": "files/slides/semio-cv-intro/21.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 21
     }
@@ -19543,7 +19567,7 @@ SINA.lectures["semio-cv-intro"] = {
    },
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/09.jpg",
+     "src": "files/slides/semio-cv-intro/10.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 10
     }
@@ -19617,7 +19641,7 @@ SINA.lectures["semio-cv-intro"] = {
    },
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/13.jpg",
+     "src": "files/slides/semio-cv-intro/14.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 14
     }
@@ -19735,7 +19759,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/04.jpg",
+     "src": "files/slides/semio-cv-intro/05.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 5
     }
@@ -19778,12 +19802,12 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/05.jpg",
+     "src": "files/slides/semio-cv-intro/06.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 6
     },
     {
-     "src": "files/slides/semio-cv-intro/06.jpg",
+     "src": "files/slides/semio-cv-intro/07.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 7
     }
@@ -19826,12 +19850,12 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/05.jpg",
+     "src": "files/slides/semio-cv-intro/06.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 6
     },
     {
-     "src": "files/slides/semio-cv-intro/06.jpg",
+     "src": "files/slides/semio-cv-intro/07.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 7
     }
@@ -19875,7 +19899,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/09.jpg",
+     "src": "files/slides/semio-cv-intro/10.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 10
     }
@@ -19910,7 +19934,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/09.jpg",
+     "src": "files/slides/semio-cv-intro/10.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 10
     }
@@ -19978,12 +20002,12 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/09.jpg",
+     "src": "files/slides/semio-cv-intro/10.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 10
     },
     {
-     "src": "files/slides/semio-cv-intro/13.jpg",
+     "src": "files/slides/semio-cv-intro/14.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 14
     }
@@ -20025,14 +20049,15 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/13.jpg",
+     "src": "files/slides/semio-cv-intro/16.jpg",
      "lec": "Cardiovascular semiology: introduction",
-     "n": 14
+     "n": 16
     }
    ]
   },
   {
    "q": "Clubbing of the fingers or toes:",
+   "slides": [{"src": "files/slides/semio-cv-intro/11.jpg", "lec": "Cardiovascular semiology: introduction", "n": 11}],
    "options": [
     "Makes the distal part look narrower and pointed",
     "Is always a sign of disease",
@@ -20093,7 +20118,24 @@ SINA.lectures["semio-cv-intro"] = {
     "clubbing - chronic hypoxaemia"
    ],
    "level": "vignette",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-intro/11.jpg",
+     "lec": "Cardiovascular semiology: introduction",
+     "n": 11
+    },
+    {
+     "src": "files/slides/semio-cv-intro/15.jpg",
+     "lec": "Cardiovascular semiology: introduction",
+     "n": 15
+    },
+    {
+     "src": "files/slides/semio-cv-intro/16.jpg",
+     "lec": "Cardiovascular semiology: introduction",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Indicate the correct statements about cyanosis:",
@@ -20131,9 +20173,14 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/11.jpg",
+     "src": "files/slides/semio-cv-intro/12.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 12
+    },
+    {
+     "src": "files/slides/semio-cv-intro/13.jpg",
+     "lec": "Cardiovascular semiology: introduction",
+     "n": 13
     }
    ]
   },
@@ -20174,7 +20221,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/18.jpg",
+     "src": "files/slides/semio-cv-intro/19.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 19
     }
@@ -20234,7 +20281,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/18.jpg",
+     "src": "files/slides/semio-cv-intro/19.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 19
     }
@@ -20269,7 +20316,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/18.jpg",
+     "src": "files/slides/semio-cv-intro/19.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 19
     }
@@ -20329,12 +20376,12 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/16.jpg",
+     "src": "files/slides/semio-cv-intro/17.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 17
     },
     {
-     "src": "files/slides/semio-cv-intro/18.jpg",
+     "src": "files/slides/semio-cv-intro/19.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 19
     }
@@ -20377,7 +20424,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/19.jpg",
+     "src": "files/slides/semio-cv-intro/20.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 20
     }
@@ -20420,7 +20467,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/19.jpg",
+     "src": "files/slides/semio-cv-intro/20.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 20
     }
@@ -20462,7 +20509,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/19.jpg",
+     "src": "files/slides/semio-cv-intro/20.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 20
     }
@@ -20497,7 +20544,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/19.jpg",
+     "src": "files/slides/semio-cv-intro/20.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 20
     }
@@ -20532,7 +20579,7 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/20.jpg",
+     "src": "files/slides/semio-cv-intro/21.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 21
     }
@@ -20599,12 +20646,12 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/08.jpg",
+     "src": "files/slides/semio-cv-intro/09.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 9
     },
     {
-     "src": "files/slides/semio-cv-intro/09.jpg",
+     "src": "files/slides/semio-cv-intro/10.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 10
     }
@@ -20647,12 +20694,12 @@ SINA.lectures["semio-cv-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-intro/09.jpg",
+     "src": "files/slides/semio-cv-intro/10.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 10
     },
     {
-     "src": "files/slides/semio-cv-intro/13.jpg",
+     "src": "files/slides/semio-cv-intro/14.jpg",
      "lec": "Cardiovascular semiology: introduction",
      "n": 14
     }
@@ -20660,6 +20707,7 @@ SINA.lectures["semio-cv-intro"] = {
   },
   {
    "q": "A 71-year-old woman with long-standing chronic bronchitis has had swollen ankles for a month. Which further findings would support right heart failure as the cause of her swelling?",
+   "slides": [{"src": "files/slides/semio-cv-intro/20.jpg", "lec": "Cardiovascular semiology: introduction", "n": 20}, {"src": "files/slides/semio-cv-intro/19.jpg", "lec": "Cardiovascular semiology: introduction", "n": 19}],
    "options": [
     "An enlarged liver and ascites",
     "A jugular column that rises to 6 cm on liver pressure, then falls back at once",
@@ -20723,6 +20771,7 @@ SINA.lectures["semio-cv-intro"] = {
   },
   {
    "q": "A 63-year-old man has had diabetes for 15 years and poorly controlled hypertension. At a routine eye check, the ophthalmologist sees several red spots with white centres on his retina. He has no fever, no new murmur and no lesions on his hands or feet. A colleague wants to admit him for infective endocarditis. What is the best reading?",
+   "slides": [{"src": "files/slides/semio-cv-intro/10.jpg", "lec": "Cardiovascular semiology: introduction", "n": 10}],
    "options": [
     "Endocarditis is proven, since Roth spots are its classic sign",
     "The spots signify hypercholesterolaemia, common in diabetes, so lipids come next",
@@ -20788,6 +20837,7 @@ SINA.lectures["semio-cv-intro"] = {
   },
   {
    "q": "A 59-year-old woman had a left mastectomy with removal of the axillary nodes 3 years ago. She arrives late and out of breath, has blood drawn from her right arm, and a minute later the nurse measures her blood pressure on the left arm through her thin sleeve: 164/98 mmHg. What should you do?",
+   "slides": [{"src": "files/slides/semio-cv-intro/03.jpg", "lec": "Cardiovascular semiology: introduction", "n": 3}],
    "options": [
     "Repeat at once on the left arm with the sleeve rolled up",
     "After 3 to 5 minutes of rest, repeat on her bare right arm",
@@ -21195,9 +21245,9 @@ SINA.lectures["semio-cv-lhf"] = {
      "n": 2
     },
     {
-     "src": "files/slides/semio-cv-lhf/19.jpg",
+     "src": "files/slides/semio-cv-lhf/21.jpg",
      "lec": "Left heart failure",
-     "n": 15
+     "n": 21
     }
    ],
    "refs": [
@@ -21279,9 +21329,14 @@ SINA.lectures["semio-cv-lhf"] = {
    },
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/21.jpg",
+     "src": "files/slides/semio-cv-lhf/23.jpg",
      "lec": "Left heart failure",
-     "n": 16
+     "n": 23
+    },
+    {
+     "src": "files/slides/semio-cv-lhf/24.jpg",
+     "lec": "Left heart failure",
+     "n": 24
     }
    ],
    "refs": [
@@ -21345,17 +21400,17 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/06.jpg",
      "lec": "Left heart failure",
-     "n": 4
-    },
-    {
-     "src": "files/slides/semio-cv-lhf/17.jpg",
-     "lec": "Left heart failure",
-     "n": 13
+     "n": 6
     },
     {
      "src": "files/slides/semio-cv-lhf/19.jpg",
      "lec": "Left heart failure",
-     "n": 15
+     "n": 19
+    },
+    {
+     "src": "files/slides/semio-cv-lhf/21.jpg",
+     "lec": "Left heart failure",
+     "n": 21
     }
    ],
    "refs": [
@@ -21462,12 +21517,12 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/06.jpg",
      "lec": "Left heart failure",
-     "n": 4
+     "n": 6
     },
     {
-     "src": "files/slides/semio-cv-lhf/19.jpg",
+     "src": "files/slides/semio-cv-lhf/21.jpg",
      "lec": "Left heart failure",
-     "n": 15
+     "n": 21
     }
    ],
    "refs": [
@@ -21550,9 +21605,9 @@ SINA.lectures["semio-cv-lhf"] = {
    },
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/21.jpg",
+     "src": "files/slides/semio-cv-lhf/23.jpg",
      "lec": "Left heart failure",
-     "n": 16
+     "n": 23
     }
    ],
    "refs": [
@@ -21610,7 +21665,7 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/06.jpg",
      "lec": "Left heart failure",
-     "n": 4
+     "n": 6
     }
    ],
    "refs": [
@@ -21687,12 +21742,12 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/04.jpg",
      "lec": "Left heart failure",
-     "n": 3
+     "n": 4
     },
     {
      "src": "files/slides/semio-cv-lhf/06.jpg",
      "lec": "Left heart failure",
-     "n": 4
+     "n": 6
     }
    ],
    "refs": [
@@ -21762,12 +21817,12 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/06.jpg",
      "lec": "Left heart failure",
-     "n": 4
+     "n": 6
     },
     {
-     "src": "files/slides/semio-cv-lhf/12.jpg",
+     "src": "files/slides/semio-cv-lhf/14.jpg",
      "lec": "Left heart failure",
-     "n": 10
+     "n": 14
     }
    ],
    "refs": [
@@ -21820,12 +21875,12 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/06.jpg",
      "lec": "Left heart failure",
-     "n": 4
+     "n": 6
     },
     {
-     "src": "files/slides/semio-cv-lhf/19.jpg",
+     "src": "files/slides/semio-cv-lhf/21.jpg",
      "lec": "Left heart failure",
-     "n": 15
+     "n": 21
     }
    ],
    "refs": [
@@ -21901,9 +21956,9 @@ SINA.lectures["semio-cv-lhf"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/12.jpg",
+     "src": "files/slides/semio-cv-lhf/14.jpg",
      "lec": "Left heart failure",
-     "n": 10
+     "n": 14
     }
    ],
    "refs": [
@@ -21971,9 +22026,9 @@ SINA.lectures["semio-cv-lhf"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/12.jpg",
+     "src": "files/slides/semio-cv-lhf/14.jpg",
      "lec": "Left heart failure",
-     "n": 10
+     "n": 14
     }
    ],
    "refs": [
@@ -22016,9 +22071,9 @@ SINA.lectures["semio-cv-lhf"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/09.jpg",
+     "src": "files/slides/semio-cv-lhf/11.jpg",
      "lec": "Left heart failure",
-     "n": 8
+     "n": 11
     }
    ],
    "refs": [
@@ -22109,14 +22164,14 @@ SINA.lectures["semio-cv-lhf"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/10.jpg",
-     "lec": "Left heart failure",
-     "n": 9
-    },
-    {
      "src": "files/slides/semio-cv-lhf/12.jpg",
      "lec": "Left heart failure",
-     "n": 10
+     "n": 12
+    },
+    {
+     "src": "files/slides/semio-cv-lhf/14.jpg",
+     "lec": "Left heart failure",
+     "n": 14
     }
    ],
    "refs": [
@@ -22159,9 +22214,9 @@ SINA.lectures["semio-cv-lhf"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/10.jpg",
+     "src": "files/slides/semio-cv-lhf/12.jpg",
      "lec": "Left heart failure",
-     "n": 9
+     "n": 12
     }
    ],
    "refs": [
@@ -22236,9 +22291,9 @@ SINA.lectures["semio-cv-lhf"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/09.jpg",
+     "src": "files/slides/semio-cv-lhf/11.jpg",
      "lec": "Left heart failure",
-     "n": 8
+     "n": 11
     }
    ],
    "refs": [
@@ -22281,9 +22336,9 @@ SINA.lectures["semio-cv-lhf"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/14.jpg",
+     "src": "files/slides/semio-cv-lhf/16.jpg",
      "lec": "Left heart failure",
-     "n": 11
+     "n": 16
     }
    ],
    "refs": [
@@ -22333,9 +22388,9 @@ SINA.lectures["semio-cv-lhf"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/17.jpg",
+     "src": "files/slides/semio-cv-lhf/19.jpg",
      "lec": "Left heart failure",
-     "n": 13
+     "n": 19
     }
    ],
    "refs": [
@@ -22413,7 +22468,12 @@ SINA.lectures["semio-cv-lhf"] = {
     {
      "src": "files/slides/semio-cv-lhf/06.jpg",
      "lec": "Left heart failure",
-     "n": 4
+     "n": 6
+    },
+    {
+     "src": "files/slides/semio-cv-lhf/07.jpg",
+     "lec": "Left heart failure",
+     "n": 7
     }
    ],
    "refs": [
@@ -22456,9 +22516,9 @@ SINA.lectures["semio-cv-lhf"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/19.jpg",
+     "src": "files/slides/semio-cv-lhf/21.jpg",
      "lec": "Left heart failure",
-     "n": 15
+     "n": 21
     }
    ],
    "refs": [
@@ -22499,6 +22559,7 @@ SINA.lectures["semio-cv-lhf"] = {
   },
   {
    "q": "Indicate the causes of congestive heart failure shown in the lecture:",
+   "slides": [{"src": "files/slides/semio-cv-lhf/17.jpg", "lec": "Left heart failure", "n": 17}],
    "options": [
     "Coronary artery disease",
     "Diabetes",
@@ -22546,6 +22607,7 @@ SINA.lectures["semio-cv-lhf"] = {
   },
   {
    "q": "Indicate the symptoms of left heart failure:",
+   "slides": [{"src": "files/slides/semio-cv-lhf/08.jpg", "lec": "Left heart failure", "n": 8}],
    "options": [
     "Dizziness or lightheadedness",
     "Sudden weight loss",
@@ -22619,9 +22681,9 @@ SINA.lectures["semio-cv-lhf"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/21.jpg",
+     "src": "files/slides/semio-cv-lhf/23.jpg",
      "lec": "Left heart failure",
-     "n": 16
+     "n": 23
     }
    ],
    "refs": [
@@ -22689,9 +22751,9 @@ SINA.lectures["semio-cv-lhf"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/21.jpg",
+     "src": "files/slides/semio-cv-lhf/23.jpg",
      "lec": "Left heart failure",
-     "n": 16
+     "n": 23
     }
    ],
    "refs": [
@@ -22707,6 +22769,7 @@ SINA.lectures["semio-cv-lhf"] = {
   },
   {
    "q": "Besides breathlessness, indicate other symptoms of pulmonary edema:",
+   "slides": [{"src": "files/slides/semio-cv-lhf/24.jpg", "lec": "Left heart failure", "n": 24}],
    "options": [
     "Flushed, warm skin",
     "Decrease in level of alertness",
@@ -22780,9 +22843,9 @@ SINA.lectures["semio-cv-lhf"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-lhf/19.jpg",
+     "src": "files/slides/semio-cv-lhf/21.jpg",
      "lec": "Left heart failure",
-     "n": 15
+     "n": 21
     }
    ],
    "refs": [
@@ -22798,6 +22861,7 @@ SINA.lectures["semio-cv-lhf"] = {
   },
   {
    "q": "Two years after an anterior myocardial infarction, a 61-year-old man is breathless on exertion. Echocardiography shows an end-diastolic volume of 160 mL and an end-systolic volume of 112 mL; his heart rate is 75 per minute. What are his ejection fraction and type of failure?",
+   "slides": [{"src": "files/slides/semio-cv-lhf/14.jpg", "lec": "Left heart failure", "n": 14}, {"src": "files/slides/semio-cv-lhf/06.jpg", "lec": "Left heart failure", "n": 6}],
    "options": [
     "Ejection fraction 70%: preserved, so diastolic failure",
     "Ejection fraction 30%: diastolic failure with a dilated cavity",
@@ -22853,6 +22917,8 @@ SINA.lectures["semio-cv-lhf"] = {
   },
   {
    "q": "A 72-year-old with ischaemic heart failure is brought in at 3 a.m. He is anxious and sweating, cannot finish his sentences and coughs up pink froth; crackles are heard over both lungs. Which further finding would make you reconsider acute pulmonary oedema as the whole explanation?",
+   "slides": [{"src": "files/slides/semio-cv-lhf/23.jpg", "lec": "Left heart failure", "n": 23}, {"src": "files/slides/semio-cv-lhf/24.jpg", "lec": "Left heart failure", "n": 24}],
+   "beyond": true,
    "options": [
     "Pale, cold and clammy skin",
     "Crackles over both lungs, rising toward the mid-zones",
@@ -22931,10 +22997,10 @@ SINA.lectures["semio-cv-lhf"] = {
    "multi": true,
    "why": "On the left, blood backs up into the pulmonary veins and fluid leaks into the lungs: dyspnoea, orthopnoea, paroxysmal nocturnal dyspnoea, frothy sputum and crackles. Distended jugular veins and a large liver come from systemic venous congestion, which means the right heart is failing too.",
    "notes": [
-    "Hepatomegaly is also systemic venous congestion from right heart failure.",
+    "Hepatomegaly comes from systemic venous congestion, a sign of right heart failure taught in the right heart failure lecture.",
     "",
     "",
-    "Jugular distension is systemic venous congestion, a right heart sign.",
+    "Jugular distension comes from systemic venous congestion, a sign of right heart failure taught in the right heart failure lecture.",
     ""
    ],
    "miss": [
@@ -22975,7 +23041,29 @@ SINA.lectures["semio-cv-lhf"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-lhf/23.jpg",
+     "lec": "Left heart failure",
+     "n": 23
+    },
+    {
+     "src": "files/slides/semio-cv-lhf/24.jpg",
+     "lec": "Left heart failure",
+     "n": 24
+    },
+    {
+     "src": "files/slides/semio-cv-rhf/15.jpg",
+     "lec": "Right heart failure",
+     "n": 15
+    },
+    {
+     "src": "files/slides/semio-cv-rhf/17.jpg",
+     "lec": "Right heart failure",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "A 34-year-old woman had a flu-like illness 3 weeks ago and is now breathless on exertion. She has no hypertension. Echocardiography shows a dilated left ventricle with thin walls and an ejection fraction of 32%. Which cause fits this ventricle?",
@@ -23393,14 +23481,14 @@ SINA.lectures["semio-cv-rhf"] = {
    },
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/14.jpg",
+     "src": "files/slides/semio-cv-rhf/15.jpg",
      "lec": "Right heart failure",
-     "n": 11
+     "n": 15
     },
     {
-     "src": "files/slides/semio-cv-rhf/16.jpg",
+     "src": "files/slides/semio-cv-rhf/17.jpg",
      "lec": "Right heart failure",
-     "n": 13
+     "n": 17
     }
    ],
    "refs": [
@@ -23494,9 +23582,9 @@ SINA.lectures["semio-cv-rhf"] = {
      "n": 4
     },
     {
-     "src": "files/slides/semio-cv-rhf/19.jpg",
+     "src": "files/slides/semio-cv-rhf/20.jpg",
      "lec": "Right heart failure",
-     "n": 16
+     "n": 20
     }
    ],
    "refs": [
@@ -23566,12 +23654,12 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/06.jpg",
      "lec": "Right heart failure",
-     "n": 5
+     "n": 6
     },
     {
-     "src": "files/slides/semio-cv-rhf/12.jpg",
+     "src": "files/slides/semio-cv-rhf/13.jpg",
      "lec": "Right heart failure",
-     "n": 9
+     "n": 13
     }
    ],
    "refs": [
@@ -23640,9 +23728,9 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/14.jpg",
+     "src": "files/slides/semio-cv-rhf/15.jpg",
      "lec": "Right heart failure",
-     "n": 11
+     "n": 15
     }
    ],
    "refs": [
@@ -23711,9 +23799,9 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/15.jpg",
+     "src": "files/slides/semio-cv-rhf/16.jpg",
      "lec": "Right heart failure",
-     "n": 12
+     "n": 16
     }
    ],
    "refs": [
@@ -23789,9 +23877,9 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/15.jpg",
+     "src": "files/slides/semio-cv-rhf/16.jpg",
      "lec": "Right heart failure",
-     "n": 12
+     "n": 16
     }
    ],
    "refs": [
@@ -23959,7 +24047,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/06.jpg",
      "lec": "Right heart failure",
-     "n": 5
+     "n": 6
     }
    ],
    "refs": [
@@ -24000,7 +24088,7 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/06.jpg",
      "lec": "Right heart failure",
-     "n": 5
+     "n": 6
     }
    ],
    "refs": [
@@ -24041,6 +24129,7 @@ SINA.lectures["semio-cv-rhf"] = {
   },
   {
    "q": "Indicate the correct statements about local hypoxic pulmonary vasoconstriction:",
+   "slides": [{"src": "files/slides/semio-cv-rhf/09.jpg", "lec": "Right heart failure", "n": 9}, {"src": "files/slides/semio-cv-rhf/08.jpg", "lec": "Right heart failure", "n": 8}],
    "options": [
     "It improves ventilation-perfusion matching",
     "It lowers pulmonary vascular resistance",
@@ -24110,9 +24199,14 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/12.jpg",
+     "src": "files/slides/semio-cv-rhf/09.jpg",
      "lec": "Right heart failure",
      "n": 9
+    },
+    {
+     "src": "files/slides/semio-cv-rhf/13.jpg",
+     "lec": "Right heart failure",
+     "n": 13
     }
    ],
    "refs": [
@@ -24190,7 +24284,12 @@ SINA.lectures["semio-cv-rhf"] = {
     {
      "src": "files/slides/semio-cv-rhf/12.jpg",
      "lec": "Right heart failure",
-     "n": 9
+     "n": 12
+    },
+    {
+     "src": "files/slides/semio-cv-rhf/13.jpg",
+     "lec": "Right heart failure",
+     "n": 13
     }
    ],
    "refs": [
@@ -24229,9 +24328,9 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/09.jpg",
+     "src": "files/slides/semio-cv-rhf/10.jpg",
      "lec": "Right heart failure",
-     "n": 8
+     "n": 10
     }
    ],
    "refs": [
@@ -24303,9 +24402,9 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/12.jpg",
+     "src": "files/slides/semio-cv-rhf/13.jpg",
      "lec": "Right heart failure",
-     "n": 9
+     "n": 13
     }
    ],
    "refs": [
@@ -24348,9 +24447,9 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/12.jpg",
+     "src": "files/slides/semio-cv-rhf/13.jpg",
      "lec": "Right heart failure",
-     "n": 9
+     "n": 13
     }
    ],
    "refs": [
@@ -24401,9 +24500,9 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/13.jpg",
+     "src": "files/slides/semio-cv-rhf/14.jpg",
      "lec": "Right heart failure",
-     "n": 10
+     "n": 14
     }
    ],
    "refs": [
@@ -24442,9 +24541,9 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/13.jpg",
+     "src": "files/slides/semio-cv-rhf/14.jpg",
      "lec": "Right heart failure",
-     "n": 10
+     "n": 14
     }
    ],
    "refs": [
@@ -24491,14 +24590,14 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/14.jpg",
+     "src": "files/slides/semio-cv-rhf/15.jpg",
      "lec": "Right heart failure",
-     "n": 11
+     "n": 15
     },
     {
-     "src": "files/slides/semio-cv-rhf/19.jpg",
+     "src": "files/slides/semio-cv-rhf/20.jpg",
      "lec": "Right heart failure",
-     "n": 16
+     "n": 20
     }
    ],
    "refs": [
@@ -24514,6 +24613,7 @@ SINA.lectures["semio-cv-rhf"] = {
   },
   {
    "q": "In heart failure, the lecture describes these changes in the ventricular muscle:",
+   "slides": [{"src": "files/slides/semio-cv-rhf/18.jpg", "lec": "Right heart failure", "n": 18}],
    "options": [
     "The wall thickens by hypertrophy",
     "The wall calcifies and stops contracting",
@@ -24685,9 +24785,9 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/14.jpg",
+     "src": "files/slides/semio-cv-rhf/15.jpg",
      "lec": "Right heart failure",
-     "n": 11
+     "n": 15
     }
    ],
    "refs": [
@@ -24730,9 +24830,9 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/19.jpg",
+     "src": "files/slides/semio-cv-rhf/20.jpg",
      "lec": "Right heart failure",
-     "n": 16
+     "n": 20
     }
    ],
    "refs": [
@@ -24771,9 +24871,9 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/16.jpg",
+     "src": "files/slides/semio-cv-rhf/17.jpg",
      "lec": "Right heart failure",
-     "n": 13
+     "n": 17
     }
    ],
    "refs": [
@@ -24820,9 +24920,9 @@ SINA.lectures["semio-cv-rhf"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-rhf/19.jpg",
+     "src": "files/slides/semio-cv-rhf/20.jpg",
      "lec": "Right heart failure",
-     "n": 16
+     "n": 20
     }
    ],
    "refs": [
@@ -24863,6 +24963,7 @@ SINA.lectures["semio-cv-rhf"] = {
   },
   {
    "q": "A 68-year-old with 40 pack-years and a chronic productive cough now has ankle oedema, distended neck veins and a tender, enlarged liver. Which single finding argues that his right heart failure is not secondary to left heart failure?",
+   "slides": [{"src": "files/slides/semio-cv-rhf/04.jpg", "lec": "Right heart failure", "n": 4}, {"src": "files/slides/semio-cv-rhf/17.jpg", "lec": "Right heart failure", "n": 17}],
    "options": [
     "Distended jugular veins",
     "A normal left ventricle on echocardiography",
@@ -24921,6 +25022,7 @@ SINA.lectures["semio-cv-rhf"] = {
   },
   {
    "q": "A 72-year-old with chronic right heart failure has lost 4 kg in 2 months, although his ankles are more swollen than before. He has little appetite and feels bloated after small meals. How should the weight loss be read?",
+   "slides": [{"src": "files/slides/semio-cv-rhf/20.jpg", "lec": "Right heart failure", "n": 20}],
    "options": [
     "It shows that pulmonary congestion has now set in",
     "His oedema must be improving, since he weighs less",
@@ -24980,6 +25082,7 @@ SINA.lectures["semio-cv-rhf"] = {
   },
   {
    "q": "A 66-year-old with COPD is admitted restless and anxious, with a heart rate of 118 and a respiratory rate of 30; he is not cyanosed. Two hours later his heart rate is 46, his lips are blue and he is thrashing about in bed. How should the fall in heart rate be read?",
+   "slides": [{"src": "files/slides/semio-cv-rhf/14.jpg", "lec": "Right heart failure", "n": 14}],
    "options": [
     "A sign that his right heart failure is resolving",
     "An improvement: his heart rate is back toward normal",
@@ -25035,6 +25138,7 @@ SINA.lectures["semio-cv-rhf"] = {
   },
   {
    "q": "A 70-year-old has had ischaemic left heart failure for 6 years. He now has distended neck veins, ascites and pitting oedema of the legs. Which statements explain how his right heart came to fail?",
+   "slides": [{"src": "files/slides/semio-cv-rhf/04.jpg", "lec": "Right heart failure", "n": 4}, {"src": "files/slides/semio-cv-rhf/18.jpg", "lec": "Right heart failure", "n": 18}],
    "options": [
     "A left-to-right shunt overloaded the right heart with volume",
     "Pressure in the pulmonary artery rose behind the failing left heart",
@@ -25395,7 +25499,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/05.jpg",
      "lec": "Angina pectoris",
-     "n": 4
+     "n": 5
     }
    ]
   },
@@ -25439,7 +25543,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/04.jpg",
      "lec": "Angina pectoris",
-     "n": 3
+     "n": 4
     }
    ]
   },
@@ -25478,7 +25582,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/11.jpg",
      "lec": "Angina pectoris",
-     "n": 8
+     "n": 11
     }
    ]
   },
@@ -25521,7 +25625,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/07.jpg",
      "lec": "Angina pectoris",
-     "n": 5
+     "n": 7
     }
    ]
   },
@@ -25556,7 +25660,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/07.jpg",
      "lec": "Angina pectoris",
-     "n": 5
+     "n": 7
     }
    ]
   },
@@ -25591,7 +25695,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/07.jpg",
      "lec": "Angina pectoris",
-     "n": 5
+     "n": 7
     }
    ]
   },
@@ -25626,12 +25730,12 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/09.jpg",
      "lec": "Angina pectoris",
-     "n": 6
+     "n": 9
     },
     {
      "src": "files/slides/semio-cv-angina/11.jpg",
      "lec": "Angina pectoris",
-     "n": 8
+     "n": 11
     }
    ],
    "followUps": {
@@ -25718,7 +25822,7 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/11.jpg",
      "lec": "Angina pectoris",
-     "n": 8
+     "n": 11
     }
    ],
    "followUps": {
@@ -25749,6 +25853,7 @@ SINA.lectures["semio-cv-angina"] = {
   },
   {
    "q": "Indicate the correct statements about the energy metabolism of the hypoxic cardiomyocyte:",
+   "slides": [{"src": "files/slides/semio-cv-angina/12.jpg", "lec": "Angina pectoris", "n": 12}],
    "options": [
     "Adenylate kinase turns two ADP into one ATP and one AMP",
     "Mitochondria rephosphorylate ADP faster to keep ATP stable",
@@ -25786,6 +25891,7 @@ SINA.lectures["semio-cv-angina"] = {
   },
   {
    "q": "In the hypoxic myocardium, adenosine is produced from:",
+   "slides": [{"src": "files/slides/semio-cv-angina/12.jpg", "lec": "Angina pectoris", "n": 12}],
    "options": [
     "Breakdown of released bradykinin",
     "Anaerobic glycolysis of glucose",
@@ -25849,9 +25955,9 @@ SINA.lectures["semio-cv-angina"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-angina/12.jpg",
+     "src": "files/slides/semio-cv-angina/13.jpg",
      "lec": "Angina pectoris",
-     "n": 10
+     "n": 13
     }
    ]
   },
@@ -25895,12 +26001,12 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/14.jpg",
      "lec": "Angina pectoris",
-     "n": 10
+     "n": 14
     },
     {
-     "src": "files/slides/semio-cv-angina/18.jpg",
+     "src": "files/slides/semio-cv-angina/19.jpg",
      "lec": "Angina pectoris",
-     "n": 12
+     "n": 19
     }
    ]
   },
@@ -25933,9 +26039,9 @@ SINA.lectures["semio-cv-angina"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-angina/17.jpg",
+     "src": "files/slides/semio-cv-angina/18.jpg",
      "lec": "Angina pectoris",
-     "n": 11
+     "n": 18
     }
    ]
   },
@@ -25977,14 +26083,14 @@ SINA.lectures["semio-cv-angina"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-angina/19.jpg",
-     "lec": "Angina pectoris",
-     "n": 13
-    },
-    {
      "src": "files/slides/semio-cv-angina/20.jpg",
      "lec": "Angina pectoris",
-     "n": 14
+     "n": 20
+    },
+    {
+     "src": "files/slides/semio-cv-angina/21.jpg",
+     "lec": "Angina pectoris",
+     "n": 21
     }
    ]
   },
@@ -26017,9 +26123,9 @@ SINA.lectures["semio-cv-angina"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-angina/19.jpg",
+     "src": "files/slides/semio-cv-angina/20.jpg",
      "lec": "Angina pectoris",
-     "n": 13
+     "n": 20
     }
    ]
   },
@@ -26052,9 +26158,9 @@ SINA.lectures["semio-cv-angina"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-angina/18.jpg",
+     "src": "files/slides/semio-cv-angina/19.jpg",
      "lec": "Angina pectoris",
-     "n": 12
+     "n": 19
     }
    ]
   },
@@ -26094,9 +26200,9 @@ SINA.lectures["semio-cv-angina"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-angina/23.jpg",
+     "src": "files/slides/semio-cv-angina/24.jpg",
      "lec": "Angina pectoris",
-     "n": 15
+     "n": 24
     }
    ]
   },
@@ -26129,9 +26235,9 @@ SINA.lectures["semio-cv-angina"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-angina/24.jpg",
+     "src": "files/slides/semio-cv-angina/25.jpg",
      "lec": "Angina pectoris",
-     "n": 16
+     "n": 25
     }
    ]
   },
@@ -26164,14 +26270,14 @@ SINA.lectures["semio-cv-angina"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-angina/20.jpg",
+     "src": "files/slides/semio-cv-angina/21.jpg",
      "lec": "Angina pectoris",
-     "n": 14
+     "n": 21
     },
     {
-     "src": "files/slides/semio-cv-angina/24.jpg",
+     "src": "files/slides/semio-cv-angina/25.jpg",
      "lec": "Angina pectoris",
-     "n": 16
+     "n": 25
     }
    ]
   },
@@ -26196,7 +26302,7 @@ SINA.lectures["semio-cv-angina"] = {
     "",
     "The lecture describes ST-segment depression or elevation during attacks, so that is when the ECG shows the change.",
     "",
-    "The stress test, angiography and the name cardiac syndrome X are all on the slide."
+    "The stress test, angiography and the name cardiac syndrome X are all on the slides."
    ],
    "miss": [
     null,
@@ -26210,7 +26316,29 @@ SINA.lectures["semio-cv-angina"] = {
     "microvascular angina - cardiac syndrome X"
    ],
    "level": "recall",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-angina/15.jpg",
+     "lec": "Angina pectoris",
+     "n": 15
+    },
+    {
+     "src": "files/slides/semio-cv-angina/16.jpg",
+     "lec": "Angina pectoris",
+     "n": 16
+    },
+    {
+     "src": "files/slides/semio-cv-angina/17.jpg",
+     "lec": "Angina pectoris",
+     "n": 17
+    },
+    {
+     "src": "files/slides/semio-cv-angina/20.jpg",
+     "lec": "Angina pectoris",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "During an angina attack, which drug on the lecture's list is taken under the tongue?",
@@ -26241,9 +26369,9 @@ SINA.lectures["semio-cv-angina"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-angina/26.jpg",
+     "src": "files/slides/semio-cv-angina/27.jpg",
      "lec": "Angina pectoris",
-     "n": 18
+     "n": 27
     }
    ]
   },
@@ -26284,9 +26412,9 @@ SINA.lectures["semio-cv-angina"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-angina/26.jpg",
+     "src": "files/slides/semio-cv-angina/27.jpg",
      "lec": "Angina pectoris",
-     "n": 18
+     "n": 27
     }
    ]
   },
@@ -26327,9 +26455,9 @@ SINA.lectures["semio-cv-angina"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-angina/26.jpg",
+     "src": "files/slides/semio-cv-angina/27.jpg",
      "lec": "Angina pectoris",
-     "n": 18
+     "n": 27
     }
    ]
   },
@@ -26366,9 +26494,9 @@ SINA.lectures["semio-cv-angina"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-angina/27.jpg",
+     "src": "files/slides/semio-cv-angina/28.jpg",
      "lec": "Angina pectoris",
-     "n": 19
+     "n": 28
     }
    ]
   },
@@ -26403,17 +26531,18 @@ SINA.lectures["semio-cv-angina"] = {
     {
      "src": "files/slides/semio-cv-angina/07.jpg",
      "lec": "Angina pectoris",
-     "n": 5
+     "n": 7
     },
     {
-     "src": "files/slides/semio-cv-angina/12.jpg",
+     "src": "files/slides/semio-cv-angina/13.jpg",
      "lec": "Angina pectoris",
-     "n": 10
+     "n": 13
     }
    ]
   },
   {
    "q": "A 24-year-old footballer, whose uncle died suddenly at 35, has a squeezing chest pain when he sprints that settles within minutes of rest. Echocardiography shows a markedly thickened left ventricular wall, and coronary angiography shows no plaque. What explains his pain?",
+   "slides": [{"src": "files/slides/semio-cv-angina/07.jpg", "lec": "Angina pectoris", "n": 7}],
    "options": [
     "A thick muscle wall whose oxygen need outruns supply on exertion",
     "A clot forming on a plaque, as in unstable angina",
@@ -26469,6 +26598,7 @@ SINA.lectures["semio-cv-angina"] = {
   },
   {
    "q": "During a treadmill test, a 60-year-old man develops his usual chest tightness, and the ECG shows ST-segment depression that disappears within minutes of resting. Which part of the heart wall is ischaemic, and why that part?",
+   "slides": [{"src": "files/slides/semio-cv-angina/24.jpg", "lec": "Angina pectoris", "n": 24}, {"src": "files/slides/semio-cv-angina/11.jpg", "lec": "Angina pectoris", "n": 11}],
    "options": [
     "The subendocardium, because it lies closest to the coronary artery",
     "The subendocardium, the inner layer farthest along the branches",
@@ -26524,6 +26654,7 @@ SINA.lectures["semio-cv-angina"] = {
   },
   {
    "q": "Two men aged 62 both have chest pain from coronary disease, and in both the ECG during pain shows ST-segment depression. Which features would tell you which of them has unstable angina?",
+   "slides": [{"src": "files/slides/semio-cv-angina/14.jpg", "lec": "Angina pectoris", "n": 14}, {"src": "files/slides/semio-cv-angina/13.jpg", "lec": "Angina pectoris", "n": 13}],
    "options": [
     "Pain that now comes at rest, without a trigger",
     "ST-segment depression during the pain",
@@ -26586,6 +26717,7 @@ SINA.lectures["semio-cv-angina"] = {
   },
   {
    "q": "A 76-year-old diabetic woman has had a burning discomfort in the upper abdomen for a year. It comes after meals and when she climbs the stairs to her flat, eases within minutes of rest, and sometimes makes her sweat and feel short of breath. Her doctor calls it indigestion. What is the right reading?",
+   "slides": [{"src": "files/slides/semio-cv-angina/04.jpg", "lec": "Angina pectoris", "n": 4}],
    "options": [
     "Angina must be considered: in older patients it can sit in the stomach area after meals",
     "Angina is excluded, because her pain is neither squeezing nor felt anywhere in the chest itself",
@@ -27006,9 +27138,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
      "n": 2
     },
     {
-     "src": "files/slides/semio-cv-arrhythmia/18.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/20.jpg",
      "lec": "Arrhythmias",
-     "n": 13
+     "n": 20
     }
    ],
    "followUps": {
@@ -27142,9 +27274,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/25.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/30.jpg",
      "lec": "Arrhythmias",
-     "n": 20
+     "n": 30
     }
    ]
   },
@@ -27185,9 +27317,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/17.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/05.jpg",
      "lec": "Arrhythmias",
-     "n": 12
+     "n": 5
     }
    ]
   },
@@ -27206,6 +27338,13 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     "",
     "Left heart failure backs blood up into the lungs, giving dyspnoea and crackles rather than leg swelling.",
     "Pulmonary oedema is fluid in the lungs, not in the legs."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-arrhythmia/05.jpg",
+     "lec": "Arrhythmias",
+     "n": 5
+    }
    ],
    "miss": [
     "leg-swelling-from-embolus",
@@ -27256,9 +27395,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/17.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/19.jpg",
      "lec": "Arrhythmias",
-     "n": 12
+     "n": 19
     }
    ],
    "followUps": {
@@ -27316,9 +27455,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/17.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/19.jpg",
      "lec": "Arrhythmias",
-     "n": 12
+     "n": 19
     }
    ]
   },
@@ -27359,9 +27498,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/07.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/09.jpg",
      "lec": "Arrhythmias",
-     "n": 6
+     "n": 9
     }
    ]
   },
@@ -27402,9 +27541,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/09.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/11.jpg",
      "lec": "Arrhythmias",
-     "n": 7
+     "n": 11
     }
    ]
   },
@@ -27437,9 +27576,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/10.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/12.jpg",
      "lec": "Arrhythmias",
-     "n": 8
+     "n": 12
     }
    ]
   },
@@ -27480,14 +27619,15 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/10.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/12.jpg",
      "lec": "Arrhythmias",
-     "n": 8
+     "n": 12
     }
    ]
   },
   {
    "q": "In the ECG sequence shown in the lecture, the atria repolarize while the ventricles:",
+   "slides": [{"src": "files/slides/semio-cv-arrhythmia/13.jpg", "lec": "Arrhythmias", "n": 13}],
    "options": [
     "Begin to depolarize at the apex",
     "Complete their repolarization",
@@ -27516,6 +27656,7 @@ SINA.lectures["semio-cv-arrhythmia"] = {
   },
   {
    "q": "The electrocardiogram is a graph of:",
+   "slides": [{"src": "files/slides/semio-cv-arrhythmia/10.jpg", "lec": "Arrhythmias", "n": 10}],
    "options": [
     "Time on the y axis against voltage on the x axis",
     "Blood pressure on the y axis against time on the x axis",
@@ -27578,14 +27719,14 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/02.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/16.jpg",
      "lec": "Arrhythmias",
-     "n": 2
+     "n": 16
     },
     {
-     "src": "files/slides/semio-cv-arrhythmia/23.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/27.jpg",
      "lec": "Arrhythmias",
-     "n": 18
+     "n": 27
     }
    ]
   },
@@ -27626,9 +27767,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/15.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/17.jpg",
      "lec": "Arrhythmias",
-     "n": 11
+     "n": 17
     }
    ]
   },
@@ -27661,9 +27802,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/18.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/20.jpg",
      "lec": "Arrhythmias",
-     "n": 13
+     "n": 20
     }
    ]
   },
@@ -27701,9 +27842,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/18.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/20.jpg",
      "lec": "Arrhythmias",
-     "n": 13
+     "n": 20
     }
    ],
    "followUps": {
@@ -27766,7 +27907,14 @@ SINA.lectures["semio-cv-arrhythmia"] = {
     "Virchow's triad"
    ],
    "level": "recall",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-arrhythmia/23.jpg",
+     "lec": "Arrhythmias",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "In the lecture's cycle of atrial fibrillation and stroke, the items listed under Management are:",
@@ -27805,9 +27953,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/21.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/25.jpg",
      "lec": "Arrhythmias",
-     "n": 16
+     "n": 25
     }
    ]
   },
@@ -27845,9 +27993,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/21.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/25.jpg",
      "lec": "Arrhythmias",
-     "n": 16
+     "n": 25
     }
    ]
   },
@@ -27880,9 +28028,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/23.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/27.jpg",
      "lec": "Arrhythmias",
-     "n": 18
+     "n": 27
     }
    ]
   },
@@ -27919,9 +28067,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/23.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/27.jpg",
      "lec": "Arrhythmias",
-     "n": 18
+     "n": 27
     }
    ]
   },
@@ -27962,9 +28110,9 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/23.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/27.jpg",
      "lec": "Arrhythmias",
-     "n": 18
+     "n": 27
     }
    ]
   },
@@ -28001,14 +28149,20 @@ SINA.lectures["semio-cv-arrhythmia"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-arrhythmia/23.jpg",
+     "src": "files/slides/semio-cv-arrhythmia/27.jpg",
      "lec": "Arrhythmias",
-     "n": 18
+     "n": 27
+    },
+    {
+     "src": "files/slides/semio-cv-arrhythmia/28.jpg",
+     "lec": "Arrhythmias",
+     "n": 28
     }
    ]
   },
   {
    "q": "A 78-year-old man with untreated atrial fibrillation suddenly loses the use of his right arm and his speech. Where did the clot most likely form, and which route did it take?",
+   "slides": [{"src": "files/slides/semio-cv-arrhythmia/21.jpg", "lec": "Arrhythmias", "n": 21}, {"src": "files/slides/semio-cv-arrhythmia/20.jpg", "lec": "Arrhythmias", "n": 20}],
    "options": [
     "In the right atrium, then the pulmonary artery to the brain",
     "In the left atrial appendage, then the pulmonary veins to the brain",
@@ -28064,6 +28218,7 @@ SINA.lectures["semio-cv-arrhythmia"] = {
   },
   {
    "q": "A 73-year-old with mitral valve disease has palpitations and fatigue, and his pulse is fast. Which ECG finding would show that the rhythm is atrial flutter and not atrial fibrillation?",
+   "slides": [{"src": "files/slides/semio-cv-arrhythmia/27.jpg", "lec": "Arrhythmias", "n": 27}, {"src": "files/slides/semio-cv-arrhythmia/26.jpg", "lec": "Arrhythmias", "n": 26}],
    "options": [
     "Sawtooth waves at an atrial rate of about 300 per minute",
     "Chaotic, disorganised atrial activity at about 450 per minute",
@@ -28119,6 +28274,8 @@ SINA.lectures["semio-cv-arrhythmia"] = {
   },
   {
    "q": "A 75-year-old woman with atrial fibrillation she never noticed is admitted with a stroke. Her family ask how a heart rhythm problem could cause a stroke when she had no symptoms. Which statements are correct?",
+   "slides": [{"src": "files/slides/semio-cv-arrhythmia/20.jpg", "lec": "Arrhythmias", "n": 20}, {"src": "files/slides/semio-cv-arrhythmia/16.jpg", "lec": "Arrhythmias", "n": 16}],
+   "beyond": true,
    "options": [
     "Silent atrial fibrillation carries the same raised stroke risk",
     "Blood stagnates in the left atrial appendage and clots there",
@@ -28233,7 +28390,19 @@ SINA.lectures["semio-cv-arrhythmia"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-cv-arrhythmia/16.jpg",
+     "lec": "Arrhythmias",
+     "n": 16
+    },
+    {
+     "src": "files/slides/semio-cv-arrhythmia/26.jpg",
+     "lec": "Arrhythmias",
+     "n": 26
+    }
+   ]
   }
  ],
  "highYield": [
@@ -28552,7 +28721,7 @@ SINA.lectures["semio-cv-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-revision/28.jpg",
+     "src": "files/slides/semio-cv-revision/29.jpg",
      "lec": "Cardiovascular revision",
      "n": 29
     }
@@ -28587,7 +28756,7 @@ SINA.lectures["semio-cv-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-revision/28.jpg",
+     "src": "files/slides/semio-cv-revision/29.jpg",
      "lec": "Cardiovascular revision",
      "n": 29
     }
@@ -28628,7 +28797,7 @@ SINA.lectures["semio-cv-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-revision/28.jpg",
+     "src": "files/slides/semio-cv-revision/29.jpg",
      "lec": "Cardiovascular revision",
      "n": 29
     }
@@ -28664,7 +28833,7 @@ SINA.lectures["semio-cv-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-revision/29.jpg",
+     "src": "files/slides/semio-cv-revision/30.jpg",
      "lec": "Cardiovascular revision",
      "n": 30
     }
@@ -28706,7 +28875,7 @@ SINA.lectures["semio-cv-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-revision/29.jpg",
+     "src": "files/slides/semio-cv-revision/30.jpg",
      "lec": "Cardiovascular revision",
      "n": 30
     }
@@ -28749,7 +28918,7 @@ SINA.lectures["semio-cv-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-revision/29.jpg",
+     "src": "files/slides/semio-cv-revision/30.jpg",
      "lec": "Cardiovascular revision",
      "n": 30
     }
@@ -28792,7 +28961,7 @@ SINA.lectures["semio-cv-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-revision/29.jpg",
+     "src": "files/slides/semio-cv-revision/30.jpg",
      "lec": "Cardiovascular revision",
      "n": 30
     }
@@ -28828,7 +28997,7 @@ SINA.lectures["semio-cv-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-revision/29.jpg",
+     "src": "files/slides/semio-cv-revision/30.jpg",
      "lec": "Cardiovascular revision",
      "n": 30
     }
@@ -28836,6 +29005,7 @@ SINA.lectures["semio-cv-revision"] = {
   },
   {
    "q": "Indicate the risk factors associated with essential (primary) hypertension:",
+   "beyond": true,
    "options": [
     "Sedentary lifestyle",
     "Obesity",
@@ -29008,6 +29178,7 @@ SINA.lectures["semio-cv-revision"] = {
   },
   {
    "q": "Indicate the changes the lecture lists in the endothelium injured by risk factors:",
+   "slides": [{"src": "files/slides/semio-cv-revision/20.jpg", "lec": "Cardiovascular revision", "n": 20}],
    "options": [
     "Thinning of the smooth-muscle layer",
     "Hyperpermeability",
@@ -29087,6 +29258,7 @@ SINA.lectures["semio-cv-revision"] = {
   },
   {
    "q": "In the lecture's scheme of coronary disease driven by endothelial dysfunction, the stages follow this order:",
+   "slides": [{"src": "files/slides/semio-cv-revision/20.jpg", "lec": "Cardiovascular revision", "n": 20}],
    "options": [
     "Progression, initiation, atherothrombosis, rupture",
     "Initiation, progression, rupture, atherothrombosis",
@@ -29115,6 +29287,7 @@ SINA.lectures["semio-cv-revision"] = {
   },
   {
    "q": "On the road from endothelial dysfunction to plaque rupture, the lecture shows:",
+   "slides": [{"src": "files/slides/semio-cv-revision/20.jpg", "lec": "Cardiovascular revision", "n": 20}],
    "options": [
     "Hyaline thickening of the arteriolar wall",
     "Endothelial senescence",
@@ -29256,12 +29429,12 @@ SINA.lectures["semio-cv-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-revision/28.jpg",
+     "src": "files/slides/semio-cv-revision/29.jpg",
      "lec": "Cardiovascular revision",
      "n": 29
     },
     {
-     "src": "files/slides/semio-cv-revision/29.jpg",
+     "src": "files/slides/semio-cv-revision/30.jpg",
      "lec": "Cardiovascular revision",
      "n": 30
     }
@@ -29269,6 +29442,7 @@ SINA.lectures["semio-cv-revision"] = {
   },
   {
    "q": "Indicate the conditions that appear both among the causes of congestive heart failure and among the modifiable cardiovascular risk factors:",
+   "slides": [{"src": "files/slides/semio-cv-revision/08.jpg", "lec": "Cardiovascular revision", "n": 8}, {"src": "files/slides/semio-cv-revision/30.jpg", "lec": "Cardiovascular revision", "n": 30}],
    "options": [
     "Diabetes",
     "Cardiomyopathy",
@@ -29305,6 +29479,8 @@ SINA.lectures["semio-cv-revision"] = {
   },
   {
    "q": "From cardiovascular risk factors to congestive heart failure, the lecture's steps follow this order:",
+   "slides": [{"src": "files/slides/semio-cv-revision/20.jpg", "lec": "Cardiovascular revision", "n": 20}, {"src": "files/slides/semio-cv-revision/08.jpg", "lec": "Cardiovascular revision", "n": 8}],
+   "beyond": true,
    "options": [
     "Risk factors, heart attack, endothelial dysfunction, atherosclerosis, heart failure",
     "Risk factors, atherosclerosis, endothelial dysfunction, heart attack, heart failure",
@@ -29360,9 +29536,9 @@ SINA.lectures["semio-cv-revision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-cv-revision/19.jpg",
+     "src": "files/slides/semio-cv-revision/28.jpg",
      "lec": "Cardiovascular revision",
-     "n": 19
+     "n": 28
     }
    ]
   },
@@ -29438,7 +29614,7 @@ SINA.lectures["semio-cv-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-revision/28.jpg",
+     "src": "files/slides/semio-cv-revision/29.jpg",
      "lec": "Cardiovascular revision",
      "n": 29
     }
@@ -29474,7 +29650,7 @@ SINA.lectures["semio-cv-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/semio-cv-revision/29.jpg",
+     "src": "files/slides/semio-cv-revision/30.jpg",
      "lec": "Cardiovascular revision",
      "n": 30
     }
@@ -29482,6 +29658,7 @@ SINA.lectures["semio-cv-revision"] = {
   },
   {
    "q": "A 41-year-old woman who smokes has had several episodes of tight chest pain at around 5 a.m., while lying in bed. During one episode the ECG shows ST-segment elevation, which returns to normal within minutes; coronary angiography later shows no significant plaque. Which reading fits?",
+   "slides": [{"src": "files/slides/semio-cv-revision/27.jpg", "lec": "Cardiovascular revision", "n": 27}, {"src": "files/slides/semio-cv-revision/26.jpg", "lec": "Cardiovascular revision", "n": 26}],
    "options": [
     "Stable angina, a fixed plaque that starves the subendocardium",
     "Unstable angina, a clot on a plaque with subendocardial ischaemia",
@@ -29537,6 +29714,7 @@ SINA.lectures["semio-cv-revision"] = {
   },
   {
    "q": "A 77-year-old woman with long-standing hypertension is breathless on exertion and cannot lie flat; crackles are heard at both lung bases. Echocardiography shows a small left ventricle with thick, stiff walls that empties normally. What is the mechanism of her heart failure?",
+   "slides": [{"src": "files/slides/semio-cv-revision/04.jpg", "lec": "Cardiovascular revision", "n": 4}],
    "options": [
     "The ventricle cannot fill: stiff, thick chambers",
     "The ventricle cannot pump: stretched, thin chambers",
@@ -29592,6 +29770,7 @@ SINA.lectures["semio-cv-revision"] = {
   },
   {
    "q": "A 79-year-old man with right heart failure had 8 mm pits at his ankles when he was up and walking. After 10 days confined to bed, pressure at the ankles leaves only a 2 mm pit, yet his weight is unchanged and his neck veins are still distended. How should the change be read?",
+   "slides": [{"src": "files/slides/semio-cv-revision/12.jpg", "lec": "Cardiovascular revision", "n": 12}],
    "options": [
     "Grade 4 has fallen to grade 1, so the failure is improving",
     "The ankles now hold grade 2 oedema, a moderate improvement",
@@ -31336,6 +31515,7 @@ SINA.lectures["semio-cv-onsite"] = {
   },
   {
    "q": "A 74-year-old has a murmur loudest at the apex. Feeling his carotid pulse while you listen, you find that the murmur fills the whole interval in which the pulse is felt, at an even loudness from S1 to S2. Which lesion fits?",
+   "slides": [{"src": "files/slides/semio-cv-onsite/25.jpg", "lec": "Cardiovascular on site revision", "n": 25}, {"src": "files/slides/semio-cv-onsite/13.jpg", "lec": "Cardiovascular on site revision", "n": 13}],
    "options": [
     "Mitral stenosis",
     "Mitral regurgitation",
@@ -31394,6 +31574,7 @@ SINA.lectures["semio-cv-onsite"] = {
   },
   {
    "q": "A 46-year-old woman has a diastolic murmur, and her blood pressure is 118/76 mmHg. One colleague suspects mitral stenosis, the other aortic regurgitation. Which findings would favour mitral stenosis?",
+   "slides": [{"src": "files/slides/semio-cv-onsite/24.jpg", "lec": "Cardiovascular on site revision", "n": 24}, {"src": "files/slides/semio-cv-onsite/19.jpg", "lec": "Cardiovascular on site revision", "n": 19}],
    "options": [
     "The murmur is heard while the carotid pulse is not felt",
     "The murmur is loudest at the apex",
@@ -31456,6 +31637,7 @@ SINA.lectures["semio-cv-onsite"] = {
   },
   {
    "q": "During coronary angiography in a 63-year-old smoker with diabetes, acetylcholine is injected into a coronary artery. Instead of widening, the artery narrows. What does this response show?",
+   "slides": [{"src": "files/slides/semio-cv-onsite/09.jpg", "lec": "Cardiovascular on site revision", "n": 9}],
    "options": [
     "A healthy endothelium, since acetylcholine constricts arteries",
     "A fixed plaque, which narrows the lumen whatever is injected",
@@ -31949,6 +32131,7 @@ SINA.lectures["semio-gi-exam"] = {
   },
   {
    "q": "Diffuse, dull pain at the periumbilical region that later becomes more severe and sharply localised in the right lower quadrant:",
+   "beyond": true,
    "options": [
     "Acute cholecystitis",
     "Acute pancreatitis",
@@ -32039,6 +32222,7 @@ SINA.lectures["semio-gi-exam"] = {
   },
   {
    "q": "Steady epigastric pain that radiates to the back and is relieved by sitting up and leaning forwards:",
+   "beyond": true,
    "options": [
     "Acute pancreatitis",
     "Acute cholecystitis",
@@ -32100,6 +32284,7 @@ SINA.lectures["semio-gi-exam"] = {
   },
   {
    "q": "Constant right upper quadrant abdominal pain that is also felt at the tip of the right shoulder:",
+   "beyond": true,
    "options": [
     "Acute pancreatitis",
     "Acute cholecystitis",
@@ -32142,6 +32327,7 @@ SINA.lectures["semio-gi-exam"] = {
   },
   {
    "q": "Pain felt in the left loin that radiates down to the groin and scrotum:",
+   "beyond": true,
    "options": [
     "Intestinal obstruction",
     "Acute pancreatitis",
@@ -32178,6 +32364,7 @@ SINA.lectures["semio-gi-exam"] = {
   },
   {
    "q": "All the following statements about pain are true, EXCEPT:",
+   "beyond": true,
    "options": [
     "Referred pain is perceived in an area remote from the site of pathology",
     "In acute appendicitis, pain starts at the periumbilical region then becomes localised to the right lower quadrant",
@@ -32239,6 +32426,7 @@ SINA.lectures["semio-gi-exam"] = {
   },
   {
    "q": "Match the source of abdominal pain with the most appropriate pain description for acute appendicitis:",
+   "beyond": true,
    "options": [
     "Pain started at the umbilicus then shifted to the right lower quadrant",
     "Pain radiates to the left shoulder tip",
@@ -32278,6 +32466,7 @@ SINA.lectures["semio-gi-exam"] = {
   },
   {
    "q": "Match the source of abdominal pain with the most appropriate pain description for acute cholecystitis:",
+   "beyond": true,
    "options": [
     "Retrosternal pain that may radiate to the throat",
     "Pain started at the umbilicus then shifted to the right lower quadrant",
@@ -32336,6 +32525,7 @@ SINA.lectures["semio-gi-exam"] = {
   },
   {
    "q": "Typical features of acute pancreatitis include:",
+   "beyond": true,
    "options": [
     "A high serum lipase is diagnostic",
     "Epigastric pain that radiates to the back and is relieved by bending forward",
@@ -32417,6 +32607,7 @@ SINA.lectures["semio-gi-exam"] = {
   },
   {
    "q": "Match with the most appropriate site of pain radiation. Acute cholecystitis:",
+   "beyond": true,
    "options": [
     "Radiates to the back",
     "Radiates to the left shoulder tip",
@@ -32453,6 +32644,7 @@ SINA.lectures["semio-gi-exam"] = {
   },
   {
    "q": "Match with the most appropriate site of pain radiation. Acute pancreatitis:",
+   "beyond": true,
    "options": [
     "Radiates to the left shoulder tip",
     "Radiates to the umbilicus",
@@ -32489,6 +32681,7 @@ SINA.lectures["semio-gi-exam"] = {
   },
   {
    "q": "Match with the most appropriate site of pain radiation. Ureteric colic due to a renal stone:",
+   "beyond": true,
    "options": [
     "Radiates to the groin or scrotum",
     "Radiates to the umbilicus",
@@ -32550,6 +32743,7 @@ SINA.lectures["semio-gi-exam"] = {
   },
   {
    "q": "During the clinical evaluation of abdominal pain, which characteristics of the pain are important?",
+   "beyond": true,
    "options": [
     "Severity",
     "Aggravating and alleviating factors",
@@ -35635,6 +35829,7 @@ SINA.lectures["semio-gi-exam"] = {
   },
   {
    "q": "A 23-year-old has had diarrhoea with abdominal pain for 5 months and has lost weight. In his mouth you find small, painful, round sores on the inside of the cheeks, and painful cracks at both corners of the lips. In the lecture's list of oral signs, what do these two findings suggest?",
+   "slides": [{"src": "files/slides/semio-gi-exam/06.jpg", "lec": "Digestive physical examination", "n": 6}, {"src": "files/slides/semio-gi-exam/07.jpg", "lec": "Digestive physical examination", "n": 7}],
    "options": [
     "An inflammatory bowel disease",
     "A vitamin B12 deficiency",
@@ -35748,10 +35943,18 @@ SINA.lectures["semio-gi-exam"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-exam/08.jpg",
+     "lec": "Digestive physical examination",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Ultrasound shows a liver of 17 cm in a 58-year-old, yet a student palpating under the right ribs felt no edge. He pressed with a flat hand while the patient breathed out slowly and held his breath at the end. What should the student change?",
+   "slides": [{"src": "files/slides/semio-gi-exam/14.jpg", "lec": "Digestive physical examination", "n": 14}],
    "options": [
     "Press harder at the end of expiration, when the liver is lowest",
     "Give up palpation, since an enlarged liver is found by percussion alone",
@@ -38636,6 +38839,7 @@ SINA.lectures["semio-gi-jaundice"] = {
   },
   {
    "q": "A 68-year-old man has had 6 weeks of itching, dark urine and pale stools, and has lost 7 kg. He has no pain and no fever. Bilirubin is mainly conjugated, with high GGT and ALP. Ultrasound shows dilated intra- and extrahepatic bile ducts down to the head of the pancreas. What is the most likely cause?",
+   "slides": [{"src": "files/slides/semio-gi-jaundice/22.jpg", "lec": "Jaundice", "n": 22}, {"src": "files/slides/semio-gi-jaundice/23.jpg", "lec": "Jaundice", "n": 23}],
    "options": [
     "Intrahepatic cholestasis from chronic liver disease",
     "Acute cholangitis from a stone lodged in the common bile duct",
@@ -38694,6 +38898,7 @@ SINA.lectures["semio-gi-jaundice"] = {
   },
   {
    "q": "A 29-year-old has had jaundice for 5 days after a week of tiredness and nausea. ALT is 1,450 IU/L and AST 900 IU/L; ALP is only mildly raised. Which work-up does the differential chart send this pattern to?",
+   "slides": [{"src": "files/slides/semio-gi-jaundice/23.jpg", "lec": "Jaundice", "n": 23}],
    "options": [
     "Genetic tests and family history for Dubin-Johnson",
     "Viral serology with ANA, ASMA and AMA",
@@ -38752,6 +38957,7 @@ SINA.lectures["semio-gi-jaundice"] = {
   },
   {
    "q": "A 23-year-old has had several bouts of mild jaundice since adolescence, each settling on its own. Bilirubin is 52 µmol/L, mostly conjugated. ALT, AST, ALP and GGT are normal, the blood count is normal and the ultrasound is normal. Which diagnosis fits best?",
+   "slides": [{"src": "files/slides/semio-gi-jaundice/23.jpg", "lec": "Jaundice", "n": 23}],
    "options": [
     "Gilbert syndrome",
     "Early viral hepatitis",
@@ -38810,6 +39016,7 @@ SINA.lectures["semio-gi-jaundice"] = {
   },
   {
    "q": "A 40-year-old woman has jaundice and a haemoglobin of 10.8 g/dL. A colleague suspects haemolysis. Which further findings would argue against a haemolytic jaundice?",
+   "slides": [{"src": "files/slides/semio-gi-jaundice/14.jpg", "lec": "Jaundice", "n": 14}, {"src": "files/slides/semio-gi-jaundice/16.jpg", "lec": "Jaundice", "n": 16}],
    "options": [
     "Raised reticulocytes",
     "Raised GGT and ALP",
@@ -39752,6 +39959,7 @@ SINA.lectures["semio-gi-hepatomegaly"] = {
   },
   {
    "q": "In a patient with hepatomegaly, the physical examination looks for:",
+   "slides": [{"src": "files/slides/semio-gi-hepatomegaly/24.jpg", "lec": "Hepatomegaly", "n": 24}],
    "options": [
     "Liver function test results",
     "Enlarged lymph nodes",
@@ -40204,6 +40412,7 @@ SINA.lectures["semio-gi-hepatomegaly"] = {
   },
   {
    "q": "A 62-year-old with chronic hepatitis C has an enlarged liver that is hard, with a sharp, irregular border and a nodular surface. In the lecture's table, which further finding on palpation would make you fear a tumour rather than the cirrhosis alone?",
+   "slides": [{"src": "files/slides/semio-gi-hepatomegaly/23.jpg", "lec": "Hepatomegaly", "n": 23}],
    "options": [
     "A hard consistency throughout",
     "A nodular, irregular surface",
@@ -40276,13 +40485,13 @@ SINA.lectures["semio-gi-hepatomegaly"] = {
     3
    ],
    "multi": true,
-   "why": "A span over 12 cm is a hepatomegaly. Cholestasis and storage disease share one row of the table: diffuse enlargement, firm or soft, a regular border, a smooth surface and no pain. The cardiac liver looks the same on palpation but is painful. An abscess gives a localized enlargement with intense pain, and cirrhosis a hard liver with a sharp, irregular border and a nodular surface.",
+   "why": "A span over 12 cm is a hepatomegaly. Cholestasis and storage disease share one row of the table: diffuse enlargement, firm or soft, a regular border, a smooth surface and no pain. The cardiac liver looks the same on palpation but is painful. An abscess gives a localized enlargement with intense pain, and cirrhosis a firm or hard liver with a sharp, irregular border and a nodular surface.",
    "notes": [
     "A congested cardiac liver is also diffuse, regular and smooth, but it is painful.",
     "",
     "An abscess is a localized, intensely painful enlargement.",
     "",
-    "A cirrhotic liver is hard, with a sharp irregular border and a nodular surface."
+    "A cirrhotic liver is firm or hard, with a sharp, irregular border and a nodular surface, not a regular, smooth one."
    ],
    "miss": [
     "cardiac-painless",
@@ -40328,11 +40537,17 @@ SINA.lectures["semio-gi-hepatomegaly"] = {
      "src": "files/slides/semio-gi-hepatomegaly/23.jpg",
      "lec": "Hepatomegaly",
      "n": 23
+    },
+    {
+     "src": "files/slides/semio-gi-hepatomegaly/16.jpg",
+     "lec": "Hepatomegaly",
+     "n": 16
     }
    ]
   },
   {
    "q": "A 66-year-old has a firm mass in the epigastrium that moves down when he breathes in. A colleague calls it an enlarged left lobe of the liver, but you are not sure the mass belongs to the liver at all. Which test comes first?",
+   "slides": [{"src": "files/slides/semio-gi-hepatomegaly/28.jpg", "lec": "Hepatomegaly", "n": 28}, {"src": "files/slides/semio-gi-hepatomegaly/21.jpg", "lec": "Hepatomegaly", "n": 21}],
    "options": [
     "Liver biopsy, to get a histological diagnosis",
     "Abdominal ultrasound, the first-line imaging",
@@ -40926,7 +41141,7 @@ SINA.lectures["semio-gi-constipation"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/semio-gi-constipation/04.jpg",
+     "src": "files/slides/semio-gi-constipation/o04.jpg",
      "lec": "Constipation",
      "n": 4
     }
@@ -41923,9 +42138,9 @@ SINA.lectures["semio-gi-constipation"] = {
      "n": 19
     },
     {
-     "src": "files/slides/semio-gi-constipation/31.jpg",
+     "src": "files/slides/semio-gi-constipation/32.jpg",
      "lec": "Constipation",
-     "n": 31
+     "n": 32
     }
    ],
    "multi": true,
@@ -42126,7 +42341,7 @@ SINA.lectures["semio-gi-constipation"] = {
     "Polyps and strictures are seen at colonoscopy; manometry measures pressures in the anal sphincter and rectum.",
     "",
     "Sphincter and rectal pressures are measured by anorectal manometry, not by colonoscopy.",
-    "An obstruction or tumour is looked for by CT scan or MRI; a transit study measures the speed of colonic transit."
+    "An obstruction or tumour is looked for by CT scan or MRI. Colonic transit studies are functional tests, used when a primary constipation is suspected."
    ],
    "miss": [
     "manometry-polyps",
@@ -42960,6 +43175,7 @@ SINA.lectures["semio-gi-constipation"] = {
   },
   {
    "q": "A 66-year-old woman was found to have an iron deficiency anaemia two months ago and started iron tablets. Since then she has been constipated, with hard stools. Her doctor blames the iron and suggests a laxative. What is the right step?",
+   "slides": [{"src": "files/slides/semio-gi-constipation/20.jpg", "lec": "Constipation", "n": 20}, {"src": "files/slides/semio-gi-constipation/25.jpg", "lec": "Constipation", "n": 25}],
    "options": [
     "Colonoscopy, to look for an organic cause",
     "Stop the iron and treat the constipation as drug-induced",
@@ -43025,6 +43241,7 @@ SINA.lectures["semio-gi-constipation"] = {
   },
   {
    "q": "A 48-year-old woman who has had three vaginal deliveries has strained at stool for 2 years. She feels incompletely emptied and often presses on the back wall of her vagina to empty her rectum. She has no bleeding, weight loss or anaemia, and her family history is clear. Which steps fit her work-up?",
+   "slides": [{"src": "files/slides/semio-gi-constipation/24.jpg", "lec": "Constipation", "n": 24}, {"src": "files/slides/semio-gi-constipation/18.jpg", "lec": "Constipation", "n": 18}],
    "options": [
     "Colonoscopy with biopsies",
     "A pelvic examination",
@@ -43088,6 +43305,7 @@ SINA.lectures["semio-gi-constipation"] = {
   },
   {
    "q": "A 33-year-old woman has had one or two hard stools a week since her teens, with bloating. A colleague calls it slow-transit constipation and plans functional tests. Which further findings would send her to colonoscopy first?",
+   "slides": [{"src": "files/slides/semio-gi-constipation/20.jpg", "lec": "Constipation", "n": 20}],
    "options": [
     "Abdominal pain that comes with the bloating",
     "Blood on the stools for the past month",
@@ -46316,6 +46534,7 @@ SINA.lectures["semio-gi-vomiting"] = {
   },
   {
    "q": "A 62-year-old man with a long history of duodenal ulcer has vomited every evening for 3 weeks. The vomit is large in volume, holds recognisable food eaten many hours earlier and contains no bile. He has lost 6 kg. What is the most likely cause, and which test comes next?",
+   "slides": [{"src": "files/slides/semio-gi-vomiting/10.jpg", "lec": "Nausea and vomiting", "n": 10}, {"src": "files/slides/semio-gi-vomiting/19.jpg", "lec": "Nausea and vomiting", "n": 19}],
    "options": [
     "Psychogenic vomiting; no further test is needed",
     "Bile reflux; upper GI endoscopy to confirm it",
@@ -46374,6 +46593,7 @@ SINA.lectures["semio-gi-vomiting"] = {
   },
   {
    "q": "A 34-year-old has vomited since last night after a shared meal, and two friends who ate with him are also ill. He feels nauseous before each bout. Which of these further findings would be alarm signs?",
+   "slides": [{"src": "files/slides/semio-gi-vomiting/15.jpg", "lec": "Nausea and vomiting", "n": 15}],
    "options": [
     "Each bout is preceded by nausea",
     "The vomit has turned green",
@@ -46450,7 +46670,7 @@ SINA.lectures["semio-gi-vomiting"] = {
     "",
     "Reflux is also without nausea, but the lecture defines it as backward flow into the oesophagus; repeated return of food into the mouth is rumination.",
     "Gastroparesis gives true vomiting of undigested food, with nausea and effort.",
-    "Psychogenic vomiting is true vomiting, with effort, during meals; hers is effortless and without nausea.",
+    "Psychogenic vomiting is still vomiting, a forceful expulsion usually preceded by nausea. Hers comes back without effort or nausea, again and again, which the lecture defines as rumination.",
     "Bulimia involves induced vomiting; this food comes back without effort and is chewed again."
    ],
    "miss": [
@@ -46495,10 +46715,28 @@ SINA.lectures["semio-gi-vomiting"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-vomiting/05.jpg",
+     "lec": "Nausea and vomiting",
+     "n": 5
+    },
+    {
+     "src": "files/slides/semio-gi-vomiting/23.jpg",
+     "lec": "Nausea and vomiting",
+     "n": 23
+    },
+    {
+     "src": "files/slides/semio-gi-vomiting/32.jpg",
+     "lec": "Nausea and vomiting",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "A 66-year-old diabetic smoker has vomited three times in the last hour. He is pale and sweating, with a pulse of 104 and a vague upper abdominal discomfort. His abdomen is soft and not tender, with normal bowel sounds. Which test must come first?",
+   "slides": [{"src": "files/slides/semio-gi-vomiting/25.jpg", "lec": "Nausea and vomiting", "n": 25}],
    "options": [
     "Upper GI endoscopy for a mucosal lesion",
     "Abdominal ultrasound of the gallbladder",
@@ -47174,7 +47412,19 @@ SINA.lectures["semio-gi-dysentery"] = {
       "level": "understanding"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-dysentery/04.jpg",
+     "lec": "Dysentery",
+     "n": 4
+    },
+    {
+     "src": "files/slides/semio-gi-dysentery/20.jpg",
+     "lec": "Dysentery",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Evaluation of a dysenteric syndrome requires:",
@@ -47210,7 +47460,19 @@ SINA.lectures["semio-gi-dysentery"] = {
     "dysentery - essential evaluation"
    ],
    "level": "recall",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-dysentery/20.jpg",
+     "lec": "Dysentery",
+     "n": 20
+    },
+    {
+     "src": "files/slides/semio-gi-dysentery/17.jpg",
+     "lec": "Dysentery",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "In dysentery, the abdominal cramps often focus on the:",
@@ -47329,6 +47591,8 @@ SINA.lectures["semio-gi-dysentery"] = {
   },
   {
    "q": "Symptoms that may accompany a dysenteric syndrome:",
+   "slides": [{"src": "files/slides/semio-gi-dysentery/10.jpg", "lec": "Dysentery", "n": 10}],
+   "beyond": true,
    "options": [
     "Weight loss",
     "Arthralgia",
@@ -47465,6 +47729,7 @@ SINA.lectures["semio-gi-dysentery"] = {
   },
   {
    "q": "About the rectal examination in dysentery, all the following are true, EXCEPT:",
+   "slides": [{"src": "files/slides/semio-gi-dysentery/12.jpg", "lec": "Dysentery", "n": 12}, {"src": "files/slides/semio-gi-dysentery/20.jpg", "lec": "Dysentery", "n": 20}],
    "options": [
     "Inspection looks for an abscess, a fissure or an anal fistula",
     "Digital examination can detect a rectal mass",
@@ -47531,6 +47796,7 @@ SINA.lectures["semio-gi-dysentery"] = {
   },
   {
    "q": "In the history of a patient with dysentery, which elements point to an immunocompromised state?",
+   "slides": [{"src": "files/slides/semio-gi-dysentery/05.jpg", "lec": "Dysentery", "n": 5}],
    "options": [
     "Family history of colorectal cancer",
     "HIV infection",
@@ -47840,10 +48106,23 @@ SINA.lectures["semio-gi-dysentery"] = {
     "dysentery - radiation colitis"
    ],
    "level": "vignette",
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-dysentery/18.jpg",
+     "lec": "Dysentery",
+     "n": 18
+    },
+    {
+     "src": "files/slides/semio-gi-dysentery/05.jpg",
+     "lec": "Dysentery",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "A 32-year-old man develops fever and frequent evacuations of mucus and blood with tenesmus two days after a wedding meal. Three other guests have the same symptoms. Which cause does this history point to?",
+   "slides": [{"src": "files/slides/semio-gi-dysentery/10.jpg", "lec": "Dysentery", "n": 10}, {"src": "files/slides/semio-gi-dysentery/18.jpg", "lec": "Dysentery", "n": 18}],
    "options": [
     "Infectious proctitis",
     "Radiation colitis",
@@ -48061,6 +48340,7 @@ SINA.lectures["semio-gi-dysentery"] = {
   },
   {
    "q": "A 69-year-old man has had frequent small evacuations of mucus and blood with false urges for 3 months, and has lost 6 kg. He has no fever, has not travelled and has taken no antibiotics. On digital rectal examination there is a hard, irregular mass about 6 cm from the anus. Which test comes next?",
+   "slides": [{"src": "files/slides/semio-gi-dysentery/16.jpg", "lec": "Dysentery", "n": 16}, {"src": "files/slides/semio-gi-dysentery/04.jpg", "lec": "Dysentery", "n": 4}],
    "options": [
     "Stool culture for Shigella and Salmonella",
     "A Clostridium difficile toxin assay",
@@ -48119,6 +48399,7 @@ SINA.lectures["semio-gi-dysentery"] = {
   },
   {
    "q": "A 35-year-old with ulcerative colitis has passed mucus and blood 12 times a day for a week. Today he is lethargic, with a temperature of 39.4 °C, a pulse of 124 and a blood pressure of 84/50 mmHg; his abdomen is tender, with guarding. Fluids and antibiotics have been started and a surgeon called. Which reading and next investigation fit?",
+   "slides": [{"src": "files/slides/semio-gi-dysentery/17.jpg", "lec": "Dysentery", "n": 17}, {"src": "files/slides/semio-gi-dysentery/10.jpg", "lec": "Dysentery", "n": 10}],
    "options": [
     "A severe form with possible perforation; abdominal CT now",
     "A simple flare; colonoscopy now confirms it and guides treatment",
@@ -48455,9 +48736,9 @@ SINA.lectures["semio-endo-thyroid"] = {
   {
    "slides": [
     {
-     "src": "files/slides/semio-endo-thyroid/08.jpg",
+     "src": "files/slides/semio-endo-thyroid/09.jpg",
      "lec": "Thyroid semiology",
-     "n": 8
+     "n": 9
     }
    ],
    "q": "Thyroid noise heard on auscultation of the gland:",
@@ -48524,9 +48805,9 @@ SINA.lectures["semio-endo-thyroid"] = {
   {
    "slides": [
     {
-     "src": "files/slides/semio-endo-thyroid/09.jpg",
+     "src": "files/slides/semio-endo-thyroid/10.jpg",
      "lec": "Thyroid semiology",
-     "n": 9
+     "n": 10
     }
    ],
    "q": "Tests that evaluate thyroid function:",
@@ -49321,7 +49602,7 @@ SINA.lectures["semio-endo-thyroid"] = {
   {
    "slides": [
     {
-     "src": "files/slides/semio-endo-thyroid/33.jpg",
+     "src": "files/slides/semio-endo-thyroid/o33.jpg",
      "lec": "Thyroid semiology",
      "n": 33
     }
@@ -49356,7 +49637,7 @@ SINA.lectures["semio-endo-thyroid"] = {
   {
    "slides": [
     {
-     "src": "files/slides/semio-endo-thyroid/33.jpg",
+     "src": "files/slides/semio-endo-thyroid/o33.jpg",
      "lec": "Thyroid semiology",
      "n": 33
     }
@@ -49399,7 +49680,7 @@ SINA.lectures["semio-endo-thyroid"] = {
   {
    "slides": [
     {
-     "src": "files/slides/semio-endo-thyroid/33.jpg",
+     "src": "files/slides/semio-endo-thyroid/o33.jpg",
      "lec": "Thyroid semiology",
      "n": 33
     }
@@ -49434,7 +49715,7 @@ SINA.lectures["semio-endo-thyroid"] = {
   {
    "slides": [
     {
-     "src": "files/slides/semio-endo-thyroid/33.jpg",
+     "src": "files/slides/semio-endo-thyroid/o33.jpg",
      "lec": "Thyroid semiology",
      "n": 33
     }
@@ -49605,9 +49886,9 @@ SINA.lectures["semio-endo-thyroid"] = {
      "n": 20
     },
     {
-     "src": "files/slides/semio-endo-thyroid/17.jpg",
+     "src": "files/slides/semio-endo-thyroid/21.jpg",
      "lec": "Thyroid semiology",
-     "n": 17
+     "n": 21
     }
    ],
    "q": "Hyperthyroidism:",
@@ -49750,9 +50031,9 @@ SINA.lectures["semio-endo-thyroid"] = {
   {
    "slides": [
     {
-     "src": "files/slides/semio-endo-thyroid/17.jpg",
+     "src": "files/slides/semio-endo-thyroid/21.jpg",
      "lec": "Thyroid semiology",
-     "n": 17
+     "n": 21
     }
    ],
    "q": "The tremor of hyperthyroidism:",
@@ -49793,9 +50074,9 @@ SINA.lectures["semio-endo-thyroid"] = {
   {
    "slides": [
     {
-     "src": "files/slides/semio-endo-thyroid/17.jpg",
+     "src": "files/slides/semio-endo-thyroid/21.jpg",
      "lec": "Thyroid semiology",
-     "n": 17
+     "n": 21
     }
    ],
    "q": "Neuromuscular manifestations of hyperthyroidism:",
@@ -49953,9 +50234,9 @@ SINA.lectures["semio-endo-thyroid"] = {
   {
    "slides": [
     {
-     "src": "files/slides/semio-endo-thyroid/17.jpg",
+     "src": "files/slides/semio-endo-thyroid/21.jpg",
      "lec": "Thyroid semiology",
-     "n": 17
+     "n": 21
     }
    ],
    "q": "Regarding bowel habit in hyperthyroidism:",
@@ -49963,7 +50244,7 @@ SINA.lectures["semio-endo-thyroid"] = {
     "Bowel habit is not changed at all",
     "Profuse watery diarrhoea is the rule",
     "Constipation is typical, from a slowed gut transit",
-    "Soft stools are frequent; diarrhoea is rare"
+    "Soft stools are frequent but diarrhoea is rare"
    ],
    "answer": 3,
    "why": "Thyroid hormones stimulate gut motility: stools are frequently soft, but true diarrhoea is rare.",
@@ -53622,6 +53903,7 @@ SINA.lectures["semio-endo-thyroid"] = {
   },
   {
    "q": "At a check-up, a 47-year-old woman with no complaints has a TSH of 8.6 mIU/L, reference 0.1 to 4.5, and a normal T4. Her neck feels slightly full. How do you read this, and what helps find the cause?",
+   "slides": [{"src": "files/slides/semio-endo-thyroid/50.jpg", "lec": "Thyroid semiology", "n": 50}, {"src": "files/slides/semio-endo-thyroid/45.jpg", "lec": "Thyroid semiology", "n": 45}],
    "options": [
     "Central hypothyroidism, so a pituitary MRI is the next step",
     "Normal thyroid function, since the T4 is within range",
@@ -53680,6 +53962,7 @@ SINA.lectures["semio-endo-thyroid"] = {
   },
   {
    "q": "A 52-year-old woman is thought to be hypothyroid: she is tired, has gained weight, feels the cold and is constipated. On examination you note several further findings. Which of them do not fit hypothyroidism?",
+   "slides": [{"src": "files/slides/semio-endo-thyroid/49.jpg", "lec": "Thyroid semiology", "n": 49}],
    "options": [
     "Irregular periods",
     "Brisk tendon reflexes",
@@ -53742,6 +54025,7 @@ SINA.lectures["semio-endo-thyroid"] = {
   },
   {
    "q": "A 54-year-old man has taken lithium for bipolar disorder for 9 years. He now has fatigue, weight gain and constipation. TSH is 14 mIU/L, reference 0.1 to 4.5, and FT4 is low; anti-TPO antibodies are negative and the thyroid is not tender. What is the most likely cause?",
+   "slides": [{"src": "files/slides/semio-endo-thyroid/43.jpg", "lec": "Thyroid semiology", "n": 43}],
    "options": [
     "Hashimoto's thyroiditis",
     "Myxoedema coma",
@@ -53800,6 +54084,7 @@ SINA.lectures["semio-endo-thyroid"] = {
   },
   {
    "q": "A 29-year-old woman has lost 7 kg in 2 months while eating more, with palpitations, a fine tremor and heat intolerance. She has been taking 'slimming capsules' bought online. TSH is suppressed and FT4 high. Her thyroid cannot be felt and is not tender, and she has no eye signs. Where does the cause sit in the lecture's table?",
+   "slides": [{"src": "files/slides/semio-endo-thyroid/o33.jpg", "lec": "Thyroid semiology", "n": 33}],
    "options": [
     "True hyperthyroidism: Graves' disease",
     "Thyrotoxicosis without hyperthyroidism: a painless silent thyroiditis",
@@ -57306,11 +57591,6 @@ SINA.lectures["semio-endo-adrenal"] = {
      "n": 56
     },
     {
-     "src": "files/slides/semio-endo-adrenal/p57.jpg",
-     "lec": "Adrenal semiology",
-     "n": 57
-    },
-    {
      "src": "files/slides/semio-endo-adrenal/p61.jpg",
      "lec": "Adrenal semiology",
      "n": 61
@@ -57477,7 +57757,7 @@ SINA.lectures["semio-endo-adrenal"] = {
    "answer": 2,
    "why": "Both adrenals fail, so cortisol and aldosterone are low; the intact pituitary raises ACTH, causing hyperpigmentation.",
    "notes": [
-    "Low ACTH with high cortisol is ACTH-independent Cushing.",
+    "Cortisol is high, the opposite of adrenal failure. Beyond the course, low ACTH with high cortisol points to ACTH-independent Cushing.",
     "High ACTH with high cortisol is ACTH-dependent Cushing.",
     "",
     "This is the secondary, pituitary pattern."
@@ -57996,6 +58276,11 @@ SINA.lectures["semio-endo-adrenal"] = {
      "src": "files/slides/semio-endo-adrenal/p69.jpg",
      "lec": "Adrenal semiology",
      "n": 69
+    },
+    {
+     "src": "files/slides/semio-endo-adrenal/p13.jpg",
+     "lec": "Adrenal semiology",
+     "n": 13
     }
    ],
    "q": "Imaging of an aldosterone-producing adenoma:",
@@ -58016,7 +58301,7 @@ SINA.lectures["semio-endo-adrenal"] = {
    "notes": [
     "",
     "",
-    "Ultrasound misses adrenal tumours under 5 cm.",
+    "Ultrasound has bad resolution and only detects adrenal tumours over 5 cm, so it misses a 1 to 3 cm adenoma. CT shows it as a hypodense mass of 1 to 3 cm.",
     "",
     "An aldosterone adenoma is shown by iodocholesterol, not by MIBG scintigraphy."
    ],
@@ -58653,6 +58938,7 @@ SINA.lectures["semio-endo-adrenal"] = {
   },
   {
    "q": "A 36-year-old woman has 6 months of fatigue that worsens through the day, an 8 kg weight loss, nausea and dizziness on standing. Her blood pressure is 92/58 mmHg. The 8 a.m. serum cortisol is 3 µg/dL. What is the next step, and why?",
+   "slides": [{"src": "files/slides/semio-endo-adrenal/48.jpg", "lec": "Adrenal semiology", "n": 48}, {"src": "files/slides/semio-endo-adrenal/51.jpg", "lec": "Adrenal semiology", "n": 51}],
    "options": [
     "A synacthen test, to confirm the insufficiency",
     "An 8 a.m. plasma ACTH, to tell an adrenal from a central origin",
@@ -58711,6 +58997,7 @@ SINA.lectures["semio-endo-adrenal"] = {
   },
   {
    "q": "A 36-year-old woman has 6 months of fatigue that worsens through the day, an 8 kg weight loss, nausea and dizziness on standing. Her blood pressure is 92/58 mmHg. The 8 a.m. serum cortisol is 11 µg/dL. How do you proceed?",
+   "slides": [{"src": "files/slides/semio-endo-adrenal/48.jpg", "lec": "Adrenal semiology", "n": 48}, {"src": "files/slides/semio-endo-adrenal/49.jpg", "lec": "Adrenal semiology", "n": 49}],
    "options": [
     "A standard synacthen test, sampling at 0 and 60 minutes",
     "Adrenal insufficiency is excluded",
@@ -58766,6 +59053,7 @@ SINA.lectures["semio-endo-adrenal"] = {
   },
   {
    "q": "A 46-year-old man who drinks heavily has central obesity, a red face and hypertension. A 1 mg overnight dexamethasone test fails to suppress his cortisol. Which test best confirms that he truly has cortisol excess?",
+   "slides": [{"src": "files/slides/semio-endo-adrenal/30.jpg", "lec": "Adrenal semiology", "n": 30}],
    "options": [
     "The low-dose dexamethasone test, 2 mg a day for 48 hours",
     "The high-dose dexamethasone test, to separate pituitary from ectopic",
@@ -58824,6 +59112,7 @@ SINA.lectures["semio-endo-adrenal"] = {
   },
   {
    "q": "A 40-year-old with Addison's disease has had diarrhoea and vomiting for 2 days and could not keep his tablets down. He is now confused, with a thready pulse and a blood pressure of 70/40 mmHg. Which laboratory findings do you expect?",
+   "slides": [{"src": "files/slides/semio-endo-adrenal/60.jpg", "lec": "Adrenal semiology", "n": 60}],
    "options": [
     "A low potassium from the diarrhoea",
     "A high serum potassium, with wide QRS and large T waves",
@@ -59429,6 +59718,7 @@ SINA.lectures["semio-gi-diarrhoea"] = {
  "mcqs": [
   {
    "q": "Regarding acute diarrhea, which statements are true?",
+   "slides": [{"src": "files/slides/semio-gi-diarrhoea/04.jpg", "lec": "Diarrhoea", "n": 4}, {"src": "files/slides/semio-gi-diarrhoea/08.jpg", "lec": "Diarrhoea", "n": 8}],
    "options": [
     "Infections are the most frequent causes.",
     "Can be responsible for dehydration.",
@@ -59500,6 +59790,7 @@ SINA.lectures["semio-gi-diarrhoea"] = {
   },
   {
    "q": "Acute diarrhoea:",
+   "slides": [{"src": "files/slides/semio-gi-diarrhoea/09.jpg", "lec": "Diarrhoea", "n": 9}, {"src": "files/slides/semio-gi-diarrhoea/08.jpg", "lec": "Diarrhoea", "n": 8}],
    "options": [
     "Additional tests are systematically required for every episode of mild, short-lasting diarrhoea",
     "Extreme ages, comorbidities or immunosuppression are important risk factors for severe acute diarrhoea",
@@ -59660,6 +59951,7 @@ SINA.lectures["semio-gi-diarrhoea"] = {
   },
   {
    "q": "Classification of diarrhoea by duration:",
+   "slides": [{"src": "files/slides/semio-gi-diarrhoea/04.jpg", "lec": "Diarrhoea", "n": 4}],
    "options": [
     "Coeliac disease is a typical cause of the acute form",
     "Post-infectious and parasitic causes are typical of the prolonged form",
@@ -59774,6 +60066,7 @@ SINA.lectures["semio-gi-diarrhoea"] = {
   },
   {
    "q": "Clinical signs of dehydration in acute diarrhoea:",
+   "slides": [{"src": "files/slides/semio-gi-diarrhoea/09.jpg", "lec": "Diarrhoea", "n": 9}],
    "options": [
     "Persistent skin fold",
     "Oliguria",
@@ -59810,6 +60103,7 @@ SINA.lectures["semio-gi-diarrhoea"] = {
   },
   {
    "q": "A 72-year-old woman develops watery diarrhoea on day 6 of oral amoxicillin-clavulanate for pneumonia. Which organism does this history point to?",
+   "slides": [{"src": "files/slides/semio-gi-diarrhoea/10.jpg", "lec": "Diarrhoea", "n": 10}],
    "options": [
     "Clostridioides difficile",
     "Vibrio cholerae",
@@ -59989,7 +60283,24 @@ SINA.lectures["semio-gi-diarrhoea"] = {
     "chronic diarrhoea - second-line tests"
    ],
    "level": "vignette",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-diarrhoea/16.jpg",
+     "lec": "Diarrhoea",
+     "n": 16
+    },
+    {
+     "src": "files/slides/semio-gi-diarrhoea/18.jpg",
+     "lec": "Diarrhoea",
+     "n": 18
+    },
+    {
+     "src": "files/slides/semio-gi-diarrhoea/20.jpg",
+     "lec": "Diarrhoea",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Malabsorption diarrhoea:",
@@ -60263,6 +60574,7 @@ SINA.lectures["semio-gi-diarrhoea"] = {
   },
   {
    "q": "About the etiologies of chronic diarrhoea, all the following are true, EXCEPT:",
+   "slides": [{"src": "files/slides/semio-gi-diarrhoea/18.jpg", "lec": "Diarrhoea", "n": 18}, {"src": "files/slides/semio-gi-diarrhoea/19.jpg", "lec": "Diarrhoea", "n": 19}],
    "options": [
     "Diabetes and gastrectomy cause motor diarrhoea",
     "Carcinoid tumour causes exudative diarrhoea",
@@ -60383,18 +60695,18 @@ SINA.lectures["semio-gi-diarrhoea"] = {
    "q": "Which element is at the arrow?",
    "target": "chron",
    "options": [
-    "Osmotic diarrhoea",
-    "Prolonged diarrhoea",
-    "Chronic diarrhoea",
-    "Malabsorptive diarrhoea"
+    "Osmotic: stops with fasting",
+    "Prolonged 2 to 4 weeks",
+    "Chronic > 4 weeks: find the mechanism",
+    "Malabsorptive: greasy stools"
    ],
    "answer": 2,
-   "why": "The arrow points to: Chronic diarrhoea. Over 4 weeks; identify the mechanism.",
+   "why": "The arrow points to: Chronic diarrhoea, over 4 weeks. The next step is to find the mechanism.",
    "notes": [
-    "The osmotic box, stops with fasting, is at the far left of the bottom row.",
-    "The prolonged box, 2 to 4 weeks, is in the centre of the middle row, just below the definition.",
+    "Osmotic diarrhoea, which stops with fasting, is one of the mechanisms in the bottom row.",
+    "Prolonged diarrhoea, 2 to 4 weeks, is the middle box of the duration row. The marked box comes after it, beyond 4 weeks.",
     "",
-    "The malabsorptive box, greasy stools, is second from the right in the bottom row."
+    "Malabsorptive diarrhoea, with greasy stools, is one of the mechanisms in the bottom row."
    ],
    "miss": [
     "diagram-chron-as-osm",
@@ -60554,6 +60866,7 @@ SINA.lectures["semio-gi-diarrhoea"] = {
   },
   {
    "q": "A 41-year-old has had profuse watery diarrhoea for 3 months, without blood. Admitted for tests, he is kept fasting for 48 hours and still passes about 2 litres of watery stool a day. Which mechanism and cause fit best?",
+   "slides": [{"src": "files/slides/semio-gi-diarrhoea/20.jpg", "lec": "Diarrhoea", "n": 20}, {"src": "files/slides/semio-gi-diarrhoea/19.jpg", "lec": "Diarrhoea", "n": 19}],
    "options": [
     "Anal incontinence of liquid stools",
     "Motor diarrhoea from hyperthyroidism, with fast intestinal transit",
@@ -60609,6 +60922,7 @@ SINA.lectures["semio-gi-diarrhoea"] = {
   },
   {
    "q": "A 41-year-old has had watery diarrhoea for 3 months, without blood, fever or weight loss. Admitted for tests and kept fasting for 48 hours, he passes no stool at all; the diarrhoea returns within hours of a glass of milk. Which cause fits best?",
+   "slides": [{"src": "files/slides/semio-gi-diarrhoea/18.jpg", "lec": "Diarrhoea", "n": 18}, {"src": "files/slides/semio-gi-diarrhoea/20.jpg", "lec": "Diarrhoea", "n": 20}],
    "options": [
     "Coeliac disease",
     "A VIPoma",
@@ -60671,6 +60985,7 @@ SINA.lectures["semio-gi-diarrhoea"] = {
   },
   {
    "q": "A 30-year-old has had watery diarrhoea for 2 days after a buffet. He has mild cramps, drinks well and is not dizzy on standing. Which further findings would make tests such as a stool culture and a blood count necessary?",
+   "slides": [{"src": "files/slides/semio-gi-diarrhoea/11.jpg", "lec": "Diarrhoea", "n": 11}],
    "options": [
     "He passes six watery stools a day",
     "Blood and pus mixed with the stools",
@@ -60751,7 +61066,7 @@ SINA.lectures["semio-gi-diarrhoea"] = {
    "notes": [
     "",
     "",
-    "A chronic malabsorption needs the staged chronic work-up; stool parasitology is only one second-line test.",
+    "A chronic diarrhoea needs the staged work-up: first-line blood tests, second-line targeted tests and endoscopy. A stool culture alone is not enough.",
     "Gastroscopy with duodenal biopsies is the endoscopy that looks for coeliac disease.",
     ""
    ],
@@ -60793,7 +61108,19 @@ SINA.lectures["semio-gi-diarrhoea"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-diarrhoea/15.jpg",
+     "lec": "Diarrhoea",
+     "n": 15
+    },
+    {
+     "src": "files/slides/semio-gi-diarrhoea/16.jpg",
+     "lec": "Diarrhoea",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Regarding the definition and classification of diarrhoea, which statements are true?",
@@ -61969,6 +62296,16 @@ SINA.lectures["semio-gi-dysphagia"] = {
      "src": "files/slides/semio-gi-dysphagia/15.jpg",
      "lec": "Dysphagia",
      "n": 15
+    },
+    {
+     "src": "files/slides/semio-gi-dysphagia/14.jpg",
+     "lec": "Dysphagia",
+     "n": 14
+    },
+    {
+     "src": "files/slides/semio-gi-dysphagia/16.jpg",
+     "lec": "Dysphagia",
+     "n": 16
     }
    ],
    "multi": true
@@ -62051,6 +62388,7 @@ SINA.lectures["semio-gi-dysphagia"] = {
   },
   {
    "q": "In a patient with dysphagia, all the following associations are correct, EXCEPT:",
+   "slides": [{"src": "files/slides/semio-gi-dysphagia/12.jpg", "lec": "Dysphagia", "n": 12}, {"src": "files/slides/semio-gi-dysphagia/10.jpg", "lec": "Dysphagia", "n": 10}],
    "options": [
     "Heartburn and regurgitation suggest reflux or a peptic stricture",
     "Odynophagia suggests an infectious or inflammatory cause",
@@ -62079,7 +62417,6 @@ SINA.lectures["semio-gi-dysphagia"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "slides": [],
    "followUps": {
     "1": [
      {
@@ -62374,6 +62711,7 @@ SINA.lectures["semio-gi-dysphagia"] = {
   },
   {
    "q": "Complications of dysphagia include:",
+   "slides": [{"src": "files/slides/semio-gi-dysphagia/21.jpg", "lec": "Dysphagia", "n": 21}],
    "options": [
     "Oesophageal varices",
     "Hiatal hernia",
@@ -62406,7 +62744,6 @@ SINA.lectures["semio-gi-dysphagia"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "slides": [],
    "multi": true
   },
   {
@@ -62689,7 +63026,7 @@ SINA.lectures["semio-gi-dysphagia"] = {
     "A barium swallow, which can also take biopsies",
     "Laryngoscopy, to look at the pharynx",
     "Upper GI endoscopy with biopsies, to exclude a cancer",
-    "Treat it as a peptic stricture, which the long reflux history makes certain",
+    "A proton pump inhibitor for a peptic stricture, with review in 3 months",
     "Oesophageal manometry, to look for achalasia"
    ],
    "answer": 2,
@@ -62698,7 +63035,7 @@ SINA.lectures["semio-gi-dysphagia"] = {
     "A barium swallow shows motility and diverticula but cannot take biopsies.",
     "Laryngoscopy looks for oropharyngeal and laryngeal disease; his food sticks behind the sternum.",
     "",
-    "The picture fits a peptic stricture, but only endoscopy with biopsy can exclude a cancer, and reflux is a risk factor for cancer too.",
+    "Treating without a scope skips the key step: progressive dysphagia in an adult is investigated for cancer until proven otherwise, and only endoscopy with biopsies can exclude it.",
     "Manometry is for motor disorders; dysphagia to solids only, constant and progressive, is a mechanical pattern."
    ],
    "miss": [
@@ -62743,10 +63080,33 @@ SINA.lectures["semio-gi-dysphagia"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-dysphagia/03.jpg",
+     "lec": "Dysphagia",
+     "n": 3
+    },
+    {
+     "src": "files/slides/semio-gi-dysphagia/13.jpg",
+     "lec": "Dysphagia",
+     "n": 13
+    },
+    {
+     "src": "files/slides/semio-gi-dysphagia/15.jpg",
+     "lec": "Dysphagia",
+     "n": 15
+    },
+    {
+     "src": "files/slides/semio-gi-dysphagia/22.jpg",
+     "lec": "Dysphagia",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "A 46-year-old woman has had difficulty swallowing for 2 months, which comes and goes. Which findings in her history or tests call for urgent referral?",
+   "slides": [{"src": "files/slides/semio-gi-dysphagia/20.jpg", "lec": "Dysphagia", "n": 20}],
    "options": [
     "An iron-deficiency anaemia",
     "A weight loss of 6 kg",
@@ -62810,6 +63170,7 @@ SINA.lectures["semio-gi-dysphagia"] = {
   },
   {
    "q": "A 70-year-old has had slowly progressive difficulty swallowing solids for 3 months. Upper GI endoscopy finds normal mucosa throughout, with a smooth bulge narrowing the mid-oesophagus from outside. Which test comes next?",
+   "slides": [{"src": "files/slides/semio-gi-dysphagia/13.jpg", "lec": "Dysphagia", "n": 13}, {"src": "files/slides/semio-gi-dysphagia/18.jpg", "lec": "Dysphagia", "n": 18}],
    "options": [
     "Oesophageal manometry, since the mucosa is normal",
     "CT or endoscopic ultrasound, to look for a compressing mass",
@@ -62868,6 +63229,7 @@ SINA.lectures["semio-gi-dysphagia"] = {
   },
   {
    "q": "A 44-year-old man receiving chemotherapy for lymphoma has had pain on swallowing for a week: every mouthful hurts as it goes down. There are white plaques on his palate and tongue. He has not lost weight. Which diagnosis fits best?",
+   "slides": [{"src": "files/slides/semio-gi-dysphagia/05.jpg", "lec": "Dysphagia", "n": 5}, {"src": "files/slides/semio-gi-dysphagia/17.jpg", "lec": "Dysphagia", "n": 17}],
    "options": [
     "Infectious oesophagitis, such as Candida",
     "Peptic stricture",
@@ -65251,6 +65613,7 @@ SINA.lectures["semio-gi-gerd"] = {
   },
   {
    "q": "A 56-year-old man has had a burning that rises behind his sternum after meals, with acid regurgitation, for 4 months. He has no difficulty or pain on swallowing, no bleeding, no weight loss and no anaemia. Which approach fits?",
+   "slides": [{"src": "files/slides/semio-gi-gerd/14.jpg", "lec": "Gastro-oesophageal reflux disease", "n": 14}, {"src": "files/slides/semio-gi-gerd/13.jpg", "lec": "Gastro-oesophageal reflux disease", "n": 13}],
    "options": [
     "Diagnosis on symptoms alone, since the form is typical",
     "24-hour pH-metry as the first test",
@@ -65374,6 +65737,7 @@ SINA.lectures["semio-gi-gerd"] = {
   },
   {
    "q": "A 39-year-old man has had typical reflux for 2 years, well controlled on treatment. At today's visit he lists some new complaints. Which of them call for upper GI endoscopy?",
+   "slides": [{"src": "files/slides/semio-gi-gerd/12.jpg", "lec": "Gastro-oesophageal reflux disease", "n": 12}],
    "options": [
     "Pain each time food goes down",
     "Saliva filling his mouth after meals",
@@ -67922,6 +68286,7 @@ SINA.lectures["semio-gi-bleeding"] = {
   },
   {
    "q": "A 60-year-old man has vomited a large amount of red blood. He is confused and mottled, with cold extremities, a pulse of 128 and a blood pressure of 82/50 mmHg. What comes first?",
+   "slides": [{"src": "files/slides/semio-gi-bleeding/11.jpg", "lec": "Gastrointestinal bleeding", "n": 11}, {"src": "files/slides/semio-gi-bleeding/10.jpg", "lec": "Gastrointestinal bleeding", "n": 10}],
    "options": [
     "Gastric aspiration to prove the bleeding is digestive",
     "A proton pump inhibitor, then home with an endoscopy booked as an outpatient",
@@ -67980,6 +68345,7 @@ SINA.lectures["semio-gi-bleeding"] = {
   },
   {
    "q": "A 74-year-old woman has felt increasingly tired for 3 months. She has seen no blood in her stools or vomit. Her haemoglobin is 8.9 g/dL with small, pale red cells and a low ferritin, and a faecal occult blood test is positive. How should this be read?",
+   "slides": [{"src": "files/slides/semio-gi-bleeding/09.jpg", "lec": "Gastrointestinal bleeding", "n": 9}],
    "options": [
     "An occult digestive bleed, whose source could lie anywhere in the gut",
     "Not a digestive bleed, since no blood has been seen",
@@ -68039,6 +68405,7 @@ SINA.lectures["semio-gi-bleeding"] = {
   },
   {
    "q": "A 58-year-old man has vomited blood and passed black stools since yesterday. Which findings in his history and examination point to a peptic ulcer as the source?",
+   "slides": [{"src": "files/slides/semio-gi-bleeding/13.jpg", "lec": "Gastrointestinal bleeding", "n": 13}, {"src": "files/slides/semio-gi-bleeding/12.jpg", "lec": "Gastrointestinal bleeding", "n": 12}],
    "options": [
     "He has spider angiomas and a distended abdomen with dull flanks",
     "Repeated violent vomiting of food came before the first blood",
@@ -68153,7 +68520,14 @@ SINA.lectures["semio-gi-bleeding"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-bleeding/20.jpg",
+     "lec": "Gastrointestinal bleeding",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Regarding the clinical presentations of GI bleeding, which statements are true?",
@@ -69992,11 +70366,6 @@ SINA.lectures["semio-endo-pituitary"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/semio-endo-pituitary/15.jpg",
-     "lec": "Pituitary semiology",
-     "n": 15
-    },
-    {
      "src": "files/slides/semio-endo-pituitary/18.jpg",
      "lec": "Pituitary semiology",
      "n": 18
@@ -71448,6 +71817,7 @@ SINA.lectures["semio-endo-pituitary"] = {
   },
   {
    "q": "A 31-year-old woman has a prolactin of 68 ng/mL on a routine panel. Her periods are regular, she has no galactorrhoea, she is not pregnant and she takes no drugs; her TSH is normal. Which step comes next?",
+   "slides": [{"src": "files/slides/semio-endo-pituitary/10.jpg", "lec": "Pituitary semiology", "n": 10}],
    "options": [
     "Visual field testing for chiasm compression",
     "An IGF-1 for a GH co-secreting tumour",
@@ -71503,6 +71873,7 @@ SINA.lectures["semio-endo-pituitary"] = {
   },
   {
    "q": "A 44-year-old woman's rings no longer fit. She has a prominent jaw, widely spaced teeth, carpal tunnel symptoms, amenorrhoea and a milky discharge from both nipples. IGF-1 is high, prolactin is 240 ng/mL and TSH is normal; MRI shows a single pituitary adenoma. What best explains the whole picture?",
+   "slides": [{"src": "files/slides/semio-endo-pituitary/11.jpg", "lec": "Pituitary semiology", "n": 11}],
    "options": [
     "Two separate tumours: a GH adenoma and a prolactinoma",
     "Acromegaly, with hypothyroidism raising prolactin",
@@ -71558,6 +71929,7 @@ SINA.lectures["semio-endo-pituitary"] = {
   },
   {
    "q": "A 55-year-old man keeps bumping into door frames on both sides. Visual field testing shows loss of the upper outer quarter of the field in each eye. MRI shows a pituitary macroadenoma. Which way has the tumour grown, and how will the defect evolve if it keeps growing?",
+   "slides": [{"src": "files/slides/semio-endo-pituitary/24.jpg", "lec": "Pituitary semiology", "n": 24}],
    "options": [
     "Upward onto the chiasm; the loss will spread to the nasal half of each field",
     "Sideways into the cavernous sinus; the loss will spread to the lower fields",
@@ -71613,6 +71985,7 @@ SINA.lectures["semio-endo-pituitary"] = {
   },
   {
    "q": "A 34-year-old woman could not breastfeed after her delivery a year ago and has had no periods since. She is tired and pale and has lost her axillary hair. Her cortisol is low. Which findings separate her condition from a primary adrenal insufficiency?",
+   "slides": [{"src": "files/slides/semio-endo-pituitary/29.jpg", "lec": "Pituitary semiology", "n": 29}, {"src": "files/slides/semio-endo-pituitary/31.jpg", "lec": "Pituitary semiology", "n": 31}],
    "options": [
     "Failure of lactation after delivery",
     "A low serum cortisol",
@@ -76634,6 +77007,7 @@ SINA.lectures["semio-endo-diabetes"] = {
   },
   {
    "q": "A 52-year-old overweight man has no symptoms. A check-up shows a fasting plasma glucose of 1.31 g/L and an HbA1c of 6.1%. What can you conclude?",
+   "slides": [{"src": "files/slides/semio-endo-diabetes/12.jpg", "lec": "Diabetes semiology", "n": 12}],
    "options": [
     "Diabetes is excluded, because his HbA1c stays under the 6.5% threshold",
     "Diabetes is confirmed, since the HbA1c is above 5.7%",
@@ -76689,6 +77063,7 @@ SINA.lectures["semio-endo-diabetes"] = {
   },
   {
    "q": "A 45-year-old woman with a BMI of 21 kg/m² and treated Hashimoto's thyroiditis has lost 6 kg in 3 weeks, with intense thirst and polyuria. Her urine strip shows ketones. Her father has type 2 diabetes. Which features point to type 1 diabetes?",
+   "slides": [{"src": "files/slides/semio-endo-diabetes/23.jpg", "lec": "Diabetes semiology", "n": 23}, {"src": "files/slides/semio-endo-diabetes/17.jpg", "lec": "Diabetes semiology", "n": 17}],
    "options": [
     "A history of autoimmune disease",
     "Ketosis at the time of diagnosis",
@@ -76752,6 +77127,7 @@ SINA.lectures["semio-endo-diabetes"] = {
   },
   {
    "q": "A 19-year-old is sent to the surgeons with severe abdominal pain and vomiting for 2 days; appendicitis is suspected. He has lost weight recently and drinks a lot, and he breathes deeply and fast, with a fruity smell on his breath. Capillary glucose is 4.1 g/L. Which bedside test settles the diagnosis next?",
+   "slides": [{"src": "files/slides/semio-endo-diabetes/31.jpg", "lec": "Diabetes semiology", "n": 31}, {"src": "files/slides/semio-endo-diabetes/07.jpg", "lec": "Diabetes semiology", "n": 7}],
    "options": [
     "A repeat fasting glucose the next morning, to confirm diabetes",
     "A 75 g oral glucose tolerance test",
@@ -76814,6 +77190,7 @@ SINA.lectures["semio-endo-diabetes"] = {
   },
   {
    "q": "A 64-year-old with type 2 diabetes for 18 years has a painless ulcer under the head of the first metatarsal. The foot is warm and dry with thick calluses, and the pedal pulses are easily felt. He does not feel the 10 g monofilament on his toes. How do you read the foot, and which examination step completes it?",
+   "slides": [{"src": "files/slides/semio-endo-diabetes/57.jpg", "lec": "Diabetes semiology", "n": 57}],
    "options": [
     "An ischaemic foot; the ankle-brachial index comes first",
     "A neuropathic foot; test vibration with the tuning fork and the reflexes",
@@ -77777,12 +78154,17 @@ SINA.lectures["semio-endo-parathyroid"] = {
      "src": "files/slides/semio-endo-parathyroid/19.jpg",
      "lec": "Parathyroid semiology",
      "n": 19
+    },
+    {
+     "src": "files/slides/semio-endo-parathyroid/07.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 7
     }
    ],
    "q": "Localization studies in primary hyperparathyroidism:",
    "options": [
     "Cervical CT looks for an ectopic mediastinal gland",
-    "MRI is the first-line test in every patient",
+    "MRI is the first-line localisation test",
     "Cervical ultrasound shows an oval, hypoechoic mass behind the thyroid",
     "They make the positive diagnosis of the disease",
     "99mTc-sestamibi scintigraphy can visualise an ectopic adenoma"
@@ -77796,7 +78178,7 @@ SINA.lectures["semio-endo-parathyroid"] = {
    "why": "The diagnosis is biological; localization studies then find the gland: cervical ultrasound shows an oval, anechoic or hypoechoic mass posterior to the thyroid, cervical CT looks for an ectopic mediastinal site, MRI is for difficult cases, and 99mTc-sestamibi (methoxy-isobutyl-isonitrile) scintigraphy visualises an ectopic adenoma.",
    "notes": [
     "",
-    "MRI is kept for difficult cases, not used first in everyone.",
+    "MRI is kept for difficult cases. It is not the first-line localisation test.",
     "",
     "The diagnosis rests on laboratory tests, calcium and PTH; imaging only localises the gland.",
     ""
@@ -78023,6 +78405,16 @@ SINA.lectures["semio-endo-parathyroid"] = {
      "src": "files/slides/semio-endo-parathyroid/21.jpg",
      "lec": "Parathyroid semiology",
      "n": 21
+    },
+    {
+     "src": "files/slides/semio-endo-parathyroid/16.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 16
+    },
+    {
+     "src": "files/slides/semio-endo-parathyroid/20.jpg",
+     "lec": "Parathyroid semiology",
+     "n": 20
     }
    ],
    "q": "A 72-year-old man on haemodialysis for 15 years has calcium 10.2 mg/dl, PTH 1800 pg/ml and phosphorus 5.3 mg/dl. Which findings argue for secondary rather than primary hyperparathyroidism?",
@@ -78710,6 +79102,7 @@ SINA.lectures["semio-endo-parathyroid"] = {
   },
   {
    "q": "A 57-year-old woman has a calcium of 11.3 mg/dl on a routine panel, confirmed on fasting samples three days in a row with a normal albumin. Her PTH is 58 pg/ml, inside the laboratory's normal range, and her 24-hour urine calcium is high. A resident concludes that the parathyroids are not involved. What are the right reading and next step?",
+   "slides": [{"src": "files/slides/semio-endo-parathyroid/14.jpg", "lec": "Parathyroid semiology", "n": 14}, {"src": "files/slides/semio-endo-parathyroid/17.jpg", "lec": "Parathyroid semiology", "n": 17}],
    "options": [
     "Parathyroids excluded; look for a cancer releasing calcium",
     "Normal PTH; repeat the calcium in 6 months",
@@ -78768,6 +79161,7 @@ SINA.lectures["semio-endo-parathyroid"] = {
   },
   {
    "q": "A 49-year-old man who has passed one kidney stone has a single calcium of 10.9 mg/dl, taken in the afternoon after lunch; no protein level was measured. His PTH is 70 pg/ml. A colleague asks for a sestamibi scan. What should come first?",
+   "slides": [{"src": "files/slides/semio-endo-parathyroid/13.jpg", "lec": "Parathyroid semiology", "n": 13}],
    "options": [
     "Sestamibi scintigraphy, to find a possibly ectopic adenoma",
     "Fasting samples on three days in a row, adjusted to albumin",
@@ -78826,6 +79220,7 @@ SINA.lectures["semio-endo-parathyroid"] = {
   },
   {
    "q": "A 46-year-old woman had a total thyroidectomy 3 years ago. She now has tingling around her lips and in her fingers, and tapping over her facial nerve makes her face twitch. Her calcium is low. Which further results would argue against hypoparathyroidism as the cause?",
+   "slides": [{"src": "files/slides/semio-endo-parathyroid/31.jpg", "lec": "Parathyroid semiology", "n": 31}],
    "options": [
     "A high serum phosphate",
     "A high PTH",
@@ -79867,6 +80262,7 @@ SINA.lectures["semio-endo-lipids"] = {
   },
   {
    "q": "Besides eye and skin signs, the lecture lists in dyslipidaemia:",
+   "beyond": true,
    "options": [
     "Polyuria with polydipsia",
     "Asthenia",
@@ -80052,23 +80448,23 @@ SINA.lectures["semio-endo-lipids"] = {
    ],
    "q": "In a patient without cardiovascular risk factors, which lipid panel is normal?",
    "options": [
-    "LDL-C 1.80, TG 1.20, HDL-C 0.50 g/L",
-    "LDL-C 1.40, TG 1.20, HDL-C 0.30 g/L",
-    "LDL-C 1.40, TG 2.10, HDL-C 0.50 g/L",
-    "LDL-C 1.40, TG 1.20, HDL-C 0.50 g/L"
+    "LDL-C 1.80, TG 1.20, HDL-C 0.30 g/L",
+    "LDL-C 1.40, TG 2.10, HDL-C 0.45 g/L",
+    "LDL-C 1.55, TG 1.40, HDL-C 0.35 g/L",
+    "LDL-C 1.50, TG 1.30, HDL-C 0.55 g/L"
    ],
    "answer": 3,
-   "why": "Without cardiovascular risk factors the panel is normal if LDL-C is below 1.60 g/L, triglycerides below 1.50 g/L and HDL-C above 0.40 g/L. With risk factors, the LDL-C target depends on the risk level.",
+   "why": "Without cardiovascular risk factors the panel is normal if LDL-C is below 1.60 g/L, triglycerides below 1.50 g/L and HDL-C above 0.40 g/L. Only the last panel meets all three. With risk factors, the LDL-C target depends on the risk level. The coloured table on the same slide uses other bands, but for a patient without risk factors the slide's rule is the one in the text.",
    "notes": [
-    "LDL-C 1.80 g/L is above the 1.60 g/L limit.",
-    "HDL-C 0.30 g/L is below the 0.40 g/L limit.",
+    "LDL-C 1.80 g/L is above the 1.60 g/L limit, and HDL-C 0.30 g/L is below the 0.40 g/L limit.",
     "Triglycerides 2.10 g/L are above the 1.50 g/L limit.",
+    "HDL-C 0.35 g/L is below the 0.40 g/L limit.",
     ""
    ],
    "miss": [
     "normal-ldl-limit",
-    "normal-hdl-limit",
     "normal-tg-limit",
+    "normal-hdl-limit",
     null
    ],
    "tags": [
@@ -80077,7 +80473,7 @@ SINA.lectures["semio-endo-lipids"] = {
    "level": "application",
    "sec": "s4",
    "followUps": {
-    "1": [
+    "2": [
      {
       "q": "On the lecture's lipid targets table, HDL-C is in the high-risk band below:",
       "options": [
@@ -80450,6 +80846,11 @@ SINA.lectures["semio-endo-lipids"] = {
      "src": "files/slides/semio-endo-lipids/27.jpg",
      "lec": "Dyslipidaemia and hyperuricaemia semiology",
      "n": 27
+    },
+    {
+     "src": "files/slides/semio-endo-lipids/25.jpg",
+     "lec": "Dyslipidaemia and hyperuricaemia semiology",
+     "n": 25
     }
    ],
    "q": "Risk factors for hyperuricaemia:",
@@ -80616,6 +81017,7 @@ SINA.lectures["semio-endo-lipids"] = {
   },
   {
    "q": "A 58-year-old man has had type 2 diabetes for 12 years, now with retinopathy and protein in his urine. He has never had a heart attack or a stroke. His LDL-C is 130 mg/dL. On the lecture's 2019 ESC chart, what is his LDL-C goal?",
+   "slides": [{"src": "files/slides/semio-endo-lipids/22.jpg", "lec": "Dyslipidaemia and hyperuricaemia semiology", "n": 22}],
    "options": [
     "Below 116 mg/dL",
     "Below 70 mg/dL",
@@ -80674,6 +81076,7 @@ SINA.lectures["semio-endo-lipids"] = {
   },
   {
    "q": "A 27-year-old man has a greyish-white ring at the edge of both corneas and thickened Achilles tendons with firm nodules. His fasting LDL-C is 2.60 g/L and his triglycerides 1.10 g/L, and his serum stays clear after a night at 4 °C. Which reading fits?",
+   "slides": [{"src": "files/slides/semio-endo-lipids/10.jpg", "lec": "Dyslipidaemia and hyperuricaemia semiology", "n": 10}, {"src": "files/slides/semio-endo-lipids/07.jpg", "lec": "Dyslipidaemia and hyperuricaemia semiology", "n": 7}],
    "options": [
     "Type I, with chylomicrons raised and a pancreatitis risk",
     "Type IIb, with LDL and VLDL both raised",
@@ -80732,6 +81135,7 @@ SINA.lectures["semio-endo-lipids"] = {
   },
   {
    "q": "Two days after starting chemotherapy for a bulky lymphoma, a 52-year-old man has a serum uric acid of 13 mg/dL. His kidney function is still normal and he takes no diuretic. A student argues that, since under-excretion causes 90% of hyperuricaemia, it must be the mechanism here. What is the mechanism?",
+   "slides": [{"src": "files/slides/semio-endo-lipids/27.jpg", "lec": "Dyslipidaemia and hyperuricaemia semiology", "n": 27}, {"src": "files/slides/semio-endo-lipids/26.jpg", "lec": "Dyslipidaemia and hyperuricaemia semiology", "n": 26}],
    "options": [
     "Under-excretion, as in 90% of patients",
     "Overproduction from a diet rich in purines",
@@ -81186,6 +81590,7 @@ SINA.lectures["semio-endo-gonads"] = {
   },
   {
    "q": "Male hypogonadism, by age of onset on the HPG axis timeline:",
+   "beyond": true,
    "options": [
     "First-trimester onset: ambiguous or female genitalia",
     "Adult onset: micropenis and cryptorchidism",
@@ -81864,6 +82269,7 @@ SINA.lectures["semio-endo-gonads"] = {
   },
   {
    "q": "Estradiol:",
+   "beyond": true,
    "options": [
     "Is 12 to 80 times more potent than estrone and estriol",
     "Makes the endometrium secretory for ovum implantation",
@@ -82329,6 +82735,7 @@ SINA.lectures["semio-endo-gonads"] = {
   },
   {
    "q": "A 19-year-old man, 1.92 m tall, consults for swelling of both breasts. He rarely needs to shave, and both testes are small and firm. His testosterone is low, and his LH and FSH are high. Which test confirms the most likely diagnosis?",
+   "slides": [{"src": "files/slides/semio-endo-gonads/17.jpg", "lec": "Gonadal dysfunction semiology", "n": 17}, {"src": "files/slides/semio-endo-gonads/19.jpg", "lec": "Gonadal dysfunction semiology", "n": 19}],
    "options": [
     "Pituitary MRI",
     "A smell test",
@@ -82384,6 +82791,7 @@ SINA.lectures["semio-endo-gonads"] = {
   },
   {
    "q": "A 27-year-old woman has had no period for 4 months after years of regular cycles. She has noticed a milky discharge from both nipples and has occasional headaches, and she asks for a pituitary MRI. Which test comes first?",
+   "slides": [{"src": "files/slides/semio-endo-gonads/35.jpg", "lec": "Gonadal dysfunction semiology", "n": 35}],
    "options": [
     "Serum prolactin and a pituitary MRI",
     "A βhCG pregnancy test",
@@ -82442,6 +82850,7 @@ SINA.lectures["semio-endo-gonads"] = {
   },
   {
    "q": "A 35-year-old woman treated with chemotherapy for a lymphoma 4 years ago has had no period for 8 months, and she has vaginal dryness. Her estradiol is low. A colleague suggests a functional hypothalamic amenorrhoea from the stress of her illness. Which findings point to the ovaries instead?",
+   "slides": [{"src": "files/slides/semio-endo-gonads/26.jpg", "lec": "Gonadal dysfunction semiology", "n": 26}, {"src": "files/slides/semio-endo-gonads/25.jpg", "lec": "Gonadal dysfunction semiology", "n": 25}],
    "options": [
     "A low estradiol",
     "FSH 82 mIU/ml and LH 47 mIU/ml",
@@ -83402,6 +83811,7 @@ SINA.lectures["semio-gi-ascites"] = {
   },
   {
    "q": "On digital rectal examination of a patient with ascites, the pouch of Douglas is:",
+   "slides": [{"src": "files/slides/semio-gi-ascites/16.jpg", "lec": "Ascites", "n": 16}],
    "options": [
     "Hard and irregular",
     "Flat, empty and supple",
@@ -83897,7 +84307,7 @@ SINA.lectures["semio-gi-ascites"] = {
     "Haemorrhagic fluid suggests neoplasia",
     "Cloudy fluid indicates infection",
     "Milky fluid indicates a lymphatic origin",
-    "Citrine fluid excludes peritoneal carcinomatosis"
+    "Citrine fluid indicates a benign cause"
    ],
    "answers": [
     0,
@@ -83922,7 +84332,7 @@ SINA.lectures["semio-gi-ascites"] = {
     "",
     "",
     "",
-    "Carcinomatosis gives citrine or haemorrhagic fluid, so a citrine fluid does not exclude it."
+    "Carcinomatosis gives citrine or haemorrhagic fluid, so a citrine fluid does not point to a benign cause."
    ],
    "miss": [
     null,
@@ -84669,6 +85079,7 @@ SINA.lectures["semio-gi-ascites"] = {
   },
   {
    "q": "A 55-year-old with alcoholic cirrhosis has tense ascites and a fever. His serum albumin is 30 g/L. The ascitic fluid is cloudy, with albumin 8 g/L, protein 14 g/L and 480 neutrophils/mm³. How should the fluid be read?",
+   "slides": [{"src": "files/slides/semio-gi-ascites/24.jpg", "lec": "Ascites", "n": 24}, {"src": "files/slides/semio-gi-ascites/25.jpg", "lec": "Ascites", "n": 25}],
    "options": [
     "Portal hypertension ascites, now infected",
     "Portal hypertension ascites, not infected since the protein is low",
@@ -84724,6 +85135,7 @@ SINA.lectures["semio-gi-ascites"] = {
   },
   {
    "q": "A 79-year-old man has a swollen lower abdomen. Lying flat, percussion finds a dull area in the midline above the pubis, reaching halfway to the umbilicus, with an upper border that bulges upward like a dome. Both flanks are resonant. What is the most likely cause?",
+   "slides": [{"src": "files/slides/semio-gi-ascites/27.jpg", "lec": "Ascites", "n": 27}],
    "options": [
     "A pneumoperitoneum",
     "Gaseous distension from bowel obstruction",
@@ -84782,6 +85194,7 @@ SINA.lectures["semio-gi-ascites"] = {
   },
   {
    "q": "A 71-year-old woman with long-standing hypertension has ascites, swollen legs and distended neck veins that rise further when her liver is pressed. Which test will best confirm the cause?",
+   "slides": [{"src": "files/slides/semio-gi-ascites/34.jpg", "lec": "Ascites", "n": 34}],
    "options": [
     "Echocardiography",
     "Liver ultrasound for a dysmorphic, irregular liver",
@@ -84844,6 +85257,7 @@ SINA.lectures["semio-gi-ascites"] = {
   },
   {
    "q": "A 61-year-old woman has had bloating for 2 months, has lost 5 kg and now has ascites. The fluid is blood-stained, with a protein of 38 g/L. Which steps fit her work-up?",
+   "slides": [{"src": "files/slides/semio-gi-ascites/25.jpg", "lec": "Ascites", "n": 25}, {"src": "files/slides/semio-gi-ascites/21.jpg", "lec": "Ascites", "n": 21}],
    "options": [
     "Pathology of the fluid for tumour cells",
     "Concluding cirrhosis, the commonest cause",

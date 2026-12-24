@@ -2905,18 +2905,9 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 .wr-fw { position: absolute; inset: 0; width: 100%; height: 100%; }
 @media (prefers-reduced-motion: reduce) { .wr-art svg.thin * { animation: none !important; stroke-dashoffset: 0 !important; } }
 .wr-st.dark.has-spot .wr-yr { font-size: clamp(3.4rem, 17vw, 4.4rem); margin-top: 12px; } .wr-st.dark .wr-note { font-size: .95rem; margin-top: 12px; } .wr-st.dark .wr-btn.light { margin-top: 12px; }
-/* Wrapped, sixth pass: results clipboard, daily pill, lab flask and syringe; one entrance per slide led by its headline */
+/* Wrapped, sixth pass: results clipboard; one entrance per slide led by its headline */
 .art-report .wr-art svg.thin { width: 84%; right: -26%; left: auto; bottom: -12%; top: auto; --op: .3; }
 .art-report .thin.drift .ig { animation: wr-float 7s ease-in-out 2.4s infinite; }
-.art-pill .wr-art svg.thin { width: 86%; left: 22%; bottom: -16%; top: auto; --op: .34; color: #fff; }
-.art-pill .thin.roll .ig { animation: wr-roll 9s ease-in-out 2.4s infinite; }
-@keyframes wr-roll { 50% { transform: rotate(-9deg) translateY(-6px); } }
-.art-flask .wr-art svg.thin { width: 96%; left: -38%; top: 46%; --op: .3; }
-.art-flask .thin.slosh .ig { transform-origin: 50% 92%; animation: wr-slosh 5s ease-in-out 2.4s infinite; }
-@keyframes wr-slosh { 25% { transform: rotate(3deg); } 75% { transform: rotate(-3deg); } }
-.art-syringe .wr-art svg.thin { width: 86%; right: -24%; left: auto; top: -8%; --op: .3; }
-.art-syringe .thin.push .ig { animation: wr-push 4.2s cubic-bezier(.45, 0, .2, 1) 2.4s infinite; }
-@keyframes wr-push { 45%, 60% { transform: translate(-7px, 7px); } }
 /* each slide: the label lands first, the headline or number rises out of a soft blur, then the detail follows */
 .wr-sl > * { animation: wr-up .5s cubic-bezier(.16, 1, .3, 1) both; }
 .wr-sl > .wr-lab { animation-duration: .35s; animation-delay: 0s; }
@@ -2933,3 +2924,29 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 .wr-st.has-spot { padding-bottom: calc(108px + env(safe-area-inset-bottom, 0px)); }
 .wr-mus:focus-visible, .wr-x2:focus-visible, .wr-btn:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { .wr-sl > *, .wr-sl .wr-row, .wr-spot.show { animation: none !important; } }
+/* Wrapped, seventh pass: pills that rain and pile up, a flask that fills and bubbles, a syringe drawing blood, a heart that spurts */
+.wr-pills { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .92; }
+.art-pill .wr-tbl .wr-row { background: color-mix(in srgb, var(--accent) 88%, transparent); }
+.art-flask .wr-art svg.lab { width: 66%; left: 17%; bottom: -3%; top: auto; --op: 1; }
+.wr-art svg.lab > .ig > path { stroke-opacity: .42; }
+.wr-art svg.lab .liq { transform: translateY(23px); animation: wr-fill 3.6s cubic-bezier(.3, 0, .2, 1) 1.4s forwards; }
+@keyframes wr-fill { to { transform: translateY(9.4px); } }
+.wr-art svg.lab .wave { fill: var(--accent); fill-opacity: .2; stroke: none !important; stroke-dasharray: none !important; animation: wr-wave 2.4s linear infinite !important; }
+@keyframes wr-wave { to { transform: translateX(6px); } }
+.wr-art svg.lab .bub { fill: var(--accent); fill-opacity: .18; stroke: var(--accent); stroke-opacity: .5; stroke-width: 1px !important; stroke-dasharray: none !important; transform-box: fill-box; transform-origin: center; opacity: 0; animation: wr-bubble 2.8s cubic-bezier(.4, 0, .6, 1) infinite !important; animation-delay: calc(3.4s + var(--bd)) !important; }
+@keyframes wr-bubble { 0% { opacity: 0; transform: translateY(0) scale(.3); } 15% { opacity: 1; } 80% { opacity: 1; transform: translateY(-8px) scale(1.5); } 100% { opacity: 0; transform: translateY(-9.5px) scale(2.1); } }
+.art-syringe .wr-art svg.draw-bl { width: 58%; right: 6%; left: auto; top: 6%; --op: 1; color: var(--mut); }
+.wr-art svg.draw-bl path { stroke-opacity: .55; }
+.wr-art svg.draw-bl .bw { stroke: none !important; animation: none !important; }
+.wr-art svg.draw-bl .blood { fill: var(--signal, #c8372d); fill-opacity: .8; stroke: none !important; stroke-dasharray: none !important; animation: wr-bl 5.2s cubic-bezier(.45, 0, .25, 1) 1.8s infinite both !important; }
+.wr-art svg.draw-bl .plg { transform: translate(-2px, 2px); animation: wr-plg 5.2s cubic-bezier(.45, 0, .25, 1) 1.8s infinite both; }
+@keyframes wr-plg { 0% { transform: translate(-2px, 2px); } 55%, 84% { transform: translate(2px, -2px); } 100% { transform: translate(-2px, 2px); } }
+@keyframes wr-bl { 0%, 84% { opacity: 1; } 100% { opacity: 0; } }
+.art-heart .wr-art svg.thin.tilt { transform: rotate(-17deg); right: -30%; top: 12%; }
+.wr-drop { position: absolute; z-index: 1; margin: -4px 0 0 -4px; background: var(--signal, #c8372d); border-radius: 50% 50% 50% 50% / 62% 62% 38% 38%; opacity: 0; pointer-events: none; animation: wr-drop 1.15s cubic-bezier(.2, .6, .4, 1) forwards; }
+@keyframes wr-drop { 0% { opacity: 0; transform: translate(0, 0) rotate(var(--rot)) scale(.4); } 12% { opacity: .9; } 55% { opacity: .8; transform: translate(var(--dx), var(--dy)) rotate(var(--rot)) scale(1); } 100% { opacity: 0; transform: translate(calc(var(--dx) * 1.25), calc(var(--dy) + var(--fall))) rotate(var(--rot)) scale(.5); } }
+.wr-st.qs.t4 .wr-drop { background: #e0453a; }
+.wr-mus.ask { animation: wr-ask 1.8s ease-in-out 1.2s infinite; }
+@keyframes wr-ask { 0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--fg) 35%, transparent); } 60% { box-shadow: 0 0 0 9px color-mix(in srgb, var(--fg) 0%, transparent); } }
+.wr-mus.ask, .wr-mus[aria-pressed="false"].ask { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .wr-art svg.lab .liq { transform: translateY(9.4px); animation: none; } .wr-art svg.lab *, .wr-art svg.draw-bl *, .wr-mus.ask { animation: none !important; } .wr-art svg.draw-bl .plg { transform: translate(2px, -2px); } }

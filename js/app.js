@@ -3406,7 +3406,7 @@
   }
 
   /* ---------- Sina Wrapped 2026: each student's year, built from what their own browser saved ---------- */
-  var WR = { end: "2027-01-20", spotify: "22NHkFYbgxB2Zirj29Gbp8", at: 0, key: "sina:wr26" };   /* at: the second of the song it starts from */
+  var WR = { end: "2027-01-20", spotify: "22NHkFYbgxB2Zirj29Gbp8", at: 10, to: 40, key: "sina:wr26" };   /* the song plays from second "at" to second "to", over and over */
   function wrOn() { return today() <= WR.end; }
   function wrStats() {
     var st = store.get("sina:stats", {}), q = 0, ok = 0, bySub = {}, lecQ = [], covered = 0, totalLecs = 0;
@@ -3484,7 +3484,7 @@
           mus.ctl = c;
           c.addListener("playback_update", function (e) {
             var d = (e && e.data) || {}; mus.playing = !d.isPaused && d.position > 0;
-            if (mus.playing) { mus.started = true; spotShow(false); if (!mus.seeked) { mus.seeked = true; if (WR.at) try { c.seek(WR.at); } catch (er) {} } }
+            if (mus.playing) { mus.started = true; spotShow(false); if (!mus.seeked) { mus.seeked = true; if (WR.at) try { c.seek(WR.at); } catch (er) {} } else if (WR.to && d.position >= WR.to * 1000) try { c.seek(WR.at || 0); } catch (er) {} }
             /* the song ended by itself (not paused with the note): back to the chosen second and play again */
             if (mus.on && mus.started && d.isPaused && !mus.held && (d.position === 0 || (d.duration && d.duration - d.position < 1500))) { mus.seeked = false; play(); }
           });

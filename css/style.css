@@ -2938,3 +2938,23 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 .art-heart .wr-art svg.ecg-run { top: auto; right: auto; left: 0; bottom: 8%; width: 200%; height: 70px; }
 .wr-st.qs.t3.art-heart .wr-art svg.ico { color: #fff; } .wr-st.qs.t3.art-heart .wr-art svg.ecg-run { stroke: #fff; }
 .wr-st.qs.t4.art-heart .wr-art svg.ico { color: #c9a227; } .wr-st.qs.t4.art-heart .wr-art svg.ecg-run { stroke: #c9a227; }
+/* Wrapped, fifth pass: thin line drawings in their earlier places, drawn in stroke by stroke; canvas fireworks */
+.wr-art svg.thin { fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; opacity: var(--op, .3); animation: none; }
+.wr-art svg.thin path, .wr-art svg.thin circle, .wr-art svg.thin line, .wr-art svg.thin rect, .wr-art svg.thin ellipse { vector-effect: non-scaling-stroke; stroke-width: 1.7px; stroke-dasharray: 3000; stroke-dashoffset: 3000; animation: wr-drawpx 3s cubic-bezier(.5, 0, .3, 1) .1s forwards; }
+@keyframes wr-drawpx { to { stroke-dashoffset: 0; } }
+.wr-art svg.thin .ig { transform-box: fill-box; transform-origin: center; }
+.art-heart .wr-art svg.thin { width: 95%; right: -38%; left: auto; top: 14%; --op: .4; color: var(--signal, #c8372d); }
+.wr-st.t1 .thin.beat .ig { animation: wr-beat 1.25s ease-in-out infinite; } .wr-st.t2 .thin.beat .ig { animation: wr-beat .85s ease-in-out infinite; }
+.wr-st.t3 .thin.beat .ig { animation: wr-beat .6s ease-in-out infinite; } .wr-st.t4 .thin.beat .ig { animation: wr-beat .42s ease-in-out infinite; }
+.wr-st.qs.t0 .thin.beat { color: var(--mut); }
+.wr-st.qs.t3.art-heart .wr-art svg.thin { color: #fff; } .wr-st.qs.t4.art-heart .wr-art svg.thin { color: #c9a227; }
+.art-micro .wr-art svg.thin { width: 110%; left: -8%; bottom: -10%; top: auto; --op: .3; }
+.art-micro .thin.sway .ig { animation: wr-float 7s ease-in-out 2s infinite; }
+.art-lungs .wr-art svg.thin { width: 110%; left: -5%; bottom: -12%; top: auto; --op: .35; color: #fff; }
+.art-lungs .thin.breathe .ig { transform-origin: 50% 20%; animation: wr-breathe 4s ease-in-out 2s infinite; }
+.art-brain .wr-art svg.thin { width: 100%; left: -42%; top: 26%; --op: .3; }
+.art-brain .thin.float .ig { animation: wr-float 6s ease-in-out 2s infinite; }
+.art-steth .wr-art svg.thin { width: 78%; right: -16%; left: auto; top: -6%; --op: .32; }
+.art-steth .thin.swing .ig { transform-origin: 30% 0; animation: wr-swing 3.6s ease-in-out 2s infinite; }
+.wr-fw { position: absolute; inset: 0; width: 100%; height: 100%; }
+@media (prefers-reduced-motion: reduce) { .wr-art svg.thin * { animation: none !important; stroke-dashoffset: 0 !important; } }

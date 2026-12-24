@@ -2846,15 +2846,6 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 @keyframes wr-dawn { 0% { background-color: #050810; } 100% { background-color: #1d3557; } }
 .wr-buckle { font-size: clamp(2.6rem, 13vw, 3.6rem) !important; opacity: 0; filter: blur(8px); animation: wr-focus 1.6s ease .9s forwards !important; }
 @keyframes wr-focus { to { opacity: 1; filter: none; } }
-/* crowd: everyone pops in, you light up */
-.art-crowd .wr-art svg { width: 92%; left: 4%; top: 12%; opacity: .1; stroke-width: 3; }
-.art-crowd .pp { transform-box: fill-box; transform-origin: center; opacity: 0; animation: wr-pop2 .4s cubic-bezier(.3, 1.6, .5, 1) var(--d) forwards; }
-.art-crowd .pp.me { color: var(--signal, #c8372d); }
-.art-crowd .pp.me circle, .art-crowd .pp.me path { stroke: var(--signal, #c8372d); }
-.art-crowd svg:has(.me) { opacity: .12; }
-.art-crowd .pp.me { opacity: 1; filter: drop-shadow(0 0 0 currentColor); }
-.art-crowd .pp.me circle, .art-crowd .pp.me path { stroke-width: 5; }
-@keyframes wr-pop2 { from { opacity: 0; transform: scale(.2); } to { opacity: 1; transform: none; } }
 /* wristband across the top */
 .art-band .wr-art svg { width: 130%; left: -15%; top: 9%; transform: rotate(-8deg); opacity: .2; }
 /* heart: bleeds off the right edge and beats, faster as the count climbs */
@@ -2877,12 +2868,11 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 .art-dna .rung { stroke-width: 1.6; }
 @keyframes wr-helix { to { transform: translateY(-75px); } }
 .art-fire .wr-art { color: #c9a227; }
-@media (prefers-reduced-motion: reduce) { .wr-art *, .wr-st.intro, .wr-buckle { animation: none !important; } .wr-art path, .wr-art circle { stroke-dashoffset: 0; } .wr-buckle { opacity: 1; filter: none; } .art-crowd .pp { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .wr-art *, .wr-st.intro, .wr-buckle { animation: none !important; } .wr-art path, .wr-art circle { stroke-dashoffset: 0; } .wr-buckle { opacity: 1; filter: none; } }
 .ecg-run { position: absolute; left: 0; bottom: 9%; width: 200%; height: 70px; fill: none; stroke: var(--signal, #c8372d); stroke-width: 2.2; stroke-linejoin: round; opacity: .45; animation: wr-scroll 2.2s linear infinite; }
 .ecg-run.flat { animation-duration: 6s; stroke: var(--mut); }
 .wr-st.qs.t3 .ecg-run, .wr-st.qs.t4 .ecg-run { stroke: currentColor; }
 @keyframes wr-scroll { to { transform: translateX(-50%); } }
-.art-crowd .wr-art svg { width: 100%; height: 100%; left: 0; top: 0; }
 .wr-note { margin-top: 18px; max-width: 32ch; text-align: left; font-size: 1rem; line-height: 1.5; color: var(--fg); }
 .wr-note p { margin: 0 0 .6em; }
 .wr-sig { text-align: right; font-family: var(--serif); font-style: italic; font-size: 1.3rem; margin-top: .2em !important; }
@@ -2926,7 +2916,6 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 @media (prefers-reduced-motion: reduce) { .wr-sl > *, .wr-sl .wr-row, .wr-spot.show { animation: none !important; } }
 /* Wrapped, seventh pass: pills that rain and pile up, a flask that fills and bubbles, a syringe drawing blood, a heart that spurts */
 .wr-pills { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .92; }
-.art-pill .wr-tbl .wr-row { background: color-mix(in srgb, var(--accent) 88%, transparent); }
 .art-flask .wr-art svg.lab { width: 66%; left: 17%; bottom: -3%; top: auto; --op: 1; }
 .wr-art svg.lab > .ig > path { stroke-opacity: .42; }
 .wr-art svg.lab .liq { transform: translateY(23px); animation: wr-fill 3.6s cubic-bezier(.3, 0, .2, 1) 1.4s forwards; }
@@ -2950,3 +2939,13 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 @keyframes wr-ask { 0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--fg) 35%, transparent); } 60% { box-shadow: 0 0 0 9px color-mix(in srgb, var(--fg) 0%, transparent); } }
 .wr-mus.ask, .wr-mus[aria-pressed="false"].ask { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .wr-art svg.lab .liq { transform: translateY(9.4px); animation: none; } .wr-art svg.lab *, .wr-art svg.draw-bl *, .wr-mus.ask { animation: none !important; } .wr-art svg.draw-bl .plg { transform: translate(2px, -2px); } }
+/* the days slide: an IV bag that slowly empties, one drop at a time into the drip chamber */
+.art-drip .wr-art { color: #fff; }
+.art-drip .wr-art svg.iv { height: 60%; right: -15%; left: auto; top: 8%; --op: 1; }
+.wr-art svg.iv > .ig > path { stroke-opacity: .34; }
+.wr-art svg.iv .ivfl, .wr-art svg.iv .ivpool { fill: #fff; fill-opacity: .12; stroke: none !important; stroke-dasharray: none !important; animation: none; }
+.wr-art svg.iv .ivfl { transform: translateY(0); animation: wr-ivlow 40s linear 1.6s forwards !important; }
+@keyframes wr-ivlow { to { transform: translateY(14px); } }
+.wr-art svg.iv .ivdrop { fill: #fff; fill-opacity: .7; stroke: none !important; stroke-dasharray: none !important; opacity: 0; animation: wr-ivdrop 1.4s cubic-bezier(.55, 0, 1, .45) 2s infinite !important; }
+@keyframes wr-ivdrop { 0% { opacity: 0; transform: translateY(0) scale(.4); } 30% { opacity: 1; transform: translateY(0) scale(1); } 70% { opacity: 1; transform: translateY(7.5px) scale(1, 1.15); } 78%, 100% { opacity: 0; transform: translateY(8px) scale(1.4, .5); } }
+@media (prefers-reduced-motion: reduce) { .wr-art svg.iv * { animation: none !important; } }

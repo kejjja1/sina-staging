@@ -3483,7 +3483,7 @@
         API.createController(document.getElementById("wr-spot-el"), { uri: "spotify:track:" + WR.spotify, width: "100%", height: 80 }, function (c) {
           mus.ctl = c;
           c.addListener("playback_update", function (e) {
-            var d = (e && e.data) || {}; mus.playing = !d.isPaused && d.position > 0;
+            var d = (e && e.data) || {}; mus.playing = !d.isPaused; if (mus.playing) spotShow(false); if (mus.playing && !(d.position > 0)) return;
             if (mus.playing) { mus.started = true; spotShow(false); if (!mus.seeked) { mus.seeked = true; if (WR.at) try { c.seek(WR.at); } catch (er) {} } else if (WR.to && d.position >= WR.to * 1000) try { c.seek(WR.at || 0); } catch (er) {} }
             /* the song ended by itself (not paused with the note): back to the chosen second and play again */
             if (mus.on && mus.started && d.isPaused && !mus.held && (d.position === 0 || (d.duration && d.duration - d.position < 1500))) { mus.seeked = false; play(); }
@@ -3498,7 +3498,7 @@
     function play() {
       if (!mus.ctl) return;
       try { mus.ctl.play(); } catch (e) {}
-      setTimeout(function () { if (mus.on && !mus.playing && ov.isConnected) spotShow(true); }, 3000);
+      setTimeout(function () { if (mus.on && !mus.playing && ov.isConnected) spotShow(true); }, 7000);
     }
     function musicStart() {}
     function musicBtn() { var b = ov.querySelector(".wr-mus"); if (b) { b.setAttribute("aria-pressed", String(mus.on)); b.setAttribute("aria-label", mus.on ? "Pause the song" : "Play the song"); b.classList.toggle("ask", !mus.started && !mus.on); } }

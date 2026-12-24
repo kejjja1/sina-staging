@@ -3483,16 +3483,20 @@
         API.createController(document.getElementById("wr-spot-el"), { uri: "spotify:track:" + WR.spotify, width: "100%", height: 80 }, function (c) {
           mus.ctl = c;
           c.addListener("playback_update", function (e) {
-            var d = (e && e.data) || {}; mus.playing = !d.isPaused; if (mus.playing) spotShow(false); if (mus.playing && !(d.position > 0)) return;
-            if (mus.playing) { mus.started = true; spotShow(false); if (!mus.seeked) { mus.seeked = true; if (WR.at) try { c.seek(WR.at); } catch (er) {} } else if (WR.to && d.position >= WR.to * 1000) try { c.seek(WR.at || 0); } catch (er) {} }
-            /* the song ended by itself (not paused with the note): back to the chosen second and play again */
-            if (mus.on && mus.started && d.isPaused && !mus.held && (d.position === 0 || (d.duration && d.duration - d.position < 1500))) { mus.seeked = false; play(); }
+            var d = (e && e.data) || {}; mus.last = Date.now(); mus.playing = !d.isPaused; if (mus.playing) spotShow(false);
+            if (mus.playing && !(d.position > 0)) return;
+            var end = d.duration > 0 && d.position >= d.duration - 400;   /* Spotify stops on the last second without saying it paused */
+            if (mus.playing && !end) { mus.started = true; if (!mus.seeked) { mus.seeked = true; if (WR.at) try { c.seek(WR.at); } catch (er) {} } else if (WR.to && d.position >= WR.to * 1000) try { c.seek(WR.at || 0); } catch (er) {} }
+            if (mus.on && mus.started && !mus.held && (end || (d.isPaused && d.position === 0))) again();
           });
+          /* if the updates stop coming while the song should be playing, it has stopped: start it again */
+          var dog = setInterval(function () { if (!ov.isConnected) { clearInterval(dog); return; } if (mus.on && mus.started && !mus.held && Date.now() - (mus.last || 0) > 4000) again(); }, 1500);
         });
       };
       if (window.SpotifyIframeApi) boot(window.SpotifyIframeApi);
       else { window.onSpotifyIframeApiReady = function (API) { window.SpotifyIframeApi = API; boot(API); }; var sc = document.createElement("script"); sc.src = "https://open.spotify.com/embed/iframe-api/v1"; sc.async = true; document.head.appendChild(sc); }
     }
+    function again() { if (Date.now() - (mus.rs || 0) < 2000 || !mus.ctl) return; mus.rs = mus.last = Date.now(); mus.seeked = false; try { mus.ctl.play(); } catch (e) {} }   /* back to the start, then the first update moves it to WR.at */
     function spotEl() { return ov.querySelector(".wr-spot"); }
     function spotShow(on) { var h = spotEl(), st = ov.querySelector(".wr-st"); if (!h) return; h.classList.toggle("show", on); if (st) st.classList.toggle("has-spot", on); }
     function play() {
@@ -3564,7 +3568,7 @@
     SL.push({ cls: "", art: "rain", h: '<p class="wr-lab">This year</p><div class="wr-big"><span class="wr-num wr-visits" data-n="0">…</span></div><p class="wr-say">people opened Sina.<br><b>You\'re one of them.</b></p>', need: "visits" });
     SL.push({ cls: "", art: "band", h: '<p class="wr-lab">Admitted</p><h2>' + (x.first ? wrDate(x.first) : "This year") + '</h2><p class="wr-say">Your first day as a future doctor on Sina.</p>' + rows([x.nick ? ["Patient", esc(x.nick), 1] : null, x.first ? ["Admitted", wrDate(x.first)] : null, ["Discharged", "31/12/2026"]], "stack") });
     SL.push({ cls: "qs t0", art: "heart", h: '<p class="wr-lab">Questions answered</p><div class="wr-big"><span class="wr-num wr-qn" data-n="' + x.q + '" data-tiers="1">0</span></div><p class="wr-say wr-qsay">' + wrLine("q", 0) + '</p><p class="wr-pct" hidden></p>' });
-    SL.push({ cls: "", art: "report", h: '<p class="wr-lab">How it went</p>' + (x.q ? '<div class="wr-big"><span class="wr-num" data-n="' + x.acc + '" data-suf="%">0</span></div><p class="wr-say">answered right. ' + wrLine("acc", x.acc) + "</p>" : "<h2>Plenty of questions waiting.</h2>") +
+    SL.push({ cls: "dark", art: "defib", h: '<p class="wr-lab">How it went</p>' + (x.q ? '<div class="wr-big"><span class="wr-num" data-n="' + x.acc + '" data-suf="%">0</span></div><p class="wr-say">answered right. ' + wrLine("acc", x.acc) + "</p>" : "<h2>Plenty of questions waiting.</h2>") +
       rows([["Lectures covered", x.covered + " of " + x.totalLecs], ["Still in Redo my mistakes", wrFmt(x.mistakes)]]) });
     SL.push({ cls: "green", art: "drip", h: '<p class="wr-lab">Days you studied</p><div class="wr-big"><span class="wr-num" data-n="' + x.days + '">0</span></div><p class="wr-say">' + wrLine("days", x.days) + "</p>" +
       rows([["Longest streak", x.best + " day" + (x.best === 1 ? "" : "s")], ["Days with flashcards", wrFmt(x.cardDays)]]) + '<p class="wr-say small">' + wrLine("best", x.best) + "</p>" });
@@ -3609,7 +3613,7 @@
       if (SL[n].need === "visits" && visits === 0) { SL.splice(n, 1); return go(n); }
       cur = n; var sl = SL[n], st = ov.querySelector(".wr-st"), body = ov.querySelector(".wr-body"), art = ov.querySelector(".wr-art");
       st.className = "wr-st " + sl.cls + " art-" + sl.art;
-      art.innerHTML = wrArt(sl.art); if (sl.art === "heart") wrEcg(ov, 0); body.innerHTML = '<div class="wr-sl">' + sl.h + "</div>";
+      art.innerHTML = wrArt(sl.art, x); if (sl.art === "heart") wrEcg(ov, 0); body.innerHTML = '<div class="wr-sl">' + sl.h + "</div>";
       ov.querySelectorAll(".wr-bars i").forEach(function (b, k) { b.className = k < n ? "done" : k === n ? "on" : ""; });
       body.querySelectorAll(".wr-num").forEach(function (el) {
         if (el.classList.contains("wr-visits")) { if (visits) countTo(el, visits); return; }
@@ -3619,6 +3623,8 @@
       if (sl.art === "fire") wrFireworks(art.querySelector(".wr-fw"), reduce);
       if (sl.art === "rain") wrPills(art.querySelector(".wr-pills"), reduce, true);
       if (sl.art === "heart" && !reduce) wrSpurt(art);
+      if (sl.art === "defib") wrDefib(art.querySelector(".wr-fx"), x.q ? x.acc : 0, reduce);
+      if (sl.art === "flask" && !reduce) wrFlask(art);
       var sh = body.querySelector("#wr-share"); if (sh) sh.onclick = function () { wrShare(x, sh); };
     }
   }
@@ -3696,9 +3702,9 @@
       var st = art.closest(".wr-st"); if (!art.isConnected || !st || / t0\b/.test(" " + st.className)) return;
       var m = svg.getScreenCTM(), box = art.getBoundingClientRect(); if (!m) return;
       mouths.forEach(function (o, j) {
-        var pt = new DOMPoint(o[0], o[1]).matrixTransform(m), n = j ? 3 + Math.round(Math.random() * 2) : 5 + Math.round(Math.random() * 3);
+        var pt = new DOMPoint(o[0], o[1]).matrixTransform(m), n = j ? 2 + Math.round(Math.random()) : 3 + Math.round(Math.random() * 2);
         for (var i = 0; i < n; i++) {
-          var dr = document.createElement("i"), ang = -Math.PI / 2 + o[2] + (Math.random() - 0.5) * 0.9, sp = 60 + Math.random() * 110, sz = 8 + Math.random() * 9;
+          var dr = document.createElement("i"), ang = -Math.PI / 2 + o[2] + (Math.random() - 0.5) * 0.9, sp = 60 + Math.random() * 110, sz = 6 + Math.random() * 7;
           dr.className = "wr-drop";
           dr.style.cssText = "left:" + (pt.x - box.left) + "px;top:" + (pt.y - box.top) + "px;width:" + sz + "px;height:" + sz * 1.25 + "px;--dx:" + Math.round(Math.cos(ang) * sp) + "px;--dy:" + Math.round(Math.sin(ang) * sp) + "px;--fall:" + Math.round(40 + Math.random() * 50) + "px;--rot:" + Math.round(ang * 57.3 + 90) + "deg;animation-delay:" + (i * 0.03).toFixed(2) + "s";
           dr.addEventListener("animationend", function () { this.remove(); });
@@ -3707,8 +3713,114 @@
       });
     }
     /* each squeeze of the beat animation pushes the blood out at its strongest point */
-    ig.addEventListener("animationiteration", function () { var d = parseFloat(getComputedStyle(ig).animationDuration) || 1; setTimeout(squirt, d * 120); });
+    ig.addEventListener("animationiteration", function () { var d = parseFloat(getComputedStyle(ig).animationDuration) || 1; setTimeout(squirt, d * 230); });
     ig.addEventListener("animationstart", function () { setTimeout(squirt, 150); });
+  }
+  /* How it went: defibrillator paddles rubbed together, then pulled apart. The better the score, the more electricity
+     arcs between them; under 10% they splutter, glow red hot and smoke */
+  function wrDefib(cv, acc, reduce) {
+    if (!cv) return;
+    var ctx = cv.getContext("2d"), dpr = Math.min(window.devicePixelRatio || 1, 2), w = cv.clientWidth, h = cv.clientHeight, t0 = performance.now();
+    cv.width = w * dpr; cv.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var cxm = w / 2, cy = h * 0.84, ph = Math.min(74, w * 0.19), gap = Math.min(110, w * 0.3), dead = acc < 10, power = Math.max(0, (acc - 10) / 90);
+    var arcs = [], arcT = 0, smoke = [], sparks = [], flash = 0, lastFlash = 0;
+    var ink = "rgba(244,239,228,.62)";
+    function rr(x, y, ww, hh, r) { ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + ww, y, x + ww, y + hh, r); ctx.arcTo(x + ww, y + hh, x, y + hh, r); ctx.arcTo(x, y + hh, x, y, r); ctx.arcTo(x, y, x + ww, y, r); ctx.closePath(); }
+    function paddle(side, fx, fy, heat, glow) {   /* side -1: plate faces right; +1: plate faces left. fx,fy: centre of the plate face */
+      var pw = ph * 0.2, px = side < 0 ? fx - pw : fx, gx = side < 0 ? px - ph * 0.9 : px + pw, gw = ph * 0.9;
+      ctx.lineWidth = 1.6; ctx.strokeStyle = ink;
+      ctx.beginPath(); ctx.moveTo(side < 0 ? gx : gx + gw, fy); ctx.bezierCurveTo(side < 0 ? gx - ph * 0.6 : gx + gw + ph * 0.6, fy, side < 0 ? gx - ph * 0.2 : gx + gw + ph * 0.2, h, side < 0 ? gx - ph * 0.9 : gx + gw + ph * 0.9, h + 10); ctx.stroke();   /* the cable */
+      rr(gx, fy - ph * 0.14, gw, ph * 0.28, ph * 0.12); ctx.stroke();   /* the grip */
+      ctx.beginPath(); for (var k = 1; k < 4; k++) { var gxk = gx + gw * k / 4; ctx.moveTo(gxk, fy - ph * 0.08); ctx.lineTo(gxk, fy + ph * 0.08); } ctx.stroke();
+      rr(px, fy - ph / 2, pw, ph, pw * 0.4);
+      if (heat > 0) { ctx.fillStyle = "rgba(255," + Math.round(120 - heat * 60) + "," + Math.round(60 - heat * 40) + "," + (heat * 0.75).toFixed(2) + ")"; ctx.fill(); }
+      if (glow > 0) { ctx.save(); ctx.shadowColor = "rgba(140,200,255,.9)"; ctx.shadowBlur = 18 * glow; ctx.fillStyle = "rgba(190,225,255," + (glow * 0.45).toFixed(2) + ")"; ctx.fill(); ctx.restore(); }
+      ctx.stroke();
+    }
+    function bolt(x1, y1, x2, y2, amp, depth) {
+      var pts = [[x1, y1], [x2, y2]];
+      for (var it = 0; it < 5; it++) { var np = [pts[0]]; for (var i = 1; i < pts.length; i++) { var a = pts[i - 1], b = pts[i], mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2, dx = b[0] - a[0], dy = b[1] - a[1], off = (Math.random() - 0.5) * amp / Math.pow(1.8, it); np.push([mx - dy * off / 40, my + dx * off / 40]); np.push(b); } pts = np; }
+      var o = { p: pts, br: [] };
+      if (depth < 1 && Math.random() < 0.45) { var j = 8 + Math.floor(Math.random() * 16), q = pts[j]; o.br.push(bolt(q[0], q[1], q[0] + (Math.random() - 0.3) * 30, q[1] + (Math.random() - 0.5) * 50, amp * 0.6, depth + 1)); }
+      return o;
+    }
+    function drawBolt(o, wd, al) { ctx.beginPath(); o.p.forEach(function (q, i) { if (i) ctx.lineTo(q[0], q[1]); else ctx.moveTo(q[0], q[1]); }); ctx.lineWidth = wd; ctx.strokeStyle = "rgba(225,242,255," + al + ")"; ctx.stroke(); o.br.forEach(function (b) { drawBolt(b, wd * 0.6, al * 0.8); }); }
+    function frame(now) {
+      if (!cv.isConnected) return;
+      var t = reduce ? 6 : (now - t0) / 1000; ctx.clearRect(0, 0, w, h);
+      var open = t < 1.7 ? 0 : Math.min(1, (t - 1.7) / 0.45), e = 1 - Math.pow(1 - open, 3), g = 1 + e * gap;
+      var rub = t < 1.7 ? Math.sin(t * 15) * ph * 0.16 * Math.min(1, t * 2) : 0;
+      var charge = t < 1.7 ? 0 : Math.min(1, (t - 1.7) / 0.6);
+      var heat = dead ? Math.max(0, Math.min(1, (t - 3) / 2.5)) : 0, shake = dead && t > 3 ? (Math.random() - 0.5) * 2.5 * heat : 0;
+      var lx = cxm - g / 2, rx = cxm + g / 2, ly = cy + rub + shake, ry = cy - rub - shake;
+      if (t < 1.7 && Math.random() < 0.25) sparks.push({ x: cxm, y: cy + (Math.random() - 0.5) * ph * 0.7, vx: (Math.random() - 0.5) * 160, vy: -40 - Math.random() * 120, l: 0.4 });
+      var live = !dead && t > 2.1;
+      if (dead && (Math.abs(t - 2.4) < 0.03 || Math.abs(t - 2.85) < 0.03)) arcs = [bolt(lx, ly, rx, ry, g * 0.3, 1)], arcT = t;   /* two weak sputters */
+      if (live && t - arcT > 0.05 + (1 - power) * 0.1) { arcT = t; arcs = []; var n = 1 + Math.round(power * 6); for (var i = 0; i < n; i++) { var off = (Math.random() - 0.5) * ph * 0.8; arcs.push(bolt(lx, ly + off, rx, ry + (Math.random() - 0.5) * ph * 0.8, g * (0.25 + power * 0.35), 0)); } }
+      if (live && power > 0.85 && t - lastFlash > 1.6 && Math.random() < 0.04) { flash = 1; lastFlash = t; }
+      if (flash > 0) { ctx.fillStyle = "rgba(200,230,255," + (flash * 0.18).toFixed(3) + ")"; ctx.fillRect(0, 0, w, h); flash = Math.max(0, flash - 0.08); }
+      var glow = live ? 0.3 + power * 0.7 : dead ? 0 : charge * 0.4;
+      paddle(-1, lx, ly, heat, glow); paddle(1, rx, ry, heat, glow);
+      var fade = dead ? Math.max(0, 1 - (t - arcT) * 4) : 1;
+      if (arcs.length && fade > 0) { ctx.save(); ctx.shadowColor = "rgba(120,190,255,1)"; ctx.shadowBlur = 10 + power * 14; arcs.forEach(function (o) { drawBolt(o, 1.2 + power * 1.6, (0.55 + power * 0.45) * fade); }); ctx.restore(); }
+      if (dead && t > 3.4 && Math.random() < 0.25) [lx - ph * 0.1, rx + ph * 0.1].forEach(function (sx) { smoke.push({ x: sx + (Math.random() - 0.5) * 14, y: cy - ph * 0.4, r: 4 + Math.random() * 5, a: 0.08 + heat * 0.1, vx: (Math.random() - 0.5) * 22, vy: -30 - Math.random() * 34 }); });
+      if (dead && t > 4 && Math.random() < 0.12) sparks.push({ x: cxm + (Math.random() < 0.5 ? -g / 2 : g / 2), y: cy - ph * 0.3, vx: (Math.random() - 0.5) * 60, vy: -60 - Math.random() * 80, l: 0.7, hot: 1 });
+      smoke = smoke.filter(function (p) { p.x += p.vx / 60; p.y += p.vy / 60; p.r += 0.35; p.a -= 0.0028; if (p.a <= 0) return false; ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 6.2832); ctx.fillStyle = "rgba(170,176,188," + p.a.toFixed(3) + ")"; ctx.fill(); return true; });
+      sparks = sparks.filter(function (p) { p.x += p.vx / 60; p.y += p.vy / 60; p.vy += 5; p.l -= 1 / 60; if (p.l <= 0) return false; ctx.fillStyle = p.hot ? "rgba(255,150,70," + p.l + ")" : "rgba(230,245,255," + Math.min(1, p.l * 2) + ")"; ctx.fillRect(p.x, p.y, 2, 2); return true; });
+      if (!reduce) requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  }
+  /* Your most practised: the flask fills higher and higher, rattles, and bursts; then a fresh one is drawn and it starts over */
+  function wrFlask(art) {
+    var svg = art.querySelector("svg.lab"); if (!svg) return;
+    var cv = document.createElement("canvas"); cv.className = "wr-fx"; art.appendChild(cv);
+    var ctx = cv.getContext("2d"), dpr = Math.min(window.devicePixelRatio || 1, 2), w = cv.clientWidth, h = cv.clientHeight;
+    cv.width = w * dpr; cv.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var bits = [], tB = 0, ink = getComputedStyle(art.closest(".wr-st")).getPropertyValue("--mut").trim() || "#5a6178", acc = getComputedStyle(document.documentElement).getPropertyValue("--accent").trim() || "#14753f";
+    function cycle() {
+      if (!svg.isConnected) return;
+      svg.classList.remove("boom", "rattle", "rattle2"); svg.innerHTML = svg.innerHTML;   /* restarts the fill and the drawing */
+      setTimeout(function () { svg.classList.add("rattle"); }, 3600);
+      setTimeout(function () { svg.classList.add("rattle2"); }, 5000);
+      setTimeout(burst, 6200);
+    }
+    function burst() {
+      if (!svg.isConnected) return;
+      var m = svg.getScreenCTM(), box = art.getBoundingClientRect(), c = new DOMPoint(12, 15).matrixTransform(m), sc = m.a;
+      var ox = c.x - box.left, oy = c.y - box.top;
+      svg.classList.add("boom"); tB = performance.now();
+      for (var i = 0; i < 18; i++) { var a = Math.random() * 6.2832, v = 160 + Math.random() * 340; bits.push({ k: "glass", x: ox + Math.cos(a) * sc * 4, y: oy + Math.sin(a) * sc * 4, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 120, r: Math.random() * 6, vr: (Math.random() - 0.5) * 14, l: sc * (1.2 + Math.random() * 2.4), life: 1.6 }); }
+      for (var j = 0; j < 34; j++) { var b = Math.random() * 6.2832, u = 90 + Math.random() * 360; bits.push({ k: "drop", x: ox, y: oy, vx: Math.cos(b) * u, vy: Math.sin(b) * u - 160, s: 2 + Math.random() * 5, life: 1.3 }); }
+      for (var q = 0; q < 9; q++) bits.push({ k: "smoke", x: ox + (Math.random() - 0.5) * sc * 6, y: oy + (Math.random() - 0.5) * sc * 4, vx: (Math.random() - 0.5) * 40, vy: -30 - Math.random() * 40, s: sc * 0.9, life: 1.6 });
+      requestAnimationFrame(frame);
+      setTimeout(cycle, 3000);
+    }
+    var last = 0;
+    function frame(now) {
+      if (!cv.isConnected) return;
+      var dt = last ? Math.min(0.05, (now - last) / 1000) : 0.016; last = now; var age = (now - tB) / 1000;
+      ctx.clearRect(0, 0, w, h);
+      if (age < 0.6) {   /* the flash and the shock ring */
+        var m = svg.getScreenCTM(), box = art.getBoundingClientRect(), c = new DOMPoint(12, 15).matrixTransform(m), ox = c.x - box.left, oy = c.y - box.top;
+        var gr = ctx.createRadialGradient(ox, oy, 0, ox, oy, 40 + age * 300); gr.addColorStop(0, "rgba(255,255,255," + (0.9 * (1 - age / 0.6)).toFixed(2) + ")"); gr.addColorStop(1, "rgba(255,255,255,0)");
+        ctx.fillStyle = gr; ctx.fillRect(0, 0, w, h);
+        ctx.beginPath(); ctx.arc(ox, oy, 20 + age * 420, 0, 6.2832); ctx.strokeStyle = "rgba(90,97,120," + (0.35 * (1 - age / 0.6)).toFixed(2) + ")"; ctx.lineWidth = 2; ctx.stroke();
+      }
+      bits = bits.filter(function (p) {
+        p.life -= dt; if (p.life <= 0) return false;
+        p.x += p.vx * dt; p.y += p.vy * dt;
+        if (p.k === "smoke") { p.s += 18 * dt; ctx.beginPath(); ctx.arc(p.x, p.y, p.s, 0, 6.2832); ctx.fillStyle = "rgba(150,150,150," + (0.07 * p.life / 1.6).toFixed(3) + ")"; ctx.fill(); return true; }
+        p.vy += 900 * dt; p.vx *= 0.99;
+        var al = Math.min(1, p.life * 1.4);
+        if (p.k === "glass") { p.r += p.vr * dt; ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.r); ctx.beginPath(); ctx.moveTo(-p.l / 2, 0); ctx.lineTo(p.l / 2, p.l * 0.15); ctx.strokeStyle = ink; ctx.globalAlpha = 0.6 * al; ctx.lineWidth = 1.6; ctx.stroke(); ctx.restore(); }
+        else { ctx.beginPath(); ctx.arc(p.x, p.y, p.s, 0, 6.2832); ctx.fillStyle = acc; ctx.globalAlpha = 0.4 * al; ctx.fill(); ctx.globalAlpha = 1; }
+        return true;
+      });
+      ctx.globalAlpha = 1;
+      if (bits.length || age < 0.6) requestAnimationFrame(frame); else ctx.clearRect(0, 0, w, h);
+    }
+    cycle();
   }
   /* the trace under the heart: a flat line while the count is low, then beats that come faster tier by tier */
   function wrEcg(ov, tier) {
@@ -3741,31 +3853,36 @@
     }).catch(function () {});
   }
   /* thin line drawings: the heart from Healthicons (healthicons.org, CC0), the rest from Tabler Icons (tabler.io, MIT) */
-  var WR_ICON = {"heart": ["0 0 48 48", "<path d=\"M20.0003 6H24.0003V8.64383C25.2726 8.56635 26.5058 8.64043 27.6139 8.87435C22.9135 10.7244 20.7509 15.4788 20.3968 16.2574L20.375 16.3051C19.2264 16.1307 17.982 15.9857 16.8045 15.9965C15.5911 16.0999 14.4138 16.2792 12.4749 17.3713C12.2015 17.5645 11.8329 17.8814 11.332 18.3646C11.2956 18.3384 11.2566 18.3141 11.2056 18.2822C11.1648 18.2567 11.1161 18.2264 11.0549 18.1864C10.778 18.0055 10.3737 17.7607 9.8807 17.5162C8.86512 17.0123 7.61933 16.5826 6.39844 16.5826V12.7043C8.50949 12.7043 10.4075 13.421 11.7027 14.0636C12.152 14.2865 12.5463 14.5093 12.8726 14.7073C13.1613 14.0911 13.5422 13.518 13.9976 12.9896L11.801 9.54272L15.322 7.25618L17.3485 10.4363C18.1831 10.0059 19.0783 9.64876 20.0003 9.36808V6Z\"/> <path d=\"M30.7567 14.691C29.299 15.3667 28.0372 16.4774 26.8996 18.6154C26.8996 18.6154 24.3757 17.4612 22.3281 16.8613C23.8996 13.6753 25.7283 11.8827 28.425 10.6327C31.0336 9.42353 34.1456 9.11392 37.8425 9.24167L37.6675 14.0001C34.2564 13.8822 32.3024 13.9745 30.7567 14.691Z\"/> <path d=\"M13.281 19.2195C6.01833 25.6975 16.3935 41.8925 24.6938 41.8925C32.994 41.8925 44.4232 25.7119 36.1066 18.2941C35.9147 18.1229 35.7467 17.9689 35.5907 17.8259C34.9033 17.1956 34.4458 16.7762 33.1774 16.022C30.6251 16.022 29.087 18.5751 28.3868 20.1305C28.3512 20.2095 28.3073 20.2832 28.2565 20.3508L26.6423 24.8414L26.0606 26.9296C25.9992 27.1501 26.0152 27.3849 26.1061 27.595L26.7855 29.1652L30.3035 28.7569L30.5341 30.7435L27.2254 31.1276L27.4404 34.2794L25.4451 34.4155L25.1768 30.4837L24.2706 28.3892C23.9979 27.759 23.9497 27.0543 24.1339 26.3929L24.1513 26.3305L22.1173 27.2503L20.7874 30.6121L18.9276 29.8764L19.9809 27.214L16.7704 26.4576L17.229 24.5109L21.2345 25.4546L24.891 23.8009L26.1206 20.3804C22.9526 18.892 16.4469 16.3956 13.281 19.2195Z\"/>"], "report": ["0 0 24 24", "<path d=\"M9 5h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2\" /> <path d=\"M9 3m0 2a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v0a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2z\" /> <path d=\"M10 14l4 0\" /> <path d=\"M12 12l0 4\" />"], "pill": ["0 0 24 24", "<path d=\"M4.5 12.5l8 -8a4.94 4.94 0 0 1 7 7l-8 8a4.94 4.94 0 0 1 -7 -7\" /> <path d=\"M8.5 8.5l7 7\" />"], "flask": ["0 0 24 24", "<path d=\"M6.1 15h11.8\" /> <path d=\"M14 3v7.342a6 6 0 0 1 1.318 10.658h-6.635a6 6 0 0 1 1.317 -10.66v-7.34h4z\" /> <path d=\"M9 3h6\" />"], "syringe": ["0 0 24 24", "<path d=\"M17 3l4 4\" /> <path d=\"M19 5l-4.5 4.5\" /> <path d=\"M11.5 6.5l6 6\" /> <path d=\"M16.5 11.5l-6.5 6.5h-4v-4l6.5 -6.5\" /> <path d=\"M7.5 12.5l1.5 1.5\" /> <path d=\"M10.5 9.5l1.5 1.5\" /> <path d=\"M3 21l3 -3\" />"]};
+  var WR_ICON = {"heart": ["0 0 48 48", "<path d=\"M20.0003 6H24.0003V8.64383C25.2726 8.56635 26.5058 8.64043 27.6139 8.87435C22.9135 10.7244 20.7509 15.4788 20.3968 16.2574L20.375 16.3051C19.2264 16.1307 17.982 15.9857 16.8045 15.9965C15.5911 16.0999 14.4138 16.2792 12.4749 17.3713C12.2015 17.5645 11.8329 17.8814 11.332 18.3646C11.2956 18.3384 11.2566 18.3141 11.2056 18.2822C11.1648 18.2567 11.1161 18.2264 11.0549 18.1864C10.778 18.0055 10.3737 17.7607 9.8807 17.5162C8.86512 17.0123 7.61933 16.5826 6.39844 16.5826V12.7043C8.50949 12.7043 10.4075 13.421 11.7027 14.0636C12.152 14.2865 12.5463 14.5093 12.8726 14.7073C13.1613 14.0911 13.5422 13.518 13.9976 12.9896L11.801 9.54272L15.322 7.25618L17.3485 10.4363C18.1831 10.0059 19.0783 9.64876 20.0003 9.36808V6Z\"/> <path d=\"M30.7567 14.691C29.299 15.3667 28.0372 16.4774 26.8996 18.6154C26.8996 18.6154 24.3757 17.4612 22.3281 16.8613C23.8996 13.6753 25.7283 11.8827 28.425 10.6327C31.0336 9.42353 34.1456 9.11392 37.8425 9.24167L37.6675 14.0001C34.2564 13.8822 32.3024 13.9745 30.7567 14.691Z\"/> <path d=\"M13.281 19.2195C6.01833 25.6975 16.3935 41.8925 24.6938 41.8925C32.994 41.8925 44.4232 25.7119 36.1066 18.2941C35.9147 18.1229 35.7467 17.9689 35.5907 17.8259C34.9033 17.1956 34.4458 16.7762 33.1774 16.022C30.6251 16.022 29.087 18.5751 28.3868 20.1305C28.3512 20.2095 28.3073 20.2832 28.2565 20.3508L26.6423 24.8414L26.0606 26.9296C25.9992 27.1501 26.0152 27.3849 26.1061 27.595L26.7855 29.1652L30.3035 28.7569L30.5341 30.7435L27.2254 31.1276L27.4404 34.2794L25.4451 34.4155L25.1768 30.4837L24.2706 28.3892C23.9979 27.759 23.9497 27.0543 24.1339 26.3929L24.1513 26.3305L22.1173 27.2503L20.7874 30.6121L18.9276 29.8764L19.9809 27.214L16.7704 26.4576L17.229 24.5109L21.2345 25.4546L24.891 23.8009L26.1206 20.3804C22.9526 18.892 16.4469 16.3956 13.281 19.2195Z\"/>"]};
   /* the drawings: line art that draws itself in (pathLength 1), one per slide */
   function WR_STILL() { return !!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches); }   /* the clip inside the syringe moves with SVG animation, which reduced motion does not stop by itself */
-  function wrArt(k) {
+  function wrArt(k, x) {
     var P = function (d, cls) { return '<path pathLength="1" class="' + (cls || "") + '" d="' + d + '"/>'; }, C = function (cx, cy, r, cls) { return '<circle pathLength="1" class="' + (cls || "") + '" cx="' + cx + '" cy="' + cy + '" r="' + r + '"/>'; };
     var svg = function (vb, inner) { return '<svg viewBox="' + vb + '" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">' + inner + "</svg>"; };
     if (k === "eye") return svg("0 0 200 120", P("M10 60 Q100 -8 190 60 Q100 128 10 60 Z", "lid") + C(100, 60, 30, "iris") + '<circle class="pupil" cx="100" cy="60" r="12" fill="currentColor"/>' + P("M100 18 L100 8 M62 26 L56 16 M138 26 L144 16 M30 40 L22 32 M170 40 L178 32", "lash"));
     if (k === "band") return svg("0 0 240 90", P("M6 30 Q6 18 18 18 H222 Q234 18 234 30 V60 Q234 72 222 72 H18 Q6 72 6 60 Z") + P("M70 28 H170 V62 H70 Z") + C(30, 45, 5) + C(48, 45, 5) + P("M84 40 H150 M84 50 H130"));
     var ico = function (name, cls) { return '<svg class="thin ' + (cls || "") + '" viewBox="' + WR_ICON[name][0] + '" aria-hidden="true"><g class="ig">' + WR_ICON[name][1] + "</g></svg>"; };
-    if (k === "heart") return ico("heart", "beat tilt") + '<svg class="ecg-run" viewBox="0 0 400 80" preserveAspectRatio="none"><path class="ecgp" d=""/></svg>';
-    if (k === "report") return ico("report", "drift");
+    if (k === "heart") return '<i class="wr-glow"></i>' + ico("heart", "beat tilt").replace('</g></svg>', '</g><circle class="ring" cx="25" cy="27" r="16"/><circle class="ring r2" cx="25" cy="27" r="16"/></svg>') + '<svg class="ecg-run" viewBox="0 0 400 80" preserveAspectRatio="none"><path class="ecgp" d=""/></svg>';
+    if (k === "defib") return '<canvas class="wr-fx"></canvas>';
     if (k === "rain") return '<canvas class="wr-pills"></canvas>';
-    if (k === "drip") return '<svg class="thin iv" viewBox="0 0 40 100" aria-hidden="true"><defs><clipPath id="wr-ivbag"><path d="M13 7h14a5 5 0 0 1 5 5v23a5 5 0 0 1 -5 5h-14a5 5 0 0 1 -5 -5v-23a5 5 0 0 1 5 -5z"/></clipPath><clipPath id="wr-ivch"><path d="M16.5 52h7v11a3.5 3.5 0 0 1 -7 0z"/></clipPath></defs><g class="ig">' +
-      '<g clip-path="url(#wr-ivbag)"><rect class="ivfl" x="6" y="14" width="28" height="30"/></g>' +
-      '<g clip-path="url(#wr-ivch)"><rect class="ivpool" x="15" y="61" width="10" height="6"/><circle class="ivdrop" cx="20" cy="53.5" r="1.3"/></g>' +
-      '<path d="M20 2v5"/><path d="M13 7h14a5 5 0 0 1 5 5v23a5 5 0 0 1 -5 5h-14a5 5 0 0 1 -5 -5v-23a5 5 0 0 1 5 -5z"/><path d="M11.5 17h4M11.5 23h3M11.5 29h4"/>' +
-      '<path d="M18 40v4h4v-4"/><path d="M20 44v8"/><path d="M16.5 52h7v11a3.5 3.5 0 0 1 -7 0z"/><path d="M20 66.5v11q0 6 5 8.5t5 9v6"/></g></svg>';
+    if (k === "drip") { var dr = Math.max(0.5, Math.min(1.8, 1.8 - ((x && x.days) || 0) / 70)).toFixed(2);
+      return '<svg class="thin iv" viewBox="0 0 40 100" style="--dr:' + dr + 's" aria-hidden="true"><defs><clipPath id="wr-ivbag"><path d="M13 7h14a5 5 0 0 1 5 5v23a5 5 0 0 1 -5 5h-14a5 5 0 0 1 -5 -5v-23a5 5 0 0 1 5 -5z"/></clipPath><clipPath id="wr-ivch"><path d="M16.5 52h7v11a3.5 3.5 0 0 1 -7 0z"/></clipPath></defs><g class="ig">' +
+      '<g clip-path="url(#wr-ivbag)"><g class="ivfl"><rect x="6" y="14" width="28" height="30"/><path class="ivsurf" d="M0 14q2 -.8 4 0t4 0t4 0t4 0t4 0t4 0t4 0t4 0t4 0t4 0t4 0v1h-44z"/></g><circle class="ivb" cx="14" cy="38" r=".8"/><circle class="ivb b2" cx="24" cy="38" r=".6"/><circle class="ivb b3" cx="19" cy="38" r=".7"/></g>' +
+      '<g clip-path="url(#wr-ivch)"><rect class="ivpool" x="15" y="61" width="10" height="6"/><ellipse class="ivrip" cx="20" cy="61.2" rx="2.6" ry=".5"/><circle class="ivdrop" cx="20" cy="53.5" r="1.3"/></g>' +
+      '<path d="M20 2v5"/><path d="M13 7h14a5 5 0 0 1 5 5v23a5 5 0 0 1 -5 5h-14a5 5 0 0 1 -5 -5v-23a5 5 0 0 1 5 -5z"/><path d="M11.5 15h4M11.5 20h3M11.5 25h4"/>' +
+      '<path d="M18.5 28h9.5a1 1 0 0 1 1 1v5a1 1 0 0 1 -1 1h-9.5a1 1 0 0 1 -1 -1v-5a1 1 0 0 1 1 -1z"/><text class="ivtx" x="19" y="32">Rx</text><text class="ivtx sm" x="19" y="34.2">Sina 2026</text>' +
+      '<path d="M18 40v4h4v-4"/><path d="M20 44v8"/><path d="M16.5 52h7v11a3.5 3.5 0 0 1 -7 0z"/><path d="M20 66.5v11q0 6 5 8.5t5 9v6"/><path class="ivflow" d="M20 66.5v11q0 6 5 8.5t5 9v6"/></g></svg>'; }
     if (k === "flask") return '<svg class="thin lab" viewBox="0 0 24 24" aria-hidden="true"><defs><clipPath id="wr-fclip"><path d="M14 3v7.342a6 6 0 0 1 1.318 10.658h-6.635a6 6 0 0 1 1.317 -10.66v-7.34h4z"/></clipPath></defs><g class="ig">' +
       '<g clip-path="url(#wr-fclip)"><g class="liq"><path class="wave" d="M-24 0q1.5 -.8 3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0V30H-24z"/></g>' +
       [[10.2, 0], [12.8, .5], [11.4, 1], [13.6, 1.5], [9.6, 1.9], [12.1, 2.4], [14.2, 2.8], [10.8, 3.3], [13, 3.8]].map(function (b) { return '<circle class="bub" cx="' + b[0] + '" cy="' + (19.6 - (b[1] * 3 % 2)) + '" r=".75" style="--bd:' + b[1] + 's"/>'; }).join("") + "</g>" +
       '<path d="M14 3v7.342a6 6 0 0 1 1.318 10.658h-6.635a6 6 0 0 1 1.317 -10.66v-7.34h4z"/><path d="M9 3h6"/></g></svg>';
-    if (k === "syringe") return '<svg class="thin draw-bl" viewBox="0 0 24 24" aria-hidden="true"><defs><clipPath id="wr-bclip"><rect class="bw" transform="rotate(-45 6 18)" x="' + (WR_STILL() ? -19.1 : -34) + '" y="-12" width="40" height="60">' + (WR_STILL() ? "" : '<animateTransform attributeName="transform" type="translate" values="0 0;14.9 0;14.9 0;14.9 0" keyTimes="0;.55;.84;1" calcMode="spline" keySplines=".45 0 .25 1;0 0 1 1;0 0 1 1" dur="5.2s" begin="1.8s" repeatCount="indefinite" additive="sum"/>') + '</rect></clipPath></defs><g class="ig">' +
-      '<path class="blood" clip-path="url(#wr-bclip)" d="M6 14L14.5 5.5L18.5 9.5L10 18H6z"/>' +
-      '<path d="M3 21l3 -3"/><path d="M18.5 9.5L10 18H6V14L14.5 5.5"/><path d="M7.5 12.5l1.5 1.5"/><path d="M10.5 9.5l1.5 1.5"/>' +
-      '<g class="plg"><path d="M11.5 6.5l6 6"/><path d="M19 5l-4.5 4.5"/><path d="M17 3l4 4"/></g></g></svg>';
+    if (k === "syringe") return '<svg class="thin draw-bl" viewBox="0 0 120 70" aria-hidden="true"><defs><clipPath id="wr-bclip"><rect class="bw" transform="rotate(-45 6 18)" x="' + (WR_STILL() ? -19.1 : -34) + '" y="-12" width="40" height="60">' +
+      (WR_STILL() ? "" : '<animateTransform attributeName="transform" type="translate" values="0 0;0 0;14.9 0;14.9 0;0 0" keyTimes="0;.2;.52;.94;1" calcMode="spline" keySplines="0 0 1 1;.45 0 .25 1;0 0 1 1;0 0 1 1" dur="8s" begin="1.2s" repeatCount="indefinite" additive="sum"/>') + '</rect></clipPath></defs>' +
+      '<g class="syr"><g transform="translate(46 49.5) scale(2.1) translate(-3 -21)"><path class="blood" clip-path="url(#wr-bclip)" d="M6 14L14.5 5.5L18.5 9.5L10 18H6z"/>' +
+      '<path d="M3 21l3 -3"/><path d="M18.5 9.5L10 18H6V14L14.5 5.5"/><path d="M7.5 12.5l1.5 1.5"/><path d="M10.5 9.5l1.5 1.5"/><path d="M13.5 6.5l1.2 1.2"/>' +
+      '<g class="plg"><path d="M11.5 6.5l6 6"/><path d="M19 5l-4.5 4.5"/><path d="M17 3l4 4"/></g></g></g>' +
+      '<path class="arm" d="M-6 48C25 44 70 44 126 47.5V62C70 65 25 65 -6 63.5z"/><path class="skin" d="M-6 48C25 44 70 44 126 47.5"/><path d="M126 62C70 65 25 65 -6 63.5"/><path class="vein" d="M-6 55C18 52.5 34 56.5 46 54.2S92 51.5 126 54.5"/>' +
+      '<circle class="bead" cx="46" cy="45.6" r="1.5"/><g class="plas"><g transform="translate(46 45.6) rotate(-6)"><rect x="-8" y="-2.6" width="16" height="5.2" rx="2.6"/><rect class="pad" x="-3" y="-1.8" width="6" height="3.6" rx=".8"/></g></g></svg>';
     if (k === "dna") { var a = "", b = "", rg = ""; for (var y = 0; y <= 300; y += 6) { var t = y / 300 * Math.PI * 4, xa = 50 + Math.sin(t) * 34, xb = 50 - Math.sin(t) * 34; a += (y ? "L" : "M") + xa.toFixed(1) + " " + y; b += (y ? "L" : "M") + xb.toFixed(1) + " " + y; if (y % 18 === 0) rg += "M" + xa.toFixed(1) + " " + y + "L" + xb.toFixed(1) + " " + y; }
       return svg("0 0 100 300", '<g class="spin">' + P(a) + P(b) + P(rg, "rung") + "</g>"); }
     if (k === "fire") return '<canvas class="wr-fw"></canvas>';

@@ -3472,16 +3472,33 @@
     var x = wrStats(), reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
     var ov = document.createElement("div"); ov.id = "wr-ov"; ov.className = "wr-ov"; ov.setAttribute("role", "dialog"); ov.setAttribute("aria-modal", "true"); ov.setAttribute("aria-label", "Sina Wrapped 2026");
     document.body.appendChild(ov); document.body.classList.add("noscroll");
-    var spot = "", mus = { ctl: null, on: store.get(WR.key + "music", true), want: false };
-    /* the soundtrack: Spotify's own mini player (a plain embed, no extra scripts). Students tap play in it;
-       the note at the top right hides it, which also stops the music, and brings it back */
-    function musicStart() {}
-    function musicBtn() { var b = ov.querySelector(".wr-mus"); if (b) { b.setAttribute("aria-pressed", String(mus.on)); b.setAttribute("aria-label", mus.on ? "Hide the music player" : "Show the music player"); } }
+    var mus = { ctl: null, on: store.get(WR.key + "music", true), want: false, playing: false };
+    ov._mus = mus;   /* lets a test read the player's state */
+    /* the soundtrack: Spotify's own player, loaded while the present is still wrapped. The song starts once the box
+       has opened. If the browser will not let it start by itself (some phones), the player shows so one tap plays it */
+    function startSpot() {
+      if (!WR.spotify) return;
+      var h = document.createElement("div"); h.className = "wr-spot"; h.innerHTML = '<div id="wr-spot-el"></div>'; ov.appendChild(h);
+      var boot = function (API) {
+        API.createController(document.getElementById("wr-spot-el"), { uri: "spotify:track:" + WR.spotify, width: "100%", height: 80 }, function (c) {
+          mus.ctl = c;
+          c.addListener("playback_update", function (e) { mus.playing = !!(e && e.data && !e.data.isPaused && e.data.position > 0); if (mus.playing) { mus.started = true; spotShow(false); } });
+          if (mus.want && mus.on) play();
+        });
+      };
+      if (window.SpotifyIframeApi) boot(window.SpotifyIframeApi);
+      else { window.onSpotifyIframeApiReady = function (API) { window.SpotifyIframeApi = API; boot(API); }; var sc = document.createElement("script"); sc.src = "https://open.spotify.com/embed/iframe-api/v1"; sc.async = true; document.head.appendChild(sc); }
+    }
     function spotEl() { return ov.querySelector(".wr-spot"); }
-    function spotFill(h) { h.innerHTML = '<iframe title="Steve Lacy, oh yeah? on Spotify" src="https://open.spotify.com/embed/track/' + WR.spotify + '?utm_source=generator&theme=0" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>'; }
-    function startSpot() { if (!WR.spotify) return; var h = document.createElement("div"); h.className = "wr-spot"; spotFill(h); ov.appendChild(h); }
-    function spotShow(on) { var h = spotEl(), st = ov.querySelector(".wr-st"); if (!h) return; if (on && !h.firstChild) spotFill(h); if (!on) h.innerHTML = ""; h.classList.toggle("show", on); if (st) st.classList.toggle("has-spot", on); }
-    function close() { ov.remove(); document.body.classList.remove("noscroll"); document.removeEventListener("keydown", key); }
+    function spotShow(on) { var h = spotEl(), st = ov.querySelector(".wr-st"); if (!h) return; h.classList.toggle("show", on); if (st) st.classList.toggle("has-spot", on); }
+    function play() {
+      if (!mus.ctl) return;
+      try { mus.ctl.play(); } catch (e) {}
+      setTimeout(function () { if (mus.on && !mus.playing && ov.isConnected) spotShow(true); }, 3000);
+    }
+    function musicStart() { mus.want = true; setTimeout(function () { if (mus.on) play(); }, reduce ? 0 : 1400); }   /* comes in once the box has opened, not on top of the burst */
+    function musicBtn() { var b = ov.querySelector(".wr-mus"); if (b) { b.setAttribute("aria-pressed", String(mus.on)); b.setAttribute("aria-label", mus.on ? "Turn the music off" : "Turn the music on"); } }
+    function close() { try { if (mus.ctl) mus.ctl.pause(); } catch (e) {} ov.remove(); document.body.classList.remove("noscroll"); document.removeEventListener("keydown", key); }
     function key(e) { if (e.key === "Escape") close(); if (stage === "slides") { if (e.key === "ArrowRight") go(cur + 1); if (e.key === "ArrowLeft") go(cur - 1); } if (stage === "gift" && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); if (typeof burst === "function") burst(); } }
     document.addEventListener("keydown", key);
     var stage = "gift", cur = 0;
@@ -3543,14 +3560,14 @@
     SL.push({ cls: "", art: "crowd", h: '<p class="wr-lab">This year</p><div class="wr-big"><span class="wr-num wr-visits" data-n="0">…</span></div><p class="wr-say">people opened Sina.<br><b>You\'re one of them.</b></p>', need: "visits" });
     SL.push({ cls: "", art: "band", h: '<p class="wr-lab">Admitted</p><h2>' + (x.first ? wrDate(x.first) : "This year") + '</h2><p class="wr-say">Your first day as a future doctor on Sina.</p>' + rows([x.nick ? ["Patient", esc(x.nick), 1] : null, x.first ? ["Admitted", wrDate(x.first)] : null, ["Discharged", "31/12/2026"]], "stack") });
     SL.push({ cls: "qs t0", art: "heart", h: '<p class="wr-lab">Questions answered</p><div class="wr-big"><span class="wr-num wr-qn" data-n="' + x.q + '" data-tiers="1">0</span></div><p class="wr-say wr-qsay">' + wrLine("q", 0) + '</p><p class="wr-pct" hidden></p>' });
-    SL.push({ cls: "", art: "micro", h: '<p class="wr-lab">How it went</p>' + (x.q ? '<div class="wr-big"><span class="wr-num" data-n="' + x.acc + '" data-suf="%">0</span></div><p class="wr-say">answered right. ' + wrLine("acc", x.acc) + "</p>" : "<h2>Plenty of questions waiting.</h2>") +
+    SL.push({ cls: "", art: "report", h: '<p class="wr-lab">How it went</p>' + (x.q ? '<div class="wr-big"><span class="wr-num" data-n="' + x.acc + '" data-suf="%">0</span></div><p class="wr-say">answered right. ' + wrLine("acc", x.acc) + "</p>" : "<h2>Plenty of questions waiting.</h2>") +
       rows([["Lectures covered", x.covered + " of " + x.totalLecs], ["Still in Redo my mistakes", wrFmt(x.mistakes)]]) });
-    SL.push({ cls: "green", art: "lungs", h: '<p class="wr-lab">Days you studied</p><div class="wr-big"><span class="wr-num" data-n="' + x.days + '">0</span></div><p class="wr-say">' + wrLine("days", x.days) + "</p>" +
+    SL.push({ cls: "green", art: "pill", h: '<p class="wr-lab">Days you studied</p><div class="wr-big"><span class="wr-num" data-n="' + x.days + '">0</span></div><p class="wr-say">' + wrLine("days", x.days) + "</p>" +
       rows([["Longest streak", x.best + " day" + (x.best === 1 ? "" : "s")], ["Days with flashcards", wrFmt(x.cardDays)]]) + '<p class="wr-say small">' + wrLine("best", x.best) + "</p>" });
-    SL.push({ cls: "", art: "brain", h: '<p class="wr-lab">Your most practised</p>' + (x.most ? "<h2>" + esc(x.most.name) + "</h2>" + (x.topLec ? '<p class="wr-say">and the lecture you came back to most:<br><b>' + esc(x.topLec) + "</b></p>" : "") : "<h2>Still warming up</h2>") +
+    SL.push({ cls: "", art: "flask", h: '<p class="wr-lab">Your most practised</p>' + (x.most ? "<h2>" + esc(x.most.name) + "</h2>" + (x.topLec ? '<p class="wr-say">and the lecture you came back to most:<br><b>' + esc(x.topLec) + "</b></p>" : "") : "<h2>Still warming up</h2>") +
       rows([x.strong ? ["Strongest subject", esc(x.strong.name) + ", " + Math.round(x.strong.ok / x.strong.q * 100) + "%"] : null, x.hard ? ["Hardest lecture for you", esc(x.hard)] : null]) });
     var extra = x.cards + x.clin * 10 + x.cases * 3;
-    SL.push({ cls: "", art: "steth", h: '<p class="wr-lab">Procedures performed</p><h2>Not just questions.</h2><p class="wr-say">' + wrLine("extra", extra) + "</p>" +
+    SL.push({ cls: "", art: "syringe", h: '<p class="wr-lab">Procedures performed</p><h2>Not just questions.</h2><p class="wr-say">' + wrLine("extra", extra) + "</p>" +
       rows([["Flashcards reviewed", wrFmt(x.cards)], ["Clinidle patients seen", wrFmt(x.clin)], x.clinBest > 1 ? ["Clinidle best streak", x.clinBest + " days"] : null, ["Clinical cases solved", wrFmt(x.cases)], ["Questions saved", wrFmt(x.saved)]]) });
     SL.push({ cls: "", art: "dna", h: '<h2>Top 5 of 2026</h2><div class="wr-rank" aria-live="polite"><p class="wr-say small">Loading the ranking…</p></div>' });
     SL.push({ cls: "dark", art: "fire", h: '<div class="wr-yr">Happy<br>2027<span class="dot">.</span></div><div class="wr-note"><p>Good luck for the upcoming exams. Wishing you all a healthy year ahead, full of success, prosperity and greatness.</p><p>Love you all.</p><p class="wr-sig">-sd</p></div><button type="button" class="wr-btn light" id="wr-share">Share my Wrapped</button>' });
@@ -3579,7 +3596,7 @@
       ov.innerHTML = '<div class="wr-st"><div class="wr-bars">' + SL.map(function () { return "<i></i>"; }).join("") + '</div><div class="wr-top"><span>Sina Wrapped 2026</span><span class="wr-tbtn">' + (WR.spotify ? '<button type="button" class="wr-mus" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path class="off" d="M3 3l18 18"/></svg></button>' : "") + '<button type="button" class="wr-x2" aria-label="Close">×</button></span></div><div class="wr-art" aria-hidden="true"></div><div class="wr-body"></div></div>';
       if (keep) ov.appendChild(keep);
       ov.querySelector(".wr-x2").onclick = close;
-      var mb = ov.querySelector(".wr-mus"); if (mb) { musicBtn(); spotShow(mus.on); mb.onclick = function () { mus.on = !mus.on; store.set(WR.key + "music", mus.on); musicBtn(); spotShow(mus.on); }; }
+      var mb = ov.querySelector(".wr-mus"); if (mb) { musicBtn(); mb.onclick = function () { mus.on = !mus.on; store.set(WR.key + "music", mus.on); musicBtn(); if (!mus.ctl) return; if (mus.on) { if (mus.started) mus.ctl.resume(); else play(); } else { mus.ctl.pause(); spotShow(false); } }; }
       ov.querySelector(".wr-body").addEventListener("click", function (e) { if (e.target.closest("button, a, input, iframe, label")) return; var r = ov.getBoundingClientRect(); go(e.clientX < r.left + r.width * 0.3 ? cur - 1 : cur + 1); });
       go(0);
     }
@@ -3659,7 +3676,7 @@
     }).catch(function () {});
   }
   /* thin line drawings: the heart from Healthicons (healthicons.org, CC0), the rest from Tabler Icons (tabler.io, MIT) */
-  var WR_ICON = {"heart": ["0 0 48 48", "<path d=\"M20.0003 6H24.0003V8.64383C25.2726 8.56635 26.5058 8.64043 27.6139 8.87435C22.9135 10.7244 20.7509 15.4788 20.3968 16.2574L20.375 16.3051C19.2264 16.1307 17.982 15.9857 16.8045 15.9965C15.5911 16.0999 14.4138 16.2792 12.4749 17.3713C12.2015 17.5645 11.8329 17.8814 11.332 18.3646C11.2956 18.3384 11.2566 18.3141 11.2056 18.2822C11.1648 18.2567 11.1161 18.2264 11.0549 18.1864C10.778 18.0055 10.3737 17.7607 9.8807 17.5162C8.86512 17.0123 7.61933 16.5826 6.39844 16.5826V12.7043C8.50949 12.7043 10.4075 13.421 11.7027 14.0636C12.152 14.2865 12.5463 14.5093 12.8726 14.7073C13.1613 14.0911 13.5422 13.518 13.9976 12.9896L11.801 9.54272L15.322 7.25618L17.3485 10.4363C18.1831 10.0059 19.0783 9.64876 20.0003 9.36808V6Z\"/> <path d=\"M30.7567 14.691C29.299 15.3667 28.0372 16.4774 26.8996 18.6154C26.8996 18.6154 24.3757 17.4612 22.3281 16.8613C23.8996 13.6753 25.7283 11.8827 28.425 10.6327C31.0336 9.42353 34.1456 9.11392 37.8425 9.24167L37.6675 14.0001C34.2564 13.8822 32.3024 13.9745 30.7567 14.691Z\"/> <path d=\"M13.281 19.2195C6.01833 25.6975 16.3935 41.8925 24.6938 41.8925C32.994 41.8925 44.4232 25.7119 36.1066 18.2941C35.9147 18.1229 35.7467 17.9689 35.5907 17.8259C34.9033 17.1956 34.4458 16.7762 33.1774 16.022C30.6251 16.022 29.087 18.5751 28.3868 20.1305C28.3512 20.2095 28.3073 20.2832 28.2565 20.3508L26.6423 24.8414L26.0606 26.9296C25.9992 27.1501 26.0152 27.3849 26.1061 27.595L26.7855 29.1652L30.3035 28.7569L30.5341 30.7435L27.2254 31.1276L27.4404 34.2794L25.4451 34.4155L25.1768 30.4837L24.2706 28.3892C23.9979 27.759 23.9497 27.0543 24.1339 26.3929L24.1513 26.3305L22.1173 27.2503L20.7874 30.6121L18.9276 29.8764L19.9809 27.214L16.7704 26.4576L17.229 24.5109L21.2345 25.4546L24.891 23.8009L26.1206 20.3804C22.9526 18.892 16.4469 16.3956 13.281 19.2195Z\"/>"], "lungs": ["0 0 24 24", "<path d=\"M6.081 20c1.612 0 2.919 -1.335 2.919 -2.98v-9.763c0 -.694 -.552 -1.257 -1.232 -1.257c-.205 0 -.405 .052 -.584 .15l-.13 .083c-1.46 1.059 -2.432 2.647 -3.404 5.824c-.42 1.37 -.636 2.962 -.648 4.775c-.012 1.675 1.261 3.054 2.877 3.161l.203 .007\" /> <path d=\"M17.92 20c-1.613 0 -2.92 -1.335 -2.92 -2.98v-9.763c0 -.694 .552 -1.257 1.233 -1.257c.204 0 .405 .052 .584 .15l.13 .083c1.46 1.059 2.432 2.647 3.405 5.824c.42 1.37 .636 2.962 .648 4.775c.012 1.675 -1.261 3.054 -2.878 3.161l-.202 .007\" /> <path d=\"M9 12a3 3 0 0 0 3 -3a3 3 0 0 0 3 3\" /> <path d=\"M12 4v5\" />"], "brain": ["0 0 24 24", "<path d=\"M15.5 13a3.5 3.5 0 0 0 -3.5 3.5v1a3.5 3.5 0 0 0 7 0v-1.8\" /> <path d=\"M8.5 13a3.5 3.5 0 0 1 3.5 3.5v1a3.5 3.5 0 0 1 -7 0v-1.8\" /> <path d=\"M17.5 16a3.5 3.5 0 0 0 0 -7h-.5\" /> <path d=\"M19 9.3v-2.8a3.5 3.5 0 0 0 -7 0\" /> <path d=\"M6.5 16a3.5 3.5 0 0 1 0 -7h.5\" /> <path d=\"M5 9.3v-2.8a3.5 3.5 0 0 1 7 0v10\" />"], "steth": ["0 0 24 24", "<path d=\"M6 4h-1a2 2 0 0 0 -2 2v3.5a5.5 5.5 0 0 0 11 0v-3.5a2 2 0 0 0 -2 -2h-1\" /> <path d=\"M8 15a6 6 0 1 0 12 0v-3\" /> <path d=\"M11 3v2\" /> <path d=\"M6 3v2\" /> <path d=\"M18 10a2 2 0 1 0 4 0a2 2 0 1 0 -4 0\" />"], "micro": ["0 0 24 24", "<path d=\"M5 21h14\" /> <path d=\"M6 18h2\" /> <path d=\"M7 18v3\" /> <path d=\"M9 11l3 3l6 -6l-3 -3l-6 6\" /> <path d=\"M10.5 12.5l-1.5 1.5\" /> <path d=\"M17 3l3 3\" /> <path d=\"M12 21a6 6 0 0 0 3.715 -10.712\" />"]};
+  var WR_ICON = {"heart": ["0 0 48 48", "<path d=\"M20.0003 6H24.0003V8.64383C25.2726 8.56635 26.5058 8.64043 27.6139 8.87435C22.9135 10.7244 20.7509 15.4788 20.3968 16.2574L20.375 16.3051C19.2264 16.1307 17.982 15.9857 16.8045 15.9965C15.5911 16.0999 14.4138 16.2792 12.4749 17.3713C12.2015 17.5645 11.8329 17.8814 11.332 18.3646C11.2956 18.3384 11.2566 18.3141 11.2056 18.2822C11.1648 18.2567 11.1161 18.2264 11.0549 18.1864C10.778 18.0055 10.3737 17.7607 9.8807 17.5162C8.86512 17.0123 7.61933 16.5826 6.39844 16.5826V12.7043C8.50949 12.7043 10.4075 13.421 11.7027 14.0636C12.152 14.2865 12.5463 14.5093 12.8726 14.7073C13.1613 14.0911 13.5422 13.518 13.9976 12.9896L11.801 9.54272L15.322 7.25618L17.3485 10.4363C18.1831 10.0059 19.0783 9.64876 20.0003 9.36808V6Z\"/> <path d=\"M30.7567 14.691C29.299 15.3667 28.0372 16.4774 26.8996 18.6154C26.8996 18.6154 24.3757 17.4612 22.3281 16.8613C23.8996 13.6753 25.7283 11.8827 28.425 10.6327C31.0336 9.42353 34.1456 9.11392 37.8425 9.24167L37.6675 14.0001C34.2564 13.8822 32.3024 13.9745 30.7567 14.691Z\"/> <path d=\"M13.281 19.2195C6.01833 25.6975 16.3935 41.8925 24.6938 41.8925C32.994 41.8925 44.4232 25.7119 36.1066 18.2941C35.9147 18.1229 35.7467 17.9689 35.5907 17.8259C34.9033 17.1956 34.4458 16.7762 33.1774 16.022C30.6251 16.022 29.087 18.5751 28.3868 20.1305C28.3512 20.2095 28.3073 20.2832 28.2565 20.3508L26.6423 24.8414L26.0606 26.9296C25.9992 27.1501 26.0152 27.3849 26.1061 27.595L26.7855 29.1652L30.3035 28.7569L30.5341 30.7435L27.2254 31.1276L27.4404 34.2794L25.4451 34.4155L25.1768 30.4837L24.2706 28.3892C23.9979 27.759 23.9497 27.0543 24.1339 26.3929L24.1513 26.3305L22.1173 27.2503L20.7874 30.6121L18.9276 29.8764L19.9809 27.214L16.7704 26.4576L17.229 24.5109L21.2345 25.4546L24.891 23.8009L26.1206 20.3804C22.9526 18.892 16.4469 16.3956 13.281 19.2195Z\"/>"], "report": ["0 0 24 24", "<path d=\"M9 5h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2\" /> <path d=\"M9 3m0 2a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v0a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2z\" /> <path d=\"M10 14l4 0\" /> <path d=\"M12 12l0 4\" />"], "pill": ["0 0 24 24", "<path d=\"M4.5 12.5l8 -8a4.94 4.94 0 0 1 7 7l-8 8a4.94 4.94 0 0 1 -7 -7\" /> <path d=\"M8.5 8.5l7 7\" />"], "flask": ["0 0 24 24", "<path d=\"M6.1 15h11.8\" /> <path d=\"M14 3v7.342a6 6 0 0 1 1.318 10.658h-6.635a6 6 0 0 1 1.317 -10.66v-7.34h4z\" /> <path d=\"M9 3h6\" />"], "syringe": ["0 0 24 24", "<path d=\"M17 3l4 4\" /> <path d=\"M19 5l-4.5 4.5\" /> <path d=\"M11.5 6.5l6 6\" /> <path d=\"M16.5 11.5l-6.5 6.5h-4v-4l6.5 -6.5\" /> <path d=\"M7.5 12.5l1.5 1.5\" /> <path d=\"M10.5 9.5l1.5 1.5\" /> <path d=\"M3 21l3 -3\" />"]};
   /* the drawings: line art that draws itself in (pathLength 1), one per slide */
   function wrArt(k) {
     var P = function (d, cls) { return '<path pathLength="1" class="' + (cls || "") + '" d="' + d + '"/>'; }, C = function (cx, cy, r, cls) { return '<circle pathLength="1" class="' + (cls || "") + '" cx="' + cx + '" cy="' + cy + '" r="' + r + '"/>'; };
@@ -3669,19 +3686,14 @@
     if (k === "band") return svg("0 0 240 90", P("M6 30 Q6 18 18 18 H222 Q234 18 234 30 V60 Q234 72 222 72 H18 Q6 72 6 60 Z") + P("M70 28 H170 V62 H70 Z") + C(30, 45, 5) + C(48, 45, 5) + P("M84 40 H150 M84 50 H130"));
     var ico = function (name, cls) { return '<svg class="thin ' + (cls || "") + '" viewBox="' + WR_ICON[name][0] + '" aria-hidden="true"><g class="ig">' + WR_ICON[name][1] + "</g></svg>"; };
     if (k === "heart") return ico("heart", "beat") + '<svg class="ecg-run" viewBox="0 0 400 80" preserveAspectRatio="none"><path class="ecgp" d=""/></svg>';
-    if (k === "micro") return ico("micro", "sway");
-    if (k === "lungs") return ico("lungs", "breathe");
-    if (k === "brain") return ico("brain", "float");
-    if (k === "steth") return ico("steth", "swing");
+    if (k === "report") return ico("report", "drift");
+    if (k === "pill") return ico("pill", "roll");
+    if (k === "flask") return ico("flask", "slosh");
+    if (k === "syringe") return ico("syringe", "push");
     if (k === "dna") { var a = "", b = "", rg = ""; for (var y = 0; y <= 300; y += 6) { var t = y / 300 * Math.PI * 4, xa = 50 + Math.sin(t) * 34, xb = 50 - Math.sin(t) * 34; a += (y ? "L" : "M") + xa.toFixed(1) + " " + y; b += (y ? "L" : "M") + xb.toFixed(1) + " " + y; if (y % 18 === 0) rg += "M" + xa.toFixed(1) + " " + y + "L" + xb.toFixed(1) + " " + y; }
       return svg("0 0 100 300", '<g class="spin">' + P(a) + P(b) + P(rg, "rung") + "</g>"); }
     if (k === "fire") return '<canvas class="wr-fw"></canvas>';
     return "";
-  }
-  function wrConfetti(ov) {
-    var c = document.createElement("div"); c.className = "wr-conf"; var h = "";
-    for (var i = 0; i < 46; i++) h += '<i style="--x:' + Math.round(Math.random() * 100) + "%;--d:" + (Math.random() * 0.8).toFixed(2) + "s;--r:" + Math.round(Math.random() * 360) + "deg;--dx:" + Math.round(Math.random() * 160 - 80) + "px;--c:" + ["#f4efe4", "#c8372d", "#6fae7f", "#c9a227"][i % 4] + '"></i>';
-    c.innerHTML = h; ov.appendChild(c); setTimeout(function () { c.remove(); }, 3200);
   }
   function wrShare(x, btn) {
     var t = "My Sina Wrapped 2026: " + wrFmt(x.q) + " questions answered, " + x.days + " days of studying, longest streak " + x.best + " days. Happy 2027! " + location.origin + location.pathname;

@@ -2958,3 +2958,8 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 .art-steth .thin.swing .ig { transform-origin: 30% 0; animation: wr-swing 3.6s ease-in-out 2s infinite; }
 .wr-fw { position: absolute; inset: 0; width: 100%; height: 100%; }
 @media (prefers-reduced-motion: reduce) { .wr-art svg.thin * { animation: none !important; stroke-dashoffset: 0 !important; } }
+.wr-spot { position: fixed; left: -10000px; top: 0; width: 320px; height: 80px; }
+.wr-spot.show { position: absolute; left: 50%; top: auto; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); width: min(432px, calc(100% - 32px)); z-index: 3; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 24px -10px rgba(0,0,0,.4); }
+.wr-spot.show iframe { width: 100%; height: 80px; border: 0; display: block; border-radius: 12px; }
+.wr-st.has-spot { padding-bottom: calc(108px + env(safe-area-inset-bottom, 0px)); }
+.wr-st.dark.has-spot .wr-yr { font-size: clamp(3.4rem, 17vw, 4.4rem); margin-top: 12px; } .wr-st.dark .wr-note { font-size: .95rem; margin-top: 12px; } .wr-st.dark .wr-btn.light { margin-top: 12px; }

@@ -3473,17 +3473,15 @@
     var ov = document.createElement("div"); ov.id = "wr-ov"; ov.className = "wr-ov"; ov.setAttribute("role", "dialog"); ov.setAttribute("aria-modal", "true"); ov.setAttribute("aria-label", "Sina Wrapped 2026");
     document.body.appendChild(ov); document.body.classList.add("noscroll");
     var spot = "", mus = { ctl: null, on: store.get(WR.key + "music", true), want: false };
-    ov._mus = mus;   /* lets a test read the player's state */
-    function musicStart() { setTimeout(function () { mus.want = true; if (mus.ctl && mus.on) mus.ctl.play(); }, 1400); }   /* the song comes in once the box has opened, not on top of the burst */
-    function musicBtn() { var b = ov.querySelector(".wr-mus"); if (b) { b.setAttribute("aria-pressed", String(mus.on)); b.setAttribute("aria-label", mus.on ? "Turn the music off" : "Turn the music on"); } }
-    function startSpot() {   /* Spotify's own player, out of sight; the switch at the top right plays and pauses it */
-      if (!WR.spotify) return;
-      var holder = document.createElement("div"); holder.className = "wr-spot"; holder.innerHTML = '<div id="wr-spot-el"></div>'; ov.appendChild(holder);
-      var boot = function (API) { API.createController(document.getElementById("wr-spot-el"), { uri: "spotify:track:" + WR.spotify, width: 300, height: 80 }, function (c) { mus.ctl = c; if (mus.want && mus.on) c.play(); }); };
-      if (window.SpotifyIframeApi) boot(window.SpotifyIframeApi);
-      else { window.onSpotifyIframeApiReady = function (API) { window.SpotifyIframeApi = API; boot(API); }; var sc = document.createElement("script"); sc.src = "https://open.spotify.com/embed/iframe-api/v1"; sc.async = true; document.head.appendChild(sc); }
-    }
-    function close() { try { if (mus.ctl) mus.ctl.pause(); } catch (e) {} ov.remove(); document.body.classList.remove("noscroll"); document.removeEventListener("keydown", key); }
+    /* the soundtrack: Spotify's own mini player (a plain embed, no extra scripts). Students tap play in it;
+       the note at the top right hides it, which also stops the music, and brings it back */
+    function musicStart() {}
+    function musicBtn() { var b = ov.querySelector(".wr-mus"); if (b) { b.setAttribute("aria-pressed", String(mus.on)); b.setAttribute("aria-label", mus.on ? "Hide the music player" : "Show the music player"); } }
+    function spotEl() { return ov.querySelector(".wr-spot"); }
+    function spotFill(h) { h.innerHTML = '<iframe title="Steve Lacy, oh yeah? on Spotify" src="https://open.spotify.com/embed/track/' + WR.spotify + '?utm_source=generator&theme=0" height="80" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>'; }
+    function startSpot() { if (!WR.spotify) return; var h = document.createElement("div"); h.className = "wr-spot"; spotFill(h); ov.appendChild(h); }
+    function spotShow(on) { var h = spotEl(), st = ov.querySelector(".wr-st"); if (!h) return; if (on && !h.firstChild) spotFill(h); if (!on) h.innerHTML = ""; h.classList.toggle("show", on); if (st) st.classList.toggle("has-spot", on); }
+    function close() { ov.remove(); document.body.classList.remove("noscroll"); document.removeEventListener("keydown", key); }
     function key(e) { if (e.key === "Escape") close(); if (stage === "slides") { if (e.key === "ArrowRight") go(cur + 1); if (e.key === "ArrowLeft") go(cur - 1); } if (stage === "gift" && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); if (typeof burst === "function") burst(); } }
     document.addEventListener("keydown", key);
     var stage = "gift", cur = 0;
@@ -3581,7 +3579,7 @@
       ov.innerHTML = '<div class="wr-st"><div class="wr-bars">' + SL.map(function () { return "<i></i>"; }).join("") + '</div><div class="wr-top"><span>Sina Wrapped 2026</span><span class="wr-tbtn">' + (WR.spotify ? '<button type="button" class="wr-mus" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path class="off" d="M3 3l18 18"/></svg></button>' : "") + '<button type="button" class="wr-x2" aria-label="Close">×</button></span></div><div class="wr-art" aria-hidden="true"></div><div class="wr-body"></div></div>';
       if (keep) ov.appendChild(keep);
       ov.querySelector(".wr-x2").onclick = close;
-      var mb = ov.querySelector(".wr-mus"); if (mb) { musicBtn(); mb.onclick = function () { mus.on = !mus.on; store.set(WR.key + "music", mus.on); musicBtn(); if (mus.ctl) { if (mus.on) mus.ctl.resume ? mus.ctl.resume() : mus.ctl.play(); else mus.ctl.pause(); } }; }
+      var mb = ov.querySelector(".wr-mus"); if (mb) { musicBtn(); spotShow(mus.on); mb.onclick = function () { mus.on = !mus.on; store.set(WR.key + "music", mus.on); musicBtn(); spotShow(mus.on); }; }
       ov.querySelector(".wr-body").addEventListener("click", function (e) { if (e.target.closest("button, a, input, iframe, label")) return; var r = ov.getBoundingClientRect(); go(e.clientX < r.left + r.width * 0.3 ? cur - 1 : cur + 1); });
       go(0);
     }

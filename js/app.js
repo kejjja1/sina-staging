@@ -3561,12 +3561,12 @@
     function rows(r, cls) { return '<div class="wr-tbl' + (cls ? " " + cls : "") + '">' + r.filter(Boolean).map(function (x, k) { return '<div class="wr-row' + (x[2] ? " wide" : "") + '" style="--k:' + k + '"><span>' + x[0] + "</span><b>" + x[1] + "</b></div>"; }).join("") + "</div>"; }
     var who = x.nick ? esc(x.nick) : "doctor";
     SL.push({ cls: "intro", art: "eye", h: '<h2 class="wr-buckle">Buckle up,<br>' + who + '.</h2><p class="wr-say">Your 2026 on Sina is ready.</p><p class="wr-tap">Tap to continue</p>' });
-    SL.push({ cls: "", art: "crowd", h: '<p class="wr-lab">This year</p><div class="wr-big"><span class="wr-num wr-visits" data-n="0">…</span></div><p class="wr-say">people opened Sina.<br><b>You\'re one of them.</b></p>', need: "visits" });
+    SL.push({ cls: "", art: "rain", h: '<p class="wr-lab">This year</p><div class="wr-big"><span class="wr-num wr-visits" data-n="0">…</span></div><p class="wr-say">people opened Sina.<br><b>You\'re one of them.</b></p>', need: "visits" });
     SL.push({ cls: "", art: "band", h: '<p class="wr-lab">Admitted</p><h2>' + (x.first ? wrDate(x.first) : "This year") + '</h2><p class="wr-say">Your first day as a future doctor on Sina.</p>' + rows([x.nick ? ["Patient", esc(x.nick), 1] : null, x.first ? ["Admitted", wrDate(x.first)] : null, ["Discharged", "31/12/2026"]], "stack") });
     SL.push({ cls: "qs t0", art: "heart", h: '<p class="wr-lab">Questions answered</p><div class="wr-big"><span class="wr-num wr-qn" data-n="' + x.q + '" data-tiers="1">0</span></div><p class="wr-say wr-qsay">' + wrLine("q", 0) + '</p><p class="wr-pct" hidden></p>' });
     SL.push({ cls: "", art: "report", h: '<p class="wr-lab">How it went</p>' + (x.q ? '<div class="wr-big"><span class="wr-num" data-n="' + x.acc + '" data-suf="%">0</span></div><p class="wr-say">answered right. ' + wrLine("acc", x.acc) + "</p>" : "<h2>Plenty of questions waiting.</h2>") +
       rows([["Lectures covered", x.covered + " of " + x.totalLecs], ["Still in Redo my mistakes", wrFmt(x.mistakes)]]) });
-    SL.push({ cls: "green", art: "pill", h: '<p class="wr-lab">Days you studied</p><div class="wr-big"><span class="wr-num" data-n="' + x.days + '">0</span></div><p class="wr-say">' + wrLine("days", x.days) + "</p>" +
+    SL.push({ cls: "green", art: "drip", h: '<p class="wr-lab">Days you studied</p><div class="wr-big"><span class="wr-num" data-n="' + x.days + '">0</span></div><p class="wr-say">' + wrLine("days", x.days) + "</p>" +
       rows([["Longest streak", x.best + " day" + (x.best === 1 ? "" : "s")], ["Days with flashcards", wrFmt(x.cardDays)]]) + '<p class="wr-say small">' + wrLine("best", x.best) + "</p>" });
     SL.push({ cls: "", art: "flask", h: '<p class="wr-lab">Your most practised</p>' + (x.most ? "<h2>" + esc(x.most.name) + "</h2>" + (x.topLec ? '<p class="wr-say">and the lecture you came back to most:<br><b>' + esc(x.topLec) + "</b></p>" : "") : "<h2>Still warming up</h2>") +
       rows([x.strong ? ["Strongest subject", esc(x.strong.name) + ", " + Math.round(x.strong.ok / x.strong.q * 100) + "%"] : null, x.hard ? ["Hardest lecture for you", esc(x.hard)] : null]) });
@@ -3617,7 +3617,7 @@
       });
       if (sl.art === "dna") wrRank(body, x, true);
       if (sl.art === "fire") wrFireworks(art.querySelector(".wr-fw"), reduce);
-      if (sl.art === "pill") wrPills(art.querySelector(".wr-pills"), reduce);
+      if (sl.art === "rain") wrPills(art.querySelector(".wr-pills"), reduce, true);
       if (sl.art === "heart" && !reduce) wrSpurt(art);
       var sh = body.querySelector("#wr-share"); if (sh) sh.onclick = function () { wrShare(x, sh); };
     }
@@ -3651,12 +3651,12 @@
     }
     requestAnimationFrame(paint);
   }
-  /* the days slide: pills of every colour rain down from the top and pile up at the bottom */
-  function wrPills(cv, reduce) {
+  /* the visitors slide: one pill for every visitor, in every colour, rain down from the top and pile up at the bottom */
+  function wrPills(cv, reduce, light) {
     if (!cv) return;
     var ctx = cv.getContext("2d"), dpr = Math.min(window.devicePixelRatio || 1, 2), w = cv.clientWidth, h = cv.clientHeight, t0 = performance.now();
     cv.width = w * dpr; cv.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    var tones = [["#f4efe4", "#c8372d"], ["#ffffff", "#3f7fd1"], ["#f2c94c", "#e07b39"], ["#f29fb5", "#ffffff"], ["#f4efe4", "#7b5cc4"], ["#ffffff", "#f2c94c"], ["#e9edf5", "#e05a73"]];
+    var tones = light ? [["#1d3557", "#c8372d"], ["#d9d0bd", "#3f7fd1"], ["#f2c94c", "#e07b39"], ["#f29fb5", "#d9d0bd"], ["#1d3557", "#7b5cc4"], ["#d9d0bd", "#e0a92c"], ["#6fae7f", "#e05a73"]] : [["#f4efe4", "#c8372d"], ["#ffffff", "#3f7fd1"], ["#f2c94c", "#e07b39"], ["#f29fb5", "#ffffff"], ["#f4efe4", "#7b5cc4"], ["#ffffff", "#f2c94c"], ["#e9edf5", "#e05a73"]];
     var L = 30, R = 11, pills = [], cols = Math.ceil(w / (L * 0.95)) + 1, rows = Math.ceil(h * 0.34 / (R * 1.05)), k = 0;
     for (var r = 0; r < rows; r++) for (var c = 0; c < cols; c++) {   /* where each pill comes to rest: a heap, higher in the middle */
       var x = (c + (r % 2) * 0.5) * L * 0.95 + (Math.random() - 0.5) * 10, mound = Math.sin(Math.min(1, Math.max(0, x / w)) * Math.PI) * h * 0.06;
@@ -3670,6 +3670,7 @@
       ctx.beginPath(); ctx.moveTo(0, -rr); ctx.lineTo(-hl + rr, -rr); ctx.arc(-hl + rr, 0, rr, -Math.PI / 2, Math.PI / 2, true); ctx.lineTo(0, rr); ctx.closePath(); ctx.fillStyle = p.c[0]; ctx.fill();
       ctx.beginPath(); ctx.moveTo(0, -rr); ctx.lineTo(hl - rr, -rr); ctx.arc(hl - rr, 0, rr, -Math.PI / 2, Math.PI / 2); ctx.lineTo(0, rr); ctx.closePath(); ctx.fillStyle = p.c[1]; ctx.fill();
       ctx.fillStyle = "rgba(255,255,255,.35)"; ctx.fillRect(-hl + rr, -rr + 2, L - R, 1.6);
+      if (light) { ctx.beginPath(); ctx.moveTo(-hl + rr, -rr); ctx.lineTo(hl - rr, -rr); ctx.arc(hl - rr, 0, rr, -Math.PI / 2, Math.PI / 2); ctx.lineTo(-hl + rr, rr); ctx.arc(-hl + rr, 0, rr, Math.PI / 2, -Math.PI / 2); ctx.strokeStyle = "rgba(20,36,59,.18)"; ctx.lineWidth = 1; ctx.stroke(); }
       ctx.restore();
     }
     var G = 2600;   /* gravity, px per second squared */
@@ -3747,12 +3748,16 @@
     var P = function (d, cls) { return '<path pathLength="1" class="' + (cls || "") + '" d="' + d + '"/>'; }, C = function (cx, cy, r, cls) { return '<circle pathLength="1" class="' + (cls || "") + '" cx="' + cx + '" cy="' + cy + '" r="' + r + '"/>'; };
     var svg = function (vb, inner) { return '<svg viewBox="' + vb + '" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">' + inner + "</svg>"; };
     if (k === "eye") return svg("0 0 200 120", P("M10 60 Q100 -8 190 60 Q100 128 10 60 Z", "lid") + C(100, 60, 30, "iris") + '<circle class="pupil" cx="100" cy="60" r="12" fill="currentColor"/>' + P("M100 18 L100 8 M62 26 L56 16 M138 26 L144 16 M30 40 L22 32 M170 40 L178 32", "lash"));
-    if (k === "crowd") { var h = ""; for (var r = 0; r < 16; r++) for (var c = 0; c < 7; c++) { var me = r === 9 && c === 3; h += '<g class="pp' + (me ? " me" : "") + '" style="--d:' + ((r * 7 + c) * 0.014).toFixed(3) + 's"><circle cx="' + (14 + c * 28) + '" cy="' + (12 + r * 30) + '" r="6"/><path d="M' + (4 + c * 28) + " " + (32 + r * 30) + "q10 -14 20 0" + '"/></g>'; } return svg("0 0 200 480", h).replace("<svg ", '<svg preserveAspectRatio="xMidYMid slice" '); }
     if (k === "band") return svg("0 0 240 90", P("M6 30 Q6 18 18 18 H222 Q234 18 234 30 V60 Q234 72 222 72 H18 Q6 72 6 60 Z") + P("M70 28 H170 V62 H70 Z") + C(30, 45, 5) + C(48, 45, 5) + P("M84 40 H150 M84 50 H130"));
     var ico = function (name, cls) { return '<svg class="thin ' + (cls || "") + '" viewBox="' + WR_ICON[name][0] + '" aria-hidden="true"><g class="ig">' + WR_ICON[name][1] + "</g></svg>"; };
     if (k === "heart") return ico("heart", "beat tilt") + '<svg class="ecg-run" viewBox="0 0 400 80" preserveAspectRatio="none"><path class="ecgp" d=""/></svg>';
     if (k === "report") return ico("report", "drift");
-    if (k === "pill") return '<canvas class="wr-pills"></canvas>';
+    if (k === "rain") return '<canvas class="wr-pills"></canvas>';
+    if (k === "drip") return '<svg class="thin iv" viewBox="0 0 40 100" aria-hidden="true"><defs><clipPath id="wr-ivbag"><path d="M13 7h14a5 5 0 0 1 5 5v23a5 5 0 0 1 -5 5h-14a5 5 0 0 1 -5 -5v-23a5 5 0 0 1 5 -5z"/></clipPath><clipPath id="wr-ivch"><path d="M16.5 52h7v11a3.5 3.5 0 0 1 -7 0z"/></clipPath></defs><g class="ig">' +
+      '<g clip-path="url(#wr-ivbag)"><rect class="ivfl" x="6" y="14" width="28" height="30"/></g>' +
+      '<g clip-path="url(#wr-ivch)"><rect class="ivpool" x="15" y="61" width="10" height="6"/><circle class="ivdrop" cx="20" cy="53.5" r="1.3"/></g>' +
+      '<path d="M20 2v5"/><path d="M13 7h14a5 5 0 0 1 5 5v23a5 5 0 0 1 -5 5h-14a5 5 0 0 1 -5 -5v-23a5 5 0 0 1 5 -5z"/><path d="M11.5 17h4M11.5 23h3M11.5 29h4"/>' +
+      '<path d="M18 40v4h4v-4"/><path d="M20 44v8"/><path d="M16.5 52h7v11a3.5 3.5 0 0 1 -7 0z"/><path d="M20 66.5v11q0 6 5 8.5t5 9v6"/></g></svg>';
     if (k === "flask") return '<svg class="thin lab" viewBox="0 0 24 24" aria-hidden="true"><defs><clipPath id="wr-fclip"><path d="M14 3v7.342a6 6 0 0 1 1.318 10.658h-6.635a6 6 0 0 1 1.317 -10.66v-7.34h4z"/></clipPath></defs><g class="ig">' +
       '<g clip-path="url(#wr-fclip)"><g class="liq"><path class="wave" d="M-24 0q1.5 -.8 3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0V30H-24z"/></g>' +
       [[10.2, 0], [12.8, .5], [11.4, 1], [13.6, 1.5], [9.6, 1.9], [12.1, 2.4], [14.2, 2.8], [10.8, 3.3], [13, 3.8]].map(function (b) { return '<circle class="bub" cx="' + b[0] + '" cy="' + (19.6 - (b[1] * 3 % 2)) + '" r=".75" style="--bd:' + b[1] + 's"/>'; }).join("") + "</g>" +

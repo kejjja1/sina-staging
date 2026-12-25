@@ -3481,16 +3481,21 @@
       var h = document.createElement("div"); h.className = "wr-spot"; h.innerHTML = '<div id="wr-spot-el"></div>'; ov.appendChild(h);
       var boot = function (API) {
         API.createController(document.getElementById("wr-spot-el"), { uri: "spotify:track:" + WR.spotify, width: "100%", height: 80 }, function (c) {
-          mus.ctl = c; if (mus.on && !mus.started) play();   /* the box was opened before the player was ready */
+          mus.ctl = c; if (mus.auto && !mus.started) try { c.play(); } catch (er) {}   /* the box was opened before the player was ready */
           c.addListener("playback_update", function (e) {
             var d = (e && e.data) || {}; mus.last = Date.now(); mus.playing = !d.isPaused; if (mus.playing) spotShow(false);
+            if (mus.playing && d.position > 0 && mus.auto && !mus.on && !mus.held) { mus.on = true; musicBtn(); }   /* it did start by itself */
             if (mus.playing && !(d.position > 0)) return;
             var end = d.duration > 0 && d.position >= d.duration - 400;   /* Spotify stops on the last second without saying it paused */
-            if (mus.playing && !end) { mus.started = true; if (!mus.seeked) { mus.seeked = true; if (WR.at) try { c.seek(WR.at); } catch (er) {} } else if (WR.to && d.position >= WR.to * 1000) try { c.seek(WR.at || 0); } catch (er) {} }
-            if (mus.on && mus.started && !mus.held && (end || (d.isPaused && d.position === 0))) { mus.on = false; mus.held = true; mus.started = false; mus.seeked = false; musicBtn(); }   /* it has played through: it stops here, and the music button starts it again */
+            if (mus.playing && !end) { if (!mus.started) mus.t0 = Date.now(); mus.started = true; if (!mus.seeked) { mus.seeked = true; if (WR.at) try { c.seek(WR.at); } catch (er) {} } else if (WR.to && d.position >= WR.to * 1000) try { c.seek(WR.at || 0); } catch (er) {} }
+            if (mus.on && mus.started && !mus.held && (end || (d.isPaused && d.position === 0))) {
+              /* stopped at zero within the first seconds: Spotify dropped it while jumping to the start point, so start it again (three tries at most). Later than that, it has played through: it stops, and the music button starts it again */
+              if (!end && Date.now() - (mus.t0 || 0) < 15000 && (mus.tries = (mus.tries || 0) + 1) <= 3) again();
+              else { mus.on = false; mus.held = true; mus.started = false; mus.seeked = false; mus.auto = false; musicBtn(); }
+            }
           });
           /* if the updates stop coming while the song should be playing, it has stopped: start it again */
-          var dog = setInterval(function () { if (!ov.isConnected) { clearInterval(dog); return; } if (mus.on && mus.started && !mus.held && Date.now() - (mus.last || 0) > 4000) again(); }, 1500);
+          var dog = setInterval(function () { if (!ov.isConnected) { clearInterval(dog); return; } if (mus.on && mus.started && !mus.held && Date.now() - (mus.last || 0) > 4000 && Date.now() - (mus.t0 || 0) < 15000) again(); }, 1500);
         });
       };
       if (window.SpotifyIframeApi) boot(window.SpotifyIframeApi);
@@ -3504,7 +3509,7 @@
       try { mus.ctl.play(); } catch (e) {}
       setTimeout(function () { if (mus.on && !mus.playing && ov.isConnected) spotShow(true); }, 7000);
     }
-    function musicStart() { if (!WR.spotify || mus.on) return; mus.on = true; mus.held = false; play(); }   /* opening the box is the tap the browser needs; if it still refuses, play() shows the player after a few seconds */
+    function musicStart() { if (!WR.spotify || mus.on) return; mus.auto = true; if (mus.ctl) try { mus.ctl.play(); } catch (e) {} }   /* an attempt only: many browsers refuse sound that starts by itself, and then the music button starts it with one tap */
     function musicBtn() { var b = ov.querySelector(".wr-mus"); if (b) { b.setAttribute("aria-pressed", String(mus.on)); b.setAttribute("aria-label", mus.on ? "Pause the song" : "Play the song"); b.classList.toggle("ask", !mus.started && !mus.on); } }
     function close() { try { if (mus.ctl) mus.ctl.pause(); } catch (e) {} if (cg) { cg.destroy(); cg = null; } ov.remove(); document.body.classList.remove("noscroll"); document.removeEventListener("keydown", key); }
     function key(e) { if (e.key === "Escape") close(); if (stage === "slides") { if (e.key === "ArrowRight") { if (cg) cg.next(); else go(cur + 1); } if (e.key === "ArrowLeft") { if (cg) cg.prev(); else go(cur - 1); } } if (stage === "gift" && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); if (typeof burst === "function") burst(); } }
@@ -3623,7 +3628,7 @@
       [].slice.call(ov.children).forEach(function (el) { if (el !== keep) el.remove(); });   /* the song's player stays where it is: taking it out and putting it back would reload it */
       ov.insertAdjacentHTML("afterbegin", '<div class="wr-st wr-cgst dark"><div class="wr-bars"></div><div class="wr-top"><span>Sina Wrapped</span><span class="wr-tbtn">' + (WR.spotify ? '<button type="button" class="wr-mus ask" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path class="off" d="M3 3l18 18"/></svg></button>' : "") + '<button type="button" class="wr-x2" aria-label="Close">×</button></span></div><div class="wr-cg"><div class="wr-cg-ui"></div></div></div>');
       ov.querySelector(".wr-x2").onclick = close;
-      var mb = ov.querySelector(".wr-mus"); if (mb) { musicBtn(); mb.onclick = function () { mus.on = !mus.on; mus.held = !mus.on; musicBtn(); if (!mus.ctl) { if (mus.on) setTimeout(function () { if (mus.on && !mus.playing) spotShow(true); }, 3000); return; } if (mus.on) { if (mus.started) mus.ctl.resume(); else play(); } else { mus.ctl.pause(); spotShow(false); } }; }
+      var mb = ov.querySelector(".wr-mus"); if (mb) { musicBtn(); mb.onclick = function () { mus.on = !(mus.on && mus.playing); mus.held = !mus.on; mus.auto = false; musicBtn(); if (!mus.ctl) { if (mus.on) setTimeout(function () { if (mus.on && !mus.playing) spotShow(true); }, 3000); return; } if (mus.on) { if (mus.started) { try { mus.ctl.resume(); } catch (e) {} setTimeout(function () { if (mus.on && !mus.playing && ov.isConnected) play(); }, 1200); } else play(); } else { mus.ctl.pause(); spotShow(false); } }; }
       var st = ov.querySelector(".wr-st"), box = ov.querySelector(".wr-cg"), ui = ov.querySelector(".wr-cg-ui"), bars = ov.querySelector(".wr-bars"), again = false;
       var top = Math.round(ov.querySelector(".wr-top").getBoundingClientRect().bottom - box.getBoundingClientRect().top + 4);
       st.style.setProperty("--cgtop", top + "px");

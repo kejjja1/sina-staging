@@ -3020,3 +3020,9 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 @media (prefers-reduced-motion: reduce) { .wr-art svg.pic, .wr-art svg.pic * { animation: none !important; opacity: 1; } }
 .wr-art svg.pic { stroke: #1a2238; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .wr-art svg.pic path, .wr-art svg.pic ellipse { stroke-dasharray: none; stroke-dashoffset: 0; animation: none; vector-effect: none; }
+/* on the green and navy backgrounds the heart is white line art; colour only on the light ones */
+.wr-art svg.pic path, .wr-art svg.pic ellipse { transition: fill .35s ease, stroke .35s ease; }
+.wr-st.qs.t3 .wr-art svg.pic, .wr-st.qs.t4 .wr-art svg.pic { stroke: #fff; }
+.wr-st.qs.t3 .wr-art svg.pic path:not([fill="none"]), .wr-st.qs.t3 .wr-art svg.pic ellipse { fill: var(--accent); }
+.wr-st.qs.t4 .wr-art svg.pic path:not([fill="none"]), .wr-st.qs.t4 .wr-art svg.pic ellipse { fill: #14243b; }
+.wr-st.qs.t4 .wr-art svg.pic { stroke: #f4efe4; }

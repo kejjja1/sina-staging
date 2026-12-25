@@ -2936,21 +2936,11 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 @media (prefers-reduced-motion: reduce) { .wr-art svg.iv * { animation: none !important; } }
 /* Wrapped, eighth pass */
 .wr-fx { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-/* heart: a two-step squeeze, blood flushing through it, a ring leaving it and a glow behind it */
+/* heart: a two-step squeeze with blood flushing through it */
 .wr-st.t1 { --bt: 1.25s; } .wr-st.t2 { --bt: .9s; } .wr-st.t3 { --bt: .66s; } .wr-st.t4 { --bt: .5s; }
 .wr-st.qs:not(.t0) .thin.beat .ig { transform-origin: 52% 58%; animation: wr-pump var(--bt) cubic-bezier(.4, 0, .3, 1) infinite !important; }
 @keyframes wr-pump { 0% { transform: scale(1); } 9% { transform: scale(.95, .97); } 15% { transform: scale(1.02); } 24% { transform: scale(.86, .9) rotate(-2deg); } 36% { transform: scale(1.07, 1.05) rotate(.6deg); } 50%, 100% { transform: scale(1); } }
-.art-heart svg.thin.beat .ig path { fill: currentColor; fill-opacity: .04; }
-.wr-st.qs:not(.t0) .thin.beat .ig path { animation: wr-drawpx 2.2s cubic-bezier(.6, 0, .3, 1) forwards, wr-flush var(--bt) ease-in-out infinite; }
 @keyframes wr-flush { 0%, 100% { fill-opacity: .05; } 24% { fill-opacity: .42; } 50% { fill-opacity: .1; } }
-.art-heart svg.thin.beat .ring { fill: none; stroke: currentColor; stroke-dasharray: none !important; stroke-dashoffset: 0 !important; transform-box: fill-box; transform-origin: center; opacity: 0; animation: none !important; }
-.wr-st.qs:not(.t0) .thin.beat .ring { animation: wr-ring var(--bt) cubic-bezier(.2, .7, .3, 1) infinite !important; }
-.wr-st.qs:not(.t0) .thin.beat .ring.r2 { animation-delay: calc(var(--bt) * .1) !important; }
-@keyframes wr-ring { 0%, 22% { opacity: 0; transform: scale(.9); } 26% { opacity: .55; transform: scale(1); } 75%, 100% { opacity: 0; transform: scale(1.9); } }
-.wr-glow { position: absolute; right: -20%; top: 4%; width: 90%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(closest-side, color-mix(in srgb, var(--signal, #c8372d) 30%, transparent), transparent); opacity: 0; }
-.wr-st.qs:not(.t0) .wr-glow { animation: wr-glow var(--bt) ease-out infinite; }
-.wr-st.qs.t3 .wr-glow, .wr-st.qs.t4 .wr-glow { background: radial-gradient(closest-side, rgba(255,255,255,.22), transparent); }
-@keyframes wr-glow { 0%, 18% { opacity: .15; transform: scale(.9); } 28% { opacity: .9; transform: scale(1.05); } 100% { opacity: .15; transform: scale(.9); } }
 /* IV: drips at the pace of the days studied, the fluid runs down the line, ripples in the chamber */
 .wr-art svg.iv .ig { transform-box: view-box; transform-origin: 20px 2px; animation: wr-sway 7s ease-in-out 2s infinite; }
 @keyframes wr-sway { 50% { transform: rotate(2deg); } }
@@ -3034,3 +3024,15 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 .art-rain .wr-sl > * { text-shadow: 0 0 2px #faf8f3, 0 0 8px #faf8f3, 0 0 18px #faf8f3, 0 0 30px #faf8f3; }
 .art-rain .wr-art::after { content: ""; position: absolute; left: 50%; top: 50%; width: 120%; height: 46%; transform: translate(-50%, -50%); background: radial-gradient(closest-side, rgba(250,248,243,.92), rgba(250,248,243,.7) 55%, rgba(250,248,243,0)); opacity: 0; animation: wr-up .8s ease 1.6s forwards; }
 .art-rain .wr-art::after { animation-name: wr-halo; } @keyframes wr-halo { to { opacity: 1; } }
+/* the drawn heart: shapes in front are filled with the slide colour so they hide what is behind them */
+.art-heart .wr-art svg.thin.hand { width: 84%; right: -24%; left: auto; top: 13%; --op: 1; color: var(--signal, #c8372d); }
+.wr-st.qs { --hbg: #faf8f3; } .wr-st.qs.t1 { --hbg: #f3efe2; } .wr-st.qs.t2 { --hbg: #e2efe6; } .wr-st.qs.t3 { --hbg: var(--accent); } .wr-st.qs.t4 { --hbg: #14243b; }
+.wr-art svg.hand path { stroke-opacity: .7; }
+.wr-art svg.hand .oc { fill: var(--hbg); transition: fill .35s ease; }
+.wr-art svg.hand .hbf { fill: currentColor; fill-opacity: 0; stroke: none !important; stroke-dasharray: none !important; animation: none !important; }
+.wr-st.qs:not(.t0) .wr-art svg.hand .hbf { animation: wr-flush var(--bt) ease-in-out infinite !important; }
+@keyframes wr-flush { 0%, 100% { fill-opacity: 0; } 24% { fill-opacity: .22; } 50% { fill-opacity: .04; } }
+.wr-st.qs.t0 .wr-art svg.hand { color: var(--mut); }
+.wr-art svg.lab2 .gl.tremor { animation: wr-tremor .2s linear infinite; }
+@keyframes wr-tremor { 25% { transform: translateX(.15px) rotate(.6deg); } 75% { transform: translateX(-.15px) rotate(-.6deg); } }
+.wr-art svg.lab2 .gl:nth-child(2n).rattle { animation-duration: .21s; animation-direction: reverse; }

@@ -3026,3 +3026,10 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 .wr-st.qs.t3 .wr-art svg.pic path:not([fill="none"]), .wr-st.qs.t3 .wr-art svg.pic ellipse { fill: var(--accent); }
 .wr-st.qs.t4 .wr-art svg.pic path:not([fill="none"]), .wr-st.qs.t4 .wr-art svg.pic ellipse { fill: #14243b; }
 .wr-st.qs.t4 .wr-art svg.pic { stroke: #f4efe4; }
+/* the heart in line only: shapes take the slide colour so the ones in front hide the ones behind */
+.wr-st.qs { --hbg: #faf8f3; } .wr-st.qs.t1 { --hbg: #f3efe2; } .wr-st.qs.t2 { --hbg: #e2efe6; } .wr-st.qs.t3 { --hbg: var(--accent); } .wr-st.qs.t4 { --hbg: #14243b; }
+.wr-st.qs .wr-art svg.pic { stroke: var(--fg); }
+.wr-st.qs .wr-art svg.pic path:not([fill="none"]) { fill: var(--hbg); }
+.wr-st.qs .wr-art svg.pic ellipse { fill: color-mix(in srgb, var(--fg) 14%, var(--hbg)); }
+.wr-st.qs.t0 .wr-art svg.pic { filter: none; }
+.wr-st.qs .wr-drop, .wr-st.qs.t4 .wr-drop { background: var(--fg); }

@@ -3635,17 +3635,13 @@
         ui.innerHTML = "";
         if (sc.ui === "rank") {   /* the podium shows the five highest question counts straight away, with no name; a nickname is only shown for someone who chose to add theirs */
           var sig = "", apply = function (list, me) {
-            if (!list) { CD.rankOff = true; return; }
+            if (!list) { if (!CD.rankOff) { CD.rankOff = true; again = true; cg.redraw(); again = false; } return; }
             var rows = list.slice(0, 5).map(function (v, k) { return { name: v.n || (k === me ? "YOU" : "Anonymous"), v: v.q, me: k === me }; }), s2 = JSON.stringify(rows) + me;
-            var named = me >= 0 && !!list[me].n, nb = ui.querySelector(".wr-cg-name"); if (nb) nb.textContent = named ? "Take my name off the podium" : "Put my name on the podium";
             if (s2 === sig) return; sig = s2; CD.top = rows; CD.meRank = me; again = true; cg.redraw(); again = false;
           };
           ui._top = apply;
-          ui.innerHTML = '<button type="button" class="wr-btn ghost wr-cg-name">My name on the podium</button>';
-          ui.querySelector(".wr-cg-name").onclick = function () { ui.innerHTML = '<div class="wr-rank" aria-live="polite"></div>'; ui._rankCb = function () { wrTop(x, apply); }; wrRank(ui, x, true); };
           wrTop(x, apply);
         }
-        if (sc.ui === "share") { ui.innerHTML = '<button type="button" class="wr-btn wr-cg-share" id="wr-share">Share my Wrapped</button>'; var sh = ui.querySelector("#wr-share"); sh.onclick = function () { wrShare(x, sh); }; }
       } });
     }
     function go(n) {

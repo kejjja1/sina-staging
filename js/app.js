@@ -3406,7 +3406,7 @@
   }
 
   /* ---------- Sina Wrapped 2026: each student's year, built from what their own browser saved ---------- */
-  var WR = { end: "2027-01-20", spotify: "22NHkFYbgxB2Zirj29Gbp8", at: 10, to: 40, key: "sina:wr26" };   /* the song plays from second "at" to second "to", over and over */
+  var WR = { end: "2027-01-20", spotify: "22NHkFYbgxB2Zirj29Gbp8", at: 10, to: 0, key: "sina:wr26" };   /* the song starts at second "at" and plays once, as far as Spotify lets it; a "to" above 0 would loop it between the two */
   function wrOn() { return today() <= WR.end; }
   function wrStats() {
     var st = store.get("sina:stats", {}), q = 0, ok = 0, bySub = {}, lecQ = [], covered = 0, totalLecs = 0;
@@ -3487,7 +3487,7 @@
             if (mus.playing && !(d.position > 0)) return;
             var end = d.duration > 0 && d.position >= d.duration - 400;   /* Spotify stops on the last second without saying it paused */
             if (mus.playing && !end) { mus.started = true; if (!mus.seeked) { mus.seeked = true; if (WR.at) try { c.seek(WR.at); } catch (er) {} } else if (WR.to && d.position >= WR.to * 1000) try { c.seek(WR.at || 0); } catch (er) {} }
-            if (mus.on && mus.started && !mus.held && (end || (d.isPaused && d.position === 0))) again();
+            if (mus.on && mus.started && !mus.held && (end || (d.isPaused && d.position === 0))) { mus.on = false; mus.held = true; mus.started = false; mus.seeked = false; musicBtn(); }   /* it has played through: it stops here, and the music button starts it again */
           });
           /* if the updates stop coming while the song should be playing, it has stopped: start it again */
           var dog = setInterval(function () { if (!ov.isConnected) { clearInterval(dog); return; } if (mus.on && mus.started && !mus.held && Date.now() - (mus.last || 0) > 4000) again(); }, 1500);

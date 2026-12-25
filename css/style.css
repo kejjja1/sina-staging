@@ -2912,12 +2912,10 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 .wr-st.has-spot { padding-bottom: calc(108px + env(safe-area-inset-bottom, 0px)); }
 .wr-mus:focus-visible, .wr-x2:focus-visible, .wr-btn:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) { .wr-sl > *, .wr-sl .wr-row, .wr-spot.show { animation: none !important; } }
-/* Wrapped, seventh pass: pills that rain and pile up, a flask that fills and bubbles, a syringe drawing blood, a heart that spurts */
+/* Wrapped, seventh pass: pills that rain and pile up, a heart that spurts */
 .wr-pills { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .92; }
 @keyframes wr-wave { to { transform: translateX(6px); } }
 @keyframes wr-bubble { 0% { opacity: 0; transform: translateY(0) scale(.3); } 15% { opacity: 1; } 80% { opacity: 1; transform: translateY(-8px) scale(1.5); } 100% { opacity: 0; transform: translateY(-9.5px) scale(2.1); } }
-.wr-art svg.draw-bl path { stroke-opacity: .55; }
-.wr-art svg.draw-bl .bw { stroke: none !important; animation: none !important; }
 .art-heart .wr-art svg.thin.tilt { transform: rotate(-17deg); right: -30%; top: 12%; }
 .wr-drop { position: absolute; z-index: 1; margin: -4px 0 0 -4px; background: var(--signal, #c8372d); border-radius: 50% 50% 50% 50% / 62% 62% 38% 38%; opacity: 0; pointer-events: none; animation: wr-drop 1.15s cubic-bezier(.2, .6, .4, 1) forwards; }
 @keyframes wr-drop { 0% { opacity: 0; transform: translate(0, 0) rotate(var(--rot)) scale(.4); } 12% { opacity: .9; } 55% { opacity: .8; transform: translate(var(--dx), var(--dy)) rotate(var(--rot)) scale(1); } 100% { opacity: 0; transform: translate(calc(var(--dx) * 1.25), calc(var(--dy) + var(--fall))) rotate(var(--rot)) scale(.5); } }
@@ -2925,7 +2923,7 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 .wr-mus.ask { animation: wr-ask 1.8s ease-in-out 1.2s infinite; }
 @keyframes wr-ask { 0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--fg) 35%, transparent); } 60% { box-shadow: 0 0 0 9px color-mix(in srgb, var(--fg) 0%, transparent); } }
 .wr-mus.ask, .wr-mus[aria-pressed="false"].ask { opacity: 1; }
-@media (prefers-reduced-motion: reduce) { .wr-art svg.draw-bl *, .wr-mus.ask { animation: none !important; } .wr-art svg.draw-bl .plg { transform: translate(2px, -2px); } }
+@media (prefers-reduced-motion: reduce) { .wr-mus.ask { animation: none !important; } }
 /* the days slide: an IV bag that slowly empties, one drop at a time into the drip chamber */
 .art-drip .wr-art { color: #fff; }
 .art-drip .wr-art svg.iv { height: 54%; right: -15%; left: auto; top: 8%; --op: 1; }
@@ -2968,26 +2966,7 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 @keyframes wr-flow { to { stroke-dashoffset: -34; } }
 .wr-art svg.iv .ivtx { fill: #fff; fill-opacity: .55; stroke: none; font-family: var(--serif); font-size: 3px; font-weight: 600; }
 .wr-art svg.iv .ivtx.sm { font-family: var(--sans); font-size: 1.6px; font-weight: 500; }
-/* syringe: into the arm, blood drawn, out again, a drop, a plaster. One 8 second story on repeat */
-.art-syringe .wr-art svg.draw-bl { width: 112%; left: -6%; right: auto; top: 3%; --op: 1; color: var(--mut); overflow: visible; }
-.wr-art svg.draw-bl path { stroke-opacity: .55; }
-.wr-art svg.draw-bl .syr { animation: wr-syr 8s cubic-bezier(.45, 0, .25, 1) 1.2s infinite both; }
-@keyframes wr-syr { 0% { transform: translate(11px, -11px); opacity: 0; } 5% { opacity: 1; } 9% { transform: translate(13px, -13px); } 18%, 52% { transform: translate(0, 0); } 62% { transform: translate(13px, -13px); opacity: 1; } 70%, 100% { transform: translate(16px, -16px); opacity: 0; } }
-.wr-art svg.draw-bl .blood { fill: var(--signal, #c8372d); fill-opacity: .82; stroke: none !important; stroke-dasharray: none !important; animation: wr-bl2 8s linear 1.2s infinite both !important; }
-@keyframes wr-bl2 { 0%, 90% { opacity: 1; } 96%, 100% { opacity: 0; } }
-.wr-art svg.draw-bl .plg { transform: translate(-2px, 2px); animation: wr-plg2 8s cubic-bezier(.45, 0, .25, 1) 1.2s infinite both; }
-@keyframes wr-plg2 { 0%, 20% { transform: translate(-2px, 2px); } 52%, 94% { transform: translate(2px, -2px); } 100% { transform: translate(-2px, 2px); } }
-.wr-art svg.draw-bl .arm { fill: color-mix(in srgb, var(--fg) 5%, #faf8f3); stroke: none !important; stroke-dasharray: none !important; animation: none !important; }
-.wr-art svg.draw-bl .vein { stroke: #3f7fd1; stroke-opacity: .4; animation: wr-drawpx 2.2s cubic-bezier(.6, 0, .3, 1) forwards, wr-vein 8s ease-in-out 1.2s infinite !important; }
-@keyframes wr-vein { 0%, 16% { stroke-opacity: .3; } 30%, 50% { stroke-opacity: .6; } 64%, 100% { stroke-opacity: .3; } }
-.wr-art svg.draw-bl .bead { fill: var(--signal, #c8372d); stroke: none; transform-box: fill-box; transform-origin: 50% 100%; opacity: 0; animation: wr-bead 8s cubic-bezier(.3, 1.4, .5, 1) 1.2s infinite both; }
-@keyframes wr-bead { 0%, 60% { opacity: 0; transform: scale(0); } 66%, 74% { opacity: 1; transform: scale(1); } 76%, 100% { opacity: 0; transform: scale(.6); } }
-.wr-art svg.draw-bl .plas rect { fill: #f1e3cf; stroke: var(--mut); stroke-opacity: .55; stroke-width: 1.2px !important; stroke-dasharray: none !important; animation: none !important; }
-.wr-art svg.draw-bl .plas rect.pad { fill: #fbf6ee; }
-.wr-art svg.draw-bl .plas { opacity: 0; animation: wr-plas 8s cubic-bezier(.2, .9, .3, 1.2) 1.2s infinite both; }
-@keyframes wr-plas { 0%, 72% { opacity: 0; transform: translateY(-14px) rotate(-12deg); } 76% { opacity: 1; transform: translateY(1px) rotate(0); } 79% { transform: translateY(0) scale(1.04, .94); } 82%, 92% { opacity: 1; transform: none; } 98%, 100% { opacity: 0; transform: none; } }
-.wr-art svg.draw-bl .plas { transform-box: view-box; transform-origin: 46px 45.6px; }
-@media (prefers-reduced-motion: reduce) { .wr-art svg.draw-bl .syr { transform: none; opacity: 1; } .wr-art svg.draw-bl .bead, .wr-art svg.draw-bl .plas { opacity: 0; } .wr-art svg.iv .ig, .wr-art svg.iv * { animation: none !important; } }
+@media (prefers-reduced-motion: reduce) { .wr-art svg.iv .ig, .wr-art svg.iv * { animation: none !important; } }
 /* long subject names in the Wrapped boxes break at syllables, not in the middle of a letter run */
 .wr-tbl .wr-row b { overflow-wrap: break-word; hyphens: auto; font-size: clamp(1.15rem, 5.4vw, 1.55rem); }
 /* the lab: glassware filling, bubbling, two pieces rattling while the fog rolls in */
@@ -3010,3 +2989,48 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 .wr-art svg.iv.hung .ig { animation: wr-swingin 2.8s cubic-bezier(.3, 0, .2, 1) both, wr-sway 7s ease-in-out 2.8s infinite; }
 @keyframes wr-swingin { 0% { transform: rotate(14deg); } 22% { transform: rotate(-9deg); } 44% { transform: rotate(5deg); } 66% { transform: rotate(-2.5deg); } 84% { transform: rotate(1deg); } 100% { transform: rotate(0); } }
 @media (prefers-reduced-motion: reduce) { .wr-art svg.lab2 .liq { transform: translateY(var(--lv)); animation: none; } .wr-art svg.lab2 * { animation: none !important; } }
+/* lab: corks shake with their flasks and jump; the screen shakes; the two flasks blow */
+.wr-art svg.lab2 .cap path { fill: #c9a27a; fill-opacity: .7; }
+.wr-art svg.lab2 .cap { transform-box: fill-box; transform-origin: 50% 100%; }
+.wr-art svg.lab2 .gl.rattle .cap { animation: wr-capjig .22s linear infinite; }
+.wr-art svg.lab2 .gl.rattle2 .cap { animation: wr-cappop .14s linear infinite; }
+@keyframes wr-capjig { 50% { transform: translateY(-.5px) rotate(4deg); } }
+@keyframes wr-cappop { 0% { transform: translateY(0); } 40% { transform: translateY(-1.6px) rotate(-8deg); } 70% { transform: translateY(-.4px) rotate(6deg); } }
+.wr-art svg.lab2 .gl.gone { opacity: 0; transition: opacity .06s; }
+.wr-art svg.lab2 .gl:not(.gone) { transition: opacity .8s .2s; }
+.wr-st.quake { animation: wr-quake .12s linear infinite; }
+.wr-st.quake2 { animation: wr-quake2 .08s linear infinite; }
+@keyframes wr-quake { 25% { transform: translate(1.5px, -1px); } 50% { transform: translate(-1px, 1.5px); } 75% { transform: translate(-1.5px, -.5px); } }
+@keyframes wr-quake2 { 25% { transform: translate(6px, -4px) rotate(.4deg); } 50% { transform: translate(-5px, 5px); } 75% { transform: translate(-6px, -3px) rotate(-.4deg); } }
+/* centrifuge: spins up and down, the tubes come out separated */
+.art-spin .wr-art svg.cfg { width: 96%; left: 3%; bottom: 1%; top: auto; --op: 1; color: var(--mut); }
+.wr-art svg.cfg path, .wr-art svg.cfg rect { stroke-opacity: .55; }
+.wr-art svg.cfg .bowl { stroke-opacity: .3; }
+.wr-art svg.cfg .rot { transform-box: view-box; transform-origin: 36px 36px; animation: wr-spin 9s linear 1.4s infinite; }
+@keyframes wr-spin { 0%, 10% { transform: rotate(0); } 16% { transform: rotate(120deg); } 22% { transform: rotate(520deg); } 30% { transform: rotate(1500deg); } 38% { transform: rotate(2700deg); } 45% { transform: rotate(3420deg); } 50%, 100% { transform: rotate(3600deg); } }
+.wr-art svg.cfg .blur { fill: none; stroke: #9e1b1b; stroke-width: 26px !important; vector-effect: none !important; stroke-dasharray: none !important; stroke-opacity: .5; opacity: 0; animation: wr-blur 9s linear 1.4s infinite !important; }
+.wr-art svg.cfg .blur { stroke-width: 12 !important; }
+@keyframes wr-blur { 0%, 20% { opacity: 0; } 28%, 40% { opacity: .55; } 48%, 100% { opacity: 0; } }
+.wr-art svg.cfg .rc, .wr-art svg.cfg .bf, .wr-art svg.cfg .pl { stroke: none !important; stroke-dasharray: none !important; fill: #9e1b1b; fill-opacity: .8; animation: none !important; }
+.wr-art svg.cfg .bf { animation: wr-sepbf 9s linear 1.4s infinite !important; }
+.wr-art svg.cfg .pl { animation: wr-seppl 9s linear 1.4s infinite !important; }
+@keyframes wr-seppl { 0%, 32% { fill: #9e1b1b; } 38%, 92% { fill: #e9c25a; } 99%, 100% { fill: #9e1b1b; } }
+@keyframes wr-sepbf { 0%, 32% { fill: #9e1b1b; } 38%, 92% { fill: #f4efe4; } 99%, 100% { fill: #9e1b1b; } }
+.wr-art svg.cfg .led { fill: #6fae7f; stroke: none !important; opacity: .15; animation: wr-led 9s linear 1.4s infinite !important; }
+@keyframes wr-led { 0%, 10% { opacity: .15; } 12%, 48% { opacity: 1; } 50%, 100% { opacity: .15; } }
+.wr-art svg.cfg .big { opacity: 0; animation: wr-big 9s cubic-bezier(.2, .8, .3, 1) 1.4s infinite; }
+@keyframes wr-big { 0%, 52% { opacity: 0; transform: translateY(8px); } 58%, 92% { opacity: 1; transform: none; } 98%, 100% { opacity: 0; transform: none; } }
+.wr-art svg.cfg .brc, .wr-art svg.cfg .bbf, .wr-art svg.cfg .bpl { stroke: none !important; stroke-dasharray: none !important; animation: none !important; }
+.wr-art svg.cfg .brc { fill: #9e1b1b; fill-opacity: .8; } .wr-art svg.cfg .bbf { fill: #f4efe4; } .wr-art svg.cfg .bpl { fill: #e9c25a; fill-opacity: .8; }
+.wr-art svg.cfg .bcap { fill: #7b5cc4; fill-opacity: .7; }
+.wr-art svg.cfg text { fill: var(--mut); stroke: none; font-family: var(--sans); font-size: 3.6px; font-weight: 600; }
+.wr-art svg.cfg .lbl { opacity: 0; animation: wr-lbl 9s ease-out 1.4s infinite; }
+.wr-art svg.cfg .lbl.l2 { animation-name: wr-lbl2; } .wr-art svg.cfg .lbl.l3 { animation-name: wr-lbl3; }
+@keyframes wr-lbl { 0%, 60% { opacity: 0; transform: translateX(-3px); } 64%, 92% { opacity: 1; transform: none; } 98%, 100% { opacity: 0; } }
+@keyframes wr-lbl2 { 0%, 64% { opacity: 0; transform: translateX(-3px); } 68%, 92% { opacity: 1; transform: none; } 98%, 100% { opacity: 0; } }
+@keyframes wr-lbl3 { 0%, 68% { opacity: 0; transform: translateX(-3px); } 72%, 92% { opacity: 1; transform: none; } 98%, 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .wr-art svg.cfg * { animation: none !important; } .wr-art svg.cfg .pl { fill: #e9c25a; } .wr-art svg.cfg .bf { fill: #f4efe4; } .wr-art svg.cfg .big, .wr-art svg.cfg .lbl { opacity: 1; } .wr-art svg.cfg .blur { opacity: 0; } }
+/* the visitors slide under a full screen of pills: the words keep a soft halo so they stay readable */
+.art-rain .wr-sl > * { text-shadow: 0 0 2px #faf8f3, 0 0 8px #faf8f3, 0 0 18px #faf8f3, 0 0 30px #faf8f3; }
+.art-rain .wr-art::after { content: ""; position: absolute; left: 50%; top: 50%; width: 120%; height: 46%; transform: translate(-50%, -50%); background: radial-gradient(closest-side, rgba(250,248,243,.92), rgba(250,248,243,.7) 55%, rgba(250,248,243,0)); opacity: 0; animation: wr-up .8s ease 1.6s forwards; }
+.art-rain .wr-art::after { animation-name: wr-halo; } @keyframes wr-halo { to { opacity: 1; } }

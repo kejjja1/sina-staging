@@ -3007,8 +3007,8 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 .wr-st.qs .wr-drop, .wr-st.qs.t4 .wr-drop { background: var(--fg); }
 /* the heart in a gloved hand. Each beat is a squeeze: the fingers and thumb close, the heart is pressed narrower and
    pushed up, the big vessels swell and blood leaves through them. Each milestone squeezes faster and harder */
-.art-heart .wr-art svg.pic { position: absolute; width: 82%; left: 16%; top: 9%; overflow: visible; opacity: 0; animation: wr-picin .9s cubic-bezier(.2, .8, .3, 1) .2s forwards; }
-@keyframes wr-picin { from { opacity: 0; transform: translateX(30px); } to { opacity: 1; transform: none; } }
+.art-heart .wr-art svg.pic { position: absolute; width: 74%; left: 18%; top: 6%; overflow: visible; opacity: 0; animation: wr-picin .9s cubic-bezier(.2, .8, .3, 1) .2s forwards; }
+@keyframes wr-picin { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
 .wr-art svg.pic path, .wr-art svg.pic ellipse { fill: none; stroke: var(--fg); stroke-width: 2px; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: none; stroke-dashoffset: 0; animation: none; vector-effect: none; transition: fill .35s ease, stroke .35s ease; }
 .wr-art svg.pic .oc { fill: var(--hbg); }
 .wr-art svg.pic .op { fill: color-mix(in srgb, var(--fg) 14%, var(--hbg)); }
@@ -3022,10 +3022,10 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 .wr-st.qs:not(.t0) .wr-art svg.pic .ves { animation: wr-swell var(--bt) ease-out infinite; }
 .wr-st.qs:not(.t0) .wr-art svg.pic .fingers { animation: wr-fing var(--bt) cubic-bezier(.5, 0, .3, 1) infinite; }
 .wr-st.qs:not(.t0) .wr-art svg.pic .thumb { animation: wr-thumb var(--bt) cubic-bezier(.5, 0, .3, 1) infinite; }
-@keyframes wr-sq { 0%, 6% { transform: none; } 22% { transform: translate(calc(var(--sq) * -30px), calc(var(--sq) * -24px)) scale(calc(1 - var(--sq)), calc(1 - var(--sq) * .4)); } 32% { transform: translate(calc(var(--sq) * -34px), calc(var(--sq) * -28px)) scale(calc(1 - var(--sq) * 1.15), calc(1 - var(--sq) * .5)); } 50% { transform: scale(1.01); } 64%, 100% { transform: none; } }
+@keyframes wr-sq { 0%, 6% { transform: none; } 22% { transform: translate(calc(var(--sq) * 10px), calc(var(--sq) * -14px)) scale(calc(1 - var(--sq) * .9), calc(1 + var(--sq) * .12)); } 32% { transform: translate(calc(var(--sq) * 12px), calc(var(--sq) * -16px)) scale(calc(1 - var(--sq) * 1.1), calc(1 + var(--sq) * .15)); } 50% { transform: scale(1.012); } 64%, 100% { transform: none; } }
 @keyframes wr-swell { 0%, 18% { transform: none; } 32% { transform: scale(calc(1 + var(--sq) * .35)); } 54%, 100% { transform: none; } }
-@keyframes wr-fing { 0%, 6% { transform: none; } 22% { transform: translateX(calc(var(--sq) * -80px)); } 32% { transform: translate(calc(var(--sq) * -95px), calc(var(--sq) * -10px)); } 56%, 100% { transform: none; } }
-@keyframes wr-thumb { 0%, 6% { transform: none; } 24% { transform: translate(calc(var(--sq) * -50px), calc(var(--sq) * 36px)); } 34% { transform: translate(calc(var(--sq) * -56px), calc(var(--sq) * 42px)); } 58%, 100% { transform: none; } }
-.wr-st.qs.t4 .wr-art svg.pic .hand { animation: wr-strain var(--bt) linear infinite; }
+@keyframes wr-fing { 0%, 6% { transform: none; } 22% { transform: translateX(calc(var(--sq) * 70px)); } 32% { transform: translate(calc(var(--sq) * 82px), calc(var(--sq) * -6px)); } 56%, 100% { transform: none; } }
+@keyframes wr-thumb { 0%, 6% { transform: none; } 24% { transform: translate(calc(var(--sq) * -60px), calc(var(--sq) * 8px)); } 34% { transform: translate(calc(var(--sq) * -72px), calc(var(--sq) * 10px)); } 58%, 100% { transform: none; } }
+.wr-st.qs.t4 .wr-art svg.pic .hand-b, .wr-st.qs.t4 .wr-art svg.pic .thumb { animation-composition: add; }
 @keyframes wr-strain { 20%, 34% { transform: translate(.6px, -.4px); } 24%, 30% { transform: translate(-.6px, .5px); } 0%, 18%, 40%, 100% { transform: none; } }
 @media (prefers-reduced-motion: reduce) { .wr-art svg.pic, .wr-art svg.pic * { animation: none !important; opacity: 1; } }

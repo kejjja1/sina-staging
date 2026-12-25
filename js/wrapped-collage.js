@@ -270,7 +270,7 @@ var SC = [
   draw: function (S, t) { var CR = ["octo", "boxface", "kingcrab", "lips", "octo2"], PX = [.5, .32, .68, .14, .86], PH = [.2, .155, .125, .095, .07], CH = [.105, .09, .095, .068, .07], T0 = .7, GAP = .85, base = H * .61, pw = W * .168, i; S.sh = 0;
     putChip("TOP 5 OF 2026", "crm", 32, W * .5, H * .075, .02, t, .2);
     function t0(i) { return T0 + (4 - i) * GAP + (i === 0 ? .7 : 0); } var TF = t0(0) + 1.5;
-    if (!S.rows.length) putChip(D.top ? "Nobody has joined yet. Be the first." : "The ranking is loading.", "typ", 13, W * .5, H * .4, -.02, t, .8);
+    if (!S.rows.length) putChip(D.top ? "No one on the board yet." : D.rankOff ? "The ranking is not available right now." : "The ranking is loading.", "typ", 13, W * .5, H * .4, -.02, t, .8);
     for (i = 4; i >= 0; i--) { if (!S.rows[i]) continue; var a = t - t0(i); if (a < 0) continue; var r = S.rows[i], x = W * PX[i], h = H * PH[i], up = 1 - Math.pow(1 - clamp(a / .4, 0, 1), 3), top = base - h * up, bb = boil("pl" + i, .9), im = IM.bgnews;
       /* the plinth: a block of newsprint pushed up from below, with its number in block type */
       c.save(); c.translate(x + bb[0], bb[1]); c.rotate(bb[2] * .5 + (i % 2 ? .012 : -.012)); c.shadowColor = "rgba(0,0,0,.4)"; c.shadowBlur = 9; c.shadowOffsetY = 5; c.fillStyle = "#fbf7ee"; c.fillRect(-pw / 2 - 3, top - 3, pw + 6, base - top + 6); c.shadowColor = "transparent"; c.fillStyle = i === 0 ? YEL : CREAM; c.fillRect(-pw / 2, top, pw, base - top);

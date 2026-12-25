@@ -3481,7 +3481,7 @@
       var h = document.createElement("div"); h.className = "wr-spot"; h.innerHTML = '<div id="wr-spot-el"></div>'; ov.appendChild(h);
       var boot = function (API) {
         API.createController(document.getElementById("wr-spot-el"), { uri: "spotify:track:" + WR.spotify, width: "100%", height: 80 }, function (c) {
-          mus.ctl = c;
+          mus.ctl = c; if (mus.on && !mus.started) play();   /* the box was opened before the player was ready */
           c.addListener("playback_update", function (e) {
             var d = (e && e.data) || {}; mus.last = Date.now(); mus.playing = !d.isPaused; if (mus.playing) spotShow(false);
             if (mus.playing && !(d.position > 0)) return;
@@ -3504,7 +3504,7 @@
       try { mus.ctl.play(); } catch (e) {}
       setTimeout(function () { if (mus.on && !mus.playing && ov.isConnected) spotShow(true); }, 7000);
     }
-    function musicStart() {}
+    function musicStart() { if (!WR.spotify || mus.on) return; mus.on = true; mus.held = false; play(); }   /* opening the box is the tap the browser needs; if it still refuses, play() shows the player after a few seconds */
     function musicBtn() { var b = ov.querySelector(".wr-mus"); if (b) { b.setAttribute("aria-pressed", String(mus.on)); b.setAttribute("aria-label", mus.on ? "Pause the song" : "Play the song"); b.classList.toggle("ask", !mus.started && !mus.on); } }
     function close() { try { if (mus.ctl) mus.ctl.pause(); } catch (e) {} if (cg) { cg.destroy(); cg = null; } ov.remove(); document.body.classList.remove("noscroll"); document.removeEventListener("keydown", key); }
     function key(e) { if (e.key === "Escape") close(); if (stage === "slides") { if (e.key === "ArrowRight") { if (cg) cg.next(); else go(cur + 1); } if (e.key === "ArrowLeft") { if (cg) cg.prev(); else go(cur - 1); } } if (stage === "gift" && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); if (typeof burst === "function") burst(); } }
@@ -3620,8 +3620,8 @@
       if (fp.length === 3) since = Math.max(0, Math.round((new Date(now.getFullYear(), now.getMonth(), now.getDate()) - new Date(+fp[0], fp[1] - 1, +fp[2])) / 864e5));
       CD = { name: x.nick || "doctor", visits: visits || 0, since: since, ty: now.getFullYear(), tm: now.getMonth(), td: now.getDate(), q: x.q, acc: x.acc, days: x.days,
         pct: peers && peers.n >= 8 ? peers.pct : null, cards: x.cards, clin: x.clin, cases: x.cases, saved: x.saved, most: x.most ? x.most.name : "", top: null, meRank: -1 };
-      ov.innerHTML = '<div class="wr-st wr-cgst dark"><div class="wr-bars"></div><div class="wr-top"><span>Sina Wrapped</span><span class="wr-tbtn">' + (WR.spotify ? '<button type="button" class="wr-mus ask" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path class="off" d="M3 3l18 18"/></svg></button>' : "") + '<button type="button" class="wr-x2" aria-label="Close">×</button></span></div><div class="wr-cg"><div class="wr-cg-ui"></div></div></div>';
-      if (keep) ov.appendChild(keep);
+      [].slice.call(ov.children).forEach(function (el) { if (el !== keep) el.remove(); });   /* the song's player stays where it is: taking it out and putting it back would reload it */
+      ov.insertAdjacentHTML("afterbegin", '<div class="wr-st wr-cgst dark"><div class="wr-bars"></div><div class="wr-top"><span>Sina Wrapped</span><span class="wr-tbtn">' + (WR.spotify ? '<button type="button" class="wr-mus ask" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path class="off" d="M3 3l18 18"/></svg></button>' : "") + '<button type="button" class="wr-x2" aria-label="Close">×</button></span></div><div class="wr-cg"><div class="wr-cg-ui"></div></div></div>');
       ov.querySelector(".wr-x2").onclick = close;
       var mb = ov.querySelector(".wr-mus"); if (mb) { musicBtn(); mb.onclick = function () { mus.on = !mus.on; mus.held = !mus.on; musicBtn(); if (!mus.ctl) { if (mus.on) setTimeout(function () { if (mus.on && !mus.playing) spotShow(true); }, 3000); return; } if (mus.on) { if (mus.started) mus.ctl.resume(); else play(); } else { mus.ctl.pause(); spotShow(false); } }; }
       var st = ov.querySelector(".wr-st"), box = ov.querySelector(".wr-cg"), ui = ov.querySelector(".wr-cg-ui"), bars = ov.querySelector(".wr-bars"), again = false;
@@ -3633,10 +3633,17 @@
         [].forEach.call(bars.children, function (b, k) { b.className = k < i ? "done" : k === i ? "on" : ""; });
         if (again) return;   /* the same slide starting over with the ranking that just arrived */
         ui.innerHTML = "";
-        if (sc.ui === "rank") {   /* the podium is drawn from the ranking; joining and leaving it stay real buttons */
-          ui.innerHTML = '<div class="wr-rank" aria-live="polite"></div>';
-          ui._rankCb = function (list, me) { CD.top = list.slice(0, 5).map(function (v, k) { return { name: v.n, v: v.q, me: k === me }; }); CD.meRank = me; again = true; cg.redraw(); again = false; };
-          wrRank(ui, x, true);
+        if (sc.ui === "rank") {   /* the podium shows the five highest question counts straight away, with no name; a nickname is only shown for someone who chose to add theirs */
+          var sig = "", apply = function (list, me) {
+            if (!list) { CD.rankOff = true; return; }
+            var rows = list.slice(0, 5).map(function (v, k) { return { name: v.n || (k === me ? "YOU" : "Anonymous"), v: v.q, me: k === me }; }), s2 = JSON.stringify(rows) + me;
+            var named = me >= 0 && !!list[me].n, nb = ui.querySelector(".wr-cg-name"); if (nb) nb.textContent = named ? "Take my nickname off the podium" : "Put my nickname on the podium";
+            if (s2 === sig) return; sig = s2; CD.top = rows; CD.meRank = me; again = true; cg.redraw(); again = false;
+          };
+          ui._top = apply;
+          ui.innerHTML = '<button type="button" class="wr-btn ghost wr-cg-name">Put my nickname on the podium</button>';
+          ui.querySelector(".wr-cg-name").onclick = function () { ui.innerHTML = '<div class="wr-rank" aria-live="polite"></div>'; ui._rankCb = function () { wrTop(x, apply); }; wrRank(ui, x, true); };
+          wrTop(x, apply);
         }
         if (sc.ui === "share") { ui.innerHTML = '<button type="button" class="wr-btn wr-cg-share" id="wr-share">Share my Wrapped</button>'; var sh = ui.querySelector("#wr-share"); sh.onclick = function () { wrShare(x, sh); }; }
       } });
@@ -4022,6 +4029,20 @@
     var t = "My Sina Wrapped 2026: " + wrFmt(x.q) + " questions answered, " + x.days + " days of studying, longest streak " + x.best + " days. Happy 2027! " + location.origin + location.pathname;
     if (navigator.share) { navigator.share({ title: "Sina Wrapped 2026", text: t }).catch(function () {}); return; }
     (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function () { btn.textContent = "Copied, paste it anywhere"; }, function () { btn.textContent = "Could not copy"; });
+  }
+  /* the question counts every student's Wrapped already shares without a name (wr26q), highest first, with the nickname of those who chose to add one (wrapped26) */
+  function wrTop(x, cb) {
+    var yr = store.get("sina:program", "") || "";
+    if (!window.SinaFB || !SinaFB.on()) { cb(null); return; }
+    SinaFB.ready().then(function (c) {
+      return Promise.all([c.db.ref("wr26q").once("value"), c.db.ref("wrapped26").once("value")]).then(function (r) {
+        var all = r[0].val() || {}, nm = r[1].val() || {}, list = [], me = -1;
+        if (!all[c.uid]) all[c.uid] = { q: x.q, y: yr };
+        Object.keys(all).forEach(function (k) { var v = all[k] || {}; if (k !== c.uid && yr && v.y && String(v.y).slice(0, 2) !== yr.slice(0, 2)) return; list.push({ uid: k, q: k === c.uid ? Math.max(+v.q || 0, x.q) : +v.q || 0, n: nm[k] && nm[k].n ? String(nm[k].n) : "" }); });
+        list.sort(function (a, b) { return b.q - a.q; }); list.forEach(function (v, k) { if (v.uid === c.uid) me = k; });
+        cb(list, me);
+      });
+    }).catch(function () { cb(null); });
   }
   /* the promo top 5: only students who chose to join, under a nickname */
   function wrRank(body, x, full) {

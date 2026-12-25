@@ -2914,10 +2914,7 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 @media (prefers-reduced-motion: reduce) { .wr-sl > *, .wr-sl .wr-row, .wr-spot.show { animation: none !important; } }
 /* Wrapped, seventh pass: pills that rain and pile up, a flask that fills and bubbles, a syringe drawing blood, a heart that spurts */
 .wr-pills { position: absolute; inset: 0; width: 100%; height: 100%; opacity: .92; }
-.wr-art svg.lab > .ig > path { stroke-opacity: .42; }
-.wr-art svg.lab .wave { fill: var(--accent); fill-opacity: .2; stroke: none !important; stroke-dasharray: none !important; animation: wr-wave 2.4s linear infinite !important; }
 @keyframes wr-wave { to { transform: translateX(6px); } }
-.wr-art svg.lab .bub { fill: var(--accent); fill-opacity: .18; stroke: var(--accent); stroke-opacity: .5; stroke-width: 1px !important; stroke-dasharray: none !important; transform-box: fill-box; transform-origin: center; opacity: 0; animation: wr-bubble 2.8s cubic-bezier(.4, 0, .6, 1) infinite !important; animation-delay: calc(3.4s + var(--bd)) !important; }
 @keyframes wr-bubble { 0% { opacity: 0; transform: translateY(0) scale(.3); } 15% { opacity: 1; } 80% { opacity: 1; transform: translateY(-8px) scale(1.5); } 100% { opacity: 0; transform: translateY(-9.5px) scale(2.1); } }
 .wr-art svg.draw-bl path { stroke-opacity: .55; }
 .wr-art svg.draw-bl .bw { stroke: none !important; animation: none !important; }
@@ -2928,10 +2925,10 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 .wr-mus.ask { animation: wr-ask 1.8s ease-in-out 1.2s infinite; }
 @keyframes wr-ask { 0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--fg) 35%, transparent); } 60% { box-shadow: 0 0 0 9px color-mix(in srgb, var(--fg) 0%, transparent); } }
 .wr-mus.ask, .wr-mus[aria-pressed="false"].ask { opacity: 1; }
-@media (prefers-reduced-motion: reduce) { .wr-art svg.lab .liq { transform: translateY(9.4px); animation: none; } .wr-art svg.lab *, .wr-art svg.draw-bl *, .wr-mus.ask { animation: none !important; } .wr-art svg.draw-bl .plg { transform: translate(2px, -2px); } }
+@media (prefers-reduced-motion: reduce) { .wr-art svg.draw-bl *, .wr-mus.ask { animation: none !important; } .wr-art svg.draw-bl .plg { transform: translate(2px, -2px); } }
 /* the days slide: an IV bag that slowly empties, one drop at a time into the drip chamber */
 .art-drip .wr-art { color: #fff; }
-.art-drip .wr-art svg.iv { height: 60%; right: -15%; left: auto; top: 8%; --op: 1; }
+.art-drip .wr-art svg.iv { height: 54%; right: -15%; left: auto; top: 8%; --op: 1; }
 .wr-art svg.iv > .ig > path { stroke-opacity: .34; }
 .wr-art svg.iv .ivfl, .wr-art svg.iv .ivpool { fill: #fff; fill-opacity: .12; stroke: none !important; stroke-dasharray: none !important; animation: none; }
 .wr-art svg.iv .ivfl { transform: translateY(0); animation: wr-ivlow 40s linear 1.6s forwards !important; }
@@ -2956,16 +2953,6 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 .wr-st.qs:not(.t0) .wr-glow { animation: wr-glow var(--bt) ease-out infinite; }
 .wr-st.qs.t3 .wr-glow, .wr-st.qs.t4 .wr-glow { background: radial-gradient(closest-side, rgba(255,255,255,.22), transparent); }
 @keyframes wr-glow { 0%, 18% { opacity: .15; transform: scale(.9); } 28% { opacity: .9; transform: scale(1.05); } 100% { opacity: .15; transform: scale(.9); } }
-/* flask: fills higher and higher, rattles, bursts */
-.art-flask .wr-art svg.lab { width: 56%; left: 22%; bottom: 2%; top: auto; --op: 1; }
-.wr-art svg.lab .liq { transform: translateY(23px); animation: wr-rise2 6s cubic-bezier(.55, 0, .85, .45) .9s forwards; }
-@keyframes wr-rise2 { 40% { transform: translateY(13px); } 100% { transform: translateY(2.2px); } }
-.wr-art svg.lab.rattle .ig { animation: wr-rattle .16s linear infinite; }
-.wr-art svg.lab.rattle2 .ig { animation: wr-rattle2 .09s linear infinite; }
-.wr-art svg.lab.rattle .bub { animation-duration: 1.2s !important; }
-@keyframes wr-rattle { 25% { transform: translate(.4px, 0) rotate(1.5deg); } 75% { transform: translate(-.4px, 0) rotate(-1.5deg); } }
-@keyframes wr-rattle2 { 25% { transform: translate(.7px, -.3px) rotate(3deg) scale(1.02); } 75% { transform: translate(-.7px, .2px) rotate(-3deg) scale(1.03, .99); } }
-.wr-art svg.lab.boom { opacity: 0 !important; transform: scale(1.15); transition: opacity .08s, transform .08s; }
 /* IV: drips at the pace of the days studied, the fluid runs down the line, ripples in the chamber */
 .wr-art svg.iv .ig { transform-box: view-box; transform-origin: 20px 2px; animation: wr-sway 7s ease-in-out 2s infinite; }
 @keyframes wr-sway { 50% { transform: rotate(2deg); } }
@@ -3000,6 +2987,26 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 .wr-art svg.draw-bl .plas { opacity: 0; animation: wr-plas 8s cubic-bezier(.2, .9, .3, 1.2) 1.2s infinite both; }
 @keyframes wr-plas { 0%, 72% { opacity: 0; transform: translateY(-14px) rotate(-12deg); } 76% { opacity: 1; transform: translateY(1px) rotate(0); } 79% { transform: translateY(0) scale(1.04, .94); } 82%, 92% { opacity: 1; transform: none; } 98%, 100% { opacity: 0; transform: none; } }
 .wr-art svg.draw-bl .plas { transform-box: view-box; transform-origin: 46px 45.6px; }
-@media (prefers-reduced-motion: reduce) { .wr-art svg.draw-bl .syr { transform: none; opacity: 1; } .wr-art svg.draw-bl .bead, .wr-art svg.draw-bl .plas { opacity: 0; } .wr-art svg.lab .liq { transform: translateY(9px); animation: none; } .wr-art svg.iv .ig, .wr-art svg.iv * { animation: none !important; } }
+@media (prefers-reduced-motion: reduce) { .wr-art svg.draw-bl .syr { transform: none; opacity: 1; } .wr-art svg.draw-bl .bead, .wr-art svg.draw-bl .plas { opacity: 0; } .wr-art svg.iv .ig, .wr-art svg.iv * { animation: none !important; } }
 /* long subject names in the Wrapped boxes break at syllables, not in the middle of a letter run */
 .wr-tbl .wr-row b { overflow-wrap: break-word; hyphens: auto; font-size: clamp(1.15rem, 5.4vw, 1.55rem); }
+/* the lab: glassware filling, bubbling, two pieces rattling while the fog rolls in */
+.art-flask .wr-art svg.lab2 { width: 100%; left: 0; bottom: 1%; top: auto; --op: 1; color: var(--mut); }
+.wr-art svg.lab2 path { stroke-opacity: .55; }
+.wr-art svg.lab2 .bench { stroke-opacity: .3; }
+.wr-art svg.lab2 .liq { transform: translateY(64px); animation: wr-labfill 2.6s cubic-bezier(.2, .8, .3, 1) .9s forwards; }
+@keyframes wr-labfill { to { transform: translateY(var(--lv)); } }
+.wr-art svg.lab2 .wave { fill-opacity: .34; stroke: none !important; stroke-dasharray: none !important; animation: wr-wave2 2.6s linear infinite !important; }
+@keyframes wr-wave2 { to { transform: translateX(-6px); } }
+.wr-art svg.lab2 .bub { fill: currentColor; fill-opacity: .25; stroke: currentColor; stroke-opacity: .7; stroke-width: 1px !important; stroke-dasharray: none !important; transform-box: fill-box; transform-origin: center; opacity: 0; animation: wr-bubble 2.6s cubic-bezier(.4, 0, .6, 1) infinite !important; animation-delay: calc(3s + var(--bd)) !important; }
+.wr-art svg.lab2 .gl { transform-box: fill-box; transform-origin: 50% 100%; }
+.wr-art svg.lab2 .gl.rattle { animation: wr-jig .18s linear infinite; }
+.wr-art svg.lab2 .gl.rattle2 { animation: wr-jig2 .09s linear infinite; }
+.wr-art svg.lab2 .gl.rattle .bub, .wr-art svg.lab2 .gl.rattle2 .bub { animation-duration: 1s !important; }
+@keyframes wr-jig { 25% { transform: translateX(.3px) rotate(1.4deg); } 75% { transform: translateX(-.3px) rotate(-1.4deg); } }
+@keyframes wr-jig2 { 25% { transform: translate(.6px, -.4px) rotate(3deg); } 75% { transform: translate(-.6px, -.2px) rotate(-3deg); } }
+/* IV hanging from the close button: it swings in, then settles into a slow sway */
+.art-drip .wr-art svg.iv.hung { right: auto; }
+.wr-art svg.iv.hung .ig { animation: wr-swingin 2.8s cubic-bezier(.3, 0, .2, 1) both, wr-sway 7s ease-in-out 2.8s infinite; }
+@keyframes wr-swingin { 0% { transform: rotate(14deg); } 22% { transform: rotate(-9deg); } 44% { transform: rotate(5deg); } 66% { transform: rotate(-2.5deg); } 84% { transform: rotate(1deg); } 100% { transform: rotate(0); } }
+@media (prefers-reduced-motion: reduce) { .wr-art svg.lab2 .liq { transform: translateY(var(--lv)); animation: none; } .wr-art svg.lab2 * { animation: none !important; } }

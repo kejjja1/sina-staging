@@ -3624,7 +3624,8 @@
       if (sl.art === "rain") wrPills(art.querySelector(".wr-pills"), reduce, true);
       if (sl.art === "heart" && !reduce) wrSpurt(art);
       if (sl.art === "defib") wrDefib(art.querySelector(".wr-fx"), x.q ? x.acc : 0, reduce);
-      if (sl.art === "flask" && !reduce) wrFlask(art);
+      if (sl.art === "flask" && !reduce) wrLab(art);
+      if (sl.art === "drip") wrHang(art);
       var sh = body.querySelector("#wr-share"); if (sh) sh.onclick = function () { wrShare(x, sh); };
     }
   }
@@ -3771,56 +3772,46 @@
     }
     requestAnimationFrame(frame);
   }
-  /* Your most practised: the flask fills higher and higher, rattles, and bursts; then a fresh one is drawn and it starts over */
-  function wrFlask(art) {
-    var svg = art.querySelector("svg.lab"); if (!svg) return;
-    var cv = document.createElement("canvas"); cv.className = "wr-fx"; art.appendChild(cv);
-    var ctx = cv.getContext("2d"), dpr = Math.min(window.devicePixelRatio || 1, 2), w = cv.clientWidth, h = cv.clientHeight;
+  /* Your most practised: a bench of glassware bubbling away. Then two of them start to rattle and give off vapour
+     until fog fills the whole screen; it clears, and the lab settles again */
+  function wrLab(art) {
+    var svg = art.querySelector("svg.lab2"), cv = art.querySelector(".wr-fx"); if (!svg || !cv) return;
+    var ctx = cv.getContext("2d"), dpr = Math.min(window.devicePixelRatio || 1, 2), w = cv.clientWidth, h = cv.clientHeight, t0 = performance.now(), last = 0;
     cv.width = w * dpr; cv.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    var bits = [], tB = 0, ink = getComputedStyle(art.closest(".wr-st")).getPropertyValue("--mut").trim() || "#5a6178", acc = getComputedStyle(document.documentElement).getPropertyValue("--accent").trim() || "#14753f";
-    function cycle() {
-      if (!svg.isConnected) return;
-      svg.classList.remove("boom", "rattle", "rattle2"); svg.innerHTML = svg.innerHTML;   /* restarts the fill and the drawing */
-      setTimeout(function () { svg.classList.add("rattle"); }, 3600);
-      setTimeout(function () { svg.classList.add("rattle2"); }, 5000);
-      setTimeout(burst, 6200);
-    }
-    function burst() {
-      if (!svg.isConnected) return;
-      var m = svg.getScreenCTM(), box = art.getBoundingClientRect(), c = new DOMPoint(12, 15).matrixTransform(m), sc = m.a;
-      var ox = c.x - box.left, oy = c.y - box.top;
-      svg.classList.add("boom"); tB = performance.now();
-      for (var i = 0; i < 18; i++) { var a = Math.random() * 6.2832, v = 160 + Math.random() * 340; bits.push({ k: "glass", x: ox + Math.cos(a) * sc * 4, y: oy + Math.sin(a) * sc * 4, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 120, r: Math.random() * 6, vr: (Math.random() - 0.5) * 14, l: sc * (1.2 + Math.random() * 2.4), life: 1.6 }); }
-      for (var j = 0; j < 34; j++) { var b = Math.random() * 6.2832, u = 90 + Math.random() * 360; bits.push({ k: "drop", x: ox, y: oy, vx: Math.cos(b) * u, vy: Math.sin(b) * u - 160, s: 2 + Math.random() * 5, life: 1.3 }); }
-      for (var q = 0; q < 9; q++) bits.push({ k: "smoke", x: ox + (Math.random() - 0.5) * sc * 6, y: oy + (Math.random() - 0.5) * sc * 4, vx: (Math.random() - 0.5) * 40, vy: -30 - Math.random() * 40, s: sc * 0.9, life: 1.6 });
-      requestAnimationFrame(frame);
-      setTimeout(cycle, 3000);
-    }
-    var last = 0;
+    var spr = document.createElement("canvas"); spr.width = spr.height = 128; var sx = spr.getContext("2d"), gr = sx.createRadialGradient(64, 64, 0, 64, 64, 64);
+    gr.addColorStop(0, "rgba(196,190,214,1)"); gr.addColorStop(0.5, "rgba(196,190,214,.55)"); gr.addColorStop(1, "rgba(196,190,214,0)"); sx.fillStyle = gr; sx.fillRect(0, 0, 128, 128);
+    var fog = []; for (var i = 0; i < 30; i++) fog.push({ x: Math.random() * w, y: h * (0.15 + Math.random() * 0.9), r: 90 + Math.random() * 150, vx: (Math.random() - 0.5) * 12, vy: -4 - Math.random() * 8, d: Math.random() });
+    var wisps = [], shakers = [].slice.call(svg.querySelectorAll(".shaker"));
+    var mouths = [[44, 22], [70, 26]];
+    function at(pt) { var m = svg.getScreenCTM(), box = art.getBoundingClientRect(), q = new DOMPoint(pt[0], pt[1]).matrixTransform(m); return [q.x - box.left, q.y - box.top]; }
+    var CYCLE = 13;
     function frame(now) {
       if (!cv.isConnected) return;
-      var dt = last ? Math.min(0.05, (now - last) / 1000) : 0.016; last = now; var age = (now - tB) / 1000;
+      var dt = last ? Math.min(0.05, (now - last) / 1000) : 0.016; last = now;
+      var t = ((now - t0) / 1000) % CYCLE;
+      var shake = t > 3.2 && t < 9.2, hard = t > 5 && t < 8.6;
+      shakers.forEach(function (g) { g.classList.toggle("rattle", shake && !hard); g.classList.toggle("rattle2", hard); });
+      /* fog: none, then it rolls in from the two rattling flasks, holds, and clears */
+      var f = t < 4 ? 0 : t < 7.5 ? (t - 4) / 3.5 : t < 9.5 ? 1 : t < 12 ? 1 - (t - 9.5) / 2.5 : 0; f = f * f * (3 - 2 * f);
+      if (shake) mouths.forEach(function (mp) { if (Math.random() < (hard ? 0.7 : 0.3)) { var p = at(mp); wisps.push({ x: p[0] + (Math.random() - 0.5) * 6, y: p[1], r: 6 + Math.random() * 8, vx: (Math.random() - 0.5) * 30, vy: -40 - Math.random() * 50, a: 0.5, life: 2.6 }); } });
       ctx.clearRect(0, 0, w, h);
-      if (age < 0.6) {   /* the flash and the shock ring */
-        var m = svg.getScreenCTM(), box = art.getBoundingClientRect(), c = new DOMPoint(12, 15).matrixTransform(m), ox = c.x - box.left, oy = c.y - box.top;
-        var gr = ctx.createRadialGradient(ox, oy, 0, ox, oy, 40 + age * 300); gr.addColorStop(0, "rgba(255,255,255," + (0.9 * (1 - age / 0.6)).toFixed(2) + ")"); gr.addColorStop(1, "rgba(255,255,255,0)");
-        ctx.fillStyle = gr; ctx.fillRect(0, 0, w, h);
-        ctx.beginPath(); ctx.arc(ox, oy, 20 + age * 420, 0, 6.2832); ctx.strokeStyle = "rgba(90,97,120," + (0.35 * (1 - age / 0.6)).toFixed(2) + ")"; ctx.lineWidth = 2; ctx.stroke();
-      }
-      bits = bits.filter(function (p) {
-        p.life -= dt; if (p.life <= 0) return false;
-        p.x += p.vx * dt; p.y += p.vy * dt;
-        if (p.k === "smoke") { p.s += 18 * dt; ctx.beginPath(); ctx.arc(p.x, p.y, p.s, 0, 6.2832); ctx.fillStyle = "rgba(150,150,150," + (0.07 * p.life / 1.6).toFixed(3) + ")"; ctx.fill(); return true; }
-        p.vy += 900 * dt; p.vx *= 0.99;
-        var al = Math.min(1, p.life * 1.4);
-        if (p.k === "glass") { p.r += p.vr * dt; ctx.save(); ctx.translate(p.x, p.y); ctx.rotate(p.r); ctx.beginPath(); ctx.moveTo(-p.l / 2, 0); ctx.lineTo(p.l / 2, p.l * 0.15); ctx.strokeStyle = ink; ctx.globalAlpha = 0.6 * al; ctx.lineWidth = 1.6; ctx.stroke(); ctx.restore(); }
-        else { ctx.beginPath(); ctx.arc(p.x, p.y, p.s, 0, 6.2832); ctx.fillStyle = acc; ctx.globalAlpha = 0.4 * al; ctx.fill(); ctx.globalAlpha = 1; }
-        return true;
-      });
+      wisps = wisps.filter(function (p) { p.life -= dt; if (p.life <= 0) return false; p.x += p.vx * dt; p.y += p.vy * dt; p.r += 26 * dt; p.vx *= 0.99; ctx.globalAlpha = 0.45 * Math.min(1, p.life / 1.5); ctx.drawImage(spr, p.x - p.r, p.y - p.r, p.r * 2, p.r * 2); return true; });
+      if (f > 0.001) fog.forEach(function (p) { p.x += p.vx * dt; p.y += p.vy * dt; if (p.y < -p.r) p.y = h + p.r; if (p.x < -p.r) p.x = w + p.r; if (p.x > w + p.r) p.x = -p.r; var al = f * (0.5 + 0.35 * Math.sin(now / 1400 + p.d * 6)); ctx.globalAlpha = Math.max(0, al); ctx.drawImage(spr, p.x - p.r, p.y - p.r, p.r * 2, p.r * 2); });
       ctx.globalAlpha = 1;
-      if (bits.length || age < 0.6) requestAnimationFrame(frame); else ctx.clearRect(0, 0, w, h);
+      requestAnimationFrame(frame);
     }
-    cycle();
+    requestAnimationFrame(frame);
+  }
+  /* Days studied: the IV bag hangs from the close button at the top right and swings a little, like it was just hung there */
+  function wrHang(art) {
+    var svg = art.querySelector("svg.iv"), x = art.closest(".wr-st") && art.closest(".wr-st").querySelector(".wr-x2"); if (!svg || !x) return;
+    function place() {
+      var a = art.getBoundingClientRect(), b = x.getBoundingClientRect(), hgt = svg.getBoundingClientRect().height, wd = hgt * 0.4;
+      svg.style.left = (b.left + b.width / 2 - a.left - wd * 0.5) + "px"; svg.style.right = "auto";
+      svg.style.top = (b.bottom - a.top - hgt * 0.02 - 1) + "px";
+    }
+    place(); svg.classList.add("hung");
+    var ro = window.ResizeObserver ? new ResizeObserver(function () { if (!svg.isConnected) ro.disconnect(); else place(); }) : null; if (ro) ro.observe(art);
   }
   /* the trace under the heart: a flat line while the count is low, then beats that come faster tier by tier */
   function wrEcg(ov, tier) {
@@ -3872,10 +3863,24 @@
       '<path d="M20 2v5"/><path d="M13 7h14a5 5 0 0 1 5 5v23a5 5 0 0 1 -5 5h-14a5 5 0 0 1 -5 -5v-23a5 5 0 0 1 5 -5z"/><path d="M11.5 15h4M11.5 20h3M11.5 25h4"/>' +
       '<path d="M18.5 28h9.5a1 1 0 0 1 1 1v5a1 1 0 0 1 -1 1h-9.5a1 1 0 0 1 -1 -1v-5a1 1 0 0 1 1 -1z"/><text class="ivtx" x="19" y="32">Rx</text><text class="ivtx sm" x="19" y="34.2">Sina 2026</text>' +
       '<path d="M18 40v4h4v-4"/><path d="M20 44v8"/><path d="M16.5 52h7v11a3.5 3.5 0 0 1 -7 0z"/><path d="M20 66.5v11q0 6 5 8.5t5 9v6"/><path class="ivflow" d="M20 66.5v11q0 6 5 8.5t5 9v6"/></g></svg>'; }
-    if (k === "flask") return '<svg class="thin lab" viewBox="0 0 24 24" aria-hidden="true"><defs><clipPath id="wr-fclip"><path d="M14 3v7.342a6 6 0 0 1 1.318 10.658h-6.635a6 6 0 0 1 1.317 -10.66v-7.34h4z"/></clipPath></defs><g class="ig">' +
-      '<g clip-path="url(#wr-fclip)"><g class="liq"><path class="wave" d="M-24 0q1.5 -.8 3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0V30H-24z"/></g>' +
-      [[10.2, 0], [12.8, .5], [11.4, 1], [13.6, 1.5], [9.6, 1.9], [12.1, 2.4], [14.2, 2.8], [10.8, 3.3], [13, 3.8]].map(function (b) { return '<circle class="bub" cx="' + b[0] + '" cy="' + (19.6 - (b[1] * 3 % 2)) + '" r=".75" style="--bd:' + b[1] + 's"/>'; }).join("") + "</g>" +
-      '<path d="M14 3v7.342a6 6 0 0 1 1.318 10.658h-6.635a6 6 0 0 1 1.317 -10.66v-7.34h4z"/><path d="M9 3h6"/></g></svg>';
+    if (k === "flask") {   /* a bench of glassware: a rack of test tubes, a round flask, a conical flask, a beaker and a measuring cylinder */
+      var G = [
+        { id: "t1", o: "M6.5 30v24a2.5 2.5 0 0 0 5 0v-24", c: "#c8372d", lv: 42, bx: [6.5, 11.5] },
+        { id: "t2", o: "M14.5 30v24a2.5 2.5 0 0 0 5 0v-24", c: "#3f7fd1", lv: 36, bx: [14.5, 19.5] },
+        { id: "t3", o: "M22.5 30v24a2.5 2.5 0 0 0 5 0v-24", c: "#e0a92c", lv: 46, bx: [22.5, 27.5] },
+        { id: "rf", o: "M41 22v16.5a11 11 0 1 0 6 0V22", c: "var(--accent)", lv: 44, bx: [33, 55], sh: 1 },
+        { id: "ef", o: "M67 26v10L58.2 56.8a2 2 0 0 0 1.8 3.2h20a2 2 0 0 0 1.8 -3.2L73 36V26", c: "#7b5cc4", lv: 46, bx: [58, 82], sh: 1 },
+        { id: "bk", o: "M88 36V58a2 2 0 0 0 2 2h14a2 2 0 0 0 2 -2V36", c: "#e05a73", lv: 47, bx: [88, 106] },
+        { id: "gc", o: "M110 20V60h6V20", c: "#2f9c8f", lv: 34, bx: [110, 116] }];
+      var defs = "", body = "", tops = "";
+      G.forEach(function (g, i) {
+        defs += '<clipPath id="wr-lab-' + g.id + '"><path d="' + g.o + 'z"/></clipPath>';
+        var bub = ""; for (var j = 0; j < 3; j++) { var bx = g.bx[0] + (g.bx[1] - g.bx[0]) * (0.3 + j * 0.2); bub += '<circle class="bub" cx="' + bx.toFixed(1) + '" cy="58" r="' + (g.bx[1] - g.bx[0] > 8 ? 0.9 : 0.6) + '" style="--bd:' + (i * 0.37 + j * 0.9).toFixed(2) + 's"/>'; }
+        body += '<g class="gl' + (g.sh ? " shaker" : "") + '" data-g="' + g.id + '"><g clip-path="url(#wr-lab-' + g.id + ')"><g class="liq" style="--lv:' + g.lv + 'px;fill:' + g.c + '"><path class="wave" d="M0 0q1.5 -.8 3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0V40H0z"/></g><g style="color:' + g.c + '">' + bub + '</g></g><path d="' + g.o + '"/></g>';
+      });
+      tops = '<path d="M4.5 30h9M12.5 30h9M20.5 30h9M40 22h8M66 26h8M87 35l1 1M110 20h6M107 60h12"/><path d="M3 44h27M5 44v16M28 44v16M3 52h27"/><path d="M90 42h3M90 48h4M90 54h3M111.5 28h2M111.5 36h2M111.5 44h2M111.5 52h2"/><path class="bench" d="M-4 60.5H124"/>';
+      return '<svg class="thin lab2" viewBox="0 0 120 64" aria-hidden="true"><defs>' + defs + '</defs><g class="ig">' + body + tops + '</g></svg><canvas class="wr-fx"></canvas>';
+    }
     if (k === "syringe") return '<svg class="thin draw-bl" viewBox="0 0 120 70" aria-hidden="true"><defs><clipPath id="wr-bclip"><rect class="bw" transform="rotate(-45 6 18)" x="' + (WR_STILL() ? -19.1 : -34) + '" y="-12" width="40" height="60">' +
       (WR_STILL() ? "" : '<animateTransform attributeName="transform" type="translate" values="0 0;0 0;14.9 0;14.9 0;0 0" keyTimes="0;.2;.52;.94;1" calcMode="spline" keySplines="0 0 1 1;.45 0 .25 1;0 0 1 1;0 0 1 1" dur="8s" begin="1.2s" repeatCount="indefinite" additive="sum"/>') + '</rect></clipPath></defs>' +
       '<g class="syr"><g transform="translate(46 49.5) scale(2.1) translate(-3 -21)"><path class="blood" clip-path="url(#wr-bclip)" d="M6 14L14.5 5.5L18.5 9.5L10 18H6z"/>' +

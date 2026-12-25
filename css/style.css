@@ -3001,35 +3001,31 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 /* the heart, illustrated. One beat, the way a heart really moves: the atria squeeze first, then the ventricles shorten
    towards the apex (which hardly moves) and twist, pulling the top of the heart down while the atria refill and the
    big arteries swell; then everything untwists and springs back */
-.art-heart .wr-art svg.pic { position: absolute; width: min(50%, 250px); left: 50%; margin-left: max(-25%, -125px); top: 10%; overflow: visible; transform: rotate(-8deg); opacity: 0; animation: wr-picin .9s cubic-bezier(.2, .8, .3, 1) .2s forwards; }
-@keyframes wr-picin { from { opacity: 0; transform: rotate(-8deg) translateY(16px) scale(.94); } to { opacity: 1; transform: rotate(-8deg); } }
-.wr-art svg.pic g { transform-box: view-box; }
-.wr-art svg.pic .ven { transform-origin: 136px 208px; }
-.wr-art svg.pic .atr { transform-origin: 62px 104px; }
-.wr-art svg.pic .art { transform-origin: 120px 96px; }
-.wr-st.qs:not(.t0) .wr-art svg.pic .ven { animation: wr-ven var(--bt) cubic-bezier(.45, 0, .3, 1) infinite; }
-.wr-st.qs:not(.t0) .wr-art svg.pic .top { animation: wr-base var(--bt) cubic-bezier(.45, 0, .3, 1) infinite; }
-.wr-st.qs:not(.t0) .wr-art svg.pic .atr { animation: wr-atr var(--bt) ease-in-out infinite; }
-.wr-st.qs:not(.t0) .wr-art svg.pic .art { animation: wr-swell var(--bt) ease-out infinite; }
-@keyframes wr-ven { 0% { transform: none; } 10% { transform: scale(1.015, 1.025); } 18% { transform: none; } 28% { transform: scale(.93, .9) rotate(-2.5deg); } 40% { transform: scale(.9, .87) rotate(-3deg); } 54% { transform: scale(1, 1.01) rotate(.3deg); } 100% { transform: none; } }
-@keyframes wr-base { 0%, 18% { transform: none; } 28% { transform: translate(-1.6px, 10.8px); } 40% { transform: translate(-2.6px, 14px); } 54% { transform: translate(0, -1px); } 100% { transform: none; } }
-@keyframes wr-atr { 0% { transform: none; } 8% { transform: scale(.92); } 16% { transform: none; } 40% { transform: scale(1.05); } 60%, 100% { transform: none; } }
-@keyframes wr-swell { 0%, 20% { transform: none; } 32% { transform: scale(1.045); } 50%, 100% { transform: none; } }
-.wr-st.qs.t0 .wr-art svg.pic { filter: grayscale(1); }
-.wr-st.qs.t0 .wr-art svg.pic .ig { opacity: .55; }
-@media (prefers-reduced-motion: reduce) { .wr-art svg.pic, .wr-art svg.pic * { animation: none !important; opacity: 1; } }
-.wr-art svg.pic { stroke: #1a2238; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-.wr-art svg.pic path, .wr-art svg.pic ellipse { stroke-dasharray: none; stroke-dashoffset: 0; animation: none; vector-effect: none; }
 /* on the green and navy backgrounds the heart is white line art; colour only on the light ones */
-.wr-art svg.pic path, .wr-art svg.pic ellipse { transition: fill .35s ease, stroke .35s ease; }
-.wr-st.qs.t3 .wr-art svg.pic, .wr-st.qs.t4 .wr-art svg.pic { stroke: #fff; }
-.wr-st.qs.t3 .wr-art svg.pic path:not([fill="none"]), .wr-st.qs.t3 .wr-art svg.pic ellipse { fill: var(--accent); }
-.wr-st.qs.t4 .wr-art svg.pic path:not([fill="none"]), .wr-st.qs.t4 .wr-art svg.pic ellipse { fill: #14243b; }
-.wr-st.qs.t4 .wr-art svg.pic { stroke: #f4efe4; }
 /* the heart in line only: shapes take the slide colour so the ones in front hide the ones behind */
 .wr-st.qs { --hbg: #faf8f3; } .wr-st.qs.t1 { --hbg: #f3efe2; } .wr-st.qs.t2 { --hbg: #e2efe6; } .wr-st.qs.t3 { --hbg: var(--accent); } .wr-st.qs.t4 { --hbg: #14243b; }
-.wr-st.qs .wr-art svg.pic { stroke: var(--fg); }
-.wr-st.qs .wr-art svg.pic path:not([fill="none"]) { fill: var(--hbg); }
-.wr-st.qs .wr-art svg.pic ellipse { fill: color-mix(in srgb, var(--fg) 14%, var(--hbg)); }
-.wr-st.qs.t0 .wr-art svg.pic { filter: none; }
 .wr-st.qs .wr-drop, .wr-st.qs.t4 .wr-drop { background: var(--fg); }
+/* the heart in a gloved hand. Each beat is a squeeze: the fingers and thumb close, the heart is pressed narrower and
+   pushed up, the big vessels swell and blood leaves through them. Each milestone squeezes faster and harder */
+.art-heart .wr-art svg.pic { position: absolute; width: 82%; left: 16%; top: 9%; overflow: visible; opacity: 0; animation: wr-picin .9s cubic-bezier(.2, .8, .3, 1) .2s forwards; }
+@keyframes wr-picin { from { opacity: 0; transform: translateX(30px); } to { opacity: 1; transform: none; } }
+.wr-art svg.pic path, .wr-art svg.pic ellipse { fill: none; stroke: var(--fg); stroke-width: 2px; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: none; stroke-dashoffset: 0; animation: none; vector-effect: none; transition: fill .35s ease, stroke .35s ease; }
+.wr-art svg.pic .oc { fill: var(--hbg); }
+.wr-art svg.pic .op { fill: color-mix(in srgb, var(--fg) 14%, var(--hbg)); }
+.wr-art svg.pic .hatch { stroke-width: 1px; stroke-opacity: .45; }
+.wr-art svg.pic .tbi { stroke: var(--hbg); }
+.wr-st.qs { --hbg: #faf8f3; --sq: 0; } .wr-st.qs.t1 { --hbg: #f3efe2; --sq: .05; } .wr-st.qs.t2 { --hbg: #e2efe6; --sq: .08; } .wr-st.qs.t3 { --hbg: var(--accent); --sq: .12; } .wr-st.qs.t4 { --hbg: #14243b; --sq: .17; }
+.wr-art svg.pic g { transform-box: view-box; }
+.wr-art svg.pic .hrt { transform-origin: 112px 180px; }
+.wr-art svg.pic .ves { transform-origin: 120px 120px; }
+.wr-st.qs:not(.t0) .wr-art svg.pic .hrt { animation: wr-sq var(--bt) cubic-bezier(.5, 0, .3, 1) infinite; }
+.wr-st.qs:not(.t0) .wr-art svg.pic .ves { animation: wr-swell var(--bt) ease-out infinite; }
+.wr-st.qs:not(.t0) .wr-art svg.pic .fingers { animation: wr-fing var(--bt) cubic-bezier(.5, 0, .3, 1) infinite; }
+.wr-st.qs:not(.t0) .wr-art svg.pic .thumb { animation: wr-thumb var(--bt) cubic-bezier(.5, 0, .3, 1) infinite; }
+@keyframes wr-sq { 0%, 6% { transform: none; } 22% { transform: translate(calc(var(--sq) * -30px), calc(var(--sq) * -24px)) scale(calc(1 - var(--sq)), calc(1 - var(--sq) * .4)); } 32% { transform: translate(calc(var(--sq) * -34px), calc(var(--sq) * -28px)) scale(calc(1 - var(--sq) * 1.15), calc(1 - var(--sq) * .5)); } 50% { transform: scale(1.01); } 64%, 100% { transform: none; } }
+@keyframes wr-swell { 0%, 18% { transform: none; } 32% { transform: scale(calc(1 + var(--sq) * .35)); } 54%, 100% { transform: none; } }
+@keyframes wr-fing { 0%, 6% { transform: none; } 22% { transform: translateX(calc(var(--sq) * -80px)); } 32% { transform: translate(calc(var(--sq) * -95px), calc(var(--sq) * -10px)); } 56%, 100% { transform: none; } }
+@keyframes wr-thumb { 0%, 6% { transform: none; } 24% { transform: translate(calc(var(--sq) * -50px), calc(var(--sq) * 36px)); } 34% { transform: translate(calc(var(--sq) * -56px), calc(var(--sq) * 42px)); } 58%, 100% { transform: none; } }
+.wr-st.qs.t4 .wr-art svg.pic .hand { animation: wr-strain var(--bt) linear infinite; }
+@keyframes wr-strain { 20%, 34% { transform: translate(.6px, -.4px); } 24%, 30% { transform: translate(-.6px, .5px); } 0%, 18%, 40%, 100% { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .wr-art svg.pic, .wr-art svg.pic * { animation: none !important; opacity: 1; } }

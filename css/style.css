@@ -1170,6 +1170,8 @@ nav.quick { display: grid; grid-template-columns: repeat(auto-fit, minmax(11.5re
 .qtile.qt-go .qt-s { opacity: .85; }
 .qtile.qt-go .qt-ico { background: rgba(255,255,255,.18); color: var(--accent-ink, #fff); }
 .qtile.qt-hot .qt-ico { background: color-mix(in srgb, #d3243b 14%, transparent); color: #d3243b; }
+.qtile.qt-wr .qt-ico { background: color-mix(in srgb, #f7dc3d 34%, transparent); color: #7a5f00; }
+:root[data-theme="dark"] .qtile.qt-wr .qt-ico { color: #f7dc3d; }
 @media (max-width: 560px) { nav.quick { grid-template-columns: 1fr 1fr; } .qtile { grid-template-columns: 1fr; row-gap: .35rem; } .qt-ico { grid-row: auto; } .qt-s { white-space: normal; } }
 nav.quick { margin: 0 0 1rem; }
 @media (max-width: 440px) {

@@ -2940,7 +2940,6 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 .wr-st.t1 { --bt: 1.25s; } .wr-st.t2 { --bt: .9s; } .wr-st.t3 { --bt: .66s; } .wr-st.t4 { --bt: .5s; }
 .wr-st.qs:not(.t0) .thin.beat .ig { transform-origin: 52% 58%; animation: wr-pump var(--bt) cubic-bezier(.4, 0, .3, 1) infinite !important; }
 @keyframes wr-pump { 0% { transform: scale(1); } 9% { transform: scale(.95, .97); } 15% { transform: scale(1.02); } 24% { transform: scale(.86, .9) rotate(-2deg); } 36% { transform: scale(1.07, 1.05) rotate(.6deg); } 50%, 100% { transform: scale(1); } }
-@keyframes wr-flush { 0%, 100% { fill-opacity: .05; } 24% { fill-opacity: .42; } 50% { fill-opacity: .1; } }
 /* IV: drips at the pace of the days studied, the fluid runs down the line, ripples in the chamber */
 .wr-art svg.iv .ig { transform-box: view-box; transform-origin: 20px 2px; animation: wr-sway 7s ease-in-out 2s infinite; }
 @keyframes wr-sway { 50% { transform: rotate(2deg); } }
@@ -2992,47 +2991,32 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 .wr-st.quake2 { animation: wr-quake2 .08s linear infinite; }
 @keyframes wr-quake { 25% { transform: translate(1.5px, -1px); } 50% { transform: translate(-1px, 1.5px); } 75% { transform: translate(-1.5px, -.5px); } }
 @keyframes wr-quake2 { 25% { transform: translate(6px, -4px) rotate(.4deg); } 50% { transform: translate(-5px, 5px); } 75% { transform: translate(-6px, -3px) rotate(-.4deg); } }
-/* centrifuge: spins up and down, the tubes come out separated */
-.art-spin .wr-art svg.cfg { width: 96%; left: 3%; bottom: 1%; top: auto; --op: 1; color: var(--mut); }
-.wr-art svg.cfg path, .wr-art svg.cfg rect { stroke-opacity: .55; }
-.wr-art svg.cfg .bowl { stroke-opacity: .3; }
-.wr-art svg.cfg .rot { transform-box: view-box; transform-origin: 36px 36px; animation: wr-spin 9s linear 1.4s infinite; }
-@keyframes wr-spin { 0%, 10% { transform: rotate(0); } 16% { transform: rotate(120deg); } 22% { transform: rotate(520deg); } 30% { transform: rotate(1500deg); } 38% { transform: rotate(2700deg); } 45% { transform: rotate(3420deg); } 50%, 100% { transform: rotate(3600deg); } }
-.wr-art svg.cfg .blur { fill: none; stroke: #9e1b1b; stroke-width: 26px !important; vector-effect: none !important; stroke-dasharray: none !important; stroke-opacity: .5; opacity: 0; animation: wr-blur 9s linear 1.4s infinite !important; }
-.wr-art svg.cfg .blur { stroke-width: 12 !important; }
-@keyframes wr-blur { 0%, 20% { opacity: 0; } 28%, 40% { opacity: .55; } 48%, 100% { opacity: 0; } }
-.wr-art svg.cfg .rc, .wr-art svg.cfg .bf, .wr-art svg.cfg .pl { stroke: none !important; stroke-dasharray: none !important; fill: #9e1b1b; fill-opacity: .8; animation: none !important; }
-.wr-art svg.cfg .bf { animation: wr-sepbf 9s linear 1.4s infinite !important; }
-.wr-art svg.cfg .pl { animation: wr-seppl 9s linear 1.4s infinite !important; }
-@keyframes wr-seppl { 0%, 32% { fill: #9e1b1b; } 38%, 92% { fill: #e9c25a; } 99%, 100% { fill: #9e1b1b; } }
-@keyframes wr-sepbf { 0%, 32% { fill: #9e1b1b; } 38%, 92% { fill: #f4efe4; } 99%, 100% { fill: #9e1b1b; } }
-.wr-art svg.cfg .led { fill: #6fae7f; stroke: none !important; opacity: .15; animation: wr-led 9s linear 1.4s infinite !important; }
-@keyframes wr-led { 0%, 10% { opacity: .15; } 12%, 48% { opacity: 1; } 50%, 100% { opacity: .15; } }
-.wr-art svg.cfg .big { opacity: 0; animation: wr-big 9s cubic-bezier(.2, .8, .3, 1) 1.4s infinite; }
-@keyframes wr-big { 0%, 52% { opacity: 0; transform: translateY(8px); } 58%, 92% { opacity: 1; transform: none; } 98%, 100% { opacity: 0; transform: none; } }
-.wr-art svg.cfg .brc, .wr-art svg.cfg .bbf, .wr-art svg.cfg .bpl { stroke: none !important; stroke-dasharray: none !important; animation: none !important; }
-.wr-art svg.cfg .brc { fill: #9e1b1b; fill-opacity: .8; } .wr-art svg.cfg .bbf { fill: #f4efe4; } .wr-art svg.cfg .bpl { fill: #e9c25a; fill-opacity: .8; }
-.wr-art svg.cfg .bcap { fill: #7b5cc4; fill-opacity: .7; }
-.wr-art svg.cfg text { fill: var(--mut); stroke: none; font-family: var(--sans); font-size: 3.6px; font-weight: 600; }
-.wr-art svg.cfg .lbl { opacity: 0; animation: wr-lbl 9s ease-out 1.4s infinite; }
-.wr-art svg.cfg .lbl.l2 { animation-name: wr-lbl2; } .wr-art svg.cfg .lbl.l3 { animation-name: wr-lbl3; }
-@keyframes wr-lbl { 0%, 60% { opacity: 0; transform: translateX(-3px); } 64%, 92% { opacity: 1; transform: none; } 98%, 100% { opacity: 0; } }
-@keyframes wr-lbl2 { 0%, 64% { opacity: 0; transform: translateX(-3px); } 68%, 92% { opacity: 1; transform: none; } 98%, 100% { opacity: 0; } }
-@keyframes wr-lbl3 { 0%, 68% { opacity: 0; transform: translateX(-3px); } 72%, 92% { opacity: 1; transform: none; } 98%, 100% { opacity: 0; } }
-@media (prefers-reduced-motion: reduce) { .wr-art svg.cfg * { animation: none !important; } .wr-art svg.cfg .pl { fill: #e9c25a; } .wr-art svg.cfg .bf { fill: #f4efe4; } .wr-art svg.cfg .big, .wr-art svg.cfg .lbl { opacity: 1; } .wr-art svg.cfg .blur { opacity: 0; } }
 /* the visitors slide under a full screen of pills: the words keep a soft halo so they stay readable */
 .art-rain .wr-sl > * { text-shadow: 0 0 2px #faf8f3, 0 0 8px #faf8f3, 0 0 18px #faf8f3, 0 0 30px #faf8f3; }
 .art-rain .wr-art::after { content: ""; position: absolute; left: 50%; top: 50%; width: 120%; height: 46%; transform: translate(-50%, -50%); background: radial-gradient(closest-side, rgba(250,248,243,.92), rgba(250,248,243,.7) 55%, rgba(250,248,243,0)); opacity: 0; animation: wr-up .8s ease 1.6s forwards; }
 .art-rain .wr-art::after { animation-name: wr-halo; } @keyframes wr-halo { to { opacity: 1; } }
-/* the drawn heart: shapes in front are filled with the slide colour so they hide what is behind them */
-.art-heart .wr-art svg.thin.hand { width: 84%; right: -24%; left: auto; top: 13%; --op: 1; color: var(--signal, #c8372d); }
-.wr-st.qs { --hbg: #faf8f3; } .wr-st.qs.t1 { --hbg: #f3efe2; } .wr-st.qs.t2 { --hbg: #e2efe6; } .wr-st.qs.t3 { --hbg: var(--accent); } .wr-st.qs.t4 { --hbg: #14243b; }
-.wr-art svg.hand path { stroke-opacity: .7; }
-.wr-art svg.hand .oc { fill: var(--hbg); transition: fill .35s ease; }
-.wr-art svg.hand .hbf { fill: currentColor; fill-opacity: 0; stroke: none !important; stroke-dasharray: none !important; animation: none !important; }
-.wr-st.qs:not(.t0) .wr-art svg.hand .hbf { animation: wr-flush var(--bt) ease-in-out infinite !important; }
-@keyframes wr-flush { 0%, 100% { fill-opacity: 0; } 24% { fill-opacity: .22; } 50% { fill-opacity: .04; } }
-.wr-st.qs.t0 .wr-art svg.hand { color: var(--mut); }
 .wr-art svg.lab2 .gl.tremor { animation: wr-tremor .2s linear infinite; }
 @keyframes wr-tremor { 25% { transform: translateX(.15px) rotate(.6deg); } 75% { transform: translateX(-.15px) rotate(-.6deg); } }
 .wr-art svg.lab2 .gl:nth-child(2n).rattle { animation-duration: .21s; animation-direction: reverse; }
+/* the heart, illustrated. One beat, the way a heart really moves: the atria squeeze first, then the ventricles shorten
+   towards the apex (which hardly moves) and twist, pulling the top of the heart down while the atria refill and the
+   big arteries swell; then everything untwists and springs back */
+.art-heart .wr-art svg.pic { position: absolute; width: min(50%, 250px); left: 50%; margin-left: max(-25%, -125px); top: 10%; overflow: visible; transform: rotate(-8deg); opacity: 0; animation: wr-picin .9s cubic-bezier(.2, .8, .3, 1) .2s forwards; }
+@keyframes wr-picin { from { opacity: 0; transform: rotate(-8deg) translateY(16px) scale(.94); } to { opacity: 1; transform: rotate(-8deg); } }
+.wr-art svg.pic g { transform-box: view-box; }
+.wr-art svg.pic .ven { transform-origin: 136px 208px; }
+.wr-art svg.pic .atr { transform-origin: 62px 104px; }
+.wr-art svg.pic .art { transform-origin: 120px 96px; }
+.wr-st.qs:not(.t0) .wr-art svg.pic .ven { animation: wr-ven var(--bt) cubic-bezier(.45, 0, .3, 1) infinite; }
+.wr-st.qs:not(.t0) .wr-art svg.pic .top { animation: wr-base var(--bt) cubic-bezier(.45, 0, .3, 1) infinite; }
+.wr-st.qs:not(.t0) .wr-art svg.pic .atr { animation: wr-atr var(--bt) ease-in-out infinite; }
+.wr-st.qs:not(.t0) .wr-art svg.pic .art { animation: wr-swell var(--bt) ease-out infinite; }
+@keyframes wr-ven { 0% { transform: none; } 10% { transform: scale(1.015, 1.025); } 18% { transform: none; } 28% { transform: scale(.93, .9) rotate(-2.5deg); } 40% { transform: scale(.9, .87) rotate(-3deg); } 54% { transform: scale(1, 1.01) rotate(.3deg); } 100% { transform: none; } }
+@keyframes wr-base { 0%, 18% { transform: none; } 28% { transform: translate(-1.6px, 10.8px); } 40% { transform: translate(-2.6px, 14px); } 54% { transform: translate(0, -1px); } 100% { transform: none; } }
+@keyframes wr-atr { 0% { transform: none; } 8% { transform: scale(.92); } 16% { transform: none; } 40% { transform: scale(1.05); } 60%, 100% { transform: none; } }
+@keyframes wr-swell { 0%, 20% { transform: none; } 32% { transform: scale(1.045); } 50%, 100% { transform: none; } }
+.wr-st.qs.t0 .wr-art svg.pic { filter: grayscale(1); }
+.wr-st.qs.t0 .wr-art svg.pic .ig { opacity: .55; }
+@media (prefers-reduced-motion: reduce) { .wr-art svg.pic, .wr-art svg.pic * { animation: none !important; opacity: 1; } }
+.wr-art svg.pic { stroke: #1a2238; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.wr-art svg.pic path, .wr-art svg.pic ellipse { stroke-dasharray: none; stroke-dashoffset: 0; animation: none; vector-effect: none; }

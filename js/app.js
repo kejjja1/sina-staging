@@ -3575,7 +3575,7 @@
     SL.push({ cls: "", art: "flask", h: '<p class="wr-lab">Your most practised</p>' + (x.most ? "<h2>" + esc(x.most.name) + "</h2>" + (x.topLec ? '<p class="wr-say">and the lecture you came back to most:<br><b>' + esc(x.topLec) + "</b></p>" : "") : "<h2>Still warming up</h2>") +
       rows([x.strong ? ["Strongest subject", esc(x.strong.name) + ", " + Math.round(x.strong.ok / x.strong.q * 100) + "%"] : null, x.hard ? ["Hardest lecture for you", esc(x.hard)] : null]) });
     var extra = x.cards + x.clin * 10 + x.cases * 3;
-    SL.push({ cls: "", art: "spin", h: '<p class="wr-lab">Procedures performed</p><h2>Not just questions.</h2><p class="wr-say">' + wrLine("extra", extra) + "</p>" +
+    SL.push({ cls: "", art: "monitor", h: '<p class="wr-lab">Procedures performed</p><h2>Not just questions.</h2><p class="wr-say">' + wrLine("extra", extra) + "</p>" +
       rows([["Flashcards reviewed", wrFmt(x.cards)], ["Clinidle patients seen", wrFmt(x.clin)], x.clinBest > 1 ? ["Clinidle best streak", x.clinBest + " days"] : null, ["Clinical cases solved", wrFmt(x.cases)], ["Questions saved", wrFmt(x.saved)]]) });
     SL.push({ cls: "", art: "dna", h: '<h2>Top 5 of 2026</h2><div class="wr-rank" aria-live="polite"><p class="wr-say small">Loading the ranking…</p></div>' });
     SL.push({ cls: "dark", art: "fire", h: '<div class="wr-yr">Happy<br>2027<span class="dot">.</span></div><div class="wr-note"><p>Good luck for the upcoming exams. Wishing you all a healthy year ahead, full of success, prosperity and greatness.</p><p>Love you all.</p><p class="wr-sig">-sd</p></div><button type="button" class="wr-btn light" id="wr-share">Share my Wrapped</button>' });
@@ -3626,6 +3626,7 @@
       if (sl.art === "defib") wrDefib(art.querySelector(".wr-fx"), x.q ? x.acc : 0, reduce);
       if (sl.art === "flask" && !reduce) wrLab(art);
       if (sl.art === "drip") wrHang(art);
+      if (sl.art === "monitor") wrMonitor(art.querySelector(".wr-fx"), reduce);
       var sh = body.querySelector("#wr-share"); if (sh) sh.onclick = function () { wrShare(x, sh); };
     }
   }
@@ -3700,8 +3701,8 @@
   }
   /* the questions slide: with every beat the heart pushes out a few drops of blood that arc away and fade */
   function wrSpurt(art) {
-    var ig = art.querySelector("svg.beat .ig"), svg = art.querySelector("svg.beat"); if (!ig || !svg) return;
-    var mouths = [[106, 5, -0.35], [131, 2, 0], [155, 8, 0.4], [176, 59, 1.25]];   /* the two vessels at the top of the drawing, and roughly which way each points */
+    var ig = art.querySelector("svg.beat .ven") || art.querySelector("svg.beat .ig"), svg = art.querySelector("svg.beat"); if (!ig || !svg) return;
+    var mouths = [[104, 8, -0.35], [129.5, 4, 0], [155, 11, 0.4], [174, 61, 1.3]];   /* the two vessels at the top of the drawing, and roughly which way each points */
     function squirt() {
       var st = art.closest(".wr-st"); if (!art.isConnected || !st || / t0\b/.test(" " + st.className)) return;
       var m = svg.getScreenCTM(), box = art.getBoundingClientRect(); if (!m) return;
@@ -3717,7 +3718,7 @@
       });
     }
     /* each squeeze of the beat animation pushes the blood out at its strongest point */
-    ig.addEventListener("animationiteration", function () { var d = parseFloat(getComputedStyle(ig).animationDuration) || 1; setTimeout(squirt, d * 230); });
+    ig.addEventListener("animationiteration", function () { var d = parseFloat(getComputedStyle(ig).animationDuration) || 1; setTimeout(squirt, d * 270); });
     ig.addEventListener("animationstart", function () { setTimeout(squirt, 150); });
   }
   /* How it went: defibrillator paddles rubbed together, then pulled apart. The better the score, the more electricity
@@ -3838,6 +3839,65 @@
     }
     requestAnimationFrame(frame);
   }
+  /* Procedures performed: a bedside monitor. Four traces sweep across the screen the way a real one does, leaving a gap
+     where the new trace overwrites the old; the numbers drift a little and the heart symbol flashes with each beat */
+  function wrMonitor(cv, reduce) {
+    if (!cv) return;
+    var ctx = cv.getContext("2d"), dpr = Math.min(window.devicePixelRatio || 1, 2), w = cv.clientWidth, h = cv.clientHeight, t0 = performance.now(), last = 0;
+    cv.width = w * dpr; cv.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var font = getComputedStyle(document.body).fontFamily, mut = getComputedStyle(cv.closest(".wr-st")).getPropertyValue("--mut").trim() || "#5a6178";
+    var mw = Math.min(w * 0.9, 430), mh = Math.min(h * 0.235, mw * 0.56), mx = (w - mw) / 2, my = h - mh - Math.max(16, h * 0.03);
+    var sx = mx + 10, sy = my + 10, sw = mw - 20, sh = mh - 26, tw = sw * 0.66, rowH = sh / 4;
+    var HR = 72, beat = 60 / HR;
+    var TR = [
+      { n: "II", c: "#5ee38b", f: function (t) { var p = (t % beat) / beat; return (p > 0.1 && p < 0.18 ? Math.sin((p - 0.1) / 0.08 * Math.PI) * 0.12 : 0) + (p > 0.24 && p < 0.26 ? -(p - 0.24) / 0.02 * 0.15 : 0) + (p >= 0.26 && p < 0.29 ? -0.15 + (p - 0.26) / 0.03 * 1.15 : 0) + (p >= 0.29 && p < 0.32 ? 1 - (p - 0.29) / 0.03 * 1.3 : 0) + (p >= 0.32 && p < 0.34 ? -0.3 + (p - 0.32) / 0.02 * 0.3 : 0) + (p > 0.45 && p < 0.62 ? Math.sin((p - 0.45) / 0.17 * Math.PI) * 0.26 : 0); } },
+      { n: "Pleth", c: "#4fd1e8", f: function (t) { var p = ((t - 0.22) % beat + beat) % beat / beat; return p < 0.22 ? Math.sin(p / 0.22 * Math.PI / 2) : Math.max(0, Math.cos((p - 0.22) / 0.78 * Math.PI / 2)) * (1 - 0.18 * Math.exp(-Math.pow((p - 0.48) / 0.05, 2))) ; } },
+      { n: "ART", c: "#ff6b6b", f: function (t) { var p = ((t - 0.12) % beat + beat) % beat / beat; return p < 0.12 ? Math.pow(p / 0.12, 0.7) : (1 - (p - 0.12) / 0.88) * (0.9 + 0.12 * Math.exp(-Math.pow((p - 0.34) / 0.04, 2))) ; } },
+      { n: "Resp", c: "#f2c94c", f: function (t) { return 0.5 + 0.5 * Math.sin(t / 4 * 6.2832); } }];
+    var buf = TR.map(function () { return new Float32Array(Math.ceil(tw)); }), filled = 0, speed = tw / 5.2, lastX = 0;
+    var vals = { hr: HR, sp: 98, sys: 118, dia: 76, rr: 15 }, nextVal = 1.5, flash = 0, lastBeat = -1;
+    function rr(x, y, ww, hh, r) { ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + ww, y, x + ww, y + hh, r); ctx.arcTo(x + ww, y + hh, x, y + hh, r); ctx.arcTo(x, y + hh, x, y, r); ctx.arcTo(x, y, x + ww, y, r); ctx.closePath(); }
+    function frame(now) {
+      if (!cv.isConnected) return;
+      var t = reduce ? 5.2 : (now - t0) / 1000;
+      ctx.clearRect(0, 0, w, h);
+      ctx.strokeStyle = mut; ctx.globalAlpha = 0.5; ctx.lineWidth = 1.5;
+      ctx.beginPath(); ctx.moveTo(w / 2 - 6, my + mh); ctx.lineTo(w / 2 - 6, h + 4); ctx.moveTo(w / 2 + 6, my + mh); ctx.lineTo(w / 2 + 6, h + 4); ctx.stroke();   /* the pole */
+      rr(mx, my, mw, mh, 14); ctx.stroke(); ctx.globalAlpha = 1;
+      rr(sx, sy, sw, sh, 8); ctx.fillStyle = "#0d1624"; ctx.fill();
+      ctx.beginPath(); ctx.arc(mx + mw - 16, my + mh - 8, 2.6, 0, 6.2832); ctx.fillStyle = Math.floor(t * 1.2) % 2 ? "rgba(94,227,139,.9)" : "rgba(94,227,139,.35)"; ctx.fill();   /* status light */
+      /* the sweep: write new samples up to the cursor */
+      var x = Math.floor((t * speed) % tw);
+      var steps = reduce ? tw : ((x - lastX + tw) % tw) || 0;
+      for (var k = 1; k <= steps; k++) { var col = (lastX + k) % Math.ceil(tw), tt = t - (steps - k) / speed; TR.forEach(function (tr, i) { buf[i][col] = tr.f(tt); }); filled = Math.max(filled, col); }
+      lastX = x;
+      TR.forEach(function (tr, i) {
+        var top = sy + i * rowH + 6, amp = rowH - 14, base = top + amp + 2;
+        ctx.save(); ctx.beginPath(); ctx.rect(sx + 4, sy, tw, sh); ctx.clip();
+        ctx.strokeStyle = tr.c; ctx.lineWidth = 1.4; ctx.shadowColor = tr.c; ctx.shadowBlur = 4; ctx.beginPath();
+        var pen = false;
+        for (var c = 0; c < buf[i].length; c++) {
+          var gap = (c - x + tw) % tw; if ((gap > 0 && gap < 14) || (!reduce && c > filled && t * speed < tw)) { pen = false; continue; }
+          var yy = base - buf[i][c] * amp * (i === 0 ? 0.85 : 0.8);
+          if (pen) ctx.lineTo(sx + 4 + c, yy); else { ctx.moveTo(sx + 4 + c, yy); pen = true; }
+        }
+        ctx.stroke(); ctx.restore();
+        ctx.fillStyle = tr.c; ctx.globalAlpha = 0.85; ctx.font = "600 " + Math.round(rowH * 0.22 + 4) + "px " + font; ctx.fillText(tr.n, sx + 8, top + 8); ctx.globalAlpha = 1;
+      });
+      /* the numbers on the right */
+      if (!reduce && t > nextVal) { nextVal = t + 1.6 + Math.random(); vals.hr = HR + Math.round((Math.random() - 0.5) * 4); vals.sp = 97 + Math.round(Math.random() * 2); vals.sys = 116 + Math.round(Math.random() * 5); vals.dia = 74 + Math.round(Math.random() * 4); vals.rr = 14 + Math.round(Math.random() * 2); }
+      var bi = Math.floor(t / beat); if (bi !== lastBeat) { lastBeat = bi; flash = 1; } flash = Math.max(0, flash - 0.06);
+      var nx = sx + tw + 10, big = Math.round(rowH * 0.7 + 2), small = Math.round(rowH * 0.18 + 4);
+      [["HR", String(vals.hr), "#5ee38b"], ["SpO\u2082", String(vals.sp), "#4fd1e8"], ["NIBP", vals.sys + "/" + vals.dia, "#ff6b6b"], ["RR", String(vals.rr), "#f2c94c"]].forEach(function (v, i) {
+        var top = sy + i * rowH; ctx.fillStyle = v[2];
+        ctx.globalAlpha = 0.8; ctx.font = "600 " + small + "px " + font; ctx.fillText(v[0], nx, top + small + 4);
+        ctx.globalAlpha = 1; ctx.font = "700 " + (i === 2 ? Math.round(big * 0.7) : big) + "px " + font; ctx.textAlign = "right"; ctx.fillText(v[1], sx + sw - 8, top + rowH - 5); ctx.textAlign = "left";
+        if (i === 0) { ctx.globalAlpha = 0.35 + flash * 0.65; ctx.font = "700 " + small + "px " + font; ctx.fillText("\u2665", nx + ctx.measureText("HR ").width + 6, top + small + 4); ctx.globalAlpha = 1; }
+      });
+      if (!reduce) requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  }
   /* Days studied: the IV bag hangs from the close button at the top right and swings a little, like it was just hung there */
   function wrHang(art) {
     var svg = art.querySelector("svg.iv"), x = art.closest(".wr-st") && art.closest(".wr-st").querySelector(".wr-x2"); if (!svg || !x) return;
@@ -3888,16 +3948,8 @@
     if (k === "eye") return svg("0 0 200 120", P("M10 60 Q100 -8 190 60 Q100 128 10 60 Z", "lid") + C(100, 60, 30, "iris") + '<circle class="pupil" cx="100" cy="60" r="12" fill="currentColor"/>' + P("M100 18 L100 8 M62 26 L56 16 M138 26 L144 16 M30 40 L22 32 M170 40 L178 32", "lash"));
     if (k === "band") return svg("0 0 240 90", P("M6 30 Q6 18 18 18 H222 Q234 18 234 30 V60 Q234 72 222 72 H18 Q6 72 6 60 Z") + P("M70 28 H170 V62 H70 Z") + C(30, 45, 5) + C(48, 45, 5) + P("M84 40 H150 M84 50 H130"));
     var ico = function (name, cls) { return '<svg class="thin ' + (cls || "") + '" viewBox="' + WR_ICON[name][0] + '" aria-hidden="true"><g class="ig">' + WR_ICON[name][1] + "</g></svg>"; };
-    if (k === "heart") return '<svg class="thin beat tilt hand" viewBox="0 0 200 220" aria-hidden="true"><g class="ig">' +   /* an anatomical heart drawn in layers, back to front, so the vessels behind are hidden */
-      '<path class="oc" d="M57 90V24c0-3 4-5 8.5-5s8.5 2 8.5 5V90z"/><path d="M57 24c0 2.6 4 4.4 8.5 4.4S74 26.6 74 24"/>' +
-      '<path class="oc" d="M104 30L99 7c1-2 13-4 14-3l2 22z"/><path class="oc" d="M124 24l1-22c3-1 10-1 12 0l-2 20z"/><path class="oc" d="M145 24l5-18c3-1 9 2 11 5l-6 16z"/>' +
-      '<path class="oc" d="M90 80C88 40 108 20 134 19c22-1 36 14 34 52v12h-14v-12c1-25-4-35-19-34c-17 1-28 15-27 37v6z"/>' +
-      '<path class="oc" d="M97 100C96 78 104 62 118 56c16-7 40-8 58-3v12c-12-3-24-3-36 1c-12 6-18 16-18 34z"/>' +
-      '<path class="oc" d="M74 80C48 82 33 108 39 136C46 166 88 196 127 209C140 213 149 205 153 191C166 152 170 112 151 89C141 78 126 78 118 84C104 78 88 77 74 80Z"/>' +
-      '<path class="hbf" d="M74 80C48 82 33 108 39 136C46 166 88 196 127 209C140 213 149 205 153 191C166 152 170 112 151 89C141 78 126 78 118 84C104 78 88 77 74 80Z"/>' +
-      '<path class="oc" d="M139 86c6-8 19-8 19 1c0 6-8 9-15 7"/><path d="M73 86c-8 18-10 40-2 62"/><path d="M118 96C110 132 120 172 140 204"/>' +
-      '<path d="M115 122l-12 7M116 146l-13 9M124 172l-11 9M119 132l9 5M123 158l10 4"/>' +
-      '</g></svg>' +
+    if (k === "heart") return '<svg class="pic beat" viewBox="0 0 200 220" aria-hidden="true"><g class="ig">' + /* an anatomical heart: vessels and atria on top, ventricles below, each part moving the way it does in a real beat */
+      '<g class="top"><g class="ves"><path fill="#d9625e" d="M30 84h34v13H30z"/><ellipse fill="#8c2d2a" cx="30" cy="90.5" rx="3" ry="6.5"/><path fill="#d9625e" d="M32 101h30v12H32z"/><ellipse fill="#8c2d2a" cx="32" cy="107" rx="3" ry="6"/><path fill="#d9625e" d="M146 90h32v12h-32z"/><ellipse fill="#8c2d2a" cx="178" cy="96" rx="3" ry="6"/><path fill="#d9625e" d="M146 106h30v11h-30z"/><ellipse fill="#8c2d2a" cx="176" cy="111.5" rx="3" ry="5.5"/><path fill="#6e9bd6" d="M60 100V26h18v70z"/><ellipse fill="#3d5f96" cx="69" cy="26" rx="9" ry="3.6"/><g class="art"><path fill="#e06a63" d="M101 31L97 9h14l2 20z"/><ellipse fill="#8c2d2a" cx="104" cy="9" rx="7" ry="2.8"/><path fill="#e06a63" d="M122 25l1-20h13l-1 19z"/><ellipse fill="#8c2d2a" cx="129.5" cy="5" rx="6.5" ry="2.6"/><path fill="#e06a63" d="M142 27l6-17 12 4-6 17z"/><ellipse fill="#8c2d2a" cx="154" cy="12" rx="6.5" ry="2.6" transform="rotate(18 154 12)"/><path fill="#e06a63" d="M88 84C86 44 106 22 132 21c24-1 38 15 36 54v14h-16V74c1-24-4-33-20-33c-17 1-27 15-26 37v8z"/><path fill="#6e9bd6" d="M95 104C94 82 102 66 116 59c14-7 36-9 56-5v15c-12-3-24-3-34 1c-12 6-20 18-20 34z"/><ellipse fill="#3d5f96" cx="172" cy="61.5" rx="3.2" ry="7.5"/><path fill="none" d="M108 92c2-12 8-20 16-24M104 86c1-8 5-14 10-18"/></g></g><g class="atr"><path fill="#d9625e" d="M74 82C52 80 37 96 41 118c2 10 10 15 19 13l32-20c2-15-6-28-18-29z"/><path fill="#d9625e" d="M140 96c3-11 22-12 22-1c0 9-11 11-20 7z"/></g></g><g class="ven"><path fill="#e57373" d="M50 108C38 130 50 168 90 192c18 10 34 20 46 18c14-3 20-17 22-35c4-34 4-60-8-78c-14-5-30-1-42 4c-18-5-40-3-58 7z"/><path fill="none" stroke-width="1.6" d="M58 120c-6 22 6 50 36 66c14 8 28 15 38 14"/><path fill="none" stroke-width="1.5" d="M112 104c-4 28 6 62 24 94M113 126l-10 6l-5-3M113 126l-3 9M117 150l-12 8l-2 7M117 150l3 9M124 172l-10 6M126 176l8 5M62 124c-4 16 0 32 10 44M60 138l8 4M64 152l-7 5"/></g></g></svg>' +
       '<svg class="ecg-run" viewBox="0 0 400 80" preserveAspectRatio="none"><path class="ecgp" d=""/></svg>';
     if (k === "defib") return '<canvas class="wr-fx"></canvas>';
     if (k === "rain") return '<canvas class="wr-pills"></canvas>';
@@ -3924,21 +3976,10 @@
         var cap = g.id === "rf" ? '<g class="cap"><path d="M40.6 17.6h6.8l-.7 4.6h-5.4z"/></g>' : g.id === "ef" ? '<g class="cap"><path d="M66.6 21.6h6.8l-.7 4.6h-5.4z"/></g>' : "";
         body += '<g class="gl' + (g.sh ? " shaker" : "") + '" data-g="' + g.id + '">' + cap + '<g clip-path="url(#wr-lab-' + g.id + ')"><g class="liq" style="--lv:' + g.lv + 'px;fill:' + g.c + '"><path class="wave" d="M0 0q1.5 -.8 3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0V40H0z"/></g><g style="color:' + g.c + '">' + bub + '</g></g><path d="' + g.o + '"/></g>';
       });
-      tops = '<path d="M4.5 30h9M12.5 30h9M20.5 30h9M87 35l1 1M110 20h6M107 60h12"/><path d="M3 44h27M5 44v16M28 44v16M3 52h27"/><path d="M90 42h3M90 48h4M90 54h3M111.5 28h2M111.5 36h2M111.5 44h2M111.5 52h2"/><path class="bench" d="M-4 60.5H124"/>';
+      tops = '<path d="M4.5 30h9M12.5 30h9M20.5 30h9M87 35l1 1M110 20h6M107 60h12"/><g class="gl rack"><path d="M3 44h27M5 44v16M28 44v16M3 52h27"/></g><path d="M90 42h3M90 48h4M90 54h3M111.5 28h2M111.5 36h2M111.5 44h2M111.5 52h2"/><path class="bench" d="M-4 60.5H124"/>';
       return '<svg class="thin lab2" viewBox="0 0 120 64" aria-hidden="true"><defs>' + defs + '</defs><g class="ig">' + body + tops + '</g></svg><canvas class="wr-fx"></canvas>';
     }
-    if (k === "spin") {   /* a centrifuge seen from above: six blood tubes spin up, slow down, and come out split into plasma, buffy coat and red cells */
-      var tubes = ""; for (var ti = 0; ti < 6; ti++) tubes += '<g transform="rotate(' + (ti * 60) + ' 36 36)"><g clip-path="url(#wr-ctube)"><rect class="rc" x="33.5" y="15" width="5" height="7.4"/><rect class="bf" x="33.5" y="22.3" width="5" height=".8"/><rect class="pl" x="33.5" y="23" width="5" height="5"/></g><rect x="33.5" y="15" width="5" height="13" rx="2.5"/></g>';
-      return '<svg class="thin cfg" viewBox="0 0 120 72" aria-hidden="true"><defs><clipPath id="wr-ctube"><rect x="33.5" y="15" width="5" height="13" rx="2.5"/></clipPath><clipPath id="wr-cbig"><path d="M81 12h9v44a4.5 4.5 0 0 1 -9 0z"/></clipPath></defs><g class="ig">' +
-        '<path d="M6 36a30 30 0 1 0 60 0a30 30 0 1 0 -60 0"/><path class="bowl" d="M10.5 36a25.5 25.5 0 1 0 51 0a25.5 25.5 0 1 0 -51 0"/>' +
-        '<circle class="blur" cx="36" cy="36" r="17.5"/>' +
-        '<g class="rot"><path d="M13 36a23 23 0 1 0 46 0a23 23 0 1 0 -46 0"/>' + tubes + '<path d="M32.5 36a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0"/><path d="M36 33.5v5M33.5 36h5"/></g>' +
-        '<circle class="led" cx="60" cy="63" r="1.4"/>' +
-        '<g class="big"><g clip-path="url(#wr-cbig)"><rect class="brc" x="80" y="38" width="11" height="24"/><rect class="bbf" x="80" y="36.6" width="11" height="1.6"/><rect class="bpl" x="80" y="17" width="11" height="19.8"/></g>' +
-        '<path d="M81 12h9v44a4.5 4.5 0 0 1 -9 0z"/><path class="bcap" d="M80 7h11v5h-11z"/>' +
-        '<g class="lbl l1"><path d="M92 27h3"/><text x="96.5" y="28.2">Plasma</text></g><g class="lbl l2"><path d="M92 37.4h3"/><text x="96.5" y="38.6">Buffy coat</text></g><g class="lbl l3"><path d="M92 49h3"/><text x="96.5" y="50.2">Red cells</text></g></g>' +
-        '</g></svg>';
-    }
+    if (k === "monitor") return '<canvas class="wr-fx"></canvas>';
     if (k === "dna") { var a = "", b = "", rg = ""; for (var y = 0; y <= 300; y += 6) { var t = y / 300 * Math.PI * 4, xa = 50 + Math.sin(t) * 34, xb = 50 - Math.sin(t) * 34; a += (y ? "L" : "M") + xa.toFixed(1) + " " + y; b += (y ? "L" : "M") + xb.toFixed(1) + " " + y; if (y % 18 === 0) rg += "M" + xa.toFixed(1) + " " + y + "L" + xb.toFixed(1) + " " + y; }
       return svg("0 0 100 300", '<g class="spin">' + P(a) + P(b) + P(rg, "rung") + "</g>"); }
     if (k === "fire") return '<canvas class="wr-fw"></canvas>';

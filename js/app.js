@@ -3506,8 +3506,8 @@
     }
     function musicStart() {}
     function musicBtn() { var b = ov.querySelector(".wr-mus"); if (b) { b.setAttribute("aria-pressed", String(mus.on)); b.setAttribute("aria-label", mus.on ? "Pause the song" : "Play the song"); b.classList.toggle("ask", !mus.started && !mus.on); } }
-    function close() { try { if (mus.ctl) mus.ctl.pause(); } catch (e) {} ov.remove(); document.body.classList.remove("noscroll"); document.removeEventListener("keydown", key); }
-    function key(e) { if (e.key === "Escape") close(); if (stage === "slides") { if (e.key === "ArrowRight") go(cur + 1); if (e.key === "ArrowLeft") go(cur - 1); } if (stage === "gift" && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); if (typeof burst === "function") burst(); } }
+    function close() { try { if (mus.ctl) mus.ctl.pause(); } catch (e) {} if (cg) { cg.destroy(); cg = null; } ov.remove(); document.body.classList.remove("noscroll"); document.removeEventListener("keydown", key); }
+    function key(e) { if (e.key === "Escape") close(); if (stage === "slides") { if (e.key === "ArrowRight") { if (cg) cg.next(); else go(cur + 1); } if (e.key === "ArrowLeft") { if (cg) cg.prev(); else go(cur - 1); } } if (stage === "gift" && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); if (typeof burst === "function") burst(); } }
     document.addEventListener("keydown", key);
     var stage = "gift", cur = 0;
     /* 1. the present, a scratch card: rub the wrapping off anywhere (it buzzes on Android as it tears),
@@ -3581,8 +3581,8 @@
     SL.push({ cls: "dark", art: "fire", h: '<div class="wr-yr">Happy<br>2027<span class="dot">.</span></div><div class="wr-note"><p>Good luck for the upcoming exams. Wishing you all a healthy year ahead, full of success, prosperity and greatness.</p><p>Love you all.</p><p class="wr-sig">-sd</p></div><button type="button" class="wr-btn light" id="wr-share">Share my Wrapped</button>' });
     /* the visitor count (GoatCounter, when its public counter is on) and the promo's anonymous question counts load once */
     var peers = null, visits = null;
-    wrVisits(function (n) { visits = n; var el = ov.querySelector(".wr-visits"); if (el) countTo(el, n); });
-    wrPeers(x, function (p) { peers = p; var el = ov.querySelector(".wr-pct"); if (el && el.dataset.ready) showPct(el); });
+    wrVisits(function (n) { visits = n; if (CD) CD.visits = n; var el = ov.querySelector(".wr-visits"); if (el) countTo(el, n); });
+    wrPeers(x, function (p) { peers = p; if (CD && p.n >= 8) CD.pct = p.pct; var el = ov.querySelector(".wr-pct"); if (el && el.dataset.ready) showPct(el); });
     function showPct(el) { if (!peers || peers.n < 8) return; el.hidden = false; el.innerHTML = "More questions than <b>" + peers.pct + "%</b> of your promo."; }
     function countTo(el, to, done) {
       var t0 = performance.now(), dur = reduce ? 0 : (el.dataset.tiers ? 4200 : 2400), suf = el.dataset.suf || "", st = ov.querySelector(".wr-st"), say = ov.querySelector(".wr-qsay"), lastLine = "";
@@ -3597,7 +3597,7 @@
         if (p < 1) requestAnimationFrame(f); else if (done) done();
       })(t0);
     }
-    function slides() {
+    function slidesOld() {
       stage = "slides";
       SL = SL.filter(function (sl) { return !sl.need || sl.need !== "visits" || visits !== 0; });
       var keep = ov.querySelector(".wr-spot");
@@ -3607,6 +3607,39 @@
       var mb = ov.querySelector(".wr-mus"); if (mb) { musicBtn(); mb.onclick = function () { mus.on = !mus.on; mus.held = !mus.on; musicBtn(); if (!mus.ctl) { if (mus.on) setTimeout(function () { if (mus.on && !mus.playing) spotShow(true); }, 3000); return; } if (mus.on) { if (mus.started) mus.ctl.resume(); else play(); } else { mus.ctl.pause(); spotShow(false); } }; }
       ov.querySelector(".wr-body").addEventListener("click", function (e) { if (e.target.closest("button, a, input, iframe, label")) return; var r = ov.getBoundingClientRect(); go(e.clientX < r.left + r.width * 0.3 ? cur - 1 : cur + 1); });
       go(0);
+    }
+    /* 2b. the same year told as a paper collage (js/wrapped-collage.js, one canvas, loaded on demand).
+       If that file cannot be fetched (offline on a first visit), the slides above are shown instead. */
+    var cg = null, CD = null;
+    function slides() {
+      stage = "slides";
+      import(new URL("js/wrapped-collage.js", document.baseURI).href).then(function (M) { if (ov.isConnected) collage(M); }, function () { if (ov.isConnected) slidesOld(); });
+    }
+    function collage(M) {
+      var keep = ov.querySelector(".wr-spot"), now = new Date(), fp = (x.first || "").split("-"), since = 0;
+      if (fp.length === 3) since = Math.max(0, Math.round((new Date(now.getFullYear(), now.getMonth(), now.getDate()) - new Date(+fp[0], fp[1] - 1, +fp[2])) / 864e5));
+      CD = { name: x.nick || "doctor", visits: visits || 0, since: since, ty: now.getFullYear(), tm: now.getMonth(), td: now.getDate(), q: x.q, acc: x.acc, days: x.days,
+        pct: peers && peers.n >= 8 ? peers.pct : null, cards: x.cards, clin: x.clin, cases: x.cases, saved: x.saved, most: x.most ? x.most.name : "", top: null, meRank: -1 };
+      ov.innerHTML = '<div class="wr-st wr-cgst dark"><div class="wr-bars"></div><div class="wr-top"><span>Sina Wrapped</span><span class="wr-tbtn">' + (WR.spotify ? '<button type="button" class="wr-mus ask" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path class="off" d="M3 3l18 18"/></svg></button>' : "") + '<button type="button" class="wr-x2" aria-label="Close">×</button></span></div><div class="wr-cg"><div class="wr-cg-ui"></div></div></div>';
+      if (keep) ov.appendChild(keep);
+      ov.querySelector(".wr-x2").onclick = close;
+      var mb = ov.querySelector(".wr-mus"); if (mb) { musicBtn(); mb.onclick = function () { mus.on = !mus.on; mus.held = !mus.on; musicBtn(); if (!mus.ctl) { if (mus.on) setTimeout(function () { if (mus.on && !mus.playing) spotShow(true); }, 3000); return; } if (mus.on) { if (mus.started) mus.ctl.resume(); else play(); } else { mus.ctl.pause(); spotShow(false); } }; }
+      var st = ov.querySelector(".wr-st"), box = ov.querySelector(".wr-cg"), ui = ov.querySelector(".wr-cg-ui"), bars = ov.querySelector(".wr-bars"), again = false;
+      var top = Math.round(ov.querySelector(".wr-top").getBoundingClientRect().bottom - box.getBoundingClientRect().top + 4);
+      st.style.setProperty("--cgtop", top + "px");
+      cg = M.mount(box, CD, { base: new URL("files/wrapped/", document.baseURI).href, top: top, reduce: reduce, onEnd: close, onChange: function (i, n, sc) {
+        st.style.background = sc.bg;
+        if (bars.children.length !== n) bars.innerHTML = new Array(n + 1).join("<i></i>");
+        [].forEach.call(bars.children, function (b, k) { b.className = k < i ? "done" : k === i ? "on" : ""; });
+        if (again) return;   /* the same slide starting over with the ranking that just arrived */
+        ui.innerHTML = "";
+        if (sc.ui === "rank") {   /* the podium is drawn from the ranking; joining and leaving it stay real buttons */
+          ui.innerHTML = '<div class="wr-rank" aria-live="polite"></div>';
+          ui._rankCb = function (list, me) { CD.top = list.slice(0, 5).map(function (v, k) { return { name: v.n, v: v.q, me: k === me }; }); CD.meRank = me; again = true; cg.redraw(); again = false; };
+          wrRank(ui, x, true);
+        }
+        if (sc.ui === "share") { ui.innerHTML = '<button type="button" class="wr-btn wr-cg-share" id="wr-share">Share my Wrapped</button>'; var sh = ui.querySelector("#wr-share"); sh.onclick = function () { wrShare(x, sh); }; }
+      } });
     }
     function go(n) {
       if (n < 0) n = 0; if (n >= SL.length) { close(); return; }
@@ -4002,6 +4035,7 @@
         if (flag && list.length >= 5) { var qs = list.map(function (v) { return v.q; }).sort(function (a, b) { return a - b; }), med = qs[Math.floor(qs.length / 2)]; if (x.q > med) flag.hidden = false; }
         if (!full || !box) return;
         var me = -1; list.forEach(function (v, k) { if (v.uid === c.uid) me = k; });
+        if (body._rankCb) body._rankCb(list, me);   /* the collage draws its podium from the same list */
         var h = list.length ? '<div class="wr-tbl">' + list.slice(0, 5).map(function (v, k) { return '<div class="wr-row' + (k === me ? " me" : "") + '" style="--k:' + k + '"><span><i class="wr-n">' + (k + 1) + "</i>" + esc(v.n) + (k === me ? " (you)" : "") + "</span><b>" + wrFmt(v.q) + "</b></div>"; }).join("") +
           (me >= 5 ? '<div class="wr-row me" style="--k:5"><span><i class="wr-n">' + (me + 1) + "</i>" + esc(list[me].n) + " (you)</span><b>" + wrFmt(list[me].q) + "</b></div>" : "") + "</div>" : '<p class="wr-say small">Nobody has joined yet. Be the first.</p>';
         if (me < 0) h += '<label class="wr-nick">Your nickname<input id="wr-nick" maxlength="20" autocomplete="off" value="' + esc(x.nick) + '"></label><button type="button" class="wr-btn" id="wr-join">Add me to the ranking</button><button type="button" class="wr-btn ghost" id="wr-no">Stay off it</button><p class="wr-say small">Only your nickname and question count are shared.</p>';

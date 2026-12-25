@@ -3966,6 +3966,20 @@
       var n = d ? parseInt(String(d.count_unique || d.count || "0").replace(/\D/g, ""), 10) : 0; cb(n || 0);
     }, function () { if (!done) { done = true; clearTimeout(t); cb(0); } });
   }
+  /* the podium should not depend on who has opened their Wrapped: during the Wrapped period any visit to the site, once a day,
+     puts the student's question count on the board, with their username when they have one (usernames, not real names) */
+  var wrPubDone = false;
+  function wrPublish() {
+    if (wrPubDone || !wrOn() || !window.SinaFB || !SinaFB.on()) return; wrPubDone = true;
+    var day = today(); if (store.get(WR.key + "pub", "") === day) return;
+    var x = wrStats(); if (!x.q) return;
+    var yr = store.get("sina:program", "") || "";
+    SinaFB.ready().then(function (c) {
+      var t = c.fb.database.ServerValue.TIMESTAMP, q = Math.min(30000, x.q), un = String(x.nick || "").replace(/\s+/g, " ").trim().slice(0, 20);
+      c.db.ref("wr26q/" + c.uid).set({ q: q, y: yr, t: t }).then(function () { store.set(WR.key + "pub", day); }).catch(function () {});
+      if (un.length >= 2 && !store.get(WR.key + "off", false)) c.db.ref("wrapped26/" + c.uid).set({ n: un, q: q, y: yr, t: t }).catch(function () {});
+    }).catch(function () {});
+  }
   /* every student who opens their Wrapped adds their question count, with no name, so each can see where they stand */
   function wrPeers(x, cb) {
     if (!window.SinaFB || !SinaFB.on()) return;
@@ -6896,7 +6910,8 @@
     if (parts[0] !== "year") setTimeout(trackView, 0);
     if (isOpen()) closeDrawer();
     closePhoneSearch();
-    if (parts[0] !== "wrapped") setTimeout(wrInvite, 1600);   /* Sina Wrapped 2026: the card once a visit until it is opened */
+    if (parts[0] !== "wrapped") setTimeout(wrInvite, 1600);
+    if (!wrPubDone) setTimeout(wrPublish, 6000);   /* Sina Wrapped 2026: the card once a visit until it is opened */
     if (parts[0] === "wrapped") { location.replace("#/"); setTimeout(function () { if (wrOn()) wrOpen(); }, 400); return; }
     if (!parts.length) { homeView(); return; }   /* no note this release: to show one again, write it in homeNote, give it a fresh NOTE_KEY and call it here */
     if (parts[0] === "updates") return updatesView();

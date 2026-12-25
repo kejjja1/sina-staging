@@ -3664,7 +3664,7 @@
     if (!cv) return;
     var ctx = cv.getContext("2d"), dpr = Math.min(window.devicePixelRatio || 1, 2), w = cv.clientWidth, h = cv.clientHeight, t0 = performance.now();
     cv.width = w * dpr; cv.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    var tones = light ? [["#1d3557", "#c8372d"], ["#d9d0bd", "#3f7fd1"], ["#f2c94c", "#e07b39"], ["#f29fb5", "#d9d0bd"], ["#1d3557", "#7b5cc4"], ["#d9d0bd", "#e0a92c"], ["#6fae7f", "#e05a73"]] : [["#f4efe4", "#c8372d"], ["#ffffff", "#3f7fd1"], ["#f2c94c", "#e07b39"], ["#f29fb5", "#ffffff"], ["#f4efe4", "#7b5cc4"], ["#ffffff", "#f2c94c"], ["#e9edf5", "#e05a73"]];
+    var tones = light ? [["#1d3557", "#c8372d"], ["#d9d0bd", "#3f7fd1"], ["#f2c94c", "#e07b39"], ["#f29fb5", "#d9d0bd"], ["#1d3557", "#7b5cc4"], ["#d9d0bd", "#e0a92c"], ["#6fae7f", "#e05a73"]] : [["#f4efe4", "#c8372d"], ["#ffffff", "#3f7fd1"], ["#f2c94c", "#e07b39"], ["#f29fb5", "#ffffff"], ["#f4efe4", "#7b5cc4"], ["#ffffff", fg], ["#e9edf5", "#e05a73"]];
     var L = 30, R = 11, pills = [], cols = Math.ceil(w / (L * 0.95)) + 1, rows = Math.ceil((h + R * 2) / (R * 1.05)), k = 0;
     for (var r = 0; r < rows; r++) for (var c = 0; c < cols; c++) {   /* where each pill comes to rest: a heap, higher in the middle */
       var x = (c + (r % 2) * 0.5) * L * 0.95 + (Math.random() - 0.5) * 10, mound = Math.sin(Math.min(1, Math.max(0, x / w)) * Math.PI) * h * 0.06;
@@ -3845,15 +3845,15 @@
     if (!cv) return;
     var ctx = cv.getContext("2d"), dpr = Math.min(window.devicePixelRatio || 1, 2), w = cv.clientWidth, h = cv.clientHeight, t0 = performance.now(), last = 0;
     cv.width = w * dpr; cv.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    var font = getComputedStyle(document.body).fontFamily, mut = getComputedStyle(cv.closest(".wr-st")).getPropertyValue("--mut").trim() || "#5a6178";
+    var font = getComputedStyle(document.body).fontFamily, stc = getComputedStyle(cv.closest(".wr-st")), mut = stc.getPropertyValue("--mut").trim() || "#5a6178", fg = stc.getPropertyValue("--fg").trim() || "#1a2238";
     var mw = Math.min(w * 0.9, 430), mh = Math.min(h * 0.235, mw * 0.56), mx = (w - mw) / 2, my = h - mh - Math.max(16, h * 0.03);
     var sx = mx + 10, sy = my + 10, sw = mw - 20, sh = mh - 26, tw = sw * 0.66, rowH = sh / 4;
     var HR = 72, beat = 60 / HR;
     var TR = [
-      { n: "II", c: "#5ee38b", f: function (t) { var p = (t % beat) / beat; return (p > 0.1 && p < 0.18 ? Math.sin((p - 0.1) / 0.08 * Math.PI) * 0.12 : 0) + (p > 0.24 && p < 0.26 ? -(p - 0.24) / 0.02 * 0.15 : 0) + (p >= 0.26 && p < 0.29 ? -0.15 + (p - 0.26) / 0.03 * 1.15 : 0) + (p >= 0.29 && p < 0.32 ? 1 - (p - 0.29) / 0.03 * 1.3 : 0) + (p >= 0.32 && p < 0.34 ? -0.3 + (p - 0.32) / 0.02 * 0.3 : 0) + (p > 0.45 && p < 0.62 ? Math.sin((p - 0.45) / 0.17 * Math.PI) * 0.26 : 0); } },
-      { n: "Pleth", c: "#4fd1e8", f: function (t) { var p = ((t - 0.22) % beat + beat) % beat / beat; return p < 0.22 ? Math.sin(p / 0.22 * Math.PI / 2) : Math.max(0, Math.cos((p - 0.22) / 0.78 * Math.PI / 2)) * (1 - 0.18 * Math.exp(-Math.pow((p - 0.48) / 0.05, 2))) ; } },
-      { n: "ART", c: "#ff6b6b", f: function (t) { var p = ((t - 0.12) % beat + beat) % beat / beat; return p < 0.12 ? Math.pow(p / 0.12, 0.7) : (1 - (p - 0.12) / 0.88) * (0.9 + 0.12 * Math.exp(-Math.pow((p - 0.34) / 0.04, 2))) ; } },
-      { n: "Resp", c: "#f2c94c", f: function (t) { return 0.5 + 0.5 * Math.sin(t / 4 * 6.2832); } }];
+      { n: "II", c: fg, f: function (t) { var p = (t % beat) / beat; return (p > 0.1 && p < 0.18 ? Math.sin((p - 0.1) / 0.08 * Math.PI) * 0.12 : 0) + (p > 0.24 && p < 0.26 ? -(p - 0.24) / 0.02 * 0.15 : 0) + (p >= 0.26 && p < 0.29 ? -0.15 + (p - 0.26) / 0.03 * 1.15 : 0) + (p >= 0.29 && p < 0.32 ? 1 - (p - 0.29) / 0.03 * 1.3 : 0) + (p >= 0.32 && p < 0.34 ? -0.3 + (p - 0.32) / 0.02 * 0.3 : 0) + (p > 0.45 && p < 0.62 ? Math.sin((p - 0.45) / 0.17 * Math.PI) * 0.26 : 0); } },
+      { n: "Pleth", c: fg, f: function (t) { var p = ((t - 0.22) % beat + beat) % beat / beat; return p < 0.22 ? Math.sin(p / 0.22 * Math.PI / 2) : Math.max(0, Math.cos((p - 0.22) / 0.78 * Math.PI / 2)) * (1 - 0.18 * Math.exp(-Math.pow((p - 0.48) / 0.05, 2))) ; } },
+      { n: "ART", c: fg, f: function (t) { var p = ((t - 0.12) % beat + beat) % beat / beat; return p < 0.12 ? Math.pow(p / 0.12, 0.7) : (1 - (p - 0.12) / 0.88) * (0.9 + 0.12 * Math.exp(-Math.pow((p - 0.34) / 0.04, 2))) ; } },
+      { n: "Resp", c: fg, f: function (t) { return 0.5 + 0.5 * Math.sin(t / 4 * 6.2832); } }];
     var buf = TR.map(function () { return new Float32Array(Math.ceil(tw)); }), filled = 0, speed = tw / 5.2, lastX = 0;
     var vals = { hr: HR, sp: 98, sys: 118, dia: 76, rr: 15 }, nextVal = 1.5, flash = 0, lastBeat = -1;
     function rr(x, y, ww, hh, r) { ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + ww, y, x + ww, y + hh, r); ctx.arcTo(x + ww, y + hh, x, y + hh, r); ctx.arcTo(x, y + hh, x, y, r); ctx.arcTo(x, y, x + ww, y, r); ctx.closePath(); }
@@ -3864,8 +3864,8 @@
       ctx.strokeStyle = mut; ctx.globalAlpha = 0.5; ctx.lineWidth = 1.5;
       ctx.beginPath(); ctx.moveTo(w / 2 - 6, my + mh); ctx.lineTo(w / 2 - 6, h + 4); ctx.moveTo(w / 2 + 6, my + mh); ctx.lineTo(w / 2 + 6, h + 4); ctx.stroke();   /* the pole */
       rr(mx, my, mw, mh, 14); ctx.stroke(); ctx.globalAlpha = 1;
-      rr(sx, sy, sw, sh, 8); ctx.fillStyle = "#0d1624"; ctx.fill();
-      ctx.beginPath(); ctx.arc(mx + mw - 16, my + mh - 8, 2.6, 0, 6.2832); ctx.fillStyle = Math.floor(t * 1.2) % 2 ? "rgba(94,227,139,.9)" : "rgba(94,227,139,.35)"; ctx.fill();   /* status light */
+      rr(sx, sy, sw, sh, 8); ctx.globalAlpha = 0.35; ctx.strokeStyle = mut; ctx.lineWidth = 1; ctx.stroke(); ctx.globalAlpha = 1;
+      ctx.beginPath(); ctx.arc(mx + mw - 16, my + mh - 8, 2.6, 0, 6.2832); ctx.fillStyle = fg; ctx.globalAlpha = Math.floor(t * 1.2) % 2 ? 0.8 : 0.25; ctx.fill(); ctx.globalAlpha = 1;   /* status light */
       /* the sweep: write new samples up to the cursor */
       var x = Math.floor((t * speed) % tw);
       var steps = reduce ? tw : ((x - lastX + tw) % tw) || 0;
@@ -3874,21 +3874,21 @@
       TR.forEach(function (tr, i) {
         var top = sy + i * rowH + 6, amp = rowH - 14, base = top + amp + 2;
         ctx.save(); ctx.beginPath(); ctx.rect(sx + 4, sy, tw, sh); ctx.clip();
-        ctx.strokeStyle = tr.c; ctx.lineWidth = 1.4; ctx.shadowColor = tr.c; ctx.shadowBlur = 4; ctx.beginPath();
+        ctx.strokeStyle = tr.c; ctx.globalAlpha = 0.85; ctx.lineWidth = 1.4; ctx.beginPath();
         var pen = false;
         for (var c = 0; c < buf[i].length; c++) {
           var gap = (c - x + tw) % tw; if ((gap > 0 && gap < 14) || (!reduce && c > filled && t * speed < tw)) { pen = false; continue; }
           var yy = base - buf[i][c] * amp * (i === 0 ? 0.85 : 0.8);
           if (pen) ctx.lineTo(sx + 4 + c, yy); else { ctx.moveTo(sx + 4 + c, yy); pen = true; }
         }
-        ctx.stroke(); ctx.restore();
-        ctx.fillStyle = tr.c; ctx.globalAlpha = 0.85; ctx.font = "600 " + Math.round(rowH * 0.22 + 4) + "px " + font; ctx.fillText(tr.n, sx + 8, top + 8); ctx.globalAlpha = 1;
+        ctx.stroke(); ctx.restore(); ctx.globalAlpha = 1;
+        ctx.fillStyle = tr.c; ctx.globalAlpha = 0.6; ctx.font = "600 " + Math.round(rowH * 0.22 + 4) + "px " + font; ctx.fillText(tr.n, sx + 8, top + 8); ctx.globalAlpha = 1;
       });
       /* the numbers on the right */
       if (!reduce && t > nextVal) { nextVal = t + 1.6 + Math.random(); vals.hr = HR + Math.round((Math.random() - 0.5) * 4); vals.sp = 97 + Math.round(Math.random() * 2); vals.sys = 116 + Math.round(Math.random() * 5); vals.dia = 74 + Math.round(Math.random() * 4); vals.rr = 14 + Math.round(Math.random() * 2); }
       var bi = Math.floor(t / beat); if (bi !== lastBeat) { lastBeat = bi; flash = 1; } flash = Math.max(0, flash - 0.06);
       var nx = sx + tw + 10, big = Math.round(rowH * 0.7 + 2), small = Math.round(rowH * 0.18 + 4);
-      [["HR", String(vals.hr), "#5ee38b"], ["SpO\u2082", String(vals.sp), "#4fd1e8"], ["NIBP", vals.sys + "/" + vals.dia, "#ff6b6b"], ["RR", String(vals.rr), "#f2c94c"]].forEach(function (v, i) {
+      [["HR", String(vals.hr), fg], ["SpO\u2082", String(vals.sp), fg], ["NIBP", vals.sys + "/" + vals.dia, fg], ["RR", String(vals.rr), fg]].forEach(function (v, i) {
         var top = sy + i * rowH; ctx.fillStyle = v[2];
         ctx.globalAlpha = 0.8; ctx.font = "600 " + small + "px " + font; ctx.fillText(v[0], nx, top + small + 4);
         ctx.globalAlpha = 1; ctx.font = "700 " + (i === 2 ? Math.round(big * 0.7) : big) + "px " + font; ctx.textAlign = "right"; ctx.fillText(v[1], sx + sw - 8, top + rowH - 5); ctx.textAlign = "left";
@@ -3962,21 +3962,21 @@
       '<path d="M18 40v4h4v-4"/><path d="M20 44v8"/><path d="M16.5 52h7v11a3.5 3.5 0 0 1 -7 0z"/><path d="M20 66.5v9q0 7 8 8.5t24 1.5h12"/><path class="ivflow" d="M20 66.5v9q0 7 8 8.5t24 1.5h12"/></g></svg>'; }
     if (k === "flask") {   /* a bench of glassware: a rack of test tubes, a round flask, a conical flask, a beaker and a measuring cylinder */
       var G = [
-        { id: "t1", o: "M6.5 30v24a2.5 2.5 0 0 0 5 0v-24", c: "#c8372d", lv: 42, bx: [6.5, 11.5] },
-        { id: "t2", o: "M14.5 30v24a2.5 2.5 0 0 0 5 0v-24", c: "#3f7fd1", lv: 36, bx: [14.5, 19.5] },
-        { id: "t3", o: "M22.5 30v24a2.5 2.5 0 0 0 5 0v-24", c: "#e0a92c", lv: 46, bx: [22.5, 27.5] },
+        { id: "t1", o: "M6.5 30v24a2.5 2.5 0 0 0 5 0v-24", c: "#c8372d", lv: 42, bx: [6.5, 11.5], x: "M4.5 30h9" },
+        { id: "t2", o: "M14.5 30v24a2.5 2.5 0 0 0 5 0v-24", c: "#3f7fd1", lv: 36, bx: [14.5, 19.5], x: "M12.5 30h9" },
+        { id: "t3", o: "M22.5 30v24a2.5 2.5 0 0 0 5 0v-24", c: "#e0a92c", lv: 46, bx: [22.5, 27.5], x: "M20.5 30h9" },
         { id: "rf", o: "M41 22v16.5a11 11 0 1 0 6 0V22", c: "var(--accent)", lv: 44, bx: [33, 55], sh: 1 },
         { id: "ef", o: "M67 26v10L58.2 56.8a2 2 0 0 0 1.8 3.2h20a2 2 0 0 0 1.8 -3.2L73 36V26", c: "#7b5cc4", lv: 46, bx: [58, 82], sh: 1 },
-        { id: "bk", o: "M88 36V58a2 2 0 0 0 2 2h14a2 2 0 0 0 2 -2V36", c: "#e05a73", lv: 47, bx: [88, 106] },
-        { id: "gc", o: "M110 20V60h6V20", c: "#2f9c8f", lv: 34, bx: [110, 116] }];
+        { id: "bk", o: "M88 36V58a2 2 0 0 0 2 2h14a2 2 0 0 0 2 -2V36", c: "#e05a73", lv: 47, bx: [88, 106], x: "M87 35l1 1M90 42h3M90 48h4M90 54h3" },
+        { id: "gc", o: "M110 20V60h6V20", c: "#2f9c8f", lv: 34, bx: [110, 116], x: "M110 20h6M107 60h12M111.5 28h2M111.5 36h2M111.5 44h2M111.5 52h2" }];
       var defs = "", body = "", tops = "";
       G.forEach(function (g, i) {
         defs += '<clipPath id="wr-lab-' + g.id + '"><path d="' + g.o + 'z"/></clipPath>';
         var bub = ""; for (var j = 0; j < 3; j++) { var bx = g.bx[0] + (g.bx[1] - g.bx[0]) * (0.3 + j * 0.2); bub += '<circle class="bub" cx="' + bx.toFixed(1) + '" cy="58" r="' + (g.bx[1] - g.bx[0] > 8 ? 0.9 : 0.6) + '" style="--bd:' + (i * 0.37 + j * 0.9).toFixed(2) + 's"/>'; }
         var cap = g.id === "rf" ? '<g class="cap"><path d="M40.6 17.6h6.8l-.7 4.6h-5.4z"/></g>' : g.id === "ef" ? '<g class="cap"><path d="M66.6 21.6h6.8l-.7 4.6h-5.4z"/></g>' : "";
-        body += '<g class="gl' + (g.sh ? " shaker" : "") + '" data-g="' + g.id + '">' + cap + '<g clip-path="url(#wr-lab-' + g.id + ')"><g class="liq" style="--lv:' + g.lv + 'px;fill:' + g.c + '"><path class="wave" d="M0 0q1.5 -.8 3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0V40H0z"/></g><g style="color:' + g.c + '">' + bub + '</g></g><path d="' + g.o + '"/></g>';
+        body += '<g class="gl' + (g.sh ? " shaker" : "") + '" data-g="' + g.id + '">' + cap + '<g clip-path="url(#wr-lab-' + g.id + ')"><g class="liq" style="--lv:' + g.lv + 'px;fill:' + g.c + '"><path class="wave" d="M0 0q1.5 -.8 3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0t3 0V40H0z"/></g><g style="color:' + g.c + '">' + bub + '</g></g><path d="' + g.o + '"/>' + (g.x ? '<path d="' + g.x + '"/>' : "") + '</g>';
       });
-      tops = '<path d="M4.5 30h9M12.5 30h9M20.5 30h9M87 35l1 1M110 20h6M107 60h12"/><g class="gl rack"><path d="M3 44h27M5 44v16M28 44v16M3 52h27"/></g><path d="M90 42h3M90 48h4M90 54h3M111.5 28h2M111.5 36h2M111.5 44h2M111.5 52h2"/><path class="bench" d="M-4 60.5H124"/>';
+      tops = '<g class="gl rack"><path d="M3 44h27M5 44v16M28 44v16M3 52h27"/></g><path class="bench" d="M-4 60.5H124"/>';
       return '<svg class="thin lab2" viewBox="0 0 120 64" aria-hidden="true"><defs>' + defs + '</defs><g class="ig">' + body + tops + '</g></svg><canvas class="wr-fx"></canvas>';
     }
     if (k === "monitor") return '<canvas class="wr-fx"></canvas>';

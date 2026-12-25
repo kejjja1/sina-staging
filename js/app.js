@@ -3637,11 +3637,11 @@
           var sig = "", apply = function (list, me) {
             if (!list) { CD.rankOff = true; return; }
             var rows = list.slice(0, 5).map(function (v, k) { return { name: v.n || (k === me ? "YOU" : "Anonymous"), v: v.q, me: k === me }; }), s2 = JSON.stringify(rows) + me;
-            var named = me >= 0 && !!list[me].n, nb = ui.querySelector(".wr-cg-name"); if (nb) nb.textContent = named ? "Take my nickname off the podium" : "Put my nickname on the podium";
+            var named = me >= 0 && !!list[me].n, nb = ui.querySelector(".wr-cg-name"); if (nb) nb.textContent = named ? "Take my name off the podium" : "Put my name on the podium";
             if (s2 === sig) return; sig = s2; CD.top = rows; CD.meRank = me; again = true; cg.redraw(); again = false;
           };
           ui._top = apply;
-          ui.innerHTML = '<button type="button" class="wr-btn ghost wr-cg-name">Put my nickname on the podium</button>';
+          ui.innerHTML = '<button type="button" class="wr-btn ghost wr-cg-name">My name on the podium</button>';
           ui.querySelector(".wr-cg-name").onclick = function () { ui.innerHTML = '<div class="wr-rank" aria-live="polite"></div>'; ui._rankCb = function () { wrTop(x, apply); }; wrRank(ui, x, true); };
           wrTop(x, apply);
         }
@@ -4038,6 +4038,10 @@
       return Promise.all([c.db.ref("wr26q").once("value"), c.db.ref("wrapped26").once("value")]).then(function (r) {
         var all = r[0].val() || {}, nm = r[1].val() || {}, list = [], me = -1;
         if (!all[c.uid]) all[c.uid] = { q: x.q, y: yr };
+        /* a student's username goes on the board by itself (usernames, not real names), unless they took it off; without a username they stay anonymous */
+        var un = String(x.nick || "").replace(/\s+/g, " ").trim().slice(0, 20), mine = nm[c.uid];
+        if (!mine && un.length >= 2 && !store.get(WR.key + "off", false)) { mine = nm[c.uid] = { n: un, q: x.q }; c.db.ref("wrapped26/" + c.uid).set({ n: un, q: Math.min(30000, x.q), y: yr, t: c.fb.database.ServerValue.TIMESTAMP }).catch(function () {}); }
+        else if (mine && mine.n && (+mine.q || 0) < x.q) c.db.ref("wrapped26/" + c.uid).set({ n: String(mine.n), q: Math.min(30000, x.q), y: yr, t: c.fb.database.ServerValue.TIMESTAMP }).catch(function () {});
         Object.keys(all).forEach(function (k) { var v = all[k] || {}; if (k !== c.uid && yr && v.y && String(v.y).slice(0, 2) !== yr.slice(0, 2)) return; list.push({ uid: k, q: k === c.uid ? Math.max(+v.q || 0, x.q) : +v.q || 0, n: nm[k] && nm[k].n ? String(nm[k].n) : "" }); });
         list.sort(function (a, b) { return b.q - a.q; }); list.forEach(function (v, k) { if (v.uid === c.uid) me = k; });
         cb(list, me);
@@ -4063,9 +4067,9 @@
         else h += '<button type="button" class="wr-btn ghost" id="wr-leave">Take me off the ranking</button>';
         box.innerHTML = h;
         var j = box.querySelector("#wr-join"), no = box.querySelector("#wr-no"), lv = box.querySelector("#wr-leave");
-        if (j) j.onclick = function () { var n = (box.querySelector("#wr-nick").value || "").replace(/\s+/g, " ").trim().slice(0, 20); if (n.length < 2) { box.querySelector("#wr-nick").focus(); return; } j.disabled = true; store.set("sina:nick", n); c.db.ref("wrapped26/" + c.uid).set({ n: n, q: x.q, y: yr, t: c.fb.database.ServerValue.TIMESTAMP }).then(function () { wrRank(body, x, true); }, function () { j.disabled = false; j.textContent = "Could not join, try again"; }); };
+        if (j) j.onclick = function () { var n = (box.querySelector("#wr-nick").value || "").replace(/\s+/g, " ").trim().slice(0, 20); if (n.length < 2) { box.querySelector("#wr-nick").focus(); return; } j.disabled = true; store.set("sina:nick", n); store.set(WR.key + "off", false); c.db.ref("wrapped26/" + c.uid).set({ n: n, q: x.q, y: yr, t: c.fb.database.ServerValue.TIMESTAMP }).then(function () { wrRank(body, x, true); }, function () { j.disabled = false; j.textContent = "Could not join, try again"; }); };
         if (no) no.onclick = function () { box.querySelector(".wr-nick").remove(); j.remove(); no.remove(); };
-        if (lv) lv.onclick = function () { c.db.ref("wrapped26/" + c.uid).remove().then(function () { wrRank(body, x, true); }); };
+        if (lv) lv.onclick = function () { store.set(WR.key + "off", true); c.db.ref("wrapped26/" + c.uid).remove().then(function () { wrRank(body, x, true); }); };
       });
     }).catch(function () { if (box && full) box.innerHTML = '<p class="wr-say small">The ranking is not available right now.</p>'; });
   }

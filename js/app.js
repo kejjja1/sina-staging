@@ -385,7 +385,7 @@
     g += mrow("#/cards", "Flashcards", dueN ? String(dueN) : "", i++);   /* the badge still counts what is due; the queue itself is one tap further in */
     g += mrow("#/mistakes", "Redo my mistakes", mkN ? String(mkN) : "", i++);
     g += mrow("#/saved", "Saved questions", svN ? String(svN) : "", i++);
-    if (wrOn()) g += mrow("#/wrapped", "Sina Wrapped", "", i++);
+    if (wrShown()) g += mrow("#/wrapped", "Sina Wrapped", "", i++);
     g += mrow("#/weak", "Weak spots", "", i++);
     g += mrow("#/progress", "My progress", "", i++);
     h += mgroup("My work", g, gi);
@@ -3406,8 +3406,11 @@
   }
 
   /* ---------- Sina Wrapped 2026: each student's year, built from what their own browser saved ---------- */
-  var WR = { end: "2027-01-20", spotify: "22NHkFYbgxB2Zirj29Gbp8", at: 10, to: 0, key: "sina:wr26" };   /* the song starts at second "at" and plays once, as far as Spotify lets it; a "to" above 0 would loop it between the two */
+  var WR = { end: "2027-01-20", show: false, spotify: "22NHkFYbgxB2Zirj29Gbp8", at: 10, to: 0, key: "sina:wr26" };   /* the song starts at second "at" and plays once, as far as Spotify lets it; a "to" above 0 would loop it between the two */
   function wrOn() { return today() <= WR.end; }
+  /* show: false keeps the Wrapped out of sight (no card, no menu row, no Home tile) while ordinary visits fill the podium.
+     #/wrapped-preview still opens it, for checking before the day it is announced. Set show to true to bring it back. */
+  function wrShown() { return wrOn() && WR.show; }
   function wrStats() {
     var st = store.get("sina:stats", {}), q = 0, ok = 0, bySub = {}, lecQ = [], covered = 0, totalLecs = 0;
     Object.keys(st).forEach(function (lid) {
@@ -3456,7 +3459,7 @@
   function wrDate(d) { if (!d) return ""; var p = d.split("-"); return p[2] + "/" + p[1] + "/" + p[0]; }   /* 14/09/2026 */
   /* the card that announces it, once a visit, until it has been opened */
   function wrInvite() {
-    if (!wrOn() || store.get(WR.key + "open", false) || document.getElementById("wr-inv")) return;
+    if (!wrShown() || store.get(WR.key + "open", false) || document.getElementById("wr-inv")) return;
     try { if (sessionStorage.getItem("sina:wrLater")) return; } catch (e) {}
     var w = document.getElementById("welcome"); if (w && !w.hidden) return;
     var x = wrStats(); if (!wrAny(x)) return;
@@ -4285,7 +4288,7 @@
       else h += t("#/friends", "fr", "Friends", fs.n ? fs.n + " friend" + (fs.n > 1 ? "s" : "") + " \u00b7 duels and leagues" : "Add classmates, duel, league table", "");
     }
     /* Sina Wrapped: once the present has been opened the invitation card stops coming, so this tile is the way back to it until the Wrapped period ends */
-    if (wrOn() && store.get(WR.key + "open", false)) h += t("#/wrapped", "wr", "Sina Wrapped", "Watch your 2026 again", "qt-wr");
+    if (wrShown() && store.get(WR.key + "open", false)) h += t("#/wrapped", "wr", "Sina Wrapped", "Watch your 2026 again", "qt-wr");
     return h + "</nav>";
   }
   function newBadge() {
@@ -6912,7 +6915,7 @@
     closePhoneSearch();
     if (parts[0] !== "wrapped") setTimeout(wrInvite, 1600);
     if (!wrPubDone) setTimeout(wrPublish, 6000);   /* Sina Wrapped 2026: the card once a visit until it is opened */
-    if (parts[0] === "wrapped") { location.replace("#/"); setTimeout(function () { if (wrOn()) wrOpen(); }, 400); return; }
+    if (parts[0] === "wrapped" || parts[0] === "wrapped-preview") { var wrPrev = parts[0] === "wrapped-preview"; location.replace("#/"); setTimeout(function () { if (wrPrev ? wrOn() : wrShown()) wrOpen(); }, 400); return; }
     if (!parts.length) { homeView(); return; }   /* no note this release: to show one again, write it in homeNote, give it a fresh NOTE_KEY and call it here */
     if (parts[0] === "updates") return updatesView();
     if (parts[0] === "apps") return appsView();

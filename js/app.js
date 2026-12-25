@@ -385,7 +385,7 @@
     g += mrow("#/cards", "Flashcards", dueN ? String(dueN) : "", i++);   /* the badge still counts what is due; the queue itself is one tap further in */
     g += mrow("#/mistakes", "Redo my mistakes", mkN ? String(mkN) : "", i++);
     g += mrow("#/saved", "Saved questions", svN ? String(svN) : "", i++);
-    if (wrOn()) g += mrow("#/wrapped", "Sina Wrapped 2026", "", i++);
+    if (wrOn()) g += mrow("#/wrapped", "Sina Wrapped", "", i++);
     g += mrow("#/weak", "Weak spots", "", i++);
     g += mrow("#/progress", "My progress", "", i++);
     h += mgroup("My work", g, gi);
@@ -4159,7 +4159,9 @@
       fr: '<circle cx="9" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="2.1"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><circle cx="16.5" cy="9" r="2.6" fill="none" stroke="currentColor" stroke-width="2.1"/><path d="M16 14.2a4.6 4.6 0 0 1 5 4.8" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>',
       paper: '<path d="M7 3h7l4 4v14H7z" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/><path d="M14 3v4h4M10 12h5M10 16h5" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>',
       /* a clipboard with a medical cross: the case bank */
-      cases: '<rect x="5" y="4.5" width="14" height="16.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="2.1"/><path d="M9 4.5V3.5h6v1" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/><path d="M12 9.5v6M9 12.5h6" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>'
+      cases: '<rect x="5" y="4.5" width="14" height="16.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="2.1"/><path d="M9 4.5V3.5h6v1" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/><path d="M12 9.5v6M9 12.5h6" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>',
+      /* a wrapped present: the year in review, to watch again */
+      wr: '<rect x="4.5" y="10" width="15" height="10.5" rx="1.8" fill="none" stroke="currentColor" stroke-width="2.1"/><path d="M3.5 7h17v3h-17zM12 7v13.5" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/><path d="M12 7c-1.2-3.4-5.2-3.2-4.4-.9.5 1.2 2.6 1.1 4.4.9zm0 0c1.2-3.4 5.2-3.2 4.4-.9-.5 1.2-2.6 1.1-4.4.9z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>'
     };
     var t = function (href, k, title, sub, cls) { return '<a class="qtile' + (cls ? " " + cls : "") + '" href="' + href + '"><span class="qt-ico"><svg viewBox="0 0 24 24" aria-hidden="true">' + ico[k] + '</svg></span><span class="qt-t">' + title + '</span><span class="qt-s">' + sub + "</span></a>"; };
     var h = "";
@@ -4208,6 +4210,8 @@
       if (fs.req) h += t("#/friends", "fr", "Friends", fs.req + " friend request" + (fs.req > 1 ? "s" : ""), "qt-hot");
       else h += t("#/friends", "fr", "Friends", fs.n ? fs.n + " friend" + (fs.n > 1 ? "s" : "") + " \u00b7 duels and leagues" : "Add classmates, duel, league table", "");
     }
+    /* Sina Wrapped: once the present has been opened the invitation card stops coming, so this tile is the way back to it until the Wrapped period ends */
+    if (wrOn() && store.get(WR.key + "open", false)) h += t("#/wrapped", "wr", "Sina Wrapped", "Watch your 2026 again", "qt-wr");
     return h + "</nav>";
   }
   function newBadge() {

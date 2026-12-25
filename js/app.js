@@ -3701,12 +3701,12 @@
   /* the questions slide: with every beat the heart pushes out a few drops of blood that arc away and fade */
   function wrSpurt(art) {
     var ig = art.querySelector("svg.beat .ig"), svg = art.querySelector("svg.beat"); if (!ig || !svg) return;
-    var mouths = [[22, 6, -0.5], [37.8, 11.6, 0.35]];   /* the two vessels at the top of the drawing, and roughly which way each points */
+    var mouths = [[106, 5, -0.35], [131, 2, 0], [155, 8, 0.4], [176, 59, 1.25]];   /* the two vessels at the top of the drawing, and roughly which way each points */
     function squirt() {
       var st = art.closest(".wr-st"); if (!art.isConnected || !st || / t0\b/.test(" " + st.className)) return;
       var m = svg.getScreenCTM(), box = art.getBoundingClientRect(); if (!m) return;
       mouths.forEach(function (o, j) {
-        var pt = new DOMPoint(o[0], o[1]).matrixTransform(m), n = j ? 2 + Math.round(Math.random()) : 3 + Math.round(Math.random() * 2);
+        var pt = new DOMPoint(o[0], o[1]).matrixTransform(m), n = 1 + Math.round(Math.random() * 2);
         for (var i = 0; i < n; i++) {
           var dr = document.createElement("i"), ang = -Math.PI / 2 + o[2] + (Math.random() - 0.5) * 0.9, sp = 60 + Math.random() * 110, sz = 6 + Math.random() * 7;
           dr.className = "wr-drop";
@@ -3784,7 +3784,7 @@
     var spr = document.createElement("canvas"); spr.width = spr.height = 128; var sx = spr.getContext("2d"), gr = sx.createRadialGradient(64, 64, 0, 64, 64, 64);
     gr.addColorStop(0, "rgba(190,184,208,1)"); gr.addColorStop(0.5, "rgba(190,184,208,.55)"); gr.addColorStop(1, "rgba(190,184,208,0)"); sx.fillStyle = gr; sx.fillRect(0, 0, 128, 128);
     var fog = []; for (var i = 0; i < 32; i++) fog.push({ x: Math.random() * w, y: h * (0.1 + Math.random() * 0.95), r: 90 + Math.random() * 160, vx: (Math.random() - 0.5) * 14, vy: -5 - Math.random() * 9, d: Math.random() });
-    var wisps = [], bits = [], shakers = [].slice.call(svg.querySelectorAll(".shaker")), tBoom = -9;
+    var wisps = [], bits = [], shakers = [].slice.call(svg.querySelectorAll(".shaker")), others = [].slice.call(svg.querySelectorAll(".gl:not(.shaker)")), tBoom = -9;
     var KIT = [{ m: [44, 20], c: [44, 46], col: getComputedStyle(document.documentElement).getPropertyValue("--accent").trim() || "#14753f" }, { m: [70, 24], c: [70, 48], col: "#7b5cc4" }];
     var ink = getComputedStyle(st).getPropertyValue("--mut").trim() || "#5a6178";
     function at(pt) { var m = svg.getScreenCTM(), box = art.getBoundingClientRect(), q = new DOMPoint(pt[0], pt[1]).matrixTransform(m); return [q.x - box.left, q.y - box.top, m.a]; }
@@ -3807,6 +3807,7 @@
       if (t < 0.5 && boomed) { boomed = false; shakers.forEach(function (g) { g.classList.remove("gone"); }); }   /* a fresh pair for the next round */
       var shake = t > 3 && t < 7.4, hard = t > 4.8 && t < 7.4;
       shakers.forEach(function (g) { g.classList.toggle("rattle", shake && !hard); g.classList.toggle("rattle2", hard); });
+      others.forEach(function (g, i) { g.classList.toggle("tremor", shake && !hard && t > 3.6 + i * 0.15); g.classList.toggle("rattle", hard); });   /* the bench shakes, so the rest of the glassware shakes too */
       if (st) { st.classList.toggle("quake", t > 6 && t < 7.4); st.classList.toggle("quake2", t >= 7.4 && t < 7.9); }
       if (t >= 7.4 && !boomed) boom(now);
       /* smoke: wisps leak out while they rattle; after the blast it fills the screen, holds, then clears */
@@ -3887,7 +3888,17 @@
     if (k === "eye") return svg("0 0 200 120", P("M10 60 Q100 -8 190 60 Q100 128 10 60 Z", "lid") + C(100, 60, 30, "iris") + '<circle class="pupil" cx="100" cy="60" r="12" fill="currentColor"/>' + P("M100 18 L100 8 M62 26 L56 16 M138 26 L144 16 M30 40 L22 32 M170 40 L178 32", "lash"));
     if (k === "band") return svg("0 0 240 90", P("M6 30 Q6 18 18 18 H222 Q234 18 234 30 V60 Q234 72 222 72 H18 Q6 72 6 60 Z") + P("M70 28 H170 V62 H70 Z") + C(30, 45, 5) + C(48, 45, 5) + P("M84 40 H150 M84 50 H130"));
     var ico = function (name, cls) { return '<svg class="thin ' + (cls || "") + '" viewBox="' + WR_ICON[name][0] + '" aria-hidden="true"><g class="ig">' + WR_ICON[name][1] + "</g></svg>"; };
-    if (k === "heart") return '<i class="wr-glow"></i>' + ico("heart", "beat tilt").replace('</g></svg>', '</g><circle class="ring" cx="25" cy="27" r="16"/><circle class="ring r2" cx="25" cy="27" r="16"/></svg>') + '<svg class="ecg-run" viewBox="0 0 400 80" preserveAspectRatio="none"><path class="ecgp" d=""/></svg>';
+    if (k === "heart") return '<svg class="thin beat tilt hand" viewBox="0 0 200 220" aria-hidden="true"><g class="ig">' +   /* an anatomical heart drawn in layers, back to front, so the vessels behind are hidden */
+      '<path class="oc" d="M57 90V24c0-3 4-5 8.5-5s8.5 2 8.5 5V90z"/><path d="M57 24c0 2.6 4 4.4 8.5 4.4S74 26.6 74 24"/>' +
+      '<path class="oc" d="M104 30L99 7c1-2 13-4 14-3l2 22z"/><path class="oc" d="M124 24l1-22c3-1 10-1 12 0l-2 20z"/><path class="oc" d="M145 24l5-18c3-1 9 2 11 5l-6 16z"/>' +
+      '<path class="oc" d="M90 80C88 40 108 20 134 19c22-1 36 14 34 52v12h-14v-12c1-25-4-35-19-34c-17 1-28 15-27 37v6z"/>' +
+      '<path class="oc" d="M97 100C96 78 104 62 118 56c16-7 40-8 58-3v12c-12-3-24-3-36 1c-12 6-18 16-18 34z"/>' +
+      '<path class="oc" d="M74 80C48 82 33 108 39 136C46 166 88 196 127 209C140 213 149 205 153 191C166 152 170 112 151 89C141 78 126 78 118 84C104 78 88 77 74 80Z"/>' +
+      '<path class="hbf" d="M74 80C48 82 33 108 39 136C46 166 88 196 127 209C140 213 149 205 153 191C166 152 170 112 151 89C141 78 126 78 118 84C104 78 88 77 74 80Z"/>' +
+      '<path class="oc" d="M139 86c6-8 19-8 19 1c0 6-8 9-15 7"/><path d="M73 86c-8 18-10 40-2 62"/><path d="M118 96C110 132 120 172 140 204"/>' +
+      '<path d="M115 122l-12 7M116 146l-13 9M124 172l-11 9M119 132l9 5M123 158l10 4"/>' +
+      '</g></svg>' +
+      '<svg class="ecg-run" viewBox="0 0 400 80" preserveAspectRatio="none"><path class="ecgp" d=""/></svg>';
     if (k === "defib") return '<canvas class="wr-fx"></canvas>';
     if (k === "rain") return '<canvas class="wr-pills"></canvas>';
     if (k === "drip") { var dr = Math.max(0.5, Math.min(1.8, 1.8 - ((x && x.days) || 0) / 70)).toFixed(2);

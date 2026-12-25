@@ -3406,11 +3406,11 @@
   }
 
   /* ---------- Sina Wrapped 2026: each student's year, built from what their own browser saved ---------- */
-  var WR = { end: "2027-01-20", show: false, spotify: "22NHkFYbgxB2Zirj29Gbp8", at: 10, to: 0, key: "sina:wr26" };   /* the song starts at second "at" and plays once, as far as Spotify lets it; a "to" above 0 would loop it between the two */
+  var WR = { end: "2027-01-20", from: "2026-12-26", spotify: "22NHkFYbgxB2Zirj29Gbp8", at: 10, to: 0, key: "sina:wr26" };   /* the song starts at second "at" and plays once, as far as Spotify lets it; a "to" above 0 would loop it between the two */
   function wrOn() { return today() <= WR.end; }
-  /* show: false keeps the Wrapped out of sight (no card, no menu row, no Home tile) while ordinary visits fill the podium.
-     #/wrapped-preview still opens it, for checking before the day it is announced. Set show to true to bring it back. */
-  function wrShown() { return wrOn() && WR.show; }
+  /* before the day in "from" the Wrapped is out of sight (no card, no menu row, no Home tile) while ordinary visits fill the podium.
+     It appears by itself at midnight on that day, on each student's own clock. #/wrapped-preview opens it earlier, for checking. */
+  function wrShown() { return wrOn() && today() >= WR.from; }
   function wrStats() {
     var st = store.get("sina:stats", {}), q = 0, ok = 0, bySub = {}, lecQ = [], covered = 0, totalLecs = 0;
     Object.keys(st).forEach(function (lid) {

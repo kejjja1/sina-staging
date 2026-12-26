@@ -4053,14 +4053,15 @@
     var yr = store.get("sina:program", "") || "";
     if (!window.SinaFB || !SinaFB.on()) { cb(null); return; }
     SinaFB.ready().then(function (c) {
-      return Promise.all([c.db.ref("wr26q").once("value"), c.db.ref("wrapped26").once("value")]).then(function (r) {
-        var all = r[0].val() || {}, nm = r[1].val() || {}, list = [], me = -1;
+      /* the board of usernames the students already show each other (hall) fills in the name of anyone who has not opened the site since */
+      return Promise.all([c.db.ref("wr26q").once("value"), c.db.ref("wrapped26").once("value"), c.db.ref("hall").once("value").then(function (h) { return h.val() || {}; }, function () { return {}; })]).then(function (r) {
+        var all = r[0].val() || {}, nm = r[1].val() || {}, hl = r[2] || {}, list = [], me = -1;
         if (!all[c.uid]) all[c.uid] = { q: x.q, y: yr };
         /* a student's username goes on the board by itself (usernames, not real names), unless they took it off; without a username they stay anonymous */
         var un = String(x.nick || "").replace(/\s+/g, " ").trim().slice(0, 20), mine = nm[c.uid];
         if (!mine && un.length >= 2 && !store.get(WR.key + "off", false)) { mine = nm[c.uid] = { n: un, q: x.q }; c.db.ref("wrapped26/" + c.uid).set({ n: un, q: Math.min(30000, x.q), y: yr, t: c.fb.database.ServerValue.TIMESTAMP }).catch(function () {}); }
         else if (mine && mine.n && (+mine.q || 0) < x.q) c.db.ref("wrapped26/" + c.uid).set({ n: String(mine.n), q: Math.min(30000, x.q), y: yr, t: c.fb.database.ServerValue.TIMESTAMP }).catch(function () {});
-        Object.keys(all).forEach(function (k) { var v = all[k] || {}; if (k !== c.uid && yr && v.y && String(v.y).slice(0, 2) !== yr.slice(0, 2)) return; list.push({ uid: k, q: k === c.uid ? Math.max(+v.q || 0, x.q) : +v.q || 0, n: nm[k] && nm[k].n ? String(nm[k].n) : "" }); });
+        Object.keys(all).forEach(function (k) { var v = all[k] || {}; if (k !== c.uid && yr && v.y && String(v.y).slice(0, 2) !== yr.slice(0, 2)) return; list.push({ uid: k, q: k === c.uid ? Math.max(+v.q || 0, x.q) : +v.q || 0, n: nm[k] && nm[k].n ? String(nm[k].n) : hl[k] && hl[k].n ? String(hl[k].n).slice(0, 20) : "" }); });
         list.sort(function (a, b) { return b.q - a.q; }); list.forEach(function (v, k) { if (v.uid === c.uid) me = k; });
         cb(list, me);
       });

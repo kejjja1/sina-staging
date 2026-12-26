@@ -8,6 +8,7 @@ function sm(a, b, x) { x = clamp((x - a) / (b - a), 0, 1); return x * x * (3 - 2
 function rng(seed) { return function () { seed |= 0; seed = seed + 0x6D2B79F5 | 0; var t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 function hash(s) { var h = 2166136261; for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
 function fmt(n) { return Math.round(n).toLocaleString("en-US"); }
+var SOUND = function () { return true; };
 var INK = "#17181a", CREAM = "#f6f1e4", YEL = "#f7dc3d", RED = "#c8372d";
 function growNet(o) {
   var R = rng(o.seed || 7), sp = o.spacing || 24, cell = sp, grid = new Map(), P = [], i, j, k;
@@ -91,6 +92,17 @@ function top5Crowd(S, t, TF, yTop, sc) { var tj = TF + 1.2; S.crowd.forEach(func
       var lo = yTop * H + 12, hi2 = H - 94, bx = x, found = !hit(y); for (var dxi = 0; dxi < 9 && !found; dxi++) { var xx = clamp(bx + (dxi % 2 ? 1 : -1) * Math.ceil(dxi / 2) * 28, tw / 2 + 5, W - tw / 2 - 5); for (n = 0; n < 12 && !found; n++) { var yy = y0 + (n % 2 ? 1 : -1) * Math.ceil(n / 2) * 18; if (yy < lo || yy > hi2) continue; var ox = x; x = xx; if (!hit(yy)) { y = yy; found = true; } else x = ox; } } if (!found) { q.sign = null; return; } q.sx = x; q.sy = y; q.tw = tw; put.push([x, y, tw]); }); }
   S.crowd.forEach(function (q) { if (!q.sign || q.pk === undefined || t < TF + q.row * .1 + .3) return; var jump = t > tj + .3 ? Math.abs(Math.sin((t - tj) * 6.5 + q.ph)) * 8 : 0; c.save(); c.globalAlpha = q.pk; c.font = "800 9.5px 'Instrument Sans',sans-serif"; c.translate(q.sx, q.sy - jump); c.rotate(Math.sin(t * 4 + q.ph) * .05); c.fillStyle = "#fbf7ee"; c.shadowColor = "rgba(0,0,0,.4)"; c.shadowBlur = 3; c.shadowOffsetY = 1; c.fillRect(-q.tw / 2, -9, q.tw, 16); c.shadowColor = "transparent"; c.fillStyle = INK; c.textAlign = "center"; c.textBaseline = "alphabetic"; c.fillText(q.sign, 0, 3); c.restore(); });
   putChip(S.me < 5 ? "everyone else showed up with opinions." : "you are in this crowd. hold your sign higher.", "typ", 12, W * .5, (yTop - .045) * H, .015, t, tj); }
+/* a dry throat clicking in the dark, made on the spot from filtered noise (no audio file) */
+var AC = null;
+function clickSfx() { try { var A = window.AudioContext || window.webkitAudioContext; if (!A) return; AC = AC || new A(); if (AC.state === "suspended") AC.resume();
+  var now = AC.currentTime + .03, out = AC.createGain(); out.gain.value = .5; out.connect(AC.destination);
+  var len = Math.floor(AC.sampleRate * .03), buf = AC.createBuffer(1, len, AC.sampleRate), d = buf.getChannelData(0), i; for (i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 3);
+  function click(at, f, v) { var src = AC.createBufferSource(), bp = AC.createBiquadFilter(), g = AC.createGain(); src.buffer = buf; src.playbackRate.value = .7 + Math.random() * .5; bp.type = "bandpass"; bp.frequency.value = f; bp.Q.value = 7; g.gain.value = v; src.connect(bp); bp.connect(g); g.connect(out); src.start(at); }
+  var at = now, k; [[9, .075, .03], [13, .045, .02], [6, .11, .06]].forEach(function (b, bi) { for (k = 0; k < b[0]; k++) { click(at, 1500 + Math.random() * 1400, .9); click(at, 320 + Math.random() * 160, .7); at += b[1] + Math.random() * b[2]; } at += .22 + bi * .1; });
+  var o = AC.createOscillator(), lp = AC.createBiquadFilter(), g2 = AC.createGain(), trem = AC.createOscillator(), tg = AC.createGain(), c0 = now + .5;   /* the croak under the clicks */
+  o.type = "sawtooth"; o.frequency.setValueAtTime(62, c0); o.frequency.linearRampToValueAtTime(96, c0 + 1.1); o.frequency.linearRampToValueAtTime(54, c0 + 1.9); lp.type = "lowpass"; lp.frequency.value = 520; lp.Q.value = 5;
+  g2.gain.setValueAtTime(0, c0); g2.gain.linearRampToValueAtTime(.16, c0 + .25); g2.gain.linearRampToValueAtTime(.1, c0 + 1.3); g2.gain.linearRampToValueAtTime(0, c0 + 2); trem.frequency.value = 27; tg.gain.value = .12; trem.connect(tg); tg.connect(g2.gain);
+  o.connect(lp); lp.connect(g2); g2.connect(out); o.start(c0); trem.start(c0); o.stop(c0 + 2.1); trem.stop(c0 + 2.1); } catch (e) {} }
 var SC = [
 { name: "1 Opener: the file opens", bg: "#1b1c1f", back: ["bgheart", .1, 1.5, -.12],
   draw: function (S, t) {
@@ -198,7 +210,7 @@ var SC = [
     Object.keys(paths).forEach(function (k) { c.lineWidth = +k; c.stroke(paths[k]); }); if (g > 0) { c.beginPath(); c.arc(sx, sy, 9, 0, TAU); c.fill(); }
     if (S.g > 0) digits(fmt(S.q * S.g / S.cap), W * .5, H * .64, 58, 9, 0, red >= 1 ? "crm" : "yel");
     if (S.g <= 0) putChip("press and hold to feed it", "typ", 15, W * .5, H * .62, -.02, t, .8);
-    if (done) { var q = S.q, say = q >= 3000 ? TR("It ate the whole screen. You let it.", "Chedd l ecran kamel. Khrej chwiya.") : q >= 1500 ? TR("It left the dish. You should try leaving the library.", "Khrej men l bwata. B7al 7yatek.") : q >= 500 ? TR("At least someone got out of their room.", "Khrej men l bwata. Bzzez.") : q >= 100 ? TR("It grew. Slower than your excuses.", "Bda kaykber. Hiwaya, machi 3ada.") : TR("Not even the bacteria wants a relationship with you. Says a lot.", "No9ta we7da. 7tta l mold 7chem."), t1 = (S.doneT || (S.doneT = t)) + (top ? 1 : .2); putChip(say, "typ", say.length > 48 ? 11 : 13.5, W * .5, H * .725, -.02, t, t1); if (top) putChip("YOU BELONG TO SINA NOW", "blk", 24, W * .5, H * .785, .03, t, t1 + .6); if (D.pct != null) putChip("more questions than " + D.pct + "% of your promo", "emb", 11, W * .5, H * (top ? .845 : .785), .015, t, t1 + 1); }
+    if (done) { var q = S.q, say = q >= 3000 ? TR("At this point it studies and you just hold the phone.", "Chedd l ecran kamel. Khrej chwiya.") : q >= 1500 ? TR("It left the dish. You should try leaving the library.", "Khrej men l bwata. B7al 7yatek.") : q >= 500 ? TR("At least someone got out of their room.", "Khrej men l bwata. Bzzez.") : q >= 100 ? TR("It grew. Slower than your excuses.", "Bda kaykber. Hiwaya, machi 3ada.") : TR("Not even the bacteria wants a relationship with you. Says a lot.", "No9ta we7da. 7tta l mold 7chem."), t1 = (S.doneT || (S.doneT = t)) + (top ? 1 : .2); putChip(say, "typ", say.length > 48 ? 11 : 13.5, W * .5, H * .725, -.02, t, t1); if (top) { putChip("STAGE 3: CLICKER", "blk", 24, W * .5, H * .785, .03, t, t1 + .6); if (!S.sfx && t >= t1 + .6) { S.sfx = 1; if (!S.still && SOUND()) clickSfx(); } } if (D.pct != null) putChip("more questions than " + D.pct + "% of your promo", "emb", 11, W * .5, H * (top ? .845 : .785), .015, t, t1 + 1); }
   } },
 { name: "5 Accuracy: hold to charge the jump", need: function () { return D.q > 0; }, bg: "#12302d", back: ["bgheart", .08, 1.5, .1], amt: true, hold: true, shake: function (S) { return S.jt === undefined && S.down ? (S.ch || 0) * 7 : S.land || 0; },
   setup: function (S) { S.v = D.acc; if (STILL) S.jt = -30; },
@@ -313,7 +325,7 @@ var SC = [
 
 
 /* ---------- player ---------- */
-var stage, cv, c, W = 0, H = 0, FULL = 0, TOP = 0, DPR = 1, STEP = 0, STILL = false, D = {}, IM = {};
+var stage, cv, c, W = 0, H = 0, FULL = 0, TOP = 0, DPR = 1, STEP = 0, STILL = false, D = {}, IM = {}, SOUND = function () { return true; };
 var LANG = "en"; function TR(en) { return en; }
 function fit() { DPR = Math.min(window.devicePixelRatio || 1, 2); W = stage.clientWidth; FULL = stage.clientHeight; H = FULL - TOP; cv.width = W * DPR; cv.height = FULL * DPR; c.setTransform(DPR, 0, 0, DPR, 0, 0); }
 var loaded = null;
@@ -323,7 +335,7 @@ function load(base) { if (loaded) return loaded;
 
 /* mount(el, data, opt): plays the slides inside el. data is the student's year, opt = { base, top, reduce, onChange(i, n, scene), onEnd() } */
 export function mount(el, data, opt) {
-  opt = opt || {}; stage = el; D = data; TOP = opt.top || 0; STILL = !!opt.reduce;
+  opt = opt || {}; stage = el; D = data; TOP = opt.top || 0; STILL = !!opt.reduce; if (opt.sound) SOUND = opt.sound;
   cv = document.createElement("canvas"); cv.setAttribute("aria-hidden", "true"); cv.style.cssText = "position:absolute;inset:0;width:100%;height:100%;display:block"; stage.insertBefore(cv, stage.firstChild); c = cv.getContext("2d");
   var cur = 0, S = null, t0 = 0, last = 0, ready = false, dead = false, downAt = 0, raf = 0, drawn = false;
   function list() { return SC.filter(function (sc) { return !sc.need || sc.need(); }); }

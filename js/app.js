@@ -3635,7 +3635,7 @@
       var st = ov.querySelector(".wr-st"), box = ov.querySelector(".wr-cg"), ui = ov.querySelector(".wr-cg-ui"), bars = ov.querySelector(".wr-bars"), again = false;
       var top = Math.round(ov.querySelector(".wr-top").getBoundingClientRect().bottom - box.getBoundingClientRect().top + 4);
       st.style.setProperty("--cgtop", top + "px");
-      cg = M.mount(box, CD, { base: new URL("files/wrapped/", document.baseURI).href, top: top, reduce: reduce, onEnd: close, sound: function () { return !mus.held; }, onChange: function (i, n, sc) {
+      cg = M.mount(box, CD, { base: new URL("files/wrapped/", document.baseURI).href, top: top, reduce: reduce, onEnd: close, onChange: function (i, n, sc) {
         st.style.background = sc.bg;
         if (bars.children.length !== n) bars.innerHTML = new Array(n + 1).join("<i></i>");
         [].forEach.call(bars.children, function (b, k) { b.className = k < i ? "done" : k === i ? "on" : ""; });

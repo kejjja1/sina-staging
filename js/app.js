@@ -4064,7 +4064,10 @@
         Object.keys(all).forEach(function (k) { var v = all[k] || {}; if (k !== c.uid && yr && v.y && String(v.y).slice(0, 2) !== yr.slice(0, 2)) return; list.push({ uid: k, q: k === c.uid ? Math.max(+v.q || 0, x.q) : +v.q || 0, n: nm[k] && nm[k].n ? String(nm[k].n) : hl[k] && hl[k].n ? String(hl[k].n).slice(0, 20) : "" }); });
         /* the board only carries students with a username, so every place on it is a real name. the student looking at it always counts, named or not */
         list = list.filter(function (v) { return v.n || v.uid === c.uid; });
-        list.sort(function (a, b) { return b.q - a.q; }); list.forEach(function (v, k) { if (v.uid === c.uid) me = k; });
+        list.sort(function (a, b) { return b.q - a.q; });
+        /* one student on two devices is two entries under the same username: keep the higher one, so nobody holds two places */
+        var seen = {}; list = list.filter(function (v) { var key = String(v.n || "").toLowerCase().trim(); if (!key) return true; if (seen[key]) { if (v.uid === c.uid) seen[key].uid = c.uid; return false; } seen[key] = v; return true; });
+        list.forEach(function (v, k) { if (v.uid === c.uid) me = k; });
         cb(list, me);
       });
     }).catch(function () { cb(null); });

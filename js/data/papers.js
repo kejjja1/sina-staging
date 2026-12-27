@@ -23601,12 +23601,12 @@ SINA.papers = [
      "Stria medullaris"
     ],
     "answer": 0,
-    "why": "The rhomboid fossa.",
+    "why": "The rhomboid fossa is the floor itself. The other three are landmarks on that floor: they lie on it but do not form it.",
     "notes": [
      "",
-     "A bulge on the floor.",
-     "A bump on the floor.",
-     "Fibres crossing the floor."
+     "A bulge on the floor, not the floor itself.",
+     "A bump on the floor, not the floor itself.",
+     "Lies on the floor as a landmark, but does not form it."
     ]
    },
    {

@@ -57968,11 +57968,11 @@ SINA.lectures["anat3-brainstem"] = {
     "Rhomboid fossa"
    ],
    "answer": 3,
-   "why": "The floor is the rhomboid fossa, a diamond-shaped depression on the back of the pons and upper medulla; the medial eminence, facial colliculus and stria medullaris are landmarks on it.",
+   "why": "The floor itself is the rhomboid fossa, a diamond-shaped depression on the back of the pons and upper medulla. The medial eminence, facial colliculus and stria medullaris are landmarks on that floor: they lie on it but do not form it.",
    "notes": [
-    "Fibres crossing the floor.",
-    "A bulge in the floor, not the floor.",
-    "A landmark in the floor, marking its midline.",
+    "Lies on the floor as a landmark, but does not form it.",
+    "A bulge on the floor, not the floor itself.",
+    "A landmark on the floor along its midline, not the floor itself.",
     ""
    ],
    "tags": [
@@ -57987,9 +57987,9 @@ SINA.lectures["anat3-brainstem"] = {
     null
    ],
    "whyNot": [
-    "Fibres crossing the floor.",
-    "A bulge in the floor, not the floor.",
-    "A landmark in the floor, marking its midline.",
+    "Lies on the floor as a landmark, but does not form it.",
+    "A bulge on the floor, not the floor itself.",
+    "A landmark on the floor along its midline, not the floor itself.",
     null
    ],
    "origin": {

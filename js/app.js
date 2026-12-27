@@ -3458,7 +3458,9 @@
   function wrFmt(n) { return Number(n || 0).toLocaleString("en-US"); }
   function wrDate(d) { if (!d) return ""; var p = d.split("-"); return p[2] + "/" + p[1] + "/" + p[0]; }   /* 14/09/2026 */
   /* the card that announces it, once a visit, until it has been opened */
+  function wrHome() { var h = location.hash; return !h || h === "#" || h === "#/"; }
   function wrInvite() {
+    if (!wrHome()) return;   /* only on the home page, so it never sits over a quiz or a lecture */
     if (!wrShown() || store.get(WR.key + "open", false) || document.getElementById("wr-inv")) return;
     try { if (sessionStorage.getItem("sina:wrLater")) return; } catch (e) {}
     var w = document.getElementById("welcome"); if (w && !w.hidden) return;
@@ -5097,10 +5099,15 @@
     var subs = [], bySub = {};
     all.forEach(function (c) { vbSubs(c).forEach(function (sid) { if (!bySub[sid]) { bySub[sid] = []; subs.push(sid); } bySub[sid].push(c); }); });
     var cfg = store.get("sina:cbcfg", {}), pick = (cfg.subs || subs).filter(function (x) { return bySub[x]; });
-    var filt = cfg.filt || ["unseen"], mode = cfg.mode || "tutor", timed = cfg.timed || "untimed", size = cfg.size || 20;
+    var filt = cfg.filt || ["unseen"], mode = cfg.mode || "tutor", timed = cfg.timed || "untimed", size = cfg.size || 20, off = cfg.off || [];
+    /* topics: a subject's sub-modules (Neurophysiology, Renal physiology...), all on unless the student turns one off */
+    function grps(sid) { return ((subjectById(sid) || {}).groups || []).filter(function (g) { return (g.items || []).length; }); }
+    function grpNames(sid, c) { return grps(sid).filter(function (g) { return g.items.some(function (it) { return c.lecs.indexOf(it.id) > -1; }); }).map(function (g) { return g.name; }); }
+    function grpOn(sid, c) { var n = grpNames(sid, c); return !n.length || n.some(function (g) { return off.indexOf(sid + "|" + g) < 0; }); }
+    function inPick(c) { return vbSubs(c).some(function (sid) { return pick.indexOf(sid) > -1 && grpOn(sid, c); }); }
     function st() { return { vb: store.get("sina:vb", {}), mk: store.get("sina:vbmark", {}) }; }
     function kind(c, x) { var e = x.vb[c.id]; return { unseen: !e, wrong: !!e && !e[1], marked: !!x.mk[c.id], all: true }; }
-    function pool() { var x = st(); return all.filter(function (c) { if (!vbSubs(c).some(function (x) { return pick.indexOf(x) > -1; })) return false; var k = kind(c, x); return filt.indexOf("all") > -1 || filt.some(function (f) { return k[f]; }); }); }
+    function pool() { var x = st(); return all.filter(function (c) { if (!inPick(c)) return false; var k = kind(c, x); return filt.indexOf("all") > -1 || filt.some(function (f) { return k[f]; }); }); }
     function seg(k, opts, cur) { return '<div class="pq-seg" role="group" data-k="' + k + '">' + opts.map(function (o) { return '<button type="button" data-v="' + o[0] + '" aria-pressed="' + (o[0] === String(cur)) + '">' + o[1] + "</button>"; }).join("") + "</div>"; }
     function draw() {
       var x = st(), done = 0, first = 0, rows = "";
@@ -5110,7 +5117,14 @@
         rows += '<label class="cb-sub"><input type="checkbox" value="' + sid + '"' + (pick.indexOf(sid) > -1 ? " checked" : "") + '><span class="cb-sn">' + esc((subjectById(sid) || {}).name || sid) + '</span><span class="cb-sm">' + d + " of " + cs.length + " done" + (d ? " · " + Math.round(r / d * 100) + "% right" : "") + '</span><span class="cb-bar" aria-hidden="true"><i style="width:' + Math.round(d / cs.length * 100) + '%"></i></span></label>';
       });
       var cnt = { unseen: 0, wrong: 0, marked: 0, all: 0 };
-      all.forEach(function (c) { if (!vbSubs(c).some(function (y) { return pick.indexOf(y) > -1; })) return; var k = kind(c, x); for (var f in cnt) if (k[f]) cnt[f]++; });
+      all.forEach(function (c) { if (!inPick(c)) return; var k = kind(c, x); for (var f in cnt) if (k[f]) cnt[f]++; });
+      var topics = "";
+      pick.forEach(function (sid) {
+        var gs = grps(sid).map(function (g) { return { name: g.name, n: bySub[sid].filter(function (c) { return grpNames(sid, c).indexOf(g.name) > -1; }).length }; }).filter(function (g) { return g.n; });
+        if (gs.length < 2) return;
+        topics += '<div class="cb-row"><span class="cb-l">' + esc((subjectById(sid) || {}).name || sid) + '</span><div class="cb-fs" role="group" aria-label="' + esc((subjectById(sid) || {}).name || sid) + ' topics">' +
+          gs.map(function (g) { return '<button type="button" class="cb-t" data-k="' + esc(sid + "|" + g.name) + '" aria-pressed="' + (off.indexOf(sid + "|" + g.name) < 0) + '">' + esc(g.name) + " <span>" + g.n + "</span></button>"; }).join("") + "</div></div>";
+      });
       var fl = [["unseen", "Unseen"], ["wrong", "Incorrect"], ["marked", "Marked"], ["all", "All"]].map(function (f) {
         return '<button type="button" class="cb-f" data-f="' + f[0] + '" aria-pressed="' + (filt.indexOf(f[0]) > -1) + '">' + f[1] + ' <span>' + cnt[f[0]] + "</span></button>"; }).join("");
       var n = pool().length, go = Math.min(n, size);
@@ -5119,6 +5133,7 @@
         '<header class="cb-head"><h1>Case bank</h1><p class="lede">Short clinical cases, one question each, from all five S3 subjects.</p>' +
         '<div class="cb-prog"><div class="cb-prog-t"><span><b>' + done + "</b> of " + all.length + " cases done</span>" + (done ? "<span><b>" + Math.round(first / done * 100) + "%</b> right the first time</span>" : "") + '</div><span class="cb-bar big" aria-hidden="true"><i style="width:' + pct + '%"></i></span></div></header>' +
         '<section class="cb-box"><div class="cb-h"><h2>Subjects</h2><button type="button" class="pq-link" id="cb-allsub">' + (pick.length === subs.length ? "Clear all" : "Pick all") + '</button></div><div class="cb-subs">' + rows + "</div></section>" +
+        (topics ? '<section class="cb-box cb-set cb-topics"><div class="cb-h"><h2>Topics</h2><button type="button" class="pq-link" id="cb-alltop">' + (off.length ? "Pick all" : "Clear all") + '</button></div>' + topics + "</section>" : "") +
         '<section class="cb-box cb-set"><h2>Your block</h2>' +
         '<div class="cb-row"><span class="cb-l">Cases</span><div class="cb-fs" role="group" aria-label="Which cases">' + fl + "</div></div>" +
         '<div class="cb-row"><span class="cb-l">Mode</span>' + seg("mode", [["tutor", "Tutor: answer after each case"], ["exam", "Exam: answers at the end"]], mode) + "</div>" +
@@ -5129,6 +5144,11 @@
       var root = document.querySelector(".cb");
       root.querySelectorAll(".cb-sub input").forEach(function (b) { b.onchange = function () { pick = [].filter.call(root.querySelectorAll(".cb-sub input"), function (y) { return y.checked; }).map(function (y) { return y.value; }); save(); draw(); }; });
       root.querySelector("#cb-allsub").onclick = function () { pick = pick.length === subs.length ? [] : subs.slice(); save(); draw(); };
+      root.querySelectorAll(".cb-t").forEach(function (b) { b.onclick = function () { var k = b.dataset.k, at = off.indexOf(k); if (at > -1) off.splice(at, 1); else off.push(k); save(); draw(); }; });
+      var allTop = root.querySelector("#cb-alltop");
+      if (allTop) allTop.onclick = function () {
+        if (off.length) off = []; else pick.forEach(function (sid) { grps(sid).forEach(function (g) { off.push(sid + "|" + g.name); }); });
+        save(); draw(); };
       root.querySelectorAll(".cb-f").forEach(function (b) { b.onclick = function () {
         var f = b.dataset.f;
         if (f === "all") filt = ["all"]; else { filt = filt.filter(function (y) { return y !== "all"; }); var at = filt.indexOf(f); if (at > -1) filt.splice(at, 1); else filt.push(f); if (!filt.length) filt = ["all"]; }
@@ -5137,7 +5157,7 @@
         var k = sg.dataset.k, v = b.dataset.v; if (k === "mode") mode = v; else if (k === "timed") timed = v; else size = +v; save(); draw(); }; }); });
       root.querySelector("#cb-go").onclick = start;
     }
-    function save() { store.set("sina:cbcfg", { subs: pick, filt: filt, mode: mode, timed: timed, size: size }); }
+    function save() { store.set("sina:cbcfg", { subs: pick, filt: filt, mode: mode, timed: timed, size: size, off: off }); }
     function start() {
       var qs = pickFresh(pool().map(vbItem), size).map(shuffleQ);
       if (!qs.length) return;
@@ -6920,6 +6940,7 @@
     if (isOpen()) closeDrawer();
     closePhoneSearch();
     if (parts[0] !== "wrapped") setTimeout(wrInvite, 1600);
+    if (!wrHome()) { var wrCard = document.getElementById("wr-inv"); if (wrCard) wrCard.remove(); }
     if (!wrPubDone) setTimeout(wrPublish, 6000);   /* Sina Wrapped 2026: the card once a visit until it is opened */
     if (parts[0] === "wrapped" || parts[0] === "wrapped-preview") { var wrPrev = parts[0] === "wrapped-preview"; location.replace("#/"); setTimeout(function () { if (wrPrev ? wrOn() : wrShown()) wrOpen(); }, 400); return; }
     if (!parts.length) { homeView(); return; }   /* no note this release: to show one again, write it in homeNote, give it a fresh NOTE_KEY and call it here */

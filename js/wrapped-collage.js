@@ -256,41 +256,25 @@ var SC = [
   } },
 { name: "9 Top 5: the podium", ui: "rank", bg: "#1d6b4f", back: ["bgplate", .1, 1.35, -.1], amt: true, shake: function (S) { return S.sh || 0; },
   setup: function (S) { top5Setup(S); },
-  draw: function (S, t) { var CR = ["octo", "boxface", "kingcrab", "lips", "octo2"], PX = [.5, .32, .68, .14, .86], PH = [.2, .155, .125, .095, .07], CH = [.105, .09, .095, .068, .07], base = H * .61, pw = W * .168, i; S.sh = 0;
+  draw: function (S, t) { var CR = ["octo", "boxface", "kingcrab", "lips", "octo2"], PX = [.5, .32, .68, .14, .86], PH = [.2, .155, .125, .095, .07], CH = [.105, .09, .095, .068, .07], T0 = .7, GAP = .85, base = H * .61, pw = W * .168, i; S.sh = 0;
     putChip("TOP 5 OF 2026", "crm", 32, W * .5, H * .075, .02, t, .2);
-    /* a race first: five blocks grow as their counts tick up, with no names on them, and the one in the middle comes from behind. then the names are uncovered from fifth to first */
-    var R0 = 1.3, R1 = 6.1, TD = R1 + 8.3; function tp(i) { return R0; } function t0(i) { return [TD, R1 + 4.2, R1 + 3, R1 + 1.9, R1 + 1.1][i]; } var TR = TD, TF = TD + 1.3, u = clamp((t - R0) / (R1 - R0), 0, 1);
-    function grow(i) { var m = 1 - u; return i === 0 ? (u < .72 ? .42 * Math.pow(u / .72, 1.3) : .42 + .58 * (1 - Math.pow(1 - (u - .72) / .28, 2))) : i === 1 ? 1 - Math.pow(m, 2.2) : i === 2 ? Math.pow(u, .9) : i === 3 ? 1 - Math.pow(m, 1.6) : Math.pow(u, 1.3); }
-    /* when the winner is named the whole picture pushes in and back out, twice, the way a quiz show does it */
-    var za = t - TR, zz = za > 0 && za < 1.5 && !STILL ? 1 + .09 * Math.abs(Math.sin(za * Math.PI / .75)) * (1 - za / 1.5) : 1; if (zz !== 1) { c.translate(W * .5, base - H * .16); c.scale(zz, zz); c.translate(-W * .5, -(base - H * .16)); }
-    /* the crowd is there from the start, standing still in the dark. it goes off when the winner is named */
-    top5Crowd(S, t, .4, .7, .76, TD);
-    var lit = clamp((t - (R1 + .5)) / .5, 0, 1) * (1 - clamp((t - TF) / .8, 0, 1)), dim = lit * .55; if (dim > 0) { c.fillStyle = "rgba(8,14,12," + dim + ")"; c.fillRect(-40, -260, W + 80, H + 500); }
-    function beam(lx, tx, wd, al) { if (al <= 0) return; c.save(); c.globalAlpha = al; c.fillStyle = "#f6df3a"; c.beginPath(); c.moveTo(lx - 5, -30); c.lineTo(lx + 5, -30); c.lineTo(tx + wd, base + 4); c.lineTo(tx - wd, base + 4); c.closePath(); c.fill(); c.beginPath(); c.ellipse(tx, base + 4, wd, 6, 0, 0, TAU); c.fill(); c.restore(); }
-    var fl = function (a) { return a < 0 ? 0 : a < .1 ? 1 : a < .18 ? 0 : a < .3 ? 1 : a < .36 ? .3 : 1; };
-    beam(W * .86, W * PX[2], pw * .7, fl(t - t0(2)) * .2 * lit); beam(W * .14, W * PX[1], pw * .7, fl(t - t0(1)) * .2 * lit);
-    /* the wait: the winner's lamp stutters, two beams search the stage and close in, everything starts to rattle, the lights cut out for a beat, and then the name lands */
-    var w0 = t0(1) + .9, wt = t - w0, wl = TD - w0, black = t > TD - .35 && t < TD;
-    if (wt > 0 && t < TD - .35) { var lk = clamp((wt - (wl - 1.9)) / 1.3, 0, 1), sw2 = 1 - lk * lk * (3 - 2 * lk), q1 = W * .5 + Math.sin(wt * 1.7) * W * .36 * sw2, q2 = W * .5 + Math.sin(wt * 1.25 + 2.4) * W * .4 * sw2; beam(W * .3, q1, pw * .6, .17 * lit); beam(W * .7, q2, pw * .6, .17 * lit); if (wt > wl - 2.2 && !STILL) S.sh = 1.5 + clamp((wt - (wl - 2.2)) / 1.6, 0, 1) * 5; }
-    var stut = wt > 0 && t < TD - .35 ? (Math.floor(wt * 10) % 9 === 0 || Math.floor(wt * 10) % 13 === 5 ? .25 : 1) : 1; beam(W * .5, W * PX[0], pw * .75, black ? 0 : fl(wt) * .24 * lit * stut);
-    if (black && !STILL) { c.fillStyle = "rgba(4,8,7,.8)"; c.fillRect(-40, -260, W + 80, H + 500); }
-    if (t > R1 && t < R1 + .12) S.sh = 5; if (t > TD && t < TD + .1) S.sh = 16;
+    function t0(i) { return T0 + (4 - i) * GAP + (i === 0 ? .7 : 0); } var TF = t0(0) + 1.5;
     if (!S.rows.length) putChip(D.top ? "No one on the board yet." : D.rankOff ? "The ranking is not available right now." : "The ranking is loading.", "typ", 13, W * .5, H * .4, -.02, t, .8);
-    for (i = 4; i >= 0; i--) { if (!S.rows[i]) continue; var a = t - t0(i); if (t < tp(i)) continue; var r = S.rows[i], x = W * PX[i], g = grow(i), hf = H * PH[i], h = Math.max(7, hf * g), top = base - h, bb = boil("pl" + i, .9), im = IM.bgnews;
-      /* the block: newsprint, growing from the floor. its number is stamped on once the race is over */
-      c.save(); c.translate(x + bb[0], bb[1]); c.rotate(bb[2] * .5 + (i % 2 ? .012 : -.012)); c.shadowColor = "rgba(0,0,0,.4)"; c.shadowBlur = 9; c.shadowOffsetY = 5; c.fillStyle = "#fbf7ee"; c.fillRect(-pw / 2 - 3, top - 3, pw + 6, base - top + 6); c.shadowColor = "transparent"; c.fillStyle = i === 0 && t > R1 ? YEL : CREAM; c.fillRect(-pw / 2, top, pw, base - top);
-      c.save(); c.beginPath(); c.rect(-pw / 2, top, pw, base - top); c.clip(); c.globalAlpha = i === 0 && t > R1 ? .16 : .3; c.drawImage(im.s, im.s.width * (.1 + i * .15), im.s.height * .25, im.s.width * .22, im.s.width * .22 * (H * .2) / pw, -pw / 2, top, pw, H * .2); c.restore();
-      if (t > R1 + .2) { var nk = clamp((t - R1 - .2) / .12, 0, 1); c.globalAlpha = nk; c.fillStyle = INK; c.font = "400 " + Math.round(Math.min(pw * .62, hf * .8) * (1.5 - nk * .5)) + "px Anton"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText(String(i + 1), 0, top + (base - top) / 2 + 2); c.globalAlpha = 1; } c.restore();
-      /* its owner rides it up */
-      var ch = H * CH[i], y = top - ch * .5 + 3, b = t - TD, hop = t > TD + .15 ? Math.abs(Math.sin((t - TD) * 6.5 + i)) * 5 : 0, pz = i === 0 && b > 0 && !STILL ? 1 + .07 * Math.max(0, Math.sin(b * 5.5)) * clamp(1 - b / 3.2, 0, 1) : 1, ka = clamp((t - R0) / .3, 0, 1);
-      c.save(); c.translate(x, y - hop + ch * .5); c.scale(pz, pz); c.translate(0, -ch * .5); spr(CR[i], bb[0], bb[1], ch, bb[2] + (i % 2 ? .04 : -.04), ka); c.restore();
-      var ny = top - ch - 14 - (i === 0 ? 40 : 0), nr = i % 2 ? .04 : -.04;
-      if (t < t0(i)) putChip("? ? ?", "emb", 12, x, ny, nr, t, R0 + .3); else putChip(r.name.length > 12 ? r.name.slice(0, 11) + "\u2026" : r.name, r.me ? "emy" : "emb", r.name.length > 8 ? 9 : 12, clamp(x, 44, W - 44), ny, nr, t, t0(i));
-      putChip(fmt(u < 1 ? Math.round(r.v * g / 10) * 10 : r.v), "typ", 10, x, ny + 17, -nr * .75, t, R0 + .42);
+    for (i = 4; i >= 0; i--) { if (!S.rows[i]) continue; var a = t - t0(i); if (a < 0) continue; var r = S.rows[i], x = W * PX[i], h = H * PH[i], up = 1 - Math.pow(1 - clamp(a / .4, 0, 1), 3), top = base - h * up, bb = boil("pl" + i, .9), im = IM.bgnews;
+      /* the plinth: a block of newsprint pushed up from below, with its number in block type */
+      c.save(); c.translate(x + bb[0], bb[1]); c.rotate(bb[2] * .5 + (i % 2 ? .012 : -.012)); c.shadowColor = "rgba(0,0,0,.4)"; c.shadowBlur = 9; c.shadowOffsetY = 5; c.fillStyle = "#fbf7ee"; c.fillRect(-pw / 2 - 3, top - 3, pw + 6, base - top + 6); c.shadowColor = "transparent"; c.fillStyle = i === 0 ? YEL : CREAM; c.fillRect(-pw / 2, top, pw, base - top);
+      c.save(); c.beginPath(); c.rect(-pw / 2, top, pw, base - top); c.clip(); c.globalAlpha = i === 0 ? .16 : .3; c.drawImage(im.s, im.s.width * (.1 + i * .15), im.s.height * .25, im.s.width * .22, im.s.width * .22 * (H * .2) / pw, -pw / 2, top, pw, H * .2); c.restore();
+      c.fillStyle = INK; c.font = "400 " + Math.round(Math.min(pw * .62, h * .8)) + "px Anton"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText(String(i + 1), 0, top + (base - top) / 2 + 2); c.restore();
+      /* its owner drops in from above and lands with a small bounce */
+      var b = a - .35; if (b < 0) continue; var ch = H * CH[i], fall = clamp(b / .28, 0, 1), y = lerp(-ch, top - ch * .5 + 3, fall * fall), bn = b > .28 ? Math.abs(Math.sin((b - .28) * 14)) * 9 * Math.exp(-(b - .28) * 6) : 0, sq = b > .28 && b < .4 ? .12 : 0, hop = t > TF + 1.9 ? Math.abs(Math.sin((t - TF) * 6.5 + i)) * 5 : 0;
+      if (b > .28 && b < .36) S.sh = i === 0 ? 14 : 4;
+      c.save(); c.translate(x, y - bn - hop + ch * .5); c.scale(1 + sq, 1 - sq); c.translate(0, -ch * .5); spr(CR[i], bb[0], bb[1], ch, bb[2] + (i % 2 ? .04 : -.04)); c.restore();
+      var ny = top - ch - 12 - (i === 0 ? 40 : 0); putChip(r.name.length > 12 ? r.name.slice(0, 11) + "\u2026" : r.name, r.me ? "emy" : "emb", r.name.length > 8 ? 9 : 12, clamp(x, 44, W - 44), ny, i % 2 ? .04 : -.04, t, t0(i) + .7); putChip(fmt(r.v), "typ", 10, x, ny + 17, i % 2 ? -.03 : .03, t, t0(i) + .82);
       /* the winner gets a paper crown, taped on crooked */
-      if (i === 0 && b > .3) { var kc = placed(t, TD + .3); if (kc) { var cw = ch * .34, cx2 = x + 2, cy2 = top - ch + 2 - hop, j; c.save(); c.globalAlpha = kc[4]; c.translate(cx2 + kc[2] * .3, cy2 + kc[3] * .5); c.rotate(-.2 + kc[1]); c.scale(kc[0], kc[0]); c.lineJoin = "round"; c.beginPath(); c.moveTo(-cw / 2, cw * .3); for (j = 0; j < 4; j++) { c.lineTo(-cw / 2 + j * cw / 3, -cw * .38); if (j < 3) c.lineTo(-cw / 2 + (j + .5) * cw / 3, -cw * .02); } c.lineTo(cw / 2, cw * .3); c.closePath(); c.strokeStyle = "#fbf7ee"; c.lineWidth = 5; c.shadowColor = "rgba(0,0,0,.4)"; c.shadowBlur = 5; c.shadowOffsetY = 2; c.stroke(); c.shadowColor = "transparent"; c.fillStyle = YEL; c.fill(); c.strokeStyle = INK; c.lineWidth = 1.2; c.stroke(); c.restore(); tape(cx2 + cw * .42, cy2 + 2, 24, .7, t, TD + .5); } }
+      if (i === 0 && b > .75) { var kc = placed(t, t0(0) + 1.1); if (kc) { var cw = ch * .34, cx2 = x + 2, cy2 = top - ch + 2 - bn - hop, j; c.save(); c.globalAlpha = kc[4]; c.translate(cx2 + kc[2] * .3, cy2 + kc[3] * .5); c.rotate(-.2 + kc[1]); c.scale(kc[0], kc[0]); c.lineJoin = "round"; c.beginPath(); c.moveTo(-cw / 2, cw * .3); for (j = 0; j < 4; j++) { c.lineTo(-cw / 2 + j * cw / 3, -cw * .38); if (j < 3) c.lineTo(-cw / 2 + (j + .5) * cw / 3, -cw * .02); } c.lineTo(cw / 2, cw * .3); c.closePath(); c.strokeStyle = "#fbf7ee"; c.lineWidth = 5; c.shadowColor = "rgba(0,0,0,.4)"; c.shadowBlur = 5; c.shadowOffsetY = 2; c.stroke(); c.shadowColor = "transparent"; c.fillStyle = YEL; c.fill(); c.strokeStyle = INK; c.lineWidth = 1.2; c.stroke(); c.restore(); tape(cx2 + cw * .42, cy2 + 2, 24, .7, t, t0(0) + 1.3); } }
     }
-    putChip(S.rows[0] && S.rows[0].me ? "First place. Your screen time is a medical condition." : S.me < 5 ? "On the podium. Go on, tell everyone." : D.meRank >= 5 ? "Number " + (D.meRank + 1) + ". The crowd has better signs anyway." : "Not on the podium. The crowd has better signs anyway.", "typ", 12, W * .5, H * .628, -.02, t, TD + 1.5);
+    putChip(S.rows[0] && S.rows[0].me ? "First place. Your screen time is a medical condition." : S.me < 5 ? "On the podium. Go on, tell everyone." : D.meRank >= 5 ? "Number " + (D.meRank + 1) + ". The crowd has better signs anyway." : "Not on the podium. The crowd has better signs anyway.", "typ", 12, W * .5, H * .628, -.02, t, TF + .2);
+    top5Crowd(S, t, TF + .5, .7, .76);
   } },
 { name: "10 Finale: the file is closed", ui: "share", bg: "#1b1c1f", back: ["bgheart", .08, 1.5, -.12], shake: function (S) { return S.sh || 0; },
   setup: function (S) { var R = rng(23), i; S.it = ["moth4", "hopper", "heart", "octo", "jelly", "bat1", "lips", "frogr", "louse", "gibbon"].map(function (n, i) { var a = R() * TAU; return { n: n, x: W / 2 + Math.cos(a) * W, y: H * .42 + Math.sin(a) * H * .7, t0: .5 + i * .2, r: (R() - .5) * 2, h: 60 + R() * 50 }; }); S.pt = []; S.boom = false; },

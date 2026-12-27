@@ -6,7 +6,7 @@ SINA.lectures["biochem-preanalytical"] = {
  "group": "Basics and hormones",
  "title": "Preanalytical phase of biochemical analyses",
  "sourceFile": "1 Preanalytical phase of Biochemical analyzes.pdf (Clinical Biochemistry, Prof. Nabiha Kamal)",
- "sourceUrl": "https://drive.google.com/file/d/1dIG2eLH2KA9Q74BGxk9ZJVan6HQncfQ5/view?usp=drivesdk",
+ "sourceUrl": "https://drive.google.com/file/d/1eWBnBjc_Fz0GozW1YdUaK0cMPpDa58jf/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -7815,7 +7815,7 @@ SINA.lectures["biochem-insulin"] = {
  "group": "Basics and hormones",
  "title": "Insulin",
  "sourceFile": "4 Insulin.pdf (Clinical Biochemistry, Prof. Nabiha Kamal, 2026-2027)",
- "sourceUrl": "https://drive.google.com/file/d/1CGzJDFSIzpEzlHL_f75t_el9ORRSPRiI/view?usp=drivesdk",
+ "sourceUrl": "https://drive.google.com/file/d/17fqw8ztfOaYi3xLVCleFI09iNkUJx7xp/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> If your professor says something different, trust your professor.",
  "summary": [
   {
@@ -54653,7 +54653,7 @@ SINA.lectures["biochem-thyroid"] = {
  "group": "Basics and hormones",
  "title": "Thyroid hormones",
  "sourceFile": "2 Thyroid hormones.pdf (Clinical Biochemistry, Lecture 02, Prof. Nabiha Kamal, 2026-2027)",
- "sourceUrl": "https://drive.google.com/file/d/1NcDOdyB1yDbZzdqC1bdBd0wcICJO1cv9/view?usp=drivesdk",
+ "sourceUrl": "https://drive.google.com/file/d/15e4Tn0WFJNFnCXswPfM73zFAlmc7IMWY/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> Slides that only show pictures are covered in outline. If your professor says something different, trust your professor.",
  "summary": [
   {

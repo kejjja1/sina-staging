@@ -1570,6 +1570,10 @@
   function midLecs(s) { var m = subjectMid(s), o = {}; if (m) m.groups.forEach(function (g) { g.items.forEach(function (id) { o[id] = 1; }); }); return o; }
   var MOFF = null;
   function qOffMid(lid, q) { return false;  if (!MOFF) { MOFF = {}; Object.keys(S.midOff || {}).forEach(function (l) { MOFF[l] = {}; S.midOff[l].forEach(function (k) { MOFF[l][k] = 1; }); }); } return !!(MOFF[lid] && MOFF[lid][qKey(q)]); }
+  /* final-exam scope: whole lectures in SINA.offExam, and questions on greyed-out slide content in SINA.finOff */
+  var FOFF = null;
+  function lecOffFin(lid) { return (S.offExam || []).indexOf(lid) > -1; }
+  function qOffFin(lid, q) { if (lecOffFin(lid)) return true; if (!FOFF) { FOFF = {}; Object.keys(S.finOff || {}).forEach(function (l) { FOFF[l] = {}; S.finOff[l].forEach(function (k) { FOFF[l][k] = 1; }); }); } return !!(FOFF[lid] && FOFF[lid][qKey(q)]); }
   function newCount(ids) { var a = store.get("sina:asked", {}), n = 0; ids.forEach(function (id) { (S.lectures[id].mcqs || []).forEach(function (q) { if (!a[qKey(q)]) n++; }); }); return n; }
   function pickFresh(pool, want) {
     /* not-asked first, oldest-asked next, and each chosen lecture gets its fair share of the quiz */
@@ -1592,10 +1596,10 @@
     picked = picked.filter(function (id) { return S.lectures[id] && S.lectures[id].subject === s.id; });
     var count = store.get("sina:qcount", "20"), ML = midLecs(s), midOnly = false;
     function hasMid(ids) { return ids.some(function (id) { return ML[id]; }); }
-    var with3d = store.get("sina:m3dq", true), has3d = s.groups.some(function (g) { return g.items.some(function (it) { return S.lectures[it.id] && (S.lectures[it.id].mcqs || []).some(function (q) { return q.m3d; }); }); });
+    var finAll = store.get("sina:finAll", true), with3d = store.get("sina:m3dq", true), has3d = s.groups.some(function (g) { return g.items.some(function (it) { return S.lectures[it.id] && (S.lectures[it.id].mcqs || []).some(function (q) { return q.m3d; }); }); });
     /* a lecture's questions: its own, then the past-paper questions on it that came up in 2 or more exams */
     function lecQs(id) { return (S.lectures[id].mcqs || []).concat((S.repeatByLec || {})[id] || []); }
-    function qsOf(id) { return lecQs(id).filter(function (q) { return !(midOnly && ML[id] && qOffMid(id, q)) && !(q.m3d && !with3d); }); }
+    function qsOf(id) { return lecQs(id).filter(function (q) { return !(midOnly && ML[id] && qOffMid(id, q)) && !(q.m3d && !with3d) && !(!finAll && !lecOffFin(id) && qOffFin(id, q)); }); }
     /* a question shared by two lectures (e.g. one labelled picture for both ear lectures) counts once */
     function uniq(ids) { var seen = new Set(), out = []; ids.forEach(function (id) { qsOf(id).forEach(function (q) { if (!seen.has(q)) { seen.add(q); out.push(q); } }); }); return out; }
     function nQ(ids) { return uniq(ids).length; }
@@ -1621,7 +1625,7 @@
         h += '<section class="pq-g' + (open ? " open" : "") + '" data-g="' + gi + '"><div class="pq-gh"><input type="checkbox" class="gchk" data-g="' + gi + '" aria-label="All of ' + esc(g.name) + '"><button type="button" class="pq-gt" aria-expanded="' + open + '"><span class="pq-gn">' + esc(g.name) + '</span><span class="pq-gs" data-gs="' + gi + '"></span>' + CHEV + "</button></div>" +
           '<div class="pq-gl"><div class="pq-gi">' + its.map(function (it) {
             var r = stats[it.id], pc = r.total ? Math.round(r.right / r.total * 100) : 0;
-            return '<label class="pq-l" data-id="' + it.id + '"><input type="checkbox" class="lchk" data-g="' + gi + '" value="' + it.id + '"' + (picked.indexOf(it.id) > -1 ? " checked" : "") + '><span class="pq-lt">' + esc(it.title) + '</span><span class="pq-lm">' + r.right + "/" + r.total + '</span><span class="cl-bar"><i style="width:' + pc + '%"></i></span></label>';
+            return '<label class="pq-l" data-id="' + it.id + '"><input type="checkbox" class="lchk" data-g="' + gi + '" value="' + it.id + '"' + (picked.indexOf(it.id) > -1 ? " checked" : "") + '><span class="pq-lt">' + esc(it.title) + (lecOffFin(it.id) ? ' <span class="qoff">Not on the final</span>' : "") + '</span><span class="pq-lm">' + r.right + "/" + r.total + '</span><span class="cl-bar"><i style="width:' + pc + '%"></i></span></label>';
           }).join("") + "</div></div></section>";
       });
       var hasSpot = spotTasks(ids).length, hasCase = casesOf(ids).length;
@@ -1753,6 +1757,8 @@
     function start(exam) {
       store.set(key, picked);
       var pool = [], seenQ = new Set();
+      /* leaving out questions not on the final never empties a set: lectures picked that are wholly off the final keep theirs */
+      var finSkip = !finAll && picked.some(function (id) { return lecQs(id).some(function (q) { return !qOffFin(id, q); }); });
       picked.forEach(function (id) {
         var L = S.lectures[id], fig = L.visual && L.visual.figure;
         lecQs(id).forEach(function (q) {
@@ -1760,10 +1766,12 @@
           if (seenQ.has(q)) return; seenQ.add(q);
           if (qIgnored(qKey(q))) return;
           if (q.m3d && !with3d) return;
-          var off = ML[id] && qOffMid(id, q);
+          var off = ML[id] && qOffMid(id, q), fin = qOffFin(id, q);
           if (off && midOnly) return;
+          if (fin && finSkip) return;
           var c = {}; for (var k in q) c[k] = q[k];
           if (off) c._off = 1;
+          if (fin) c._fin = 1;
           c._fig = fig; c._lid = id; c._from = picked.length > 1 ? lectureTitle(id) : ""; pool.push(c);
         });
       });
@@ -1809,9 +1817,17 @@
         tb.addEventListener("click", function () { with3d = !with3d; store.set("sina:m3dq", with3d); start(exam); });
         qt3.insertBefore(tb, qt3.querySelector(".meta"));
       }
+      /* questions not on the final: shown with a label, or left out */
+      if (picked.some(function (id) { return lecQs(id).some(function (q) { return qOffFin(id, q); }); }) && picked.some(function (id) { return lecQs(id).some(function (q) { return !qOffFin(id, q); }); })) {
+        var qtf = p.querySelector(".quiz-top"), fb = document.createElement("button");
+        fb.className = "btn small-btn m3d-tgl" + (finAll ? " on" : ""); fb.type = "button"; fb.setAttribute("aria-pressed", String(!finAll));
+        fb.textContent = finAll ? "Leave out questions not on the final" : "Show questions not on the final";
+        fb.addEventListener("click", function () { finAll = !finAll; store.set("sina:finAll", finAll); start(exam); });
+        qtf.insertBefore(fb, qtf.querySelector(".meta"));
+      }
       var nMiss = missedDue(picked, lecQs).length;
       if (nMiss && !exam) { var qtm = p.querySelector(".quiz-top"), mb2 = document.createElement("button"); mb2.className = "btn small-btn"; mb2.type = "button"; mb2.textContent = "Review missed (" + nMiss + ")"; mb2.addEventListener("click", startMissed); qtm.insertBefore(mb2, qtm.querySelector(".meta")); }
-      var set = { id: "mix:" + picked.slice().sort().join("+") + ":" + count + (with3d ? "" : ":no3d") + (which !== "all" ? ":" + which : ""), mcqs: pool };
+      var set = { id: "mix:" + picked.slice().sort().join("+") + ":" + count + (with3d ? "" : ":no3d") + (finAll ? "" : ":nofin") + (which !== "all" ? ":" + which : ""), mcqs: pool };
       /* warm-up: only for practice (never an exam), and only when the lectures have enough flashcards */
       var nCards = 0; picked.forEach(function (id) { (S.lectures[id].cards || []).forEach(function (c) { if (c && (c.type === "text" || c.type === "cloze")) nCards++; }); });
       if (!exam && nCards >= 4 && cand.length >= 4) {
@@ -2851,7 +2867,7 @@
       var pic = qph ? qph : (q.target && qfig)
         ? '<div class="diagram-box qfig">' + figureSVG(qfig, { mode: "quiz", target: q.target, uid: "q" + i, options: q.options }) + "</div>"
         : "";
-      p.innerHTML = qbarHTML(i, qs.length, marked, i + 1 < qs.length ? "Next" : "Finish", false, false, true) + qMenuHTML() + '<p class="qhead">' + (q.src && srcSection(q, lec.id) < 0 ? '<span class="qsrc">' + esc(q.src) + "</span>" : "") + (q._from || q.seen ? '<span class="qfrom">' + esc(q._from || q.seen) + "</span>" : "") + (q._off ? '<span class="qoff">Not on the midterm</span>' : "") + (q.extra ? '<span class="qoff qextra">' + esc(q.extra) + "</span>" : "") + flameHTML(streak, false) + repeatHTML(q) + '</p>' + ecgProgress(done.filter(Boolean).length / qs.length) + caseHTML(q) + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, qfig)) + "</p>" + pic +
+      p.innerHTML = qbarHTML(i, qs.length, marked, i + 1 < qs.length ? "Next" : "Finish", false, false, true) + qMenuHTML() + '<p class="qhead">' + (q.src && srcSection(q, lec.id) < 0 ? '<span class="qsrc">' + esc(q.src) + "</span>" : "") + (q._from || q.seen ? '<span class="qfrom">' + esc(q._from || q.seen) + "</span>" : "") + (q._off ? '<span class="qoff">Not on the midterm</span>' : "") + (q._fin ? '<span class="qoff">Not on the final</span>' : "") + (q.extra ? '<span class="qoff qextra">' + esc(q.extra) + "</span>" : "") + flameHTML(streak, false) + repeatHTML(q) + '</p>' + ecgProgress(done.filter(Boolean).length / qs.length) + caseHTML(q) + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, qfig)) + "</p>" + pic +
         (q._fmt ? '<p class="src">' + (q._fmt === "single" ? "Choose one answer" : "Select all that apply") + "</p>" : "") + q.options.map(function (o, n) { return '<button class="opt" data-n="' + n + '" aria-pressed="false"><span class="letter">' + LET[n].toUpperCase() + "</span><span>" + esc(o) + "</span></button>"; }).join("") + '<div id="fb"></div>' + (multi ? '<div class="qdock"><button class="btn primary" id="chk" type="button" disabled>Check</button></div>' : "");
       centerTarget(p); m3dMount(p, q);
       var opts = p.querySelectorAll(".opt");
@@ -5229,7 +5245,7 @@
   }
   function caseHTML(q) {
     var c = q.case; if (!c) return "";
-    return '<div class="case-box"><p class="case-h"><span>' + esc(c.title) + "</span>" + (c.of > 1 ? "<span>" + c.n + " of " + c.of + "</span>" : "") + '</p>' + (c.mix || c.off ? '<p class="case-tags">' + (c.mix ? "<span>" + esc(c.mix) + "</span>" : "") + (c.off ? '<span class="case-off">Lecture not on Canvas this year</span>' : "") + "</p>" : "") + '<p class="case-stem">' + esc(c.stem) + "</p>" +
+    return '<div class="case-box"><p class="case-h"><span>' + esc(c.title) + "</span>" + (c.of > 1 ? "<span>" + c.n + " of " + c.of + "</span>" : "") + '</p>' + (c.mix || c.off ? '<p class="case-tags">' + (c.mix ? "<span>" + esc(c.mix) + "</span>" : "") + (c.off ? '<span class="case-off">Lecture not on the final</span>' : "") + "</p>" : "") + '<p class="case-stem">' + esc(c.stem) + "</p>" +
       (c.src ? '<p class="case-real">A real patient, published in ' + esc(c.src.pub || "a medical journal") + (c.of > 1 ? ". The article and the diagnosis come after the last question.</p>" : ". The article and the diagnosis appear after you answer.</p>") : "") +
       (c.teach ? '<p class="case-real case-teach">Teaching case, built from your lectures.</p>' : "") +
       (c.v && !c.img ? "" : '<figure class="qimg case-img"><img src="' + esc(c.img || "files/cases/" + c.id + ".jpg") + '" alt="Picture for this case" loading="lazy" data-fail="parent"><figcaption>Tap the picture to enlarge it.</figcaption></figure>') + "</div>";
@@ -5265,7 +5281,7 @@
       var pic = qph || (q.target && qfig ? '<div class="diagram-box qfig">' + figureSVG(qfig, { mode: "quiz", target: q.target, uid: "x" + i, options: q.options }) + "</div>" : "");
       p.innerHTML = '<div class="exam-bar"><span class="exam-time" id="xt">' + (untimed ? fmt((Date.now() - t0) / 1000) : fmt((end - Date.now()) / 1000)) + '</span><span class="meta"></span><button class="btn small primary" id="xsub">Submit</button></div>' +
         '<div class="exam-grid">' + qs.map(function (_, k) { return '<button class="xg' + (k === i ? " cur" : "") + (sel[k].length ? " done" : "") + '" data-k="' + k + '">' + (k + 1) + "</button>"; }).join("") + "</div>" +
-        (q._off || q.extra || (q.src && srcSection(q, set.id) < 0) || repeatHTML(q) ? '<p class="qhead">' + (q.src && srcSection(q, set.id) < 0 ? '<span class="qsrc">' + esc(q.src) + "</span>" : "") + (q.seen ? '<span class="qfrom">' + esc(q.seen) + "</span>" : "") + (q._off ? '<span class="qoff">Not on the midterm</span>' : "") + (q.extra ? '<span class="qoff qextra">' + esc(q.extra) + "</span>" : "") + repeatHTML(q) + "</p>" : "") + caseHTML(q) + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, qfig)) + "</p>" + pic +
+        (q._off || q._fin || q.extra || (q.src && srcSection(q, set.id) < 0) || repeatHTML(q) ? '<p class="qhead">' + (q.src && srcSection(q, set.id) < 0 ? '<span class="qsrc">' + esc(q.src) + "</span>" : "") + (q.seen ? '<span class="qfrom">' + esc(q.seen) + "</span>" : "") + (q._off ? '<span class="qoff">Not on the midterm</span>' : "") + (q._fin ? '<span class="qoff">Not on the final</span>' : "") + (q.extra ? '<span class="qoff qextra">' + esc(q.extra) + "</span>" : "") + repeatHTML(q) + "</p>" : "") + caseHTML(q) + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, qfig)) + "</p>" + pic +
         q.options.map(function (o, k) { var on = sel[i].indexOf(k) > -1; return '<button class="opt' + (on ? " picked" : "") + '" data-n="' + k + '" aria-pressed="' + on + '"><span class="letter">' + LET[k].toUpperCase() + "</span><span>" + esc(o) + "</span></button>"; }).join("") +
         '<div class="qnav"><button class="btn" id="xp"' + (i ? "" : " disabled") + '>&larr; Previous</button><button class="btn" id="xn">' + (i + 1 < n ? "Next &rarr;" : "Review and submit") + "</button></div>";
       centerTarget(p); m3dMount(p, q);
@@ -5900,7 +5916,7 @@
       if (typeof a === "number" && typeof b === "number") return Math.max(a, b);
       return bNewer ? b : a;
     }
-    var LWW = /^sina:(mistakes|saved|resume|program|theme|qcount|pwhich|pmode|midOnly|m3dq|nick|akmode|akmix|akcount|mmView|cramOpen|last|pos|weakMid|yearAsked)$/;
+    var LWW = /^sina:(mistakes|saved|resume|program|theme|qcount|pwhich|pmode|midOnly|m3dq|finAll|nick|akmode|akmix|akcount|mmView|cramOpen|last|pos|weakMid|yearAsked)$/;
     function merge(remote) {
       var a = acc(), since = (a && a.syncedAt) || 0, mt = store.get("sina:mt", {}), changed = 0;
       Object.keys(remote.v || {}).forEach(function (k) {

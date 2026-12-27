@@ -3464,7 +3464,7 @@
     var w = document.getElementById("welcome"); if (w && !w.hidden) return;
     var x = wrStats(); if (!wrAny(x)) return;
     var c = document.createElement("div"); c.id = "wr-inv"; c.className = "wr-inv"; c.setAttribute("role", "dialog"); c.setAttribute("aria-label", "Sina Wrapped 2026");
-    c.innerHTML = '<span class="wr-inv-gift" aria-hidden="true"></span><span class="wr-inv-t"><b>Your Sina Wrapped 2026 is here</b></span><span class="wr-inv-b"><button type="button" class="btn primary" id="wr-open">Open</button><button type="button" class="wr-later" id="wr-later">Later</button></span>';
+    c.innerHTML = '<span class="wr-inv-gift" aria-hidden="true"></span><span class="wr-inv-t"><b>Your Sina Wrapped 2026 is here!</b></span><span class="wr-inv-b"><button type="button" class="btn primary" id="wr-open">Open</button><button type="button" class="wr-later" id="wr-later">Later</button></span>';
     document.body.appendChild(c); requestAnimationFrame(function () { c.classList.add("in"); });
     c.querySelector("#wr-open").onclick = function () { c.remove(); wrOpen(); };
     c.querySelector("#wr-later").onclick = function () { try { sessionStorage.setItem("sina:wrLater", "1"); } catch (e) {} c.classList.remove("in"); setTimeout(function () { c.remove(); }, 300); };

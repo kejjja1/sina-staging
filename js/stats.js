@@ -1,6 +1,8 @@
 /* Sina anonymous answer statistics.
    - Counts quiz answers per question so bad questions can be found and fixed: answered, answered correctly, which option.
-   - Sends no name, account, email, device id or time. Answers are not linked to each other.
+   - Sends no name, account, email, device id or time of day. Each answer carries only: seconds spent on the question,
+     where it was answered (lecture quiz, mixed quiz, smart quiz) and a rough accuracy band (low, middle, high) worked out
+     on this device from the student's earlier first attempts in the same lecture. Nothing else links answers together.
    - Shown to the student once as a notice at the top of their first quiz; can be turned off in Settings at any time.
    - Nothing is sent before the notice has been shown, and nothing is ever sent after "Turn off".
    - Keys used on this device start with "sinastats:"; the account sync only reads keys starting with "sina:", so they never sync.
@@ -36,6 +38,12 @@
   function readOut() { try { return JSON.parse(get(OUT) || "[]") || []; } catch (e) { return []; } }
   function writeOut(list) { if (list.length) set(OUT, JSON.stringify(list.slice(-MAX_OUT))); else { try { localStorage.removeItem(OUT); } catch (e) {} } }
   function seenSet() { try { return JSON.parse(get(SEEN) || "{}") || {}; } catch (e) { return {}; } }
+  /* accuracy band per lecture, from first attempts on this device only: null until 10 answers, then 0 low (under 50%), 1 middle, 2 high (80% and over) */
+  var ACC = "sinastats:acc";
+  function accAll() { try { return JSON.parse(get(ACC) || "{}") || {}; } catch (e) { return {}; } }
+  function band(lid) { var a = accAll()[lid]; if (!a || a[0] < 10) return null; var r = a[1] / a[0]; return r < 0.5 ? 0 : r < 0.8 ? 1 : 2; }
+  function accAdd(lid, ok) { var all = accAll(), a = all[lid] || [0, 0]; a[0]++; if (ok) a[1]++; all[lid] = a; set(ACC, JSON.stringify(all)); }
+  function modeOf(id) { id = String(id || ""); return /:smart$/.test(id) ? "smart" : /^mix:/.test(id) ? "mix" : "lec"; }
 
   document.addEventListener("sina:answer", function (e) {
     if (!collecting()) return;
@@ -50,8 +58,17 @@
     /* first attempt on this device: counts that approximate "how many different students" (kept only on this device) */
     var seen = seenSet(), sk = lid + "|" + k, first = seen[sk] ? 0 : 1;
     if (first) { seen[sk] = 1; set(SEEN, JSON.stringify(seen)); }
+    var item = { l: lid, k: k, f: first, ok: d.ok ? 1 : 0, c: chosen.slice(0, 8), n: orig.options.length };
+    /* extra fields are optional: anything odd here is skipped, never the answer itself */
+    try {
+      var secs = Math.round((+d.ms || 0) / 1000);
+      if (secs > 0) item.t = Math.min(secs, 600);
+      item.m = modeOf(d.lec);
+      var b = band(lid); if (b !== null) item.b = b;
+      if (first) accAdd(lid, !!d.ok);   /* the band uses earlier answers only, so it is read before this one is added */
+    } catch (err) {}
     var list = readOut();
-    list.push({ l: lid, k: k, f: first, ok: d.ok ? 1 : 0, c: chosen.slice(0, 8), n: orig.options.length });
+    list.push(item);
     writeOut(list);
     if (list.length >= 30) send(false);
   });
@@ -133,5 +150,5 @@
   new MutationObserver(function () { showNotice(); }).observe(document.documentElement, { childList: true, subtree: true });
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", renderSetting); else renderSetting();
 
-  window.SinaStats = { _debug: { pref: pref, collecting: collecting, readOut: readOut, send: send, setPref: setPref, config: function () { return COLLECT; }, setCollect: function (u) { COLLECT = u; } } };
+  window.SinaStats = { _debug: { band: band, modeOf: modeOf, pref: pref, collecting: collecting, readOut: readOut, send: send, setPref: setPref, config: function () { return COLLECT; }, setCollect: function (u) { COLLECT = u; } } };
 })();

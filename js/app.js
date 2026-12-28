@@ -2391,12 +2391,21 @@
 
   /* Lecture slide(s) that prove an answer: collapsed until opened, then click to see full size. */
   function qKey(q) { var t = (q.q || "") + "|" + (q.options || []).join("|"), h = 5381; for (var i = 0; i < t.length; i++) h = ((h * 33) ^ t.charCodeAt(i)) >>> 0; var k = h.toString(36); return (S.qAlias && S.qAlias[k]) || k; }
+  /* the number an option stands for, or null if it is not a plain number or range ("7.35", "20 to 22 cm", "92–96%") */
+  function numVal(o) {
+    var m = /^\s*[<>≤≥~≈]?\s*(-?\d+(?:[.,]\d+)?)\s*(?:%|[a-zA-Zµ°\/²]+(?:\/[a-zA-Z0-9²]+)?)?\s*(?:(?:to|-|–)\s*-?\d+(?:[.,]\d+)?\s*(?:%|[a-zA-Zµ°\/²]+(?:\/[a-zA-Z0-9²]+)?)?)?\s*$/.exec(String(o).replace(/(\d),(\d{3})(?!\d)/g, "$1$2"));
+    return m ? parseFloat(m[1].replace(",", ".")) : null;
+  }
   /* retries: shuffle the options so answers are read, not remembered by position */
   function shuffleQ(q) {
     if (q.options.some(function (o) { return /\b(all|none|both) of the (above|options)\b/i.test(o) || /^(both )?[A-E](, [A-E])* (and|&) [A-E]\.?$/i.test(String(o).trim()); })) return q;
     var n = q.options.length, perm = [], k;
     for (k = 0; k < n; k++) perm.push(k);
-    for (var t = 0; t < 4; t++) { perm = shuffle(perm); if (perm.some(function (v, j) { return v !== j; })) break; }
+    /* numbers (pH values, percentages, sizes) are shown smallest to largest, never shuffled (NBME and MCC item-writing rules) */
+    var num = q.options.map(numVal);
+    var unit = function (o) { return String(o).replace(/[\d.,\s<>≤≥~≈–-]|to/g, ""); }, u0 = unit(q.options[0]);
+    if (n >= 3 && num.every(function (v) { return v !== null; }) && q.options.every(function (o) { return unit(o) === u0; })) perm.sort(function (a, b) { return num[a] - num[b]; });
+    else for (var t = 0; t < 4; t++) { perm = shuffle(perm); if (perm.some(function (v, j) { return v !== j; })) break; }
     var c = {}; for (k in q) c[k] = q[k];
     var ans = q.answers || [q.answer];
     c.options = perm.map(function (j) { return q.options[j]; });
@@ -2902,7 +2911,7 @@
         }
         return;
       }
-      var q = qs[i], multi = true;
+      var q = qs[i], multi = true, shownAt = Date.now();   /* seconds on a question, for anonymous stats and mock timers */
       var qfig = q._fig || (lec.visual && lec.visual.figure);
       var qph = q.img ? qimgHTML(q) : q.m3d ? m3dHTML(q) : q.flow ? flowHTML(q, !!done[i]) : q.occ ? occHTML(q, !!done[i]) : q.target ? photoQ(q._lid || lec.id, q.target) : "";
       var pic = qph ? qph : (q.target && qfig)
@@ -2923,7 +2932,7 @@
             trackAnswer(q, lec.id, ok);
             if (!skipped && !smartBeta) missRecord(q, chosen, ok, q._lid || lec.id);
             /* Smart MCQ beta hook (js/smart-beta.js listens only when the beta is switched on) */
-            try { document.dispatchEvent(new CustomEvent("sina:answer", { detail: { q: q, lec: lec.id, chosen: chosen.slice(), ok: ok, skipped: !!skipped } })); } catch (e) {}
+            try { document.dispatchEvent(new CustomEvent("sina:answer", { detail: { q: q, lec: lec.id, chosen: chosen.slice(), ok: ok, skipped: !!skipped, ms: Date.now() - shownAt } })); } catch (e) {}
           }
           var was = streak; streak = ok ? streak + 1 : 0;
           var fl = p.querySelector(".streak"); if (fl) fl.outerHTML = flameHTML(streak, streak === 5 || (was >= 5 && !ok), was);

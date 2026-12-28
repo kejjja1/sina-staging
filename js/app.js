@@ -368,6 +368,7 @@
     gi = i++; g = '<button class="mrow" style="--i:' + (i) + '" type="button" data-go="mv-subj" aria-haspopup="true"><span class="ml">Subjects</span></button>'; i++;
     if (window.SinaPlanner && window.SinaLabs && SinaLabs.on("planner")) g += mrow("#/planner", "Exam planner", "", i++);
     g += mrow("#/prep", "Exam preparation", "", i++);
+    g += mrow("#/mocks", "Mock exams", "New", i++);
     if (progMidterms().length) g += mrow("#/midterm", "Upcoming midterms", "", i++);
     var practiceSubs = progSubjects().filter(function (sb) { return practiceCount(sb).lec || practiceCount(sb).papers; });
     if (practiceSubs.length) g += mrow("#/practice", "Practice questions", "", i++);
@@ -3354,7 +3355,7 @@
     var sb0 = subjectId && subjectById(subjectId);
     if (sb0 && sb0.groups) { location.replace("#/subject/" + subjectId + "/papers"); return; }
     var all = S.papers || [];
-    var html = '<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / Past papers</p><h1>Past papers</h1>';
+    var html = '<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / Past papers</p><h1>Past papers</h1><p class="mk-link"><a class="btn small-btn" href="#/mocks">Mock exams, split like the real paper</a></p>';
     var any = false;
     /* 74 papers in one flat list was twelve phone screens of near-identical rows. The page is now an
        index: one line per subject, opened on tap, and what you open stays open on this device. */
@@ -5279,7 +5280,7 @@
     function leaving(e) { if (!over && document.body.contains(p)) { e.preventDefault(); e.returnValue = ""; } }
     window.addEventListener("beforeunload", leaving);
     function fmt(s) { s = Math.max(0, Math.round(s)); var m = Math.floor(s / 60); return m + ":" + ("0" + (s % 60)).slice(-2); }
-    function multi() { return !set.single; }   /* the case bank has one right answer per case: a tap picks it */
+    function multi(q) { return !set.single && !(q && q.case && q.case.v); }   /* the case bank has one right answer per case: a tap picks it */
     function render() {
       save();
       var q = qs[i], qfig = q._fig, qph = q.img ? qimgHTML(q) : q.m3d ? m3dHTML(q) : q.flow ? flowHTML(q, false) : q.occ ? occHTML(q, false) : q.target ? photoQ(q._lid || set.id, q.target) : "";
@@ -5345,6 +5346,213 @@
 
 
 
+
+  /* ---------- Mock exams (#/mocks): a new paper on every start, split like the real one (js/data/blueprint.js) ----------
+     Fresh: questions that never came up in a past paper. Likely: questions from 2+ past exams first. Clinical: case bank only.
+     My weak spots: the student's wrong answers, then their lowest-scoring lectures. Build your own: blocks, length, sources. */
+  var MOCK_MODES = [
+    { id: "fresh", t: "Fresh", d: "Questions that never came up in a past paper. It tests what you understand, not what you remember." },
+    { id: "likely", t: "Likely", d: "Questions that came up in two or more past exams first, then other past paper questions." },
+    { id: "clinical", t: "Clinical", d: "Clinical cases from the case bank, one question each." },
+    { id: "weak", t: "My weak spots", d: "Questions you got wrong, then the lectures where you score lowest." }
+  ];
+  var mockLast = null;
+  function mockBlocks(sb) {
+    var bp = (S.blueprint || {})[sb.id], off = S.offExam || [], groups = sb.groups || [];
+    function ok(id) { return !!S.lectures[id] && off.indexOf(id) < 0; }
+    if (!bp) {   /* no repartition for this subject: one block per lecture group, sharing the paper evenly */
+      var gs = groups.filter(function (g) { return (g.items || []).some(function (it) { return ok(it.id); }); });
+      return { n: 50, known: false, blocks: gs.map(function (g) { return { name: g.name, w: 100 / gs.length, lecs: g.items.map(function (it) { return it.id; }).filter(ok) }; }) };
+    }
+    return { n: bp.n, known: true, blocks: bp.blocks.map(function (b) {
+      var lecs = (b.l || []).slice();
+      if (b.g) groups.forEach(function (g) { if (b.g.indexOf(g.name) > -1) (g.items || []).forEach(function (it) { if (lecs.indexOf(it.id) < 0) lecs.push(it.id); }); });
+      return { name: b.name, w: b.w, lecs: lecs.filter(ok) };
+    }).filter(function (b) { return b.lecs.length; }) };
+  }
+  /* how many questions each block gets out of n, by its weight (largest remainder, so they always add up to n) */
+  function mockQuota(blocks, n) {
+    var tw = blocks.reduce(function (a, b) { return a + b.w; }, 0) || 1, out = [], given = 0, rem = [];
+    blocks.forEach(function (b, i) { var x = n * b.w / tw; out[i] = Math.floor(x); given += out[i]; rem.push({ i: i, r: x - out[i] }); });
+    rem.sort(function (a, b) { return b.r - a.r; }).forEach(function (x) { if (given < n) { out[x.i]++; given++; } });
+    return out;
+  }
+  function mockPools(sb) {
+    var B = mockBlocks(sb), rs = S.repeatSeen || {}, lecBlk = {}, seen = {};
+    B.blocks.forEach(function (b, bi) { b.fresh = []; b.past = []; b.rep = []; b.cases = []; b.lecs.forEach(function (l) { lecBlk[l] = bi; }); });
+    function put(q, lid, from) {
+      var bi = lecBlk[lid]; if (bi == null || !q.options || q.flow || q.occ || q.m3d) return;
+      var k = qKey(q); if (seen[k] || qIgnored(k) || qOffFin(lid, q)) return; seen[k] = 1;
+      var d = {}; for (var f in q) d[f] = q[f];
+      d._k = k; d._lid = lid; d._blk = bi; if (from) { d._from = from; d.seen = from; }
+      var b = B.blocks[bi];
+      (rs[k] && rs[k].n >= 2 ? b.rep : from || q.origin || rs[k] ? b.past : b.fresh).push(d);
+    }
+    /* past papers first, so a question asked in an exam keeps the name of its paper */
+    (S.papers || []).forEach(function (x) {
+      if (x.subject !== sb.id || /-sina-/.test(x.id) || !x.questions) return;
+      x.questions.forEach(function (q) { var lid = (S.paperLec || {})[qKey(q)]; if (lid) put(q, lid, ppLabel(x)); });
+    });
+    B.blocks.forEach(function (b) { b.lecs.forEach(function (l) { (S.lectures[l].mcqs || []).concat((S.repeatByLec || {})[l] || []).forEach(function (q) { put(q, l, null); }); }); });
+    (S.vbank || []).forEach(function (c) {
+      var bi = lecBlk[c.lecs[0]]; if (bi == null || vbOff(c)) return;
+      var d = vbItem(c); d._blk = bi; d._lid = c.lecs[0]; B.blocks[bi].cases.push(d);
+    });
+    return B;
+  }
+  /* takes up to want questions, spread over the lectures in turn, questions not yet seen first */
+  function mockTake(list, want, used) {
+    var a = store.get("sina:asked", {}), by = {}, ids = [], out = [], i = 0;
+    list.forEach(function (q) { if (used[q._k]) return; if (!by[q._lid]) { by[q._lid] = []; ids.push(q._lid); } by[q._lid].push(q); });
+    ids = shuffle(ids);
+    ids.forEach(function (id) { by[id] = shuffle(by[id]).sort(function (x, y) { return (a[x._k] || 0) - (a[y._k] || 0); }); });
+    while (out.length < want && ids.length) {
+      var at = i % ids.length, q = by[ids[at]].shift();
+      if (!q) { ids.splice(at, 1); continue; }
+      if (!used[q._k]) { used[q._k] = 1; out.push(q); }
+      i++;
+    }
+    return out;
+  }
+  function mockAnswered(B) {
+    var st = store.get("sina:stats", {}), n = 0;
+    B.blocks.forEach(function (b) { b.lecs.forEach(function (l) { if (st[l]) n += st[l][0]; }); });
+    return n;
+  }
+  function mockMake(sb, mode, cfg) {
+    var B = mockPools(sb), used = {}, out = [], n = cfg && cfg.n || B.n, info = { rep: 0 };
+    var pick = B.blocks.map(function (b, i) { return i; }).filter(function (i) { return !cfg || !cfg.blocks || cfg.blocks.indexOf(i) > -1; });
+    var blocks = pick.map(function (i) { return B.blocks[i]; });
+    if (mode === "weak") {
+      var mk = store.get("sina:mistakes", {}), st = store.get("sina:stats", {}), all = [], lecs = [];
+      blocks.forEach(function (b) { all = all.concat(b.fresh, b.past, b.rep); });
+      out = mockTake(all.filter(function (q) { return mk[q._k]; }), n, used);
+      info.wrong = out.length;
+      blocks.forEach(function (b) { b.lecs.forEach(function (l) { var e = st[l]; if (e && e[0] >= 5) lecs.push({ l: l, a: e[1] / e[0] }); }); });
+      lecs.sort(function (x, y) { return x.a - y.a; });
+      var low = lecs.slice(0, Math.max(3, Math.ceil(lecs.length / 3))).map(function (x) { return x.l; });
+      if (out.length < n) out = out.concat(mockTake(all.filter(function (q) { return low.indexOf(q._lid) > -1; }), n - out.length, used));
+      if (out.length < n) out = out.concat(mockTake(all, n - out.length, used));
+    } else {
+      var quota = mockQuota(blocks, n);
+      blocks.forEach(function (b, j) {
+        var src = cfg && cfg.src || [], order;
+        if (mode === "fresh") order = [b.fresh, b.past, b.rep];
+        else if (mode === "likely") order = [b.rep, b.past, b.fresh];
+        else if (mode === "clinical") order = [b.cases];
+        else order = [src.indexOf("rep") > -1 ? b.rep : [], src.indexOf("past") > -1 ? b.past : [], src.indexOf("fresh") > -1 ? b.fresh : [], src.indexOf("cases") > -1 ? b.cases : []];
+        var got = [];
+        if (mode === "build") got = mockTake([].concat.apply([], order), quota[j], used);   /* sources mixed in the proportions they have */
+        else order.forEach(function (L) { if (got.length < quota[j]) got = got.concat(mockTake(L, quota[j] - got.length, used)); });
+        out = out.concat(got);
+      });
+    }
+    var rs = S.repeatSeen || {};
+    out.forEach(function (q) { if (rs[q._k] && rs[q._k].n >= 2) info.rep++; });
+    return { qs: shuffle(out).map(shuffleQ), blocks: B.blocks, info: info };
+  }
+  function mockStart(sb, mode, cfg) {
+    var m = mockMake(sb, mode, cfg), title = mode === "build" ? "Your mock" : MOCK_MODES.filter(function (x) { return x.id === mode; })[0].t + " mock";
+    if (!m.qs.length) return;
+    try { history.pushState(null, "", "#/mocks/run"); } catch (e) {}
+    setView('<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / <a href="#/mocks">Mock exams</a> / ' + esc(title) + '</p><div class="quiz-top"><a class="btn small-btn" href="#/mocks">&larr; Mock exams</a><span class="meta">' + esc(sb.name || sb.id) + " · " + m.qs.length + " questions" +
+      (mode === "likely" ? " · " + m.info.rep + " came up in 2+ exams" : "") + '</span></div><div id="quiz"></div></div>', title);
+    try { localStorage.removeItem(EXAM_KEY); } catch (e) {}
+    mockLast = { sid: sb.id, mode: mode, names: m.blocks.map(function (b) { return b.name; }) };
+    examPanel(document.getElementById("quiz"), { id: "mock:" + sb.id + ":" + mode, mcqs: m.qs, secsPer: cfg && cfg.untimed ? 0 : 60, single: mode === "clinical" }, function () { location.hash = "#/mocks"; });
+  }
+  /* after a mock: the score by exam block, and where the most points were lost */
+  document.addEventListener("sina:examend", function (e) {
+    var d = e.detail || {}; if (!/^mock:/.test(d.lec || "") || !mockLast) return;
+    var rows = {}, order = [], worst = null;
+    d.qs.forEach(function (q, k) { var b = q._blk; if (b == null) return; if (!rows[b]) { rows[b] = { n: 0, ok: 0 }; order.push(b); } rows[b].n++; if (d.oks[k]) rows[b].ok++; });
+    order.sort(function (a, b) { return a - b; });
+    order.forEach(function (b) { var lost = rows[b].n - rows[b].ok; if (lost && (!worst || lost > worst.lost)) worst = { b: b, lost: lost }; });
+    var html = '<section class="mk-res"><h2>By exam block</h2><table class="pp-tbl"><thead><tr><th scope="col">Block</th><th scope="col">Right</th></tr></thead><tbody>' +
+      order.map(function (b) { var r = rows[b]; return '<tr><th scope="row">' + esc(mockLast.names[b] || "") + "</th><td>" + r.ok + " / " + r.n + " (" + Math.round(r.ok / r.n * 100) + "%)</td></tr>"; }).join("") + "</tbody></table>" +
+      (worst ? '<p class="mk-worst">You lost the most points in <b>' + esc(mockLast.names[worst.b] || "") + "</b>: " + worst.lost + " of " + rows[worst.b].n + ".</p>" : "") + "</section>";
+    var box = d.panel && d.panel.querySelector(".exam-result .row");
+    if (box) box.insertAdjacentHTML("beforebegin", html);
+    var right = d.oks.filter(Boolean).length, hist = store.get("sina:mocks", []);
+    hist.unshift({ s: mockLast.sid, m: mockLast.mode, r: right, n: d.qs.length, t: Date.now() }); store.set("sina:mocks", hist.slice(0, 30));
+  });
+  var MOCK_SRC = [["rep", "Repeated in exams"], ["past", "Past papers"], ["fresh", "Never in a past paper"], ["cases", "Clinical cases"]];
+  function mocksView() {
+    var subs = examSubjects().filter(function (s) { return mockBlocks(s).blocks.length; });
+    var head = '<div class="wrap cb mk"><p class="crumbs"><a href="#/">Home</a> / Mock exams</p>';
+    if (!subs.length) { setView(head + "<h1>Mock exams</h1><p>No subject of this year has questions to build a mock from yet.</p></div>", "Mock exams"); return; }
+    var pickId = store.get("sina:mocksub", ""), sb = subs.filter(function (x) { return x.id === pickId; })[0] || subs[0];
+    var cfg = store.get("sina:mockcfg", {}) || {}, B = mockPools(sb), quota = mockQuota(B.blocks, B.n);
+    if (cfg.sid !== sb.id) cfg = { sid: sb.id, blocks: B.blocks.map(function (b, i) { return i; }), n: B.n, src: ["rep", "past", "fresh"], untimed: false };
+    function tot(f) { return B.blocks.reduce(function (a, b) { return a + b[f].length; }, 0); }
+    var nFresh = tot("fresh"), nRep = tot("rep"), nPast = tot("past"), nCases = tot("cases"), answered = mockAnswered(B), last = store.get("sina:mocks", []).filter(function (x) { return x.s === sb.id; })[0];
+    var avail = {
+      fresh: [nFresh > 0, nFresh + " questions to draw from" + (nFresh < B.n ? ", topped up with past paper questions" : "")],
+      likely: [nRep + nPast > 0, !(nRep + nPast) ? "No past paper questions for this subject yet" : !nRep ? "No question has come up in 2+ exams yet, so it draws from " + nPast + " past paper questions" : nRep + " questions came up in 2+ exams" + (nRep < B.n ? ", the rest from past papers" : "")],
+      clinical: [nCases > 0, nCases ? nCases + " cases to draw from" : "No clinical cases for this subject yet"],
+      weak: [answered >= 20, answered >= 20 ? "Built from your answers so far" : "Answer at least 20 questions in this subject first. You have answered " + answered + "."]
+    };
+    function seg(k, opts, cur) { return '<div class="pq-seg" role="group" data-k="' + k + '">' + opts.map(function (o) { return '<button type="button" data-v="' + o[0] + '" aria-pressed="' + (String(o[0]) === String(cur)) + '">' + o[1] + "</button>"; }).join("") + "</div>"; }
+    var bq = mockQuota(cfg.blocks.map(function (i) { return B.blocks[i]; }).filter(Boolean), cfg.n);
+    var html = head + '<div class="mk-head"><h1>Mock exams</h1><button type="button" class="pq-link" id="mk-how">How it works</button></div>' +
+      '<label class="mk-sub"><span class="cb-l">Subject</span><select id="mk-sub">' + subs.map(function (x) { return '<option value="' + x.id + '"' + (x === sb ? " selected" : "") + ">" + esc(x.name || x.id) + "</option>"; }).join("") + "</select></label>" +
+      '<section class="cb-box mk-bp"><h2>The real paper</h2><p class="meta">' + B.n + " questions, split like this" + (B.known ? "" : ". No official split for this subject yet, so the blocks share it evenly") + '.</p><div class="mk-bar">' +
+      B.blocks.map(function (b, i) { return '<span class="mk-seg" style="flex:' + quota[i] + '"><b>' + quota[i] + "</b>" + esc(b.name) + "</span>"; }).join("") + "</div>" +
+      (last ? '<p class="meta">Your last mock in this subject: ' + last.r + " / " + last.n + ".</p>" : "") + "</section>" +
+      '<div class="mk-cards">' + MOCK_MODES.map(function (m) { var a = avail[m.id];
+        return '<section class="cb-box mk-card"><div class="mk-ct"><h2>' + m.t + "</h2><p>" + m.d + '</p><p class="meta">' + esc(a[1]) + '</p></div><button type="button" class="btn primary mk-go" data-m="' + m.id + '"' + (a[0] ? "" : " disabled") + ">Start</button></section>"; }).join("") + "</div>" +
+      '<section class="cb-box mk-build"><h2>Build your own</h2>' +
+      '<div class="cb-row"><span class="cb-l">Blocks</span><div class="cb-fs">' + B.blocks.map(function (b, i) { var on = cfg.blocks.indexOf(i) > -1; return '<button type="button" class="cb-t" data-b="' + i + '" aria-pressed="' + on + '"><span>' + esc(b.name) + "</span></button>"; }).join("") + "</div></div>" +
+      '<div class="cb-row"><span class="cb-l">Questions</span>' + seg("n", [[25, "25, like a midterm"], [50, "50, like a final"]], cfg.n) + "</div>" +
+      '<div class="cb-row"><span class="cb-l">From</span><div class="cb-fs">' + MOCK_SRC.map(function (x) { var on = cfg.src.indexOf(x[0]) > -1; return '<button type="button" class="cb-t" data-s="' + x[0] + '" aria-pressed="' + on + '"><span>' + x[1] + "</span></button>"; }).join("") + "</div></div>" +
+      '<div class="cb-row"><span class="cb-l">Timer</span>' + seg("t", [["timed", "1 min a question"], ["untimed", "Untimed"]], cfg.untimed ? "untimed" : "timed") + "</div>" +
+      '<p class="meta">' + (cfg.blocks.length ? cfg.blocks.map(function (i, j) { return bq[j] + " " + esc(B.blocks[i].name); }).join(", ") : "Pick at least one block") + '</p>' +
+      '<div class="row"><button type="button" class="btn primary" id="mk-build"' + (cfg.blocks.length && cfg.src.length ? "" : " disabled") + ">Start my mock</button></div></section>" +
+      '<p class="src">Every mock is new: questions you have not seen come first. Answers and your score by block come at the end.</p></div>';
+    setView(html, "Mock exams");
+    var root = document.querySelector(".mk");
+    function save() { store.set("sina:mockcfg", cfg); }
+    root.querySelector("#mk-sub").onchange = function () { store.set("sina:mocksub", this.value); mocksView(); };
+    root.querySelectorAll(".mk-go").forEach(function (b) { b.onclick = function () { mockStart(sb, b.dataset.m); }; });
+    root.querySelectorAll(".mk-build .cb-t").forEach(function (b) { b.onclick = function () {
+      var list = b.dataset.b != null ? cfg.blocks : cfg.src, v = b.dataset.b != null ? +b.dataset.b : b.dataset.s, at = list.indexOf(v);
+      if (at > -1) list.splice(at, 1); else list.push(v); list.sort(); save(); mocksView(); }; });
+    root.querySelectorAll(".mk-build .pq-seg").forEach(function (sg) { sg.querySelectorAll("button").forEach(function (b) { b.onclick = function () {
+      if (sg.dataset.k === "n") cfg.n = +b.dataset.v; else cfg.untimed = b.dataset.v === "untimed"; save(); mocksView(); }; }); });
+    root.querySelector("#mk-build").onclick = function () { save(); mockStart(sb, "build", cfg); };
+    root.querySelector("#mk-how").onclick = function () { coach("mocks", MOCK_TOUR, true); };
+    coach("mocks", MOCK_TOUR);
+  }
+  var MOCK_TOUR = [
+    { el: ".mk-bp", t: "Split like the real paper", b: "This is how the faculty splits the exam for this subject. Every mock keeps the same split." },
+    { el: ".mk-cards", t: "Four ready-made mocks", b: "Fresh tests understanding. Likely drills the questions that keep coming back. Clinical uses cases. My weak spots goes after your mistakes." },
+    { el: ".mk-build", t: "Or build your own", b: "Choose the blocks, 25 or 50 questions, and where the questions come from." },
+    { t: "Your result", b: "At the end you get your score by block, and the block where you lost the most points." }
+  ];
+
+  /* ---------- a short tutorial for a new feature: lights up each part in turn. Shown once per device; replay with done = true ---------- */
+  function coach(key, steps, again) {
+    var K = "sina:coach:" + key;
+    if (!again && store.get(K, 0)) return;
+    var old = document.querySelector(".coach"); if (old) old.remove();
+    var i = 0, box = document.createElement("div");
+    box.className = "coach"; box.setAttribute("role", "dialog"); box.setAttribute("aria-live", "polite");
+    document.body.appendChild(box);
+    function lit(on) { document.querySelectorAll(".coach-on").forEach(function (x) { x.classList.remove("coach-on"); }); if (on) on.classList.add("coach-on"); }
+    function close() { lit(null); box.remove(); store.set(K, 1); document.removeEventListener("keydown", key2); window.removeEventListener("hashchange", close); }
+    function key2(e) { if (e.key === "Escape") close(); }
+    function show() {
+      var s = steps[i], el = s.el && document.querySelector(s.el);
+      lit(el); if (el) el.scrollIntoView({ block: "center", behavior: "smooth" });
+      box.innerHTML = '<p class="coach-n">' + (i + 1) + " of " + steps.length + '</p><h2>' + esc(s.t) + "</h2><p>" + esc(s.b) + '</p><div class="row"><button type="button" class="btn" id="coach-x">' + (i + 1 < steps.length ? "Skip" : "Close") + '</button>' +
+        (i + 1 < steps.length ? '<button type="button" class="btn primary" id="coach-n">Next</button>' : '<button type="button" class="btn primary" id="coach-n">Got it</button>') + "</div>";
+      box.querySelector("#coach-x").onclick = close;
+      box.querySelector("#coach-n").onclick = function () { if (i + 1 < steps.length) { i++; show(); } else close(); };
+      box.querySelector("#coach-n").focus({ preventScroll: true });
+    }
+    document.addEventListener("keydown", key2); window.addEventListener("hashchange", close);
+    show();
+  }
 
   /* ---------- search result: one question or one flashcard ---------- */
   function findView(kind, lid, ref) {
@@ -6628,7 +6836,7 @@
     var show = '<label class="pp-show"><span class="sr-only">Show lectures from</span><select id="pp-sub">' + 
       subs.map(function (x) { return '<option value="' + x.id + '"' + (chosen === x ? " selected" : "") + ">" + esc(x.name || x.id) + "</option>"; }).join("") + "</select></label>";
     var rows = lm ? midRows(lm) : [], rev = store.get("sina:revised", {}), ex = store.get("sina:explain", {}), pn = store.get("sina:pomoN", {});
-    var head = '<div class="pp-head"><h1>Exam preparation</h1>' +
+    var head = '<div class="pp-head"><h1>Exam preparation</h1><a class="btn small-btn pp-mock" href="#/mocks">Mock exams</a>' +
       (dEx >= 0 ? '<div class="pp-when"><b>' + (dEx === 0 ? "Today" : dEx === 1 ? "1 day" : dEx + " days") + "</b><span>" + (dEx === 0 ? "next paper" : "until " + examWhich(EXAMS)) + "</span></div>" : "") + "</div>";
     var grp = {}, lastG = null, gset = {};
     if (chosen) subLectures(chosen).forEach(function (x) { grp[x.id] = x.group; gset[x.group] = 1; });
@@ -6989,6 +7197,7 @@
     if (parts[0] === "clinidle" && parts[1] === "run") return parts[2] === "go" ? wlRunPlay() : wlRunPick();
     if (parts[0] === "clinidle" || parts[0] === "curdle" || parts[0] === "cura" || parts[0] === "wardle" || parts[0] === "rounds") return wardleView(parts[1]);
     if (parts[0] === "casebank") return caseBankView();
+    if (parts[0] === "mocks") return mocksView();
     if (parts[0] === "privacy" || parts[0] === "terms" || parts[0] === "credits") return legalView(parts[0]);
     if (parts[0] === "resume") return resumeView();
     if (parts[0] === "install") return installView();

@@ -3090,3 +3090,5 @@ html.coach-lock, html.coach-lock body { overflow: hidden !important; overscroll-
 .coach-ex { width: 100%; font-size: .9rem; margin: .2rem 0 .5rem; }
 @media (prefers-reduced-motion: reduce) { .coach-dim { transition: none; } }
 .tour-again { display: inline-block; margin: -.3rem 0 .9rem; }
+select.tour-open { height: auto; padding: .3rem; background: var(--bg); }
+select.tour-open option { padding: .3rem .5rem; }

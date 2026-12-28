@@ -4330,8 +4330,13 @@
           if (typeof x === "string") return "<li>" + esc(x) + "</li>";
           var t = esc(x.t), w = x.confetti ? esc(x.confetti) : "";
           /* { t, link: { text, href } }: the words in text become a link inside the line, in the accent colour */
-          if (x.link && x.link.text && /^#\//.test(x.link.href || "") && t.indexOf(esc(x.link.text)) >= 0) return "<li>" + t.replace(esc(x.link.text), '<a class="upd-link" href="' + esc(x.link.href) + '">' + esc(x.link.text) + "</a>") + "</li>";
-          if (w && t.indexOf(w) >= 0) t = t.replace(w, '<button type="button" class="upd-pop">' + w + "</button>");
+          if (x.link && x.link.text && /^#\//.test(x.link.href || "")) {
+            /* the link words are found whatever their capitals; if they are not in the line, the link goes at its end */
+            var lt = esc(x.link.text), at = t.toLowerCase().indexOf(lt.toLowerCase()), a = function (s) { return '<a class="upd-link" href="' + esc(x.link.href) + '">' + s + "</a>"; };
+            return "<li>" + (at >= 0 ? t.slice(0, at) + a(t.slice(at, at + lt.length)) + t.slice(at + lt.length) : t + " " + a(lt)) + "</li>";
+          }
+          if (!w) return "<li>" + t + "</li>";   /* only the confetti line is bold */
+          if (t.indexOf(w) >= 0) t = t.replace(w, '<button type="button" class="upd-pop">' + w + "</button>");
           return '<li class="upd-cheer">' + t + "</li>";
         }).join("") + "</ul></div>";
     });

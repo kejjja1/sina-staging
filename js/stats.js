@@ -17,7 +17,9 @@
   /* pref: null = notice not shown yet (nothing collected), "shown" = notice shown but not answered (collecting),
      "on" = OK tapped, "off" = turned off (never collect) */
   function pref() { return get(PREF); }
-  function collecting() { var p = pref(); return !!COLLECT && (p === "shown" || p === "on"); }
+  /* only the real site sends answers; staging and local copies send nothing unless "sinastats:test" is "1" on that device */
+  function liveSite() { try { return location.hostname === "sina-med.github.io" || get("sinastats:test") === "1"; } catch (e) { return false; } }
+  function collecting() { var p = pref(); return !!COLLECT && liveSite() && (p === "shown" || p === "on"); }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
 
   /* ---------- answers -> anonymous counts ---------- */

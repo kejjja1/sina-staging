@@ -10757,6 +10757,175 @@ SINA.lectures["biochem-insulin"] = {
      }
     ]
    }
+  },
+  {
+   "q": "Insulin:",
+   "options": [
+    "Is a protein with two chains, called A and B",
+    "Is the most abundant of the hypoglycaemic hormones",
+    "Forms proinsulin when it is linked to C-peptide",
+    "Circulates in the blood as proinsulin",
+    "Has a major role in regulating energy substrates"
+   ],
+   "answers": [
+    0,
+    2,
+    4
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Pr Kamal marked the two chains, A and B, as right. The capture ends before she finished this question, so the other answers are Sina's, from the slides: proinsulin is the B-C-A molecule, insulin linked to C-peptide, cut in the granules before secretion. Insulin regulates glucose, fatty acids and ketone bodies, and it is the only hypoglycaemic hormone. The same options were keyed this way in the online mock.",
+   "notes": [
+    "A chain of 21 amino acids and B chain of 30, joined by disulphide bridges.",
+    "Insulin is the only hypoglycaemic hormone, so it cannot be the most abundant of several.",
+    "Proinsulin is insulin still linked to C-peptide, before the proteinases cut it out.",
+    "Insulin and C-peptide are released separately. Proinsulin stays in the granules.",
+    "It regulates glucose, fatty acids and ketone bodies."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/05.jpg",
+     "lec": "Insulin",
+     "n": 5
+    },
+    {
+     "src": "files/slides/biochem-insulin/07.jpg",
+     "lec": "Insulin",
+     "n": 7
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
+   }
+  },
+  {
+   "q": "Insulin:",
+   "options": [
+    "Is a hormone secreted by the beta cells of the islets of Langerhans",
+    "Is a steroid hormone",
+    "Belongs to the group of hypoglycaemic hormones of the body",
+    "Its secretion depends on changes in the individual's blood glucose",
+    "Is a vital hormone"
+   ],
+   "answers": [
+    0,
+    3,
+    4
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Pr Kamal's key from the session. Insulin is a peptide hormone of the beta cells and the only hypoglycaemic hormone. It is secreted when blood glucose rises, and it is vital: its absence is fatal within a few months.",
+   "notes": [
+    "The beta cells of the islets of Langerhans make it.",
+    "It is a peptide hormone with two chains, not a steroid.",
+    "Marked wrong by Pr Kamal: insulin is the only hypoglycaemic hormone, so there is no group.",
+    "High blood glucose is the main trigger of secretion.",
+    "Without insulin, death follows within a few months."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/03.jpg",
+     "lec": "Insulin",
+     "n": 3
+    },
+    {
+     "src": "files/slides/biochem-insulin/04.jpg",
+     "lec": "Insulin",
+     "n": 4
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
+   }
+  },
+  {
+   "q": "Insulin, once secreted:",
+   "options": [
+    "Stays bound to C-peptide",
+    "Binds to the insulin receptor of pancreatic cells",
+    "Is released in response to hyperglycaemia",
+    "Stimulates transcription of its own gene in the pancreas",
+    "Allows rapid restoration of its reserve in the pancreas"
+   ],
+   "answers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Pr Kamal's key from the session. Insulin and C-peptide leave the beta cell separately. Secreted insulin acts back on the beta cells through their own insulin receptors, which switches on transcription of the insulin gene and rebuilds the stores quickly.",
+   "notes": [
+    "C-peptide is cut out in the granules and released separately.",
+    "The beta cells carry insulin receptors too.",
+    "Rising blood glucose triggers its release.",
+    "That feedback switches on the insulin gene.",
+    "It refills the beta cell stores quickly."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/09.jpg",
+     "lec": "Insulin",
+     "n": 9
+    },
+    {
+     "src": "files/slides/biochem-insulin/06.jpg",
+     "lec": "Insulin",
+     "n": 6
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
+   }
+  },
+  {
+   "q": "In the periphery, insulin:",
+   "options": [
+    "Stimulates the release of glucose from the liver into the blood",
+    "Inhibits glycolysis",
+    "Stimulates lipogenesis",
+    "Stimulates protein anabolism",
+    "Stimulates glycogenesis in the liver and muscle"
+   ],
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Not corrected in the captured part of the session, so this key is Sina's, from the slides. Insulin stores fuel and blocks its release: it activates glycogenesis, glycolysis, lipogenesis and protein anabolism, and it inhibits gluconeogenesis, glycogenolysis, lipolysis and the exit of free glucose from the liver.",
+   "notes": [
+    "It inhibits the exit of free glucose from the liver.",
+    "It activates glycolysis in liver and muscle.",
+    "It turns glucose into fatty acids and triglycerides.",
+    "It stimulates protein anabolism and inhibits protein breakdown.",
+    "Glucose is stored as glycogen in liver and muscle."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-insulin/10.jpg",
+     "lec": "Insulin",
+     "n": 10
+    },
+    {
+     "src": "files/slides/biochem-insulin/12.jpg",
+     "lec": "Insulin",
+     "n": 12
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
+   }
   }
  ],
  "highYield": [
@@ -14653,6 +14822,241 @@ SINA.lectures["biochem-hepatic"] = {
       "level": "application"
      }
     ]
+   }
+  },
+  {
+   "q": "The enzymes released into the blood when liver cells lyse are:",
+   "options": [
+    "Aspartate aminotransferase, AST",
+    "Alanine aminotransferase, ALT",
+    "Bilirubin",
+    "Alkaline phosphatases, ALP",
+    "Gamma-glutamyl transferase, GGT"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Pr Kamal's key from the session. The cytolysis syndrome is shown by the transaminases, AST and ALT, which leak out of damaged hepatocytes. ALP and GGT belong to cholestasis, and bilirubin is a pigment, not an enzyme.",
+   "notes": [
+    "It leaks out of lysed hepatocytes.",
+    "The more liver-specific of the two transaminases.",
+    "Bilirubin is a pigment, not an enzyme.",
+    "ALP is a cholestasis marker.",
+    "GGT is a cholestasis marker."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-hepatic/20.jpg",
+     "lec": "Hepatic exploration",
+     "n": 20
+    },
+    {
+     "src": "files/slides/biochem-hepatic/22.jpg",
+     "lec": "Hepatic exploration",
+     "n": 22
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
+   }
+  },
+  {
+   "q": "A blood sample for bilirubin must be protected mainly from one factor, which is:",
+   "options": [
+    "Cold",
+    "Temperature",
+    "Light",
+    "Shaking",
+    "Contact with air"
+   ],
+   "answer": 2,
+   "why": "Not corrected in the captured part of the session, so this key is Sina's, from the slides. Bilirubin is photo-oxidised, so the tube is shielded from light, for example with aluminium foil.",
+   "notes": [
+    "Cold does not destroy bilirubin.",
+    "Temperature is not the key step for bilirubin.",
+    "Light photo-oxidises bilirubin.",
+    "Shaking causes haemolysis but not bilirubin loss.",
+    "Air contact matters for blood gases, not bilirubin."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-hepatic/36.jpg",
+     "lec": "Hepatic exploration",
+     "n": 36
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
+   }
+  },
+  {
+   "q": "Ammonium, NH4+, circulating in the blood:",
+   "options": [
+    "Is a cellular metabolite",
+    "Comes from carbohydrate metabolism",
+    "Can be toxic to the body",
+    "Enters a cycle of transformations in the liver",
+    "Its concentration falls in hepatic insufficiency"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Pr Kamal's key from the session. Ammonium comes from the breakdown of amino acids in most cells. It is toxic, especially to the brain, and the liver turns it into urea through the urea cycle. In hepatic insufficiency it builds up.",
+   "notes": [
+    "Most cells release it.",
+    "It comes from protein and amino acid breakdown.",
+    "It is toxic, especially to the brain.",
+    "The urea cycle turns it into urea.",
+    "It rises in hepatic insufficiency."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-hepatic/40.jpg",
+     "lec": "Hepatic exploration",
+     "n": 40
+    },
+    {
+     "src": "files/slides/biochem-hepatic/10.jpg",
+     "lec": "Hepatic exploration",
+     "n": 10
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
+   }
+  },
+  {
+   "q": "Cholestasis syndrome is characterised by a rise in the serum of:",
+   "options": [
+    "Glucose",
+    "Total proteins",
+    "Alkaline phosphatases, ALP",
+    "Calcium",
+    "Gamma-glutamyl transferases, GGT"
+   ],
+   "answers": [
+    2,
+    4
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Pr Kamal's key from the session. Blocked bile flow raises ALP, GGT and conjugated bilirubin.",
+   "notes": [
+    "Not a cholestasis marker.",
+    "Not a cholestasis marker.",
+    "A cholestasis marker.",
+    "Not a cholestasis marker.",
+    "A cholestasis marker."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-hepatic/28.jpg",
+     "lec": "Hepatic exploration",
+     "n": 28
+    },
+    {
+     "src": "files/slides/biochem-hepatic/29.jpg",
+     "lec": "Hepatic exploration",
+     "n": 29
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
+   }
+  },
+  {
+   "q": "Alanine aminotransferase, ALT:",
+   "options": [
+    "Is an indicator of kidney damage in everyday practice",
+    "Is more liver-specific than aspartate aminotransferase, AST",
+    "Its blood concentration can rise after taking medicines",
+    "Its blood concentration is proportional to the degree of cell lysis",
+    "Its blood concentration rises more in chronic hepatitis than in acute hepatitis"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Not corrected in the captured part of the session, so this key is Sina's, from the slides. ALT is the more liver-specific transaminase, while AST also sits in heart and muscle. The rise follows the extent of necrosis. Some drugs, such as contraceptives or antiepileptics, raise both. The rise is significant in acute hepatitis and moderate in chronic hepatitis.",
+   "notes": [
+    "It is a liver marker, not a kidney one.",
+    "AST also sits in heart and muscle.",
+    "Some drugs raise both transaminases.",
+    "The rise follows the extent of necrosis.",
+    "The rise is larger in acute hepatitis."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-hepatic/20.jpg",
+     "lec": "Hepatic exploration",
+     "n": 20
+    },
+    {
+     "src": "files/slides/biochem-hepatic/21.jpg",
+     "lec": "Hepatic exploration",
+     "n": 21
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
+   }
+  },
+  {
+   "q": "Among the characteristics of bile:",
+   "options": [
+    "Its pH is acidic",
+    "It contains a pigment",
+    "It is made of cholesterol and phospholipids",
+    "It forms micelles with fat molecules",
+    "It neutralises gastric chyme"
+   ],
+   "answers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Pr Kamal had the last four statements selected when the capture moved on. Sina keys them as right from the slides, as in the revision session paper. Bile is alkaline, carries bilirubin, holds cholesterol and phospholipids, forms micelles with fats and neutralises the acid chyme.",
+   "notes": [
+    "Bile is alkaline.",
+    "Bilirubin gives it its colour.",
+    "Along with bile salts and bilirubin.",
+    "Micelles let fats be absorbed.",
+    "Its alkaline pH neutralises the acid chyme."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-hepatic/15.jpg",
+     "lec": "Hepatic exploration",
+     "n": 15
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
    }
   }
  ],
@@ -20831,6 +21235,284 @@ SINA.lectures["biochem-steroids"] = {
      }
     ]
    }
+  },
+  {
+   "q": "The organs that synthesise steroid hormones are:",
+   "options": [
+    "The liver",
+    "The adrenal medulla",
+    "The placenta",
+    "The gonads",
+    "The adrenal cortex"
+   ],
+   "answers": [
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Not corrected in the captured part of the session, so this key is Sina's, from the slides. The steroidogenic organs are the adrenal cortex, the gonads and the placenta. The adrenal medulla makes catecholamines, which are not steroids.",
+   "notes": [
+    "The liver only turns androgens into small amounts of oestrogen. It is not a steroidogenic organ.",
+    "The medulla makes catecholamines, not steroids.",
+    "The feto-placental unit takes over oestrogen and progesterone from the 2nd trimester.",
+    "Ovaries and testes make sex steroids.",
+    "Its three zones make aldosterone, cortisol and androgens."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-steroids/06.jpg",
+     "lec": "Steroid hormones",
+     "n": 6
+    },
+    {
+     "src": "files/slides/biochem-steroids/14.jpg",
+     "lec": "Steroid hormones",
+     "n": 14
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
+   }
+  },
+  {
+   "q": "The hormones whose concentration rises during a normal pregnancy are:",
+   "options": [
+    "Oestrogens",
+    "Progesterone",
+    "Glucose",
+    "Testosterone",
+    "Aldosterone"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Pr Kamal's key from the session. The placenta raises oestrogen and progesterone production, and Pr Kamal also marks testosterone, as in the revision session paper.",
+   "notes": [
+    "The feto-placental unit makes large amounts.",
+    "The placenta takes over its production.",
+    "Glucose is not a hormone.",
+    "Marked right by Pr Kamal.",
+    "Not marked by Pr Kamal."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-steroids/38.jpg",
+     "lec": "Steroid hormones",
+     "n": 38
+    },
+    {
+     "src": "files/slides/biochem-steroids/14.jpg",
+     "lec": "Steroid hormones",
+     "n": 14
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
+   }
+  },
+  {
+   "q": "Cortisol:",
+   "options": [
+    "Is produced in the adrenal cortex",
+    "Has an anti-inflammatory action",
+    "Its deficiency can be responsible for an adrenal tumour",
+    "Is required for the formation of pulmonary surfactant in the fetus",
+    "Is broken down in the kidney into cortisone"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Pr Kamal's key from the session. Cortisol comes from the zona fasciculata. When it is lacking, as in 21-hydroxylase deficiency, ACTH rises with no brake and the adrenal grows into a tumour. In the fetus it is needed for surfactant and the glycogen function of the liver.",
+   "notes": [
+    "Zona fasciculata of the adrenal cortex.",
+    "It is the body's natural anti-inflammatory hormone.",
+    "Low cortisol lifts the brake on ACTH, which makes the adrenal grow.",
+    "It prepares the fetal lungs.",
+    "Marked wrong by Pr Kamal: cortisol is broken down in the liver."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-steroids/27.jpg",
+     "lec": "Steroid hormones",
+     "n": 27
+    },
+    {
+     "src": "files/slides/biochem-steroids/24.jpg",
+     "lec": "Steroid hormones",
+     "n": 24
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
+   }
+  },
+  {
+   "q": "The secretion of these peripheral hormones is stimulated by pituitary hormones as follows:",
+   "options": [
+    "Progesterone is stimulated by LH, luteinising hormone",
+    "Oestradiol is stimulated by FSH, follicle stimulating hormone",
+    "Cortisol is stimulated by CRF, corticotropin-releasing factor",
+    "Aldosterone is stimulated by CRF",
+    "Cortisol is stimulated by ACTH"
+   ],
+   "answers": [
+    0,
+    1,
+    4
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Pr Kamal's key from the session. LH drives progesterone, FSH drives oestradiol and ACTH drives cortisol. CRF is a hypothalamic hormone, not a pituitary one, and aldosterone depends mainly on the renin-angiotensin system.",
+   "notes": [
+    "LH acts on the corpus luteum.",
+    "FSH acts on the granulosa cells of the follicle.",
+    "CRF comes from the hypothalamus and acts on the pituitary, not on the adrenal.",
+    "CRF is hypothalamic, and aldosterone follows the renin-angiotensin system.",
+    "ACTH is the pituitary hormone that drives cortisol."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-steroids/51.jpg",
+     "lec": "Steroid hormones",
+     "n": 51
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
+   }
+  },
+  {
+   "q": "In a woman of reproductive age:",
+   "options": [
+    "Oestrogen is the predominant hormone in the second part of the menstrual cycle",
+    "The LH peak is responsible for oestrogen secretion",
+    "Oestrone, E1, is the predominant oestrogen",
+    "Oestrogens are synthesised during the luteal phase",
+    "Oestrogens are synthesised mainly by the ovarian follicles"
+   ],
+   "answers": [
+    3,
+    4
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Pr Kamal marked the luteal phase as right and had the last statement selected when the capture moved on. Sina keys it as right from the slides. Oestradiol, E2, is the oestrogen of the genitally active woman, made by the follicles and by the corpus luteum, while progesterone dominates the second part of the cycle.",
+   "notes": [
+    "Progesterone dominates the second part of the cycle.",
+    "The LH peak triggers ovulation and progesterone secretion.",
+    "Oestradiol, E2, is the main oestrogen before menopause. Oestrone dominates after it.",
+    "The corpus luteum keeps making oestradiol.",
+    "Granulosa cells convert androgens into oestradiol."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-steroids/09.jpg",
+     "lec": "Steroid hormones",
+     "n": 9
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
+   }
+  },
+  {
+   "q": "21-hydroxylase deficiency is responsible for:",
+   "options": [
+    "An adrenal tumour",
+    "Virilisation in girls",
+    "Precocious puberty in boys",
+    "Hyperaldosteronism",
+    "Hypercorticism"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Pr Kamal's key from the session. Without 21-hydroxylase the adrenal cannot make cortisol or aldosterone. ACTH rises and the precursors pile into androgens, which virilise girls and bring early puberty in boys, while the adrenal grows under ACTH.",
+   "notes": [
+    "ACTH with no brake makes the adrenal grow.",
+    "Excess adrenal androgens.",
+    "Excess adrenal androgens.",
+    "Aldosterone falls, it needs 21-hydroxylase.",
+    "Cortisol falls, it needs 21-hydroxylase."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-steroids/28.jpg",
+     "lec": "Steroid hormones",
+     "n": 28
+    },
+    {
+     "src": "files/slides/biochem-steroids/63.jpg",
+     "lec": "Steroid hormones",
+     "n": 63
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
+   }
+  },
+  {
+   "q": "Pituitary LH, luteinising hormone, stimulates in the ovary the secretion of:",
+   "options": [
+    "Cortisol",
+    "Androgens",
+    "Progesterone",
+    "Oestrogens",
+    "Aldosterone"
+   ],
+   "answer": 2,
+   "why": "Pr Kamal's key from the session. In the ovary LH drives the corpus luteum to make progesterone. FSH drives oestrogen secretion.",
+   "notes": [
+    "Made by the adrenal cortex under ACTH.",
+    "Not the answer in Pr Kamal's key.",
+    "The corpus luteum makes it under LH.",
+    "FSH drives oestrogen secretion.",
+    "Made by the adrenal cortex."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-steroids/55.jpg",
+     "lec": "Steroid hormones",
+     "n": 55
+    },
+    {
+     "src": "files/slides/biochem-steroids/09.jpg",
+     "lec": "Steroid hormones",
+     "n": 9
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
+   }
   }
  ],
  "highYield": [
@@ -23472,6 +24154,164 @@ SINA.lectures["biochem-cardiac"] = {
       "level": "application"
      }
     ]
+   }
+  },
+  {
+   "q": "Troponins:",
+   "options": [
+    "Are proteins of the contractile system of muscle cells",
+    "Are made of three subunits",
+    "Their concentration can rise before the first hour after a myocardial infarction",
+    "A rise in their blood concentration can be seen outside acute coronary syndrome",
+    "It is recommended to follow their kinetics in the same patient with different techniques in different laboratories"
+   ],
+   "answers": [
+    0,
+    1,
+    3
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Pr Kamal's key from the session. Troponins are regulatory proteins of the contractile apparatus, with three subunits, C, I and T. They rise in other heart conditions too. Kinetics must be followed with the same technique, since results differ between assays.",
+   "notes": [
+    "Part of the contractile apparatus.",
+    "C, I and T.",
+    "Not before the first hour in Pr Kamal's key.",
+    "Other heart diseases can raise them.",
+    "Follow them with the same technique, results differ between assays."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-cardiac/06.jpg",
+     "lec": "Cardiac exploration",
+     "n": 6
+    },
+    {
+     "src": "files/slides/biochem-cardiac/07.jpg",
+     "lec": "Cardiac exploration",
+     "n": 7
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
+   }
+  },
+  {
+   "q": "The markers secreted by cardiac cells in hypervolaemia are:",
+   "options": [
+    "B-type natriuretic peptide, BNP",
+    "The N-terminal fraction of B-type natriuretic peptide, NT-proBNP",
+    "Aspartate aminotransferase, AST",
+    "Ultrasensitive C-reactive protein",
+    "Ultrasensitive troponin"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Pr Kamal's key from the session. Stretched ventricular cells cut proBNP into BNP and NT-proBNP when volume rises.",
+   "notes": [
+    "Secreted when the ventricles are stretched.",
+    "Released with BNP from the same precursor.",
+    "A cytolysis enzyme, not a volume marker.",
+    "Made by the liver, a marker of coronary risk.",
+    "A marker of myocardial necrosis."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-cardiac/09.jpg",
+     "lec": "Cardiac exploration",
+     "n": 9
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
+   }
+  },
+  {
+   "q": "Regarding natriuretic peptides:",
+   "options": [
+    "They are mainly secreted by the kidney",
+    "They rise in heart failure",
+    "The NT-proBNP assay is affected in a patient with renal failure",
+    "There are more constraints on measuring BNP than NT-proBNP",
+    "BNP results are comparable between laboratories"
+   ],
+   "answers": [
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Pr Kamal's key from the session. Natriuretic peptides are cardiac hormones that rise in heart failure. NT-proBNP has analytical interferences in renal failure. BNP is less stable, so its assay has more constraints, and its results differ between laboratories.",
+   "notes": [
+    "Cardiomyocytes secrete them.",
+    "They are the markers of heart failure.",
+    "Renal failure distorts NT-proBNP results.",
+    "BNP is less stable than NT-proBNP.",
+    "BNP results vary between laboratories."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-cardiac/10.jpg",
+     "lec": "Cardiac exploration",
+     "n": 10
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
+   }
+  },
+  {
+   "q": "C-reactive protein, CRP:",
+   "options": [
+    "Is an acute phase protein of inflammation",
+    "Is produced mainly by the liver",
+    "Is secreted mainly by myocardial cells",
+    "Measuring very low concentrations, ultrasensitive CRP, is a prognostic marker of coronary disease",
+    "A concentration that stays high after an inflammatory reaction has settled is read as cardiovascular risk"
+   ],
+   "answers": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Pr Kamal's key from the session. CRP is a liver-made acute phase protein. Ultrasensitive CRP measures very low levels and assesses coronary risk, once any acute inflammation has settled.",
+   "notes": [
+    "It rises quickly in inflammation.",
+    "The liver makes it.",
+    "The liver makes it, not the heart.",
+    "Used to assess coronary risk.",
+    "A lasting low-grade rise is read as cardiovascular risk."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-cardiac/11.jpg",
+     "lec": "Cardiac exploration",
+     "n": 11
+    },
+    {
+     "src": "files/slides/biochem-cardiac/12.jpg",
+     "lec": "Cardiac exploration",
+     "n": 12
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
    }
   }
  ],
@@ -27312,6 +28152,285 @@ SINA.lectures["biochem-renal"] = {
       "level": "application"
      }
     ]
+   }
+  },
+  {
+   "q": "The biological parameters that can be disturbed in chronic renal failure are:",
+   "options": [
+    "Thyroid hormones",
+    "Creatinine",
+    "Calcium",
+    "Phosphorus",
+    "Uric acid"
+   ],
+   "answers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Not corrected in the captured part of the session, so this key is Sina's, from the slides. The failing kidney retains creatinine and uric acid, and calcium and phosphorus are always disturbed through secondary hyperparathyroidism. Thyroid hormones are not among the parameters the lecture lists. Same key as the revision session paper.",
+   "notes": [
+    "Not listed among the parameters chronic renal failure disturbs.",
+    "It builds up as filtration falls.",
+    "Disturbed through secondary hyperparathyroidism.",
+    "Retained, through secondary hyperparathyroidism.",
+    "It rises in renal failure."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-renal/10.jpg",
+     "lec": "Renal exploration",
+     "n": 10
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
+   }
+  },
+  {
+   "q": "Among the roles of the nephron, the regulation of:",
+   "options": [
+    "Water and electrolyte balance",
+    "Acid-base balance",
+    "Calcium-phosphate balance",
+    "Red blood cell synthesis",
+    "Blood lipid levels"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Pr Kamal's key from the session. The kidney keeps water, electrolytes, acid-base and calcium-phosphate balance, and its erythropoietin drives red cell production. It does not regulate blood lipids.",
+   "notes": [
+    "Through reabsorption and excretion.",
+    "By handling H+ and bicarbonate.",
+    "Through calcitriol and phosphate handling.",
+    "Through erythropoietin.",
+    "Not a kidney role."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-renal/04.jpg",
+     "lec": "Renal exploration",
+     "n": 4
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
+   }
+  },
+  {
+   "q": "In chronic renal failure, the disorders that can appear in the blood are:",
+   "options": [
+    "Drug toxicity",
+    "Acid-base disorder",
+    "Calcium-phosphate disorder",
+    "Water and electrolyte disorder",
+    "No effect on the concentration of biological parameters"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Pr Kamal's key from the session. A failing kidney clears drugs badly and loses control of acid-base, calcium-phosphate and water-electrolyte balance.",
+   "notes": [
+    "Drugs cleared by the kidney accumulate.",
+    "The kidney no longer handles acid properly.",
+    "Through secondary hyperparathyroidism.",
+    "Water and electrolytes are no longer regulated.",
+    "Many parameters change in renal failure."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-renal/10.jpg",
+     "lec": "Renal exploration",
+     "n": 10
+    },
+    {
+     "src": "files/slides/biochem-renal/24.jpg",
+     "lec": "Renal exploration",
+     "n": 24
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
+   }
+  },
+  {
+   "q": "Creatinine:",
+   "options": [
+    "Is a metabolic waste eliminated by the kidney",
+    "Varies with the subject's muscle mass",
+    "Reflects the glomerular filtration rate",
+    "Does not vary with age",
+    "Does not vary with sex"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Pr Kamal's key from the session. Creatinine comes from muscle creatine, so it depends on muscle mass, age and sex, and its blood level reflects glomerular filtration.",
+   "notes": [
+    "Filtered by the glomerulus.",
+    "More muscle, more creatinine.",
+    "It rises as filtration falls.",
+    "It varies with age.",
+    "It is higher in men."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-renal/05.jpg",
+     "lec": "Renal exploration",
+     "n": 5
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
+   }
+  },
+  {
+   "q": "Creatinine clearance:",
+   "options": [
+    "Is the volume of plasma half cleared of creatinine per unit of time",
+    "Estimates glomerular filtration",
+    "Depends on the individual's height",
+    "Depends on the individual's weight",
+    "Allows the degree of chronic renal failure to be assessed"
+   ],
+   "answers": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Pr Kamal's key from the session. Clearance is the volume of plasma totally cleared of creatinine per unit of time. It estimates GFR, is adjusted to body size and stages chronic renal failure.",
+   "notes": [
+    "Totally cleared, not half cleared.",
+    "It is the usual estimate of GFR.",
+    "Body surface area adjusts it.",
+    "Formulas use weight.",
+    "It stages chronic renal failure."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-renal/17.jpg",
+     "lec": "Renal exploration",
+     "n": 17
+    },
+    {
+     "src": "files/slides/biochem-renal/18.jpg",
+     "lec": "Renal exploration",
+     "n": 18
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
+   }
+  },
+  {
+   "q": "Uric acid:",
+   "options": [
+    "Is a final catabolite of purine bases",
+    "Its reference value in blood varies with diet",
+    "Its reference value in blood varies with age",
+    "Its reference value in blood is the same in men and women",
+    "Its serum concentration rises in renal failure"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Pr Kamal's key from the session. Uric acid is the end product of purine breakdown. Its level depends on diet, age and sex, and it rises when the kidney fails to excrete it.",
+   "notes": [
+    "End product of purine breakdown.",
+    "A purine-rich diet raises it.",
+    "It changes with age.",
+    "It is higher in men than in women.",
+    "The failing kidney excretes less."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-renal/08.jpg",
+     "lec": "Renal exploration",
+     "n": 8
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
+   }
+  },
+  {
+   "q": "Microalbuminuria:",
+   "options": [
+    "Corresponds to measuring albumin at low concentration in the urine",
+    "Corresponds to 24-hour proteinuria",
+    "Its rise shows glomerular kidney damage",
+    "Its rise in a diabetic is a marker of early kidney damage",
+    "Can be detected with reactive strips"
+   ],
+   "answers": [
+    0,
+    2,
+    3
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Pr Kamal's key from the session. Microalbuminuria is albumin in the urine at levels too low for standard tests. It signals early glomerular damage, and in diabetics it is the early marker of nephropathy.",
+   "notes": [
+    "Albumin below the level of frank proteinuria.",
+    "24-hour proteinuria is a different, total protein test.",
+    "Albumin leaks through a damaged glomerulus.",
+    "The early marker of diabetic nephropathy.",
+    "Strips are not sensitive enough for it."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-renal/14.jpg",
+     "lec": "Renal exploration",
+     "n": 14
+    },
+    {
+     "src": "files/slides/biochem-renal/13.jpg",
+     "lec": "Renal exploration",
+     "n": 13
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
    }
   }
  ],
@@ -58609,6 +59728,37 @@ SINA.lectures["biochem-thyroid"] = {
       "level": "application"
      }
     ]
+   }
+  },
+  {
+   "q": "The autoantibodies present in Graves' disease are:",
+   "options": [
+    "Anti-TSH receptor antibodies",
+    "Anti-thyroperoxidase antibodies",
+    "Anti-thyroxine-binding protein antibodies",
+    "Anti-thyroglobulin antibodies",
+    "Anti-thyroid microsome antibodies"
+   ],
+   "answer": 0,
+   "why": "Graves' disease is caused by antibodies that bind and stimulate the TSH receptor, so the gland makes hormone without TSH. Anti-TPO, anti-thyroglobulin and anti-microsome antibodies are the markers of Hashimoto's thyroiditis.",
+   "notes": [
+    "They stimulate the TSH receptor and drive the hyperthyroidism.",
+    "Anti-TPO antibodies point to Hashimoto's thyroiditis.",
+    "Not an autoantibody the lecture links to Graves' disease.",
+    "Anti-thyroglobulin antibodies point to Hashimoto's thyroiditis.",
+    "Anti-microsome antibodies point to Hashimoto's thyroiditis."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/30.jpg",
+     "lec": "Thyroid hormones",
+     "n": 30
+    }
+   ],
+   "origin": {
+    "paper": "biochem-kamal-meet-2026",
+    "kind": "lecturer",
+    "label": "Pr Kamal revision"
    }
   }
  ],

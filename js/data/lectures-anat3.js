@@ -11139,6 +11139,35 @@ SINA.lectures["anat3-blood-supply"] = {
      }
     ]
    }
+  },
+  {
+   "q": "The branch of the external carotid artery that supplies the tonsils, the submandibular and sublingual glands, and the lacrimal sac is:",
+   "options": [
+    "Maxillary artery",
+    "Superior thyroid artery",
+    "Facial artery",
+    "Superficial temporal artery"
+   ],
+   "answer": 2,
+   "why": "The facial artery gives the tonsillar branch, the submental branch for the submandibular and sublingual region, and ends as the angular artery, which supplies the lacrimal sac.",
+   "notes": [
+    "It runs deep, to the jaws, teeth, palate and nasal cavity.",
+    "It supplies the thyroid and larynx.",
+    "Tonsillar and submental branches, then the angular artery at the lacrimal sac.",
+    "It supplies the scalp and temple."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-blood-supply/23.jpg",
+     "lec": "Blood supply of the facio-maxillary region",
+     "n": 23
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
   }
  ],
  "cards": [
@@ -21848,6 +21877,234 @@ SINA.lectures["anat3-eye-innervation"] = {
      "n": 33
     }
    ]
+  },
+  {
+   "q": "The reflex that adjusts the eye to focus on objects at different distances, by changing lens shape, pupil size and eye convergence, is called:",
+   "options": [
+    "Accommodation reflex",
+    "Pupillary light reflex",
+    "Direct light reflex",
+    "Consensual reflex"
+   ],
+   "answer": 0,
+   "why": "The near response combines accommodation of the lens, constriction of the pupil and convergence of the eyes.",
+   "notes": [
+    "Lens, pupil and convergence together.",
+    "It changes only the pupil, in response to light.",
+    "The light reflex in the lit eye.",
+    "The light reflex in the other eye."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-eye-innervation/27.jpg",
+     "lec": "Motor and sensory innervation of the eye and its appendages",
+     "n": 27
+    },
+    {
+     "src": "files/slides/anat3-eye-innervation/24.jpg",
+     "lec": "Motor and sensory innervation of the eye and its appendages",
+     "n": 24
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
+  },
+  {
+   "q": "A midbrain infarct damages the right oculomotor nucleus. Based on the innervation, the extraocular muscles that would weaken are:",
+   "options": [
+    "Right medial rectus, inferior rectus and superior oblique",
+    "Left medial rectus, inferior rectus and left superior rectus",
+    "Left medial rectus, inferior rectus and right superior rectus",
+    "Right medial rectus, inferior rectus and inferior oblique"
+   ],
+   "answer": 3,
+   "why": "The oculomotor nucleus supplies the medial rectus, inferior rectus and inferior oblique of its own side. The superior oblique belongs to the trochlear nerve.",
+   "notes": [
+    "The superior oblique is supplied by the trochlear nerve.",
+    "The right nucleus supplies the right medial rectus.",
+    "The right nucleus supplies the right medial rectus.",
+    "Same side medial rectus, inferior rectus and inferior oblique."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-eye-innervation/10.jpg",
+     "lec": "Motor and sensory innervation of the eye and its appendages",
+     "n": 10
+    },
+    {
+     "src": "files/slides/anat3-eye-innervation/11.jpg",
+     "lec": "Motor and sensory innervation of the eye and its appendages",
+     "n": 11
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
+  },
+  {
+   "q": "A lesion in the midbrain destroys only the left trochlear nucleus. The muscle that becomes dysfunctional is:",
+   "options": [
+    "Right inferior oblique",
+    "Left inferior oblique",
+    "Left superior oblique",
+    "Right superior oblique"
+   ],
+   "answer": 3,
+   "why": "The trochlear nerve is the only cranial nerve to leave the dorsal brainstem, and its fibres cross before they exit. The left nucleus therefore supplies the right superior oblique.",
+   "notes": [
+    "The inferior oblique is supplied by the oculomotor nerve.",
+    "The inferior oblique is supplied by the oculomotor nerve.",
+    "The fibres cross, so the left nucleus supplies the right muscle.",
+    "The left trochlear nucleus drives the right superior oblique."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-eye-innervation/12.jpg",
+     "lec": "Motor and sensory innervation of the eye and its appendages",
+     "n": 12
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
+  },
+  {
+   "q": "A patient presents with complete ptosis of the left eye. On lifting the eyelid, the eye is positioned down and out and the pupil is dilated. The structure most likely damaged is:",
+   "options": [
+    "Left facial nerve",
+    "Left abducens nerve",
+    "Left oculomotor nerve",
+    "Left trochlear nerve"
+   ],
+   "answer": 2,
+   "why": "CN III raises the eyelid, moves the eye up, down and in, and carries the parasympathetic fibres that constrict the pupil. Without it, the lateral rectus and superior oblique pull the eye down and out, and the pupil dilates.",
+   "notes": [
+    "It closes the eyelid, so its palsy gives the opposite, an eye that cannot close.",
+    "Its palsy turns the eye in.",
+    "Ptosis, down and out, dilated pupil.",
+    "Its palsy gives vertical diplopia, without ptosis."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-eye-innervation/28.jpg",
+     "lec": "Motor and sensory innervation of the eye and its appendages",
+     "n": 28
+    },
+    {
+     "src": "files/slides/anat3-eye-innervation/07.jpg",
+     "lec": "Motor and sensory innervation of the eye and its appendages",
+     "n": 7
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
+  },
+  {
+   "q": "A patient with raised intracranial pressure develops an isolated injury of the left abducens nerve. Which finding is expected on examination?",
+   "options": [
+    "The right eye cannot adduct, and the left eye abducts normally",
+    "The left eye cannot abduct, and the right eye cannot adduct",
+    "The right eye cannot abduct, and the left eye adducts normally",
+    "The left eye cannot abduct, and the right eye adducts normally"
+   ],
+   "answer": 3,
+   "why": "The abducens nerve supplies only the lateral rectus of its own side, so the left eye cannot abduct. A nerve lesion spares the interneurons of the nucleus, so the right medial rectus still works.",
+   "notes": [
+    "The right eye is not affected.",
+    "The right medial rectus still works with a nerve lesion.",
+    "The right eye is not affected.",
+    "Only the left lateral rectus is lost."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-eye-innervation/14.jpg",
+     "lec": "Motor and sensory innervation of the eye and its appendages",
+     "n": 14
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
+  },
+  {
+   "q": "Light shone into either eye constricts the left pupil only. The right pupil also fails to constrict for near vision, while eyelid and eye movements are normal on both sides. The structure most likely damaged is:",
+   "options": [
+    "Right optic nerve",
+    "Left ciliary ganglion",
+    "Right ciliary ganglion",
+    "Right superior cervical ganglion"
+   ],
+   "answer": 2,
+   "why": "Light in either eye reaches the left pupil, so both afferent paths work. The right pupil fails for light and for near vision, so its efferent path is cut, and normal eyelid and eye movements spare CN III itself. That leaves the right ciliary ganglion.",
+   "notes": [
+    "Light in the right eye still constricts the left pupil, so the right optic nerve works.",
+    "The left pupil works.",
+    "The efferent relay of the right pupil, with CN III spared.",
+    "Damage there gives a small pupil and ptosis, Horner's syndrome."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-eye-innervation/33.jpg",
+     "lec": "Motor and sensory innervation of the eye and its appendages",
+     "n": 33
+    },
+    {
+     "src": "files/slides/anat3-eye-innervation/31.jpg",
+     "lec": "Motor and sensory innervation of the eye and its appendages",
+     "n": 31
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
+  },
+  {
+   "q": "When a person shifts the gaze from a distant object to a near one, the three components of the accommodation reflex are:",
+   "options": [
+    "Divergence, pupillary constriction and flattening of the lens",
+    "Divergence, pupillary dilation and flattening of the lens",
+    "Convergence, pupillary constriction and increased convexity of the lens",
+    "Convergence, pupillary dilation and increased convexity of the lens"
+   ],
+   "answer": 2,
+   "why": "For near vision the eyes converge, the pupils constrict and the ciliary muscle contracts, which relaxes the suspensory ligament so the lens becomes more convex.",
+   "notes": [
+    "Near vision needs convergence and a rounder lens.",
+    "All three are the far vision changes.",
+    "The near response.",
+    "The pupil constricts for near vision."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-eye-innervation/27.jpg",
+     "lec": "Motor and sensory innervation of the eye and its appendages",
+     "n": 27
+    },
+    {
+     "src": "files/slides/anat3-eye-innervation/24.jpg",
+     "lec": "Motor and sensory innervation of the eye and its appendages",
+     "n": 24
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
   }
  ],
  "cards": [
@@ -24386,6 +24643,70 @@ SINA.lectures["anat3-ocular-clinical"] = {
       "level": "application"
      }
     ]
+   }
+  },
+  {
+   "q": "A patient comes to the clinic with difficulty seeing. The doctor asks him to look straight at an object, but his right eye remains adducted, as in the figure. The muscle damaged in the right eye is:",
+   "options": [
+    "Right lateral rectus",
+    "Left superior oblique",
+    "Right inferior oblique",
+    "Right superior oblique"
+   ],
+   "answer": 0,
+   "why": "The right eye is pulled in, so its abductor is weak. The lateral rectus, supplied by the abducens nerve, is the only pure abductor, and the medial rectus pulls the eye in unopposed.",
+   "notes": [
+    "Its loss leaves the medial rectus unopposed.",
+    "The left eye is normal in the figure.",
+    "Its loss gives vertical problems, not a fixed inward eye.",
+    "Its loss gives vertical diplopia, not a fixed inward eye."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-clinical/10.jpg",
+     "lec": "Vascular supply and applied anatomy of the eye",
+     "n": 10
+    }
+   ],
+   "img": "files/anat3/mock-dec28-q13.jpg",
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
+  },
+  {
+   "q": "A patient develops sudden, painless loss of vision in one eye. Fundoscopy shows a pale retina with a cherry red spot at the macula. The occluded vessel is a branch of the:",
+   "options": [
+    "Facial artery",
+    "Middle cerebral artery",
+    "Maxillary artery",
+    "Ophthalmic artery"
+   ],
+   "answer": 3,
+   "why": "A pale retina with a cherry red spot is central retinal artery occlusion. The central retinal artery is a branch of the ophthalmic artery and enters the optic nerve sheath about 13 mm behind the globe.",
+   "notes": [
+    "It supplies the face, not the retina.",
+    "It supplies the lateral cerebral hemisphere.",
+    "It supplies the deep face, jaws and nasal cavity.",
+    "The central retinal artery is its branch."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-clinical/05.jpg",
+     "lec": "Vascular supply and applied anatomy of the eye",
+     "n": 5
+    },
+    {
+     "src": "files/slides/anat3-ocular-clinical/04.jpg",
+     "lec": "Vascular supply and applied anatomy of the eye",
+     "n": 4
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
    }
   }
  ],
@@ -27835,6 +28156,40 @@ SINA.lectures["anat3-sinuses"] = {
      "n": 15
     }
    ]
+  },
+  {
+   "q": "The only paranasal sinus that drains into the superior meatus of the nasal cavity is:",
+   "options": [
+    "Frontal sinus",
+    "Maxillary sinus",
+    "Sphenoidal sinus",
+    "Anterior ethmoidal cells"
+   ],
+   "answer": 2,
+   "why": "By the lecture, the posterior ethmoidal cells are the only sinus opening into the superior meatus, and the sphenoidal sinus opens just above it, into the spheno-ethmoidal recess. Of the options given, the sphenoid is the one draining at that level, so it is the answer the mock wanted. The mock lists no option that matches the lecture, so the key gives the answer the mock most likely wanted.",
+   "notes": [
+    "It opens into the middle meatus, through the frontal recess.",
+    "It opens into the middle meatus, through the infundibulum.",
+    "The mock's answer. By the lecture it opens into the spheno-ethmoidal recess, above the superior concha.",
+    "They open into the middle meatus."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-sinuses/24.jpg",
+     "lec": "Nose and paranasal sinuses",
+     "n": 24
+    },
+    {
+     "src": "files/slides/anat3-sinuses/06.jpg",
+     "lec": "Nose and paranasal sinuses",
+     "n": 6
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
   }
  ],
  "cards": [
@@ -30901,6 +31256,93 @@ SINA.lectures["anat3-oral-cavity"] = {
       "level": "recall"
      }
     ]
+   }
+  },
+  {
+   "q": "A small papilla on the mucous wall of the vestibule, opposite the upper second molar, marks the opening of the duct of which salivary gland?",
+   "options": [
+    "Parotid gland",
+    "Sublingual gland",
+    "Adrenal gland",
+    "Submandibular gland"
+   ],
+   "answer": 0,
+   "why": "The parotid duct, Stensen's duct, crosses the masseter, pierces the buccinator and opens on a papilla of the cheek opposite the upper second molar.",
+   "notes": [
+    "Stensen's duct opens opposite the upper second molar.",
+    "Its ducts open along the sublingual fold, in the floor of the mouth.",
+    "Not a salivary gland.",
+    "Wharton's duct opens on the sublingual papilla, beside the frenulum."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-oral-cavity/26.jpg",
+     "lec": "Oral cavity proper, tongue and palate",
+     "n": 26
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
+  },
+  {
+   "q": "The hypoglossal nerve supplies which of these extrinsic muscles responsible for retracting the tongue?",
+   "options": [
+    "Buccinator",
+    "Palatoglossus",
+    "Orbicularis oris",
+    "Levator veli palatini"
+   ],
+   "answer": 1,
+   "why": "Palatoglossus is the only extrinsic tongue muscle listed, so it is the answer the mock wanted. By the lecture, though, the hypoglossal nerve supplies every tongue muscle except palatoglossus, which takes the vagus through the pharyngeal plexus, and the main retractor is styloglossus. The mock lists no option that matches the lecture, so the key gives the answer the mock most likely wanted.",
+   "notes": [
+    "A cheek muscle, supplied by the facial nerve.",
+    "The mock's answer. By the lecture it is supplied by the vagus and raises the root of the tongue.",
+    "A lip muscle, supplied by the facial nerve.",
+    "A soft palate muscle, supplied by the pharyngeal plexus."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-oral-cavity/12.jpg",
+     "lec": "Oral cavity proper, tongue and palate",
+     "n": 12
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
+  },
+  {
+   "q": "A patient complains of loss of taste. He had a stroke in the past few months. The nerve most likely responsible for the loss of this function is:",
+   "options": [
+    "The chorda tympani branch of the facial nerve",
+    "The muscular branch of the hypoglossal nerve",
+    "The mandibular division of the trigeminal nerve",
+    "The lingual branch of the glossopharyngeal nerve"
+   ],
+   "answer": 0,
+   "why": "Taste from the anterior two thirds of the tongue travels in the chorda tympani, a branch of the facial nerve. The lingual nerve of V3 carries only general sensation, and the hypoglossal is motor.",
+   "notes": [
+    "It carries taste from the anterior two thirds of the tongue.",
+    "The hypoglossal nerve is motor only.",
+    "V3 carries general sensation of the anterior two thirds, not taste.",
+    "CN IX carries taste of the posterior third, a smaller area than the chorda tympani's."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-oral-cavity/15.jpg",
+     "lec": "Oral cavity proper, tongue and palate",
+     "n": 15
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
    }
   }
  ],
@@ -37463,6 +37905,45 @@ SINA.lectures["anat3-larynx"] = {
      }
     ]
    }
+  },
+  {
+   "q": "The arytenoid cartilages:",
+   "options": [
+    "Articulate with the thyroid cartilage",
+    "Have a vocal process that gives insertion to the vocal ligament",
+    "Articulate with the cricoid cartilage",
+    "Articulate with the epiglottis"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Each arytenoid sits on the upper border of the cricoid lamina, at the cricoarytenoid joint. Its vocal process anchors the vocal ligament, and its muscular process takes the cricoarytenoid muscles.",
+   "notes": [
+    "The thyroid articulates with the cricoid, not the arytenoids.",
+    "The vocal ligament runs from it to the thyroid cartilage.",
+    "The cricoarytenoid joint.",
+    "The epiglottis is attached to the thyroid cartilage."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-larynx/22.jpg",
+     "lec": "Anatomy of the larynx",
+     "n": 22
+    },
+    {
+     "src": "files/slides/anat3-larynx/20.jpg",
+     "lec": "Anatomy of the larynx",
+     "n": 20
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
   }
  ],
  "cards": [
@@ -40548,6 +41029,45 @@ SINA.lectures["anat3-pharynx"] = {
     }
    ],
    "followUps": {}
+  },
+  {
+   "q": "The oropharynx is the region of the pharynx behind the oral cavity. Which of the following are specific features of the oropharynx?",
+   "options": [
+    "Adenoids",
+    "Palatine tonsil",
+    "Torus tubarius",
+    "Lingual tonsil"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "The oropharynx holds the palatine tonsils between the palatoglossal and palatopharyngeal arches, and the lingual tonsil on the base of the tongue.",
+   "notes": [
+    "The pharyngeal tonsils sit in the nasopharynx.",
+    "Between the palatoglossal and palatopharyngeal arches.",
+    "A ridge above the auditory tube opening, in the nasopharynx.",
+    "On the base of the tongue."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-pharynx/28.jpg",
+     "lec": "Anatomy of the pharynx",
+     "n": 28
+    },
+    {
+     "src": "files/slides/anat3-pharynx/26.jpg",
+     "lec": "Anatomy of the pharynx",
+     "n": 26
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
   }
  ],
  "cards": [
@@ -43401,6 +43921,40 @@ SINA.lectures["anat3-thyroid"] = {
     }
    ],
    "followUps": {}
+  },
+  {
+   "q": "Regarding the thyroid gland, only one of the following statements is wrong. Which one?",
+   "options": [
+    "The thyroid is attached to the laryngotracheal axis, which explains its mobility during swallowing",
+    "It has two capsules",
+    "The thyroid gland is in relation with the carotid arteries, the jugular veins and the recurrent laryngeal nerve at the anterolateral side of each lobe",
+    "The thyroid gland is made of two lobes joined by an isthmus, which gives it an H shape"
+   ],
+   "answer": 2,
+   "why": "The anterolateral face of each lobe is the superficial one, under the strap muscles. The carotid and jugular vessels lie against the posterior face, and the recurrent nerve runs on the medial side, beside the trachea.",
+   "notes": [
+    "The ligaments of Berry tie it to the larynx and trachea.",
+    "A true capsule, and a false one from the pretracheal fascia.",
+    "Wrong: these lie posterior and medial, not anterolateral.",
+    "Two lobes and an isthmus, an H or butterfly."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-thyroid/17.jpg",
+     "lec": "Anatomy of the thyroid gland",
+     "n": 17
+    },
+    {
+     "src": "files/slides/anat3-thyroid/29.jpg",
+     "lec": "Anatomy of the thyroid gland",
+     "n": 29
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
   }
  ],
  "cards": [
@@ -49341,6 +49895,79 @@ SINA.lectures["anat3-ear-1"] = {
       "level": "recall"
      }
     ]
+   }
+  },
+  {
+   "q": "Regarding the tympanic cavity:",
+   "options": [
+    "The anterior wall corresponds to the Eustachian tube",
+    "The medial wall connects the outer and middle ear",
+    "The lateral wall is formed by the eardrum",
+    "The anterior wall corresponds to the mastoid"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "The anterior wall carries the canal for tensor tympani and, below it, the opening of the auditory tube. The lateral wall is mostly the tympanic membrane, and the mastoid lies behind the posterior wall.",
+   "notes": [
+    "The auditory tube opens on the anterior wall.",
+    "The medial wall faces the inner ear. The lateral wall separates the cavity from the outer ear.",
+    "Four fifths of it is the tympanic membrane.",
+    "The mastoid antrum lies behind the posterior wall."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ear-1/42.jpg",
+     "lec": "Anatomy of the ear, part 1: external and middle ear",
+     "n": 42
+    },
+    {
+     "src": "files/slides/anat3-ear-1/33.jpg",
+     "lec": "Anatomy of the ear, part 1: external and middle ear",
+     "n": 33
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
+  },
+  {
+   "q": "The tympanic cavity contains muscles inserted on the ossicles. Check the correct statements:",
+   "options": [
+    "Tensor tympani is the protective muscle of the ear",
+    "Stapedius is the protective muscle of the ear",
+    "Tensor veli palatini is the protective muscle of the ear",
+    "The protective muscle is innervated by the facial nerve"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "The acoustic, stapes, reflex contracts stapedius in response to loud sounds and cuts the energy reaching the inner ear. Stapedius takes the nerve to stapedius from the facial nerve.",
+   "notes": [
+    "It tenses the drum and is supplied by V3, but the stapes reflex is the protective one.",
+    "The stapes reflex protects the inner ear from loud sounds.",
+    "A soft palate muscle that opens the auditory tube.",
+    "The nerve to stapedius comes from the facial nerve."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ear-1/43.jpg",
+     "lec": "Anatomy of the ear, part 1: external and middle ear",
+     "n": 43
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
    }
   }
  ],
@@ -55840,6 +56467,45 @@ SINA.lectures["anat3-spinal-cord"] = {
      }
     ]
    }
+  },
+  {
+   "q": "The grey matter of the spinal cord:",
+   "options": [
+    "Is located peripherally",
+    "Has a central H-shaped arrangement",
+    "Contains the cell bodies of motor neurons",
+    "Consists exclusively of myelinated fibres"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "In the cord the grey matter is central, shaped like an H or butterfly, and holds neuron cell bodies, with motor neurons in the anterior horn. The white matter around it holds the tracts.",
+   "notes": [
+    "White matter is peripheral in the cord.",
+    "An H or butterfly.",
+    "In the anterior horn.",
+    "Grey matter is mostly cell bodies. Myelinated tracts make the white matter."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-spinal-cord/20.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 20
+    },
+    {
+     "src": "files/slides/anat3-spinal-cord/19.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 19
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
   }
  ],
  "cards": [
@@ -59573,6 +60239,40 @@ SINA.lectures["anat3-brainstem"] = {
       "level": "application"
      }
     ]
+   }
+  },
+  {
+   "q": "The midbrain:",
+   "options": [
+    "Contains the fourth ventricle",
+    "Is traversed by the cerebral aqueduct",
+    "Constitutes the upper part of the brainstem",
+    "Is part of the diencephalon"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "The midbrain is the top of the brainstem, above the pons, and the cerebral aqueduct runs through it. The fourth ventricle lies behind the pons and medulla.",
+   "notes": [
+    "The fourth ventricle lies behind the pons and medulla.",
+    "The aqueduct joins the third and fourth ventricles.",
+    "Above the pons.",
+    "It belongs to the brainstem."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-brainstem/10.jpg",
+     "lec": "Anatomy of the brainstem",
+     "n": 10
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
    }
   }
  ],
@@ -65709,6 +66409,79 @@ SINA.lectures["anat3-cerebrum"] = {
      }
     ]
    }
+  },
+  {
+   "q": "The corpus callosum:",
+   "options": [
+    "Is composed of grey matter",
+    "Is located in the posterior cranial fossa",
+    "Connects the two cerebral hemispheres",
+    "Is an interhemispheric commissure"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "The corpus callosum is the largest commissure, a band of white matter joining the two hemispheres at the bottom of the longitudinal fissure.",
+   "notes": [
+    "It is white matter.",
+    "It lies in the cerebrum, above the lateral ventricles.",
+    "It joins the two hemispheres.",
+    "The largest interhemispheric commissure."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/31.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 31
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
+  },
+  {
+   "q": "The frontal lobe:",
+   "options": [
+    "Contains the primary visual cortex",
+    "Is located anterior to the central sulcus",
+    "Is located posterior to the occipital lobe",
+    "Contains the primary motor cortex"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "The frontal lobe lies in front of the central sulcus, and its precentral gyrus holds the primary motor cortex.",
+   "notes": [
+    "The visual cortex is in the occipital lobe.",
+    "The central sulcus is its back border.",
+    "The occipital lobe is the most posterior.",
+    "In the precentral gyrus."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/22.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 22
+    },
+    {
+     "src": "files/slides/anat3-cerebrum/23.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 23
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
   }
  ],
  "cards": [
@@ -70596,6 +71369,79 @@ SINA.lectures["anat3-diencephalon"] = {
      "n": 9
     }
    ]
+  },
+  {
+   "q": "The thalamus:",
+   "options": [
+    "Is part of the diencephalon",
+    "Acts as a relay station for many sensory pathways",
+    "Is located in the cerebellum",
+    "Is part of the brainstem"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "The thalamus is the largest part of the diencephalon and relays all sensation except smell to the cortex.",
+   "notes": [
+    "With the hypothalamus, epithalamus and subthalamus.",
+    "The gateway to the cortex.",
+    "It sits above the brainstem, beside the third ventricle.",
+    "The brainstem is midbrain, pons and medulla."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-diencephalon/04.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 4
+    },
+    {
+     "src": "files/slides/anat3-diencephalon/16.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 16
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
+  },
+  {
+   "q": "The floor of the third ventricle is bounded by:",
+   "options": [
+    "The pineal gland",
+    "The mammillary bodies",
+    "The thalamus",
+    "The infundibulum of the pituitary gland"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "The hypothalamus forms the floor of the third ventricle, and the mammillary bodies and the infundibulum are hypothalamic structures on that floor.",
+   "notes": [
+    "It lies on the back wall, in the epithalamus.",
+    "Part of the hypothalamus, on the floor.",
+    "The thalami form the side walls.",
+    "The stalk of the pituitary leaves the floor."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-diencephalon/16.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 16
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
   }
  ],
  "cards": [
@@ -76813,6 +77659,45 @@ SINA.lectures["anat3-descending-tracts"] = {
     }
    ],
    "followUps": {}
+  },
+  {
+   "q": "The corticospinal, pyramidal, tract:",
+   "options": [
+    "Is a descending motor pathway",
+    "Transmits temperature sensation",
+    "Is involved in voluntary movements",
+    "Is an ascending sensory pathway"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "The corticospinal tract runs from the motor cortex to the anterior horn and carries voluntary movement. Temperature travels up the spinothalamic tract.",
+   "notes": [
+    "From the cortex down to the cord.",
+    "The spinothalamic tract carries it.",
+    "The main voluntary motor pathway.",
+    "It descends."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-descending-tracts/22.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 22
+    },
+    {
+     "src": "files/slides/anat3-descending-tracts/20.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 22
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
   }
  ],
  "cards": [
@@ -90796,6 +91681,45 @@ SINA.lectures["anat3-cerebellum"] = {
      "n": 25
     }
    ]
+  },
+  {
+   "q": "The cerebellum:",
+   "options": [
+    "Constitutes the centre of conscious sensation",
+    "Is involved in the coordination of movements",
+    "Is located posterior to the brainstem",
+    "Is located in the anterior cranial fossa"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "The cerebellum coordinates movement, balance and posture. It sits in the posterior cranial fossa, behind the pons and medulla.",
+   "notes": [
+    "Conscious sensation reaches the cerebral cortex.",
+    "Coordination, balance and posture.",
+    "Behind the pons and medulla.",
+    "It lies in the posterior cranial fossa."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebellum/12.jpg",
+     "lec": "Anatomy of the cerebellum",
+     "n": 12
+    },
+    {
+     "src": "files/slides/anat3-cerebellum/05.jpg",
+     "lec": "Anatomy of the cerebellum",
+     "n": 5
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
   }
  ],
  "cards": [
@@ -94230,6 +95154,35 @@ SINA.lectures["anat3-neuro-intro"] = {
       "level": "application"
      }
     ]
+   }
+  },
+  {
+   "q": "The meninges cover and protect the brain and spinal cord. The innermost layer is:",
+   "options": [
+    "The pia mater",
+    "The dura mater",
+    "The arachnoid mater",
+    "The tela choroidea"
+   ],
+   "answer": 0,
+   "why": "From outside in: dura mater, arachnoid mater, pia mater. The pia sticks to the surface of the brain and cord.",
+   "notes": [
+    "It follows every fold of the surface.",
+    "The outermost layer.",
+    "The middle layer.",
+    "A fold of pia carrying the choroid plexus, not a meningeal layer."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-neuro-intro/15.jpg",
+     "lec": "Introduction and embryological development of the CNS",
+     "n": 15
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
    }
   }
  ],
@@ -114597,6 +115550,40 @@ SINA.lectures["anat3-ascending-tracts"] = {
       "level": "application"
      }
     ]
+   }
+  },
+  {
+   "q": "The spinothalamic tract:",
+   "options": [
+    "Mainly transmits vibration sensation",
+    "Transmits voluntary motor signals",
+    "Transmits pain sensation",
+    "Transmits temperature sensation"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "The lateral spinothalamic tract carries pain and temperature. Vibration and fine touch go up the dorsal columns.",
+   "notes": [
+    "Vibration goes up the dorsal columns.",
+    "Motor signals descend in the corticospinal tract.",
+    "Pain, in the lateral spinothalamic tract.",
+    "Temperature, with pain."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ascending-tracts/10.jpg",
+     "lec": "Functional anatomy: the ascending tracts",
+     "n": 10
+    }
+   ],
+   "origin": {
+    "paper": "anat3-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
    }
   }
  ],

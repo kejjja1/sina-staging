@@ -1982,6 +1982,40 @@ SINA.lectures["anat1-upper-skeleton"] = {
      "n": 2
     }
    ]
+  },
+  {
+   "q": "Identify the muscles that attach to the anterior border of the clavicle:",
+   "options": [
+    "Pectoralis major",
+    "Omohyoid",
+    "Subclavius",
+    "Deltoid"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "The anterior border takes pectoralis major on its medial two thirds and deltoid on its lateral third. Subclavius sits in the groove on the inferior surface.",
+   "notes": [
+    "On the medial two thirds.",
+    "It arises from the scapula.",
+    "It sits in the subclavian groove, on the inferior surface.",
+    "On the lateral third."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-upper-skeleton/02.jpg",
+     "lec": "The skeleton of the upper limb",
+     "n": 2
+    }
+   ],
+   "origin": {
+    "paper": "y1-anat1-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
   }
  ],
  "cards": [
@@ -3574,6 +3608,113 @@ SINA.lectures["anat1-shoulder"] = {
      }
     ]
    }
+  },
+  {
+   "q": "Identify the muscles of the anterior wall of the axilla:",
+   "options": [
+    "Serratus anterior",
+    "Levator scapulae",
+    "Subclavius",
+    "Pectoralis minor"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "The anterior wall is pectoralis major in front, with subclavius and pectoralis minor deep to it.",
+   "notes": [
+    "It forms the medial wall.",
+    "It lies at the back of the neck.",
+    "Deep, under pectoralis major.",
+    "Deep, under pectoralis major."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-shoulder/04.jpg",
+     "lec": "The shoulder: pectoral region and axilla",
+     "n": 4
+    },
+    {
+     "src": "files/slides/anat1-shoulder/05.jpg",
+     "lec": "The shoulder: pectoral region and axilla",
+     "n": 5
+    }
+   ],
+   "origin": {
+    "paper": "y1-anat1-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
+  },
+  {
+   "q": "Identify collateral branches of the axillary artery:",
+   "options": [
+    "The transverse cervical artery",
+    "The thoracoacromial artery",
+    "The common trunk of the circumflex arteries",
+    "The intercostal artery"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "The axillary artery gives five collaterals: thoracoacromial, superior thoracic, subscapular, inferior thoracic, and the common trunk of the anterior and posterior circumflex humeral arteries.",
+   "notes": [
+    "It comes from the subclavian artery.",
+    "One of the five collaterals.",
+    "It gives both circumflex humeral arteries.",
+    "The intercostals come from the aorta and the internal thoracic artery."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-shoulder/07.jpg",
+     "lec": "The shoulder: pectoral region and axilla",
+     "n": 7
+    }
+   ],
+   "origin": {
+    "paper": "y1-anat1-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
+  },
+  {
+   "q": "Identify the anatomical structures that pass through the axilla:",
+   "options": [
+    "The trapezius muscle",
+    "The deep brachial artery",
+    "The cords of the brachial plexus",
+    "The axillary vein"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "The axilla holds the axillary artery and vein, the secondary trunks and terminal branches of the brachial plexus, and lymph nodes. The deep brachial artery arises lower, in the arm.",
+   "notes": [
+    "It lies on the back, outside the axilla.",
+    "It arises from the brachial artery, in the arm.",
+    "The plexus runs with the axillary artery.",
+    "Medial to the artery."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-shoulder/06.jpg",
+     "lec": "The shoulder: pectoral region and axilla",
+     "n": 6
+    }
+   ],
+   "origin": {
+    "paper": "y1-anat1-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
   }
  ],
  "cards": [
@@ -5137,6 +5278,79 @@ SINA.lectures["anat1-scapular"] = {
      "n": 6
     }
    ]
+  },
+  {
+   "q": "The supraspinatus muscle:",
+   "options": [
+    "Has an acromial origin",
+    "Is a superficial muscle",
+    "Inserts on the greater tubercle of the humerus",
+    "Is innervated by the suprascapular nerve"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Supraspinatus arises in the supraspinous fossa, under trapezius, and inserts on the top of the greater tubercle. The suprascapular nerve supplies it.",
+   "notes": [
+    "It arises in the supraspinous fossa.",
+    "It lies deep, under trapezius.",
+    "The highest facet of the greater tubercle.",
+    "Through the suprascapular notch."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-scapular/04.jpg",
+     "lec": "The scapular region and deltoid",
+     "n": 4
+    }
+   ],
+   "origin": {
+    "paper": "y1-anat1-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
+  },
+  {
+   "q": "The deltoid muscle:",
+   "options": [
+    "Has a sternal origin",
+    "Is a deep muscle",
+    "Is innervated by the axillary nerve",
+    "Attaches to the spine of the scapula"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Deltoid arises from the lateral third of the clavicle, the acromion and the spine of the scapula, and inserts on the deltoid tuberosity. It is superficial and supplied by the axillary nerve.",
+   "notes": [
+    "Its origins are clavicle, acromion and spine.",
+    "It gives the shoulder its rounded contour.",
+    "Cut the axillary nerve and deltoid is paralysed.",
+    "Along the lower edge of the spine."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-scapular/06.jpg",
+     "lec": "The scapular region and deltoid",
+     "n": 6
+    },
+    {
+     "src": "files/slides/anat1-scapular/07.jpg",
+     "lec": "The scapular region and deltoid",
+     "n": 7
+    }
+   ],
+   "origin": {
+    "paper": "y1-anat1-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
   }
  ],
  "cards": [
@@ -6404,6 +6618,84 @@ SINA.lectures["anat1-arm"] = {
       "level": "recall"
      }
     ]
+   }
+  },
+  {
+   "q": "The ulnar nerve:",
+   "options": [
+    "Arises from the medial cord of the brachial plexus",
+    "Passes through the lateral region of the arm",
+    "Accompanies the radial artery",
+    "Innervates the flexor carpi ulnaris muscle"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "The ulnar nerve comes from the medial cord, runs down the medial side of the arm, passes behind the medial epicondyle and supplies flexor carpi ulnaris in the forearm, beside the ulnar artery.",
+   "notes": [
+    "A terminal branch of the medial cord.",
+    "It runs on the medial side.",
+    "It runs with the ulnar artery.",
+    "Its first muscle in the forearm."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-arm/05.jpg",
+     "lec": "The arm: compartments and brachial canal",
+     "n": 5
+    },
+    {
+     "src": "files/slides/anat1-arm/04.jpg",
+     "lec": "The arm: compartments and brachial canal",
+     "n": 4
+    }
+   ],
+   "origin": {
+    "paper": "y1-anat1-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
+  },
+  {
+   "q": "The muscles that flex the elbow are:",
+   "options": [
+    "Anconeus",
+    "Biceps brachii",
+    "Coracobrachialis",
+    "Brachialis"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Brachialis and biceps brachii, both supplied by the musculocutaneous nerve, flex the elbow. Coracobrachialis acts on the shoulder.",
+   "notes": [
+    "It helps extend the elbow.",
+    "It flexes the elbow and supinates.",
+    "It flexes and adducts the arm at the shoulder.",
+    "The main elbow flexor."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-arm/02.jpg",
+     "lec": "The arm: compartments and brachial canal",
+     "n": 2
+    },
+    {
+     "src": "files/slides/anat1-arm/03.jpg",
+     "lec": "The arm: compartments and brachial canal",
+     "n": 3
+    }
+   ],
+   "origin": {
+    "paper": "y1-anat1-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
    }
   }
  ],
@@ -9576,6 +9868,40 @@ SINA.lectures["anat1-forearm"] = {
       "level": "application"
      }
     ]
+   }
+  },
+  {
+   "q": "The abductor pollicis longus muscle:",
+   "options": [
+    "Arises from the humeral epicondyle",
+    "Is a muscle of the posterior compartment of the forearm",
+    "Attaches to the scaphoid",
+    "Is innervated by the posterior branch of the radial nerve"
+   ],
+   "answers": [
+    1,
+    3
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Abductor pollicis longus is a deep muscle of the posterior compartment, arising from the back of the radius and ulna and inserting on the base of the 1st metacarpal. The posterior branch of the radial nerve supplies it.",
+   "notes": [
+    "It arises from the posterior radius and ulna.",
+    "A deep posterior muscle.",
+    "It inserts on the base of the 1st metacarpal.",
+    "Like all the posterior forearm muscles."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-forearm/08.jpg",
+     "lec": "Topographic anatomy of the forearm",
+     "n": 8
+    }
+   ],
+   "origin": {
+    "paper": "y1-anat1-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
    }
   }
  ],
@@ -14170,6 +14496,137 @@ SINA.lectures["anat1-thorax-overview"] = {
      }
     ]
    }
+  },
+  {
+   "q": "What is the clinical significance of the angle of Louis?",
+   "options": [
+    "It indicates the level of T4-T5",
+    "It marks the site of the sternal foramen",
+    "It is a landmark for the diaphragm",
+    "It is used to locate the second intercostal space"
+   ],
+   "answers": [
+    0,
+    3
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "The sternal angle is the joint between the manubrium and the body of the sternum. Rib 2 articulates there, at the T4-T5 level, so ribs and spaces are counted from it, the second space lying just below rib 2.",
+   "notes": [
+    "The plane through it reaches the T4-T5 disc.",
+    "It is a joint, not a foramen.",
+    "The diaphragm lies much lower.",
+    "Rib 2 attaches there, and the second space lies below it."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/06.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 6
+    }
+   ],
+   "origin": {
+    "paper": "y1-anat1-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
+  },
+  {
+   "q": "Which term describes the line passing through the midpoint of the clavicle?",
+   "options": [
+    "Median line",
+    "Midaxillary line",
+    "Anterior axillary line",
+    "Midclavicular line"
+   ],
+   "answer": 3,
+   "why": "The midclavicular line drops from the middle of the clavicle, just medial to the nipple.",
+   "notes": [
+    "It runs through the centre of the sternum.",
+    "It drops from the middle of the axilla.",
+    "It drops from the anterior axillary fold.",
+    "From the midpoint of the clavicle."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/07.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 7
+    }
+   ],
+   "origin": {
+    "paper": "y1-anat1-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
+  },
+  {
+   "q": "What forms the boundary of the thoracic inlet?",
+   "options": [
+    "Xiphoid process",
+    "Clavicle",
+    "First rib",
+    "T1 vertebra"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "The superior aperture is bounded by the T1 vertebra behind, the first ribs and their cartilages on each side, and the manubrium in front.",
+   "notes": [
+    "It belongs to the inferior aperture.",
+    "The clavicle lies above it and is not part of its rim.",
+    "Its lateral boundary.",
+    "Its posterior boundary."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/17.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 17
+    }
+   ],
+   "origin": {
+    "paper": "y1-anat1-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
+  },
+  {
+   "q": "Identify the structures that pass through the thoracic outlet:",
+   "options": [
+    "Aorta",
+    "Subclavian artery",
+    "Oesophagus",
+    "Trachea"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Read as the inferior aperture, the opposite of the inlet asked in question 10, the outlet is closed by the diaphragm. The aorta passes behind it and the oesophagus through it at T10. The subclavian artery and the trachea belong to the superior aperture.",
+   "notes": [
+    "Behind the diaphragm, through the aortic hiatus.",
+    "It arches over the first rib at the superior aperture.",
+    "Through the diaphragm at T10.",
+    "It passes through the superior aperture."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/22.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 22
+    }
+   ],
+   "origin": {
+    "paper": "y1-anat1-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
   }
  ],
  "cards": [
@@ -16108,6 +16565,200 @@ SINA.lectures["anat1-thorax-osteology"] = {
      }
     ]
    }
+  },
+  {
+   "q": "Which of the following ribs are floating ribs?",
+   "options": [
+    "Ribs 8 to 10",
+    "Ribs 1 and 2",
+    "Ribs 11 and 12",
+    "Ribs 7 to 9"
+   ],
+   "answer": 2,
+   "why": "True ribs 1 to 7 reach the sternum by their own cartilage, false ribs 8 to 10 join the cartilage above, and floating ribs 11 and 12 end free in the abdominal wall.",
+   "notes": [
+    "These are the false ribs.",
+    "These are true ribs.",
+    "Their ends are free.",
+    "Rib 7 is a true rib, 8 and 9 are false."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/21.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 21
+    }
+   ],
+   "origin": {
+    "paper": "y1-anat1-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
+  },
+  {
+   "q": "Identify the characteristics of the thoracic vertebrae:",
+   "options": [
+    "Costal facets on the transverse processes",
+    "A short spinous process that does not point downward",
+    "A long, downward-pointing spinous process",
+    "No vertebral body"
+   ],
+   "answers": [
+    0,
+    2
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Thoracic vertebrae carry costal facets on the body and on the transverse processes for the ribs, and a long spinous process that slopes downward.",
+   "notes": [
+    "They take the tubercle of the rib.",
+    "That fits a lumbar vertebra.",
+    "Long and sloping down, overlapping the one below.",
+    "Every thoracic vertebra has a body."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/33.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 33
+    }
+   ],
+   "origin": {
+    "paper": "y1-anat1-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
+  },
+  {
+   "q": "Which ribs are classified as true ribs?",
+   "options": [
+    "Ribs 1 to 7",
+    "Ribs 11 and 12",
+    "Ribs 8 to 12",
+    "Ribs 8 to 10"
+   ],
+   "answer": 0,
+   "why": "Ribs 1 to 7 reach the sternum through their own costal cartilage, which makes them true ribs.",
+   "notes": [
+    "Each has its own cartilage to the sternum.",
+    "These are floating ribs.",
+    "These are the false ribs, floating ones included.",
+    "These are false ribs."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/21.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 21
+    }
+   ],
+   "origin": {
+    "paper": "y1-anat1-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
+  },
+  {
+   "q": "Check the main components of the sternum:",
+   "options": [
+    "Acromion",
+    "Xiphoid process",
+    "Manubrium",
+    "Tubercle"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "The sternum is made of the manubrium, the body and the xiphoid process.",
+   "notes": [
+    "The acromion belongs to the scapula.",
+    "Its lower tip.",
+    "Its upper part.",
+    "A tubercle belongs to a rib or the humerus, not the sternum."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/15.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 15
+    }
+   ],
+   "origin": {
+    "paper": "y1-anat1-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
+  },
+  {
+   "q": "The sternoclavicular joint is:",
+   "options": [
+    "Located between the sternum and the first rib",
+    "The only bony attachment of the upper limb to the thorax",
+    "A saddle joint",
+    "A ball-and-socket joint"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "The sternoclavicular joint joins the medial end of the clavicle to the manubrium. It is the only bony link between the upper limb and the trunk, and its surfaces are saddle-shaped.",
+   "notes": [
+    "It joins the clavicle to the sternum.",
+    "Everything else holds the limb by muscle.",
+    "Its surfaces are saddle-shaped, with a disc.",
+    "The glenohumeral joint is the ball and socket."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/15.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 15
+    }
+   ],
+   "origin": {
+    "paper": "y1-anat1-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
+  },
+  {
+   "q": "Which bones articulate directly with the manubrium?",
+   "options": [
+    "Xiphoid process",
+    "Third rib",
+    "First rib",
+    "Clavicle"
+   ],
+   "answers": [
+    2,
+    3
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "The manubrium takes the clavicles at the sternoclavicular joints, the first costal cartilages, and part of the second at the sternal angle.",
+   "notes": [
+    "The xiphoid joins the body of the sternum.",
+    "Rib 3 joins the body of the sternum.",
+    "Its cartilage joins the manubrium.",
+    "At the sternoclavicular joint."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/22.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 22
+    }
+   ],
+   "origin": {
+    "paper": "y1-anat1-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
+   }
   }
  ],
  "cards": [
@@ -17953,6 +18604,45 @@ SINA.lectures["anat1-thorax-myology"] = {
       "level": "recall"
      }
     ]
+   }
+  },
+  {
+   "q": "The pectoralis major muscle:",
+   "options": [
+    "Attaches to the scapula",
+    "Attaches to the humerus",
+    "Attaches to the sternum",
+    "Is a muscle of the posterior wall of the thorax"
+   ],
+   "answers": [
+    1,
+    2
+   ],
+   "multi": true,
+   "hint": "1 or more correct answers",
+   "why": "Pectoralis major arises from the medial two thirds of the clavicle, the sternum and the first six costal cartilages, and inserts on the lateral lip of the intertubercular groove of the humerus. It forms the anterior wall of the axilla.",
+   "notes": [
+    "Pectoralis minor reaches the coracoid process of the scapula, not major.",
+    "The lateral lip of the intertubercular groove.",
+    "Its sternocostal head arises from the sternum.",
+    "It lies on the anterior wall."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/05.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 5
+    },
+    {
+     "src": "files/slides/anat1-thorax-myology/07.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 7
+    }
+   ],
+   "origin": {
+    "paper": "y1-anat1-mock-dec28-2026",
+    "kind": "mock",
+    "label": "Mock exam Dec 2026"
    }
   }
  ],

@@ -43826,7 +43826,7 @@ SINA.lectures["anat3-thyroid"] = {
    "why": "The two recurrent laryngeal nerves start at different levels. The right leaves the vagus at the right subclavian artery, in the base of the neck. The left leaves below the aortic arch and has a mediastinal course between the trachea and the arch, so an arch aneurysm can stretch it while the right nerve stays out of reach.",
    "notes": [
     "The sides are swapped: the right nerve starts at the right subclavian artery.",
-    "That is the right nerve's origin pattern, not the left's.",
+    "The left nerve does not start at the subclavian. Only the right nerve hooks around a subclavian artery, the right one.",
     "The external laryngeal nerve is a branch of the superior laryngeal in the neck, motor to cricothyroid.",
     "",
     "Only the left nerve runs below the arch."

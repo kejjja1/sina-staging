@@ -7455,9 +7455,37 @@
         document.addEventListener("visibilitychange", function () { if (!document.hidden) reg.update().catch(function () {}); });
         setInterval(function () { reg.update().catch(function () {}); }, 20 * 60 * 1000);
       }).catch(function () {});
-      /* a new version took over: offer a refresh (never forced, so a quiz in progress is not lost) */
+      /* a new version took over. It loads by itself at a safe moment: right away if the tab is in the background,
+         otherwise when the student comes back to the tab or moves to a page with nothing in progress (home, lists,
+         progress...). Never during a quiz, flashcards, a paper, a game, the chat or a form, so nothing is lost.
+         Until then a small bar offers the refresh. */
+      var updReady = false;
+      function updSafe() {
+        var p = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
+        var safe = !p.length || ["updates", "apps", "progress", "leaderboard", "papers", "privacy", "terms", "credits", "install", "reminders", "ignored"].indexOf(p[0]) >= 0 ||
+          (p[0] === "subject" && (!p[2] || p[2] === "resources" || p[2] === "papers"));
+        if (!safe) return false;
+        if (document.querySelector("#app .qbar, #app .opt, #app .fc-stage, #app .exam-time")) return false;   /* a quiz, flashcards or an exam is on screen */
+        var a = document.activeElement;
+        if (a && (a.tagName === "INPUT" || a.tagName === "TEXTAREA" || a.isContentEditable)) return false;   /* someone is typing */
+        if (document.querySelector(".rdlg, .fc-full, #welcome:not([hidden])") || document.body.classList.contains("noscroll")) return false;   /* a box or overlay is open */
+        return true;
+      }
+      function updLoad(why) {
+        if (!updReady || !updSafe()) return;
+        try {   /* never more than one automatic reload in 10 minutes, so a problem can never cause a reload loop */
+          var last = +sessionStorage.getItem("sina:autoReload") || 0;
+          if (Date.now() - last < 10 * 60 * 1000) return;
+          sessionStorage.setItem("sina:autoReload", String(Date.now()));
+        } catch (e) { return; }
+        location.reload();
+      }
+      window.addEventListener("hashchange", function () { setTimeout(function () { updLoad("page"); }, 300); });
+      document.addEventListener("visibilitychange", function () { if (document.hidden || !updReady) return; updLoad("back"); });
       navigator.serviceWorker.addEventListener("controllerchange", function () {
         if (!hadSW) { hadSW = true; return; }
+        updReady = true;
+        if (document.hidden) updLoad("hidden");
         if (document.getElementById("upd-bar")) return;
         var b = document.createElement("div"); b.id = "upd-bar"; b.className = "upd-bar"; b.setAttribute("role", "status");
         b.innerHTML = '<span>Sina was updated.</span><button type="button" class="btn small primary">Refresh</button><button type="button" class="upd-x" aria-label="Later">&times;</button>';

@@ -43,7 +43,8 @@
   function accAll() { try { return JSON.parse(get(ACC) || "{}") || {}; } catch (e) { return {}; } }
   function band(lid) { var a = accAll()[lid]; if (!a || a[0] < 10) return null; var r = a[1] / a[0]; return r < 0.5 ? 0 : r < 0.8 ? 1 : 2; }
   function accAdd(lid, ok) { var all = accAll(), a = all[lid] || [0, 0]; a[0]++; if (ok) a[1]++; all[lid] = a; set(ACC, JSON.stringify(all)); }
-  function modeOf(id) { id = String(id || ""); return /:smart$/.test(id) ? "smart" : /^mix:/.test(id) ? "mix" : "lec"; }
+  /* "mix" only when the quiz draws from two or more lectures; one lecture picked on the subject page counts as "lec" */
+  function modeOf(id) { id = String(id || ""); return /:smart$/.test(id) ? "smart" : /^mix:[^:]*\+/.test(id) ? "mix" : "lec"; }
 
   document.addEventListener("sina:answer", function (e) {
     if (!collecting()) return;

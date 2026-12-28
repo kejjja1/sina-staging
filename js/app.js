@@ -1306,7 +1306,66 @@
     return '<a class="hero-heat" href="#/progress" aria-label="Your last ' + WK + ' weeks of flashcards. Open My progress."><span class="hm-g" style="grid-template-columns:repeat(' + WK + ',minmax(0,1fr))">' + cells + "</span>" +
       '<span class="hm-c">' + (streakDays() ? "<b>" + streakDays() + "-day streak</b> \u00b7 " : "") + tod + " card" + (tod === 1 ? "" : "s") + " today \u00b7 " + due + " due tomorrow</span></a>";
   }
-  function heroSide() { var h = heatMini(); return h ? '<div class="hero-art hero-side">' + h + "</div>" : ""; }
+  function heroSide() { var h = POLL.url ? pollCard() : heatMini(); return h ? '<div class="hero-art hero-side">' + h + "</div>" : ""; }
+  /* Home, in place of the flashcard grid: a one question poll. Answers go to their own Google Sheet (tools/poll).
+     One answer per device, sent again it replaces the old one. The top 3 come back with percentages. */
+  var POLL = { url: "https://script.google.com/macros/s/AKfycbxEUzmPGBywnO3RYYbFwrAobDMq8uqZO3tdvasMn2w9rztL36fQ0zmHpZSEScWVNtm7/exec", key: "sina:poll:darkmode", top: null, at: 0, edit: false };
+  function pollId() {
+    var id = store.get("sina:pollid", "");
+    if (!/^[a-z0-9]{12,32}$/.test(id)) { id = ""; for (var i = 0; i < 20; i++) id += "abcdefghijklmnopqrstuvwxyz0123456789".charAt(Math.floor(Math.random() * 36)); store.set("sina:pollid", id); }
+    return id;
+  }
+  function pollCard() { return '<div class="hero-poll" id="hpoll" aria-live="polite">' + pollInner() + "</div>"; }
+  function pollTop(r) {
+    if (!r.top || !r.top.length) return '<p class="meta">No answers yet. Yours can be the first.</p>';
+    return '<ol class="hp-top">' + r.top.map(function (x) {
+      return '<li><span class="hp-n">' + esc(x.text) + '</span><span class="hp-bar"><i style="width:' + Math.max(2, x.pct) + '%"></i></span><b>' + x.pct + "%</b></li>";
+    }).join("") + "</ol>";
+  }
+  function pollInner() {
+    var r = POLL.top, mine = store.get(POLL.key, "");
+    if (mine && !POLL.edit) {
+      return '<p class="hp-t">Dark mode colours</p><p class="hp-s">Top 3 so far' + (r && r.total ? ", from " + r.total + " answer" + (r.total === 1 ? "" : "s") : "") + "</p>" + (r ? pollTop(r) : '<p class="meta">Loading the results...</p>') +
+        '<div class="hp-me"><span>Your answer: <b>' + esc(mine) + '</b></span><button type="button" class="pq-link" id="hp-edit">Change</button></div>';
+    }
+    var chips = r && r.top && r.top.length ? '<p class="hp-or">Or vote for one of the top 3</p><div class="hp-chips">' + r.top.map(function (x) {
+      return '<button type="button" class="hp-chip" data-t="' + esc(x.text) + '"><span>' + esc(x.text) + "</span><b>Vote</b></button>";
+    }).join("") + "</div>" : "";
+    return '<div class="hp-head"><p class="hp-t">Dark mode colours</p>' + (POLL.edit ? '<button type="button" class="pq-link" id="hp-cancel">Keep my answer</button>' : "") + '</div><p class="hp-s">What colours would you like for Sina\'s dark mode?</p>' +
+      '<form class="hp-f" id="hp-f"><input id="hp-in" type="text" maxlength="40" autocomplete="off" placeholder="e.g. navy and gold" aria-label="Your colour idea" value="' + esc(POLL.edit ? mine : "") + '"><button class="btn primary small-btn" type="submit">Send</button></form>' +
+      '<p class="hp-err meta" id="hp-err" hidden></p>' + chips;
+  }
+  function pollDraw() { var el = document.getElementById("hpoll"); if (!el) return; el.innerHTML = pollInner(); pollBind(); }
+  function pollLoad() {
+    if (!POLL.url || !document.getElementById("hpoll")) return;
+    if (POLL.top && Date.now() - POLL.at < 60000) { pollDraw(); return; }
+    fetch(POLL.url + "?action=top&id=" + pollId()).then(function (r) { return r.json(); }).then(function (r) {
+      if (!r || !r.ok) return;
+      POLL.top = r; POLL.at = Date.now();
+      if (r.mine && !store.get(POLL.key, "")) store.set(POLL.key, r.mine);
+      if (!POLL.edit) pollDraw();
+    }).catch(function () {});
+  }
+  function pollSend(text) {
+    var err = document.getElementById("hp-err"), t = String(text || "").replace(/\s+/g, " ").trim();
+    function say(m) { if (err) { err.textContent = m; err.hidden = false; } }
+    if (t.length < 2) return say("Type at least 2 letters.");
+    var btn = document.querySelector("#hp-f button");
+    function reset() { if (btn) { btn.disabled = false; btn.textContent = "Send"; } }
+    if (btn) { btn.disabled = true; btn.textContent = "Sending..."; }
+    fetch(POLL.url, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify({ id: pollId(), text: t }) })
+      .then(function (r) { return r.json(); }).then(function (r) {
+        if (!r || !r.ok) { reset(); return say(r && r.error === "word" ? "That answer can't be posted. Try other words." : "That didn't go through. Try again in a moment."); }
+        store.set(POLL.key, t); POLL.edit = false; POLL.top = r; POLL.at = Date.now(); pollDraw();
+      }).catch(function () { reset(); say("Couldn't send. Check your connection and try again."); });
+  }
+  function pollBind() {
+    var f = document.getElementById("hp-f");
+    if (f) f.onsubmit = function (e) { e.preventDefault(); pollSend(document.getElementById("hp-in").value); };
+    document.querySelectorAll("#hpoll .hp-chip").forEach(function (b) { b.onclick = function () { pollSend(b.getAttribute("data-t")); }; });
+    var ed = document.getElementById("hp-edit"); if (ed) ed.onclick = function () { POLL.edit = true; pollDraw(); var i = document.getElementById("hp-in"); if (i) i.focus(); };
+    var ca = document.getElementById("hp-cancel"); if (ca) ca.onclick = function () { POLL.edit = false; pollDraw(); };
+  }
   function homeView() {
     var sems = {}, semList = progSemesters();
     semList.forEach(function (k) { sems[k] = []; });
@@ -1354,6 +1413,7 @@
         : '<div class="empty-prog"><h3>' + esc(T("home.empty.title", { name: progName() })) + '</h3><p>' + esc(T("home.empty.body")) + '</p></div>') +
       "</div>";
     setView(html, "");
+    if (POLL.url) { pollBind(); pollLoad(); }
     startCaduceus(document.getElementById("cad")); animateRings(); flipCountdowns();
     var stk = streakDays(); if (stk >= 2) { try { remindNudge(app.querySelector(".hero"), "home", stk); } catch (e) {} }
     revealOnScroll(app.querySelectorAll(".subject-list > li, .sem-title"));

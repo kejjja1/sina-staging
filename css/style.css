@@ -3089,3 +3089,4 @@ html.coach-lock, html.coach-lock body { overflow: hidden !important; overscroll-
 .coach .btn { padding: .5rem 1.2rem; }
 .coach-ex { width: 100%; font-size: .9rem; margin: .2rem 0 .5rem; }
 @media (prefers-reduced-motion: reduce) { .coach-dim { transition: none; } }
+.tour-again { display: inline-block; margin: -.3rem 0 .9rem; }

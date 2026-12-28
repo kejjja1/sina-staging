@@ -1821,7 +1821,7 @@
       /* questions not on the final: shown with a label, or left out */
       if (picked.some(function (id) { return lecQs(id).some(function (q) { return qOffFin(id, q); }); }) && picked.some(function (id) { return lecQs(id).some(function (q) { return !qOffFin(id, q); }); })) {
         var qtf = p.querySelector(".quiz-top"), fb = document.createElement("button");
-        fb.className = "btn small-btn m3d-tgl" + (finAll ? " on" : ""); fb.type = "button"; fb.setAttribute("aria-pressed", String(!finAll));
+        fb.className = "btn small-btn m3d-tgl fin-tgl" + (finAll ? " on" : ""); fb.type = "button"; fb.setAttribute("aria-pressed", String(!finAll));
         fb.textContent = finAll ? "Leave out questions not on the final" : "Show questions not on the final";
         fb.addEventListener("click", function () { finAll = !finAll; store.set("sina:finAll", finAll); start(exam); });
         qtf.insertBefore(fb, qtf.querySelector(".meta"));
@@ -5532,12 +5532,71 @@
       x: '<table class="pp-tbl coach-ex"><thead><tr><th scope="col">Block</th><th scope="col">Right</th></tr></thead><tbody><tr><th scope="row">Neuroanatomy</th><td>18 / 25 (72%)</td></tr><tr><th scope="row">ENT</th><td>7 / 10 (70%)</td></tr><tr><th scope="row">Maxillofacial</th><td>6 / 8 (75%)</td></tr><tr><th scope="row">Eye</th><td>4 / 7 (57%)</td></tr></tbody></table><p class="mk-worst">You lost the most points in <b>Neuroanatomy</b>: 7 of 25.</p>' }
   ];
 
+  /* ---------- tours for the main features: each runs once, the first time its page opens ---------- */
+  var TOURS = [
+    { key: "practice", when: function (h) { return /^#\/(subject\/[^/]+\/questions|practice\/)/.test(h) && document.querySelector(".qt-which"); }, steps: [
+      { el: ".qt-which", t: "Which questions", b: "Pick which questions you get. Not seen gives you ones you haven't done yet. Still wrong brings back the ones you missed." },
+      { el: ".qt-which", t: "Repeated in past papers", b: "Repeated in past papers keeps only questions that already came up in exams." },
+      { el: ".fin-tgl", opt: true, t: "Not on the final", b: "Leave out questions not on the final hides what the teacher said won't be asked." },
+      { el: "#wubtn", opt: true, t: "Warm up first", b: "Warm up first runs a few flashcards before the quiz so the lecture is fresh in your head." },
+      { el: "#qmenu", opt: true, t: "The ⋯ button", b: "The ⋯ button on a question lets you make a flashcard from it, edit your own copy, hide it or report a mistake." },
+      { el: "#qmark", opt: true, t: "Save", b: "Save keeps a question in your Saved list so you can come back to it later." }
+    ] },
+    { key: "casebank", when: function (h) { return /^#\/casebank\/?$/.test(h) && document.querySelector(".cb-head"); }, steps: [
+      { el: ".cb-head", t: "Case bank", b: "Short clinical cases with one question each. Most are real patients from published case reports." },
+      { el: ".cb .cb-box", t: "Subjects and topics", b: "Pick your subjects, then turn off any topics you don't want." },
+      { el: '.cb .pq-seg[data-k="mode"]', opt: true, t: "Tutor or Exam", b: "Tutor shows the answer after each case. Exam keeps the answers for the end." },
+      { t: "Mark", b: "Mark a case during a block to find it again later under Marked." }
+    ] },
+    { key: "papers", when: function (h) { return /^#\/papers\/?$/.test(h) && document.querySelector(".sem-fold"); }, steps: [
+      { el: ".sem-fold", t: "Past papers", b: "Every paper can be done as a quiz. The PDF opens the original." },
+      { el: ".sem-fold .pp-chk", pre: function () { var d = document.querySelector(".sem-fold"); if (d) d.open = true; }, opt: true, t: "Combined session", b: "Tick several papers to do them all in one combined session." },
+      { t: "Repeats", b: "Remove repeats so the same question doesn't come up twice." }
+    ] },
+    { key: "cards", when: function (h) { return /\/cards$/.test(h) && document.querySelector(".fc-stage"); }, steps: [
+      { el: ".fc-stage", t: "Rate each card", b: "After each card, rate how well you knew it. Sina uses that to decide when to show it again." },
+      { el: ".fc-stage", t: "Again or Easy", b: "Again brings it back today. Easy pushes it far into the future." },
+      { el: "#fcnew", opt: true, t: "Your own cards", b: "You can write your own cards and download any deck for Anki." }
+    ] },
+    { key: "prep", when: function (h) { return /^#\/prep\/?$/.test(h) && document.querySelector(".pp-tbl"); }, steps: [
+      { el: ".pp-list", t: "Your lectures", b: "Every lecture of the subject you pick, with your progress." },
+      { el: ".pp-tbl thead", t: "Revised and Right", b: "Tick Revised when you've gone through a lecture. Right shows how many of its questions you got right." },
+      { el: "#pp-q", t: "Can explain", b: "Can explain is for when you could teach the lecture to someone without your notes." },
+      { el: "#pp-hall", opt: true, t: "Studying with you", b: "Studying with you shows who else is revising right now." },
+      { el: ".pp-mock", opt: true, t: "Mock exams", b: "Mock exams gives you full papers split like the real one." }
+    ] },
+    { key: "clinidle", when: function (h) { return /^#\/clinidle\/?$/.test(h) && document.querySelector(".wl-menu"); }, steps: [
+      { el: ".wl-menu", t: "Clinidle", b: "One patient a day. Guess the diagnosis in as few clues as you can." },
+      { el: ".wl-menu", t: "Clues", b: "Every wrong guess unlocks a new clue." },
+      { el: 'a[href="#/clinidle/run"]', soft: true, t: "Long shift", b: "Long shift lets you play a run of patients from one subject whenever you want." }
+    ] },
+    { key: "myq", when: function (h) { return /^#\/(mistakes|saved)\/?$/.test(h) && document.querySelector(".myq-tabs"); }, steps: [
+      { el: ".myq-tabs", t: "Redo my mistakes", b: "Questions you get wrong come back after 1 day, then 3, 7, 16 and 35 days until you get them right." },
+      { el: ".myq-tabs", t: "Saved", b: "Saved questions are the ones you kept with the Save button. They're grouped by lecture." }
+    ] }
+  ];
+  /* after a page opens: start its tour once, and put a "How it works" link next to its title to replay it */
+  function tourCheck() {
+    var h = location.hash || "#/", t = TOURS.filter(function (x) { return x.when(h); })[0];
+    if (!t || document.querySelector(".welcome:not([hidden]), #welcome:not([hidden])") || document.querySelector(".coach")) return;
+    var h1 = document.querySelector("main h1, #app h1, .wrap h1");
+    if (h1 && !document.querySelector(".tour-again")) {
+      var b = document.createElement("button"); b.type = "button"; b.className = "pq-link tour-again"; b.textContent = "How it works";
+      b.onclick = function () { coach(t.key, t.steps, true); };
+      h1.insertAdjacentElement("afterend", b);
+    }
+    if (!store.get("sina:tourDone", null)) return;   /* new visitors get the site tour first */
+    coach(t.key, t.steps);
+  }
+
   /* ---------- a short tutorial for a new feature (the rule from Dec 2026: every new feature gets one) ----------
      The page is frozen while it runs: no scrolling, no taps. Everything is dimmed except the part being explained.
      Shown once per device; "again" replays it. Steps: { el, t, b, x } where x is extra HTML such as an example. */
   function coach(key, steps, again) {
     var K = "sina:coach:" + key;
     if (!again && store.get(K, 0)) return;
+    steps = steps.filter(function (s) { return !(s.el && s.opt && !document.querySelector(s.el)) || s.pre; });
+    if (!steps.length) return;
     document.querySelectorAll(".coach, .coach-dim").forEach(function (x) { x.remove(); });
     var i = 0, cur = null, root = document.documentElement, dim = document.createElement("div"), box = document.createElement("div");
     dim.className = "coach-dim"; box.className = "coach"; box.setAttribute("role", "dialog"); box.setAttribute("aria-modal", "true");
@@ -5559,7 +5618,9 @@
     function keys(e) { if (e.key === "Escape") { e.preventDefault(); close(); } else if (/^(ArrowUp|ArrowDown|PageUp|PageDown|Home|End| )$/.test(e.key) && !box.contains(e.target)) e.preventDefault(); }
     function show() {
       var s = steps[i];
-      cur = s.el ? document.querySelector(s.el) : null;
+      if (s.pre) try { s.pre(); } catch (e) {}
+      cur = s.el ? [].filter.call(document.querySelectorAll(s.el), function (e) { var r = e.getBoundingClientRect(); return r.width && r.height && r.right > 0 && r.left < innerWidth && !e.closest("[hidden], #drawer:not(.is-open)"); })[0] || null : null;
+      if (s.el && !cur && s.opt) { if (i + 1 < steps.length) { i++; show(); } else close(); return; }
       lock(false);   /* scroll the part into place, then freeze the page again */
       if (cur) { var r = cur.getBoundingClientRect(); window.scrollTo({ top: Math.max(0, scrollY + r.top - 90), behavior: "instant" }); }
       lock(true);
@@ -7183,6 +7244,7 @@
     /* never leave the page locked after an overlay (menu, slide viewer, report box, welcome) has gone */
     if (!isOpen() && !svOpen && !document.querySelector(".rdlg") && !document.querySelector("#welcome:not([hidden]):not(.leaving)")) document.body.classList.remove("noscroll");
     setTimeout(function () { rememberPlace(); updateNewsDot(); }, 0);
+    setTimeout(tourCheck, 1200);
     var parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
     document.body.setAttribute("data-route", parts[0] || "home");   /* lets CSS tell Home from the rest */
     if (parts[0] !== "year") setTimeout(trackView, 0);

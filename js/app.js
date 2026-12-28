@@ -7471,7 +7471,7 @@
         if (document.querySelector(".rdlg, .fc-full, #welcome:not([hidden])") || document.body.classList.contains("noscroll")) return false;   /* a box or overlay is open */
         return true;
       }
-      function updLoad(why) {
+      function updLoad() {
         if (!updReady || !updSafe()) return;
         try {   /* never more than one automatic reload in 10 minutes, so a problem can never cause a reload loop */
           var last = +sessionStorage.getItem("sina:autoReload") || 0;
@@ -7480,12 +7480,12 @@
         } catch (e) { return; }
         location.reload();
       }
-      window.addEventListener("hashchange", function () { setTimeout(function () { updLoad("page"); }, 300); });
-      document.addEventListener("visibilitychange", function () { if (document.hidden || !updReady) return; updLoad("back"); });
+      window.addEventListener("hashchange", function () { setTimeout(function () { updLoad(); }, 300); });
+      document.addEventListener("visibilitychange", function () { if (document.hidden || !updReady) return; updLoad(); });
       navigator.serviceWorker.addEventListener("controllerchange", function () {
         if (!hadSW) { hadSW = true; return; }
         updReady = true;
-        if (document.hidden) updLoad("hidden");
+        if (document.hidden) updLoad();
         if (document.getElementById("upd-bar")) return;
         var b = document.createElement("div"); b.id = "upd-bar"; b.className = "upd-bar"; b.setAttribute("role", "status");
         b.innerHTML = '<span>Sina was updated.</span><button type="button" class="btn small primary">Refresh</button><button type="button" class="upd-x" aria-label="Later">&times;</button>';

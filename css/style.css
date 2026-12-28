@@ -3060,6 +3060,8 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 .mk-bar { display: flex; gap: 4px; margin: .7rem 0 .3rem; }
 .mk-seg { min-width: 0; display: flex; flex-direction: column; gap: .1rem; padding: .55rem .6rem; border-radius: 10px; background: var(--accent-soft); color: var(--ink); font-size: .82rem; line-height: 1.25; overflow-wrap: anywhere; }
 .mk-seg b { font-size: 1.1rem; color: var(--accent); }
+.mk-num { display: flex; align-items: baseline; gap: .4rem; }
+.mk-num small { font-size: .8rem; font-weight: 700; color: var(--muted); }
 .mk-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; margin: 0 0 1rem; }
 .mk-card { display: flex; flex-direction: column; justify-content: space-between; gap: .8rem; margin: 0; }
 .mk-card p { margin: 0 0 .4rem; }
@@ -3074,14 +3076,16 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 @media (max-width: 640px) { .mk-cards { grid-template-columns: 1fr; } }
 @media (max-width: 520px) { .mk-bar { flex-wrap: wrap; } .mk-seg { flex: 1 1 40% !important; } }
 
-/* ---------- feature tutorial (coach) ---------- */
-.coach { position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 120; width: min(26rem, calc(100% - 24px)); background: var(--bg); color: var(--ink); border: 1px solid var(--line-strong); border-radius: 14px; padding: 1rem 1.1rem; box-shadow: 0 12px 36px rgba(0,0,0,.22); }
+/* ---------- feature tutorial (coach): the page is frozen, a lit window shows the part being explained ---------- */
+html.coach-lock, html.coach-lock body { overflow: hidden !important; overscroll-behavior: none; touch-action: none; }
+.coach-dim { position: fixed; z-index: 115; border-radius: 14px; box-shadow: 0 0 0 200vmax rgba(10, 18, 14, .55); outline: 3px solid var(--accent); outline-offset: 0; pointer-events: auto; transition: left var(--t-base), top var(--t-base), width var(--t-base), height var(--t-base); }
+.coach-dim.full { inset: 0; border-radius: 0; outline: none; box-shadow: none; background: rgba(10, 18, 14, .55); }
+.coach-dim::after { content: ""; position: fixed; inset: 0; }   /* catches every tap, lit window included */
+.coach { position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 120; width: min(26rem, calc(100% - 24px)); max-height: 70vh; overflow: auto; background: var(--bg); color: var(--ink); border: 1px solid var(--line-strong); border-radius: 14px; padding: 1rem 1.1rem; box-shadow: 0 12px 36px rgba(0,0,0,.28); touch-action: auto; }
 .coach h2 { font-size: var(--fs-l); margin: .1rem 0 .3rem; }
 .coach p { margin: 0 0 .6rem; }
 .coach .coach-n { font-size: .8rem; color: var(--muted); margin: 0; }
-.coach .row { display: flex; justify-content: flex-end; gap: .6rem; }
-.coach .btn { padding: .5rem 1.1rem; }
-.coach-on { position: relative; z-index: 110; outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 12px; transition: outline-color var(--t-base); }
-body:has(.coach)::after { content: ""; position: fixed; inset: 0; background: rgba(0,0,0,.28); z-index: 105; pointer-events: none; }
-.coach-on { background: var(--bg); }
-@media (prefers-reduced-motion: reduce) { .coach-on { transition: none; } }
+.coach .row { display: flex; justify-content: flex-end; gap: .6rem; margin-top: .4rem; }
+.coach .btn { padding: .5rem 1.2rem; }
+.coach-ex { width: 100%; font-size: .9rem; margin: .2rem 0 .5rem; }
+@media (prefers-reduced-motion: reduce) { .coach-dim { transition: none; } }

@@ -5351,10 +5351,10 @@
      Fresh: questions that never came up in a past paper. Likely: questions from 2+ past exams first. Clinical: case bank only.
      My weak spots: the student's wrong answers, then their lowest-scoring lectures. Build your own: blocks, length, sources. */
   var MOCK_MODES = [
-    { id: "fresh", t: "Fresh", d: "Questions that never came up in a past paper. It tests what you understand, not what you remember." },
+    { id: "fresh", t: "Fresh", d: "Questions that target topics which never came up in past papers. Testing your comprehension of the subject instead of what you remember." },
     { id: "likely", t: "Likely", d: "Questions that came up in two or more past exams first, then other past paper questions." },
     { id: "clinical", t: "Clinical", d: "Clinical cases from the case bank, one question each." },
-    { id: "weak", t: "My weak spots", d: "Questions you got wrong, then the lectures where you score lowest." }
+    { id: "weak", t: "My weak spots", d: "Questions you got wrong + the lectures you scored the lowest in." }
   ];
   var mockLast = null;
   function mockBlocks(sb) {
@@ -5487,28 +5487,28 @@
     function tot(f) { return B.blocks.reduce(function (a, b) { return a + b[f].length; }, 0); }
     var nFresh = tot("fresh"), nRep = tot("rep"), nPast = tot("past"), nCases = tot("cases"), answered = mockAnswered(B), last = store.get("sina:mocks", []).filter(function (x) { return x.s === sb.id; })[0];
     var avail = {
-      fresh: [nFresh > 0, nFresh + " questions to draw from" + (nFresh < B.n ? ", topped up with past paper questions" : "")],
-      likely: [nRep + nPast > 0, !(nRep + nPast) ? "No past paper questions for this subject yet" : !nRep ? "No question has come up in 2+ exams yet, so it draws from " + nPast + " past paper questions" : nRep + " questions came up in 2+ exams" + (nRep < B.n ? ", the rest from past papers" : "")],
-      clinical: [nCases > 0, nCases ? nCases + " cases to draw from" : "No clinical cases for this subject yet"],
-      weak: [answered >= 20, answered >= 20 ? "Built from your answers so far" : "Answer at least 20 questions in this subject first. You have answered " + answered + "."]
+      fresh: [nFresh > 0, nFresh + " questions to draw from." + (nFresh < B.n ? " Past paper questions fill the rest." : "")],
+      likely: [nRep + nPast > 0, !(nRep + nPast) ? "No past paper questions for this subject yet" : !nRep ? "No question has come up in 2+ exams yet. It draws from " + nPast + " past paper questions." : nRep + " questions came up in 2+ exams." + (nRep < B.n ? " The rest come from past papers." : "")],
+      clinical: [nCases > 0, nCases ? nCases + " cases to draw from." : "No clinical cases for this subject yet."],
+      weak: [answered >= 20, answered >= 20 ? "Built from your answers so far." : "Answer at least 20 questions in this subject first. You have answered " + answered + "."]
     };
     function seg(k, opts, cur) { return '<div class="pq-seg" role="group" data-k="' + k + '">' + opts.map(function (o) { return '<button type="button" data-v="' + o[0] + '" aria-pressed="' + (String(o[0]) === String(cur)) + '">' + o[1] + "</button>"; }).join("") + "</div>"; }
     var bq = mockQuota(cfg.blocks.map(function (i) { return B.blocks[i]; }).filter(Boolean), cfg.n);
     var html = head + '<div class="mk-head"><h1>Mock exams</h1><button type="button" class="pq-link" id="mk-how">How it works</button></div>' +
       '<label class="mk-sub"><span class="cb-l">Subject</span><select id="mk-sub">' + subs.map(function (x) { return '<option value="' + x.id + '"' + (x === sb ? " selected" : "") + ">" + esc(x.name || x.id) + "</option>"; }).join("") + "</select></label>" +
-      '<section class="cb-box mk-bp"><h2>The real paper</h2><p class="meta">' + B.n + " questions, split like this" + (B.known ? "" : ". No official split for this subject yet, so the blocks share it evenly") + '.</p><div class="mk-bar">' +
-      B.blocks.map(function (b, i) { return '<span class="mk-seg" style="flex:' + quota[i] + '"><b>' + quota[i] + "</b>" + esc(b.name) + "</span>"; }).join("") + "</div>" +
+      '<section class="cb-box mk-bp"><h2>The real paper</h2><p>' + (B.known ? "This is how the repartition of questions is made per subject as of Dec 28 2026." : "There is no official repartition for this subject yet. The blocks share the questions evenly.") + '</p><p class="meta">' + B.n + ' questions split into the following:</p><div class="mk-bar">' +
+      B.blocks.map(function (b, i) { var tw = B.blocks.reduce(function (a, x) { return a + x.w; }, 0) || 1; return '<span class="mk-seg" style="flex:' + quota[i] + '"><span class="mk-num"><b>' + quota[i] + "</b><small>" + Math.round(b.w / tw * 100) + "%</small></span>" + esc(b.name) + "</span>"; }).join("") + "</div>" +
       (last ? '<p class="meta">Your last mock in this subject: ' + last.r + " / " + last.n + ".</p>" : "") + "</section>" +
       '<div class="mk-cards">' + MOCK_MODES.map(function (m) { var a = avail[m.id];
         return '<section class="cb-box mk-card"><div class="mk-ct"><h2>' + m.t + "</h2><p>" + m.d + '</p><p class="meta">' + esc(a[1]) + '</p></div><button type="button" class="btn primary mk-go" data-m="' + m.id + '"' + (a[0] ? "" : " disabled") + ">Start</button></section>"; }).join("") + "</div>" +
       '<section class="cb-box mk-build"><h2>Build your own</h2>' +
       '<div class="cb-row"><span class="cb-l">Blocks</span><div class="cb-fs">' + B.blocks.map(function (b, i) { var on = cfg.blocks.indexOf(i) > -1; return '<button type="button" class="cb-t" data-b="' + i + '" aria-pressed="' + on + '"><span>' + esc(b.name) + "</span></button>"; }).join("") + "</div></div>" +
-      '<div class="cb-row"><span class="cb-l">Questions</span>' + seg("n", [[25, "25, like a midterm"], [50, "50, like a final"]], cfg.n) + "</div>" +
+      '<div class="cb-row"><span class="cb-l">Questions</span>' + seg("n", [[25, "25"], [50, "50"]], cfg.n) + "</div>" +
       '<div class="cb-row"><span class="cb-l">From</span><div class="cb-fs">' + MOCK_SRC.map(function (x) { var on = cfg.src.indexOf(x[0]) > -1; return '<button type="button" class="cb-t" data-s="' + x[0] + '" aria-pressed="' + on + '"><span>' + x[1] + "</span></button>"; }).join("") + "</div></div>" +
       '<div class="cb-row"><span class="cb-l">Timer</span>' + seg("t", [["timed", "1 min a question"], ["untimed", "Untimed"]], cfg.untimed ? "untimed" : "timed") + "</div>" +
       '<p class="meta">' + (cfg.blocks.length ? cfg.blocks.map(function (i, j) { return bq[j] + " " + esc(B.blocks[i].name); }).join(", ") : "Pick at least one block") + '</p>' +
       '<div class="row"><button type="button" class="btn primary" id="mk-build"' + (cfg.blocks.length && cfg.src.length ? "" : " disabled") + ">Start my mock</button></div></section>" +
-      '<p class="src">Every mock is new: questions you have not seen come first. Answers and your score by block come at the end.</p></div>';
+      '<p class="src">Every mock is new and puts the questions you have not seen first. Answers and your score per block come at the end.</p></div>';
     setView(html, "Mock exams");
     var root = document.querySelector(".mk");
     function save() { store.set("sina:mockcfg", cfg); }
@@ -5524,33 +5524,53 @@
     coach("mocks", MOCK_TOUR);
   }
   var MOCK_TOUR = [
-    { el: ".mk-bp", t: "Split like the real paper", b: "This is how the faculty splits the exam for this subject. Every mock keeps the same split." },
-    { el: ".mk-cards", t: "Four ready-made mocks", b: "Fresh tests understanding. Likely drills the questions that keep coming back. Clinical uses cases. My weak spots goes after your mistakes." },
-    { el: ".mk-build", t: "Or build your own", b: "Choose the blocks, 25 or 50 questions, and where the questions come from." },
-    { t: "Your result", b: "At the end you get your score by block, and the block where you lost the most points." }
+    { t: "Mock exams", b: "Mock exams are built so you can practise every point the exam can ask about and do well across the whole subject." },
+    { el: ".mk-bp", t: "The real paper", b: "This is how the questions are shared out on the real paper. Every mock keeps the same repartition." },
+    { el: ".mk-cards", t: "Four ready-made mocks", b: "Fresh tests your understanding. Likely drills the questions that keep coming back. Clinical uses cases. My weak spots goes after your mistakes." },
+    { el: ".mk-build", t: "Build your own", b: "Pick the blocks you want, the number of questions and where they come from." },
+    { t: "Your result", b: "At the end you get your score per block and the block where you lost the most points. Here is an example.",
+      x: '<table class="pp-tbl coach-ex"><thead><tr><th scope="col">Block</th><th scope="col">Right</th></tr></thead><tbody><tr><th scope="row">Neuroanatomy</th><td>18 / 25 (72%)</td></tr><tr><th scope="row">ENT</th><td>7 / 10 (70%)</td></tr><tr><th scope="row">Maxillofacial</th><td>6 / 8 (75%)</td></tr><tr><th scope="row">Eye</th><td>4 / 7 (57%)</td></tr></tbody></table><p class="mk-worst">You lost the most points in <b>Neuroanatomy</b>: 7 of 25.</p>' }
   ];
 
-  /* ---------- a short tutorial for a new feature: lights up each part in turn. Shown once per device; replay with done = true ---------- */
+  /* ---------- a short tutorial for a new feature (the rule from Dec 2026: every new feature gets one) ----------
+     The page is frozen while it runs: no scrolling, no taps. Everything is dimmed except the part being explained.
+     Shown once per device; "again" replays it. Steps: { el, t, b, x } where x is extra HTML such as an example. */
   function coach(key, steps, again) {
     var K = "sina:coach:" + key;
     if (!again && store.get(K, 0)) return;
-    var old = document.querySelector(".coach"); if (old) old.remove();
-    var i = 0, box = document.createElement("div");
-    box.className = "coach"; box.setAttribute("role", "dialog"); box.setAttribute("aria-live", "polite");
-    document.body.appendChild(box);
-    function lit(on) { document.querySelectorAll(".coach-on").forEach(function (x) { x.classList.remove("coach-on"); }); if (on) on.classList.add("coach-on"); }
-    function close() { lit(null); box.remove(); store.set(K, 1); document.removeEventListener("keydown", key2); window.removeEventListener("hashchange", close); }
-    function key2(e) { if (e.key === "Escape") close(); }
+    document.querySelectorAll(".coach, .coach-dim").forEach(function (x) { x.remove(); });
+    var i = 0, cur = null, root = document.documentElement, dim = document.createElement("div"), box = document.createElement("div");
+    dim.className = "coach-dim"; box.className = "coach"; box.setAttribute("role", "dialog"); box.setAttribute("aria-modal", "true");
+    document.body.appendChild(dim); document.body.appendChild(box);
+    function lock(on) { root.classList.toggle("coach-lock", on); document.body.classList.toggle("noscroll", on); }   /* noscroll also pauses the smooth scroller */
+    lock(true);
+    function stopOut(e) { if (!box.contains(e.target)) e.preventDefault(); }
+    window.addEventListener("wheel", stopOut, { passive: false, capture: true }); window.addEventListener("touchmove", stopOut, { passive: false, capture: true });
+    function place() {
+      if (!cur) { dim.style.cssText = ""; dim.classList.add("full"); return; }
+      dim.classList.remove("full");
+      var r = cur.getBoundingClientRect(), pad = 6, top = Math.max(r.top - pad, 8), bottom = Math.min(r.bottom + pad, innerHeight - box.offsetHeight - 16);
+      dim.style.cssText = "left:" + (r.left - pad) + "px;top:" + top + "px;width:" + (r.width + pad * 2) + "px;height:" + Math.max(40, bottom - top) + "px";
+    }
+    function close() {
+      dim.remove(); box.remove(); lock(false); store.set(K, 1);
+      document.removeEventListener("keydown", keys, true); window.removeEventListener("resize", place); window.removeEventListener("wheel", stopOut, true); window.removeEventListener("touchmove", stopOut, true); window.removeEventListener("hashchange", close);
+    }
+    function keys(e) { if (e.key === "Escape") { e.preventDefault(); close(); } else if (/^(ArrowUp|ArrowDown|PageUp|PageDown|Home|End| )$/.test(e.key) && !box.contains(e.target)) e.preventDefault(); }
     function show() {
-      var s = steps[i], el = s.el && document.querySelector(s.el);
-      lit(el); if (el) el.scrollIntoView({ block: "center", behavior: "smooth" });
-      box.innerHTML = '<p class="coach-n">' + (i + 1) + " of " + steps.length + '</p><h2>' + esc(s.t) + "</h2><p>" + esc(s.b) + '</p><div class="row"><button type="button" class="btn" id="coach-x">' + (i + 1 < steps.length ? "Skip" : "Close") + '</button>' +
-        (i + 1 < steps.length ? '<button type="button" class="btn primary" id="coach-n">Next</button>' : '<button type="button" class="btn primary" id="coach-n">Got it</button>') + "</div>";
-      box.querySelector("#coach-x").onclick = close;
+      var s = steps[i];
+      cur = s.el ? document.querySelector(s.el) : null;
+      lock(false);   /* scroll the part into place, then freeze the page again */
+      if (cur) { var r = cur.getBoundingClientRect(); window.scrollTo({ top: Math.max(0, scrollY + r.top - 90), behavior: "instant" }); }
+      lock(true);
+      box.innerHTML = '<p class="coach-n">' + (i + 1) + " of " + steps.length + '</p><h2>' + esc(s.t) + "</h2><p>" + esc(s.b) + "</p>" + (s.x || "") + '<div class="row">' +
+        (i + 1 < steps.length ? '<button type="button" class="btn" id="coach-x">Skip</button><button type="button" class="btn primary" id="coach-n">Next</button>' : '<button type="button" class="btn primary" id="coach-n">Got it</button>') + "</div>";
+      var x = box.querySelector("#coach-x"); if (x) x.onclick = close;
       box.querySelector("#coach-n").onclick = function () { if (i + 1 < steps.length) { i++; show(); } else close(); };
+      place();
       box.querySelector("#coach-n").focus({ preventScroll: true });
     }
-    document.addEventListener("keydown", key2); window.addEventListener("hashchange", close);
+    document.addEventListener("keydown", keys, true); window.addEventListener("resize", place); window.addEventListener("hashchange", close);
     show();
   }
 

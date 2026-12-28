@@ -3092,3 +3092,10 @@ html.coach-lock, html.coach-lock body { overflow: hidden !important; overscroll-
 .tour-again { display: inline-block; margin: -.3rem 0 .9rem; }
 select.tour-open { height: auto; padding: .3rem; background: var(--bg); }
 select.tour-open option { padding: .3rem .5rem; }
+.qt-lec { margin: 0 0 .5rem; font-weight: 600; }
+.qt-optbtn[aria-expanded="true"] { border-color: var(--accent); color: var(--accent); }
+.qt-opts { flex-basis: 100%; display: grid; gap: .6rem; padding: .8rem; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
+.qt-opts[hidden] { display: none; }
+.qt-opt { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .8rem; }
+.qt-opt .btn { flex: none; }
+.qt-opt .meta { flex: 1 1 14rem; min-width: 0; }

@@ -1827,7 +1827,7 @@
         qtf.insertBefore(fb, qtf.querySelector(".meta"));
       }
       var nMiss = missedDue(picked, lecQs).length;
-      if (nMiss && !exam) { var qtm = p.querySelector(".quiz-top"), mb2 = document.createElement("button"); mb2.className = "btn small-btn"; mb2.type = "button"; mb2.textContent = "Review missed (" + nMiss + ")"; mb2.addEventListener("click", startMissed); qtm.insertBefore(mb2, qtm.querySelector(".meta")); }
+      if (nMiss && !exam) { var qtm = p.querySelector(".quiz-top"), mb2 = document.createElement("button"); mb2.className = "btn small-btn qt-miss"; mb2.type = "button"; mb2.textContent = "Review missed (" + nMiss + ")"; mb2.addEventListener("click", startMissed); qtm.insertBefore(mb2, qtm.querySelector(".meta")); }
       var set = { id: "mix:" + picked.slice().sort().join("+") + ":" + count + (with3d ? "" : ":no3d") + (finAll ? "" : ":nofin") + (which !== "all" ? ":" + which : ""), mcqs: pool };
       /* warm-up: only for practice (never an exam), and only when the lectures have enough flashcards */
       var nCards = 0; picked.forEach(function (id) { (S.lectures[id].cards || []).forEach(function (c) { if (c && (c.type === "text" || c.type === "cloze")) nCards++; }); });
@@ -1845,8 +1845,37 @@
         });
         qtw.insertBefore(wb, qtw.querySelector(".meta"));
       }
+      tidyBar(p, picked);
       if (exam) examIntro(p.querySelector("#quiz"), set, picker); else questionsPanel(p.querySelector("#quiz"), set);
       window.scrollTo(0, 0);
+    }
+    /* the bar keeps the two lists, the rest goes under one "Options" button with a line on what each does */
+    function tidyBar(p, picked) {
+      var qt = p.querySelector(".quiz-top"), meta = qt.querySelector(".meta");
+      var lec = document.createElement("p"); lec.className = "qt-lec";
+      lec.textContent = picked.length === 1 ? lectureTitle(picked[0]) : picked.length + " lectures";
+      if (picked.length > 1) lec.title = picked.map(lectureTitle).join(", ");
+      qt.parentNode.insertBefore(lec, qt);
+      if (meta) meta.remove();
+      var notes = [
+        ["#qback", picked.length === 1 ? "Practise this lecture together with other ones." : "Pick other lectures for this quiz."],
+        [".fin-tgl", "Questions on parts the teacher said won't be asked."],
+        ["#wubtn", "A few flashcards before the quiz so the lecture is fresh in your head."],
+        [".m3d-tgl:not(.fin-tgl)", "Questions where you name parts on a 3D model."],
+        [".qt-miss", "Questions you got wrong before that are due for another try."]
+      ];
+      var box = document.createElement("div"); box.className = "qt-opts"; box.id = "qt-opts"; box.hidden = true;
+      notes.forEach(function (n) {
+        var b = qt.querySelector(n[0]); if (!b) return;
+        var row = document.createElement("div"); row.className = "qt-opt";
+        var d = document.createElement("span"); d.className = "meta"; d.textContent = n[1];
+        row.appendChild(b); row.appendChild(d); box.appendChild(row);
+        if (b.id === "wubtn") b.addEventListener("click", function () { row.remove(); box.hidden = true; ob.setAttribute("aria-expanded", "false"); });
+      });
+      var ob = document.createElement("button"); ob.type = "button"; ob.className = "btn small-btn qt-optbtn"; ob.textContent = "Options";
+      ob.setAttribute("aria-controls", "qt-opts"); ob.setAttribute("aria-expanded", "false");
+      ob.addEventListener("click", function () { box.hidden = !box.hidden; ob.setAttribute("aria-expanded", String(!box.hidden)); });
+      qt.appendChild(ob); qt.appendChild(box);
     }
     /* the subject's lectures in a pop-up over the quiz: tick more (or fewer) and restart with them */
     function lecDialog(exam) {
@@ -5534,13 +5563,15 @@
 
   /* ---------- tours for the main features: each runs once, the first time its page opens ---------- */
   function tourOpen(sel) { var e = document.querySelector(sel); if (e && e.options) { e.size = e.options.length; e.classList.add("tour-open"); } }
+  function tourOpts(on) { var b = document.getElementById("qt-opts"), o = document.querySelector(".qt-optbtn"); if (b && o) { b.hidden = !on; o.setAttribute("aria-expanded", String(on)); } }
   function tourShut(sel) { var e = document.querySelector(sel); if (e) { e.removeAttribute("size"); e.classList.remove("tour-open"); } }
   var TOURS = [
     { key: "practice", when: function (h) { return /^#\/(subject\/[^/]+\/questions|practice\/)/.test(h) && document.querySelector(".qt-which"); }, steps: [
       { el: ".qt-which", pre: function () { tourOpen(".qt-which"); }, post: function () { tourShut(".qt-which"); }, t: "Which questions", b: 'Pick which questions you get. "Not seen" gives you the ones you haven\'t done yet. "Still wrong" brings back the ones you missed.' },
       { el: ".qt-which", pre: function () { tourOpen(".qt-which"); }, post: function () { tourShut(".qt-which"); }, t: "Repeated in past papers", b: '"Repeated in past papers" keeps only the questions that already came up in exams.' },
-      { el: ".fin-tgl", opt: true, t: "Not on the final", b: '"Leave out questions not on the final" hides what the teacher said won\'t be asked.' },
-      { el: "#wubtn", opt: true, t: "Warm up first", b: '"Warm up first" runs a few flashcards before the quiz so the lecture is fresh in your head.' },
+      { el: ".qt-opts", opt: true, pre: function () { tourOpts(true); }, post: function () { tourOpts(false); }, t: "Options", b: '"Options" has the rest. Each one has a line under it that says what it does.' },
+      { el: ".fin-tgl", opt: true, pre: function () { tourOpts(true); }, post: function () { tourOpts(false); }, t: "Not on the final", b: '"Leave out questions not on the final" hides what the teacher said won\'t be asked.' },
+      { el: "#wubtn", opt: true, pre: function () { tourOpts(true); }, post: function () { tourOpts(false); }, t: "Warm up first", b: '"Warm up first" runs a few flashcards before the quiz so the lecture is fresh in your head.' },
       { el: "#qmenu", opt: true, t: "The ⋯ button", b: 'The "⋯" button on a question lets you make a flashcard from it, edit your own copy, hide it or report a mistake.' },
       { el: "#qmark", opt: true, t: "Save", b: '"Save" keeps a question in your "Saved" list so you can come back to it later.' }
     ] },

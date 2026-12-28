@@ -7455,7 +7455,7 @@
         document.addEventListener("visibilitychange", function () { if (!document.hidden) reg.update().catch(function () {}); });
         setInterval(function () { reg.update().catch(function () {}); }, 20 * 60 * 1000);
       }).catch(function () {});
-      /* a new version took over. It loads by itself at a safe moment: right away if the tab is in the background,
+      /* a new version took over: it loads by itself at a safe moment: right away if the tab is in the background,
          otherwise when the student comes back to the tab or moves to a page with nothing in progress (home, lists,
          progress...). Never during a quiz, flashcards, a paper, a game, the chat or a form, so nothing is lost.
          Until then a small bar offers the refresh. */

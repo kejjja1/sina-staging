@@ -3,7 +3,9 @@
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
   { date: "28 December 2026", items: [
-    { t: "Added: today's mock exams to past papers, as quizzes with their PDF. 2nd year: the Anatomy 3 mock and Pr. Kamal's Clinical Biochemistry revision questions with her own corrections. 1st year: the Anatomy 1 mock. Their new questions are also in lecture practice, tagged with the paper they come from.", link: { text: "Past papers", href: "#/papers" } }
+    { t: "Added: Mock exams. Full 50 question papers split like the real exam for each subject. Pick Fresh, Likely, Clinical or My weak spots, or build your own. Your score per block shows at the end.", link: { text: "Mock exams", href: "#/mocks" } },
+    { t: "Added: today's mock exams to past papers, as quizzes with their PDF. 2nd year: the Anatomy 3 mock and Pr. Kamal's Clinical Biochemistry revision questions with her own corrections. 1st year: the Anatomy 1 mock. Their new questions are also in lecture practice, tagged with the paper they come from.", link: { text: "Past papers", href: "#/papers" } },
+    { t: "Added back: the ability to disable diagrams in MCQs. In lecture questions, open \"Options\" and turn \"Diagram questions\" off." }
   ] },
   { date: "24 December 2026", items: [
     { t: "Added a suggested feature: Combined past papers. Tick several papers and do them all at once. You can choose across several subjects and practise them all in one session.", link: { text: "Past papers", href: "#/papers" } }

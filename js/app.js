@@ -1597,10 +1597,10 @@
     picked = picked.filter(function (id) { return S.lectures[id] && S.lectures[id].subject === s.id; });
     var count = store.get("sina:qcount", "20"), ML = midLecs(s), midOnly = false;
     function hasMid(ids) { return ids.some(function (id) { return ML[id]; }); }
-    var finAll = store.get("sina:finAll", true), with3d = store.get("sina:m3dq", true), has3d = s.groups.some(function (g) { return g.items.some(function (it) { return S.lectures[it.id] && (S.lectures[it.id].mcqs || []).some(function (q) { return q.m3d; }); }); });
+    var finAll = store.get("sina:finAll", true), with3d = store.get("sina:m3dq", true), withDg = store.get("sina:diagq", true), has3d = s.groups.some(function (g) { return g.items.some(function (it) { return S.lectures[it.id] && (S.lectures[it.id].mcqs || []).some(function (q) { return q.m3d; }); }); });
     /* a lecture's questions: its own, then the past-paper questions on it that came up in 2 or more exams */
     function lecQs(id) { return (S.lectures[id].mcqs || []).concat((S.repeatByLec || {})[id] || []); }
-    function qsOf(id) { return lecQs(id).filter(function (q) { return !(midOnly && ML[id] && qOffMid(id, q)) && !(q.m3d && !with3d) && !(!finAll && !lecOffFin(id) && qOffFin(id, q)); }); }
+    function qsOf(id) { return lecQs(id).filter(function (q) { return !(midOnly && ML[id] && qOffMid(id, q)) && !(q.m3d && !with3d) && !(isDiagQ(q) && !withDg) && !(!finAll && !lecOffFin(id) && qOffFin(id, q)); }); }
     /* a question shared by two lectures (e.g. one labelled picture for both ear lectures) counts once */
     function uniq(ids) { var seen = new Set(), out = []; ids.forEach(function (id) { qsOf(id).forEach(function (q) { if (!seen.has(q)) { seen.add(q); out.push(q); } }); }); return out; }
     function nQ(ids) { return uniq(ids).length; }
@@ -1767,6 +1767,7 @@
           if (seenQ.has(q)) return; seenQ.add(q);
           if (qIgnored(qKey(q))) return;
           if (q.m3d && !with3d) return;
+          if (isDiagQ(q) && !withDg) return;
           var off = ML[id] && qOffMid(id, q), fin = qOffFin(id, q);
           if (off && midOnly) return;
           if (fin && finSkip) return;
@@ -1818,6 +1819,14 @@
         tb.addEventListener("click", function () { with3d = !with3d; store.set("sina:m3dq", with3d); start(exam); });
         qt3.insertBefore(tb, qt3.querySelector(".meta"));
       }
+      /* questions built on a diagram: some students would rather go without them */
+      if (picked.some(function (id) { return lecQs(id).some(isDiagQ); }) || !withDg) {
+        var qtd = p.querySelector(".quiz-top"), db = document.createElement("button");
+        db.className = "btn small-btn m3d-tgl dg-tgl" + (withDg ? " on" : ""); db.type = "button"; db.setAttribute("aria-pressed", String(withDg));
+        db.textContent = "Diagram questions: " + (withDg ? "on" : "off");
+        db.addEventListener("click", function () { withDg = !withDg; store.set("sina:diagq", withDg); start(exam); });
+        qtd.insertBefore(db, qtd.querySelector(".meta"));
+      }
       /* questions not on the final: shown with a label, or left out */
       if (picked.some(function (id) { return lecQs(id).some(function (q) { return qOffFin(id, q); }); }) && picked.some(function (id) { return lecQs(id).some(function (q) { return !qOffFin(id, q); }); })) {
         var qtf = p.querySelector(".quiz-top"), fb = document.createElement("button");
@@ -1828,7 +1837,7 @@
       }
       var nMiss = missedDue(picked, lecQs).length;
       if (nMiss && !exam) { var qtm = p.querySelector(".quiz-top"), mb2 = document.createElement("button"); mb2.className = "btn small-btn qt-miss"; mb2.type = "button"; mb2.textContent = "Review missed (" + nMiss + ")"; mb2.addEventListener("click", startMissed); qtm.insertBefore(mb2, qtm.querySelector(".meta")); }
-      var set = { id: "mix:" + picked.slice().sort().join("+") + ":" + count + (with3d ? "" : ":no3d") + (finAll ? "" : ":nofin") + (which !== "all" ? ":" + which : ""), mcqs: pool };
+      var set = { id: "mix:" + picked.slice().sort().join("+") + ":" + count + (with3d ? "" : ":no3d") + (withDg ? "" : ":nodg") + (finAll ? "" : ":nofin") + (which !== "all" ? ":" + which : ""), mcqs: pool };
       /* warm-up: only for practice (never an exam), and only when the lectures have enough flashcards */
       var nCards = 0; picked.forEach(function (id) { (S.lectures[id].cards || []).forEach(function (c) { if (c && (c.type === "text" || c.type === "cloze")) nCards++; }); });
       if (!exam && nCards >= 4 && cand.length >= 4) {
@@ -1850,6 +1859,7 @@
       window.scrollTo(0, 0);
     }
     /* the bar keeps the two lists, the rest goes under one "Options" button with a line on what each does */
+    function isDiagQ(q) { return !!(q && (q.target || q.flow || q.occ)); }
     function tidyBar(p, picked) {
       var qt = p.querySelector(".quiz-top"), meta = qt.querySelector(".meta");
       var lec = document.createElement("p"); lec.className = "qt-lec";
@@ -1861,7 +1871,8 @@
         ["#qback", picked.length === 1 ? "Practise this lecture together with other ones." : "Pick other lectures for this quiz."],
         [".fin-tgl", "Questions on parts the teacher said won't be asked."],
         ["#wubtn", "A few flashcards before the quiz so the lecture is fresh in your head."],
-        [".m3d-tgl:not(.fin-tgl)", "Questions where you name parts on a 3D model."],
+        [".dg-tgl", "Questions where you name a part of a diagram. Turn them off if you'd rather have only text."],
+        [".m3d-tgl:not(.fin-tgl):not(.dg-tgl)", "Questions where you name parts on a 3D model."],
         [".qt-miss", "Questions you got wrong before that are due for another try."]
       ];
       var box = document.createElement("div"); box.className = "qt-opts"; box.id = "qt-opts"; box.hidden = true;
@@ -5611,6 +5622,7 @@
   function tourCheck() {
     var h = location.hash || "#/", t = TOURS.filter(function (x) { return x.when(h); })[0];
     if (!t || document.querySelector(".welcome:not([hidden]), #welcome:not([hidden])") || document.querySelector(".coach")) return;
+    var busy = document.body.classList.contains("noscroll") || document.querySelector("#drawer.is-open, .rdlg");   /* a menu or pop-up is open: the tour waits for the next visit */
     var at = t.anchor ? document.querySelector(t.anchor[0]) : document.querySelector("main h1, #app h1, .wrap h1");
     /* a title that shares its row with buttons: the link goes under the whole row */
     if (!t.anchor && at && at.parentNode && /flex|grid/.test(getComputedStyle(at.parentNode).display) && !at.parentNode.matches("#app, main, .wrap")) at = at.parentNode;
@@ -5619,7 +5631,7 @@
       b.onclick = function () { coach(t.key, t.steps, true); };
       at.insertAdjacentElement(t.anchor ? t.anchor[1] : "afterend", b);
     }
-    if (!store.get("sina:tourDone", null)) return;   /* new visitors get the site tour first */
+    if (busy || !store.get("sina:tourDone", null)) return;   /* new visitors get the site tour first */
     coach(t.key, t.steps);
   }
 
@@ -5635,7 +5647,7 @@
     var i = 0, cur = null, root = document.documentElement, dim = document.createElement("div"), box = document.createElement("div");
     dim.className = "coach-dim"; box.className = "coach"; box.setAttribute("role", "dialog"); box.setAttribute("aria-modal", "true");
     document.body.appendChild(dim); document.body.appendChild(box);
-    function lock(on) { root.classList.toggle("coach-lock", on); document.body.classList.toggle("noscroll", on); }   /* noscroll also pauses the smooth scroller */
+    function lock(on) { root.classList.toggle("coach-lock", on); document.body.classList.toggle("noscroll", on || !!document.querySelector("#drawer.is-open, .rdlg")); }   /* noscroll also pauses the smooth scroller */
     lock(true);
     function stopOut(e) { if (!box.contains(e.target)) e.preventDefault(); }
     window.addEventListener("wheel", stopOut, { passive: false, capture: true }); window.addEventListener("touchmove", stopOut, { passive: false, capture: true });
@@ -5649,7 +5661,7 @@
       post(); dim.remove(); box.remove(); lock(false); store.set(K, 1);
       document.removeEventListener("keydown", keys, true); window.removeEventListener("resize", place); window.removeEventListener("wheel", stopOut, true); window.removeEventListener("touchmove", stopOut, true); window.removeEventListener("hashchange", close);
     }
-    function keys(e) { if (e.key === "Escape") { e.preventDefault(); close(); } else if (/^(ArrowUp|ArrowDown|PageUp|PageDown|Home|End| )$/.test(e.key) && !box.contains(e.target)) e.preventDefault(); }
+    function keys(e) { if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); close(); } else if (/^(ArrowUp|ArrowDown|PageUp|PageDown|Home|End| )$/.test(e.key) && !box.contains(e.target)) e.preventDefault(); }
     var lastS = null;
     function post() { if (lastS && lastS.post) try { lastS.post(); } catch (e) {} lastS = null; }
     function show() {

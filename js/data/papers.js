@@ -18251,6 +18251,889 @@ SINA.papers = [
   ]
  },
  {
+  "id": "anat3-mock-dec28-2026",
+  "subject": "anat3",
+  "title": "Anatomy 3 mock exam, Dec 28, 2026",
+  "year": "2026",
+  "part": "Whole course (mixed)",
+  "note": "The 30 questions of the online mock. It came without an answer key, so Sina keyed it from the lectures.",
+  "keyBy": "sina",
+  "links": [
+   {
+    "label": "Download the paper (PDF)",
+    "url": "files/anat3/Anatomy3-Mock-Dec-28-2026.pdf"
+   }
+  ],
+  "questions": [
+   {
+    "q": "The branch of the external carotid artery that supplies the tonsils, the submandibular and sublingual glands, and the lacrimal sac is:",
+    "options": [
+     "Maxillary artery",
+     "Superior thyroid artery",
+     "Facial artery",
+     "Superficial temporal artery"
+    ],
+    "answer": 2,
+    "why": "The facial artery gives the tonsillar branch, the submental branch for the submandibular and sublingual region, and ends as the angular artery, which supplies the lacrimal sac.",
+    "notes": [
+     "It runs deep, to the jaws, teeth, palate and nasal cavity.",
+     "It supplies the thyroid and larynx.",
+     "Tonsillar and submental branches, then the angular artery at the lacrimal sac.",
+     "It supplies the scalp and temple."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-blood-supply/23.jpg",
+      "lec": "Blood supply of the facio-maxillary region",
+      "n": 23
+     }
+    ]
+   },
+   {
+    "q": "A small papilla on the mucous wall of the vestibule, opposite the upper second molar, marks the opening of the duct of which salivary gland?",
+    "options": [
+     "Parotid gland",
+     "Sublingual gland",
+     "Adrenal gland",
+     "Submandibular gland"
+    ],
+    "answer": 0,
+    "why": "The parotid duct, Stensen's duct, crosses the masseter, pierces the buccinator and opens on a papilla of the cheek opposite the upper second molar.",
+    "notes": [
+     "Stensen's duct opens opposite the upper second molar.",
+     "Its ducts open along the sublingual fold, in the floor of the mouth.",
+     "Not a salivary gland.",
+     "Wharton's duct opens on the sublingual papilla, beside the frenulum."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-oral-cavity/26.jpg",
+      "lec": "Oral cavity proper, tongue and palate",
+      "n": 26
+     }
+    ]
+   },
+   {
+    "q": "The hypoglossal nerve supplies which of these extrinsic muscles responsible for retracting the tongue?",
+    "options": [
+     "Buccinator",
+     "Palatoglossus",
+     "Orbicularis oris",
+     "Levator veli palatini"
+    ],
+    "answer": 1,
+    "why": "Palatoglossus is the only extrinsic tongue muscle listed, so it is the answer the mock wanted. By the lecture, though, the hypoglossal nerve supplies every tongue muscle except palatoglossus, which takes the vagus through the pharyngeal plexus, and the main retractor is styloglossus. The mock lists no option that matches the lecture, so the key gives the answer the mock most likely wanted.",
+    "notes": [
+     "A cheek muscle, supplied by the facial nerve.",
+     "The mock's answer. By the lecture it is supplied by the vagus and raises the root of the tongue.",
+     "A lip muscle, supplied by the facial nerve.",
+     "A soft palate muscle, supplied by the pharyngeal plexus."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-oral-cavity/12.jpg",
+      "lec": "Oral cavity proper, tongue and palate",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "q": "The only paranasal sinus that drains into the superior meatus of the nasal cavity is:",
+    "options": [
+     "Frontal sinus",
+     "Maxillary sinus",
+     "Sphenoidal sinus",
+     "Anterior ethmoidal cells"
+    ],
+    "answer": 2,
+    "why": "By the lecture, the posterior ethmoidal cells are the only sinus opening into the superior meatus, and the sphenoidal sinus opens just above it, into the spheno-ethmoidal recess. Of the options given, the sphenoid is the one draining at that level, so it is the answer the mock wanted. The mock lists no option that matches the lecture, so the key gives the answer the mock most likely wanted.",
+    "notes": [
+     "It opens into the middle meatus, through the frontal recess.",
+     "It opens into the middle meatus, through the infundibulum.",
+     "The mock's answer. By the lecture it opens into the spheno-ethmoidal recess, above the superior concha.",
+     "They open into the middle meatus."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-sinuses/24.jpg",
+      "lec": "Nose and paranasal sinuses",
+      "n": 24
+     },
+     {
+      "src": "files/slides/anat3-sinuses/06.jpg",
+      "lec": "Nose and paranasal sinuses",
+      "n": 6
+     }
+    ]
+   },
+   {
+    "q": "A patient complains of loss of taste. He had a stroke in the past few months. The nerve most likely responsible for the loss of this function is:",
+    "options": [
+     "The chorda tympani branch of the facial nerve",
+     "The muscular branch of the hypoglossal nerve",
+     "The mandibular division of the trigeminal nerve",
+     "The lingual branch of the glossopharyngeal nerve"
+    ],
+    "answer": 0,
+    "why": "Taste from the anterior two thirds of the tongue travels in the chorda tympani, a branch of the facial nerve. The lingual nerve of V3 carries only general sensation, and the hypoglossal is motor.",
+    "notes": [
+     "It carries taste from the anterior two thirds of the tongue.",
+     "The hypoglossal nerve is motor only.",
+     "V3 carries general sensation of the anterior two thirds, not taste.",
+     "CN IX carries taste of the posterior third, a smaller area than the chorda tympani's."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-oral-cavity/15.jpg",
+      "lec": "Oral cavity proper, tongue and palate",
+      "n": 15
+     }
+    ]
+   },
+   {
+    "q": "The reflex that adjusts the eye to focus on objects at different distances, by changing lens shape, pupil size and eye convergence, is called:",
+    "options": [
+     "Accommodation reflex",
+     "Pupillary light reflex",
+     "Direct light reflex",
+     "Consensual reflex"
+    ],
+    "answer": 0,
+    "why": "The near response combines accommodation of the lens, constriction of the pupil and convergence of the eyes.",
+    "notes": [
+     "Lens, pupil and convergence together.",
+     "It changes only the pupil, in response to light.",
+     "The light reflex in the lit eye.",
+     "The light reflex in the other eye."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-eye-innervation/27.jpg",
+      "lec": "Motor and sensory innervation of the eye and its appendages",
+      "n": 27
+     },
+     {
+      "src": "files/slides/anat3-eye-innervation/24.jpg",
+      "lec": "Motor and sensory innervation of the eye and its appendages",
+      "n": 24
+     }
+    ]
+   },
+   {
+    "q": "A midbrain infarct damages the right oculomotor nucleus. Based on the innervation, the extraocular muscles that would weaken are:",
+    "options": [
+     "Right medial rectus, inferior rectus and superior oblique",
+     "Left medial rectus, inferior rectus and left superior rectus",
+     "Left medial rectus, inferior rectus and right superior rectus",
+     "Right medial rectus, inferior rectus and inferior oblique"
+    ],
+    "answer": 3,
+    "why": "The oculomotor nucleus supplies the medial rectus, inferior rectus and inferior oblique of its own side. The superior oblique belongs to the trochlear nerve.",
+    "notes": [
+     "The superior oblique is supplied by the trochlear nerve.",
+     "The right nucleus supplies the right medial rectus.",
+     "The right nucleus supplies the right medial rectus.",
+     "Same side medial rectus, inferior rectus and inferior oblique."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-eye-innervation/10.jpg",
+      "lec": "Motor and sensory innervation of the eye and its appendages",
+      "n": 10
+     },
+     {
+      "src": "files/slides/anat3-eye-innervation/11.jpg",
+      "lec": "Motor and sensory innervation of the eye and its appendages",
+      "n": 11
+     }
+    ]
+   },
+   {
+    "q": "A lesion in the midbrain destroys only the left trochlear nucleus. The muscle that becomes dysfunctional is:",
+    "options": [
+     "Right inferior oblique",
+     "Left inferior oblique",
+     "Left superior oblique",
+     "Right superior oblique"
+    ],
+    "answer": 3,
+    "why": "The trochlear nerve is the only cranial nerve to leave the dorsal brainstem, and its fibres cross before they exit. The left nucleus therefore supplies the right superior oblique.",
+    "notes": [
+     "The inferior oblique is supplied by the oculomotor nerve.",
+     "The inferior oblique is supplied by the oculomotor nerve.",
+     "The fibres cross, so the left nucleus supplies the right muscle.",
+     "The left trochlear nucleus drives the right superior oblique."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-eye-innervation/12.jpg",
+      "lec": "Motor and sensory innervation of the eye and its appendages",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "q": "A patient presents with complete ptosis of the left eye. On lifting the eyelid, the eye is positioned down and out and the pupil is dilated. The structure most likely damaged is:",
+    "options": [
+     "Left facial nerve",
+     "Left abducens nerve",
+     "Left oculomotor nerve",
+     "Left trochlear nerve"
+    ],
+    "answer": 2,
+    "why": "CN III raises the eyelid, moves the eye up, down and in, and carries the parasympathetic fibres that constrict the pupil. Without it, the lateral rectus and superior oblique pull the eye down and out, and the pupil dilates.",
+    "notes": [
+     "It closes the eyelid, so its palsy gives the opposite, an eye that cannot close.",
+     "Its palsy turns the eye in.",
+     "Ptosis, down and out, dilated pupil.",
+     "Its palsy gives vertical diplopia, without ptosis."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-eye-innervation/28.jpg",
+      "lec": "Motor and sensory innervation of the eye and its appendages",
+      "n": 28
+     },
+     {
+      "src": "files/slides/anat3-eye-innervation/07.jpg",
+      "lec": "Motor and sensory innervation of the eye and its appendages",
+      "n": 7
+     }
+    ]
+   },
+   {
+    "q": "A patient with raised intracranial pressure develops an isolated injury of the left abducens nerve. Which finding is expected on examination?",
+    "options": [
+     "The right eye cannot adduct, and the left eye abducts normally",
+     "The left eye cannot abduct, and the right eye cannot adduct",
+     "The right eye cannot abduct, and the left eye adducts normally",
+     "The left eye cannot abduct, and the right eye adducts normally"
+    ],
+    "answer": 3,
+    "why": "The abducens nerve supplies only the lateral rectus of its own side, so the left eye cannot abduct. A nerve lesion spares the interneurons of the nucleus, so the right medial rectus still works.",
+    "notes": [
+     "The right eye is not affected.",
+     "The right medial rectus still works with a nerve lesion.",
+     "The right eye is not affected.",
+     "Only the left lateral rectus is lost."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-eye-innervation/14.jpg",
+      "lec": "Motor and sensory innervation of the eye and its appendages",
+      "n": 14
+     }
+    ]
+   },
+   {
+    "q": "Light shone into either eye constricts the left pupil only. The right pupil also fails to constrict for near vision, while eyelid and eye movements are normal on both sides. The structure most likely damaged is:",
+    "options": [
+     "Right optic nerve",
+     "Left ciliary ganglion",
+     "Right ciliary ganglion",
+     "Right superior cervical ganglion"
+    ],
+    "answer": 2,
+    "why": "Light in either eye reaches the left pupil, so both afferent paths work. The right pupil fails for light and for near vision, so its efferent path is cut, and normal eyelid and eye movements spare CN III itself. That leaves the right ciliary ganglion.",
+    "notes": [
+     "Light in the right eye still constricts the left pupil, so the right optic nerve works.",
+     "The left pupil works.",
+     "The efferent relay of the right pupil, with CN III spared.",
+     "Damage there gives a small pupil and ptosis, Horner's syndrome."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-eye-innervation/33.jpg",
+      "lec": "Motor and sensory innervation of the eye and its appendages",
+      "n": 33
+     },
+     {
+      "src": "files/slides/anat3-eye-innervation/31.jpg",
+      "lec": "Motor and sensory innervation of the eye and its appendages",
+      "n": 31
+     }
+    ]
+   },
+   {
+    "q": "When a person shifts the gaze from a distant object to a near one, the three components of the accommodation reflex are:",
+    "options": [
+     "Divergence, pupillary constriction and flattening of the lens",
+     "Divergence, pupillary dilation and flattening of the lens",
+     "Convergence, pupillary constriction and increased convexity of the lens",
+     "Convergence, pupillary dilation and increased convexity of the lens"
+    ],
+    "answer": 2,
+    "why": "For near vision the eyes converge, the pupils constrict and the ciliary muscle contracts, which relaxes the suspensory ligament so the lens becomes more convex.",
+    "notes": [
+     "Near vision needs convergence and a rounder lens.",
+     "All three are the far vision changes.",
+     "The near response.",
+     "The pupil constricts for near vision."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-eye-innervation/27.jpg",
+      "lec": "Motor and sensory innervation of the eye and its appendages",
+      "n": 27
+     },
+     {
+      "src": "files/slides/anat3-eye-innervation/24.jpg",
+      "lec": "Motor and sensory innervation of the eye and its appendages",
+      "n": 24
+     }
+    ]
+   },
+   {
+    "q": "A patient comes to the clinic with difficulty seeing. The doctor asks him to look straight at an object, but his right eye remains adducted, as in the figure. The muscle damaged in the right eye is:",
+    "options": [
+     "Right lateral rectus",
+     "Left superior oblique",
+     "Right inferior oblique",
+     "Right superior oblique"
+    ],
+    "answer": 0,
+    "why": "The right eye is pulled in, so its abductor is weak. The lateral rectus, supplied by the abducens nerve, is the only pure abductor, and the medial rectus pulls the eye in unopposed.",
+    "notes": [
+     "Its loss leaves the medial rectus unopposed.",
+     "The left eye is normal in the figure.",
+     "Its loss gives vertical problems, not a fixed inward eye.",
+     "Its loss gives vertical diplopia, not a fixed inward eye."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-ocular-clinical/10.jpg",
+      "lec": "Vascular supply and applied anatomy of the eye",
+      "n": 10
+     }
+    ],
+    "img": "files/anat3/mock-dec28-q13.jpg"
+   },
+   {
+    "q": "Touching the right cornea with a wisp of cotton produces no blink in either eye. Touching the left cornea produces a blink in both eyes. The nerve most likely damaged is:",
+    "options": [
+     "Left facial nerve",
+     "Left ophthalmic nerve, CN V1",
+     "Right facial nerve",
+     "Right ophthalmic nerve, CN V1"
+    ],
+    "answer": 3,
+    "why": "The corneal reflex runs in through V1, by the nasociliary nerve, and out through the facial nerve to both orbicularis oculi. Touching the left cornea gives a blink in both eyes, so both facial nerves work. Touching the right one gives nothing, so the right afferent limb, the right ophthalmic nerve, is cut.",
+    "notes": [
+     "Both eyes blink when the left cornea is touched, so the left facial nerve works.",
+     "The left cornea still triggers the reflex.",
+     "The right eye blinks when the left cornea is touched, so the right facial nerve works.",
+     "The afferent limb from the right cornea."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-eye-innervation/34.jpg",
+      "lec": "Motor and sensory innervation of the eye and its appendages",
+      "n": 34
+     }
+    ]
+   },
+   {
+    "q": "A patient develops sudden, painless loss of vision in one eye. Fundoscopy shows a pale retina with a cherry red spot at the macula. The occluded vessel is a branch of the:",
+    "options": [
+     "Facial artery",
+     "Middle cerebral artery",
+     "Maxillary artery",
+     "Ophthalmic artery"
+    ],
+    "answer": 3,
+    "why": "A pale retina with a cherry red spot is central retinal artery occlusion. The central retinal artery is a branch of the ophthalmic artery and enters the optic nerve sheath about 13 mm behind the globe.",
+    "notes": [
+     "It supplies the face, not the retina.",
+     "It supplies the lateral cerebral hemisphere.",
+     "It supplies the deep face, jaws and nasal cavity.",
+     "The central retinal artery is its branch."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-ocular-clinical/05.jpg",
+      "lec": "Vascular supply and applied anatomy of the eye",
+      "n": 5
+     },
+     {
+      "src": "files/slides/anat3-ocular-clinical/04.jpg",
+      "lec": "Vascular supply and applied anatomy of the eye",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "q": "Regarding the thyroid gland, only one of the following statements is wrong. Which one?",
+    "options": [
+     "The thyroid is attached to the laryngotracheal axis, which explains its mobility during swallowing",
+     "It has two capsules",
+     "The thyroid gland is in relation with the carotid arteries, the jugular veins and the recurrent laryngeal nerve at the anterolateral side of each lobe",
+     "The thyroid gland is made of two lobes joined by an isthmus, which gives it an H shape"
+    ],
+    "answer": 2,
+    "why": "The anterolateral face of each lobe is the superficial one, under the strap muscles. The carotid and jugular vessels lie against the posterior face, and the recurrent nerve runs on the medial side, beside the trachea.",
+    "notes": [
+     "The ligaments of Berry tie it to the larynx and trachea.",
+     "A true capsule, and a false one from the pretracheal fascia.",
+     "Wrong: these lie posterior and medial, not anterolateral.",
+     "Two lobes and an isthmus, an H or butterfly."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-thyroid/17.jpg",
+      "lec": "Anatomy of the thyroid gland",
+      "n": 17
+     },
+     {
+      "src": "files/slides/anat3-thyroid/29.jpg",
+      "lec": "Anatomy of the thyroid gland",
+      "n": 29
+     }
+    ]
+   },
+   {
+    "q": "The arytenoid cartilages:",
+    "options": [
+     "Articulate with the thyroid cartilage",
+     "Have a vocal process that gives insertion to the vocal ligament",
+     "Articulate with the cricoid cartilage",
+     "Articulate with the epiglottis"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Each arytenoid sits on the upper border of the cricoid lamina, at the cricoarytenoid joint. Its vocal process anchors the vocal ligament, and its muscular process takes the cricoarytenoid muscles.",
+    "notes": [
+     "The thyroid articulates with the cricoid, not the arytenoids.",
+     "The vocal ligament runs from it to the thyroid cartilage.",
+     "The cricoarytenoid joint.",
+     "The epiglottis is attached to the thyroid cartilage."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-larynx/22.jpg",
+      "lec": "Anatomy of the larynx",
+      "n": 22
+     },
+     {
+      "src": "files/slides/anat3-larynx/20.jpg",
+      "lec": "Anatomy of the larynx",
+      "n": 20
+     }
+    ]
+   },
+   {
+    "q": "The oropharynx is the region of the pharynx behind the oral cavity. Which of the following are specific features of the oropharynx?",
+    "options": [
+     "Adenoids",
+     "Palatine tonsil",
+     "Torus tubarius",
+     "Lingual tonsil"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The oropharynx holds the palatine tonsils between the palatoglossal and palatopharyngeal arches, and the lingual tonsil on the base of the tongue.",
+    "notes": [
+     "The pharyngeal tonsils sit in the nasopharynx.",
+     "Between the palatoglossal and palatopharyngeal arches.",
+     "A ridge above the auditory tube opening, in the nasopharynx.",
+     "On the base of the tongue."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-pharynx/28.jpg",
+      "lec": "Anatomy of the pharynx",
+      "n": 28
+     },
+     {
+      "src": "files/slides/anat3-pharynx/26.jpg",
+      "lec": "Anatomy of the pharynx",
+      "n": 26
+     }
+    ]
+   },
+   {
+    "q": "Regarding the tympanic cavity:",
+    "options": [
+     "The anterior wall corresponds to the Eustachian tube",
+     "The medial wall connects the outer and middle ear",
+     "The lateral wall is formed by the eardrum",
+     "The anterior wall corresponds to the mastoid"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The anterior wall carries the canal for tensor tympani and, below it, the opening of the auditory tube. The lateral wall is mostly the tympanic membrane, and the mastoid lies behind the posterior wall.",
+    "notes": [
+     "The auditory tube opens on the anterior wall.",
+     "The medial wall faces the inner ear. The lateral wall separates the cavity from the outer ear.",
+     "Four fifths of it is the tympanic membrane.",
+     "The mastoid antrum lies behind the posterior wall."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-ear-1/42.jpg",
+      "lec": "Anatomy of the ear, part 1: external and middle ear",
+      "n": 42
+     },
+     {
+      "src": "files/slides/anat3-ear-1/33.jpg",
+      "lec": "Anatomy of the ear, part 1: external and middle ear",
+      "n": 33
+     }
+    ]
+   },
+   {
+    "q": "The tympanic cavity contains muscles inserted on the ossicles. Check the correct statements:",
+    "options": [
+     "Tensor tympani is the protective muscle of the ear",
+     "Stapedius is the protective muscle of the ear",
+     "Tensor veli palatini is the protective muscle of the ear",
+     "The protective muscle is innervated by the facial nerve"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The acoustic, stapes, reflex contracts stapedius in response to loud sounds and cuts the energy reaching the inner ear. Stapedius takes the nerve to stapedius from the facial nerve.",
+    "notes": [
+     "It tenses the drum and is supplied by V3, but the stapes reflex is the protective one.",
+     "The stapes reflex protects the inner ear from loud sounds.",
+     "A soft palate muscle that opens the auditory tube.",
+     "The nerve to stapedius comes from the facial nerve."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-ear-1/43.jpg",
+      "lec": "Anatomy of the ear, part 1: external and middle ear",
+      "n": 43
+     }
+    ]
+   },
+   {
+    "q": "The corpus callosum:",
+    "options": [
+     "Is composed of grey matter",
+     "Is located in the posterior cranial fossa",
+     "Connects the two cerebral hemispheres",
+     "Is an interhemispheric commissure"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The corpus callosum is the largest commissure, a band of white matter joining the two hemispheres at the bottom of the longitudinal fissure.",
+    "notes": [
+     "It is white matter.",
+     "It lies in the cerebrum, above the lateral ventricles.",
+     "It joins the two hemispheres.",
+     "The largest interhemispheric commissure."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-cerebrum/31.jpg",
+      "lec": "Anatomy of the cerebrum",
+      "n": 31
+     }
+    ]
+   },
+   {
+    "q": "The frontal lobe:",
+    "options": [
+     "Contains the primary visual cortex",
+     "Is located anterior to the central sulcus",
+     "Is located posterior to the occipital lobe",
+     "Contains the primary motor cortex"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The frontal lobe lies in front of the central sulcus, and its precentral gyrus holds the primary motor cortex.",
+    "notes": [
+     "The visual cortex is in the occipital lobe.",
+     "The central sulcus is its back border.",
+     "The occipital lobe is the most posterior.",
+     "In the precentral gyrus."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-cerebrum/22.jpg",
+      "lec": "Anatomy of the cerebrum",
+      "n": 22
+     },
+     {
+      "src": "files/slides/anat3-cerebrum/23.jpg",
+      "lec": "Anatomy of the cerebrum",
+      "n": 23
+     }
+    ]
+   },
+   {
+    "q": "The thalamus:",
+    "options": [
+     "Is part of the diencephalon",
+     "Acts as a relay station for many sensory pathways",
+     "Is located in the cerebellum",
+     "Is part of the brainstem"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The thalamus is the largest part of the diencephalon and relays all sensation except smell to the cortex.",
+    "notes": [
+     "With the hypothalamus, epithalamus and subthalamus.",
+     "The gateway to the cortex.",
+     "It sits above the brainstem, beside the third ventricle.",
+     "The brainstem is midbrain, pons and medulla."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-diencephalon/04.jpg",
+      "lec": "Anatomy of the diencephalon",
+      "n": 4
+     },
+     {
+      "src": "files/slides/anat3-diencephalon/16.jpg",
+      "lec": "Anatomy of the diencephalon",
+      "n": 16
+     }
+    ]
+   },
+   {
+    "q": "The midbrain:",
+    "options": [
+     "Contains the fourth ventricle",
+     "Is traversed by the cerebral aqueduct",
+     "Constitutes the upper part of the brainstem",
+     "Is part of the diencephalon"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The midbrain is the top of the brainstem, above the pons, and the cerebral aqueduct runs through it. The fourth ventricle lies behind the pons and medulla.",
+    "notes": [
+     "The fourth ventricle lies behind the pons and medulla.",
+     "The aqueduct joins the third and fourth ventricles.",
+     "Above the pons.",
+     "It belongs to the brainstem."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-brainstem/10.jpg",
+      "lec": "Anatomy of the brainstem",
+      "n": 10
+     }
+    ]
+   },
+   {
+    "q": "The cerebellum:",
+    "options": [
+     "Constitutes the centre of conscious sensation",
+     "Is involved in the coordination of movements",
+     "Is located posterior to the brainstem",
+     "Is located in the anterior cranial fossa"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The cerebellum coordinates movement, balance and posture. It sits in the posterior cranial fossa, behind the pons and medulla.",
+    "notes": [
+     "Conscious sensation reaches the cerebral cortex.",
+     "Coordination, balance and posture.",
+     "Behind the pons and medulla.",
+     "It lies in the posterior cranial fossa."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-cerebellum/12.jpg",
+      "lec": "Anatomy of the cerebellum",
+      "n": 12
+     },
+     {
+      "src": "files/slides/anat3-cerebellum/05.jpg",
+      "lec": "Anatomy of the cerebellum",
+      "n": 5
+     }
+    ]
+   },
+   {
+    "q": "The grey matter of the spinal cord:",
+    "options": [
+     "Is located peripherally",
+     "Has a central H-shaped arrangement",
+     "Contains the cell bodies of motor neurons",
+     "Consists exclusively of myelinated fibres"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In the cord the grey matter is central, shaped like an H or butterfly, and holds neuron cell bodies, with motor neurons in the anterior horn. The white matter around it holds the tracts.",
+    "notes": [
+     "White matter is peripheral in the cord.",
+     "An H or butterfly.",
+     "In the anterior horn.",
+     "Grey matter is mostly cell bodies. Myelinated tracts make the white matter."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-spinal-cord/20.jpg",
+      "lec": "Anatomy of the spinal cord",
+      "n": 20
+     },
+     {
+      "src": "files/slides/anat3-spinal-cord/19.jpg",
+      "lec": "Anatomy of the spinal cord",
+      "n": 19
+     }
+    ]
+   },
+   {
+    "q": "The meninges cover and protect the brain and spinal cord. The innermost layer is:",
+    "options": [
+     "The pia mater",
+     "The dura mater",
+     "The arachnoid mater",
+     "The tela choroidea"
+    ],
+    "answer": 0,
+    "why": "From outside in: dura mater, arachnoid mater, pia mater. The pia sticks to the surface of the brain and cord.",
+    "notes": [
+     "It follows every fold of the surface.",
+     "The outermost layer.",
+     "The middle layer.",
+     "A fold of pia carrying the choroid plexus, not a meningeal layer."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-neuro-intro/15.jpg",
+      "lec": "Introduction and embryological development of the CNS",
+      "n": 15
+     }
+    ]
+   },
+   {
+    "q": "The floor of the third ventricle is bounded by:",
+    "options": [
+     "The pineal gland",
+     "The mammillary bodies",
+     "The thalamus",
+     "The infundibulum of the pituitary gland"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The hypothalamus forms the floor of the third ventricle, and the mammillary bodies and the infundibulum are hypothalamic structures on that floor.",
+    "notes": [
+     "It lies on the back wall, in the epithalamus.",
+     "Part of the hypothalamus, on the floor.",
+     "The thalami form the side walls.",
+     "The stalk of the pituitary leaves the floor."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-diencephalon/16.jpg",
+      "lec": "Anatomy of the diencephalon",
+      "n": 16
+     }
+    ]
+   },
+   {
+    "q": "The corticospinal, pyramidal, tract:",
+    "options": [
+     "Is a descending motor pathway",
+     "Transmits temperature sensation",
+     "Is involved in voluntary movements",
+     "Is an ascending sensory pathway"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The corticospinal tract runs from the motor cortex to the anterior horn and carries voluntary movement. Temperature travels up the spinothalamic tract.",
+    "notes": [
+     "From the cortex down to the cord.",
+     "The spinothalamic tract carries it.",
+     "The main voluntary motor pathway.",
+     "It descends."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-descending-tracts/22.jpg",
+      "lec": "Functional anatomy: the descending tracts",
+      "n": 22
+     },
+     {
+      "src": "files/slides/anat3-descending-tracts/20.jpg",
+      "lec": "Functional anatomy: the descending tracts",
+      "n": 22
+     }
+    ]
+   },
+   {
+    "q": "The spinothalamic tract:",
+    "options": [
+     "Mainly transmits vibration sensation",
+     "Transmits voluntary motor signals",
+     "Transmits pain sensation",
+     "Transmits temperature sensation"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The lateral spinothalamic tract carries pain and temperature. Vibration and fine touch go up the dorsal columns.",
+    "notes": [
+     "Vibration goes up the dorsal columns.",
+     "Motor signals descend in the corticospinal tract.",
+     "Pain, in the lateral spinothalamic tract.",
+     "Temperature, with pain."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat3-ascending-tracts/10.jpg",
+      "lec": "Functional anatomy: the ascending tracts",
+      "n": 10
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "anat3-mock-2026",
   "subject": "anat3",
   "title": "Anatomy mock exam",
@@ -30748,6 +31631,757 @@ SINA.papers = SINA.papers.concat([
   ]
  },
  {
+  "id": "y1-anat1-mock-dec28-2026",
+  "subject": "anat1",
+  "title": "Anatomy 1 mock exam, Dec 28, 2026",
+  "year": "Mock",
+  "note": "The 25 questions of the online mock. It came without an answer key, so Sina keyed it from the lectures.",
+  "keyBy": "sina",
+  "links": [
+   {
+    "label": "Download the paper (PDF)",
+    "url": "files/papers1/Anatomy1-Mock-Dec-28-2026.pdf"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Pick the right answer(s) about the ribs:",
+    "options": [
+     "They have a posterior surface and an anterior surface",
+     "They have a costal groove, a shaft and an angle",
+     "They have a lateral border and a medial border",
+     "They articulate posteriorly with the thoracic vertebrae"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A typical rib has a head, neck, tubercle and a shaft with an angle and a costal groove along its lower border. The head and tubercle articulate with the thoracic vertebrae. Its shaft has an external and an internal surface, and a superior and an inferior border.",
+    "notes": [
+     "The surfaces are external and internal.",
+     "The costal groove runs along the inferior border and holds the intercostal bundle.",
+     "The borders are superior and inferior.",
+     "Through the head and the tubercle."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat1-thorax-osteology/21.jpg",
+      "lec": "Thorax part 2: osteology",
+      "n": 21
+     },
+     {
+      "src": "files/slides/anat1-thorax-osteology/33.jpg",
+      "lec": "Thorax part 2: osteology",
+      "n": 33
+     }
+    ]
+   },
+   {
+    "q": "The vertebral body of a typical thoracic vertebra:",
+    "options": [
+     "Is the major weight-bearing part",
+     "Articulates with a fibrocartilaginous intervertebral disc",
+     "Is posterior",
+     "Decreases in size from T1 to T12"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The body is the anterior, weight-bearing part of the vertebra, joined to the next body by an intervertebral disc. Bodies grow larger going down, as they carry more weight.",
+    "notes": [
+     "It carries the weight of the trunk.",
+     "The discs join the bodies.",
+     "The body is anterior. The arch is posterior.",
+     "It increases in size going down."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat1-thorax-osteology/33.jpg",
+      "lec": "Thorax part 2: osteology",
+      "n": 33
+     }
+    ]
+   },
+   {
+    "q": "The pectoralis major muscle:",
+    "options": [
+     "Attaches to the scapula",
+     "Attaches to the humerus",
+     "Attaches to the sternum",
+     "Is a muscle of the posterior wall of the thorax"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pectoralis major arises from the medial two thirds of the clavicle, the sternum and the first six costal cartilages, and inserts on the lateral lip of the intertubercular groove of the humerus. It forms the anterior wall of the axilla.",
+    "notes": [
+     "Pectoralis minor reaches the coracoid process of the scapula, not major.",
+     "The lateral lip of the intertubercular groove.",
+     "Its sternocostal head arises from the sternum.",
+     "It lies on the anterior wall."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat1-thorax-myology/05.jpg",
+      "lec": "Thorax part 3: myology",
+      "n": 5
+     },
+     {
+      "src": "files/slides/anat1-thorax-myology/07.jpg",
+      "lec": "Thorax part 3: myology",
+      "n": 7
+     }
+    ]
+   },
+   {
+    "q": "Which of the following ribs are floating ribs?",
+    "options": [
+     "Ribs 8 to 10",
+     "Ribs 1 and 2",
+     "Ribs 11 and 12",
+     "Ribs 7 to 9"
+    ],
+    "answer": 2,
+    "why": "True ribs 1 to 7 reach the sternum by their own cartilage, false ribs 8 to 10 join the cartilage above, and floating ribs 11 and 12 end free in the abdominal wall.",
+    "notes": [
+     "These are the false ribs.",
+     "These are true ribs.",
+     "Their ends are free.",
+     "Rib 7 is a true rib, 8 and 9 are false."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat1-thorax-osteology/21.jpg",
+      "lec": "Thorax part 2: osteology",
+      "n": 21
+     }
+    ]
+   },
+   {
+    "q": "Identify the characteristics of the thoracic vertebrae:",
+    "options": [
+     "Costal facets on the transverse processes",
+     "A short spinous process that does not point downward",
+     "A long, downward-pointing spinous process",
+     "No vertebral body"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Thoracic vertebrae carry costal facets on the body and on the transverse processes for the ribs, and a long spinous process that slopes downward.",
+    "notes": [
+     "They take the tubercle of the rib.",
+     "That fits a lumbar vertebra.",
+     "Long and sloping down, overlapping the one below.",
+     "Every thoracic vertebra has a body."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat1-thorax-osteology/33.jpg",
+      "lec": "Thorax part 2: osteology",
+      "n": 33
+     }
+    ]
+   },
+   {
+    "q": "Which ribs are classified as true ribs?",
+    "options": [
+     "Ribs 1 to 7",
+     "Ribs 11 and 12",
+     "Ribs 8 to 12",
+     "Ribs 8 to 10"
+    ],
+    "answer": 0,
+    "why": "Ribs 1 to 7 reach the sternum through their own costal cartilage, which makes them true ribs.",
+    "notes": [
+     "Each has its own cartilage to the sternum.",
+     "These are floating ribs.",
+     "These are the false ribs, floating ones included.",
+     "These are false ribs."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat1-thorax-osteology/21.jpg",
+      "lec": "Thorax part 2: osteology",
+      "n": 21
+     }
+    ]
+   },
+   {
+    "q": "Check the main components of the sternum:",
+    "options": [
+     "Acromion",
+     "Xiphoid process",
+     "Manubrium",
+     "Tubercle"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The sternum is made of the manubrium, the body and the xiphoid process.",
+    "notes": [
+     "The acromion belongs to the scapula.",
+     "Its lower tip.",
+     "Its upper part.",
+     "A tubercle belongs to a rib or the humerus, not the sternum."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat1-thorax-osteology/15.jpg",
+      "lec": "Thorax part 2: osteology",
+      "n": 15
+     }
+    ]
+   },
+   {
+    "q": "What is the clinical significance of the angle of Louis?",
+    "options": [
+     "It indicates the level of T4-T5",
+     "It marks the site of the sternal foramen",
+     "It is a landmark for the diaphragm",
+     "It is used to locate the second intercostal space"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The sternal angle is the joint between the manubrium and the body of the sternum. Rib 2 articulates there, at the T4-T5 level, so ribs and spaces are counted from it, the second space lying just below rib 2.",
+    "notes": [
+     "The plane through it reaches the T4-T5 disc.",
+     "It is a joint, not a foramen.",
+     "The diaphragm lies much lower.",
+     "Rib 2 attaches there, and the second space lies below it."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat1-thorax-overview/06.jpg",
+      "lec": "Thorax part 1: overview",
+      "n": 6
+     }
+    ]
+   },
+   {
+    "q": "Which term describes the line passing through the midpoint of the clavicle?",
+    "options": [
+     "Median line",
+     "Midaxillary line",
+     "Anterior axillary line",
+     "Midclavicular line"
+    ],
+    "answer": 3,
+    "why": "The midclavicular line drops from the middle of the clavicle, just medial to the nipple.",
+    "notes": [
+     "It runs through the centre of the sternum.",
+     "It drops from the middle of the axilla.",
+     "It drops from the anterior axillary fold.",
+     "From the midpoint of the clavicle."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat1-thorax-overview/07.jpg",
+      "lec": "Thorax part 1: overview",
+      "n": 7
+     }
+    ]
+   },
+   {
+    "q": "What forms the boundary of the thoracic inlet?",
+    "options": [
+     "Xiphoid process",
+     "Clavicle",
+     "First rib",
+     "T1 vertebra"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The superior aperture is bounded by the T1 vertebra behind, the first ribs and their cartilages on each side, and the manubrium in front.",
+    "notes": [
+     "It belongs to the inferior aperture.",
+     "The clavicle lies above it and is not part of its rim.",
+     "Its lateral boundary.",
+     "Its posterior boundary."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat1-thorax-overview/17.jpg",
+      "lec": "Thorax part 1: overview",
+      "n": 17
+     }
+    ]
+   },
+   {
+    "q": "The sternoclavicular joint is:",
+    "options": [
+     "Located between the sternum and the first rib",
+     "The only bony attachment of the upper limb to the thorax",
+     "A saddle joint",
+     "A ball-and-socket joint"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The sternoclavicular joint joins the medial end of the clavicle to the manubrium. It is the only bony link between the upper limb and the trunk, and its surfaces are saddle-shaped.",
+    "notes": [
+     "It joins the clavicle to the sternum.",
+     "Everything else holds the limb by muscle.",
+     "Its surfaces are saddle-shaped, with a disc.",
+     "The glenohumeral joint is the ball and socket."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat1-thorax-osteology/15.jpg",
+      "lec": "Thorax part 2: osteology",
+      "n": 15
+     }
+    ]
+   },
+   {
+    "q": "Identify the structures that pass through the thoracic outlet:",
+    "options": [
+     "Aorta",
+     "Subclavian artery",
+     "Oesophagus",
+     "Trachea"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Read as the inferior aperture, the opposite of the inlet asked in question 10, the outlet is closed by the diaphragm. The aorta passes behind it and the oesophagus through it at T10. The subclavian artery and the trachea belong to the superior aperture.",
+    "notes": [
+     "Behind the diaphragm, through the aortic hiatus.",
+     "It arches over the first rib at the superior aperture.",
+     "Through the diaphragm at T10.",
+     "It passes through the superior aperture."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat1-thorax-overview/22.jpg",
+      "lec": "Thorax part 1: overview",
+      "n": 22
+     }
+    ]
+   },
+   {
+    "q": "Which bones articulate directly with the manubrium?",
+    "options": [
+     "Xiphoid process",
+     "Third rib",
+     "First rib",
+     "Clavicle"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The manubrium takes the clavicles at the sternoclavicular joints, the first costal cartilages, and part of the second at the sternal angle.",
+    "notes": [
+     "The xiphoid joins the body of the sternum.",
+     "Rib 3 joins the body of the sternum.",
+     "Its cartilage joins the manubrium.",
+     "At the sternoclavicular joint."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat1-thorax-osteology/22.jpg",
+      "lec": "Thorax part 2: osteology",
+      "n": 22
+     }
+    ]
+   },
+   {
+    "q": "The supraspinatus muscle:",
+    "options": [
+     "Has an acromial origin",
+     "Is a superficial muscle",
+     "Inserts on the greater tubercle of the humerus",
+     "Is innervated by the suprascapular nerve"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Supraspinatus arises in the supraspinous fossa, under trapezius, and inserts on the top of the greater tubercle. The suprascapular nerve supplies it.",
+    "notes": [
+     "It arises in the supraspinous fossa.",
+     "It lies deep, under trapezius.",
+     "The highest facet of the greater tubercle.",
+     "Through the suprascapular notch."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat1-scapular/04.jpg",
+      "lec": "The scapular region and deltoid",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "q": "Identify the muscles that attach to the anterior border of the clavicle:",
+    "options": [
+     "Pectoralis major",
+     "Omohyoid",
+     "Subclavius",
+     "Deltoid"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The anterior border takes pectoralis major on its medial two thirds and deltoid on its lateral third. Subclavius sits in the groove on the inferior surface.",
+    "notes": [
+     "On the medial two thirds.",
+     "It arises from the scapula.",
+     "It sits in the subclavian groove, on the inferior surface.",
+     "On the lateral third."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat1-upper-skeleton/02.jpg",
+      "lec": "The skeleton of the upper limb",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "q": "The lateral cord of the brachial plexus gives rise to:",
+    "options": [
+     "The medial brachial cutaneous nerve",
+     "The musculocutaneous nerve",
+     "The radial nerve",
+     "The lateral root of the median nerve"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The lateral, anterolateral, cord ends as the musculocutaneous nerve and the lateral root of the median nerve.",
+    "notes": [
+     "It comes from the medial cord.",
+     "One of its two terminal branches.",
+     "It comes from the posterior cord.",
+     "The other terminal branch."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat1-shoulder/06.jpg",
+      "lec": "The shoulder: pectoral region and axilla",
+      "n": 6
+     }
+    ]
+   },
+   {
+    "q": "Identify the muscles of the anterior wall of the axilla:",
+    "options": [
+     "Serratus anterior",
+     "Levator scapulae",
+     "Subclavius",
+     "Pectoralis minor"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The anterior wall is pectoralis major in front, with subclavius and pectoralis minor deep to it.",
+    "notes": [
+     "It forms the medial wall.",
+     "It lies at the back of the neck.",
+     "Deep, under pectoralis major.",
+     "Deep, under pectoralis major."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat1-shoulder/04.jpg",
+      "lec": "The shoulder: pectoral region and axilla",
+      "n": 4
+     },
+     {
+      "src": "files/slides/anat1-shoulder/05.jpg",
+      "lec": "The shoulder: pectoral region and axilla",
+      "n": 5
+     }
+    ]
+   },
+   {
+    "q": "At the elbow, the nerve that passes through the medial epicondylo-olecranon groove is the:",
+    "options": [
+     "Ulnar nerve",
+     "Musculocutaneous nerve",
+     "Radial nerve",
+     "Interosseous nerve"
+    ],
+    "answer": 0,
+    "why": "The ulnar nerve passes behind the medial epicondyle, in the groove between it and the olecranon, where it is easily hit.",
+    "notes": [
+     "Behind the medial epicondyle.",
+     "It runs on the lateral side of the elbow.",
+     "It runs in front of the lateral epicondyle.",
+     "The interosseous nerves run in the forearm."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat1-cubital-fold/04.jpg",
+      "lec": "The cubital fold (antecubital fossa)",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "q": "Identify collateral branches of the axillary artery:",
+    "options": [
+     "The transverse cervical artery",
+     "The thoracoacromial artery",
+     "The common trunk of the circumflex arteries",
+     "The intercostal artery"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The axillary artery gives five collaterals: thoracoacromial, superior thoracic, subscapular, inferior thoracic, and the common trunk of the anterior and posterior circumflex humeral arteries.",
+    "notes": [
+     "It comes from the subclavian artery.",
+     "One of the five collaterals.",
+     "It gives both circumflex humeral arteries.",
+     "The intercostals come from the aorta and the internal thoracic artery."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat1-shoulder/07.jpg",
+      "lec": "The shoulder: pectoral region and axilla",
+      "n": 7
+     }
+    ]
+   },
+   {
+    "q": "The deltoid muscle:",
+    "options": [
+     "Has a sternal origin",
+     "Is a deep muscle",
+     "Is innervated by the axillary nerve",
+     "Attaches to the spine of the scapula"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Deltoid arises from the lateral third of the clavicle, the acromion and the spine of the scapula, and inserts on the deltoid tuberosity. It is superficial and supplied by the axillary nerve.",
+    "notes": [
+     "Its origins are clavicle, acromion and spine.",
+     "It gives the shoulder its rounded contour.",
+     "Cut the axillary nerve and deltoid is paralysed.",
+     "Along the lower edge of the spine."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat1-scapular/06.jpg",
+      "lec": "The scapular region and deltoid",
+      "n": 6
+     },
+     {
+      "src": "files/slides/anat1-scapular/07.jpg",
+      "lec": "The scapular region and deltoid",
+      "n": 7
+     }
+    ]
+   },
+   {
+    "q": "Identify the anatomical structures that pass through the axilla:",
+    "options": [
+     "The trapezius muscle",
+     "The deep brachial artery",
+     "The cords of the brachial plexus",
+     "The axillary vein"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The axilla holds the axillary artery and vein, the secondary trunks and terminal branches of the brachial plexus, and lymph nodes. The deep brachial artery arises lower, in the arm.",
+    "notes": [
+     "It lies on the back, outside the axilla.",
+     "It arises from the brachial artery, in the arm.",
+     "The plexus runs with the axillary artery.",
+     "Medial to the artery."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat1-shoulder/06.jpg",
+      "lec": "The shoulder: pectoral region and axilla",
+      "n": 6
+     }
+    ]
+   },
+   {
+    "q": "The ulnar nerve:",
+    "options": [
+     "Arises from the medial cord of the brachial plexus",
+     "Passes through the lateral region of the arm",
+     "Accompanies the radial artery",
+     "Innervates the flexor carpi ulnaris muscle"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The ulnar nerve comes from the medial cord, runs down the medial side of the arm, passes behind the medial epicondyle and supplies flexor carpi ulnaris in the forearm, beside the ulnar artery.",
+    "notes": [
+     "A terminal branch of the medial cord.",
+     "It runs on the medial side.",
+     "It runs with the ulnar artery.",
+     "Its first muscle in the forearm."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat1-arm/05.jpg",
+      "lec": "The arm: compartments and brachial canal",
+      "n": 5
+     },
+     {
+      "src": "files/slides/anat1-arm/04.jpg",
+      "lec": "The arm: compartments and brachial canal",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "q": "In the arm, identify the structures that pass through the brachial canal:",
+    "options": [
+     "Musculocutaneous nerve",
+     "Median nerve",
+     "The brachial veins",
+     "Radial nerve"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The brachial canal, on the medial side of the arm in front of the medial septum, carries the brachial artery with its veins and the median nerve. The musculocutaneous nerve runs in the anterior compartment and the radial nerve in the posterior one.",
+    "notes": [
+     "It runs in the anterior compartment, between the flexors.",
+     "It runs with the brachial artery.",
+     "They accompany the brachial artery.",
+     "It runs in the posterior compartment, in the radial groove."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat1-arm/04.jpg",
+      "lec": "The arm: compartments and brachial canal",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "q": "The muscles that flex the elbow are:",
+    "options": [
+     "Anconeus",
+     "Biceps brachii",
+     "Coracobrachialis",
+     "Brachialis"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Brachialis and biceps brachii, both supplied by the musculocutaneous nerve, flex the elbow. Coracobrachialis acts on the shoulder.",
+    "notes": [
+     "It helps extend the elbow.",
+     "It flexes the elbow and supinates.",
+     "It flexes and adducts the arm at the shoulder.",
+     "The main elbow flexor."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat1-arm/02.jpg",
+      "lec": "The arm: compartments and brachial canal",
+      "n": 2
+     },
+     {
+      "src": "files/slides/anat1-arm/03.jpg",
+      "lec": "The arm: compartments and brachial canal",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "q": "The abductor pollicis longus muscle:",
+    "options": [
+     "Arises from the humeral epicondyle",
+     "Is a muscle of the posterior compartment of the forearm",
+     "Attaches to the scaphoid",
+     "Is innervated by the posterior branch of the radial nerve"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Abductor pollicis longus is a deep muscle of the posterior compartment, arising from the back of the radius and ulna and inserting on the base of the 1st metacarpal. The posterior branch of the radial nerve supplies it.",
+    "notes": [
+     "It arises from the posterior radius and ulna.",
+     "A deep posterior muscle.",
+     "It inserts on the base of the 1st metacarpal.",
+     "Like all the posterior forearm muscles."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/anat1-forearm/08.jpg",
+      "lec": "Topographic anatomy of the forearm",
+      "n": 8
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "y1-anat1-practice-all",
   "subject": "anat1",
   "title": "Anatomy practice: all thorax chapters",
@@ -38134,6 +39768,1027 @@ SINA.papers = SINA.papers.concat([
       "src": "files/slides/biochem-calcium/21.jpg",
       "lec": "Calcium-phosphate balance",
       "n": 21
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "biochem-kamal-meet-2026",
+  "subject": "biochem",
+  "title": "Clinical biochemistry revision with Pr. Kamal, Google Meet",
+  "year": "2026-2027",
+  "note": "Questions 12 to 40 of Pr. Kamal's revision document, corrected live by her in red. The few she had not corrected yet are keyed by Sina from the slides, and each one says so.",
+  "keyBy": "part",
+  "links": [
+   {
+    "label": "Download the paper (PDF)",
+    "url": "files/biochem/Cbio-Kamal-Meet-Revision.pdf"
+   }
+  ],
+  "questions": [
+   {
+    "q": "The autoantibodies present in Graves' disease are:",
+    "options": [
+     "Anti-TSH receptor antibodies",
+     "Anti-thyroperoxidase antibodies",
+     "Anti-thyroxine-binding protein antibodies",
+     "Anti-thyroglobulin antibodies",
+     "Anti-thyroid microsome antibodies"
+    ],
+    "answer": 0,
+    "why": "Graves' disease is caused by antibodies that bind and stimulate the TSH receptor, so the gland makes hormone without TSH. Anti-TPO, anti-thyroglobulin and anti-microsome antibodies are the markers of Hashimoto's thyroiditis.",
+    "notes": [
+     "They stimulate the TSH receptor and drive the hyperthyroidism.",
+     "Anti-TPO antibodies point to Hashimoto's thyroiditis.",
+     "Not an autoantibody the lecture links to Graves' disease.",
+     "Anti-thyroglobulin antibodies point to Hashimoto's thyroiditis.",
+     "Anti-microsome antibodies point to Hashimoto's thyroiditis."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/30.jpg",
+      "lec": "Thyroid hormones",
+      "n": 30
+     }
+    ]
+   },
+   {
+    "q": "Insulin:",
+    "options": [
+     "Is a protein with two chains, called A and B",
+     "Is the most abundant of the hypoglycaemic hormones",
+     "Forms proinsulin when it is linked to C-peptide",
+     "Circulates in the blood as proinsulin",
+     "Has a major role in regulating energy substrates"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pr Kamal marked the two chains, A and B, as right. The capture ends before she finished this question, so the other answers are Sina's, from the slides: proinsulin is the B-C-A molecule, insulin linked to C-peptide, cut in the granules before secretion. Insulin regulates glucose, fatty acids and ketone bodies, and it is the only hypoglycaemic hormone. The same options were keyed this way in the online mock.",
+    "notes": [
+     "A chain of 21 amino acids and B chain of 30, joined by disulphide bridges.",
+     "Insulin is the only hypoglycaemic hormone, so it cannot be the most abundant of several.",
+     "Proinsulin is insulin still linked to C-peptide, before the proteinases cut it out.",
+     "Insulin and C-peptide are released separately. Proinsulin stays in the granules.",
+     "It regulates glucose, fatty acids and ketone bodies."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/05.jpg",
+      "lec": "Insulin",
+      "n": 5
+     },
+     {
+      "src": "files/slides/biochem-insulin/07.jpg",
+      "lec": "Insulin",
+      "n": 7
+     }
+    ]
+   },
+   {
+    "q": "Insulin:",
+    "options": [
+     "Is a hormone secreted by the beta cells of the islets of Langerhans",
+     "Is a steroid hormone",
+     "Belongs to the group of hypoglycaemic hormones of the body",
+     "Its secretion depends on changes in the individual's blood glucose",
+     "Is a vital hormone"
+    ],
+    "answers": [
+     0,
+     3,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pr Kamal's key from the session. Insulin is a peptide hormone of the beta cells and the only hypoglycaemic hormone. It is secreted when blood glucose rises, and it is vital: its absence is fatal within a few months.",
+    "notes": [
+     "The beta cells of the islets of Langerhans make it.",
+     "It is a peptide hormone with two chains, not a steroid.",
+     "Marked wrong by Pr Kamal: insulin is the only hypoglycaemic hormone, so there is no group.",
+     "High blood glucose is the main trigger of secretion.",
+     "Without insulin, death follows within a few months."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/03.jpg",
+      "lec": "Insulin",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-insulin/04.jpg",
+      "lec": "Insulin",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "q": "Insulin, once secreted:",
+    "options": [
+     "Stays bound to C-peptide",
+     "Binds to the insulin receptor of pancreatic cells",
+     "Is released in response to hyperglycaemia",
+     "Stimulates transcription of its own gene in the pancreas",
+     "Allows rapid restoration of its reserve in the pancreas"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pr Kamal's key from the session. Insulin and C-peptide leave the beta cell separately. Secreted insulin acts back on the beta cells through their own insulin receptors, which switches on transcription of the insulin gene and rebuilds the stores quickly.",
+    "notes": [
+     "C-peptide is cut out in the granules and released separately.",
+     "The beta cells carry insulin receptors too.",
+     "Rising blood glucose triggers its release.",
+     "That feedback switches on the insulin gene.",
+     "It refills the beta cell stores quickly."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/09.jpg",
+      "lec": "Insulin",
+      "n": 9
+     },
+     {
+      "src": "files/slides/biochem-insulin/06.jpg",
+      "lec": "Insulin",
+      "n": 6
+     }
+    ]
+   },
+   {
+    "q": "In the periphery, insulin:",
+    "options": [
+     "Stimulates the release of glucose from the liver into the blood",
+     "Inhibits glycolysis",
+     "Stimulates lipogenesis",
+     "Stimulates protein anabolism",
+     "Stimulates glycogenesis in the liver and muscle"
+    ],
+    "answers": [
+     2,
+     3,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Not corrected in the captured part of the session, so this key is Sina's, from the slides. Insulin stores fuel and blocks its release: it activates glycogenesis, glycolysis, lipogenesis and protein anabolism, and it inhibits gluconeogenesis, glycogenolysis, lipolysis and the exit of free glucose from the liver.",
+    "notes": [
+     "It inhibits the exit of free glucose from the liver.",
+     "It activates glycolysis in liver and muscle.",
+     "It turns glucose into fatty acids and triglycerides.",
+     "It stimulates protein anabolism and inhibits protein breakdown.",
+     "Glucose is stored as glycogen in liver and muscle."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-insulin/10.jpg",
+      "lec": "Insulin",
+      "n": 10
+     },
+     {
+      "src": "files/slides/biochem-insulin/12.jpg",
+      "lec": "Insulin",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "q": "The organs that synthesise steroid hormones are:",
+    "options": [
+     "The liver",
+     "The adrenal medulla",
+     "The placenta",
+     "The gonads",
+     "The adrenal cortex"
+    ],
+    "answers": [
+     2,
+     3,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Not corrected in the captured part of the session, so this key is Sina's, from the slides. The steroidogenic organs are the adrenal cortex, the gonads and the placenta. The adrenal medulla makes catecholamines, which are not steroids.",
+    "notes": [
+     "The liver only turns androgens into small amounts of oestrogen. It is not a steroidogenic organ.",
+     "The medulla makes catecholamines, not steroids.",
+     "The feto-placental unit takes over oestrogen and progesterone from the 2nd trimester.",
+     "Ovaries and testes make sex steroids.",
+     "Its three zones make aldosterone, cortisol and androgens."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/06.jpg",
+      "lec": "Steroid hormones",
+      "n": 6
+     },
+     {
+      "src": "files/slides/biochem-steroids/14.jpg",
+      "lec": "Steroid hormones",
+      "n": 14
+     }
+    ]
+   },
+   {
+    "q": "The hormones whose concentration rises during a normal pregnancy are:",
+    "options": [
+     "Oestrogens",
+     "Progesterone",
+     "Glucose",
+     "Testosterone",
+     "Aldosterone"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pr Kamal's key from the session. The placenta raises oestrogen and progesterone production, and Pr Kamal also marks testosterone, as in the revision session paper.",
+    "notes": [
+     "The feto-placental unit makes large amounts.",
+     "The placenta takes over its production.",
+     "Glucose is not a hormone.",
+     "Marked right by Pr Kamal.",
+     "Not marked by Pr Kamal."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/38.jpg",
+      "lec": "Steroid hormones",
+      "n": 38
+     },
+     {
+      "src": "files/slides/biochem-steroids/14.jpg",
+      "lec": "Steroid hormones",
+      "n": 14
+     }
+    ]
+   },
+   {
+    "q": "Cortisol:",
+    "options": [
+     "Is produced in the adrenal cortex",
+     "Has an anti-inflammatory action",
+     "Its deficiency can be responsible for an adrenal tumour",
+     "Is required for the formation of pulmonary surfactant in the fetus",
+     "Is broken down in the kidney into cortisone"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pr Kamal's key from the session. Cortisol comes from the zona fasciculata. When it is lacking, as in 21-hydroxylase deficiency, ACTH rises with no brake and the adrenal grows into a tumour. In the fetus it is needed for surfactant and the glycogen function of the liver.",
+    "notes": [
+     "Zona fasciculata of the adrenal cortex.",
+     "It is the body's natural anti-inflammatory hormone.",
+     "Low cortisol lifts the brake on ACTH, which makes the adrenal grow.",
+     "It prepares the fetal lungs.",
+     "Marked wrong by Pr Kamal: cortisol is broken down in the liver."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/27.jpg",
+      "lec": "Steroid hormones",
+      "n": 27
+     },
+     {
+      "src": "files/slides/biochem-steroids/24.jpg",
+      "lec": "Steroid hormones",
+      "n": 24
+     }
+    ]
+   },
+   {
+    "q": "The secretion of these peripheral hormones is stimulated by pituitary hormones as follows:",
+    "options": [
+     "Progesterone is stimulated by LH, luteinising hormone",
+     "Oestradiol is stimulated by FSH, follicle stimulating hormone",
+     "Cortisol is stimulated by CRF, corticotropin-releasing factor",
+     "Aldosterone is stimulated by CRF",
+     "Cortisol is stimulated by ACTH"
+    ],
+    "answers": [
+     0,
+     1,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pr Kamal's key from the session. LH drives progesterone, FSH drives oestradiol and ACTH drives cortisol. CRF is a hypothalamic hormone, not a pituitary one, and aldosterone depends mainly on the renin-angiotensin system.",
+    "notes": [
+     "LH acts on the corpus luteum.",
+     "FSH acts on the granulosa cells of the follicle.",
+     "CRF comes from the hypothalamus and acts on the pituitary, not on the adrenal.",
+     "CRF is hypothalamic, and aldosterone follows the renin-angiotensin system.",
+     "ACTH is the pituitary hormone that drives cortisol."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/51.jpg",
+      "lec": "Steroid hormones",
+      "n": 51
+     }
+    ]
+   },
+   {
+    "q": "In a woman of reproductive age:",
+    "options": [
+     "Oestrogen is the predominant hormone in the second part of the menstrual cycle",
+     "The LH peak is responsible for oestrogen secretion",
+     "Oestrone, E1, is the predominant oestrogen",
+     "Oestrogens are synthesised during the luteal phase",
+     "Oestrogens are synthesised mainly by the ovarian follicles"
+    ],
+    "answers": [
+     3,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pr Kamal marked the luteal phase as right and had the last statement selected when the capture moved on. Sina keys it as right from the slides. Oestradiol, E2, is the oestrogen of the genitally active woman, made by the follicles and by the corpus luteum, while progesterone dominates the second part of the cycle.",
+    "notes": [
+     "Progesterone dominates the second part of the cycle.",
+     "The LH peak triggers ovulation and progesterone secretion.",
+     "Oestradiol, E2, is the main oestrogen before menopause. Oestrone dominates after it.",
+     "The corpus luteum keeps making oestradiol.",
+     "Granulosa cells convert androgens into oestradiol."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/09.jpg",
+      "lec": "Steroid hormones",
+      "n": 9
+     }
+    ]
+   },
+   {
+    "q": "21-hydroxylase deficiency is responsible for:",
+    "options": [
+     "An adrenal tumour",
+     "Virilisation in girls",
+     "Precocious puberty in boys",
+     "Hyperaldosteronism",
+     "Hypercorticism"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pr Kamal's key from the session. Without 21-hydroxylase the adrenal cannot make cortisol or aldosterone. ACTH rises and the precursors pile into androgens, which virilise girls and bring early puberty in boys, while the adrenal grows under ACTH.",
+    "notes": [
+     "ACTH with no brake makes the adrenal grow.",
+     "Excess adrenal androgens.",
+     "Excess adrenal androgens.",
+     "Aldosterone falls, it needs 21-hydroxylase.",
+     "Cortisol falls, it needs 21-hydroxylase."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/28.jpg",
+      "lec": "Steroid hormones",
+      "n": 28
+     },
+     {
+      "src": "files/slides/biochem-steroids/63.jpg",
+      "lec": "Steroid hormones",
+      "n": 63
+     }
+    ]
+   },
+   {
+    "q": "Pituitary LH, luteinising hormone, stimulates in the ovary the secretion of:",
+    "options": [
+     "Cortisol",
+     "Androgens",
+     "Progesterone",
+     "Oestrogens",
+     "Aldosterone"
+    ],
+    "answer": 2,
+    "why": "Pr Kamal's key from the session. In the ovary LH drives the corpus luteum to make progesterone. FSH drives oestrogen secretion.",
+    "notes": [
+     "Made by the adrenal cortex under ACTH.",
+     "Not the answer in Pr Kamal's key.",
+     "The corpus luteum makes it under LH.",
+     "FSH drives oestrogen secretion.",
+     "Made by the adrenal cortex."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-steroids/55.jpg",
+      "lec": "Steroid hormones",
+      "n": 55
+     },
+     {
+      "src": "files/slides/biochem-steroids/09.jpg",
+      "lec": "Steroid hormones",
+      "n": 9
+     }
+    ]
+   },
+   {
+    "q": "The enzymes released into the blood when liver cells lyse are:",
+    "options": [
+     "Aspartate aminotransferase, AST",
+     "Alanine aminotransferase, ALT",
+     "Bilirubin",
+     "Alkaline phosphatases, ALP",
+     "Gamma-glutamyl transferase, GGT"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pr Kamal's key from the session. The cytolysis syndrome is shown by the transaminases, AST and ALT, which leak out of damaged hepatocytes. ALP and GGT belong to cholestasis, and bilirubin is a pigment, not an enzyme.",
+    "notes": [
+     "It leaks out of lysed hepatocytes.",
+     "The more liver-specific of the two transaminases.",
+     "Bilirubin is a pigment, not an enzyme.",
+     "ALP is a cholestasis marker.",
+     "GGT is a cholestasis marker."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/20.jpg",
+      "lec": "Hepatic exploration",
+      "n": 20
+     },
+     {
+      "src": "files/slides/biochem-hepatic/22.jpg",
+      "lec": "Hepatic exploration",
+      "n": 22
+     }
+    ]
+   },
+   {
+    "q": "A blood sample for bilirubin must be protected mainly from one factor, which is:",
+    "options": [
+     "Cold",
+     "Temperature",
+     "Light",
+     "Shaking",
+     "Contact with air"
+    ],
+    "answer": 2,
+    "why": "Not corrected in the captured part of the session, so this key is Sina's, from the slides. Bilirubin is photo-oxidised, so the tube is shielded from light, for example with aluminium foil.",
+    "notes": [
+     "Cold does not destroy bilirubin.",
+     "Temperature is not the key step for bilirubin.",
+     "Light photo-oxidises bilirubin.",
+     "Shaking causes haemolysis but not bilirubin loss.",
+     "Air contact matters for blood gases, not bilirubin."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/36.jpg",
+      "lec": "Hepatic exploration",
+      "n": 36
+     }
+    ]
+   },
+   {
+    "q": "Ammonium, NH4+, circulating in the blood:",
+    "options": [
+     "Is a cellular metabolite",
+     "Comes from carbohydrate metabolism",
+     "Can be toxic to the body",
+     "Enters a cycle of transformations in the liver",
+     "Its concentration falls in hepatic insufficiency"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pr Kamal's key from the session. Ammonium comes from the breakdown of amino acids in most cells. It is toxic, especially to the brain, and the liver turns it into urea through the urea cycle. In hepatic insufficiency it builds up.",
+    "notes": [
+     "Most cells release it.",
+     "It comes from protein and amino acid breakdown.",
+     "It is toxic, especially to the brain.",
+     "The urea cycle turns it into urea.",
+     "It rises in hepatic insufficiency."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/40.jpg",
+      "lec": "Hepatic exploration",
+      "n": 40
+     },
+     {
+      "src": "files/slides/biochem-hepatic/10.jpg",
+      "lec": "Hepatic exploration",
+      "n": 10
+     }
+    ]
+   },
+   {
+    "q": "Cholestasis syndrome is characterised by a rise in the serum of:",
+    "options": [
+     "Glucose",
+     "Total proteins",
+     "Alkaline phosphatases, ALP",
+     "Calcium",
+     "Gamma-glutamyl transferases, GGT"
+    ],
+    "answers": [
+     2,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pr Kamal's key from the session. Blocked bile flow raises ALP, GGT and conjugated bilirubin.",
+    "notes": [
+     "Not a cholestasis marker.",
+     "Not a cholestasis marker.",
+     "A cholestasis marker.",
+     "Not a cholestasis marker.",
+     "A cholestasis marker."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/28.jpg",
+      "lec": "Hepatic exploration",
+      "n": 28
+     },
+     {
+      "src": "files/slides/biochem-hepatic/29.jpg",
+      "lec": "Hepatic exploration",
+      "n": 29
+     }
+    ]
+   },
+   {
+    "q": "Alanine aminotransferase, ALT:",
+    "options": [
+     "Is an indicator of kidney damage in everyday practice",
+     "Is more liver-specific than aspartate aminotransferase, AST",
+     "Its blood concentration can rise after taking medicines",
+     "Its blood concentration is proportional to the degree of cell lysis",
+     "Its blood concentration rises more in chronic hepatitis than in acute hepatitis"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Not corrected in the captured part of the session, so this key is Sina's, from the slides. ALT is the more liver-specific transaminase, while AST also sits in heart and muscle. The rise follows the extent of necrosis. Some drugs, such as contraceptives or antiepileptics, raise both. The rise is significant in acute hepatitis and moderate in chronic hepatitis.",
+    "notes": [
+     "It is a liver marker, not a kidney one.",
+     "AST also sits in heart and muscle.",
+     "Some drugs raise both transaminases.",
+     "The rise follows the extent of necrosis.",
+     "The rise is larger in acute hepatitis."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/20.jpg",
+      "lec": "Hepatic exploration",
+      "n": 20
+     },
+     {
+      "src": "files/slides/biochem-hepatic/21.jpg",
+      "lec": "Hepatic exploration",
+      "n": 21
+     }
+    ]
+   },
+   {
+    "q": "Among the characteristics of bile:",
+    "options": [
+     "Its pH is acidic",
+     "It contains a pigment",
+     "It is made of cholesterol and phospholipids",
+     "It forms micelles with fat molecules",
+     "It neutralises gastric chyme"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pr Kamal had the last four statements selected when the capture moved on. Sina keys them as right from the slides, as in the revision session paper. Bile is alkaline, carries bilirubin, holds cholesterol and phospholipids, forms micelles with fats and neutralises the acid chyme.",
+    "notes": [
+     "Bile is alkaline.",
+     "Bilirubin gives it its colour.",
+     "Along with bile salts and bilirubin.",
+     "Micelles let fats be absorbed.",
+     "Its alkaline pH neutralises the acid chyme."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/15.jpg",
+      "lec": "Hepatic exploration",
+      "n": 15
+     }
+    ]
+   },
+   {
+    "q": "Troponins:",
+    "options": [
+     "Are proteins of the contractile system of muscle cells",
+     "Are made of three subunits",
+     "Their concentration can rise before the first hour after a myocardial infarction",
+     "A rise in their blood concentration can be seen outside acute coronary syndrome",
+     "It is recommended to follow their kinetics in the same patient with different techniques in different laboratories"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pr Kamal's key from the session. Troponins are regulatory proteins of the contractile apparatus, with three subunits, C, I and T. They rise in other heart conditions too. Kinetics must be followed with the same technique, since results differ between assays.",
+    "notes": [
+     "Part of the contractile apparatus.",
+     "C, I and T.",
+     "Not before the first hour in Pr Kamal's key.",
+     "Other heart diseases can raise them.",
+     "Follow them with the same technique, results differ between assays."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/06.jpg",
+      "lec": "Cardiac exploration",
+      "n": 6
+     },
+     {
+      "src": "files/slides/biochem-cardiac/07.jpg",
+      "lec": "Cardiac exploration",
+      "n": 7
+     }
+    ]
+   },
+   {
+    "q": "The markers secreted by cardiac cells in hypervolaemia are:",
+    "options": [
+     "B-type natriuretic peptide, BNP",
+     "The N-terminal fraction of B-type natriuretic peptide, NT-proBNP",
+     "Aspartate aminotransferase, AST",
+     "Ultrasensitive C-reactive protein",
+     "Ultrasensitive troponin"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pr Kamal's key from the session. Stretched ventricular cells cut proBNP into BNP and NT-proBNP when volume rises.",
+    "notes": [
+     "Secreted when the ventricles are stretched.",
+     "Released with BNP from the same precursor.",
+     "A cytolysis enzyme, not a volume marker.",
+     "Made by the liver, a marker of coronary risk.",
+     "A marker of myocardial necrosis."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/09.jpg",
+      "lec": "Cardiac exploration",
+      "n": 9
+     }
+    ]
+   },
+   {
+    "q": "Regarding natriuretic peptides:",
+    "options": [
+     "They are mainly secreted by the kidney",
+     "They rise in heart failure",
+     "The NT-proBNP assay is affected in a patient with renal failure",
+     "There are more constraints on measuring BNP than NT-proBNP",
+     "BNP results are comparable between laboratories"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pr Kamal's key from the session. Natriuretic peptides are cardiac hormones that rise in heart failure. NT-proBNP has analytical interferences in renal failure. BNP is less stable, so its assay has more constraints, and its results differ between laboratories.",
+    "notes": [
+     "Cardiomyocytes secrete them.",
+     "They are the markers of heart failure.",
+     "Renal failure distorts NT-proBNP results.",
+     "BNP is less stable than NT-proBNP.",
+     "BNP results vary between laboratories."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/10.jpg",
+      "lec": "Cardiac exploration",
+      "n": 10
+     }
+    ]
+   },
+   {
+    "q": "C-reactive protein, CRP:",
+    "options": [
+     "Is an acute phase protein of inflammation",
+     "Is produced mainly by the liver",
+     "Is secreted mainly by myocardial cells",
+     "Measuring very low concentrations, ultrasensitive CRP, is a prognostic marker of coronary disease",
+     "A concentration that stays high after an inflammatory reaction has settled is read as cardiovascular risk"
+    ],
+    "answers": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pr Kamal's key from the session. CRP is a liver-made acute phase protein. Ultrasensitive CRP measures very low levels and assesses coronary risk, once any acute inflammation has settled.",
+    "notes": [
+     "It rises quickly in inflammation.",
+     "The liver makes it.",
+     "The liver makes it, not the heart.",
+     "Used to assess coronary risk.",
+     "A lasting low-grade rise is read as cardiovascular risk."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/11.jpg",
+      "lec": "Cardiac exploration",
+      "n": 11
+     },
+     {
+      "src": "files/slides/biochem-cardiac/12.jpg",
+      "lec": "Cardiac exploration",
+      "n": 12
+     }
+    ]
+   },
+   {
+    "q": "The biological parameters that can be disturbed in chronic renal failure are:",
+    "options": [
+     "Thyroid hormones",
+     "Creatinine",
+     "Calcium",
+     "Phosphorus",
+     "Uric acid"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Not corrected in the captured part of the session, so this key is Sina's, from the slides. The failing kidney retains creatinine and uric acid, and calcium and phosphorus are always disturbed through secondary hyperparathyroidism. Thyroid hormones are not among the parameters the lecture lists. Same key as the revision session paper.",
+    "notes": [
+     "Not listed among the parameters chronic renal failure disturbs.",
+     "It builds up as filtration falls.",
+     "Disturbed through secondary hyperparathyroidism.",
+     "Retained, through secondary hyperparathyroidism.",
+     "It rises in renal failure."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/10.jpg",
+      "lec": "Renal exploration",
+      "n": 10
+     }
+    ]
+   },
+   {
+    "q": "Among the roles of the nephron, the regulation of:",
+    "options": [
+     "Water and electrolyte balance",
+     "Acid-base balance",
+     "Calcium-phosphate balance",
+     "Red blood cell synthesis",
+     "Blood lipid levels"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pr Kamal's key from the session. The kidney keeps water, electrolytes, acid-base and calcium-phosphate balance, and its erythropoietin drives red cell production. It does not regulate blood lipids.",
+    "notes": [
+     "Through reabsorption and excretion.",
+     "By handling H+ and bicarbonate.",
+     "Through calcitriol and phosphate handling.",
+     "Through erythropoietin.",
+     "Not a kidney role."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/04.jpg",
+      "lec": "Renal exploration",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "q": "In chronic renal failure, the disorders that can appear in the blood are:",
+    "options": [
+     "Drug toxicity",
+     "Acid-base disorder",
+     "Calcium-phosphate disorder",
+     "Water and electrolyte disorder",
+     "No effect on the concentration of biological parameters"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pr Kamal's key from the session. A failing kidney clears drugs badly and loses control of acid-base, calcium-phosphate and water-electrolyte balance.",
+    "notes": [
+     "Drugs cleared by the kidney accumulate.",
+     "The kidney no longer handles acid properly.",
+     "Through secondary hyperparathyroidism.",
+     "Water and electrolytes are no longer regulated.",
+     "Many parameters change in renal failure."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/10.jpg",
+      "lec": "Renal exploration",
+      "n": 10
+     },
+     {
+      "src": "files/slides/biochem-renal/24.jpg",
+      "lec": "Renal exploration",
+      "n": 24
+     }
+    ]
+   },
+   {
+    "q": "Creatinine:",
+    "options": [
+     "Is a metabolic waste eliminated by the kidney",
+     "Varies with the subject's muscle mass",
+     "Reflects the glomerular filtration rate",
+     "Does not vary with age",
+     "Does not vary with sex"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pr Kamal's key from the session. Creatinine comes from muscle creatine, so it depends on muscle mass, age and sex, and its blood level reflects glomerular filtration.",
+    "notes": [
+     "Filtered by the glomerulus.",
+     "More muscle, more creatinine.",
+     "It rises as filtration falls.",
+     "It varies with age.",
+     "It is higher in men."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/05.jpg",
+      "lec": "Renal exploration",
+      "n": 5
+     }
+    ]
+   },
+   {
+    "q": "Creatinine clearance:",
+    "options": [
+     "Is the volume of plasma half cleared of creatinine per unit of time",
+     "Estimates glomerular filtration",
+     "Depends on the individual's height",
+     "Depends on the individual's weight",
+     "Allows the degree of chronic renal failure to be assessed"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pr Kamal's key from the session. Clearance is the volume of plasma totally cleared of creatinine per unit of time. It estimates GFR, is adjusted to body size and stages chronic renal failure.",
+    "notes": [
+     "Totally cleared, not half cleared.",
+     "It is the usual estimate of GFR.",
+     "Body surface area adjusts it.",
+     "Formulas use weight.",
+     "It stages chronic renal failure."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/17.jpg",
+      "lec": "Renal exploration",
+      "n": 17
+     },
+     {
+      "src": "files/slides/biochem-renal/18.jpg",
+      "lec": "Renal exploration",
+      "n": 18
+     }
+    ]
+   },
+   {
+    "q": "Uric acid:",
+    "options": [
+     "Is a final catabolite of purine bases",
+     "Its reference value in blood varies with diet",
+     "Its reference value in blood varies with age",
+     "Its reference value in blood is the same in men and women",
+     "Its serum concentration rises in renal failure"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pr Kamal's key from the session. Uric acid is the end product of purine breakdown. Its level depends on diet, age and sex, and it rises when the kidney fails to excrete it.",
+    "notes": [
+     "End product of purine breakdown.",
+     "A purine-rich diet raises it.",
+     "It changes with age.",
+     "It is higher in men than in women.",
+     "The failing kidney excretes less."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/08.jpg",
+      "lec": "Renal exploration",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "q": "Microalbuminuria:",
+    "options": [
+     "Corresponds to measuring albumin at low concentration in the urine",
+     "Corresponds to 24-hour proteinuria",
+     "Its rise shows glomerular kidney damage",
+     "Its rise in a diabetic is a marker of early kidney damage",
+     "Can be detected with reactive strips"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pr Kamal's key from the session. Microalbuminuria is albumin in the urine at levels too low for standard tests. It signals early glomerular damage, and in diabetics it is the early marker of nephropathy.",
+    "notes": [
+     "Albumin below the level of frank proteinuria.",
+     "24-hour proteinuria is a different, total protein test.",
+     "Albumin leaks through a damaged glomerulus.",
+     "The early marker of diabetic nephropathy.",
+     "Strips are not sensitive enough for it."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/14.jpg",
+      "lec": "Renal exploration",
+      "n": 14
+     },
+     {
+      "src": "files/slides/biochem-renal/13.jpg",
+      "lec": "Renal exploration",
+      "n": 13
      }
     ]
    }

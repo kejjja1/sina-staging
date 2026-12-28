@@ -2,3 +2,4 @@ node_modules/
 build/audit.sqlite
 .cache/
 scripts/sitecheck/out/
+scripts/out/

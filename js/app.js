@@ -2404,8 +2404,9 @@
     /* numbers (pH values, percentages, sizes) are shown smallest to largest, never shuffled (NBME and MCC item-writing rules) */
     var num = q.options.map(numVal);
     var unit = function (o) { return String(o).replace(/[\d.,\s<>≤≥~≈–-]|to/g, ""); }, u0 = unit(q.options[0]);
-    if (n >= 3 && num.every(function (v) { return v !== null; }) && q.options.every(function (o) { return unit(o) === u0; })) perm.sort(function (a, b) { return num[a] - num[b]; });
-    else for (var t = 0; t < 4; t++) { perm = shuffle(perm); if (perm.some(function (v, j) { return v !== j; })) break; }
+    var sorted = false;
+    try { if (n >= 3 && num.every(function (v) { return v !== null; }) && q.options.every(function (o) { return unit(o) === u0; })) { perm.sort(function (a, b) { return num[a] - num[b]; }); sorted = true; } } catch (e) { sorted = false; }
+    if (!sorted) for (var t = 0; t < 4; t++) { perm = shuffle(perm); if (perm.some(function (v, j) { return v !== j; })) break; }
     var c = {}; for (k in q) c[k] = q[k];
     var ans = q.answers || [q.answer];
     c.options = perm.map(function (j) { return q.options[j]; });
@@ -2415,6 +2416,14 @@
     var na = ans.map(function (a) { return perm.indexOf(a); }).sort(function (a, b) { return a - b; });
     if (q.answers) c.answers = na; else c.answer = na[0];
     c._k = q._k || qKey(q);
+    /* second check: the reordered copy must keep every right answer and every note on its own option text.
+       If anything does not match, the question is shown in its original order instead (always correct). */
+    try {
+      var keyOf = function (x) { return (x.answers || [x.answer]).map(function (a) { return x.options[a]; }).sort().join("\u0001"); };
+      var okKey = keyOf(c) === keyOf(q) && c.options.length === n && na.every(function (a) { return a >= 0; });
+      var okNotes = !q.notes || c.notes.every(function (t, j) { return t === q.notes[q.options.indexOf(c.options[j])] || q.options.indexOf(c.options[j]) !== q.options.lastIndexOf(c.options[j]); });
+      if (!okKey || !okNotes) return q;
+    } catch (e) { return q; }
     return c;
   }
   function slideHL(q, s) { var m = q && S.hl && S.hl[q._k || qKey(q)]; return (m && m[s.src]) || []; }

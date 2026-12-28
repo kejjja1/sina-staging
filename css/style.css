@@ -3099,3 +3099,10 @@ select.tour-open option { padding: .3rem .5rem; }
 .qt-opt { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .8rem; }
 .qt-opt .btn { flex: none; }
 .qt-opt .meta { flex: 1 1 14rem; min-width: 0; }
+@media (min-width: 40.01rem) and (max-width: 64rem) {
+  .bar { position: relative; }
+  .search { display: none; }
+  .search-toggle { display: inline-grid; }
+  body.search-open .search { display: block; position: absolute; left: 4rem; right: 4rem; top: 50%; transform: translateY(-50%); margin: 0; z-index: 70; }
+  body.search-open .search input { box-shadow: 0 6px 24px rgba(0,0,0,0.18); }
+}

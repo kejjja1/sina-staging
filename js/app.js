@@ -5523,7 +5523,7 @@
     };
     function seg(k, opts, cur) { return '<div class="pq-seg" role="group" data-k="' + k + '">' + opts.map(function (o) { return '<button type="button" data-v="' + o[0] + '" aria-pressed="' + (String(o[0]) === String(cur)) + '">' + o[1] + "</button>"; }).join("") + "</div>"; }
     var bq = mockQuota(cfg.blocks.map(function (i) { return B.blocks[i]; }).filter(Boolean), cfg.n);
-    var html = head + '<div class="mk-head"><h1>Mock exams</h1><button type="button" class="pq-link" id="mk-how">How it works</button></div>' +
+    var html = head + '<h1>Mock exams</h1><button type="button" class="pq-link tour-again" id="mk-how">How it works</button>' +
       '<label class="mk-sub"><span class="cb-l">Subject</span><select id="mk-sub">' + subs.map(function (x) { return '<option value="' + x.id + '"' + (x === sb ? " selected" : "") + ">" + esc(x.name || x.id) + "</option>"; }).join("") + "</select></label>" +
       '<section class="cb-box mk-bp"><h2>The real paper</h2><p>' + (B.known ? "This is how the repartition of questions is made per subject as of Dec 28 2026." : "There is no official repartition for this subject yet. The blocks share the questions evenly.") + '</p><p class="meta">' + B.n + ' questions split into the following:</p><div class="mk-bar">' +
       B.blocks.map(function (b, i) { var tw = B.blocks.reduce(function (a, x) { return a + x.w; }, 0) || 1; return '<span class="mk-seg" style="flex:' + quota[i] + '"><span class="mk-num"><b>' + quota[i] + "</b><small>" + Math.round(b.w / tw * 100) + "%</small></span>" + esc(b.name) + "</span>"; }).join("") + "</div>" +
@@ -5612,6 +5612,8 @@
     var h = location.hash || "#/", t = TOURS.filter(function (x) { return x.when(h); })[0];
     if (!t || document.querySelector(".welcome:not([hidden]), #welcome:not([hidden])") || document.querySelector(".coach")) return;
     var at = t.anchor ? document.querySelector(t.anchor[0]) : document.querySelector("main h1, #app h1, .wrap h1");
+    /* a title that shares its row with buttons: the link goes under the whole row */
+    if (!t.anchor && at && at.parentNode && /flex|grid/.test(getComputedStyle(at.parentNode).display) && !at.parentNode.matches("#app, main, .wrap")) at = at.parentNode;
     if (at && !document.querySelector(".tour-again")) {
       var b = document.createElement("button"); b.type = "button"; b.className = "pq-link tour-again"; b.textContent = "How it works";
       b.onclick = function () { coach(t.key, t.steps, true); };

@@ -3050,7 +3050,7 @@ body:has(.cb-go-bar:not([hidden])) .to-top { bottom: calc(1.2rem + 5rem); }
 
 /* ---------- Mock exams (#/mocks) ---------- */
 .mk-head { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
-.mk-sub { display: flex; align-items: center; gap: .7rem; margin: .4rem 0 1.1rem; }
+.mk-sub { display: flex; flex-direction: column; align-items: flex-start; gap: .4rem; margin: .4rem 0 1.1rem; }   /* label on top, control under it */
 .mk-sub select { font: inherit; padding: .45rem .8rem; border: 1px solid var(--line-strong); border-radius: 10px; background: var(--bg); color: var(--ink); min-width: 12rem; }
 .mk-bp h2, .mk-card h2, .mk-build h2, .mk-res h2 { font-size: var(--fs-l); margin: 0 0 .3rem; }
 .mk-bar { display: flex; gap: 4px; margin: .7rem 0 .3rem; }
@@ -3141,7 +3141,7 @@ select.tour-open option { padding: .3rem .5rem; }
 .xg.mk::after { content: ""; position: absolute; top: -4px; right: -4px; width: .6rem; height: .6rem; border-radius: 50%; background: var(--good); border: 2px solid var(--bg); }
 .rev-item .qhead .xr-rep { float: right; margin-top: -.3rem; }
 /* ---------- mock exams: EvalBox-style screen (all questions on one page, like the exam platform) ---------- */
-.mk-lay { flex-wrap: wrap; align-items: center; }
+.mk-lay .meta { margin: 0; }
 .mk-lay .pq-seg { min-width: 15rem; }
 .evb { --evb-bar: #6b737d; --evb-num: #8b9097; --evb-blue: #1188b8; --evb-ink: #1f2328; --evb-muted: #66808a; color: var(--evb-ink); background: #fff; border-radius: 4px; font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; color-scheme: light; }
 .evb-top { position: sticky; top: var(--hdr, 60px); z-index: 6; background: var(--evb-bar); color: #fff; padding: .7rem .8rem .8rem; border-radius: 4px 4px 0 0; box-shadow: 0 6px 10px -6px rgba(0,0,0,.35); transition: top 0.45s cubic-bezier(.65,0,.2,1); }
@@ -3150,7 +3150,7 @@ select.tour-open option { padding: .3rem .5rem; }
 .evb-who { display: flex; flex-direction: column; flex: 1; min-width: 9rem; }
 .evb-name { font-weight: 700; font-style: italic; font-size: 1.05rem; }
 .evb-save { font-size: .8rem; opacity: .85; }
-.evb-time { font-family: Arial, Helvetica, sans-serif; font-weight: 700; font-size: 1.35rem; font-variant-numeric: tabular-nums; letter-spacing: .01em; color: #fff; }
+.evb-top .evb-time#xt { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-weight: 700; font-size: 1.3rem; letter-spacing: -.01em; color: #fff; }   /* the exam platform's timer: plain bold Helvetica, white */
 .evb-cnt { font-size: .95rem; white-space: nowrap; }
 .evb-cnt b { font-weight: 700; }
 .evb-cnt b.zero { color: #ff6b6b; }

@@ -29574,7 +29574,45 @@ SINA.lectures["fa-case-dyspnea"] = {
     }
    ],
    "followUps": {}
+  },
+ {
+  "q": "Which finding points to diabetic ketoacidosis rather than asthma or pulmonary oedema in a dyspneic patient?",
+  "options": [
+   "Low PaCO2.",
+   "Deep breathing, clear chest, SpO2 99% on room air.",
+   "Respiratory rate > 30/min.",
+   "Heart rate > 120/min."
+  ],
+  "answers": [
+   1
+  ],
+  "multi": true,
+  "hint": "1 or more correct answers",
+  "why": "In the lecture's case, deep rapid Kussmaul breathing with a clear chest and a normal SpO2 is respiratory compensation of a metabolic acidosis. Asthma would wheeze and pulmonary oedema would crackle, with a falling SpO2.",
+  "notes": [
+   "A low PaCO2 is seen with any fast breathing, asthma included.",
+   "Kussmaul breathing with normal lungs.",
+   "Fast breathing is seen in all three.",
+   "A fast heart rate is seen in all three."
+  ],
+  "slides": [
+   {
+    "src": "files/slides/fa-case-dyspnea/29.jpg",
+    "lec": "Case studies: acute dyspnea",
+    "n": 29
+   },
+   {
+    "src": "files/slides/fa-case-dyspnea/61.jpg",
+    "lec": "Case studies: acute dyspnea",
+    "n": 61
+   }
+  ],
+  "origin": {
+   "paper": "fa-vital-mock-dec29-2026",
+   "kind": "mock",
+   "label": "Mock exam Dec 2026"
   }
+ }
  ],
  "cards": [
   {

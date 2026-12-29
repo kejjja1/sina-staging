@@ -3,7 +3,7 @@
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
   { date: "29 December 2026", items: [
-    { t: "Added: today's Vital Functions and First Aid mock to past papers, as a quiz with its PDF. Many of its questions came up in earlier papers too, so the repeated questions quiz for First Aid grew from 13 to 27.", link: { text: "Past papers", href: "#/papers" } }
+    { t: "New mock added for Vital Functions and First Aid.", link: { text: "New mock", href: "#/paper/fa-vital-mock-dec29-2026" } }
   ] },
   { date: "28 December 2026", items: [
     { t: "Added Mock exams: Full 50 question papers split like the real exams for each subject. Pick between Likely, Clinical, My weak spots or make your own.", link: { text: "Mock exams", href: "#/mocks" } },

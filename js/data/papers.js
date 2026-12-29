@@ -48537,6 +48537,819 @@ SINA.papers = SINA.papers.concat([
 ]);
 SINA.papers = SINA.papers.concat([
  {
+  "id": "fa-vital-mock-dec29-2026",
+  "subject": "firstaid",
+  "title": "Vital functions and first aid mock exam, Dec 29, 2026",
+  "year": "2026",
+  "part": "Whole course (mixed)",
+  "note": "The 25 questions of the online mock. It came without an answer key, so Sina keyed it from the lectures.",
+  "keyBy": "sina",
+  "links": [
+   {
+    "label": "Download the paper (PDF)",
+    "url": "files/firstaid/VitalFunctions-FirstAid-Mock-Dec-29-2026.pdf"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Determine which conditions lead to prerenal AKI:",
+    "options": [
+     "Pleural effusion.",
+     "Intratubular obstruction.",
+     "Renal artery occlusion.",
+     "Hypovolemia."
+    ],
+    "answers": [
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Prerenal AKI is kidney hypoperfusion from a fall in actual blood volume, as in hypovolaemia, or in effective arterial blood volume, as in heart failure. The lecture's figure puts renal artery occlusion apart from prerenal azotaemia and lists renal artery thrombosis, embolism and stenosis among the large vessel causes of intrinsic AKI. Earlier mock keys ticked renal artery occlusion as prerenal, so expect it to be marked that way. The answer here follows the lecture's slides.",
+    "notes": [
+     "A pleural effusion does not cut kidney perfusion and is not among the lecture's causes of AKI.",
+     "Obstruction inside the tubules, as by uric acid crystals, is intrinsic AKI.",
+     "The lecture classes it with the large vessel causes of intrinsic AKI. Earlier mock keys counted it as prerenal.",
+     "A fall in blood volume lowers kidney perfusion with intact tissue."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/fa-renal/31.jpg",
+      "lec": "Acute kidney injury",
+      "n": 31
+     },
+     {
+      "src": "files/slides/fa-renal/32.jpg",
+      "lec": "Acute kidney injury",
+      "n": 32
+     }
+    ]
+   },
+   {
+    "q": "Postrenal AKI occurs from obstruction of:",
+    "options": [
+     "Right and left ureters.",
+     "One ureter in a patient with normal kidneys.",
+     "Renal tubules.",
+     "One ureter in a patient with solitary functioning kidney."
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Postrenal AKI comes from obstruction of the ureters, bladder outlet or urethra. Ureteric obstruction must be bilateral, or unilateral in a patient with a solitary functioning kidney or CKD. With two healthy kidneys the other one keeps up filtration.",
+    "notes": [
+     "Both ureters blocked stops all urine flow.",
+     "With two healthy kidneys the other one keeps up filtration.",
+     "Obstruction inside the tubules is intrinsic AKI.",
+     "With a single working kidney, one blocked ureter is enough."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/fa-renal/38.jpg",
+      "lec": "Acute kidney injury",
+      "n": 38
+     },
+     {
+      "src": "files/slides/fa-renal/52.jpg",
+      "lec": "Renal function: acute kidney injury",
+      "n": 52
+     }
+    ]
+   },
+   {
+    "q": "AKI prevention includes limited use of the following:",
+    "options": [
+     "Chemotherapeutic agents.",
+     "Nonsteroidal anti-inflammatory drugs, NSAIDs.",
+     "Paracetamol.",
+     "Anticoagulants."
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In patients at high risk, avoid or limit nephrotoxic agents: radiocontrast agents, aminoglycosides and other nephrotoxic antibiotics, chemotherapeutic agents, NSAIDs and amphotericin B.",
+    "notes": [
+     "On the lecture's list of nephrotoxic agents.",
+     "On the lecture's list of nephrotoxic agents.",
+     "Paracetamol is not on the lecture's list of nephrotoxic agents.",
+     "Anticoagulants are not on the lecture's list of nephrotoxic agents."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/fa-renal/57.jpg",
+      "lec": "Acute kidney injury",
+      "n": 56
+     }
+    ]
+   },
+   {
+    "q": "Physical signs of AKI include:",
+    "options": [
+     "Purpura.",
+     "Bruises.",
+     "Reduced urine output.",
+     "Confusion."
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "AKI can show signs of hypervolaemia, with oedema, weight gain and reduced urine output, and also confusion or altered mental status, fever, uraemic encephalopathy, livedo reticularis or a rash.",
+    "notes": [
+     "Purpura is not among the lecture's signs of AKI. It points to a bleeding or platelet disorder.",
+     "Bruises are not among the lecture's signs of AKI.",
+     "Part of the hypervolaemic picture.",
+     "Altered mental status is on the lecture's list."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/fa-renal/47.jpg",
+      "lec": "Acute kidney injury",
+      "n": 46
+     },
+     {
+      "src": "files/slides/fa-renal/48.jpg",
+      "lec": "Acute kidney injury",
+      "n": 47
+     }
+    ]
+   },
+   {
+    "q": "The true tests of liver function are:",
+    "options": [
+     "Serum albumin.",
+     "AST.",
+     "Prothrombin time, PT.",
+     "ALT."
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Albumin and prothrombin time measure what the liver makes, so they are the true tests of its function. AST and ALT are enzymes released by damaged liver cells. They show injury, not how well the liver works.",
+    "notes": [
+     "The liver makes albumin.",
+     "AST marks liver cell injury, not function.",
+     "Clotting factors come from the liver.",
+     "ALT marks liver cell injury, not function."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/fa-digestive/21.jpg",
+      "lec": "Digestive and nutrition function",
+      "n": 21
+     },
+     {
+      "src": "files/slides/fa-digestive/20.jpg",
+      "lec": "Digestive and nutrition",
+      "n": 20
+     }
+    ]
+   },
+   {
+    "q": "Acute liver failure is characterized by:",
+    "options": [
+     "Hypotension.",
+     "Encephalopathy.",
+     "Jaundice.",
+     "Chronic fibrosis."
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The lecture's case shows the defining features: jaundice from failed bilirubin handling, encephalopathy from hyperammonaemia and cerebral oedema, and GI bleeding from the loss of clotting factors.",
+    "notes": [
+     "Not part of the picture the lecture gives for acute liver failure.",
+     "From hyperammonaemia and cerebral oedema.",
+     "From failed bilirubin handling.",
+     "Fibrosis defines cirrhosis. Acute liver failure develops within days."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/fa-digestive/03.jpg",
+      "lec": "Digestive and nutrition",
+      "n": 3
+     },
+     {
+      "src": "files/slides/fa-digestive/21.jpg",
+      "lec": "Digestive and nutrition",
+      "n": 21
+     }
+    ]
+   },
+   {
+    "q": "Which finding points to diabetic ketoacidosis rather than asthma or pulmonary oedema in a dyspneic patient?",
+    "options": [
+     "Low PaCO2.",
+     "Deep breathing, clear chest, SpO2 99% on room air.",
+     "Respiratory rate > 30/min.",
+     "Heart rate > 120/min."
+    ],
+    "answers": [
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In the lecture's case, deep rapid Kussmaul breathing with a clear chest and a normal SpO2 is respiratory compensation of a metabolic acidosis. Asthma would wheeze and pulmonary oedema would crackle, with a falling SpO2.",
+    "notes": [
+     "A low PaCO2 is seen with any fast breathing, asthma included.",
+     "Kussmaul breathing with normal lungs.",
+     "Fast breathing is seen in all three.",
+     "A fast heart rate is seen in all three."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/fa-case-dyspnea/29.jpg",
+      "lec": "Case studies: acute dyspnea",
+      "n": 29
+     },
+     {
+      "src": "files/slides/fa-case-dyspnea/61.jpg",
+      "lec": "Case studies: acute dyspnea",
+      "n": 61
+     }
+    ]
+   },
+   {
+    "q": "Which statements about biliary acute pancreatitis management are correct?",
+    "options": [
+     "Acute pancreatitis results from inactivation of pancreatic enzymes.",
+     "Lipase is normal in acute pancreatitis.",
+     "Biliary obstruction may require ERCP, endoscopic retrograde cholangiopancreatography.",
+     "A gallstone passing through the ampulla of Vater can obstruct the pancreatic duct."
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Acute pancreatitis comes from activation of pancreatic enzymes within the gland. In biliary pancreatitis a stone passing the ampulla of Vater blocks the pancreatic duct. Lipase rises, and ERCP clears a biliary obstruction.",
+    "notes": [
+     "The enzymes are activated inside the gland, not inactivated.",
+     "Lipase rises and helps make the diagnosis.",
+     "ERCP clears the blocked duct.",
+     "The stone at the ampulla blocks the pancreatic duct."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/fa-digestive/43.jpg",
+      "lec": "Digestive and nutrition",
+      "n": 43
+     },
+     {
+      "src": "files/slides/fa-digestive/47.jpg",
+      "lec": "Digestive and nutrition",
+      "n": 47
+     }
+    ]
+   },
+   {
+    "q": "Which statements about aldosterone are correct?",
+    "options": [
+     "Aldosterone is the main hormone responsible for gluconeogenesis.",
+     "Aldosterone levels change in response to volume status and sodium intake.",
+     "Aldosterone is produced by the adrenal medulla.",
+     "Aldosterone maintains sodium and potassium concentrations."
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Aldosterone comes from the adrenal cortex. It follows volume status and sodium intake and keeps sodium and potassium in balance. Cortisol, not aldosterone, drives gluconeogenesis.",
+    "notes": [
+     "That is cortisol.",
+     "It responds to volume and sodium.",
+     "It comes from the adrenal cortex. The medulla makes catecholamines.",
+     "It holds sodium and lets potassium go."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/fa-endocrine/11.jpg",
+      "lec": "Endocrine function: endocrine crises",
+      "n": 11
+     },
+     {
+      "src": "files/slides/fa-endocrine/18.jpg",
+      "lec": "Endocrine function: endocrine crises",
+      "n": 18
+     }
+    ]
+   },
+   {
+    "q": "Adrenal crisis can be defined as:",
+    "options": [
+     "Acute development of severe adrenal insufficiency.",
+     "Slowly progressive adrenal insufficiency without deterioration.",
+     "Rapid deterioration from baseline chronic adrenal insufficiency due to a stressor.",
+     "Hyperdynamic metabolism caused by excess thyroid hormones."
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Adrenal crisis is the acute onset of severe adrenal insufficiency, or a rapid worsening of chronic adrenal insufficiency set off by a stressor.",
+    "notes": [
+     "The acute form.",
+     "A crisis means an acute deterioration.",
+     "A stressor on top of chronic insufficiency.",
+     "That describes thyroid storm."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/fa-endocrine/17.jpg",
+      "lec": "Endocrine function: endocrine crises",
+      "n": 17
+     },
+     {
+      "src": "files/slides/fa-endocrine/21.jpg",
+      "lec": "Endocrine function: endocrine crises",
+      "n": 21
+     }
+    ]
+   },
+   {
+    "q": "What are etiologies of acute adrenal insufficiency?",
+    "options": [
+     "Graves' disease.",
+     "Drugs.",
+     "Asthma exacerbation.",
+     "Systemic infection."
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The lecture's causes of acute adrenal insufficiency: drugs such as steroids, etomidate and ketoconazole, systemic infection or sepsis, adrenal or pituitary haemorrhage, Sheehan syndrome, trauma, hepatic failure and pancreatitis.",
+    "notes": [
+     "Graves' disease causes thyrotoxicosis.",
+     "Steroids, etomidate and ketoconazole are named.",
+     "Not a listed cause of adrenal insufficiency.",
+     "Infection or sepsis is on the list."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/fa-endocrine/21.jpg",
+      "lec": "Endocrine function: endocrine crises",
+      "n": 21
+     }
+    ]
+   },
+   {
+    "q": "Which clinical findings should raise concern for adrenal crisis in shock?",
+    "options": [
+     "Severe hypertension with reflex bradycardia.",
+     "Lack of reflex tachycardia in a hypotensive patient.",
+     "Jaundice.",
+     "Persistent or refractory hypotension despite fluids and vasopressors."
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Think of adrenal crisis in shock that does not respond to fluids and vasopressors, and in a hypotensive patient without the expected reflex tachycardia.",
+    "notes": [
+     "Adrenal crisis gives hypotension, not hypertension.",
+     "A missing reflex tachycardia is a warning sign.",
+     "Not a sign of adrenal crisis.",
+     "Shock that resists fluids and pressors."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/fa-endocrine/22.jpg",
+      "lec": "Endocrine function: endocrine crises",
+      "n": 22
+     },
+     {
+      "src": "files/slides/fa-endocrine/23.jpg",
+      "lec": "Endocrine function: endocrine crises",
+      "n": 23
+     }
+    ]
+   },
+   {
+    "q": "Which lab abnormalities are listed in adrenal crisis evaluation?",
+    "options": [
+     "Hyperkalemia",
+     "Hypernatremia.",
+     "Hyponatremia.",
+     "Hypercalcemia."
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Adrenal crisis labs: hyponatraemia from aldosterone deficiency, worsened by more ADH when cortisol is lacking, hyperkalaemia from the lack of aldosterone, and hypoglycaemia from the lack of cortisol.",
+    "notes": [
+     "From the lack of aldosterone.",
+     "Sodium falls, it does not rise.",
+     "Aldosterone deficiency and extra ADH lower sodium.",
+     "Calcium is not among the listed abnormalities."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/fa-endocrine/24.jpg",
+      "lec": "Endocrine function: endocrine crises",
+      "n": 24
+     },
+     {
+      "src": "files/slides/fa-endocrine/21.jpg",
+      "lec": "Endocrine function: endocrine crises",
+      "n": 21
+     }
+    ]
+   },
+   {
+    "q": "Which are key first-hour management actions in suspected adrenal crisis?",
+    "options": [
+     "Give a normal saline bolus for hypotension.",
+     "Give hydrocortisone.",
+     "Restrict fluids until cortisol results return.",
+     "Aggressive cooling."
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Critical management of adrenal crisis: ABCs, a normal saline bolus for hypotension, rule out sepsis, vasopressors as needed, send serum cortisol and ACTH, and give hydrocortisone to replace the missing cortisol.",
+    "notes": [
+     "Fluids treat the hypotension.",
+     "It replaces the missing cortisol.",
+     "Hypotension needs fluid now. Samples are sent but results never delay treatment.",
+     "Aggressive cooling belongs to thyroid storm."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/fa-endocrine/25.jpg",
+      "lec": "Endocrine function: endocrine crises",
+      "n": 25
+     }
+    ]
+   },
+   {
+    "q": "Which are actions of insulin?",
+    "options": [
+     "Increases efficient glucose entry into cells.",
+     "Increases glycogenolysis.",
+     "Inhibits gluconeogenesis.",
+     "Increases ketone formation."
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Insulin lowers blood glucose. It increases glucose entry into cells and glycogen production, and inhibits glycogenolysis and gluconeogenesis. It also inhibits lipolysis and fatty acid oxidation, which decreases keto acid formation.",
+    "notes": [
+     "Glucose enters the cells.",
+     "Insulin inhibits glycogenolysis. Glucagon increases it.",
+     "Insulin stops the liver making glucose.",
+     "Insulin decreases keto acid formation. Its lack causes ketosis."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/fa-endocrine/28.jpg",
+      "lec": "Endocrine function: endocrine crises",
+      "n": 28
+     },
+     {
+      "src": "files/slides/fa-endocrine/30.jpg",
+      "lec": "Endocrine function: endocrine crises",
+      "n": 30
+     }
+    ]
+   },
+   {
+    "q": "Which statements correctly describe DKA pathophysiology?",
+    "options": [
+     "DKA features hypoketonemia and metabolic alkalosis.",
+     "Fatty acids are used to produce ketones.",
+     "Hyperglycemia causes osmotic diuresis and dehydration.",
+     "Insulin excess is the primary trigger of DKA."
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In DKA a lack of insulin frees fatty acids that the liver turns into ketones, giving hyperketonaemia and metabolic acidosis. High glucose spills into the urine and drags water with it, causing dehydration.",
+    "notes": [
+     "DKA gives hyperketonaemia and metabolic acidosis.",
+     "The liver turns fatty acids into ketones.",
+     "Glucose in the urine pulls water out.",
+     "The trigger is a lack of insulin."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/fa-endocrine/31.jpg",
+      "lec": "Endocrine function: endocrine crises",
+      "n": 31
+     }
+    ]
+   },
+   {
+    "q": "Immediate management steps in anaphylaxis include:",
+    "options": [
+     "Intramuscular adrenaline in the thigh without delay.",
+     "Supine position with legs elevated.",
+     "Start norepinephrine immediately.",
+     "Delay treatment until skin testing confirms the allergen."
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Give intramuscular adrenaline in the thigh straight away and lay the patient flat with the legs raised. Testing for the allergen comes much later.",
+    "notes": [
+     "The first drug, given at once.",
+     "It helps the blood pressure.",
+     "Adrenaline comes first, not norepinephrine.",
+     "Treatment never waits for tests."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/fa-immune/35.jpg",
+      "lec": "Immune function",
+      "n": 35
+     }
+    ]
+   },
+   {
+    "q": "Tumor immune escape mechanisms include:",
+    "options": [
+     "Altered expression of MHC class I, escaping CD8+ recognition.",
+     "Inhibition of immunosuppressive cytokine secretion.",
+     "Increased antigen presentation to boost T-cell activation.",
+     "Recruitment of regulatory T cells or M2 macrophages."
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Tumours escape by hiding from CD8 T cells through less MHC class I, by secreting immunosuppressive cytokines, and by recruiting regulatory T cells and M2 macrophages.",
+    "notes": [
+     "Less MHC class I hides the tumour from CD8 T cells.",
+     "Tumours secrete these cytokines, they do not stop them.",
+     "That would help the immune system, not the tumour.",
+     "Both damp the immune response."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/fa-immune/39.jpg",
+      "lec": "Immune function",
+      "n": 39
+     },
+     {
+      "src": "files/slides/fa-immune/38.jpg",
+      "lec": "Immune function",
+      "n": 38
+     }
+    ]
+   },
+   {
+    "q": "Autoimmune diseases involve:",
+    "options": [
+     "Acute infection.",
+     "Production of autoantibodies.",
+     "Failure of tissues to express any antigens.",
+     "Activation of self-reactive T lymphocytes."
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Autoimmune disease is an immune attack on the body's own antigens, by autoantibodies and self-reactive T lymphocytes.",
+    "notes": [
+     "Infection can trigger it, but it is not what defines it.",
+     "Antibodies against self.",
+     "The attack targets self antigens that are present.",
+     "T cells that react against self."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/fa-immune/36.jpg",
+      "lec": "Immune function",
+      "n": 36
+     },
+     {
+      "src": "files/slides/fa-immune/37.jpg",
+      "lec": "Immune function",
+      "n": 37
+     }
+    ]
+   },
+   {
+    "q": "Primary survey (ABCDE):",
+    "options": [
+     "\"D\" assesses neurologic status.",
+     "\"A\" includes cervical spine stabilization.",
+     "\"E\" stands for early evacuation.",
+     "Exposure is limited to the injured area to prevent hypothermia."
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "ABCDE: airway with cervical spine stabilisation, breathing, circulation with control of external haemorrhage, disability, the neurological status, and exposure: undress the victim completely while preventing hypothermia.",
+    "notes": [
+     "D is disability, the neurological status.",
+     "Airway goes with cervical spine stabilisation.",
+     "E is exposure and environment.",
+     "The victim is undressed completely, with care to prevent hypothermia."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/fa-trauma-burns/04.jpg",
+      "lec": "Trauma injuries and burns",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "q": "The CAB of basic life support are:",
+    "options": [
+     "Awareness, Breathing, Compression.",
+     "Circulation, Airway, Breathing.",
+     "Airway, Bleeding, Circulation.",
+     "Awareness, Bridge, Circulation."
+    ],
+    "answers": [
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "CAB is circulation, airway, breathing: compressions come first.",
+    "notes": [
+     "Not the CAB sequence.",
+     "Circulation first, then airway and breathing.",
+     "Not the CAB sequence.",
+     "Not the CAB sequence."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/fa-cardiac-arrest/22.jpg",
+      "lec": "Cardiac arrest",
+      "n": 22
+     }
+    ]
+   },
+   {
+    "q": "Which of the following statements about the circulation assessment are true?",
+    "options": [
+     "A palpable carotid pulse means DBP ≥ 90 mmHg.",
+     "The retroperitoneum is a site of major hemorrhage.",
+     "Intracranial bleeding is one of the five sites of major hemorrhage.",
+     "A palpable radial pulse means SBP ≥ 80 mmHg."
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A palpable pulse gives a minimum systolic pressure: radial 80, femoral 70, carotid 60 mmHg. The five sites of major haemorrhage are the chest, abdomen, retroperitoneum, thigh and external. The lecture adds that these pulse figures can overestimate the pressure, so measure it.",
+    "notes": [
+     "The carotid pulse means a systolic of at least 60 mmHg.",
+     "One of the five sites.",
+     "The closed skull is not among the five sites.",
+     "Radial 80, femoral 70, carotid 60 mmHg."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/fa-trauma-burns/05.jpg",
+      "lec": "Trauma injuries and burns",
+      "n": 5
+     }
+    ]
+   },
+   {
+    "q": "The rate of chest compressions should be:",
+    "options": [
+     "At 100-120 compressions/min.",
+     "At 100-120 compressions/s.",
+     "At 60-80 compressions/s.",
+     "At 60-80 compressions/min."
+    ],
+    "answers": [
+     0
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Chest compressions are given at 100 to 120 per minute.",
+    "notes": [
+     "The guideline rate.",
+     "Per minute, not per second.",
+     "Wrong number and wrong unit.",
+     "Too slow."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/fa-cardiac-arrest/14.jpg",
+      "lec": "Cardiac arrest",
+      "n": 14
+     }
+    ]
+   },
+   {
+    "q": "Which of the following are shockable rhythms?",
+    "options": [
+     "Asystole.",
+     "Bradycardia.",
+     "Pulseless ventricular tachycardia.",
+     "Ventricular fibrillation."
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The shockable rhythms are ventricular fibrillation and pulseless ventricular tachycardia. Asystole is not shockable.",
+    "notes": [
+     "Not shockable.",
+     "Not a cardiac arrest rhythm for a shock.",
+     "Shockable.",
+     "Shockable."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/fa-cardiac-arrest/26.jpg",
+      "lec": "Cardiac arrest",
+      "n": 26
+     },
+     {
+      "src": "files/slides/fa-cardiac-arrest/27.jpg",
+      "lec": "Cardiac arrest",
+      "n": 27
+     }
+    ]
+   },
+   {
+    "q": "Identify the correct measures when splinting a fracture:",
+    "options": [
+     "Cover open wounds with a moist dressing.",
+     "Immobilize the joint above and below the fracture.",
+     "Check neurovascular status before and after splinting.",
+     "Leave clothing in place to protect the limb."
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Splinting: remove unnecessary clothing and look at the limb, check neurovascular status before and after, cover open wounds with a dry sterile dressing, and immobilise the joint above and below the fracture.",
+    "notes": [
+     "The lecture says a dry sterile dressing.",
+     "The joint above and the joint below.",
+     "Before and after.",
+     "Unnecessary clothing is removed so the limb can be seen."
+    ],
+    "slides": [
+     {
+      "src": "files/slides/fa-trauma-burns/15.jpg",
+      "lec": "Trauma injuries and burns",
+      "n": 15
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "fa-vital-midterm",
   "subject": "firstaid",
   "title": "Vital Functions midterm",

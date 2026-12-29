@@ -680,7 +680,9 @@
         if (ae.id) sel = "#" + CSS.escape(ae.id);
         else if (ae.dataset && ae.dataset.v != null && ae.parentNode && ae.parentNode.dataset && ae.parentNode.dataset.k) sel = '[data-k="' + ae.parentNode.dataset.k + '"] [data-v="' + ae.dataset.v + '"]';
         else if (ae.value && ae.type === "checkbox") sel = 'input[type="checkbox"][value="' + CSS.escape(ae.value) + '"]';
+        else if (ae.tagName === "BUTTON" && ae.dataset && Object.keys(ae.dataset).length) sel = "button" + Object.keys(ae.dataset).map(function (k) { return "[data-" + k.replace(/[A-Z]/g, function (c) { return "-" + c.toLowerCase(); }) + '="' + CSS.escape(ae.dataset[k]) + '"]'; }).join("");   /* a tick chip such as a block or a source */
       }
+      app.classList.remove("page-in");   /* otherwise every redrawn part replays the page entrance and the page jumps */
       app.innerHTML = html;
       document.title = (title ? title + " | " : "") + "Sina";
       window.scrollTo(0, y);

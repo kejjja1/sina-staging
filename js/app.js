@@ -1337,7 +1337,7 @@
       '<p class="hp-err meta" id="hp-err" hidden></p>' + chips;
   }
   function pollDraw() { var el = document.getElementById("hpoll"); if (!el) return; el.innerHTML = pollInner(); pollBind(); pollRotate(); }
-  /* Before someone answers, the card swaps between the question and the top 3 every 5 seconds, with a fade.
+  /* Before someone answers, the card swaps between the question and the top 3 every 7 seconds, with a fade.
      It stops for good as soon as they touch it, and never moves while they type. */
   function pollRotate() {
     var el = document.getElementById("hpoll");
@@ -1357,8 +1357,8 @@
         POLL.show = POLL.show === "top" ? "form" : "top";
         c.innerHTML = pollInner(); pollBind();
         requestAnimationFrame(function () { requestAnimationFrame(function () { c.classList.remove("hp-fade"); }); });
-      }, 350);
-    }, 5000);
+      }, 800);
+    }, 7000);
   }
   function pollLoad() {
     if (!POLL.url || !document.getElementById("hpoll")) return;

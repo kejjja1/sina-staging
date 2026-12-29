@@ -1309,13 +1309,13 @@
   function heroSide() { var h = POLL.url ? pollCard() : heatMini(); return h ? '<div class="hero-art hero-side">' + h + "</div>" : ""; }
   /* Home, in place of the flashcard grid: a one question poll. Answers go to their own Google Sheet (tools/poll).
      One answer per device, sent again it replaces the old one. The top 3 come back with percentages. */
-  var POLL = { url: "https://script.google.com/macros/s/AKfycbxEUzmPGBywnO3RYYbFwrAobDMq8uqZO3tdvasMn2w9rztL36fQ0zmHpZSEScWVNtm7/exec", key: "sina:poll:darkmode", top: null, at: 0, edit: false };
+  var POLL = { show: "form", timer: 0, url: "https://script.google.com/macros/s/AKfycbxEUzmPGBywnO3RYYbFwrAobDMq8uqZO3tdvasMn2w9rztL36fQ0zmHpZSEScWVNtm7/exec", key: "sina:poll:darkmode", top: null, at: 0, edit: false };
   function pollId() {
     var id = store.get("sina:pollid", "");
     if (!/^[a-z0-9]{12,32}$/.test(id)) { id = ""; for (var i = 0; i < 20; i++) id += "abcdefghijklmnopqrstuvwxyz0123456789".charAt(Math.floor(Math.random() * 36)); store.set("sina:pollid", id); }
     return id;
   }
-  function pollCard() { return '<div class="hero-poll" id="hpoll" aria-live="polite">' + pollInner() + "</div>"; }
+  function pollCard() { return '<div class="hero-poll" id="hpoll">' + pollInner() + "</div>"; }
   function pollTop(r) {
     if (!r.top || !r.top.length) return '<p class="meta">No answers yet. Yours can be the first.</p>';
     return '<ol class="hp-top">' + r.top.map(function (x) {
@@ -1324,9 +1324,10 @@
   }
   function pollInner() {
     var r = POLL.top, mine = store.get(POLL.key, "");
-    if (mine && !POLL.edit) {
-      return '<p class="hp-t">Dark mode colours</p><p class="hp-s">Top 3 so far' + (r && r.total ? ", from " + r.total + " answer" + (r.total === 1 ? "" : "s") : "") + "</p>" + (r ? pollTop(r) : '<p class="meta">Loading the results...</p>') +
-        '<div class="hp-me"><span>Your answer: <b>' + esc(mine) + '</b></span><button type="button" class="pq-link" id="hp-edit">Change</button></div>';
+    if ((mine && !POLL.edit) || (!mine && POLL.show === "top" && r && r.top && r.top.length)) {
+      return '<p class="hp-t">Dark mode colours</p><p class="hp-s">Top 3 so far</p>' + (r ? pollTop(r) : '<p class="meta">Loading the results...</p>') +
+        (mine ? '<div class="hp-me"><span>Your answer: <b>' + esc(mine) + '</b></span><button type="button" class="pq-link" id="hp-edit">Change</button></div>'
+              : '<div class="hp-me"><span>What would you pick?</span><button type="button" class="pq-link" id="hp-add">Add your answer</button></div>');
     }
     var chips = r && r.top && r.top.length ? '<p class="hp-or">Or vote for one of the top 3</p><div class="hp-chips">' + r.top.map(function (x) {
       return '<button type="button" class="hp-chip" data-t="' + esc(x.text) + '"><span>' + esc(x.text) + "</span><b>Vote</b></button>";
@@ -1335,7 +1336,30 @@
       '<form class="hp-f" id="hp-f"><input id="hp-in" type="text" maxlength="40" autocomplete="off" placeholder="e.g. navy and gold" aria-label="Your colour idea" value="' + esc(POLL.edit ? mine : "") + '"><button class="btn primary small-btn" type="submit">Send</button></form>' +
       '<p class="hp-err meta" id="hp-err" hidden></p>' + chips;
   }
-  function pollDraw() { var el = document.getElementById("hpoll"); if (!el) return; el.innerHTML = pollInner(); pollBind(); }
+  function pollDraw() { var el = document.getElementById("hpoll"); if (!el) return; el.innerHTML = pollInner(); pollBind(); pollRotate(); }
+  /* Before someone answers, the card swaps between the question and the top 3 every 5 seconds, with a fade.
+     It stops for good as soon as they touch it, and never moves while they type. */
+  function pollRotate() {
+    var el = document.getElementById("hpoll");
+    if (!el || store.get(POLL.key, "") || POLL.edit || POLL.still || !POLL.top || !POLL.top.top || !POLL.top.top.length) { clearInterval(POLL.timer); POLL.timer = 0; return; }
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches || POLL.timer) return;
+    if (!el.dataset.h) { el.style.minHeight = el.offsetHeight + "px"; el.dataset.h = 1; }
+    if (!el.dataset.w) {
+      el.dataset.w = 1;
+      ["pointerdown", "focusin", "keydown"].forEach(function (ev) { el.addEventListener(ev, function () { POLL.still = true; }); });
+    }
+    POLL.timer = setInterval(function () {
+      var c = document.getElementById("hpoll");
+      if (!c) { clearInterval(POLL.timer); POLL.timer = 0; return; }
+      if (document.hidden || POLL.still || c.matches(":hover")) return;
+      c.classList.add("hp-fade");
+      setTimeout(function () {
+        POLL.show = POLL.show === "top" ? "form" : "top";
+        c.innerHTML = pollInner(); pollBind();
+        requestAnimationFrame(function () { requestAnimationFrame(function () { c.classList.remove("hp-fade"); }); });
+      }, 350);
+    }, 5000);
+  }
   function pollLoad() {
     if (!POLL.url || !document.getElementById("hpoll")) return;
     if (POLL.top && Date.now() - POLL.at < 60000) { pollDraw(); return; }
@@ -1364,6 +1388,7 @@
     if (f) f.onsubmit = function (e) { e.preventDefault(); pollSend(document.getElementById("hp-in").value); };
     document.querySelectorAll("#hpoll .hp-chip").forEach(function (b) { b.onclick = function () { pollSend(b.getAttribute("data-t")); }; });
     var ed = document.getElementById("hp-edit"); if (ed) ed.onclick = function () { POLL.edit = true; pollDraw(); var i = document.getElementById("hp-in"); if (i) i.focus(); };
+    var ad = document.getElementById("hp-add"); if (ad) ad.onclick = function () { POLL.still = true; POLL.show = "form"; pollDraw(); var i = document.getElementById("hp-in"); if (i) i.focus(); };
     var ca = document.getElementById("hp-cancel"); if (ca) ca.onclick = function () { POLL.edit = false; pollDraw(); };
   }
   function homeView() {

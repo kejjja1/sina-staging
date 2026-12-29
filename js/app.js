@@ -5431,10 +5431,11 @@
   }
   function examPanel(p, set, back, resume) {
     var qs = set.mcqs, n = qs.length, sel = resume ? resume.sel : qs.map(function () { return []; }), i = resume ? Math.min(resume.i || 0, n - 1) : 0, LET = "abcdefgh";
+    var marks = resume && resume.marks ? resume.marks : [];   /* "Mark" = come back to this question before submitting; kept with the unfinished exam */
     /* set.secsPer: seconds per question (60 by default); 0 means untimed, the clock then counts up */
     var per = set.secsPer == null ? 60 : set.secsPer, untimed = !per, t0 = resume && resume.t0 || Date.now();
     var secs = n * (per || 60), end = resume ? resume.end : Date.now() + secs * 1000, timer = null, over = false, keys = qs.map(qKey).join("|");
-    function save() { try { localStorage.setItem(EXAM_KEY, JSON.stringify({ id: set.id, keys: keys, sel: sel, i: i, end: end, t0: t0 })); } catch (e) {} }
+    function save() { try { localStorage.setItem(EXAM_KEY, JSON.stringify({ id: set.id, keys: keys, sel: sel, i: i, end: end, t0: t0, marks: marks })); } catch (e) {} }
     function leaving(e) { if (!over && document.body.contains(p)) { e.preventDefault(); e.returnValue = ""; } }
     window.addEventListener("beforeunload", leaving);
     function fmt(s) { s = Math.max(0, Math.round(s)); var m = Math.floor(s / 60); return m + ":" + ("0" + (s % 60)).slice(-2); }
@@ -5444,7 +5445,8 @@
       var q = qs[i], qfig = q._fig, qph = q.img ? qimgHTML(q) : q.m3d ? m3dHTML(q) : q.flow ? flowHTML(q, false) : q.occ ? occHTML(q, false) : q.target ? photoQ(q._lid || set.id, q.target) : "";
       var pic = qph || (q.target && qfig ? '<div class="diagram-box qfig">' + figureSVG(qfig, { mode: "quiz", target: q.target, uid: "x" + i, options: q.options }) + "</div>" : "");
       p.innerHTML = '<div class="exam-bar"><span class="exam-time" id="xt">' + (untimed ? fmt((Date.now() - t0) / 1000) : fmt((end - Date.now()) / 1000)) + '</span><span class="meta"></span><button class="btn small primary" id="xsub">Submit</button></div>' +
-        '<div class="exam-grid">' + qs.map(function (_, k) { return '<button class="xg' + (k === i ? " cur" : "") + (sel[k].length ? " done" : "") + '" data-k="' + k + '">' + (k + 1) + "</button>"; }).join("") + "</div>" +
+        '<div class="exam-grid">' + qs.map(function (_, k) { return '<button class="xg' + (k === i ? " cur" : "") + (sel[k].length ? " done" : "") + (marks[k] ? " mk" : "") + '" data-k="' + k + '"' + (marks[k] ? ' aria-label="Question ' + (k + 1) + ', marked"' : "") + '>' + (k + 1) + "</button>"; }).join("") + "</div>" +
+        '<div class="xtools"><button type="button" class="qb-mark" id="xmark" aria-pressed="' + !!marks[i] + '" title="Mark this question to come back to it before you submit">' + CHK + "<span>" + (marks[i] ? "Marked" : "Mark") + '</span></button><button type="button" class="ico-btn q-rep" id="xrep" aria-label="Report a mistake in this question" data-tip="Report a mistake in this question"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>' +
         (q._off || q._fin || q.extra || (q.src && srcSection(q, set.id) < 0) || repeatHTML(q) ? '<p class="qhead">' + (q.src && srcSection(q, set.id) < 0 ? '<span class="qsrc">' + esc(q.src) + "</span>" : "") + (q.seen ? '<span class="qfrom">' + esc(q.seen) + "</span>" : "") + (q._off ? '<span class="qoff">Not on the midterm</span>' : "") + (q._fin ? '<span class="qoff">Not on the final</span>' : "") + (q.extra ? '<span class="qoff qextra">' + esc(q.extra) + "</span>" : "") + repeatHTML(q) + "</p>" : "") + caseHTML(q) + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, qfig)) + "</p>" + pic +
         q.options.map(function (o, k) { var on = sel[i].indexOf(k) > -1; return '<button class="opt' + (on ? " picked" : "") + '" data-n="' + k + '" aria-pressed="' + on + '"><span class="letter">' + LET[k].toUpperCase() + "</span><span>" + esc(o) + "</span></button>"; }).join("") +
         '<div class="qnav"><button class="btn" id="xp"' + (i ? "" : " disabled") + '>&larr; Previous</button><button class="btn" id="xn">' + (i + 1 < n ? "Next &rarr;" : "Review and submit") + "</button></div>";
@@ -5454,6 +5456,14 @@
         if (multi(qs[i])) { var at = s.indexOf(k); if (at > -1) s.splice(at, 1); else s.push(k); } else sel[i] = s[0] === k ? [] : [k];
         render(); }; });
       p.querySelectorAll(".xg").forEach(function (b) { b.onclick = function () { i = +b.dataset.k; render(); }; });
+      /* Mark changes only the button and the grid square, so nothing on the page moves */
+      p.querySelector("#xmark").onclick = function () {
+        var on = !marks[i]; marks[i] = on; save();
+        this.setAttribute("aria-pressed", String(on)); this.querySelector("span").textContent = on ? "Marked" : "Mark";
+        var g = p.querySelector('.xg[data-k="' + i + '"]'); if (g) { g.classList.toggle("mk", on); if (on) g.setAttribute("aria-label", "Question " + (i + 1) + ", marked"); else g.removeAttribute("aria-label"); }
+      };
+      /* the report box shows only the question, never the answer, so it can be used during the exam */
+      p.querySelector("#xrep").onclick = function () { reportMistake(qs[i], qs[i]._lid || set.id); };
       p.querySelector("#xp").onclick = function () { i--; render(); };
       p.querySelector("#xn").onclick = function () { if (i + 1 < n) { i++; render(); } else submit(false); };
       p.querySelector("#xsub").onclick = function () { submit(false); };
@@ -5462,7 +5472,11 @@
       if (untimed) { el.textContent = fmt((Date.now() - t0) / 1000); return; }
       el.textContent = fmt(left); el.classList.toggle("low", left < 120); if (left <= 0 && !over) submit(true); }
     function submit(auto) {
-      if (!auto) { var blank = sel.filter(function (s) { return !s.length; }).length; if (!confirm(blank ? blank + " question" + (blank > 1 ? "s are" : " is") + " unanswered. Submit anyway?" : "Submit the exam?")) return; }
+      if (!auto) {
+        var blank = sel.filter(function (s) { return !s.length; }).length, mk = marks.filter(Boolean).length;
+        var warn = (blank ? blank + " question" + (blank > 1 ? "s are" : " is") + " unanswered. " : "") + (mk ? mk + " question" + (mk > 1 ? "s are" : " is") + " still marked. " : "");
+        if (!confirm(warn ? warn + "Submit anyway?" : "Submit the exam?")) return;
+      }
       over = true; clearInterval(timer); window.removeEventListener("beforeunload", leaving);
       try { localStorage.removeItem(EXAM_KEY); } catch (e) {}
       var score = 0, used = untimed ? (Date.now() - t0) / 1000 : secs - Math.max(0, (end - Date.now()) / 1000);
@@ -5478,11 +5492,12 @@
         p.querySelector("#xrev").innerHTML = qs.map(function (q, k) {
           if (onlyWrong && res[k]) return "";
           var ans = q.answers || [q.answer], s = sel[k];
-          return '<div class="rev-item"><p class="qhead">Question ' + (k + 1) + (s.length ? "" : " · not answered") + '</p>' + caseHTML(q) + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, q._fig)) + "</p>" + (q.flow ? flowHTML(q, true) : q.occ ? occHTML(q, true) : "") +
+          return '<div class="rev-item"><p class="qhead">Question ' + (k + 1) + (s.length ? "" : " · not answered") + (marks[k] ? " · marked" : "") + '<button type="button" class="ico-btn q-rep xr-rep" data-rk="' + k + '" aria-label="Report a mistake in question ' + (k + 1) + '" data-tip="Report a mistake in this question"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></p>' + caseHTML(q) + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, q._fig)) + "</p>" + (q.flow ? flowHTML(q, true) : q.occ ? occHTML(q, true) : "") +
             q.options.map(function (o, m) { var om = optMark(ans, s, m), cls = om.cls, tag = om.tag;
               return '<div class="opt static' + cls + '"><span class="letter">' + LET[m].toUpperCase() + "</span><span>" + esc(o) + "</span>" + tag + (optNote(q, m) ? '<span class="onote">' + esc(optNote(q, m)) + "</span>" : "") + "</div>"; }).join("") +
             whyHTML(q) + caseSrcHTML(q) + signHTML(q.sign) + ansFigHTML(q) + slidesHTML(q) + "</div>";
         }).join("") || '<p class="src">No wrong answers. Well done.</p>';
+        p.querySelectorAll(".xr-rep").forEach(function (b) { b.onclick = function () { var q = qs[+b.dataset.rk]; reportMistake(q, q._lid || set.id); }; });
       }
       p.querySelector("#xr-wrong").onclick = function () { review(true); };
       p.querySelector("#xr-all").onclick = function () { review(false); };

@@ -63,27 +63,31 @@
 
   /* ---------- settings menu (light or dark) and suggestion button ---------- */
   var setBtn = document.getElementById("settings-btn"), setMenu = document.getElementById("settings-menu");
-  function applyTheme(t) {
+  /* the choice is light, dark or auto (follows the phone or computer); the page itself is always drawn light or dark */
+  function applyTheme(c) {
+    var t = c === "auto" ? (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light") : c;
     document.documentElement.setAttribute("data-theme", t);
-    setMenu.querySelectorAll("[data-theme-choice]").forEach(function (b) { b.setAttribute("aria-checked", String(b.dataset.themeChoice === t)); });
+    document.querySelectorAll("[data-theme-choice]").forEach(function (b) { b.setAttribute("aria-checked", String(b.dataset.themeChoice === c)); });
     var m = document.querySelector('meta[name="theme-color"]');
     if (m) m.setAttribute("content", t === "dark" ? "#1b1d20" : "#faf8f3");
   }
   var dotBtn = document.getElementById("theme-dot");
   if (dotBtn) dotBtn.addEventListener("click", function (e) {
     var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
-    function go() { applyTheme(next); store.set("sina:theme", next); }
+    function go() { setTheme(next); }
     var r = dotBtn.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, rad = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
-    if (!document.startViewTransition || matchMedia("(prefers-reduced-motion: reduce)").matches) return go();
+    if (!document.startViewTransition || matchMedia("(prefers-reduced-motion: reduce)").matches || document.documentElement.hasAttribute("data-less-motion")) return go();
     var vt = document.startViewTransition(go);
     vt.ready.then(function () { document.documentElement.animate({ clipPath: ["circle(0px at " + x + "px " + y + "px)", "circle(" + rad + "px at " + x + "px " + y + "px)"] }, { duration: 650, easing: "cubic-bezier(.65,0,.2,1)", pseudoElement: "::view-transition-new(root)" }); });
   });
   /* floating header: tucks away while scrolling down, returns on scroll up */
   (function () { var hd = document.querySelector(".site-header"), last = scrollY, tick = false;
     addEventListener("scroll", function () { if (tick) return; tick = true; requestAnimationFrame(function () { var y = scrollY, dn = y > last + 6, up = y < last - 6; if (y < 80 || up || document.body.classList.contains("menu-open")) hd.classList.remove("hdr-hide"); else if (dn && !hd.contains(document.activeElement)) hd.classList.add("hdr-hide"); document.documentElement.classList.toggle("hdr-off", hd.classList.contains("hdr-hide")); if (dn || up) last = y; tick = false; }); }, { passive: true }); })();
-  var theme = store.get("sina:theme", null) || (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-  if (theme !== "dark") theme = "light";
+  var theme = store.get("sina:theme", "auto");
+  if (["light", "dark", "auto"].indexOf(theme) < 0) theme = "auto";
   applyTheme(theme);
+  if (window.matchMedia) { var mqd = matchMedia("(prefers-color-scheme: dark)"); (mqd.addEventListener ? mqd.addEventListener.bind(mqd, "change") : mqd.addListener.bind(mqd))(function () { if (theme === "auto") applyTheme("auto"); }); }
+  function setTheme(c) { theme = c; store.set("sina:theme", c); applyTheme(c); }
   function openSettings(open) {
     setMenu.hidden = !open;
     setBtn.setAttribute("aria-expanded", String(open));
@@ -92,8 +96,7 @@
   setBtn.addEventListener("click", function (e) { e.stopPropagation(); openSettings(setMenu.hidden); });
   setMenu.querySelectorAll("[data-theme-choice]").forEach(function (b) {
     b.addEventListener("click", function () {
-      theme = b.dataset.themeChoice; store.set("sina:theme", theme); applyTheme(theme);
-      openSettings(false); setBtn.focus();
+      setTheme(b.dataset.themeChoice);
     });
   });
   setMenu.addEventListener("keydown", function (e) {
@@ -102,6 +105,8 @@
     else if (e.key === "ArrowUp") { e.preventDefault(); items[(k - 1 + items.length) % items.length].focus(); }
   });
   document.addEventListener("click", function (e) { if (!setMenu.hidden && !setMenu.contains(e.target)) openSettings(false); });
+  window.addEventListener("hashchange", function () { if (!setMenu.hidden) openSettings(false); });
+  setMenu.addEventListener("click", function (e) { if (e.target.closest("a")) openSettings(false); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !setMenu.hidden) { openSettings(false); setBtn.focus(); } });
 
   /* ---------- year selector (top left): opens on hover or click ---------- */
@@ -2524,7 +2529,7 @@
     } catch (e) { return q; }
     return c;
   }
-  function slideHL(q, s) { var m = q && S.hl && S.hl[q._k || qKey(q)]; return (m && m[s.src]) || []; }
+  function slideHL(q, s) { if (store.get("sina:hlOn", true) === false) return []; var m = q && S.hl && S.hl[q._k || qKey(q)]; return (m && m[s.src]) || []; }
   function slideImg(s, unit, q) {
     var hl = slideHL(q, s);
     return '<span class="slide-img">' + snakeLoader() + '<img loading="lazy" src="' + esc(s.src) + '" alt="' + esc(s.lec) + ", " + (unit || "slide") + " " + s.n + '">' +
@@ -2605,6 +2610,60 @@
   function whyHTML(q) {
     if (!q.why || !(q.notes && q.notes.some(function (x) { return x; })) || q.notes.indexOf(q.why) > -1) return linksHTML(q);
     return '<div class="q-why"><p class="q-why-h">How it works</p><p>' + esc(q.why) + "</p></div>" + linksHTML(q);
+  }
+  /* after answering: one card with the explanation, then one quiet row of links (slide, summary, original paper, video).
+     The slide opens inside the card. The summary opens in a sheet over the question, so closing it brings you right back. */
+  function qxHTML(q, lid, mid) {
+    var why = q.why && q.notes && q.notes.some(function (x) { return x; }) && q.notes.indexOf(q.why) < 0 ? '<p class="qx-t">' + esc(q.why) + "</p>" : "";
+    var sl = q.slides || [], links = [], L = S.lectures[q._lid || lid];
+    if (sl.length || q.snote) {
+      var unit = (sl[0] && sl[0].unit) || "slide", ns = sl.map(function (x) { return x.n; });
+      var t = sl.length ? unit.charAt(0).toUpperCase() + unit.slice(1) + (ns.length > 1 ? "s " + ns.slice(0, -1).join(", ") + " and " + ns[ns.length - 1] : " " + ns[0]) + (q.snote ? " and a Sina note" : "") : "Sina note";
+      links.push('<button type="button" class="qx-l qx-sl" aria-expanded="' + (store.get("sina:autoSlide", false) ? "true" : "false") + '">' + esc(t) + "</button>");
+    }
+    var k = lid || q._lid ? secSection(q, lid || q._lid) : -1;
+    if (k > -1 && L && L.summary && L.summary[k]) links.push('<a class="qx-l qx-sum" href="#/lecture/' + esc(L.id) + "/summary/" + k + '" data-l="' + esc(L.id) + '" data-k="' + k + '">Summary</a>');
+    if (q.origin && q.origin.url) links.push('<a class="qx-l" href="' + esc(q.origin.url) + '" target="_blank" rel="noopener">Original question</a>');
+    if (q.clip && q.clip.url && !ytId(q.clip.url)) links.push('<a class="qx-l" href="' + esc(clipWatchURL(q.clip)) + '" target="_blank" rel="noopener">Video ' + clipRange(q.clip) + "</a>");
+    var body = why + (mid || "") + linksHTML(q);
+    if (!body && !links.length && !q.beyond) return "";
+    return '<div class="qx">' + body + (links.length ? '<div class="qx-links">' + links.join("") + "</div>" : "") + slidesHTML(q).replace('<details class="slide-ref', '<details' + (store.get("sina:autoSlide", false) ? " open" : "") + ' class="slide-ref qx-slides') + "</div>";
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest(".qx-sl"); if (!b) return;
+    var d = b.closest(".qx").querySelector("details.qx-slides"); if (!d) return;
+    d.open = !d.open; b.setAttribute("aria-expanded", d.open ? "true" : "false");
+  });
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a.qx-sum"); if (!a || e.ctrlKey || e.metaKey) return;
+    var L = S.lectures[a.dataset.l], sec = L && L.summary && L.summary[+a.dataset.k]; if (!sec) return;
+    e.preventDefault(); openSumSheet(L, +a.dataset.k, a);
+  });
+  /* someone who went from the sheet to the full summary page gets one button back to the question they were on */
+  function backPill() {
+    var to = store.get("sina:backToQ", ""), b = document.getElementById("back-q");
+    if (!to || location.hash === to) { if (b) b.remove(); if (location.hash === to) store.set("sina:backToQ", ""); return; }
+    if (b) return;
+    b = document.createElement("button"); b.type = "button"; b.id = "back-q"; b.className = "back-q"; b.textContent = "Back to the question";
+    b.addEventListener("click", function () { store.set("sina:backToQ", ""); b.remove(); if (history.length > 1) history.back(); else location.hash = to; });
+    document.body.appendChild(b);
+  }
+  window.addEventListener("hashchange", function () { setTimeout(backPill, 0); });
+  function openSumSheet(L, k, from) {
+    var old = document.getElementById("sum-sheet"); if (old) old.remove();
+    var sec = L.summary[k], d = document.createElement("dialog");
+    d.id = "sum-sheet"; d.className = "sum-sheet"; d.setAttribute("aria-labelledby", "sum-sheet-h");
+    d.innerHTML = '<div class="ss-top"><p class="ss-k">Summary of ' + esc(L.title) + '</p><button type="button" class="btn ss-x">Back to the question</button></div>' +
+      '<h2 id="sum-sheet-h">' + esc(sec.title) + '</h2><div class="ss-body">' + sec.html + sumClipsHTML(sec) + "</div>" +
+      '<p class="ss-foot"><a href="#/lecture/' + esc(L.id) + "/summary/" + k + '">Open the full summary page</a></p>';
+    document.body.appendChild(d);
+    function close() { d.close(); }
+    d.addEventListener("close", function () { d.remove(); if (from && from.focus) from.focus(); });
+    d.querySelector(".ss-x").addEventListener("click", close);
+    d.addEventListener("click", function (e) { if (e.target === d) close(); });
+    d.querySelector(".ss-foot a").addEventListener("click", function () { store.set("sina:backToQ", location.hash); close(); });
+    if (typeof wireMedia === "function") wireMedia(d);
+    d.showModal();
   }
   /* questions that tie this lecture to other classes: links to the lectures they draw on */
   function linksHTML(q) {
@@ -2996,7 +3055,7 @@
       return ans.map(function (n) { return LET[n] + ". " + q.options[n]; }).join(" and ");
     }
     function feedback(q, ok, skipped, pts) {
-      return whyHTML(q) + signHTML(q.sign) + ansFigHTML(q) + qClipHTML(q) + prepLinksHTML(q, lec.id) + slidesHTML(q) + refsHTML(q) + caseSrcHTML(q) + '<div class="rep-line q-acts"><button type="button" class="ico-btn q-rep" id="rep" aria-label="Report a mistake in this question" data-tip="Report a mistake in this question"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>';
+      return qxHTML(q, lec.id, signHTML(q.sign) + ansFigHTML(q) + qClipHTML(q)) + refsHTML(q) + caseSrcHTML(q) + '<div class="rep-line q-acts"><button type="button" class="ico-btn q-rep" id="rep" aria-label="Report a mistake in this question" data-tip="Report a mistake in this question"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>';
     }
     function render() {
       if (i >= qs.length) {
@@ -3035,7 +3094,7 @@
                 q.options.map(function (o, n) {
                   var om = optMark(ans, w.chosen || [], n), cls = om.cls, tag = om.tag;
                   return '<div class="opt static' + cls + '"><span class="letter">' + LET[n].toUpperCase() + "</span><span>" + esc(o) + "</span>" + tag + (optNote(q, n) ? '<span class="onote">' + esc(optNote(q, n)) + "</span>" : "") + "</div>";
-                }).join("") + whyHTML(q) + signHTML(q.sign) + ansFigHTML(q) + slidesHTML(q) + "</div>";
+                }).join("") + qxHTML(q, lec.id, signHTML(q.sign) + ansFigHTML(q)) + "</div>";
             }).join("");
             box.scrollIntoView({ behavior: "smooth", block: "start" });
           };
@@ -4982,6 +5041,63 @@
       }).catch(function (e) { on.disabled = false; box.querySelector(".rn-msg").textContent = (e && e.message) || "Could not turn reminders on."; });
     };
   }
+  /* ---------- Customize: every preference in one place, each one takes effect straight away ---------- */
+  function customizeView() {
+    function seg(k, label, opts, cur, attrs) {
+      return '<div class="cz-row"><span class="cz-l" id="cz-' + k + '">' + label + '</span><div class="cz-seg" role="radiogroup" aria-labelledby="cz-' + k + '">' + opts.map(function (o) {
+        return '<button type="button" role="radio" data-seg="' + k + '" data-v="' + o[0] + '" aria-checked="' + (String(cur) === o[0]) + '"' + (o[2] ? " disabled" : "") + ">" + esc(o[1]) + "</button>";
+      }).join("") + "</div></div>";
+    }
+    function sw(k, label, desc, def) {
+      var on = store.get(k, def);
+      return '<div class="cz-row"><span class="cz-l" id="lb-' + k.replace(":", "-") + '">' + label + (desc ? "<small>" + desc + "</small>" : "") + '</span><button type="button" role="switch" class="cz-sw" data-k="' + k + '" data-def="' + def + '" aria-checked="' + on + '" aria-labelledby="lb-' + k.replace(":", "-") + '"><i></i></button></div>';
+    }
+    var langs = (S.languages || [{ id: "en", label: "English", available: true }]);
+    var html = '<div class="wrap cz"><p class="crumbs"><a href="#/">Home</a> / Customize</p><h1>Customize Sina</h1><p class="meta">Changes save on this device and work straight away.</p>' +
+      '<section class="cz-sec" id="cz-look"><h2>Look</h2>' +
+        seg("theme", "Theme", [["light", "Light"], ["dark", "Dark"], ["auto", "Auto"]], theme) +
+        seg("text", "Text size", [["s", "Small"], ["m", "Medium"], ["l", "Large"]], store.get("sina:textSize", "m")) +
+        sw("sina:lessMotion", "Less motion", "Turns off animations and sliding", false) + "</section>" +
+      '<section class="cz-sec" id="cz-q"><h2>Questions</h2>' +
+        sw("sina:autoSlide", "Open the slide after I answer", "Shows the lecture slide without a tap", false) +
+        sw("sina:hlOn", "Green highlight on slides", "Marks the part of the slide that answers", true) +
+        sw("sina:diagq", "Diagram questions", "Questions where you name a part of a diagram", true) +
+        sw("sina:m3dq", "3D model questions", "Questions on a 3D model you can turn", true) + "</section>" +
+      '<section class="cz-sec" id="cz-study"><h2>Study</h2>' +
+        seg("count", "Questions per quiz", [["10", "10"], ["20", "20"], ["40", "40"], ["all", "All"]], store.get("sina:qcount", "20")) + "</section>" +
+      '<section class="cz-sec" id="cz-lang"><h2>Language</h2>' +
+        seg("lang", "Menus", langs.map(function (l) { return [l.id, l.label || l.id.toUpperCase(), !l.available]; }), S.lang) +
+        (langs.some(function (l) { return !l.available; }) ? '<p class="cz-note">French menus are coming soon. Lectures already have a Français tab.</p>' : "") + "</section>" +
+      '<section class="cz-sec" id="cz-priv"><h2>Privacy</h2><div id="cz-stats"></div></section></div>';
+    setView(html, "Customize");
+    var app = document.getElementById("app");
+    app.querySelectorAll(".cz-seg button").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var k = b.dataset.seg, v = b.dataset.v;
+        b.parentNode.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-checked", String(x === b)); });
+        if (k === "theme") setTheme(v);
+        else if (k === "text") { store.set("sina:textSize", v); if (v === "m") document.documentElement.removeAttribute("data-text"); else document.documentElement.setAttribute("data-text", v); }
+        else if (k === "count") store.set("sina:qcount", v);
+        else if (k === "lang" && v !== S.lang) { S.lang = v; store.set("sina:lang", v); document.documentElement.setAttribute("lang", v); applyI18n(); renderProgMenu(); if (typeof renderDrawer === "function") renderDrawer(); }
+      });
+    });
+    app.querySelectorAll(".cz-sw").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var k = b.dataset.k, on = b.getAttribute("aria-checked") !== "true";
+        b.setAttribute("aria-checked", String(on)); store.set(k, on);
+        if (k === "sina:lessMotion") { if (on) document.documentElement.setAttribute("data-less-motion", ""); else document.documentElement.removeAttribute("data-less-motion"); }
+        if (k === "sina:hlOn") { if (on) document.documentElement.removeAttribute("data-no-hl"); else document.documentElement.setAttribute("data-no-hl", ""); }
+      });
+    });
+    if (window.SinaStats && SinaStats.renderSetting) SinaStats.renderSetting(); else { var cs = document.getElementById("cz-priv"); if (cs) cs.remove(); }
+    setTimeout(function () {
+      coach("customize", [
+        { el: "#cz-look", t: "Your Sina, your way", b: "Theme, text size and motion live here now. Every change works straight away." },
+        { el: "#cz-q", t: "How questions look", b: "Choose if the slide opens by itself after you answer, and switch the green highlight or diagram questions off." },
+        { el: "#cz-study", t: "Quiz length", b: "Pick how many questions a quiz gives you when you start one." }
+      ]);
+    }, 400);
+  }
   function remindersView() {
     var r = store.get("sina:remind", null) || { on: false, h: 19, m: 0, daily: true, review: true };
     var html = '<div class="wrap rem"><p class="crumbs"><a href="#/">Home</a> / Reminders</p><h1>Study reminders</h1>' +
@@ -5270,7 +5386,7 @@
         "<li><strong>Sina account:</strong> if you create one, your username, a protected form of your password and your progress are stored so they sync between your devices.</li>" +
         "<li><strong>Chat, threads and friends:</strong> if you use them, your chat name, your messages, the pictures you post and your friend list are stored in a Google Firebase database so other students can see them. Messages can be removed by the moderator.</li>" +
         "<li><strong>Promo answer percentages:</strong> when you answer a case bank question, the option you picked is added to an anonymous count for that question, with no name or account attached.</li>" +
-        "<li><strong>Anonymous answer counts:</strong> to find and fix bad questions, Sina counts how often each option is picked. No name, account or email is sent, and you can turn it off in Settings.</li>" +
+        "<li><strong>Anonymous answer counts:</strong> to find and fix bad questions, Sina counts how often each option is picked. No name, account or email is sent, and you can turn it off in Settings, Customize Sina.</li>" +
         "<li><strong>Study reminders:</strong> if you turn them on, your browser's notification address and the times you chose are stored so the reminder can be sent.</li></ul>" +
         "<h2>Visit counts</h2><p>Sina counts page visits with GoatCounter, which uses no cookies and does not track you across sites. Firebase App Check, from Google, checks that requests to the chat database come from the real site.</p>" +
         "<h2>Questions or deletion</h2><p>To ask what is stored about you, or to have your account or messages deleted, write through the " + fl + ".</p><p class=\"meta\">Last updated 22 December 2026.</p>"],
@@ -5580,7 +5696,7 @@
           return '<div class="rev-item"><p class="qhead">Question ' + (k + 1) + (s.length ? "" : " · not answered") + (marks[k] ? " · marked" : "") + '<button type="button" class="ico-btn q-rep xr-rep" data-rk="' + k + '" aria-label="Report a mistake in question ' + (k + 1) + '" data-tip="Report a mistake in this question"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></p>' + caseHTML(q) + chartHTML(q) + '<p class="qtext">' + esc(figQText(q, q._fig)) + "</p>" + (q.flow ? flowHTML(q, true) : q.occ ? occHTML(q, true) : "") +
             q.options.map(function (o, m) { var om = optMark(ans, s, m), cls = om.cls, tag = om.tag;
               return '<div class="opt static' + cls + '"><span class="letter">' + LET[m].toUpperCase() + "</span><span>" + esc(o) + "</span>" + tag + (optNote(q, m) ? '<span class="onote">' + esc(optNote(q, m)) + "</span>" : "") + "</div>"; }).join("") +
-            whyHTML(q) + caseSrcHTML(q) + signHTML(q.sign) + ansFigHTML(q) + slidesHTML(q) + "</div>";
+            qxHTML(q, q._lid, caseSrcHTML(q) + signHTML(q.sign) + ansFigHTML(q)) + "</div>";
         }).join("") || '<p class="src">No wrong answers. Well done.</p>';
         p.querySelectorAll(".xr-rep").forEach(function (b) { b.onclick = function () { var q = qs[+b.dataset.rk]; reportMistake(q, q._lid || set.id); }; });
       }
@@ -6537,7 +6653,12 @@
     }
     return { on: on, run: run, call: call, acc: acc, touch: syncTouch };   /* touch(key): other scripts record a change so the sync keeps it */
   })();
-  function acctLabel() { var l = document.getElementById("acct-label"), a = SinaSync.acc(); if (l) l.textContent = a ? "Account: " + a.user : "Account and sync"; }
+  function acctLabel() {
+    var l = document.getElementById("acct-label"), sub = document.getElementById("acct-sub"), av = document.getElementById("acct-av"), a = SinaSync.acc();
+    if (l) l.textContent = a ? a.user : "Account and sync";
+    if (sub) sub.textContent = a ? "Account and sync" : "Keep your progress on every device";
+    if (av) { av.classList.toggle("on", !!a); if (a) av.textContent = String(a.user).charAt(0).toUpperCase(); }
+  }
   acctLabel();
   if (SinaSync.on()) setTimeout(function () { SinaSync.run(true); }, 1500);
   document.addEventListener("visibilitychange", function () {
@@ -7555,6 +7676,7 @@
     if (parts[0] === "cards") return cardsView(parts[1]);
     if (parts[0] === "review") return reviewView();
     if (parts[0] === "reminders") return remindersView();
+    if (parts[0] === "customize") return customizeView();
     if (parts[0] === "ignored") return ignoredView();
     if (parts[0] === "leaderboard") return leaderboardView(parts[1]);
     if (parts[0] === "clinidle" && parts[1] === "shift") return shiftView(parts[2]);
@@ -7678,7 +7800,7 @@
       var updReady = false, updUrgent = false;
       function updSafe() {
         var p = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
-        var safe = !p.length || ["updates", "apps", "progress", "leaderboard", "papers", "privacy", "terms", "credits", "install", "reminders", "ignored"].indexOf(p[0]) >= 0 ||
+        var safe = !p.length || ["updates", "apps", "progress", "leaderboard", "papers", "privacy", "terms", "credits", "install", "reminders", "ignored", "customize"].indexOf(p[0]) >= 0 ||
           (p[0] === "subject" && (!p[2] || p[2] === "resources" || p[2] === "papers"));
         if (!safe) return false;
         if (document.querySelector("#app .qbar, #app .opt, #app .fc-stage, #app .exam-time")) return false;   /* a quiz, flashcards or an exam is on screen */

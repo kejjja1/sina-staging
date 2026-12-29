@@ -123,7 +123,7 @@
     box.innerHTML = 'Sina counts answers anonymously to fix bad questions. <button type="button" class="linkbtn" data-sst="off">Turn off</button>';
     panel.parentNode.insertBefore(box, panel.nextSibling);
     if (p === null) set(PREF, "shown");
-    box.querySelector("[data-sst]").onclick = function () { setPref("off"); box.textContent = "Turned off. You can turn it back on in Settings."; };
+    box.querySelector("[data-sst]").onclick = function () { setPref("off"); box.textContent = "Turned off. You can turn it back on in Customize."; };
   }
   function setPref(v) {
     set(PREF, v);
@@ -133,25 +133,18 @@
 
   /* ---------- Settings switch ---------- */
   function renderSetting() {
-    var menu = document.getElementById("settings-menu");
-    if (!menu || !COLLECT) return;
-    var b = document.getElementById("sst-setting");
-    if (!b) {
-      css();
-      b = document.createElement("button"); b.type = "button"; b.id = "sst-setting"; b.className = "sst-item"; b.setAttribute("role", "menuitemcheckbox");
-      var lang = menu.querySelector('[data-i18n="settings.language"]');
-      menu.insertBefore(b, lang || null);
-      b.addEventListener("click", function (e) { e.stopPropagation(); setPref(collecting() ? "off" : "on"); var n = document.getElementById("sst-note"); if (n) n.remove(); });
-    }
-    var onNow = collecting();
-    b.setAttribute("aria-checked", String(onNow));
-    b.innerHTML = '<span class="sm-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M7 16v-5"/><path d="M12 16V6"/><path d="M17 16v-8"/></svg></span><span class="sst-main"><span class="sst-lbl">Anonymous answer statistics</span>' +
-      '<span class="sst-desc">' + esc("Helps improve Sina's questions by sharing anonymous answer counts. No name, account or email.") + "</span></span>" +
-      '<span class="sst-state">' + (onNow ? "On" : "Off") + "</span>";
+    /* the switch lives on the Customize page, under Privacy */
+    var box = document.getElementById("cz-stats");
+    if (!box) return;
+    if (!COLLECT) { var sec = document.getElementById("cz-priv"); if (sec) sec.remove(); return; }
+    var on = pref() !== "off";
+    box.innerHTML = '<div class="cz-row"><span class="cz-l" id="lb-sst">Anonymous answer statistics<small>' + esc("Helps fix bad questions by counting which options people pick. No name, account or email.") + '</small></span>' +
+      '<button type="button" role="switch" class="cz-sw" id="sst-setting" aria-checked="' + on + '" aria-labelledby="lb-sst"><i></i></button></div>';
+    box.querySelector("#sst-setting").addEventListener("click", function () { setPref(pref() !== "off" ? "off" : "on"); var n = document.getElementById("sst-note"); if (n) n.remove(); });
   }
 
   new MutationObserver(function () { showNotice(); }).observe(document.documentElement, { childList: true, subtree: true });
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", renderSetting); else renderSetting();
 
-  window.SinaStats = { _debug: { band: band, modeOf: modeOf, pref: pref, collecting: collecting, readOut: readOut, send: send, setPref: setPref, config: function () { return COLLECT; }, setCollect: function (u) { COLLECT = u; } } };
+  window.SinaStats = { renderSetting: renderSetting, _debug: { band: band, modeOf: modeOf, pref: pref, collecting: collecting, readOut: readOut, send: send, setPref: setPref, config: function () { return COLLECT; }, setCollect: function (u) { COLLECT = u; } } };
 })();

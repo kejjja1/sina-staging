@@ -49328,15 +49328,14 @@ SINA.papers = SINA.papers.concat([
      "Leave clothing in place to protect the limb."
     ],
     "answers": [
-     0,
      1,
      2
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Splinting: remove unnecessary clothing and look at the limb, check neurovascular status before and after, cover open wounds with a dry sterile dressing, and immobilise the joint above and below the fracture. The mock's key is taken to count the moist dressing option as covering open wounds, even though the lecture says dry and sterile.",
+    "why": "Splinting: remove unnecessary clothing and look at the limb, check neurovascular status before and after, cover open wounds with a dry sterile dressing, and immobilise the joint above and below the fracture.",
     "notes": [
-     "Covering open wounds is right. The lecture says a dry sterile dressing, but the mock is taken to count this.",
+     "The lecture says a dry sterile dressing, and the mock's key does not count the moist one.",
      "The joint above and the joint below.",
      "Before and after.",
      "Unnecessary clothing is removed so the limb can be seen."

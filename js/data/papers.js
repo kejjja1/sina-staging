@@ -48560,15 +48560,16 @@ SINA.papers = SINA.papers.concat([
      "Hypovolemia."
     ],
     "answers": [
+     2,
      3
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Prerenal AKI is kidney hypoperfusion from a fall in actual blood volume, as in hypovolaemia, or in effective arterial blood volume, as in heart failure. The lecture's figure puts renal artery occlusion apart from prerenal azotaemia and lists renal artery thrombosis, embolism and stenosis among the large vessel causes of intrinsic AKI. Earlier mock keys ticked renal artery occlusion as prerenal, so expect it to be marked that way. The answer here follows the lecture's slides.",
+    "why": "Prerenal AKI is kidney hypoperfusion from a fall in actual blood volume, as in hypovolaemia, or in effective arterial blood volume, as in heart failure. Mock keys count renal artery occlusion as prerenal too, because the block lies before the kidney, so the key here ticks it. Be aware that the lecture's figure puts it apart from prerenal azotaemia and lists renal artery thrombosis, embolism and stenosis among the large vessel causes of intrinsic AKI.",
     "notes": [
      "A pleural effusion does not cut kidney perfusion and is not among the lecture's causes of AKI.",
      "Obstruction inside the tubules, as by uric acid crystals, is intrinsic AKI.",
-     "The lecture classes it with the large vessel causes of intrinsic AKI. Earlier mock keys counted it as prerenal.",
+     "Mock keys count it as prerenal since the block lies before the kidney. The lecture classes it with the large vessel causes of intrinsic AKI.",
      "A fall in blood volume lowers kidney perfusion with intact tissue."
     ],
     "slides": [
@@ -49327,14 +49328,15 @@ SINA.papers = SINA.papers.concat([
      "Leave clothing in place to protect the limb."
     ],
     "answers": [
+     0,
      1,
      2
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Splinting: remove unnecessary clothing and look at the limb, check neurovascular status before and after, cover open wounds with a dry sterile dressing, and immobilise the joint above and below the fracture.",
+    "why": "Splinting: remove unnecessary clothing and look at the limb, check neurovascular status before and after, cover open wounds with a dry sterile dressing, and immobilise the joint above and below the fracture. The mock's key is taken to count the moist dressing option as covering open wounds, even though the lecture says dry and sterile.",
     "notes": [
-     "The lecture says a dry sterile dressing.",
+     "Covering open wounds is right. The lecture says a dry sterile dressing, but the mock is taken to count this.",
      "The joint above and the joint below.",
      "Before and after.",
      "Unnecessary clothing is removed so the limb can be seen."

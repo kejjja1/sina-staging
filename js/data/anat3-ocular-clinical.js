@@ -3,7 +3,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
  "id": "anat3-ocular-clinical",
  "subject": "anat3",
  "group": "Faciomaxillary",
- "title": "Vascular supply and applied anatomy of the eye",
+ "title": "Clinical and applied anatomy of ocular muscles and eyeball",
  "sourceFile": "6. Clinical & Applied anatomy of Ocular muscles and eyeball.pptx (Facio-Maxillary Module, Dr Zehra Jamil)",
  "sourceUrl": "https://drive.google.com/file/d/1kUGjOo3l7SxGl11j20bUZ4c-pfQ5xTK-/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> This page follows the lecture: the ophthalmic artery and its branches, the venous drainage of the orbit, and the clinical conditions from strabismus and nystagmus to blowout fractures, ptosis, glaucoma and retinal detachment. Every fact was cross-checked against at least two references, listed at the bottom. This is anatomy teaching, not clinical guidance: treatment decisions belong to your professors and to qualified clinicians.",

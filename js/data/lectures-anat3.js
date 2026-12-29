@@ -335,12 +335,12 @@ SINA.lectures["anat3-orbit"] = {
     },
     {
      "src": "files/slides/anat3-ocular-clinical/17.jpg",
-     "lec": "Vascular supply and applied anatomy of the eye",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
      "n": 17
     },
     {
      "src": "files/slides/anat3-ocular-clinical/18.jpg",
-     "lec": "Vascular supply and applied anatomy of the eye",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
      "n": 18
     }
    ],
@@ -22402,7 +22402,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
  "id": "anat3-ocular-clinical",
  "subject": "anat3",
  "group": "Faciomaxillary",
- "title": "Vascular supply and applied anatomy of the eye",
+ "title": "Clinical and applied anatomy of ocular muscles and eyeball",
  "sourceFile": "6. Clinical & Applied anatomy of Ocular muscles and eyeball.pdf (Facio-Maxillary Module, Dr Zehra Jamil)",
  "sourceUrl": "https://drive.google.com/file/d/1iM5jz0YHhpnj5VPLiMbteZmKorC-5mVz/view?usp=drivesdk",
  "buildNote": "<strong>Built from the lecture slides.</strong> This page follows the lecture: the ophthalmic artery and its branches, the venous drainage of the orbit, and the clinical conditions from strabismus and nystagmus to blowout fractures, ptosis, glaucoma and retinal detachment. Every fact was cross-checked against at least two references, listed at the bottom. This is anatomy teaching, not clinical guidance: treatment decisions belong to your professors and to qualified clinicians.",
@@ -22687,7 +22687,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
  "mcqs": [
   {
    "q": "A vessel passes through the optic canal and supplies the eye. Which vessel is this?",
-   "slides": [{"src": "files/slides/anat3-ocular-clinical/05.jpg", "lec": "Vascular supply and applied anatomy of the eye", "n": 5}, {"src": "files/slides/anat3-ocular-clinical/04.jpg", "lec": "Vascular supply and applied anatomy of the eye", "n": 4}],
+   "slides": [{"src": "files/slides/anat3-ocular-clinical/05.jpg", "lec": "Clinical and applied anatomy of ocular muscles and eyeball", "n": 5}, {"src": "files/slides/anat3-ocular-clinical/04.jpg", "lec": "Clinical and applied anatomy of ocular muscles and eyeball", "n": 4}],
    "options": [
     "Ophthalmic artery",
     "Inferior orbital artery",
@@ -22815,7 +22815,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-clinical/03.jpg",
-     "lec": "Vascular supply and applied anatomy of the eye",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
      "n": 3
     }
    ]
@@ -22912,14 +22912,14 @@ SINA.lectures["anat3-ocular-clinical"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-clinical/07.jpg",
-     "lec": "Vascular supply and applied anatomy of the eye",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
      "n": 7
     }
    ]
   },
   {
    "q": "Palpebral arteries:",
-   "slides": [{"src": "files/slides/anat3-ocular-clinical/07.jpg", "lec": "Vascular supply and applied anatomy of the eye", "n": 7}],
+   "slides": [{"src": "files/slides/anat3-ocular-clinical/07.jpg", "lec": "Clinical and applied anatomy of ocular muscles and eyeball", "n": 7}],
    "beyond": true,
    "options": [
     "The medial palpebral arteries anastomose with lateral palpebral branches of the lacrimal artery",
@@ -23051,7 +23051,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-clinical/08.jpg",
-     "lec": "Vascular supply and applied anatomy of the eye",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
      "n": 8
     }
    ]
@@ -23126,7 +23126,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-clinical/08.jpg",
-     "lec": "Vascular supply and applied anatomy of the eye",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
      "n": 8
     }
    ]
@@ -23196,7 +23196,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-clinical/09.jpg",
-     "lec": "Vascular supply and applied anatomy of the eye",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
      "n": 9
     }
    ]
@@ -23266,7 +23266,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-clinical/10.jpg",
-     "lec": "Vascular supply and applied anatomy of the eye",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
      "n": 10
     }
    ]
@@ -23311,7 +23311,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-clinical/12.jpg",
-     "lec": "Vascular supply and applied anatomy of the eye",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
      "n": 12
     }
    ]
@@ -23381,7 +23381,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-clinical/14.jpg",
-     "lec": "Vascular supply and applied anatomy of the eye",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
      "n": 14
     }
    ]
@@ -23447,7 +23447,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-clinical/18.jpg",
-     "lec": "Vascular supply and applied anatomy of the eye",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
      "n": 18
     }
    ]
@@ -23517,7 +23517,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-clinical/18.jpg",
-     "lec": "Vascular supply and applied anatomy of the eye",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
      "n": 18
     }
    ]
@@ -23558,14 +23558,14 @@ SINA.lectures["anat3-ocular-clinical"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-clinical/18.jpg",
-     "lec": "Vascular supply and applied anatomy of the eye",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
      "n": 18
     }
    ]
   },
   {
    "q": "Ptosis:",
-   "slides": [{"src": "files/slides/anat3-ocular-clinical/21.jpg", "lec": "Vascular supply and applied anatomy of the eye", "n": 21}],
+   "slides": [{"src": "files/slides/anat3-ocular-clinical/21.jpg", "lec": "Clinical and applied anatomy of ocular muscles and eyeball", "n": 21}],
    "beyond": true,
    "options": [
     "Can follow damage to the oculomotor nerve",
@@ -23731,7 +23731,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-clinical/28.jpg",
-     "lec": "Vascular supply and applied anatomy of the eye",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
      "n": 28
     }
    ]
@@ -23815,7 +23815,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-clinical/29.jpg",
-     "lec": "Vascular supply and applied anatomy of the eye",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
      "n": 29
     }
    ]
@@ -23881,14 +23881,14 @@ SINA.lectures["anat3-ocular-clinical"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-clinical/30.jpg",
-     "lec": "Vascular supply and applied anatomy of the eye",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
      "n": 30
     }
    ]
   },
   {
    "q": "Glaucoma:",
-   "slides": [{"src": "files/slides/anat3-ocular-clinical/33.jpg", "lec": "Vascular supply and applied anatomy of the eye", "n": 33}],
+   "slides": [{"src": "files/slides/anat3-ocular-clinical/33.jpg", "lec": "Clinical and applied anatomy of ocular muscles and eyeball", "n": 33}],
    "options": [
     "In the open-angle form, pressure rises high and suddenly",
     "In the closed-angle form, pressure rises high and suddenly",
@@ -23986,7 +23986,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-clinical/34.jpg",
-     "lec": "Vascular supply and applied anatomy of the eye",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
      "n": 34
     }
    ]
@@ -24080,7 +24080,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-clinical/39.jpg",
-     "lec": "Vascular supply and applied anatomy of the eye",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
      "n": 39
     }
    ]
@@ -24154,14 +24154,14 @@ SINA.lectures["anat3-ocular-clinical"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-clinical/47.jpg",
-     "lec": "Vascular supply and applied anatomy of the eye",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
      "n": 47
     }
    ]
   },
   {
    "q": "A blocked vessel causes a right-sided infarction of the pons that damages the nucleus of the right sixth cranial nerve. This gives a paralytic squint, with one eye turned further inward than the other. Which muscle is most likely involved?",
-   "slides": [{"src": "files/slides/anat3-ocular-clinical/10.jpg", "lec": "Vascular supply and applied anatomy of the eye", "n": 10}],
+   "slides": [{"src": "files/slides/anat3-ocular-clinical/10.jpg", "lec": "Clinical and applied anatomy of ocular muscles and eyeball", "n": 10}],
    "beyond": true,
    "options": [
     "medial rectus muscle of right eye",
@@ -24265,7 +24265,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-clinical/36.jpg",
-     "lec": "Vascular supply and applied anatomy of the eye",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
      "n": 36
     }
    ]
@@ -24514,7 +24514,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
     },
     {
      "src": "files/slides/anat3-ocular-clinical/21.jpg",
-     "lec": "Vascular supply and applied anatomy of the eye",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
      "n": 21
     },
     {
@@ -24526,7 +24526,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
   },
   {
    "q": "A 30-year-old woman has had worsening morning headaches and vomiting for three weeks. Fundoscopy shows both optic discs swollen; her vision is still fairly good and eye pressure is normal. Why does a pressure problem inside the skull show up at the optic disc?",
-   "slides": [{"src": "files/slides/anat3-ocular-clinical/30.jpg", "lec": "Vascular supply and applied anatomy of the eye", "n": 30}],
+   "slides": [{"src": "files/slides/anat3-ocular-clinical/30.jpg", "lec": "Clinical and applied anatomy of ocular muscles and eyeball", "n": 30}],
    "options": [
     "The raised pressure squeezes the central retinal artery where it runs through the bony optic canal",
     "The pressure blocks the superior ophthalmic vein in the inferior orbital fissure",
@@ -24584,7 +24584,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
   },
   {
    "q": "A 38-year-old man has a complete left facial nerve palsy. Which eye findings are expected on the left? (choose all)",
-   "slides": [{"src": "files/slides/anat3-ocular-clinical/22.jpg", "lec": "Vascular supply and applied anatomy of the eye", "n": 22}],
+   "slides": [{"src": "files/slides/anat3-ocular-clinical/22.jpg", "lec": "Clinical and applied anatomy of ocular muscles and eyeball", "n": 22}],
    "options": [
     "The eye cannot be closed",
     "The upper lid droops over the eye",
@@ -24664,7 +24664,7 @@ SINA.lectures["anat3-ocular-clinical"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-clinical/10.jpg",
-     "lec": "Vascular supply and applied anatomy of the eye",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
      "n": 10
     }
    ],
@@ -24694,12 +24694,12 @@ SINA.lectures["anat3-ocular-clinical"] = {
    "slides": [
     {
      "src": "files/slides/anat3-ocular-clinical/05.jpg",
-     "lec": "Vascular supply and applied anatomy of the eye",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
      "n": 5
     },
     {
      "src": "files/slides/anat3-ocular-clinical/04.jpg",
-     "lec": "Vascular supply and applied anatomy of the eye",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
      "n": 4
     }
    ],
@@ -117771,7 +117771,7 @@ SINA.lectures["anat3-face-orbit-practice"] = {
   },
   {
    "q": "In a facial nerve palsy, on the affected side:",
-   "slides": [{"src": "files/slides/anat3-ocular-clinical/22.jpg", "lec": "Vascular supply and applied anatomy of the eye", "n": 22}],
+   "slides": [{"src": "files/slides/anat3-ocular-clinical/22.jpg", "lec": "Clinical and applied anatomy of ocular muscles and eyeball", "n": 22}],
    "options": [
     "The eyebrow cannot be raised",
     "The forehead cannot wrinkle",

@@ -46,7 +46,7 @@ SINA.cases = (SINA.cases || []).concat([
      },
      {
       "src": "files/slides/anat3-ocular-clinical/03.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 3
      },
      {

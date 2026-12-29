@@ -27,17 +27,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/anat3-ocular-clinical/03.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 3
      },
      {
       "src": "files/slides/anat3-ocular-clinical/05.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 5
      },
      {
       "src": "files/slides/anat3-ocular-clinical/08.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 8
      }
     ],
@@ -79,17 +79,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/anat3-ocular-clinical/17.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 17
      },
      {
       "src": "files/slides/anat3-ocular-clinical/18.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 18
      },
      {
       "src": "files/slides/anat3-ocular-clinical/19.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 19
      },
      {
@@ -136,17 +136,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/anat3-ocular-clinical/17.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 17
      },
      {
       "src": "files/slides/anat3-ocular-clinical/18.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 18
      },
      {
       "src": "files/slides/anat3-ocular-clinical/19.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 19
      },
      {
@@ -199,7 +199,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/anat3-ocular-clinical/09.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 9
      },
      {
@@ -251,7 +251,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/anat3-ocular-clinical/47.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 47
      },
      {
@@ -308,12 +308,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/anat3-ocular-clinical/35.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 35
      },
      {
       "src": "files/slides/anat3-ocular-clinical/46.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 46
      },
      {
@@ -360,7 +360,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/anat3-ocular-clinical/30.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 30
      },
      {
@@ -427,12 +427,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/anat3-ocular-clinical/40.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 40
      },
      {
       "src": "files/slides/anat3-ocular-clinical/44.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 44
      }
     ],
@@ -474,17 +474,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/anat3-ocular-clinical/14.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 14
      },
      {
       "src": "files/slides/anat3-ocular-clinical/15.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 15
      },
      {
       "src": "files/slides/anat3-ocular-clinical/16.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 16
      }
     ],
@@ -527,12 +527,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/anat3-ocular-clinical/21.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 21
      },
      {
       "src": "files/slides/anat3-ocular-clinical/22.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 22
      },
      {
@@ -590,7 +590,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/anat3-ocular-clinical/29.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 29
      },
      {
@@ -648,12 +648,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     "slides": [
      {
       "src": "files/slides/anat3-ocular-clinical/23.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 23
      },
      {
       "src": "files/slides/anat3-ocular-clinical/24.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 24
      },
      {

@@ -6859,12 +6859,12 @@ SINA.papers = [
     "slides": [
      {
       "src": "files/slides/anat3-ocular-clinical/03.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 3
      },
      {
       "src": "files/slides/anat3-ocular-clinical/05.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 5
      }
     ]
@@ -6892,7 +6892,7 @@ SINA.papers = [
     "slides": [
      {
       "src": "files/slides/anat3-ocular-clinical/47.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 47
      }
     ]
@@ -6922,7 +6922,7 @@ SINA.papers = [
     "slides": [
      {
       "src": "files/slides/anat3-ocular-clinical/18.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 18
      }
     ]
@@ -6952,12 +6952,12 @@ SINA.papers = [
     "slides": [
      {
       "src": "files/slides/anat3-ocular-clinical/21.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 21
      },
      {
       "src": "files/slides/anat3-ocular-clinical/22.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 22
      }
     ]
@@ -6987,7 +6987,7 @@ SINA.papers = [
     "slides": [
      {
       "src": "files/slides/anat3-ocular-clinical/30.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 30
      }
     ]
@@ -15024,7 +15024,7 @@ SINA.papers = [
  {
   "id": "anat3-mcq-p3-s3",
   "subject": "anat3",
-  "title": "Midterm MCQs, Part 3 (Eye): Vascular supply and applied anatomy of the eye",
+  "title": "Midterm MCQs, Part 3 (Eye): Clinical and applied anatomy of ocular muscles and eyeball",
   "year": "Practice",
   "note": "27 questions, one correct answer each. These are questions 65 to 91 of the Part 3 PDF, in the same order.",
   "links": [
@@ -18602,7 +18602,7 @@ SINA.papers = [
     "slides": [
      {
       "src": "files/slides/anat3-ocular-clinical/10.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 10
      }
     ],
@@ -18651,12 +18651,12 @@ SINA.papers = [
     "slides": [
      {
       "src": "files/slides/anat3-ocular-clinical/05.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 5
      },
      {
       "src": "files/slides/anat3-ocular-clinical/04.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 4
      }
     ]

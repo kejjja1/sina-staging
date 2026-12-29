@@ -507,7 +507,7 @@ SINA.cases = (SINA.cases || []).concat([
     "slides": [
      {
       "src": "files/slides/anat3-ocular-clinical/09.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 9
      },
      {
@@ -977,12 +977,12 @@ SINA.cases = (SINA.cases || []).concat([
     "slides": [
      {
       "src": "files/slides/anat3-ocular-clinical/14.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 14
      },
      {
       "src": "files/slides/anat3-ocular-clinical/15.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 15
      }
     ],
@@ -1050,7 +1050,7 @@ SINA.cases = (SINA.cases || []).concat([
      },
      {
       "src": "files/slides/anat3-ocular-clinical/09.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 9
      }
     ],
@@ -1445,7 +1445,7 @@ SINA.cases = (SINA.cases || []).concat([
      },
      {
       "src": "files/slides/anat3-ocular-clinical/47.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 47
      }
     ],
@@ -1537,7 +1537,7 @@ SINA.cases = (SINA.cases || []).concat([
      },
      {
       "src": "files/slides/anat3-ocular-clinical/39.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 39
      },
      {
@@ -1741,7 +1741,7 @@ SINA.cases = (SINA.cases || []).concat([
     "slides": [
      {
       "src": "files/slides/anat3-ocular-clinical/18.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 18
      },
      {
@@ -1775,7 +1775,7 @@ SINA.cases = (SINA.cases || []).concat([
     "slides": [
      {
       "src": "files/slides/anat3-ocular-clinical/18.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 18
      },
      {
@@ -1829,7 +1829,7 @@ SINA.cases = (SINA.cases || []).concat([
     "slides": [
      {
       "src": "files/slides/anat3-ocular-clinical/18.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 18
      },
      {
@@ -1913,17 +1913,17 @@ SINA.cases = (SINA.cases || []).concat([
     "slides": [
      {
       "src": "files/slides/anat3-ocular-clinical/03.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 3
      },
      {
       "src": "files/slides/anat3-ocular-clinical/08.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 8
      },
      {
       "src": "files/slides/anat3-ocular-clinical/05.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 5
      }
     ],
@@ -1952,12 +1952,12 @@ SINA.cases = (SINA.cases || []).concat([
      },
      {
       "src": "files/slides/anat3-ocular-clinical/08.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 8
      },
      {
       "src": "files/slides/anat3-ocular-clinical/04.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 4
      }
     ],
@@ -1986,7 +1986,7 @@ SINA.cases = (SINA.cases || []).concat([
      },
      {
       "src": "files/slides/anat3-ocular-clinical/08.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 8
      },
      {
@@ -2020,7 +2020,7 @@ SINA.cases = (SINA.cases || []).concat([
      },
      {
       "src": "files/slides/anat3-ocular-clinical/34.jpg",
-      "lec": "Vascular supply and applied anatomy of the eye",
+      "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 34
      }
     ],

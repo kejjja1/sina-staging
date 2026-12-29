@@ -15,7 +15,7 @@ SINA.subjects = [
         { id: "anat3-eyeball-1", title: "Anatomy of the eyeball I" },
         { id: "anat3-ocular-muscles", title: "Anatomy of the eyeball II" },
         { id: "anat3-eye-innervation", title: "Motor and sensory innervation of the eye and its appendages" },
-        { id: "anat3-ocular-clinical", title: "Vascular supply and applied anatomy of the eye" },
+        { id: "anat3-ocular-clinical", title: "Clinical and applied anatomy of ocular muscles and eyeball" },
         { id: "anat3-face-orbit-practice", title: "Practice MCQs: face, eyeball, orbit and eye muscles" }
       ]},
       { name: "ENT", items: [

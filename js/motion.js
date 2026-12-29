@@ -10,6 +10,8 @@
   var REDUCE = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   var FINE = window.matchMedia && matchMedia("(hover: hover) and (pointer: fine)").matches;
   var gsap = window.gsap;
+  /* Less motion (Customize): GSAP tweens jump to their end */
+  if (gsap && document.documentElement.hasAttribute("data-less-motion")) { try { gsap.globalTimeline.timeScale(10000); } catch (e) {} }
 
   /* ---------- idle: after 15 s without touch, mouse or keys, the decorative loops (heartbeat trace,
      blood cells, caduceus) pause, and they start again on the next movement. A page left open while

@@ -138,7 +138,8 @@
     if (!box) return;
     if (!COLLECT) { var sec = document.getElementById("cz-priv"); if (sec) sec.remove(); return; }
     var on = pref() !== "off";
-    box.innerHTML = '<div class="cz-row"><span class="cz-l" id="lb-sst">Anonymous answer statistics<small>' + esc("Helps fix bad questions by counting which options people pick. No name, account or email.") + '</small></span>' +
+    var tr = window.SinaT || function (k) { return { "cz.stats": "Anonymous answer statistics", "cz.stats.d": "Helps fix bad questions by counting which options people pick. No name, account or email." }[k]; };
+    box.innerHTML = '<div class="cz-row"><span class="cz-l" id="lb-sst">' + esc(tr("cz.stats")) + '<small>' + esc(tr("cz.stats.d")) + '</small></span>' +
       '<button type="button" role="switch" class="cz-sw" id="sst-setting" aria-checked="' + on + '" aria-labelledby="lb-sst"><i></i></button></div>';
     box.querySelector("#sst-setting").addEventListener("click", function () { setPref(pref() !== "off" ? "off" : "on"); var n = document.getElementById("sst-note"); if (n) n.remove(); });
   }

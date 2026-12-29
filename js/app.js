@@ -62,6 +62,7 @@
   }, true);
 
   /* ---------- settings menu (light or dark) and suggestion button ---------- */
+  window.SinaT = function (k) { return T(k); };
   var setBtn = document.getElementById("settings-btn"), setMenu = document.getElementById("settings-menu");
   /* the choice is light, dark or auto (follows the phone or computer); the page itself is always drawn light or dark */
   function applyTheme(c) {
@@ -5043,58 +5044,71 @@
   }
   /* ---------- Customize: every preference in one place, each one takes effect straight away ---------- */
   function customizeView() {
-    function seg(k, label, opts, cur, attrs) {
-      return '<div class="cz-row"><span class="cz-l" id="cz-' + k + '">' + label + '</span><div class="cz-seg" role="radiogroup" aria-labelledby="cz-' + k + '">' + opts.map(function (o) {
-        return '<button type="button" role="radio" data-seg="' + k + '" data-v="' + o[0] + '" aria-checked="' + (String(cur) === o[0]) + '"' + (o[2] ? " disabled" : "") + ">" + esc(o[1]) + "</button>";
+    var D = document.documentElement;
+    function seg(k, label, opts, cur) {
+      return '<div class="cz-row"><span class="cz-l" id="cz-' + k + '">' + esc(label) + '</span><div class="cz-seg" role="radiogroup" aria-labelledby="cz-' + k + '">' + opts.map(function (o) {
+        return '<button type="button" role="radio" data-seg="' + k + '" data-v="' + o[0] + '" aria-checked="' + (String(cur) === o[0]) + '">' + esc(o[1]) + "</button>";
       }).join("") + "</div></div>";
     }
-    function sw(k, label, desc, def) {
-      var on = store.get(k, def);
-      return '<div class="cz-row"><span class="cz-l" id="lb-' + k.replace(":", "-") + '">' + label + (desc ? "<small>" + desc + "</small>" : "") + '</span><button type="button" role="switch" class="cz-sw" data-k="' + k + '" data-def="' + def + '" aria-checked="' + on + '" aria-labelledby="lb-' + k.replace(":", "-") + '"><i></i></button></div>';
+    function sw(k, key, def) {
+      var on = store.get(k, def), id = "lb-" + k.replace(":", "-");
+      return '<div class="cz-row"><span class="cz-l" id="' + id + '">' + esc(T(key)) + "<small>" + esc(T(key + ".d")) + '</small></span><button type="button" role="switch" class="cz-sw" data-k="' + k + '" aria-checked="' + on + '" aria-labelledby="' + id + '"><i></i></button></div>';
     }
-    var langs = (S.languages || [{ id: "en", label: "English", available: true }]);
-    var html = '<div class="wrap cz"><p class="crumbs"><a href="#/">Home</a> / Customize</p><h1>Customize Sina</h1><p class="meta">Changes save on this device and work straight away.</p>' +
-      '<section class="cz-sec" id="cz-look"><h2>Look</h2>' +
-        seg("theme", "Theme", [["light", "Light"], ["dark", "Dark"], ["auto", "Auto"]], theme) +
-        seg("text", "Text size", [["s", "Small"], ["m", "Medium"], ["l", "Large"]], store.get("sina:textSize", "m")) +
-        sw("sina:lessMotion", "Less motion", "Turns off animations and sliding", false) + "</section>" +
-      '<section class="cz-sec" id="cz-q"><h2>Questions</h2>' +
-        sw("sina:autoSlide", "Open the slide after I answer", "Shows the lecture slide without a tap", false) +
-        sw("sina:hlOn", "Green highlight on slides", "Marks the part of the slide that answers", true) +
-        sw("sina:diagq", "Diagram questions", "Questions where you name a part of a diagram", true) +
-        sw("sina:m3dq", "3D model questions", "Questions on a 3D model you can turn", true) + "</section>" +
-      '<section class="cz-sec" id="cz-study"><h2>Study</h2>' +
-        seg("count", "Questions per quiz", [["10", "10"], ["20", "20"], ["40", "40"], ["all", "All"]], store.get("sina:qcount", "20")) + "</section>" +
-      '<section class="cz-sec" id="cz-lang"><h2>Language</h2>' +
-        seg("lang", "Menus", langs.map(function (l) { return [l.id, l.label || l.id.toUpperCase(), !l.available]; }), S.lang) +
-        (langs.some(function (l) { return !l.available; }) ? '<p class="cz-note">French menus are coming soon. Lectures already have a Français tab.</p>' : "") + "</section>" +
-      '<section class="cz-sec" id="cz-priv"><h2>Privacy</h2><div id="cz-stats"></div></section></div>';
-    setView(html, "Customize");
+    var FONTS = [["sina", "Instrument Sans"], ["atkinson", "Atkinson Hyperlegible"], ["lexend", "Lexend"], ["system", "system-ui"], ["serif", "Fraunces"]];
+    var COLS = [["sina", "#14753f"], ["blue", "#1d5fb3"], ["purple", "#6a3fb5"], ["rose", "#b8336a"], ["teal", "#0f766e"]];
+    var font = store.get("sina:font", "sina"), acc = store.get("sina:accent", "sina");
+    var langs = S.languages || [{ id: "en", label: "English", available: true }];
+    var html = '<div class="wrap cz"><p class="crumbs"><a href="#/">' + esc(T("nav.home")) + "</a> / " + esc(T("cz.crumb")) + "</p><h1>" + esc(T("cz.title")) + '</h1><p class="meta">' + esc(T("cz.meta")) + "</p>" +
+      '<section class="cz-sec" id="cz-look"><h2>' + esc(T("cz.look")) + "</h2>" +
+        seg("theme", T("cz.theme"), [["light", T("menu.light")], ["dark", T("menu.dark")], ["auto", T("menu.auto")]], theme) +
+        '<div class="cz-blk"><span class="cz-l" id="cz-font">' + esc(T("cz.font")) + '</span><div class="cz-pick" role="radiogroup" aria-labelledby="cz-font">' + FONTS.map(function (f) {
+          return '<button type="button" role="radio" data-pick="font" data-v="' + f[0] + '" aria-checked="' + (font === f[0]) + '" style="font-family:' + (f[0] === "system" ? "system-ui, sans-serif" : '\'' + f[1] + '\', sans-serif') + '"><b>Aa</b>' + esc(T("cz.f." + f[0])) + "<span>" + esc(T("cz.f." + f[0] + ".d")) + "</span></button>";
+        }).join("") + "</div></div>" +
+        '<div class="cz-blk"><span class="cz-l" id="cz-acc">' + esc(T("cz.accent")) + '</span><div class="cz-sw-row" role="radiogroup" aria-labelledby="cz-acc">' + COLS.map(function (c) {
+          return '<button type="button" role="radio" class="cz-dot" data-pick="accent" data-v="' + c[0] + '" aria-checked="' + (acc === c[0]) + '" aria-label="' + esc(T("cz.c." + c[0])) + '" data-tip="' + esc(T("cz.c." + c[0])) + '" style="background:' + c[1] + '"></button>';
+        }).join("") + "</div></div>" +
+        seg("text", T("cz.text"), [["s", T("cz.small")], ["m", T("cz.medium")], ["l", T("cz.large")]], store.get("sina:textSize", "m")) +
+        seg("spacing", T("cz.spacing"), [["normal", T("cz.normal")], ["roomy", T("cz.roomy")]], store.get("sina:spacing", "normal")) +
+        sw("sina:serifHeads", "cz.serifHeads", true) + sw("sina:contrast", "cz.contrast", false) + sw("sina:lessMotion", "cz.motion", false) + "</section>" +
+      '<section class="cz-sec" id="cz-q"><h2>' + esc(T("cz.questions")) + "</h2>" +
+        sw("sina:autoSlide", "cz.autoSlide", false) + sw("sina:hlOn", "cz.hl", true) + sw("sina:diagq", "cz.diag", true) + sw("sina:m3dq", "cz.m3d", true) + "</section>" +
+      '<section class="cz-sec" id="cz-lang"><h2>' + esc(T("cz.lang")) + "</h2>" +
+        seg("lang", T("cz.menus"), langs.filter(function (l) { return l.available; }).map(function (l) { return [l.id, (l.label || l.id) + (l.beta ? " " + T("lang.beta") : "")]; }), S.lang) +
+        '<p class="cz-note">' + esc(T("cz.frNote")) + "</p></section>" +
+      '<section class="cz-sec" id="cz-priv"><h2>' + esc(T("cz.privacy")) + '</h2><div id="cz-stats"></div></section></div>';
+    setView(html, T("cz.crumb"));
     var app = document.getElementById("app");
-    app.querySelectorAll(".cz-seg button").forEach(function (b) {
+    function attr(n, v, off) { if (v === off || v === false || v == null) D.removeAttribute(n); else D.setAttribute(n, v === true ? "" : v); }
+    app.querySelectorAll(".cz-seg button, [data-pick]").forEach(function (b) {
       b.addEventListener("click", function () {
-        var k = b.dataset.seg, v = b.dataset.v;
+        var k = b.dataset.seg || b.dataset.pick, v = b.dataset.v;
         b.parentNode.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-checked", String(x === b)); });
         if (k === "theme") setTheme(v);
-        else if (k === "text") { store.set("sina:textSize", v); if (v === "m") document.documentElement.removeAttribute("data-text"); else document.documentElement.setAttribute("data-text", v); }
-        else if (k === "count") store.set("sina:qcount", v);
-        else if (k === "lang" && v !== S.lang) { S.lang = v; store.set("sina:lang", v); document.documentElement.setAttribute("lang", v); applyI18n(); renderProgMenu(); if (typeof renderDrawer === "function") renderDrawer(); }
+        else if (k === "text") { store.set("sina:textSize", v); attr("data-text", v, "m"); }
+        else if (k === "spacing") { store.set("sina:spacing", v); attr("data-spacing", v, "normal"); }
+        else if (k === "font") { store.set("sina:font", v); attr("data-font", v, "sina"); }
+        else if (k === "accent") { store.set("sina:accent", v); attr("data-accent", v, "sina"); }
+        else if (k === "lang" && v !== S.lang) { S.lang = v; store.set("sina:lang", v); D.setAttribute("lang", v); applyI18n(); acctLabel(); renderProgMenu(); if (typeof renderDrawer === "function") renderDrawer(); customizeView(); }
       });
     });
     app.querySelectorAll(".cz-sw").forEach(function (b) {
       b.addEventListener("click", function () {
         var k = b.dataset.k, on = b.getAttribute("aria-checked") !== "true";
         b.setAttribute("aria-checked", String(on)); store.set(k, on);
-        if (k === "sina:lessMotion") { if (on) document.documentElement.setAttribute("data-less-motion", ""); else document.documentElement.removeAttribute("data-less-motion"); }
-        if (k === "sina:hlOn") { if (on) document.documentElement.removeAttribute("data-no-hl"); else document.documentElement.setAttribute("data-no-hl", ""); }
+        if (k === "sina:hlOn") attr("data-no-hl", !on);
+        if (k === "sina:contrast") attr("data-contrast", on);
+        if (k === "sina:serifHeads") attr("data-plain-heads", !on);
+        /* Less motion reaches into every animation and the smooth scrolling, which are set up when the page loads,
+           so the page reloads once, right here, with the switch already in its new place */
+        if (k === "sina:lessMotion") setTimeout(function () { location.reload(); }, 150);
       });
     });
     if (window.SinaStats && SinaStats.renderSetting) SinaStats.renderSetting(); else { var cs = document.getElementById("cz-priv"); if (cs) cs.remove(); }
     setTimeout(function () {
-      coach("customize", [
-        { el: "#cz-look", t: "Your Sina, your way", b: "Theme, text size and motion live here now. Every change works straight away." },
-        { el: "#cz-q", t: "How questions look", b: "Choose if the slide opens by itself after you answer, and switch the green highlight or diagram questions off." },
-        { el: "#cz-study", t: "Quiz length", b: "Pick how many questions a quiz gives you when you start one." }
+      coach("customize2", [
+        { el: "#cz-look", t: T("cz.t1"), b: T("cz.t1b") },
+        { el: "#cz-q", t: T("cz.t2"), b: T("cz.t2b") },
+        { el: "#cz-lang", t: T("cz.t3"), b: T("cz.t3b") }
       ]);
     }, 400);
   }
@@ -6655,8 +6669,8 @@
   })();
   function acctLabel() {
     var l = document.getElementById("acct-label"), sub = document.getElementById("acct-sub"), av = document.getElementById("acct-av"), a = SinaSync.acc();
-    if (l) l.textContent = a ? a.user : "Account and sync";
-    if (sub) sub.textContent = a ? "Account and sync" : "Keep your progress on every device";
+    if (l) l.textContent = a ? a.user : T("menu.account");
+    if (sub) { sub.textContent = a ? T("menu.account") : T("menu.accountSub"); if (a) sub.removeAttribute("data-i18n"); else sub.setAttribute("data-i18n", "menu.accountSub"); }
     if (av) { av.classList.toggle("on", !!a); if (a) av.textContent = String(a.user).charAt(0).toUpperCase(); }
   }
   acctLabel();

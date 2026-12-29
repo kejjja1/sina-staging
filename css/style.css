@@ -3131,3 +3131,6 @@ select.tour-open option { padding: .3rem .5rem; }
 .hp-err { color: var(--bad, #b3261e); font-size: .82rem; }
 .hero-poll > * { transition: opacity .8s ease; }
 .hero-poll.hp-fade > * { opacity: 0; }
+.hero-poll { overflow: hidden; transition: height .8s ease; }
+.hp-x { flex: none; display: grid; place-items: center; width: 1.9rem; height: 1.9rem; margin: -.35rem -.4rem 0 0; border: 0; border-radius: 50%; background: transparent; color: var(--muted); font-size: 1.35rem; line-height: 1; cursor: pointer; }
+.hp-x:hover, .hp-x:focus-visible { background: var(--line); color: inherit; }

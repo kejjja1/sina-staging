@@ -7558,40 +7558,63 @@
       /* a new version took over: it loads by itself at a safe moment: right away if the tab is in the background,
          otherwise when the student comes back to the tab or moves to a page with nothing in progress (home, lists,
          progress...). Never during a quiz, flashcards, a paper, a game, the chat or a form, so nothing is lost.
-         Until then a small bar offers the refresh. */
-      var updReady = false;
+         Urgent releases (urgent.json "until" in the future, set only for an urgent fix) may also load between two
+         practice questions: when "Next" is pressed after an answer, the quiz is saved and reopens on the next question. */
+      var updReady = false, updUrgent = false;
       function updSafe() {
         var p = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
         var safe = !p.length || ["updates", "apps", "progress", "leaderboard", "papers", "privacy", "terms", "credits", "install", "reminders", "ignored"].indexOf(p[0]) >= 0 ||
           (p[0] === "subject" && (!p[2] || p[2] === "resources" || p[2] === "papers"));
         if (!safe) return false;
         if (document.querySelector("#app .qbar, #app .opt, #app .fc-stage, #app .exam-time")) return false;   /* a quiz, flashcards or an exam is on screen */
+        return calm();
+      }
+      function calm() {
         var a = document.activeElement;
         if (a && (a.tagName === "INPUT" || a.tagName === "TEXTAREA" || a.isContentEditable)) return false;   /* someone is typing */
-        if (document.querySelector(".rdlg, .fc-full, #welcome:not([hidden])") || document.body.classList.contains("noscroll")) return false;   /* a box or overlay is open */
+        if (document.querySelector(".rdlg, .fc-full, .coach, #welcome:not([hidden])") || document.body.classList.contains("noscroll")) return false;   /* a box or overlay is open */
         return true;
       }
-      function updLoad() {
-        if (!updReady || !updSafe()) return;
+      function updGuard() {
         try {   /* never more than one automatic reload in 10 minutes, so a problem can never cause a reload loop */
           var last = +sessionStorage.getItem("sina:autoReload") || 0;
-          if (Date.now() - last < 10 * 60 * 1000) return;
+          if (Date.now() - last < 10 * 60 * 1000) return false;
           sessionStorage.setItem("sina:autoReload", String(Date.now()));
-        } catch (e) { return; }
+          return true;
+        } catch (e) { return false; }
+      }
+      function updLoad() {
+        if (!updReady || !updSafe() || !updGuard()) return;
         location.reload();
       }
+      /* urgent mode only: "Next" after an answered practice question saves the quiz one question ahead and reloads into it */
+      document.addEventListener("click", function (e) {
+        if (!updReady || !updUrgent) return;
+        var btn = e.target && e.target.closest && e.target.closest("#app #fwd, #app #qnext");
+        if (!btn) return;
+        var p = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
+        if (["subject", "lecture", "practice", "mistakes", "saved", "weak", "resume"].indexOf(p[0]) < 0) return;
+        if (!document.querySelector("#app .qbar") || !document.querySelector("#app .opt.correct") || document.querySelector("#app .exam-time") || !calm()) return;
+        var r = store.get("sina:resume", null);
+        if (!r || !r.qs || (r.back !== location.hash && p[0] !== "resume") || Date.now() - r.t > 60 * 60 * 1000 || r.i + 1 >= r.qs.length) return;   /* last question: the score page comes next, leave it alone */
+        if (!updGuard()) return;
+        e.preventDefault(); e.stopImmediatePropagation();
+        r.i = r.i + 1; r.t = Date.now(); store.set("sina:resume", r);
+        location.replace(location.href.split("#")[0] + "#/resume");
+        location.reload();
+      }, true);
       window.addEventListener("hashchange", function () { setTimeout(function () { updLoad(); }, 300); });
       document.addEventListener("visibilitychange", function () { if (document.hidden || !updReady) return; updLoad(); });
       navigator.serviceWorker.addEventListener("controllerchange", function () {
         if (!hadSW) { hadSW = true; return; }
         updReady = true;
         if (document.hidden) updLoad();
-        if (document.getElementById("upd-bar")) return;
-        var b = document.createElement("div"); b.id = "upd-bar"; b.className = "upd-bar"; b.setAttribute("role", "status");
-        b.innerHTML = '<span>Sina was updated.</span><button type="button" class="btn small primary">Refresh</button><button type="button" class="upd-x" aria-label="Later">&times;</button>';
-        b.querySelector(".btn").onclick = function () { location.reload(); };
-        b.querySelector(".upd-x").onclick = function () { b.remove(); };
-        document.body.appendChild(b);
+        /* is this release marked urgent? a tiny file read from the network, never from the offline copy */
+        try {
+          fetch("urgent.json?t=" + Date.now(), { cache: "no-store" }).then(function (res) { return res.ok ? res.json() : null; }).then(function (u) {
+            if (u && u.until && Date.parse(u.until) > Date.now()) updUrgent = true;
+          }).catch(function () {});
+        } catch (err) {}
       });
     });
   }

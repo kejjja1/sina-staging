@@ -265,6 +265,11 @@ SINA.lectures["pathanat-intro"] = {
      "src": "files/slides/pathanat-intro/41.jpg",
      "lec": "Introduction to pathology",
      "n": 41
+    },
+    {
+     "src": "files/slides/pathanat-intro/42.jpg",
+     "lec": "Introduction to pathology",
+     "n": 42
     }
    ]
   },
@@ -4032,6 +4037,11 @@ SINA.lectures["pathanat-cell-injury"] = {
      "src": "files/slides/pathanat-cell-injury/67.jpg",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 67
+    },
+    {
+     "src": "files/slides/pathanat-cell-injury/73.jpg",
+     "lec": "Cell injury: causes and pathogenesis",
+     "n": 73
     }
    ]
   },

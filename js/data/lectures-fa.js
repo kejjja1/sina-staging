@@ -697,6 +697,11 @@ SINA.lectures["fa-protection"] = {
      "src": "files/slides/fa-protection/10.jpg",
      "lec": "Protection and alert",
      "n": 10
+    },
+    {
+     "src": "files/slides/fa-protection/11.jpg",
+     "lec": "Protection and alert",
+     "n": 11
     }
    ],
    "refs": [
@@ -2300,6 +2305,11 @@ SINA.lectures["fa-protection"] = {
      "src": "files/slides/fa-protection/39.jpg",
      "lec": "Protection and alert",
      "n": 39
+    },
+    {
+     "src": "files/slides/fa-protection/38.jpg",
+     "lec": "Protection and alert",
+     "n": 38
     }
    ],
    "refs": [
@@ -2841,7 +2851,18 @@ SINA.lectures["fa-protection"] = {
   },
   {
    "q": "A woman 34 weeks pregnant is eating in a restaurant when a piece of meat goes down the wrong way. At first she coughs hard and says she is fine. A minute later she cannot speak or cough, makes no sound, holds her throat with both hands, and her lips are turning blue. Which statements about her care are right?",
-   "slides": [{"src": "files/slides/fa-protection/41.jpg", "lec": "Protection and alert", "n": 41}, {"src": "files/slides/fa-protection/38.jpg", "lec": "Protection and alert", "n": 38}],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/41.jpg",
+     "lec": "Protection and alert",
+     "n": 41
+    },
+    {
+     "src": "files/slides/fa-protection/38.jpg",
+     "lec": "Protection and alert",
+     "n": 38
+    }
+   ],
    "options": [
     "While she could still talk and cough hard, encouraging her to cough and watching her was the right care",
     "Now that she cannot cough or speak, sharp back blows between the shoulder blades come first",
@@ -2904,7 +2925,18 @@ SINA.lectures["fa-protection"] = {
   },
   {
    "q": "In a workshop, a man lies motionless next to a frayed power cable in a pool of water. A colleague shouts that he is not breathing and runs towards him to pull him clear. You are the first trained person there. What is your first action?",
-   "slides": [{"src": "files/slides/fa-protection/10.jpg", "lec": "Protection and alert", "n": 10}, {"src": "files/slides/fa-protection/07.jpg", "lec": "Protection and alert", "n": 7}],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/10.jpg",
+     "lec": "Protection and alert",
+     "n": 10
+    },
+    {
+     "src": "files/slides/fa-protection/07.jpg",
+     "lec": "Protection and alert",
+     "n": 7
+    }
+   ],
    "options": [
     "Start chest compressions where he lies, since he may be in cardiac arrest",
     "Check his breathing for 10 seconds, since the primary survey comes first",
@@ -2959,7 +2991,18 @@ SINA.lectures["fa-protection"] = {
   },
   {
    "q": "A young man is found at the foot of a staircase after a fall. He does not respond, lies on his back, breathes with a loud snoring sound, and there is vomit in his mouth. The area is safe and 15 has been called. Which actions are right?",
-   "slides": [{"src": "files/slides/fa-protection/20.jpg", "lec": "Protection and alert", "n": 20}, {"src": "files/slides/fa-protection/31.jpg", "lec": "Protection and alert", "n": 31}],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/20.jpg",
+     "lec": "Protection and alert",
+     "n": 20
+    },
+    {
+     "src": "files/slides/fa-protection/31.jpg",
+     "lec": "Protection and alert",
+     "n": 31
+    }
+   ],
    "beyond": true,
    "options": [
     "Tilt the head well back, since snoring means the tongue is blocking the airway",
@@ -3023,7 +3066,18 @@ SINA.lectures["fa-protection"] = {
   },
   {
    "q": "A man is led out of a smoky kitchen fire. He is awake and talks in a hoarse voice, but each breath in makes a high-pitched noise, his lips look bluish, and the back of one hand is red and blistered. The scene is now safe. What does the primary survey make your priority?",
-   "slides": [{"src": "files/slides/fa-protection/21.jpg", "lec": "Protection and alert", "n": 21}, {"src": "files/slides/fa-protection/14.jpg", "lec": "Protection and alert", "n": 14}],
+   "slides": [
+    {
+     "src": "files/slides/fa-protection/21.jpg",
+     "lec": "Protection and alert",
+     "n": 21
+    },
+    {
+     "src": "files/slides/fa-protection/14.jpg",
+     "lec": "Protection and alert",
+     "n": 14
+    }
+   ],
    "options": [
     "His burned hand: cool it first, since a burn deepens with every minute",
     "His airway and breathing: call 15 now and keep checking his breathing",
@@ -29725,7 +29779,13 @@ SINA.lectures["fa-case-brain-abscess"] = {
  "mcqs": [
   {
    "q": "He was well last week and is comatose today. This means:",
-   "slides": [{"src": "files/slides/fa-neural/23.jpg", "lec": "Neural function: intracranial pressure", "n": 23}],
+   "slides": [
+    {
+     "src": "files/slides/fa-neural/23.jpg",
+     "lec": "Neural function: intracranial pressure",
+     "n": 23
+    }
+   ],
    "options": [
     "The lesion grew slowly and his compensation failed suddenly",
     "The lesion appeared suddenly",
@@ -29749,7 +29809,13 @@ SINA.lectures["fa-case-brain-abscess"] = {
   },
   {
    "q": "What does a convulsion do to ICP in a patient with a brain mass?",
-   "slides": [{"src": "files/slides/fa-neural/14.jpg", "lec": "Neural function: intracranial pressure", "n": 14}],
+   "slides": [
+    {
+     "src": "files/slides/fa-neural/14.jpg",
+     "lec": "Neural function: intracranial pressure",
+     "n": 14
+    }
+   ],
    "beyond": true,
    "options": [
     "Raises it through more cerebral blood flow and volume",
@@ -29774,7 +29840,13 @@ SINA.lectures["fa-case-brain-abscess"] = {
   },
   {
    "q": "Why does the pupil on the side of the mass dilate first?",
-   "slides": [{"src": "files/slides/anat3-eye-innervation/08.jpg", "lec": "Motor and sensory innervation of the eye and its appendages", "n": 8}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-eye-innervation/08.jpg",
+     "lec": "Motor and sensory innervation of the eye and its appendages",
+     "n": 8
+    }
+   ],
    "beyond": true,
    "options": [
     "Uncal herniation compresses CN III, whose parasympathetic fibres lie on the outside",
@@ -29799,7 +29871,18 @@ SINA.lectures["fa-case-brain-abscess"] = {
   },
   {
    "q": "BP 120/60 mmHg, ICP 30 mmHg. His cerebral perfusion pressure is:",
-   "slides": [{"src": "files/slides/fa-neural/17.jpg", "lec": "Neural function: intracranial pressure", "n": 17}],
+   "slides": [
+    {
+     "src": "files/slides/fa-neural/17.jpg",
+     "lec": "Neural function: intracranial pressure",
+     "n": 17
+    },
+    {
+     "src": "files/slides/fa-neural/19.jpg",
+     "lec": "Neural function: intracranial pressure",
+     "n": 19
+    }
+   ],
    "beyond": true,
    "options": [
     "50 mmHg",
@@ -29872,7 +29955,13 @@ SINA.lectures["fa-case-brain-abscess"] = {
   },
   {
    "q": "Dexamethasone helps here but not in head trauma because:",
-   "slides": [{"src": "files/slides/fa-neural/40.jpg", "lec": "Neural function: intracranial pressure", "n": 40}],
+   "slides": [
+    {
+     "src": "files/slides/fa-neural/40.jpg",
+     "lec": "Neural function: intracranial pressure",
+     "n": 40
+    }
+   ],
    "beyond": true,
    "options": [
     "The abscess oedema is vasogenic, trauma oedema mainly cytotoxic",
@@ -29897,7 +29986,18 @@ SINA.lectures["fa-case-brain-abscess"] = {
   },
   {
    "q": "Why does the abscess need surgical drainage as well as antibiotics?",
-   "slides": [{"src": "files/slides/fa-neural/42.jpg", "lec": "Neural function: intracranial pressure", "n": 42}, {"src": "files/slides/fa-neural/14.jpg", "lec": "Neural function: intracranial pressure", "n": 14}],
+   "slides": [
+    {
+     "src": "files/slides/fa-neural/42.jpg",
+     "lec": "Neural function: intracranial pressure",
+     "n": 42
+    },
+    {
+     "src": "files/slides/fa-neural/14.jpg",
+     "lec": "Neural function: intracranial pressure",
+     "n": 14
+    }
+   ],
    "options": [
     "The pus is a volume in a closed skull and drainage lowers pressure fastest",
     "Antibiotics never cross the barrier",

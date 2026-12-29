@@ -430,6 +430,11 @@ SINA.lectures["parasito-intro"] = {
      "src": "files/slides/parasito-intro/21.jpg",
      "lec": "Introduction to parasitology",
      "n": 21
+    },
+    {
+     "src": "files/slides/parasito-intro/20.jpg",
+     "lec": "Introduction to parasitology",
+     "n": 20
     }
    ]
   },
@@ -2376,6 +2381,11 @@ SINA.lectures["parasito-flagellates"] = {
      "src": "files/slides/parasito-flagellates/07.jpg",
      "lec": "Intestinal and urogenital flagellates",
      "n": 7
+    },
+    {
+     "src": "files/slides/parasito-flagellates/03.jpg",
+     "lec": "Intestinal and urogenital flagellates",
+     "n": 3
     }
    ]
   },
@@ -3026,6 +3036,11 @@ SINA.lectures["parasito-coccidiosis"] = {
      "src": "files/slides/parasito-coccidiosis/02.jpg",
      "lec": "Intestinal coccidioses and",
      "n": 2
+    },
+    {
+     "src": "files/slides/parasito-coccidiosis/05.jpg",
+     "lec": "Intestinal coccidioses and",
+     "n": 5
     }
    ]
   },
@@ -3812,6 +3827,11 @@ SINA.lectures["parasito-malaria"] = {
      "src": "files/slides/parasito-malaria/24.jpg",
      "lec": "Malaria",
      "n": 24
+    },
+    {
+     "src": "files/slides/parasito-malaria/07.jpg",
+     "lec": "Malaria",
+     "n": 7
     }
    ]
   },

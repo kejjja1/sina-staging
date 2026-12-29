@@ -356,6 +356,11 @@ SINA.lectures["history-physiology"] = {
      "src": "files/slides/history-physiology/21.jpg",
      "lec": "History of physiology",
      "n": 21
+    },
+    {
+     "src": "files/slides/history-physiology/22.jpg",
+     "lec": "History of physiology",
+     "n": 22
     }
    ]
   },
@@ -3023,6 +3028,11 @@ SINA.lectures["history-pharmacology"] = {
      "src": "files/slides/history-pharmacology/19.jpg",
      "lec": "History of pharmacology",
      "n": 19
+    },
+    {
+     "src": "files/slides/history-pharmacology/15.jpg",
+     "lec": "History of pharmacology",
+     "n": 15
     }
    ]
   },

@@ -2632,19 +2632,43 @@
     var h = slidesHTML0(q);
     return q.beyond && q.slides && q.slides.length ? h + '<p class="src q-beyond"><span class="sh-beyond">Beyond the course</span> Part of this answer is not on the slides.</p>' : h;
   }
-  function slidesHTML0(q) {
-    if (!q.slides || !q.slides.length) return q.beyond ? '<p class="src q-beyond"><span class="sh-beyond">Beyond the course</span> No slide in this lecture covers this point.</p>' : "";
-    var groups = [];
-    q.slides.forEach(function (s) { var g = groups.filter(function (x) { return x.lec === s.lec; })[0]; if (g) g.n.push(s.n); else groups.push({ lec: s.lec, n: [s.n] }); });
-    var unit = q.slides[0].unit || "slide";
-    var lbl = groups.map(function (g) { return g.lec + ", " + unit + (g.n.length > 1 ? "s " : " ") + g.n.join(" and "); }).join("; ");
-    return '<details class="slide-ref"><summary>See the ' + unit + (q.slides.length > 1 ? "s" : "") + " that explain" + (q.slides.length > 1 ? "" : "s") + " this <span>(" + esc(lbl) + ")</span>" + (q.slides.some(function (s) { return S.slideErr && S.slideErr[s.src] && !/^Note: /.test(S.slideErr[s.src]); }) ? ' <em class="slide-err-tag">slide has an error</em>' : "") + "</summary>" +
-      (q.slides.length > 1 ? '<div class="sl-car" tabindex="0" aria-label="Slides: swipe or use the arrows to see each one">' : "") +
-      q.slides.map(function (s) {
-        var err = S.slideErr && S.slideErr[s.src];
-        return (q.slides.length > 1 ? '<div class="sl-item">' : "") + (err ? '<p class="slide-err"><strong>' + (/^Note: /.test(err) ? "Note on this slide:" : "Error on this slide:") + "</strong> " + esc(err.replace(/^Note: /, "")) + "</p>" : "") + '<figure><a class="slide-open" href="' + esc(s.src) + '" data-cap="' + esc(s.lec + ", " + unit + " " + s.n) + '" title="Open full size">' + slideImg(s, unit, q) + '</a><figcaption>' + esc(s.lec) + ", " + unit + " " + s.n + "." + (slideHL(q, s).length ? " The part in green answers the question." : "") + " Tap to open full size.</figcaption></figure>" + (q.slides.length > 1 ? "</div>" : "");
-      }).join("") + (q.slides.length > 1 ? '</div><div class="sl-nav"><button type="button" class="sl-prev" aria-label="Previous slide" disabled>&larr;</button><span class="sl-pos" aria-live="polite">1 / ' + q.slides.length + '</span><button type="button" class="sl-next" aria-label="Next slide">&rarr;</button></div>' : "") + "</details>";
+  /* a Sina note: our own short explanation with a credited picture, for when no slide of the lecture fully backs the
+     answer. It sits after the lecture slides in the same row and is labelled so nobody takes it for lecture content. */
+  function noteHTML(q) {
+    var n = q.snote; if (!n) return "";
+    return '<figure class="snote"><p class="snote-h"><span class="snote-tag">Sina note</span> Not from the lecture</p><p class="snote-t">' + esc(n.t) + "</p>" +
+      (n.img ? '<a class="slide-open snote-pic" href="' + esc(n.img) + '" data-cap="' + esc(n.alt || "Sina note") + '" title="Open full size"><span class="slide-img">' + snakeLoader() + '<img loading="lazy" src="' + esc(n.img) + '" alt="' + esc(n.alt || "") + '"></span></a>' +
+        '<figcaption>Picture: <a href="' + esc(n.cu) + '" target="_blank" rel="noopener">' + esc(n.credit) + "</a></figcaption>" : "") +
+      (n.src && n.src.length ? '<p class="snote-src">Sources: ' + n.src.map(function (r) { return '<a href="' + esc(r.u) + '" target="_blank" rel="noopener">' + esc(r.t) + "</a>"; }).join(", ") + "</p>" : "") + "</figure>";
   }
+  function slidesHTML0(q) {
+    var sl = q.slides || [];
+    if (!sl.length && !q.snote) return q.beyond ? '<p class="src q-beyond"><span class="sh-beyond">Beyond the course</span> No slide in this lecture covers this point.</p>' : "";
+    var groups = [];
+    sl.forEach(function (s) { var g = groups.filter(function (x) { return x.lec === s.lec; })[0]; if (g) g.n.push(s.n); else groups.push({ lec: s.lec, n: [s.n] }); });
+    var unit = (sl[0] && sl[0].unit) || "slide", many = sl.length + (q.snote ? 1 : 0) > 1;
+    var lbl = groups.map(function (g) { return g.lec + ", " + unit + (g.n.length > 1 ? "s " : " ") + g.n.join(" and "); }).join("; ");
+    var head = sl.length ? "See the " + unit + (sl.length > 1 ? "s" : "") + " that explain" + (sl.length > 1 ? "" : "s") + " this <span>(" + esc(lbl) + (q.snote ? ", plus a Sina note" : "") + ")</span>" : "See the Sina note that explains this";
+    var items = sl.map(function (s) {
+        var err = S.slideErr && S.slideErr[s.src];
+        return (many ? '<div class="sl-item">' : "") + (err ? '<p class="slide-err"><strong>' + (/^Note: /.test(err) ? "Note on this slide:" : "Error on this slide:") + "</strong> " + esc(err.replace(/^Note: /, "")) + "</p>" : "") + '<figure><a class="slide-open" href="' + esc(s.src) + '" data-cap="' + esc(s.lec + ", " + unit + " " + s.n) + '" title="Open full size">' + slideImg(s, unit, q) + '</a><figcaption>' + esc(s.lec) + ", " + unit + " " + s.n + "." + (slideHL(q, s).length ? " The part in green answers the question." : "") + " Tap to open full size.</figcaption></figure>" + (many ? "</div>" : "");
+      });
+    if (q.snote) items.push((many ? '<div class="sl-item">' : "") + noteHTML(q) + (many ? "</div>" : ""));
+    var total = items.length;
+    return '<details class="slide-ref' + (q.snote ? " has-snote" : "") + '"><summary>' + head + (sl.some(function (s) { return S.slideErr && S.slideErr[s.src] && !/^Note: /.test(S.slideErr[s.src]); }) ? ' <em class="slide-err-tag">slide has an error</em>' : "") + "</summary>" +
+      (many ? '<div class="sl-car" tabindex="0" aria-label="Slides: swipe or use the arrows to see each one">' : "") + items.join("") +
+      (many ? '</div><div class="sl-nav"><button type="button" class="sl-prev" aria-label="Previous slide" disabled>&larr;</button><span class="sl-pos" aria-live="polite">1 / ' + total + '</span><button type="button" class="sl-next" aria-label="Next slide">&rarr;</button></div>' : "") + "</details>";
+  }
+  /* first time a student opens a box with a Sina note: a short tutorial on what it is */
+  document.addEventListener("toggle", function (e) {
+    var d = e.target; if (!d.classList || !d.classList.contains("has-snote") || !d.open) return;
+    setTimeout(function () {
+      coach("snote", [
+        { el: "details.has-snote[open] .sl-nav", t: "More than the slides", b: "Swipe or use the arrows. After the lecture slides there's a \"Sina note\"." },
+        { el: "details.has-snote[open] .sl-nav, details.has-snote[open] .snote", t: "Sina note", b: "Some slides only cover part of the answer. A \"Sina note\" fills the gap with a short explanation, a picture from a trusted book and its sources. It isn't from the lecture, so for the exam the lecture's version comes first." }
+      ]);
+    }, 350);
+  }, true);
 
   /* ---------- weak spots: after a quiz, point to the part of the lecture (and the slides) behind each missed question ---------- */
   var STOP = {}; "about above after again also among and another any are because been before being between both but can cause caused causes could does doing down during each from have having here into its itself less more most much must only other over same should some such than that the their them then there these they this those through under until very what when where which while who whom why will with within without would your yours lecture slide slides following true false correct wrong statement statements regarding concerning".split(" ").forEach(function (w) { STOP[w] = 1; });

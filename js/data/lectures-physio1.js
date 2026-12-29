@@ -6709,6 +6709,11 @@ SINA.lectures["physio1-gastric-secretion"] = {
      "src": "files/slides/physio1-gastric-secretion/46.jpg",
      "lec": "Gastric secretion",
      "n": 46
+    },
+    {
+     "src": "files/slides/physio1-gastric-secretion/30.jpg",
+     "lec": "Gastric secretion",
+     "n": 30
     }
    ]
   },
@@ -10321,6 +10326,11 @@ SINA.lectures["physio1-anorectal"] = {
      "src": "files/slides/physio1-anorectal/23.jpg",
      "lec": "Anorectal motility",
      "n": 23
+    },
+    {
+     "src": "files/slides/physio1-anorectal/06.jpg",
+     "lec": "Anorectal motility",
+     "n": 6
     }
    ]
   },
@@ -23236,6 +23246,11 @@ SINA.lectures["physio1-tuto-malabsorption"] = {
      "src": "files/slides/physio1-tuto-malabsorption/13.jpg",
      "lec": "Malabsorption tutorial",
      "n": 13
+    },
+    {
+     "src": "files/slides/physio1-tuto-malabsorption/24.jpg",
+     "lec": "Malabsorption tutorial",
+     "n": 24
     }
    ],
    "followUps": {},

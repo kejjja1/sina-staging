@@ -16442,6 +16442,11 @@ SINA.lectures["biochem-steroids"] = {
      "src": "files/slides/biochem-steroids/15.jpg",
      "lec": "Steroid hormones",
      "n": 15
+    },
+    {
+     "src": "files/slides/biochem-steroids/08.jpg",
+     "lec": "Steroid hormones",
+     "n": 8
     }
    ],
    "q": "The ovaries:",
@@ -20879,7 +20884,13 @@ SINA.lectures["biochem-steroids"] = {
   },
   {
    "q": "A newborn girl has ambiguous external genitalia. Blood shows low cortisol, high ACTH and high androstenedione. Which additional finding would point to 11β-hydroxylase deficiency rather than 21-hydroxylase deficiency?",
-   "slides": [{"src": "files/slides/biochem-steroids/63.jpg", "lec": "Steroid hormones", "n": 63}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-steroids/63.jpg",
+     "lec": "Steroid hormones",
+     "n": 63
+    }
+   ],
    "options": [
     "Episodes of dehydration that resist rehydration",
     "Hypertension with raised deoxycorticosterone",
@@ -20938,7 +20949,13 @@ SINA.lectures["biochem-steroids"] = {
   },
   {
    "q": "A 38-year-old woman has fatigue, a blood pressure of 90/60 mmHg and darkening of her skin creases. Blood shows low cortisol, sodium 128 mmol/l and potassium 6.1 mmol/l. What ACTH level do you expect, and why?",
-   "slides": [{"src": "files/slides/biochem-steroids/58.jpg", "lec": "Steroid hormones", "n": 58}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-steroids/58.jpg",
+     "lec": "Steroid hormones",
+     "n": 58
+    }
+   ],
    "options": [
     "Low: a pituitary failure would explain both the low cortisol and the low aldosterone",
     "Normal: in a primary disease only the adrenal gland is affected",
@@ -20997,7 +21014,18 @@ SINA.lectures["biochem-steroids"] = {
   },
   {
    "q": "A 45-year-old woman has fatigue, low blood pressure and a low blood cortisol, but no darkening of her skin. Sodium is 138 mmol/l and potassium 4.2 mmol/l. Which reading fits best?",
-   "slides": [{"src": "files/slides/biochem-steroids/60.jpg", "lec": "Steroid hormones", "n": 60}, {"src": "files/slides/biochem-steroids/58.jpg", "lec": "Steroid hormones", "n": 58}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-steroids/60.jpg",
+     "lec": "Steroid hormones",
+     "n": 60
+    },
+    {
+     "src": "files/slides/biochem-steroids/58.jpg",
+     "lec": "Steroid hormones",
+     "n": 58
+    }
+   ],
    "options": [
     "A central hypocorticism, with a low ACTH expected",
     "A 21-hydroxylase deficiency revealed in adulthood",
@@ -21056,7 +21084,18 @@ SINA.lectures["biochem-steroids"] = {
   },
   {
    "q": "A 44-year-old man has moderate hypertension, and primary hyperaldosteronism from a zona glomerulosa adenoma is suspected. Which result would make you doubt this diagnosis?",
-   "slides": [{"src": "files/slides/biochem-steroids/61.jpg", "lec": "Steroid hormones", "n": 61}, {"src": "files/slides/biochem-steroids/44.jpg", "lec": "Steroid hormones", "n": 44}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-steroids/61.jpg",
+     "lec": "Steroid hormones",
+     "n": 61
+    },
+    {
+     "src": "files/slides/biochem-steroids/44.jpg",
+     "lec": "Steroid hormones",
+     "n": 44
+    }
+   ],
    "options": [
     "A blood pressure of 165/100 mmHg",
     "A low blood H+ concentration",
@@ -21115,7 +21154,18 @@ SINA.lectures["biochem-steroids"] = {
   },
   {
    "q": "A 61-year-old woman, ten years past menopause, has a body mass index of 37 kg/m² and is being assessed for breast cancer risk. Which chain best explains why her oestrogen exposure exceeds that of a lean woman of her age?",
-   "slides": [{"src": "files/slides/biochem-steroids/36.jpg", "lec": "Steroid hormones", "n": 36}, {"src": "files/slides/biochem-steroids/37.jpg", "lec": "Steroid hormones", "n": 37}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-steroids/36.jpg",
+     "lec": "Steroid hormones",
+     "n": 36
+    },
+    {
+     "src": "files/slides/biochem-steroids/37.jpg",
+     "lec": "Steroid hormones",
+     "n": 37
+    }
+   ],
    "options": [
     "Her ovaries keep making oestradiol, stimulated by the excess fat",
     "Adipose aromatase turns testosterone into oestriol",
@@ -21174,7 +21224,18 @@ SINA.lectures["biochem-steroids"] = {
   },
   {
    "q": "At 34 weeks of pregnancy, a woman's oestriol output is followed as a window on the pregnancy. For oestriol to be made at this stage, which tissues must be working?",
-   "slides": [{"src": "files/slides/biochem-steroids/40.jpg", "lec": "Steroid hormones", "n": 40}, {"src": "files/slides/biochem-steroids/39.jpg", "lec": "Steroid hormones", "n": 39}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-steroids/40.jpg",
+     "lec": "Steroid hormones",
+     "n": 40
+    },
+    {
+     "src": "files/slides/biochem-steroids/39.jpg",
+     "lec": "Steroid hormones",
+     "n": 39
+    }
+   ],
    "options": [
     "The fetal adrenal",
     "The fetal liver",
@@ -22599,6 +22660,11 @@ SINA.lectures["biochem-cardiac"] = {
      "src": "files/slides/biochem-cardiac/05.jpg",
      "lec": "Cardiac exploration",
      "n": 5
+    },
+    {
+     "src": "files/slides/biochem-cardiac/04.jpg",
+     "lec": "Cardiac exploration",
+     "n": 4
     }
    ],
    "q": "The most recent cardiac markers are:",
@@ -23783,7 +23849,13 @@ SINA.lectures["biochem-cardiac"] = {
   },
   {
    "q": "A 63-year-old man comes to clinic on Thursday morning. On Sunday night, about 96 hours ago, he had 40 minutes of crushing chest pain and stayed at home. Today his ECG is abnormal and his cardiac troponin I is within the reference range. How should this troponin result be read?",
-   "slides": [{"src": "files/slides/biochem-cardiac/06.jpg", "lec": "Cardiac biochemical exploration", "n": 6}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-cardiac/06.jpg",
+     "lec": "Cardiac biochemical exploration",
+     "n": 6
+    }
+   ],
    "options": [
     "It does not exclude infarction: cTnI can clear by 75 hours, cTnT lasts over ten days",
     "It points away from infarction and towards a non-ischaemic myocardial attack",
@@ -23842,7 +23914,13 @@ SINA.lectures["biochem-cardiac"] = {
   },
   {
    "q": "A 24-year-old man has had fever and a sore throat for a week, then chest pain since this morning. His ECG is abnormal and a hypersensitive cardiac troponin is raised. His CRP is 95 mg/l. Before any imaging, which statements are correct?",
-   "slides": [{"src": "files/slides/biochem-cardiac/07.jpg", "lec": "Cardiac biochemical exploration", "n": 7}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-cardiac/07.jpg",
+     "lec": "Cardiac biochemical exploration",
+     "n": 7
+    }
+   ],
    "options": [
     "A troponin C assay would confirm that the troponin comes from the heart",
     "The raised troponin alone does not prove an acute coronary syndrome",
@@ -23975,7 +24053,13 @@ SINA.lectures["biochem-cardiac"] = {
   },
   {
    "q": "A 68-year-old man with chronic heart failure had a BNP of 420 pg/ml in the hospital laboratory in March. In June his family doctor sends an NT-proBNP to a private laboratory: 1,150 pg/ml. He says he feels no worse. What can be concluded about his heart failure?",
-   "slides": [{"src": "files/slides/biochem-cardiac/10.jpg", "lec": "Cardiac biochemical exploration", "n": 10}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-cardiac/10.jpg",
+     "lec": "Cardiac biochemical exploration",
+     "n": 10
+    }
+   ],
    "options": [
     "It has worsened, unless his body mass index has risen since March",
     "It is stable, as the two peptides have the same diagnostic value in practice",
@@ -24034,7 +24118,18 @@ SINA.lectures["biochem-cardiac"] = {
   },
   {
    "q": "A 52-year-old smoker with no symptoms asks for an assessment of his coronary risk. Four days ago he had a dental abscess drained. An ultrasensitive CRP today is 38 mg/l. What is the right next step?",
-   "slides": [{"src": "files/slides/biochem-cardiac/12.jpg", "lec": "Cardiac biochemical exploration", "n": 12}, {"src": "files/slides/biochem-cardiac/11.jpg", "lec": "Cardiac biochemical exploration", "n": 11}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-cardiac/12.jpg",
+     "lec": "Cardiac biochemical exploration",
+     "n": 12
+    },
+    {
+     "src": "files/slides/biochem-cardiac/11.jpg",
+     "lec": "Cardiac biochemical exploration",
+     "n": 11
+    }
+   ],
    "options": [
     "Accept it, since the ultrasensitive assay reads up to a few tens of mg/l",
     "Measure troponin, as a CRP this high suggests myocardial damage",

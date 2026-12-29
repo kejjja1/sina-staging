@@ -2604,6 +2604,11 @@ SINA.lectures["cellbio1-membrane"] = {
      "src": "files/slides/cellbio1-membrane/12.jpg",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 12
+    },
+    {
+     "src": "files/slides/cellbio1-membrane/13.jpg",
+     "lec": "The plasma membrane: structure, exchanges and signalling",
+     "n": 13
     }
    ],
    "origin": {

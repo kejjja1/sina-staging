@@ -12249,6 +12249,11 @@ SINA.lectures["semio-resp-syndromes"] = {
      "src": "files/slides/semio-resp-syndromes/04.jpg",
      "lec": "Thoracic syndromes",
      "n": 4
+    },
+    {
+     "src": "files/slides/semio-resp-syndromes/05.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 5
     }
    ],
    "notes": [
@@ -13176,7 +13181,13 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "Functional signs of air effusion syndrome are:",
-   "slides": [{"src": "files/slides/semio-resp-syndromes/26.jpg", "lec": "Thoracic syndromes", "n": 26}],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/26.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 26
+    }
+   ],
    "options": [
     "A very severe, stab-like chest pain",
     "A progressive onset over days",
@@ -13213,7 +13224,13 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "The pain of a pneumothorax is typically felt:",
-   "slides": [{"src": "files/slides/semio-resp-syndromes/26.jpg", "lec": "Thoracic syndromes", "n": 26}],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/26.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 26
+    }
+   ],
    "options": [
     "Under the breast or under the scapula",
     "In the epigastrium, spreading to the back",
@@ -14718,7 +14735,13 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "Bullous emphysema:",
-   "slides": [{"src": "files/slides/semio-resp-syndromes/45.jpg", "lec": "Thoracic syndromes", "n": 45}],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/45.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 45
+    }
+   ],
    "options": [
     "Is an acute inflammation of the bronchial mucosa",
     "Has an anatomopathological definition",
@@ -14754,7 +14777,13 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "The two types of emphysema in the lecture are:",
-   "slides": [{"src": "files/slides/semio-resp-syndromes/45.jpg", "lec": "Thoracic syndromes", "n": 45}],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/45.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 45
+    }
+   ],
    "options": [
     "Panlobular",
     "Interstitial",
@@ -15244,6 +15273,11 @@ SINA.lectures["semio-resp-syndromes"] = {
      "src": "files/slides/semio-resp-syndromes/51.jpg",
      "lec": "Thoracic syndromes",
      "n": 51
+    },
+    {
+     "src": "files/slides/semio-resp-syndromes/52.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 52
     }
    ],
    "notes": [
@@ -15285,6 +15319,11 @@ SINA.lectures["semio-resp-syndromes"] = {
      "src": "files/slides/semio-resp-syndromes/51.jpg",
      "lec": "Thoracic syndromes",
      "n": 51
+    },
+    {
+     "src": "files/slides/semio-resp-syndromes/52.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 52
     }
    ],
    "notes": [
@@ -15848,7 +15887,13 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "Respiratory signs of a mediastinal syndrome are:",
-   "slides": [{"src": "files/slides/semio-resp-syndromes/75.jpg", "lec": "Thoracic syndromes", "n": 75}],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/75.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 75
+    }
+   ],
    "options": [
     "Hemoptysis, which is rare",
     "Morning bronchorrhea",
@@ -15980,6 +16025,11 @@ SINA.lectures["semio-resp-syndromes"] = {
      "src": "files/slides/semio-resp-syndromes/67.jpg",
      "lec": "Thoracic syndromes",
      "n": 67
+    },
+    {
+     "src": "files/slides/semio-resp-syndromes/66.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 66
     }
    ],
    "notes": [
@@ -16142,7 +16192,13 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "In superior vena cava syndrome, imaging usually shows an opacity in contact with the vein. If there is no opacity, consider:",
-   "slides": [{"src": "files/slides/semio-resp-syndromes/65.jpg", "lec": "Thoracic syndromes", "n": 65}],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/65.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 65
+    }
+   ],
    "beyond": true,
    "options": [
     "A thymoma",
@@ -16176,7 +16232,13 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "Inferior vena cava syndrome gives:",
-   "slides": [{"src": "files/slides/semio-resp-syndromes/70.jpg", "lec": "Thoracic syndromes", "n": 70}],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/70.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 70
+    }
+   ],
    "options": [
     "Hepatomegaly",
     "Ascites",
@@ -16570,7 +16632,13 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "Nervous signs of a mediastinal syndrome include:",
-   "slides": [{"src": "files/slides/semio-resp-syndromes/75.jpg", "lec": "Thoracic syndromes", "n": 75}],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/75.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 75
+    }
+   ],
    "options": [
     "Dysphonia or a bitonal voice",
     "Hiccups",
@@ -16607,7 +16675,13 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "A patient with dysphagia has a posterior mediastinal opacity compressing the oesophagus. Which lesion does the lecture give for this picture?",
-   "slides": [{"src": "files/slides/semio-resp-syndromes/74.jpg", "lec": "Thoracic syndromes", "n": 74}],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/74.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 74
+    }
+   ],
    "options": [
     "Thymoma",
     "Neurinoma",
@@ -16945,6 +17019,11 @@ SINA.lectures["semio-resp-syndromes"] = {
      "src": "files/slides/semio-resp-syndromes/67.jpg",
      "lec": "Thoracic syndromes",
      "n": 67
+    },
+    {
+     "src": "files/slides/semio-resp-syndromes/66.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 66
     }
    ],
    "notes": [
@@ -17032,7 +17111,18 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "Indicate the correct propositions regarding the frontal view of a Chest X-ray with acceptable quality and abnormal lung image:",
-   "slides": [{"src": "files/slides/semio-resp-syndromes/21.jpg", "lec": "Thoracic syndromes", "n": 21}, {"src": "files/slides/semio-resp-syndromes/02.jpg", "lec": "Thoracic syndromes", "n": 2}],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/21.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 21
+    },
+    {
+     "src": "files/slides/semio-resp-syndromes/02.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 2
+    }
+   ],
    "beyond": true,
    "options": [
     "Presence of air in the pleura: pneumothorax",
@@ -17675,7 +17765,18 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "A 67-year-old heavy smoker is breathless. The chest X-ray shows a dense, homogeneous opacity filling the whole left hemithorax. The trachea is pulled to the left and the left ribs are crowded together. Percussion of the left chest is dull. What is the most likely mechanism?",
-   "slides": [{"src": "files/slides/semio-resp-syndromes/42.jpg", "lec": "Thoracic syndromes", "n": 42}, {"src": "files/slides/semio-resp-syndromes/43.jpg", "lec": "Thoracic syndromes", "n": 43}],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/42.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 42
+    },
+    {
+     "src": "files/slides/semio-resp-syndromes/43.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 43
+    }
+   ],
    "options": [
     "A non-retracted pneumonia of the whole left lung",
     "Collapse of the left lung behind a bronchial obstruction, such as a tumour",
@@ -17734,7 +17835,18 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "A 64-year-old with known bullous emphysema has a barrel chest and is hyperresonant on both sides at his usual visits. Today he has a sudden, stabbing pain under the right shoulder blade and is much more breathless. Which findings point to a new event rather than to his emphysema?",
-   "slides": [{"src": "files/slides/semio-resp-syndromes/26.jpg", "lec": "Thoracic syndromes", "n": 26}, {"src": "files/slides/semio-resp-syndromes/28.jpg", "lec": "Thoracic syndromes", "n": 28}],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/26.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 26
+    },
+    {
+     "src": "files/slides/semio-resp-syndromes/28.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 28
+    }
+   ],
    "options": [
     "Hyperresonance over the right chest",
     "On X-ray, a thin pleural line with no lung markings beyond it",
@@ -17797,7 +17909,13 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "A 26-year-old has had night sweats, fever and a right pleural effusion for 3 weeks. Thoracentesis returns clear, yellow fluid with an albumin of 41 g/L. How should the fluid be read?",
-   "slides": [{"src": "files/slides/semio-resp-syndromes/16.jpg", "lec": "Thoracic syndromes", "n": 16}],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/16.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 16
+    }
+   ],
    "options": [
     "A transudate, since an exudate would look purulent",
     "Neither, since albumin cannot classify pleural fluid",
@@ -17856,7 +17974,18 @@ SINA.lectures["semio-resp-syndromes"] = {
   },
   {
    "q": "A 58-year-old smoker has had headaches, dizziness and ringing in the ears for 2 weeks. His eyelids are puffy each morning and his neck veins are distended. The chest X-ray shows a right upper mediastinal opacity. Which findings would show that this syndrome has moved to its late stage?",
-   "slides": [{"src": "files/slides/semio-resp-syndromes/67.jpg", "lec": "Thoracic syndromes", "n": 67}, {"src": "files/slides/semio-resp-syndromes/66.jpg", "lec": "Thoracic syndromes", "n": 66}],
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/67.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 67
+    },
+    {
+     "src": "files/slides/semio-resp-syndromes/66.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 66
+    }
+   ],
    "options": [
     "Turgid jugular veins",
     "Puffy eyelids on waking",
@@ -64325,6 +64454,11 @@ SINA.lectures["semio-gi-gerd"] = {
      "src": "files/slides/semio-gi-gerd/06.jpg",
      "lec": "Gastro-oesophageal reflux disease",
      "n": 6
+    },
+    {
+     "src": "files/slides/semio-gi-gerd/05.jpg",
+     "lec": "Gastro-oesophageal reflux disease",
+     "n": 5
     }
    ],
    "multi": true,
@@ -64438,6 +64572,11 @@ SINA.lectures["semio-gi-gerd"] = {
      "src": "files/slides/semio-gi-gerd/17.jpg",
      "lec": "Gastro-oesophageal reflux disease",
      "n": 17
+    },
+    {
+     "src": "files/slides/semio-gi-gerd/06.jpg",
+     "lec": "Gastro-oesophageal reflux disease",
+     "n": 6
     }
    ],
    "multi": true,
@@ -65131,6 +65270,11 @@ SINA.lectures["semio-gi-gerd"] = {
      "src": "files/slides/semio-gi-gerd/18.jpg",
      "lec": "Gastro-oesophageal reflux disease",
      "n": 18
+    },
+    {
+     "src": "files/slides/semio-gi-gerd/17.jpg",
+     "lec": "Gastro-oesophageal reflux disease",
+     "n": 17
     }
    ],
    "multi": true
@@ -65613,7 +65757,18 @@ SINA.lectures["semio-gi-gerd"] = {
   },
   {
    "q": "A 56-year-old man has had a burning that rises behind his sternum after meals, with acid regurgitation, for 4 months. He has no difficulty or pain on swallowing, no bleeding, no weight loss and no anaemia. Which approach fits?",
-   "slides": [{"src": "files/slides/semio-gi-gerd/14.jpg", "lec": "Gastro-oesophageal reflux disease", "n": 14}, {"src": "files/slides/semio-gi-gerd/13.jpg", "lec": "Gastro-oesophageal reflux disease", "n": 13}],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-gerd/14.jpg",
+     "lec": "Gastro-oesophageal reflux disease",
+     "n": 14
+    },
+    {
+     "src": "files/slides/semio-gi-gerd/13.jpg",
+     "lec": "Gastro-oesophageal reflux disease",
+     "n": 13
+    }
+   ],
    "options": [
     "Diagnosis on symptoms alone, since the form is typical",
     "24-hour pH-metry as the first test",
@@ -65737,7 +65892,13 @@ SINA.lectures["semio-gi-gerd"] = {
   },
   {
    "q": "A 39-year-old man has had typical reflux for 2 years, well controlled on treatment. At today's visit he lists some new complaints. Which of them call for upper GI endoscopy?",
-   "slides": [{"src": "files/slides/semio-gi-gerd/12.jpg", "lec": "Gastro-oesophageal reflux disease", "n": 12}],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-gerd/12.jpg",
+     "lec": "Gastro-oesophageal reflux disease",
+     "n": 12
+    }
+   ],
    "options": [
     "Pain each time food goes down",
     "Saliva filling his mouth after meals",

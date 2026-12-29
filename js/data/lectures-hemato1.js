@@ -8987,6 +8987,11 @@ SINA.lectures["hemato1-transfusion"] = {
      "src": "files/slides/hemato1-transfusion/69.jpg",
      "lec": "Blood groups and transfusion",
      "n": 69
+    },
+    {
+     "src": "files/slides/hemato1-transfusion/63.jpg",
+     "lec": "Blood groups and transfusion",
+     "n": 63
     }
    ]
   },

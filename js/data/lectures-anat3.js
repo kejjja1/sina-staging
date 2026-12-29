@@ -266,6 +266,11 @@ SINA.lectures["anat3-orbit"] = {
      "src": "files/slides/anat3-orbit/24.jpg",
      "lec": "The orbit: osteology and myology",
      "n": 24
+    },
+    {
+     "src": "files/slides/anat3-orbit/07.jpg",
+     "lec": "The orbit: osteology and myology",
+     "n": 7
     }
    ],
    "answer": 3,
@@ -413,6 +418,11 @@ SINA.lectures["anat3-orbit"] = {
      "src": "files/slides/anat3-orbit/27.jpg",
      "lec": "The orbit: osteology and myology",
      "n": 27
+    },
+    {
+     "src": "files/slides/anat3-orbit/12.jpg",
+     "lec": "The orbit: osteology and myology",
+     "n": 12
     }
    ],
    "answer": 2,
@@ -528,6 +538,27 @@ SINA.lectures["anat3-orbit"] = {
        "orbit - medial wall"
       ],
       "level": "recall"
+     }
+    ]
+   },
+   "snote": {
+    "t": "The floor of the orbit is a thin plate made mostly by the maxilla. The maxillary sinus sits right under it, so the orbital floor and the roof of the maxillary sinus are the same thin wall. That's why a hard blow to the eye can break the floor and push orbit contents down into the sinus.",
+    "img": "files/notes/paranasal-sinuses.jpg",
+    "alt": "Paranasal sinuses seen from the front and the side, with the maxillary sinus just below the orbit",
+    "credit": "OpenStax, Anatomy and Physiology, Figure 7.18, CC BY 4.0",
+    "cu": "https://openstax.org/books/anatomy-and-physiology/pages/7-2-the-skull",
+    "src": [
+     {
+      "t": "StatPearls: Orbit Bones",
+      "u": "https://www.statpearls.com/point-of-care/32190"
+     },
+     {
+      "t": "StatPearls: Sinus Function and Development",
+      "u": "https://ncbi.nlm.nih.gov/books/NBK532926"
+     },
+     {
+      "t": "StatPearls: Orbital Floor Fracture",
+      "u": "https://www.ncbi.nlm.nih.gov/books/NBK534825/"
      }
     ]
    }
@@ -1303,7 +1334,18 @@ SINA.lectures["anat3-orbit"] = {
   },
   {
    "q": "Medial wall of the orbit:",
-   "slides": [{"src": "files/slides/anat3-orbit/07.jpg", "lec": "The orbit: osteology and myology", "n": 7}, {"src": "files/slides/anat3-orbit/11.jpg", "lec": "The orbit: osteology and myology", "n": 11}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-orbit/07.jpg",
+     "lec": "The orbit: osteology and myology",
+     "n": 7
+    },
+    {
+     "src": "files/slides/anat3-orbit/11.jpg",
+     "lec": "The orbit: osteology and myology",
+     "n": 11
+    }
+   ],
    "options": [
     "Is formed partly by the orbital plate of the ethmoid",
     "Is the strongest wall of the orbit",
@@ -1432,12 +1474,28 @@ SINA.lectures["anat3-orbit"] = {
      "src": "files/slides/anat3-orbit/24.jpg",
      "lec": "The orbit: osteology and myology",
      "n": 24
+    },
+    {
+     "src": "files/slides/anat3-orbit/07.jpg",
+     "lec": "The orbit: osteology and myology",
+     "n": 7
     }
    ]
   },
   {
    "q": "Floor of the orbit:",
-   "slides": [{"src": "files/slides/anat3-orbit/27.jpg", "lec": "The orbit: osteology and myology", "n": 27}, {"src": "files/slides/anat3-orbit/30.jpg", "lec": "The orbit: osteology and myology", "n": 30}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-orbit/27.jpg",
+     "lec": "The orbit: osteology and myology",
+     "n": 27
+    },
+    {
+     "src": "files/slides/anat3-orbit/30.jpg",
+     "lec": "The orbit: osteology and myology",
+     "n": 30
+    }
+   ],
    "options": [
     "Is formed by the maxilla only",
     "Carries the infraorbital groove",
@@ -1505,7 +1563,13 @@ SINA.lectures["anat3-orbit"] = {
   },
   {
    "q": "Roof of the orbit:",
-   "slides": [{"src": "files/slides/anat3-orbit/07.jpg", "lec": "The orbit: osteology and myology", "n": 7}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-orbit/07.jpg",
+     "lec": "The orbit: osteology and myology",
+     "n": 7
+    }
+   ],
    "beyond": true,
    "options": [
     "Separates the orbit from the anterior cranial fossa",
@@ -1850,7 +1914,13 @@ SINA.lectures["anat3-orbit"] = {
   },
   {
    "q": "Infraorbital nerve:",
-   "slides": [{"src": "files/slides/anat3-orbit/24.jpg", "lec": "The orbit: osteology and myology", "n": 24}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-orbit/24.jpg",
+     "lec": "The orbit: osteology and myology",
+     "n": 24
+    }
+   ],
    "options": [
     "Runs forward in a groove in the orbital roof",
     "Enters the orbit through the inferior orbital fissure",
@@ -1914,7 +1984,18 @@ SINA.lectures["anat3-orbit"] = {
   },
   {
    "q": "Origins of the extraocular muscles:",
-   "slides": [{"src": "files/slides/anat3-orbit/29.jpg", "lec": "The orbit: osteology and myology", "n": 29}, {"src": "files/slides/anat3-orbit/30.jpg", "lec": "The orbit: osteology and myology", "n": 30}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-orbit/29.jpg",
+     "lec": "The orbit: osteology and myology",
+     "n": 29
+    },
+    {
+     "src": "files/slides/anat3-orbit/30.jpg",
+     "lec": "The orbit: osteology and myology",
+     "n": 30
+    }
+   ],
    "beyond": true,
    "options": [
     "The levator palpebrae superioris arises from the lesser wing of the sphenoid",
@@ -2090,7 +2171,13 @@ SINA.lectures["anat3-orbit"] = {
   },
   {
    "q": "Superior rectus:",
-   "slides": [{"src": "files/slides/anat3-orbit/29.jpg", "lec": "The orbit: osteology and myology", "n": 29}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-orbit/29.jpg",
+     "lec": "The orbit: osteology and myology",
+     "n": 29
+    }
+   ],
    "options": [
     "Depresses the eye",
     "Inserts into the posterior half of the superior surface of the eyeball",
@@ -2209,7 +2296,13 @@ SINA.lectures["anat3-orbit"] = {
   },
   {
    "q": "A 58-year-old woman has a tumour at the back of the right orbit. Her right eye cannot move in any direction, the upper lid hangs fully closed, the pupil is dilated and fixed, the forehead is numb, and she cannot see with the right eye. Where is the lesion?",
-   "slides": [{"src": "files/slides/anat3-orbit/17.jpg", "lec": "The orbit: osteology and myology", "n": 17}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-orbit/17.jpg",
+     "lec": "The orbit: osteology and myology",
+     "n": 17
+    }
+   ],
    "options": [
     "Superior orbital fissure only",
     "Orbital apex",
@@ -2267,7 +2360,18 @@ SINA.lectures["anat3-orbit"] = {
   },
   {
    "q": "A small meningioma presses on the part of the left superior orbital fissure that lies outside the common tendinous ring. The pupil reacts normally and the lateral and medial recti work. Which structures share this compartment and are at risk? (choose all)",
-   "slides": [{"src": "files/slides/anat3-orbit/21.jpg", "lec": "The orbit: osteology and myology", "n": 21}, {"src": "files/slides/anat3-orbit/24.jpg", "lec": "The orbit: osteology and myology", "n": 24}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-orbit/21.jpg",
+     "lec": "The orbit: osteology and myology",
+     "n": 21
+    },
+    {
+     "src": "files/slides/anat3-orbit/24.jpg",
+     "lec": "The orbit: osteology and myology",
+     "n": 24
+    }
+   ],
    "options": [
     "Frontal nerve",
     "Nasociliary nerve",
@@ -2337,7 +2441,18 @@ SINA.lectures["anat3-orbit"] = {
   },
   {
    "q": "A 25-year-old man is punched in the right eye. He has double vision when looking up, and the skin of the right cheek and upper lip is numb. Which nerve explains the numbness, and where was it injured?",
-   "slides": [{"src": "files/slides/anat3-orbit/14.jpg", "lec": "The orbit: osteology and myology", "n": 14}, {"src": "files/slides/anat3-orbit/27.jpg", "lec": "The orbit: osteology and myology", "n": 27}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-orbit/14.jpg",
+     "lec": "The orbit: osteology and myology",
+     "n": 14
+    },
+    {
+     "src": "files/slides/anat3-orbit/27.jpg",
+     "lec": "The orbit: osteology and myology",
+     "n": 27
+    }
+   ],
    "options": [
     "Supraorbital nerve, at the superior margin",
     "Infraorbital nerve, in the medial wall",
@@ -3559,7 +3674,13 @@ SINA.lectures["anat3-face-osteology"] = {
   },
   {
    "q": "The sella turcica is located in which bone?",
-   "slides": [{"src": "files/slides/anat3-face-osteology/12.jpg", "lec": "Osteology of the face", "n": 12}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-face-osteology/12.jpg",
+     "lec": "Osteology of the face",
+     "n": 12
+    }
+   ],
    "beyond": true,
    "options": [
     "Occipital bone",
@@ -3642,6 +3763,11 @@ SINA.lectures["anat3-face-osteology"] = {
      "src": "files/slides/anat3-face-osteology/09.jpg",
      "lec": "Osteology of the face",
      "n": 9
+    },
+    {
+     "src": "files/slides/anat3-face-osteology/12.jpg",
+     "lec": "Osteology of the face",
+     "n": 12
     }
    ],
    "answer": 0,
@@ -4041,7 +4167,13 @@ SINA.lectures["anat3-face-osteology"] = {
   },
   {
    "q": "Which gland sits in the sublingual fossa of the mandible?",
-   "slides": [{"src": "files/slides/anat3-face-osteology/27.jpg", "lec": "Osteology of the face", "n": 27}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-face-osteology/27.jpg",
+     "lec": "Osteology of the face",
+     "n": 27
+    }
+   ],
    "beyond": true,
    "options": [
     "Submandibular gland",
@@ -4620,7 +4752,18 @@ SINA.lectures["anat3-face-osteology"] = {
   },
   {
    "q": "The zygomatic arch is formed by:",
-   "slides": [{"src": "files/slides/anat3-face-osteology/21.jpg", "lec": "Osteology of the face", "n": 21}, {"src": "files/slides/anat3-face-osteology/14.jpg", "lec": "Osteology of the face", "n": 14}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-face-osteology/21.jpg",
+     "lec": "Osteology of the face",
+     "n": 21
+    },
+    {
+     "src": "files/slides/anat3-face-osteology/14.jpg",
+     "lec": "Osteology of the face",
+     "n": 14
+    }
+   ],
    "options": [
     "The zygomatic process of the temporal bone and the temporal process of the zygomatic bone",
     "Mainly the zygomatic bone with smaller contribution from the maxillary bone",
@@ -4685,7 +4828,18 @@ SINA.lectures["anat3-face-osteology"] = {
   },
   {
    "q": "The largest paranasal sinuses, which occupy the bodies of the maxillae, drain into which nasal cavity region?",
-   "slides": [{"src": "files/slides/anat3-face-osteology/22.jpg", "lec": "Osteology of the face", "n": 22}, {"src": "files/slides/anat3-face-osteology/13.jpg", "lec": "Osteology of the face", "n": 13}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-face-osteology/22.jpg",
+     "lec": "Osteology of the face",
+     "n": 22
+    },
+    {
+     "src": "files/slides/anat3-face-osteology/13.jpg",
+     "lec": "Osteology of the face",
+     "n": 13
+    }
+   ],
    "beyond": true,
    "options": [
     "Sphenoethmoidal recess",
@@ -4751,7 +4905,13 @@ SINA.lectures["anat3-face-osteology"] = {
   },
   {
    "q": "In the Mandible:",
-   "slides": [{"src": "files/slides/anat3-face-osteology/27.jpg", "lec": "Osteology of the face", "n": 27}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-face-osteology/27.jpg",
+     "lec": "Osteology of the face",
+     "n": 27
+    }
+   ],
    "beyond": true,
    "options": [
     "The stylo-mandibular ligament is attached to its neck",
@@ -4913,7 +5073,13 @@ SINA.lectures["anat3-face-osteology"] = {
   },
   {
    "q": "Ethmoid bone:",
-   "slides": [{"src": "files/slides/anat3-face-osteology/06.jpg", "lec": "Osteology of the face", "n": 6}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-face-osteology/06.jpg",
+     "lec": "Osteology of the face",
+     "n": 6
+    }
+   ],
    "beyond": true,
    "options": [
     "The inferior nasal concha is part of it",
@@ -5084,7 +5250,18 @@ SINA.lectures["anat3-face-osteology"] = {
   },
   {
    "q": "Facial skeleton:",
-   "slides": [{"src": "files/slides/anat3-face-osteology/08.jpg", "lec": "Osteology of the face", "n": 8}, {"src": "files/slides/anat3-face-osteology/09.jpg", "lec": "Osteology of the face", "n": 9}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-face-osteology/08.jpg",
+     "lec": "Osteology of the face",
+     "n": 8
+    },
+    {
+     "src": "files/slides/anat3-face-osteology/09.jpg",
+     "lec": "Osteology of the face",
+     "n": 9
+    }
+   ],
    "options": [
     "The palatine bones are unpaired",
     "The mandible and vomer are its unpaired bones",
@@ -5398,7 +5575,18 @@ SINA.lectures["anat3-face-osteology"] = {
   },
   {
    "q": "A 19-year-old cricketer is struck on the left temple by a ball. CT shows a thin fracture at the H-shaped junction of the frontal, parietal, temporal and sphenoid bones, with an arterial bleed inside the skull just beneath it. Through which opening did the torn artery enter the skull?",
-   "slides": [{"src": "files/slides/anat3-face-osteology/21.jpg", "lec": "Osteology of the face", "n": 21}, {"src": "files/slides/anat3-face-osteology/12.jpg", "lec": "Osteology of the face", "n": 12}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-face-osteology/21.jpg",
+     "lec": "Osteology of the face",
+     "n": 21
+    },
+    {
+     "src": "files/slides/anat3-face-osteology/12.jpg",
+     "lec": "Osteology of the face",
+     "n": 12
+    }
+   ],
    "beyond": true,
    "options": [
     "Foramen ovale",
@@ -5457,7 +5645,18 @@ SINA.lectures["anat3-face-osteology"] = {
   },
   {
    "q": "A newborn's milk comes out through the nose at every feed. Examination shows a midline gap along the whole length of the bony roof of the mouth. Which bony parts have failed to unite? (choose all)",
-   "slides": [{"src": "files/slides/anat3-face-osteology/22.jpg", "lec": "Osteology of the face", "n": 22}, {"src": "files/slides/anat3-face-osteology/26.jpg", "lec": "Osteology of the face", "n": 26}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-face-osteology/22.jpg",
+     "lec": "Osteology of the face",
+     "n": 22
+    },
+    {
+     "src": "files/slides/anat3-face-osteology/26.jpg",
+     "lec": "Osteology of the face",
+     "n": 26
+    }
+   ],
    "beyond": true,
    "options": [
     "Palatine processes of the maxillae",
@@ -7061,6 +7260,11 @@ SINA.lectures["anat3-facial-muscles"] = {
      "src": "files/slides/anat3-facial-muscles/40.jpg",
      "lec": "Muscles of the facio-maxillary region",
      "n": 40
+    },
+    {
+     "src": "files/slides/anat3-facial-muscles/42.jpg",
+     "lec": "Muscles of the facio-maxillary region",
+     "n": 42
     }
    ],
    "answers": [
@@ -7466,6 +7670,11 @@ SINA.lectures["anat3-facial-muscles"] = {
      "src": "files/slides/anat3-facial-muscles/38.jpg",
      "lec": "Muscles of the facio-maxillary region",
      "n": 38
+    },
+    {
+     "src": "files/slides/anat3-facial-muscles/42.jpg",
+     "lec": "Muscles of the facio-maxillary region",
+     "n": 42
     }
    ],
    "answers": [
@@ -7813,7 +8022,13 @@ SINA.lectures["anat3-facial-muscles"] = {
   },
   {
    "q": "Relations of the temporomandibular joint:",
-   "slides": [{"src": "files/slides/anat3-facial-muscles/43.jpg", "lec": "Muscles of the facio-maxillary region", "n": 43}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-facial-muscles/43.jpg",
+     "lec": "Muscles of the facio-maxillary region",
+     "n": 43
+    }
+   ],
    "beyond": true,
    "options": [
     "The middle cranial fossa with the temporal lobe lies above it",
@@ -8113,7 +8328,13 @@ SINA.lectures["anat3-facial-muscles"] = {
   },
   {
    "q": "Facial nerve branches:",
-   "slides": [{"src": "files/slides/anat3-facial-muscles/05.jpg", "lec": "Muscles of the facio-maxillary region", "n": 5}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-facial-muscles/05.jpg",
+     "lec": "Muscles of the facio-maxillary region",
+     "n": 5
+    }
+   ],
    "options": [
     "The buccal branch supplies the frontalis",
     "The cervical branch supplies the platysma",
@@ -8352,7 +8573,13 @@ SINA.lectures["anat3-facial-muscles"] = {
   },
   {
    "q": "After a lump is removed from along the lower border of the right mandible, a 45-year-old man's right lower lip does not move down or out when he grimaces. He closes both eyes tightly, wrinkles his forehead, whistles normally, and the right platysma tightens on effort. Which nerve was cut?",
-   "slides": [{"src": "files/slides/anat3-facial-muscles/05.jpg", "lec": "Muscles of the facio-maxillary region", "n": 5}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-facial-muscles/05.jpg",
+     "lec": "Muscles of the facio-maxillary region",
+     "n": 5
+    }
+   ],
    "options": [
     "Cervical branch of the facial nerve",
     "Buccal branch of the facial nerve",
@@ -8410,7 +8637,18 @@ SINA.lectures["anat3-facial-muscles"] = {
   },
   {
    "q": "A tumour destroys the right mandibular nerve. The right temporal fossa and masseter are wasted. When the patient opens his mouth wide and pushes his jaw forward, the chin moves off the midline. Which way, and why?",
-   "slides": [{"src": "files/slides/anat3-facial-muscles/42.jpg", "lec": "Muscles of the facio-maxillary region", "n": 42}, {"src": "files/slides/anat3-facial-muscles/37.jpg", "lec": "Muscles of the facio-maxillary region", "n": 37}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-facial-muscles/42.jpg",
+     "lec": "Muscles of the facio-maxillary region",
+     "n": 42
+    },
+    {
+     "src": "files/slides/anat3-facial-muscles/37.jpg",
+     "lec": "Muscles of the facio-maxillary region",
+     "n": 37
+    }
+   ],
    "beyond": true,
    "options": [
     "To the left, pulled by the intact left lateral pterygoid",
@@ -8469,7 +8707,18 @@ SINA.lectures["anat3-facial-muscles"] = {
   },
   {
    "q": "A 62-year-old woman woke with the right side of her face drooping: she cannot close her right eye or raise her right brow. Food now collects between her right cheek and teeth while she chews, yet sensation over the cheek is normal and she bites with full force. Which muscle has failed, and through which nerve?",
-   "slides": [{"src": "files/slides/anat3-facial-muscles/24.jpg", "lec": "Muscles of the facio-maxillary region", "n": 24}, {"src": "files/slides/anat3-facial-muscles/05.jpg", "lec": "Muscles of the facio-maxillary region", "n": 5}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-facial-muscles/24.jpg",
+     "lec": "Muscles of the facio-maxillary region",
+     "n": 24
+    },
+    {
+     "src": "files/slides/anat3-facial-muscles/05.jpg",
+     "lec": "Muscles of the facio-maxillary region",
+     "n": 5
+    }
+   ],
    "options": [
     "Masseter, through the mandibular nerve",
     "Buccinator, through the buccal nerve of V3",
@@ -17462,7 +17711,13 @@ SINA.lectures["anat3-ocular-muscles"] = {
  "mcqs": [
   {
    "q": "Origins of the extraocular muscles:",
-   "slides": [{"src": "files/slides/anat3-ocular-muscles/09.jpg", "lec": "Anatomy of the eyeball II", "n": 9}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-muscles/09.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 9
+    }
+   ],
    "options": [
     "The levator palpebrae superioris arises from the greater wing of the sphenoid",
     "The inferior oblique arises from the anterior part of the orbital floor",
@@ -17549,7 +17804,13 @@ SINA.lectures["anat3-ocular-muscles"] = {
   },
   {
    "q": "Levator palpebrae superioris:",
-   "slides": [{"src": "files/slides/anat3-ocular-muscles/07.jpg", "lec": "Anatomy of the eyeball II", "n": 7}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-muscles/07.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 7
+    }
+   ],
    "options": [
     "Has a deep layer supplied by parasympathetic fibres",
     "Arises from the common ring tendon",
@@ -17617,7 +17878,13 @@ SINA.lectures["anat3-ocular-muscles"] = {
   },
   {
    "q": "Superior oblique:",
-   "slides": [{"src": "files/slides/anat3-ocular-muscles/07.jpg", "lec": "Anatomy of the eyeball II", "n": 7}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-muscles/07.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 7
+    }
+   ],
    "options": [
     "Its tendon passes through the trochlea, which changes its direction",
     "Inserts into the sclera deep to the lateral rectus",
@@ -17704,7 +17971,13 @@ SINA.lectures["anat3-ocular-muscles"] = {
   },
   {
    "q": "Inferior oblique:",
-   "slides": [{"src": "files/slides/anat3-ocular-muscles/07.jpg", "lec": "Anatomy of the eyeball II", "n": 7}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-muscles/07.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 7
+    }
+   ],
    "options": [
     "Inserts into the sclera deep to the lateral rectus",
     "Is supplied by the trochlear nerve",
@@ -17768,7 +18041,13 @@ SINA.lectures["anat3-ocular-muscles"] = {
   },
   {
    "q": "Which muscle is supplied by the trochlear nerve?",
-   "slides": [{"src": "files/slides/anat3-ocular-muscles/09.jpg", "lec": "Anatomy of the eyeball II", "n": 9}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-muscles/09.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 9
+    }
+   ],
    "options": [
     "Lateral rectus",
     "Superior rectus",
@@ -17828,7 +18107,13 @@ SINA.lectures["anat3-ocular-muscles"] = {
   },
   {
    "q": "Muscles supplied by the oculomotor nerve:",
-   "slides": [{"src": "files/slides/anat3-ocular-muscles/09.jpg", "lec": "Anatomy of the eyeball II", "n": 9}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-muscles/09.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 9
+    }
+   ],
    "options": [
     "Lateral rectus",
     "Inferior oblique",
@@ -17867,7 +18152,23 @@ SINA.lectures["anat3-ocular-muscles"] = {
   },
   {
    "q": "Superior rectus:",
-   "slides": [{"src": "files/slides/anat3-ocular-muscles/12.jpg", "lec": "Anatomy of the eyeball II", "n": 12}, {"src": "files/slides/anat3-ocular-muscles/17.jpg", "lec": "Anatomy of the eyeball II", "n": 17}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-muscles/12.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 12
+    },
+    {
+     "src": "files/slides/anat3-ocular-muscles/17.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 17
+    },
+    {
+     "src": "files/slides/anat3-ocular-muscles/09.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 9
+    }
+   ],
    "options": [
     "Is supplied by the trochlear nerve",
     "Intorts and adducts the eyeball",
@@ -17935,7 +18236,13 @@ SINA.lectures["anat3-ocular-muscles"] = {
   },
   {
    "q": "Inferior rectus:",
-   "slides": [{"src": "files/slides/anat3-ocular-muscles/12.jpg", "lec": "Anatomy of the eyeball II", "n": 12}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-muscles/12.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 12
+    }
+   ],
    "options": [
     "Depresses the eyeball",
     "Intorts the eyeball",
@@ -18003,7 +18310,18 @@ SINA.lectures["anat3-ocular-muscles"] = {
   },
   {
    "q": "What are the actions of the superior oblique?",
-   "slides": [{"src": "files/slides/anat3-ocular-muscles/13.jpg", "lec": "Anatomy of the eyeball II", "n": 13}, {"src": "files/slides/anat3-ocular-muscles/17.jpg", "lec": "Anatomy of the eyeball II", "n": 17}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-muscles/13.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 13
+    },
+    {
+     "src": "files/slides/anat3-ocular-muscles/17.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 17
+    }
+   ],
    "options": [
     "Elevation, intorsion and adduction",
     "Extorsion, elevation and abduction",
@@ -18063,7 +18381,13 @@ SINA.lectures["anat3-ocular-muscles"] = {
   },
   {
    "q": "In the lecture's table, which muscle has intorsion as its primary action?",
-   "slides": [{"src": "files/slides/anat3-ocular-muscles/17.jpg", "lec": "Anatomy of the eyeball II", "n": 17}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-muscles/17.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 17
+    }
+   ],
    "options": [
     "Inferior oblique",
     "Superior oblique",
@@ -18173,7 +18497,13 @@ SINA.lectures["anat3-ocular-muscles"] = {
   },
   {
    "q": "Muscles that adduct the eyeball:",
-   "slides": [{"src": "files/slides/anat3-ocular-muscles/17.jpg", "lec": "Anatomy of the eyeball II", "n": 17}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-muscles/17.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 17
+    }
+   ],
    "options": [
     "Superior rectus",
     "Inferior rectus",
@@ -18238,7 +18568,13 @@ SINA.lectures["anat3-ocular-muscles"] = {
   },
   {
    "q": "In the lecture's table, what is the primary action of the inferior oblique?",
-   "slides": [{"src": "files/slides/anat3-ocular-muscles/17.jpg", "lec": "Anatomy of the eyeball II", "n": 17}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-muscles/17.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 17
+    }
+   ],
    "options": [
     "Extorsion",
     "Elevation",
@@ -18273,7 +18609,13 @@ SINA.lectures["anat3-ocular-muscles"] = {
   },
   {
    "q": "Non-visual retina:",
-   "slides": [{"src": "files/slides/anat3-ocular-muscles/21.jpg", "lec": "Anatomy of the eyeball II", "n": 21}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-muscles/21.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 21
+    }
+   ],
    "beyond": true,
    "options": [
     "Covers the ciliary body and the back of the iris",
@@ -18338,7 +18680,13 @@ SINA.lectures["anat3-ocular-muscles"] = {
   },
   {
    "q": "Signalling in the retina:",
-   "slides": [{"src": "files/slides/anat3-ocular-muscles/26.jpg", "lec": "Anatomy of the eyeball II", "n": 26}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-muscles/26.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 26
+    }
+   ],
    "beyond": true,
    "options": [
     "Ganglion cell axons join to form the optic nerve",
@@ -18408,7 +18756,18 @@ SINA.lectures["anat3-ocular-muscles"] = {
   },
   {
    "q": "Which is the correct order of the visual pathway?",
-   "slides": [{"src": "files/slides/anat3-ocular-muscles/28.jpg", "lec": "Anatomy of the eyeball II", "n": 28}, {"src": "files/slides/anat3-ocular-muscles/32.jpg", "lec": "Anatomy of the eyeball II", "n": 32}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-muscles/28.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 28
+    },
+    {
+     "src": "files/slides/anat3-ocular-muscles/32.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 32
+    }
+   ],
    "options": [
     "Optic nerve, chiasm, radiation, tract, geniculate, cortex",
     "Optic nerve, chiasm, geniculate, tract, radiation, cortex",
@@ -18468,7 +18827,13 @@ SINA.lectures["anat3-ocular-muscles"] = {
   },
   {
    "q": "Optic chiasm:",
-   "slides": [{"src": "files/slides/anat3-ocular-muscles/28.jpg", "lec": "Anatomy of the eyeball II", "n": 28}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-muscles/28.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 28
+    }
+   ],
    "options": [
     "All the fibres from both eyes cross here",
     "Nasal retinal fibres cross here to the opposite optic tract",
@@ -18532,7 +18897,13 @@ SINA.lectures["anat3-ocular-muscles"] = {
   },
   {
    "q": "Lateral geniculate nucleus:",
-   "slides": [{"src": "files/slides/anat3-ocular-muscles/31.jpg", "lec": "Anatomy of the eyeball II", "n": 31}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-muscles/31.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 31
+    }
+   ],
    "beyond": true,
    "options": [
     "Lies in the occipital lobe",
@@ -19210,7 +19581,18 @@ SINA.lectures["anat3-ocular-muscles"] = {
   },
   {
    "q": "After a head injury, a 28-year-old man's right eye cannot depress normally and cannot intort (roll its upper pole toward the nose), although it elevates fully. His eyelid, pupil and side-to-side movements are normal. Which muscle and nerve are affected?",
-   "slides": [{"src": "files/slides/anat3-ocular-muscles/17.jpg", "lec": "Anatomy of the eyeball II", "n": 17}, {"src": "files/slides/anat3-ocular-muscles/09.jpg", "lec": "Anatomy of the eyeball II", "n": 9}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-muscles/17.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 17
+    },
+    {
+     "src": "files/slides/anat3-ocular-muscles/09.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 9
+    }
+   ],
    "options": [
     "Inferior rectus, oculomotor nerve",
     "Superior rectus, oculomotor nerve",
@@ -19268,7 +19650,18 @@ SINA.lectures["anat3-ocular-muscles"] = {
   },
   {
    "q": "A tumour in the floor of the right orbit compresses only the inferior division of the oculomotor nerve. Which statements about the right eye's movements are correct? (choose all)",
-   "slides": [{"src": "files/slides/anat3-ocular-muscles/17.jpg", "lec": "Anatomy of the eyeball II", "n": 17}, {"src": "files/slides/anat3-ocular-muscles/12.jpg", "lec": "Anatomy of the eyeball II", "n": 12}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-muscles/17.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 17
+    },
+    {
+     "src": "files/slides/anat3-ocular-muscles/12.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 12
+    }
+   ],
    "options": [
     "Extorsion is lost entirely",
     "Elevation is lost entirely",
@@ -29493,6 +29886,11 @@ SINA.lectures["anat3-oral-cavity"] = {
      "src": "files/slides/anat3-oral-cavity/04.jpg",
      "lec": "Oral cavity proper, tongue and palate",
      "n": 4
+    },
+    {
+     "src": "files/slides/anat3-oral-cavity/09.jpg",
+     "lec": "Oral cavity proper, tongue and palate",
+     "n": 9
     }
    ],
    "answer": 0,
@@ -31082,7 +31480,18 @@ SINA.lectures["anat3-oral-cavity"] = {
   },
   {
    "q": "A 47-year-old man's right hypoglossal nerve is cut during neck surgery. The right half of his tongue later wastes. When he sticks his tongue out, which way does the tip point, and why?",
-   "slides": [{"src": "files/slides/anat3-oral-cavity/15.jpg", "lec": "Oral cavity proper, tongue and palate", "n": 15}, {"src": "files/slides/anat3-oral-cavity/14.jpg", "lec": "Oral cavity proper, tongue and palate", "n": 14}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-oral-cavity/15.jpg",
+     "lec": "Oral cavity proper, tongue and palate",
+     "n": 15
+    },
+    {
+     "src": "files/slides/anat3-oral-cavity/14.jpg",
+     "lec": "Oral cavity proper, tongue and palate",
+     "n": 14
+    }
+   ],
    "options": [
     "To the left, pulled by the intact left genioglossus",
     "To the right, pushed by the intact left genioglossus",
@@ -31140,7 +31549,18 @@ SINA.lectures["anat3-oral-cavity"] = {
   },
   {
    "q": "During removal of a lower third molar, a 26-year-old woman's right lingual nerve is cut in the floor of the mouth, beyond the point where the chorda tympani has joined it. Which deficits on the right are expected? (choose all)",
-   "slides": [{"src": "files/slides/anat3-oral-cavity/15.jpg", "lec": "Oral cavity proper, tongue and palate", "n": 15}, {"src": "files/slides/anat3-oral-cavity/31.jpg", "lec": "Oral cavity proper, tongue and palate", "n": 31}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-oral-cavity/15.jpg",
+     "lec": "Oral cavity proper, tongue and palate",
+     "n": 15
+    },
+    {
+     "src": "files/slides/anat3-oral-cavity/31.jpg",
+     "lec": "Oral cavity proper, tongue and palate",
+     "n": 31
+    }
+   ],
    "options": [
     "Loss of touch over the anterior two thirds of the tongue",
     "Loss of taste over the posterior third of the tongue",
@@ -31202,7 +31622,13 @@ SINA.lectures["anat3-oral-cavity"] = {
   },
   {
    "q": "A 58-year-old smoker has a small carcinoma at the tip of the tongue, just to the right of the midline. The surgeon examines the nodes on both sides of the neck. Why both sides?",
-   "slides": [{"src": "files/slides/anat3-oral-cavity/17.jpg", "lec": "Oral cavity proper, tongue and palate", "n": 17}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-oral-cavity/17.jpg",
+     "lec": "Oral cavity proper, tongue and palate",
+     "n": 17
+    }
+   ],
    "options": [
     "The tip drains to the submandibular nodes of the same side only",
     "The tip drains to the submental nodes of both sides",
@@ -32704,7 +33130,13 @@ SINA.lectures["anat3-nasal-cavity"] = {
   },
   {
    "q": "What lines the nasal vestibule?",
-   "slides": [{"src": "files/slides/anat3-nasal-cavity/11.jpg", "lec": "Anatomy of the nasal cavity", "n": 11}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-nasal-cavity/11.jpg",
+     "lec": "Anatomy of the nasal cavity",
+     "n": 11
+    }
+   ],
    "beyond": true,
    "options": [
     "Transitional epithelium",
@@ -34341,7 +34773,13 @@ SINA.lectures["anat3-nasal-cavity"] = {
   },
   {
    "q": "A 9-year-old boy has repeated nosebleeds after picking his nose. The bleeding point is on the anteroinferior part of the septum, just above the vestibule. Which arteries feed the plexus that is bleeding? (choose all)",
-   "slides": [{"src": "files/slides/anat3-nasal-cavity/56.jpg", "lec": "Anatomy of the nasal cavity", "n": 56}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-nasal-cavity/56.jpg",
+     "lec": "Anatomy of the nasal cavity",
+     "n": 56
+    }
+   ],
    "options": [
     "Anterior ethmoidal artery",
     "Sphenopalatine artery",
@@ -34404,7 +34842,18 @@ SINA.lectures["anat3-nasal-cavity"] = {
   },
   {
    "q": "A 34-year-old woman has a polyp blocking the semilunar hiatus, the osteomeatal unit, in her right middle meatus. Which sinus would still drain normally?",
-   "slides": [{"src": "files/slides/anat3-nasal-cavity/35.jpg", "lec": "Anatomy of the nasal cavity", "n": 35}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-nasal-cavity/35.jpg",
+     "lec": "Anatomy of the nasal cavity",
+     "n": 35
+    },
+    {
+     "src": "files/slides/anat3-nasal-cavity/30.jpg",
+     "lec": "Anatomy of the nasal cavity",
+     "n": 30
+    }
+   ],
    "options": [
     "Maxillary sinus",
     "Frontal sinus",
@@ -34459,7 +34908,18 @@ SINA.lectures["anat3-nasal-cavity"] = {
   },
   {
    "q": "After a car crash with a heavy blow to the forehead, a 27-year-old man has clear fluid dripping from his nose and cannot smell coffee, yet he feels a cotton bud touching the inside of both nostrils normally. Which statement explains the findings?",
-   "slides": [{"src": "files/slides/anat3-nasal-cavity/39.jpg", "lec": "Anatomy of the nasal cavity", "n": 39}, {"src": "files/slides/anat3-nasal-cavity/14.jpg", "lec": "Anatomy of the nasal cavity", "n": 14}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-nasal-cavity/39.jpg",
+     "lec": "Anatomy of the nasal cavity",
+     "n": 39
+    },
+    {
+     "src": "files/slides/anat3-nasal-cavity/14.jpg",
+     "lec": "Anatomy of the nasal cavity",
+     "n": 14
+    }
+   ],
    "options": [
     "The ethmoidal part of the roof is broken; smell crosses it in the olfactory nerves, while touch comes from the trigeminal nerve",
     "The nasal part of the roof is broken; smell and touch both travel in the olfactory nerves",
@@ -57372,7 +57832,13 @@ SINA.lectures["anat3-brainstem"] = {
   },
   {
    "q": "The brainstem is made of: (choose all)",
-   "slides": [{"src": "files/slides/anat3-brainstem/06.jpg", "lec": "Anatomy of the brainstem", "n": 6}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-brainstem/06.jpg",
+     "lec": "Anatomy of the brainstem",
+     "n": 6
+    }
+   ],
    "options": [
     "The subthalamic nucleus",
     "The pulvinar",
@@ -57468,7 +57934,18 @@ SINA.lectures["anat3-brainstem"] = {
   },
   {
    "q": "The brainstem:",
-   "slides": [{"src": "files/slides/anat3-brainstem/04.jpg", "lec": "Anatomy of the brainstem", "n": 4}, {"src": "files/slides/anat3-brainstem/06.jpg", "lec": "Anatomy of the brainstem", "n": 6}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-brainstem/04.jpg",
+     "lec": "Anatomy of the brainstem",
+     "n": 4
+    },
+    {
+     "src": "files/slides/anat3-brainstem/06.jpg",
+     "lec": "Anatomy of the brainstem",
+     "n": 6
+    }
+   ],
    "options": [
     "Is closely related to the cribriform plate",
     "Is made of four compartments",
@@ -57537,7 +58014,18 @@ SINA.lectures["anat3-brainstem"] = {
   },
   {
    "q": "The brainstem: (choose all)",
-   "slides": [{"src": "files/slides/anat3-brainstem/10.jpg", "lec": "Anatomy of the brainstem", "n": 10}, {"src": "files/slides/anat3-brainstem/06.jpg", "lec": "Anatomy of the brainstem", "n": 6}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-brainstem/10.jpg",
+     "lec": "Anatomy of the brainstem",
+     "n": 10
+    },
+    {
+     "src": "files/slides/anat3-brainstem/06.jpg",
+     "lec": "Anatomy of the brainstem",
+     "n": 6
+    }
+   ],
    "options": [
     "Passes through the tentorial notch",
     "Carries only descending white matter tracts",
@@ -57841,7 +58329,13 @@ SINA.lectures["anat3-brainstem"] = {
   },
   {
    "q": "Which part of the brainstem has the crus cerebri and the tegmentum?",
-   "slides": [{"src": "files/slides/anat3-brainstem/10.jpg", "lec": "Anatomy of the brainstem", "n": 10}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-brainstem/10.jpg",
+     "lec": "Anatomy of the brainstem",
+     "n": 10
+    }
+   ],
    "beyond": true,
    "options": [
     "Medulla oblongata",
@@ -57907,7 +58401,13 @@ SINA.lectures["anat3-brainstem"] = {
   },
   {
    "q": "The cerebral peduncles are internally separated (from the tegmentum) by which structure?",
-   "slides": [{"src": "files/slides/anat3-brainstem/32.jpg", "lec": "Anatomy of the brainstem", "n": 32}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-brainstem/32.jpg",
+     "lec": "Anatomy of the brainstem",
+     "n": 32
+    }
+   ],
    "beyond": true,
    "options": [
     "Substantia nigra",
@@ -57973,7 +58473,13 @@ SINA.lectures["anat3-brainstem"] = {
   },
   {
    "q": "The anterior of the midbrain includes:",
-   "slides": [{"src": "files/slides/anat3-brainstem/12.jpg", "lec": "Anatomy of the brainstem", "n": 12}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-brainstem/12.jpg",
+     "lec": "Anatomy of the brainstem",
+     "n": 12
+    }
+   ],
    "options": [
     "The quadrigeminal plate",
     "The emergence of the glossopharyngeal nerve",
@@ -58042,7 +58548,18 @@ SINA.lectures["anat3-brainstem"] = {
   },
   {
    "q": "The posterior of the midbrain includes: (choose all)",
-   "slides": [{"src": "files/slides/anat3-brainstem/11.jpg", "lec": "Anatomy of the brainstem", "n": 11}, {"src": "files/slides/anat3-brainstem/10.jpg", "lec": "Anatomy of the brainstem", "n": 10}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-brainstem/11.jpg",
+     "lec": "Anatomy of the brainstem",
+     "n": 11
+    },
+    {
+     "src": "files/slides/anat3-brainstem/10.jpg",
+     "lec": "Anatomy of the brainstem",
+     "n": 10
+    }
+   ],
    "options": [
     "The emergence of the trochlear nerve",
     "The emergence of the glossopharyngeal nerve",
@@ -58181,7 +58698,13 @@ SINA.lectures["anat3-brainstem"] = {
   },
   {
    "q": "What is the landmark defined by the angle between the lower border of the pons and the upper border of the medulla?",
-   "slides": [{"src": "files/slides/anat3-brainstem/14.jpg", "lec": "Anatomy of the brainstem", "n": 14}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-brainstem/14.jpg",
+     "lec": "Anatomy of the brainstem",
+     "n": 14
+    }
+   ],
    "options": [
     "Substantia nigra",
     "Cruciform sulcus",
@@ -58419,7 +58942,13 @@ SINA.lectures["anat3-brainstem"] = {
   },
   {
    "q": "Regarding the medulla oblongata: (choose all)",
-   "slides": [{"src": "files/slides/anat3-brainstem/06.jpg", "lec": "Anatomy of the brainstem", "n": 6}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-brainstem/06.jpg",
+     "lec": "Anatomy of the brainstem",
+     "n": 6
+    }
+   ],
    "beyond": true,
    "options": [
     "The medulla oblongata is also called the bulb",
@@ -58626,7 +59155,13 @@ SINA.lectures["anat3-brainstem"] = {
   },
   {
    "q": "What forms the floor of the fourth ventricle?",
-   "slides": [{"src": "files/slides/anat3-brainstem/33.jpg", "lec": "Anatomy of the brainstem", "n": 33}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-brainstem/33.jpg",
+     "lec": "Anatomy of the brainstem",
+     "n": 33
+    }
+   ],
    "options": [
     "Stria medullaris",
     "Facial colliculus",
@@ -59117,7 +59652,18 @@ SINA.lectures["anat3-brainstem"] = {
   },
   {
    "q": "Which nerves leave at the cerebellopontine angle? (choose all)",
-   "slides": [{"src": "files/slides/anat3-brainstem/14.jpg", "lec": "Anatomy of the brainstem", "n": 14}, {"src": "files/slides/anat3-brainstem/17.jpg", "lec": "Anatomy of the brainstem", "n": 17}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-brainstem/14.jpg",
+     "lec": "Anatomy of the brainstem",
+     "n": 14
+    },
+    {
+     "src": "files/slides/anat3-brainstem/17.jpg",
+     "lec": "Anatomy of the brainstem",
+     "n": 17
+    }
+   ],
    "options": [
     "Abducens nerve, VI",
     "Facial nerve, VII",
@@ -59402,12 +59948,23 @@ SINA.lectures["anat3-brainstem"] = {
      "src": "files/slides/anat3-brainstem/21.jpg",
      "lec": "Anatomy of the brainstem",
      "n": 21
+    },
+    {
+     "src": "files/slides/anat3-brainstem/18.jpg",
+     "lec": "Anatomy of the brainstem",
+     "n": 18
     }
    ]
   },
   {
    "q": "The vagus nerve: (choose all)",
-   "slides": [{"src": "files/slides/anat3-brainstem/22.jpg", "lec": "Anatomy of the brainstem", "n": 22}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-brainstem/22.jpg",
+     "lec": "Anatomy of the brainstem",
+     "n": 22
+    }
+   ],
    "beyond": true,
    "options": [
     "Is also called the pneumogastric nerve",
@@ -60130,7 +60687,18 @@ SINA.lectures["anat3-brainstem"] = {
   },
   {
    "q": "A 68-year-old man wakes with weakness of his right arm and leg. The left half of his tongue is weak, while his face, eye movements and hearing are normal. Where is the single lesion?",
-   "slides": [{"src": "files/slides/anat3-brainstem/18.jpg", "lec": "Anatomy of the brainstem", "n": 18}, {"src": "files/slides/anat3-brainstem/36.jpg", "lec": "Anatomy of the brainstem", "n": 36}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-brainstem/18.jpg",
+     "lec": "Anatomy of the brainstem",
+     "n": 18
+    },
+    {
+     "src": "files/slides/anat3-brainstem/36.jpg",
+     "lec": "Anatomy of the brainstem",
+     "n": 36
+    }
+   ],
    "options": [
     "Left pons, near the exits of CN VI and VII",
     "Left medulla, near the pyramid and the exit of CN XII",
@@ -60185,7 +60753,18 @@ SINA.lectures["anat3-brainstem"] = {
   },
   {
    "q": "A 72-year-old man is found in a coma. MRI shows a basilar artery infarct in the core of the upper pons and midbrain on both sides; the cerebral peduncles at the front, the hemispheres and the medulla are spared. Which damaged structure best explains the coma?",
-   "slides": [{"src": "files/slides/anat3-brainstem/27.jpg", "lec": "Anatomy of the brainstem", "n": 27}, {"src": "files/slides/anat3-brainstem/26.jpg", "lec": "Anatomy of the brainstem", "n": 26}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-brainstem/27.jpg",
+     "lec": "Anatomy of the brainstem",
+     "n": 27
+    },
+    {
+     "src": "files/slides/anat3-brainstem/26.jpg",
+     "lec": "Anatomy of the brainstem",
+     "n": 26
+    }
+   ],
    "options": [
     "The substantia nigra",
     "The cerebral peduncles",
@@ -67320,7 +67899,13 @@ SINA.lectures["anat3-diencephalon"] = {
   },
   {
    "q": "How many main parts is the diencephalon divided into?",
-   "slides": [{"src": "files/slides/anat3-diencephalon/04.jpg", "lec": "Anatomy of the diencephalon", "n": 4}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-diencephalon/04.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 4
+    }
+   ],
    "options": [
     "Four: epithalamus, thalamus, subthalamus, hypothalamus",
     "Three: epithalamus, thalamus, hypothalamus",
@@ -67949,7 +68534,13 @@ SINA.lectures["anat3-diencephalon"] = {
   },
   {
    "q": "The pulvinar:",
-   "slides": [{"src": "files/slides/anat3-diencephalon/08.jpg", "lec": "Anatomy of the diencephalon", "n": 8}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-diencephalon/08.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 8
+    }
+   ],
    "beyond": true,
    "options": [
     "Is an olfactory relay",
@@ -68326,6 +68917,11 @@ SINA.lectures["anat3-diencephalon"] = {
      "src": "files/slides/anat3-diencephalon/09.jpg",
      "lec": "Anatomy of the diencephalon",
      "n": 9
+    },
+    {
+     "src": "files/slides/anat3-diencephalon/10.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 10
     }
    ],
    "notes": [
@@ -68354,7 +68950,13 @@ SINA.lectures["anat3-diencephalon"] = {
   },
   {
    "q": "Which part of the internal capsule is related to the superior surface of the thalamus?",
-   "slides": [{"src": "files/slides/anat3-diencephalon/11.jpg", "lec": "Anatomy of the diencephalon", "n": 11}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-diencephalon/11.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 11
+    }
+   ],
    "options": [
     "Genu",
     "Posterior limb",
@@ -68389,7 +68991,18 @@ SINA.lectures["anat3-diencephalon"] = {
   },
   {
    "q": "The thalamus is in relation with:",
-   "slides": [{"src": "files/slides/anat3-diencephalon/10.jpg", "lec": "Anatomy of the diencephalon", "n": 10}, {"src": "files/slides/anat3-diencephalon/11.jpg", "lec": "Anatomy of the diencephalon", "n": 11}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-diencephalon/10.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 10
+    },
+    {
+     "src": "files/slides/anat3-diencephalon/11.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 11
+    }
+   ],
    "options": [
     "The 3rd ventricle",
     "The pons",
@@ -68529,7 +69142,18 @@ SINA.lectures["anat3-diencephalon"] = {
   },
   {
    "q": "What is the primary function of the thalamus?",
-   "slides": [{"src": "files/slides/anat3-diencephalon/14.jpg", "lec": "Anatomy of the diencephalon", "n": 14}, {"src": "files/slides/anat3-diencephalon/04.jpg", "lec": "Anatomy of the diencephalon", "n": 4}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-diencephalon/14.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 14
+    },
+    {
+     "src": "files/slides/anat3-diencephalon/04.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 4
+    }
+   ],
    "options": [
     "Relay and processing centre for sensory information",
     "Homeostasis",
@@ -68796,7 +69420,13 @@ SINA.lectures["anat3-diencephalon"] = {
   },
   {
    "q": "The pituitary gland is closely related, anatomically and functionally, to which structure?",
-   "slides": [{"src": "files/slides/anat3-diencephalon/16.jpg", "lec": "Anatomy of the diencephalon", "n": 16}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-diencephalon/16.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 16
+    }
+   ],
    "options": [
     "Pineal gland",
     "Amygdala",
@@ -68932,7 +69562,13 @@ SINA.lectures["anat3-diencephalon"] = {
   },
   {
    "q": "What is the primary role of the pituitary gland?",
-   "slides": [{"src": "files/slides/anat3-diencephalon/16.jpg", "lec": "Anatomy of the diencephalon", "n": 16}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-diencephalon/16.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 16
+    }
+   ],
    "beyond": true,
    "options": [
     "Synthesis of neurotransmitters",
@@ -68973,7 +69609,13 @@ SINA.lectures["anat3-diencephalon"] = {
   },
   {
    "q": "The pituitary is in relation with:",
-   "slides": [{"src": "files/slides/anat3-diencephalon/17.jpg", "lec": "Anatomy of the diencephalon", "n": 17}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-diencephalon/17.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 17
+    }
+   ],
    "options": [
     "The occipital lobe",
     "The 4th ventricle",
@@ -69108,7 +69750,13 @@ SINA.lectures["anat3-diencephalon"] = {
   },
   {
    "q": "The hypothalamus is in relation with:",
-   "slides": [{"src": "files/slides/anat3-diencephalon/16.jpg", "lec": "Anatomy of the diencephalon", "n": 16}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-diencephalon/16.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 16
+    }
+   ],
    "options": [
     "The spinal cord",
     "The 3rd ventricle",
@@ -69510,7 +70158,18 @@ SINA.lectures["anat3-diencephalon"] = {
   },
   {
    "q": "The epithalamus includes which structure?",
-   "slides": [{"src": "files/slides/anat3-diencephalon/20.jpg", "lec": "Anatomy of the diencephalon", "n": 20}, {"src": "files/slides/anat3-diencephalon/21.jpg", "lec": "Anatomy of the diencephalon", "n": 21}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-diencephalon/20.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 20
+    },
+    {
+     "src": "files/slides/anat3-diencephalon/21.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 21
+    }
+   ],
    "options": [
     "Habenula",
     "Fornix",
@@ -69735,7 +70394,18 @@ SINA.lectures["anat3-diencephalon"] = {
   },
   {
    "q": "What does the pineal gland secrete, and what is its role?",
-   "slides": [{"src": "files/slides/anat3-diencephalon/23.jpg", "lec": "Anatomy of the diencephalon", "n": 23}, {"src": "files/slides/anat3-diencephalon/20.jpg", "lec": "Anatomy of the diencephalon", "n": 20}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-diencephalon/23.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 23
+    },
+    {
+     "src": "files/slides/anat3-diencephalon/20.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 20
+    }
+   ],
    "options": [
     "Serotonin; homeostasis",
     "Dopamine; motor pathways",
@@ -69945,7 +70615,18 @@ SINA.lectures["anat3-diencephalon"] = {
   },
   {
    "q": "The epiphysis cerebri:",
-   "slides": [{"src": "files/slides/anat3-diencephalon/23.jpg", "lec": "Anatomy of the diencephalon", "n": 23}, {"src": "files/slides/anat3-diencephalon/20.jpg", "lec": "Anatomy of the diencephalon", "n": 20}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-diencephalon/23.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 23
+    },
+    {
+     "src": "files/slides/anat3-diencephalon/20.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 20
+    }
+   ],
    "beyond": true,
    "options": [
     "Is a neuro-glandular organ",
@@ -70020,7 +70701,13 @@ SINA.lectures["anat3-diencephalon"] = {
   },
   {
    "q": "The pineal gland is made up of:",
-   "slides": [{"src": "files/slides/anat3-diencephalon/23.jpg", "lec": "Anatomy of the diencephalon", "n": 23}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-diencephalon/23.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 23
+    }
+   ],
    "beyond": true,
    "options": [
     "Pinealocytes",
@@ -70580,7 +71267,18 @@ SINA.lectures["anat3-diencephalon"] = {
   },
   {
    "q": "Which nucleus is placed directly below the thalamus and overhangs the foot of the cerebral peduncle?",
-   "slides": [{"src": "files/slides/anat3-diencephalon/26.jpg", "lec": "Anatomy of the diencephalon", "n": 26}, {"src": "files/slides/anat3-diencephalon/28.jpg", "lec": "Anatomy of the diencephalon", "n": 28}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-diencephalon/26.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 26
+    },
+    {
+     "src": "files/slides/anat3-diencephalon/28.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 28
+    }
+   ],
    "options": [
     "Subthalamic nucleus",
     "Caudate nucleus",
@@ -70647,7 +71345,18 @@ SINA.lectures["anat3-diencephalon"] = {
   },
   {
    "q": "The subthalamic nucleus is situated outside the hypothalamus and directly below the thalamus. What is its shape?",
-   "slides": [{"src": "files/slides/anat3-diencephalon/27.jpg", "lec": "Anatomy of the diencephalon", "n": 27}, {"src": "files/slides/anat3-diencephalon/28.jpg", "lec": "Anatomy of the diencephalon", "n": 28}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-diencephalon/27.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 27
+    },
+    {
+     "src": "files/slides/anat3-diencephalon/28.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 28
+    }
+   ],
    "options": [
     "Spherical",
     "Cuboid",
@@ -71193,7 +71902,18 @@ SINA.lectures["anat3-diencephalon"] = {
   },
   {
    "q": "A 30-year-old man has a tumour growing in the floor of the third ventricle, around the stalk of the pituitary. Over months he gains weight, his body temperature swings, and his sex drive falls. Which statements fit? (choose all)",
-   "slides": [{"src": "files/slides/anat3-diencephalon/16.jpg", "lec": "Anatomy of the diencephalon", "n": 16}, {"src": "files/slides/anat3-diencephalon/18.jpg", "lec": "Anatomy of the diencephalon", "n": 18}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-diencephalon/16.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 16
+    },
+    {
+     "src": "files/slides/anat3-diencephalon/18.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 18
+    }
+   ],
    "options": [
     "Pituitary control may also fail, since the hypothalamus reaches it through the infundibulum",
     "The tumour involves the thalamus, which forms the floor of the third ventricle",
@@ -71256,7 +71976,18 @@ SINA.lectures["anat3-diencephalon"] = {
   },
   {
    "q": "A 14-year-old boy has a tumour that has destroyed the small gland lying in the groove between the two superior colliculi, below the splenium. Which change do you expect, and what does it disturb?",
-   "slides": [{"src": "files/slides/anat3-diencephalon/23.jpg", "lec": "Anatomy of the diencephalon", "n": 23}, {"src": "files/slides/anat3-diencephalon/20.jpg", "lec": "Anatomy of the diencephalon", "n": 20}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-diencephalon/23.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 23
+    },
+    {
+     "src": "files/slides/anat3-diencephalon/20.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 20
+    }
+   ],
    "options": [
     "Less melatonin, disturbing the sleep-wake rhythm",
     "Less melatonin, disturbing the visual relay to the occipital cortex",
@@ -74017,7 +74748,13 @@ SINA.lectures["anat3-descending-tracts"] = {
   },
   {
    "q": "Do fibres of the lateral corticospinal tract decussate?",
-   "slides": [{"src": "files/slides/anat3-descending-tracts/29.jpg", "lec": "Functional anatomy: the descending tracts", "n": 29}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-descending-tracts/29.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 29
+    }
+   ],
    "options": [
     "No",
     "Yes"
@@ -74074,7 +74811,18 @@ SINA.lectures["anat3-descending-tracts"] = {
   },
   {
    "q": "Which tracts carry involuntary, automatic control of musculature: tone, balance, posture and locomotion?",
-   "slides": [{"src": "files/slides/anat3-descending-tracts/20.jpg", "lec": "Functional anatomy: the descending tracts", "n": 20}, {"src": "files/slides/anat3-descending-tracts/41.jpg", "lec": "Functional anatomy: the descending tracts", "n": 41}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-descending-tracts/20.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 20
+    },
+    {
+     "src": "files/slides/anat3-descending-tracts/41.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 41
+    }
+   ],
    "options": [
     "Rubrospinal and tectospinal tracts",
     "Corticospinal and corticobulbar tracts",
@@ -74306,7 +75054,13 @@ SINA.lectures["anat3-descending-tracts"] = {
   },
   {
    "q": "What is the role of the corticospinal tract?",
-   "slides": [{"src": "files/slides/anat3-descending-tracts/22.jpg", "lec": "Functional anatomy: the descending tracts", "n": 22}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-descending-tracts/22.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 22
+    }
+   ],
    "options": [
     "Regulation of sensory perception",
     "Memory storage",
@@ -74346,7 +75100,13 @@ SINA.lectures["anat3-descending-tracts"] = {
   },
   {
    "q": "What do the vestibulospinal tracts do, and how do they innervate muscles?",
-   "slides": [{"src": "files/slides/anat3-descending-tracts/42.jpg", "lec": "Functional anatomy: the descending tracts", "n": 42}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-descending-tracts/42.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 42
+    }
+   ],
    "options": [
     "Head movements to visual stimuli; ipsilateral",
     "Fine hand movements; contralateral",
@@ -75088,6 +75848,11 @@ SINA.lectures["anat3-descending-tracts"] = {
      "src": "files/slides/anat3-descending-tracts/20.jpg",
      "lec": "Functional anatomy: the descending tracts",
      "n": 22
+    },
+    {
+     "src": "files/slides/anat3-descending-tracts/22.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 24
     }
    ]
   },
@@ -75473,7 +76238,18 @@ SINA.lectures["anat3-descending-tracts"] = {
   },
   {
    "q": "What is the primary function of the Reticulospinal Tract?",
-   "slides": [{"src": "files/slides/anat3-descending-tracts/43.jpg", "lec": "Functional anatomy: the descending tracts", "n": 43}, {"src": "files/slides/anat3-descending-tracts/38.jpg", "lec": "Functional anatomy: the descending tracts", "n": 38}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-descending-tracts/43.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 43
+    },
+    {
+     "src": "files/slides/anat3-descending-tracts/38.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 38
+    }
+   ],
    "options": [
     "Controls Activity of Motor Neurons",
     "Influences Voluntary Movement",
@@ -75661,7 +76437,18 @@ SINA.lectures["anat3-descending-tracts"] = {
   },
   {
    "q": "Where do fibers of the Corticospinal Tract cross the midline?",
-   "slides": [{"src": "files/slides/anat3-descending-tracts/29.jpg", "lec": "Functional anatomy: the descending tracts", "n": 29}, {"src": "files/slides/anat3-descending-tracts/28.jpg", "lec": "Functional anatomy: the descending tracts", "n": 28}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-descending-tracts/29.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 29
+    },
+    {
+     "src": "files/slides/anat3-descending-tracts/28.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 28
+    }
+   ],
    "options": [
     "Medulla Oblongata",
     "Internal Capsule",
@@ -75780,7 +76567,13 @@ SINA.lectures["anat3-descending-tracts"] = {
   },
   {
    "q": "What is the primary role of the Vestibulospinal Tract in balance?",
-   "slides": [{"src": "files/slides/anat3-descending-tracts/42.jpg", "lec": "Functional anatomy: the descending tracts", "n": 42}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-descending-tracts/42.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 42
+    }
+   ],
    "options": [
     "Facilitates Flexor Muscles",
     "Facilitates Extensor Muscles",
@@ -75847,7 +76640,18 @@ SINA.lectures["anat3-descending-tracts"] = {
   },
   {
    "q": "Which tracts pass through the medulla and midbrain in their descent? (choose all)",
-   "slides": [{"src": "files/slides/anat3-descending-tracts/44.jpg", "lec": "Functional anatomy: the descending tracts", "n": 44}, {"src": "files/slides/anat3-descending-tracts/45.jpg", "lec": "Functional anatomy: the descending tracts", "n": 45}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-descending-tracts/44.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 44
+    },
+    {
+     "src": "files/slides/anat3-descending-tracts/45.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 45
+    }
+   ],
    "options": [
     "Tectospinal Tract",
     "Vestibulospinal Tract",
@@ -75922,7 +76726,13 @@ SINA.lectures["anat3-descending-tracts"] = {
   },
   {
    "q": "Where do fibers of the Tectospinal Tract terminate?",
-   "slides": [{"src": "files/slides/anat3-descending-tracts/45.jpg", "lec": "Functional anatomy: the descending tracts", "n": 45}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-descending-tracts/45.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 45
+    }
+   ],
    "options": [
     "Sacral Spinal Cord",
     "Lumbar Spinal Cord",
@@ -75989,7 +76799,13 @@ SINA.lectures["anat3-descending-tracts"] = {
   },
   {
    "q": "What is the function of the Reticulospinal Tract in influencing movement?",
-   "slides": [{"src": "files/slides/anat3-descending-tracts/38.jpg", "lec": "Functional anatomy: the descending tracts", "n": 38}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-descending-tracts/38.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 38
+    }
+   ],
    "options": [
     "Coordinates Reflex Activity",
     "Facilitates Flexor Muscles",
@@ -76432,7 +77248,13 @@ SINA.lectures["anat3-descending-tracts"] = {
   },
   {
    "q": "Where in the spinal cord is the olivospinal tract found?",
-   "slides": [{"src": "files/slides/anat3-descending-tracts/41.jpg", "lec": "Functional anatomy: the descending tracts", "n": 41}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-descending-tracts/41.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 41
+    }
+   ],
    "beyond": true,
    "options": [
     "At every spinal segment",
@@ -76534,7 +77356,13 @@ SINA.lectures["anat3-descending-tracts"] = {
   },
   {
    "q": "Which disorders does the lecture link to GABA dysfunction?",
-   "slides": [{"src": "files/slides/anat3-descending-tracts/53.jpg", "lec": "Functional anatomy: the descending tracts", "n": 53}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-descending-tracts/53.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 53
+    }
+   ],
    "options": [
     "Excitotoxic neuron damage",
     "Rigidity and bradykinesia",
@@ -76617,7 +77445,18 @@ SINA.lectures["anat3-descending-tracts"] = {
   },
   {
    "q": "Which extrapyramidal nucleus sends no axons directly to the spinal cord?",
-   "slides": [{"src": "files/slides/anat3-descending-tracts/44.jpg", "lec": "Functional anatomy: the descending tracts", "n": 44}, {"src": "files/slides/anat3-descending-tracts/45.jpg", "lec": "Functional anatomy: the descending tracts", "n": 45}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-descending-tracts/44.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 44
+    },
+    {
+     "src": "files/slides/anat3-descending-tracts/45.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 45
+    }
+   ],
    "beyond": true,
    "options": [
     "Red nucleus",
@@ -76766,7 +77605,13 @@ SINA.lectures["anat3-descending-tracts"] = {
   },
   {
    "q": "How do corticobulbar fibres cross the midline?",
-   "slides": [{"src": "files/slides/anat3-descending-tracts/32.jpg", "lec": "Functional anatomy: the descending tracts", "n": 32}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-descending-tracts/32.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 32
+    }
+   ],
    "options": [
     "They never cross",
     "All together in the lower medulla",
@@ -76915,7 +77760,13 @@ SINA.lectures["anat3-descending-tracts"] = {
   },
   {
    "q": "Which nuclei form the lentiform nucleus?",
-   "slides": [{"src": "files/slides/anat3-descending-tracts/06.jpg", "lec": "Functional anatomy: the descending tracts", "n": 6}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-descending-tracts/06.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 6
+    }
+   ],
    "options": [
     "Subthalamic nucleus and nigra",
     "Caudate nucleus and globus pallidus",
@@ -77231,7 +78082,13 @@ SINA.lectures["anat3-descending-tracts"] = {
   },
   {
    "q": "A 49-year-old woman has a small infarct that destroys the right red nucleus; the cerebral peduncle in front of it is spared. Which deficit does the lecture's account of the tract from this nucleus predict?",
-   "slides": [{"src": "files/slides/anat3-descending-tracts/44.jpg", "lec": "Functional anatomy: the descending tracts", "n": 44}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-descending-tracts/44.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 44
+    }
+   ],
    "options": [
     "Weakness of the left arm and the left leg",
     "Poor fine control of the right hand, with normal strength",
@@ -77286,7 +78143,18 @@ SINA.lectures["anat3-descending-tracts"] = {
   },
   {
    "q": "A 70-year-old man has a small lesion of the vestibular nuclei on the left; his pyramidal tracts are intact. Which effects do you predict? (choose all)",
-   "slides": [{"src": "files/slides/anat3-descending-tracts/42.jpg", "lec": "Functional anatomy: the descending tracts", "n": 42}, {"src": "files/slides/anat3-descending-tracts/20.jpg", "lec": "Functional anatomy: the descending tracts", "n": 20}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-descending-tracts/42.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 42
+    },
+    {
+     "src": "files/slides/anat3-descending-tracts/20.jpg",
+     "lec": "Functional anatomy: the descending tracts",
+     "n": 20
+    }
+   ],
    "options": [
     "Preserved voluntary strength",
     "Loss of reflex head turning towards visual stimuli",
@@ -79643,6 +80511,11 @@ SINA.lectures["anat3-pns"] = {
      "src": "files/slides/anat3-pns/44.jpg",
      "lec": "Anatomy of the peripheral nervous system",
      "n": 44
+    },
+    {
+     "src": "files/slides/anat3-pns/42.jpg",
+     "lec": "Anatomy of the peripheral nervous system",
+     "n": 42
     }
    ],
    "notes": [
@@ -80376,7 +81249,13 @@ SINA.lectures["anat3-pns"] = {
   },
   {
    "q": "Which of the following statements is true regarding the parasympathetic nervous system (PSNS)?",
-   "slides": [{"src": "files/slides/anat3-pns/45.jpg", "lec": "Anatomy of the peripheral nervous system", "n": 45}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-pns/45.jpg",
+     "lec": "Anatomy of the peripheral nervous system",
+     "n": 45
+    }
+   ],
    "options": [
     "PSNS is thoracolumbar, T1-L2, in origin.",
     "PSNS activates the \"Fight or Flight\" response.",
@@ -80806,7 +81685,13 @@ SINA.lectures["anat3-pns"] = {
   },
   {
    "q": "The parasympathetic nervous system plays a role in:",
-   "slides": [{"src": "files/slides/anat3-pns/45.jpg", "lec": "Anatomy of the peripheral nervous system", "n": 45}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-pns/45.jpg",
+     "lec": "Anatomy of the peripheral nervous system",
+     "n": 45
+    }
+   ],
    "options": [
     "Increasing heart rate",
     "Emptying the bladder: micturition",
@@ -81228,7 +82113,13 @@ SINA.lectures["anat3-pns"] = {
   },
   {
    "q": "The bladder is primarily regulated by the:",
-   "slides": [{"src": "files/slides/anat3-pns/45.jpg", "lec": "Anatomy of the peripheral nervous system", "n": 45}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-pns/45.jpg",
+     "lec": "Anatomy of the peripheral nervous system",
+     "n": 45
+    }
+   ],
    "options": [
     "Parasympathetic nervous system, promoting voiding",
     "Central nervous system, independent of autonomic control",
@@ -81396,7 +82287,13 @@ SINA.lectures["anat3-pns"] = {
   },
   {
    "q": "The sympathetic chain ganglia are part of the:",
-   "slides": [{"src": "files/slides/anat3-pns/42.jpg", "lec": "Anatomy of the peripheral nervous system", "n": 42}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-pns/42.jpg",
+     "lec": "Anatomy of the peripheral nervous system",
+     "n": 42
+    }
+   ],
    "options": [
     "Cervical division",
     "Craniosacral division",
@@ -81507,7 +82404,18 @@ SINA.lectures["anat3-pns"] = {
   },
   {
    "q": "The sympathetic nervous system is associated with:",
-   "slides": [{"src": "files/slides/anat3-pns/45.jpg", "lec": "Anatomy of the peripheral nervous system", "n": 45}, {"src": "files/slides/anat3-pns/43.jpg", "lec": "Anatomy of the peripheral nervous system", "n": 43}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-pns/45.jpg",
+     "lec": "Anatomy of the peripheral nervous system",
+     "n": 45
+    },
+    {
+     "src": "files/slides/anat3-pns/43.jpg",
+     "lec": "Anatomy of the peripheral nervous system",
+     "n": 43
+    }
+   ],
    "beyond": true,
    "options": [
     "Decreased heart rate",
@@ -81960,7 +82868,13 @@ SINA.lectures["anat3-pns"] = {
   },
   {
    "q": "Through which structure do sympathetic preganglionic fibres reach the chain?",
-   "slides": [{"src": "files/slides/anat3-pns/42.jpg", "lec": "Anatomy of the peripheral nervous system", "n": 42}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-pns/42.jpg",
+     "lec": "Anatomy of the peripheral nervous system",
+     "n": 42
+    }
+   ],
    "options": [
     "Dorsal roots of spinal nerves",
     "Grey rami communicantes",
@@ -81995,7 +82909,13 @@ SINA.lectures["anat3-pns"] = {
   },
   {
    "q": "Which of these is a prevertebral sympathetic ganglion?",
-   "slides": [{"src": "files/slides/anat3-pns/42.jpg", "lec": "Anatomy of the peripheral nervous system", "n": 42}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-pns/42.jpg",
+     "lec": "Anatomy of the peripheral nervous system",
+     "n": 42
+    }
+   ],
    "options": [
     "Celiac ganglion",
     "Ciliary ganglion",
@@ -82119,7 +83039,13 @@ SINA.lectures["anat3-pns"] = {
   },
   {
    "q": "Which structure is the main integration centre of autonomic responses?",
-   "slides": [{"src": "files/slides/anat3-pns/47.jpg", "lec": "Anatomy of the peripheral nervous system", "n": 47}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-pns/47.jpg",
+     "lec": "Anatomy of the peripheral nervous system",
+     "n": 47
+    }
+   ],
    "options": [
     "Basal ganglia",
     "Hypothalamus",
@@ -82451,7 +83377,18 @@ SINA.lectures["anat3-pns"] = {
   },
   {
    "q": "A 33-year-old man wakes with his whole left half-face weak: he cannot wrinkle the left forehead or close the left eye tightly. Taste on the left of his tongue is also lost, but his hearing is normal. Where is the lesion most likely?",
-   "slides": [{"src": "files/slides/anat3-pns/22.jpg", "lec": "Anatomy of the peripheral nervous system", "n": 22}, {"src": "files/slides/anat3-pns/21.jpg", "lec": "Anatomy of the peripheral nervous system", "n": 21}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-pns/22.jpg",
+     "lec": "Anatomy of the peripheral nervous system",
+     "n": 22
+    },
+    {
+     "src": "files/slides/anat3-pns/21.jpg",
+     "lec": "Anatomy of the peripheral nervous system",
+     "n": 21
+    }
+   ],
    "options": [
     "Left facial nerve in the mastoid segment, below the origin of the chorda tympani",
     "Left facial nerve in the temporal bone, above the origin of the chorda tympani",
@@ -82506,7 +83443,18 @@ SINA.lectures["anat3-pns"] = {
   },
   {
    "q": "A 42-year-old woman keeps bumping into people on both sides. Testing shows she has lost the outer half of the visual field in each eye. Imaging shows a mass rising from the pituitary fossa. Which fibres are damaged?",
-   "slides": [{"src": "files/slides/anat3-pns/14.jpg", "lec": "Anatomy of the peripheral nervous system", "n": 14}, {"src": "files/slides/anat3-pns/17.jpg", "lec": "Anatomy of the peripheral nervous system", "n": 17}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-pns/14.jpg",
+     "lec": "Anatomy of the peripheral nervous system",
+     "n": 14
+    },
+    {
+     "src": "files/slides/anat3-pns/17.jpg",
+     "lec": "Anatomy of the peripheral nervous system",
+     "n": 17
+    }
+   ],
    "options": [
     "Fibres of the right optic tract, behind the chiasm",
     "Fibres of both optic nerves, in front of the chiasm",
@@ -92694,7 +93642,13 @@ SINA.lectures["anat3-neuro-intro"] = {
   },
   {
    "q": "Which division of the autonomic system prepares the body for 'fight or flight'?",
-   "slides": [{"src": "files/slides/anat3-neuro-intro/17.jpg", "lec": "Introduction and embryological development of the CNS", "n": 17}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-neuro-intro/17.jpg",
+     "lec": "Introduction and embryological development of the CNS",
+     "n": 17
+    }
+   ],
    "beyond": true,
    "options": [
     "Sympathetic",
@@ -92778,7 +93732,13 @@ SINA.lectures["anat3-neuro-intro"] = {
   },
   {
    "q": "The central nervous system consists of:",
-   "slides": [{"src": "files/slides/anat3-neuro-intro/11.jpg", "lec": "Introduction and embryological development of the CNS", "n": 11}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-neuro-intro/11.jpg",
+     "lec": "Introduction and embryological development of the CNS",
+     "n": 11
+    }
+   ],
    "options": [
     "The spinal cord",
     "The cerebrum",
@@ -92853,7 +93813,13 @@ SINA.lectures["anat3-neuro-intro"] = {
   },
   {
    "q": "The three membranes protecting the brain are:",
-   "slides": [{"src": "files/slides/anat3-neuro-intro/15.jpg", "lec": "Introduction and embryological development of the CNS", "n": 15}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-neuro-intro/15.jpg",
+     "lec": "Introduction and embryological development of the CNS",
+     "n": 15
+    }
+   ],
    "options": [
     "Arachnoid",
     "Dura mater",
@@ -93856,6 +94822,11 @@ SINA.lectures["anat3-neuro-intro"] = {
      "src": "files/slides/anat3-neuro-intro/12.jpg",
      "lec": "Introduction and embryological development of the CNS",
      "n": 12
+    },
+    {
+     "src": "files/slides/anat3-neuro-intro/22.jpg",
+     "lec": "Introduction and embryological development of the CNS",
+     "n": 22
     }
    ],
    "notes": [
@@ -94169,7 +95140,13 @@ SINA.lectures["anat3-neuro-intro"] = {
   },
   {
    "q": "According to the lecture, the anterior and posterior neuropores close around: (choose all)",
-   "slides": [{"src": "files/slides/anat3-neuro-intro/23.jpg", "lec": "Introduction and embryological development of the CNS", "n": 23}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-neuro-intro/23.jpg",
+     "lec": "Introduction and embryological development of the CNS",
+     "n": 23
+    }
+   ],
    "options": [
     "The 25th day",
     "The 28th day",
@@ -94451,6 +95428,11 @@ SINA.lectures["anat3-neuro-intro"] = {
      "src": "files/slides/anat3-neuro-intro/21.jpg",
      "lec": "Introduction and embryological development of the CNS",
      "n": 21
+    },
+    {
+     "src": "files/slides/anat3-neuro-intro/26.jpg",
+     "lec": "Introduction and embryological development of the CNS",
+     "n": 26
     }
    ],
    "notes": [
@@ -94947,7 +95929,13 @@ SINA.lectures["anat3-neuro-intro"] = {
   },
   {
    "q": "In spina bifida, what covers the open nervous tissue and gives the illusion of skin?",
-   "slides": [{"src": "files/slides/anat3-neuro-intro/29.jpg", "lec": "Introduction and embryological development of the CNS", "n": 29}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-neuro-intro/29.jpg",
+     "lec": "Introduction and embryological development of the CNS",
+     "n": 29
+    }
+   ],
    "options": [
     "Normal skin",
     "Muscle",
@@ -94982,7 +95970,18 @@ SINA.lectures["anat3-neuro-intro"] = {
   },
   {
    "q": "A scan at 20 weeks shows a fetus with an open defect over the lower back. Nervous tissue lies exposed under a thin membrane that looks like skin, and the legs barely move. Which step of development failed, and by about which day should it have been complete?",
-   "slides": [{"src": "files/slides/anat3-neuro-intro/23.jpg", "lec": "Introduction and embryological development of the CNS", "n": 23}, {"src": "files/slides/anat3-neuro-intro/29.jpg", "lec": "Introduction and embryological development of the CNS", "n": 29}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-neuro-intro/23.jpg",
+     "lec": "Introduction and embryological development of the CNS",
+     "n": 23
+    },
+    {
+     "src": "files/slides/anat3-neuro-intro/29.jpg",
+     "lec": "Introduction and embryological development of the CNS",
+     "n": 29
+    }
+   ],
    "options": [
     "Closure of the anterior neuropore, by about day 25",
     "Formation of the cervical flexure, by about week 4",
@@ -95040,7 +96039,18 @@ SINA.lectures["anat3-neuro-intro"] = {
   },
   {
    "q": "A 35-year-old woman develops tingling and weakness in both legs over several weeks. Nerve studies show that the myelin of her peripheral nerves is being destroyed, while MRI of the brain and spinal cord shows normal white matter. Which statements fit? (choose all)",
-   "slides": [{"src": "files/slides/anat3-neuro-intro/19.jpg", "lec": "Introduction and embryological development of the CNS", "n": 19}, {"src": "files/slides/anat3-neuro-intro/21.jpg", "lec": "Introduction and embryological development of the CNS", "n": 21}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-neuro-intro/19.jpg",
+     "lec": "Introduction and embryological development of the CNS",
+     "n": 19
+    },
+    {
+     "src": "files/slides/anat3-neuro-intro/21.jpg",
+     "lec": "Introduction and embryological development of the CNS",
+     "n": 21
+    }
+   ],
    "options": [
     "The cells under attack are satellite cells, which wrap peripheral nerve fibres",
     "The cells under attack are Schwann cells",
@@ -95103,7 +96113,18 @@ SINA.lectures["anat3-neuro-intro"] = {
   },
   {
    "q": "A 60-year-old man has a small stroke deep in the left hemisphere, in the internal capsule; the cortex above it is intact. He cannot move his right arm or leg. What kind of tissue was destroyed, and why is the weakness on the right?",
-   "slides": [{"src": "files/slides/anat3-neuro-intro/21.jpg", "lec": "Introduction and embryological development of the CNS", "n": 21}, {"src": "files/slides/anat3-neuro-intro/22.jpg", "lec": "Introduction and embryological development of the CNS", "n": 22}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-neuro-intro/21.jpg",
+     "lec": "Introduction and embryological development of the CNS",
+     "n": 21
+    },
+    {
+     "src": "files/slides/anat3-neuro-intro/22.jpg",
+     "lec": "Introduction and embryological development of the CNS",
+     "n": 22
+    }
+   ],
    "options": [
     "Grey matter: neuron cell bodies of the left thalamus, which drive the right side",
     "Grey matter: cell bodies of the left motor cortex, whose axons control the right side",
@@ -96126,6 +97147,27 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "cap": "Foramen magnum",
     "credit": "OpenStax, Anatomy and Physiology 2e, CC BY 4.0",
     "link": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull"
+   },
+   "snote": {
+    "t": "The foramen magnum is the big opening in the occipital bone at the back of the skull base. The lower medulla oblongata passes through it and carries on as the spinal cord. The vertebral arteries and the spinal root of the accessory nerve go through it too.",
+    "img": "files/notes/skull-base-inferior.jpg",
+    "alt": "Base of the skull seen from below, with the foramen magnum in the occipital bone",
+    "credit": "OpenStax, Anatomy and Physiology, Figure 7.8, CC BY 4.0",
+    "cu": "https://openstax.org/books/anatomy-and-physiology/pages/7-2-the-skull",
+    "src": [
+     {
+      "t": "StatPearls: Foramen Magnum",
+      "u": "https://www.statpearls.com/point-of-care/36298"
+     },
+     {
+      "t": "StatPearls: Skull Foramen",
+      "u": "https://www.statpearls.com/point-of-care/56569"
+     },
+     {
+      "t": "OpenStax: The Skull",
+      "u": "https://openstax.org/books/anatomy-and-physiology/pages/7-2-the-skull"
+     }
+    ]
    }
   },
   {
@@ -104237,6 +105279,11 @@ SINA.lectures["anat3-skull-tutorial"] = {
      "src": "files/slides/anat3-skull-tutorial/17.jpg",
      "lec": "Neuroanatomy tutorial: osteology of the skull",
      "n": 17
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/18.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 18
     }
    ],
    "notes": [
@@ -107739,7 +108786,18 @@ SINA.lectures["anat3-skull-tutorial"] = {
   },
   {
    "q": "What is the central location of the sphenoidal bone within the skull?",
-   "slides": [{"src": "files/slides/anat3-skull-tutorial/12.jpg", "lec": "Neuroanatomy tutorial: osteology of the skull", "n": 12}, {"src": "files/slides/anat3-skull-tutorial/07.jpg", "lec": "Neuroanatomy tutorial: osteology of the skull", "n": 7}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/07.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 7
+    }
+   ],
    "beyond": true,
    "options": [
     "Middle",
@@ -107862,7 +108920,18 @@ SINA.lectures["anat3-skull-tutorial"] = {
   },
   {
    "q": "What is the shape of the parietal bone?",
-   "slides": [{"src": "files/slides/anat3-skull-tutorial/10.jpg", "lec": "Neuroanatomy tutorial: osteology of the skull", "n": 10}, {"src": "files/slides/anat3-skull-tutorial/15.jpg", "lec": "Neuroanatomy tutorial: osteology of the skull", "n": 15}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/10.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 10
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/15.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 15
+    }
+   ],
    "options": [
     "Spherical",
     "Triangular",
@@ -108093,7 +109162,13 @@ SINA.lectures["anat3-skull-tutorial"] = {
   },
   {
    "q": "Which part of the temporal bone contains the inner ear and has an external base and internal summit?",
-   "slides": [{"src": "files/slides/anat3-skull-tutorial/13.jpg", "lec": "Neuroanatomy tutorial: osteology of the skull", "n": 13}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/13.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 13
+    }
+   ],
    "beyond": true,
    "options": [
     "Petrous pyramid",
@@ -109184,7 +110259,18 @@ SINA.lectures["anat3-skull-tutorial"] = {
   },
   {
    "q": "What is the frontal bone's main role in the facial skeleton?",
-   "slides": [{"src": "files/slides/anat3-skull-tutorial/12.jpg", "lec": "Neuroanatomy tutorial: osteology of the skull", "n": 12}, {"src": "files/slides/anat3-skull-tutorial/19.jpg", "lec": "Neuroanatomy tutorial: osteology of the skull", "n": 19}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/12.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 12
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/19.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 19
+    }
+   ],
    "beyond": true,
    "options": [
     "It forms the roof of the orbit",
@@ -109499,7 +110585,18 @@ SINA.lectures["anat3-skull-tutorial"] = {
   },
   {
    "q": "The parietal bone :",
-   "slides": [{"src": "files/slides/anat3-skull-tutorial/15.jpg", "lec": "Neuroanatomy tutorial: osteology of the skull", "n": 15}, {"src": "files/slides/anat3-skull-tutorial/10.jpg", "lec": "Neuroanatomy tutorial: osteology of the skull", "n": 10}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/15.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 15
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/10.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 10
+    }
+   ],
    "options": [
     "Has on its internal surface the grooves of the middle meningeal artery",
     "Is bordered by the lambdoid suture behind, the sagittal suture medially and the coronal suture in front",
@@ -110077,7 +111174,13 @@ SINA.lectures["anat3-skull-tutorial"] = {
   },
   {
    "q": "What is the part of the parietal bone's outer surface inside the temporal fossa called?",
-   "slides": [{"src": "files/slides/anat3-skull-tutorial/15.jpg", "lec": "Neuroanatomy tutorial: osteology of the skull", "n": 15}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/15.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 15
+    }
+   ],
    "beyond": true,
    "options": [
     "Superior temporal line",
@@ -110297,7 +111400,13 @@ SINA.lectures["anat3-skull-tutorial"] = {
   },
   {
    "q": "Which slender process points down and forward from the under-surface of the temporal bone, at the back of the infratemporal (zygomatic) fossa?",
-   "slides": [{"src": "files/slides/anat3-skull-tutorial/21.jpg", "lec": "Neuroanatomy tutorial: osteology of the skull", "n": 21}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/21.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 21
+    }
+   ],
    "beyond": true,
    "options": [
     "Styloid process",
@@ -110476,7 +111585,18 @@ SINA.lectures["anat3-skull-tutorial"] = {
   },
   {
    "q": "The posterior surface of the skull vault",
-   "slides": [{"src": "files/slides/anat3-skull-tutorial/21.jpg", "lec": "Neuroanatomy tutorial: osteology of the skull", "n": 21}, {"src": "files/slides/anat3-skull-tutorial/10.jpg", "lec": "Neuroanatomy tutorial: osteology of the skull", "n": 10}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/21.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 21
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/10.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 10
+    }
+   ],
    "beyond": true,
    "options": [
     "Shows among its landmarks the external occipital protuberance",
@@ -110666,7 +111786,18 @@ SINA.lectures["anat3-skull-tutorial"] = {
   },
   {
    "q": "The anterior surface of the vault",
-   "slides": [{"src": "files/slides/anat3-skull-tutorial/15.jpg", "lec": "Neuroanatomy tutorial: osteology of the skull", "n": 15}, {"src": "files/slides/anat3-skull-tutorial/10.jpg", "lec": "Neuroanatomy tutorial: osteology of the skull", "n": 10}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/15.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 15
+    },
+    {
+     "src": "files/slides/anat3-skull-tutorial/10.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 10
+    }
+   ],
    "beyond": true,
    "options": [
     "Shows among its landmarks the nasion",
@@ -115883,6 +117014,11 @@ SINA.lectures["anat3-blood-supply-cns"] = {
      "src": "files/slides/anat3-blood-supply-cns/20.jpg",
      "lec": "Blood supply of the CNS",
      "n": 20
+    },
+    {
+     "src": "files/slides/anat3-blood-supply-cns/40.jpg",
+     "lec": "Blood supply of the CNS",
+     "n": 40
     }
    ],
    "notes": [

@@ -3182,3 +3182,12 @@ select.tour-open option { padding: .3rem .5rem; }
 .evb-down { width: 2.3rem; padding: .4rem 0; }
 .evb .caseb, .evb .diagram-box, .evb .photo-q, .evb .qimg { color: var(--ink); }
 @media (max-width: 600px) { .evb-head { gap: .5rem; } .evb-fin { padding: .5rem .7rem; } .evb-num { min-width: 2rem; height: 1.9rem; } .evb-q { padding: 1rem .5rem .7rem; } }
+/* Sina note: our own explanation after the lecture slides, set apart from them so nobody mistakes it for a slide */
+.slide-ref .snote { margin: 0 0.9rem 0.9rem; padding: 0.9rem 1rem 1rem; border: 1px dashed var(--line-strong, var(--line)); border-radius: 10px; background: var(--bg); }
+.snote-h { margin: 0 0 0.5rem; font-size: 0.85rem; color: var(--muted); display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+.snote-tag { font-weight: 700; font-size: 0.78rem; padding: 0.15rem 0.6rem; border-radius: 999px; background: var(--accent-soft); color: var(--ink); }
+.snote-t { margin: 0 0 0.8rem; line-height: 1.55; }
+.slide-ref .snote-pic { display: block; }
+.slide-ref .snote-pic img { max-height: 340px; object-fit: contain; }
+.slide-ref .snote figcaption a, .snote-src a { color: var(--accent); }
+.snote-src { margin: 0.6rem 0 0; font-size: 0.82rem; color: var(--muted); line-height: 1.5; }

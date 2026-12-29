@@ -16118,6 +16118,11 @@ SINA.lectures["anat1-thorax-osteology"] = {
      "src": "files/slides/anat1-thorax-osteology/37.jpg",
      "lec": "Thorax part 2: osteology",
      "n": 37
+    },
+    {
+     "src": "files/slides/anat1-thorax-osteology/21.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 21
     }
    ],
    "followUps": {}
@@ -16684,6 +16689,11 @@ SINA.lectures["anat1-thorax-osteology"] = {
      "src": "files/slides/anat1-thorax-osteology/15.jpg",
      "lec": "Thorax part 2: osteology",
      "n": 15
+    },
+    {
+     "src": "files/slides/anat1-thorax-osteology/06.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 6
     }
    ],
    "origin": {
@@ -24823,6 +24833,11 @@ SINA.lectures["anat1-respiratory"] = {
      "src": "files/slides/anat1-respiratory/10.jpg",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 10
+    },
+    {
+     "src": "files/slides/anat1-respiratory/25.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 25
     }
    ],
    "followUps": {}

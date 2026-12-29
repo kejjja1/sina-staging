@@ -2427,6 +2427,11 @@ SINA.lectures["histo1-cartilage"] = {
      "src": "files/slides/histo1-cartilage/33.jpg",
      "lec": "Cartilage",
      "n": 33
+    },
+    {
+     "src": "files/slides/histo1-cartilage/23.jpg",
+     "lec": "Cartilage",
+     "n": 23
     }
    ]
   },
@@ -2468,6 +2473,11 @@ SINA.lectures["histo1-cartilage"] = {
      "src": "files/slides/histo1-cartilage/33.jpg",
      "lec": "Cartilage",
      "n": 33
+    },
+    {
+     "src": "files/slides/histo1-cartilage/20.jpg",
+     "lec": "Cartilage",
+     "n": 20
     }
    ]
   },
@@ -3820,6 +3830,11 @@ SINA.lectures["histo1-blood"] = {
      "src": "files/slides/histo1-blood/24.jpg",
      "lec": "Blood",
      "n": 24
+    },
+    {
+     "src": "files/slides/histo1-blood/20.jpg",
+     "lec": "Blood",
+     "n": 20
     }
    ]
   },

@@ -1049,6 +1049,11 @@ SINA.lectures["anat2-stomach-oesophagus"] = {
      "src": "files/slides/anat2-stomach-oesophagus/63.jpg",
      "lec": "Oesophagus and stomach",
      "n": 63
+    },
+    {
+     "src": "files/slides/anat2-stomach-oesophagus/58.jpg",
+     "lec": "Oesophagus and stomach",
+     "n": 58
     }
    ]
   },
@@ -5678,6 +5683,11 @@ SINA.lectures["anat2-vessels"] = {
      "src": "files/slides/anat2-vessels/27.jpg",
      "lec": "Blood vessels of the abdomen",
      "n": 27
+    },
+    {
+     "src": "files/slides/anat2-vessels/24.jpg",
+     "lec": "Blood vessels of the abdomen",
+     "n": 24
     }
    ]
   },

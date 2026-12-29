@@ -5046,6 +5046,11 @@ SINA.lectures["immuno1-innate"] = {
      "src": "files/slides/immuno1-innate/24.jpg",
      "lec": "Innate immunity",
      "n": 24
+    },
+    {
+     "src": "files/slides/immuno1-innate/23.jpg",
+     "lec": "Innate immunity",
+     "n": 23
     }
    ]
   },

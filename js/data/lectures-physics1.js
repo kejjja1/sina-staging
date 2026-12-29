@@ -18698,6 +18698,11 @@ SINA.lectures["physics1-acid-base"] = {
      "src": "files/slides/physics1-acid-base/26.jpg",
      "lec": "Acid-base balance",
      "n": 26
+    },
+    {
+     "src": "files/slides/physics1-acid-base/11.jpg",
+     "lec": "Acid-base balance",
+     "n": 11
     }
    ],
    "notes": [

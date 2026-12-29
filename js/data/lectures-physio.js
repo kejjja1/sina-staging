@@ -3456,7 +3456,13 @@ SINA.lectures["physio-neurons"] = {
   },
   {
    "q": "In the classification of neurons by function, sensory neurons are",
-   "slides": [{"src": "files/slides/physio-neurons/16.jpg", "lec": "Neurons and electrical communication", "n": 16}],
+   "slides": [
+    {
+     "src": "files/slides/physio-neurons/16.jpg",
+     "lec": "Neurons and electrical communication",
+     "n": 16
+    }
+   ],
    "options": [
     "Efferent, with a long axon and short dendrites",
     "Afferent, with a long axon and short dendrites",
@@ -3573,6 +3579,11 @@ SINA.lectures["physio-neurons"] = {
      "src": "files/slides/physio-neurons/10.jpg",
      "lec": "Neurons and electrical communication",
      "n": 10
+    },
+    {
+     "src": "files/slides/physio-neurons/25.jpg",
+     "lec": "Neurons and electrical communication",
+     "n": 25
     }
    ],
    "followUps": {}
@@ -3622,6 +3633,11 @@ SINA.lectures["physio-neurons"] = {
      "src": "files/slides/physio-neurons/33.jpg",
      "lec": "Neurons and electrical communication",
      "n": 33
+    },
+    {
+     "src": "files/slides/physio-neurons/32.jpg",
+     "lec": "Neurons and electrical communication",
+     "n": 32
     }
    ],
    "followUps": {}
@@ -4400,7 +4416,18 @@ SINA.lectures["physio-neurons"] = {
   },
   {
    "q": "In a nerve conduction study on a 45-year-old man, a motor axon is stimulated 0.6 m from its muscle; take the whole delay as conduction time. Before his illness the response came after 5 ms. After an inflammatory illness stripped myelin from his peripheral nerves, without cutting the axons, it comes after 30 ms. What is his conduction velocity now, and why has it changed?",
-   "slides": [{"src": "files/slides/physio-neurons/81.jpg", "lec": "Neurons and electrical communication", "n": 81}, {"src": "files/slides/physio-neurons/83.jpg", "lec": "Neurons and electrical communication", "n": 83}],
+   "slides": [
+    {
+     "src": "files/slides/physio-neurons/81.jpg",
+     "lec": "Neurons and electrical communication",
+     "n": 81
+    },
+    {
+     "src": "files/slides/physio-neurons/83.jpg",
+     "lec": "Neurons and electrical communication",
+     "n": 83
+    }
+   ],
    "options": [
     "About 120 m/s: speed is set by axon diameter, and his axons are just as wide",
     "About 2 m/s: the signal now moves no faster than in a small gut axon",
@@ -4458,7 +4485,18 @@ SINA.lectures["physio-neurons"] = {
   },
   {
    "q": "Before stitching a cut on a 25-year-old's finger, a doctor injects a drug around the digital nerve that blocks its voltage-gated Na+ channels. Which statements about the blocked segment of nerve are right?",
-   "slides": [{"src": "files/slides/physio-neurons/71.jpg", "lec": "Neurons and electrical communication", "n": 71}, {"src": "files/slides/physio-neurons/89.jpg", "lec": "Neurons and electrical communication", "n": 89}],
+   "slides": [
+    {
+     "src": "files/slides/physio-neurons/71.jpg",
+     "lec": "Neurons and electrical communication",
+     "n": 71
+    },
+    {
+     "src": "files/slides/physio-neurons/89.jpg",
+     "lec": "Neurons and electrical communication",
+     "n": 89
+    }
+   ],
    "options": [
     "Action potentials from the fingertip cannot cross it",
     "The drug works by hyperpolarizing the axon well below −70 mV",
@@ -4521,7 +4559,13 @@ SINA.lectures["physio-neurons"] = {
   },
   {
    "q": "During a nerve study on a 30-year-old woman, pairs of stimuli are given to a sensory axon. A second stimulus 0.5 ms after the first fires nothing, however strong. At 3 ms, during the afterhyperpolarization, a second stimulus of the usual strength fires nothing, but one several times stronger fires an action potential. What explains the difference?",
-   "slides": [{"src": "files/slides/physio-neurons/73.jpg", "lec": "Neurons and electrical communication", "n": 73}],
+   "slides": [
+    {
+     "src": "files/slides/physio-neurons/73.jpg",
+     "lec": "Neurons and electrical communication",
+     "n": 73
+    }
+   ],
    "options": [
     "At 0.5 ms the Na+/K+ pumps have not restored the gradients; at 3 ms they have",
     "At 0.5 ms the two stimuli are too close to sum; at 3 ms their graded potentials add up",
@@ -10473,7 +10517,13 @@ SINA.lectures["physio-pain"] = {
   },
   {
    "q": "A man who has lost pain sensation below a spinal cord injury develops skin damage over his buttocks after sitting for hours. What normally prevents this damage?",
-   "slides": [{"src": "files/slides/physio-pain/06.jpg", "lec": "Physiology of pain", "n": 6}],
+   "slides": [
+    {
+     "src": "files/slides/physio-pain/06.jpg",
+     "lec": "Physiology of pain",
+     "n": 6
+    }
+   ],
    "options": [
     "Skin blood flow rises whenever the skin is compressed",
     "Pain makes a person shift weight, often subconsciously",
@@ -10883,7 +10933,13 @@ SINA.lectures["physio-pain"] = {
   },
   {
    "q": "How does muscle spasm cause pain?",
-   "slides": [{"src": "files/slides/physio-pain/19.jpg", "lec": "Physiology of pain", "n": 19}],
+   "slides": [
+    {
+     "src": "files/slides/physio-pain/19.jpg",
+     "lec": "Physiology of pain",
+     "n": 19
+    }
+   ],
    "beyond": true,
    "options": [
     "It compresses blood vessels and causes ischaemia",
@@ -11260,7 +11316,13 @@ SINA.lectures["physio-pain"] = {
   },
   {
    "q": "A patient with slow-chronic pain usually localizes it to",
-   "slides": [{"src": "files/slides/physio-pain/34.jpg", "lec": "Physiology of pain", "n": 34}],
+   "slides": [
+    {
+     "src": "files/slides/physio-pain/34.jpg",
+     "lec": "Physiology of pain",
+     "n": 34
+    }
+   ],
    "options": [
     "A single precise point on the surface of the skin",
     "The side of the body opposite the injury",
@@ -11548,7 +11610,13 @@ SINA.lectures["physio-pain"] = {
   },
   {
    "q": "Acupuncture is thought to relieve pain through which mechanisms?",
-   "slides": [{"src": "files/slides/physio-pain/38.jpg", "lec": "Physiology of pain", "n": 38}],
+   "slides": [
+    {
+     "src": "files/slides/physio-pain/38.jpg",
+     "lec": "Physiology of pain",
+     "n": 38
+    }
+   ],
    "options": [
     "Lateral inhibition by A-beta tactile signals",
     "Blocking of cyclooxygenase in the tissue",
@@ -11736,6 +11804,11 @@ SINA.lectures["physio-pain"] = {
      "src": "files/slides/physio-pain/41.jpg",
      "lec": "Physiology of pain",
      "n": 41
+    },
+    {
+     "src": "files/slides/physio-pain/42.jpg",
+     "lec": "Physiology of pain",
+     "n": 42
     }
    ],
    "followUps": {}
@@ -11791,7 +11864,18 @@ SINA.lectures["physio-pain"] = {
   },
   {
    "q": "How does neuropathic pain differ from nociceptive pain?",
-   "slides": [{"src": "files/slides/physio-pain/15.jpg", "lec": "Physiology of pain", "n": 15}, {"src": "files/slides/physio-pain/04.jpg", "lec": "Physiology of pain", "n": 4}],
+   "slides": [
+    {
+     "src": "files/slides/physio-pain/15.jpg",
+     "lec": "Physiology of pain",
+     "n": 15
+    },
+    {
+     "src": "files/slides/physio-pain/04.jpg",
+     "lec": "Physiology of pain",
+     "n": 4
+    }
+   ],
    "beyond": true,
    "options": [
     "It comes from direct nerve stimulation, with no transduction step",
@@ -11822,7 +11906,13 @@ SINA.lectures["physio-pain"] = {
   },
   {
    "q": "Which explanation of phantom limb sensation does the lecture give?",
-   "slides": [{"src": "files/slides/physio-pain/49.jpg", "lec": "Physiology of pain", "n": 49}],
+   "slides": [
+    {
+     "src": "files/slides/physio-pain/49.jpg",
+     "lec": "Physiology of pain",
+     "n": 49
+    }
+   ],
    "options": [
     "Persistent firing of TRPV1 channels in the missing limb",
     "Loss of the descending analgesia system after amputation",
@@ -11972,7 +12062,18 @@ SINA.lectures["physio-pain"] = {
   },
   {
    "q": "A 50-year-old man has a neuropathy that has destroyed most of the small myelinated A-delta fibres in his feet, while his unmyelinated C fibres are spared. A pin is pressed firmly into his sole. What does he most likely feel?",
-   "slides": [{"src": "files/slides/physio-pain/23.jpg", "lec": "Physiology of pain", "n": 23}, {"src": "files/slides/physio-pain/34.jpg", "lec": "Physiology of pain", "n": 34}],
+   "slides": [
+    {
+     "src": "files/slides/physio-pain/23.jpg",
+     "lec": "Physiology of pain",
+     "n": 23
+    },
+    {
+     "src": "files/slides/physio-pain/34.jpg",
+     "lec": "Physiology of pain",
+     "n": 34
+    }
+   ],
    "options": [
     "A sharp prick delayed by about a second, still well localised",
     "No pain at all, since a pinprick is felt only through A-delta fibres",
@@ -12030,7 +12131,18 @@ SINA.lectures["physio-pain"] = {
   },
   {
    "q": "After a knee operation, a 35-year-old woman receives a cyclooxygenase inhibitor and an opioid. Which statements about how the two drugs reduce her pain are right?",
-   "slides": [{"src": "files/slides/physio-pain/59.jpg", "lec": "Physiology of pain", "n": 59}, {"src": "files/slides/physio-pain/14.jpg", "lec": "Physiology of pain", "n": 14}],
+   "slides": [
+    {
+     "src": "files/slides/physio-pain/59.jpg",
+     "lec": "Physiology of pain",
+     "n": 59
+    },
+    {
+     "src": "files/slides/physio-pain/14.jpg",
+     "lec": "Physiology of pain",
+     "n": 14
+    }
+   ],
    "options": [
     "The cyclooxygenase inhibitor lowers PGE2, so her nociceptors are less sensitised",
     "The cyclooxygenase inhibitor stops PGE2 from directly firing her nociceptors",
@@ -12093,7 +12205,18 @@ SINA.lectures["physio-pain"] = {
   },
   {
    "q": "A 65-year-old woman has a neuropathy that has destroyed most of the large A-beta touch fibres in her leg, so light touch is lost there; her C fibres still work. She has a burning pain in the leg, and rubbing the area, which used to ease such pain, no longer helps. Why?",
-   "slides": [{"src": "files/slides/physio-pain/51.jpg", "lec": "Physiology of pain", "n": 51}, {"src": "files/slides/physio-pain/38.jpg", "lec": "Physiology of pain", "n": 38}],
+   "slides": [
+    {
+     "src": "files/slides/physio-pain/51.jpg",
+     "lec": "Physiology of pain",
+     "n": 51
+    },
+    {
+     "src": "files/slides/physio-pain/38.jpg",
+     "lec": "Physiology of pain",
+     "n": 38
+    }
+   ],
    "options": [
     "Rubbing now fires C fibres, which excite the inhibitory interneuron",
     "Without A-beta input, rubbing cannot excite the inhibitory interneuron",
@@ -27490,6 +27613,11 @@ SINA.lectures["physio-muscle-1"] = {
      "src": "files/slides/physio-muscle-1/39.jpg",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 39
+    },
+    {
+     "src": "files/slides/physio-muscle-1/49.jpg",
+     "lec": "Muscle physiology, part I: skeletal",
+     "n": 49
     }
    ],
    "followUps": {}
@@ -27938,7 +28066,18 @@ SINA.lectures["physio-muscle-1"] = {
   },
   {
    "q": "An electron micrograph of a muscle biopsy from a 30-year-old woman shows relaxed sarcomeres 2.4 µm long, with A bands of 1.6 µm and H zones of 0.4 µm. In a second sample fixed during contraction, the sarcomeres are 2.0 µm long. If the sliding filament mechanism works normally, what should the I band and H zone measure now?",
-   "slides": [{"src": "files/slides/physio-muscle-1/39.jpg", "lec": "Muscle physiology, part I: skeletal muscle structure", "n": 39}, {"src": "files/slides/physio-muscle-1/32.jpg", "lec": "Muscle physiology, part I: skeletal muscle structure", "n": 32}],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-1/39.jpg",
+     "lec": "Muscle physiology, part I: skeletal muscle structure",
+     "n": 39
+    },
+    {
+     "src": "files/slides/physio-muscle-1/32.jpg",
+     "lec": "Muscle physiology, part I: skeletal muscle structure",
+     "n": 32
+    }
+   ],
    "options": [
     "I band 0.6 µm; H zone 0.2 µm, each taking half the loss",
     "I band 0.4 µm; H zone about 0, as it has closed",
@@ -27996,7 +28135,13 @@ SINA.lectures["physio-muscle-1"] = {
   },
   {
    "q": "An experimental drug given to a 60-year-old man stops Ca2+ from binding troponin and has no other action. Which effects are expected?",
-   "slides": [{"src": "files/slides/physio-muscle-1/16.jpg", "lec": "Muscle physiology, part I: skeletal muscle structure", "n": 16}],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-1/16.jpg",
+     "lec": "Muscle physiology, part I: skeletal muscle structure",
+     "n": 16
+    }
+   ],
    "options": [
     "His heart is spared, as cardiac muscle draws part of its Ca2+ from the extracellular fluid",
     "His smooth muscle suffers most, as it is the slowest muscle type",

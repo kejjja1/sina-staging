@@ -3631,6 +3631,11 @@ SINA.lectures["bacterio1-pneumoniae"] = {
      "src": "files/slides/bacterio1-pneumoniae/14.jpg",
      "lec": "Streptococcus pneumoniae",
      "n": 14
+    },
+    {
+     "src": "files/slides/bacterio1-pneumoniae/07.jpg",
+     "lec": "Streptococcus pneumoniae",
+     "n": 7
     }
    ]
   },
@@ -5353,6 +5358,11 @@ SINA.lectures["bacterio1-chlamydia"] = {
      "src": "files/slides/bacterio1-chlamydia/07.jpg",
      "lec": "Chlamydia pneumoniae",
      "n": 7
+    },
+    {
+     "src": "files/slides/bacterio1-chlamydia/04.jpg",
+     "lec": "Chlamydia pneumoniae",
+     "n": 4
     }
    ]
   },
@@ -8088,6 +8098,11 @@ SINA.lectures["bacterio1-enterobacteria-2"] = {
      "src": "files/slides/bacterio1-enterobacteria-2/76.jpg",
      "lec": "Enterobacteriaceae II: Salmonella,",
      "n": 76
+    },
+    {
+     "src": "files/slides/bacterio1-enterobacteria-2/10.jpg",
+     "lec": "Enterobacteriaceae II: Salmonella,",
+     "n": 10
     }
    ]
   },

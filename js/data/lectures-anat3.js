@@ -553,12 +553,32 @@ SINA.lectures["anat3-orbit"] = {
       "u": "https://www.statpearls.com/point-of-care/32190"
      },
      {
+      "t": "StatPearls: Orbit",
+      "u": "https://www.statpearls.com/point-of-care/26289"
+     },
+     {
+      "t": "StatPearls: Paranasal Sinuses",
+      "u": "https://www.ncbi.nlm.nih.gov/books/NBK499826/"
+     },
+     {
       "t": "StatPearls: Sinus Function and Development",
       "u": "https://ncbi.nlm.nih.gov/books/NBK532926"
      },
      {
+      "t": "StatPearls: Maxilla",
+      "u": "https://www.statpearls.com/sp/al/13/32546/"
+     },
+     {
       "t": "StatPearls: Orbital Floor Fracture",
       "u": "https://www.ncbi.nlm.nih.gov/books/NBK534825/"
+     },
+     {
+      "t": "OpenStax: The Skull",
+      "u": "https://openstax.org/books/anatomy-and-physiology/pages/7-2-the-skull"
+     },
+     {
+      "t": "J Craniofac Surg 2008: Endoscopic anatomy of the orbital floor and maxillary sinus",
+      "u": "https://pubmed.ncbi.nlm.nih.gov/18216700/"
      }
     ]
    }
@@ -97164,8 +97184,24 @@ SINA.lectures["anat3-skull-tutorial"] = {
       "u": "https://www.statpearls.com/point-of-care/56569"
      },
      {
+      "t": "StatPearls: Medulla Oblongata",
+      "u": "https://ncbi.nlm.nih.gov/books/NBK551589"
+     },
+     {
       "t": "OpenStax: The Skull",
       "u": "https://openstax.org/books/anatomy-and-physiology/pages/7-2-the-skull"
+     },
+     {
+      "t": "Kenhub: Foramen magnum",
+      "u": "https://www.kenhub.com/en/library/anatomy/foramen-magnum"
+     },
+     {
+      "t": "TeachMeAnatomy: The Medulla Oblongata",
+      "u": "https://teachmeanatomy.info/neuro/brainstem/medulla-oblongata/"
+     },
+     {
+      "t": "DocCheck Flexikon: Foramen magnum",
+      "u": "https://flexikon.doccheck.com/de/Corpus:Foramen_magnum"
      }
     ]
    }

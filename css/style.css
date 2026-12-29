@@ -3150,7 +3150,7 @@ select.tour-open option { padding: .3rem .5rem; }
 .evb-who { display: flex; flex-direction: column; flex: 1; min-width: 9rem; }
 .evb-name { font-weight: 700; font-style: italic; font-size: 1.05rem; }
 .evb-save { font-size: .8rem; opacity: .85; }
-.evb-time { font-weight: 800; font-size: 1.15rem; font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+.evb-time { font-family: Arial, Helvetica, sans-serif; font-weight: 700; font-size: 1.35rem; font-variant-numeric: tabular-nums; letter-spacing: .01em; color: #fff; text-shadow: 1px 1px 0 rgba(255,255,255,.45), -1px 0 1px rgba(255,255,255,.35), 0 0 3px rgba(255,255,255,.55); }   /* the slightly doubled white digits of the exam platform */
 .evb-cnt { font-size: .95rem; white-space: nowrap; }
 .evb-cnt b { font-weight: 700; }
 .evb-cnt b.zero { color: #ff6b6b; }

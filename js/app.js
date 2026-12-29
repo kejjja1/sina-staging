@@ -5452,7 +5452,7 @@
     function renderEvb() {
       save();
       var PIN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3l6 6-3 1-4 4 1 5-2 2-4-4-5 5-1-1 5-5-4-4 2-2 5 1 4-4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>';
-      var h = '<div class="evb"><div class="evb-top"><div class="evb-head"><div class="evb-who"><span class="evb-name">' + esc(set.title || "Mock exam") + '</span><span class="evb-save" id="evb-save">last save ' + lastSave.toTimeString().slice(0, 8) + '</span></div>' +
+      var h = '<div class="evb"><div class="evb-top"><div class="evb-head"><div class="evb-who"><span class="evb-name">' + esc(evbUser()) + '</span><span class="evb-save" id="evb-save">last save ' + lastSave.toTimeString().slice(0, 8) + '</span></div>' +
         '<span class="evb-time" id="xt">' + fmtH(clock()) + '</span><span class="evb-cnt"><b id="evb-n" class="' + (answered() ? "" : "zero") + '">' + answered() + "</b> / " + n + ' questions</span><button type="button" class="evb-fin" id="xsub">Finalize exam &raquo;</button></div>' +
         '<div class="evb-nums">' + qs.map(function (_, k) { return '<button type="button" class="evb-num" data-k="' + k + '">' + (k + 1) + "</button>"; }).join("") + "</div></div>";
       qs.forEach(function (q, k) {
@@ -5488,6 +5488,13 @@
       window.addEventListener("scroll", spy, { passive: true }); spy();
     }
     function answered() { return sel.filter(function (s) { return s.length; }).length; }
+    /* the name on the bar: the Sina account username, otherwise User + a number from 1 to 1000 kept on this device */
+    function evbUser() {
+      var a = store.get("sina:acct", null); if (a && a.user) return a.user;
+      var u = store.get("sina:evbUser", null);
+      if (!u) { u = "User" + (1 + Math.floor(Math.random() * 1000)); store.set("sina:evbUser", u); }
+      return u;
+    }
     function render() {
       if (evb) return renderEvb();
       save();
@@ -5731,7 +5738,7 @@
     var bq = mockQuota(cfg.blocks.map(function (i) { return B.blocks[i]; }).filter(Boolean), cfg.n);
     var html = head + '<h1>Mock exams</h1><button type="button" class="pq-link tour-again" id="mk-how">How it works</button>' +
       '<label class="mk-sub"><span class="cb-l">Subject</span><select id="mk-sub">' + subs.map(function (x) { return '<option value="' + x.id + '"' + (x === sb ? " selected" : "") + ">" + esc(x.name || x.id) + "</option>"; }).join("") + "</select></label>" +
-      '<div class="mk-sub mk-lay"><span class="cb-l">Exam screen</span>' + seg("lay", [["sina", "Sina"], ["evalbox", "EvalBox style"]], mockLayout()) + '<span class="meta">' + (mockLayout() === "evalbox" ? "All questions on one page, like the exam platform." : "One question at a time.") + "</span></div>" +
+      '<div class="mk-sub mk-lay"><span class="cb-l">Exam screen</span>' + seg("lay", [["sina", "Sina"], ["evalbox", "EvalBox style"]], mockLayout()) + '<span class="meta">' + (mockLayout() === "evalbox" ? "All questions just like the real exam." : "One question at a time.") + "</span></div>" +
       '<section class="cb-box mk-bp"><h2>The real paper</h2><p>' + (B.known ? "This is how the repartition of questions is made per subject as of Dec 28 2026." : "There is no official repartition for this subject yet. The blocks share the questions evenly.") + '</p><p class="meta">' + B.n + ' questions split into the following:</p><div class="mk-bar">' +
       B.blocks.map(function (b, i) { var tw = B.blocks.reduce(function (a, x) { return a + x.w; }, 0) || 1; return '<span class="mk-seg" style="flex:' + quota[i] + '"><span class="mk-num"><b>' + quota[i] + "</b><small>" + Math.round(b.w / tw * 100) + "%</small></span>" + esc(b.name) + "</span>"; }).join("") + "</div>" +
       (last ? '<p class="meta">Your last mock in this subject: ' + last.r + " / " + last.n + ".</p>" : "") + "</section>" +

@@ -3140,3 +3140,42 @@ select.tour-open option { padding: .3rem .5rem; }
 .xg.mk { position: relative; }
 .xg.mk::after { content: ""; position: absolute; top: -4px; right: -4px; width: .6rem; height: .6rem; border-radius: 50%; background: var(--good); border: 2px solid var(--bg); }
 .rev-item .qhead .xr-rep { float: right; margin-top: -.3rem; }
+/* ---------- mock exams: EvalBox-style screen (all questions on one page, like the exam platform) ---------- */
+.mk-lay { flex-wrap: wrap; align-items: center; }
+.mk-lay .pq-seg { min-width: 15rem; }
+.evb { --evb-bar: #6b737d; --evb-num: #8b9097; --evb-blue: #1188b8; --evb-ink: #1f2328; --evb-muted: #66808a; color: var(--evb-ink); background: #fff; border-radius: 4px; font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; color-scheme: light; }
+.evb-top { position: sticky; top: var(--hdr, 60px); z-index: 6; background: var(--evb-bar); color: #fff; padding: .7rem .8rem .8rem; border-radius: 4px 4px 0 0; box-shadow: 0 6px 10px -6px rgba(0,0,0,.35); transition: top 0.45s cubic-bezier(.65,0,.2,1); }
+.hdr-off .evb-top { top: 0; }
+.evb-head { display: flex; align-items: center; gap: .9rem; flex-wrap: wrap; }
+.evb-who { display: flex; flex-direction: column; flex: 1; min-width: 9rem; }
+.evb-name { font-weight: 700; font-style: italic; font-size: 1.05rem; }
+.evb-save { font-size: .8rem; opacity: .85; }
+.evb-time { font-weight: 800; font-size: 1.15rem; font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+.evb-cnt { font-size: .95rem; white-space: nowrap; }
+.evb-cnt b { font-weight: 700; }
+.evb-cnt b.zero { color: #ff6b6b; }
+.evb-fin { border: 0; background: var(--evb-blue); color: #fff; font: 600 .95rem inherit; font-family: inherit; padding: .6rem .9rem; border-radius: 2px; cursor: pointer; }
+.evb-nums { display: flex; flex-wrap: wrap; gap: .3rem; margin-top: .7rem; }
+.evb-num { min-width: 2.2rem; height: 2rem; padding: 0 .4rem; border: 1px solid rgba(255,255,255,.18); border-radius: 3px; background: var(--evb-num); color: #fff; font: 600 .9rem inherit; font-family: inherit; cursor: pointer; }
+.evb-num.cur { font-weight: 800; text-decoration: underline; text-underline-offset: 3px; background: #9aa0a6; }
+.evb-q { padding: 1.2rem .9rem .9rem; scroll-margin-top: 9rem; }
+.evb-qh { display: flex; align-items: center; gap: .7rem; margin-bottom: 1rem; }
+.evb-dash { width: 2.2rem; height: 2px; background: #6b737d; flex: none; }
+.evb-qn { color: var(--evb-muted); font-size: 1.05rem; white-space: nowrap; }
+.evb-pin { flex: none; width: 2.1rem; height: 2.1rem; display: grid; place-items: center; border: 1.5px solid #e6b800; border-radius: 3px; background: #fff; color: #e6b800; cursor: pointer; }
+.evb-pin svg { width: 1.05rem; height: 1.05rem; }
+.evb-pin[aria-pressed="true"] { background: #e6b800; color: #fff; }
+.evb-pin[aria-pressed="true"] svg path { fill: currentColor; }
+.evb-line { flex: 1; border-top: 2px dashed #dfe3e6; }
+.evb-type { font-size: .72rem; color: #9aa3a8; white-space: nowrap; }
+.evb-text { margin: .6rem 0 .9rem; font-size: 1.02rem; line-height: 1.45; }
+.evb-opt { display: flex; align-items: flex-start; gap: .6rem; padding: .25rem 0; font-size: 1rem; line-height: 1.4; cursor: pointer; }
+.evb-opt input { appearance: none; -webkit-appearance: none; flex: none; width: 1.1rem; height: 1.1rem; margin: .15rem 0 0; border: 1.5px solid #9aa0a6; border-radius: 3px; background: #fff; display: grid; place-items: center; cursor: pointer; }
+.evb-opt input:checked { background: var(--evb-blue); border-color: var(--evb-blue); }
+.evb-opt input:checked::after { content: ""; width: .32rem; height: .6rem; border: solid #fff; border-width: 0 2px 2px 0; transform: translateY(-1px) rotate(45deg); }
+.evb-opt input:focus-visible { outline: 2px solid var(--evb-blue); outline-offset: 2px; }
+.evb-acts { display: flex; justify-content: flex-end; gap: .4rem; margin-top: .8rem; }
+.evb-cm, .evb-down { border: 1px solid #6b737d; border-radius: 3px; background: #fff; color: #444; font: 600 .9rem inherit; font-family: inherit; padding: .4rem .65rem; cursor: pointer; }
+.evb-down { width: 2.3rem; padding: .4rem 0; }
+.evb .caseb, .evb .diagram-box, .evb .photo-q, .evb .qimg { color: var(--ink); }
+@media (max-width: 600px) { .evb-head { gap: .5rem; } .evb-fin { padding: .5rem .7rem; } .evb-num { min-width: 2rem; height: 1.9rem; } .evb-q { padding: 1rem .5rem .7rem; } }

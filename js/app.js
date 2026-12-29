@@ -5440,7 +5440,56 @@
     window.addEventListener("beforeunload", leaving);
     function fmt(s) { s = Math.max(0, Math.round(s)); var m = Math.floor(s / 60); return m + ":" + ("0" + (s % 60)).slice(-2); }
     function multi(q) { return !set.single && !(q && q.case && q.case.v); }   /* the case bank has one right answer per case: a tap picks it */
+    var evb = set.layout === "evalbox", lastSave = new Date();
+    function fmtH(s) { s = Math.max(0, Math.round(s)); return ("0" + Math.floor(s / 3600)).slice(-2) + ":" + ("0" + Math.floor(s % 3600 / 60)).slice(-2) + ":" + ("0" + (s % 60)).slice(-2); }
+    function clock() { return untimed ? (Date.now() - t0) / 1000 : (end - Date.now()) / 1000; }
+    function picFor(q, k) {
+      var qph = q.img ? qimgHTML(q) : q.m3d ? m3dHTML(q) : q.flow ? flowHTML(q, false) : q.occ ? occHTML(q, false) : q.target ? photoQ(q._lid || set.id, q.target) : "";
+      return qph || (q.target && q._fig ? '<div class="diagram-box qfig">' + figureSVG(q._fig, { mode: "quiz", target: q.target, uid: "x" + k, options: q.options }) + "</div>" : "");
+    }
+    /* EvalBox-style screen: every question on one page, square tick boxes, a pin to come back, Comment opens the report box.
+       Ticking only updates the box and the counters, so the page never redraws or jumps. */
+    function renderEvb() {
+      save();
+      var PIN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3l6 6-3 1-4 4 1 5-2 2-4-4-5 5-1-1 5-5-4-4 2-2 5 1 4-4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>';
+      var h = '<div class="evb"><div class="evb-top"><div class="evb-head"><div class="evb-who"><span class="evb-name">' + esc(set.title || "Mock exam") + '</span><span class="evb-save" id="evb-save">last save ' + lastSave.toTimeString().slice(0, 8) + '</span></div>' +
+        '<span class="evb-time" id="xt">' + fmtH(clock()) + '</span><span class="evb-cnt"><b id="evb-n" class="' + (answered() ? "" : "zero") + '">' + answered() + "</b> / " + n + ' questions</span><button type="button" class="evb-fin" id="xsub">Finalize exam &raquo;</button></div>' +
+        '<div class="evb-nums">' + qs.map(function (_, k) { return '<button type="button" class="evb-num" data-k="' + k + '">' + (k + 1) + "</button>"; }).join("") + "</div></div>";
+      qs.forEach(function (q, k) {
+        h += '<section class="evb-q" id="evbq' + k + '" data-k="' + k + '"><div class="evb-qh"><span class="evb-dash"></span><span class="evb-qn">Question ' + (k + 1) + " / " + n + '</span><button type="button" class="evb-pin" data-pin="' + k + '" aria-pressed="' + !!marks[k] + '" aria-label="Pin question ' + (k + 1) + ' to come back to it">' + PIN + '</button><span class="evb-line"></span><span class="evb-type">' + (multi(q) ? "Multiple choice" : "Single choice") + "</span></div>" +
+          caseHTML(q) + chartHTML(q) + picFor(q, k) + '<p class="evb-text">' + esc(figQText(q, q._fig)) + "</p>" +
+          q.options.map(function (o, m) { var on = sel[k].indexOf(m) > -1; return '<label class="evb-opt"><input type="checkbox" data-q="' + k + '" data-m="' + m + '"' + (on ? " checked" : "") + "><span>" + esc(o) + "</span></label>"; }).join("") +
+          '<div class="evb-acts"><button type="button" class="evb-cm" data-cm="' + k + '">Comment <span aria-hidden="true">&#8964;</span></button><button type="button" class="evb-down" data-down="' + k + '" aria-label="Next question">&#xFE3E;</button></div></section>';
+      });
+      p.innerHTML = h + "</div>";
+      centerTarget(p);
+      qs.forEach(function (q, k) { if (q.m3d) m3dMount(p.querySelector("#evbq" + k), q); });
+      p.querySelectorAll(".evb-opt input").forEach(function (c) { c.onchange = function () {
+        var k = +c.dataset.q, m = +c.dataset.m, s = sel[k];
+        if (multi(qs[k])) { var at = s.indexOf(m); if (c.checked && at < 0) s.push(m); else if (!c.checked && at > -1) s.splice(at, 1); }
+        else { sel[k] = c.checked ? [m] : []; p.querySelectorAll('.evb-opt input[data-q="' + k + '"]').forEach(function (x) { if (x !== c) x.checked = false; }); }
+        i = k; lastSave = new Date(); save();
+        var nb = p.querySelector("#evb-n"), a = answered(); nb.textContent = a; nb.classList.toggle("zero", !a);
+        p.querySelector("#evb-save").textContent = "last save " + lastSave.toTimeString().slice(0, 8);
+      }; });
+      p.querySelectorAll(".evb-pin").forEach(function (b) { b.onclick = function () { var k = +b.dataset.pin, on = !marks[k]; marks[k] = on; save(); b.setAttribute("aria-pressed", String(on)); }; });
+      p.querySelectorAll(".evb-cm").forEach(function (b) { b.onclick = function () { var q = qs[+b.dataset.cm]; reportMistake(q, q._lid || set.id); }; });
+      function goQ(k) { var el = p.querySelector("#evbq" + k); if (!el) return; var top = p.querySelector(".evb-top").getBoundingClientRect().height; window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - top - 10, behavior: REDUCE ? "auto" : "smooth" }); }
+      p.querySelectorAll(".evb-num").forEach(function (b) { b.onclick = function () { goQ(+b.dataset.k); }; });
+      p.querySelectorAll(".evb-down").forEach(function (b) { b.onclick = function () { goQ(Math.min(n - 1, +b.dataset.down + 1)); }; });
+      p.querySelector("#xsub").onclick = function () { submit(false); };
+      /* the number of the question in view is underlined, as on the exam platform */
+      function spy() {
+        if (!p.isConnected || over) { window.removeEventListener("scroll", spy); return; }
+        var top = p.querySelector(".evb-top"); if (!top) return; var lim = top.getBoundingClientRect().bottom + 40, cur = 0;
+        p.querySelectorAll(".evb-q").forEach(function (q) { if (q.getBoundingClientRect().top <= lim) cur = +q.dataset.k; });
+        p.querySelectorAll(".evb-num").forEach(function (b) { b.classList.toggle("cur", +b.dataset.k === cur); });
+      }
+      window.addEventListener("scroll", spy, { passive: true }); spy();
+    }
+    function answered() { return sel.filter(function (s) { return s.length; }).length; }
     function render() {
+      if (evb) return renderEvb();
       save();
       var q = qs[i], qfig = q._fig, qph = q.img ? qimgHTML(q) : q.m3d ? m3dHTML(q) : q.flow ? flowHTML(q, false) : q.occ ? occHTML(q, false) : q.target ? photoQ(q._lid || set.id, q.target) : "";
       var pic = qph || (q.target && qfig ? '<div class="diagram-box qfig">' + figureSVG(qfig, { mode: "quiz", target: q.target, uid: "x" + i, options: q.options }) + "</div>" : "");
@@ -5470,8 +5519,8 @@
       p.querySelector("#xsub").onclick = function () { submit(false); };
     }
     function tick() { var left = (end - Date.now()) / 1000, el = document.getElementById("xt"); if (!el) { clearInterval(timer); return; }
-      if (untimed) { el.textContent = fmt((Date.now() - t0) / 1000); return; }
-      el.textContent = fmt(left); el.classList.toggle("low", left < 120); if (left <= 0 && !over) submit(true); }
+      if (untimed) { el.textContent = evb ? fmtH((Date.now() - t0) / 1000) : fmt((Date.now() - t0) / 1000); return; }
+      el.textContent = evb ? fmtH(left) : fmt(left); el.classList.toggle("low", left < 120); if (left <= 0 && !over) submit(true); }
     function submit(auto) {
       if (!auto) {
         var blank = sel.filter(function (s) { return !s.length; }).length, mk = marks.filter(Boolean).length;
@@ -5485,7 +5534,7 @@
       score = Math.round(score * 100) / 100;
       var pct = Math.round(score / n * 100);
       p.innerHTML = '<div class="exam-result"><p class="meta">' + (auto ? "Time is up." : "Exam submitted.") + " Time used: " + fmt(used) + '</p>' + scoreRevealHTML(score, n) +
-        '<div class="row"><button class="btn primary" id="xr-wrong">Show wrong answers (' + res.filter(function (x) { return !x; }).length + ')</button><button class="btn" id="xr-all">Show all answers</button>' + (back ? '<button class="btn" id="xr-back">Back</button>' : "") + '</div>' + (S.api && set.paper ? lbPostHTML() : "") + weakHTML(qs.filter(function (q, k) { return !res[k]; }).map(function (q) { return { q: q, lid: set.id }; })) + '</div><div id="xrev"></div>';
+        '<div class="row"><button class="btn primary" id="xr-wrong">Show wrong answers (' + res.filter(function (x) { return !x; }).length + ')</button><button class="btn" id="xr-all">Show all answers</button>' + (res.some(function (x) { return !x; }) ? '<button class="btn" id="xr-redo">Redo my mistakes as a quiz</button>' : "") + (back ? '<button class="btn" id="xr-back">Back</button>' : "") + '</div>' + (S.api && set.paper ? lbPostHTML() : "") + weakHTML(qs.filter(function (q, k) { return !res[k]; }).map(function (q) { return { q: q, lid: set.id }; })) + '</div><div id="xrev"></div>';
       if (S.api && set.paper) lbPostWire(p, set.id, score, n, Math.round(used));
       try { document.dispatchEvent(new CustomEvent("sina:examend", { detail: { lec: set.id, qs: qs, oks: res, panel: p } })); } catch (e) {}
       scoreReveal(p, score, n);
@@ -5501,6 +5550,14 @@
         p.querySelectorAll(".xr-rep").forEach(function (b) { b.onclick = function () { var q = qs[+b.dataset.rk]; reportMistake(q, q._lid || set.id); }; });
       }
       p.querySelector("#xr-wrong").onclick = function () { review(true); };
+      /* the wrong and blank questions again, as a normal quiz: answer, then the explanation after each one */
+      var rd = p.querySelector("#xr-redo");
+      if (rd) rd.onclick = function () {
+        var miss = qs.filter(function (q, k) { return !res[k]; }).map(function (q) { var c = {}; for (var f in q) c[f] = q[f]; return c; });
+        p.innerHTML = '<div class="xredo"><h2>Redo your mistakes</h2><p class="meta">' + miss.length + " question" + (miss.length > 1 ? "s" : "") + " you got wrong or left blank. Each one shows the answer and the explanation once you check it.</p><div id=\"xredo\"></div></div>";
+        questionsPanel(p.querySelector("#xredo"), { id: set.id + ":redo", mcqs: miss, _title: "Mistakes from your " + (set.title || "exam").toLowerCase() });
+        window.scrollTo(0, p.getBoundingClientRect().top + window.scrollY - 90);
+      };
       p.querySelector("#xr-all").onclick = function () { review(false); };
       if (back) p.querySelector("#xr-back").onclick = back;
       window.scrollTo(0, p.getBoundingClientRect().top + window.scrollY - 90);
@@ -5531,6 +5588,7 @@
     { id: "weak", t: "My weak spots", d: "Questions you got wrong + the lectures you scored the lowest in." }
   ];
   var mockLast = null;
+  function mockLayout() { return store.get("sina:mocklayout", "sina") === "evalbox" ? "evalbox" : "sina"; }
   function mockBlocks(sb) {
     var bp = (S.blueprint || {})[sb.id], off = S.offExam || [], groups = sb.groups || [];
     function ok(id) { return !!S.lectures[id] && off.indexOf(id) < 0; }
@@ -5552,11 +5610,14 @@
     return out;
   }
   function mockPools(sb) {
-    var B = mockBlocks(sb), rs = S.repeatSeen || {}, lecBlk = {}, seen = {};
+    var B = mockBlocks(sb), rs = S.repeatSeen || {}, lecBlk = {}, seen = {}, stems = {};
     B.blocks.forEach(function (b, bi) { b.fresh = []; b.past = []; b.rep = []; b.cases = []; b.lecs.forEach(function (l) { lecBlk[l] = bi; }); });
     function put(q, lid, from) {
-      var bi = lecBlk[lid]; if (bi == null || !q.options || q.flow || q.occ || q.m3d) return;
+      var bi = lecBlk[lid]; if (bi == null || !q.options || q.options.length < 3 || q.flow || q.occ || q.m3d) return;   /* yes/no items (from practice tests) are not exam questions */
       var k = qKey(q); if (seen[k] || qIgnored(k) || qOffFin(lid, q)) return; seen[k] = 1;
+      /* one question per stem in a mock: past papers repeat the same stem with reworded options across years, and the lecture bank keeps copies */
+      var st = String(q.q || "").toLowerCase().replace(/^regarding\s+/, "").replace(/[^a-z0-9]+/g, " ").trim();
+      if (stems[st]) return; stems[st] = 1;
       var d = {}; for (var f in q) d[f] = q[f];
       d._k = k; d._lid = lid; d._blk = bi; if (from) { d._from = from; d.seen = from; }
       var b = B.blocks[bi];
@@ -5633,7 +5694,7 @@
       (mode === "likely" ? " · " + m.info.rep + " came up in 2+ exams" : "") + '</span></div><div id="quiz"></div></div>', title);
     try { localStorage.removeItem(EXAM_KEY); } catch (e) {}
     mockLast = { sid: sb.id, mode: mode, names: m.blocks.map(function (b) { return b.name; }) };
-    examPanel(document.getElementById("quiz"), { id: "mock:" + sb.id + ":" + mode, mcqs: m.qs, secsPer: cfg && cfg.untimed ? 0 : 60, single: mode === "clinical" }, function () { location.hash = "#/mocks"; });
+    examPanel(document.getElementById("quiz"), { id: "mock:" + sb.id + ":" + mode, mcqs: m.qs, secsPer: cfg && cfg.untimed ? 0 : 60, single: mode === "clinical", layout: mockLayout(), title: title }, function () { location.hash = "#/mocks"; });
   }
   /* after a mock: the score by exam block, and where the most points were lost */
   document.addEventListener("sina:examend", function (e) {
@@ -5670,6 +5731,7 @@
     var bq = mockQuota(cfg.blocks.map(function (i) { return B.blocks[i]; }).filter(Boolean), cfg.n);
     var html = head + '<h1>Mock exams</h1><button type="button" class="pq-link tour-again" id="mk-how">How it works</button>' +
       '<label class="mk-sub"><span class="cb-l">Subject</span><select id="mk-sub">' + subs.map(function (x) { return '<option value="' + x.id + '"' + (x === sb ? " selected" : "") + ">" + esc(x.name || x.id) + "</option>"; }).join("") + "</select></label>" +
+      '<div class="mk-sub mk-lay"><span class="cb-l">Exam screen</span>' + seg("lay", [["sina", "Sina"], ["evalbox", "EvalBox style"]], mockLayout()) + '<span class="meta">' + (mockLayout() === "evalbox" ? "All questions on one page, like the exam platform." : "One question at a time.") + "</span></div>" +
       '<section class="cb-box mk-bp"><h2>The real paper</h2><p>' + (B.known ? "This is how the repartition of questions is made per subject as of Dec 28 2026." : "There is no official repartition for this subject yet. The blocks share the questions evenly.") + '</p><p class="meta">' + B.n + ' questions split into the following:</p><div class="mk-bar">' +
       B.blocks.map(function (b, i) { var tw = B.blocks.reduce(function (a, x) { return a + x.w; }, 0) || 1; return '<span class="mk-seg" style="flex:' + quota[i] + '"><span class="mk-num"><b>' + quota[i] + "</b><small>" + Math.round(b.w / tw * 100) + "%</small></span>" + esc(b.name) + "</span>"; }).join("") + "</div>" +
       (last ? '<p class="meta">Your last mock in this subject: ' + last.r + " / " + last.n + ".</p>" : "") + "</section>" +
@@ -5687,6 +5749,7 @@
     var root = document.querySelector(".mk");
     function save() { store.set("sina:mockcfg", cfg); }
     root.querySelector("#mk-sub").onchange = function () { store.set("sina:mocksub", this.value); mocksView(); };
+    root.querySelectorAll(".mk-lay .pq-seg button").forEach(function (b) { b.onclick = function () { store.set("sina:mocklayout", b.dataset.v); mocksView(); }; });
     root.querySelectorAll(".mk-go").forEach(function (b) { b.onclick = function () { mockStart(sb, b.dataset.m); }; });
     root.querySelectorAll(".mk-build .cb-t").forEach(function (b) { b.onclick = function () {
       var list = b.dataset.b != null ? cfg.blocks : cfg.src, v = b.dataset.b != null ? +b.dataset.b : b.dataset.s, at = list.indexOf(v);

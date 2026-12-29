@@ -5441,6 +5441,10 @@
     function fmt(s) { s = Math.max(0, Math.round(s)); var m = Math.floor(s / 60); return m + ":" + ("0" + (s % 60)).slice(-2); }
     function multi(q) { return !set.single && !(q && q.case && q.case.v); }   /* the case bank has one right answer per case: a tap picks it */
     var evb = set.layout === "evalbox", lastSave = new Date();
+    if (evb) {
+      var offFull = function () { if (!document.body.contains(p) || over) { leaveFull(); window.removeEventListener("hashchange", offFull); } };
+      window.addEventListener("hashchange", offFull);
+    }
     function fmtH(s) { s = Math.max(0, Math.round(s)); return ("0" + Math.floor(s / 3600)).slice(-2) + ":" + ("0" + Math.floor(s % 3600 / 60)).slice(-2) + ":" + ("0" + (s % 60)).slice(-2); }
     function clock() { return untimed ? (Date.now() - t0) / 1000 : (end - Date.now()) / 1000; }
     function picFor(q, k) {
@@ -5454,7 +5458,7 @@
       var PIN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3l6 6-3 1-4 4 1 5-2 2-4-4-5 5-1-1 5-5-4-4 2-2 5 1 4-4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>';
       var h = '<div class="evb"><div class="evb-top"><div class="evb-head"><div class="evb-who"><span class="evb-name">' + esc(evbUser()) + '</span><span class="evb-save" id="evb-save">last save ' + lastSave.toTimeString().slice(0, 8) + '</span></div>' +
         '<span class="evb-time" id="xt">' + fmtH(clock()) + '</span><span class="evb-cnt"><b id="evb-n" class="' + (answered() ? "" : "zero") + '">' + answered() + "</b> / " + n + ' questions</span><button type="button" class="evb-fin" id="xsub">Finalize exam &raquo;</button></div>' +
-        '<div class="evb-nums">' + qs.map(function (_, k) { return '<button type="button" class="evb-num" data-k="' + k + '">' + (k + 1) + "</button>"; }).join("") + "</div></div>";
+        '<div class="evb-nums">' + qs.map(function (_, k) { return '<button type="button" class="evb-num' + (sel[k].length ? " ok" : "") + (marks[k] ? " pin" : "") + '" data-k="' + k + '">' + (k + 1) + "</button>"; }).join("") + "</div></div>";
       qs.forEach(function (q, k) {
         h += '<section class="evb-q" id="evbq' + k + '" data-k="' + k + '"><div class="evb-qh"><span class="evb-dash"></span><span class="evb-qn">Question ' + (k + 1) + " / " + n + '</span><button type="button" class="evb-pin" data-pin="' + k + '" aria-pressed="' + !!marks[k] + '" aria-label="Pin question ' + (k + 1) + ' to come back to it">' + PIN + '</button><span class="evb-line"></span><span class="evb-type">' + (multi(q) ? "Multiple choice" : "Single choice") + "</span></div>" +
           caseHTML(q) + chartHTML(q) + picFor(q, k) + '<p class="evb-text">' + esc(figQText(q, q._fig)) + "</p>" +
@@ -5470,9 +5474,10 @@
         else { sel[k] = c.checked ? [m] : []; p.querySelectorAll('.evb-opt input[data-q="' + k + '"]').forEach(function (x) { if (x !== c) x.checked = false; }); }
         i = k; lastSave = new Date(); save();
         var nb = p.querySelector("#evb-n"), a = answered(); nb.textContent = a; nb.classList.toggle("zero", !a);
+        p.querySelector('.evb-num[data-k="' + k + '"]').classList.toggle("ok", sel[k].length > 0);
         p.querySelector("#evb-save").textContent = "last save " + lastSave.toTimeString().slice(0, 8);
       }; });
-      p.querySelectorAll(".evb-pin").forEach(function (b) { b.onclick = function () { var k = +b.dataset.pin, on = !marks[k]; marks[k] = on; save(); b.setAttribute("aria-pressed", String(on)); }; });
+      p.querySelectorAll(".evb-pin").forEach(function (b) { b.onclick = function () { var k = +b.dataset.pin, on = !marks[k]; marks[k] = on; save(); b.setAttribute("aria-pressed", String(on)); p.querySelector('.evb-num[data-k="' + k + '"]').classList.toggle("pin", on); }; });
       p.querySelectorAll(".evb-cm").forEach(function (b) { b.onclick = function () { var q = qs[+b.dataset.cm]; reportMistake(q, q._lid || set.id); }; });
       function goQ(k) { var el = p.querySelector("#evbq" + k); if (!el) return; var top = p.querySelector(".evb-top").getBoundingClientRect().height; window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - top - 10, behavior: REDUCE ? "auto" : "smooth" }); }
       p.querySelectorAll(".evb-num").forEach(function (b) { b.onclick = function () { goQ(+b.dataset.k); }; });
@@ -5534,7 +5539,7 @@
         var warn = (blank ? blank + " question" + (blank > 1 ? "s are" : " is") + " unanswered. " : "") + (mk ? mk + " question" + (mk > 1 ? "s are" : " is") + " still marked. " : "");
         if (!confirm(warn ? warn + "Submit anyway?" : "Submit the exam?")) return;
       }
-      over = true; clearInterval(timer); window.removeEventListener("beforeunload", leaving);
+      over = true; clearInterval(timer); window.removeEventListener("beforeunload", leaving); if (evb) leaveFull();
       try { localStorage.removeItem(EXAM_KEY); } catch (e) {}
       var score = 0, used = untimed ? (Date.now() - t0) / 1000 : secs - Math.max(0, (end - Date.now()) / 1000);
       var res = qs.map(function (q, k) { var ans = q.answers || [q.answer], s = sel[k], ok = s.length === ans.length && s.every(function (x) { return ans.indexOf(x) > -1; }); score += qPoints(q, s); trackAnswer(q, set.id, ok); return ok; });
@@ -5696,6 +5701,7 @@
   function mockStart(sb, mode, cfg) {
     var m = mockMake(sb, mode, cfg), title = mode === "build" ? "Your mock" : MOCK_MODES.filter(function (x) { return x.id === mode; })[0].t + " mock";
     if (!m.qs.length) return;
+    if (mockLayout() === "evalbox") goFull();   /* EvalBox style runs full screen, like the exam; it closes when the exam is submitted or left */
     try { history.pushState(null, "", "#/mocks/run"); } catch (e) {}
     setView('<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / <a href="#/mocks">Mock exams</a> / ' + esc(title) + '</p><div class="quiz-top"><a class="btn small-btn" href="#/mocks">&larr; Mock exams</a><span class="meta">' + esc(sb.name || sb.id) + " · " + m.qs.length + " questions" +
       (mode === "likely" ? " · " + m.info.rep + " came up in 2+ exams" : "") + '</span></div><div id="quiz"></div></div>', title);

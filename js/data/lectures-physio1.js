@@ -230,7 +230,14 @@ SINA.lectures["physio1-cardiovascular"] = {
     "Q = ΔP + R"
    ],
    "answer": 1,
-   "why": "Ohm's law analogue."
+   "why": "Ohm's law analogue.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-cardiovascular/15.jpg",
+     "lec": "The cardiovascular system",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "According to Poiseuille, resistance is inversely proportional to:",
@@ -313,7 +320,14 @@ SINA.lectures["physio1-cardiovascular"] = {
     "Arteries"
    ],
    "answer": 1,
-   "why": "Largest total cross-section."
+   "why": "Largest total cross-section.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-cardiovascular/10.jpg",
+     "lec": "The cardiovascular system",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Typical aortic pressure is about:",
@@ -1443,7 +1457,14 @@ SINA.lectures["physio1-cardiac-cycle"] = {
     "Ductus"
    ],
    "answer": 1,
-   "why": "Start of systole."
+   "why": "Start of systole.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-cardiac-cycle/22.jpg",
+     "lec": "The cardiac cycle and cardiac output",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "A murmur is caused by:",
@@ -4304,7 +4325,14 @@ SINA.lectures["physio1-pulmonary-vascular"] = {
     "Gap junctions"
    ],
    "answer": 1,
-   "why": "Depolarisation → Ca²⁺ entry."
+   "why": "Depolarisation → Ca²⁺ entry.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-pulmonary-vascular/pg16.jpg",
+     "lec": "Pulmonary vascular physiology",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "In the fetus, pulmonary resistance is high partly because of:",
@@ -4315,7 +4343,14 @@ SINA.lectures["physio1-pulmonary-vascular"] = {
     "Ductus closure"
    ],
    "answer": 0,
-   "why": "Lungs not ventilated."
+   "why": "Lungs not ventilated.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-pulmonary-vascular/pg02.jpg",
+     "lec": "Pulmonary vascular physiology",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "Pulmonary embolism produces alveoli that are:",
@@ -4326,7 +4361,14 @@ SINA.lectures["physio1-pulmonary-vascular"] = {
     "Normal"
    ],
    "answer": 1,
-   "why": "Dead space, high V/Q."
+   "why": "Dead space, high V/Q.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-pulmonary-vascular/pg02.jpg",
+     "lec": "Pulmonary vascular physiology",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "In asthma, affected alveoli are:",
@@ -4882,7 +4924,14 @@ SINA.lectures["physio1-gi-intro"] = {
     "Chewing"
    ],
    "answer": 0,
-   "why": "Meissner's plexus."
+   "why": "Meissner's plexus.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-colon-motility/17.jpg",
+     "lec": "Colon motility",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "Bile contributes to digestion by:",
@@ -4970,7 +5019,14 @@ SINA.lectures["physio1-gi-intro"] = {
     "Colonic phase"
    ],
    "answer": 1,
-   "why": "Vagally mediated."
+   "why": "Vagally mediated.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gi-intro/07.jpg",
+     "lec": "Introduction to digestive physiology",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Secretin mainly stimulates:",
@@ -4981,7 +5037,14 @@ SINA.lectures["physio1-gi-intro"] = {
     "Salivation"
    ],
    "answer": 1,
-   "why": "Neutralises acid chyme."
+   "why": "Neutralises acid chyme.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-endocrine-intro/20.jpg",
+     "lec": "Introduction to endocrine physiology",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Breaking polymers into monomers is called:",
@@ -5010,7 +5073,14 @@ SINA.lectures["physio1-gi-intro"] = {
     "Makes bile"
    ],
    "answer": 1,
-   "why": "Fight or flight."
+   "why": "Fight or flight.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-gi-intro/03.jpg",
+     "lec": "Introduction to digestive physiology",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -5634,7 +5704,14 @@ SINA.lectures["physio1-oral"] = {
     "Enzyme free"
    ],
    "answer": 1,
-   "why": "Less time for duct modification."
+   "why": "Less time for duct modification.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-oral/09.jpg",
+     "lec": "Saliva, mastication and deglutition",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -7014,7 +7091,14 @@ SINA.lectures["physio1-gastric-secretion"] = {
     "Aid iron absorption"
    ],
    "answer": 2,
-   "why": "Bile emulsifies fat."
+   "why": "Bile emulsifies fat.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-absorption/13.jpg",
+     "lec": "Intestinal absorption",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -7631,7 +7715,14 @@ SINA.lectures["physio1-pancreas"] = {
     "Wrong: Drugs and tumours are rarer causes.",
     "Wrong: Hypercalcaemia and mumps are rarer causes."
    ],
-   "why": "Gallstones and alcohol cause most cases of acute pancreatitis."
+   "why": "Gallstones and alcohol cause most cases of acute pancreatitis.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-pancreas/34.jpg",
+     "lec": "Exocrine pancreas",
+     "n": 34
+    }
+   ]
   },
   {
    "q": "Faecal elastase is used to detect:",
@@ -7701,7 +7792,14 @@ SINA.lectures["physio1-pancreas"] = {
     "APC"
    ],
    "answer": 0,
-   "why": "Also SPINK1, CFTR."
+   "why": "Also SPINK1, CFTR.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-pancreas/33.jpg",
+     "lec": "Exocrine pancreas",
+     "n": 33
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -12677,7 +12775,14 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
     "Adrenal"
    ],
    "answer": 1,
-   "why": "In response to GH."
+   "why": "In response to GH.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-hypothalamus-pituitary/02.jpg",
+     "lec": "Hypothalamus and pituitary",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "TSH, LH and FSH share:",
@@ -12688,7 +12793,14 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
     "A JAK receptor"
    ],
    "answer": 1,
-   "why": "β confers specificity."
+   "why": "β confers specificity.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-hypothalamus-pituitary/02.jpg",
+     "lec": "Hypothalamus and pituitary",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "ACTH is derived from:",
@@ -13394,7 +13506,14 @@ SINA.lectures["physio1-thyroid"] = {
     "Wrong: JAK/STAT is used by GH and prolactin.",
     "Wrong: Nuclear receptors are for thyroid and steroid hormones."
    ],
-   "why": "TRH binds a Gq-coupled receptor: phospholipase C, IP₃ and a rise in Ca²⁺ in the thyrotrophs."
+   "why": "TRH binds a Gq-coupled receptor: phospholipase C, IP₃ and a rise in Ca²⁺ in the thyrotrophs.",
+   "slides": [
+    {
+     "src": "files/slides/physio1-thyroid/pg04.jpg",
+     "lec": "Thyroid physiology",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "The best single screening test of thyroid function is:",

@@ -562,6 +562,11 @@ SINA.vbank = (SINA.vbank || []).concat([
       "n": 40
      },
      {
+      "src": "files/slides/anat3-ocular-muscles/32.jpg",
+      "lec": "Anatomy of the eyeball II",
+      "n": 32
+     },
+     {
       "src": "files/slides/anat3-ocular-muscles/33.jpg",
       "lec": "Anatomy of the eyeball II",
       "n": 33

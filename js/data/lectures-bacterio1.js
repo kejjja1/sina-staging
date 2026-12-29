@@ -6690,7 +6690,14 @@ SINA.lectures["bacterio1-mycoplasma"] = {
     "Urinary infection"
    ],
    "answer": 1,
-   "why": "Gradual onset."
+   "why": "Gradual onset.",
+   "slides": [
+    {
+     "src": "files/slides/bacterio1-mycoplasma/06.jpg",
+     "lec": "Mycoplasma",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "An autoimmune phenomenon linked to M. pneumoniae is:",

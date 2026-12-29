@@ -4323,7 +4323,14 @@ SINA.lectures["viro1-herpesviruses"] = {
     "Wrong: ssDNA viruses are parvoviruses.",
     "Wrong: Segmented RNA belongs to influenza and rotavirus."
    ],
-   "why": "Herpesviruses have a large double-stranded DNA genome."
+   "why": "Herpesviruses have a large double-stranded DNA genome.",
+   "slides": [
+    {
+     "src": "files/slides/viro1-herpesviruses/04.jpg",
+     "lec": "Herpesviruses",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "The shared property of all herpesviruses is:",
@@ -6669,7 +6676,14 @@ SINA.lectures["viro1-gastroenteritis"] = {
     "Wrong: Picornaviridae includes HAV and enteroviruses.",
     "Wrong: Adenoviridae is a DNA family."
    ],
-   "why": "Rotavirus belongs to the Reoviridae."
+   "why": "Rotavirus belongs to the Reoviridae.",
+   "slides": [
+    {
+     "src": "files/slides/viro1-gastroenteritis/07.jpg",
+     "lec": "Viral gastroenteritis",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Norovirus belongs to:",
@@ -7499,7 +7513,14 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
     "Correct: Oseltamivir inhibits neuraminidase, which blocks release of new virions.",
     "Wrong: Integration is HIV, not influenza."
    ],
-   "why": "Oseltamivir inhibits neuraminidase, which blocks release of new virions."
+   "why": "Oseltamivir inhibits neuraminidase, which blocks release of new virions.",
+   "slides": [
+    {
+     "src": "files/slides/viro1-vaccines-antivirals/31.jpg",
+     "lec": "Vaccines and antiviral therapy",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "Which disease has been eradicated by vaccination?",

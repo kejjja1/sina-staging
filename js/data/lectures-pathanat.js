@@ -2487,7 +2487,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "Metaplasia"
    ],
    "answer": 1,
-   "why": "Cardiac myocytes are terminally differentiated and cannot divide, so they adapt by pure hypertrophy (increased cell size)."
+   "why": "Cardiac myocytes are terminally differentiated and cannot divide, so they adapt by pure hypertrophy (increased cell size).",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/49.jpg",
+     "lec": "Cellular adaptation",
+     "n": 49
+    }
+   ]
   },
   {
    "q": "Which adaptation involves an increase in the NUMBER of cells?",
@@ -2498,7 +2505,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "Atrophy"
    ],
    "answer": 1,
-   "why": "Hyperplasia is defined by increased cell number, possible only in cells still capable of mitosis."
+   "why": "Hyperplasia is defined by increased cell number, possible only in cells still capable of mitosis.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/pg62.jpg",
+     "lec": "Cellular adaptation",
+     "n": 62
+    }
+   ]
   },
   {
    "q": "Barrett's oesophagus is an example of which adaptation?",
@@ -2520,7 +2534,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "Thymic involution after puberty"
    ],
    "answer": 3,
-   "why": "Thymic involution is a genetically programmed, non-pathological process; the others are pathological causes of atrophy."
+   "why": "Thymic involution is a genetically programmed, non-pathological process; the others are pathological causes of atrophy.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/29.jpg",
+     "lec": "Cellular adaptation",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "Benign prostatic hyperplasia is mainly driven by which hormone?",
@@ -2542,7 +2563,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "Disordered cellular growth with loss of uniformity and polarity, often precancerous"
    ],
    "answer": 3,
-   "why": "Dysplasia shows abnormal variation in cell size/shape and loss of normal architectural orientation, and carries malignant potential."
+   "why": "Dysplasia shows abnormal variation in cell size/shape and loss of normal architectural orientation, and carries malignant potential.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/87.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 87
+    }
+   ]
   },
   {
    "q": "Aplasia (agenesis) refers to:",
@@ -2553,7 +2581,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "Excess growth of an organ through cell division"
    ],
    "answer": 0,
-   "why": "Aplasia/agenesis means the organ failed to form, unlike hypoplasia which is underdevelopment of an organ that did form."
+   "why": "Aplasia/agenesis means the organ failed to form, unlike hypoplasia which is underdevelopment of an organ that did form.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/pg44.jpg",
+     "lec": "Cellular adaptation",
+     "n": 44
+    }
+   ]
   },
   {
    "q": "Which mechanism underlies metaplasia at the cellular level?",
@@ -2564,7 +2599,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "Loss of blood supply to the basal layer"
    ],
    "answer": 2,
-   "why": "Signals from cytokines, growth factors and the extracellular matrix reprogram stem cells toward a different differentiation pathway."
+   "why": "Signals from cytokines, growth factors and the extracellular matrix reprogram stem cells toward a different differentiation pathway.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/98.jpg",
+     "lec": "Cellular adaptation",
+     "n": 98
+    }
+   ]
   },
   {
    "q": "'Pure' hypertrophy (hypertrophy without any hyperplasia) occurs in which cell types?",
@@ -2575,7 +2617,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "Epithelial cells of the skin"
    ],
    "answer": 2,
-   "why": "These are terminally differentiated cells with no capacity to divide, so they can only hypertrophy, not hyperplase."
+   "why": "These are terminally differentiated cells with no capacity to divide, so they can only hypertrophy, not hyperplase.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/pg49.jpg",
+     "lec": "Cellular adaptation",
+     "n": 49
+    }
+   ]
   },
   {
    "q": "Compensatory hyperplasia of the liver after partial resection begins:",
@@ -2586,7 +2635,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "As early as about 12 hours later"
    ],
    "answer": 3,
-   "why": "Mitotic activity in remaining hepatocytes can begin as early as 12 hours post-resection, eventually restoring liver mass."
+   "why": "Mitotic activity in remaining hepatocytes can begin as early as 12 hours post-resection, eventually restoring liver mass.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/pg80.jpg",
+     "lec": "Cellular adaptation",
+     "n": 80
+    }
+   ]
   },
   {
    "q": "Chronic irritation from smoking classically causes which change in bronchial epithelium?",
@@ -2597,7 +2653,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "Columnar to squamous metaplasia"
    ],
    "answer": 3,
-   "why": "Normal ciliated columnar bronchial epithelium is replaced by more resistant stratified squamous epithelium — losing mucociliary clearance and predisposing to squamous cell carcinoma if persistent."
+   "why": "Normal ciliated columnar bronchial epithelium is replaced by more resistant stratified squamous epithelium — losing mucociliary clearance and predisposing to squamous cell carcinoma if persistent.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/101.jpg",
+     "lec": "Cellular adaptation",
+     "n": 101
+    }
+   ]
   },
   {
    "q": "Intestinal metaplasia of the stomach is most classically associated with which cause?",
@@ -2619,7 +2682,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "It always progresses to malignancy"
    ],
    "answer": 0,
-   "why": "Hyperplasia is a regulated proliferative response, contrasted with the uncontrolled growth of neoplasia, though chronic hyperplasia can be a risk factor for it."
+   "why": "Hyperplasia is a regulated proliferative response, contrasted with the uncontrolled growth of neoplasia, though chronic hyperplasia can be a risk factor for it.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/pg63.jpg",
+     "lec": "Cellular adaptation",
+     "n": 63
+    }
+   ]
   },
   {
    "q": "Cellular adaptations are important because:",
@@ -2630,7 +2700,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "They are always irreversible once started"
    ],
    "answer": 2,
-   "why": "Also because the nomenclature is used daily in clinical work."
+   "why": "Also because the nomenclature is used daily in clinical work.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/pg03.jpg",
+     "lec": "Cellular adaptation",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Physiological adaptations usually respond to:",
@@ -2641,7 +2718,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "Ionising radiation"
    ],
    "answer": 2,
-   "why": "e.g. breast enlargement; pathological adaptations are ways to escape injury."
+   "why": "e.g. breast enlargement; pathological adaptations are ways to escape injury.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/pg13.jpg",
+     "lec": "Cellular adaptation",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Atrophy of an organ results from:",
@@ -2652,7 +2736,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "Smaller and/or fewer cells"
    ],
    "answer": 3,
-   "why": "When enough cells are involved the whole organ shrinks in volume and weight."
+   "why": "When enough cells are involved the whole organ shrinks in volume and weight.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/pg20.jpg",
+     "lec": "Cellular adaptation",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Which mechanism drives atrophy?",
@@ -2674,7 +2765,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "5%"
    ],
    "answer": 0,
-   "why": "Brain volume also falls about 5% per decade after 40."
+   "why": "Brain volume also falls about 5% per decade after 40.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/pg24.jpg",
+     "lec": "Cellular adaptation",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "Thymic involution reduces the thymus in adulthood by about:",
@@ -2685,7 +2783,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "0%"
    ],
    "answer": 2,
-   "why": "Lymphoid tissue is replaced by fat; T-cell production falls; genetically programmed."
+   "why": "Lymphoid tissue is replaced by fat; T-cell production falls; genetically programmed.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/pg29.jpg",
+     "lec": "Cellular adaptation",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "Denervation atrophy is characterised by:",
@@ -2696,7 +2801,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "Increased myofibrils in the remaining fibres"
    ],
    "answer": 2,
-   "why": "Fasciculations, emaciated limbs, loss of mobility (ALS, neuropathies)."
+   "why": "Fasciculations, emaciated limbs, loss of mobility (ALS, neuropathies).",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/pg32.jpg",
+     "lec": "Cellular adaptation",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "A small atrophic kidney with renal artery atherosclerosis illustrates:",
@@ -2707,7 +2819,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "Hormonal atrophy"
    ],
    "answer": 0,
-   "why": "Apoptosis followed by non-functional fibrosis; irreversible without revascularisation."
+   "why": "Apoptosis followed by non-functional fibrosis; irreversible without revascularisation.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/34.jpg",
+     "lec": "Cellular adaptation",
+     "n": 34
+    }
+   ]
   },
   {
    "q": "Amyloid deposition in the liver causes hepatocyte atrophy by:",
@@ -2718,7 +2837,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "Malnutrition"
    ],
    "answer": 1,
-   "why": "Pressure atrophy also occurs with a spinal-canal tumour compressing the cord and vertebrae."
+   "why": "Pressure atrophy also occurs with a spinal-canal tumour compressing the cord and vertebrae.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/35.jpg",
+     "lec": "Cellular adaptation",
+     "n": 35
+    }
+   ]
   },
   {
    "q": "Coeliac disease produces which adaptation in the intestine?",
@@ -2729,7 +2855,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "Villous atrophy with intraepithelial lymphocytes"
    ],
    "answer": 3,
-   "why": "Immune reaction to gluten destroys villi; lamina propria cellularity increases."
+   "why": "Immune reaction to gluten destroys villi; lamina propria cellularity increases.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/pg39.jpg",
+     "lec": "Cellular adaptation",
+     "n": 39
+    }
+   ]
   },
   {
    "q": "Pulmonary hypoplasia and the testes in Klinefelter syndrome are examples of:",
@@ -2740,7 +2873,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "Metaplasia"
    ],
    "answer": 2,
-   "why": "Congenital underdevelopment; technically not the opposite of hyperplasia."
+   "why": "Congenital underdevelopment; technically not the opposite of hyperplasia.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/pg41.jpg",
+     "lec": "Cellular adaptation",
+     "n": 41
+    }
+   ]
   },
   {
    "q": "Renal or nasal aplasia results from:",
@@ -2751,7 +2891,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "Chronic irritation by toxins"
    ],
    "answer": 0,
-   "why": "Aplasia is also called agenesis."
+   "why": "Aplasia is also called agenesis.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/pg44.jpg",
+     "lec": "Cellular adaptation",
+     "n": 44
+    }
+   ]
   },
   {
    "q": "Compensatory renal hypertrophy occurs after:",
@@ -2773,7 +2920,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "Under the microscope"
    ],
    "answer": 1,
-   "why": "Microscopic examination is needed."
+   "why": "Microscopic examination is needed.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/pg54.jpg",
+     "lec": "Cellular adaptation",
+     "n": 54
+    }
+   ]
   },
   {
    "q": "Which cell-cycle phase replicates DNA?",
@@ -2784,7 +2938,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "G2"
    ],
    "answer": 1,
-   "why": "G1 growth → S replication → G2 preparation → M mitosis; checkpoints regulate."
+   "why": "G1 growth → S replication → G2 preparation → M mitosis; checkpoints regulate.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/pg64.jpg",
+     "lec": "Cellular adaptation",
+     "n": 64
+    }
+   ]
   },
   {
    "q": "VEGF mainly promotes:",
@@ -2795,7 +2956,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "Wound contraction"
    ],
    "answer": 2,
-   "why": "EGF: epithelial division; PDGF: wound healing; TGF-β: fibroblasts."
+   "why": "EGF: epithelial division; PDGF: wound healing; TGF-β: fibroblasts.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/pg65.jpg",
+     "lec": "Cellular adaptation",
+     "n": 65
+    }
+   ]
   },
   {
    "q": "Bone marrow hyperplasia in anaemia is driven by:",
@@ -2806,7 +2974,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "Vitamin A deficiency"
    ],
    "answer": 1,
-   "why": "Stem cells drive compensatory hyperplasia in marrow, skin, liver, intestine, endocrine glands."
+   "why": "Stem cells drive compensatory hyperplasia in marrow, skin, liver, intestine, endocrine glands.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/67.jpg",
+     "lec": "Cellular adaptation",
+     "n": 67
+    }
+   ]
   },
   {
    "q": "PTEN mutation in Cowden syndrome is an example of hyperplasia caused by:",
@@ -2817,7 +2992,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "Persistent injury"
    ],
    "answer": 2,
-   "why": "Other causes: hormones, growth factors, persistent injury, inflammation (chronic gastritis)."
+   "why": "Other causes: hormones, growth factors, persistent injury, inflammation (chronic gastritis).",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/pg70.jpg",
+     "lec": "Cellular adaptation",
+     "n": 70
+    }
+   ]
   },
   {
    "q": "Low iodine intake leads to:",
@@ -2828,7 +3010,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "Goitre"
    ],
    "answer": 3,
-   "why": "A modifiable risk factor; age and genetics (BRCA1) are non-modifiable."
+   "why": "A modifiable risk factor; age and genetics (BRCA1) are non-modifiable.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/pg71.jpg",
+     "lec": "Cellular adaptation",
+     "n": 71
+    }
+   ]
   },
   {
    "q": "Multinodular goitre complications include:",
@@ -2839,7 +3028,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "Only cosmetic problems, never compression"
    ],
    "answer": 1,
-   "why": "Follow-up with ultrasound and thyroid function tests; FNA of suspicious nodules."
+   "why": "Follow-up with ultrasound and thyroid function tests; FNA of suspicious nodules.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/pg90.jpg",
+     "lec": "Cellular adaptation",
+     "n": 90
+    }
+   ]
   },
   {
    "q": "Osseous metaplasia in myositis ossificans is:",
@@ -2850,7 +3046,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "Hyperplasia"
    ],
    "answer": 0,
-   "why": "Mesenchymal metaplasia is less common: bone or cartilage in connective tissue."
+   "why": "Mesenchymal metaplasia is less common: bone or cartilage in connective tissue.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/pg99.jpg",
+     "lec": "Cellular adaptation",
+     "n": 99
+    }
+   ]
   },
   {
    "q": "Vitamin A deficiency causes:",
@@ -2861,7 +3064,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "Columnar metaplasia of the oesophagus"
    ],
    "answer": 1,
-   "why": "A nutritional cause of metaplasia."
+   "why": "A nutritional cause of metaplasia.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/pg96.jpg",
+     "lec": "Cellular adaptation",
+     "n": 96
+    }
+   ]
   },
   {
    "q": "Squamous metaplasia of the cervix is:",
@@ -2872,7 +3082,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "A physiological, HPV-vulnerable, p16-negative change"
    ],
    "answer": 3,
-   "why": "It can mimic HSIL but lacks nuclear abnormalities and is immunohistochemically negative for p16."
+   "why": "It can mimic HSIL but lacks nuclear abnormalities and is immunohistochemically negative for p16.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/pg104.jpg",
+     "lec": "Cellular adaptation",
+     "n": 104
+    }
+   ]
   },
   {
    "q": "The diagnosis of gastric intestinal metaplasia relies on:",
@@ -2883,7 +3100,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "Lymphocytes in the epithelium"
    ],
    "answer": 1,
-   "why": "With or without Paneth and absorptive cells; a high-risk lesion for gastric carcinoma."
+   "why": "With or without Paneth and absorptive cells; a high-risk lesion for gastric carcinoma.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/pg108.jpg",
+     "lec": "Cellular adaptation",
+     "n": 108
+    }
+   ]
   },
   {
    "q": "Long Barrett's oesophagus is defined as a segment over:",
@@ -2894,7 +3118,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "30 mm"
    ],
    "answer": 3,
-   "why": "Short Barrett's is under 30 mm; the metaplastic mucosa looks pink versus whitish squamous mucosa."
+   "why": "Short Barrett's is under 30 mm; the metaplastic mucosa looks pink versus whitish squamous mucosa.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/pg115.jpg",
+     "lec": "Cellular adaptation",
+     "n": 115
+    }
+   ]
   },
   {
    "q": "Complications of Barrett's oesophagus include:",
@@ -2905,7 +3136,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "Pulmonary fibrosis"
    ],
    "answer": 0,
-   "why": "Hence close surveillance programmes."
+   "why": "Hence close surveillance programmes.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/pg117.jpg",
+     "lec": "Cellular adaptation",
+     "n": 117
+    }
+   ]
   },
   {
    "q": "Which best describes smoker's bronchial metaplasia's downside?",
@@ -2916,7 +3154,14 @@ SINA.lectures["pathanat-adaptation"] = {
     "Improved mucus clearance and no cancer risk"
    ],
    "answer": 2,
-   "why": "The tougher epithelium survives smoke but loses protective functions."
+   "why": "The tougher epithelium survives smoke but loses protective functions.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-adaptation/pg101.jpg",
+     "lec": "Cellular adaptation",
+     "n": 101
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -5006,7 +5251,14 @@ SINA.lectures["pathanat-cell-death"] = {
     "Death"
    ],
    "answer": 3,
-   "why": "Nekrosis = death."
+   "why": "Nekrosis = death.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-cell-death/08.jpg",
+     "lec": "Cell death: necrosis and apoptosis",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "In necrosis, cytoplasmic RNA loss causes:",
@@ -5292,7 +5544,14 @@ SINA.lectures["pathanat-cell-death"] = {
     "Both pathways equally"
    ],
    "answer": 2,
-   "why": "They counter anti-apoptotic BCL-2 family members."
+   "why": "They counter anti-apoptotic BCL-2 family members.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-cell-death/38.jpg",
+     "lec": "Cell death: necrosis and apoptosis",
+     "n": 38
+    }
+   ]
   },
   {
    "q": "Which therapy exploits apoptosis?",
@@ -8466,7 +8725,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Large size"
    ],
    "answer": 1,
-   "why": "Benign tumours cannot metastasise; a metastatic tumour must be malignant."
+   "why": "Benign tumours cannot metastasise; a metastatic tumour must be malignant.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg59.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 59
+    }
+   ]
   },
   {
    "q": "A tumour is composed of:",
@@ -8477,7 +8743,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Tumour cells and stroma"
    ],
    "answer": 3,
-   "why": "The stroma is the supporting connective-vascular tissue of the tumour cells."
+   "why": "The stroma is the supporting connective-vascular tissue of the tumour cells.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/17.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "A benign tumour of glandular epithelium is called:",
@@ -8488,7 +8761,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Adenocarcinoma"
    ],
    "answer": 1,
-   "why": "Adenoma = benign glandular; papilloma = benign squamous; adenocarcinoma = malignant glandular."
+   "why": "Adenoma = benign glandular; papilloma = benign squamous; adenocarcinoma = malignant glandular.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg200.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 200
+    }
+   ]
   },
   {
    "q": "Which of these names denotes a MALIGNANT tumour despite the '-oma' suffix?",
@@ -8499,7 +8779,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Melanoma"
    ],
    "answer": 3,
-   "why": "Melanoma, lymphoma and glioma are exceptions to the benign '-oma' rule."
+   "why": "Melanoma, lymphoma and glioma are exceptions to the benign '-oma' rule.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/137.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 137
+    }
+   ]
   },
   {
    "q": "A malignant tumour of skeletal muscle is a:",
@@ -8510,7 +8797,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Fibrosarcoma"
    ],
    "answer": 0,
-   "why": "Striated muscle: rhabdomyoma (benign) / rhabdomyosarcoma (malignant); smooth muscle: leiomyoma / leiomyosarcoma."
+   "why": "Striated muscle: rhabdomyoma (benign) / rhabdomyosarcoma (malignant); smooth muscle: leiomyoma / leiomyosarcoma.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/200.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 200
+    }
+   ]
   },
   {
    "q": "Anaplasia means:",
@@ -8554,7 +8848,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Carcinoma in situ"
    ],
    "answer": 3,
-   "why": "Tis = in situ; TX = cannot be assessed; T0 = no evidence; T1–4 = increasing size."
+   "why": "Tis = in situ; TX = cannot be assessed; T0 = no evidence; T1–4 = increasing size.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg119.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 119
+    }
+   ]
   },
   {
    "q": "In the breast grading system, a total score of 8–9 corresponds to:",
@@ -8565,7 +8866,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Intermediate grade, 80%"
    ],
    "answer": 1,
-   "why": "Tubules, pleomorphism and mitoses are each scored 1–3: 3–5 low, 6–7 intermediate, 8–9 high grade."
+   "why": "Tubules, pleomorphism and mitoses are each scored 1–3: 3–5 low, 6–7 intermediate, 8–9 high grade.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/115.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 115
+    }
+   ]
   },
   {
    "q": "Which tumour has benign morphology but is locally aggressive and relapses after incomplete resection?",
@@ -8576,7 +8884,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Thyroid adenoma"
    ],
    "answer": 0,
-   "why": "Desmoid tumours illustrate the continuum between benign and malignant behaviour."
+   "why": "Desmoid tumours illustrate the continuum between benign and malignant behaviour.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg63.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 63
+    }
+   ]
   },
   {
    "q": "Teratomas develop from:",
@@ -8587,7 +8902,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Smooth muscle of the gonad"
    ],
    "answer": 1,
-   "why": "They contain fully developed tissues (hair, bone, muscle); 95% are mature/benign, mostly ovarian."
+   "why": "They contain fully developed tissues (hair, bone, muscle); 95% are mature/benign, mostly ovarian.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg184.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 184
+    }
+   ]
   },
   {
    "q": "Which blastoma is BENIGN?",
@@ -8598,7 +8920,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Medulloblastoma"
    ],
    "answer": 0,
-   "why": "Blastomas are malignant childhood tumours, except chondroblastoma and osteoblastoma."
+   "why": "Blastomas are malignant childhood tumours, except chondroblastoma and osteoblastoma.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg192.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 192
+    }
+   ]
   },
   {
    "q": "Pancreatic tissue found in the gastric antrum is an example of:",
@@ -8609,7 +8938,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Heterotopia"
    ],
    "answer": 3,
-   "why": "Heterotopia is the presence of cells not normally found in that tissue — a non-tumoral lesion."
+   "why": "Heterotopia is the presence of cells not normally found in that tissue — a non-tumoral lesion.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/132.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 132
+    }
+   ]
   },
   {
    "q": "A high growth fraction tumour (e.g. lymphoma, small-cell lung cancer) is best treated by:",
@@ -8620,7 +8956,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Debulking surgery only"
    ],
    "answer": 0,
-   "why": "High GF tumours respond to chemo/radiation; low GF tumours (breast, colon) are treated by debulking."
+   "why": "High GF tumours respond to chemo/radiation; low GF tumours (breast, colon) are treated by debulking.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg104.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 104
+    }
+   ]
   },
   {
    "q": "Growth fraction is defined as:",
@@ -8631,7 +8974,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "The number of metastases present"
    ],
    "answer": 2,
-   "why": "GF is high early (subclinical) and lower once clinically detectable."
+   "why": "GF is high early (subclinical) and lower once clinically detectable.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg104.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 104
+    }
+   ]
   },
   {
    "q": "Worldwide, cancer is which cause of death?",
@@ -8642,7 +8992,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Tenth, after accidents"
    ],
    "answer": 1,
-   "why": "About 1.5 million new cases and over 500,000 deaths per year in the cited figures."
+   "why": "About 1.5 million new cases and over 500,000 deaths per year in the cited figures.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/04.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Which cancer is almost always curable, in contrast with pancreatic adenocarcinoma?",
@@ -8653,7 +9010,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Hodgkin lymphoma"
    ],
    "answer": 3,
-   "why": "Different cancers have very different curability."
+   "why": "Different cancers have very different curability.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg05.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Objectives of pathological examination in tumours include:",
@@ -8664,7 +9028,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Confirming what imaging already showed"
    ],
    "answer": 2,
-   "why": "Increasingly targeted therapies depend on biomarker profiling."
+   "why": "Increasingly targeted therapies depend on biomarker profiling.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg06.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "The word 'cancer' means:",
@@ -8675,7 +9046,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Swelling"
    ],
    "answer": 1,
-   "why": "Because it adheres obstinately to any part it seizes."
+   "why": "Because it adheres obstinately to any part it seizes.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg10.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Neoplasm literally means:",
@@ -8686,7 +9064,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Old tissue"
    ],
    "answer": 1,
-   "why": "Excessive autonomous growth caused by genetic mutations."
+   "why": "Excessive autonomous growth caused by genetic mutations.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/11.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Screening can detect cancer at:",
@@ -8697,7 +9082,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Only once metastases have formed"
    ],
    "answer": 2,
-   "why": "Pap smear, HPV/HBV testing, BRCA screening."
+   "why": "Pap smear, HPV/HBV testing, BRCA screening.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg21.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "Vaccination prevents which cancers?",
@@ -8708,7 +9100,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Leukaemia"
    ],
    "answer": 0,
-   "why": "Avoiding tobacco and alcohol also reduces risk."
+   "why": "Avoiding tobacco and alcohol also reduces risk.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg22.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "Asbestos exposure is linked to:",
@@ -8719,7 +9118,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Skin cancer"
    ],
    "answer": 2,
-   "why": "Benzene: leukaemia; UV: skin; radon and arsenic: lung."
+   "why": "Benzene: leukaemia; UV: skin; radon and arsenic: lung.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg28.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "Obesity and oestrogen exposure are linked to:",
@@ -8730,7 +9136,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Mesothelioma and sarcoma"
    ],
    "answer": 2,
-   "why": "Obese people have over 50% higher cancer death rates."
+   "why": "Obese people have over 50% higher cancer death rates.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg28.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "The three types of hereditary cancer are:",
@@ -8741,7 +9154,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Local, regional, distant"
    ],
    "answer": 1,
-   "why": "Genetic predisposition can be screened."
+   "why": "Genetic predisposition can be screened.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/29.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "Normal stem cells can:",
@@ -8752,7 +9172,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Only divide, never differentiate"
    ],
    "answer": 2,
-   "why": "Under homeostatic control at all stages."
+   "why": "Under homeostatic control at all stages.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/31.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "A tumour derived from a single initial cell is:",
@@ -8763,7 +9190,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Monoclonal"
    ],
    "answer": 3,
-   "why": "Clonality is one of the tumour characteristics."
+   "why": "Clonality is one of the tumour characteristics.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg36.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 36
+    }
+   ]
   },
   {
    "q": "A well-differentiated tumour is:",
@@ -8774,7 +9208,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Either benign or malignant"
    ],
    "answer": 3,
-   "why": "Moderately, poorly and undifferentiated tumours are malignant."
+   "why": "Moderately, poorly and undifferentiated tumours are malignant.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/40.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 40
+    }
+   ]
   },
   {
    "q": "Which sign is a cellular criterion of malignancy?",
@@ -8807,7 +9248,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "A benign tumour that never recurs"
    ],
    "answer": 0,
-   "why": "Malignant morphology but rarely metastasises."
+   "why": "Malignant morphology but rarely metastasises.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/64.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 64
+    }
+   ]
   },
   {
    "q": "Leiomyoma and leiomyosarcoma both arise from:",
@@ -8818,7 +9266,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Glands"
    ],
    "answer": 1,
-   "why": "Benign versus malignant tumours of the same origin."
+   "why": "Benign versus malignant tumours of the same origin.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg200.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 200
+    }
+   ]
   },
   {
    "q": "Tumour classification is based on:",
@@ -8829,7 +9284,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "The patient's age at diagnosis"
    ],
    "answer": 1,
-   "why": "Following the WHO international classification."
+   "why": "Following the WHO international classification.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg67.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 67
+    }
+   ]
   },
   {
    "q": "Differentiation is appreciated on:",
@@ -8840,7 +9302,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "The size of the tumour in centimetres"
    ],
    "answer": 2,
-   "why": "It correlates with aggressiveness, prognosis and treatment."
+   "why": "It correlates with aggressiveness, prognosis and treatment.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg71.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 71
+    }
+   ]
   },
   {
    "q": "Poorly differentiated squamous cell carcinoma shows:",
@@ -8873,7 +9342,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Blood vessels"
    ],
    "answer": 2,
-   "why": "Architectural and cytological changes without invasion."
+   "why": "Architectural and cytological changes without invasion.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg82.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 82
+    }
+   ]
   },
   {
    "q": "Moderate epithelial dysplasia extends to:",
@@ -8884,7 +9360,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Beyond the basement membrane"
    ],
    "answer": 1,
-   "why": "Severe involves upper layers; carcinoma in situ fills the whole epithelium."
+   "why": "Severe involves upper layers; carcinoma in situ fills the whole epithelium.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg90.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 90
+    }
+   ]
   },
   {
    "q": "Mild cervical dysplasia is managed by:",
@@ -8895,7 +9378,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Regular Pap smears"
    ],
    "answer": 3,
-   "why": "Moderate to severe: excision or laser."
+   "why": "Moderate to severe: excision or laser.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg100.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 100
+    }
+   ]
   },
   {
    "q": "Growth fraction is high in:",
@@ -8906,7 +9396,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Leukaemias, lymphomas, small-cell lung cancer"
    ],
    "answer": 3,
-   "why": "Early subclinical tumours also have high GF."
+   "why": "Early subclinical tumours also have high GF.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg104.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 104
+    }
+   ]
   },
   {
    "q": "About what proportion of patients have metastases at diagnosis?",
@@ -8917,7 +9414,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "None"
    ],
    "answer": 2,
-   "why": "Speed and site of metastasis depend on tumour type, size and differentiation."
+   "why": "Speed and site of metastasis depend on tumour type, size and differentiation.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/111.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 111
+    }
+   ]
   },
   {
    "q": "In breast grading, 'markedly pleomorphic cells' score:",
@@ -8928,7 +9432,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "2"
    ],
    "answer": 0,
-   "why": "Tubules, pleomorphism and mitoses each score 1 to 3."
+   "why": "Tubules, pleomorphism and mitoses each score 1 to 3.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/115.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 115
+    }
+   ]
   },
   {
    "q": "N3 in TNM means:",
@@ -8956,7 +9467,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Lymphomas and leukaemias"
    ],
    "answer": 3,
-   "why": "It is designed for solid tumours."
+   "why": "It is designed for solid tumours.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg119.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 119
+    }
+   ]
   },
   {
    "q": "Testicular pseudotumoral tuberculosis is histologically:",
@@ -8967,7 +9485,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "An adenocarcinoma of the rete testis"
    ],
    "answer": 2,
-   "why": "It mimics a neoplasm clinically and radiologically."
+   "why": "It mimics a neoplasm clinically and radiologically.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg123.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 123
+    }
+   ]
   },
   {
    "q": "Gynaecomastia and goitre are pseudotumours due to:",
@@ -8978,7 +9503,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Heterotopia"
    ],
    "answer": 0,
-   "why": "Hyperplasia, hypertrophy or dystrophy increase organ volume."
+   "why": "Hyperplasia, hypertrophy or dystrophy increase organ volume.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg128.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 128
+    }
+   ]
   },
   {
    "q": "Adrenal cells beneath the renal capsule are an example of:",
@@ -8989,7 +9521,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Adenoma"
    ],
    "answer": 1,
-   "why": "A developmental pseudotumour."
+   "why": "A developmental pseudotumour.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg132.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 132
+    }
+   ]
   },
   {
    "q": "Adenomas rarely exceed:",
@@ -9000,7 +9539,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "20 cm"
    ],
    "answer": 0,
-   "why": "Usually small, solitary, encapsulated."
+   "why": "Usually small, solitary, encapsulated.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg140.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 140
+    }
+   ]
   },
   {
    "q": "A tumour projecting into the colonic lumen with glandular tissue is a:",
@@ -9011,7 +9557,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Papilloma"
    ],
    "answer": 0,
-   "why": "Polyp = macroscopic projection above a mucosa."
+   "why": "Polyp = macroscopic projection above a mucosa.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg149.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 149
+    }
+   ]
   },
   {
    "q": "Psammoma bodies are seen in:",
@@ -9022,7 +9575,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Lipoma"
    ],
    "answer": 2,
-   "why": "Meningiothelial cells arranged in whorls."
+   "why": "Meningiothelial cells arranged in whorls.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg154.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 154
+    }
+   ]
   },
   {
    "q": "Neurofibroma and schwannoma both show:",
@@ -9033,7 +9593,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Schwann cell bundles"
    ],
    "answer": 3,
-   "why": "Benign nerve-sheath tumours."
+   "why": "Benign nerve-sheath tumours.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg153.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 153
+    }
+   ]
   },
   {
    "q": "Signet-ring carcinoma cells contain:",
@@ -9044,7 +9611,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Melanin"
    ],
    "answer": 1,
-   "why": "Mucin shown by mucicarmine stain."
+   "why": "Mucin shown by mucicarmine stain.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg166.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 166
+    }
+   ]
   },
   {
    "q": "Basal cell carcinoma shows peripheral:",
@@ -9066,7 +9640,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "The long bones"
    ],
    "answer": 2,
-   "why": "Middle-aged to older adults; large bizarre lipoblasts."
+   "why": "Middle-aged to older adults; large bizarre lipoblasts.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg174.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 174
+    }
+   ]
   },
   {
    "q": "Osteosarcoma is recognised by:",
@@ -9077,7 +9658,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Cartilage matrix"
    ],
    "answer": 0,
-   "why": "Arising in the bone cortex and extending outward."
+   "why": "Arising in the bone cortex and extending outward.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg173.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 173
+    }
+   ]
   },
   {
    "q": "Carcinosarcoma is:",
@@ -9088,7 +9676,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "A teratoma with three germ layers"
    ],
    "answer": 2,
-   "why": "Adenosquamous carcinoma combines adenocarcinoma and squamous carcinoma (endometrium)."
+   "why": "Adenosquamous carcinoma combines adenocarcinoma and squamous carcinoma (endometrium).",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg181.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 181
+    }
+   ]
   },
   {
    "q": "Pleomorphic adenoma combines:",
@@ -9099,7 +9694,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "Glands and fibromyxoid stroma"
    ],
    "answer": 3,
-   "why": "Fibroadenoma: glands plus fibrous tissue."
+   "why": "Fibroadenoma: glands plus fibrous tissue.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg182.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 182
+    }
+   ]
   },
   {
    "q": "Extra-gonadal teratomas occur mainly:",
@@ -9110,7 +9712,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "In the body's midline"
    ],
    "answer": 3,
-   "why": "Ovaries and testes are the commonest sites."
+   "why": "Ovaries and testes are the commonest sites.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg187.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 187
+    }
+   ]
   },
   {
    "q": "Blastomas usually present:",
@@ -9121,7 +9730,14 @@ SINA.lectures["pathanat-onco-intro"] = {
     "After 60"
    ],
    "answer": 0,
-   "why": "Malignant tumours of organ blastema."
+   "why": "Malignant tumours of organ blastema.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-onco-intro/pg192.jpg",
+     "lec": "Neoplasia: introduction to tumours",
+     "n": 192
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -9839,7 +10455,14 @@ SINA.lectures["pathanat-carcinogenesis"] = {
     "MYC"
    ],
    "answer": 0,
-   "why": "E6 neutralises p53, E7 neutralises RB."
+   "why": "E6 neutralises p53, E7 neutralises RB.",
+   "slides": [
+    {
+     "src": "files/slides/pathanat-carcinogenesis/24.jpg",
+     "lec": "Carcinogenesis and the hallmarks of",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "The Philadelphia chromosome t(9;22) creates:",

@@ -375,7 +375,14 @@ SINA.lectures["cellbio1-methods"] = {
     "paper": "y1-cellbio-jan23",
     "label": "Cell biology exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-methods/41.jpg",
+     "lec": "Cell study methods: microscopy, histology and cell culture",
+     "n": 41
+    }
+   ]
   },
   {
    "q": "Biopsy fixation for histological technique needs:",
@@ -1302,7 +1309,14 @@ SINA.lectures["cellbio1-methods"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-methods/02.jpg",
+     "lec": "Cell study methods: microscopy, histology and cell culture",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "In the light microscope, the condenser:",
@@ -1584,7 +1598,14 @@ SINA.lectures["cellbio1-methods"] = {
    ],
    "level": "understanding",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-methods/41.jpg",
+     "lec": "Cell study methods: microscopy, histology and cell culture",
+     "n": 41
+    }
+   ]
   },
   {
    "q": "Staining is needed before light microscopy because cell structures:",
@@ -1721,7 +1742,14 @@ SINA.lectures["cellbio1-methods"] = {
    ],
    "level": "understanding",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-methods/50.jpg",
+     "lec": "Cell study methods: microscopy, histology and cell culture",
+     "n": 50
+    }
+   ]
   },
   {
    "q": "Which microscope is at the arrow?",
@@ -2563,7 +2591,14 @@ SINA.lectures["cellbio1-membrane"] = {
     "start": 0,
     "end": 50,
     "caption": "The MAPK cascade from Ras to cell proliferation, in one minute."
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-membrane/52.jpg",
+     "lec": "The plasma membrane: structure, exchanges and signalling",
+     "n": 52
+    }
+   ]
   },
   {
    "q": "The passive membrane transport:",
@@ -3640,7 +3675,14 @@ SINA.lectures["cellbio1-membrane"] = {
    ],
    "level": "understanding",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-membrane/65.jpg",
+     "lec": "The plasma membrane: structure, exchanges and signalling",
+     "n": 65
+    }
+   ]
   },
   {
    "q": "A Kupffer cell in the liver takes up a whole bacterium. This uptake is:",
@@ -3777,7 +3819,14 @@ SINA.lectures["cellbio1-membrane"] = {
    ],
    "level": "understanding",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-membrane/56.jpg",
+     "lec": "The plasma membrane: structure, exchanges and signalling",
+     "n": 56
+    }
+   ]
   },
   {
    "q": "Once formed, the apoptosome recruits and dimerises which inactive enzyme?",
@@ -3835,7 +3884,14 @@ SINA.lectures["cellbio1-membrane"] = {
    ],
    "level": "application",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-membrane/66.jpg",
+     "lec": "The plasma membrane: structure, exchanges and signalling",
+     "n": 66
+    }
+   ]
   },
   {
    "q": "A patient bleeds continuously because his platelets cannot adhere. Which molecules are deficient?",
@@ -3864,7 +3920,14 @@ SINA.lectures["cellbio1-membrane"] = {
    ],
    "level": "application",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-membrane/67.jpg",
+     "lec": "The plasma membrane: structure, exchanges and signalling",
+     "n": 67
+    }
+   ]
   },
   {
    "q": "Which transport route does the arrow point to?",
@@ -4714,7 +4777,14 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
     null,
     "cytoskeleton-makes-atp"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-cytoskeleton/06.jpg",
+     "lec": "The cytosol and the cytoskeleton",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which filament is paired with its correct diameter?",
@@ -5701,7 +5771,14 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
     "if-assembly-actin",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-cytoskeleton/41.jpg",
+     "lec": "The cytosol and the cytoskeleton",
+     "n": 41
+    }
+   ]
   },
   {
    "q": "A tumour biopsy stains strongly for cytokeratin by immunohistochemistry. It is most likely a:",
@@ -6051,7 +6128,14 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-cytoskeleton/37.jpg",
+     "lec": "The cytosol and the cytoskeleton",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "A man consults for infertility with immotile sperm. A defect of microtubules in cilia and flagella is found. Which statements are correct?",
@@ -7141,7 +7225,14 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
     "paper": "y1-cellbio-jan23",
     "label": "Cell biology exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-cycle-nucleus/48.jpg",
+     "lec": "The cell cycle and the nucleus",
+     "n": 48
+    }
+   ]
   },
   {
    "q": "The death factors and receptors inducing apoptosis are :",
@@ -7220,7 +7311,14 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
     "nucleus-cilia",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-cycle-nucleus/13.jpg",
+     "lec": "The cell cycle and the nucleus",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "The nuclear envelope:",
@@ -7601,7 +7699,14 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
     "pore-count",
     "pore-count-phase"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-cycle-nucleus/28.jpg",
+     "lec": "The cell cycle and the nucleus",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "The nuclear pore complex:",
@@ -7638,7 +7743,14 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-cycle-nucleus/29.jpg",
+     "lec": "The cell cycle and the nucleus",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "During import of pRb into the nucleus:",
@@ -8130,7 +8242,14 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-cycle-nucleus/34.jpg",
+     "lec": "The cell cycle and the nucleus",
+     "n": 34
+    }
+   ]
   }
  ],
  "highYield": [
@@ -12279,7 +12398,6 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "slides": [],
    "followUps": {},
    "answers": [
     0,
@@ -12330,7 +12448,13 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "slides": [],
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-methods/31.jpg",
+     "lec": "Cell study methods: microscopy, histology and cell culture",
+     "n": 31
+    }
+   ],
    "followUps": {},
    "answers": [
     0,
@@ -12360,7 +12484,13 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "slides": [],
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-methods/31.jpg",
+     "lec": "Cell study methods: microscopy, histology and cell culture",
+     "n": 31
+    }
+   ],
    "followUps": {},
    "answers": [
     0,
@@ -12388,7 +12518,13 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "slides": [],
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-methods/36.jpg",
+     "lec": "Cell study methods: microscopy, histology and cell culture",
+     "n": 36
+    }
+   ],
    "followUps": {},
    "answers": [
     0,
@@ -12475,7 +12611,13 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "slides": [],
+   "slides": [
+    {
+     "src": "files/slides/cellbio1-methods/55.jpg",
+     "lec": "Cell study methods: microscopy, histology and cell culture",
+     "n": 55
+    }
+   ],
    "followUps": {},
    "answers": [
     0,
@@ -12565,7 +12707,6 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "slides": [],
    "followUps": {},
    "answers": [
     0,
@@ -12624,7 +12765,6 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "slides": [],
    "followUps": {},
    "answers": [
     0,

@@ -354,7 +354,14 @@ SINA.lectures["biophys1-radioactivity"] = {
     "N-sets-chemistry",
     "energy-state-sets-chemistry"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioactivity/09.jpg",
+     "lec": "Radioactivity: general concepts",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "⁹⁹ᵐTc and ⁹⁹Tc are:",
@@ -463,7 +470,14 @@ SINA.lectures["biophys1-radioactivity"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioactivity/12.jpg",
+     "lec": "Radioactivity: general concepts",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Iodine-131 has Z = 53. How many neutrons does its nucleus contain?",
@@ -632,7 +646,14 @@ SINA.lectures["biophys1-radioactivity"] = {
     null,
     "excitation-as-ionisation"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioactivity/20.jpg",
+     "lec": "Radioactivity: general concepts",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Which of these radiations have neither mass nor electric charge?",
@@ -752,7 +773,14 @@ SINA.lectures["biophys1-radioactivity"] = {
     "PET-as-beta-therapy",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioactivity/24.jpg",
+     "lec": "Radioactivity: general concepts",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "β⁺ decay is possible only if the mass-energy difference between parent and daughter exceeds:",
@@ -781,7 +809,14 @@ SINA.lectures["biophys1-radioactivity"] = {
     "threshold-four-electrons",
     "threshold-amu"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioactivity/27.jpg",
+     "lec": "Radioactivity: general concepts",
+     "n": 27
+    }
+   ]
   },
   {
    "q": "The annihilation reaction:",
@@ -900,7 +935,14 @@ SINA.lectures["biophys1-radioactivity"] = {
     "beta-plus-below-threshold",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioactivity/27.jpg",
+     "lec": "Radioactivity: general concepts",
+     "n": 27
+    }
+   ]
   },
   {
    "q": "Radium-226, Z = 88, decays by α emission. The daughter nucleus has:",
@@ -929,7 +971,14 @@ SINA.lectures["biophys1-radioactivity"] = {
     "alpha-A-minus-2",
     "alpha-Z-unchanged"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioactivity/19.jpg",
+     "lec": "Radioactivity: general concepts",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Iodine-131, Z = 53, decays to xenon-131, Z = 54. The emission involved is:",
@@ -1078,7 +1127,14 @@ SINA.lectures["biophys1-radioactivity"] = {
     null,
     "lambda-ageing"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioactivity/31.jpg",
+     "lec": "Radioactivity: general concepts",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "The half-life T and the radioactive constant λ are related by:",
@@ -1216,7 +1272,14 @@ SINA.lectures["biophys1-radioactivity"] = {
     "half-lives-miscounted",
     "half-lives-miscounted"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioactivity/39.jpg",
+     "lec": "Radioactivity: general concepts",
+     "n": 39
+    }
+   ]
   },
   {
    "q": "A radiopharmaceutical with a half-life of 2 h must deliver 400 MBq at 14:00. It is prepared at 08:00. What activity must be prepared?",
@@ -1245,7 +1308,14 @@ SINA.lectures["biophys1-radioactivity"] = {
     "half-lives-miscounted",
     "half-lives-miscounted"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioactivity/39.jpg",
+     "lec": "Radioactivity: general concepts",
+     "n": 39
+    }
+   ]
   },
   {
    "q": "The activity of an iodine-131 sample falls by a factor of 16 in 32 days. Its half-life is:",
@@ -1274,7 +1344,14 @@ SINA.lectures["biophys1-radioactivity"] = {
     null,
     "factor-as-number-of-half-lives"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioactivity/34.jpg",
+     "lec": "Radioactivity: general concepts",
+     "n": 34
+    }
+   ]
   },
   {
    "q": "After how many half-lives has an activity fallen to about one thousandth of its initial value?",
@@ -1303,7 +1380,14 @@ SINA.lectures["biophys1-radioactivity"] = {
     "ten-half-lives",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioactivity/37.jpg",
+     "lec": "Radioactivity: general concepts",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "A radiopharmaceutical has a physical half-life of 6 h and a biological half-life of 3 h. Its effective half-life is:",
@@ -1332,7 +1416,14 @@ SINA.lectures["biophys1-radioactivity"] = {
     "Te-sum",
     "Te-average"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioactivity/38.jpg",
+     "lec": "Radioactivity: general concepts",
+     "n": 38
+    }
+   ]
   },
   {
    "q": "About physical, biological and effective half-lives:",
@@ -1365,7 +1456,14 @@ SINA.lectures["biophys1-radioactivity"] = {
     null,
     "Te-sum"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioactivity/38.jpg",
+     "lec": "Radioactivity: general concepts",
+     "n": 38
+    }
+   ]
   },
   {
    "q": "Which radionuclide and half-life pairs are correct?",
@@ -1399,7 +1497,14 @@ SINA.lectures["biophys1-radioactivity"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioactivity/34.jpg",
+     "lec": "Radioactivity: general concepts",
+     "n": 34
+    }
+   ]
   },
   {
    "q": "Which transformation does the highlighted box describe?",
@@ -2109,7 +2214,14 @@ SINA.lectures["biophys1-interactions"] = {
     "paper": "y1-biophys-23",
     "label": "Biophysics exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/16.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Techniques using external radiation therapy are:",
@@ -2287,7 +2399,14 @@ SINA.lectures["biophys1-interactions"] = {
     "LET-inverted",
     "LET-linear"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/06.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Two particles cross the same tissue at the same velocity; one carries twice the charge of the other. Its LET is:",
@@ -2345,7 +2464,14 @@ SINA.lectures["biophys1-interactions"] = {
     "bragg-at-entry",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/07.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "In radiotherapy with charged particles, the Bragg peak:",
@@ -2534,7 +2660,14 @@ SINA.lectures["biophys1-interactions"] = {
     "attenuation-sign",
     "attenuation-linear"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/15.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "A material has a linear attenuation coefficient µ = 0.693 cm⁻¹. Its half-value layer is:",
@@ -2599,7 +2732,14 @@ SINA.lectures["biophys1-interactions"] = {
     "HVL-calc",
     "HVL-log10"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/17.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "A 0.2 cm thickness of a material attenuates 50% of a monoenergetic photon beam.",
@@ -2897,7 +3037,14 @@ SINA.lectures["biophys1-interactions"] = {
     "background-as-resolution",
     "background-as-efficiency"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/25.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "A source emits 10 000 photons per second; 4000 per second reach the detector and 2000 per second are counted. The intrinsic efficiency is:",
@@ -2926,7 +3073,14 @@ SINA.lectures["biophys1-interactions"] = {
     "efficiency-calc",
     "intrinsic-as-extrinsic"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/25.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "About detector characteristics:",
@@ -2963,7 +3117,14 @@ SINA.lectures["biophys1-interactions"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/26.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 26
+    }
+   ]
   },
   {
    "q": "In a scintillation detector, the NaI crystal:",
@@ -2992,7 +3153,14 @@ SINA.lectures["biophys1-interactions"] = {
     "scintillator-as-TLD",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/29.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "The gamma camera:",
@@ -3123,7 +3291,14 @@ SINA.lectures["biophys1-interactions"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/38.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 38
+    }
+   ]
   },
   {
    "q": "In nuclear medicine, the activity of a radiopharmaceutical is checked before injection with:",
@@ -3466,7 +3641,14 @@ SINA.lectures["biophys1-interactions"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biophys1-interactions/17.jpg",
+     "lec": "Radiation-matter interactions, detection and dosimetry",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "A tumour lies a few centimetres in front of the spinal cord and is treated with a proton beam entering from the front. A planning check shows the Bragg peak falling beyond the tumour, in the cord. What should be changed?",
@@ -4027,7 +4209,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     "paper": "y1-biophys-23",
     "label": "Biophysics exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/08.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Radiolysis of water produces free radicals which:",
@@ -4154,7 +4343,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     null,
     "dose-rate-irrelevant"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/04.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "An absorbed dose of 50 rad is equal to:",
@@ -4255,7 +4451,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     "alpha-WR-5",
     "WR-divided"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/06.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which radiation weighting factors are correct?",
@@ -4364,7 +4567,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     null,
     "E-calc"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/08.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Which tissues have a tissue weighting factor of 0.12 in the lecture's table?",
@@ -4401,7 +4611,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/09.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Water is the main initial target of ionising radiation in the body because it:",
@@ -4430,7 +4647,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     "water-low-energy",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/11.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "The hydroxyl radical •OH formed by radiolysis of water is:",
@@ -4499,7 +4723,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/13.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Which factors increase the toxicity of free radicals?",
@@ -4533,7 +4764,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     "catalase-increases-toxicity",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/14.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Catalase protects the cell by:",
@@ -4599,7 +4837,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     "direct-as-indirect",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/17.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "Which DNA lesion is most often lethal to the cell?",
@@ -4782,7 +5027,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/26.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 26
+    }
+   ]
   },
   {
    "q": "Immediate cell death by necrosis needs doses of about:",
@@ -4811,7 +5063,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     "necrosis-low-dose",
     "necrosis-low-dose"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/25.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "Which tissues are highly radiosensitive?",
@@ -5048,7 +5307,14 @@ SINA.lectures["biophys1-radiobiology"] = {
     "LD50-too-low",
     "LD50-too-high"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/37.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "After a whole-body exposure, a worker has malaise, asthenia and vomiting within 4 h, and recovers spontaneously under hospital observation. The likely dose is:",
@@ -5463,7 +5729,14 @@ SINA.lectures["biophys1-radiobiology"] = {
       "level": "understanding"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/31.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "A large tumour is treated with X-rays. Its well-vascularised rim shrinks, but cells in the poorly oxygenated centre survive the same absorbed dose. What best explains this?",
@@ -5517,7 +5790,14 @@ SINA.lectures["biophys1-radiobiology"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/14.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 14
+    }
+   ]
   }
  ],
  "highYield": [
@@ -6074,7 +6354,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     "paper": "y1-biophys-23",
     "label": "Biophysics exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radiobiology/06.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "The principle of optimization, in radiation protection, is based on:",
@@ -6208,7 +6495,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     "paper": "y1-biophys-23",
     "label": "Biophysics exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/32.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "Radiation protection aims to:",
@@ -6242,7 +6536,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     null,
     "zero-exposure"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/04.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "The International Commission on Radiological Protection was founded in:",
@@ -6395,7 +6696,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     "medical-natural",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/09.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "The internal natural exposure of about 0.25 mSv per year comes mainly from:",
@@ -6504,7 +6812,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     null,
     "patient-occupational"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/12.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Which three rules reduce external exposure?",
@@ -6533,7 +6848,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     "external-as-principles",
     "external-as-contamination-control"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/13.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "A nurse works for 30 min where the dose rate is 20 µSv/h. Her dose is:",
@@ -6562,7 +6884,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     "time-calc",
     "time-units"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/39.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 39
+    }
+   ]
   },
   {
    "q": "At 1 m from a point γ source the dose rate is 40 µSv/h. At 2 m it is about:",
@@ -6591,7 +6920,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     "distance-linear",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/29.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "Which measures shown in the lecture protect by shielding?",
@@ -6657,7 +6993,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     "corporeal-as-exposure",
     "corporeal-as-atmospheric"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/21.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "Which radionuclide and organ pairings in internal contamination are correct?",
@@ -6731,7 +7074,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     null,
     "ring-internal"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/40.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 40
+    }
+   ]
   },
   {
    "q": "Justification of an exposure means that:",
@@ -6796,7 +7146,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     "decision-physicist",
     "decision-referrer"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/28.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "Which annual limits for category B workers are correct?",
@@ -6833,7 +7190,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/31.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "For a category A worker, the annual limit for skin and extremities is:",
@@ -6934,7 +7298,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     "pregnancy-lens",
     "pregnancy-catA"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/31.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "A supervised area is one where exposure could exceed:",
@@ -7004,7 +7375,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/35.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 35
+    }
+   ]
   },
   {
    "q": "A nurse draws up and injects radioactive doses all day. Besides the chest badge, which device best records the dose to her fingers?",
@@ -7033,7 +7411,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     null,
     "ring-as-WBC"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/37.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "Active electronic dosimeters:",
@@ -7108,7 +7493,14 @@ SINA.lectures["biophys1-radioprotection"] = {
     null,
     "surveillance-after-accident-only"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/41.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 41
+    }
+   ]
   },
   {
    "q": "Which principle does the highlighted box state?",
@@ -7363,7 +7755,14 @@ SINA.lectures["biophys1-radioprotection"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/31.jpg",
+     "lec": "Radiation protection and safety in the medical sector",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "A technician spills an iodine-131 solution, splashes her forearm and breathes some vapour. Her chest dosimeter shows an unremarkable reading. Which actions or conclusions are correct?",
@@ -7478,7 +7877,14 @@ SINA.lectures["biophys1-radioprotection"] = {
       "level": "understanding"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biophys1-radioprotection/28.jpg",
+     "lec": "Radiobiology: biological effects of ionising radiation",
+     "n": 28
+    }
+   ]
   }
  ],
  "highYield": [
@@ -7916,7 +8322,14 @@ SINA.lectures["biophys1-optics"] = {
     "optics-principle",
     "optics-principle"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-optics/04.jpg",
+     "lec": "Geometrical optics applied to vision",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "The wavelengths of visible light range from about:",
@@ -8113,7 +8526,14 @@ SINA.lectures["biophys1-optics"] = {
     "equal-intensity",
     "diopter-same-index"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-optics/08.jpg",
+     "lec": "Geometrical optics applied to vision",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "A diopter whose power is negative is:",
@@ -8222,7 +8642,14 @@ SINA.lectures["biophys1-optics"] = {
     null,
     "axis-direction"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-optics/13.jpg",
+     "lec": "Geometrical optics applied to vision",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "An optical system is called stigmatic when:",
@@ -8251,7 +8678,14 @@ SINA.lectures["biophys1-optics"] = {
     "stigmatism-power",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-optics/16.jpg",
+     "lec": "Geometrical optics applied to vision",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "The anterior cornea has an index nc = 1.377 and an external radius r = 7.8 mm; the index of air is 1. The power of the anterior corneal diopter is about:",
@@ -8389,7 +8823,14 @@ SINA.lectures["biophys1-optics"] = {
     "lens-surfaces-swap",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-optics/23.jpg",
+     "lec": "Geometrical optics applied to vision",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "During accommodation for near vision:",
@@ -8454,7 +8895,14 @@ SINA.lectures["biophys1-optics"] = {
     null,
     "remotum-proximum-swap"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-optics/29.jpg",
+     "lec": "Geometrical optics applied to vision",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "The near point :",
@@ -8643,7 +9091,14 @@ SINA.lectures["biophys1-optics"] = {
     "stereo-diplopia",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-optics/33.jpg",
+     "lec": "Geometrical optics applied to vision",
+     "n": 33
+    }
+   ]
   },
   {
    "q": "Amblyopia :",
@@ -8840,7 +9295,14 @@ SINA.lectures["biophys1-optics"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-optics/45.jpg",
+     "lec": "Geometrical optics applied to vision",
+     "n": 45
+    }
+   ]
   },
   {
    "q": "A hyperope who goes uncorrected:",
@@ -8869,7 +9331,14 @@ SINA.lectures["biophys1-optics"] = {
     "hyperope-far-point",
     "hyperope-no-accommodation"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-optics/46.jpg",
+     "lec": "Geometrical optics applied to vision",
+     "n": 46
+    }
+   ]
   },
   {
    "q": "In an astigmatic eye, the image of a point object is:",
@@ -8898,7 +9367,14 @@ SINA.lectures["biophys1-optics"] = {
     "astigmatism-normal",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-optics/47.jpg",
+     "lec": "Geometrical optics applied to vision",
+     "n": 47
+    }
+   ]
   },
   {
    "q": "Compound regular astigmatism :",
@@ -8935,7 +9411,14 @@ SINA.lectures["biophys1-optics"] = {
     "compound-vs-simple",
     "compound-cylinder-only"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-optics/52.jpg",
+     "lec": "Geometrical optics applied to vision",
+     "n": 52
+    }
+   ]
   },
   {
    "q": "The punctum proximum is :",
@@ -9493,7 +9976,14 @@ SINA.lectures["biophys1-optics"] = {
       "level": "understanding"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biophys1-optics/36.jpg",
+     "lec": "Geometrical optics applied to vision",
+     "n": 36
+    }
+   ]
   },
   {
    "q": "A 48-year-old woman with myopia has her far point 50 cm away and an amplitude of accommodation of 3 D. With her distance glasses she can no longer read at 25 cm, but without them she can. Why?",
@@ -10513,7 +11003,14 @@ SINA.lectures["biophys1-hearing"] = {
     null,
     "middle-ear-perceives"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing/12.jpg",
+     "lec": "Biophysics of hearing",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "The direction-dependent filtering of sound by the pinna, which tells the brain whether a sound comes from above, below, front or back, is called the:",
@@ -10542,7 +11039,14 @@ SINA.lectures["biophys1-hearing"] = {
     null,
     "HRTF-vs-tonotopy"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing/13.jpg",
+     "lec": "Biophysics of hearing",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Acting as a small resonating tube, the ear canal naturally amplifies frequencies around:",
@@ -10607,7 +11111,14 @@ SINA.lectures["biophys1-hearing"] = {
     "eardrum-HRTF",
     "eardrum-transduction"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing/15.jpg",
+     "lec": "Biophysics of hearing",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "The middle ear :",
@@ -10689,7 +11200,14 @@ SINA.lectures["biophys1-hearing"] = {
     null,
     "cochlea-two-chambers"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing/19.jpg",
+     "lec": "Biophysics of hearing",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "The cochlear chambers :",
@@ -10726,7 +11244,14 @@ SINA.lectures["biophys1-hearing"] = {
     null,
     "scala-fluids"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing/20.jpg",
+     "lec": "Biophysics of hearing",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "At the base of the cochlea, the basilar membrane is:",
@@ -10912,7 +11437,14 @@ SINA.lectures["biophys1-hearing"] = {
     null,
     "unilateral-lesion-deafness"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing/27.jpg",
+     "lec": "Biophysics of hearing",
+     "n": 27
+    }
+   ]
   },
   {
    "q": "In pure-tone audiometry :",
@@ -10949,7 +11481,14 @@ SINA.lectures["biophys1-hearing"] = {
     "bone-conduction-earphones",
     "air-conduction-localises"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing/29.jpg",
+     "lec": "Biophysics of hearing",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "On audiometry, a patient's air-conduction thresholds are raised while bone-conduction thresholds are normal. The hearing loss is:",
@@ -11098,7 +11637,14 @@ SINA.lectures["biophys1-hearing"] = {
     "mixed-both-SN",
     "mixed-both-conductive"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing/35.jpg",
+     "lec": "Biophysics of hearing",
+     "n": 35
+    }
+   ]
   },
   {
    "q": "A cochlear implant :",
@@ -11529,7 +12075,14 @@ SINA.lectures["biophys1-hearing"] = {
       "level": "understanding"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing/36.jpg",
+     "lec": "Biophysics of hearing",
+     "n": 36
+    }
+   ]
   },
   {
    "q": "A stroke destroys the auditory cortex of the left hemisphere. On pure-tone testing the patient still hears in both ears, although he now has trouble telling where sounds come from. What explains the preserved hearing?",
@@ -11583,7 +12136,14 @@ SINA.lectures["biophys1-hearing"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biophys1-hearing/27.jpg",
+     "lec": "Biophysics of hearing",
+     "n": 27
+    }
+   ]
   }
  ],
  "highYield": [

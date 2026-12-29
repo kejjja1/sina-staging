@@ -5523,7 +5523,14 @@ SINA.lectures["physio-myotatic"] = {
    ],
    "level": "recall",
    "sec": "reflexes",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physio-myotatic/03.jpg",
+     "lec": "The myotatic reflexes",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "What triggers the myotatic reflex?",
@@ -6023,7 +6030,14 @@ SINA.lectures["physio-myotatic"] = {
    ],
    "level": "understanding",
    "sec": "exploration",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physio-myotatic/18.jpg",
+     "lec": "The myotatic reflexes",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Regarding proprioceptors:",
@@ -6515,7 +6529,14 @@ SINA.lectures["physio-myotatic"] = {
    ],
    "level": "application",
    "sec": "spindle",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physio-myotatic/55.jpg",
+     "lec": "The myotatic reflexes",
+     "n": 55
+    }
+   ]
   },
   {
    "q": "Which reflexes are polysynaptic?",
@@ -50742,7 +50763,13 @@ SINA.lectures["physio-muscle-workshop"] = {
   },
   {
    "q": "Comparing electron micrographs of the same sarcomere relaxed and contracted, which changes are seen after contraction?",
-   "slides": [{"src": "files/slides/physio-muscle-workshop/30.jpg", "lec": "Muscle physiology workshop", "n": 30}],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/30.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 30
+    }
+   ],
    "beyond": true,
    "options": [
     "The M line is wider",
@@ -51123,7 +51150,18 @@ SINA.lectures["physio-muscle-workshop"] = {
   },
   {
    "q": "A muscle fibre is stimulated a second time only after it has completely relaxed from the first twitch. What is the second twitch like?",
-   "slides": [{"src": "files/slides/physio-muscle-workshop/40.jpg", "lec": "Muscle physiology workshop", "n": 40}, {"src": "files/slides/physio-muscle-workshop/39.jpg", "lec": "Muscle physiology workshop", "n": 39}],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/40.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 40
+    },
+    {
+     "src": "files/slides/physio-muscle-workshop/39.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 39
+    }
+   ],
    "options": [
     "Fused into a sustained maximal contraction",
     "Identical to the first, with no summation",
@@ -51259,7 +51297,14 @@ SINA.lectures["physio-muscle-workshop"] = {
    ],
    "level": "understanding",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/53.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 53
+    }
+   ]
   },
   {
    "q": "Regarding the Golgi tendon organs as presented in the workshop:",
@@ -51351,7 +51396,18 @@ SINA.lectures["physio-muscle-workshop"] = {
   },
   {
    "q": "Compared with fast-twitch fibres, slow-twitch fibres:",
-   "slides": [{"src": "files/slides/physio-muscle-workshop/67.jpg", "lec": "Muscle physiology workshop", "n": 67}, {"src": "files/slides/physio-muscle-workshop/69.jpg", "lec": "Muscle physiology workshop", "n": 69}],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/67.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 67
+    },
+    {
+     "src": "files/slides/physio-muscle-workshop/69.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 69
+    }
+   ],
    "beyond": true,
    "options": [
     "Take about three times as long to contract",
@@ -51894,7 +51950,13 @@ SINA.lectures["physio-muscle-workshop"] = {
   },
   {
    "q": "A 48-year-old man felt a pop at his elbow while lifting a heavy box, and his biceps brachii no longer works; his brachialis, brachioradialis and triceps are intact. Which findings are expected?",
-   "slides": [{"src": "files/slides/physio-muscle-workshop/04.jpg", "lec": "Muscle physiology workshop", "n": 4}],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/04.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 4
+    }
+   ],
    "options": [
     "He can no longer flex the elbow, as the biceps is its main flexor",
     "A reverse curl with a pronated grip loses most strength, as the biceps does most of that lift",
@@ -51957,7 +52019,18 @@ SINA.lectures["physio-muscle-workshop"] = {
   },
   {
    "q": "A 19-year-old runs a 400 m race in about 50 seconds. Over the last 100 m his legs burn and he slows sharply, although he started with full glycogen stores. Which explains his fatigue best?",
-   "slides": [{"src": "files/slides/physio-muscle-workshop/68.jpg", "lec": "Muscle physiology workshop", "n": 68}, {"src": "files/slides/physio-muscle-workshop/73.jpg", "lec": "Muscle physiology workshop", "n": 73}],
+   "slides": [
+    {
+     "src": "files/slides/physio-muscle-workshop/68.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 68
+    },
+    {
+     "src": "files/slides/physio-muscle-workshop/73.jpg",
+     "lec": "Muscle physiology workshop",
+     "n": 73
+    }
+   ],
    "options": [
     "His type I fibres, which power most of a sprint, have fatigued",
     "His stored ATP lasted only 1 to 5 seconds, and after that his muscle could make no more ATP",

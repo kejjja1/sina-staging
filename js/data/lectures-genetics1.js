@@ -822,7 +822,14 @@ SINA.lectures["genetics1-intro"] = {
     "chargaff-calc-rest",
     "chargaff-calc-gc"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-genome/07.jpg",
+     "lec": "The human genome",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Hershey and Chase, in 1952, used radioactive labelling to show that:",
@@ -2332,7 +2339,14 @@ SINA.lectures["genetics1-genome"] = {
     "octamer-h1",
     "octamer-h1"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-genome/pg28.jpg",
+     "lec": "The human genome",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "The nucleosome:",
@@ -2454,7 +2468,14 @@ SINA.lectures["genetics1-genome"] = {
     null,
     "compaction-order"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-genome/33.jpg",
+     "lec": "The human genome",
+     "n": 33
+    }
+   ]
   },
   {
    "q": "The metaphase chromosome compacts DNA about:",
@@ -2483,7 +2504,14 @@ SINA.lectures["genetics1-genome"] = {
     "compaction-fold",
     "compaction-fold"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-genome/pg33.jpg",
+     "lec": "The human genome",
+     "n": 33
+    }
+   ]
   },
   {
    "q": "Epigenetic regulation of genes:",
@@ -2564,7 +2592,14 @@ SINA.lectures["genetics1-genome"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-genome/pg35.jpg",
+     "lec": "The human genome",
+     "n": 35
+    }
+   ]
   },
   {
    "q": "Which histone mark goes with open, transcriptionally active chromatin?",
@@ -2593,7 +2628,14 @@ SINA.lectures["genetics1-genome"] = {
     "histone-mark-dna",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-genome/pg35.jpg",
+     "lec": "The human genome",
+     "n": 35
+    }
+   ]
   },
   {
    "q": "Telomeres:",
@@ -2630,7 +2672,14 @@ SINA.lectures["genetics1-genome"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-genome/pg41.jpg",
+     "lec": "The human genome",
+     "n": 41
+    }
+   ]
   },
   {
    "q": "Centromeres:",
@@ -2667,7 +2716,14 @@ SINA.lectures["genetics1-genome"] = {
     null,
     "centromere-cap"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-genome/pg42.jpg",
+     "lec": "The human genome",
+     "n": 42
+    }
+   ]
   },
   {
    "q": "In the human karyotype, group G holds:",
@@ -2696,7 +2752,14 @@ SINA.lectures["genetics1-genome"] = {
     null,
     "karyotype-group"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-genome/pg44.jpg",
+     "lec": "The human genome",
+     "n": 44
+    }
+   ]
   },
   {
    "q": "In a eukaryotic protein-coding gene:",
@@ -2733,7 +2796,14 @@ SINA.lectures["genetics1-genome"] = {
     "gene-utr",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-genome/pg50.jpg",
+     "lec": "The human genome",
+     "n": 50
+    }
+   ]
   },
   {
    "q": "A DNA sequence that resembles a functional gene but, after mutations, can no longer give a functional protein is a:",
@@ -2762,7 +2832,14 @@ SINA.lectures["genetics1-genome"] = {
     "pseudogene-transposon",
     "pseudogene-intron"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-genome/pg52.jpg",
+     "lec": "The human genome",
+     "n": 52
+    }
+   ]
   },
   {
    "q": "At an STR locus, a person inherited 6 repeats from the mother and 8 repeats from the father. At this locus the person is:",
@@ -2791,7 +2868,14 @@ SINA.lectures["genetics1-genome"] = {
     "zygosity-dominant",
     "zygosity-hemizygous"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-genome/55.jpg",
+     "lec": "The human genome",
+     "n": 55
+    }
+   ]
   },
   {
    "q": "Microsatellites, or STRs:",
@@ -2828,7 +2912,14 @@ SINA.lectures["genetics1-genome"] = {
     "str-transposon",
     "str-satellite"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-genome/pg60.jpg",
+     "lec": "The human genome",
+     "n": 60
+    }
+   ]
   },
   {
    "q": "Alu elements:",
@@ -3544,7 +3635,14 @@ SINA.lectures["genetics1-genome"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/genetics1-genome/60.jpg",
+     "lec": "The human genome",
+     "n": 60
+    }
+   ]
   },
   {
    "q": "The DNA of a virus from a patient contains deoxyribose and thymine. Its base composition is A 29%, T 21%, G 21% and C 29%. What does this composition show?",
@@ -4241,7 +4339,14 @@ SINA.lectures["genetics1-replication"] = {
     "replication-ribosomes",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-replication/03.jpg",
+     "lec": "DNA replication",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Origins of replication in eukaryotes:",
@@ -4482,7 +4587,14 @@ SINA.lectures["genetics1-replication"] = {
     "leading-pol",
     "leading-pol"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-replication/21.jpg",
+     "lec": "DNA replication",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "PCNA:",
@@ -4808,7 +4920,14 @@ SINA.lectures["genetics1-replication"] = {
     null,
     "end-problem-5prime"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-replication/28.jpg",
+     "lec": "DNA replication",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "During the termination of eukaryotic replication:",
@@ -4917,7 +5036,14 @@ SINA.lectures["genetics1-replication"] = {
     "primosome-pcna",
     "primosome-orc"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-replication/11.jpg",
+     "lec": "DNA replication",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "A 400 kb stretch of DNA has origins every 40 kb that all fire together, and each fork moves at 2 kb per minute. About how long does the stretch take to replicate?",
@@ -5056,7 +5182,14 @@ SINA.lectures["genetics1-replication"] = {
     "start": 0,
     "end": 126,
     "caption": "PCR animation: denaturation, primer annealing and extension with dNTPs."
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/genetics1-replication/03.jpg",
+     "lec": "DNA replication",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Major enzymes and proteins in DNA replication",
@@ -5548,7 +5681,14 @@ SINA.lectures["genetics1-replication"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/genetics1-replication/17.jpg",
+     "lec": "DNA replication",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "Tumour cells from a 57-year-old man carry a mutation that abolishes the 3′→5′ exonuclease of DNA polymerase ε, while its polymerase activity is intact. What is the main consequence for replication?",
@@ -6321,7 +6461,14 @@ SINA.lectures["genetics1-transcription"] = {
     "orientation-direction",
     "orientation-inactive"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-transcription/14.jpg",
+     "lec": "Transcription",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Compared with DNA, RNA:",
@@ -6358,7 +6505,14 @@ SINA.lectures["genetics1-transcription"] = {
     "rna-thymine",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-transcription/17.jpg",
+     "lec": "Transcription",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "Which RNA secondary structure can pause RNA polymerase for termination and, in a 5′ UTR, regulate translation initiation?",
@@ -6387,7 +6541,14 @@ SINA.lectures["genetics1-transcription"] = {
     "rna-structure",
     "rna-structure"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-transcription/20.jpg",
+     "lec": "Transcription",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "RNA polymerase I:",
@@ -7118,7 +7279,14 @@ SINA.lectures["genetics1-transcription"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-transcription/35.jpg",
+     "lec": "Transcription",
+     "n": 35
+    }
+   ]
   },
   {
    "q": "Constitutive genes",
@@ -7159,7 +7327,14 @@ SINA.lectures["genetics1-transcription"] = {
     "paper": "y1-molbio-jan23",
     "label": "Molecular biology exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-genome/53.jpg",
+     "lec": "The human genome",
+     "n": 53
+    }
+   ]
   },
   {
    "q": "In the lac operon, the inducer :",
@@ -7547,7 +7722,14 @@ SINA.lectures["genetics1-transcription"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/genetics1-transcription/11.jpg",
+     "lec": "Transcription",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "An experimental drug blocks RNA polymerase III in cultured human cells. Which RNAs will soon be made in smaller amounts?",
@@ -7609,7 +7791,14 @@ SINA.lectures["genetics1-transcription"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/genetics1-transcription/26.jpg",
+     "lec": "Transcription",
+     "n": 26
+    }
+   ]
   }
  ],
  "highYield": [
@@ -8411,7 +8600,14 @@ SINA.lectures["genetics1-rna-processing"] = {
     "as-editing",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-rna-processing/15.jpg",
+     "lec": "Post-transcriptional RNA processing",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "One gene gives calcitonin in the thyroid and CGRP in the nervous system. This is an example of:",
@@ -8608,7 +8804,14 @@ SINA.lectures["genetics1-rna-processing"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-rna-processing/21.jpg",
+     "lec": "Post-transcriptional RNA processing",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "Processed pseudogenes:",
@@ -8979,7 +9182,14 @@ SINA.lectures["genetics1-rna-processing"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/genetics1-rna-processing/09.jpg",
+     "lec": "Post-transcriptional RNA processing",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "In a patient's pre-mRNA, the branch-point adenine of one intron is replaced, while the 5′ and 3′ splice sites of that intron are normal. Which step of its splicing fails first?",
@@ -9033,7 +9243,14 @@ SINA.lectures["genetics1-rna-processing"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/genetics1-rna-processing/12.jpg",
+     "lec": "Post-transcriptional RNA processing",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Tumour cells from a 60-year-old man resist apoptosis. Their BCL2L1 gene carries no mutation, but its pre-mRNA is spliced differently from that of his normal cells. Which change best explains the tumour cells' survival?",
@@ -9090,7 +9307,14 @@ SINA.lectures["genetics1-rna-processing"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/genetics1-rna-processing/17.jpg",
+     "lec": "Post-transcriptional RNA processing",
+     "n": 17
+    }
+   ]
   }
  ],
  "highYield": [
@@ -9749,7 +9973,14 @@ SINA.lectures["genetics1-translation"] = {
     "one-frame",
     "six-frames-strand"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-translation/08.jpg",
+     "lec": "Gene expression: translation",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "An mRNA reads 5'-AUG GCA UUC GAA-3'. One G is inserted right after the AUG. The second codon now reads:",
@@ -9822,7 +10053,14 @@ SINA.lectures["genetics1-translation"] = {
     null,
     "cds-position"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-translation/10.jpg",
+     "lec": "Gene expression: translation",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "The amino acid is attached to the tRNA at the:",
@@ -10233,7 +10471,14 @@ SINA.lectures["genetics1-translation"] = {
     "erf3-delivery",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-translation/22.jpg",
+     "lec": "Gene expression: translation",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "The peptidyl transferase reaction:",
@@ -10587,7 +10832,14 @@ SINA.lectures["genetics1-translation"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-translation/30.jpg",
+     "lec": "Gene expression: translation",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "Post-translational control includes:",
@@ -10624,7 +10876,14 @@ SINA.lectures["genetics1-translation"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-translation/31.jpg",
+     "lec": "Gene expression: translation",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "Name the element the arrow marks.",
@@ -10858,7 +11117,14 @@ SINA.lectures["genetics1-translation"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/genetics1-translation/28.jpg",
+     "lec": "Gene expression: translation",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "In an experiment, a mutant aminoacyl-tRNA synthetase attaches alanine to a tRNA whose anticodon pairs with cysteine codons. When this charged tRNA reaches the ribosome, what happens at the cysteine codons?",
@@ -10915,7 +11181,14 @@ SINA.lectures["genetics1-translation"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/genetics1-translation/18.jpg",
+     "lec": "Gene expression: translation",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "A laboratory copies a gene from human mitochondrial DNA and has bacteria, which use the universal code, translate it. The protein comes out much shorter than the one made in human mitochondria. What best explains this?",
@@ -10969,7 +11242,14 @@ SINA.lectures["genetics1-translation"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/genetics1-translation/07.jpg",
+     "lec": "Gene expression: translation",
+     "n": 7
+    }
+   ]
   }
  ],
  "highYield": [
@@ -11412,7 +11692,14 @@ SINA.lectures["genetics1-mutation"] = {
     "paper": "y1-molbio-jan23",
     "label": "Molecular biology exam 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-mutation/18.jpg",
+     "lec": "Gene mutations",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "A gene mutation, by definition:",
@@ -11677,7 +11964,14 @@ SINA.lectures["genetics1-mutation"] = {
     "power-slip",
     "power-slip"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-mutation/49.jpg",
+     "lec": "Gene mutations",
+     "n": 49
+    }
+   ]
   },
   {
    "q": "A transition is the replacement of:",
@@ -12062,7 +12356,14 @@ SINA.lectures["genetics1-mutation"] = {
     "dn-hypermorph",
     "dn-conditional"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-mutation/24.jpg",
+     "lec": "Gene mutations",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "Regarding the functional classes of mutations:",
@@ -12099,7 +12400,14 @@ SINA.lectures["genetics1-mutation"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-mutation/22.jpg",
+     "lec": "Gene mutations",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "Substitutions at intron splice sites can cause:",
@@ -12278,7 +12586,14 @@ SINA.lectures["genetics1-mutation"] = {
     "nomenclature-c",
     "nomenclature-r"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-mutation/37.jpg",
+     "lec": "Gene mutations",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "The notation c.76A>T means that:",
@@ -12344,7 +12659,14 @@ SINA.lectures["genetics1-mutation"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-mutation/41.jpg",
+     "lec": "Gene mutations",
+     "n": 41
+    }
+   ]
   },
   {
    "q": "Which mutagen typically causes double-strand breaks?",
@@ -12373,7 +12695,14 @@ SINA.lectures["genetics1-mutation"] = {
     "dsb-uv",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-mutation/39.jpg",
+     "lec": "Gene mutations",
+     "n": 39
+    }
+   ]
   },
   {
    "q": "After exposure to an alkylating agent, O6-methylguanine pairs with:",
@@ -12457,7 +12786,14 @@ SINA.lectures["genetics1-mutation"] = {
     null,
     "depyr-frequency"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-mutation/43.jpg",
+     "lec": "Gene mutations",
+     "n": 43
+    }
+   ]
   },
   {
    "q": "Nucleotide excision repair:",
@@ -12494,7 +12830,14 @@ SINA.lectures["genetics1-mutation"] = {
     null,
     "ner-vs-hr"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-mutation/49.jpg",
+     "lec": "Gene mutations",
+     "n": 49
+    }
+   ]
   },
   {
    "q": "Which double-strand break repair pathway needs no template, is fast and is error-prone?",
@@ -12523,7 +12866,14 @@ SINA.lectures["genetics1-mutation"] = {
     "nhej-vs-hr",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-mutation/49.jpg",
+     "lec": "Gene mutations",
+     "n": 49
+    }
+   ]
   },
   {
    "q": "A DNA glycosylase that removes a single damaged base is the first step of:",
@@ -12552,7 +12902,14 @@ SINA.lectures["genetics1-mutation"] = {
     "ber-vs-mmr",
     "ber-vs-hr"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-mutation/49.jpg",
+     "lec": "Gene mutations",
+     "n": 49
+    }
+   ]
   },
   {
    "q": "Which kind of change does the arrow mark?",
@@ -12789,7 +13146,14 @@ SINA.lectures["genetics1-mutation"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/genetics1-mutation/24.jpg",
+     "lec": "Gene mutations",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "A 6-year-old boy burns after a few minutes in the sun and already has several skin tumours. His skin cells cannot remove the thymine dimers that UV light forms. Which repair pathway is most likely defective?",
@@ -12846,7 +13210,14 @@ SINA.lectures["genetics1-mutation"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/genetics1-mutation/49.jpg",
+     "lec": "Gene mutations",
+     "n": 49
+    }
+   ]
   },
   {
    "q": "A 45-year-old woman is treated with a nitrosourea, an alkylating drug. In one of her healthy cells a guanine becomes O6-methylguanine and is not repaired before replication. Which base-pair change results, and which kind of repair could have reversed the lesion without removing the base?",
@@ -12903,7 +13274,14 @@ SINA.lectures["genetics1-mutation"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/genetics1-mutation/49.jpg",
+     "lec": "Gene mutations",
+     "n": 49
+    }
+   ]
   }
  ],
  "highYield": [
@@ -13926,7 +14304,14 @@ SINA.lectures["genetics1-chromosomal"] = {
     null,
     "balanced-not-inherited"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-chromosomal/pg23.jpg",
+     "lec": "Chromosomal anomalies: detection and characterisation",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "A terminal deletion results from:",
@@ -13991,7 +14376,14 @@ SINA.lectures["genetics1-chromosomal"] = {
     null,
     "ring-vs-pericentric"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-chromosomal/pg26.jpg",
+     "lec": "Chromosomal anomalies: detection and characterisation",
+     "n": 26
+    }
+   ]
   },
   {
    "q": "An isochromosome is a chromosome with:",
@@ -14128,7 +14520,14 @@ SINA.lectures["genetics1-chromosomal"] = {
     null,
     "dup-balanced"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-chromosomal/pg28.jpg",
+     "lec": "Chromosomal anomalies: detection and characterisation",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "The notation del(7)(p14.2p15.1) describes a deletion:",
@@ -14749,7 +15148,14 @@ SINA.lectures["genetics1-chromosomal"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/genetics1-chromosomal/30.jpg",
+     "lec": "Chromosomal anomalies: detection and characterisation",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "A 4-year-old boy has developmental delay and intellectual disability. A chromosomal microarray is done, and one region of his chromosome 7 gives 1 copy in his DNA against 2 in the reference. Which statements are right?",
@@ -16677,7 +17083,14 @@ SINA.lectures["genetics1-heredity"] = {
     "morocco-xl",
     "morocco-mito"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/05.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Correct definitions in genetics:",
@@ -16714,7 +17127,14 @@ SINA.lectures["genetics1-heredity"] = {
     "genome-definition",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/08.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Regarding allelic expression:",
@@ -16751,7 +17171,14 @@ SINA.lectures["genetics1-heredity"] = {
     "codominance-vs-incomplete",
     "dominant-homozygote-only"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/10.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "A congenital disease:",
@@ -16788,7 +17215,14 @@ SINA.lectures["genetics1-heredity"] = {
     null,
     "congenital-genetic"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/11.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Two heterozygous parents, Aa x Aa, are both affected by the same autosomal dominant disease. Assuming homozygotes are viable, what is the probability that a child is affected?",
@@ -16846,7 +17280,14 @@ SINA.lectures["genetics1-heredity"] = {
     "penetrance-squared",
     "penetrance-inverted"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/19.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "A man heterozygous for a retinoblastoma allele with 90% penetrance has a child with an unaffected non-carrier woman. What is the risk that the child develops retinoblastoma?",
@@ -16875,7 +17316,14 @@ SINA.lectures["genetics1-heredity"] = {
     null,
     "penetrance-misused"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/19.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Two healthy parents, whose blood tests show no mutation, have two children with the same autosomal dominant disease. The most likely explanation is:",
@@ -16970,7 +17418,14 @@ SINA.lectures["genetics1-heredity"] = {
     "expressivity-vs-mosaicism",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/20.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "In cleidocranial dysostosis, one mutation causes dental anomalies, delayed closure of the fontanel and hypoplastic clavicles. This illustrates:",
@@ -16999,7 +17454,14 @@ SINA.lectures["genetics1-heredity"] = {
     null,
     "pleiotropy-vs-mosaicism"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/20.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Autosomal dominant diseases include:",
@@ -17102,7 +17564,14 @@ SINA.lectures["genetics1-heredity"] = {
     "carrier-vs-affected",
     "carrier-healthy-confusion"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/23.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "Two carriers of an autosomal recessive disease have three children. What is the probability that none of the three is affected?",
@@ -17168,7 +17637,14 @@ SINA.lectures["genetics1-heredity"] = {
     "ar-vertical",
     "ar-one-allele"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/24.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "Consanguinity raises the risk of autosomal recessive disease because it increases:",
@@ -17197,7 +17673,14 @@ SINA.lectures["genetics1-heredity"] = {
     "consanguinity-penetrance",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/pg24.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "Autosomal recessive diseases include:",
@@ -17234,7 +17717,14 @@ SINA.lectures["genetics1-heredity"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/pg26.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 26
+    }
+   ]
   },
   {
    "q": "X-linked recessive inheritance:",
@@ -17271,7 +17761,14 @@ SINA.lectures["genetics1-heredity"] = {
     "xlr-father-son",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/28.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "A healthy man and a woman who carries haemophilia A plan a child. What is the probability that their child is an affected boy?",
@@ -17300,7 +17797,14 @@ SINA.lectures["genetics1-heredity"] = {
     null,
     "extra-factor"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/29.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "A man with haemophilia A has children with a woman who is not a carrier. Expected outcome:",
@@ -17358,7 +17862,14 @@ SINA.lectures["genetics1-heredity"] = {
     "haemophilia-frequency",
     "haemophilia-factor"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/30.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "A woman heterozygous for an X-linked dominant disease has children with an unaffected man. Expected outcome:",
@@ -17387,7 +17898,14 @@ SINA.lectures["genetics1-heredity"] = {
     "xld-as-xlr",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/33.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 33
+    }
+   ]
   },
   {
    "q": "Which X-linked dominant disorder is often lethal in males?",
@@ -17416,7 +17934,14 @@ SINA.lectures["genetics1-heredity"] = {
     "xld-vs-xlr-lesch",
     "xld-vs-xlr-dmd"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/34.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 34
+    }
+   ]
   },
   {
    "q": "Holandric inheritance:",
@@ -17453,7 +17978,14 @@ SINA.lectures["genetics1-heredity"] = {
     "y-maternal",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/pg37.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "Mitochondrial inheritance:",
@@ -17490,7 +18022,14 @@ SINA.lectures["genetics1-heredity"] = {
     "mito-males-only",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/38.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 38
+    }
+   ]
   },
   {
    "q": "A man with a mitochondrial disease and an unaffected woman have four children. How many are expected to inherit his mitochondrial mutation?",
@@ -17556,7 +18095,14 @@ SINA.lectures["genetics1-heredity"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/pg40.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 40
+    }
+   ]
   },
   {
    "q": "Genomic imprinting:",
@@ -17593,7 +18139,14 @@ SINA.lectures["genetics1-heredity"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/42.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 42
+    }
+   ]
   },
   {
    "q": "Prader-Willi syndrome can result from:",
@@ -17659,7 +18212,14 @@ SINA.lectures["genetics1-heredity"] = {
     "as-paternal",
     "as-either"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/pg45.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 45
+    }
+   ]
   },
   {
    "q": "A healthy man carries a 15q11-q13 deletion on the chromosome 15 he inherited from his mother. If he transmits this chromosome, his child will have:",
@@ -17746,7 +18306,14 @@ SINA.lectures["genetics1-heredity"] = {
     "pedigree-y",
     "pedigree-ad"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/28.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "Which mode of inheritance does the arrow mark?",
@@ -17983,7 +18550,14 @@ SINA.lectures["genetics1-heredity"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/23.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "A 4-year-old boy has retinoblastoma, as did his paternal grandfather. His father has never had a tumour, yet testing shows he carries the same pathogenic allele. What best explains the father's healthy state?",
@@ -18040,7 +18614,14 @@ SINA.lectures["genetics1-heredity"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/19.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "A healthy woman's father has haemophilia A, and her mother is not a carrier. She plans children with a healthy man. Which statements about her and her children are right?",
@@ -18102,7 +18683,14 @@ SINA.lectures["genetics1-heredity"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/genetics1-heredity/29.jpg",
+     "lec": "Hereditary disease transmission",
+     "n": 29
+    }
+   ]
   }
  ],
  "highYield": [

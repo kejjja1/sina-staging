@@ -56441,7 +56441,13 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "Concerning iodides circulating in the blood:",
-   "slides": [{"src": "files/slides/biochem-thyroid/06.jpg", "lec": "Thyroid hormones", "n": 6}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/06.jpg",
+     "lec": "Thyroid hormones",
+     "n": 6
+    }
+   ],
    "options": [
     "They are internalized into follicular cells by passive transport",
     "They are transformed in the thyrocyte into active organic iodine",
@@ -56481,7 +56487,18 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "Thyroid peroxidase, TPO:",
-   "slides": [{"src": "files/slides/biochem-thyroid/09.jpg", "lec": "Thyroid hormones", "n": 9}, {"src": "files/slides/biochem-thyroid/10.jpg", "lec": "Thyroid hormones", "n": 10}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/09.jpg",
+     "lec": "Thyroid hormones",
+     "n": 9
+    },
+    {
+     "src": "files/slides/biochem-thyroid/10.jpg",
+     "lec": "Thyroid hormones",
+     "n": 10
+    }
+   ],
    "options": [
     "Couples MIT and DIT into thyroid hormones",
     "Binds active iodine to the tyrosines of thyroglobulin",
@@ -56516,7 +56533,18 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "The steps in the biosynthesis of thyroid hormones, by the thyroid, include:",
-   "slides": [{"src": "files/slides/biochem-thyroid/09.jpg", "lec": "Thyroid hormones", "n": 9}, {"src": "files/slides/biochem-thyroid/08.jpg", "lec": "Thyroid hormones", "n": 8}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/09.jpg",
+     "lec": "Thyroid hormones",
+     "n": 9
+    },
+    {
+     "src": "files/slides/biochem-thyroid/08.jpg",
+     "lec": "Thyroid hormones",
+     "n": 8
+    }
+   ],
    "options": [
     "Capture of iodides by passive transport",
     "Iodination of thyroglobulin by thyroid peroxidase",
@@ -56719,7 +56747,18 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "Thyroglobulin:",
-   "slides": [{"src": "files/slides/biochem-thyroid/08.jpg", "lec": "Thyroid hormones", "n": 8}, {"src": "files/slides/biochem-thyroid/11.jpg", "lec": "Thyroid hormones", "n": 11}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/08.jpg",
+     "lec": "Thyroid hormones",
+     "n": 8
+    },
+    {
+     "src": "files/slides/biochem-thyroid/11.jpg",
+     "lec": "Thyroid hormones",
+     "n": 11
+    }
+   ],
    "options": [
     "Is a protein synthesized by the liver",
     "Fixes thyroid hormones using lysosomal enzymes",
@@ -56802,7 +56841,13 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "Coupling of the iodotyrosines:",
-   "slides": [{"src": "files/slides/biochem-thyroid/10.jpg", "lec": "Thyroid hormones", "n": 10}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/10.jpg",
+     "lec": "Thyroid hormones",
+     "n": 10
+    }
+   ],
    "options": [
     "Two DIT give T4",
     "Two MIT give T3",
@@ -56958,7 +57003,18 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "Thyroid hormones that are secreted in the blood are:",
-   "slides": [{"src": "files/slides/biochem-thyroid/11.jpg", "lec": "Thyroid hormones", "n": 11}, {"src": "files/slides/biochem-thyroid/12.jpg", "lec": "Thyroid hormones", "n": 12}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/11.jpg",
+     "lec": "Thyroid hormones",
+     "n": 11
+    },
+    {
+     "src": "files/slides/biochem-thyroid/12.jpg",
+     "lec": "Thyroid hormones",
+     "n": 12
+    }
+   ],
    "options": [
     "MIT",
     "T4, tetraiodothyronine or thyroxine",
@@ -57039,7 +57095,13 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "Share of thyroid hormone secretion made up of T4:",
-   "slides": [{"src": "files/slides/biochem-thyroid/12.jpg", "lec": "Thyroid hormones", "n": 12}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/12.jpg",
+     "lec": "Thyroid hormones",
+     "n": 12
+    }
+   ],
    "options": [
     "About 50%",
     "About 90%",
@@ -57235,7 +57297,18 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "Regarding thyroid hormones:",
-   "slides": [{"src": "files/slides/biochem-thyroid/13.jpg", "lec": "Thyroid hormones", "n": 13}, {"src": "files/slides/biochem-thyroid/36.jpg", "lec": "Thyroid hormones", "n": 36}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/13.jpg",
+     "lec": "Thyroid hormones",
+     "n": 13
+    },
+    {
+     "src": "files/slides/biochem-thyroid/36.jpg",
+     "lec": "Thyroid hormones",
+     "n": 36
+    }
+   ],
    "options": [
     "Are stored by the thyroid in parafollicular cells",
     "They mainly circulate in the blood in free form",
@@ -57384,7 +57457,13 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "The enzyme responsible for the transformation of the thyroid hormone T4 into T3 within peripheral tissues is:",
-   "slides": [{"src": "files/slides/biochem-thyroid/16.jpg", "lec": "Thyroid hormones", "n": 16}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/16.jpg",
+     "lec": "Thyroid hormones",
+     "n": 16
+    }
+   ],
    "options": [
     "Thyroid peroxidase",
     "Deiodinase",
@@ -58132,7 +58211,13 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "Share of T4 degradation carried out by deiodination:",
-   "slides": [{"src": "files/slides/biochem-thyroid/20.jpg", "lec": "Thyroid hormones", "n": 20}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/20.jpg",
+     "lec": "Thyroid hormones",
+     "n": 20
+    }
+   ],
    "options": [
     "90%",
     "80%",
@@ -58162,7 +58247,13 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "Thyroid hormone actions are:",
-   "slides": [{"src": "files/slides/biochem-thyroid/22.jpg", "lec": "Thyroid hormones", "n": 22}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/22.jpg",
+     "lec": "Thyroid hormones",
+     "n": 22
+    }
+   ],
    "options": [
     "Cartilage growth: chondrogenesis or chondrification",
     "Important for the development of neural structures",
@@ -58279,7 +58370,13 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "Basal metabolism, the main target of thyroid hormones:",
-   "slides": [{"src": "files/slides/biochem-thyroid/24.jpg", "lec": "Thyroid hormones", "n": 24}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/24.jpg",
+     "lec": "Thyroid hormones",
+     "n": 24
+    }
+   ],
    "beyond": true,
    "options": [
     "Takes place inside the cells",
@@ -58651,7 +58748,18 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "In a mountain village many inhabitants have a goitre. One of them has low FT4 and high TSH. This goitre:",
-   "slides": [{"src": "files/slides/biochem-thyroid/29.jpg", "lec": "Thyroid hormones", "n": 29}, {"src": "files/slides/biochem-thyroid/34.jpg", "lec": "Thyroid hormones", "n": 34}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/29.jpg",
+     "lec": "Thyroid hormones",
+     "n": 29
+    },
+    {
+     "src": "files/slides/biochem-thyroid/34.jpg",
+     "lec": "Thyroid hormones",
+     "n": 34
+    }
+   ],
    "options": [
     "Enlarges the gland with colloid that cannot be made into hormone",
     "Is due to iodine deficiency",
@@ -58804,7 +58912,18 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "Causes of hyperthyroidism:",
-   "slides": [{"src": "files/slides/biochem-thyroid/31.jpg", "lec": "Thyroid hormones", "n": 31}, {"src": "files/slides/biochem-thyroid/29.jpg", "lec": "Thyroid hormones", "n": 29}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/31.jpg",
+     "lec": "Thyroid hormones",
+     "n": 31
+    },
+    {
+     "src": "files/slides/biochem-thyroid/29.jpg",
+     "lec": "Thyroid hormones",
+     "n": 29
+    }
+   ],
    "options": [
     "Hashimoto's thyroiditis",
     "TSH-hypersecreting pituitary adenoma",
@@ -59027,11 +59146,24 @@ SINA.lectures["biochem-thyroid"] = {
    ],
    "level": "recall",
    "sec": "s6",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/33.jpg",
+     "lec": "Thyroid hormones",
+     "n": 33
+    }
+   ]
   },
   {
    "q": "Causes of goitrogenic hypothyroidism:",
-   "slides": [{"src": "files/slides/biochem-thyroid/34.jpg", "lec": "Thyroid hormones", "n": 34}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/34.jpg",
+     "lec": "Thyroid hormones",
+     "n": 34
+    }
+   ],
    "options": [
     "Graves' disease",
     "Hashimoto's thyroiditis",
@@ -59130,7 +59262,18 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "A woman has weight gain, feels cold, is constipated and has a goitre. FT4 is low, TSH is high, and anti-thyroglobulin antibodies are present. The most likely diagnosis:",
-   "slides": [{"src": "files/slides/biochem-thyroid/34.jpg", "lec": "Thyroid hormones", "n": 34}, {"src": "files/slides/biochem-thyroid/36.jpg", "lec": "Thyroid hormones", "n": 36}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/34.jpg",
+     "lec": "Thyroid hormones",
+     "n": 34
+    },
+    {
+     "src": "files/slides/biochem-thyroid/36.jpg",
+     "lec": "Thyroid hormones",
+     "n": 36
+    }
+   ],
    "options": [
     "Hashimoto's thyroiditis",
     "TSH receptor gene mutation",
@@ -59247,7 +59390,13 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "A man has a goitre, tremor and tachycardia. FT4 is high and TSH is high. The most likely cause:",
-   "slides": [{"src": "files/slides/biochem-thyroid/29.jpg", "lec": "Thyroid hormones", "n": 29}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/29.jpg",
+     "lec": "Thyroid hormones",
+     "n": 29
+    }
+   ],
    "options": [
     "Iodine deficiency",
     "TSH-secreting pituitary adenoma",
@@ -59467,7 +59616,18 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "A 52-year-old woman has fatigue, weight gain and feels cold. Her FT4 is low, while her ultrasensitive TSH is 1.8 mIU/l, within the reference range. How should these results be read?",
-   "slides": [{"src": "files/slides/biochem-thyroid/36.jpg", "lec": "Thyroid hormones", "n": 36}, {"src": "files/slides/biochem-thyroid/17.jpg", "lec": "Thyroid hormones", "n": 17}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/36.jpg",
+     "lec": "Thyroid hormones",
+     "n": 36
+    },
+    {
+     "src": "files/slides/biochem-thyroid/17.jpg",
+     "lec": "Thyroid hormones",
+     "n": 17
+    }
+   ],
    "options": [
     "A central hypothyroidism: a failing thyroid would have pushed TSH up",
     "Hypothyroidism is excluded, since TSH is normal",
@@ -59526,7 +59686,13 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "A 66-year-old man had a CT scan with iodinated contrast four days ago. Thyroid tests requested afterwards for palpitations come back abnormal. What is the right next step?",
-   "slides": [{"src": "files/slides/biochem-thyroid/32.jpg", "lec": "Thyroid hormones", "n": 32}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/32.jpg",
+     "lec": "Thyroid hormones",
+     "n": 32
+    }
+   ],
    "options": [
     "Repeat the tests well away from the contrast injection",
     "Accept the results, as contrast affects only amiodarone users",
@@ -59585,7 +59751,18 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "A 40-year-old woman whose thyroid was removed starts replacement therapy. She asks why she is given T4 when she has read that T3 is the active hormone and ten times more potent. Which answer is correct?",
-   "slides": [{"src": "files/slides/biochem-thyroid/37.jpg", "lec": "Thyroid hormones", "n": 37}, {"src": "files/slides/biochem-thyroid/16.jpg", "lec": "Thyroid hormones", "n": 16}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/37.jpg",
+     "lec": "Thyroid hormones",
+     "n": 37
+    },
+    {
+     "src": "files/slides/biochem-thyroid/16.jpg",
+     "lec": "Thyroid hormones",
+     "n": 16
+    }
+   ],
    "options": [
     "T4 is preferred because only T4 has a hormonal action",
     "T4 has a one-week half-life, and her tissues' deiodinase turns it into T3",
@@ -59644,7 +59821,18 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "A 43-year-old woman has a goitre, weight gain and constipation. Her FT4 is low and her TSH high. Which statements are correct?",
-   "slides": [{"src": "files/slides/biochem-thyroid/34.jpg", "lec": "Thyroid hormones", "n": 34}, {"src": "files/slides/biochem-thyroid/29.jpg", "lec": "Thyroid hormones", "n": 29}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/34.jpg",
+     "lec": "Thyroid hormones",
+     "n": 34
+    },
+    {
+     "src": "files/slides/biochem-thyroid/29.jpg",
+     "lec": "Thyroid hormones",
+     "n": 29
+    }
+   ],
    "options": [
     "Anti-thyroglobulin and anti-peroxidase antibodies would point to Hashimoto's thyroiditis",
     "Her goitre can come from constant stimulation of the gland by TSH",
@@ -59708,7 +59896,18 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "A 56-year-old woman has weight loss, tremor and palpitations. FT4 is high, TSH is undetectable and anti-TSH receptor antibodies are negative. Examination finds a single localised enlargement of the gland, the rest of it normal. What is the most likely cause?",
-   "slides": [{"src": "files/slides/biochem-thyroid/31.jpg", "lec": "Thyroid hormones", "n": 31}, {"src": "files/slides/biochem-thyroid/30.jpg", "lec": "Thyroid hormones", "n": 30}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/31.jpg",
+     "lec": "Thyroid hormones",
+     "n": 31
+    },
+    {
+     "src": "files/slides/biochem-thyroid/30.jpg",
+     "lec": "Thyroid hormones",
+     "n": 30
+    }
+   ],
    "options": [
     "Toxic multiheteronodular goitre",
     "Graves' disease",
@@ -59767,7 +59966,13 @@ SINA.lectures["biochem-thyroid"] = {
   },
   {
    "q": "A 30-year-old man has a low FT4 and a low TSH. A TRH test is done: after the injection, his TSH rises clearly. Where is the lesion most likely to be?",
-   "slides": [{"src": "files/slides/biochem-thyroid/17.jpg", "lec": "Thyroid hormones", "n": 17}],
+   "slides": [
+    {
+     "src": "files/slides/biochem-thyroid/17.jpg",
+     "lec": "Thyroid hormones",
+     "n": 17
+    }
+   ],
    "beyond": true,
    "options": [
     "In the TSH receptor of the thyrocyte",

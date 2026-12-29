@@ -3970,7 +3970,14 @@ SINA.lectures["parasito-malaria"] = {
     "RDT alone"
    ],
    "answer": 0,
-   "why": "The thick drop is more sensitive."
+   "why": "The thick drop is more sensitive.",
+   "slides": [
+    {
+     "src": "files/slides/parasito-malaria/49.jpg",
+     "lec": "Malaria",
+     "n": 49
+    }
+   ]
   },
   {
    "q": "Rapid diagnostic tests for malaria:",

@@ -1717,7 +1717,14 @@ SINA.lectures["histo1-connective"] = {
     "Vitamin K"
    ],
    "answer": 1,
-   "why": "Deficiency: scurvy."
+   "why": "Deficiency: scurvy.",
+   "slides": [
+    {
+     "src": "files/slides/histo1-connective/22.jpg",
+     "lec": "Connective tissue",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "Tropocollagen is formed:",

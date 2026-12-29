@@ -1352,7 +1352,14 @@ SINA.lectures["hemato1-rbc"] = {
     "α₂β₂"
    ],
    "answer": 3,
-   "why": "HbF is α₂γ₂."
+   "why": "HbF is α₂γ₂.",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-rbc/34.jpg",
+     "lec": "Red blood cells and erythropoiesis",
+     "n": 34
+    }
+   ]
   },
   {
    "q": "The β-globin gene cluster is on chromosome:",
@@ -2166,7 +2173,14 @@ SINA.lectures["hemato1-iron"] = {
     "Ziehl-Neelsen"
    ],
    "answer": 0,
-   "why": "Prussian blue."
+   "why": "Prussian blue.",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-intro/06.jpg",
+     "lec": "Introduction to haematology",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -5654,7 +5668,14 @@ SINA.lectures["hemato1-haemostasis"] = {
     "Fibrin formation"
    ],
    "answer": 2,
-   "why": "Then the platelet plug."
+   "why": "Then the platelet plug.",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-haemostasis/01.jpg",
+     "lec": "Introduction to haemostasis",
+     "n": 1
+    }
+   ]
   },
   {
    "q": "Primary haemostasis refers to:",
@@ -5865,7 +5886,14 @@ SINA.lectures["hemato1-haemostasis"] = {
     "One third"
    ],
    "answer": 3,
-   "why": "Two thirds circulate."
+   "why": "Two thirds circulate.",
+   "slides": [
+    {
+     "src": "files/slides/hemato1-haemostasis/pg07.jpg",
+     "lec": "Introduction to haemostasis",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",

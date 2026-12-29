@@ -3598,7 +3598,14 @@ SINA.lectures["fa-cardiac-arrest"] = {
     "transport-first",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-cardiac-arrest/03.jpg",
+     "lec": "Cardiac arrest",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Sudden cardiac death accounts for what share of overall mortality in industrialised nations?",
@@ -4390,7 +4397,14 @@ SINA.lectures["fa-cardiac-arrest"] = {
     "barrier-item",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-cardiac-arrest/21.jpg",
+     "lec": "Cardiac arrest",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "The CAB of basic life support are:",
@@ -5054,7 +5068,18 @@ SINA.lectures["fa-cardiac-arrest"] = {
   },
   {
    "q": "A 56-year-old man collapses in a supermarket. For about 20 seconds his arms and legs jerk; then he lies still. He does not respond when you tap his shoulders and shout, and every few seconds he takes a slow, irregular gasp. A bystander says it was an epileptic fit and he should be put on his side. 15 has been called on speaker. What do you do now?",
-   "slides": [{"src": "files/slides/fa-cardiac-arrest/13.jpg", "lec": "Cardiac arrest", "n": 13}, {"src": "files/slides/fa-cardiac-arrest/11.jpg", "lec": "Cardiac arrest", "n": 11}],
+   "slides": [
+    {
+     "src": "files/slides/fa-cardiac-arrest/13.jpg",
+     "lec": "Cardiac arrest",
+     "n": 13
+    },
+    {
+     "src": "files/slides/fa-cardiac-arrest/11.jpg",
+     "lec": "Cardiac arrest",
+     "n": 11
+    }
+   ],
    "options": [
     "Put him in the recovery position and watch him closely, since he is still breathing",
     "Start chest compressions now, treating the gasps as a sign of cardiac arrest",
@@ -5109,7 +5134,18 @@ SINA.lectures["fa-cardiac-arrest"] = {
   },
   {
    "q": "Two bystanders give CPR to a woman who collapsed at a bus stop. The AED analyses her rhythm and announces that no shock is advised. She is still unresponsive and not breathing normally. One bystander stops compressing and says the AED has found her heart is fine. What is right?",
-   "slides": [{"src": "files/slides/fa-cardiac-arrest/27.jpg", "lec": "Cardiac arrest", "n": 27}, {"src": "files/slides/fa-cardiac-arrest/26.jpg", "lec": "Cardiac arrest", "n": 26}],
+   "slides": [
+    {
+     "src": "files/slides/fa-cardiac-arrest/27.jpg",
+     "lec": "Cardiac arrest",
+     "n": 27
+    },
+    {
+     "src": "files/slides/fa-cardiac-arrest/26.jpg",
+     "lec": "Cardiac arrest",
+     "n": 26
+    }
+   ],
    "options": [
     "Her heart has a normal rhythm again: put her on her side and wait for the EMS",
     "The AED has failed: remove the pads and continue CPR without them until help comes",
@@ -5164,7 +5200,13 @@ SINA.lectures["fa-cardiac-arrest"] = {
   },
   {
    "q": "A man collapses in his bedroom and his wife starts CPR on the soft mattress. She pushes about 3 to 4 cm deep, at about 140 a minute, leans on his chest between pushes, and stops every 15 compressions to listen for breathing. Which corrections are right?",
-   "slides": [{"src": "files/slides/fa-cardiac-arrest/14.jpg", "lec": "Cardiac arrest", "n": 14}],
+   "slides": [
+    {
+     "src": "files/slides/fa-cardiac-arrest/14.jpg",
+     "lec": "Cardiac arrest",
+     "n": 14
+    }
+   ],
    "options": [
     "Move him onto the floor or another firm surface",
     "Push at least 5 cm deep, but no more than 6 cm",
@@ -5227,7 +5269,18 @@ SINA.lectures["fa-cardiac-arrest"] = {
   },
   {
    "q": "A man is pulled from a swimming pool unresponsive and not breathing normally. CPR is under way when an AED arrives. His chest is wet and he is wearing a T-shirt. Before the AED analyses his rhythm, which preparation is right?",
-   "slides": [{"src": "files/slides/fa-cardiac-arrest/25.jpg", "lec": "Cardiac arrest", "n": 25}, {"src": "files/slides/fa-cardiac-arrest/24.jpg", "lec": "Cardiac arrest", "n": 24}],
+   "slides": [
+    {
+     "src": "files/slides/fa-cardiac-arrest/25.jpg",
+     "lec": "Cardiac arrest",
+     "n": 25
+    },
+    {
+     "src": "files/slides/fa-cardiac-arrest/24.jpg",
+     "lec": "Cardiac arrest",
+     "n": 24
+    }
+   ],
    "options": [
     "Leave the chest wet, since water helps the current, and put both pads side by side on the sternum",
     "Put the pads on over the T-shirt to save time, one on each side of the sternum, apart from each other",
@@ -8031,7 +8084,14 @@ SINA.lectures["fa-trauma-burns"] = {
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
     }
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-trauma-burns/02.jpg",
+     "lec": "Trauma injuries and burns",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "What is the purpose of the primary survey of a trauma victim?",
@@ -8427,7 +8487,13 @@ SINA.lectures["fa-trauma-burns"] = {
   },
   {
    "q": "A cyclist lies unresponsive on his back after a crash, and you suspect a neck injury. How do you stabilise his head and neck by hand?",
-   "slides": [{"src": "files/slides/fa-trauma-burns/07.jpg", "lec": "Trauma injuries and burns", "n": 7}],
+   "slides": [
+    {
+     "src": "files/slides/fa-trauma-burns/07.jpg",
+     "lec": "Trauma injuries and burns",
+     "n": 7
+    }
+   ],
    "options": [
     "Kneel at his side and roll him onto his front to free the airway",
     "Kneel at his feet and pull his legs to straighten the spine",
@@ -8500,7 +8566,14 @@ SINA.lectures["fa-trauma-burns"] = {
      "u": "https://en.wikipedia.org/wiki/Spinal_cord_injury"
     }
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-trauma-burns/11.jpg",
+     "lec": "Trauma injuries and burns",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Which box of the figure does the arrow mark?",
@@ -8713,7 +8786,13 @@ SINA.lectures["fa-trauma-burns"] = {
   },
   {
    "q": "Why should motorcycle and motorsport helmets be removed in the prehospital setting?",
-   "slides": [{"src": "files/slides/fa-trauma-burns/19.jpg", "lec": "Trauma injuries and burns", "n": 19}],
+   "slides": [
+    {
+     "src": "files/slides/fa-trauma-burns/19.jpg",
+     "lec": "Trauma injuries and burns",
+     "n": 19
+    }
+   ],
    "options": [
     "The large size of the helmet can cause significant neck flexion",
     "A helmet left on makes injuries to the head and neck hard to evaluate",
@@ -8884,7 +8963,13 @@ SINA.lectures["fa-trauma-burns"] = {
   },
   {
    "q": "Two rescuers remove a motorcycle helmet. What does the first rescuer do while the second cuts or loosens the strap?",
-   "slides": [{"src": "files/slides/fa-trauma-burns/21.jpg", "lec": "Trauma injuries and burns", "n": 21}],
+   "slides": [
+    {
+     "src": "files/slides/fa-trauma-burns/21.jpg",
+     "lec": "Trauma injuries and burns",
+     "n": 21
+    }
+   ],
    "options": [
     "Pulls the helmet straight off along the axis of the neck",
     "Opens the airway with a head tilt and a chin lift",
@@ -8920,7 +9005,13 @@ SINA.lectures["fa-trauma-burns"] = {
   },
   {
    "q": "During helmet removal, why does the rescuer holding the helmet place the fingers on the victim's mandible?",
-   "slides": [{"src": "files/slides/fa-trauma-burns/21.jpg", "lec": "Trauma injuries and burns", "n": 21}],
+   "slides": [
+    {
+     "src": "files/slides/fa-trauma-burns/21.jpg",
+     "lec": "Trauma injuries and burns",
+     "n": 21
+    }
+   ],
    "options": [
     "To prevent slippage if the strap is loose",
     "To tilt the head back and open the airway",
@@ -9954,7 +10045,13 @@ SINA.lectures["fa-trauma-burns"] = {
   },
   {
    "q": "Two trained first aiders start to remove the full-face helmet of a motorcyclist who is breathing and drowsy. The second rescuer has cut the strap and holds the head in line from below. As the first spreads the helmet over the ears, the rider says that both his arms are tingling. What now?",
-   "slides": [{"src": "files/slides/fa-trauma-burns/20.jpg", "lec": "Trauma injuries and burns", "n": 20}],
+   "slides": [
+    {
+     "src": "files/slides/fa-trauma-burns/20.jpg",
+     "lec": "Trauma injuries and burns",
+     "n": 20
+    }
+   ],
    "options": [
     "Finish quickly in one smooth pull, since the strap is already cut",
     "Stop and leave the helmet on, keeping the head and neck in line",
@@ -10009,7 +10106,13 @@ SINA.lectures["fa-trauma-burns"] = {
   },
   {
    "q": "A skateboarder falls on his outstretched arm. His forearm is swollen and deformed halfway between the elbow and the wrist, no blood shows, and his sleeve covers it. You have a padded splint. Which actions are right?",
-   "slides": [{"src": "files/slides/fa-trauma-burns/15.jpg", "lec": "Trauma injuries and burns", "n": 15}],
+   "slides": [
+    {
+     "src": "files/slides/fa-trauma-burns/15.jpg",
+     "lec": "Trauma injuries and burns",
+     "n": 15
+    }
+   ],
    "options": [
     "Check the pulse, colour and feeling in the hand before splinting",
     "Leave the sleeve on, so that the arm stays warm and covered",
@@ -10072,7 +10175,18 @@ SINA.lectures["fa-trauma-burns"] = {
   },
   {
    "q": "A man has been rolled on the ground to put out his burning shirt, and his clothes are no longer burning. He had been in a smoke-filled garage. Both forearms and hands are red and blistered, and he wears a wedding ring and a metal watch. Which steps are right?",
-   "slides": [{"src": "files/slides/fa-trauma-burns/27.jpg", "lec": "Trauma injuries and burns", "n": 27}, {"src": "files/slides/fa-trauma-burns/25.jpg", "lec": "Trauma injuries and burns", "n": 25}],
+   "slides": [
+    {
+     "src": "files/slides/fa-trauma-burns/27.jpg",
+     "lec": "Trauma injuries and burns",
+     "n": 27
+    },
+    {
+     "src": "files/slides/fa-trauma-burns/25.jpg",
+     "lec": "Trauma injuries and burns",
+     "n": 25
+    }
+   ],
    "options": [
     "Take off the ring and the watch early",
     "Do a primary survey before cooling the burns",
@@ -18170,7 +18284,13 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "The kidneys produce or activate:",
-   "slides": [{"src": "files/slides/fa-renal/15.jpg", "lec": "Renal function: acute kidney injury", "n": 15}],
+   "slides": [
+    {
+     "src": "files/slides/fa-renal/15.jpg",
+     "lec": "Renal function: acute kidney injury",
+     "n": 15
+    }
+   ],
    "beyond": true,
    "options": [
     "Vitamin D",
@@ -18271,7 +18391,14 @@ SINA.lectures["fa-renal"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-renal/11.jpg",
+     "lec": "Acute kidney injury",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Regarding the normal glomerular filtration rate:",
@@ -18509,7 +18636,18 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "Acute kidney injury:",
-   "slides": [{"src": "files/slides/fa-renal/53.jpg", "lec": "Renal function: acute kidney injury", "n": 53}, {"src": "files/slides/fa-renal/29.jpg", "lec": "Renal function: acute kidney injury", "n": 29}],
+   "slides": [
+    {
+     "src": "files/slides/fa-renal/53.jpg",
+     "lec": "Renal function: acute kidney injury",
+     "n": 53
+    },
+    {
+     "src": "files/slides/fa-renal/29.jpg",
+     "lec": "Renal function: acute kidney injury",
+     "n": 29
+    }
+   ],
    "beyond": true,
    "options": [
     "Is classified into two categories, renal and extrarenal",
@@ -18911,7 +19049,13 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "Endogenous toxins that cause intrinsic AKI include:",
-   "slides": [{"src": "files/slides/fa-renal/36.jpg", "lec": "Renal function: acute kidney injury", "n": 36}],
+   "slides": [
+    {
+     "src": "files/slides/fa-renal/36.jpg",
+     "lec": "Renal function: acute kidney injury",
+     "n": 36
+    }
+   ],
    "options": [
     "Myoglobin",
     "Bilirubin",
@@ -18946,7 +19090,13 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "Small-vessel causes of intrinsic AKI include:",
-   "slides": [{"src": "files/slides/fa-renal/30.jpg", "lec": "Renal function: acute kidney injury", "n": 30}],
+   "slides": [
+    {
+     "src": "files/slides/fa-renal/30.jpg",
+     "lec": "Renal function: acute kidney injury",
+     "n": 30
+    }
+   ],
    "beyond": true,
    "options": [
     "Operative renal arterial clamping",
@@ -19021,7 +19171,13 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "Which block the ureters from within the lumen?",
-   "slides": [{"src": "files/slides/fa-renal/39.jpg", "lec": "Renal function: acute kidney injury", "n": 39}],
+   "slides": [
+    {
+     "src": "files/slides/fa-renal/39.jpg",
+     "lec": "Renal function: acute kidney injury",
+     "n": 39
+    }
+   ],
    "options": [
     "Compression by a tumour",
     "Bilateral ureteric calculi",
@@ -19056,7 +19212,18 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "Regarding the effects of AKI beyond the kidney:",
-   "slides": [{"src": "files/slides/fa-renal/53.jpg", "lec": "Renal function: acute kidney injury", "n": 53}, {"src": "files/slides/fa-renal/54.jpg", "lec": "Renal function: acute kidney injury", "n": 54}],
+   "slides": [
+    {
+     "src": "files/slides/fa-renal/53.jpg",
+     "lec": "Renal function: acute kidney injury",
+     "n": 53
+    },
+    {
+     "src": "files/slides/fa-renal/54.jpg",
+     "lec": "Renal function: acute kidney injury",
+     "n": 54
+    }
+   ],
    "beyond": true,
    "options": [
     "Affects distant organs only through fluid overload",
@@ -19219,7 +19386,14 @@ SINA.lectures["fa-renal"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-renal/45.jpg",
+     "lec": "Acute kidney injury",
+     "n": 45
+    }
+   ]
   },
   {
    "q": "Signs of hypovolaemia in AKI include:",
@@ -19416,7 +19590,13 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "Which pairings of AKI type and treatment are correct?",
-   "slides": [{"src": "files/slides/fa-renal/52.jpg", "lec": "Renal function: acute kidney injury", "n": 52}],
+   "slides": [
+    {
+     "src": "files/slides/fa-renal/52.jpg",
+     "lec": "Renal function: acute kidney injury",
+     "n": 52
+    }
+   ],
    "options": [
     "Prerenal azotaemia: fluid resuscitation",
     "Glomerulonephritis or vasculitis: Foley catheter",
@@ -19450,7 +19630,13 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "The cornerstones of AKI therapy include:",
-   "slides": [{"src": "files/slides/fa-renal/50.jpg", "lec": "Renal function: acute kidney injury", "n": 50}],
+   "slides": [
+    {
+     "src": "files/slides/fa-renal/50.jpg",
+     "lec": "Renal function: acute kidney injury",
+     "n": 50
+    }
+   ],
    "options": [
     "A drug that directly reverses the kidney injury",
     "Rapidly recognising and correcting reversible causes",
@@ -19717,7 +19903,13 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "To prevent ischaemic AKI in critically ill and high-risk patients:",
-   "slides": [{"src": "files/slides/fa-renal/58.jpg", "lec": "Renal function: acute kidney injury", "n": 58}],
+   "slides": [
+    {
+     "src": "files/slides/fa-renal/58.jpg",
+     "lec": "Renal function: acute kidney injury",
+     "n": 58
+    }
+   ],
    "options": [
     "Keep the patient in negative fluid balance",
     "Maintain renal perfusion by intravascular volume expansion",
@@ -19945,7 +20137,18 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "A 45-year-old woman gave one of her kidneys to her brother years ago. She now has sudden severe flank pain, has passed almost no urine for 18 hours, and her creatinine has tripled. Ultrasound shows a stone blocking the ureter of her remaining kidney. A student says that one blocked ureter cannot cause AKI. What is right?",
-   "slides": [{"src": "files/slides/fa-renal/38.jpg", "lec": "Renal function: acute kidney injury", "n": 38}, {"src": "files/slides/fa-renal/52.jpg", "lec": "Renal function: acute kidney injury", "n": 52}],
+   "slides": [
+    {
+     "src": "files/slides/fa-renal/38.jpg",
+     "lec": "Renal function: acute kidney injury",
+     "n": 38
+    },
+    {
+     "src": "files/slides/fa-renal/52.jpg",
+     "lec": "Renal function: acute kidney injury",
+     "n": 52
+    }
+   ],
    "options": [
     "Prerenal AKI from the pain and poor intake: give fluids and watch her",
     "Intrinsic AKI, since a stone in the ureter injures the tubules",
@@ -20000,7 +20203,18 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "A 68-year-old man had severe diarrhoea for 4 days and arrived with a blood pressure of 75/40 mmHg. After 24 hours of fluid resuscitation his blood pressure is 130/75 mmHg and his neck veins are normal, but he is still oliguric and his creatinine keeps rising. What best explains this?",
-   "slides": [{"src": "files/slides/fa-renal/32.jpg", "lec": "Renal function: acute kidney injury", "n": 32}, {"src": "files/slides/fa-renal/34.jpg", "lec": "Renal function: acute kidney injury", "n": 34}],
+   "slides": [
+    {
+     "src": "files/slides/fa-renal/32.jpg",
+     "lec": "Renal function: acute kidney injury",
+     "n": 32
+    },
+    {
+     "src": "files/slides/fa-renal/34.jpg",
+     "lec": "Renal function: acute kidney injury",
+     "n": 34
+    }
+   ],
    "options": [
     "Prerenal AKI still under-filled: keep giving fluid boluses until urine flows",
     "Ischaemic tubular necrosis after prolonged hypoperfusion: now intrinsic",
@@ -20055,7 +20269,18 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "On day 5 of an AKI, a 60-year-old has chest pain and a pericardial rub from uraemic pericarditis. His ankle oedema is going down well on a diuretic. His creatinine has doubled since admission, his blood gas shows a severe metabolic acidosis with a pH of 7.05, and he passed 350 mL of urine yesterday. Which findings are indications for renal replacement therapy?",
-   "slides": [{"src": "files/slides/fa-renal/53.jpg", "lec": "Renal function: acute kidney injury", "n": 53}, {"src": "files/slides/fa-renal/56.jpg", "lec": "Renal function: acute kidney injury", "n": 56}],
+   "slides": [
+    {
+     "src": "files/slides/fa-renal/53.jpg",
+     "lec": "Renal function: acute kidney injury",
+     "n": 53
+    },
+    {
+     "src": "files/slides/fa-renal/56.jpg",
+     "lec": "Renal function: acute kidney injury",
+     "n": 56
+    }
+   ],
    "options": [
     "The uraemic pericarditis",
     "The oedema, which responds to the diuretic",
@@ -20117,7 +20342,18 @@ SINA.lectures["fa-renal"] = {
   },
   {
    "q": "A 60 kg woman has AKI after a week of vomiting. She has dry mucous membranes, cool hands, an orthostatic fall in blood pressure and no oedema. She passed 108 mL of urine in the last 6 hours, and she has been taking ibuprofen for back pain. Which proposed order would harm her?",
-   "slides": [{"src": "files/slides/fa-renal/51.jpg", "lec": "Renal function: acute kidney injury", "n": 51}, {"src": "files/slides/fa-renal/47.jpg", "lec": "Renal function: acute kidney injury", "n": 47}],
+   "slides": [
+    {
+     "src": "files/slides/fa-renal/51.jpg",
+     "lec": "Renal function: acute kidney injury",
+     "n": 51
+    },
+    {
+     "src": "files/slides/fa-renal/47.jpg",
+     "lec": "Renal function: acute kidney injury",
+     "n": 47
+    }
+   ],
    "options": [
     "Furosemide, to bring her urine output up to 0.5 to 1 mL/kg/h",
     "Fluid resuscitation, to restore her effective arterial volume",
@@ -20645,7 +20881,14 @@ SINA.lectures["fa-endocrine"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-endocrine/02.jpg",
+     "lec": "Endocrine function: endocrine crises",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "Which structure leads the endocrine system?",
@@ -20880,7 +21123,18 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "Which are listed causes of chronic adrenal insufficiency?",
-   "slides": [{"src": "files/slides/fa-endocrine/20.jpg", "lec": "Endocrine function: endocrine crises", "n": 20}, {"src": "files/slides/fa-endocrine/21.jpg", "lec": "Endocrine function: endocrine crises", "n": 21}],
+   "slides": [
+    {
+     "src": "files/slides/fa-endocrine/20.jpg",
+     "lec": "Endocrine function: endocrine crises",
+     "n": 20
+    },
+    {
+     "src": "files/slides/fa-endocrine/21.jpg",
+     "lec": "Endocrine function: endocrine crises",
+     "n": 21
+    }
+   ],
    "options": [
     "Postpartum pituitary necrosis",
     "Tuberculosis",
@@ -21274,7 +21528,13 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "Which effects of insulin on lipid metabolism are correct?",
-   "slides": [{"src": "files/slides/fa-endocrine/29.jpg", "lec": "Endocrine function: endocrine crises", "n": 29}],
+   "slides": [
+    {
+     "src": "files/slides/fa-endocrine/29.jpg",
+     "lec": "Endocrine function: endocrine crises",
+     "n": 29
+    }
+   ],
    "options": [
     "It increases beta-oxidation of fatty acids in the liver",
     "It inhibits hormone-sensitive lipase in adipose tissue",
@@ -21585,11 +21845,24 @@ SINA.lectures["fa-endocrine"] = {
     null,
     "th-muscle"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-endocrine/37.jpg",
+     "lec": "Endocrine function: endocrine crises",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "Which are listed causes of thyrotoxicosis?",
-   "slides": [{"src": "files/slides/fa-endocrine/38.jpg", "lec": "Endocrine function: endocrine crises", "n": 38}],
+   "slides": [
+    {
+     "src": "files/slides/fa-endocrine/38.jpg",
+     "lec": "Endocrine function: endocrine crises",
+     "n": 38
+    }
+   ],
    "options": [
     "Graves disease",
     "Iodine deficiency",
@@ -21665,7 +21938,13 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "Which vital signs fit the classic presentation of thyroid storm?",
-   "slides": [{"src": "files/slides/fa-endocrine/41.jpg", "lec": "Endocrine function: endocrine crises", "n": 41}],
+   "slides": [
+    {
+     "src": "files/slides/fa-endocrine/41.jpg",
+     "lec": "Endocrine function: endocrine crises",
+     "n": 41
+    }
+   ],
    "options": [
     "Heart rate about 90 bpm, temperature about 37.5 °C",
     "Heart rate under 50 bpm, temperature under 35 °C",
@@ -21695,7 +21974,13 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "Which findings belong to the critical presentation of thyroid storm?",
-   "slides": [{"src": "files/slides/fa-endocrine/41.jpg", "lec": "Endocrine function: endocrine crises", "n": 41}],
+   "slides": [
+    {
+     "src": "files/slides/fa-endocrine/41.jpg",
+     "lec": "Endocrine function: endocrine crises",
+     "n": 41
+    }
+   ],
    "options": [
     "Complete heart block with bradycardia",
     "High-output cardiac failure and shock",
@@ -22461,7 +22746,18 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "A 58-year-old woman has taken prednisone 10 mg a day for 8 months for arthritis. After 2 days of vomiting she is confused, with a blood pressure of 72/40 mmHg despite 3 litres of saline and a rising dose of noradrenaline, and a heart rate of 84. Her sodium is 127 mmol/L and her glucose 3.0 mmol/L. Blood cultures are taken and antibiotics started. What is the next step?",
-   "slides": [{"src": "files/slides/fa-endocrine/25.jpg", "lec": "Endocrine function: endocrine crises", "n": 25}, {"src": "files/slides/fa-endocrine/22.jpg", "lec": "Endocrine function: endocrine crises", "n": 22}],
+   "slides": [
+    {
+     "src": "files/slides/fa-endocrine/25.jpg",
+     "lec": "Endocrine function: endocrine crises",
+     "n": 25
+    },
+    {
+     "src": "files/slides/fa-endocrine/22.jpg",
+     "lec": "Endocrine function: endocrine crises",
+     "n": 22
+    }
+   ],
    "options": [
     "Wait for the cortisol result, then give hydrocortisone if it is low",
     "Send cortisol and ACTH, then give hydrocortisone without waiting",
@@ -22516,7 +22812,18 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "A 19-year-old with type 1 diabetes has polyuria, vomiting and deep, sighing breaths. His glucose is 30 mmol/L, his urine ketones are strongly positive, and his serum potassium is 3.2 mmol/L before any treatment. A colleague wants to start intravenous insulin straight away. What does the potassium tell you?",
-   "slides": [{"src": "files/slides/fa-endocrine/31.jpg", "lec": "Endocrine function: endocrine crises", "n": 31}, {"src": "files/slides/fa-endocrine/35.jpg", "lec": "Endocrine function: endocrine crises", "n": 35}],
+   "slides": [
+    {
+     "src": "files/slides/fa-endocrine/31.jpg",
+     "lec": "Endocrine function: endocrine crises",
+     "n": 31
+    },
+    {
+     "src": "files/slides/fa-endocrine/35.jpg",
+     "lec": "Endocrine function: endocrine crises",
+     "n": 35
+    }
+   ],
    "options": [
     "Little: acidosis raises serum K⁺, so his potassium will rise with insulin",
     "His acidosis must be mild, since it has not raised the serum potassium",
@@ -22571,7 +22878,18 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "A 40-year-old woman with Graves disease is brought in a day after a car crash in which she hurt her neck. She is agitated and confused, at 40.8 °C, in atrial fibrillation at 160 a minute. Which belong to her management?",
-   "slides": [{"src": "files/slides/fa-endocrine/42.jpg", "lec": "Endocrine function: endocrine crises", "n": 42}, {"src": "files/slides/fa-endocrine/40.jpg", "lec": "Endocrine function: endocrine crises", "n": 40}],
+   "slides": [
+    {
+     "src": "files/slides/fa-endocrine/42.jpg",
+     "lec": "Endocrine function: endocrine crises",
+     "n": 42
+    },
+    {
+     "src": "files/slides/fa-endocrine/40.jpg",
+     "lec": "Endocrine function: endocrine crises",
+     "n": 40
+    }
+   ],
    "options": [
     "Aggressive cooling and fluids",
     "Beta-blockade for the peripheral toxic effects",
@@ -22634,7 +22952,18 @@ SINA.lectures["fa-endocrine"] = {
   },
   {
    "q": "A 30-year-old woman is brought in with vomiting, abdominal pain, confusion and a blood pressure of 80/50 mmHg. Her serum potassium is 5.9 mmol/L. The team is weighing adrenal crisis against diabetic ketoacidosis. Which single result would point most clearly to adrenal crisis?",
-   "slides": [{"src": "files/slides/fa-endocrine/24.jpg", "lec": "Endocrine function: endocrine crises", "n": 24}, {"src": "files/slides/fa-endocrine/31.jpg", "lec": "Endocrine function: endocrine crises", "n": 31}],
+   "slides": [
+    {
+     "src": "files/slides/fa-endocrine/24.jpg",
+     "lec": "Endocrine function: endocrine crises",
+     "n": 24
+    },
+    {
+     "src": "files/slides/fa-endocrine/31.jpg",
+     "lec": "Endocrine function: endocrine crises",
+     "n": 31
+    }
+   ],
    "options": [
     "A potassium of 5.9 mmol/L",
     "A blood glucose of 2.7 mmol/L",
@@ -23414,7 +23743,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/11.jpg",
+     "lec": "Immune function",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Microbes that breach the epithelium are detected in the tissues by resident: (choose all)",
@@ -23448,7 +23784,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/12.jpg",
+     "lec": "Immune function",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Pattern recognition receptors of innate immunity detect:",
@@ -23558,7 +23901,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/15.jpg",
+     "lec": "Immune function",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "In the lecture's figure of the types of adaptive immunity, cell-mediated immunity: (choose all)",
@@ -23667,7 +24017,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/28.jpg",
+     "lec": "Immune function",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "Regarding the effectors of immune homeostasis: (choose all)",
@@ -23700,7 +24057,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "understanding",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/28.jpg",
+     "lec": "Immune function",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "Primary immunodeficiencies: (choose all)",
@@ -23734,7 +24098,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/29.jpg",
+     "lec": "Immune function",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "Which is the most common primary immunodeficiency?",
@@ -23924,7 +24295,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/31.jpg",
+     "lec": "Immune function",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "HIV causes immunodeficiency mainly by:",
@@ -24491,7 +24869,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/40.jpg",
+     "lec": "Immune function",
+     "n": 40
+    }
+   ]
   },
   {
    "q": "After vaccination, memory cells give on a later exposure to the same antigen:",
@@ -24520,7 +24905,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "understanding",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/40.jpg",
+     "lec": "Immune function",
+     "n": 40
+    }
+   ]
   },
   {
    "q": "Booster doses of a vaccine are needed when: (choose all)",
@@ -24589,7 +24981,14 @@ SINA.lectures["fa-immune"] = {
    ],
    "level": "vignette",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/42.jpg",
+     "lec": "Immune function",
+     "n": 42
+    }
+   ]
   },
   {
    "q": "Regarding graft rejection: (choose all)",
@@ -25004,7 +25403,14 @@ SINA.lectures["fa-immune"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/35.jpg",
+     "lec": "Immune function",
+     "n": 35
+    }
+   ]
   },
   {
    "q": "A 25-year-old woman was stung by a bee last summer and had only local pain. Today a second bee sting gives her widespread hives, wheezing and a low blood pressure within 10 minutes. Which statements explain her reaction?",
@@ -25066,7 +25472,14 @@ SINA.lectures["fa-immune"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/34.jpg",
+     "lec": "Immune function",
+     "n": 34
+    }
+   ]
   },
   {
    "q": "A 50-year-old receives a kidney transplant. The graft makes urine at once and works well for 10 days. In the third week its function starts to fall. Which mechanism best fits this timing?",
@@ -25120,7 +25533,14 @@ SINA.lectures["fa-immune"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/42.jpg",
+     "lec": "Immune function",
+     "n": 42
+    }
+   ]
   },
   {
    "q": "A 35-year-old woman with systemic lupus has taken high-dose corticosteroids and an immunosuppressant for a year. In the last months she has had shingles, then a reactivated tuberculosis. As a child she was healthy. How is her susceptibility to infection best classified?",
@@ -25174,7 +25594,14 @@ SINA.lectures["fa-immune"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/fa-immune/31.jpg",
+     "lec": "Immune function",
+     "n": 31
+    }
+   ]
   }
  ],
  "highYield": [
@@ -25661,7 +26088,14 @@ SINA.lectures["fa-digestive"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-digestive/08.jpg",
+     "lec": "Digestive and nutrition",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "What share of the cardiac output does the liver receive?",
@@ -25860,7 +26294,13 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "Which are metabolic functions of the liver?",
-   "slides": [{"src": "files/slides/fa-digestive/18.jpg", "lec": "Digestive and nutrition function", "n": 18}],
+   "slides": [
+    {
+     "src": "files/slides/fa-digestive/18.jpg",
+     "lec": "Digestive and nutrition function",
+     "n": 18
+    }
+   ],
    "options": [
     "Secreting insulin when the blood glucose rises",
     "Deactivating or bioactivating drugs through cytochrome P450",
@@ -26167,7 +26607,13 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "Which are indications for upper GI endoscopy?",
-   "slides": [{"src": "files/slides/fa-digestive/23.jpg", "lec": "Digestive and nutrition function", "n": 23}],
+   "slides": [
+    {
+     "src": "files/slides/fa-digestive/23.jpg",
+     "lec": "Digestive and nutrition function",
+     "n": 23
+    }
+   ],
    "options": [
     "Chronic diarrhoea with alarm features",
     "Unexplained dyspepsia or epigastric pain",
@@ -26233,7 +26679,14 @@ SINA.lectures["fa-digestive"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/fa-digestive/24.jpg",
+     "lec": "Digestive and nutrition",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "Which imaging choices match the lecture's recommendations?",
@@ -26581,7 +27034,13 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "Where does an untreated superior mesenteric artery occlusion lead?",
-   "slides": [{"src": "files/slides/fa-digestive/37.jpg", "lec": "Digestive and nutrition function", "n": 37}],
+   "slides": [
+    {
+     "src": "files/slides/fa-digestive/37.jpg",
+     "lec": "Digestive and nutrition function",
+     "n": 37
+    }
+   ],
    "options": [
     "Sepsis",
     "Resolution once collateral vessels open up",
@@ -26765,7 +27224,18 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "Which features do acute liver failure, mesenteric ischaemia and acute pancreatitis share?",
-   "slides": [{"src": "files/slides/fa-digestive/37.jpg", "lec": "Digestive and nutrition function", "n": 37}, {"src": "files/slides/fa-digestive/43.jpg", "lec": "Digestive and nutrition function", "n": 43}],
+   "slides": [
+    {
+     "src": "files/slides/fa-digestive/37.jpg",
+     "lec": "Digestive and nutrition function",
+     "n": 37
+    },
+    {
+     "src": "files/slides/fa-digestive/43.jpg",
+     "lec": "Digestive and nutrition function",
+     "n": 43
+    }
+   ],
    "beyond": true,
    "options": [
     "Early activation of a systemic pro-inflammatory cascade",
@@ -26801,7 +27271,13 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "What does supportive care in these emergencies include?",
-   "slides": [{"src": "files/slides/fa-digestive/44.jpg", "lec": "Digestive and nutrition function", "n": 44}],
+   "slides": [
+    {
+     "src": "files/slides/fa-digestive/44.jpg",
+     "lec": "Digestive and nutrition function",
+     "n": 44
+    }
+   ],
    "options": [
     "Vasopressors when the circulation needs them",
     "Oxygen therapy and intravenous fluids",
@@ -26836,7 +27312,13 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "Which are goals of treating acute mesenteric ischaemia?",
-   "slides": [{"src": "files/slides/fa-digestive/46.jpg", "lec": "Digestive and nutrition function", "n": 46}],
+   "slides": [
+    {
+     "src": "files/slides/fa-digestive/46.jpg",
+     "lec": "Digestive and nutrition function",
+     "n": 46
+    }
+   ],
    "options": [
     "Preserving the length of bowel that is still viable",
     "Waiting for peritonitis before restoring the flow",
@@ -26871,7 +27353,13 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "CT angiography shows an occluded superior mesenteric artery and the bowel is not yet necrotic. Which treatment does the lecture favour?",
-   "slides": [{"src": "files/slides/fa-digestive/46.jpg", "lec": "Digestive and nutrition function", "n": 46}],
+   "slides": [
+    {
+     "src": "files/slides/fa-digestive/46.jpg",
+     "lec": "Digestive and nutrition function",
+     "n": 46
+    }
+   ],
    "options": [
     "Intravenous fluids and observation alone",
     "A course of N-acetylcysteine",
@@ -27479,7 +27967,13 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "A 45-year-old man who drinks heavily has had severe epigastric pain going through to his back for 6 days, and only now comes to hospital. His amylase is normal; his lipase is five times the upper limit. A junior says the normal amylase rules out pancreatitis. What is the right reading?",
-   "slides": [{"src": "files/slides/fa-digestive/22.jpg", "lec": "Digestive and nutrition function", "n": 22}],
+   "slides": [
+    {
+     "src": "files/slides/fa-digestive/22.jpg",
+     "lec": "Digestive and nutrition function",
+     "n": 22
+    }
+   ],
    "options": [
     "Still likely: amylase normalises in 3 to 5 days, lipase stays up 8 to 14",
     "Ruled out: amylase is the more sensitive and specific of the two enzymes",
@@ -27534,7 +28028,13 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "Two patients have drug-induced liver injury. Patient A has an ALT of 2,400 IU/L, a normal prothrombin time and a normal albumin, and is alert. Patient B has an ALT of 600 IU/L and a markedly prolonged prothrombin time, and is drowsy and confused. Who has the worse liver function, and why?",
-   "slides": [{"src": "files/slides/fa-digestive/21.jpg", "lec": "Digestive and nutrition function", "n": 21}],
+   "slides": [
+    {
+     "src": "files/slides/fa-digestive/21.jpg",
+     "lec": "Digestive and nutrition function",
+     "n": 21
+    }
+   ],
    "options": [
     "Both equally, since both have a drug injury, whatever the prothrombin time",
     "B, since the prothrombin time measures synthesis, and enzymes do not",
@@ -27589,7 +28089,18 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "A 74-year-old man has had sudden, severe, crampy central abdominal pain for 3 hours. He is writhing, yet his abdomen is soft and only mildly tender, with no guarding. Which statements are right?",
-   "slides": [{"src": "files/slides/fa-digestive/35.jpg", "lec": "Digestive and nutrition function", "n": 35}, {"src": "files/slides/fa-digestive/39.jpg", "lec": "Digestive and nutrition function", "n": 39}],
+   "slides": [
+    {
+     "src": "files/slides/fa-digestive/35.jpg",
+     "lec": "Digestive and nutrition function",
+     "n": 35
+    },
+    {
+     "src": "files/slides/fa-digestive/39.jpg",
+     "lec": "Digestive and nutrition function",
+     "n": 39
+    }
+   ],
    "options": [
     "Pain out of proportion to the examination is the hallmark of mesenteric ischaemia",
     "His soft abdomen makes a vascular emergency unlikely, so observe him",
@@ -27652,7 +28163,18 @@ SINA.lectures["fa-digestive"] = {
   },
   {
    "q": "A 50-year-old woman has acute pancreatitis. She is jaundiced, ultrasound shows gallstones with a dilated common bile duct, and an MRCP confirms a stone stuck in the lower end of the duct. Supportive care has begun. Which procedure treats the cause?",
-   "slides": [{"src": "files/slides/fa-digestive/47.jpg", "lec": "Digestive and nutrition function", "n": 47}, {"src": "files/slides/fa-digestive/43.jpg", "lec": "Digestive and nutrition function", "n": 43}],
+   "slides": [
+    {
+     "src": "files/slides/fa-digestive/47.jpg",
+     "lec": "Digestive and nutrition function",
+     "n": 47
+    },
+    {
+     "src": "files/slides/fa-digestive/43.jpg",
+     "lec": "Digestive and nutrition function",
+     "n": 43
+    }
+   ],
    "options": [
     "A second MRCP, to follow the stone",
     "Echo-endoscopy, to stage the pancreas",

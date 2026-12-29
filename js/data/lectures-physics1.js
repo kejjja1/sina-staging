@@ -901,7 +901,14 @@ SINA.lectures["physics1-units"] = {
     "percentage-slip",
     "absolute-vs-relative"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-units/46.jpg",
+     "lec": "Quantities, units and measurement",
+     "n": 46
+    }
+   ]
   },
   {
    "q": "A = 20 ± 1 and B = 50 ± 1 are two independent measurements. What is the relative uncertainty of the product A × B?",
@@ -1190,7 +1197,14 @@ SINA.lectures["physics1-units"] = {
     "systematic-random-swap",
     "recalibration-fixes-random"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-units/39.jpg",
+     "lec": "Quantities, units and measurement",
+     "n": 39
+    }
+   ]
   },
   {
    "q": "Which sources of error are systematic?",
@@ -1223,7 +1237,14 @@ SINA.lectures["physics1-units"] = {
     null,
     "systematic-random-swap"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-units/31.jpg",
+     "lec": "Quantities, units and measurement",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "Which prefix and factor pairs are correct?",
@@ -1432,7 +1453,14 @@ SINA.lectures["physics1-units"] = {
     "charge-quotient",
     "charge-sum"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-units/23.jpg",
+     "lec": "Quantities, units and measurement",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "Which quantity and unit pairs are correct?",
@@ -1542,7 +1570,14 @@ SINA.lectures["physics1-units"] = {
     "counts-vs-measures",
     "counts-vs-measures"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-units/26.jpg",
+     "lec": "Quantities, units and measurement",
+     "n": 26
+    }
+   ]
   },
   {
    "q": "A length is read directly with a graduated ruler. The absolute uncertainty can be taken as the:",
@@ -1607,7 +1642,14 @@ SINA.lectures["physics1-units"] = {
     null,
     "measured-as-uncertainty"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-units/46.jpg",
+     "lec": "Quantities, units and measurement",
+     "n": 46
+    }
+   ]
   }
  ],
  "highYield": [
@@ -2054,7 +2096,14 @@ SINA.lectures["physics1-states"] = {
     "paper": "biophys1-tut-mcq-bio-phys",
     "label": "Professor's MCQ tutorial"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-states/18.jpg",
+     "lec": "Physical states of matter",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Which of the following phase transitions is an exothermic process?",
@@ -2596,7 +2645,14 @@ SINA.lectures["physics1-states"] = {
     null,
     "solvation-vs-coulomb"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-states/11.jpg",
+     "lec": "Physical states of matter",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Intermolecular repulsion at very short distances is due to:",
@@ -2625,7 +2681,14 @@ SINA.lectures["physics1-states"] = {
     "attractive-vs-repulsive",
     "dielectric-vs-repulsion"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-states/14.jpg",
+     "lec": "Physical states of matter",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "The main cause of the dispersion of molecules is:",
@@ -2812,7 +2875,14 @@ SINA.lectures["physics1-states"] = {
     "gel-gas-swap",
     "gel-liquid-swap"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-states/21.jpg",
+     "lec": "Physical states of matter",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "Pure ice is heated at 1 atm. During melting, while solid and liquid coexist, what does the temperature do?",
@@ -2991,7 +3061,14 @@ SINA.lectures["physics1-states"] = {
     "ebullioscopy-ignored",
     "cryo-ebullio-constant"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-states/29.jpg",
+     "lec": "Physical states of matter",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "Why is salt spread on roads in winter?",
@@ -3020,7 +3097,14 @@ SINA.lectures["physics1-states"] = {
     "salt-boiling",
     "salt-superfusion"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-states/25.jpg",
+     "lec": "Physical states of matter",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "Which statements about evaporation, as opposed to boiling, are correct?",
@@ -3053,7 +3137,14 @@ SINA.lectures["physics1-states"] = {
     "boiling-evaporation-swap",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-states/30.jpg",
+     "lec": "Physical states of matter",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "Name the state of matter at the arrow.",
@@ -3112,7 +3203,14 @@ SINA.lectures["physics1-states"] = {
     "boiling-evaporation-swap",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-states/28.jpg",
+     "lec": "Physical states of matter",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "Which medical use of the condensation of gases is mentioned in the lecture?",
@@ -3141,7 +3239,14 @@ SINA.lectures["physics1-states"] = {
     "condensation-cryoscopy",
     "condensation-cryoscopy"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-states/31.jpg",
+     "lec": "Physical states of matter",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "Which of the following is an example of sublimation?",
@@ -3206,7 +3311,14 @@ SINA.lectures["physics1-states"] = {
     "water-loss-magnitude",
     "water-loss-swap"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-states/35.jpg",
+     "lec": "Physical states of matter",
+     "n": 35
+    }
+   ]
   },
   {
    "q": "What does the arrowed box of the diagram stand for?",
@@ -3706,7 +3818,14 @@ SINA.lectures["physics1-water"] = {
     "paper": "biophys1-tut-mcq-bio-phys",
     "label": "Professor's MCQ tutorial"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-water/09.jpg",
+     "lec": "Biophysics of water and solutions",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "The clinical measurement of a biological fluid's Osmolality, the concentration of osmotically active particles, is commonly achieved using the phenomenon of:",
@@ -3917,7 +4036,14 @@ SINA.lectures["physics1-water"] = {
     "paper": "biophys1-tut-mcq-bio-phys",
     "label": "Professor's MCQ tutorial"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-water/37.jpg",
+     "lec": "Biophysics of water and solutions",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "How does total body water, as a fraction of body weight, vary with age?",
@@ -4543,7 +4669,14 @@ SINA.lectures["physics1-water"] = {
     "molar-fraction-unit",
     "molar-fraction-formula"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-water/19.jpg",
+     "lec": "Biophysics of water and solutions",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "In what units are solubilities usually expressed?",
@@ -4572,7 +4705,14 @@ SINA.lectures["physics1-water"] = {
     "solubility-units",
     "solubility-units"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-water/26.jpg",
+     "lec": "Biophysics of water and solutions",
+     "n": 26
+    }
+   ]
   },
   {
    "q": "A large amount of sugar is added to a small volume of water, and some sugar stays undissolved. How is the solution described?",
@@ -4601,7 +4741,14 @@ SINA.lectures["physics1-water"] = {
     "saturated-supersaturated",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-water/24.jpg",
+     "lec": "Biophysics of water and solutions",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "What does the arrowed block of the body water diagram represent?",
@@ -4675,7 +4822,14 @@ SINA.lectures["physics1-water"] = {
     "supersaturation-direction",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-water/27.jpg",
+     "lec": "Biophysics of water and solutions",
+     "n": 27
+    }
+   ]
   },
   {
    "q": "Two liquids are miscible when they have:",
@@ -4704,7 +4858,14 @@ SINA.lectures["physics1-water"] = {
     null,
     "miscibility-polarity"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-water/23.jpg",
+     "lec": "Biophysics of water and solutions",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "Which substances are weak electrolytes?",
@@ -4741,7 +4902,14 @@ SINA.lectures["physics1-water"] = {
     "strong-weak-swap",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-water/32.jpg",
+     "lec": "Biophysics of water and solutions",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "Out of 100 initial molecules of an electrolyte, 20 are dissociated. What is the degree of dissociation α?",
@@ -4770,7 +4938,14 @@ SINA.lectures["physics1-water"] = {
     "alpha-denominator",
     "alpha-complement"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-water/33.jpg",
+     "lec": "Biophysics of water and solutions",
+     "n": 33
+    }
+   ]
   },
   {
    "q": "A tracer of 100 mg is injected in 5 mL, so C₁ = 20 mg/mL. After mixing, a sample of the compartment shows C₂ = 0.04 mg/mL. What is the volume of the compartment?",
@@ -4799,7 +4974,14 @@ SINA.lectures["physics1-water"] = {
     "dilution-units",
     "dilution-decimal"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-water/34.jpg",
+     "lec": "Biophysics of water and solutions",
+     "n": 34
+    }
+   ]
   },
   {
    "q": "Which tracer is described in the lecture to measure the vascular compartment?",
@@ -4828,7 +5010,14 @@ SINA.lectures["physics1-water"] = {
     "tracer-compartment",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-water/38.jpg",
+     "lec": "Biophysics of water and solutions",
+     "n": 38
+    }
+   ]
   },
   {
    "q": "Identify the part of body water the arrow marks.",
@@ -5310,7 +5499,14 @@ SINA.lectures["physics1-gases"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-gases/11.jpg",
+     "lec": "Biophysics of the gaseous state",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Which four variables describe the state of a gas?",
@@ -5339,7 +5535,14 @@ SINA.lectures["physics1-gases"] = {
     "gas-variables",
     "gas-variables"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-gases/05.jpg",
+     "lec": "Biophysics of the gaseous state",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "A blood pressure of 120 mmHg corresponds to about:",
@@ -5744,7 +5947,14 @@ SINA.lectures["physics1-gases"] = {
     null,
     "charles-celsius"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-gases/13.jpg",
+     "lec": "Biophysics of the gaseous state",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "A rigid closed container holds a gas at 2 atm and 300 K. It is heated to 600 K. What is the new pressure?",
@@ -6097,7 +6307,14 @@ SINA.lectures["physics1-gases"] = {
     "partial-pressure-subtraction",
     "partial-pressure-fraction"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-gases/21.jpg",
+     "lec": "Biophysics of the gaseous state",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "The concentration of a gas dissolved in a liquid at equilibrium is proportional to:",
@@ -6126,7 +6343,14 @@ SINA.lectures["physics1-gases"] = {
     null,
     "henry-variable"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-gases/24.jpg",
+     "lec": "Biophysics of the gaseous state",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "A diver breathing air descends from the surface to 40 m, counting 1 atm more every 10 m. Once equilibrium is reached, by what factor has the dissolved nitrogen changed?",
@@ -6258,7 +6482,14 @@ SINA.lectures["physics1-gases"] = {
     "coefficient-vs-volume",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-gases/24.jpg",
+     "lec": "Biophysics of the gaseous state",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "The dissolution of a gas in a liquid continues until:",
@@ -6287,7 +6518,14 @@ SINA.lectures["physics1-gases"] = {
     null,
     "dissolution-equilibrium"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-gases/27.jpg",
+     "lec": "Biophysics of the gaseous state",
+     "n": 27
+    }
+   ]
   },
   {
    "q": "A bottle of soda is opened abruptly and bubbles form throughout the liquid. What explains this?",
@@ -6317,7 +6555,14 @@ SINA.lectures["physics1-gases"] = {
     "soda-speed",
     "soda-direction"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-gases/28.jpg",
+     "lec": "Biophysics of the gaseous state",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "Why must a diver ascend in decompression stops and not in one go?",
@@ -6346,7 +6591,14 @@ SINA.lectures["physics1-gases"] = {
     "diving-direction",
     "diving-coefficient"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-gases/31.jpg",
+     "lec": "Biophysics of the gaseous state",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "A gas has a solubility coefficient of 0.0224 L per L per atm. Using 22.4 Ci = sᵢ·Pᵢ, what dissolved concentration does it reach at Pᵢ = 1 atm?",
@@ -6466,7 +6718,14 @@ SINA.lectures["physics1-gases"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physics1-gases/26.jpg",
+     "lec": "Biophysics of the gaseous state",
+     "n": 26
+    }
+   ]
   },
   {
    "q": "A healthy trekker becomes breathless at an altitude where atmospheric pressure is 380 mmHg. Her friend says the cause cannot be oxygen, since air there still contains 21 percent of it. What is the right answer to him?",
@@ -6582,7 +6841,14 @@ SINA.lectures["physics1-gases"] = {
       "level": "understanding"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physics1-gases/31.jpg",
+     "lec": "Biophysics of the gaseous state",
+     "n": 31
+    }
+   ]
   }
  ],
  "highYield": [
@@ -6965,6 +7231,13 @@ SINA.lectures["physics1-energetics"] = {
     null,
     "field-confusion",
     "field-confusion"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-energetics/04.jpg",
+     "lec": "Energetics: work, potentials and chemical potential",
+     "n": 4
+    }
    ]
   },
   {
@@ -7327,6 +7600,13 @@ SINA.lectures["physics1-energetics"] = {
     "potential-energy-sign",
     "potential-energy-sign",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-energetics/12.jpg",
+     "lec": "Energetics: work, potentials and chemical potential",
+     "n": 12
+    }
    ]
   },
   {
@@ -7675,6 +7955,13 @@ SINA.lectures["physics1-energetics"] = {
     "partial-pressure",
     "partial-pressure",
     "partial-pressure"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-energetics/20.jpg",
+     "lec": "Energetics: work, potentials and chemical potential",
+     "n": 20
+    }
    ]
   },
   {
@@ -7711,7 +7998,14 @@ SINA.lectures["physics1-energetics"] = {
     "kind": "mock",
     "paper": "biophys1-tut-mcq-bio-phys",
     "label": "Professor's MCQ tutorial"
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physics1-energetics/20.jpg",
+     "lec": "Energetics: work, potentials and chemical potential",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "In a gas mixture at constant total pressure and temperature, the molar fraction of gas i doubles. Its chemical potential:",
@@ -7739,6 +8033,13 @@ SINA.lectures["physics1-energetics"] = {
     "cp-direction",
     null,
     "cp-log"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-energetics/20.jpg",
+     "lec": "Energetics: work, potentials and chemical potential",
+     "n": 20
+    }
    ]
   },
   {
@@ -7767,6 +8068,13 @@ SINA.lectures["physics1-energetics"] = {
     "dilute-solution",
     "dilute-solution",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-energetics/22.jpg",
+     "lec": "Energetics: work, potentials and chemical potential",
+     "n": 22
+    }
    ]
   },
   {
@@ -7795,6 +8103,13 @@ SINA.lectures["physics1-energetics"] = {
     null,
     "cp-log",
     "cp-log"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-energetics/22.jpg",
+     "lec": "Energetics: work, potentials and chemical potential",
+     "n": 22
+    }
    ]
   },
   {
@@ -8608,7 +8923,14 @@ SINA.lectures["physics1-viscosity"] = {
     "newton-formula",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/07.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "The pascal-second is equivalent to which combination of base units?",
@@ -8745,7 +9067,14 @@ SINA.lectures["physics1-viscosity"] = {
     "calculation-error",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/10.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "The relative viscosity coefficient of a fluid:",
@@ -8774,7 +9103,14 @@ SINA.lectures["physics1-viscosity"] = {
     null,
     "relative-viscosity"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/09.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Which statement about particle sizes is correct?",
@@ -8803,7 +9139,14 @@ SINA.lectures["physics1-viscosity"] = {
     "particle-sizes",
     "particle-sizes"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/13.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Which of these are macromolecules rather than suspended particles? Choose all that apply.",
@@ -9021,7 +9364,14 @@ SINA.lectures["physics1-viscosity"] = {
     "blood-vs-plasma",
     "blood-vs-plasma"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/19.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Why does an infusion of dextrans raise plasma viscosity?",
@@ -9115,7 +9465,14 @@ SINA.lectures["physics1-viscosity"] = {
     "viscosity-cause",
     "viscosity-cause"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-viscosity/04.jpg",
+     "lec": "Viscosity applied to biological fluids",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Patient A has polycythaemia: haematocrit 0.60, plasma viscosity 1.2 mPa·s. Patient B has an inflammatory disease: haematocrit 0.30, plasma viscosity 2.0 mPa·s. Using blood viscosity = plasma viscosity x (1 + 2.6 Ht), whose blood is more viscous?",
@@ -9575,6 +9932,13 @@ SINA.lectures["physics1-migration"] = {
     "migration-definition",
     "migration-causes",
     "migration-definition"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-migration/04.jpg",
+     "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
+     "n": 4
+    }
    ]
   },
   {
@@ -10281,6 +10645,13 @@ SINA.lectures["physics1-migration"] = {
     "electric-direction",
     "electric-direction",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-migration/19.jpg",
+     "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
+     "n": 19
+    }
    ]
   },
   {
@@ -10344,6 +10715,13 @@ SINA.lectures["physics1-migration"] = {
     null,
     "fick-sign",
     "fick-sign"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-migration/23.jpg",
+     "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
+     "n": 23
+    }
    ]
   },
   {
@@ -10372,6 +10750,13 @@ SINA.lectures["physics1-migration"] = {
     "di-unit",
     "di-unit",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-migration/27.jpg",
+     "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
+     "n": 27
+    }
    ]
   },
   {
@@ -10404,6 +10789,13 @@ SINA.lectures["physics1-migration"] = {
     "di-factors",
     null,
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-migration/24.jpg",
+     "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
+     "n": 24
+    }
    ]
   },
   {
@@ -10461,7 +10853,14 @@ SINA.lectures["physics1-migration"] = {
     "limit velocity",
     "sedimentation - radius"
    ],
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physics1-migration/06.jpg",
+     "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
+     "n": 6
+    }
+   ]
   },
   {
    "level": "application",
@@ -10489,7 +10888,14 @@ SINA.lectures["physics1-migration"] = {
    "tags": [
     "Fick - distance"
    ],
-   "sec": "s3"
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physics1-migration/24.jpg",
+     "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
+     "n": 24
+    }
+   ]
   },
   {
    "level": "application",
@@ -10518,7 +10924,14 @@ SINA.lectures["physics1-migration"] = {
     "electrochemical gradient",
     "ion velocity sign"
    ],
-   "sec": "s4"
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physics1-migration/05.jpg",
+     "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "The movement of an ion subject to a concentration gradient and an electric potential gradient follows the gradient of its:",
@@ -10546,6 +10959,13 @@ SINA.lectures["physics1-migration"] = {
     "ecp-migration",
     "ecp-migration",
     "ecp-migration"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-migration/31.jpg",
+     "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
+     "n": 31
+    }
    ]
   },
   {
@@ -11214,7 +11634,14 @@ SINA.lectures["physics1-diffusion"] = {
     "permeability-formula",
     "permeability-formula"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-diffusion/04.jpg",
+     "lec": "Membranes and simple elementary phenomena",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "At constant temperature, the mobility of an ion in the membrane triples. Its diffusion coefficient D:",
@@ -11272,7 +11699,14 @@ SINA.lectures["physics1-diffusion"] = {
     null,
     "permeability-formula"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-diffusion/04.jpg",
+     "lec": "Membranes and simple elementary phenomena",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "A dialysis membrane lets which of the following cross? Choose all that apply.",
@@ -11422,7 +11856,14 @@ SINA.lectures["physics1-diffusion"] = {
     "calculation-error",
     "convection-formula"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-diffusion/09.jpg",
+     "lec": "Membranes and simple elementary phenomena",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "In a constant electric field, a cation and an anion of the same compartment move:",
@@ -11451,7 +11892,14 @@ SINA.lectures["physics1-diffusion"] = {
     "migration-direction",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-diffusion/11.jpg",
+     "lec": "Membranes and simple elementary phenomena",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "An ion is at equilibrium across a membrane through which it passes freely. At this point, on both sides:",
@@ -11480,7 +11928,14 @@ SINA.lectures["physics1-diffusion"] = {
     null,
     "equilibrium-condition"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-diffusion/17.jpg",
+     "lec": "Membranes and simple elementary phenomena",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "A membrane passes only H⁺, and [H⁺]1 > [H⁺]2. Once a few H⁺ ions have crossed, which face of the membrane carries an excess of negative charge?",
@@ -11545,7 +12000,14 @@ SINA.lectures["physics1-diffusion"] = {
     "equilibrium-condition",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-diffusion/12.jpg",
+     "lec": "Membranes and simple elementary phenomena",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "The same concentration ratio is set across a membrane for a monovalent cation and a divalent cation. Compared with the monovalent ion, the equilibrium potential of the divalent ion is:",
@@ -11574,7 +12036,14 @@ SINA.lectures["physics1-diffusion"] = {
     "nernst-formula",
     "nernst-formula"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-diffusion/26.jpg",
+     "lec": "Membranes and simple elementary phenomena",
+     "n": 26
+    }
+   ]
   },
   {
    "q": "The concentrations on both sides are unchanged and the temperature rises from 280 K to 310 K. The Nernst equilibrium potential of an ion:",
@@ -11603,7 +12072,14 @@ SINA.lectures["physics1-diffusion"] = {
     null,
     "nernst-formula"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-diffusion/17.jpg",
+     "lec": "Membranes and simple elementary phenomena",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "Compartment 1 holds non-diffusible protein anions and NaCl; compartment 2 holds NaCl only. At Donnan equilibrium:",
@@ -11690,7 +12166,14 @@ SINA.lectures["physics1-diffusion"] = {
     "donnan-distribution",
     "donnan-distribution"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-diffusion/15.jpg",
+     "lec": "Membranes and simple elementary phenomena",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "The diffusible ions in a Donnan equilibrium contribute a Donnan pressure that is:",
@@ -11719,7 +12202,14 @@ SINA.lectures["physics1-diffusion"] = {
     "donnan-pressure",
     "donnan-pressure"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-diffusion/20.jpg",
+     "lec": "Membranes and simple elementary phenomena",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "NaCl solutions at C1 > C2 are separated by a membrane, and Cl⁻ is more mobile than Na⁺. Early on, which compartment becomes positive?",
@@ -11748,7 +12238,14 @@ SINA.lectures["physics1-diffusion"] = {
     null,
     "diffusion-potential"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-diffusion/25.jpg",
+     "lec": "Membranes and simple elementary phenomena",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "In a diffusion potential across NaCl solutions with a faster anion, the electric potential that appears:",
@@ -11777,7 +12274,14 @@ SINA.lectures["physics1-diffusion"] = {
     "diffusion-potential",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-diffusion/26.jpg",
+     "lec": "Membranes and simple elementary phenomena",
+     "n": 26
+    }
+   ]
   },
   {
    "q": "In the Goldman relation, the concentration of each permeant cation is weighted by its:",
@@ -11806,7 +12310,14 @@ SINA.lectures["physics1-diffusion"] = {
     "goldman-formula",
     "goldman-formula"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-diffusion/27.jpg",
+     "lec": "Membranes and simple elementary phenomena",
+     "n": 27
+    }
+   ]
   },
   {
    "q": "Two solutions each contain K⁺ and Na⁺ with uK > uNa. After a long time the diffusion potential between them is:",
@@ -11835,7 +12346,14 @@ SINA.lectures["physics1-diffusion"] = {
     "nernst-vs-diffusion",
     "diffusion-potential"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-diffusion/29.jpg",
+     "lec": "Membranes and simple elementary phenomena",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "In a model cell membrane permeable only to K+, the inside holds 140 mmol/L. As in a patient with kidney failure, the outside rises from 4 to 8 mmol/L. At 37 °C, RT/F is 26.7 mV. What happens to the equilibrium potential?",
@@ -11889,7 +12407,14 @@ SINA.lectures["physics1-diffusion"] = {
       "level": "understanding"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physics1-diffusion/15.jpg",
+     "lec": "Membranes and simple elementary phenomena",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "To model plasma, a sac holding sodium proteinate and NaCl is placed in a large NaCl bath. The membrane stops only the protein. At equilibrium the bath has Na+ and Cl- at 144 mmol/L each, and Na+ inside is 180 mmol/L. Which statements are correct?",
@@ -11951,7 +12476,14 @@ SINA.lectures["physics1-diffusion"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physics1-diffusion/20.jpg",
+     "lec": "Membranes and simple elementary phenomena",
+     "n": 20
+    }
+   ]
   }
  ],
  "highYield": [
@@ -12511,7 +13043,14 @@ SINA.lectures["physics1-osmosis"] = {
     "osmosis-direction",
     "osmosis-direction"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-osmosis/05.jpg",
+     "lec": "Osmotic phenomena and oncotic pressure",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Osmotic pressure is best defined as the:",
@@ -12703,7 +13242,14 @@ SINA.lectures["physics1-osmosis"] = {
     null,
     "oncotic-determinants"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-osmosis/13.jpg",
+     "lec": "Osmotic phenomena and oncotic pressure",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "At the same macromolecule concentration, which is the correct order of osmotic pressure from lowest to highest?",
@@ -12833,7 +13379,14 @@ SINA.lectures["physics1-osmosis"] = {
     "osmotic-work-calculation",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-osmosis/20.jpg",
+     "lec": "Osmotic phenomena and oncotic pressure",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "In ΔE = nRT·ln(C2/C1), the transfer goes from C1 to C2 with C2 < C1. This is:",
@@ -12862,7 +13415,14 @@ SINA.lectures["physics1-osmosis"] = {
     "osmotic-work-sign",
     "osmotic-work-sign"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-osmosis/18.jpg",
+     "lec": "Osmotic phenomena and oncotic pressure",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Red blood cells are placed in a solution of osmolarity 400 mmol/L. They:",
@@ -12924,7 +13484,14 @@ SINA.lectures["physics1-osmosis"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-osmosis/22.jpg",
+     "lec": "Osmotic phenomena and oncotic pressure",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "In a solution of osmolarity 150 mmol/L, below the 160 mmol/L threshold, red blood cells:",
@@ -12953,7 +13520,14 @@ SINA.lectures["physics1-osmosis"] = {
     "tonicity-direction",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-osmosis/22.jpg",
+     "lec": "Osmotic phenomena and oncotic pressure",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "In the capillary, ΔPa = 40 mmHg, πc = 28 mmHg and πi = 3 mmHg. The net force on water at the arterial end is:",
@@ -12982,7 +13556,14 @@ SINA.lectures["physics1-osmosis"] = {
     null,
     "starling-calculation"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-osmosis/16.jpg",
+     "lec": "Osmotic phenomena and oncotic pressure",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "At the venous end, with ΔPv = 10 mmHg and Δπ = 25 mmHg, water and waste:",
@@ -13011,7 +13592,14 @@ SINA.lectures["physics1-osmosis"] = {
     "starling-calculation",
     "starling-calculation"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-osmosis/27.jpg",
+     "lec": "Osmotic phenomena and oncotic pressure",
+     "n": 27
+    }
+   ]
   },
   {
    "q": "In hypoproteinaemia the capillary oncotic pressure falls to 20 mmHg, with ΔPa = 40 and πi = 3 mmHg. The arterial net force outward becomes:",
@@ -13040,7 +13628,14 @@ SINA.lectures["physics1-osmosis"] = {
     "starling-calculation",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-osmosis/16.jpg",
+     "lec": "Osmotic phenomena and oncotic pressure",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "When more fluid leaves the capillaries than returns, water accumulates in the:",
@@ -13069,7 +13664,14 @@ SINA.lectures["physics1-osmosis"] = {
     "edema-mechanism",
     "edema-mechanism"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-osmosis/30.jpg",
+     "lec": "Osmotic phenomena and oncotic pressure",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "A skin fold that stays raised after pinching the skin suggests:",
@@ -13152,7 +13754,14 @@ SINA.lectures["physics1-osmosis"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physics1-osmosis/22.jpg",
+     "lec": "Osmotic phenomena and oncotic pressure",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "A malnourished child has swollen legs. Capillary oncotic pressure is 18 mmHg and interstitial oncotic pressure 3 mmHg. The hydrostatic differences are unchanged: 40 mmHg at the arterial end and 10 mmHg at the venous end. Which statements are correct?",
@@ -13778,7 +14387,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     "oncotic-determinants",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/07.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "In some pathological situations, plasma oncotic pressure can be raised by an intravenous injection of:",
@@ -13807,7 +14423,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     "oncotic-raising",
     "oncotic-raising"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/07.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Between meals, the intestinal lumen has P1 = 2 and π1 = 0, and the capillary has P2 = 20 and π2 = 28 mmHg. Φ1→2 divided by K·S is:",
@@ -13908,7 +14531,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     "threshold-calculation",
     "threshold-calculation"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/11.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "In intestinal congestion, diarrhoea can occur because:",
@@ -13973,7 +14603,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     "starling-calculation",
     "edema-calculation"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/15.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Which statements about water exchange across the capillary wall are correct? Choose all that apply.",
@@ -14079,7 +14716,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/15.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Why can a more permeable capillary wall promote oedema?",
@@ -14108,7 +14752,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     "edema-causes",
     "edema-causes"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/16.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "In the renal capillary, P1 = 65 and π1 = 28 mmHg, and in the glomerular urine P2 = 10 and π2 = 0 mmHg. Pf = P1 − P2 − π1 + π2 is:",
@@ -14137,7 +14788,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     "starling-calculation",
     "starling-calculation"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/17.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "With P2 = 10, π1 = 28 and π2 = 0 mmHg, glomerular filtration stops if the capillary pressure P1 falls below:",
@@ -14166,7 +14824,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     "threshold-calculation",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/19.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Normal glomerular filtration produces about how much initial filtrate per day?",
@@ -14195,7 +14860,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     null,
     "renal-values"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/17.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "Which statements about the kidney are correct? Choose all that apply.",
@@ -14269,7 +14941,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/20.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "The dialysis bath contains Na⁺ and K⁺ in order to:",
@@ -14298,7 +14977,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     "dialysis-bath",
     "dialysis-bath"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/20.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Which body structure behaves as a semipermeable barrier rather than as a dialysis one?",
@@ -14327,7 +15013,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
     "membrane-types",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/05.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "A stone blocks the urine outflow and the pressure in the glomerular urine rises from 10 to 40 mmHg. Capillary pressure stays 65 mmHg, plasma oncotic pressure 28 mmHg, and the filtrate has no protein. What happens to filtration?",
@@ -14443,7 +15136,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/09.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "A dialysis bath is wrongly prepared: it contains sodium at the plasma level but no potassium, and some urea has been added at the patient's plasma level. Which consequences are expected?",
@@ -14504,7 +15204,14 @@ SINA.lectures["physics1-fluid-transfers"] = {
       "level": "understanding"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physics1-fluid-transfers/20.jpg",
+     "lec": "Fluid transfers in the organism",
+     "n": 20
+    }
+   ]
   }
  ],
  "highYield": [
@@ -15052,6 +15759,13 @@ SINA.lectures["physics1-circulation"] = {
     "pressure-direction",
     "pressure-direction",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-circulation/11.jpg",
+     "lec": "Biophysics of the blood circulation",
+     "n": 11
+    }
    ]
   },
   {
@@ -15080,6 +15794,13 @@ SINA.lectures["physics1-circulation"] = {
     "elasticity-effect",
     null,
     "elasticity-effect"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-circulation/11.jpg",
+     "lec": "Biophysics of the blood circulation",
+     "n": 11
+    }
    ]
   },
   {
@@ -15440,6 +16161,13 @@ SINA.lectures["physics1-circulation"] = {
     null,
     "venous-obstruction",
     "venous-obstruction"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-circulation/21.jpg",
+     "lec": "Biophysics of the blood circulation",
+     "n": 21
+    }
    ]
   },
   {
@@ -15468,6 +16196,13 @@ SINA.lectures["physics1-circulation"] = {
     "bp-values",
     "bp-values",
     "bp-values"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-circulation/19.jpg",
+     "lec": "Biophysics of the blood circulation",
+     "n": 19
+    }
    ]
   },
   {
@@ -15496,6 +16231,13 @@ SINA.lectures["physics1-circulation"] = {
     "unit-conversion",
     null,
     "unit-conversion"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-circulation/23.jpg",
+     "lec": "Biophysics of the blood circulation",
+     "n": 23
+    }
    ]
   },
   {
@@ -15524,6 +16266,13 @@ SINA.lectures["physics1-circulation"] = {
     "work-side",
     "work-side",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-circulation/23.jpg",
+     "lec": "Biophysics of the blood circulation",
+     "n": 23
+    }
    ]
   },
   {
@@ -15612,6 +16361,13 @@ SINA.lectures["physics1-circulation"] = {
     null,
     "pv-phase",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-circulation/25.jpg",
+     "lec": "Biophysics of the blood circulation",
+     "n": 25
+    }
    ]
   },
   {
@@ -15640,6 +16396,13 @@ SINA.lectures["physics1-circulation"] = {
     "formula-sum",
     "unit-conversion",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-circulation/28.jpg",
+     "lec": "Biophysics of the blood circulation",
+     "n": 28
+    }
    ]
   },
   {
@@ -15668,6 +16431,13 @@ SINA.lectures["physics1-circulation"] = {
     "ef-formula",
     null,
     "ef-formula"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-circulation/29.jpg",
+     "lec": "Biophysics of the blood circulation",
+     "n": 29
+    }
    ]
   },
   {
@@ -15696,6 +16466,13 @@ SINA.lectures["physics1-circulation"] = {
     "lvef-range",
     "lvef-range",
     "lvef-range"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-circulation/29.jpg",
+     "lec": "Biophysics of the blood circulation",
+     "n": 29
+    }
    ]
   },
   {
@@ -15728,6 +16505,13 @@ SINA.lectures["physics1-circulation"] = {
     "starling-relation",
     null,
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-circulation/31.jpg",
+     "lec": "Biophysics of the blood circulation",
+     "n": 31
+    }
    ]
   },
   {
@@ -15756,6 +16540,13 @@ SINA.lectures["physics1-circulation"] = {
     null,
     "aortic-insufficiency",
     "aortic-insufficiency"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-circulation/32.jpg",
+     "lec": "Biophysics of the blood circulation",
+     "n": 32
+    }
    ]
   },
   {
@@ -15784,6 +16575,13 @@ SINA.lectures["physics1-circulation"] = {
     "laplace-heart",
     "laplace-heart",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-circulation/34.jpg",
+     "lec": "Biophysics of the blood circulation",
+     "n": 34
+    }
    ]
   },
   {
@@ -15812,6 +16610,13 @@ SINA.lectures["physics1-circulation"] = {
     "pascal-sign",
     "pascal-sign",
     "pascal-sign"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-circulation/35.jpg",
+     "lec": "Biophysics of the blood circulation",
+     "n": 35
+    }
    ]
   },
   {
@@ -15840,6 +16645,13 @@ SINA.lectures["physics1-circulation"] = {
     "pascal-sign",
     null,
     "pascal-calc"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-circulation/35.jpg",
+     "lec": "Biophysics of the blood circulation",
+     "n": 35
+    }
    ]
   },
   {
@@ -15872,6 +16684,13 @@ SINA.lectures["physics1-circulation"] = {
     null,
     null,
     "bp-measurement"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-circulation/37.jpg",
+     "lec": "Biophysics of the blood circulation",
+     "n": 37
+    }
    ]
   },
   {
@@ -16110,7 +16929,14 @@ SINA.lectures["physics1-circulation"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physics1-circulation/29.jpg",
+     "lec": "Biophysics of the blood circulation",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "A cuff reads 160/100 mmHg on a man whose arm hangs so that the cuff is 0.4 m below his heart. Take blood density 1060 kg/m3, g = 9.8 m/s2 and 1 mmHg = 133 Pa. What should you conclude?",
@@ -16527,6 +17353,13 @@ SINA.lectures["physics1-respiration"] = {
     "process-list",
     "process-list",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-respiration/04.jpg",
+     "lec": "Biophysics of respiration and gas transport",
+     "n": 4
+    }
    ]
   },
   {
@@ -16664,6 +17497,13 @@ SINA.lectures["physics1-respiration"] = {
     "gas-state",
     null,
     "gas-state"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-respiration/08.jpg",
+     "lec": "Biophysics of respiration and gas transport",
+     "n": 8
+    }
    ]
   },
   {
@@ -16921,6 +17761,13 @@ SINA.lectures["physics1-respiration"] = {
     "pressure-direction",
     "pressure-direction",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-respiration/12.jpg",
+     "lec": "Biophysics of respiration and gas transport",
+     "n": 12
+    }
    ]
   },
   {
@@ -16953,6 +17800,13 @@ SINA.lectures["physics1-respiration"] = {
     "lung-curve",
     null,
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-respiration/14.jpg",
+     "lec": "Biophysics of respiration and gas transport",
+     "n": 14
+    }
    ]
   },
   {
@@ -16981,6 +17835,13 @@ SINA.lectures["physics1-respiration"] = {
     null,
     "compliance-formula",
     "compliance-formula"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-respiration/15.jpg",
+     "lec": "Biophysics of respiration and gas transport",
+     "n": 15
+    }
    ]
   },
   {
@@ -17158,6 +18019,13 @@ SINA.lectures["physics1-respiration"] = {
     null,
     "dissolved-role",
     "dissolved-role"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-respiration/19.jpg",
+     "lec": "Biophysics of respiration and gas transport",
+     "n": 19
+    }
    ]
   },
   {
@@ -17186,6 +18054,13 @@ SINA.lectures["physics1-respiration"] = {
     "henry-law",
     "henry-law",
     "henry-law"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-respiration/20.jpg",
+     "lec": "Biophysics of respiration and gas transport",
+     "n": 20
+    }
    ]
   },
   {
@@ -17214,6 +18089,13 @@ SINA.lectures["physics1-respiration"] = {
     "pressure-values",
     null,
     "pressure-values"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-respiration/21.jpg",
+     "lec": "Biophysics of respiration and gas transport",
+     "n": 21
+    }
    ]
   },
   {
@@ -17242,6 +18124,13 @@ SINA.lectures["physics1-respiration"] = {
     "hb-structure",
     "hb-structure",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-respiration/22.jpg",
+     "lec": "Biophysics of respiration and gas transport",
+     "n": 22
+    }
    ]
   },
   {
@@ -17340,6 +18229,13 @@ SINA.lectures["physics1-respiration"] = {
     "odc-cooperativity",
     "odc-cooperativity",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-respiration/26.jpg",
+     "lec": "Biophysics of respiration and gas transport",
+     "n": 26
+    }
    ]
   },
   {
@@ -17400,6 +18296,13 @@ SINA.lectures["physics1-respiration"] = {
     "p50-factors",
     null,
     "p50-factors"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-respiration/30.jpg",
+     "lec": "Biophysics of respiration and gas transport",
+     "n": 30
+    }
    ]
   },
   {
@@ -17428,6 +18331,13 @@ SINA.lectures["physics1-respiration"] = {
     "co-poisoning",
     "co-methb",
     "co-poisoning"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-respiration/29.jpg",
+     "lec": "Biophysics of respiration and gas transport",
+     "n": 29
+    }
    ]
   },
   {
@@ -17456,6 +18366,13 @@ SINA.lectures["physics1-respiration"] = {
     null,
     "co2-forms",
     "co2-forms"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-respiration/31.jpg",
+     "lec": "Biophysics of respiration and gas transport",
+     "n": 31
+    }
    ]
   },
   {
@@ -17484,6 +18401,13 @@ SINA.lectures["physics1-respiration"] = {
     "enzyme-confusion",
     "enzyme-confusion",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-respiration/32.jpg",
+     "lec": "Biophysics of respiration and gas transport",
+     "n": 32
+    }
    ]
   },
   {
@@ -17512,6 +18436,13 @@ SINA.lectures["physics1-respiration"] = {
     "hamburger",
     "hamburger",
     "hamburger"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-respiration/32.jpg",
+     "lec": "Biophysics of respiration and gas transport",
+     "n": 32
+    }
    ]
   },
   {
@@ -17540,6 +18471,13 @@ SINA.lectures["physics1-respiration"] = {
     "carbamino",
     null,
     "carbamino"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-respiration/33.jpg",
+     "lec": "Biophysics of respiration and gas transport",
+     "n": 33
+    }
    ]
   },
   {
@@ -17568,6 +18506,13 @@ SINA.lectures["physics1-respiration"] = {
     null,
     "lung-co2",
     "lung-co2"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-respiration/32.jpg",
+     "lec": "Biophysics of respiration and gas transport",
+     "n": 32
+    }
    ]
   },
   {
@@ -17596,6 +18541,13 @@ SINA.lectures["physics1-respiration"] = {
     "ventilation-disorder",
     "ventilation-disorder",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-respiration/35.jpg",
+     "lec": "Biophysics of respiration and gas transport",
+     "n": 35
+    }
    ]
   },
   {
@@ -17841,7 +18793,14 @@ SINA.lectures["physics1-respiration"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physics1-respiration/25.jpg",
+     "lec": "Biophysics of respiration and gas transport",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "A premature newborn on a ventilator receives 10 mL per breath for a pressure change of 20 cmH2O. After surfactant is given into the airways, the same 10 mL needs only 10 cmH2O. What has happened?",
@@ -17895,7 +18854,14 @@ SINA.lectures["physics1-respiration"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physics1-respiration/16.jpg",
+     "lec": "Biophysics of respiration and gas transport",
+     "n": 16
+    }
+   ]
   }
  ],
  "highYield": [
@@ -18306,6 +19272,13 @@ SINA.lectures["physics1-acid-base"] = {
     "ph-definition",
     "ph-definition",
     "ph-definition"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-acid-base/04.jpg",
+     "lec": "Acid-base balance",
+     "n": 4
+    }
    ]
   },
   {
@@ -18362,6 +19335,13 @@ SINA.lectures["physics1-acid-base"] = {
     "ph-neutral",
     null,
     "ph-neutral"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-acid-base/05.jpg",
+     "lec": "Acid-base balance",
+     "n": 5
+    }
    ]
   },
   {
@@ -18429,6 +19409,13 @@ SINA.lectures["physics1-acid-base"] = {
     null,
     null,
     "h-sources"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-acid-base/17.jpg",
+     "lec": "Acid-base balance",
+     "n": 17
+    }
    ]
   },
   {
@@ -18492,6 +19479,13 @@ SINA.lectures["physics1-acid-base"] = {
     "buffer-definition",
     "buffer-definition",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-acid-base/09.jpg",
+     "lec": "Acid-base balance",
+     "n": 9
+    }
    ]
   },
   {
@@ -18942,6 +19936,13 @@ SINA.lectures["physics1-acid-base"] = {
     "renal-role",
     null,
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-acid-base/19.jpg",
+     "lec": "Acid-base balance",
+     "n": 19
+    }
    ]
   },
   {
@@ -19005,6 +20006,13 @@ SINA.lectures["physics1-acid-base"] = {
     "volatile-fixed",
     "volatile-fixed",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-acid-base/23.jpg",
+     "lec": "Acid-base balance",
+     "n": 23
+    }
    ]
   },
   {
@@ -19033,6 +20041,13 @@ SINA.lectures["physics1-acid-base"] = {
     null,
     "pure-mixed",
     "compensation-correction"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-acid-base/24.jpg",
+     "lec": "Acid-base balance",
+     "n": 24
+    }
    ]
   },
   {
@@ -19343,6 +20358,13 @@ SINA.lectures["physics1-acid-base"] = {
     "davenport",
     null,
     "davenport"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-acid-base/27.jpg",
+     "lec": "Acid-base balance",
+     "n": 27
+    }
    ]
   },
   {
@@ -19371,6 +20393,13 @@ SINA.lectures["physics1-acid-base"] = {
     null,
     "davenport-zones",
     "davenport-zones"
+   ],
+   "slides": [
+    {
+     "src": "files/slides/physics1-acid-base/31.jpg",
+     "lec": "Acid-base balance",
+     "n": 31
+    }
    ]
   },
   {
@@ -19563,7 +20592,14 @@ SINA.lectures["physics1-acid-base"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physics1-acid-base/32.jpg",
+     "lec": "Acid-base balance",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "A patient with profuse diarrhoea is then heavily sedated and breathes slowly. Results: pH 7.12, HCO3- 16 mmol/L, PCO2 51 mmHg. Which statements are correct?",
@@ -19687,7 +20723,14 @@ SINA.lectures["physics1-acid-base"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/physics1-acid-base/19.jpg",
+     "lec": "Acid-base balance",
+     "n": 19
+    }
+   ]
   }
  ],
  "highYield": [

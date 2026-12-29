@@ -1365,7 +1365,14 @@ SINA.lectures["anat1-upper-skeleton"] = {
     3,
     4
    ],
-   "multi": true
+   "multi": true,
+   "slides": [
+    {
+     "src": "files/slides/anat1-upper-skeleton/04.jpg",
+     "lec": "The skeleton of the upper limb",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "The suprascapular nerve reaches the supraspinous fossa through the:",
@@ -1393,7 +1400,14 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "answer": 0
+   "answer": 0,
+   "slides": [
+    {
+     "src": "files/slides/anat1-upper-skeleton/03.jpg",
+     "lec": "The skeleton of the upper limb",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Which structures insert on the ulna?",
@@ -1621,7 +1635,14 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "answer": 3
+   "answer": 3,
+   "slides": [
+    {
+     "src": "files/slides/anat1-upper-skeleton/04.jpg",
+     "lec": "The skeleton of the upper limb",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Which muscles insert on the posterior border of the clavicle?",
@@ -1656,7 +1677,14 @@ SINA.lectures["anat1-upper-skeleton"] = {
     1,
     2
    ],
-   "multi": true
+   "multi": true,
+   "slides": [
+    {
+     "src": "files/slides/anat1-upper-skeleton/02.jpg",
+     "lec": "The skeleton of the upper limb",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "The inferomedial angle of the scapula gives attachment to the:",
@@ -1793,7 +1821,14 @@ SINA.lectures["anat1-upper-skeleton"] = {
     0,
     1
    ],
-   "multi": true
+   "multi": true,
+   "slides": [
+    {
+     "src": "files/slides/anat1-upper-skeleton/05.jpg",
+     "lec": "The skeleton of the upper limb",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "A 22-year-old rugby player falls onto the point of his shoulder. The X-ray shows the coracoid process broken off near its base and pulled downward. Which muscle attachments have been torn away with the fragment? (choose all)",
@@ -1855,7 +1890,14 @@ SINA.lectures["anat1-upper-skeleton"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-upper-skeleton/03.jpg",
+     "lec": "The skeleton of the upper limb",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "A 63-year-old woman slips and lands on her outstretched hand. The X-ray shows a fracture line that runs into the inferior articular surface of the radius. Which carpal bones articulate directly with that surface, so their joint may be damaged?",
@@ -1912,7 +1954,14 @@ SINA.lectures["anat1-upper-skeleton"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-upper-skeleton/07.jpg",
+     "lec": "The skeleton of the upper limb",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "A 19-year-old cyclist falls and breaks his right clavicle at the junction of its middle and lateral thirds. Which attachments stay on the lateral fragment? (choose all)",
@@ -4293,7 +4342,14 @@ SINA.lectures["anat1-scapular"] = {
     null,
     "spine-direction"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-scapular/01.jpg",
+     "lec": "The scapular region and deltoid",
+     "n": 1
+    }
+   ]
   },
   {
    "q": "The superficial muscular layer of the scapular region is formed by:",
@@ -5687,7 +5743,14 @@ SINA.lectures["anat1-arm"] = {
     "arm-vs-forearm-partition",
     "aponeurosis-vs-septum"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-arm/01.jpg",
+     "lec": "The arm: compartments and brachial canal",
+     "n": 1
+    }
+   ]
   },
   {
    "q": "The anterior compartment of the arm contains:",
@@ -5724,7 +5787,14 @@ SINA.lectures["anat1-arm"] = {
     "brachioradialis-as-arm-muscle",
     "anconeus-as-arm-muscle"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-arm/01.jpg",
+     "lec": "The arm: compartments and brachial canal",
+     "n": 1
+    }
+   ]
   },
   {
    "q": "Brachialis, the deep muscle of the anterior compartment, inserts on the:",
@@ -5904,7 +5974,13 @@ SINA.lectures["anat1-arm"] = {
     "brachialis-vs-forearm-flexors",
     "brachialis-vs-triceps-long-head"
    ],
-   "slides": [],
+   "slides": [
+    {
+     "src": "files/slides/anat1-arm/01.jpg",
+     "lec": "The arm: compartments and brachial canal",
+     "n": 1
+    }
+   ],
    "followUps": {},
    "answer": 0
   },
@@ -6442,7 +6518,14 @@ SINA.lectures["anat1-arm"] = {
    ],
    "level": "application",
    "sec": "s1",
-   "answer": 2
+   "answer": 2,
+   "slides": [
+    {
+     "src": "files/slides/anat1-arm/03.jpg",
+     "lec": "The arm: compartments and brachial canal",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "A 26-year-old man is stabbed on the medial side of his arm, in its upper third. The blade passes in front of the medial intermuscular septum without reaching the bone. Which structures lie in this space and are at risk? (choose all)",
@@ -8048,7 +8131,14 @@ SINA.lectures["anat1-cubital-fold"] = {
     "Elbow trauma check"
    ],
    "level": "application",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/anat1-cubital-fold/02.jpg",
+     "lec": "The cubital fold (antecubital fossa)",
+     "n": 2
+    }
+   ]
   }
  ],
  "cards": [
@@ -9059,7 +9149,14 @@ SINA.lectures["anat1-forearm"] = {
     "radial-sensory-side",
     "radial-sensory-level"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-forearm/pg10.jpg",
+     "lec": "Topographic anatomy of the forearm",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "A knife wound cuts the posterior motor branch of the radial nerve just after it has left supinator. Which function is lost?",
@@ -9294,7 +9391,14 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "answer": 0
+   "answer": 0,
+   "slides": [
+    {
+     "src": "files/slides/anat1-forearm/02.jpg",
+     "lec": "Topographic anatomy of the forearm",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "The flexor pollicis longus:",
@@ -9499,7 +9603,14 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "answer": 0
+   "answer": 0,
+   "slides": [
+    {
+     "src": "files/slides/anat1-forearm/02.jpg",
+     "lec": "Topographic anatomy of the forearm",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "Flexor carpi radialis inserts on the:",
@@ -9527,7 +9638,14 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "answer": 3
+   "answer": 3,
+   "slides": [
+    {
+     "src": "files/slides/anat1-forearm/02.jpg",
+     "lec": "Topographic anatomy of the forearm",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "The flexor digitorum superficialis flexes the:",
@@ -9555,7 +9673,14 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "level": "understanding",
    "sec": "s1",
-   "answer": 3
+   "answer": 3,
+   "slides": [
+    {
+     "src": "files/slides/anat1-forearm/03.jpg",
+     "lec": "Topographic anatomy of the forearm",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "The flexor digitorum profundus arises from the:",
@@ -9626,7 +9751,14 @@ SINA.lectures["anat1-forearm"] = {
     3,
     4
    ],
-   "multi": true
+   "multi": true,
+   "slides": [
+    {
+     "src": "files/slides/anat1-forearm/pg07.jpg",
+     "lec": "Topographic anatomy of the forearm",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "The radial nerve passes to the front of the limb, toward the lateral bicipital groove, about:",
@@ -9750,7 +9882,14 @@ SINA.lectures["anat1-forearm"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-forearm/04.jpg",
+     "lec": "Topographic anatomy of the forearm",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "A 40-year-old woman has a lesion of the posterior branch of the radial nerve at the point where it pierces supinator. She cannot extend her fingers, but she can still extend her wrist, which drifts toward the thumb side as she does so. Which muscles still extend her wrist? (choose all)",
@@ -9811,7 +9950,14 @@ SINA.lectures["anat1-forearm"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-forearm/07.jpg",
+     "lec": "Topographic anatomy of the forearm",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "A 45-year-old woman wore tight handcuffs for several hours. She now has numbness over the lateral part of the back of her hand and the back of the first web space. Grip, wrist extension, finger extension and thumb movements are all normal. Which nerve was compressed?",
@@ -10302,7 +10448,14 @@ SINA.lectures["anat1-hand-muscles"] = {
     null,
     "palmaris-brevis-thenar"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-hand-muscles/01.jpg",
+     "lec": "Muscular compartments of the hand",
+     "n": 1
+    }
+   ]
   },
   {
    "q": "Which muscle is the deepest of the thenar group?",
@@ -10331,7 +10484,14 @@ SINA.lectures["anat1-hand-muscles"] = {
     null,
     "thenar-order"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-hand-muscles/01.jpg",
+     "lec": "Muscular compartments of the hand",
+     "n": 1
+    }
+   ]
   },
   {
    "q": "The thenar branch of the median nerve supplies:",
@@ -10368,7 +10528,14 @@ SINA.lectures["anat1-hand-muscles"] = {
     "fpb-deep-head-median",
     "adductor-pollicis-median"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-hand-muscles/01.jpg",
+     "lec": "Muscular compartments of the hand",
+     "n": 1
+    }
+   ]
   },
   {
    "q": "The muscles of the hypothenar compartment are supplied by the:",
@@ -10548,7 +10715,14 @@ SINA.lectures["anat1-hand-muscles"] = {
     "adductor-pollicis-median",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-hand-muscles/01.jpg",
+     "lec": "Muscular compartments of the hand",
+     "n": 1
+    }
+   ]
   },
   {
    "q": "After a complete cut of the ulnar nerve at the wrist, which muscle still works?",
@@ -10762,7 +10936,14 @@ SINA.lectures["anat1-hand-muscles"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "answer": 2
+   "answer": 2,
+   "slides": [
+    {
+     "src": "files/slides/anat1-hand-muscles/01.jpg",
+     "lec": "Muscular compartments of the hand",
+     "n": 1
+    }
+   ]
   },
   {
    "q": "The hypothenar compartment contains:",
@@ -10797,7 +10978,14 @@ SINA.lectures["anat1-hand-muscles"] = {
     0,
     4
    ],
-   "multi": true
+   "multi": true,
+   "slides": [
+    {
+     "src": "files/slides/anat1-hand-muscles/02.jpg",
+     "lec": "Muscular compartments of the hand",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "A complete cut of the median nerve at the wrist paralyses:",
@@ -10832,7 +11020,14 @@ SINA.lectures["anat1-hand-muscles"] = {
     1,
     2
    ],
-   "multi": true
+   "multi": true,
+   "slides": [
+    {
+     "src": "files/slides/anat1-hand-muscles/01.jpg",
+     "lec": "Muscular compartments of the hand",
+     "n": 1
+    }
+   ]
   },
   {
    "q": "The lumbrical muscles of the hand arise from the:",
@@ -10888,7 +11083,14 @@ SINA.lectures["anat1-hand-muscles"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "answer": 1
+   "answer": 1,
+   "slides": [
+    {
+     "src": "files/slides/anat1-hand-muscles/02.jpg",
+     "lec": "Muscular compartments of the hand",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "Superficial to deep, the deepest muscle of the hypothenar compartment is the:",
@@ -10916,7 +11118,14 @@ SINA.lectures["anat1-hand-muscles"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "answer": 2
+   "answer": 2,
+   "slides": [
+    {
+     "src": "files/slides/anat1-hand-muscles/02.jpg",
+     "lec": "Muscular compartments of the hand",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "The deep head of flexor pollicis brevis is supplied by the:",
@@ -10944,7 +11153,14 @@ SINA.lectures["anat1-hand-muscles"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "answer": 3
+   "answer": 3,
+   "slides": [
+    {
+     "src": "files/slides/anat1-hand-muscles/01.jpg",
+     "lec": "Muscular compartments of the hand",
+     "n": 1
+    }
+   ]
   },
   {
    "q": "A 29-year-old carpenter cuts deeply into the thenar eminence. Weeks later the eminence is flattened and he cannot bring the pulp of his thumb across the palm to meet the little finger. Yet he still presses his thumb firmly against the side of his index. Which nerve was cut?",
@@ -11002,7 +11218,14 @@ SINA.lectures["anat1-hand-muscles"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-hand-muscles/01.jpg",
+     "lec": "Muscular compartments of the hand",
+     "n": 1
+    }
+   ]
   },
   {
    "q": "A 19-year-old crushes his right hand in a machine. On testing, a card held between his straightened index and middle fingers is pulled out with almost no resistance, yet he spreads his fingers apart strongly. Which muscles are weak?",
@@ -11059,7 +11282,14 @@ SINA.lectures["anat1-hand-muscles"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-hand-muscles/02.jpg",
+     "lec": "Muscular compartments of the hand",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "A 33-year-old woman cuts the front of her wrist on broken glass. Only the ulnar nerve is divided; the median nerve is intact. Which thumb muscles keep their full nerve supply? (choose all)",
@@ -11121,7 +11351,14 @@ SINA.lectures["anat1-hand-muscles"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-hand-muscles/01.jpg",
+     "lec": "Muscular compartments of the hand",
+     "n": 1
+    }
+   ]
   }
  ],
  "cards": [
@@ -11520,7 +11757,14 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
     "interossei-retinaculum",
     "interossei-origin-insertion-swapped"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-hand-vessels-nerves/04.jpg",
+     "lec": "Vascularisation and innervation of the hand",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "The radial artery at the wrist and hand:",
@@ -12241,7 +12485,14 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
     1,
     2
    ],
-   "multi": true
+   "multi": true,
+   "slides": [
+    {
+     "src": "files/slides/anat1-hand-vessels-nerves/02.jpg",
+     "lec": "Vascularisation and innervation of the hand",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "The ulnopalmar artery passes through:",
@@ -12269,7 +12520,14 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "answer": 2
+   "answer": 2,
+   "slides": [
+    {
+     "src": "files/slides/anat1-hand-vessels-nerves/01.jpg",
+     "lec": "Vascularisation and innervation of the hand",
+     "n": 1
+    }
+   ]
   },
   {
    "q": "A lesion of the deep branch of the ulnar nerve at the wrist paralyses:",
@@ -12305,7 +12563,14 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
     3,
     4
    ],
-   "multi": true
+   "multi": true,
+   "slides": [
+    {
+     "src": "files/slides/anat1-hand-vessels-nerves/04.jpg",
+     "lec": "Vascularisation and innervation of the hand",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "The floor of the anatomical snuffbox is formed by the:",
@@ -12333,7 +12598,14 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
     "anatomical snuffbox - floor"
    ],
    "level": "recall",
-   "sec": "s1"
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/anat1-hand-vessels-nerves/01.jpg",
+     "lec": "Vascularisation and innervation of the hand",
+     "n": 1
+    }
+   ]
   },
   {
    "q": "A 52-year-old woman wakes at night with tingling in her right hand. Compression of the median nerve in the carpal tunnel is suspected. Which finding would argue against that site?",
@@ -12390,7 +12662,14 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-hand-vessels-nerves/04.jpg",
+     "lec": "Vascularisation and innervation of the hand",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "A 24-year-old man slashes the medial side of his wrist and the ulnar artery is tied off. His fingers stay pink and warm. Which explains the preserved supply to the palm?",
@@ -13064,7 +13343,14 @@ SINA.lectures["anat1-thorax-overview"] = {
     null,
     "midaxillary-vs-midclavicular"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/08.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Which pairs of vertebral level and landmark are correct?",
@@ -13305,7 +13591,14 @@ SINA.lectures["anat1-thorax-overview"] = {
     null,
     "diaphragm-attachment-levels"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/21.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "Skeletal elements of the inferior thoracic aperture include:",
@@ -13343,7 +13636,14 @@ SINA.lectures["anat1-thorax-overview"] = {
     null,
     "inferior-aperture-vertebra"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/19.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "The superior thoracic aperture is formed by:",
@@ -13699,7 +13999,14 @@ SINA.lectures["anat1-thorax-overview"] = {
     null,
     "rigid-thoracic-cage"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/50.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 50
+    }
+   ]
   },
   {
    "q": "The mediastinum extends:",
@@ -13728,7 +14035,14 @@ SINA.lectures["anat1-thorax-overview"] = {
     "mediastinum-vs-anterior",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/24.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "On a CT scan, a mass lies below the sternal angle, between the back of the pericardium and the thoracic vertebrae. It is in the:",
@@ -13924,7 +14238,14 @@ SINA.lectures["anat1-thorax-overview"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/27.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 27
+    }
+   ]
   },
   {
    "q": "Pleural recesses:",
@@ -14032,7 +14353,14 @@ SINA.lectures["anat1-thorax-overview"] = {
     "fixed-wall-swapped",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/50.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 50
+    }
+   ]
   },
   {
    "q": "Contraction of the diaphragm enlarges the thorax mainly by:",
@@ -14061,7 +14389,14 @@ SINA.lectures["anat1-thorax-overview"] = {
     "diaphragm-vs-rib-movement",
     "diaphragm-rises-on-contraction"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/44.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 44
+    }
+   ]
   },
   {
    "q": "Which structures pass completely through the mediastinum between the neck and the abdomen?",
@@ -14098,7 +14433,14 @@ SINA.lectures["anat1-thorax-overview"] = {
     "svc-through-thorax",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/52.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 52
+    }
+   ]
   },
   {
    "q": "The superior poles of the kidneys:",
@@ -14136,7 +14478,13 @@ SINA.lectures["anat1-thorax-overview"] = {
     "kidney-rib-sides-swapped"
    ],
    "followUps": {},
-   "slides": []
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/49.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 49
+    }
+   ]
   },
   {
    "q": "Dermatomes of the thorax:",
@@ -14381,7 +14729,14 @@ SINA.lectures["anat1-thorax-overview"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/30.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "A 25-year-old footballer is kicked in the left flank from behind and fractures his left 11th and 12th ribs. Blood then appears in his urine. Which organ, resting on the diaphragm just in front of these ribs, was most likely bruised?",
@@ -14438,7 +14793,14 @@ SINA.lectures["anat1-thorax-overview"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-overview/49.jpg",
+     "lec": "Thorax part 1: overview",
+     "n": 49
+    }
+   ]
   },
   {
    "q": "A 30-year-old man has air under tension in his right pleural cavity. The doctor must insert a needle in the 2nd intercostal space on the midclavicular line, and she cannot see the ribs under his chest muscles. How should she find this point?",
@@ -15458,7 +15820,14 @@ SINA.lectures["anat1-thorax-osteology"] = {
     "sternal-angle-at-T2",
     "rib-2-atypical"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/20.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "The shaft of a typical rib:",
@@ -15945,7 +16314,14 @@ SINA.lectures["anat1-thorax-osteology"] = {
     "kind": "past",
     "paper": "y1-anat1-s1-exam",
     "label": "Anatomy 1 exam"
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/28.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "The vertebral arch is anchored to the posterior surface of the vertebral body by the:",
@@ -15974,7 +16350,14 @@ SINA.lectures["anat1-thorax-osteology"] = {
     "articular-as-pillars",
     "laminae-as-pillars"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/28.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "On each side of a thoracic vertebra, the transverse process extends laterally from:",
@@ -16003,7 +16386,14 @@ SINA.lectures["anat1-thorax-osteology"] = {
     "transverse-from-spine",
     "transverse-from-midline"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/31.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "The vertebral canal:",
@@ -16040,7 +16430,14 @@ SINA.lectures["anat1-thorax-osteology"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/29.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "Thoracic vertebrae:",
@@ -16512,7 +16909,14 @@ SINA.lectures["anat1-thorax-osteology"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-osteology/22.jpg",
+     "lec": "Thorax part 2: osteology",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "A 35-year-old woman is struck on the lower chest. Imaging shows that the costal cartilage of her right 9th rib has torn away from the cartilage of the 8th rib above it. What has the 9th rib lost?",
@@ -17572,7 +17976,14 @@ SINA.lectures["anat1-thorax-myology"] = {
     null,
     "levator-intermediate"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/20.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "The external intercostal muscle:",
@@ -18614,7 +19025,14 @@ SINA.lectures["anat1-thorax-myology"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-myology/11.jpg",
+     "lec": "Thorax part 3: myology",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "The pectoralis major muscle:",
@@ -19016,7 +19434,13 @@ SINA.lectures["anat1-thorax-walls"] = {
    ],
    "answer": 0,
    "why": "Small collections of smooth muscle at the base of the nipple can erect it during breastfeeding or sexual arousal. The nipple sits on the anterior surface of the breast, ringed by the hyperpigmented areola.",
-   "slides": [],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-walls/26.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 26
+    }
+   ],
    "notes": [
     "",
     "Pectoralis major lies deep to the retromammary space and does not act on the nipple.",
@@ -19046,7 +19470,13 @@ SINA.lectures["anat1-thorax-walls"] = {
    ],
    "answer": 3,
    "why": "The middle part of each rib sags below its two ends, so raising that part swings it outward and widens the thorax laterally, like a bucket handle.",
-   "slides": [],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-walls/34.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 34
+    }
+   ],
    "notes": [
     "This tilt makes the anterior wall move forward against the fixed posterior wall, not the lateral widening.",
     "Costal cartilages add mobility and elasticity; they do not shorten to widen the chest.",
@@ -19082,7 +19512,13 @@ SINA.lectures["anat1-thorax-walls"] = {
    ],
    "multi": true,
    "why": "Most breast adenocarcinomas are lactiferous duct carcinomas that begin as painless masses, most commonly in the upper lateral quadrant, the part that drains to the axillary nodes.",
-   "slides": [],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-walls/30.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 30
+    }
+   ],
    "notes": [
     "The suspensory ligaments are fibrous supports; cancer that invades them dimples the skin but does not start there.",
     "",
@@ -19935,7 +20371,13 @@ SINA.lectures["anat1-thorax-walls"] = {
    ],
    "answer": 3,
    "why": "The lateral breast is drained by the lateral thoracic and intercostal veins, matching its arteries, the lateral thoracic and the posterior intercostal mammary branches; the medial breast drains to the internal thoracic veins.",
-   "slides": [],
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-walls/29.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 29
+    }
+   ],
    "notes": [
     "These drain the lower anterior wall and upper abdominal wall, far below the breast.",
     "These drain the lowest part of the trunk wall, not the breast.",
@@ -19989,7 +20431,14 @@ SINA.lectures["anat1-thorax-walls"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-walls/30.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "The female breast:",
@@ -20234,7 +20683,14 @@ SINA.lectures["anat1-thorax-walls"] = {
     "paper": "y1-anat2-june23",
     "label": "Anatomy 2 final 2023"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-walls/29.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "Which vessel does the arrowed box stand for?",
@@ -20570,7 +21026,14 @@ SINA.lectures["anat1-thorax-walls"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-walls/25.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "A 30-year-old man is stabbed in the front of the left 8th intercostal space. The surgeon ties the cut anterior intercostal artery on the sternal side, but the other cut end keeps bleeding briskly. Why, and from which artery did that anterior intercostal artery arise?",
@@ -20627,7 +21090,14 @@ SINA.lectures["anat1-thorax-walls"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-thorax-walls/15.jpg",
+     "lec": "Thorax part 4: thoracic walls and breast",
+     "n": 15
+    }
+   ]
   }
  ],
  "cards": [
@@ -21095,7 +21565,14 @@ SINA.lectures["anat1-heart"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-heart/pg08.jpg",
+     "lec": "Thorax part 5: the heart",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "The base of the heart:",
@@ -21375,7 +21852,14 @@ SINA.lectures["anat1-heart"] = {
    ],
    "level": "understanding",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-heart/pg14.jpg",
+     "lec": "Thorax part 5: the heart",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "The transverse pericardial sinus lies:",
@@ -21550,7 +22034,14 @@ SINA.lectures["anat1-heart"] = {
     "paper": "y1-anat1-s1-exam",
     "label": "Anatomy 1 exam"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-heart/pg18.jpg",
+     "lec": "Thorax part 5: the heart",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "The moderator band:",
@@ -22177,7 +22668,14 @@ SINA.lectures["anat1-heart"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-heart/pg32.jpg",
+     "lec": "Thorax part 5: the heart",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "The pacemaker of the heart lies:",
@@ -22636,7 +23134,14 @@ SINA.lectures["anat1-heart"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-heart/14.jpg",
+     "lec": "Thorax part 5: the heart",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "A 65-year-old man has a blocked posterior descending artery, which arises from the right coronary in his heart. Three days later a papillary muscle in the damaged area ruptures, and blood leaks back into an atrium with each systole. Which papillary muscle ruptured, and which valve now leaks?",
@@ -22693,7 +23198,14 @@ SINA.lectures["anat1-heart"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-heart/26.jpg",
+     "lec": "Thorax part 5: the heart",
+     "n": 26
+    }
+   ]
   }
  ],
  "cards": [
@@ -24065,7 +24577,14 @@ SINA.lectures["anat1-aorta"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-aorta/07.jpg",
+     "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
+     "n": 7
+    }
+   ]
   }
  ],
  "cards": [
@@ -24750,7 +25269,14 @@ SINA.lectures["anat1-respiratory"] = {
     "paper": "y1-anat1-s1-exam",
     "label": "Anatomy 1 exam"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/24.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "The bronchial arteries:",
@@ -24972,7 +25498,14 @@ SINA.lectures["anat1-respiratory"] = {
     "carina-level",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/18.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "A child inhales a peanut, which lodges in a main bronchus. Which feature explains why this happens more often on the right side?",
@@ -25001,7 +25534,14 @@ SINA.lectures["anat1-respiratory"] = {
     null,
     "bronchus-side-swap"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/19.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "In the bronchial tree:",
@@ -25078,7 +25618,14 @@ SINA.lectures["anat1-respiratory"] = {
     "segment-cone-orientation",
     "segment-vein-central"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/20.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "What does the marked box stand for?",
@@ -25131,7 +25678,14 @@ SINA.lectures["anat1-respiratory"] = {
     "alveolus-unit",
     "lingula-unit"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/20.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Which vessels cross the apex of the lung anteriorly?",
@@ -25200,7 +25754,14 @@ SINA.lectures["anat1-respiratory"] = {
     "anterior-border-shape",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/12.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "The medial surface of the left lung lies adjacent to the:",
@@ -25237,7 +25798,14 @@ SINA.lectures["anat1-respiratory"] = {
     "left-right-medial-relations",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/17.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "In the left lung, the oblique fissure runs along which rib?",
@@ -25595,7 +26163,14 @@ SINA.lectures["anat1-respiratory"] = {
     "root-nerve-posterior",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/23.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "The right pulmonary artery:",
@@ -25708,7 +26283,14 @@ SINA.lectures["anat1-respiratory"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/39.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 39
+    }
+   ]
   },
   {
    "q": "The arrow marks which step of the airway tree?",
@@ -25768,7 +26350,14 @@ SINA.lectures["anat1-respiratory"] = {
     "suprapleural-levels",
     "suprapleural-process"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/40.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 40
+    }
+   ]
   },
   {
    "q": "During quiet respiration, the inferior margin of the lung crosses the midaxillary line at:",
@@ -25797,7 +26386,14 @@ SINA.lectures["anat1-respiratory"] = {
     "lung-vs-pleural-margin",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/42.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 42
+    }
+   ]
   },
   {
    "q": "The costodiaphragmatic recess is deepest:",
@@ -25826,7 +26422,14 @@ SINA.lectures["anat1-respiratory"] = {
     null,
     "recess-depth-breathing"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/42.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 42
+    }
+   ]
   },
   {
    "q": "Quiet expiration:",
@@ -25859,7 +26462,14 @@ SINA.lectures["anat1-respiratory"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/46.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 46
+    }
+   ]
   },
   {
    "q": "A 70-year-old man has fluid in his right pleural cavity. The doctor wants to insert a needle in the midaxillary line into the costodiaphragmatic recess, below the lower margin of the lung but above the lower margin of the pleura, during quiet breathing. At which rib level should the needle go?",
@@ -25916,7 +26526,14 @@ SINA.lectures["anat1-respiratory"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/42.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 42
+    }
+   ]
   },
   {
    "q": "A surgeon removes a single bronchopulmonary segment that holds a small tumour in a 55-year-old woman's lung. Which structures does she tie at the apex of the segment, and which does she find running along its margins?",
@@ -25973,7 +26590,14 @@ SINA.lectures["anat1-respiratory"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/20.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "A 30-year-old man has paralysed abdominal wall muscles after a nerve disease, but his diaphragm and intercostal muscles work. He breathes in and out quietly without difficulty, yet he cannot blow out forcefully. Why is only forced expiration lost?",
@@ -26030,7 +26654,14 @@ SINA.lectures["anat1-respiratory"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-respiratory/46.jpg",
+     "lec": "Thorax part 8: lungs and respiratory",
+     "n": 46
+    }
+   ]
   }
  ],
  "cards": [
@@ -29759,7 +30390,14 @@ SINA.lectures["anat1-surface-joints"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-surface-joints/02.jpg",
+     "lec": "Surface anatomy and joints of the upper limb",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "A 22-year-old handball player feels her shoulder give way while throwing. Front and side X-rays of the shoulder are normal, but the doctor still suspects a tear of the glenoid labrum or the capsule. Why can normal X-rays not rule this out?",
@@ -29816,7 +30454,14 @@ SINA.lectures["anat1-surface-joints"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat1-surface-joints/06.jpg",
+     "lec": "Surface anatomy and joints of the upper limb",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "After an infection, a 40-year-old carpenter's humeroulnar joint has fused solid. His radial head and both radioulnar joints are healthy. Which movement can he still perform?",

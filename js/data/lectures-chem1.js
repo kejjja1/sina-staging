@@ -2464,7 +2464,14 @@ SINA.lectures["chem1-bohr"] = {
     null,
     "spectrum-source"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bohr/08.jpg",
+     "lec": "Rutherford and Bohr models",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Balmer's empirical relation for the four visible hydrogen lines is:",
@@ -2782,7 +2789,14 @@ SINA.lectures["chem1-bohr"] = {
     "excitation-as-ionisation",
     "wrong-level"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bohr/13.jpg",
+     "lec": "Rutherford and Bohr models",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Concerning the series of the hydrogen spectrum:",
@@ -2815,7 +2829,14 @@ SINA.lectures["chem1-bohr"] = {
     null,
     "series-lower-level"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bohr/09.jpg",
+     "lec": "Rutherford and Bohr models",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Using 1/λ = RH·[1/n₁² − 1/n₂²] with RH = 1.1 × 10⁷ m⁻¹, the wavelength of the hydrogen line 3 → 2 is about:",
@@ -6991,7 +7012,14 @@ SINA.lectures["chem1-periodic"] = {
    ],
    "level": "application",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-periodic/12.jpg",
+     "lec": "The periodic table",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "The table is called periodic because:",
@@ -7057,7 +7085,14 @@ SINA.lectures["chem1-periodic"] = {
    ],
    "level": "application",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-periodic/31.jpg",
+     "lec": "The periodic table",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "Scandium, 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹, lies in:",
@@ -7170,7 +7205,14 @@ SINA.lectures["chem1-periodic"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-periodic/21.jpg",
+     "lec": "The periodic table",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "In the excited state ns¹ np¹, an alkaline earth atom has:",
@@ -7199,7 +7241,14 @@ SINA.lectures["chem1-periodic"] = {
    ],
    "level": "understanding",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-periodic/21.jpg",
+     "lec": "The periodic table",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "How many single electrons does a carbon-family atom have in the excited state ns¹ np³?",
@@ -7228,7 +7277,14 @@ SINA.lectures["chem1-periodic"] = {
    ],
    "level": "application",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-periodic/49.jpg",
+     "lec": "The periodic table",
+     "n": 49
+    }
+   ]
   },
   {
    "q": "Chalcogens, ns² np⁴:",
@@ -7419,7 +7475,14 @@ SINA.lectures["chem1-periodic"] = {
    ],
    "level": "understanding",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/17.jpg",
+     "lec": "Chemical bonds",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "Bromine is the halogen of period 4. Its outer configuration is:",
@@ -8173,7 +8236,14 @@ SINA.lectures["chem1-bonds"] = {
     "paper": "chem1-mcq1",
     "label": "General chemistry MCQ practice"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/43.jpg",
+     "lec": "Chemical bonds",
+     "n": 43
+    }
+   ]
   },
   {
    "q": "The bond in a molecule of fluorine (F₂) is an example of a:",
@@ -8207,7 +8277,14 @@ SINA.lectures["chem1-bonds"] = {
     "paper": "chem1-mcq2",
     "label": "General chemistry MCQ practice 2"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/42.jpg",
+     "lec": "Chemical bonds",
+     "n": 42
+    }
+   ]
   },
   {
    "q": "A covalent bond is formed by:",
@@ -8470,7 +8547,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "application",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/43.jpg",
+     "lec": "Chemical bonds",
+     "n": 43
+    }
+   ]
   },
   {
    "q": "Hydrogen bonds:",
@@ -8583,7 +8667,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "application",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/42.jpg",
+     "lec": "Chemical bonds",
+     "n": 42
+    }
+   ]
   },
   {
    "q": "How many valence electrons are counted for the Lewis structure of the ammonium ion, NH₄⁺?",
@@ -8829,7 +8920,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/52.jpg",
+     "lec": "Chemical bonds",
+     "n": 52
+    }
+   ]
   },
   {
    "q": "In the LCAO method:",
@@ -8927,7 +9025,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "understanding",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/57.jpg",
+     "lec": "Chemical bonds",
+     "n": 57
+    }
+   ]
   },
   {
    "q": "From the 8 valence atomic orbitals of a second-period A₂ molecule, LCAO builds:",
@@ -8985,7 +9090,14 @@ SINA.lectures["chem1-bonds"] = {
    ],
    "level": "application",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-bonds/53.jpg",
+     "lec": "Chemical bonds",
+     "n": 53
+    }
+   ]
   }
  ],
  "highYield": [
@@ -10018,7 +10130,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "application",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/14.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "The number of moles of solute, n, can be found from:",
@@ -10113,7 +10232,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "understanding",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/18.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "When diluting a concentrated strong acid, you should:",
@@ -10294,7 +10420,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/25.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "At 25 °C, a solution has [OH⁻] = 10⁻⁴ M. Its [H₃O⁺] is:",
@@ -10388,7 +10521,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "application",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/40.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 40
+    }
+   ]
   },
   {
    "q": "Acetic acid, pKa = 4.8, at 0.1 M is a weakly dissociated acid. Its pH is:",
@@ -10482,7 +10622,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/37.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "The conjugate base of H₂PO₄⁻ is:",
@@ -10511,7 +10658,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "application",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/37.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "In a dilute aqueous solution of a strong acid:",
@@ -10544,7 +10698,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "understanding",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/40.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 40
+    }
+   ]
   },
   {
    "q": "Which are strong acids in water?",
@@ -10606,7 +10767,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "understanding",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/25.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "Acid A, of a pair with pKa1 = 4.8, is mixed with base B', of a pair with pKa2 = 9.2. The reaction A + B' → B + A':",
@@ -10668,7 +10836,14 @@ SINA.lectures["chem1-solutions"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/chem1-solutions/57.jpg",
+     "lec": "Chemistry in solutions",
+     "n": 57
+    }
+   ]
   },
   {
    "q": "Lipophilic substances:",
@@ -19175,6 +19350,13 @@ SINA.lectures["chem1-org-tutorial-2"] = {
     "A racemate is a mixture of two compounds.",
     "E/Z is about double bonds.",
     "A symmetry plane rules out chirality."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/69.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 69
+    }
    ]
   },
   {
@@ -19315,6 +19497,13 @@ SINA.lectures["chem1-org-tutorial-2"] = {
     "Diastereoisomers differ at some centres, not all; here both centres differ.",
     "Configurations do not change by rotation.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/50.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 50
+    }
    ]
   },
   {
@@ -19350,6 +19539,13 @@ SINA.lectures["chem1-org-tutorial-2"] = {
     "One centre differs, so they are different stereoisomers, not the same compound.",
     null,
     "The enantiomer of 2R,3R is 2S,3S."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/68.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 68
+    }
    ]
   },
   {
@@ -19469,6 +19665,13 @@ SINA.lectures["chem1-org-tutorial-2"] = {
     null,
     "Opposite sides would be trans.",
     "Fumaric acid has no stereocentre, so it cannot be meso."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/39.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 39
+    }
    ]
   },
   {
@@ -19538,6 +19741,13 @@ SINA.lectures["chem1-org-tutorial-2"] = {
     "R/S is a different system.",
     "D/L does not give the sign of rotation.",
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/34.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 34
+    }
    ]
   },
   {
@@ -19573,6 +19783,13 @@ SINA.lectures["chem1-org-tutorial-2"] = {
     "C2 is not the reference carbon.",
     "R/S is a different system.",
     "L would be on the left."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/chem1-org-isomerism/34.jpg",
+     "lec": "Isomerism, projections and conformations",
+     "n": 34
+    }
    ]
   },
   {

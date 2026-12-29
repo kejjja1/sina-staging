@@ -13490,7 +13490,14 @@ SINA.lectures["semio-resp-syndromes"] = {
     "pneumothorax - needle aspiration"
    ],
    "level": "recall",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/32.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 32
+    }
+   ]
   },
   {
    "q": "A tall 22-year-old has sudden stabbing left chest pain. The left hemithorax is distended and hyperresonant, with absent breath sounds. What will the X-ray most likely show?",
@@ -15527,7 +15534,14 @@ SINA.lectures["semio-resp-syndromes"] = {
     "chronic bronchitis - physical signs"
    ],
    "level": "recall",
-   "sec": "s4"
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/55.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 55
+    }
+   ]
   },
   {
    "q": "The chest X-ray in chronic bronchitis:",
@@ -15883,7 +15897,14 @@ SINA.lectures["semio-resp-syndromes"] = {
     "mediastinal syndrome - definition"
    ],
    "level": "recall",
-   "sec": "s5"
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/63.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 63
+    }
+   ]
   },
   {
    "q": "Respiratory signs of a mediastinal syndrome are:",
@@ -15954,7 +15975,14 @@ SINA.lectures["semio-resp-syndromes"] = {
     "mediastinal syndrome - respiratory imaging"
    ],
    "level": "recall",
-   "sec": "s5"
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/64.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 64
+    }
+   ]
   },
   {
    "q": "Superior vena cava syndrome:",
@@ -16738,7 +16766,14 @@ SINA.lectures["semio-resp-syndromes"] = {
     "mediastinal opacity - upper stage"
    ],
    "level": "recall",
-   "sec": "s5"
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/semio-resp-syndromes/78.jpg",
+     "lec": "Thoracic syndromes",
+     "n": 78
+    }
+   ]
   },
   {
    "q": "The roles of thoracentesis are:",
@@ -32905,7 +32940,14 @@ SINA.lectures["semio-gi-exam"] = {
     "paper": "semio-midterm-2022",
     "label": "Past exam 2022"
    },
-   "answer": 4
+   "answer": 4,
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-exam/13.jpg",
+     "lec": "Digestive physical examination",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "A student examines a patient's abdomen in a warm, private room after checking identity and taking consent. The patient lies flat on the bed with the knees bent, and the student stands on the patient's left. What should change?",
@@ -35958,7 +36000,18 @@ SINA.lectures["semio-gi-exam"] = {
   },
   {
    "q": "A 23-year-old has had diarrhoea with abdominal pain for 5 months and has lost weight. In his mouth you find small, painful, round sores on the inside of the cheeks, and painful cracks at both corners of the lips. In the lecture's list of oral signs, what do these two findings suggest?",
-   "slides": [{"src": "files/slides/semio-gi-exam/06.jpg", "lec": "Digestive physical examination", "n": 6}, {"src": "files/slides/semio-gi-exam/07.jpg", "lec": "Digestive physical examination", "n": 7}],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-exam/06.jpg",
+     "lec": "Digestive physical examination",
+     "n": 6
+    },
+    {
+     "src": "files/slides/semio-gi-exam/07.jpg",
+     "lec": "Digestive physical examination",
+     "n": 7
+    }
+   ],
    "options": [
     "An inflammatory bowel disease",
     "A vitamin B12 deficiency",
@@ -36083,7 +36136,13 @@ SINA.lectures["semio-gi-exam"] = {
   },
   {
    "q": "Ultrasound shows a liver of 17 cm in a 58-year-old, yet a student palpating under the right ribs felt no edge. He pressed with a flat hand while the patient breathed out slowly and held his breath at the end. What should the student change?",
-   "slides": [{"src": "files/slides/semio-gi-exam/14.jpg", "lec": "Digestive physical examination", "n": 14}],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-exam/14.jpg",
+     "lec": "Digestive physical examination",
+     "n": 14
+    }
+   ],
    "options": [
     "Press harder at the end of expiration, when the liver is lowest",
     "Give up palpation, since an enlarged liver is found by percussion alone",
@@ -47720,7 +47779,13 @@ SINA.lectures["semio-gi-dysentery"] = {
   },
   {
    "q": "Symptoms that may accompany a dysenteric syndrome:",
-   "slides": [{"src": "files/slides/semio-gi-dysentery/10.jpg", "lec": "Dysentery", "n": 10}],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-dysentery/10.jpg",
+     "lec": "Dysentery",
+     "n": 10
+    }
+   ],
    "beyond": true,
    "options": [
     "Weight loss",
@@ -47854,11 +47919,29 @@ SINA.lectures["semio-gi-dysentery"] = {
     "dysentery - abdominal examination"
    ],
    "level": "recall",
-   "sec": "s2"
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-dysentery/11.jpg",
+     "lec": "Dysentery",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "About the rectal examination in dysentery, all the following are true, EXCEPT:",
-   "slides": [{"src": "files/slides/semio-gi-dysentery/12.jpg", "lec": "Dysentery", "n": 12}, {"src": "files/slides/semio-gi-dysentery/20.jpg", "lec": "Dysentery", "n": 20}],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-dysentery/12.jpg",
+     "lec": "Dysentery",
+     "n": 12
+    },
+    {
+     "src": "files/slides/semio-gi-dysentery/20.jpg",
+     "lec": "Dysentery",
+     "n": 20
+    }
+   ],
    "options": [
     "Inspection looks for an abscess, a fissure or an anal fistula",
     "Digital examination can detect a rectal mass",
@@ -47925,7 +48008,13 @@ SINA.lectures["semio-gi-dysentery"] = {
   },
   {
    "q": "In the history of a patient with dysentery, which elements point to an immunocompromised state?",
-   "slides": [{"src": "files/slides/semio-gi-dysentery/05.jpg", "lec": "Dysentery", "n": 5}],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-dysentery/05.jpg",
+     "lec": "Dysentery",
+     "n": 5
+    }
+   ],
    "options": [
     "Family history of colorectal cancer",
     "HIV infection",
@@ -48251,7 +48340,18 @@ SINA.lectures["semio-gi-dysentery"] = {
   },
   {
    "q": "A 32-year-old man develops fever and frequent evacuations of mucus and blood with tenesmus two days after a wedding meal. Three other guests have the same symptoms. Which cause does this history point to?",
-   "slides": [{"src": "files/slides/semio-gi-dysentery/10.jpg", "lec": "Dysentery", "n": 10}, {"src": "files/slides/semio-gi-dysentery/18.jpg", "lec": "Dysentery", "n": 18}],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-dysentery/10.jpg",
+     "lec": "Dysentery",
+     "n": 10
+    },
+    {
+     "src": "files/slides/semio-gi-dysentery/18.jpg",
+     "lec": "Dysentery",
+     "n": 18
+    }
+   ],
    "options": [
     "Infectious proctitis",
     "Radiation colitis",
@@ -48469,7 +48569,18 @@ SINA.lectures["semio-gi-dysentery"] = {
   },
   {
    "q": "A 69-year-old man has had frequent small evacuations of mucus and blood with false urges for 3 months, and has lost 6 kg. He has no fever, has not travelled and has taken no antibiotics. On digital rectal examination there is a hard, irregular mass about 6 cm from the anus. Which test comes next?",
-   "slides": [{"src": "files/slides/semio-gi-dysentery/16.jpg", "lec": "Dysentery", "n": 16}, {"src": "files/slides/semio-gi-dysentery/04.jpg", "lec": "Dysentery", "n": 4}],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-dysentery/16.jpg",
+     "lec": "Dysentery",
+     "n": 16
+    },
+    {
+     "src": "files/slides/semio-gi-dysentery/04.jpg",
+     "lec": "Dysentery",
+     "n": 4
+    }
+   ],
    "options": [
     "Stool culture for Shigella and Salmonella",
     "A Clostridium difficile toxin assay",
@@ -48528,7 +48639,18 @@ SINA.lectures["semio-gi-dysentery"] = {
   },
   {
    "q": "A 35-year-old with ulcerative colitis has passed mucus and blood 12 times a day for a week. Today he is lethargic, with a temperature of 39.4 °C, a pulse of 124 and a blood pressure of 84/50 mmHg; his abdomen is tender, with guarding. Fluids and antibiotics have been started and a surgeon called. Which reading and next investigation fit?",
-   "slides": [{"src": "files/slides/semio-gi-dysentery/17.jpg", "lec": "Dysentery", "n": 17}, {"src": "files/slides/semio-gi-dysentery/10.jpg", "lec": "Dysentery", "n": 10}],
+   "slides": [
+    {
+     "src": "files/slides/semio-gi-dysentery/17.jpg",
+     "lec": "Dysentery",
+     "n": 17
+    },
+    {
+     "src": "files/slides/semio-gi-dysentery/10.jpg",
+     "lec": "Dysentery",
+     "n": 10
+    }
+   ],
    "options": [
     "A severe form with possible perforation; abdominal CT now",
     "A simple flare; colonoscopy now confirms it and guides treatment",

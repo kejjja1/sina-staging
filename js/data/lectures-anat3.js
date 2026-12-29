@@ -8270,7 +8270,14 @@ SINA.lectures["anat3-facial-muscles"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-facial-muscles/08.jpg",
+     "lec": "Muscles of the facio-maxillary region",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Lateral pterygoid:",
@@ -15087,7 +15094,13 @@ SINA.lectures["anat3-eyeball-1"] = {
   },
   {
    "q": "Scleritis:",
-   "slides": [{"src": "files/slides/anat3-eyeball-1/11.jpg", "lec": "Anatomy of the eyeball I", "n": 11}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-eyeball-1/11.jpg",
+     "lec": "Anatomy of the eyeball I",
+     "n": 11
+    }
+   ],
    "options": [
     "Is inflammation of both the episclera and the underlying sclera",
     "Is always painless",
@@ -15151,7 +15164,13 @@ SINA.lectures["anat3-eyeball-1"] = {
   },
   {
    "q": "Yellow sclera, scleral icterus, points to which kind of disease?",
-   "slides": [{"src": "files/slides/anat3-eyeball-1/11.jpg", "lec": "Anatomy of the eyeball I", "n": 11}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-eyeball-1/11.jpg",
+     "lec": "Anatomy of the eyeball I",
+     "n": 11
+    }
+   ],
    "options": [
     "Rheumatoid arthritis",
     "Raised pressure inside the eyeball",
@@ -15438,7 +15457,18 @@ SINA.lectures["anat3-eyeball-1"] = {
   },
   {
    "q": "Aqueous fluid:",
-   "slides": [{"src": "files/slides/anat3-eyeball-1/21.jpg", "lec": "Anatomy of the eyeball I", "n": 21}, {"src": "files/slides/anat3-eyeball-1/18.jpg", "lec": "Anatomy of the eyeball I", "n": 18}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-eyeball-1/21.jpg",
+     "lec": "Anatomy of the eyeball I",
+     "n": 21
+    },
+    {
+     "src": "files/slides/anat3-eyeball-1/18.jpg",
+     "lec": "Anatomy of the eyeball I",
+     "n": 18
+    }
+   ],
    "options": [
     "Is secreted into the anterior chamber",
     "Is normally devoid of proteins and cells",
@@ -15529,7 +15559,18 @@ SINA.lectures["anat3-eyeball-1"] = {
   },
   {
    "q": "Aqueous humor provides nutrition to the eye and maintains a pressurized state. In comparison to the compositions of the plasma, it contains less:",
-   "slides": [{"src": "files/slides/anat3-eyeball-1/18.jpg", "lec": "Anatomy of the eyeball I", "n": 18}, {"src": "files/slides/anat3-eyeball-1/19.jpg", "lec": "Anatomy of the eyeball I", "n": 19}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-eyeball-1/18.jpg",
+     "lec": "Anatomy of the eyeball I",
+     "n": 18
+    },
+    {
+     "src": "files/slides/anat3-eyeball-1/19.jpg",
+     "lec": "Anatomy of the eyeball I",
+     "n": 19
+    }
+   ],
    "options": [
     "Sodium",
     "Chloride",
@@ -15747,7 +15788,13 @@ SINA.lectures["anat3-eyeball-1"] = {
   },
   {
    "q": "Through which opening does aqueous pass from the posterior to the anterior chamber?",
-   "slides": [{"src": "files/slides/anat3-eyeball-1/21.jpg", "lec": "Anatomy of the eyeball I", "n": 21}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-eyeball-1/21.jpg",
+     "lec": "Anatomy of the eyeball I",
+     "n": 21
+    }
+   ],
    "options": [
     "Schlemm's canal",
     "The iridocorneal angle",
@@ -15947,7 +15994,13 @@ SINA.lectures["anat3-eyeball-1"] = {
   },
   {
    "q": "Intraocular pressure:",
-   "slides": [{"src": "files/slides/anat3-eyeball-1/18.jpg", "lec": "Anatomy of the eyeball I", "n": 18}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-eyeball-1/18.jpg",
+     "lec": "Anatomy of the eyeball I",
+     "n": 18
+    }
+   ],
    "beyond": true,
    "options": [
     "Is measured by tonometry, which flattens the cornea",
@@ -16012,7 +16065,13 @@ SINA.lectures["anat3-eyeball-1"] = {
   },
   {
    "q": "In which order does light cross the refractive media of the eye?",
-   "slides": [{"src": "files/slides/anat3-eyeball-1/26.jpg", "lec": "Anatomy of the eyeball I", "n": 26}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-eyeball-1/26.jpg",
+     "lec": "Anatomy of the eyeball I",
+     "n": 26
+    }
+   ],
    "options": [
     "Cornea, aqueous humour, lens, vitreous humour",
     "Aqueous humour, cornea, lens, vitreous humour",
@@ -16300,7 +16359,13 @@ SINA.lectures["anat3-eyeball-1"] = {
   },
   {
    "q": "Cataract:",
-   "slides": [{"src": "files/slides/anat3-eyeball-1/30.jpg", "lec": "Anatomy of the eyeball I", "n": 30}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-eyeball-1/30.jpg",
+     "lec": "Anatomy of the eyeball I",
+     "n": 30
+    }
+   ],
    "options": [
     "Is caused by raised intraocular pressure",
     "Is clouding of the eye's natural lens",
@@ -16409,7 +16474,13 @@ SINA.lectures["anat3-eyeball-1"] = {
   },
   {
    "q": "Retina:",
-   "slides": [{"src": "files/slides/anat3-eyeball-1/36.jpg", "lec": "Anatomy of the eyeball I", "n": 36}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-eyeball-1/36.jpg",
+     "lec": "Anatomy of the eyeball I",
+     "n": 36
+    }
+   ],
    "options": [
     "Its anterior portion lines the ciliary body and the back of the iris",
     "Its pigmented layer reflects light to increase scattering",
@@ -16473,7 +16544,13 @@ SINA.lectures["anat3-eyeball-1"] = {
   },
   {
    "q": "Why is the optic disc called the blind spot?",
-   "slides": [{"src": "files/slides/anat3-eyeball-1/34.jpg", "lec": "Anatomy of the eyeball I", "n": 34}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-eyeball-1/34.jpg",
+     "lec": "Anatomy of the eyeball I",
+     "n": 34
+    }
+   ],
    "beyond": true,
    "options": [
     "It has only cones",
@@ -16538,7 +16615,18 @@ SINA.lectures["anat3-eyeball-1"] = {
   },
   {
    "q": "Which of the following are responsible for converting light into nerve impulses in the eye:",
-   "slides": [{"src": "files/slides/anat3-eyeball-1/38.jpg", "lec": "Anatomy of the eyeball I", "n": 38}, {"src": "files/slides/anat3-eyeball-1/34.jpg", "lec": "Anatomy of the eyeball I", "n": 34}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-eyeball-1/38.jpg",
+     "lec": "Anatomy of the eyeball I",
+     "n": 38
+    },
+    {
+     "src": "files/slides/anat3-eyeball-1/34.jpg",
+     "lec": "Anatomy of the eyeball I",
+     "n": 34
+    }
+   ],
    "options": [
     "Photoreceptors",
     "Horizontal cells",
@@ -16642,7 +16730,13 @@ SINA.lectures["anat3-eyeball-1"] = {
     "0": [
      {
       "q": "Cones:",
-      "slides": [{"src": "files/slides/anat3-eyeball-1/39.jpg", "lec": "Anatomy of the eyeball I", "n": 39}],
+      "slides": [
+       {
+        "src": "files/slides/anat3-eyeball-1/39.jpg",
+        "lec": "Anatomy of the eyeball I",
+        "n": 39
+       }
+      ],
       "options": [
        "Are active at higher light levels",
        "Number about 120 million",
@@ -16737,7 +16831,14 @@ SINA.lectures["anat3-eyeball-1"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-eyeball-1/39.jpg",
+     "lec": "Anatomy of the eyeball I",
+     "n": 39
+    }
+   ]
   },
   {
    "q": "Which structure is at the arrow?",
@@ -16980,7 +17081,13 @@ SINA.lectures["anat3-eyeball-1"] = {
   },
   {
    "q": "A 60-year-old man has a small scar exactly at the centre of the left macula, at the fovea; the rest of the retina is healthy. Which problems will he have in the left eye? (choose all)",
-   "slides": [{"src": "files/slides/anat3-eyeball-1/37.jpg", "lec": "Anatomy of the eyeball I", "n": 37}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-eyeball-1/37.jpg",
+     "lec": "Anatomy of the eyeball I",
+     "n": 37
+    }
+   ],
    "options": [
     "Loss of the sharpest detail when reading",
     "Poor colour vision at the point he looks at",
@@ -17042,7 +17149,18 @@ SINA.lectures["anat3-eyeball-1"] = {
   },
   {
    "q": "A 48-year-old teacher must now hold books at arm's length to read, but sees the board clearly. Her pupils react normally, eye movements are full, and she has no glare or halos around lights. What is the cause?",
-   "slides": [{"src": "files/slides/anat3-eyeball-1/29.jpg", "lec": "Anatomy of the eyeball I", "n": 29}, {"src": "files/slides/anat3-eyeball-1/28.jpg", "lec": "Anatomy of the eyeball I", "n": 28}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-eyeball-1/29.jpg",
+     "lec": "Anatomy of the eyeball I",
+     "n": 29
+    },
+    {
+     "src": "files/slides/anat3-eyeball-1/28.jpg",
+     "lec": "Anatomy of the eyeball I",
+     "n": 28
+    }
+   ],
    "options": [
     "The lens has clouded and scatters the light",
     "The ciliary muscle is paralysed by loss of its CN III fibres",
@@ -19050,6 +19168,11 @@ SINA.lectures["anat3-ocular-muscles"] = {
    },
    "slides": [
     {
+     "src": "files/slides/anat3-ocular-muscles/32.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 32
+    },
+    {
      "src": "files/slides/anat3-ocular-muscles/33.jpg",
      "lec": "Anatomy of the eyeball II",
      "n": 33
@@ -19094,6 +19217,11 @@ SINA.lectures["anat3-ocular-muscles"] = {
     null
    ],
    "slides": [
+    {
+     "src": "files/slides/anat3-ocular-muscles/32.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 32
+    },
     {
      "src": "files/slides/anat3-ocular-muscles/33.jpg",
      "lec": "Anatomy of the eyeball II",
@@ -19160,6 +19288,11 @@ SINA.lectures["anat3-ocular-muscles"] = {
     ]
    },
    "slides": [
+    {
+     "src": "files/slides/anat3-ocular-muscles/32.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 32
+    },
     {
      "src": "files/slides/anat3-ocular-muscles/33.jpg",
      "lec": "Anatomy of the eyeball II",
@@ -19592,6 +19725,11 @@ SINA.lectures["anat3-ocular-muscles"] = {
     ]
    },
    "slides": [
+    {
+     "src": "files/slides/anat3-ocular-muscles/32.jpg",
+     "lec": "Anatomy of the eyeball II",
+     "n": 32
+    },
     {
      "src": "files/slides/anat3-ocular-muscles/33.jpg",
      "lec": "Anatomy of the eyeball II",
@@ -23100,7 +23238,18 @@ SINA.lectures["anat3-ocular-clinical"] = {
  "mcqs": [
   {
    "q": "A vessel passes through the optic canal and supplies the eye. Which vessel is this?",
-   "slides": [{"src": "files/slides/anat3-ocular-clinical/05.jpg", "lec": "Clinical and applied anatomy of ocular muscles and eyeball", "n": 5}, {"src": "files/slides/anat3-ocular-clinical/04.jpg", "lec": "Clinical and applied anatomy of ocular muscles and eyeball", "n": 4}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-clinical/05.jpg",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
+     "n": 5
+    },
+    {
+     "src": "files/slides/anat3-ocular-clinical/04.jpg",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
+     "n": 4
+    }
+   ],
    "options": [
     "Ophthalmic artery",
     "Inferior orbital artery",
@@ -23332,7 +23481,13 @@ SINA.lectures["anat3-ocular-clinical"] = {
   },
   {
    "q": "Palpebral arteries:",
-   "slides": [{"src": "files/slides/anat3-ocular-clinical/07.jpg", "lec": "Clinical and applied anatomy of ocular muscles and eyeball", "n": 7}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-clinical/07.jpg",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
+     "n": 7
+    }
+   ],
    "beyond": true,
    "options": [
     "The medial palpebral arteries anastomose with lateral palpebral branches of the lacrimal artery",
@@ -23978,7 +24133,13 @@ SINA.lectures["anat3-ocular-clinical"] = {
   },
   {
    "q": "Ptosis:",
-   "slides": [{"src": "files/slides/anat3-ocular-clinical/21.jpg", "lec": "Clinical and applied anatomy of ocular muscles and eyeball", "n": 21}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-clinical/21.jpg",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
+     "n": 21
+    }
+   ],
    "beyond": true,
    "options": [
     "Can follow damage to the oculomotor nerve",
@@ -24077,6 +24238,13 @@ SINA.lectures["anat3-ocular-clinical"] = {
     "'Never' is the trap: infection or scarring can cause loss of vision.",
     null,
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-clinical/20.jpg",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
+     "n": 20
+    }
    ]
   },
   {
@@ -24186,6 +24354,13 @@ SINA.lectures["anat3-ocular-clinical"] = {
     "CN III injury causes ptosis, which covers the eye; it does not stop tears or blinking.",
     null,
     null
+   ],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-clinical/27.jpg",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
+     "n": 27
+    }
    ]
   },
   {
@@ -24301,7 +24476,13 @@ SINA.lectures["anat3-ocular-clinical"] = {
   },
   {
    "q": "Glaucoma:",
-   "slides": [{"src": "files/slides/anat3-ocular-clinical/33.jpg", "lec": "Clinical and applied anatomy of ocular muscles and eyeball", "n": 33}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-clinical/33.jpg",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
+     "n": 33
+    }
+   ],
    "options": [
     "In the open-angle form, pressure rises high and suddenly",
     "In the closed-angle form, pressure rises high and suddenly",
@@ -24574,7 +24755,13 @@ SINA.lectures["anat3-ocular-clinical"] = {
   },
   {
    "q": "A blocked vessel causes a right-sided infarction of the pons that damages the nucleus of the right sixth cranial nerve. This gives a paralytic squint, with one eye turned further inward than the other. Which muscle is most likely involved?",
-   "slides": [{"src": "files/slides/anat3-ocular-clinical/10.jpg", "lec": "Clinical and applied anatomy of ocular muscles and eyeball", "n": 10}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-clinical/10.jpg",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
+     "n": 10
+    }
+   ],
    "beyond": true,
    "options": [
     "medial rectus muscle of right eye",
@@ -24939,7 +25126,13 @@ SINA.lectures["anat3-ocular-clinical"] = {
   },
   {
    "q": "A 30-year-old woman has had worsening morning headaches and vomiting for three weeks. Fundoscopy shows both optic discs swollen; her vision is still fairly good and eye pressure is normal. Why does a pressure problem inside the skull show up at the optic disc?",
-   "slides": [{"src": "files/slides/anat3-ocular-clinical/30.jpg", "lec": "Clinical and applied anatomy of ocular muscles and eyeball", "n": 30}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-clinical/30.jpg",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
+     "n": 30
+    }
+   ],
    "options": [
     "The raised pressure squeezes the central retinal artery where it runs through the bony optic canal",
     "The pressure blocks the superior ophthalmic vein in the inferior orbital fissure",
@@ -24997,7 +25190,13 @@ SINA.lectures["anat3-ocular-clinical"] = {
   },
   {
    "q": "A 38-year-old man has a complete left facial nerve palsy. Which eye findings are expected on the left? (choose all)",
-   "slides": [{"src": "files/slides/anat3-ocular-clinical/22.jpg", "lec": "Clinical and applied anatomy of ocular muscles and eyeball", "n": 22}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ocular-clinical/22.jpg",
+     "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
+     "n": 22
+    }
+   ],
    "options": [
     "The eye cannot be closed",
     "The upper lid droops over the eye",
@@ -47034,7 +47233,14 @@ SINA.lectures["anat3-neck-triangles"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-neck-triangles/02.jpg",
+     "lec": "The forgotten triangles of the neck",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "A 60-year-old man has uncontrollable bleeding from a tongue cancer. The surgeon decides to tie the lingual artery in the triangle bounded by the posterior belly of digastric above, the greater cornu of the hyoid below and the posterior border of hyoglossus. Which nerve shares this triangle and must be protected?",
@@ -47091,7 +47297,14 @@ SINA.lectures["anat3-neck-triangles"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-neck-triangles/02.jpg",
+     "lec": "The forgotten triangles of the neck",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "A 35-year-old woman has an enlarged, hard jugulodigastric node, and a surgeon plans to biopsy it through the small triangle inside the carotid triangle whose base is the hypoglossal nerve and whose other two sides are large veins. Which major arterial structure lies in this triangle, and what forms the posterior side of the triangle?",
@@ -47148,7 +47361,14 @@ SINA.lectures["anat3-neck-triangles"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-neck-triangles/02.jpg",
+     "lec": "The forgotten triangles of the neck",
+     "n": 2
+    }
+   ]
   }
  ],
  "cards": [
@@ -47921,7 +48141,13 @@ SINA.lectures["anat3-ear-1"] = {
  "mcqs": [
   {
    "q": "Which joints link the ossicles of the middle ear?",
-   "slides": [{"src": "files/slides/anat3-ear-1/48.jpg", "lec": "Anatomy of the ear, part 1: external and middle ear", "n": 48}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ear-1/48.jpg",
+     "lec": "Anatomy of the ear, part 1: external and middle ear",
+     "n": 48
+    }
+   ],
    "beyond": true,
    "options": [
     "Incudostapedial joint",
@@ -48014,7 +48240,18 @@ SINA.lectures["anat3-ear-1"] = {
   },
   {
    "q": "Which statements about the auditory tube are correct?",
-   "slides": [{"src": "files/slides/anat3-ear-1/53.jpg", "lec": "Anatomy of the ear, part 1: external and middle ear", "n": 53}, {"src": "files/slides/anat3-ear-1/54.jpg", "lec": "Anatomy of the ear, part 1: external and middle ear", "n": 54}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ear-1/53.jpg",
+     "lec": "Anatomy of the ear, part 1: external and middle ear",
+     "n": 53
+    },
+    {
+     "src": "files/slides/anat3-ear-1/54.jpg",
+     "lec": "Anatomy of the ear, part 1: external and middle ear",
+     "n": 54
+    }
+   ],
    "options": [
     "It is purely cartilaginous",
     "It is fibrocartilaginous",
@@ -48204,7 +48441,18 @@ SINA.lectures["anat3-ear-1"] = {
   },
   {
    "q": "The external auditory canal:",
-   "slides": [{"src": "files/slides/anat3-ear-1/17.jpg", "lec": "Anatomy of the ear, part 1: external and middle ear", "n": 17}, {"src": "files/slides/anat3-ear-1/19.jpg", "lec": "Anatomy of the ear, part 1: external and middle ear", "n": 19}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ear-1/17.jpg",
+     "lec": "Anatomy of the ear, part 1: external and middle ear",
+     "n": 17
+    },
+    {
+     "src": "files/slides/anat3-ear-1/19.jpg",
+     "lec": "Anatomy of the ear, part 1: external and middle ear",
+     "n": 19
+    }
+   ],
    "options": [
     "Begins from the bony external acoustic meatus",
     "Begins at the cartilaginous external acoustic meatus",
@@ -48274,7 +48522,18 @@ SINA.lectures["anat3-ear-1"] = {
   },
   {
    "q": "Regarding the external auditory canal, which statement is correct?",
-   "slides": [{"src": "files/slides/anat3-ear-1/17.jpg", "lec": "Anatomy of the ear, part 1: external and middle ear", "n": 17}, {"src": "files/slides/anat3-ear-1/20.jpg", "lec": "Anatomy of the ear, part 1: external and middle ear", "n": 20}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ear-1/17.jpg",
+     "lec": "Anatomy of the ear, part 1: external and middle ear",
+     "n": 17
+    },
+    {
+     "src": "files/slides/anat3-ear-1/20.jpg",
+     "lec": "Anatomy of the ear, part 1: external and middle ear",
+     "n": 20
+    }
+   ],
    "options": [
     "It consists of one cartilaginous part and one bony part",
     "It begins from the bony external acoustic meatus",
@@ -48362,7 +48621,13 @@ SINA.lectures["anat3-ear-1"] = {
   },
   {
    "q": "Regarding the auditory (Eustachian) tube:",
-   "slides": [{"src": "files/slides/anat3-ear-1/53.jpg", "lec": "Anatomy of the ear, part 1: external and middle ear", "n": 53}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ear-1/53.jpg",
+     "lec": "Anatomy of the ear, part 1: external and middle ear",
+     "n": 53
+    }
+   ],
    "beyond": true,
    "options": [
     "Connects the posterior wall of the tympanic cavity to the nasopharynx",
@@ -48456,7 +48721,13 @@ SINA.lectures["anat3-ear-1"] = {
   },
   {
    "q": "The incudo-stapedial joint:",
-   "slides": [{"src": "files/slides/anat3-ear-1/50.jpg", "lec": "Anatomy of the ear, part 1: external and middle ear", "n": 50}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ear-1/50.jpg",
+     "lec": "Anatomy of the ear, part 1: external and middle ear",
+     "n": 50
+    }
+   ],
    "beyond": true,
    "options": [
     "Is formed by the malleus and the incus",
@@ -49984,7 +50255,14 @@ SINA.lectures["anat3-ear-1"] = {
       "level": "understanding"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-ear-1/62.jpg",
+     "lec": "Anatomy of the ear, part 1: external and middle ear",
+     "n": 62
+    }
+   ]
   },
   {
    "q": "Which structure is at the arrow?",
@@ -50198,7 +50476,13 @@ SINA.lectures["anat3-ear-1"] = {
   },
   {
    "q": "A 9-year-old with a long-standing infection of the left middle ear develops fever, severe headache, neck stiffness and drowsiness. Through which wall of the tympanic cavity has the infection most likely spread?",
-   "slides": [{"src": "files/slides/anat3-ear-1/41.jpg", "lec": "Anatomy of the ear, part 1: external and middle ear", "n": 41}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ear-1/41.jpg",
+     "lec": "Anatomy of the ear, part 1: external and middle ear",
+     "n": 41
+    }
+   ],
    "options": [
     "Posterior wall, through the aditus ad antrum",
     "Floor, toward the jugular bulb",
@@ -50256,7 +50540,18 @@ SINA.lectures["anat3-ear-1"] = {
   },
   {
    "q": "A 30-year-old woman with a heavy head cold flies home. During the descent she has sharp pain in both ears and muffled hearing, which do not clear when she swallows or yawns. What is the most likely reason?",
-   "slides": [{"src": "files/slides/anat3-ear-1/53.jpg", "lec": "Anatomy of the ear, part 1: external and middle ear", "n": 53}, {"src": "files/slides/anat3-ear-1/54.jpg", "lec": "Anatomy of the ear, part 1: external and middle ear", "n": 54}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ear-1/53.jpg",
+     "lec": "Anatomy of the ear, part 1: external and middle ear",
+     "n": 53
+    },
+    {
+     "src": "files/slides/anat3-ear-1/54.jpg",
+     "lec": "Anatomy of the ear, part 1: external and middle ear",
+     "n": 54
+    }
+   ],
    "options": [
     "The stapes footplate has come out of the oval window",
     "Her blocked Eustachian tubes cannot equalise the air pressure across the eardrums",
@@ -50314,7 +50609,13 @@ SINA.lectures["anat3-ear-1"] = {
   },
   {
    "q": "A 40-year-old man has a chronic ear infection that is eroding bone inside his right tympanic cavity. He develops weakness of the right side of his face and bouts of vertigo. Which wall carries both structures that explain these new symptoms?",
-   "slides": [{"src": "files/slides/anat3-ear-1/40.jpg", "lec": "Anatomy of the ear, part 1: external and middle ear", "n": 40}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ear-1/40.jpg",
+     "lec": "Anatomy of the ear, part 1: external and middle ear",
+     "n": 40
+    }
+   ],
    "options": [
     "Posterior wall",
     "Roof",
@@ -54140,7 +54441,13 @@ SINA.lectures["anat3-spinal-cord"] = {
  "mcqs": [
   {
    "q": "Which statement about the spinal cord is correct?",
-   "slides": [{"src": "files/slides/anat3-spinal-cord/04.jpg", "lec": "Anatomy of the spinal cord", "n": 4}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-spinal-cord/04.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 4
+    }
+   ],
    "options": [
     "It gives rise to cranial nerves",
     "It completely fills the vertebral canal",
@@ -54464,7 +54771,18 @@ SINA.lectures["anat3-spinal-cord"] = {
   },
   {
    "q": "How do second-order neurons of the DCML pathway reach the thalamus?",
-   "slides": [{"src": "files/slides/anat3-spinal-cord/25.jpg", "lec": "Anatomy of the spinal cord", "n": 25}, {"src": "files/slides/anat3-spinal-cord/26.jpg", "lec": "Anatomy of the spinal cord", "n": 26}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-spinal-cord/25.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 25
+    },
+    {
+     "src": "files/slides/anat3-spinal-cord/26.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 26
+    }
+   ],
    "options": [
     "Via the dorsal columns",
     "Through the spinal cord",
@@ -54610,7 +54928,13 @@ SINA.lectures["anat3-spinal-cord"] = {
   },
   {
    "q": "What is the function of the spinocerebellar tracts? (choose all)",
-   "slides": [{"src": "files/slides/anat3-spinal-cord/23.jpg", "lec": "Anatomy of the spinal cord", "n": 23}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-spinal-cord/23.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 23
+    }
+   ],
    "beyond": true,
    "options": [
     "Regulating autonomic functions",
@@ -54721,11 +55045,24 @@ SINA.lectures["anat3-spinal-cord"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-spinal-cord/23.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "What sensory loss results from a lesion in the DCML pathway (in the spinal cord)?",
-   "slides": [{"src": "files/slides/anat3-spinal-cord/43.jpg", "lec": "Anatomy of the spinal cord", "n": 43}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-spinal-cord/43.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 43
+    }
+   ],
    "options": [
     "Contralateral loss of pain and temperature",
     "Ipsilateral loss of fine touch and proprioception",
@@ -54861,7 +55198,18 @@ SINA.lectures["anat3-spinal-cord"] = {
   },
   {
    "q": "What anchors the spinal cord, running from the conus medullaris to the coccyx?",
-   "slides": [{"src": "files/slides/anat3-spinal-cord/12.jpg", "lec": "Anatomy of the spinal cord", "n": 12}, {"src": "files/slides/anat3-spinal-cord/15.jpg", "lec": "Anatomy of the spinal cord", "n": 15}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-spinal-cord/12.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 12
+    },
+    {
+     "src": "files/slides/anat3-spinal-cord/15.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 15
+    }
+   ],
    "options": [
     "Filum terminale",
     "Conus medullaris",
@@ -54926,7 +55274,18 @@ SINA.lectures["anat3-spinal-cord"] = {
   },
   {
    "q": "Which part of the spinal cord holds motor and sensory neurons in a butterfly shape?",
-   "slides": [{"src": "files/slides/anat3-spinal-cord/20.jpg", "lec": "Anatomy of the spinal cord", "n": 20}, {"src": "files/slides/anat3-spinal-cord/19.jpg", "lec": "Anatomy of the spinal cord", "n": 19}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-spinal-cord/20.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 20
+    },
+    {
+     "src": "files/slides/anat3-spinal-cord/19.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 19
+    }
+   ],
    "options": [
     "Posterior horn",
     "White matter",
@@ -54991,7 +55350,13 @@ SINA.lectures["anat3-spinal-cord"] = {
   },
   {
    "q": "What is the primary function of the spinal nerves?",
-   "slides": [{"src": "files/slides/anat3-spinal-cord/28.jpg", "lec": "Anatomy of the spinal cord", "n": 28}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-spinal-cord/28.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 28
+    }
+   ],
    "beyond": true,
    "options": [
     "Secreting cerebrospinal fluid",
@@ -55128,7 +55493,13 @@ SINA.lectures["anat3-spinal-cord"] = {
   },
   {
    "q": "Which spinocerebellar tracts carry lower limb proprioception to the ipsilateral cerebellum?",
-   "slides": [{"src": "files/slides/anat3-spinal-cord/23.jpg", "lec": "Anatomy of the spinal cord", "n": 23}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-spinal-cord/23.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 23
+    }
+   ],
    "beyond": true,
    "options": [
     "Rostral spinocerebellar tract",
@@ -55269,7 +55640,18 @@ SINA.lectures["anat3-spinal-cord"] = {
   },
   {
    "q": "Which modalities does the DCML pathway carry?",
-   "slides": [{"src": "files/slides/anat3-spinal-cord/43.jpg", "lec": "Anatomy of the spinal cord", "n": 43}, {"src": "files/slides/anat3-spinal-cord/26.jpg", "lec": "Anatomy of the spinal cord", "n": 26}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-spinal-cord/43.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 43
+    },
+    {
+     "src": "files/slides/anat3-spinal-cord/26.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 26
+    }
+   ],
    "options": [
     "Crude touch and pressure",
     "Auditory sensations",
@@ -55334,7 +55716,18 @@ SINA.lectures["anat3-spinal-cord"] = {
   },
   {
    "q": "Where do first-order DCML neurons from the upper limb synapse in the medulla?",
-   "slides": [{"src": "files/slides/anat3-spinal-cord/25.jpg", "lec": "Anatomy of the spinal cord", "n": 25}, {"src": "files/slides/anat3-spinal-cord/26.jpg", "lec": "Anatomy of the spinal cord", "n": 26}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-spinal-cord/25.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 25
+    },
+    {
+     "src": "files/slides/anat3-spinal-cord/26.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 26
+    }
+   ],
    "options": [
     "Nucleus cuneatus",
     "Ventral posterolateral nucleus",
@@ -55658,7 +56051,18 @@ SINA.lectures["anat3-spinal-cord"] = {
   },
   {
    "q": "Which tracts carry conscious sensation to the cerebral cortex?",
-   "slides": [{"src": "files/slides/anat3-spinal-cord/26.jpg", "lec": "Anatomy of the spinal cord", "n": 26}, {"src": "files/slides/anat3-spinal-cord/23.jpg", "lec": "Anatomy of the spinal cord", "n": 23}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-spinal-cord/26.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 26
+    },
+    {
+     "src": "files/slides/anat3-spinal-cord/23.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 23
+    }
+   ],
    "options": [
     "Posterior spinocerebellar tract",
     "Anterior spinothalamic tract",
@@ -55727,7 +56131,13 @@ SINA.lectures["anat3-spinal-cord"] = {
   },
   {
    "q": "Where do first-order DCML neurons synapse in the medulla?",
-   "slides": [{"src": "files/slides/anat3-spinal-cord/26.jpg", "lec": "Anatomy of the spinal cord", "n": 26}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-spinal-cord/26.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 26
+    }
+   ],
    "options": [
     "Nucleus cuneatus",
     "Ventral posterolateral nucleus",
@@ -55796,7 +56206,13 @@ SINA.lectures["anat3-spinal-cord"] = {
   },
   {
    "q": "Which spinothalamic tract carries pain and temperature?",
-   "slides": [{"src": "files/slides/anat3-spinal-cord/25.jpg", "lec": "Anatomy of the spinal cord", "n": 25}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-spinal-cord/25.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 25
+    }
+   ],
    "options": [
     "Both spinothalamic tracts equally",
     "Lateral spinothalamic tract",
@@ -55836,7 +56252,13 @@ SINA.lectures["anat3-spinal-cord"] = {
   },
   {
    "q": "How do third-order neurons of the anterolateral system reach the cortex?",
-   "slides": [{"src": "files/slides/anat3-spinal-cord/26.jpg", "lec": "Anatomy of the spinal cord", "n": 26}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-spinal-cord/26.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 26
+    }
+   ],
    "beyond": true,
    "options": [
     "By decussating in the spinal cord",
@@ -56447,7 +56869,13 @@ SINA.lectures["anat3-spinal-cord"] = {
   },
   {
    "q": "After a hemisection of the cord, which loss appears on the same side, below the lesion?",
-   "slides": [{"src": "files/slides/anat3-spinal-cord/43.jpg", "lec": "Anatomy of the spinal cord", "n": 43}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-spinal-cord/43.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 43
+    }
+   ],
    "options": [
     "Pain and temperature",
     "Flaccid paralysis",
@@ -56507,7 +56935,13 @@ SINA.lectures["anat3-spinal-cord"] = {
   },
   {
    "q": "Which descending tract carries 85 to 90% of the fibres from the motor cortex to the cord?",
-   "slides": [{"src": "files/slides/anat3-spinal-cord/27.jpg", "lec": "Anatomy of the spinal cord", "n": 27}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-spinal-cord/27.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 27
+    }
+   ],
    "options": [
     "Rubrospinal",
     "Lateral corticospinal",
@@ -56777,7 +57211,18 @@ SINA.lectures["anat3-spinal-cord"] = {
   },
   {
    "q": "A 40-year-old roofer falls and fractures the body of the L3 vertebra; a bone fragment is pushed back into the spinal canal. Which nervous structure lies at that level and is at risk?",
-   "slides": [{"src": "files/slides/anat3-spinal-cord/15.jpg", "lec": "Anatomy of the spinal cord", "n": 15}, {"src": "files/slides/anat3-spinal-cord/12.jpg", "lec": "Anatomy of the spinal cord", "n": 12}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-spinal-cord/15.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 15
+    },
+    {
+     "src": "files/slides/anat3-spinal-cord/12.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 12
+    }
+   ],
    "options": [
     "The lateral horns of the lumbar cord",
     "The conus medullaris, where the cord ends",
@@ -56832,7 +57277,13 @@ SINA.lectures["anat3-spinal-cord"] = {
   },
   {
    "q": "A trainee must take CSF from a febrile newborn. He knows that in an adult a needle at the L3 level meets only roots that slip aside. Why can he not rely on that at the L3 level in this baby?",
-   "slides": [{"src": "files/slides/anat3-spinal-cord/09.jpg", "lec": "Anatomy of the spinal cord", "n": 9}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-spinal-cord/09.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 9
+    }
+   ],
    "options": [
     "At birth the roots are not yet formed, so nothing pushes them aside",
     "At birth the meninges end at L3, so no CSF lies at that level",
@@ -56887,7 +57338,18 @@ SINA.lectures["anat3-spinal-cord"] = {
   },
   {
    "q": "A 30-year-old man has months of weakness and wasting in his right forearm and hand. Touch, pain and vibration are normal everywhere, and his trunk muscles are strong. MRI shows a lesion confined to the grey matter on one side of the cord. Which statements fit? (choose all)",
-   "slides": [{"src": "files/slides/anat3-spinal-cord/21.jpg", "lec": "Anatomy of the spinal cord", "n": 21}, {"src": "files/slides/anat3-spinal-cord/15.jpg", "lec": "Anatomy of the spinal cord", "n": 15}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-spinal-cord/21.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 21
+    },
+    {
+     "src": "files/slides/anat3-spinal-cord/15.jpg",
+     "lec": "Anatomy of the spinal cord",
+     "n": 15
+    }
+   ],
    "options": [
     "It lies within the lumbar enlargement, L1 to S3",
     "It involves the medial group of motor neurons",
@@ -61705,7 +62167,18 @@ SINA.lectures["anat3-cerebrum"] = {
   },
   {
    "q": "What is the primary function of the falx cerebri?",
-   "slides": [{"src": "files/slides/anat3-cerebrum/15.jpg", "lec": "Anatomy of the cerebrum", "n": 15}, {"src": "files/slides/anat3-cerebrum/10.jpg", "lec": "Anatomy of the cerebrum", "n": 10}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/15.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 15
+    },
+    {
+     "src": "files/slides/anat3-cerebrum/10.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 10
+    }
+   ],
    "options": [
     "Regulation of sensory perception",
     "Motor control",
@@ -62099,11 +62572,24 @@ SINA.lectures["anat3-cerebrum"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/16.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Which fissure separates the frontal lobe from the parietal lobe?",
-   "slides": [{"src": "files/slides/anat3-cerebrum/18.jpg", "lec": "Anatomy of the cerebrum", "n": 18}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/18.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 18
+    }
+   ],
    "options": [
     "Lateral sulcus",
     "Pre-occipital notch",
@@ -62327,7 +62813,18 @@ SINA.lectures["anat3-cerebrum"] = {
   },
   {
    "q": "The lobe of the insula is located at the:",
-   "slides": [{"src": "files/slides/anat3-cerebrum/19.jpg", "lec": "Anatomy of the cerebrum", "n": 19}, {"src": "files/slides/anat3-cerebrum/29.jpg", "lec": "Anatomy of the cerebrum", "n": 29}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/19.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 19
+    },
+    {
+     "src": "files/slides/anat3-cerebrum/29.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 29
+    }
+   ],
    "options": [
     "Callosal sulcus",
     "Parieto occipital sulcus",
@@ -62685,7 +63182,13 @@ SINA.lectures["anat3-cerebrum"] = {
   },
   {
    "q": "The postcentral gyrus belongs to which lobe?",
-   "slides": [{"src": "files/slides/anat3-cerebrum/19.jpg", "lec": "Anatomy of the cerebrum", "n": 19}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/19.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 19
+    }
+   ],
    "options": [
     "Temporal lobe",
     "Occipital lobe",
@@ -63843,11 +64346,24 @@ SINA.lectures["anat3-cerebrum"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/43.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 43
+    }
+   ]
   },
   {
    "q": "Which is NOT a component of the limbic system?",
-   "slides": [{"src": "files/slides/anat3-cerebrum/41.jpg", "lec": "Anatomy of the cerebrum", "n": 41}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/41.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 41
+    }
+   ],
    "beyond": true,
    "options": [
     "Cingulate gyrus",
@@ -63979,7 +64495,18 @@ SINA.lectures["anat3-cerebrum"] = {
   },
   {
    "q": "What gives white matter its colour?",
-   "slides": [{"src": "files/slides/anat3-cerebrum/38.jpg", "lec": "Anatomy of the cerebrum", "n": 38}, {"src": "files/slides/anat3-cerebrum/37.jpg", "lec": "Anatomy of the cerebrum", "n": 37}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/38.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 38
+    },
+    {
+     "src": "files/slides/anat3-cerebrum/37.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 37
+    }
+   ],
    "beyond": true,
    "options": [
     "Myelin around axons",
@@ -64600,7 +65127,18 @@ SINA.lectures["anat3-cerebrum"] = {
   },
   {
    "q": "The caudate nucleus and the putamen, separated by the internal capsule but functionally linked, form the:",
-   "slides": [{"src": "files/slides/anat3-cerebrum/41.jpg", "lec": "Anatomy of the cerebrum", "n": 41}, {"src": "files/slides/anat3-cerebrum/44.jpg", "lec": "Anatomy of the cerebrum", "n": 44}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/41.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 41
+    },
+    {
+     "src": "files/slides/anat3-cerebrum/44.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 44
+    }
+   ],
    "beyond": true,
    "options": [
     "Neostriatum",
@@ -64745,7 +65283,13 @@ SINA.lectures["anat3-cerebrum"] = {
   },
   {
    "q": "What is the shape of the caudate nucleus?",
-   "slides": [{"src": "files/slides/anat3-cerebrum/42.jpg", "lec": "Anatomy of the cerebrum", "n": 42}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/42.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 42
+    }
+   ],
    "options": [
     "Biconvex lens",
     "Comma-shaped",
@@ -64812,7 +65356,18 @@ SINA.lectures["anat3-cerebrum"] = {
   },
   {
    "q": "How many parts does the caudate nucleus have, and which part reaches down into the temporal lobe?",
-   "slides": [{"src": "files/slides/anat3-cerebrum/42.jpg", "lec": "Anatomy of the cerebrum", "n": 42}, {"src": "files/slides/anat3-cerebrum/43.jpg", "lec": "Anatomy of the cerebrum", "n": 43}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/42.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 42
+    },
+    {
+     "src": "files/slides/anat3-cerebrum/43.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 43
+    }
+   ],
    "options": [
     "One; Anterior",
     "Two; Body",
@@ -64879,7 +65434,13 @@ SINA.lectures["anat3-cerebrum"] = {
   },
   {
    "q": "In which lobe does the caudate nucleus end?",
-   "slides": [{"src": "files/slides/anat3-cerebrum/43.jpg", "lec": "Anatomy of the cerebrum", "n": 43}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/43.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 43
+    }
+   ],
    "options": [
     "Temporal lobe",
     "Occipital lobe",
@@ -64946,7 +65507,13 @@ SINA.lectures["anat3-cerebrum"] = {
   },
   {
    "q": "Which part of the caudate nucleus forms the lateral wall of the anterior horn of the lateral ventricle?",
-   "slides": [{"src": "files/slides/anat3-cerebrum/43.jpg", "lec": "Anatomy of the cerebrum", "n": 43}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/43.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 43
+    }
+   ],
    "options": [
     "Putamen",
     "Body",
@@ -65084,7 +65651,18 @@ SINA.lectures["anat3-cerebrum"] = {
   },
   {
    "q": "Which of the following nuclei is not a part of the lenticular nucleus?",
-   "slides": [{"src": "files/slides/anat3-cerebrum/41.jpg", "lec": "Anatomy of the cerebrum", "n": 41}, {"src": "files/slides/anat3-cerebrum/46.jpg", "lec": "Anatomy of the cerebrum", "n": 46}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/41.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 41
+    },
+    {
+     "src": "files/slides/anat3-cerebrum/46.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 46
+    }
+   ],
    "options": [
     "Internal globus pallidus, GPi",
     "Putamen",
@@ -65151,7 +65729,13 @@ SINA.lectures["anat3-cerebrum"] = {
   },
   {
    "q": "Which part of the lenticular nucleus is divided into External Globus Pallidus (GPe) and Internal Globus Pallidus (GPi)?",
-   "slides": [{"src": "files/slides/anat3-cerebrum/45.jpg", "lec": "Anatomy of the cerebrum", "n": 45}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/45.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 45
+    }
+   ],
    "options": [
     "Medial side",
     "Putamen",
@@ -65218,7 +65802,13 @@ SINA.lectures["anat3-cerebrum"] = {
   },
   {
    "q": "What separates the external and internal segments of the globus pallidus?",
-   "slides": [{"src": "files/slides/anat3-cerebrum/45.jpg", "lec": "Anatomy of the cerebrum", "n": 45}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/45.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 45
+    }
+   ],
    "options": [
     "Cerebral peduncle",
     "Medial medullary lamina",
@@ -65349,7 +65939,18 @@ SINA.lectures["anat3-cerebrum"] = {
   },
   {
    "q": "Where is the substantia nigra compacta (SNc) located, and what neurotransmitter does it primarily secrete?",
-   "slides": [{"src": "files/slides/anat3-cerebrum/41.jpg", "lec": "Anatomy of the cerebrum", "n": 41}, {"src": "files/slides/anat3-cerebrum/40.jpg", "lec": "Anatomy of the cerebrum", "n": 40}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/41.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 41
+    },
+    {
+     "src": "files/slides/anat3-cerebrum/40.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 40
+    }
+   ],
    "beyond": true,
    "options": [
     "Brainstem; Norepinephrine",
@@ -65479,11 +66080,24 @@ SINA.lectures["anat3-cerebrum"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/47.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 47
+    }
+   ]
   },
   {
    "q": "The substantia nigra belongs functionally to the basal ganglia despite lying in which part of the brain?",
-   "slides": [{"src": "files/slides/anat3-cerebrum/41.jpg", "lec": "Anatomy of the cerebrum", "n": 41}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/41.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 41
+    }
+   ],
    "options": [
     "Midbrain",
     "Cerebellum",
@@ -65619,7 +66233,13 @@ SINA.lectures["anat3-cerebrum"] = {
   },
   {
    "q": "What is the main role of the output nuclei (GPi and SNr)?",
-   "slides": [{"src": "files/slides/anat3-cerebrum/49.jpg", "lec": "Anatomy of the cerebrum", "n": 49}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/49.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 49
+    }
+   ],
    "beyond": true,
    "options": [
     "Receive impulses for movement",
@@ -65819,7 +66439,18 @@ SINA.lectures["anat3-cerebrum"] = {
   },
   {
    "q": "Which abnormal movement disorders are associated with basal ganglia:",
-   "slides": [{"src": "files/slides/anat3-cerebrum/46.jpg", "lec": "Anatomy of the cerebrum", "n": 46}, {"src": "files/slides/anat3-cerebrum/41.jpg", "lec": "Anatomy of the cerebrum", "n": 41}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/46.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 46
+    },
+    {
+     "src": "files/slides/anat3-cerebrum/41.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 41
+    }
+   ],
    "options": [
     "Myasthenia gravis",
     "Cerebellar ataxia",
@@ -65952,7 +66583,13 @@ SINA.lectures["anat3-cerebrum"] = {
   },
   {
    "q": "What may result from a stroke in the right motor cortex?",
-   "slides": [{"src": "files/slides/anat3-cerebrum/51.jpg", "lec": "Anatomy of the cerebrum", "n": 51}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/51.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 51
+    }
+   ],
    "options": [
     "Left-sided weakness",
     "Right-sided weakness",
@@ -66498,7 +67135,14 @@ SINA.lectures["anat3-cerebrum"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/57.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 57
+    }
+   ]
   },
   {
    "q": "A patient understands speech normally but cannot produce fluent speech. Which area is damaged?",
@@ -66775,7 +67419,18 @@ SINA.lectures["anat3-cerebrum"] = {
   },
   {
    "q": "Why does a small internal capsule lesion give a proportional hemiplegia?",
-   "slides": [{"src": "files/slides/anat3-cerebrum/55.jpg", "lec": "Anatomy of the cerebrum", "n": 55}, {"src": "files/slides/anat3-cerebrum/68.jpg", "lec": "Anatomy of the cerebrum", "n": 68}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/55.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 55
+    },
+    {
+     "src": "files/slides/anat3-cerebrum/68.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 68
+    }
+   ],
    "beyond": true,
    "options": [
     "The capsule is grey matter",
@@ -66836,7 +67491,18 @@ SINA.lectures["anat3-cerebrum"] = {
   },
   {
    "q": "A 58-year-old right-handed man suddenly struggles to produce words, though he follows spoken commands well. His right face and right hand are weak, but his right leg is strong. Where is the lesion?",
-   "slides": [{"src": "files/slides/anat3-cerebrum/54.jpg", "lec": "Anatomy of the cerebrum", "n": 54}, {"src": "files/slides/anat3-cerebrum/52.jpg", "lec": "Anatomy of the cerebrum", "n": 52}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/54.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 54
+    },
+    {
+     "src": "files/slides/anat3-cerebrum/52.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 52
+    }
+   ],
    "options": [
     "Left temporal cortex: Wernicke's area and the nearby auditory area",
     "Left internal capsule, where all the motor fibres are packed together",
@@ -66891,7 +67557,13 @@ SINA.lectures["anat3-cerebrum"] = {
   },
   {
    "q": "A 66-year-old woman with Parkinson's disease asks what has gone wrong in her brain. Her neurologist explains that one group of neurons has died, and proposes deep brain stimulation of a different nucleus. Which pair is correct?",
-   "slides": [{"src": "files/slides/anat3-cerebrum/46.jpg", "lec": "Anatomy of the cerebrum", "n": 46}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/46.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 46
+    }
+   ],
    "beyond": true,
    "options": [
     "Lost: putamen in the forebrain; stimulated: the subthalamic nucleus",
@@ -66947,7 +67619,18 @@ SINA.lectures["anat3-cerebrum"] = {
   },
   {
    "q": "During removal of a tumour beneath the corpus callosum, both fornices of a 45-year-old man are cut. Afterwards he cannot form new memories, while his speech, strength and vision are normal. Which statements explain his deficit? (choose all)",
-   "slides": [{"src": "files/slides/anat3-cerebrum/34.jpg", "lec": "Anatomy of the cerebrum", "n": 34}, {"src": "files/slides/anat3-cerebrum/35.jpg", "lec": "Anatomy of the cerebrum", "n": 35}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-cerebrum/34.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 34
+    },
+    {
+     "src": "files/slides/anat3-cerebrum/35.jpg",
+     "lec": "Anatomy of the cerebrum",
+     "n": 35
+    }
+   ],
    "beyond": true,
    "options": [
     "The fornix is the largest output pathway of the hippocampus",
@@ -70903,7 +71586,14 @@ SINA.lectures["anat3-diencephalon"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-diencephalon/22.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "Where does the stria medullaris thalami run?",
@@ -70963,7 +71653,14 @@ SINA.lectures["anat3-diencephalon"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-diencephalon/22.jpg",
+     "lec": "Anatomy of the diencephalon",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "Dysfunction of the epithalamus is associated with which of the following?",
@@ -87489,7 +88186,18 @@ SINA.lectures["anat3-ventricles"] = {
   },
   {
    "q": "What is the primary mechanical function of cerebrospinal fluid (CSF)?",
-   "slides": [{"src": "files/slides/anat3-ventricles/42.jpg", "lec": "Anatomy of the ventricles and CSF", "n": 42}, {"src": "files/slides/anat3-ventricles/45.jpg", "lec": "Anatomy of the ventricles and CSF", "n": 45}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ventricles/42.jpg",
+     "lec": "Anatomy of the ventricles and CSF",
+     "n": 42
+    },
+    {
+     "src": "files/slides/anat3-ventricles/45.jpg",
+     "lec": "Anatomy of the ventricles and CSF",
+     "n": 45
+    }
+   ],
    "options": [
     "Brain protection",
     "Blood filtration",
@@ -87662,7 +88370,13 @@ SINA.lectures["anat3-ventricles"] = {
   },
   {
    "q": "Which ventricle is responsible for producing the majority of cerebrospinal fluid (CSF)?",
-   "slides": [{"src": "files/slides/anat3-ventricles/48.jpg", "lec": "Anatomy of the ventricles and CSF", "n": 48}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ventricles/48.jpg",
+     "lec": "Anatomy of the ventricles and CSF",
+     "n": 48
+    }
+   ],
    "beyond": true,
    "options": [
     "Third ventricle",
@@ -87736,7 +88450,13 @@ SINA.lectures["anat3-ventricles"] = {
   },
   {
    "q": "What is the function of the choroid plexus in the ventricles?",
-   "slides": [{"src": "files/slides/anat3-ventricles/36.jpg", "lec": "Anatomy of the ventricles and CSF", "n": 36}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ventricles/36.jpg",
+     "lec": "Anatomy of the ventricles and CSF",
+     "n": 36
+    }
+   ],
    "options": [
     "Motor coordination",
     "Sensory perception",
@@ -87974,7 +88694,13 @@ SINA.lectures["anat3-ventricles"] = {
   },
   {
    "q": "Which ventricle is positioned between the diencephalon and the mesencephalon?",
-   "slides": [{"src": "files/slides/anat3-ventricles/24.jpg", "lec": "Anatomy of the ventricles and CSF", "n": 24}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ventricles/24.jpg",
+     "lec": "Anatomy of the ventricles and CSF",
+     "n": 24
+    }
+   ],
    "beyond": true,
    "options": [
     "Third ventricle",
@@ -88018,7 +88744,13 @@ SINA.lectures["anat3-ventricles"] = {
     "1": [
      {
       "q": "Which brain vesicle's cavity becomes the cerebral aqueduct?",
-      "slides": [{"src": "files/slides/anat3-ventricles/28.jpg", "lec": "Anatomy of the ventricles and CSF", "n": 28}],
+      "slides": [
+       {
+        "src": "files/slides/anat3-ventricles/28.jpg",
+        "lec": "Anatomy of the ventricles and CSF",
+        "n": 28
+       }
+      ],
       "options": [
        "Cerebral hemispheres",
        "Diencephalon",
@@ -88295,7 +89027,13 @@ SINA.lectures["anat3-ventricles"] = {
   },
   {
    "q": "Which meningeal layer is avascular and covers the surface of the brain?",
-   "slides": [{"src": "files/slides/anat3-ventricles/42.jpg", "lec": "Anatomy of the ventricles and CSF", "n": 42}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ventricles/42.jpg",
+     "lec": "Anatomy of the ventricles and CSF",
+     "n": 42
+    }
+   ],
    "options": [
     "Arachnoid mater",
     "Dura mater",
@@ -88423,7 +89161,14 @@ SINA.lectures["anat3-ventricles"] = {
     "label": "Pr Rghioui test",
     "url": "https://drive.google.com/file/d/1UNL7SQ7gxpvCTgZ0zLZOFk7MlIEV9wj4/view?usp=drivesdk",
     "linkText": "Pr Rghioui's test 2"
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-ventricles/41.jpg",
+     "lec": "Ventricles and CSF",
+     "n": 41
+    }
+   ]
   },
   {
    "q": "Which space is filled with cerebrospinal fluid and located between the arachnoid and pia mater?",
@@ -88658,7 +89403,14 @@ SINA.lectures["anat3-ventricles"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-ventricles/37.jpg",
+     "lec": "Ventricles and CSF",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "What happens in communicating hydrocephalus?",
@@ -88745,7 +89497,18 @@ SINA.lectures["anat3-ventricles"] = {
   },
   {
    "q": "Which treatment involves creating a new pathway for cerebrospinal fluid flow in non-communicating hydrocephalus?",
-   "slides": [{"src": "files/slides/anat3-ventricles/56.jpg", "lec": "Anatomy of the ventricles and CSF", "n": 56}, {"src": "files/slides/anat3-ventricles/57.jpg", "lec": "Anatomy of the ventricles and CSF", "n": 57}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ventricles/56.jpg",
+     "lec": "Anatomy of the ventricles and CSF",
+     "n": 56
+    },
+    {
+     "src": "files/slides/anat3-ventricles/57.jpg",
+     "lec": "Anatomy of the ventricles and CSF",
+     "n": 57
+    }
+   ],
    "options": [
     "Lumbar puncture",
     "Cisternal drainage",
@@ -88929,7 +89692,13 @@ SINA.lectures["anat3-ventricles"] = {
   },
   {
    "q": "How many times is cerebrospinal fluid (CSF) completely renewed in the average young adult per day?",
-   "slides": [{"src": "files/slides/anat3-ventricles/51.jpg", "lec": "Anatomy of the ventricles and CSF", "n": 51}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ventricles/51.jpg",
+     "lec": "Anatomy of the ventricles and CSF",
+     "n": 51
+    }
+   ],
    "beyond": true,
    "options": [
     "Twice",
@@ -89063,11 +89832,29 @@ SINA.lectures["anat3-ventricles"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-ventricles/41.jpg",
+     "lec": "Ventricles and CSF",
+     "n": 41
+    }
+   ]
   },
   {
    "q": "The lateral ventricle communicates with the third ventricle by",
-   "slides": [{"src": "files/slides/anat3-ventricles/24.jpg", "lec": "Anatomy of the ventricles and CSF", "n": 24}, {"src": "files/slides/anat3-ventricles/11.jpg", "lec": "Anatomy of the ventricles and CSF", "n": 11}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ventricles/24.jpg",
+     "lec": "Anatomy of the ventricles and CSF",
+     "n": 24
+    },
+    {
+     "src": "files/slides/anat3-ventricles/11.jpg",
+     "lec": "Anatomy of the ventricles and CSF",
+     "n": 11
+    }
+   ],
    "options": [
     "Jugular foramen",
     "Foramen ovale",
@@ -89268,7 +90055,13 @@ SINA.lectures["anat3-ventricles"] = {
   },
   {
    "q": "Which structure forms the lowest part of the anterior wall of the third ventricle?",
-   "slides": [{"src": "files/slides/anat3-ventricles/25.jpg", "lec": "Anatomy of the ventricles and CSF", "n": 25}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ventricles/25.jpg",
+     "lec": "Anatomy of the ventricles and CSF",
+     "n": 25
+    }
+   ],
    "options": [
     "Lamina terminalis",
     "Posterior commissure",
@@ -89449,7 +90242,14 @@ SINA.lectures["anat3-ventricles"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/anat3-ventricles/09.jpg",
+     "lec": "Ventricles and CSF",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Which dural venous sinus receives most of the absorbed CSF?",
@@ -89565,7 +90365,13 @@ SINA.lectures["anat3-ventricles"] = {
   },
   {
    "q": "A mass raises intracranial pressure. What happens to the basal cisterns?",
-   "slides": [{"src": "files/slides/anat3-ventricles/52.jpg", "lec": "Anatomy of the ventricles and CSF", "n": 52}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ventricles/52.jpg",
+     "lec": "Anatomy of the ventricles and CSF",
+     "n": 52
+    }
+   ],
    "options": [
     "They fill with blood",
     "They are effaced",
@@ -89625,7 +90431,18 @@ SINA.lectures["anat3-ventricles"] = {
   },
   {
    "q": "A 35-year-old woman has headaches. MRI shows a small mass plugging the left interventricular foramen of Monro; the right foramen is open. Which cavities do you expect to enlarge?",
-   "slides": [{"src": "files/slides/anat3-ventricles/48.jpg", "lec": "Anatomy of the ventricles and CSF", "n": 48}, {"src": "files/slides/anat3-ventricles/11.jpg", "lec": "Anatomy of the ventricles and CSF", "n": 11}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ventricles/48.jpg",
+     "lec": "Anatomy of the ventricles and CSF",
+     "n": 48
+    },
+    {
+     "src": "files/slides/anat3-ventricles/11.jpg",
+     "lec": "Anatomy of the ventricles and CSF",
+     "n": 11
+    }
+   ],
    "options": [
     "The third ventricle only",
     "Both lateral ventricles",
@@ -89683,7 +90500,18 @@ SINA.lectures["anat3-ventricles"] = {
   },
   {
    "q": "A 4-year-old girl has a posterior fossa mass that closes the median aperture of Magendie and both apertures of Luschka. Which statements are correct? (choose all)",
-   "slides": [{"src": "files/slides/anat3-ventricles/34.jpg", "lec": "Anatomy of the ventricles and CSF", "n": 34}, {"src": "files/slides/anat3-ventricles/56.jpg", "lec": "Anatomy of the ventricles and CSF", "n": 56}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ventricles/34.jpg",
+     "lec": "Anatomy of the ventricles and CSF",
+     "n": 34
+    },
+    {
+     "src": "files/slides/anat3-ventricles/56.jpg",
+     "lec": "Anatomy of the ventricles and CSF",
+     "n": 56
+    }
+   ],
    "options": [
     "The ventricles enlarge because the choroid plexus makes extra CSF",
     "The fourth ventricle stays normal, since the block lies at its exits",
@@ -89746,7 +90574,18 @@ SINA.lectures["anat3-ventricles"] = {
   },
   {
    "q": "Months after a subarachnoid haemorrhage, a 60-year-old man's MRI shows all four ventricles enlarged. The aqueduct and the apertures of the fourth ventricle are open, and there is no choroid plexus tumour. Where is the fault, and which treatment fits?",
-   "slides": [{"src": "files/slides/anat3-ventricles/54.jpg", "lec": "Anatomy of the ventricles and CSF", "n": 54}, {"src": "files/slides/anat3-ventricles/56.jpg", "lec": "Anatomy of the ventricles and CSF", "n": 56}],
+   "slides": [
+    {
+     "src": "files/slides/anat3-ventricles/54.jpg",
+     "lec": "Anatomy of the ventricles and CSF",
+     "n": 54
+    },
+    {
+     "src": "files/slides/anat3-ventricles/56.jpg",
+     "lec": "Anatomy of the ventricles and CSF",
+     "n": 56
+    }
+   ],
    "options": [
     "Arachnoid granulations; a ventriculoperitoneal shunt",
     "Choroid plexus; a ventriculoperitoneal shunt",
@@ -109097,7 +109936,14 @@ SINA.lectures["anat3-skull-tutorial"] = {
     "url": "https://drive.google.com/file/d/1KBuQzz1PVT0QpRBdhzC155fZKJmXSFtN/view?usp=drivesdk",
     "linkText": "Pr Rghioui's test 1"
    },
-   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/15.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "What is the shape of the temporal squama (pars squamosa) of the temporal bone?",
@@ -110817,7 +111663,14 @@ SINA.lectures["anat3-skull-tutorial"] = {
      }
     ]
    },
-   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/15.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "What is the sagittal arch of the vault used to evaluate?",
@@ -110885,7 +111738,14 @@ SINA.lectures["anat3-skull-tutorial"] = {
      }
     ]
    },
-   "extra": "Pr Rghioui's test: not in the tutorial, but good practice"
+   "extra": "Pr Rghioui's test: not in the tutorial, but good practice",
+   "slides": [
+    {
+     "src": "files/slides/anat3-skull-tutorial/15.jpg",
+     "lec": "Neuroanatomy tutorial: osteology of the skull",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Which sutures are part of the coronal arch's anterior branches?",

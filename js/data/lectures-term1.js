@@ -808,7 +808,14 @@ SINA.lectures["term1-intro"] = {
     "algia-vs-centesis",
     "arthr-vs-ather"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-intro/41.jpg",
+     "lec": "Introduction to medical terminology",
+     "n": 41
+    }
+   ]
   },
   {
    "q": "Check the correct colour combining forms:",
@@ -1867,7 +1874,14 @@ SINA.lectures["term1-cardio"] = {
     null,
     "ather-vs-atri"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/23.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "Thrombolysis means:",
@@ -1896,7 +1910,14 @@ SINA.lectures["term1-cardio"] = {
     "lysis-vs-ectomy",
     "thromb-vs-phleb"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/37.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "Which layer of the heart is the visceral layer of the pericardium?",
@@ -1925,7 +1946,14 @@ SINA.lectures["term1-cardio"] = {
     "heart-layers",
     "visceral-vs-parietal"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/43.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 43
+    }
+   ]
   },
   {
    "q": "Mild-to-severe chest pain caused by ischemia of the myocardium is:",
@@ -2098,7 +2126,14 @@ SINA.lectures["term1-cardio"] = {
     "intra-vs-atrio",
     "intra-vs-peri"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/37.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "Aneurysmorrhaphy is the surgical:",
@@ -2499,7 +2534,14 @@ SINA.lectures["term1-cardio"] = {
     "paper": "y1-term-exam",
     "label": "Terminology exam S1"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/41.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 41
+    }
+   ]
   },
   {
    "q": "Myocardial Infarction (MI) is:",
@@ -2642,7 +2684,14 @@ SINA.lectures["term1-cardio"] = {
     "paper": "y1-term-exam",
     "label": "Terminology exam S1"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-cardio/23.jpg",
+     "lec": "Cardiovascular system terminology",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "Which layer of the heart wall does the arrow mark?",
@@ -4788,7 +4837,14 @@ SINA.lectures["term1-gi"] = {
     null,
     "enter-vs-col"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-gi/07.jpg",
+     "lec": "Digestive system terminology",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Which combining form means gums?",
@@ -7031,7 +7087,14 @@ SINA.lectures["term1-endocrine"] = {
     "paper": "y1-term-exam",
     "label": "Terminology final exam"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-endocrine/27.jpg",
+     "lec": "Endocrine system terminology",
+     "n": 27
+    }
+   ]
   },
   {
    "q": "What does the arrow on the diagram point to?",
@@ -9317,7 +9380,14 @@ SINA.lectures["term1-immune"] = {
     "autoimmune-vs-deficiency",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/14.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Tolerance means:",
@@ -9386,7 +9456,14 @@ SINA.lectures["term1-immune"] = {
     "hypo-vs-hyper",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/11.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "A pathogen is:",
@@ -9451,7 +9528,14 @@ SINA.lectures["term1-immune"] = {
     "poiesis-vs-pathy",
     "poiesis-vs-therapy"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/21.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "Surgical removal of the spleen is called:",
@@ -9538,7 +9622,14 @@ SINA.lectures["term1-immune"] = {
     null,
     "root-mixup"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/23.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "Which combining forms are correctly matched?",
@@ -9572,7 +9663,14 @@ SINA.lectures["term1-immune"] = {
     null,
     "onc-vs-immun"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/pg24.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "The lymph nodes located in the groin are the:",
@@ -9630,7 +9728,14 @@ SINA.lectures["term1-immune"] = {
     "tonsil-location",
     "tonsil-location"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/pg35.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 35
+    }
+   ]
   },
   {
    "q": "Proteins that fight viruses by slowing or stopping their multiplication and signal other cells to raise their defences are:",
@@ -9659,7 +9764,14 @@ SINA.lectures["term1-immune"] = {
     "interferon-vs-antibody",
     "interferon-vs-antigen"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/pg33.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 33
+    }
+   ]
   },
   {
    "q": "Angiogenesis is the process by which a tumour:",
@@ -9688,7 +9800,14 @@ SINA.lectures["term1-immune"] = {
     "angiogenesis-meaning",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/pg18.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Which immunity is produced by injecting ready-made antibodies?",
@@ -9717,7 +9836,14 @@ SINA.lectures["term1-immune"] = {
     null,
     "tolerance-meaning"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-immune/29.jpg",
+     "lec": "Immune and lymphatic system terminology",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "A subjective description of a manifestation of disease, as the patient tells it to the doctor, is a:",
@@ -10515,7 +10641,14 @@ SINA.lectures["term1-repro"] = {
     "paper": "y1-term-exam",
     "label": "Medical terminology exam"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/34.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 34
+    }
+   ]
   },
   {
    "q": "Concerning the hysterotomy:",
@@ -10642,7 +10775,14 @@ SINA.lectures["term1-repro"] = {
     "paper": "y1-term-exam",
     "label": "Medical terminology exam"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/term1-repro/21.jpg",
+     "lec": "Reproductive system terminology",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "The perineum lies between the:",

@@ -446,7 +446,14 @@ SINA.lectures["pubhealth1-intro"] = {
    ],
    "level": "understanding",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/17.jpg",
+     "lec": "Introduction to public health",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "What is the difference between public health and traditional clinical medicine?",
@@ -731,7 +738,14 @@ SINA.lectures["pubhealth1-intro"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/19.jpg",
+     "lec": "Introduction to public health",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "What does the box at the arrow stand for?",
@@ -828,7 +842,14 @@ SINA.lectures["pubhealth1-intro"] = {
    ],
    "level": "understanding",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/27.jpg",
+     "lec": "Introduction to public health",
+     "n": 27
+    }
+   ]
   },
   {
    "q": "Which era and period pairs match the lecture?",
@@ -1132,7 +1153,14 @@ SINA.lectures["pubhealth1-intro"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/30.jpg",
+     "lec": "Introduction to public health",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "Cholera in early-1800s London was commonly blamed on bad air from rotting organic matter. What did John Snow's research show to be the source?",
@@ -1161,7 +1189,14 @@ SINA.lectures["pubhealth1-intro"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/53.jpg",
+     "lec": "Introduction to public health",
+     "n": 53
+    }
+   ]
   },
   {
    "q": "Which order of steps does the lecture give for the public health approach illustrated by John Snow?",
@@ -1190,7 +1225,14 @@ SINA.lectures["pubhealth1-intro"] = {
    ],
    "level": "understanding",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/47.jpg",
+     "lec": "Introduction to public health",
+     "n": 47
+    }
+   ]
   },
   {
    "q": "Snow mapped the 1854 cluster of cholera cases together with the locations of the water pumps. Which step of the public health approach does this map serve?",
@@ -1219,7 +1261,14 @@ SINA.lectures["pubhealth1-intro"] = {
    ],
    "level": "application",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/51.jpg",
+     "lec": "Introduction to public health",
+     "n": 51
+    }
+   ]
   },
   {
    "q": "Which pillar of public health sits at the arrow?",
@@ -1396,7 +1445,14 @@ SINA.lectures["pubhealth1-intro"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/35.jpg",
+     "lec": "Introduction to public health",
+     "n": 35
+    }
+   ]
   },
   {
    "q": "A health department systematically collects and analyzes information on its communities and makes it available. Which core public health function is this?",
@@ -1425,7 +1481,14 @@ SINA.lectures["pubhealth1-intro"] = {
    ],
    "level": "application",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/55.jpg",
+     "lec": "Introduction to public health",
+     "n": 55
+    }
+   ]
   },
   {
    "q": "A physician tracks how common hypertension is in the community and contributes the data to evaluate local health policies. Which essential public health service is this?",
@@ -1454,7 +1517,14 @@ SINA.lectures["pubhealth1-intro"] = {
    ],
    "level": "application",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/58.jpg",
+     "lec": "Introduction to public health",
+     "n": 58
+    }
+   ]
   },
   {
    "q": "Which component of the schematic does the arrow indicate?",
@@ -1507,7 +1577,14 @@ SINA.lectures["pubhealth1-intro"] = {
    ],
    "level": "application",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-intro/62.jpg",
+     "lec": "Introduction to public health",
+     "n": 62
+    }
+   ]
   }
  ],
  "highYield": [
@@ -2667,7 +2744,14 @@ SINA.lectures["pubhealth1-determinants"] = {
    ],
    "level": "application",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-determinants/10.jpg",
+     "lec": "Determinants of health",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Which layer of determinants is labelled at the arrow?",
@@ -2730,7 +2814,14 @@ SINA.lectures["pubhealth1-determinants"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-determinants/16.jpg",
+     "lec": "Determinants of health",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "On which levels does the lecture say determinants of health are distributed?",
@@ -2795,7 +2886,14 @@ SINA.lectures["pubhealth1-determinants"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-determinants/20.jpg",
+     "lec": "Determinants of health",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "A town's only clinic has long waiting lists and poor-quality care. In the four-field model, this belongs to:",
@@ -2824,7 +2922,14 @@ SINA.lectures["pubhealth1-determinants"] = {
    ],
    "level": "application",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-determinants/20.jpg",
+     "lec": "Determinants of health",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "According to the Canadian Institute of Advanced Research, 2012, which group of determinants contributes most to health?",
@@ -2882,7 +2987,14 @@ SINA.lectures["pubhealth1-determinants"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-determinants/28.jpg",
+     "lec": "Determinants of health",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "What lies at the centre of the Dahlgren and Whitehead model of determinants?",
@@ -3124,7 +3236,14 @@ SINA.lectures["pubhealth1-determinants"] = {
    ],
    "level": "understanding",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-determinants/38.jpg",
+     "lec": "Determinants of health",
+     "n": 38
+    }
+   ]
   },
   {
    "q": "What does the lecture's conclusion call for?",
@@ -3158,7 +3277,14 @@ SINA.lectures["pubhealth1-determinants"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-determinants/39.jpg",
+     "lec": "Determinants of health",
+     "n": 39
+    }
+   ]
   },
   {
    "q": "Identify the determinants the arrow indicates.",
@@ -4078,7 +4204,14 @@ SINA.lectures["pubhealth1-approaches"] = {
     null,
     "prevention-vs-promotion-pillar"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-approaches/07.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "On the levels-of-prevention diagram, secondary prevention is aimed at:",
@@ -4666,7 +4799,14 @@ SINA.lectures["pubhealth1-approaches"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-approaches/19.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Which is NOT one of the five strategic pillars of health promotion action?",
@@ -4740,7 +4880,14 @@ SINA.lectures["pubhealth1-approaches"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-approaches/22.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "The arrow marks which element of the prevention model?",
@@ -4883,7 +5030,14 @@ SINA.lectures["pubhealth1-approaches"] = {
     "environment-physical-only",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-approaches/25.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 25
+    }
+   ]
   },
   {
    "q": "In health promotion, the most important characteristic of a community is:",
@@ -5057,7 +5211,14 @@ SINA.lectures["pubhealth1-approaches"] = {
     "reorient-vs-vertical",
     "reorient-vs-hospital"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-approaches/33.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 33
+    }
+   ]
   },
   {
    "q": "Which features describe disease prevention rather than health promotion?",
@@ -5130,7 +5291,14 @@ SINA.lectures["pubhealth1-approaches"] = {
     null,
     "promotion-screening"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-approaches/35.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 35
+    }
+   ]
   },
   {
    "q": "A cheap blood test detects a frequent, deadly disease years before symptoms. No treatment given early or late changes its course. A minister wants mass screening. What is the best advice?",
@@ -5184,7 +5352,14 @@ SINA.lectures["pubhealth1-approaches"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-approaches/13.jpg",
+     "lec": "Public health approaches: prevention and health promotion",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "A town wants to reduce childhood obesity. Which actions follow the health promotion approach rather than classic disease prevention?",
@@ -5726,7 +5901,14 @@ SINA.lectures["pubhealth1-indicators"] = {
     "paper": "y1-pubhealth-exam",
     "label": "Public health exam"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-indicators/07.jpg",
+     "lec": "Health indicators and measures of disease frequency",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "A health indicator is:",
@@ -6205,7 +6387,14 @@ SINA.lectures["pubhealth1-indicators"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-indicators/14.jpg",
+     "lec": "Health indicators and measures of disease frequency",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "When a report gives a prevalence without saying which type, it usually means:",
@@ -7838,7 +8027,14 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    ],
    "level": "recall",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-epidemiology/07.jpg",
+     "lec": "Introduction to epidemiology",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Centuries before Pasteur, which author explored the transmission of disease through contagion in a treatise on the plague?",
@@ -8117,7 +8313,14 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-epidemiology/03.jpg",
+     "lec": "Introduction to epidemiology",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "In the roots of the word epidemiology, what does 'demos' mean?",
@@ -8366,7 +8569,13 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "slides": [],
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-epidemiology/23.jpg",
+     "lec": "Introduction to epidemiology",
+     "n": 23
+    }
+   ],
    "followUps": {}
   },
   {
@@ -8510,7 +8719,14 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-epidemiology/26.jpg",
+     "lec": "Introduction to epidemiology",
+     "n": 26
+    }
+   ]
   },
   {
    "q": "Which are objectives of epidemiology, according to the lecture?",
@@ -8544,7 +8760,14 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-epidemiology/27.jpg",
+     "lec": "Introduction to epidemiology",
+     "n": 27
+    }
+   ]
   },
   {
    "q": "Under 'making comparisons', which comparisons does the epidemiologist's approach include?",
@@ -8577,7 +8800,14 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-epidemiology/29.jpg",
+     "lec": "Introduction to epidemiology",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "Which statements about the components of the epidemiological approach match the lecture?",
@@ -8646,7 +8876,14 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    ],
    "level": "application",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-epidemiology/33.jpg",
+     "lec": "Introduction to epidemiology",
+     "n": 33
+    }
+   ]
   },
   {
    "q": "A study follows two groups in a city for years, one living near industrial areas and one living far from them, and finds more respiratory disease in the first. Which design is this?",
@@ -8928,7 +9165,14 @@ SINA.lectures["pubhealth1-epidemiology"] = {
       "level": "recall"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-epidemiology/20.jpg",
+     "lec": "Introduction to epidemiology",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Researchers take 100 patients with a bladder disease and 100 people without it, then ask about past work with a dye. Exposure is far more frequent among patients. A newspaper writes that half of dye workers develop the disease. What is correct?",
@@ -9503,7 +9747,14 @@ SINA.lectures["pubhealth1-biostat"] = {
     "paper": "y1-pubhealth-mock-biostat",
     "label": "Public health mock"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-biostat/31.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "The independent sample t-test is valid when:",
@@ -9655,7 +9906,14 @@ SINA.lectures["pubhealth1-biostat"] = {
     "paper": "y1-pubhealth-mock-biostat",
     "label": "Public health mock"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-biostat/31.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "The Student's test applies when:",
@@ -9693,7 +9951,14 @@ SINA.lectures["pubhealth1-biostat"] = {
     "paper": "y1-pubhealth-mock-biostat",
     "label": "Public health mock"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-biostat/30.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "Prevalence of disease is estimated from:",
@@ -9993,7 +10258,14 @@ SINA.lectures["pubhealth1-biostat"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-biostat/02.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "For the variable sex, 'female' is a possible answer. What is such an answer called?",
@@ -10421,7 +10693,14 @@ SINA.lectures["pubhealth1-biostat"] = {
    ],
    "level": "application",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-biostat/18.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "For the ages of 10 students, Q1 = 20.25 years and Q3 = 25.75 years. What is the interquartile range?",
@@ -10668,7 +10947,14 @@ SINA.lectures["pubhealth1-biostat"] = {
    ],
    "level": "application",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-biostat/11.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "Which pairings of research question and statistical test match the study guide?",
@@ -10767,7 +11053,14 @@ SINA.lectures["pubhealth1-biostat"] = {
    ],
    "level": "application",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-biostat/13.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "What does a p-value express?",
@@ -10796,7 +11089,14 @@ SINA.lectures["pubhealth1-biostat"] = {
    ],
    "level": "understanding",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-biostat/13.jpg",
+     "lec": "Introduction to biostatistics",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "What is sampling error?",
@@ -11643,7 +11943,14 @@ SINA.lectures["pubhealth1-health-system"] = {
     "paper": "y1-pubhealth-exam",
     "label": "Public health exam"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-health-system/pg12.jpg",
+     "lec": "The Moroccan health system and the WHO building blocks",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "How do countries strengthen common functions of health systems? (Multiple answers)",
@@ -11714,7 +12021,14 @@ SINA.lectures["pubhealth1-health-system"] = {
    ],
    "level": "recall",
    "sec": "s2",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-health-system/pg12.jpg",
+     "lec": "The Moroccan health system and the WHO building blocks",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Which pairings of a building block and its aim are correct?",
@@ -11900,7 +12214,14 @@ SINA.lectures["pubhealth1-health-system"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-health-system/pg29.jpg",
+     "lec": "The Moroccan health system and the WHO building blocks",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "Which statements about the health workforce in Morocco are correct?",
@@ -12161,7 +12482,14 @@ SINA.lectures["pubhealth1-health-system"] = {
    ],
    "level": "recall",
    "sec": "s5",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-health-system/pg04.jpg",
+     "lec": "The Moroccan health system and the WHO building blocks",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "How did Law 131-13 change the private sector in Morocco?",
@@ -12473,7 +12801,14 @@ SINA.lectures["pubhealth1-health-system"] = {
    ],
    "level": "application",
    "sec": "s7",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-health-system/pg11.jpg",
+     "lec": "The Moroccan health system and the WHO building blocks",
+     "n": 11
+    }
+   ]
   }
  ],
  "highYield": [
@@ -12708,7 +13043,14 @@ SINA.lectures["pubhealth1-health-system-performance"] = {
    ],
    "level": "recall",
    "sec": "s0",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-health-system-performance/pg29.jpg",
+     "lec": "Health system performance and typologies",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "A hospital cures its patients well, but they are examined without privacy and spoken to with little respect. Which dimension is weak?",
@@ -13260,7 +13602,14 @@ SINA.lectures["pubhealth1-health-system-performance"] = {
    ],
    "level": "recall",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-health-system-performance/pg33.jpg",
+     "lec": "Health system performance and typologies",
+     "n": 33
+    }
+   ]
   },
   {
    "q": "A hospital reform buys new equipment and increases the budget. Which part of the organisation does it change?",
@@ -13289,7 +13638,14 @@ SINA.lectures["pubhealth1-health-system-performance"] = {
    ],
    "level": "application",
    "sec": "s4",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/pubhealth1-health-system-performance/33.jpg",
+     "lec": "Health system performance and typologies",
+     "n": 33
+    }
+   ]
   }
  ],
  "highYield": [

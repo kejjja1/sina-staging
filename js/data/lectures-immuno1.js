@@ -1587,7 +1587,14 @@ SINA.lectures["immuno1-antigens"] = {
     "All immunogens are antigens"
    ],
    "answer": 3,
-   "why": "Not all antigens are immunogens."
+   "why": "Not all antigens are immunogens.",
+   "slides": [
+    {
+     "src": "files/slides/immuno1-antigens/05.jpg",
+     "lec": "Antigens",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "The approximate molecular weight cutoff for immunogenicity is:",

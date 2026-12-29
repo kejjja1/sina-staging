@@ -198,7 +198,14 @@ SINA.lectures["biochem1-amino-acids"] = {
     "organic-vs-inorganic",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-amino-acids/05.jpg",
+     "lec": "Introduction to biochemistry and",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "How many amino acids are proteinogenic?",
@@ -811,7 +818,14 @@ SINA.lectures["biochem1-amino-acids"] = {
     null,
     "sulphur-vs-exception"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-amino-acids/38.jpg",
+     "lec": "Introduction to biochemistry and",
+     "n": 38
+    }
+   ]
   },
   {
    "q": "About glycine:",
@@ -848,7 +862,14 @@ SINA.lectures["biochem1-amino-acids"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-amino-acids/38.jpg",
+     "lec": "Introduction to biochemistry and",
+     "n": 38
+    }
+   ]
   },
   {
    "q": "Decarboxylation of an amino acid produces:",
@@ -993,7 +1014,14 @@ SINA.lectures["biochem1-amino-acids"] = {
     "gln-vs-asn",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-amino-acids/40.jpg",
+     "lec": "Introduction to biochemistry and",
+     "n": 40
+    }
+   ]
   },
   {
    "q": "Which amino acid residues are phosphorylated after translation?",
@@ -1063,7 +1091,14 @@ SINA.lectures["biochem1-amino-acids"] = {
     "aa-vs-protein-role",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-amino-acids/45.jpg",
+     "lec": "Introduction to biochemistry and",
+     "n": 45
+    }
+   ]
   },
   {
    "q": "Which of the following amino acids has an amide group in the side chain?",
@@ -1737,7 +1772,14 @@ SINA.lectures["biochem1-amino-acids"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem1-amino-acids/15.jpg",
+     "lec": "Introduction to biochemistry and",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "In a patient's enzyme, one lysine on the protein surface is replaced by glutamic acid. At a blood pH of 7.4, how does the charge of the side chain at that position change?",
@@ -2550,7 +2592,14 @@ SINA.lectures["biochem1-proteins"] = {
     null,
     "fibrous-examples"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-proteins/19.jpg",
+     "lec": "Peptides and proteins",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Which protein is classed as globular by its shape?",
@@ -2747,7 +2796,14 @@ SINA.lectures["biochem1-proteins"] = {
     "denaturation-peptide",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-proteins/22.jpg",
+     "lec": "Peptides and proteins",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "Regarding proteins:",
@@ -2983,7 +3039,14 @@ SINA.lectures["biochem1-proteins"] = {
     "paper": "bio1-tut-structural-1",
     "label": "Structural biochemistry tutorial 1"
    },
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-proteins/05.jpg",
+     "lec": "Peptides and proteins",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "About the formation of the peptide bond:",
@@ -3301,7 +3364,14 @@ SINA.lectures["biochem1-proteins"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem1-proteins/22.jpg",
+     "lec": "Peptides and proteins",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "A 30-year-old man's red cells lack working glutathione reductase. He takes a drug that produces hydrogen peroxide inside his red cells. What happens to his glutathione?",
@@ -3420,7 +3490,14 @@ SINA.lectures["biochem1-proteins"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem1-proteins/23.jpg",
+     "lec": "Peptides and proteins",
+     "n": 23
+    }
+   ]
   }
  ],
  "highYield": [
@@ -5613,7 +5690,14 @@ SINA.lectures["biochem1-carbohydrates"] = {
     "carb-as-oxygen-carrier",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-carbohydrates/10.jpg",
+     "lec": "Carbohydrates: structure and",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Using the general formula of monosaccharides, a pentose has the formula:",
@@ -5809,7 +5893,14 @@ SINA.lectures["biochem1-carbohydrates"] = {
     "d-l-equally-common",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-carbohydrates/19.jpg",
+     "lec": "Carbohydrates: structure and",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Glucose and galactose differ only in the configuration at:",
@@ -6114,7 +6205,14 @@ SINA.lectures["biochem1-carbohydrates"] = {
     "maltose-as-cellulose",
     "maltose-as-sucrose"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-carbohydrates/31.jpg",
+     "lec": "Carbohydrates: structure and",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "After drinking milk, a man has bloating and diarrhoea, yet table sugar causes him no trouble. The bond his intestine fails to split is:",
@@ -6179,7 +6277,14 @@ SINA.lectures["biochem1-carbohydrates"] = {
     "gi-from-phosphorylation",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-carbohydrates/34.jpg",
+     "lec": "Carbohydrates: structure and",
+     "n": 34
+    }
+   ]
   },
   {
    "q": "Oxidised derivatives of sugars serve as:",
@@ -6212,7 +6317,14 @@ SINA.lectures["biochem1-carbohydrates"] = {
     null,
     "oxidised-sugar-in-cellulose"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-carbohydrates/37.jpg",
+     "lec": "Carbohydrates: structure and",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "Glycogen's branch points are made by:",
@@ -6328,7 +6440,14 @@ SINA.lectures["biochem1-carbohydrates"] = {
     null,
     "chitin-branched"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-carbohydrates/38.jpg",
+     "lec": "Carbohydrates: structure and",
+     "n": 38
+    }
+   ]
   },
   {
    "q": "Cellulose:",
@@ -6921,7 +7040,14 @@ SINA.lectures["biochem1-carbohydrates"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem1-carbohydrates/27.jpg",
+     "lec": "Carbohydrates: structure and",
+     "n": 27
+    }
+   ]
   },
   {
    "q": "A 40-year-old woman with constipation is told to eat more vegetables. The starch in her bread is digested and absorbed as glucose, yet the cellulose in vegetables passes through her gut and adds bulk. Both are glucose polymers. What explains the difference?",
@@ -7491,7 +7617,14 @@ SINA.lectures["biochem1-lipids"] = {
     "amphiphilic-as-soluble",
     "amphiphilic-as-hydrophilic"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-lipids/07.jpg",
+     "lec": "Lipids: structure, classes and lipoproteins",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "In a myelinated axon, the lipid insulation of the myelin sheath makes the nerve impulse:",
@@ -7607,7 +7740,14 @@ SINA.lectures["biochem1-lipids"] = {
     "fa-trans-natural",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-lipids/16.jpg",
+     "lec": "Lipids: structure, classes and lipoproteins",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Which of these are saturated fatty acids? (choose all)",
@@ -8013,7 +8153,14 @@ SINA.lectures["biochem1-lipids"] = {
     "cerebroside-as-sterol",
     "cerebroside-as-pl"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-lipids/28.jpg",
+     "lec": "Lipids: structure, classes and lipoproteins",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "Among the following propositions, indicate the exact proposition(s):",
@@ -8353,7 +8500,14 @@ SINA.lectures["biochem1-lipids"] = {
     "pg-sterol",
     "pg-phosphoglyceride"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-lipids/36.jpg",
+     "lec": "Lipids: structure, classes and lipoproteins",
+     "n": 36
+    }
+   ]
   },
   {
    "q": "About prostaglandins: (choose all)",
@@ -8390,7 +8544,14 @@ SINA.lectures["biochem1-lipids"] = {
     null,
     "pg-energy-store"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-lipids/36.jpg",
+     "lec": "Lipids: structure, classes and lipoproteins",
+     "n": 36
+    }
+   ]
   },
   {
    "q": "The first step of prostaglandin biosynthesis, catalysed by phospholipase A2, releases from membrane phospholipids:",
@@ -8711,7 +8872,14 @@ SINA.lectures["biochem1-lipids"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-lipids/46.jpg",
+     "lec": "Lipids: structure, classes and lipoproteins",
+     "n": 46
+    }
+   ]
   },
   {
    "q": "A lipid profile blood test for dyslipidaemia measures: (choose all)",
@@ -9061,7 +9229,14 @@ SINA.lectures["biochem1-lipids"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem1-lipids/36.jpg",
+     "lec": "Lipids: structure, classes and lipoproteins",
+     "n": 36
+    }
+   ]
   },
   {
    "q": "A 28-year-old woman has a disease that strips the myelin sheath from some of her axons. Along those axons, how is the nerve impulse expected to travel?",
@@ -9534,7 +9709,14 @@ SINA.lectures["biochem1-nucleotides"] = {
     "universal-same-sequence",
     "nucleic-acids-from-bacteria"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-nucleotides/03.jpg",
+     "lec": "Nucleotides and nucleic acids",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Adenovirus carries its genome as:",
@@ -10041,7 +10223,14 @@ SINA.lectures["biochem1-nucleotides"] = {
     "tm-reannealing",
     "tm-all-strands"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-nucleotides/13.jpg",
+     "lec": "Nucleotides and nucleic acids",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Two DNA samples have the same length. Sample X is 65% G + C; sample Y is 65% A + T. Which statement is correct?",
@@ -10070,7 +10259,14 @@ SINA.lectures["biochem1-nucleotides"] = {
     "tm-gc-lower",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-nucleotides/13.jpg",
+     "lec": "Nucleotides and nucleic acids",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Which pairing of an RNA type with its role is correct?",
@@ -10440,7 +10636,14 @@ SINA.lectures["biochem1-nucleotides"] = {
     "insulin-clinical",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-nucleotides/22.jpg",
+     "lec": "Nucleotides and nucleic acids",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "Which nucleic acid sits in the box the arrow points to?",
@@ -10773,7 +10976,14 @@ SINA.lectures["biochem1-nucleotides"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem1-nucleotides/07.jpg",
+     "lec": "Nucleotides and nucleic acids",
+     "n": 7
+    }
+   ]
   }
  ],
  "highYield": [
@@ -11459,7 +11669,14 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    ],
    "level": "understanding",
    "sec": "s1",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-carb-metabolism/29.jpg",
+     "lec": "Carbohydrate metabolism",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "Per glucose, the net yield of glycolysis is:",
@@ -12446,7 +12663,14 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    ],
    "level": "recall",
    "sec": "s3",
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-carb-metabolism/37.jpg",
+     "lec": "Carbohydrate metabolism",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "Gluconeogenesis:",
@@ -12850,7 +13074,14 @@ SINA.lectures["biochem1-carb-metabolism"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem1-carb-metabolism/34.jpg",
+     "lec": "Carbohydrate metabolism",
+     "n": 34
+    }
+   ]
   },
   {
    "q": "A 6-year-old boy has had haemolytic anaemia since birth. His episodes do not follow fava beans, drugs or infections, and his red cells are short of ATP. Which enzyme deficiency fits best?",
@@ -13766,7 +13997,14 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
     "condensation-in-beta-ox",
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-lipid-metabolism/14.jpg",
+     "lec": "Lipid metabolism",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Which process does the highlighted box stand for?",
@@ -14179,7 +14417,14 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-lipid-metabolism/23.jpg",
+     "lec": "Lipid metabolism",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "A young woman with untreated type 1 diabetes arrives with a low blood pH and high blood ketone bodies. Which statements apply to her?",
@@ -14594,7 +14839,14 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
     "wakil-order",
     "wakil-order"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-lipid-metabolism/28.jpg",
+     "lec": "Lipid metabolism",
+     "n": 28
+    }
+   ]
   },
   {
    "q": "Regarding long and unsaturated fatty acids, pick the correct statements:",
@@ -14632,7 +14884,14 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
     null,
     "fas-beyond-c16"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-lipid-metabolism/29.jpg",
+     "lec": "Lipid metabolism",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "In triglyceride synthesis, which enzyme turns phosphatidic acid into diacylglycerol?",
@@ -15083,7 +15342,14 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem1-lipid-metabolism/16.jpg",
+     "lec": "Lipid metabolism",
+     "n": 16
+    }
+   ]
   }
  ],
  "highYield": [
@@ -15709,7 +15975,14 @@ SINA.lectures["biochem1-aa-metabolism"] = {
     "ubiquitin-enzyme",
     "calpain-all-polymers"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-aa-metabolism/06.jpg",
+     "lec": "Amino acid metabolism",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "About the calpain/calpastatin system, pick the correct statements:",
@@ -16128,7 +16401,14 @@ SINA.lectures["biochem1-aa-metabolism"] = {
     null,
     "bioconversion-ammonia"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-amino-acids/41.jpg",
+     "lec": "Introduction to biochemistry and",
+     "n": 41
+    }
+   ]
   },
   {
    "q": "Glutamate and Glutamine are critical entry points for free ammonia to enter the metabolic pathway. Which of the following pathways glutamate metabolism is regulated by allosteric inhibitors such as alanine, glycine, and carbamoyl phosphate?",
@@ -16234,7 +16514,14 @@ SINA.lectures["biochem1-aa-metabolism"] = {
     "mixed-as-ketogenic",
     "mixed-as-ketogenic"
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-aa-metabolism/15.jpg",
+     "lec": "Amino acid metabolism",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "The carbon skeletons of ketogenic amino acids give:",
@@ -16271,7 +16558,14 @@ SINA.lectures["biochem1-aa-metabolism"] = {
     null,
     null
    ],
-   "followUps": {}
+   "followUps": {},
+   "slides": [
+    {
+     "src": "files/slides/biochem1-aa-metabolism/15.jpg",
+     "lec": "Amino acid metabolism",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "What does the marked box on this map represent?",
@@ -16505,7 +16799,14 @@ SINA.lectures["biochem1-aa-metabolism"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem1-aa-metabolism/07.jpg",
+     "lec": "Amino acid metabolism",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "A 68-year-old man with Parkinson disease has too little dopamine in parts of his brain. He is given DOPA, which his neurons convert into dopamine. Which reaction is this, and what does it take off the DOPA?",
@@ -16562,7 +16863,14 @@ SINA.lectures["biochem1-aa-metabolism"] = {
       "level": "application"
      }
     ]
-   }
+   },
+   "slides": [
+    {
+     "src": "files/slides/biochem1-amino-acids/39.jpg",
+     "lec": "Introduction to biochemistry and",
+     "n": 39
+    }
+   ]
   }
  ],
  "highYield": [

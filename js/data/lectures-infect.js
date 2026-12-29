@@ -288,7 +288,14 @@ SINA.lectures["infect-atb-principles"] = {
     "Half the bacteria"
    ],
    "answer": 2,
-   "why": "Bacteriostatic drugs only stop growth."
+   "why": "Bacteriostatic drugs only stop growth.",
+   "slides": [
+    {
+     "src": "files/slides/infect-atb-principles/pg07.jpg",
+     "lec": "Principles of antibiotic therapy",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "The efficacy of β-lactams depends mainly on:",
@@ -299,7 +306,14 @@ SINA.lectures["infect-atb-principles"] = {
     "Bile concentration"
    ],
    "answer": 0,
-   "why": "They are time-dependent."
+   "why": "They are time-dependent.",
+   "slides": [
+    {
+     "src": "files/slides/infect-atb-principles/09.jpg",
+     "lec": "Principles of antibiotic therapy",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "How should a time-dependent antibiotic be given?",
@@ -310,7 +324,14 @@ SINA.lectures["infect-atb-principles"] = {
     "A single dose once a week"
    ],
    "answer": 2,
-   "why": "To keep levels above the MIC."
+   "why": "To keep levels above the MIC.",
+   "slides": [
+    {
+     "src": "files/slides/infect-atb-principles/pg09.jpg",
+     "lec": "Principles of antibiotic therapy",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Which antibiotic class is concentration-dependent?",
@@ -321,7 +342,14 @@ SINA.lectures["infect-atb-principles"] = {
     "Glycopeptides"
    ],
    "answer": 0,
-   "why": "Also fluoroquinolones."
+   "why": "Also fluoroquinolones.",
+   "slides": [
+    {
+     "src": "files/slides/infect-atb-principles/pg10.jpg",
+     "lec": "Principles of antibiotic therapy",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Why can aminoglycosides be given once daily?",
@@ -332,7 +360,14 @@ SINA.lectures["infect-atb-principles"] = {
     "They have no kidney or ear toxicity"
    ],
    "answer": 1,
-   "why": "Concentration-dependent killing."
+   "why": "Concentration-dependent killing.",
+   "slides": [
+    {
+     "src": "files/slides/infect-atb-principles/pg10.jpg",
+     "lec": "Principles of antibiotic therapy",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Empiric treatment of a UTI targets mainly:",
@@ -343,7 +378,14 @@ SINA.lectures["infect-atb-principles"] = {
     "Gram-positive cocci"
    ],
    "answer": 2,
-   "why": "Choice based on the usual germs at the site."
+   "why": "Choice based on the usual germs at the site.",
+   "slides": [
+    {
+     "src": "files/slides/infect-atb-principles/pg13.jpg",
+     "lec": "Principles of antibiotic therapy",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Which germs require antibiotics with intracellular diffusion?",
@@ -354,7 +396,14 @@ SINA.lectures["infect-atb-principles"] = {
     "Chlamydia, Mycoplasma, Legionella"
    ],
    "answer": 3,
-   "why": "They develop inside cells."
+   "why": "They develop inside cells.",
+   "slides": [
+    {
+     "src": "files/slides/infect-atb-principles/pg14.jpg",
+     "lec": "Principles of antibiotic therapy",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Which germ is classically multiresistant?",
@@ -365,7 +414,14 @@ SINA.lectures["infect-atb-principles"] = {
     "Treponema pallidum"
    ],
    "answer": 1,
-   "why": "Also Acinetobacter."
+   "why": "Also Acinetobacter.",
+   "slides": [
+    {
+     "src": "files/slides/infect-atb-principles/pg15.jpg",
+     "lec": "Principles of antibiotic therapy",
+     "n": 15
+    }
+   ]
   },
   {
    "q": "Which antibiotics should be avoided in pregnancy?",
@@ -376,7 +432,14 @@ SINA.lectures["infect-atb-principles"] = {
     "Erythromycin and cephalosporins"
    ],
    "answer": 0,
-   "why": "Also high-dose metronidazole."
+   "why": "Also high-dose metronidazole.",
+   "slides": [
+    {
+     "src": "files/slides/infect-atb-principles/pg27.jpg",
+     "lec": "Principles of antibiotic therapy",
+     "n": 27
+    }
+   ]
   },
   {
    "q": "Parenteral antibiotics are indicated when:",
@@ -387,7 +450,14 @@ SINA.lectures["infect-atb-principles"] = {
     "In every infection, always"
    ],
    "answer": 0,
-   "why": "Or the oral route is unavailable."
+   "why": "Or the oral route is unavailable.",
+   "slides": [
+    {
+     "src": "files/slides/infect-atb-principles/pg20.jpg",
+     "lec": "Principles of antibiotic therapy",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Which situation calls for an antibiotic combination?",
@@ -398,7 +468,14 @@ SINA.lectures["infect-atb-principles"] = {
     "Tuberculosis"
    ],
    "answer": 3,
-   "why": "To prevent resistance; also endocarditis, brucellosis, listeriosis."
+   "why": "To prevent resistance; also endocarditis, brucellosis, listeriosis.",
+   "slides": [
+    {
+     "src": "files/slides/infect-atb-principles/pg24.jpg",
+     "lec": "Principles of antibiotic therapy",
+     "n": 24
+    }
+   ]
   },
   {
    "q": "Which laboratory marker helps judge response to treatment?",
@@ -420,7 +497,14 @@ SINA.lectures["infect-atb-principles"] = {
     "Stop when you feel better"
    ],
    "answer": 0,
-   "why": "And never share antibiotics."
+   "why": "And never share antibiotics.",
+   "slides": [
+    {
+     "src": "files/slides/infect-atb-principles/pg26.jpg",
+     "lec": "Principles of antibiotic therapy",
+     "n": 26
+    }
+   ]
   },
   {
    "q": "In renal dysfunction, antibiotic dosing should:",
@@ -431,7 +515,14 @@ SINA.lectures["infect-atb-principles"] = {
     "Be stopped completely"
    ],
    "answer": 1,
-   "why": "To prevent accumulation and toxicity."
+   "why": "To prevent accumulation and toxicity.",
+   "slides": [
+    {
+     "src": "files/slides/infect-atb-principles/pg17.jpg",
+     "lec": "Principles of antibiotic therapy",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -902,7 +993,14 @@ SINA.lectures["infect-antivirals"] = {
     "HSV-1 and HSV-2"
    ],
    "answer": 3,
-   "why": "Less on VZV, almost none on EBV and CMV."
+   "why": "Less on VZV, almost none on EBV and CMV.",
+   "slides": [
+    {
+     "src": "files/slides/infect-antivirals/05.jpg",
+     "lec": "Antiviral drugs for systemic use",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Which enzyme first phosphorylates acyclovir?",
@@ -913,7 +1011,14 @@ SINA.lectures["infect-antivirals"] = {
     "Viral thymidine kinase"
    ],
    "answer": 3,
-   "why": "This makes it selective for infected cells."
+   "why": "This makes it selective for infected cells.",
+   "slides": [
+    {
+     "src": "files/slides/infect-antivirals/03.jpg",
+     "lec": "Antiviral drugs for systemic use",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Valaciclovir reaches plasma levels about how many times those of acyclovir?",
@@ -924,7 +1029,14 @@ SINA.lectures["infect-antivirals"] = {
     "2"
    ],
    "answer": 2,
-   "why": "Better absorption; very active on VZV."
+   "why": "Better absorption; very active on VZV.",
+   "slides": [
+    {
+     "src": "files/slides/infect-antivirals/05.jpg",
+     "lec": "Antiviral drugs for systemic use",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Famciclovir is a prodrug of:",
@@ -935,7 +1047,14 @@ SINA.lectures["infect-antivirals"] = {
     "Cidofovir"
    ],
    "answer": 0,
-   "why": "Active on HSV and VZV."
+   "why": "Active on HSV and VZV.",
+   "slides": [
+    {
+     "src": "files/slides/infect-antivirals/05.jpg",
+     "lec": "Antiviral drugs for systemic use",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "HHV-5 is:",
@@ -968,7 +1087,14 @@ SINA.lectures["infect-antivirals"] = {
     "An IV foscarnet"
    ],
    "answer": 0,
-   "why": "Better tolerated."
+   "why": "Better tolerated.",
+   "slides": [
+    {
+     "src": "files/slides/infect-antivirals/pg07.jpg",
+     "lec": "Antiviral drugs for systemic use",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Which is a side effect of foscarnet?",
@@ -979,7 +1105,14 @@ SINA.lectures["infect-antivirals"] = {
     "Renal failure and genital ulcers"
    ],
    "answer": 3,
-   "why": "Also hypercalcaemia and hypokalaemia."
+   "why": "Also hypercalcaemia and hypokalaemia.",
+   "slides": [
+    {
+     "src": "files/slides/infect-antivirals/pg07.jpg",
+     "lec": "Antiviral drugs for systemic use",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Cidofovir can be given every 14 days because:",
@@ -990,7 +1123,14 @@ SINA.lectures["infect-antivirals"] = {
     "It is oral"
    ],
    "answer": 0,
-   "why": "Given with hydration and probenecid."
+   "why": "Given with hydration and probenecid.",
+   "slides": [
+    {
+     "src": "files/slides/infect-antivirals/08.jpg",
+     "lec": "Antiviral drugs for systemic use",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "First-line treatment of chronic HBV with high viral load is:",
@@ -1001,7 +1141,14 @@ SINA.lectures["infect-antivirals"] = {
     "Tenofovir"
    ],
    "answer": 3,
-   "why": "Excellent resistance profile, once daily."
+   "why": "Excellent resistance profile, once daily.",
+   "slides": [
+    {
+     "src": "files/slides/infect-antivirals/10.jpg",
+     "lec": "Antiviral drugs for systemic use",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Which HBV drug develops resistance within 1-2 years?",
@@ -1012,7 +1159,14 @@ SINA.lectures["infect-antivirals"] = {
     "Entecavir"
    ],
    "answer": 2,
-   "why": "It is less potent than newer drugs."
+   "why": "It is less potent than newer drugs.",
+   "slides": [
+    {
+     "src": "files/slides/infect-antivirals/pg11.jpg",
+     "lec": "Antiviral drugs for systemic use",
+     "n": 11
+    }
+   ]
   },
   {
    "q": "A drug ending in '-asvir' inhibits:",
@@ -1023,7 +1177,14 @@ SINA.lectures["infect-antivirals"] = {
     "HIV integrase"
    ],
    "answer": 1,
-   "why": "-previr = protease, -buvir = polymerase."
+   "why": "-previr = protease, -buvir = polymerase.",
+   "slides": [
+    {
+     "src": "files/slides/infect-antivirals/14.jpg",
+     "lec": "Antiviral drugs for systemic use",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Sofosbuvir is a:",
@@ -1034,7 +1195,14 @@ SINA.lectures["infect-antivirals"] = {
     "Nucleoside polymerase inhibitor"
    ],
    "answer": 3,
-   "why": "Used with daclatasvir or velpatasvir in Morocco."
+   "why": "Used with daclatasvir or velpatasvir in Morocco.",
+   "slides": [
+    {
+     "src": "files/slides/infect-antivirals/14.jpg",
+     "lec": "Antiviral drugs for systemic use",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "NRTIs block HIV by:",
@@ -1045,7 +1213,14 @@ SINA.lectures["infect-antivirals"] = {
     "Binding an allosteric site on RT"
    ],
    "answer": 1,
-   "why": "They lack a 3'-OH group."
+   "why": "They lack a 3'-OH group.",
+   "slides": [
+    {
+     "src": "files/slides/infect-antivirals/17.jpg",
+     "lec": "Antiviral drugs for systemic use",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "Which class has a low genetic barrier to resistance?",
@@ -1056,7 +1231,14 @@ SINA.lectures["infect-antivirals"] = {
     "Integrase inhibitors"
    ],
    "answer": 0,
-   "why": "A single mutation can suffice."
+   "why": "A single mutation can suffice.",
+   "slides": [
+    {
+     "src": "files/slides/infect-antivirals/pg17.jpg",
+     "lec": "Antiviral drugs for systemic use",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "Dolutegravir belongs to:",
@@ -1067,7 +1249,14 @@ SINA.lectures["infect-antivirals"] = {
     "NRTIs"
    ],
    "answer": 1,
-   "why": "With raltegravir and bictegravir."
+   "why": "With raltegravir and bictegravir.",
+   "slides": [
+    {
+     "src": "files/slides/infect-antivirals/pg19.jpg",
+     "lec": "Antiviral drugs for systemic use",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Maraviroc is an:",
@@ -1078,7 +1267,14 @@ SINA.lectures["infect-antivirals"] = {
     "Entry inhibitor"
    ],
    "answer": 3,
-   "why": "With enfuvirtide."
+   "why": "With enfuvirtide.",
+   "slides": [
+    {
+     "src": "files/slides/infect-antivirals/pg20.jpg",
+     "lec": "Antiviral drugs for systemic use",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Oseltamivir reduces influenza severity if started within:",
@@ -1089,7 +1285,14 @@ SINA.lectures["infect-antivirals"] = {
     "7 days"
    ],
    "answer": 2,
-   "why": "It is a neuraminidase inhibitor."
+   "why": "It is a neuraminidase inhibitor.",
+   "slides": [
+    {
+     "src": "files/slides/infect-antivirals/22.jpg",
+     "lec": "Antiviral drugs for systemic use",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "Why are amantadine and rimantadine no longer recommended?",
@@ -1100,7 +1303,14 @@ SINA.lectures["infect-antivirals"] = {
     "They act only on influenza B"
    ],
    "answer": 2,
-   "why": "They target the M2 channel of influenza A."
+   "why": "They target the M2 channel of influenza A.",
+   "slides": [
+    {
+     "src": "files/slides/infect-antivirals/22.jpg",
+     "lec": "Antiviral drugs for systemic use",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -1569,7 +1779,14 @@ SINA.lectures["infect-antifungals"] = {
     "Invasive and recurrent mycoses"
    ],
    "answer": 3,
-   "why": "Topical drugs treat limited superficial mycoses."
+   "why": "Topical drugs treat limited superficial mycoses.",
+   "slides": [
+    {
+     "src": "files/slides/infect-antifungals/pg03.jpg",
+     "lec": "Antifungal drugs for invasive fungal infections",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Amphotericin B acts by:",
@@ -1580,7 +1797,14 @@ SINA.lectures["infect-antifungals"] = {
     "Inhibiting β-D-glucan"
    ],
    "answer": 2,
-   "why": "A polyene; resistance is rare."
+   "why": "A polyene; resistance is rare.",
+   "slides": [
+    {
+     "src": "files/slides/infect-antifungals/05.jpg",
+     "lec": "Antifungal drugs for invasive fungal infections",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Echinocandins inhibit:",
@@ -1591,7 +1815,14 @@ SINA.lectures["infect-antifungals"] = {
     "Fungal protein synthesis"
    ],
    "answer": 0,
-   "why": "Caspofungin, anidulafungin, micafungin."
+   "why": "Caspofungin, anidulafungin, micafungin.",
+   "slides": [
+    {
+     "src": "files/slides/infect-antifungals/pg05.jpg",
+     "lec": "Antifungal drugs for invasive fungal infections",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "What is the oral bioavailability of amphotericin B?",
@@ -1613,7 +1844,14 @@ SINA.lectures["infect-antifungals"] = {
     "Neuropathy"
    ],
    "answer": 0,
-   "why": "It rises with cumulative dose; lipid forms are safer."
+   "why": "It rises with cumulative dose; lipid forms are safer.",
+   "slides": [
+    {
+     "src": "files/slides/infect-antifungals/08.jpg",
+     "lec": "Antifungal drugs for invasive fungal infections",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Which electrolyte disorders does amphotericin B cause?",
@@ -1624,7 +1862,14 @@ SINA.lectures["infect-antifungals"] = {
     "Hyperkalaemia and hypermagnesaemia"
    ],
    "answer": 1,
-   "why": "Severe hypokalaemia can trigger torsade de pointes."
+   "why": "Severe hypokalaemia can trigger torsade de pointes.",
+   "slides": [
+    {
+     "src": "files/slides/infect-antifungals/pg08.jpg",
+     "lec": "Antifungal drugs for invasive fungal infections",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "5-Flucytosine is always used:",
@@ -1646,7 +1891,14 @@ SINA.lectures["infect-antifungals"] = {
     "Bone marrow"
    ],
    "answer": 3,
-   "why": "Also GI and liver."
+   "why": "Also GI and liver.",
+   "slides": [
+    {
+     "src": "files/slides/infect-antifungals/10.jpg",
+     "lec": "Antifungal drugs for invasive fungal infections",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Fluconazole does NOT cover:",
@@ -1668,7 +1920,14 @@ SINA.lectures["infect-antifungals"] = {
     "Fluconazole and itraconazole"
    ],
    "answer": 0,
-   "why": "Amphotericin B also covers them."
+   "why": "Amphotericin B also covers them.",
+   "slides": [
+    {
+     "src": "files/slides/infect-antifungals/pg12.jpg",
+     "lec": "Antifungal drugs for invasive fungal infections",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Voriconazole should be taken:",
@@ -1679,7 +1938,14 @@ SINA.lectures["infect-antifungals"] = {
     "Only IV"
    ],
    "answer": 0,
-   "why": "Itraconazole capsules need a fatty meal."
+   "why": "Itraconazole capsules need a fatty meal.",
+   "slides": [
+    {
+     "src": "files/slides/infect-antifungals/pg12.jpg",
+     "lec": "Antifungal drugs for invasive fungal infections",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Which is a typical adverse effect of voriconazole?",
@@ -1690,7 +1956,14 @@ SINA.lectures["infect-antifungals"] = {
     "Visual hallucinations and photosensitivity"
    ],
    "answer": 3,
-   "why": "Also skin carcinomas with prolonged use."
+   "why": "Also skin carcinomas with prolonged use.",
+   "slides": [
+    {
+     "src": "files/slides/infect-antifungals/pg13.jpg",
+     "lec": "Antifungal drugs for invasive fungal infections",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Which azole shortens rather than prolongs the QT interval?",
@@ -1701,7 +1974,14 @@ SINA.lectures["infect-antifungals"] = {
     "Isavuconazole"
    ],
    "answer": 3,
-   "why": "The others prolong it."
+   "why": "The others prolong it.",
+   "slides": [
+    {
+     "src": "files/slides/infect-antifungals/12.jpg",
+     "lec": "Antifungal drugs for invasive fungal infections",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Echinocandins are NOT active against:",
@@ -2193,7 +2473,14 @@ SINA.lectures["infect-hiv"] = {
     "Treatment can be stopped once CD4 normalise"
    ],
    "answer": 2,
-   "why": "There is no cure and no vaccine."
+   "why": "There is no cure and no vaccine.",
+   "slides": [
+    {
+     "src": "files/slides/infect-hiv/pg37.jpg",
+     "lec": "HIV/AIDS infection",
+     "n": 37
+    }
+   ]
   },
   {
    "q": "HIV-2 is found mainly in:",
@@ -2204,7 +2491,14 @@ SINA.lectures["infect-hiv"] = {
     "Europe"
    ],
    "answer": 1,
-   "why": "HIV-1 is the most widespread."
+   "why": "HIV-1 is the most widespread.",
+   "slides": [
+    {
+     "src": "files/slides/infect-hiv/pg04.jpg",
+     "lec": "HIV/AIDS infection",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "The main HIV target cells are:",
@@ -2215,7 +2509,14 @@ SINA.lectures["infect-hiv"] = {
     "CD4+ T lymphocytes"
    ],
    "answer": 3,
-   "why": "About 90% of infected cells."
+   "why": "About 90% of infected cells.",
+   "slides": [
+    {
+     "src": "files/slides/infect-hiv/pg05.jpg",
+     "lec": "HIV/AIDS infection",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "The HIV epidemic in Morocco is described as:",
@@ -2226,7 +2527,14 @@ SINA.lectures["infect-hiv"] = {
     "Concentrated in key populations"
    ],
    "answer": 3,
-   "why": "Prevalence about 0.08%."
+   "why": "Prevalence about 0.08%.",
+   "slides": [
+    {
+     "src": "files/slides/infect-hiv/pg10.jpg",
+     "lec": "HIV/AIDS infection",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "The dominant mode of HIV transmission in Morocco is:",
@@ -2237,7 +2545,14 @@ SINA.lectures["infect-hiv"] = {
     "Transfusion"
    ],
    "answer": 0,
-   "why": "Despite concentration in key populations."
+   "why": "Despite concentration in key populations.",
+   "slides": [
+    {
+     "src": "files/slides/infect-hiv/pg10.jpg",
+     "lec": "HIV/AIDS infection",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "PrEP uses:",
@@ -2248,7 +2563,14 @@ SINA.lectures["infect-hiv"] = {
     "Zidovudine"
    ],
    "answer": 2,
-   "why": "One tablet daily in HIV-negative adults at risk."
+   "why": "One tablet daily in HIV-negative adults at risk.",
+   "slides": [
+    {
+     "src": "files/slides/infect-hiv/pg16.jpg",
+     "lec": "HIV/AIDS infection",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Post-exposure prophylaxis should start ideally within:",
@@ -2259,7 +2581,14 @@ SINA.lectures["infect-hiv"] = {
     "4 hours"
    ],
    "answer": 3,
-   "why": "And no later than 48-72 hours."
+   "why": "And no later than 48-72 hours.",
+   "slides": [
+    {
+     "src": "files/slides/infect-hiv/pg18.jpg",
+     "lec": "HIV/AIDS infection",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "How long does post-exposure prophylaxis last?",
@@ -2270,7 +2599,14 @@ SINA.lectures["infect-hiv"] = {
     "6 months"
    ],
    "answer": 2,
-   "why": "Triple therapy."
+   "why": "Triple therapy.",
+   "slides": [
+    {
+     "src": "files/slides/infect-hiv/pg18.jpg",
+     "lec": "HIV/AIDS infection",
+     "n": 18
+    }
+   ]
   },
   {
    "q": "Without treatment, mother-to-child transmission risk is:",
@@ -2281,7 +2617,14 @@ SINA.lectures["infect-hiv"] = {
     "< 1%"
    ],
    "answer": 1,
-   "why": "Reduced to < 1% with prevention."
+   "why": "Reduced to < 1% with prevention.",
+   "slides": [
+    {
+     "src": "files/slides/infect-hiv/pg19.jpg",
+     "lec": "HIV/AIDS infection",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Fourth-generation ELISA detects:",
@@ -2292,7 +2635,14 @@ SINA.lectures["infect-hiv"] = {
     "Only antibodies"
    ],
    "answer": 1,
-   "why": "This shortens the serological window."
+   "why": "This shortens the serological window.",
+   "slides": [
+    {
+     "src": "files/slides/infect-hiv/pg20.jpg",
+     "lec": "HIV/AIDS infection",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Which test confirms a positive screening test in Morocco?",
@@ -2303,7 +2653,14 @@ SINA.lectures["infect-hiv"] = {
     "Chest X-ray"
    ],
    "answer": 0,
-   "why": "Western blot only for discordances."
+   "why": "Western blot only for discordances.",
+   "slides": [
+    {
+     "src": "files/slides/infect-hiv/pg20.jpg",
+     "lec": "HIV/AIDS infection",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Which is NOT one of the 5 Cs of HIV testing?",
@@ -2314,7 +2671,14 @@ SINA.lectures["infect-hiv"] = {
     "Confidentiality"
    ],
    "answer": 0,
-   "why": "Testing is offered, never imposed."
+   "why": "Testing is offered, never imposed.",
+   "slides": [
+    {
+     "src": "files/slides/infect-hiv/pg23.jpg",
+     "lec": "HIV/AIDS infection",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "Extensive shingles in a young adult should prompt:",
@@ -2336,7 +2700,14 @@ SINA.lectures["infect-hiv"] = {
     "200 CD4/mm³"
    ],
    "answer": 3,
-   "why": "Cryptococcus and CMV around 100."
+   "why": "Cryptococcus and CMV around 100.",
+   "slides": [
+    {
+     "src": "files/slides/infect-hiv/30.jpg",
+     "lec": "HIV/AIDS infection",
+     "n": 30
+    }
+   ]
   },
   {
    "q": "CDC category C includes:",
@@ -2347,7 +2718,14 @@ SINA.lectures["infect-hiv"] = {
     "Asymptomatic infection"
    ],
    "answer": 0,
-   "why": "Category B: minor infections, weight loss."
+   "why": "Category B: minor infections, weight loss.",
+   "slides": [
+    {
+     "src": "files/slides/infect-hiv/pg33.jpg",
+     "lec": "HIV/AIDS infection",
+     "n": 33
+    }
+   ]
   },
   {
    "q": "A standard ART regimen contains:",
@@ -2358,7 +2736,14 @@ SINA.lectures["infect-hiv"] = {
     "Two protease inhibitors only"
    ],
    "answer": 2,
-   "why": "At least three molecules for life."
+   "why": "At least three molecules for life.",
+   "slides": [
+    {
+     "src": "files/slides/infect-hiv/pg36.jpg",
+     "lec": "HIV/AIDS infection",
+     "n": 36
+    }
+   ]
   },
   {
    "q": "Why is ART lifelong?",
@@ -2783,7 +3168,14 @@ SINA.lectures["infect-hiv-manifestations"] = {
     "Headache, stiff neck and fever"
    ],
    "answer": 2,
-   "why": "Confirm by endoscopy."
+   "why": "Confirm by endoscopy.",
+   "slides": [
+    {
+     "src": "files/slides/infect-hiv-manifestations/03.jpg",
+     "lec": "Other clinical manifestations of AIDS",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "First-line treatment of oesophageal candidiasis is:",
@@ -2794,7 +3186,14 @@ SINA.lectures["infect-hiv-manifestations"] = {
     "Amphotericin B"
    ],
    "answer": 1,
-   "why": "And screen for HIV."
+   "why": "And screen for HIV.",
+   "slides": [
+    {
+     "src": "files/slides/infect-hiv-manifestations/03.jpg",
+     "lec": "Other clinical manifestations of AIDS",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "What is the most frequent opportunistic infection during AIDS?",
@@ -2805,7 +3204,14 @@ SINA.lectures["infect-hiv-manifestations"] = {
     "Toxoplasmosis"
    ],
    "answer": 0,
-   "why": "It occurs at all stages."
+   "why": "It occurs at all stages.",
+   "slides": [
+    {
+     "src": "files/slides/infect-hiv-manifestations/04.jpg",
+     "lec": "Other clinical manifestations of AIDS",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "What share of HIV deaths is due to TB?",
@@ -2816,7 +3222,14 @@ SINA.lectures["infect-hiv-manifestations"] = {
     "About one tenth"
    ],
    "answer": 1,
-   "why": "Per the lecture."
+   "why": "Per the lecture.",
+   "slides": [
+    {
+     "src": "files/slides/infect-hiv-manifestations/04.jpg",
+     "lec": "Other clinical manifestations of AIDS",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "How does HIV increase TB risk?",
@@ -2827,7 +3240,14 @@ SINA.lectures["infect-hiv-manifestations"] = {
     "By destroying Th1 cells and reducing IFN-γ"
    ],
    "answer": 3,
-   "why": "TB in turn increases HIV replication."
+   "why": "TB in turn increases HIV replication.",
+   "slides": [
+    {
+     "src": "files/slides/infect-hiv-manifestations/04.jpg",
+     "lec": "Other clinical manifestations of AIDS",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "In severe immunodepression, TB tends to be:",
@@ -2838,7 +3258,14 @@ SINA.lectures["infect-hiv-manifestations"] = {
     "Always limited to the lungs"
    ],
    "answer": 2,
-   "why": "With moderate immunodepression it looks typical."
+   "why": "With moderate immunodepression it looks typical.",
+   "slides": [
+    {
+     "src": "files/slides/infect-hiv-manifestations/pg05.jpg",
+     "lec": "Other clinical manifestations of AIDS",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "CMV disease typically appears below:",
@@ -2849,7 +3276,14 @@ SINA.lectures["infect-hiv-manifestations"] = {
     "200 CD4/mm³"
    ],
    "answer": 0,
-   "why": "Retinitis is the main site."
+   "why": "Retinitis is the main site.",
+   "slides": [
+    {
+     "src": "files/slides/infect-hiv-manifestations/pg10.jpg",
+     "lec": "Other clinical manifestations of AIDS",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "The fundus in CMV retinitis shows:",
@@ -2860,7 +3294,14 @@ SINA.lectures["infect-hiv-manifestations"] = {
     "Cotton-wool spots only"
    ],
    "answer": 2,
-   "why": "Risk of blindness."
+   "why": "Risk of blindness.",
+   "slides": [
+    {
+     "src": "files/slides/infect-hiv-manifestations/07.jpg",
+     "lec": "Other clinical manifestations of AIDS",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Biliary cryptosporidiosis causes:",
@@ -2871,7 +3312,14 @@ SINA.lectures["infect-hiv-manifestations"] = {
     "Sclerosing cholangitis"
    ],
    "answer": 3,
-   "why": "With pain, nausea and vomiting."
+   "why": "With pain, nausea and vomiting.",
+   "slides": [
+    {
+     "src": "files/slides/infect-hiv-manifestations/09.jpg",
+     "lec": "Other clinical manifestations of AIDS",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Kaposi sarcoma is caused by:",
@@ -2882,7 +3330,14 @@ SINA.lectures["infect-hiv-manifestations"] = {
     "HPV"
    ],
    "answer": 1,
-   "why": "HIV promotes it through immunosuppression."
+   "why": "HIV promotes it through immunosuppression.",
+   "slides": [
+    {
+     "src": "files/slides/infect-hiv-manifestations/pg10.jpg",
+     "lec": "Other clinical manifestations of AIDS",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "EBV is associated in AIDS with:",
@@ -2893,7 +3348,14 @@ SINA.lectures["infect-hiv-manifestations"] = {
     "Cervical cancer"
    ],
    "answer": 0,
-   "why": "HPV causes cervical cancer."
+   "why": "HPV causes cervical cancer.",
+   "slides": [
+    {
+     "src": "files/slides/infect-hiv-manifestations/pg10.jpg",
+     "lec": "Other clinical manifestations of AIDS",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "How is Kaposi sarcoma confirmed?",
@@ -3363,7 +3825,14 @@ SINA.lectures["infect-meningitis"] = {
     "E. coli and Listeria"
    ],
    "answer": 1,
-   "why": "Plus Mycobacterium tuberculosis."
+   "why": "Plus Mycobacterium tuberculosis.",
+   "slides": [
+    {
+     "src": "files/slides/infect-meningitis/05.jpg",
+     "lec": "Community-acquired bacterial meningitis",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Which organisms are typical in newborns?",
@@ -3374,7 +3843,14 @@ SINA.lectures["infect-meningitis"] = {
     "H. influenzae type b alone"
    ],
    "answer": 1,
-   "why": "Up to three months of age."
+   "why": "Up to three months of age.",
+   "slides": [
+    {
+     "src": "files/slides/infect-meningitis/pg05.jpg",
+     "lec": "Community-acquired bacterial meningitis",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Kernig's sign is:",
@@ -3385,7 +3861,14 @@ SINA.lectures["infect-meningitis"] = {
     "Photophobia with headache"
    ],
    "answer": 2,
-   "why": "Brudzinski's sign is neck flexion causing hip/knee flexion."
+   "why": "Brudzinski's sign is neck flexion causing hip/knee flexion.",
+   "slides": [
+    {
+     "src": "files/slides/infect-meningitis/pg10.jpg",
+     "lec": "Community-acquired bacterial meningitis",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "Which is a sign of severity in meningitis?",
@@ -3396,7 +3879,14 @@ SINA.lectures["infect-meningitis"] = {
     "Photophobia"
    ],
    "answer": 2,
-   "why": "Also deficit, coma, shock."
+   "why": "Also deficit, coma, shock.",
+   "slides": [
+    {
+     "src": "files/slides/infect-meningitis/pg10.jpg",
+     "lec": "Community-acquired bacterial meningitis",
+     "n": 10
+    }
+   ]
   },
   {
    "q": "What should happen if LP must be delayed?",
@@ -3407,7 +3897,14 @@ SINA.lectures["infect-meningitis"] = {
     "Start antibiotics without delay"
    ],
    "answer": 3,
-   "why": "LP must never delay antibiotics."
+   "why": "LP must never delay antibiotics.",
+   "slides": [
+    {
+     "src": "files/slides/infect-meningitis/12.jpg",
+     "lec": "Community-acquired bacterial meningitis",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Which is a contraindication to lumbar puncture?",
@@ -3418,7 +3915,14 @@ SINA.lectures["infect-meningitis"] = {
     "Marked neck stiffness"
    ],
    "answer": 0,
-   "why": "Also skin sepsis, coagulopathy, mass."
+   "why": "Also skin sepsis, coagulopathy, mass.",
+   "slides": [
+    {
+     "src": "files/slides/infect-meningitis/13.jpg",
+     "lec": "Community-acquired bacterial meningitis",
+     "n": 13
+    }
+   ]
   },
   {
    "q": "Normal CSF glucose ratio (CSF/serum) is about:",
@@ -3429,7 +3933,14 @@ SINA.lectures["infect-meningitis"] = {
     "0.5"
    ],
    "answer": 3,
-   "why": "Protein under 0.4 g/L."
+   "why": "Protein under 0.4 g/L.",
+   "slides": [
+    {
+     "src": "files/slides/infect-meningitis/16.jpg",
+     "lec": "Community-acquired bacterial meningitis",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Turbid CSF with neutrophils and low glucose suggests:",
@@ -3440,7 +3951,14 @@ SINA.lectures["infect-meningitis"] = {
     "Viral meningitis"
    ],
    "answer": 1,
-   "why": "≥ 1,000 cells/mm³."
+   "why": "≥ 1,000 cells/mm³.",
+   "slides": [
+    {
+     "src": "files/slides/infect-meningitis/17.jpg",
+     "lec": "Community-acquired bacterial meningitis",
+     "n": 17
+    }
+   ]
   },
   {
    "q": "Clear lymphocytic CSF with normal glucose suggests:",
@@ -3451,7 +3969,14 @@ SINA.lectures["infect-meningitis"] = {
     "Listeria"
    ],
    "answer": 0,
-   "why": "TB and Listeria lower glucose."
+   "why": "TB and Listeria lower glucose.",
+   "slides": [
+    {
+     "src": "files/slides/infect-meningitis/16.jpg",
+     "lec": "Community-acquired bacterial meningitis",
+     "n": 16
+    }
+   ]
   },
   {
    "q": "Which feature strongly suggests tuberculous meningitis?",
@@ -3462,7 +3987,14 @@ SINA.lectures["infect-meningitis"] = {
     "Extensive purpura on the legs"
    ],
    "answer": 1,
-   "why": "Progressive onset, protein > 1 g/L, hyponatraemia."
+   "why": "Progressive onset, protein > 1 g/L, hyponatraemia.",
+   "slides": [
+    {
+     "src": "files/slides/infect-meningitis/pg20.jpg",
+     "lec": "Community-acquired bacterial meningitis",
+     "n": 20
+    }
+   ]
   },
   {
    "q": "Purpura in meningitis particularly suggests:",
@@ -3484,7 +4016,14 @@ SINA.lectures["infect-meningitis"] = {
     "Contaminated food"
    ],
    "answer": 0,
-   "why": "Sudden onset, high mortality."
+   "why": "Sudden onset, high mortality.",
+   "slides": [
+    {
+     "src": "files/slides/infect-meningitis/pg19.jpg",
+     "lec": "Community-acquired bacterial meningitis",
+     "n": 19
+    }
+   ]
   },
   {
    "q": "Listeria meningitis typically causes:",
@@ -3495,7 +4034,14 @@ SINA.lectures["infect-meningitis"] = {
     "Cranial nerve palsies"
    ],
    "answer": 3,
-   "why": "In pregnancy, alcoholism, immunosuppression."
+   "why": "In pregnancy, alcoholism, immunosuppression.",
+   "slides": [
+    {
+     "src": "files/slides/infect-meningitis/pg21.jpg",
+     "lec": "Community-acquired bacterial meningitis",
+     "n": 21
+    }
+   ]
   },
   {
    "q": "First-line treatment of community bacterial meningitis in adults is:",
@@ -3517,7 +4063,14 @@ SINA.lectures["infect-meningitis"] = {
     "Amoxicillin + gentamicin"
    ],
    "answer": 3,
-   "why": "Cephalosporins do not cover Listeria."
+   "why": "Cephalosporins do not cover Listeria.",
+   "slides": [
+    {
+     "src": "files/slides/infect-meningitis/pg22.jpg",
+     "lec": "Community-acquired bacterial meningitis",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "Preferred prophylaxis for contacts of meningococcal meningitis is:",
@@ -3528,7 +4081,14 @@ SINA.lectures["infect-meningitis"] = {
     "Rifampicin for 2 days"
    ],
    "answer": 3,
-   "why": "Alternatives: spiramycin, ceftriaxone, ciprofloxacin."
+   "why": "Alternatives: spiramycin, ceftriaxone, ciprofloxacin.",
+   "slides": [
+    {
+     "src": "files/slides/infect-meningitis/22.jpg",
+     "lec": "Community-acquired bacterial meningitis",
+     "n": 22
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -3926,7 +4486,14 @@ SINA.lectures["infect-cholera"] = {
     "Salmonella typhi"
    ],
    "answer": 2,
-   "why": "A Gram-negative comma-shaped rod."
+   "why": "A Gram-negative comma-shaped rod.",
+   "slides": [
+    {
+     "src": "files/slides/infect-cholera/01.jpg",
+     "lec": "Cholera",
+     "n": 1
+    }
+   ]
   },
   {
    "q": "The main virulence factor of V. cholerae is:",
@@ -3937,7 +4504,14 @@ SINA.lectures["infect-cholera"] = {
     "A capsule"
    ],
    "answer": 1,
-   "why": "It causes massive secretory diarrhoea."
+   "why": "It causes massive secretory diarrhoea.",
+   "slides": [
+    {
+     "src": "files/slides/infect-cholera/01.jpg",
+     "lec": "Cholera",
+     "n": 1
+    }
+   ]
   },
   {
    "q": "How much fluid can cholera stools contain per day?",
@@ -3948,7 +4522,14 @@ SINA.lectures["infect-cholera"] = {
     "50 litres"
    ],
    "answer": 0,
-   "why": "Hence rapid dehydration."
+   "why": "Hence rapid dehydration.",
+   "slides": [
+    {
+     "src": "files/slides/infect-cholera/pg03.jpg",
+     "lec": "Cholera",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Cholera is transmitted mainly by:",
@@ -3959,7 +4540,14 @@ SINA.lectures["infect-cholera"] = {
     "Blood"
    ],
    "answer": 1,
-   "why": "Faecal-oral route."
+   "why": "Faecal-oral route.",
+   "slides": [
+    {
+     "src": "files/slides/infect-cholera/02.jpg",
+     "lec": "Cholera",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "The incubation period of cholera is:",
@@ -3970,7 +4558,14 @@ SINA.lectures["infect-cholera"] = {
     "A few hours to 5 days"
    ],
    "answer": 3,
-   "why": "Short incubation feeds explosive outbreaks."
+   "why": "Short incubation feeds explosive outbreaks.",
+   "slides": [
+    {
+     "src": "files/slides/infect-cholera/02.jpg",
+     "lec": "Cholera",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "Typical cholera stools are:",
@@ -3981,7 +4576,14 @@ SINA.lectures["infect-cholera"] = {
     "Greasy, pale and bulky"
    ],
    "answer": 0,
-   "why": "With vomiting and cramps."
+   "why": "With vomiting and cramps.",
+   "slides": [
+    {
+     "src": "files/slides/infect-cholera/02.jpg",
+     "lec": "Cholera",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "Untreated severe cholera leads to:",
@@ -3992,7 +4594,14 @@ SINA.lectures["infect-cholera"] = {
     "Isolated iron-deficiency anaemia"
    ],
    "answer": 0,
-   "why": "From massive fluid loss."
+   "why": "From massive fluid loss.",
+   "slides": [
+    {
+     "src": "files/slides/infect-cholera/02.jpg",
+     "lec": "Cholera",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "Which culture medium confirms cholera?",
@@ -4003,7 +4612,14 @@ SINA.lectures["infect-cholera"] = {
     "Blood agar"
    ],
    "answer": 2,
-   "why": "Thiosulphate-citrate-bile-sucrose agar."
+   "why": "Thiosulphate-citrate-bile-sucrose agar.",
+   "slides": [
+    {
+     "src": "files/slides/infect-cholera/pg03.jpg",
+     "lec": "Cholera",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "What is the cornerstone of cholera treatment?",
@@ -4014,7 +4630,14 @@ SINA.lectures["infect-cholera"] = {
     "Rehydration"
    ],
    "answer": 3,
-   "why": "ORS or IV Ringer lactate."
+   "why": "ORS or IV Ringer lactate.",
+   "slides": [
+    {
+     "src": "files/slides/infect-cholera/pg03.jpg",
+     "lec": "Cholera",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "First-line antibiotic for cholera is:",
@@ -4025,7 +4648,14 @@ SINA.lectures["infect-cholera"] = {
     "Metronidazole"
    ],
    "answer": 1,
-   "why": "Azithromycin for children, ciprofloxacin as alternative."
+   "why": "Azithromycin for children, ciprofloxacin as alternative.",
+   "slides": [
+    {
+     "src": "files/slides/infect-cholera/pg03.jpg",
+     "lec": "Cholera",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Which is an oral cholera vaccine?",
@@ -4036,7 +4666,14 @@ SINA.lectures["infect-cholera"] = {
     "BCG"
    ],
    "answer": 0,
-   "why": "Also Shanchol and Euvichol."
+   "why": "Also Shanchol and Euvichol.",
+   "slides": [
+    {
+     "src": "files/slides/infect-cholera/pg04.jpg",
+     "lec": "Cholera",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -4407,7 +5044,14 @@ SINA.lectures["infect-tiac"] = {
     "One case with fever and vomiting"
    ],
    "answer": 2,
-   "why": "With similar, usually digestive, symptoms."
+   "why": "With similar, usually digestive, symptoms.",
+   "slides": [
+    {
+     "src": "files/slides/infect-tiac/pg02.jpg",
+     "lec": "Collective foodborne toxi-infections (TIAC)",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "A TIAC must be:",
@@ -4418,7 +5062,14 @@ SINA.lectures["infect-tiac"] = {
     "Treated with antibiotics always"
    ],
    "answer": 1,
-   "why": "It triggers an epidemiological investigation."
+   "why": "It triggers an epidemiological investigation.",
+   "slides": [
+    {
+     "src": "files/slides/infect-tiac/03.jpg",
+     "lec": "Collective foodborne toxi-infections (TIAC)",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Vomiting 2-4 hours after a dairy dessert, without fever, suggests:",
@@ -4429,7 +5080,14 @@ SINA.lectures["infect-tiac"] = {
     "Shigella"
    ],
    "answer": 2,
-   "why": "A preformed toxin acts quickly."
+   "why": "A preformed toxin acts quickly.",
+   "slides": [
+    {
+     "src": "files/slides/infect-tiac/05.jpg",
+     "lec": "Collective foodborne toxi-infections (TIAC)",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Isolated diarrhoea without fever after collective catering suggests:",
@@ -4440,7 +5098,14 @@ SINA.lectures["infect-tiac"] = {
     "Vibrio cholerae"
    ],
    "answer": 0,
-   "why": "Dishes prepared the day before, poor refrigeration."
+   "why": "Dishes prepared the day before, poor refrigeration.",
+   "slides": [
+    {
+     "src": "files/slides/infect-tiac/05.jpg",
+     "lec": "Collective foodborne toxi-infections (TIAC)",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Febrile diarrhoea 12-24 hours after eating undercooked eggs suggests:",
@@ -4451,7 +5116,14 @@ SINA.lectures["infect-tiac"] = {
     "B. cereus"
    ],
    "answer": 2,
-   "why": "Also poultry, meat, seafood."
+   "why": "Also poultry, meat, seafood.",
+   "slides": [
+    {
+     "src": "files/slides/infect-tiac/05.jpg",
+     "lec": "Collective foodborne toxi-infections (TIAC)",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Campylobacter and Shigella typically have an incubation of:",
@@ -4462,7 +5134,14 @@ SINA.lectures["infect-tiac"] = {
     "48-72 hours"
    ],
    "answer": 3,
-   "why": "With acute febrile diarrhoea."
+   "why": "With acute febrile diarrhoea.",
+   "slides": [
+    {
+     "src": "files/slides/infect-tiac/05.jpg",
+     "lec": "Collective foodborne toxi-infections (TIAC)",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "What is the priority treatment in a TIAC?",
@@ -4484,7 +5163,14 @@ SINA.lectures["infect-tiac"] = {
     "They are too expensive to prescribe"
    ],
    "answer": 1,
-   "why": "Opioids and anticholinergics are contraindicated."
+   "why": "Opioids and anticholinergics are contraindicated.",
+   "slides": [
+    {
+     "src": "files/slides/infect-tiac/pg07.jpg",
+     "lec": "Collective foodborne toxi-infections (TIAC)",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Antibiotics in a TIAC are indicated when:",
@@ -4495,7 +5181,14 @@ SINA.lectures["infect-tiac"] = {
     "Never, whatever the situation"
    ],
    "answer": 0,
-   "why": "Also salmonellosis, dysentery, cholera."
+   "why": "Also salmonellosis, dysentery, cholera.",
+   "slides": [
+    {
+     "src": "files/slides/infect-tiac/pg07.jpg",
+     "lec": "Collective foodborne toxi-infections (TIAC)",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Which is part of the collective response?",
@@ -4506,7 +5199,14 @@ SINA.lectures["infect-tiac"] = {
     "Search for carriers among kitchen staff"
    ],
    "answer": 3,
-   "why": "Stool cultures and nose/throat swabs."
+   "why": "Stool cultures and nose/throat swabs.",
+   "slides": [
+    {
+     "src": "files/slides/infect-tiac/pg03.jpg",
+     "lec": "Collective foodborne toxi-infections (TIAC)",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Prepared dishes should not stay unrefrigerated for more than:",
@@ -4903,7 +5603,14 @@ SINA.lectures["infect-leptospirosis"] = {
     "A protozoan of the genus Plasmodium"
    ],
    "answer": 2,
-   "why": "L. interrogans is the pathogenic species."
+   "why": "L. interrogans is the pathogenic species.",
+   "slides": [
+    {
+     "src": "files/slides/infect-leptospirosis/pg03.jpg",
+     "lec": "Leptospirosis",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "In Morocco, the most common human serotype is:",
@@ -4925,7 +5632,14 @@ SINA.lectures["infect-leptospirosis"] = {
     "Rodents"
    ],
    "answer": 3,
-   "why": "Also dogs and pigs."
+   "why": "Also dogs and pigs.",
+   "slides": [
+    {
+     "src": "files/slides/infect-leptospirosis/pg04.jpg",
+     "lec": "Leptospirosis",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Humans are usually infected through:",
@@ -4936,7 +5650,14 @@ SINA.lectures["infect-leptospirosis"] = {
     "Respiratory droplets from patients"
    ],
    "answer": 0,
-   "why": "Entering through cuts, mucosa or conjunctiva."
+   "why": "Entering through cuts, mucosa or conjunctiva.",
+   "slides": [
+    {
+     "src": "files/slides/infect-leptospirosis/pg04.jpg",
+     "lec": "Leptospirosis",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "Which profession is particularly exposed?",
@@ -4947,7 +5668,14 @@ SINA.lectures["infect-leptospirosis"] = {
     "Office workers"
    ],
    "answer": 2,
-   "why": "Also slaughterhouse workers and miners."
+   "why": "Also slaughterhouse workers and miners.",
+   "slides": [
+    {
+     "src": "files/slides/infect-leptospirosis/pg04.jpg",
+     "lec": "Leptospirosis",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "The icteric form combines fever with:",
@@ -4969,7 +5697,14 @@ SINA.lectures["infect-leptospirosis"] = {
     "Afebrile"
    ],
    "answer": 1,
-   "why": "It may relapse with aseptic meningitis."
+   "why": "It may relapse with aseptic meningitis.",
+   "slides": [
+    {
+     "src": "files/slides/infect-leptospirosis/06.jpg",
+     "lec": "Leptospirosis",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which test is positive earliest?",
@@ -4980,7 +5715,14 @@ SINA.lectures["infect-leptospirosis"] = {
     "MAT"
    ],
    "answer": 1,
-   "why": "ELISA from day 8, MAT from day 10."
+   "why": "ELISA from day 8, MAT from day 10.",
+   "slides": [
+    {
+     "src": "files/slides/infect-leptospirosis/pg07.jpg",
+     "lec": "Leptospirosis",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "The reference serological method is:",
@@ -4991,7 +5733,14 @@ SINA.lectures["infect-leptospirosis"] = {
     "Western blot confirmation"
    ],
    "answer": 0,
-   "why": "Martin and Pettit serodiagnosis."
+   "why": "Martin and Pettit serodiagnosis.",
+   "slides": [
+    {
+     "src": "files/slides/infect-leptospirosis/pg07.jpg",
+     "lec": "Leptospirosis",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Why are two serum samples taken 15 days apart?",
@@ -5002,7 +5751,14 @@ SINA.lectures["infect-leptospirosis"] = {
     "To reduce the cost of the test"
    ],
    "answer": 0,
-   "why": "A rising titre confirms infection."
+   "why": "A rising titre confirms infection.",
+   "slides": [
+    {
+     "src": "files/slides/infect-leptospirosis/pg07.jpg",
+     "lec": "Leptospirosis",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Which antibiotic is used for leptospirosis?",
@@ -5013,7 +5769,14 @@ SINA.lectures["infect-leptospirosis"] = {
     "Metronidazole"
    ],
    "answer": 1,
-   "why": "Or ceftriaxone or doxycycline."
+   "why": "Or ceftriaxone or doxycycline.",
+   "slides": [
+    {
+     "src": "files/slides/infect-leptospirosis/pg08.jpg",
+     "lec": "Leptospirosis",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Renal failure in severe leptospirosis may require:",
@@ -5035,7 +5798,14 @@ SINA.lectures["infect-leptospirosis"] = {
     "Travellers to Europe"
    ],
    "answer": 1,
-   "why": "Such as sewer workers and garbage collectors."
+   "why": "Such as sewer workers and garbage collectors.",
+   "slides": [
+    {
+     "src": "files/slides/infect-leptospirosis/pg09.jpg",
+     "lec": "Leptospirosis",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -5434,7 +6204,14 @@ SINA.lectures["infect-rickettsiosis"] = {
     "Coxiella burnetii"
    ],
    "answer": 2,
-   "why": "Transmitted by the dog tick."
+   "why": "Transmitted by the dog tick.",
+   "slides": [
+    {
+     "src": "files/slides/infect-rickettsiosis/03.jpg",
+     "lec": "Rickettsioses: Mediterranean spotted fever",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "The vector and reservoir is:",
@@ -5445,7 +6222,14 @@ SINA.lectures["infect-rickettsiosis"] = {
     "Ixodes ricinus"
    ],
    "answer": 1,
-   "why": "The brown dog tick."
+   "why": "The brown dog tick.",
+   "slides": [
+    {
+     "src": "files/slides/infect-rickettsiosis/pg03.jpg",
+     "lec": "Rickettsioses: Mediterranean spotted fever",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "In Morocco the disease occurs mainly:",
@@ -5456,7 +6240,14 @@ SINA.lectures["infect-rickettsiosis"] = {
     "Only in spring"
    ],
    "answer": 0,
-   "why": "Immature ticks develop in summer."
+   "why": "Immature ticks develop in summer.",
+   "slides": [
+    {
+     "src": "files/slides/infect-rickettsiosis/pg04.jpg",
+     "lec": "Rickettsioses: Mediterranean spotted fever",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "How long must the tick feed to transmit the infection?",
@@ -5478,7 +6269,14 @@ SINA.lectures["infect-rickettsiosis"] = {
     "The saliva is anaesthetic"
    ],
    "answer": 3,
-   "why": "And anticoagulant."
+   "why": "And anticoagulant.",
+   "slides": [
+    {
+     "src": "files/slides/infect-rickettsiosis/pg03.jpg",
+     "lec": "Rickettsioses: Mediterranean spotted fever",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "The pathognomonic sign is:",
@@ -5489,7 +6287,14 @@ SINA.lectures["infect-rickettsiosis"] = {
     "Koplik spots in the mouth"
    ],
    "answer": 2,
-   "why": "Present in about 80%."
+   "why": "Present in about 80%.",
+   "slides": [
+    {
+     "src": "files/slides/infect-rickettsiosis/pg03.jpg",
+     "lec": "Rickettsioses: Mediterranean spotted fever",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "The diagnostic triad is:",
@@ -5500,7 +6305,14 @@ SINA.lectures["infect-rickettsiosis"] = {
     "Fever, cough, sputum"
    ],
    "answer": 0,
-   "why": "Diagnosis is clinical first."
+   "why": "Diagnosis is clinical first.",
+   "slides": [
+    {
+     "src": "files/slides/infect-rickettsiosis/pg03.jpg",
+     "lec": "Rickettsioses: Mediterranean spotted fever",
+     "n": 3
+    }
+   ]
   },
   {
    "q": "Which is a risk factor for a complicated form?",
@@ -5511,7 +6323,14 @@ SINA.lectures["infect-rickettsiosis"] = {
     "Summer"
    ],
    "answer": 2,
-   "why": "Also age > 60, diabetes, alcohol."
+   "why": "Also age > 60, diabetes, alcohol.",
+   "slides": [
+    {
+     "src": "files/slides/infect-rickettsiosis/pg05.jpg",
+     "lec": "Rickettsioses: Mediterranean spotted fever",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "Which serological threshold supports the diagnosis?",
@@ -5533,7 +6352,14 @@ SINA.lectures["infect-rickettsiosis"] = {
     "Ceftriaxone"
    ],
    "answer": 1,
-   "why": "200 mg/day for 5-7 days."
+   "why": "200 mg/day for 5-7 days.",
+   "slides": [
+    {
+     "src": "files/slides/infect-rickettsiosis/pg07.jpg",
+     "lec": "Rickettsioses: Mediterranean spotted fever",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "What is given to a pregnant woman with rickettsiosis?",
@@ -5544,7 +6370,14 @@ SINA.lectures["infect-rickettsiosis"] = {
     "Ciprofloxacin"
    ],
    "answer": 0,
-   "why": "Also for newborns and children."
+   "why": "Also for newborns and children.",
+   "slides": [
+    {
+     "src": "files/slides/infect-rickettsiosis/pg07.jpg",
+     "lec": "Rickettsioses: Mediterranean spotted fever",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Which is a prevention measure?",
@@ -5555,7 +6388,14 @@ SINA.lectures["infect-rickettsiosis"] = {
     "Removing ticks within 20 hours"
    ],
    "answer": 3,
-   "why": "Plus repellents and stray dog control."
+   "why": "Plus repellents and stray dog control.",
+   "slides": [
+    {
+     "src": "files/slides/infect-rickettsiosis/pg08.jpg",
+     "lec": "Rickettsioses: Mediterranean spotted fever",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -5955,7 +6795,14 @@ SINA.lectures["infect-rabies"] = {
     "Always fatal"
    ],
    "answer": 3,
-   "why": "Only prevention works."
+   "why": "Only prevention works.",
+   "slides": [
+    {
+     "src": "files/slides/infect-rabies/02.jpg",
+     "lec": "Rabies",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "Rabies is transmitted mainly by:",
@@ -5966,7 +6813,14 @@ SINA.lectures["infect-rabies"] = {
     "The faecal-oral route"
    ],
    "answer": 2,
-   "why": "Through broken skin or mucosa."
+   "why": "Through broken skin or mucosa.",
+   "slides": [
+    {
+     "src": "files/slides/infect-rabies/pg02.jpg",
+     "lec": "Rabies",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "Which human-to-human transmission is documented?",
@@ -5977,7 +6831,14 @@ SINA.lectures["infect-rabies"] = {
     "Corneal transplantation"
    ],
    "answer": 3,
-   "why": "No case by human bite has been reported."
+   "why": "No case by human bite has been reported.",
+   "slides": [
+    {
+     "src": "files/slides/infect-rabies/pg02.jpg",
+     "lec": "Rabies",
+     "n": 2
+    }
+   ]
   },
   {
    "q": "In Morocco, the biting animal is most often:",
@@ -5988,7 +6849,14 @@ SINA.lectures["infect-rabies"] = {
     "Fox"
    ],
    "answer": 2,
-   "why": "89% of cases."
+   "why": "89% of cases.",
+   "slides": [
+    {
+     "src": "files/slides/infect-rabies/pg04.jpg",
+     "lec": "Rabies",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "How does rabies virus reach the brain?",
@@ -5999,7 +6867,14 @@ SINA.lectures["infect-rabies"] = {
     "Through the air"
    ],
    "answer": 0,
-   "why": "Then spreads to the salivary glands."
+   "why": "Then spreads to the salivary glands.",
+   "slides": [
+    {
+     "src": "files/slides/infect-rabies/05.jpg",
+     "lec": "Rabies",
+     "n": 5
+    }
+   ]
   },
   {
    "q": "The usual incubation period of rabies is:",
@@ -6010,7 +6885,14 @@ SINA.lectures["infect-rabies"] = {
     "Exactly 7 days"
    ],
    "answer": 1,
-   "why": "From 15 days to 1 year."
+   "why": "From 15 days to 1 year.",
+   "slides": [
+    {
+     "src": "files/slides/infect-rabies/06.jpg",
+     "lec": "Rabies",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "Which bite has the shortest incubation?",
@@ -6032,7 +6914,14 @@ SINA.lectures["infect-rabies"] = {
     "Tingling or itching at the bite site"
    ],
    "answer": 3,
-   "why": "In 50-80% of cases."
+   "why": "In 50-80% of cases.",
+   "slides": [
+    {
+     "src": "files/slides/infect-rabies/07.jpg",
+     "lec": "Rabies",
+     "n": 7
+    }
+   ]
   },
   {
    "q": "Hydrophobia is characteristic of:",
@@ -6043,7 +6932,14 @@ SINA.lectures["infect-rabies"] = {
     "Tetanus"
    ],
    "answer": 1,
-   "why": "With aerophobia and agitation."
+   "why": "With aerophobia and agitation.",
+   "slides": [
+    {
+     "src": "files/slides/infect-rabies/08.jpg",
+     "lec": "Rabies",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "In furious rabies, consciousness is:",
@@ -6054,7 +6950,14 @@ SINA.lectures["infect-rabies"] = {
     "Always comatose"
    ],
    "answer": 0,
-   "why": "Despite intense agitation."
+   "why": "Despite intense agitation.",
+   "slides": [
+    {
+     "src": "files/slides/infect-rabies/08.jpg",
+     "lec": "Rabies",
+     "n": 8
+    }
+   ]
   },
   {
    "q": "Paralytic rabies presents with:",
@@ -6065,7 +6968,14 @@ SINA.lectures["infect-rabies"] = {
     "Hydrophobia"
    ],
    "answer": 0,
-   "why": "It is less frequent than the furious form."
+   "why": "It is less frequent than the furious form.",
+   "slides": [
+    {
+     "src": "files/slides/infect-rabies/pg09.jpg",
+     "lec": "Rabies",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "The first and simplest measure after a suspect bite is:",
@@ -6076,7 +6986,14 @@ SINA.lectures["infect-rabies"] = {
     "Cleaning the wound"
    ],
    "answer": 3,
-   "why": "Then vaccination ± immunoglobulins."
+   "why": "Then vaccination ± immunoglobulins.",
+   "slides": [
+    {
+     "src": "files/slides/infect-rabies/pg12.jpg",
+     "lec": "Rabies",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Why can vaccination work after exposure?",
@@ -6087,7 +7004,14 @@ SINA.lectures["infect-rabies"] = {
     "The long incubation lets immunity develop first"
    ],
    "answer": 3,
-   "why": "Sero-vaccination at an anti-rabies centre."
+   "why": "Sero-vaccination at an anti-rabies centre.",
+   "slides": [
+    {
+     "src": "files/slides/infect-rabies/06.jpg",
+     "lec": "Rabies",
+     "n": 6
+    }
+   ]
   },
   {
    "q": "A dog can shed rabies virus in saliva before showing signs for about:",
@@ -6098,7 +7022,14 @@ SINA.lectures["infect-rabies"] = {
     "3 weeks"
    ],
    "answer": 0,
-   "why": "About 1 day in cats."
+   "why": "About 1 day in cats.",
+   "slides": [
+    {
+     "src": "files/slides/infect-rabies/pg14.jpg",
+     "lec": "Rabies",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",
@@ -6552,7 +7483,14 @@ SINA.lectures["infect-prolonged-fever"] = {
     "3 weeks"
    ],
    "answer": 3,
-   "why": "On repeated measurements, without a cause after initial work-up."
+   "why": "On repeated measurements, without a cause after initial work-up.",
+   "slides": [
+    {
+     "src": "files/slides/infect-prolonged-fever/pg04.jpg",
+     "lec": "Prolonged fever (fever of unknown origin)",
+     "n": 4
+    }
+   ]
   },
   {
    "q": "About what proportion of prolonged fevers remain undiagnosed?",
@@ -6574,7 +7512,14 @@ SINA.lectures["infect-prolonged-fever"] = {
     "Tuberculosis"
    ],
    "answer": 3,
-   "why": "Especially extrapulmonary and miliary forms."
+   "why": "Especially extrapulmonary and miliary forms.",
+   "slides": [
+    {
+     "src": "files/slides/infect-prolonged-fever/09.jpg",
+     "lec": "Prolonged fever (fever of unknown origin)",
+     "n": 9
+    }
+   ]
   },
   {
    "q": "Inflammatory diseases account for about:",
@@ -6585,7 +7530,14 @@ SINA.lectures["infect-prolonged-fever"] = {
     "5%"
    ],
    "answer": 1,
-   "why": "Horton, Still, lupus, IBD, vasculitides."
+   "why": "Horton, Still, lupus, IBD, vasculitides.",
+   "slides": [
+    {
+     "src": "files/slides/infect-prolonged-fever/pg12.jpg",
+     "lec": "Prolonged fever (fever of unknown origin)",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Prolonged fever in an elderly patient suggests especially:",
@@ -6596,7 +7548,14 @@ SINA.lectures["infect-prolonged-fever"] = {
     "Still disease"
    ],
    "answer": 1,
-   "why": "Temporal artery biopsy for Horton disease."
+   "why": "Temporal artery biopsy for Horton disease.",
+   "slides": [
+    {
+     "src": "files/slides/infect-prolonged-fever/12.jpg",
+     "lec": "Prolonged fever (fever of unknown origin)",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Still disease typically affects:",
@@ -6607,7 +7566,14 @@ SINA.lectures["infect-prolonged-fever"] = {
     "The elderly over 70"
    ],
    "answer": 2,
-   "why": "With liver cytolysis."
+   "why": "With liver cytolysis.",
+   "slides": [
+    {
+     "src": "files/slides/infect-prolonged-fever/pg12.jpg",
+     "lec": "Prolonged fever (fever of unknown origin)",
+     "n": 12
+    }
+   ]
   },
   {
    "q": "Fever with no tachycardia and normal tests suggests:",
@@ -6635,6 +7601,13 @@ SINA.lectures["infect-prolonged-fever"] = {
     "The lecture links toxoplasmosis to butchers.",
     "The lecture links leptospirosis to sewer workers and rat-urine contact.",
     "Malaria is linked to travel or origin in an endemic area, not to an occupation."
+   ],
+   "slides": [
+    {
+     "src": "files/slides/infect-prolonged-fever/pg22.jpg",
+     "lec": "Prolonged fever (fever of unknown origin)",
+     "n": 22
+    }
    ]
   },
   {
@@ -6646,7 +7619,14 @@ SINA.lectures["infect-prolonged-fever"] = {
     "Malaria and dengue"
    ],
    "answer": 1,
-   "why": "Travel and exposure history matter."
+   "why": "Travel and exposure history matter.",
+   "slides": [
+    {
+     "src": "files/slides/infect-prolonged-fever/pg23.jpg",
+     "lec": "Prolonged fever (fever of unknown origin)",
+     "n": 23
+    }
+   ]
   },
   {
    "q": "Which patient with prolonged fever should be admitted?",
@@ -6657,7 +7637,14 @@ SINA.lectures["infect-prolonged-fever"] = {
     "Any patient"
    ],
    "answer": 0,
-   "why": "Also neutropenic, splenectomised, cirrhotic, cancer patients."
+   "why": "Also neutropenic, splenectomised, cirrhotic, cancer patients.",
+   "slides": [
+    {
+     "src": "files/slides/infect-prolonged-fever/pg29.jpg",
+     "lec": "Prolonged fever (fever of unknown origin)",
+     "n": 29
+    }
+   ]
   },
   {
    "q": "How many blood cultures are recommended in the first wave?",
@@ -6668,7 +7655,14 @@ SINA.lectures["infect-prolonged-fever"] = {
     "At least three"
    ],
    "answer": 3,
-   "why": "Before any antibiotic."
+   "why": "Before any antibiotic.",
+   "slides": [
+    {
+     "src": "files/slides/infect-prolonged-fever/pg31.jpg",
+     "lec": "Prolonged fever (fever of unknown origin)",
+     "n": 31
+    }
+   ]
   },
   {
    "q": "Hypereosinophilia on the CBC suggests:",
@@ -6679,7 +7673,14 @@ SINA.lectures["infect-prolonged-fever"] = {
     "A viral infection"
    ],
    "answer": 0,
-   "why": "Lymphopenia suggests HIV or lupus."
+   "why": "Lymphopenia suggests HIV or lupus.",
+   "slides": [
+    {
+     "src": "files/slides/infect-prolonged-fever/33.jpg",
+     "lec": "Prolonged fever (fever of unknown origin)",
+     "n": 33
+    }
+   ]
   },
   {
    "q": "Which investigation is systematic in the second wave, even without a murmur?",
@@ -6690,7 +7691,14 @@ SINA.lectures["infect-prolonged-fever"] = {
     "Brain MRI"
    ],
    "answer": 1,
-   "why": "To look for endocarditis."
+   "why": "To look for endocarditis.",
+   "slides": [
+    {
+     "src": "files/slides/infect-prolonged-fever/pg35.jpg",
+     "lec": "Prolonged fever (fever of unknown origin)",
+     "n": 35
+    }
+   ]
   },
   {
    "q": "Which drug can cause drug fever?",
@@ -6701,7 +7709,14 @@ SINA.lectures["infect-prolonged-fever"] = {
     "Carbamazepine"
    ],
    "answer": 3,
-   "why": "Also β-lactams, sulphonamides, methyldopa, bleomycin."
+   "why": "Also β-lactams, sulphonamides, methyldopa, bleomycin.",
+   "slides": [
+    {
+     "src": "files/slides/infect-prolonged-fever/14.jpg",
+     "lec": "Prolonged fever (fever of unknown origin)",
+     "n": 14
+    }
+   ]
   },
   {
    "q": "Which element is at the arrow?",

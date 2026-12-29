@@ -5456,7 +5456,7 @@
     function renderEvb() {
       save();
       var PIN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3l6 6-3 1-4 4 1 5-2 2-4-4-5 5-1-1 5-5-4-4 2-2 5 1 4-4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>';
-      var h = '<div class="evb"><div class="evb-top"><div class="evb-head"><div class="evb-who"><span class="evb-name">' + esc(evbUser()) + '</span><span class="evb-save" id="evb-save">last save ' + lastSave.toTimeString().slice(0, 8) + '</span></div>' +
+      var h = '<div class="evb"><div class="evb-top"><div class="evb-head"><div class="evb-who"><span class="evb-name">' + esc(evbUser()) + '</span></div>' +
         '<span class="evb-time" id="xt">' + fmtH(clock()) + '</span><span class="evb-cnt"><b id="evb-n" class="' + (answered() ? "" : "zero") + '">' + answered() + "</b> / " + n + ' questions</span><button type="button" class="evb-fin" id="xsub">Finalize exam &raquo;</button></div>' +
         '<div class="evb-nums">' + qs.map(function (_, k) { return '<button type="button" class="evb-num' + (sel[k].length ? " ok" : "") + (marks[k] ? " pin" : "") + '" data-k="' + k + '">' + (k + 1) + "</button>"; }).join("") + "</div></div>";
       qs.forEach(function (q, k) {
@@ -5475,7 +5475,6 @@
         i = k; lastSave = new Date(); save();
         var nb = p.querySelector("#evb-n"), a = answered(); nb.textContent = a; nb.classList.toggle("zero", !a);
         p.querySelector('.evb-num[data-k="' + k + '"]').classList.toggle("ok", sel[k].length > 0);
-        p.querySelector("#evb-save").textContent = "last save " + lastSave.toTimeString().slice(0, 8);
       }; });
       p.querySelectorAll(".evb-pin").forEach(function (b) { b.onclick = function () { var k = +b.dataset.pin, on = !marks[k]; marks[k] = on; save(); b.setAttribute("aria-pressed", String(on)); p.querySelector('.evb-num[data-k="' + k + '"]').classList.toggle("pin", on); }; });
       p.querySelectorAll(".evb-cm").forEach(function (b) { b.onclick = function () { var q = qs[+b.dataset.cm]; reportMistake(q, q._lid || set.id); }; });

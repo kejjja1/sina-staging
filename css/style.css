@@ -3134,3 +3134,7 @@ select.tour-open option { padding: .3rem .5rem; }
 .hero-poll { overflow: hidden; transition: height .8s ease; }
 .hp-x { flex: none; display: grid; place-items: center; width: 1.9rem; height: 1.9rem; margin: -.35rem -.4rem 0 0; border: 0; border-radius: 50%; background: transparent; color: var(--muted); font-size: 1.35rem; line-height: 1; cursor: pointer; }
 .hp-x:hover, .hp-x:focus-visible { background: var(--line); color: inherit; }
+/* Picking an option must not move anything: the picked look keeps the same size as an unpicked option
+   (thicker edge drawn inside with a shadow instead of a wider border; the letter keeps one fixed box in every state) */
+.opt.picked { border-width: 1px; box-shadow: inset 0 0 0 1px var(--accent); }
+.opt .letter { width: 1.4rem; height: 1.4rem; display: inline-grid; place-items: center; line-height: 1; }

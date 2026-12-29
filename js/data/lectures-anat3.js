@@ -97151,8 +97151,8 @@ SINA.lectures["anat3-skull-tutorial"] = {
    "snote": {
     "t": "The foramen magnum is the big opening in the occipital bone at the back of the skull base. The lower medulla oblongata passes through it and carries on as the spinal cord. The vertebral arteries and the spinal root of the accessory nerve go through it too.",
     "img": "files/notes/skull-base-inferior.jpg",
-    "alt": "Base of the skull seen from below, with the foramen magnum in the occipital bone",
-    "credit": "OpenStax, Anatomy and Physiology, Figure 7.8, CC BY 4.0",
+    "alt": "Base of the skull seen from below, zoomed on the foramen magnum in the occipital bone",
+    "credit": "OpenStax, Anatomy and Physiology, Figure 7.8, cropped, CC BY 4.0",
     "cu": "https://openstax.org/books/anatomy-and-physiology/pages/7-2-the-skull",
     "src": [
      {

@@ -48957,17 +48957,17 @@ SINA.papers = SINA.papers.concat([
      "Hypercalcemia."
     ],
     "answers": [
-     0,
-     2
+     2,
+     3
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Adrenal crisis labs: hyponatraemia from aldosterone deficiency, worsened by more ADH when cortisol is lacking, hyperkalaemia from the lack of aldosterone, and hypoglycaemia from the lack of cortisol.",
+    "why": "The mock's key is hyponatraemia and hypercalcaemia. Hyponatraemia comes from aldosterone deficiency, worsened by more ADH when cortisol is lacking. Hypercalcaemia can occur in adrenal insufficiency, though the lecture does not list it (beyond the course). Be aware that the lecture also lists hyperkalaemia from the lack of aldosterone, and it is medically true, but this mock does not count it.",
     "notes": [
-     "From the lack of aldosterone.",
+     "True according to the lecture, but this mock does not count it.",
      "Sodium falls, it does not rise.",
      "Aldosterone deficiency and extra ADH lower sodium.",
-     "Calcium is not among the listed abnormalities."
+     "Counted by the mock. It can occur in adrenal insufficiency (beyond the course)."
     ],
     "slides": [
      {
@@ -49237,24 +49237,16 @@ SINA.papers = SINA.papers.concat([
      "A palpable radial pulse means SBP ≥ 80 mmHg."
     ],
     "answers": [
-     1,
-     3
+     1
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "A palpable pulse gives a minimum systolic pressure: radial 80, femoral 70, carotid 60 mmHg. The five sites of major haemorrhage are the chest, abdomen, retroperitoneum, thigh and external. The lecture adds that these pulse figures can overestimate the pressure, so measure it.",
+    "why": "A palpable pulse gives a minimum systolic pressure: radial 80, femoral 70, carotid 60 mmHg. The five sites of major haemorrhage are the chest, abdomen, retroperitoneum, thigh and external. The lecture adds that these pulse figures can overestimate the pressure, so measure it. The mock's key counts only the retroperitoneum.",
     "notes": [
      "The carotid pulse means a systolic of at least 60 mmHg.",
      "One of the five sites.",
      "The closed skull is not among the five sites.",
-     "Radial 80, femoral 70, carotid 60 mmHg."
-    ],
-    "slides": [
-     {
-      "src": "files/slides/fa-trauma-burns/05.jpg",
-      "lec": "Trauma injuries and burns",
-      "n": 5
-     }
+     "The lecture gives radial 80, but this mock does not count it, likely because studies show the pulse figures overestimate the pressure."
     ]
    },
    {

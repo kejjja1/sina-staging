@@ -20298,6 +20298,414 @@ SINA.papers = [
   ]
  },
  {
+  "id": "physio-mock-dec-2026",
+  "subject": "physio",
+  "title": "Physiology mock exam, December 2026",
+  "year": "2026",
+  "keyBy": "sina",
+  "note": "The 25-question mock taken on Evalbox in December 2026: kidney, nutrients, hearing, balance, vision and muscle. The key is the one that scored 20/20. 22 of the 25 questions also came up in last year's mock or the bioenergetics class questions.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1b1UghqNU6Ku72OEMuqfox6COnGQ9kWn5/view?usp=drivesdk"
+   }
+  ],
+  "questions": [
+   {
+    "q": "The kidneys contribute to overall homeostasis by regulating:",
+    "options": [
+     "Plasma osmolarity",
+     "Blood volume and blood pressure",
+     "Electrolyte concentrations",
+     "The partial pressure of oxygen in arterial blood, PaO₂"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The kidneys regulate osmolarity, blood volume and pressure, and electrolytes. Arterial PaO₂ is set by the lungs."
+   },
+   {
+    "q": "The kidneys contribute to homeostasis by:",
+    "options": [
+     "Producing insulin",
+     "Excreting nitrogenous metabolic waste products",
+     "Regulating acid-base balance",
+     "Producing erythropoietin"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The kidneys excrete nitrogenous waste, regulate acid-base balance and make erythropoietin. Insulin comes from the pancreas."
+   },
+   {
+    "q": "The kidneys contribute to the elimination from the body of:",
+    "options": [
+     "Albumin",
+     "Red blood cells",
+     "Excess endogenous hormones",
+     "Nitrogenous metabolic waste products"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The kidneys get rid of nitrogenous waste and excess hormones. Albumin and red cells are too big to be filtered and stay in the blood."
+   },
+   {
+    "q": "The kidneys contribute to the elimination from the body of:",
+    "options": [
+     "Creatinine",
+     "Uric acid",
+     "Albumin",
+     "Glucose"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Creatinine and uric acid are waste products the kidneys excrete. Albumin isn't filtered and glucose is fully reabsorbed in a healthy person."
+   },
+   {
+    "q": "Choose the right answers regarding glomerular filtration.",
+    "options": [
+     "The kidneys filter a volume equivalent to the total body water of a 70-kg adult approximately 4 times per day",
+     "Antidiuretic hormone reduces urine volume mainly by decreasing glomerular filtration",
+     "Approximately 99% of the water in the glomerular filtrate is reabsorbed by the renal tubules",
+     "The normal glomerular filtration rate is 2 mL/min"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "GFR is about 180 L a day, so the kidneys filter the total body water of a 70 kg adult about 4 times a day, and about 99% is reabsorbed. Normal GFR is about 2 mL/s, around 120 mL/min, not 2 mL/min. ADH acts on water reabsorption, not on filtration."
+   },
+   {
+    "q": "Choose the right answers concerning the physiological effects of antidiuretic hormone (ADH).",
+    "options": [
+     "ADH increases water reabsorption in the proximal convoluted tubule",
+     "ADH reduces urinary volume primarily by decreasing glomerular filtration",
+     "ADH reduces urinary volume by increasing renal water reabsorption",
+     "ADH can cause vasoconstriction"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "ADH reduces urine volume by making the collecting ducts reabsorb more water, and at high levels it constricts vessels, hence its other name vasopressin. The proximal tubule reabsorbs water whatever ADH does."
+   },
+   {
+    "q": "Macronutrients include:",
+    "options": [
+     "Proteins",
+     "Carbohydrates",
+     "Minerals",
+     "Fats"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Macronutrients are the ones needed in large amounts: proteins, carbohydrates and fats. Minerals are micronutrients."
+   },
+   {
+    "q": "Micronutrients:",
+    "options": [
+     "Must be present in the daily diet but only in small amounts",
+     "Include fats",
+     "Include minerals",
+     "Include water"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Micronutrients, vitamins and minerals, are needed daily but in small amounts. Fats and water are needed in large amounts."
+   },
+   {
+    "q": "Carbohydrates are required as:",
+    "options": [
+     "Components of the nucleic acid backbone",
+     "Structural components of cells",
+     "A major source of vitamin D, especially during winter",
+     "A major source of energy, particularly under hypoxic conditions"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Carbohydrates form the sugar backbone of nucleic acids and are structural parts of cells. They are not a source of vitamin D. The option about hypoxia was marked wrong, as \"particularly\" makes it a trap."
+   },
+   {
+    "q": "Choose the glucose-containing carbohydrate(s) which can be digested by humans:",
+    "options": [
+     "Starch",
+     "Cellulose",
+     "Sucrose",
+     "Maltose"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Starch, sucrose and maltose all contain glucose and can be digested. Humans lack the enzyme to digest cellulose."
+   },
+   {
+    "q": "Choose the correct statements regarding lipids (fats):",
+    "options": [
+     "A very-low-fat diet, under 20% of total energy intake, is always safe as it does not affect vitamin intake",
+     "Fat is hydrophilic and therefore absorbs water and occupies more space than carbohydrates",
+     "Fat accounts for approximately 15% of total body weight in men and 25% in women",
+     "Some vitamins, such as A, D, E and K, are fat-soluble"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Fat is about 15% of body weight in men and 25% in women, and vitamins A, D, E and K are fat-soluble. Fat is hydrophobic, and a very-low-fat diet can cut fat-soluble vitamin intake."
+   },
+   {
+    "q": "Lipids include various types of molecules, including:",
+    "options": [
+     "Glycerol",
+     "Triglycerides",
+     "Cholesterol",
+     "Fatty acids"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Lipids include triglycerides, cholesterol and fatty acids. Glycerol on its own was marked wrong, as in the professor's on-site revision."
+   },
+   {
+    "q": "Which structural property of the basilar membrane is MOST responsible for the cochlea's ability to perform frequency discrimination?",
+    "options": [
+     "Its uniform thickness and stiffness along the entire cochlear duct",
+     "Variation in membrane stiffness from base to apex",
+     "The constant density of hair cells along its length",
+     "Equal distribution of perilymph and endolymph in all cochlear chambers"
+    ],
+    "answers": [
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The basilar membrane is narrow and stiff at the base and wide and floppy at the apex, so each pitch peaks at its own place."
+   },
+   {
+    "q": "In the attenuation (stapedius) reflex, what is the main protective mechanism provided to the inner ear?",
+    "options": [
+     "Contraction of the stapedius muscle reducing stapes movement at the oval window",
+     "Reduced ossicular chain stiffness to dissipate high-frequency sound",
+     "Decreased perilymph production",
+     "Closure of the Eustachian tube to increase middle-ear pressure"
+    ],
+    "answers": [
+     0
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The stapedius contracts and stiffens the chain, so the stapes moves less at the oval window and loud sound is damped."
+   },
+   {
+    "q": "During a sudden head rotation to the right, which event occurs earliest within the semicircular canal system?",
+    "options": [
+     "Endolymph moves in the same direction as the head",
+     "Endolymph lags behind, producing relative motion opposite to head rotation",
+     "Cupula returns to equilibrium due to elastic recoil",
+     "Hair cells hyperpolarize due to inhibition of MET channels"
+    ],
+    "answers": [
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "When the head starts to turn, the endolymph lags behind by inertia, so it moves relative to the canal in the opposite direction."
+   },
+   {
+    "q": "A patient standing on a compliant foam surface with eyes closed is most likely to depend on which sensory pathway to maintain balance?",
+    "options": [
+     "Proprioceptive feedback from limb and trunk receptors",
+     "Visual cortex projections to vestibular nuclei",
+     "Otolithic signals encoding linear velocity",
+     "Semicircular canal detection of slow body sway"
+    ],
+    "answers": [
+     0
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "With the eyes closed vision is out, and on foam the feet still send proprioceptive information. Otoliths sense linear acceleration, not velocity, and the canals sense rotation."
+   },
+   {
+    "q": "Which structure provides the majority of the eye's refractive power?",
+    "options": [
+     "Vitreous humor",
+     "Lens",
+     "Cornea",
+     "Aqueous humor"
+    ],
+    "answers": [
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The cornea gives about two thirds of the eye's refractive power. The lens adds the adjustable part."
+   },
+   {
+    "q": "During accommodation for near vision, which change occurs within the eye?",
+    "options": [
+     "Ciliary muscles contract",
+     "Refractive power decreases",
+     "Suspensory ligament tension increases",
+     "Lens becomes flatter"
+    ],
+    "answers": [
+     0
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "For near vision the ciliary muscle contracts, the zonules relax and the lens gets rounder, so its power goes up."
+   },
+   {
+    "q": "Which structural feature of skeletal muscle fibers allows the action potential to rapidly propagate into the interior of the cell?",
+    "options": [
+     "Transverse tubules, T tubules",
+     "Terminal boutons of motor neurons",
+     "Z-disc invaginations",
+     "Sarcoplasmic reticulum cisternae"
+    ],
+    "answers": [
+     0
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "T tubules carry the action potential deep into the fibre, next to the sarcoplasmic reticulum."
+   },
+   {
+    "q": "Which feature distinguishes isometric from isotonic skeletal muscle contractions?",
+    "options": [
+     "Isometric contractions produce force without sarcomere shortening",
+     "Isometric contractions require ATP while isotonic do not",
+     "Isotonic contractions generate force without cross-bridge cycling",
+     "Isotonic contractions occur only in cardiac muscle"
+    ],
+    "answers": [
+     0
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In an isometric contraction the muscle produces force without shortening. Both kinds use ATP and cross-bridge cycling."
+   },
+   {
+    "q": "In whole-muscle physiology, what is the primary mechanism for producing graded increases in muscle tension?",
+    "options": [
+     "Increasing the number of motor units recruited",
+     "Increasing the amplitude of action potentials",
+     "Increasing the amount of ACh released per vesicle",
+     "Increasing sarcomere length beyond optimal"
+    ],
+    "answers": [
+     0
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Tension is graded mainly by recruiting more motor units. Action potentials are all-or-none and don't get bigger."
+   },
+   {
+    "q": "During high-frequency stimulation, what physiological process explains the development of incomplete tetanus?",
+    "options": [
+     "Desensitization of nicotinic ACh receptors",
+     "Depletion of neurotransmitter at the NMJ",
+     "Insufficient time for Ca²⁺ to be cleared back into the SR between twitches",
+     "Progressive decline of action potential amplitude"
+    ],
+    "answers": [
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "At high stimulation rates Ca²⁺ isn't pumped back into the SR before the next twitch, so twitches add up into incomplete tetanus."
+   },
+   {
+    "q": "Which statement best describes the functional role of the muscle spindle in the myotatic reflex?",
+    "options": [
+     "Relays information only about static muscle position",
+     "Detects changes in muscle tension and prevents tendon overload",
+     "Detects muscle length and rate of stretch to initiate contraction of the agonist",
+     "Measures joint angle through articular mechanoreceptors"
+    ],
+    "answers": [
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The spindle senses muscle length and how fast it changes, and triggers contraction of the stretched muscle. Tension is the Golgi tendon organ's job."
+   },
+   {
+    "q": "Which of the following best explains reciprocal inhibition during the stretch reflex?",
+    "options": [
+     "Activation of antagonist muscles to increase joint stability",
+     "Activation of both agonist and antagonist muscles to prevent injury",
+     "Inhibition of antagonist motor neurons while agonist motor neurons are excited",
+     "Direct cortical suppression of antagonist muscles"
+    ],
+    "answers": [
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In the stretch reflex the agonist's motor neurons are excited while an inhibitory interneuron turns off the antagonist's motor neurons."
+   },
+   {
+    "q": "What occurs during the \"power stroke\" of the cross-bridge cycle in muscle contraction?",
+    "options": [
+     "Myosin detaches from actin",
+     "Myosin pulls actin filaments toward the center of the sarcomere",
+     "Calcium is pumped back into the sarcoplasmic reticulum",
+     "ATP is hydrolyzed into ADP and inorganic phosphate"
+    ],
+    "answers": [
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "During the power stroke the myosin head pulls actin toward the centre of the sarcomere and releases ADP. ATP is split before the stroke, when the head is cocked."
+   }
+  ]
+ },
+ {
   "id": "physio-neuromuscular",
   "subject": "physio",
   "title": "Neuromuscular and bioenergetic physiology",
@@ -47843,6 +48251,426 @@ SINA.papers = SINA.papers.concat([
   ]
  },
  {
+  "id": "y1-pubhealth-mock-2026",
+  "subject": "pubhealth1",
+  "program": "y1-anglo",
+  "title": "Biostatistics and public health mock 2026",
+  "year": "Mock",
+  "keyBy": "sina",
+  "note": "26 questions from the 2026 Evalbox mock, put back in order: public health, determinants, prevention, health systems, motivation and biases, and biostatistics with jamovi.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1dlPi3sGJBv40AP0z2ubQdnUHnk-eK9LG/view?usp=drivesdk"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Which of the following is a specific objective of public health?",
+    "options": [
+     "Reducing health inequalities within a community",
+     "Maximising the profitability of private clinics",
+     "Providing specialist treatments for rare diseases",
+     "Providing an accurate diagnosis for an individual patient"
+    ],
+    "answers": [
+     0
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Public health works at the level of populations, and reducing inequalities in health is one of its aims. Diagnosis of one patient is clinical medicine."
+   },
+   {
+    "q": "Which of the following interventions are examples of tertiary prevention?",
+    "options": [
+     "Vaccination",
+     "Palliative care",
+     "Physical rehabilitation after a road traffic accident",
+     "Screening"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Tertiary prevention limits disability once disease is established: rehabilitation, physiotherapy, palliative care. Vaccination is primary and screening is secondary."
+   },
+   {
+    "q": "A health centre runs regular audits to check whether protocols for managing patients with hypertension are followed and whether prescribed treatments are appropriate. Which public health function does this illustrate?",
+    "options": [
+     "Quality assurance in health services",
+     "Health workforce planning",
+     "Epidemiological surveillance",
+     "Legislation and regulation"
+    ],
+    "answers": [
+     0
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Checking that care follows protocols and that treatments are appropriate is quality assurance."
+   },
+   {
+    "q": "Childhood obesity is more common in a disadvantaged neighbourhood than elsewhere in the city. A survey finds low incomes that limit access to healthy food, along with limited parental knowledge of nutrition. Which type of health determinants does this illustrate?",
+    "options": [
+     "Social determinants of health",
+     "Genetic factors underlying disease",
+     "Behavioural determinants of health",
+     "The impact of health services on populations"
+    ],
+    "answers": [
+     0
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Income, neighbourhood and access to food are social determinants, the conditions people live in that shape their health."
+   },
+   {
+    "q": "Which of the following illustrates a population approach to health?",
+    "options": [
+     "An endocrinologist treating a patient with diabetes",
+     "Prescribing vitamins to one patient to correct a deficiency",
+     "Performing emergency surgery on a patient",
+     "A mass measles vaccination campaign to prevent an outbreak"
+    ],
+    "answers": [
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A population approach acts on a whole group at once, like a mass vaccination campaign. The others treat one patient."
+   },
+   {
+    "q": "A 45-year-old patient sees a doctor for recurrent abdominal pain. The doctor orders tests and treats a digestive disorder, but doesn't consider the severe stress the patient is under because of financial and family problems. Which dimensions of health were overlooked?",
+    "options": [
+     "The social dimension",
+     "No dimension was overlooked",
+     "The physical dimension",
+     "The mental dimension"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The doctor dealt with the physical problem but left out the stress, which is mental, and its financial and family causes, which are social."
+   },
+   {
+    "q": "Which era in the history of public health was marked by germ theory and the control of infectious diseases?",
+    "options": [
+     "The environmental era, 1840 to 1870",
+     "The therapeutic era, from 1930",
+     "The modern primary health care era, after 1978",
+     "The bacteriological era, 1880 to 1930"
+    ],
+    "answers": [
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The bacteriological era, 1880 to 1930, built on Pasteur and Koch to control infectious diseases."
+   },
+   {
+    "q": "Which of the following are social determinants of health?",
+    "options": [
+     "Monthly income",
+     "Unemployment",
+     "Age",
+     "A family history of disease"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Income and employment are social. Age and family history are individual, biological factors."
+   },
+   {
+    "q": "A patient who had a stroke starts a rehabilitation programme with physiotherapy to help restore motor function. This programme is an example of:",
+    "options": [
+     "Secondary prevention",
+     "Emergency care",
+     "Primary prevention",
+     "Tertiary prevention"
+    ],
+    "answers": [
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Rehabilitation after the disease has happened, to limit disability, is tertiary prevention."
+   },
+   {
+    "q": "Which statements describe the social gradient in health?",
+    "options": [
+     "It is a universal phenomenon",
+     "It reflects social inequalities in health within a society",
+     "It does not occur in wealthy countries",
+     "It has no impact on health"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Health gets worse step by step as social position falls, in every country, rich ones included."
+   },
+   {
+    "q": "A medical student gradually loses interest in interviewing patients because she believes she lacks the clinical skills, despite positive feedback from her supervisor. According to self-determination theory, which psychological need is not met enough?",
+    "options": [
+     "Autonomy",
+     "Competence",
+     "Relatedness",
+     "Social recognition"
+    ],
+    "answers": [
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "She doubts her own skills, so her need to feel competent isn't met. She already gets recognition from her supervisor."
+   },
+   {
+    "q": "A regional health authority sets up a digital dashboard to monitor hospital waiting times and a committee that reviews performance and asks for corrective action plans. According to the WHO six building blocks, which two components are most directly strengthened?",
+    "options": [
+     "Leadership and governance",
+     "Health financing",
+     "Health information systems",
+     "Health workforce"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The dashboard is a health information system, and the committee holding hospitals accountable is leadership and governance."
+   },
+   {
+    "q": "A district has one extra mobile clinic day. Village A has twice the unmet need of village B and no public transport. Which decision most directly applies equity principles?",
+    "options": [
+     "Alternate between villages regardless of need",
+     "Choose the village closest to the district office",
+     "Prioritise village A",
+     "Allocate the visit randomly"
+    ],
+    "answers": [
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Equity means giving more to those with greater need and fewer resources, so village A comes first."
+   },
+   {
+    "q": "Two conditions each account for 900 DALYs. Condition 1 accounts for 720 YLL and condition 2 for 180 YLL. Which statement follows?",
+    "options": [
+     "Both conditions have the same split of fatal and non-fatal burden",
+     "Condition 2 accounts for four times as many YLD as condition 1",
+     "Condition 1 causes more total health loss than condition 2",
+     "Condition 1 accounts for 720 YLD"
+    ],
+    "answers": [
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "DALY = YLL + YLD. Condition 1 has 180 YLD and condition 2 has 720 YLD, four times more. Their total loss is the same, 900 each."
+   },
+   {
+    "q": "Before estimating hospital waiting times, two groups of medical students are shown different starting values, 15 and 90 minutes. With identical patient records, the second group gives higher estimates. Which cognitive bias best explains this?",
+    "options": [
+     "Availability bias",
+     "Confirmation bias",
+     "Anchoring bias",
+     "Optimism bias"
+    ],
+    "answers": [
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The first number they see acts as an anchor and pulls their estimate toward it."
+   },
+   {
+    "q": "A medical student at UM6SS knows the benefits of physical activity and intends to exercise regularly, but stays sedentary for long periods and keeps failing to do the activity she planned. Which concept best explains this?",
+    "options": [
+     "Low perceived susceptibility",
+     "Intention-action gap",
+     "Lack of intrinsic motivation",
+     "Social desirability bias"
+    ],
+    "answers": [
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "She is motivated and intends to act but doesn't follow through. That's the gap between intention and action."
+   },
+   {
+    "q": "A medical simulation course aims to support all three basic needs in self-determination theory. Which features directly support those needs?",
+    "options": [
+     "Choice of an appropriate simulation role",
+     "A cash prize for the highest score",
+     "A stable team that does not welcome each member's contributions",
+     "Feedback that shows which skills have improved"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Choosing a role supports autonomy and feedback on progress supports competence. A cash prize is an outside reward, and a team that doesn't welcome contributions works against relatedness."
+   },
+   {
+    "q": "The Ministry of Health pools health insurance contributions at national level and contracts private haemodialysis centres to widen access to treatment for chronic kidney disease. According to the WHO six building blocks, which two components are most directly involved?",
+    "options": [
+     "Health financing",
+     "Health information systems",
+     "Service delivery",
+     "Health workforce"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Pooling contributions is health financing, and contracting dialysis centres to reach more patients is service delivery."
+   },
+   {
+    "q": "A histogram is used to represent:",
+    "options": [
+     "A qualitative variable",
+     "A continuous quantitative variable",
+     "A crosstab",
+     "An ordinal qualitative variable"
+    ],
+    "answers": [
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Histograms are for continuous quantitative variables. Qualitative variables use bar charts."
+   },
+   {
+    "q": "In jamovi, each variable is shown with an icon. Which statements are correct?",
+    "options": [
+     "A ruler icon shows a continuous, quantitative variable",
+     "A ruler icon shows an ordinal variable",
+     "Three coloured circles show a continuous variable",
+     "A ruler icon shows a nominal variable"
+    ],
+    "answers": [
+     0
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The ruler marks a continuous variable. Coloured circles or bars mark nominal and ordinal variables."
+   },
+   {
+    "q": "Which statements about descriptive statistics are correct?",
+    "options": [
+     "Studying the link between two variables is a further step, done with a statistical test",
+     "Descriptive analysis tests whether two groups differ",
+     "A frequency table compares two variables with each other",
+     "Descriptive analysis describes the variables one at a time"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Descriptive statistics describe each variable on its own. Comparing groups or linking variables needs a statistical test."
+   },
+   {
+    "q": "The ages of the participants in a study in El Jadida range from 22 to 71 years. Which statements about the range are correct?",
+    "options": [
+     "The range is the mean minus the minimum",
+     "The range is the maximum minus the minimum, here 49 years",
+     "The range can be read from a histogram as well as from a box plot",
+     "The range is a measure of central tendency"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Range = maximum − minimum = 71 − 22 = 49. It's a measure of spread, and both a histogram and a box plot show the extremes."
+   },
+   {
+    "q": "A team in Beni Mellal wants to know the proportion of smokers among first-year students. Each student answers the questionnaire once. Which statements are correct?",
+    "options": [
+     "This is a cross-sectional study",
+     "The participants must be followed over several years",
+     "The design needs two groups receiving different treatments",
+     "Each participant is questioned only once, without follow-up"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A single measurement at one point in time with no follow-up is a cross-sectional study."
+   },
+   {
+    "q": "Which statements about the null hypothesis H0 and the alternative hypothesis H1 of a comparison between two groups are correct?",
+    "options": [
+     "H1 states that there is a difference between the groups",
+     "H0 and H1 can both be true at the same time",
+     "H0 states that there is a difference between the groups",
+     "H0 states that there is no difference between the groups"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "H0 says no difference, H1 says there is one. They exclude each other."
+   },
+   {
+    "q": "Which of these parameters describe the dispersion of a quantitative variable?",
+    "options": [
+     "The mode",
+     "The median",
+     "The interquartile range",
+     "The standard deviation"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The interquartile range and standard deviation describe spread. The mode and median describe the centre."
+   },
+   {
+    "q": "In Oujda, the length of hospital stay in days of 90 patients is compared between two independent groups. Shapiro-Wilk gives p = 0.001 for length of stay. Which statements are correct?",
+    "options": [
+     "A Mann-Whitney test is appropriate",
+     "A non-parametric test is needed",
+     "A Pearson correlation is appropriate",
+     "A chi-squared test is appropriate"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "p = 0.001 means the data are not normal, so comparing two independent groups needs a non-parametric test, Mann-Whitney."
+   }
+  ]
+ },
+ {
   "id": "y1-pubhealth-exam",
   "subject": "pubhealth1",
   "title": "Public health exam",
@@ -47878,6 +48706,417 @@ SINA.papers = SINA.papers.concat([
    {
     "label": "Open the exam (PDF)",
     "url": "https://drive.google.com/file/d/1WPVuLxz2fIQeVRGSSEE8rFof88sFtwIx/view?usp=sharing"
+   }
+  ]
+ },
+ {
+  "id": "y1-biophys-mock-2026",
+  "subject": "biophys1",
+  "program": "y1-anglo",
+  "title": "Biophysics and physics mock 2026",
+  "year": "Mock",
+  "keyBy": "sina",
+  "note": "25 questions from the 2026 Evalbox mock: optics, hearing, radioactivity, radiobiology, radiation protection, states of matter, gases, viscosity, osmosis and bioelectricity.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1R1Bbr9QbiBIs3RRJJQX9k2c78g_-vf__/view?usp=drivesdk"
+   }
+  ],
+  "questions": [
+   {
+    "q": "The far point of an emmetropic eye is located:",
+    "options": [
+     "At 25 cm",
+     "At 1 m",
+     "At infinity",
+     "At 50 cm"
+    ],
+    "answers": [
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In a normal eye at rest, parallel rays from infinity focus on the retina, so the far point is at infinity."
+   },
+   {
+    "q": "The middle ear:",
+    "options": [
+     "Contains a chain of three ossicles",
+     "Includes the cochlea and the semicircular canals",
+     "Communicates with the nasopharynx through the Eustachian tube",
+     "Includes the auricle and the external auditory canal"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The middle ear holds the malleus, incus and stapes and opens into the nasopharynx through the Eustachian tube. The cochlea and canals are inner ear, the auricle and canal are outer ear."
+   },
+   {
+    "q": "The particle emitted in β⁻ decay is:",
+    "options": [
+     "A neutron",
+     "A positron",
+     "A photon",
+     "An electron"
+    ],
+    "answers": [
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In β⁻ decay a neutron turns into a proton and an electron is emitted, with an antineutrino. A positron comes from β⁺ decay."
+   },
+   {
+    "q": "X-rays:",
+    "options": [
+     "Are electromagnetic waves",
+     "Are produced only after electron capture",
+     "Can be produced during electronic rearrangement",
+     "Bremsstrahlung X-rays are not used in diagnostic radiology"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "X-rays are photons of electronic origin: fluorescence X-rays from electronic rearrangement and braking X-rays, Bremsstrahlung, which the Coolidge tube uses for diagnostic imaging."
+   },
+   {
+    "q": "The gamma camera:",
+    "options": [
+     "Is a scintillation detector",
+     "Detects ultrasound waves",
+     "Is made of a scintillation crystal and photomultiplier tubes",
+     "Is used for scintigraphy"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A gamma camera is a scintillation detector: a NaI crystal plus photomultipliers. It images the γ emitters given for scintigraphy."
+   },
+   {
+    "q": "Which radionuclide is used to treat hyperthyroidism?",
+    "options": [
+     "Uranium",
+     "Hydrogen",
+     "Iodine-131",
+     "Samarium-153"
+    ],
+    "answers": [
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The thyroid takes up iodine, so iodine-131 is given to treat hyperthyroidism. Samarium-153 is used for bone pain from metastases."
+   },
+   {
+    "q": "Regarding the molecular targets of ionizing radiation:",
+    "options": [
+     "DNA is the most abundant molecule in the cell",
+     "Any interaction necessarily causes irreversible damage",
+     "Water is an important target because it is abundant",
+     "DNA is an important target because of its biological role"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Water is hit most because there's so much of it, which gives the indirect effect. DNA is rare but crucial, and much of its damage can be repaired."
+   },
+   {
+    "q": "Deterministic effects:",
+    "options": [
+     "Can be acute",
+     "Are caused by DNA mutations",
+     "Are stochastic",
+     "Have specific clinical features"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Deterministic effects come from cell death above a threshold dose, appear early or in the medium term and have specific clinical features. Mutations and randomness describe stochastic effects."
+   },
+   {
+    "q": "A passive or delayed dosimeter:",
+    "options": [
+     "Is a scintillation detector",
+     "May be worn on the wrist",
+     "Gives an instantaneous measurement",
+     "May contain a photographic emulsion film"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Passive dosimeters such as film badges and TLDs are read later, not on the spot, and can be worn on the chest, wrist or finger."
+   },
+   {
+    "q": "The principles of radiation protection include:",
+    "options": [
+     "Failure to apply protective measures",
+     "Justification of exposures",
+     "Limitation of individual doses",
+     "Systematic elimination of all exposures"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The three principles are justification, optimisation (ALARA) and dose limitation. Exposures are kept as low as reasonably achievable, not removed altogether."
+   },
+   {
+    "q": "In radiation protection:",
+    "options": [
+     "The received dose is directly proportional to the square of the distance from the source",
+     "Alpha particles are harmful in internal contamination",
+     "The received dose is inversely proportional to the exposure time",
+     "Shielding protects against external exposure"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Dose falls with the square of distance and rises with time. Alpha particles can't get through skin but are very harmful once inside the body."
+   },
+   {
+    "q": "Alpha particles:",
+    "options": [
+     "Are heavy charged particles",
+     "Have straight-line paths",
+     "Are used in imaging",
+     "Have a low linear energy transfer"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Alpha particles are heavy and charged, so they travel in nearly straight lines and have a high LET. They're not used for imaging."
+   },
+   {
+    "q": "The radioactive half-life:",
+    "options": [
+     "Is the time after which the number of radioactive atoms has fallen by half",
+     "Can be as short as a fraction of a second",
+     "Is influenced by temperature",
+     "Is the time after which the number of atoms is divided by 10"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Half-life is the time to halve the number of radioactive nuclei. It's a property of the nuclide and doesn't depend on temperature or pressure."
+   },
+   {
+    "q": "A scale that always shows 50 g more than the real mass is an example of:",
+    "options": [
+     "Relative uncertainty",
+     "Systematic error",
+     "Random error",
+     "Measurement variability"
+    ],
+    "answers": [
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A systematic error always pushes the reading the same way, here always too high, usually from bad calibration."
+   },
+   {
+    "q": "Regarding the physical states of matter:",
+    "options": [
+     "In the solid state, matter has a high density compared with the gaseous state",
+     "The solid state has an indefinite volume",
+     "In the gaseous state, matter has a high density",
+     "The liquid state has closely spaced molecules in thermal motion"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Solids are dense with a fixed shape and volume. Gases have a low density. Liquid molecules are close together but keep moving."
+   },
+   {
+    "q": "Under STPD conditions:",
+    "options": [
+     "The pressure is 1 atm",
+     "The temperature is 310 K",
+     "The temperature is 273 K",
+     "The gas is saturated with water vapour"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "STPD means 0 °C, which is 273 K, 1 atm and dry gas. 310 K and saturated gas describe BTPS."
+   },
+   {
+    "q": "Which conditions may increase plasma viscosity?",
+    "options": [
+     "A fall in protein macromolecule concentration",
+     "A rise in plasma fibrinogen",
+     "An inflammatory condition",
+     "A high temperature"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Plasma viscosity depends on its proteins, so more fibrinogen or globulins, as in inflammation, raises it. Fewer proteins or a higher temperature lower it."
+   },
+   {
+    "q": "In steady flow through a single pipe, what happens to fluid velocity when the pipe narrows?",
+    "options": [
+     "Velocity stays the same",
+     "Velocity becomes zero",
+     "Velocity decreases",
+     "Velocity increases"
+    ],
+    "answers": [
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Flow rate stays constant, Q = S × v, so a smaller section means a faster velocity."
+   },
+   {
+    "q": "When measuring a fluid compartment's volume with the dilution principle, an ideal tracer:",
+    "options": [
+     "Spreads evenly through the compartment",
+     "Quickly diffuses out of the compartment",
+     "Is fully metabolised during the measurement",
+     "Significantly changes the compartment's volume when added"
+    ],
+    "answers": [
+     0
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The tracer must spread evenly, stay in the compartment, not be metabolised and not change the volume it measures."
+   },
+   {
+    "q": "Regarding red blood cell osmotic fragility:",
+    "options": [
+     "Red blood cells shrink in a hypotonic solution",
+     "Haemolysis occurs when the solution is very hypotonic",
+     "Red blood cells keep their shape in an isotonic solution",
+     "Red blood cells swell in a hypertonic solution"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In hypotonic solutions water enters and cells swell, bursting below about 160 mmol/L. They keep their shape in isotonic solutions and shrink in hypertonic ones."
+   },
+   {
+    "q": "Plasma oncotic pressure:",
+    "options": [
+     "Is normally 14 mmHg at 37 °C",
+     "Is the osmotic pressure due mainly to lipid macromolecules",
+     "Rises after an infusion of isotonic sodium chloride",
+     "Is mainly due to plasma albumin"
+    ],
+    "answers": [
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Plasma oncotic pressure is about 28 mmHg at 37 °C and comes from proteins, mostly albumin. Isotonic saline dilutes the proteins, so it falls."
+   },
+   {
+    "q": "Regarding gas diffusion across the alveolar-capillary membrane:",
+    "options": [
+     "The exchange surface area affects diffusion",
+     "The membrane's thickness does not affect diffusion",
+     "The gas solubility coefficient does not affect diffusion",
+     "The partial pressure difference across the membrane affects diffusion"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Diffusion rises with surface area, solubility and the partial pressure difference, and falls with membrane thickness."
+   },
+   {
+    "q": "Closed buffer systems in blood include:",
+    "options": [
+     "The carbon monoxide buffer system",
+     "The carbonic acid-bicarbonate buffer system",
+     "The phosphate buffer system",
+     "The haemoglobin buffer system"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Phosphate, proteins and haemoglobin are closed buffers. Bicarbonate is the open buffer because CO₂ is exchanged through the lungs."
+   },
+   {
+    "q": "Nerve impulse conduction:",
+    "options": [
+     "Is faster when it is continuous",
+     "Is faster when it is saltatory",
+     "Normally runs in only one direction along the axon",
+     "Is saltatory along an unmyelinated axon"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Myelinated axons conduct faster by jumping from node to node, and propagation is normally one way. Unmyelinated axons conduct step by step."
+   },
+   {
+    "q": "Diffusion is a migration due to internal causes such as:",
+    "options": [
+     "A partial pressure gradient",
+     "A concentration gradient",
+     "An external centrifugal force",
+     "Gravitational sedimentation"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Diffusion is driven from inside the system by concentration or partial pressure differences. Gravity and centrifugation are external causes."
    }
   ]
  },

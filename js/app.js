@@ -6728,10 +6728,11 @@
       '<label class="fld">Password<input id="acct-pass" type="password" autocomplete="current-password" minlength="6" required></label>' +
       '<label class="fld" id="acct-p2w" hidden>Repeat password<input id="acct-pass2" type="password" autocomplete="new-password"></label>' +
       '<button class="btn primary" type="submit" id="acct-go">Log in</button><p class="meta" id="acct-msg" aria-live="polite"></p></form>' +
-      '<p class="meta">No email needed. Forgot your password? Ask the person who runs Sina to reset it. Progress already on this device is combined with your account when you log in.</p>' +
+      '<button type="button" class="pq-link ac-forgot" id="acct-forgot" aria-expanded="false">Forgot your password?</button><p class="ac-forgot-t" id="acct-forgot-t" hidden>Ask the person who runs Sina to reset it.</p>' +
       '<details class="ac-why"><summary>Why make an account?</summary><ul><li>Sync across your phone and laptop</li><li>Keep your streak and your mistakes list</li><li>Nothing lost if you clear your browser</li></ul></details></div></div>' +
-      acctHead(null);
+      acctHead(null) + '<p class="ac-foot">No email needed. Progress on this device joins your account when you log in.</p>';
     setView(h + "</div>", "Account");
+    var fg = document.getElementById("acct-forgot"); fg.onclick = function () { var t = document.getElementById("acct-forgot-t"); t.hidden = !t.hidden; fg.setAttribute("aria-expanded", String(!t.hidden)); };
     var mode = "login", form = document.getElementById("acct-form"), msg = document.getElementById("acct-msg");
     document.querySelectorAll(".acct-tabs [data-m]").forEach(function (b) {
       b.onclick = function () {

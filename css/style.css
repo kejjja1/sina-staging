@@ -3349,3 +3349,8 @@ html[data-spacing="roomy"] p, html[data-spacing="roomy"] li, html[data-spacing="
 .ac-why summary::-webkit-details-marker { display: none; }
 .ac-why summary:hover { color: var(--sage); }
 .ac-why ul { margin: 0.4rem 0 0; padding-left: 1.1rem; color: var(--muted); }
+.ac-forgot { font-size: 0.85rem; margin-top: 0.2rem; }
+.ac-forgot-t { margin: 0.3rem 0 0; font-size: 0.85rem; color: var(--muted); }
+.ac-forgot-t[hidden] { display: none; }
+.ac-foot { margin: 1.4rem 0 0; font-size: 0.82rem; color: var(--muted); text-align: center; }
+.acct-form .meta:empty { display: none; }

@@ -114633,7 +114633,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
    "q": "The medial lemniscal pathway:",
    "slides": [{"src": "files/slides/anat3-ascending-tracts/09.jpg", "lec": "Functional anatomy: the ascending tracts", "n": 9}],
    "options": [
-    "Arises from the nuclei of Goll and Burdach (nucleus gracilis and nucleus cuneatus)",
+    "Arises from the nucleus gracilis, Goll, and nucleus cuneatus, Burdach",
     "Crosses the midline at the bulb",
     "Carries precise tactile sensory impulses",
     "Carries auditory sensory input",

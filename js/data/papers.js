@@ -18121,7 +18121,7 @@ SINA.papers = [
     "q": "the medial lemniscal pathway",
     "options": [
      "carries precise tactile sensory impulses",
-     "arises from the nuclei of Goll and Burdach (nucleus gracilis and nucleus cuneatus)",
+     "arises from the nucleus gracilis, Goll, and nucleus cuneatus, Burdach",
      "crosses the midline at the bulb",
      "takes over at the Pulvinar",
      "carries auditory sensory input"

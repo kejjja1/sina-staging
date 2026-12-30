@@ -1973,6 +1973,205 @@ SINA.lectures["physio-intro-neuro"] = {
      }
     ]
    }
+  },
+  {
+   "q": "Which order matches the basic loop of the nervous system?",
+   "options": [
+    "Receptor, sensory nerve, CNS, motor nerve, effector",
+    "Effector, motor nerve, CNS, sensory nerve, receptor",
+    "Receptor, motor nerve, CNS, sensory nerve, effector",
+    "CNS, receptor, sensory nerve, effector, motor nerve"
+   ],
+   "why": "Receptors pick up information, sensory nerves carry it in to the CNS, the CNS decides, and motor nerves carry the command out to muscles and glands.",
+   "notes": [
+    "",
+    "That's the loop backwards.",
+    "Sensory and motor are swapped. Sensory carries in, motor carries out.",
+    "The CNS sits in the middle, between the in and out nerves."
+   ],
+   "tags": [
+    "The core signalling loop"
+   ],
+   "level": "understanding",
+   "sec": "org",
+   "slides": [
+    {
+     "src": "files/slides/physio-intro-neuro/10.jpg",
+     "lec": "Introduction to neurophysiology",
+     "n": 10
+    }
+   ],
+   "followUps": {},
+   "answer": 0
+  },
+  {
+   "q": "Which landmark separates the frontal lobe from the parietal lobe?",
+   "options": [
+    "The central sulcus",
+    "The lateral fissure",
+    "The parieto-occipital sulcus",
+    "The longitudinal fissure"
+   ],
+   "why": "The central sulcus runs between the frontal lobe in front and the parietal lobe behind it.",
+   "notes": [
+    "",
+    "The lateral fissure sets the temporal lobe off from the frontal and parietal lobes.",
+    "That one separates parietal from occipital.",
+    "That one splits the two hemispheres."
+   ],
+   "tags": [
+    "Lobes and landmarks"
+   ],
+   "level": "recall",
+   "sec": "org",
+   "slides": [
+    {
+     "src": "files/slides/physio-intro-neuro/18.jpg",
+     "lec": "Introduction to neurophysiology",
+     "n": 18
+    }
+   ],
+   "followUps": {},
+   "answer": 0
+  },
+  {
+   "q": "From the outside in, the three meninges are:",
+   "options": [
+    "Dura mater, arachnoid mater, pia mater",
+    "Pia mater, arachnoid mater, dura mater",
+    "Arachnoid mater, dura mater, pia mater",
+    "Dura mater, pia mater, arachnoid mater"
+   ],
+   "why": "Tough dura on the outside, the web-like arachnoid in the middle, and the delicate pia stuck to the brain. Think DAP.",
+   "notes": [
+    "",
+    "That's inside out.",
+    "The dura is the tough outer layer.",
+    "The pia is the innermost layer that hugs the brain."
+   ],
+   "tags": [
+    "Meninges"
+   ],
+   "level": "recall",
+   "sec": "csf",
+   "slides": [
+    {
+     "src": "files/slides/physio-intro-neuro/27.jpg",
+     "lec": "Introduction to neurophysiology",
+     "n": 27
+    }
+   ],
+   "followUps": {},
+   "answer": 0
+  },
+  {
+   "q": "Which are exceptions to the usual sympathetic pattern of noradrenaline on adrenergic receptors?",
+   "options": [
+    "Sweat glands, where postganglionic fibres release acetylcholine",
+    "Renal vessels, where postganglionic fibres release dopamine",
+    "The adrenal gland, reached directly by preganglionic fibres",
+    "The heart, where postganglionic fibres release acetylcholine"
+   ],
+   "why": "Three exceptions: sweat glands get sympathetic cholinergic fibres, the kidney's postganglionic fibres release dopamine, and the adrenal gland is reached by preganglionic fibres with no ganglion in between.",
+   "notes": [
+    "",
+    "",
+    "",
+    "Sympathetic fibres to the heart release noradrenaline. Acetylcholine on the heart comes from the vagus, which is parasympathetic."
+   ],
+   "tags": [
+    "Sympathetic exceptions"
+   ],
+   "level": "understanding",
+   "sec": "ans",
+   "slides": [
+    {
+     "src": "files/slides/physio-intro-neuro/39.jpg",
+     "lec": "Introduction to neurophysiology",
+     "n": 39
+    },
+    {
+     "src": "files/slides/physio-intro-neuro/40.jpg",
+     "lec": "Introduction to neurophysiology",
+     "n": 40
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true
+  },
+  {
+   "q": "Regarding the dorsal roots of the spinal cord:",
+   "options": [
+    "They carry sensory fibres into the cord",
+    "The cell bodies of their sensory neurons sit in the dorsal root ganglion",
+    "They carry motor fibres out to skeletal muscle",
+    "They end in the anterior horn"
+   ],
+   "why": "Primary afferents have their cell bodies in the dorsal root ganglion and send their axons in through the dorsal root to end in the dorsal horn.",
+   "notes": [
+    "",
+    "",
+    "Motor fibres leave through the ventral root.",
+    "They end in the dorsal horn, the sensory side."
+   ],
+   "tags": [
+    "Dorsal and ventral roots"
+   ],
+   "level": "understanding",
+   "sec": "cord",
+   "slides": [
+    {
+     "src": "files/slides/physio-intro-neuro/59.jpg",
+     "lec": "Introduction to neurophysiology",
+     "n": 59
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true
+  },
+  {
+   "q": "Which tracts are direct motor pathways?",
+   "options": [
+    "Lateral corticospinal tract",
+    "Anterior corticospinal tract",
+    "Corticobulbar tract",
+    "Rubrospinal tract"
+   ],
+   "why": "The direct, pyramidal pathways are the lateral and anterior corticospinal tracts and the corticobulbar tract. They drive voluntary movement.",
+   "notes": [
+    "",
+    "",
+    "",
+    "It starts in the red nucleus of the brainstem, so it's an indirect, extrapyramidal tract."
+   ],
+   "tags": [
+    "Pyramidal and extrapyramidal tracts"
+   ],
+   "level": "recall",
+   "sec": "cord",
+   "slides": [
+    {
+     "src": "files/slides/physio-intro-neuro/56.jpg",
+     "lec": "Introduction to neurophysiology",
+     "n": 56
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true
   }
  ],
  "highYield": [
@@ -4620,6 +4819,116 @@ SINA.lectures["physio-neurons"] = {
      }
     ]
    }
+  },
+  {
+   "q": "Why is an action potential all-or-none?",
+   "options": [
+    "Once threshold is reached, Na⁺ entry opens more Na⁺ channels in a runaway loop",
+    "A stronger stimulus makes a taller spike",
+    "The Na⁺/K⁺ pump fires the spike",
+    "K⁺ channels open first and push the membrane up"
+   ],
+   "why": "Past threshold, depolarisation opens Na⁺ channels, Na⁺ rushes in and opens even more. That positive feedback always gives a full spike, so a bigger stimulus doesn't make a bigger one.",
+   "notes": [
+    "",
+    "Every spike has the same size. A stronger stimulus changes how often it fires, not how tall.",
+    "The pump keeps the gradients. It doesn't make the spike.",
+    "K⁺ leaving brings the membrane down, and it opens later."
+   ],
+   "tags": [
+    "All-or-none"
+   ],
+   "level": "understanding",
+   "sec": "signals",
+   "slides": [
+    {
+     "src": "files/slides/physio-neurons/77.jpg",
+     "lec": "Neurons and electrical communication",
+     "n": 77
+    },
+    {
+     "src": "files/slides/physio-neurons/67.jpg",
+     "lec": "Neurons and electrical communication",
+     "n": 67
+    }
+   ],
+   "followUps": {},
+   "answer": 0
+  },
+  {
+   "q": "What do the refractory periods do for action potentials?",
+   "options": [
+    "They stop action potentials from overlapping",
+    "They set a maximum firing rate",
+    "They keep the action potential moving one way along the axon",
+    "They make each action potential larger than the last"
+   ],
+   "why": "Because inactivated Na⁺ channels need to reset, a new spike can't start right away. That limits overlap and caps the firing rate, and the patch behind the spike can't fire again, so it only moves forward.",
+   "notes": [
+    "",
+    "",
+    "",
+    "Every action potential has the same size."
+   ],
+   "tags": [
+    "Refractory periods"
+   ],
+   "level": "understanding",
+   "sec": "signals",
+   "slides": [
+    {
+     "src": "files/slides/physio-neurons/73.jpg",
+     "lec": "Neurons and electrical communication",
+     "n": 73
+    },
+    {
+     "src": "files/slides/physio-neurons/77.jpg",
+     "lec": "Neurons and electrical communication",
+     "n": 77
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true
+  },
+  {
+   "q": "Shortly after opening, a voltage-gated Na⁺ channel is inactivated. Which statement is right?",
+   "options": [
+    "It can't reopen until the membrane repolarises",
+    "It reopens straight away if the cell is still depolarised",
+    "Inactivated means the same as closed at rest",
+    "Inactivation keeps Na⁺ flowing in"
+   ],
+   "why": "The inactivation gate swings shut while the cell is still depolarised. The channel only becomes able to open again once the membrane repolarises and the gate resets.",
+   "notes": [
+    "",
+    "It stays shut while the cell is depolarised.",
+    "A closed channel at rest can open. An inactivated one can't.",
+    "Inactivation stops Na⁺ entry."
+   ],
+   "tags": [
+    "Na channel inactivation"
+   ],
+   "level": "understanding",
+   "sec": "signals",
+   "slides": [
+    {
+     "src": "files/slides/physio-neurons/72.jpg",
+     "lec": "Neurons and electrical communication",
+     "n": 72
+    },
+    {
+     "src": "files/slides/physio-neurons/70.jpg",
+     "lec": "Neurons and electrical communication",
+     "n": 70
+    }
+   ],
+   "followUps": {},
+   "answer": 0
   }
  ],
  "highYield": [
@@ -12292,6 +12601,166 @@ SINA.lectures["physio-pain"] = {
      }
     ]
    }
+  },
+  {
+   "q": "Regarding the types of nociceptors:",
+   "options": [
+    "Mechanical nociceptors respond to strong pressure",
+    "Thermal nociceptors fire when skin goes above about 42°C",
+    "Polymodal nociceptors respond to more than one kind of noxious stimulus",
+    "Nociceptors are carried by large Aβ fibres"
+   ],
+   "why": "Nociceptors sit on unmyelinated C or thin myelinated Aδ fibres. Mechanical ones respond to strong pressure, thermal ones to skin above about 42°C or severe cold, and polymodal ones to a mix.",
+   "notes": [
+    "",
+    "",
+    "",
+    "They use C or thin Aδ fibres. Aβ fibres carry touch."
+   ],
+   "tags": [
+    "Nociceptor types"
+   ],
+   "level": "recall",
+   "sec": "rec",
+   "slides": [
+    {
+     "src": "files/slides/physio-pain/17.jpg",
+     "lec": "Physiology of pain",
+     "n": 17
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true
+  },
+  {
+   "q": "Which transmitter do Aδ fibres release for fast pain?",
+   "options": [
+    "Glutamate",
+    "Substance P",
+    "Glutamate and substance P",
+    "Enkephalin"
+   ],
+   "why": "Aδ fibres release glutamate, which acts in milliseconds. C fibres release glutamate plus substance P, which builds up slowly.",
+   "notes": [
+    "",
+    "Substance P comes from C fibres, for slow pain.",
+    "That pair belongs to C fibres.",
+    "Enkephalin comes from interneurons that block pain."
+   ],
+   "tags": [
+    "Pain transmitters"
+   ],
+   "level": "recall",
+   "sec": "path",
+   "slides": [
+    {
+     "src": "files/slides/physio-pain/16.jpg",
+     "lec": "Physiology of pain",
+     "n": 16
+    },
+    {
+     "src": "files/slides/physio-pain/32.jpg",
+     "lec": "Physiology of pain",
+     "n": 32
+    }
+   ],
+   "followUps": {},
+   "answer": 0
+  },
+  {
+   "q": "The sensory-discriminative aspect of pain, where it is and how strong, travels mainly through:",
+   "options": [
+    "The spinothalamic tract to the VPL of the thalamus, then S1 and S2",
+    "The amygdala and the anterior cingulate cortex",
+    "The insula and the hypothalamus",
+    "The cerebellum"
+   ],
+   "why": "The discriminative part goes up the spinothalamic tract to the VPL and on to the primary somatosensory cortex. The unpleasant, emotional part goes to areas like the cingulate and insula.",
+   "notes": [
+    "",
+    "Those carry the affective, unpleasant side of pain.",
+    "Those belong to the affective-motivational side.",
+    "The cerebellum isn't part of either pain stream."
+   ],
+   "tags": [
+    "Two aspects of pain"
+   ],
+   "level": "recall",
+   "sec": "path",
+   "slides": [
+    {
+     "src": "files/slides/physio-pain/46.jpg",
+     "lec": "Physiology of pain",
+     "n": 46
+    }
+   ],
+   "followUps": {},
+   "answer": 0
+  },
+  {
+   "q": "TENS relieves pain by stimulating which fibres?",
+   "options": [
+    "Aβ touch fibres",
+    "C fibres",
+    "Aδ fibres",
+    "γ motor neurons"
+   ],
+   "why": "TENS stimulates Aβ fibres, which excite inhibitory interneurons in the dorsal horn and block C-fibre signals from reaching the second-order neuron.",
+   "notes": [
+    "",
+    "Exciting C fibres would add pain.",
+    "Aδ fibres carry fast pain.",
+    "Those go to muscle spindles, not the pain gate."
+   ],
+   "tags": [
+    "Gate control"
+   ],
+   "level": "understanding",
+   "sec": "mod",
+   "slides": [
+    {
+     "src": "files/slides/physio-pain/51.jpg",
+     "lec": "Physiology of pain",
+     "n": 51
+    }
+   ],
+   "followUps": {},
+   "answer": 0
+  },
+  {
+   "q": "In pain physiology, modulation means:",
+   "options": [
+    "The pain signal is turned up or down along the way",
+    "The noxious stimulus is turned into an electrical signal",
+    "The signal is carried from the nerve to the brain",
+    "The brain names the pain"
+   ],
+   "why": "Transduction turns the stimulus into a signal, transmission carries it, and modulation changes its strength at the relays. That's why the same injury hurts different people differently.",
+   "notes": [
+    "",
+    "That's transduction.",
+    "That's transmission.",
+    "That's perception, not modulation."
+   ],
+   "tags": [
+    "Transduction, transmission, modulation"
+   ],
+   "level": "recall",
+   "sec": "rec",
+   "slides": [
+    {
+     "src": "files/slides/physio-pain/15.jpg",
+     "lec": "Physiology of pain",
+     "n": 15
+    }
+   ],
+   "followUps": {},
+   "answer": 0
   }
  ],
  "highYield": [
@@ -15002,6 +15471,100 @@ SINA.lectures["physio-stress"] = {
     }
    ],
    "followUps": {}
+  },
+  {
+   "q": "Cortisol is made mainly in the:",
+   "options": [
+    "Zona fasciculata",
+    "Zona glomerulosa",
+    "Adrenal medulla",
+    "Zona reticularis only"
+   ],
+   "why": "The zona fasciculata makes glucocorticoids such as cortisol, plus androgens. The glomerulosa makes aldosterone and the medulla makes catecholamines.",
+   "notes": [
+    "",
+    "That zone makes aldosterone.",
+    "The medulla makes adrenaline, noradrenaline and dopamine.",
+    "The reticularis makes androgens and some glucocorticoids, but cortisol comes mainly from the fasciculata."
+   ],
+   "tags": [
+    "Adrenal zones"
+   ],
+   "level": "recall",
+   "sec": "hpa",
+   "slides": [
+    {
+     "src": "files/slides/physio-stress/17.jpg",
+     "lec": "Physiology of stress",
+     "n": 17
+    }
+   ],
+   "followUps": {},
+   "answer": 0
+  },
+  {
+   "q": "Cortisol has a permissive action on catecholamines. What does that mean?",
+   "options": [
+    "It lets catecholamines act fully, for example on blood vessels",
+    "It blocks catecholamine receptors",
+    "It replaces adrenaline during stress",
+    "It stops the adrenal medulla"
+   ],
+   "why": "Permissive means cortisol doesn't cause the effect itself but lets catecholamines and glucagon work properly. On vessels this helps keep blood pressure up.",
+   "notes": [
+    "",
+    "It does the opposite.",
+    "They act together. One doesn't replace the other.",
+    "Cortisol doesn't switch the medulla off."
+   ],
+   "tags": [
+    "Effects of cortisol"
+   ],
+   "level": "understanding",
+   "sec": "hpa",
+   "slides": [
+    {
+     "src": "files/slides/physio-stress/20.jpg",
+     "lec": "Physiology of stress",
+     "n": 20
+    }
+   ],
+   "followUps": {},
+   "answer": 0
+  },
+  {
+   "q": "Which help switch the stress response off?",
+   "options": [
+    "Cortisol's feedback on CRH and ACTH release",
+    "Cortisol acting on the hippocampus, which turns off the HPA axis",
+    "More CRH from the hypothalamus",
+    "More ACTH from the pituitary"
+   ],
+   "why": "Two brakes: cortisol feeds back to cut CRH and ACTH, and it acts on the hippocampus, which signals the PVN to shut the HPA axis down.",
+   "notes": [
+    "",
+    "",
+    "That would keep the response going.",
+    "That would make more cortisol."
+   ],
+   "tags": [
+    "Ending the stress response"
+   ],
+   "level": "understanding",
+   "sec": "hpa",
+   "slides": [
+    {
+     "src": "files/slides/physio-stress/23.jpg",
+     "lec": "Physiology of stress",
+     "n": 23
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1
+   ],
+   "multi": true
   }
  ],
  "highYield": [
@@ -17802,6 +18365,106 @@ SINA.lectures["physio-vision"] = {
     }
    ],
    "followUps": {}
+  },
+  {
+   "q": "Which statement about aqueous humour is right?",
+   "options": [
+    "It nourishes the cornea",
+    "It's the gel that fills the space behind the lens",
+    "It's never renewed",
+    "It drains through the optic disc"
+   ],
+   "why": "Aqueous humour is made by the ciliary body, nourishes the cornea, and drains through the canal of Schlemm.",
+   "notes": [
+    "",
+    "That's the vitreous.",
+    "It's made at about 2 to 3 microlitres a minute.",
+    "It drains through the canal of Schlemm."
+   ],
+   "tags": [
+    "Aqueous humour"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-vision/19.jpg",
+     "lec": "Physiology of vision",
+     "n": 19
+    },
+    {
+     "src": "files/slides/physio-vision/20.jpg",
+     "lec": "Physiology of vision",
+     "n": 20
+    }
+   ],
+   "followUps": {},
+   "answer": 0
+  },
+  {
+   "q": "Macular degeneration mainly causes loss of:",
+   "options": [
+    "Central, detailed vision",
+    "Peripheral vision only",
+    "Colour vision only",
+    "The pupillary light reflex"
+   ],
+   "why": "The macula and fovea give sharp central vision, so damage there takes away detailed central vision.",
+   "notes": [
+    "",
+    "The edges are spared. It's the centre that goes.",
+    "It takes detailed central vision, not just colour.",
+    "The light reflex runs through the optic nerve and midbrain."
+   ],
+   "tags": [
+    "Clinical problems"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/physio-vision/33.jpg",
+     "lec": "Physiology of vision",
+     "n": 33
+    },
+    {
+     "src": "files/slides/physio-vision/30.jpg",
+     "lec": "Physiology of vision",
+     "n": 30
+    }
+   ],
+   "followUps": {},
+   "answer": 0
+  },
+  {
+   "q": "In the retina, which cells carry signals sideways from rods and cones?",
+   "options": [
+    "Horizontal cells",
+    "Bipolar cells",
+    "Ganglion cells",
+    "Photoreceptors"
+   ],
+   "why": "Horizontal cells pass signals horizontally from rods and cones. Bipolar cells pass them vertically toward the ganglion cells.",
+   "notes": [
+    "",
+    "Bipolar cells carry signals vertically.",
+    "Ganglion cells send the output to the brain.",
+    "Photoreceptors detect light."
+   ],
+   "tags": [
+    "Retinal circuits"
+   ],
+   "level": "understanding",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/physio-vision/35.jpg",
+     "lec": "Physiology of vision",
+     "n": 35
+    }
+   ],
+   "followUps": {},
+   "answer": 0
   }
  ],
  "highYield": [
@@ -19904,6 +20567,101 @@ SINA.lectures["physio-vestibular"] = {
      }
     ]
    }
+  },
+  {
+   "q": "Regarding the vestibular apparatus:",
+   "options": [
+    "It sits in the petrous part of the temporal bone",
+    "It has a bony labyrinth around a membranous labyrinth",
+    "It detects the position and movement of the head",
+    "It sits in the middle ear"
+   ],
+   "why": "The vestibular apparatus is in the inner ear, in the petrous temporal bone. A bony labyrinth holds a membranous one, and it tells the brain about the head's position and movement.",
+   "notes": [
+    "",
+    "",
+    "",
+    "It's in the inner ear."
+   ],
+   "tags": [
+    "Vestibular apparatus"
+   ],
+   "level": "recall",
+   "sec": "s1",
+   "slides": [
+    {
+     "src": "files/slides/physio-vestibular/06.jpg",
+     "lec": "The vestibular system",
+     "n": 6
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true
+  },
+  {
+   "q": "Put these in order when the head starts to turn: 1 endolymph flows against the turn, 2 hair cell bundles bend, 3 the head accelerates, 4 the cupula is deflected.",
+   "options": [
+    "3, 1, 4, 2",
+    "1, 3, 4, 2",
+    "3, 4, 1, 2",
+    "2, 4, 1, 3"
+   ],
+   "why": "The head accelerates, the endolymph lags and flows the other way, it pushes the cupula, and the cupula bends the hair cell bundles.",
+   "notes": [
+    "",
+    "The head moves first. The fluid lags behind it.",
+    "The cupula moves because the endolymph pushes it.",
+    "Bending of the hair cells is the last step."
+   ],
+   "tags": [
+    "Semicircular canals"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio-vestibular/15.jpg",
+     "lec": "The vestibular system",
+     "n": 15
+    }
+   ],
+   "followUps": {},
+   "answer": 0
+  },
+  {
+   "q": "How do vestibular afferents tell the brain about head movement?",
+   "options": [
+    "Their resting firing rate goes up or down depending on the direction of bending",
+    "They only fire when the head moves",
+    "They fire the same way whatever the direction",
+    "They stop firing during steady movement only in one ear"
+   ],
+   "why": "The afferents fire at rest. Bending one way raises the rate and the other way lowers it, so the brain reads the change in firing.",
+   "notes": [
+    "",
+    "They have a resting discharge even with the head still.",
+    "Direction matters. One way excites, the other inhibits.",
+    "Both canals return to rest at steady speed."
+   ],
+   "tags": [
+    "Vestibular hair cells"
+   ],
+   "level": "understanding",
+   "sec": "s2",
+   "slides": [
+    {
+     "src": "files/slides/physio-vestibular/13.jpg",
+     "lec": "The vestibular system",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answer": 0
   }
  ],
  "highYield": [
@@ -21676,6 +22434,131 @@ SINA.lectures["physio-taste-smell"] = {
      }
     ]
    }
+  },
+  {
+   "q": "Olfactory transduction uses which second messenger?",
+   "options": [
+    "cAMP",
+    "IP3 only",
+    "cGMP falling",
+    "None, odorants open ion channels directly"
+   ],
+   "why": "The odorant binds a G-protein receptor that turns on adenylate cyclase, so cAMP rises and opens a cyclic nucleotide gated channel. Na⁺ and Ca²⁺ enter, and Ca²⁺ then opens a Cl⁻ channel that adds to the depolarisation.",
+   "notes": [
+    "",
+    "Smell uses cAMP made by adenylate cyclase.",
+    "Falling cGMP belongs to photoreceptors in the eye.",
+    "Odorant receptors are G-protein coupled."
+   ],
+   "tags": [
+    "Olfactory transduction"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/physio-taste-smell/21.jpg",
+     "lec": "Taste and olfaction",
+     "n": 21
+    }
+   ],
+   "followUps": {},
+   "answer": 0
+  },
+  {
+   "q": "Regarding the olfactory epithelium:",
+   "options": [
+    "Receptor cell axons pass through the cribriform plate",
+    "Basal cells divide to replace receptor cells",
+    "Bowman's glands make mucus",
+    "Odorants bind on the axons inside the bulb"
+   ],
+   "why": "Receptor neurons send their axons up through the cribriform plate. Basal stem cells keep making new receptor cells, and Bowman's glands make the mucus the cilia sit in.",
+   "notes": [
+    "",
+    "",
+    "",
+    "Odorants bind on the cilia in the mucus."
+   ],
+   "tags": [
+    "Olfactory pathway"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/physio-taste-smell/19.jpg",
+     "lec": "Taste and olfaction",
+     "n": 19
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true
+  },
+  {
+   "q": "A familiar smell now seems distorted, often unpleasant. This is:",
+   "options": [
+    "Parosmia",
+    "Phantosmia",
+    "Anosmia",
+    "Hyposmia"
+   ],
+   "why": "Parosmia is a change in how a familiar odour is perceived. Phantosmia is smelling something that isn't there.",
+   "notes": [
+    "",
+    "That's smelling an odour with nothing there.",
+    "That's no sense of smell.",
+    "That's a reduced sense of smell."
+   ],
+   "tags": [
+    "Smell disorders"
+   ],
+   "level": "recall",
+   "sec": "s5",
+   "slides": [
+    {
+     "src": "files/slides/physio-taste-smell/22.jpg",
+     "lec": "Taste and olfaction",
+     "n": 22
+    }
+   ],
+   "followUps": {},
+   "answer": 0
+  },
+  {
+   "q": "The selective Na⁺ channel behind salty taste lets through:",
+   "options": [
+    "Na⁺ and Li⁺",
+    "K⁺ only",
+    "H⁺ only",
+    "Ca²⁺ and Mg²⁺"
+   ],
+   "why": "Salty taste comes from Na⁺ entering through a selective channel that only lets Li⁺ and Na⁺ in, and amiloride blocks it.",
+   "notes": [
+    "",
+    "K⁺ doesn't pass this channel.",
+    "H⁺ is the sour signal.",
+    "The channel only lets Li⁺ and Na⁺ in."
+   ],
+   "tags": [
+    "Taste transduction"
+   ],
+   "level": "recall",
+   "sec": "s3",
+   "slides": [
+    {
+     "src": "files/slides/physio-taste-smell/12.jpg",
+     "lec": "Taste and olfaction",
+     "n": 12
+    }
+   ],
+   "followUps": {},
+   "answer": 0
   }
  ],
  "highYield": [
@@ -53159,6 +54042,101 @@ SINA.lectures["physio-hearing"] = {
     }
    ],
    "followUps": {}
+  },
+  {
+   "q": "The first neurons of the auditory pathway, whose axons form the cochlear nerve, sit in the:",
+   "options": [
+    "Spiral ganglion",
+    "Cochlear nuclei",
+    "Auditory cortex",
+    "Vestibular ganglion"
+   ],
+   "why": "Hair cells release glutamate onto spiral ganglion neurons, whose axons form the cochlear part of CN VIII and go to the cochlear nuclei.",
+   "notes": [
+    "",
+    "Those are the next relay, in the brainstem.",
+    "The cortex is the last stop.",
+    "That ganglion belongs to the balance side of CN VIII."
+   ],
+   "tags": [
+    "Central pathway"
+   ],
+   "level": "recall",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/13.jpg",
+     "lec": "Physiology of hearing",
+     "n": 13
+    }
+   ],
+   "followUps": {},
+   "answer": 0
+  },
+  {
+   "q": "Regarding the three parts of the ear:",
+   "options": [
+    "The outer ear collects sound",
+    "The middle ear amplifies it",
+    "The inner ear turns it into nerve signals",
+    "Sound travels through fluid in the middle ear"
+   ],
+   "why": "Outer ear collects, middle ear amplifies, and the cochlea transduces. Air fills the outer and middle ear, fluid fills the inner ear.",
+   "notes": [
+    "",
+    "",
+    "",
+    "The middle ear is air-filled. Fluid starts in the cochlea."
+   ],
+   "tags": [
+    "Parts of the ear"
+   ],
+   "level": "recall",
+   "sec": "s0",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/04.jpg",
+     "lec": "Physiology of hearing",
+     "n": 4
+    }
+   ],
+   "followUps": {},
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "multi": true
+  },
+  {
+   "q": "Along the basilar membrane from base to apex:",
+   "options": [
+    "It gets wider and floppier",
+    "It gets narrower and stiffer",
+    "It keeps the same width",
+    "It gets thicker and stiffer"
+   ],
+   "why": "The basilar membrane is narrow and stiff at the base, where high pitches peak, and wide and floppy at the apex, where low pitches peak.",
+   "notes": [
+    "",
+    "That's the other way round.",
+    "Its changing width is what lets it sort pitch.",
+    "It gets floppier toward the apex."
+   ],
+   "tags": [
+    "Tonotopy"
+   ],
+   "level": "understanding",
+   "sec": "s4",
+   "slides": [
+    {
+     "src": "files/slides/physio-hearing/12.jpg",
+     "lec": "Physiology of hearing",
+     "n": 12
+    }
+   ],
+   "followUps": {},
+   "answer": 0
   }
  ],
  "cards": [

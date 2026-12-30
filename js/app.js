@@ -1322,102 +1322,7 @@
     return '<a class="hero-heat" href="#/progress" aria-label="Your last ' + WK + ' weeks of flashcards. Open My progress."><span class="hm-g" style="grid-template-columns:repeat(' + WK + ',minmax(0,1fr))">' + cells + "</span>" +
       '<span class="hm-c">' + (streakDays() ? "<b>" + streakDays() + "-day streak</b> \u00b7 " : "") + tod + " card" + (tod === 1 ? "" : "s") + " today \u00b7 " + due + " due tomorrow</span></a>";
   }
-  function heroSide() { var h = POLL.url && !store.get(POLL.key + ":x", false) ? pollCard() : heatMini(); return h ? '<div class="hero-art hero-side">' + h + "</div>" : ""; }
-  /* Home, in place of the flashcard grid: a one question poll. Answers go to their own Google Sheet (tools/poll).
-     One answer per device, sent again it replaces the old one. The top 3 come back with percentages. */
-  var POLL = { show: "form", timer: 0, url: "https://script.google.com/macros/s/AKfycbxEUzmPGBywnO3RYYbFwrAobDMq8uqZO3tdvasMn2w9rztL36fQ0zmHpZSEScWVNtm7/exec", key: "sina:poll:darkmode", top: null, at: 0, edit: false };
-  function pollId() {
-    var id = store.get("sina:pollid", "");
-    if (!/^[a-z0-9]{12,32}$/.test(id)) { id = ""; for (var i = 0; i < 20; i++) id += "abcdefghijklmnopqrstuvwxyz0123456789".charAt(Math.floor(Math.random() * 36)); store.set("sina:pollid", id); }
-    return id;
-  }
-  function pollCard() { return '<div class="hero-poll" id="hpoll">' + pollInner() + "</div>"; }
-  function pollTop(r) {
-    if (!r.top || !r.top.length) return '<p class="meta">No answers yet. Yours can be the first.</p>';
-    return '<ol class="hp-top">' + r.top.map(function (x) {
-      return '<li><span class="hp-n">' + esc(x.text) + '</span><span class="hp-bar"><i style="width:' + Math.max(2, x.pct) + '%"></i></span><b>' + x.pct + "%</b></li>";
-    }).join("") + "</ol>";
-  }
-  function pollInner() {
-    var r = POLL.top, mine = store.get(POLL.key, "");
-    if ((mine && !POLL.edit) || (!mine && POLL.show === "top" && r && r.top && r.top.length)) {
-      return '<div class="hp-head"><p class="hp-t">Dark mode colours</p>' + pollX() + '</div><p class="hp-s">Top 3 so far</p>' + (r ? pollTop(r) : '<p class="meta">Loading the results...</p>') +
-        (mine ? '<div class="hp-me"><span>Your answer: <b>' + esc(mine) + '</b></span><button type="button" class="pq-link" id="hp-edit">Change</button></div>'
-              : '<div class="hp-me"><span>What would you pick?</span><button type="button" class="pq-link" id="hp-add">Add your answer</button></div>');
-    }
-    var chips = r && r.top && r.top.length ? '<p class="hp-or">Or vote for one of the top 3</p><div class="hp-chips">' + r.top.map(function (x) {
-      return '<button type="button" class="hp-chip" data-t="' + esc(x.text) + '"><span>' + esc(x.text) + "</span><b>Vote</b></button>";
-    }).join("") + "</div>" : "";
-    return '<div class="hp-head"><p class="hp-t">Dark mode colours</p>' + (POLL.edit ? '<button type="button" class="pq-link" id="hp-cancel">Keep my answer</button>' : pollX()) + '</div><p class="hp-s">What colours would you like for Sina\'s dark mode?</p>' +
-      '<form class="hp-f" id="hp-f"><input id="hp-in" type="text" maxlength="40" autocomplete="off" placeholder="e.g. navy and gold" aria-label="Your colour idea" value="' + esc(POLL.edit ? mine : "") + '"><button class="btn primary small-btn" type="submit">Send</button></form>' +
-      '<p class="hp-err meta" id="hp-err" hidden></p>' + chips;
-  }
-  function pollX() { return '<button type="button" class="hp-x" id="hp-x" aria-label="Close the poll" title="Close">&times;</button>'; }
-  function pollDraw() { var el = document.getElementById("hpoll"); if (!el) return; el.innerHTML = pollInner(); pollBind(); pollRotate(); }
-  /* Before someone answers, the card swaps between the question and the top 3 every 7 seconds, with a fade.
-     It stops for good as soon as they touch it, and never moves while they type. */
-  function pollRotate() {
-    var el = document.getElementById("hpoll");
-    if (!el || store.get(POLL.key, "") || POLL.edit || POLL.still || !POLL.top || !POLL.top.top || !POLL.top.top.length) { clearInterval(POLL.timer); POLL.timer = 0; return; }
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches || POLL.timer) return;
-    if (!el.dataset.w) {
-      el.dataset.w = 1;
-      ["pointerdown", "focusin", "keydown"].forEach(function (ev) { el.addEventListener(ev, function () { POLL.still = true; }); });
-    }
-    POLL.timer = setInterval(function () {
-      var c = document.getElementById("hpoll");
-      if (!c) { clearInterval(POLL.timer); POLL.timer = 0; return; }
-      if (document.hidden || POLL.still || c.matches(":hover")) return;
-      c.classList.add("hp-fade");
-      setTimeout(function () {
-        var from = c.offsetHeight;
-        POLL.show = POLL.show === "top" ? "form" : "top";
-        c.innerHTML = pollInner(); pollBind();
-        c.style.height = "auto"; var to = c.offsetHeight;
-        c.style.height = from + "px"; void c.offsetHeight;
-        c.style.height = to + "px";
-        setTimeout(function () { c.style.height = ""; }, 800);
-        requestAnimationFrame(function () { requestAnimationFrame(function () { c.classList.remove("hp-fade"); }); });
-      }, 800);
-    }, 7000);
-  }
-  function pollLoad() {
-    if (!POLL.url || !document.getElementById("hpoll")) return;
-    if (POLL.top && Date.now() - POLL.at < 60000) { pollDraw(); return; }
-    fetch(POLL.url + "?action=top&id=" + pollId()).then(function (r) { return r.json(); }).then(function (r) {
-      if (!r || !r.ok) return;
-      POLL.top = r; POLL.at = Date.now();
-      if (r.mine && !store.get(POLL.key, "")) store.set(POLL.key, r.mine);
-      if (!POLL.edit) pollDraw();
-    }).catch(function () {});
-  }
-  function pollSend(text) {
-    var err = document.getElementById("hp-err"), t = String(text || "").replace(/\s+/g, " ").trim();
-    function say(m) { if (err) { err.textContent = m; err.hidden = false; } }
-    if (t.length < 2) return say("Type at least 2 letters.");
-    var btn = document.querySelector("#hp-f button");
-    function reset() { if (btn) { btn.disabled = false; btn.textContent = "Send"; } }
-    if (btn) { btn.disabled = true; btn.textContent = "Sending..."; }
-    fetch(POLL.url, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify({ id: pollId(), text: t }) })
-      .then(function (r) { return r.json(); }).then(function (r) {
-        if (!r || !r.ok) { reset(); return say(r && r.error === "word" ? "That answer can't be posted. Try other words." : "That didn't go through. Try again in a moment."); }
-        store.set(POLL.key, t); POLL.edit = false; POLL.top = r; POLL.at = Date.now(); pollDraw();
-      }).catch(function () { reset(); say("Couldn't send. Check your connection and try again."); });
-  }
-  function pollBind() {
-    var f = document.getElementById("hp-f");
-    if (f) f.onsubmit = function (e) { e.preventDefault(); pollSend(document.getElementById("hp-in").value); };
-    document.querySelectorAll("#hpoll .hp-chip").forEach(function (b) { b.onclick = function () { pollSend(b.getAttribute("data-t")); }; });
-    var ed = document.getElementById("hp-edit"); if (ed) ed.onclick = function () { POLL.edit = true; pollDraw(); var i = document.getElementById("hp-in"); if (i) i.focus(); };
-    var x = document.getElementById("hp-x"); if (x) x.onclick = function () {
-      store.set(POLL.key + ":x", true); clearInterval(POLL.timer); POLL.timer = 0;
-      var c = document.getElementById("hpoll"), side = c && c.closest(".hero-side"), h = heatMini();
-      if (!side) return;
-      if (h) side.innerHTML = h; else side.remove();
-    };
-    var ad = document.getElementById("hp-add"); if (ad) ad.onclick = function () { POLL.still = true; POLL.show = "form"; pollDraw(); var i = document.getElementById("hp-in"); if (i) i.focus(); };
-    var ca = document.getElementById("hp-cancel"); if (ca) ca.onclick = function () { POLL.edit = false; pollDraw(); };
-  }
+  function heroSide() { var h = heatMini(); return h ? '<div class="hero-art hero-side">' + h + "</div>" : ""; }
   function homeView() {
     var sems = {}, semList = progSemesters();
     semList.forEach(function (k) { sems[k] = []; });
@@ -1465,7 +1370,6 @@
         : '<div class="empty-prog"><h3>' + esc(T("home.empty.title", { name: progName() })) + '</h3><p>' + esc(T("home.empty.body")) + '</p></div>') +
       "</div>";
     setView(html, "");
-    if (POLL.url) { pollBind(); pollLoad(); }
     startCaduceus(document.getElementById("cad")); animateRings(); flipCountdowns();
     var stk = streakDays(); if (stk >= 2) { try { remindNudge(app.querySelector(".hero"), "home", stk); } catch (e) {} }
     revealOnScroll(app.querySelectorAll(".subject-list > li, .sem-title"));
@@ -5063,18 +4967,18 @@
       return '<div class="cz-row"><span class="cz-l" id="' + id + '">' + esc(T(key)) + "<small>" + esc(T(key + ".d")) + '</small></span><button type="button" role="switch" class="cz-sw" data-k="' + k + '" aria-checked="' + on + '" aria-labelledby="' + id + '"><i></i></button></div>';
     }
     var FONTS = [["sina", "Instrument Sans"], ["atkinson", "Atkinson Hyperlegible"], ["lexend", "Lexend"], ["serif", "Fraunces"]];
-    var COLS = [["green", "#14753f", "#2f9e5f"], ["teal", "#0f766e", "#14a397"], ["blue", "#1d5fb3", "#3b82d6"], ["purple", "#6a3fb5", "#8b5cf6"], ["rose", "#b8336a", "#d6457f"], ["orange", "#c2410c", "#d9480f"], ["amber", "#a16207", "#c98a0c"]];
+    var COLS = [["green", "#14753f", "#2f9e5f"], ["teal", "#0f766e", "#14a397"], ["blue", "#1d5fb3", "#3b82d6"], ["purple", "#6a3fb5", "#8b5cf6"], ["rose", "#b8336a", "#d6457f"], ["orange", "#c2410c", "#d9480f"], ["amber", "#a16207", "#c98a0c"], ["night", "", "linear-gradient(135deg, #050505 50%, #8b5cf6 50%)"]];
     var font = store.get("sina:font", "sina"), accL = store.get("sina:accentLight", "green"), accD = store.get("sina:accentDark", "orange");
     var langs = S.languages || [{ id: "en", label: "English", available: true }];
     var html = '<div class="wrap cz"><p class="crumbs"><a href="#/">' + esc(T("nav.home")) + "</a> / " + esc(T("cz.crumb")) + "</p><h1>" + esc(T("cz.title")) + '</h1><p class="meta">' + esc(T("cz.meta")) + "</p>" +
       '<section class="cz-sec" id="cz-look"><h2>' + esc(T("cz.look")) + "</h2>" +
         seg("theme", T("cz.theme"), [["light", T("menu.light")], ["dark", T("menu.dark")], ["auto", T("menu.auto")]], theme) +
         '<div class="cz-blk"><span class="cz-l" id="cz-font">' + esc(T("cz.font")) + '</span><div class="cz-pick" role="radiogroup" aria-labelledby="cz-font">' + FONTS.map(function (f) {
-          return '<button type="button" role="radio" data-pick="font" data-v="' + f[0] + '" aria-checked="' + (font === f[0]) + '" style="font-family:' + (f[0] === "system" ? "system-ui, sans-serif" : '\'' + f[1] + '\', sans-serif') + '"><b>Aa</b>' + esc(T("cz.f." + f[0])) + "<span>" + esc(T("cz.f." + f[0] + ".d")) + "</span></button>";
+          return '<button type="button" role="radio" data-pick="font" data-v="' + f[0] + '" aria-checked="' + (font === f[0]) + '" style="font-family:' + (f[0] === "system" ? "system-ui, sans-serif" : '\'' + f[1] + '\', sans-serif') + '"><b>Aa</b>' + esc(T("cz.f." + f[0])) + "</button>";
         }).join("") + "</div></div>" +
         (function () {
           function row(mode, cur, idx) {
-            return '<div class="cz-acc-row"><span class="cz-acc-m" id="cz-acc-' + mode + '">' + esc(T(mode === "l" ? "cz.accL" : "cz.accD")) + '</span><div class="cz-sw-row cz-sw-' + mode + '" role="radiogroup" aria-labelledby="cz-acc-' + mode + '">' + COLS.map(function (c) {
+            return '<div class="cz-acc-row"><span class="cz-acc-m" id="cz-acc-' + mode + '">' + esc(T(mode === "l" ? "cz.accL" : "cz.accD")) + '</span><div class="cz-sw-row cz-sw-' + mode + '" role="radiogroup" aria-labelledby="cz-acc-' + mode + '">' + COLS.filter(function (c) { return c[idx]; }).map(function (c) {
               var def = (mode === "l" ? "green" : "orange") === c[0];
               return '<button type="button" role="radio" class="cz-dot" data-pick="acc-' + mode + '" data-v="' + c[0] + '" aria-checked="' + (cur === c[0]) + '" aria-label="' + esc(T("cz.c." + c[0]) + (def ? ", " + T("cz.default") : "")) + '" data-tip="' + esc(T("cz.c." + c[0]) + (def ? ", " + T("cz.default") : "")) + '" style="background:' + c[idx] + '"></button>';
             }).join("") + "</div></div>";

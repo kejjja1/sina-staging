@@ -20326,7 +20326,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The kidneys regulate osmolarity, blood volume and pressure, and electrolytes. Arterial PaO₂ is set by the lungs."
+    "why": "The kidneys regulate osmolarity, blood volume and pressure, and electrolytes. Arterial PaO₂ is set by the lungs.",
+    "notes": [
+     "The kidneys keep osmolarity steady by adjusting how much water they keep.",
+     "They set blood volume, which drives blood pressure, and renin adds to that.",
+     "They control Na⁺, K⁺ and the other electrolytes in the plasma.",
+     "Arterial PaO₂ is set by the lungs, not the kidneys."
+    ]
    },
    {
     "q": "The kidneys contribute to homeostasis by:",
@@ -20343,7 +20349,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The kidneys excrete nitrogenous waste, regulate acid-base balance and make erythropoietin. Insulin comes from the pancreas."
+    "why": "The kidneys excrete nitrogenous waste, regulate acid-base balance and make erythropoietin. Insulin comes from the pancreas.",
+    "notes": [
+     "Insulin is made by the pancreas, not the kidneys.",
+     "Urea, creatinine and uric acid leave the body in urine.",
+     "They excrete H⁺ and reclaim bicarbonate to hold blood pH.",
+     "The kidneys make erythropoietin when oxygen delivery falls."
+    ]
    },
    {
     "q": "The kidneys contribute to the elimination from the body of:",
@@ -20359,7 +20371,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The kidneys get rid of nitrogenous waste and excess hormones. Albumin and red cells are too big to be filtered and stay in the blood."
+    "why": "The kidneys get rid of nitrogenous waste and excess hormones. Albumin and red cells are too big to be filtered and stay in the blood.",
+    "notes": [
+     "Albumin is too large to cross a healthy glomerulus, so it stays in the blood.",
+     "Red cells don't get filtered at all. Blood in urine is a sign of disease.",
+     "Excess hormones and their breakdown products are cleared in urine.",
+     "Urea, creatinine and uric acid are the main nitrogenous wastes in urine."
+    ]
    },
    {
     "q": "The kidneys contribute to the elimination from the body of:",
@@ -20375,7 +20393,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Creatinine and uric acid are waste products the kidneys excrete. Albumin isn't filtered and glucose is fully reabsorbed in a healthy person."
+    "why": "Creatinine and uric acid are waste products the kidneys excrete. Albumin isn't filtered and glucose is fully reabsorbed in a healthy person.",
+    "notes": [
+     "Creatinine is filtered and excreted, which is why it's used to estimate GFR.",
+     "Uric acid, from purine breakdown, leaves in urine.",
+     "Albumin isn't filtered by a healthy kidney.",
+     "Glucose is filtered but fully reabsorbed in a healthy person, so none ends up in urine."
+    ]
    },
    {
     "q": "Choose the right answers regarding glomerular filtration.",
@@ -20391,7 +20415,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "GFR is about 180 L a day, so the kidneys filter the total body water of a 70 kg adult about 4 times a day, and about 99% is reabsorbed. Normal GFR is about 2 mL/s, around 120 mL/min, not 2 mL/min. ADH acts on water reabsorption, not on filtration."
+    "why": "GFR is about 180 L a day, so the kidneys filter the total body water of a 70 kg adult about 4 times a day, and about 99% is reabsorbed. Normal GFR is about 2 mL/s, around 120 mL/min, not 2 mL/min. ADH acts on water reabsorption, not on filtration.",
+    "notes": [
+     "GFR is about 180 L a day, roughly 4 times the total body water of a 70 kg adult.",
+     "ADH acts on water reabsorption in the collecting ducts, not on filtration.",
+     "About 99% of the filtrate is reabsorbed, so only around 1.5 L becomes urine.",
+     "Normal GFR is about 2 mL/s, around 120 mL/min. 2 mL/min would be kidney failure."
+    ]
    },
    {
     "q": "Choose the right answers concerning the physiological effects of antidiuretic hormone (ADH).",
@@ -20407,7 +20437,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "ADH reduces urine volume by making the collecting ducts reabsorb more water, and at high levels it constricts vessels, hence its other name vasopressin. The proximal tubule reabsorbs water whatever ADH does."
+    "why": "ADH reduces urine volume by making the collecting ducts reabsorb more water, and at high levels it constricts vessels, hence its other name vasopressin. The proximal tubule reabsorbs water whatever ADH does.",
+    "notes": [
+     "The proximal tubule reabsorbs water whatever ADH does. ADH works on the collecting ducts.",
+     "ADH doesn't change filtration. It changes reabsorption.",
+     "ADH puts water channels in the collecting ducts, so more water is kept and less urine made.",
+     "At high levels ADH constricts vessels, hence its other name vasopressin."
+    ]
    },
    {
     "q": "Macronutrients include:",
@@ -20424,7 +20460,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Macronutrients are the ones needed in large amounts: proteins, carbohydrates and fats. Minerals are micronutrients."
+    "why": "Macronutrients are the ones needed in large amounts: proteins, carbohydrates and fats. Minerals are micronutrients.",
+    "notes": [
+     "Proteins are needed in large amounts, so they're macronutrients.",
+     "Carbohydrates are a main energy source eaten in large amounts.",
+     "Minerals are needed in small amounts, so they're micronutrients.",
+     "Fats are an energy-dense macronutrient."
+    ]
    },
    {
     "q": "Micronutrients:",
@@ -20440,7 +20482,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Micronutrients, vitamins and minerals, are needed daily but in small amounts. Fats and water are needed in large amounts."
+    "why": "Micronutrients, vitamins and minerals, are needed daily but in small amounts. Fats and water are needed in large amounts.",
+    "notes": [
+     "That's what micronutrient means: needed daily, but in small amounts.",
+     "Fats are needed in large amounts, so they're macronutrients.",
+     "Minerals like iron and calcium are micronutrients, along with vitamins.",
+     "Water is needed in large amounts and isn't counted as a micronutrient."
+    ]
    },
    {
     "q": "Carbohydrates are required as:",
@@ -20456,7 +20504,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Carbohydrates form the sugar backbone of nucleic acids and are structural parts of cells. They are not a source of vitamin D. The option about hypoxia was marked wrong, as \"particularly\" makes it a trap."
+    "why": "Carbohydrates form the sugar backbone of nucleic acids and are structural parts of cells. They are not a source of vitamin D. The option about hypoxia was marked wrong, as \"particularly\" makes it a trap.",
+    "notes": [
+     "Ribose and deoxyribose, both sugars, form the backbone of RNA and DNA.",
+     "Carbohydrates are parts of cell structures like glycoproteins and glycolipids.",
+     "Vitamin D comes from sunlight on skin and from fats in the diet, not from carbohydrates.",
+     "Marked wrong because of \"particularly\". Carbs are a main energy source in general."
+    ]
    },
    {
     "q": "Choose the glucose-containing carbohydrate(s) which can be digested by humans:",
@@ -20473,7 +20527,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Starch, sucrose and maltose all contain glucose and can be digested. Humans lack the enzyme to digest cellulose."
+    "why": "Starch, sucrose and maltose all contain glucose and can be digested. Humans lack the enzyme to digest cellulose.",
+    "notes": [
+     "Starch is a glucose polymer that amylase breaks down.",
+     "Cellulose is made of glucose but humans have no enzyme to digest it.",
+     "Sucrose is glucose plus fructose, split by sucrase.",
+     "Maltose is two glucose units, split by maltase."
+    ]
    },
    {
     "q": "Choose the correct statements regarding lipids (fats):",
@@ -20489,7 +20549,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Fat is about 15% of body weight in men and 25% in women, and vitamins A, D, E and K are fat-soluble. Fat is hydrophobic, and a very-low-fat diet can cut fat-soluble vitamin intake."
+    "why": "Fat is about 15% of body weight in men and 25% in women, and vitamins A, D, E and K are fat-soluble. Fat is hydrophobic, and a very-low-fat diet can cut fat-soluble vitamin intake.",
+    "notes": [
+     "A very-low-fat diet can cut intake of the fat-soluble vitamins A, D, E and K.",
+     "Fat is hydrophobic. It's stored without water, which is why it packs so much energy.",
+     "Fat is roughly 15% of body weight in men and 25% in women.",
+     "Vitamins A, D, E and K need fat to be absorbed."
+    ]
    },
    {
     "q": "Lipids include various types of molecules, including:",
@@ -20506,7 +20572,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Lipids include triglycerides, cholesterol and fatty acids. Glycerol on its own was marked wrong, as in the professor's on-site revision."
+    "why": "Lipids include triglycerides, cholesterol and fatty acids. Glycerol on its own was marked wrong, as in the professor's on-site revision.",
+    "notes": [
+     "Glycerol is water-soluble. It forms the backbone of triglycerides but isn't counted as a lipid on its own.",
+     "Triglycerides, glycerol plus 3 fatty acids, are the main stored lipid.",
+     "Cholesterol is a sterol, a type of lipid.",
+     "Fatty acids are lipids and build triglycerides and phospholipids."
+    ]
    },
    {
     "q": "Which structural property of the basilar membrane is MOST responsible for the cochlea's ability to perform frequency discrimination?",
@@ -20521,7 +20593,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The basilar membrane is narrow and stiff at the base and wide and floppy at the apex, so each pitch peaks at its own place."
+    "why": "The basilar membrane is narrow and stiff at the base and wide and floppy at the apex, so each pitch peaks at its own place.",
+    "notes": [
+     "The membrane isn't uniform. That's what lets it sort pitch.",
+     "It's narrow and stiff at the base and wide and floppy at the apex, so each pitch peaks at its own place.",
+     "Hair cell density isn't what sorts pitch. Where the wave peaks is.",
+     "Perilymph and endolymph sit in different scalae, and this has nothing to do with sorting pitch."
+    ]
    },
    {
     "q": "In the attenuation (stapedius) reflex, what is the main protective mechanism provided to the inner ear?",
@@ -20536,7 +20614,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The stapedius contracts and stiffens the chain, so the stapes moves less at the oval window and loud sound is damped."
+    "why": "The stapedius contracts and stiffens the chain, so the stapes moves less at the oval window and loud sound is damped.",
+    "notes": [
+     "The stapedius stiffens the chain so the stapes moves less at the oval window.",
+     "The reflex makes the chain stiffer, not looser.",
+     "Perilymph production isn't part of the reflex.",
+     "The Eustachian tube equalises pressure. It isn't part of this reflex."
+    ]
    },
    {
     "q": "During a sudden head rotation to the right, which event occurs earliest within the semicircular canal system?",
@@ -20551,7 +20635,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "When the head starts to turn, the endolymph lags behind by inertia, so it moves relative to the canal in the opposite direction."
+    "why": "When the head starts to turn, the endolymph lags behind by inertia, so it moves relative to the canal in the opposite direction.",
+    "notes": [
+     "The canal moves with the head but the fluid lags behind by inertia.",
+     "By inertia the endolymph lags, so relative to the canal it flows the opposite way. That comes first.",
+     "The cupula settles back only later, after the rotation becomes steady.",
+     "Hair cell changes follow the cupula bending, so they come after the fluid lag."
+    ]
    },
    {
     "q": "A patient standing on a compliant foam surface with eyes closed is most likely to depend on which sensory pathway to maintain balance?",
@@ -20566,7 +20656,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "With the eyes closed vision is out, and on foam the feet still send proprioceptive information. Otoliths sense linear acceleration, not velocity, and the canals sense rotation."
+    "why": "With the eyes closed vision is out, and on foam the feet still send proprioceptive information. Otoliths sense linear acceleration, not velocity, and the canals sense rotation.",
+    "notes": [
+     "Eyes closed removes vision and foam still sends limb and trunk signals, so proprioception is left.",
+     "With eyes closed there's no visual input to use.",
+     "Otoliths sense linear acceleration and tilt, not velocity.",
+     "The canals sense rotation, not slow sway."
+    ]
    },
    {
     "q": "Which structure provides the majority of the eye's refractive power?",
@@ -20581,7 +20677,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The cornea gives about two thirds of the eye's refractive power. The lens adds the adjustable part."
+    "why": "The cornea gives about two thirds of the eye's refractive power. The lens adds the adjustable part.",
+    "notes": [
+     "The vitreous adds very little bending.",
+     "The lens gives the adjustable part, about a third.",
+     "The cornea gives about two thirds of the eye's refractive power.",
+     "Aqueous humour bends light very little."
+    ]
    },
    {
     "q": "During accommodation for near vision, which change occurs within the eye?",
@@ -20596,7 +20698,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "For near vision the ciliary muscle contracts, the zonules relax and the lens gets rounder, so its power goes up."
+    "why": "For near vision the ciliary muscle contracts, the zonules relax and the lens gets rounder, so its power goes up.",
+    "notes": [
+     "For near vision the ciliary muscle contracts, the zonules relax and the lens rounds up.",
+     "Power goes up for near vision, not down.",
+     "Tension drops. The zonules relax when the ciliary muscle contracts.",
+     "The lens gets rounder, not flatter."
+    ]
    },
    {
     "q": "Which structural feature of skeletal muscle fibers allows the action potential to rapidly propagate into the interior of the cell?",
@@ -20611,7 +20719,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "T tubules carry the action potential deep into the fibre, next to the sarcoplasmic reticulum."
+    "why": "T tubules carry the action potential deep into the fibre, next to the sarcoplasmic reticulum.",
+    "notes": [
+     "T tubules carry the action potential deep into the fibre next to the SR.",
+     "Terminal boutons belong to the nerve, outside the muscle fibre.",
+     "Z discs anchor actin. They don't carry the impulse inward.",
+     "SR cisternae store Ca²⁺. The T tubules bring the signal to them."
+    ]
    },
    {
     "q": "Which feature distinguishes isometric from isotonic skeletal muscle contractions?",
@@ -20626,7 +20740,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "In an isometric contraction the muscle produces force without shortening. Both kinds use ATP and cross-bridge cycling."
+    "why": "In an isometric contraction the muscle produces force without shortening. Both kinds use ATP and cross-bridge cycling.",
+    "notes": [
+     "Isometric means the force rises but the length stays the same.",
+     "Both kinds of contraction use ATP.",
+     "Both kinds need cross-bridge cycling.",
+     "Isotonic contractions happen in skeletal muscle all the time."
+    ]
    },
    {
     "q": "In whole-muscle physiology, what is the primary mechanism for producing graded increases in muscle tension?",
@@ -20641,7 +20761,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Tension is graded mainly by recruiting more motor units. Action potentials are all-or-none and don't get bigger."
+    "why": "Tension is graded mainly by recruiting more motor units. Action potentials are all-or-none and don't get bigger.",
+    "notes": [
+     "Recruiting more motor units is the main way to grade tension.",
+     "Action potentials are all-or-none, their size doesn't grow.",
+     "Each vesicle holds a fixed amount of ACh.",
+     "Stretching past optimal length lowers tension, it doesn't raise it."
+    ]
    },
    {
     "q": "During high-frequency stimulation, what physiological process explains the development of incomplete tetanus?",
@@ -20656,7 +20782,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "At high stimulation rates Ca²⁺ isn't pumped back into the SR before the next twitch, so twitches add up into incomplete tetanus."
+    "why": "At high stimulation rates Ca²⁺ isn't pumped back into the SR before the next twitch, so twitches add up into incomplete tetanus.",
+    "notes": [
+     "The receptors aren't the issue. Twitches overlap because of Ca²⁺.",
+     "Transmitter depletion would cause fatigue, not summation.",
+     "Ca²⁺ isn't pumped back before the next twitch, so twitches add up into incomplete tetanus.",
+     "Action potential size stays the same."
+    ]
    },
    {
     "q": "Which statement best describes the functional role of the muscle spindle in the myotatic reflex?",
@@ -20671,7 +20803,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The spindle senses muscle length and how fast it changes, and triggers contraction of the stretched muscle. Tension is the Golgi tendon organ's job."
+    "why": "The spindle senses muscle length and how fast it changes, and triggers contraction of the stretched muscle. Tension is the Golgi tendon organ's job.",
+    "notes": [
+     "The spindle also senses how fast length changes, not only position.",
+     "That describes the Golgi tendon organ, which senses tension.",
+     "The spindle senses length and stretch rate and triggers contraction of the stretched muscle.",
+     "Joint angle comes from joint receptors, not spindles."
+    ]
    },
    {
     "q": "Which of the following best explains reciprocal inhibition during the stretch reflex?",
@@ -20686,7 +20824,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "In the stretch reflex the agonist's motor neurons are excited while an inhibitory interneuron turns off the antagonist's motor neurons."
+    "why": "In the stretch reflex the agonist's motor neurons are excited while an inhibitory interneuron turns off the antagonist's motor neurons.",
+    "notes": [
+     "The antagonist is turned off, not on.",
+     "Only the agonist contracts. The antagonist relaxes.",
+     "An inhibitory interneuron silences the antagonist's motor neurons while the agonist fires.",
+     "It's a spinal reflex, the cortex isn't needed."
+    ]
    },
    {
     "q": "What occurs during the \"power stroke\" of the cross-bridge cycle in muscle contraction?",
@@ -20701,7 +20845,13 @@ SINA.papers = [
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "During the power stroke the myosin head pulls actin toward the centre of the sarcomere and releases ADP. ATP is split before the stroke, when the head is cocked."
+    "why": "During the power stroke the myosin head pulls actin toward the centre of the sarcomere and releases ADP. ATP is split before the stroke, when the head is cocked.",
+    "notes": [
+     "Detaching happens after a new ATP binds, after the stroke.",
+     "During the stroke the myosin head pulls actin toward the centre of the sarcomere.",
+     "Ca²⁺ is pumped back during relaxation, not during the stroke.",
+     "ATP is split before the stroke, when the head gets cocked. The stroke only releases ADP."
+    ]
    }
   ]
  },
@@ -48277,7 +48427,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Public health works at the level of populations, and reducing inequalities in health is one of its aims. Diagnosis of one patient is clinical medicine."
+    "why": "Public health works at the level of populations, and reducing inequalities in health is one of its aims. Diagnosis of one patient is clinical medicine.",
+    "notes": [
+     "Reducing inequalities in health is one of public health's aims.",
+     "Profit isn't an aim of public health.",
+     "Specialist treatment for individuals is clinical care.",
+     "Diagnosing one patient is clinical medicine, not public health."
+    ]
    },
    {
     "q": "Which of the following interventions are examples of tertiary prevention?",
@@ -48293,7 +48449,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Tertiary prevention limits disability once disease is established: rehabilitation, physiotherapy, palliative care. Vaccination is primary and screening is secondary."
+    "why": "Tertiary prevention limits disability once disease is established: rehabilitation, physiotherapy, palliative care. Vaccination is primary and screening is secondary.",
+    "notes": [
+     "Vaccination prevents disease from starting, so it's primary prevention.",
+     "Palliative care limits suffering once disease is established, so it's tertiary.",
+     "Rehabilitation after an injury limits disability, so it's tertiary.",
+     "Screening finds disease early, so it's secondary prevention."
+    ]
    },
    {
     "q": "A health centre runs regular audits to check whether protocols for managing patients with hypertension are followed and whether prescribed treatments are appropriate. Which public health function does this illustrate?",
@@ -48308,7 +48470,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Checking that care follows protocols and that treatments are appropriate is quality assurance."
+    "why": "Checking that care follows protocols and that treatments are appropriate is quality assurance.",
+    "notes": [
+     "Checking that care follows protocols and that treatments are right is quality assurance.",
+     "Workforce planning is about staff numbers and skills, not checking care.",
+     "Surveillance tracks disease in the population, not how patients are treated.",
+     "Legislation sets rules. Audits check practice."
+    ]
    },
    {
     "q": "Childhood obesity is more common in a disadvantaged neighbourhood than elsewhere in the city. A survey finds low incomes that limit access to healthy food, along with limited parental knowledge of nutrition. Which type of health determinants does this illustrate?",
@@ -48323,7 +48491,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Income, neighbourhood and access to food are social determinants, the conditions people live in that shape their health."
+    "why": "Income, neighbourhood and access to food are social determinants, the conditions people live in that shape their health.",
+    "notes": [
+     "Income, neighbourhood and access to healthy food are social determinants.",
+     "Nothing in the case points to genes.",
+     "Behaviour plays a part, but the case is driven by income and access, which are social.",
+     "Health services aren't what the survey identified."
+    ]
    },
    {
     "q": "Which of the following illustrates a population approach to health?",
@@ -48338,7 +48512,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "A population approach acts on a whole group at once, like a mass vaccination campaign. The others treat one patient."
+    "why": "A population approach acts on a whole group at once, like a mass vaccination campaign. The others treat one patient.",
+    "notes": [
+     "A mass campaign acts on a whole population at once.",
+     "Treating one patient is an individual approach.",
+     "A prescription for one patient is an individual approach.",
+     "Surgery on one patient is clinical care."
+    ]
    },
    {
     "q": "A 45-year-old patient sees a doctor for recurrent abdominal pain. The doctor orders tests and treats a digestive disorder, but doesn't consider the severe stress the patient is under because of financial and family problems. Which dimensions of health were overlooked?",
@@ -48354,7 +48534,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The doctor dealt with the physical problem but left out the stress, which is mental, and its financial and family causes, which are social."
+    "why": "The doctor dealt with the physical problem but left out the stress, which is mental, and its financial and family causes, which are social.",
+    "notes": [
+     "The financial and family problems are social.",
+     "Two dimensions were overlooked.",
+     "The digestive problem was treated, so the physical dimension was covered.",
+     "The severe stress is the mental dimension."
+    ]
    },
    {
     "q": "Which era in the history of public health was marked by germ theory and the control of infectious diseases?",
@@ -48369,7 +48555,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The bacteriological era, 1880 to 1930, built on Pasteur and Koch to control infectious diseases."
+    "why": "The bacteriological era, 1880 to 1930, built on Pasteur and Koch to control infectious diseases.",
+    "notes": [
+     "The environmental era dealt with sanitation and living conditions.",
+     "The therapeutic era came with antibiotics and modern drugs.",
+     "The primary health care era began with Alma-Ata in 1978.",
+     "Germ theory and the control of infections came with Pasteur and Koch, 1880 to 1930."
+    ]
    },
    {
     "q": "Which of the following are social determinants of health?",
@@ -48385,7 +48577,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Income and employment are social. Age and family history are individual, biological factors."
+    "why": "Income and employment are social. Age and family history are individual, biological factors.",
+    "notes": [
+     "Income is a social determinant.",
+     "Employment is a social determinant.",
+     "Age is an individual, biological factor.",
+     "Family history is a biological factor."
+    ]
    },
    {
     "q": "A patient who had a stroke starts a rehabilitation programme with physiotherapy to help restore motor function. This programme is an example of:",
@@ -48400,7 +48598,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Rehabilitation after the disease has happened, to limit disability, is tertiary prevention."
+    "why": "Rehabilitation after the disease has happened, to limit disability, is tertiary prevention.",
+    "notes": [
+     "Secondary prevention catches disease early, before symptoms.",
+     "It's planned rehabilitation, not emergency care.",
+     "Primary prevention stops a disease from happening at all.",
+     "Rehabilitation after a stroke limits disability, which is tertiary prevention."
+    ]
    },
    {
     "q": "Which statements describe the social gradient in health?",
@@ -48416,7 +48620,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Health gets worse step by step as social position falls, in every country, rich ones included."
+    "why": "Health gets worse step by step as social position falls, in every country, rich ones included.",
+    "notes": [
+     "The gradient is found in every country.",
+     "Health gets worse step by step as social position falls.",
+     "It's found in wealthy countries too.",
+     "It shapes health at every level of society."
+    ]
    },
    {
     "q": "A medical student gradually loses interest in interviewing patients because she believes she lacks the clinical skills, despite positive feedback from her supervisor. According to self-determination theory, which psychological need is not met enough?",
@@ -48431,7 +48641,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "She doubts her own skills, so her need to feel competent isn't met. She already gets recognition from her supervisor."
+    "why": "She doubts her own skills, so her need to feel competent isn't met. She already gets recognition from her supervisor.",
+    "notes": [
+     "Nothing in the case is about choice or control.",
+     "She doubts her own skills despite good feedback, so her need to feel competent isn't met.",
+     "She has a supportive supervisor, so relatedness isn't the issue.",
+     "Social recognition isn't one of the three needs, and she already gets it."
+    ]
    },
    {
     "q": "A regional health authority sets up a digital dashboard to monitor hospital waiting times and a committee that reviews performance and asks for corrective action plans. According to the WHO six building blocks, which two components are most directly strengthened?",
@@ -48447,7 +48663,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The dashboard is a health information system, and the committee holding hospitals accountable is leadership and governance."
+    "why": "The dashboard is a health information system, and the committee holding hospitals accountable is leadership and governance.",
+    "notes": [
+     "The committee holding hospitals to account is leadership and governance.",
+     "Nothing in the case changes how care is paid for.",
+     "The dashboard that tracks waiting times is a health information system.",
+     "No staff are trained or hired."
+    ]
    },
    {
     "q": "A district has one extra mobile clinic day. Village A has twice the unmet need of village B and no public transport. Which decision most directly applies equity principles?",
@@ -48462,7 +48684,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Equity means giving more to those with greater need and fewer resources, so village A comes first."
+    "why": "Equity means giving more to those with greater need and fewer resources, so village A comes first.",
+    "notes": [
+     "Ignoring need isn't equity.",
+     "Distance from the office has nothing to do with need.",
+     "Equity means giving more to those with greater need and fewer resources, so village A comes first.",
+     "Chance doesn't account for need."
+    ]
    },
    {
     "q": "Two conditions each account for 900 DALYs. Condition 1 accounts for 720 YLL and condition 2 for 180 YLL. Which statement follows?",
@@ -48477,7 +48705,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "DALY = YLL + YLD. Condition 1 has 180 YLD and condition 2 has 720 YLD, four times more. Their total loss is the same, 900 each."
+    "why": "DALY = YLL + YLD. Condition 1 has 180 YLD and condition 2 has 720 YLD, four times more. Their total loss is the same, 900 each.",
+    "notes": [
+     "Condition 1 is mostly fatal burden and condition 2 mostly non-fatal.",
+     "Condition 2 has 720 YLD against 180 for condition 1, four times more.",
+     "Both total 900 DALYs, so the health loss is the same.",
+     "Condition 1 has 180 YLD. Its 720 are YLL."
+    ]
    },
    {
     "q": "Before estimating hospital waiting times, two groups of medical students are shown different starting values, 15 and 90 minutes. With identical patient records, the second group gives higher estimates. Which cognitive bias best explains this?",
@@ -48492,7 +48726,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The first number they see acts as an anchor and pulls their estimate toward it."
+    "why": "The first number they see acts as an anchor and pulls their estimate toward it.",
+    "notes": [
+     "Availability bias is judging by how easily examples come to mind.",
+     "Confirmation bias is looking for what you already believe.",
+     "The first number shown pulls the estimate toward it.",
+     "Optimism bias is expecting things to go better than they will."
+    ]
    },
    {
     "q": "A medical student at UM6SS knows the benefits of physical activity and intends to exercise regularly, but stays sedentary for long periods and keeps failing to do the activity she planned. Which concept best explains this?",
@@ -48507,7 +48747,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "She is motivated and intends to act but doesn't follow through. That's the gap between intention and action."
+    "why": "She is motivated and intends to act but doesn't follow through. That's the gap between intention and action.",
+    "notes": [
+     "She already knows the benefits, so it isn't about seeing herself at risk.",
+     "She means to exercise but doesn't follow through.",
+     "The question says she's motivated.",
+     "Nothing in the case is about looking good to others."
+    ]
    },
    {
     "q": "A medical simulation course aims to support all three basic needs in self-determination theory. Which features directly support those needs?",
@@ -48523,7 +48769,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Choosing a role supports autonomy and feedback on progress supports competence. A cash prize is an outside reward, and a team that doesn't welcome contributions works against relatedness."
+    "why": "Choosing a role supports autonomy and feedback on progress supports competence. A cash prize is an outside reward, and a team that doesn't welcome contributions works against relatedness.",
+    "notes": [
+     "Choosing a role supports autonomy.",
+     "A cash prize is an outside reward, not one of the three needs.",
+     "A team that doesn't welcome contributions works against relatedness.",
+     "Feedback on progress supports competence."
+    ]
    },
    {
     "q": "The Ministry of Health pools health insurance contributions at national level and contracts private haemodialysis centres to widen access to treatment for chronic kidney disease. According to the WHO six building blocks, which two components are most directly involved?",
@@ -48539,7 +48791,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Pooling contributions is health financing, and contracting dialysis centres to reach more patients is service delivery."
+    "why": "Pooling contributions is health financing, and contracting dialysis centres to reach more patients is service delivery.",
+    "notes": [
+     "Pooling insurance contributions is health financing.",
+     "Nothing in the case is about data or monitoring.",
+     "Contracting dialysis centres to reach more patients is service delivery.",
+     "No staff are trained or hired."
+    ]
    },
    {
     "q": "A histogram is used to represent:",
@@ -48554,7 +48812,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Histograms are for continuous quantitative variables. Qualitative variables use bar charts."
+    "why": "Histograms are for continuous quantitative variables. Qualitative variables use bar charts.",
+    "notes": [
+     "Qualitative variables use bar charts.",
+     "Histograms show continuous quantitative variables.",
+     "A crosstab is a table, not a chart.",
+     "Ordinal variables use ordered bar charts."
+    ]
    },
    {
     "q": "In jamovi, each variable is shown with an icon. Which statements are correct?",
@@ -48569,7 +48833,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The ruler marks a continuous variable. Coloured circles or bars mark nominal and ordinal variables."
+    "why": "The ruler marks a continuous variable. Coloured circles or bars mark nominal and ordinal variables.",
+    "notes": [
+     "In jamovi the ruler marks a continuous variable.",
+     "Ordinal variables have their own icon, not the ruler.",
+     "Circles or bars mark nominal and ordinal variables, not continuous ones.",
+     "Nominal variables have their own icon, not the ruler."
+    ]
    },
    {
     "q": "Which statements about descriptive statistics are correct?",
@@ -48585,7 +48855,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Descriptive statistics describe each variable on its own. Comparing groups or linking variables needs a statistical test."
+    "why": "Descriptive statistics describe each variable on its own. Comparing groups or linking variables needs a statistical test.",
+    "notes": [
+     "Linking two variables needs a statistical test, which comes after describing them.",
+     "Testing for a difference is inferential statistics, not descriptive.",
+     "A frequency table describes one variable. Crossing two needs a crosstab.",
+     "Descriptive statistics take each variable on its own."
+    ]
    },
    {
     "q": "The ages of the participants in a study in El Jadida range from 22 to 71 years. Which statements about the range are correct?",
@@ -48601,7 +48877,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Range = maximum − minimum = 71 − 22 = 49. It's a measure of spread, and both a histogram and a box plot show the extremes."
+    "why": "Range = maximum − minimum = 71 − 22 = 49. It's a measure of spread, and both a histogram and a box plot show the extremes.",
+    "notes": [
+     "The range uses the maximum, not the mean.",
+     "71 − 22 = 49.",
+     "Both a histogram and a box plot show the extremes.",
+     "The range measures spread, not the centre."
+    ]
    },
    {
     "q": "A team in Beni Mellal wants to know the proportion of smokers among first-year students. Each student answers the questionnaire once. Which statements are correct?",
@@ -48617,7 +48899,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "A single measurement at one point in time with no follow-up is a cross-sectional study."
+    "why": "A single measurement at one point in time with no follow-up is a cross-sectional study.",
+    "notes": [
+     "One measurement at one point in time is cross-sectional.",
+     "Following people over time would make it a cohort study.",
+     "Two groups on different treatments is a trial.",
+     "No follow-up is what makes it cross-sectional."
+    ]
    },
    {
     "q": "Which statements about the null hypothesis H0 and the alternative hypothesis H1 of a comparison between two groups are correct?",
@@ -48633,7 +48921,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "H0 says no difference, H1 says there is one. They exclude each other."
+    "why": "H0 says no difference, H1 says there is one. They exclude each other.",
+    "notes": [
+     "H1 says there is a difference.",
+     "They exclude each other, so only one can be true.",
+     "That's H1, not H0.",
+     "H0 says there is no difference."
+    ]
    },
    {
     "q": "Which of these parameters describe the dispersion of a quantitative variable?",
@@ -48649,7 +48943,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The interquartile range and standard deviation describe spread. The mode and median describe the centre."
+    "why": "The interquartile range and standard deviation describe spread. The mode and median describe the centre.",
+    "notes": [
+     "The mode is the most frequent value, a measure of the centre.",
+     "The median is the middle value, a measure of the centre.",
+     "The interquartile range measures spread.",
+     "The standard deviation measures spread."
+    ]
    },
    {
     "q": "In Oujda, the length of hospital stay in days of 90 patients is compared between two independent groups. Shapiro-Wilk gives p = 0.001 for length of stay. Which statements are correct?",
@@ -48665,7 +48965,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "p = 0.001 means the data are not normal, so comparing two independent groups needs a non-parametric test, Mann-Whitney."
+    "why": "p = 0.001 means the data are not normal, so comparing two independent groups needs a non-parametric test, Mann-Whitney.",
+    "notes": [
+     "Two independent groups with non-normal data call for Mann-Whitney.",
+     "p = 0.001 on Shapiro-Wilk means the data aren't normal, so a non-parametric test is needed.",
+     "Pearson links two quantitative variables, it doesn't compare groups.",
+     "Chi-squared compares two qualitative variables."
+    ]
    }
   ]
  },
@@ -48736,7 +49042,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "In a normal eye at rest, parallel rays from infinity focus on the retina, so the far point is at infinity."
+    "why": "In a normal eye at rest, parallel rays from infinity focus on the retina, so the far point is at infinity.",
+    "notes": [
+     "25 cm is roughly the near point of a young eye, not the far point.",
+     "1 m would be the far point of a myopic eye.",
+     "At rest a normal eye focuses parallel rays from infinity on the retina.",
+     "50 cm is a near distance, not where a normal eye sees without accommodating."
+    ]
    },
    {
     "q": "The middle ear:",
@@ -48752,7 +49064,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The middle ear holds the malleus, incus and stapes and opens into the nasopharynx through the Eustachian tube. The cochlea and canals are inner ear, the auricle and canal are outer ear."
+    "why": "The middle ear holds the malleus, incus and stapes and opens into the nasopharynx through the Eustachian tube. The cochlea and canals are inner ear, the auricle and canal are outer ear.",
+    "notes": [
+     "The malleus, incus and stapes sit in the middle ear.",
+     "The cochlea and the canals are in the inner ear.",
+     "The Eustachian tube links the middle ear to the nasopharynx and equalises pressure.",
+     "The auricle and the ear canal are the outer ear."
+    ]
    },
    {
     "q": "The particle emitted in β⁻ decay is:",
@@ -48767,7 +49085,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "In β⁻ decay a neutron turns into a proton and an electron is emitted, with an antineutrino. A positron comes from β⁺ decay."
+    "why": "In β⁻ decay a neutron turns into a proton and an electron is emitted, with an antineutrino. A positron comes from β⁺ decay.",
+    "notes": [
+     "A neutron isn't emitted. In β⁻ decay a neutron turns into a proton.",
+     "A positron comes from β⁺ decay.",
+     "Photons come from γ emission or X-rays, not β⁻ decay itself.",
+     "A neutron becomes a proton and an electron is emitted, with an antineutrino."
+    ]
    },
    {
     "q": "X-rays:",
@@ -48783,7 +49107,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "X-rays are photons of electronic origin: fluorescence X-rays from electronic rearrangement and braking X-rays, Bremsstrahlung, which the Coolidge tube uses for diagnostic imaging."
+    "why": "X-rays are photons of electronic origin: fluorescence X-rays from electronic rearrangement and braking X-rays, Bremsstrahlung, which the Coolidge tube uses for diagnostic imaging.",
+    "notes": [
+     "X-rays are photons, electromagnetic waves.",
+     "They also come from braking, Bremsstrahlung, and other electronic rearrangements, not only electron capture.",
+     "When an electron fills an inner shell vacancy, a fluorescence X-ray can be emitted.",
+     "Bremsstrahlung X-rays from the Coolidge tube are the ones used in diagnostic radiology."
+    ]
    },
    {
     "q": "The gamma camera:",
@@ -48800,7 +49130,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "A gamma camera is a scintillation detector: a NaI crystal plus photomultipliers. It images the γ emitters given for scintigraphy."
+    "why": "A gamma camera is a scintillation detector: a NaI crystal plus photomultipliers. It images the γ emitters given for scintigraphy.",
+    "notes": [
+     "It works by scintillation: a crystal gives off light when hit by γ photons.",
+     "It detects γ photons, not ultrasound.",
+     "A NaI crystal turns γ photons into light and photomultipliers turn that light into a signal.",
+     "It images where a γ-emitting tracer has gone, which is scintigraphy."
+    ]
    },
    {
     "q": "Which radionuclide is used to treat hyperthyroidism?",
@@ -48815,7 +49151,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The thyroid takes up iodine, so iodine-131 is given to treat hyperthyroidism. Samarium-153 is used for bone pain from metastases."
+    "why": "The thyroid takes up iodine, so iodine-131 is given to treat hyperthyroidism. Samarium-153 is used for bone pain from metastases.",
+    "notes": [
+     "Uranium isn't a medical radionuclide.",
+     "Hydrogen isn't used to treat the thyroid.",
+     "The thyroid takes up iodine, so iodine-131 destroys overactive thyroid tissue.",
+     "Samarium-153 is used for pain from bone metastases."
+    ]
    },
    {
     "q": "Regarding the molecular targets of ionizing radiation:",
@@ -48831,7 +49173,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Water is hit most because there's so much of it, which gives the indirect effect. DNA is rare but crucial, and much of its damage can be repaired."
+    "why": "Water is hit most because there's so much of it, which gives the indirect effect. DNA is rare but crucial, and much of its damage can be repaired.",
+    "notes": [
+     "DNA is rare in the cell. Water is the most abundant molecule.",
+     "Much of the damage is repaired, so it isn't always irreversible.",
+     "Water is hit most often because there's so much of it, giving free radicals, the indirect effect.",
+     "DNA is rare but crucial, so damage to it matters most."
+    ]
    },
    {
     "q": "Deterministic effects:",
@@ -48847,7 +49195,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Deterministic effects come from cell death above a threshold dose, appear early or in the medium term and have specific clinical features. Mutations and randomness describe stochastic effects."
+    "why": "Deterministic effects come from cell death above a threshold dose, appear early or in the medium term and have specific clinical features. Mutations and randomness describe stochastic effects.",
+    "notes": [
+     "They can appear early, within days or weeks, like radiation burns.",
+     "DNA mutations cause stochastic effects, not deterministic ones.",
+     "They're the opposite of stochastic: certain above a threshold dose.",
+     "The course describes deterministic effects as having specific clinical features."
+    ]
    },
    {
     "q": "A passive or delayed dosimeter:",
@@ -48863,7 +49217,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Passive dosimeters such as film badges and TLDs are read later, not on the spot, and can be worn on the chest, wrist or finger."
+    "why": "Passive dosimeters such as film badges and TLDs are read later, not on the spot, and can be worn on the chest, wrist or finger.",
+    "notes": [
+     "A scintillation detector gives an instant reading, so it's active, not passive.",
+     "Passive dosimeters can be worn on the wrist or finger as well as the chest.",
+     "Passive dosimeters are read later, the dose isn't shown instantly.",
+     "The film badge uses a photographic emulsion that darkens with dose."
+    ]
    },
    {
     "q": "The principles of radiation protection include:",
@@ -48879,7 +49239,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The three principles are justification, optimisation (ALARA) and dose limitation. Exposures are kept as low as reasonably achievable, not removed altogether."
+    "why": "The three principles are justification, optimisation (ALARA) and dose limitation. Exposures are kept as low as reasonably achievable, not removed altogether.",
+    "notes": [
+     "Failing to protect isn't a principle of radiation protection.",
+     "Every exposure must bring more benefit than harm.",
+     "Individual doses must stay under set limits.",
+     "The aim is as low as reasonably achievable, not removing every exposure."
+    ]
    },
    {
     "q": "In radiation protection:",
@@ -48895,7 +49261,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Dose falls with the square of distance and rises with time. Alpha particles can't get through skin but are very harmful once inside the body."
+    "why": "Dose falls with the square of distance and rises with time. Alpha particles can't get through skin but are very harmful once inside the body.",
+    "notes": [
+     "Dose falls with the square of the distance, it isn't proportional to it.",
+     "Alpha particles can't get through skin but do heavy damage once inside the body.",
+     "Dose rises with exposure time, it's proportional, not inverse.",
+     "Shielding is one of the three rules against external exposure, with time and distance."
+    ]
    },
    {
     "q": "Alpha particles:",
@@ -48911,7 +49283,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Alpha particles are heavy and charged, so they travel in nearly straight lines and have a high LET. They're not used for imaging."
+    "why": "Alpha particles are heavy and charged, so they travel in nearly straight lines and have a high LET. They're not used for imaging.",
+    "notes": [
+     "Alpha particles are helium nuclei, heavy and charged.",
+     "Being heavy, they travel in nearly straight lines.",
+     "They don't get far enough to be used for imaging.",
+     "Their LET is high, which is why they're so damaging up close."
+    ]
    },
    {
     "q": "The radioactive half-life:",
@@ -48927,7 +49305,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Half-life is the time to halve the number of radioactive nuclei. It's a property of the nuclide and doesn't depend on temperature or pressure."
+    "why": "Half-life is the time to halve the number of radioactive nuclei. It's a property of the nuclide and doesn't depend on temperature or pressure.",
+    "notes": [
+     "Half-life is the time for half of the radioactive nuclei to decay.",
+     "Some nuclides have half-lives of fractions of a second.",
+     "Half-life is a property of the nuclide and doesn't depend on temperature or pressure.",
+     "Dividing by 10 takes about 3.3 half-lives, so that isn't the definition."
+    ]
    },
    {
     "q": "A scale that always shows 50 g more than the real mass is an example of:",
@@ -48942,7 +49326,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "A systematic error always pushes the reading the same way, here always too high, usually from bad calibration."
+    "why": "A systematic error always pushes the reading the same way, here always too high, usually from bad calibration.",
+    "notes": [
+     "Relative uncertainty describes how precise a measurement is, not this kind of error.",
+     "The scale is always off by the same amount in the same direction, which makes it systematic.",
+     "A random error would change from one weighing to the next.",
+     "Variability means scattered readings, not a constant offset."
+    ]
    },
    {
     "q": "Regarding the physical states of matter:",
@@ -48958,7 +49348,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Solids are dense with a fixed shape and volume. Gases have a low density. Liquid molecules are close together but keep moving."
+    "why": "Solids are dense with a fixed shape and volume. Gases have a low density. Liquid molecules are close together but keep moving.",
+    "notes": [
+     "Solid particles are packed close together, so solids are much denser than gases.",
+     "Solids have a fixed shape and a fixed volume.",
+     "Gases have a low density, their particles are far apart.",
+     "Liquid molecules are close together but keep moving around each other."
+    ]
    },
    {
     "q": "Under STPD conditions:",
@@ -48974,7 +49370,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "STPD means 0 °C, which is 273 K, 1 atm and dry gas. 310 K and saturated gas describe BTPS."
+    "why": "STPD means 0 °C, which is 273 K, 1 atm and dry gas. 310 K and saturated gas describe BTPS.",
+    "notes": [
+     "STPD means 1 atm.",
+     "310 K is body temperature, which belongs to BTPS.",
+     "STPD means 0 °C, which is 273 K.",
+     "STPD means dry gas. Saturated gas belongs to BTPS."
+    ]
    },
    {
     "q": "Which conditions may increase plasma viscosity?",
@@ -48990,7 +49392,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Plasma viscosity depends on its proteins, so more fibrinogen or globulins, as in inflammation, raises it. Fewer proteins or a higher temperature lower it."
+    "why": "Plasma viscosity depends on its proteins, so more fibrinogen or globulins, as in inflammation, raises it. Fewer proteins or a higher temperature lower it.",
+    "notes": [
+     "Fewer proteins lower plasma viscosity.",
+     "Plasma viscosity depends on its proteins, so more fibrinogen raises it.",
+     "Inflammation raises fibrinogen and globulins, so viscosity goes up.",
+     "Viscosity falls as temperature rises."
+    ]
    },
    {
     "q": "In steady flow through a single pipe, what happens to fluid velocity when the pipe narrows?",
@@ -49005,7 +49413,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Flow rate stays constant, Q = S × v, so a smaller section means a faster velocity."
+    "why": "Flow rate stays constant, Q = S × v, so a smaller section means a faster velocity.",
+    "notes": [
+     "Flow rate stays constant, so velocity has to change when the pipe narrows.",
+     "Flow doesn't stop in a narrowing.",
+     "Velocity falls when the pipe widens, not when it narrows.",
+     "Q = S × v stays constant, so a smaller section means a faster velocity."
+    ]
    },
    {
     "q": "When measuring a fluid compartment's volume with the dilution principle, an ideal tracer:",
@@ -49020,7 +49434,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "The tracer must spread evenly, stay in the compartment, not be metabolised and not change the volume it measures."
+    "why": "The tracer must spread evenly, stay in the compartment, not be metabolised and not change the volume it measures.",
+    "notes": [
+     "The tracer must spread evenly so the dilution reflects the whole volume.",
+     "It must stay inside the compartment it measures.",
+     "It must not be metabolised during the measurement.",
+     "It must not change the volume it's measuring."
+    ]
    },
    {
     "q": "Regarding red blood cell osmotic fragility:",
@@ -49036,7 +49456,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "In hypotonic solutions water enters and cells swell, bursting below about 160 mmol/L. They keep their shape in isotonic solutions and shrink in hypertonic ones."
+    "why": "In hypotonic solutions water enters and cells swell, bursting below about 160 mmol/L. They keep their shape in isotonic solutions and shrink in hypertonic ones.",
+    "notes": [
+     "In a hypotonic solution water enters and red cells swell.",
+     "Below about 160 mmol/L the swollen cells burst, which is haemolysis.",
+     "In an isotonic solution there's no net water movement, so the shape stays the same.",
+     "In a hypertonic solution water leaves and cells shrink."
+    ]
    },
    {
     "q": "Plasma oncotic pressure:",
@@ -49051,7 +49477,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Plasma oncotic pressure is about 28 mmHg at 37 °C and comes from proteins, mostly albumin. Isotonic saline dilutes the proteins, so it falls."
+    "why": "Plasma oncotic pressure is about 28 mmHg at 37 °C and comes from proteins, mostly albumin. Isotonic saline dilutes the proteins, so it falls.",
+    "notes": [
+     "Plasma oncotic pressure is about 28 mmHg at 37 °C.",
+     "It comes from proteins, not lipids.",
+     "Isotonic saline dilutes the plasma proteins, so oncotic pressure falls.",
+     "Albumin gives most of it, about 85%."
+    ]
    },
    {
     "q": "Regarding gas diffusion across the alveolar-capillary membrane:",
@@ -49067,7 +49499,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Diffusion rises with surface area, solubility and the partial pressure difference, and falls with membrane thickness."
+    "why": "Diffusion rises with surface area, solubility and the partial pressure difference, and falls with membrane thickness.",
+    "notes": [
+     "A bigger surface area means more diffusion.",
+     "A thicker membrane slows diffusion.",
+     "More soluble gases diffuse more easily, which is why CO₂ crosses so easily.",
+     "The partial pressure difference is what drives the gas across."
+    ]
    },
    {
     "q": "Closed buffer systems in blood include:",
@@ -49083,7 +49521,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Phosphate, proteins and haemoglobin are closed buffers. Bicarbonate is the open buffer because CO₂ is exchanged through the lungs."
+    "why": "Phosphate, proteins and haemoglobin are closed buffers. Bicarbonate is the open buffer because CO₂ is exchanged through the lungs.",
+    "notes": [
+     "Carbon monoxide isn't a blood buffer.",
+     "Bicarbonate is the open buffer because CO₂ is exchanged through the lungs.",
+     "Phosphate is a closed buffer.",
+     "Haemoglobin, like other proteins, is a closed buffer."
+    ]
    },
    {
     "q": "Nerve impulse conduction:",
@@ -49099,7 +49543,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Myelinated axons conduct faster by jumping from node to node, and propagation is normally one way. Unmyelinated axons conduct step by step."
+    "why": "Myelinated axons conduct faster by jumping from node to node, and propagation is normally one way. Unmyelinated axons conduct step by step.",
+    "notes": [
+     "Continuous conduction, step by step, is slower.",
+     "Jumping from node to node in a myelinated axon is faster.",
+     "Propagation is normally one way along the axon.",
+     "Saltatory conduction needs myelin. Unmyelinated axons conduct continuously."
+    ]
    },
    {
     "q": "Diffusion is a migration due to internal causes such as:",
@@ -49115,7 +49565,13 @@ SINA.papers = SINA.papers.concat([
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Diffusion is driven from inside the system by concentration or partial pressure differences. Gravity and centrifugation are external causes."
+    "why": "Diffusion is driven from inside the system by concentration or partial pressure differences. Gravity and centrifugation are external causes.",
+    "notes": [
+     "A partial pressure difference drives diffusion from inside the system.",
+     "A concentration difference drives diffusion from inside the system.",
+     "Centrifugal force is an external cause of migration.",
+     "Gravity is an external cause of migration."
+    ]
    }
   ]
  },

@@ -6696,6 +6696,15 @@
           '<label class="fld">Password<input type="password" id="acct-dpass" autocomplete="current-password"></label><button class="btn danger" id="acct-del" type="button">Delete account</button><p class="meta" id="acct-dmsg" aria-live="polite"></p>');
       setView(h + "</div>", "Account");
       acctWireSheets();
+      if (a.reset) {   /* logged in with a temporary password: a new one has to be chosen before anything else */
+        var pw = document.getElementById("acct-pw");
+        pw.querySelector("[data-close]").hidden = true;
+        pw.addEventListener("cancel", function (e) { e.preventDefault(); });
+        pw.querySelector("h2").textContent = "Choose your new password";
+        var m0 = document.getElementById("acct-cmsg"); m0.textContent = "You logged in with a temporary password. Pick your own to keep using your account.";
+        if (a.tmp) { var old0 = document.getElementById("acct-old"); old0.value = a.tmp; old0.closest(".fld").hidden = true; }
+        if (pw.showModal) pw.showModal(); document.getElementById("acct-new").focus();
+      }
       var st = document.getElementById("acct-status");
       document.getElementById("acct-sync").onclick = function () {
         st.textContent = "Syncing…";
@@ -6708,7 +6717,8 @@
         m.textContent = "Changing…";
         SinaSync.call("passwd", { user: a.user, pass: document.getElementById("acct-old").value, newpass: np }).then(function (r) {
           if (!r.ok) { m.textContent = ACCT_ERR[r.error] || "Could not change it."; return; }
-          var a2 = SinaSync.acc(); if (a2) { delete a2.reset; store.set("sina:acct", a2); }
+          var a2 = SinaSync.acc(); if (a2) { delete a2.reset; delete a2.tmp; store.set("sina:acct", a2); }
+          if (a.reset) { a.reset = 0; var pw2 = document.getElementById("acct-pw"); pw2.querySelector("[data-close]").hidden = false; setTimeout(function () { if (pw2.open) pw2.close(); accountView(); toast("New password saved."); }, 900); }
           m.textContent = "Password changed."; ["acct-old", "acct-new", "acct-new2"].forEach(function (id) { document.getElementById(id).value = ""; });
         }, function () { m.textContent = "Could not reach Sina. Check your connection."; });
       };
@@ -6722,17 +6732,35 @@
       };
       return;
     }
-    h += '<div class="ac-top ac-in">' +
+    h += '<div id="ac-reset"></div><div class="ac-top ac-in">' +
       '<div class="ac-form"><div class="tabs acct-tabs" role="tablist"><button role="tab" type="button" data-m="login" aria-selected="true">Log in</button><button role="tab" type="button" data-m="signup" aria-selected="false">Create account</button></div>' +
       '<form id="acct-form" class="acct-form"><label class="fld">Username<input id="acct-user" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="24" required></label>' +
       '<label class="fld">Password<input id="acct-pass" type="password" autocomplete="current-password" minlength="6" required></label>' +
       '<label class="fld" id="acct-p2w" hidden>Repeat password<input id="acct-pass2" type="password" autocomplete="new-password"></label>' +
       '<button class="btn primary" type="submit" id="acct-go">Log in</button><p class="meta" id="acct-msg" aria-live="polite"></p></form>' +
-      '<button type="button" class="pq-link ac-forgot" id="acct-forgot" aria-expanded="false">Forgot your password?</button><p class="ac-forgot-t" id="acct-forgot-t" hidden>Ask the person who runs Sina to reset it.</p>' +
+      '<button type="button" class="pq-link ac-forgot" id="acct-forgot" aria-expanded="false">Forgot your password?</button>' +
+      '<div class="ac-forgot-t" id="acct-forgot-t" hidden><p>Send a reset request. Once it\'s approved, a temporary password shows up on this page, on this device.</p>' +
+      '<div class="ac-fg-row"><input id="acct-fuser" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="24" placeholder="Your username" aria-label="Your username"><button class="btn" type="button" id="acct-fsend">Send request</button></div><p class="meta" id="acct-fmsg" aria-live="polite"></p></div>' +
       '<details class="ac-why"><summary>Why make an account?</summary><ul><li>Sync across your phone and laptop</li><li>Keep your streak and your mistakes list</li><li>Nothing lost if you clear your browser</li></ul></details></div></div>' +
       acctHead(null) + '<p class="ac-foot">No email needed. Progress on this device joins your account when you log in.</p>';
     setView(h + "</div>", "Account");
-    var fg = document.getElementById("acct-forgot"); fg.onclick = function () { var t = document.getElementById("acct-forgot-t"); t.hidden = !t.hidden; fg.setAttribute("aria-expanded", String(!t.hidden)); };
+    var fg = document.getElementById("acct-forgot"); fg.onclick = function () {
+      var t = document.getElementById("acct-forgot-t"); t.hidden = !t.hidden; fg.setAttribute("aria-expanded", String(!t.hidden));
+      var fu = document.getElementById("acct-fuser"); if (!t.hidden) { fu.value = fu.value || document.getElementById("acct-user").value.trim(); fu.focus(); }
+    };
+    document.getElementById("acct-fsend").onclick = function () {
+      var fm = document.getElementById("acct-fmsg"), u = document.getElementById("acct-fuser").value.trim().toLowerCase();
+      if (!/^[a-z0-9._-]{3,24}$/.test(u)) { fm.textContent = ACCT_ERR.name; return; }
+      var c = ""; var rnd = new Uint8Array(24); crypto.getRandomValues(rnd); rnd.forEach(function (x) { c += "abcdefghijklmnopqrstuvwxyz0123456789".charAt(x % 36); });
+      fm.textContent = "Sending…";
+      SinaSync.call("resetreq", { user: u, claim: c }).then(function (r) {
+        if (!r || !r.ok) { fm.textContent = "Resets aren't switched on yet. Try again later."; return; }
+        store.set("sina:resetReq", { user: u, claim: c, at: Date.now() });
+        document.getElementById("acct-forgot-t").hidden = true; fg.setAttribute("aria-expanded", "false");
+        resetBox();
+      }, function () { fm.textContent = "Could not reach Sina. Check your connection."; });
+    };
+    resetBox();
     var mode = "login", form = document.getElementById("acct-form"), msg = document.getElementById("acct-msg");
     document.querySelectorAll(".acct-tabs [data-m]").forEach(function (b) {
       b.onclick = function () {
@@ -6750,7 +6778,8 @@
       var go = document.getElementById("acct-go"); go.disabled = true; msg.textContent = mode === "signup" ? "Creating your account…" : "Logging in…";
       SinaSync.call(mode, { user: user, pass: pass }).then(function (r) {
         if (!r.ok) { go.disabled = false; msg.textContent = ACCT_ERR[r.error] || "Something went wrong. Try again."; return; }
-        store.set("sina:acct", { user: r.user, token: r.token, syncedAt: 0, reset: r.reset ? 1 : undefined }); acctLabel();
+        store.set("sina:acct", { user: r.user, token: r.token, syncedAt: 0, reset: r.reset ? 1 : undefined, tmp: r.reset ? pass : undefined }); acctLabel();
+        var rq = store.get("sina:resetReq", null); if (rq && rq.user === r.user) store.del("sina:resetReq");
         msg.textContent = "Syncing your progress…";
         SinaSync.run(false).then(function () { accountView(); });
       }, function () { go.disabled = false; msg.textContent = "Could not reach Sina. Check your connection."; });
@@ -6762,6 +6791,38 @@
       d.querySelector("[data-close]").onclick = function () { d.close(); };
       d.addEventListener("click", function (e) { if (e.target === d) d.close(); });
     });
+  }
+  /* the reset request this device sent: waiting for approval, or the temporary password once it's approved */
+  var RESET_T = 0;
+  function resetBox() {
+    var box = document.getElementById("ac-reset"), q = store.get("sina:resetReq", null);
+    clearTimeout(RESET_T);
+    if (!box) return;
+    if (!q) { box.innerHTML = ""; return; }
+    function cancel() { var x = document.getElementById("ac-rcancel"); if (x) x.onclick = function () { store.del("sina:resetReq"); resetBox(); }; }
+    if (q.temp) {
+      box.innerHTML = '<div class="ac-rbox ready"><b>Your temporary password</b><div class="ac-rtemp"><code id="ac-rcode">' + esc(q.temp) + '</code><button type="button" class="btn small-btn" id="ac-rcopy">Copy</button></div>' +
+        '<p>Log in as <b>' + esc(q.user) + '</b> with it, then choose your own password.</p><div class="row"><button type="button" class="btn primary" id="ac-ruse">Log in with it</button><button type="button" class="pq-link" id="ac-rcancel">Cancel</button></div></div>';
+      cancel();
+      document.getElementById("ac-rcopy").onclick = function () { var b = this; (navigator.clipboard ? navigator.clipboard.writeText(q.temp) : Promise.reject()).then(function () { b.textContent = "Copied"; }, function () { b.textContent = "Select it"; }); };
+      document.getElementById("ac-ruse").onclick = function () {
+        var lt = document.querySelector('.acct-tabs [data-m="login"]'); if (lt) lt.click();
+        document.getElementById("acct-user").value = q.user; document.getElementById("acct-pass").value = q.temp;
+        document.getElementById("acct-form").requestSubmit();
+      };
+      return;
+    }
+    box.innerHTML = '<div class="ac-rbox"><b>Reset request sent for ' + esc(q.user) + '</b><p id="ac-rstate">Waiting for approval. Keep this page handy: your temporary password shows up here once it\'s approved.</p><button type="button" class="pq-link" id="ac-rcancel">Cancel request</button></div>';
+    cancel();
+    SinaSync.call("resetpoll", { user: q.user, claim: q.claim }).then(function (r) {
+      var cur = store.get("sina:resetReq", null); if (!cur || cur.claim !== q.claim) return;
+      if (r && r.ok && r.state === "ready" && r.temp) { cur.temp = r.temp; store.set("sina:resetReq", cur); resetBox(); return; }
+      if (r && r.ok && (r.state === "expired" || r.state === "used")) {
+        var st = document.getElementById("ac-rstate"); if (st) st.textContent = r.state === "used" ? "This request was already used. Send a new one if you still can't log in." : "This request expired. Send a new one if you still need it.";
+        store.del("sina:resetReq"); return;
+      }
+      if (document.getElementById("ac-reset")) RESET_T = setTimeout(resetBox, 30000);   /* look again every 30 s while the page is open */
+    }, function () { if (document.getElementById("ac-reset")) RESET_T = setTimeout(resetBox, 60000); });
   }
   function agoTxt(t) {
     var m = Math.round((Date.now() - t) / 6e4);

@@ -3350,7 +3350,14 @@ html[data-spacing="roomy"] p, html[data-spacing="roomy"] li, html[data-spacing="
 .ac-why summary:hover { color: var(--sage); }
 .ac-why ul { margin: 0.4rem 0 0; padding-left: 1.1rem; color: var(--muted); }
 .ac-forgot { font-size: 0.85rem; margin-top: 0.2rem; }
-.ac-forgot-t { margin: 0.3rem 0 0; font-size: 0.85rem; color: var(--muted); }
+.ac-forgot-t { margin: 0.4rem 0 0; font-size: 0.88rem; color: var(--muted); }
+.ac-forgot-t p { margin: 0 0 0.5rem; }
+.ac-fg-row { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.ac-fg-row input { flex: 1 1 10rem; min-width: 0; font: inherit; padding: 0.55rem 0.75rem; border: 1px solid var(--line-strong); border-radius: 10px; background: var(--bg); color: var(--ink); }
+.ac-rbox { margin: 0 0 0.9rem; padding: 0.9rem 1.1rem; border: 1px solid var(--accent); border-radius: 14px; background: var(--accent-soft); }
+.ac-rbox p { margin: 0.3rem 0 0.5rem; }
+.ac-rtemp { display: flex; align-items: center; gap: 0.6rem; margin: 0.5rem 0; flex-wrap: wrap; }
+.ac-rtemp code { font-family: var(--mono); font-size: 1.3rem; letter-spacing: 0.06em; padding: 0.35rem 0.7rem; border-radius: 10px; background: var(--bg); border: 1px solid var(--line); user-select: all; }
 .ac-forgot-t[hidden] { display: none; }
 .ac-foot { margin: 1.4rem 0 0; font-size: 0.82rem; color: var(--muted); text-align: center; }
 .acct-form .meta:empty { display: none; }

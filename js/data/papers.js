@@ -22131,7 +22131,13 @@ SINA.papers = [
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "A subdural spreads along the brain surface, so it looks crescent shaped on CT.",
+     "Subdural blood collects between the dura and the arachnoid.",
+     "Subdurals usually come from torn bridging veins, not arteries.",
+     "A big subdural can push the brain over and cause herniation."
+    ]
    },
    {
     "q": "Intra-cerebral hemorrhage:",
@@ -22147,7 +22153,13 @@ SINA.papers = [
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Intracerebral bleeds usually come from small arteries, like in hypertension, not cortical veins.",
+     "Many intracerebral bleeds are non-traumatic, for example hypertensive or from amyloid angiopathy.",
+     "An ischaemic stroke can turn haemorrhagic, so ICH can complicate it.",
+     "ICH is classified by location, like lobar, deep, brainstem or cerebellar."
+    ]
    },
    {
     "q": "The lateral sulcus:",
@@ -22159,6 +22171,12 @@ SINA.papers = [
     ],
     "answers": [
      1
+    ],
+    "notes": [
+     "The lateral sulcus runs from front and below up toward the back, not straight from superior to inferior.",
+     "The lateral sulcus separates the frontal and parietal lobes above from the temporal lobe below.",
+     "It's seen on the lateral surface and in axial or coronal views, not on the median sagittal plane.",
+     "Frontal and parietal lobes are separated by the central sulcus."
     ]
    },
    {
@@ -22175,7 +22193,13 @@ SINA.papers = [
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Brodie's abscess is the classic form of subacute osteomyelitis.",
+     "It's a slow walled-off infection that can hang around for many months.",
+     "A sequestrum is typical of chronic osteomyelitis, not a Brodie abscess.",
+     "It shows as an oval lytic lesion lined up along the long axis of the bone."
+    ]
    },
    {
     "q": "Ewing’s sarcoma:",
@@ -22191,7 +22215,13 @@ SINA.papers = [
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Ewing's usually has a big soft tissue mass, so extension into soft parts is typical.",
+     "Ewing's often looks like permeative moth-eaten lysis.",
+     "Ewing's classically sits in the middle of the diaphysis.",
+     "Ewing's affects boys more than girls."
+    ]
    },
    {
     "q": "Incomplete fractures:",
@@ -22206,7 +22236,13 @@ SINA.papers = [
      2
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "In incomplete fractures the cortex can buckle or bow instead of breaking through.",
+     "Comminuted means several fragments, which is a complete fracture.",
+     "Incomplete fractures happen mostly in children because their bones are more flexible.",
+     "Transverse describes a complete fracture line going right across the bone."
+    ]
    },
    {
     "q": "Greenstick fracture:",
@@ -22221,7 +22257,13 @@ SINA.papers = [
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Greenstick fractures break one cortex and bend the other, so they are incomplete.",
+     "Greenstick fractures happen in children with soft flexible bones, not adults.",
+     "Greenstick fractures are usually diaphyseal, while buckle fractures are the metaphyseal ones.",
+     "The bent cortex means a greenstick fracture comes with angulation."
+    ]
    },
    {
     "q": "Salter-Harris classification:",
@@ -22236,7 +22278,13 @@ SINA.papers = [
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Type 1 shouldn't be thought of as a late diagnosis. It's a slip through the physis that can be seen early.",
+     "Salter-Harris fractures always involve the physis, the growth plate.",
+     "It's a growth plate classification, not for diaphyseal fractures.",
+     "Type V is a crush injury of the physis from compression."
+    ]
    },
    {
     "q": "Salter-Harris type IV:",
@@ -22248,6 +22296,12 @@ SINA.papers = [
     ],
     "answers": [
      2
+    ],
+    "notes": [
+     "Type IV goes through the metaphysis, physis and epiphysis, not the diaphysis.",
+     "The most common growth plate fracture is type II, not type IV.",
+     "Type IV is most often seen in the distal humerus and distal tibia.",
+     "Type IV runs vertically across the physis, not horizontally."
     ]
    },
    {
@@ -22263,7 +22317,13 @@ SINA.papers = [
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Chronic osteomyelitis changes the bone, so it doesn't look normal.",
+     "Long-standing infection can leave the bone deformed.",
+     "Chronic osteomyelitis often drains through skin fistulas.",
+     "Sequestra, dead bone fragments, show up well on CT."
+    ]
    },
    {
     "q": "Depressed skull fractures:",
@@ -22279,7 +22339,13 @@ SINA.papers = [
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "A depressed fracture can tear the dura or open into a sinus and let air in.",
+     "Depressed fractures often need direct surgical management.",
+     "Part of the skull vault is pushed inward toward the brain tissue.",
+     "It usually takes a high energy blow to push the skull inward."
+    ]
    },
    {
     "q": "The displacement in a fracture:",
@@ -22294,7 +22360,13 @@ SINA.papers = [
      2
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Off-ended means the fragments have fully shifted sideways, so it's an extreme kind of translation.",
+     "Displacement is described by the distal fragment relative to the proximal one.",
+     "On one x-ray view displacement can be described in that single plane.",
+     "Rotation is hard to judge on x-ray and is often better seen clinically or on CT."
+    ]
    },
    {
     "q": "What is the infratentorial compartment composed of?",
@@ -22309,7 +22381,13 @@ SINA.papers = [
      1
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "The prepontine cistern lies in front of the pons, below the tentorium.",
+     "The fourth ventricle sits in the posterior fossa, below the tentorium.",
+     "The falx cerebri divides the two hemispheres above the tentorium.",
+     "The pineal gland sits above the tentorium, behind the third ventricle."
+    ]
    },
    {
     "q": "Salter Harris Type 2:",
@@ -22324,7 +22402,13 @@ SINA.papers = [
      2
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Type II doesn't split off two small fragments. It leaves one metaphyseal corner piece attached to the epiphysis.",
+     "Type II comes from shearing or avulsion forces.",
+     "Type II runs through the growth plate and out through the metaphysis.",
+     "Salter-Harris fractures are children's injuries because adults have no open physis."
+    ]
    },
    {
     "q": "A bone lesion is considered non-aggressive when it:",
@@ -22339,7 +22423,13 @@ SINA.papers = [
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Lodwick 1B is a well defined lytic lesion, so it's still non-aggressive.",
+     "Type 1C has ill defined margins, so it's considered more aggressive.",
+     "Spreading into joints is a sign of aggressiveness.",
+     "No periosteal reaction fits with a slow non-aggressive lesion."
+    ]
    },
    {
     "q": "The lenticular nucleus is:",
@@ -22354,7 +22444,13 @@ SINA.papers = [
      1
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "The lenticular nucleus lies between the internal and external capsules.",
+     "The lenticular nucleus is grey matter, part of the basal ganglia.",
+     "The putamen is the outer part and the pallidum is the inner part.",
+     "It's the thalamus that borders the third ventricle, not the lenticular nucleus."
+    ]
    },
    {
     "q": "A periosteal reaction is aggressive when it is:",
@@ -22369,7 +22465,13 @@ SINA.papers = [
      2
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "A single unilamellar layer is a slow benign pattern.",
+     "Onion skin layers mean repeated fast growth, so it's aggressive.",
+     "Spiculated sunburst reaction is a classic aggressive pattern.",
+     "Compact solid periosteal reaction means slow growth, so it's non-aggressive."
+    ]
    },
    {
     "q": "Osteochondroma:",
@@ -22385,7 +22487,13 @@ SINA.papers = [
      2
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Osteochondromas usually grow from the metaphysis.",
+     "They're mostly found in long bones, especially around the knee.",
+     "The cartilage cap is radiolucent on x-ray.",
+     "The cortex and marrow of an osteochondroma are continuous with the parent bone."
+    ]
    },
    {
     "q": "The swirl sign:",
@@ -22400,7 +22508,13 @@ SINA.papers = [
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "The swirl sign isn't a collection. It's a pattern inside a haematoma.",
+     "Swirl sign is darker unclotted blood mixed into a brighter clot, meaning active bleeding.",
+     "It's heterogeneous because of the low density swirls in a hyperdense clot.",
+     "The swirl sign predicts that the haematoma will expand."
+    ]
    },
    {
     "q": "Osteoid osteoma:",
@@ -22416,7 +22530,13 @@ SINA.papers = [
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Osteoid osteoma typically sits in long bones like the femur and tibia, not the skull or sternum.",
+     "The nidus often has a central punctate calcification.",
+     "Seeing the nidus is what confirms the diagnosis.",
+     "Dense sclerosis surrounds the small lucent nidus."
+    ]
    },
    {
     "q": "Which of the following are good quality criteria for exploring bone fractures in radiography?",
@@ -22432,7 +22552,13 @@ SINA.papers = [
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Two orthogonal views are needed so you don't miss a fracture or its displacement.",
+     "Displacement isn't a quality criterion. It's what you describe after.",
+     "Including the joints above and below avoids missing a second injury.",
+     "Face and profile views give you the two perpendicular projections."
+    ]
    },
    {
     "q": "The extradural hematoma:",
@@ -22448,7 +22574,13 @@ SINA.papers = [
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Extradurals are usually arterial, mostly the middle meningeal artery.",
+     "Extradural blood is held by dural attachments at the sutures, so it looks biconvex and lentiform.",
+     "They're most often under the temporal squama, where the middle meningeal artery runs.",
+     "A big extradural can compress the brain and cause herniation."
+    ]
    },
    {
     "q": "To study a bone fracture, we have to specify:",
@@ -22464,7 +22596,13 @@ SINA.papers = [
      2
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "You need to say if the fracture is complete or incomplete.",
+     "The location of the fracture is a basic part of describing it.",
+     "Displacement of the fragments always has to be described.",
+     "Whether it's recent isn't one of the key descriptors expected here."
+    ]
    },
    {
     "q": "The prepontine cistern:",
@@ -22479,7 +22617,13 @@ SINA.papers = [
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "The prepontine cistern is in the posterior fossa, so it's infratentorial.",
+     "Like all cisterns it's a space filled with CSF.",
+     "The cisterna magna is the cerebellomedullary cistern behind the medulla.",
+     "It's a subarachnoid space in front of the brainstem, at the pons."
+    ]
    },
    {
     "q": "Osteoarthritis:",
@@ -22494,7 +22638,13 @@ SINA.papers = [
      2
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Plain x-ray is the go-to exam to diagnose osteoarthritis.",
+     "Salter-Harris is for growth plate fractures. OA is graded with Kellgren-Lawrence.",
+     "The course lists the hands as a main site of osteoarthritis.",
+     "Cartilage loss in OA is uneven, so joint space narrowing is asymmetric."
+    ]
    },
    {
     "q": "Osteosarcoma:",
@@ -22510,7 +22660,13 @@ SINA.papers = [
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Osteosarcoma usually mixes lysis and sclerosis.",
+     "Osteosarcoma can lift the periosteum and give a Codman triangle.",
+     "Osteosarcoma mainly hits the metaphysis of long bones, not flat bones.",
+     "Osteosarcoma often spreads to the lungs."
+    ]
    },
    {
     "q": "Buckle fracture:",
@@ -22522,6 +22678,12 @@ SINA.papers = [
     ],
     "answers": [
      3
+    ],
+    "notes": [
+     "Bowing fractures are a separate injury where the bone bends without a fracture line.",
+     "Buckle fractures don't show a clear fracture line, just a cortical bulge.",
+     "The finding is a subtle bulge of the cortex, not a marrow deformity.",
+     "A buckle fracture is the same thing as a torus fracture."
     ]
    },
    {
@@ -22537,7 +22699,13 @@ SINA.papers = [
      1
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Insufficiency fractures happen when the whole skeleton is weak from metabolic or genetic disease.",
+     "Since the bone is abnormal, insufficiency fractures count as pathological fractures.",
+     "Fractures from repeated stress on normal bone are fatigue fractures.",
+     "Abnormal stress like running causes fatigue fractures, not insufficiency ones."
+    ]
    },
    {
     "q": "The Fisher scale:",
@@ -22553,7 +22721,13 @@ SINA.papers = [
      2
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "The Fisher scale helps predict who will get cerebral vasospasm.",
+     "It grades subarachnoid haemorrhage by how blood looks on CT.",
+     "Grade 3 is a thick clot without intraventricular blood.",
+     "Grade 3 carries the highest vasospasm risk, so grade 4 isn't the worst."
+    ]
    },
    {
     "q": "Osteomyelitis:",
@@ -22568,7 +22742,13 @@ SINA.papers = [
      2
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Spread from nearby soft tissue is only one route, so this isn't the general definition.",
+     "Osteomyelitis can come from blood-borne spread during septicaemia.",
+     "In the third phase blood supply to the bone is cut off and the bone dies.",
+     "The subperiosteal abscess comes later, not in the first phase."
+    ]
    }
   ]
  },
@@ -51213,6 +51393,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "answers": [
      3
+    ],
+    "notes": [
+     "Basophils are rare and don't dominate chronic inflammation.",
+     "Eosinophils show up in allergy and parasites, but they aren't the main chronic cell.",
+     "Neutrophils rule acute inflammation, not chronic.",
+     "Macrophages are the key cells of chronic inflammation, alongside lymphocytes and plasma cells."
     ]
    },
    {
@@ -51228,7 +51414,13 @@ SINA.papers = SINA.papers.concat([
      2
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Melanin is made by our own melanocytes, so it's endogenous.",
+     "Carbon comes from outside the body, so it's an exogenous pigment.",
+     "Haemosiderin comes from the breakdown of our own haemoglobin iron, so it's endogenous.",
+     "Tattoo ink is put in from outside, so it's exogenous."
+    ]
    },
    {
     "q": "What is the role of opsonins in phagocytosis?",
@@ -51240,6 +51432,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "answers": [
      0
+    ],
+    "notes": [
+     "Opsonins coat microbes so phagocytes recognise and swallow them more easily.",
+     "Breaking down matrix is the job of proteases like metalloproteinases, not opsonins.",
+     "Opsonins help phagocytes work and don't block neutrophil migration.",
+     "Fever is caused by cytokines like IL-1 and TNF, not opsonins."
     ]
    },
    {
@@ -51252,6 +51450,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "answers": [
      2
+    ],
+    "notes": [
+     "Caspases don't repair DNA. They carry out cell death.",
+     "Apoptosis causes little inflammation, but that's not what caspases are for.",
+     "Caspases cut up cell proteins and break the cell into apoptotic bodies.",
+     "Caspases kill the cell, so they don't promote survival."
     ]
    },
    {
@@ -51264,6 +51468,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "answers": [
      1
+    ],
+    "notes": [
+     "Fever comes from cytokines, not from phagocytosis itself.",
+     "Phagocytes engulf microbes and kill them inside phagolysosomes.",
+     "Antibodies are made by plasma cells, not by phagocytosis.",
+     "Complement activates by its own pathways and isn't the job of phagocytosis."
     ]
    },
    {
@@ -51279,7 +51489,13 @@ SINA.papers = SINA.papers.concat([
      1
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Plaque rupture exposes its core and triggers a thrombus.",
+     "Ulcerated plaques can shed debris that embolises downstream.",
+     "Calcification alone isn't one of the two complicated forms.",
+     "Inflammation without stenosis isn't a complicated plaque."
+    ]
    },
    {
     "q": "Which of the following diseases is associated with excessive apoptosis?",
@@ -51291,6 +51507,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "answers": [
      2
+    ],
+    "notes": [
+     "In cancer there's too little apoptosis, so damaged cells survive.",
+     "Many viruses block apoptosis to keep their host cell alive.",
+     "Alzheimer's involves excessive loss of neurons by apoptosis.",
+     "Autoimmunity is linked to too little apoptosis of self-reactive lymphocytes."
     ]
    },
    {
@@ -51306,7 +51528,13 @@ SINA.papers = SINA.papers.concat([
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "A failing heart backs up blood, so capillary hydrostatic pressure rises.",
+     "Permeability goes up in inflammation, and a drop wouldn't cause oedema.",
+     "Low albumin causes oedema in liver or kidney disease, not as a main heart failure mechanism.",
+     "The key counts poor lymph drainage as the second mechanism, since high venous pressure also slows lymph return."
+    ]
    },
    {
     "q": "What distinguishes benign tumors from malignant tumors?",
@@ -51321,7 +51549,13 @@ SINA.papers = SINA.papers.concat([
      2
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Invading surrounding tissue is a hallmark of malignancy.",
+     "Benign tumours don't metastasise. That's a malignant feature.",
+     "Benign tumours look a lot like their tissue of origin, so they're well differentiated.",
+     "Capsules are typical of benign tumours, not malignant ones."
+    ]
    },
    {
     "q": "What are the primary characteristics of chronic inflammation?",
@@ -51333,6 +51567,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "answers": [
      0
+    ],
+    "notes": [
+     "Chronic inflammation lasts long and mixes tissue destruction with repair.",
+     "Chronic inflammation is full of immune cells like macrophages and lymphocytes.",
+     "Resolving in days is acute inflammation, not chronic.",
+     "Neutrophils dominate acute inflammation, not chronic."
     ]
    },
    {
@@ -51348,7 +51588,13 @@ SINA.papers = SINA.papers.concat([
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "More cells is hyperplasia, not hypertrophy.",
+     "Pure hypertrophy happens in terminally differentiated cells like cardiomyocytes that can't divide.",
+     "Hypertrophy isn't always reversible and can progress to damage.",
+     "Hypertrophy means the cells get bigger."
+    ]
    },
    {
     "q": "Which cell type is the first to arrive at the site of acute inflammation?",
@@ -51360,6 +51606,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "answers": [
      2
+    ],
+    "notes": [
+     "Eosinophils come in allergy and parasite reactions, not first in acute inflammation.",
+     "Lymphocytes arrive later and are more typical of chronic inflammation.",
+     "Neutrophils are the first cells to reach a site of acute inflammation.",
+     "Macrophages arrive after neutrophils, usually after a day or two."
     ]
    },
    {
@@ -51372,6 +51624,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "answers": [
      1
+    ],
+    "notes": [
+     "A viral infection that clears in 7 days is acute, not chronic.",
+     "Persistent infections like TB keep the inflammation going and make it chronic.",
+     "A transient allergic reaction settles quickly, so it's not chronic.",
+     "A minor scrape heals by acute inflammation and repair."
     ]
    },
    {
@@ -51387,7 +51645,13 @@ SINA.papers = SINA.papers.concat([
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Cholesterol buildup harms cells. It doesn't boost mitochondria.",
+     "Collagen synthesis isn't the consequence of cholesterol accumulation.",
+     "In hyperlipidaemia, foamy macrophages pile up in the skin and form xanthomas.",
+     "Macrophages full of cholesterol become foam cells in atherosclerotic plaques."
+    ]
    },
    {
     "q": "Which viruses are linked to cancer?",
@@ -51402,7 +51666,13 @@ SINA.papers = SINA.papers.concat([
      1
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "HPV causes cervical and other anogenital cancers.",
+     "EBV is linked to Burkitt lymphoma and nasopharyngeal carcinoma.",
+     "Influenza causes acute infection and isn't an oncogenic virus.",
+     "Hepatitis A is acute and never chronic, so it isn't linked to cancer."
+    ]
    },
    {
     "q": "Which of the following is true about Barrett’s Esophagus?",
@@ -51417,7 +51687,13 @@ SINA.papers = SINA.papers.concat([
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "It's the other way round. Columnar epithelium replaces the normal squamous lining.",
+     "Chronic acid reflux drives the metaplasia in Barrett's.",
+     "Barrett's raises cancer risk but doesn't always progress to cancer.",
+     "Barrett's increases the risk of oesophageal adenocarcinoma."
+    ]
    },
    {
     "q": "What are the key characteristics of a malignant tumor?",
@@ -51432,7 +51708,13 @@ SINA.papers = SINA.papers.concat([
      3
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Slow growth and clear borders are benign features.",
+     "Malignant tumours are often poorly differentiated and grow fast.",
+     "Encapsulation and local spread fit benign tumours.",
+     "Invasion and metastasis are the defining features of malignancy."
+    ]
    },
    {
     "q": "Which of the following is a key morphological feature of apoptosis?",
@@ -51444,6 +51726,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "answers": [
      3
+    ],
+    "notes": [
+     "Membrane rupture is necrosis. Apoptotic cells keep their membrane intact.",
+     "Apoptosis doesn't cause inflammation while necrosis does.",
+     "Cell swelling is a feature of necrosis. Apoptotic cells shrink.",
+     "Chromatin condensation, or pyknosis, is a key apoptosis feature."
     ]
    },
    {
@@ -51459,7 +51747,13 @@ SINA.papers = SINA.papers.concat([
      2
     ],
     "multi": true,
-    "hint": "1 or more correct answers"
+    "hint": "1 or more correct answers",
+    "notes": [
+     "Losing a tumour suppressor removes a brake, but these genes normally restrain growth.",
+     "Genes like TP53 protect DNA integrity, so they're called guardians of the genome.",
+     "TP53 and RB are the classic tumour suppressor genes.",
+     "Tumour suppressors act recessively, since both copies usually need to be lost."
+    ]
    }
   ]
  },

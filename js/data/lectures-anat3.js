@@ -28778,11 +28778,11 @@ SINA.lectures["anat3-sinuses"] = {
     "Anterior ethmoidal cells"
    ],
    "answer": 2,
-   "why": "By the lecture, the posterior ethmoidal cells are the only sinus opening into the superior meatus, and the sphenoidal sinus opens just above it, into the spheno-ethmoidal recess. Of the options given, the sphenoid is the one draining at that level, so it is the answer the mock wanted. The mock lists no option that matches the lecture, so the key gives the answer the mock most likely wanted.",
+   "why": "Heads up: this mock question is flawed. By the lecture's table, the only sinus that opens into the superior meatus is the posterior ethmoidal cells, and they aren't an option. The sphenoidal sinus opens just above, into the spheno-ethmoidal recess. The mock's key is the sphenoid, the closest to that level, so pick it if this comes up, but the anatomy to learn is posterior ethmoidal cells to the superior meatus.",
    "notes": [
     "It opens into the middle meatus, through the frontal recess.",
     "It opens into the middle meatus, through the infundibulum.",
-    "The mock's answer. By the lecture it opens into the spheno-ethmoidal recess, above the superior concha.",
+    "The mock's answer, but by the lecture it opens into the spheno-ethmoidal recess above the superior concha, not into the superior meatus.",
     "They open into the middle meatus."
    ],
    "slides": [

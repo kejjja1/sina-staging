@@ -2631,17 +2631,6 @@
       (many ? '<div class="sl-car" tabindex="0" aria-label="Slides: swipe or use the arrows to see each one">' : "") + items.join("") +
       (many ? '</div><div class="sl-nav"><button type="button" class="sl-prev" aria-label="Previous slide" disabled>&larr;</button><span class="sl-pos" aria-live="polite">1 / ' + total + '</span><button type="button" class="sl-next" aria-label="Next slide">&rarr;</button></div>' : "") + "</details>";
   }
-  /* first time a student opens a box with a Sina note: a short tutorial on what it is */
-  document.addEventListener("toggle", function (e) {
-    var d = e.target; if (!d.classList || !d.classList.contains("has-snote") || !d.open) return;
-    setTimeout(function () {
-      coach("snote", [
-        { el: "details.has-snote[open] .sl-nav", t: "More than the slides", b: "Swipe or use the arrows. After the lecture slides there's a \"Sina note\"." },
-        { el: "details.has-snote[open] .sl-nav, details.has-snote[open] .snote", t: "Sina note", b: "Some slides only cover part of the answer. A \"Sina note\" fills the gap with a short explanation, a picture from a trusted book and its sources. It isn't from the lecture, so for the exam the lecture's version comes first." }
-      ]);
-    }, 350);
-  }, true);
-
   /* ---------- weak spots: after a quiz, point to the part of the lecture (and the slides) behind each missed question ---------- */
   var STOP = {}; "about above after again also among and another any are because been before being between both but can cause caused causes could does doing down during each from have having here into its itself less more most much must only other over same should some such than that the their them then there these they this those through under until very what when where which while who whom why will with within without would your yours lecture slide slides following true false correct wrong statement statements regarding concerning".split(" ").forEach(function (w) { STOP[w] = 1; });
   function wTok(t) { return (String(t || "").replace(/<[^>]+>/g, " ").toLowerCase().match(/[a-z0-9à-ÿ]{3,}/g) || []).filter(function (w) { return !STOP[w]; }).map(function (w) { return w.length > 5 ? w.slice(0, 7) : w; }); }
@@ -3575,7 +3564,7 @@
   }
 
   /* ---------- Sina Wrapped 2026: each student's year, built from what their own browser saved ---------- */
-  var WR = { end: "2027-01-20", from: "2026-12-27", spotify: "22NHkFYbgxB2Zirj29Gbp8", at: 10, to: 0, key: "sina:wr26" };   /* the song starts at second "at" and plays once, as far as Spotify lets it; a "to" above 0 would loop it between the two */
+  var WR = { end: "2027-01-01", from: "2026-12-27", spotify: "22NHkFYbgxB2Zirj29Gbp8", at: 10, to: 0, key: "sina:wr26" };   /* the song starts at second "at" and plays once, as far as Spotify lets it; a "to" above 0 would loop it between the two */
   function wrOn() { return today() <= WR.end; }
   /* before the day in "from" the Wrapped is out of sight (no card, no menu row, no Home tile) while ordinary visits fill the podium.
      It appears by itself at midnight on that day, on each student's own clock. #/wrapped-preview opens it earlier, for checking. */
@@ -5028,13 +5017,13 @@
       });
     });
     if (window.SinaStats && SinaStats.renderSetting) SinaStats.renderSetting(); else { var cs = document.getElementById("cz-priv"); if (cs) cs.remove(); }
-    setTimeout(function () {
-      coach("customize2", [
+    var czSteps = function () { return [
         { el: "#cz-look", t: T("cz.t1"), b: T("cz.t1b") },
         { el: "#cz-q", t: T("cz.t2"), b: T("cz.t2b") },
         { el: "#cz-lang", t: T("cz.t3"), b: T("cz.t3b") }
-      ]);
-    }, 400);
+      ]; };
+    var czh = app.querySelector(".cz h1");
+    if (czh) { var czb = document.createElement("button"); czb.type = "button"; czb.className = "pq-link tour-again"; czb.textContent = "How it works"; czb.onclick = function () { coach("customize2", czSteps(), true); }; czh.insertAdjacentElement("afterend", czb); }
   }
   function remindersView() {
     var r = store.get("sina:remind", null) || { on: false, h: 19, m: 0, daily: true, review: true };
@@ -5900,7 +5889,7 @@
       { el: ".wl-menu-b .wl-btn:not(.primary)", opt: true, t: "Clues", b: 'Every wrong guess unlocks a new clue. "How to play" explains the rest.' },
       { el: 'a[href="#/clinidle/run"]', soft: true, t: "Long shift", b: '"Long shift" lets you play a run of patients from one subject whenever you want.' }
     ] },
-    { key: "myq", when: function (h) { return /^#\/(mistakes|saved)\/?$/.test(h) && document.querySelector(".myq-tabs"); }, steps: [
+    { key: "myq", manual: true, when: function (h) { return /^#\/(mistakes|saved)\/?$/.test(h) && document.querySelector(".myq-tabs"); }, steps: [
       { el: ".myq-tabs", t: "Redo my mistakes", b: "Questions you get wrong come back after 1 day, then 3, 7, 16 and 35 days until you get them right." },
       { el: ".myq-tabs", t: "Saved", b: 'The "Saved" tab has the questions you kept with the "Save" button. They\'re grouped by lecture.' }
     ] }
@@ -5918,7 +5907,7 @@
       b.onclick = function () { coach(t.key, t.steps, true); };
       at.insertAdjacentElement(t.anchor ? t.anchor[1] : "afterend", b);
     }
-    if (busy || !store.get("sina:tourDone", null)) return;   /* new visitors get the site tour first */
+    if (busy || t.manual) return;   /* manual: only the "How it works" link opens it */
     coach(t.key, t.steps);
   }
 
@@ -5927,7 +5916,7 @@
      Shown once per device; "again" replays it. Steps: { el, t, b, x } where x is extra HTML such as an example. */
   function coach(key, steps, again) {
     var K = "sina:coach:" + key;
-    if (!again && store.get(K, 0)) return;
+    if (!again && (store.get(K, 0) || store.get("sina:noTours", false))) return;   /* "Don't show me other tutorials" turns off every tutorial that opens by itself */
     steps = steps.filter(function (s) { return !(s.el && s.opt && !document.querySelector(s.el)) || s.pre; });
     if (!steps.length) return;
     document.querySelectorAll(".coach, .coach-dim").forEach(function (x) { x.remove(); });
@@ -5945,7 +5934,7 @@
       dim.style.cssText = "left:" + (r.left - pad) + "px;top:" + top + "px;width:" + (r.width + pad * 2) + "px;height:" + Math.max(40, bottom - top) + "px";
     }
     function close() {
-      post(); dim.remove(); box.remove(); lock(false); store.set(K, 1);
+      post(); var no = box.querySelector("#coach-no"); if (no && no.checked) store.set("sina:noTours", true); dim.remove(); box.remove(); lock(false); store.set(K, 1);
       document.removeEventListener("keydown", keys, true); window.removeEventListener("resize", place); window.removeEventListener("wheel", stopOut, true); window.removeEventListener("touchmove", stopOut, true); window.removeEventListener("hashchange", close);
     }
     function keys(e) { if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); close(); } else if (/^(ArrowUp|ArrowDown|PageUp|PageDown|Home|End| )$/.test(e.key) && !box.contains(e.target)) e.preventDefault(); }
@@ -5960,7 +5949,9 @@
       lock(false);   /* scroll the part into place, then freeze the page again */
       if (cur) { var r = cur.getBoundingClientRect(); window.scrollTo({ top: Math.max(0, scrollY + r.top - 90), behavior: "instant" }); }
       lock(true);
-      box.innerHTML = '<p class="coach-n">' + (i + 1) + " of " + steps.length + '</p><h2>' + esc(s.t) + "</h2><p>" + esc(s.b) + "</p>" + (s.x || "") + '<div class="row">' +
+      var keepNo = box.querySelector("#coach-no"), noOn = keepNo ? keepNo.checked : false;
+      box.innerHTML = '<p class="coach-n">' + (i + 1) + " of " + steps.length + '</p><h2>' + esc(s.t) + "</h2><p>" + esc(s.b) + "</p>" + (s.x || "") +
+        (again ? "" : '<label class="coach-no"><input type="checkbox" id="coach-no"' + (noOn ? " checked" : "") + '> Don\'t show me tutorials for other features</label>') + '<div class="row">' +
         (i + 1 < steps.length ? '<button type="button" class="btn" id="coach-x">Skip</button><button type="button" class="btn primary" id="coach-n">Next</button>' : '<button type="button" class="btn primary" id="coach-n">Got it</button>') + "</div>";
       var x = box.querySelector("#coach-x"); if (x) x.onclick = close;
       box.querySelector("#coach-n").onclick = function () { if (i + 1 < steps.length) { i++; show(); } else close(); };

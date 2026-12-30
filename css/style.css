@@ -2006,7 +2006,23 @@ body.no-anim #drawer.drawer { transition: none !important; }
 .tabs.sticky, .qbar.sticky, .exam-bar { transition: top 0.45s cubic-bezier(.65,0,.2,1); }
 .hdr-off .tabs.sticky, .hdr-off .qbar.sticky, .hdr-off .exam-bar { top: 0; }
 .theme-dot { width: 44px; height: 44px; display: grid; place-items: center; border: 0; background: none; cursor: pointer; border-radius: 50%; }
-.theme-dot i { width: 20px; height: 20px; border-radius: 50%; border: 1.5px solid var(--ink); background: linear-gradient(90deg, var(--bg) 50%, var(--accent) 50%); transition: transform 0.4s cubic-bezier(.65,0,.2,1); }
+.theme-dot i { width: 20px; height: 20px; border-radius: 50%; border: 1.5px solid var(--ink); background: linear-gradient(90deg, var(--dot-l) 50%, var(--dot-d) 50%); transition: transform 0.4s cubic-bezier(.65,0,.2,1); }
+/* the theme dot shows both picks: left half the light mode colour, right half the dark mode colour */
+:root { --dot-l: #14753f; --dot-d: #d9480f; }
+:root[data-acc-l="teal"] { --dot-l: #0f766e; }
+:root[data-acc-l="blue"] { --dot-l: #1d5fb3; }
+:root[data-acc-l="purple"] { --dot-l: #6a3fb5; }
+:root[data-acc-l="rose"] { --dot-l: #b8336a; }
+:root[data-acc-l="orange"] { --dot-l: #c2410c; }
+:root[data-acc-l="amber"] { --dot-l: #a16207; }
+:root[data-acc-d="green"] { --dot-d: #2f9e5f; }
+:root[data-acc-d="teal"] { --dot-d: #14a397; }
+:root[data-acc-d="blue"] { --dot-d: #3b82d6; }
+:root[data-acc-d="purple"] { --dot-d: #8b5cf6; }
+:root[data-acc-d="rose"] { --dot-d: #d6457f; }
+:root[data-acc-d="amber"] { --dot-d: #c98a0c; }
+:root[data-acc-d="night"] { --dot-d: #8b5cf6; }
+:root[data-acc-d="night"] .theme-dot i { background: conic-gradient(#050505 0deg 90deg, #8b5cf6 90deg 180deg, var(--dot-l) 180deg 360deg); }
 .theme-dot:hover i { transform: rotate(180deg); }
 .theme-dot:focus-visible { outline: 3px solid var(--accent); outline-offset: 1px; }
 ::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
@@ -3080,6 +3096,8 @@ html.coach-lock, html.coach-lock body { overflow: hidden !important; overscroll-
 .coach { position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 120; width: min(26rem, calc(100% - 24px)); max-height: 70vh; overflow: auto; background: var(--bg); color: var(--ink); border: 1px solid var(--line-strong); border-radius: 14px; padding: 1rem 1.1rem; box-shadow: 0 12px 36px rgba(0,0,0,.28); touch-action: auto; }
 .coach h2 { font-size: var(--fs-l); margin: .1rem 0 .3rem; }
 .coach p { margin: 0 0 .6rem; }
+.coach-no { display: flex; align-items: center; gap: .5rem; margin: .1rem 0 .7rem; font-size: .88rem; color: var(--muted); cursor: pointer; }
+.coach-no input { width: 1.05rem; height: 1.05rem; accent-color: var(--accent); flex: none; margin: 0; }
 .coach .coach-n { font-size: .8rem; color: var(--muted); margin: 0; }
 .coach .row { display: flex; justify-content: flex-end; gap: .6rem; margin-top: .4rem; }
 .coach .btn { padding: .5rem 1.2rem; }

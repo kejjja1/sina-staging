@@ -227,9 +227,7 @@
     if (location.hash && location.hash !== "#/" && location.hash !== "#") return;          /* only from the home page, where the things it points at are */
     open();
   }
-  document.addEventListener("sina:entered", function () { setTimeout(maybeOpen, 400); });
-  /* visitors whose welcome screen was skipped: try once things have settled */
-  window.addEventListener("load", function () { setTimeout(function () { if (!document.getElementById("welcome")) maybeOpen(); }, 1500); });
+  /* the welcome tour no longer opens by itself (Dec 2026): it runs from the menu ("How Sina works") or #/tour */
 
   window.SinaTour = {
     open: function () { home(); setTimeout(function () { open(true); }, 150); },

@@ -6650,25 +6650,66 @@
   });
   var ACCT_ERR = { name: "Usernames are 3 to 24 characters: letters, numbers, dots, dashes or underscores.", taken: "That username is taken. Try another.", pass: "Passwords need at least 6 characters.",
     nouser: "No account with that username.", wrong: "Wrong password.", locked: "Too many wrong tries. Wait 15 minutes and try again.", big: "Your progress is too large to sync.", token: "Your session ended. Log in again." };
+  /* ---------- account page: who you are, your numbers, shortcuts, then the account settings ----------
+     Every number is read from this device; the account only adds sync. */
+  function acctNumbers() {
+    var st = store.get("sina:stats", {}), asked = 0, right = 0;
+    Object.keys(st).forEach(function (lid) { if (S.lectures[lid] && inProgram(lid)) { asked += st[lid][0]; right += st[lid][1]; } });
+    var sr = store.get("sina:srs", {}), now = dayNo(), due = 0;
+    Object.keys(sr).forEach(function (k) { if (sr[k][1] <= now && sr[k][2] && inProgram(sr[k][2])) due++; });
+    var r = store.get("sina:remind", null);
+    return { streak: streakDays(), asked: asked, pct: asked ? Math.round(right / asked * 100) : null, cards: fcDue(), due: due, saved: savedList().length,
+      remind: r && r.on ? "Every day at " + ("0" + r.h).slice(-2) + ":" + ("0" + r.m).slice(-2) : "Off", exam: examEyebrow() };
+  }
+  function acctHead(a) {
+    var n = acctNumbers(), nf = function (x) { return x.toLocaleString("en-US"); };
+    var stats = [["Streak", n.streak === 1 ? "1 day" : n.streak + " days", "#/progress"], ["Answered", nf(n.asked), "#/progress"], ["Right answers", n.pct == null ? "None yet" : n.pct + "%", "#/progress"], ["Cards due", nf(n.cards), "#/review"]];
+    var links = [["#/progress", "chart", "My progress", "By subject and lecture"], ["#/mistakes", "redo", "Redo my mistakes", n.due ? n.due + " waiting today" : "Nothing waiting today"],
+      ["#/saved", "save", "Saved", n.saved === 1 ? "1 question" : n.saved + " questions"], ["#/reminders", "bell", "Reminders", n.remind],
+      ["#/customize", "palette", "Customize", "Colours, font, text size"], ["#/prep", "target", "Exam preparation", n.exam]];
+    var ico = { chart: '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>', redo: '<path d="M4 12a8 8 0 0 1 14-5.3L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.3L4 15M4 20v-5h5"/>', save: '<path d="M6 3h12v18l-6-4-6 4z"/>',
+      bell: '<path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/>', palette: '<path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.6-.8 1.6-1.6 0-1.1-.9-1.4-.9-2.4 0-.9.7-1.5 1.6-1.5H17a4 4 0 0 0 4-4c0-4.7-4-8.5-9-8.5z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7.5" r="1"/>',
+      target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>' };
+    return '<div class="ac-stats">' + stats.map(function (x) { return '<a class="ac-stat" href="' + x[2] + '"><span>' + esc(x[0]) + "</span><b>" + esc(x[1]) + "</b></a>"; }).join("") + "</div>" +
+      (a ? "" : '<p class="ac-local">These numbers are on this device only.</p>') +
+      '<div class="ac-links">' + links.map(function (x) { return '<a class="ac-link" href="' + x[0] + '"><svg viewBox="0 0 24 24" aria-hidden="true">' + ico[x[1]] + '</svg><span><b>' + esc(x[2]) + "</b><small>" + esc(x[3]) + "</small></span></a>"; }).join("") + "</div>";
+  }
+  function acctSheet(id, title, body) {
+    return '<dialog class="sum-sheet ac-sheet" id="' + id + '"><div class="ac-sh-top"><h2>' + esc(title) + '</h2><button type="button" class="pq-link" data-close>Close</button></div>' + body + "</dialog>";
+  }
+  function acctBackup() {
+    var out = {};
+    for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i); if (/^sina/.test(k) && k !== "sina:acct") out[k] = localStorage.getItem(k); }
+    var blob = new Blob([JSON.stringify({ sina: 1, saved: new Date().toISOString(), data: out })], { type: "application/json" }), u = URL.createObjectURL(blob), l = document.createElement("a");
+    l.href = u; l.download = "sina-progress-" + today() + ".json"; document.body.appendChild(l); l.click(); l.remove(); setTimeout(function () { URL.revokeObjectURL(u); }, 2000);
+    toast("Progress downloaded.");
+  }
   function accountView() {
-    var a = SinaSync.acc();
-    var h = '<div class="wrap narrow"><p class="crumbs"><a href="#/">Home</a> / Account</p><h1>Account and sync</h1>';
-    if (!S.api) { setView(h + "<p>Accounts are not available yet.</p></div>", "Account"); return; }
+    var a = window.SinaSync && SinaSync.acc ? SinaSync.acc() : null;
+    var h = '<div class="wrap narrow ac"><p class="crumbs"><a href="#/">Home</a> / Account</p><h1>My account</h1>';
+    if (!S.api) { setView(h + "<p>Accounts are not available yet.</p>" + acctHead(null) + "</div>", "Account"); return; }
     if (a) {
-      h += '<p class="lede-s">Logged in as <strong>' + esc(a.user) + '</strong>. Your progress syncs on its own: when you open Sina and a few seconds after you answer.</p>' +
-        '<p class="meta" id="acct-status">' + (a.syncedAt ? "Last synced " + new Date(a.syncedAt).toLocaleString() : "Not synced yet.") + '</p>' +
-        '<div class="row"><button class="btn primary" id="acct-sync" type="button">Sync now</button><button class="btn" id="acct-out" type="button">Log out on this device</button></div>' +
-        '<details class="acct-more" id="acct-pw"' + (a.reset ? " open" : "") + '><summary>Change password</summary>' + (a.reset ? '<p class="meta">Your password was reset. Choose a new one now.</p>' : "") +
-        '<label class="fld">Current password<input type="password" id="acct-old" autocomplete="current-password"></label><label class="fld">New password<input type="password" id="acct-new" autocomplete="new-password" minlength="6"></label>' +
-        '<label class="fld">Repeat new password<input type="password" id="acct-new2" autocomplete="new-password"></label><button class="btn" id="acct-chg" type="button">Change password</button><p class="meta" id="acct-cmsg" aria-live="polite"></p></details>' +
-        '<details class="acct-more"><summary>Delete my account</summary><p class="meta">This deletes your account and the copy of your progress saved online. Progress on this device stays.</p>' +
-        '<label class="fld">Password<input type="password" id="acct-dpass" autocomplete="current-password"></label><button class="btn danger" id="acct-del" type="button">Delete account</button><p class="meta" id="acct-dmsg" aria-live="polite"></p></details>';
+      h += '<div class="ac-top"><span class="ac-av" aria-hidden="true">' + esc(a.user.charAt(0).toUpperCase()) + '</span><span class="ac-who"><b>' + esc(a.user) + "</b><small>" + esc(progName()) + "</small></span>" +
+        '<span class="ac-sync"><span class="ac-badge" id="acct-status">' + (a.syncedAt ? "Synced " + agoTxt(a.syncedAt) : "Not synced yet") + '</span><button class="btn small-btn" id="acct-sync" type="button">Sync</button></span></div>' +
+        (a.reset ? '<p class="ac-warn">Your password was reset. <button type="button" class="pq-link" data-open="acct-pw">Choose a new one</button></p>' : "") +
+        acctHead(a) +
+        '<div class="ac-rows"><h2>Account</h2>' +
+        '<button type="button" class="ac-row" data-open="acct-pw"><span>Change password</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>' +
+        '<button type="button" class="ac-row" id="acct-dl"><span>Download my progress</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></button>' +
+        '<button type="button" class="ac-row" id="acct-out"><span>Log out on this device</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h10"/></svg></button>' +
+        '<button type="button" class="ac-row danger" data-open="acct-delsh"><span>Delete my account</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13"/></svg></button></div>' +
+        acctSheet("acct-pw", "Change password", '<label class="fld">Current password<input type="password" id="acct-old" autocomplete="current-password"></label><label class="fld">New password<input type="password" id="acct-new" autocomplete="new-password" minlength="6"></label>' +
+          '<label class="fld">Repeat new password<input type="password" id="acct-new2" autocomplete="new-password"></label><button class="btn primary" id="acct-chg" type="button">Change password</button><p class="meta" id="acct-cmsg" aria-live="polite"></p>') +
+        acctSheet("acct-delsh", "Delete my account", '<p class="meta">This deletes your account and the copy of your progress saved online. Progress on this device stays.</p>' +
+          '<label class="fld">Password<input type="password" id="acct-dpass" autocomplete="current-password"></label><button class="btn danger" id="acct-del" type="button">Delete account</button><p class="meta" id="acct-dmsg" aria-live="polite"></p>');
       setView(h + "</div>", "Account");
+      acctWireSheets();
       var st = document.getElementById("acct-status");
       document.getElementById("acct-sync").onclick = function () {
         st.textContent = "Syncing…";
-        SinaSync.run(true).then(function (r) { st.textContent = r.ok ? "Synced " + new Date().toLocaleString() + (r.changed ? " · " + r.changed + " item" + (r.changed > 1 ? "s" : "") + " updated from your other devices" : "") : "Could not sync. " + (ACCT_ERR[r.error] || "Check your connection."); });
+        SinaSync.run(true).then(function (r) { st.textContent = r.ok ? "Synced just now" + (r.changed ? ", " + r.changed + " update" + (r.changed > 1 ? "s" : "") : "") : "Couldn't sync"; if (!r.ok) toast(ACCT_ERR[r.error] || "Check your connection."); });
       };
+      document.getElementById("acct-dl").onclick = acctBackup;
       document.getElementById("acct-chg").onclick = function () {
         var m = document.getElementById("acct-cmsg"), np = document.getElementById("acct-new").value;
         if (np.length < 6) { m.textContent = ACCT_ERR.pass; return; }
@@ -6690,15 +6731,17 @@
       };
       return;
     }
-    h += '<p class="lede-s">Create an account to keep your progress on all your devices.</p>' +
-      '<div class="tabs acct-tabs" role="tablist"><button role="tab" type="button" data-m="login" aria-selected="true">Log in</button><button role="tab" type="button" data-m="signup" aria-selected="false">Create account</button></div>' +
+    h += '<div class="ac-top ac-in"><div class="ac-pitch"><b>Keep your progress everywhere</b><ul><li>Sync across your phone and laptop</li><li>Keep your streak and your mistakes list</li><li>Nothing lost if you clear your browser</li></ul></div>' +
+      '<div class="ac-form"><div class="tabs acct-tabs" role="tablist"><button role="tab" type="button" data-m="login" aria-selected="true">Log in</button><button role="tab" type="button" data-m="signup" aria-selected="false">Create account</button></div>' +
       '<form id="acct-form" class="acct-form"><label class="fld">Username<input id="acct-user" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="24" required></label>' +
       '<label class="fld">Password<input id="acct-pass" type="password" autocomplete="current-password" minlength="6" required></label>' +
       '<label class="fld" id="acct-p2w" hidden>Repeat password<input id="acct-pass2" type="password" autocomplete="new-password"></label>' +
       '<button class="btn primary" type="submit" id="acct-go">Log in</button><p class="meta" id="acct-msg" aria-live="polite"></p></form>' +
-      '<p class="meta">No email needed. Pick a username others won\'t guess if you want privacy.</p><p class="meta">Forgot your password? Ask the person who runs Sina to reset it.</p>' +
-      '<p class="meta">If this device already has progress, it is combined with your account\'s progress when you log in.</p>';
+      '<p class="meta">No email needed. Forgot your password? Ask the person who runs Sina to reset it. Progress already on this device is combined with your account when you log in.</p></div></div>' +
+      acctHead(null) +
+      '<div class="ac-rows"><h2>This device</h2><button type="button" class="ac-row" id="acct-dl"><span>Download my progress</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></button></div>';
     setView(h + "</div>", "Account");
+    document.getElementById("acct-dl").onclick = acctBackup;
     var mode = "login", form = document.getElementById("acct-form"), msg = document.getElementById("acct-msg");
     document.querySelectorAll(".acct-tabs [data-m]").forEach(function (b) {
       b.onclick = function () {
@@ -6721,6 +6764,19 @@
         SinaSync.run(false).then(function () { accountView(); });
       }, function () { go.disabled = false; msg.textContent = "Could not reach Sina. Check your connection."; });
     };
+  }
+  function acctWireSheets() {
+    document.querySelectorAll("[data-open]").forEach(function (b) { b.onclick = function () { var d = document.getElementById(b.dataset.open); if (d && d.showModal) { d.showModal(); var i = d.querySelector("input"); if (i) i.focus(); } }; });
+    document.querySelectorAll(".ac-sheet").forEach(function (d) {
+      d.querySelector("[data-close]").onclick = function () { d.close(); };
+      d.addEventListener("click", function (e) { if (e.target === d) d.close(); });
+    });
+  }
+  function agoTxt(t) {
+    var m = Math.round((Date.now() - t) / 6e4);
+    if (m < 1) return "just now"; if (m < 60) return m + " min ago";
+    var hh = Math.round(m / 60); if (hh < 24) return hh + " h ago";
+    var dd = Math.round(hh / 24); return dd === 1 ? "yesterday" : dd + " days ago";
   }
 
   /* ---------- Wardle: one patient a day (js/wardle.js plays the case; Sina keeps the daily, streak, sharing and leaderboard) ---------- */

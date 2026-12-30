@@ -3343,3 +3343,6 @@ html[data-spacing="roomy"] p, html[data-spacing="roomy"] li, html[data-spacing="
 .ac-form .acct-tabs { margin-top: 0; }
 .ac-sheet .fld { margin-bottom: 0.7rem; }
 .ac-sh-top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.ac-why { margin-top: 0.4rem; font-size: 0.9rem; }
+.ac-why summary { cursor: pointer; color: var(--sage); font-weight: 600; }
+.ac-why ul { margin: 0.4rem 0 0; padding-left: 1.1rem; color: var(--muted); }

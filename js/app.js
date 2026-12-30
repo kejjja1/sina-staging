@@ -6731,13 +6731,14 @@
       };
       return;
     }
-    h += '<div class="ac-top ac-in"><div class="ac-pitch"><b>Keep your progress everywhere</b><ul><li>Sync across your phone and laptop</li><li>Keep your streak and your mistakes list</li><li>Nothing lost if you clear your browser</li></ul></div>' +
+    h += '<div class="ac-top ac-in">' +
       '<div class="ac-form"><div class="tabs acct-tabs" role="tablist"><button role="tab" type="button" data-m="login" aria-selected="true">Log in</button><button role="tab" type="button" data-m="signup" aria-selected="false">Create account</button></div>' +
       '<form id="acct-form" class="acct-form"><label class="fld">Username<input id="acct-user" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="24" required></label>' +
       '<label class="fld">Password<input id="acct-pass" type="password" autocomplete="current-password" minlength="6" required></label>' +
       '<label class="fld" id="acct-p2w" hidden>Repeat password<input id="acct-pass2" type="password" autocomplete="new-password"></label>' +
       '<button class="btn primary" type="submit" id="acct-go">Log in</button><p class="meta" id="acct-msg" aria-live="polite"></p></form>' +
-      '<p class="meta">No email needed. Forgot your password? Ask the person who runs Sina to reset it. Progress already on this device is combined with your account when you log in.</p></div></div>' +
+      '<p class="meta">No email needed. Forgot your password? Ask the person who runs Sina to reset it. Progress already on this device is combined with your account when you log in.</p>' +
+      '<details class="ac-why"><summary>Why make an account?</summary><ul><li>Sync across your phone and laptop</li><li>Keep your streak and your mistakes list</li><li>Nothing lost if you clear your browser</li></ul></details></div></div>' +
       acctHead(null) +
       '<div class="ac-rows"><h2>This device</h2><button type="button" class="ac-row" id="acct-dl"><span>Download my progress</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></button></div>';
     setView(h + "</div>", "Account");

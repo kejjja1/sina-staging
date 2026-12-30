@@ -73,13 +73,17 @@
     if (m) m.setAttribute("content", t === "dark" ? "#1b1d20" : "#faf8f3");
   }
   var dotBtn = document.getElementById("theme-dot");
-  if (dotBtn) dotBtn.addEventListener("click", function (e) {
-    var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+  /* the circle reveal, from the button that was pressed: the theme dot, the menu's Light, Dark, Auto, or Customize */
+  function themeReveal(next, el) {
+    var eff = next === "auto" ? (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light") : next;
     function go() { setTheme(next); }
-    var r = dotBtn.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, rad = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
-    if (!document.startViewTransition || matchMedia("(prefers-reduced-motion: reduce)").matches || document.documentElement.hasAttribute("data-less-motion")) return go();
+    if (!el || eff === document.documentElement.getAttribute("data-theme") || !document.startViewTransition || matchMedia("(prefers-reduced-motion: reduce)").matches || document.documentElement.hasAttribute("data-less-motion")) return go();
+    var r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, rad = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
     var vt = document.startViewTransition(go);
     vt.ready.then(function () { document.documentElement.animate({ clipPath: ["circle(0px at " + x + "px " + y + "px)", "circle(" + rad + "px at " + x + "px " + y + "px)"] }, { duration: 650, easing: "cubic-bezier(.65,0,.2,1)", pseudoElement: "::view-transition-new(root)" }); });
+  }
+  if (dotBtn) dotBtn.addEventListener("click", function () {
+    themeReveal(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark", dotBtn);
   });
   /* floating header: tucks away while scrolling down, returns on scroll up */
   (function () { var hd = document.querySelector(".site-header"), last = scrollY, tick = false;
@@ -97,7 +101,7 @@
   setBtn.addEventListener("click", function (e) { e.stopPropagation(); openSettings(setMenu.hidden); });
   setMenu.querySelectorAll("[data-theme-choice]").forEach(function (b) {
     b.addEventListener("click", function () {
-      setTheme(b.dataset.themeChoice);
+      themeReveal(b.dataset.themeChoice, b);
     });
   });
   setMenu.addEventListener("keydown", function (e) {
@@ -5089,7 +5093,7 @@
       b.addEventListener("click", function () {
         var k = b.dataset.seg || b.dataset.pick, v = b.dataset.v;
         b.parentNode.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-checked", String(x === b)); });
-        if (k === "theme") setTheme(v);
+        if (k === "theme") themeReveal(v, b);
         else if (k === "text") { store.set("sina:textSize", v); attr("data-text", v, "m"); }
         else if (k === "spacing") { store.set("sina:spacing", v); attr("data-spacing", v, "normal"); }
         else if (k === "font") { store.set("sina:font", v); attr("data-font", v, "sina"); }

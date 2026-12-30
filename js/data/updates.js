@@ -5,13 +5,9 @@ SINA.updates = [
   { date: "30 December 2026", items: [
     { t: "Added Customize: fonts, text size, line spacing, more contrast and less motion, plus a colour for light mode and one for dark mode.", link: { text: "Customize", href: "#/customize" } },
     { t: "Added the dark mode colours you voted for: Black and purple, Gold and black, Orange and black. Or pick any colour you want with the rainbow circle.", link: { text: "Colours", href: "#/customize" } },
-    { t: "Changed: My account now shows your streak, answers and shortcuts in one place. Forgot your password? Send a reset request from the login page.", link: { text: "My account", href: "#/account" } },
-    { t: "Added the Physiology mock from December 2026 as a quiz, with the key that scored 20/20.", link: { text: "Physiology mock", href: "#/paper/physio-mock-dec-2026" } },
-    { t: "Added 30 neurophysiology questions built from the lecture study summaries." },
-    { t: "Added for 1st year: the 2026 Biophysics and Biostatistics mocks as quizzes.", link: { text: "Past papers", href: "#/papers" } },
-    { t: "Added French menus, in beta. Switch in Customize." },
-    { t: "Changed: fewer pop-up tutorials. \"How it works\" next to a page title still opens them." },
-    { t: "Fixed: the Bioenergetics lipids question now marks glycerol wrong, like the professor's key." }
+    { t: "Changed: My account tab now shows streaks, qs answered and shortcuts in one place.", link: { text: "My account", href: "#/account" } },
+    { t: "Added the Physiology mock from December 2026 as a quiz.", link: { text: "Physiology mock", href: "#/paper/physio-mock-dec-2026" } },
+    { t: "Added for 1st year: the 2026 Biophysics and Biostatistics mocks as quizzes.", link: { text: "Past papers", href: "#/papers" } }
   ] },
   { date: "29 December 2026", items: [
     { t: "New mock added for Vital Functions and First Aid.", link: { text: "New mock", href: "#/paper/fa-vital-mock-dec29-2026" } }

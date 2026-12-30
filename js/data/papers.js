@@ -20288,8 +20288,8 @@ SINA.papers = [
  {
   "id": "physio-mock-2026",
   "subject": "physio",
-  "title": "Physiology mock exam",
-  "year": "2026",
+  "title": "Physiology mock exam 2025",
+  "year": "2025",
   "links": [
    {
     "label": "Open the paper (PDF)",
@@ -25411,16 +25411,15 @@ SINA.papers = [
     ],
     "answers": [
      0,
-     1,
      2,
      3
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Triglycerides (glycerol + 3 fatty acids) and sterols such as cholesterol are lipids; fatty acids and glycerol are their building blocks.",
+    "why": "Triglycerides, cholesterol and fatty acids are lipids. Glycerol is the water-soluble backbone of triglycerides, and both the on-site revision and the December 2026 mock mark it wrong.",
     "notes": [
      "Correct.",
-     "Correct: the triglyceride backbone.",
+     "Marked wrong: glycerol is water-soluble, the backbone of triglycerides but not a lipid itself.",
      "Correct.",
      "Correct: a sterol."
     ],

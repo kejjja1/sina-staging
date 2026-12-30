@@ -4956,7 +4956,9 @@
       return '<div class="cz-row"><span class="cz-l" id="' + id + '">' + esc(T(key)) + "<small>" + esc(T(key + ".d")) + '</small></span><button type="button" role="switch" class="cz-sw" data-k="' + k + '" aria-checked="' + on + '" aria-labelledby="' + id + '"><i></i></button></div>';
     }
     var FONTS = [["sina", "Instrument Sans"], ["atkinson", "Atkinson Hyperlegible"], ["lexend", "Lexend"], ["serif", "Fraunces"]];
-    var COLS = [["green", "#14753f", "#2f9e5f"], ["teal", "#0f766e", "#14a397"], ["blue", "#1d5fb3", "#3b82d6"], ["purple", "#6a3fb5", "#8b5cf6"], ["rose", "#b8336a", "#d6457f"], ["orange", "#c2410c", "#d9480f"], ["amber", "#a16207", "#c98a0c"], ["night", "", "linear-gradient(135deg, #050505 50%, #8b5cf6 50%)"]];
+    var COLS = [["green", "#14753f", "#2f9e5f"], ["teal", "#0f766e", "#14a397"], ["blue", "#1d5fb3", "#3b82d6"], ["purple", "#6a3fb5", "#8b5cf6"], ["rose", "#b8336a", "#d6457f"], ["orange", "#c2410c", "#d9480f"], ["amber", "#a16207", "#c98a0c"]];
+    /* ready-made looks: a light mode colour and a dark mode colour picked together (the dark ones won the Dec 2026 poll) */
+    var PRESETS = [["original", "green", "orange", "#14753f", "#d9480f", "grey"], ["night", "purple", "night", "#6a3fb5", "#8b5cf6", "black"], ["night-gold", "amber", "night-gold", "#a16207", "#d4a72c", "black"], ["night-orange", "orange", "night-orange", "#c2410c", "#f76707", "black"]];
     var font = store.get("sina:font", "sina"), accL = store.get("sina:accentLight", "green"), accD = store.get("sina:accentDark", "orange");
     var langs = S.languages || [{ id: "en", label: "English", available: true }];
     var html = '<div class="wrap cz"><p class="crumbs"><a href="#/">' + esc(T("nav.home")) + "</a> / " + esc(T("cz.crumb")) + "</p><h1>" + esc(T("cz.title")) + '</h1><p class="meta">' + esc(T("cz.meta")) + "</p>" +
@@ -4970,9 +4972,17 @@
             return '<div class="cz-acc-row"><span class="cz-acc-m" id="cz-acc-' + mode + '">' + esc(T(mode === "l" ? "cz.accL" : "cz.accD")) + '</span><div class="cz-sw-row cz-sw-' + mode + '" role="radiogroup" aria-labelledby="cz-acc-' + mode + '">' + COLS.filter(function (c) { return c[idx]; }).map(function (c) {
               var def = (mode === "l" ? "green" : "orange") === c[0];
               return '<button type="button" role="radio" class="cz-dot" data-pick="acc-' + mode + '" data-v="' + c[0] + '" aria-checked="' + (cur === c[0]) + '" aria-label="' + esc(T("cz.c." + c[0]) + (def ? ", " + T("cz.default") : "")) + '" data-tip="' + esc(T("cz.c." + c[0]) + (def ? ", " + T("cz.default") : "")) + '" style="background:' + c[idx] + '"></button>';
-            }).join("") + "</div></div>";
+            }).join("") + '<button type="button" role="radio" class="cz-dot cz-rainbow" data-pick="acc-' + mode + '" data-v="custom" aria-checked="' + (cur === "custom") + '" aria-label="' + esc(T("cz.c.custom")) + '" data-tip="' + esc(T("cz.c.custom")) + '"></button></div></div>' +
+              '<div class="cz-hue" id="cz-hue-' + mode + '"' + (cur === "custom" ? "" : " hidden") + '><input type="range" min="0" max="359" step="1" value="' + store.get(mode === "l" ? "sina:hueL" : "sina:hueD", 200) + '" data-hue="' + mode + '" aria-label="' + esc(T("cz.hue")) + '"><span class="cz-hue-t">' + esc(T("cz.hue")) + "</span></div>";
           }
-          return '<div class="cz-blk"><span class="cz-l">' + esc(T("cz.accent")) + "</span>" + row("l", accL, 1) + row("d", accD, 2) + "</div>";
+          var dbg = store.get("sina:darkBg", "grey");
+          var pcur = PRESETS.filter(function (x) { return x[1] === accL && x[2] === accD && x[5] === dbg; })[0];
+          var pre = '<div class="cz-acc-row"><span class="cz-acc-m" id="cz-acc-p">' + esc(T("cz.ready")) + '</span><div class="cz-presets" role="radiogroup" aria-labelledby="cz-acc-p">' + PRESETS.map(function (x) {
+            return '<button type="button" role="radio" class="cz-preset" data-preset="' + x[0] + '" aria-checked="' + (pcur === x) + '"><i style="background:linear-gradient(90deg,' + x[3] + ' 50%,' + x[4] + ' 50%)"></i>' + esc(T("cz.p." + x[0])) + "</button>";
+          }).join("") + "</div></div>";
+          var bgrow = '<div class="cz-acc-row"><span class="cz-acc-m" id="cz-acc-bg">' + esc(T("cz.darkBg")) + '</span><div class="cz-seg cz-bgseg" role="radiogroup" aria-labelledby="cz-acc-bg">' + [["grey", T("cz.bg.grey")], ["black", T("cz.bg.black")]].map(function (o) { return '<button type="button" role="radio" data-bg="' + o[0] + '" aria-checked="' + (dbg === o[0]) + '">' + esc(o[1]) + "</button>"; }).join("") + "</div></div>";
+          return '<div class="cz-blk"><span class="cz-l">' + esc(T("cz.accent")) + "</span>" + pre + row("l", accL, 1) + row("d", accD, 2) + bgrow +
+            '<button type="button" class="btn cz-reset" id="cz-reset"' + (accL === "green" && accD === "orange" && dbg === "grey" ? " hidden" : "") + ">" + esc(T("cz.reset")) + "</button></div>";
         })() +
         seg("text", T("cz.text"), [["s", T("cz.small")], ["m", T("cz.medium")], ["l", T("cz.large")]], store.get("sina:textSize", "m")) +
         seg("spacing", T("cz.spacing"), [["normal", T("cz.normal")], ["roomy", T("cz.roomy")]], store.get("sina:spacing", "normal")) +
@@ -4986,6 +4996,48 @@
     setView(html, T("cz.crumb"));
     var app = document.getElementById("app");
     function attr(n, v, off) { if (v === off || v === false || v == null) D.removeAttribute(n); else D.setAttribute(n, v === true ? "" : v); }
+    function syncColours() {
+      var l = store.get("sina:accentLight", "green"), d = store.get("sina:accentDark", "orange");
+      app.querySelectorAll('[data-pick="acc-l"]').forEach(function (x) { x.setAttribute("aria-checked", String(x.dataset.v === l)); });
+      app.querySelectorAll('[data-pick="acc-d"]').forEach(function (x) { x.setAttribute("aria-checked", String(x.dataset.v === d)); });
+      app.querySelectorAll(".cz-preset").forEach(function (x) { var p = PRESETS.filter(function (y) { return y[0] === x.dataset.preset; })[0]; x.setAttribute("aria-checked", String(p[1] === l && p[2] === d)); });
+      var bg = store.get("sina:darkBg", "grey");
+      app.querySelectorAll("[data-bg]").forEach(function (x) { x.setAttribute("aria-checked", String(x.dataset.bg === bg)); });
+      app.querySelectorAll(".cz-preset").forEach(function (x) { var p = PRESETS.filter(function (y) { return y[0] === x.dataset.preset; })[0]; x.setAttribute("aria-checked", String(p[1] === l && p[2] === d && p[5] === bg)); });
+      var rs = document.getElementById("cz-reset"); if (rs) rs.hidden = l === "green" && d === "orange" && bg === "grey";
+      var hl = document.getElementById("cz-hue-l"), hd = document.getElementById("cz-hue-d");
+      if (hl) hl.hidden = l !== "custom"; if (hd) hd.hidden = d !== "custom";
+    }
+    app.querySelectorAll(".cz-preset").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var p = PRESETS.filter(function (y) { return y[0] === b.dataset.preset; })[0];
+        applyLook(p[1], p[2], p[5], b);
+      });
+    });
+    /* sets both mode colours and the dark background at once: the ready-made looks and "Back to the original colours" */
+    function applyLook(l, d, bg, el) {
+      var dark = D.getAttribute("data-theme") === "dark";
+      var same = dark ? (store.get("sina:accentDark", "orange") === d && store.get("sina:darkBg", "grey") === bg) : store.get("sina:accentLight", "green") === l;
+      store.set("sina:accentLight", l); store.set("sina:accentDark", d); store.set("sina:darkBg", bg); syncColours();
+      var change = function () { attr("data-acc-l", l, "green"); attr("data-acc-d", d, "orange"); attr("data-dark-bg", bg, "grey"); };
+      if (!same) circleReveal(change, el); else change();
+    }
+    var rsb = document.getElementById("cz-reset"); if (rsb) rsb.onclick = function () { applyLook("green", "orange", "grey", rsb); };
+    app.querySelectorAll("[data-bg]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var v = b.dataset.bg; if (v === store.get("sina:darkBg", "grey")) return;
+        store.set("sina:darkBg", v); syncColours();
+        var change = function () { attr("data-dark-bg", v, "grey"); };
+        if (D.getAttribute("data-theme") === "dark") circleReveal(change, b); else change();
+      });
+    });
+    app.querySelectorAll("[data-hue]").forEach(function (r) {
+      r.addEventListener("input", function () {
+        var lt = r.dataset.hue === "l", h = +r.value;
+        store.set(lt ? "sina:hueL" : "sina:hueD", h);
+        if (window.SinaHue) SinaHue(lt ? "l" : "d", h);
+      });
+    });
     app.querySelectorAll(".cz-seg button, [data-pick]").forEach(function (b) {
       b.addEventListener("click", function () {
         var k = b.dataset.seg || b.dataset.pick, v = b.dataset.v;
@@ -4997,6 +5049,8 @@
         else if (k === "acc-l" || k === "acc-d") {
           var lt = k === "acc-l", was = store.get(lt ? "sina:accentLight" : "sina:accentDark", lt ? "green" : "orange");
           store.set(lt ? "sina:accentLight" : "sina:accentDark", v);
+          if (v === "custom" && window.SinaHue) SinaHue(lt ? "l" : "d", store.get(lt ? "sina:hueL" : "sina:hueD", 200));
+          syncColours();
           var change = function () { attr(lt ? "data-acc-l" : "data-acc-d", v, lt ? "green" : "orange"); };
           /* the colour grows out of the dot when it changes the page you are looking at; the other mode's row just saves */
           if (v !== was && (D.getAttribute("data-theme") === "dark") !== lt) circleReveal(change, b); else change();

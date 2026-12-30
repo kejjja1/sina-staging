@@ -43350,15 +43350,14 @@ SINA.lectures["physio-bioen-lipids"] = {
    ],
    "answers": [
     0,
-    1,
     2,
     3
    ],
    "multi": true,
-   "why": "Triglycerides, the fats, are one subgroup of lipids, built from a glycerol backbone and 3 fatty acids. Sterols such as cholesterol, phospholipids, waxes, mono- and diglycerides and the fat-soluble vitamins are other lipids.",
+   "why": "Triglycerides, cholesterol and fatty acids count as lipids. Glycerol is the water-soluble backbone of triglycerides but isn't a lipid itself, and the professor's on-site revision and the December 2026 mock both mark it wrong.",
    "notes": [
     "",
-    "",
+    "Glycerol is water-soluble. It builds triglycerides but isn't counted as a lipid on its own.",
     "",
     ""
    ],

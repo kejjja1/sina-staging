@@ -114633,7 +114633,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
    "q": "The medial lemniscal pathway:",
    "slides": [{"src": "files/slides/anat3-ascending-tracts/09.jpg", "lec": "Functional anatomy: the ascending tracts", "n": 9}],
    "options": [
-    "Arises from the nuclei of Goll and Burdach",
+    "Arises from the nuclei of Goll and Burdach (nucleus gracilis and nucleus cuneatus)",
     "Crosses the midline at the bulb",
     "Carries precise tactile sensory impulses",
     "Carries auditory sensory input",
@@ -114647,7 +114647,7 @@ SINA.lectures["anat3-ascending-tracts"] = {
    "multi": true,
    "why": "The medial lemniscal pathway carries fine touch; it arises from the nucleus gracilis, Goll, and nucleus cuneatus, Burdach, and crosses in the medulla, the bulb. It relays in the VPL of the thalamus, not the pulvinar.",
    "notes": [
-    "",
+    "Goll and Burdach are the old names of the nucleus gracilis and nucleus cuneatus; slide 9 uses only the anatomical names: the second-order neurons sit in these nuclei and their axons form the medial lemniscus.",
     "",
     "",
     "Hearing travels in the lateral lemniscus, an auditory pathway.",

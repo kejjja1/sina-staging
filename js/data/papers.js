@@ -16864,7 +16864,11 @@ SINA.papers = [
      "It lies anterior to the fourth ventricle",
      "It contains only motor nuclei"
     ],
-    "answer": 0,
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
     "notes": [
      "",
      "It is central.",
@@ -18117,7 +18121,7 @@ SINA.papers = [
     "q": "the medial lemniscal pathway",
     "options": [
      "carries precise tactile sensory impulses",
-     "arises from the nuclei of Goll and Burdach",
+     "arises from the nuclei of Goll and Burdach (nucleus gracilis and nucleus cuneatus)",
      "crosses the midline at the bulb",
      "takes over at the Pulvinar",
      "carries auditory sensory input"
@@ -18131,7 +18135,7 @@ SINA.papers = [
     "hint": "1 or more correct answers",
     "notes": [
      "Fine touch and position.",
-     "Gracile and cuneate nuclei.",
+     "Goll and Burdach are the old names of the nucleus gracilis and nucleus cuneatus, where the medial lemniscus starts (lecture slide 9).",
      "Crosses in the medulla.",
      "It relays in the VPL thalamus.",
      "Hearing is the lateral lemniscus."

@@ -76,8 +76,12 @@
   /* the circle reveal, from the button that was pressed: the theme dot, the menu's Light, Dark, Auto, or Customize */
   function themeReveal(next, el) {
     var eff = next === "auto" ? (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light") : next;
-    function go() { setTheme(next); }
-    if (!el || eff === document.documentElement.getAttribute("data-theme") || !document.startViewTransition || matchMedia("(prefers-reduced-motion: reduce)").matches || document.documentElement.hasAttribute("data-less-motion")) return go();
+    if (eff === document.documentElement.getAttribute("data-theme")) return setTheme(next);
+    circleReveal(function () { setTheme(next); }, el);
+  }
+  /* the same circle, for any change of look: the new look grows out of the button that was pressed */
+  function circleReveal(go, el) {
+    if (!el || !document.startViewTransition || matchMedia("(prefers-reduced-motion: reduce)").matches || document.documentElement.hasAttribute("data-less-motion")) return go();
     var r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, rad = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
     var vt = document.startViewTransition(go);
     vt.ready.then(function () { document.documentElement.animate({ clipPath: ["circle(0px at " + x + "px " + y + "px)", "circle(" + rad + "px at " + x + "px " + y + "px)"] }, { duration: 650, easing: "cubic-bezier(.65,0,.2,1)", pseudoElement: "::view-transition-new(root)" }); });
@@ -5097,8 +5101,13 @@
         else if (k === "text") { store.set("sina:textSize", v); attr("data-text", v, "m"); }
         else if (k === "spacing") { store.set("sina:spacing", v); attr("data-spacing", v, "normal"); }
         else if (k === "font") { store.set("sina:font", v); attr("data-font", v, "sina"); }
-        else if (k === "acc-l") { store.set("sina:accentLight", v); attr("data-acc-l", v, "green"); }
-        else if (k === "acc-d") { store.set("sina:accentDark", v); attr("data-acc-d", v, "orange"); }
+        else if (k === "acc-l" || k === "acc-d") {
+          var lt = k === "acc-l", was = store.get(lt ? "sina:accentLight" : "sina:accentDark", lt ? "green" : "orange");
+          store.set(lt ? "sina:accentLight" : "sina:accentDark", v);
+          var change = function () { attr(lt ? "data-acc-l" : "data-acc-d", v, lt ? "green" : "orange"); };
+          /* the colour grows out of the dot when it changes the page you are looking at; the other mode's row just saves */
+          if (v !== was && (D.getAttribute("data-theme") === "dark") !== lt) circleReveal(change, b); else change();
+        }
         else if (k === "lang" && v !== S.lang) { S.lang = v; store.set("sina:lang", v); D.setAttribute("lang", v); applyI18n(); acctLabel(); renderProgMenu(); if (typeof renderDrawer === "function") renderDrawer(); customizeView(); }
       });
     });

@@ -5054,9 +5054,9 @@
       var on = store.get(k, def), id = "lb-" + k.replace(":", "-");
       return '<div class="cz-row"><span class="cz-l" id="' + id + '">' + esc(T(key)) + "<small>" + esc(T(key + ".d")) + '</small></span><button type="button" role="switch" class="cz-sw" data-k="' + k + '" aria-checked="' + on + '" aria-labelledby="' + id + '"><i></i></button></div>';
     }
-    var FONTS = [["sina", "Instrument Sans"], ["atkinson", "Atkinson Hyperlegible"], ["lexend", "Lexend"], ["system", "system-ui"], ["serif", "Fraunces"]];
-    var COLS = [["sina", "#14753f"], ["blue", "#1d5fb3"], ["purple", "#6a3fb5"], ["rose", "#b8336a"], ["teal", "#0f766e"]];
-    var font = store.get("sina:font", "sina"), acc = store.get("sina:accent", "sina");
+    var FONTS = [["sina", "Instrument Sans"], ["atkinson", "Atkinson Hyperlegible"], ["lexend", "Lexend"], ["serif", "Fraunces"]];
+    var COLS = [["green", "#14753f", "#2f9e5f"], ["teal", "#0f766e", "#14a397"], ["blue", "#1d5fb3", "#3b82d6"], ["purple", "#6a3fb5", "#8b5cf6"], ["rose", "#b8336a", "#d6457f"], ["orange", "#c2410c", "#d9480f"], ["amber", "#a16207", "#c98a0c"]];
+    var font = store.get("sina:font", "sina"), accL = store.get("sina:accentLight", "green"), accD = store.get("sina:accentDark", "orange");
     var langs = S.languages || [{ id: "en", label: "English", available: true }];
     var html = '<div class="wrap cz"><p class="crumbs"><a href="#/">' + esc(T("nav.home")) + "</a> / " + esc(T("cz.crumb")) + "</p><h1>" + esc(T("cz.title")) + '</h1><p class="meta">' + esc(T("cz.meta")) + "</p>" +
       '<section class="cz-sec" id="cz-look"><h2>' + esc(T("cz.look")) + "</h2>" +
@@ -5064,9 +5064,15 @@
         '<div class="cz-blk"><span class="cz-l" id="cz-font">' + esc(T("cz.font")) + '</span><div class="cz-pick" role="radiogroup" aria-labelledby="cz-font">' + FONTS.map(function (f) {
           return '<button type="button" role="radio" data-pick="font" data-v="' + f[0] + '" aria-checked="' + (font === f[0]) + '" style="font-family:' + (f[0] === "system" ? "system-ui, sans-serif" : '\'' + f[1] + '\', sans-serif') + '"><b>Aa</b>' + esc(T("cz.f." + f[0])) + "<span>" + esc(T("cz.f." + f[0] + ".d")) + "</span></button>";
         }).join("") + "</div></div>" +
-        '<div class="cz-blk"><span class="cz-l" id="cz-acc">' + esc(T("cz.accent")) + '</span><div class="cz-sw-row" role="radiogroup" aria-labelledby="cz-acc">' + COLS.map(function (c) {
-          return '<button type="button" role="radio" class="cz-dot" data-pick="accent" data-v="' + c[0] + '" aria-checked="' + (acc === c[0]) + '" aria-label="' + esc(T("cz.c." + c[0])) + '" data-tip="' + esc(T("cz.c." + c[0])) + '" style="background:' + c[1] + '"></button>';
-        }).join("") + "</div></div>" +
+        (function () {
+          function row(mode, cur, idx) {
+            return '<div class="cz-acc-row"><span class="cz-acc-m" id="cz-acc-' + mode + '">' + esc(T(mode === "l" ? "cz.accL" : "cz.accD")) + '</span><div class="cz-sw-row cz-sw-' + mode + '" role="radiogroup" aria-labelledby="cz-acc-' + mode + '">' + COLS.map(function (c) {
+              var def = (mode === "l" ? "green" : "orange") === c[0];
+              return '<button type="button" role="radio" class="cz-dot" data-pick="acc-' + mode + '" data-v="' + c[0] + '" aria-checked="' + (cur === c[0]) + '" aria-label="' + esc(T("cz.c." + c[0]) + (def ? ", " + T("cz.default") : "")) + '" data-tip="' + esc(T("cz.c." + c[0]) + (def ? ", " + T("cz.default") : "")) + '" style="background:' + c[idx] + '"></button>';
+            }).join("") + "</div></div>";
+          }
+          return '<div class="cz-blk"><span class="cz-l">' + esc(T("cz.accent")) + "</span>" + row("l", accL, 1) + row("d", accD, 2) + "</div>";
+        })() +
         seg("text", T("cz.text"), [["s", T("cz.small")], ["m", T("cz.medium")], ["l", T("cz.large")]], store.get("sina:textSize", "m")) +
         seg("spacing", T("cz.spacing"), [["normal", T("cz.normal")], ["roomy", T("cz.roomy")]], store.get("sina:spacing", "normal")) +
         sw("sina:serifHeads", "cz.serifHeads", true) + sw("sina:contrast", "cz.contrast", false) + sw("sina:lessMotion", "cz.motion", false) + "</section>" +
@@ -5087,7 +5093,8 @@
         else if (k === "text") { store.set("sina:textSize", v); attr("data-text", v, "m"); }
         else if (k === "spacing") { store.set("sina:spacing", v); attr("data-spacing", v, "normal"); }
         else if (k === "font") { store.set("sina:font", v); attr("data-font", v, "sina"); }
-        else if (k === "accent") { store.set("sina:accent", v); attr("data-accent", v, "sina"); }
+        else if (k === "acc-l") { store.set("sina:accentLight", v); attr("data-acc-l", v, "green"); }
+        else if (k === "acc-d") { store.set("sina:accentDark", v); attr("data-acc-d", v, "orange"); }
         else if (k === "lang" && v !== S.lang) { S.lang = v; store.set("sina:lang", v); D.setAttribute("lang", v); applyI18n(); acctLabel(); renderProgMenu(); if (typeof renderDrawer === "function") renderDrawer(); customizeView(); }
       });
     });

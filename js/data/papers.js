@@ -22345,7 +22345,8 @@ SINA.papers = [
      "Depressed fractures often need direct surgical management.",
      "Part of the skull vault is pushed inward toward the brain tissue.",
      "It usually takes a high energy blow to push the skull inward."
-    ]
+    ],
+    "why": "Heads up: the paper says \"cerebellar\" parenchyma, probably a slip for cerebral. A depressed fracture pushes the vault inward onto the brain under it."
    },
    {
     "q": "The displacement in a fracture:",
@@ -51534,7 +51535,8 @@ SINA.papers = SINA.papers.concat([
      "Permeability goes up in inflammation, and a drop wouldn't cause oedema.",
      "Low albumin causes oedema in liver or kidney disease, not as a main heart failure mechanism.",
      "The key counts poor lymph drainage as the second mechanism, since high venous pressure also slows lymph return."
-    ]
+    ],
+    "why": "Heads up: the key picks lymphatic obstruction, but the lecture lists it as a separate cause of oedema. In heart failure the usual second mechanism is sodium and water retention."
    },
    {
     "q": "What distinguishes benign tumors from malignant tumors?",

@@ -6677,13 +6677,6 @@
   function acctSheet(id, title, body) {
     return '<dialog class="sum-sheet ac-sheet" id="' + id + '"><div class="ac-sh-top"><h2>' + esc(title) + '</h2><button type="button" class="pq-link" data-close>Close</button></div>' + body + "</dialog>";
   }
-  function acctBackup() {
-    var out = {};
-    for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i); if (/^sina/.test(k) && k !== "sina:acct") out[k] = localStorage.getItem(k); }
-    var blob = new Blob([JSON.stringify({ sina: 1, saved: new Date().toISOString(), data: out })], { type: "application/json" }), u = URL.createObjectURL(blob), l = document.createElement("a");
-    l.href = u; l.download = "sina-progress-" + today() + ".json"; document.body.appendChild(l); l.click(); l.remove(); setTimeout(function () { URL.revokeObjectURL(u); }, 2000);
-    toast("Progress downloaded.");
-  }
   function accountView() {
     var a = window.SinaSync && SinaSync.acc ? SinaSync.acc() : null;
     var h = '<div class="wrap narrow ac"><p class="crumbs"><a href="#/">Home</a> / Account</p><h1>My account</h1>';
@@ -6695,7 +6688,6 @@
         acctHead(a) +
         '<div class="ac-rows"><h2>Account</h2>' +
         '<button type="button" class="ac-row" data-open="acct-pw"><span>Change password</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>' +
-        '<button type="button" class="ac-row" id="acct-dl"><span>Download my progress</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></button>' +
         '<button type="button" class="ac-row" id="acct-out"><span>Log out on this device</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h10"/></svg></button>' +
         '<button type="button" class="ac-row danger" data-open="acct-delsh"><span>Delete my account</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13"/></svg></button></div>' +
         acctSheet("acct-pw", "Change password", '<label class="fld">Current password<input type="password" id="acct-old" autocomplete="current-password"></label><label class="fld">New password<input type="password" id="acct-new" autocomplete="new-password" minlength="6"></label>' +
@@ -6709,7 +6701,6 @@
         st.textContent = "Syncing…";
         SinaSync.run(true).then(function (r) { st.textContent = r.ok ? "Synced just now" + (r.changed ? ", " + r.changed + " update" + (r.changed > 1 ? "s" : "") : "") : "Couldn't sync"; if (!r.ok) toast(ACCT_ERR[r.error] || "Check your connection."); });
       };
-      document.getElementById("acct-dl").onclick = acctBackup;
       document.getElementById("acct-chg").onclick = function () {
         var m = document.getElementById("acct-cmsg"), np = document.getElementById("acct-new").value;
         if (np.length < 6) { m.textContent = ACCT_ERR.pass; return; }
@@ -6739,10 +6730,8 @@
       '<button class="btn primary" type="submit" id="acct-go">Log in</button><p class="meta" id="acct-msg" aria-live="polite"></p></form>' +
       '<p class="meta">No email needed. Forgot your password? Ask the person who runs Sina to reset it. Progress already on this device is combined with your account when you log in.</p>' +
       '<details class="ac-why"><summary>Why make an account?</summary><ul><li>Sync across your phone and laptop</li><li>Keep your streak and your mistakes list</li><li>Nothing lost if you clear your browser</li></ul></details></div></div>' +
-      acctHead(null) +
-      '<div class="ac-rows"><h2>This device</h2><button type="button" class="ac-row" id="acct-dl"><span>Download my progress</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></button></div>';
+      acctHead(null);
     setView(h + "</div>", "Account");
-    document.getElementById("acct-dl").onclick = acctBackup;
     var mode = "login", form = document.getElementById("acct-form"), msg = document.getElementById("acct-msg");
     document.querySelectorAll(".acct-tabs [data-m]").forEach(function (b) {
       b.onclick = function () {

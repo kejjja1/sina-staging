@@ -2022,7 +2022,6 @@ body.no-anim #drawer.drawer { transition: none !important; }
 :root[data-acc-d="rose"] { --dot-d: #d6457f; }
 :root[data-acc-d="amber"] { --dot-d: #c98a0c; }
 :root[data-acc-d="night"] { --dot-d: #8b5cf6; }
-:root[data-acc-d="night"] .theme-dot i { background: conic-gradient(#050505 0deg 90deg, #8b5cf6 90deg 180deg, var(--dot-l) 180deg 360deg); }
 .theme-dot:hover i { transform: rotate(180deg); }
 .theme-dot:focus-visible { outline: 3px solid var(--accent); outline-offset: 1px; }
 ::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }

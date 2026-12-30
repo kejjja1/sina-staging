@@ -3361,3 +3361,4 @@ html[data-spacing="roomy"] p, html[data-spacing="roomy"] li, html[data-spacing="
 .ac-forgot-t[hidden] { display: none; }
 .ac-foot { margin: 1.4rem 0 0; font-size: 0.82rem; color: var(--muted); text-align: center; }
 .acct-form .meta:empty { display: none; }
+.ac-err { color: var(--bad) !important; font-weight: 600; }

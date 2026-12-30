@@ -6752,8 +6752,9 @@
       var fm = document.getElementById("acct-fmsg"), u = document.getElementById("acct-fuser").value.trim().toLowerCase();
       if (!/^[a-z0-9._-]{3,24}$/.test(u)) { fm.textContent = ACCT_ERR.name; return; }
       var c = ""; var rnd = new Uint8Array(24); crypto.getRandomValues(rnd); rnd.forEach(function (x) { c += "abcdefghijklmnopqrstuvwxyz0123456789".charAt(x % 36); });
-      fm.textContent = "Sending…";
+      fm.textContent = "Sending…"; fm.classList.remove("ac-err");
       SinaSync.call("resetreq", { user: u, claim: c }).then(function (r) {
+        if (r && r.error === "nouser") { fm.textContent = "No account with the username " + u + ". Check the spelling."; fm.classList.add("ac-err"); return; }
         if (!r || !r.ok) { fm.textContent = "Resets aren't switched on yet. Try again later."; return; }
         store.set("sina:resetReq", { user: u, claim: c, at: Date.now() });
         document.getElementById("acct-forgot-t").hidden = true; fg.setAttribute("aria-expanded", "false");

@@ -13,3 +13,4 @@ scripts/out/
 /README.md
 /scripts/*
 !/scripts/send-reminders.mjs
+/mock-notes/

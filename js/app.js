@@ -4978,7 +4978,7 @@
           var dbg = store.get("sina:darkBg", "grey");
           var pcur = PRESETS.filter(function (x) { return x[1] === accL && x[2] === accD && x[5] === dbg; })[0];
           var pre = '<div class="cz-acc-row"><span class="cz-acc-m" id="cz-acc-p">' + esc(T("cz.ready")) + '</span><div class="cz-presets" role="radiogroup" aria-labelledby="cz-acc-p">' + PRESETS.map(function (x) {
-            return '<button type="button" role="radio" class="cz-preset" data-preset="' + x[0] + '" aria-checked="' + (pcur === x) + '"><i style="background:linear-gradient(90deg,' + x[3] + ' 50%,' + x[4] + ' 50%)"></i>' + esc(T("cz.p." + x[0])) + "</button>";
+            return '<button type="button" role="radio" class="cz-dot cz-preset" data-preset="' + x[0] + '" aria-checked="' + (pcur === x) + '" aria-label="' + esc(T("cz.p." + x[0])) + '" data-tip="' + esc(T("cz.p." + x[0])) + '" style="background:linear-gradient(90deg,' + x[3] + ' 50%,' + x[4] + ' 50%)"></button>';
           }).join("") + "</div></div>";
           var bgrow = '<div class="cz-acc-row"><span class="cz-acc-m" id="cz-acc-bg">' + esc(T("cz.darkBg")) + '</span><div class="cz-seg cz-bgseg" role="radiogroup" aria-labelledby="cz-acc-bg">' + [["grey", T("cz.bg.grey")], ["black", T("cz.bg.black")]].map(function (o) { return '<button type="button" role="radio" data-bg="' + o[0] + '" aria-checked="' + (dbg === o[0]) + '">' + esc(o[1]) + "</button>"; }).join("") + "</div></div>";
           return '<div class="cz-blk"><span class="cz-l">' + esc(T("cz.accent")) + "</span>" + pre + row("l", accL, 1) + row("d", accD, 2) + bgrow +

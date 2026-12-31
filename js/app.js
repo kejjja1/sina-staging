@@ -5367,10 +5367,10 @@
         "<li><strong>Sina account:</strong> if you create one, your username, a protected form of your password and your progress are stored so they sync between your devices.</li>" +
         "<li><strong>Chat, threads and friends:</strong> if you use them, your chat name, your messages, the pictures you post and your friend list are stored in a Google Firebase database so other students can see them. Messages can be removed by the moderator.</li>" +
         "<li><strong>Promo answer percentages:</strong> when you answer a case bank question, the option you picked is added to an anonymous count for that question, with no name or account attached.</li>" +
-        "<li><strong>Anonymous answer counts:</strong> to find and fix bad questions, Sina counts how often each option is picked. No name, account or email is sent, and you can turn it off in Settings, Customize Sina.</li>" +
+        "<li><strong>Anonymous answer counts:</strong> Sina counts which option you pick. This is how we find questions with a wrong answer or confusing wording, and learn how hard each question really is, so Sina can give you questions that match your level. Nobody looks at what one student answered. Answers from the same device are grouped under a random code that changes every semester. No answer sent records your name, account or email. You can turn this off in Settings > Customize Sina.</li>" +
         "<li><strong>Study reminders:</strong> if you turn them on, your browser's notification address and the times you chose are stored so the reminder can be sent.</li></ul>" +
         "<h2>Visit counts</h2><p>Sina counts page visits with GoatCounter, which uses no cookies and does not track you across sites. Firebase App Check, from Google, checks that requests to the chat database come from the real site.</p>" +
-        "<h2>Questions or deletion</h2><p>To ask what is stored about you, or to have your account or messages deleted, write through the " + fl + ".</p><p class=\"meta\">Last updated 22 December 2026.</p>"],
+        "<h2>Questions or deletion</h2><p>To ask what is stored about you, or to have your account or messages deleted, write through the " + fl + ".</p><p class=\"meta\">Last updated 31 December 2026.</p>"],
       terms: ["Terms of use", "<p>Sina is a study aid. It is not medical advice and must never be used to care for a real patient.</p>" +
         "<h2>Your exams come first</h2><p>The summaries, questions and cases are written from your lectures and checked carefully, but mistakes can remain. When Sina and your professor disagree, trust your professor and your official course material. Slides known to contain an error carry a warning.</p>" +
         "<h2>Using the site</h2><ul><li>Sina is free and meant for students of the promo.</li><li>In the chat and threads, be respectful, post nothing you do not have the right to share, and no personal details of patients or other people.</li><li>Accounts or posts that break these rules can be removed.</li></ul>" +
@@ -5668,7 +5668,7 @@
       p.innerHTML = '<div class="exam-result"><p class="meta">' + (auto ? "Time is up." : "Exam submitted.") + " Time used: " + fmt(used) + '</p>' + scoreRevealHTML(score, n) +
         '<div class="row"><button class="btn primary" id="xr-wrong">Show wrong answers (' + res.filter(function (x) { return !x; }).length + ')</button><button class="btn" id="xr-all">Show all answers</button>' + (res.some(function (x) { return !x; }) ? '<button class="btn" id="xr-redo">Redo my mistakes as a quiz</button>' : "") + (back ? '<button class="btn" id="xr-back">Back</button>' : "") + '</div>' + (S.api && set.paper ? lbPostHTML() : "") + weakHTML(qs.filter(function (q, k) { return !res[k]; }).map(function (q) { return { q: q, lid: set.id }; })) + '</div><div id="xrev"></div>';
       if (S.api && set.paper) lbPostWire(p, set.id, score, n, Math.round(used));
-      try { document.dispatchEvent(new CustomEvent("sina:examend", { detail: { lec: set.id, qs: qs, oks: res, panel: p } })); } catch (e) {}
+      try { document.dispatchEvent(new CustomEvent("sina:examend", { detail: { lec: set.id, qs: qs, oks: res, sel: sel, paper: !!set.paper || set.id === "pastmix", panel: p } })); } catch (e) {}
       scoreReveal(p, score, n);
       function review(onlyWrong) {
         p.querySelector("#xrev").innerHTML = qs.map(function (q, k) {

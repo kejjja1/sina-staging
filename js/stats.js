@@ -1,8 +1,11 @@
 /* Sina anonymous answer statistics.
    - Counts quiz answers per question so bad questions can be found and fixed: answered, answered correctly, which option.
-   - Sends no name, account, email, device id or time of day. Each answer carries only: seconds spent on the question,
-     where it was answered (lecture quiz, mixed quiz, smart quiz) and a rough accuracy band (low, middle, high) worked out
-     on this device from the student's earlier first attempts in the same lecture. Nothing else links answers together.
+   - Sends no name, account, email or time of day. Each answer carries only: seconds spent on the question, where it was
+     answered (lecture quiz, mixed quiz, smart quiz, mock exam, past paper), a rough accuracy band (low, middle, high)
+     worked out on this device from the student's earlier first attempts in the same lecture, and a random device code.
+   - The device code is 8 random letters and digits made on this device, new every semester (Sept-Jan, Feb-Aug). It only
+     groups answers from the same device, so each question's real difficulty can be measured. It is never shown, and it is
+     kept under "sinastats:" so it never syncs to an account: one student on two devices counts as two.
    - Shown to the student once as a notice at the top of their first quiz; can be turned off in Settings at any time.
    - Nothing is sent before the notice has been shown, and nothing is ever sent after "Turn off".
    - Keys used on this device start with "sinastats:"; the account sync only reads keys starting with "sina:", so they never sync.
@@ -46,27 +49,67 @@
   function band(lid) { var a = accAll()[lid]; if (!a || a[0] < 10) return null; var r = a[1] / a[0]; return r < 0.5 ? 0 : r < 0.8 ? 1 : 2; }
   function accAdd(lid, ok) { var all = accAll(), a = all[lid] || [0, 0]; a[0]++; if (ok) a[1]++; all[lid] = a; set(ACC, JSON.stringify(all)); }
   /* "mix" only when the quiz draws from two or more lectures; one lecture picked on the subject page counts as "lec" */
-  function modeOf(id) { id = String(id || ""); return /:smart$/.test(id) ? "smart" : /^mix:[^:]*\+/.test(id) ? "mix" : "lec"; }
+  function modeOf(id) { id = String(id || ""); return /^mock:/.test(id) ? "mock" : /:smart$/.test(id) ? "smart" : /^mix:[^:]*\+/.test(id) ? "mix" : "lec"; }
+
+  /* the random device code, new each semester */
+  var DEV = "sinastats:dev";
+  function semester() { var d = new Date(), y = d.getUTCFullYear(), m = d.getUTCMonth() + 1; return m >= 9 ? y + "a" : m === 1 ? (y - 1) + "a" : y + "s"; }
+  function devCode() {
+    var cur = null; try { cur = JSON.parse(get(DEV) || "null"); } catch (e) {}
+    if (cur && cur.s === semester() && /^[0-9a-z]{8}$/.test(cur.id)) return cur.id;
+    var c = "abcdefghijklmnopqrstuvwxyz0123456789", id = "", r = new Uint8Array(8);
+    try { crypto.getRandomValues(r); } catch (e) { for (var j = 0; j < 8; j++) r[j] = Math.floor(Math.random() * 256); }
+    for (var i = 0; i < 8; i++) id += c.charAt(r[i] % 36);
+    set(DEV, JSON.stringify({ id: id, s: semester() }));
+    return id;
+  }
+
+  /* past-paper questions by key, with their paper; the lecture comes from SINA.paperLec when the question is linked to one */
+  var pidx = null;
+  function paperIndex() {
+    if (pidx) return pidx;
+    var H = window.SinaBeta, P = window.SINA && SINA.papers; if (!H || !P) return {};
+    pidx = {};
+    P.forEach(function (x) { (x.questions || []).forEach(function (q) { var k = H.qKey(q); if (!pidx[k]) pidx[k] = { q: q, pid: x.id }; }); });
+    return pidx;
+  }
 
   document.addEventListener("sina:answer", function (e) {
-    if (!collecting()) return;
-    var d = e.detail || {}, q = d.q || {};
-    if (d.skipped || !q.options) return;
-    var lid = q._smartLec || q._lid || lecOf(d.lec), H = window.SinaBeta;
-    if (!lid || !/^[a-z0-9-]{3,60}$/.test(lid) || !H) return;
-    var idx = lectureIndex(lid), k = q._k || H.qKey(q), orig = idx && idx[k];
-    if (!orig || !/^[0-9a-z]{1,10}$/.test(k)) return;   /* only questions of the lecture bank */
+    var d = e.detail || {};
+    if (d.skipped) return;
+    record(d.q || {}, d.chosen || [], !!d.ok, d.lec, +d.ms || 0);
+  });
+  /* mock exams and timed past papers: every answered question counts when the exam is submitted */
+  document.addEventListener("sina:examend", function (e) {
+    var d = e.detail || {};
+    if (!d.sel || !d.qs) return;
+    d.qs.forEach(function (q, k) { if (d.sel[k] && d.sel[k].length) record(q, d.sel[k], !!(d.oks && d.oks[k]), d.lec, 0, d.paper ? "paper" : null); });
+    send(false);
+  });
+
+  function record(q, chosenShown, ok, lecId, ms, modeForce) {
+    if (!collecting() || !q.options) return;
+    var H = window.SinaBeta; if (!H) return;
+    var k = q._k || H.qKey(q), lid = q._smartLec || q._lid || lecOf(lecId), idx = lid && lectureIndex(lid), orig = idx && idx[k], mode = modeForce || modeOf(lecId);
+    if (!orig) {   /* not in the lecture bank: a past-paper question, counted under its lecture, or under its paper when it has none */
+      var pp = paperIndex()[k];
+      if (!pp) return;
+      orig = pp.q; lid = (SINA.paperLec || {})[k] || pp.pid;
+      if (mode !== "mock") mode = "paper";
+    }
+    if (!lid || !/^[a-z0-9-]{3,60}$/.test(lid) || !/^[0-9a-z]{1,10}$/.test(k)) return;
+    var d = { chosen: chosenShown, ok: ok, ms: ms };
     var chosen = (d.chosen || []).map(function (i) { return orig.options.indexOf(q.options[i]); }).filter(function (i) { return i >= 0; });
     if (!chosen.length) return;
     /* first attempt on this device: counts that approximate "how many different students" (kept only on this device) */
     var seen = seenSet(), sk = lid + "|" + k, first = seen[sk] ? 0 : 1;
     if (first) { seen[sk] = 1; set(SEEN, JSON.stringify(seen)); }
-    var item = { l: lid, k: k, f: first, ok: d.ok ? 1 : 0, c: chosen.slice(0, 8), n: orig.options.length };
+    var item = { l: lid, k: k, f: first, ok: d.ok ? 1 : 0, c: chosen.slice(0, 8), n: orig.options.length, d: devCode() };
     /* extra fields are optional: anything odd here is skipped, never the answer itself */
     try {
       var secs = Math.round((+d.ms || 0) / 1000);
       if (secs > 0) item.t = Math.min(secs, 600);
-      item.m = modeOf(d.lec);
+      item.m = mode;
       var b = band(lid); if (b !== null) item.b = b;
       if (first) accAdd(lid, !!d.ok);   /* the band uses earlier answers only, so it is read before this one is added */
     } catch (err) {}
@@ -74,7 +117,7 @@
     list.push(item);
     writeOut(list);
     if (list.length >= 30) send(false);
-  });
+  }
 
   /* items leave the queue BEFORE sending, so a page-hide beacon and a normal send can never send the same answer twice */
   var sending = false;
@@ -147,5 +190,5 @@
   new MutationObserver(function () { showNotice(); }).observe(document.documentElement, { childList: true, subtree: true });
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", renderSetting); else renderSetting();
 
-  window.SinaStats = { renderSetting: renderSetting, _debug: { band: band, modeOf: modeOf, pref: pref, collecting: collecting, readOut: readOut, send: send, setPref: setPref, config: function () { return COLLECT; }, setCollect: function (u) { COLLECT = u; } } };
+  window.SinaStats = { renderSetting: renderSetting, _debug: { devCode: devCode, semester: semester, paperIndex: paperIndex, band: band, modeOf: modeOf, pref: pref, collecting: collecting, readOut: readOut, send: send, setPref: setPref, config: function () { return COLLECT; }, setCollect: function (u) { COLLECT = u; } } };
 })();

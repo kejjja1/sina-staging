@@ -6065,11 +6065,15 @@
     function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }
     window.addEventListener("scroll", onScroll, { passive: true }); upd();
   }
-  /* ---------- partial credit: any wrong pick scores 0; otherwise right picks / number of right answers ---------- */
+  /* ---------- points, as the faculty marks them ----------
+     All the right answers and no wrong one: 1. Exactly one right answer missing, no wrong one: 0.5
+     (1 of 2, or 2 of 3). Anything else, or any wrong option picked: 0. */
   function qPoints(q, chosen) {
     var ans = q.answers || [q.answer];
     var r = 0, w = 0; chosen.forEach(function (c) { if (ans.indexOf(c) > -1) r++; else w++; });
-    return w ? 0 : r / ans.length;
+    if (w || !r) return 0;
+    if (r === ans.length) return 1;
+    return ans.length >= 2 && r === ans.length - 1 ? 0.5 : 0;
   }
   /* option state in reviews: correct answers, and the student's wrong picks */
   /* per-option note; questions without notes show their explanation under the (first) correct option */
